@@ -1651,7 +1651,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
 सूतः  
-एवमृग्भिश्चान्यैरस्तुवत् ॥७३॥
+एवम् ऋग्भिश् चान्यैर् अस्तुवत् ॥ ७३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

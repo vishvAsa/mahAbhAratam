@@ -329,7 +329,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-यथैव च महाराज त्वया वृत्रो निषूदितः॥२१॥
+यथैव च महाराज त्वया वृत्रो निषूदितः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

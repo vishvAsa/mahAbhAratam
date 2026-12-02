@@ -280,7 +280,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
 ततो ऽव्यग्रस् तन्-मनाः प्राञ्जलिश् च  
-कुर्या नमो मद्-वचनेन तेभ्यः॥११॥
+कुर्या नमो मद्-वचनेन तेभ्यः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -535,7 +535,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-त्वया स वाच्यः सञ्जय साधुशीलः॥२४॥
+त्वया स वाच्यः सञ्जय साधुशीलः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -681,7 +681,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-अङ्गुष्ठेन परामृष्ट्वा ललाटं परवीरहा ॥३८॥
+अङ्गुष्ठेन परामृष्ट्वा ललाटं परवीरहा ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

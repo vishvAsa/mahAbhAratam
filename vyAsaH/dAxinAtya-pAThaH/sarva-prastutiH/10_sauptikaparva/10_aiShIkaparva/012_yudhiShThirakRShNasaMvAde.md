@@ -701,7 +701,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-एवम् उक्तो मया द्रौणिर्मामिदं प्रत्युवाच ह॥३९॥
+एवम् उक्तो मया द्रौणिर्मामिदं प्रत्युवाच ह ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

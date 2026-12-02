@@ -734,7 +734,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-स वार्यमाणो बाणौघैः शैनेयेनाथ वीर्यवान्॥३०॥
+स वार्यमाणो बाणौघैः शैनेयेनाथ वीर्यवान् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

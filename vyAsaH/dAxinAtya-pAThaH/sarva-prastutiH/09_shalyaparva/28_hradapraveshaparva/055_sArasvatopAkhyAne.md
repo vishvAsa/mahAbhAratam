@@ -199,7 +199,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-ऋषीणां वचनं श्रुत्वा जगामाश्रममुत्तमम्॥११॥
+ऋषीणां वचनं श्रुत्वा जगामाश्रममुत्तमम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

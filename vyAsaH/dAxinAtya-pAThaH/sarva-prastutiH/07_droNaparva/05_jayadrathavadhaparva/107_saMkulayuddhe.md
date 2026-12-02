@@ -727,7 +727,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-यथा दैत्य-चमूं हत्वा शक्रो राजन् व्यरोचत ॥३८॥
+यथा दैत्य-चमूं हत्वा शक्रो राजन् व्यरोचत ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

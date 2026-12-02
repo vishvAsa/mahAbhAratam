@@ -1231,7 +1231,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-स बाण-विद्ध उवाच पाण्डुम् ॥५२॥
+स बाण-विद्ध उवाच पाण्डुम् ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

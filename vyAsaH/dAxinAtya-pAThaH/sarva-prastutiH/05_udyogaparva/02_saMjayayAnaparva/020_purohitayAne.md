@@ -7,7 +7,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
 वैशम्पायनः  
-यः स पाञ्चालराजेन प्रेषितः कौरवान् प्रति॥१॥
+यः स पाञ्चालराजेन प्रेषितः कौरवान् प्रति ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -162,7 +162,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-तत् तथास्तु नमस् ते ऽस्तु प्रसीद भगवन् मम॥६०॥
+तत् तथास्तु नमस् ते ऽस्तु प्रसीद भगवन् मम ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -747,7 +747,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-सर्वे राजन् यथा-न्यायमानीता नृपशासनात् ॥९॥
+सर्वे राजन् यथा-न्यायमानीता नृपशासनात् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

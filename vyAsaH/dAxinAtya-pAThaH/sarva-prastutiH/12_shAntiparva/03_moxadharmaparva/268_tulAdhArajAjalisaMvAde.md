@@ -107,7 +107,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-जाजलिं कष्ट-तपसं ज्ञान-तृप्तस् तदा नृप॥४॥
+जाजलिं कष्ट-तपसं ज्ञान-तृप्तस् तदा नृप ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

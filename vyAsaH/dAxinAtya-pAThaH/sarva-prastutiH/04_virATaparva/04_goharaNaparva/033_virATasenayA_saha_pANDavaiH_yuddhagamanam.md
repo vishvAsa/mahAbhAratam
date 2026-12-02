@@ -705,7 +705,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-वीराङ्गरागाः पुरुषा नागराजकरोपमाः ॥४०॥
+वीराङ्गरागाः पुरुषा नागराजकरोपमाः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

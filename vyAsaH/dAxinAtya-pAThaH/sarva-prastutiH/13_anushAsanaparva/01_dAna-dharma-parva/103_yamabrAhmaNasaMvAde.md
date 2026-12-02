@@ -507,7 +507,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-भुक्तेऽप्यथ प्रदेयं ते पानीयं वै विशेषतः॥२४॥
+भुक्तेऽप्यथ प्रदेयं ते पानीयं वै विशेषतः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

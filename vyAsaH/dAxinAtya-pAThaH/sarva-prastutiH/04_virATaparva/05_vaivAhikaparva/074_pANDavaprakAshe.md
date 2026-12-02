@@ -487,7 +487,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-एवम् एष महातेजाः प्रजानुग्रह-कारकः ॥२६॥
+एवम् एष महातेजाः प्रजानुग्रह-कारकः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

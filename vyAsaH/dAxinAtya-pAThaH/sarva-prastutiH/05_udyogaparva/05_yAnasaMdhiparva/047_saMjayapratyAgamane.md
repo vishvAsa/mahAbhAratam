@@ -361,7 +361,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-अब्रूतां तत्र धर्मेण वासुदेवधनञ्जयौ॥२०॥
+अब्रूतां तत्र धर्मेण वासुदेवधनञ्जयौ ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -229,7 +229,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-येन शत्रून् महावीर्यान् प्रशासिष्यसि कौरव॥१२॥
+येन शत्रून् महावीर्यान् प्रशासिष्यसि कौरव ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

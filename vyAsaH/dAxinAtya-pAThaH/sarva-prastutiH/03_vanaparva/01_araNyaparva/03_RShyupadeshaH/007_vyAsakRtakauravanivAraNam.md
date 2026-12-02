@@ -497,7 +497,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-एतत् कृत्यतमं राज्ञः कौरवस्य महात्मनः ॥२१॥
+एतत् कृत्यतमं राज्ञः कौरवस्य महात्मनः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

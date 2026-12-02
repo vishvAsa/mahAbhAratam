@@ -377,7 +377,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-गच्छन्नेव पथिस्थस्तु रामः प्रेष्यानुवाच ह॥१७॥
+गच्छन्नेव पथिस्थस्तु रामः प्रेष्यानुवाच ह ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

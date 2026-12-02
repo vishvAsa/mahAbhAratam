@@ -486,7 +486,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-स द्वार-पालम् आसाद्य वाक्यम् एतद् उवाच ह॥१५२॥
+स द्वार-पालम् आसाद्य वाक्यम् एतद् उवाच ह ॥ १५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

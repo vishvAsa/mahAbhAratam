@@ -71,7 +71,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-तं समुद्रं नमस्कृत्य कृताञ्जलिर् उवाच ह॥४॥
+तं समुद्रं नमस्कृत्य कृताञ्जलिर् उवाच ह ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

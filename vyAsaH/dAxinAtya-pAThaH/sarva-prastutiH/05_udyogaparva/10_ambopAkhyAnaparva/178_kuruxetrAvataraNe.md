@@ -737,7 +737,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-यदा प्रयाच्यमानो ऽपि प्रसादं न करोति मे॥१५॥
+यदा प्रयाच्यमानो ऽपि प्रसादं न करोति मे ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

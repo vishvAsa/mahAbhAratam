@@ -440,7 +440,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
 मयः  
-वासुदेव मया कर्तुं किम्-इच्छसि शुभानन॥१८॥
+वासुदेव मया कर्तुं किम्-इच्छसि शुभानन ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

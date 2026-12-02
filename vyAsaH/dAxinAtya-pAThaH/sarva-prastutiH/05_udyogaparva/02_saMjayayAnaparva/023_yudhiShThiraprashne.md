@@ -521,7 +521,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
 नतं दृष्ट्वा कच्चिद् अस्ति प्रतीपं  
-गतो गृहं जातु जगाम रङ्गात्॥२३॥
+गतो गृहं जातु जगाम रङ्गात् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

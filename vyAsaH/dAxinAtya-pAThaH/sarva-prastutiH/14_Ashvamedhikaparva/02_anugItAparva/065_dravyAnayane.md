@@ -450,7 +450,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-महादेवं महा-राज प्रत्यागच्छद् युधिष्ठिरः ॥२३॥
+महादेवं महा-राज प्रत्यागच्छद् युधिष्ठिरः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

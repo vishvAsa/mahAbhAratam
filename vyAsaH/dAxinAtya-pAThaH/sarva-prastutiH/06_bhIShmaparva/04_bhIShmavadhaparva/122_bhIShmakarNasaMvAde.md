@@ -875,7 +875,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-॥श्रीमध्वेशार्पणम् अस्तु ॥
+॥ श्रीमध्वेशार्पणम् अस्तु ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -305,7 +305,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
 सुधन्वा  
-इति होवाच वचनं विरोचनम् अनुत्तमम्॥१५॥
+इति होवाच वचनं विरोचनम् अनुत्तमम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -463,7 +463,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-ससर्ज भगवान् यत्र सर्व-लोक-पितामहः॥२५॥
+ससर्ज भगवान् यत्र सर्व-लोक-पितामहः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

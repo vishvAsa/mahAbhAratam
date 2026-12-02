@@ -209,7 +209,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (पालिमारु-पाठः)</summary>
 
-रात्रि-शेषं तद् अव्यग्रा धारयाम् आस वै हृदि ॥९॥
+रात्रि-शेषं तद् अव्यग्रा धारयाम् आस वै हृदि ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
