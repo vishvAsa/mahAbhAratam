@@ -277,7 +277,7 @@ As yet only three great car-warriors among the Pandavas have transgressed us.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् कृत्यं सिन्धुराजस्य प्राप्तकालमनन्तरम्।  
+यत् कृत्यं सिन्धुराजस्य प्राप्त-कालम् अनन्तरम्।  
 तत् संविधीयतां क्षिप्रं साधु संचिन्त्य नो द्विज ॥ १२ ॥
 </details>
 
@@ -681,7 +681,7 @@ Now, the Kuru king beheld them proceeding by the skirts of his host.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताभ्यां दुर्योधनः सार्धमकरोत् संख्यमुत्तमम्।  
-त्वरितस्त्वरमाणाभ्यां भ्रातृभ्यां भारतो बली ॥ २९ ॥
+त्वरितस् त्वरमाणाभ्यां भ्रातृभ्यां भारतो बली ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -705,7 +705,7 @@ The mighty Duryodhana of Bharata's race lost no time in engaging in a fierce bat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तावेनमभ्यद्रवतामुभावुद्यतकार्मुकौ ।  
+तावेनम् अभ्य-द्रवतामुभावुद्यत-कार्मुकौ ।  
 महारथसमाख्यातौ क्षत्रियप्रवरौ युधि ॥ ३० ॥
 </details>
 
@@ -751,7 +751,7 @@ The mighty Duryodhana of Bharata's race lost no time in engaging in a fierce bat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्योधनो युधामन्योर्ध्वजमेकेषुणाच्छिनत् ।  
+दुर्योधनो युधामन्योर् ध्वजम् एकेषुणाच्छिनत् ।  
 एकेन कार्मुकं चास्य चकर्त तनयस्तव ॥ ३२ ॥
 </details>
 
@@ -777,7 +777,7 @@ Yudhamanyu pierced Duryodhana with twenty, and his four steeds with four shafts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सारथिं चास्य भल्लेन रथनीडादपाहरत्।  
-ततोऽविध्यच्छरैस्तीक्ष्णैश्चतुर्भिश्चतुरो हयान् ॥ ३३ ॥
+ततो ऽविध्यच्छरैस्तीक्ष्णैश्चतुर्भिश्चतुरो हयान् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -801,7 +801,7 @@ And thy son then cut off the former's bow also with another shaft.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधामन्युश्च संक्रुद्धः शरांस्त्रिंशतमाहवे ।  
+युधामन्युश्च संक्रुद्धः शरांस् त्रिंशतम् आहवे ।  
 व्यसृजत् तव पुत्रस्य त्वरमाणः स्तनान्तरे ॥ ३४ ॥
 </details>
 
@@ -878,7 +878,7 @@ And then he pierced the four steeds of the latter with four shafts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्तमौजा हताश्वस्तु हतसूतश्च संयुगे।  
-आरुरोह रथं भ्रातुर्युधामन्योरभित्वरन् ॥ ३७ ॥
+आरुरोह रथं भ्रातुर्युधा-मन्योरभित्वरन् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -902,7 +902,7 @@ Then Yudhamanyu, excited with wrath, quickly sped, in that battle, thirty shafts
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स रथं प्राप्य तं भ्रातुर्दुर्योधनहयान् शरैः।  
+स रथं प्राप्य तं भ्रातुर् दुर्योधन-हयान् शरैः।  
 बहुभिस्ताडयामास ते हताः प्रापतन् भुवि ॥ ३८ ॥
 </details>
 

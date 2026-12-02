@@ -262,7 +262,7 @@ Thou art aware, O Krishna, of the deprivation of our kingdom, our exile at the h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वयि सर्वेश सर्वेषामस्माकं भक्तवत्सल।  
-सुखमायत्तमत्यर्थं यात्रा च मधुसूदन ॥ १२ ॥
+सुखम् आयत्तमत्यर्थं यात्रा च मधुसूदन ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -316,7 +316,7 @@ Do also that, O Lord, by which the proposed vow of Arjuna may be realised. O, re
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भवांस्तारयत्वस्माद् दुःखामर्षमहार्णवात् ।  
+स भवांस्तारयत्वस्माद् दुःखामर्ष-महार्णवात् ।  
 पारं तितीर्षतामद्य प्लवो नो भव माधव ॥ १४ ॥
 </details>
 
@@ -342,7 +342,7 @@ O Madhava, become thou today a boat unto us that are desirous of crossing (that 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि तत् कुरुते संख्ये रथी रिपुवधोद्यतः।  
-यथा वै कुरुते कृष्ण सारथिर्यत्नमास्थितः ॥ १५ ॥
+यथा वै कुरुते कृष्ण सारथिर् यत्नमास्थितः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -544,7 +544,7 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वीर्यवानस्त्रसम्पन्नः पराक्रान्तो महाबलः ।  
+वीर्य-वानस् त्र-सम्पन्नः पराक्रान्तो महाबलः ।  
 युद्धशौण्डः सदामर्षी तेजसा परमो नृणाम् ॥ २२ ॥
 </details>
 
@@ -590,7 +590,7 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं च तत् करिष्यामि यथा कुन्तीसुतोऽर्जुनः।  
-धार्तराष्ट्रस्य सैन्यानि धक्ष्यत्यग्निरिवेन्धनम् ॥ २४ ॥
+धार्तराष्ट्रस्य सैन्यानि धक्ष्यत्य् अग्निर् इवेन्धनम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -295,7 +295,7 @@ Such a person brings about infamy, and all the good acts of the family disappear
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुपघ्नन् पितुर्दायं जङ्घाश्रमफलोऽध्वगः ।  
+अनुपघ्नन् पितुर्दायं जङ्घाश्रमफलो ऽध्वगः ।  
 स्वयमीहितलब्धं तु नाकामो दातुमर्हति ॥ ११ ॥
 </details>
 
@@ -325,7 +325,7 @@ If the eldest brother makes any acquisition, without using the paternal property
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भ्रातॄणामविभक्तानामुत्थानमपि चेत् सह ।  
+भ्रातॄणामविभक्तानाम् उत्थानम् अपि चेत् सह ।  
 न पुत्रभागं विषमं पिता दद्यात् कदाचन ॥ १२ ॥
 </details>
 

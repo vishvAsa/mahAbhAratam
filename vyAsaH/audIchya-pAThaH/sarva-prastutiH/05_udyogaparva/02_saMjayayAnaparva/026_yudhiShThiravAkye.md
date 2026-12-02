@@ -191,7 +191,7 @@ He that is unfortunate doth not enjoy garlands and scents! nor can one that is u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्पश्येमं भोगचयं महान्तं  
-सहास्माभिर्धृतराष्ट्रस्य राज्ञः ॥ ६ ॥
+सहास्माभिर् धृतराष्ट्रस्य राज्ञः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -224,7 +224,7 @@ He that is unfortunate doth not enjoy garlands and scents! nor can one that is u
 नाश्रेयानीश्वरो विग्रहाणां  
 नाश्रेयान् वै गीतशब्दं शृणोति।  
 नाश्रेयान् वै सेवते माल्यगन्धान्  
-न चाप्यश्रेयाननुलेपनानि ॥ ७ ॥  
+न चाप्य् अश्रेयान् अनुलेपनानि ॥ ७ ॥  
 नाश्रेयान् वै प्रावारान् संविवस्ते  
 कथं त्वस्मान् सम्प्रणुदेत् कुरुभ्यः।  
 अत्रैव स्यादबुधस्यैव कामः  
@@ -349,7 +349,7 @@ The man who casteth a burning fire at midday in the season of spring in a forest
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनाप्तवच्चाप्ततमस्य वाचः  
+अनाप्तवच्चाप्ततम् अस्य वाचः  
 सुयोधनो विदुरस्यावमत्य ।  
 सुतस्य राजा धृतराष्ट्रः प्रियैषी  
 सम्बुध्यमानो विशतेऽधर्ममेव ॥ १२ ॥
@@ -418,7 +418,7 @@ King Dhritarashtra, desirous solely of satisfying his sons, would knowingly ente
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मानघ्नस्यासौ मानकामस्य चेर्षोः  
-संरम्भिणश्चार्थधर्मातिगस्य ।  
+संरम्भिणश् चार्थ-धर्मातिगस्य ।  
 दुर्भाषिणो मन्युवशानुगस्य  
 कामात्मनो दौर्हृदैर्भावितस्य ॥ १४ ॥  
 अनेयस्याश्रेयसो दीर्घमन्यो-  
@@ -642,7 +642,7 @@ When Arjuna taketh up his weapon in fight, Karna believeth him capable of being 
 कर्णश्च जानाति सुयोधनश्च  
 द्रोणश्च जानाति पितामहश्च ।  
 अन्ये च ये कुरवस्तत्र सन्ति  
-यथार्जुनान्नास्त्यपरो धनुर्धरः ॥ २२ ॥
+यथार्जुनान्नास्त्य-परो धनुर्धरः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -736,7 +736,7 @@ Dhritarashtra's sons are alive simply because they have not as yet heard that tw
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गाण्डीवविस्फारितशब्दमाजा-  
+गाण्डीव-विस्फारित-शब्दम् आजा-  
 वशृण्वाना धार्तराष्ट्रा ध्रियन्ते ।  
 क्रुद्धं न चेदीक्षते भीमसेनं  
 सुयोधनो मन्यते सिद्धमर्थम् ॥ २५ ॥
@@ -770,7 +770,7 @@ Duryodhana believeth his object already gained, as long as he beholdeth not the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रोऽप्येतन्नोत्सहेत् तात हर्तु-  
+इन्द्रोऽप्य् एतन् नोत्सहेत् तात हर्तु-  
 मैश्वर्यं नो जीवति भीमसेने।  
 धनंजये नकुले चैव सूत  
 तथा वीरे सहदेवे सहिष्णौ ॥ २६ ॥

@@ -153,7 +153,7 @@ It seems to me, O Brahmana, that the cause could not be a light one, for it was 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्त्वतो वै समाचक्ष्व सर्वमध्वर्युसत्तम।  
+तत्त्वतो वै समाचक्ष्व सर्वम् अध्वर्यु-सत्तम।  
 यच्चात्र कारणं ब्रह्मन् कार्यस्यास्य विनिश्चये ॥ ६ ॥
 </details>
 
@@ -183,7 +183,7 @@ O foremost of all Adhyaryus, tell me in detail what the cause was for undertakin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वद्युक्तोऽयमनुप्रश्नो यन्मां पृच्छसि पार्थिव।  
+त्वद्-युक्तो ऽयमनुप्रश्नो यन्मां पृच्छसि पार्थिव।  
 तत्तेऽहं सम्प्रवक्ष्यामि यथावद् भरतर्षभ ॥ ७ ॥
 </details>
 
@@ -355,7 +355,7 @@ Having reflected in this strain for a long while, king Yudhishthira the just, fi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तव प्रसादाद् गोविन्द राज्यं निहतकण्टकम्।  
-अप्राप्यं मनसापीदं प्राप्तमस्माभिरच्युत ॥ १५ ॥
+अप्राप्यं मनसापीदं प्राप्तमस्माभिर् अच्युत ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -465,7 +465,7 @@ If thou hadst not been the protector of Phalguna in dreadful battle, how could t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गदाप्रहारा विपुलाः परिघैश्चापि ताडनम्।  
-शक्तिभिर्भिन्दिपालैश्च तोमरैः सपरश्वधैः ॥ २० ॥  
+शक्तिभिर् भिन्दिपालैश् च तोमरैः सपरश्वधैः ॥ २० ॥  
 अस्मत्कृते त्वया कृष्ण वाचः सुपरुषाः श्रुताः।  
 शस्त्राणां च निपाता वै वज्रस्पर्शोपमा रणे ॥ २१ ॥
 </details>
@@ -576,7 +576,7 @@ Know, O Madhava, that Gandhari's wrath, O mighty-armed one, hath been provoked!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याः प्रसादनं वीर प्राप्तकालं मतं मम।  
-कश्च तां कोधताम्राक्षीं पुत्रव्यसनकर्शिताम् ॥ २५ ॥  
+कश्च तां कोधताम्राक्षीं पुत्र-व्यसन-कर्शिताम् ॥ २५ ॥  
 वीक्षितुं पुरुषः शक्तस्त्वामृते पुरुषोत्तम।
 </details>
 
@@ -642,7 +642,7 @@ That thou shouldst go there, O Madhava, is what I think to be proper, for pacify
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वं हि कर्ता विकर्ता च लोकानां प्रभवाप्ययः ॥ २७ ॥  
-हेतुकारणसंयुक्तैर्वाक्यैः कालसमीरितैः ।  
+हेतु-कारण-संयुक्तैर् वाक्यैः कालसमीरितैः ।  
 क्षिप्रमेव महाबाहो गान्धारीं शमयिष्यसि ॥ २८ ॥
 </details>
 
@@ -870,7 +870,7 @@ He there beheld that best of Rishis, (Dvaipayana) arrived before him.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूर्वं चाभिगतं तत्र सोऽपश्यदृषिसत्तमम्।  
+पूर्वं चाभिगतं तत्र सोऽपश्यदृषि-सत्तमम्।  
 पादौ प्रपीड्‌य कृष्णस्य राज्ञश्चापि जनार्दनः ॥ ३६ ॥  
 अभ्यवादयदव्यग्रो गान्धारीं चापि केशवः।
 </details>
@@ -908,7 +908,7 @@ Janardana, embracing the feet of both Vyasa and Dhritarashtra, quietly saluted G
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तु यादवश्रेष्ठो धृतराष्ट्रमधोक्षजः ॥ ३७ ॥  
+ततस्तु यादवश्रेष्ठो धृतराष्ट्रम् अधोक्षजः ॥ ३७ ॥  
 पाणिमालम्ब्य राजेन्द्र सुस्वरं प्ररुरोद ह।
 </details>
 
@@ -941,7 +941,7 @@ Then the foremost of the Yadavas, Vishnu seizing Dhritarashtra by the hand, O mo
 
 स मुहूर्तादिवोत्सृज्य बाष्पं शोकसमुद्भवम् ॥ ३८ ॥  
 प्रक्षाल्य वारिणा नेत्रे ह्याचम्य च यथाविधि।  
-उवाच प्रस्तुतं वाक्यं धृतराष्ट्रमरिंदमः ॥ ३९ ॥  
+उवाच प्रस्तुतं वाक्यं धृतराष्ट्रम् अरिंदमः ॥ ३९ ॥  
 न तेऽस्त्यविदितं किंचिद् वृद्धस्य तव भारत।  
 कालस्य च यथावृत्तं तत् ते सुविदितं प्रभो ॥ ४० ॥
 </details>
@@ -1421,7 +1421,7 @@ That tiger among men, grieving for thee and for Gandhari, faileth to obtain any 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ह्रिया च परयाऽऽविष्टो भवन्तं नाधिगच्छति ॥ ५७ ॥  
-पुत्रशोकाभिसंतप्तं बुद्धिव्याकुलितेन्द्रियम् ।
+पुत्रशोकाभिसंतप्तं बुद्धि-व्याकुलितेन्द्रियम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1713,7 +1713,7 @@ As regards the blind old king, now become child, thou, O foremost of men, with t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत एनां महाबाहुः केशवः शोककर्शिताम् ॥ ६९ ॥  
-हेतुकारणसंयुक्तैर्वाक्यैराश्वासयत् प्रभुः ।
+हेतु-कारण-संयुक्तैर् वाक्यैर् आश्वासयत् प्रभुः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1772,7 +1772,7 @@ It seems that he has formed a plan of destroying the Pandavas during the night!"
 ततस्त्वरित उत्थाय पादौ मूर्ध्ना प्रणम्य च ॥ ७१ ॥  
 द्वैपायनस्य राजेन्द्र ततः कौरवमब्रवीत्।  
 आपृच्छे त्वां कुरुश्रेष्ठ मा च शोके मनः कृथाः॥७२॥  
-द्रौणेः पापोऽस्त्यभिप्रायस्तेनास्मि सहसोत्थितः ।  
+द्रौणेः पापोऽस्त्य्-अभिप्रायस्तेनास्मि सहसोत्थितः ।  
 पाण्डवानां वधे रात्रौ बुद्धिस्तेन प्रदर्शिता ॥ ७३ ॥
 </details>
 

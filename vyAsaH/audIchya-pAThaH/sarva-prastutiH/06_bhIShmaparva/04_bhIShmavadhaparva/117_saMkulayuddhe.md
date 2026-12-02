@@ -24,7 +24,7 @@ title_full = "117 उभय पक्षकी सेनाओंका यु�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिखण्डी तु रणे भीष्ममासाद्य पुरुषर्षभम्।  
-दशभिर्निशितैर्भल्लैराजघान स्तनान्तरे ॥ १ ॥
+दशभिर् निशितैर् भल्लैराजघान स्तनान्तरे ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -158,7 +158,7 @@ I do not see any other warrior in Yudhishthira's army who is competent to fight 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्तु पार्थेन शिखण्डी भरतर्षभ।  
-शरैर्नानाविधैस्तूर्णं पितामहमवाकिरत् ॥ ७ ॥
+शरैर् नाना-विधैस् तूर्णं पितामहमवाकिरत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,7 +349,7 @@ Alone he battled with all the Pandavas having Arjuna amongst them; and he fought
 
 दुःशासनेन समरे रथिनो विरथीकृताः।  
 सादिनश्च महेष्वासा हस्तिनश्च महाबलाः ॥ १५ ॥  
-विनिर्भिन्नाः शरैस्तीक्ष्णैर्निपेतुर्वसुधातले ।
+विनिर्भिन्नाः शरैस्तीक्ष्णैर्निपेतुर् वसुधा-तले ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -484,7 +484,7 @@ Then Arjuna also called Vijaya, vanquishing Dussasana in battle, O king, in the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विजितस्तव पुत्रोऽपि भीष्मबाहुव्यपाश्रयः ॥ २० ॥  
+विजितस्तव पुत्रोऽपि भीष्म-बाहु-व्यपाश्रयः ॥ २० ॥  
 पुनः पुनः समाश्वस्य प्रायुध्यत मदोत्कटः।  
 अर्जुनस्तु रणे राजन् योधयन् संव्यराजत ॥ २१ ॥
 </details>
@@ -520,7 +520,7 @@ Arjuna, O king, fighting with his foes in that battle, looked exceedingly resple
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिखण्डी तु रणे राजन्‌ विव्याधैव पितामहम्।  
-शरैरशनिसंस्पर्शैस्तथा सर्पविषोपमैः ॥ २२ ॥
+शरैर-शनि-संस्पर्शैस् तथा सर्पविषोपमैः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -733,7 +733,7 @@ What need be said, therefore, of the Parthas who are mortals?
 
 तस्माद् द्रवत मा योधाः फाल्गुनं प्राप्य संयुगे।  
 अहमद्य रणे यत्तो योधयिष्यामि पाण्डवम् ॥ ३० ॥  
-सहितः सर्वतो यत्तैर्भवद्भिर्वसुधाधिपैः ।
+सहितः सर्वतो यत्तैर् भवद्भिर् वसुधाधिपैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -797,7 +797,7 @@ I myself, striving vigorously, will today fight with the Pandavas.. uniting with
 
 ते विदेहाः कलिङ्गाश्च दासेरकगणाश्च ह ॥ ३२ ॥  
 अभिपेतुर्निषादाश्च सौवीराश्च महारणे ।  
-बाह्लीका दरदाश्चैव प्रतीच्योदीच्यमालवाः ॥ ३३ ॥  
+बाह्लीका दरदाश्चैव प्रतीच्योदीच्य-मालवाः ॥ ३३ ॥  
 अभीषाहाः शूरसेनाः शिबयोऽथ वसातयः।  
 शाल्वाः शकास्त्रिगर्ताश्च अम्बष्ठाः केकयैः सह ॥ ३४ ॥  
 अभिपेतू रणे पार्थं पतङ्गा इव पावकम्।
@@ -841,8 +841,8 @@ Hearing these words, O monarch, of thy son with bow in hand, many mighty combata
 शलभा इव राजेन्द्र पार्थमप्रतिमं रणे।  
 एतान् सर्वान् सहानीकान् महाराज महारथान् ॥ ३५ ॥  
 दिव्यान्यस्त्राणि संचिन्त्य प्रसंधाय धनंजयः।  
-स तैरस्त्रैर्महावेगैर्ददाह सुमहाबलः ॥ ३६ ॥  
-शरप्रतापैर्बीभत्सुः पतङ्गानिव पावकः ।
+स तैरस्त्रैर् महा-वेगैर् ददाह सुमहाबलः ॥ ३६ ॥  
+शर-प्रतापैर् बीभत्सुः पतङ्गानिव पावकः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,7 +904,7 @@ The mighty Dhananjaya, otherwise called Vibhatsu, then, O monarch, calling to mi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते शरार्ता महाराज विप्रकीर्णमहाध्वजाः ॥ ३८ ॥  
+ते शरार्ता महाराज विप्रकीर्ण-महा-ध्वजाः ॥ ३८ ॥  
 नाभ्यवर्तन्त राजानः सहिता वानरध्वजम्।
 </details>
 
@@ -932,7 +932,7 @@ The mighty Dhananjaya, otherwise called Vibhatsu, then, O monarch, calling to mi
 
 सध्वजा रथिनः पेतुर्हयारोहा हयैः सह ॥ ३९ ॥  
 सगजाश्च गजारोहाः किरीटिशरताडिताः ।  
-ततोऽर्जुनभुजोत्सृष्टैरावृताऽऽसीद् वसुन्धरा ॥ ४० ॥  
+ततो ऽर्जुन-भुजोत्सृष्टैर् आवृताऽऽसीद् वसुन्धरा ॥ ४० ॥  
 विद्रवद्भिश्च बहुधा बलै राज्ञां समन्ततः।
 </details>
 
@@ -1031,7 +1031,7 @@ Those arrows with iron heads, piercing thy son Dussasana through, all entered th
 
 हयांश्चास्य ततो जघ्ने सारथिं च न्यपातयत् ॥ ४३ ॥  
 विविंशतिं च विंशत्या विरथं कृतवान् प्रभुः।  
-आजघान भृशं चैव पञ्चभिर्नतपर्वभिः ॥ ४४ ॥
+आजघान भृशं चैव पञ्चभिर् नत-पर्वभिः ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1310,7 +1310,7 @@ And many were the car-warriors slain by elephants, and many also were the steeds
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गजाश्च रथयोधाश्च परिपेतुः समन्ततः।  
-विकीर्णाश्च रथा भूमौ भग्नचक्रयुगध्वजाः ॥ ५५ ॥
+विकीर्णाश्च रथा भूमौ भग्न-चक्र-युगध्वजाः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1357,7 +1357,7 @@ And the field of battle, dyed with the gore of large numbers of elephants, steed
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्वानः काकाश्च गृध्राश्च वृका गोमायुभिः सह।  
-प्रणेदुर्भक्ष्यमासाद्य विकृताश्च मृगद्विजाः ॥ ५७ ॥
+प्रणेदुर् भक्ष्यम् आसाद्य विकृताश्च मृगद्विजाः ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1426,7 +1426,7 @@ And Rakshasas and evil spirits were seen there, uttering loud roars.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतच्छत्रसहस्राणि सध्वजाश्च महारथाः ।  
+श्वेतच् छत्र-सहस्राणि सध्वजाश्च महारथाः ।  
 विकीर्णाः समदृश्यन्त शतशोऽथ सहस्रशः ॥ ६० ॥
 </details>
 
@@ -1479,7 +1479,7 @@ And strings, embroidered with gold, and costly banners, were seen to wave, moved
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो भीष्मो महाराज दिव्यमस्त्रमुदीरयन् ॥ ६२ ॥  
+ततो भीष्मो महाराज दिव्य-मस्त्रमुदीरयन् ॥ ६२ ॥  
 अभ्यधावत कौन्तेयं मिषतां सर्वधन्विनाम्।
 </details>
 

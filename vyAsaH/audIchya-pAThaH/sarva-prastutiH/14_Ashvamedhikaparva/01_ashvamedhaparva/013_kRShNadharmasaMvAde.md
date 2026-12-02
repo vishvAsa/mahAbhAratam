@@ -53,7 +53,7 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बाह्यद्रव्यविमुक्तस्य शारीरेषु च गृद्ध्यतः।  
+बाह्य-द्रव्य-विमुक्तस्य शारीरेषु च गृद्ध्यतः।  
 यो धर्मो यत् सुखं चैव द्विषतामस्तु तत् तथा॥२॥
 </details>
 
@@ -83,7 +83,7 @@ The virtue and happiness which are attainable by the person who has renounced on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्व्यक्षरस्तु भवेन्मृत्युस्त्र्यक्षरं ब्रह्म शाश्वतम्।  
+द्व्यक्षरस्तु भवेन्मृत्युस्त्र्य्-अक्षरं ब्रह्म शाश्वतम्।  
 ममेति च भवेन्मृत्युर्न ममेति च शाश्वतम् ॥ ३ ॥
 </details>
 
@@ -299,7 +299,7 @@ Men do not look with approbation upon the conduct of those who are engrossed in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूयो भूयोजन्मनोऽभ्यासयोगाद्  
+भूयो भूयो जन्मनो ऽभ्यास-योगाद्  
 योगी योगं सारमार्गं विचिन्त्य।  
 दानं च वेदाध्ययनं तपश्च  
 काम्यानि कर्माणि च वैदिकानि ॥ १० ॥  
@@ -413,7 +413,7 @@ By way of illustration of this truth, the sages versed in ancient lore, recite t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो मां प्रयतते हन्तुं यज्ञैर्विविधदक्षिणैः।  
+यो मां प्रयतते हन्तुं यज्ञैर् विविध-दक्षिणैः।  
 जङ्गमेष्विव धर्मात्मा पुनः प्रादुर्भवाम्यहम् ॥ १४ ॥
 </details>
 
@@ -525,7 +525,7 @@ And if the man whose strength lies in truth, desire to overcome me by patience, 
 
 यो मां प्रयतते हन्तुं मोक्षमास्थाय पण्डितः।  
 तस्य मोक्षरतिस्थस्य नृत्यामि च हसामि च।  
-अवध्यः सर्वभूतानामहमेकः सनातनः ॥ १८ ॥
+अवध्यः सर्व-भूतानाम् अहमेकः सनातनः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -550,7 +550,7 @@ And if the man whose strength lies in truth, desire to overcome me by patience, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मात्त्वमपि तं कामं यज्ञैर्विविधदक्षिणैः।  
+तस्मात्त्वमपि तं कामं यज्ञैर् विविध-दक्षिणैः।  
 धर्मे कुरु महाराज तत्र ते स भविष्यति ॥ १९ ॥
 </details>
 
@@ -581,7 +581,7 @@ I am the everlasting one without a compeer, whom no creature can kill or destroy
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यजस्व वाजिमेधेन विधिवद् दक्षिणावता।  
-अन्यैश्च विविधैर्यज्ञैः समृद्धैराप्तदक्षिणैः ॥ २० ॥  
+अन्यैश्च विविधैर्यज्ञैः समृद्धैर् आप्त-दक्षिणैः ॥ २० ॥  
 मा ते व्यथास्तु निहतान् बन्धून् वीक्ष्य पुनः पुनः।  
 न शक्यास्ते पुनर्द्रष्टुं ये हताऽस्मिन् रणाजिरे ॥ २१ ॥
 </details>
@@ -617,7 +617,7 @@ For this reason thou too, O prince, divert thy desires (Kama) to Virtue, so that
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स त्वमिष्ट्वा महायज्ञैः समृद्धैराप्तदक्षिणैः।  
+स त्वमिष्ट्वा महायज्ञैः समृद्धैर् आप्त-दक्षिणैः।  
 कीर्तिं लोके परां प्राप्य गतिमग्र्यां गमिष्यसि ॥ २२ ॥
 </details>
 

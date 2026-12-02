@@ -61,7 +61,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आविष्टो दुःखशोकाभ्यां निःश्वसंश्च पुनः पुनः।  
-दृष्ट्वार्जुनमुवाचेदं वचनं शोककर्शितः ॥ २ ॥
+दृष्ट्वार्जुनम् उवाचेदं वचनं शोककर्शितः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -95,7 +95,7 @@ Sighing repeatedly, he addressed Arjuna, saying, 'If, O Arjuna, we had led a lif
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद्भैक्ष्यमाचरिष्याम वृष्ण्यन्धकपुरे वयम् ।  
+यद् भैक्ष्यम् आचरिष्याम वृष्ण्यन्धकपुरे वयम् ।  
 ज्ञातीन्‌ निष्पुरुषान्‌ कृत्वा नेमां प्राप्स्याम दुर्गतिम् ॥ ३ ॥
 </details>
 
@@ -352,7 +352,7 @@ Like a pack of dogs fighting one another for a piece of meat, a great disaster h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काममन्युपरीतास्ते क्रोधहर्षसमन्विताः ।  
+काममन्युपरीतास्ते क्रोध-हर्ष-समन्विताः ।  
 मृत्युयानं समारुह्य गता वैवस्वतक्षयम् ॥ १२ ॥
 </details>
 
@@ -382,7 +382,7 @@ Filled with envy and a hankering for all earthly objects, and influenced by wrat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बहुकल्याणसंयुक्तानिच्छन्ति पितरः सुतान् ।  
+बहु-कल्याण-संयुक्तानिच्छन्ति पितरः सुतान् ।  
 तपसा ब्रह्मचर्येण सत्येन च तितिक्षया ॥ १३ ॥
 </details>
 
@@ -412,7 +412,7 @@ Practising asceticism and Brahmacharya and truth and renunciation, sires wish fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपवासैस्तथेज्याभिर्व्रतकौतुकमङ्गलैः ।  
+उपवासैस्तथेज्याभिर् व्रत-कौतुक-मङ्गलैः ।  
 लभन्ते मातरो गर्भान् मासान् दश च बिभ्रति ॥ १४ ॥  
 यदि स्वस्ति प्रजायन्ते जाता जीवन्ति वा यदि।  
 सम्भाविता जातबलास्ते दद्युर्यदि नः सुखम् ॥ १५ ॥  
@@ -527,7 +527,7 @@ Without having enjoyed the pleasure of this world, and without having paid off t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संयुक्ताः काममन्युभ्यां क्रोधहर्षासमञ्जसाः ।  
+संयुक्ताः काममन्युभ्यां क्रोध-हर्षा-समञ्जसाः ।  
 न ते जयफलं किंचिद् भोक्तारो जातु कर्हिचित् ॥ २० ॥
 </details>
 
@@ -618,7 +618,7 @@ The fault, however, is really ascribable to the sons of Dhritarashtra.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सदैव निकृतिप्रज्ञो द्वेष्टा मायोपजीवनः।  
-मिथ्याविनीतः सततमस्मास्वनपकारिषु ॥ २३ ॥
+मिथ्याविनीतः सततम् अस्मास्व् अनपकारिषु ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -735,7 +735,7 @@ We have not vanquished them, nor have they vanquished us.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृतराष्ट्रश्च नृपतिः सौबलेन निवेदितः।  
-तं पिता पुत्रगृद्धित्वादनुमेनेऽनये स्थितः ॥ २७ ॥  
+तं पिता पुत्र-गृद्धित्वाद् अनुमेने ऽनये स्थितः ॥ २७ ॥  
 अनपेक्ष्यैव पितरं गाङ्गेयं विदुरं तथा।
 </details>
 
@@ -824,7 +824,7 @@ Beholding our aggrandisement, Duryodhana became colourless, pale and emaciated. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इमौ हि वृद्धौ शोकाग्नौ प्रक्षिप्य स सुयोधनः।  
-अस्मत्प्रद्वेषसंयुक्तः पापबुद्धिः सदैव ह ॥ ३० ॥
+अस्मत्-प्रद्वेष-संयुक्तः पापबुद्धिः सदैव ह ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -940,7 +940,7 @@ Burning with the hate he bore to us Duryodhana was always of a sinful heart. Wha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवध्यानां वधं कृत्वा लोके प्राप्ताः स्म वाच्यताम्।  
-कुलस्यास्यान्तकरणं दुर्मतिं पापपूरुषम् ॥ ३४ ॥  
+कुलस्यास्यान्त-करणं दुर्मतिं पापपूरुषम् ॥ ३४ ॥  
 राजा राष्ट्रेश्वरं कृत्वा धृतराष्ट्रोऽद्य शोचति।
 </details>
 
@@ -1051,7 +1051,7 @@ O Dhananjaya, a perpetrated sin is expiated by auspicious acts, by publishing it
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निवृत्त्या तीर्थगमनाच्छ्रुतिस्मृतिजपेन वा ॥ ३७ ॥  
+निवृत्त्या तीर्थ-गमनाच् छ्रुतिस्मृति-जपेन वा ॥ ३७ ॥  
 त्यागवांश्च पुनः पापं नालंकर्तुमिति श्रुतिः।  
 त्यागवाञ्जन्ममरणे नाप्नोतीति श्रुतिर्यदा ॥ ३८ ॥
 </details>
@@ -1094,7 +1094,7 @@ The Srutis declare that he that practises renunciation escapes from birth and de
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राप्तवर्त्मा कृतमतिर्ब्रह्म सम्पद्यते तदा।  
-स धनंजय निर्द्वन्द्वो मुनिर्ज्ञानसमन्वितः ॥ ३९ ॥
+स धनंजय निर्द्वन्द्वो मुनिर् ज्ञान-समन्वितः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

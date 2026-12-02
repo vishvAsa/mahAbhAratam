@@ -75,7 +75,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नावमानं कुलस्यास्य गुडाकेशः प्रयुक्तवान्।  
-सम्मानोऽभ्यधिकस्तेन प्रयुक्तोऽयं न संशयः ॥ २ ॥
+सम्मानो ऽभ्यधिकस् तेन प्रयुक्तोऽयं न संशयः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -100,7 +100,7 @@ Gudakesa (the conqueror of sleep or he of the curly hair), by what he hath done,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थलुब्धान् न वः पार्थो मन्यते सात्वतान् सदा।  
-स्वयंवरमनाधृष्यं मन्यते चापि पाण्डवः ॥ ३ ॥
+स्वयं-वर-मनाधृष्यं मन्यते चापि पाण्डवः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -211,7 +211,7 @@ Subhadra is a renowned girl. Partha too possesseth renown.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भरतस्यान्वये जातं शान्तनोश्च यशस्विनः।  
-कुन्तिभोजात्मजापुत्रं को बुभूषेत नार्जुनम् ॥ ७ ॥
+कुन्ति-भोजात्म-जापुत्रं को बुभूषेत नार्जुनम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -381,7 +381,7 @@ Hearing, O monarch, those words of Vasudeva, they did as he directed.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निवृत्तश्चार्जुनस्तत्र विवाहं कृतवान् प्रभुः।  
+निवृत्तश्चार्जुनस् तत्र विवाहं कृतवान् प्रभुः।  
 उषित्वा तत्र कौन्तेयः संवत्सरपराः क्षपाः ॥ १३ ॥
 </details>
 
@@ -453,7 +453,7 @@ The last year of his exile the exalted one passed at the sacred region of Pushka
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूर्णे तु द्वादशे वर्षे खाण्डवप्रस्थमागतः।  
+पूर्णे तु द्वादशे वर्षे खाण्डव-प्रस्थमागतः।  
 (ववन्दे धौम्यमासाद्य मातरं च धनंजयः॥
 </details>
 
@@ -623,7 +623,7 @@ And returning soon unto where Subhadra, attired in red silk, was staying, Arjuna
 साधिकं तेन रूपेण शोभमाना यशस्विनी।  
 भवनं श्रेष्ठमासाद्य वीरपत्नी वराङ्गना ॥ २० ॥  
 ववन्दे पृथुताम्राक्षी पृथां भद्रा यशस्विनी।  
-तां कुन्ती चारुसर्वाङ्गीमुपाजिघ्रत मूर्धनि ॥ २१ ॥
+तां कुन्ती चारु-सर्वाङ्गीमुपाजिघ्रत मूर्धनि ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -738,9 +738,9 @@ Krishna rose hastily and embraced the sister of Madhava from affection, and said
 ततस्ते हृष्टमनसः पाण्डवेया महारथाः।  
 कुन्ती च परमप्रीता बभूव जनमेजय ॥ २५ ॥  
 श्रुत्वा तु पुण्डरीकाक्षः सम्प्राप्तं स्वं पुरोत्तमम्।  
-अर्जुनं पाण्डवश्रेष्ठमिन्द्रप्रस्थगतं तदा ॥ २६ ॥  
+अर्जुनं पाण्ड-वश्रेष्ठम् इन्द्र-प्रस्थ-गतं तदा ॥ २६ ॥  
 आजगाम विशुद्धात्मा सह रामेण केशवः।  
-वृष्ण्यन्धकमहामात्रैः सह वीरैर्महारथैः ॥ २७ ॥
+वृष्ण्य्-अन्धक-महा-मात्रैः सह वीरैर्महारथैः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -816,7 +816,7 @@ And Saurin came accompanied by a large army that protected him.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र दानपतिर्धीमानाजगाम महायशाः ।  
+तत्र दान-पतिर् धीमान् आजगाम महायशाः ।  
 अक्रूरो वृष्णिवीराणां सेनापतिररिंदमः ॥ २९ ॥
 </details>
 
@@ -986,8 +986,8 @@ Received by them, the Vrishni host of great prosperity entered Khandavaprastha w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्मृष्टसिक्तपन्थानं पुष्पप्रकरशोभितम् ।  
-चन्दनस्य रसैः शीतैः पुण्यगन्धैर्निषेवितम् ॥ ३६ ॥
+सम्मृष्ट-सिक्त-पन्थानं पुष्पप्रकरशोभितम् ।  
+चन्दनस्य रसैः शीतैः पुण्य-गन्धैर् निषेवितम् ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1012,7 +1012,7 @@ These were, again, sprinkled over with sandalwood water that was fragrant and co
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दह्यतागुरुणा चैव देशे देशे सुगन्धिना।  
-हृष्टपुष्टजनाकीर्णं वणिग्भिरुपशोभितम् ॥ ३७ ॥
+हृष्ट-पुष्ट-जनाकीर्णं वणिग्भिरुपशोभितम् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1253,7 +1253,7 @@ Then Hrishikesa of great renown gave unto the party of the bridegroom much wealt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वडवानां च शुद्धानां चन्द्रांशुसमवर्चसाम्।  
+वडवानां च शुद्धानां चन्द्रांशु-समवर्चसाम्।  
 ददौ जनार्दनः प्रीत्या सहस्रं हेमभूषितम् ॥ ४७ ॥
 </details>
 
@@ -1313,7 +1313,7 @@ He also gave unto them ten thousand cows belonging to the country of Mathura, an
 
 स्नानपानोत्सवे चैव प्रयुक्तं वयसान्वितम्।  
 स्त्रीणां सहस्रं गौरीणां सुवेषाणां सुवर्चसाम् ॥ ४९ ॥  
-सुवर्णशतकण्ठीनामरोमाणां स्वलंकृताम् ।  
+सुवर्णशत-कण्ठीनामरोमाणां स्वलंकृताम् ।  
 परिचर्यासु दक्षाणां प्रददौ पुष्करेक्षणः ॥ ५० ॥
 </details>
 
@@ -1378,7 +1378,7 @@ He also gave unto them ten thousand cows belonging to the country of Mathura, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृताकृतस्य मुख्यस्थ कनकस्याग्निवर्चसः ।  
+कृताकृतस्य मुख्यस्थ कनकस्याग्नि-वर्चसः ।  
 मनुष्यभारान् दाशार्हो ददौ दश जनार्दनः ॥ ५२ ॥
 </details>
 
@@ -1475,10 +1475,10 @@ And Rama having the plough for his weapon and always loving bravery gave unto Ar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स महाधनरत्नौघो वस्त्रकम्बलफेनवान् ।  
+स महाधनरत्नौघो वस्त्र-कम्बलफेनवान् ।  
 महागजमहाग्राहः पताकाशैवलाकुलः ॥ ५६ ॥  
 पाण्डुसागरमाविद्धः प्रविवेश महाधनः ।  
-पूर्णमापूरयंस्तेषां द्विषच्छोकावहोऽभवत् ॥ ५७ ॥
+पूर्णम् आपूरयंस्तेषां द्विषच्छोकावहो ऽभवत् ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1520,7 +1520,7 @@ And that large wave of wealth and gems that the Yadavas presented, together with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिजग्राह तत् सर्वं धर्मराजो युधिष्ठिरः।  
-पूजयामास तांश्चैव वृष्ण्यन्धकमहारथान् ॥ ५८ ॥
+पूजयामास तांश्चैव वृष्ण्य्-अन्धक-महा-रथान् ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1550,7 +1550,7 @@ Yudhishthira accepted all those presents and worshipped all those great warriors
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते समेता महात्मानः कुरुवृष्ण्यन्धकोत्तमाः।  
+ते समेता महात्मानः कुरु-वृष्ण्य्-अन्धकोत्तमाः।  
 विजह्रुरमरावासे नराः सुकृतिनो यथा ॥ ५९ ॥
 </details>
 
@@ -1575,7 +1575,7 @@ Those illustrious heroes of the Kuru, the Vrishni, and the Andhaka races passed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र तत्र महानादैरुत्कृष्टतलनादितैः ।  
+तत्र तत्र महानादैर् उत्कृष्ट-तलनादितैः ।  
 यथायोगं यथाप्रीति विजह्रुः कुरुवृष्णयः ॥ ६० ॥
 </details>
 
@@ -1630,7 +1630,7 @@ Spending many days in sports and merriment there, and worshipped by the Kurus al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रामं पुरस्कृत्य ययुर्वृष्ण्यन्धकमहारथाः ।  
+रामं पुरस्कृत्य ययुर्वृष्ण्य्-अन्धक-महारथाः ।  
 रत्नान्यादाय शुभ्राणि दत्तानि कुरुसत्तमैः ॥ ६२ ॥
 </details>
 
@@ -2058,8 +2058,8 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वसंहननोपेतं सर्वलक्षणलक्षितम् ।  
-दुर्धर्षमृषभस्कन्धं व्यात्ताननमिवोरगम् ॥ ७५ ॥
+सर्वसंहननोपेतं सर्व-लक्षण-लक्षितम् ।  
+दुर्धर्षम् ऋषभ-स्कन्धं व्यात्ताननमिवोरगम् ॥ ७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2089,8 +2089,8 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहदर्पं महेष्वासं मत्तमातङ्गविक्रमम् ।  
-मेघदुन्दुभिनिर्घोषं पूर्णचन्द्रनिभाननम् ॥ ७६ ॥
+सिंहदर्पं महेष्वासं मत्तमातङ्ग-विक्रमम् ।  
+मेघदुन्दुभिनिर्घोषं पूर्ण-चन्द्र-निभाननम् ॥ ७६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2155,9 +2155,9 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युधिष्ठिरात् प्रतिविन्ध्यं सुतसोमं वृकोदरात्।  
-अर्जुनाच्छ्रुतकर्माणं शतानीकं च नाकुलिम् ॥ ७९ ॥  
-सहदेवाच्छ्रुतसेनमेतान् पञ्च महारथान् ।  
-पाञ्चाली सुषुवे वीरानादित्यानदितिर्यथा ॥ ८० ॥
+अर्जुनाच् छ्रुतकर्माणं शतानीकं च नाकुलिम् ॥ ७९ ॥  
+सहदेवाच्छ्रुत-सेनम् एतान् पञ्च महारथान् ।  
+पाञ्चाली सुषुवे वीरानादित्यानदितिर् यथा ॥ ८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2369,7 +2369,7 @@ The sons of Draupadi were born, each at the interval of one year, and all of the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जातकर्माण्यानुपूर्व्याच्चूडोपनयनानि च ।  
+जात-कर्माण्यानुपूर्व्याच्चूडोपनयनानि च ।  
 चकार विधिवद् धौम्यस्तेषां भरतसत्तम ॥ ८७ ॥
 </details>
 
@@ -2395,7 +2395,7 @@ And, O monarch, all their rites of infancy and childhood, such as Chudakarana an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृत्वा च वेदाध्ययनं ततः सुचरितव्रताः।  
-जगृहुः सर्वमिष्वस्त्रमर्जुनाद् दिव्यमानुषम् ॥ ८८ ॥
+जगृहुः सर्वमिष्-वस्त्र-मर्जुनाद् दिव्यमानुषम् ॥ ८८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2425,7 +2425,7 @@ All of them, of excellent behaviour and vows, after having studied the Vedas, ac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिव्यगर्भोपमैः पुत्रैर्व्यूढोरस्कैर्महारथैः ।  
+दिव्यगर्भोपमैः पुत्रैर्व्यूढोरस्कैर्महा-रथैः ।  
 अन्वितो राजशार्दूल पाण्डवा मुदमाप्नुवन् ॥ ८९ ॥
 </details>
 

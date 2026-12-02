@@ -206,7 +206,7 @@ A king who can assume diverse forms succeeds in accomplishing even the most subt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नित्यं रक्षितमन्त्रः स्वाद् यथा मूकः शरच्छिखी।  
-श्लक्ष्णाक्षरतनुः श्रीमान् भवेच्छास्त्रविशारदः ॥ ७ ॥
+श्लक्ष्णाक्षरतनुः श्रीमान् भवेच्छास्त्र-विशारदः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -236,9 +236,9 @@ The king should always have the rod of chastisement uplifted in his hands.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आपद्‌द्वारेषु युक्तः स्याज्जलप्रस्रवणेष्विव ।  
+आपद्‌द्वारेषु युक्तः स्याज् जल-प्रस्रवणेष्व् इव ।  
 शैलवर्षोदकानीव द्विजान् सिद्धान् समाश्रयेत्।  
-अर्थकामः शिखां राजा कुर्याद्धर्मध्वजोपमाम् ॥ ८ ॥
+अर्थकामः शिखां राजा कुर्याद् धर्म-ध्वजोपमाम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -263,7 +263,7 @@ The king should always have the rod of chastisement uplifted in his hands.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यमुद्यतदण्डः स्यादाचरेदप्रमादतः ।  
+नित्यमुद्यतदण्डः स्याद् आचरेद-प्रमादतः ।  
 लोके चायव्ययौ दृष्ट्वा बृहद्‌वृक्षमिवास्रवत् ॥ ९ ॥
 </details>
 
@@ -355,7 +355,7 @@ He should act equitably towards his own subjects; cause the crops of his enemies
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उच्छ्रितान् नाशयेत् स्फीतान् नरेन्द्रानचलोपमान्।  
-श्रयेच्छायामविज्ञातां गुप्तं रणमुपाश्रयेत् ॥ १२ ॥
+श्रयेच् छायाम् अविज्ञातां गुप्तं रणमुपाश्रयेत् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -380,7 +380,7 @@ He should act equitably towards his own subjects; cause the crops of his enemies
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रावृषीवासितग्रीवो मज्जेत निशि निर्जने।  
-मायूरेण गुणेनैव स्त्रीभिश्चालक्षितश्चरेत् ॥ १३ ॥
+मायूरेण गुणेनैव स्त्रीभिश्चालक्षितश् चरेत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -436,7 +436,7 @@ He should act equitably towards his own subjects; cause the crops of his enemies
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रणयेद् वापि तां भूमिं प्रणश्येद् गहने पुनः।  
-हन्यात्क्रुद्धानतिविषास्तान्‌ जिह्मगतयोऽहितान् ॥ १५ ॥
+हन्यात् क्रुद्धानतिविषास्तान्‌ जिह्मगतयोऽहितान् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -533,7 +533,7 @@ The king should also like the peacock do what is good to him, and glean wisdom f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मसंयमनं बुद्ध्या परबुद्ध्यावधारणम् ।  
-बुद्ध्या चात्मगुणप्राप्तिरेतच्छास्त्रनिदर्शनम् ॥ १८ ॥
+बुद्ध्या चात्मगुण-प्राप्तिर् एतच् छास्त्र-निदर्शनम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -587,7 +587,7 @@ By practising the arts of conciliation, he should inspire confidence in the hear
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सान्त्वयोगमतिः प्राज्ञः कार्याकार्यप्रयोजकः ।  
+सान्त्वयोगमतिः प्राज्ञः कार्याकार्य-प्रयोजकः ।  
 निगूढबुद्धेर्धीरस्य वक्तव्ये वा कृतं तथा ॥ २० ॥
 </details>
 
@@ -693,7 +693,7 @@ A king conversant with the ways of acquiring wealth should always employ in his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ दृष्ट्वा नियुक्तानि स्वानुरूपेषु कर्मसु।  
-सर्वांस्ताननुवर्तेत स्वरांस्तन्त्रीरिवायता ॥ २४ ॥
+सर्वांस् ताननुवर्तेत स्वरांस् तन्त्रीर् इवायता ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -787,7 +787,7 @@ In this way, having ascertained the course of actions and their final objects th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेन च प्रकारेण कृत्यानामागतिं गतिम्।  
-युक्तः समनुतिष्ठेत तुष्टश्चारैरुपस्कृतः ॥ २९ ॥
+युक्तः समनुतिष्ठेत तुष्टश् चारैर् उपस्कृतः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -894,7 +894,7 @@ he should never repose confidence upon persons destitute of intelligence. Steadi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कालं प्राप्तमुपादद्यान्नार्थं राजा प्रसूचयेत्।  
+कालं प्राप्तम् उपादद्यान् नार्थं राजा प्रसूचयेत्।  
 अहन्यहनि संदुह्यान्महीं गामिव बुद्धिमान् ॥ ३३ ॥
 </details>
 
@@ -974,7 +974,7 @@ A king, therefore, even when he hears that his income and expenditure are great,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नार्थमल्पं परिभवेन्नावमन्येत शात्रवान् ।  
+नार्थमल्पं परिभवेन् नावमन्येत शात्रवान् ।  
 बुद्ध्या तु बुद्ध्येदात्मानं न चाबुद्धिषु विश्वसेत् ॥ ३६ ॥
 </details>
 
@@ -1193,7 +1193,7 @@ If a king continually oppresses his people, he meets with extinction like a flas
 
 सर्वान् कामान् कामयानो हि धीरः  
 सत्त्वेनाल्पेनाप्नुते हीनदोषः ।  
-यश्चात्मानं प्रार्थयतेऽर्थ्यमानैः  
+यश्चात्मानं प्रार्थयते ऽर्थ्यमानैः  
 श्रेयःपात्रं पूरयते च नाल्पम् ॥ ४३ ॥
 </details>
 

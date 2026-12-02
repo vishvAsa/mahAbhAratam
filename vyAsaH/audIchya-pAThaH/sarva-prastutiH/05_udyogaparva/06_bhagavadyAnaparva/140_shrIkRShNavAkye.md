@@ -306,7 +306,7 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 
 हिरण्मयांश्च ते कुम्भान् राजतान् पार्थिवांस्तथा।  
 ओषध्यः सर्वबीजानि सर्वरत्नानि वीरुधः ॥ १४ ॥  
-राजन्या राजकन्याश्चाप्यानयन्त्वाभिषेचनम् ॥ १५ ॥
+राजन्या राजकन्याश् चाप्यानयन्त्व् आभिषेचनम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -336,7 +336,7 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 
 अग्निं जुहोतु वै धौम्यः संशितात्मा द्विजोत्तमः।  
 अद्य त्वामभिषिञ्चन्तु चातुर्वैद्या द्विजातयः ॥ १६ ॥  
-पुरोहितः पाण्डवानां ब्रह्मकर्मण्यवस्थितः ।
+पुरोहितः पाण्डवानां ब्रह्म-कर्मण्य् अवस्थितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -417,7 +417,7 @@ Proceeding this very day with me hence, O sire, let the Pandavas know thee as a 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किङ्किणीशतनिर्घोषं वैयाघ्रपरिवारणम् ॥ २१ ॥  
-रथं श्वेतहयैर्युक्तमर्जुनो वाहयिष्यति ।  
+रथं श्वेत-हयैर् युक्तम् अर्जुनो वाहयिष्यति ।  
 अभिमन्युश्च ते नित्यं प्रत्यासन्नो भविष्यति ॥ २२ ॥
 </details>
 
@@ -452,7 +452,7 @@ Indeed, Arjuna then will drive thy car furnished with a hundred tinkling bells, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नकुलः सहदेवश्च द्रौपदेयाश्च पञ्च ये।  
-पञ्चालाश्चानुयास्यन्ति शिखण्डी च महारथः ॥ २३ ॥
+पञ्चालाश् चानु-यास्यन्ति शिखण्डी च महारथः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

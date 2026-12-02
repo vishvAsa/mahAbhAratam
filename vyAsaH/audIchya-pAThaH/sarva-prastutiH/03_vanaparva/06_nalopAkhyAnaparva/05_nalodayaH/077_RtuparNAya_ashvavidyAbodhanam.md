@@ -249,7 +249,7 @@ And there arose in the city a loud uproar of delight. And the citizens decorated
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स च तं क्षमयामास हेतुभिर्बुद्धिसम्मितः।  
+स च तं क्षमयामास हेतुभिर् बुद्धि-सम्मितः।  
 स सत्कृतो महीपालो नैषधं विस्मिताननः ॥ १० ॥  
 उवाच वाक्यं तत्त्वज्ञो नैषधं वदतां वरः।
 </details>
@@ -282,7 +282,7 @@ And if thou hast, it hath not awakened my ire, for surely thou shouldst be forgi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिष्ट्या समेतो दारैः स्वैर्भवानित्यभ्यनन्दत ॥ ११ ॥
+दिष्ट्या समेतो दारैः स्वैर् भवान् इत्य् अभ्यनन्दत ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,7 +396,7 @@ _नलने कहा—_ ‘राजन्! आपने मेरा कभ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वकामैः सुविहितैः सुखमस्म्युषितस्त्वयि ।  
+सर्वकामैः सुविहितैः सुखम् अस्म्युषितस् त्वयि ।  
 न तथा स्वगृहे राजन् यथा तव गृहे सदा॥१६॥
 </details>
 

@@ -2097,7 +2097,7 @@ The next is called the creation of the insular region Jambu; then Bhumi; then th
 पर्वोक्तं भगवद्गीता  
 पर्व भीष्मवधस्ततः।  
 द्रोणाभिषेचनं पर्व  
-संशप्तकवधस्ततः ॥ ६८ ॥
+संशप्तक-वधस् ततः ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2213,7 +2213,7 @@ Then, you know, is Karna, and then Salya. Then comes the immersion in the lake, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सारस्वतं ततः पर्व  
-तीर्थवंशानुकीर्तनम्।  
+तीर्थ-वंशानुकीर्तनम्।  
 अत ऊर्ध्वं सुबीभत्सं  
 पर्व सौप्तिकमुच्यते ॥ ७२ ॥
 </details>
@@ -2382,7 +2382,7 @@ Then comes 'Santi', then 'Rajadharmanusasana', then 'Apaddharma', then 'Mokshadh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुकप्रश्नाभिगमनं  
-ब्रह्मप्रश्नानुशासनम् ।  
+ब्रह्म-प्रश्नानुशासनम् ।  
 प्रादुर्भावश्च दुर्वासः  
 संवादश्चैव मायया ॥ ७७ ॥
 </details>
@@ -2757,7 +2757,7 @@ The Paushya parva treats of the greatness of Utanka, and the Pauloma, of the son
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षीरोद-मथनं चैव  
-जन्मोच्चैःश्रवसस्तथा ।  
+जन्मोच्चैःश्रवसस् तथा ।  
 यजतः सर्पसत्रेण  
 राज्ञः पारीक्षितस्य च ॥ ९१ ॥  
 **कथेयम् अभिनिर्वृत्ता**  
@@ -3438,7 +3438,7 @@ This parva then describes Arjuna's meeting on the way with Ulupi, the daughter o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **द्रौपद्यास् तनयानां** च  
-सम्भवोऽनुप्रकीर्तितः ।  
+सम्भवो ऽनुप्रकीर्तितः ।  
 विहारार्थं च गतयोः  
 कृष्णयोर् यमुनाम् अनु ॥ १२७ ॥  
 सम्प्राप्तिश् **चक्रधनुषोः**  
@@ -3848,11 +3848,11 @@ These constitute what has been called by the great Vyasa the Sabha Parva. This p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धौम्योपदेशात् तिग्मांशुप्रसादादन्नसम्भवः ।  
-हितं च ब्रुवतः क्षत्तुः परित्यागोऽम्बिकासुतात् ॥ १४५ ॥  
+धौम्योपदेशात् तिग्मांशु-प्रसादाद् अन्न-सम्भवः ।  
+हितं च ब्रुवतः क्षत्तुः परित्यागो ऽम्बिकासुतात् ॥ १४५ ॥  
 त्यक्तस्य पाण्डुपुत्राणां समीपगमनं तथा।  
 पुनरागमनं चैव धृतराष्ट्रस्य शासनात् ॥ १४६ ॥  
-कर्णप्रोत्साहनाच्चैव धार्तराष्ट्रस्य दुर्मतेः ।  
+कर्ण-प्रोत्साहनाच्चैव धार्तराष्ट्रस्य दुर्मतेः ।  
 वनस्थान् पाण्डवान् हन्तुं मन्त्रों दुर्योधनस्य च ॥ १४७ ॥
 </details>
 
@@ -4021,7 +4021,7 @@ the coming of Vyasa to the Pandavas and his endowing Yudhishthira with the power
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा सौभवधाख्यानमत्रैवोक्तं महर्षिणा ।  
+तथा सौभवधा-ख्यानमत्रैवोक्तं महर्षिणा ।  
 सुभद्रायाः सपुत्रायाः कृष्णेन द्वारकां पुरीम् ॥ १५३ ॥  
 नयनं द्रौपदेयानां धृष्टद्युम्नेन चैव ह।  
 प्रवेशः पाण्डवेयानां रम्ये द्वैतवने ततः ॥ १५४ ॥
@@ -4122,7 +4122,7 @@ Here occurs the holy and highly pathetic story of Nala illustrating the patience
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महादेवेन युद्धं च किरातवपुषा सह।  
-दर्शनं लोकपालानामस्त्रप्राप्तिस्तथैव च ॥ १५८ ॥
+दर्शनं लोक-पालानाम् अस्त्र-प्राप्तिस् तथैव च ॥ १५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4151,7 +4151,7 @@ Then the acquirement by Yudhishthira of the mysteries of dice from the same grea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महेन्द्रलोकगमनमस्त्रार्थे च किरीटिनः ।  
+महेन्द्र-लोक-गमनम् अस्त्रार्थे च किरीटिनः ।  
 यत्र चिन्ता समुत्पन्ना धृतराष्ट्रस्य भूयसी ॥ १५९ ॥
 </details>
 
@@ -4176,7 +4176,7 @@ Here is the deprivation of Karna of his ear-rings by Indra.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दर्शनं बृहदश्वस्य महर्षेर्भावितात्मनः ।  
+दर्शनं बृहदश्वस्य महर्षेर् भावितात्मनः ।  
 युधिष्ठिरस्य चार्तस्य व्यसनं परिदेवनम् ॥ १६० ॥
 </details>
 
@@ -4232,7 +4232,7 @@ Here is the deprivation of Karna of his ear-rings by Indra.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथाक्षहृदयप्राप्तिस्तस्मादेव महर्षितः ।  
+तथाक्ष-हृदय-प्राप्तिस् तस्माद् एव महर्षितः ।  
 लोमशस्यागमस्तत्र स्वर्गात् पाण्डुसुतान् प्रति ॥ १६२ ॥  
 वनवासगतानां च पाण्डवानां महात्मनाम्।  
 स्वर्गे प्रवृत्तिराख्याता लोमशेनार्जुनस्य वै ॥ १६३ ॥
@@ -4266,7 +4266,7 @@ Here is the deprivation of Karna of his ear-rings by Indra.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संदेशादर्जुनस्यात्र तीर्थाभिगमनक्रिया ।  
+संदेशाद् अर्जुनस्यात्र तीर्थाभिगमनक्रिया ।  
 तीर्थानां च फलप्राप्तिः पुण्यत्वं चापि कीर्तितम् ॥ १६४ ॥
 </details>
 
@@ -4316,7 +4316,7 @@ Here also is recited the sacrificial magnificence of Gaya;
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आगस्त्यमपि चाख्यानं यत्र वातापिभक्षणम्।  
-लोपामुद्राभिगमनमपत्यार्थमृषेस्तथा ॥ १६७ ॥
+लोपामुद्राभिगमनमपत्यार्थमृषेस् तथा ॥ १६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4449,7 +4449,7 @@ Then the story of Rishyasringa who adopted Brahmacharya mode of life from his ve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताभ्यां च यत्र स मुनिर्यौवनं प्रतिपादितः।  
-मान्धातुश्चाप्युपाख्यानं राज्ञोऽत्रैव प्रकीर्तितम् ॥ १७१ ॥
+मान्धातुश् चाप्युपाख्यानं राज्ञोऽत्रैव प्रकीर्तितम् ॥ १७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4498,7 +4498,7 @@ Then the story of Rishyasringa who adopted Brahmacharya mode of life from his ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः श्येनकपोतीयमुपाख्यानमनुत्तमम् ।  
+ततः श्येन कपोतीयम् उपाख्यानम् अनुत्तमम् ।  
 इन्द्राग्नी यत्र धर्मस्य जिज्ञासार्थं शिबिं नृपम् ॥ १७३ ॥
 </details>
 
@@ -4535,7 +4535,7 @@ Then the story of Rishyasringa who adopted Brahmacharya mode of life from his ve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अष्टावक्रीयमत्रैव विवादो यत्र बन्दिना।  
-अष्टावक्रस्य विप्रर्षेर्जनकस्याध्वरेऽभवत् ॥ १७४ ॥  
+अष्टावक्रस्य विप्रर्षेर् जनकस्याध्वरे ऽभवत् ॥ १७४ ॥  
 नैयायिकानां मुख्येन वरुणस्यात्मजेन च।  
 पराजितो यत्र बन्दी विवादेन महात्मना ॥ १७५ ॥  
 विजित्य सागरं प्राप्तं पितरं लब्धवानृषिः।  
@@ -4586,7 +4586,7 @@ Then the story of Yavakrita, and then that of the great Raivya: then the departu
 
 नियुक्तो भीमसेनश्च द्रौपद्या गन्धमादने।  
 व्रजन् पथि महाबाहुर्दृष्टवान् पवनात्मजम् ॥ १७७ ॥  
-कदलीखण्डमध्यस्थं हनूमन्तं महाबलम् ।  
+कदली-खण्ड-मध्यस्थं हनूमन्तं महाबलम् ।  
 यत्र सौगन्धिकार्थेऽसौ नलिनीं तामधर्षयत् ॥ १७८ ॥
 </details>
 
@@ -4629,7 +4629,7 @@ Then the story of Yavakrita, and then that of the great Raivya: then the departu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्रास्य युद्धमभवत् सुमहद् राक्षसैः सह।  
-यक्षैश्चैव महावीर्यैर्मणिमत्प्रमुखैस्तथा ॥ १७९ ॥
+यक्षैश्चैव महा-वीर्यैर् मणिमत्-प्रमुखैस् तथा ॥ १७९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4649,7 +4649,7 @@ Then the story of Yavakrita, and then that of the great Raivya: then the departu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जटासुरस्य च वधो राक्षसस्य वृकोदरात्।  
-वृषपर्वणश्च राजर्षेस्ततोऽभिगमनं स्मृतम् ॥ १८० ॥  
+वृषपर्वणश्च राजर्षेस्ततो ऽभिगमनं स्मृतम् ॥ १८० ॥  
 आर्ष्टिषेणाश्रमे चैषां गमनं वास एव च।  
 प्रोत्साहनं च पाञ्चाल्या भीमस्यात्र महात्मनः ॥ १८१ ॥  
 कैलासारोहणं प्रोक्तं यत्र यक्षैर्बलोत्कटैः।  
@@ -4736,10 +4736,10 @@ Bhima's meeting on his way, in a grove of bananas, with Hanuman, the son of Pava
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निवातकवचैर्घोरैर्दानवैः सुरशत्रुभिः ।  
+निवातक-वचैर् घोरैर् दानवैः सुरशत्रुभिः ।  
 पौलोमैः कालकेयैश्च यत्र युद्धं किरीटिनः ॥ १८५ ॥  
 वधश्चैषां समाख्यातों राज्ञस्तेनैव धीमता।  
-अस्त्रसंदर्शनारम्भो धर्मराजस्य संनिधौ ॥ १८६ ॥
+अस्त्र-संदर्शनारम्भो धर्मराजस्य संनिधौ ॥ १८६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4855,7 +4855,7 @@ the seizure of Bhima in the forest by a mighty serpent huge as the mountain; his
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रस्थांश्च पुनर्द्रष्टुं पाण्डवान् पुरुषर्षभान्।  
-वासुदेवस्यागमनमत्रैव परिकीर्तितम् ॥ १९० ॥
+वासुदेवस्यागमनम् अत्रैव परिकीर्तितम् ॥ १९० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4880,7 +4880,7 @@ the seizure of Bhima in the forest by a mighty serpent huge as the mountain; his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मार्कण्डेयसमास्यायामुपाख्यानानि सर्वशः ।  
+मार्कण्डेय-समास्यायामुपाख्यानानि सर्वशः ।  
 पृथोर्वैन्यस्य यत्रोक्तमाख्यानं परमर्षिणा ॥ १९१ ॥
 </details>
 
@@ -4905,8 +4905,8 @@ the seizure of Bhima in the forest by a mighty serpent huge as the mountain; his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संवादश्च सरस्वत्यास्तार्क्ष्यर्षेः सुमहात्मनः ।  
-मत्स्योपाख्यानमत्रैव प्रोच्यते तदनन्तरम् ॥ १९२ ॥
+संवादश्च सरस्वत्यास् तार्क्ष्यर्षेः सुमहात्मनः ।  
+मत्स्योपाख्यानम् अत्रैव प्रोच्यते तदनन्तरम् ॥ १९२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4931,7 +4931,7 @@ Here is described the reappearance of Vasudeva to see the mighty sons of Pandu; 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मार्कण्डेयसमास्या च पुराणं परिकीर्त्यते।  
-ऐन्द्रद्युम्नमुपाख्यानं धौन्धुमारं तथैव च ॥ १९३ ॥
+ऐन्द्रद्युम्नम् उपाख्यानं धौन्धुमारं तथैव च ॥ १९३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4966,7 +4966,7 @@ After these, is the story of Matsya; other old stories recited by Markandeya; th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पतिव्रतायाश्चाख्यानं तथैवाङ्गिरसं स्मृतम् ।  
+पतिव्रतायाश् चाख्यानं तथैवाङ्गिरसं स्मृतम् ।  
 द्रौपद्याः कीर्तितश्चात्र संवादः सत्यभामया ॥ १९४ ॥
 </details>
 
@@ -5017,7 +5017,7 @@ then the re-entry of the Pandavas into the Kamyaka forest, here also is the long
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ह्रियमाणस्तु मन्दात्मा मोक्षितोऽसौ किरीटिना।  
-धर्मराजस्य चात्रैव मृगस्वप्ननिदर्शनम् ॥ १९६ ॥
+धर्मराजस्य चात्रैव मृग-स्वप्न-निदर्शनम् ॥ १९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5048,7 +5048,7 @@ then the re-entry of the Pandavas into the Kamyaka forest, here also is the long
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काम्यके काननश्रेष्ठे पुनर्गमनमुच्यते ।  
-व्रीहिद्रौणिकमाख्यानमत्रैव बहुविस्तरम् ॥ १९७ ॥
+व्रीहि-द्रौणिकमाख्यानम् अत्रैव बहुविस्तरम् ॥ १९७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5072,8 +5072,8 @@ then the re-entry of the Pandavas into the Kamyaka forest, here also is the long
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्वाससोऽप्युपाख्यानमत्रैव परिकीर्तितम् ।  
-जयद्रथेनापहारो द्रौपद्याश्चाश्रमान्तरात् ॥ १९८ ॥
+दुर्वाससोऽप्युपाख्यानम् अत्रैव परिकीर्तितम् ।  
+जयद्रथेनापहारो द्रौपद्याश् चाश्रमान्तरात् ॥ १९८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5127,7 +5127,7 @@ Here also is recited the story of Durvasa; then the abduction by Jayadratha of D
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रामायणमुपाख्यानमत्रैव बहुविस्तरम् ।  
+रामायणम् उपाख्यानम् अत्रैव बहुविस्तरम् ।  
 यत्र रामेण विक्रम्य निहतो रावणो युधि ॥ २०० ॥
 </details>
 
@@ -5157,7 +5157,7 @@ Here is the long history of Rama in which is shown how Rama by his prowess slew 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सावित्र्याश्चाप्युपाख्यानमत्रैव परिकीर्तितम् ।  
+सावित्र्याश्चाप्युपाख्यानम् अत्रैव परिकीर्तितम् ।  
 कर्णस्य परिमोक्षोऽत्र कुण्डलाभ्यां पुरन्दरात् ॥ २०१ ॥
 </details>
 
@@ -5187,7 +5187,7 @@ Here also is narrated the story of Savitri; then Karna's deprivation by Indra of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्रास्य शक्तिं तुष्टोऽसावदादेकवधाय च।  
+यत्रास्य शक्तिं तुष्टो ऽसावदाद् एकवधाय च।  
 आरणेयमुपाख्यानं यत्र धर्मोऽन्वशात् सुतम् ॥ २०२ ॥
 </details>
 
@@ -5252,7 +5252,7 @@ These are all included in the third Parva called Aranyaka, consisting of two hun
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकादशसहस्राणि श्लोकानां षट् शतानि च।  
-चतुःषष्टिस्तथाश्लोकाः पर्वण्यस्मिन् प्रकीर्तिताः ॥ २०५ ॥
+चतुः-षष्टिस् तथा श्लोकाः पर्वण्यस्मिन् प्रकीर्तिताः ॥ २०५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5526,7 +5526,7 @@ These are the contents of the extensive fourth Parva--the Virata. The great Rish
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपप्लव्ये निविष्टेषु पाण्डवेषु जिगीषया।  
-दुर्योधनोऽर्जुनश्चैव वासुदेवमुपस्थितौ ॥ २१८ ॥
+दुर्योधनो ऽर्जुनश्चैव वासुदेवमुपस्थितौ ॥ २१८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5733,7 +5733,7 @@ Here hath been described the sleeplessness of Dhritarashtra from anxiety upon he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा सनत्सुजातेन यत्राध्यात्ममनुत्तमम् ।  
+तथा सनत्सुजातेन यत्राध्यात्मम् अनुत्तमम् ।  
 मनस्तापान्वितो राजा श्रावितः शोकलालसः ॥ २२९ ॥
 </details>
 
@@ -5954,7 +5954,7 @@ Then the exhibition by Krishna, before the assembled Rajas, of his Yoga powers u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आगम्य ह्यस्तिनपुरादुपप्लव्यमरिन्दमः ।  
+आगम्य ह्यस्तिनपुराद् उपप्लव्यम् अरिन्दमः ।  
 पाण्डवानां यथावृत्तं सर्वमाख्यातवान् हरिः ॥ २३७ ॥
 </details>
 
@@ -6083,7 +6083,7 @@ Then comes the march from Hastinapura, for battle, of foot-soldiers, horses, cha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथातिरथसंख्यानमम्बोपाख्यानमेव च ।  
+रथातिरथ-संख्यानम् अम्बोपाख्यानम् एव च ।  
 एतत् सुबहुवृत्तान्तं पञ्चमं पर्व भारते ॥ २४१ ॥
 </details>
 
@@ -6108,11 +6108,11 @@ Then comes the march from Hastinapura, for battle, of foot-soldiers, horses, cha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उद्योगपर्व निर्दिष्टं संधिविग्रहमिश्रितम् ।  
+उद्योगपर्व निर्दिष्टं संधि-विग्रह-मिश्रितम् ।  
 अध्यायानां शतं प्रोक्तं षडशीतिर्महर्षिणा ॥ २४२ ॥  
 श्लोकानां षट्‌सहस्राणि तावन्त्येव शतानि च।  
 श्लोकाश्च नवतिः प्रोक्तास्तथैवाष्टौ महात्मना ॥ २४३ ॥  
-व्यासेनोदारमतिना पर्वण्यस्मिंस्तपोधनाः ।
+व्यासेनोदारमतिना पर्वण्यस्मिंस्त-पोधनाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6148,11 +6148,11 @@ Then comes the march from Hastinapura, for battle, of foot-soldiers, horses, cha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः परं विचित्रार्थं भीष्मपर्व प्रचक्षते ॥ २४४ ॥  
-जम्बूखण्डविनिर्माणं यत्रोक्तं संजयेन ह।  
+जम्बू-खण्ड-विनिर्माणं यत्रोक्तं संजयेन ह।  
 यत्र यौधिष्ठिरं सैन्यं विषादमगमत् परम् ॥ २४५ ॥  
 यत्र युद्धमभूद् घोरं दशाहानि सुदारुणम्।  
 कश्मलं यत्र पार्थस्य वासुदेवो महामतिः ॥ २४६ ॥  
-मोहजं नाशयामास हेतुभिर्मोक्षदर्शिभिः ।  
+मोहजं नाशयामास हेतुभिर् मोक्ष-दर्शिभिः ।  
 समीक्ष्याधोक्षजः क्षिप्रं युधिष्ठिरहिते रतः ॥ २४७ ॥  
 रथादाप्लुत्य वेगेन स्वयं कृष्ण उदारधीः।  
 प्रतोदपाणिराधावद् भीष्मं हन्तु व्यपेतभीः ॥ २४८ ॥
@@ -6316,7 +6316,7 @@ The number of slokas is five thousand, eight hundred and eighty-four as told by 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रोणपर्व ततश्चित्रं बहुवृत्तान्तमुच्यते ।  
-सैनापत्येऽभिषिक्तोऽथ यत्राचार्यः प्रतापवान् ॥ २५४ ॥
+सैनापत्ये ऽभिषिक्तोऽथ यत्राचार्यः प्रतापवान् ॥ २५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6542,7 +6542,7 @@ The number of slokas is five thousand, eight hundred and eighty-four as told by 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आग्नेयं कीर्त्यते यत्र रुद्रमाहात्म्यमुत्तमम्।  
+आग्नेयं कीर्त्यते यत्र रुद्र-माहात्म्यम् उत्तमम्।  
 व्यासस्य चाप्यागमनं माहात्म्यं कृष्णपार्थयोः ॥ २६६ ॥
 </details>
 
@@ -6572,7 +6572,7 @@ Then the glory of Rudra in connection with the burning (of the three cities). Th
 द्रोणपर्वणि ये शूरा निर्दिष्टाः पुरुषर्षभाः।  
 अत्राध्यायशतं प्रोक्तं तथाध्यायाश्च सप्ततिः ॥ २६८ ॥  
 अष्टौ श्लोकसहस्राणि तथा नव शतानि च।  
-श्लोका नव तथैवात्र संख्यातास्तत्त्वदर्शिना ॥ २६९ ॥  
+श्लोका नव तथैवात्र संख्यातास् तत्त्व-दर्शिना ॥ २६९ ॥  
 पाराशर्येण मुनिना संचिन्त्य द्रोणपर्वणि।
 </details>
 
@@ -6655,7 +6655,7 @@ In this is narrated the appointment of the wise king of Madra as (Karna's) chari
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रयागे परुषश्चात्र संवादः कर्णशल्ययोः।  
-हंसकाकीयमाख्यानं तत्रैवाक्षेपसंहितम् ॥ २७२ ॥
+हंसकाकीयमाख्यानं तत्रैवाक्षेप-संहितम् ॥ २७२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6889,7 +6889,7 @@ The number of sections in this is sixty-nine and the number of slokas is four th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हतप्रवीरे सैन्ये तु नेता मद्रेश्वरोऽभवत्।  
-यत्र कौमारमाख्यानमभिषेकस्य कर्म च ॥ २८० ॥
+यत्र कौमारम् आख्यानम् अभिषेकस्य कर्म च ॥ २८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6910,7 +6910,7 @@ The number of sections in this is sixty-nine and the number of slokas is four th
 
 वृत्तानि रथयुद्धानि कीर्त्यन्ते यत्र भागशः।  
 विनाशः कुरुमुख्यानां शल्यपर्वणि कीर्त्यते ॥ २८१ ॥  
-शल्यस्य निधनं चात्र धर्मराजान्महात्मनः।  
+शल्यस्य निधनं चात्र धर्म-राजान् महात्मनः।  
 शकुनेश्च वधोऽत्रैव सहदेवेन संयुगे ॥ २८२ ॥
 </details>
 
@@ -6969,8 +6969,8 @@ After all the great warriors had been slain, the king of Madra became the leader
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवृत्तिस्तत्र चाख्याता यत्र भीमस्य लुब्धकैः।  
-क्षेपयुक्तैर्वचोभिश्च धर्मराजस्य धीमतः ॥ २८४ ॥  
-ह्रदात् समुत्थितो यत्र धार्तराष्ट्रोऽत्यमर्षणः।  
+क्षेप-युक्तैर् वचोभिश्च धर्मराजस्य धीमतः ॥ २८४ ॥  
+ह्रदात् समुत्थितो यत्र धार्तराष्ट्रो ऽत्यमर्षणः।  
 भीमेन गदया युद्धं यत्रासी कृतवान् सह ॥ २८५ ॥
 </details>
 
@@ -7040,7 +7040,7 @@ After all the great warriors had been slain, the king of Madra became the leader
 
 दुर्योधनस्य राज्ञोऽथ यत्र भीमेन संयुगे ॥ २८७ ॥  
 ऊरू भरनी प्रसह्याजौ गदया भीमवेगया।  
-नवमं पर्व निर्दिष्टमेतदद्भुतमर्थवत् ॥ २८८ ॥
+नवमं पर्व निर्दिष्टम् एतद् अद्भुतम् अर्थवत् ॥ २८८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7165,7 +7165,7 @@ In this the number of sections is fifty-nine and the number of slokas composed b
 
 समेत्य ददृशुर्भूमौ पतितं रणमूर्धनि।  
 प्रतिजज्ञे दृढक्रोधो द्रौणिर्यत्र महारथः ॥ २९३ ॥  
-अहत्वा सर्वपञ्चालान् धृष्टद्युम्नपुरोगमान् ।  
+अहत्वा सर्वपञ्चालान् धृष्टद्युम्न-पुरोगमान् ।  
 पाण्डवांश्च सहामात्यान् न विमोक्ष्यामि दंशनम् ॥ २९४ ॥
 </details>
 
@@ -7206,7 +7206,7 @@ In this the number of sections is fifty-nine and the number of slokas composed b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्रैवमुक्त्वा राजानमपक्रम्य त्रयो रथाः।  
-सूर्यास्तमनवेलायामासेदुस्ते महद् बनम् ॥ २९५ ॥
+सूर्यास्तमन-वेलायामासेदुस् ते महद् बनम् ॥ २९५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7324,7 +7324,7 @@ And wending to the gate of the camp, he saw there a Rakshasa of frightful visage
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रसुप्तान् निशि विश्वस्तान्‌ धृष्टद्युम्नपुरोगमान्।  
+प्रसुप्तान् निशि विश्वस्तान्‌ धृष्टद्युम्न-पुरोगमान्।  
 पञ्चालान्‌ सपरीवारान् द्रौपदेयांश्च सर्वशः ॥ ३०० ॥  
 कृतवर्मणा च सहितः कृपेण च निजघ्निवान्।  
 यत्रामुच्यन्त ते पार्थाः पञ्च कृष्णबलाश्रयात् ॥ ३०१ ॥  
@@ -7408,7 +7408,7 @@ And then accompanied by Kritavarman and Kripa he slew all the sons of Draupadi, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनभयाद् यत्र दैवेनाभिप्रचोदितः ।  
-अपाण्डवायेति रुषा द्रौणिरस्त्रमवासृजत् ॥ ३०६ ॥
+अपाण्डवायेति रुषा द्रौणिरस्त्रम् अवासृजत् ॥ ३०६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7464,7 +7464,7 @@ And then accompanied by Kritavarman and Kripa he slew all the sons of Draupadi, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रौणेश्च द्रोहबुद्धित्वं वीक्ष्य पापात्मनस्तदा।  
-द्रौणिद्वैपायनादीनां शापाश्चान्योन्यकारिताः ॥ ३०८ ॥
+द्रौणिद्वैपायनादीनां शापाश् चान्योन्य-कारिताः ॥ ३०८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7493,7 +7493,7 @@ Seeing the wicked Aswatthaman's destructive intentions, Dwaipayana and Krishna p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मणिं तथा समादाय द्रोणपुत्रान्महारथात्।  
+मणिं तथा समादाय द्रोण-पुत्रान् महारथात्।  
 पाण्डवाः प्रददुर्हृष्टा द्रौपद्यै जितकाशिनः ॥ ३०९ ॥
 </details>
 
@@ -7530,7 +7530,7 @@ Pandava then deprived the mighty warrior-in-chariot Aswatthaman, of the jewel on
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतद् वै दशामं पर्व सौप्तिकं समुदाहृतम्।  
-अष्टादशास्मिन्नध्यायाः पर्वण्युक्ता महात्मना ॥ ३१० ॥
+अष्टादशास्मिन्न-ध्यायाः पर्वण्युक्ता महात्मना ॥ ३१० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7628,11 +7628,11 @@ In this Parva has been put together by the great Rishi the two Parvas called Sau
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रशोकाभिसंतप्तः प्रज्ञाचक्षुर्नराधिपः ।  
+पुत्रशोकाभिसंतप्तः प्रज्ञा-चक्षुर्नराधिपः ।  
 कृष्णोपनीतां यत्रासावायसीं प्रतिमां दृढाम् ॥ ३१३ ॥  
-भीमसेनद्रोहबुद्धिर्धृतराष्ट्रो बभञ्ज ह ।  
+भीम-सेन द्रोह-बुद्धिर् धृतराष्ट्रो बभञ्ज ह ।  
 तथा शोकाभितप्तस्य धृतराष्ट्रस्य धीमतः ॥ ३१४ ॥  
-संसारगहनं बुद्ध्या हेतुभिर्मोक्षदर्शनैः ।  
+संसारगहनं बुद्ध्या हेतुभिर् मोक्ष-दर्शनैः ।  
 विदुरेण च यत्रास्य राज्ञ आश्वासनं कृतम् ॥ ३१५ ॥
 </details>
 
@@ -7702,7 +7702,7 @@ Then hath been described the wending of the distressed Dhritarashtra accompanied
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विलापो वीरपत्नीनां यत्रातिकरुणः स्मृतः।  
-क्रोधावेशः प्रमोहश्च गान्धारीधृतराष्ट्रयोः ॥ ३१७ ॥
+क्रोधावेशः प्रमोहश्च गान्धारी-धृतराष्ट्रयोः ॥ ३१७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7726,7 +7726,7 @@ Then the wrath of Gandhari and Dhritarashtra and their loss of consciousness.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्र तान् क्षत्रियाः शूरान् संग्रामेष्वनिवर्तिनः।  
+यत्र तान् क्षत्रियाः शूरान् संग्रामेष्व् अनिवर्तिनः।  
 पुत्रान् भ्रातॄन् पितॄंश्चैव ददृशुर्निहतान् रणे ॥ ३१८ ॥
 </details>
 
@@ -7756,7 +7756,7 @@ Then the Kshatriya ladies saw those heroes,--their unreturning sons, brothers, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रपौत्रवधार्तायास्तथात्रैव प्रकीर्तिता ।  
+पुत्र-पौत्रवधार्तायास्तथात्रैव प्रकीर्तिता ।  
 गान्धार्याश्चापि कृष्णेन क्रोधोपशमनक्रिया ॥ ३१९ ॥
 </details>
 
@@ -7810,8 +7810,8 @@ Then the cremation of the bodies of the deceased Rajas with due rites by that mo
 गूढोत्पन्नस्य चाख्यानं कर्णस्य पृथयाऽऽत्मनः ॥ ३२१ ॥  
 सुतस्यैतदिह प्रोक्तं व्यासेन परमर्षिणा।  
 एतदेकादशं पर्व शोकवैक्लव्यकारणम् ॥ ३२२ ॥  
-प्रणीतं सज्जनमनोवैक्लव्याश्रुप्रवर्तकम् ।  
-सप्तविंशतिरध्यायाः पर्वण्यस्मिन् प्रकीर्तिताः ॥ ३२३ ॥  
+प्रणीतं सज्जनम् अनो-वैक्लव्याश्रु-प्रवर्तकम् ।  
+सप्तविंशतिर् अध्यायाः पर्वण्यस्मिन् प्रकीर्तिताः ॥ ३२३ ॥  
 श्लोकसप्तशती चापि पञ्चसप्ततिसंयुता ।  
 संख्यया भारताख्यानमुक्तं व्यासेन धीमता ॥ ३२४ ॥
 </details>
@@ -7889,9 +7889,9 @@ Then upon the presentation of water of the manes of the deceased princes having 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजभिर्वेदितव्यास्ते सम्यग्ज्ञानबुभुत्सुभिः ।  
+राजभिर्वेदितव्यास्ते सम्यग्-ज्ञान-बुभुत्सुभिः ।  
 आपद्धर्माश्च तत्रैव कालहेतुप्रदर्शिनः ॥ ३२७ ॥  
-यान् बुद्ध्वा पुरुषः सम्यक् सर्वज्ञत्वमवाप्नुयात्।  
+यान् बुद्ध्वा पुरुषः सम्यक् सर्वज्ञत्वम् अवाप्नुयात्।  
 मोक्षधर्माश्च कथिता विचित्रा बहुविस्तराः ॥ ३२८ ॥
 </details>
 
@@ -7929,8 +7929,8 @@ The mysteries also of final emancipation have been expatiated upon.
 अत्र पर्वणि विज्ञेयमध्यायानां शतत्रयम् ॥ ३२९ ॥  
 त्रिंशच्चैव तथाध्याया नव चैव तपोधनाः।  
 चतुर्दश सहस्राणि तथा सप्त शतानि च ॥ ३३० ॥  
-सप्त श्लोकास्तथैवात्र पञ्चविंशतिसंख्यया ।  
-अत ऊर्ध्वं च विज्ञेयमनुशासनमुत्तमम् ॥ ३३१ ॥
+सप्त श्लोकास्तथैवात्र पञ्चविंशति-संख्यया ।  
+अत ऊर्ध्वं च विज्ञेयम् अनुशासनम् उत्तमम् ॥ ३३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8029,7 +8029,7 @@ In this hath been described the ascension of Bhishma to Heaven.
 आचारविधियोगश्च सत्यस्य च परा गतिः ॥ ३३४ ॥  
 महाभाग्यं गवां चैव ब्राह्मणानां तथैव च।  
 रहस्यं चैव धर्माणां देशकालोपसंहितम् ॥ ३३५ ॥  
-एतत् सुबहुवृत्तान्तमुत्तमं चानुशासनम् ।  
+एतत् सुबहु-वृत्तान्तमुत्तमं चानुशासनम् ।  
 भीष्मस्यात्रैव सम्प्राप्तिः स्वर्गस्य परिकीर्तिता ॥ ३३६ ॥
 </details>
 
@@ -8114,8 +8114,8 @@ The number of slokas is eight thousand.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत् संवर्तमरुत्तीयं यत्राख्यानमनुत्तमम् ।  
-सुवर्णकोषसम्प्राप्तिर्जन्म चोक्तं परीक्षितः ॥ ३३९ ॥
+तत् संवर्तमरुत्तीयं यत्राख्यानम् अनुत्तमम् ।  
+सुवर्ण-कोष-सम्प्राप्तिर् जन्म चोक्तं परीक्षितः ॥ ३३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8156,10 +8156,10 @@ In this is the excellent story of Samvarta and Marutta. Then is described the di
 चित्राङ्गदायाः पुत्रेण पुत्रिकाया धनंजयः ॥ ३४१ ॥  
 संग्रामे बभ्रुवाहेण संशयं चात्र दर्शितः।  
 अश्वमेधे महायज्ञे नकुलाख्यानमेव च ॥ ३४२ ॥  
-इत्याश्वमेधिकं पर्व प्रोक्तमेतन्महाद्भुतम् ।  
+इत्याश्वमेधिकं पर्व प्रोक्तम् एतन्महाद्भुतम् ।  
 अध्यायानां शतं चैव त्रयोऽध्यायाश्च कीर्तिताः ॥ ३४३ ॥  
 त्रीणि श्लोकसहस्राणि तावन्त्येव शतानि च।  
-विंशतिश्च तथा श्लोकाः संख्यातास्तत्त्वदर्शिना ॥ ३४४ ॥
+विंशतिश्च तथा श्लोकाः संख्यातास् तत्त्व-दर्शिना ॥ ३४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8219,9 +8219,9 @@ Then is shown the great risk of Arjuna in his encounter with Vabhruvahana the so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्त्वाश्रमवासाख्यं पर्व पञ्चदशं स्मृतम्।  
+ततस् त्वाश्रम-वासाख्यं पर्व पञ्चदशं स्मृतम्।  
 यत्र राज्यं समुत्सृज्य गान्धार्या सहितो नृपः ॥ ३४५ ॥  
-धृतराष्ट्रोऽऽश्रमपदं विदुरश्च जगाम ह।  
+धृतराष्ट्रोऽऽश्रम-पदं विदुरश्च जगाम ह।  
 यं दृष्ट्वा प्रस्थितं साध्वी पृथाप्यनुययौ तदा ॥ ३४६ ॥  
 पुत्रराज्यं परित्यज्य गुरुशुश्रूषणे रता।
 </details>
@@ -8265,7 +8265,7 @@ In this, Dhritarashtra, abdicating the kingdom, and accompanied by Gandhari and 
 
 यत्र राजा हतान् पुत्रान् पौत्रानन्यांश्च पार्थिवान् ॥ ३४७ ॥  
 लोकान्तरगतान् वीरानपश्यत् पुनरागतान् ।  
-ऋषेः प्रसादात्‌ कृष्णस्य दृष्ट्वाश्चर्यमनुत्तमम् ॥ ३४८ ॥  
+ऋषेः प्रसादात्‌ कृष्णस्य दृष्ट्वाश्चर्यम् अनुत्तमम् ॥ ३४८ ॥  
 त्यक्त्वा शोकं सदारश्च सिद्धिं परमिकां गतः।  
 यत्र धर्मं समाश्रित्य विदुरः सुगतिं गतः ॥ ३४९ ॥  
 संजयश्च सहामात्यो विद्वान् गावल्गणिर्वशी।  
@@ -8337,9 +8337,9 @@ In this, Dhritarashtra, abdicating the kingdom, and accompanied by Gandhari and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्विचत्वारिंशदध्यायाः पर्वैतदभिसंख्यया ।  
+द्विचत्वारिंशद् अध्यायाः पर्वैतदभिसंख्यया ।  
 सहस्रमेकं श्लोकानां पञ्च श्लोकशतानि च ॥ ३५२ ॥  
-षडेव च तथा श्लोकाः संख्यातास्तत्त्वदर्शिना।  
+षडेव च तथा श्लोकाः संख्यातास् तत्त्व-दर्शिना।  
 अतः परं निबोधेदं मौसलं पर्व दारुणम् ॥ ३५३ ॥
 </details>
 
@@ -8374,7 +8374,7 @@ This is the very wonderful Parva called Asramvasika. The number of sections in t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्र ते पुरुषव्याघ्राः शस्त्रस्पर्शहता युधि।  
-ब्रह्मदण्डविनिष्पिष्टाः समीपे लवणाम्भसः ॥ ३५४ ॥
+ब्रह्म-दण्ड-विनिष्पिष्टाः समीपे लवणाम्भसः ॥ ३५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8400,7 +8400,7 @@ This is the very wonderful Parva called Asramvasika. The number of sections in t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आपाने पानकलिता दैवेनाभिप्रचोदिताः ।  
-एरकारूपिभिर्वज्रैर्निजघ्नुरितरेतरम् ॥ ३५५ ॥
+एरका-रूपिभिर् वज्रैर्निजघ्नुर् इतरेतरम् ॥ ३५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8579,9 +8579,9 @@ Then as he was journeying from Dwaraka with the women and children, the old and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वेषां चैव दिव्यानामस्त्राणामप्रसन्नताम् ।  
+सर्वेषां चैव दिव्यानाम् अस्त्राणाम् अप्रसन्नताम् ।  
 नाशं वृष्णिकलत्राणां प्रभावाणामनित्यताम् ॥ ३६१ ॥  
-दृष्ट्वा निर्वेदमापन्नो व्यासवाक्यप्रचोदितः ।  
+दृष्ट्वा निर्वेदमापन्नो व्यास-वाक्य-प्रचोदितः ।  
 धर्मराजं समासाद्य संन्यासं समरोचयत् ॥ ३६२ ॥
 </details>
 
@@ -8617,7 +8617,7 @@ Seeing all this, Arjuna became despondent and, pursuant to Vyasa's advice, went 
 
 इत्येतन्मौसलं पर्व षोडशं परिकीर्तितम्।  
 अध्यायाष्टौ समाख्याताः श्लोकानां च शतत्रयम् ॥ ३६३ ॥  
-श्लोकानां विंशतिश्चैव संख्यातास्तत्त्वदर्शिना ।  
+श्लोकानां विंशतिश्चैव संख्यातास् तत्त्व-दर्शिना ।  
 महाप्रस्थानिकं तस्मादूर्ध्वं सप्तदशं स्मृतम् ॥ ३६४ ॥
 </details>
 
@@ -8660,7 +8660,7 @@ This is the sixteenth Parva called Maushala The number of sections is eight and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्र राज्यं परित्यज्य पाण्डवाः पुरुषर्षभाः।  
-द्रौपद्या सहिता देव्या महाप्रस्थानमास्थिताः ॥ ३६५ ॥
+द्रौपद्या सहिता देव्या महा-प्रस्थानमास्थिताः ॥ ३६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8727,7 +8727,7 @@ This is the sixteenth Parva called Maushala The number of sections is eight and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्राध्यायास्त्रयः प्रोक्ताः श्लोकानां च शतत्रयम्।  
-विंशतिश्च तथा श्लोकाः संख्यातास्तत्त्वदर्शिना ॥ ३६९ ॥
+विंशतिश्च तथा श्लोकाः संख्यातास् तत्त्व-दर्शिना ॥ ३६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8842,7 +8842,7 @@ This is the eighteenth Parva as narrated by the illustrious Vyasa.
 अध्यायाः पञ्च संख्याताः पर्वण्यस्मिन्‌ महात्मना।  
 श्लोकानां द्वे शते चैव प्रसंख्याते तपोधनाः ॥ ३७७ ॥  
 नव श्लोकास्तथैवान्ये संख्याताः परमर्षिणा।  
-अष्टादशैवमेतानि पर्वाण्युक्तान्यशेषतः ॥ ३७८ ॥
+अष्टादशैवमेतानि पर्वाण्य् उक्तान्य-शेषतः ॥ ३७८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8915,7 +8915,7 @@ These are the contents of the section called Parva-sangraha.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अष्टादश समाजग्मुरक्षौहिण्यो युयुत्सया ।  
-तन्महादारुणं युद्धमहान्यष्टादशाभवत् ॥ ३८१ ॥
+तन्महादारुणं युद्ध-महान्य् अष्टादशाभवत् ॥ ३८१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9036,8 +9036,8 @@ Those who have listened to his history can never bear to listen to others, as, i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इतिहासोत्तमादस्माज्जायन्ते कविबुद्धयः ।  
-पञ्चभ्य इव भूतेभ्यो लोकसंविधयस्त्रयः ॥ ३८५ ॥
+इति हासोत्तमाद् अस्माज् जायन्ते कविबुद्धयः ।  
+पञ्चभ्य इव भूतेभ्यो लोक-संविधयस् त्रयः ॥ ३८५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9113,7 +9113,7 @@ O ye Brahman, as the four kinds of creatures (viviparous, oviparous, born of hot
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रियागुणानां सर्वेषामिदमाख्यानमाश्रयः ।  
+क्रियागुणानां सर्वेषाम् इदम् आख्यानम् आश्रयः ।  
 इन्द्रियाणां समस्तानां चित्रा इव मनःक्रियाः ॥ ३८७ ॥
 </details>
 
@@ -9168,8 +9168,8 @@ All poets cherish the Bharata even as servants desirous of preferment always att
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं कविवरैः सर्वैराख्यानमुपजीव्यते ।  
-उदयप्रेप्सुभिर्भृत्यैरभिजात इवेश्वरः ॥ ३८९ ॥  
+इदं कविवरैः सर्वैर् आख्यानम् उपजीव्यते ।  
+उदय-प्रेप्सुभिर् भृत्यैर् अभिजात इवेश्वरः ॥ ३८९ ॥  
 अस्य काव्यस्य कवयो न समर्था विशेषणे।  
 साधोरिव गृहस्थस्य शेषास्त्रय इवाश्रमाः ॥ ३९० ॥
 </details>
@@ -9212,7 +9212,7 @@ Even as the blessed domestic Asrama can never be surpassed by the three other As
 धर्मे मतिर्भवतु वः सततोत्थितानां  
 स ह्येक एव परलोकगतस्य बन्धुः।  
 अर्थाः स्त्रियश्च निपुणैरपि सेव्यमाना  
-नैवाप्तभावमुपयान्ति न च स्थिरत्वम् ॥ ३९१ ॥
+नैवाप्त-भावम् उपयान्ति न च स्थिरत्वम् ॥ ३९१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9243,10 +9243,10 @@ Even as the blessed domestic Asrama can never be surpassed by the three other As
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्वैपायनोष्ठपुटनिःसृतमप्रमेयं  
+द्वैपायनोष्ठ-पुट-निःसृतमप्रमेयं  
 पुण्यं पवित्रमथ पापहरं शिवं च।  
 यो भारतं समधिगच्छति वाच्यमानं  
-किं तस्य पुष्करजलैरभिषेचनेन ॥ ३९२ ॥
+किं तस्य पुष्कर-जलैर् अभिषेचनेन ॥ ३९२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -9283,7 +9283,7 @@ He that listeneth to it while it is being recited hath no need of a bath in the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदह्ना कुरुते पापं ब्राह्मणस्त्विन्द्रियैश्चरन्।  
+यदह्ना कुरुते पापं ब्राह्मणस्त्व् इन्द्रियैश्चरन्।  
 महाभारतमाख्याय संध्यां मुच्यति पश्चिमाम् ॥ ३९३ ॥
 </details>
 

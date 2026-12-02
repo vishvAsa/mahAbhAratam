@@ -85,7 +85,7 @@ Armed with weapons, all of them, O monarch, hung down their heads. Afflicted wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् दृष्ट्‌वा व्यथिताकारान् सैन्यानि तव भारत।  
-ऊर्ध्वमेव निरैक्षन्त दुःखत्रस्तान्यनेकशः ॥ ३ ॥
+ऊर्ध्वमेव निरैक्षन्त दुःख-त्रस्तान्य् अनेकशः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -169,7 +169,7 @@ Innumerable weapons, again, O Bharata, still retained in the grasp of the soldie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा तु स्तिमितं दृष्ट्‌वा गतसत्त्वमवस्थितम्।  
+तथा तु स्तिमितं दृष्ट्‌वा गत-सत्त्वम् अवस्थितम्।  
 बलं तव महाराज राजा दुर्योधनोऽब्रवीत् ॥ ६ ॥
 </details>
 
@@ -261,7 +261,7 @@ What can be strange then in this (viz., the death of Drona)? Fight ye with faces
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्यध्वं च महात्मानं कर्णं वैकर्तनं युधि।  
-प्रचरन्तं महेष्वासं दिव्यैरस्त्रैर्महाबलम् ॥ १० ॥
+प्रचरन्तं महेष्वासं दिव्यैरस्त्रैर् महा-बलम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ It is he who, uttering a loud roar, slew with his invincible dart the brave Ghat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य दुर्वारवीर्यस्य सत्यसंधस्य धीमतः।  
-बाह्वोर्द्रविणमक्षय्यमद्य द्रक्ष्यथ संयुगे ॥ १४ ॥
+बाह्वोर्द्रविणम् अक्षय्यम् अद्य द्रक्ष्यथ संयुगे ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

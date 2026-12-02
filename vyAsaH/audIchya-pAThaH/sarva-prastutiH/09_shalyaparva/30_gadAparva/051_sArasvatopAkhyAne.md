@@ -24,7 +24,7 @@ title_full = "051 सारस्वततीर्थकी महिमाक�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्रेजिवानुडुपती राजसूयेन भारत ।  
-तस्मिंस्तीर्थे महानासीत् संग्रामस्तारकामयः ॥ १ ॥
+तस्मिंस्तीर्थे महानासीत् संग्रामस्तार-कामयः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -78,7 +78,7 @@ Bathing in that tirtha and making many presents, the virtuous Bala of cleansed s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र द्वादशवार्षिक्यामनावृष्ट्‌यां द्विजोत्तमान् ।  
+तत्र द्वादश-वार्षिक्यामनावृष्ट्‌यां द्विजोत्तमान् ।  
 वेदानध्यापयामास पुरा सारस्वतो मुनिः ॥ ३ ॥
 </details>
 
@@ -116,7 +116,7 @@ Janamejaya said, "Why did the sage Sarasvata, O thou of ascetic merit, teach the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कथं द्वादशवार्षिक्यामनावृष्ट्‌यां द्विजोत्तमान् ।  
+कथं द्वादश-वार्षिक्यामनावृष्ट्‌यां द्विजोत्तमान् ।  
 ऋषीनध्यापयामास पुरा सारस्वतो मुनिः ॥ ४ ॥
 </details>
 
@@ -246,7 +246,7 @@ Thither where on the banks of the Sarasvati the high-souled sage was engaged in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तां दिव्यवपुषं दृष्ट्वा तस्यर्षेर्भावितात्मनः।  
+तां दिव्यवपुषं दृष्ट्वा तस्यर्षेर् भावितात्मनः।  
 रेतः स्कन्नं सरस्वत्यां तत् सा जग्राह निम्नगा ॥ ९ ॥
 </details>
 
@@ -381,7 +381,7 @@ Indeed, O bull among men, the River, beholding that seed, held it in her womb. I
 परिष्वज्य चिरं कालं तदा भरतसत्तम ॥ १६ ॥  
 सरस्वत्यै वरं प्रादात् प्रीयमाणो महामुनिः।  
 विश्वेदेवाः सपितरो गन्धर्वाप्सरसां गणाः ॥ १७ ॥  
-तृप्तिं यास्यन्ति सुभगे तर्प्यमाणास्तवाम्भसा।
+तृप्तिं यास्यन्ति सुभगे तर्प्यमाणास् तवाम्भसा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -489,7 +489,7 @@ Listen to them duly, O king! 'Thou hast taken thy rise, O highly blessed one, fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सारस्वत इति ख्यातो भविष्यति महातपाः।  
-एष द्वादशवार्षिक्यामनावृष्ट्‌यां द्विजर्षभान् ॥ २२ ॥  
+एष द्वादश-वार्षिक्यामनावृष्ट्‌यां द्विजर्षभान् ॥ २२ ॥  
 सारस्वतो महाभागे वेदानध्यापयिष्यति ।
 </details>
 
@@ -739,7 +739,7 @@ The chastiser of Paka had always been anxious on account of his energy.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यास्थिभिरथो शक्रः सम्प्रहृष्टमनास्तदा ।  
+तस्यास्थिभिरथो शक्रः सम्प्रहृष्टम् अनास् तदा ।  
 कारयामास दिव्यानि नानाप्रहरणानि च ॥ ३१ ॥  
 गदावज्राणि चक्राणि गुरून्‌ दण्डांश्च पुष्कलान्।
 </details>
@@ -901,7 +901,7 @@ During that drought extending for twelve years, the great rishis, for the sake o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यां द्वादशवार्षिक्यामनावृष्ट्‌यां महर्षयः ॥ ३७ ॥  
+तस्यां द्वादश-वार्षिक्यामनावृष्ट्‌यां महर्षयः ॥ ३७ ॥  
 वृत्त्यर्थं प्राद्रवन् राजन् क्षुधार्ताः सर्वतोदिशम्।
 </details>
 
@@ -959,7 +959,7 @@ Beholding them scattered in all directions, the sage Sarasvata also set his hear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न गन्तव्यमितः पुत्र तवाहारमहं सदा ॥ ३९ ॥  
-दास्यामि मत्स्यप्रवरानुष्यतामिह भारत ।
+दास्यामि मत्स्य-प्रवरानुष्यताम् इह भारत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1068,7 +1068,7 @@ Stay thou, therefore, even here!'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ कश्चिदृषिस्तेषां सारस्वतमुपेयिवान् ॥ ४३ ॥  
-कुर्वाणं संशितात्मानं स्वाध्यायमृषिसत्तमम् ।
+कुर्वाणं संशितात्मानं स्वाध्यायम् ऋषि-सत्तमम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1094,7 +1094,7 @@ Stay thou, therefore, even here!'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स गत्वाऽऽचष्ट तेभ्यश्च सारस्वतमतिप्रभम् ॥ ४४ ॥  
-स्वाध्यायममरप्रख्यं कुर्वाणं विजने वने।
+स्वाध्यायम् अमर-प्रख्यं कुर्वाणं विजने वने।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1122,7 +1122,7 @@ Stay thou, therefore, even here!'
 ततः सर्वे समाजग्मुस्तत्र राजन् महर्षयः ॥ ४५ ॥  
 सारस्वतं मुनिश्रेष्ठमिदमूचुः समागताः ।  
 अस्मानध्यापयस्वेति तानुवाच ततो मुनिः ॥ ४६ ॥  
-शिष्यत्वमुपगच्छध्वं विधिवद्धि ममेत्युत ।
+शिष्यत्वम् उपगच्छध्वं विधिवद्धि ममेत्युत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1236,7 +1236,7 @@ Stay thou, therefore, even here!'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षष्टिर्मुनिसहस्राणि शिष्यत्वं प्रतिपेदिरे ॥ ५१ ॥  
-सारस्वतस्य विप्रर्षेर्वेदस्वाध्यायकारणात् ।
+सारस्वतस्य विप्रर्षेर् वेद-स्वाध्याय-कारणात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

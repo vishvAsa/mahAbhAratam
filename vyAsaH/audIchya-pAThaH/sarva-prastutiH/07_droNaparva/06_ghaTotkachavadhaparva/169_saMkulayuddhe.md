@@ -53,8 +53,8 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतवैरौ तु तौ वीरावन्योन्यवधकाङ्क्षिणौ।  
-शरैः पूर्णायतोत्सृष्टैरन्योन्यमभिजघ्नतुः ॥ २ ॥
+कृतवैरौ तु तौ वीरावन्योन्यवध-काङ्क्षिणौ।  
+शरैः पूर्णायतोत्सृष्टैर् अन्योन्यम् अभिजघ्नतुः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -113,7 +113,7 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुक्मपुङ्खैरजिह्माग्रैः शरैश्छिन्नतनुच्छदौ ।  
+रुक्म-पुङ्खैर् अजिह्माग्रैः शरैश्छिन्नतनुच्छदौ ।  
 रुधिरौघपरिक्लिन्नौ व्यभ्राजेतां महामृधे ॥ ५ ॥  
 तपनीयनिभौ चित्रौ कल्पवृक्षाविव द्रुमौ।  
 किंशुकाविव चोत्फुल्लो प्रकाशेते रणाजिरे ॥ ६ ॥
@@ -690,7 +690,7 @@ Taking, then, another gold-decked bow that was new and strong, and drawing out o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य क्रुद्धः कृपो राजन् शक्तिं चिक्षेप दारुणाम् ॥ २८ ॥  
-स्वर्णदण्डामकुण्ठाग्रां कर्मारपरिमार्जिताम् ।
+स्वर्ण-दण्डामकुण्ठाग्रां कर्मारपरिमार्जिताम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -752,7 +752,7 @@ In consequence of the blazing lamps dropped by the combatants all around, the ea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथान्यद् धनुरादाय गौतमो रथिनां वरः ॥ ३० ॥  
-प्राच्छादयच्छितैर्बाणैर्महाराज शिखण्डिनम् ।
+प्राच्छादयच्-छितैर् बाणैर् महा-राज शिखण्डिनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -804,7 +804,7 @@ In consequence of the blazing lamps dropped by the combatants all around, the ea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सीदन्तं चैनमालोक्य कृपः शारद्वतो युधि ॥ ३२ ॥  
-आजघ्ने बहुभिर्बाणैर्जिघांसन्निव भारत ।
+आजघ्ने बहुभिर् बाणैर् जिघांसन्निव भारत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -860,7 +860,7 @@ With the fallen Angadas of the combatants, the earth looked resplendent, O king,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैव तव पुत्राश्च परिवव्रुर्द्विजोत्तमम् ॥ ३४ ॥  
+तथैव तव पुत्राश्च परिवव्रुर् द्विजोत्तमम् ॥ ३४ ॥  
 महत्या सेनया सार्धं ततो युद्धमवर्तत।
 </details>
 
@@ -891,7 +891,7 @@ Afflicted with the fear of Karna's son, the Panchalas fled away on all sides, li
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथानां च रणे राजन्नन्योन्यमभिधावताम् ॥ ३५ ॥  
+रथानां च रणे राजन्न् अन्योन्यम् अभिधावताम् ॥ ३५ ॥  
 बभूव तुमुलः शब्दो मेघानां गर्जतामिव।
 </details>
 
@@ -1155,7 +1155,7 @@ Having defeated in battle many heroes and all the mighty car-warriors among the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आदित्येन यथा व्याप्तं तमो लोके प्रणश्यति ॥ ४४ ॥  
-तथा नष्टं तमो घोरं दीपैर्दीप्तैरितस्ततः।
+तथा नष्टं तमो घोरं दीपैर् दीप्तैर् इतस् ततः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1244,7 +1244,7 @@ He then ascended the resplendent of Sutasoma.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् कोलाहले युद्धे वर्तमाने निशामुखे ॥ ४७ ॥  
-न किंचिद् विदुरात्मानमयमस्मीति भारत।
+न किंचिद् विदुरात्मानम् अयम् अस्मीति भारत।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

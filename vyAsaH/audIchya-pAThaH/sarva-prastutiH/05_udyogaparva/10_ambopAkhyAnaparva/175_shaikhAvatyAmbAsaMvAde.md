@@ -24,7 +24,7 @@ title_full = "175 अम्बाका शाल्वके यहाँ ज�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽहं समनुज्ञाप्य कालीं गन्धवतीं तदा।  
-मन्त्रिणश्चर्त्विजश्चैव तथैव च पुरोहितान् ॥ १ ॥  
+मन्त्रिणश् चर्त्विजश् चैव तथैव च पुरोहितान् ॥ १ ॥  
 समनुज्ञासिषं कन्यामम्बां ज्येष्ठां नराधिप।
 </details>
 
@@ -63,7 +63,7 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनुज्ञाता ययौ सा तु कन्या शाल्वपतेः पुरम् ॥ २ ॥  
-वृद्धैर्द्विजातिभिर्गुप्ता धात्र्या चानुगता तदा।  
+वृद्धैर् द्विजातिभिर् गुप्ता धात्र्या चानुगता तदा।  
 अतीत्य च तमध्वानमासाद्य नृपतिं तथा ॥ ३ ॥  
 सा तमासाद्य राजानं शाल्वं वचनमब्रवीत्।  
 आगताहं महाबाहो त्वामुद्दिश्य महामते ॥ ४ ॥
@@ -135,7 +135,7 @@ Therefore, O blessed one, go back thither unto Bhishma's presence.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तामब्रवीच्छाल्वपतिः स्मयन्निव विशाम्पते ।  
+ताम् अब्रवीच् छाल्वपतिः स्मयन्निव विशाम्पते ।  
 त्वयान्यपूर्वया नाहं भार्यार्थी वरवर्णिनि ॥ ५ ॥
 </details>
 
@@ -234,7 +234,7 @@ Indeed, when Bhishma, having vanquished the kings, took thee away, thou didst go
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अम्बा तमब्रवीद् राजन्ननङ्गशरपीडिता ।  
+अम्बा तमब्रवीद् राजन्ननङ्ग-शर-पीडिता ।  
 नैवं वद महीपाल नैतदेवं कथंचन ॥ १० ॥  
 नास्मि प्रीतिमती नीता भीष्मेणामित्रकर्शन।  
 बलान्नीतास्मि रुदती विद्राव्य पृथिवीपतीन् ॥ ११ ॥
@@ -404,7 +404,7 @@ O lord of the Salwas, I swear, O tiger among men, by touching my own head that I
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भजस्व मां विशालाक्ष स्वयं कन्यामुपस्थिताम्।  
-अनन्यपूर्वां राजेन्द्र त्वत्प्रसादाभिकङ्क्षणीम् ॥ १८ ॥
+अनन्यपूर्वां राजेन्द्र त्वत्-प्रसादाभिकङ्क्षणीम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -459,8 +459,8 @@ I tell thee the truth, O Salwa, truly swearing by my soul! Take me, O thou of la
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं बहुविधैर्वाक्यैर्याच्यमानस्तया नृपः ।  
-नाश्रद्दधच्छाल्वपतिः कन्यायां भरतर्षभ ॥ २० ॥
+एवं बहु-विधैर् वाक्यैर् याच्यमानस् तया नृपः ।  
+नाश्रद्दधच्छाल्व-पतिः कन्यायां भरतर्षभ ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -615,7 +615,7 @@ Go, go,--were the words that Salwa said unto her repeatedly.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निष्क्रामन्ती तु नगराच्चिन्तयामास दुःखिता।  
-पृथिव्यां नास्ति युवतिर्विषमस्थतरा मया ॥ २६ ॥
+पृथिव्यां नास्ति युवतिर्-विषम् अस्थतरा मया ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -639,7 +639,7 @@ _भीष्मजी कहते हैं—_ राजन्! नगरस�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बन्धुभिर्विप्रहीणास्मि शाल्वेन च निराकृता।  
+बन्धुभिर् विप्रहीणास्मि शाल्वेन च निराकृता।  
 न च शक्यं पुनर्गन्तुं मया वारणसाह्वयम् ॥ २७ ॥
 </details>
 
@@ -724,7 +724,7 @@ I cannot go back to the city named after an elephant, for I was permitted by Bhi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्येयं फलनिर्वृत्तिर्यदापन्नास्मि मूढवत् ॥ ३० ॥  
+तस्येयं फल-निर्वृत्तिर् यद् आपन्नास्मि मूढवत् ॥ ३० ॥  
 धिग् भीष्मं धिक् च मे मन्दं पितरं मूढचेतसम्।  
 येनाहं वीर्यशुल्केन पण्यस्त्रीव प्रचोदिता ॥ ३१ ॥
 </details>
@@ -760,7 +760,7 @@ Or, that foolish father of mine who made arrangements for my self-choice? Perhap
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धिङ्‌मां धिक् शाल्वराजानं धिग् धातारमथापि वा।  
-येषां दुर्नीतभावेन प्राप्तास्म्यापदमुत्तमाम् ॥ ३२ ॥
+येषां दुर्नीतभावेन प्राप्तास्म्या-पदम् उत्तमाम् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -912,7 +912,7 @@ And that lady of sweet smiles told those ascetics, O Bharata, all that had happe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तत्र महानासीद् ब्राह्मणः संशितव्रतः।  
-शैखावत्यस्तपोवृद्धः शास्त्रे चारण्यके गुरुः ॥ ३८ ॥
+शैखावत्यस् तपो-वृद्धः शास्त्रे चारण्यके गुरुः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -973,7 +973,7 @@ Endued with ascetic merit of a high order, he was a preceptor of the scriptures 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं गते तु किं भद्रे शक्यं कर्तुं तपस्विभिः।  
-आश्रमस्थैर्महाभागे तपोयुक्तैर्महात्मभिः ॥ ४० ॥
+आश्रमस्थैर्महाभागे तपो-युक्तैर् महात्मभिः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -998,7 +998,7 @@ I will practise the severest of ascetic austerities.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा त्वेनमब्रवीद् राजन् क्रियतां मदनुग्रहः।  
-प्राव्राज्यमहमिच्छामि तपस्तप्स्यामि दुश्चरम् ॥ ४१ ॥
+प्राव्राज्यम् अहम् इच्छामि तपस्तप्स्यामि दुश्चरम् ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1073,7 +1073,7 @@ I do not venture to go back to my relatives, ye ascetics, rejected and cheerless
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपदिष्टमिहेच्छामि तापस्यं वीतकल्मषाः ।  
-युष्माभिर्देवसंकाशैः कृपा भवतु वो मयि ॥ ४४ ॥
+युष्माभिर् देव-संकाशैः कृपा भवतु वो मयि ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

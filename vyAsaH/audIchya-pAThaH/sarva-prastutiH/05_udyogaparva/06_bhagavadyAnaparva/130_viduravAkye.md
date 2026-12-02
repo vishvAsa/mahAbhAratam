@@ -23,7 +23,7 @@ title_full = "130 दुर्योधनके षड्\u200cयन्त्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत् तु वाक्यमनादृत्य सोऽर्थवन्मातृभाषितम्।  
+तत् तु वाक्यमनादृत्य सो ऽर्थवन्मातृ-भाषितम्।  
 पुनः प्रतस्थे संरम्भात् सकाशमकृतात्मनाम् ॥ १ ॥
 </details>
 
@@ -69,7 +69,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनस्य कर्णस्य शकुनेः सौबलस्य च।  
-दुःशासनचतुर्थानामिदमासीद् विचेष्टितम् ॥ ३ ॥
+दुःशासन-चतुर्थानाम् इदमासीद् विचेष्टितम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -254,9 +254,9 @@ And Satyaki addressed Kritavarman, saying, 'Array the troops soon.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदर्थमभिनिष्क्रम्य हार्दिक्येन सहास्थितः ॥ १० ॥  
+तद् अर्थम् अभिनिष्क्रम्य हार्दिक्येन सहास्थितः ॥ १० ॥  
 अब्रवीत् कृतवर्माणं क्षिप्रं योजय वाहिनीम्।  
-व्यूढानीकः सभाद्वारमुपतिष्ठस्व दंशितः ॥ ११ ॥
+व्यूढानीकः सभाद् वारमुपतिष्ठस्व दंशितः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -342,7 +342,7 @@ And he (first) informed the high-souled Kesava and then Dhritarashtra, and then 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामेतमभिप्रायमाचचक्षे स्मयन्निव ।  
+तेषामेतमभिप्रायमाच-चक्षे स्मयन्निव ।  
 धर्मादर्थाच्च कामाच्च कर्म साधुविगर्हितम् ॥ १४ ॥  
 मन्दाः कर्तुमिहेच्छन्ति न चावाप्यं कथंचन।
 </details>
@@ -411,7 +411,7 @@ They will, however, never be able to actually achieve it.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इमं हि पुण्डरीकाक्षं जिघृक्षन्त्यल्पचेतसः ॥ १६ ॥  
+इमं हि पुण्डरीकाक्षं जिघृक्षन्त्य् अल्प-चेतसः ॥ १६ ॥  
 पटेनाग्निं प्रज्वलितं यथा बाला यथा जडाः।
 </details>
 
@@ -479,9 +479,9 @@ Hearing these words of Satyaki, Vidura, endued with great foresight, said these 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इमं हि पुण्डरीकाक्षमभिभूय प्रसह्य च ॥ १९ ॥  
+इमं हि पुण्डरीकाक्षम् अभिभूय प्रसह्य च ॥ १९ ॥  
 निग्रहीतुं किलेच्छन्ति सहिता वासवानुजम्।  
-इमं पुरुषशार्दूलमप्रधृष्यं दुरासदम् ॥ २० ॥  
+इमं पुरुष–शार्दूलमप्रधृष्यं दुरासदम् ॥ २० ॥  
 आसाद्य न भविष्यन्ति पतङ्गा इव पावकम्।
 </details>
 
@@ -525,7 +525,7 @@ Indeed, encountering this tiger among men, this invincible and irresistible one,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयमिच्छन्‌ हि तान्‌ सर्वान् युध्यमानाञ्जनार्दनः ॥ २१ ॥  
+अयमिच्छन्‌ हि तान्‌ सर्वान् युध्यमानाञ् जनार्दनः ॥ २१ ॥  
 सिंहो नागानिव क्रुद्धो गमयेद् यमसादनम्।
 </details>
 
@@ -562,7 +562,7 @@ If Janardana wisheth, he can send all of them, even if they fight in a body, unt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न त्वयं निन्दितं कर्म कुर्यात् पापं कथंचन ॥ २२ ॥  
-न च धर्मादपक्रामेदच्युतः पुरुषोत्तमः।
+न च धर्मादपक्रामेद-च्युतः पुरुषोत्तमः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -726,7 +726,7 @@ This best of persons, of unfading glory, will never deviate from virtue.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदुरेणैवमुक्ते तु केशवो वाक्यमब्रवीत् ॥ २३ ॥  
-धृतराष्ट्रमभिप्रेक्ष्य सुहृदां शृण्वतां मिथः।  
+धृतराष्ट्रम् अभिप्रेक्ष्य सुहृदां शृण्वतां मिथः।  
 राजन्नेते यदि क्रुद्धा मां निगृह्णीयुरोजसा ॥ २४ ॥  
 एते वा मामहं वैनाननुजानीहि पार्थिव।
 </details>
@@ -897,7 +897,7 @@ I will not, however, O Bharata, commit in thy presence, O great monarch, any suc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष दुर्योधनो राजन् यथेच्छति तथास्तु तत् ॥ २९ ॥  
-अहं तु सर्वांस्तनयाननुजानामि ते नृप।
+अहं तु सर्वांस् तनयान् अनुजानामि ते नृप।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -925,7 +925,7 @@ I will not, however, O Bharata, commit in thy presence, O great monarch, any suc
 एतच्छ्रुत्वा तु विदुरं धृतराष्ट्रोऽभ्यभाषत।  
 क्षिप्रमानय तं पापं राज्यलुब्धं सुयोधनम् ॥ ३० ॥  
 सहमित्रं सहामात्यं ससोदर्यं सहानुगम्।  
-शक्नुयां यदि पन्थानमवतारयितुं पुनः ॥ ३१ ॥
+शक्नुयां यदि पन्थानम् अवतारयितुं पुनः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1014,7 +1014,7 @@ King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नृशंस पापभूयिष्ठ क्षुद्रकर्मसहायवान् ।  
+नृशंस पापभूयिष्ठ क्षुद्र-कर्म-सहायवान् ।  
 पापैः सहायैः संहत्य पापं कर्म चिकीर्षसि ॥ ३४ ॥
 </details>
 
@@ -1060,7 +1060,7 @@ King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वमिमं पुण्डरीकाक्षमप्रधृष्यं दुरासदम् ।  
+त्वमिमं पुण्डरीकाक्षम् अप्रधृष्यं दुरासदम् ।  
 पापैः सहायैः संहत्य निग्रहीतुं किलेच्छसि ॥ ३६ ॥
 </details>
 
@@ -1105,7 +1105,7 @@ Of little understanding, thou, infamy of thy race, one like thee alone can seek 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवैर्मनुष्यैर्गन्धर्वैरसुरैरुरगैश्च यः ।  
+देवैर् मनुष्यैर् गन्धर्वैरसुरैर् उरगैश् च यः ।  
 न सोढुं समरे शक्यस्तं न बुद्ध्यसि केशवम् ॥ ३८ ॥
 </details>
 
@@ -1157,7 +1157,7 @@ Knowest thou not, that Kesava is incapable of being withstood in battle by gods 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्ते धृतराष्ट्रेण क्षत्तापि विदुरोऽब्रवीत्।  
-दुर्योधनमभिप्रेत्य धार्तराष्ट्रममर्षणम् ॥ ४० ॥
+दुर्योधनमभिप्रेत्य धार्तराष्ट्रम् अमर्षणम् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1272,7 +1272,7 @@ When Sauri went to Pragjyotisha, Naraka with all the Danavas succeeded not in se
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनेकयुगवर्षायुर्निहत्य नरकं मृधे ।  
+अनेक-युग-वर्षायुर्निहत्य नरकं मृधे ।  
 नीत्वा कन्यासहस्राणि उपयेमे यथाविधि ॥ ४४ ॥
 </details>
 
@@ -1359,7 +1359,7 @@ Seekest thou to seize that Kesava by force? While only a child, he slew Putana a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अरिष्टो धेनुकश्चैव चाणूरश्च महाबलः।  
-अश्वराजश्च निहतः कंसश्चारिष्टमाचरन् ॥ ४७ ॥
+अश्वराजश्च निहतः कंसश् चारिष्टम् आचरन् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1514,8 +1514,8 @@ Knowest thou not sinless Govinda, of terrible prowess and incapable of deteriora
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रधर्षयन् महाबाहुं कृष्णमक्लिष्टकारिणम् ।  
-पतङ्गोऽग्निमिवासाद्य सामात्यो न भविष्यसि ॥ ५३ ॥
+प्रधर्षयन् महाबाहुं कृष्णम् अक्लिष्टकारिणम् ।  
+पतङ्गो ऽग्निमिवासाद्य सामात्यो न भविष्यसि ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

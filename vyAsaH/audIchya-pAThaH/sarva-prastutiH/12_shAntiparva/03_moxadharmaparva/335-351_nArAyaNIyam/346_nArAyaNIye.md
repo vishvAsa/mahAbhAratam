@@ -114,7 +114,7 @@ In all sacrifices performed in honour of the Pitris, it is that Lord of the univ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वमप्यमितविक्रान्तः पाण्डवानां कुलोद्वहः ॥ ४ ॥  
+त्वम् अप्य् अमित-विक्रान्तः पाण्डवानां कुलोद्वहः ॥ ४ ॥  
 पावितात्माद्य संवृत्तः श्रुत्वेमामादितः कथाम्।
 </details>
 
@@ -228,7 +228,7 @@ In consequence of this incident, the sons, who had thus to communicate the Mantr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-य एष गुरुरस्माकमृषिर्गन्धवतीसुतः ॥ ८ ॥  
+य एष गुरुरस्माकमृषिर् गन्धवतीसुतः ॥ ८ ॥  
 तेनैतत् कथितं तात माहात्म्यं परमव्ययम्।  
 तस्माच्छ्रुतं मया चेदं कथितं च तवानघ ॥ ९ ॥
 </details>
@@ -350,7 +350,7 @@ Having first spread some blades of Kusa grass, the deities and the Pitris (who w
 
 धर्मान्‌ नानाविधांश्चैव को ब्रूयात्‌ तमृते प्रभुम् ॥ १३ ॥  
 वर्ततां ते महायज्ञो यथा संकल्पितस्त्वया।  
-संकल्पिताश्वमेधस्त्वं श्रुतधर्मश्च तत्त्वतः ॥ १४ ॥
+संकल्पिताश्वमेधस् त्वं श्रुतधर्मश्च तत्त्वतः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -407,7 +407,7 @@ _सूतपुत्र कहते हैं—_ शौनक! वैशम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारायणीयमाख्यानमेतत् ते कथितं मया।  
+नारायणीयम् आख्यानम् एतत् ते कथितं मया।  
 पृष्टेन शौनकाद्येह नैमिषारण्यवासिषु ॥ १६ ॥
 </details>
 
@@ -458,10 +458,10 @@ Even thus do I create the eternal Pitris. I am the father, the grandfather, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स हि परमगुरुर्जनभुवनपतिः  
+स हि परमगुरुर् जन-भुवन-पतिः  
 पृथुधरणिधरः श्रुतिविनयनिधिः ।  
-शमनियमनिधिर्द्विजपरमहित-  
-स्तव भवतु गतिर्हरिरमरहितः ॥ १८ ॥
+शम-नियम-निधिर् द्विज–पर-महित-  
+स्तव भवतु गतिर्हरिरम-रहितः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -493,7 +493,7 @@ By those rites He worshipped His own self, and having finished the worship, disa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असुरवधकरस्तपसां निधिः  
+असुर-वध-करस् तपसां निधिः  
 सुमहतां यशसां च भाजनम्।  
 मधुकैटभहा कृतधर्मविदां गतिदो-  
 ऽभयदो मखभागहरोऽस्तु शरणं स ते ॥ १९ ॥
@@ -517,7 +517,7 @@ By those rites He worshipped His own self, and having finished the worship, disa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिगुणो विगुणश्चतुरात्मधरः  
+त्रिगुणो विगुणश् चतुरात्म-धरः  
 पूर्तेष्टयोश्च फलभागहरः ।  
 विदधातु नित्यमजितोऽतिचलो  
 गतिमात्मगां सुकृतिनामृषीणाम् ॥ २० ॥
@@ -548,7 +548,7 @@ Hence have the Pitris come to be called by the name of Pinda. Even this is the f
 
 तं लोकसाक्षिणमजं पुरुषं पुराणं  
 रविवर्णमीश्वरं गतिं बहुशः ।  
-प्रणमध्वमेकमनसो यतः  
+प्रणमध्वम् एक-मनसो यतः  
 सलिलोद्भवोऽपि तमृषिं प्रणतः ॥ २१ ॥
 </details>
 
@@ -583,7 +583,7 @@ Unmoved by happiness or misery, His attitude towards all is equal.
 
 स हि लोकयोनिरमृतस्य पदं  
 सूक्ष्मं परायणमचलं हि पदम्।  
-तत्सांख्ययोगिभिरुदारवृतं  
+तत्-सांख्य-योगिभिर् उदार-वृतं  
 बुद्ध्या यतात्मभिरिदं सनातनम् ॥ २२ ॥
 </details>
 

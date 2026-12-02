@@ -91,7 +91,7 @@ This is well-known, O king, that the Kshatriyas should always have the assistanc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत उत्पत्स्यतेऽस्माकं कुले गोत्रविवर्धनः।  
-ऊर्वो नाम महातेजा ज्वलनार्कसमद्युतिः ॥ ४ ॥
+ऊर्वो नाम महातेजा ज्वलनार्कसमद्-युतिः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -341,7 +341,7 @@ Having obtained for wife the daughter of Gadhi and thy grand-daughter, O king th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तृतीये पुरुषे तुभ्यं ब्राह्मणत्वमुपैष्यति ॥ १४ ॥  
+तृतीये पुरुषे तुभ्यं ब्राह्मणत्वम् उपैष्यति ॥ १४ ॥  
 भविता त्वं च सम्बन्धी भृगूणां भावितात्मनाम्।
 </details>
 

@@ -108,7 +108,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पौरुषं कर्म दैवं च फल-वृत्ति-स्वभावतः ।  
-त्रयमेतत्पृथग्भूतमविवेकं तु केचन ॥ ५ ॥
+त्रयम् एतत् पृथग्-भूतम् अविवेकं तु केचन ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

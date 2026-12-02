@@ -60,7 +60,7 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बाह्यद्रव्यविमुक्तस्य शारीरेष्वनुगृध्यतः ।  
+बाह्य-द्रव्य-विमुक्तस्य शारीरेष्वनुगृध्यतः ।  
 यो धर्मो यत् सुखं वा स्याद् द्विषतां तत् तथास्तु नः॥२॥
 </details>
 
@@ -116,7 +116,7 @@ On the other hand, let that religious merit and that happiness which are his who
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्व्यक्षरस्तु भवेन्मृत्युस्त्र्यक्षरं ब्रह्म शाश्वतम्।  
+द्व्यक्षरस्तु भवेन्मृत्युस्त्र्य्-अक्षरं ब्रह्म शाश्वतम्।  
 ममेति च भवेन्मृत्युर्न ममेति च शाश्वतम् ॥ ४ ॥
 </details>
 
@@ -226,7 +226,7 @@ If this being, O Bharata, that is called Soul, be not ever subject to destructio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादेकान्तमुत्सृज्य पूर्वैः पूर्वतरैश्च यः।  
+तस्माद् एकान्तम् उत्सृज्य पूर्वैः पूर्वतरैश्च यः।  
 पन्था निषेवितः सद्भिः स निषेव्यो विजानता ॥ ८ ॥
 </details>
 
@@ -256,7 +256,7 @@ If, on the other hand, the soul and the body of a being are born or destroyed to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(स्वायम्भुवेन मनुना तथान्यैश्चक्रवर्तिभिः ।  
+(स्वायम्भुवेन मनुना तथान्यैश्चक्र-वर्तिभिः ।  
 यद्ययं ह्यधमः पन्थाः कस्मात् तैस्तैर्निषेवितः॥
 </details>
 
@@ -393,7 +393,7 @@ It behoveth thee, therefore, to forgive these incoherent utterances in sorrow of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवान् पिता भवान्‌ माता भवान् भ्राता भवान् गुरुः।  
-दुःखप्रलापानार्तस्य तन्मे त्वं क्षन्तुमर्हसि ॥ १२ ॥
+दुःख-प्रलापानार्तस्य तन्मे त्वं क्षन्तुमर्हसि ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

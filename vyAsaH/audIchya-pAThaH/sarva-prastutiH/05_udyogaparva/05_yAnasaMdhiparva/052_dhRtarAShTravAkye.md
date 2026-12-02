@@ -150,7 +150,7 @@ If those bulls among men, those heroes,--Drona and Karna,--those foremost of mig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समर्थो बलवान् पार्थो दृढधन्वा जितक्लमः।  
-भवेत् सुतुमुलं युद्धं सर्वशोऽप्यपराजयः ॥ ६ ॥
+भवेत् सुतुमुलं युद्धं सर्वशोऽप्य् अपराजयः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -268,7 +268,7 @@ Conversant with weapons and endued with heroism, all of them have earned great f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रयस्त्रिंशत् समाहूय खाण्डवेऽग्निमतर्पयत् ॥ १० ॥  
+त्रयस्त्रिंशत् समाहूय खाण्डवे ऽग्निम् अतर्पयत् ॥ १० ॥  
 जिगाय च सुरान् सर्वान् नास्य विद्मः पराजयम्।
 </details>
 
@@ -524,7 +524,7 @@ Even now it seemeth to me that, struck with panic at the rattle of Savyasachin's
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा कक्षं महानग्निः प्रदहेत् सर्वतश्चरन्।  
-महार्चिरनिलोद्धूतस्तद्वद् धक्ष्यति मामकान् ॥ १८ ॥
+महार्चिर-निलोद्धूतस् तद्वद् धक्ष्यति मामकान् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

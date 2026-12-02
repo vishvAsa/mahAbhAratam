@@ -264,7 +264,7 @@ He who is engaged in devotion (by action) and is of pure soul, who hath conquere
 
 नैव किंचित् करोमीति युक्तो मन्येत तत्त्ववित्।  
 पश्यञ्शृण्वन् स्पृशञ्जिघ्रन्नश्नन्‌ गच्छन् स्वपञ्श्ववसन् ॥ ८ ॥  
-प्रलपन् विसृजन् गृह्णन्नुन्मिषन्निमिषन्नपि ।  
+प्रलपन् विसृजन् गृह्णन्न् उन्मिषन् निमिषन्न् अपि ।  
 इन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन् ॥ ९ ॥
 </details>
 
@@ -502,7 +502,7 @@ The Lord is not the cause of the capacity for action, or of the actions of men, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः।  
-तेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम् ॥ १६ ॥
+तेषामादित्यवज्-ज्ञानं प्रकाशयति तत्परम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -534,8 +534,8 @@ It is nature that engages (in action). The Lord receiveth no one's sin, nor also
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद्‌बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः ।  
-गच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः ॥ १७ ॥
+तद्‌बुद्धयस् तद् आत्मानस् तन्-निष्ठास् तत्-परायणाः ।  
+गच्छन्त्य-पुनरावृत्तिं ज्ञान-निर्धूत-कल्मषाः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -664,7 +664,7 @@ Even here has birth been conquered by them whose minds rest on equality; and sin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत् सुखम्।  
+बाह्य-स्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत् सुखम्।  
 स ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते ॥ २१ ॥
 </details>
 
@@ -778,8 +778,8 @@ He who findeth happiness within himself, (and) who sporteth within himself, he w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः ।  
-स योगी ब्रह्मनिर्वाणं ब्रह्मभूतोऽधिगच्छति ॥ २४ ॥
+योऽन्तः-सुखो ऽन्तरारामस्तथान्तर्-ज्योतिर् एव यः ।  
+स योगी ब्रह्मनिर्वाणं ब्रह्म-भूतो ऽधिगच्छति ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -813,7 +813,7 @@ He who findeth happiness within himself, (and) who sporteth within himself, he w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः ।  
+लभन्ते ब्रह्म-निर्वाणम् ऋषयः क्षीणकल्मषाः ।  
 छिन्नद्वैधा यतात्मानः सर्वभूतहिते रताः ॥ २५ ॥
 </details>
 
@@ -889,9 +889,9 @@ Excluding (from his mind) all external objects of sense, directing the visual gl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्पर्शान्‌ कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः।  
+स्पर्शान्‌ कृत्वा बहिर्-बाह्यांश् चक्षुश्चैवान्तरे भ्रुवोः।  
 प्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ ॥ २७ ॥  
-यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः ।  
+यतेन्द्रिय-मनो-बुद्धिर् मुनिर् मोक्ष-परायणः ।  
 विगतेच्छाभयक्रोधो यः सदा मुक्त एव सः ॥ २८ ॥
 </details>
 

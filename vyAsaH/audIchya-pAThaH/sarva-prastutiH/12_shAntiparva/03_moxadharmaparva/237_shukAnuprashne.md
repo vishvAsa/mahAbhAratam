@@ -24,7 +24,7 @@ title_full = "237 सृष्टिके समस्त कार्यों
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ ज्ञानप्लवं धीरो गृहीत्वा शान्तिमात्मनः।  
-उन्मज्जंश्च निमज्जंश्च ज्ञानमेवाभिसंश्रयेत् ॥ १ ॥
+उन्मज्जंश्च निमज्जंश्च ज्ञानम् एवाभिसंश्रयेत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ _व्यासजीने कहा—_ जो यह समझता है 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये चैनं पक्षमाश्रित्य निवर्तन्त्यल्पमेधसः।  
+ये चैनं पक्षमाश्रित्य निवर्तन्त्य् अल्पमेधसः।  
 स्वभावं कारणं ज्ञात्वा न श्रेयः प्राप्नुवन्ति ते ॥ ५ ॥
 </details>
 
@@ -218,7 +218,7 @@ Do tell me what it is, so that by its aid, the two, viz., birth and death, may b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आक्रीडानां गृहाणां च गदानामगदस्य च।  
-प्रज्ञावन्तः प्रयोक्तारो ज्ञानवद्भिरनुष्ठिताः ॥ ८ ॥
+प्रज्ञावन्तः प्रयोक्तारो ज्ञानवद्भिर् अनुष्ठिताः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -283,7 +283,7 @@ Do tell me what it is, so that by its aid, the two, viz., birth and death, may b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूतानां जन्म सर्वेषां विविधानां चतुर्विधम्।  
-जरायुजाण्डजोद्भिज्जस्वेदजं चोपलक्षयेत् ॥ ११ ॥
+जरायुजाण्डजोद्भिज्-जस्वेदजं चोपलक्षयेत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -379,7 +379,7 @@ Of these, the former are superior to the latter.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पार्थिवानि द्वयान्याहुर्मध्यमान्यधमानि तु ।  
+पार्थिवानि द्वयान्याहुर् मध्यमान्यधमानि तु ।  
 मध्यमानि विशिष्टानि जातिधर्मोपधारणात् ॥ १५ ॥
 </details>
 
@@ -399,7 +399,7 @@ Of these, the former are superior to the latter.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मध्यमानि द्वयान्याहुर्धर्मज्ञानीतराणि च ।  
+मध्यमानि द्वयान्याहुर् धर्म-ज्ञानीतराणि च ।  
 धर्मज्ञानि विशिष्टानि कार्याकार्योपधारणात् ॥ १६ ॥
 </details>
 
@@ -426,7 +426,7 @@ Of these, the middling or intermediate are regarded as superior (to the former) 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मज्ञानि द्वयान्याहुर्वेदज्ञानीतराणि च ।  
+धर्मज्ञानि द्वयान्याहुर्वेद-ज्ञानीतराणि च ।  
 वेदज्ञानि विशिष्टानि वेदो ह्येषु प्रतिष्ठितः ॥ १७ ॥
 </details>
 
@@ -507,7 +507,7 @@ Those that are acquainted with the Vedas are said to be of two kinds, viz., thos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रवक्तॄणि द्वयान्याहुरात्मज्ञानीतराणि च ।  
+प्रवक्तॄणि द्वयान्याहुर् आत्म-ज्ञानीतराणि च ।  
 आत्मज्ञानि विशिष्टानि जन्माजन्मोपधारणात् ॥ २० ॥
 </details>
 
@@ -559,7 +559,7 @@ Such a man is versed also in the Vedas and earnestly devoted to the study of the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मज्ञानप्रतिष्ठं हि तं देवा ब्राह्मणं विदुः।  
+ब्रह्म-ज्ञान–प्रतिष्ठं हि तं देवा ब्राह्मणं विदुः।  
 शब्दब्रह्मणि निष्णातं परे च कृतनिश्चयम् ॥ २२ ॥
 </details>
 

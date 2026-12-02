@@ -83,7 +83,7 @@ As a person possessing a knowledge of self is never satiated with meditation, ev
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 गौतमस्य च संवादं यमस्य च महात्मनः ॥ ३ ॥
 </details>
 
@@ -162,7 +162,7 @@ Yama beheld the great ascetic Gotama of rigid penances.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तं विदित्वा ब्रह्मर्षिर्यममागतमोजसा।  
+स तं विदित्वा ब्रह्मर्षिर् यमम् आगतम् ओजसा।  
 प्राञ्जलिः प्रयतो भूत्वा उपविष्टस्तपोधनः ॥ ७ ॥
 </details>
 
@@ -282,7 +282,7 @@ _यमराजने कहा—_ ब्रह्मन्! मनुष्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्वमेधैश्च यष्टव्यं बहुभिः स्वाप्तदक्षिणैः।  
-तेन लोकानवाप्नोति पुरुषोऽद्भुतदर्शनान् ॥ ११ ॥
+तेन लोकानवाप्नोति पुरुषो ऽद्भुतदर्शनान् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

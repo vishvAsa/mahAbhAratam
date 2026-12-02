@@ -147,7 +147,7 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्वा दानपतिर्दक्षः पौरजानपदप्रियः ।  
-पार्थिवोऽश्वपतिर्नाम सर्वभूतहिते रतः ॥ ६ ॥
+पार्थिवो ऽश्वपतिर् नाम सर्वभूतहिते रतः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -646,7 +646,7 @@ And when the time came, she brought forth a daughter furnished with lotus-like e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सावित्र्या प्रीतया दत्ता सावित्र्या हुतया ह्यपि।  
-सावित्रीत्येव नामास्याश्चक्रुर्विप्रास्तथा पिता ॥ २४ ॥
+सावित्रीत्येव नामास्याश् चक्रुर् विप्रास् तथा पिता ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -827,7 +827,7 @@ And taking the flowers that had been offered to the god, that lady, beautiful as
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यौवनस्थां तु तां दृष्ट्वा स्वां सुतां देवरूपिणीम्।  
-अयाच्यमानां स वरैर्नृपतिर्दुःखितोऽभवत् ॥ ३१ ॥
+अयाच्यमानां स वरैर् नृपतिर् दुःखितो ऽभवत् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1084,7 +1084,7 @@ And ascending a golden car, she went to the delightful asylum of the royal sages
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मान्यानां तत्र वृद्धानां कृत्वा पादाभिवादनम्।  
-वनानि क्रमशस्तात सर्वाण्येवाभ्यगच्छत ॥ ४० ॥
+वनानि क्रमशस्तात सर्वाण्य् एवाभ्यगच्छत ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

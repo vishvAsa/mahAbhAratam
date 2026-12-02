@@ -57,7 +57,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदर्थमात्रप्रभवेण जन्म  
+यद् अर्थ-मात्र-प्रभवेण जन्म  
 कृतं त्वया धर्मगृहे चतुर्धा।  
 तत् साध्यतां लोकहितार्थमद्य  
 गच्छामि द्रष्टुं प्रकृतिं तवाद्याम् ॥ २ ॥
@@ -149,7 +149,7 @@ How can he certainly acquire heaven and attain that which is of the highest bene
 तत् पारमेष्ठ्यस्य वचो निशम्य  
 नारायणः शाश्वतधर्मगोप्ता ॥ ५ ॥  
 गच्छेति तं नारदमुक्तवान् स  
-सम्पूजयित्वाऽऽत्मविधिक्रियाभिः ।
+सम्पूजयित्वाऽऽत्मविधि-क्रियाभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -183,7 +183,7 @@ Without the grace of Narayana, O king, or an accession of high knowledge, this q
 
 ततो विसृष्टः परमेष्ठिपुत्रः  
 सोऽभ्यर्चयित्वा तमृषिं पुराणम् ॥ ६ ॥  
-खमुत्पपातोत्तमोगयुक्त-  
+खमुत्पपातोत्त-मोग-युक्त-  
 स्ततोऽधिमेरौ सहसा निलिल्ये ।
 </details>
 
@@ -213,8 +213,8 @@ Without the grace of Narayana, O king, or an accession of high knowledge, this q
 
 तत्रावतस्थे च मुनिर्मुहूर्त-  
 मेकान्तमासाद्य गिरेः स शृङ्गे ॥ ७ ॥  
-आलोकयन्नुत्तरपश्चिमेन  
-ददर्श चाप्यद्भुतमुक्तरूपम् ।
+आलोकयन्नुत्तर-पश्चिमेन  
+ददर्श चाप्यद्भुत-मुक्त-रूपम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -245,7 +245,7 @@ Without the grace of Narayana, O king, or an accession of high knowledge, this q
 श्वेतः स नाम्ना प्रथितो विशालः ॥ ८ ॥  
 मेरोः सहस्रैः स हि योजनानां  
 द्वात्रिंशतोर्ध्वं कविभिर्निरुक्तः ।  
-अनिन्द्रियाश्चानशनाश्च तत्र  
+अनिन्द्रियाश्चानशनाश् च तत्र  
 निष्पन्दहीनाः सुसुगन्धिनस्ते ॥ ९ ॥
 </details>
 
@@ -283,7 +283,7 @@ Without the grace of Narayana, O king, or an accession of high knowledge, this q
 दिव्यावयवरूपाः शुभसारोपेताः ॥ १० ॥  
 छत्राकृतिशीर्षा मेघौघनिनादाः  
 सममुष्कचतुष्का राजीवच्छतपादाः ।  
-षष्ट्या दन्तैर्युक्ताः शुक्लैरष्टाभिर्द्रंष्ट्राभिर्ये  
+षष्ट्या दन्तैर्युक्ताः शुक्लैर् अष्टाभिर् द्रंष्ट्राभिर्ये  
 जिह्वाभिर्ये विश्ववक्त्रं लेलिह्यन्ते सूर्यप्रख्यम् ॥ ११ ॥
 </details>
 
@@ -487,7 +487,7 @@ Only that deity with whom they were propitiated could behold them.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धार्मिको नित्यभक्तश्च पितुर्नित्यमतन्द्रितः ।  
+धार्मिको नित्यभक्तश्च पितुर् नित्यम् अतन्द्रितः ।  
 साम्राज्यं तेन सम्प्राप्तं नारायणवरात् पुरा ॥ १८ ॥
 </details>
 
@@ -510,7 +510,7 @@ Only that deity with whom they were propitiated could behold them.
 सात्वतं विधिमास्थाय प्राक् सूर्यमुखनिःसृतम्।  
 पूजयामास देवेशं तच्छेषेण पितामहान् ॥ १९ ॥  
 पितृशेषेण विप्रांश्च संविभज्याश्रितांश्च सः।  
-शेषान्नभुक् सत्यपरः सर्वभूतेष्वहिंसकः ॥ २० ॥
+शेषान्नभुक् सत्यपरः सर्व-भूतेष्व् अहिंसकः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -551,7 +551,7 @@ Only that deity with whom they were propitiated could behold them.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य नारायणे भक्तिं वहतोऽमित्रकर्षिणः।  
+तस्य नारायणे भक्तिं वहतो ऽमित्र-कर्षिणः।  
 एकशय्यासनं देवो दत्तवान् देवराट् स्वयम् ॥ २२ ॥
 </details>
 
@@ -729,7 +729,7 @@ Thou art the mother of the universe. Thou art the embodiment of Immortality and 
 सप्त प्रकृतयो ह्येतास्तथा स्वायम्भुवोऽष्टमः।  
 एताभिर्धार्यते लोकस्ताभ्यः शास्त्रं विनिःसृतम् ॥ ३० ॥  
 एकाग्रमनसो दान्ता मुनयः संयमे रताः।  
-भूतभव्यभविष्यज्ञाः सत्यधर्मपरायणाः ॥ ३१ ॥
+भूतभव्य-भविष्यज्ञाः सत्यधर्मपरायणाः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -827,7 +827,7 @@ Hence, O regenerate one, I shall discourse to thee on it agreeably to the truth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रवर्तिता सम्यक् तपोविद्भिर्द्विजातिभिः।  
+ततः प्रवर्तिता सम्यक् तपोविद्भिर्द्वि-जातिभिः।  
 शब्दे चार्थे च हेतौ च एषा प्रथमसर्गजा ॥ ३६ ॥
 </details>
 
@@ -847,7 +847,7 @@ Hence, O regenerate one, I shall discourse to thee on it agreeably to the truth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आदावेव हि तच्छास्त्रमोंकारस्वरपूजितम् ।  
+आदावेव हि तच्छास्त्रमोंकार-स्वर-पूजितम् ।  
 ऋषिभः श्रावितं यत्र तत्र कारुणिको ह्यसौ ॥ ३७ ॥
 </details>
 
@@ -873,7 +873,7 @@ Hence, O regenerate one, I shall discourse to thee on it agreeably to the truth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रसन्नो भगवाननिर्दिष्टशरीरगः ।  
+ततः प्रसन्नो भगवान-निर्दिष्ट-शरीरगः ।  
 ऋषीनुवाच तान् सर्वानदृश्यः पुरुषोत्तमः ॥ ३८ ॥
 </details>
 
@@ -914,7 +914,7 @@ Hence, O regenerate one, I shall discourse to thee on it agreeably to the truth.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवृत्तौ च निवृत्तौ च यस्मादेतद् भविष्यति।  
-यजुर्ऋक्‌सामभिर्जुष्टमथर्वांगिरसैस्तथा ॥ ४० ॥
+यजुर्ऋक्‌सामभिर् जुष्टम् अथर्वांगिरसैस् तथा ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -941,7 +941,7 @@ Hence, O regenerate one, I shall discourse to thee on it agreeably to the truth.
 
 यथा प्रमाणं हि मया कृतो बह्मा प्रसादतः।  
 रुद्रश्च क्रोधजो विप्रा यूयं प्रकृतयस्तथा ॥ ४१ ॥  
-सूर्याचन्द्रमसौ वायुर्भूमिरापोऽग्निरेव च ।  
+सूर्याचन्द्रमसौ वायुर् भूमिरापोऽग्निरेव च ।  
 सर्वे च नक्षत्रगणा यच्च भूताभिशब्दितम् ॥ ४२ ॥  
 अधिकारेषु वर्तन्ते यथास्वं ब्रह्मवादिनः।  
 सर्वे प्रमाणं हि यथा तथा तच्छास्त्रमुत्तमम् ॥ ४३ ॥  
@@ -986,7 +986,7 @@ It is His ordinance that we should duly perform all the rites laid down in respe
 
 तस्मात् प्रवक्ष्यते धर्मान्‌ मनुः स्वायम्भुवः स्वयम् ॥ ४४ ॥  
 उशना बृहस्पतिश्चैव यदोत्पन्नौ भविष्यतः।  
-तदा प्रवक्ष्यतः शास्त्रं युष्मन्मतिभिरुद्धृतम् ॥ ४५ ॥
+तदा प्रवक्ष्यतः शास्त्रं युष्मन्मतिभिर् उद्धृतम् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1068,7 +1068,7 @@ All of them obeyed the eternal law of the Supreme God Observing all the rites, i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतद्धि युष्मच्छस्त्राणां शास्त्रमुत्तमसंज्ञितम् ।  
+एतद्धि युष्मच्छस्त्राणां शास्त्रम् उत्तम-संज्ञितम् ।  
 एतदर्थ्यं च धर्म्यं च रहस्यं चैतदुत्तमम् ॥ ४९ ॥
 </details>
 
@@ -1164,7 +1164,7 @@ The Vedas and all the modes of life, though characterised by divergences of opin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते लोकपितरः सर्वलोकार्थचिन्तकाः ।  
+ततस्ते लोकपितरः सर्व-लोकार्थ-चिन्तकाः ।  
 प्रावर्तयन्त तच्छास्त्रं धर्मयोनिं सनातनम् ॥ ५३ ॥
 </details>
 
@@ -1187,7 +1187,7 @@ The Vedas and all the modes of life, though characterised by divergences of opin
 उत्पन्नेऽङ्गिरसे चैव युगे प्रथमकल्पिते।  
 साङ्गोपनिषदं शास्त्रं स्थापयित्वा बृहस्पतौ ॥ ५४ ॥  
 जग्मुर्यथेप्सितं देशं तपसे कृतनिश्चयाः।  
-धारणाः सर्वलोकानां सर्वधर्मप्रवर्तकाः ॥ ५५ ॥
+धारणाः सर्वलोकानां सर्व-धर्म-प्रवर्तकाः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

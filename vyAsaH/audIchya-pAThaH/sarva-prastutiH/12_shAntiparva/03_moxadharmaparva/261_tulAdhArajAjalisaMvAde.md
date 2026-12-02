@@ -23,7 +23,7 @@ title_full = "261 जाजलिकी घोर तपस्या, सिर�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 तुलाधारस्य वाक्यानि धर्मे जाजलिना सह ॥ १ ॥
 </details>
 
@@ -73,7 +73,7 @@ There was once a Brahmana of the name of Jajali who lived in a certain forest, p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नियतो नियताहारश्चीराजिनजटाधरः ।  
+नियतो नियता-हारश्चीराजिन-जटाधरः ।  
 मलपङ्कधरो धीमान् बहून् वर्षगणान् मुनिः ॥ ३ ॥
 </details>
 
@@ -401,8 +401,8 @@ He continued to live in the woods, engaged all the while in penances. But he nev
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कदाचित् स मुनिर्वर्षास्वाकाशमास्थितः।  
-अन्तरिक्षाज्जलं मूर्ध्ना प्रत्यगृह्णान्मुहुर्मुहुः ॥ १७ ॥
+ततः कदाचित् स मुनिर् वर्षास्व् आकाशम् आस्थितः।  
+अन्तरिक्षाज्जलं मूर्ध्ना प्रत्यगृह्णान्मुहुर् मुहुः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -497,7 +497,7 @@ Once on a time, that ascetic, while standing under the sky in the rainy season, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तौ दयावान् ब्रह्मर्षिरुपप्रैक्षत दम्पती।  
+स तौ दयावान् ब्रह्मर्षिर् उपप्रैक्षत दम्पती।  
 कुर्वाणौ नीडकं तत्र जटासु तृणतन्तुभिः ॥ २१ ॥
 </details>
 
@@ -932,7 +932,7 @@ Then pride entered his heart.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स नद्यां समुपस्पृश्य तर्पयित्वा हुताशनम्।  
-उदयन्तमथादित्यमुपातिष्ठन्महातपाः ॥ ४० ॥
+उदयन्त-मथादित्यमुपातिष्ठन् महा-तपाः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -984,7 +984,7 @@ Firm in the observance of vows, the great ascetic, seeing the birds thus leave h
 
 अथान्तरिक्षे वागासीत् तां च शुश्राव जाजलिः।  
 धर्मेण न समस्त्वं वै तुलाधारस्य जाजले ॥ ४२ ॥  
-वाराणस्यां महाप्राज्ञस्तुलाधारः प्रतिष्ठितः ।  
+वाराणस्यां महा-प्राज्ञस् तुलाधारः प्रतिष्ठितः ।  
 सोऽप्येवं नार्हते वक्तुं यथा त्वं भाषसे द्विज ॥ ४३ ॥
 </details>
 
@@ -1015,7 +1015,7 @@ He, then, bathed in a stream and poured libations on the sacred fire, and paid h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽमर्षवशमापन्नस्तुलाधारदिदृक्षया ।  
+सो ऽमर्ष-वशम् आपन्नस्तुलाधारदि-दृक्षया ।  
 पृथिवीमचरद् राजन् यत्र सायंगृहो मुनिः ॥ ४४ ॥
 </details>
 
@@ -1181,7 +1181,7 @@ When at last those birds became equipped with wings and when they began to leave
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 खे वाचं त्वमथाश्रौषीर्मां प्रति द्विजसत्तम।  
-अमर्षवशमापन्नस्ततः प्राप्तो भवानिह ।  
+अमर्ष-वशम् आपन्नस् ततः प्राप्तो भवानिह ।  
 करवाणि प्रियं किं ते तद् ब्रूहि द्विजसत्तम ॥ ५१ ॥
 </details>
 

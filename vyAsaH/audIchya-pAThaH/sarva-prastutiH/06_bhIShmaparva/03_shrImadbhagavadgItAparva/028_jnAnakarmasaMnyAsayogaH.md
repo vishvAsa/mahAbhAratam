@@ -29,8 +29,8 @@ title_full = "028 (श्रीमद्भगवद्\u200cगीताया�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-_इमं विवस्वते योगं_ १_ प्रोक्तवानहमव्ययम्।_  
-विवस्वान्मनवे प्राह मनुरिक्ष्वाकवेऽब्रवीत् ॥ १ ॥
+_इमं विवस्वते योगं_ १_ प्रोक्तवान् अहम् अव्ययम्।_  
+विवस्वान्मनवे प्राह मनुरिक्ष्वाकवे ऽब्रवीत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -59,7 +59,7 @@ _श्रीभगवान् बोले—_ मैंने इस अव�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं परम्पराप्राप्तमिमं राजर्षयो विदुः।  
+एवं परम्परा-प्राप्तमिमं राजर्षयो विदुः।  
 स कालेनेह महता योगो नष्टः परंतप ॥ २ ॥
 </details>
 
@@ -257,7 +257,7 @@ Whenever, O Bharata, loss of piety and the rise of impiety occurreth, on those o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 _परित्राणाय साधूनां_ २_ विनाशाय च दुष्कृताम्_ ३_।_  
-धर्मसंस्थापनार्थाय सम्भवामि युगे युगे ॥ ८ ॥
+धर्म-संस्थापनार्थाय सम्भवामि युगे युगे ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -422,7 +422,7 @@ Though I am the author thereof, (yet) know me to be not their author and undecay
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागशः।  
-तस्य कर्तारमपि मां विद्ध्यकर्तारमव्ययम् ॥ १३ ॥
+तस्य कर्तारमपि मां विद्ध्यकर्तारम् अव्ययम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -608,8 +608,8 @@ He, who sees inaction in action and action in inaction, is wise among men; he is
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्य सर्वे समारम्भाः कामसंकल्पवर्जिताः।  
-ज्ञानाग्निदग्धकर्माणं तमाहुः पण्डितं बुधाः ॥ १९ ॥
+यस्य सर्वे समारम्भाः काम-संकल्प-वर्जिताः।  
+ज्ञानाग्नि-दग्ध-कर्माणं तमाहुः पण्डितं बुधाः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -638,7 +638,7 @@ He, who sees inaction in action and action in inaction, is wise among men; he is
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः।  
-_कर्मण्यभिप्रवृत्तोऽपि_ ४_ नैव किंचित् करोति सः ॥ २० ॥_
+_कर्मण्य् अभिप्रवृत्तो ऽपि_ ४_ नैव किंचित् करोति सः ॥ २० ॥_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -669,7 +669,7 @@ _कर्मण्यभिप्रवृत्तोऽपि_ ४_ नैव
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-_निराशीर्यतचित्तात्मा त्यक्तसर्वपरिग्रहः_ ६_ ।_  
+_निराशीर्यतचित्तात्मा त्यक्त-सर्व-परिग्रहः_ ६_ ।_  
 शारीरं केवलं कर्म कुर्वन् नाप्नोति किल्बिषम् ॥ २१ ॥
 </details>
 
@@ -826,7 +826,7 @@ Others, by means of sacrifice, offer up sacrifices to the fire of Brahma. Others
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रोत्रादीनीन्द्रियाण्यन्ये संयमाग्निषु जुह्वति ।  
+श्रोत्रादीनीन्द्रियाण्य् अन्ये संयमाग्निषु जुह्वति ।  
 शब्दादीन् विषयानन्य इन्द्रियाग्निषु जुह्वति ॥ २६ ॥
 </details>
 
@@ -860,7 +860,7 @@ Others (again) offer up all the functions of the senses and the functions of the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वाणीन्द्रियकर्माणि प्राणकर्माणि चापरे ।  
+सर्वाणीन्द्रिय-कर्माणि प्राणकर्माणि चापरे ।  
 आत्मसंयमयोगाग्नौ जुह्वति ज्ञानदीपिते ॥ २७ ॥
 </details>
 
@@ -887,8 +887,8 @@ Others (again) offer up all the functions of the senses and the functions of the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रव्ययज्ञास्तपोयज्ञा योगयज्ञास्तथापरे ।  
-स्वाध्यायज्ञानयज्ञाश्च यतयः संशितव्रताः ॥ २८ ॥
+द्रव्य-यज्ञास्तपोयज्ञा योगयज्ञास्तथापरे ।  
+स्वाध्याय-ज्ञान-यज्ञाश्च यतयः संशितव्रताः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -950,7 +950,7 @@ Others again perform the sacrifice of wealth, the sacrifice of ascetic austeriti
 अपाने जुह्वति प्राणं प्राणेऽपानं तथापरे।  
 प्राणापानगती रुद्‌ध्वा प्राणायामपरायणाः ॥ २९ ॥  
 अपरे नियताहाराः प्राणान्प्राणेषु जुह्वति।  
-सर्वेऽप्येते यज्ञविदो यज्ञक्षपितकल्मषाः ॥ ३० ॥
+सर्वेऽप्येते यज्ञविदो यज्ञक्ष-पितकल्मषाः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1092,7 +1092,7 @@ Thus diverse are the sacrifices occurring in the Vedas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 _तद् विद्धि प्रणिपातेन परिप्रश्ननेन_ ५_ सेवया_ ६_।_  
-उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः ॥ ३४ ॥
+उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1188,7 +1188,7 @@ They who are possessed of knowledge and can see the truth, will teach thee that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथैधांसि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन ।  
+यथैधांसि समिद्धो ऽग्निर्भस्मसात्कुरुते ऽर्जुन ।  
 ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुते तथा ॥ ३७ ॥
 </details>
 
@@ -1253,7 +1253,7 @@ He obtaineth knowledge, who hath faith and is intent on it and who hath his sens
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रद्धावाल्ँलभते ज्ञानं तत्परः संयतेन्द्रियः।  
-ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति ॥ ३९ ॥
+ज्ञानं लब्ध्वा परां शान्तिम् अचिरेणाधिगच्छति ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1285,7 +1285,7 @@ He obtaineth knowledge, who hath faith and is intent on it and who hath his sens
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति ।  
+अज्ञश्चाश्रद्-दधानश् च संशयात्मा विनश्यति ।  
 नायं लोकोऽस्ति न परो न सुखं संशयात्मनः ॥ ४० ॥
 </details>
 
@@ -1321,7 +1321,7 @@ Neither this world, nor the next, nor happiness, is for him whose mind is full o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योगसंन्यस्तकर्माणं ज्ञानसंछिन्नसंशयम् ।  
+योग-संन्यस्त-कर्माणं ज्ञान-संछिन्न-संशयम् ।  
 आत्मवन्तं न कर्माणि निबध्नन्ति धनंजय ॥ ४१ ॥
 </details>
 
@@ -1357,7 +1357,7 @@ Actions do not fetter him, O Dhananjaya, who hath cast off action by devotion, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादज्ञानसम्भूतं हृत्स्थं ज्ञानासिनाऽऽत्मनः ।  
+तस्माद् अज्ञान-सम्भूतं हृत्स्थं ज्ञानासिनाऽऽत्मनः ।  
 छित्त्वैनं संशयं योगमातिष्ठोत्तिष्ठ भारत ॥ ४२ ॥
 </details>
 

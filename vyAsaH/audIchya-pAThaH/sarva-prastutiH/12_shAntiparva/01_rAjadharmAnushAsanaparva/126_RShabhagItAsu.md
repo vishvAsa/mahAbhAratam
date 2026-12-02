@@ -131,7 +131,7 @@ Having duly answered the enquiries of the king, those Rishis endued with wealth 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केन भद्र सुखार्थेन सम्प्राप्तोऽसि तपोवनम्।  
-पदातिर्बद्धनिस्त्रिंशो धन्वी बाणी नरेश्वर ॥ ५ ॥
+पदातिर् बद्ध-निस्त्रिंशो धन्वी बाणी नरेश्वर ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

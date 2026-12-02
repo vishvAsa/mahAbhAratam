@@ -63,7 +63,7 @@ _धृतराष्ट्रने कहा—_ विदुर! यह प�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अप्राप्तकालं वचनं बृहस्पतिरपि ब्रुवन्।  
-लभते बुद्ध्यवज्ञानमवमानं च भारत ॥ २ ॥
+लभते बुद्ध्यवज्ञानम् अवमानं च भारत ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -284,7 +284,7 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतीवगुणसम्पन्नो न जातु विनयान्वितः।  
-सुसूक्ष्ममपि भूतानामुपमर्दमुपेक्षते ॥ १० ॥
+सुसूक्ष्ममपि भूतानाम् उपमर्दम् उपेक्षते ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -379,7 +379,7 @@ They, however, that are ever employed in speaking ill of others, always strive w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युक्ताश्चान्यैर्महादोषैर्ये नरास्तान् विवर्जयेत् ।  
+युक्ताश् चान्यैर् महा-दोषैर् ये नरास्तान् विवर्जयेत् ।  
 निवर्तमाने सौहार्दे प्रीतिर्नीचे प्रणश्यति ॥ १४ ॥  
 या चैव फलनिर्वृत्तिः सौहृदे चैव यत् सुखम्।
 </details>
@@ -443,7 +443,7 @@ They that are quarrelsome, covetous, shameless, deceitful, are known unrighteous
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तादृशैः संगतं नीचैर्नृशंसैरकृतात्मभिः ॥ १६ ॥  
+तादृशैः संगतं नीचैर् नृशंसैर् अकृतात्मभिः ॥ १६ ॥  
 निशम्य निपुणं बुद्ध्या विद्वान् दूराद्‌ विवर्जयेत्।
 </details>
 
@@ -475,7 +475,7 @@ They that are quarrelsome, covetous, shameless, deceitful, are known unrighteous
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो ज्ञातिमनुगृह्णाति दरिद्रं दीनमातुरम् ॥ १७ ॥  
-स पुत्रपशुभिर्वृद्धिं श्रेयश्चानन्त्यमश्नुते ।
+स पुत्रपशुभिर्वृद्धिं श्रेयश् चानन्त्यम् अश्नुते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -561,7 +561,7 @@ One should also avoid those men that are endued with similar faults of a grave n
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विगुणा ह्यपि संरक्ष्या ज्ञातयो भरतर्षभ।  
-किं पुनर्गुणवन्तस्ते त्वत्प्रसादाभिकाङ्क्षिणः ॥ २० ॥
+किं पुनर्गुणवन्तस्ते त्वत्-प्रसादाभिकाङ्क्षिणः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -637,7 +637,7 @@ He that is learned, examining everything carefully and reflecting well, should, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मया चापि हितं वाच्यं विद्धि मां त्वद्धितैषिणम्।  
-ज्ञातिभिर्विग्रहस्तात न कर्तव्यः शुभार्थिना।  
+ज्ञातिभिर् विग्रहस् तात न कर्तव्यः शुभार्थिना।  
 सुखानि सह भोज्यानि ज्ञातिभिर्भरतर्षभ ॥ २३ ॥
 </details>
 
@@ -828,7 +828,7 @@ When life itself is unstable, one should in the very beginning avoid that act in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न कश्चिन्नापनयते पुमानन्यत्र भार्गवात्।  
-शेषसम्प्रतिपत्तिस्तु बुद्धिमत्स्वेव तिष्ठति ॥ ३० ॥
+शेष-सम्प्रतिपत्तिस् तु बुद्धिमत्स्वेव तिष्ठति ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -970,7 +970,7 @@ That learned person who never doth an act, the consequences of which are sin and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पापोदयफलं विद्वान् यो नारभति वर्धते।  
-यस्तु पूर्वकृतं पापमविमृश्यानुवर्तते ।  
+यस्तु पूर्वकृतं पापम् अविमृश्यानुवर्तते ।  
 अगाधपङ्के दुर्मेधा विषमे विनिपात्यते ॥ ३५ ॥
 </details>
 
@@ -1011,7 +1011,7 @@ The person, however, of wicked soul, who from folly pursueth his sinful course c
 
 मन्त्रभेदस्य षट् प्राज्ञो द्वाराणीमानि लक्षयेत्।  
 अर्थसंततिकामश्च रक्षेदेतानि नित्यशः ॥ ३६ ॥  
-मदं स्वप्नमविज्ञानमाकारं चात्मसम्भवम् ।  
+मदं स्वप्नम् अविज्ञानम् आकारं चात्मसम्भवम् ।  
 दुष्टामात्येषु विश्रम्भं दूताच्चाकुशलादपि ॥ ३७ ॥
 </details>
 
@@ -1366,7 +1366,7 @@ The friendship of those persons never cooleth, whose hearts, secret pursuits, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्बुद्धिमकृतप्रज्ञं छन्नं कूपं तृणैरिव।  
+दुर्बुद्धिम् अकृत-प्रज्ञं छन्नं कूपं तृणैरिव।  
 विवर्जयीत मेधावी तस्मिन् मैत्री प्रणश्यति ॥ ४८ ॥
 </details>
 
@@ -1551,7 +1551,7 @@ Humility, love of all creatures, forgiveness, and respect for friends,--these, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आयत्यां प्रतिकारज्ञस्तदात्वे दृढनिश्चयः ।  
+आयत्यां प्रतिकारज्ञस् तदात्वे दृढनिश्चयः ।  
 अतीते कार्यशेषज्ञो नरोऽर्थैर्न प्रहीयते ॥ ५४ ॥
 </details>
 
@@ -1609,7 +1609,7 @@ He who with a firm resolution striveth to accomplish by a virtuous policy purpos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मङ्गलालम्भनं योगः श्रुतमुत्थानमार्जवम् ।  
+मङ्गलालम्भनं योगः श्रुतम् उत्थानम् आर्जवम् ।  
 भूतिमेतानि कुर्वन्ति सतां चाभीक्ष्णदर्शनम् ॥ ५६ ॥
 </details>
 
@@ -1810,8 +1810,8 @@ Perseverance is the root of prosperity, of gain, and of what is beneficial.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्यार्यमतिदातारमतिशूरमतिव्रतम् ।  
-प्रज्ञाभिमानिनं चैव श्रीर्भयान्नोपसर्पति ॥ ६३ ॥
+अत्य्-आर्यम् अति-दातारम् अति-शूरम् अति-व्रतम् ।  
+प्रज्ञाभिमानिनं चैव श्रीर् भयान् नोपसर्पति ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1841,7 +1841,7 @@ The man that pursueth an object with perseverance and without giving it up in ve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चातिगुणवत्स्वेषा नात्यन्तं निर्गुणेषु च।  
-नैषा गुणाम् कामयते नैर्गुण्यान्नानुरज्यते।  
+नैषा गुणाम् कामयते नैर्गुण्यान् नानु-रज्यते।  
 उन्मत्ता गौरिवान्धा श्रीः क्वचिदेवावतिष्ठते ॥ ६४ ॥
 </details>
 
@@ -1904,7 +1904,7 @@ Prosperity doth not reside in one that is highly accomplished, nor in one that i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्मोपार्जितैरर्थैर्यः करोत्यौर्ध्वदेहिकम् ।  
+अधर्मोपार्जितैर् अर्थैर्यः करोत्यौर्ध्वदेहिकम् ।  
 न स तस्य फलं प्रेत्य भुङ्क्तेऽर्थस्य दुरागमात् ॥ ६६ ॥
 </details>
 
@@ -2205,7 +2205,7 @@ One should not place trust on a woman, a swindler, an idle person, a coward, one
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतिक्लेशेन येऽर्थाः स्युर्धर्मस्यातिक्रमेण वा।  
+अतिक्लेशेन येऽर्थाः स्युर् धर्मस्यातिक्रमेण वा।  
 अरेर्वा प्रणिपातेन मा स्म तेषु मनः कृथाः ॥ ७५ ॥
 </details>
 

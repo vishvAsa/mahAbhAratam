@@ -111,7 +111,7 @@ When life is at stake and in the matter of marriage, it is proper to tell an unt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद् भूतहितमत्यन्तं तत् सत्यमिति धारणा।  
-विपर्ययकृतोऽधर्मः पश्य धर्मस्य सूक्ष्मताम् ॥ ४ ॥
+विपर्यय-कृतो ऽधर्मः पश्य धर्मस्य सूक्ष्मताम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -451,7 +451,7 @@ Miserly persons with the object of having sons born to them worship the gods, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते चापि कुशलैर्वैद्यैर्निपुणैः सम्भृतौषधैः ॥ १५ ॥  
+ते चापि कुशलैर् वैद्यैर् निपुणैः सम्भृतौषधैः ॥ १५ ॥  
 व्याधयो विनिवार्यन्ते मृगा व्याधैरिव द्विज।
 </details>
 
@@ -596,7 +596,7 @@ All persons desire to out distance their neighbours (in the race of life), and t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न म्रियेयुर्न जीर्येयुः सर्वे स्युः सार्वकामिकाः ॥ १९ ॥  
-नाप्रियं प्रतिपश्येयुर्वशित्वं यदि वै भवेत्।
+नाप्रियं प्रतिपश्येयुर् वशित्वं यदि वै भवेत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ Many are the persons born under the influence of the same star and the same ausp
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बहवः सम्प्रदृश्यन्ते तुल्यनक्षत्रमङ्गलाः ।  
+बहवः सम्प्रदृश्यन्ते तुल्य-नक्षत्रमङ्गलाः ।  
 महच्च फलवैषम्यं दृश्यते कर्मसंधिषु ॥ २१ ॥
 </details>
 
@@ -782,7 +782,7 @@ The actions done in a previous existence are seen to fructify in our present lif
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वध्यमाने शरीरे तु देहनाशो भवत्युत।  
-जीवः सङ्क्रमतेऽन्यत्र कर्मबन्धनिबन्धनः ॥ २४ ॥
+जीवः सङ्क्रमतेऽन्यत्र कर्म-बन्ध-निबन्धनः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1139,7 +1139,7 @@ Afflicted with the miseries of birth and dotage, man is fated to rot here below 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तिर्यग्योनिसहस्राणि गत्वा नरकमेव च।  
-जीवाः सम्परिवर्तन्ते कर्मबन्धनिबन्धनाः ॥ ३४ ॥
+जीवाः सम्परिवर्तन्ते कर्म-बन्ध-निबन्धनाः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1164,7 +1164,7 @@ Passing through thousands of births as also the infernal regions, our spirits wa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जन्तुस्तु कर्मभिस्तैस्तैः स्वकृतैः प्रेत्य दुःखितः।  
-तद्‌दुःखप्रतिघातार्थमपुण्यां योनिमाप्नुते ॥ ३५ ॥
+तद्‌दुःख-प्रतिघातार्थमपुण्यां योनिमाप्नुते ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1199,7 +1199,7 @@ Animate beings become miserable in the next world on account of these actions do
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कर्म समादत्ते पुनरन्यं नवं बहु।  
-पच्यते तु पुनस्तेन भुक्त्वापथ्यमिवातुरः ॥ ३६ ॥
+पच्यते तु पुनस्तेन भुक्त्वापथ्यम् इवातुरः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1224,7 +1224,7 @@ Animate beings become miserable in the next world on account of these actions do
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अजस्रमेव दुःखार्तोऽदुःखितः सुखसंज्ञितः ।  
-ततोऽनिवृत्तबन्धत्वात् कर्मणामुदयादपि ॥ ३७ ॥  
+ततो ऽनिवृत्त-बन्धत्वात् कर्मणामुदयादपि ॥ ३७ ॥  
 परिक्रामति संसारे चक्रवद् बहुवेदनः।
 </details>
 

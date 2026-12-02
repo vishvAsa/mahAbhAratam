@@ -79,7 +79,7 @@ Then the two sons of the king of Gandhara viz., the brothers Vrishaka and Achala
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ समेत्यार्जुनं वीरौ पुरः पश्चाच्च धन्विनौ।  
-अविध्येतां महावेगैर्निशितैराशुगैर्भृशम् ॥ ३ ॥
+अविध्येतां महा-वेगैर् निशितैर् आशुगैर् भृशम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -118,8 +118,8 @@ Then the two sons of the king of Gandhara viz., the brothers Vrishaka and Achala
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनः शरव्रातैर्नानाप्रहरणैरपि ।  
-गान्धारानाकुलांश्चक्रे सौबलप्रमुखान् पुनः ॥ ५ ॥
+ततोऽर्जुनः शर-व्रातैर् नाना-प्रहरणैर् अपि ।  
+गान्धारान् आकुलांश् चक्रे सौबलप्रमुखान् पुनः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -407,9 +407,9 @@ Sakuni also, conversant with a hundred different kinds of illusions, seeing his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लगुडायोगुडाश्मानः शतघ्न्यश्च सशक्तयः ।  
-गदापरिघनिस्त्रिंशशूलमुद्‌गरपट्टिशाः ॥ १६ ॥  
+गदा-परिघनिस्-त्रिंशशूलमुद्‌गरपट्टिशाः ॥ १६ ॥  
 सकम्पनर्ष्टिनखरा मुसलानि परश्वधाः ।  
-क्षुराः क्षुरप्रनालीका वत्सदन्तास्थिसन्धयः ॥ १७ ॥  
+क्षुराः क्षुरप्रनालीका वत् सदन्तास्थिसन्धयः ॥ १७ ॥  
 चक्राणि विशिखाः प्रासा विविधान्यायुधानि च।  
 प्रपेतुः शतशो दिग्भ्यः प्रदिग्भ्यश्चार्जुनं प्रति ॥ १८ ॥
 </details>
@@ -449,7 +449,7 @@ Then clubs, and iron balls, and rocks and Sataghnis and darts, and maces, and sp
 खरोष्ट्रमहिषाः सिंहा व्याघ्राः सृमरचित्रकाः।  
 ऋक्षाः शालावृका गृध्राः कपयश्च सरीसृपाः ॥ १९ ॥  
 विविधानि च रक्षांसि क्षुधितान्यर्जुनं प्रति।  
-संक्रुद्धान्यभ्यधावन्त विविधानि वयांसि च ॥ २० ॥
+संक्रुद्धान्य् अभ्यधावन्त विविधानि वयांसि च ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -562,7 +562,7 @@ Then a thick darkness appeared and covered Arjuna's car, and from within that gl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत् तमो भैरवं घोरं भयकर्तृ महाहवे।  
-उत्तमास्त्रेण महता ज्यौतिषेणार्जुनोऽवधीत् ॥ २४ ॥
+उत्तमास्त्रेण महता ज्यौतिषेणार्जुनो ऽवधीत् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -589,8 +589,8 @@ When that darkness was dispelled frightful waves of water appeared.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हते तस्मिञ्जलौघास्तु प्रादुरासन् भयानकाः।  
-अम्भसस्तस्य नाशार्थमादित्यास्त्रमथार्जुनः ॥ २५ ॥  
-प्रायुङ्क्ताम्भस्ततस्तेन प्रायशोऽस्त्रेण शोषितम् ।
+अम्भसस्तस्य नाशार्थम् आदित्यास्त्र-मथार्जुनः ॥ २५ ॥  
+प्रायुङ्क्ताम्भस्ततस् तेन प्रायशोऽस्त्रेण शोषितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -622,7 +622,7 @@ For drying up those waters, Arjuna applied the weapon called Aditya. And in cons
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं बहुविधा मायाः सौबलस्य कृताः कृताः ॥ २६ ॥  
-जघानास्त्रबलेनाशु प्रहसन्नर्जुनस्तदा ।
+जघानास्त्रबलेनाशु प्रहसन्नर्जुनस् तदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,7 +652,7 @@ These diverse illusions, repeatedly created by Sauvala, Arjuna destroyed speedil
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदा हतासु मायासु त्रस्तोऽर्जुनशराहतः ॥ २७ ॥  
+तदा हतासु मायासु त्रस्तो ऽर्जुन-शराहतः ॥ २७ ॥  
 अपायाज्जवनैरश्वैः शकुनिः प्राकृतो यथा।
 </details>
 
@@ -683,7 +683,7 @@ Upon all his illusions being destroyed, afflicted with Arjuna's shafts and unman
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनोऽस्त्रविच्छैघ्र्यं दर्शयन्नात्मनोऽरिषु ॥ २८ ॥  
+ततो ऽर्जुनो ऽस्त्रविच्छैघ्र्यं दर्शयन्न् आत्मनोऽरिषु ॥ २८ ॥  
 अभ्यवर्षच्छरौघेण कौरवाणामनीकिनीम् ।
 </details>
 
@@ -745,7 +745,7 @@ That host of thy son, thus slaughtered by Partha, became divided into two stream
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणमेवान्वपद्यन्त केचित् तत्र नरर्षभाः ॥ ३० ॥  
+द्रोणम् एवान्वपद्यन्त केचित् तत्र नरर्षभाः ॥ ३० ॥  
 केचिद् दुर्योधनं राजन्नर्द्यमानाः किरीटिना।
 </details>
 
@@ -807,7 +807,7 @@ And one of those streams, O bull among men, proceeded towards Drona, and the oth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शङ्खदुन्दुभिनिर्घोषं वादित्राणां च निःस्वनम् ॥ ३२ ॥  
+शङ्ख-दुन्दुभि-निर्घोषं वादित्राणां च निःस्वनम् ॥ ३२ ॥  
 गाण्डीवस्य तु निर्घोषो व्यतिक्रम्यास्पृशद् दिवम्।
 </details>
 
@@ -838,7 +838,7 @@ Then a thick dust arose and covered all the troops.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पुनर्दक्षिणतः संग्रामश्चित्रयोधिनाम् ॥ ३३ ॥  
+ततः पुनर्दक्षिणतः संग्रामश्चित्र-योधिनाम् ॥ ३३ ॥  
 सुयुद्धं चार्जुनस्यासीदहं तु द्रोणमन्वियाम्।
 </details>
 
@@ -938,7 +938,7 @@ Indeed, as Arjuna came, scattering clouds of arrows, like Vasava pouring thick s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते हन्यमानाः पार्थेन त्वदीया व्यथिता भृशम्।  
-स्वानेव बहवो जघ्नुर्विद्रवन्तस्ततस्ततः ॥ ३७ ॥
+स्वानेव बहवो जघ्नुर्विद्रवन्तस्ततस्-ततः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -962,7 +962,7 @@ Struck by Partha, thy warriors were in great pain. They fled away, and in flying
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेऽर्जुनेन शरा मुक्ताः कङ्कपत्रास्तनुच्छिदः।  
+तेऽर्जुनेन शरा मुक्ताः कङ्क-पत्रास् तन् उच्छिदः।  
 शलभा इव सम्पेतुः संवृण्वाना दिशो दश ॥ ३८ ॥
 </details>
 
@@ -1037,9 +1037,9 @@ With slain men and elephant and shaft-struck steeds lying all about, and echoing
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतैर्मनुष्यैर्द्विरदैश्च सर्वतः  
+हतैर् मनुष्यैर्द्विरदैश्च सर्वतः  
 शराभिसृष्टैश्च हयैर्निपातितैः ।  
-तदा श्वगोमायुबलाभिनादितं  
+तदा श्व-गोमायु-बलाभिनादितं  
 विचित्रमायोधशिरो बभूव तत् ॥ ४१ ॥
 </details>
 

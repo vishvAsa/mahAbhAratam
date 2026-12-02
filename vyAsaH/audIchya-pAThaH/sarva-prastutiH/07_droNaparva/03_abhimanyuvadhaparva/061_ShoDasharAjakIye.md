@@ -25,7 +25,7 @@ title_full = "061 राजा दिलीपका उत्कर्ष"
 
 दिलीपं चेदैलविलं मृतं सृञ्जय शुश्रुम।  
 यस्य यज्ञशतेष्वासन् प्रयुतायुतशो द्विजाः।  
-तन्त्रज्ञानार्थसम्पन्ना यज्वानः पुत्रपौत्रिणः ॥ १ ॥
+तन्त्र-ज्ञानार्थ-सम्पन्ना यज्वानः पुत्रपौत्रिणः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -156,7 +156,7 @@ The upper and lower rings of his sacrificial stake were made of gold.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चषालं प्रचषालं च यस्य यूपे हिरण्मये।  
-नृत्यन्तेऽप्सरसस्तस्य षट् सहस्राणि सप्त च ॥ ६ ॥
+नृत्यन्ते ऽप्सरसस् तस्य षट् सहस्राणि सप्त च ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -184,7 +184,7 @@ The upper and lower rings of his sacrificial stake were made of gold.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्र वीणां वादयति प्रीत्या विश्वावसुः स्वयम्।  
-सर्वभूतान्यमन्यन्त राजानं सत्यशीलिनम् ॥ ७ ॥
+सर्वभूतान्य् अमन्यन्त राजानं सत्यशीलिनम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,9 +312,9 @@ While battling over the waters, the two wheels of Dilipa's car never sank in tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृञ्जय चतुर्भद्रतरस्त्वया ॥ ११ ॥  
+स चेन्ममार सृञ्जय चतुर्-भद्रतरस् त्वया ॥ ११ ॥  
 पुत्रात् पुण्यतरस्तुभ्यं मा पुत्रमनुतप्यथाः।  
-अयज्वानमदाक्षिण्यमभि श्वैत्येत्युदाहरत् ॥ १२ ॥
+अयज्वानम् अदाक्षिण्यम् अभि श्वैत्येत्युदाहरत् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

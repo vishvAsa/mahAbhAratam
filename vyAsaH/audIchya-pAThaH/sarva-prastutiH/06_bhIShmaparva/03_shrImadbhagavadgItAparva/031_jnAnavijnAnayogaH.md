@@ -78,7 +78,7 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः।  
-यज्ज्ञात्वा नेह भूयोऽन्यज्ज्ञातव्यमवशिष्यते ॥ २ ॥
+यज्ज्ञात्वा नेह भूयो ऽन्यज्ज्ञातव्यमवशिष्यते ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -299,7 +299,7 @@ Upon me is all this like a row of pearls on a string.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बीजं मां सर्वभूतानां विद्धि पार्थ सनातनम्।  
-बुद्धिर्बुद्धिमतामस्मि तेजस्तेजस्विनामहम् ॥ १० ॥
+बुद्धिर् बुद्धिमताम् अस्मि तेजस्तेजस्विनामहम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,7 +396,7 @@ Taste I am in the waters, O soil of Kunti, (and) I am the splendour of both the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिभिर्गुणमयैर्भावैरेभिः सर्वमिदं जगत् ।  
+त्रिभिर् गुणमयैर्भावैरेभिः सर्वमिदं जगत् ।  
 मोहितं नाभिजानाति मामेभ्यः परमव्ययम् ॥ १३ ॥
 </details>
 
@@ -646,7 +646,7 @@ They who have been robbed of knowledge by desire, resort to their godheads, obse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः ।  
+कामैस्तैस्तैर्हृत-ज्ञानाः प्रपद्यन्ते ऽन्यदेवताः ।  
 तं तं नियममास्थाय प्रकृत्या नियताः स्वया ॥ २० ॥
 </details>
 
@@ -675,7 +675,7 @@ They who have been robbed of knowledge by desire, resort to their godheads, obse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति।  
+यो यो यां यां तनुं भक्तः श्रद्धयार्चितुम् इच्छति।  
 तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥ २१ ॥
 </details>
 
@@ -707,7 +707,7 @@ They that have no discernment, regard me who am (really) unmanifest to have beco
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तया श्रद्धया युक्तस्तस्याराधनमीहते।  
+स तया श्रद्धया युक्तस् तस्याराधनम् ईहते।  
 लभते च ततः कामान्‌ मयैव विहितान् हि तान्॥२२॥
 </details>
 

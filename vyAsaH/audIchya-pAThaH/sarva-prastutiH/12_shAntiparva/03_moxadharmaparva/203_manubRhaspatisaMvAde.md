@@ -23,9 +23,9 @@ title_full = "203 शरीर, इन्द्रिय और मन-बुद
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदिन्द्रियैस्तूपहितं पुरस्तात्  
+यद् इन्द्रियैस् तूपहितं पुरस्तात्  
 प्राप्तान् गुणात् संस्मरते चिराय।  
-तेष्विन्द्रियेषूपहतेषु पश्चात्  
+तेष्व् इन्द्रियेषूपहतेषु पश्चात्  
 स बुद्धिरूपः परमः स्वभावः ॥ १ ॥
 </details>
 
@@ -124,7 +124,7 @@ When the Soul (at such a time) does not in the least regard all those objects of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चक्षुषा पश्यति रूपमात्मनो  
-न पश्यति स्पर्शनमिन्द्रियेन्द्रियम् ।  
+न पश्यति स्पर्शनम् इन्द्रियेन्द्रियम् ।  
 न श्रोत्रलिङ्गं श्रवणेन दर्शनं  
 तथा कृतं पश्यति तद् विनश्यति ॥ ४ ॥
 </details>
@@ -181,7 +181,7 @@ The Soul has knowledge of the pleasures and pains, which are all contradictory, 
 यथा हिमवतः पार्श्वं पृष्ठं चन्द्रमसो यथा।  
 न दृष्टपूर्वं मनुजैर्न च तन्नास्ति तावता ॥ ६ ॥  
 तद्वद् भूतेषु भूतात्मा सूक्ष्मो ज्ञानात्मवानसौ।  
-अदृष्टपूर्वश्चक्षुर्भ्यां न चासौ नास्ति तावता ॥ ७ ॥
+अदृष्ट-पूर्वश् चक्षुर्भ्यां न चासौ नास्ति तावता ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -237,7 +237,7 @@ As regards the senses, that particular sense which apprehends it loses upon such
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रूपवन्तमरूपत्वादुदयास्तमने बुधाः ।  
+रूपवन्तमरूपत्वाद् उदयास्तमने बुधाः ।  
 धिया समनुपश्यन्ति तद्‌गताः सवितुर्गतिम् ॥ ९ ॥  
 तथा बुद्धिप्रदीपेन दूरस्थं सुविपश्चितः।  
 प्रत्यासन्नं निनीषन्ति ज्ञेयं ज्ञानाभिसंहितम् ॥ १० ॥
@@ -261,7 +261,7 @@ As regards the senses, that particular sense which apprehends it loses upon such
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न हि खल्वनुपायेन कश्चिदर्थोऽभिसिद्ध्यति।  
+न हि खल्वनुपायेन कश्चिद् अर्थोऽभिसिद्ध्यति।  
 सूत्रजालैर्यथा मत्स्यान् बध्नन्ति जलजीविनः ॥ ११ ॥  
 मृगैर्मृगाणां ग्रहणं पक्षिणां पक्षिभिर्यथा।  
 गजानां च गजैरेव ज्ञेयं ज्ञानेन गृह्यते ॥ १२ ॥
@@ -325,7 +325,7 @@ Similarly, those who are endued with wisdom and learning behold the Soul by the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नोत्सहन्ते यथा वेत्तुमिन्द्रियैरिन्द्रियाण्यपि ।  
+नोत्सहन्ते यथा वेत्तुमिन्द्रियैर् इन्द्रियाण्य् अपि ।  
 तथैवेह परा बुद्धिः परं बोध्यं न पश्यति ॥ १४ ॥
 </details>
 
@@ -345,7 +345,7 @@ Similarly, those who are endued with wisdom and learning behold the Soul by the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा चन्द्रो ह्यमावास्यामलिङ्गत्वान्न दृश्यते।  
+यथा चन्द्रो ह्य् अमावास्याम् अलिङ्गत्वान् न दृश्यते।  
 न च नाशोऽस्य भवति तथा विद्धि शरीरिणम् ॥ १५ ॥
 </details>
 
@@ -371,7 +371,7 @@ Verily, an object cannot be accomplished without the application of means. Fishe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षीणकोशो ह्यमावास्यां चन्द्रमा न प्रकाशते।  
-तद्वन्मूर्तिविमुक्तोऽसौ शरीरी नोपलभ्यते ॥ १६ ॥
+तद्वन् मूर्ति-विमुक्तो ऽसौ शरीरी नोपलभ्यते ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -422,7 +422,7 @@ The birth, growth and disappearance of the moon can all be directly apprehended 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जन्म वृद्धिः क्षयश्चास्य प्रत्यक्षेणोपलभ्यते।  
+जन्म वृद्धिः क्षयश्चास्य प्रत्यक्षेणोप-लभ्यते।  
 सा तु चान्द्रमसी वृत्तिर्न तु तस्य शरीरिणः ॥ १८ ॥
 </details>
 
@@ -468,7 +468,7 @@ These phenomena, however, appertain to the gross form of that luminary. The like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नोपसर्पद् विमुञ्चद् वा शशिनं दृश्यते तमः।  
-विसृजंश्चोपसर्पंश्च तद्वत् पश्य शरीरिणम् ॥ २० ॥
+विसृजंश्चोपसर्पंश् च तद्वत् पश्य शरीरिणम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -488,7 +488,7 @@ These phenomena, however, appertain to the gross form of that luminary. The like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा चन्द्रार्कसंयुक्तं तमस्तदुपलभ्यते ।  
-तद्वच्छरीरसंयुक्तः शरीरीत्युपलभ्यते ॥ २१ ॥
+तद्वच् छरीर-संयुक्तः शरीरीत्युपलभ्यते ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -513,7 +513,7 @@ After the same manner, notwithstanding the changes represented by birth, growth 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा चन्द्रार्कनिर्मुक्तः स राहुर्नोपलभ्यते।  
-तद्वच्छरीरनिर्मुक्तः शरीरी नोपलभ्यते ॥ २२ ॥
+तद्वच् छरीर-निर्मुक्तः शरीरी नोपलभ्यते ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -538,7 +538,7 @@ Rahu becomes visible only when it exists with the sun or the moon. Similarly, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा चन्द्रो ह्यमावास्यां नक्षत्रैर्युज्यते गतः।  
-तद्वच्छरीरनिर्मुक्तः फलैर्युज्यति कर्मणः ॥ २३ ॥
+तद्वच् छरीर-निर्मुक्तः फलैर्युज्यति कर्मणः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

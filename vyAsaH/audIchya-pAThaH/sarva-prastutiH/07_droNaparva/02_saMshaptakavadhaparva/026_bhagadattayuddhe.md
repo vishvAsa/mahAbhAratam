@@ -25,7 +25,7 @@ title_full = "026 भीमसेनका भगदत्तके हाथी
 
 तेष्वेवं संनिवृत्तेषु प्रत्युद्यातेषु भागशः।  
 कथं युयुधिरे पार्था मामकाश्च तरस्विनः ॥ १ ॥  
-किमर्जुनश्चाप्यकरोत् संशप्तकबलं प्रति ।  
+किम् अर्जुनश्चाप्यकरोत् संशप्तकबलं प्रति ।  
 संशप्तका वा पार्थस्य किमकुर्वत संजय ॥ २ ॥
 </details>
 
@@ -110,7 +110,7 @@ Like an elephant encountering an elephant, like a bull encountering a bull, Bhim
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स युद्धकुशलः पार्थो बाहुवीर्येण चान्वितः।  
-अभिनत् कुञ्जरानीकमचिरेणैव मारिष ॥ ५ ॥
+अभिनत् कुञ्जरानीक-मचिरेणैव मारिष ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ Then Duryodhana, excited with wrath, pierced with the sharp shafts that son of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः क्षणेन क्षितिपं क्षतजप्रतिमेक्षणः।  
+ततः क्षणेन क्षितिपं क्षतज-प्रतिमेक्षणः।  
 क्षयं निनीषुर्निशितैर्भीमो विव्याध पत्रिभिः ॥ ११ ॥
 </details>
 
@@ -281,7 +281,7 @@ Then Duryodhana, excited with wrath, pierced with the sharp shafts that son of t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स शराचितसर्वाङ्गः क्रुद्धो विव्याध पाण्डवम्।  
-नाराचैरर्करश्म्याभैर्भीमसेनं स्मयन्निव ॥ १२ ॥
+नाराचैर् अर्करश्म्याभैर् भीमसेनं स्मयन्निव ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -338,7 +338,7 @@ Then Bhima, with eyes red in wrath, desirous of despatching the king to Yama's a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनं पीड्‌यमानं दृष्ट्वा भीमेन मारिष।  
-चुक्षोभयिषुरभ्यागादङ्गो मातङ्गमास्थितः ॥ १४ ॥
+चुक्षोभयिषुरभ्यागाद् अङ्गो मातङ्गमास्थितः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -362,7 +362,7 @@ Then Duryodhana, mangled all over with arrows and excited with rage, pierced Bhi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमापतन्तं नागेन्द्रमम्बुदप्रतिमस्वनम् ।  
+तमापतन्तं नागेन्द्रम् अम्बुद-प्रतिमस्वनम् ।  
 कुम्भान्तरे भीमसेनो नाराचैरार्दयद् भृशम् ॥ १५ ॥
 </details>
 
@@ -457,7 +457,7 @@ While the elephant was falling down, the Mleccha king also was falling down it. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् निपतिते वीरे सम्प्राद्रवत सा चमूः।  
-सम्भ्रान्ताश्वद्विपरथा पदातीनवमृद्नती ॥ १८ ॥
+सम्भ्रान्ताश्वद्-विपरथा पदातीनवमृद्नती ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -552,7 +552,7 @@ With its two (fore) legs and trunk contracted, filled with rage, and with eyes r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यावृत्तनयनः क्रुद्धः प्रमथन्निव पाण्डवम्।  
-वृकोदररथं साश्वमविशेषमचूर्णयत् ॥ २२ ॥
+वृकोदररथं साश्वमविशेषम् अचूर्णयत् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -610,7 +610,7 @@ Then Bhima ran forward and got under the elephant's body, for he knew the scienc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गात्राभ्यन्तरगो भूत्वा करेणाताडयन्मुहुः ।  
-लालयामास तं नागं वधाकाङ्क्षिणमव्ययम् ॥ २४ ॥
+लालयामास तं नागं वधाकाङ्क्षिणम् अव्ययम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -629,7 +629,7 @@ Then Bhima ran forward and got under the elephant's body, for he knew the scienc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुलालचक्रवन्नागस्तदा तूर्णमथाभ्रमत् ।  
+कुलालचक्रवन्नागस् तदा तूर्णमथाभ्रमत् ।  
 नागायुतबलः श्रीमान् कालयानो वृकोदरम् ॥ २५ ॥
 </details>
 
@@ -654,7 +654,7 @@ Thereupon, the latter began to quickly turn round like a potter's wheel.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमोऽपि निष्क्रम्य ततः सुप्रतीकाग्रतोऽभवत्।  
+भीमोऽपि निष्क्रम्य ततः सुप्रतीकाग्रतो ऽभवत्।  
 भीमं करेणावनम्य जानुभ्यामभ्यताडयत् ॥ २६ ॥
 </details>
 
@@ -730,7 +730,7 @@ And he waited there, expecting the arrival of a hostile elephant of his own army
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमोऽपि नागगात्रेभ्यो विनिःसृत्यापयाज्जवात् ।  
+भीमोऽपि नागगात्रेभ्यो विनिःसृत्यापयाज् जवात् ।  
 ततः सर्वस्य सैन्यस्य नादः समभवन्महान् ॥ २९ ॥
 </details>
 
@@ -912,7 +912,7 @@ O monarch, the feat that we then beheld, achieved by old Bhagadatta with his ele
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो राजा दशार्णानां प्राग्ज्योतिषमुपाद्रवत् ॥ ३५ ॥  
+ततो राजा दशार्णानां प्राग्-ज्योतिषम् उपाद्रवत् ॥ ३५ ॥  
 तिर्यग्यातेन नागेन समदेनाशुगामिना ।
 </details>
 
@@ -943,7 +943,7 @@ Then the ruler of the Dasarnas rushed against the king of the Pragjyotisha, on a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्युद्धं समभवन्नागयोर्भीमरूपयोः ॥ ३६ ॥  
+तयोर्युद्धं समभवन्नागयोर् भीम-रूपयोः ॥ ३६ ॥  
 सपक्षयोः पर्वतयोर्यथा सद्रुमयोः पुरा।
 </details>
 
@@ -974,8 +974,8 @@ Then the ruler of the Dasarnas rushed against the king of the Pragjyotisha, on a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राग्ज्योतिषपतेर्नागः संनिवृत्यापसृत्य च ॥ ३७ ॥  
-पार्श्वे दशार्णाधिपतेर्भित्त्वा नागमपातयत् ।
+प्राग्-ज्योतिष-पतेर् नागः संनिवृत्यापसृत्य च ॥ ३७ ॥  
+पार्श्वे दशार्णाधिपतेर् भित्त्वा नागमपातयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1005,7 +1005,7 @@ The battle then that took place between those two elephants of awful size, resem
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तोमरैः सूर्यरश्म्याभैर्भगदत्तोऽथ सप्तभिः ॥ ३८ ॥  
+तोमरैः सूर्यरश्म्याभैर् भगदत्तो ऽथ सप्तभिः ॥ ३८ ॥  
 जघान द्विरदस्थं तं शत्रुं प्रचलितासनम्।
 </details>
 
@@ -1163,7 +1163,7 @@ Then the king of the Pragjyotisha, pressing (with his toe) his huge elephant, ur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिनेः पौत्रस्य तु रथं परिगृह्य महाद्विपः ॥ ४३ ॥  
-अभिचिक्षेप वेगेन युयुधानस्त्वपाक्रमत् ।
+अभिचिक्षेप वेगेन युयुधानस्त्व् अपाक्रमत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1349,7 +1349,7 @@ As the Panchalas fled in all directions, loud and awful was the noise that arose
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगदत्तेन समरे काल्यमानेषु पाण्डुषु ॥ ४९ ॥  
-प्राग्ज्योतिषमभिक्रुद्धः पुनर्भीमः समभ्ययात् ।
+प्राग्-ज्योतिषम् अभिक्रुद्धः पुनर्भीमः समभ्ययात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1410,8 +1410,8 @@ The latter's elephant then frightened the steeds of advancing Bhima by drenching
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तमभ्ययात् तूर्णं रुचिपर्वाऽऽकृतीसुतः ॥ ५१ ॥  
-समघ्नञ्छरवर्षेण रथस्थोऽन्तकसंनिभः ।
+ततस्तमभ्ययात् तूर्णं रुचि-पर्वाऽऽकृतीसुतः ॥ ५१ ॥  
+समघ्नञ्छरवर्षेण रथस्थो ऽन्तक-संनिभः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1473,8 +1473,8 @@ Then Bhagadatta, that ruler of the hilly regions, possessed of beautiful limbs, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् निपतिते वीरे सौभद्रो द्रौपदीसुतः ॥ ५३ ॥  
-चेकितानो धृष्टकेतुर्युयुत्सुश्चार्दयन् द्विपम् ।  
-त एनं शरधाराभिर्धाराभिरिव तोयदाः ॥ ५४ ॥  
+चेकितानो धृष्ट-केतुर्युयुत्सुश् चार्दयन् द्विपम् ।  
+त एनं शर-धाराभिर् धाराभिर् इव तोयदाः ॥ ५४ ॥  
 सिषिचुर्भैरवान् नादान् विनदन्तो जिघांसवः।
 </details>
 
@@ -1619,8 +1619,8 @@ Meanwhile, king Bhagadatta on his elephant, shooting shafts on the foe, looked r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमार्जुनिर्द्वादशभिर्युयुत्सुर्दशभिः शरैः ।  
-त्रिभिस्त्रिभिर्द्रौपदेया धृष्टकेतुश्च विव्यधुः ॥ ६० ॥
+तमार्जुनिर् द्वादशभिर्युयुत्सुर्दशभिः शरैः ।  
+त्रिभिस्त्रिभिर् द्रौपदेया धृष्टकेतुश्च विव्यधुः ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1650,7 +1650,7 @@ Arjuna's son then pierced him with a dozen shafts, and Yuyutsu with ten, and eac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽतियत्नार्पितैर्बाणैराचितो द्विरदो बभौ ।  
+सो ऽतियत्नार्पितैर् बाणैर् आचितो द्विरदो बभौ ।  
 संस्यूत इव सूर्यस्य रश्मिभिर्जलदो महान् ॥ ६१ ॥
 </details>
 
@@ -1675,7 +1675,7 @@ Afflicted with those shafts of the foe, that elephant then, urged by its riders 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नियन्तुः शिल्पयत्नाभ्यां प्रेरितोऽरिशरार्दितः ।  
+नियन्तुः शिल्पयत्नाभ्यां प्रेरितो ऽरिशरार्दितः ।  
 परिचिक्षेप तान् नागः स रिपून् सव्यदक्षिणम् ॥ ६२ ॥
 </details>
 
@@ -1769,8 +1769,8 @@ Like the cawing of quickly retreating crows when assailed by hawks, a loud and c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो ध्वनिर्द्विरदरथाश्वपार्थिवै-  
-र्भयाद् द्रवद्भिर्जनितोऽतिभैरवः ।  
+ततो ध्वनिर् द्विरद-रथाश्व-पार्थिवै-  
+र्भयाद् द्रवद्भिर् जनितो ऽतिभैर् अवः ।  
 क्षितिं वियद् द्यां विदिशो दिशस्तथा  
 समावृणोत् पार्थिव संयुगे ततः ॥ ६६ ॥
 </details>

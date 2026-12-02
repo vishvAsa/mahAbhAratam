@@ -85,7 +85,7 @@ And what did the offspring of the Sun, Karna, and the mighty Sakuni, and Bhishma
 
 एवं गतेषु पार्थेषु विसृष्टे च सुयोधने।  
 आगते हास्तिनपुरं मोक्षिते पाण्डुनन्दनैः ॥ ३ ॥  
-भीष्मोऽब्रवीन्महाराज धार्तराष्ट्रमिदं वचः ।
+भीष्मोऽब्रवीन् महा-राज धार्तराष्ट्रमिदं वचः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -276,7 +276,7 @@ And, O foremost of kings, O son of the monarch! while thou with thy army wert cr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादहं क्षमं मन्ये पाण्डवैस्तैर्महात्मभिः।  
+तस्मादहं क्षमं मन्ये पाण्डवैस् तैर् महात्मभिः।  
 संधिं संधिविदां श्रेष्ठ कुलस्यास्य विवृद्धये ॥ १० ॥
 </details>
 
@@ -537,7 +537,7 @@ I shall never, O Bharata, bear these words that Bhishma had said in thy presence
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जेष्यामि पृथिवीं राजन् सशैलवनकाननाम्।  
-जिता च पाण्डवैर्भूमिश्चतुर्भिर्बलशालिभिः ॥ २० ॥  
+जिता च पाण्डवैर् भूमिश्चतुर्भिर्बल-शालिभिः ॥ २० ॥  
 तामहं ते विजेष्यामि एक एव न संशयः।  
 सम्पश्यतु सुदुर्बुद्धिर्भीष्मः कुरुकुलाधमः ॥ २१ ॥
 </details>
@@ -635,7 +635,7 @@ Let him this day witness my might, and blame himself. Do thou, O king, command m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धन्योऽस्म्यनुगृहीतोऽस्मि यस्य मे त्वं महाबलः।  
+धन्योऽस्म्यनुगृहीतो ऽस्मि यस्य मे त्वं महाबलः।  
 हितेषु वर्तसे नित्यं सफलं जन्म चाद्य मे ॥ २५ ॥
 </details>
 
@@ -655,7 +655,7 @@ Let him this day witness my might, and blame himself. Do thou, O king, command m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा च मन्यसे वीर सर्वशत्रुनिबर्हणम्।  
+यदा च मन्यसे वीर सर्व-शत्रु-निबर्हणम्।  
 तदा निर्गच्छ भद्रं ते ह्यनुशाधि च मामिति ॥ २६ ॥
 </details>
 

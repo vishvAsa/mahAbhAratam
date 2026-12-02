@@ -24,7 +24,7 @@ title_full = "057 भीमसेन और दुर्योधनका ग�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुर्योधनो दृष्ट्वा भीमसेनं तथागतम्।  
-प्रत्युद्ययावदीनात्मा वेगेन महता नदन् ॥ १ ॥
+प्रत्युद्ययाव् अदीनात्मा वेगेन महता नदन् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -79,7 +79,7 @@ They encountered each other like two bulls encountering each other with their ho
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभवच्च तयोर्युद्धं तुमुलं लोमहर्षणम्।  
-जिगीषतोर्यथान्योन्यमिन्द्रप्रह्लादयोरिव ॥ ३ ॥
+जिगीषतोर् यथान्योन्यम् इन्द्र-प्रह्लादयोर् इव ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -213,7 +213,7 @@ Indeed, when those two warriors of great energy, those two foremost of men, both
 तौ तु दृष्ट्वा महावीर्यौ समाश्वस्तौ नरर्षभौ।  
 बलिनौ वारणौ यद्वद् वासितार्थे मदोत्कटौ ॥ ८ ॥  
 समानवीर्यौ सम्प्रेक्ष्य प्रगृहीतगदावुभौ ।  
-विस्मयं परमं जग्मुर्देवगन्धर्वमानवाः ॥ ९ ॥
+विस्मयं परमं जग्मुर् देव-गन्धर्वमानवाः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -294,7 +294,7 @@ Those two cousins, those two foremost of mighty men, once again rushing at each 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यमदण्डोपमां गुर्वीमिन्द्राशनिमिवोद्यताम् ।  
+यमदण्डोपमां गुर्वीमिन्द्राश-निमिवोद्यताम् ।  
 ददृशुः प्रेक्षका राजन् रौद्रीं विशसनीं गदाम् ॥ १२ ॥  
 आविद्ध‌्यतो गदां तस्य भीमसेनस्य संयुगे।  
 शब्दः सुतुमुलो घोरो मुहूर्तं समपद्यत ॥ १३ ॥
@@ -378,7 +378,7 @@ Indeed, the heroic Vrikodara, O Bharata, as he careered in diverse courses, pres
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ परस्परमासाद्य यत्तावन्योन्यरक्षणे ।  
+तौ परस्परमासाद्य यत्ताव् अन्योन्य-रक्षणे ।  
 मार्जाराविव भक्षार्थे ततक्षाते मुहुर्मुहुः ॥ १६ ॥
 </details>
 
@@ -469,9 +469,9 @@ He advanced straight against the enemy.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिद्रवणमाक्षेपमवस्थानं सविग्रहम् ।  
-परिवर्तनसंवर्तमवप्लुतमुपप्लुतम् ॥ १९ ॥  
-उपन्यस्तमपन्यस्तं गदायुद्धविशारदौ ।  
+अभिद्रवणमाक्षेपम् अवस्थानं सविग्रहम् ।  
+परिवर्तन-संवर्तमवप्लुतमुपप्लुतम् ॥ १९ ॥  
+उपन्यस्तम् अपन्यस्तं गदायुद्धविशारदौ ।  
 एवं तौ विचरन्तौ तु परस्परमविध्यताम् ॥ २० ॥
 </details>
 
@@ -532,7 +532,7 @@ He made ruses for drawing his foe.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ दर्शयन्तौ समरे युद्धक्रीडां समन्ततः।  
-गदाभ्यां सहसान्योन्यमाजघ्नतुररिंदमौ ॥ २२ ॥
+गदाभ्यां सहसान्योन्यमाजघ्न-तुररिंदमौ ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -635,7 +635,7 @@ He avoided the blows of his foe by moving away in bent postures or jumping aloft
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा तु चरतस्तस्य भीमस्य रणमूर्धनि ॥ २६ ॥  
-दुर्योधनो महाराज पार्श्वदेशेऽभ्यताडयत् ।
+दुर्योधनो महाराज पार्श्व-देशेऽभ्यताडयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,7 +904,7 @@ Coursing in diverse kinds of circles, adopting each motion at the proper time, S
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ दर्शयन्तौ समरे युद्धक्रीडां समन्ततः ॥ ३५ ॥  
-गदाभ्यां सहसान्योन्यमाजघ्नतुररिंदमौ ।
+गदाभ्यां सहसान्योन्यमाजघ्न-तुररिंदमौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1038,7 +1038,7 @@ Meanwhile those two chastisers of foes, displaying on every side their skill in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सविस्फुलिङ्गो निर्ह्रादस्तयोस्तत्राभिघातजः ॥ ४० ॥  
+सविस्फुलिङ्गो निर्ह्राद् अस्तयोस् तत्राभिघातजः ॥ ४० ॥  
 प्रादुरासीन्महाराज सृष्टयोर्वज्रयोरिव ।
 </details>
 
@@ -1096,7 +1096,7 @@ Beholding Bhima firmly stationed on the field, thy mighty son, careering in more
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तां नामृष्यत कौरव्यो गदां प्रतिहतां रणे ॥ ४२ ॥  
-मत्तो द्विप इव क्रुद्धः प्रतिकुञ्जरदर्शनात्।
+मत्तो द्विप इव क्रुद्धः प्रतिकुञ्जर-दर्शनात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1173,7 +1173,7 @@ Beholding Bhima firmly stationed on the field, thy mighty son, careering in more
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्चर्यं चापि तद् राजन् सर्वसैन्यान्यपूजयन् ॥ ४५ ॥  
+आश्चर्यं चापि तद् राजन् सर्व-सैन्यान्यपूजयन् ॥ ४५ ॥  
 यद् गदाभिहतो भीमो नाकम्पत पदात् पदम्।
 </details>
 
@@ -1392,7 +1392,7 @@ Filled with rage at that blow, Bhima then rushed at thy son like an elephant rus
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु तेन प्रहारेण मातङ्ग इव रोषितः ॥ ५३ ॥  
-हस्तिवद्धस्तिसंकाशमभिदुद्राव ते सुतम् ।
+हस्ति-वद् धस्तिसंकाशमभिदुद्राव ते सुतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1640,8 +1640,8 @@ Thus struck in that battle, the son of Pritha, O monarch, looked beautiful, as h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गदां वीरहणीमयोमयीं  
-प्रगृह्य वज्राशनितुल्यनिःस्वनाम् ।  
-अताडयच्छत्रुममित्रकर्षणो  
+प्रगृह्य वज्राशनितुल्य-निःस्वनाम् ।  
+अताडयच्छत्रुम-मित्र-कर्षणो  
 बलेन विक्रम्य धनंजयाग्रजः ॥ ६३ ॥
 </details>
 
@@ -1674,8 +1674,8 @@ The elder brother of Dhananjaya, then, that crusher of foes, taking up his hero-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भीमसेनाभिहतस्तवात्मजः  
-पपात संकम्पितदेहबन्धनः ।  
+स भीम-सेनाभिहतस्तवात्मजः  
+पपात संकम्पित-देह-बन्धनः ।  
 सुपुष्पितो मारुतवेगताडितो  
 वने यथा शाल इवावघूर्णितः ॥ ६४ ॥
 </details>
@@ -1784,8 +1784,8 @@ By the descent of his mace, whose violence resembled that of the thunder, he had
 
 ततोऽन्तरिक्षे निनदो महानभूद्  
 दिवौकसामप्सरसां च नेदुषाम् ।  
-पपात चोच्चैरमरप्रवेरितं  
-विचित्रपुष्पोत्करवर्षमुत्तमम् ॥ ६८ ॥
+पपात चोच्चैरमर-प्रवेरितं  
+विचित्र-पुष्पोत्कर-वर्षम् उत्तमम् ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1883,8 +1883,8 @@ Recovering his senses in a moment, and wiping his face which had been dyed with 
 
 (ततो यमौ यमसदृशौ पराक्रमे  
 सपार्षतः शिनितनयश्च वीर्यवान् ।  
-समाह्वयन्नहमित्यभित्वरं-  
-स्तवात्मजं समभियजुर्जयैषिणः ॥
+समाह्वयन्नहमित्य् अभित्वरं-  
+स्तवात्मजं समभियजुर् जयैषिणः ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1907,7 +1907,7 @@ Recovering his senses in a moment, and wiping his face which had been dyed with 
 
 निगृह्य तान् पुनरपि पाण्डवो बली  
 तवात्मजं स्वयमभिगम्य कालवत् ।  
-चचार च व्यपगतखेदवेपथुः  
+चचार च व्यपगत-खेद-वे पथुः  
 सुरेश्वरो नमुचिमिवोत्तमं रणे ॥)
 </details>
 

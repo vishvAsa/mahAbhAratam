@@ -24,7 +24,7 @@ title_full = "024 भूरिश्रवाके पास उसकी प�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोमदत्तसुतं पश्य युयुधानेन पातितम्।  
-वितुद्यमानं विहगैर्बहुभिर्माधवान्तिके ॥ १ ॥
+वितुद्यमानं विहगैर् बहुभिर् माधवान्तिके ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -174,7 +174,7 @@ By good luck, thou seest not thy heroic son, who bore the device of the sacrific
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकवस्त्रार्धसंवीताः प्रकीर्णासितमूर्धजाः ।  
+एकवस्त्रार्ध-संवीताः प्रकीर्णासित-मूर्धजाः ।  
 स्नुषास्ते परिधावन्ति हतापत्या हतेश्वराः ॥ ७ ॥
 </details>
 
@@ -462,7 +462,7 @@ Here is that arm which slew foes and dispelled the fears of friends, which gave 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वासुदेवस्य सांनिध्ये पार्थेनाक्लिष्टकर्मणा ।  
+वासुदेवस्य सांनिध्ये पार्थेनाक्लिष्ट-कर्मणा ।  
 युध्यतः समरेऽन्येन प्रमत्तस्य निपातितः ॥ २० ॥
 </details>
 
@@ -703,7 +703,7 @@ Like those acquired by my sons, O puissant one, by the use of weapons, this one 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथं च नायं तत्रापि पुत्रान्मे भ्रातृभिः सह।  
-विरोधयेदृजुप्रज्ञाननृजुर्मधुसूदन ॥ ३० ॥
+विरोधयेद् ऋजु-प्रज्ञान् अनृजुर् मधुसूदन ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -83,7 +83,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भक्तिवादेन पार्थानामकस्मान्मधुसूदन ।  
+भक्तिवादेन पार्थानामकस्मान् मधुसूदन ।  
 भवान् गर्हयते नित्यं किं समीक्ष्य बलाबलम् ॥ ३ ॥
 </details>
 
@@ -163,7 +163,7 @@ I, however, do not find the least fault in myself. Yet all of you, including the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न चाहं कंचिदत्यर्थमपराधमरिंदम ।  
+न चाहं कंचिदत्यर्थमपराधम् अरिंदम ।  
 विचिन्तयन् प्रपश्यामि सुसूक्ष्ममपि केशव ॥ ६ ॥
 </details>
 
@@ -350,7 +350,7 @@ We cannot bow down to Indra himself, let alone the sons of Pandu.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न च तं कृष्ण पश्यामि क्षत्रधर्ममनुष्ठितम्।  
+न च तं कृष्ण पश्यामि क्षत्र-धर्मम् अनुष्ठितम्।  
 उत्सहेत युधा जेतुं यो नः शत्रुनिबर्हण ॥ १३ ॥
 </details>
 
@@ -395,7 +395,7 @@ I do not, O Krishna, see the man, observant of Kshatriya virtues, who can, O sla
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वधर्ममनुपश्यन्तो यदि माधव संयुगे।  
+स्व-धर्ममनुपश्यन्तो यदि माधव संयुगे।  
 अस्त्रेण निधनं काले प्राप्स्यामः स्वर्ग्यमेव तत् ॥ १५ ॥
 </details>
 
@@ -570,7 +570,7 @@ Even this is the duty of Kshatriyas; even this is ever my opinion.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राज्यांशश्चाभ्यनुज्ञातो यो मे पित्रा पुराभवत्।  
+राज्यांशश् चाभ्यनुज्ञातो यो मे पित्रा पुराभवत्।  
 न स लभ्यः पुनर्जातु मयि जीवति केशव ॥ २२ ॥
 </details>
 
@@ -599,7 +599,7 @@ That share in the kingdom which was formerly given them by my father shall never
 न्यस्तशस्त्रा वयं ते वाप्युपजीवाम माधव।  
 अप्रदेयं पुरा दत्तं राज्यं परवतो मम ॥ २३ ॥  
 अज्ञानाद् वा भयाद् वापि मयि बाले जनार्दन।  
-न तदद्य पुनर्लभ्यं पाण्डवैर्वृष्णिनन्दन ॥ २४ ॥
+न तदद्य पुनर्लभ्यं पाण्डवैर् वृष्णि-नन्दन ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -642,7 +642,7 @@ As long, O Janardana, as king Dhritarashtra liveth, both ourselves and they, she
 
 ध्रियमाणे महाबाहौ मयि सम्प्रति केशव।  
 यावद्धि तीक्ष्णया सूच्या विध्येदग्रेण केशव।  
-तावदप्यपरित्याज्यं भूमेर्नः पाण्डवान् प्रति ॥ २५ ॥
+तावद् अप्य् अपरित्याज्यं भूमेर्नः पाण्डवान् प्रति ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

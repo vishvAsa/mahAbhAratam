@@ -84,7 +84,7 @@ And Galava and Garuda both saluted her by bending their heads, and worshipped he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिद्धमन्नं तया दत्तं बलिमन्त्रोपबृंहितम्।  
+सिद्धमन्नं तया दत्तं बलि-मन्त्रोपबृंहितम्।  
 भुक्त्वा तृप्तावुभौ भूमौ सुप्तौ तावनुमोहितौ ॥ ३ ॥
 </details>
 
@@ -110,7 +110,7 @@ And having taken their seats, both of them took the cooked food the lady offered
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुहूर्तात् प्रतिबुद्धस्तु सुपर्णो गमनेप्सया।  
-अथ भ्रष्टतनूजाङ्गमात्मानं ददृशे खगः ॥ ४ ॥
+अथ भ्रष्ट-तनूजाङ्गम् आत्मानं ददृशे खगः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -293,7 +293,7 @@ Whether I acted rightly or wrongly, even this was the wish, evidently against th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सा तौ तदाब्रवीत् तुष्टा पतगेन्द्रद्विजर्षभौ।  
+सा तौ तदाब्रवीत् तुष्टा पतगेन्द्रद्-विजर्षभौ।  
 न भेतव्यं सुपर्णोऽसि सुपर्ण त्यज सम्भ्रमम् ॥ १२ ॥
 </details>
 
@@ -429,7 +429,7 @@ At these words of that lady Garuda had his wings again, and they became even str
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनुज्ञातस्तु शाण्डिल्या यथागतमुपागमत् ।  
-नैव चासादयामास तथारूपांस्तुरंगमान् ॥ १८ ॥
+नैव चासादयामास तथा-रूपांस् तुरंगमान् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -132,7 +132,7 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नमो ब्राह्मणयज्ञाय ये च यज्ञविदो जनाः।  
-स्वयज्ञं ब्राह्मणा हित्वा क्षत्रयज्ञमिहास्थिताः ॥ ५ ॥
+स्वयज्ञं ब्राह्मणा हित्वा क्षत्र यज्ञम् इहास्थिताः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -156,7 +156,7 @@ Alas, the Brahmanas, having given up the Sacrifice that is ordained for them, ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लुब्धैर्वित्तपरैर्ब्रह्मन् नास्तिकैः सम्प्रवर्तितम् ।  
+लुब्धैर् वित्त-परैर् ब्रह्मन् नास्तिकैः सम्प्रवर्तितम् ।  
 वेदवादानविज्ञाय सत्याभासमिवानृतम् ॥ ६ ॥
 </details>
 
@@ -269,7 +269,7 @@ From Sacrifices spring progeny like clear water from the firmament. The libation
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लुब्धेभ्यो जायते लुब्धः समेभ्यो जायते समः।  
-यजमाना यथाऽऽत्मानमृत्विजश्च तथा प्रजाः ॥ १० ॥
+यजमाना यथाऽऽत्मानमृत्-विजश् च तथा प्रजाः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -296,7 +296,7 @@ From Sacrifices spring progeny like clear water from the firmament. The libation
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्ञात् प्रजा प्रभवति नभसोऽम्भ इवामलम्।  
-अग्नौ प्रास्ताहुतिर्ब्रह्मन्नादित्यमुपगच्छति ॥ ११ ॥  
+अग्नौ प्रास्ता-हुतिर् ब्रह्मन्नादित्यमुपगच्छति ॥ ११ ॥  
 आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः।
 </details>
 
@@ -463,7 +463,7 @@ They that are conversant with the distinction between body and soul, that are de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्ययज्ञा दमयज्ञा अर्थलुब्धार्थतृप्तयः ॥ १८ ॥  
+सत्ययज्ञा दमयज्ञा अर्थ-लुब्धार्थ-तृप्तयः ॥ १८ ॥  
 उत्पन्नत्यागिनः सर्वे जना आसन्नमत्सराः।
 </details>
 
@@ -483,8 +483,8 @@ They that are conversant with the distinction between body and soul, that are de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षेत्रक्षेत्रज्ञतत्त्वज्ञाः स्वयज्ञपरिनिष्ठिताः ॥ १९ ॥  
-ब्राह्मं वेदमधीयन्तस्तोषयन्त्यपरानपि ।
+क्षेत्र-क्षेत्रज्ञ-तत्त्वज्ञाः स्व-यज्ञ-परिनिष्ठिताः ॥ १९ ॥  
+ब्राह्मं वेदम् अधीयन्तस्तोषयन्त्य् अपरानपि ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -556,7 +556,7 @@ As one who is gratified with all kinds of taste feels no desire for any particul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्माधारा धर्मसुखाः कृत्स्नव्यवसितास्तथा ॥ २२ ॥  
+धर्माधारा धर्मसुखाः कृत्स्न-व्यवसितास् तथा ॥ २२ ॥  
 अस्ति नस्तत्त्वतो भूय इति प्राज्ञस्त्ववेक्षते।
 </details>
 
@@ -739,7 +739,7 @@ Of those, however, that are truly wise (viz., those who sacrifice without being 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आवृत्तिस्तस्य चैकस्य नास्त्यावृत्तिर्मनीषिणः ।  
+आवृत्तिस्तस्य चैकस्य नास्त्या-वृत्तिर् मनीषिणः ।  
 उभौ तौ देवयानेन गच्छतो जाजले यथा ॥ ३१ ॥
 </details>
 
@@ -767,7 +767,7 @@ In consequence of the success that attends the purposes formed in the mind of su
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वयं चैषामनडुहो युज्यन्ति च वहन्ति च।  
-स्वयमुस्राश्च दुह्यन्ते मनःसंकल्पसिद्धिभिः ॥ ३२ ॥
+स्वयमुस्राश्च दुह्यन्ते मनः-संकल्प-सिद्धिभिः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -842,7 +842,7 @@ The gods know him for a Brahmana who has given up all desire of fruit, who hath 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निराशिषमनारम्भं निर्नमस्कारमस्तुतिम् ।  
+निराशिषमनारम्भं निर्नमस्कारम् अस्तुतिम् ।  
 अक्षीणं क्षीणकर्माणं तं देवा ब्राह्मणं विदुः ॥ ३५ ॥
 </details>
 
@@ -1059,7 +1059,7 @@ All rivers are as sacred as the Saraswati, and all mountains are sacred.
 
 जाजले तीर्थमात्मैव मा स्म देशातिथिर्भव।  
 एतानीदृशकान् धर्मानाचरन्निह जाजले ॥ ४३ ॥  
-कारणैर्धर्ममन्विच्छन् स लोकानाप्नुते शुभान्।
+कारणैर् धर्मम् अन्विच्छन् स लोकानाप्नुते शुभान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

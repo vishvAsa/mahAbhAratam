@@ -62,7 +62,7 @@ _धृतराष्ट्रने पूछा—_ संजय! रणभ�
 
 हतं दुर्योधनं दृष्ट्वा भीमसेनेन संयुगे।  
 सिंहेनेव महाराज मत्तं वनगजं यथा ॥ २ ॥  
-प्रहृष्टमनसस्तत्र कृष्णेन सह पाण्डवाः।
+प्रहृष्टमनसस् तत्र कृष्णेन सह पाण्डवाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -516,7 +516,7 @@ Even these were the words addressed to Bhimasena by the assembled eulogists on t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बहुशो विदुरद्रोणकृपगाङ्गेयसृञ्जयैः ॥ २० ॥  
+बहुशो विदुर-द्रोण-कृपगाङ्गेय-सृञ्जयैः ॥ २० ॥  
 पाण्डुभ्यः प्रार्थ्यमानोऽपि पित्र्यमंशं न दत्तवान्।
 </details>
 
@@ -550,7 +550,7 @@ This sinful, shameless, and covetous wretch, surrounded by sinful counsellors an
 नैष योग्योऽद्य मित्रं वा शत्रुर्वा पुरुषाधमः ॥ २१ ॥  
 किमनेनातिभुग्नेन वाग्भिः काष्ठसधर्मणा ।  
 रथेष्वारोहत क्षिप्रं गच्छामो वसुधाधिपाः ॥ २२ ॥  
-दिष्ट्‌या हतोऽयं पापात्मा सामात्यज्ञातिबान्धवः।
+दिष्ट्‌या हतोऽयं पापात्मा सामात्य-ज्ञातिबान्धवः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -621,7 +621,7 @@ This wretch is not now fit to be regarded either as a friend or a foe! What use 
 
 दृष्टिं भ्रूसङ्कटां कृत्वा वासुदेवे न्यपातयत्।  
 अर्धोन्नतशरीरस्य रूपमासीन्नृपस्य तु ॥ २५ ॥  
-क्रुद्धस्याशीविषस्येव च्छिन्नपुच्छस्य भारत ।
+क्रुद्धस्याशी-विषस्येव च्छिन्नपुच्छस्य भारत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -653,7 +653,7 @@ By good luck, this sinful wretch hath been slain with his counsellors and kinsme
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राणान्तकरिणीं घोरां वेदनामप्यचिन्तयन् ॥ २६ ॥  
-दुर्योधनो वासुदेवं वाग्भिरुग्राभिरार्दयत् ।
+दुर्योधनो वासुदेवं वाग्भिर् उग्राभिर् आर्दयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -746,7 +746,7 @@ Dost thou think I did not mark it when Arjuna (acting under thy advice) hinted i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घातयित्वा महीपालानृजुयुद्धान् सहस्रशः ॥ २९ ॥  
-जिह्मैरुपायैर्बहुभिर्न ते लज्जा न ते घृणा।
+जिह्मैर् उपायैर् बहुभिर् न ते लज्जा न ते घृणा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -934,7 +934,7 @@ Similarly, the mighty Bhurishrava, with one of his arms lopped off and while obs
 कुर्वाणश्चोत्तमं कर्म कर्णः पार्थजिगीषया ॥ ३५ ॥  
 व्यंसनेनाश्वसेनस्य पन्नगेन्द्रस्य वै पुनः।  
 पुनश्च पतिते चक्रे व्यसनार्तः पराजितः ॥ ३६ ॥  
-पातितः समरे कर्णश्चक्रव्यग्रोऽग्रणीर्नृणाम् ।
+पातितः समरे कर्णश् चक्र-व्यग्रो ऽग्रणीर्नृणाम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -997,7 +997,7 @@ Karna had done a great feat for vanquishing Partha. Thou, however, causedst Aswa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वया पुनरनार्येण जिह्ममार्गेण पार्थिवाः ॥ ३८ ॥  
-स्वधर्ममनुतिष्ठन्तो वयं चान्ये च घातिताः।
+स्व-धर्ममनुतिष्ठन्तो वयं चान्ये च घातिताः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1196,7 +1196,7 @@ Through the sinful Jayadratha again, Krishna was on another occasion persecuted 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(कुर्वाणं कर्म समरे पाण्डवानर्थकाङ्क्षिणम्।  
+(कुर्वाणं कर्म समरे पाण्डवान् अर्थ-काङ्क्षिणम्।  
 यच्छिखण्ड्‌यवधीद् भीष्मं मित्रार्थे न व्यतिक्रमः॥
 </details>
 
@@ -1216,7 +1216,7 @@ Through the sinful Jayadratha again, Krishna was on another occasion persecuted 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वधर्मं पृष्ठतः कृत्वा आचार्यस्त्वत्प्रियेप्सया।  
+स्वधर्मं पृष्ठतः कृत्वा आचार्यस् त्वत्-प्रियेप्सया।  
 पार्षतेन हतः संख्ये वर्तमानोऽसतां पथि॥
 </details>
 
@@ -1508,7 +1508,7 @@ _दुर्योधनने कहा—_ मैंने विधिपू
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदिष्टं क्षत्रबन्धूनां स्वधर्ममनुपश्यताम् ॥ ५१ ॥  
+यदिष्टं क्षत्रबन्धूनां स्व-धर्ममनुपश्यताम् ॥ ५१ ॥  
 तदिदं निधनं प्राप्तं को नु स्वन्ततरो मया।
 </details>
 
@@ -1765,7 +1765,7 @@ Hearing (invisible beings cry out) that Bhishma and Drona and Karna and Bhurishr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तांस्तु चिन्तापरान्‌ दृष्ट्वा पाण्डवान् दीनचेतसः।  
-प्रोवाचेदं वचः कृष्णो मेघदुन्दुभिनिःस्वनः ॥ ६० ॥
+प्रोवाचेदं वचः कृष्णो मेघ-दुन्दुभि-निःस्वनः ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1789,7 +1789,7 @@ If ye had put forth all your prowess, even then ye could never have slain them i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नैष शक्योऽतिशीघ्रास्त्रस्ते च सर्वे महारथाः।  
+नैष शक्यो ऽतिशीघ्रास्त्रस्ते च सर्वे महारथाः।  
 ऋजुयुद्धेन विक्रान्ता हन्तुं युष्माभिराहवे ॥ ६१ ॥
 </details>
 
@@ -1880,7 +1880,7 @@ King Duryodhana also could never be slain in a fair encounter! The same is the c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते हि सर्वे महात्मानश्चत्वारोऽतिरथा भुवि।  
+ते हि सर्वे महात्मानश्चत्वारो ऽतिरथा भुवि।  
 न शक्या धर्मतो हन्तुं लोकपालैरपि स्वयम् ॥ ६५ ॥
 </details>
 
@@ -1905,7 +1905,7 @@ Those four were very high-souled warriors and regarded as Atirathas in the world
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैवायं गदापाणिर्धार्तराष्ट्रो गतक्लमः ।  
+तथैवायं गदा पाणिर्धार्तराष्ट्रो गतक्लमः ।  
 न शक्यो धर्मतो हन्तुं कालेनापीह दण्डिना ॥ ६६ ॥
 </details>
 
@@ -1931,7 +1931,7 @@ Similarly, the son of Dhritarashtra, though fatigued when armed with the mace, c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च वो हृदि कर्तव्यं यदयं घातितो रिपुः।  
-मिथ्यावध्यास्तथोपायैर्बहवः शत्रवोऽधिकाः ॥ ६७ ॥
+मिथ्या-वध्यास्तथोपायैर् बहवः शत्रवोऽधिकाः ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2068,7 +2068,7 @@ All of them blew their conchs and Jadava himself blew Panchajanya, filled with j
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(देवदत्तं प्रहृष्टात्मा शङ्खप्रवरमर्जुनः ।  
+(देवदत्तं प्रहृष्टात्मा शङ्ख-प्रवरम् अर्जुनः ।  
 अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः॥  
 पौण्ड्रं दध्मौ महाशङ्ंख भीमकर्मा वृकोदरः।
 </details>
@@ -2091,7 +2091,7 @@ All of them blew their conchs and Jadava himself blew Panchajanya, filled with j
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नकुलः सहदेवश्च सुघोषमणिपुष्पकौ ॥  
-धृष्टद्युम्नस्तथा जैत्रं सात्यकिर्नन्दिवर्धनम् ।  
+धृष्टद्युम्नस्तथा जैत्रं सात्य-किर्नन्दिवर्धनम् ।  
 तेषां नादेन महता शङ्खानां भरतर्षभ॥  
 आपुपूरे नभः सर्वं पृथिवी च चचाल ह॥
 </details>
@@ -2115,7 +2115,7 @@ All of them blew their conchs and Jadava himself blew Panchajanya, filled with j
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः।  
-पाण्डुसैन्येष्ववाद्यन्त स शब्दस्तुमुलोऽभवत् ॥  
+पाण्डुसैन्येष्व् अवाद्य्-अन्त स शब्दस्तुमुलोऽभवत् ॥  
 अस्तुवन् पाण्डवानन्ये गीर्भिश्च स्तुतिमङ्गलैः।)
 </details>
 

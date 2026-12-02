@@ -23,8 +23,8 @@ title_full = "249 ज्ञानके साधन तथा ज्ञान�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सृजते तु गुणान् सत्त्वं क्षेत्रज्ञस्त्वधितिष्ठति।  
-गुणान् विक्रियतः सर्वानुदासीनवदीश्वरः ॥ १ ॥
+सृजते तु गुणान् सत्त्वं क्षेत्रज्ञस्त्व् अधितिष्ठति।  
+गुणान् विक्रियतः सर्वानुदासीन् अवद् ईश्वरः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -74,7 +74,7 @@ _व्यासजी कहते हैं—_ पुत्र! प्रक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रध्वस्ता न निवर्तन्ते प्रवृत्तिर्नोपलभ्यते।  
+प्रध्वस्ता न निवर्तन्ते प्रवृत्तिर् नोपलभ्यते।  
 एवमेके व्यवस्यन्ति निवृत्तिरिति चापरे ॥ ३ ॥
 </details>
 
@@ -99,7 +99,7 @@ The objects which the understanding creates partake of its own nature. Indeed, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उभयं सम्प्रधार्यैतदध्यवस्येद् यथामति ।  
+उभयं सम्प्रधार्यैतद् अध्यवस्येद् यथामति ।  
 अनेनैव विधानेन भवेद् गर्भशयो महान् ॥ ४ ॥
 </details>
 
@@ -125,7 +125,7 @@ The objects which the understanding creates partake of its own nature. Indeed, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनादिनिधनो ह्यात्मा तं बुद्‌ध्वा विचरेन्नरः।  
-अक्रुध्यन्नप्रहृष्यंश्च नित्यं विगतमत्सरः ॥ ५ ॥
+अक्रुध्यन्न् अप्रहृष्यंश्च नित्यं विगतमत्सरः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -156,7 +156,7 @@ It is by this way that one should attain to eminence and take refuge in one's ow
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवं हृदयग्रन्थिं बुद्धिचिन्तामयं दृढम्।  
-अनित्यं सुखमासीत अशोचंश्छिन्नसंशयः ॥ ६ ॥
+अनित्यं सुखमासीत अशोचंश्छिन्न-संशयः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -381,7 +381,7 @@ That which a man does without expectation of fruits destroys his acts of a forme
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् करोत्यनभिसंधिपूर्वकं  
+यत् करोत्य् अनभिसंधि-पूर्वकं  
 तच्च निर्णुदति तत् पुराकृतम्।  
 न प्रियं तदुभयं न चाप्रियं  
 तस्य तज्जनयतीह कुर्वतः ॥ १४ ॥

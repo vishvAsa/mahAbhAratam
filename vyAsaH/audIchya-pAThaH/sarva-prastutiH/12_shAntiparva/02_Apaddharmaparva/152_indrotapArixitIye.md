@@ -104,7 +104,7 @@ A king, first becoming exceedingly stern, then shows compassion and does good to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हित्वा तु सुचिरं भक्ष्यं भोज्यांश्च तप आस्थितः।  
-इत्येतदभिभूतानामद्भुतं जनमेजय ॥ ४ ॥
+इत्य् एतद् अभिभूतानाम् अद्भुतं जनमेजय ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -134,7 +134,7 @@ All this, O Janamejaya, is certain to appear wonderful to those kings that are s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योऽदुर्लभो भवेद् दाता कृपणो वा तपोधनः।  
-अनाश्चर्यं तदित्याहुर्नातिदूरेण वर्तते ॥ ५ ॥
+अनाश्चर्यं तद् इत्याहुर्नातिदूरेण वर्तते ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -425,7 +425,7 @@ In this connection is cited the following verse composed by Satyavat. (One shoul
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्यस्ति सर्वभूतेषु दुःखमस्मिन् कुतः सुखम्।  
-एवं प्रकृतिभूतानां सर्वसंसर्गयायिनाम् ॥ १६ ॥  
+एवं प्रकृतिभूतानां सर्व-संसर्गयायिनाम् ॥ १६ ॥  
 त्यजतां जीवितं श्रेयो निवृत्ते पुण्यपापके।
 </details>
 
@@ -498,7 +498,7 @@ Of all creatures, their lives are superior who have betaken themselves to renunc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणानां सुखार्थं हि त्वं पाहि वसुधां नृप।  
-यथैवैतान् पुराऽऽक्षैप्सीस्तथैवैतान् प्रसादय ॥ १९ ॥
+यथैवैतान् पुराऽऽक्षैप्सीस् तथैवैतान् प्रसादय ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -528,7 +528,7 @@ Do thou rule the earth, O king, for the sake of the Brahmanas and for the sake o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपि धिक्‌क्रियमाणोऽपि त्यज्यमानोऽप्यनेकधा ।  
+अपि धिक्‌क्रियमाणोऽपि त्यज्यमानोऽप्य् अनेकधा ।  
 आत्मनो दर्शनाद् विप्रान्न हन्तास्मीति मार्गय।  
 घटमानः स्वकार्येषु कुरु निःश्रेयसं परम् ॥ २० ॥
 </details>
@@ -601,7 +601,7 @@ _लांगलाशनिकल्पो वा भवेदन्यः प�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न विशेषेण गन्तव्यमविच्छिन्नेन वा पुनः।  
+न विशेषेण गन्तव्यम् अविच्छिन्नेन वा पुनः।  
 न जातु नाहमस्मीति सुप्रसक्तमसाधुषु ॥ २२ ॥
 </details>
 
@@ -662,7 +662,7 @@ From a sinful act committed only once, one may cleanse one's self by repenting o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 करिष्ये धर्ममेवेति तृतीयात् परिमुच्यते।  
-शुचिस्तीर्थान्यनुचरन् बहुत्वात्परिमुच्यते ॥ २४ ॥
+शुचिस्-तीर्थान्यनुचरन् बहुत्वात्परिमुच्यते ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -688,7 +688,7 @@ One who is desirous of obtaining prosperity should do all that results in blesse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कल्याणमनुकर्तव्यं पुरुषेण बुभूषता ।  
+कल्याणम् अनुकर्तव्यं पुरुषेण बुभूषता ।  
 ये सुगन्धीनि सेवन्ते तथागन्धा भवन्ति ते ॥ २५ ॥  
 ये दुर्गन्धीनि सेवते तथागन्धा भवन्ति ते।  
 तपश्चर्यापरः सद्यः पापाद् विपरिमुच्यते ॥ २६ ॥
@@ -720,7 +720,7 @@ One who is desirous of obtaining prosperity should do all that results in blesse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संवत्सरमुपास्याग्निमभिशस्तः प्रमुच्यते ।  
+संवत्सरम् उपास्याग्निमभिशस्तः प्रमुच्यते ।  
 त्रीणि वर्षाण्युपास्याग्निं भ्रूणहा विप्रमुच्यते ॥ २७ ॥
 </details>
 
@@ -800,8 +800,8 @@ A slayer of creatures is cleansed of his sins by saying from imminent peril as m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपि चाप्सु निमज्जेत जपेस्त्रिरघमर्षणम्।  
-यथाश्वमेधावभृथस्तथा तन्मनुरब्रवीत् ॥ ३० ॥
+अपि चाप्सु निमज्जेत जपेस् त्रि-रघमर्षणम्।  
+यथा-श्वमेधावभृथस् तथा तन्मनुरब्रवीत् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -950,7 +950,7 @@ _बृहस्पतिजीने कहा—_ यदि मुनष्य
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पापं कृत्वाभिमन्येत नाहमस्मीति पूरुषः।  
-तच्चिकीर्षति कल्याणं श्रद्दधानोऽनसूयकः ॥ ३५ ॥
+तच्चिकीर्षति कल्याणं श्रद्-दधानो ऽनसूयकः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1067,7 +1067,7 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः स राजा व्यपनीतकल्मषः  
-श्रेयोवृतः प्रज्वलिताग्निरूपवान् ।  
+श्रेयोवृतः प्रज्वलिताग्नि-रूपवान् ।  
 विवेश राज्यं स्वममित्रकर्षणो  
 यथा दिवं पूर्णवपुर्निशाकरः ॥ ३९ ॥
 </details>

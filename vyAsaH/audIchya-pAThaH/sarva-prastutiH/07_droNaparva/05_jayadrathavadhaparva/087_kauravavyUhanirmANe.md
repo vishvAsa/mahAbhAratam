@@ -60,7 +60,7 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शूराणां गर्जतां राजन् संक्रुद्धानाममर्षिणाम्।  
+शूराणां गर्जतां राजन् संक्रुद्धानाम् अमर्षिणाम्।  
 श्रूयन्ते स्म गिरश्चित्राः परस्परवधैषिणाम् ॥ २ ॥
 </details>
 
@@ -117,7 +117,7 @@ And drawing deep breaths, many of them shouted, saying, Where is that Dhananjaya
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विकोशान् सुत्सरूनन्ये कृतधारान् समाहितान्।  
-पीतानाकाशसंकाशानसीन् केचिच्च चिक्षिपुः ॥ ४ ॥
+पीतानाकाश-संकाशानसीन् केचिच्च चिक्षिपुः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -141,7 +141,7 @@ And drawing deep breaths, many of them shouted, saying, Where is that Dhananjaya
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चरन्तस्त्वसिमार्गांश्च धनुर्मार्गांश्च शिक्षया ।  
+चरन्तस्त्व् असिमार्गांश्च धनुर्मार्गांश्च शिक्षया ।  
 संग्राममनसः शूरा दृश्यन्ते स्म सहस्रशः ॥ ५ ॥
 </details>
 
@@ -166,7 +166,7 @@ And brave warriors, desirous of battle, by thousands, were seen to perform the e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सघण्टाश्चन्दनादिग्धाः स्वर्णवज्रविभूषिताः ।  
+सघण्टाश् चन्दनादिग्धाः स्वर्ण-वज्र-विभूषिताः ।  
 समुत्क्षिप्य गदाश्चान्ये पर्यपृच्छन्त पाण्डवम् ॥ ६ ॥
 </details>
 
@@ -192,7 +192,7 @@ Some whirling their maces decked with bells, smeared with sandal paste, and ador
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्ये बलमदोन्मत्ताः परिघैर्बाहुशालिनः ।  
-चक्रुः सम्बाधमाकाशमुच्छ्रितेन्द्रध्वजोपमैः ॥ ७ ॥
+चक्रुः सम्बाधम् आकाशम् उच्छ्रितेन्द्र-ध्वजोपमैः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -216,7 +216,7 @@ Some intoxicated with the pride of strength, and possessed of massive arms, obst
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानाप्रहरणैश्चान्ये विचित्रस्रगलङ्कृताः ।  
+नानाप्रहरणैश्चान्ये विचित्र-स्रगलङ्कृताः ।  
 संग्राममनसः शूरास्तत्र तत्र व्यवस्थिताः ॥ ८ ॥
 </details>
 
@@ -242,7 +242,7 @@ Others, brave warriors all, adorned with beautiful garlands of flowers, desirous
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्वार्जुनः क्व स गोविन्दः क्व च मानी वृकोदरः।  
-क्व च ते सुहृदस्तेषामाह्वयन्ते रणे तदा ॥ ९ ॥
+क्व च ते सुहृदस् तेषाम् आह्वयन्ते रणे तदा ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -325,7 +325,7 @@ After all those divisions that delight in battle had taken up their stations, Bh
 अश्वत्थामा च शल्यश्च वृषसेनः कृपस्तथा ॥ १२ ॥  
 शतं चाश्वसहस्राणां रथानामयुतानि षट्।  
 द्विरदानां प्रभिन्नानां सहस्राणि चतुर्दश ॥ १३ ॥  
-पदातीनां सहस्राणि दंशितान्येकविंशतिः ।  
+पदातीनां सहस्राणि दंशितान्येक-विंशतिः ।  
 गव्यूतिषु त्रिमात्रासु मामनासाद्य तिष्ठत ॥ १४ ॥
 </details>
 
@@ -421,7 +421,7 @@ Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the
 
 चामरापीडिनः सर्वे जाम्बूनदविभूषिताः ॥ १७ ॥  
 जयद्रथस्य राजेन्द्र हयाः साधुप्रवाहिनः।  
-ते चैव सप्तसाहस्रास्त्रिसाहस्राश्च सैन्धवाः ॥ १८ ॥
+ते चैव सप्त-साहस्रास् त्रि-साहस्राश् च सैन्धवाः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -449,7 +449,7 @@ Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्तानां सुविरूढानां हस्त्यारोहैर्विशारदैः ।  
+मत्तानां सुविरूढानां हस्त्यारोहैर् विशारदैः ।  
 नागानां भीमरूपाणां वर्मिणां रौद्रकर्मिणाम् ॥ १९ ॥  
 अध्यर्धेन सहस्रेण पुत्रो दुर्मर्षणस्तव।  
 अग्रतः सर्वसैन्यानां युध्यमानो व्यवस्थितः ॥ २० ॥
@@ -482,7 +482,7 @@ Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुःशासनश्चैव विकर्णश्च तवात्मजौ।  
-सिन्धुराजार्थसिद्ध्यर्थमग्रानीके व्यवस्थितौ ॥ २१ ॥
+सिन्धुराजार्थ-सिद्ध्य्-अर्थम् अग्रानीके व्यवस्थितौ ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -531,8 +531,8 @@ The array that Bharadwaja's son formed, part Sakata and part a circle, was full 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानानृपतिभिर्वीरैस्तत्र तत्र व्यवस्थितैः ।  
-रथाश्वगजपत्त्योघैर्द्रोणेन विहितः स्वयम् ॥ २३ ॥
+नानानृपतिभिर् वीरैस् तत्र तत्र व्यवस्थितैः ।  
+रथाश्वगज-पत्त्योघैर् द्रोणेन विहितः स्वयम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -701,7 +701,7 @@ At the entrance of the Sakata, O king, was Bharadwaja's son. Behind Drona was th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतवर्माम्बरोष्णीषो व्यूढोरस्को महाभुजः ।  
+श्वेत-वर्माम्बरोष्णीषो व्यूढोरस्को महाभुजः ।  
 धनुर्विस्फारयन् द्रोणस्तस्थौ क्रुद्ध इवान्तकः ॥ ३० ॥
 </details>
 
@@ -801,8 +801,8 @@ And all creatures thought that array would devour the whole earth with her mount
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बहुरथमनुजाश्वपत्तिनागं  
-प्रतिभयनिःस्वनमद्भुतानुरूपम् ।  
+बहुर्-अथमनुजाश्वपत्तिनागं  
+प्रतिभय-निःस्वनमद्भुतानुरूपम् ।  
 अहितहृदयभेदनं महद् वै  
 शकटमवेक्ष्य कृतं ननन्द राजा ॥ ३४ ॥
 </details>

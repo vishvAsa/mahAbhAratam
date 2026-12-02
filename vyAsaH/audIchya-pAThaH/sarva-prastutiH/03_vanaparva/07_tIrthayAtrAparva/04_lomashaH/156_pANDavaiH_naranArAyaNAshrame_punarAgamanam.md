@@ -187,7 +187,7 @@ And with the Brahmanas we have bathed in the Ila, and in the Saraswati, and in t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गङ्गाद्वारमतिक्रम्य बहवः पर्वताः शुभाः।  
+गङ्गाद् वारम् अतिक्रम्य बहवः पर्वताः शुभाः।  
 हिमवान् पर्वतश्चैव नानाद्विजगणायुतः ॥ ९ ॥
 </details>
 
@@ -405,7 +405,7 @@ Having passed that, O Partha, thou wilt proceed to the hermitage of Arshtisena, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतस्मिन्नन्तरे वायुर्दिव्यगन्धवहः शुचिः ।  
+एतस्मिन्नन्तरे वायुर् दिव्य-गन्धवहः शुचिः ।  
 सुखप्रह्लादनः शीतः पुष्पवर्षं ववर्ष च ॥ १७ ॥
 </details>
 

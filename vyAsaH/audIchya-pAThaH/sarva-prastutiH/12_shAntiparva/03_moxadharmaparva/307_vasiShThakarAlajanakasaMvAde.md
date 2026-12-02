@@ -23,7 +23,7 @@ title_full = "307 विद्या-अविद्या, अक्षर औ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सांख्यदर्शनमेतावदुक्तं ते नृपसत्तम ।  
+सांख्य-दर्शनम् एतावद् उक्तं ते नृपसत्तम ।  
 विद्याविद्ये त्विदानीं मे त्वं निबोधानुपूर्वशः ॥ १ ॥
 </details>
 
@@ -49,7 +49,7 @@ _वसिष्ठजी कहते हैं—_ नृपश्रेष्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविद्यामाहुरव्यक्तं सर्गप्रलयधर्मि वै ।  
-सर्गप्रलयनिर्मुक्तां विद्यां वै पञ्चविंशकः ॥ २ ॥
+सर्ग-प्रलय-निर्मुक्तां विद्यां वै पञ्चविंशकः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -211,7 +211,7 @@ One is the concentration of the mind, and the other is called Pranayama (regulat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञानमव्यक्तमित्युक्तं ज्ञेयो वै पञ्चविंशकः।  
+ज्ञानम् अव्यक्तम् इत्युक्तं ज्ञेयो वै पञ्चविंशकः।  
 तथैव ज्ञानमव्यक्तं विज्ञाता पञ्चविंशकः ॥ ९ ॥
 </details>
 
@@ -231,7 +231,7 @@ One is the concentration of the mind, and the other is called Pranayama (regulat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद्याविद्यार्थतत्त्वेन मयोक्ता ते विशेषतः।  
+विद्या-विद्यार्थ-तत्त्वेन मयोक्ता ते विशेषतः।  
 अक्षरं च क्षरं चैव यदुक्तं तन्निबोध मे ॥ १० ॥
 </details>
 
@@ -256,7 +256,7 @@ Pranayama is said to be endued with substance; while concentration of mind is un
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उभावेवाक्षरावुक्तावुभावेतावनक्षरौ ।  
+उभावेवाक्षराव् उक्ताव् उभावेताव् अनक्षरौ ।  
 कारणं तु प्रवक्ष्यामि याथातथ्यं तु ज्ञानतः ॥ ११ ॥
 </details>
 
@@ -281,8 +281,8 @@ It is certain that this practice of Yoga is his whose mind is never affected by 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनादिनिधनावेतावुभावेवेश्वरौ मतौ ।  
-तत्त्वसंज्ञावुभावेतौ प्रोच्येत ज्ञानचिन्तकैः ॥ १२ ॥
+अनादिनिधनावेतावुभावे वेश्वरौ मतौ ।  
+तत्त्व-संज्ञावुभावेतौ प्रोच्येत ज्ञानचिन्तकैः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -306,7 +306,7 @@ When men of knowledge, conversant with the rules of Yoga, become as fixed as a s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्गप्रलयधर्मत्वादव्यक्तं प्राहुरक्षरम् ।  
+सर्ग-प्रलय-धर्मत्वाद् अव्यक्तं प्राहुरक्षरम् ।  
 तदेतद् गुणसर्गाय विकुर्वाणं पुनः पुनः ॥ १३ ॥
 </details>
 
@@ -326,7 +326,7 @@ When men of knowledge, conversant with the rules of Yoga, become as fixed as a s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणानां महदादीनामुत्पत्तिश्च परस्परम् ।  
+गुणानां महद्-आदीनाम् उत्पत्तिश् च परस्परम् ।  
 अधिष्ठानात् क्षेत्रमाहुरेतत्तत् पञ्चविंशकम् ॥ १४ ॥
 </details>
 
@@ -414,7 +414,7 @@ The Sankhyas, whose system is built on Prakriti, say that Prakriti, which is Unm
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदा क्षरत्वं प्रकृतिर्गच्छते गुणसंश्रिता।  
-निर्गुणत्वं च वैदेह गुणेष्वप्रतिवर्तनात् ॥ १७ ॥
+निर्गुणत्वं च वैदेह गुणेष्व् अप्रतिवर्तनात् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -438,7 +438,7 @@ From Prakriti, they say, O monarch, the second principle called Mahat, is produc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमेव च क्षेत्रज्ञः क्षेत्रज्ञानपरिक्षये।  
+एवमेव च क्षेत्रज्ञः क्षेत्र-ज्ञान-परिक्षये।  
 प्रकृत्या निर्गुणस्त्वेष इत्येवमनुशुश्रुम ॥ १८ ॥
 </details>
 
@@ -548,7 +548,7 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किं मया कृतमेतावद् योऽहं कालमिमं जनम्।  
-मत्स्यो जालं ह्यविज्ञानादनुवर्तितवानिह ॥ २३ ॥
+मत्स्यो जालं ह्यविज्ञानाद् अनुवर्तितवान् इह ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -568,7 +568,7 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहमेव हि सम्मोहादन्यमन्यं जनाज्जनम्।  
-मत्स्यो यथोदकज्ञानादनुवर्तितवानहम् ॥ २४ ॥
+मत्स्यो यथोदक-ज्ञानाद् अनुवर्तितवानहम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -587,8 +587,8 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्स्योऽन्यत्वं यथाज्ञानादुदकान्नाभिमन्यते ।  
-आत्मानं तद्वदज्ञानादन्यत्वं नैव वेद्‌म्यहम् ॥ २५ ॥
+मत्स्योऽन्यत्वं यथाज्ञानाद् उदकान्नाभिमन्यते ।  
+आत्मानं तद्वद् अज्ञानाद् अन्यत्वं नैव वेद्‌म्यहम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -628,7 +628,7 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयमत्र भवेद् बन्धुरनेन सह मे क्षमम्।  
-साम्यमेकत्वमायातो यादृशस्तादृशस्त्वहम् ॥ २७ ॥
+साम्यमेकत्वमायातो यादृशस् तादृशस् त्व् अहम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -648,7 +648,7 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तुल्यतामिह पश्यामि सदृशोऽहमनेन वै।  
-अयं हि विमलो व्यक्तमहमीदृशकस्तथा ॥ २८ ॥
+अयं हि विमलो व्यक्तम् अहम् ईदृशकस् तथा ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -667,7 +667,7 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योऽहमज्ञानसम्मोहादज्ञया सम्प्रवृत्तवान् ।  
+योऽहमज्ञान-सम्मोहाद् अज्ञया सम्प्रवृत्तवान् ।  
 ससङ्गयाहं निःसङ्गः स्थितः कालमिमं त्वहम् ॥ २९ ॥
 </details>
 
@@ -714,7 +714,7 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समानयानया चेह सह वासमहं कथम्।  
-गच्छाम्यबुद्धभावत्वादेषेदानीं स्थिरो भवे ॥ ३१ ॥
+गच्छाम्यबुद्ध-भावत्वादेषेदानीं स्थिरो भवे ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -819,7 +819,7 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योनीषु वर्तमानेन नष्टसंज्ञेन चेतसा।  
-न ममात्रानया कार्यमहंकारकृतात्मया ॥ ३६ ॥
+न ममात्रानया कार्यम् अहंकार-कृतात्मया ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,7 +904,7 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं परमसम्बोधात् पञ्चविंशोऽनुबुद्धवान् ।  
+एवं परमसम्बोधात् पञ्चविंशो ऽनुबुद्धवान् ।  
 अक्षरत्वं नियच्छेत त्यक्त्वा क्षरमनामयम् ॥ ४० ॥
 </details>
 
@@ -944,7 +944,7 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्षरक्षरयोरेतदुक्तं तव निदर्शनम् ।  
+अक्षरक्षरयोर् एतद् उक्तं तव निदर्शनम् ।  
 मयेह ज्ञानसम्पन्नं यथाश्रुतिनिदर्शनात् ॥ ४२ ॥
 </details>
 
@@ -990,7 +990,7 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सांख्ययोगौ मया प्रोक्तौ शास्त्रद्वयनिदर्शनात्।  
+सांख्ययोगौ मया प्रोक्तौ शास्त्र-द्वय-निदर्शनात्।  
 यदेव शास्त्रं सांख्योक्तं योगदर्शनमेव तत् ॥ ४४ ॥
 </details>
 
@@ -1037,7 +1037,7 @@ I have now told thee every thing about the Sankhya System truly. Those who are c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बृहच्चैवमिदं शास्त्रमित्याहुर्विदुषो जनाः ।  
+बृहच्चैवमिदं शास्त्रम् इत्याहुर् विदुषो जनाः ।  
 अस्मिंश्च शास्त्रे योगानां पुनर्वेदे पुरःसरः ॥ ४६ ॥
 </details>
 
@@ -1082,8 +1082,8 @@ They who know the Soul have no fear of returning to the world.'"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बुद्धमप्रतिबुद्धत्वाद् बुध्यमानं च तत्त्वतः।  
-बुध्यमानं च बुद्धं च प्राहुर्योगनिदर्शनम् ॥ ४८ ॥
+बुद्धम् अप्रतिबुद्धत्वाद् बुध्यमानं च तत्त्वतः।  
+बुध्यमानं च बुद्धं च प्राहुर्-योग-निदर्शनम् ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

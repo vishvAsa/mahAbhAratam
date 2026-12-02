@@ -90,7 +90,7 @@ Tell me all this, O thou of mighty arms!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष ते केशवः सर्वमाख्यास्यति महामतिः।  
-व्युष्टिं ब्राह्मणपूजायां दृष्टव्युष्टिर्महाव्रतः ॥ ३ ॥
+व्युष्टिं ब्राह्मणपूजायां दृष्ट-व्युष्टिर् महा-व्रतः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -238,7 +238,7 @@ O chief of the Kauravas, Kesava is of immeasurable soul. Whenever doubts arise, 
 
 अस्य चाधोऽथान्तरिक्षं दिवं च  
 दिशश्चतस्रो विदिशश्चतस्रः ।  
-सृष्टिस्तथैवेयमनुप्रसूता  
+सृष्टिस् तथैवेयम् अनुप्रसूता  
 स निर्ममे विश्वमिदं पुराणम् ॥ ८ ॥
 </details>
 
@@ -489,7 +489,7 @@ All creatures sing his praises, for he is known by his acts.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं गन्धर्वाणामप्सरसां च नित्य-  
+तं गन्धर्वाणाम् अप्सरसां च नित्य-  
 मुपतिष्ठन्ते विबुधानां शतानि ।  
 तं राक्षसाश्च परिसंवदन्ति  
 रायस्पोषः स विजिगीषुरेकः ॥ १५ ॥
@@ -560,7 +560,7 @@ The singers of Samans praise Him by reciting the Rathantaras. The Brahmanas prai
 
 स पौराणीं ब्रह्मगुहां प्रविष्टो  
 महीसत्रं भारताग्रे ददर्श ।  
-स चैव गामुद्दधाराग्र्यकर्मा  
+स चैव गामुद्द-धाराग्र्य-कर्मा  
 विक्षोभ्य दैत्यानुरगान् दानवांश्च ॥ १७ ॥
 </details>
 
@@ -624,7 +624,7 @@ The deities with Indra at their head hymned His praise when He lifted up the Gob
 तस्यान्तरिक्षं पृथिवी दिवं च  
 सर्वं वशे तिष्ठति शाश्वतस्य।  
 स कुम्भे रेतः ससृजे सुराणां  
-यत्रोत्पन्नमृषिमाहुर्वसिष्ठम् ॥ १९ ॥
+यत्रोत्पन्नम् ऋषि-माहुर् वसिष्ठम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -658,7 +658,7 @@ It is He by whom the Asuras have been subjugated. It is He who covered the three
 स मातरिश्वा विभुरश्ववाजी  
 स रश्मिवान् सविता चादिदेवः।  
 तेनासुरा विजिताः सर्व एव  
-तद्विक्रान्तैर्विजितानीह त्रीणि ॥ २० ॥
+तद् विक्रान्तैर् विजितानीह त्रीणि ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -822,7 +822,7 @@ Once on a time, the high-souled and puissant Krishna dwelt, for a while, in the 
 
 स एकदा कक्षगतो महात्मा  
 तुष्टो विभुः खाण्डवे धूमकेतुः।  
-स राक्षसानुरगांश्चावजित्य  
+स राक्षसान् उरगांश् चावजित्य  
 सर्वत्रगः सर्वमग्नौ जुहोति ॥ २५ ॥
 </details>
 
@@ -852,7 +852,7 @@ Capable of going everywhere at will, it was Krishna who, having subjugated the R
 स एव पार्थाय श्वेतमश्वं प्रायच्छत्  
 स एवाश्वानथ सर्वांश्चकार ।  
 स बन्धुरस्तस्य रथस्त्रिचक्र-  
-स्त्रिवृच्छिराश्चतुरश्वस्त्रिनाभिः ॥ २६ ॥
+स्त्रिवृच्छिराश् चतुरश्वस् त्रि-नाभिः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -881,7 +881,7 @@ Capable of going everywhere at will, it was Krishna who, having subjugated the R
 स विहायो व्यदधात् पञ्चनाभिः  
 स निर्ममे गां दिवमन्तरिक्षम्।  
 सोऽरण्यानि व्यसृजत् पर्वतांश्च  
-हृषीकेशोऽमितदीप्ताग्नितेजाः ॥ २७ ॥
+हृषीकेशो ऽमितदीप्ताग्नि-तेजाः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1112,7 +1112,7 @@ The Moon and the Sun, the Planets, the Constellations, and the Stars, all the Pa
 
 रुद्रादित्या वसवोऽथाश्विनौ च  
 साध्याश्च विश्वे मरुतां गणाश्च।  
-प्रजापतिर्देवमातादितिश्च  
+प्रजापतिर् देव-मातादितिश् च  
 सर्वे कृष्णादृषयश्चैव सप्त ॥ ३४ ॥
 </details>
 
@@ -1234,7 +1234,7 @@ The original cause of the soul of all existent creatures, He at first created th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋतूनुत्पातान् विविधान्यद्‌भूतानि  
-मेघान् विद्युत्सर्वमैरावतं च ।  
+मेघान् विद्युत् सर्वमैरावतं च ।  
 सर्वं कृष्णात् स्थावरं जङ्गमं च  
 विश्वात्मानं विष्णुमेनं प्रतीहि ॥ ३८ ॥
 </details>
@@ -1271,7 +1271,7 @@ He is the elephant Airavata. In fact, He is all the immobile and mobile universe
 विश्वावासं निर्गुणं वासुदेवं  
 संकर्षणं जीवभूतं वदन्ति ।  
 ततः प्रद्युम्नमनिरुद्धं चतुर्थ-  
-माज्ञापयत्यात्मयोनिर्महात्मा ॥ ३१ ॥
+माज्ञापयत्य् आत्म-योनिर्महात्मा ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1304,7 +1304,7 @@ The abode of the universe and transcending all attributes, this Krishna is Vasud
 
 स पञ्चाधा पञ्चजनोपपन्नं  
 संचोदयन् विश्वमिदं सिसुक्षुः ।  
-ततश्चकारावनिमारुतौ च  
+ततश् चकारावनिमारुतौ च  
 खं ज्योतिरम्भश्च तथैव पार्थ ॥ ४० ॥
 </details>
 
@@ -1377,7 +1377,7 @@ His origin is in his own self; it is He who causes all things to exist through h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेन विश्वं कृतमेतद्धि राजन्  
-स जीवयत्यात्मनैवात्मयोनिः ।  
+स जीवयत्य् आत्मनैवात्मयोनिः ।  
 ततो देवानसुरान् मानवांश्च  
 लोकानृषींश्चापि पितॄन् प्रजाश्च ।  
 समासेन विधिवत्प्राणिलोकान्  

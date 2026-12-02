@@ -23,7 +23,7 @@ title_full = "118 भीष्मका अद्भुत पराक्रम
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समं व्यूढेष्वनीकेषु भूयिष्ठेष्वनिवर्तिनः ।  
+समं व्यूढेष्वनीकेषु भूयिष्ठेष्व् अनिवर्तिनः ।  
 ब्रह्मलोकपराः सर्वे समपद्यन्त भारत ॥ १ ॥
 </details>
 
@@ -298,7 +298,7 @@ And in that battle, O king, which was destructive of great heroes, when Bhishma 
 ते पराक्रान्तमालोक्य राजन् युधि पितामहम् ॥ १३ ॥  
 अभ्यवर्तन्त ते पुत्राः सर्वे सैन्यपुरस्कृताः।  
 इच्छन्तो निधनं युद्धे स्वर्गं कृत्वा परायणम् ॥ १४ ॥  
-पाण्डवानभ्यवर्तन्त तस्मिन् वीरवरक्षये ।
+पाण्डवानभ्य-वर्तन्त तस्मिन् वीरवरक्षये ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -452,7 +452,7 @@ Thus attacked, O king, thy sire Bhishma, influenced by wrath, began to fight wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य कीर्तिमतस्तात पुरा रामेण धीमता ॥ २० ॥  
-सम्प्रदत्तास्त्रशिक्षा वै परानीकविनाशनी ।  
+सम्प्रदत्तास् त्र-शिक्षा वै परानीकविनाशनी ।  
 स तां शिक्षामधिष्ठाय कुर्वन् परबलक्षयम् ॥ २१ ॥  
 अहन्यहनि पार्थानां वृद्धः कुरुपितामहः।  
 भीष्मो दश सहस्राणि जघान परवीरहा ॥ २२ ॥
@@ -680,7 +680,7 @@ Achieving the most glorious feats on the tenth day, as he stayed between the two
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा दैत्यचमूं शक्रस्तापयामास संयुगे।  
-तथा भीष्मः पाण्डवेयांस्तापयामास भारत ॥ ३३ ॥
+तथा भीष्मः पाण्ड-वेयांस् तापयाम् आस भारत ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -996,7 +996,7 @@ And Abhimanyu, and the five sons of Draupadi also, with mighty weapons upraised,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते सर्वे दृढधन्वानः संयुगेष्वपलायिनः ॥ ४७ ॥  
-बहुधा भीष्ममानर्च्छुर्मार्गणैः क्षतमार्गणैः ।
+बहुधा भीष्म-मानर्च्छुर्मार्गणैः क्षतमार्गणैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1096,7 +1096,7 @@ Frequently looking at Sikhandin the prince of the Panchalas with a laugh, he aim
 
 जघान द्रुपदानीके रथान् सप्त महारथः।  
 ततः किलकिलाशब्दः क्षणेन समभूत् तदा ॥ ५१ ॥  
-मत्स्यपाञ्चालचेदीनां तमेकमभिधावताम् ।
+मत्स्य–पाञ्चाल-चेदीनां तमेकमभिधावताम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1127,7 +1127,7 @@ On the other hand, he slew seven great car-warriors belonging to Drupada's divis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते नराश्वरथव्रातैर्मार्गणैश्च परंतप ॥ ५२ ॥  
+ते नराश्वरथ-व्रातैर् मार्गणैश् च परंतप ॥ ५२ ॥  
 तमेकं छादयामासुर्मेघा इव दिवाकरम्।  
 भीष्मं भागीरथीपुत्रं प्रतपन्तं रणे रिपून् ॥ ५३ ॥
 </details>

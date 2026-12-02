@@ -107,7 +107,7 @@ Now this way leads to the celestial mountain Mandara; therefore be ye attentive 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एषा वैहायसैर्नित्यं बालखिल्यैर्महात्मभिः ।  
+एषा वैहायसैर्नित्यं बाल-खिल्यैर् महात्मभिः ।  
 अर्चिता चोपयाता च गन्धर्वैश्च महात्मभिः ॥ ५ ॥
 </details>
 
@@ -286,7 +286,7 @@ And after having adored her the pious sons of Pandu resumed their journey accomp
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तद् वचनं श्रुत्वा लोमशस्य महात्मनः।  
-आकाशगङ्गां प्रयताः पाण्डवास्तेऽभ्यवादयन् ॥ ११ ॥
+आकाशगङ्गां प्रयताः पाण्डवास् तेऽभ्यवादयन् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -383,7 +383,7 @@ And knowing that Pandu's sons were intent upon asking (him), Lomasa versed in sp
 एतद् विकीर्णं सुश्रीमत् कैलासशिखरोपमम्।  
 यत् पश्यसि नरश्रेष्ठ पर्वतप्रतिमं स्थितम् ॥ १५ ॥  
 एतान्यस्थीनि दैत्यस्य नरकस्य महात्मनः।  
-पर्वतप्रतिमं भाति पर्वतप्रस्तराश्रितम् ॥ १६ ॥
+पर्वतप्रतिमं भाति पर्वत-प्रस्तराश्रितम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -440,7 +440,7 @@ The Daitya was slain by that Supreme Soul, the eternal God Vishnu, for the good 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दशवर्षसहस्राणि तपस्तप्यन् महामनाः ।  
-ऐन्द्रं प्रार्थयते स्थानं तपःस्वाध्यायविक्रमात् ॥ १८ ॥
+ऐन्द्रं प्रार्थयते स्थानं तपः-स्वाध्याय-विक्रमात् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -535,7 +535,7 @@ And thereat the graceful lord of the universe, who is present everywhere, appear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋषयश्चापि तं सर्वे तुष्टुवुश्च दिवौकसः।  
-तं दृष्ट्वा ज्वलमानश्रीर्भगवान् हव्यवाहनः ॥ २२ ॥  
+तं दृष्ट्वा ज्वल-मानश्रीर् भगवान् हव्यवाहनः ॥ २२ ॥  
 नष्टतेजाः समभवत् तस्य तेजोऽभिभर्त्सितः।  
 तं दृष्ट्वा वरदं देवं विष्णुं देवगणेश्वरम् ॥ २३ ॥  
 प्राञ्जलिः प्रणतो भूत्वा नमस्कृत्य च वज्रभृत्।  
@@ -647,7 +647,7 @@ And he fell down on the earth even like the monarch of mountains struck by (thun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यैतदस्थिसंघातं मायाविनिहतस्य वै ।  
+तस्यैतद् अस्थि-संघातं मायाविनिहतस्य वै ।  
 इदं द्वितीयमपरं विष्णोः कर्म प्रकाशते ॥ २८ ॥
 </details>
 
@@ -975,7 +975,7 @@ And suffering pain in all her limbs, and being deprived of her senses by excessi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भगवंस्त्वत्प्रसादाद्धि तिष्ठेयं सुचिरं त्विह।  
+भगवंस्त्वत्-प्रसादाद् धि तिष्ठेयं सुचिरं त्विह।  
 भारेणास्मि समाक्रान्ता न शक्नोमि स्म वर्तितुम् ॥ ४१ ॥
 </details>
 
@@ -1026,7 +1026,7 @@ I shall act so that thou mayst be made light.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यास्तद् वचनं श्रुत्वा भगवानक्षरः प्रभुः।  
-प्रोवाच वचनं हृष्टः श्रव्याक्षरसमीरितम् ॥ ४३ ॥
+प्रोवाच वचनं हृष्टः श्रव्याक्षर-समीरितम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1234,7 +1234,7 @@ And while she was being thus raised, there ensued a mighty agitation and all the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपसर्प्य च देवेशं ब्रह्माणं लोकसाक्षिकम्।  
-भूत्वा प्राञ्जलयः सर्वे वाक्यमुच्चारयंस्तदा ॥ ५१ ॥
+भूत्वा प्राञ्जलयः सर्वे वाक्यम् उच्चारयंस्तदा ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1377,7 +1377,7 @@ _ब्रह्माजीने कहा—_ देवताओ! तुम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यामुद्धार्यमाणायां संक्षोभः समजायत ।  
+तस्याम् उद्धार्यमाणायां संक्षोभः समजायत ।  
 एवं भवन्तो जानन्तु छिद्यतां संशयश्च वः ॥ ५७ ॥
 </details>
 

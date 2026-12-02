@@ -23,7 +23,7 @@ title_full = "235 सत्यभामाका द्रौपदीको आ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मार्कण्डेयादिभिर्विप्रैः पाण्डवैश्च महात्मभिः ।  
+मार्कण्डेयादिभिर् विप्रैः पाण्डवैश्च महात्मभिः ।  
 कथाभिरनुकूलाभिः सह स्थित्वा जनार्दनः ॥ १ ॥
 </details>
 
@@ -109,7 +109,7 @@ And Satyabhama then, having embraced the daughter of Drupada, addressed her in t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृष्णे मा भूत् तवोत्कण्ठा मा व्यथा मा प्रजागरः।  
-भर्तृभिर्देवसंकाशैर्जितां प्राप्स्यसि मेदिनीम् ॥ ४ ॥
+भर्तृभिर् देव-संकाशैर् जितां प्राप्स्यसि मेदिनीम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -276,8 +276,8 @@ Know them all, O Krishna, that did thee any injury while thou wert afflicted, to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुत्रस्ते प्रतिविन्ध्यश्च सुतसोमस्तथाविधः ।  
-श्रुतकर्मार्जुनिश्चैव शतानीकश्च नाकुलिः ॥ १० ॥  
-सहदेवाच्च यो जातः श्रुतसेनस्तवात्मजः।  
+श्रुत-कर्मार्जुनिश्चैव शतानीकश्च नाकुलिः ॥ १० ॥  
+सहदेवाच्च यो जातः श्रुत-सेनस्तवात्मजः।  
 सर्वे कुशलिनो वीराः कृतास्त्राश्च सुतास्तव ॥ ११ ॥
 </details>
 
@@ -386,7 +386,7 @@ And the mother of Pradyumna also loveth them with her whole soul. And Kesava wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भोजनाच्छादने चैषां नित्यं मे श्वशुरः स्थितः।  
-रामप्रभृतयः सर्वे भजन्त्यन्धकवृष्णयः ॥ १५ ॥
+रामप्रभृतयः सर्वे भजन्त्य् अन्धक-वृष्णयः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

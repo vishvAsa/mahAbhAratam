@@ -23,7 +23,7 @@ title_full = "120 सात्यकिद्वारा दुर्योध�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जित्वा यवन काम्बोजान् युयुधानस्ततोऽर्जुनम्।  
+जित्वा यवन काम्बोजान् युयुधानस्ततो ऽर्जुनम्।  
 जगाम तव सैन्यस्य मध्येन रथिनां वरः ॥ १ ॥
 </details>
 
@@ -74,7 +74,7 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स रथेन चरन् मार्गान् धनुरभ्रामयद् भृशम्।  
-रुक्मपृष्ठं महावेगं रुक्मचन्द्रकसंकुलम् ॥ ३ ॥
+रुक्मपृष्ठं महावेगं रुक्म-चन्द्रक-संकुलम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -98,7 +98,7 @@ Like a hunter slaying deer, that tiger among men, (Satyaki), endued with beautif
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुक्माङ्गदशिरस्त्राणो रुक्मवर्मसमावृतः ।  
+रुक्माङ्गदशिरस्-त्राणो रुक्मवर्मसमावृतः ।  
 रुक्मध्वजधनुः शूरो मेरुशृङ्गमिवाबभौ ॥ ४ ॥
 </details>
 
@@ -143,7 +143,7 @@ His arms decked with golden Angadas, his head-gear adorned with gold; his body c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वृषभस्कन्धविक्रान्तो वृषभाक्षो नरर्षभः ।  
+वृषभ-स्कन्ध-विक्रान्तो वृषभाक्षो नरर्षभः ।  
 तावकानां बभौ मध्ये गवां मध्ये यथा वृषः ॥ ६ ॥
 </details>
 
@@ -168,7 +168,7 @@ Himself shedding such effulgence, and bearing that circular bow in his hand, he 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्तद्विरदसंकाशं मत्तद्विरदगामिनम् ।  
+मत्तद्विरद-संकाशं मत्तद्विरदगामिनम् ।  
 प्रभिन्नमिव मातङ्गं यूथमध्ये व्यवस्थितम् ॥ ७ ॥  
 व्याघ्रा इव जिघांसन्तस्त्वदीयाः समुपाद्रवन्।
 </details>
@@ -201,10 +201,10 @@ Thy warriors approached him from desire of slaughter like a tiger approaching th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणानीकमतिक्रान्तं भोजानीकं च दुस्तरम् ॥ ८ ॥  
+द्रोणानीकम् अतिक्रान्तं भोजानीकं च दुस्तरम् ॥ ८ ॥  
 जलसंधार्णवं तीर्त्वा काम्बोजानां च वाहिनीम्।  
-हार्दिक्यमकरान्मुक्तं तीर्णं वै सैन्यसागरम् ॥ ९ ॥  
-परिवव्रुः सुसंक्रुद्धास्त्वदीयाः सात्यकिं रथाः।
+हार्दिक्यमकरान् मुक्तं तीर्णं वै सैन्यसागरम् ॥ ९ ॥  
+परिवव्रुः सुसंक्रुद्धास् त्वदीयाः सात्यकिं रथाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -241,7 +241,7 @@ Indeed, after he had passed through Drona's division, and the unfordable divisio
 दुर्योधनश्चित्रसेनो दुःशासनविविंशती ॥ १० ॥  
 शकुनिर्दुःसहश्चैव युवा दुर्धर्षणः क्रथः।  
 अन्ये च बहवः शूराः शस्त्रवन्तो दुरासदाः ॥ ११ ॥  
-पृष्ठतः सात्यकिं यान्तमन्वधावन्नमर्षिणः ।
+पृष्ठतः सात्यकिं यान्तम् अन्वधावन्न् अमर्षिणः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -342,7 +342,7 @@ Beholding all those warriors rushing at him, that bull among the Sinis smilingly
 नादयन् वै दिशः सर्वा रथघोषेण सारथे ॥ १५ ॥  
 पृथिवीं चान्तरिक्षं च कम्पयन् सागरानपि।  
 एतद् बलार्णवं सूत वारयिष्ये महारणे ॥ १६ ॥  
-पौर्णमास्यामिवोद्धूतं वेलेव मकरालयम् ।
+पौर्णमास्याम् इवोद्धूतं वेलेव मकरालयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -411,8 +411,8 @@ Behold, O charioteer, my prowess which is equal to that of Indra himself in grea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निहतानाहवे पश्य पदात्यश्वरथद्विपान् ॥ १८ ॥  
-मच्छरैरग्निसंकाशैर्विद्धदेहान् सहस्रशः ।
+निहतानाहवे पश्य पदात्य्-अश्वरथद्विपान् ॥ १८ ॥  
+मच्छरैरग्नि-संकाशैर् विद्ध-देहान् सहस्रशः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -438,7 +438,7 @@ Behold, O charioteer, my prowess which is equal to that of Indra himself in grea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवं ब्रुवतस्तस्य सात्यकेरमितौजसः ॥ १९ ॥  
-समीपे सैनिकास्ते तु शीघ्रमीयुर्युयुत्सवः।  
+समीपे सैनिकास्ते तु शीघ्रम् ईयुर् युयुत्सवः।  
 जह्याद्रवस्व तिष्ठेति पश्य पश्येति वादिनः ॥ २० ॥
 </details>
 
@@ -507,7 +507,7 @@ That host consisting of panic-stricken combatants and elephants and steeds, slau
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स सम्प्रहारस्तुमुलस्तस्य तेषां च धन्विनाम्।  
+स सम्प्रहारस्तुमुलस् तस्य तेषां च धन्विनाम्।  
 देवासुररणप्रख्यः प्रावर्तत जनक्षयः ॥ २२ ॥
 </details>
 
@@ -607,7 +607,7 @@ That host consisting of panic-stricken combatants and elephants and steeds, slau
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्भ्रान्तनरनागाश्वमावर्तत मुहुर्मुहुः ।  
+सम्भ्रान्त-नरनागाश्वमावर्तत मुहुर्मुहुः ।  
 तत् सैन्यमिषुभिस्तेन वध्यमानं समन्ततः ॥ २७ ॥
 </details>
 
@@ -661,7 +661,7 @@ We saw not foot-soldiers or car-warriors or elephants or horsemen or steeds that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तादृक् कदनं राजन् कृतवांस्तत्र फाल्गुनः ॥ २९ ॥  
-यादृक् क्षयमनीकानामकरोत् सात्यकिर्नृप ।
+यादृक् क्षयमनीकानाम् अकरोत् सात्यकिर्नृप ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -723,7 +723,7 @@ That bull among men, viz., the dauntless grandson of Sini, endued with great lig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुर्योधनो राजा सात्वतस्य त्रिभिः शरैः ॥ ३१ ॥  
-विव्याध सूतं निशितैश्चतुर्भिश्चतुरो हयान्।  
+विव्याध सूतं निशितैश् चतुर्भिश्चतुरो हयान्।  
 सात्यकिं च त्रिभिर्विद्ध्वा पुनरष्टाभिरेव च ॥ ३२ ॥
 </details>
 
@@ -782,7 +782,7 @@ And Duhsasana pierced that bull among the Sinis with sixteen arrows. And Sakuni 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुःसहः पञ्चदशभिर्विव्याधोरसि सात्यकिम् ।  
+दुःसहः पञ्चदशभिर्विव्याधोर् असि सात्यकिम् ।  
 उत्स्मयन् वृष्णिशार्दूलस्तथा बाणैः समाहतः ॥ ३४ ॥  
 तानविध्यन्महाराज सर्वानेव त्रिभिस्त्रिभिः ।
 </details>
@@ -816,7 +816,7 @@ And Duhsasana pierced Satyaki in the chest with five and ten arrows.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गाढविद्धानरीन् कृत्वा मार्गणैः सोऽतितेजनैः ॥ ३५ ॥  
-शैनेयः श्येनवत् संख्ये व्यचरल्लघुविक्रमः।
+शैनेयः श्येनवत् संख्ये व्यचरल् लघु-विक्रमः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -847,7 +847,7 @@ That tiger amongst the Vrishnis then, thus struck with their arrows, proudly pie
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सौबलस्य धनुश्छित्त्वा हस्तावापं निकृत्य च ॥ ३६ ॥  
-दुर्योधनं त्रिभिर्बाणैरभ्यविध्यत् स्तनान्तरे ।
+दुर्योधनं त्रिभिर् बाणैर् अभ्य-विध्यत् स्तनान्तरे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -946,8 +946,8 @@ Thy brother-in-law (Sakuni) then, O king, taking up another bow, pierced Satyaki
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्मुखश्च द्वादशभी राजन्‌ विव्याध सात्यकिम्।  
-दुर्योधनस्त्रिसप्तत्या विद्ध्वा भारत माधवम् ॥ ४० ॥  
-ततोऽस्य निशितैर्बाणैस्त्रिभिर्विव्याध सारथिम् ।
+दुर्योधनस् त्रि-सप्तत्या विद्ध्वा भारत माधवम् ॥ ४० ॥  
+ततोऽस्य निशितैर् बाणैस् त्रिभिर् विव्याध सारथिम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1036,7 +1036,7 @@ Then Satyaki pierced each of those brave and mighty car-warriors vigorously cont
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पतिते सारथौ तस्मिंस्तव पुत्ररथः प्रभो ॥ ४३ ॥  
-वातायमानैस्तैरश्वैरपानीयत संगरात् ।
+वातायमानैस् तैरश्वैरपानीयत संगरात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -246,7 +246,7 @@ I did not shave my head; nor did I keep matted locks on my head. It is not in co
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवतानां पितॄणां च ब्राह्मणानां च पूजने।  
-अप्रमत्ता सदा युक्ता श्वश्रूश्वशुरवर्तिनी ॥ १० ॥
+अप्रमत्ता सदा युक्ता श्वश्रू-श्वशुर-वर्तिनी ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -416,7 +416,7 @@ Rising at early dawn I did and caused to be done whatever was brought about and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवासं यदि मे याति भर्ता कार्येण केनचित्।  
-मंगलैर्बहुभिर्युक्ता भवामि नियता तदा ॥ १६ ॥
+मंगलैर् बहुभिर् युक्ता भवामि नियता तदा ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -117,7 +117,7 @@ Accomplished in the Vedas, those kings performed many foremost of sacrifices. Al
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हिरण्यकवचाः सर्वे सर्वे चोत्तमधन्विनः।  
-सर्वेऽश्वमेधैरीजानाः कुमाराः शशबिन्दवः ॥ ४ ॥
+सर्वे ऽश्वमेधैर् ईजानाः कुमाराः शशबिन्दवः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -167,7 +167,7 @@ All these princes born of Sasavindu performed Horse-sacrifices. Their father, O 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजपुत्रं तदा कन्यास्तपनीयस्वलंकृताः ।  
+राजपुत्रं तदा कन्यास्तपनीय-स्वलं-कृताः ।  
 कन्यां कन्यां शतं नागा नागे नागे शतं रथाः॥६॥
 </details>
 
@@ -217,7 +217,7 @@ With each of those steeds were a thousand kine; and with each cow were fifty goa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतद् धनमपर्याप्तमश्वमेधे महामखे ।  
+एतद् धनमपर्याप्तम् अश्वमेधे महामखे ।  
 शशबिन्दुर्महाभागो ब्राह्मणेभ्यो ह्यमन्यत ॥ ८ ॥
 </details>
 
@@ -267,7 +267,7 @@ There were mountains of food and drink of the height of about two miles each. Up
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भक्ष्यान्नपाननिचयाः पर्वताः क्रोशमुच्छ्रिताः ।  
+भक्ष्यान्नपान-निचयाः पर्वताः क्रोशमुच्छ्रिताः ।  
 तस्याश्वमेधे निर्वृत्ते राज्ञः शिष्टास्त्रयोदश ॥ १० ॥
 </details>
 
@@ -297,7 +297,7 @@ His kingdom abounded in people that were contented and well-fed. And it was free
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तुष्टपुष्टजनाकीर्णां शान्तविघ्नामनामयाम् ।  
+तुष्ट-पुष्ट-जनाकीर्णां शान्तविघ्नामनामयाम् ।  
 शशबिन्दुरिमां भूमिं चिरं भुक्त्वा दिवं गतः ॥ ११ ॥
 </details>
 
@@ -328,9 +328,9 @@ Having ruled for many long years, Sasavindu, at last, ascended to heaven.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृञ्जय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृञ्जय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरस्तुभ्यं मा पुत्रमनुतप्यथाः।  
-अयज्वानमदाक्षिण्यमभि श्वैत्येत्युदाहरत् ॥ १२ ॥
+अयज्वानम् अदाक्षिण्यम् अभि श्वैत्येत्युदाहरत् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

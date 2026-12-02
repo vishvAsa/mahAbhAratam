@@ -53,7 +53,7 @@ _संजय कहते हैं—_ राजन्! उस समय र�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुशर्माणं कृपं चैव त्रिभिस्त्रिभिरविध्यत।  
+सुशर्माणं कृपं चैव त्रिभिस् त्रिभिर् अविध्यत।  
 प्राग्ज्योतिषं च समरे सैन्धवं च जयद्रथम् ॥ २ ॥  
 चित्रसेनं विकर्णं च कृतवर्माणमेव च।  
 दुर्मर्षणं च राजेन्द्र ह्यावन्त्यौ च महारथौ ॥ ३ ॥  
@@ -248,7 +248,7 @@ Susarman (in return) pierced Partha with nine swift arrows, and uttered a loud s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्ये च रथिनः शूरा भीमसेनधनंजयौ ॥ १० ॥  
-विव्यधुर्निशितैर्बाणै रुक्मपुङ्खैरजिह्मगैः ।
+विव्यधुर्निशितैर्बाणै रुक्म-पुङ्खैर् अजिह्मगैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -398,7 +398,7 @@ And they seemed to sport amid them like two furious lions amid a herd of kine.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतैर्गजपदात्योघैर्वाजिभिश्च निषूदितैः ।  
+हतैर् गज-पदात्योघैर्वाजिभिश् च निषूदितैः ।  
 रथैश्च बहुधा भग्नैः समास्तीर्यत मेदिनी ॥ १६ ॥
 </details>
 
@@ -459,7 +459,7 @@ And the earth was covered with slain elephants and foot-soldiers in large bands,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केयूरैरङ्गदैर्हारै राङ्कवैर्मृदितैस्तथा ।  
-(कुण्डलैर्मणिचित्रैश्च समास्तीर्यत मेदिनी ।)  
+(कुण्डलैर् मणि-चित्रैश् च समास्तीर्यत मेदिनी ।)  
 उष्णीषैर्ऋष्टिभिश्चैव चामरव्यजनैरपि ॥ १८ ॥
 </details>
 
@@ -486,7 +486,7 @@ And the earth was covered with slain elephants and foot-soldiers in large bands,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र तत्रापविद्धैश्च बाहुभिश्चन्दनोक्षितैः ।  
+तत्र तत्रापविद्धैश्च बाहुभिश् चन्दनोक्षितैः ।  
 ऊरुभिश्च नरेन्द्राणां समास्तीर्यत मेदिनी ॥ १९ ॥
 </details>
 
@@ -607,7 +607,7 @@ Then that great bowman Bhima, and that mighty car-warrior Arjuna, began in that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो बर्हिणवाजानामयुतान्यर्बुदानि च ।  
+ततो बर्हिण-वाजानाम् अयुतान्य् अर्बुदानि च ।  
 धनंजयरथे तूर्णं पातयन्ति स्म भूमिपाः ॥ २४ ॥
 </details>
 
@@ -777,7 +777,7 @@ Then Drona, O king, and that mighty car-warrior, viz., the ruler of the Magadhas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जयत्सेनस्तु समरे भीमं भीमायुधं युधि।  
-विव्याध निशितैर्बाणैरष्टभिर्भरतर्षभ ॥ ३२ ॥
+विव्याध निशितैर्बाणैरष्टभिर् भरतर्षभ ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -960,7 +960,7 @@ Then Bhishma, and the king (viz., Duryodhana), and Vrihadvala, the ruler of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पाण्डवाः शूरा धृष्टद्युम्नश्च पार्षतः।  
-अभ्यद्रवन् रणे भीष्मं व्यादितास्यमिवान्तकम् ॥ ३९ ॥
+अभ्यद्रवन् रणे भीष्मं व्यादितास्यम् इवान्तकम् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1109,7 +1109,7 @@ Indeed, in that game of battle, played for the sake of victory or the reverse, B
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नस्तु राजेन्द्र सर्वसैन्यान्यचोदयत् ।  
+धृष्टद्युम्नस्तु राजेन्द्र सर्व-सैन्यान्य-चोदयत् ।  
 अभ्यद्रवत गाङ्गेयं मा भैष्ट रथसत्तमाः ॥ ४५ ॥
 </details>
 

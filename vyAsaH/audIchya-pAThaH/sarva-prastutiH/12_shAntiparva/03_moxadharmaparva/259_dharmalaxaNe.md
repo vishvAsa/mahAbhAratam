@@ -75,7 +75,7 @@ _युधिष्ठिरने पूछा—_ पितामह! ये �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सदाचारः स्मृतिर्वेदास्त्रिविधं धर्मलक्षणम् ।  
-चतुर्थमर्थमित्याहुः कवयो धर्मलक्षणम् ॥ ३ ॥
+चतुर्थम् अर्थम् इत्याहुः कवयो धर्मलक्षणम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -99,7 +99,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपि ह्युक्तानि धर्म्याणि व्यवस्यन्त्युत्तरावरे।  
+अपि ह्युक्तानि धर्म्याणि व्यवस्यन्त्य् उत्तरावरे।  
 लोकयात्रार्थमेवेह धर्मस्य नियमः कृतः ॥ ४ ॥
 </details>
 
@@ -153,7 +153,7 @@ Tell me this, O Grandsire! Is Righteousness for service in this world or is it f
 
 न च पापकृतः पापान्मुच्यन्ते केचिदापदि।  
 अपापवादी भवति यथा भवति धर्मकृत्।  
-धर्मस्य निष्ठा त्वाचारस्तमेवाश्रित्य भोत्स्यसे ॥ ६ ॥
+धर्मस्य निष्ठा त्वाचारस् तम् एवाश्रित्य भोत्स्यसे ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -294,7 +294,7 @@ Fearlessly and without a doubt in his mind (when he is himself the victim of a r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते चेन्मिथोऽधृतिं कुर्युर्विनश्येयुरसंशयम् ।  
+ते चेन्मिथोऽधृतिं कुर्युर् विनश्येयुर् असंशयम् ।  
 न हर्तव्यं परधनमिति धर्मः सनातनः ॥ १२ ॥
 </details>
 
@@ -315,7 +315,7 @@ Fearlessly and without a doubt in his mind (when he is himself the victim of a r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मन्यन्ते बलवन्तस्तं दुर्बलैः सम्प्रवर्तितम्।  
-यदा नियतिदौर्बल्यमथैषामेव रोचते ॥ १३ ॥
+यदा नियति-दौर्बल्यम् अथैषाम् एव रोचते ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -385,7 +385,7 @@ If they behaved falsely towards one another, they would then be destroyed withou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वतः शङ्कते स्तेनो मृगो ग्राममिवेयिवान्।  
-बहुधाऽऽचरितं पापमन्यत्रैवानुपश्यति ॥ १६ ॥
+बहुधाऽऽचरितं पापम् अन्यत्रैवानुपश्यति ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -456,7 +456,7 @@ Persons engaged in doing good to all creatures have said that the practice of ch
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा नियतिकार्पण्यमथैषामेव रोचते ।  
+यदा नियति-कार्पण्यम् अथैषाम् एव रोचते ।  
 न ह्यत्यन्तं धनवन्तो भवन्ति सुखिनोऽपि वा ॥ १९ ॥
 </details>
 
@@ -483,7 +483,7 @@ Persons engaged in doing good to all creatures have said that the practice of ch
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदन्यैर्विहितं नेच्छेदात्मनः कर्म पूरुषः।  
-न तत् परेषु कुर्वीत जानन्नप्रियमात्मनः ॥ २० ॥
+न तत् परेषु कुर्वीत जानन्न-प्रियमात्मनः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -636,8 +636,8 @@ See, O Yudhishthira, that even this is the criterion that has been kept in view 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लोकसंग्रहसंयुक्तं विधात्रा विहितं पुरा।  
-सूक्ष्मधर्मार्थनियतं सतां चरितमुत्तमम् ॥ २६ ॥
+लोक-संग्रहसंयुक्तं विधात्रा विहितं पुरा।  
+सूक्ष्म-धर्मार्थ-नियतं सतां चरितमुत्तमम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -656,7 +656,7 @@ See, O Yudhishthira, that even this is the criterion that has been kept in view 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मलक्षणमाख्यातमेतत् ते कुरुसत्तम ।  
+धर्म-लक्षणम् आख्यातम् एतत् ते कुरुसत्तम ।  
 तस्मादनार्जवे बुद्धिर्न ते कार्या कथंचन ॥ २७ ॥
 </details>
 

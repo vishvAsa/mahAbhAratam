@@ -154,7 +154,7 @@ Indeed, the beauteous one exclaims, "Even now adorned with beautiful palms and g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शयानमभितः शूरं कालिङ्गं मधुसूदन।  
-पश्य दीप्ताङ्गदयुगप्रतिनद्धमहाभुजम् ॥ ६ ॥
+पश्य दीप्ताङ्गद-युग-प्रतिनद्धमहा-भुजम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -235,7 +235,7 @@ Behold, O Janardana, those Magadha ladies crying and standing around Jayatsena, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकीर्णवस्त्राभरणा रुदत्यः शोककर्शिताः ।  
+प्रकीर्णवस्त्रा-भरणा रुदत्यः शोककर्शिताः ।  
 स्वास्तीर्णशयनोपेता मागध्यः शेरते भुवि ॥ ९ ॥
 </details>
 
@@ -280,7 +280,7 @@ There, again, those other ladies, surrounding their lord, the ruler of the Kosal
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्य गात्रगतान् बाणान् कार्ष्णिबाहुबलार्पितान्।  
+अस्य गात्रगतान् बाणान् कार्ष्णि-बाहु-बलार्पितान्।  
 उद्धरन्त्यसुखाविष्टा मूर्च्छमानाः पुनः पुनः ॥ ११ ॥
 </details>
 
@@ -311,7 +311,7 @@ Engaged in plucking from his body the shafts with which it was pierced by Abhima
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आसां सर्वानवद्यानामातपेन परिश्रमात् ।  
+आसां सर्वान् अवद्यानाम् आतपेन परिश्रमात् ।  
 प्रम्लाननलिनाभानि भान्ति वक्त्राणि माधव ॥ १२ ॥
 </details>
 
@@ -361,7 +361,7 @@ There, the brave sons of Dhrishtadyumna, of tender years and all adorned with ga
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथाग्न्यगारं चापार्चिःशरशक्तिगदेन्धनम् ।  
+रथाग्न्यगारं चापार्चिः-शर-शक्ति-गदेन्धनम् ।  
 द्रोणमासाद्य निर्दग्धाः शलभा इव पावकम् ॥ १४ ॥
 </details>
 
@@ -412,7 +412,7 @@ Similarly, the five Kekaya brothers, possessed of great courage, and adorned wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तप्तकाञ्चनवर्माणस्तालध्वजरथव्रजाः ।  
+तप्त–काञ्चन-वर्माणस् ताल-ध्वजरथ-व्रजाः ।  
 भासयन्ति महीं भासा ज्वलिता इव पावकाः ॥ १६ ॥
 </details>
 
@@ -543,7 +543,7 @@ There those ladies, deprived of their senses, are removing the brave and great b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणास्त्रमभिहत्यैष विमर्दे मधुसूदन ।  
+द्रोणास्त्रम् अभिहत्यैष विमर्दे मधुसूदन ।  
 महेष्वासो हतः शेते नद्या हत इव द्रुमः ॥ २१ ॥
 </details>
 
@@ -625,7 +625,7 @@ There, O Hrishikesha, the wives of the ruler of the Cedis are sitting around his
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दाशार्हीपुत्रजं वीरं शयानं सत्यविक्रमम्।  
-आरोप्याङ्के रुदन्त्येताश्चेदिराजवराङ्गनाः ॥ २४ ॥
+आरोप्याङ्के रुदन्त्येताश् चेदिराजवराङ्गनाः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -888,7 +888,7 @@ Without doubt, O Madhava, there is nothing difficult for destiny to bring about,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदैव निहताः कृष्ण मम पुत्रास्तरस्विनः।  
-यदैवाकृतकामस्त्वमुपप्लव्यं गतः पुनः ॥ ३४ ॥
+यदैवाकृत-कामस्त्वमुपप्लव्यं गतः पुनः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

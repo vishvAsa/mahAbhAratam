@@ -53,7 +53,7 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदहं वज्रसंकाशैर्महेन्द्रास्त्रप्रचोदितैः ।  
+तदहं वज्र-संकाशैर् महेन्द्रास्त्र-प्रचोदितैः ।  
 अचूर्णयं वेगवद्भिः शरजालैर्महाहवे ॥ २ ॥
 </details>
 
@@ -79,7 +79,7 @@ And in that high encounter, I crushed (those crags) by swift-speeding showers of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चूर्ण्यमानेऽश्मवर्षे तु पावकः समजायत।  
-तत्राश्मचूर्णान्यपतन् पावकप्रकरा इव ॥ ३ ॥
+तत्राश्म-चूर्णान्यपतन् पावकप्रकरा इव ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -200,7 +200,7 @@ And touching heaven and the entire earth, and incessantly falling on the ground,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रोपदिष्टमिन्द्रेण दिव्यमस्त्रं विशोषणम् ।  
+तत्रोपदिष्टम् इन्द्रेण दिव्यमस्त्रं विशोषणम् ।  
 दीप्तं प्राहिणवं घोरमशुष्यत् तेन तज्जलम् ॥ ८ ॥
 </details>
 
@@ -301,7 +301,7 @@ And when these had been repelled, the Danavas, irrepressible in battle, O foremo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वर्षं प्रादुरभूत् सुमहल्लोमहर्षणम्।  
-अस्त्राणां घोररूपाणामग्नेर्वायोस्तथाश्मनाम् ॥ १२ ॥
+अस्त्राणां घोर-रूपाणाम् अग्नेर् वायोस् तथाश्मनाम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,7 +402,7 @@ And, O foremost of the Bharatas, being frightened, he again and again cried, 'Wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मां च भीराविशत् तीव्रा तस्मिन् विगतचेतसि।  
-स च मां विगतज्ञानः संत्रस्तमिदमब्रवीत् ॥ १६ ॥
+स च मां विगतज्ञानः संत्रस्तम् इदम् अब्रवीत् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -513,7 +513,7 @@ And I had also beheld the high and terrific encounter with Virochana's son, and,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते मया महाघोराः संग्रामाः पर्युपासिताः।  
-न चापि विगतज्ञानोऽभूतपूर्वोऽस्मि पाण्डव ॥ २० ॥
+न चापि विगत-ज्ञानो ऽभूतपूर्वो ऽस्मि पाण्डव ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -557,7 +557,7 @@ for this battle cannot be for any other purpose than destruction of the universe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य तद् वचनं श्रुत्वा संस्तभ्यात्मानमात्मना।  
+तस्य तद् वचनं श्रुत्वा संस्तभ्यात्मानम् आत्मना।  
 मोहयिष्यन् दानवानामहं मायाबलं महत् ॥ २२ ॥  
 अब्रुवं मातलिं भीतं पश्य मे भुजयोर्बलम्।  
 अस्त्राणां च प्रभावं वै धनुषो गाण्डिवस्य च ॥ २३ ॥  
@@ -590,7 +590,7 @@ Having heard these words of his, pacifying my perturbation by my own effort, I w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वाहमसृजमस्त्रमायां नराधिप ।  
+एवम् उक्त्वाहम् असृजम् अस्त्रमायां नराधिप ।  
 मोहनीं सर्वभूतानां हिताय त्रिदिवौकसाम् ॥ २५ ॥
 </details>
 
@@ -616,7 +616,7 @@ Do not fear, O charioteer. Pacify thyself.' Having said this, O lord of men, I c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पीड्‌यमानासु मायासु तासु तास्वसुरोत्तमाः।  
-पुनर्बहुविधा मायाः प्राकुर्वन्नमितौजसः ॥ २६ ॥
+पुनर्बहुविधा मायाः प्राकुर्वन् नम् इतौजसः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -154,7 +154,7 @@ If, again, when time for battle came, hadst thou restrained both the parties inf
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनं चाविधेयं बध्नीतेति पुरा यदि।  
-कुरूनचोदयिष्यस्त्वं न त्वां व्यसनमाव्रजेत् ॥ ६ ॥
+कुरून-चोदयिष्यस्त्वं न त्वां व्यसनमाव्रजेत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -178,7 +178,7 @@ If, again, hadst thou formerly urged the Kurus to slay the disobedient Duryodhan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत् ते बुद्धिव्यभीचारमुपलप्स्यन्ति पाण्डवाः।  
+तत् ते बुद्धि-व्यभीचारमुपलप्स्यन्ति पाण्डवाः।  
 पञ्चाला वृष्णयः सर्वे ये चान्येऽपि नराधिपाः ॥ ७ ॥
 </details>
 
@@ -320,7 +320,7 @@ O monarch, formerly Krishna did not respect king Yudhishthira, the son of Pandu,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अजानात् स यदा तु त्वां राजधर्मादधश्च्युतम्।  
+अजानात् स यदा तु त्वां राजधर्मादधश् च्युतम्।  
 तदाप्रभृति कृष्णस्त्वां न तथा बहु मन्यते ॥ १२ ॥
 </details>
 
@@ -340,7 +340,7 @@ O monarch, formerly Krishna did not respect king Yudhishthira, the son of Pandu,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परुषाण्युच्यमानांश्च यथा पार्थानुपेक्षसे ।  
+परुषाण्युच्यमानांश् च यथा पार्थानुपेक्षसे ।  
 तस्यानुबन्धः प्राप्तस्त्वां पुत्राणां राज्यकामुक ॥ १३ ॥
 </details>
 
@@ -397,7 +397,7 @@ Thou wast indifferent to those speeches then, O thou that wieldest sovereignty, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाण्डुना निर्जितं राज्यं कौरवाणां यशस्तथा।  
-ततश्चाप्यधिकं भूयः पाण्डवैर्धर्मचारिभिः ॥ १५ ॥
+ततश्चाप्यधिकं भूयः पाण्डवैर् धर्म-चारिभिः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -557,7 +557,7 @@ Them that have Arjuna for their warrior, them that have Janardana for their coun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यावत् तु शक्यते कर्तुमन्तरज्ञैर्जनाधिपैः।  
+यावत् तु शक्यते कर्तुम् अन्तरज्ञैर्जनाधिपैः।  
 क्षत्रधर्मरतैः शूरैस्तावत् कुर्वन्ति कौरवाः ॥ २२ ॥
 </details>
 

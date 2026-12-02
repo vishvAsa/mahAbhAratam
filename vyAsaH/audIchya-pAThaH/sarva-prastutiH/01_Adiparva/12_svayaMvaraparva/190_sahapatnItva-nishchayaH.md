@@ -273,7 +273,7 @@ It is proper, therefore, that thou shouldst wed her. O thou withstander of all f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मा मां नरेन्द्र त्वम् अ-धर्मभाजं  
-कृथा न धर्मोऽयमशिष्टदृष्टः ।  
+कृथा न धर्मो ऽयमशिष्ट-दृष्टः ।  
 भवान् निवेश्यः प्रथमं ततोऽयं  
 भीमो महाबाहुर् अचिन्त्यकर्मा ॥ ८ ॥  
 अहं ततो नकुलो ऽनन्तरं मे  
@@ -351,7 +351,7 @@ When such is the state of things, do that, after reflection, which would be prop
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जिष्णोर् वचनम् आज्ञाय  
-भक्तिस्नेहसमन्वितम् ।  
+भक्ति-स्नेह-समन्वितम् ।  
 दृष्टिं निवेशयामासुः  
 पाञ्चाल्यां पाण्डुनन्दनाः ॥ ११ ॥
 </details>
@@ -374,7 +374,7 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 दृष्ट्‌वा ते तत्र पश्यन्तीं  
 सर्वे कृष्णां यशस्विनीम्।  
-सम्प्रेक्ष्यान्योन्यमासीना  
+सम्प्रेक्ष्यान्योन्यम् आसीना  
 हृदयैस् ताम् अधारयन् ॥ १२ ॥
 </details>
 
@@ -401,7 +401,7 @@ And casting their glances on the illustrious Krishna, those princes looked at on
 
 तेषां तु द्रौपदीं दृष्ट्‌वा  
 सर्वेषाममितौजसाम्।  
-सम्प्रमथ्येन्द्रियग्रामं  
+सम्प्रमथ्येन्द्रिय-ग्रामं  
 प्रादुरासीन्मनोभवः ॥ १३ ॥
 </details>
 
@@ -518,7 +518,7 @@ And the king, then, from fear of a division amongst the brothers, addressing all
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भ्रातुर्वचस्तत् प्रसमीक्ष्य सर्वे  
-ज्येष्ठस्य पाण्डोस्तनयास्तदानीम् ।  
+ज्येष्ठस्य पाण्डोस् तनयास् तदानीम् ।  
 तमेवार्थं ध्यायमाना मनोभिः  
 सर्वे च ते तस्थुरदीनसत्त्वाः ॥ १७ ॥
 </details>
@@ -583,7 +583,7 @@ The hero of the Vrishni race (Krishna suspecting the five persons he had seen at
 तत्रोपविष्टं पृथुदीर्घबाहुं  
 ददर्श कृष्णः सहरौहिणेयः ।  
 अजातशत्रुं परिवार्य तांश्चा-  
-प्युपोपविष्टाञ्ज्वलनप्रकाशान् ॥ १९ ॥
+प्युपोपविष्टाञ्ज्वलन-प्रकाशान् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

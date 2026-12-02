@@ -123,8 +123,8 @@ As the rays of the Sun that course in dense masses through every part of the fir
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वपतां जाग्रतां चैष सर्वेषामात्मचिन्तितम्।  
-प्रधानाद्वैधमुक्तानां जहतां कर्मजं रजः ॥ ५ ॥  
+स्वपतां जाग्रतां चैष सर्वेषाम् आत्म-चिन्तितम्।  
+प्रधानाद् वैधमुक्तानां जहतां कर्मजं रजः ॥ ५ ॥  
 यथाहनि तथा रात्रौ यथा रात्रौ तथाहनि।  
 वशे तिष्ठति सत्त्वात्मा सततं योगयोगिनाम् ॥ ६ ॥
 </details>
@@ -161,7 +161,7 @@ As the effulgent disc of the Sun is beheld in the water in a counter-image, afte
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां नित्यं सदा नित्यो भूतात्मा सततं गुणैः।  
-सप्तभिस्त्वन्वितः सूक्ष्मैश्चरिष्णुरजरामरः ॥ ७ ॥
+सप्तभिस्त्वन्वितः सूक्ष्मैश्चरिष्णुर् अजरामरः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -261,7 +261,7 @@ Wonderful it is to note that jiva, which has to lie within the uterus and amid m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महोष्मान्तर्गतश्चापि गर्भत्वं समुपेयिवान् ।  
+महोष्मान्तर्गतश् चापि गर्भत्वं समुपेयिवान् ।  
 दश मासान् वसन् कुक्षौ नैषोऽन्नमिव जीर्यते ॥ ११ ॥
 </details>
 
@@ -332,7 +332,7 @@ Amongst the duties that have been laid down for the different modes of life incl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृथग्भूतेषु सृष्टेषु चतुर्थाश्रमकर्मसु ।  
-समाधौ योगमेवैतच्छाण्डिल्यः शममब्रवीत् ॥ १४ ॥
+समाधौ योगम् एवैतच् छाण्डिल्यः शममब्रवीत् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

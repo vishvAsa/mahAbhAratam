@@ -175,7 +175,7 @@ If a king fails to chastise unrighteousness, the gods desert his mansion and he 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वधर्मे वर्तमानानामर्थसिद्धिः प्रदृश्यते ।  
+स्वधर्मे वर्तमानानाम् अर्थ-सिद्धिः प्रदृश्यते ।  
 तदेव मङ्गलं लोकः सर्वः समनुवर्तते ॥ ७ ॥
 </details>
 
@@ -419,7 +419,7 @@ That king, again in whom there is no righteousness, is called a Vrishala. The di
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृषो ही भगवान् धर्मो यस्तस्य कुरुते ह्यलम्।  
-वृषलं तं विदुर्देवास्तस्माद्धर्मं विवर्धयेत् ॥ १६ ॥
+वृषलं तं विदुर्देवास् तस्माद् धर्मं विवर्धयेत् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -660,7 +660,7 @@ In consequence of malice towards the Brahmanas springing from his folly, the god
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तस्मादपाक्रम्य सागच्छत् पाकशासनम् ।  
+ततस् तस्माद् अपाक्रम्य सागच्छत् पाकशासनम् ।  
 अथ सोऽन्वतपत् पश्चाच्छ्रियं दृष्ट्वा पुरन्दरे ॥ २५ ॥
 </details>
 
@@ -947,7 +947,7 @@ Cold sets in during the summer months, and disappears when its proper season com
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नक्षत्राण्युपतिष्ठन्ति ग्रहा घोरास्तथागते ।  
+नक्षत्राण्य् उपतिष्ठन्ति ग्रहा घोरास्तथागते ।  
 उत्पाताश्चात्र दृश्यन्ते बहवो राजनाशनाः ॥ ३८ ॥
 </details>
 

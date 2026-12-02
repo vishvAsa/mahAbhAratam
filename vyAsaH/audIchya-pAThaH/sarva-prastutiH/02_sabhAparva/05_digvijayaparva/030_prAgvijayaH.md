@@ -325,8 +325,8 @@ And that tiger among men then defeated with comparative ease that lord of earth,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वैदेहस्थस्तु कौन्तेय इन्द्रपर्वतमन्तिकात् ।  
-किरातानामधिपतीनजयत् सप्त पाण्डवः ॥ १५ ॥  
+वैदेहस्थस्तु कौन्तेय इन्द्र-पर्वतमन्तिकात् ।  
+किरातानाम् अधिपतीन-जयत् सप्त पाण्डवः ॥ १५ ॥  
 ततः सुह्मान् प्रसुह्मांश्च सपक्षानतिवीर्यवान्।  
 विजित्य युधि कौन्तेयो मागधानभ्यधाद् बली ॥ १६ ॥
 </details>
@@ -360,7 +360,7 @@ And the son of Pandu, sending forth expeditions from Videha, conquered the seven
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दण्डं च दण्डधारं च विजित्य पृथिवीपतीन्।  
-तैरेव सहितैः सर्वैर्गिरिव्रजमुपाद्रवत् ॥ १७ ॥
+तैरेव सहितैः सर्वैर् गिरि-व्रजम् उपाद्रवत् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -597,7 +597,7 @@ And the son of Pandu then made all the Mlechchha kings dwelling in the marshy re
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रप्रस्थमुपागम्य भीमो भीमपराक्रमः ।  
+इन्द्र-प्रस्थम् उपागम्य भीमो भीमपराक्रमः ।  
 निवेदयामास तदा धर्मराजाय तद् धनम् ॥ ३० ॥
 </details>
 

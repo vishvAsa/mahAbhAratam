@@ -85,7 +85,7 @@ Having obtained the command of the troops, that mighty car-warrior, viz., Bharad
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् कौरवाणामृषभादापगेयादनन्तरम् ।  
+यत् कौरवाणाम् ऋषभादापगेयाद् अनन्तरम् ।  
 सैनापत्येन यद् राजन् मामद्य कृतवानसि ॥ ३ ॥  
 सदृशं कर्मणस्तस्य फलं प्राप्नुहि भारत।  
 करोमि कामं कं तेऽद्य प्रवृणीष्व यमिच्छसि ॥ ४ ॥
@@ -432,7 +432,7 @@ For this, thy son, O king, filled with joy, said these words, 'By the slaughter 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यप्रतिज्ञे त्वानीते पुनर्द्यूतेन निर्जिते।  
-पुनर्यास्यन्त्यरण्याय पाण्डवास्तमनुव्रताः ॥ १७ ॥
+पुनर् यास्यन्त्य् अरण्याय पाण्ड-वास्तमनुव्रताः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -513,7 +513,7 @@ Ascertaining this crooked purpose of Duryodhana, Drona who was conversant with t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेद् युधिष्ठिरं वीरः पालयत्यर्जुनो युधि।  
-मन्यस्व पाण्डवश्रेष्ठमानीतं वशमात्मनः ॥ २० ॥
+मन्यस्व पाण्ड-वश्रेष्ठमानीतं वशमात्मनः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -538,7 +538,7 @@ _द्रोणाचार्य बोले—_ राजन्! यदि �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि शक्यो रणे पार्थः सेन्द्रैर्देवासुरैरपि।  
-प्रत्युद्यातुमतस्तात नैतदामर्षयाम्यहम् ॥ २१ ॥
+प्रत्युद्यातु-मतस् तात नैतदामर्षयाम्यहम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -573,7 +573,7 @@ As regards Partha, the very gods and the Asuras together headed by Indra, cannot
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असंशयं स मे शिष्यो मत्पूर्वश्चास्त्रकर्मणि।  
+असंशयं स मे शिष्यो मत्-पूर्वश् चास्त्र-कर्मणि।  
 तरुणः सुकृतैर्युक्त एकायनगतश्च ह ॥ २२ ॥  
 अस्त्राणीन्द्राच्च रुद्राच्च भूयः स समवाप्तवान्।  
 अमर्षितश्च ते राजंस्ततो नामर्षयाम्यहम् ॥ २३ ॥

@@ -54,7 +54,7 @@ _संजय कहते हैं—_ राजन्! दुःख और �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नरनारायणौ क्रुद्धौ ज्ञात्वा देवाः सवासवाः।  
-व्यथिताश्चिन्तयामासुः किंस्विदेतद् भविष्यति ॥ २ ॥
+व्यथिताश् चिन्तयामासुः किंस्विदेतद् भविष्यति ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -79,7 +79,7 @@ Understanding that both Nara and Narayana were in rage, the gods with Vasava bec
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ववुश्च दारुणा वाता रूक्षा घोराभिशंसिनः।  
-सकबन्धस्तथाऽऽदित्ये परिधिः समदृश्यत ॥ ३ ॥
+सक-बन्धस् तथाऽऽदित्ये परिधिः समदृश्यत ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -160,7 +160,7 @@ The seas, those habitation of Makaras, swelled O king, in agitation. The rivers 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथाश्वनरनागानां प्रवृत्तमधरोत्तरम् ।  
+रथाश्वनरनागानां प्रवृत्तम् अधरोत्तरम् ।  
 क्रव्यादानां प्रमोदार्थं यमराष्ट्रविवृद्धये ॥ ६ ॥
 </details>
 
@@ -186,7 +186,7 @@ And as if for gladdening the cannibals, on that occasion foreboding a great acce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाहनानि शकृन्मूत्रे मुमुचू रुरुदुश्च ह।  
-तान्‌ दृष्ट्वा दारुणान्‌ सर्वानुत्पाताल्ँलोमहर्षणान् ॥ ७ ॥  
+तान्‌ दृष्ट्वा दारुणान्‌ सर्वानुत्पाताल्ँलो-महर्षणान् ॥ ७ ॥  
 सर्वे ते व्यथिताः सैन्यास्त्वदीया भरतर्षभ।  
 श्रुत्वा महाबलस्योग्रां प्रतिज्ञां सव्यसाचिनः ॥ ८ ॥
 </details>
@@ -252,7 +252,7 @@ Then the mighty-armed son of Pakasasana said unto Krishna. 'Go, and comfort thy 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽर्जुनगृहं गत्वा वासुदेवः सुदुर्मनाः।  
-भगिनीं पुत्रशोकार्तामाश्वासयत दुःखिताम् ॥ ११ ॥
+भगिनीं पुत्र-शोकार्ताम् आश्वासयत दुःखिताम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -333,7 +333,7 @@ The end thy son hath met with-that becometh a hero of proud lineage, especially 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिष्ट्या महारथो धीरः पितुस्तुल्यपराक्रमः।  
+दिष्ट्या महारथो धीरः पितुस्तुल्य-पराक्रमः।  
 क्षात्रेण विधिना प्राप्तो वीराभिलषितां गतिम् ॥ १४ ॥
 </details>
 
@@ -354,7 +354,7 @@ The end thy son hath met with-that becometh a hero of proud lineage, especially 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जित्वा सुबहुशः शत्रून् प्रेषयित्वा च मृत्यवे।  
-गतः पुण्यकृतां लोकान् सर्वकामदुहोऽक्षयान् ॥ १५ ॥
+गतः पुण्यकृतां लोकान् सर्व-कामदुहो ऽक्षयान् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -431,7 +431,7 @@ The wretched ruler of the Sindhus, O beautiful lady, that murderer of a child, t
 प्राप्स्यते चाप्यसौ पापः सैन्धवो बालघातकः।  
 अस्यावलेपस्य फलं ससुहृद्‌गणबान्धवः ॥ १८ ॥  
 व्युष्टायां तु वरारोहे रजन्यां पापकर्मकृत्।  
-न हि मोक्ष्यति पार्थात् स प्रविष्टोऽप्यमरावतीम् ॥ १९ ॥
+न हि मोक्ष्यति पार्थात् स प्रविष्टो ऽप्यमरावतीम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

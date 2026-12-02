@@ -135,7 +135,7 @@ Then Vidura, who had become more afflicted than those ladies, began to comfort t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताः समासाद्य राजानं भृशं शोकसमन्विताः।  
-आमन्त्र्यान्योन्यमीयुः स्म भृशमुच्चुक्रुशुस्ततः ॥ ५ ॥
+आमन्त्र्यान्योन्यमीयुः स्म भृशम् उच्चुक्रुशुस् ततः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -197,7 +197,7 @@ Placing those weeping fair ones on the cars that stood ready for them, he set ou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रणादः संजज्ञे सर्वेषु कुरुवेश्मसु।  
-आकुमारं पुरं सर्वमभवच्छोककर्षितम् ॥ ७ ॥
+आकुमारं पुरं सर्वम् अभवच्छोक-कर्षितम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -272,7 +272,7 @@ The whole city, including the very children, became exceedingly afflicted with g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतपर्वतरूपेभ्यो गृहेभ्यस्तास्त्वपाक्रमन् ।  
+श्वेतपर्वतरूपेभ्यो गृहेभ्यस् तास् त्वपाक्रमन् ।  
 गुहाभ्य इव शैलानां पृषत्यो हतयूथपाः ॥ १० ॥
 </details>
 
@@ -414,7 +414,7 @@ Formerly they used to comfort each other while afflicted with even slight causes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परस्परं सुसूक्ष्मेषु शोकेष्वाश्वासयंस्तदा ।  
+परस्परं सुसूक्ष्मेषु शोकेष्व् आश्वासयंस् तदा ।  
 ताः शोकविह्वला राजन्नवैक्षन्त परस्परम् ॥ १५ ॥
 </details>
 
@@ -490,7 +490,7 @@ Surrounded by those thousands of wailing ladies, the king cheerlessly issued out
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तासां विक्रोशमानानामार्तानां कुरुसंक्षये ।  
+तासां विक्रोशमानानाम् आर्तानां कुरुसंक्षये ।  
 प्रादुरासीन्महान् शब्दो व्यथयन् भुवनान्युत ॥ १८ ॥
 </details>
 
@@ -540,7 +540,7 @@ All creatures that heard that wail thought that the hour of universal destructio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भृशमुद्विग्नमनसस्ते पौराः कुरुसंक्षये ।  
+भृशम् उद्विग्नमनसस् ते पौराः कुरुसंक्षये ।  
 प्राक्रोशन्त महाराज स्वनुरक्तास्तदा भृशम् ॥ २० ॥
 </details>
 

@@ -465,7 +465,7 @@ That king who makes a gift of earth unto a learned Brahmana, obtains from that g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(एकागारकरीं दत्त्वा षष्टिसाहस्रमूर्ध्वगः ।  
+(एकागारकरीं दत्त्वा षष्टि-साहस्र-मूर्ध्वगः ।  
 तावत्या हरणे पृथ्व्या नरकं द्विगुणोत्तरम्॥)
 </details>
 
@@ -620,7 +620,7 @@ That righteous king respecting whom the Brahmanas say, 'We live on earth given t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुवर्णं रजतं वस्त्रं मणिमुक्तावसूनि च।  
-सर्वमेतन्महाप्राज्ञो ददाति वसुधां ददत् ॥ २३ ॥
+सर्वम् एतन्महा-प्राज्ञो ददाति वसुधां ददत् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -831,7 +831,7 @@ The man who makes a gift of earth unto one that is emaciated and cheerless and d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणं वृत्तिसम्पन्नमाहिताग्निं शुचिव्रतम् ।  
+ब्राह्मणं वृत्ति-सम्पन्न-माहिताग्निं शुचिव्रतम् ।  
 नरः प्रतिग्राह्य महीं न याति परमापदम् ॥ ३२ ॥
 </details>
 
@@ -960,7 +960,7 @@ The verse to which I refer is this, 'Receive me in gift.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृत्यानामधिशस्तानामरिष्टशमनं महत् ।  
+कृत्यानाम् अधिशस्तानाम् अरिष्ट-शमनं महत् ।  
 प्रायश्चित्तं महीं दत्त्वा पुनात्युभयतो दश ॥ ३७ ॥
 </details>
 
@@ -1030,7 +1030,7 @@ Give me away. By giving me away, thou (O giver) shall obtain me again!' That whi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽयं कृत्स्नो ब्राह्मणार्थो राजार्थश्चाप्यसंशयः।  
+सोऽयं कृत्स्नो ब्राह्मणार्थो राजार्थश् चाप्यसंशयः।  
 राजा हि धर्मकुशलः प्रथमं भूतिलक्षणम् ॥ ४० ॥
 </details>
 
@@ -1274,7 +1274,7 @@ There is no element, O ruler of men, that can compare with earth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 बृहस्पतेश्च संवादमिन्द्रस्य च युधिष्ठिर ॥ ५१ ॥
 </details>
 
@@ -1362,7 +1362,7 @@ _इन्द्र बोले—_ वक्ताओंमें श्रे
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तः स सुरेन्द्रेण ततो देवपुरोहिताः।  
-बृहस्पतिर्बृहत्तेजाः प्रत्युवाच शतक्रतुम् ॥ ५४ ॥
+बृहस्पतिर् बृहत्तेजाः प्रत्युवाच शतक्रतुम् ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1626,7 +1626,7 @@ By making a gift of earth, the person is said to give away lakes and tanks and w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मधुसर्पिःप्रवाहिण्यः पयोदधिवहास्तथा ।  
+मधुसर्पिः-प्रवाहिण्यः पयोदधिवहास्तथा ।  
 सरितस्तर्पयन्तीह सुरेन्द्र वसुधाप्रदम् ॥ ६४ ॥
 </details>
 
@@ -1651,7 +1651,7 @@ In consequence of the moisture of earth, one is said to give away articles of di
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूमिप्रदानान्नृपतिर्मुच्यते सर्वकिल्बिषात् ।  
+भूमि-प्रदानान्नृपतिर् मुच्यते सर्वकिल्बिषात् ।  
 न हि भूमिप्रदानेन दानमन्यद् विशिष्यते ॥ ६५ ॥
 </details>
 
@@ -1834,7 +1834,7 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्निष्टोमप्रभृतिभिरिष्ट्‌वा च स्वाप्तदक्षिणैः ।  
+अग्निष्टोम-प्रभृतिभिर् इष्ट्‌वा च स्वाप्तदक्षिणैः ।  
 न तत्फलमवाप्नोति भूमिदानाद् यदश्नुते ॥ ७३ ॥
 </details>
 
@@ -1927,7 +1927,7 @@ The giver of earth, it has been already said, rescues ten generations of both hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणेष्वनृणीभूतः पार्थिवः स्यात् पुरंदर।  
+ब्राह्मणेष्व् अनृणीभूतः पार्थिवः स्यात् पुरंदर।  
 इतरेषां तु वर्णानां तारयेत् कृशदुर्बलान् ॥ ७७ ॥
 </details>
 
@@ -2031,7 +2031,7 @@ That king who makes a gift of earth becomes washed of every sin and is, therefor
 
 इक्षुभिः संततां भूमिं यवगोधूमशालिनीम्।  
 गोऽश्ववाहनपूर्णां वा बाहुवीर्यादुपार्जिताम् ॥ ८१ ॥  
-निधिगर्भां ददद् भूमिं सर्वरत्नपरिच्छदाम्।  
+निधिगर्भां ददद् भूमिं सर्व-रत्न-परिच्छदाम्।  
 अक्षयाल्ँलभते लोकान् भूमिंसत्र हि तस्य तत् ॥ ८२ ॥
 </details>
 
@@ -2252,7 +2252,7 @@ Possessed of all kinds of wealth the commands of such a king can never be disobe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूमिदानस्य पुण्यानि फलं स्वर्गः पुरंदर।  
-हिरण्यपुष्पाश्चौषध्यः कुशकाञ्चनशाद्वलाः ॥ ९१ ॥
+हिरण्य-पुष्पाश् चौषध्यः कुशकाञ्चनशाद्वलाः ॥ ९१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

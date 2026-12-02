@@ -522,7 +522,7 @@ That man who, without regarding what is agreeable or disagreeable to his master 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काकैरिमांश्चित्रबर्हान् मयूरान्  
+काकैर् इमांश्-चित्र-बर्हान् मयूरान्  
 पराजयेथाः पाण्डवान् धार्तराष्ट्रैः ।  
 हित्वा सिंहान् क्रोष्टुकान् गूहमानः  
 प्राप्ते काले शोचिता त्वं नरेन्द्र ॥ २१ ॥
@@ -726,10 +726,10 @@ No man should confidently enter an enemy's house after dusk even with notice.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्तब्धमक्लीबमदीर्घसूत्रं  
-सानुक्रोशं श्लक्ष्णमहार्यमन्यैः ।  
-अरोगजातीयमुदारवाक्यं  
-दूतं वदन्त्यष्टगुणोपपन्नम् ॥ २७ ॥
+अस्तब्धमक्लीबम् अदीर्घ-सूत्रं  
+सानुक्रोशं श्लक्ष्ण-महार्यमन्यैः ।  
+अरोग-जातीयम् उदार-वाक्यं  
+दूतं वदन्त्य् अष्ट-गुणोपपन्नम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -871,7 +871,7 @@ Never tell him,--I do not believe thee,--but assigning some reason send him away
 
 अष्टौ गुणाः पुरुषं दीपयन्ति  
 प्रज्ञा च कौल्यं च श्रुतं दमश्च।  
-पराक्रमश्चाबहुभाषिता च  
+पराक्रमश् चाबहु-भाषिता च  
 दानं यथाशक्ति कृतज्ञता च ॥ ३१ ॥
 </details>
 
@@ -988,7 +988,7 @@ A king who is exceedingly merciful, a woman of lewd character, the servant of a 
 
 अकर्मशीलं च महाशनं च  
 लोकद्विष्टं बहुमायं नृशंसम् ।  
-अदेशकालज्ञमनिष्टवेष-  
+अदेश-कालज्ञमनिष्ट-वेष-  
 मेतान् गृहे न प्रतिवासयेत ॥ ३५ ॥
 </details>
 
@@ -1015,7 +1015,7 @@ A king who is exceedingly merciful, a woman of lewd character, the servant of a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कदर्यमाक्रोशकमश्रुतं च  
+कदर्यम् आक्रोशकम् अश्रुतं च  
 वनौकसं धूर्तममान्यमानिनम् ।  
 निष्ठूरिणं कृतवैरं कृतघ्न-  
 मेतान् भृशार्तोऽपि न जातु याचेत् ॥ ३६ ॥
@@ -1051,7 +1051,7 @@ He that performeth ablutions winneth these ten, viz., strength, beauty, a clear 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संक्लिष्टकर्माणमतिप्रमादं  
+संक्लिष्ट-कर्माणमतिप्रमादं  
 नित्यानृतं चादृढभक्तिकं च ।  
 विसृष्टरागं पटुमानिनं चा-  
 प्येतान् न सेवेत नराधमान् षट् ॥ ३७ ॥
@@ -1080,7 +1080,7 @@ He that performeth ablutions winneth these ten, viz., strength, beauty, a clear 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहायबन्धना ह्यर्थाः सहायाश्चार्थबन्धनाः ।  
+सहायबन्धना ह्यर्थाः सहायाश् चार्थ-बन्धनाः ।  
 अन्योन्यबन्धनावेतौ विनान्योन्यं न सिद्ध्यतः ॥ ३८ ॥
 </details>
 
@@ -1134,7 +1134,7 @@ One should not give shelter to these in his house, viz., one that always acteth 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हितं यत् सर्वभूतानामात्मनश्च सुखावहम्।  
+हितं यत् सर्व-भूतानाम् आत्मनश् च सुखावहम्।  
 तत् कुर्यादीश्वरे ह्येतन्मूलं सर्वार्थसिद्धये ॥ ४० ॥
 </details>
 
@@ -1237,7 +1237,7 @@ They are intimately connected with each other, so that success depends on both. 
 भीष्मस्य कोपस्तव चैवेन्द्रकल्प  
 द्रोणस्य राज्ञश्च युधिष्ठिरस्य ।  
 उत्सादयेल्लोकमिमं प्रवृद्धः  
-श्वेतो ग्रहस्तिर्यगिवापतन् खे ॥ ४३ ॥
+श्वेतो ग्रहस्-तिर्यगिवापतन् खे ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1269,7 +1269,7 @@ The wrath of Bhishma, O thou of the splendour of Indra, of Drona, and the king Y
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तव पुत्रशतं चैव कर्णः पञ्च च पाण्डवाः।  
-पृथिवीमनुशासेयुरखिलां सागराम्बराम् ॥ ४४ ॥
+पृथिवीम् अनुशासेयुर् अखिलां सागराम्बराम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1437,7 +1437,7 @@ Listen to me, O king.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो धर्ममर्थं कामं च यथाकालं निषेवते।  
-धर्मार्थकामसंयोगं सोऽमुत्रेह च विन्दति ॥ ५० ॥
+धर्मार्थ-काम-संयोगं सोऽमुत्रेह च विन्दति ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1553,7 +1553,7 @@ Who that is wise that can place his trust on women, kings, serpents, his own mas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्रीषु राजसु सर्पेषु स्वाध्यायप्रभुशत्रुषु।  
+स्त्रीषु राजसु सर्पेषु स्वाध्याय-प्रभु-शत्रुषु।  
 भोगेष्वायुषि विश्वासं कः प्राज्ञः कर्तुमर्हति ॥ ५७ ॥
 </details>
 
@@ -1578,7 +1578,7 @@ There are no physicians nor medicines for one that hath been struck by the arrow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रज्ञाशरेणाभिहतस्य जन्तो-  
+प्रज्ञा-शरेणाभिहतस्य जन्तो-  
 श्चिकित्सकाः सन्ति न चौषधानि।  
 न होममन्त्रा न च मङ्गलानि  
 नाथर्वणा नाप्यगदाः सुसिद्धाः ॥ ५८ ॥

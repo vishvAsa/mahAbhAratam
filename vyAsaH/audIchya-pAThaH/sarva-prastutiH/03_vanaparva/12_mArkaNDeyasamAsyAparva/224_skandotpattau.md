@@ -384,7 +384,7 @@ And he also saw that the abode of Varuna had become blood-red.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भृगुभिश्चाङ्गिरोभ्यश्च हुतं मन्त्रैः पृथग्विधैः।  
+भृगुभिश्चाङ्गिरोभ्यश् च हुतं मन्त्रैः पृथग्विधैः।  
 हव्यं गृहीत्वा वह्निं च प्रविशन्तं दिवाकरम् ॥ १४ ॥
 </details>
 
@@ -459,7 +459,7 @@ And observing this union of the Sun and the Moon and that fearful conjunction of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सूर्याचन्द्रमसोर्घोरं दृश्यते परिवेषणम् ।  
+सूर्या-चन्द्रमसोर्घोरं दृश्यते परिवेषणम् ।  
 एतस्मिन्नेव रात्र्यन्ते महद् युद्धं तु शंसति ॥ १७ ॥
 </details>
 
@@ -511,7 +511,7 @@ And the river Sindhu (Indus) too is flowing with a current of fresh blood and th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष रौद्रश्च सङ्घातो महान् युक्तश्च तेजसा।  
-सोमस्य वह्निसूर्याभ्यामद्भुतोऽयं समागमः ॥ १९ ॥
+सोमस्य वह्नि-सूर्याभ्यामद्भुतोऽयं समागमः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -531,7 +531,7 @@ And the river Sindhu (Indus) too is flowing with a current of fresh blood and th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जनयेद् यं सुतं सोमः सोऽस्या देव्याः पतिर्भवेत्।  
-अग्निश्चैतैर्गुणैर्युक्तः सर्वैरग्निश्च देवता ॥ २० ॥
+अग्निश्चैतैर्गुणैर् युक्तः सर्वैरग्निश्च देवता ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -770,8 +770,8 @@ And the Adbhuta fire, that carrier of oblations, was invited with mantras. And c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निष्क्रामंश्चाप्यपश्यत्‌ स पत्नीस्तेषां महात्मनाम्।  
-स्वेष्वासनेषूपविष्टाः स्वपन्तीश्च तथा सुखम् ॥ ३१ ॥
+निष्क्रामंश् चाप्य् अपश्यत्‌ स पत्नीस्तेषां महात्मनाम्।  
+स्वेष्वासनेषूप-विष्टाः स्वपन्तीश्च तथा सुखम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -961,7 +961,7 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कामसंतप्तहृदयो देहत्यागविनिश्चितः ।  
-अलाभे ब्राह्मणस्त्रीणामग्निर्वनमुपागमत् ॥ ३८ ॥
+अलाभे ब्राह्मण-स्त्रीणाम् अग्निर् वनम् उपागमत् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -986,7 +986,7 @@ And baffled in all his efforts to win the hearts of those Brahmana ladies, and h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वाहा तं दक्षदुहिता प्रथमं कामयत् तदा।  
-सा तस्य छिद्रमन्वैच्छच्चिरात्प्रभृति भाविनी ॥ ३९ ॥
+सा तस्य छिद्रमन्वैच्छच्-चिरात् प्रभृति भाविनी ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

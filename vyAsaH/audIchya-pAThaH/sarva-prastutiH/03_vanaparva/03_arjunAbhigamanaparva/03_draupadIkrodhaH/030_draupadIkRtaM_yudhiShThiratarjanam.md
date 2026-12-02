@@ -345,7 +345,7 @@ O son of Pritha, thou ever worshippest Brahmanas, and gods, and the Pitris, with
 
 ब्राह्मणाः सर्वकामैस्ते सततं पार्थ तर्पिताः।  
 यतयो मोक्षिणश्चैव गृहस्थाश्चैव भारत ॥ १२ ॥  
-भुञ्जते रुक्मपात्रीभिर्यत्राहं परिचारिका ।  
+भुञ्जते रुक्म-पात्रीभिर् यत्राहं परिचारिका ।  
 आरण्यकेभ्यो लौहानि भाजनानि प्रयच्छसि।  
 नादेयं ब्राह्मणेभ्यस्ते गृहे किंचन विद्यते ॥ १३ ॥
 </details>
@@ -583,7 +583,7 @@ O monarch, impelled by a perverse sense during that dire hour of a losing match 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 ईश्वरस्य वशे लोकास्तिष्ठन्ते नात्मनो यथा ॥ २१ ॥
 </details>
 
@@ -619,7 +619,7 @@ Simple, gentle, liberal, modest, truthful, how, O king could thy mind be attract
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धातैव खलु भूतानां सुखदुःखे प्रियाप्रिये।  
-दधाति सर्वमीशानः पुरस्ताच्छुक्रमुच्चरन् ॥ २२ ॥
+दधाति सर्वमीशानः पुरस्ताच्छुक्रम् उच्चरन् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -785,7 +785,7 @@ The Supreme Lord and Ordainer of all ordaineth everything in respect of the weal
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अज्ञो जन्तुरनीशोऽयमात्मनः सुखदुःखयोः ।  
+अज्ञो जन्तुर् अनीशो ऽयमात्मनः सुखदुःखयोः ।  
 ईश्वरप्रेरितो गच्छेत् स्वर्गं नरकमेव च ॥ २८ ॥
 </details>
 
@@ -892,8 +892,8 @@ They appear to them in a different light, even like the rays of the Sun (which t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पश्य मायाप्रभावोऽयमीश्वरेण यथा कृतः।  
-यो हन्ति भूतैर्भूतानि मोहयित्वाऽऽत्ममायया ॥ ३२ ॥
+पश्य माया-प्रभावो ऽयमीश्वरेण यथा कृतः।  
+यो हन्ति भूतैर्भूतानि मोहयित्वाऽऽत्म-मायया ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -922,7 +922,7 @@ Ordinary men behold the things of the earth otherwise.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्यथा परिदृष्टानि मुनिभिस्तत्त्वदर्शिभिः ।  
+अन्यथा परिदृष्टानि मुनिभिस् तत्त्व-दर्शिभिः ।  
 अन्यथा परिवर्तन्ते वेगा इव नभस्वतः ॥ ३३ ॥
 </details>
 
@@ -989,7 +989,7 @@ It is God who maketh them all, adopting different processes in their creation an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा काष्ठेन वा काष्ठमश्मानं चाश्मना पुनः।  
-अयसा चाप्ययश्छिन्द्यान्निर्विचेष्टमचेतनम् ॥ ३५ ॥  
+अयसा चाप्य् अयश् छिन्द्यान् निर्विचेष्टम् अचेतनम् ॥ ३५ ॥  
 एवं स भगवान् देवः स्वयम्भूः प्रपितामहः।  
 हिनस्ति भूतैर्भूतानि च्छद्म कृत्वा युधिष्ठिर ॥ ३६ ॥
 </details>

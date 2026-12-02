@@ -68,7 +68,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 श्रिया शक्रस्य संवादं तं निबोध युधिष्ठिर ॥ ३ ॥
 </details>
 
@@ -97,7 +97,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 
 महतस्तपसो व्युष्ट्या पश्यल्ँलोकौ परावरौ।  
 सामान्यमृषिभिर्गत्वा ब्रह्मलोकनिवासिभिः ॥ ४ ॥  
-ब्रह्मेवामितदीप्तौजाः शान्तपाप्मा महातपाः ।  
+ब्रह्मेवामित-दीप्तौजाः शान्तपाप्मा महातपाः ।  
 विचचार यथाकामं त्रिषु लोकेषु नारदः ॥ ५ ॥
 </details>
 
@@ -158,7 +158,7 @@ One day, rising up at dawn, he wished to perform his ablutions, and for that pur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहस्रनयनश्चापि वज्री शम्बरपाकहा ।  
-तस्या देवर्षिजुष्टायास्तीरमभ्याजगाम ह ॥ ७ ॥
+तस्या देवर्षिजुष्टायास् तीरम् अभ्याजगाम ह ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -183,7 +183,7 @@ At that time the thousand-eyed Indra also, the wielder of the thunderbolt, and t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावाप्लुत्य यतात्मानौ कृतजप्यौ समासतः।  
-नद्याः पुलिनमासाद्य सूक्ष्मकाञ्चनवालुकम् ॥ ८ ॥  
+नद्याः पुलिनमासाद्य सूक्ष्म-काञ्चन-वालुकम् ॥ ८ ॥  
 पुण्यकर्मभिराख्याता देवर्षिकथिताः कथाः ।  
 चक्रतुस्तौ तथाऽऽसीनौ महर्षिकथितास्तथा ॥ ९ ॥
 </details>
@@ -239,8 +239,8 @@ The Rishi and the deity, both of souls under perfect command, finished their abl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभितस्तूदयन्तं तमर्कमर्कमिवापरम् ॥ ११ ॥  
-आकाशे ददृशे ज्योतिरुद्यतार्चिःसमप्रभम् ।  
+अभितस्तूदयन्तं तम् अर्कम् अर्कम् इवापरम् ॥ ११ ॥  
+आकाशे ददृशे ज्योतिर् उद्यतार्चिः-सम-प्रभम् ।  
 तयोः समीपं तं प्राप्तं प्रत्यदृश्यत भारत ॥ १२ ॥
 </details>
 
@@ -274,7 +274,7 @@ They employed the hour in reciting and listening to the excellent narratives tol
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत् सुपर्णार्कचरितमास्थितं वैष्णवं पदम्।  
+तत् सुपर्णार्क-चरितम् आस्थितं वैष्णवं पदम्।  
 भाभिरप्रतिमं भाति त्रैलोक्यमवभासयत् ॥ १३ ॥
 </details>
 
@@ -294,9 +294,9 @@ They employed the hour in reciting and listening to the excellent narratives tol
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्राभिरूपशोभाभिरप्सरोभिः पुरस्कृताम् ।  
-बृहतीमंशुमत्प्रख्यां बृहद्भानोरिवार्चिषम् ॥ १४ ॥  
-नक्षत्रकल्पाभरणां तां मौक्तिकसमस्रजम् ।  
+तत्राभिरूप-शोभाभिर् अप्स-रोभिः पुरस्कृताम् ।  
+बृहतीम् अंशुमत्प्रख्यां बृहद्भानोरिवार्चिषम् ॥ १४ ॥  
+नक्षत्र-कल्पाभरणां तां मौक्तिकसमस्रजम् ।  
 श्रियं ददृशतुः पद्मां साक्षात् पद्मदलस्थिताम् ॥ १५ ॥
 </details>
 
@@ -323,7 +323,7 @@ Riding upon Vishnu's vehicle adorned with Garuda and Surya himself, that object 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सावरुह्य विमानाग्रादङ्गनानामनुत्तमा ।  
+सावरुह्य विमानाग्राद् अङ्गनानामनुत्तमा ।  
 अभ्यागच्छत् त्रिलोकेशं देवर्षिं चापि नारदम् ॥ १६ ॥
 </details>
 
@@ -348,7 +348,7 @@ Descending from her foremost of cars, that unrivalled lady began to approach tow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारदानुगतः साक्षान्मघवांस्तामुपागमत् ।  
+नारदानुगतः साक्षान् मघवांस्तामुपागमत् ।  
 कृताञ्जलिपुटो देवीं निवेद्यात्मानमात्मना ॥ १७ ॥  
 चक्रे चानुपमां पूजां तस्याश्चापि स सर्ववित्।  
 देवराजः श्रियं राजन् वाक्यं चेदमुवाच ह ॥ १८ ॥
@@ -527,7 +527,7 @@ I dwell at the van and on the standards of victorious and virtuous sovereigns, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जितकाशिनि शूरे च संग्रामेष्वनिवर्तिनि।  
+जितकाशिनि शूरे च संग्रामेष्व् अनिवर्तिनि।  
 निवसामि मनुष्येन्द्रे सदैव बलसूदन ॥ २५ ॥
 </details>
 
@@ -648,7 +648,7 @@ _इन्द्रने कहा—_ सुमुखि! दैत्यो�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वधर्ममनुतिष्ठत्सु धैर्यादचलितेषु च ।  
+स्व-धर्मम् अनुतिष्ठत्सु धैर्यादचलितेषु च ।  
 स्वर्गमार्गाभिरामेषु सत्त्वेषु निरता ह्यहम् ॥ २९ ॥
 </details>
 
@@ -673,7 +673,7 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दानाध्ययनयज्ञेज्यापितृदैवतपूजनम् ।  
+दानाध्ययन-यज्ञे ज्यापितृ-दैवत-पूजनम् ।  
 गुरूणामतिथीनां च तेषां सत्यमवर्तत ॥ ३० ॥
 </details>
 
@@ -698,7 +698,7 @@ Formerly, the Danavas used to keep their abodes clean, to keep their women under
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुसम्मृष्टगृहाश्चासन् जितस्त्रीका हुताग्नयः ।  
+सुसम्मृष्ट-गृहाश् चासन् जितस्त्रीका हुताग्नयः ।  
 गुरुशुश्रूषका दान्ता ब्रह्मण्याः सत्यवादिनः ॥ ३१ ॥
 </details>
 
@@ -784,7 +784,7 @@ Formerly, the Danavas used to keep their abodes clean, to keep their women under
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संतुष्टभृत्यसचिवाः कृतज्ञाः प्रियवादिनः ।  
+संतुष्ट-भृत्य–सचिवाः कृतज्ञाः प्रियवादिनः ।  
 यथार्हमानार्थकरा ह्रीनिषेवा यतव्रताः ॥ ३५ ॥
 </details>
 
@@ -864,7 +864,7 @@ They were firmly devoted to truth and penances.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कल्यं घृतं चान्ववेक्षन् प्रयता ब्रह्मवादिनः।  
-मङ्गल्यान्यपि चापश्यन् ब्राह्मणांश्चाप्यपूजयन् ॥ ३८ ॥
+मङ्गल्यान्यपि चापश्यन् ब्राह्मणांश् चाप्य् अपूजयन् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -959,7 +959,7 @@ As regards compassion, they behaved towards all creatures as towards their own s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्ममेवान्ववर्तन्त न हिंसन्ति परस्परम्।  
+धर्मम् एवान्ववर्तन्त न हिंसन्ति परस्परम्।  
 अनुकूलाश्च कार्येषु गुरुवृद्धोपसेविनः ॥ ४२ ॥
 </details>
 
@@ -1005,7 +1005,7 @@ They never allowed the emission of the vital seed into empty space, into inferio
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैकेऽश्नन्ति सुसम्पन्नं न गच्छन्ति परस्त्रियम्।  
-सर्वभूतेष्ववर्तन्त यथाऽऽत्मनि दयां प्रति ॥ ४४ ॥
+सर्व-भूतेष्व् अवर्तन्त यथाऽऽत्मनि दयां प्रति ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1078,7 +1078,7 @@ And, O puissant one, truth, charity, penance, purity, compassion, soft speeches 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निद्रा तन्द्रीरसम्प्रीतिरसूयाथानवेक्षिता ।  
+निद्रा तन्द्रीर-सम्प्रीतिर् असूयाथान-वेक्षिता ।  
 अरतिश्च विषादश्च स्पृहा चाप्यविशन्न तान् ॥ ४८ ॥
 </details>
 
@@ -1151,7 +1151,7 @@ Persons, though themselves inferior in attainments, began to cherish animosities
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सभासदां च वृद्धानां सतां कथयतां कथाः।  
-प्राहसन्नभ्यसूयंश्च सर्ववृद्धान् गुणावराः ॥ ५१ ॥
+प्राहसन्न् अभ्यसूयंश् च सर्ववृद्धान् गुणावराः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1196,7 +1196,7 @@ When reverend seniors in age came, the younger individuals, seated at their ease
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्तयत्येव पितरि पुत्रः प्रभवते तथा।  
-अमित्रभृत्यतां प्राप्य ख्यापयन्त्यनपत्रपाः ॥ ५३ ॥
+अमित्रभृत्यतां प्राप्य ख्यापयन्त्य् अन-पत्रपाः ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1222,7 +1222,7 @@ When reverend seniors in age came, the younger individuals, seated at their ease
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा धर्मादपेतेन कर्मणा गर्हितेन ये।  
-महतः प्राप्नुवन्त्यर्थांस्तेषां तत्राभवत् स्पृहा ॥ ५४ ॥
+महतः प्राप्नुवन्त्य् अर्थांस् तेषां तत्राभवत् स्पृहा ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1246,7 +1246,7 @@ They that were not in receipt of wages accepted service and shamelessly proclaim
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उच्चैश्चाभ्यवदन् रात्रौ नीचैस्तत्राग्निरज्वलत् ।  
+उच्चैश्चाभ्यवदन् रात्रौ नीचैस्तत्राग्निर् अज्वलत् ।  
 पुत्राः पितॄनत्यचरन् नार्यश्चात्यचरन् पतीन् ॥ ५५ ॥
 </details>
 
@@ -1274,7 +1274,7 @@ Indeed, without offering their goods to the deities in sacrifices and without sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मातरं पितरं वृद्धमाचार्यमतिथिं गुरुम्।  
-गुरुत्वान्नाभ्यनन्दन्त कुमारान् नान्वपालयन् ॥ ५६ ॥
+गुरुत्वान् नाभ्यनन्दन्त कुमारान् नान्वपालयन् ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1339,7 +1339,7 @@ Their housewives abstained from looking after these.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विप्रकीर्णानि धान्यानि काकमूषिकभोजनम् ।  
-अपावृतं पयोऽतिष्ठदुच्छिष्टाश्चास्पृशन् घृतम् ॥ ५९ ॥
+अपावृतं पयो ऽतिष्ठदुच्छिष्टाश् चास्पृशन् घृतम् ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1383,7 +1383,7 @@ They no longer attained to the repairs of their houses and walls.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राकारागारविध्वंसान्न स्म ते प्रतिकुर्वते।  
+प्राकारागार-विध्वंसान्न स्म ते प्रतिकुर्वते।  
 नाद्रियन्ते पशून् बद्ध्वा यवसेनोदकेन च ॥ ६१ ॥
 </details>
 
@@ -1511,7 +1511,7 @@ Intermixture of castes freely commenced among them. They ceased to attend to pur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संकराश्चाभ्यवर्तन्त न च शौचमवर्तत।  
+संकराश् चाभ्यवर्तन्त न च शौचमवर्तत।  
 ये च वेदविदो विप्रा विस्पष्टमनृचश्च ये ॥ ६६ ॥  
 निरन्तरविशेषास्ते बहुमानावमानयोः ।
 </details>
@@ -1801,7 +1801,7 @@ Amongst them, even persons of wisdom, conversant with the Vedas, and resembling 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रातः प्रातश्च सुप्रश्नं कल्पनं प्रेषणक्रियाः ॥ ७५ ॥  
-शिष्यानप्रहितास्तेषामकुर्वन् गुरवः स्वयम् ।
+शिष्यान-प्रहितास्तेषामकुर्वन् गुरवः स्वयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1833,7 +1833,7 @@ Even persons enjoying the friendship of the victims, beholding the latter depriv
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वश्रूश्वशुरयोरग्रे वधूः प्रेष्यानशासत ॥ ७६ ॥  
+श्वश्रूश्वशुरयोर् अग्रे वधूः प्रेष्यानशासत ॥ ७६ ॥  
 अन्वशासच्च भर्तारं समाहूयाभिजल्पति ।
 </details>
 
@@ -1952,7 +1952,7 @@ I have, therefore, come to thee of my own accord.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेष्वेवमादीनाचारानाचरत्सु विपर्यये ॥ ८० ॥  
+तेष्वेवमादीनाचारान् आचरत्सु विपर्यये ॥ ८० ॥  
 नाहं देवेन्द्र वत्स्यामि दानवेष्विति मे मतिः।
 </details>
 
@@ -1978,7 +1978,7 @@ I have, therefore, come to thee of my own accord.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तन्मां स्वयमनुप्राप्तामभिनन्द शचीपते ॥ ८१ ॥  
+तन्मां स्वयम् अनुप्राप्ताम् अभिनन्द शचीपते ॥ ८१ ॥  
 त्वयार्चितां मां देवेश पुरो धास्यन्ति देवताः।
 </details>
 
@@ -2072,7 +2072,7 @@ She who forms the eighth, viz., Jaya, occupies the foremost place amongst them, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताश्चाहं चासुरांस्त्यक्त्वा युष्मद्विषयमागताः ॥ ८४ ॥  
-त्रिदशेषु निवत्स्यामो धर्मनिष्ठान्तरात्मसु ।
+त्रिदशेषु निवत्स्यामो धर्म-निष्ठान्तरात्मसु ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2134,7 +2134,7 @@ All of them and myself, having deserted the Asuras, have come to thy domains. We
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽनलसखो वायुः प्रववौ देववर्त्मसु ॥ ८६ ॥  
-इष्टगन्धः सुखस्पर्शः सर्वेन्द्रियसुखावहः ।
+इष्टगन्धः सुखस्पर्शः सर्वेन्द्रिय-सुखा-वहः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2223,7 +2223,7 @@ All the deities (hearing the news) assembled together in a pure and desirable sp
 
 अथेङ्गितं वज्रधरस्य नारदः  
 श्रियश्च देव्या मनसा विचारयन्।  
-श्रियै शशंसामरदृष्टपौरुषः  
+श्रियै शशंसामर-दृष्ट-पौरुषः  
 शिवेन तत्रागमनं महर्षिभिः ॥ ९० ॥
 </details>
 
@@ -2287,7 +2287,7 @@ Heaven's firmament became clear and bright and began to shower nectar upon the r
 
 यथर्तु सस्येषु ववर्ष वासवो  
 न धर्ममार्गाद् विचचाल कश्चन।  
-अनेकरत्नाकरभूषणा च भूः  
+अनेक-रत्नाकर-भूषणा च भूः  
 सुघोषघोषा भूवनौकसां जये ॥ ९२ ॥
 </details>
 
@@ -2322,7 +2322,7 @@ Human beings, endued with firm minds, and all adhering to the auspicious path th
 
 क्रियाभिरामा मनुजा मनस्विनो  
 बभुः शुभे पुण्यकृतां पथि स्थिताः।  
-नरामराः किन्नरयक्षराक्षसाः  
+नरामराः किन्नरय-क्षराक्षसाः  
 समृद्धिमन्तः सुमनस्विनोऽभवन् ॥ ९३ ॥
 </details>
 

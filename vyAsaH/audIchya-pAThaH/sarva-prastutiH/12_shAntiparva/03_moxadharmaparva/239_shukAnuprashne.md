@@ -23,8 +23,8 @@ title_full = "239 ज्ञानका साधन और उसकी मह�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्तोऽभिप्रशस्यैतत् परमर्षेस्तु शासनम् ।  
-मोक्षधर्मार्थसंयुक्तमिदं प्रष्टुं प्रचक्रमे ॥ १ ॥
+इत्य् उक्तो ऽभिप्रशस्यैतत् परमर्षेस्तु शासनम् ।  
+मोक्ष-धर्मार्थ-संयुक्तम् इदं प्रष्टुं प्रचक्रमे ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -53,7 +53,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रज्ञावान् श्रोत्रियो यज्वा कृतप्रज्ञोऽनसूयकः।  
+प्रज्ञावान् श्रोत्रियो यज्वा कृत-प्रज्ञो ऽनसूयकः।  
 अनागतमनैतिह्यं कथं ब्रह्माधिगच्छति ॥ २ ॥
 </details>
 
@@ -145,7 +145,7 @@ Is it by penance, by Brahmacharya, by renunciation of everything, by intelligenc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नान्यत्र विद्यातपसोर्नान्यत्रेन्द्रियनिग्रहात् ।  
+नान्यत्र विद्या-तपसोर्नान्यत्रेन्द्रिय-निग्रहात् ।  
 नान्यत्र सर्वसंत्यागात् सिद्धिं विन्दति कश्चन ॥ ५ ॥
 </details>
 
@@ -215,7 +215,7 @@ They have been very largely placed in embodied creatures included in the world o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रान्ते विष्णुर्बले शक्रः कोष्ठेऽग्निर्भोक्तुमिच्छति।  
+क्रान्ते विष्णुर्बले शक्रः कोष्ठे ऽग्निर्भोक्तुम् इच्छति।  
 कर्णयोः प्रदिशःश्रोत्रं जिह्वायां वाक् सरस्वती ॥ ८ ॥
 </details>
 
@@ -338,7 +338,7 @@ The mind, in its turn, is employed by the knowledge sitting in the heart. The mi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणीन्द्रियार्थाश्च स्वभावश्चेतना मनः ।  
+इन्द्रियाणीन्द्रियार्थाश् च स्वभावश्चेतना मनः ।  
 प्राणापानौ च जीवश्च नित्यं देहेषु देहिनाम् ॥ १३ ॥
 </details>
 
@@ -386,7 +386,7 @@ The senses, the objects of the senses, the attributes of those objects represent
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं सप्तदशं देहे वृतं षोडशभिर्गुणैः।  
-मनीषी मनसा विप्रः पश्यत्यात्मानमात्मनि ॥ १५ ॥
+मनीषी मनसा विप्रः पश्यत्यात्मानम् आत्मनि ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ The Soul cannot be beheld with the aid of the eye or with that of all the senses
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अशब्दस्पर्शरूपं तदरसागन्धमव्ययम् ।  
+अशब्दस्पर्शरूपं तद् अरसागन्धम् अव्ययम् ।  
 अशरीरं शरीरेषु निरीक्षेत निरिन्द्रियम् ॥ १७ ॥
 </details>
 
@@ -639,7 +639,7 @@ Indeed, the track which is pursued by men of knowledge is as visible as that of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कालः पचति भूतानि सर्वाण्येवात्मनात्मनि।  
+कालः पचति भूतानि सर्वाण्य् एवात्मनात्मनि।  
 यस्मिंस्तु पच्यते कालस्तं वेदेह न कश्चन ॥ २५ ॥
 </details>
 
@@ -724,8 +724,8 @@ That (of which I speak) does not occur above, or in the middle or below, or in t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात् सूक्ष्मात् सूक्ष्मतरं नास्ति स्थूलतरं ततः ॥ २८ ॥  
-सर्वतःपाणिपादं तत् सर्वतोऽक्षिशिरोमुखम् ।  
-सर्वतःश्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ २९ ॥
+सर्वतःपाणिपादं तत् सर्वतो ऽक्षिशिरो-मुखम् ।  
+सर्वतः-श्रुतिमल् लोके सर्वमावृत्य तिष्ठति ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -759,7 +759,7 @@ There is nothing in these worlds that exists out of that. Even if one goes on ce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदेवाणोरणुतरं तन्महद्भ्यो महत्तरम् ।  
-तदन्तःसर्वभूतानां ध्रुवं तिष्ठन्न दृश्यते ॥ ३० ॥
+तद् अन्तःसर्व-भूतानां ध्रुवं तिष्ठन्न दृश्यते ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -778,7 +778,7 @@ There is nothing in these worlds that exists out of that. Even if one goes on ce
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्षरं च क्षरं चैव द्वैधीभावोऽयमात्मनः।  
+अक्षरं च क्षरं चैव द्वैधी-भावो ऽयमात्मनः।  
 क्षरः सर्वेषु भूतेषु दिव्यं तमृतमक्षरम् ॥ ३१ ॥
 </details>
 
@@ -825,7 +825,7 @@ There is nothing in these worlds that exists out of that. Even if one goes on ce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हानिभङ्गविकल्पानां नवानां संचयेन च।  
-शरीराणामजस्याहुर्हंसत्वं पारदर्शिनः ॥ ३३ ॥
+शरीराणाम् अजस्याहुर् हंसत्वं पारदर्शिनः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

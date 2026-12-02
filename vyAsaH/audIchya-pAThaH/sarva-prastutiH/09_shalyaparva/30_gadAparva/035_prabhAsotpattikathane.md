@@ -210,7 +210,7 @@ Unable to obtain peace, the mighty-armed Krishna, that foremost of men, came bac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रत्यागतः कृष्णो धार्तराष्ट्रविसर्जितः।  
+ततः प्रत्यागतः कृष्णो धार्तराष्ट्र-विसर्जितः।  
 अक्रियायां नरव्याघ्र पाण्डवानिदमब्रवीत् ॥ ९ ॥
 </details>
 
@@ -406,7 +406,7 @@ Accompanied by Yuyudhana, Vasudeva adopted that of the Pandavas. After the heroi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गच्छन्नेव पथिस्थस्तु रामः प्रेष्यानुवाच ह ॥ १६ ॥  
-सम्भारांस्तीर्थयात्रायां सर्वोपकरणानि च ।  
+सम्भारांस् तीर्थ-यात्रायां सर्वोपकरणानि च ।  
 आनयध्वं द्वारकायामग्नीन् वै याजकांस्तथा ॥ १७ ॥
 </details>
 
@@ -502,9 +502,9 @@ Bring gold, silver, kine, robes, steeds, elephants, cars, mules, camels, and oth
 एवं संदिश्य तु प्रेष्यान् बलदेवो महाबलः ॥ २० ॥  
 तीर्थयात्रां ययौ राजन् कुरूणां वैशसे तदा।  
 सरस्वतीं प्रतिस्रोतः समन्तादभिजग्मिवान् ॥ २१ ॥  
-ऋत्विग्भिश्च सुहृद्भिश्च तथान्यैर्द्विजसत्तमैः ।  
-रथैर्गजैस्तथाश्वैश्च प्रेष्यैश्च भरतर्षभ ॥ २२ ॥  
-गोखरोष्ट्रप्रयुक्तैश्च यानैश्च बहुभिर्वृतः ।
+ऋत्विग्भिश्च सुहृद्भिश्च तथान्यैर्द्विज-सत्तमैः ।  
+रथैर् गजैस् तथाश्वैश् च प्रेष्यैश्च भरतर्षभ ॥ २२ ॥  
+गोखरोष्ट्र-प्रयुक्तैश् च यानैश्च बहुभिर्वृतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -605,7 +605,7 @@ At the command of Rohini's son, men at different stages of the journey stored fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो यो यत्र द्विजो भोज्यं भोक्तुं कामयते तदा।  
-तस्य तस्य तु तत्रैवमुपजह्रुस्तदा नृप ॥ २६ ॥
+तस्य तस्य तु तत्रैवम् उपज-ह्रुस्तदा नृप ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -863,9 +863,9 @@ That chief of Yadu's race also gave away thousands of milch kine covered with ex
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं स वित्तं प्रददौ महात्मा  
-सरस्वतीतीर्थवरेषु भूरि ।  
-ययौ क्रमेणाप्रतिमप्रभाव-  
-स्ततः कुरुक्षेत्रमुदारवृत्तिः ॥ ३७ ॥
+सरस्वती-तीर्थ-वरेषु भूरि ।  
+ययौ क्रमेणाप्रतिम् अप्रभाव-  
+स्ततः कुरु-क्षेत्रम् उदार-वृत्तिः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -900,7 +900,7 @@ Janamejaya said, "Tell me, O foremost of men, the features, the origin, and the 
 
 सारस्वतानां तीर्थानां गुणोत्पत्तिं वदस्व मे।  
 फलं च द्विपदां श्रेष्ठ कर्मनिर्वृत्तिमेव च ॥ ३८ ॥  
-यथाक्रमेण भगवंस्तीर्थानामनुपूर्वशः ।  
+यथाक्रमेण भगवंस्तीर्थानाम् अनुपूर्वशः ।  
 ब्रह्मन् ब्रह्मविदां श्रेष्ठ परं कौतूहलं हि मे ॥ ३९ ॥
 </details>
 
@@ -1211,7 +1211,7 @@ The adorable Soma took great delight in her.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ता गत्वा पितरं प्राहुः प्रजापतिमतन्द्रिताः।  
+ता गत्वा पितरं प्राहुः प्रजापतिम् अतन्द्रिताः।  
 सोमो वसति नास्मासु रोहिणीं भजते सदा ॥ ५० ॥
 </details>
 
@@ -1237,7 +1237,7 @@ She became very agreeable to him, and therefore, he enjoyed the pleasures of her
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ता वयं सहिताः सर्वास्त्वत्सकाशे प्रजेश्वर।  
-वत्स्यामो नियताहारास्तपश्चरणतत्पराः ॥ ५१ ॥
+वत्स्यामो नियताहारास्तपश्-चरण तत्-पराः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1866,7 +1866,7 @@ By some contrivance, however, ye blessed ones, my words may be withdrawn! Let Sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समुद्रं पश्चिमं गत्वा सरस्वत्यब्धिसङ्गमम्।  
+समुद्रं पश्चिमं गत्वा सरस्वत्य्-अब्धि-सङ्गमम्।  
 आराधयतु देवेशं ततः कान्तिमवाप्स्यति ॥ ७७ ॥
 </details>
 
@@ -1911,7 +1911,7 @@ Having bathed also in that foremost of tirthas on the Sarasvati, the god having 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमावास्यां महातेजास्तत्रोन्मज्जन् महाद्युतिः ।  
+अमावास्यां महा-तेजास्तत्रोन्मज्जन् महाद्युतिः ।  
 लोकान् प्रभासयामास शीतांशुत्वमवाप च ॥ ७९ ॥
 </details>
 
@@ -2101,7 +2101,7 @@ It is for this reason, O lord of earth, that that tirtha is known by the name of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तु चमसोद्भेदमच्युतस्त्वगमद् बली ।  
+ततस्तु चमसोद्भेदमच्युतस् त्वगमद् बली ।  
 चमसोद्भेद इत्येवं यं जनाः कथयन्त्युत ॥ ८७ ॥
 </details>
 
@@ -2128,7 +2128,7 @@ After this, the mighty Baladeva of undecaying glory proceeded to Chamasodbheda, 
 
 तत्र दत्त्वा च दानानि विशिष्टानि हलायुधः।  
 उषित्वा रजनीमेकां स्नात्वा च विधिवत्तदा ॥ ८८ ॥  
-उदपानमथागच्छत्त्वरावान् केशवाग्रजः ।  
+उदपानम् अथागच्छत् त्वरावान् केशवाग्रजः ।  
 आद्यं स्वस्त्ययनं चैव यत्रावाप्य महत् फलम् ॥ ८९ ॥  
 स्निग्धत्वादोषधीनां च भूमेश्च जनमेजय।  
 जानन्ति सिद्धा राजेन्द्र नष्टामपि सरस्वतीम् ॥ ९० ॥

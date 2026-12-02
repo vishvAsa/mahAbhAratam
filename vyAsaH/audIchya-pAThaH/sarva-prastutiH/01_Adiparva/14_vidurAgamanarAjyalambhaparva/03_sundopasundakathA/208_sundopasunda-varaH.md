@@ -29,7 +29,7 @@ title_full = "208 सुन्द-उपसुन्दकी तपस्या
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शृणु मे विस्तरेणेममितिहासं पुरातनम्।  
+शृणु मे विस्तरेणेमम् इति-हासं पुरातनम्।  
 भ्रातृभिः सहितः पार्थ यथावृत्तं युधिष्ठिर ॥ १ ॥
 </details>
 
@@ -118,7 +118,7 @@ Unto this Nikumbha, were born two sons called Sunda and Upasunda. Both of them w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तावेकनिश्चयो दैत्यावेककार्यार्थसम्मतौ ।  
+तावेकनिश्चयो दैत्यावेक-कार्यार्थ-सम्मतौ ।  
 निरन्तरमवर्तेतां समदुःखसुखावुभौ ॥ ४ ॥
 </details>
 
@@ -155,7 +155,7 @@ And those Daityas were both of the same resolution, and ever engaged in achievin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विनान्योन्यं न भुञ्जाते विनान्योन्यं न जल्पतः।  
-अन्योन्यस्य प्रियकरावन्योन्यस्य प्रियंवदौ ॥ ५ ॥
+अन्योन्यस्य प्रिय-करावन्योन्यस्य प्रियंवदौ ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -175,7 +175,7 @@ And those Daityas were both of the same resolution, and ever engaged in achievin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकशीलसमाचारौ द्विधैवैकोऽभवत् कृतः ।  
-तौ विवृद्धौ महावीर्यौ कार्येष्वप्येकनिश्चयौ ॥ ६ ॥
+तौ विवृद्धौ महावीर्यौ कार्येष्व् अप्य् एकनिश्चयौ ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -225,7 +225,7 @@ Always entertaining the same purpose, desirous of subjugating the three worlds, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ तु दीर्घेण कालेन तपोयुक्तौ बभूवतुः।  
-क्षुत्पिपासापरिश्रान्तौ जटावल्कलधारिणौ ॥ ८ ॥
+क्षुत्-पिपासा-परिश्रान्तौ जटावल्कलधारिणौ ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -279,7 +279,7 @@ Besmearing themselves with dirt from head to foot, living upon air alone, standi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोस्तपःप्रभावेण दीर्घकालं प्रतापितः ।  
-धूमं प्रमुमुचे विन्ध्यस्तदद्भुतमिवाभवत् ॥ १० ॥
+धूमं प्रमुमुचे विन्ध्यस् तद् अद्भुतम् इवाभवत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -364,8 +364,8 @@ Then the celestials once more manifested, before the illustrious brothers, their
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ मायां पुनर्देवास्तयोश्चक्रुर्महात्मनोः ।  
-भगिन्यो मातरो भार्यास्तयोश्चात्मजनस्तथा ॥ १३ ॥  
+अथ मायां पुनर् देवास्तयोश् चक्रुर् महात्मनोः ।  
+भगिन्यो मातरो भार्यास्तयोश्चात्मजनस् तथा ॥ १३ ॥  
 प्रपात्यमाना विस्रस्ताः शूलहस्तेन रक्षसा।  
 भ्रष्टाभरणकेशान्ता भ्रष्टाभरणवाससः ॥ १४ ॥  
 अभिभाष्य ततः सर्वास्तौ त्राहीति विचुक्रुशुः।  
@@ -397,7 +397,7 @@ For it seemed their sisters, mothers, wives, and other relatives, with disordere
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा क्षोभं नोपयाति नार्तिमन्यतरस्तयोः।  
+यदा क्षोभं नोपयाति नार्तिमन्यतरस् तयोः।  
 ततः स्त्रियस्ता भूतं च सर्वमन्तरधीयत ॥ १६ ॥
 </details>
 
@@ -691,7 +691,7 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ तु लब्धवरौ दृष्ट्‌वा कृतकामौ मनस्विनौ।  
-सर्वः सुहृज्जनस्ताभ्यां प्रहर्षमुपजग्मिवान् ॥ २८ ॥
+सर्वः सुहृज्जनस्ताभ्यां प्रहर्षम् उपजग्मिवान् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -798,7 +798,7 @@ And granting them this boon, the Grandsire made them desist from their asceticis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र तत्र महानादैरुत्कृष्टतलनादितैः ।  
+तत्र तत्र महानादैर् उत्कृष्ट-तलनादितैः ।  
 हृष्टं प्रमुदितं सर्वं दैत्यानामभवत् पुरम् ॥ ३२ ॥
 </details>
 
@@ -823,8 +823,8 @@ And granting them this boon, the Grandsire made them desist from their asceticis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैस्तैर्विहारैर्बहुभिर्दैत्यानां कामरूपिणाम् ।  
-समाः संक्रीडतां तेषामहरेकमिवाभवत् ॥ ३३ ॥
+तैस्तैर्विहारैर् बहुभिर् दैत्यानां कामरूपिणाम् ।  
+समाः संक्रीडतां तेषाम् अहर् एकम् इवाभवत् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

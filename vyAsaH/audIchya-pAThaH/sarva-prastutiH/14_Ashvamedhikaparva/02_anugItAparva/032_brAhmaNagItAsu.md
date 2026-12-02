@@ -23,7 +23,7 @@ title_full = "032 ब्राह्मण-रूपधारी धर्म �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 ब्राह्मणस्य च संवादं जनकस्य च भाविनि ॥ १ ॥
 </details>
 
@@ -673,7 +673,7 @@ Therefore the mind, subjugated by me, is subject to me.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रहस्य जनकं ब्राह्मणः पुनरब्रवीत्।  
-त्वज्जिज्ञासार्थमद्येह विद्धि मां धर्ममागतम् ॥ २५ ॥
+त्वज्-जिज्ञासार्थमद्येह विद्धि मां धर्ममागतम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -708,7 +708,7 @@ All these acts of mine are for the sake of the deities, the Pitris, the Bhutas, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वमस्य ब्रह्मलाभस्य दुर्वारस्यानिवर्तिनः ।  
-सत्त्वनेमिनिरुद्धस्य चक्रस्यैकः प्रवर्तकः ॥ २६ ॥
+सत्त्व-नेमि-निरुद्धस्य चक्रस्यैकः प्रवर्तकः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

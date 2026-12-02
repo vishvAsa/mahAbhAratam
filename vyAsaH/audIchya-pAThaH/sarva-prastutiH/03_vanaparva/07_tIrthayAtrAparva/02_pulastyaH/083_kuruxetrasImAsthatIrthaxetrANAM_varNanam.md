@@ -23,7 +23,7 @@ title_full = "083 कुरुक्षेत्रकी सीमामें 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गच्छेत राजेन्द्र कुरुक्षेत्रमभिष्टुतम्।  
+ततो गच्छेत राजेन्द्र कुरु-क्षेत्रम् अभिष्टुतम्।  
 पापेभ्यो यत्र मुच्यन्ते दर्शनात् सर्वजन्तवः ॥ १ ॥
 </details>
 
@@ -132,7 +132,7 @@ They that dwell in Kurukshetra which lieth to the south of the Saraswati and the
 तत्र मासं वसेद् धीरः सरस्वत्यां युधिष्ठिर।  
 यत्र ब्रह्मादयो देवा ऋषयः सिद्धचारणाः ॥ ५ ॥  
 गन्धर्वाप्सरसो यक्षाः पन्नगाश्च महीपते।  
-ब्रह्मक्षेत्रं महापुण्यमभिगच्छन्ति भारत ॥ ६ ॥
+ब्रह्मक्षेत्रं महा-पुण्यम् अभिगच्छन्ति भारत ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -868,7 +868,7 @@ Freed art thou already from that sin, for they have perished as a consequence of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं दत्त्वा वरान् राजन् रामस्य पितरस्तदा।  
-आमन्त्र्य भार्गवं प्रीत्या तत्रैवान्तर्हितास्ततः ॥ ३९ ॥  
+आमन्त्र्य भार्गवं प्रीत्या तत्रैवान्तर्हितास् ततः ॥ ३९ ॥  
 एवं रामह्रदाः पुण्या भार्गवस्य महात्मनः।  
 स्नात्वा ह्रदेषु रामस्य ब्रह्मचारी शुभव्रतः ॥ ४० ॥  
 राममभ्यर्च्य राजेन्द्र लभेद् बहुसुवर्णकम्।  
@@ -876,7 +876,7 @@ Freed art thou already from that sin, for they have perished as a consequence of
 स्ववंशमुद्धरेद् राजन् स्नात्वा वै वंशमूलके।  
 कायशोधनमासाद्य तीर्थं भरतसत्तम ॥ ४२ ॥  
 शरीरशुद्धिः स्नातस्य तस्मिंस्तीर्थे न संशयः।  
-शुद्धदेहश्च संयाति शुभाल्ँलोकाननुत्तमान् ॥ ४३ ॥
+शुद्धदेहश्च संयाति शुभाल्ँलोकान् अनुत्तमान् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1015,7 +1015,7 @@ Arriving at that tirtha which is adored by the three worlds one earneth, O king,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सूर्यतीर्थं समासाद्य स्नात्वा नियतमानसः ॥ ४८ ॥  
-अर्चयित्वा पितॄन् देवानुपवासपरायणः ।  
+अर्चयित्वा पितॄन् देवानुपवास-परायणः ।  
 अग्निष्टोममवाप्नोति सूर्यलोकं च गच्छति ॥ ४९ ॥
 </details>
 
@@ -1101,7 +1101,7 @@ O son of the Kuru race, a pilgrim by repairing then to the tirtha called Shankhi
 
 ततो गच्छेत राजेन्द्र द्वारपालमरन्तुकम्।  
 तच्च तीर्थं सरस्वत्यां यक्षेन्द्रस्य महात्मनः ॥ ५२ ॥  
-तत्र स्नात्वा नरो राजन्नग्निष्टोमफलं लभेत्।
+तत्र स्नात्वा नरो राजन्नग्निष्टोम-फलं लभेत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1133,7 +1133,7 @@ O king, one should then proceed to the tirtha called Tarandaka situated in the S
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गच्छेत राजेन्द्र ब्रह्मावर्तं नरोत्तमः ॥ ५३ ॥  
-ब्रह्मावर्ते नरः स्नात्वा ब्रह्मलोकमवाप्नुयात्।
+ब्रह्मावर्ते नरः स्नात्वा ब्रह्म-लोकम् अवाप्नुयात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1230,7 +1230,7 @@ It is for this, O virtuous one, that Sutirtha situate in Amvumati is regarded as
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काशीश्वरस्य तीर्थेषु स्नात्वा भरतसत्तम।  
-सर्वव्याधिविनिर्मुक्तो ब्रह्मलोके महीयते ॥ ५७ ॥
+सर्व-व्याधि-विनिर्मुक्तो ब्रह्मलोके महीयते ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1330,10 +1330,10 @@ One that bathes in Matri tirtha hath a large progeny and obtaineth, O king, grea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तीर्थं तत्र महाराज श्वाविल्लोमापहं स्मृतम्।  
-यत्र विप्रा नरव्याघ्र विद्वांसस्तीर्थतत्पराः ॥ ६१ ॥  
+यत्र विप्रा नरव्याघ्र विद्वांसस् तीर्थ-तत्पराः ॥ ६१ ॥  
 प्रीतिं गच्छन्ति परमां स्नात्वा भरतसत्तम।  
 श्वाविल्लोमापनयने तीर्थे भरतसत्तम ॥ ६२ ॥  
-प्राणायामैर्निर्हरन्ति स्वलोमानि द्विजोत्तमाः ।  
+प्राणायामैर् निर्हरन्ति स्वलोमानि द्विजोत्तमाः ।  
 पूतात्मानश्च राजेन्द्र प्रयान्ति परमां गतिम् ॥ ६३ ॥
 </details>
 
@@ -1470,7 +1470,7 @@ Distant by a krosa, O king, to the east of Manusha there is a river celebrated b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र स्नात्वार्चयित्वा च पितॄन् वै दैवतानि च।  
-उषित्वा रजनीमेकामग्निष्टोमफलं लभेत् ॥ ७० ॥
+उषित्वा रजनीम् एकाम् अग्निष्टोमफलं लभेत् ॥ ७० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1495,7 +1495,7 @@ Having bathed in that tirtha and worshipped the gods and the Pitris and resided 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गच्छेत राजेन्द्र ब्रह्मणः स्थानमुत्तमम्।  
-ब्रह्मोदुम्बरमित्येव प्रकाशं भुवि भारत ॥ ७१ ॥
+ब्रह्मोदुम्बरमित्य् एव प्रकाशं भुवि भारत ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2111,7 +2111,7 @@ One should next proceed to the tirtha called Mrigadhuma that is celebrated throu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्चयित्वा महादेवमश्वमेधफलं लभेत् ।  
+अर्चयित्वा महा-देवम् अश्वमेध-फलं लभेत् ।  
 देव्यास्तीर्थे नरः स्नात्वा गोसहस्रफलं लभेत् ॥ १०२ ॥
 </details>
 
@@ -2314,7 +2314,7 @@ O son of the Kuru race, one should next repair to Naimishakunja. O king, the Ris
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गच्छेत धर्मज्ञ कन्यातीर्थमनुत्तमम्।  
+ततो गच्छेत धर्मज्ञ कन्यातीर्थम् अनुत्तमम्।  
 कन्यातीर्थे नरः स्नात्वा गोसहस्रफलं लभेत् ॥ ११२ ॥
 </details>
 
@@ -2339,7 +2339,7 @@ One should next proceed, O virtuous one, to the excellent tirtha called Kanya.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गच्छेत राजेन्द्र ब्रह्मणस्तीर्थमुत्तमम्।  
+ततो गच्छेत राजेन्द्र ब्रह्मणस् तीर्थम् उत्तमम्।  
 तत्र वर्णावरः स्नात्वा ब्राह्मण्यं लभते नरः ॥ ११३ ॥  
 ब्राह्मणश्च विशुद्धात्मा गच्छेत परमां गतिम्।
 </details>
@@ -2399,10 +2399,10 @@ Bathing there one obtaineth the merit of the gift of a thousand kine. One should
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सप्तसारस्वतं तीर्थं ततो गच्छेन्नराधिप ॥ ११५ ॥  
-यत्र मङ्कणकः सिद्धो महर्षिर्लोकविश्रुतः।  
+यत्र मङ्कणकः सिद्धो महर्षिर् लोक-विश्रुतः।  
 पुरा मङ्कणको राजन् कुशाग्रेणेति नः श्रुतम् ॥ ११६ ॥  
 क्षतः किल करे राजंस्तस्य शाकरसोऽस्रवत्।  
-स वै शाकरसं दृष्ट्वा हर्षाविष्टःप्रनृत्तवान् ॥ ११७ ॥
+स वै शाकरसं दृष्ट्वा हर्षा-विष्टः-प्रनृत्तवान् ॥ ११७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2739,7 +2739,7 @@ It is thou again that swallowest everything at the end of the Yuga.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वत्प्रसादात् सुराः सर्वे मोदन्तीहाकुतोभयाः।  
-एवं स्तुत्वा महादेवमृषिर्वचनमब्रवीत् ॥ १३० ॥
+एवं स्तुत्वा महा-देवमृषिर्वचनम् अब्रवीत् ॥ १३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2763,8 +2763,8 @@ Thou art incapable of being known by the gods themselves, far less by me. O sinl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वत्प्रसादान्महादेव तपो मे न क्षरेत वै।  
-ततो देवः प्रहृष्टात्मा ब्रह्मर्षिमिदमब्रवीत् ॥ १३१ ॥
+त्वत्-प्रसादान् महाद् एव तपो मे न क्षरेत वै।  
+ततो देवः प्रहृष्टात्मा ब्रह्मर्षिमिदम् अब्रवीत् ॥ १३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2834,7 +2834,7 @@ Then that god of cheerful soul answered the regenerate Rishi,--saying, 'Let thy 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सारस्वतं च ते लोकं गमिष्यन्ति न संशयः।  
-एवमुक्त्वा महादेवस्तत्रैवान्तरधीयत ॥ १३४ ॥
+एवमुक्त्वा महा-देवस्तत्रैवान्तरधीयत ॥ १३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2881,7 +2881,7 @@ And, without doubt, they shall all attain to the Saraswata region in the end.' H
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कार्तिकेयश्च भगवांस्त्रिसंध्यं किल भारत।  
-सांनिध्यमकरोन्नित्यं भार्गवप्रियकाम्यया ॥ १३६ ॥
+सांनिध्यम् अकरोन्नित्यं भार्गवप्रियकाम्यया ॥ १३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2962,7 +2962,7 @@ One should then proceed to the tirtha called Agni. Bathing there, O bull among m
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विश्वामित्रस्य तत्रैव तीर्थं भरतसत्तम।  
-तत्र स्नात्वा नरश्रेष्ठ ब्राह्मण्यमधिगच्छति ॥ १३९ ॥
+तत्र स्नात्वा नरश्रेष्ठ ब्राह्मण्यम् अधि-गच्छति ॥ १३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3103,7 +3103,7 @@ The learned have said that Kurukshetra is holy; that holier than Kurukshetra is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्तमं सर्वतीर्थानां यस्त्यजेदात्मनस्तनुम् ।  
+उत्तमं सर्वतीर्थानां यस्त्यजेदात्मनस् तनुम् ।  
 पृथूदके जप्यपरो नैव श्वो मरणं तपेत् ॥ १४६ ॥
 </details>
 
@@ -3288,10 +3288,10 @@ One that batheth there, having fasted for three nights, is cleansed of even the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्धकीलं च तत्रैव तीर्थं कुरुकुलोद्वह ॥ १५३ ॥  
-विप्राणामनुकम्पार्थं दर्भिणा निर्मितं पुरा।  
+विप्राणाम् अनुकम्पार्थं दर्भिणा निर्मितं पुरा।  
 व्रतोपनयनाभ्यां चाप्युपवासेन वाप्युत ॥ १५४ ॥  
 क्रियामन्त्रैश्च संयुक्तो ब्राह्मणः स्यान्न संशयः।  
-क्रियामन्त्रविहीनोऽपि तत्र स्नात्वा नरर्षभ।  
+क्रिया-मन्त्र-विहीनो ऽपि तत्र स्नात्वा नरर्षभ।  
 चीर्णव्रतो भवेद् विद्वान् दृष्टमेतत् पुरातनैः ॥ १५५ ॥
 </details>
 
@@ -3438,8 +3438,8 @@ By this, cleansed from every sin, he obtaineth the merit of the Agnishtoma sacri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विमोचनमुपस्पृश्य जितमन्युर्जितेन्द्रियः ।  
-प्रतिग्रहकृतैर्दोषैः सर्वैः स परिमुच्यते ॥ १६१ ॥
+विमोचनमुपस्पृश्य जित-मन्युर् जितेन्द्रियः ।  
+प्रतिग्रह-कृतैर् दोषैः सर्वैः स परिमुच्यते ॥ १६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4143,7 +4143,7 @@ Whatever tirthas exist on earth or in the firmament, all the rivers, lakes, smal
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संनिहत्यामुपस्पृश्य राहुग्रस्ते दिवाकरे ।  
+संनिहत्याम् उपस्पृश्य राहुग्रस्ते दिवाकरे ।  
 अश्वमेधशतं तेन तत्रेष्टं शाश्वतं भवेत् ॥ १९२ ॥
 </details>
 
@@ -4171,7 +4171,7 @@ Whatever tirthas exist on earth or in the firmament, all the rivers, lakes, smal
 पृथिव्यां यानि तीर्थानि अन्तरिक्षचराणि च।  
 नद्यो ह्रदास्तडागाश्च सर्वप्रस्रवणानि च ॥ १९३ ॥  
 उदपानानि वाप्यश्च तीर्थान्यायतनानि च।  
-निःसंशयममावास्यां समेष्यन्ति नराधिप ॥ १९४ ॥  
+निःसंशयम् अमावास्यां समेष्यन्ति नराधिप ॥ १९४ ॥  
 मासि मासि नरव्याघ्र संनिहत्यां न संशयः।  
 तीर्थसंनिहनादेव संनिहत्येति विश्रुता ॥ १९५ ॥
 </details>
@@ -4411,10 +4411,10 @@ Kurukshetra, however, is productive of good in respect of all the three worlds. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तरन्तुकारन्तुकयोर्यदन्तरं  
+तरन्तुकारन्तुकयोर् यद् अन्तरं  
 रामह्रदानां च मचक्रुकस्य च।  
-एतत् कुरुक्षेत्रसमन्तपञ्चकं  
-पितामहस्योत्तरवेदिरुच्यते ॥ २०८ ॥
+एतत् कुरुक्षेत्र-समन्त-पञ्चकं  
+पितामहस्योत्तरवेदिर् उच्यते ॥ २०८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

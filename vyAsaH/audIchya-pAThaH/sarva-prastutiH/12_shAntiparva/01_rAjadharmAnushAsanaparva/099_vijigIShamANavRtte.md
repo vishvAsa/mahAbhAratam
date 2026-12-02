@@ -23,7 +23,7 @@ title_full = "099 शूरवीरोंको स्वर्ग और क�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 प्रतर्दनो मैथिलश्च संग्रामं यत्र चक्रतुः ॥ १ ॥
 </details>
 
@@ -114,7 +114,7 @@ Janaka, the high souled king of Mithila, conversant with the truth of everything
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभीरूणामिमे लोका भास्वन्तो हन्त पश्यत।  
-पूर्णा गन्धर्वकन्याभिः सर्वकामदुहोऽक्षयाः ॥ ४ ॥
+पूर्णा गन्धर्वकन्याभिः सर्व-कामदुहो ऽक्षयाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -188,7 +188,7 @@ Thus addressed by their king, O subjugator of hostile towns, the warriors of Mit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्यागमूलं हि शूराणां स्वर्गद्वारमनुत्तमम्।  
+त्यागमूलं हि शूराणां स्वर्ग-द्वारम् अनुत्तमम्।  
 इत्युक्तास्ते नृपतिना योधाः परपुरंजय ॥ ७ ॥  
 अजयन्त रणे शत्रून् हर्षयन्तो नरेश्वरम्।  
 तस्मादात्मवता नित्यं स्थातव्यं रणमूर्धनि ॥ ८ ॥
@@ -292,7 +292,7 @@ Like Makaras agitating the ocean, they agitate the ranks of the foe. Assuring on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हर्षयेयुर्विषण्णांश्च व्यवस्थाप्य परस्परम् ।  
+हर्षयेयुर् विषण्णांश्च व्यवस्थाप्य परस्परम् ।  
 जितां च भूमिं रक्षेत भग्नान् नात्यनुसारयेत् ॥ १२ ॥
 </details>
 
@@ -323,7 +323,7 @@ The victor should protect the land newly conquered (from acts of aggression). He
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनरावर्तमानानां निराशानां च जीविते।  
-वेगः सुदुःसहो राजंस्तस्मान्नात्यनुसारयेत् ॥ १३ ॥
+वेगः सुदुःसहो राजंस् तस्मान् नात्यनुसारयेत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -348,7 +348,7 @@ The victor should protect the land newly conquered (from acts of aggression). He
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि प्रहर्तुमिच्छन्ति शूराः प्रद्रवतो भृशम्।  
-तस्मात् पलायमानानां कुर्यान्नात्यनुसारणम् ॥ १४ ॥
+तस्मात् पलायमानानां कुर्यान् नात्यनुसारणम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -392,10 +392,10 @@ For this reason, O king, thou shouldst not cause thy troops to pursue too much t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समानपृष्ठोदरपाणिपादाः  
+समान-पृष्ठोदर-पाणि-पादाः  
 पराभवं भीरवो वै व्रजन्ति।  
 अतो भयार्ताः प्रणिपत्य भूयः  
-कृत्वाञ्जलीनुपतिष्ठन्ति शूरान् ॥ १६ ॥
+कृत्वाञ्जलीन् उपतिष्ठन्ति शूरान् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

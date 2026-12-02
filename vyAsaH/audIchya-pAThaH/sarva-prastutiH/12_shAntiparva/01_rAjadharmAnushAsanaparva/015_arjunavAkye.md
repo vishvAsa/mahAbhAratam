@@ -23,7 +23,7 @@ title_full = "015 अर्जुनके द्वारा राजदण्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-याज्ञसेन्या वचः श्रुत्वा पुनरेवार्जुनोऽब्रवीत्।  
+याज्ञसेन्या वचः श्रुत्वा पुनरेवार्जुनो ऽब्रवीत्।  
 अनुमान्य महाबाहुं ज्येष्ठं भ्रातरमच्युतम् ॥ १ ॥
 </details>
 
@@ -241,7 +241,7 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असम्मोहाय मर्त्यानामर्थसंरक्षणाय च ।  
+असम्मोहाय मर्त्यानाम् अर्थ-संरक्षणाय च ।  
 मर्यादा स्थापिता लोके दण्डसंज्ञा विशाम्पते ॥ १० ॥
 </details>
 
@@ -384,9 +384,9 @@ of Vaisyas, by the imposition of fines and forfeitures of property, while for Su
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-य एव देवा हन्तारस्ताल्ँलोकोऽर्चयते भृशम्।  
+य एव देवा हन्तारस्ताल्ँलोको ऽर्चयते भृशम्।  
 हन्ता रुद्रस्तथा स्कन्दः शक्रोऽग्निर्वरुणो यमः ॥ १६ ॥  
-हन्ता कालस्तथा वायुर्मृत्युर्वैश्रवणो रविः।  
+हन्ता कालस्तथा वायुर् मृत्युर् वैश्रवणो रविः।  
 वसवो मरुतः साध्या विश्वेदेवाश्च भारत ॥ १७ ॥  
 एतान् देवान् नमस्यन्ति प्रतापप्रणता जनाः।
 </details>
@@ -461,7 +461,7 @@ Humbled by their prowess, all people bend to those gods, but not to Brahman or D
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि पश्यामि जीवन्तं लोके कञ्चिदहिंसया।  
-सत्त्वैः सत्त्वा हि जीवन्ति दुर्बलैर्बलवत्तराः ॥ २० ॥
+सत्त्वैः सत्त्वा हि जीवन्ति दुर्बलैर् बलवत्तराः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -863,7 +863,7 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चातुर्वर्ण्यप्रमोदाय सुनीतिनयनाय च ।  
+चातुर्वर्ण्य-प्रमोदाय सुनीतिनयनाय च ।  
 दण्डो विधात्रा विहितो धर्मार्थौ भुवि रक्षितुम् ॥ ३५ ॥
 </details>
 
@@ -1019,7 +1019,7 @@ Righteously or unrighteously, this kingdom hath now become ours.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न चोष्ट्रा न बलीवर्दा नाश्वाश्वतरगर्दभाः।  
+न चोष्ट्रा न बलीवर्दा नाश्वाश्वतर-गर्दभाः।  
 युक्ता वहेयुर्यानानि यदि दण्डो न पालयेत् ॥ ४१ ॥
 </details>
 
@@ -1090,7 +1090,7 @@ Do thou, therefore, enjoy it and perform sacrifices.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तत्र कूटं पापं वा वञ्चना वापि दृश्यते।  
-यत्र दण्डः सुविहितश्चरत्यरिविनाशनः ॥ ४४ ॥
+यत्र दण्डः सुविहितश् चरत्य्-अरिविनाशनः ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1300,7 +1300,7 @@ Of these, two, that is superior by which righteousness may be acquired. There is
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं पर्याकुले लोके वितथैर्जर्जरीकृते।  
-तैस्तैर्न्यायैर्महाराज पुराणं धर्ममाचर ॥ ५२ ॥
+तैस्तैर्न्यायैर् महाराज पुराणं धर्ममाचर ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1390,7 +1390,7 @@ He that does it, O Bharata, does not incur the slightest sin. He that takes up a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आततायी हि यो हन्यादाततायिनमागतम्।  
+आततायी हि यो हन्यादाततायिनम् आगतम्।  
 न तेन भ्रूणहा स स्यान्मन्युस्तं मन्युमार्छति ॥ ५५ ॥
 </details>
 
@@ -1421,7 +1421,7 @@ He that does it, O Bharata, does not incur the slightest sin. He that takes up a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवध्यः सर्वभूतानामन्तरात्मा न संशयः।  
+अवध्यः सर्व-भूतानाम् अन्तरात्मा न संशयः।  
 अवध्ये चात्मनि कथं वध्यो भवति कस्यचित् ॥ ५६ ॥
 </details>
 

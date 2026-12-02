@@ -23,7 +23,7 @@ title_full = "119 गालवका छः सौ घोड़ोंके स�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गालवं वैनतेयोऽथ प्रहसन्निदमब्रवीत् ।  
+गालवं वैनतेयोऽथ प्रहसन्निदम् अब्रवीत् ।  
 दिष्ट्या कृतार्थं पश्यामि भवन्तमिह वै द्विज ॥ १ ॥
 </details>
 
@@ -78,7 +78,7 @@ Galava, however, hearing the words spoken by Garuda informed him that a fourth p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुपर्णस्त्वब्रवीदेनं गालवं वदतां वरः।  
+सुपर्णस् त्वब्रवीद् एनं गालवं वदतां वरः।  
 प्रयत्नस्ते न कर्तव्यो नैष सम्पत्स्यते तव ॥ ३ ॥
 </details>
 
@@ -341,7 +341,7 @@ And thus let the number of steeds, eight hundred, be regarded by thee as full, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विश्वामित्रस्तु तं दृष्ट्वा गालवं सह पक्षिणा।  
-कन्यां च तां वरारोहामिदमित्यब्रवीद् वचः ॥ १५ ॥
+कन्यां च तां वरारोहाम् इदम् इत्यब्रवीद् वचः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -385,7 +385,7 @@ Viswamitra then, beholding Galava in the company of the bird, and that highly be
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिगृह्णामि ते कन्यामेकपुत्रफलाय वै।  
+प्रतिगृह्णामि ते कन्याम् एक-पुत्र-फलाय वै।  
 अश्वाश्चाश्रममासाद्य चरन्तु मम सर्वशः ॥ १७ ॥
 </details>
 
@@ -488,7 +488,7 @@ And as soon as that son was born, the great Muni Viswamitra addressed him to bot
 गालवोऽपि सुपर्णेन सह निर्यात्य दक्षिणाम्।  
 मनसातिप्रतीतेन कन्यामिदमुवाच ह ॥ २१ ॥  
 जातो दानपतिः पुत्रस्त्वया शूरस्तथापरः।  
-सत्यधर्मरतश्चान्यो यज्वा चापि तथापरः ॥ २२ ॥  
+सत्य-धर्म-रतश्चान्यो यज्वा चापि तथापरः ॥ २२ ॥  
 तदागच्छ वरारोहे तारितस्ते पिता सुतैः।  
 चत्वारश्चैव राजानस्तथा चाहं सुमध्यमे ॥ २३ ॥
 </details>
@@ -518,7 +518,7 @@ Ashtaka then went to a city, bright as the city of Soma. And Kusika's son Viswam
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गालवस्त्वभ्यनुज्ञाय सुपर्णं पन्नगाशनम् ।  
+गालवस् त्वभ्यनुज्ञाय सुपर्णं पन्नगाशनम् ।  
 पितुर्निर्यात्य तां कन्यां प्रययौ वनमेव ह ॥ २४ ॥
 </details>
 

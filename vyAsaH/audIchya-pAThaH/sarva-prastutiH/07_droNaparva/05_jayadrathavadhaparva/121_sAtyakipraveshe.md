@@ -128,8 +128,8 @@ How also, O Sanjaya, when my sons were alive, could the grandson of Sini go to b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्यद्भुतमिदं तात त्वत्सकाशाच्छृणोम्यहम् ।  
-एकस्य बहुभिः सार्धं शत्रुभिस्तैर्महारथैः ॥ ५ ॥
+अत्यद्भुतमिदं तात त्वत्-सकाशाच् छृणोम्य् अहम् ।  
+एकस्य बहुभिः सार्धं शत्रुभिस्तैर्महा-रथैः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ Let all the Pandavas hang up these weapons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतवर्मादिभिः शूरैर्यत्तैर्बहुभिराहवे ।  
+कृतवर्मादिभिः शूरैर् यत्तैर् बहुभिर् आहवे ।  
 युयुधानो न शकितो हन्तुं यत् पुरुषर्षभः ॥ ९ ॥
 </details>
 
@@ -342,7 +342,7 @@ At the command of thy son, the Samsaptakas, rallying, all resolved upon fighting
 
 त्रीणि सादिसहस्राणि दुर्योधनपुरोगमाः ।  
 शककाम्बोजबाह्लीका यवनाः पारदास्तथा ॥ १३ ॥  
-कुलिन्दास्तङ्गणाम्बष्ठाः पैशाचाश्च सबर्बराः ।  
+कुलिन्दास् तङ्गणाम्बष्ठाः पैशाचाश्च सबर्बराः ।  
 पर्वतीयाश्च राजेन्द्र क्रुद्धाः पाषाणपाणयः ॥ १४ ॥  
 अभ्यद्रवन्त शैनेयं शलभाः पावकं यथा।
 </details>
@@ -469,7 +469,7 @@ Five hundred other warriors, O king, similarly rushed against Satyaki. And anoth
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्राद्भुतमपश्याम शैनेयचरितं महत् ॥ १९ ॥  
-यदेको बहुभिः सार्धमसम्भ्रान्तमयुध्यत ।
+यदेको बहुभिः सार्धमसम्भ्रान्तम् अयुध्यत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -525,8 +525,8 @@ Grand and wonderful was the conduct that we then beheld of Sini's grandson, inas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र चक्रैर्विमथितैर्भग्नैश्च परमायुधैः ॥ २१ ॥  
-अक्षैश्च बहुधा भग्नैरीषादण्डकबन्धुरैः ।  
+तत्र चक्रैर् विमथितैर् भग्नैश् च परमायुधैः ॥ २१ ॥  
+अक्षैश्च बहुधा भग्नैर् ईषाद् अण्डक-बन्धुरैः ।  
 कुञ्जरैर्मथितैश्चापि ध्वजैश्च विनिपातितैः ॥ २२ ॥  
 वर्मभिश्च तथानीकैर्व्यवकीर्णा वसुंधरा ।
 </details>
@@ -562,7 +562,7 @@ And he slew that entire body of car-warriors and that elephant force, and all th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्रग्भिराभरणैर्वस्त्रैरनुकर्षैश्च मारिष ॥ २३ ॥  
+स्रग्भिराभरणैर् वस्त्रैर् अनुकर्षैश् च मारिष ॥ २३ ॥  
 संछन्ना वसुधा तत्र द्यौर्ग्रहैरिव भारत।
 </details>
 
@@ -713,7 +713,7 @@ And Satyaki slew, O monarch, many foremost of steeds of the Vanayu, the mountain
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषु प्रकाल्यमानेषु दस्यून् दुःशासनोऽब्रवीत्।  
-निवर्तध्वमधर्मज्ञा युध्यध्वं किं सृतेन वः ॥ २९ ॥
+निवर्तध्वम् अधर्मज्ञा युध्यध्वं किं सृतेन वः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -863,7 +863,7 @@ Thus urged, those Kshatriyas dwelling on the mountains, all acquainted with the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गजशिरःप्रख्यैरुपलैः शैलवासिनः ।  
+ततो गज-शिरः-प्रख्यैर् उपलैः शैलवासिनः ।  
 उद्यतैर्युयुधानस्य पुरतस्तस्थुराहवे ॥ ३४ ॥
 </details>
 
@@ -888,7 +888,7 @@ Those denizens of the mountain then, with stones huge as elephants' heads uplift
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षेपणीयैस्तथाप्यन्ये सात्वतस्य वधैषिणः ।  
+क्षेपणीयैस्तथाप्य् अन्ये सात्वतस्य वधैषिणः ।  
 चोदितास्तव पुत्रेण सर्वतो रुरुधुर्दिशः ॥ ३५ ॥
 </details>
 
@@ -944,7 +944,7 @@ Then, Satyaki, aiming at those warriors rushing at him from desire of fighting w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तामश्मवृष्टिं तुमुलां पर्वतीयैः समीरिताम्।  
-चिच्छेदोरगसंकाशैर्नासचैः शिनिपुङ्गवः ॥ ३७ ॥
+चिच्छेदोर् अगसंकाशैर्नासचैः शिनिपुङ्गवः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -969,7 +969,7 @@ Then, Satyaki, aiming at those warriors rushing at him from desire of fighting w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैरश्मचूर्णैर्दीप्यद्भिः खद्योतानामिव व्रजैः ।  
+तैरश्म-चूर्णैर् दीप्यद्भिः खद्योतानामिव व्रजैः ।  
 प्रायः सैन्यान्यहन्यन्त हाहाभूतानि मारिष ॥ ३८ ॥
 </details>
 
@@ -1016,7 +1016,7 @@ Then, Satyaki, aiming at those warriors rushing at him from desire of fighting w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनर्दशशताश्चान्ये शतसाहस्रिणस्तथा ।  
-सोपलैर्बाहुभिश्छिन्नैः पेतुरप्राप्य सात्यकिम् ॥ ४० ॥
+सोपलैर् बाहुभिश् छिन्नैः पेतुरप्राप्य सात्यकिम् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1040,7 +1040,7 @@ All this seemed exceedingly wonderful.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(सात्वतस्य च भल्लेन निष्पिष्टैस्तैस्तथाद्रिभिः।  
+(सात्वतस्य च भल्लेन निष्पिष्टैस् तैस् तथाद्रिभिः।  
 न्यपतन् निहता म्लेच्छास्तत्र तत्र गतासवः॥  
 ते हन्यमानाः समरे सात्वतेन महात्मना।  
 अश्मवृष्टिं महाघोरां पातयन्ति स्म सात्वते॥)
@@ -1065,7 +1065,7 @@ All this seemed exceedingly wonderful.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाषाणयोधिनः शूरान् यतमानानवस्थितान् ।  
-न्यवधीद् बहुसाहस्रांस्तदद्भुतमिवाभवत् ॥ ४१ ॥
+न्यवधीद् बहु-साहस्रांस् तद् अद्भुतम् इवाभवत् ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1084,7 +1084,7 @@ All this seemed exceedingly wonderful.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पुनर्व्यात्तमुखास्तेऽश्मवृष्टीः समन्ततः ।  
+ततः पुनर् व्यात्त–मुखास् ते ऽश्मवृष्टीः समन्ततः ।  
 अयोहस्ताः शूलहस्ता दरदास्तङ्गणाः खसाः ॥ ४२ ॥  
 लम्पाकाश्च कुलिन्दाश्च चिक्षिपुस्तांश्च सात्यकिः।  
 नाराचैः प्रतिचिच्छेद प्रतिपत्तिविशारदः ॥ ४३ ॥
@@ -1118,7 +1118,7 @@ Then many of them, returning to the fight, hurled at Satyaki showers of stones, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अद्रीणां भिद्यमानानामन्तरिक्षे शितैः शरैः।  
+अद्रीणां भिद्यमानानाम् अन्तरिक्षे शितैः शरैः।  
 शब्देन प्राद्रवन् संख्ये रथाश्वगजपत्तयः ॥ ४४ ॥
 </details>
 
@@ -1144,7 +1144,7 @@ Then many of them, returning to the fight, hurled at Satyaki showers of stones, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्मचूर्णैरवाकीर्णा मनुष्यगजवाजिनः ।  
-नाशक्नुवन्नवस्थातुं भ्रमरैरिव दंशिताः ॥ ४५ ॥
+नाशक्नुवन्न् अवस्थातुं भ्रमरैरिव दंशिताः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1168,12 +1168,12 @@ And struck with the fragments of those stones, men and elephants and steeds, bec
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतशिष्टाः सरुधिरा भिन्नमस्तकपिण्डिकाः ।  
+हतशिष्टाः सरुधिरा भिन्न-मस्तक-पिण्डिकाः ।  
 (विभिन्नशिरसो राजन्‌ दन्तैश्छिन्नैश्च दन्तिनः।  
 निर्धूतैश्च करैर्नागा व्यङ्गाश्च शतशः कृताः॥  
 हत्वा पञ्चशतान् योधांस्तत्क्षणेनैव मारिष।  
 व्यचरत् पृतनामध्ये शैनेयः कृतहस्तवत्॥)  
-कुञ्जरा वर्जयामासुर्युयुधानरथं तदा ॥ ४६ ॥
+कुञ्जरा वर्जयामासुर्युयुधान-रथं तदा ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -24,7 +24,7 @@ title_full = "064 भीमसेन और घटोत्कचका पर�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो भूरिश्रवा राजन् सात्यकिं नवभिः शरैः।  
-प्राविध्यद् भृशसंक्रुद्धस्तोत्रैरिव महाद्विपम् ॥ १ ॥
+प्राविध्यद् भृश-संक्रुद्ध-स्तोत्रैर् इव महाद्विपम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -153,7 +153,7 @@ And Bhimasena, excited with wrath, and with mace upraised, O Bharata, encountere
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथैरनेकसाहस्रैः क्रोधामर्षसमन्वितः ।  
+रथैरनेकसाहस्रैः क्रोधामर्ष-समन्वितः ।  
 नन्दकस्तव पुत्रस्तु भीमसेनं महाबलम् ॥ ६ ॥  
 विव्याध विशिखैः षड्‌भिः कङ्कपत्रैः शिलाशितैः।
 </details>
@@ -274,7 +274,7 @@ Then the mighty-armed Bhima of great strength mounted on his own excellent car a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनोरथद्रुमोऽस्माकं चिन्तितो बहुवार्षिकः ॥ १० ॥  
+मनोरथ-द्रुमो ऽस्माकं चिन्तितो बहुवार्षिकः ॥ १० ॥  
 सफलः सूत चाद्येह योऽहं पश्यामि सोदरान्।
 </details>
 
@@ -306,7 +306,7 @@ Therefore, O charioteer, guide my steed in battle with care.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्राशोक समुत्क्षिप्ता रेणवो रथनेमिभिः ॥ ११ ॥  
-प्रयास्यन्त्यन्तरिक्षं हि शरवृन्दैर्दिगन्तरे ।  
+प्रयास्यन्त्य्-अन्तरिक्षं हि शरवृन्दैर्दिगन्तरे ।  
 तत्र तिष्ठति संनद्धः स्वयं राजा सुयोधनः ॥ १२ ॥
 </details>
 
@@ -370,7 +370,7 @@ Having said this, O monarch, Pritha's son pierced thy son with sharp-pointed arr
 
 एवमुक्त्वा ततः पार्थस्तव पुत्रं विशाम्पते ॥ १४ ॥  
 विव्याध दशभिस्तीक्ष्णैः शरैः कनकभूषणैः।  
-नन्दकं च त्रिभिर्बाणैरभ्यविध्यत् स्तनान्तरे ॥ १५ ॥
+नन्दकं च त्रिभिर् बाणैर् अभ्य-विध्यत् स्तनान्तरे ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -429,7 +429,7 @@ Then Duryodhana having pierced the mighty Bhima with six arrows pierced Visoka i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमस्य च रणे राजन् धनुश्चिच्छेद भासुरम्।  
-मुष्टिदेशे भृशं तीक्ष्णैस्त्रिभिर्भल्लैर्हसन्निव ॥ १७ ॥
+मुष्टिदेशे भृशं तीक्ष्णैस्त्रिभिर् भल्लैर्हसन्निव ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -572,7 +572,7 @@ Beholding Bhima thus unmanned, the illustrious and mighty car-warriors of the Pa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्‌वा व्यथितं भीममभिमन्युपुरोगमाः।  
+तं दृष्ट्‌वा व्यथितं भीमम् अभिमन्यु-पुरोगमाः।  
 नामृष्यन्त महेष्वासाः पाण्डवानां महारथाः ॥ २४ ॥
 </details>
 
@@ -643,7 +643,7 @@ Then the mighty Bhimasena, regaining consciousness, pierced Duryodhana at first 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शल्यं च पञ्चविंशत्या शरैर्विव्याध पाण्डवः।  
-रुक्मपुङ्खैर्महेष्वासः स विद्धो व्यपयाद् रणात् ॥ २७ ॥
+रुक्म-पुङ्खैर् महेष्वासः स विद्धो व्यपयाद् रणात् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -671,7 +671,7 @@ And that mighty bowman the son of Pandu then pierced Salya with five and twenty 
 सेनापतिः सुषेणश्च जलसंधः सुलोचनः ॥ २८ ॥  
 उग्रो भीमरथो भीमो वीरबाहुरलोलुपः।  
 दुर्मुखो दुष्प्रधर्षश्च विवित्सुर्विकटः समः ॥ २९ ॥  
-विसृजन्तो बहून् बाणान् क्रोधसंरक्तलोचनाः।  
+विसृजन्तो बहून् बाणान् क्रोध-संरक्त-लोचनाः।  
 भीमसेनमभिद्रुत्य विव्यधुः सहिता भृशम् ॥ ३० ॥
 </details>
 
@@ -712,7 +712,7 @@ Then thy fourteen sons, viz., Senapati, Sushena, Jalasandha, Sulochana, Ugra, Bh
 
 पुत्रांस्तु तव सम्प्रेक्ष्य भीमसेनो महाबलः।  
 सृक्किणी विलिहन् वीरः पशुमध्ये यथा वृकः ॥ ३१ ॥  
-अभिपत्य महाबाहुर्गरुत्मानिव वेगितः ।  
+अभिपत्य महा-बाहुर्गरुत्मानिव वेगितः ।  
 सेनापतेः क्षुरप्रेण शिरश्चिच्छेद पाण्डवः ॥ ३२ ॥
 </details>
 
@@ -734,7 +734,7 @@ Then thy fourteen sons, viz., Senapati, Sushena, Jalasandha, Sulochana, Ugra, Bh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्प्रहस्य च हृष्टात्मा त्रिभिर्बाणैर्महाभुजः।  
+सम्प्रहस्य च हृष्टात्मा त्रिभिर् बाणैर् महा-भुजः।  
 जलसंधं विनिर्भिद्य सोऽनयद् यमसादनम् ॥ ३३ ॥
 </details>
 
@@ -917,7 +917,7 @@ Then the rest of thy sons that were there, O king, beholding the prowess of Bhim
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीच्छान्तनवः सर्वानेव महारथान् ।  
+ततोऽब्रवीच् छान्तनवः सर्वानेव महारथान् ।  
 एष भीमो रणे क्रुद्धो धार्तराष्ट्रान् महारथान् ॥ ४० ॥  
 यथा प्राग्र्यान्‌ यथा ज्येष्ठान्‌ यथा शूरांश्च संगतान्।  
 निपातयत्युग्रधन्वा तं प्रगृह्णीत माचिरम् ॥ ४१ ॥
@@ -1030,7 +1030,7 @@ Then Santanu's son, addressing all the mighty car-warriors (of his army) said, '
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स शस्त्रवृष्ट्याभिहतः समस्तैस्तैर्महारथैः ।  
+स शस्त्रवृष्ट्याभिहतः समस्तैस्तैर्महा-रथैः ।  
 प्राग्ज्योतिषगजो राजन् नानालिङ्गैः सुतेजनैः ॥ ४७ ॥  
 संजातरुधिरोत्पीडः प्रेक्षणीयोऽभवद् रणे ।  
 गभस्तिभिरिवार्कस्य संस्यूतो जलदो महान् ॥ ४८ ॥
@@ -1061,7 +1061,7 @@ Then Santanu's son, addressing all the mighty car-warriors (of his army) said, '
 
 संचोदितो मदस्रावी भगदत्तेन वारणः।  
 अभ्यधावत तान् सर्वान् कालोत्सृष्ट इवान्तकः ॥ ४९ ॥  
-द्विगुणं जवमास्थाय कम्पयंश्चरणैर्महीम् ।
+द्विगुणं जवमास्थाय कम्पयंश्चरणैर् महीम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1204,7 +1204,7 @@ And they pierced his elephant also with showers of shafts. And struck by all tho
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो घटोत्कचो राजन् प्रेक्ष्य भीमं तथागतम् ॥ ५४ ॥  
-संक्रुद्धो राक्षसो घोरस्तत्रैवान्तरधीयत ।
+संक्रुद्धो राक्षसो घोरस् तत्रैवान्तरधीयत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1361,8 +1361,8 @@ Then Ghatotkacha urged his own elephant to battle, desirous, O chastiser of foes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते चान्ये चोदिता नागा राक्षसैस्तैर्महाबलैः ॥ ६० ॥  
-परिपेतुः सुसंरब्धाश्चतुर्दंष्ट्राश्चतुर्दिशम् ।
+ते चान्ये चोदिता नागा राक्षसैस्तैर्महा-बलैः ॥ ६० ॥  
+परिपेतुः सुसंरब्धाश् चतुर्दंष्ट्राश् चतुर्-दिशम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1388,8 +1388,8 @@ Then Ghatotkacha urged his own elephant to battle, desirous, O chastiser of foes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगदत्तस्य तं नागं विषाणैरभ्यपीडयन् ॥ ६१ ॥  
-स पीड्यमानस्तैर्नागैर्वेदनार्तः शराहतः ।  
-अनदत् सुमहानादमिन्द्राशनिसमस्वनम् ॥ ६२ ॥
+स पीड्यमानस्तैर् नागैर् वेदनार्तः शराहतः ।  
+अनदत् सु-महा-नादम् इन्द्राशनि-सम-स्वनम् ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1899,8 +1899,8 @@ And the Kauravas also, vanquished by the Pandavas and overcome with shame, retir
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरस्कृत्य महाराज भीमसेनघटोत्कचौ ।  
-पूजयन्तस्तदान्योन्यं मुदा परमया युताः ॥ ८३ ॥  
-नदन्तो विविधान् नादांस्तूर्यस्वनविमिश्रितान् ।  
+पूजयन्तस् तदान्योन्यं मुदा परमया युताः ॥ ८३ ॥  
+नदन्तो विविधान् नादांस् तूर्य-स्वन-विमिश्रितान् ।  
 सिंहनादांश्च कुर्वन्तो विमिश्रान् शङ्खनिःस्वनैः ॥ ८४ ॥
 </details>
 
@@ -1999,7 +1999,7 @@ Then making all the arrangements for his camp according to the rules (of militar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कृत्वा विधिं सर्वं शिबिरस्य यथाविधि।  
-प्रदध्यौ शोकसंतप्तो भ्रातृव्यसनकर्शितः ॥ ८७ ॥
+प्रदध्यौ शोकसंतप्तो भ्रातृव्य-सन-कर्शितः ॥ ८७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -108,7 +108,7 @@ Having a whorl on his breast, he has curly locks of hair on his head. He is wors
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मा तस्योदरभवस्तस्याहं च शिरोभवः।  
+ब्रह्मा तस्योदर-भवस् तस्याहं च शिरोभवः।  
 शिरोरुहेभ्यो ज्योतींषि रोमभ्यश्च सुरसुराः ॥ ४ ॥
 </details>
 
@@ -259,8 +259,8 @@ He is the slayer of Madhu, and is otherwise called Govinda.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुरकार्यार्थमुत्पन्नो मानुषं वपुरास्थितः ।  
-न हि देवगणाः सक्तास्त्रिविक्रमविनाकृताः ॥ १० ॥
+सुर-कार्यार्थम् उत्पन्नो मानुषं वपुरास्थितः ।  
+न हि देवगणाः सक्तास् त्रि-विक्रम-विनाकृताः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -393,8 +393,8 @@ Without obtaining him as their leader they cannot do anything. He is the leader 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योगमायः सहस्राक्षो निरपायो महामनाः।  
-वीरो मित्रजनश्लाघी ज्ञातिबन्धुजनप्रियः ॥ १८ ॥  
-क्षमावांश्चानहंवादी ब्रह्मण्यो ब्रह्मनायकः ।  
+वीरो मित्रजनश्लाघी ज्ञाति-बन्धु-जन-प्रियः ॥ १८ ॥  
+क्षमावांश्चानहं-वादी ब्रह्मण्यो ब्रह्मनायकः ।  
 भयहर्ता भयार्तानां मित्राणां नन्दिवर्धनः ॥ १९ ॥
 </details>
 
@@ -424,7 +424,7 @@ He is possessed of a thousand eyes. He is free from every stain or fault. He is 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरण्यः सर्वभूतानां दीनानां पालने रतः।  
-श्रुतवानर्थसम्पन्नः सर्वभूतनमस्कृतः ॥ २० ॥  
+श्रुत-वानर्थ-सम्पन्नः सर्वभूतनमस्कृतः ॥ २० ॥  
 समाश्रितानां वरदः शत्रूणामपि धर्मवित्।  
 नीतिज्ञो नीतिसम्पन्नो ब्रह्मवादी जितेन्द्रियः ॥ २१ ॥
 </details>
@@ -531,7 +531,7 @@ He will have ten sons having Prachetas for their first. Prachetas will have a so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दाक्षायण्यास्तथाऽऽदित्यो मनुरादित्यतस्तथा ।  
+दाक्षायण्यास् तथाऽऽदित्यो मनुरादित्यतस्तथा ।  
 मनोश्च वंशज इला सुद्युम्नश्च भविष्यति ॥ २६ ॥
 </details>
 
@@ -581,7 +581,7 @@ Ila will have Vudha for her husband, and from Vudha will spring Pururavas. From 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदुस्तस्मान्महासत्त्वः क्रोष्टा तस्माद् भविष्यति।  
+यदुस्तस्मान् महासत्त्वः क्रोष्टा तस्माद् भविष्यति।  
 क्रोष्टुश्चैव महान् पुत्रो वृजिनीवान् भविष्यति ॥ २८ ॥
 </details>
 
@@ -641,9 +641,9 @@ Kroshtri will beget a mighty son to be named Vrijinivat. From Vrijinivat will sp
 तेषां विख्यातवीर्याणां चरित्रगुणशालिनाम् ॥ ३० ॥  
 यज्वनां सुविशुद्धानां वंशे ब्राह्मणसम्मते।  
 स शूरः क्षत्रियश्रेष्ठो महावीर्यो महायशाः।  
-स्ववंशविस्तरकरं जनयिष्यति मानदः ॥ ३१ ॥  
+स्ववंश-विस्तर-करं जनयिष्यति मानदः ॥ ३१ ॥  
 वसुदेव इति ख्यातं पुत्रमानकदुन्दुभिम्।  
-तस्य पुत्रश्चतुर्बाहुर्वासुदेवो भविष्यति ॥ ३२ ॥
+तस्य पुत्रश् चतुर्-बाहुर् वासुदेवो भविष्यति ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -698,7 +698,7 @@ He will have four hands. He will be exceedingly liberal, and will honour the Bra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जरासंधं तु राजानं निर्जित्य गिरिगह्वरे।  
-सर्वपार्थिवरत्नाढ्यो भविष्यति स वीर्यवान् ॥ ३४ ॥
+सर्व-पार्थिव-रत्नाढ्यो भविष्यति स वीर्यवान् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -723,7 +723,7 @@ Identical with Brahma, he will like and love the Brahmanas, and the Brahmanas wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृथिव्यामप्रतिहतो वीर्येण च भविष्यति।  
-विक्रमेण च सम्पन्नः सर्वपार्थिवपार्थिवः ॥ ३५ ॥
+विक्रमेण च सम्पन्नः सर्व-पार्थिव-पार्थिवः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -918,7 +918,7 @@ Endued with great energy, that god, with the desire of benefiting all creatures,
 स हि देवो महातेजाः प्रजाहितचिकीर्षया ॥ ४३ ॥  
 धर्मार्थं पुरुषव्याघ्र ऋषिकोटीः ससर्ज ह।  
 ताः सृष्टास्तेन विभुना पर्वते गन्धमादने ॥ ४४ ॥  
-सनत्कुमारप्रमुखास्तिष्ठन्ति तपसान्विताः ।  
+सनत्-कुमार-प्रमुखास् तिष्ठन्ति तपसान्विताः ।  
 तस्मात् स वाग्मी धर्मज्ञो नमस्यो द्विजपुङ्गवाः ॥ ४५ ॥
 </details>
 
@@ -949,7 +949,7 @@ Those millions of Rishis, thus created by that great Ordainer are no residing on
 
 दिवि श्रेष्ठो हि भगवान् हरिर्नारायणः प्रभुः।  
 वन्दितो हि स वन्देत मानितो मानयीत च।  
-अर्हितश्चार्हयेन्नित्यं पूजितः प्रतिपूजयेत् ॥ ४६ ॥
+अर्हितश् चार्हयेन् नित्यं पूजितः प्रतिपूजयेत् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -980,7 +980,7 @@ The illustrious Hari, the puissant Narayana, is verily, the foremost of all bein
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्टः पश्येदहरहः संश्रितः प्रतिसंश्रयेत्।  
-अर्चितश्चार्चयेन्नित्यं स देवो द्विजसत्तमाः ॥ ४७ ॥
+अर्चितश् चार्चयेन् नित्यं स देवो द्विजसत्तमाः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -280,7 +280,7 @@ The mighty son of Yajnasena forcibly struck king Valhika in that battle with fie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ताभ्यां तत्र शरैर्मुक्तैरन्तरिक्षं दिशस्तथा।  
+ताभ्यां तत्र शरैर् मुक्तैर् अन्तरिक्षं दिशस्तथा।  
 अभवत् संवृतं सर्वं न प्राज्ञायत किंचन ॥ १० ॥
 </details>
 
@@ -393,7 +393,7 @@ And those five princes also, O foremost of embodied beings, fought with that ant
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वार्ष्णेयं सात्यकिं युद्धे पुत्रो दुःशासनस्तव।  
-आजघ्ने सायकैस्तीक्ष्णैर्नवभिर्नतपर्वभिः ॥ १४ ॥
+आजघ्ने सायकैस्तीक्ष्णैर्नवभिर् नत-पर्वभिः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -474,7 +474,7 @@ Comforted soon, he, of Vrishni's race, then quickly pierced thy son, that mighty
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तावन्योन्यं दृढं विद्धावन्योन्यशरपीडितौ ।  
+तावन्योन्यं दृढं विद्धाव् अन्योन्य-शर-पीडितौ ।  
 रेजतुः समरे राजन् पुष्पिताविव किंशुकौ ॥ १७ ॥
 </details>
 
@@ -712,7 +712,7 @@ Struck with countless straight shafts, the son of Suvala fled towards the divisi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स वध्यमानो बहुभिः शरैः संनतपर्वभिः।  
-सम्प्रायाज्जवनैरश्वैर्द्रोणानीकाय सौबलः ॥ २६ ॥
+सम्प्रायाज्जवनैर् अश्वैर् द्रोणानीकाय सौबलः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

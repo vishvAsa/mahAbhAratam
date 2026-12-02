@@ -78,10 +78,10 @@ And his soldiers of great valour come from various lands, bore various weapons o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परश्वधैर्भिन्दिपालैः शूलतोमरमुद्‌गरैः ।  
+परश्वधैर् भिन्दिपालैः शूलतोमरमुद्‌गरैः ।  
 परिघैर्यष्टिभिः पाशैः करवालैश्च निर्मलैः ॥ ३ ॥  
-खड्गकार्मुकनिर्व्यूहैः शरैश्च विविधैरपि ।  
-तैलधौतैः प्रकाशद्भिस्तदशोभत वै बलम् ॥ ४ ॥
+खड्ग-कार्मुक निर्व्यूहैः शरैश्च विविधैरपि ।  
+तैलधौतैः प्रकाशद्भिस् तदशोभत वै बलम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -213,7 +213,7 @@ And the king of Magadha, Jayatsena of great strength, brought with him for Yudhi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पाण्ड्यो राजेन्द्र सागरानूपवासिभिः।  
-वृतो बहुविधैर्योधैर्युधिष्ठिरमुपागमत् ॥ ९ ॥
+वृतो बहु-विधैर् योधैर् युधिष्ठिरमुपागमत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -318,7 +318,7 @@ And similarly, Virata, the king of the Matsyas, a leader of troops, accompanied 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इतश्चेतश्च पाण्डूनां समाजग्मुर्महात्मनाम् ।  
+इतश्चेतश्च पाण्डूनां समा-जग्मुर् महात्मनाम् ।  
 अक्षौहिण्यस्तु सप्तैता विविधध्वजसंकुलाः ॥ १३ ॥  
 युयुत्समानाः कुरुभिः पाण्डवान् समहर्षयन्।
 </details>
@@ -389,7 +389,7 @@ And in the same way king Bhagadatta, gladdening the heart of Dhritarashtra's son
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा भूरिश्रवाः शूरः शल्यश्च कुरुनन्दन ॥ १६ ॥  
-दुर्योधनमुपायातावक्षौहिण्या पृथक् पृथक् ।
+दुर्योधनम् उपायाताव् अक्षौहिण्या पृथक् पृथक् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -450,7 +450,7 @@ And Kritavarman, the son of Hridika, accompanied by the Bhojas, the Andhas, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य तैः पुरुषव्याघ्रैर्वनमालाधरैर्बलम् ॥ १८ ॥  
+तस्य तैः पुरुष-व्याघ्रैर् वनमालाधरैर् बलम् ॥ १८ ॥  
 अशोभत यथा मत्तैर्वनं प्रक्रीडितैर्गजैः।
 </details>
 
@@ -591,7 +591,7 @@ And Sudakshina, the king of the Kambhojas, O ruler of men, accompanied by the Ya
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा माहिष्मतीवासी नीलो नीलायुधैः सह ॥ २३ ॥  
-महीपालो महावीर्यैर्दक्षिणापथवासिभिः ।
+महीपालो महा-वीर्यैर् दक्षिणापथ-वासिभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

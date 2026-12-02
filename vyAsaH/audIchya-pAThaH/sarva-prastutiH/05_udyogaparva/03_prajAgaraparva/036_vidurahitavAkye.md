@@ -23,7 +23,7 @@ title_full = "036 दत्तात्रेय और साध्य दे�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ।  
 आत्रेयस्य च संवादं साध्यानां चेति नः श्रुतम् ॥ १ ॥
 </details>
 
@@ -257,8 +257,8 @@ It, therefore, behoveth thee to discourse to us in magnanimous words fraught wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अरुन्तुदं परुषं रूक्षवाचं  
-वाक्कण्टकैर्वितुदन्तं मनुष्यान् ।  
-विद्यादलक्ष्मीकतमं जनानां  
+वाक्-कण्टकैर् वितुदन्तं मनुष्यान् ।  
+विद्याद् अलक्ष्मी-कतमं जनानां  
 मुखे निबद्धां निर्ऋतिं वै वहन्तम् ॥ ८ ॥
 </details>
 
@@ -298,9 +298,9 @@ Harsh words burn and scorch the very vitals, bones, heart, and the very sources 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परश्चेदेनमभिविध्येत बाणै-  
-र्भृशं सुतीक्ष्णैरनलार्कदीप्तैः ।  
-स विध्यमानोऽप्यतिदह्यमानो  
+परश् चेदेनम् अभिविध्येत बाणै-  
+र्भृशं सुतीक्ष्णैर् अनलार्क-दीप्तैः ।  
+स विध्यमानोऽप्य् अतिदह्यमानो  
 विद्यात् कविः सुकृतं मे दधाति ॥ ९ ॥
 </details>
 
@@ -497,7 +497,7 @@ One is freed from those things from which one abstaineth, and if one abstaineth 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न जीयते चानुजिगीषतेऽन्यान्  
-न वैरकृच्चाप्रतिघातकश्च ।  
+न वैरकृच्चाप्रतिघातकश् च ।  
 निन्दाप्रशंसासु समस्वभावो  
 न शोचते हृष्यति नैव चायम् ॥ १५ ॥
 </details>
@@ -585,7 +585,7 @@ He never injureth nor opposeth others.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुःशासनस्तूपहतोऽभिशस्तो  
+दुःशासन-स्तूपहतो ऽभिशस्तो  
 नावर्तते मन्युवशात् कृतघ्नः ।  
 न कस्यचिन्मित्रमथो दुरात्मा  
 कलाश्चैता अधमस्येह पुंसः ॥ १८ ॥
@@ -614,7 +614,7 @@ He never injureth nor opposeth others.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न श्रद्दधाति कल्याणं परेभ्योऽप्यात्मशङ्कितः।  
+न श्रद्दधाति कल्याणं परेभ्योऽप्यात्म-शङ्कितः।  
 निराकरोति मित्राणि यो वै सोऽधमपूरुषः ॥ १९ ॥
 </details>
 
@@ -835,7 +835,7 @@ There are high families who deviate not from the right course whose deceased anc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनिज्यया कुविवाहैर्वेदस्योत्सादनेन च ।  
+अनिज्यया कुविवाहैर् वेदस्योत्सादनेन च ।  
 कुलान्यकुलतां यान्ति धर्मस्यातिक्रमेण च ॥ २५ ॥
 </details>
 
@@ -1239,7 +1239,7 @@ He is no friend whose anger inspireth fear, or who is to be waited upon with fea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चलचित्तस्य वै पुंसो वृद्धाननुपसेवतः।  
-पारिप्लवमतेर्नित्यमध्रुवो मित्रसंग्रहः ॥ ३९ ॥
+पारि-प्लवमतेर् नित्यम् अध्रुवो मित्रसंग्रहः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1270,7 +1270,7 @@ He, whose heart is unsteady, or who doth not wait upon the aged, or who is of a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चलचित्तमनात्मानमिन्द्रियाणां वशानुगम् ।  
+चल-चित्तम् अनात्मानमिन्द्रियाणां वशानुगम् ।  
 अर्थाः समभिवर्तन्ते हंसाः शुष्कं सरो यथा ॥ ४० ॥
 </details>
 
@@ -1300,8 +1300,8 @@ They that are of weak minds suddenly give way to anger and are gratified without
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अकस्मादेव कुप्यन्ति प्रसीदन्त्यनिमित्ततः ।  
-शीलमेतदसाधूनामभ्रं पारिप्लवं यथा ॥ ४१ ॥
+अकस्मादेव कुप्यन्ति प्रसीदन्त्य-निमित्ततः ।  
+शीलम् एतद् असाधूनाम् अभ्रं पारिप्लवं यथा ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1587,7 +1587,7 @@ _धृतराष्ट्रने कहा_ —विदुर! सूक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नान्यत्र विद्यातपसोर्नान्यत्रेन्द्रियनिग्रहात् ।  
+नान्यत्र विद्या-तपसोर्नान्यत्रेन्द्रिय-निग्रहात् ।  
 नान्यत्र लोभसंत्यागाच्छान्तिं पश्यामि तेऽनघ ॥ ५१ ॥
 </details>
 
@@ -1975,7 +1975,7 @@ These must never be slain, viz., Brahmanas, kine, relatives, children, women, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ ये सहिता वृक्षाः सङ्घशः सुप्रतिष्ठिताः।  
-ते हि शीघ्रतमान् वातान् सहन्तेऽन्योन्यसंश्रयात् ॥ ६३ ॥
+ते हि शीघ्रतमान् वातान् सहन्ते ऽन्योन्य-संश्रयात् ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2019,7 +2019,7 @@ O king, without wealth no good quality can show itself in a person.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्योन्यसमुपष्टम्भादन्योन्यापाश्रयेण च ।  
+अन्योन्य-समुपष्टम्भाद् अन्योन्यापाश्रयेण च ।  
 ज्ञातयः सम्प्रवर्धन्ते सरसीवोत्पलान्युत ॥ ६५ ॥
 </details>
 

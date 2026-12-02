@@ -84,7 +84,7 @@ That washerman who does not know how to wash away the filth of cloth without tak
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेतद् द्विजेन्द्राणां क्षत्रियाणां विशां तथा।  
-शूद्रश्चतुर्थो वर्णानां नानाकर्मस्ववस्थितः ॥ ३ ॥
+शूद्रश्चतुर्थो वर्णानां नानाकर्मस्व् अवस्थितः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -178,7 +178,7 @@ The respective ages called Krita, Treta, Dwapara and Kali, O bull of Bharata's r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चातुर्वर्ण्यं तथा वेदाश्चातुराश्रम्यमेव च।  
+चातुर्वर्ण्यं तथा वेदाश्चातुराश्रम्यम् एव च।  
 सर्वं प्रमुह्यते ह्येतद् यदा राजा प्रमाद्यति ॥ ७ ॥
 </details>
 
@@ -270,7 +270,7 @@ The king's wives, sons, kinsmen, and friends, all become unhappy and grieve when
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्तिनोऽश्वाश्च गावश्चाप्युष्ट्राश्वतरगर्दभाः ।  
+हस्तिनोऽश्वाश्च गावश्चाप्युष्ट्राश्वतर-गर्दभाः ।  
 अधर्मभूते नृपतौ सर्वे सीदन्ति जन्तवः ॥ ११ ॥
 </details>
 
@@ -350,7 +350,7 @@ Take care that the eyes of the weak do not burn thee with thy kinsmen.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्बलस्य च यच्चक्षुर्मुनेराशीविषस्य च।  
+दुर्बलस्य च यच्-चक्षुर् मुनेर् आशी-विषस्य च।  
 अविषह्यतमं मन्ये मा स्म दुर्बलमासदः ॥ १४ ॥
 </details>
 
@@ -490,7 +490,7 @@ Like a cow a sinful act perpetrated does not produce immediate fruits. If the fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मा स्म तात रणे स्थित्वा भुञ्जीथा दुर्बलं जनम्।  
-मा त्वां दुर्बलचक्षूंषि दहन्त्वग्निरिवाश्रयम् ॥ १९ ॥
+मा त्वां दुर्बलचक्षूंषि दहन्-त्वग्-निर् इवाश्रयम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -978,7 +978,7 @@ Aggrandising friends, weakening foes, and honouring the good, constitute the dut
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदाऽऽप्तदक्षिणैर्यज्ञैर्यजते श्रद्धयान्वितः ।  
+यदाऽऽप्तदक्षिणैर् यज्ञैर् यजते श्रद्धयान्वितः ।  
 कामद्वेषावनादृत्य स राज्ञो धर्म उच्यते ॥ ३७ ॥
 </details>
 
@@ -1287,8 +1287,8 @@ Conducting thyself thus, thou wilt be able to learn the duties of all orders of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिरूपैः कुले जातैर्दक्षैर्भक्तैर्बहुश्रुतैः ।  
-सर्वा बुद्धीः परीक्षेथास्तापसाश्रमिणामपि ॥ ५० ॥
+अभिरूपैः कुले जातैर् दक्षैर् भक्तैर् बहु-श्रुतैः ।  
+सर्वा बुद्धीः परीक्षेथास्तापसाश्रमिणाम् अपि ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1497,7 +1497,7 @@ Do thou observe the same conduct. Do thou, O great king, adopt this behaviour wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मवृत्तं हि राजानं प्रेत्य चेह च भारत।  
-देवर्षिपितृगन्धर्वाः कीर्तयन्ति महौजसः ॥ ५८ ॥
+देवर्षिपितृ-गन्धर्वाः कीर्तयन्ति महौजसः ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

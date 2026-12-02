@@ -367,7 +367,7 @@ Therefore, O son of Pandu, one cannot go on the world without acting. One should
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रेयमनुमात्रा मे भीमसेन विवक्षिता।  
-नैकान्तसिद्धिर्वक्तव्या शत्रुभिः सह संयुगे ॥ १३ ॥
+नैकान्त-सिद्धिर् वक्तव्या शत्रुभिः सह संयुगे ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -567,7 +567,7 @@ In case of war happening, I will certainly be the driver of Vibhatsu's car, for 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादाशङ्कमानोऽहं वृकोदर मतिं तव।  
+तस्माद् आशङ्कमानो ऽहं वृकोदर मतिं तव।  
 गदतः क्लीबया वाचा तेजस्ते समदीदिपम् ॥ २० ॥
 </details>
 

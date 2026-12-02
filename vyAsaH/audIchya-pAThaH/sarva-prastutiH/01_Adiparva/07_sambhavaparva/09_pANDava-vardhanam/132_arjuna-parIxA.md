@@ -32,7 +32,7 @@ title_full = "132 अर्जुनके द्वारा लक्ष्य
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो धनंजयं द्रोणः स्मयमानोऽभ्यभाषत।  
-त्वयेदानीं प्रहर्तव्यमेतल्लक्ष्यं विलोक्यताम् ॥ १ ॥
+त्वयेदानीं प्रहर्तव्यमेतल्-लक्ष्यं विलोक्यताम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -353,7 +353,7 @@ Contemporaneously with this speech, Vibhatsu (Arjuna) struck the monster within 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्वाक्यसमकालं तु बीभत्सुर्निशितैः शरैः।  
-अवार्यैः पञ्चभिर्ग्राहं मग्नमम्भस्यताडयत् ॥ १४ ॥
+अवार्यैः पञ्चभिर्ग्राहं मग्नम् अम्भस्य् अताडयत् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -446,7 +446,7 @@ The son of Bharadwaja then addressed the illustrious and mighty car-warrior Arju
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च ते मानुषेष्वेतत् प्रयोक्तव्यं कथंचन।  
-जगद् विनिर्दहेदेतदल्पतेजसि पातितम् ॥ १९ ॥
+जगद् विनिर्दहेद् एतद् अल्पतेजसि पातितम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -496,7 +496,7 @@ Thou must not, however, ever use it against any human foe, for if hurled at any 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बाधेतामानुषः शत्रुर्यदि त्वां वीर कश्चन।  
-तद्वधाय प्रयुञ्जीथास्तदस्त्रमिदमाहवे ॥ २१ ॥
+तद्वधाय प्रयुञ्जीथास्तदस्त्रम् इदम् आहवे ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

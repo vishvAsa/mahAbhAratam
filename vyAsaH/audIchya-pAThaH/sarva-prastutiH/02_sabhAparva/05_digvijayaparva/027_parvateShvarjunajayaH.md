@@ -407,7 +407,7 @@ Thence, surrounded by the kings and the peoples he had subjugated, the hero marc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पौरवं युधि निर्जित्य दस्यून् पर्वतवासिनः।  
-गणानुत्सवसंकेतानजयत् सप्त पाण्डवः ॥ १६ ॥
+गणानुत्सव-संकेतानजयत् सप्त पाण्डवः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -667,7 +667,7 @@ Then Falguna, the son of Pandu, taking with him a select force, defeated the Dar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लोहान् परमकाम्बोजानृषिकानुत्तरानपि ।  
+लोहान् परम-काम्बोजानृषिकानुत्तरान् अपि ।  
 सहितांस्तान् महाराज व्यजयत् पाकशासनिः ॥ २५ ॥
 </details>
 
@@ -699,7 +699,7 @@ And, O great king, the son of Indra also subjugated the allied tribes of the Loh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋषिकेष्वपि संग्रामो बभूवातिभयंकरः ।  
-तारकामयसंकाशः परस्त्वृषिकपार्थयोः ॥ २६ ॥
+तारकामयसंकाशः परस्त्वृषिक-पार्थयोः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -754,7 +754,7 @@ And defeating, O king, the Rishikas in the field of battle, Arjuna took from the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मयूरसदृशानन्यानुत्तरानपरानपि ।  
+मयूर-सदृशानन्यानुत्तरानपरान् अपि ।  
 जवनानाशुगांश्चैव करार्थं समुपानयत् ॥ २८ ॥
 </details>
 

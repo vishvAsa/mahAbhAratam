@@ -383,7 +383,7 @@ And the exterminator of the military race possessed of immense strength, bestowe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं वैरमभूत् तस्य क्षत्रियैर्लोकवासिभिः।  
+एवं वैरमभूत् तस्य क्षत्रियैर् लोक-वासिभिः।  
 पृथिवी चापि विजिता रामेणामिततेजसा ॥ १५ ॥
 </details>
 

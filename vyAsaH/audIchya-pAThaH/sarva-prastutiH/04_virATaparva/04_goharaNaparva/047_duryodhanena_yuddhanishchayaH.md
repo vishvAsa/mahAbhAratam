@@ -297,7 +297,7 @@ It may be that some one leader among them, endued with mighty energy, is advanci
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अष्टम्यां पुनरस्माभिरादित्यस्योदयं प्रति ।  
+अष्टम्यां पुनर् अस्माभिर् आदित्यस्योदयं प्रति ।  
 इमा गावो ग्रहीतव्या गते मत्स्ये गवां पदम् ॥ ११ ॥
 </details>
 
@@ -407,7 +407,7 @@ It may be that some one leader among them, endued with mighty energy, is advanci
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्येष राजा मत्स्यानां यदि बीभत्सुरागतः।  
-सर्वैर्योद्धव्यमस्माभिरिति नः समयः कृतः ॥ १५ ॥
+सर्वैर्योद्धव्यमस्माभिर् इति नः समयः कृतः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -560,8 +560,8 @@ Hearing these words of Duryodhana, Karna said, 'Disregarding the preceptor, make
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जानाति हि मतं तेषामतस्त्रासयतीह नः।  
-अर्जुने चास्य सम्प्रीतिमधिकामुपलक्षये ॥ २१ ॥
+जानाति हि मतं तेषामतस् त्रासयतीह नः।  
+अर्जुने चास्य सम्प्रीतिमधिकाम् उपलक्षये ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -740,7 +740,7 @@ All this (on Drona's part), therefore, is due only to either the desire of doing
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आचार्या वै कारुणिकाः प्राज्ञाश्चापापदर्शिनः।  
+आचार्या वै कारुणिकाः प्राज्ञाश् चापाप-दर्शिनः।  
 नैते महाभये प्राप्ते सम्प्रष्टव्याः कथंचन ॥ २८ ॥
 </details>
 
@@ -821,7 +821,7 @@ Performing many wonderful things, in the assembly, it is there that learned men 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परेषां विवरज्ञाने मनुष्यचरितेषु च।  
-हस्त्यश्वरथचर्यासु खरोष्ट्राजाविकर्मणि ॥ ३१ ॥  
+हस्त्य्-अश्वरथ-चर्यासु खरोष्ट्राजाविकर्मणि ॥ ३१ ॥  
 गोधनेषु प्रतोलीषु वरद्वारमुखेषु च।  
 अन्नसंस्कारदोषेषु पण्डितास्तत्र शोभनाः ॥ ३२ ॥
 </details>

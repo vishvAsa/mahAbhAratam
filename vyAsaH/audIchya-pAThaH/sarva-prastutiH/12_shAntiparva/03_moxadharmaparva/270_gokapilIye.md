@@ -97,10 +97,10 @@ People never disregard them.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्पन्नत्यागिनोऽलुब्धाः कृपासूयाविवर्जिताः ।  
+उत्पन्न-त्यागिनो ऽलुब्धाः कृपासूयाविवर्जिताः ।  
 धनानामेष वै पन्थास्तीर्थेषु प्रतिपादनम् ॥ ५ ॥  
 अनाश्रिताः पापकर्म कदाचित् कर्मयोगिनः।  
-मनः संकल्पसंसिद्धा विशुद्धज्ञाननिश्चयाः ॥ ६ ॥
+मनः संकल्पसंसिद्धा विशुद्ध-ज्ञान-निश्चयाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -126,8 +126,8 @@ Brahma is of two kinds, viz., Brahma as represented by sound, and Brahma as Supr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्रुध्यन्तोऽनसूयन्तो निरहङ्कारमत्सराः ।  
-ज्ञाननिष्ठास्त्रिशुक्लाश्च सर्वभूतहिते रताः ॥ ७ ॥
+अक्रुध्यन्तो ऽनसूयन्तो निरहङ्कारमत्सराः ।  
+ज्ञान-निष्ठास् त्रि-शुक्लाश् च सर्वभूतहिते रताः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -258,7 +258,7 @@ Contentment was theirs, and certainty of knowledge. Visible were the rewards of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-य एव प्रथमः कल्पस्तमेवाभ्याचरन् सह।  
+य एव प्रथमः कल्प-स्तमेवाभ्याचरन् सह।  
 तेषां नासीद् विधातव्यं प्रायश्चित्तं कदाचन ॥ १३ ॥
 </details>
 
@@ -330,7 +330,7 @@ Even this is the eternal Sruti heard by us.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यजन्तोऽहरहर्यज्ञैर्निराशीर्बन्धना बुधाः ।  
+यजन्तो ऽहरहर्यज्ञैर् निराशीर् बन्धना बुधाः ।  
 तेषां यज्ञाश्च वेदाश्च कर्माणि च यथागमम् ॥ १६ ॥
 </details>
 
@@ -408,7 +408,7 @@ They also that betake themselves to the forest mode reach the same high end (by 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमानन्त्यमेवासीदिति नः शाश्वती श्रुतिः।  
+सर्वमानन्त्यमेवासीद् इति नः शाश्वती श्रुतिः।  
 तेषामदीनसत्त्वानां दुश्चराचारकर्मणाम् ॥ १९ ॥
 </details>
 
@@ -454,7 +454,7 @@ They too that observe the domestic mode of life attain to the highest end (by du
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अशक्नुवद्भिश्चरितुं किंचिद् धर्मेषु सूक्ष्मताम्।  
-निरापद्धर्म आचारो ह्यप्रमादोऽपराभवः ॥ २१ ॥
+निरापद्धर्म आचारो ह्यप्रमादो ऽपराभवः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -503,7 +503,7 @@ Those Brahmanas are seen to shine in the firmament as luminaries shedding benefi
 गृहमेवाभिसंश्रित्य ततोऽन्ये ब्रह्मचारिणः ।  
 त एते दिवि दृश्यन्ते ज्योतिर्भूता द्विजातयः ॥ २४ ॥  
 नक्षत्राणीव धिष्ण्येषु बहवस्तारकागणाः ।  
-आनन्त्यमुपसम्प्राप्ताः संतोषादिति वैदिकम् ॥ २५ ॥
+आनन्त्यम् उपसम्प्राप्ताः संतोषादिति वैदिकम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -553,7 +553,7 @@ If such men have to come back to the world through the wombs of living creatures
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमेव ब्रह्मचारी शुश्रूषुर्घोरनिश्चयः ।  
+एवमेव ब्रह्मचारी शुश्रूषुर् घोर-निश्चयः ।  
 एवं युक्तो ब्राह्मणः स्यादन्यो ब्राह्मणको भवेत् ॥ २७ ॥
 </details>
 
@@ -579,7 +579,7 @@ Who else would deserve to be called a Brahmana? When acts alone determine who is
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्मैवं पुरुषस्याह शुभं वा यदि वाशुभम्।  
-एवं पक्वकषायाणामानन्त्येन श्रुतेन च ॥ २८ ॥  
+एवं पक्व-कषायाणाम् आनन्त्येन श्रुतेन च ॥ २८ ॥  
 सर्वमानन्त्यमासीद् वै एवं नः शाश्वती श्रुतिः।  
 तेषामपेततृष्णानां निर्णिक्तानां शुभात्मनाम् ॥ २९ ॥
 </details>
@@ -608,7 +608,7 @@ As regards those that have by conquering all evil passions acquired purity of he
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चतुर्थोपनिषद् धर्मः साधारण इति स्मृतिः।  
-संसिद्धैः साध्यते नित्यं ब्राह्मणैर्नियतात्मभिः ॥ ३० ॥
+संसिद्धैः साध्यते नित्यं ब्राह्मणैर् नियतात्मभिः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -627,7 +627,7 @@ As regards those that have by conquering all evil passions acquired purity of he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संतोषमूलस्त्यागात्मा ज्ञानाधिष्ठानमुच्यते ।  
+संतोष-मूलस्त्यागात्मा ज्ञानाधिष्ठानमुच्यते ।  
 अपवर्गमतिर्नित्यो यतिधर्मः सनातनः ॥ ३१ ॥
 </details>
 
@@ -689,7 +689,7 @@ Renunciation, in which is that knowledge which leads to Emancipation, and which 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये भुञ्जते ये ददते यजन्तेऽधीयते च ये।  
-मात्राभिरुपलब्धाभिर्ये वा त्यागं समाश्रिताः ॥ ३३ ॥  
+मात्राभिर् उपलब्धाभिर्ये वा त्यागं समाश्रिताः ॥ ३३ ॥  
 एतेषां प्रेत्यभावे तु कतमः स्वर्गजित्तमः।  
 एतदाचक्ष्व मे ब्रह्मन् यथातत्त्वेन पृच्छतः ॥ ३४ ॥
 </details>
@@ -871,7 +871,7 @@ No difference, therefore, is observable between them in respect of either their 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेदांश्च वेदितव्यं च विदित्वा च यथास्थितिम्।  
-एवं वेदविदित्याहुरतोऽन्यो वातरेचकः ॥ ४२ ॥
+एवं वेद-विदित्याहुरतो ऽन्यो वातरेचकः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

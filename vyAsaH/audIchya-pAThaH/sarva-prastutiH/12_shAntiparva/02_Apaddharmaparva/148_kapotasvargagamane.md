@@ -105,7 +105,7 @@ Widows, even if mothers of many children, are still miserable! Bereft of her hus
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वचनैर्मधुरैः स्निग्धैरसंक्लिष्टमनोहरैः ।  
+वचनैर्मधुरैः स्निग्धैर् असंक्लिष्टमनोहरैः ।  
 कन्दरेषु च शैलानां नदीनां निर्झरेषु च ॥ ४ ॥  
 द्रुमाग्रेषु च रम्येषु रमिताहं त्वया सह।  
 आकाशगमने चैव विहृताहं त्वया सुखम् ॥ ५ ॥
@@ -268,7 +268,7 @@ Filled with sorrow and indulging in such piteous lamentations, the she-pigeon, d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततश्चित्राङ्गदधरं भर्तारं सान्वपश्यत ॥ १० ॥  
+ततश्-चित्राङ्गद-धरं भर्तारं सान्वपश्यत ॥ १० ॥  
 विमानस्थं सुकृतिभिः पूज्यमानं महात्मभिः।
 </details>
 
@@ -299,8 +299,8 @@ She then beheld her (deceased) husband adorned with bracelets, seated on a (cele
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रमाल्याम्बरधरं सर्वाभरणभूषितम् ॥ ११ ॥  
-विमानशतकोटीभिरावृतं पुण्यकर्मभिः ।
+चित्रमाल्याम्बर-धरं सर्वाभरणभूषितम् ॥ ११ ॥  
+विमानशत-कोटीभिर् आवृतं पुण्यकर्मभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -53,7 +53,7 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 निदर्शनं परं लोके सज्जानाचरिते सदा ॥ १ ॥
 </details>
 
@@ -120,7 +120,7 @@ I heard it in the hermitage of Rama, the son of Jamadagni, recited by many forem
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वने महति कस्मिंश्चिदमनुष्यनिषेविते ।  
+वने महति कस्मिंश्चिदमनुष्य-निषेविते ।  
 ऋषिर्मूलफलाहारो नियतो नियतेन्द्रियः ॥ ३ ॥
 </details>
 
@@ -266,7 +266,7 @@ Weak and emaciated with fasts, he subsisted upon fruit and roots and water, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भक्तोऽनुरक्तः सततमुपवासकृशोऽबलः ।  
+भक्तोऽनुरक्तः सततम् उपवासकृशो ऽबलः ।  
 फलमूलोदकाहारः शान्तः शिष्टाकृतिर्यथा ॥ ९ ॥
 </details>
 
@@ -286,7 +286,7 @@ Weak and emaciated with fasts, he subsisted upon fruit and roots and water, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यर्षेरुपविष्टस्य पादमूले महामते ।  
+तस्यर्षेर् उपविष्टस्य पादमूले महामते ।  
 मनुष्यवद्गतो भावो स्नेहबद्धोऽभवद् भृशम् ॥ १० ॥
 </details>
 
@@ -322,8 +322,8 @@ Lying at the feet of that high-souled Rishi as the latter sat, the dog, with a h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभ्ययान्महावीर्यो द्वीपी क्षतजभोजनः ।  
-स्वार्थमत्यन्तसंतुष्टः क्रूरकाल इवान्तकः ॥ ११ ॥
+ततो ऽभ्ययान् महावीर्यो द्वीपी क्षतजभोजनः ।  
+स्वार्थम् अत्यन्त-संतुष्टः क्रूरकाल इवान्तकः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -347,8 +347,8 @@ Lying at the feet of that high-souled Rishi as the latter sat, the dog, with a h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लेलिह्यमानस्तृषितः पुच्छास्फोटनतत्परः ।  
-व्यादितास्यः क्षुधाभुग्नः प्रार्थयानस्तदामिषम् ॥ १२ ॥
+लेलिह्यमानस्तृषितः पुच्छा-स्फोटन-तत्परः ।  
+व्यादितास्यः क्षुधाभुग्नः प्रार्थयानस् तद् आमिषम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -398,7 +398,7 @@ Licking the corners of his mouth With the tongue, and lashing his tail furiously
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वशत्रुर्भगवन्नेष द्वीपी मां हन्तुमिच्छति।  
+श्वशत्रुर् भगवन्नेष द्वीपी मां हन्तुमिच्छति।  
 त्वत्प्रसादाद् भयं न स्यादस्मान्मम महामुने ॥ १४ ॥  
 तथा कुरु महाबाहो सर्वज्ञस्त्वं न संशयः।
 </details>
@@ -432,7 +432,7 @@ It wishes to slay me.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मुनिस्तस्य विज्ञाय भावज्ञो भयकारणम्।  
-रुतज्ञः सर्वसत्त्वानां तमैश्वर्यसमन्वितः ॥ १५ ॥
+रुतज्ञः सर्वसत्त्वानां तमैश्वर्य-समन्वितः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -558,7 +558,7 @@ Meanwhile, the leopard, seeing before him an animal of his own species, immediat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभ्ययान्महारौद्रो व्यादितास्यः क्षुधान्वितः ।  
+ततो ऽभ्ययान् महारौद्रो व्यादितास्यः क्षुधान्वितः ।  
 द्वीपिनं लेलिहद्वक्रो व्याघ्रो रुधिरलालसः ॥ १९ ॥
 </details>
 

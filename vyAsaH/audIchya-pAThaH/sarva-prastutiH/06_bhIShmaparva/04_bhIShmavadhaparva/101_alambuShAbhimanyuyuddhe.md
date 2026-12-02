@@ -97,7 +97,7 @@ Sanjaya said, "I will presently describe to thee, O sire, the awful battle that 
 यथाभूद् राक्षसेन्द्रस्य सौभद्रस्य च मारिष ॥ ५ ॥  
 अर्जुनश्च यथा संख्ये भीमसेनश्च पाण्डवः।  
 नकुलः सहदेवश्च रणे चक्रुः पराक्रमम् ॥ ६ ॥  
-तथैव तावकाः सर्वे भीष्मद्रोणपुरःसराः।  
+तथैव तावकाः सर्वे भीष्मद्रोण-पुरःसराः।  
 अद्भुतानि विचित्राणि चक्रुः कर्माण्यभीतवत् ॥ ७ ॥
 </details>
 
@@ -422,7 +422,7 @@ Bearing those shafts of golden wings on his body, that mighty prince of Rakshasa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः क्रुद्धो महाराज आर्ष्यशृङ्गिरमर्षणः ॥ १८ ॥  
+ततः क्रुद्धो महाराज आर्ष्यशृङ्गिर् अमर्षणः ॥ १८ ॥  
 महेन्द्रप्रतिमं कार्ष्णिं छादयामास पत्रिभिः।
 </details>
 
@@ -599,7 +599,7 @@ The son of Subhadra then, in that battle, with his straight shafts, obliged the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्युश्च तद् दृष्ट्‌वा घोररूपं महत्तमः ॥ २४ ॥  
-प्रादुश्चक्रेऽस्त्रमत्युग्रं भास्करं कुरुनन्दनः ।  
+प्रादुश् चक्रे ऽस्त्रमत्युग्रं भास्करं कुरुनन्दनः ।  
 ततः प्रकाशमभवज्जगत् सर्वं महीपते ॥ २५ ॥
 </details>
 
@@ -669,7 +669,7 @@ And thus he neutralised the illusion of that wicked Rakshasa.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बह्वीस्तथान्या मायाश्च प्रयुक्तास्तेन रक्षसा ॥ २७ ॥  
-सर्वास्त्रविदमेयात्मा वारयामास फाल्गुनिः ।
+सर्वास्त्र-विदमेयात्मा वारयामास फाल्गुनिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -810,7 +810,7 @@ Then many mighty car-warriors of the Dhartarashtra army, standing in a ring roun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तेषां रथिनां वीरः पितुस्तुल्यपराक्रमः।  
+स तेषां रथिनां वीरः पितुस्तुल्य-पराक्रमः।  
 सदृशो वासुदेवस्य विक्रमेण बलेन च ॥ ३३ ॥  
 उभयोः सदृशं कर्म स पितुर्मातुलस्य च।  
 रणे बहुविधं चक्रे सर्वशस्त्रभृतां वरः ॥ ३४ ॥
@@ -840,7 +840,7 @@ That hero then, who resembled his sire in prowess and who was equal to Vasudeva 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो धनंजयो वीरो विनिघ्नंस्तव सैनिकान्।  
-आससाद रणे भीष्मं अत्रप्रेप्सुरमर्षणः ॥ ३५ ॥
+आससाद रणे भीष्मं अत्र प्रेप्सुर-मर्षणः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -971,7 +971,7 @@ Then Saradwat's son (Kripa), O king, pierced Arjuna who was staying in front of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्युद्‌गम्याथ विव्याध सात्यकिस्तं शितैः शरैः।  
-पाण्डवप्रियकामार्थं शार्दूल इव कुञ्जरम् ॥ ४० ॥
+पाण्डव-प्रिय-कामार्थं शार्दूल इव कुञ्जरम् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -996,7 +996,7 @@ Thereupon, like a tiger attacking an elephant, Satyaki, approaching Kripa, pierc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गौतमोऽपि त्वरायुक्तो माधवं नवभिः शरैः।  
-हृदि विव्याध संक्रुद्धः कङ्कपत्रपरिच्छदैः ॥ ४१ ॥
+हृदि विव्याध संक्रुद्धः कङ्क-पत्र-परिच्छदैः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1227,7 +1227,7 @@ Thereupon that foremost of car-warriors, viz., Sini's grandson, abandoning Gauta
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुनश्चैनं शरैर्घोरैश्छादयामास भारत ।  
+पुनश्चैनं शरैर्घोरैश्छादयाम् आस भारत ।  
 निदाघान्ते महाराज यथा मेघो दिवाकरम् ॥ ५१ ॥
 </details>
 

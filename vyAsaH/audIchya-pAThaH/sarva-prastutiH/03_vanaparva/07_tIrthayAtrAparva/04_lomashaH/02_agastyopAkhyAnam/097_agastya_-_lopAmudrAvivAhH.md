@@ -224,7 +224,7 @@ And at these words of his daughter, O monarch, the king gave away Lopamudra unto
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सा दर्शनीयानि महार्हाणि तनूनि च।  
-समुत्ससर्ज रम्भोरुर्वसनान्यायतेक्षणा ॥ ९ ॥  
+समुत्ससर्ज रम्भोरुर् वसना-न्यायतेक्षणा ॥ ९ ॥  
 ततश्चीराणि जग्राह वल्कलान्यजिनानि च।  
 समानव्रतचर्या च बभूवायतलोचना ॥ १० ॥
 </details>

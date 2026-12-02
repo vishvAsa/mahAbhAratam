@@ -149,7 +149,7 @@ And there, O king, the adorable god sports with the wild and playful followers o
 
 श्रिया ज्वलन् दृश्यते वै बालादित्यसमद्युतिः।  
 न रूपं शक्यते तस्य संस्थानं वा कदाचन ॥ ८ ॥  
-निर्देष्टुं प्राणिभिः कैश्चित् प्राकृतैर्मांसलोचनैः।
+निर्देष्टुं प्राणिभिः कैश्चित् प्राकृतैर् मांस-लोचनैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -469,7 +469,7 @@ And thus, O prince, making thy submission to that high-souled Mahadeva of great 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (विरोचमानं वपुषा दिव्याभरणभूषितम् ।  
-अनाद्यन्तमजं शम्भुं सर्वव्यापिनमीश्वरम् ॥  
+अनाद्यन्तमजं शम्भुं सर्व-व्यापिनम् ईश्वरम् ॥  
 निस्त्रैगुण्यं निरुद्वेगं निर्मलं निधिमोजसाम्।  
 प्रणम्य प्राञ्जलिः शर्वं प्रयामि शरणं हरम्॥
 </details>
@@ -492,7 +492,7 @@ And thus, O prince, making thy submission to that high-souled Mahadeva of great 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्मान्यं निश्चलं नित्यमकारणमलेपनम् ।  
+सम्मान्यं निश्चलं नित्यम् अकारणम् अलेपनम् ।  
 अध्यात्मवेदमासाद्य प्रयामि शरणं मुहुः॥
 </details>
 
@@ -512,8 +512,8 @@ And thus, O prince, making thy submission to that high-souled Mahadeva of great 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्य नित्यं विदुः स्थानं मोक्षमध्यात्मचिन्तकाः।  
-योगिनस्तत्त्वमार्गस्थाः कैवल्यं पदमक्षरम् ॥  
+यस्य नित्यं विदुः स्थानं मोक्ष-मध्यात्म-चिन्तकाः।  
+योगिनस् तत्त्व–मार्गस्थाः कैवल्यं पदमक्षरम् ॥  
 यं विदुः सङ्गनिर्मुक्ताः सामान्यं समदर्शिनः।  
 तं प्रपद्ये जगद्योनिमयोनिं निर्गुणात्मकम्॥
 </details>
@@ -579,7 +579,7 @@ And thus, O prince, making thy submission to that high-souled Mahadeva of great 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं कृत्वा नमस्तस्मै महादेवाय रंहसे।  
-महात्मने क्षितिपते तत्सुवर्णमवाप्स्यसि ॥ ३३ ॥
+महात्मने क्षितिपते तत्-सुवर्णम् अवाप्स्यसि ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -625,7 +625,7 @@ And the men who go there thus, succeed in obtaining the gold.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णमाहरिष्यन्तस्तत्र गच्छन्तु ते नराः।  
+सुवर्णम् आहरिष्यन्तस्तत्र गच्छन्तु ते नराः।  
 इत्युक्तः स वचस्तेन चक्रे कारन्धमात्मजः ॥ ३४ ॥
 </details>
 

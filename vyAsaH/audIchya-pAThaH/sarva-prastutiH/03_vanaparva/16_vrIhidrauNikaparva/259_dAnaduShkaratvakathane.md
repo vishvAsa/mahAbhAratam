@@ -55,7 +55,7 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 फलमूलाशनास्ते हि सुखार्हां दुःखमुत्तमम्।  
-प्राप्तकालमनुध्यान्तः सेहिरे वरपूरुषाः ॥ २ ॥
+प्राप्त-कालम् अनुध्यान्तः सेहिरे वरपूरुषाः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -95,7 +95,7 @@ And although deserving of happiness, those foremost of men, brooding over their 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिरस्तु राजर्षिरात्मकर्मापराधजम् ।  
+युधिष्ठिरस्तु राजर्षिरात्म-कर्मापराध-जम् ।  
 चिन्तयन् स महाबाहुर्भातॄणां दुःखमुत्तमम् ॥ ३ ॥
 </details>
 
@@ -127,7 +127,7 @@ And that royal sage, the mighty-armed Yudhishthira, reflecting that the extremit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न सुष्वाप सुखं राजा हृदि शल्यैरिवार्पितैः।  
-दौरात्म्यमनुपश्यंस्तत् काले द्यूतोद्‌भवस्य हि ॥ ४ ॥  
+दौरात्म्यम् अनुपश्यंस् तत् काले द्यूतोद्‌भवस्य हि ॥ ४ ॥  
 संस्मरन् परुषा वाचः सूतपुत्रस्य पाण्डवः।  
 निःश्वासपरमो दीनो बिभ्रत् कोपविषं महत् ॥ ५ ॥
 </details>
@@ -162,7 +162,7 @@ And remembering the harsh words of the Suta's son, the Pandava, repressing the v
 
 अर्जुनों यमजौ चोभौ द्रौपदी च यशस्विनी।  
 स च भीमो महातेजाः सर्वेषामुत्तमो बली ॥ ६ ॥  
-युधिष्ठिरमुदीक्षन्तः सेहुर्दुःखमनुत्तमम् ।
+युधिष्ठिरम् उदीक्षन्तः सेहुर् दुःखम् अनुत्तमम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -194,7 +194,7 @@ And Arjuna and both the twins and the illustrious Draupadi, and the mighty Bhima
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवशिष्टमल्पकालं मन्वानाः पुरुषर्षभाः ॥ ७ ॥  
-वपुरन्यदिवाकार्षुरुत्साहामर्षचेष्टितैः ।
+वपुरन्यदि-वाकार्षुरुत्साहामर्ष-चेष्टितैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ And thinking that a short time only remained (of their exile), those bulls among
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमासीनमुपासीनः शुश्रूषुर्नियतेन्द्रियः ॥ १० ॥  
+तमासीनमुपासीनः शुश्रूषुर् नियतेन्द्रियः ॥ १० ॥  
 तोषयन् प्रणिपातेन व्यासं पाण्डवनन्दनः।
 </details>
 
@@ -298,7 +298,7 @@ And having gratified Vyasa by bowing down unto him, Pandu's son of subdued sense
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानवेक्ष्य कृशान् पौत्रान् वने वन्येन जीवतः ॥ ११ ॥  
-महर्षिरनुकम्पार्थमब्रवीद् बाष्पगद्‌गदम् ।
+महर्षिर् अनुकम्पार्थम् अब्रवीद् बाष्पगद्‌गदम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -468,8 +468,8 @@ Do thou know, O Bharata, that there is nothing that asceticism cannot achieve.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्यमार्जवमक्रोधः संविभागो दमः शमः ॥ १७ ॥  
-अनसूयाविहिंसा च शौचमिन्द्रियसंयमः ।  
+सत्य-मार्जवम् अक्रोधः संविभागो दमः शमः ॥ १७ ॥  
+अनसूयाविहिंसा च शौचम् इन्द्रिय-संयमः ।  
 पावनानि महाराज नराणां पुण्यकर्मणाम् ॥ १८ ॥
 </details>
 
@@ -498,7 +498,7 @@ Do thou know, O Bharata, that there is nothing that asceticism cannot achieve.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्मरुचयो मूढास्तिर्यग्गतिपरायणाः ।  
+अधर्मरुचयो मूढास् तिर् यग्-गति-परायणाः ।  
 कृच्छ्रां योनिमनुप्राप्ता न सुखं विन्दते जनाः ॥ १९ ॥
 </details>
 
@@ -573,7 +573,7 @@ Foolish persons addicted to vice and bestial ways, attain to brutish births in a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्यवादी लभेतायुरनायासमथार्जवम् ।  
+सत्यवादी लभेतायुर् अनायासमथार्जवम् ।  
 अक्रोधनोऽनसूयश्च निर्वृतिं लभते पराम् ॥ २२ ॥
 </details>
 
@@ -941,8 +941,8 @@ It hath been declared, O Yudhishthira, that by bestowing, in a pure spirit, even
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
-व्रीहिद्रोणपरित्यागाद् यत् फलं प्राप मुद्‌गलः ॥ ३५ ॥
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
+व्रीहिद्रोण-परित्यागाद् यत् फलं प्राप मुद्‌गलः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

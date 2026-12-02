@@ -215,7 +215,7 @@ Foot-soldiers in that dreadful battle, throwing aside their weapons, and without
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् बलं प्रद्रुतं दृष्ट्‌वा पुत्रो दुर्योधनस्तव।  
-पुरस्कृत्य रणे भीष्मं सर्वसैन्यपुरस्कृतः ॥ ९ ॥  
+पुरस्कृत्य रणे भीष्मं सर्व-सैन्य-पुरस्-कृतः ॥ ९ ॥  
 सर्वोद्योगेन महता धनंजयमुपाद्रवत् ।  
 त्रिगर्ताधिपतेरर्थे जीवितस्य विशाम्पते ॥ १० ॥
 </details>
@@ -907,7 +907,7 @@ Thereupon that fierce dart, unable to reach him of the Vrishni race, fell down o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 छित्त्वा शक्तिं तु गाङ्गेयः सात्यकिं नवभिः शरैः।  
-आजघानोरसि क्रुद्धः प्रहसञ्छत्रुकर्शनः ॥ ३६ ॥
+आजघानोरसि क्रुद्धः प्रहसञ्छत्रु-कर्शनः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

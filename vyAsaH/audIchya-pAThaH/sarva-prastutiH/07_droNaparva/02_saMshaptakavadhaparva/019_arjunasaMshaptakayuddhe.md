@@ -128,7 +128,7 @@ Hearing these words, the invincible Krishna smiled, and gladdening him with ausp
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स रथो भ्राजतेऽत्यर्थमुह्यमानो रणे तदा।  
+स रथो भ्राजते ऽत्यर्थमुह्यमानो रणे तदा।  
 उह्यमानमिवाकाशे विमानं पाण्डुरैर्हयैः ॥ ५ ॥
 </details>
 
@@ -179,7 +179,7 @@ And like Sakra's car, O king, in the battle between the gods and the Asuras in d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ नारायणाः क्रुद्धा विविधायुधपाणयः।  
-छादयन्तः शरव्रातैः परिवव्रुर्धनंजयम् ॥ ७ ॥
+छादयन्तः शरव्रातैः परिवव्रुर्धनं-जयम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -290,7 +290,7 @@ Causing wrinkles to form themselves on his brow, sure indications of wrath, the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथास्त्रमरिसंघघ्नं त्वाष्ट्रमभ्यस्यदर्जुनः ।  
+अथास्त्रम् अरि-संघ-घ्नं त्वाष्ट्रमभ्यस्यद् अर्जुनः ।  
 ततो रूपसहस्राणि प्रादुरासन् पृथक् पृथक् ॥ ११ ॥
 </details>
 
@@ -321,7 +321,7 @@ Thereupon, thousands of separate forms started into existence there (of Arjuna h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मनः प्रतिरूपैस्तैर्नानारूपैर्विमोहिताः ।  
+आत्मनः प्रतिरूपैस्तैर्नाना-रूपैर् विमोहिताः ।  
 अन्योन्येनार्जुनं मत्वा स्वमात्मानं च जघ्निरे ॥ १२ ॥
 </details>
 
@@ -422,7 +422,7 @@ Consuming those thousands of arrows shot by them, that (mighty) weapon despatche
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ प्रहस्य बीभत्सुर्ललित्थान् मालवानपि।  
-मावेल्लकांस्त्रिगर्तांश्च यौधेयांश्चार्दयच्छरैः ॥ १६ ॥
+मावेल्लकांस् त्रि-गर्तांश् च यौधेयांश् चार्दयच् छरैः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -502,7 +502,7 @@ Overwhelmed with those terrible showers of arrows, neither Arjuna, nor his car, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते लब्धलक्षत्वादन्योन्यमभिचुक्रुशुः ।  
+ततस्ते लब्ध-लक्षत्वाद् अन्योन्यम् अभिचुक्रुशुः ।  
 हतौ कृष्णाविति प्रीत्या वासांस्यादुधुवुस्तदा ॥ १९ ॥
 </details>
 
@@ -522,8 +522,8 @@ Overwhelmed with those terrible showers of arrows, neither Arjuna, nor his car, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भेरीमृदङ्गशङ्खांश्च दध्मुर्वीराः सहस्रशः ।  
-सिंहनादरवांश्चोग्रांश्चक्रिरे तत्र मारिष ॥ २० ॥
+भेरी-मृद्-अङ्ग-शङ्खांश् च दध्मुर्वीराः सहस्रशः ।  
+सिंहनाद-रवांश् चोग्रांश् चक्रिरे तत्र मारिष ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -547,7 +547,7 @@ And regarding the two Krishnas as already slain, they joyously waved their garme
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रसिष्विदे कृष्णः खिन्नश्चार्जुनमब्रवीत्।  
+ततः प्रसिष्विदे कृष्णः खिन्नश् चार्जुनम् अब्रवीत्।  
 क्वासि पार्थ न पश्ये त्वां कच्चिज्जीवसि शत्रुहन् ॥ २१ ॥
 </details>
 
@@ -675,7 +675,7 @@ Then Dhananjaya, having afflicted them thus, with great speed struck hundreds an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिरांसि भल्लैरहरद् बाहूनपि च सायुधान्।  
-हस्तिहस्तोपमांश्चोरून् शरैरुर्व्यामपातयत् ॥ २६ ॥
+हस्ति-हस्तोपमांश्चोरून् शरैरुर्व्यामपातयत् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -705,8 +705,8 @@ And some were wounded on their backs, arms and eyes.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पृष्ठच्छिन्नान्‌ विचरणान् बाहुपार्श्वेक्षणाकुलान् ।  
-नानाङ्गावयवैर्हीनांश्चकारारीन् धनंजयः ॥ २७ ॥
+पृष्ठच्छिन्नान्‌ विचरणान् बाहु-पार्श्वेक्षणा-कुलान् ।  
+नानाङ्गावयवैर् हीनांश् चकारारीन् धनंजयः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -731,7 +731,7 @@ And thus Dhananjaya deprived his foes of diverse limbs, and cars decked and equi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गन्धर्वनगराकारान् विधिवत्कल्पितान् रथान् ।  
-शरैर्विशकलीकुर्वंश्चक्रे व्यश्वरथद्विपान् ॥ २८ ॥
+शरैर् विशकली-कुर्वंश्चक्रे व्यश्वरथद्विपान् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -805,7 +805,7 @@ And elephants with excellent weapons, banners, hooks, and standards fell down li
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चामरापीडकवचाः स्रस्तान्त्रनयनास्तथा ।  
+चामरापीडकवचाः स्रस् तान्त्र-नयनास् तथा ।  
 सारोहास्तुरगाः पेतुः पार्थबाणहताः क्षितौ ॥ ३१ ॥
 </details>
 
@@ -830,8 +830,8 @@ Graced with tails, looking like those of the yak, and covered with coats of mail
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विप्रविद्धासिनखराश्छिन्नवर्मर्ष्टिशक्तयः ।  
-पत्तयश्छिन्नवर्माणः कृपणाः शेरते हताः ॥ ३२ ॥
+विप्रविद्धासिनख-राश्छिन्नवर्मर्ष्टिशक्तयः ।  
+पत्तयश् छिन्न-वर्माणः कृपणाः शेरते हताः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -850,8 +850,8 @@ Graced with tails, looking like those of the yak, and covered with coats of mail
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैर्हतैर्हन्यमानैश्च पतद्भिः पतितैरपि ।  
-भ्रमद्भिर्निष्टनद्भिश्च क्रूरमायोधनं बभौ ॥ ३३ ॥
+तैर्हतैर् हन्यमानैश् च पतद्भिः पतितैरपि ।  
+भ्रमद्भिर्निष्टनद्भिश् च क्रूरमायोधनं बभौ ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -996,7 +996,7 @@ While slaughtered by Partha thus, those warriors, with their steeds and cars and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं प्रत्यगृह्णंस्त्वरिता व्यूढानीकाः प्रहारिणः।  
+तं प्रत्यगृह्णन्स् त्वरिता व्यूढानीकाः प्रहारिणः।  
 युधिष्ठिरं परीप्सन्तस्तदासीत् तुमुलं महत् ॥ ३९ ॥
 </details>
 

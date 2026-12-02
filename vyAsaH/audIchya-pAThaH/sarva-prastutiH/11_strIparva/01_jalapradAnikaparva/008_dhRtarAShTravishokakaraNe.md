@@ -231,7 +231,7 @@ Hearing these words of his, the puissant Vyasa thus spoke unto his son afflicted
 
 तथैवाहं करिष्यामि अद्यैव द्विजसत्तम।  
 इत्युक्त्वा तु महात्मानं पितरं ब्रह्मवित्तमम् ॥ १० ॥  
-धृतराष्ट्रोऽभवन्मूढः स शोकं परमं गतः।  
+धृतराष्ट्रो ऽभवन् मूढः स शोकं परमं गतः।  
 अभूच्च तूष्णीं राजासौ ध्यायमानो महीपते ॥ ११ ॥
 </details>
 
@@ -513,7 +513,7 @@ Once before, without any fatigue, I repaired very quickly to the court of Indra.
 
 नारदप्रमुखाश्चापि सर्वे देवर्षयोऽनघ ।  
 तत्र चापि मया दृष्टा पृथिवी पृथिवीपते ॥ २२ ॥  
-कार्यार्थमुपसम्प्राप्ता देवतानां समीपतः ।
+कार्यार्थम् उपसम्प्राप्ता देवतानां समीपतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -581,7 +581,7 @@ Approaching the gods, she said, "That which ye all should do for me hath, ye ble
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यास्तद् वचनं श्रुत्वा विष्णुर्लोकनमस्कृतः।  
+तस्यास्तद् वचनं श्रुत्वा विष्णुर् लोक-नमस्-कृतः।  
 उवाच वाक्यं प्रहसन् पृथिवीं देवसंसदि ॥ २५ ॥  
 धृतराष्ट्रस्य पुत्राणां यस्तु ज्येष्ठः शतस्य वै।  
 दुर्योधन इति ख्यातः स ते कार्यं करिष्यति ॥ २६ ॥  
@@ -1054,7 +1054,7 @@ If king Yudhishthira learns that thou art burning with grief and losing thy sens
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृपालुर्नित्यशो वीरस्तिर्यग्योनिगतेष्वपि ।  
+कृपालुर्नित्यशो वीरस्तिर् यग्-योनिगतेष्व् अपि ।  
 स कथं त्वयि राजेन्द्र कृपां नैव करिष्यति ॥ ४६ ॥
 </details>
 
@@ -1079,7 +1079,7 @@ He is always compassionate and possessed of wisdom. His kindness extends even to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मम चैव नियोगेन विधेश्चाप्यनिवर्तनात्।  
+मम चैव नियोगेन विधेश् चाप्य् अनिवर्तनात्।  
 पाण्डवानां च कारुण्यात् प्राणान् धारय भारत ॥ ४७ ॥
 </details>
 

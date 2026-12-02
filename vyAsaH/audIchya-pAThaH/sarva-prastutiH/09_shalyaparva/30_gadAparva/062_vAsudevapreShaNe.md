@@ -85,7 +85,7 @@ The great bowman Yuyutsu followed them, as also Satyaki, and Dhrishtadyumna, and
 ततस्ते प्राविशन् पार्था हतत्विट्‌कं हतेश्वरम्।  
 दुर्योधनस्य शिबिरं रङ्गवद्विसृते जने ॥ ४ ॥  
 गतोत्सवं पुरमिव हृतनागमिव ह्रदम्।  
-स्त्रीवर्षवरभूयिष्ठं वृद्धामात्यैरधिष्ठितम् ॥ ५ ॥
+स्त्री-वर्ष-वर-भूयिष्ठं वृद्धा-मात्यैर् अधिष्ठितम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -166,11 +166,11 @@ Arrived at the pavilion of the Kuru king, the Pandavas, those foremost of car-wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गाण्डीवधन्वानमभ्यभाषत केशवः ।  
+ततो गाण्डीव-धन्वानमभ्यभाषत केशवः ।  
 स्थितः प्रियहिते नित्यमतीव भरतर्षभ ॥ ८ ॥  
 अवरोपय गाण्डीवमक्षयौ च महेषुधी।  
 अथाहमवरोक्ष्यामि पश्चाद् भरतसत्तम ॥ ९ ॥  
-स्वयं चैवावरोह त्वमेतच्छ्रेयस्तवानघ ।
+स्वयं चैवावरोह त्वम् एतच्छ्रेयस् तवानघ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ Pandu's brave son Dhananjaya did as he was directed. The intelligent Krishna, ab
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स दग्धो द्रोणकर्णाभ्यां दिव्यैरस्त्रैर्महारथः।  
+स दग्धो द्रोणकर्णाभ्यां दिव्यैर् अस्त्रैर् महारथः।  
 अथादीप्तोऽग्निना ह्याशु प्रजज्वाल महीपते ॥ १३ ॥
 </details>
 
@@ -307,10 +307,10 @@ Pandu's brave son Dhananjaya did as he was directed. The intelligent Krishna, ab
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं तथा भस्मभूतं तु दृष्ट्वा पाण्डुसुताः प्रभो।  
-अभवन् विस्मिता राजन्नर्जुनश्चेदमब्रवीत् ॥ १५ ॥  
+अभवन् विस्मिता राजन्नर्जुनश् चेदम् अब्रवीत् ॥ १५ ॥  
 कृताञ्जलिः सप्रणयं प्रणिपत्याभिवाद्य ह।  
 गोविन्द कस्माद् भगवन् रथो दग्धोऽयमग्निना ॥ १६ ॥  
-किमेतन्महदाश्चर्यमभवद् यदुनन्दन ।  
+किमेतन्महद्-आश्चर्यमभवद् यदुनन्दन ।  
 तन्मे ब्रूहि महाबाहो श्रोतव्यं यदि मन्यसे ॥ १७ ॥
 </details>
 
@@ -344,7 +344,7 @@ Beholding the vehicle thus reduced to ashes, O lord, the sons of Pandu became fi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्त्रैर्बहुविधैर्दग्धः पूर्वमेवायमर्जुन ।  
+अस्त्रैर् बहु-विधैर् दग्धः पूर्वमेवायमर्जुन ।  
 मदधिष्ठितत्वात् समरे न विशीर्णः परंतप ॥ १८ ॥
 </details>
 
@@ -441,7 +441,7 @@ Then, with a little pride, that slayer of foes, the divine Keshava, embracing ki
 दिष्ट्‌या जयसि कौन्तेय दिष्ट्‌या ते शत्रवो जिताः।  
 दिष्ट्‌या गाण्डीवधन्वा च भीमसेनश्च पाण्डवः ॥ २१ ॥  
 त्वं चापि कुशली राजन् माद्रीपुत्रौ च पाण्डवौ।  
-मुक्ता वीरक्षयादस्मात् संग्रामान्निहतद्विषः ॥ २२ ॥
+मुक्ता वीरक्षयादस्मात् संग्रामान्निह तद् विषः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -519,7 +519,7 @@ After I had arrived at Upaplavya, thyself, approaching me, with the wielder of g
 तव चैव ब्रुवाणस्य तथेत्येवाहमब्रुवम् ॥ २५ ॥  
 स सव्यसाची गुप्तस्ते विजयी च जनेश्वर।  
 भ्रातृभिः सह राजेन्द्र शूरः सत्यपराक्रमः ॥ २६ ॥  
-मुक्तो वीरक्षयादस्मात् संग्रामाल्लोमहर्षणात् ।
+मुक्तो वीरक्षयादस्मात् संग्रामाल्-लोमहर्षणात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -589,7 +589,7 @@ Thus addressed by Krishna, King Yudhishthira the just, with hair standing on end
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रमुक्तं द्रोणकर्णाभ्यां ब्रह्मास्त्रमरिमर्दन ॥ २८ ॥  
+प्रमुक्तं द्रोणकर्णाभ्यां ब्रह्मास्त्र-मरिमर्दन ॥ २८ ॥  
 कस्त्वदन्यः सहेत् साक्षादपि वज्री पुरंदरः।
 </details>
 
@@ -683,7 +683,7 @@ Similarly, it was through thy grace, O mighty-armed one, that I myself, with my 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपप्लव्ये महर्षिर्मे कृष्णद्वैपायनोऽब्रवीत् ॥ ३१ ॥  
+उपप्लव्ये महर्षिर्मे कृष्ण-द्वैपायनो ऽब्रवीत् ॥ ३१ ॥  
 यतो धर्मस्ततः कृष्णो यतः कृष्णस्ततो जयः।
 </details>
 
@@ -715,7 +715,7 @@ At Upaplavya, the great rishi Krishna-Dvaipayana told me that thither is Krishna
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवमुक्ते ते वीराः शिबिरं तव भारत ॥ ३२ ॥  
-प्रविश्य प्रत्यपद्यन्त कोशरत्नर्धिसंचयान् ।
+प्रविश्य प्रत्यपद्यन्त कोशरत्नर्धि-संचयान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -900,7 +900,7 @@ Arrived on the banks of the sacred stream Oghavati, O king, the Pandavas, reft o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिरस्ततो राजा प्राप्तकालमचिन्तयत् ।  
+युधिष्ठिरस्ततो राजा प्राप्त-कालम् अचिन्तयत् ।  
 तत्र ते गमनं प्राप्तं रोचते तव माधव ॥ ४० ॥  
 गान्धार्याः क्रोधदीप्तायाः प्रशमार्थमरिंदम ।
 </details>
@@ -968,7 +968,7 @@ They despatched Keshava of Yadu's race to Hastinapura.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सम्प्रेषयामासुर्यादवं नागसाह्वयम् ।  
+ततः सम्प्रेषयामासुर् यादवं नागसाह्वयम् ।  
 स च प्रायाज्जवेनाशु वासुदेवः प्रतापवान् ॥ ४३ ॥  
 दारुकं रथमारोप्य येन राजाम्बिकासुतः।
 </details>

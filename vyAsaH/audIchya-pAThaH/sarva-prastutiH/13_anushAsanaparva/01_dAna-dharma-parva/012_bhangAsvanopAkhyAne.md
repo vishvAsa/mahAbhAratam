@@ -104,7 +104,7 @@ _भीष्मजीने कहा—_ तात! कृतघ्नों�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 वत्सनाभो महाप्राज्ञो महर्षिः संशितव्रतः॥  
 वल्मीकभूतो ब्रह्मर्षिस्तप्यते सुमहत्तपः ।
 </details>
@@ -132,7 +132,7 @@ He was, however, childless, O chief of man, and therefore performed a sacrifice 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंश्च तप्यति तपो वासवो भरतर्षभ॥  
-ववर्ष सुमहद् वर्षं सविद्युत्स्तनयित्नुमान्।
+ववर्ष सुमहद् वर्षं सविद्युत् स्तनयित्नुमान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -157,7 +157,7 @@ Notwithstanding all his vigilance, however, O king, Indra failed to detect any l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र सप्ताहवर्षं तु मुमुचे पाकशासनः।  
-निमीलिताक्षस्तद्वर्षं प्रत्यगृह्णीत वै द्विजः॥
+निमीलिताक्षस् तद् वर्षं प्रत्यगृह्णीत वै द्विजः॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -202,7 +202,7 @@ Some time after, one day, the king went on a hunting expedition.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताड्‌यमाने ततस्तस्मिन् वत्सनाभे महात्मनि।  
-कारुण्यात्‌ तस्य धर्मः स्वमानृशंस्यमथाकरोत्॥
+कारुण्यात्‌ तस्य धर्मः स्व-मानृशंस्य-मथाकरोत्॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -275,7 +275,7 @@ Afflicted with hunger and thirst, the king's confusion was so great that he coul
 
 यदा त्वपगतं वर्षं शीतवातसमन्वितम्।  
 ततो महिषरूपी स धर्मो धर्मभृतां वर॥  
-शनैर्वल्मीकमुत्सृज्य प्राद्रवद् भरतर्षभ ।  
+शनैर् वल्मीकम् उत्सृज्य प्राद्रवद् भरतर्षभ ।  
 स्थितेऽस्मिन् वृष्टिसम्पाते रक्षितः स महातपाः॥
 </details>
 
@@ -330,7 +330,7 @@ Beholding himself thus transformed in respect of sex itself, the king became ove
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अचिन्तयद् विस्मितश्च वर्षात् केनाभिरक्षितः।  
-ततोऽपश्यत् तं महिषमवस्थितमदूरतः ॥
+ततोऽपश्यत् तं महिषम् अवस्थितमदूरतः ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -432,7 +432,7 @@ Beholding himself thus transformed in respect of sex itself, the king became ove
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकाङ्क्षायामुपेक्षायां चोपपातकमुत्तमम् ।  
-तस्मात् प्राणान् परित्यक्ष्ये प्रायश्चित्तार्थमित्युत॥
+तस्मात् प्राणान् परित्यक्ष्ये प्रायश्चित्तार्थम् इत्य् उत॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -572,7 +572,7 @@ _युधिष्ठिरने पूछा—_ राजन्! स्त�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 भंगास्वनेन शक्रस्य यथा वैरमभूत् पुरा ॥ २ ॥
 </details>
 
@@ -617,7 +617,7 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्निष्टुतं स राजर्षिरिन्द्रद्विष्टं महाबलः।  
+अग्निष्टुतं स राजर्षिरिन्द्र-द्विष्टं महाबलः।  
 प्रायश्चित्तेषु मर्त्यानां पुत्रकामेषु चेष्यते ॥ ४ ॥
 </details>
 
@@ -648,7 +648,7 @@ In that terrible forest, I became afflicted with thirst and lost my senses. I th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रो ज्ञात्वा तु तं यज्ञं महाभागः सुरेश्वरः।  
-अन्तरं तस्य राजर्षेरन्विच्छन्नियतात्मनः ॥ ५ ॥
+अन्तरं तस्य राजर्षेरन्विच्छन्-नियतात्मनः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -699,7 +699,7 @@ As regards myself, I shall repair to the woods, ye sons.--Having said so unto hi
 
 इदमन्तरमित्येव शक्रो नृपममोहयत् ।  
 एकाश्वेन च राजर्षिर्भ्रान्त इन्द्रेण मोहितः ॥ ७ ॥  
-न दिशोऽविन्दत नृपः क्षुत्पिपासार्दितस्तदा।  
+न दिशोऽविन्दत नृपः क्षुत्-पिपासार्दितस् तदा।  
 इतश्चेतश्च वै राजन् श्रमतृष्णान्वितो नृप ॥ ८ ॥
 </details>
 
@@ -778,7 +778,7 @@ Taking all those children of hers, she repaired to where her former children wer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मानं स्त्रीकृतं दृष्ट्वा व्रीडितो नृपसत्तमः।  
-चिन्तानुगतसर्वात्मा व्याकुलेन्द्रियचेतनः ॥ ११ ॥
+चिन्तानुगतसर्वात्मा व्याकुलेन्द्रिय-चेतनः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -822,7 +822,7 @@ Taking all those children of hers, she repaired to where her former children wer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मृदुत्वं च तनुत्वं च विक्लवत्वं तथैव च।  
-स्त्रीगुणा ऋषिभिः प्रोक्ता धर्मतत्त्वार्थदर्शिभिः ॥ १४ ॥
+स्त्रीगुणा ऋषिभिः प्रोक्ता धर्म-तत्त्वार्थ-दर्शिभिः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -961,7 +961,7 @@ Taking all those children of hers, she repaired to where her former children wer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अटव्यां च सुघोरायां तृष्णार्तो नष्टचेतनः।  
-सरः सुरुचिरप्रख्यमपश्यं पक्षिभिर्वृतम् ॥ २० ॥
+सरः सुरु-चिरप्रख्यमपश्यं पक्षिभिर्वृतम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1047,7 +1047,7 @@ Ye sons, do ye all enjoy my kingdom together, like brothers born of the same par
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तापसेनास्य पुत्राणामाश्रमेष्वभवच्छतम् ।  
+तापसेनास्य पुत्राणाम् आश्रमेष्व् अभवच् छतम् ।  
 अथ साऽऽदाय तान् सर्वान् पूर्वपुत्रानभाषत ॥ २४ ॥  
 पुरुषत्वे सुता यूयं स्त्रीत्वे चेमे शतं सुताः।  
 एकत्र भूज्यतां राज्यं भ्रातृभावेन पुत्रकाः ॥ २५ ॥
@@ -1164,7 +1164,7 @@ Saying this, the chief of the celestials viz., Indra of a hundred sacrifices, as
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यूयं भङ्गास्वनापत्यास्तापसस्येतरे सुताः ।  
+यूयं भङ्गास्व् अनापत्यास्तापसस्येतरे सुताः ।  
 कश्यपस्य सुराश्चैव असुराश्च सुतास्तथा ॥ ३० ॥
 </details>
 
@@ -1192,7 +1192,7 @@ This kingdom that is your paternal property is being enjoyed by these children o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युष्माकं पैतृकं राज्यं भुज्यते तापसात्मजैः।  
-इन्द्रेण भेदितास्ते तु युद्धेऽन्योन्यमपातयन् ॥ ३१ ॥
+इन्द्रेण भेदितास्ते तु युद्धे ऽन्योन्यमपातयन् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1212,7 +1212,7 @@ This kingdom that is your paternal property is being enjoyed by these children o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच्छ्रुत्वा तापसी चापि संतप्ता प्ररुरोद ह।  
-ब्राह्मणच्छद्मनाभ्येत्य तामिन्द्रोऽथान्वपृच्छत ॥ ३२ ॥
+ब्राह्मणच्छद्म-नाभ्येत्य ताम् इन्द्रोऽथान्वपृच्छत ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1567,7 +1567,7 @@ _स्त्रीने कहा—_ इन्द्र! स्त्री�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तस्ततस्त्विन्द्रः प्रीतो वाक्यमुवाच ह।  
+एवम् उक्तस् ततस् त्व् इन्द्रः प्रीतो वाक्यमुवाच ह।  
 सर्व एवेह जीवन्तु पुत्रास्ते सत्यवादिनि ॥ ४८ ॥
 </details>
 

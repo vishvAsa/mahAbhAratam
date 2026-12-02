@@ -80,7 +80,7 @@ _भरद्वाजने पूछा—_ भगवन्! यदि वा�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जन्तोः प्रमीयमाणस्य जीवो नैवोपलभ्यते।  
-वायुरेव जहात्येनमूष्मभावश्च नश्यति ॥ ३ ॥
+वायुरेव जहात्येनमूष्म-भावश् च नश्यति ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -140,7 +140,7 @@ If life were nothing else, than wind, or if life depended only on the wind, then
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संश्लेषो यदि वातेन यदि तस्मात् प्रणश्यति।  
-महार्णवविमुक्तत्वादन्यत् सलिलभाजनम् ॥ ५ ॥
+महार्णव-विमुक्तत्वाद् अन्यत् सलिलभाजनम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -172,7 +172,7 @@ If life dependest upon air, and if it ended with the escape of that air from the
 कूपे वा सलिलं दद्यात् प्रदीपं वा हुताशने।  
 क्षिप्रं प्रविश्य नश्येत यथा नश्यत्यसौ तथा ॥ ६ ॥  
 पञ्चधारणके ह्यस्मिन् शरीरे जीवितं कुतः।  
-तेषामन्यतराभावाच्चतुर्णं नास्ति संशयः ॥ ७ ॥
+तेषाम् अन्यतराभावाच् चतुर्णं नास्ति संशयः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -209,7 +209,7 @@ If life dependest upon air, and if it ended with the escape of that air from the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नश्यन्त्यापो ह्यनाहाराद् वायुरुच्छ्‌वासनिग्रहात् ।  
-नश्यते कोष्ठभेदात् खमग्निर्नश्यत्यभोजनात् ॥ ८ ॥
+नश्यते कोष्ठभेदात् खमग्निर् नश्यत्यभोजनात् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -238,7 +238,7 @@ The element of air disappears if the breath be restrained.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याधिव्रणपरिक्लेशैर्मेदिनी चैव शीर्यते ।  
+व्याधि-व्रण–परिक्लेशैर् मेदिनी चैव शीर्यते ।  
 पीडितेऽन्यतरे ह्येषां संघातो याति पञ्चधा ॥ ९ ॥
 </details>
 

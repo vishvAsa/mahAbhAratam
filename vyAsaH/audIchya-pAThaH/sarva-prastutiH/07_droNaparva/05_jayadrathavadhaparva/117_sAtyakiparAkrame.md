@@ -79,7 +79,7 @@ The encounter that then took place between Drona and Satwata in the very sight o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणः शिनेः पौत्रं चित्रैः सर्वायसैः शरैः।  
-त्रिभिराशीविषाकारैर्ललाटे समविध्यत ॥ ३ ॥
+त्रिभिर् आशी-विषा-कारैर् ललाटे समविध्यत ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -103,7 +103,7 @@ Then Drona pierced the grandson of Sini on the forehead with three beautiful arr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैर्ललाटार्पितेर्बाणैर्युयुधानस्त्वजिह्मगैः ।  
+तैर्ललाटार्पितेर् बाणैर् युयुधानस् त्वजिह्मगैः ।  
 व्यरोचत महाराज त्रिशृङ्ग इव पर्वतः ॥ ४ ॥
 </details>
 
@@ -134,8 +134,8 @@ Thus pierced on the forehead with those straight shafts, Yuyudhana, O king, look
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽस्य बाणानपरानिन्द्राशनिसमस्वनान् ।  
-भारद्वाजोऽन्तरप्रेक्षी प्रेषयामास संयुगे ॥ ५ ॥
+ततोऽस्य बाणान-परानिन्द्राश-निसमस्वनान् ।  
+भारद्वाजो ऽन्तरप्रेक्षी प्रेषयामास संयुगे ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,8 +406,8 @@ Then Drona, O Bharata, sped at Satyaki five arrows. Those fierce arrows, piercin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तामापतन्तीं सहसा पट्टबद्धामयस्मयीम् ।  
-न्यवारयच्छरैर्द्रोणो बहुभिर्बहुरूपिभिः ॥ १७ ॥
+तामापतन्तीं सहसा पट्ट-बद्धामयस्मयीम् ।  
+न्य-वारयच्छरैर्द्रोणो बहुभिर्बहुरूपिभिः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -471,7 +471,7 @@ Thus pierced with those frightful arrows, Satyaki became inflamed with wrath.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शक्तिं गृहीत्वा तु रुक्मदण्डामयस्मयीम्।  
+ततः शक्तिं गृहीत्वा तु रुक्म-दण्डामयस्मयीम्।  
 तरसा प्रेषयामास माधवस्य रथं प्रति ॥ २० ॥
 </details>
 
@@ -677,7 +677,7 @@ Indeed, the bright chariot of Drona, O king, began to trace a thousand circles i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणस्य यन्तारं निपात्यैकेषुणा भुवि।  
-अश्वान् व्यद्रावयद् बाणैर्हतसूतांस्ततस्ततः ॥ २९ ॥
+अश्वान् व्यद्रावयद् बाणैर् हत-सूतांस् ततस् ततः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -789,7 +789,7 @@ Quickly abandoning Satyaki in that battle, O monarch, all those mighty car-warri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यूहस्यैव पुनर्द्वारं गत्वा द्रोणो व्यवस्थितः।  
-वातायमानैस्तैरश्वैर्नीतो वृष्णिशरार्दितैः ॥ ३४ ॥
+वातायमानैस् तैरश्वैर् नीतो वृष्णिशरार्दितैः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -814,7 +814,7 @@ Quickly abandoning Satyaki in that battle, O monarch, all those mighty car-warri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्डुपाञ्चालसम्भिन्नं व्यूहमालोक्य वीर्यवान् ।  
+पाण्डुपाञ्चाल-सम्भिन्नं व्यूहमालोक्य वीर्यवान् ।  
 शैनेये नाकरोद् यत्नं व्यूहमेवाभ्यरक्षत ॥ ३५ ॥
 </details>
 

@@ -25,7 +25,7 @@ title_full = "106 कालकवृक्षीय मुनिका विद
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न निकृत्या न दम्भेन ब्रह्मन्निच्छामि जीवितुम्।  
-नाधर्मयुक्तानिच्छेयमर्थान् सुमहतोऽप्यहम् ॥ १ ॥
+नाधर्म-युक्तानिच्छेयमर्थान् सुमहतोऽप्यहम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -525,7 +525,7 @@ That which thou hast said from desire of benefiting us, is certainly advantageou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तः प्रत्युवाचेदं वचनं ब्राह्मणर्षभम्।  
-प्रतिपूज्याभिसत्कृत्य पूजार्हमनुमान्य च ॥ २० ॥
+प्रतिपूज्याभिसत्-कृत्य पूजार्हमनुमान्य च ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -680,7 +680,7 @@ King Janaka also bestowed upon his guest his own daughter and diverse kinds of g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैदेहस्त्वथ कौसल्यं प्रवेश्य गृहमञ्जसा।  
-पाद्यार्घ्यमधुपर्कैस्तं पूजार्हं प्रत्यपूजयत् ॥ २७ ॥
+पाद्यार्घ्यमधुपर्कैस् तं पूजार्हं प्रत्यपूजयत् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

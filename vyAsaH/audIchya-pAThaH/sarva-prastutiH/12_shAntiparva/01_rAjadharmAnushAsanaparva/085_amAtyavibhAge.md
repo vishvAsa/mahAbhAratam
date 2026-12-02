@@ -392,7 +392,7 @@ Thou shouldst always, adopting such a conduct, watch over thy people. Thou shoul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजाः पालयतोऽसम्यगधर्मेणेह भूपतेः ।  
+प्रजाः पालयतो ऽसम्यगधर्मेणेह भूपतेः ।  
 हार्दं भयं सम्भवति स्वर्गश्चास्य विरुद्ध्यते ॥ १५ ॥
 </details>
 
@@ -696,7 +696,7 @@ One should not be punished for the fault of another, Reflecting well upon the (c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथोक्तवादिनं दूतं क्षत्रधर्मरतो नृपः।  
-यो हन्यात् पितरस्तस्य भ्रूणहत्यामवाप्नुयुः ॥ २७ ॥
+यो हन्यात् पितरस्तस्य भ्रूण-हत्यामवाप्नुयुः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -767,7 +767,7 @@ The aid-de-camp of the king that protects his person should be endued with simil
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मशास्त्रार्थतत्त्वज्ञः संधिविग्रहिको भवेत् ।  
+धर्म-शास्त्रार्थ-तत्त्व-ज्ञः संधिविग्रहिको भवेत् ।  
 मतिमान् धृतिमान् ह्रीमान् रहस्यविनिगूहिता ॥ ३० ॥  
 कुलीनः सत्त्वसम्पन्नः शुक्लोऽमात्यः प्रशस्यते।  
 एतैरेव गुणैर्युक्तस्तथा सेनापतिर्भवेत् ॥ ३१ ॥
@@ -859,7 +859,7 @@ He should be able to bear exposure to rain, cold, heat, and wind, and watchful o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतच्छास्त्रार्थतत्त्वं तु मयाऽऽख्यातं तवानघ।  
+एतच्छास्त्रार्थ-तत्त्वं तु मयाऽऽख्यातं तवानघ।  
 अविश्वासो नरेन्द्राणां गुह्यं परममुच्यते ॥ ३४ ॥
 </details>
 

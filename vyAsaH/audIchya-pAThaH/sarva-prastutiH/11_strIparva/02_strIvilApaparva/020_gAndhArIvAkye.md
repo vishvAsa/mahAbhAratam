@@ -320,7 +320,7 @@ Stretching thy massive arms adorned with golden angadas, resembling a couple of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न स्मराम्यपराधं ते किं मां न प्रतिभाषसे।  
-ननु मां त्वं पुरा दूरादभिवीक्ष्याभिभाषसे ॥ १४ ॥
+ननु मां त्वं पुरा दूराद् अभिवीक्ष्याभिभाषसे ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -588,7 +588,7 @@ Neither the acquisition of a vast kingdom nor the defeat of their foes conduces 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तव शस्त्रजिताल्ँलोकान् धर्मेण च दमेन च।  
-क्षिप्रमन्वागमिष्यामि तत्र मां प्रतिपालय ॥ २३ ॥
+क्षिप्रम् अन्वागमिष्यामि तत्र मां प्रतिपालय ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -701,7 +701,7 @@ Protect me, O hero, when I repair to those regions.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राप्य पुण्यकृताल्ँलोकानप्सरोभिः समेयिवान् ।  
+प्राप्य पुण्य-कृताल्ँलोकान् अप्सरोभिः समेयिवान् ।  
 सौभद्र विहरन् काले स्मरेथाः सुकृतानि मे ॥ २७ ॥
 </details>
 
@@ -763,8 +763,8 @@ Thy union with me in this world had, it seems, been ordained for only six months
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्तवचनामेतामपकर्षन्ति दुःखिताम् ।  
-उत्तरां मोघसंकल्पां मत्स्यराजकुलस्त्रियः ॥ २९ ॥
+इत्य् उक्त-वचनाम् एताम् अपकर्षन्ति दुःखिताम् ।  
+उत्तरां मोघसंकल्पां मत्स्य-राज-कुलस् त्रियः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -794,7 +794,7 @@ O Krishna, the ladies of the royal house of Matsya are dragging away the afflict
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्तरामपकृष्यैनामार्तामार्ततराः स्वयम् ।  
+उत्तरामप-कृष्यैनामार्तामार्ततराः स्वयम् ।  
 विराटं निहतं दृष्ट्वा क्रोशन्ति विलपन्ति च ॥ ३० ॥
 </details>
 
@@ -825,7 +825,7 @@ Those ladies, dragging away the afflicted Uttara, themselves still more afflicte
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणास्त्रशरसंकृत्तं शयानं रुधिरोक्षितम् ।  
+द्रोणास्त्र-शर-संकृत्तं शयानं रुधिरोक्षितम् ।  
 विराटं वितुदन्त्येते गृध्रगोमायुवायसाः ॥ ३१ ॥
 </details>
 
@@ -856,7 +856,7 @@ Mangled with the weapons and shafts of Drona, prostrate on the ground, and cover
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वितुद्यमानं विहगैर्विराटमसितेक्षणाः ।  
+वितुद्यमानं विहगैर् विराटमसितेक्षणाः ।  
 न शक्नुवन्ति विहगान् निवारयितुमातुराः ॥ ३२ ॥
 </details>
 
@@ -882,7 +882,7 @@ Mangled with the weapons and shafts of Drona, prostrate on the ground, and cover
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आसामातपतप्तानामायासेन च योषिताम् ।  
+आसाम् आतप-तप्तानाम् आयासेन च योषिताम् ।  
 श्रमेण च विवर्णानां वक्त्राणां विप्लुतं वपुः ॥ ३३ ॥
 </details>
 

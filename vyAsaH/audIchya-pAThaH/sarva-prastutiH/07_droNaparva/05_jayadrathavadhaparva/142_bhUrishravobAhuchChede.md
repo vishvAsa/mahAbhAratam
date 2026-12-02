@@ -472,7 +472,7 @@ Rebuking each other in such words, those two bulls among men, both excited with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्योन्यं तौ तथा वाग्भिस्तक्षन्तौ नरपुङ्गवौ ॥ १९ ॥  
-जिघांसू परमक्रुद्धावभिजघ्नतुराहवे ।
+जिघांसू परम-क्रुद्धावभिजघ्नतुराहवे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -559,8 +559,8 @@ And those two chastisers of foes, viz., Bhurisravas and Satyaki, poured upon eac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौमदत्तिस्तु शैनेयं प्रच्छाद्येषुभिराशुगैः ॥ २२ ॥  
-जिघांसुर्भरतश्रेष्ठ विव्याध निशितैः शरैः।
+सौमदत्तिस्तु शैनेयं प्रच्छाद्येषुभिर् आशुगैः ॥ २२ ॥  
+जिघांसुर्भ-रत-श्रेष्ठ विव्याध निशितैः शरैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -621,8 +621,8 @@ Having pierced Satyaki with ten shafts, Somadatta's son sped many other keen sha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तानस्य विशिखांस्तीक्ष्णानन्तरिक्षे विशाम्पते ॥ २४ ॥  
-अप्राप्तानस्त्रमायाभिरग्रसत् सात्यकिः प्रभो ।
+तानस्य विशिखांस् तीक्ष्णानन्तरिक्षे विशाम्पते ॥ २४ ॥  
+अप्राप्तानस् त्रमायाभिर् अग्र-सत् सात्यकिः प्रभो ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,7 +652,7 @@ Satyaki, however, O lord, cut off, with the power of his weapons, all those keen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ पृथक् शस्त्रवर्षाभ्यामवर्षेतां परस्परम् ॥ २५ ॥  
+तौ पृथक् शस्त्र-वर्षाभ्यामवर्षेतां परस्परम् ॥ २५ ॥  
 उत्तमाभिजनौ वीरौ कुरुवृष्णियशस्करौ ।
 </details>
 
@@ -684,7 +684,7 @@ Those two heroes, those two warriors that enhanced the fame of the Kurus and the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ नखैरिव शार्दूलौ दन्तैरिव महाद्विपौ ॥ २६ ॥  
-रथशक्तिभिरन्योन्यं विशिखैश्चाप्यकृन्तताम् ।
+रथ-शक्तिभिर् अन्योन्यं विशिखैश् चाप्य् अकृन्तताम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -710,7 +710,7 @@ Those two heroes, those two warriors that enhanced the fame of the Kurus and the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्भिन्दन्तौ हि गात्राणि विक्षरन्तौ च शोणितम् ॥ २७ ॥  
-व्यष्टम्भयेतामन्योन्यं प्राणद्यूताभिदेविनौ ।
+व्यष्टम्भयेताम् अन्योन्यं प्राणद्यूताभिदेविनौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -803,7 +803,7 @@ Indeed, those warriors, both coveting the highest region, both cherishing the de
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सात्यकिः सौमदत्तिश्च शरवृष्ट्या परस्परम् ॥ ३० ॥  
-हृष्टवद् धार्तराष्ट्राणां पश्यतामभ्यवर्षताम् ।
+हृष्टवद् धार्तराष्ट्राणां पश्यताम् अभ्यवर्षताम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -927,7 +927,7 @@ Stalking in circles and in diverse other kinds of courses duly, those grinders o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चरन्तौ विविधान् मार्गान् मण्डलानि च भागशः ॥ ३४ ॥  
-मुहुराजघ्नतुः क्रुद्धावन्योन्यमरिमर्दनौ ।  
+मुहुराजघ्नतुः क्रुद्धाव् अन्योन्य-मरिमर्दनौ ।  
 सखड्गौ चित्रवर्माणौ सनिष्काङ्गदभूषणौ ॥ ३५ ॥
 </details>
 
@@ -961,7 +961,7 @@ Armed with swords, clad in bright armour, decked with cuirass and Angadas, those
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भ्रान्तमुद्भ्रान्तमाविद्धमाप्लुतं विप्लुतं सृतम् ।  
+भ्रान्तम् उद्भ्रान्तम् आविद्धमाप्लुतं विप्लुतं सृतम् ।  
 सम्पातं समुदीर्णं च दर्शयन्तौ यशस्विनौ ॥ ३६ ॥  
 असिभ्यां सम्प्रजह्राते परस्परमरिंदमौ ।
 </details>
@@ -1073,8 +1073,8 @@ And those chastisers of foes began to strike each other with their swords.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयो राजन् भुजाघातनिग्रहप्रग्रहास्तथा ।  
-शिक्षाबलसमुद्‌भूताः सर्वयोधप्रहर्षणाः ॥ ४२ ॥
+तयो राजन् भुजाघात-निग्रह-प्रग्रहास् तथा ।  
+शिक्षाबलसमुद्‌भूताः सर्व-योध-प्रहर्षणाः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1124,10 +1124,10 @@ And each of them looked eagerly for the dereliction of the other.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्विपाविव विषाणाग्रैः शृङ्गैरिव महर्षभौ।  
-भुजयोक्त्रावबन्धैश्च शिरोभ्यां चावघातनैः ॥ ४४ ॥  
-पादावकर्षसंधानैस्तोमराङ्कुशलासनैः ।  
+भुजयोक्त्रावबन्धैश् च शिरोभ्यां चावघातनैः ॥ ४४ ॥  
+पादावकर्ष-संधानैस् तोमराङ्कुश-लासनैः ।  
 पादोदरविबन्धैश्च भूमावुद्भ्रमणैस्तथा ॥ ४५ ॥  
-गतप्रत्यागताक्षेपैः पातनोत्थानसम्प्लुतैः ।  
+गत-प्रत्यागताक्षेपैः पातनोत्थान-सम्प्लुतैः ।  
 युयुधाते महात्मानौ कुरुसात्वतपुङ्गवौ ॥ ४६ ॥
 </details>
 
@@ -1354,7 +1354,7 @@ The giver of large sacrificial presents, viz., Bhurisravas, hath encountered tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथस्थयोर्द्वयोर्युद्धे क्रुद्धयोर्योधमुख्ययोः ।  
+रथ-स्थयोर्द्वयोर्युद्धे क्रुद्धयोर् योध-मुख्ययोः ।  
 केशवार्जुनयो राजन् समरे प्रेक्षमाणयोः ॥ ५२ ॥
 </details>
 

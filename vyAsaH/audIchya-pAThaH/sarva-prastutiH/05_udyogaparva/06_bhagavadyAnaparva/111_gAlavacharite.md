@@ -23,8 +23,8 @@ title_full = "111 उत्तर दिशाका वर्णन"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्मादुत्तार्यते पापाद् यस्मान्निःश्रेयसोऽश्नुते ।  
-अस्मादुत्तारणबलादुत्तरेत्युच्यते द्विज ॥ १ ॥
+यस्मादुत्तार्यते पापाद् यस्मान्निःश्रेयसो ऽश्नुते ।  
+अस्माद् उत्तारण-बलाद् उत्तरेत्युच्यते द्विज ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ Hither, in the asylum, known by the name of Vadari, eternally dwell Krishna who 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र वै हिमवत्पृष्ठे नित्यमास्ते महेश्वरः।  
-प्रकृत्या पुरुषः सार्धं युगान्ताग्निसमप्रभः ॥ ५ ॥
+प्रकृत्या पुरुषः सार्धं युगान्ताग्नि-सम-प्रभः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -169,7 +169,7 @@ Hither, on the breast of Himavat always dwelleth Maheswara endued with the efful
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न स दृश्यो मुनिगणैस्तथा देवैः सवासवैः।  
-गन्धर्वयक्षसिद्धैर्वा नरनारायणादृते ॥ ६ ॥
+गन्धर्व-यक्ष-सिद्धैर् वा नरनारायणादृते ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -198,7 +198,7 @@ Except by Nara and Narayana, he is incapable of being seen by the diverse classe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र विष्णुः सहस्राक्षः सहस्रचरणोऽव्ययः।  
+अत्र विष्णुः सहस्राक्षः सहस्र-चरणो ऽव्ययः।  
 सहस्रशिरसः श्रीमानेकः पश्यति मायया ॥ ७ ॥
 </details>
 
@@ -228,7 +228,7 @@ Though invested with Maya, him the eternal Vishnu alone, of a thousand heads and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र राज्येन विप्राणां चन्द्रमाश्चाभ्यषिच्यत।  
+अत्र राज्येन विप्राणां चन्द्रमाश् चाभ्यषिच्यत।  
 अत्र गङ्गां महादेवः पतन्तीं गगनाच्च्युताम् ॥ ८ ॥  
 प्रतिगृह्य ददौ लोके मानुषे ब्रह्मवित्तम।
 </details>
@@ -654,7 +654,7 @@ It is here that the brilliant and shining gold mines of Himavat exhibit themselv
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र नित्यं दिशाम्पालाः सायम्प्रातर्द्विजर्षभ ॥ २५ ॥  
+अत्र नित्यं दिशाम्पालाः सायम्प्रातर् द्विजर्षभ ॥ २५ ॥  
 कस्य कार्यं किमिति वै परिक्रोशन्ति गालव।
 </details>
 

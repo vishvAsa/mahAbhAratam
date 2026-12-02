@@ -53,7 +53,7 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किरन्निषुगणांस्तीक्ष्णान् स रश्मीनिव भास्करः।  
+किरन्न् इषु-गणांस् तीक्ष्णान् स रश्मीनिव भास्करः।  
 तापयामास तत् सैन्यं देहं व्याधिगणो यथा ॥ २ ॥
 </details>
 
@@ -174,7 +174,7 @@ And steeds were pierced, and cars with riders were broken and mangled, and eleph
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं द्रोणः पञ्चविंशत्या मर्मभिद्भिरजिह्मगैः।  
+तं द्रोणः पञ्चविंशत्या मर्मभिद्भिर् अजिह्मगैः।  
 अन्तेवासिनमाचार्यो महेष्वासं समार्पयत् ॥ ७ ॥
 </details>
 
@@ -200,7 +200,7 @@ And umbrellas were cut off and displaced, and vehicles were deprived of their wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं तूर्णमिव बीभत्सुः सर्वशस्त्रभृतां वरः।  
-अभ्यधावदिषूनस्यन्निषुवेगविघातकान् ॥ ८ ॥
+अभ्यधावदिषूनस्यन्निषुवेग-विघातकान् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -225,7 +225,7 @@ And the combatants fled on all sides, exceedingly afflicted with arrows.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याशुक्षिप्तान् भल्लान् हि भल्लैः संनतपर्वभिः।  
-प्रत्यविध्यदमेयात्मा ब्रह्मास्त्रं समुदीरयन् ॥ ९ ॥
+प्रत्यविध्य-दमेयात्मा ब्रह्मास्त्रं समुदीरयन् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -478,7 +478,7 @@ Then that tiger among men, viz., the ruler of the Bhojas, coolly pierced that in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमर्जुनः शतेनाजौ राजन् विव्याध पत्रिणाम्।  
-पुनश्चान्यैस्त्रिभिर्बाणैर्मोहयन्निव सात्वतम् ॥ १९ ॥
+पुनश्चान्यैस्त्रिभिर् बाणैर् मोहयन्निव सात्वतम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -530,7 +530,7 @@ The ruler of the Bhojas then, laughing the while, pierced Partha and Vasudeva ea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यार्जुनो धनुश्छित्त्वा विव्याधैनं त्रिसप्तभिः।  
-शरैरग्निशिखाकारैः क्रुद्धाशीविषसंनिभैः ॥ २१ ॥
+शरैरग्निशिखाकारैः क्रुद्धाशी-विष-संनिभैः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -735,7 +735,7 @@ Indeed, Kritavarman, with his arrows resisted those two Panchala princes as they
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावविध्यत् ततो भोजः कृतवर्मा शितैः शरैः।  
-त्रिभिरेव युधामन्युं चतुर्भिश्चोत्तमौजसम् ॥ २९ ॥
+त्रिभिरेव युधामन्युं चतुर्भिश् चोत्तमौजसम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -761,8 +761,8 @@ Those two princes in return each pierced him with ten arrows. And once more, Yud
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तावप्येनं विविधतुर्दशभिर्दशभिः शरैः ।  
-त्रिभिरेव युधामन्युरुत्तमौजास्त्रिभिस्तथा ॥ ३० ॥
+तावप्येनं विविधतुर् दशभिर् दशभिः शरैः ।  
+त्रिभिरेव युधामन्युरुत्तमौजास्त्रिभिस् तथा ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -781,7 +781,7 @@ Those two princes in return each pierced him with ten arrows. And once more, Yud
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संचिच्छिदतुरप्यस्य ध्वजं कार्मुकमेव च।  
+संचिच्छिदतुर् अप्यस्य ध्वजं कार्मुकमेव च।  
 अथान्यद् धनुरादाय हार्दिक्यः क्रोधमूर्च्छितः ॥ ३१ ॥  
 कृत्वा विधनुषौ वीरौ शरवर्षैरवाकिरत्।  
 तावन्ये धनुषी सज्ये कृत्वा भोजं विजघ्नतुः ॥ ३२ ॥
@@ -813,9 +813,9 @@ Those two princes in return each pierced him with ten arrows. And once more, Yud
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेनान्तरेण बीभत्सुर्विवेशामित्रवाहिनीम् ।  
+तेनान्तरेण बीभत्सुर् विवेशामित्र-वाहिनीम् ।  
 न लेभाते तु तौ द्वारं वारितौ कृतवर्मणा ॥ ३३ ॥  
-धार्तराष्ट्रेष्वनीकेषु यतमानौ नरर्षभौ ।
+धार्तराष्ट्रेष्व् अनीकेषु यतमानौ नरर्षभौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -847,7 +847,7 @@ Then the son of Hridika, taking up another bow, and becoming infuriated with rag
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनीकान्यर्दयन् युद्धे त्वरितः श्वेतवाहनः ॥ ३४ ॥  
-नावधीत् कृतवर्माणं प्राप्तमप्यरिषूदनः ।
+नावधीत् कृतवर्माणं प्राप्तम् अप्य् अरिषूदनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -992,7 +992,7 @@ And he pierced Partha with three arrows, and Janardana with seventy. And he stru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यार्जुनो धनुश्छित्त्वा शरावापं निकृत्य च ॥ ३९ ॥  
-आजघानोरसि क्रुद्धः सप्तभिर्नतपर्वभिः ।
+आजघानोरसि क्रुद्धः सप्तभिर्नत-पर्वभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1023,7 +1023,7 @@ Then Arjuna, filled with wrath deeply pierced his antagonist with ninety straigh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथान्यद् धनुरादाय स राजा क्रोधमूर्च्छितः ॥ ४० ॥  
-वासविं नवभिर्बाणैर्बाह्वोरुरसि चार्पयत् ।
+वासविं नवभिर्बाणैर् बाह्वोरुरसि चार्पयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1237,7 +1237,7 @@ Varuna, gratified (with her), had said, 'I give him a boon highly beneficial to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नास्ति चाप्यमरत्वं वै मनुष्यस्य कथंचन ॥ ४७ ॥  
-सर्वेणावश्यमर्तव्यं जातेन सरितां वरे।
+सर्वेणावश्यम् अर्तव्यं जातेन सरितां वरे।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1624,7 +1624,7 @@ Partha, then, O Bharata, sped seven shafts at him. Those shafts passing through 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽतिविद्धः शरैस्तीक्ष्णैर्गाण्डीवप्रेषितैर्मृधे ।  
+सोऽतिविद्धः शरैस् तीक्ष्णैर् गाण्डीव-प्रेषितैर् मृधे ।  
 अर्जुनं प्रतिविव्याध दशभिः कङ्कपत्रिभिः ॥ ६३ ॥
 </details>
 
@@ -1745,10 +1745,10 @@ Then, O sire, Partha, cutting off Sudakshina's bow, lopped off the latter's stan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्त्या त्वभिहतो गाढं मूर्च्छयाभिपरिप्लुतः।  
+शक्त्या त्वभिहतो गाढं मूर्च्छयाभि-परिप्लुतः।  
 समाश्वास्य महातेजाः सृक्किणी परिलेलिहन् ॥ ६८ ॥  
 तं चतुर्दशभिः पार्थो नाराचैः कङ्कपत्रिभिः।  
-साश्वध्वजधनुःसूतं विव्याधाचिन्त्यविक्रमः ॥ ६९ ॥
+साश्वध्वज-धनुः-सूतं विव्याधा-चिन्त्य-विक्रमः ॥ ६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1783,7 +1783,7 @@ That dart blazing as a large meteor, and emitting sparks of fire, approaching th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथं चान्यैः सुबहुभिश्चक्रे विशकलं शरैः।  
-सुदक्षिणं तं काम्बोजं मोघसंकल्पविक्रमम् ॥ ७० ॥  
+सुदक्षिणं तं काम्बोजं मोघ-संकल्प-विक्रमम् ॥ ७० ॥  
 बिभेद हृदि बाणेन पृथुधारेण पाण्डवः।
 </details>
 
@@ -1815,7 +1815,7 @@ With other arrows, countless in number, Partha then cut Sudakshina's car into fr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भिन्नवर्मा स्रस्ताङ्ग प्रभ्रष्टमुकुटाङ्गदः ॥ ७१ ॥  
+स भिन्नवर्मा स्रस्ताङ्ग प्रभ्रष्ट-मुकुटाङ्गदः ॥ ७१ ॥  
 पपाताभिमुखः शूरो यन्त्रमुक्त इव ध्वजः।
 </details>
 
@@ -1887,7 +1887,7 @@ Like a beautiful Karnikara tree in the spring, gracefully growing on a mountain 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महार्हाभरणोपेतः सानुमानिव पर्वतः ।  
-सुदर्शनीयस्ताम्राक्षः कर्णिना स सुदक्षिणः ॥ ७४ ॥  
+सुदर्शनीयस् ताम्राक्षः कर्णिना स सुदक्षिणः ॥ ७४ ॥  
 पुत्रः काम्बोजराजस्य पार्थेन विनिपातितः।
 </details>
 
@@ -1919,7 +1919,7 @@ Handsome, possessed of eyes that were of a coppery hue, and bearing on his head 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धारयन्नग्निसंकाशां शिरसा काञ्चनीं स्रजम् ॥ ७५ ॥  
+धारयन्न् अग्नि-संकाशां शिरसा काञ्चनीं स्रजम् ॥ ७५ ॥  
 अशोभत महाबाहुर्व्यसुर्भूमौ निपातितः ।
 </details>
 

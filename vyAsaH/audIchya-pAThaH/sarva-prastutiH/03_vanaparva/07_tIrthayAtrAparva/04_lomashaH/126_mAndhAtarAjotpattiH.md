@@ -53,7 +53,7 @@ _युधिष्ठिरने पूछा—_ ब्राह्मणश�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कथं चैनां परां काष्ठां प्राप्तवानमितद्युतिः।  
+कथं चैनां परां काष्ठां प्राप्तवानमित-द्युतिः।  
 यस्य लोकास्त्रयो वश्या विष्णोरिव महात्मनः ॥ २ ॥
 </details>
 
@@ -150,7 +150,7 @@ _लोमशजीने कहा—_ राजन्! लोकमें उ�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इक्ष्वाकुवंशप्रभवो युवनाश्वो महीपतिः ।  
-सोऽयजत् पृथिवीपालः क्रतुभिर्भूरिदक्षिणैः ॥ ५ ॥
+सोऽयजत् पृथिवीपालः क्रतुभिर् भूरि-दक्षिणैः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -175,7 +175,7 @@ Yuvanaswa, the ruler of the earth, was sprung from Ikshvaku's race. That protect
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्वमेधसहस्रं च प्राप्य धर्मभृतां वरः।  
-अन्यैश्च क्रतुभिर्मुख्यैरयजत् स्वाप्तदक्षिणैः ॥ ६ ॥
+अन्यैश्च क्रतुभिर् मुख्यैर् अयजत् स्वाप्तदक्षिणैः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -201,7 +201,7 @@ And the most excellent of all virtuous men performed a thousand times the ceremo
 
 अनपत्यस्तु राजर्षिः स महात्मा महाव्रतः।  
 मन्त्रिष्वाधाय तद् राज्यं वननित्यो बभूव ह ॥ ७ ॥  
-शास्त्रदृष्टेन विधिना संयोज्यात्मानमात्मवान् ।  
+शास्त्रदृष्टेन विधिना संयोज्यात्मानम् आत्मवान् ।  
 स कदाचिन्नृपो राजन्नुपवासेन दुःखितः ॥ ८ ॥  
 पिपासाशुष्कहृदयः प्रविवेशाश्रमं भृगोः ।  
 तामेव रात्रिं राजेन्द्र महात्मा भृगुनन्दनः ॥ ९ ॥  
@@ -269,7 +269,7 @@ And once upon a time, that protector of men, O king! had observed a fast. And he
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं न्यस्य वेद्यां कलशं सुषुपुस्ते महर्षयः।  
-रात्रिजागरणाच्छ्रान्तान् सौद्युम्निः समतीत्य तान् ॥ १२ ॥
+रात्रि-जागरणाच्छ्रान्तान् सौद्युम्निः समतीत्य तान् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -477,7 +477,7 @@ a son would have been born to thee of exceeding strength and valour, and strengt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महाबलो महावीर्यस्तपोबलसमन्वितः ।  
+महाबलो महावीर्यस् तपोबल-समन्वितः ।  
 यः शक्रमपि वीर्येण गमयेद् यमसादनम् ॥ २१ ॥  
 अनेन विधिना राजन् मयैतदुपपादितम्।  
 अब्भक्षणं त्वया राजन् न युक्तं कृतमद्य वै ॥ २२ ॥
@@ -526,8 +526,8 @@ To that end we shall perform a sacrifice for thee, of wonderful effect so that, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पिपासितेन याः पीता विधिमन्त्रपुरस्कृताः।  
-आपस्त्वया महाराज मत्तपोवीर्यसम्भृताः ॥ २४ ॥  
+पिपासितेन याः पीता विधि-मन्त्र-पुरस्-कृताः।  
+आपस्त्वया महाराज मत्तपो-वीर्य-सम्भृताः ॥ २४ ॥  
 ताभ्यस्त्वमात्मना पुत्रमीदृशं जनयिष्यसि ।  
 विधास्यामो वयं तत्र तवेष्टिं परमाद्भुताम् ॥ २५ ॥  
 यथा शक्रसमं पुत्रं जनयिष्यसि वीर्यवान्।  
@@ -692,7 +692,7 @@ Then the boy having tasted the forefinger extended by Indra, became possessed of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आजगवं नाम धनुः शतः शृङ्गोद्भवाश्च ये।  
-अभेद्यं कवचं चैव सद्यस्तमुपशिश्रियुः ॥ ३४ ॥
+अभेद्यं कवचं चैव सद्यस् तम् उपशिश्रियुः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -778,7 +778,7 @@ And all at once, the bow celebrated under the name of Ajagava and a number of sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यैवं वसुसम्पूर्णा वसुधा वसुधाधिप।  
-तेनेष्टं विविधैर्यज्ञैर्बहुभिः स्वाप्तदक्षिणैः ॥ ३७ ॥
+तेनेष्टं विविधैर् यज्ञैर् बहुभिः स्वाप्तदक्षिणैः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -814,7 +814,7 @@ And the wheel of the car of that mighty king as irresistible in its course (thro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चितचैत्यो महातेजा धर्मान् प्राप्य च पुष्कलान्।  
-शक्रस्यार्धासनं राजल्ँलब्धवानमितद्युतिः ॥ ३८ ॥
+शक्रस्यार्धासनं राजल्ँलब्ध-वानमितद्-युतिः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -916,7 +916,7 @@ That sagacious king of unswerving piety sent forth his fiat, and simply by its v
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेन द्वादशवार्षिक्यामनावृष्ट्‌यां महात्मना ।  
+तेन द्वादश-वार्षिक्यामनावृष्ट्‌यां महात्मना ।  
 वृष्टं सस्यविवृद्ध्‌यर्थं मिषतो वज्रपाणिनः ॥ ४२ ॥
 </details>
 
@@ -971,8 +971,8 @@ The mighty ruler of the Gandhara land, born in the lunar dynasty of kings, who w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजाश्चतुर्विधास्तेन त्राता राजन् कृतात्मना।  
-तेनात्मतपसा लोकास्तापिताश्चातितेजसा ॥ ४४ ॥
+प्रजाश् चतुर्-विधास् तेन त्राता राजन् कृतात्मना।  
+तेनात्मतपसा लोकास् तापिताश् चातितेजसा ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -996,10 +996,10 @@ O king! he of cultured soul protected the four orders of people, and by him of m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यैतद् देवयजनं स्थानमादित्यवर्चसः ।  
+तस्यैतद् देवयजनं स्थानम् आदित्य-वर्चसः ।  
 पश्य पुण्यतमे देशे कुरुक्षेत्रस्य मध्यतः ॥ ४५ ॥  
 (तथा त्वमपि राजेन्द्र मान्धातेव महीपतिः।  
-धर्मं कृत्वा महीं रक्षन् स्वर्गलोकमवाप्स्यसि॥)
+धर्मं कृत्वा महीं रक्षन् स्वर्ग-लोकम् अवाप्स्यसि॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

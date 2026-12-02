@@ -78,7 +78,7 @@ Whilst being brought up, O Sanjaya, in the family of the cowherd (Nanda), that h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उच्चैःश्रवस्तुल्यबलं वायुवेगसमं जवे ।  
+उच्चैःश्रवस्तुल्य-बलं वायुवेगसमं जवे ।  
 जघान हयराजं तं यमुनावनवासिनम् ॥ ३ ॥
 </details>
 
@@ -134,7 +134,7 @@ In childhood, he also slew with his two bare arms, the Danava, in the form of a 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रलम्बं नरकं जम्भं पीठं चापि महासुरम्।  
-मुरं चान्तकसंकाशमवधीत् पुष्करेक्षणः ॥ ५ ॥
+मुरं चान्तक-संकाशम् अवधीत् पुष्करेक्षणः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -367,7 +367,7 @@ Putting forth his prowess, Madhava hurled unto the sea the Daitya city called Sa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अङ्गान् वङ्गान् कलिङ्गांश्च मागधान् काशिकोसलान्।  
-वात्स्यगार्ग्यकरूषांश्च पौण्ड्रांश्चाप्यजयद् रणे ॥ १५ ॥
+वात्स्य–गार्ग्यक-रूषांश् च पौण्ड्रांश्चाप्यजयद् रणे ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -484,7 +484,7 @@ Slaying in battle (the Danava named) Panchajanya living in the depths of Patala,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-खाण्डवे पार्थसहितस्तोषयित्वा हुताशनम् ।  
+खाण्डवे पार्थ-सहितस्तोषयित्वा हुताशनम् ।  
 आग्नेयमस्त्रं दुर्धर्षं चक्रं लेभे महाबलः ॥ २१ ॥
 </details>
 
@@ -579,7 +579,7 @@ Knowing Krishna's prowess, Sakra quietly bore that act.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यच्च भक्त्या प्रसन्नोऽहमद्राक्षं कृष्णमीश्वरम्।  
+यच्च भक्त्या प्रसन्नो ऽहमद्राक्षं कृष्णमीश्वरम्।  
 तन्मे सुविदितं सर्वं प्रत्यक्षमिव चागमम् ॥ २५ ॥
 </details>
 
@@ -750,7 +750,7 @@ O son, O Sanjaya, if he puts on his armour for the sake of the Pandavas, there i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि स्म कुरवः सर्वे जयेयुर्नाम पाण्डवान्।  
-वार्ष्णेयोऽर्थाय तेषां वै गृह्णीयाच्छस्त्रमुत्तमम् ॥ ३४ ॥
+वार्ष्णेयोऽर्थाय तेषां वै गृह्णीयाच् छस्त्रम् उत्तमम् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1228,7 +1228,7 @@ Things calculated in one way, O son, even by men of intelligence, become otherwi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादपरिहार्येऽर्थे सम्प्राप्ते कृच्छ्र उत्तमे।  
+तस्माद् अपरिहार्ये ऽर्थे सम्प्राप्ते कृच्छ्र उत्तमे।  
 अपारणीये दुश्चिन्त्ये यथाभूतं प्रचक्ष्व मे ॥ ५१ ॥
 </details>
 

@@ -239,7 +239,7 @@ Indeed, O son, the Pandavas are incapable of being vanquished by the very gods w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनं धनेश्वरस्येव हृत्वा पार्थस्य मे सुतः।  
-मधुप्रेप्सुरिवाबुद्धिः प्रपातं नावबुध्यते ॥ १० ॥
+मधु-प्रेप्सुरि-वाबुद्धिः प्रपातं नावबुध्यते ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -335,7 +335,7 @@ Conversant with deceit, he regardeth it to be irrevocably his and always insulte
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानि दुःखान्यनेकानि विप्रकारांश्च सर्वशः।  
-हृदि कृत्वा महाबाहुर्भीमोऽयुध्यत सूतजम् ॥ १४ ॥
+हृदि कृत्वा महा-बाहुर् भीमो ऽयुध्यत सूतजम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -394,7 +394,7 @@ Yudhishthira, the son of Pritha, of great foresight, always showed himself desir
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु राजन् यथावृत्तं संग्रामं कर्णभीमयोः।  
-परस्परवधप्रेप्स्वोर्वनकुञ्जरयोरिव ॥ १६ ॥
+परस्पर-वध-प्रेप्स्वोर्वन-कुञ्जरयोर् इव ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -497,7 +497,7 @@ Bhima, however, with three sharp shafts cut off the bow of Karna, as the latter 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स काङ्क्षन् भीमसेनस्य वधं वैकर्तनो भृशम्।  
-शक्तिं कनकवैदूर्यचित्रदण्डां परामृशत् ॥ २० ॥
+शक्तिं कनक–वैदूर्य–चित्र-दण्डां परामृशत् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -584,7 +584,7 @@ Hurling that dart, like Purandara hurling the thunderbolt, Radha's son of great 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तां कर्णभुजनिर्मुक्तामर्कवैश्वानरप्रभाम् ।  
+तां कर्ण-भुज-निर्मुक्ताम् अर्क-वैश्वानर-प्रभाम् ।  
 शक्तिं वियति चिच्छेद भीमः सप्तभिराशुगैः ॥ २४ ॥
 </details>
 
@@ -615,7 +615,7 @@ Bhima, however, with seven swift arrows, cut off in the welkin that dart endued 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छित्त्वा शक्तिं ततो भीमो निर्मुक्तोरगसंनिभाम्।  
+छित्त्वा शक्तिं ततो भीमो निर्मुक्तोर् अग-संनिभाम्।  
 मार्गमाण इव प्राणान् सूतपुत्रस्य मारिष ॥ २५ ॥  
 प्राहिणोत् कृतसंरम्भः शरान् बर्हिणवाससः।  
 स्वर्णपुङ्खान् शिलाधौतान् यमदण्डोपमान्‌ मृधे ॥ २६ ॥
@@ -702,7 +702,7 @@ Having cut off, O ruler of men those mighty shafts shot by Vasushena, Bhima, O m
 
 छित्त्वा भीमो महाराज नादं सिंह इवानदत्।  
 तौ वृषाविव नर्दन्तौ बलिनौ वासितान्तरे ॥ २९ ॥  
-शार्दूलाविव चान्योन्यमामिषार्थेऽभ्यगर्जताम् ।
+शार्दूलाविव चान्योन्यमामिषार्थे ऽभ्यगर्जताम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -728,7 +728,7 @@ Having cut off, O ruler of men those mighty shafts shot by Vasushena, Bhima, O m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्योन्यं प्रजिहीर्षन्तावन्योन्यस्यान्तरैषिणौ ॥ ३० ॥  
+अन्योन्यं प्रजिहीर्षन्ताव् अन्योन्यस्यान्तरैषिणौ ॥ ३० ॥  
 अन्योन्यमभिवीक्षन्तौ गोष्ठेष्विव महर्षभौ ।
 </details>
 
@@ -760,7 +760,7 @@ Roaring at each other like two mighty bulls for the sake of a cow in season, or 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महागजाविवासाद्य विषाणाग्रैः परस्परम् ॥ ३१ ॥  
-शरैः पूर्णायतोत्सृष्टैरन्योन्यमभिजघ्नतुः ।
+शरैः पूर्णायतोत्सृष्टैर् अन्योन्यम् अभिजघ्नतुः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -916,7 +916,7 @@ Beholding Karna placed in the distressful plight, king Duryodhana, trembling wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तस्तथेत्युक्त्वा तव पुत्रं तवात्मजः ॥ ३९ ॥  
+एवम् उक्तस्तथेत्युक्त्वा तव पुत्रं तवात्मजः ॥ ३९ ॥  
 अभ्यद्रवद् भीमसेनं व्यासक्तं विकिरन् शरैः।
 </details>
 
@@ -942,7 +942,7 @@ Beholding Karna placed in the distressful plight, king Duryodhana, trembling wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भीमं नवभिर्बाणैरश्वानष्टभितर्पयत् ॥ ४० ॥  
+स भीमं नवभिर्बाणैर् अश्वानष्टभितर्पयत् ॥ ४० ॥  
 षड्‌भिः सूतं त्रिभिः केतुं पुनस्तं चापि सप्तभिः।
 </details>
 
@@ -1025,7 +1025,7 @@ Then Bhimasena, excited with wrath, piercing with his shafts the very vitals of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु तं विरथं कृत्वा स्मयन्नत्यन्तवैरिणम् ॥ ४३ ॥  
+स तु तं विरथं कृत्वा स्मयन्नत्यन्त–वैरिणम् ॥ ४३ ॥  
 समाचिनोद् बाणगणैः शतघ्नीभिश्च शङ्कुभिः।
 </details>
 

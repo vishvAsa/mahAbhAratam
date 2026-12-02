@@ -55,7 +55,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 छादयन्तो महाघोषाः खं दिशश्च बलाहकाः।  
-प्रववर्षुर्दिवारात्रमसिताः सततं तदा ॥ २ ॥
+प्रववर्षुर् दिवारात्रम् असिताः सततं तदा ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -80,7 +80,7 @@ Vaisampayana said, "While they were dwelling at that place, there set in the sea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपात्ययनिकेताश्च शतशोऽथ सहस्रशः ।  
-अपेतार्कप्रभाजालाः सविद्युद्विमलप्रभाः ॥ ३ ॥
+अपेतार्कप्रभाजालाः सविद् युद्-विमल-प्रभाः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -180,7 +180,7 @@ Then the black clouds, rumbling loudly, and covering the heavens and the cardina
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नदतां काननान्तेषु श्रूयन्ते विविधाः स्वनाः।  
-वृष्टिभिश्च्छाद्यमानानां वराहमृगपक्षिणाम् ॥ ७ ॥
+वृष्टिभिश्च् छाद्यमानानां वराहमृगपक्षिणाम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -254,7 +254,7 @@ When the waters had covered all, it could not be known whether the ground was at
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रौञ्चहंससमाकीर्णा शरत् प्रमुदिताभवत् ।  
+क्रौञ्चहंस-समाकीर्णा शरत् प्रमुदिताभवत् ।  
 रूढकक्षवनप्रस्था प्रसन्नजलनिम्नगा ॥ १० ॥  
 विमलाकाशनक्षत्रा शरत् तेषां शिवाभवत्।  
 मृगद्विजसमाकीर्णा पाण्डवानां महात्मनाम् ॥ ११ ॥
@@ -424,7 +424,7 @@ And, O Janamejaya, the holiest night, that of the full moon in the month of Kart
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुण्यकृद्भिर्महासत्त्वैस्तापसैः सह पाण्डवाः ।  
+पुण्यकृद्भिर्महा-सत्त्वैस् तापसैः सह पाण्डवाः ।  
 तत् सर्वे भरतश्रेष्ठाः समूहुर्योगमुत्तमम् ॥ १७ ॥
 </details>
 

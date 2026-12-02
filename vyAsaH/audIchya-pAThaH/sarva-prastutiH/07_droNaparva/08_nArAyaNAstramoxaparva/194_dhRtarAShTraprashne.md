@@ -255,7 +255,7 @@ In gravity, he is equal to an ocean, and in wrath, to the poison of the snake. H
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमधर्मेण धर्मिष्ठं धृष्टद्युम्नेन संयुगे।  
-श्रुत्वा निहतमाचार्यमश्वत्थामा किमब्रवीत् ॥ १३ ॥
+श्रुत्वा निहतमाचार्यम् अश्वत्थामा किमब्रवीत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -300,7 +300,7 @@ Hearing that the preceptor, that foremost of righteous persons, had been unright
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं नृशंसेन पापेन क्रूरेणादीर्घदर्शिना।  
-श्रुत्वा निहतमाचार्यमश्वत्थामा किमब्रवीत् ॥ १५ ॥
+श्रुत्वा निहतमाचार्यम् अश्वत्थामा किमब्रवीत् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

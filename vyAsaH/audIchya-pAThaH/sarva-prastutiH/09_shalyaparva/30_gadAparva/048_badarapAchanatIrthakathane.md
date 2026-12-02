@@ -138,7 +138,7 @@ The adorable chastiser of Paka at last became gratified with her in consequence 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आजगामाश्रमं तस्यास्त्रिदशाधिपतिः प्रभुः ।  
+आजगामाश्रमं तस्यास् त्रि-दशाधिपतिः प्रभुः ।  
 आस्थाय रूपं विप्रर्षेर्वसिष्ठस्य महात्मनः ॥ ६ ॥
 </details>
 
@@ -266,7 +266,7 @@ Thus addressed by her, the illustrious god, smiling as he cast his eyes on her, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उग्रं तपश्चरसि वै विदिता मेऽसि सुव्रते।  
-यदर्थमयमारम्भस्तव कल्याणि हृद्‌गतः ॥ १२ ॥  
+यद् अर्थम् अयम् आरम्भस् तव कल्याणि हृद्‌गतः ॥ १२ ॥  
 तच्च सर्वं यथाभूतं भविष्यति वरानने।
 </details>
 
@@ -494,7 +494,7 @@ restraining speech and with attention fixed on it, she sat to her task without f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पादौ प्रक्षिप्य सा पूर्वं पावके चारुदर्शना।  
-दग्धौ दग्धौ पुनः पादावुपावर्तयतानघ ॥ २३ ॥
+दग्धौ दग्धौ पुनः पादाव् उपावर्तयतानघ ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -549,7 +549,7 @@ As she sat employed in her task, O bull among men, day was about to wane, but ye
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न वैमनस्यं तस्यास्तु मुखभेदोऽथवाभवत्।  
-शरीरमग्निनाऽऽदीप्य जलमध्ये यथा स्थिता ॥ २५ ॥
+शरीरम् अग्निनाऽऽदीप्य जलमध्ये यथा स्थिता ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -649,7 +649,7 @@ The auspicious damsel, bearing those words of the great Rishi in her mind, began
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ तत्‌ कर्म दृष्ट्वास्याः प्रीतस्त्रिभुवनेश्वरः।  
+अथ तत्‌ कर्म दृष्ट्वास्याः प्रीतस् त्रि-भुवनेश्वरः।  
 ततः संदर्शयामास कन्यायै रूपमात्मनः ॥ २९ ॥
 </details>
 
@@ -731,9 +731,9 @@ The chief of the celestials then addressed that maiden of very austere vows sayi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विख्यातं त्रिषु लोकेषु ब्रह्मर्षिभिरभिप्लुतम्।  
+विख्यातं त्रिषु लोकेषु ब्रह्मर्षिभिर् अभिप्लुतम्।  
 अस्मिन् खलु महाभागे शुभे तीर्थवरेऽनघे ॥ ३३ ॥  
-त्यक्त्वा सप्तर्षयो जग्मुर्हिमवन्तमरुन्धतीम् ।
+त्यक्त्वा सप्तर्षयो जग्मुर् हिम् अवन्तम् अरुन्धतीम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -940,8 +940,8 @@ Do thou eat jujubes!'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीन्महादेवः पचस्वैतानि सुव्रते ॥ ४० ॥  
-इत्युक्ता सापचत् तानि ब्राह्मणप्रियकाम्यया।  
+ततोऽब्रवीन् महा-देवः पचस्वैतानि सुव्रते ॥ ४० ॥  
+इत्युक्ता सापचत् तानि ब्राह्मण-प्रिय-काम्यया।  
 अधिश्रित्य समिद्धेऽग्नौ बदराणि यशस्विनी ॥ ४१ ॥
 </details>
 
@@ -1061,7 +1061,7 @@ Placing those jujubes on the fire, the celebrated Arundhati listened to diverse 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवद्भिर्हिमवत्पृष्ठे यत् तपः समुपार्जितम्।  
+भवद्भिर् हिमवत् पृष्ठे यत् तपः समुपार्जितम्।  
 अस्याश्च यत् तपो विप्रा न समं सन्मतं मम॥४७॥
 </details>
 
@@ -1118,7 +1118,7 @@ The penances practised by this lady have been exceedingly austere, for she passe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रोवाच भगवांस्तामेवारुन्धतीं पुनः।  
+ततः प्रोवाच भगवांस् ताम् एवारुन्धतीं पुनः।  
 वरं वृणीष्व कल्याणि यत् तेऽभिलषितं हृदि ॥ ४९ ॥
 </details>
 
@@ -1515,7 +1515,7 @@ _जनमेजयने पूछा—_ भगवन्! शोभामय�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भरद्वाजस्य विप्रर्षेः स्कन्नं रेतो महात्मनः ॥ ६४ ॥  
-दृष्ट्वाप्सरसमायान्तीं घृताचीं पृथुलोचनाम् ।
+दृष्ट्वाप्सर-समायान्तीं घृताचीं पृथुलोचनाम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1618,7 +1618,7 @@ Having performed the usual post-genital rites, the great ascetic Bharadwaja, end
 तत्राप्युपस्पृश्य महानुभावो  
 वसूनि दत्त्वा च महाद्विजेभ्यः।  
 जगाम तीर्थं सुसमाहितात्मा  
-शक्रस्य वृष्णिप्रवरस्तदानीम् ॥ ६८ ॥
+शक्रस्य वृष्णि-प्रवरस् तदानीम् ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

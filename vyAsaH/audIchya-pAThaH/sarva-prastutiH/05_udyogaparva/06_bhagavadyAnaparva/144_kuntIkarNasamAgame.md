@@ -437,7 +437,7 @@ There is only this sinful Karna then, of deluded understanding and ever followin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयं त्वेको वृथादृष्टिर्धार्तराष्ट्रस्य दुर्मतेः ॥ १६ ॥  
+अयं त्वेको वृथादृष्टिर् धार्तराष्ट्रस्य दुर्मतेः ॥ १६ ॥  
 मोहानुवर्ती सततं पापो द्वेष्टि च पाण्डवान्।
 </details>
 
@@ -572,11 +572,11 @@ I will today disclose the truth and seek to draw his heart towards the Pandavas.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दोषं परिहरन्ती च पितुश्चारित्र्यरक्षिणी।  
+दोषं परिहरन्ती च पितुश्-चारित्र्यरक्षिणी।  
 कथं नु सुकृतं मे स्यान्नापराधवती कथम् ॥ २३ ॥  
 भवेयमिति संचिन्त्य ब्राह्मणं तं नमस्य च।  
 कौतूहलात् तु तं लब्ध्वा बालिश्यादाचरं तदा।  
-कन्या सती देवमर्कमासादयमहं ततः ॥ २४ ॥
+कन्या सती देवम् अर्कमासाद् अयम् अहं ततः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -637,8 +637,8 @@ He, therefore, who was held in my womb during my maidenhood,--why should he not 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति कुन्ती विनिश्चित्य कार्यनिश्चयमुत्तमम्।  
-कार्यार्थमभिनिश्चित्य ययौ भागीरथीं प्रति ॥ २६ ॥
+इति कुन्ती विनिश्चित्य कार्य-निश्चयम् उत्तमम्।  
+कार्यार्थम् अभिनिश् चित्य ययौ भागीरथीं प्रति ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ And reflecting in this strain, Kunti formed an excellent resolution. And having 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मजस्य ततस्तस्य घृणिनः सत्यसङ्गिनः।  
-गङ्गातीरे पृथाश्रौषीद् वेदाध्ययननिःस्वनम् ॥ २७ ॥
+गङ्गातीरे पृथाश्रौषीद् वेदाध्ययन-निःस्वनम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -743,7 +743,7 @@ And having reached the banks of Ganga, Pritha heard the chanting of the Vedic hy
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आपृष्ठतापाज्जप्त्वा स परिवृत्य यतव्रतः।  
-दृष्ट्वा कुन्तीमुपातिष्ठदभिवाद्य कृताञ्जलिः ॥ ३० ॥
+दृष्ट्वा कुन्तीमुपातिष्ठद्-अभिवाद्य कृताञ्जलिः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

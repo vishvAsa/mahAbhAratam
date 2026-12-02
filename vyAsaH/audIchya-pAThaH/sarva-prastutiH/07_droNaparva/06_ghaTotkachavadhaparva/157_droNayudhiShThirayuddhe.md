@@ -67,7 +67,7 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोमदत्तः पुनः क्रुद्धो दृष्ट्वा सात्यकिमाहवे।  
-महता शरवर्षेणच्छादयामास भारत ॥ ३ ॥
+महता शर-वर्षेणच्छादयाम् आस भारत ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -138,7 +138,7 @@ Then Somadatta, once more filled with rage upon beholding Satyaki in that battle
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोमदत्तोऽपि तं वीरं शतेन प्रत्यविध्यत।  
-सात्वतस्त्वभिसंक्रुद्धः पुत्राधिभिरभिप्लुतम् ॥ ६ ॥  
+सात्वतस् त्व् अभिसंक्रुद्धः पुत्राधिभिरभिप्लुतम् ॥ ६ ॥  
 वृद्धं वृद्धगुणैर्युक्तं ययातिमिव नाहुषम्।  
 विव्याध दशभिस्तीक्ष्णैः शरैर्वज्रनिपातनैः ॥ ७ ॥
 </details>
@@ -199,7 +199,7 @@ Then, fighting for the sake of Satyaki, Bhimasena hurled at the head of Somadatt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्वतोप्यग्निसंकाशं मुमोच शरमुत्तमम् ॥ ९ ॥  
+सात्वतोप्यग्नि-संकाशं मुमोच शरमुत्तमम् ॥ ९ ॥  
 सोमदत्तोरसि क्रुद्धः सुपत्रं निशितं युधि।
 </details>
 
@@ -251,7 +251,7 @@ Then, fighting for the sake of Satyaki, Bhimasena hurled at the head of Somadatt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यामोहिते तु तनये बाह्लीकस्तमुपाद्रवत् ॥ ११ ॥  
+व्यामोहिते तु तनये बाह्लीकस् तम् उपाद्रवत् ॥ ११ ॥  
 विसृजन् शरवर्षाणि कालवर्षीव तोयदः।
 </details>
 
@@ -423,7 +423,7 @@ Hurled by the son of Pandu, that mace snatched away the head of Valhika, who, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नागदत्तो दृढरथो महाबाहुरयोभुजः ॥ १७ ॥  
-दृढः सुहस्तो विरजाः प्रमाथ्युग्रोऽनुयाय्यपि।
+दृढः सुहस्तो विरजाः प्रमाथ्युग्रो ऽनुयाय्यपि।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -480,7 +480,7 @@ They were Nagadatta, and Dridharatha, and Viravahu, and Ayobhuja, and Dridha, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते विद्धा व्यसवः पेतुः स्यन्दनेभ्यो हतौजसः ॥ १९ ॥  
-चण्डवातप्रभग्नास्तु पर्वताग्रान्महीरुहाः ।
+चण्ड-वात-प्रभग्नास् तु पर्वताग्रान् महीरुहाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -505,7 +505,7 @@ They were Nagadatta, and Dridharatha, and Viravahu, and Ayobhuja, and Dridha, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाराचैर्दशभिर्भीमस्तान् निहत्य तवात्मजान् ॥ २० ॥  
+नाराचैर्दशभिर् भीमस्तान् निहत्य तवात्मजान् ॥ २० ॥  
 कर्णस्य दयितं पुत्रं वृषसेनमवाकिरत्।
 </details>
 
@@ -537,7 +537,7 @@ Beholding them Bhimasena became filled with rage.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वृकरथो नाम भ्राता कर्णस्य विश्रुतः ॥ २१ ॥  
-जघान भीमं नाराचैस्तमप्यभ्यद्रवद् बली।
+जघान भीमं नाराचैस् तमप्यभ्यद्रवद् बली।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -591,7 +591,7 @@ Beholding them Bhimasena became filled with rage.
 अमर्षयन्तो निहतं शतचन्द्रं महारथम् ॥ २३ ॥  
 शकुनेर्भ्रातरो वीरा गवाक्षः शरभो विभुः।  
 सुभगो भानुदत्तश्च शूराः पञ्च महारथाः ॥ २४ ॥  
-अभिद्रुत्य शरैस्तीक्ष्णैर्भीमसेनमताडयन् ।
+अभिद्रुत्य शरैस् तीक्ष्णैर् भीमसेनम् अताडयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -625,7 +625,7 @@ He then took up a number of arrows, each capable of bearing a great strain. Aimi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स ताड्यमानो नाराचैर्वृष्टिवेगैरिवाचलः ॥ २५ ॥  
+स ताड्यमानो नाराचैर् वृष्टि-वेगैर् इवाचलः ॥ २५ ॥  
 जघान पञ्चभिर्बाणैः पञ्चैवातिरथान् बली।
 </details>
 
@@ -652,7 +652,7 @@ He then took up a number of arrows, each capable of bearing a great strain. Aimi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् दृष्ट्वा निहतान्‌ वीरान्‌ विचेलुर्नृपसत्तमाः ॥ २६ ॥  
-ततो युधिष्ठिरः क्रुद्धस्तवानीकमशातयत् ।  
+ततो युधिष्ठिरः क्रुद्ध-स्तवानीक-मशातयत् ।  
 मिषतः कुम्भयोनेस्तु पुत्राणां तव चानघ ॥ २७ ॥
 </details>
 
@@ -688,7 +688,7 @@ Bhima slew those five mighty kings with five shafts of his. Beholding those hero
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अम्बष्ठान् मालवाञ्छूरांस्त्रिगर्तान् स शिबीनपि।  
+अम्बष्ठान् माल-वाञ्छूरांस्त्रि-गर्तान् स शिबीनपि।  
 प्राहिणोन्मृत्युलोकाय क्रुद्धो युद्धे युधिष्ठिरः ॥ २८ ॥
 </details>
 
@@ -878,7 +878,7 @@ Seeing his weapon baffled, the son of Bharadwaja, filled with great wrath and de
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षिप्तानि क्षिप्यमाणानि तानि चास्त्राणि धर्मजः ॥ ३५ ॥  
-जघानास्त्रैर्महाबाहुः कुम्भयोनेरवित्रसन् ।
+जघानास् त्रैर्महा-बाहुः कुम्भयोनेरवित्रसन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,8 +904,8 @@ Seeing his weapon baffled, the son of Bharadwaja, filled with great wrath and de
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यां चिकीर्षमाणस्तु प्रतिज्ञां कुम्भसम्भवः ॥ ३६ ॥  
-प्रादुश्चक्रेऽस्त्रमैन्द्रं वै प्राजापत्यं च भारत।  
-जिघांसुर्धर्मतनयं तव पुत्रहिते रतः ॥ ३७ ॥
+प्रादुश्-चक्रे ऽस्त्रमैन्द्रं वै प्राजापत्यं च भारत।  
+जिघांसुर्धर्मत-नयं तव पुत्रहिते रतः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -940,7 +940,7 @@ The mighty-armed Pandava, however, conversant with morality, fearlessly baffled 
 
 पतिः कुरूणां गजसिंहगामी  
 विशालवक्षाः पृथुलोहिताक्षः ।  
-प्रादुश्चकारास्त्रमहीनतेजा  
+प्रादुश्चकारास् त्र-महीनतेजा  
 माहेन्द्रमन्यत् स जघान तेन ॥ ३८ ॥
 </details>
 
@@ -972,8 +972,8 @@ Then that foremost one of Kuru's race, Yudhishthira, of the gait of the elephant
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विहन्यमानेष्वस्त्रेषु द्रोणः क्रोधसमन्वितः ।  
-युधिष्ठिरवधं प्रेप्सुर्ब्राह्ममस्त्रमुदैरयत् ॥ ३९ ॥
+विहन्यमानेष्व् अस्त्रेषु द्रोणः क्रोधसमन्वितः ।  
+युधिष्ठिरवधं प्रेप्सुर्ब्राह्ममस्त्रमुदैर् अयत् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1042,7 +1042,7 @@ Seeing all his weapons baffled, Drona, filled with wrath and desirous of accompl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सैनिकमुख्यास्ते प्रशशंसुर्नरर्षभौ ।  
+ततः सैनिकमुख्यास्ते प्रशशंसुर् नरर्षभौ ।  
 द्रोणपार्थौ महेष्वासौ सर्वयुद्धविशारदौ ॥ ४२ ॥
 </details>
 

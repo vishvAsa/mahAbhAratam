@@ -24,7 +24,7 @@ title_full = "089 श्रीकृष्णका स्वागत, धृ�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रातरुत्थाय कृष्णस्तु कृतवान् सर्वमाह्निकम्।  
-ब्राह्मणैरभ्यनुज्ञातः प्रययौ नगरं प्रति ॥ १ ॥
+ब्राह्मणैर् अभ्यनुज्ञातः प्रययौ नगरं प्रति ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -73,7 +73,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धार्तराष्ट्रास्तमायान्तं प्रत्युज्जग्मुः स्वलंकृताः ।  
+धार्तराष्ट्रास् तम् आयान्तं प्रत्युज्जग्मुः स्वलंकृताः ।  
 दुर्योधनादृते सर्वे भीष्मद्रोणकृपादयः ॥ ३ ॥
 </details>
 
@@ -123,7 +123,7 @@ And the citizens by thousands, O king, on cars of diverse kinds, and many on foo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वै पथि समागम्य भीष्मेणाक्लिष्टकर्मणा।  
+स वै पथि समागम्य भीष्मेणाक्लिष्ट-कर्मणा।  
 द्रोणेन धार्तराष्ट्रैश्च तैर्वृतो नगरं ययौ ॥ ५ ॥
 </details>
 
@@ -169,7 +169,7 @@ And meeting on the way Bhishma of spotless deed, and Drona, and Dhritarashtra's 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च कश्चिद् गृहे राजंस्तदाऽऽसीद् भरतर्षभ।  
-न स्त्री न वृद्धो न शिशुर्वासुदेवदिदृक्षया ॥ ७ ॥
+न स्त्री न वृद्धो न शिशुर् वासुदेवदिदृक्षया ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -244,7 +244,7 @@ And substantial mansions, filled with high-born ladies, seemed to be on the poin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा च गतिमन्तस्ते वासुदेवस्य वाजिनः।  
-प्रणष्टगतयोऽभूवन् राजमार्गे नरैर्वृते ॥ १० ॥
+प्रणष्ट-गतयो ऽभूवन् राजमार्गे नरैर्वृते ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -268,7 +268,7 @@ And although Vasudeva's steeds were endued with great speed, yet they moved very
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स गृंह धृतराष्ट्रस्य प्राविशच्छत्रुकर्शनः।  
+स गृंह धृतराष्ट्रस्य प्राविशच्छत्रु-कर्शनः।  
 पाण्डुरं पुण्डरीकाक्षः प्रासादैरुपशोभितम् ॥ ११ ॥
 </details>
 
@@ -300,7 +300,7 @@ And that lotus-eyed grinder of foes then entered Dhritarashtra's ash-coloured pa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तिस्रः कक्ष्या व्यतिक्रम्य केशवो राजवेश्मनः।  
-वैचित्रवीर्यं राजानमभ्यगच्छदरिंदमः ॥ १२ ॥
+वैचित्रवीर्यं राजानम् अभ्यगच्छद् अरिंदमः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -324,8 +324,8 @@ And having passed through the first three chambers of the palace, that chastiser
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभ्यागच्छति दाशार्हे प्रज्ञाचक्षुर्नराधिपः ।  
-सहैव द्रोणभीष्माभ्यामुदतिष्ठन्महायशाः ॥ १३ ॥
+अभ्यागच्छति दाशार्हे प्रज्ञा-चक्षुर्नराधिपः ।  
+सहैव द्रोणभीष्माभ्यामुदतिष्ठन् महा-यशाः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -579,7 +579,7 @@ And that illustrious grinder of foes, honoured and worshipped by Dhritarashtra, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विदुरः सर्वकल्याणैरभिगम्य जनार्दनम् ।  
+विदुरः सर्व-कल्याणैर् अभिगम्य जनार्दनम् ।  
 अर्चयामास दाशार्हं सर्वकामैरुपस्थितम् ॥ २३ ॥
 </details>
 
@@ -604,7 +604,7 @@ And Madhava having duly greeted all the Kurus in their assembly, then went to th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-या मे प्रीतिः पुष्कराक्ष त्वद्दर्शनसमुद्भवा।  
+या मे प्रीतिः पुष्कराक्ष त्वद्-दर्शन-समुद्भवा।  
 सा किमाख्यायते तुभ्यमन्तरात्मासि देहिनाम् ॥ २४ ॥
 </details>
 
@@ -630,7 +630,7 @@ And he said, 'What use, O lotus-eyed one, in telling thee of the joy I feel at t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतातिथ्यं तु गोविन्दं विदुरः सर्वधर्मवित्।  
-कुशलं पाण्डुपुत्राणामपृच्छन्मधुसूदनम् ॥ २५ ॥
+कुशलं पाण्डुपुत्राणाम् अपृच्छन् मधुसूदनम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

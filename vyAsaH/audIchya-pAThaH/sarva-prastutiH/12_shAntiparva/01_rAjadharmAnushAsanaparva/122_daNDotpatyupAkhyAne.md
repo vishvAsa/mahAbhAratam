@@ -23,7 +23,7 @@ title_full = "122 दण्डकी उत्पत्ति तथा उस�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 अङ्गेषु राजा द्युतिमान् वसुहोम इति श्रुतः ॥ १ ॥
 </details>
 
@@ -179,7 +179,7 @@ One day, that crusher of foes, that friend of Sakra, viz., king Mandhatri of gre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोपसृत्य तु मान्धाता वसुहोमं नराधिपम्।  
-दृष्ट्वा प्रकृष्टतपसं विनतोऽग्रेऽभ्यतिष्ठत ॥ ७ ॥
+दृष्ट्वा प्रकृष्टतपसं विनतो ऽग्रेऽभ्यतिष्ठत ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -265,7 +265,7 @@ After this, Vasuhoma addressed his royal guest who faithfully followed the pract
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽब्रवीत्परमप्रीतो मान्धाता राजसत्तमम् ।  
+सो ऽब्रवीत्परमप्रीतो मान्धाता राजसत्तमम् ।  
 वसुहोमं महाप्राज्ञमासीनं कुरुनन्दन ॥ १० ॥
 </details>
 
@@ -395,7 +395,7 @@ I desire to know what is the origin of Chastisement. What was awake before Chast
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु राजन् यथा दण्डः सम्भूतो लोकसंग्रहः।  
-प्रजाविनयरक्षार्थं धर्मस्यात्मा सनातनः ॥ १४ ॥
+प्रजाविनय-रक्षार्थं धर्मस्यात्मा सनातनः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -500,7 +500,7 @@ The divine being, O chastiser of foes, that thus took birth from Brahman was cal
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् प्रवृत्ते सत्रे तु ब्रह्मणः पार्थिवर्षभ।  
-दृष्टरूपप्रधानत्वाद् दण्डः सोऽन्तर्हितोऽभवत् ॥ १८ ॥
+दृष्ट-रूप-प्रधानत्वाद् दण्डः सोऽन्तर्हितोऽभवत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -650,7 +650,7 @@ The Grandsire then, having worshipped the divine and eternal Vishnu, addressed t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्माच्च धर्मचरणान्नीतिर्देवी सरस्वती ।  
+तस्माच्च धर्म-चरणान्नीतिर् देवी सरस्वती ।  
 ससृजे दण्डनीतिं सा त्रिषु लोकेषु विश्रुता ॥ २५ ॥
 </details>
 
@@ -869,7 +869,7 @@ Ansumat was made the lord of all herbs, and the puissant and foremost of deities
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कालं सर्वेशमकरोत् संहारविनयात्मकम् ।  
-मृत्योश्चतुर्विभागस्य दुःखस्य च सुखस्य च ॥ ३३ ॥
+मृत्योश् चतुर्विभागस्य दुःखस्य च सुखस्य च ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -948,7 +948,7 @@ The rod of chastisement was given to Brahmana's son of subsequent birth, viz., K
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महादेवस्ततस्तस्मिन् वृत्ते यज्ञे यथाविधि।  
+महा-देवस्ततस् तस्मिन् वृत्ते यज्ञे यथाविधि।  
 दण्डं धर्मस्य गोप्तारं विष्णवे सत्कृतं ददौ ॥ ३६ ॥
 </details>
 
@@ -974,7 +974,7 @@ Upon the completion of that sacrifice according to due rites, Mahadeva, after do
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विष्णुरङ्गिरसे प्रादादङ्गिरा मुनिसत्तमः ।  
-प्रादादिन्द्रमरीचिभ्यां मरीचिर्भृगवे ददौ ॥ ३७ ॥
+प्रादाद् इन्द्र-मरीचिभ्यां मरीचिर्भृगवे ददौ ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1000,8 +1000,8 @@ Vishnu gave it to Angiras; and Angiras, that foremost of ascetics, made it over 
 
 भृगुर्ददावृषिभ्यस्तु दण्डं धर्मसमाहितम् ।  
 ऋषयो लोकपालेभ्यो लोकपालाः क्षुपाय च ॥ ३८ ॥  
-क्षुपस्तु मनवे प्रादादादित्यतनयाय च।  
-पुत्रेभ्यः श्राद्धदेवस्तु सूक्ष्मधर्मार्थकारणात् ॥ ३९ ॥
+क्षुपस्तु मनवे प्रादाद् आदित्यतनयाय च।  
+पुत्रेभ्यः श्राद्धदेवस्तु सूक्ष्म-धर्मार्थ-कारणात् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1123,7 +1123,7 @@ Fines and forfeitures are intended for striking alarm, and not for filling the k
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रो जागर्ति भगवानिन्द्रादग्निर्विभावसुः ।  
+इन्द्रो जागर्ति भगवानिन्द्रादग्निर् विभावसुः ।  
 अग्नेर्जागर्ति वरुणो वरुणाच्च प्रजापतिः ॥ ४३ ॥
 </details>
 
@@ -1169,7 +1169,7 @@ At the top of the scale, the divine Indra is awake (with the rod of chastisement
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यवसायात् ततस्तेजो जागर्ति परिपालयत्।  
-ओषध्यस्तेजसस्तस्मादोषधीभ्यश्च पर्वताः ॥ ४५ ॥  
+ओषध्यस्तेजसस्तस्मादोष-धीभ्यश् च पर्वताः ॥ ४५ ॥  
 पर्वतेभ्यश्च जागर्ति रसो रसगुणात् तथा।  
 जागर्ति निर्ऋतिर्देवी ज्योतींषि निर्ऋतेरपि ॥ ४६ ॥
 </details>
@@ -1193,7 +1193,7 @@ At the top of the scale, the divine Indra is awake (with the rod of chastisement
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेदाः प्रतिष्ठा ज्योतिर्भ्यस्ततो हयशिराः प्रभुः।  
-ब्रह्मा पितामहस्तस्माज्जागर्ति प्रभुरव्ययः ॥ ४७ ॥
+ब्रह्मा पितामहस् तस्माज् जागर्ति प्रभुरव्ययः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

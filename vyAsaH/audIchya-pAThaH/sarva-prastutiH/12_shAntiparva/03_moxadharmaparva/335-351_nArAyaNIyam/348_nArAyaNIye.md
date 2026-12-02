@@ -113,7 +113,7 @@ At first, the element of Earth becomes merged in Water and nothing then is seen 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नूनमेकान्तधर्मोऽयं श्रेष्ठो नारायणप्रियः ।  
+नूनम् एकान्त-धर्मो ऽयं श्रेष्ठो नारायणप्रियः ।  
 अगत्वा गतयस्तिस्रो यद् गच्छत्यव्ययं हरिम् ॥ ४ ॥
 </details>
 
@@ -479,7 +479,7 @@ From it sprang the Daitya Kaitabha made up of the attribute of Rajas.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिःपरिक्रान्तवानेतत् सुपर्णो धर्ममुत्तमम् ।  
+त्रिः-परिक्रान्तवान् एतत् सुपर्णो धर्ममुत्तमम् ।  
 यस्मात् तस्माद् व्रतं ह्येतत् त्रिसौपर्णमिहोच्यते ॥ २१ ॥
 </details>
 
@@ -569,7 +569,7 @@ They beheld within it Brahma of immeasurable effulgence, engaged in creating the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा भूयः श्रवणजा सृष्टिरासीन्महात्मनः।  
+यदा भूयः श्रवणजा सृष्टिर् आसीन् महात्मनः।  
 ब्रह्मणः पुरुषव्याघ्र तत्र कीर्तयतः शृणु ॥ २५ ॥
 </details>
 
@@ -833,7 +833,7 @@ Thou art the foremost of all abodes.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मप्रतिष्ठाहेतोश्च मनुं स्वारोचिषं ततः।  
+धर्म-प्रतिष्ठाहेतोश् च मनुं स्वारोचिषं ततः।  
 अध्यापयामास तदा लोकानां हितकाम्यया ॥ ३६ ॥
 </details>
 
@@ -885,7 +885,7 @@ Thou, O puissant one, art the ocean of Yoga with all its branches. Thou art the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शङ्खपदश्चापि पुत्रमात्मजमौरसम् ।  
-दिशां पालं सुवर्णाभमध्यापयत भारत।  
+दिशां पालं सुवर्णाभम् अध्यापयत भारत।  
 सोऽन्तर्दधे ततो भूयः प्राप्ते त्रेतायुगे पुनः ॥ ३८ ॥
 </details>
 
@@ -974,7 +974,7 @@ O Lord, My sixth birth was, through thee, from an egg.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वीरणश्चाप्यधीत्यैनं रैभ्याय मुनये ददौ।  
+वीरणश् चाप्य् अधीत्यैनं रैभ्याय मुनये ददौ।  
 रैभ्यः पुत्राय शुद्धाय सुव्रताय सुमेधसे ॥ ४२ ॥  
 कुक्षिनाम्ने स प्रददौ दिशां पालाय धर्मिणे।  
 ततोऽप्यन्तर्दधे भूयो नारायणमुखोद्‌भवः ॥ ४३ ॥
@@ -1075,7 +1075,7 @@ The Vedas are my eyes. Hence, I transcend Time itself. Those Vedas, which consti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्येष्ठाच्चाप्यनुसंक्रान्तो राजानमविकम्पनम् ।  
+ज्येष्ठाच् चाप्य् अनुसंक्रान्तो राजानमविकम्पनम् ।  
 अन्तर्दधे ततो राजन्नेष धर्मः प्रभो हरेः ॥ ४७ ॥
 </details>
 
@@ -1308,7 +1308,7 @@ Of immeasurable prowess, he was under the influence of Yoga-sleep, his body stre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकव्यूहविभागो वा क्वचिद् द्विर्व्यूहसंज्ञितः।  
-त्रिर्व्यूहश्चापि संख्यातश्चतुर्व्यूहश्च दृश्यते ॥ ५७ ॥
+त्रिर्व्यूहश्चापि संख्यातश् चतुर्-व्यूहश् च दृश्यते ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1347,7 +1347,7 @@ Of immeasurable prowess, he was under the influence of Yoga-sleep, his body stre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनश्च प्रथितं राजन् पञ्चेन्द्रियसमीरणम्।  
+मनश्च प्रथितं राजन् पञ्चेन्द्रिय-समीरणम्।  
 एष लोकविधिर्धीमानेष लोकविसर्गकृत् ॥ ५९ ॥
 </details>
 
@@ -1408,9 +1408,9 @@ Of immeasurable prowess, he was under the influence of Yoga-sleep, his body stre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकान्तिनो हि पुरुषा दुर्लभा बहवो नृप।  
-यद्येकान्तिभिराकीर्णं जगत् स्यात् कुरुनन्दन ॥ ६२ ॥  
+यद्य् एकान्तिभिर् आकीर्णं जगत् स्यात् कुरुनन्दन ॥ ६२ ॥  
 अहिंसकैरात्मविद्भिः सर्वभूतहिते रतैः ।  
-भवेत् कृतयुगप्राप्तिराशीःकर्मविवर्जिता ॥ ६३ ॥
+भवेत् कृत-युग-प्राप्तिर् आशीःकर्म-विवर्जिता ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1512,7 +1512,7 @@ Endued with the attributes of Rajas and Tamas, they said.--'This is that Being o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं बहुविधं धर्मं प्रतिबुद्धैर्निषेवितम्।  
+एवं बहुविधं धर्मं प्रतिबुद्धैर् निषेवितम्।  
 न कुर्वन्ति कथं विप्रा अन्ये नानाव्रते स्थिताः ॥ ६७ ॥
 </details>
 
@@ -1724,7 +1724,7 @@ It was thus that Narayana, having assumed the form equipt with the horse-head, s
 
 राजसी तामसी चैव व्यामिश्रे प्रकृती स्मृते।  
 तदात्मकं हि पुरुषं जायमानं विशाम्पते ॥ ७६ ॥  
-प्रवृत्तिलक्षणैर्युक्तं नावेक्षति हरिः स्वयम्।
+प्रवृत्ति-लक्षणैर् युक्तं नावेक्षति हरिः स्वयम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

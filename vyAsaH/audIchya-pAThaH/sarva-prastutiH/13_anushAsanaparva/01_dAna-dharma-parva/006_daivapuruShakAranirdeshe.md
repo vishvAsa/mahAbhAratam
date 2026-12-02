@@ -59,7 +59,7 @@ _युधिष्ठिरने पूछा—_ सम्पूर्ण श
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 वसिष्ठस्य च संवादं ब्रह्मणश्च युधिष्ठिर ॥ २ ॥
 </details>
 
@@ -112,7 +112,7 @@ In olden times the adorable Vasishtha enquired of Brahma as to which among these
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पद्मोद्भवो राजन् देवदेवः पितामहः।  
-उवाच मधुरं वाक्यमर्थवद्धेतुभूषितम् ॥ ४ ॥
+उवाच मधुरं वाक्यम् अर्थवद्धेतुभूषितम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -407,7 +407,7 @@ Even so does one attain to heaven, and all the objects of enjoyment, as also the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्योतींषि त्रिदशा नागा यक्षाश्चन्द्रार्कमारुताः।  
+ज्योतींषि त्रिदशा नागा यक्षाश् चन्द्रार्कमारुताः।  
 सर्वं पुरुषकारेण मानुष्याद् देवतां गताः ॥ १४ ॥
 </details>
 
@@ -718,7 +718,7 @@ There is a constant rivalry between the deities and the Rishis, and if they all 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न दैवतानि लोकेऽस्मिन् व्यापारं यान्ति कस्यचित्।  
-व्यासङ्गं जनयन्त्युग्रमात्माभिभवशङ्कया ॥ २४ ॥
+व्यासङ्गं जनयन्त्युग्रमात्माभिभव-शङ्कया ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -877,7 +877,7 @@ Destiny thwarts not the man that has attained to virtue and righteousness.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरा ययातिर्विभ्रष्टश्च्यावितः पतितः क्षितौ।  
+पुरा ययातिर्विभ्रष्टश् च्यावितः पतितः क्षितौ।  
 पुनरारोपितः स्वर्गं दौहित्रैः पुण्यकर्मभिः ॥ ३० ॥
 </details>
 
@@ -907,7 +907,7 @@ In olden times, Yayati, falling from his high estate in heaven descended on the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरूरवाश्च राजर्षिर्द्विजैरभिहितः पुरा ।  
+पुरूरवाश्च राजर्षिर् द्विजैर् अभिहितः पुरा ।  
 ऐल इत्यभिविख्यातः स्वर्गं प्राप्तो महीपतिः ॥ ३१ ॥
 </details>
 
@@ -987,7 +987,7 @@ Aswatthaman and Rama, though both warriors and sons of Munis, failed to attain t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वसुर्यज्ञशतैरिष्ट्वा द्वितीय इव वासवः।  
+वसुर्यज्ञशतैर् इष्ट्वा द्वितीय इव वासवः।  
 मिथ्याभिधानेनैकेन रसातलतलं गतः ॥ ३४ ॥
 </details>
 
@@ -1073,7 +1073,7 @@ Was not Janamejaya, who followed the foot-prints of Sakra, checked and put down 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अज्ञानाद् ब्राह्मणं हत्वा स्पृष्टो बालवधेन च।  
-वैशम्पायनविप्रर्षिः किं दैवेन न वारितः ॥ ३७ ॥
+वैशम्पायन-विप्रर्षिः किं दैवेन न वारितः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1163,7 +1163,7 @@ The royal sage Dhundhumara was overwhelmed with decrepitude even while engaged i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्डवानां हृतं राज्यं धार्तराष्ट्रैर्महाबलैः।  
+पाण्डवानां हृतं राज्यं धार्तराष्ट्रैर् महा-बलैः।  
 पुनः प्रत्याहृतं चैव न दैवाद् भुजसंश्रयात् ॥ ४० ॥
 </details>
 
@@ -1452,7 +1452,7 @@ By the influence of Destiny, and by putting forth individual Exertion, do men at
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभ्युत्थानेन दैवस्य समारब्धेन कर्मणा।  
-विधिना कर्मणा चैव स्वर्गमार्गमवाप्नुयात् ॥ ४९ ॥
+विधिना कर्मणा चैव स्वर्ग-मार्गमवाप्नुयात् ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

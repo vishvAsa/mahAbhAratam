@@ -292,7 +292,7 @@ As the monarch, afflicted with hunger and thirst, was proceeding through the woo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कशाप्रहाराभिहतस्ततः स मुनिसत्तमः ।  
+कशा-प्रहाराभिहतस् ततः स मुनिसत्तमः ।  
 तं शशाप नृपश्रेष्ठं वासिष्ठः क्रोधमूर्च्छितः ॥ १२ ॥
 </details>
 
@@ -354,7 +354,7 @@ That best of monarchs, enraged at the Rishi, refusing to yield him the way, acte
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो याज्यनिमित्ते तु विश्वामित्रवसिष्ठयोः।  
+ततो याज्यनिमित्ते तु विश्वामि-त्रवसिष्ठयोः।  
 वैरमासीत् तदा तं तु विश्वामित्रोऽन्वपद्यत ॥ १५ ॥
 </details>
 
@@ -542,7 +542,7 @@ Then that best of monarchs, thus cursed by Saktri, desiring to propitiate the Ri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शापात् तस्य तु विप्रर्षेर्विश्वामित्रस्य चाज्ञया।  
+शापात् तस्य तु विप्रर्षेर् विश्वामित्रस्य चाज्ञया।  
 राक्षसः किंकरो नाम विवेश नृपतिं तदा ॥ २१ ॥
 </details>
 
@@ -572,7 +572,7 @@ And, O chief of the Kurus, Viswamitra, ascertaining the disposition of the king 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विश्वामित्रोऽप्यपाक्रामत् तस्माद् देशादरिंदम ॥ २२ ॥
+विश्वामित्रो ऽप्यपाक्रामत् तस्माद् देशादरिंदम ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -841,7 +841,7 @@ Having said this, the monarch went away, but the Brahmana stayed on there.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् संस्कृत्य विधिवदन्नोपहितमाशु वै।  
+एतत् संस्कृत्य विधिवद् अन्नोपहितम् आशु वै।  
 तस्मै प्रादाद् ब्राह्मणाय क्षुधिताय तपस्विने ॥ ३३ ॥
 </details>
 
@@ -862,7 +862,7 @@ Having said this, the monarch went away, but the Brahmana stayed on there.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स सिद्धचक्षुषा दृष्ट्‌वा तदन्नं द्विजसत्तमः।  
-अभोज्यमिदमित्याह क्रोधपर्याकुलेक्षणः ॥ ३४ ॥
+अभोज्यमिदमित्याह क्रोध-पर्याकुलेक्षणः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -948,7 +948,7 @@ A Brahmana waiteth for me in the hope of food.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्विरनुव्याहृते राज्ञः स शापो बलवानभूत्।  
-रक्षोबलसमाविष्टो विसंज्ञश्चाभवन्नृपः ॥ ३७ ॥
+रक्षोबलसमाविष्टो वि-संज्ञश् चाभवन् नृपः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1199,7 +1199,7 @@ And, O son of Pandu, when the illustrious one found that death did not result fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं तदा सुसमिद्धोऽपि न ददाह हुताशनः।  
-दीप्यमानोऽप्यमित्रघ्न शीतोऽग्निरभवत् ततः ॥ ४७ ॥
+दीप्यमानो ऽप्यमित्रघ्न शीतोऽग्निरभवत् ततः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

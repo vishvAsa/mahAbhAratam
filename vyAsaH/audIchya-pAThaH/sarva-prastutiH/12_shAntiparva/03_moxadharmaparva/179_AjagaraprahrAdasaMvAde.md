@@ -58,7 +58,7 @@ _राजा युधिष्ठिरने पूछा—_ पिताम
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 प्रह्रादस्य च संवादं मुनेराजगरस्य च ॥ २ ॥
 </details>
 
@@ -131,7 +131,7 @@ _भीष्मजी कहते हैं—_ राजन्! इस वि
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वस्थः शक्तो मृदुर्दान्तो निर्विधित्सोऽनसूयकः।  
+स्वस्थः शक्तो मृदुर्दान्तो निर्विधित्सो ऽनसूयकः।  
 सुवाक् प्रगल्भो मेधावी प्राज्ञश्चरसि बालवत् ॥ ४ ॥
 </details>
 
@@ -322,7 +322,7 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पश्य प्रह्राद भूतानामुत्पत्तिमनिमित्ततः ।  
+पश्य प्रह्राद भूतानाम् उत्पत्तिमनिमित्ततः ।  
 ह्रासं वृद्धिं विनाशं च न प्रहृष्ये न च व्यथे॥१०॥
 </details>
 
@@ -561,7 +561,7 @@ Sometimes people feed me with costly viands in profusion, sometimes with a small
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति भूतानि सम्पश्यन्ननुषक्तानि मृत्युना।  
+इति भूतानि सम्पश्यन्न् अनुषक्तानि मृत्युना।  
 सर्वसामान्यगो विद्वान् कृतकृत्यः सुखं स्वपे ॥ १८ ॥
 </details>
 
@@ -793,7 +793,7 @@ The rigid vow I have adopted is called Ajagara.
 
 अचलितमतिरच्युतः स्वधर्मात्  
 परिमितसंसरणः परावरज्ञः ।  
-विगतभयकषायलोभमोहो  
+विगत-भय-कषाय–लोभमोहो  
 व्रतमिदमाजगरं शुचिश्चरामि ॥ २६ ॥
 </details>
 
@@ -827,8 +827,8 @@ With a pure heart I conduct myself according to it. My mind never swerves from t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनियतफलभक्ष्यभोज्यपेयं  
-विधिपरिणामविभक्तदेशकालम् ।  
+अनियत-फल-भक्ष्यभोज्य्-अपेयं  
+विधि-परिणाम-विभक्त-देश-कालम् ।  
 हृदयसुखमसेवितं कदर्यै-  
 र्व्रतमिदमाजगरं शुचिश्चरामि ॥ २७ ॥
 </details>
@@ -899,7 +899,7 @@ Divested of fear and attachment and errors of judgment and pride, and endued wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहुविधमनुदृश्य चार्थहेतोः  
-कृपणमिहार्यमनार्यमाश्रयन्तम् ।  
+कृपणम् इहार्य-मनार्यमाश्रयन्तम् ।  
 उपशमरुचिरात्मवान् प्रशान्तो  
 व्रतमिदमाजगरं शुचिश्चरामि ॥ २९ ॥
 </details>
@@ -933,7 +933,7 @@ Divested of fear and attachment and errors of judgment and pride, and endued wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुखमसुखमलाभमर्थलाभं  
+सुखम् असुख-मलाभम् अर्थ-लाभं  
 रतिमरतिं मरणं च जीवितं च।  
 विधिनियतमवेक्ष्य तत्त्वतोऽहं  
 व्रतमिदमाजगरं शुचिश्चरामि ॥ ३० ॥
@@ -967,8 +967,8 @@ Without restrictions of any kind in respect of bed and food, endued by my nature
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपगतभयरागमोहदर्पो  
-धृतिमतिबुद्धिसमन्वितः प्रशान्तः ।  
+अपगत-भयरागमोहदर्पो  
+धृति-मति-बुद्धि-समन्वितः प्रशान्तः ।  
 उपगतफलभोगिनो निशम्य  
 व्रतमिदमाजगरं शुचिश्चरामि ॥ ३१ ॥
 </details>
@@ -997,7 +997,7 @@ Without restrictions of any kind in respect of bed and food, endued by my nature
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनियतशयनासनः प्रकृत्या  
-दमनियमव्रतसत्यशौचयुक्तः ।  
+दम-नियम-व्रत-सत्यशौच-युक्तः ।  
 अपगतफलसंचयः प्रहृष्टो  
 व्रतमिदमाजगरं शुचिश्चरामि ॥ ३२ ॥
 </details>
@@ -1036,8 +1036,8 @@ Learned men possessed of great intelligence, desirous of proclaiming their own f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपगतमसुखार्थमीहनार्थै-  
-रुपगतबुद्धिरवेक्ष्य चात्मसंस्थम् ।  
+अपगतम् असुखार्थम् ईहनार्थै-  
+रुपगत-बुद्धिर् अवेक्ष्य चात्मसंस्थम् ।  
 तृषितमनियतं मनो नियन्तुं  
 व्रतमिदमाजगरं शुचिश्चरामि । ३३ ॥
 </details>
@@ -1077,8 +1077,8 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हृदयमनुरुध्य वाङ्‌मनो वा  
-प्रियसुखदुर्लभतामनित्यतां च ।  
-तदुभयमुपलक्षयन्निवाहं  
+प्रिय-सुख-दुर्लभतामनित्यतां च ।  
+तद् उभयम् उपलक्षयन्निवाहं  
 व्रतमिदमाजगरं शुचिश्चरामि ॥ ३४ ॥
 </details>
 
@@ -1117,7 +1117,7 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहुकथितमिदं हि बुद्धिमद्भिः  
-कविभिरपि प्रथयद्भिरात्मकीर्तिम् ।  
+कविभिरपि प्रथयद्भिर् आत्म-कीर्तिम् ।  
 इदमिदमिति तत्र तत्र हन्त  
 स्वपरमतैर्गहनं प्रतर्कयद्भिः ॥ ३५ ॥
 </details>
@@ -1146,8 +1146,8 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदिदमनुनिशम्य विप्रपातं  
-पृथगभिपन्नमिहाबुधैर्मनुष्यैः ।  
-अनवसितमनन्तदोषपारं  
+पृथग्-अभिपन्नमिहाबुधैर् मनुष्यैः ।  
+अनवसितम् अनन्त-दोष-पारं  
 नृषु विहरामि विनीतदोषतृष्णः ॥ ३६ ॥
 </details>
 
@@ -1181,7 +1181,7 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 
 अजगरचरितं व्रतं महात्मा  
 य इह नरोऽनुचरेद् विनीतरागः।  
-अपगतभयलोभमोहमन्युः
+अपगत-भय-लोभ-मोहमन्युः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

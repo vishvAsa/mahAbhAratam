@@ -62,7 +62,7 @@ _युधिष्ठिरने पूछा—_ पितामह! सं�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 नारदस्य च संवादं समङ्गस्य च भारत ॥ २ ॥
 </details>
 
@@ -452,7 +452,7 @@ Such a man is said to be beyond the influence of pride. That the Understanding c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नास्ति बुद्धिरयुक्तस्य नायोगाद् विन्दते सुखम्।  
-धृतिश्च दुःखत्यागश्चेत्युभयं तु सुखं नृप ॥ १६ ॥
+धृतिश्च दुःख-त्यागश् चेत्य् उभयं तु सुखं नृप ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -547,7 +547,7 @@ Men of knowledge, however, conversant with Adhyatma and armed with fortitude, ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च मृत्योर्न चाधर्मान्न लोभान्न कुतश्चन।  
-पीतामृतस्येवात्यन्तमिह वामुत्र वा भयम् ॥ २० ॥
+पीतामृतस्येवात्यन्तम् इह वामुत्र वा भयम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

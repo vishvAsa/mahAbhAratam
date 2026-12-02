@@ -125,7 +125,7 @@ And them, filled with wrath, the Matsya king spoke unto Kanka seated there like 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स किलाक्षातिवापस्त्वं सभास्तारो मया वृतः।  
-अथ राजासने कस्मादुपविष्टस्त्वलंकृतः ॥ ७ ॥
+अथ राजासने कस्माद् उपविष्टस् त्व् अलंकृतः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -189,7 +189,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रस्यार्धासनं राजन्नयमारोढुमर्हति ।  
+इन्द्रस्यार्धासनं राजन्न् अयम् आरोढुम् अर्हति ।  
 ब्रह्मण्यः श्रुतवांस्त्यागी यज्ञशीलो दृढव्रतः ॥ ९ ॥
 </details>
 
@@ -252,7 +252,7 @@ Devoted to the Brahmanas, acquainted with the Vedas, indifferent to luxury and c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न देवा नासुराः केचिन्न मनुष्या न राक्षसाः।  
-गन्धर्वयक्षप्रवराः सकिन्नरमहोरगाः ॥ १२ ॥
+गन्धर्व यक्ष-प्रवराः सकिन्नरमहोरगाः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -419,7 +419,7 @@ The achievements of this king resemble the sun himself of blazing effulgence. An
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रिंशदेनं सहस्राणि रथाः काञ्चनमालिनः।  
-सदश्वैरुपसम्पन्नाः पृष्ठतोऽनुययुस्तदा ॥ १९ ॥
+सदश्वैर् उपसम्पन्नाः पृष्ठतोऽनुययुस्तदा ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

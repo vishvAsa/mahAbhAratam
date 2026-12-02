@@ -182,7 +182,7 @@ That great son of Swaha--the great Adbhuta fire is the soul of the waters and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दहन् मृतानि भूतानि तस्याग्निर्भरतोऽभवत्।  
+दहन् मृतानि भूतानि तस्याग्निर् भरतो ऽभवत्।  
 अग्निष्टोमे च नियतः क्रतुश्रेष्ठो भरस्य तु ॥ ६ ॥
 </details>
 
@@ -307,9 +307,9 @@ Searching for him in every direction, the gods could not (once) find him out and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रेष्य चाग्निरथर्वाणमन्यं देशं ततोऽगमत्।  
-मत्स्यास्तस्य समाचख्युः क्रुद्धस्तानग्निरब्रवीत् ।  
-भक्ष्या वै विविधैर्भावैर्भविष्यथ शरीरिणाम् ॥ १० ॥
+प्रेष्य चाग्निर् अथर्वाणम् अन्यं देशं ततोऽगमत्।  
+मत्स्यास्तस्य समाचख्युः क्रुद्धस्तानग्निर् अब्रवीत् ।  
+भक्ष्या वै विविधैर् भावैर् भविष्यथ शरीरिणाम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -442,7 +442,7 @@ Force and scent arose from his pus; the Deodar pine from his bones; glass from h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यकृत् कृष्णायसं तस्य त्रिभिरेव बभुः प्रजाः।  
-नखास्तस्याभ्रपटलं शिराजालानि विद्रुमम् ॥ १५ ॥
+नखास्तस्याभ्र-पटलं शिराजालानि विद्रुमम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -496,7 +496,7 @@ Thus leaving his material body, he remained absorbed in (spiritual) meditation.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भृग्वङ्गिरादिभिर्भूयस्तपसोत्थापितस्तदा ।  
+भृग्वङ्गिरादिभिर् भूयस्तपसोत्थापितस्तदा ।  
 भृशं जज्वाल तेजस्वी तपसाऽऽप्यायितः शिखी ॥ १७ ॥
 </details>
 
@@ -527,8 +527,8 @@ He was roused by the penance of Bhrigu and Angiras.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा ऋषिं भयाच्चापि प्रविवेश महार्णवम्।  
-तस्मिन् नष्टे जगद् भीतमथर्वाणमथाश्रितम्।  
-अर्चयामासुरेवैनमथर्वाणं सुरादयः ॥ १८ ॥
+तस्मिन् नष्टे जगद् भीतम् अथर्वाणम् अथाश्रितम्।  
+अर्चयामासुरेवैनम् अथर्वाणं सुरादयः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -563,8 +563,8 @@ The powerful fire thus gratified with penance, blazed forth intensely.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथर्वा त्वसृजल्लोकानात्मनाऽऽलोक्य पावकम् ।  
-मिषतां सर्वभूतानामुन्ममाथ महार्णवम् ॥ १९ ॥
+अथर्वा त्वसृजल्लोकान् आत्मनाऽऽलोक्य पावकम् ।  
+मिषतां सर्व-भूतानाम् उन्ममाथ महार्णवम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -745,7 +745,7 @@ The fire called Adbhuta had a wife of the name of Priya, and Vibhu was the eldes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रिः पुत्रान् स्रष्टुकामस्तानेवात्मन्यधारयत् ॥ २८ ॥  
+अत्रिः पुत्रान् स्रष्टु-कामस्तानेवात्मन्यधारयत् ॥ २८ ॥  
 तस्य तद्ब्रह्मणः कार्यान्निर्हरन्ति हुताशनाः।
 </details>
 
@@ -789,7 +789,7 @@ All this race of fires, first-born of the spirit of Brahma, sprang also from the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेते महात्मानः कीर्तितास्तेऽग्नयो मया ॥ २९ ॥  
-अप्रमेया यथोत्पन्नाः श्रीमन्तस्तिमिरापहाः ।
+अप्रमेया यथोत्पन्नाः श्रीमन्तस् तिमिरापहाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -882,7 +882,7 @@ For like the Jyotishtoma sacrifice he came out of Angiras body in various forms.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येष वंशः सुमहानग्नीनां कीर्तितो मया।  
-योऽर्चितो विविधैर्मन्त्रैर्हव्यं वहति देहिनाम् ॥ ३२ ॥
+योऽर्चितो विविधैर् मन्त्रैर् हव्यं वहति देहिनाम् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

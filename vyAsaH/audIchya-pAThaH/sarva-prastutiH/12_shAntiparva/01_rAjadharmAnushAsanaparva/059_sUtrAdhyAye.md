@@ -23,7 +23,7 @@ title_full = "059 ब्रह्माजीके नीतिशास्त�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कल्यं समुत्थाय कृतपूर्वाह्णिकक्रियाः।  
+ततः कल्यं समुत्थाय कृत-पूर्वाह्णिक-क्रियाः।  
 ययुस्ते नगराकारै रथैः पाण्डवयादवाः ॥ १ ॥
 </details>
 
@@ -55,7 +55,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 प्रतिपद्य कुरुक्षेत्रं भीष्ममासाद्य चानघ।  
 सुखां च रजनीं पृष्ट्वा गाङ्‌गेयं रथिनां वरम् ॥ २ ॥  
-व्यासादीनभिवाद्यर्षीन् सर्वैस्तैश्चाभिनन्दिताः ।  
+व्यासादीन् अभिवाद्यर्षीन् सर्वैस् तैश् चाभिनन्दिताः ।  
 निषेदुरभितो भीष्मं परिवार्य समन्ततः ॥ ३ ॥
 </details>
 
@@ -150,10 +150,10 @@ _युधिष्ठिर बोले—_ शत्रुओंको सं
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तुल्यपाणिभुजग्रीवस्तुल्यबुद्धीन्द्रियात्मकः ।  
+तुल्य-पाणिभुज-ग्रीवस्तुल्य-बुद्धीन्द्रियात्मकः ।  
 तुल्यदुःखसुखात्मा च तुल्यपृष्ठमुखोदरः ॥ ६ ॥  
 तुल्यशुक्रास्थिमज्जा च तुल्यमांसासृगेव च।  
-निःश्वासोच्छ्‌वासतुल्यश्चतुल्यप्राणशरीरवान् ॥ ७ ॥  
+निःश्वासोच्छ्‌वासतुल्यश्चतुल्य-प्राण-शरीरवान् ॥ ७ ॥  
 समानजन्ममरणः समः सर्वैर्गुणैर्नृणाम् ।  
 विशिष्टबुद्धीन् शूरांश्च कथमेकोऽधितिष्ठति ॥ ८ ॥
 </details>
@@ -323,8 +323,8 @@ Why is it that if one man becomes delighted, the whole world becomes delighted, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाल्यमानास्तथान्योन्यं नरा धर्मेण भारत।  
-खेदं परमुपाजग्मुस्ततस्तान् मोह आविशत् ॥ १५ ॥
+पाल्यमानास् तथान्योन्यं नरा धर्मेण भारत।  
+खेदं परमुपाजग्मुस् ततस्तान् मोह आविशत् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -572,7 +572,7 @@ Overcome with fear, O tiger among men, they sought the protection of Brahmana.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगवन् नरलोकस्थं ग्रस्तं ब्रह्म सनातनम्।  
-लोभमोहादिभिर्भावैस्ततो नो भयमाविशत् ॥ २४ ॥
+लोभ-मोहादिभिर् भावैस् ततो नो भयमाविशत् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -597,7 +597,7 @@ Having gratified the divine Grandsire of the universe, the gods, afflicted with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मणश्च प्रणाशेन धर्मो व्यनशदीश्वर।  
-ततः स्म समतां याता मर्त्यैस्त्रिभुवनेश्वर ॥ २५ ॥
+ततः स्म समतां याता मर्त्यैस् त्रि-भुवनेश्वर ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -621,7 +621,7 @@ Having gratified the divine Grandsire of the universe, the gods, afflicted with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधो हि वर्षमस्माकं नरास्तूर्ध्वप्रवर्षिणः।  
+अधो हि वर्षमस्माकं नरास् तूर्ध्वप्रवर्षिणः।  
 क्रियाव्युपरमात् तेषां ततो गच्छाम संशयम् ॥ २६ ॥
 </details>
 
@@ -652,7 +652,7 @@ Ye foremost of gods, let your fears be dispelled!'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र निःश्रेयसं यन्नस्तद् ध्यायस्व पितामह।  
-त्वत्प्रभावसमुत्थोऽसौ स्वभावो नो विनश्यति ॥ २७ ॥
+त्वत्-प्रभाव-समुत्थो ऽसौ स्वभावो नो विनश्यति ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -681,7 +681,7 @@ The Grandsire then composed by his own intelligence a treatise consisting of a h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तानुवाच सुरान् सर्वान् स्वयम्भूर्भगवांस्ततः।  
+तानुवाच सुरान् सर्वान् स्वयम्भूर् भगवांस्ततः।  
 श्रेयोऽहं चिन्तयिष्यामि व्येतु वो भीःसुरर्षभाः ॥ २८ ॥
 </details>
 
@@ -706,7 +706,7 @@ In it were treated the subject of Virtue, Profit, and Pleasure. Which the Self-b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽध्यायसहस्राणां शतं चक्रे स्वबुद्धिजम्।  
+ततो ऽध्याय-सहस्राणां शतं चक्रे स्वबुद्धिजम्।  
 यत्र धर्मस्तथैवार्थः कामश्चैवाभिवर्णितः ॥ २९ ॥  
 त्रिवर्ग इति विख्यातो गण एष स्वयम्भुवा।
 </details>
@@ -934,7 +934,7 @@ The subjects also of behaviour towards counsellors, of spies, the indications of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संधिश्च त्रिविधाभिख्यो हीनो मध्यस्तथोत्तमः।  
-भयसत्कारवित्ताख्यं कार्त्स्न्येन परिवर्णितम् ॥ ३७ ॥
+भय-सत्कार-वित्ताख्यं कार्त्स्न्येन परिवर्णितम् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1001,8 +1001,8 @@ The three kinds of attributes, viz., bad, middling, and good, of the aggregate o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकाशश्चाप्रकाशश्च दण्डोऽथ परिशब्दितः ।  
-प्रकाशोऽष्टविधस्तत्र गुह्यश्च बहुविस्तरः ॥ ४० ॥
+प्रकाशश्चाप्रकाशश् च दण्डोऽथ परिशब्दितः ।  
+प्रकाशो ऽष्टविधस् तत्र गुह्यश्च बहुविस्तरः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1038,7 +1038,7 @@ Chastisements of two kinds, viz., open and secret, were indicated. The eight kin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथा नागा हयाश्चैव पादाताश्चैव पाण्डव।  
-विष्टिर्नावश्चराश्चैव देशिका इति चाष्टमम् ॥ ४१ ॥  
+विष्टिर् नावश्चराश्चैव देशिका इति चाष्टमम् ॥ ४१ ॥  
 अङ्गान्येतानि कौरव्य प्रकाशानि बलस्य तु।
 </details>
 
@@ -1075,7 +1075,7 @@ Cars, elephants, horses, and foot-soldiers, O son of Pandu, impressed labourers,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जङ्गमाजङ्गमाश्चोक्ताश्चूर्णयोगा विषादयः ॥ ४२ ॥
+जङ्गमाजङ्गमाश्चोक्ताश्चूर्ण-योगा विषादयः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1225,7 +1225,7 @@ The use and administration of movable and immovable poison were also mentioned i
 चोरैराटविकैश्चोग्रैः परराष्ट्रस्य पीडनम् ॥ ४८ ॥  
 अग्निदैर्गरदैश्चैव प्रतिरूपककारकैः ।  
 श्रेणिमुख्योपजापेन वीरुधश्छेदनेन च ॥ ४९ ॥  
-दूषणेन च नागानामातङ्कजननेन च।  
+दूषणेन च नागानाम् आतङ्क-जननेन च।  
 आराधनेन भक्तस्य प्रत्ययोपार्जनेन च ॥ ५० ॥
 </details>
 
@@ -1277,8 +1277,8 @@ The fierce vices, O chief of the Kurus, born of temper, and those born of lust, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सप्ताङ्गस्य च राज्यस्य ह्रासवृद्धिसमञ्जसम्।  
-दूतसामर्थ्यसंयोगात् सराष्ट्रस्य विवर्धनम् ॥ ५१ ॥  
+सप्ताङ्गस्य च राज्यस्य ह्रास-वृद्धि-समञ्जसम्।  
+दूत-सामर्थ्य-संयोगात् सराष्ट्रस्य विवर्धनम् ॥ ५१ ॥  
 अरिमध्यस्थमित्राणां सम्यक् चोक्तं प्रपञ्चनम्।  
 अवमर्दः प्रतीघातस्तथैव च बलीयसाम् ॥ ५२ ॥
 </details>
@@ -1386,7 +1386,7 @@ The characteristics and uses of Panavas, Anakas, conchs, and drums.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुश्चेष्टितं च विविधं वृत्तिश्चैवानुवर्तिनाम्।  
+दुश्चेष्टितं च विविधं वृत्तिश् चैवानुवर्तिनाम्।  
 शङ्कितत्वं च सर्वस्य प्रमादस्य च वर्जनम् ॥ ५६ ॥  
 अलब्धलाभो लब्धस्य तथैव च विवर्धनम्।  
 प्रदानं च विवृद्धस्य पात्रेभ्यो विधिवत्ततः ॥ ५७ ॥  
@@ -1532,7 +1532,7 @@ The diverse means of acquisition, the desire for diverse kinds of wealth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चैत्यद्रुमावमर्दश्च रोधः कर्मानुशासनम् ।  
+चैत्य-द्रुमावमर्दश् च रोधः कर्मानुशासनम् ।  
 अपस्करोऽथ वसनं तथोपायाश्च वर्णिताः ॥ ६३ ॥
 </details>
 
@@ -1760,7 +1760,7 @@ All those means, O tiger among kings, by which men might be prevented from devia
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मश्चार्थश्च कामश्च मोक्षश्चात्रानुवर्णिताः ।  
+धर्मश्चार्थश्च कामश्च मोक्षश् चात्रानुवर्णिताः ।  
 उपायाश्चार्थलिप्सा च विविधा भूरिदक्षिण ॥ ७२ ॥
 </details>
 
@@ -1827,7 +1827,7 @@ Assisted by chastisement, this science will protect the world.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यैर्यैरुपायैर्लोकस्तु न चलेदार्यवर्त्मनः ।  
-तत् सर्वं राजशार्दूल नीतिशास्त्रेऽभिवर्णितम् ॥ ७४ ॥
+तत् सर्वं राजशार्दूल नीति-शास्त्रे ऽभिवर्णितम् ॥ ७४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1918,7 +1918,7 @@ Dealing rewards and punishments, this science will operate among men.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दण्डेन नीयते चेदं दण्डं नयति वा पुनः।  
-दण्डनीतिरिति ख्याता त्रील्लोँकानभिवर्तते ॥ ७८ ॥
+दण्डनीतिरिति ख्याता त्रील्लोँकान् अभिवर्तते ॥ ७८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1954,7 +1954,7 @@ And because men are led (to the acquisition of the objects of their existence) b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षाड्‌गुण्यगुणसारैषा स्थास्यत्यग्रे महात्मसु ।  
-धर्मार्थकाममोक्षाश्च सकला ह्यत्र शब्दिताः ॥ ७९ ॥
+धर्मार्थ-काम-मोक्षाश् च सकला ह्यत्र शब्दिताः ॥ ७९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2107,7 +2107,7 @@ Afterwards the puissant Vrihaspati, by his intelligence, further abridged the wo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अध्यायानां सहस्रेण काव्यः संक्षेपमब्रवीत्।  
-तच्छास्त्रममितप्रज्ञो योगाचार्यो महायशाः ॥ ८५ ॥
+तच्छास्त्रममित-प्रज्ञो योगाचार्यो महायशाः ॥ ८५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2131,8 +2131,8 @@ Next, that preceptor of Yoga, of great celebrity, viz., Kavi of immeasurable wis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं लोकानुरोधेन शास्त्रमेतन्महर्षिभिः ।  
-संक्षिप्तमायुर्विज्ञाय मर्त्यानां ह्रासमेव च ॥ ८६ ॥
+एवं लोकानुरोधेन शास्त्रम् एतन्महर्षिभिः ।  
+संक्षिप्तम् आयुर् विज्ञाय मर्त्यानां ह्रासमेव च ॥ ८६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2270,7 +2270,7 @@ Krittimat had a son named Kardama.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रजापतेः कर्दमस्य त्वनङ्गो नाम वै सुतः।  
-प्रजा रक्षयिता साधुर्दण्डनीतिविशारदः ॥ ९१ ॥
+प्रजा रक्षयिता साधुर् दण्डनीति-विशारदः ॥ ९१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2300,7 +2300,7 @@ Kardama also practised severe austerities. The lord of creatures, Kardama, begot
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनङ्गपुत्रोऽतिबलो नीतिमानभिगम्य वै ।  
-प्रतिपेदे महाराज्यमथेन्द्रियवशोऽभवत् ॥ ९२ ॥
+प्रतिपेदे महाराज्यमथेन्द्रिय-वशो ऽभवत् ॥ ९२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2400,7 +2400,7 @@ Uttering mantras the while, those Rishis pierced the right thigh of Vena. Thereu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दग्धस्थूणाप्रतीकाशो रक्ताक्षः कृष्णमूर्धजः ।  
-निषीदेत्येवमूचुस्तमृषयो ब्रह्मवादिनः ॥ ९६ ॥
+निषीदेत्य् एवमूचुस् तम् ऋषयो ब्रह्मवादिनः ॥ ९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2521,7 +2521,7 @@ The son of Vena then, with joined hands, said unto those great Rishis, 'I have a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुसूक्ष्मा मे समुत्पन्ना बुद्धिर्धर्मार्थदर्शिनी।  
+सुसूक्ष्मा मे समुत्पन्ना बुद्धिर् धर्मार्थ-दर्शिनी।  
 अनया किं मया कार्यं तन्मे तत्त्वेन शंसत ॥ १०१ ॥
 </details>
 
@@ -2541,7 +2541,7 @@ The son of Vena then, with joined hands, said unto those great Rishis, 'I have a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यन्मां भवन्तो वक्ष्यन्ति कार्यमर्थसमन्वितम्।  
+यन्मां भवन्तो वक्ष्यन्ति कार्यम् अर्थ-समन्वितम्।  
 तदहं वै करिष्यामि नात्र कार्या विचारणा ॥ १०२ ॥
 </details>
 
@@ -2662,7 +2662,7 @@ Do thou further swear that thou wouldst fearlessly maintain the duties laid down
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्चात्र धर्मो नित्योक्तो दण्डनीतिव्यपाश्रयः।  
+यश्चात्र धर्मो नित्योक्तो दण्डनीति-व्यपाश्रयः।  
 तमशङ्कः करिष्यामि स्ववशो न कदाचन ॥ १०७ ॥
 </details>
 
@@ -2913,7 +2913,7 @@ In every Manwantara, the earth becomes uneven.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स विष्णुना च देवेन शक्रेण विबुधैः सह ॥ ११६ ॥  
-ऋषिभिश्च प्रजापालैर्ब्राह्मणैश्चाभिषेचितः ।
+ऋषिभिश्च प्रजापालैर् ब्राह्मणैश् चाभिषेचितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2946,7 +2946,7 @@ The earth herself, O son of Pandu, in her embodied form, came to him, with a tri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं साक्षात् पृथिवी भेजे रत्नान्यादाय पाण्डव ॥ ११७ ॥  
-सागरः सरितां भर्ता हिमवांश्चाचलोत्तमः।  
+सागरः सरितां भर्ता हिमवांश् चाचलोत्तमः।  
 शक्रश्च धनमक्षय्यं प्रादात् तस्मै युधिष्ठिर ॥ ११८ ॥
 </details>
 
@@ -3014,7 +3014,7 @@ The divine Kuvera, borne on the shoulders of human beings, that lord of Yakshas 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हया रथाश्च नागाश्च कोटिशः पुरुषास्तथा ॥ १२० ॥  
-प्रादुर्बभूवुर्वैन्यस्य चिन्तनादेव पाण्डव ।
+प्रादुर्बभूवुर् वैन्यस्य चिन्तनादेव पाण्डव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3100,7 +3100,7 @@ The mountains gave him way, and his standard was never obstructed anywhere.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेनेयं पृथिवी दुग्धा सस्यानि दश सप्त च।  
-यक्षराक्षसनागैश्चापीप्सितं यस्य यस्य यत् ॥ १२४ ॥
+यक्ष-राक्षस-नागैश् चापीप्सितं यस्य यस्य यत् ॥ १२४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3238,7 +3238,7 @@ The goddess Sree was born of that lotus.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दण्डनीत्या च सततं रक्षितव्यं नरेश्वर।  
-नाधर्षयेत् तथा कश्चिच्चारनिष्पन्ददर्शनात् ॥ १२९ ॥
+नाधर्षयेत् तथा कश्चिच् चार-निष्पन्द-दर्शनात् ॥ १२९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3506,7 +3506,7 @@ Such a person becomes endued with greatness and is really a portion of Vishnu on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महत्त्वात् तस्य दण्डस्य नीतिर्विस्पष्टलक्षणा।  
+महत्त्वात् तस्य दण्डस्य नीतिर् विस्पष्ट-लक्षणा।  
 नयचारश्च विपुलो येन सर्वमिदं ततम् ॥ १३८ ॥
 </details>
 
@@ -3575,7 +3575,7 @@ Established by the gods, no one transcends him. It is for this reason that every
 इतिहासाश्च वेदाश्च न्यायः कृत्स्नश्च वर्णितः।  
 तपो ज्ञानमहिंसा च सत्यासत्येन यः परः ॥ १४१ ॥  
 वृद्धोपसेवा दानं च शौचमुत्थानमेव च।  
-सर्वभूतानुकम्पा च सर्वमत्रोपवर्णितम् ॥ १४२ ॥
+सर्वभूतानुकम्पा च सर्वम् अत्रोपवर्णितम् ॥ १४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

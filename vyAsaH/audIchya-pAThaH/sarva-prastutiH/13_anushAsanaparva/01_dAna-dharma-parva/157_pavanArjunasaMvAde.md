@@ -108,7 +108,7 @@ Indeed, those high-souled ones, afflicted with grief, then threw themselves unre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मदास्यव्यतिषक्तानामस्माकं लोकपूजित ।  
+मदास्य-व्यतिषक्तानाम् अस्माकं लोकपूजित ।  
 च्यवनेन हृता भूमिः कपैश्चैव दिवं प्रभो ॥ ४ ॥
 </details>
 
@@ -546,7 +546,7 @@ Then Narada of great energy, coming there, O king, informed the deities how thei
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नारदस्य वचः श्रुत्वा प्रीताः सर्वे दिवौकसः।  
-प्रशशंसुर्द्विजांश्चापि ब्राह्मणांश्च यशस्विनः ॥ २१ ॥
+प्रशशंसुर्द्-विजांश्चापि ब्राह्मणांश्च यशस्विनः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -571,7 +571,7 @@ Hearing these words of Narada, the denizens of heaven became highly gratified.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां तेजस्तथा वीर्यं देवानां ववृधे ततः।  
-अवाप्नुवंश्चामरत्वं त्रिषु लोकेषु पूजितम् ॥ २२ ॥
+अवाप्नुवंश् चामरत्वं त्रिषु लोकेषु पूजितम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,8 +652,8 @@ _अर्जुन बोला—_ प्रभो! मैं सब प्र
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दत्तात्रेयप्रसादाच्च मया प्राप्तमिदं बलम्।  
-लोके च परमा कीर्तिर्धर्मश्चाचरितो महान् ॥ २५ ॥
+दत्तात्रेय-प्रसादाच् च मया प्राप्तमिदं बलम्।  
+लोके च परमा कीर्तिर् धर्मश् चाचरितो महान् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

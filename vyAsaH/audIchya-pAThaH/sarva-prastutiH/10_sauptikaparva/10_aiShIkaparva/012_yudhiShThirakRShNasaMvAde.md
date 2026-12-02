@@ -54,7 +54,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष पाण्डव ते भ्राता पुत्रशोकपरायणः।  
-जिघांसुर्द्रौणिमाक्रन्दे एक एवाभिधावति ॥ २ ॥
+जिघांसुर्द्रौणिम् आक्रन्दे एक एवाभिधावति ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -85,7 +85,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमः प्रियस्ते सर्वेभ्यो भ्रातृभ्यो भरतर्षभ।  
-तं कृच्छ्रगतमद्य त्वं कस्मान्नाभ्युपपद्यसे ॥ ३ ॥
+तं कृच्छ्रगतमद्य त्वं कस्मान् नाभ्युपपद्यसे ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -135,7 +135,7 @@ The weapon called brahmashira, which that subjugator of hostile towns, Drona, co
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन्महात्मा महाभागः केतुः सर्वधनुष्मताम्।  
-प्रत्यपादयदाचार्यः प्रीयमाणो धनंजयम् ॥ ५ ॥
+प्रत्यपादयद् आचार्यः प्रीयमाणो धनंजयम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -159,7 +159,7 @@ A little while after he again spoke, saying, "O bull among men, thou wilt not, i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं पुत्रोऽप्येक एवैनमन्वयाचदमर्षणः ।  
+तं पुत्रोऽप्येक एवैनमन्वयाचद् अमर्षणः ।  
 ततः प्रोवाच पुत्राय नातिहृष्टमना इव ॥ ६ ॥
 </details>
 
@@ -185,7 +185,7 @@ Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदितं चापलं ह्यासीदात्मजस्य दुरात्मनः।  
-सर्वधर्मविदाचार्यः सोऽन्वशात् स्वसुतं ततः ॥ ७ ॥
+सर्व-धर्म-विदाचार्यः सोऽन्वशात् स्वसुतं ततः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -381,7 +381,7 @@ Thus addressed, the illustrious son of Drona, as if challenging me, solicited at
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवदानवगन्धर्वमनुष्यपतगोरगाः ।  
+देव-दानव-गन्धर्वमनुष्य-पत–गोरगाः ।  
 न समा मम वीर्यस्य शतांशेनापि पिण्डिताः ॥ १७ ॥
 </details>
 
@@ -546,7 +546,7 @@ After he was tired with the exertions he made, he ceased, O Bharata!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवृत्तमनसं तस्मादभिप्रायाद् विचेतसम् ।  
-अहमामन्त्र्य संविग्नमश्वत्थामानमब्रुवम् ॥ २५ ॥
+अहमामन्त्र्य संविग्नम् अश्वत्थामानम् अब्रुवम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -574,10 +574,10 @@ After he was tired with the exertions he made, he ceased, O Bharata!
 यः सदैव मनुष्येषु प्रमाणं परमं गतः।  
 गाण्डीवधन्वा श्वेताश्वः कपिप्रवरकेतनः ॥ २६ ॥  
 यः साक्षाद् देवदेवेशं शितिकण्ठमुमापतिम्।  
-द्वन्द्वयुद्धे पराजिष्णुस्तोषयामास शङ्करम् ॥ २७ ॥  
+द्वन्द्वयुद्धे पराजिष्णुस् तोषयाम् आस शङ्करम् ॥ २७ ॥  
 यस्मात् प्रियतरो नास्ति ममान्यः पुरुषो भुवि।  
 नादेयं यस्य मे किञ्चिदपि दाराः सुतास्तथा ॥ २८ ॥  
-तेनापि सुहृदा ब्रह्मन् पार्थेनाक्लिष्टकर्मणा।  
+तेनापि सुहृदा ब्रह्मन् पार्थेनाक्लिष्ट-कर्मणा।  
 नोक्तपूर्वमिदं वाक्यं यत् त्वं मामभिभाषसे ॥ २९ ॥
 </details>
 
@@ -621,7 +621,7 @@ When he withdrew his heart from that purpose, I addressed the anxious and sensel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मचर्यं महद् घोरं तीर्त्वा द्वादशवार्षिकम्।  
-हिमवत्पार्श्वमास्थाय यो मया तपसार्जितः ॥ ३० ॥  
+हिमवत् पार्श्वमास्थाय यो मया तपसार्जितः ॥ ३० ॥  
 समानव्रतचारिण्यां रुक्मिण्यां योऽन्वजायत ।  
 सनत्कुमारस्तेजस्वी प्रद्युम्नो नाम मे सुतः ॥ ३१ ॥  
 तेनाप्येतन्महद् दिव्यं चक्रमप्रतिमं रणे।  
@@ -653,7 +653,7 @@ That son whom I obtained through ascetic penances and observances of austere bra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रामेणातिबलेनैतन्नोक्तपूर्वं कदाचन ।  
+रामेणातिबलेनैतन्नोक्त-पूर्वं कदाचन ।  
 न गदेन न साम्बेन यदिदं प्रार्थितं त्वया ॥ ३३ ॥
 </details>
 
@@ -678,7 +678,7 @@ Rama of great might never said such words to me! Neither Gada nor Samba has ever
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्वारकावासिभिश्चान्यैर्वृष्ण्यन्धकमहारथैः ।  
+द्वारकावासिभिश्चान्यैर्वृष्ण्य्-अन्धक-महारथैः ।  
 नोक्तपूर्वमिदं जातु यदिदं प्रार्थितं त्वया ॥ ३४ ॥
 </details>
 
@@ -703,7 +703,7 @@ No one among the other great car-warriors of the Vrishni and the Andhaka race re
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भारताचार्यपुत्रस्त्वं मानितः सर्वयादवैः ।  
+भारताचार्य-पुत्रस्त्वं मानितः सर्वयादवैः ।  
 चक्रेण रथिनां श्रेष्ठ कं नु तात युयुत्ससे ॥ ३५ ॥
 </details>
 

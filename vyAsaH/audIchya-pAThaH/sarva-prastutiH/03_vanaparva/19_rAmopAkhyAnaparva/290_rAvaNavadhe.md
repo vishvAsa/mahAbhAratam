@@ -25,7 +25,7 @@ title_full = "290 राम और रावणका युद्ध तथा 
 
 ततः क्रुद्धो दशग्रीवः प्रिये पुत्रे निपातिते।  
 निर्ययौ रथमास्थाय हेमरत्नविभूषितम् ॥ १ ॥  
-स वृतो राक्षसैर्घोरैर्विविधायुधपाणिभिः ।  
+स वृतो राक्षसैर् घोरैर् विविधायुध-पाणिभिः ।  
 अभिदुद्राव रामं स योधयन् हरियूथपान् ॥ २ ॥
 </details>
 
@@ -58,7 +58,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमाद्रवन्तं संक्रुद्धं मैन्दनीलनलाङ्गदाः ।  
-हनूमाञ्जाम्बवांश्चैव ससैन्याः पर्यवारयन् ॥ ३ ॥
+हनूमाञ् जाम्बवांश् चैव ससैन्याः पर्यवारयन् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -82,8 +82,8 @@ And beholding him rushing in wrath towards the monkey army, Mainda and Nila and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते दशग्रीवसैन्यं तदृक्षवानरपुङ्गवाः ।  
-द्रुमैर्विध्वंसयांचक्रुर्दशग्रीवस्य पश्यतः ॥ ४ ॥
+ते दशग्रीवसैन्यं तद् ऋक्ष-वानर-पुङ्गवाः ।  
+द्रुमैर् विध्वंसयां चक्रुर् दशग्रीवस्य पश्यतः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -133,7 +133,7 @@ And beholding the enemy slaughtering his troops, the Rakshasa king, Ravana, poss
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य देहविनिष्क्रान्ताः शतशोऽथ सहस्रशः।  
-राक्षसाः प्रत्यदृश्यन्त शरशक्त्यृष्टिपाणयः ॥ ६ ॥
+राक्षसाः प्रत्यदृश्यन्त शर-शक्त्य्-ऋष्टि-पाणयः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -244,7 +244,7 @@ The Ten-faced, producing from his body numerous warriors resembling, O Bharata, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तां दृष्ट्वा राक्षसेन्द्रस्य मायामिक्ष्वाकुनन्दनः।  
+तां दृष्ट्वा राक्षसेन्द्रस्य माया-मिक्ष्वाकुनन्दनः।  
 उवाच रामं सौमित्रिरसम्भ्रान्तो बृहद् वचः ॥ १० ॥
 </details>
 
@@ -270,7 +270,7 @@ And then those Rakshasas, hostile to Rama and Lakshmana and armed with bows and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जहीमान् राक्षसान् पापानात्मनः प्रतिरूपकान्।  
-जघान रामस्तांश्चान्यानात्मनः प्रतिरूपकान् ॥ ११ ॥
+जघान रामस् तांश् चान्यान् आत्मनः प्रतिरूपकान् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,7 +402,7 @@ The encounter then that took place between the Ten-necked Rakshasa and that prin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदातिष्ठ रथं शीघ्रमिममैन्द्रं महाद्युते।  
-ततः प्रहृष्टः काकुस्त्थस्तथेत्युक्त्वा विभीषणम् ॥ १७ ॥  
+ततः प्रहृष्टः काकुस्त्थस् तथेत्य्-उक्त्वा विभीषणम् ॥ १७ ॥  
 रथेनाभिपपाताथ दशग्रीवं रुषान्वितः ।
 </details>
 
@@ -431,7 +431,7 @@ The encounter then that took place between the Ten-necked Rakshasa and that prin
 
 हाहाकृतानि भूतानि रावणे समभिद्रुते ॥ १८ ॥  
 सिंहनादाः सपटहा दिवि दिव्यास्तथानदन्।  
-दशकन्धरराजसून्वोस्तथा युद्धमभून्महत् ॥ १९ ॥
+दश-कन्धर-राजसून्वोस्तथा युद्धमभून्महत् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -466,7 +466,7 @@ Indeed, that combat between them hath no parallel elsewhere.
 
 अलब्धोपममन्यत्र तयोरेव तथाभवत् ।  
 स रामाय महाघोरं विससर्ज निशाचरः ॥ २० ॥  
-शूलमिन्द्राशनिप्रख्यं ब्रह्मदण्डमिवोद्यतम् ।  
+शूलम् इन्द्राशनि-प्रख्यं ब्रह्म-दण्डम् इवोद्यतम् ।  
 तच्छूलं सत्वरं रामश्चिच्छेद निशितैः शरैः ॥ २१ ॥
 </details>
 
@@ -598,7 +598,7 @@ And beholding that terrible form of illusion displayed by the Ten-necked Rakshas
 तं बाणवर्यं रामेण ब्रह्मास्त्रेणानुमन्त्रितम् ॥ २६ ॥  
 जहृषुर्देवगन्धर्वा दृष्ट्वा शक्रपुरोगमाः ।  
 अल्पावशेषमायुश्च ततोऽमन्यन्त रक्षसः ॥ २७ ॥  
-ब्रह्मास्त्रोदीरणाच्छत्रोर्देवदानवकिन्नराः ।
+ब्रह्मास्त्रोदीरणाच् छत्रोर् देव-दानवकिन्नराः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -639,7 +639,7 @@ And the gods and the Danavas and the Kinnaras were led by the display of that Br
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः ससर्ज तं रामः शरमप्रतिमौजसम् ॥ २८ ॥  
-रावणान्तकरं घोरं ब्रह्मदण्डमिवोद्यतम् ।
+रावणान्तकरं घोरं ब्रह्म-दण्डम् इवोद्यतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -666,7 +666,7 @@ And the gods and the Danavas and the Kinnaras were led by the display of that Br
 
 मुक्तमात्रेण रामेण दूराकृष्टेन भारत ॥ २९ ॥  
 स तेन राक्षसश्रेष्ठः सरथः साश्वसारथिः।  
-प्रजज्वाल महाज्वालेनाग्निनाभिपरिप्लुतः ॥ ३० ॥
+प्रजज्वाल महाज्वालेनाग्नि-नाभि-परिप्लुतः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -761,7 +761,7 @@ And were consumed by the Brahma weapon, the physical ingredients of Ravana's bod
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरीरधातवो ह्यस्य मांसं रुधिरमेव च।  
-नेशुर्ब्रह्मास्त्रनिर्दग्धा न च भस्माप्यदृश्यत ॥ ३३ ॥
+नेशुर् ब्रह्मास्त्र-निर्दग्धा न च भस्माप्यदृश्यत ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

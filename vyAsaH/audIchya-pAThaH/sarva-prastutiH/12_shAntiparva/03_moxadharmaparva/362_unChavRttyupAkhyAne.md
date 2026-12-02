@@ -247,7 +247,7 @@ What can be more wonderful, O Brahmana, than this, that the foremost of Purushas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्चर्याणामिवाश्चर्यमिदमेकं तु मे शृणु।  
+आश्चर्याणाम् इवाश्चर्यम् इदम् एकं तु मे शृणु।  
 विमले यन्मया दृष्टमम्बरे सूर्यसंश्रयात् ॥ ११ ॥
 </details>
 
@@ -273,7 +273,7 @@ I have seen it in the clear sky, in consequence of my adjacence to Surya. In for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरा मध्याह्नसमये लोकांस्तपति भास्करे।  
-प्रत्यादित्यप्रतीकाशः सर्वतः समदृश्यत ॥ १२ ॥
+प्रत्यादित्य-प्रतीकाशः सर्वतः समदृश्यत ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -388,7 +388,7 @@ In consequence of his energy and splendour he could not be looked at.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र नः संशयो जातस्तयोस्तेजःसमागमे।  
+तत्र नः संशयो जातस् तयोस् तेजः-समागमे।  
 अनयोः को भवेत् सूर्यो रथस्थो योऽयमागतः ॥ १७ ॥
 </details>
 

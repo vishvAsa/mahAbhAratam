@@ -404,7 +404,7 @@ O thou that art irresistible, I have learnt it from Narada and Devala and the Is
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वयि सर्वं समासक्तं त्वमेवैको जनेश्वरः।  
-यच्चानुग्रहसंयुक्तमेतदुक्तं त्वयानघ ॥ १६ ॥  
+यच्चानुग्रह-संयुक्तम् एतद् उक्तं त्वयानघ ॥ १६ ॥  
 एतत् सर्वमहं सम्यगाचरिष्ये जनार्दन।
 </details>
 
@@ -441,7 +441,7 @@ This, O sinless one, that thou hast declared unto me in consequence of thy favou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं चाद्‌भुतमत्यन्तं कृतमस्मत्प्रियेप्सया ॥ १७ ॥  
+इदं चाद्‌भुतमत्यन्तं कृतम् अस्मत्-प्रियेप्सया ॥ १७ ॥  
 यत्पापो निहतः संख्ये कौरव्यो धृतराष्ट्रजः।
 </details>
 
@@ -608,7 +608,7 @@ Repairing to king Yudhishthira of righteous soul, I shall, O sinless one, urge h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं सम्भाषमाणौ तौ प्राप्तौ वारणसाह्वयम् ॥ २४ ॥  
-तथा विविशतुश्चोभौ सम्प्रहृष्टनराकुलम् ।
+तथा विविशतुश्चोभौ सम्प्रहृष्ट-नराकुलम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -876,7 +876,7 @@ Worshipped duly and furnished with every object of comfort and enjoyment, Krishn
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ प्रविश्य महात्मानौ तद् गृहं परमार्चितम्।  
-धर्मराजं ददृशतुर्देवराजमिवाश्विनौ ॥ ३७ ॥
+धर्मराजं ददृशतुर्देव-राजमिवाश्विनौ ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1005,7 +1005,7 @@ Do not hesitate.'
 अयं चिरोषितो राजन् वासुदेवः प्रतापवान्।  
 भवन्तं समनुज्ञाप्य पितरं द्रष्टुमिच्छति ॥ ४२ ॥  
 स गच्छेदभ्यनुज्ञातो भवता यदि मन्यसे।  
-आनर्तनगरीं वीरस्तदनुज्ञातुमर्हसि ॥ ४३ ॥
+आनर्तनगरीं वीरस् तद् अनुज्ञातुम् अर्हसि ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1145,7 +1145,7 @@ Do thou also think of me daily as also of Bhima, that foremost of mighty men, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आनर्तानवलोक्य त्वं पितरं च महाभुज।  
-वृष्णींश्च पुनरागच्छेर्हयमेधे ममानघ ॥ ४८ ॥
+वृष्णींश्च पुनर् आगच्छेर्हयम् एधे ममानघ ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1176,7 +1176,7 @@ Having seen the Anarttas, and thy sire, O mighty-armed one, and the Vrishnis, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स गच्छ रत्नान्यादाय विविधानि वसूनि च।  
-यच्चाप्यन्यन्मनोज्ञं ते तदप्यादत्स्व सात्वत ॥ ४९ ॥  
+यच् चाप्य् अन्यन् मनोज्ञं ते तदप्यादत्स्व सात्वत ॥ ४९ ॥  
 इयं च वसुधा कृत्स्ना प्रसादात् तव केशव।  
 अस्मानुपगता वीर निहताश्चापि शत्रवः ॥ ५० ॥
 </details>
@@ -1260,7 +1260,7 @@ When king Yudhishthira the just of Kuru's race said so, Vasudeva, that foremost 
 तथेत्यथोक्तः प्रतिपूजितस्तदा  
 गदाग्रजो धर्मसुतेन वीर्यवान् ।  
 पितृष्वसारं त्ववदद् यथाविधि  
-सम्पूजितश्चाप्यगमत् प्रदक्षिणम् ॥ ५३ ॥
+सम्पूजितश् चाप्यगमत् प्रदक्षिणम् ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1287,7 +1287,7 @@ Duly honouring her, he circumambulated her person.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तया स सम्यक् प्रतिनन्दितस्तत-  
-स्तथैव सर्वैर्विदुरादिभिस्तथा ।  
+स्तथैव सर्वैर् विदुरादिभिस् तथा ।  
 विनिर्ययौ नागपुराद् गदाग्रजो  
 रथेन दिव्येन चतुर्भुजः स्वयम् ॥ ५४ ॥
 </details>
@@ -1345,8 +1345,8 @@ Placing his sister, the lady Subhadra, on the car, the mighty-armed Janarddana t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमन्वयाद् वानरवर्यकेतनः  
-ससात्यकिर्माद्रवतीसुतावपि ।  
-अगाधबुद्धिर्विदुरश्च माधवं  
+ससात्य-किर्माद्रवती-सुतावपि ।  
+अगाध-बुद्धिर् विदुरश् च माधवं  
 स्वयं च भीमो गजराजविक्रमः ॥ ५६ ॥
 </details>
 
@@ -1402,7 +1402,7 @@ Janarddana of mighty energy causing all those extenders of the Kuru kingdom and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो ययौ शत्रुगणप्रमर्दनः  
+ततो ययौ शत्रु-गण-प्रमर्दनः  
 शिनिप्रवीरानुगतो जनार्दनः ।  
 यथा निहत्यारिगणं शतक्रतु-  
 र्दिवं तथाऽऽनर्तपुरीं प्रतापवान् ॥ ५८ ॥

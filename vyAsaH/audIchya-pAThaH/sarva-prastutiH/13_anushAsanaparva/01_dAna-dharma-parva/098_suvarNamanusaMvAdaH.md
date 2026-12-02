@@ -53,7 +53,7 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 मनोः प्रजापतेर्वादं सुवर्णस्य च भारत ॥ २ ॥
 </details>
 
@@ -124,7 +124,7 @@ Seated there they began to converse with each other on diverse subjects connecte
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स कदाचिन्मनुं विप्रो ददर्शोपससर्प च।  
-कुशलप्रश्नमन्योन्यं तौ चोभौ तत्र चक्रतुः ॥ ५ ॥
+कुशल-प्रश्नमन्योन्यं तौ चोभौ तत्र चक्रतुः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -175,7 +175,7 @@ O lord of all creatures, the deities are seen to be worshipped with presents of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र तौ कथयन्तौ स्तां कथा नानाविधाश्रयाः।  
-ब्रह्मर्षिदेवदैत्यानां पुराणानां महात्मनाम् ॥ ७ ॥
+ब्रह्मर्षि-देव-दैत्यानां पुराणानां महात्मनाम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -233,7 +233,7 @@ What also are the merits that attach to it? Do thou discourse to me on this topi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 शुक्रस्य च बलेश्चैव संवादं वै महात्मनोः ॥ १० ॥
 </details>
 
@@ -282,7 +282,7 @@ _मनुजीने कहा—_ मुने! इस विषयमें 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमर्घ्यादिभिरभ्यर्च्य भार्गवं सोऽसुराधिपः ।  
+तम् अर्घ्यादिभिर् अभ्यर्च्य भार्गवं सोऽसुराधिपः ।  
 निषसादासने पश्चाद् विधिवद् भूरिदक्षिणः ॥ १२ ॥
 </details>
 
@@ -364,7 +364,7 @@ _बलिने पूछा—_ ब्रह्मवेत्ताओंम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपः पूर्वं समुत्पन्नं धर्मस्तस्मादनन्तरम्।  
+तपः पूर्वं समुत्पन्नं धर्मस् तस्माद् अनन्तरम्।  
 एतस्मिन्नन्तरे चैव वीरुदोषध्य एव च ॥ १६ ॥
 </details>
 
@@ -565,7 +565,7 @@ Hear also what garlands are acceptable to Asuras, and what are beneficial when o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रक्षसामुरगाणां च यक्षाणां च तथा प्रियाः।  
-मनुष्याणां पितॄणां च कान्तायास्त्वनुपूर्वशः ॥ २५ ॥
+मनुष्याणां पितॄणां च कान्तायास् त्व् अनुपूर्वशः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ Fragrance, beauty of form, and taste also may offer grounds of classification. T
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जलजानि च माल्यानि पद्मादीनि च यानि वै।  
-गन्धर्वनागयक्षेभ्यस्तानि दद्याद् विचक्षणः ॥ २९ ॥
+गन्धर्वनाग-यक्षेभ्यस्तानि दद्याद् विचक्षणः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -695,7 +695,7 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ओषध्यो रक्तपुष्पाश्च कटुकाः कण्टकान्विताः।  
-शत्रूणामभिचारार्थमाथर्वेषु निदर्शिताः ॥ ३० ॥
+शत्रूणाम् अभिचार-ार्थम् आथर्वेषु निदर्शिताः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -715,7 +715,7 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तीक्ष्णवीर्यास्तु भूतानां दुरालम्भाः सकण्टकाः।  
-रक्तभूयिष्ठवर्णाश्च कृष्णाश्चैवोपहारयेत् ॥ ३१ ॥
+रक्त-भूयिष्ठ-वर्णाश् च कृष्णाश्चैवोपहारयेत् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -979,7 +979,7 @@ It is very agreeable to the Yakshas, the Rakshasas, and Nagas. The exudation of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ सर्जरसादीनां गंधैः पार्थिव दारवैः।  
-फाणितासवसंयुक्तैर्मनुष्याणां विधीयते ॥ ४२ ॥
+फाणितासवसंयुक्तैर् मनुष्याणां विधीयते ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1111,7 +1111,7 @@ Since, again, light has an upward course and is regarded as a remedy for darknes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्धन्तमस्तमिस्रं च दक्षिणायनमेव च।  
-उत्तरायणमेतस्माज्ज्योतिर्दानं प्रशस्यते ॥ ४७ ॥
+उत्तरायणम् एतस्माज्ज्योतिर्दानं प्रशस्यते ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1131,7 +1131,7 @@ Since, again, light has an upward course and is regarded as a remedy for darknes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्मादूर्ध्वगमेतत् तु तमसश्चैव भेषजम्।  
-तस्मादूर्ध्वगतेर्दाता भवेदत्रेति निश्चयः ॥ ४८ ॥
+तस्माद् ऊर्ध्वगतेर् दाता भवेदत्रेति निश्चयः ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1206,7 +1206,7 @@ By abstention from such an act, the Rakshasas have become, endued with the oppos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दीपहर्ता भवेदन्धस्तमोगतिरसुप्रभः ।  
+दीपहर्ता भवे दन्धस्तमोग-तिर-सुप्रभः ।  
 दीपप्रदः स्वर्गलोके दीपमालेव राजते ॥ ५१ ॥
 </details>
 
@@ -1232,7 +1232,7 @@ By giving lights a man becomes endued with keen vision and resplendence One that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हविषा प्रथमः कल्पो द्वितीयश्चौषधीरसैः।  
-वसामेदोऽस्थिनिर्यासैर्न कार्यः पुष्टिमिच्छता ॥ ५२ ॥
+वसामेदो ऽस्थिनिर्यासैर् न कार्यः पुष्टिमिच्छता ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1342,7 +1342,7 @@ I shall now discourse to thee upon the merits, with the fruits they bring about,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 येषां नाग्रभुजो विप्रा देवतातिथिबालकाः।  
-राक्षसानेव तान् विद्धि निर्विशङ्कानमङ्गलान् ॥ ५६ ॥
+राक्षसानेव तान् विद्धि निर्विशङ्कान् अमङ्गलान् ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1398,7 +1398,7 @@ One should offer the Vali unto the deities, bending one head in reverence. The d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गृह्णन्ति देवता नित्यमाशंसन्ति सदा गृहान्।  
-बाह्याश्चागन्तवो येऽन्ये यक्षराक्षसपन्नगाः ॥ ५८ ॥  
+बाह्याश्चागन्तवो येऽन्ये यक्ष-राक्षस-पन्नगाः ॥ ५८ ॥  
 इतो दत्तेन जीवन्ति देवताः पितरस्तथा।  
 ते प्रीताः प्रीणयन्तेनमायुषा यशसा धनैः ॥ ५९ ॥
 </details>
@@ -1484,7 +1484,7 @@ The Valis that should be offered to Yakshas and Rakshasas should be rich with bl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नागानां दयिता नित्यं पद्मोत्पलविमिश्रिताः।  
+नागानां दयिता नित्यं पद्मोत्पल-विमिश्रिताः।  
 तिलान् गुडसुसम्पन्नान् भूतानामुपहारयेत् ॥ ६२ ॥
 </details>
 

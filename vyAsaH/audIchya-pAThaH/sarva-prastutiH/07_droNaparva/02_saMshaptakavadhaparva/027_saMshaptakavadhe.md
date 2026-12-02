@@ -171,7 +171,7 @@ Possessed of great dexterity and above all fatigue, it is, again, impervious to 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहः शस्त्रनिपातानामग्निस्पर्शस्य चानघ ।  
+सहः शस्त्र-निपातानाम् अग्नि-स्पर्शस्य चानघ ।  
 स पाण्डवबलं सर्वमद्यैको नाशयिष्यति ॥ ६ ॥
 </details>
 
@@ -440,7 +440,7 @@ Beholding the Pandava host broken by Bhagadatta, and summoned on the other hand 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सा हि दुर्योधनस्यासीन्मतिः कर्णस्य चोभयोः।  
+सा हि दुर्योधनस्यासीन् मतिः कर्णस्य चोभयोः।  
 अर्जुनस्य वधोपाये तेन द्वैधमकल्पयत् ॥ १६ ॥
 </details>
 
@@ -591,7 +591,7 @@ Then Janardana became deprived of his senses and perspired greatly.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रुमाचलाग्राम्बुधरैः समकायाः सुकल्पिताः ।  
+द्रुमाचलाग्राम्बु-धरैः समकायाः सुकल्पिताः ।  
 हतारोहाः क्षितौ पेतुर्द्विपाः पार्थशराहताः ॥ २२ ॥
 </details>
 
@@ -642,7 +642,7 @@ Thereupon, Partha shot the Brahma weapon and nearly exterminated them all. Hundr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्ष्टिप्रासासिनखराः समुद्‌गरपरश्वधाः ।  
+सर्ष्टिप्रासासि नखराः समुद्‌गरपरश्वधाः ।  
 विच्छिन्ना बाहवः पेतुर्नृणां भल्लैः किरीटिना ॥ २४ ॥
 </details>
 
@@ -662,8 +662,8 @@ Thereupon, Partha shot the Brahma weapon and nearly exterminated them all. Hundr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बालादित्याम्बुजेन्दूनां तुल्यरूपाणि मारिष ।  
-संच्छिन्नान्यर्जुनशरैः शिरांस्युर्व्यां प्रपेदिरे ॥ २५ ॥
+बालाद् इत्याम्बुजेन्दूनां तुल्यरूपाणि मारिष ।  
+संच्छिन्नान्यर्जुन-शरैः शिरांस्युर्व्यां प्रपेदिरे ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

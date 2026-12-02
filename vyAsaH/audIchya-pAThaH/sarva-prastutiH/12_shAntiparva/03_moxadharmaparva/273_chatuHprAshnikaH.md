@@ -184,7 +184,7 @@ Indeed, with hypocrisy one then seeks to acquire virtue, and with hypocrisy one 
 व्याजेन चरते धर्ममर्थं व्याजेन रोचते।  
 व्याजेन सिद्ध्यमानेषु धनेषु कुरुनन्दन ॥ ७ ॥  
 तत्रैव कुरुते बुद्धिं ततः पापं चिकीर्षति।  
-सुहृद्भिर्वार्यमाणोऽपि पण्डितैश्चापि भारत ॥ ८ ॥  
+सुहृद्भिर्वार्यमाणो ऽपि पण्डितैश्चापि भारत ॥ ८ ॥  
 उत्तरं न्यायसम्बद्धं ब्रवीति विधिचोदितम्।
 </details>
 
@@ -222,7 +222,7 @@ Born of attachment and error, his sins, of three kinds, rapidly increase, for he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्मस्त्रिविधस्तस्य वर्धते रागमोहजः ॥ ९ ॥  
+अधर्मस् त्रि-विधस् तस्य वर्धते रागमोहजः ॥ ९ ॥  
 पापं चिन्तयते चैव प्रब्रवीति करोति च।
 </details>
 
@@ -253,7 +253,7 @@ When he fairly starts on the way of sin, they that are good mark his wickedness.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्याधर्मप्रवृत्तस्य दोषान् पश्यन्ति साधवः ॥ १० ॥  
+तस्याधर्म-प्रवृत्तस्य दोषान् पश्यन्ति साधवः ॥ १० ॥  
 एकशीलाश्च मित्रत्वं भजन्ते पापकर्मिणः।  
 स नेह सुखमाप्नोति कुत एव परत्र वै ॥ ११ ॥
 </details>
@@ -318,7 +318,7 @@ Whence then would he succeed in winning happiness hereafter? It is thus that one
 
 य एतान् प्रज्ञया दोषान् पूर्वमेवानुपश्यति ॥ १३ ॥  
 कुशलः सुखदुःखानां साधूंश्चाप्यथ सेवते।  
-तस्य साधुसमाचारादभ्यासाच्चैव वर्धते ॥ १४ ॥
+तस्य साधु-समाचाराद् अभ्यासाच्चैव वर्धते ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

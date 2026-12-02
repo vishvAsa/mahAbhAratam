@@ -245,7 +245,7 @@ My mother and the other women of our race, each in an advanced state of pregnanc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् भृगूणां यदा दारान् कश्चिन्नाभ्युपपद्यत।  
+तान् भृगूणां यदा दारान् कश्चिन् नाभ्युपपद्यत।  
 माता तदा दधारेयमूरुणैकेन मां शुभा ॥ ८ ॥
 </details>
 
@@ -415,7 +415,7 @@ The fire of my wrath too that is ready to consume the worlds, if repressed, will
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्चायं मन्युजो मेऽग्निर्लोकानादातुमिच्छति ।  
+यश्चायं मन्युजो मे ऽग्निर्लोकानादातुम् इच्छति ।  
 दहेदेष च मामेव निगृहीतः स्वतेजसा ॥ १५ ॥
 </details>
 
@@ -465,7 +465,7 @@ The fire of my wrath too that is ready to consume the worlds, if repressed, will
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-य एष मन्युजस्तेऽग्निर्लोकानादातुमिच्छति ।  
+य एष मन्युजस्ते ऽग्निर्लोकानादातुम् इच्छति ।  
 अप्सु तं मुञ्च भद्रं ते लोका ह्यप्सु प्रतिष्ठिताः॥१७॥
 </details>
 
@@ -516,7 +516,7 @@ _पितर बोले—_ और्व! तुम्हारे क्र�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं तिष्ठतु ते विप्र यदीच्छसि महोदधौ।  
-मन्युजोऽग्निर्दहन्नापो लोका ह्यापोमयाः स्मृताः ॥ १९ ॥
+मन्युजो ऽग्निर्दहन्नापो लोका ह्यापोमयाः स्मृताः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

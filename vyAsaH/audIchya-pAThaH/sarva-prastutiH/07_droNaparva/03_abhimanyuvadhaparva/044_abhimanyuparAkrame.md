@@ -78,7 +78,7 @@ The invincible son of Arjuna, of sure aim and mighty energy, having penetrated i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तथा शरवर्षेण क्षोभयन्तमरिन्दमम्।  
+तं तथा शरवर्षेण क्षोभयन्तम् अरिन्दमम्।  
 यथा प्रधानाः सौभद्रमभ्ययू रथसत्तमाः ॥ ३ ॥
 </details>
 
@@ -134,7 +134,7 @@ The clash between them of immeasurable energy, scattering their arrowy showers w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथव्रजेन संरुद्धस्तैरमित्रैस्तथाऽऽर्जुनिः ।  
+रथव्रजेन संरुद्धस् तैर-मित्रैस् तथाऽऽर्जुनिः ।  
 वृषसेनस्य यन्तारं हत्वा चिच्छेद कार्मुकम् ॥ ५ ॥
 </details>
 
@@ -179,7 +179,7 @@ The son, of Arjuna, encompassed on all sides by those enemies with crowds of car
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेनान्तरेणाभिमन्योर्यन्तापासारयद् रथम् ।  
+तेनान्तरेणाभिमन्योर् यन्तापासारयद् रथम् ।  
 रथव्रजास्ततो हृष्टाः साधु साध्विति चुक्रुशुः ॥ ७ ॥
 </details>
 
@@ -254,7 +254,7 @@ The latter pierced Abhimanyu with sixty shafts of golden wings and addressing hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमयस्मयवर्माणमिषुणा दूरपातिना ।  
+तमय-स्मय-वर्माणमिषुणा दूरपातिना ।  
 विव्याध हृदि सौभद्रः स पपात व्यसुः क्षितौ ॥ १० ॥
 </details>
 
@@ -386,10 +386,10 @@ Then the son of Phalguni, filled with wrath, cut off their arrows and bows, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्रग्भिराभरणैर्वस्त्रैः पातितैश्च महाभुजैः ।  
-वर्मभिश्चर्मभिर्हारैर्मुकुटैश्छत्रचामरैः ॥ १५ ॥  
-उपस्करैरधिष्ठानैरीषादण्डकबन्धुरैः ।  
-अक्षैर्विमथितैश्चक्रैर्भग्नैश्च बहुधा युगैः ॥ १६ ॥  
+स्रग्भिराभरणैर् वस्त्रैः पातितैश्च महाभुजैः ।  
+वर्मभिश्चर्मभिर् हारैर् मुकुटैश् छत्र-चामरैः ॥ १५ ॥  
+उपस्करैर् अधिष्ठानैरीषादण्डक-बन्धुरैः ।  
+अक्षैर् विमथितैश् चक्रैर् भग्नैश् च बहुधा युगैः ॥ १६ ॥  
 अनुकर्षैः पताकाभिस्तथा सारथिवाजिभिः ।  
 रथैश्च भग्नैर्नागैश्च हतैः कीर्णाभवन्मही ॥ १७ ॥
 </details>
@@ -429,7 +429,7 @@ And arms were seen lopped off, that were adorned with various ornaments of gold,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निहतैः क्षत्रियैः शूरैर्नानाजनपदेश्वरैः ।  
+निहतैः क्षत्रियैः शूरैर् नानाजन-पदेश्वरैः ।  
 जयगृद्धैर्वृता भूमिर्दारुणा समपद्यत ॥ १८ ॥
 </details>
 
@@ -505,7 +505,7 @@ When Abhimanyu angrily careered over the field of battle in all directions, his 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तदा नाशकत्‌ कश्चिच्चक्षुर्भ्यामभिवीक्षितुम्।  
+तं तदा नाशकत्‌ कश्चिच् चक्षुर्भ्याम् अभिवीक्षितुम्।  
 आददानं शरैर्योधान् मध्ये सूर्यमिव स्थितम् ॥ २१ ॥
 </details>
 

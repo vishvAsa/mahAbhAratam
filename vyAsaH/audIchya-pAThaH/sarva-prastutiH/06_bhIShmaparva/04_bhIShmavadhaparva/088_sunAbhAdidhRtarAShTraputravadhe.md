@@ -100,7 +100,7 @@ Sanjaya said, "The Pandavas were incapable of even looking at Bhishma excited wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमाना भीष्मेण पञ्चालाः सोमकैः सह।  
-भीष्ममेवाभ्ययुस्तूर्णं त्यक्त्वा मृत्युकृतं भयम् ॥ ४ ॥
+भीष्म-मेवाभ्ययुस्तूर्णं त्यक्त्वा मृत्युकृतं भयम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -400,7 +400,7 @@ These, viz., Adityaketu and Vahvasin, and Kundadhara and Mahodara, and Aparajita
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महोदरस्तु समरे भीमं विव्याध पत्रिभिः।  
-नवभिर्वज्रसंकाशैर्नमुचिं वृत्रहा यथा ॥ १७ ॥
+नवभिर्वज्र-संकाशैर्नमुचिं वृत्रहा यथा ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -422,7 +422,7 @@ These, viz., Adityaketu and Vahvasin, and Kundadhara and Mahodara, and Aparajita
 आदित्यकेतुः सप्तत्या बह्वाशी चापि पञ्चभिः।  
 नवत्या कुण्डधारश्च विशालाक्षश्च पञ्चभिः ॥ १८ ॥  
 अपराजितो महाराज पराजिष्णुर्महारथम् ।  
-शरैर्बहुभिरानर्च्छद् भीमसेनं महाबलम् ॥ १९ ॥
+शरैर् बहुभिर् आनर्च्छद् भीमसेनं महाबलम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -593,7 +593,7 @@ And the arrow killing Panditaka, entered the earth, like a snake impelled by Dea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विशालाक्षशिरश्छित्त्वा पातयामास भूतले ।  
+विशालाक्ष-शिरश्छित्त्वा पातयामास भूतले ।  
 त्रिभिः शरैरदीनात्मा स्मरन् क्लेशं पुरातनम् ॥ २६ ॥
 </details>
 
@@ -705,7 +705,7 @@ Then, O monarch, excited with rage, Bhima, with another straight shaft, despatch
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रदुद्रुवुस्ततस्तेऽन्ये पुत्रास्तव विशाम्पते ।  
+प्रदुद्रुवुस्ततस् ते ऽन्ये पुत्रास्तव विशाम्पते ।  
 मन्यमाना हि तत् सत्यं सभायां तस्य भाषितम् ॥ ३० ॥
 </details>
 
@@ -730,7 +730,7 @@ Then thy other sons, O king, all fled away regarding the words to be true which 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दुर्योधनो राजा भ्रातृव्यसनकर्शितः।  
+ततो दुर्योधनो राजा भ्रातृव्य-सन-कर्शितः।  
 अबवीत्‌ तावकान् योधान्‌ भीमोऽयं युधि वध्यताम् ॥ ३१ ॥
 </details>
 

@@ -241,7 +241,7 @@ I incline to think that Time, and human Destiny that dependeth on our acts, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तां जहार बलाद् राजा मूढबुद्धिर्जयद्रथः।  
+तां जहार बलाद् राजा मूढ-बुद्धिर् जयद् रथः।  
 तस्याः संहरणात् पापः शिरसः केशपातनम् ॥ ९ ॥  
 पराजयं च संग्रामे ससहायः समाप्तवान्।  
 प्रत्याहृता तथा स्माभिर्हत्वा तत् सैन्धवं बलम् ॥ १० ॥
@@ -275,8 +275,8 @@ The daughter of Drupada hath never committed any sinful act, nor, hath she done 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् दारहरणं प्राप्तमस्माभिरवितर्कितम् ।  
-ज्ञातिभिर्विप्रवासश्च मिथ्याव्यवसितैरियम् ॥ ११ ॥
+तद् दारहरणं प्राप्तमस्माभिर् अवितर्कितम् ।  
+ज्ञातिभिर् विप्रवासश् च मिथ्याव्यवसितैरियम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

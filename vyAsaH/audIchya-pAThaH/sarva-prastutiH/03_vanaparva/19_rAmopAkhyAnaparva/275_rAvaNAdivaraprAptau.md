@@ -23,7 +23,7 @@ title_full = "275 रावण, कुम्भकर्ण, विभीषण,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुलस्त्यस्य तु यः क्रोधादर्धदेहोऽभवन्मुनिः।  
+पुलस्त्यस्य तु यः क्रोधाद् अर्ध-देहो ऽभवन् मुनिः।  
 विश्रवा नाम सक्रोधः स वैश्रवणमैक्षत ॥ १ ॥
 </details>
 
@@ -49,7 +49,7 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बुबुधे तं तु सक्रोधं पितरं राक्षसेश्वरः।  
-कुबेरस्तत्प्रसादार्थं यतते स्म सदा नृप ॥ २ ॥
+कुबेरस् तत्-प्रसादार्थं यतते स्म सदा नृप ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -223,7 +223,7 @@ And Malini had a son named Vibhishana, and Raka had twin children named Khara an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विभीषणस्तु रूपेण सर्वेभ्योऽभ्यधिकोऽभवत् ।  
+विभीषणस्तु रूपेण सर्वेभ्यो ऽभ्यधिको ऽभवत् ।  
 स बभूव महाभागो धर्मगोप्ता क्रियारतिः ॥ ९ ॥
 </details>
 
@@ -249,7 +249,7 @@ And that excellent person was very pious and assiduously performed all religious
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दशग्रीवस्तु सर्वेषां श्रेष्ठो राक्षसपुङ्गवः।  
-महोत्साहो महावीर्यो महासत्त्वपराक्रमः ॥ १० ॥
+महोत्साहो महावीर्यो महा-सत्त्व-पराक्रमः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ And seized with jealousy, they resolved upon performing penances.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधःशायी कुम्भकर्णो यताहारो यतव्रतः।  
-विभीषणः शीर्णपर्णमेकमभ्यवहारयन् ॥ १७ ॥
+विभीषणः शीर्ण-पर्णम् एकम् अभ्यवहारयन् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -510,7 +510,7 @@ And Khara and Surpanakha, with cheerful hearts, protected and attended on them w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पूर्णे वर्षसहस्रे तु शिरश्छित्त्वा दशाननः।  
-जुहोत्यग्नौ दुराधर्षस्तेनातुष्यज्जगत्प्रभुः ॥ २० ॥
+जुहोत्यग्नौ दुराधर्षस्तेनातुष्यज्जगत्-प्रभुः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -881,7 +881,7 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हित्वा स भगवाल्ँलङ्कामाविशद् गन्धमादनम्।  
+हित्वा स भगवाल्ँलङ्काम् आविशद् गन्धमादनम्।  
 गन्धर्वयक्षानुगतो रक्षःकिम्पुरुषैः सह ॥ ३३ ॥
 </details>
 

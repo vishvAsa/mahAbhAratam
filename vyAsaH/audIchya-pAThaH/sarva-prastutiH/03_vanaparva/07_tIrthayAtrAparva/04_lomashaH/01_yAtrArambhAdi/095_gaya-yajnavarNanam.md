@@ -85,7 +85,7 @@ O king, reaching the Gomati, the Pandavas bathed in the sacred tirtha of that st
 कालकोट्यां वृषप्रस्थे गिरावुष्य च पाण्डवाः ॥ ३ ॥  
 बाहुदायां महीपाल चक्रुः सर्वेऽभिषेचनम्।  
 प्रयागे देवयजने देवानां पृथिवीपते ॥ ४ ॥  
-ऊषुराप्लुत्य गात्राणि तपश्चातस्थुरुत्तमम् ।  
+ऊषुराप्लुत्य गात्राणि तपश् चातस्थुर् उत्तमम् ।  
 गङ्गायमुनयोश्चैव संगमे सत्यसंगराः ॥ ५ ॥
 </details>
 
@@ -129,7 +129,7 @@ And repeatedly offering oblations of water, O Bharata, to the gods, the pitris, 
 विपाप्मानो महात्मानो विप्रेभ्यः प्रददुर्वसु।  
 तपस्विजनजुष्टां च ततो वेदीं प्रजापतेः ॥ ६ ॥  
 जग्मुः पाण्डुसुता राजन् ब्राह्मणैः सह भारत।  
-तत्र ते न्यवसन् वीरास्तपश्चातस्थुरुत्तमम् ॥ ७ ॥  
+तत्र ते न्यवसन् वीरास् तपश् चातस्थुर् उत्तमम् ॥ ७ ॥  
 संतर्पयन्तः सततं वन्येन हविषा द्विजान्।
 </details>
 
@@ -165,7 +165,7 @@ The sons of Pandu then, O king of the Bharata race, accompanied by those Brahman
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो महीधरं जग्मुर्धर्मज्ञेनाभिसंस्कृतम् ॥ ८ ॥  
+ततो महीधरं जग्मुर् धर्मज्ञेनाभिसंस्कृतम् ॥ ८ ॥  
 राजर्षिणा पुण्यकृता गयेनानुपमद्युते ।
 </details>
 
@@ -290,7 +290,7 @@ On that celestial hill of holy peaks is a sacred tirtha called Brahmasara which 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्र संनिहितो नित्यं महादेवः पिनाकधृक्।  
-तत्र ते पाण्डवा वीराश्चातुर्मास्यैस्तदेजिरे ॥ १३ ॥  
+तत्र ते पाण्डवा वीराश्चातुर्-मास्यैस्तदेजिरे ॥ १३ ॥  
 ऋषियज्ञेन महता यत्राक्षयवटो महान्।
 </details>
 
@@ -346,7 +346,7 @@ It is from that lake that all the rivers take their rise and there in that tirth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते तु तत्रोपवासांस्तु चक्रुर्निश्चितमानसाः।  
+ते तु तत्रोपवासांस्तु चक्रुर् निश्चित-मानसाः।  
 ब्राह्मणास्तत्र शतशः समाजग्मुस्तपोधनाः ॥ १५ ॥
 </details>
 
@@ -548,7 +548,7 @@ During the conclusion also (of every sacrifice) when gifts were dedicated to the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुण्येन चरता राजन् भूर्दिशः खं नभस्तथा।  
-आपूर्णमासीच्छब्देन तदप्यासीन्महाद्भुतम् ॥ २३ ॥  
+आपूर्णमासीच्छब्देन तद् अप्यासीन् महाद्भुतम् ॥ २३ ॥  
 यत्र स्म गाथा गायन्ति मनुष्या भरतर्षभ।  
 अन्नपानैः शुभैस्तृप्ता देशे देशे सुवर्चसः ॥ २४ ॥
 </details>
@@ -622,7 +622,7 @@ And so loud, indeed, was the sound of the Vedic Mantras that nothing else, O Bha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथं तु देवा हविषा गयेन परितर्पिताः।  
-पुनः शक्ष्यन्त्युपादातुमन्यैर्दत्तानि कानिचित् ॥ २७ ॥
+पुनः शक्ष्यन्त्य् उपादातुमन्यैर् दत्तानि कानिचित् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

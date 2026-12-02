@@ -93,7 +93,7 @@ Seeing this, king Duryodhana, aided by Bharadwaja's son, rushed against the Pand
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अम्बष्ठान् मालवान् वङ्गान् शिबींस्त्रैगर्तकानपि ॥ ३ ॥  
+अम्बष्ठान् मालवान् वङ्गान् शिबींस्त्रै-गर्तकानपि ॥ ३ ॥  
 प्राहिणोन्मृत्युलोकाय गणान् क्रुद्धो वृकोदरः।
 </details>
 
@@ -186,7 +186,7 @@ The diademdecked (Arjuna) of white steeds despatched, O king, the Yaudheyas, the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रगाढमञ्जोगतिभिर्नाराचैरभिताडिताः ॥ ६ ॥  
+प्रगाढम् अञ्जोगतिभिर् नाराचैर् अभिताडिताः ॥ ६ ॥  
 निपेतुर्द्विरदा भूमौ द्विशृङ्गा इव पर्वताः।
 </details>
 
@@ -212,7 +212,7 @@ The diademdecked (Arjuna) of white steeds despatched, O king, the Yaudheyas, the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निकृत्तैर्हस्तिहस्तैश्च चेष्टमानैरितस्ततः ॥ ७ ॥  
+निकृत्तैर् हस्ति-हस्तैश् च चेष्टमानैरितस्ततः ॥ ७ ॥  
 रराज वसुधाऽऽकीर्णा विसर्पद्भिरिवोरगैः ।
 </details>
 
@@ -244,7 +244,7 @@ Strewn with the lopped-off trunks elephants that still moved in convulsions, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षिप्तैः कनकचित्रैश्च नृपच्छत्रैः क्षितिर्बभौ ॥ ८ ॥  
-द्यौरिवादित्यचन्द्राद्यैर्ग्रहैः कीर्णा युगक्षये ।
+द्यौरिवादित्य-चन्द्राद्यैर् ग्रहैः कीर्णा युगक्षये ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -394,7 +394,7 @@ Thus treated by Drona, the Panchalas fled away, from fear, in the very sight to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बीभत्सुर्दक्षिणं पार्श्वमुत्तरं तु वृकोदरः ॥ १३ ॥  
-भारद्वाजं शरौघाभ्यां महद््भ्यामभ्यवर्षताम् ।  
+भारद्वाजं शरौघाभ्यां महद््भ्याम् अभ्यवर्षताम् ।  
 तौ तथा सृंजयाश्चैव पञ्चालाश्च महौजसः ॥ १४ ॥  
 अन्वगच्छन् महाराज मत्स्यैश्च सह सोमकैः।
 </details>

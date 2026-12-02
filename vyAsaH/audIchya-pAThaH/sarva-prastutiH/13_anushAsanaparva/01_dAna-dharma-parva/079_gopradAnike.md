@@ -79,7 +79,7 @@ _वसिष्ठजी कहते हैं—_ मानद परंत�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताभ्यो वरं ददौ ब्रह्मा तपसोऽन्ते स्वयं प्रभुः।  
-एवं भवत्विति प्रभुर्लोकांस्तारयतेति च ॥ ५ ॥
+एवं भवत्विति प्रभुर् लोकांस् तारयतेति च ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -250,7 +250,7 @@ By giving away a cow of variegated hue, with a calf similar to herself, yielding
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समानवत्सां श्वेतां तु धेनुं दत्त्वा पयस्विनीम्।  
-सुव्रतां वस्त्रसंवीतामिन्द्रलोके महीयते ॥ ११ ॥
+सुव्रतां वस्त्र-संवीताम् इन्द्र-लोके महीयते ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -281,7 +281,7 @@ By giving away a cow of white complexion, with a calf similar to herself, yieldi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समानवत्सां कृष्णां तु धेनुं दत्त्वा पयस्विनीम्।  
-सुव्रतां वस्त्रसंवीतामग्निलोके महीयते ॥ १२ ॥
+सुव्रतां वस्त्र-संवीताम् अग्नि-लोके महीयते ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -497,7 +497,7 @@ By giving away a Gouri cow, with calf similar to her, yielding milk, free from e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्डुकम्बलवर्णाभां सवत्सां कांस्यदोहनाम् ।  
+पाण्डुकम्बल-वर्णाभां सवत्सां कांस्यदोहनाम् ।  
 प्रदाय वस्त्रसंवीतां साध्यानां लोकमाप्नुते ॥ २० ॥
 </details>
 
@@ -522,7 +522,7 @@ By giving away a cow of the complexion of a white blanket, with a calf and a ves
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वैराटपृष्ठमुक्षाणं सर्वरत्नैरलंकृतम् ।  
+वैराटपृष्ठमुक्षाणं सर्व-रत्नैर् अलंकृतम् ।  
 प्रददन्मरुतां लोकान् स राजन् प्रतिपद्यते ॥ २१ ॥
 </details>
 
@@ -552,7 +552,7 @@ By giving away a bull with a high hump and adorned with every jewel, the giver, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वयोपपन्नं लीलांगं सर्वरत्नसमन्वितम् ।  
+वयोपपन्नं लीलांगं सर्व-रत्न-समन्वितम् ।  
 गन्धर्वाप्सरसां लोकान् दत्त्वा प्राप्नोति मानवः ॥ २२ ॥
 </details>
 
@@ -588,7 +588,7 @@ By giving away a bull of blue complexion, that is full-grown in respect of years
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृतिकण्ठमनड्‌वाहं सर्वरत्नैरलंकृतम् ।  
+दृतिकण्ठमनड्‌वाहं सर्व-रत्नैर् अलंकृतम् ।  
 दत्त्वा प्रजापतेर्लोकान् विशोकः प्रतिपद्यते ॥ २३ ॥
 </details>
 

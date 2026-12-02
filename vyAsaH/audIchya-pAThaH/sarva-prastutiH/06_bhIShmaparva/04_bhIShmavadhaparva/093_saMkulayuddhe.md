@@ -24,7 +24,7 @@ title_full = "093 घटोत्कचकी रक्षाके लिये
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विमुखीकृत्य सर्वांस्तु तावकान् युधि राक्षसः।  
-जिघांसुर्भरतश्रेष्ठ दुर्योधनमुपाद्रवत् ॥ १ ॥
+जिघांसुर्भ-रत-श्रेष्ठ दुर्योधनमुपाद्रवत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -54,7 +54,7 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमापतन्तं सम्प्रेक्ष्य राजानं प्रति वेगितम्।  
-अभ्यधावञ्जिघांसन्तस्तावका युद्धदुर्मदाः ॥ २ ॥
+अभ्यधावञ्जिघांसन्तस् तावका युद्धदुर्मदाः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -188,7 +188,7 @@ And (while there) he uttered many loud roars like the autumnal clouds, making th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युध्यते राक्षसो नूनं धार्तराष्ट्रैर्महारथैः।  
+युध्यते राक्षसो नूनं धार्तराष्ट्रैर् महा-रथैः।  
 यथास्य श्रूयते शब्दो नदतो भैरवं स्वनम् ॥ ८ ॥
 </details>
 
@@ -241,7 +241,7 @@ The grandsire, too, excited with rage, is ready to slaughter the Panchalas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां च रक्षणार्थाय युध्यते फाल्गुनः परैः।  
-एतज्ज्ञात्वा महाबाहो कार्यद्वयमुपस्थितम् ॥ १० ॥  
+एतज्ज्ञात्वा महाबाहो कार्य-द्वयम् उपस्थितम् ॥ १० ॥  
 गच्छ रक्षस्व हैडिम्बं संशयं परमं गतम्।
 </details>
 
@@ -305,7 +305,7 @@ Listening to these words of his brother, Vrikodara, with great speed, proceeded,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेगेन महता राजन् पर्वकाले यथोदधिः ॥ १२ ॥  
-तमन्वगात् सत्यधृतिः सौचित्तिर्युद्धदुर्मदः ।  
+तमन्वगात् सत्यधृतिः सौचित्तिर् युद्ध-दुर्मदः ।  
 श्रेणिमान् वसुदानश्च पुत्रः काश्यस्य चाभिभूः ॥ १३ ॥  
 अभिमन्युमुखाश्चैव द्रौपदेया महारथाः ।  
 क्षत्रदेवश्च विक्रान्तः क्षत्रधर्मा तथैव च ॥ १४ ॥  
@@ -440,7 +440,7 @@ Hearing the din of those advancing warriors the faces of thy troops who were fil
 
 परिवृत्तं महाराज परित्यज्य घटोत्कचम्।  
 ततः प्रववृते युद्धं तत्र तेषां महात्मनाम् ॥ १९ ॥  
-तावकानां परेषां च संग्रामेष्वनिवर्तिनाम्।
+तावकानां परेषां च संग्रामेष्व् अनिवर्तिनाम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -684,7 +684,7 @@ And in consequence of that clash of cars, steeds, elephants, and foot-soldiers, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विशिरस्कैर्मनुष्यैश्च च्छिन्नगात्रैश्च वारणैः ।  
+विशिरस्कैर् मनुष्यैश् च च्छिन्नगात्रैश्च वारणैः ।  
 अश्वैः सम्भिन्नदेहैश्च संकीर्णाभूद् वसुन्धरा ॥ २९ ॥
 </details>
 
@@ -710,7 +710,7 @@ And in that battle heads falling from the trunks of men made a loud noise like t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नानाविधानि शस्त्राणि विसृजन्तो महारथाः।  
-अन्योन्यमभिधावन्तः सम्प्रहारार्थमुद्यताः ॥ ३० ॥
+अन्योन्यमभिधावन्तः सम्प्रहारार्थम् उद्यताः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -775,7 +775,7 @@ And the earth was strewn with the headless trunks of human beings, with mangled 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रेषिताश्च महामात्रैर्वारणाः परवारणैः।  
-अभ्यघ्नन्त विषाणाग्रैर्वारणानेव संयुगे ॥ ३३ ॥
+अभ्यघ्नन्त विषाणाग्रैर् वारणानेव संयुगे ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -824,7 +824,7 @@ Covered with blood in consequence of their wounds and decked with standards (on 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केचिद् भिन्ना विषाणाग्रैर्भिन्नकुम्भाश्च तोमरैः।  
+केचिद् भिन्ना विषाणाग्रैर्भिन्न-कुम्भाश् च तोमरैः।  
 विनदन्तोऽभ्यधावन्त गर्जमाना घना इव ॥ ३५ ॥
 </details>
 
@@ -850,7 +850,7 @@ Covered with blood in consequence of their wounds and decked with standards (on 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केचिद्धस्तैर्द्विधा च्छिन्नैश्छिन्नगात्रास्तथापरे ।  
+केचिद्धस्तैर्द्विधा च्छिन्नैश्छिन्न-गात्रास् तथापरे ।  
 निपेतुस्तुमुले तस्मिंश्छिन्नपक्षा इवाद्रयः ॥ ३६ ॥
 </details>
 
@@ -971,7 +971,7 @@ Others, slain with shafts or pierced with lances and deprived of their riders, l
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथिनो रथिभिः सार्धं कुलपुत्रास्तनुत्यजः।  
+रथिनो रथिभिः सार्धं कुल-पुत्रास्तनुत्यजः।  
 परां शक्तिं समास्थाय चक्रुः कर्माण्यभीतवत् ॥ ४१ ॥
 </details>
 

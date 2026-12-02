@@ -78,10 +78,10 @@ And both excited to fury and both desirous of having the king, the mighty Trigar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमाश्च मत्तमातङ्गास्तोमराङ्‌कुशनोदिताः ।  
+भीमाश्च मत्तमातङ्गास् तोमराङ्‌कुशनोदिताः ।  
 ग्रामणीयैः समारूढाः कुशलैर्हस्तिसादिभिः ॥ ३ ॥  
 तेषां समागमो घोरस्तुमुलो लोमहर्षणः।  
-घ्नतां परस्परं राजन् यमराष्ट्रविवर्धनः ॥ ४ ॥
+घ्नतां परस्परं राजन् यमराष्ट्र-विवर्धनः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -115,7 +115,7 @@ And then the terrible and infuriate elephants ridden over by the skilful combata
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवासुरसमो राजन्नासीत् सूर्येऽवलम्बति ।  
-पदातिरथनागेन्द्रहयारोहबलौघवान् ॥ ५ ॥
+पदातिरथनागेन्द्र-हया-रोह-बलौघवान् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -165,7 +165,7 @@ And the encounter, O king, that took place when the sun was low in the horizon, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पक्षिणश्चापतन् भूमौ सैन्येन रजसाऽऽवृताः।  
-इषुभिर्व्यतिसर्पद्‌भिरादित्योऽन्तरधीयत ॥ ७ ॥
+इषुभिर्व्यतिसर्पद्‌भिरादित्यो ऽन्तरधीयत ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -191,7 +191,7 @@ And the encounter, O king, that took place when the sun was low in the horizon, 
 
 खद्योतैरिव संयुक्तमन्तरिक्षं व्यराजत ।  
 रुक्मपृष्ठानि चापानि व्यतिषिक्तानि धन्विनाम् ॥ ८ ॥  
-पततां लोकवीराणां सव्यदक्षिणमस्यताम् ।  
+पततां लोकवीराणां सव्य-दक्षिणम् अस्यताम् ।  
 रथा रथैः समाजग्मुः पादातैश्च पदातयः ॥ ९ ॥
 </details>
 
@@ -323,7 +323,7 @@ And soon the field of battle was overspread with the limbs of Kshatriya warriors
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नागभोगनिकाशैश्च बाहुभिश्चन्दनोक्षितैः ॥ १४ ॥  
+नागभोगनिकाशैश्च बाहुभिश् चन्दनोक्षितैः ॥ १४ ॥  
 आस्तीर्णा वसुधा भाति शिरोभिश्च सकुण्डलैः।
 </details>
 
@@ -359,7 +359,7 @@ And scattered over with heads decked in ear-rings, and sandal-besmeared arms loo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथिनां रथिभिश्चात्र सम्प्रहारोऽभ्यवर्तत ॥ १५ ॥  
+रथिनां रथिभिश्चात्र सम्प्रहारो ऽभ्यवर्तत ॥ १५ ॥  
 सादिभिः सादिनां चापि पदातीनां पदातिभिः।  
 उपाशाम्यद् रजो भौमं रुधिरेण प्रसर्पता ॥ १६ ॥
 </details>
@@ -511,7 +511,7 @@ But although those strong-armed combatants furiously fought with one another, ye
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शतानीकः शतं हत्वा विशालाक्षश्चतुःशतम्।  
+शतानीकः शतं हत्वा विशालाक्षश् चतुः-शतम्।  
 प्रविष्टौ महतीं सेनां त्रिगर्तानां महारथौ ॥ १९ ॥
 </details>
 
@@ -713,7 +713,7 @@ Then that bull among men, irrepressible in battle, Susarman, the king of the Tri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्योन्यं चापि संरब्धौ विचेरतुरमर्षणौ।  
-कृतास्त्रौ निशितैर्बाणैरसिशक्तिगदाभृतौ ॥ २७ ॥
+कृतास्त्रौ निशितैर् बाणैर् असि शक्ति-गदा-भृतौ ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -793,7 +793,7 @@ And Susarman also, irresistible in battle and conversant with fatal weapons, pie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सैन्यं महाराज मत्स्यराजसुशर्मणोः।  
+ततः सैन्यं महाराज मत्स्य-राजसुशर्मणोः।  
 नाभ्यजानात् तदान्योन्यं सैन्येन रजसाऽऽवृतम् ॥ ३० ॥
 </details>
 

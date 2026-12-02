@@ -160,7 +160,7 @@ Drupada, and Dhananjaya the son of Pandu, formed the head of that array, and Sah
 
 तुण्डमासीन्महाराज भीमसेनो महाबलः ।  
 सौभद्रो द्रौपदेयाश्च राक्षसश्च घटोत्कचः ॥ ७ ॥  
-सात्यकिर्धर्मराजश्च व्यूहग्रीवां समास्थिताः ।
+सात्यकिर् धर्मराजश्च व्यूहग्रीवां समास्थिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -223,7 +223,7 @@ And king Virata that commander of a large division, formed its back, supported b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केकया भ्रातरः पञ्च वामपार्श्वं समाश्रिताः ॥ ९ ॥  
-धृष्टकेतुर्नरव्याघ्रश्चेकितानश्च वीर्यवान् ।  
+धृष्ट-केतुर् नर-व्याघ्रश् चेकितानश् च वीर्यवान् ।  
 दक्षिणं पक्षमाश्रित्य स्थितौ व्यूहस्य रक्षणे ॥ १० ॥
 </details>
 
@@ -332,8 +332,8 @@ And having, O Bharata, formed their great array, the Pandavas, O monarch, equipp
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कौरवानभ्ययुस्तूर्णं हस्त्यश्वरथपत्तिभिः ।  
-समुच्छ्रितैर्ध्वजैश्छत्रैः शस्त्रैश्च विमलैः शितैः ॥ १४ ॥
+कौरवान् अभ्ययुस् तूर्णं हस्त्य्-अश्वरथ-पत्तिभिः ।  
+समुच्छ्रितैर् ध्वजैश्छत्रैः शस्त्रैश्च विमलैः शितैः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -414,7 +414,7 @@ And in its beak was Bharadwaja's son (Drona). And Aswatthaman and Kripa, O monar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतवर्मा तु सहितः काम्बोजवरबाह्लिकैः।  
-शिरस्यासीन्नरश्रेष्ठः श्रेष्ठः सर्वधनुष्मताम् ॥ १७ ॥
+शिरस्यासीन् नर-श्रेष्ठः श्रेष्ठः सर्वधनुष्मताम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -624,7 +624,7 @@ And Srutayush and Sataytish and Somadatta's son, O sire, were stationed in the r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथिनः पत्तिभिः सार्धं सादिनश्चापि पत्तिभिः।  
-अन्योन्यं समरे राजन् प्रत्यधावन्नमर्षिताः ॥ २६ ॥
+अन्योन्यं समरे राजन् प्रत्यधावन्-नमर्षिताः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -648,7 +648,7 @@ And Srutayush and Sataytish and Somadatta's son, O sire, were stationed in the r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमसेनार्जुनयमैर्गुप्ता चान्यैर्महारथैः ।  
+भीम-सेनार्जुनयमैर् गुप्ता चान्यैर्महारथैः ।  
 शुशुभे पाण्डवी सेना नक्षत्रैरिव शर्वरी ॥ २७ ॥
 </details>
 
@@ -673,7 +673,7 @@ The sun, O Bharata, had risen when the battle commenced. And elephants proceeded
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा भीष्मकृपद्रोणशल्यदुर्योधनादिभिः ।  
+तथा भीष्म-कृप-द्रोणशल्य-दुर्योधनादिभिः ।  
 तवापि च बभौ सेना ग्रहैर्द्यौरिव संवृता ॥ २८ ॥
 </details>
 
@@ -699,7 +699,7 @@ And thy army also, with Bhishma and Kripa and Drona and Salya and Duryodhana, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनस्तु कौन्तेयो द्रोणं दृष्ट्वा पराक्रमी।  
-अभ्ययाज्जवनैरश्वैर्भारद्वाजस्य वाहिनीम् ॥ २९ ॥
+अभ्ययाज्जवनैरश्वैर्भार-द्वाजस्य वाहिनीम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -32,7 +32,7 @@ title_full = "139 कणिकका धृतराष्ट्रको कू
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा पाण्डुसुतान्‌ वीरान् बलोद्रिक्तान् महौजसः।  
-धृतराष्ट्रो महीपालश्चिन्तामगमदातुरः ॥ १ ॥
+धृतराष्ट्रो महीपालश् चिन्ताम् अगमद् आतुरः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -61,7 +61,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत आहूय मन्त्रज्ञं राजशास्त्रार्थवित्तमम्।  
+तत आहूय मन्त्रज्ञं राज-शास्त्रार्थ-वित्तमम्।  
 कणिकं मन्त्रिणां श्रेष्ठं धृतराष्ट्रोऽब्रवीद् वचः ॥ २ ॥
 </details>
 
@@ -155,7 +155,7 @@ _धृतराष्ट्र बोले—_ द्विजश्रेष�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स प्रसन्नमनास्तेन परिपृष्टो द्विजोत्तमः।  
-उवाच वचनं तीक्ष्णं राजशास्त्रार्थदर्शनम् ॥ ४ ॥
+उवाच वचनं तीक्ष्णं राज-शास्त्रार्थ-दर्शनम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -239,7 +239,7 @@ And, O best of Kuru kings, it behoveth thee not to be angry with me after hearin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यमुद्यतदण्डाद्धि भृशमुद्विजते जनः ।  
+नित्यम् उद्य तद् अण्डाद्धि भृशमुद्विजते जनः ।  
 तस्मात् सर्वाणि कार्याणि दण्डेनैव विधारयेत् ॥ ७ ॥
 </details>
 
@@ -362,7 +362,7 @@ Carefully avoiding all faults themselves they should ceaselessly watch over the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अल्पोऽप्यग्निर्वनं कृत्स्नं दहत्याश्रयसंश्रयात् ।  
+अल्पोऽप्यग्निर्वनं कृत्स्नं दहत्य्-आश्रय-संश्रयात् ।  
 अन्धः स्यादन्धवेलायां बाधिर्यमपि चाश्रयेत् ॥ १२ ॥
 </details>
 
@@ -480,7 +480,7 @@ If the king is always ready to strike, everybody feareth him.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मूलमेवादितश्छिन्द्यात् परपक्षस्य नित्यशः ।  
+मूलमेवादितश्-छिन्द्यात् परपक्षस्य नित्यशः ।  
 ततः सहायांस्तत्पक्षान् सर्वांश्च तदनन्तरम् ॥ १६ ॥
 </details>
 
@@ -511,7 +511,7 @@ If the king is always ready to strike, everybody feareth him.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 छिन्नमूले ह्यधिष्ठाने सर्वे तज्जीविनो हताः।  
-कथं नु शाखास्तिष्ठेरंश्छिन्नमूले वनस्पतौ ॥ १७ ॥
+कथं नु शाखास्तिष्ठेर् अंश्छिन्न-मूले वनस्पतौ ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -595,7 +595,7 @@ But by means of the weakness he detecteth in his foe he should pursue him (to de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अङ्कुशं शौचमित्याहुरर्थानामुपधारणे ।  
+अङ्कुशं शौचम् इत्याहुर् अर्थानाम् उपधारणे ।  
 आनाम्य फलितां शाखां पक्वं पक्वं प्रशातयेत् ॥ २० ॥
 </details>
 
@@ -739,7 +739,7 @@ _धृतराष्ट्रने पूछा—_ कणिक! साम, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु राजन् यथावृत्तं वने निवसतः पुरा ॥ २५ ॥  
-जम्बुकस्य महाराज नीतिशास्त्रार्थदर्शिनः ।
+जम्बुकस्य महाराज नीति-शास्त्रार्थ-दर्शिनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -773,7 +773,7 @@ _कणिकने कहा—_ महाराज! इस विषयमे�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ कश्चित् कृतप्रज्ञः शृगालः स्वार्थपण्डितः ॥ २६ ॥  
-सखिभिर्न्यवसत् सार्धं व्याघ्राखुवृकबभ्रुभिः ।  
+सखिभिर्न्यवसत् सार्धं व्याघ्राखु-वृक-बभ्रुभिः ।  
 तेऽपश्यन् विपिने तस्मिन् बलिनं मृगयूथपम् ॥ २७ ॥  
 अशक्ता ग्रहणे तस्य ततो मन्त्रममन्त्रयन्।
 </details>
@@ -1197,7 +1197,7 @@ It was then that the mongoose came. And, O king, the jackal, seeing him come, sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमागतमिदं वाक्यमब्रवीज्जम्बुकस्तदा ।  
+तमागतमिदं वाक्यमब्रवीज्जम्बुकस् तदा ।  
 मृगराजो हि संक्रुद्धो न ते साधु भविष्यति ॥ ४३ ॥  
 सकलत्रस्त्विहायाति कुरुष्व यदनन्तरम् ।  
 एवं संचोदितस्तेन जम्बुकेन तदा वृकः ॥ ४४ ॥  
@@ -1482,7 +1482,7 @@ Never reprove any one with indications of anger (in thy speech).
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रुद्धोऽप्यक्रुद्धरूपः स्यात् स्मितपूर्वाभिभाषिता ।  
+क्रुद्धोऽप्यक्रुद्ध-रूपः स्यात् स्मितपूर्वाभिभाषिता ।  
 न चाप्यन्यमपध्वंसेत् कदाचित् कोपसंयुतः ॥ ५५ ॥  
 प्रहरिष्यन् प्रियं ब्रूयात् प्रहरन्नपि भारत।  
 प्रहृत्य च कृपायीत शोचेत च रुदेत च ॥ ५६ ॥
@@ -1516,7 +1516,7 @@ And O Bharata, speak soft words before thou smitest and even while thou art smit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्वासयेच्चापि परं सान्त्वधर्मार्थवृत्तिभिः ।  
+आश्वासयेच्चापि परं सान्त्व-धर्मार्थ-वृत्तिभिः ।  
 अथास्य प्रहरेत् काले यदा विचलिते पथि ॥ ५७ ॥
 </details>
 
@@ -1582,7 +1582,7 @@ Thou shouldst equally smile the heinous offender who liveth by the practice of v
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः स्यादनुप्राप्तवधस्तस्यागारं प्रदीपयेत् ।  
+यः स्याद् अनुप्राप्त-वधस्तस्यागारं प्रदीपयेत् ।  
 अधनान्‌ नास्तिकांश्चौरान् विषये स्वे न वासयेत् ॥ ५९ ॥
 </details>
 
@@ -1699,7 +1699,7 @@ And thou shouldst never permit beggars and atheists and thieves to dwell in thy 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चारः सुविहितः कार्य आत्मनश्च परस्य वा।  
-पाषण्डांस्तापसादींश्च परराष्ट्रेषु योजयेत् ॥ ६३ ॥
+पाषण्डांस् तापसादींश् च परराष्ट्रेषु योजयेत् ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1918,7 +1918,7 @@ When thou art fallen, thou shouldst raise thyself by any means, gentle or violen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अगर्वितात्मा युक्तश्च सान्त्वयुक्तोऽनसूयिता ।  
+अगर्वितात्मा युक्तश्च सान्त्व-युक्तो ऽनसूयिता ।  
 अवेक्षितार्थः शुद्धात्मा मन्त्रयीत द्विजैः सह ॥ ७१ ॥
 </details>
 
@@ -2145,8 +2145,8 @@ He should also act with an eye to destiny as capable of being regulated by mantr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्शितं व्याधितं क्लिन्नमपानीयमघासकम् ।  
-परिविश्वस्तमन्दं च प्रहर्तव्यमरेर्बलम् ॥ ७८ ॥
+कर्शितं व्याधितं क्लिन्नम् अपानीयमघासकम् ।  
+परिविश्वस्तमन्दं च प्रहर्तव्यमरेर् बलम् ॥ ७८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2177,7 +2177,7 @@ and when the time cometh for its fulfilment, invent some pretext for deferring i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नार्थिकोऽर्थिनमभ्येति कृतार्थे नास्ति संगतम्।  
+नार्थिको ऽर्थिनम् अभ्येति कृतार्थे नास्ति संगतम्।  
 तस्मात् सर्वाणि साध्यानि सावशेषाणि कारयेत् ॥ ७९ ॥
 </details>
 
@@ -2253,7 +2253,7 @@ O king, the sons of Pandu are stronger than their cousins (thy sons); therefore,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीतवत् संविधातव्यं यावद् भयमनागतम्।  
-आगतं तु भयं दृष्ट्वा प्रहर्तव्यमभीतवत् ॥ ८२ ॥
+आगतं तु भयं दृष्ट्वा प्रहर्तव्यम् अभीतवत् ॥ ८२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2371,7 +2371,7 @@ O king, act in such a way that there may not be any fear for thee from the Panda
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तालवत् कुरुते मूलं बालः शत्रुरुपेक्षितः।  
-गहनेऽग्निरिवोत्सृष्टः क्षिप्रं संजायते महान् ॥ ८६ ॥
+गहने ऽग्निरिवोत्सृष्टः क्षिप्रं संजायते महान् ॥ ८६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2472,7 +2472,7 @@ O king, act in such a way that there may not be any fear for thee from the Panda
 
 पाण्डवेषु यथान्यायमन्येषु च कुरूद्वह।  
 वर्तमानो न मज्जेस्त्वं तथा कृत्यं समाचर ॥ ९० ॥  
-सर्वकल्याणसम्पन्नो विशिष्ट इति निश्चयः।  
+सर्व-कल्याण-सम्पन्नो विशिष्ट इति निश्चयः।  
 तस्मात् त्वं पाण्डुपुत्रेभ्यो रक्षात्मानं नराधिप ॥ ९१ ॥
 </details>
 

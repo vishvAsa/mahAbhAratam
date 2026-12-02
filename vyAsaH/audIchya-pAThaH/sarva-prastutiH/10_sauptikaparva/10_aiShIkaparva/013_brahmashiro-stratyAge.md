@@ -24,7 +24,7 @@ title_full = "013 श्रीकृष्ण, अर्जुन और यु�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा युधां श्रेष्ठः सर्वयादवनन्दनः।  
-सर्वायुधवरोपेतमारुरोह रथोत्तमम् ॥ १ ॥
+सर्वायुध-वरोपेतमारुरोह रथोत्तमम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -53,9 +53,9 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युक्तं परमकाम्बोजैस्तुरगैर्हेममालिभिः ।  
+युक्तं परम-काम्बोजैस् तुरगैर् हेम-मालिभिः ।  
 आदित्योदयवर्णस्य धुरं रथवरस्य तु ॥ २ ॥  
-दक्षिणामवहच्छैब्यः सुग्रीवः सव्यतोऽभवत् ।  
+दक्षिणाम् अवहच्छैब्यः सुग्रीवः सव्यतोऽभवत् ।  
 पार्ष्णिवाहौ तु तस्यास्तां मेघपुष्पबलाहकौ ॥ ३ ॥
 </details>
 
@@ -102,8 +102,8 @@ On the right was yoked the steed known as Shaibya; on the left was placed Sugriv
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वैनतेयः स्थितस्तस्यां प्रभामण्डलरश्मिवान् ।  
-तस्य सत्यवतः केतुर्भुजगारिरदृश्यत ॥ ५ ॥
+वैनतेयः स्थितस्तस्यां प्रभा-मण्डल-रश्मिवान् ।  
+तस्य सत्यवतः केतुर् भुजगारिर् अदृश्यत ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -150,7 +150,7 @@ Then Hrishikesha, that foremost of all bowmen, mounted on that car. After him Ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अशोभेतां महात्मानौ दाशार्हमभितः स्थितौ।  
-रथस्थं शार्ङ्गधन्वानमश्विनाविव वासवम् ॥ ७ ॥
+रथस्थं शार्ङ्ग-धन्वानमश्विनाविव वासवम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -230,7 +230,7 @@ Those steeds then suddenly flew, taking after them that excellent vehicle ridden
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वहतां शार्ङ्गधन्वानमश्वानां शीघ्रगामिनाम् ।  
+वहतां शार्ङ्ग-धन्वानमश्वानां शीघ्रगामिनाम् ।  
 प्रादुरासीन्महान् शब्दः पक्षिणां पततामिव ॥ १० ॥
 </details>
 
@@ -255,7 +255,7 @@ Endued with great speed, as those animals bore away the wielder of sharnga, loud
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते समार्च्छन्नरव्याघ्राः क्षणेन भरतर्षभ।  
+ते समार्च्छन्नर-व्याघ्राः क्षणेन भरतर्षभ।  
 भीमसेनं महेष्वासं समनुद्रुत्य वेगिताः ॥ ११ ॥
 </details>
 
@@ -446,7 +446,7 @@ Drona's son, beholding that terrible bowman coming towards him bow in hand, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तद् दिव्यमदीनात्मा परमास्त्रमचिन्तयत्।  
+स तद् दिव्यमदीनात्मा परमास्त्रम् अचिन्तयत्।  
 जग्राह च स चैषीकां द्रौणिः सव्येन पाणिना ॥ १९ ॥
 </details>
 
@@ -477,7 +477,7 @@ He then took up a blade of grass with his left hand. Fallen into great distress,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तामापदमासाद्य दिव्यमस्त्रमुदैरयत् ।  
+स तामापदमासाद्य दिव्यम् अस्त्रमुदैर् अयत् ।  
 अमृष्यमाणस्तान् शूरान्‌ दिव्यायुधवरान् स्थितान् ॥ २० ॥  
 अपाण्डवायेति रुषा व्यसृजद् दारुणं वचः।
 </details>
@@ -511,7 +511,7 @@ Unable to brook the arrows (of the Pandavas) and the presence of those wielders 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा राजशार्दूल द्रोणपुत्रः प्रतापवान् ॥ २१ ॥  
-सर्वलोकप्रमोहार्थं तदस्त्रं प्रमुमोच ह।
+सर्व-लोक-प्रमोहार्थं तदस्त्रं प्रमुमोच ह।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

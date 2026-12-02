@@ -213,7 +213,7 @@ It is from this quarter that both Night and Sleep, issuing out at the close of d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र देवीं दितिं सुप्तामात्मप्रसवधारिणीम्।  
+अत्र देवीं दितिं सुप्ताम् आत्म-प्रसवधारिणीम्।  
 विगर्भामकरोच्छक्रो यत्र जातो मरुद्‌गणः ॥ ८ ॥
 </details>
 
@@ -329,7 +329,7 @@ Here in the midst of the ocean is seen the headless trunk of the illustrious Swa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णशिरसोऽप्यत्र हरिरोम्णः प्रगायतः ।  
+सुवर्ण-शिरसोऽप्यत्र हरिरोम्णः प्रगायतः ।  
 अदृश्यस्याप्रमेयस्य श्रूयते विपुलो ध्वनिः ॥ १२ ॥
 </details>
 
@@ -426,7 +426,7 @@ Here, O Galava, wind, and fire, and earth, and water, are all free, both day and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतःप्रभृति सूर्यस्य तिर्यगावर्तते गतिः।  
-अत्र ज्योतींषि सर्वाणि विशन्त्यादित्यमण्डलम् ॥ १५ ॥
+अत्र ज्योतींषि सर्वाणि विशन्त्यादित्य-मण्डलम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -481,7 +481,7 @@ It is from this region that the sun's course begins to deviate from the straight
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र नित्यं स्रवन्तीनां प्रभवः सागरोदयः।  
-अत्र लोकत्रयस्यापस्तिष्ठन्ति वरुणालये ॥ १७ ॥
+अत्र लोक-त्रयस्यापस्तिष्ठन्ति वरुणालये ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -510,7 +510,7 @@ Here, in the abode of Varuna, are the waters of the three worlds.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र पन्नगराजस्याप्यनन्तस्य निवेशनम् ।  
+अत्र पन्नग-राजस्याप्य् अनन्तस्य निवेशनम् ।  
 अनादिनिधनस्यात्र विष्णोः स्थानमनुत्तमम् ॥ १८ ॥
 </details>
 

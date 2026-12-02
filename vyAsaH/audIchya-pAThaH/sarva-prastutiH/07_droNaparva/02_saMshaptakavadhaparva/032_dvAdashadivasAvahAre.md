@@ -53,8 +53,8 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य द्रोणः शितैर्बाणैस्तीक्ष्णधारैरजिह्मगैः ।  
-जीवितान्तमभिप्रेप्सुर्मर्माण्याशु जघान ह ॥ २ ॥
+तस्य द्रोणः शितैर् बाणैस् तीक्ष्ण-धारैर् अजिह्मगैः ।  
+जीवितान्तम् अभिप्रेप्सुर् मर्माण्याशु जघान ह ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -78,8 +78,8 @@ He struck Valhika with sixty and Karna with ten arrows. Drona then, desirous of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आनन्तर्यमभिप्रेप्सुः षड्विंशत्या समार्पयत् ।  
-कर्णो द्वादशभिर्बाणैरश्वत्थामा च सप्तभिः ॥ ३ ॥
+आनन्तर्यम् अभिप्रेप्सुः षड्विंशत्या समार्पयत् ।  
+कर्णो द्वादशभिर्बाणैर् अश्वत्थामा च सप्तभिः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ Desirous again of allowing no time, he once more struck him with, six and twenty
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षड्‌भिर्दुर्योधनो राजा तत एनमथाकिरत्।  
-भीमसेनोऽपि तान् सर्वान् प्रत्यविध्यन्महाबलः ॥ ४ ॥
+भीमसेनोऽपि तान् सर्वान् प्रत्यविध्यन्महा-बलः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -129,7 +129,7 @@ Then Karna pierced him with a dozen shafts, and Aswatthaman with seven, and king
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रोणं पञ्चाशतेषूणां कर्णं च दशभिः शरैः।  
-दुर्योधनं द्वादशभिर्द्रौणिमष्टाभिराशुगैः ॥ ५ ॥
+दुर्योधनं द्वादशभिर् द्रौणिमष्टाभिराशुगैः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -232,7 +232,7 @@ Those heroes of immeasurable energy, viz., the two son of Madri and Pandu, and o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बाह्यं मृत्युभयं कृत्वा तावकान् पाण्डवा ययुः।  
-सादिनः सादिनोऽभ्यघ्नंस्तथैव रथिनो रथान् ॥ ११ ॥
+सादिनः सादिनोऽभ्यघ्नंस् तथैव रथिनो रथान् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -339,7 +339,7 @@ Many kings, graced with modesty, their hour having come, laid themselves down (f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपरांश्चापरेऽमृद्नन् वारणाः पतितान् नरान् ॥ १५ ॥  
+अपरांश् चापरेऽमृद्नन् वारणाः पतितान् नरान् ॥ १५ ॥  
 विषाणैश्चावनिं गत्वा व्यभिन्दन् रथिनो बहून्।
 </details>
 
@@ -370,7 +370,7 @@ Arms with swords in grasp, and heads decked with ear-rings fell down.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नरान्त्रैः केचिदपरे विषाणालग्नसंश्रयैः ॥ १६ ॥  
+नरान्त्रैः केचिदपरे विषाणालग्न-संश्रयैः ॥ १६ ॥  
 बभ्रमुः समरे नागा मृद्‌नन्तः शतशो नरान्।
 </details>
 
@@ -401,7 +401,7 @@ Arms with swords in grasp, and heads decked with ear-rings fell down.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कार्ष्णायसतनुत्राणान् नराश्वरथकुञ्जरान् ॥ १७ ॥  
+कार्ष्णाय-सतनुत्राणान् नराश्वरथकुञ्जरान् ॥ १७ ॥  
 पतितान् पोथयाञ्चक्रुर्द्विपाः स्थूलनलानिव ।
 </details>
 
@@ -464,7 +464,7 @@ Cars, dragged by mighty elephants, thrown down on the ground, were reduced to fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हन्ति स्मात्र पिता पुत्रं रथेनाभ्येत्य संयुगे ॥ १९ ॥  
-पुत्रश्च पितरं मोहान्निर्मर्यादमवर्तत ।
+पुत्रश्च पितरं मोहान् निर्मर्यादम् अवर्तत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -494,7 +494,7 @@ Steeds with riders fell down, severely wounded by elephants.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथो भग्नो ध्वजश्छिन्नश्छत्रमुर्व्यां निपातितम् ॥ २० ॥  
+रथो भग्नो ध्वजश्-छिन्नश्छत्रमुर्व्यां निपातितम् ॥ २० ॥  
 युगार्धं छिन्नमादाय प्रदुद्राव तथा हयः।
 </details>
 
@@ -587,7 +587,7 @@ That fierce battle went on, without anybody showing any regard for any one.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हा तात हा पुत्र सखे क्वासि तिष्ठ क्व धावसि।  
-प्रहराहर जह्येनं स्मितक्ष्वेडितगर्जितैः ॥ २४ ॥  
+प्रहराहर जह्येनं स्मित-क्ष्वेडित-गर्जितैः ॥ २४ ॥  
 इत्येवमुच्चरन्ति स्म श्रूयन्ते विविधा गिरः।
 </details>
 
@@ -719,7 +719,7 @@ The hearts of all timid persons became cheerless.
 
 तत्राच्छिद्यत शूरस्य सखड्‌गो बाहुरुद्यतः ॥ २८ ॥  
 सधनुश्चापरस्यापि सशरः साङ्कुशस्तथा ।  
-आक्रोशदन्यमन्योऽत्र तथान्यो विमुखोऽद्रवत् ॥ २९ ॥
+आक्रोशदन्यमन्यो ऽत्र तथान्यो विमुखोऽद्रवत् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -755,7 +755,7 @@ The hearts of all timid persons became cheerless.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यः प्राप्तस्य चान्यस्य शिरः कायादपाहरत्।  
-सशब्दमद्रवच्चान्यः शब्दादन्योऽत्रसद् भृशम् ॥ ३० ॥
+सशब्दम् अद्रवच्चान्यः शब्दादन्योऽत्रसद् भृशम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -877,7 +877,7 @@ There another slew with sharp shafts a friend or a foe.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमाविग्नमभवन्न प्राज्ञायत किञ्चन ॥ ३४ ॥  
+सर्वम् आविग्नम् अभवन् न प्राज्ञायत किञ्चन ॥ ३४ ॥  
 सैन्येन रजसा ध्वस्तं निर्मर्यादमवर्तत।
 </details>
 
@@ -1076,7 +1076,7 @@ Then Drona, excited with great rage, shot hundreds of shafts, and caused a great
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणोऽतिसंक्रुद्धो विसृजञ्छतशः शरान् ॥ ४० ॥  
-चेदिपञ्चालपाण्डूनामकरोत् कदनं महत् ।
+चेदि-पञ्चाल–पाण्डूनाम् अकरोत् कदनं महत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1102,7 +1102,7 @@ Then Drona, excited with great rage, shot hundreds of shafts, and caused a great
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य ज्यातलनिर्घोषः शुश्रुवे दिक्षु मारिष ॥ ४१ ॥  
-वज्रसंह्रादसंकाशस्त्रासयन् मानवान् बहून् ।
+वज्र-संह्राद-संकाशस् त्रासयन् मानवान् बहून् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1225,7 +1225,7 @@ Possessed of great fame and endued as he was with the energy of the Sun himself,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संशप्तकसमुद्रं तमुच्छोष्यास्त्रगभस्तिभिः ॥ ४५ ॥  
+संशप्तकसमुद्रं तम् उच्छोष्यास्त्रगभस्तिभिः ॥ ४५ ॥  
 स पाण्डवयुगान्तार्कः कुरूनप्यभ्यतीतपत् ।
 </details>
 
@@ -1287,7 +1287,7 @@ Indeed, Arjuna scorched all the Kurus by the heat of his weapons, like the fire 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेन बाणसहस्रौघैर्गजाश्वरथयोधिनः ॥ ४७ ॥  
+तेन बाण-सहस्रौघैर् गजाश्वरथ–योधिनः ॥ ४७ ॥  
 ताड्‌यमानाः क्षितिं जग्मुर्मुक्तकेशाः शरार्दिताः।
 </details>
 
@@ -1319,7 +1319,7 @@ Struck by him with thousands of shafts, elephant warriors and horsemen and car-w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केचिदार्तस्वनं चक्रुर्विनेशुरपरे पुनः ॥ ४८ ॥  
-पार्थबाणहताः केचिन्निपेतुर्विगतासवः ।
+पार्थबाणहताः केचिन्निपेतुर् विगतासवः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1443,7 +1443,7 @@ Hearing that din made by the Kurus, desirous of protection, Adhiratha's son (Kar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स भारतरथश्रेष्ठः सर्वभारतहर्षणः ॥ ५२ ॥  
-प्रादुश्चक्रे तदाग्नेयमस्त्रमस्त्रविदां वरः ।
+प्रादुश्चक्रे तद् आग्नेयम् अस्त्रमस्त्र-विदां वरः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1541,7 +1541,7 @@ And similarly, Adhiratha's son also baffled the shafts of Arjuna of supreme ener
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृष्टद्युम्नश्च भीमश्च सात्यकिश्च महारथः ॥ ५५ ॥  
-विव्यधुः कर्णमासाद्य त्रिभिस्त्रिभिरजिह्मगैः ।
+विव्यधुः कर्णमासाद्य त्रिभिस्त्रिभिर् अजिह्मगैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1659,7 +1659,7 @@ Those fierce darts of great splendour and great impetuosity, looking like snakes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ता निकृत्य शरव्रातैस्त्रिभिस्त्रिभिरजिह्मगैः ॥ ५९ ॥  
+ता निकृत्य शर-व्रातैस्त्रिभिस्त्रिभिर् अजिह्मगैः ॥ ५९ ॥  
 ननाद बलवान् कर्णः पार्थाय विसृजञ्छरान्।
 </details>
 
@@ -1757,7 +1757,7 @@ Slaying Satrunjaya thus with six arrows, Partha, with a broad-headed shaft, stru
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पश्यतां धार्तराष्ट्राणामेकेनैव किरीटिना ॥ ६२ ॥  
+पश्यतां धार्तराष्ट्राणाम् एकेनैव किरीटिना ॥ ६२ ॥  
 प्रमुखे सूतपुत्रस्य सोदर्या निहतास्त्रयः।
 </details>
 
@@ -1845,7 +1845,7 @@ Then Bhima, jumping down from his own car, like a second Garuda, slew with his e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नोऽप्यसिवरं चर्म चादाय भास्वरम् ॥ ६५ ॥  
+धृष्टद्युम्नोऽप्य् असि-वरं चर्म चादाय भास्वरम् ॥ ६५ ॥  
 जघान चन्द्रवर्माणं बृहत्क्षत्रं च नैषधम्।
 </details>
 
@@ -1934,7 +1934,7 @@ Sini's grandson also, of splendour equal to that of Indra himself, taking up ano
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भल्लाभ्यां साधुमुक्ताभ्यां छित्त्वा कर्णस्य कार्मुकम् ॥ ६८ ॥  
-पुनः कर्णं त्रिभिर्बाणैर्बाह्वोरुरसि चार्पयत्।
+पुनः कर्णं त्रिभिर् बाणैर् बाह्वोरुरसि चार्पयत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1995,7 +1995,7 @@ The king Duryodhana, and Drona and Jayadratha, rescued Karna from the Satyaki-oc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पत्त्यश्वरथमातङ्गास्त्वदीयाः शतशोऽपरे ॥ ७० ॥  
+पत्त्य्-अश्वरथ-मातङ्गास् त्वदीयाः शतशोऽपरे ॥ ७० ॥  
 कर्णमेवाभ्यधावन्त त्रास्यमानाः प्रहारिणः ।
 </details>
 
@@ -2151,7 +2151,7 @@ All the combatants fought, reckless of their very lives. Infantry and cars and s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं सुकलिलं युद्धमासीत् क्रव्यादहर्षणम्।  
-महद्भिस्तैरभीतानां यमराष्ट्रविवर्धनम् ॥ ७५ ॥
+महद्भिस्तैरभीतानां यमराष्ट्र-विवर्धनम् ॥ ७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2188,7 +2188,7 @@ And elephants were slain by elephants, and car-warriors with weapons upraised by
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो हता नररथवाजिकुञ्जरै-  
-रनेकशो द्विपरथपत्तिवाजिनः ।  
+रनेकशो द्विपरथ-पत्ति-वाजिनः ।  
 गजैर्गजा रथिभिरुदायुधा रथा  
 हयैर्हयाः पत्तिगणैश्च पत्तयः ॥ ७६ ॥
 </details>
@@ -2211,10 +2211,10 @@ And elephants were slain by elephants, and car-warriors with weapons upraised by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथैर्द्विपा द्विरदवरैर्महाहया  
+रथैर्द्विपा द्विरद-वरैर् महाहया  
 हयैर्नरा वररथिभिश्च वाजिनः ।  
-निरस्तजिह्वादशनेक्षणाः क्षितौ  
-क्षयं गताः प्रमथितवर्मभूषणाः ॥ ७७ ॥
+निरस्त-जिह्वादश-नेक्षणाः क्षितौ  
+क्षयं गताः प्रमथित-वर्म-भूषणाः ॥ ७७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2246,7 +2246,7 @@ Others, again, of terrible mien were struck and thrown down on the earth by othe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा परैर्बहुकरणैर्वरायुधै-  
+तथा परैर् बहु-करणैर् वरायुधै-  
 र्हता गताः प्रतिभयदर्शनाः क्षितिम्।  
 विपोथिता हयगजपादताडिता  
 भृशाकुला रथमुखनेमिभिः क्षताः ॥ ७८ ॥
@@ -2280,7 +2280,7 @@ And during the progress of that fierce carnage so delightful to beasts of prey a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रमोदने श्वापदपक्षिरक्षसां  
+प्रमोदने श्वापद-पक्षि-रक्षसां  
 जनक्षये वर्तति तत्र दारुणे।  
 महाबलास्ते कुपिताः परस्परं  
 निषूदयन्तः प्रविचेरुरोजसा ॥ ७९ ॥
@@ -2311,7 +2311,7 @@ Then when both the hosts were broken and mangled, the warriors bathed in blood, 
 
 ततो बले भृशलुलिते परस्परं  
 निरीक्षमाणे रुधिरौघसम्प्लुते ।  
-दिवाकरेऽस्तंगिरिमास्थिते शनै-  
+दिवाकरे ऽस्तं-गिरिम् आस्थिते शनै-  
 रुभे प्रयाते शिबिराय भारत ॥ ८० ॥
 </details>
 

@@ -159,7 +159,7 @@ And seeing that tenant of the earth quickly pursuing those tenants of the air, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विचित्रमिदमाश्चर्यं मृगहन् प्रतिभाति मे।  
+विचित्रम् इदम् आश्चर्यं मृगहन् प्रतिभाति मे।  
 प्लवमानौ हि खचरौ पदातिरनुधावसि ॥ ६ ॥
 </details>
 
@@ -302,7 +302,7 @@ The fowler said, 'These two, united together, are taking away my snare. There, h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये स्म काले सुमनसः सर्वे वृद्धानुपासते।  
-सिंहगुप्तमिवारण्यमप्रधृष्या भवन्ति ते ॥ १२ ॥
+सिंह-गुप्तम् इवारण्यम् अप्रधृष्या भवन्ति ते ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,7 +402,7 @@ Having listened to that also, do, O Kaurava, what is for thy best.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वयं किरातैः सहिता गच्छामो गिरिमुत्तरम्।  
-ब्राह्मणैर्देवकल्पैश्च विद्याजम्भकवार्तिकैः ॥ १६ ॥
+ब्राह्मणैर् देव-कल्पैश् च विद्या-जम्भक-वार्तिकैः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -432,7 +432,7 @@ Once on a time we repaired to the northern mountain, accompanied by some hunters
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुञ्जभूतं गिरिं सर्वमभितो गन्धमादनम्।  
-दीप्यमानौषधिगणं सिद्धगन्धर्वसेवितम् ॥ १७ ॥
+दीप्यमानौषधिगणं सिद्ध-गन्धर्व-सेवितम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -600,7 +600,7 @@ It is true, Duryodhana desireth an encounter in battle with Savyasachin, but I d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकेन रथमास्थाय पृथिवी येन निर्जिता।  
-भीष्मद्रोणप्रभृतयः संत्रस्ताः साधुयायिनः ॥ २४ ॥  
+भीष्मद्रोण प्रभृतयः संत्रस्ताः साधुयायिनः ॥ २४ ॥  
 विराटनगरे भग्नाः किं तत्र तव दृश्यताम्।  
 प्रतीक्षमाणो यो वीरः क्षमते वीक्षितं तव ॥ २५ ॥
 </details>

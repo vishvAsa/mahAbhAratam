@@ -191,8 +191,8 @@ From covetousness proceeds wrath; from covetousness flows lust, and it is from c
 
 अत्यागश्चातितर्षश्च विकर्मसु च याः क्रियाः।  
 कुलविद्यामदश्चैव रूपैश्वर्यमदस्तथा ॥ ६ ॥  
-सर्वभूतेष्वभिद्रोहः सर्वभूतेष्वसत्कृतिः ।  
-सर्वभूतेष्वविश्वासः सर्वभूतेष्वनार्जवम् ॥ ७ ॥
+सर्व-भूतेष्व् अभिद्रोहः सर्व-भूतेष्व् असत्-कृतिः ।  
+सर्व-भूतेष्व् अविश्वासः सर्व-भूतेष्व् अनार्जवम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -264,9 +264,9 @@ In life, men are unable, whether infants or youth or adults, to abandon covetous
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जातौ बाल्ये च कौमारे यौवने चापि मानवाः ॥ ११ ॥  
-न संत्यजन्त्यात्मकर्म यो न जीर्यति जीर्यतः।  
+न संत्यजन्त्य् आत्म-कर्म यो न जीर्यति जीर्यतः।  
 यो न पूरयितुं शक्यो लोभः प्राप्त्या कुरूद्वह ॥ १२ ॥  
-नित्यं गम्भीरतोयाभिरापगाभिरिवोदधिः ।
+नित्यं गम्भीर-तोयाभिरापगाभिर् इवोदधिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -366,7 +366,7 @@ Such is the nature of covetousness that it never decays even with the decay of l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुमहान्त्यपि शास्त्राणि धारयन्ति बहुश्रुताः ॥ १६ ॥  
-छेत्तारः संशयानां च क्लिश्यन्तीहाल्पबुद्धयः।
+छेत्तारः संशयानां च क्लिश्यन्तीहाल्प-बुद्धयः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,7 +396,7 @@ Pride, malice, slander, crookedness, and incapacity to hear other people's good,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्वेषक्रोधप्रसक्ताश्च शिष्टाचारबहिष्कृताः ॥ १७ ॥  
+द्वेष-क्रोध-प्रसक्ताश् च शिष्टाचारबहिष्कृताः ॥ १७ ॥  
 अन्तःक्रूरा वाङ्‌मधुराः कूपाश्छन्नास्तृणैरिव ।  
 धर्मवैतंसिकाः क्षुद्रा मुष्णन्ति ध्वजिनो जगत् ॥ १८ ॥
 </details>
@@ -472,7 +472,7 @@ Even persons of great learning who bear in their minds all the voluminous script
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मस्य ह्रियमाणस्य लोभग्रस्तैर्दुरात्मभिः ।  
+धर्मस्य ह्रियमाणस्य लोभग्रस्तैर् दुरात्मभिः ।  
 या या विक्रियते संस्था ततः सापि प्रपद्यते ॥ २० ॥
 </details>
 
@@ -709,7 +709,7 @@ Do thou, therefore, always wait upon them and seek instruction from them.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कामक्रोधव्यपेता ये निर्ममा निरहंकृताः।  
-सुव्रताः स्थिरमर्यादास्तानुपास्व च पृच्छ च ॥ २९ ॥
+सुव्रताः स्थिर-मर्यादास्तानुपास्व च पृच्छ च ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

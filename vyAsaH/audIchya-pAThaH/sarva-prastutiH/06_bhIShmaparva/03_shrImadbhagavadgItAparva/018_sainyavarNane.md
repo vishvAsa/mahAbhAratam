@@ -139,7 +139,7 @@ Sanjaya said,--"Soon after, O king, a loud uproar, causing the heart to tremble 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्वजा बहुविधाकारास्तावकानां नराधिप ।  
+ध्वजा बहु-विधाकारास् तावकानां नराधिप ।  
 काञ्चनाङ्गदिनो रेजुर्ज्वलिता इव पावकाः ॥ ६ ॥
 </details>
 
@@ -184,8 +184,8 @@ And those standards of thy side and theirs, resembled, O Bharata, the banners of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनैः कवचैर्वीरा ज्वलनार्कसमप्रभैः ।  
-संनद्धाः समदृश्यन्त ज्वलनार्कसमप्रभाः ॥ ८ ॥
+काञ्चनैः कवचैर्वीरा ज्वलनार्क-समप्रभैः ।  
+संनद्धाः समदृश्यन्त ज्वलनार्क-सम-प्रभाः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -205,7 +205,7 @@ And those standards of thy side and theirs, resembled, O Bharata, the banners of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुरुयोधवरा राजन् विचित्रायुधकार्मुकाः ।  
-उद्यतैरायुधैश्चित्रैस्तलबद्धाः पताकिनः ॥ ९ ॥
+उद्यतैर् आयुधैश् चित्रैस् तल-बद्धाः पताकिनः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -235,12 +235,12 @@ All the foremost warriors amongst the Kurus, O king, with excellent bows, and we
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋषभाक्षा महेष्वासाश्चमूमुखगता बभुः ।  
+ऋषभाक्षा महेष्वासाश् चमूमुख-गता बभुः ।  
 पृष्ठगोपास्तु भीष्मस्य पुत्रास्तव नराधिप।  
 दुःशासनो दुर्विषहो दुर्मुखो दुःसहस्तथा ॥ १० ॥  
 विविंशतिश्चित्रसेनो विकर्णश्च महारथः ।  
 सत्यव्रतः पुरुमित्रो जयो भूरिश्रवाः शलः ॥ ११ ॥  
-रथा विंशतिसाहस्रास्तथैषामनुयायिनः ।
+रथा विंशति-साहस्रास्तथैषामनुयायिनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -278,8 +278,8 @@ Dussasana, and Durvishaha, and Durmukha, and Dussaha and Vivinsati, and Chitrase
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभीषाहाः शूरसेनाः शिबयोऽथ वसातयः ॥ १२ ॥  
-शाल्वा मत्स्यास्तथाम्बष्ठास्त्रैगर्ताः केकयास्तथा ।  
-सौवीराः कैतवाः प्राच्याः प्रतीच्योदीच्यवासिनः ॥ १३ ॥  
+शाल्वा मत्स्यास् तथाम्बष्ठास् त्रैगर्ताः केकयास्तथा ।  
+सौवीराः कैतवाः प्राच्याः प्रतीच्योदीच्य-वासिनः ॥ १३ ॥  
 द्वादशैते जनपदाः सर्वे शूरास्तनुत्यजः।  
 महता रथवंशेन ते ररक्षुः पितामहम् ॥ १४ ॥
 </details>
@@ -368,7 +368,7 @@ And with a division that consisted of ten thousand active elephants, the king of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पादाताश्चाग्रतोऽगच्छन् धनुश्चर्मासिपाणयः ।  
+पादाताश् चाग्रतोऽगच्छन् धनुश्चर्मासिपाणयः ।  
 अनेकशतसाहस्रा नखरप्रासयोधिनः ॥ १७ ॥
 </details>
 

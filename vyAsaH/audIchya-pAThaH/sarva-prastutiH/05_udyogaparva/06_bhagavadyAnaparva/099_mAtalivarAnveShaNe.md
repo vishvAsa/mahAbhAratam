@@ -330,7 +330,7 @@ Deprived of their prosperity by Vasava, it is here that many sinful Danavas live
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र गोव्रतिनो विप्राः स्वाध्यायाम्नायकर्शिताः।  
+अत्र गोव्रतिनो विप्राः स्वाध्यायाम्नाय-कर्शिताः।  
 त्यक्तप्राणा जितस्वर्गा निवसन्ति महर्षयः ॥ १३ ॥
 </details>
 
@@ -520,7 +520,7 @@ Nobody knoweth who its father or mother is.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मातलिस्त्वब्रवीच्छ्रुत्वा नारदस्याथ भाषितम् ।  
+मातलिस् त्व् अब्रवीच् छ्रुत्वा नारदस्याथ भाषितम् ।  
 न मेऽत्र रोचते कश्चिदन्यतो व्रज माचिरम् ॥ २० ॥
 </details>
 

@@ -103,7 +103,7 @@ Then that crusher of foes, Satanika, the son of Nakula, piercing Somadatta's son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथेतरे रणे यत्तास्त्रिभिस्त्रिभिरजिह्मगैः ।  
+तथेतरे रणे यत्तास्त्रिभिस्त्रिभिर् अजिह्मगैः ।  
 विव्यधुः समरे तूर्णं सौमदत्तिममर्षणम् ॥ ४ ॥
 </details>
 
@@ -198,7 +198,7 @@ Then the son of Arjuna, filled with rage, despatched with keen shafts, the four 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भैमसेनिर्धनुश्छित्त्वा सौमदत्तेर्महात्मनः ।  
+भैमसेनिर्धनुश्छित्त्वा सौमदत्तेर् महात्मनः ।  
 ननाद बलवन्नादं विव्याध च शितैः शरैः ॥ ८ ॥
 </details>
 
@@ -463,7 +463,7 @@ Then the mighty Bhima deeply pierced by the Rakshasa, sat down on the terrace of
 
 पुनश्चतुःशतान् हत्वा भीमं विव्याध पत्रिणा।  
 सोऽतिविद्धस्तथा भीमो राक्षसेन महाबलः ॥ १८ ॥  
-निपपात रथोपस्थे मूर्च्छयाभिपरिप्लुतः ।
+निपपात रथोपस्थे मूर्च्छयाभि-परिप्लुतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -496,7 +496,7 @@ The son of the Wind-god then, recovering his senses, became filled with rage.
 
 प्रतिलभ्य ततः संज्ञां मारुतिः क्रोधमूर्च्छितः ॥ १९ ॥  
 विकृष्य कार्मुकं घोरं भारसाधनमुत्तमम्।  
-अलम्बुषं शरैस्तीक्ष्णैरर्दयामास सर्वतः ॥ २० ॥
+अलम्बुषं शरैस्तीक्ष्णैरर्दयाम् आस सर्वतः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -529,7 +529,7 @@ Drawing his excellent and terrible bow that was capable of bearing a great strai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विद्धो बहुभिर्बाणैर्नीलाञ्जनचयोपमः ।  
+स विद्धो बहुभिर् बाणैर् नीलाञ्जन-चयोपमः ।  
 शुशुभे सर्वतो राजन् प्रफुल्ल इव किंशुकः ॥ २१ ॥
 </details>
 
@@ -820,7 +820,7 @@ And it was haunted by many Rakshasas and other cannibals.
 शोणितोदां रथावर्तां हस्तिग्राहसमाकुलाम् ।  
 छत्रहंसां कर्दमिनीं बाहुपन्नगसंकुलाम् ॥ ३४ ॥  
 नदीं प्रावर्तयामास रक्षोगणसमाकुलाम् ।  
-वहन्तीं बहुधा राजंश्चेदिपञ्चालसृञ्जयान् ॥ ३५ ॥
+वहन्तीं बहुधा राजंश्चेदिपञ्चाल-सृञ्जयान् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -875,7 +875,7 @@ And it wafted away, O king, countless Chedis and Panchalas and Srinjayas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावकानां तु सैन्यानां प्रहर्षः समजायत।  
-वादित्रनिनदश्चोग्रः सुमहान् रोमहर्षणः ॥ ३७ ॥
+वादित्र-निनदश्चोग्रः सुमहान् रोमहर्षणः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

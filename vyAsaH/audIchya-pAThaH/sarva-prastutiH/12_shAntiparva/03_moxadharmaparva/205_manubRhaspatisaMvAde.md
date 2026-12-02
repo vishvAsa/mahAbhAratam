@@ -211,7 +211,7 @@ Know that mind is only an attribute of Knowledge.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानं ज्ञेयाभिनिर्वृत्तं विद्धि ज्ञानगुणं मनः।  
-प्रज्ञाकरणसंयुक्तं ततो बुद्धिः प्रवर्तते ॥ ९ ॥
+प्रज्ञाकरण-संयुक्तं ततो बुद्धिः प्रवर्तते ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ When the Understanding, freed from the attributes of action, becomes directed to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेयं गुणवती बुद्धिर्गुणेष्वेवाभिवर्तते ।  
+सेयं गुणवती बुद्धिर् गुणेष्वेवाभिवर्तते ।  
 अपरादभिनिःसृत्य गिरेः शृङ्गादिवोदकम् ॥ ११ ॥
 </details>
 
@@ -305,7 +305,7 @@ When the Understanding, withdrawn into the mind, succeeds in absorbing itself in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनस्त्वपहृतं पूर्वमिन्द्रियार्थनिदर्शकम् ।  
+मनस्त्वपहृतं पूर्वम् इन्द्रियार्थ-निदर्शकम् ।  
 न समक्षगुणापेक्षि निर्गुणस्य निदर्शकम् ॥ १३ ॥
 </details>
 
@@ -382,7 +382,7 @@ As the fivefold great creatures (in their gross form) upon the destruction of th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा मनसि सा बुद्धिर्वर्ततेऽन्तरचारिणी।  
+यदा मनसि सा बुद्धिर् वर्तते ऽन्तर-चारिणी।  
 व्यवसायगुणोपेता तदा सम्पद्यते मनः ॥ १६ ॥
 </details>
 
@@ -579,7 +579,7 @@ Embodied creatures thus betake themselves to action in consequence of attributes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरुषः प्रकृतिर्बुद्धिर्विषयाश्चेन्द्रियाणि च ।  
+पुरुषः प्रकृतिर् बुद्धिर् विषयाश् चेन्द्रियाणि च ।  
 अहंकारोऽभिमानश्च समूहो भूतसंज्ञकः ॥ २४ ॥
 </details>
 
@@ -605,7 +605,7 @@ The living creature, primordial nature, the understanding, the objects of the se
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतस्याद्या प्रवृत्तिस्तु प्रधानात् सम्प्रवर्तते।  
-द्वितीया मिथुनव्यक्तिमविशेषान्नियच्छति ॥ २५ ॥
+द्वितीया मिथुन-व्यक्तिमविशेषान्नियच्छति ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

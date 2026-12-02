@@ -34,7 +34,7 @@ title_full = "027 द्रौपदीका युधिष्ठिरसे 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वनगताः पार्थाः सायाह्ने सह कृष्णया।  
-उपविष्टाः कथाश्चक्रुर्दुःखशोकपरायणाः ॥ १ ॥
+उपविष्टाः कथाश्चक्रुर् दुःख-शोक-परायणाः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -355,7 +355,7 @@ What peace can my heart know in not beholding thee such now?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-या त्वाहं चन्दनादिग्धमपश्यं सूर्यवर्चसम्।  
+या त्वाहं चन्दनादिग्धम् अपश्यं सूर्यवर्चसम्।  
 सा त्वां पङ्कमलादिग्धं दृष्ट्वा मुह्यामि भारत ॥ १३ ॥
 </details>
 
@@ -410,7 +410,7 @@ I beheld thy body, effulgent as the sun, decked with sandal paste! Alas, grief d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यच्च तद्रुक्मपात्रीभिर्ब्राह्मणेभ्यः सहस्रशः ।  
+यच्च तद्रुक्म-पात्रीभिर् ब्राह्मणेभ्यः सहस्रशः ।  
 ह्रियते ते गृहादन्नं संस्कृतं सार्वकामिकम् ॥ १५ ॥
 </details>
 
@@ -461,7 +461,7 @@ But I now behold thee dressed in rags?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्कृतानि सहस्राणि सर्वकामैः पुरा गृहे।  
-सर्वकामैः सुविहितैर्यदपूजयथा द्विजान् ॥ १७ ॥
+सर्वकामैः सुविहितैर् यदपूजयथा द्विजान् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -571,7 +571,7 @@ Thinking of this Bhimasena living in sorrow in the woods, doth not thy anger bla
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्कृतं विविधैर्यानैर्वस्त्रैरुच्चावचैस्तथा ॥ २२ ॥  
+सत्कृतं विविधैर् यानैर् वस्त्रैर् उच्चावचैस् तथा ॥ २२ ॥  
 तं ते वनगतं दृष्ट्वा कस्मान्मन्युर्न वर्धते।
 </details>
 
@@ -633,7 +633,7 @@ This exalted personage is ready to slay all the Kurus in battle. He beareth, how
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योऽर्जुनेनार्जुनस्तुल्यो द्विबाहुर्बहुबाहुना ॥ २४ ॥  
+योऽर्जुनेनार्जुनस् तुल्यो द्विबाहुर्बहुबाहुना ॥ २४ ॥  
 शरावमर्दे शीघ्रत्वात् कालान्तकयमोपमः ।  
 यस्य शस्त्रप्रतापेन प्रणताः सर्वपार्थिवाः ॥ २५ ॥  
 यज्ञे तव महाराज ब्राह्मणानुपतस्थिरे।  
@@ -709,7 +709,7 @@ This Arjuna, O king, though possessed of two hands, is equal, for the lightness 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो देवांश्च मनुष्यांश्च सर्पांश्चैकरथोऽजयत् ॥ २८ ॥  
+यो देवांश्च मनुष्यांश्च सर्पांश्चैकरथो ऽजयत् ॥ २८ ॥  
 तं ते वनगतं दृष्ट्वा कस्मान्मन्युर्न वर्धते।
 </details>
 
@@ -735,7 +735,7 @@ This Arjuna, O king, though possessed of two hands, is equal, for the lightness 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो यानैरद्भुताकारैर्हयैर्नागैश्च संवृतः ॥ २९ ॥  
+यो यानैरद्भुताकारैर् हयैर् नागैश् च संवृतः ॥ २९ ॥  
 प्रसह्य वित्तान्यादत्त पार्थिवेभ्यः परंतप।  
 क्षिपत्येकेन वेगेन पञ्चबाणशतानि यः ॥ ३० ॥  
 तं ते वनगतं दृष्ट्वा कस्मान्मन्युर्न वर्धते।
@@ -930,7 +930,7 @@ Truly, O thou best of the Bharatas, thou hast no anger, else why is it that thy 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न निर्मन्युःक्षत्रियोऽस्ति लोके निर्वचनं स्मृतम्।  
+न निर्मन्युःक्षत्रियो ऽस्ति लोके निर्वचनं स्मृतम्।  
 तदद्य त्वयि पश्यामि क्षत्रिये विपरीतवत् ॥ ३७ ॥
 </details>
 

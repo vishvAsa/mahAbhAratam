@@ -108,7 +108,7 @@ And Bhimasena proceeded against that mighty bowman, viz., thy vindictive son Dur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहदेवस्तु शकुनिमुलूकं च महारथम्।  
-पितापुत्रौ महेष्वासावभ्यवर्तत दुर्जयौ ॥ ५ ॥
+पितापुत्रौ महेष्वासाव् अभ्यवर्तत दुर्जयौ ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -321,7 +321,7 @@ And when the sun had reached the meridian and the sky was brilliantly illumined 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ध्वजिनो हेमचित्राङ्गा विचरन्तो रणाजिरे।  
-सपताका रथा रेजुर्वैयाघ्रपरिवारणाः ॥ १३ ॥  
+सपताका रथा रेजुर् वैयाघ्र-परिवारणाः ॥ १३ ॥  
 समेतानां च समरे जिगीषूणां परस्परम्।  
 बभूव तुमुलः शब्दः सिंहानामिव नर्दताम् ॥ १४ ॥
 </details>
@@ -428,7 +428,7 @@ And in consequence of the arrows shot all around, we could not, O king, distingu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वपुर्भिश्च नरेन्द्राणां चन्द्रसूर्यसमप्रभैः ।  
+वपुर्भिश्च नरेन्द्राणां चन्द्र-सूर्य-सम-प्रभैः ।  
 विरराज तदा राजंस्तत्र तत्र रणाङ्गणम् ॥ १९ ॥
 </details>
 
@@ -519,7 +519,7 @@ And Bhishma, that foremost of car-warriors, excited with rage, checked the might
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य शक्तिं महावेगां भीमसेनो महाबलः।  
-क्रुद्धाशीविषसंकाशां प्रेषयामास भारत ॥ २३ ॥
+क्रुद्धाशी-विषसंकाशां प्रेषयामास भारत ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -589,7 +589,7 @@ Then Bhimasena endued with great strength hurled at him, O Bharata, a dart of fi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (अपास्य तु धनुश्छिन्नं भीमसेनो महाबलः।  
-शरैर्बहुभिरानर्च्छद् भीष्मं शान्तनवं युधि।)
+शरैर् बहुभिर् आनर्च्छद् भीष्मं शान्तनवं युधि।)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -609,8 +609,8 @@ Then Bhimasena endued with great strength hurled at him, O Bharata, a dart of fi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सात्यकिस्तु ततस्तूर्णं भीष्ममासाद्य संयुगे।  
-आकर्णप्रहितैस्तीक्ष्णैर्निशितैस्तिग्मतेजनैः ॥ २६ ॥  
-शरैर्बहुभिरानर्च्छत् पितरं ते जनेश्वर।
+आकर्ण-प्रहितैस् तीक्ष्णैर् निशितैस् तिग्म-तेजनैः ॥ २६ ॥  
+शरैर् बहुभिर् आनर्च्छत् पितरं ते जनेश्वर।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -697,7 +697,7 @@ Endued with the speed of the tempest or the mind, they ran wild over the field. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेन तेनैव धावन्ति मनोमारुतरंहसः।  
-ततः सर्वस्य सैन्यस्य निस्वनस्तुमुलोऽभवत् ॥ २९ ॥
+ततः सर्वस्य सैन्यस्य निस्वनस् तुमुलो ऽभवत् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -822,7 +822,7 @@ But the Panchalas and the Somakas, though slain by Bhishma thus, forming yet a l
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नमुखाश्चापि पार्थाः शान्तनवं रणे ॥ ३३ ॥  
+धृष्टद्युम्न-मुखाश् चापि पार्थाः शान्तनवं रणे ॥ ३३ ॥  
 अभ्यधावञ्जिगीषन्तस्तव पुत्रस्य वाहिनीम् ।
 </details>
 

@@ -60,7 +60,7 @@ _युधिष्ठिरने कहा—_ द्विजश्रेष�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शृणु राजन् कथां दिव्यामद्भुतामतिमानुषीम्।  
+शृणु राजन् कथां दिव्यामद्भुतामति-मानुषीम्।  
 अगस्त्यस्य महाराज प्रभावममितौजसः ॥ २ ॥
 </details>
 
@@ -130,7 +130,7 @@ Placing themselves under Vritra and arming themselves with diverse weapons they 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो वृत्रवधे यत्नमकुर्वंस्त्रिदशाः पुरा।  
+ततो वृत्रवधे यत्नमकुर्वंस्त्रि-दशाः पुरा।  
 पुरंदरं पुरस्कृत्य ब्रह्माणमुपतस्थिरे ॥ ५ ॥
 </details>
 
@@ -209,7 +209,7 @@ I shall indicate now the means by which ye may slay Vritra. There is a high-soul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वाच्यः सहितैः सर्वैर्भवद्भिर्जयकाङ्क्षिभिः।  
+स वाच्यः सहितैः सर्वैर्भवद्भिर् जय-काङ्क्षिभिः।  
 स्वान्यस्थीनि प्रयच्छेति त्रैलोक्यस्य हिताय वै ॥ ९ ॥
 </details>
 
@@ -235,7 +235,7 @@ Desirous as ye are of victory, go ye all together unto him and tell him, 'For th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स शरीरं समुत्सृज्य स्वान्यस्थीनि प्रदास्यति।  
-तस्यास्थिभिर्महाघोरं वज्रं संस्क्रियतां दृढम् ॥ १० ॥
+तस्यास्थिभिर् महाघोरं वज्रं संस्क्रियतां दृढम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -338,7 +338,7 @@ Thus addressed by him, the gods with the Grandsire's leave (came away), and with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षट्‌पदोद्‌गीतनिनदैर्विघुष्टं सामगैरिव ।  
-पुंस्कोकिलरवोन्मिश्रं जीवं जीवकनादितम् ॥ १४ ॥
+पुंस्कोकिल-रवोन्-मिश्रं जीवं जीवकनादितम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -417,8 +417,8 @@ And elephants with the juice trickling down from rent temples, plunging in the s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहव्याघ्रैर्महानादान्नदद्भिरनुनादितम् ।  
-अपरैश्चापि संलीनैर्गुहाकन्दरशायिभिः ॥ १७ ॥
+सिंह-व्याघ्रैर् महानाद् आन्नदद्भिर् अनुनादितम् ।  
+अपरैश्चापि संलीनैर् गुहा-कन्दर-शायिभिः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -438,7 +438,7 @@ And elephants with the juice trickling down from rent temples, plunging in the s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषु तेष्ववकाशेषु शोभितं सुमनोरमम्।  
-त्रिविष्टपसमप्रख्यं दधीचाश्रममागमन् ॥ १८ ॥
+त्रिविष्टप-सम-प्रख्यं दधीचाश्रममागमन् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -518,7 +518,7 @@ I will even renounce this body of mine myself.' And that foremost of men with so
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दधीचः परमप्रतीतः  
-सुरोत्तमांस्तानिदमभ्युवाच ।  
+सुरोत्तमान्स् तान् इदम् अभ्युवाच ।  
 करोमि यद् वो हितमद्य देवाः  
 स्वं चापि देहं स्वयमुत्सृजामि ॥ २१ ॥
 </details>

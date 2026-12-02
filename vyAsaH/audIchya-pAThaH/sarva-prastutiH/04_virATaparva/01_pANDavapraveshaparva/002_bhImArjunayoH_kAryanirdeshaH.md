@@ -143,7 +143,7 @@ And, O Bharata, beholding such superhuman feats of mine, the servants of the roy
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज्ञस्तस्य परे प्रेष्या मंस्यन्ते मां यथा नृपम्।  
-भक्ष्यान्नरसपानानां भविष्यामि तथेश्वरः ॥ ५ ॥
+भक्ष्यान्न-रस-पानानां भविष्यामि तथेश्वरः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -377,7 +377,7 @@ What office will be performed by that best of warriors, Arjuna, who proceeded to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सूर्यः प्रतपतां श्रेष्ठो द्विपदां ब्राह्मणो वरः।  
-आशीविषश्च सर्पाणामग्निस्तेजस्विनां वरः ॥ १५ ॥  
+आशीविषश्च सर्पाणाम् अग्निस् तेजस्विनां वरः ॥ १५ ॥  
 आयुधानां वरं वज्रं ककुद्मी च गवां वरः।  
 ह्रदानामुदधिः श्रेष्ठः पर्जन्यो वर्षतां वरः ॥ १६ ॥  
 धृतराष्ट्रश्च नागानां हस्तिष्वैरावणो वरः।  
@@ -473,7 +473,7 @@ And O Bharata, what office will be performed by Vibhatsu, the wielder of Gandiva
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उषित्वा पञ्ज वर्षाणि सहस्राक्षस्य वेश्मनि।  
-अस्त्रयोगं समासाद्य स्ववीर्यान्मानुषाद्भुतम् ।  
+अस्त्रयोगं समासाद्य स्व-वीर्यान् मानुषाद्भुतम् ।  
 दिव्यान्यस्त्राणि चाप्तानि देवरूपेण भास्वता ॥ २० ॥
 </details>
 
@@ -679,7 +679,7 @@ Wearing brilliant rings on my ears and conch-bangles on my wrists and causing a 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पठन्नाख्यायिकाश्चैव स्त्रीभावेन पुनः पुनः।  
-रमयिष्ये महीपालमन्यांश्चान्तःपुरे जनान् ॥ २८ ॥
+रमयिष्ये मही-पालम् अन्यांश्चान्तःपुरे जनान् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -734,7 +734,7 @@ And, O king, I shall also instruct the women of Virata's palace in singing and d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रजानां समुदाचारं बहु कर्म कृतं वदन्।  
-छादयिष्यामि कौन्तेय माययाऽऽत्मानमात्मना ॥ ३० ॥
+छादयिष्यामि कौन्तेय माययाऽऽत्मानम् आत्मना ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

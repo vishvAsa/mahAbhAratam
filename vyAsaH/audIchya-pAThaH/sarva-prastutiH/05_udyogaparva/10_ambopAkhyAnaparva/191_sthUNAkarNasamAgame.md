@@ -104,7 +104,7 @@ For thy love of me, thou also hadst corroborated it, and, O bull among kings, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भार्या चोढा त्वया राजन् दशार्णाधिपतेः सुता।  
-मया च प्रत्यभिहितं देववाक्यार्थदर्शनात्।  
+मया च प्रत्यभिहितं देव-वाक्यार्थ-दर्शनात्।  
 कन्या भूत्वा पुमान् भावीत्येवं चैतदुपेक्षितम् ॥ ४ ॥
 </details>
 
@@ -521,7 +521,7 @@ Having formed this determination, she left home, filled with heavy sorrow, and w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र च स्थूणभवनं सुधामृत्तिकलेपनम्।  
-लाजोल्लापिकधूमाढ्यमुच्चप्राकारतोरणम् ॥ २१ ॥
+लाजोल्लापिक-धूमाढ्यम् उच्च प्राकार-तोरणम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -744,7 +744,7 @@ Therefore, O Yaksha, save me, my mother, and my father!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिज्ञातो हि भवता दुःखप्रतिशमो मम।  
-भवेयं पुरुषो यक्ष त्वत्प्रसादादनिन्दितः ॥ २९ ॥  
+भवेयं पुरुषो यक्ष त्वत्-प्रसादादनिन्दितः ॥ २९ ॥  
 यावदेव स राजा वै नोपयाति पुरं मम।  
 तावदेव महायक्ष प्रसादं कुरु गुह्यक ॥ ३० ॥
 </details>

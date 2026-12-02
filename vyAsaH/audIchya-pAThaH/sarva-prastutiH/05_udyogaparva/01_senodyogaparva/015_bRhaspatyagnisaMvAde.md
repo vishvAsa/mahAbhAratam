@@ -364,7 +364,7 @@ Thou absorbest the strength of all by thy own strength as soon as they look at t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्तु नहुषः प्राहृष्यत तदा किल।  
-उवाच वचनं चापि सुरेन्द्रस्तामनिन्दिताम् ॥ १५ ॥
+उवाच वचनं चापि सुरेन्द्र-स्तामनिन्दिताम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -430,7 +430,7 @@ _नहुषने कहा—_ सुन्दरि! तुमने तो 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्यल्पवीर्यो भवति यो वाहान् कुरुते मुनीन्।  
-अहं तपस्वी बलवान् भूतभव्यभवत्प्रभुः ॥ १७ ॥
+अहं तपस्वी बलवान् भूत-भव्य-भवत्प्रभुः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -666,7 +666,7 @@ But compassionate unto me who respect thee so, and quickly find out Indra.'
 
 ततः प्रज्वाल्य विधिवज्जुहाव परमं हविः ॥ २७ ॥  
 बृहस्पतिर्महातेजा देवराजोपलब्धये ।  
-हुत्वाग्निं सोऽब्रवीद् राजञ्छक्रमन्विष्यतामिति ॥ २८ ॥
+हुत्वाग्निं सोऽब्रवीद् राजञ्छक्रमन्विष्यताम् इति ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

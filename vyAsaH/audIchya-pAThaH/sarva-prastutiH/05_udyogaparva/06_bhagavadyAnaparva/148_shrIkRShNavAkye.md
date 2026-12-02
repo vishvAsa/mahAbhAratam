@@ -118,7 +118,7 @@ And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सिंहासने राजन् स्थापयित्वैनमच्युतम्।  
+ततः सिंहासने राजन् स्थापयित्वैनम् अच्युतम्।  
 वनं जगाम कौरव्यो भार्याभ्यां सहितो नृपः ॥ ५ ॥
 </details>
 
@@ -139,7 +139,7 @@ And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नीचैः स्थित्वा तु विदुर उपास्ते स्म विनीतवत्।  
-प्रेष्यवत् पुरुषव्याघ्रो वालव्यजनमुत्क्षिपन् ॥ ६ ॥
+प्रेष्यवत् पुरुषव्याघ्रो वाल-व्यजनम् उत्क्षिपन् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -239,7 +239,7 @@ I do not desire, O king, to have from thee my means of sustenance.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संधिविग्रहसंयुक्तो राज्ञां संवाहनक्रियाः ।  
+संधि-विग्रह-संयुक्तो राज्ञां संवाहनक्रियाः ।  
 अवैक्षत महातेजा भीष्मः परपुरञ्जयः ॥ १० ॥
 </details>
 
@@ -416,7 +416,7 @@ Indeed, even as Aswatthaman is to me, so is Arjuna of white steeds. What use is 
 
 एवमुक्ते महाराज द्रोणेनामिततेजसा ।  
 व्याजहार ततो वाक्यं विदुरः सत्यसङ्गरः।  
-पितुर्वदनमन्वीक्ष्य परिवृत्य च धर्मवित् ॥ १७ ॥
+पितुर्-वदनम् अन्वीक्ष्य परिवृत्य च धर्मवित् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -505,7 +505,7 @@ It is for this that thou art indifferent to my lamentations now.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतिक्रामति यः शास्त्रं पितुर्धर्मार्थदर्शिनः।  
+अतिक्रामति यः शास्त्रं पितुर्धर्मार्थ-दर्शिनः।  
 एते नश्यन्ति कुरवो दुर्योधनकृतेन वै ॥ २१ ॥
 </details>
 
@@ -763,9 +763,9 @@ Then the daughter of king Suvala, alarmed at the prospect of the destruction of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राज्यं कुरूणामनुपूर्वभोज्यं  
+राज्यं कुरूणाम् अनुपूर्व-भोज्यं  
 क्रमागतो नः कुलधर्म एषः।  
-त्वं पापबुद्धेऽतिनृशंसकर्मन्  
+त्वं पाप-बुद्धे ऽतिनृशंस-कर्मन्  
 राज्यं कुरूणामनयाद् विहंसि ॥ ३० ॥
 </details>
 
@@ -850,7 +850,7 @@ Even the high-souled king and Kshattri, when Bhishma is alive, should both be su
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राज्यं तु पाण्डोरिदमप्रधृष्यं  
+राज्यं तु पाण्डोर् इदम् अप्रधृष्यं  
 तस्याद्य पुत्राः प्रभवन्ति नान्ये।  
 राज्यं तदेतन्निखिलं पाण्डवानां  
 पैतामहं पुत्रपौत्रानुगामि ॥ ३३ ॥

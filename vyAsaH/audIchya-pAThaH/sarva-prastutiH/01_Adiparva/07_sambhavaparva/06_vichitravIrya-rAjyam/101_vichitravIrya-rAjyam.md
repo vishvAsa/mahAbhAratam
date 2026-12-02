@@ -149,7 +149,7 @@ And after Santanu had ascended to heaven.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वर्गते शान्तनौ भीष्मश्चित्राङ्गदमरिंदमम् ।  
+स्वर्गते शान्तनौ भीष्मश्-चित्राङ्ग-दमरिंदमम् ।  
 स्थापयामास वै राज्ये सत्यवत्या मते स्थितः ॥ ५ ॥
 </details>
 
@@ -207,7 +207,7 @@ Bhishma, placing himself under the command of Satyavati, installed that suppress
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं क्षिपन्तं सुरांश्चैव मनुष्यानसुरांस्तथा।  
-गन्धर्वराजो बलवांस्तुल्यनामाभ्ययात् तदा ॥ ७ ॥
+गन्धर्वराजो बल-वांस्तुल्य-नामाभ्ययात् तदा ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -261,7 +261,7 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेनास्य सुमहद् युद्धं कुरुक्षेत्रे बभूव ह।  
-तयोर्बलवतोस्तत्र गन्धर्वकुरुमुख्ययोः ।  
+तयोर्बलवतोस्तत्र गन्धर्वकुरु-मुख्ययोः ।  
 नद्यास्तीरे सरस्वत्याः समास्तिस्रोऽभवद् रणः ॥ ८ ॥  
 तस्मिन् विमर्दे तुमुले शस्त्रवर्षसमाकुले।  
 मायाधिकोऽवधीद् वीरं गन्धर्वः कुरुसत्तमम् ॥ ९ ॥
@@ -296,7 +296,7 @@ Between that Gandharva and that foremost one of the Kurus, who were both very po
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स हत्वा तु नरश्रेष्ठं चित्राङ्गदमरिंदमम्।  
+स हत्वा तु नरश्रेष्ठं चित्राङ्ग-दमरिंदमम्।  
 अन्ताय कृत्वा गन्धर्वो दिवमाचक्रमे ततः ॥ १० ॥
 </details>
 
@@ -327,7 +327,7 @@ Having slain Chitrangada--that first of men and oppressor of foes--the Gandharva
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् पुरुषशार्दूले निहते भूरितेजसि।  
-भीष्मः शान्तनवो राजा प्रेतकार्याण्यकारयत् ॥ ११ ॥
+भीष्मः शान्तनवो राजा प्रेतकार्याण्य-कारयत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -352,7 +352,7 @@ When that tiger among men endued with great prowess was slain, Bhishma, the son 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विचित्रवीर्यं च तदा बालमप्राप्तयौवनम्।  
-कुरुराज्ये महाबाहुरभ्यषिञ्चदनन्तरम् ॥ १२ ॥
+कुरुराज्ये महा-बाहुरभ्यषिञ्चदनन्तरम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

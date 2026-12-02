@@ -185,7 +185,7 @@ And the intelligent and mighty monkey known by the name of Panasa mustered toget
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रीमान् दधिमुखो नाम हरिवृद्धोऽतिवीर्यवान्।  
+श्रीमान् दधिमुखो नाम हरि-वृद्धो ऽतिवीर्यवान्।  
 प्रचकर्ष महासैन्यं हरीणां भीमतेजसाम् ॥ ७ ॥
 </details>
 
@@ -210,7 +210,7 @@ And that foremost and illustrious of monkeys named Dadhimukha of mighty energy m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृष्णानां मुखपुण्ड्राणामृक्षाणां भीमकर्मणाम् ।  
+कृष्णानां मुख-पुण्ड्राणाम् ऋक्षाणां भीमकर्मणाम् ।  
 कोटीशतसहस्रेण जाम्बवान् प्रत्यदृश्यत ॥ ८ ॥
 </details>
 
@@ -421,7 +421,7 @@ And after those foremost of monkeys had mustered from every direction, the illus
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बद्धगोधाङ्गुलित्राणौ राघवौ तत्र जग्मतुः।  
-वृतौ हरिमहामात्रैश्चन्द्रसूर्यौ ग्रहैरिव ॥ १७ ॥
+वृतौ हरि-महा-मात्रैश् चन्द्र-सूर्यौ ग्रहैरिव ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -481,7 +481,7 @@ And that monkey host armed with stones and Sala and Tala trees, looked very much
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नलनीलाङ्गदक्राथमैन्दद्विविदपालिता ।  
+नल-नीलाङ्गदक्राथमैन्दद्-विविदपालिता ।  
 ययौ सुमहती सेना राघवस्यार्थसिद्धये ॥ १९ ॥
 </details>
 
@@ -638,7 +638,7 @@ At these words, many vain-glorious monkeys answered, 'We are fully able to cross
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केचिन्नौभिर्व्यवस्यन्ति केचिच्च विविधैः प्लवैः।  
+केचिन् नौभिर् व्यवस्यन्ति केचिच्च विविधैः प्लवैः।  
 नेति रामस्तु तान् सर्वान् सान्त्वयन् प्रत्यभाषत ॥ २६ ॥
 </details>
 
@@ -689,7 +689,7 @@ Some of the monkeys proposed to cross the sea in boats, and some in rafts of var
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नावो न सन्ति सेनाया बह्व्यस्तारयितुं तथा।  
-वणिजामुपघातं च कथमस्मद्विधश्चरेत् ॥ २८ ॥
+वणिजामुपघातं च कथम् अस्मद्-विधश्-चरेत् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -744,8 +744,8 @@ All the monkeys, ye heroes, will not be able to cross it.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहं त्विमं जलनिधिं समारप्स्याम्युपायतः।  
-प्रतिशेष्याम्युपवसन् दर्शयिष्यति मां ततः ॥ ३० ॥
+अहं त्विमं जलनिधिं समारप्स्याम्य्-उपायतः।  
+प्रतिशेष्याम्य् उपवसन् दर्शयिष्यति मां ततः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -788,7 +788,7 @@ If, however, he doth not show himself, I will chastise him then by means of my g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेद् दर्शयिता मार्गं धक्ष्याम्येनमहं ततः।  
-महास्त्रैरप्रतिहतैरत्यग्निपवनोज्ज्वलैः ॥ ३१ ॥
+महास्त्रैर् अप्रतिहतैर् अत्यग्नि-पवनोज्ज्वलैः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -862,7 +862,7 @@ The divine and illustrious Ocean then that lord of male and female rivers, surro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कौसल्यामातरित्येवमाभाष्य मधुरं वचः ।  
+कौसल्यामातरित्य्-एवम् आभाष्य मधुरं वचः ।  
 इदमित्याह रत्नानामाकरैः शतशो वृतः ॥ ३४ ॥
 </details>
 
@@ -953,7 +953,7 @@ Rama replied unto him, saying, 'O lord of rivers, male and female, I desire thee
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्येवं याचतो मार्गं न प्रदास्यति मे भवान्।  
-शरैस्त्वां शोषयिष्यामि दिव्यास्त्रप्रतिमन्त्रितैः ॥ ३७ ॥
+शरैस्त्वां शोषयिष्यामि दिव्यास्त्र-प्रतिमन्त्रितैः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1028,7 +1028,7 @@ In thy army there is a monkey of the name of Nala, who is a skilful mechanic.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि दास्यामि ते मार्गं सैन्यस्य व्रजतोऽऽज्ञया।  
-अन्येऽप्याज्ञापयिष्यन्ति मामेवं धनुषो बलात् ॥ ४० ॥
+अन्ये ऽप्य् आज्ञापयिष्यन्ति मामेवं धनुषो बलात् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1118,7 +1118,7 @@ And endued with great strength, Nala is the son of Tashtri, the divine artificer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेनोपायेन काकुत्स्थः सेतुबन्धमकारयत् ।  
-दशयोजनविस्तारमायतं शतयोजनम् ॥ ४४ ॥
+दश-योजन-विस्तारमायतं शतयोजनम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1294,7 +1294,7 @@ And he also installed Vibhishana in the sovereignty of all the Rakshasas and mad
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विभीषणमते चैव सोऽत्यक्रामन्महार्णवम् ।  
+विभीषणमते चैव सो ऽत्यक्रामन्-महार्णवम् ।  
 ससैन्यः सेतुना तेन मासेनैव नराधिप ॥ ५० ॥
 </details>
 
@@ -1314,7 +1314,7 @@ And he also installed Vibhishana in the sovereignty of all the Rakshasas and mad
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गत्वा समासाद्य लङ्कोद्यानान्यनेकशः।  
+ततो गत्वा समासाद्य लङ्कोद्यानान्य् अनेकशः।  
 भेदयामास कपिभिर्महान्ति च बहूनि च ॥ ५१ ॥
 </details>
 

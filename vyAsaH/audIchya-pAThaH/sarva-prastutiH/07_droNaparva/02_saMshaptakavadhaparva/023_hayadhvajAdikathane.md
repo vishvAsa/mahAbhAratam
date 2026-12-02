@@ -53,7 +53,7 @@ _धृतराष्ट्रने पूछा—_ संजय! क्र�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋक्षवर्णैर्हयैर्दृष्ट्वा व्यायच्छन्तं वृकोदरम् ।  
+ऋक्ष-वर्णैर् हयैर् दृष्ट्वा व्यायच्छन्तं वृकोदरम् ।  
 रजताश्वस्ततः शूरः शैनेयः संन्यवर्तत ॥ २ ॥
 </details>
 
@@ -147,7 +147,7 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पद्मपत्रनिभांश्चाश्वान् मल्लिकाक्षान् स्वलंकृतान् ।  
+पद्म-पत्र-निभांश् चाश्वान् मल्लिकाक्षान् स्वलंकृतान् ।  
 शैखण्डिः क्षत्रदेवस्तु स्वयं प्रत्वरयन् ययौ ॥ ६ ॥
 </details>
 
@@ -271,7 +271,7 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हेमोत्तमप्रतिच्छन्नैर्हयैर्वातसमैर्जवे ।  
+हेमोत्तम-प्रतिच्छन्नैर्हयैर् वात-समैर् जवे ।  
 अभ्यवर्तन्त सैन्यानि सर्वाण्येव युधिष्ठिरम् ॥ ११ ॥
 </details>
 
@@ -292,7 +292,7 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज्ञस्त्वनन्तरो राजा पाञ्चाल्यो द्रुपदोऽभवत्।  
-जातरूपमयच्छत्रः सर्वैस्तैरभिरक्षितः ॥ १२ ॥
+जातरूपमयच्छत्रः सर्वैस् तैरभिरक्षितः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -316,7 +316,7 @@ These, I think, will not again come to battle.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ललामैर्हरिभिर्युक्तः सर्वशब्दक्षमैर्युधि ।  
+ललामैर्हरिभिर् युक्तः सर्व-शब्द-क्षमैर् युधि ।  
 राज्ञां मध्ये महेष्वासः शान्तभीरभ्यवर्तत ॥ १३ ॥
 </details>
 
@@ -342,7 +342,7 @@ These, I think, will not again come to battle.
 
 तं विराटोऽन्वयाच्छीघ्रं सह सर्वैर्महारथैः।  
 केकयाश्च शिखण्डी च धृष्टकेतुस्तथैव च ॥ १४ ॥  
-स्वैः स्वैः सैन्यैः परिवृता मत्स्यराजानमन्वयुः।
+स्वैः स्वैः सैन्यैः परिवृता मत्स्य-राजानमन्वयुः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -374,7 +374,7 @@ They have been broken by Drona like mighty trees by the tempest.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं तु पाटलिपुष्पाणां समवर्णा हयोत्तमाः ॥ १५ ॥  
-वहमाना व्यराजन्त मत्स्यस्यामित्रघातिनः ।
+वहमाना व्यराजन्त मत्स्यस्यामित्र-घातिनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -580,8 +580,8 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टकेतुस्तु चेदीनामृषभोऽतिबलोदितः ॥ २२ ॥  
-काम्बोजैः शबलैरश्वैरभ्यवर्तत दुर्जयः ।
+धृष्टकेतुस्तु चेदीनाम् ऋषभो ऽतिबलोदितः ॥ २२ ॥  
+काम्बोजैः शबलैर् अश्वैर् अभ्यवर्तत दुर्जयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -640,7 +640,7 @@ Indeed, they seem to be dragged in eddies all over the field.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मल्लिकाक्षाः पद्मवर्णा बाह्लिजाताः स्वलंकृताः ॥ २४ ॥  
-शूरं शिखण्डिनः पुत्रमृक्षदेवमुदावहन् ।
+शूरं शिखण्डिनः पुत्र-मृक्ष-देवम् उदावहन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -674,7 +674,7 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुक्मभाण्डप्रतिच्छन्नाः कौशेयसदृशा हराः ॥ २५ ॥  
+रुक्म-भाण्ड–प्रतिच्छन्नाः कौशेयसदृशा हराः ॥ २५ ॥  
 क्षमावन्तोऽवहन् संख्ये सेनाबिन्दुमरिंदमम् ।
 </details>
 
@@ -771,7 +771,7 @@ Indeed, they seem to be dragged in eddies all over the field.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुतसोमं तु यः सौम्यं पार्थः पुत्रमजीजनत्।  
-माषपुष्पसवर्णास्तमवहन् वाजिनो रणे ॥ २८ ॥
+माष-पुष्पसवर्णास् तम् अवहन् वाजिनो रणे ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -796,7 +796,7 @@ Indeed, they seem to be dragged in eddies all over the field.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहस्रसोमप्रतिमो बभूव  
-पुरे कुरूणामुदयेन्दुनाम्नि ।  
+पुरे कुरूणाम् उदयेन्दुनाम्नि ।  
 तस्मिंजातः सोमसंक्रन्दमध्ये  
 यस्मात्‌ तस्मात्‌ सुतसोमोऽभवत्‌ सः ॥ २९ ॥
 </details>
@@ -855,7 +855,7 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनापिहितैर्योक्त्रैर्मयूरग्रीवसंनिभाः ।  
+काञ्चनापि हितैर् योक्त्रैर् मयूर-ग्रीव-संनिभाः ।  
 द्रौपदेयं नरव्याघ्रं श्रुतकर्माणमाहवे ॥ ३१ ॥
 </details>
 
@@ -962,7 +962,7 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुमारं शितिपादास्तु रुक्मचित्रैरुरच्छदैः ।  
+कुमारं शितिपादास्तु रुक्म-चित्रैर् उरच्छदैः ।  
 सौचित्तिमवहन् युद्धे यन्तुः प्रेष्यकरा हयाः ॥ ३६ ॥
 </details>
 
@@ -1033,7 +1033,7 @@ Indeed, they seem to be dragged in eddies all over the field.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्त्राणां च धनुर्वेदे बाह्मे वेदे च पारगम्।  
-तं सत्यधृतिमायान्तमरुणाः समुदावहन् ॥ ३९ ॥
+तं सत्य-धृतिमायान्तमरुणाः समुदावहन् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1063,8 +1063,8 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः स पाञ्चालसेनानीर्द्रोणमंशमकल्पयत् ।  
-पारावतसवर्णास्तं धृष्टद्युम्नमुदावहन् ॥ ४० ॥
+यः स पाञ्चालसेनानीर्द्रोणम् अंशम् अकल्पयत् ।  
+पारावतसवर्णास्तं धृष्टद्युम्नम् उदावहन् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1093,7 +1093,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमन्वयात् सत्यधृतिः सौचित्तियुद्धदुर्मदः ।  
+तमन्वयात् सत्यधृतिः सौचित्ति-युद्ध-दुर्मदः ।  
 श्रेणिमान् वसुदानश्च पुत्रः काश्यस्य चाभिभूः ॥ ४१ ॥
 </details>
 
@@ -1121,7 +1121,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युक्तैः परमकाम्बोजैर्जवनैर्हेममालिभिः ।  
+युक्तैः परम-काम्बोजैर् जवनैर् हेम-मालिभिः ।  
 भीषयन्तो द्विषत्सैन्यं यमवैश्रवणोपमाः ॥ ४२ ॥
 </details>
 
@@ -1141,9 +1141,9 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रभद्रकास्तु काम्बोजाः षट्सहस्राण्युदायुधाः ।  
-नानावर्णैर्हयैः श्रेष्ठैर्हेमवर्णरथध्वजाः ॥ ४३ ॥  
-शरव्रातैर्विधुन्वन्तः शत्रून् विततकार्मुकाः ।  
+प्रभद्रकास्तु काम्बोजाः षट्-सहस्राण्य् उदायुधाः ।  
+नानावर्णैर्हयैः श्रेष्ठैर् हेम-वर्णरथ-ध्वजाः ॥ ४३ ॥  
+शर-व्रातैर्विधुन्वन्तः शत्रून् विततकार्मुकाः ।  
 समानमृत्यवो भूत्वा धृष्टद्युम्नं समन्वयुः ॥ ४४ ॥
 </details>
 
@@ -1174,7 +1174,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बभ्रकौशेयवर्णास्तु सुवर्णवरमालिनः ।  
-ऊहुरम्लानमनसश्चेकितानं हयोत्तमाः ॥ ४५ ॥
+ऊहुर् अम्लान-मनसश् चेकितानं हयोत्तमाः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1260,7 +1260,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्बुराः शितिपादास्तु स्वर्णजालपरिच्छदाः ।  
+कर्बुराः शितिपादास्तु स्वर्ण-जाल-परिच्छदाः ।  
 जारासंधिं हयाः श्रेष्ठाः सहदेवमुदावहन् ॥ ४८ ॥
 </details>
 
@@ -1359,7 +1359,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 माषवर्णाश्च जवना बृहन्तो हेममालिनः।  
-दधिपृष्ठाश्चित्रमुखाः पाञ्चाल्यमवहन् द्रुतम् ॥ ५२ ॥
+दधिपृष्ठाश् चित्र-मुखाः पाञ्चाल्यमवहन् द्रुतम् ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1384,7 +1384,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूराश्च भद्रकाश्चैव शरकाण्डनिभा हयाः।  
-पद्मकिञ्जल्कवर्णाभा दण्डधारमुदावहन् ॥ ५३ ॥
+पद्म-किञ्जल्क-वर्णाभा दण्डधारमुदावहन् ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1409,7 +1409,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रासभारुणवर्णाभाः पृष्ठतो मूषिकप्रभाः ।  
-वल्गन्त इव संयत्ता व्याघ्रदत्तमुदावहन् ॥ ५४ ॥
+वल्गन्त इव संयत्ता व्याघ्र-दत्तम् उदावहन् ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1439,7 +1439,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरयः कालकाश्चित्राश्चित्रमाल्यविभूषिताः ।  
+हरयः कालकाश्चित्राश् चित्रमाल्य-विभूषिताः ।  
 सुधन्वानं नरव्याघ्रं पाञ्चाल्यं समुदावहन् ॥ ५५ ॥
 </details>
 
@@ -1471,7 +1471,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्राशनिसमस्पर्शा इन्द्रगोपकसंनिभाः ।  
-काये चित्रान्तराश्चित्राश्चित्रायुधमुदावहन् ॥ ५६ ॥
+काये चित्रान्तराश् चित्राश् चित्रायुधमुदावहन् ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1579,7 +1579,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समुद्रसेनपुत्रं तु सामुद्रा रुद्रतेजसम्।  
-अथवाः शशाङ्कसदृशाश्चन्द्रसेनमुदावहन् ॥ ६० ॥
+अथवाः शशाङ्क-सदृशाश् चन्द्रसेनमुदावहन् ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1625,7 +1625,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कलायपुष्पवर्णास्तु श्वेतलोहितराजयः ।  
-रथसेनं हयश्रेष्ठाः समूहुर्युद्धदुर्मदम् ॥ ६२ ॥
+रथसेनं हयश्रेष्ठाः समूहुर् युद्ध-दुर्मदम् ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1680,7 +1680,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रायुधं चित्रमाल्यं चित्रवर्मायुधध्वजम् ।  
+चित्रायुधं चित्रमाल्यं चित्र-वर्मायुध-ध्वजम् ।  
 ऊहुः किंशुकपुष्पाणां समवर्णा हयोत्तमाः ॥ ६४ ॥
 </details>
 
@@ -1703,7 +1703,7 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकवर्णेन सर्वेण ध्वजेन कवचेन च।  
-धनुषा रथवाहैश्च नीलैर्नीलोऽभ्यवर्तत ॥ ६५ ॥
+धनुषा रथवाहैश्च नीलैर् नीलोऽभ्यवर्तत ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1722,8 +1722,8 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानारूपै रत्नचिह्नैर्वरूथरथकार्मुकैः ।  
-वाजिध्वजपताकाभिश्चित्रैश्चित्रोऽभ्यवर्तत ॥ ६६ ॥
+नानारूपै रत्न-चिह्नैर् वरूथ-रथ-कार्मुकैः ।  
+वाजिध्वजपताकाभिश् चित्रैश् चित्रोऽभ्यवर्तत ॥ ६६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1802,12 +1802,12 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 केशवेन हते संख्ये पितर्यथ नराधिपे।  
 भिन्ने कपाटे पाण्ड्यानां विद्रुतेषु च बन्धुषु ॥ ६९ ॥  
 भीष्मादवाप्य बास्त्राणि द्रोणाद् रामात् कृपात् तथा।  
-अस्त्रैः समत्वं सम्प्राप्य रुक्मिकर्णार्जुनाच्युतैः ॥ ७० ॥  
+अस्त्रैः समत्वं सम्प्राप्य रुक्मि-कर्णार्जुनाच्युतैः ॥ ७० ॥  
 इयेष द्वारकां हन्तुं कृत्स्नां जेतुं च मेदिनीम्।  
 निवारितस्ततः प्राज्ञैः सुहृद्भिर्हितकाम्यया ॥ ७१ ॥  
 वैरानुबन्धमुत्सृज्य स्वराज्यमनुशास्ति यः ।  
-स सागरध्वजः पाण्ड्यश्चन्द्रश्चरश्मिनिभैर्हयैः ॥ ७२ ॥  
-वैडूर्यजालसंछन्नैर्वीर्यद्रविणमाश्रितः ।  
+स सागरध्वजः पाण्ड्यश्चन्द्रश्चरश्मि-निभैर् हयैः ॥ ७२ ॥  
+वैडूर्य-जाल-संछन्नैर् वीर्य-द्रविणम् आश्रितः ।  
 दिव्यं विस्फारयंश्चापं द्रोणमभ्यद्रवद् बली ॥ ७३ ॥
 </details>
 
@@ -1976,7 +1976,7 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वर्णैरुच्चावचैरन्यैः सदश्वानां प्रभद्रकाः ।  
+वर्णैर् उच्चावचैर् अन्यैः सदश्वानां प्रभद्रकाः ।  
 संन्यवर्तन्त युद्धाय बहवो देवरूपिणः ॥ ७९ ॥
 </details>
 
@@ -2186,7 +2186,7 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चानां द्रौपदेयानां प्रतिमा ध्वजभूषणम्।  
-धर्ममारुतशक्राणामश्विनोश्च महात्मनोः ॥ ८८ ॥
+धर्मम् आरुत-शक्राणाम् अश्विनोश् च महात्मनोः ॥ ८८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2206,7 +2206,7 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्योः कुमारस्य शार्ङ्गपक्षी हिरण्मयः।  
-रथे ध्वजवरो राजंस्तप्तचामीकरोज्ज्वलः ॥ ८९ ॥
+रथे ध्वजवरो राजंस् तप्त-चामीकरोज्ज्वलः ॥ ८९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2265,7 +2265,7 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रैलोक्यरक्षणार्थाय ब्रह्मणा सृष्टमायुधम् ।  
+त्रैलोक्य-रक्षणार्थाय ब्रह्मणा सृष्टमायुधम् ।  
 तद् दिव्यमजरं चैव फाल्गुनार्थाय वै धनुः ॥ ९२ ॥
 </details>
 
@@ -2371,7 +2371,7 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदभूद् ध्वजसम्बाधमकापुरुषसेवितम् ।  
+तदभूद् ध्वज-सम्बाधमकापुरुष-सेवितम् ।  
 द्रोणानीकं महाराज पटे चित्रमिवार्पितम् ॥ ९७ ॥
 </details>
 

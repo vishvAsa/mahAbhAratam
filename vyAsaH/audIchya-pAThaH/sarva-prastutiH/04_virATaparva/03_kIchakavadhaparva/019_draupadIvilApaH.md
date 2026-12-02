@@ -362,7 +362,7 @@ And beholding me wroth at this, she suspects me to be attached to thee.' When sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः सदेवान् मनुष्यांश्च सर्वांश्चैकरथोऽजयत्।  
+यः सदेवान् मनुष्यांश्च सर्वांश्चैकरथो ऽजयत्।  
 सोऽयं राज्ञो विराटस्य कन्यानां नर्तको युवा ॥ १४ ॥
 </details>
 
@@ -792,9 +792,9 @@ Surely, my mother-in-law doth not know Dhananjaya to be afflicted with such extr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(ऐन्द्रवारुणवायव्यब्राह्माग्नेयैश्च वैष्णवैः ।  
-अग्नीन् संतर्पयन् पार्थः सर्वांश्चैकरथोऽजयत्॥  
-दिव्यैरस्त्रैरचिन्त्यात्मा सर्वशत्रुनिबर्हणः ॥  
+(ऐन्द्र-वारुण-वाय-व्यब्राह्माग्नेयैश् च वैष्णवैः ।  
+अग्नीन् संतर्पयन् पार्थः सर्वांश्चैकरथो ऽजयत्॥  
+दिव्यैर् अस्त्रैर् अचिन्त्यात्मा सर्व-शत्रु-निबर्हणः ॥  
 दिव्यं गान्धर्वमस्त्रं च वायव्यमथ वैष्णवम्।  
 ब्राह्मं पाशुपतं चैव स्थूणाकर्णं च दर्शयन्॥  
 पौलोमान् कालकेयांश्च इन्द्रशत्रून् महासुरान्।  
@@ -955,7 +955,7 @@ O foremost of the Bharatas, beholding that beloved brother of thine, that bull a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संरब्धं रक्तनेपथ्यं गोपालानां पुरोगमम्।  
-विराटमभिनन्दन्तमथ मे भवति ज्वरः ॥ ३६ ॥
+विराटमभिनन्दन्तम् अथ मे भवति ज्वरः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1063,7 +1063,7 @@ Therefore, O Yajnaseni, tend him in the forest day and night. Delicate and brave
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्वा व्यापृतं गोषु वत्सचर्मक्षपाशयम्।  
+तं दृष्ट्वा व्यापृतं गोषु वत्स-चर्म-क्षपाशयम्।  
 सहदेवं युधां श्रेष्ठं किं नु जीवामि पाण्डव ॥ ४१ ॥
 </details>
 
@@ -1093,7 +1093,7 @@ O Pandava, beholding that foremost of warriors, Sahadeva, engaged in tending kin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्त्रिभिर्नित्यसम्पन्नो रूपेणास्त्रेण मेधया ।  
+यस्त्रिभिर् नित्य-सम्पन्नो रूपेणास्त्रेण मेधया ।  
 सोऽश्वबन्धो विराटस्य पश्य कालस्य पर्ययम् ॥ ४२ ॥
 </details>
 

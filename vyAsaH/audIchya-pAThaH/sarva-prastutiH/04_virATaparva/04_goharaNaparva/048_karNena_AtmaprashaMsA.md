@@ -220,7 +220,7 @@ This mighty bowman is indeed, celebrated over the three worlds.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष चैव महेष्वासस्त्रिषु लोकेषु विश्रुतः।  
-अहं चापि नरश्रेष्ठादर्जुनान्नावरः क्वचित् ॥ ८ ॥
+अहं चापि नर-श्रेष्ठाद् अर्जुनान् नावरः क्वचित् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -244,7 +244,7 @@ I, too, am, by no means, inferior to Arjuna, that foremost of human beings. With
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इतश्चेतश्च निर्मुक्तैः काञ्चनैर्गार्ध्रवाजितैः ।  
+इतश्चेतश्च निर्मुक्तैः काञ्चनैर्गार्ध्र-वाजितैः ।  
 दृश्यतामद्य वै व्योम खद्योतैरिव संवृतम् ॥ ९ ॥
 </details>
 
@@ -335,7 +335,7 @@ Let my flying arrows, winged and depressed at the middle, present the spectacle 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्राशनिसमस्पर्शैर्महेन्द्रसमतेजसम् ।  
+इन्द्राशनिसमस्पर्शैर् महेन्द्र-सम-तेजसम् ।  
 अर्दयिष्याम्यहं पार्थमुल्काभिरिव कुञ्जरम् ॥ १२ ॥
 </details>
 
@@ -391,7 +391,7 @@ A heroic and mighty car-warrior as he is, and the foremost of all wielders of we
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमग्निमिव दुर्धर्षमसिशक्तिशरेन्धनम् ।  
+तमग्निमिव दुर्धर्षम् असि शक्ति-शरेन्धनम् ।  
 पाण्डवाग्निमहं दीप्तं प्रदहन्तमिवाहितम् ॥ १४ ॥  
 अश्ववेगपुरोवातो रथौघस्तनयित्नुमान् ।  
 शरधारो महामेघः शमयिष्यामि पाण्डवम् ॥ १५ ॥
@@ -420,7 +420,7 @@ Irresistible like fire, and fed by the fuel of swords, darts, and arrows, the bl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्कार्मुकविनिर्मुक्ताः पार्थमाशीविषोपमाः ।  
+मत्कार्मुक-विनिर्मुक्ताः पार्थमाशीविषोपमाः ।  
 शराः समभिसर्पन्तु वल्मीकमिव पन्नगाः ॥ १६ ॥
 </details>
 

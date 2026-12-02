@@ -36,7 +36,7 @@ title_full = "226 देवताओं आदिके साथ श्री�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याथ वर्षतो वारि पाण्डवः प्रत्यवारयत्।  
-शरवर्षेण बीभत्सुरुत्तमास्त्राणि दर्शयन् ॥ १ ॥
+शरवर्षेण बीभत्सुर् उत्तमास्त्राणि दर्शयन् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -166,7 +166,7 @@ But Aswasena, the mighty son of Takshaka, was there.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न शशाक स निर्गन्तुं निरुद्धोऽर्जुनपत्रिभिः।  
+न शशाक स निर्गन्तुं निरुद्धो ऽर्जुन-पत्रिभिः।  
 मोक्षयामास तं माता निगीर्य भुजगात्मजा ॥ ६ ॥
 </details>
 
@@ -223,7 +223,7 @@ He made great efforts to escape from that fire; but confined by Arjuna's shafts 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याः शरेण तीक्ष्णेन पृथुधारेण पाण्डवः।  
-शिरश्चिच्छेद गच्छन्त्यास्तामपश्यच्छचीपतिः ॥ ८ ॥
+शिरश्चिच्छेद गच्छन्त्यास् ताम् अपश्यच् छची-पतिः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -243,7 +243,7 @@ He made great efforts to escape from that fire; but confined by Arjuna's shafts 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं मुमोचयिषुर्वज्री वातवर्षेण पाण्डवम्।  
-मोहयामास तत्कालमश्वसेनस्त्वमुच्यत ॥ ९ ॥
+मोहयामास तत्-कालम् अश्व-सेनस्त्वमुच्यत ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -292,8 +292,8 @@ Beholding that manifestation of the power of illusion, and deceived by that snak
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शशाप तं च संक्रुद्धो बीभत्सुर्जिह्मगामिनम्।  
-पावको वासुदेवश्चाप्यप्रतिष्ठो भविष्यसि ॥ ११ ॥
+शशाप तं च संक्रुद्धो बीभत्सुर् जिह्म-गामिनम्।  
+पावको वासुदेवश्चाप्य-प्रतिष्ठो भविष्यसि ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -378,7 +378,7 @@ The chief of the celestials also, seeing Arjuna in anger, sought to fight with h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वायुर्महाघोषः क्षोभयन् सर्वसागरान्।  
-वियत्स्थो जनयन् मेघाञ्जलधारासमाकुलान् ॥ १४ ॥
+वियत्स्थो जनयन् मेघाञ्जल-धारासमाकुलान् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -407,9 +407,9 @@ Then the winds, making a loud roar and agitating all the oceans, brought togethe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽशनिमुचो घोरांस्तडित्स्तनितनिःस्वनान् ।  
-तद्विघातार्थमसृजदर्जुनोऽप्यस्त्रमुत्तमम् ॥ १५ ॥  
-वायव्यमभिमन्त्र्याथ प्रतिपत्तिविशारदः ।  
+ततोऽशनिमुचो घोरांस् तडित्स्तनितनिःस्वनान् ।  
+तद्विघातार्थमसृज-दर्जुनोऽप्यस्त्रम् उत्तमम् ॥ १५ ॥  
+वायव्यम् अभिमन्त्र्याथ प्रतिपत्तिविशारदः ।  
 तेनेन्द्राशनिमेघानां वीर्यौजस्तद् विनाशितम् ॥ १६ ॥
 </details>
 
@@ -439,7 +439,7 @@ Then the eater of clarified butter (Agni), glad because none could baffle him, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जलधाराश्च ताः शोषं जग्मुर्नेशुश्च विद्युतः।  
-क्षणेन चाभवद् व्योम सम्प्रशान्तरजस्तमः ॥ १७ ॥
+क्षणेन चाभवद् व्योम सम्प्रशान्तर-जस्तमः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -458,8 +458,8 @@ Then the eater of clarified butter (Agni), glad because none could baffle him, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुखशीतानिलवहं प्रकृतिस्थार्कमण्डलम् ।  
-निष्प्रतीकारहृष्टश्च हुतभुग् विविधाकृतिः ॥ १८ ॥  
+सुखशीतानिलवहं प्रकृति-स्थार्क-मण्डलम् ।  
+निष्प्रतीकार-हृष्टश् च हुतभुग् विविधाकृतिः ॥ १८ ॥  
 सिच्यमानो वसौघैस्तैः प्राणिनां देहनिःसृतैः।  
 प्रजज्वालाथ सोऽर्चिष्मान् स्वनादैः पूरयञ्जगत् ॥ १९ ॥
 </details>
@@ -586,8 +586,8 @@ Then those birds and snakes, deprived of life, fell into the burning element bel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽसुराः सगन्धर्वा यक्षराक्षसपन्नगाः ।  
-उत्पेतुर्नादमतुलमुत्सृजन्तो रणार्थिनः ॥ २४ ॥
+ततोऽसुराः सगन्धर्वा यक्ष-राक्षस-पन्नगाः ।  
+उत्पेतुर् नाद-मतुलमुत्सृजन्तो रणार्थिनः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -611,8 +611,8 @@ And there came also, desirous of battle, innumerable Asuras with Gandharvas and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयःकणपचक्राश्मभुशुण्ड्युद्यतबाहवः ।  
-कृष्णपार्थौ जिघांसन्तः क्रोधसम्मूर्छितौजसः ॥ २५ ॥
+अयःकण-पचक्राश्मभु-शुण्ड्य् उद्यत-बाहवः ।  
+कृष्णपार्थौ जिघांसन्तः क्रोध-सम्मूर्छितौजसः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -677,7 +677,7 @@ But though they rained a perfect shower of weapons, Vibhatsu, addressing them re
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृष्णश्च सुमहातेजाश्चक्रेणारिविनाशनः ।  
+कृष्णश्च सुमहातेजाश् चक्रेणारिविनाशनः ।  
 दैत्यदानवसङ्घानां चकार कदनं महत् ॥ २७ ॥
 </details>
 
@@ -708,8 +708,8 @@ That slayer of foes, Krishna, also, endued with great energy, made a great slaug
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथापरे शरैर्विद्धाश्चक्रवेगेरितास्तथा ।  
-वेलामिव समासाद्य व्यतिष्ठन्नमितौजसः ॥ २८ ॥
+अथापरे शरैर् विद्धाश् चक्रवेगेरितास् तथा ।  
+वेलामिव समासाद्य व्यतिष्ठन्न् अमितौजसः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -733,7 +733,7 @@ That slayer of foes, Krishna, also, endued with great energy, made a great slaug
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शक्रोऽतिसंक्रुद्धस्त्रिदशानां महेश्वरः ।  
+ततः शक्रो ऽतिसंक्रुद्धस् त्रि-दशानां महेश्वरः ।  
 पाण्डुरं गजमास्थाय तायुभौ समुपाद्रवत् ॥ २९ ॥
 </details>
 
@@ -921,7 +921,7 @@ The Aswins stood there with resplendent plants in their hands. Dhatri stood, bow
 
 मित्रश्च क्षुरपर्यन्तं चक्रमादाय तस्थिवान्।  
 पूषा भगश्च संक्रुद्धः सविता च विशाम्पते ॥ ३६ ॥  
-आत्तकार्मुकनिस्त्रिंशाः कृष्णपार्थौ प्रदुद्रुवुः ।
+आत्तकार्मुक-निस्त्रिंशाः कृष्णपार्थौ प्रदुद्रुवुः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -989,7 +989,7 @@ And Rudras and the Vasus, the mighty Maruts and the Viswedevas and the Sadhyas, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्राद्भुतान्यदृश्यन्त निमित्तानि महाहवे ॥ ३९ ॥  
+तत्राद्भुतान्य् अदृश्यन्त निमित्तानि महाहवे ॥ ३९ ॥  
 युगान्तसमरूपाणि भूतसम्मोहनानि च ।  
 तथा दृष्ट्‌वा सुसंरब्धं शक्रं देवैः सहाच्युतौ ॥ ४० ॥  
 अभीतौ युधि दुर्धर्षौ तस्थतुः सज्जकार्मुकौ।
@@ -1089,7 +1089,7 @@ But Arjuna and Krishna, fearless and invincible in battle, beholding Sakra and t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्‌वा निवारितान् देवान् माधवेनार्जुनेन च ॥ ४३ ॥  
-आश्चर्यमगमंस्तत्र मुनयो नभसि स्थिताः।
+आश्चर्यम् अगमंस् तत्र मुनयो नभसि स्थिताः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1119,7 +1119,7 @@ The celestials repeatedly routed by Krishna and Arjuna, at last left the field o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्रश्चापि तयोर्वीर्यमुपलभ्यासकृद् रणे ॥ ४४ ॥  
+शक्रश्चापि तयोर् वीर्यम् उपलभ्यासकृद् रणे ॥ ४४ ॥  
 बभूव परमप्रीतो भूयश्चैतावयोधयत् ।
 </details>
 
@@ -1176,7 +1176,7 @@ Sakra also repeatedly witnessing their prowess in battle, became exceedingly gra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तच्छरैरर्जुनो वर्षं प्रतिजघ्नेऽत्यमर्षितः ॥ ४६ ॥  
+तच्छरैरर्जुनो वर्षं प्रतिजघ्ने ऽत्यमर्षितः ॥ ४६ ॥  
 विफलं क्रियमाणं तत् समवेक्ष्य शतक्रतुः।  
 भूयः संवर्धयामास तद्वर्षं पाकशासनः ॥ ४७ ॥
 </details>
@@ -1258,7 +1258,7 @@ Then Sakra, desirous of smiting down the son of Pandu, tore up with his hands a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनो वेगवद्भिर्ज्वलिताग्रैरजिह्मगैः ।  
+ततोऽर्जुनो वेगवद्भिर् ज्वलिताग्रैरजिह्मगैः ।  
 शरैर्विध्वंसयामास गिरेः शृङ्गं सहस्रधा ॥ ५० ॥
 </details>
 
@@ -1284,7 +1284,7 @@ But Arjuna divided that mountain-peak into a thousand pieces by his swift-going 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गिरेर्विशीर्यमाणस्य तस्य रूपं तदा बभौ।  
-सार्कचन्द्रग्रहस्येव नभसः परिशीर्यतः ॥ ५१ ॥
+सार्क-चन्द्र-ग्रहस्येव नभसः परिशीर्यतः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

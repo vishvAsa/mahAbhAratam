@@ -238,7 +238,7 @@ And once more, O monarch, a terrible encounter took Place between the heroic Kar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संरब्धौ हि महाबाहू परस्परवधैषिणौ।  
-अन्योन्यमीक्षांचक्राते दहन्ताविव लोचनैः ॥ ९ ॥
+अन्योन्यम् ईक्षांचक्राते दहन्ताविव लोचनैः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -391,7 +391,7 @@ Stretching his invincible and formidable bow, the back of whose staff was decked
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो विस्फार्य सुमहद्धेमपृष्ठं दुरासदम्।  
-चापं भरतशार्दूलस्त्यक्तात्मा कर्णमभ्ययात् ॥ २१ ॥
+चापं भरत-शार्दूलस् त्यक्तात्मा कर्णमभ्ययात् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -410,7 +410,7 @@ Stretching his invincible and formidable bow, the back of whose staff was decked
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स सायकमयैर्जालैर्भीमः कर्णरथं प्रति।  
+स सायकमयैर् जालैर् भीमः कर्णरथं प्रति।  
 भानुमद्भिः शिलाधौतैर्भानोः प्राच्छादयत् प्रभाम् ॥ २२ ॥
 </details>
 
@@ -441,7 +441,7 @@ Shooting dense showers of bright arrows whetted on stone, Bhima shrouded the ver
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रहस्याधिरथिस्तूर्णमस्य शिलाशितैः ।  
+ततः प्रहस्याधिरथिस् तूर्णम् अस्य शिलाशितैः ।  
 व्यधमद् भीमसेनस्य शरजालानि पत्रिभिः ॥ २३ ॥
 </details>
 
@@ -466,7 +466,7 @@ Adhiratha's son, however, smiling the while, quickly baffled, by means of his ow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महारथो महाबाहुर्महाबाणैर्महाबलः ।  
+महारथो महा-बाहुर्-महा-बाणैर् महा-बलः ।  
 विव्याधाधिरथिर्भीमं नवभिर्निशितैस्तदा ॥ २४ ॥
 </details>
 
@@ -492,7 +492,7 @@ Endued with great strength and mighty arms, that mighty car-warrior, the son of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तोत्रैरिव मातङ्गो वार्यमाणः पतत्रिभिः।  
-अभ्यधावदसम्भ्रान्तः सूतपुत्रं वृकोदरः ॥ २५ ॥
+अभ्यधावद-सम्भ्रान्तः सूतपुत्रं वृकोदरः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -592,7 +592,7 @@ Beholding that force of his consisting of elephants and steeds and cars and foot
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्वानृक्षसवर्णांश्च हंसवर्णैर्हयोत्तमैः ।  
+अश्वानृक्ष-सवर्णांश् च हंस-वर्णैर् हयोत्तमैः ।  
 व्यामिश्रयद् रणे कर्णः पाण्डवं छादयन् शरैः ॥ २९ ॥
 </details>
 
@@ -774,7 +774,7 @@ Indeed, O best of Bharatas, it became as frightful to behold as the city of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 छादयन्तौ हि शत्रुघ्नावन्योन्यं सायकैः शितैः।  
-शरजालावृतं व्योम चक्रातेऽद्भुतविक्रमौ ॥ ३६ ॥
+शरजालावृतं व्योम चक्राते ऽद्भुतविक्रमौ ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -793,8 +793,8 @@ Indeed, O best of Bharatas, it became as frightful to behold as the city of the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तावन्योन्यं जिघांसन्तौ शरैस्तीक्ष्णैर्महारथौ ।  
-प्रेक्षणीयतरावास्तां वृष्टिमन्ताविवाम्बुदौ ॥ ३७ ॥
+तावन्योन्यं जिघांसन्तौ शरैस् तीक्ष्णैर् महारथौ ।  
+प्रेक्षणीयतरा-वास्तां वृष्टिमन्ताविवाम्बुदौ ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -844,7 +844,7 @@ The great car, warriors of thy army, looking upon that scene, as if they were sp
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ताभ्यां मुक्ताः शरा राजन् गार्ध्रपत्राश्चकाशिरे।  
+ताभ्यां मुक्ताः शरा राजन् गार्ध्र-पत्राश् च काशिरे।  
 श्रेण्यः शरदि मत्तानां सारसानामिवाम्बरे ॥ ३९ ॥
 </details>
 
@@ -922,7 +922,7 @@ Meanwhile, Krishna and Dhananjaya, those chastisers of foes, engaged in battle w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पतद्भिः पतितैश्चान्यैर्गतासुभिरनेकशः ।  
+पतद्भिः पतितैश्चान्यैर्गतासुभिर् अनेकशः ।  
 कृतो राजन् महाराज पुत्राणां ते जनक्षयः ॥ ४२ ॥
 </details>
 

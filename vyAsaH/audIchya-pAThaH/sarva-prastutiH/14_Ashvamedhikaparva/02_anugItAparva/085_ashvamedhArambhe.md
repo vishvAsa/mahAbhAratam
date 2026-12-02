@@ -205,7 +205,7 @@ The sacrificial horse is near. The day of full moon of the month of Magha is at 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रस्थाप्यन्तां हि विद्वांसो ब्राह्मणा वेदपारगाः।  
-वाजिमेधार्थसिद्ध्यर्थं देशं पश्यन्तु यज्ञियम् ॥ ९ ॥
+वाजि-मेधार्थ-सिद्ध्य्-अर्थं देशं पश्यन्तु यज्ञियम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -308,7 +308,7 @@ The surface was levelled and made smooth with jewels and gems, and adorned with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रासादशतसम्बाधं मणिप्रवरकुट्टिमम् ।  
-कारयामास विधिवद्धेमरत्नविभूषितम् ॥ १३ ॥
+कारयामास विधिवद्धेमरत्न-विभूषितम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -382,7 +382,7 @@ All these were made of pure gold.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा सम्प्रेषयामास दूतान् नृपतिशासनात्।  
-भीमसेनो महाबाहो राज्ञामक्लिष्टकर्मणाम् ॥ १७ ॥
+भीमसेनो महाबाहो राज्ञाम् अक्लिष्ट-कर्मणाम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,7 +406,7 @@ The righteous-souled prince also caused apartments to be duly constructed for th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते प्रियार्थं कुरुपतेराययुर्नृपसत्तम ।  
+ते प्रियार्थं कुरु-पतेराययुर्नृपसत्तम ।  
 रत्नान्यनेकान्यादाय स्त्रियोऽश्वानायुधानि च ॥ १८ ॥
 </details>
 
@@ -460,7 +460,7 @@ And they brought many gems with them and many female slaves and horses and weapo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषामभ्यागतानां च स राजा कुरुवर्धनः।  
-व्यादिदेशान्नपानानि शय्याश्चाप्यतिमानुषाः ॥ २० ॥
+व्यादिदेशान्नपानानि शय्याश् चाप्य् अति-मानुषाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -530,7 +530,7 @@ To that great sacrifice of king Yudhishthira the just who was possessed of high 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये च द्विजातिप्रवरास्तत्रासन् पृथिवीपते।  
+ये च द्विजाति-प्रवरास् तत्रासन् पृथिवीपते।  
 समाजग्मुः सशिष्यास्तान् प्रतिजग्राह कौरवः ॥ २३ ॥
 </details>
 
@@ -705,7 +705,7 @@ The invited kings saw nothing there that was not made of gold. Many sacrificial 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घटान्‌ पात्रीः कटाहानि कलशान् वर्धमानकान्।  
-न हि किञ्चिदसौवर्णमपश्यन् वसुधाधिपाः ॥ ३० ॥
+न हि किञ्चिदसौवर्णम् अपश्यन् वसुधाधिपाः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -750,7 +750,7 @@ The king saw all animals, again, which belong to land and all those which belong
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्थलजा जलजा ये च पशवः केचन प्रभो।  
-सर्वानेव समानीतानपश्यंस्तत्र ते नृपाः ॥ ३२ ॥
+सर्वानेव समानीतान् अपश्यंस् तत्र ते नृपाः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -818,7 +818,7 @@ Beholding the sacrificial compound thus adorned with animals and kine and corn, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणानां विशां चैव बहुमृष्टान्नमृद्धिमत्।  
+ब्राह्मणानां विशां चैव बहुमृष्टान्नम् ऋद्धिमत्।  
 पूर्णे शतसहस्रे तु विप्राणां तत्र भुञ्जताम् ॥ ३६ ॥  
 दुन्दुभिर्मेघनिर्घोषो मुहुर्मुहुरताडयत् ।  
 विननादासकृच्चापि दिवसे दिवसे गते ॥ ३७ ॥

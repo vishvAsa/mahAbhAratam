@@ -212,7 +212,7 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रयस्त्रिंशत्सहस्राणि योजनानि हिरण्मयः ।  
+त्रयस् त्रिंशत्-सहस्राणि योजनानि हिरण्मयः ।  
 मेरुः पर्वतराड् यत्र देवोद्यानानि मुद्‌गल ॥ ८ ॥  
 नन्दनादीनि पुण्यानि विहाराः पुण्यकर्मणाम्।  
 न क्षुत्पिपासे न ग्लानिर्न शीतोष्णे भयं तथा ॥ ९ ॥
@@ -278,7 +278,7 @@ And all the sounds there are captivating, O sage, to the ear and the heart.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईदृशः स मुने लोकः स्वकर्मफलहेतुकः।  
-सुकृतैस्तत्र पुरुषाः सम्भवन्त्यात्मकर्मभिः ॥ १२ ॥
+सुकृतैस्तत्र पुरुषाः सम्भवन्त्य् आत्मकर्मभिः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -297,7 +297,7 @@ And all the sounds there are captivating, O sage, to the ear and the heart.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैजसानि शरीराणि भवन्त्यत्रोपपद्यताम् ।  
+तैजसानि शरीराणि भवन्त्य् अत्रोपपद्यताम् ।  
 कर्मजान्येव मौद्‌गल्य न मातृपितृजान्युत ॥ १३ ॥
 </details>
 
@@ -383,7 +383,7 @@ That world, O Muni, obtained as the fruit of one's own acts, is of this nature.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईर्ष्याशोकक्लमापेता मोहमात्सर्यवर्जिताः ।  
+ईर्ष्याशोकक्लमापेता मोह-मात्सर्य-वर्जिताः ।  
 सुखं स्वर्गजितस्तत्र वर्तयन्ते महामुने ॥ १६ ॥
 </details>
 
@@ -499,7 +499,7 @@ And the persons of those that dwell there look resplendent, and this, O Mudgala,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न वर्तयन्त्याहुतिभिस्ते नाप्यमृतभोजनाः ।  
+न वर्तयन्त्याहुतिभिस् ते नाप्यमृतभोजनाः ।  
 तथा दिव्यशरीरास्ते न च विग्रहमूर्तयः ॥ २१ ॥
 </details>
 
@@ -692,7 +692,7 @@ Wherefore should they have anger or aversion then, O Muni?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽत्र दोषो मम मतस्तस्यान्ते पतनं च यत्।  
-सुखव्याप्तमनस्कानां पतनं यच्च मुद्‌गल ॥ २९ ॥
+सुख-व्याप्त-मनस्कानां पतनं यच्च मुद्‌गल ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -914,7 +914,7 @@ _देवदूतने कहा—_ ब्रह्माजीके भी
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तत्र विप्र गच्छन्ति पुरुषा विषयात्मकाः।  
-दम्भलोभमहाक्रोधमोहद्रोहैरभिद्रुताः ॥ ३८ ॥
+दम्भ-लोभ-महा-क्रोध-मोह-द्रोहैर् अभिद्रुताः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1042,7 +1042,7 @@ I shall seek for that unfailing region repairing whither people have not to lame
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पतनान्ते महद् दुःखं परितापः सुदारुणः।  
-स्वर्गभाजश्चरन्तीह तस्मात् स्वर्गं न कामये ॥ ४३ ॥
+स्वर्ग-भाजश्चरन्तीह तस्मात् स्वर्गं न कामये ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1093,7 +1093,7 @@ Thou hast described unto me these great defects belonging to the celestial regio
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा स मुनिर्वाक्यं देवदूतं विसृज्य तम्।  
-शिलोञ्छवृत्तिर्धर्मात्मा शममातिष्ठदुत्तमम् ॥ ४५ ॥
+शिलोञ्छ-वृत्तिर् धर्मात्मा शममातिष्ठदुत्तमम् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1112,7 +1112,7 @@ Thou hast described unto me these great defects belonging to the celestial regio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तुल्यनिन्दास्तुतिर्भूत्वा समलोष्टाश्मकाञ्चनः ।  
+तुल्य-निन्दास्तुतिर् भूत्वा समलोष्टाश्म-काञ्चनः ।  
 ज्ञानयोगेन शुद्धेन ध्याननित्यो बभूव ह ॥ ४६ ॥
 </details>
 
@@ -1223,7 +1223,7 @@ Having heard these words, the Muni bade farewell to the celestial messenger, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पितृपैतामहं राज्यं प्राप्स्यस्यमितविक्रम ।  
+पितृपैतामहं राज्यं प्राप्स्यस्यमित-विक्रम ।  
 वर्षात् त्रयोदशादूर्ध्वं व्येतु ते मानसो ज्वरः ॥ ५० ॥
 </details>
 

@@ -48,7 +48,7 @@ _युधिष्ठिरने पूछा—_ पितामह! सम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 पितुः पुत्रेण संवादं तं निबोध युधिष्ठिर ॥ २ ॥
 </details>
 
@@ -101,7 +101,7 @@ Once on a time, O son of Pritha, a regenerate person devoted only to the study o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽब्रवीत् पितरं पुत्रः स्वाध्यायकरणे रतम्।  
-मोक्षधर्मेष्वकुशलं मोक्षधर्मविचक्षणः ॥ ४ ॥
+मोक्ष-धर्मेष्व् अकुशलं मोक्ष-धर्म-विचक्षणः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -298,7 +298,7 @@ _पुत्र बोला—_ पिताजी! देखिये, मृ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रात्र्यां रात्र्यां व्यतीतायामायुरल्पतरं यदा।  
+रात्र्यां रात्र्यां व्यतीतायाम् आयुर् अल्पतरं यदा।  
 गाधोदके मत्स्य इव सुखं विन्देत कस्तदा ॥ ११ ॥
 </details>
 
@@ -419,7 +419,7 @@ See that Death, who is irresistible, may not overcome thee (before you accomplis
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृते धर्मे भवेत् प्रीतिरिह प्रेत्य च शाश्वती।  
-मोहेन हि समाविष्टः पुत्रदारार्थमुद्यतः ॥ १६ ॥  
+मोहेन हि समाविष्टः पुत्र-दारार्थम् उद्यतः ॥ १६ ॥  
 कृत्वा कार्यमकार्यं वा तुष्टिमेषां प्रयच्छति।  
 तं पुत्रपशुसम्पन्नं व्यासक्तमनसं नरम् ॥ १७ ॥  
 सुप्तं व्याघ्रं महौघो वा मृत्युरादाय गच्छति।
@@ -512,7 +512,7 @@ Overpowered by folly one girds up one's loins for acting on behalf of one's sons
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतानां फलमप्राप्तं कार्याणां कर्मसङ्गिनाम् ॥ २० ॥  
-क्षेत्रापणगृहासक्तं मृत्युरादाय गच्छति ।
+क्षेत्रापण-गृहासक्तं मृत्युरादाय गच्छति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -543,7 +543,7 @@ By accomplishing acts foul or fair, one gratifies these (relatives).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्बलं बलवन्तं च प्राज्ञं शूरं जडं कविम् ॥ २१ ॥  
-अप्राप्तसर्वकामार्थं मृत्युरादाय गच्छति ।
+अप्राप्त-सर्व-कामार्थं मृत्युरादाय गच्छति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -783,7 +783,7 @@ For these reasons, one should practise the vow of truth, be steadily devoted to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमृतं चैव मृत्युश्च द्वयं देहे प्रतिष्ठितम् ॥ २९ ॥  
-मृत्युरापद्यते मोहात् सत्येनापद्यतेऽमृतम् ।
+मृत्युरापद्यते मोहात् सत्येनापद्यते ऽमृतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -987,7 +987,7 @@ He whose words and thoughts are always well-restrained, he who has Penances and 
 
 नैतादृशं ब्राह्मणस्यास्ति वित्तं  
 यथैकता समता सत्यता च।  
-शीले स्थितिर्दण्डनिधानमार्जवं  
+शीले स्थितिर् दण्ड-निधानम् आर्जवं  
 ततस्ततश्चोपरमः क्रियाभ्यः ॥ ३७ ॥
 </details>
 

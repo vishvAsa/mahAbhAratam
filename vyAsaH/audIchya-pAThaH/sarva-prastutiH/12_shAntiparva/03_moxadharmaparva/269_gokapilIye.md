@@ -49,7 +49,7 @@ _कपिलने कहा—_ यम-नियमोंका पालन �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्द्वन्द्वा निर्नमस्कारा निराशीर्बन्धना बुधाः।  
-विमुक्ताः सर्वपापेभ्यश्चरन्ति शुचयोऽमलाः ॥ २ ॥
+विमुक्ताः सर्व-पापेभ्यश् चरन्ति शुचयोऽमलाः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -125,7 +125,7 @@ They are freed from the influence of all pairs of opposites.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्येषा परमा काष्ठा यद्येषा परमा गतिः।  
-गृहस्थानव्यपाश्रित्य नाश्रमोऽन्यः प्रवर्तते ॥ ५ ॥
+गृह-स्थान-व्यपाश्रित्य नाश्रमोऽन्यः प्रवर्तते ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -205,7 +205,7 @@ Devoted to Brahma, already become like unto Brahma, they have taken refuge in Br
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजनाद्यभिनिर्वृत्ताः सर्वे प्राणभृतो जनाः।  
+प्रजनाद्य्-अभिनिर्वृत्ताः सर्वे प्राणभृतो जनाः।  
 प्रजनं चाप्युतान्यत्र न कथंचन विद्यते ॥ ८ ॥
 </details>
 
@@ -234,7 +234,7 @@ Transcending grief, and freed from (the equality of) Rajas, theirs are acquisiti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यास्तु स्युर्बर्हिरोषध्यो बहिरन्यास्तथाद्रिजाः ।  
+यास्तु स्युर्बर्हिरोषध्यो बहिर् अन्यास्तथाद्रि-जाः ।  
 ओषधिभ्यो बहिर्यस्मात् प्राणात् कश्चिन्न दृश्यते ॥ ९ ॥
 </details>
 
@@ -260,9 +260,9 @@ The eternal and certain distinctions (laid down in the Vedas) are the causes tha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कस्यैषा वाग् भवेत्‌ सत्या मोक्षो नास्ति गृहादिति।  
-अश्रद्दधानैरप्राज्ञैः सूक्ष्मदर्शनवर्जितैः ॥ १० ॥  
+अश्रद्-दधानैर् अप्राज्ञैः सूक्ष्म-दर्शन-वर्जितैः ॥ १० ॥  
 निरासैरलसैः श्रान्तैस्तप्यमानैः स्वकर्मभिः ।  
-शमस्योपरमो दृष्टः प्रव्रज्यायामपण्डितैः ॥ ११ ॥
+शमस्योपरमो दृष्टः प्रव्रज्यायाम् अपण्डितैः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -309,7 +309,7 @@ That illustrious person of the highest order who is conversant with the Vedas, i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राग्‌गर्भाधानान्मन्त्रा हि प्रवर्तन्ते द्विजातिषु।  
-अविश्रम्भेषु वर्तन्ते विश्रम्भेष्वप्यसंशयम् ॥ १३ ॥
+अविश्रम्भेषु वर्तन्ते विश्रम्भेष्व् अप्य् असंशयम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -354,7 +354,7 @@ Besides the performance of Garbhadhana, Vedic mantras become necessary for enabl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्चिष्मन्तो बर्हिषदः कव्यादाः पितरस्तथा।  
-मृतस्याप्यनुमन्यन्ते मन्त्रान् मन्त्राश्च कारणम् ॥ १५ ॥
+मृतस्याप्य् अनु-मन्यन्ते मन्त्रान् मन्त्राश्च कारणम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -432,7 +432,7 @@ When the Vedas say this so loudly and when again human beings are said to owe de
 न वै पापैर्ह्रियते कृष्यते वा  
 यो ब्राह्मणो यजते वेदशास्तैः।  
 ऊर्ध्वं यज्ञैः पशुभिः सार्धमेति  
-संतर्पितस्तर्पयते च कामैः ॥ १८ ॥
+संतर्पितस् तर्पयते च कामैः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -612,7 +612,7 @@ That intelligent man who conducts himself in this way is said to have his hands 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाक्षैर्दीव्येन्नाददीतान्यवित्तं  
+नाक्षैर् दीव्येन्नाददीतान्य-वित्तं  
 न वायोनीयस्य शृतं प्रगृह्णात्।  
 क्रुद्धो न चैव प्रहरेत धीमां-  
 स्तथास्य तत्पाणिपादं सुगुप्तम् ॥ २४ ॥
@@ -673,7 +673,7 @@ What can his sacrifices bring about?
 
 नानाशनः स्यान्न महाशनः स्या-  
 दलोलुपः साधुभिरागतः स्यात् ।  
-यात्रार्थमाहारमिहाददीत  
+यात्रार्थ-माहारमिहाददीत  
 तथास्य स्याज्जाठरी द्वारगुप्तिः ॥ २६ ॥
 </details>
 
@@ -703,7 +703,7 @@ What cart be achieved by his body? The gods know him for a Brahmana who has cast
 न वीर पत्नीं विहरेत नारीं  
 न चापि नारीमनृतावाह्वयीत ।  
 भार्याव्रतं ह्यात्मनि धारयीत  
-तथास्योपस्थद्वारगुप्तिर्भवेत ॥ २७ ॥
+तथास्योपस्थ-द्वारगुप्तिर् भवेत ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -766,7 +766,7 @@ That man who rightly understands all this as it exists in reality and its multif
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मोघान्यगुप्तद्वारस्य सर्वाण्येव भवन्त्युत ।  
+मोघान्य-गुप्त-द्वारस्य सर्वाण्येव भवन्त्युत ।  
 किं तस्य तपसा कार्यं किं यज्ञेन किमात्मना ॥ २९ ॥
 </details>
 
@@ -792,7 +792,7 @@ That man who rightly understands all this as it exists in reality and its multif
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुत्तरीयवसनमनुपस्तीर्णशायिनम् ।  
+अनुत्तरीयवसनमनुपस्तीर् णशायिनम् ।  
 बाहूपधानं शाम्यन्तं तं देवा ब्राह्मणं विदुः ॥ ३० ॥
 </details>
 
@@ -813,7 +813,7 @@ That man who rightly understands all this as it exists in reality and its multif
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वन्द्वारामेषु सर्वेषु य एको रमते मुनिः।  
-परेषामननुध्यायंस्तं देवा ब्राह्मणं विदुः ॥ ३१ ॥
+परेषाम् अननुध्यायंस्तं देवा ब्राह्मणं विदुः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -934,7 +934,7 @@ Unable to practise even a small part of that good conduct which has come down fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अशक्नुवन्तश्चरितुं किंचिद् धर्मेषु सूत्रितम्।  
-निरापद्धर्म आचारो ह्यप्रमादोऽपराभवः ॥ ३६ ॥
+निरापद्धर्म आचारो ह्यप्रमादो ऽपराभवः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1084,7 +1084,7 @@ _कपिलने कहा—_ आपलोग सन्मार्गमे
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्यूमरश्मिरहं ब्रह्मन् जिज्ञासार्थमिहागतः ।  
-श्रेयस्कामः प्रत्यवोचमार्जवान्न विवक्षया ॥ ४१ ॥
+श्रेयस्कामः प्रत्यवोचम् आर्जवान् न विवक्षया ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1178,7 +1178,7 @@ By Agama I understand the declarations of the Vedas. I also include la that word
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथाश्रममुपासीत आगमस्तत्र सिध्यति ।  
-सिद्धिः प्रत्यक्षरूपा च दृश्यत्यागमनिश्चयात् ॥ ४४ ॥
+सिद्धिः प्रत्यक्षरूपा च दृश्य-त्यागम् अनिश्चयात् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1198,8 +1198,8 @@ By Agama I understand the declarations of the Vedas. I also include la that word
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नौर्नावीव निबद्धा हि स्रोतसा सनिबन्धना।  
-ह्रियमाणा कथं विप्र कुबुद्धींस्तारयिष्यति।  
-एतद् ब्रवीतु भगवानुपपन्नोऽस्म्यधीहि भोः ॥ ४५ ॥
+ह्रियमाणा कथं विप्र कुबुद्धींस् तारयिष्यति।  
+एतद् ब्रवीतु भगवान् उपपन्नोऽस्म्य् अधीहि भोः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1393,7 +1393,7 @@ These men behold fruitlessness on every side, and if (by chance) they succeed in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शास्त्रं ह्यबुद्‌ध्वा तत्त्वेन केचिद् वादबलाज्जनाः।  
-कामद्वेषाभिभूतत्वादहङ्कारवशं गताः ॥ ५२ ॥
+कामद्-वेषाभिभूतत्वाद् अहङ्कार-वशं गताः ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1577,7 +1577,7 @@ _स्यूमरश्मिने कहा—_ ब्रह्मन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न प्रवृत्तिर्ऋते शास्त्रात्‌ काचिदस्तीति निश्चयः।  
-यदन्यद् वेदवादेभ्यस्तदशास्त्रमिति श्रुतिः ॥ ५९ ॥
+यदन्यद् वेदवादेभ्यस्तदशास्त्रम् इति श्रुतिः ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1637,7 +1637,7 @@ They have, accordingly, like ourselves, to give way to grief.
 एवं चतुर्णां वर्णानामाश्रमाणां प्रवृत्तिषु।  
 एकमालम्बमानानां निर्णये सर्वतोदिशम् ॥ ६१ ॥  
 आनन्त्यं वदमानेन शक्तेनावर्जितात्मना ।  
-अविज्ञानहतप्रज्ञा हीनप्रज्ञास्तमोवृताः ॥ ६२ ॥
+अविज्ञानहतप्रज्ञा हीन-प्रज्ञास्तमो-वृताः ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1700,8 +1700,8 @@ For ascertaining that particular course of conduct (amongst those various duties
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं तु दुष्करं कर्म कुटुम्बमभिसंश्रितम्।  
-दानमध्ययनं यज्ञः प्रजासंतानमार्जवम् ॥ ६५ ॥
+इदं तु दुष्करं कर्म कुटुम्बम् अभिसंश्रितम्।  
+दानमध्ययनं यज्ञः प्रजासंतानम् आर्जवम् ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1770,8 +1770,8 @@ Gift, study of the Vedas, sacrifices, begetting offspring, simplicity of dealing
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्त्वं वदस्व मे ब्रह्मन्नुपसन्नोऽस्म्यधीहि भोः।  
-यथा ते विदितो मोक्षस्तथेच्छाम्युपशिक्षितुम् ॥ ६८ ॥
+तत्त्वं वदस्व मे ब्रह्मन्न् उपसन्नोऽस्म्य् अधीहि भोः।  
+यथा ते विदितो मोक्षस् तथ-ेच्छाम्य् उपशिक्षितुम् ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

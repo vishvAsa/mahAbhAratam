@@ -86,7 +86,7 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजन् कदाचिन्नास्माभिर्दृष्टं तादृङ् न च श्रुतम्।  
+राजन् कदाचिन् नास्माभिर् दृष्टं तादृङ् न च श्रुतम्।  
 यादृङ् मध्यगते सूर्ये युद्धमासीद् विशाम्पते ॥ ४ ॥
 </details>
 
@@ -191,7 +191,7 @@ The two hosts, adorned with cars and looking beautiful, then appeared like two m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समेत्य तु महासेने चक्रतुर्वेगमुत्तमम्।  
+समेत्य तु महासेने चक्रतुर्वेगम् उत्तमम्।  
 जाह्नवीयमुने नद्यौ प्रावृषीवोल्बणोदके ॥ ८ ॥
 </details>
 
@@ -211,10 +211,10 @@ The two hosts, adorned with cars and looking beautiful, then appeared like two m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानाशस्त्रपुरोवातो द्विपाश्वरथसंवृतः ।  
-गदाविद्युन्महारौद्रः संग्रामजलदो महान् ॥ ९ ॥  
+नानाशस्त्रपुरोवातो द्विपाश्वरथ-संवृतः ।  
+गदा-विद्युन्महारौद्रः संग्रामजलदो महान् ॥ ९ ॥  
 भारद्वाजानिलोद्‌धूतः शरधारासहस्रवान् ।  
-अभ्यवर्षन्महासैन्यः पाण्डुसेनाग्निमुद्धतम् ॥ १० ॥
+अभ्यवर्षन्-महासैन्यः पाण्डु-सेनाग्निम् उद्धतम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -373,7 +373,7 @@ Then that tiger among men, viz., the son of Prishata, uniting with the Pandayas,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथैव शरवर्षाणि द्रोणो वर्षति पार्षते।  
-तथैव शरवर्षाणि धृष्टद्युम्नोऽप्यवर्षत ॥ १६ ॥
+तथैव शरवर्षाणि धृष्टद्युम्नोऽप्य् अवर्षत ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -397,8 +397,8 @@ Indeed, as Drona showered his arrows on Prishata's son, even so did the latter s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सनिस्त्रिंशपुरोवातः शक्तिप्रासर्ष्टिसंवृतः ।  
-ज्याविद्युच्चापसंह्रादो धृष्टद्युम्नबलाहकः ॥ १७ ॥  
+सनिस्त्रिंश-पुरो वातः शक्ति-प्रासर्ष्टिसंवृतः ।  
+ज्याविद्युच्-चाप-संह्रादो धृष्टद्युम्न-बलाहकः ॥ १७ ॥  
 शरधाराश्मवर्षाणि व्यसृजत् सर्वतो दिशम्।  
 निघ्नन् रथवराश्वौघान् प्लावयामास वाहिनीम् ॥ १८ ॥
 </details>
@@ -431,8 +431,8 @@ Having scimitars and swords for the winds that blew before it, well-equipped wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यं यमार्च्छच्छरैर्द्रोणः पाण्डवानां रथव्रजम्।  
-ततस्ततः शरैर्द्रोणमपाकर्षत पार्षतः ॥ १९ ॥
+यं यमार्च्छच्छरैर् द्रोणः पाण्डवानां रथव्रजम्।  
+ततस्ततः शरैर् द्रोणम् अपाकर्षत पार्षतः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -486,8 +486,8 @@ And although Drona struggled vigorously in that battle, yet his host, encounteri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भोजमेकेऽभ्यवर्तन्त जलसंधं तथापरे ।  
-पाण्डवैर्हन्यमानाश्च द्रोणमेवापरे ययुः ॥ २१ ॥
+भोजम् एकेऽभ्यवर्तन्त जलसंधं तथापरे ।  
+पाण्डवैर्हन्यमानाश् च द्रोणमेवापरे ययुः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -541,7 +541,7 @@ The mighty warrior Dhrishtadyumna as often smote and separated them.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धार्तराष्ट्रास्तथाभूता वध्यन्ते पाण्डुसृञ्जयैः ।  
+धार्तराष्ट्रास् तथा-भूता वध्यन्ते पाण्डुसृञ्जयैः ।  
 अगोपाः पशवोऽरण्ये बहुभिः श्वापदैरिव ॥ २३ ॥
 </details>
 
@@ -597,7 +597,7 @@ And people thought that in that dreadful battle, it was Death himself who was sw
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुनृपस्य यथा राष्ट्रं दुर्भिक्षव्याधितस्करैः।  
+कुनृपस्य यथा राष्ट्रं दुर्भिक्ष-व्याधितस्करैः।  
 द्राव्यते तद्वदापन्ना पाण्डवैस्तव वाहिनी ॥ २५ ॥
 </details>
 
@@ -969,7 +969,7 @@ King Salya, the ruler of the Madras, surrounded royal Yudhishthira, the son of K
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुःशासनस्त्ववस्थाप्य स्वमनीकममर्षणः ।  
+दुःशासनस्त्व् अवस्थाप्य स्वमनीकममर्षणः ।  
 सात्यकिं प्रत्ययौ क्रुद्धः शूरो रथवरं युधि ॥ ४० ॥
 </details>
 
@@ -1001,7 +1001,7 @@ The brave and wrathful Duhsasana, properly supported by his own divisions, angri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वकेनाहमनीकेन संनद्धः कवचावृतः ।  
-चतुःशतैर्महेष्वासैश्चेकितानमवारयम् ॥ ४१ ॥
+चतुः-शतैर् महेष्वासैश् चेकितानम् अवारयम् ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1026,7 +1026,7 @@ I myself, with my own troops, cased in mail and equipped with weapons, and suppo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शकुनिस्तु सहानीको माद्रीपुत्रमवारयत् ।  
-गान्धारकैः सप्तशतैश्चापशक्त्यसिपाणिभिः ॥ ४२ ॥
+गान्धारकैः सप्त-शतैश् चाप-शक्त्य्-असिपाणिभिः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1051,7 +1051,7 @@ Sakuni with seven hundred Gandhara warriors armed with bows, darts and swords, r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विन्दानुविन्दावावन्त्यौ विराटं मत्स्यमार्च्छताम् ।  
-प्राणांस्त्यक्त्वा महेष्वासौ मित्रार्थेऽभ्युद्यतायुधौ ॥ ४३ ॥
+प्राणांस्त्यक्त्वा महेष्वासौ मित्रार्थे ऽभ्युद्यता-युधौ ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -23,7 +23,7 @@ title_full = "002 विदुरजीका राजा धृतराष्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽमृतसमैर्वाक्यैर्ह्लादयन् पुरुषर्षभम् ।  
+ततो ऽमृतसमैर् वाक्यैर् ह्लादयन् पुरुषर्षभम् ।  
 वैचित्रवीर्यं विदुरो यदुवाच निबोध तत् ॥ १ ॥
 </details>
 
@@ -426,7 +426,7 @@ Both these, with respect to us, are productive of great merit. Battle, therefore
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां कामदुघाल्ँलोकानिन्द्रः संकल्पयिष्यति ।  
+तेषां काम-दुघाल्ँलोकान् इन्द्रः संकल्पयिष्यति ।  
 इन्द्रस्यातिथयो ह्येते भवन्ति भरतर्षभ ॥ १५ ॥
 </details>
 
@@ -457,7 +457,7 @@ No doubt, Indra will contrive for them regions capable of granting every wish. T
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न यज्ञैर्दक्षिणावद्भिर्न तपोभिर्न विद्यया।  
+न यज्ञैर् दक्षिणावद्भिर् न तपोभिर्न विद्यया।  
 स्वर्गं यान्ति तथा मर्त्या यथा शूरा रणे हताः॥१६॥
 </details>
 
@@ -557,8 +557,8 @@ They were all high-souled Kshatriyas; possessed of bravery, they were ornaments 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मानमात्मनाऽऽश्वास्य मा शुचः पुरुषर्षभ।  
-नाद्य शोकाभिभूतस्त्वं कायमुत्स्रष्टुमर्हसि ॥ २० ॥
+आत्मानम् आत्मनाऽऽश्वास्य मा शुचः पुरुषर्षभ।  
+नाद्य शोकाभिभूतस्त्वं कायम् उत्स्रष्टुम् अर्हसि ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -756,7 +756,7 @@ The indulgence of grief is the certain means of one’s losing one’s objects.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनिष्टसम्प्रयोगाच्च विप्रयोगात् प्रियस्य च ॥ २८ ॥  
-मानुषा मानसैर्दुःखैर्दह्यन्ते चाल्पबुद्धयः ।
+मानुषा मानसैर् दुःखैर्दह्यन्ते चाल्पबुद्धयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -782,7 +782,7 @@ The indulgence of grief is the certain means of one’s losing one’s objects.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नार्थो न धर्मो न सुखं यदेतदनुशोचसि ॥ २९ ॥  
-न च नापैति कार्यार्थात्त्रिवर्गाच्चैव हीयते।
+न च नापैति कार्यार्थात् त्रिवर्गाच् चैव हीयते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

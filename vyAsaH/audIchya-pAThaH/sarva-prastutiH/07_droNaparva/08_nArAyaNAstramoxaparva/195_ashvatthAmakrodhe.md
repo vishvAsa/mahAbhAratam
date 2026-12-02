@@ -271,7 +271,7 @@ People perpetrate unrighteous acts or humiliate others, moved by lust or wrath o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामात् क्रोधादविज्ञानाद्धर्षाद्‌ बाल्येन वा पुनः ॥ १० ॥  
+कामात् क्रोधादविज्ञानाद् धर्षाद्‌ बाल्येन वा पुनः ॥ १० ॥  
 विधर्मकाणि कुर्वन्ति तथा परिभवन्ति च।  
 तदिदं पार्षतेनेह महदाधर्मिकं कृतम् ॥ ११ ॥  
 अवज्ञाय च मां नूनं नृशंसेन दुरात्मना।  
@@ -541,7 +541,7 @@ I shall, therefore, O chief of the Bharatas, now achieve that by which I may be 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आर्येण हि न वक्तव्या कदाचित् स्तुतिरात्मनः ॥ २१ ॥  
-पितुर्वधममृष्यंस्तु वक्ष्याम्यद्येह पौरुषम् ।
+पितुर् वधम् अमृष्यंस् तु वक्ष्याम्यद्येह पौरुषम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -635,7 +635,7 @@ Neither the gods, nor the Gandharvas, nor the Asuras, the Uragas, and the Raksha
 
 मदन्यो नास्ति लोकेऽस्मिन्नर्जुनाद् वास्त्रवित् क्वचित् ॥ २४ ॥  
 अहं हि ज्वलतां मध्ये मयूखानामिवांशुमान्।  
-प्रयोक्ता देवसृष्टानामस्त्राणां पृतनागतः ॥ २५ ॥
+प्रयोक्ता देव-सृष्टानाम् अस्त्राणां पृतनागतः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -699,7 +699,7 @@ Entering into the midst of the troops, like the sun himself in the midst of his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्य सर्वा दिशो राजन् धाराभिरिव संकुलाः।  
-आवृताः पत्रिभिस्तीक्ष्णैर्द्रष्टारो मामकैरिह ॥ २७ ॥
+आवृताः पत्रिभिस् तीक्ष्णैर् द्रष्टारो मामकैरिह ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -925,7 +925,7 @@ He who seeketh to afflict in battle the unslayable with it, is himself exceeding
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तज्जग्राह पिता मह्यमब्रवीच्चैव स प्रभुः।  
-त्वं वधिष्यसि सर्वाणि शस्त्रवर्षाण्यनेकशः ॥ ३८ ॥  
+त्वं वधिष्यसि सर्वाणि शस्त्र-वर्षाण्य् अनेकशः ॥ ३८ ॥  
 अनेनास्त्रेण संग्रामे तेजसा च ज्वलिष्यसि।  
 एवमुक्त्वा स भगवान् दिवमाचक्रमे प्रभुः ॥ ३९ ॥
 </details>
@@ -1021,7 +1021,7 @@ My shafts, O Bharata, will fall upon the contending foes, in those particular fo
 
 यथेष्टमश्मवर्षेण प्रवर्षिष्ये रणे स्थितः ॥ ४२ ॥  
 अयोमुखैश्च विहगैर्द्रावयिष्ये महारथान् ।  
-परश्वधांश्च निशितानुत्स्रक्ष्येऽहमसंशयम् ॥ ४३ ॥
+परश्वधांश्च निशितानुत्स्रक्ष्येऽहम-संशयम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1079,7 +1079,7 @@ With the mighty Narayana weapon, a scorcher of foes that I am, I will destroy th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मित्रब्रह्मगुरुद्रोही जाल्मकः सुविगर्हितः ।  
+मित्र-ब्रह्म-गुरु-द्रोही जाल्मकः सुविगर्हितः ।  
 पाञ्चालापसदश्चाद्य न मे जीवन् विमोक्ष्यते ॥ ४५ ॥
 </details>
 
@@ -1171,7 +1171,7 @@ Hearing that uproar, deep as the roll of the clouds, the Pandavas, those foremos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं शब्दं पाण्डवाः श्रुत्वा पर्जन्यनिनदोपमम् ॥ ४८ ॥  
-समेत्य रथिनां श्रेष्ठाः सहिताश्चाप्यमन्त्रयन्।
+समेत्य रथिनां श्रेष्ठाः सहिताश् चाप्यमन्त्रयन्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

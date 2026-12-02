@@ -167,7 +167,7 @@ Observing the most rigid vows, that camel practised very severe austerities in t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भगवंस्त्वत्प्रसादान्मे दीर्घा ग्रीवा भवेदियम्।  
+भगवंस्त्वत्-प्रसादान् मे दीर्घा ग्रीवा भवेदियम्।  
 योजनानां शतं साग्रं गच्छामि चरितुं विभो ॥ ६ ॥
 </details>
 
@@ -533,7 +533,7 @@ If the king is clever in the transaction of business and restrains his senses, h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदं हि सद्भिः कथितं विधिज्ञैः  
-पुरा महेन्द्रप्रतिमप्रभाव ।  
+पुरा महेन्द्र-प्रतिम-प्रभाव ।  
 मयापि चोक्तं तव शास्त्रदृष्ट्या  
 यथैव बुद्ध्वा प्रचरस्व राजन् ॥ २१ ॥
 </details>

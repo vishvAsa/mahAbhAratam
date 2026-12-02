@@ -208,10 +208,10 @@ Then came Aswatthaman, and Santanu's son (Bhishma), and Jayadratha of the countr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतवर्मा सहानीकस्त्रिगर्तश्च महारथः ।  
+कृतवर्मा सहानीकस् त्रि-गर्तश् च महारथः ।  
 दुर्योधनश्च नृपतिर्भ्रातृभिः परिवारितः ॥ ९ ॥  
 शलो भूरिश्रवाः शल्यः कौसल्योऽथ बृहद्रथः।  
-एते पश्चादनुगता धार्तराष्ट्रपुरोगमाः ॥ १० ॥
+एते पश्चादनुगता धार्तराष्ट्र-पुरो-गमाः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -320,7 +320,7 @@ And the Kuru king caused inaccessible pavilions, similar to his own, to be erect
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चयोजनमुत्सृज्य मण्डलं तद्रणाजिरम् ।  
-सेनानिवेशास्ते राजन्नाविशञ्छतसंघशः ॥ १५ ॥
+सेनानिवेशास्ते राजन्नाविशञ्छत-संघशः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -370,7 +370,7 @@ And those tents, O king, for the accommodation of the troops were well-planted o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां दुर्योधनो राजा ससैन्यानां महात्मनाम्।  
-व्यादिदेश सवाह्यानां भक्ष्यभोज्यमनुत्तमम् ॥ १७ ॥  
+व्यादिदेश सवाह्यानां भक्ष्य-भोज्यम् अनुत्तमम् ॥ १७ ॥  
 सनागाश्वमनुष्याणां ये च शिल्पोपजीविनः।  
 ये चान्येऽनुगतास्तत्र सूतमागधबन्दिनः ॥ १८ ॥
 </details>

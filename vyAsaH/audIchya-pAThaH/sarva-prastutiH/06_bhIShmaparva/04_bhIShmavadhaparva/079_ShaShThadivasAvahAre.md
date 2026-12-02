@@ -53,7 +53,7 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमायान्तमभिप्रेक्ष्य नृवीरं दृढवैरिणम् ।  
+तमायान्तम् अभिप्रेक्ष्य नृवीरं दृढवैरिणम् ।  
 भीमसेनः सुसंक्रुद्ध इदं वचनमब्रवीत् ॥ २ ॥
 </details>
 
@@ -213,7 +213,7 @@ Following the counsels of Karna as also of Suvala's son, and recking the Pandava
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षड्विंशतिमथ क्रुद्धो मुमोचाशु सुयोधने।  
-ज्वलिताग्निशिखाकारान् वज्रकल्पानजिह्मगान् ॥ १० ॥
+ज्वलिताग्निशिखाकारान् वज्र-कल्पान-जिह्मगान् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,7 +349,7 @@ For all these, I shall slay thee to-day with all thy kinsmen, and thus avenge al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथैनं दशभिर्बाणैस्तोत्रैरिव महाद्विपम् ।  
+अथैनं दशभिर्बाणैस् तोत्रैर् इव महाद्विपम् ।  
 आजघान रणे वीरं स्मयन्निव महारथः ॥ १६ ॥
 </details>
 
@@ -453,7 +453,7 @@ Then king Duryodhana, deeply pierced by Bhimasena and feeling great pain, sat do
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिवार्य ततो भीमं जेतुकामो जयद्रथः।  
-रथैरनेकसाहस्रैर्भीमस्यावारयद् दिशः ॥ २० ॥
+रथैर् अनेक-साहस्रैर् भीमस्यावारयद् दिशः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -508,7 +508,7 @@ Then, O king, Dhrishtaketu and Abhimanyu of great energy, and the Kekayas, and t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रसेनः सुचित्रश्च चित्राङ्गश्चित्रदर्शनः ।  
+चित्रसेनः सुचित्रश्च चित्राङ्गश् चित्र-दर्शनः ।  
 चारुचित्रः सुचारुश्च तथा नन्दोपनन्दकौ ॥ २२ ॥  
 अष्टावेते महेष्वासाः सुकुमारा यशस्विनः।  
 अभिमन्युरथं राजन् समन्तात् पर्यवारयन् ॥ २३ ॥
@@ -537,7 +537,7 @@ And the high-souled Abhimanyu smote them all, piercing each with five straight s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आजघान ततस्तूर्णमभिमन्युर्महामनाः ।  
+आजघान ततस् तूर्णम् अभिमन्युर् महा-मनाः ।  
 एकैकं पञ्चभिर्बाणैः शितैः संनतपर्वभिः ॥ २४ ॥
 </details>
 
@@ -557,9 +557,9 @@ And the high-souled Abhimanyu smote them all, piercing each with five straight s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वज्रमृत्युप्रतीकाशैर्विचित्रायुधनिःसृतैः ।  
+वज्र-मृत्युप्रतीकाशैर् विचित्रायुध-निःसृतैः ।  
 अमृष्यमाणास्ते सर्वे सौभद्रं रथसत्तमम् ॥ २५ ॥  
-ववृषुर्मार्गणैस्तीक्ष्णैर्गिरिं मेरुमिवाम्बुदाः ।
+ववृषुर् मार्गणैस् तीक्ष्णैर्गिरिं मेरुमिवाम्बुदाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -925,7 +925,7 @@ The heroic Srutakirti rushed against thy son Jayatsena in that battle, desirous,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य विक्षिपतश्चापं श्रुतकीर्तेर्महास्वनम् ।  
+तस्य विक्षिपतश्चापं श्रुत-कीर्तेर् महास्वनम् ।  
 चिच्छेद समरे तूर्णं जयत्सेनः सुतस्तव ॥ ४१ ॥  
 क्षुरप्रेण सुतीक्ष्णेन प्रहसन्निव भारत।
 </details>
@@ -1242,7 +1242,7 @@ And they struck the renowned Satanika with showers of arrows. Then the five Keka
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानभ्यापततः प्रेक्ष्य तव पुत्रा महारथाः ॥ ५४ ॥  
-प्रत्युद्ययुर्महाराज गजानिव महागजाः ।
+प्रत्युद्ययुर् महा-राज गजानिव महागजाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1307,7 +1307,7 @@ Beholding the latter coming upon them, thy sons--those mighty car-warriors,--rus
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथैर्नगरसंकाशैर्हयैर्युक्तैर्मनोजवैः ।  
+रथैर् नगर-संकाशैर् हयैर् युक्तैर् मनो-जवैः ।  
 नानावर्णविचित्राभिः पताकाभिरलंकृतैः ॥ ५७ ॥  
 वरचापधरा वीरा विचित्रकवचध्वजाः ।  
 विविशुस्ते परं सैन्यं सिंहा इव वनाद् वनम् ॥ ५८ ॥
@@ -1331,7 +1331,7 @@ Beholding the latter coming upon them, thy sons--those mighty car-warriors,--rus
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां सुतुमुलं युद्धं व्यतिषक्तरथद्विपम्।  
+तेषां सुतुमुलं युद्धं व्यतिषक्तरथ-द्विपम्।  
 अवर्तत महारौद्रं निघ्नतामितरेतरम् ॥ ५९ ॥
 </details>
 
@@ -1357,7 +1357,7 @@ Beholding the latter coming upon them, thy sons--those mighty car-warriors,--rus
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्योन्यागस्कृतां राजन् यमराष्ट्रविवर्धनम् ।  
+अन्योन्यागस्कृतां राजन् यमराष्ट्र-विवर्धनम् ।  
 मुहूर्तास्तमिते सूर्ये चक्रुर्युद्धं सुदारुणम् ॥ ६० ॥
 </details>
 

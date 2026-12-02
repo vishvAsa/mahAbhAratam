@@ -148,7 +148,7 @@ The mighty car-warrior Bhima offered them the most reverential worship. Those pr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युधिष्ठिरसमीपे तु कथान्ते मधुसूदनः।  
-अर्जुनं कथयामास बहुसंग्रामकर्षितम् ॥ ७ ॥
+अर्जुनं कथयामास बहु-संग्रामकर्षितम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -198,7 +198,7 @@ Unto Dharma's son, the lord of all the universe began to speak about Jishnu, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आगमद् द्वारकावासी ममाप्तः पुरुषो नृप।  
-योऽद्राक्षीत् पाण्डवश्रेष्ठं बहुसंग्रामकर्षितम् ॥ ९ ॥
+योऽद्राक्षीत् पाण्डवश्रेष्ठं बहु-संग्रामकर्षितम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -303,7 +303,7 @@ This would, indeed, be worthy for us.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्तो धर्मराजेन वृष्ण्यन्धकपतिस्तदा ।  
+इत्युक्तो धर्मराजेन वृष्ण्य्-अन्धक-पतिस् तदा ।  
 प्रोवाचेदं वचो वाग्मी धर्मात्मानं युधिष्ठिरम् ॥ १३ ॥
 </details>
 
@@ -369,7 +369,7 @@ O giver of honours, the king should further be informed at my request that he sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येतद्वचनाद् राजा विज्ञाप्यो मम मानद।  
-यथा चात्ययिकं न स्याद् यदर्घ्याहरणेऽभवत् ॥ १६ ॥
+यथा चात्ययिकं न स्याद् यद् अर्घ्याहरणे ऽभवत् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -394,7 +394,7 @@ O giver of honours, the king should further be informed at my request that he sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्तुमर्हति तद् राजा भवांश्चाप्यनुमन्यताम्।  
+कर्तुमर्हति तद् राजा भवांश् चाप्य् अनुमन्यताम्।  
 राजद्वेषान्न नश्येयुरिमा राजन् पुनः प्रजाः ॥ १७ ॥
 </details>
 

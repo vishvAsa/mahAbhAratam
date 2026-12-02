@@ -120,7 +120,7 @@ One, however, whose understanding is not firm, fails to put faith in it, As rega
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतावन्मात्रमेतद्धि भूतानां प्राज्ञलक्षणम् ।  
-कालयुक्तोऽप्युभयविच्छेषं युक्तं समाचरेत् ॥ ४ ॥
+काल-युक्तोऽप्युभय-विच्छेषं युक्तं समाचरेत् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

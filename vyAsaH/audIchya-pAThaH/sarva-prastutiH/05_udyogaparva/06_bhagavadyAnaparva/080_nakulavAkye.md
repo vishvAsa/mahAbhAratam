@@ -246,7 +246,7 @@ O thou of the Vrishni race, while we wandered in the woods, attachment for the k
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवृत्तवनवासान् नः श्रुत्वा वीर समागताः।  
-अक्षौहिण्यो हि सप्तेमास्त्वत्प्रसादाज्जनार्दन ॥ ९ ॥
+अक्षौहिण्यो हि सप्तेमास् त्वत्-प्रसादाज् जनार्दन ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -275,7 +275,7 @@ The period of our exile having ceased, hearing, O hero, that we have returned, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इमान् हि पुरुषव्याघ्रानचिन्त्यबलपौरुषान् ।  
+इमान् हि पुरुष-व्याघ्रानचिन्त्य–बल-पौरुषान् ।  
 आत्तशस्त्रान् रणे दृष्ट्वा न व्यथेदिह कः पुमान् ॥ १० ॥
 </details>
 
@@ -330,7 +330,7 @@ Therefore going into the midst of the Kurus, speak thou first words fraught with
 सात्यकिं च महावीर्यं विराटं च सहात्मजम्।  
 द्रुपदं च सहामात्यं धृष्टद्युम्नं च माधव ॥ १३ ॥  
 काशिराजं च विक्रान्तं धृष्टकेतुं च चेदिपम्।  
-मांसशोणितभृन्मर्त्यः प्रतियुध्येत को युधि ॥ १४ ॥
+मांस-शोणितभृन्मर्त्यः प्रतियुध्येत को युधि ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -358,7 +358,7 @@ What mortal man is there, of flesh and blood, who would encounter in battle Yudh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भवान् गमनादेव साधयिष्यत्यसंशयम्।  
+स भवान् गमनादेव साधयिष्यत्य-संशयम्।  
 इष्टमर्थं महाबाहो धर्मराजस्य केवलम् ॥ १५ ॥
 </details>
 
@@ -379,7 +379,7 @@ What mortal man is there, of flesh and blood, who would encounter in battle Yudh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदुरश्चैव भीष्मश्च द्रोणश्च सहबाह्लिकः।  
-श्रेयः समर्था विज्ञातुमुच्यमानास्त्वयानघ ॥ १६ ॥
+श्रेयः समर्था विज्ञातुमुच्यमानास् त्वयानघ ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

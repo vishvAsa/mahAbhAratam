@@ -241,7 +241,7 @@ The power of that king whose subjects, whether belonging to the cities or the pr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चाण्डालम्लेच्छजात्याश्च पाषण्डाश्च विकर्मिणः ।  
+चाण्डालम्लेच्छ-जात्याश् च पाषण्डाश्च विकर्मिणः ।  
 बलिनश्चाश्रमाश्चैव तथा गायकनर्तकाः ॥  
 यस्य राष्ट्रे वसन्त्येते धान्योपचयकारिणः।  
 आयवृद्धौ सहायाश्च दृढमूलः स पार्थिवः॥)
@@ -365,7 +365,7 @@ If the king does not always attend to the task of slaying his foes, the latter d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदार्यजनविद्विष्टं कर्म तन्नाचरेद् बुधः।  
+यद् आर्य–जन-विद्विष्टं कर्म तन्नाचरेद् बुधः।  
 यत्‌ कल्याणमभिध्यायेत्‌ तत्रात्मानं नियोजयेत् ॥ १० ॥
 </details>
 

@@ -76,7 +76,7 @@ _जनमेजयने पूछा—_ ब्रह्मर्षे! स�
 जज्ञे बहुज्ञं परमत्युदारं  
 यं द्वीपमध्ये सुतमात्मयोगात् ।  
 पराशरात् सत्यवती महर्षिं  
-तस्मै नमोऽज्ञानतमोनुदाय ॥ ३ ॥
+तस्मै नमो ऽज्ञानतमोनुदाय ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -118,8 +118,8 @@ _वैशम्पायनजीने कहा—_ राजन्! दे�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितामहाद् यं प्रवदन्ति षष्ठं  
-महर्षिमार्षेयविभूतियुक्तम् ।  
-नारायणस्यांशजमेकपुत्रं  
+महर्षि-मार्षेय-विभूति-युक्तम् ।  
+नारायणस्यांशजम् एक-पुत्रं  
 द्वैपायनं वेद महानिधानम् ॥ ४ ॥
 </details>
 
@@ -326,7 +326,7 @@ From the froth-eating Rishis, this religion was obtained by those Rishis that go
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कथान्तरेऽथ कस्मिंश्चित् पृष्टोऽस्माभिर्द्विजोत्तमः ।  
+कथान्तरेऽथ कस्मिंश्चित् पृष्टोऽस्माभिर् द्विजोत्तमः ।  
 वेदार्थान् भारतार्थांश्च जन्म नारायणात् तथा ॥ १४ ॥
 </details>
 
@@ -371,7 +371,7 @@ Afterwards, it disappeared from the universe.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शृणुध्वमाख्यानवरमिदमार्षेयमुत्तमम् ।  
+शृणुध्वम् आख्यान-वरम् इदमार्षेयम् उत्तमम् ।  
 आदिकालोद्भवं विप्रास्तपसाधिगतं मया ॥ १६ ॥
 </details>
 
@@ -393,7 +393,7 @@ Afterwards, it disappeared from the universe.
 
 प्राप्ते प्रजाविसर्गे वै सप्तमे पद्मसम्भवे।  
 नारायणो महायोगी शुभाशुभविवर्जितः ॥ १७ ॥  
-ससृजे नाभितः पूर्वं ब्रह्माणममितप्रभः।  
+ससृजे नाभितः पूर्वं ब्रह्माणम् अमित-प्रभः।  
 ततः स प्रादुरभवदथैनं वाक्यमब्रवीत् ॥ १८ ॥
 </details>
 
@@ -442,7 +442,7 @@ The God of wind communicated it unto such Rishis as subsist upon what remains of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स एवमुक्तो विमुखश्चिन्ताव्याकुलमानसः ।  
+स एवमुक्तो विमुखश् चिन्ता-व्याकुल-मानसः ।  
 प्रणम्य वरदं देवमुवाच हरिमीश्वरम् ॥ २० ॥
 </details>
 
@@ -487,7 +487,7 @@ O thou of excellent vows, I shall do what will be beneficial for thee, for I sha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स एवमुक्तो भगवान् भूत्वाथान्तर्हितस्ततः।  
+स एवमुक्तो भगवान् भूत्वाथान्तर्हितस् ततः।  
 चिन्तयामास देवेशो बुद्धिं बुद्धिमतां वरः ॥ २२ ॥
 </details>
 
@@ -557,7 +557,7 @@ Aided by that religion do thou create the Krita age and ordain it duly.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्माणं प्रविशस्वेति लोकसृष्ट्यर्थसिद्धये ।  
+ब्रह्माणं प्रविशस्वेति लोक-सृष्ट्य्-अर्थ-सिद्धये ।  
 ततस्तमीश्वरादिष्टा बुद्धिः क्षिप्रं विवेश सा ॥ २५ ॥
 </details>
 
@@ -598,7 +598,7 @@ Aided by that religion do thou create the Krita age and ordain it duly.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बाढमित्येव कृत्वासौ यथाऽऽज्ञां शिरसा हरेः।  
-एवमुक्त्वा स भगवांस्तत्रैवान्तरधीयत ॥ २७ ॥
+एवमुक्त्वा स भगवांस् तत्रैवान्तरधीयत ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ Thus addressed, Brahma bowed his head unto the illustrious Hari, the god of the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दैत्यदानवगन्धर्वरक्षोगणसमाकुला ।  
+दैत्य-दानव-गन्धर्व-रक्षो गण-समाकुला ।  
 जाता हीयं वसुमती भाराक्रान्ता तपस्विनी ॥ ३० ॥
 </details>
 
@@ -729,7 +729,7 @@ Thus addressed, Brahma bowed his head unto the illustrious Hari, the god of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र न्याय्यमिदं कर्तुं भारावतरणं मया।  
-अथ नानासमुद्भूतैर्वसुधायां यथाक्रमम् ॥ ३३ ॥
+अथ नाना-समुद्भूतैर् वसुधायां यथाक्रमम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -863,7 +863,7 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूतभव्यभविष्यज्ञः सत्यवादी दृढव्रतः ।  
+भूतभव्य-भविष्यज्ञः सत्यवादी दृढव्रतः ।  
 तमुवाच नतं मूर्ध्ना देवानामादिरव्ययः ॥ ४० ॥
 </details>
 
@@ -935,7 +935,7 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भविष्यस्यचलो ब्रह्मन्नप्रधृष्यश्च नित्यशः ।  
+भविष्यस्यचलो ब्रह्मन्नप्रधृष्यश् च नित्यशः ।  
 पुनस्तिष्ये च सम्प्राप्ते कुरवो नाम भारताः ॥ ४४ ॥  
 भविष्यन्ति महात्मानो राजानः प्रथिता भुवि।
 </details>
@@ -1073,7 +1073,7 @@ He is without parts (being ever full).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यं मानसं वै प्रवदन्ति विप्राः  
-पितामहस्योत्तमबुद्धियुक्तम् ।  
+पितामहस्योत्तम-बुद्धि-युक्तम् ।  
 वसिष्ठमग्य्रं च तपोनिधानं  
 यस्यातिसूर्यं व्यतिरिच्यते भाः ॥ ४९ ॥  
 तस्यान्वये चापि ततो महर्षिः  
@@ -1132,10 +1132,10 @@ He is without parts (being ever full).
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूतभव्यभविष्याणां छिन्नसर्वार्थसंशयः ।  
+भूतभव्यभविष्याणां छिन्न-सर्वार्थ-संशयः ।  
 ये ह्यतिक्रान्तकाः पूर्वं सहस्रयुगपर्ययाः ॥ ५२ ॥  
 तांश्च सर्वान् मयोद्दिष्टान् द्रक्ष्यसे तपसान्वितः।  
-पुनर्द्रक्ष्यसि चानेकसहस्रयुगपर्ययान् ॥ ५३ ॥
+पुनर्द्रक्ष्यसि चानेक-सहस्र-युग-पर्ययान् ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1235,8 +1235,8 @@ Thus have I recited to thee the religion of desireless Devotees, O best of kings
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं सारस्वतमृषिमपान्तरतमं तथा ।  
-उक्त्वा वचनमीशानः साधयस्वेत्यथाब्रवीत् ॥ ५८ ॥
+एवं सार-स्वतमृषिमपान्तरतमं तथा ।  
+उक्त्वा वचनमीशानः साधयस्वेत्य् अथाब्रवीत् ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1354,7 +1354,7 @@ Persons are very rare, O king, that are devoted to Narayana with whole souls.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष ते कथितः पूर्वं सम्भवोऽस्मद्‌गुरोर्नृप।  
-व्यासस्याक्लिष्टमनसो यथा पृष्टः पुनः शृणु ॥ ६३ ॥
+व्यासस्याक्लिष्ट-मनसो यथा पृष्टः पुनः शृणु ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1636,7 +1636,7 @@ It is He who is the destroyer and the cause, O monarch." [^g12_12_349_6_n1] [^g1
 
 शुभाशुभं कर्म समीरितं यत्  
 प्रवर्तते सर्वलोकेषु किञ्चित् ।  
-तस्मादृषेस्तद्भवतीति विद्याद्  
+तस्माद् ऋषेस् तद् भवतीति विद्याद्  
 दिव्यन्तरिक्षे भुवि चाप्सु चेति ॥ ७४ ॥
 </details>
 

@@ -118,7 +118,7 @@ Thinking that this earth has been bereft of many lions among kings, all of whom 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-का नु तासां वरस्त्रीणामवस्थाद्य भविष्यति।  
+का नु तासां वर-स्त्रीणाम् अवस्थाद्य भविष्यति।  
 विहीनानां तु तनयैः पतिभिर्भ्रातृभिस्तथा ॥ ७ ॥
 </details>
 
@@ -240,7 +240,7 @@ Having witnessed this slaughter of kinsmen and millions of other men, I burn wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरीराणि विमोक्ष्यामस्तपसोग्रेण सत्तम ।  
+शरीराणि विमोक्ष्यामस्तप-सोग्रेण सत्तम ।  
 आश्रमाणां विशेषं त्वमथाचक्ष्व पितामह ॥ १२ ॥
 </details>
 
@@ -305,7 +305,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मा विषादं कृथा राजन् क्षत्रधर्ममनुस्मरन्।  
+मा विषादं कृथा राजन् क्षत्रधर्मम् अनुस्मरन्।  
 स्वधर्मेण हता ह्येते क्षत्रियाः क्षत्रियर्षभ ॥ १४ ॥
 </details>
 
@@ -331,7 +331,7 @@ _व्यासजी बोले—_ राजन्! क्षत्रि�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कांक्षमाणाः श्रियं कृत्स्नां पृथिव्यां च महद् यशः।  
-कृतान्तविधिसंयुक्ताः कालेन निधनं गताः ॥ १५ ॥
+कृतान्त-विधि-संयुक्ताः कालेन निधनं गताः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -540,7 +540,7 @@ Know that Time (in his dealings with creatures) is dependent upon the bond of ac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरुषस्य हि दृष्ट्वेमामुत्पत्तिमनिमित्ततः ।  
+पुरुषस्य हि दृष्ट्वे मामुत्पत्तिमनिमित्ततः ।  
 यदृच्छया विनाशं च शोकहर्षावनर्थकौ ॥ २३ ॥
 </details>
 
@@ -692,7 +692,7 @@ Having obtained possession of the earth, a (large) number of Brahmanas, conversa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मव्युच्छित्तिमिच्छन्तो येऽधर्मस्य प्रवर्तकाः ।  
+धर्म-व्युच्छित्तिमिच्छन्तो येऽधर्मस्य प्रवर्तकाः ।  
 हन्तव्यास्ते दुरात्मानो देवैर्दैत्या इवोल्बणाः ॥ ३० ॥
 </details>
 
@@ -756,7 +756,7 @@ Those wicked-souled persons who desire the extinction of virtue and who set sinf
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधर्मरूपो धर्मो हि कश्चिदस्ति नराधिप।  
-धर्मश्चाधर्मरूपोऽस्ति तच्च ज्ञेयं विपश्चिता ॥ ३२ ॥
+धर्मश्चाधर्म-रूपो ऽस्ति तच्च ज्ञेयं विपश्चिता ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -811,7 +811,7 @@ Thou hast, O Bharata, only followed the path formerly trodden by the very gods. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हीदृशा गमिष्यन्ति नरकं पाण्डवर्षभ।  
-भ्रातॄनाश्वासयैतांस्त्वं सुहृदश्च परंतप ॥ ३४ ॥
+भ्रातॄन् आश्वासयैतांस् त्वं सुहृदश्च परंतप ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -896,7 +896,7 @@ There is no expiation for him and his sins know no diminution. Thou art born in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्वमेधो महायज्ञः प्रायश्चित्तमुदाहृतम् ।  
+अश्वमेधो महायज्ञः प्रायश्चित्तम् उदाहृतम् ।  
 तमाहर महाराज विपाप्मैवं भविष्यसि ॥ ३८ ॥
 </details>
 

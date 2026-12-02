@@ -25,7 +25,7 @@ title_full = "039 भगवान् शंकर और अर्जुनक�
 
 गतेषु तेषु सर्वेषु तपस्विषु महात्मसु।  
 पिनाकपाणिर्भगवान् सर्वपापहरो हरः ॥ १ ॥  
-कैरातं वेषमास्थाय काञ्चनद्रुमसंनिभम् ।  
+कैरातं वेषमास्थाय काञ्चन-द्रुम-संनिभम् ।  
 विभ्राजमानो विपुलो गिरिर्मेरुरिवापरः ॥ २ ॥
 </details>
 
@@ -82,8 +82,8 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देव्या सहोमया श्रीमान् समानव्रतवेषया।  
-नानावेषधरैर्हृष्टैर्भूतैरनुगतस्तदा ॥ ४ ॥  
-किरातवेषसंच्छन्नः स्त्रीभिश्चापि सहस्रशः ।  
+नाना-वेष-धरैर् हृष्टैर्भूतैर् अनुगतस्तदा ॥ ४ ॥  
+किरात-वेषसंच्छन्नः स्त्रीभिश्चापि सहस्रशः ।  
 अशोभत तदा राजन् स देशोऽतीव भारत ॥ ५ ॥
 </details>
 
@@ -154,9 +154,9 @@ And as the god of gods approached Pritha's son of blameless deeds, he beheld a w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स संनिकर्षमागम्य पार्थस्याक्लिष्टकर्मणः ।  
-मूकं नाम दनोः पुत्रं ददर्शाद्भुतदर्शनम् ॥ ७ ॥  
-वाराहं रूपमास्थाय तर्कयन्तमिवार्जुनम् ।  
+स संनिकर्षमागम्य पार्थस्याक्लिष्ट-कर्मणः ।  
+मूकं नाम दनोः पुत्रं ददर्शाद्भुत-दर्शनम् ॥ ७ ॥  
+वाराहं रूपमास्थाय तर्क-यन्तम् इवार्जुनम् ।  
 हन्तुं परं दीप्यमानं तमुवाचाथ फाल्गुनः ॥ ८ ॥  
 गाण्डीवं धनुरादाय शरांश्चाशीविषोपमान् ।  
 सज्यं धनुर्वरं कृत्वा ज्याघोषेण निनादयन् ॥ ९ ॥
@@ -192,7 +192,7 @@ Phalguna, at the sight of the enemy seeking to slay him, took up the Gandiva and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यन्मां प्रार्थयसे हन्तुमनागसमिहागतम् ।  
+यन्मां प्रार्थयसे हन्तुम् अनाग-समिहागतम् ।  
 तस्मात् त्वां पूर्वमेवाहं नेताद्य यमसादनम् ॥ १० ॥
 </details>
 
@@ -255,7 +255,7 @@ And beholding that firm wielder of the bow--Phalguna--about to slay the boar, Sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मयैष प्रार्थितः पूर्वमिन्द्रकीलसमप्रभः ।  
+मयैष प्रार्थितः पूर्वम् इन्द्र-कील-समप्रभः ।  
 अनादृत्य च तद् वाक्यं प्रजहाराथ फाल्गुनः ॥ १२ ॥
 </details>
 
@@ -286,7 +286,7 @@ And the two shafts fell upon the boar with a loud sound, even like that of Indra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किरातश्च समं तस्मिन्नेकलक्ष्ये महाद्युतिः।  
-प्रमुमोचाशनिप्रख्यं शरमग्निशिखोपमम् ॥ १३ ॥
+प्रमुमोचाशनि-प्रख्यं शरमग्निशिखोपमम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -360,7 +360,7 @@ And the two shafts fell upon the boar with a loud sound, even like that of Indra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विद्धो बहुभिर्बाणैर्दीप्तास्यैः पन्नगैरिव।  
+स विद्धो बहुभिर् बाणैर् दीप्तास्यैः पन्नगैरिव।  
 ममार राक्षसं रूपं भूयः कृत्वा विभीषणम् ॥ १६ ॥
 </details>
 
@@ -397,7 +397,7 @@ And Muka, thus struck by two shafts which produced numerous arrows resembling sn
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स ददर्श ततो जिष्णुः पुरुषं काञ्चनप्रभम्।  
-किरातवेषसंच्छन्नं स्त्रीसहायममित्रहा ॥ १७ ॥  
+किरात-वेषसंच्छन्नं स्त्रीसहायममित्रहा ॥ १७ ॥  
 तमब्रवीत् प्रीतमनाः कौन्तेयः प्रहसन्निव।  
 को भवानटते शून्ये वने स्त्रीगणसंवृतः ॥ १८ ॥
 </details>
@@ -623,7 +623,7 @@ Respecting thyself, however, I may inquire, why thou hast selected thy abode her
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गाण्डीवमाश्रयं कृत्वा नाराचांश्चाग्निसंनिभान् ।  
+गाण्डीवमाश्रयं कृत्वा नाराचांश् चाग्नि-संनिभान् ।  
 निवसामि महारण्ये द्वितीय इव पावकिः ॥ २६ ॥
 </details>
 
@@ -683,7 +683,7 @@ Thou hast seen how this monster--this terrible Rakshasa--that came hither in the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मयैष धन्वनिर्मुक्तैस्ताडितः पूर्वमेव हि।  
+मयैष धन्व-निर्मुक्तैस् ताडितः पूर्वमेव हि।  
 बाणैरभिहतः शेते नीतश्च यमसादनम् ॥ २८ ॥
 </details>
 
@@ -885,7 +885,7 @@ Thus addressed, Arjuna, began to shower his arrows on him.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तौ तत्र संरब्धौ राजमानौ मुहुर्मुहुः।  
-शरैराशीविषाकारैस्ततक्षाते परस्परम् ॥ ३५ ॥
+शरैर् आशी-विषाकारैस् तत-क्षाते परस्परम् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -985,7 +985,7 @@ Dhananjaya, beholding his arrowy shower become futile, wondered exceedingly, rep
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहोऽयं सुकुमाराङ्गो हिमवच्छिखराश्रयः ।  
-गाण्डीवमुक्तान् नाराचान् प्रतिगृह्णात्यविह्वलः ॥ ३९ ॥
+गाण्डीवमुक्तान् नाराचान् प्रतिगृह्णात्य-विह्वलः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1039,7 +1039,7 @@ Is he Rudra himself, or some other god, or a Yaksha, or an Asura? The gods somet
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न हि मद्‌बाणजालानामुत्सृष्टानां सहस्रशः।  
+न हि मद्‌बाण-जालानाम् उत्सृष्टानां सहस्रशः।  
 शक्तोऽन्यः सहितुं वेगमृते देवं पिनाकिनम् ॥ ४१ ॥
 </details>
 
@@ -1115,7 +1115,7 @@ Whether he is a god or a Yaksha, in fact, anybody except Rudra, I shall soon sen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् प्रसन्नेन मनसा भगवाल्ँलोकभावनः।  
-शूलपाणिः प्रत्यगृह्णाच्छिलावर्षमिवाचलः ॥ ४४ ॥
+शूलपाणिः प्रत्यगृह्णाच् छिला-वर्षम् इवाचलः ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1227,7 +1227,7 @@ Soon, however, the arrows of Phalguna were exhausted.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रगृह्याथ धनुष्कोट्या ज्यापाशेनावकृष्य च।  
-मुष्टिभिश्चापि हतवान् वज्रकल्पैर्महाद्युतिः ॥ ४९ ॥
+मुष्टिभिश्चापि हतवान् वज्र-कल्पैर् महाद्युतिः ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1358,7 +1358,7 @@ And he began to think, 'Alas, my arrows are all exhausted. What shall I shoot no
 
 तदा वृक्षान् महाकायः प्रत्यगृह्णादथो शिलाः।  
 किरातरूपी भगवांस्ततः पार्थो महाबलः ॥ ५४ ॥  
-मुष्टिभिर्वज्रसंकाशैर्धूममुत्पादयन् मुखे ।  
+मुष्टिभिर् वज्र-संकाशैर् धूमम् उत्पादयन् मुखे ।  
 प्रजहार दुराधर्षे किरातसमरूपिणि ॥ ५५ ॥
 </details>
 
@@ -1400,7 +1400,7 @@ And then the Kuru prince, with the whole might of his arms, struck that sharp we
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शक्राशनिसमैर्मुष्टिभिर्भृशदारुणैः ।  
+ततः शक्राशनिसमैर् मुष्टिभिर् भृशदारुणैः ।  
 किरातरूपी भगवानर्दयामास फाल्गुनम् ॥ ५६ ॥
 </details>
 
@@ -1450,8 +1450,8 @@ And in consequence of that conflict of blows between the son of Pandu and the Ki
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुमुहूर्तं तु तद् युद्धमभवल्लोमहर्षणम्।  
-भुजप्रहारसंयुक्तं वृत्रवासवयोरिव ॥ ५८ ॥
+सुमुहूर्तं तु तद् युद्धम् अभवल्लोमहर्षणम्।  
+भुज-प्रहार-संयुक्तं वृत्रवासवयोरिव ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1555,7 +1555,7 @@ The great god then, smiting the already smitten son of Pandu, and attacking him 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभिपीडितैर्गात्रैः पिण्डीकृत इवाबभौ ।  
+ततो ऽभिपीडितैर् गात्रैः पिण्डीकृत इवाबभौ ।  
 फाल्गुनो गात्रसंरुद्धो देवदेवेन भारत ॥ ६२ ॥
 </details>
 
@@ -1711,7 +1711,7 @@ Beholding, however, the garland that he had offered to the clay image of Bhava, 
 
 पपात पादयोस्तस्य ततः प्रीतोऽभवद् भवः।  
 उवाच चैनं वचसा मेघगम्भीरगीर्हरः।  
-जातविस्मयमालोक्य तपःक्षीणाङ्गसंहतिम् ॥ ६७ ॥
+जातविस्मयमालोक्य तपः-क्षीणाङ्ग-संहतिम् ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

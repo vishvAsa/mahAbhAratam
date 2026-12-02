@@ -26,7 +26,7 @@ title_full = "055 अभिमन्यु और अर्जुनका प�
 गतपूर्वाह्णभूयिष्ठे तस्मिन्नहनि भारत ।  
 रथनागाश्वपत्तीनां सादिनां च महाक्षये ॥ १ ॥  
 द्रोणपुत्रेण शल्येन कृपेण च महात्मना।  
-समसज्जत पाञ्चाल्यस्त्रिभिरेतैर्महारथैः ॥ २ ॥
+समसज्जत पाञ्चाल्यस्त्रिभिर् एतैर् महारथैः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -83,7 +83,7 @@ And the mighty heir of Panchala's king with many sharp shafts, slew the steeds o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शल्यरथं तूर्णमास्थाय हतवाहनः।  
-द्रौणिः पाञ्चालदायादमभ्यवर्षदथेषुभिः ॥ ४ ॥
+द्रौणिः पाञ्चाल–दायादमभ्यवर्षदथेषुभिः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ And beholding Dhrishtadyumna engaged in battle with Drona's son, the son of Subh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स शल्यं पञ्चविंशत्या कृपं च नवभिः शरैः।  
-अश्वत्थामानमष्टाभिर्विव्याध पुरुषर्षभः ॥ ६ ॥
+अश्वत्थामानम् अष्टाभिर् विव्याध पुरुषर्षभः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -245,7 +245,7 @@ And the son of Duryodhana, excited with rage, pierced Subhadra's son with sharp 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्युः सुसंक्रुद्धो भ्रातरं भरतर्षभ।  
-शरैः पञ्चाशता राजन् क्षिप्रहस्तोऽभ्यविध्यत ॥ १० ॥
+शरैः पञ्चाशता राजन् क्षिप्र-हस्तोऽभ्यविध्यत ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -301,7 +301,7 @@ Lakshmana also, with his shafts, then cut off his (cousin's) bow-staff at the mi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् विहाय धनुश्छिन्नं सौभद्रः परवीरहा।  
-अन्यदादत्तवांश्चित्रं कार्मुकं वेगवत्तरम् ॥ १२ ॥
+अन्यद् आदत्तवांश्चित्रं कार्मुकं वेगवत्तरम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -326,7 +326,7 @@ Then that slayer of hostile heroes, the son of Subhadra, leaving aside that brok
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ तत्र समरे युक्तौ कृतप्रतिकृतैषिणौ।  
-अन्योन्यं विशिखैस्तीक्ष्णैर्जघ्नतुः पुरुषर्षभौ ॥ १३ ॥
+अन्योन्यं विशिखैस् तीक्ष्णैर् जघ्नतुः पुरुषर्षभौ ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -401,7 +401,7 @@ And when thy son turned (towards that spot), all the kings surrounded the son of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तैः परिवृतः शूरैः शूरो युधि सुदुर्जयैः।  
-न स्म प्रव्यथते राजन् कृष्णतुल्यपराक्रमः ॥ १६ ॥
+न स्म प्रव्यथते राजन् कृष्ण-तुल्य-पराक्रमः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -656,7 +656,7 @@ And spiked maces broken in fragments, and mallets, O sire, and bearded darts, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथेभ्यश्च गजेभ्यश्च हयेभ्यश्च नराधिपाः।  
-पतिताः पात्यमानाश्च दृश्यन्तेऽर्जुनसायकैः ॥ २६ ॥
+पतिताः पात्यमानाश्च दृश्यन्ते ऽर्जुन-सायकैः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -949,7 +949,7 @@ For this, O bull among men, I think that the hour is come for the withdrawal (of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा ततो भीष्मो द्रोणमाचार्यसत्तमम्।  
+एवमुक्त्वा ततो भीष्मो द्रोणम् आचार्य-सत्तमम्।  
 अवहारमथो चक्रे तावकानां महारथः ॥ ४२ ॥
 </details>
 

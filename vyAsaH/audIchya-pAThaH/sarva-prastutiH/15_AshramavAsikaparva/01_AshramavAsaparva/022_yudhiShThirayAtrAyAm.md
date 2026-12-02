@@ -157,8 +157,8 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं तेषां कथयतामौत्सुक्यमभवत् तदा।  
-गमने चाभवद् बुद्धिर्धृतराष्ट्रदिदृक्षया ॥ ८ ॥
+एवं तेषां कथयतामौत्सुक्यम् अभवत् तदा।  
+गमने चाभवद् बुद्धिर् धृतराष्ट्रदिदृक्षया ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -177,7 +177,7 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहदेवस्तु राजानं प्रणिपत्येदमब्रवीत् ।  
+सहदेवस्तु राजानं प्रणिपत्येदम् अब्रवीत् ।  
 अहो मे भवतो दृष्टं हृदयं गमनं प्रति ॥ ९ ॥
 </details>
 
@@ -241,7 +241,7 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रासादहर्म्यसंवृद्धामत्यन्तसुखभागिनीम् ।  
+प्रासादहर्म्य-संवृद्धाम् अत्यन्त–सुख-भागिनीम् ।  
 कदा तु जननीं श्रान्तां द्रक्ष्यामि भृशदुःखिताम् ॥ १२ ॥
 </details>
 
@@ -282,7 +282,7 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहदेववचः श्रुत्वा द्रौपदी योषितां वरा।  
-उवाच देवी राजानमभिपूज्याभिनन्द्य च ॥ १४ ॥
+उवाच देवी राजानम् अभिपूज्याभिनन्द्य च ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,7 +406,7 @@ They had no pleasure in sovereignty, nor in women, nor in the study of the Vedas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्र्यध्यक्षांश्चाब्रवीद् राजा यानानि विविधानि मे।  
+स्त्र्यध्यक्षांश् चाब्रवीद् राजा यानानि विविधानि मे।  
 सज्जीक्रियन्तां सर्वाणि शिबिकाश्च सहस्रशः ॥ २० ॥
 </details>
 
@@ -517,7 +517,7 @@ Indeed, thinking of the slaughter of the youthful Abhimanyu on the field of batt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमाज्ञाप्य राजा स भ्रातृभिः सहपाण्डवः।  
-श्वोभूते निर्ययौ राजन् सस्त्रीवृद्धपुरःसरः ॥ २५ ॥
+श्वोभूते निर्ययौ राजन् सस् त्री-वृद्ध-पुरःसरः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

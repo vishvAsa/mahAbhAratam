@@ -98,7 +98,7 @@ Vaisampayana said, "When they had left their happy home in the beautiful mountai
 बहून् प्रपातांश्च समीक्ष्य वीराः  
 स्थलानि निम्नानि च तत्र तत्र ॥ ३ ॥  
 तथैव चान्यानि महावनानि  
-मृगद्विजानेकपसेवितानि  
+मृगद्-विजान् एकपसेवितानि  
 आलोकयन्तोऽभिययुः प्रतीता-  
 स्ते धन्विनः खड्‌गधरा नराग्र्याः ॥ ४ ॥
 </details>
@@ -174,7 +174,7 @@ And those foremost of heroic men, equipped with scimitars and bows, proceeded co
 
 ते दुर्गवासं बहुधा निरुष्य  
 व्यतीत्य कैलासमचिन्त्यरूपम्  
-आसेदुरत्यर्थमनोरमं ते  
+आसेदुर् अत्यर्थ-मनोरमं ते  
 तमाश्रमाग्र्यं वृषपर्वणस्तु ॥ ६ ॥
 </details>
 
@@ -333,7 +333,7 @@ And viewing that lake, those foremost of men, the sons of Pandu traversed that p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः क्रमेणोपययुर्नृवीरा  
+ततः क्रमेणोपययुर्नृ-वीरा  
 यथागतेनैव पथा समग्राः  
 विहृत्य मासं सुखिनो बदर्यां  
 किरातराज्ञो विषयं सुबाहोः ॥ ११ ॥
@@ -365,7 +365,7 @@ Then all those warriors having in due course happily lived at Badari for one mon
 पीनांस्तुषारान् दरदांश्च सर्वान्  
 देशान् कुलिन्दस्य च भूमिरत्नान्  
 अतीत्य दुर्गं हिमवत्प्रदेशं  
-पुरं सुबाहोर्ददृशुर्नृवीराः ॥ १२ ॥
+पुरं सुबाहोर्द-दृशुर्नृवीराः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -427,7 +427,7 @@ Then the best of the Kurus welcomed him also.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समेत्य राज्ञा तु सुबाहुना ते  
-सूतैर्विशोकप्रमुखैश्च सर्वे  
+सूतैर् विशोक-प्रमुखैश् च सर्वे  
 सहेन्द्रसेनैः परिचारिकैश्च  
 पौरोगवैर्ये च महानसस्थाः ॥ १४ ॥
 </details>
@@ -469,7 +469,7 @@ And meeting king Suvahu, and being joined by all their charioteers with Visoka a
 सुखोषितास्तत्र त एकरात्रं  
 सूतान् समादाय रथांश्च सर्वान्  
 घटोत्कचं सानुचरं विसृज्य  
-ततोऽभ्ययुर्यामुनमद्रिराजम् ॥ १५ ॥
+ततोऽभ्ययुर् यामुनम् अद्रि-राजम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -501,7 +501,7 @@ Then taking all the chariots and chariot-men and dismissing Ghatotkacha together
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् गिरौ प्रस्रवणोपपन्न-  
-हिमोत्तरीयारुणपाण्डुसानौ  
+हिमोत्तरीयारुण-पाण्डुसानौ  
 विशाखयूपं समुपेत्य चक्रु-  
 स्तदा निवासं पुरुषप्रवीराः ॥ १६ ॥
 </details>
@@ -540,7 +540,7 @@ In the midst of the mountain abounding in waterfalls and having grey and orange-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वराहनानामृगपक्षिजुष्टं  
+वराहना-नामृग-पक्षि-जुष्टं  
 महावनं चैत्ररथप्रकाशम्  
 शिवेन पार्था मृगयाप्रधानाः  
 संवत्सरं तत्र वने विजह्रुः ॥ १७ ॥
@@ -572,7 +572,7 @@ Addicted to hunting as their chief occupation, the sons of Pritha peacefully dwe
 तत्राससादातिबलं भुजङ्गं  
 क्षुधार्दितं मृत्युमिवोग्ररूपम्  
 वृकोदरः पर्वतकन्दरायां  
-विषादमोहव्यथितान्तरात्मा ॥ १८ ॥
+विषाद-मोह-व्यथितान्तरात्मा ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -606,7 +606,7 @@ There in a cavern of the mountain, Vrikodara, with a heart afflicted with distra
 द्वीपोऽभवद् यत्र वृकोदरस्य  
 युधिष्ठिरो धर्मभृतां वरिष्ठः  
 अमोक्षयद् यस्तमनन्ततेजा  
-ग्राहेण संवेष्टितसर्वगात्रम् ॥ १९ ॥
+ग्राहेण संवेष्टित–सर्व-गात्रम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -639,10 +639,10 @@ At this crisis Yudhishthira, the best of pious men, became the protector of Vrik
 
 ते द्वादशं वर्षमुपोपयातं  
 वने विहर्तुं कुरवः प्रतीताः  
-तस्माद् वनाच्चैत्ररथप्रकाशात्  
+तस्माद् वनाच् चैत्र-रथ-प्रकाशात्  
 श्रिया ज्वलन्तस्तपसा च युक्ताः ॥ २० ॥  
 ततश्च यात्वा मरुधन्वपार्श्वं  
-सदा धनुर्वेदरतिप्रधानाः  
+सदा धनुर्-वेदरतिप्रधानाः  
 सरस्वतीमेत्य निवासकामाः  
 सरस्ततो द्वैतवनं प्रतीयुः ॥ २१ ॥
 </details>
@@ -678,8 +678,8 @@ Then seeing them enter Dwaitabana, the dwellers of that place engaged in ascetic
 
 समीक्ष्य तान् द्वैतवने निविष्टान्  
 निवासिनस्तत्र ततोऽभिजग्मुः  
-तपोदमाचारसमाधियुक्ता-  
-स्तृणोदपात्रावरणाश्मकुट्टाः ॥ २२ ॥
+तपोदम् आचार-समाधि-युक्ता-  
+स्तृणोद-पात्रावरणाश्म-कुट्टाः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -705,14 +705,14 @@ Then seeing them enter Dwaitabana, the dwellers of that place engaged in ascetic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्लक्षाक्षरौहीतकवेतसाश्च  
+प्लक्षाक्ष-रौहीतक-वेतसाश् च  
 तथा बदर्यः खदिराः शिरीषाः  
 बिल्वेङ्‌गुदाः पीलुशमीकरीराः  
 सरस्वतीतीररुहा बभूवुः ॥ २३ ॥  
-तां यक्षगन्धर्वमहर्षिकान्ता-  
+तां यक्ष-गन्धर्वम् अहर्षिकान्ता-  
 मागारभूतामिव देवतानाम्  
 सरस्वतीं प्रीतियुताश्चरन्तः  
-सुखं विजह्रुर्नरदेवपुत्राः ॥ २४ ॥
+सुखं विजह्रुर्नर-देव-पुत्राः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

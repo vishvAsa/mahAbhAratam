@@ -173,8 +173,8 @@ Myself, and Karna, the son of Vikartana, and my brother Dussasana, will slay in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो राजन् महायज्ञैर्विविधैर्भूरिदक्षिणैः ॥ ६ ॥  
-ब्राह्मणांस्तर्पयिष्यामि गोभिरश्वैर्धनेन च ।
+ततो राजन् महा-यज्ञैर् विविधैर् भूरि-दक्षिणैः ॥ ६ ॥  
+ब्राह्मणांस् तर्पयिष्यामि गोभिरश्वैर्धनेन च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -279,7 +279,7 @@ He whose self-restraint followeth charity, asceticism, knowledge, and study of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य दानं क्षमा सिद्धिर्यथावदुपपद्यते।  
+तस्य दानं क्षमा सिद्धिर् यथावद् उपपद्यते।  
 दमो दानं तपो ज्ञानमधीतं चानुवर्तते ॥ १० ॥
 </details>
 
@@ -364,7 +364,7 @@ And it is for keeping these under check that the self-Existent created the Kshat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्रमेषु चतुर्ष्वाहुर्दममेवोत्तमं व्रतम् ।  
+आश्रमेषु चतुर्ष्वाहुर् दमम् एवोत्तमं व्रतम् ।  
 तस्य लिङ्गं प्रवक्ष्यामि येषां समुदयो दमः ॥ १३ ॥
 </details>
 
@@ -396,7 +396,7 @@ I regard those attributes as its indications which woe their origin to self-rest
 
 क्षमा धृतिरहिंसा च समता सत्यमार्जवम्।  
 इन्द्रियाभिजयो धैर्यं मार्दवं ह्रीरचापलम् ॥ १४ ॥  
-अकार्पण्यमसंरम्भः संतोषः श्रद्दधानता ।  
+अकार्पण्यम् असंरम्भः संतोषः श्रद्दधानता ।  
 एतानि यस्य राजेन्द्र स दान्तः पुरुषः स्मृतः ॥ १५ ॥
 </details>
 
@@ -550,7 +550,7 @@ Possessed of mature wisdom, he that hath no fear of other creatures and whom oth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वभूतहितो मैत्रस्तस्मान्नोद्विजते जनः ।  
+सर्वभूतहितो मैत्रस् तस्मान् नोद्विजते जनः ।  
 समुद्र इव गम्भीरः प्रज्ञातृप्तः प्रशाम्यति ॥ २० ॥
 </details>
 

@@ -23,7 +23,7 @@ title_full = "034 संजयके द्वारा अभिमन्यु
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समरेऽत्युग्रकर्माणः कर्मभिर्व्यञ्जितश्रमाः ।  
+समरे ऽत्युग्र-कर्माणः कर्मभिर् व्यञ्जित-श्रमाः ।  
 सकृष्णाः पाण्डवाः पञ्च देवैरपि दुरासदाः ॥ १ ॥
 </details>
 
@@ -53,7 +53,7 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्त्वकर्मान्वयैर्बुद्ध्या कीर्त्या च यशसा श्रिया।  
+सत्त्व-कर्मान्वयैर् बुद्ध्या कीर्त्या च यशसा श्रिया।  
 नैव भूतो न भविता नैव तुल्यगुणः पुमान् ॥ २ ॥
 </details>
 
@@ -128,7 +128,7 @@ The Destroyer himself at the end of the Yuga, Jamadagni's valiant son (Rama), an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिज्ञाकर्मदक्षस्य रणे गाण्डीवधन्वनः ।  
+प्रतिज्ञा-कर्म-दक्षस्य रणे गाण्डीवधन्वनः ।  
 उपमां नाधिगच्छामि पार्थस्य सदृशीं क्षितौ ॥ ५ ॥
 </details>
 
@@ -153,7 +153,7 @@ Of Partha, the wielder of Gandiva, who always achieveth his vows in battle, I do
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुरुवात्सल्यमत्यन्तं नैभृत्यं विनयो दमः।  
+गुरु-वात्सल्यम् अत्यन्तं नैभृत्यं विनयो दमः।  
 नकुलेऽप्रातिरूप्यं च शौर्यं च नियतानि षट् ॥ ६ ॥
 </details>
 
@@ -183,7 +183,7 @@ Reverence for superiors, keeping counsels, humility, self-restraint, beauty of p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुतगाम्भीर्यमाधुर्यसत्यरूपपराक्रमैः ।  
+श्रुत-गाम्भीर्यमाधुर्य-सत्य-रूप-पराक्रमैः ।  
 सदृशो देवयोर्वीरः सहदेवः किलाश्विनोः ॥ ७ ॥
 </details>
 
@@ -521,7 +521,7 @@ Duryodhana, O monarch, was stationed in the midst of his forces.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णदुःशासनकृपैर्वृतो राजा महारथैः ।  
+कर्ण-दुःशासन-कृपैर् वृतो राजा महारथैः ।  
 देवराजोपमः श्रीमाञ्छ्‌वेतच्छत्राभिसंवृतः ॥ २० ॥
 </details>
 
@@ -546,8 +546,8 @@ And the king was surrounded by the mighty car-warriors, Karna, Duhsasana, and Kr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चामरव्यजनाक्षेपैरुदयन्निव भास्करः ।  
-प्रमुखे तस्य सैन्यस्य द्रोणोऽवस्थितनायकः ॥ २१ ॥
+चामर-व्यजनाक्षेपैरुदयन्निव भास्करः ।  
+प्रमुखे तस्य सैन्यस्य द्रोणो ऽवस्थित-नायकः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -576,7 +576,7 @@ And at the head of that army was the commander Drona looking like the rising sun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिन्धुराजस्तथातिष्ठच्छ्रीमान् मेरुरिवाचलः ।  
+सिन्धुराजस् तथातिष्ठच्छ्रीमान् मेरुरिवाचलः ।  
 सिन्धुराजस्य पार्श्वस्था अश्वत्थामपुरोगमाः ॥ २२ ॥
 </details>
 
@@ -601,7 +601,7 @@ And there stood the ruler of the Sindhus, of great beauty of person, and immovab
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुतास्तव महाराज त्रिंशत्त्रिदशसंनिभाः ।  
+सुतास्तव महाराज त्रिंशत्त्रि-दश-संनिभाः ।  
 गान्धारराजः कितवः शल्यो भूरिश्रवास्तथा ॥ २३ ॥  
 पार्श्वतः सिन्धुराजस्य व्यराजन्त महारथाः।
 </details>

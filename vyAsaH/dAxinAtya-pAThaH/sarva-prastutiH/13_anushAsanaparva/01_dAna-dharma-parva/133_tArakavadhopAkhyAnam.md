@@ -476,7 +476,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गवां माता च गा देवी ददौ शत-सहस्रशः ।  
-छागमग्निर्गुणोपेतमिला पुष्प-फलं बहु ॥ २३ ॥
+छागमग्निर् गुणोपेतम् इला पुष्प-फलं बहु ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

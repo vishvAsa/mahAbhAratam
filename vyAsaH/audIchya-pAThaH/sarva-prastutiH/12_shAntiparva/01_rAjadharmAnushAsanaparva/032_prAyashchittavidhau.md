@@ -24,7 +24,7 @@ title_full = "032 व्यासजीका अनेक युक्तिय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तूष्णींभूतं तु राजानं शोचमानं युधिष्ठिरम्।  
-तपस्वी धर्मतत्त्वज्ञः कृष्णद्वैपायनोऽब्रवीत् ॥ १ ॥
+तपस्वी धर्मतत्त्वज्ञः कृष्ण-द्वैपायनो ऽब्रवीत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -555,7 +555,7 @@ No one, O king, can ever turn away from that which is destined.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथाभिपत्तिर्लोकस्य कर्तव्या पुण्यपापयोः ।  
-अभिपन्नमिदं लोके राज्ञामुद्यतदण्डनम् ॥ २० ॥
+अभिपन्नमिदं लोके राज्ञाम् उद्यत-दण्डनम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -586,7 +586,7 @@ If, again, Destiny be the result of the acts of former lives, then no sin can at
 
 तथापि लोके कर्माणि समावर्तन्ति भारत।  
 शुभाशुभफलं चैते प्राप्नुवन्तीति मे मतिः ॥ २१ ॥  
-एवमप्यशुभं कर्म कर्मणस्तत्फलात्मकम् ।  
+एवमप्यशुभं कर्म कर्मणस् तत्-फलात्मकम् ।  
 त्यज त्वं राजशार्दूल मैवं शोके मनः कृथाः ॥ २२ ॥
 </details>
 
@@ -629,7 +629,7 @@ If thou thinkest it is chance only that acts in the world, then such an act of d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वधर्मे वर्तमानस्य सापवादेऽपि भारत।  
-एवमात्मपरित्यागस्तव राजन् न शोभनः ॥ २३ ॥
+एवम् आत्म-परित्यागस् तव राजन् न शोभनः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

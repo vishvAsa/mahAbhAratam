@@ -53,7 +53,7 @@ _युधिष्ठिरने पूछा—_ पितामह! पृ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 बृहस्पतेश्च संवादमिन्द्रस्य च युधिष्ठिर ॥ २ ॥
 </details>
 
@@ -112,7 +112,7 @@ _भीष्मजीने कहा—_ ‘युधिष्ठिर! इ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहितेषु कथं ब्रह्मन् प्रवर्तेयमतन्द्रितः।  
+अहितेषु कथं ब्रह्मन् प्रवर्तेयम् अतन्द्रितः।  
 असमुच्छिद्य चैवैतान् नियच्छेयमुपायतः ॥ ४ ॥
 </details>
 
@@ -197,7 +197,7 @@ As a fowler, carefully uttering cries similar to those of the birds he wishes to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न जातु कलहेनेच्छेन्नियन्तुमपकारिणः ।  
+न जातु कलहेनेच्छेन् नियन्तुम् अपकारिणः ।  
 बालैरासेवितं ह्येतद् यदमर्षो यदक्षमा ॥ ७ ॥
 </details>
 
@@ -247,7 +247,7 @@ Having overcome one's foes, one should not sleep at ease.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमित्रमुपसेवेत विश्वस्तवदविश्वसन् ।  
+अमित्रमुपसेवेत विश्वस्तवद् अविश्वसन् ।  
 प्रियमेव वदेन्नित्यं नाप्रियं किंचिदाचरेत् ॥ ९ ॥
 </details>
 
@@ -272,7 +272,7 @@ A foe that is wicked raises his head again like afire carelessly put out making 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विरमेच्छुष्कवैरेभ्यः कण्ठायासांश्च वर्जयेत् ।  
+विरमेच्छुष्क-वैरेभ्यः कण्ठायासांश्च वर्जयेत् ।  
 यथा वैतंसिको युक्तो द्विजानां सदृशस्वनः ॥ १० ॥  
 तान् द्विजान् कुरुते वश्यांस्तथा युक्तो महीपतिः।  
 वश चोपनयेच्छत्रून् निहन्याच्च पुरंदर ॥ ११ ॥
@@ -317,7 +317,7 @@ By employing trusted agents of his own, such a foe would also render the other's
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न नित्यं परिभूयारीन् सुखं स्वपिति वासव।  
-जागर्त्येव हि दुष्टात्मा संकरेऽग्निरिवोत्थितः ॥ १२ ॥
+जागर्त्येव हि दुष्टात्मा संकरे ऽग्निरिवोत्थितः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -376,7 +376,7 @@ Such, O chief of the gods, should be the conduct of a king desirous of slaying h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्प्रधार्य सहामात्यैर्मन्त्रविद्भिर्महात्मभिः ।  
+सम्प्रधार्य सहामात्यैर् मन्त्र-विद्भिर्महात्मभिः ।  
 उपेक्ष्यमाणोऽवज्ञातो हृदयेनापराजितः ॥ १४ ॥  
 अथास्य प्रहरेत् काले किंचिद्विचलिते पदे।  
 दण्डं च दूषयेदस्य पुरुषैराप्तकारिभिः ॥ १५ ॥
@@ -604,7 +604,7 @@ Acting according to the opinions of the wise, a king should only break the stren
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विहाय कामं क्रोधं च तथाहंकारमेव च।  
-युक्तो विवरमन्विच्छेदहितानां पुनः पुनः ॥ २३ ॥
+युक्तो विवरमन्विच्छेद-हितानां पुनः पुनः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -624,7 +624,7 @@ Acting according to the opinions of the wise, a king should only break the stren
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मार्दवं दण्ड आलस्यं प्रमादश्च सुरोत्तम।  
-मायाः सुविहिताः शक्र सादयन्त्यविचक्षणम् ॥ २४ ॥
+मायाः सुविहिताः शक्र सादयन्त्य् अविचक्षणम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -706,7 +706,7 @@ The king should first use the arts of producing disunion, as also those of conci
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अशक्यमिति कृत्वा वा ततोऽन्यैः संविदं चरेत्।  
-ब्रह्मदण्डमदृष्टेषु दृष्टेषु चतुरङ्गिणीम् ॥ २७ ॥
+ब्रह्म-दण्डम् अदृष्टेषु दृष्टेषु चतुरङ्गिणीम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -764,7 +764,7 @@ By prostrating one's self, by gift of tribute, by uttering sweet words, one shou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रणिपातं च गच्छेत काले शत्रोर्बलीयसः।  
-युक्तोऽस्य वधमन्विच्छेदप्रमत्तः प्रमाद्यतः ॥ २९ ॥
+युक्तोऽस्य वधमन्विच्छेद-प्रमत्तः प्रमाद्यतः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -850,7 +850,7 @@ Kings should, therefore, with close attention, ascertain their friends and foes.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्यतो दुष्करं कर्म किंचिदस्ति सुरोत्तम।  
-यथा विविधवृत्तानामैश्वर्यममराधिप ॥ ३२ ॥
+यथा विविध-वृत्तानाम् ऐश्वर्यम् अमराधिप ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1074,9 +1074,9 @@ He should also, through trusted agents, ascertain the doings of his foes in thei
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मायाविभेदानुपसर्जनानि  
+माया-विभेदान् उपसर्जनानि  
 तथैव पापं न यशःप्रयोगात्।  
-आप्तैर्मनुष्यैरुपचारयेत  
+आप्तैर् मनुष्यैर् उपचारयेत  
 पुरेषु राष्ट्रेषु च सम्प्रयुक्तान् ॥ ४१ ॥
 </details>
 
@@ -1173,8 +1173,8 @@ Kings, O slayer of Vala and Vritra, pursuing their foes and entering their tower
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव चान्यैरपि शास्त्रवेदिभिः  
-स्वलंकृतैः शास्त्रविधानदृष्टिभिः ।  
-सुशिक्षितैर्भाष्यकथाविशारदैः  
+स्वलंकृतैः शास्त्र-विधान-दृष्टिभिः ।  
+सुशिक्षितैर् भाष्य–कथा-विशारदैः  
 परेषु कृत्यामुपधारयेच्च ॥ ४४ ॥
 </details>
 
@@ -1303,7 +1303,7 @@ _बृहस्पतिजीने कहा—_ देवराज! जो �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-करोत्यभीक्ष्णं संसृष्टमसंसृष्टश्च भाषते ।  
+करोत्यभीक्ष्णं संसृष्टमसंसृष्टश् च भाषते ।  
 अदृष्टितो न कुरुते दृष्टो नैवाभिभाषते ॥ ४८ ॥
 </details>
 
@@ -1353,8 +1353,8 @@ When the eye of the person assured is on him, the wicked man does not even allud
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आर्तिरार्ते प्रिये प्रीतिरेतावन्मित्रलक्षणम् ।  
-विपरीतं तु बोद्धव्यमरिलक्षणमेव तत् ॥ ५० ॥
+आर्तिरार्ते प्रिये प्रीतिर् एतावन्-मित्र-लक्षणम् ।  
+विपरीतं तु बोद्धव्यमरिलक्षणम् एव तत् ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

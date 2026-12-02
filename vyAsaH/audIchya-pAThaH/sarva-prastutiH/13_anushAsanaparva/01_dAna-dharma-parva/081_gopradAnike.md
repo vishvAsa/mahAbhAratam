@@ -412,7 +412,7 @@ Of diverse colours, and endued with horns, they began to shine in beauty, O son!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मणा वरदत्तास्ता हव्यकव्यप्रदाः शुभाः।  
-पुण्याः पवित्राः सुभगा दिव्यसंस्थानलक्षणाः ॥ १६ ॥
+पुण्याः पवित्राः सुभगा दिव्य-संस्थान-लक्षणाः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -486,7 +486,7 @@ The trees there produce sweet fruits. Indeed, those trees are always adorned wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वा मणिमयी भूमिः सर्वकाञ्चनवालुका।  
-सर्वर्तुसुखसंस्पर्शा निष्पङ्का निरजाः शुभाः ॥ २० ॥
+सर्वर्तु-सुख-संस्पर्शा निष्पङ्का निरजाः शुभाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -518,8 +518,8 @@ The streams that run there shine in resplendence for the red lotuses blooming up
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रक्तोत्पलवनैश्चैव मणिखण्डैर्हिरण्मयैः ।  
-तरुणादित्यसंकाशैर्भान्ति तत्र जलाशयाः ॥ २१ ॥
+रक्तोत्पलवनैश्चैव मणि-खण्डैर् हिरण्मयैः ।  
+तरुणाद् इत्य-संकाशैर् भान्ति तत्र जलाशयाः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -563,7 +563,7 @@ There are many lakes also in that region on whose breasts are many lotuses, mixe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-करवीरवनैः फुल्लैः सहस्रावर्तसंवृतैः ।  
+करवीरवनैः फुल्लैः सहस्रावर्त-संवृतैः ।  
 संतानकवनैः फुल्लैर्वृक्षैश्च समलंकृताः ॥ २३ ॥
 </details>
 
@@ -630,8 +630,8 @@ Some of them are made of gold and some display the splendour of fire. There stan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वरत्नमयैश्चित्रैरवगाढा द्रुमोत्तमैः ।  
-जातरूपमयैश्चान्यैर्हुताशनसमप्रभैः ॥ २५ ॥
+सर्व-रत्नमयैश् चित्रैर् अवगाढा द्रुमोत्तमैः ।  
+जात-रूपमयैश्चान्यैर्हुताशन-सम-प्रभैः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -651,7 +651,7 @@ Some of them are made of gold and some display the splendour of fire. There stan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सौवर्णा गिरयस्तत्र मणिरत्नशिलोच्चयाः ।  
-सर्वरत्नमयैर्भान्ति शृंगैश्चारुभिरुच्छ्रितैः ॥ २६ ॥
+सर्व-रत्नमयैर् भान्ति शृंगैश् चारुभिर् उच्छ्रितैः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -681,7 +681,7 @@ The trees that adorn those regions always put forth flowers and fruits, and are 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यपुष्पफलास्तत्र नगाः पत्ररथाकुलाः ।  
+नित्य-पुष्प-फलास्तत्र नगाः पत्ररथाकुलाः ।  
 दिव्यगन्धरसैः पुष्पैः फलैश्च भरतर्षभ ॥ २७ ॥
 </details>
 

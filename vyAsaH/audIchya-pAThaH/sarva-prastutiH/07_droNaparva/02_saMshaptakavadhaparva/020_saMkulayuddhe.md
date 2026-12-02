@@ -123,7 +123,7 @@ And its head was formed by king Duryodhana, surrounded by his uterine brothers. 
 कलिङ्गाः सिंहलाः प्राच्याः शूराभीरा दशेरकाः ॥ ६ ॥  
 शका यवनकाम्बोजास्तथा हंसपथाश्च ये।  
 ग्रीवायां शूरसेनाश्च दरदा मद्रकेकयाः ॥ ७ ॥  
-गजाश्वरथपत्त्योघास्तस्थुः परमदंशिताः ।
+गजाश्वरथ-पत्त्योघास् तस्थुः परमदंशिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -252,7 +252,7 @@ In the back (of that Garuda) were the Kalingas, the Amvashthas, the Magadhas, th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुच्छे वैकर्तनः कर्णः सपुत्रज्ञातिबान्धवः ॥ ११ ॥  
+पुच्छे वैकर्तनः कर्णः सपुत्र-ज्ञातिबान्धवः ॥ ११ ॥  
 महत्या सेनया तस्थौ नानाजनपदोत्थया।
 </details>
 
@@ -280,7 +280,7 @@ In the back (of that Garuda) were the Kalingas, the Amvashthas, the Magadhas, th
 
 जयद्रथो भीमरथः सम्पातिऋषभो जयः ॥ १२ ॥  
 भूमिंजयो वृषक्राथो नैषधश्च महाबलः।  
-वृता बलेन महता ब्रह्मलोकपुरस्कृताः ॥ १३ ॥  
+वृता बलेन महता ब्रह्म-लोक-पुरस्कृताः ॥ १३ ॥  
 व्यूहस्योरसि ते राजन् स्थिता युद्धविशारदाः।
 </details>
 
@@ -315,7 +315,7 @@ In the tail stood Vikartana's son Karna, with his sons, kinsmen and friends, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणेन विहितो व्यूहः पदात्यश्वरथद्विपैः ॥ १४ ॥  
+द्रोणेन विहितो व्यूहः पदात्यश्वरथद्-विपैः ॥ १४ ॥  
 वातोद्धूतार्णवाकारः प्रवृत्त इव लक्ष्यते।
 </details>
 
@@ -465,7 +465,7 @@ And in the midst of that army, the ruler of the Pragjyotishas, mounted on his du
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानानृपतिभिर्वीरैर्विविधायुधभूषणैः ॥ १९ ॥  
+नाना-नृपतिभिर् वीरैर् विविधायुध-भूषणैः ॥ १९ ॥  
 समन्वितः पर्वतीयैः शक्रो देवगणैरिव।
 </details>
 
@@ -603,7 +603,7 @@ _संजय कहते हैं—_ महाराज! ऐसा कहक
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनिष्टदर्शनं दृष्ट्वा धृष्टद्युम्नमवस्थितम् ।  
+अनिष्टदर्शनं दृष्ट्वा धृष्टद्युम्नम् अवस्थितम् ।  
 क्षणेनैवाभवद् द्रोणो नातिहृष्टमना इव ॥ २५ ॥
 </details>
 
@@ -656,7 +656,7 @@ _संजय कहते हैं—_ महाराज! ऐसा कहक
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं तु सम्प्रेक्ष्य पुत्रस्ते दुर्मुखः शत्रुकर्षणः।  
-प्रियं चिकीर्षुर्द्रोणस्य धृष्टद्युम्नमवारयत् ॥ २६ ॥
+प्रियं चिकीर्षुर्द्रोणस्य धृष्टद्युम्नम् अवारयत् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -737,7 +737,7 @@ Then Prishata's son, quickly covering Durmukha, with a shower of arrows, checked
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणमावारितं दृष्ट्वा भृशायस्तस्तवात्मजः ।  
+द्रोणमावारितं दृष्ट्वा भृशायस्तस्त-वात्मजः ।  
 नानालिङ्गैः शरव्रातैः पार्षतं सममोहयत् ॥ २९ ॥
 </details>
 
@@ -767,7 +767,7 @@ Beholding Drona checked, thy son Durmukha quickly rushed at Prishata's son and c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्विषक्तयोः संख्ये पाञ्चाल्यकुरुमुख्ययोः ।  
+तयोर्विषक्तयोः संख्ये पाञ्चाल्य-कुरु-मुख्ययोः ।  
 द्रोणो यौधिष्ठिरं सैन्यं बहुधा व्यधमच्छरैः ॥ ३० ॥
 </details>
 
@@ -817,7 +817,7 @@ As a mass of clouds is dispersed in different directions by the wind, even so wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुहूर्तमिव तद् युद्धमासीन्मधुरदर्शनम् ।  
+मुहूर्तमिव तद् युद्धमासीन् मधुर-दर्शनम् ।  
 तत उन्मत्तवद् राजन् निर्मर्यादमवर्तत ॥ ३२ ॥
 </details>
 
@@ -893,7 +893,7 @@ And then, O king, it became an encounter of infuriated persons in which no consi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्प्रकीर्णपताकानां रथवारणवाजिनाम् ।  
+तत्-प्रकीर्ण-पताकानां रथवारणवाजिनाम् ।  
 बलाकाशबलाभ्राभं ददृशे रूपमाहवे ॥ ३५ ॥
 </details>
 
@@ -966,7 +966,7 @@ And cars and elephants and steeds, decked with streaming banners, seemed in that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां संसक्तगात्राणां कर्षतामितरेतरम् ।  
-दन्तसंघातसंघर्षात् सधूमोऽग्निरजायत ॥ ३८ ॥
+दन्त-संघात-संघर्षात् सधूमोऽग्निरजायत ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1010,7 +1010,7 @@ And soon a fierce and terrible encounter took place between elephants with tall 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विक्षिपद्भिर्नदद्भिश्च निपतद्भिश्च वारणैः ।  
+विक्षिपद्भिर्नदद्भिश् च निपतद्भिश्च वारणैः ।  
 सम्बभूव मही कीर्णा मेघैर्द्यौरिव शारदी ॥ ४० ॥
 </details>
 
@@ -1056,7 +1056,7 @@ And the earth, strewn with elephants dragging (hostile compeers) and roaring and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तोमराभिहताः केचिद् बाणैश्च परमद्विपाः।  
-वित्रेसुः सर्वनागानां शब्दमेवापरेऽव्रजन् ॥ ४२ ॥
+वित्रेसुः सर्वनागानां शब्दम् एवापरे ऽव्रजन् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1125,8 +1125,8 @@ And some huge elephants, wounded with lances and shafts, became panic-stricken.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महामात्रैर्महामात्रास्ताडिताः शरतोमरैः ।  
-गजेभ्यः पृथिवीं जग्मुर्मुक्तप्रहरणाङ्‌कुशाः ॥ ४५ ॥
+महा-मात्रैर् महा-मात्रास् ताडिताः शरतोमरैः ।  
+गजेभ्यः पृथिवीं जग्मुर् मुक्त-प्रहरणाङ्‌कुशाः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1145,7 +1145,7 @@ And some huge elephants, wounded with lances and shafts, became panic-stricken.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्मनुष्याश्च मातङ्गा विनदन्तस्ततस्ततः ।  
+निर्मनुष्याश्च मातङ्गा विनदन्तस् ततस् ततः ।  
 छिन्नाभ्राणीव सम्पेतुः सम्प्रविश्य परस्परम् ॥ ४६ ॥
 </details>
 
@@ -1195,7 +1195,7 @@ And others amongst those creatures, left the field with loud cries.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ताडितास्ताड्यमानाश्च तोमरर्ष्टिपरश्वधैः ।  
+ताडितास्ताड्यमानाश्च तोमरर्ष्टि-परश्वधैः ।  
 पेतुरार्तस्वनं कृत्वा तदा विशसने गजाः ॥ ४८ ॥
 </details>
 
@@ -1550,7 +1550,7 @@ Warriors, having steeds and elephants for their large vessels, and desirous of v
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरवर्षाभिवृष्टेषु योधेष्वञ्चितलक्ष्मसु ।  
+शरवर्षाभिवृष्टेषु योधेष्व् अञ्चित-लक्ष्मसु ।  
 न तेष्वचित्ततां लेभे कश्चिदाहतलक्षणः ॥ ६२ ॥
 </details>
 

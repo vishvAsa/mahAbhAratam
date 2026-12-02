@@ -57,7 +57,7 @@ _युधिष्ठिरने पूछा—_ पितामह! हम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 गीतं विदेहराजेन माण्डव्यायानुपृच्छते ॥ ३ ॥
 </details>
 
@@ -108,7 +108,7 @@ If the whole of Mithila (which is said to be my kingdom) burn in a conflagration
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थाः खलु समृद्धा हि बाढं दुःखं विजानताम्।  
-असमृद्धास्त्वपि सदा मोहयन्त्यविचक्षणान् ॥ ५ ॥  
+असमृद्धास्त्वपि सदा मोहयन्त्य-विचक्षणान् ॥ ५ ॥  
 यच्च कामसुखं लोके यच्च दिव्यं महत्सुखम्।  
 तृष्णाक्षयसुखस्यैते नार्हतः षोडशीं कलाम् ॥ ६ ॥
 </details>
@@ -182,7 +182,7 @@ Whatever happiness exists here, derivable from the gratification of desire, and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न कामाननुरुद्ध्येत दुःखं कामेषु वै रतिः।  
-प्राप्यार्थमुपयुञ्जीत धर्मं कामान् विसर्जयेत् ॥ ९ ॥
+प्राप्यार्थम् उप-युञ्जीत धर्मं कामान् विसर्जयेत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -281,7 +281,7 @@ That thirst (for earthly things) which is difficult of being cast off by men of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चारित्रमात्मनः पश्यंश्चन्द्रशुद्धमनामयम् ।  
+चारित्रमात्मनः पश्यंश्चन्द्र-शुद्धम् अनामयम् ।  
 धर्मात्मा लभते कीर्तिं प्रेत्य चेह यथासुखम् ॥ १३ ॥
 </details>
 

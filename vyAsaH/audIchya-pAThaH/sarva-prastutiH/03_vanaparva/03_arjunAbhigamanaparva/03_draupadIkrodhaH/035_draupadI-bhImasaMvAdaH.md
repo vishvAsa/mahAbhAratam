@@ -90,7 +90,7 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निमेषादपि कौन्तेय यस्यायुरपचीयते ।  
-सूच्येवाञ्जनचूर्णस्य किमिति प्रतिपालयेत् ॥ ३ ॥
+सूच्येवाञ्जन-चूर्णस्य किमिति प्रतिपालयेत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -125,7 +125,7 @@ He is a useless burden on the earth like an incapacitated bull and perisheth ing
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो नूनममितायुः स्वादथवापि प्रमाणवित्।  
-स कालं वै प्रतीक्षेत सर्वप्रत्यक्षदर्शिवान् ॥ ४ ॥
+स कालं वै प्रतीक्षेत सर्व-प्रत्यक्ष-दर्शिवान् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -241,7 +241,7 @@ The man who, destitute of strength, and courage, chastiseth not his foes, liveth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो न यातयते वैरमल्पसत्त्वोद्यमः पुमान्।  
+यो न यातयते वैरमल्प-सत्त्वोद्यमः पुमान्।  
 अफलं जन्म तस्याहं मन्ये दुर्जातजायिनः ॥ ८ ॥
 </details>
 
@@ -402,7 +402,7 @@ This son of Pritha, called Vibhatsu, is foremost in drawing the bow-string. He c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योऽयमेकोऽभिमनुते सर्वान् लोके धनुर्भृतः।  
-सोऽयमात्मजमूष्माणं महाहस्तीव यच्छति ॥ १३ ॥
+सो ऽयमात्मजमूष्माणं महाहस्तीव यच्छति ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -911,7 +911,7 @@ Me also, everybody knoweth from my boyhood. I do not see how I can live unknown.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव बहवोऽस्माभी राष्ट्रेभ्यो विप्रवासिताः ॥ २९ ॥  
-राजानो राजपुत्राश्च धृतराष्ट्रमनुव्रताः ।  
+राजानो राजपुत्राश्च धृतराष्ट्रम् अनुव्रताः ।  
 न हि तेऽप्युपशाम्यन्ति निकृता वा निराकृताः ॥ ३० ॥
 </details>
 
@@ -950,7 +950,7 @@ These kings and princes will all follow the bad son of Dhritarashtra, for robbed
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवश्यं तैर्निकर्तव्यमस्माकं तत्प्रियैषिभिः ।  
+अवश्यं तैर् निकर्तव्यम् अस्माकं तत्प्रियैषिभिः ।  
 तेऽप्यस्मासु प्रयुञ्जीरन् प्रच्छन्नान्‌ सुबहूंश्चरान्।  
 आचक्षीरंश्च नो ज्ञात्वा ततः स्यात्‌ सुमहत् भयम् ॥ ३१ ॥
 </details>
@@ -1035,7 +1035,7 @@ Desiring to do good unto Dhritarashtra, they will certainly seek to injure us. T
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथवानडुहे राजन् साधवे साधुवाहिने।  
-सौहित्यदानादेतस्मादेनसः प्रतिमुच्यते ॥ ३४ ॥
+सौहित्य–दानादेतस्माद् एनसः प्रतिमुच्यते ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

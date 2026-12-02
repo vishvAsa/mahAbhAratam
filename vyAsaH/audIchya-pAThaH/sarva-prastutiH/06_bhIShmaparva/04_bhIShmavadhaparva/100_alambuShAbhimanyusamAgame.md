@@ -23,7 +23,7 @@ title_full = "100 द्रौपदीके पाँचों पुत्र
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिमन्यू रथोदारः पिशङ्गैस्तुरगोत्तमैः ।  
+अभिमन्यू रथोदारः पिशङ्गैस् तुर-गोत्तमैः ।  
 अभिदुद्राव तेजस्वी दुर्योधनबलं महत् ॥ १ ॥
 </details>
 
@@ -92,7 +92,7 @@ O son of Kuru's race, thy warriors, in that battle, were unable to resist that s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेन मुक्ता रणे राजञ्शराः शत्रुनिबर्हणाः।  
-क्षत्रियाननयञ्शूरान् प्रेतराजनिवेशनम् ॥ ४ ॥
+क्षत्रियान् अनयञ् शूरान् प्रेतराजनिवेशनम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -116,7 +116,7 @@ Death-dealing shafts, O king, shot by him in that battle, despatched many heroic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यमदण्डोपमान् घोसञ्ज्वलिताशीविषोपमान् ।  
+यमदण्डोपमान् घोसञ्ज्वलिताशी-विषोपमान् ।  
 सौभद्रः समरे क्रुद्धः प्रेषयामाससायकान् ॥ ५ ॥
 </details>
 
@@ -429,7 +429,7 @@ Confounding Kripa and Drona and mighty son of Drona, as also the ruler of the Si
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मण्डलीकृतमेवास्य धनुः पश्याम भारत।  
-सूर्यमण्डलसंकाशं दहतस्तव वाहिनीम् ॥ १७ ॥
+सूर्य-मण्डल-संकाशं दहतस्तव वाहिनीम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -545,7 +545,7 @@ Indeed, O king, the vast host of the Bharatas, afflicted by him, reeled hither a
 
 तं श्रुत्वा निनदं घोरं तव सैन्यस्य भारत।  
 मारुतोद्धूतवेगस्य सागरस्येव पर्वणि ॥ २२ ॥  
-दुर्योधनस्तदा राजन्नार्ष्यशृङ्गिमभाषत ।  
+दुर्योधनस्तदा राजन्नार्ष्यशृङ्गिम् अभाषत ।  
 एष कार्ष्णिर्महाबाहो द्वितीय इव फाल्गुनः ॥ २३ ॥
 </details>
 
@@ -922,7 +922,7 @@ Exhibiting his prowess, the Rakshasa began to rout that vast force of the Pandav
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वीर्यवद्भिस्ततस्तैस्तु पीडितो राक्षसोत्तमः ।  
+वीर्यवद्भिस् ततस्तैस्तु पीडितो राक्षसोत्तमः ।  
 यथा युगक्षये घोरे चन्द्रमाः पञ्चभिर्ग्रहैः ॥ ३८ ॥
 </details>
 
@@ -943,7 +943,7 @@ Exhibiting his prowess, the Rakshasa began to rout that vast force of the Pandav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिविन्ध्यस्ततो रक्षो बिभेद निशितैः शरैः।  
-सर्वपारशवैस्तूर्णैरकुण्ठाग्रैर्महाबलः ॥ ३९ ॥
+सर्व-पार-शवैस्तूर्णैरकुण्ठाग्रैर्महा-बलः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1024,7 +1024,7 @@ Then the mighty Prativindhya quickly pierced the Rakshasa with whetted shafts, s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते भ्रातरः पञ्च राक्षसेन्द्रं महाहवे।  
-विव्यधुर्निशितैर्बाणैस्तपनीयविभूषितैः ॥ ४२ ॥
+विव्यधुर्निशितैर् बाणैस् तपनीय-विभूषितैः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1121,7 +1121,7 @@ Pierced with those terrible shafts resembling angry snakes, Alamvusha, O king, b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकैकं पञ्चभिर्बाणैराजघान स्मयन्निव ।  
+एकैकं पञ्चभिर् बाणैर् आजघान स्मयन्निव ।  
 अलम्बुषो रथोपस्थे नृत्यन्निव महारथः ॥ ४६ ॥
 </details>
 

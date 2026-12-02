@@ -75,7 +75,7 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मवर्चसहीनस्य स्वाध्यायोपरतस्य च ।  
+ब्रह्मवर्चस्-अहीनस्य स्वाध्यायोपरतस्य च ।  
 गोत्रमात्रविदो राजा निवासं समपृच्छत ॥ ३ ॥
 </details>
 
@@ -137,7 +137,7 @@ _राक्षसराज बोले—_ भद्र! तुम्हा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मध्यदेशप्रसूतोऽहं वासो मे शबरालये।  
+मध्य-देश-प्रसूतो ऽहं वासो मे शबरालये।  
 शूद्रा पुनर्भूर्भार्या मे सत्यमेतद् ब्रवीमि ते ॥ ५ ॥
 </details>
 
@@ -251,7 +251,7 @@ On this day of the month of Kartika, a thousand Brahmanas of the foremost order 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सहस्रं विप्राणां विदुषां समलंकृतम्।  
-स्नातानामनुसम्प्राप्तं सुमहत् क्षौमवाससाम् ॥ ११ ॥
+स्नातानाम् अनुसम्प्राप्तं सुमहत् क्षौमवाससाम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -307,7 +307,7 @@ The Rakshasa king Virupaksha, O monarch, received the guests, as they came, duly
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बृस्यस्तेषां तु संन्यस्ता राक्षसेन्द्रस्य शासनात्।  
-भूमौ वरकुशाः स्तीर्णाः प्रेष्यैर्भरतसत्तम ॥ १३ ॥
+भूमौ वरकुशाः स्तीर्णाः प्रेष्यैर् भरत-सत्तम ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -353,7 +353,7 @@ The Rakshasa chief once more worshipped his guests, as provided by the ordinance
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विश्वेदेवाः सपितरः साग्नयश्चोपकल्पिताः ।  
+विश्वेदेवाः सपितरः साग्नयश् चोपकल्पिताः ।  
 विलिप्ताः पुष्पवन्तश्च सुप्रचाराः सुपूजिताः।  
 व्यराजन्त महाराज नक्षत्रपतयो यथा ॥ १५ ॥
 </details>
@@ -392,7 +392,7 @@ Some amongst them were selected for representing the Viswedevas, the Pitris, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो जाम्बूनदीः पात्रीर्वज्राङ्का विमलाः शुभाः।  
-वरान्नपूर्णा विप्रेभ्यः प्रादान्मधुघृतप्लुताः ॥ १६ ॥
+वरान्नपूर्णा विप्रेभ्यः प्रादान् मधु-घृत-प्लुताः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -524,7 +524,7 @@ Indeed, O Bharata, throwing a heap of wealth of many kinds for giving it away as
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तवचने तस्मिन् राक्षसेन्द्रे महात्मनि।  
-यथेष्टं तानि रत्नानि जगृहुर्ब्राह्मणर्षभाः ॥ २३ ॥
+यथेष्टं तानि रत्नानि जगृहुर् ब्राह्मणर्षभाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -633,7 +633,7 @@ Carrying the burthen with difficulty, he reached that same banian (under which h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तमध्यगाद् राजन् राजधर्मा खगोत्तमः।  
-स्वागतेनाभिनन्दंश्च गौतमं मित्रवत्सलः ॥ २९ ॥
+स्वागतेनाभिनन्दंश् च गौतमं मित्रवत्सलः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -714,7 +714,7 @@ I have no food by which to support life on my way. What should I do for supporti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किं कृत्वा धारयेयं वै प्राणानित्यभ्यचिन्तयत्।  
+किं कृत्वा धारयेयं वै प्राणानित्यभ्य चिन्तयत्।  
 ततः स पथि भोक्तव्यं प्रेक्षमाणो न किंचन ॥ ३३ ॥  
 कृतघ्नः पुरुषव्याघ्र मनसेदमचिन्तयत् ।  
 अयं बकपतिः पार्श्वे मांसराशिः स्थितो महान् ॥ ३४ ॥  

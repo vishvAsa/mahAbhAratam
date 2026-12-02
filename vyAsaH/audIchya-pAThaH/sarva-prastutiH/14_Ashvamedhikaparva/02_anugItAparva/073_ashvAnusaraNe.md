@@ -54,7 +54,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृत्वा स पशुबन्धांश्च दीक्षितः पाण्डुनन्दनः।  
-धर्मराजो महातेजाः सहर्त्विग्भिर्व्यरोचत ॥ २ ॥
+धर्मराजो महातेजाः सहर्त्विग्भिर् व्यरोचत ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -249,7 +249,7 @@ All Hastinapore, O king, with very children, came out at that spot from desire o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामन्योन्यसम्मर्दादूष्मेव समजायत ।  
+तेषामन्योन्य-सम्मर्दाद् ऊष्मेव समजायत ।  
 दिदृक्षूणां हयं तं च तं चैव हयसारिणम् ॥ १० ॥
 </details>
 
@@ -615,7 +615,7 @@ Many Brahmanas also, O king, all well-conversant with the Vedas, and many Kshatr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं वृत्तानि युद्धानि तत्र तत्र महीपते।  
-अर्जुनस्य महीपालैर्नानादेशसमागतैः ॥ २७ ॥
+अर्जुनस्य मही-पालैर् नानादेश-समागतैः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

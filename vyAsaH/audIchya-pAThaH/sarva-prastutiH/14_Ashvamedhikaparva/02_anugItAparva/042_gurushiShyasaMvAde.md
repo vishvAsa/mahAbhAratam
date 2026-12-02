@@ -228,7 +228,7 @@ Caused by the production of cupidity, not different from one another, without re
 
 प्राणापानावुदानश्च समानो व्यान एव च ॥ ८ ॥  
 अन्तरात्मनि चाप्येते नियताः पञ्च वायवः।  
-वाङ्मनोबुद्धिभिः सार्द्धमिदमष्टात्मकं जगत् ॥ ९ ॥
+वाङ्मनोबुद्धिभिः सार्द्धम् इदम् अष्टात्मकं जगत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -270,7 +270,7 @@ He whose skin, nose, ear, eyes, tongue, and speech are restrained, whose mind is
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वग्घ्राणश्रोत्रचक्षूंषि रसना वाक् च संयताः।  
+त्वग्-घ्राण-श्रोत्र-चक्षूंषि रसना वाक् च संयताः।  
 विशुद्धं च मनो यस्य बुद्धिश्चाव्यभिचारिणी ॥ १० ॥  
 अष्टौ यस्याग्नयो ह्येते न दहने मनः सदा।  
 स तद् ब्रह्म शुभं याति तस्माद् भूयो न विद्यते॥११॥
@@ -367,7 +367,7 @@ These constitute the group of organs, with mind numbering as the eleventh. One s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बुद्धीन्द्रियाणि पञ्चाहुः पञ्च कर्मेन्द्रियाणि च।  
-श्रोत्रादीन्यपि पञ्चाहुर्बुद्धियुक्तानि तत्त्वतः ॥ १५ ॥  
+श्रोत्रादीन्यपि पञ्चाहुर्-बुद्धि-युक्तानि तत्त्वतः ॥ १५ ॥  
 अविशेषाणि चान्यानि कर्मयुक्तानि यानि तु।  
 उभयत्र मनो ज्ञेयं बुद्धिस्तु द्वादशी भवेत् ॥ १६ ॥
 </details>
@@ -400,7 +400,7 @@ The rest, however, that are connected with action, are without distinction. The 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्तानीन्द्रियाण्येतान्येकादश यथाक्रमम् ।  
+इत्युक्तानीन्द्रियाण्येतान्य् एकादश यथाक्रमम् ।  
 मन्यन्ते कृतमित्येवं विदित्वा तानि पण्डिताः ॥ १७ ॥
 </details>
 
@@ -426,7 +426,7 @@ The rest, however, that are connected with action, are without distinction. The 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः परं प्रवक्ष्यामि सर्वं विविधमिन्द्रियम्।  
-आकाशं प्रथमं भूतं श्रोत्रमध्यात्ममुच्यते ॥ १८ ॥  
+आकाशं प्रथमं भूतं श्रोत्र-मध्यात्ममुच्यते ॥ १८ ॥  
 अधिभूतं तथा शब्दो दिशस्तत्राधिदैवतम्।
 </details>
 
@@ -491,8 +491,8 @@ As connected with the soul, it is known as the skin.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तृतीयं ज्योतिरित्याहुश्चक्षुरध्यात्ममुच्यते ॥ २० ॥  
-अधिभूतं ततो रूपं सूर्यस्तत्राधिदैवतम्।
+तृतीयं ज्योतिर् इत्याहुश्चक्षुर् अध्यात्ममुच्यते ॥ २० ॥  
+अधिभूतं ततो रूपं सूर्य-स्तत्राधिदैवतम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -553,7 +553,7 @@ As connected with the soul, it is said to be the tongue. As connected with objec
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पृथिवी पञ्चमं भूतं घ्राणश्चाध्यात्ममुच्यते ॥ २२ ॥  
+पृथिवी पञ्चमं भूतं घ्राणश् चाध्यात्मम् उच्यते ॥ २२ ॥  
 अधिभूतं तथा गन्धो वायुस्तत्राधिदैवतम्।
 </details>
 
@@ -614,8 +614,8 @@ As connected with objects, it is scent; and the presiding deity there is the win
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः परं प्रवक्ष्यामि सर्वं विविधमिन्द्रियम्।  
-पादावध्यात्ममित्याहुर्ब्राह्मणास्तत्त्वदर्शिनः ॥ २४ ॥  
-अधिभूतं तु गन्तव्यं विष्णुस्तत्राधिदैवतम्।
+पादावध्यात्ममित्याहुर्ब्राह्मणास् तत्त्व-दर्शिनः ॥ २४ ॥  
+अधिभूतं तु गन्तव्यं विष्णुस् तत्राधिदैवतम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,7 +652,7 @@ Thus has the manner been declared of how the five entities are divided into sets
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवाग्गतिरपानश्च पायुरध्यात्ममुच्यते ॥ २५ ॥  
-अधिभूतं विसर्गश्च मित्रस्तत्राधिदैवतम् ।
+अधिभूतं विसर्गश्च मित्रस् तत्राधिदैवतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -682,7 +682,7 @@ The Apana wind, whose motion is downward, as connected with the soul, is called 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजनः सर्वभूतानामुपस्थोऽध्यात्ममुच्यते ॥ २६ ॥  
+प्रजनः सर्व-भूतानाम् उपस्थो ऽध्यात्ममुच्यते ॥ २६ ॥  
 अधिभूतं तथा शुक्रं दैवतं च प्रजापतिः।
 </details>
 
@@ -713,8 +713,8 @@ As connected with objects, it is the vital seed; and the presiding deity is Praj
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्तावध्यात्ममित्याहुरध्यात्मविदुषो जनाः ॥ २७ ॥  
-अधिभूतं च कर्माणि शक्रस्तत्राधिदैवतम्।
+हस्तावध्यात्ममित्याहुरध्यात्म-विदुषो जनाः ॥ २७ ॥  
+अधिभूतं च कर्माणि शक्रस् तत्राधिदैवतम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -740,7 +740,7 @@ As connected with objects, it is the vital seed; and the presiding deity is Praj
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैश्वदेवी ततः पूर्वा वागध्यात्ममिहोच्यते ॥ २८ ॥  
-वक्तव्यमधिभूतं च वह्निस्तत्राधिदैवतम् ।
+वक्तव्यमधिभूतं च वह्निस् तत्राधिदैवतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -771,7 +771,7 @@ The two hands are mentioned as connected with the soul by persons conversant wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अध्यात्मं मन इत्याहुः पञ्चभूतात्मचारकम् ॥ २९ ॥  
-अधिभूतं च संकल्पश्चन्द्रमाश्चाधिदैवतम् ।
+अधिभूतं च संकल्पश् चन्द्रमाश् चाधिदैवतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -801,8 +801,8 @@ As connected with objects, it is actions; and the presiding deity there is Indra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहंकारस्तथाध्यात्मं सर्वसंसारकारकम् ॥ ३० ॥  
-अभिमानोऽधिभूतं च रुद्रस्तत्राधिदैवतम् ।
+अहं-कारस् तथाध्यात्मं सर्वसंसारकारकम् ॥ ३० ॥  
+अभिमानोऽधिभूतं च रुद्रस् तत्राधिदैवतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -859,8 +859,8 @@ As connected with objects, it is consciousness of self; and the presiding deity 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रीणि स्थानानि भूतानां चतुर्थं नोपपद्यते ॥ ३२ ॥  
-स्थलमापस्तथाऽऽकाशं जन्म चापि चतुर्विधम्।  
-अण्डजोद्भिज्जसंस्वेदजरायुजमथापि च ॥ ३३ ॥  
+स्थलम् आपस्तथाऽऽकाशं जन्म चापि चतुर्विधम्।  
+अण्ड-जोद्भिज्ज-संस्वेद-जरा-युजम् अथापि च ॥ ३३ ॥  
 चतुर्धा जन्म इत्येतद् भूतग्रामस्य लक्ष्यते।
 </details>
 
@@ -929,7 +929,7 @@ Those living creatures that take birth after the lapse of some time, bursting th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वेदजाः कृमयः प्रोक्ता जन्तवश्च यथाक्रमम् ॥ ३५ ॥  
-जन्म द्वितीयमित्येतज्जघन्यतरमुच्यते ।
+जन्म द्वितीयम् इत्य् एतज् जघन्यतरम् उच्यते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1166,7 +1166,7 @@ Know also that such a man becomes freed too from all his sins.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथावदध्यात्मविधिरेष वः कीर्तितो मया ॥ ४१ ॥  
+यथावद् अध्यात्म-विधिर् एष वः कीर्तितो मया ॥ ४१ ॥  
 ज्ञानमस्य हि धर्मज्ञाः प्राप्तं ज्ञानवतामिह।
 </details>
 
@@ -1197,7 +1197,7 @@ I have thus declared to you duly the doctrine of Adhyatma.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणीन्द्रियार्थाश्च महाभूतानि पञ्च च।  
+इन्द्रियाणीन्द्रियार्थाश् च महाभूतानि पञ्च च।  
 सर्वाण्येतानि संधाय मनसा सम्प्रधारयेत् ॥ ४२ ॥
 </details>
 
@@ -1235,7 +1235,7 @@ Ye Rishis conversant with all duties, a knowledge of this is acquired by those w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षीणे मनसि सर्वस्मिन् न जन्मसुखमिष्यते।  
-ज्ञानसम्पन्नसत्त्वानां तत् सुखं विदुषां मतम् ॥ ४३ ॥
+ज्ञान-सम्पन्न-सत्त्वानां तत् सुखं विदुषां मतम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1289,7 +1289,7 @@ Uniting all these together, viz., the senses, the objects of the senses, and the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणागुणमनासङ्गमेकचर्यमनन्तरम् ।  
+गुणागुणमनासङ्गम् एक-चर्यम् अनन्तरम् ।  
 एतद् ब्रह्ममयं वृत्तमाहुरेकपदं सुखम् ॥ ४५ ॥
 </details>
 
@@ -1371,7 +1371,7 @@ I shall after this, tell thee of renunciation with respect to all entities by me
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियाणां निरोधेन सर्वेषां विषयैषिणाम्।  
-मुनेर्जनपदत्यागादध्यात्माग्निः समिध्यते ॥ ४८ ॥
+मुनेर् जन-पद-त्यागाद् अध्यात्माग्निः समिध्यते ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1463,7 +1463,7 @@ As a fire, fed with fuel, becomes bright in consequence of the blazing flames it
 
 अग्नी रूपं पयः स्रोतो वायुः स्पर्शनमेव च।  
 मही पङ्कधरं घोरमाकाशश्रवणं तथा ॥ ५१ ॥  
-रोगशोकसमाविष्टं पञ्चस्रोतःसमावृतम्  
+रोगशोकसमाविष्टं पञ्च-स्रोतः-समावृतम्  
 पञ्चभूतसमायुक्तं नवद्वारं द्विदैवतम् ॥ ५२ ॥  
 रजस्वलमथादृश्यं त्रिगुणं च त्रिधातुकम्।  
 संसर्गाभिरतं मूढं शरीरमिति धारणा ॥ ५३ ॥
@@ -1568,7 +1568,7 @@ It is settled that the body has fire for colour, water for blood and other liqui
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामं क्रोधं भयं लोभमभिद्रोहमथानृतम्।  
+कामं क्रोधं भयं लोभम् अभिद्रोहम् अथानृतम्।  
 इन्द्रियाणां निरोधेन सदा त्यजति दुस्त्यजान् ॥ ५६ ॥
 </details>
 
@@ -1631,9 +1631,9 @@ Crossing the river, that has the five senses for its steep banks, the mental inc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चेन्द्रियमहाकूलां मनोवेगमहोदकाम् ।  
+पञ्चेन्द्रिय-महाकूलां मनोवेगमहोदकाम् ।  
 नदीं मोहह्रदां तीर्त्वा कामक्रोधावुभौ जयेत् ॥ ५८ ॥  
-स सर्वदोषनिर्मुक्तस्ततः पश्यति तत्परम्।
+स सर्व-दोष-निर्मुक्तस् ततः पश्यति तत्परम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1666,8 +1666,8 @@ Crossing the river, that has the five senses for its steep banks, the mental inc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनो मनसि संधाय पश्यन्नात्मानमात्मनि ॥ ५९ ॥  
-सर्ववित् सर्वभूतेषु विन्दत्यात्मानमात्मनि ।
+मनो मनसि संधाय पश्यन्न् आत्मानम् आत्मनि ॥ ५९ ॥  
+सर्ववित् सर्वभूतेषु विन्दत्य् आत्मानम् आत्मनि ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1697,7 +1697,7 @@ Crossing the river, that has the five senses for its steep banks, the mental inc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकधा बहुधा चैव विकुर्वाणस्ततस्ततः ॥ ६० ॥  
+एकधा बहुधा चैव विकुर्वाणस्ततस्-ततः ॥ ६० ॥  
 ध्रुवं पश्यति रूपाणि दीपाद् दीपशतं यथा।
 </details>
 

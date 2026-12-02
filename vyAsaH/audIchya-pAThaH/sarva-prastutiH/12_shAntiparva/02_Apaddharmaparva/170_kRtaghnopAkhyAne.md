@@ -113,7 +113,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भगीरथरथाक्रान्तदेशान् गङ्गानिषेवितान् ।  
+भगीरथरथा-क्रान्त-देशान् गङ्गानिषेवितान् ।  
 ये चरन्ति महामीनास्तांश्च तस्यान्वकल्पयत् ॥ ४ ॥
 </details>
 
@@ -164,7 +164,7 @@ Indeed, the son of Kasyapa offered, for the acceptance of his guest Gautama a bl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भुक्तवन्तं च तं विप्रं प्रीतात्मानं महातपाः।  
-क्लमापनयनार्थं स पक्षाभ्यामभ्यवीजयत् ॥ ६ ॥
+क्लमापनयनार्थं स पक्षाभ्याम् अभ्यवीजयत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -188,7 +188,7 @@ Seeing his guest seated at his case, he asked him about his pedigree. The man an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो विश्रान्तमासीनं गोत्रप्रश्नमपृच्छत ।  
+ततो विश्रान्तमासीनं गोत्र-प्रश्नम् अपृच्छत ।  
 सोऽब्रवीद् गौतमोऽस्मीति ब्रह्म नान्यदुदाहरत् ॥ ७ ॥
 </details>
 
@@ -314,7 +314,7 @@ Thou shalt succeed, O foremost of Brahmanas, and shalt return home with properly
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्विधा ह्यर्थसिद्धिर्बृहस्पतिमतं यथा ।  
+चतुर्विधा ह्यर्थ-सिद्धिर् बृहस्पतिमतं यथा ।  
 पारम्पर्यं तथा दैवं काम्यं मैत्रमिति प्रभो ॥ १२ ॥
 </details>
 
@@ -394,7 +394,7 @@ At the distance of about three Yojanas from this place, there is a mighty king o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं गच्छ द्विजमुख्य त्वं स मद्वाक्यप्रचोदितः।  
-कामानभीप्सितांस्तुभ्यं दाता नास्त्यत्र संशयः ॥ १६ ॥
+कामान् अभीप्सितांस् तुभ्यं दाता नास्त्यत्र संशयः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -235,7 +235,7 @@ Hear, however, O best of regenerate ones, who are the distinguished ones among u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः।  
-नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ॥ ९ ॥
+नाना-शस्त्र-प्रहरणाः सर्वे युद्धविशारदाः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -608,7 +608,7 @@ Sanjaya continued,---'Thus addressed by Gudakesa, O Bharata, Hrishikesa, placing
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः।  
+योत्स्यमानान-वेक्षे ऽहं य एतेऽत्र समागताः।  
 धार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः ॥ २३ ॥
 </details>
 
@@ -640,7 +640,7 @@ Sanjaya continued,---'Thus addressed by Gudakesa, O Bharata, Hrishikesa, placing
 
 एवमुक्तो हृषीकेशो गुडाकेशेन भारत।  
 सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ॥ २४ ॥  
-भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्।  
+भीष्मद्रोण-प्रमुखतः सर्वेषां च महीक्षिताम्।  
 उवाच पार्थ पश्यैतान् समवेतान् कुरूनिति ॥ २५ ॥
 </details>
 
@@ -1009,8 +1009,8 @@ How, O Madhava can we be happy by killing our own kinsmen?
 
 यद्यप्येते न पश्यन्ति लोभोपहतचेतसः।  
 कुलक्षयकृतं दोषं मित्रद्रोहे च पातकम् ॥ ३८ ॥  
-कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम्।  
-कुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥ ३९ ॥
+कथं न ज्ञेयमस्माभिः पापाद् अस्मान् निवर्तितुम्।  
+कुलक्षयकृतं दोषं प्रपश्यद्भिर् जनार्दन ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1052,7 +1052,7 @@ Even if these, with judgments perverted by avarice, do not see the evil that ari
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः।  
-धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥ ४० ॥
+धर्मे नष्टे कुलं कृत्स्नम् अधर्मो ऽभिभवत्य् उत ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1109,7 +1109,7 @@ And the women becoming corrupt, an intermingling of castes happeneth, O descenda
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संकरो नरकायैव कुलघ्नानां कुलस्य च।  
-पतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ॥ ४२ ॥
+पतन्ति पितरो ह्येषां लुप्त-पिण्डोदक-क्रियाः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1208,7 +1208,7 @@ Alas, we have resolved to perpetrate a great sin, for we are ready to slay our o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।  
+यदि माम-प्रतीकारमशस्त्रं शस्त्रपाणयः ।  
 धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥ ४६ ॥
 </details>
 

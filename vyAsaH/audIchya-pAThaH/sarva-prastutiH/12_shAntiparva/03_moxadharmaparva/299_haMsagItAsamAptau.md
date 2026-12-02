@@ -62,7 +62,7 @@ _युधिष्ठिरने पूछा—_ पितामह! सं�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र ते वर्तयिष्येऽहमितिहासं पुरातनम्।  
+अत्र ते वर्तयिष्ये ऽहमितिहासं पुरातनम्।  
 साध्यानामिह संवादं हंसस्य च युधिष्ठिर ॥ २ ॥
 </details>
 
@@ -112,7 +112,7 @@ What is that which being accomplished is never destroyed?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शकुने वयं स्म देवा वै साध्यास्त्वामनुयुङ्क्ष्महे।  
+शकुने वयं स्म देवा वै साध्यास् त्वाम् अनुयुङ्क्ष्महे।  
 पृच्छामस्त्वां मोक्षधर्मं भवांश्च किल मोक्षवित् ॥ ४ ॥
 </details>
 
@@ -280,7 +280,7 @@ Heedless in respect of one's senses of knowledge and of action, one that is not 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परश्चेदेनमतिवादबाणै-  
+परश् चेद् एनम् अतिवाद-बाणै-  
 र्भृशं विध्येच्छम एवेह कार्यः।  
 संरोष्यमाणः प्रतिहृष्यते यः  
 स आदत्ते सुकृतं वै परस्य ॥ १० ॥
@@ -315,7 +315,7 @@ On the other hand, his merits and penances increase.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षेपायमाणमभिषङ्गव्यलीकं  
+क्षेपायमाणम् अभिषङ्ग-व्यलीकं  
 निगृह्णाति ज्वलितं यश्च मन्युम्।  
 अदुष्टचेता मुदितोऽनसूयुः  
 स आदत्ते सुकृतं वै परेषाम् ॥ ११ ॥
@@ -348,7 +348,7 @@ On the other hand, his merits and penances increase.
 आक्रुश्यमानो न वदामि किंचित्  
 क्षमाम्यहं ताड्यमानश्च नित्यम् ।  
 श्रेष्ठं ह्येतद् यत्क्षमामाहुरार्याः  
-सत्यं तथैवार्जवमानृशंस्यम् ॥ १२ ॥
+सत्यं तथैवार्जव-मानृशंस्यम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,7 +406,7 @@ When one becomes desirous of dwelling in heaven, one casts off one's spouses and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाचो वेगं मनसः क्रोधवेगं  
-विधित्सावेगमुदरोपस्थवेगम् ।  
+विधित्सावेगमुदरोपस्थ-वेगम् ।  
 एतान् वेगान् यो विषहेदुदीर्णां-  
 स्तं मन्येऽहं ब्राह्मणं वै मुनिं च ॥ १४ ॥
 </details>
@@ -437,7 +437,7 @@ That man (on the other hand) who, with understanding attached to the objects of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अक्रोधनः क्रुध्यतां वै विशिष्ट-  
-स्तथा तितिक्षुरतितिक्षोर्विशिष्टः ।  
+स्तथा तितिक्षुर् अतितिक्षोर् विशिष्टः ।  
 अमानुषान्मानुषो वै विशिष्ट-  
 स्तथाज्ञानाज्ज्ञानविद् वै विशिष्टः ॥ १५ ॥
 </details>
@@ -524,7 +524,7 @@ That man (on the other hand) who, with understanding attached to the objects of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सदाहमार्यान्निभृतोऽप्युपासे  
+सद्-आहमार्यान्निभृतोऽप्युपासे  
 न मे विधित्सोत्सहते न रोषः।  
 न वाप्यहं लिप्समानः परैमि  
 न चैव किंचिद् विषयेण यामि ॥ १९ ॥
@@ -634,7 +634,7 @@ It is the mind that at first inclines the Soul to Yoga. The latter then merges t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तथा वक्तुमिच्छन्ति कल्याणान् पुरुषे गुणान्।  
-यथैषां वक्तुमिच्छन्ति नैर्गुण्यमनुयुञ्जकाः ॥ २३ ॥
+यथैषां वक्तुमिच्छन्ति नैर्गुण्यम् अनुयुञ्जकाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -732,7 +732,7 @@ Engaged amid the objects of the senses, one who regards such engagement to be on
 
 यत् क्रोधनो यजति यद् ददाति  
 यद् वा तपस्तप्यति यज्जुहोति।  
-वैवस्वतस्तद्धरतेऽस्य सर्वं  
+वैवस्वतस् तद् धरते ऽस्य सर्वं  
 मोघः श्रमो भवति हि क्रोधनस्य ॥ २७ ॥
 </details>
 
@@ -754,7 +754,7 @@ Engaged amid the objects of the senses, one who regards such engagement to be on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चत्वारि यस्य द्वाराणि सुगुप्तान्यमरोत्तमाः।  
+चत्वारि यस्य द्वाराणि सुगुप्तान्य-मरोत्तमाः।  
 उपस्थमुदरं हस्तौ वाक् चतुर्थी स धर्मवित् ॥ २८ ॥
 </details>
 
@@ -780,9 +780,9 @@ The soul of the wise man attains, through its righteous acts, to a state of high
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यं दमं ह्यार्जवमानृशंस्यं  
-धृतिं तितिक्षामतिसेवमानः ।  
-स्वाध्यायनित्योऽस्पृहयन् परेषा-  
-मेकान्तशील्यूर्ध्वगतिर्भवेत् सः ॥ २९ ॥
+धृतिं तितिक्षा-मति-सेवमानः ।  
+स्वाध्याय-नित्यो ऽस्पृहयन् परेषा-  
+मेकान्त-शील्यूर्ध्वगतिर् भवेत् सः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -810,7 +810,7 @@ Like one afflicted with congenital blindness and, therefore, incapable of seeing
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वांश्चैनाननुचरन् वत्सवच्चतुरः स्तनान् ।  
+सर्वांश् चैनान् अनुचरन् वत्सवच्चतुरः स्तनान् ।  
 न पावनतमं किंचित् सत्यादध्यगमं क्वचित् ॥ ३० ॥
 </details>
 
@@ -1196,7 +1196,7 @@ _साध्योंने पूछा—_ हंस! ब्राह्म�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वाध्याय एषां देवत्वं व्रतं साधुत्वमुच्यते।  
-असाधुत्वं परीवादो मृत्युर्मानुष्यमुच्यते ॥ ४४ ॥
+असाधुत्वं परीवादो मृत्युर् मानुष्यमुच्यते ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

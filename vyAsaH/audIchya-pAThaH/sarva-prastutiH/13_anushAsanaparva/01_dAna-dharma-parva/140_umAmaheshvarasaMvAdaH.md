@@ -102,7 +102,7 @@ _नारदजीने कहा—_ भगवन्! जहाँ सिद�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहव्याघ्रगजप्रख्यैः सर्वजातिसमन्वितैः ।  
+सिंह-व्याघ्र-गज-प्रख्यैः सर्वजातिसमन्वितैः ।  
 क्रोष्टुकद्वीपिवदनैर्ऋक्षर्षभमुखैस्तथा ॥ ५ ॥
 </details>
 
@@ -127,7 +127,7 @@ There the great god sat, filled with joy, and surrounded by hundreds of ghostly 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उलूकवदनैर्भीमैर्वृकश्येनमुखैस्तथा ।  
+उलूकवदनैर्भीमैर् वृकश्येनमुखैस् तथा ।  
 नानावर्णैर्मृगमुखैः सर्वजातिसमन्वितैः ॥ ६ ॥
 </details>
 
@@ -152,12 +152,12 @@ Some of them were ugly and awkward, some were of very handsome features, and som
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किंनरैर्यक्षगन्धर्वै रक्षोभूतगणैस्तथा ।  
-दिव्यपुष्पसमाकीर्णं दिव्यज्वालासमाकुलम् ॥ ७ ॥  
-दिव्यचन्दनसंयुक्तं दिव्यधूपेन धूपितम् ।  
+किं-नरैर् यक्ष-गन्धर्वै रक्षोभूतगणैस्तथा ।  
+दिव्य-पुष्प-समाकीर्णं दिव्यज्वालासमाकुलम् ॥ ७ ॥  
+दिव्य-चन्दन-संयुक्तं दिव्यधूपेन धूपितम् ।  
 तत् सदो वृषभाङ्कस्य दिव्यवादित्रनादितम् ॥ ८ ॥  
 मृदङ्गपणवोद्‌घुष्टं शङ्खभेरीनिनादितम् ।  
-नृत्यद्भिर्भूतसंघैश्च बर्हिणैश्च समन्ततः ॥ ९ ॥
+नृत्यद्भिर् भूत-संघैश् च बर्हिणैश्च समन्ततः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -198,7 +198,7 @@ And it echoed with the sounds of celestial instruments. Indeed, it resounded wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रनृत्ताप्सरसं दिव्यं देवर्षिगणसेवितम् ।  
-दृष्टिकान्तमनिर्देश्यं दिव्यमद्‌भुतदर्शनम् ॥ १० ॥
+दृष्टिकान्त-मनिर्देश्यं दिव्यमद्‌भुतदर्शनम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -223,7 +223,7 @@ Forming as it did the resort of the celestial Rishis, the Apsaras danced there i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स गिरिस्तपसा तस्य गिरिशस्य व्यरोचत।  
-स्वाध्यायपरमैर्विप्रैर्ब्रह्मघोषो निनादितः ॥ ११ ॥
+स्वाध्याय-परमैर् विप्रैर् ब्रह्म-घोषो निनादितः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -243,7 +243,7 @@ Forming as it did the resort of the celestial Rishis, the Apsaras danced there i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षट्‌पदैरुपगीतैश्च माधवाप्रतिमो गिरिः ।  
-तन्महोत्सवसंकाशं भीमरूपधरं ततः ॥ १२ ॥  
+तन्-महोत्सवसंकाशं भीमरूपधरं ततः ॥ १२ ॥  
 दृष्ट्वा मुनिगणस्यासीत् परा प्रीतिर्जनार्दन।
 </details>
 
@@ -407,7 +407,7 @@ The high-souled Mahadeva sat, displayed in beauty, on one of the peaks that was 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याघ्रचर्माम्बरधरः सिंहचर्मोत्तरच्छदः ॥ १८ ॥  
+व्याघ्र-चर्माम्बर-धरः सिंह-चर्मोत्तरच्-छदः ॥ १८ ॥  
 व्यालयज्ञोपवीती च लोहिताङ्गदभूषणः ।  
 हरिश्मश्रुर्जटी भीमो भयकर्ता सुरद्विषाम् ॥ १९ ॥  
 अभयः सर्वभूतानां भक्तानां वृषभध्वजः।
@@ -445,7 +445,7 @@ His arms were decked with a pair of red Angadas, His beard was green. He had mat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा महर्षयः सर्वे शिरोभिरवनिं गताः ॥ २० ॥  
-(गीर्भिः परमशुद्धाभिस्तुष्टुवुश्च मनोहरम् ॥)  
+(गीर्भिः परम-शुद्धाभिस् तुष्टुवुश् च मनोहरम् ॥)  
 विमुक्ताः सर्वपापेभ्यः क्षान्ता विगतकल्मषाः।
 </details>
 
@@ -526,7 +526,7 @@ His arms were decked with a pair of red Angadas, His beard was green. He had mat
 
 तमभ्ययाच्छैलसुता भूतस्त्रीगणसंवृता ॥ २३ ॥  
 हरतुल्याम्बरधरा समानव्रतधारिणी ।  
-बिभ्रती कलशं रौक्मं सर्वतीर्थजलोद्भवम् ॥ २४ ॥
+बिभ्रती कलशं रौक्मं सर्व-तीर्थ-जलोद्भवम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -677,7 +677,7 @@ Within the twinkling of the eye. O slayer of Madhu, everything there became exce
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तृतीयं चास्य सम्भूतं नेत्रमादित्यसंनिभम्।  
+तृतीयं चास्य सम्भूतं नेत्रम् आदित्य-संनिभम्।  
 युगान्तसदृशं दीप्तं येनासौ मथितो गिरिः ॥ ३० ॥
 </details>
 
@@ -702,7 +702,7 @@ Indeed, the abode of that great deity having the bovine bull for his device bega
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गिरिसुता दृष्ट्वा दीप्ताग्निसदृशेक्षणम्।  
+ततो गिरिसुता दृष्ट्वा दीप्ताग्नि-सदृशेक्षणम्।  
 हरं प्रणम्य शिरसा ददर्शायतलोचना ॥ ३१ ॥
 </details>
 
@@ -747,7 +747,7 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मृगयूथैर्द्रुतैर्भीतैर्हरपार्श्वमुपागतैः ।  
+मृग-यूथैर् द्रुतैर् भीतैर् हर-पार्श्वम् उपागतैः ।  
 शरणं चाप्यविन्दद्भिस्तत् सदः संकुलं बभौ ॥ ३३ ॥
 </details>
 
@@ -767,7 +767,7 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो नभस्पृशज्वालो विद्युल्लोलाग्निरुल्बणः ।  
+ततो नभस्पृशज्वालो विद्युल्लोलाग्निर् उल्बणः ।  
 द्वादशादित्यसदृशो युगान्ताग्निरिवापरः ॥ ३४ ॥
 </details>
 
@@ -827,8 +827,8 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उमां शर्वस्तदा दृष्ट्वा स्त्रीभावगतमार्दवाम्।  
-पितुर्दैन्यमनिच्छन्ती प्रीत्यापश्यत्‌ तदा गिरिम् ॥ ३७ ॥
+उमां शर्वस्तदा दृष्ट्वा स्त्री-भाव-गत-मार्दवाम्।  
+पितुर् दैन्यम् अनिच्छन्ती प्रीत्यापश्यत्‌ तदा गिरिम् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

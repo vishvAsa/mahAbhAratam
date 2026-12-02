@@ -56,7 +56,7 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मै स विधिवत् कृत्स्नं ब्रह्मास्त्रं सनिवर्तनम्।  
-प्रोवाचाखिलमव्यग्रं तपस्वी तत् तपस्विने ॥ २ ॥
+प्रोवाचाखिलम् अव्यग्रं तपस्वी तत् तपस्विने ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -86,7 +86,7 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदितास्त्रस्ततः कर्णो रममाणोऽऽश्रमे भृगोः।  
-चकार वै धनुर्वेदे यत्नमद्भुतविक्रमः ॥ ३ ॥
+चकार वै धनुर्वेदे यत्नम् अद्भुत-विक्रमः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -115,9 +115,9 @@ One day Rama of great intelligence, while roving with Karna in the vicinity or h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कदाचिद् रामस्तु चरन्नाश्रममन्तिकात्।  
+ततः कदाचिद् रामस्तु चरन्न् आश्रमम् अन्तिकात्।  
 कर्णेन सहितो धीमानुपवासेन कर्शितः ॥ ४ ॥  
-सुष्वाप जामदग्न्यस्तु विश्रम्भोत्पन्नसौहृदः ।  
+सुष्वाप जामदग्न्यस्तु विश्रम्भोत्पन्न-सौहृदः ।  
 कर्णस्योत्सङ्ग आधाय शिरः क्लान्तमना गुरुः ॥ ५ ॥
 </details>
 
@@ -149,8 +149,8 @@ From affection begotten by confidence, the tired son of Jamadagni placing his he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ कृमिः श्लेष्ममेदोमांसशोणितभोजनः ।  
-दारुणो दारुणस्पर्शः कर्णस्याभ्याशमागतः ॥ ६ ॥
+अथ कृमिः श्लेष्ममेदो-मांस-शोणित-भोजनः ।  
+दारुणो दारुणस्पर्शः कर्णस्याभ्याशम् आगतः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -245,7 +245,7 @@ Though his limb was bored through by that worm, O Bharata, the son of Surya, les
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदास्य रुधिरेणाङ्गं परिस्पृष्टं भृगूद्वहः।  
-तदाबुद्ध्यत तेजस्वी संत्रस्तश्चेदमब्रवीत् ॥ १० ॥
+तदाबुद्ध्यत तेजस्वी संत्रस्तश् चेदम् अब्रवीत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -321,7 +321,7 @@ When at last Karna's blood touched the body of Rama of great energy, the latter 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अष्टपादं तीक्ष्णदंष्ट्रं सूचीभिरिव संवृतम्।  
-रोमभिः संनिरुद्धाङ्गमलर्कं नाम नामतः ॥ १३ ॥
+रोमभिः संनिरुद्धाङ्ग-मलर्कं नाम नामतः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -357,7 +357,7 @@ Called by the name of Alarka, its limbs were then shrunk (with fear).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स दृष्टमात्रो रामेण कृमिः प्राणानवासृजत्।  
-तस्मिन्नेवासृजि क्लिन्नस्तदद्भुतमिवाभवत् ॥ १४ ॥
+तस्मिन्नेवासृजि क्लिन्नस् तद् अद्भुतमिवाभवत् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -445,7 +445,7 @@ Blessed be thou, I adore thee, thou hast done me good!'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमुवाच महाबाहुर्जामदग्न्यः प्रतापवान् ।  
+तमुवाच महा-बाहुर् जामदग्न्यः प्रतापवान् ।  
 कस्त्वं कस्माच्च नरकं प्रतिपन्नो ब्रवीहि तत् ॥ १८ ॥
 </details>
 
@@ -670,7 +670,7 @@ Thy patience is like that of a Kshatriya. Tell me the truth, without fear.' Thus
 तमुवाच ततः कर्णः शापाद् भीतः प्रसादयन्।  
 ब्रह्मक्षत्रान्तरे जातं सूतं मां विद्धि भार्गव ॥ २६ ॥  
 राधेयः कर्ण इति मां प्रवदन्ति जना भुवि।  
-प्रसादं कुरु मे ब्रह्मन्नस्त्रलुब्धस्य भार्गव ॥ २७ ॥
+प्रसादं कुरु मे ब्रह्मन्नस्त्र-लुब्धस्य भार्गव ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -131,7 +131,7 @@ _श्रीभगवान् बोले—_ हे निष्पाप! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते ।  
+न कर्मणाम् अनारम्भान् नैष्कर्म्यं पुरुषोऽश्नुते ।  
 न च संन्यसनादेव सिद्धिं समधिगच्छति ॥ ४ ॥
 </details>
 
@@ -399,7 +399,7 @@ Let this (Sacrifice) be to you (all) the dispenser of all objects cherished by y
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इष्टान् भोगान् हि वो देवा दास्यन्ते यज्ञभाविताः।  
-तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ १२ ॥
+तैर्दत्तान-प्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -467,9 +467,9 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्नाद् भवन्ति भूतानि पर्जन्यादन्नसम्भवः।  
+अन्नाद् भवन्ति भूतानि पर्जन्याद् अन्न-सम्भवः।  
 यज्ञाद् भवति पर्जन्यो यज्ञः कर्मसमुद्भवः ॥ १४ ॥  
-कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम्।  
+कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षर-समुद्भवम्।  
 तस्मात् सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् ॥ १५ ॥
 </details>
 
@@ -563,7 +563,7 @@ He who conformeth not to this wheel that is thus revolving, that man of sinful l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन।  
-न चास्य सर्वभूतेषु कश्चिदर्थव्यपाश्रयः ॥ १८ ॥
+न चास्य सर्वभूतेषु कश्चिद् अर्थ-व्यपाश्रयः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -685,7 +685,7 @@ By work alone, Janaka and others, attained the accomplishment of their objects. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किंचन।  
-नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ॥ २२ ॥
+नानवाप्तम् अवाप्तव्यं वर्त एव च कर्मणि ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -787,7 +787,7 @@ Because if at any time I do not, without sloth, engage in action, men would foll
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत।  
-कुर्याद् विद्वांस्तथासक्तश्चिकीर्षुर्लोकसंग्रहम् ॥ २५ ॥
+कुर्याद् विद्वांस् तथासक्तश्चिकीर्षुर् लोक-संग्रहम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,7 +904,7 @@ All works are, in every way, done by the qualities of nature. He, whose mind is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु ।  
+प्रकृतेर् गुण-सम्मूढाः सज्जन्ते गुणकर्मसु ।  
 तानकृत्स्नविदो मन्दान् कृत्स्नविन्न विचालयेत् ॥ २९ ॥
 </details>
 
@@ -966,7 +966,7 @@ Those who are deluded by the qualities of nature, become attached to the works d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।  
+मयि सर्वाणि कर्माणि संन्यस्याध्यात्म-चेतसा।  
 निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३० ॥
 </details>
 
@@ -1001,7 +1001,7 @@ Those men who always follow this opinion of mine with faith and without cavil at
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।  
-श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३१ ॥
+श्रद्धावन्तो ऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1026,7 +1026,7 @@ Those men who always follow this opinion of mine with faith and without cavil at
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।  
-सर्वज्ञानविमूढांस्तान् विद्धि नष्टानचेतसः ॥ ३२ ॥
+सर्व-ज्ञानविमूढांस्तान् विद्धि नष्टानचेतसः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1278,7 +1278,7 @@ It hath been said that the senses are superior (to the body which is inert). Sup
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते ।  
+इन्द्रियाणि मनो बुद्धिर् अस्याधिष्ठानम् उच्यते ।  
 एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम् ॥ ४० ॥
 </details>
 
@@ -1344,7 +1344,7 @@ Thus knowing that which is superior to knowledge and restraining (thy) self by s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः।  
+इन्द्रियाणि पराण्य् आहुरिन्द्रियेभ्यः परं मनः।  
 मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥ ४२ ॥
 </details>
 

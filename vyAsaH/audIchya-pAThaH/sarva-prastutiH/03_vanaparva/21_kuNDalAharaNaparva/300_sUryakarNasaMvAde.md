@@ -173,7 +173,7 @@ And, O mighty monarch, ascertaining this intention of the great chief of the cel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महार्हे शयने वीरं स्पर्द्ध्यास्तरणसंवृते।  
+महार्हे शयने वीरं स्पर्द्ध्यास्तरण-संवृते।  
 शयानमतिविश्वस्तं ब्रह्मण्यं सत्यवादिनम् ॥ ७ ॥
 </details>
 
@@ -407,7 +407,7 @@ Knowing thee to be such, the subduer himself of Paka will come to beg of thee th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुण्डलार्थे ब्रुवंस्तात कारणैर्बहुभिस्त्वया ।  
-अन्यैर्बहुविधैर्वित्तैः सन्निवार्यः पुनः पुनः ॥ १६ ॥
+अन्यैर् बहु-विधैर् वित्तैः सन्निवार्यः पुनः पुनः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -431,7 +431,7 @@ Even this, is for thy supreme good!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रत्नैः स्त्रीभिस्तथा गोभिर्धनैर्बहुविधैरपि ।  
+रत्नैः स्त्रीभिस्तथा गोभिर् धनैर् बहु-विधैर् अपि ।  
 निदर्शनैश्च बहुभिः कुण्डलेप्सुः पुरन्दरः ॥ १७ ॥
 </details>
 
@@ -736,7 +736,7 @@ Therefore, will I bestow upon Indra the ear-rings with my coat of mail! If the s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हितार्थं पाण्डुपुत्राणां कुण्डले मे प्रयाचितुम्।  
-तन्मे कीर्तिकरं लोके तस्याकीर्तिर्भविष्यति ॥ ३० ॥
+तन्मे कीर्तिकरं लोके तस्याकीर्तिर् भविष्यति ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -849,7 +849,7 @@ O lord of the worlds, O thou possessed of the wealth of effulgence, that fame is
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरुषस्य परे लोके कीर्तिरेव परायणम्।  
-इह लोके विशुद्धा च कीर्तिरायुर्विवर्द्धनी ॥ ३४ ॥
+इह लोके विशुद्धा च कीर्तिर् आयुर्विवर्द्धनी ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

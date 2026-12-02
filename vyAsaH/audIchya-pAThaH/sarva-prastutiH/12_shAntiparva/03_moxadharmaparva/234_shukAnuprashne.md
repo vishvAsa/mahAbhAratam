@@ -48,8 +48,8 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जातकर्मप्रभृत्यस्य कर्मणां दक्षिणावताम् ।  
-क्रिया स्यादासमावृत्तेराचार्ये वेदपारगे ॥ २ ॥
+जात-कर्म-प्रभृत्यस्य कर्मणां दक्षिणावताम् ।  
+क्रिया स्यादासमावृत्तेर् आचार्ये वेदपारगे ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -98,7 +98,7 @@ Having studied all the Vedas and having displayed a submissive behaviour towards
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आचार्येणाभ्यनुज्ञातश्चतुर्णामेकमाश्रमम् ।  
+आचार्येणाभ्यनुज्ञातश् चतुर्णाम् एकमाश्रमम् ।  
 आविमोक्षाच्छरीरस्य सोऽवतिष्ठेद् यथाविधि ॥ ४ ॥
 </details>
 
@@ -309,7 +309,7 @@ Indeed, a person enjoys endless regions of the righteous (in the next world) as 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गृहमावसतो ह्यस्य नान्यत् तीर्थं प्रतिग्रहात्।  
-देवर्षिपितृगुर्वर्थं वृद्धातुरबुभुक्षताम् ॥ १३ ॥
+देवर्षिपितृ-गुर्वर्थं वृद्धातुरबुभुक्षताम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -373,7 +373,7 @@ They that are good and wise deserve to have even the prince of steeds, called Uc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनुनीय यथाकामं सत्यसंधो महाव्रतः।  
-स्वैः प्राणैर्ब्राह्मणप्राणान् परित्राय दिवं गतः ॥ १६ ॥
+स्वैः प्राणैर् ब्राह्मण-प्राणान् परित्राय दिवं गतः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -448,7 +448,7 @@ Atri's royal son Indradamana, possessed of great intelligence, having given dive
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिबिरौशीनरोऽङ्गानि सुतं च प्रियमौरसम्।  
-ब्राह्मणार्थमुपाहृत्य नाकपृष्ठमितो गतः ॥ १९ ॥
+ब्राह्मणार्थम् उपाहृत्य नाकपृष्ठमितो गतः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -579,7 +579,7 @@ Amvarisha of great prowess, heaving given unto the Brahmanas eleven Arvudas of k
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सावित्री कुण्डले दिव्ये शरीरं जनमेजयः।  
-ब्राह्मणार्थे परित्यज्य जग्मतुर्लोकमुत्तमम् ॥ २४ ॥
+ब्राह्मणार्थे परित्यज्य जग्मतुर्लोकम् उत्तमम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -603,7 +603,7 @@ Savitri, by giving away her ear-rings, and king Janamejaya, by giving away his o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वरत्नं वृषादर्भिर्युवनाश्वः प्रियाः स्त्रियः।  
+सर्वरत्नं वृषादर्भिर् युवनाश्वः प्रियाः स्त्रियः।  
 रम्यमावसथं चैव दत्त्वा स्वर्लोकमास्थितः ॥ २५ ॥
 </details>
 
@@ -931,7 +931,7 @@ King Prasenajit, of great energy, by giving away a hundred thousand kine with ca
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां प्रतिष्ठिता कीर्तिर्यावत् स्थास्यति मेदिनी।  
-दानयज्ञप्रजासर्गैरेते हि दिवमाप्नुवन् ॥ ३८ ॥
+दान-यज्ञ-प्रजासर्गैर् एते हि दिवमाप्नुवन् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

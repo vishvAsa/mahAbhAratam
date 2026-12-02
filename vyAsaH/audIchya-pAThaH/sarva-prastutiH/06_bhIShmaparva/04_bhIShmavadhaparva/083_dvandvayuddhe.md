@@ -127,7 +127,7 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गङ्गायाः सुरनद्या वै स्वादु भूत्वा यथोदकम्।  
-महोदधेर्गुणाभ्यासाल्लवणत्वं निगच्छति ॥ ५ ॥  
+महोदधेर् गुणाभ्यासाल्लवणत्वं निगच्छति ॥ ५ ॥  
 तथा तत् पौरुषं राजंस्तावकानां परंतप।  
 प्राप्य पाण्डुसुतान् वीरान् व्यर्थं भवति संयुगे ॥ ६ ॥
 </details>
@@ -181,7 +181,7 @@ Exerting themselves according to their might, and achieving the most difficult f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तवापराधात् सुमहान् सपुत्रस्य विशाम्पते।  
-पृथिव्याः प्रक्षयो घोरो यमराष्ट्रविवर्धनः ॥ ८ ॥
+पृथिव्याः प्रक्षयो घोरो यमराष्ट्र-विवर्धनः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -380,7 +380,7 @@ Iravat then, O monarch, with four shafts, despatched the four steeds of Anuvinda
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भल्लाभ्यां च सुतीक्ष्णाभ्यां धनुः केतुं च मारिष।  
-चिच्छेद समरे राजंस्तदद्भुतमिवाभवत् ॥ १७ ॥
+चिच्छेद समरे राजंस् तद् अद्भुतम् इवाभवत् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -431,7 +431,7 @@ Shot by them, those shafts of great impetuosity decked with gold, while coursing
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावेकस्थौ रणे वीरावावन्त्यौ रथिनां वरौ।  
-शरान् मुमुचतुस्तूर्णमिरावति महात्मनि ॥ १९ ॥
+शरान् मुमुचतुस्-तूर्णम् इरावति महात्मनि ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -640,7 +640,7 @@ The ruler of the Pragjyotishas was stationed on his prince of elephants like the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र देवाः सगन्धर्वा ऋषयश्च समागताः।  
-विशेषं न स्म विविदुर्हैडिम्बभगदत्तयोः ॥ २७ ॥
+विशेषं न स्म विविदुर्-हैडिम्बभगद्-अत्तयोः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -796,7 +796,7 @@ Then Ghatotkatcha, O king, in that dreadful battle, covered Bhagadatta with his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निहत्य तान् शरान् राजा राक्षसस्य धनुश्चुतान्।  
-भैमसेनिं रणे तूर्णं सर्वमर्मस्वताडयत् ॥ ३३ ॥
+भैमसेनिं रणे तूर्णं सर्वम् अर्म-स्वताडयत् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -968,7 +968,7 @@ O king, crushing as he treads the lotus-stalks (in a lake).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शक्तिं विनिहतां दृष्ट्‌वा हैडिम्बः प्राद्रवद् भयात्।  
-यथेन्द्रस्य रणात् पूर्वं नमुचिर्दैत्यसत्तमः ॥ ४० ॥
+यथेन्द्रस्य रणात् पूर्वं न मुचिर् दैत्य-सत्तमः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1198,7 +1198,7 @@ But that tiger among men, though thus covered by his sister's sons with innumera
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहदेवस्ततः क्रुद्धः शरमुद्‌गृह्य वीर्यवान्।  
-मद्रराजमभिप्रेक्ष्य प्रेषयामास भारत ॥ ५१ ॥
+मद्र-राजम् अभिप्रेक्ष्य प्रेषयामास भारत ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1299,7 +1299,7 @@ Thereupon that mighty car-warrior, deeply pierced and greatly pained, sat down. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्‌वा मद्रेश्वररथं धार्तराष्ट्राः पराङ्‌मुखम्।  
-सर्वे विमनसो भूत्वा नेदमस्तीत्यचिन्तयन् ॥ ५५ ॥
+सर्वे विमनसो भूत्वा नेदम् अस्तीत्य् अचिन्तयन् ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1355,7 +1355,7 @@ Then those mighty car-warriors, viz., the two sons of Madri, having vanquished i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिदुद्रुवतुर्हृष्टौ तव सैन्यं विशाम्पते।  
-यथा दैत्यचमूं राजन्निन्द्रोपेन्द्राविवामरौ ॥ ५७ ॥
+यथा दैत्यचमूं राजन्निन्द्रोपेन्द्रा-विवामरौ ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

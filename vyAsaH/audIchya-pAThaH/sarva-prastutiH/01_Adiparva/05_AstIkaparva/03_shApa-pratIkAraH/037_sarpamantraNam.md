@@ -168,7 +168,7 @@ Hearing that this curse hath been uttered in the presence of the Immutable, the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नूनं सर्वविनाशोऽयमस्माकं समुपागतः ।  
+नूनं सर्व-विनाशो ऽयमस्माकं समुपागतः ।  
 न ह्येतां सोऽव्ययो देवः शपन्तीं प्रत्यषेधयत् ॥ ६ ॥
 </details>
 
@@ -289,7 +289,7 @@ Therefore, let us consult today how we may secure the safety of the snakes.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथेत्युक्त्वा ततः सर्वे काद्रवेयाः समागताः।  
-समयं चक्रिरे तत्र मन्त्रबुद्धिविशारदाः ॥ १० ॥
+समयं चक्रिरे तत्र मन्त्र-बुद्धि-विशारदाः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ Let us not waste time. All of you are wise and discerning. We will consult toget
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स नः प्रक्ष्यति सर्वेषु कार्येष्वर्थविनिश्चयम्।  
+स नः प्रक्ष्यति सर्वेषु कार्येष्व् अर्थ-विनिश्चयम्।  
 तत्र बुद्धिं प्रदास्यामो यथा यज्ञो निवर्त्स्यति ॥ १३ ॥
 </details>
 
@@ -575,7 +575,7 @@ We will also bite all those who, acquainted with the rites of the snake-sacrific
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपरे त्वब्रुवन् नागाः समिद्धं जातवेदसम्।  
-वर्षैर्निर्वापयिष्यामो मेघा भूत्वा सविद्युतः ॥ २१ ॥
+वर्षैर् निर्वापयिष्यामो मेघा भूत्वा सविद्युतः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -624,7 +624,7 @@ In danger, that remedy is proper, which is blessed on the practices of the right
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यज्ञे वा भुजगास्तस्मिञ्छतशोऽथ सहस्रशः।  
+यज्ञे वा भुजगास् तस्मिञ्छतशोऽथ सहस्रशः।  
 जनान् दशन्तु वै सर्वे नैवं त्रासो भविष्यति ॥ २३ ॥
 </details>
 
@@ -769,7 +769,7 @@ Others there said, 'When the king will sport in the waters, we will carry him to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एषा नो नैष्ठिकी बुद्धिः सर्वेषामीक्षणश्रवः।  
+एषा नो नैष्ठिकी बुद्धिः सर्वेषाम् ईक्षण-श्रवः।  
 अथ यन्मन्यसे राजन् द्रुतं तत् संविधीयताम् ॥ २९ ॥
 </details>
 

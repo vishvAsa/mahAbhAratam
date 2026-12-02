@@ -105,7 +105,7 @@ Alas, like medicine to a dying man, these words that are fraught with grave impo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सन्ति वै सिन्धुराजस्य संतुष्टा न तथा जनाः।  
-दौर्बल्यादासते मूढा व्यसनौघप्रतीक्षिणः ॥ ४ ॥
+दौर्बल्यादासते मूढा व्यसनौघ-प्रतीक्षिणः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -204,7 +204,7 @@ From weakness, and ignorance of proper means, they are waiting for the distress 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्यग्दृष्टिर्महाप्राज्ञो बालं त्वां ब्राह्मणोऽब्रवीत्।  
+सम्यग्-दृष्टिर् महा-प्राज्ञो बालं त्वां ब्राह्मणोऽब्रवीत्।  
 अयं प्राप्य महत् कृच्छ्रं पुनर्वृद्धिं गमिष्यति ॥ ८ ॥
 </details>
 
@@ -255,7 +255,7 @@ As regards others (his open enemies), they will come to thee with their auxiliar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य ह्यर्थाभिनिर्वृत्तौ भवन्त्याप्यायिताः परे।  
-तस्यार्थसिद्धिर्नियता नयेष्वर्थानुसारिणः ॥ १० ॥
+तस्यार्थ-सिद्धिर् नियता नयेष्वर्थानुसारिणः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -742,7 +742,7 @@ Proclaiming his name in battle, challenging his foes accoutred in steel, and gri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वर्गद्वारोपमं राज्यमथवाप्यमृतोपमम् ।  
+स्वर्गद्वारोपमं राज्यम् अथवाप्य् अमृतोपमम् ।  
 युद्धमेकायनं मत्वा पतोल्मुक इवारिषु ॥ २९ ॥
 </details>
 
@@ -837,7 +837,7 @@ Let me not in dejection behold thee standing in misery, surrounded by our sorrow
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हृष्य सौवीरकन्याभिः श्लाघस्वार्थैर्यथा पुरा।  
-मा च सैन्धवकन्यानामवसन्नो वशं गमः ॥ ३२ ॥
+मा च सैन्धव-कन्यानामवसन्नो वशं गमः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

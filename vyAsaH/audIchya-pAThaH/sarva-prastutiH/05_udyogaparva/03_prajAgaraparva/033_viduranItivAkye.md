@@ -375,7 +375,7 @@ I hope, O king, that none of these grave calamities have overtaken thee.
 
 यतः प्राप्तः संजयः पाण्डवेभ्यो  
 न मे यथावन्मनसः प्रशान्तिः।  
-सर्वेन्द्रियाण्यप्रकृतिं गतानि  
+सर्वेन्द्रियाण्य् अप्रकृतिं गतानि  
 किं वक्ष्यतीत्येव मेऽद्य प्रचिन्ता ॥ १२ ॥
 </details>
 
@@ -437,7 +437,7 @@ _विदुरजी बोले—_ राजन्! जिसका बल�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कच्चिदेतैर्महादोषैर्न स्पृष्टोऽसि नराधिप ।  
+कच्चिद् एतैर् महा-दोषैर् न स्पृष्टोऽसि नराधिप ।  
 कच्चिच्च परवित्तेषु गृध्यन् न परितप्यसे ॥ १४ ॥
 </details>
 
@@ -505,7 +505,7 @@ _धृतराष्ट्रने कहा—_ विदुर! मैं �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(राजा लक्षणसम्पन्नस्त्रैलोक्यस्याधिपो भवेत् ।  
+(राजा लक्षण-सम्पन्नस् त्रै-लोक्यस्याधिपो भवेत् ।  
 प्रेष्यस्ते प्रेषितश्चैव धृतराष्ट्र युधिष्ठिरः॥
 </details>
 
@@ -623,7 +623,7 @@ Having bestowed on Duryodhana and Suvala's son and Karna, and Dussasana the mana
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मज्ञानं समारम्भस्तितिक्षा धर्मनित्यता ।  
-यमर्थान्नापकर्षन्ति स वै पण्डित उच्यते ॥ )
+यम् अर्थान्नापकर्षन्ति स वै पण्डित उच्यते ॥ )
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -678,7 +678,7 @@ He that is not served from the high ends of life by the aid of self-knowledge, e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रोधो हर्षश्च दर्पश्च ह्रीः स्तम्भो मान्यमानिता।  
-यमर्थान्नापकर्षन्ति स वै पण्डित उच्यते ॥ १७ ॥
+यम् अर्थान्नापकर्षन्ति स वै पण्डित उच्यते ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -832,7 +832,7 @@ He whose proposed actions are never obstructed by heat or cold, fear of attachme
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाप्राप्यमभिवाञ्छन्ति नष्टं नेच्छन्ति शोचितुम्।  
+नाप्राप्यम् अभिवाञ्छन्ति नष्टं नेच्छन्ति शोचितुम्।  
 आपत्सु च न मुह्यन्ति नराः पण्डितबुद्धयः ॥ २३ ॥
 </details>
 
@@ -1009,7 +1009,7 @@ He, on the other hand, who is ignorant of scripture yet vain, poor yet proud, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुतं प्रज्ञानुगं यस्य प्रज्ञा चैव श्रुतानुगा।  
-असम्भिन्नार्यमर्यादः पण्डिताख्यां लभेत सः ॥ २९ ॥
+असम्भिन्नार्य-मर्यादः पण्डिताख्यां लभेत सः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1248,8 +1248,8 @@ That man who being himself guilty casteth the blame on others, and who though im
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मनो बलमज्ञाय धर्मार्थपरिवर्जितम् ।  
-अलभ्यमिच्छन् नैष्कर्म्यान्मूढबुद्धिरिहोच्यते ॥ ३८ ॥
+आत्मनो बलमज्ञाय धर्मार्थ-परिवर्जितम् ।  
+अलभ्यमिच्छन् नैष्कर्म्यान् मूढ-बुद्धिरिहोच्यते ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1394,7 +1394,7 @@ When a bowman shooteth an arrow, he may or may not succeed in slaying even a sin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकं हन्यान्न वा हन्यादिषुर्मुक्तो धनुष्मता।  
-बुद्धिर्बुद्धिमतोत्सृष्टा हन्याद् राष्ट्रं सराजकम् ॥ ४३ ॥
+बुद्धिर् बुद्धि-मतोत्सृष्टा हन्याद् राष्ट्रं सराजकम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1700,7 +1700,7 @@ These two are like sharp thorns afflicting the body, viz., the desires of a poor
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वे कर्मणी नरः कुर्वन्नस्मिल्ँलोके विरोचते।  
-अब्रुवन् परुषं किंचिदसतोऽनर्चयंस्तथा ॥ ५४ ॥
+अब्रुवन् परुषं किंचिद् असतो ऽनर्चयंस्तथा ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1967,7 +1967,7 @@ O bull of the Bharata race, persons versed in the Vedas have said that men's mea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिविधाः पुरुषा राजन्नुत्तमाधममध्यमाः ।  
+त्रिविधाः पुरुषा राजन्नुत्तमाधम-मध्यमाः ।  
 नियोजयेद् यथावत् तांस्त्रिविधेष्वेव कर्मसु ॥ ६३ ॥
 </details>
 
@@ -2253,7 +2253,7 @@ On being asked by the chief of the celestials, Vrihaspati, O mighty king declare
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चत्वारि कर्माण्यभयंकराणि  
-भयं प्रयच्छन्त्ययथाकृतानि ।  
+भयं प्रयच्छन्त्य-यथा-कृतानि ।  
 मानाग्निहोत्रमुत मानमौनं  
 मानेनाधीतमुत मानयज्ञः ॥ ७३ ॥
 </details>
@@ -2440,7 +2440,7 @@ These five follow thee wherever thou goest, viz., friends, foes, those that are 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षडिमान् पुरुषो जह्याद् भिन्नां नावमिवार्णवे।  
-अप्रवक्तारमाचार्यमनधीयानमृत्विजम् ॥ ७९ ॥  
+अप्रवक्तारमाचार्यमनधीयानमृत्-विजम् ॥ ७९ ॥  
 अरक्षितारं राजानं भार्यां चाप्रियवादिनीम्।  
 ग्रामकामं च गोपालं वनकामं च नापितम् ॥ ८० ॥
 </details>
@@ -2474,7 +2474,7 @@ Of the five senses beholding to man, if one springeth a leak, then from that sin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षडेव तु गुणाः पुंसा न हातव्याः कदाचन।  
-सत्यं दानमनालस्यमनसूया क्षमा धृतिः ॥ ८१ ॥
+सत्यं दानम् अनालस्य मनसूया क्षमा धृतिः ॥ ८१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2657,7 +2657,7 @@ These six, O king, comprise the happiness of men, viz., acquirement of wealth, u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आरोग्यमानृण्यमविप्रवासः  
+आरोग्यम् आनृण्यम् अविप्रवासः  
 सद्भिर्मनुष्यैः सह सम्प्रयोगः ।  
 स्वप्रत्यया वृत्तिरभीतवासः  
 षड् जीवलोकस्य सुखानि राजन् ॥ ८९ ॥
@@ -2731,7 +2731,7 @@ A king should renounce these seven faults that are productive of calamity, inasm
 सप्त दोषाः सदा राज्ञा हातव्या व्यसनोदयाः।  
 प्रायशो यैर्विनश्यन्ति कृतमूला अपीश्वराः ॥ ९१ ॥  
 स्त्रियोऽक्षा मृगया पानं वाक्पारुष्यं च पञ्चमम्।  
-महच्च दण्डपारुष्यमर्थदूषणमेव च ॥ ९२ ॥
+महच्च दण्ड-पारुष्यम् अर्थ-दूषणम् एव च ॥ ९२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2849,7 +2849,7 @@ Therefore, he that is wise must eschew the company of these.
 
 अष्टौ गुणाः पुरुषं दीपयन्ति  
 प्रज्ञा च कौल्यं च दमः श्रुतं च।  
-पराक्रमश्चाबहुभाषिता च  
+पराक्रमश् चाबहु-भाषिता च  
 दानं यथाशक्ति कृतज्ञता च ॥ ९९ ॥
 </details>
 
@@ -2943,8 +2943,8 @@ That king who renounceth lust and anger, who bestoweth wealth upon proper recipi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
-पुत्रार्थमसुरेन्द्रेण गीतं चैव सुधन्वना ॥ १०३ ॥
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ।  
+पुत्रार्थम् असुरेन्द्रेण गीतं चैव सुधन्वना ॥ १०३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3135,7 +3135,7 @@ He who desireth to obtain a knowledge of the customs of different countries, and
 माकारितः शंसति तत्त्वमेव ।  
 न मित्रार्थे रोचयते विवादं  
 नापूजितः कुप्यति चाप्यमूढः ॥ १०९ ॥  
-न योऽभ्यसूयत्यनुकम्पते च  
+न योऽभ्यसूयत्य्-अनुकम्पते च  
 न दुर्बलः प्रातिभाव्यं करोति।  
 नात्याह किंचित् क्षमते विवादं  
 सर्वत्र तादृग् लभते प्रशंसाम् ॥ ११० ॥
@@ -3295,7 +3295,7 @@ The very gods bestow prosperity upon him who daily practiseth self-restraint, pu
 
 दम्भं मोहं मत्सरं पापकृत्यं  
 राजद्विष्टं पैशुनं पूगवैरम् ।  
-मत्तोन्मत्तैर्दुर्जनैश्चापि वादं  
+मत्तोन्मत्तैर् दुर्जनैश्चापि वादं  
 यः प्रज्ञावान् वर्जयेत् स प्रधानः ॥ ११५ ॥
 </details>
 
@@ -3440,7 +3440,7 @@ He who is intent upon abstaining from injury to all creatures, who is truthful, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यः सर्वभूतप्रशमे निविष्टः  
-सत्यो मृदुर्मानकृच्छुद्धभावः ।  
+सत्यो मृदुर्मानकृच्छुद्ध-भावः ।  
 अतीव स ज्ञायते ज्ञातिमध्ये  
 महामणिर्जात्य इव प्रसन्नः ॥ १२० ॥
 </details>

@@ -423,7 +423,7 @@ And the Prana and all other airs of the system are seated in the navel. The arte
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समानोदानयोर्मध्ये प्राणापानौ समाहितौ ।  
-समर्थितस्त्वधिष्ठानं सम्यक् पचति पावकः ॥ १२ ॥
+समर्थितस्त्व् अधिष्ठानं सम्यक् पचति पावकः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -511,7 +511,7 @@ And the Prana and all other airs of the system are seated in the navel. The arte
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पक्वाशयस्त्वधो नाभ्यामूर्ध्वमामाशयः स्थितः ।  
+पक्वाशयस्त्वधो नाभ्यामूर्ध्वमाम् आशयः स्थितः ।  
 नाभिमध्ये शरीरस्य प्राणाः सर्वे प्रतिष्ठिताः ॥ १५ ॥
 </details>
 
@@ -541,7 +541,7 @@ And the Prana and all other airs of the system are seated in the navel. The arte
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रवृत्ता हृदयात् सर्वे तिर्यगूर्ध्वमधस्तथा।  
+प्रवृत्ता हृदयात् सर्वे तिर्यग्-ऊर्ध्वम् अधस् तथा।  
 वहन्त्यन्नरसान् नाड्यो दशप्राणप्रचोदिताः ॥ १६ ॥
 </details>
 
@@ -572,7 +572,7 @@ And the Prana and all other airs of the system are seated in the navel. The arte
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योगिनामेष मार्गस्तु येन गच्छन्ति तत् परम्।  
-जितक्लमाः समा धीरा मूर्धन्यात्मानमादधुः।  
+जितक्लमाः समा धीरा मूर्धन्य् आत्मानम् आदधुः।  
 एवं सर्वेषु विततौ प्राणापानौ हि देहिषु ॥ १७ ॥
 </details>
 
@@ -675,7 +675,7 @@ Know that the spirit is embodied in corporeal disguise, in the eleven allotropou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवो यः संस्थितस्तस्मिन्नब्बिन्दुरिव पुष्करे।  
+देवो यः संस्थितस्तस्मिन्नब्बिन्दुर् इव पुष्करे।  
 क्षेत्रज्ञं तं विजानीहि नित्यं योगजितात्मकम् ॥ २० ॥
 </details>
 
@@ -870,7 +870,7 @@ Avarice and anger must be subdued by all means, for this act constitutes the mos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पूर्वरात्रे परे चैव युञ्जानः सततं मनः।  
-लघ्वाहारो विशुद्धात्मा पश्यन्नात्मानमात्मनि ॥ २६ ॥  
+लघ्वाहारो विशुद्धात्मा पश्यन्न् आत्मानम् आत्मनि ॥ २६ ॥  
 प्रदीप्तेनेव दीपेन मनोदीपेन पश्यति।  
 दृष्ट्वाऽऽत्मानं निरात्मानं स तदा विप्रमुच्यते ॥ २७ ॥
 </details>
@@ -931,7 +931,7 @@ Avarice and anger must be subdued by all means, for this act constitutes the mos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नित्यं क्रोधात् तपो रक्षेद् धर्मं रक्षेच्च मत्सरात्।  
-विद्यां मानापमानाभ्यामात्मानं तु प्रमादतः ॥ २९ ॥
+विद्यां मानापमानाभ्याम् आत्मानं तु प्रमादतः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1104,7 +1104,7 @@ And as communion with Brahma cannot be taught to us, even by our spiritual prece
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकिञ्चन्यं सुसंतोषो निराशित्वमचापलम् ।  
-एतदेव परं ज्ञानं सदात्मज्ञानमुत्तमम् ॥ ३५ ॥
+एतदेव परं ज्ञानं सदात्म-ज्ञानम् उत्तमम् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1190,7 +1190,7 @@ The gunas (qualities or attributes) that we are conscious of, reduce themselves 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणागुणमनासङ्गमेककार्यमनन्तरम् ।  
+गुणागुणमनासङ्गम् एक-कार्यम् अनन्तरम् ।  
 एतत् तद् ब्रह्मणो वृत्तमाहुरेकपदं सुखम् ॥ ३८ ॥
 </details>
 

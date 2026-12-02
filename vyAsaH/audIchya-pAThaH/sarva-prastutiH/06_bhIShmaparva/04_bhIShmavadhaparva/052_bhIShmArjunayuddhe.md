@@ -65,7 +65,7 @@ _धृतराष्ट्रने पूछा—_ संजय! इस प�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (तावकाः पाण्डवैः सार्धं यथायुध्यन्त तच्छृणु।)  
-समं व्यूढेष्वनीकेषु संनद्धरुचिरध्वजम् ।  
+समं व्यूढेष्वनीकेषु संनद्धरुचिर-ध्वजम् ।  
 अपारमिव संदृश्य सागरप्रतिमं बलम् ॥ २ ॥  
 तेषां मध्ये स्थितो राजन् पुत्रो दुर्योधनस्तव।  
 अब्रवीत्‌ तावकान् सर्वान् युद्ध्यध्वमिति दंशिताः ॥ ३ ॥
@@ -99,7 +99,7 @@ _संजयने कहा—_ राजन्! आपके पुत्र�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते मनः क्रूरमाधाय समभित्यक्तजीविताः।  
-पाण्डवानभ्यवर्तन्त सर्व एवोच्छ्रितध्वजाः ॥ ४ ॥
+पाण्डवानभ्य-वर्तन्त सर्व एवोच्छ्रितध्वजाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -119,7 +119,7 @@ _संजयने कहा—_ राजन्! आपके पुत्र�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो युद्धं समभवत् तुमुलं लोमहर्षणम्।  
-तावकानां परेषां च व्यतिषक्तरथद्विपम् ॥ ५ ॥
+तावकानां परेषां च व्यतिषक्तरथ-द्विपम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -368,7 +368,7 @@ Having said this, O king, Saurin took that car, which was celebrated over the wo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चलद्‌बहुपताकेन बलाकावर्णवाजिना ।  
-समुच्छ्रितमहाभीमनदद्‌वानरकेतुना ॥ १८ ॥  
+समुच्छ्रित-महाभीमनदद्‌वानरकेतुना ॥ १८ ॥  
 महता मेघनादेन रथेनामिततेजसा ।  
 विनिघ्नन् कौरवानीकं शूरसेनांश्च पाण्डवः ॥ १९ ॥  
 प्रायाच्छरणदः शीघ्रं सुहृदां हर्षवर्धनः।
@@ -408,7 +408,7 @@ With numerous banners all waving, with steeds looking handsome like a flight of 
 
 तमापतन्तं वेगेन प्रभिन्नमिव वारणम् ॥ २० ॥  
 त्रासयन्तं रणे शूरान् मर्दयन्तं च सायकैः।  
-सैन्धवप्रमुखैर्गुप्तः प्राच्यसौवीरकेकयैः ॥ २१ ॥  
+सैन्धव-प्रमुखैर् गुप्तः प्राच्यसौवीरकेकयैः ॥ २१ ॥  
 सहसा प्रत्युदीयाय भीष्मः शान्तनवोऽर्जुनम्।
 </details>
 
@@ -443,7 +443,7 @@ Him (thus) rushing impetuously like an infuriate elephant and (thus) frightening
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-को हि गाण्डीवधन्वानमन्यः कुरुपितामहात् ॥ २२ ॥  
+को हि गाण्डीवधन्वानम् अन्यः कुरुपितामहात् ॥ २२ ॥  
 द्रोणवैकर्तनाभ्यां वा रथी संयातुमर्हति।
 </details>
 
@@ -477,7 +477,7 @@ Who else save the Kuru grandsire and those car-warriors, viz., Drona and Vikarta
 ततो भीष्मो महाराज सर्वलोकमहारथः ॥ २३ ॥  
 अर्जुनं सप्तसप्तत्या नाराचानां समाचिनोत्।  
 द्रोणश्च पञ्चविंशत्या कृपः पञ्चाशता शरैः ॥ २४ ॥  
-दुर्योधनश्चतुःषष्ट्या शल्यश्च नवभिः शरैः।  
+दुर्योधनश् चतुःषष्ट्या शल्यश्च नवभिः शरैः।  
 सैन्धवो नवभिश्चैव शकुनिश्चापि पञ्चभिः ॥ २५ ॥  
 विकर्णो दशभिर्भल्लै राजन् विव्याध पाण्डवम्।
 </details>
@@ -546,7 +546,7 @@ Then, O great king, Bhishma, the grandsire of the Kauravas, struck Arjuna with s
 स भीष्मं पञ्चविंशत्या कृपं च नवभिः शरैः ॥ २७ ॥  
 द्रोणं षष्ट्या नरव्याघ्रो विकर्णं च त्रिभिः शरैः।  
 शल्यं चैव त्रिभिर्बाणै राजानं चैव पञ्चभिः ॥ २८ ॥  
-प्रत्यविध्यदमेयात्मा किरीटी भरतर्षभ ।
+प्रत्यविध्य-दमेयात्मा किरीटी भरतर्षभ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -576,7 +576,7 @@ Then, O great king, Bhishma, the grandsire of the Kauravas, struck Arjuna with s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं सात्यकिर्विराटश्च धृष्टद्युम्नश्च पार्षतः ॥ २९ ॥  
-द्रौपदेयाऽभिमन्युश्च परिवव्रुर्धनंजयम् ।
+द्रौपदेयाऽभिमन्युश् च परिवव्रुर्धनं-जयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -638,7 +638,7 @@ Then the prince of the Panchalas, supported by the Somakas, advanced towards the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मस्तु रथिनां श्रेष्ठो राजन् विव्याध पाण्डवम् ॥ ३१ ॥  
-अशीत्या निशितैर्बाणैस्ततोऽक्रोशन्त तावकाः ।
+अशीत्या निशितैर् बाणैस् ततोऽक्रोशन्त तावकाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -833,7 +833,7 @@ O monarch, it is for thee only that this Karna, laying aside his weapons, doth n
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रौणिर्दुर्योधनश्चैव विकर्णश्च तवात्मजः ॥ ४० ॥  
+द्रौणिर् दुर्योधनश् चैव विकर्णश्च तवात्मजः ॥ ४० ॥  
 परिवार्य रणे भीष्मं स्थिता युद्धाय मारिष।
 </details>
 
@@ -895,7 +895,7 @@ And so all the Pandavas, surrounding Dhananjaya, stood for fierce conflict. And 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गाङ्गेयस्तु रणे पार्थमानर्च्छन्नवभिः शरैः ॥ ४२ ॥  
+गाङ्गेयस्तु रणे पार्थम् आनर्च्छन् नवभिः शरैः ॥ ४२ ॥  
 तमर्जुनः प्रत्यविध्यद् दशभिर्मर्मभेदिभिः ।
 </details>
 
@@ -1020,7 +1020,7 @@ And both well-pleased, and both delighting in battle, fought with each other wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मचापविमुक्तानि शरजालानि संघशः ॥ ४६ ॥  
-शीर्यमाणान्यदृश्यन्त भिन्नान्यर्जुनसायकैः ।
+शीर्यमाणान्य् अदृश्यन्त भिन्नान्य् अर्जुन-सायकैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1174,7 +1174,7 @@ Then, O king, Bhishma, that foremost of smiters, struck Vasudeva between his two
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मचापच्युतैस्तैस्तु निर्विद्धो मधुसूदनः ॥ ५१ ॥  
+भीष्म-चापच्युतैस्तैस्तु निर्विद्धो मधुसूदनः ॥ ५१ ॥  
 विरराज रणे राजन् सपुष्प इव किंशुकः।
 </details>
 
@@ -1237,7 +1237,7 @@ Then Arjuna, indignant at seeing Madhava, pierced in that combat the charioteer 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यतमानौ तु तौ वीरावन्योन्यस्य वधं प्रति ॥ ५३ ॥  
-न शक्नुतां तदान्योन्यमभिसंधातुमाहवे ।
+न शक्नुतां तदान्योन्यमभिसंधातुम् आहवे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1299,7 +1299,7 @@ And, O monarch, seeing the opportunity to strike, they frequently changed positi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्तरं च प्रहारेषु तर्कयन्तौ परस्परम् ॥ ५५ ॥  
-राजन्नन्तरमार्गस्थौ स्थितावास्तां मुहुर्मुहुः ।
+राजन्नन्तर् अमार्गस्थौ स्थितावास्तां मुहुर्मुहुः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1392,7 +1392,7 @@ And both the heroes blew their conches, mingling that blare with their leonine r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नोभयोरन्तरं कश्चिद् ददृशे भरतर्षभ ॥ ५८ ॥  
-बलिनौ युद्धदुर्धर्षावन्योन्यसदृशावुभौ ।
+बलिनौ युद्ध-दुर्धर्षावन्योन्य-सदृशावुभौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1541,10 +1541,10 @@ And nobody, O bull of Bharata's race, could detect any latches in either of them
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र देवाः सगन्धर्वाश्चारणाश्चर्षिभिः सह ॥ ६३ ॥  
+तत्र देवाः सगन्धर्वाश् चारणाश्चर्षिभिः सह ॥ ६३ ॥  
 अन्योन्यं प्रत्यभाषन्त तयोर्दृष्ट्‌वा पराक्रमम्।  
 न शक्यौ युधि संरब्धौ जेतुमेतौ कथञ्चन ॥ ६४ ॥  
-सदेवासुरगन्धर्वैर्लोकैरपि महारथौ ।
+सदे वासुर् अगन्धर्वैर्लोकैर् अपि महारथौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1580,7 +1580,7 @@ These mighty car-warriors when excited with rage, are incapable of ever being va
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्चर्यभूतं लोकेषु युद्धमेतन्महाद्भुतम् ॥ ६५ ॥  
+आश्चर्यभूतं लोकेषु युद्धम् एतन्महाद्भुतम् ॥ ६५ ॥  
 नैतादृशानि युद्धानि भविष्यन्ति कथञ्चन।  
 न हि शक्यो रणे जेतुं भीष्मः पार्थेन धीमता॥६६॥  
 सधनुः सरथः साश्वः प्रवपन् सायकान् रणे।
@@ -1657,7 +1657,7 @@ Indeed, a battle such as this will never take place again. Bhishma is incapable 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति स्म वाचोऽश्रूयन्त प्रोच्चरन्त्यस्ततस्ततः।  
+इति स्म वाचोऽश्रूयन्त प्रोच्चरन्त्यस्ततस् ततः।  
 गाङ्गेयार्जुनयोः संख्ये स्तवयुक्ता विशाम्पते ॥ ६९ ॥
 </details>
 

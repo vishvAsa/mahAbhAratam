@@ -78,7 +78,7 @@ If thou canst follow that line of policy and seek to exert thyself, thou canst s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आचरिष्यसि चेत् कर्म महतोऽर्थानवाप्स्यसि।  
+आचरिष्यसि चेत् कर्म महतो ऽर्थानवाप्स्यसि।  
 राज्यं राज्यस्य मन्त्रं वा महतीं वा पुनः श्रियम्॥३॥  
 अथैतद् रोचते राजन् पुनर्ब्रूहि ब्रवीमि ते।
 </details>
@@ -118,7 +118,7 @@ If thou likest it, O king, tell me, for then I shall speak to thee of that polic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रवीतु भगवान्‌नीतिमुपपन्नोऽस्म्यहं प्रभो ॥ ४ ॥  
+ब्रवीतु भगवान्‌नीतिम् उपपन्नोऽस्म्य् अहं प्रभो ॥ ४ ॥  
 अमोघोऽयं भवत्वद्य त्वया सह समागमः।
 </details>
 
@@ -232,7 +232,7 @@ Do thou serve Janaka the ruler of Mithila, always performing good and pure deeds
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सहायान् सोत्साहाल्ँलप्स्यसेऽव्यसनान् शुचीन्।  
+ततः सहायान् सोत्साहाल्ँलप्स्यसे ऽव्यसनान् शुचीन्।  
 वर्तमानः स्वशास्त्रेण संयतात्मा जितेन्द्रियः ॥ ८ ॥  
 अभ्युद्धरति चात्मानं प्रसादयति च प्रजाः।
 </details>
@@ -384,7 +384,7 @@ If one's foe be thus managed, or if indifference is to be shown towards him, one
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रमस्व परमामित्रे विषये प्राज्ञसम्मतः।  
-भजस्व श्वेतकाकीयैर्मित्रधर्ममनर्थकैः ॥ १५ ॥
+भजस्व श्वेतकाकीयैर् मित्र-धर्ममनर्थकैः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -416,7 +416,7 @@ Following the behaviour that is approved by the wise, do thou enjoy every kind o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आरम्भांश्चास्य महतो दुश्चरांश्च प्रयोजय।  
-नदीवच्च विरोधांश्च बलवद्भिर्विरुध्यताम् ॥ १६ ॥
+नदीवच्च विरोधांश्च बलवद्भिर् विरुध्यताम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -613,7 +613,7 @@ Cause thy enemy to perform the great sacrifice called Viswajit and divest him by
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गच्छसि सिद्धार्थःपीड्यमानं महाजनम्।  
-योगधर्मविदं पुण्यं कंचिदस्योपवर्णयेत् ॥ २३ ॥  
+योगधर्मविदं पुण्यं कंचिद् अस्योपवर्णयेत् ॥ २३ ॥  
 अपि त्यागं बुभूषेत कच्चिद् गच्छेदनामयम्।  
 सिद्धेनौषधियोगेन सर्वशत्रुविनाशिना ।  
 नागानश्वान् मनुष्यांश्च कृतकैरुपघातयेत् ॥ २४ ॥

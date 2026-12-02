@@ -78,7 +78,7 @@ And, O chastiser of foes, behold the plight of poignant woe which I, a princess,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनित्या किल मर्त्यानामर्थसिद्धिर्जयाजयौ ।  
+अनित्या किल मर्त्यानाम् अर्थ-सिद्धिर् जयाजयौ ।  
 इति कृत्वा प्रतीक्षामि भर्तॄणामुदयं पुनः ॥ ३ ॥
 </details>
 
@@ -98,7 +98,7 @@ And, O chastiser of foes, behold the plight of poignant woe which I, a princess,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चक्रवत्परिवर्तन्ते ह्यर्थाश्च व्यसनानि च।  
+चक्रवत् परिवर्तन्ते ह्यर्थाश्च व्यसनानि च।  
 इति कृत्वा प्रतीक्षामि भर्तॄणामुदयं पुनः ॥ ४ ॥
 </details>
 
@@ -511,7 +511,7 @@ Alas, she who hath you all, that resemble Indra himself to attend to her comfort
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्या मम मुखप्रेक्षा यूयमिन्द्रसमाः सदा।  
-सा प्रेक्षे मुखमन्यासामवराणां वरा सती ॥ १९ ॥
+सा प्रेक्षे मुखम् अन्यासाम् अवराणां वरा सती ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -585,7 +585,7 @@ She who had the whole Earth to the verge of the sea under her control, is now un
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदं तु दुःखं कौन्तेय ममासह्यं निबोध तत्।  
-या न जातु स्वयं पिंषे गात्रोद्वर्तनमात्मनः।  
+या न जातु स्वयं पिंषे गात्रोद्वर्तनम् आत्मनः।  
 अन्यत्र कुन्त्या भद्रं ते सा पिनष्म्यद्य चन्दनम् ॥ २३ ॥  
 पश्य कौन्तेय पाणी मे नैवाभूतां हि यौ पुरा।
 </details>
@@ -743,7 +743,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा बाष्पकलया वाचा निःश्वसन्ती पुनः पुनः।  
-हृदयं भीमसेनस्य घट्टयन्तीदमब्रवीत् ॥ २८ ॥
+हृदयं भीमसेनस्य घट्टयन्तीदम् अब्रवीत् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

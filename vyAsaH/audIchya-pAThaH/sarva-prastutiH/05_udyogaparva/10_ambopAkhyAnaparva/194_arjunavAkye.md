@@ -119,7 +119,7 @@ Gautama (Kripa) indicated twice that period, as hath been heard by us. Drona's s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा दिव्यास्त्रवित् कर्णः सम्पृष्टः कुरुसंसदि।  
-पञ्चभिर्दिवसैर्हन्तुं ससैन्यं प्रतिजज्ञिवान् ॥ ६ ॥
+पञ्चभिर् दिवसैर्हन्तुं ससैन्यं प्रतिजज्ञिवान् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -193,7 +193,7 @@ Thus addressed by the king, Dhananjaya of curly hair, casting a look upon Vasude
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्व एते महात्मानः कृतास्त्राश्चित्रयोधिनः।  
+सर्व एते महात्मानः कृतास्त्राश् चित्र-योधिनः।  
 असंशयं महाराज हन्युरेव न संशयः ॥ ९ ॥
 </details>
 

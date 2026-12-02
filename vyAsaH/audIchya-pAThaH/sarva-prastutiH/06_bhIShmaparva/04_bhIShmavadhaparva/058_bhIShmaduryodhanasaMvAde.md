@@ -168,7 +168,7 @@ Sanjaya said, "Then those kings, excited with rage, beholding Phalguni in battle
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्यकिश्चाभिमन्युश्च महत्या सेनया वृतौ।  
+सात्यकिश्चाभिमन्युश् च महत्या सेनया वृतौ।  
 गान्धारान् समरे शूराञ्जग्मतुः सहसौबलान् ॥ ७ ॥
 </details>
 
@@ -200,7 +200,7 @@ And the heroic Gandharvas along with Suvala's son with a large force surrounded 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र सौबलकाः क्रुद्धा वार्ष्णेयस्य रथोत्तमम्।  
-तिलशश्चिच्छिदुः क्रोधाच्छस्त्रैर्नानाविधैर्युधि ॥ ८ ॥
+तिलशश्चिच्छिदुः क्रोधाच् छस्त्रैर् नाना-विधैर् युधि ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -271,7 +271,7 @@ And those two, mounted on the same car, then began to speedily slaughter the arm
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रोणभीष्मौ रणे यत्तौ धर्मराजस्य वाहिनीम्।  
-नाशयेतां शरैस्तीक्ष्णैः कङ्कपत्रपरिच्छदैः ॥ ११ ॥
+नाशयेतां शरैस्तीक्ष्णैः कङ्क-पत्र-परिच्छदैः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -347,7 +347,7 @@ And the battle that took place there was fierce and awful, making the hair stand
 
 कुर्वाणौ सुमहत् कर्म भीमसेनघटोत्कचौ।  
 (दुर्योधनस्य महतीं द्रावयामास वाहिनीम्।)  
-दुर्योधनस्ततोऽभ्येत्य तावुभावप्यवारयत् ॥ १४ ॥
+दुर्योधनस्ततो ऽभ्येत्य तावुभावप्यवारयत् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -464,7 +464,7 @@ And then the troops that supported Duryodhana broke and fled.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तां कौरवीं सेनां द्रवमाणां समन्ततः।  
-निघ्नन् भीमः शरैस्तीक्ष्णैरनुवव्राज पृष्ठतः ॥ १९ ॥
+निघ्नन् भीमः शरैस्तीक्ष्णैरनुव-व्राज पृष्ठतः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -490,7 +490,7 @@ And thereupon Bhima, smiting that Kuru army thus flying away in all directions, 
 
 पार्षतश्च रथश्रेष्ठो धर्मपुत्रश्च पाण्डवः।  
 द्रोणस्य पश्यतः सैन्यं गाङ्गेयस्य च पश्यतः ॥ २० ॥  
-जघ्नतुर्विशिखैस्तीक्ष्णैः परानीकविनाशनैः ।
+जघ्नतुर्-विशिखैस्तीक्ष्णैः परानीकविनाशनैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -553,7 +553,7 @@ Bhishma and Drona were incapable of checking. For though attempted to be checked
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वार्यमाणं च भीष्मेण द्रोणेन च महात्मना ॥ २२ ॥  
-विद्रवत्येव तत् सैन्यं पश्यतोर्द्रोणभीष्मयोः।
+विद्रवत्येव तत् सैन्यं पश्यतोर् द्रोणभीष्मयोः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -821,7 +821,7 @@ And the impetuosity, O king, of that army thus rallied to the fight resembled th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संनिवृत्तांस्ततस्तांस्तु दृष्ट्‌वा राजा सुयोधनः।  
+संनिवृत्तांस् ततस्तांस्तु दृष्ट्‌वा राजा सुयोधनः।  
 अब्रवीत् त्वरितो गत्वा भीष्मं शान्तनवं वचः ॥ ३३ ॥
 </details>
 
@@ -1099,7 +1099,7 @@ If I do not deserve to be abandoned by you two in battle, then, O bulls among me
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाण्डवा हि ततो राजन् श्रुत्वा तं निनदं महत्।  
-दध्मुः शङ्खांश्च भेरीश्च मुरजांश्चाप्यनादयन् ॥ ४६ ॥
+दध्मुः शङ्खांश्च भेरीश्च मुरजांश् चाप्यनादयन् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -266,7 +266,7 @@ Then in that fierce hour of night, the Pandavas, the Vrishnis and the invincible
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मनिःश्रेयसं सर्वे प्राप्तकालं महाबलाः।  
-मन्त्रयामासुरव्यग्रा मन्त्रनिश्चयकोविदाः ॥ ११ ॥
+मन्त्रयाम् आसुर-व्यग्रा मन्त्र-निश्चयको-विदाः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -400,7 +400,7 @@ Like a raging conflagration he licketh up my troops.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा घोरो महानागस्तक्षको वै विषोल्बणः।  
-तथा भीष्मो रणे क्रुद्धस्तीक्ष्णशस्त्रः प्रतापवान् ॥ १५ ॥  
+तथा भीष्मो रणे क्रुद्धस्तीक्ष्ण-शस्त्रः प्रतापवान् ॥ १५ ॥  
 गृहीतचापः समरे प्रमुञ्चन् निशिताञ्छरान्।
 </details>
 
@@ -753,7 +753,7 @@ O sire, even this is our understanding, viz., that we will protect each other.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि भीष्मे हते वीरे जयं पश्यसि पाण्डव।  
-हन्तास्म्येकरथेनाद्य कुरुवृद्धं पितामहम् ॥ ३० ॥
+हन्तास्म्य् एक-रथेनाद्य कुरुवृद्धं पितामहम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -858,7 +858,7 @@ Therefore, command me, O king, in what way I am to fight.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मां नियुङ्‌क्ष्व राजेन्द्र यथा योद्धा भवाम्यहम्।  
-प्रतिज्ञातमुपप्लव्ये यत् तत् पार्थेन पूर्वतः ॥ ३५ ॥  
+प्रतिज्ञातम् उपप्लव्ये यत् तत् पार्थेन पूर्वतः ॥ ३५ ॥  
 घातयिष्यामि गाङ्गेयमिति लोकस्य संनिधौ।  
 परिरक्ष्यमिदं तावद् वचः पार्थस्य धीमतः ॥ ३६ ॥
 </details>
@@ -973,7 +973,7 @@ Arjuna can slay in battle the very gods exerting themselves actively, along with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विपरीतो महावीर्यो गतसत्त्वोऽल्पजीवनः ।  
+विपरीतो महावीर्यो गत-सत्त्वो ऽल्पजीवनः ।  
 भीष्मः शान्तनवो नूनं कर्तव्यं नावबुध्यते ॥ ४० ॥
 </details>
 
@@ -1203,7 +1203,7 @@ All of us then, O best of persons, together going to Bhishma without delay, will
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वक्ष्यति हितं वाक्यं सत्यमस्माञ्जनार्दन।  
+स वक्ष्यति हितं वाक्यं सत्यम् अस्माञ् जनार्दन।  
 यथा च वक्ष्यते कृष्ण तथा कर्तास्मि संयुगे ॥ ४९ ॥
 </details>
 
@@ -1699,7 +1699,7 @@ Tell me, O grandsire, the means by which we may vanquish thee in battle, by whic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीच्छान्तनवः पाण्डवान् पाण्डुपूर्वजः ॥ ६९ ॥  
+ततोऽब्रवीच् छान्तनवः पाण्डवान् पाण्डुपूर्वजः ॥ ६९ ॥  
 न कथञ्चन कौन्तेय मयि जीवति संयुगे।  
 जयो भवति सर्वज्ञ सत्यमेतद् ब्रवीमि ते ॥ ७० ॥
 </details>
@@ -1791,7 +1791,7 @@ I give you permission, ye sons of Pritha, strike me as ye please.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रूहि तस्मादुपायं नो यथा युद्धे जयेमहि ॥ ७३ ॥  
-भवन्तं समरे क्रुद्धं दण्डहस्तमिवान्तकम्।
+भवन्तं समरे क्रुद्धं दण्ड-हस्तम् इवान्तकम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2000,7 +2000,7 @@ That mighty car-warrior, the son of Drupada, O king, whom thou hast in thy army,
 
 जानन्ति च भवन्तोऽपि सर्वमेतद् यथातथम्।  
 अर्जुनः समरे शूरः पुरस्कृत्य शिखण्डिनम् ॥ ८२ ॥  
-मामेव विशिखैस्तीक्ष्णैरभिद्रवतु दंशितः ।
+मामेव विशिखैस् तीक्ष्णैरभिद्रवतु दंशितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2290,7 +2290,7 @@ While sporting in days of childhood, O Vasudeva, I used to smear the body of thi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्याहमधिरुह्याङ्कं बालः किल गदाग्रज।  
+यस्याहम् अधिरुह्याङ्कं बालः किल गदाग्रज।  
 तातेत्यवोचं पितरं पितुः पाण्डोर्महात्मनः ॥ ९३ ॥  
 नाहं तातस्तव पितुस्तातोऽस्मि तव भारत।  
 इति मामब्रवीद् बाल्ये यः स वध्यः कथं मया॥९४॥
@@ -2454,7 +2454,7 @@ Victory can never be yours without slaying Ganga's son. Even thus shall he go to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न हि भीष्मं दुराधर्षं व्यात्ताननमिवान्तकम्।  
+न हि भीष्मं दुराधर्षं व्यात्ताननम् इवान्तकम्।  
 त्वदन्यः शक्नुयाद् योद्‌धुमपि वज्रधरः स्वयम् ॥ ९९ ॥
 </details>
 
@@ -2480,7 +2480,7 @@ It cannot be otherwise. None save thee, O invincible one, not even the wielder o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जहि भीष्मं स्थिरो भूत्वा शृणु चेदं वचो मम।  
-यथोवाच पुरा शक्रं महाबुद्धिर्बृहस्पतिः ॥ १०० ॥
+यथोवाच पुरा शक्रं महा-बुद्धिर् बृहस्-पतिः ॥ १०० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2685,7 +2685,7 @@ I have heard from that chief of the Kurus that he would not strike Sikhandin, fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवं निश्चयं कृत्वा पाण्डवाः सहमाधवाः।  
-अनुमान्य महात्मानं प्रययुर्हृष्टमानसाः ।  
+अनुमान्य महात्मानं प्रययुर् हृष्ट-मानसाः ।  
 शयनानि यथास्वानि भेजिरे पुरुषर्षभाः ॥ १०७ ॥
 </details>
 

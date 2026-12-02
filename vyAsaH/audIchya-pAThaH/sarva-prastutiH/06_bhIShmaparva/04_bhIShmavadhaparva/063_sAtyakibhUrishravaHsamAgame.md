@@ -24,7 +24,7 @@ title_full = "063 युद्धस्थलमें प्रचण्ड प
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हते तस्मिन् गजानीके पुत्रो दुर्योधनस्तव।  
-भीमसेनं घ्नतेत्येवं सर्वसैन्यान्यचोदयत् ॥ १ ॥
+भीमसेनं घ्नतेत्येवं सर्व-सैन्यान्य-चोदयत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -226,7 +226,7 @@ Checking that vast force with mace, that foremost of mighty men, Bhima, stood in
 
 तस्मिन् सुतुमुले घोरे काले परमदारुणे।  
 भ्रातरश्चैव पुत्राश्च धृष्टद्युम्नश्च पार्षतः ॥ ९ ॥  
-द्रौपदेयाऽभिमन्युश्च शिखण्डी चापराजितः ।  
+द्रौपदेयाऽभिमन्युश् च शिखण्डी चापराजितः ।  
 न प्राजहन् भीमसेनं भये जाते महाबलम् ॥ १० ॥
 </details>
 
@@ -343,7 +343,7 @@ And he began to grind thy troops with the greatest ease like an elephant crushin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मृद्‌नन् रथेभ्यो रथिनो गजेभ्यो गजयोधिनः ॥ १४ ॥  
-सादिनश्चाश्वपृष्ठेभ्यो भूमौ चापि पदातिनः।  
+सादिनश् चाश्वपृष्ठेभ्यो भूमौ चापि पदातिनः।  
 गदया व्यधमत् सर्वान् वातो वृक्षानिवौजसा ॥ १५ ॥  
 भीमसेनो महाबाहुस्तव पुत्रस्य वै बले।
 </details>
@@ -411,7 +411,7 @@ And that mace of his, slaying elephants and steeds, became smeared with fat, mar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र तत्र हतैश्चापि मनुष्यगजवाजिभिः ॥ १७ ॥  
-रणाङ्गणं समभवन्मृरावाससंनिभम् ।
+रणाङ्गणं सम-भवन्मृरावास-संनिभम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -442,7 +442,7 @@ And with the bodies of slain men and cavalry lying scattered about, the field of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पिनाकमिव रुद्रस्य क्रुद्धस्याभिघ्नतः पशून् ॥ १८ ॥  
-यमदण्डोपमामुग्रामिन्द्राशनिसमस्वनाम् ।  
+यमदण्डोपमामुग्रामिन्द्राशनि-समस्वनाम् ।  
 ददृशुर्भीमसेनस्य रौद्रीं विशसनीं गदाम् ॥ १९ ॥
 </details>
 
@@ -547,7 +547,7 @@ Withersoever the son of Pandu, raising his mace, cast his eyes, in consequence o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रदारयन्तं सैन्यानि बलेनामितविक्रमम् ।  
-ग्रसमानमनीकानि व्यादितास्यमिवान्तकम् ॥ २३ ॥  
+ग्रसमानमनीकानि व्यादितास्यम् इवान्तकम् ॥ २३ ॥  
 तं तथा भीमकर्माणं प्रगृहीतमहागदम्।  
 दृष्ट्‌वा वृकोदरं भीष्मः सहसैव समभ्ययात् ॥ २४ ॥
 </details>
@@ -595,8 +595,8 @@ Beholding Vrikodara of terrible deeds, thus routing the army and unvanquished by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमायान्तं तथा दृष्ट्‌वा व्यात्ताननमिवान्तकम्।  
-भीष्मं भीमो महाबाहुः प्रत्युदीयादमर्षितः ॥ २६ ॥
+तमायान्तं तथा दृष्ट्‌वा व्यात्ताननम् इवान्तकम्।  
+भीष्मं भीमो महाबाहुः प्रत्युदीयाद् अमर्षितः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -616,7 +616,7 @@ Beholding Vrikodara of terrible deeds, thus routing the army and unvanquished by
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् क्षणे सात्यकिः सत्यसंधः  
-शिनिप्रवीरोऽभ्यपतत् पितामहम् ।  
+शिनि प्रवीरो ऽभ्यपतत् पितामहम् ।  
 निघ्नन्नमित्रान् धनुषा दृढेन  
 संकम्पयंस्तव पुत्रस्य सैन्यम् ॥ २७ ॥
 </details>

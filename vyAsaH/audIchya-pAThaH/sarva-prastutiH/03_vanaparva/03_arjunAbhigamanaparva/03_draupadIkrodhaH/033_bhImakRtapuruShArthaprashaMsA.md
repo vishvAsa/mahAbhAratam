@@ -53,7 +53,7 @@ title_full = "033 भीमसेनका पुरुषार्थकी प
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 याज्ञसेन्या वचः श्रुत्वा भीमसेनो ह्यमर्षणः।  
-निःश्वसन्नुपसंगम्य क्रुद्धो राजानमब्रवीत् ॥ १ ॥
+निःश्वसन्न् उपसंगम्य क्रुद्धो राजानमब्रवीत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -179,7 +179,7 @@ It is not by virtue, nor by honesty, nor by might, but by unfair dice, that our 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मलेशप्रतिच्छन्नः प्रभवं धर्मकामयोः ।  
+धर्म-लेश-प्रतिच्छन्नः प्रभवं धर्मकामयोः ।  
 अर्थमुत्सृज्य किं राजन् दुःखेषु परितप्यसे ॥ ५ ॥
 </details>
 
@@ -240,7 +240,7 @@ Why, O monarch, in obedience to the trite merit of sticking to a promise, dost t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुणीनामिव बिल्वानि पङ्‌गूनामिव धेनवः।  
-हृतमैश्वर्यमस्माकं जीवतां भवतः कृते ॥ ७ ॥
+हृतम् ऐश्वर्यम् अस्माकं जीवतां भवतः कृते ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -410,7 +410,7 @@ Surely, no man of might would ever lead such a life.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यां न कृष्णो न बीभत्सुर्नाभिमन्युर्न सृंजयाः।  
+यां न कृष्णो न बीभत्सुर्नाभिमन्युर् न सृंजयाः।  
 न चाहमभिनन्दामि न च माद्रीसुतावुभौ ॥ १२ ॥
 </details>
 
@@ -471,7 +471,7 @@ Religion!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्मनुष्या हि निर्वेदमफलं स्वार्थघातकम्।  
-अशक्ताः श्रियमाहर्तुमात्मनः कुर्वते प्रियम् ॥ १४ ॥
+अशक्ताः श्रियमाहर्तुम् आत्मनः कुर्वते प्रियम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -566,7 +566,7 @@ These Dhritarashtras regard us who are forgiving, as really incompetent.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र चेद् युध्यमानानामजिह्ममनिवर्तिनाम् ।  
+तत्र चेद् युध्यमानानाम् अजिह्मम् अनिवर्तिनाम् ।  
 सर्वशो हि वधः श्रेयान् प्रेत्य लोकान् लभेमहि ॥ १७ ॥
 </details>
 
@@ -623,7 +623,7 @@ Our kingdom wrested from us, if we engage in battle, our deeds when known to the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वथा कार्यमेतन्नः स्वधर्ममनुतिष्ठताम् ।  
+सर्वथा कार्यमेतन्नः स्व-धर्ममनुतिष्ठताम् ।  
 काङ्क्षतां विपुलां कीर्तिं वैरं प्रतिचिकीर्षताम् ॥ १९ ॥
 </details>
 
@@ -938,7 +938,7 @@ Pleasure hath always virtue for its root, and virtue also is united with pleasur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वथा धर्ममूलोऽर्थो धर्मश्चार्थपरिग्रहः ।  
+सर्वथा धर्ममूलोऽर्थो धर्मश्चार्थ-परिग्रहः ।  
 इतरेतरयोर्नीतौ विद्धि मेघोदधी यथा ॥ २९ ॥
 </details>
 
@@ -973,7 +973,7 @@ It existeth in the mind, having no corporeal existence that one can see. He that
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रव्यार्थस्पर्शसंयोगे या प्रीतिरुपजायते ।  
+द्रव्यार्थ-स्पर्श-संयोगे या प्रीतिरुपजायते ।  
 स कामश्चित्तसंकल्पः शरीरं नास्य दृश्यते ॥ ३० ॥
 </details>
 
@@ -1225,7 +1225,7 @@ At their loss or disappearance occasioned by decrepitude or death, ariseth what 
 न धर्मपर एव स्यान्न चार्थपरमो नरः।  
 न कामपरमो वा स्यात् सर्वान् सेवेत सर्वदा ॥ ३९ ॥  
 धर्मं पूर्वे धनं मध्ये जघन्ये काममाचरेत्।  
-अहन्यनुचरेदेवमेष शास्त्रकृतो विधिः ॥ ४० ॥
+अहन्य्-अनुचरे देवम् एष शास्त्रकृतो विधिः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1270,7 +1270,7 @@ At their loss or disappearance occasioned by decrepitude or death, ariseth what 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कामं पूर्वे धनं मध्ये जघन्ये धर्ममाचरेत्।  
-वयस्यनुचरेदेवमेष शास्त्रकृतो विधिः ॥ ४१ ॥
+वयस्यनुचरे देवम् एष शास्त्रकृतो विधिः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1326,8 +1326,8 @@ The scriptures also ordain that one should seek pleasure in the first portion of
 
 मोक्षो वा परमं श्रेय एष राजन् सुखार्थिनाम्।  
 प्राप्तिर्वा बुद्धिमास्थाय सोपायां कुरुनन्दन ॥ ४३ ॥  
-तद् वाऽऽशु क्रियतां राजन् प्राप्तिर्वाप्यधिगम्यताम्।  
-जीवितं ह्यातुरस्येव दुःखमन्तरवर्तिनः ॥ ४४ ॥
+तद् वाऽऽशु क्रियतां राजन् प्राप्तिर् वाप्य् अधिगम्यताम्।  
+जीवितं ह्यातुरस्येव दुःखम् अन्तर-वर्तिनः ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2306,7 +2306,7 @@ By ascetism, O king, a Kshatriya cannot acquire such regions of blessedness as h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपेयात्‌ किल भाः सूर्याल्लक्ष्मीश्चन्द्रमसस्तथा।  
+अपेयात्‌ किल भाः सूर्याल्लक्ष्मीश्चन्द्रमसस् तथा।  
 इति लोको व्यवसितो दृष्ट्वेमां भवतो व्यथाम् ॥ ७४ ॥
 </details>
 
@@ -2342,7 +2342,7 @@ By ascetism, O king, a Kshatriya cannot acquire such regions of blessedness as h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवतश्च प्रशंसाभिर्निन्दाभिरितरस्य च ।  
+भवतश्च प्रशंसाभिर् निन्दाभिर् इतरस्य च ।  
 कथायुक्ताः परिषदः पृथग् राजन् समागताः ॥ ७५ ॥
 </details>
 
@@ -2413,7 +2413,7 @@ And, O king, good men separately as well as assembling together, converse with o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदेनः कुरुते किंचिद् राजा भूमिमवाप्नुवन्।  
-सर्वं तन्नुदते पश्चाद् यज्ञैर्विपुलदक्षिणैः ॥ ७८ ॥
+सर्वं तन्नुदते पश्चाद् यज्ञैर् विपुल-दक्षिणैः ॥ ७८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2443,7 +2443,7 @@ There is this, moreover, O monarch, viz., that both the Kurus and the Brahmanas,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणेभ्यो ददद् ग्रामान् गाश्च राजन् सहस्रशः।  
-मुच्यते सर्वपापेभ्यस्तमोभ्य इव चन्द्रमाः ॥ ७९ ॥
+मुच्यते सर्वपापेभ्य-स्तमोभ्य इव चन्द्रमाः ॥ ७९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2589,7 +2589,7 @@ Alas, we also are lost with thee for this calamity of thine. Therefore, ascendin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स भवान् रथमास्थाय सर्वोपकरणान्वितम्।  
-त्वरमाणोऽभिनिर्यातु विप्रेभ्योऽर्थविभावकः ॥ ८४ ॥
+त्वरमाणोऽभिनिर्यातु विप्रेभ्यो ऽर्थविभावकः ॥ ८४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2620,8 +2620,8 @@ Alas, we also are lost with thee for this calamity of thine. Therefore, ascendin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाचयित्वा द्विजश्रेष्ठानद्यैव गजसाह्वयम् ।  
-अस्त्रविद्भिः परिवृतो भ्रातृभिर्दृढधन्विभिः ॥ ८५ ॥  
-आशीविषसमैर्वीरैर्मरुद्भिरिव वृत्रहा ।  
+अस्त्रविद्भिः परिवृतो भ्रातृभिर् दृढ-धन्विभिः ॥ ८५ ॥  
+आशी-विष-समैर् वीरैर्मरुद्भिरिव वृत्रहा ।  
 अमित्रांस्तेजसा मृद्‌नन्नसुरानिव वृत्रहा ।  
 श्रियमादत्स्व कौन्तेय धार्तराष्ट्रान् महाबल ॥ ८६ ॥
 </details>
@@ -2765,7 +2765,7 @@ Why, O son of Kunti, should we not wrest our kingdom from the foe, fighting with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शत्रुहस्तगतां राजन् कथंस्विन्नाहरेर्महीम् ।  
+शत्रुहस्तगतां राजन् कथंस्विन्नाहरेर् महीम् ।  
 इह यत्नमुपाहृत्य बलेन महतान्वितः ॥ ९० ॥
 </details>
 

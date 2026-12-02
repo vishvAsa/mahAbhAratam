@@ -242,7 +242,7 @@ It doth not become thee, lady, to pursue the questions, or doubt me, after this,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदैव भर्ता जानीयान्मन्त्रमूलपरां स्त्रियम्।  
+यदैव भर्ता जानीयान् मन्त्र-मूल-परां स्त्रियम्।  
 उद्विजेत तदैवास्याः सर्पाद् वेश्मगतादिव ॥ १२ ॥
 </details>
 
@@ -348,7 +348,7 @@ Indeed, they that desire to slay others, send poison in the shape of customary g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जलोदरसमायुक्ताः श्वित्रिणः पलितास्तथा ।  
-अपुमांसः कृताः स्त्रीभिर्जडान्धबधिरास्तथा ॥ १६ ॥
+अपुमांसः कृताः स्त्रीभिर्जडान्ध-बधिरास् तथा ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -493,8 +493,8 @@ Keeping aside vanity, and controlling desire and wrath, I always serve with devo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्व्याहृताच्छङ्कमाना दुःस्थिताद् दुरवेक्षितात् ।  
-दुरासिताद् दुर्व्रजितादिङ्गिताध्यासितादपि ॥ २१ ॥
+दुर्व्याहृताच्छङ्क-माना दुःस्थिताद् दुरवेक्षितात् ।  
+दुरासिताद् दुर्व्रजितादिङ्गिताध्यासिताद् अपि ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -524,7 +524,7 @@ Keeping aside vanity, and controlling desire and wrath, I always serve with devo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सूर्यवैश्वानरसमान् सोमकल्पान् महारथात् ।  
-सेवे चक्षुर्हणः पार्थानुग्रवीर्यप्रतापिनः ॥ २२ ॥
+सेवे चक्षुर्हणः पार्थानुग्र-वीर्य-प्रतापिनः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1142,7 +1142,7 @@ Formerly, eight thousand Brahmanas were daily fed in the palace of Yudhishthira 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दशान्यानि सहस्राणि येषामन्नं सुसंस्कृतम्।  
-ह्रियते रुक्मपात्रीभिर्यतीनामूर्ध्वरेतसाम् ॥ ४४ ॥
+ह्रियते रुक्म-पात्रीभिर् यतीनाम् ऊर्ध्वरेतसाम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1232,7 +1232,7 @@ All these Brahamanas that were the utterers of the Veda, I used to worship duly 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महार्हमाल्याभरणाः सुवर्णाश्चन्दनोक्षिताः ।  
+महार्हमाल्याभरणाः सुवर्णाश् चन्दनोक्षिताः ।  
 मणीन् हेम च बिभ्रत्यो नृत्यगीतविशारदाः ॥ ४७ ॥
 </details>
 
@@ -1298,7 +1298,7 @@ The illustrious son of Kunti had a hundred thousand well-dressed serving-maids w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शतमश्वसहस्राणि दशनागायुतानि च ।  
-युधिष्ठिरस्यानुयात्रमिन्द्रप्रस्थनिवासिनः ॥ ५० ॥  
+युधिष्ठिरस्यानुयात्रम् इन्द्र-प्रस्थ-निवासिनः ॥ ५० ॥  
 एतदासीत् तदा राज्ञो यन्महीं पर्यपालयत्।  
 येषां संख्याविधिं चैव प्रदिशामि शृणोमि च ॥ ५१ ॥
 </details>
@@ -1429,7 +1429,7 @@ And those bulls among the Bharatas, throwing upon me the burden of looking after
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमहं भारमासक्तमनाधृष्यं दुरात्मभिः ।  
+तमहं भारम् आसक्तम् अनाधृष्यं दुरात्मभिः ।  
 सुखं सर्वं परित्यज्य रात्र्यहानि घटामि वै ॥ ५५ ॥
 </details>
 

@@ -66,7 +66,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरिताम्बुजसंच्छन्नां दिव्यां कनकपुष्कराम् ।  
+हरिताम्बुज-संच्छन्नां दिव्यां कनकपुष्कराम् ।  
 नानापक्षिजनाकीर्णां सूपतीर्थामकर्दमाम् ॥ ३ ॥
 </details>
 
@@ -190,7 +190,7 @@ And that unearthly receptacle of waters was covered with celestial Saugandhika l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आक्रीडं राजराजस्य कुबेरस्य महात्मनः।  
-गन्धर्वैरप्सरोभिश्च देवैश्च परमार्चिताम् ॥ ८ ॥
+गन्धर्वैर् अप्सरोभिश्च देवैश्च परमार्चिताम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ And swayed by swans and Karandavas, these lotuses were scattering fresh farina. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेवितामृषिभिर्दिव्यैर्यक्षैः किम्पुरुषैस्तथा ।  
+सेवितामृषिभिर् दिव्यैर् यक्षैः किम्पुरुषैस्तथा ।  
 राक्षसैः किन्नरैश्चापि गुप्तां वैश्रवणेन च ॥ ९ ॥
 </details>
 
@@ -270,7 +270,7 @@ And as soon as he beheld that river and that unearthly lake, Kunti's son, Bhimas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच्च क्रोधवशा नाम राक्षसा राजशासनात्।  
-रक्षन्ति शतसाहस्राश्चित्रायुधपरिच्छदाः ॥ ११ ॥
+रक्षन्ति शत-साहस्राश् चित्रायुध-परिच्छदाः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -296,8 +296,8 @@ And agreeably to the mandate of their king, hundreds and thousands of Rakshasas,
 
 ते तु दृष्ट्वैव कौन्तेयमजिनैः प्रतिवासितम्।  
 रुक्माङ्गदधरं वीरं भीमं भीमपराक्रमम् ॥ १२ ॥  
-सायुधं बद्धनिस्त्रिंशमशङ्कितमरिंदमम् ।  
-पुष्करेप्सुमुपायान्तमन्योन्यमभिचुक्रुशुः ॥ १३ ॥
+सायुधं बद्ध-निस्त्रिंशम् अशङ्कितम् अरिंदमम् ।  
+पुष्करेप्सुमुपायान्तम् अन्योन्यम् अभिचुक्रुशुः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -339,7 +339,7 @@ And agreeably to the mandate of their king, hundreds and thousands of Rakshasas,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सर्वे महाबाहुं समासाद्य वृकोदरम्।  
-तेजोयुक्तमपृच्छन्त कस्त्वमाख्यातुमर्हसि ॥ १५ ॥
+तेजोयुक्तमपृच्छन्त कस्त्वमाख्यातुम् अर्हसि ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -364,7 +364,7 @@ Then they all approached the effulgent Vrikodara of mighty arms and asked, 'Who 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुनिवेषधरश्चैव सायुधश्चैव लक्ष्यसे ।  
-यदर्थमभिसम्प्राप्तस्तदाचक्ष्व महामते ॥ १६ ॥
+यद् अर्थम् अभिसम्प्राप्तस् तदा चक्ष्व महामते ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

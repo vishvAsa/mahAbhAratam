@@ -24,7 +24,7 @@ title_full = "026 अन्तर्यामीकी प्रधानता"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकः शास्ता न द्वितीयोऽस्ति शास्ता  
-यो हृच्छयस्तमहमनुब्रवीमि ।  
+यो हृच्छयस्तम् अहम् अनुब्रवीमि ।  
 तेनैव युक्तः प्रवणादिवोदकं  
 यथा नियुक्तोऽस्मि तथा वहामि ॥ १ ॥
 </details>
@@ -58,7 +58,7 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एको गुरुर्नास्ति ततो द्वितीयो  
-यो हृच्छयस्तमहमनुब्रवीमि ।  
+यो हृच्छयस्तम् अहम् अनुब्रवीमि ।  
 तेनानुशिष्टा गुरुणा सदैव  
 पराभूता दानवाः सर्व एव ॥ २ ॥
 </details>
@@ -98,7 +98,7 @@ There is one Preceptor. There is no second beside him. He resides in the heart, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एको बन्धुर्नास्ति ततो द्वितीयो  
-यो हृच्छयस्तमहमनुब्रवीमि ।  
+यो हृच्छयस्तम् अहम् अनुब्रवीमि ।  
 तेनानुशिष्टा बान्धवा बन्धुमन्तः  
 सप्तर्षयश्चैव दिवि प्रभान्ति ॥ ३ ॥
 </details>
@@ -133,7 +133,7 @@ There is one kinsman. There is no second beside him. He resides in the heart of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकः श्रोता नास्ति ततो द्वितीयो  
-यो हृच्छयस्तमहमनुब्रवीमि ।  
+यो हृच्छयस्तम् अहम् अनुब्रवीमि ।  
 तस्मिन् गुरौ गुरुवासं निरुष्य  
 शक्रो गतः सर्वलोकामरत्वम् ॥ ४ ॥
 </details>
@@ -173,7 +173,7 @@ Instructed by him, kinsmen become possessed of kinsmen, and the seven Rishis, O 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एको द्वेष्टा नास्ति ततो द्वितीयो  
-यो हृच्छयस्तमहमनुब्रवीमि ।  
+यो हृच्छयस्तम् अहम् अनुब्रवीमि ।  
 तेनानुशिष्टा गुरुणा सदैव  
 लोके द्विष्टाः पन्नगाः सर्व एव ॥ ५ ॥
 </details>
@@ -201,7 +201,7 @@ There is one enemy. There is no second beside him. He resides in the heart. Of h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 प्रजापतौ पन्नगानां देवर्षीणां च संविदम् ॥ ६ ॥
 </details>
 
@@ -227,7 +227,7 @@ Instructed by that preceptor all snakes in the world are always endued with feel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवर्षयश्च नागाश्चाप्यसुराश्च प्रजापतिम् ।  
-पर्यपृच्छन्नुपासीनाः श्रेयो नः प्रोच्यतामिति ॥ ७ ॥
+पर्यपृच्छन्न् उपासीनाः श्रेयो नः प्रोच्यतामिति ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -292,7 +292,7 @@ Unto them that enquired about what is highly beneficial, the holy one uttered on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां प्रद्रवमाणानामुपदेशार्थमात्मनः ।  
+तेषां प्रद्रवमाणानामुपदेशार्थम् आत्मनः ।  
 सर्पाणां दंशने भावः प्रवृत्तः पूर्वमेव तु ॥ ९ ॥  
 असुराणां प्रवृत्तस्तु दम्भभावः स्वभावजः।  
 दानं देवा व्यवसिता दममेव महर्षयः ॥ १० ॥
@@ -485,7 +485,7 @@ It is he who becomes a person of unrestrained conduct by becoming addicted to th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपेतव्रतकर्मा तु केवलं ब्रह्मणि स्थितः।  
-ब्रह्मभूतश्चरल्लोँके ब्रह्मचारी भवत्ययम् ॥ १६ ॥
+ब्रह्म-भूतश् चरल्लोँके ब्रह्मचारी भवत्ययम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -515,7 +515,7 @@ It is he who becomes a Brahmacharin by always devoting himself to the subjugatio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मैव समिधस्तस्य ब्रह्माग्निर्ब्रह्मसम्भवः ।  
+ब्रह्मैव समिधस्तस्य ब्रह्माग्निर् ब्रह्म-सम्भवः ।  
 आपो ब्रह्म गुरुर्ब्रह्म स ब्रह्मणि समाहितः ॥ १७ ॥
 </details>
 

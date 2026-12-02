@@ -24,7 +24,7 @@ title_full = "118 सात्यकिद्वारा सुदर्शन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रोणं स जित्वा पुरुषप्रवीर-  
-स्तथैव हार्दिक्यमुखांस्त्वदीयान् ।  
+स्तथैव हार्दिक्य-मुखांस् त्वदीयान् ।  
 प्रहस्य सूतं वचनं बभाषे  
 शिनिप्रवीरः कुरुपुङ्गवाग्र्य ॥ १ ॥
 </details>
@@ -55,7 +55,7 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 निमित्तमात्रं वयमद्य सूत  
 दग्धारयः केशवफाल्गुनाभ्याम् ।  
 हतान् निहन्मेह नरर्षभेण  
-वयं सुरेशात्मसमुद्भवेन ॥ २ ॥
+वयं सुरेशात्म-समुद्भवेन ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -82,7 +82,7 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमेवमुक्त्वा शिनिपुङ्गवस्तदा  
-महामृधे सोऽग्र्यधनुर्धरोऽरिहा ।  
+महामृधे सोऽग्र्यधनुर्-धरो ऽरिहा ।  
 किरन् समन्तात् सहसा शरान् बली  
 समापतच्छ्येन इवामिषं यथा ॥ ३ ॥
 </details>
@@ -119,7 +119,7 @@ Saying these words unto his charioteer, that bull amongst the Sinis, that foremo
 तं यान्तमश्वैः शशिशङ्खवर्णै-  
 र्विगाह्य सैन्यं पुरुषप्रवीरम् ।  
 नाशक्नुवन् वारयितुं समन्ता-  
-दादित्यरश्मिप्रतिमं रथाग्र्यम् ॥ ४ ॥
+दाद् इत्य-रश्मि-प्रतिमं रथाग्र्यम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -140,9 +140,9 @@ Saying these words unto his charioteer, that bull amongst the Sinis, that foremo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असह्यविक्रान्तमदीनसत्त्वं  
+असह्य-विक्रान्तम् अदीन-सत्त्वं  
 सर्वे गणा भारत ये त्वदीयाः।  
-सहस्रनेत्रप्रतिमप्रभावं  
+सहस्र-नेत्र-प्रतिम-प्रभावं  
 दिवीव सूर्यं जलदव्यपाये ॥ ५ ॥
 </details>
 
@@ -175,7 +175,7 @@ The Kuru warriors, although they attacked him from all sides, succeeded not in r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमर्षपूर्णस्त्वतिचित्रयोधी  
+अमर्ष-पूर्णस्त्वतिचित्रयोधी  
 शरासनी काञ्चनवर्मधारी ।  
 सुदर्शनः सात्यकिमापतन्तं  
 न्यवारयद् राजवरः प्रसह्य ॥ ६ ॥
@@ -207,7 +207,7 @@ Then that foremost of kings, viz., Sudarsana, conversant with all modes of warfa
 तयोरभूद् भारत सम्प्रहारः  
 सुदारुणस्तं समतिप्रशंसन् ।  
 योधास्त्वदीयाश्च हि सोमकाश्च  
-वृत्रेन्द्रयोर्युद्धमिवामरौघाः ॥ ७ ॥
+वृत्रेन्द्रयोर् युद्धमिवामरौघाः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ Sudarsana endeavoured to pierce that foremost one of the Satwata's in that battl
 तथैव शक्रप्रतिमोऽपि सात्यकिः  
 सुदर्शने यान् क्षिपति स्म सायकान्।  
 द्विधा त्रिधा तानकरोत् सुदर्शनः  
-शरोत्तमैः स्यन्दनवर्यमास्थितः ॥ ९ ॥
+शरोत्तमैः स्यन्दन-वर्यम् आस्थितः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -315,8 +315,8 @@ Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fier
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुनः स बाणैस्त्रिभिरग्निकल्पै-  
-राकर्णपूर्णैर्निशितैः सुपुङ्खैः ।  
+पुनः स बाणैस्त्रिभिर् अग्नि-कल्पै-  
+राकर्ण-पूर्णैर् निशितैः सुपुङ्खैः ।  
 विव्याध देहावरणं विभिद्य  
 ते सात्यकेराविविशुः शरीरम् ॥ ११ ॥
 </details>
@@ -346,9 +346,9 @@ Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fier
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव तस्यावनिपालपुत्रः  
-संधाय बाणैरपरैर्ज्वलद्भिः ।  
+संधाय बाणैर् अपरैर् ज्वलद्भिः ।  
 आजघ्निवांस्तान् रजतप्रकाशां-  
-श्चतुर्भिरश्वांश्चतुरः प्रसह्य ॥ १२ ॥
+श् चतुर्भिर् अश्वांश् चतुरः प्रसह्य ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -376,7 +376,7 @@ Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fier
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा तु तेनाभिहतस्तरस्वी  
-नप्ता शिनेरिन्द्रसमानवीर्यः ।  
+नप्ता शिनेर् इन्द्र-समान-वीर्यः ।  
 सुदर्शनस्येषुगणैः सुतीक्ष्णै-  
 र्हयान् निहत्याशु ननाद नादम् ॥ १३ ॥
 </details>
@@ -448,7 +448,7 @@ Then cutting off with a broad-headed arrow endued with the force of Sakra's thun
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निहत्य तं पार्थिवपुत्रपौत्रं  
-रणे यदूनामृषभस्तरस्वी ।  
+रणे यदूनाम् ऋष-भस्तरस्वी ।  
 मुदा समेतः परया महात्मा  
 रराज राजन् सुरराजकल्पः ॥ १६ ॥
 </details>
@@ -479,7 +479,7 @@ That high-souled bull among the Yadus then, endued with great activity thus slay
 ततो ययावर्जुन एव येन  
 निवार्य सैन्यं तव मार्गणौघैः।  
 सदश्वयुक्तेन रथेन राज-  
-ल्लोँकं विसिस्मापयिषुर्नृवीरः ॥ १७ ॥
+ल्लोँकं विसिस्मापयिषुर्नृ-वीरः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -513,7 +513,7 @@ Yuyudhana, then, that hero among men, proceeded along the track by which Arjuna 
 
 तत् तस्य विस्मापयनीयमग्र्य-  
 मपूजयन् योधवराः समेताः ।  
-प्रवर्तमानानिषुगोचरेऽरीन्  
+प्रवर्तमानानिषुगोचरे ऽरीन्  
 ददाह बाणैर्हुतभुग् यथैव ॥ १८ ॥
 </details>
 

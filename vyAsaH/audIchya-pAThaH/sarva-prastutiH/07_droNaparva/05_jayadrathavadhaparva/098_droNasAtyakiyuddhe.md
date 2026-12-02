@@ -65,8 +65,8 @@ _धृतराष्ट्रने पूछा—_ संजय! जब व�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्प्रद्रुतः क्रोधविषो व्यादितास्यशरासनः ।  
-तीक्ष्णधारेषुदशनः शितनाराचदंष्ट्रवान् ॥ ३ ॥  
-संरम्भामर्षताम्राक्षो महोरग इव श्वसन्।
+तीक्ष्णधारेषुदशनः शित-नाराचदंष्ट्रवान् ॥ ३ ॥  
+संरम्भा-मर्षताम्राक्षो महोरग इव श्वसन्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -100,7 +100,7 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 नरवीरः प्रमुदितः शोणैरश्वैर्महाजवैः ॥ ४ ॥  
 उत्पतद्भिरिवाकाशे क्रामद्भिरिव पर्वतम् ।  
-रुक्मपुङ्खाञ्छरानस्यन् युयुधानमुपाद्रवत् ॥ ५ ॥
+रुक्म-पुङ्खाञ्छरानस्यन् युयुधानमुपाद्रवत् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -129,7 +129,7 @@ _संजयने कहा—_ महाराज! उस समय क्र
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरपातमहावर्षं रथघोषबलाहकम् ।  
-कार्मुकाकर्षविक्षेपं नाराचबहुविद्युतम् ॥ ६ ॥  
+कार्मुकाकर्ष-विक्षेपं नाराचबहुविद्युतम् ॥ ६ ॥  
 शक्तिखड्गाशनिधरं क्रोधवेगसमुत्थितम् ।  
 द्रोणमेघमनावार्यं हयमारुतचोदितम् ॥ ७ ॥
 </details>
@@ -182,7 +182,7 @@ Then the excellent steeds of silvery hue belonging to him of Madhu's race, endue
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एनं वै ब्राह्मणं शूरं स्वकर्मण्यनवस्थितम्।  
+एनं वै ब्राह्मणं शूरं स्व-कर्मण्य् अनवस्थितम्।  
 आश्रयं धार्तराष्ट्रस्य राज्ञो दुःखभयापहम् ॥ ९ ॥  
 शीघ्रं प्रजवितैरश्वैः प्रत्युद्याहि प्रहृष्टवत्।  
 आचार्यं राजपुत्राणां सततं शूरमानिनम् ॥ १० ॥
@@ -240,7 +240,7 @@ Then those two chastisers of foes, viz., Drona and Sini's grandson, fought with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तौ द्रोणशैनेयौ युयुधाते परंतपौ।  
-शरैरनेकसाहस्रैस्ताडयन्तौ परस्परम् ॥ १२ ॥
+शरैर् अनेक-साहस्रैस् ताडयन्तौ परस्परम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -271,7 +271,7 @@ Those two bulls among men filled the welkin with their arrowy showers.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इषुजालावृतं व्योम चक्रतुः पुरुषर्षभौ।  
-पूरयामासतुर्वीरावुभौ दश दिशः शरैः ॥ १३ ॥
+पूरयामासतुर् वीरावुभौ दश दिशः शरैः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -336,7 +336,7 @@ Indeed, the two heroes covered the ten points of the compass with their shafts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्धकारीकृते लोके द्रोणशैनेययोः शरैः।  
-तयोः शीघ्रास्त्रविदुषोर्द्रोणसात्वतयोस्तदा ॥ १६ ॥  
+तयोः शीघ्रास्त्र-विदुषोर् द्रोण-सात्वतयोस् तदा ॥ १६ ॥  
 नान्तरं शरवृष्टीनां ददृशे नरसिंहयोः।
 </details>
 
@@ -369,7 +369,7 @@ And they poured on each other their shafts like two clouds pouring their content
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इषूणां संनिपातेन शब्दो धाराभिघातजः ॥ १७ ॥  
-शुश्रुवे शक्रमुक्तानामशनीनामिव स्वनः ।
+शुश्रुवे शक्र-मुक्तानाम् अशनीनाम् इव स्वनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ The sound produced by those torrents of arrows, shot by both striking against ea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाराचैर्व्यतिविद्धानां शराणां रूपमाबभौ ॥ १८ ॥  
+नाराचैर् व्यतिविद्धानां शराणां रूपमाबभौ ॥ १८ ॥  
 आशीविषविदष्टानां सर्पाणामिव भारत ।
 </details>
 
@@ -435,7 +435,7 @@ The forms of heroic warriors pierced with long shafts looked like those of snake
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्ज्यातलनिर्घोषः शुश्रुवे युद्धशौण्डयोः ॥ १९ ॥  
+तयोर् ज्या-तल-निर्घोषः शुश्रुवे युद्धशौण्डयोः ॥ १९ ॥  
 अजस्रं शैलशृङ्गाणां वज्रेणाहन्यतामिव ।
 </details>
 
@@ -462,7 +462,7 @@ The forms of heroic warriors pierced with long shafts looked like those of snake
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उभयोस्तौ रथौ राजंस्ते चाश्वास्तौ च सारथी ॥ २० ॥  
-रुक्मपुङ्खैः शरैश्छिन्नाश्चित्ररूपा बभुस्तदा ।
+रुक्मपुङ्खैः शरैश्छिन्नाश् चित्र-रूपा बभुस्तदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -550,7 +550,7 @@ The cars of both of those warriors, O king, their steeds, and their charioteers 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्रवद्भिः शोणितं गात्रैः प्रस्रुताविव वारणौ ॥ २३ ॥  
-अन्योन्यमभ्यविध्येतां जीवितान्तकरैः शरैः ।
+अन्योन्यम् अभ्य-विध्येतां जीवितान्तकरैः शरैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -580,7 +580,7 @@ Fierce was the downpour, O monarch, of shafts that were bright and straight and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गर्जितोत्क्रुष्टसंनादाः शङ्खदुन्दुभिनिःस्वनाः ॥ २४ ॥  
+गर्जितोत्क्रुष्ट-संनादाः शङ्ख-दुन्दुभि-निःस्वनाः ॥ २४ ॥  
 उपारमन् महाराज व्याजहार न कश्चन।
 </details>
 
@@ -638,7 +638,7 @@ The umbrellas of both were cut off, as also the standards of both. And both of t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथिनो हस्तियन्तारो हयारोहाः पदातयः ॥ २६ ॥  
-अवैक्षन्ताचलैर्नेत्रैः परिवार्य नरर्षभौ ।
+अवैक्षन्ताचलैर् नेत्रैः परिवार्य नरर्षभौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -694,12 +694,12 @@ The roars and shouts and other cries of the soldiers, the blare of conchs and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुक्ताविद्रुमचित्रैश्च मणिकाञ्चनभूषितैः ॥ २८ ॥  
-ध्वजैराभरणैश्चित्रैः कवचैश्च हिरण्मयैः ।  
-वैजयन्तीपताकाभिः परिस्तोमाङ्गकम्बलैः ॥ २९ ॥  
+मुक्ता-विद्रुमचित्रैश् च मणिकाञ्चनभूषितैः ॥ २८ ॥  
+ध्वजैर् आभरणैश् चित्रैः कवचैश्च हिरण्मयैः ।  
+वैजयन्तीपताकाभिः परिस्तोमाङ्ग-कम्बलैः ॥ २९ ॥  
 विमलैर्निशितैः शस्त्रैर्हयानां च प्रकीर्णकैः।  
 जातरूपमयीभिश्च राजतीभिश्च मूर्धसु ॥ ३० ॥  
-गजानां कुम्भमालाभिर्दन्तवेष्टैश्च भारत ।  
+गजानां कुम्भ-मालाभिर् दन्त-वेष्टैश् च भारत ।  
 सबलाकाः सखद्योताः सैरावतशतह्रदाः ॥ ३१ ॥  
 अदृश्यन्तोष्णपर्याये मेघानामिव वागुराः ।
 </details>
@@ -816,7 +816,7 @@ Both our men and those of Yudhishthira, beheld that battle between Yuyudhana and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गतप्रत्यागताक्षेपैश्चित्रैरस्त्रविघातिभिः ॥ ३४ ॥  
+गत-प्रत्यागताक्षेपैश् चित्रैर् अस्त्रविघातिभिः ॥ ३४ ॥  
 विविधैर्विस्मयं जग्मुस्तयोः पुरुषसिंहयोः ।
 </details>
 
@@ -1080,7 +1080,7 @@ Beholding that lightness of hand equal unto that of Vasava himself, that foremos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न तामालक्षयामासुर्लघुतां शीघ्रचारिणः ।  
+न तामा-लक्षयामासुर्लघुतां शीघ्रचारिणः ।  
 देवाश्च युयुधानस्य गन्धर्वाश्च विशाम्पते ॥ ४४ ॥  
 सिद्धचारणसंघाश्च विदुर्द्रोणस्य कर्म तत्।
 </details>
@@ -1154,8 +1154,8 @@ Then Drona, that foremost of persons acquainted with weapons, that grinder of Ks
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यास्त्राण्यस्त्रमायाभिः प्रतिहत्य स सात्यकिः ॥ ४६ ॥  
-जघान निशितैर्बाणैस्तदद्भुतमिवाभवत् ।
+तस्यास्त्राण्यस् त्रमायाभिः प्रतिहत्य स सात्यकिः ॥ ४६ ॥  
+जघान निशितैर् बाणैस् तद् अद्भुतम् इवाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1219,7 +1219,7 @@ Beholding that superhuman feat of his in battle, that feat of which nobody else 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदस्त्रमस्यति द्रोणस्तदेवास्यति सात्यकिः ॥ ४८ ॥  
-तमाचार्योऽप्यसम्भ्रान्तोऽयोधयच्छत्रुतापनः ।
+तमाचार्योऽप्य-सम्भ्रान्तोऽयोधयच् छत्रुतापनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1255,7 +1255,7 @@ Satyaki shot the same weapons that Drona shot. Beholding this, that scorcher of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः क्रुद्धो महाराज धनुर्वेदस्य पारगः ॥ ४९ ॥  
-वधाय युयुधानस्य दिव्यमस्त्रमुदैरयत् ।
+वधाय युयुधानस्य दिव्यम् अस्त्रमुदैर् अयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1436,7 +1436,7 @@ Then king Yudhishthira and Bhimasena, the son of Pandu, and Nakula, and Sahadeva
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःशासनं पुरस्कृत्य राजपुत्राः सहस्रशः ॥ ५५ ॥  
-द्रोणमभ्युपपद्यन्त सपत्नैः परिवारितम् ।
+द्रोणम् अभ्युपपद्यन्त सपत्नैः परिवारितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1492,7 +1492,7 @@ Then thousands of princes placing Duhsasana at their head, hastily proceeded tow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमाविग्नमभवन्न प्राज्ञायत किंचन ।  
+सर्वम् आविग्नम् अभवन् न प्राज्ञायत किंचन ।  
 सैन्येन रजसा ध्वस्ते निर्मर्यादमवर्तत ॥ ५७ ॥
 </details>
 

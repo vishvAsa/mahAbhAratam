@@ -254,7 +254,7 @@ The Srutis, however, declare that in all Dakshinas, gold is superior and is, ind
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु राजन्नवहितो बहुकारणविस्तरम् ।  
-जातरूपसमुत्पत्तिमनुभूतं च यन्मया ॥ १० ॥
+जात-रूप-समुत्पत्तिमनुभूतं च यन्मया ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -440,8 +440,8 @@ The Pitris do not come in their visible forms for taking the cake. On the other 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहं तदनादृत्य पितुर्हस्तनिदर्शनम् ॥ १९ ॥  
-शास्त्रप्रामाण्यसूक्ष्मं तु विधिं पिण्डस्य संस्मरन्।  
+ततोऽहं तदनादृत्य पितुर् हस्त-निदर्शनम् ॥ १९ ॥  
+शास्त्र-प्रामाण्य-सूक्ष्मं तु विधिं पिण्डस्य संस्मरन्।  
 ततो दर्भेषु तत् सर्वमददं भरतर्षभ ॥ २० ॥
 </details>
 
@@ -787,10 +787,10 @@ That sacrifice cleanses all creatures and enhances the energy and splendour of t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु क्रतुवरेणेष्ट्वा महात्मा दक्षिणावता ॥ ३४ ॥  
-पप्रच्छागमसम्पन्नानृषीन् देवांश्च भार्गवः ।  
+पप्रच्छागमसम्पन्नान् ऋषीन् देवांश्च भार्गवः ।  
 पावनं यत् परं नॄणामुग्रे कर्मणि वर्तताम् ॥ ३५ ॥  
 तदुच्यतां महाभागा इति जातघृणोऽब्रवीत्।  
-इत्युक्ता वेदशास्त्रज्ञास्तमूचुस्ते महर्षयः ॥ ३६ ॥
+इत्युक्ता वेद-शास्त्रज्ञास्तमूचुस्ते महर्षयः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -832,7 +832,7 @@ Having, however, performed that foremost of sacrifices, the high-souled Rama fai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राम विप्राः सत्क्रियन्तां वेदप्रामाण्यदर्शनात्।  
+राम विप्राः सत्क्रियन्तां वेद-प्रामाण्य-दर्शनात्।  
 भूयश्च विप्रर्षिगणाः प्रष्टव्याः पावनं प्रति ॥ ३७ ॥
 </details>
 
@@ -857,7 +857,7 @@ Repairing unto Rishis conversant with every branch of learning as also the deiti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते यद् ब्रूयुर्महाप्राज्ञास्तच्चैव समुदाचर।  
+ते यद् ब्रूयुर् महाप्राज्ञास्तच्चैव समुदाचर।  
 ततो वसिष्ठं देवर्षिमगस्त्यमथ काश्यपम् ॥ ३८ ॥  
 तमेवार्थं महातेजाः पप्रच्छ भृगुनन्दनः।  
 जाता मतिर्मे विप्रेन्द्राः कथं पूयेयमित्युत ॥ ३९ ॥  
@@ -1197,7 +1197,7 @@ It is for this reason that the deities and Gandharvas and Uragas and Rakshasas a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुकुटैरङ्गदयुतैरलंकारैः पृथग्‌विधैः ।  
+मुकुटैर् अङ्गद-युतैर् अलंकारैः पृथग्‌विधैः ।  
 सुवर्णविकृतैस्तत्र विराजन्ते भृगूत्तम ॥ ५१ ॥
 </details>
 
@@ -1473,7 +1473,7 @@ Thereupon all the deities, penetrated with anxiety, approached Rudra.
 
 प्रसाद्य शिरसा सर्वे रुद्रमूचुर्भृगूद्वह।  
 अयं समागमो देव देव्या सह तवानघ ॥ ६३ ॥  
-तपस्विनस्तपस्विन्या तेजस्विन्याऽतितेजसः ।
+तपस्विनस् तपस्विन्या तेजस्विन्याऽतितेजसः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1586,10 +1586,10 @@ Do thou then, O lord of all the universe, O thou of large eyes, grant unto these
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदपत्यं हि युवयोर्देवानभिभवेद् ध्रुवम्।  
+तदपत्यं हि युवयोर् देवानभिभवेद् ध्रुवम्।  
 न हि ते पृथिवी देवी न च द्यौर्न दिवं विभो॥६८॥  
 नेदं धारयितुं शक्ताः समस्ता इति मे मतिः।  
-तेजःप्रभावनिर्दग्धं तस्मात् सर्वमिदं जगत् ॥ ६९ ॥
+तेजः-प्रभाव-निर्दग्धं तस्मात् सर्वमिदं जगत् ॥ ६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1760,7 +1760,7 @@ A small quantity, however, that came out of his body fell down on the earth.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पावकस्तु न तत्रासीच्छापकाले भृगूद्वह।  
-देवा देव्यास्तथा शापादनपत्यास्ततोऽभवन् ॥ ७६ ॥
+देवा देव्यास्तथा शापादन-पत्यास्ततो ऽभवन् ॥ ७६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1810,7 +1810,7 @@ The energy of Rudra, coming in contact with another energy of great puissance, b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्पपात तदा वह्नौ ववृधे चाद्‌भुतोपमम्।  
-तेजस्तेजसि संयुक्तमात्मयोनित्वमागतम् ॥ ७८ ॥
+तेजस्तेजसि संयुक्तमात्मयोनित्वम् आगतम् ॥ ७८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

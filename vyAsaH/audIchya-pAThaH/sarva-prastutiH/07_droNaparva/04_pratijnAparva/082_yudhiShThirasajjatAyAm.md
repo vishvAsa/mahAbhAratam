@@ -83,7 +83,7 @@ Paniswanikas and Magadhas and Madhuparkikas and Sutas, gratified that bull among
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नर्तकाश्चाप्यनृत्यन्त जगुर्गीतानि गायकाः ।  
+नर्तकाश् चाप्य् अनृत्यन्त जगुर्गीतानि गायकाः ।  
 कुरुवंशस्तवार्थानि मधुरं रक्तकण्ठिनः ॥ ३ ॥
 </details>
 
@@ -187,7 +187,7 @@ And the monarch, rising from his bed, proceeded to the bath-room for performing 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिबुद्धः सुखं सुप्तो महार्हे शयनोत्तमे।  
-उत्थायावश्यकार्यार्थं ययौ स्नानगृहं नृपः ॥ ७ ॥
+उत्थायावश्य–कार्यार्थं ययौ स्नानगृहं नृपः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -316,7 +316,7 @@ Obtaining then a long piece of cloth (for the head) that was as white as the fea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरिणा चन्दनेनाङ्गमुपलिप्य महाभुजः ।  
+हरिणा चन्दनेनाङ्गम् उपलिप्य महाभुजः ।  
 स्रग्वी चाक्लिष्टवसनः प्राङ्‌मुखः प्राञ्जलिः स्थितः ॥ १२ ॥
 </details>
 
@@ -382,8 +382,8 @@ And then with great humility he entered the chamber in which the blazing fire (f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समिद्भिः सपवित्राभिरग्निमाहुतिभिस्तथा ।  
-मन्त्रपूताभिरर्चित्वा निश्चक्राम गृहात् ततः ॥ १४ ॥
+समिद्भिः सपवित्राभिर् अग्नि-माहुतिभिस् तथा ।  
+मन्त्र-पूताभिरर्चित्वा निश्चक्राम गृहात् ततः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -537,7 +537,7 @@ And making unto them presents also of kine yielding milk whenever touched, with 
 
 स्वस्तिकान् वर्धमानांश्च नन्द्यावर्तांश्च काञ्चनान्।  
 माल्यं च जलकुम्भांश्च ज्वलितं च हुताशनम् ॥ २० ॥  
-पूर्णान्यक्षतपात्राणि रुचकं रोचनास्तथा ।  
+पूर्णान्य-क्षत-पात्राणि रुचकं रोचनास्तथा ।  
 स्वलंकृताः शुभाः कन्या दधिसर्पिर्मधूदकम् ॥ २१ ॥  
 मङ्गल्यान् पक्षिणश्चैव यच्चान्यदपि पूजितम्।  
 दृष्ट्वा स्पृष्ट्वा च कौन्तेयो बाह्यां कक्ष्यां ततोऽगमत् ॥ २२ ॥
@@ -578,9 +578,9 @@ Then, O mighty-armed one, the attendants waiting in that chamber brought an exce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तस्यां महाबाहोस्तिष्ठतः परिचारकाः ।  
-सौवर्णं सर्वतोभद्रं मुक्तावैदूर्यमण्डितम् ॥ २३ ॥  
-परार्घ्यास्तरणास्तीर्णं सोत्तरच्छदमृद्धिमत् ।  
-विश्वकर्मकृतं दिव्यमुपजह्रुर्वरासनम् ॥ २४ ॥
+सौवर्णं सर्वतोभद्रं मुक्तावैदूर्य-मण्डितम् ॥ २३ ॥  
+परार्घ्यास्तरणास्तीर्णं सोत्तरच्छदम् ऋद्धिमत् ।  
+विश्वकर्मकृतं दिव्यमुपजह्रुर् वरासनम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -664,7 +664,7 @@ After the high-souled monarch had taken his seat, the servants brought to him al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चामरैश्चन्द्ररश्म्याभैर्हेमदण्डैः सुशोभनैः ।  
+चामरैश् चन्द्ररश्म्याभैर् हेम-दण्डैः सुशोभनैः ।  
 दोधूयमानैः शुशुभे विद्युद्भिरिव तोयदः ॥ २७ ॥
 </details>
 

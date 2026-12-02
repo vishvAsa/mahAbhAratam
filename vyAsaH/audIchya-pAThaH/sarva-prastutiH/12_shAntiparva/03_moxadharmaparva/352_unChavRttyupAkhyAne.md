@@ -131,7 +131,7 @@ Agreeably to the Sankhya mode, as also with the aid of Yoga and the due observan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महर्षिर्नारदो राजन् सिद्धस्त्रैलोक्यसम्मतः ।  
+महर्षिर्नारदो राजन् सिद्धस् त्रैलोक्य-सम्मतः ।  
 पर्येति क्रमशो लोकान् वायुरव्याहतो यथा ॥ ५ ॥
 </details>
 
@@ -157,7 +157,7 @@ The Wind is one, but it blows in diverse forms in the world. The great Ocean is 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स कदाचिन्महेष्वास देवराजालयं गतः।  
-सत्कृतश्च महेन्द्रेण प्रत्यासन्नगतोऽभवत् ॥ ६ ॥
+सत्कृतश्च महेन्द्रेण प्रत्यासन्न-गतो ऽभवत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -181,7 +181,7 @@ The person who realises that inconceivable Purusha and comprehends his subtile e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं कृतक्षणमासीनं पर्यपृच्छच्छचीपतिः ।  
+तं कृतक्षणमासीनं पर्यपृच्छच् छचीपतिः ।  
 महर्षे किंचिदाश्चर्यमस्ति दृष्टं त्वयानघ ॥ ७ ॥
 </details>
 

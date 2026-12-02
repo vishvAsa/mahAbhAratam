@@ -168,7 +168,7 @@ I instilled courage into your hearts in order that this Bhima who is possessed o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमसेनादवरजस्तथायं वासवोपमः ।  
+भीमसेनाद् अवरजस्-तथायं वासवोपमः ।  
 विजयो नावसीदेत इति चोद्धर्षणं कृतम् ॥ ७ ॥
 </details>
 
@@ -244,7 +244,7 @@ I acted in that way in order that this lady of well-developed proportions and of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रेक्षतामेव वो भीम वेपन्तीं कदलीमिव।  
-स्त्रीधर्मिणीमरिष्टाङ्गीं तथा द्यूतपराजिताम् ॥ १० ॥  
+स्त्री-धर्मिणीमरिष्टाङ्गीं तथा द्यूतपराजिताम् ॥ १० ॥  
 दुःशासनो यदा मौर्ख्याद् दासीवत् पर्यकर्षत।  
 तदैव विदितं मह्यं पराभूतमिदं कुलम् ॥ ११ ॥
 </details>
@@ -294,7 +294,7 @@ In the very sight of you all, O Bhima, Dussasana, through folly, dragged her tre
 
 केशपक्षे परामृष्टा पापेन हतबुद्धिना।  
 यदा दुःशासनेनैषा तदा मुह्याम्यहं नृपाः ॥ १३ ॥  
-युष्मत्तेजोविवृद्ध्यर्थं मया ह्युद्धर्षणं कृतम्।  
+युष्मत्तेजो-विवृद्ध्य्-अर्थं मया ह्युद्धर्षणं कृतम्।  
 तदानीं विदुलावाक्यैरिति तद् वित्त पुत्रकाः ॥ १४ ॥
 </details>
 
@@ -322,7 +322,7 @@ When she was dragged by her fair locks by the sinful Dussasana with little intel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथं न राजवंशोऽयं नश्येत् प्राप्य सुतान् मम।  
-पाण्डोरिति मया पुत्रास्तस्मादुद्धर्षणं कृतम् ॥ १५ ॥
+पाण्डोरिति मया पुत्रास् तस्माद् उद्धर्षणं कृतम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

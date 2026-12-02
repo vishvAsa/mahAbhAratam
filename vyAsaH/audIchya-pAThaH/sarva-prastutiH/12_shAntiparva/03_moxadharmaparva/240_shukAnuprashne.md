@@ -56,7 +56,7 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योगकृत्यं तु ते कृत्स्नं वर्तयिष्यामि तच्छृणु।  
-एकत्वं बुद्धिमनसोरिन्द्रियाणां च सर्वशः ॥ २ ॥  
+एकत्वं बुद्धि-मनसोर् इन्द्रियाणां च सर्वशः ॥ २ ॥  
 आत्मनो व्यापिनस्तात ज्ञानमेतदनुत्तमम् ।
 </details>
 
@@ -122,7 +122,7 @@ The uniting together of Intellect and Mind, and all the Senses, and the all-perv
 योगदोषान् समुच्छिद्य पञ्च यान् कवयो विदुः ॥ ४ ॥  
 कामं क्रोधं च लोभं च भयं स्वप्नं च पञ्चमम्।  
 क्रोधं शमेन जयति कामं संकल्पवर्जनात् ॥ ५ ॥  
-सत्त्वसंसेवनाद् धीरो निद्रामुच्छेत्तुमर्हति ।
+सत्त्वसंसेवनाद् धीरो निद्रामुच्छेत्तुम् अर्हति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -191,7 +191,7 @@ Desire is conquered by giving up all purposes.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमेतान् योगदोषान् जयेन्नित्यमतन्द्रितः ।  
+एवमेतान् योगदोषान् जयेन् नित्यम् अतन्द्रितः ।  
 अग्नींश्च ब्राह्मणांश्चार्चेद् देवताः प्रणमेत च ॥ ८ ॥
 </details>
 
@@ -415,7 +415,7 @@ If even one of the five senses of a human being be kept unrestrained, all his wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चेन्द्रियाणि संधाय मनसि स्थापयेद् यतिः।  
-यदैतान्यवतिष्ठन्ति मनःषष्ठान्यथात्मनि ॥ १८ ॥  
+यदैतान्यवतिष्ठन्ति मनः-षष्ठान्यथात्मनि ॥ १८ ॥  
 प्रसीदन्ति च संस्थाय तदा ब्रह्म प्रकाशते।
 </details>
 
@@ -514,7 +514,7 @@ Indeed, one then beholds in oneself one's soul like lightning fire in the skies.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं परिमितं कालमाचरन् संशितव्रतः।  
-आसीनो हि रहस्येको गच्छेदक्षरसात्मताम् ॥ २२ ॥
+आसीनो हि रहस्येको गच्छे दक्षरसात्मताम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,8 +569,8 @@ Engaged in the observance of austere vows, the Yogin who conducts himself thus f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिभामुपसर्गांश्चाप्युपसंगृह्य योगतः ।  
-तांस्तत्त्वविदनादृत्य आत्मन्येव निवर्तयेत् ॥ २४ ॥
+प्रतिभाम् उपसर्गांश् चाप्य् उपसंगृह्य योगतः ।  
+तांस्तत्त्व-विदनादृत्य आत्मन्येव निवर्तयेत् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -614,8 +614,8 @@ Annihilation, extension, power to present varied aspects in the same person or b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संनियम्येन्द्रियग्रामं कोष्ठे भाण्डमना इव।  
-एकाग्रं चिन्तयेन्नित्यं योगान्नोद्वेजयेन्मनः ॥ २६ ॥
+संनियम्येन्द्रिय-ग्रामं कोष्ठे भाण्डमना इव।  
+एकाग्रं चिन्तयेन्नित्यं योगान् नोद्वेजयेन् मनः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -712,7 +712,7 @@ One should not associate with another in either speech, act, or thought. Disrega
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यश्चेनमभिनन्देत यश्चैनमपवादयेत् ।  
-समस्तयोश्चाप्युभयोर्नाभिध्यायेच्छुभाशुभम् ॥ ३० ॥
+समस्तयोश्चाप्युभयोर् नाभिध्यायेच्छुभाशुभम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -763,7 +763,7 @@ He should not rejoice at an acquisition or suffer anxiety when he meets with fai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं स्वस्थात्मनः साधोः सर्वत्र समदर्शिनः।  
-षण्मासान्नित्ययुक्तस्य शब्दब्रह्मातिवर्तते ॥ ३२ ॥
+षण्मासान्नित्य-युक्तस्य शब्द-ब्रह्मातिवर्तते ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -787,7 +787,7 @@ Of uniform behaviour towards all beings, he should imitate the wind.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदनार्ताः प्रजा दृष्ट्वा समलोष्टाश्मकाञ्चनः।  
+वेदनार्ताः प्रजा दृष्ट्वा समलोष्टाश्म-काञ्चनः।  
 एतस्मिन् विरतो मार्गे विरमेन्न च मोहितः ॥ ३३ ॥
 </details>
 
@@ -846,7 +846,7 @@ He that has subdued his mind beholds in his own self, by the aid of his own know
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अजं पुराणमजरं सनातनं  
-यदिन्द्रियैरुपलभेत निश्चलैः ।  
+यद् इन्द्रियैर् उपलभेत निश्चलैः ।  
 अणोरणीयो महतो महत्तरं  
 तदात्मना पश्यति मुक्तमात्मवान् ॥ ३५ ॥
 </details>

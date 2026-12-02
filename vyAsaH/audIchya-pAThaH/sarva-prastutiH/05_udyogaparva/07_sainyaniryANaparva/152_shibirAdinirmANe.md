@@ -161,7 +161,7 @@ And Dhrishtadyumna of Prishata's race and that mighty car-warrior of great energ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आसाद्य सरितं पुण्यां कुरुक्षेत्रे हिरण्वतीम्।  
-सूपतीर्थां शुचिजलां शर्करापङ्कवर्जिताम् ॥ ७ ॥  
+सूपतीर्थां शुचिजलां शर्करापङ्क-वर्जिताम् ॥ ७ ॥  
 खानयामास परिखां केशवस्तत्र भारत।  
 गुप्त्यर्थमपि चादिश्य बलं तत्र न्यवेशयत् ॥ ८ ॥  
 विधिर्यः शिबिरस्यासीत् पाण्डवानां महात्मनाम्।  
@@ -201,7 +201,7 @@ And arrived, O Bharata, at the holy Hiranwati which flows through Kurukshetra, w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रभूततरकाष्ठानि दुराधर्षतराणि च ।  
-भक्ष्यभोज्यान्नपानानि शतशोऽथ सहस्रशः ॥ १० ॥  
+भक्ष्य-भोज्यान्नपानानि शतशोऽथ सहस्रशः ॥ १० ॥  
 शिबिराणि महार्हाणि राज्ञां तत्र पृथक् पृथक्।  
 विमानानीव राजेन्द्र निविष्टानि महीतले ॥ ११ ॥
 </details>
@@ -252,7 +252,7 @@ And arrived, O Bharata, at the holy Hiranwati which flows through Kurukshetra, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्याधनुर्वर्मशस्त्राणां तथैव मधुसर्पिषोः ।  
+ज्याधनुर् वर्म-शस्त्राणां तथैव मधुसर्पिषोः ।  
 ससर्जरसपांसूनां राशयः पर्वतोपमाः ॥ १३ ॥
 </details>
 
@@ -317,7 +317,7 @@ And, O monarch, costly tents, incapable of being attacked, apart from one anothe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजाः कण्टकसंनाहा लोहवर्मोत्तरच्छदाः ।  
+गजाः कण्टकसंनाहा लोह-वर्मोत्तरच्-छदाः ।  
 दृश्यन्ते तत्र गिर्याभाः सहस्रशतयोधिनः ॥ १६ ॥
 </details>
 
@@ -372,8 +372,8 @@ And learning that the Pandavas had encamped on that field, their allies, O Bhara
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चरितब्रह्मचर्यास्ते सोमपा भूरिदक्षिणाः ।  
-जयाय पाण्डुपुत्राणां समाजग्मुर्महीक्षितः ॥ १८ ॥
+चरित-ब्रह्मचर्यास्ते सोमपा भूरिदक्षिणाः ।  
+जयाय पाण्डुपुत्राणां समाजग्मुर् महीक्षितः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

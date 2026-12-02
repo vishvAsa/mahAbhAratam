@@ -51,7 +51,7 @@ _शुक्राचार्यने कहा—_ तात! आकाश�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मूर्धा यस्य त्वनन्तं च स्थानं दानवसत्तम।  
-तस्याहं ते प्रवक्ष्यामि विष्णोर्माहात्म्यमुत्तमम् ॥ २ ॥
+तस्याहं ते प्रवक्ष्यामि विष्णोर् माहात्म्यम् उत्तमम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -75,7 +75,7 @@ _शुक्राचार्यने कहा—_ तात! आकाश�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोः संवदतोरेवमाजगाम महामुनिः ।  
+तयोः संवदतोर् एवमाजगाम महामुनिः ।  
 सनत्कुमारो धर्मात्मा संशयच्छेदनाय वै ॥ ३ ॥
 </details>
 
@@ -121,7 +121,7 @@ _शुक्राचार्यने कहा—_ तात! आकाश�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमासीनं महाप्रज्ञमुशना वाक्यमब्रवीत् ।  
-ब्रूह्यस्मै दानवेन्द्राय विष्णोर्माहात्म्यमुत्तमम् ॥ ५ ॥
+ब्रूह्यस्मै दानवेन्द्राय विष्णोर् माहात्म्यम् उत्तमम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -146,7 +146,7 @@ Worshipped by the prince of Asuras and by the sage Usanas, that foremost of sage
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सनत्कुमारस्तु ततः श्रुत्वा प्राह वचोऽर्थवत्।  
-विष्णोर्माहात्म्यसंयुक्तं दानवेन्द्राय धीमते ॥ ६ ॥
+विष्णोर् माहात्म्य-संयुक्तं दानवेन्द्राय धीमते ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -170,7 +170,7 @@ Hearing these words, Sanatkumara uttered the following, fraught with grave impor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शृणु सर्वमिदं दैत्य विष्णोर्माहात्म्यमुत्तमम्।  
+शृणु सर्वमिदं दैत्य विष्णोर् माहात्म्यम् उत्तमम्।  
 विष्णौ जगत् स्थितं सर्वमिति विद्धि परंतप ॥ ७ ॥
 </details>
 
@@ -217,7 +217,7 @@ In course of Time it is He, again, who withdraws all things and in Time it is He
 
 अस्मिन् गच्छन्ति विलयमस्माच्च प्रभवन्त्युत।  
 नैष ज्ञानवता शक्यस्तपसा नैव चेज्यया।  
-सम्प्राप्तुमिन्द्रियाणां तु संयमेनैव शक्यते ॥ ९ ॥
+सम्प्राप्तुम् इन्द्रियाणां तु संयमेनैव शक्यते ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -238,7 +238,7 @@ In course of Time it is He, again, who withdraws all things and in Time it is He
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बाह्ये चाभ्यन्तरे चैव कर्मणोर्मनसि स्थितः।  
-निर्मलीकुरुते बुद्ध्या सोऽमुत्रानन्त्यमश्नुते ॥ १० ॥
+निर्मलीकुरुते बुद्ध्या सो ऽमुत्रानन्त्यम् अश्नुते ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -264,7 +264,7 @@ Into Hari all things merge at the universal destruction and from Him all things 
 
 यथा हिरण्यकर्ता वै रूप्यमग्नौ विशोधयेत्।  
 बहुशोऽतिप्रयत्नेन महताऽऽत्मकृतेन ह ॥ ११ ॥  
-तद्वज्जातिशतैर्जीवः शुद्ध्यतेऽनेन कर्मणा ।  
+तद्वज्जातिशतैर् जीवः शुद्ध्यतेऽनेन कर्मणा ।  
 यत्नेन महता चैवाप्येकजातौ विशुद्ध्यते ॥ १२ ॥
 </details>
 
@@ -336,7 +336,7 @@ Nor can He be obtained by Penances, nor by Sacrifices. The only means by which H
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदेव बहुभिर्माल्यैर्वास्यमानं पुनः पुनः।  
+तदेव बहुभिर् माल्यैर् वास्यमानं पुनः पुनः।  
 विमुञ्चति स्वकं गन्धं माल्यगन्धे च तिष्ठति ॥ १५ ॥  
 एवं जातिशतैर्युक्तो गुणैरेव प्रसङ्गिषु।  
 बुद्ध्या निवर्तते दोषो यत्नेनाभ्यासजेन ह ॥ १६ ॥
@@ -485,7 +485,7 @@ The Supreme Lord creates all creatures mobile and immobile. He is without beginn
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भ्रुवोरनन्तरास्तस्य ग्रहा दानवसत्तम ।  
+भ्रुवोर् अनन्तरास् तस्य ग्रहा दानवसत्तम ।  
 नक्षत्रचक्रं नेत्राभ्यां पादयोर्भूश्च दानव ॥ २३ ॥
 </details>
 
@@ -599,7 +599,7 @@ He is Brahma; He is the highest Righteousness;
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुतिशास्त्रग्रहोपेतः षोडशर्त्विक् क्रतुश्च सः।  
+श्रुति-शास्त्र-ग्रहोपेतः षोडशर्त्विक् क्रतुश्च सः।  
 पितामहश्च विष्णुश्च सोऽश्विनौ स पुरंदरः।  
 मित्रोऽथ वरुणश्चैव यमोऽथ धनदस्तथा ॥ २७ ॥
 </details>
@@ -674,7 +674,7 @@ He is Sat and He is Asat; He is Sruti; He is the scriptures; He is the Sacrifici
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संहारविक्षेपसहस्रकोटी-  
+संहार-विक्षेप-सहस्र-कोटी-  
 स्तिष्ठन्ति जीवाः प्रचरन्ति चान्ये।  
 प्रजाविसर्गस्य च पारिमाण्यं  
 वापीसहस्राणि बहूनि दैत्य ॥ ३० ॥
@@ -703,7 +703,7 @@ Although the Ritwijes seem to behold Him as separate, He is, however, known to t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वाप्यः पुनर्योजनविस्तृतास्ताः  
+वाप्यः पुनर् योजन-विस्तृतास्ताः  
 क्रोशं च गम्भीरतयावगाढाः ।  
 आयामतः पञ्चशताश्च सर्वाः  
 प्रत्येकशो योजनतः प्रवृद्धाः ॥ ३१ ॥  
@@ -845,7 +845,7 @@ If the quality of Sattwa, however, be not gained, Jiva then travels in a round o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शतं सहस्राणि चतुर्दशेह  
-परागतिर्जीवगणस्य दैत्य ।  
+परागतिर् जीव-गणस्य दैत्य ।  
 आरोहणं तत्कृतमेव विद्धि  
 स्थानं तथा निःसरणं च तेषाम् ॥ ३६ ॥
 </details>
@@ -1015,7 +1015,7 @@ He then stays in that condition for the space of a hundred and eight Kalpas.
 
 स देवलोके विहरत्यभीक्ष्णं  
 ततश्च्युतो मानुषतामुपैति ।  
-संहारविक्षेपशतानि चाष्टौ  
+संहार-विक्षेप-शतानि चाष्टौ  
 मर्त्येषु तिष्ठत्यमृतत्वमेति ॥ ४३ ॥
 </details>
 
@@ -1045,7 +1045,7 @@ He then attains once more to the status of a Deva.
 सोऽस्मादथ भ्रश्यति कालयोगात्  
 कृष्णे तले तिष्ठति सर्वकृष्टे।  
 यथा त्वयं सिद्ध्यति जीवलोक-  
-स्तत् तेऽभिधास्याम्यसुरप्रवीर ॥ ४४ ॥
+स्तत् ते ऽभिधास्याम्यसुर-प्रवीर ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1076,7 +1076,7 @@ If while in the status of humanity (for the second time) he falleth through (evi
 दैवानि स व्यूहशतानि सप्त  
 रक्तो हरिद्रोऽथ तथैव शुक्लः।  
 संश्रित्य संधावति शुक्लमेत-  
-मष्टावरानर्च्यतमान् स लोकान् ॥ ४५ ॥
+मष्टावरान् अर्च्यतमान् स लोकान् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1128,7 +1128,7 @@ The highest object of acquisition with one that is White of hue, is that conditi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संहारविक्षेपमनिष्टमेकं  
+संहार-विक्षेप-मनिष्टमेकं  
 चत्वारि चान्यानि वसत्यनीशः ।  
 षष्ठस्य वर्णस्य परा गतिर्या  
 सिद्धावसिद्धस्य गतक्लमस्य ॥ ४७ ॥
@@ -1190,7 +1190,7 @@ As regards that Yogin who is unable to abandon the felicities that Yoga-puissanc
 तस्मादुपावृत्य ततः क्रमेण  
 सोऽग्रेण संतिष्ठति भूतसर्गम् ।  
 स सप्तकृत्वश्च परैति लोकान्  
-संहारविक्षेपकृतप्रभावः ॥ ४९ ॥
+संहार-विक्षेप-कृत-प्रभावः ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1347,7 +1347,7 @@ When his Chitta becomes cleansed by Yoga, and when he practises Samyama, this pe
 स यावदेवास्ति सशेषभुक् ते  
 प्रजाश्च देव्यौ च तथैव शुक्ले।  
 तावत् तदङ्गेषु विशुद्धभावः  
-संयम्य पञ्चेन्द्रियरूपमेतत् ॥ ५४ ॥
+संयम्य पञ्चेन्द्रिय-रूपम् एतत् ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1403,7 +1403,7 @@ Thence he attains to a spot which knows no deterioration, and thence attains to 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्येतदाख्यातमहीनसत्त्व  
+इत्य् एतद् आख्यात-महीनसत्त्व  
 नारायणस्येह बलं मया ते ॥ ५६ ॥
 </details>
 
@@ -1467,7 +1467,7 @@ _वृत्रासुर बोला—_ उदारचित्त मह
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवृत्तमेतद् भगवन् महर्षे  
-महाद्युतेश्चक्रमनन्तवीर्यम् ।  
+महाद्युतेश्चक्रम् अनन्त-वीर्यम् ।  
 विष्णोरनन्तस्य सनातनं तत्  
 स्थानं सर्गा यत्र सर्वे प्रवृत्ताः।  
 स वै महात्मा पुरुषोत्तमो वै  
@@ -1735,7 +1735,7 @@ He who is White of hue, who has taken birth in a pure or stainless race, and who
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हारिद्रवर्णे रक्ते वा वर्तमानस्तु पार्थिव।  
-तिर्यगेवानुपश्येत कर्मभिस्तामसैर्वृतः ॥ ६७ ॥
+तिर्यगेवानुपश्येत कर्मभिस् तामसैर् वृतः ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1784,7 +1784,7 @@ Such a person, O grandsire, is freed from both hell and the status of all interm
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शुद्धाभिजनसम्पन्नाः पाण्डवाः संशितव्रताः ।  
+शुद्धाभिजन-सम्पन्नाः पाण्डवाः संशितव्रताः ।  
 विहृत्य देवलोकेषु पुनर्मानुषमेष्यथ ॥ ६९ ॥
 </details>
 

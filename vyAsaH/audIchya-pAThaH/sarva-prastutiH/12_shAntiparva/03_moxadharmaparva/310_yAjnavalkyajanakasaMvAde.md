@@ -25,7 +25,7 @@ title_full = "310 याज्ञवल्क्यका राजा जनक
 
 धर्माधर्मविमुक्तं यद् विमुक्तं सर्वसंशयात्।  
 जन्ममृत्युविमुक्तं च विमुक्तं पुण्यपापयोः ॥ १ ॥  
-यच्छिवं नित्यमभयं नित्यमक्षरमव्ययम् ।  
+यच्छिवं नित्यमभयं नित्यम् अक्षरमव्ययम् ।  
 शुचि नित्यमनायासं तद् भवान् वक्तुमर्हति ॥ २ ॥
 </details>
 
@@ -77,7 +77,7 @@ _भीष्मजी बोले—_ भरतनन्दन! इस वि�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-याज्ञवल्क्यमृषिश्रेष्ठं दैवरातिर्महायशाः ।  
+याज्ञवल्क्य-मृषिश्रेष्ठं दैवरातिर्महायशाः ।  
 पप्रच्छ जनको राजा प्रश्नं प्रश्नविदां वरम् ॥ ४ ॥
 </details>
 
@@ -207,7 +207,7 @@ If a wicked man from desire of virtue, strives to accomplish an act that is pure
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अष्टौ प्रकृतयः प्रोक्ता विकाराश्चापि षोडश।  
-तत्र तु प्रकृतीरष्टौ प्राहुरध्यात्मचिन्तकाः ॥ १० ॥  
+तत्र तु प्रकृतीरष्टौ प्राहुर् अध्यात्म-चिन्तकाः ॥ १० ॥  
 अव्यक्तं च महान्तं च तथाहङ्कार एव च।  
 पृथिवी वायुराकाशमापो ज्योतिश्च पञ्चमम् ॥ ११ ॥
 </details>
@@ -262,7 +262,7 @@ Similarly, if one, while residing in towns, acts in such a way as to enjoy the f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते विशेषा राजेन्द्र महाभूतेषु पञ्चसु।  
-बुद्धीन्द्रियाण्यथैतानि सविशेषाणि मैथिल ॥ १४ ॥
+बुद्धीन्द्रियाण्य् अथैतानि सविशेषाणि मैथिल ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -281,8 +281,8 @@ Similarly, if one, while residing in towns, acts in such a way as to enjoy the f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनः षोडशकं प्राहुरध्यात्मगतिचिन्तकाः ।  
-त्वं चैवान्ये च विद्वांसस्तत्त्वबुद्धिविशारदाः ॥ १५ ॥
+मनः षोडशकं प्राहुर् अध्यात्म-गति-चिन्तकाः ।  
+त्वं चैवान्ये च विद्वांसस् तत्त्व-बुद्धि-विशारदाः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -383,7 +383,7 @@ Righteousness becomes unrighteousness, and unrighteousness becomes righteousness
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनसस्तु समुद्भूता महाभूता नराधिप।  
-चतुर्थं सर्गमित्येतन्मानसं विद्धि मे मतम् ॥ १९ ॥
+चतुर्थं सर्गमित्येतन्-मानसं विद्धि मे मतम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -408,7 +408,7 @@ Sin is cast off like the filth on one's body,--a little with a little exertion a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शब्दः स्पर्शश्च रूपं च रसो गन्धस्तथैव च।  
-पञ्चमं सर्गमित्याहुर्भौतिकं भूतचिन्तकाः ॥ २० ॥
+पञ्चमं सर्गम् इत्याहुर्भौतिकं भूतचिन्तकाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -428,7 +428,7 @@ Sin is cast off like the filth on one's body,--a little with a little exertion a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रोत्रं त्वक् चैव चक्षुश्च जिह्वा घ्राणं च पञ्चमम्।  
-सर्गं तु षष्ठमित्याहुर्बहुचिन्तात्मकं स्मृतम् ॥ २१ ॥
+सर्गं तु षष्ठमित्य् आहुर्बहु-चिन्तात्मकं स्मृतम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -453,7 +453,7 @@ Withdrawing the mind from evil thoughts, it should always be directed towards go
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधः श्रोत्रेन्द्रियग्राम उत्पद्यति नराधिप।  
-सप्तमं सर्गमित्याहुरेतदैन्द्रियकं स्मृतम् ॥ २२ ॥
+सप्तमं सर्गम् इत्याहुर् एतद् ऐन्द्रियकं स्मृतम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -473,7 +473,7 @@ Withdrawing the mind from evil thoughts, it should always be directed towards go
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऊर्ध्वं स्रोतस्तथा तिर्यगुत्पद्यपि नराधिप।  
-अष्टमं सर्गमित्याहुरेतदार्जवकं स्मृतम् ॥ २३ ॥
+अष्टमं सर्गम् इत्याहुर् एतद् आर्जवकं स्मृतम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -504,7 +504,7 @@ Verily, the root of the benefit (which thus becomes his here and hereafter) is u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तिर्यक्‌स्रोतस्त्वधःस्रोत उत्पद्यति नराधिप ।  
-नवमं सर्गमित्याहुरेतदार्जवकं बुधाः ॥ २४ ॥
+नवमं सर्गम् इत्याहुर् एतद् आर्जवकं बुधाः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -555,7 +555,7 @@ Yayati, also, though his merits had become exhausted (in consequence of his boas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत ऊर्ध्वं महाराज गुणस्यैतस्य तत्त्वतः।  
-महात्मभिरनुप्रोक्तां कालसंख्यां निबोध मे ॥ २६ ॥
+महात्मभिर् अनुप्रोक्तां कालसंख्यां निबोध मे ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

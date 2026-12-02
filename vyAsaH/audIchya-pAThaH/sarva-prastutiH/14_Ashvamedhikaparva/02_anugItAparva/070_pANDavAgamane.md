@@ -141,8 +141,8 @@ The Bharata ladies became filled with joy.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणान् वाचयामासुर्गोविन्दस्यैव शासनात् ।  
-ततस्ता मुदिताः सर्वाः प्रशशंसुर्जनार्दनम् ॥ ५ ॥
+ब्राह्मणान् वाचयामासुर् गोविन्दस्यैव शासनात् ।  
+ततस्ता मुदिताः सर्वाः प्रशशंसुर् जनार्दनम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -211,8 +211,8 @@ Indeed, the wives of those Bharata lions, viz., Kunti and Drupada's daughter and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र मल्ला नटाश्चैव ग्रन्थिकाः सौख्यशायिकाः ॥ ७ ॥  
-सूतमागधसंघाश्चाप्यस्तुवंस्तं जनार्दनम् ।  
-कुरुवंशस्तवाख्याभिराशीर्भिर्भरतर्षभ ॥ ८ ॥
+सूत-मागध-संघाश् चाप्यस्तुवंस् तं जनार्दनम् ।  
+कुरु-वंशस्तवाख्याभिर् आशीर्भिर्भरतर्षभ ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -310,7 +310,7 @@ The other chiefs of the Vrishni race, did the same.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिक्षीणे कुले यस्माज्जातोऽयमभिमन्युजः ॥ ११ ॥  
+परिक्षीणे कुले यस्माज् जातोऽयम् अभिमन्यु-जः ॥ ११ ॥  
 परिक्षिदिति नामास्य भवत्वित्यब्रवीत् तदा।
 </details>
 
@@ -342,7 +342,7 @@ Then the puissant Janarddana, firmly adhering to truth, bestowed a name on the i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽवर्धत यथाकालं पिता तव जनाधिप ॥ १२ ॥  
-मनःप्रह्लादनश्चासीत् सर्वलोकस्य भारत ।
+मनः-प्रह्लादनश्चासीत् सर्वलोकस्य भारत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -403,7 +403,7 @@ When thy father was a month old, O hero, the Pandavas came back to their capital
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् समीपगतान् श्रुत्वा निर्ययुर्वृष्णिपुङ्गवाः ॥ १४ ॥
+तान् समीपगतान् श्रुत्वा निर्ययुर् वृष्णि-पुङ्गवाः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -428,7 +428,7 @@ When thy father was a month old, O hero, the Pandavas came back to their capital
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलंचक्रुश्च माल्यौघैः पुरुषा नागसाह्वयम्।  
-पताकाभिर्विचित्राभिर्ध्वजैश्च विविधैरपि ॥ १५ ॥
+पताकाभिर् विचित्राभिर् ध्वजैश् च विविधैरपि ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -460,7 +460,7 @@ The citizens also, O king, adorned their respective mansions.
 
 वेश्मानि समलंचक्रुः पौराश्चापि जनेश्वर।  
 देवतायतनानां च पूजाः सुविविधास्तथा ॥ १६ ॥  
-संदिदेशाथ विदुरः पाण्डुपुत्रप्रियेप्सया ।  
+संदिदेशाथ विदुरः पाण्डुपुत्र-प्रियेप्सया ।  
 राजमार्गाश्च तत्रासन् सुमनोभिरलंकृताः ॥ १७ ॥
 </details>
 
@@ -551,7 +551,7 @@ The principal streets of the city were adorned with flowers. Indeed, the city wa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अघोषयंस्तदा चापि पुरुषा राजधूर्गताः।  
-सर्वराष्ट्रविहारोऽद्य रत्नाभरणलक्षणः ॥ २१ ॥
+सर्व-राष्ट्र-विहारो ऽद्य रत्नाभरणलक्षणः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

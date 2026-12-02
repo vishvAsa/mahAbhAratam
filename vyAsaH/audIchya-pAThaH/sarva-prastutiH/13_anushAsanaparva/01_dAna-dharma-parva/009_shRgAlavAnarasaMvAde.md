@@ -118,7 +118,7 @@ Whatever good acts such a person does between the day of his birth and that of h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथैतद् वचनं प्राहुर्धर्मशास्त्रविदो जनाः।  
+अथैतद् वचनं प्राहुर्-धर्म-शास्त्र-विदो जनाः।  
 निशम्य भरतश्रेष्ठ बुद्‌ध्या परमयुक्तया ॥ ६ ॥
 </details>
 
@@ -178,7 +178,7 @@ Persons conversant with the scriptures are also of opinion that such a man may b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ।  
 शृगालस्य च संवादं वानरस्य च भारत ॥ ८ ॥
 </details>
 
@@ -691,7 +691,7 @@ Verily, the making of gifts is the highest of acts that one can achieve. By the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महद्धि भरतश्रेष्ठ ब्राह्मणस्तीर्थमुच्यते ।  
+महद्धि भरतश्रेष्ठ ब्राह्मणस् तीर्थमुच्यते ।  
 वेलायां न तु कस्यांचिद् गच्छेद्‌ विप्रो ह्यपूजितः ॥ २८ ॥
 </details>
 

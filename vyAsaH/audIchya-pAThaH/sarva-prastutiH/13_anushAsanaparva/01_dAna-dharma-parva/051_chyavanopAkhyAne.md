@@ -998,7 +998,7 @@ I am competent to proclaim a part only of the merits that attach to kine.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रसादयामहे विद्वन् भवन्तं प्रणता वयम्।  
-अनुग्रहार्थमस्माकमियं गौः प्रतिगृह्यताम् ॥ ३७ ॥
+अनुग्रहार्थम् अस्माकम् इयं गौः प्रतिगृह्यताम् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1047,7 +1047,7 @@ I have not the ability to exhaust the subject!'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृपणस्य च यच्चक्षुर्मुनेराशीविषस्य च।  
+कृपणस्य च यच्-चक्षुर् मुनेर् आशी-विषस्य च।  
 नरं समूलं दहति कक्षमग्निरिव ज्वलन् ॥ ३८ ॥
 </details>
 
@@ -1092,7 +1092,7 @@ _च्यवन बोले—_ निषादगण! किसी दीन-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तस्य प्रभावात् ते महर्षेर्भावितात्मनः।  
+ततस्तस्य प्रभावात् ते महर्षेर् भावितात्मनः।  
 निषादास्तेन वाक्येन सह मत्स्यैर्दिवं ययुः ॥ ४० ॥
 </details>
 
@@ -1221,7 +1221,7 @@ Like unto a second Indra, the chief of the celestials, he accepted the boon abou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समाप्तदीक्षश्च्यवनस्ततोऽगच्छत् स्वमाश्रमम् ।  
+समाप्त-दीक्षश्च्यवनस्ततो ऽगच्छत् स्वमाश्रमम् ।  
 गविजश्च महातेजाः स्वमाश्रमपदं ययौ ॥ ४५ ॥
 </details>
 

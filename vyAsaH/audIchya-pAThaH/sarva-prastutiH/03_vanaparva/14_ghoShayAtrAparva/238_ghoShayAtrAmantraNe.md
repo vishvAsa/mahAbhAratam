@@ -84,7 +84,7 @@ Soon after, however, the prince became melancholy and addressing the speaker sai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिदेवति तान् वीरान् धृतराष्ट्रो महीपतिः।  
-मन्यतेऽभ्यधिकांश्चापि तपोयोगेन पाण्डवान् ॥ ३ ॥
+मन्यतेऽभ्यधिकांश् चापि तपोयोगेन पाण्डवान् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -479,7 +479,7 @@ And when I shall be sitting with Bhishma--that best of the Kurus--thou wilt, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दुर्योधनं कर्णः प्रहसन्निदमब्रवीत्।  
+ततो दुर्योधनं कर्णः प्रहसन्निदम् अब्रवीत्।  
 उपायः परिदृष्टोऽयं तं निबोध जनेश्वर ॥ १८ ॥
 </details>
 

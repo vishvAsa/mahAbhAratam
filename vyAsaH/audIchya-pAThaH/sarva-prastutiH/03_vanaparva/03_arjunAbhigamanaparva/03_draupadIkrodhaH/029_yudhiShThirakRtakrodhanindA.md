@@ -98,7 +98,7 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रोधमूलो विनाशो हि प्रजानामिह दृश्यते।  
-तत् कथं मादृशः क्रोधमुत्सृजेल्लोकनाशनम् ॥ ३ ॥
+तत् कथं मादृशः क्रोधमुत्सृजेल् लोक-नाशनम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -128,7 +128,7 @@ That man, again, who always giveth way to anger, reapeth adversity from his fier
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रुद्धः पापं नरः कुर्यात् क्रुद्धो हन्याद् गुरूनपि।  
-क्रुद्धः परुषया वाचा श्रेयसोऽप्यवमन्यते ॥ ४ ॥
+क्रुद्धः परुषया वाचा श्रेयसोऽप्य् अवमन्यते ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -227,7 +227,7 @@ In fact, he may be regarded to be the physician of the two (viz., himself and an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं क्रोधं वर्जितं धीरैः कथमस्मद्विधश्चरेत्।  
+तं क्रोधं वर्जितं धीरैः कथम् अस्मद्-विधश्-चरेत्।  
 एतद् द्रौपदि संधाय न मे मन्युः प्रवर्धते ॥ ८ ॥
 </details>
 
@@ -258,7 +258,7 @@ If a weak man, persecuted by others, foolishly becometh angry towards men that a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मानं च परांश्चैव त्रायते महतो भयात्।  
-क्रुध्यन्तमप्रतिक्रुध्यन् द्वयोरेष चिकित्सकः ॥ ९ ॥
+क्रुध्यन्तमप्रतिक्रुध्य्-अन् द्वयोरेष चिकित्सकः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -288,7 +288,7 @@ If a weak man, persecuted by others, foolishly becometh angry towards men that a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मूढो यदि क्लिश्यमानः क्रुध्यतेऽशक्तिमान् नरः।  
-बलीयसां मनुष्याणां त्यजत्यात्मानमात्मना ॥ १० ॥
+बलीयसां मनुष्याणां त्यजत्यात्मानम् आत्मना ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -389,7 +389,7 @@ Therefore, O daughter of Drupada, it hath been said that a weak man should alway
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्माद् बलवता चैव दुर्बलेन च नित्यदा।  
-क्षन्तव्यं पुरुषेणाहुरापत्स्वपि विजानता ॥ १३ ॥
+क्षन्तव्यं पुरुषेणाहुर् आपत्स्व् अपि विजानता ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -433,7 +433,7 @@ It is for this reason hath it been said that a wise man, whether strong or weak,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्यं चानृततः श्रेयो नृशंस्याच्चानृशंसता।  
+सत्यं चानृततः श्रेयो नृशंस्याच् चानृशंसता।  
 तमेवं बहुदोषं तु क्रोधं साधुविवर्जितम् ॥ १५ ॥  
 मादृशः प्रसृजेत् कस्मात् सुयोधनवधादपि।
 </details>
@@ -467,7 +467,7 @@ How can one like me, therefore, even for the purpose of slaying Duryodhana, exhi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेजस्वीति यमाहुर्वै पण्डिता दीर्घदर्शिनः ॥ १६ ॥  
-न क्रोधोऽभ्यन्तरस्तस्य भवतीति विनिश्चितम्।
+न क्रोधो ऽभ्यन्तरस् तस्य भवतीति विनिश्चितम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -729,7 +729,7 @@ Therefore, the man possessing force of character should ever banish wrath to a d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदि सर्वमबुद्धीनामतिक्रान्तमचेतसाम् ।  
+यदि सर्वम् अबुद्धीनाम् अतिक्रान्तमचेतसाम् ।  
 अतिक्रमो मद्विधस्य कथंस्वित् स्यादनिन्दिते ॥ २४ ॥
 </details>
 
@@ -830,8 +830,8 @@ Even one who hath abandoned the excellent virtues of his own order, it is certai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आक्रुष्टः पुरुषः सर्वं प्रत्याक्रोशेदनन्तरम्।  
-प्रतिहन्याद्धतश्चैव तथा हिंस्याच्च हिंसितः ॥ २७ ॥
+आक्रुष्टः पुरुषः सर्वं प्रत्याक्रोशेद् अनन्तरम्।  
+प्रतिहन्याद् धतश् चैव तथा हिंस्याच्च हिंसितः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -924,7 +924,7 @@ For, O thou of handsome face, know that the birth of creatures is due to peace!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ताः क्षिपेरन् प्रजाः सर्वाः क्षिप्रं द्रौपदि तादृशे।  
-तस्मान्मन्युर्विनाशाय प्रजानामभवाय च ॥ ३० ॥
+तस्मान्मन्युर् विनाशाय प्रजानामभवाय च ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1044,7 +1044,7 @@ And because it is seen that there are in the world men who are forgiving like th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रभाववानपि नरस्तस्य लोकाः सनातनाः।  
-क्रोधनस्त्वल्पविज्ञानः प्रेत्य चेह च नश्यति ॥ ३४ ॥
+क्रोधनस्त्व् अल्प-विज्ञानः प्रेत्य चेह च नश्यति ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1254,7 +1254,7 @@ forgiveness is quiet of mind.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तां क्षमां तादृशीं कृष्णे कथमस्मद्विधस्त्यजेत्।  
+तां क्षमां तादृशीं कृष्णे कथम् अस्मद्-विधस् त्यजेत्।  
 यस्यां ब्रह्म च सत्यं च यज्ञा लोकाश्च धिष्ठिताः॥४१॥
 </details>
 
@@ -1498,7 +1498,7 @@ And Somadatta and Yuyutshu and Drona's son and our grandsire Vyasa, every one of
 कालोऽयं दारुणः प्राप्तो भरतानामभूतये।  
 निश्चितं मे सदैवैतत् पुरस्तादपि भाविनि ॥ ५० ॥  
 सुयोधनो नार्हतीति क्षमामेवं न विन्दति।  
-अर्हस्तत्राहमित्येवं तस्मान्मां विन्दते क्षमा ॥ ५१ ॥
+अर्हस्त-त्राहमित्य्-एवं तस्मान्मां विन्दते क्षमा ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -94,7 +94,7 @@ We are all relations of the Naga chief with whom thou hast business.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते सर्वे समतिक्रम्य विप्रमभ्यर्च्य चासकृत्।  
-ऊचुर्वाक्यमसंदिग्धमातिथेयस्य बान्धवाः ॥ ४ ॥
+ऊचुर् वाक्यमसंदिग्-धमातिथेयस्य बान्धवाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -134,7 +134,7 @@ We are all relations of the Naga chief with whom thou hast business.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्मानभिगतश्चासि वयं च त्वामुपस्थिताः।  
-कार्यं चातिथ्यमस्माभिर्वयं सर्वे कुटुम्बिनः ॥ ६ ॥
+कार्यं चातिथ्यमस्माभिर् वयं सर्वे कुटुम्बिनः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -210,7 +210,7 @@ Roots or fruits, leaves, or water, or rice or meat, O best of Brahmanas, it beho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न हि नो भ्रूणहा कश्चिज्जातापद्यनृतोऽपि वा।  
+न हि नो भ्रूणहा कश्चिज्जातापद्यनृतो ऽपि वा।  
 पूर्वाशी वा कुले ह्यस्मिन् देवतातिथिबन्धुषु ॥ ९ ॥
 </details>
 
@@ -267,7 +267,7 @@ _ब्राह्मणने कहा—_ नागगण! आपलोग�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद्यष्टरात्रेऽतिक्रान्ते नागमिष्यति पन्नगः ।  
+यद्य्-अष्ट-रात्रे ऽतिक्रान्ते नागमिष्यति पन्नगः ।  
 तदाहारं करिष्यामि तन्निमित्तमिदं व्रतम् ॥ ११ ॥
 </details>
 

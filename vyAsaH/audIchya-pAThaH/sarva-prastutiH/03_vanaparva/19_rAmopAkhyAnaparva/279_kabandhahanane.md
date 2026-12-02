@@ -23,7 +23,7 @@ title_full = "279 रावणद्वारा जटायुका वध, �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सखा दशरथस्यासीज्जटायुररुणात्मजः ।  
+सखा दशरथस्यासीज्जटायुर् अरुणात्मजः ।  
 गृध्रराजो महावीरः सम्पातिर्यस्य सोदरः ॥ १ ॥
 </details>
 
@@ -135,7 +135,7 @@ And beholding his daughter-in-law Sita on the lap of Ravana, that ranger of the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पक्षतुण्डप्रहारैश्च शतशो जर्जरीकृतम् ।  
+पक्ष-तुण्ड-प्रहारैश् च शतशो जर्जरीकृतम् ।  
 चक्षार रुधिरं भूरि गिरिः प्रस्रवणैरिव ॥ ५ ॥
 </details>
 
@@ -226,7 +226,7 @@ How canst thou, O Rakshasa, ravish her when I am alive? If thou dost not release
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्र यत्र तु वैदेही पश्यत्याश्रममण्डलम्।  
+यत्र यत्र तु वैदेही पश्यत्याश्रम् अमण्डलम्।  
 सरो वा सरितो वापि तत्र मुञ्चति भूषणम् ॥ ८ ॥
 </details>
 
@@ -252,7 +252,7 @@ And he mangled him in a hundred different parts of his body by striking him with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा ददर्श गिरिप्रस्थे पञ्च वानरपुङ्गवान्।  
-तत्र वासो महद्दिव्यमुत्ससर्ज मनस्विनी ॥ ९ ॥
+तत्र वासो महद्-दिव्यम् उत्स-सर्ज मनस्विनी ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -327,7 +327,7 @@ And blood began to flow as copiously from Ravana's body as water from a mountain
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राकारवप्रसम्बाधां निर्मितां विश्वकर्मणा ।  
+प्राकारव-प्रसम्बाधां निर्मितां विश्वकर्मणा ।  
 प्रविवेश पुरीं लङ्कां ससीतो राक्षसेश्वरः ॥ १२ ॥
 </details>
 
@@ -493,7 +493,7 @@ Then Lakshmana told him everything about what Sita had said, especially that unb
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दह्यमानेन तु हृदा रामोऽभ्यपतदाश्रमम्।  
+दह्यमानेन तु हृदा रामो-ऽभ्यपतद् आश्रमम्।  
 स ददर्श तदा गृध्रं निहतं पर्वतोपमम् ॥ १८ ॥
 </details>
 
@@ -696,7 +696,7 @@ Hearing these words of his, both Rama and his brother put aside their excellent 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःखशोकसमाविष्टौ वैदेहीहरणार्दितौ ।  
-जग्मतुर्दण्डकारण्यं दक्षिणेन परंतपौ ॥ २६ ॥
+जग्म-तुर्दण्ड-कारण्यं दक्षिणेन परंतपौ ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -941,7 +941,7 @@ They only that are fortunate will behold thy face, like unto the moon emerged fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं बहुविधं धीमान् विललाप स लक्ष्मणः।  
-तमुवाचाथ काकुत्स्थः सम्भ्रमेष्वप्यसम्भ्रमः ॥ ३५ ॥
+तमुवाचाथ काकुत्स्थः सम्भ्रमेष्व् अप्य् असम्भ्रमः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -996,7 +996,7 @@ Cut thou off his right arm and I shall cut off his left.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवं वदता तस्य भुजो रामेण पातितः।  
-खड्‌गेन भृशतीक्ष्णेन निकृत्तस्तिलकाण्डवत् ॥ ३७ ॥
+खड्‌गेन भृशतीक्ष्णेन निकृत्तस् तिल-काण्डवत् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1212,7 +1212,7 @@ Repairing unto him, inform of thy cause of sorrow. In plight very much like thy 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतावच्छक्यमस्माभिर्वक्तुं द्रष्टासि जानकीम् ।  
+एतावच् छक्यम् अस्माभिर् वक्तुं द्रष्टासि जानकीम् ।  
 ध्रुवं वानरराजस्य विदितो रावणालयः ॥ ४७ ॥
 </details>
 

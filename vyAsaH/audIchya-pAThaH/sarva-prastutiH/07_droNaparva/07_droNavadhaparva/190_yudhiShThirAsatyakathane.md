@@ -74,7 +74,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युध्यमाना महाराज पञ्चालाः सृञ्जयास्तथा।  
-द्रोणमेवाभ्ययुर्युद्धे योधयन्तो महारथाः ॥ ३ ॥
+द्रोणमेवाभ्ययुर् युद्धे योधयन्तो महारथाः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -138,7 +138,7 @@ The great car-warriors of the Pandava army, endued with might and energy, though
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृष्ट्वाश्वनरयोधानां विपुलं च क्षयं युधि।  
+दृष्ट्वाश्व-नर-योधानां विपुलं च क्षयं युधि।  
 पाण्डवेया महाराज नाशशंसुर्जयं तदा ॥ ६ ॥
 </details>
 
@@ -214,7 +214,7 @@ Conversant with the ways of morality, Arjuna (who alone is a match for him) will
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रस्तान् कुन्तीसुतान्‌ दृष्ट्‌वा द्रोणसायकपीडितान्।  
-मतिमान् श्रेयसे युक्तः केशवोऽर्जुनमब्रवीत् ॥ ९ ॥
+मतिमान् श्रेयसे युक्तः केशवो ऽर्जुनम् अब्रवीत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -359,8 +359,8 @@ This advice, however, O kin was not approved by Kunti's son, Dhananjaya. Others 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो भीमो महाबाहुरनीके स्वे महागजम् ॥ १४ ॥  
-जघान गदया राजन्नश्वत्थामानमित्युत ।  
-परप्रमथनं घोरं मालवस्येन्द्रवर्मणः ॥ १५ ॥
+जघान गदया राजन्न-श्वत्थामानमित्युत ।  
+परप्रमथनं घोरं मालवस्येन्द्र-वर्मणः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -491,7 +491,7 @@ Recollecting however, the prowess of his son, he soon came to regard that intell
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स लब्ध्वा चेतनां द्रोणः क्षणेनैव समाश्वसत्।  
-अनुचिन्त्यात्मनः पुत्रमविषह्यमरातिभिः ॥ २० ॥
+अनुचिन्त्यात्मनः पुत्रम् अविषह्यम् अरातिभिः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -515,7 +515,7 @@ Indeed, soon recovering his senses, he became comforted, remembering that his so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स पार्षतमभिद्रुत्य जिघांसुर्मृत्युमात्मनः ।  
+स पार्षतमभिद्रुत्य जिघांसुर्मृत्युम् आत्मनः ।  
 अवाकिरत् सहस्रेण तीक्ष्णानां कङ्कपत्रिणाम् ॥ २१ ॥
 </details>
 
@@ -541,7 +541,7 @@ Rushing towards the son of Prishata and desirous of slaying that hero who had be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं विंशतिसहस्राणि पञ्चालानां नरर्षभाः।  
-तथा चरन्तं संग्रामे सर्वतोऽवाकिरञ्छरैः ॥ २२ ॥
+तथा चरन्तं संग्रामे सर्वतो ऽवाकिरञ्छरैः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -654,7 +654,7 @@ Filled with wrath and desirous of compassing the destruction of those brave Panc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमानाः समरे भारद्वाजेन पार्थिवाः।  
-मेदिन्यामन्वकीर्यन्त वातनुन्ना इव द्रुमाः ॥ २७ ॥
+मेदिन्याम् अन्व-कीर्यन्त वातनुन्ना इव द्रुमाः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -780,7 +780,7 @@ Once more slaying five hundred Matsyas, and six thousand elephants, he slew ten 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षत्रियाणामभावाय दृष्ट्‌वा द्रोणमवस्थितम् ।  
-ऋषयोऽभ्यागतास्तूर्णं हव्यवाहपुरोगमाः ॥ ३२ ॥
+ऋषयोऽभ्यागतास् तूर्णं हव्यवाहपुरोगमाः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -799,7 +799,7 @@ Once more slaying five hundred Matsyas, and six thousand elephants, he slew ten 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विश्वामित्रो जमदग्निर्भरद्वाजोऽथ गौतमः ।  
+विश्वामित्रो जमदग्निर्भरद्वाजो ऽथ गौतमः ।  
 वसिष्ठः कश्यपोऽत्रिश्च ब्रह्मलोकं निनीषवः ॥ ३३ ॥
 </details>
 
@@ -846,7 +846,7 @@ Beholding Drona stationed on the field for the extermination of the Kshatriya ra
 
 त एनमब्रुवन् सर्वे द्रोणमाहवशोभिनम्।  
 अधर्मतः कृतं युद्धं समयो निधनस्य ते ॥ ३५ ॥  
-न्यस्यायुधं रणे द्रोण समीक्षास्मानवस्थितान्।  
+न्यस्यायुधं रणे द्रोण समीक्षा-स्मानवस्थितान्।  
 नातः क्रूरतरं कर्म पुनः कर्तुमिहार्हसि ॥ ३६ ॥
 </details>
 
@@ -1143,10 +1143,10 @@ By telling an untruth for saving a life, one is not touched by sin. There is no 
 
 तयोः संवदतोरेवं भीमसेनोऽब्रवीदिदम् ॥ ४८ ॥  
 श्रुत्वैवं तु महाराज वधोपायं महात्मनः।  
-गाहमानस्य ते सेनां मालवस्येन्द्रवर्मणः ॥ ४९ ॥  
+गाहमानस्य ते सेनां मालवस्येन्द्र-वर्मणः ॥ ४९ ॥  
 अश्वत्थामेति विख्यातो गजः शक्रगजोपमः।  
 निहतो युधि विक्रम्य ततोऽहं द्रोणमब्रुवम् ॥ ५० ॥  
-अश्वत्थामा हतो ब्रह्मन्निवर्तस्वाहवादिति ।  
+अश्वत्थामा हतो ब्रह्मन्निवर्तस्वाहवाद् इति ।  
 नूनं नाश्रद्दधद् वाक्यमेष मे पुरुषर्षभः ॥ ५१ ॥
 </details>
 
@@ -1221,7 +1221,7 @@ Desirous of victory as thou art, accept the advice of Govinda. Tell Drona, O Kin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य तद् वचनं श्रुत्वा कृष्णवाक्यप्रचोदितः।  
+तस्य तद् वचनं श्रुत्वा कृष्ण-वाक्य-प्रचोदितः।  
 भावित्वाच्च महाराज वक्तुं समुपचक्रमे ॥ ५४ ॥
 </details>
 
@@ -1300,7 +1300,7 @@ Hearing those words of Bhima and induced by the counsels of Krishna, and owing a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युधिष्ठिरात्‌ तु तद् वाक्यं श्रुत्वा द्रोणो महारथः।  
-पुत्रव्यसनसंतप्तो निराशो जीवितेऽभवत् ॥ ५७ ॥
+पुत्र-व्यसन-संतप्तो निराशो जीवितेऽभवत् ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

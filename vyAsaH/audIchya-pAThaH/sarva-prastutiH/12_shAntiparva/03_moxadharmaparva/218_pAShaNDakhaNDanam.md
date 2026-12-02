@@ -53,7 +53,7 @@ _युधिष्ठिरने पूछा—_ सदाचारके ज
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 येन वृत्तेन धर्मज्ञः स जगाम महत्सुखम् ॥ २ ॥
 </details>
 
@@ -74,7 +74,7 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जनको जनदेवस्तु मिथिलायां जनाधिपः।  
-और्ध्वदेहिकधर्माणामासीद् युक्तो विचिन्तने ॥ ३ ॥
+और्ध्वदेहिक-धर्माणाम् आसीद् युक्तो विचिन्तने ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -168,7 +168,7 @@ Once upon a time a great ascetic of the name of Panchasikha, the son of Kapila, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वसंन्यासधर्माणां तत्त्वज्ञानविनिश्चये ।  
+सर्व-संन्यास-धर्माणां तत्त्व-ज्ञान-विनिश्चये ।  
 सुपर्यवसितार्थश्च निर्द्वन्द्वो नष्टसंशयः ॥ ७ ॥
 </details>
 
@@ -189,7 +189,7 @@ Once upon a time a great ascetic of the name of Panchasikha, the son of Kapila, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋषीणामाहुरेकं तं यं कामानावृतं नृषु।  
-शाश्वतं सुखमत्यन्तमन्विच्छन्तं सुदुर्लभम् ॥ ८ ॥
+शाश्वतं सुखम् अत्यन्तम् अन्विच्छन्तं सुदुर्लभम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ He was the foremost of all the disciples of Asuri and was called the undying. He
 तं समासीनमागम्य कापिलं मण्डलं महत्।  
 पञ्चस्रोतसि निष्णातः पञ्चरात्रविशारदः ॥ ११ ॥  
 पञ्चज्ञः पञ्चकृत्पञ्चगुणः पञ्चशिखः स्मृतः।  
-पुरुषावस्थमव्यक्तं परमार्थं न्यवेदयत् ॥ १२ ॥
+पुरुषावस्थम् अव्यक्तं परमार्थं न्यवेदयत् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -303,7 +303,7 @@ There was a certain Brahmani of the name of Kapila.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इष्टसत्रेण संसिद्धो भूयश्च तपसाऽऽसुरिः।  
-क्षेत्रक्षेत्रज्ञयोर्व्यक्तिं बुबुधे देवदर्शनः ॥ १३ ॥
+क्षेत्र-क्षेत्र-ज्ञयोर्व्यक्तिं बुबुधे देवदर्शनः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -385,7 +385,7 @@ He also discoursed upon that Delusion for whose sake is the practice of religion
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतन्मे भगवानाह कापिलेयस्य सम्भवम्।  
-तस्य तत् कापिलेयत्वं सर्ववित्त्वमनुत्तमम् ॥ १७ ॥
+तस्य तत् कापिलेयत्वं सर्व-वित्त्वम् अनुत्तमम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ Sceptics say that when death (of the body) is seen and is a matter of direct evi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जनकस्त्वभिसंरक्तः कापिलेयानुदर्शनात् ।  
+जनकस् त्व् अभिसंरक्तः कापिलेयानुदर्शनात् ।  
 उत्सृज्य शतमाचार्यान् पृष्ठतोऽनुजगाम तम् ॥ १९ ॥
 </details>
 
@@ -480,8 +480,8 @@ If that be regarded as existent which does not really exist in the world, then i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जातिनिर्वेदमुक्त्वा स कर्मनिर्वेदमब्रवीत् ।  
-कर्मनिर्वेदमुक्त्वा च सर्वनिर्वेदमब्रवीत् ॥ २१ ॥
+जातिनिर्वेदमुक्त्वा स कर्म-निर्वेदम् अब्रवीत् ।  
+कर्मनिर्वेदमुक्त्वा च सर्व-निर्वेदम् अब्रवीत् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -617,7 +617,7 @@ They are believed to exist in subtile forms.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्ति नास्तीति चाप्येतत् तस्मिन्नसति लक्षणे।  
-किमधिष्ठाय तद् ब्रूयाल्लोकयात्राविनिश्चयम् ॥ २६ ॥
+किमधिष्ठाय तद् ब्रूयाल् लोक-यात्रा-विनिश्चयम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -688,7 +688,7 @@ Another argument against the sceptic is that his proposition implies a destructi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रेतो वटकणीकायां घृतपाकाधिवासनम् ।  
-जातिः स्मृतिरयस्कान्तः सूर्यकान्तोऽम्बुभक्षणम् ॥ २९ ॥
+जातिः स्मृतिरयस्कान्तः सूर्य-कान्तो ऽम्बुभक्षणम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -715,7 +715,7 @@ These that have been mentioned, and that have material forms, cannot possibly be
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रेतीभूतेऽत्ययश्चैव देवताद्युपयाचनम् ।  
+प्रेतीभूते ऽत्ययश्चैव देवताद्युपयाचनम् ।  
 मृते कर्मनिवृत्तिश्च प्रमाणमिति निश्चयः ॥ ३० ॥
 </details>
 
@@ -867,7 +867,7 @@ They maintain that that ignorance being ingrained in an imperceptible way, one m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं सति च का प्रीतिर्दानविद्यातपोबलैः।  
+एवं सति च का प्रीतिर् दान-विद्या-तपोबलैः।  
 यदस्याचरितं कर्म सर्वमन्यत् प्रपद्यते ॥ ३६ ॥
 </details>
 
@@ -893,7 +893,7 @@ Then, again if the being that is the result of a rebirth be really different fro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि ह्ययमिहैवान्यैः प्राक् कृतैर्दुःखितो भवेत्।  
-सुखितो दुःखितो वापि दृश्यादृश्यविनिर्णयः ॥ ३७ ॥
+सुखितो दुःखितो वापि दृश्यादृश्य-विनिर्णयः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1119,7 +1119,7 @@ These, however, have soon to meet with a much larger measure of sorrow, and then
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्थांस्तथात्यन्तसुखावहांश्च  
+अर्थांस् तथात्यन्त-सुखा-वहांश् च  
 लिप्सन्त एते बहवो विशुष्काः।  
 महत्तरं दुःखमनुप्रपन्ना  
 हित्वाऽऽमिषं मृत्युवशं प्रयान्ति ॥ ४६ ॥
@@ -1149,7 +1149,7 @@ What use has one, who is destined to destruction and whose life is unstable, wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विनाशिनो ह्यध्रुवजीवितस्य  
-किं बन्धुभिर्भिन्नपरिग्रहैश्च ।  
+किं बन्धुभिर् भिन्न-परिग्रहैश् च ।  
 विहाय यो गच्छति सर्वमेव  
 क्षणेन गत्वा न निवर्तते च ॥ ४७ ॥
 </details>
@@ -1178,7 +1178,7 @@ What use has one, who is destined to destruction and whose life is unstable, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूव्योमतोयानलवायवोऽपि  
+भूव्योमतोयानलवायवो ऽपि  
 सदा शरीरं प्रतिपालयन्ति ।  
 इतीदमालक्ष्य रतिः कुतो भवेद्  
 विनाशिनोऽप्यस्य न शर्म विद्यते ॥ ४८ ॥
@@ -1207,8 +1207,8 @@ He who encounters death after having cast off all these, passes easily out of th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदमनुपधिवाक्यमच्छलं  
-परमनिरामयमात्मसाक्षिकम् ।  
+इदम् अनुपधिवाक्यमच्छलं  
+परम-निरामयम् आत्म-साक्षिकम् ।  
 नरपतिरभिवीक्ष्य विस्मितः  
 पुनरनुयोक्तुमिदं प्रचक्रमे ॥ ४९ ॥
 </details>

@@ -70,7 +70,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते सुमहात्मानं शुद्धात्मानमकल्मषम् ।  
+ततस्ते सुमहात्मानं शुद्धात्मानम् अकल्मषम् ।  
 ददृशुः पाण्डवा वीरा मुनिं द्वैपायनं तदा ॥ २ ॥
 </details>
 
@@ -102,7 +102,7 @@ And on their way those heroes beheld the illustrious Dwaipayana--that Muni of pu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मै यथावत् सत्कारं कृत्वा तेन च सत्कृताः।  
-कथान्ते चाभ्यनुज्ञाताः प्रययुर्द्रुपदक्षयम् ॥ ३ ॥
+कथान्ते चाभ्यनुज्ञाताः प्रययुर् द्रुपद-क्षयम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -132,7 +132,7 @@ And duly saluting the Rishi and saluted by him, after their conversation was ove
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्यन्तो रमणीयानि वनानि च सरांसि च।  
-तत्र तत्र वसन्तश्च शनैर्जग्मुर्महारथाः ॥ ४ ॥
+तत्र तत्र वसन्तश्च शनैर् जग्मुर् महा-रथाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -410,7 +410,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋषयश्च महात्मानः स्वयंवरदिदृक्षवः ।  
+ऋषयश्च महात्मानः स्वयं-वर-दिदृक्षवः ।  
 दुर्योधनपुरोगाश्च सकर्णाः कुरवो नृप ॥ १३ ॥
 </details>
 
@@ -538,7 +538,7 @@ And it was enclosed on all sides with high walls and a moat with arched doorways
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तूर्यौघशतसंकीर्णः परार्घ्यागुरुधूपितः ।  
+तूर्यौघशत-संकीर्णः परार्घ्यागुरुधूपितः ।  
 चन्दनोदकसिक्तश्च माल्यदामोपशोभितः ॥ १८ ॥
 </details>
 
@@ -564,7 +564,7 @@ And it was enclosed on all sides with high walls and a moat with arched doorways
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कैलासशिखरप्रख्यैर्नभस्तलविलेखिभिः ।  
+कैलास-शिखर-प्रख्यैर् नभस् तल-विलेखिभिः ।  
 सर्वतः संवृतः शुभ्रैः प्रासादैः सुकृतोच्छ्रयैः ॥ १९ ॥
 </details>
 
@@ -595,8 +595,8 @@ The vast amphitheatre was also shaded by a canopy of various colours. And resoun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णजालसंवीतैर्मणिकुट्टिमभूषणैः ।  
-सुखारोहणसोपानैर्महासनपरिच्छदैः ॥ २० ॥
+सुवर्ण-जाल-संवीतैर् मणि-कुट्टिमभूषणैः ।  
+सुखारोहणसोपानैर् महासन-परिच्छदैः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -626,8 +626,8 @@ It was surrounded with high mansions perfectly white and resembling the cloud-ki
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्रग्दामसमवच्छन्नैरगुरूत्तमवासितैः ।  
-हंसांशुवर्णैर्बहुभिरायोजनसुगन्धिभिः ॥ २१ ॥
+स्रग्-दाम-समवच्छन्नैर् अगुरूत्तमवासितैः ।  
+हंसांशु-वर्णैर् बहुभिर् आयोजन–सुगन्धिभिः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -657,7 +657,7 @@ And the fragrance therefrom could be perceived from the distance of a Yojana (ei
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असम्बाधशतद्वारैः शयनासनशोभितैः ।  
-बहुधा तु पिनद्धाङ्गैर्हिमवच्छिखरैरिव ॥ २२ ॥
+बहुधा तु पिनद्धाङ्गैर् हिम-वच्छिखरैर् इव ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -682,7 +682,7 @@ And the fragrance therefrom could be perceived from the distance of a Yojana (ei
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र नानाप्रकारेषु विमानेषु स्वलंकृताः।  
-स्पर्धमानास्तदान्योन्यं निषेदुः सर्वपार्थिवाः ॥ २३ ॥
+स्पर्धमानास् तदान्योन्यं निषेदुः सर्वपार्थिवाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -711,12 +711,12 @@ And they were each furnished with a hundred doors wide enough to admit a crowd o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रोपविष्टान् ददृशुर्महासत्त्वपराक्रमान् ।  
+तत्रोपविष्टान् ददृशुर् महासत्त्व–पराक्रमान् ।  
 राजसिंहान् महाभागान् कृष्णागुरुविभूषितान् ॥ २४ ॥  
-महाप्रसादान् ब्रह्मण्यान् स्वराष्ट्रपरिरक्षिणः ।  
+महाप्रसादान् ब्रह्मण्यान् स्व-राष्ट्र-परिरक्षिणः ।  
 प्रियान् सर्वस्य लोकस्य सुकृतैः कर्मभिः शुभैः ॥ २५ ॥  
 मञ्चेषु च परार्घ्येषु पौरजानपदा जनाः।  
-कृष्णादर्शनसिद्ध्यर्थं सर्वतः समुपाविशन् ॥ २६ ॥
+कृष्णादर्शन-सिद्ध्य्-अर्थं सर्वतः समुपाविशन् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -757,7 +757,7 @@ And in those seven-storied houses of various sizes dwelt the monarchs invited by
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणैस्ते च सहिताः पाण्डवाः समुपाविशन्।  
-ऋद्धिं पाञ्चालराजस्य पश्यन्तस्तामनुत्तमाम् ॥ २७ ॥
+ऋद्धिं पाञ्चालराजस्य पश्यन्तस् ताम् अनुत्तमाम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -899,9 +899,9 @@ And when that vast amphitheatre, O monarch, became perfectly still, Dhrishtadyum
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निःशब्दे तु कृते तस्मिन् धृष्टद्युम्नो विशाम्पते।  
-कृष्णामादाय विधिवन्मेघदुन्दुभिनिःस्वनः ॥ ३३ ॥  
+कृष्णामादाय विधिवन्मेघ-दुन्दुभि-निःस्वनः ॥ ३३ ॥  
 रङ्गमध्ये गतस्तत्र मेघगम्भीरया गिरा।  
-वाक्यमुच्चैर्जगादेदं श्लक्ष्णमर्थवदुत्तमम् ॥ ३४ ॥
+वाक्यम् उच्चैर् जगादेदं श्लक्ष्णम् अर्थवद् उत्तमम् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -938,7 +938,7 @@ And when that vast amphitheatre, O monarch, became perfectly still, Dhrishtadyum
 इदं धनुर्लक्ष्यमिमे च बाणाः  
 शृण्वन्तु मे भूपतयः समेताः।  
 छिद्रेण यन्त्रस्य समर्पयध्वं  
-शरैः शितैर्व्योमचरैर्दशार्धैः ॥ ३५ ॥
+शरैः शितैर् व्योम-चरैर् दशार्धैः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -193,7 +193,7 @@ And, O best of women, I repeated those words of thine in the presence of the ble
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रहिता भर्तृभिश्चैव न कुप्यन्ति कदाचन।  
-प्राणांश्चारित्रकवचान् धारयन्ति वरस्त्रियः ॥ ९ ॥
+प्राणांश् चारित्रक-वचान् धारयन्ति वरस्त्रियः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,7 +312,7 @@ Thou hast now heard all. Do what thou thinkest proper, and inform the king of it
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतच्छ्रुत्वाश्रुपूर्णाक्षी पर्णादस्य विशाम्पते ।  
+एतच्छ्रुत्वाश्रु-पूर्णाक्षी पर्णादस्य विशाम्पते ।  
 दमयन्ती रहोऽभ्येत्य मातरं प्रत्यभाषत ॥ १४ ॥
 </details>
 
@@ -480,7 +480,7 @@ Thou hast done me the immense service which none else, indeed, can do me, for, (
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सुदेवमाभाष्य दमयन्ती युधिष्ठिर।  
-अब्रवीत् संनिधौ मातुर्दुःखशोकसमन्विता ॥ २२ ॥
+अब्रवीत् संनिधौ मातुर् दुःख-शोक-समन्विता ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -510,7 +510,7 @@ And thus addressed by Damayanti, that high-minded Brahmana comforted her, utteri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गत्वा सुदेव नगरीमयोध्यावासिनं नृपम्।  
+गत्वा सुदेव नगरीमयोध्या-वासिनं नृपम्।  
 ऋतुपर्णं वचो ब्रूहि सम्पतन्निव कामगः ॥ २३ ॥
 </details>
 

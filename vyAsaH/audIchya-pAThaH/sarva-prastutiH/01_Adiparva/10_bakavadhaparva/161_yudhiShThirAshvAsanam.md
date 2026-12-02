@@ -552,7 +552,7 @@ By this act, O Yudhishthira, two objects will be accomplished; one is a requital
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो ब्राह्मणस्य साहाय्यं कुर्यादर्थेषु कर्हिचित्।  
-क्षत्रियः स शुभाल्ँलोकानाप्नुयादिति मे मतिः ॥ २२ ॥
+क्षत्रियः स शुभाल्ँलोकान् आप्नुयाद् इति मे मतिः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -653,7 +653,7 @@ One of the kingly tribe should protect even the Sudra who cometh to him for prot
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं मां भगवान् व्यासः पुरा पौरवनन्दन।  
-प्रोवाचासुकरप्रज्ञस्तस्मादेवं चिकीर्षितम् ॥ २६ ॥
+प्रोवाचासुकर-प्रज्ञस् तस्माद् एवं चिकीर्षितम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

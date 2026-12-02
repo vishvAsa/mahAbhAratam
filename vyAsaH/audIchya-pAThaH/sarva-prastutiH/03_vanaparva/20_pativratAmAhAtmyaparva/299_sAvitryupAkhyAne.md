@@ -101,7 +101,7 @@ And although those mighty sages again and again spake unto Dyumatsena of the hig
 तं मन्त्रिणा हतं श्रुत्वा ससहायं सबान्धवम्।  
 न्यवेदयन् यथावृत्तं विद्रुतं च द्विषद्‌बलम् ॥ ४ ॥  
 ऐकमत्यं च सर्वस्य जनस्याथ नृपं प्रति।  
-सचक्षुर्वाप्यचक्षुर्वा स नो राजा भवत्विति ॥ ५ ॥
+सचक्षुर् वाप्य-चक्षुर् वा स नो राजा भवत्विति ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -179,7 +179,7 @@ And they related unto him all that had happened, viz., how having heard that the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चक्षुष्मन्तं च तं दृष्ट्‌वा राजानं वपुषान्वितम्।  
-मूर्ध्ना निपतिताः सर्वे विस्मयोत्फुल्ललोचनाः ॥ ८ ॥
+मूर्ध्ना निपतिताः सर्वे विस्मयोत्फुल्ल-लोचनाः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ And surrounded by the soldiers, Saivya also accompanied by Savitri, went in a ve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभिषिषिचुः प्रीत्या द्युमत्सेनं पुरोहिताः।  
-पुत्रं चास्य महात्मानं यौवराज्येऽभ्यषेचयन् ॥ ११ ॥
+पुत्रं चास्य महात्मानं यौवराज्ये ऽभ्यषेचयन् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -310,7 +310,7 @@ And after the lapse of a long time, Savitri gave birth to a century of sons, all
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भ्रातॄणां सोदराणां च तथैवास्याभवच्छतम्।  
-मद्राधिपस्याश्वपतेर्मालव्यां सुमहद् बलम् ॥ १३ ॥
+मद्राधिपस्याश्वपतेर् मालव्यां सुमहद् बलम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्चेदं शृणुयाद् भक्त्या सावित्र्याख्यानमुत्तमम्।  
+यश्चेदं शृणुयाद् भक्त्या सावित्र्य्-आख्यानम् उत्तमम्।  
 स सुखी सर्वसिद्धार्थो न दुःखं प्राप्नुयान्नरः ॥ १७ ॥
 </details>
 

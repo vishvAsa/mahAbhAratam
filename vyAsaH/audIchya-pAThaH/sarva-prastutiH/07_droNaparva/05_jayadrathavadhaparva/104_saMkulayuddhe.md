@@ -23,7 +23,7 @@ title_full = "104 अर्जुनका कौरव महाराथिय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तावका हि समीक्ष्यैवं वृष्ण्यन्धककुरूत्तमौ।  
+तावका हि समीक्ष्यैवं वृष्ण्य्-अन्धक-कुरूत्तमौ।  
 प्रागत्वरन् जिघांसन्तस्तथैव विजयः परान् ॥ १ ॥
 </details>
 
@@ -60,7 +60,7 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णचित्रैर्वैयाघ्रैः स्वनवद्भिर्महारथैः ।  
+सुवर्ण-चित्रैर् वैयाघ्रैः स्वनवद्भिर् महारथैः ।  
 दीपयन्तो दिशः सर्वा ज्वलद्भिरिव पावकैः ॥ २ ॥
 </details>
 
@@ -113,7 +113,7 @@ On their great cars, decked with gold, cased in tiger-skins, producing deep ratt
 भूरिश्रवाः शलः कर्णो वृषसेनो जयद्रथः।  
 कृपश्च मद्रराजश्च द्रौणिश्च रथिनां वरः ॥ ४ ॥  
 ते पिबन्त इवाकाशमश्वैरष्टौ महारथाः।  
-व्यराजयन् दश दिशो वैयाघ्रैर्हेमचन्द्रकैः ॥ ५ ॥
+व्यराजयन् दश दिशो वैयाघ्रैर् हेम-चन्द्रकैः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ Bhurisravas, and Sala and Karna, and Vrishasena, and Jayadratha, and Kripa. and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते दंशिताः सुसंरब्धा रथैर्मेघौघनिःस्वनैः।  
+ते दंशिताः सुसंरब्धा रथैर् मेघौघ-निःस्वनैः।  
 समावृण्वन् दश दिशः पार्थस्य निशितैः शरैः ॥ ६ ॥  
 कौलूतका हयाश्चित्रा वहन्तस्तान् महारथान्।  
 व्यशोभन्त तदा शीघ्रा दीपयन्तो दिशो दश ॥ ७ ॥
@@ -173,7 +173,7 @@ Beautiful steeds of the best breed, endued with great speed, bearing those great
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आजानेयैर्महावेगैर्नानादेशसमुत्थितैः ।  
+आजानेयैर् महा-वेगैर् नानादेश-समुत्थितैः ।  
 पर्वतीयैर्नदीजैश्च सैन्धवैश्च हयोत्तमैः ॥ ८ ॥  
 कुरुयोधवरा राजंस्तव पुत्रं परीप्सवः।  
 धनंजयरथं शीघ्रं सर्वतः समुपाद्रवन् ॥ ९ ॥
@@ -305,7 +305,7 @@ The son of Kunti blew Devadatta, and Kesava blew Panchajanya. The loud blast of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पाञ्चजन्योऽपि वासुदेवसमीरितः ॥ १३ ॥  
-सर्वशब्दानतिक्रम्य पूरयामास रोदसी ।
+सर्व-शब्दानतिक्रम्य पूरयामास रोदसी ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -341,7 +341,7 @@ And so Panchajanya also blown by Vasudeva, surpassing all sounds, filled the sky
 मृदङ्गेष्वपि राजेन्द्र वाद्यमानेष्वनेकशः ।  
 महारथाः समाख्याता दुर्योधनहितैषिणः ॥ १६ ॥  
 अमृष्यमाणास्तं शब्दं क्रुद्धाः परमधन्विनः।  
-नानादेश्या महीपालाः स्वसैन्यपरिरक्षिणः ॥ १७ ॥  
+नानादेश्या महीपालाः स्व-सैन्य-परिरक्षिणः ॥ १७ ॥  
 अमर्षिता महाशङ्खान् दध्मुर्वीरा महारथाः।  
 कृते प्रतिकरिष्यन्तः केशवस्यार्जुनस्य च ॥ १८ ॥
 </details>
@@ -391,7 +391,7 @@ The Kuru army then, urged forward by that blare of conchs, had its car-warriors,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बभूव तव तत् सैन्यं शङ्खशब्दसमीरितम्।  
-उद्विग्नरथनागाश्वमस्वस्थमिव वा विभो ॥ १९ ॥
+उद्विग्न-रथनागाश्वमस्वस्थमिव वा विभो ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -491,7 +491,7 @@ Then, Duryodhana and those eight great car-warriors appointed for the protection
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रौणिस्त्रिसप्तत्या वासुदेवमताडयत् ।  
-अर्जुनं च त्रिभिर्भल्लैर्ध्वजमश्वांश्च पञ्चभिः ॥ २३ ॥
+अर्जुनं च त्रिभिर् भल्लैर् ध्वजमश्वांश्च पञ्चभिः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -572,7 +572,7 @@ Then piercing Karna with ten arrows and Vrishasena with three, the valiant Dhana
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गृहीत्वा धनुरन्यत्‌ तु शल्यो विव्याध पाण्डवम्।  
-भूरिश्रवास्त्रिभिर्बाणैर्हेमपुङ्खैः शिलाशितैः ॥ २६ ॥
+भूरिश्रवास्त्रिभिर् बाणैर् हेम-पुङ्खैः शिलाशितैः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -597,7 +597,7 @@ And Bhurisravas pierced him with three arrows whetted on stone, and equipped wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्णो द्वात्रिंशता चैव वृषसेनश्च सप्तभिः।  
-जयद्रथस्त्रिसप्तत्या कृपश्च दशभिः शरैः ॥ २७ ॥  
+जयद्-रथस् त्रि-सप्तत्या कृपश्च दशभिः शरैः ॥ २७ ॥  
 मद्रराजश्च दशभिर्विव्यधुः फाल्गुनं रणे।
 </details>
 
@@ -725,7 +725,7 @@ Piercing Karna with a dozen shafts and Vrishasena with three, Partha cut off Sal
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सौमदत्तिं त्रिभिर्विद्‌ध्वा शल्यं च दशभिः शरैः ॥ ३१ ॥  
-शितैरग्निशिखाकारैर्द्रौणिं विव्याध चाष्टभिः ।
+शितैर् अग्नि-शिखाकारैर्द्रौणिं विव्याध चाष्टभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -813,7 +813,7 @@ Then Bhurisravas filled with rage, cut off the goad in Krishna's hand, and struc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शरशतैस्तीक्ष्णैस्तानरीन् श्वेतवाहनः ।  
+ततः शर-शतैस् तीक्ष्णैस्तानरीन् श्वेतवाहनः ।  
 प्रत्यषेधद् द्रुतं क्रुद्धो महावातो घनानिव ॥ ३५ ॥
 </details>
 

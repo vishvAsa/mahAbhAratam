@@ -86,7 +86,7 @@ _भीष्मजीने कहा—_ राजन्! किन्ही�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपायधर्मान् वक्ष्यामि सिद्धार्थानर्थधर्मयोः ।  
+उपायधर्मान् वक्ष्यामि सिद्धार्थानर्थ-धर्मयोः ।  
 निर्मर्यादा दस्यवस्तु भवन्ति परिपन्थिनः ॥ ३ ॥  
 तेषां प्रतिविघातार्थं प्रवक्ष्याम्यथ नैगमम्।  
 कार्याणां सर्वसिद्ध्यर्थं तानुपायान् निबोध मे ॥ ४ ॥
@@ -184,7 +184,7 @@ It is proper to set the troops in motion in the month of Chaitra or Agrahayana.
 सितपीतानि शस्त्राणि संनाहाः पीतलोहिताः।  
 नानारञ्जनरक्ताः स्युः पताकाः केतवश्च ह ॥ ८ ॥  
 ऋष्टयस्तोमराः खड्गा निशिताश्च परश्वधाः।  
-फलकान्यथ चर्माणि प्रतिकल्प्यान्यनेकशः ॥ ९ ॥
+फलकान्यथ चर्माणि प्रतिकल्प्यान्य् अनेकशः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -385,7 +385,7 @@ That time of the year, O Bharata, is neither very cold nor very hot.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपन्यासावतरणं पदातीनां च गूहनम्।  
-अथ शत्रुप्रतीघातमापदर्थं परायणम् ॥ १८ ॥
+अथ शत्रु-प्रतीघातम् आपदर्थं परायणम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -466,7 +466,7 @@ The troops should be placed in such a position that the wind, the sun, and the p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अकर्दमामनुदकाममर्यादामलोष्टकाम् ।  
+अकर्दमामनुदकाम् अमर्यादामलोष्टकाम् ।  
 अश्वभूमिं प्रशंसन्ति ये युद्धकुशला जनाः ॥ २१ ॥
 </details>
 
@@ -724,7 +724,7 @@ Having attended to these points (about the characters of the different kinds of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दशाधिपतयः कार्याः शताधिपतयस्तथा ।  
-ततः सहस्राधिपतिं कुर्याच्छूरमतन्द्रितम् ॥ ३१ ॥
+ततः सहस्राधिपतिं कुर्याच् छूरमतन्द्रितम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -845,7 +845,7 @@ Those amongst such that are chiefs of ten soldiers should be made chiefs of a hu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिध्वस्तोष्ठदन्तस्य न्यस्तसर्वायुधस्य च ।  
+प्रतिध्वस्तोष्ठ-दन्तस्य न्यस्तसर्वायुधस्य च ।  
 अमित्रैरवरुद्धस्य द्विषतामस्तु नः सदा ॥ ३६ ॥
 </details>
 
@@ -1008,7 +1008,7 @@ Know that victory is the root of religious merit and of every kind of happiness.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं संशप्तशपथाः समभित्यक्तजीविताः ।  
-अमित्रवाहिनीं वीराः प्रतिगाहन्त्यभीरवः ॥ ४२ ॥
+अमित्रवाहिनीं वीराः प्रतिगाहन्त्य् अभीरवः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1032,7 +1032,7 @@ That which is regarded as the highest misery by cowards is cheerfully borne by t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्रतः पुरुषानीकमसिचर्मवतां भवेत् ।  
+अग्रतः पुरुषानीकमसि-चर्मवतां भवेत् ।  
 पृष्ठतः शकटानीकं कलत्रं मध्यतस्तथा ॥ ४३ ॥
 </details>
 
@@ -1093,7 +1093,7 @@ This should be the arrangement made for assailing the foe.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये पुरस्तादभिमताः सत्त्ववन्तो मनस्विनः।  
-ते पूर्वमभिवर्तेरंश्चैतानेवेतरे जनाः ॥ ४५ ॥
+ते पूर्वम् अभिवर्तेर् अंश्चैतानेवेतरे जनाः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1118,7 +1118,7 @@ Those combatants in the army that are veterans should fight in the van. They wou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि चोद्धर्षणं कार्यं भीरूणामपि यत्नतः।  
-स्कन्धदर्शनमात्रात्तु तिष्ठेयुर्वा समीपतः ॥ ४६ ॥
+स्कन्ध-दर्शन-मात्रात् तु तिष्ठेयुर्वा समीपतः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1213,7 +1213,7 @@ If the troops are few, they should be drawn close together for the fight. At tim
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्त्ववन्तोऽभिधावेयुः कुर्वन्तो भैरवान् रवान् ॥ ४९ ॥
+सत्त्व-वन्तोऽभिधावेयुः कुर्वन्तो भैरवान् रवान् ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

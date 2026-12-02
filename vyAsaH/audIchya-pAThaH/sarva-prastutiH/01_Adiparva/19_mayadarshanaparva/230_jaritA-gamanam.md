@@ -128,7 +128,7 @@ If we enter the hole, death is certain at the hands of the dwellers in the hole.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निःसंशयात् संशयितो मृत्युर्मातर्विशिष्यते ।  
+निःसंशयात् संशयितो मृत्युर् मातर्विशिष्यते ।  
 चर खे त्वं यथान्यायं पुत्रानाप्स्यसि शोभनान् ॥ ४ ॥
 </details>
 

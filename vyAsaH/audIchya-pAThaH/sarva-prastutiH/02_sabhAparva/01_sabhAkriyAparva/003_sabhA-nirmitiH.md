@@ -179,7 +179,7 @@ I shall then commence the construction of the delightful palace of the Pandavas,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निहिता भावयाम्येवं राज्ञा हत्वा रणे रिपून्।  
-सुवर्णबिन्दुभिश्चित्रा गुर्वी भारसहा दृढा ॥ ६ ॥
+सुवर्ण-बिन्दुभिश् चित्रा गुर्वी भारसहा दृढा ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -328,7 +328,7 @@ Near that peak is a delightful lake of the name of Vindu. There, on its banks, p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्रेष्टं सर्वभूतानामीश्वरेण महात्मना ॥ ११ ॥  
+यत्रेष्टं सर्व-भूतानाम् ईश्वरेण महात्मना ॥ ११ ॥  
 आहृताः क्रतवो मुख्याः शतं भरतसत्तम।  
 यत्र यूपा मणिमयाश्चैत्याश्चापि हिरण्मयाः ॥ १२ ॥
 </details>
@@ -460,7 +460,7 @@ There Nara and Narayana, Brahma and Yama and Sthanu the fifth, perform their sac
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्रेष्टं वासुदेवेन सत्रैर्वर्षगणान् बहून्।  
-श्रद्दधानेन सततं धर्मसम्प्रतिपत्तये ॥ १६ ॥
+श्रद्दधानेन सततं धर्म-सम्प्रतिपत्तये ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -489,7 +489,7 @@ There, for the establishment of virtue and religion, Vasudeva, with pious devoti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णमालिनो यूपाश्चैत्याश्चाप्यतिभास्वराः ।  
+सुवर्णमालिनो यूपाश् चैत्याश् चाप्यतिभास्वराः ।  
 ददौ यत्र सहस्राणि प्रयुतानि च केशवः ॥ १७ ॥
 </details>
 
@@ -550,8 +550,8 @@ Going thither, O Bharata, Maya brought back the club and the conch-shell and the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किंकरैः सह रक्षोभिर्यदरक्षन्महद् धनम्।  
-तदगृह्णान्मयस्तत्र गत्वा सर्वं महासुरः ॥ १९ ॥
+किंकरैः सह रक्षोभिर्यदरक्षन् महद् धनम्।  
+तदगृह्णान्मयस् तत्र गत्वा सर्वं महासुरः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -601,7 +601,7 @@ And the great Asura, Maya, having gone thither, possessed himself of the whole o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गदां च भीमसेनाय प्रवरां प्रददौ तदा।  
-देवदत्तं चार्जुनाय शङ्खप्रवरमुत्तमम् ॥ २१ ॥
+देवदत्तं चार्जुनाय शङ्ख-प्रवरम् उत्तमम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -746,7 +746,7 @@ And with the effulgence it exhibited, which was a mixture of both celestial and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्तमद्रव्यसम्पन्ना रत्नप्राकारतोरणा ।  
+उत्तमद्रव्य-सम्पन्ना रत्नप्राकारतोरणा ।  
 बहुचित्रा बहुधना सुकृता विश्वकर्मणा ॥ २६ ॥
 </details>
 
@@ -930,7 +930,7 @@ Itself variegated with full-blown lotuses and stocked with fishes and tortoises 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मन्दानिलसमुद्‌धूतां मुक्ताबिन्दुभिराचिताम् ।  
-महामणिशिलापट्टबद्धपर्यन्तवेदिकाम् ॥ ३२ ॥
+महा-मणि-शिला-पट्ट-बद्ध-पर्यन्त-वेदिकाम् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1023,7 +1023,7 @@ The banks of that tank were overlaid with slabs of costly marble set with pearls
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काननानि सुगन्धीनि पुष्करिण्यश्च सर्वशः।  
-हंसकारण्डवोपेताश्चक्रवाकोपशोभिताः ॥ ३५ ॥
+हंस-कारण्डवोपेताश् चक्र-वाकोपशोभिताः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

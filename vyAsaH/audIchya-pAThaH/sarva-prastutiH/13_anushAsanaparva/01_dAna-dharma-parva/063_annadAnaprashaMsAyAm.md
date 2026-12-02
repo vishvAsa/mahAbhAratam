@@ -295,7 +295,7 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रान्तमध्वनि वर्तन्तं वृद्धमर्हमुपस्थितम् ।  
+श्रान्तमध्वनि वर्तन्तं वृद्धम् अर्हम् उपस्थितम् ।  
 अर्चयेद् भूतिमन्विच्छन् गृहस्थो गृहमागतम् ॥ ११ ॥
 </details>
 
@@ -361,7 +361,7 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो दद्यादपरिक्लिष्टमन्नमध्वनि वर्तते ।  
+यो दद्यादपरिक्लिष्टम् अन्नम् अध्वनि वर्तते ।  
 आर्तायादृष्टपूर्वाय स महद्धर्ममाप्नुयात् ॥ १४ ॥
 </details>
 
@@ -488,7 +488,7 @@ One made to a Sudra becomes productive of great merit. Even this is the differen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्नदस्यान्नवृक्षाश्च सर्वकामफलप्रदाः ।  
+अन्नदस्यान्न-वृक्षाश् च सर्वकामफलप्रदाः ।  
 भवन्ति चेह चामुत्र नृपतेर्नात्र संशयः ॥ १९ ॥
 </details>
 
@@ -707,7 +707,7 @@ A gift of food is visibly and immediately productive of the happiness of both th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्यक्षं प्रीतिजननं भोक्तुर्दातुर्भवत्युत ।  
+प्रत्यक्षं प्रीतिजननं भोक्तुर् दातुर्भवत्युत ।  
 सर्वाण्यन्यानि दानानि परोक्षफलवन्त्युत ॥ २९ ॥
 </details>
 
@@ -783,7 +783,7 @@ In a former Kalpa, the Lord of all creatures said that food is Amrita or the sou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्नप्रणाशे भिद्यन्ते शरीरे पञ्च धातवः।  
-बलं बलवतोऽपीह प्रणश्यत्यन्नहानितः ॥ ३२ ॥
+बलं बलवतोऽपीह प्रणश्यत्य्-अन्नहानितः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -903,7 +903,7 @@ The water thus borne to the clouds is caused by Sakra to be poured upon the eart
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आदत्ते च रसान् भौमानादित्यः स्वगभस्तिभिः।  
-वायुरादित्यतस्तांश्च रसान् देवः प्रवर्षति ॥ ३७ ॥
+वायुर् आदित्य-तस्तांश्च रसान् देवः प्रवर्षति ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -955,7 +955,7 @@ When the water falls down from the clouds upon the Earth, the goddess Earth beco
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सस्यानि रोहन्ति येन वर्तयते जगत्।  
-मांसमेदोऽस्थिशुक्राणां प्रादुर्भावस्ततः पुनः ॥ ३९ ॥
+मांस-मेदो ऽस्थिशुक्राणां प्रादुर्भावस्ततः पुनः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1060,8 +1060,8 @@ That man who gives food into one who comes into his house and solicits it, is sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारदेनैवमुक्तोऽहमदामन्नं सदा नृप ।  
-अनसूयुस्त्वमप्यन्नं तस्माद् देहि गतज्वरः ॥ ४३ ॥
+नारदेनैवमुक्तो ऽहमदामन्नं सदा नृप ।  
+अनसूयुस्त्वमप्य् अन्नं तस्माद् देहि गतज्वरः ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1086,7 +1086,7 @@ _भीष्मजी कहते हैं—_ नरेश्वर! जब 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दत्त्वान्नं विधिवद् राजन् विप्रेभ्यस्त्वमिति प्रभो।  
-यथावदनुरूपेभ्यस्ततः स्वर्गमवाप्स्यसि ॥ ४४ ॥
+यथावद् अनुरूपेभ्यस् ततः स्वर्गमवाप्स्यसि ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1142,7 +1142,7 @@ By making gifts of food, O king, unto deserving Brahmanas with due rites, thou m
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तारासंस्थानि रूपाणि नानास्तम्भान्वितानि च।  
-चन्द्रमण्डलशुभ्राणि किंकिणीजालवन्ति च ॥ ४६ ॥
+चन्द्र-मण्डल-शुभ्राणि किंकिणीजालवन्ति च ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

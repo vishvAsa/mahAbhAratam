@@ -144,7 +144,7 @@ And arranging his men, elephants, cars, and steeds, into three classes, viz., su
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुक्मजालप्रतिच्छन्ना नानामणिविभूषिताः ।  
+रुक्म-जाल-प्रतिच्छन्ना नानामणिविभूषिताः ।  
 चित्रानीकाः सुवपुषो ज्वलिता इव पावकाः ॥ १० ॥
 </details>
 
@@ -206,7 +206,7 @@ And furnished with timber and planks for repairing the damages their cars might 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बद्धारिष्टा बद्धकक्षा बद्धध्वजपताकिनः ।  
-बद्धाभरणनिर्यूहा बद्धचर्मासिपट्टिशाः ॥ १२ ॥
+बद्धाभरणनिर्यूहा बद्ध-चर्मासि-पट्टिशाः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -255,7 +255,7 @@ And cased in coats of mail and well-skilled in weapons, accomplished in horse-lo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धुर्ययोर्हययोरेकस्तथान्यौ पार्ष्णिसारथी ।  
+धुर्ययोर् हययोर् एकस् तथान्यौ पार्ष्णिसारथी ।  
 तौ चापि रथिनां श्रेष्ठौ रथी च हयवित् तथा॥१४॥  
 नगराणीव गुप्तानि दुराधर्षाणि शत्रुभिः।  
 आसन् रथसहस्राणि हेममालीनि सर्वशः ॥ १५ ॥
@@ -655,7 +655,7 @@ Five times fifty men constitute a Patti. Three Pattis make a Senamukha or Gulma.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रयो गुल्मा गणस्त्वासीद्‌ गणास्त्वयुतशोऽभवन्।  
+त्रयो गुल्मा गणस्त्वासीद्‌ गणास्त्व-युतशोऽभवन्।  
 दुर्योधनस्य सेनासु योत्स्यमानाः प्रहारिणः ॥ २९ ॥
 </details>
 

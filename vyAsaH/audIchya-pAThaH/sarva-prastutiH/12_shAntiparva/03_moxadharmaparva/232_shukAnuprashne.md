@@ -80,7 +80,7 @@ He creates with the help of Avidya this universe. At first springs up that which
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिभूयेह चार्चिष्मद् व्यसृजत् सप्त मानसान्।  
-दूरगं बहुधागामि प्रार्थनासंशयात्मकम् ॥ ३ ॥
+दूरगं बहुधागामि प्रार्थना-संशयात्मकम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -151,7 +151,7 @@ From Wind also, by modification, springs Light endued with effulgence.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वायोरपि विकुर्वाणाज्ज्योतिर्भवति भास्वरम् ।  
+वायोरपि विकुर्वाणाज् ज्योतिर् भवति भास्वरम् ।  
 रोचिष्णु जायते शुक्रं तद्रूपगुणमुच्यते ॥ ६ ॥
 </details>
 
@@ -198,7 +198,7 @@ Displayed in beauty, and called also Sukram, it starts into existence, thus, pos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणाः सर्वस्य पूर्वस्य प्राप्नुवन्त्युत्तरोत्तरम्।  
+गुणाः सर्वस्य पूर्वस्य प्राप्नुवन्त्य् उत्तरोत्तरम्।  
 तेषां यावद् यथा यच्च तत्तत् तावद्‌गुणं स्मृतम् ॥ ८ ॥
 </details>
 
@@ -268,7 +268,7 @@ From Wind comes Light or Fire, which has Sound, Touch, and Form for its attribut
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते समेत्य महात्मानो ह्यन्योन्यमभिसंश्रिताः।  
+ते समेत्य महात्मानो ह्य् अन्योन्यम् अभिसंश्रिताः।  
 शरीराश्रयणं प्राप्तास्ततः पुरुष उच्यते ॥ ११ ॥
 </details>
 
@@ -419,7 +419,7 @@ It is in consequence of this that that particular attribute attaches to it. It i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महाभूतेषु नानात्वमिन्द्रियार्थेषु मूर्तिषु ।  
+महाभूतेषु नानात्वम् इन्द्रियार्थेषु मूर्तिषु ।  
 विनियोगं च भूतानां धातैव विदधात्युत ॥ १८ ॥
 </details>
 
@@ -649,7 +649,7 @@ From those sounds have sprung all kinds of actions.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नामभेदतपःकर्मयज्ञाख्या लोकसिद्धयः ॥ २७ ॥
+नाम-भेद-तपः-कर्म-यज्ञाख्या लोकसिद्धयः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -710,7 +710,7 @@ Indeed, the Supreme Master of all beings, in the beginning, created all things f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्मजोऽयं पृथग्भावो द्वन्द्वयुक्तोऽपि देहिनः।  
-तमात्मसिद्धिर्विज्ञानाज्जहाति पुरुषो बलात् ॥ २९ ॥
+तम् आत्म-सिद्धिर् विज्ञानाज् जहाति पुरुषो बलात् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -927,7 +927,7 @@ The righteousness which is seen in the Krita age is now visible in such Brahmana
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सधर्मव्रतसंयोगं यथाधर्मं युगे युगे।  
+सधर्म-व्रत-संयोगं यथाधर्मं युगे युगे।  
 विक्रियन्ते स्वधर्मस्था वेदवादा यथागमम् ॥ ३८ ॥
 </details>
 
@@ -999,7 +999,7 @@ As the same phenomena reappear with the reappearance of the seasons, even so, at
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विहितं कालनानात्वमनादिनिधनं तथा ।  
+विहितं कालनानात्वम् अनादि-निधनं तथा ।  
 कीर्तितं तत्पुरस्तात् ते तत्सूते चात्ति च प्रजाः ॥ ४१ ॥
 </details>
 

@@ -74,7 +74,7 @@ _युधिष्ठिरने कहा—_ महात्मा पित
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पार्थिवै राजपुत्रैर्वा शक्याः प्राप्तुं पितामह।  
-नार्थन्यूनैरवगुणैरेकात्मभिरसंहतैः ॥ ३ ॥
+नार्थन्यूनैर् अवगुणैर् एकात्मभिरसंहतैः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ It should be remembered, however, O grandsire, that Sacrifices are incapable of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो दरिद्रैरपि विधिः शक्यः प्राप्तुं सदा भवेत्।  
-अर्थन्यूनैरवगुणैरेकात्मभिरसंहतैः ॥ ४ ॥  
+अर्थ-न्यूनैर् अवगुणैर् एकात्मभिरसंहतैः ॥ ४ ॥  
 तुल्यो यज्ञफलैरेतैस्तन्मे ब्रूहि पितामह।
 </details>
 
@@ -143,7 +143,7 @@ It should be remembered, however, O grandsire, that Sacrifices are incapable of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदमङ्गिरसा प्रोक्तमुपवासफलात्मकम् ॥ ५ ॥  
+इदमङ्गिरसा प्रोक्तम् उपवास-फलात्मकम् ॥ ५ ॥  
 विधिं यज्ञफलैस्तुल्यं तन्निबोध युधिष्ठिर।
 </details>
 
@@ -248,7 +248,7 @@ Such a man acquires hereafter a car of the complexion of heated gold, and attain
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रीणि वर्षाणि यः प्राशेत् सततं त्वेकभोजनम् ॥ ९ ॥  
-धर्मपत्नीरतो नित्यमग्निष्टोमफलं लभेत् ।
+धर्मपत्नीरतो नित्यम् अग्निष्टोमफलं लभेत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -274,7 +274,7 @@ Such a man acquires hereafter a car of the complexion of heated gold, and attain
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्ञं बहुसुवर्णं वा वासवप्रियमाचरेत् ॥ १० ॥  
-सत्यवान् दानशीलश्च ब्रह्मण्यश्चानसूयकः ।  
+सत्यवान् दानशीलश्च ब्रह्मण्यश् चानसूयकः ।  
 क्षान्तो दान्तो जितक्रोधः स गच्छति परां गतिम् ॥ ११ ॥
 </details>
 
@@ -531,7 +531,7 @@ He resides in the region of Indra for millions and millions of years and experie
 
 दिवसे पञ्चमे यस्तु प्राश्नीयादेकभोजनम् ॥ २२ ॥  
 सदा द्वादशमासांस्तु जुह्वानो जातवेदसम्।  
-अलुब्धः सत्यवादी च ब्रह्मण्यश्चाविहिंसकः ॥ २३ ॥  
+अलुब्धः सत्यवादी च ब्रह्मण्यश् चाविहिंसकः ॥ २३ ॥  
 अनसूयुरपापस्थो द्वादशाहफलं लभेत् ।
 </details>
 
@@ -567,7 +567,7 @@ The car he rides is made of gold and drawn by swans and endued with the effulgen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जाम्बूनदमयं दिव्यं विमानं हंसलक्षणम् ॥ २४ ॥  
-सूर्यमालासमाभासमारोहेत् पाण्डुरं गृहम् ।  
+सूर्य-मालासमाभासमारोहेत् पाण्डुरं गृहम् ।  
 आवर्तनानि चत्वारि तथा पद्मानि द्वादश ॥ २५ ॥  
 शराग्निपरिमाणं च तत्रासौ वसते सुखम्।
 </details>
@@ -610,7 +610,7 @@ He lives there in great happiness for full one and fifty Padmas of years.
 
 दिवसे यस्तु षष्ठे वै मुनिः प्राशेत भोजनम् ॥ २६ ॥  
 सदा द्वादशमासान् वै जुह्वानो जातवेदसम्।  
-सदा त्रिषवणस्नायी ब्रह्मचार्यनसूयकः ॥ २७ ॥  
+सदा त्रिषवणस्नायी ब्रह्म-चार्यनसूयकः ॥ २७ ॥  
 गवां मेधस्य यज्ञस्य फलं प्राप्नोत्यनुत्तमम्।
 </details>
 
@@ -689,7 +689,7 @@ He sleeps on the lap of Apsaras and is awakened every morning by the melodious t
 
 कोटीसहस्रं वर्षाणां त्रीणि कोटिशतानि च ॥ ३० ॥  
 पद्मान्यष्टादश तथा पताके द्वे तथैव च।  
-अयुतानि च पञ्चाशदृक्षचर्मशतस्य च ॥ ३१ ॥  
+अयुतानि च पञ्चाश-दृक्ष-चर्म-शतस्य च ॥ ३१ ॥  
 लोम्नां प्रमाणेन समं ब्रह्मलोके महीयते।
 </details>
 
@@ -914,7 +914,7 @@ He who fasts for eight days and takes only one meal on every ninth day for a who
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुण्डरीकप्रकाशं च विमानं लभते नरः।  
-दीप्तसूर्याग्नितेजोभिर्दिव्यमालाभिरेव च ॥ ४१ ॥  
+दीप्त-सूर्याग्नि-तेजोभिर्दिव्य-मालाभिर् एव च ॥ ४१ ॥  
 नीयते रुद्रकन्याभिः सोऽन्तरिक्षं सनातनम्।  
 अष्टादश सहस्राणि वर्षाणां कल्पमेव च ॥ ४२ ॥  
 कोटीशतसहस्रं च तेषु लोकेषु मोदते।
@@ -994,9 +994,9 @@ He who fasts for nine days and takes only one meal every tenth day for a whole y
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नीलोत्पलनिभैर्वर्णै रक्तोत्पलनिभैस्तथा ।  
-विमानं मण्डलावर्तमावर्तगहनाकुलम् ॥ ४६ ॥  
+विमानं मण्डलावर्तम् आवर्त-गहनाकुलम् ॥ ४६ ॥  
 सागरोर्मिप्रतीकाशं लभेद् यानमनुत्तमम् ।  
-विचित्रमणिमालाभिर्नादितं शंखनिःस्वनैः ॥ ४७ ॥
+विचित्र-मणि-मालाभिर् नादितं शंखनिःस्वनैः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1030,7 +1030,7 @@ He acquires a beautiful vehicle, that moves in beautiful circles and that looks 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्फाटिकैर्वज्रसारैश्च स्तम्भैः सुकृतवेदिकम् ।  
+स्फाटिकैर् वज्र-सारैश् च स्तम्भैः सुकृतवेदिकम् ।  
 आरोहति महद् यानं हंससारसनादितम् ॥ ४८ ॥
 </details>
 
@@ -1121,7 +1121,7 @@ Such a person acquires the high merit of a thousand Horse-sacrifices. He beholds
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वर्षाण्यपरिमेयानि युगान्ताग्निसमप्रभः ॥ ५३ ॥  
+वर्षाण्यपरिमेयानि युगान्ताग्नि-सम-प्रभः ॥ ५३ ॥  
 कोटीशतसहस्रं च दशकोटिशतानि च।  
 रुद्रं नित्यं प्रणमते देवदानवसम्मतम् ॥ ५४ ॥  
 स तस्मै दर्शनं प्राप्तो दिवसे दिवसे भवेत्।
@@ -1191,7 +1191,7 @@ Such a person obtains every day the sight of the great deity. That man who havin
 
 आदित्यद्वादशं तस्य विमानं संविधीयते ॥ ५६ ॥  
 मणिमुक्ताप्रवालैश्च महार्हैरुपशोभितम् ।  
-हंसमालापरिक्षिप्तं नागवीथीसमाकुलम् ॥ ५७ ॥  
+हंसमाला-परिक्षिप्तं नागवीथीसमाकुलम् ॥ ५७ ॥  
 मयूरैश्चक्रवाकैश्च कूजद्‌भिरुपशोभितम् ।  
 अट्टैर्महद्भिः संयुक्तं ब्रह्मलोके प्रतिष्ठितम् ॥ ५८ ॥  
 नित्यमावसथं राजन् नरनारीसमावृतम् ।  
@@ -1317,7 +1317,7 @@ Such a man obtains a car of the complexion of the newly-blown lotus, adorned wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गीतगन्धर्वघोषैश्च भेरीपणवनिःस्वनैः ।  
-सदा प्रह्लादितस्ताभिर्देवकन्याभिरिज्यते ॥ ६४ ॥
+सदा प्रह्लादितस् ताभिर् देव-कन्याभिर् इज्यते ॥ ६४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1386,7 +1386,7 @@ That man who having fasted for thirteen days eats a little ghee on the fourteent
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कलहंसविनिर्घोषैर्नूपुराणां च निःस्वनैः ।  
+कल-हंस-विनिर्घोषैर् नूपुराणां च निःस्वनैः ।  
 काञ्चीनां च समुत्कर्षैस्तत्र तत्र निबोध्यते ॥ ६७ ॥
 </details>
 
@@ -1475,8 +1475,8 @@ That man who having fasted for fifteen days takes one meal on the sixteenth day 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मणिमण्डलकैश्चित्रं जातरूपसमावृतम् ।  
-दिव्याभरणशोभाभिर्वरस्त्रीभिरलंकृतम् ॥ ७१ ॥
+मणि-मण्डलकैश् चित्रं जातरूपसमावृतम् ।  
+दिव्याभरण-शोभाभिर् वरस्त्रीभिर् अलंकृतम् ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1591,7 +1591,7 @@ The period for which he enjoys such happiness consists of countless years.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोमकन्यानिवासेषु सोऽध्यावसति नित्यशः ॥ ७५ ॥  
-सौम्यगन्धानुलिप्तश्च कामकारगतिर्भवेत् ।
+सौम्य-गन्धानुलिप्तश् च कामकारगतिर्भवेत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1616,7 +1616,7 @@ The period for which he enjoys such happiness consists of countless years.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुदर्शनाभिर्नारीभिर्मधुराभिस्तथैव च ॥ ७६ ॥  
+सुदर्शनाभिर् नारीभिर् मधुराभिस् तथैव च ॥ ७६ ॥  
 अर्च्यते वै विमानस्थः कामभोगैश्च सेव्यते।
 </details>
 
@@ -1672,7 +1672,7 @@ The period for which he enjoys such happiness consists of countless years.
 सदा द्वादशमासान् वै जुह्वानो जातवेदसम्।  
 स्थानं वारुणमैन्द्रं च रौद्रं वाप्यधिगच्छति ॥ ७९ ॥  
 मारुतौशनसे चैव ब्रह्मलोकं स गच्छति।  
-तत्र दैवतकन्याभिरासनेनोपचर्यते ॥ ८० ॥
+तत्र दैवतकन्याभिर् आसनेनोपचर्यते ॥ ८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1825,7 +1825,7 @@ As long as the Sun and the Moon move in firmament, so long does that man of wisd
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याघ्रसिंहप्रयुक्तं च मेघस्वननिनादितम् ॥ ८५ ॥  
+व्याघ्र-सिंह-प्रयुक्तं च मेघस्वननिनादितम् ॥ ८५ ॥  
 विमानमुत्तमं दिव्यं सुसुखी ह्यधिरोहति।
 </details>
 
@@ -1923,7 +1923,7 @@ That man who having fasted for eighteen days eats only one meal on the nineteent
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्तमं लभते स्थानमप्सरोगणसेवितम् ॥ ८८ ॥  
+उत्तमं लभते स्थानम् अप्सरोगण-सेवितम् ॥ ८८ ॥  
 गन्धर्वैरुपगीतं च विमानं सूर्यवर्चसम्।
 </details>
 
@@ -1954,7 +1954,7 @@ The region to which he attains is inhabited by diverse tribes, of Apsaras and re
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रामरवरस्त्रीभिर्मोदते विगतज्वरः ॥ ८९ ॥  
+तत्रामरवरस्त्रीभिर् मोदते विगतज्वरः ॥ ८९ ॥  
 दिव्याम्बरधरः श्रीमानयुतानां शतं शतम्।
 </details>
 
@@ -1988,7 +1988,7 @@ Decked with celestial garlands, and possessed of beauty of form, he lives in suc
 पूर्णेऽथ विंशे दिवसे यो भुङ्क्ते ह्येकभोजनम् ॥ ९० ॥  
 सदा द्वादशमासांस्तु सत्यवादी धृतव्रतः।  
 अमांसाशी ब्रह्मचारी सर्वभूतहिते रतः ॥ ९१ ॥  
-स लोकान् विपुलान् रम्यानादित्यानामुपाश्नुते।
+स लोकान् विपुलान् रम्यान् आदित्यानाम् उपाश्नुते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2022,7 +2022,7 @@ That man who having fasted for nineteen days eats only one meal on every twentie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गन्धर्वैरप्सरोभिश्च दिव्यमाल्यानुलेपनैः ॥ ९२ ॥  
+गन्धर्वैर् अप्सरोभिश्च दिव्यमाल्यानुलेपनैः ॥ ९२ ॥  
 विमानैः काञ्चनैर्हृद्यैः पृष्ठतश्चानुगम्यते ।
 </details>
 
@@ -2103,7 +2103,7 @@ Possessed of the power of going everywhere at will, subsisting upon nectar, and 
 अहिंसानिरतो धीमान् सत्यवागनसूयकः ॥ ९७ ॥  
 लोकान् वसूनामाप्नोति दिवाकरसमप्रभः ।  
 कामचारी सुधाहारो विमानवरमास्थितः ॥ ९८ ॥  
-रमते देवकन्याभिर्दिव्याभरणभूषितः ।
+रमते देवकन्याभिर् दिव्याभरण-भूषितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2171,9 +2171,9 @@ That man who having fasted for two and twenty days takes a single meal on the tw
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामचारी कामगमः पूज्यमानोऽप्सरोगणैः ।  
+कामचारी कामगमः पूज्यमानो ऽप्सरो-गणैः ।  
 अनेकगुणपर्यन्तं विमानवरमास्थितः ॥ १०१ ॥  
-रमते देवकन्याभिर्दिव्याभरणभूषितः ।
+रमते देवकन्याभिर् दिव्याभरण-भूषितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2293,7 +2293,7 @@ That man who having fasted for three and twenty days eats a little ghee on the t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहव्याघ्रप्रयुक्तैस्तु मेघनिःस्वननादितैः ॥ १०६ ॥  
+सिंह-व्याघ्र-प्रयुक्तैस् तु मेघनिःस्वननादितैः ॥ १०६ ॥  
 स रथैर्नन्दिघोषैश्च पृष्ठतो ह्यनुगम्यते।  
 देवकन्यासमारूढैः काञ्चनैर्विमलैः शुभैः ॥ १०७ ॥
 </details>
@@ -2332,7 +2332,7 @@ That man who having fasted for four and twenty days eats a single meal on the tw
 
 विमानमुत्तमं दिव्यमास्थाय सुमनोहरम् ।  
 तत्र कल्पसहस्रं वै वसते स्त्रीशतावृते ॥ १०८ ॥  
-सुधारसं चोपजीवन्नमृतोपममुत्तमम् ।
+सुधारसं चोपजीवन्नमृतोपमम् उत्तमम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2366,7 +2366,7 @@ Himself riding on an excellent celestial car possessed of great beauty, he resid
 षड्विंशे दिवसे यस्तु प्रकुर्यादेकभोजनम् ॥ १०९ ॥  
 सदा द्वादशमासांस्तु नियतो नियताशनः।  
 जितेन्द्रियो वीतरागो जुह्वानो जातवेदसम् ॥ ११० ॥  
-स प्राप्नोति महाभागः पूज्यमानोऽप्सरोगणैः।  
+स प्राप्नोति महाभागः पूज्यमानो ऽप्सरो-गणैः।  
 सप्तानां मरुतां लोकान् वसूनां चापि सोऽश्नुते ॥ १११ ॥
 </details>
 
@@ -2404,8 +2404,8 @@ That man who having fasted for five and twenty days eats only one meal on the tw
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विमानैः स्फाटिकैर्दिव्यैः सर्वरत्नैरलंकृतैः ।  
-गन्धर्वैरप्सरोभिश्च पूज्यमानः प्रमोदते ॥ ११२ ॥  
+विमानैः स्फाटिकैर्दिव्यैः सर्व-रत्नैर् अलंकृतैः ।  
+गन्धर्वैर् अप्सरोभिश्च पूज्यमानः प्रमोदते ॥ ११२ ॥  
 द्वे युगानां सहस्रे तु दिव्ये दिव्येन तेजसा।
 </details>
 
@@ -2623,7 +2623,7 @@ That man who having fasted for eight and twenty days eats a single meal on the t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विमानं सूर्यचन्द्राभं दिव्यं समधिगच्छति।  
-जातरूपमयं युक्तं सर्वरत्नसमन्वितम् ॥ १२३ ॥
+जातरूपमयं युक्तं सर्व-रत्न-समन्वितम् ॥ १२३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2715,7 +2715,7 @@ That man who having fasted for a full month takes a single meal on the first day
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्तु मासे गते भुङ्क्ते एकभक्तं शमात्मकः ॥ १२७ ॥  
-सदा द्वादशमासान् वै ब्रह्मलोकमवाप्नुयात्।
+सदा द्वादशमासान् वै ब्रह्म-लोकम् अवाप्नुयात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2802,10 +2802,10 @@ Devoted to Yoga and adorned with celestial robes and garlands and smeared with c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वयंप्रभाभिर्नारीभिर्विमानस्थो महीयते ॥ १३० ॥  
-रुद्रदेवर्षिकन्याभिः सततं चाभिपूज्यते ।  
-नानारमणरूपाभिर्नानारागाभिरेव च ॥ १३१ ॥  
-नानामधुरभाषाभिर्नानारतिभिरेव च ।
+स्वयं-प्रभाभिर् नारीभिर् विमानस्थो महीयते ॥ १३० ॥  
+रुद्र-देवर्षिकन्याभिः सततं चाभिपूज्यते ।  
+नानारमण-रूपाभिर् नाना-रागाभिर् एव च ॥ १३१ ॥  
+नानाम् अधुर-भाषाभिर् नाना-रतिभिर् एव च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2908,7 +2908,7 @@ Endued with great wisdom, he lives in the region of Brahman for as many years as
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विप्रुषश्चैव यावन्त्यो निपतन्ति नभस्तलात् ॥ १३५ ॥  
-वर्षासु वर्षतस्तावन्निवसत्यमरप्रभः ।
+वर्षासु वर्षतस्तावन्निवसत्यमर-प्रभः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

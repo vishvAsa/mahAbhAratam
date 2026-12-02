@@ -63,7 +63,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 शङ्खदुन्दुभिघौषैश्च सिंहनादैश्च भारत ।  
 हयहेषितनादैश्च रथनेमिस्वनैस्तथा ॥ २ ॥  
 गजानां बृंहतां चैव योधानां चापि गर्जताम्।  
-क्ष्वेलितास्फोटितोत्क्रुष्टैस्तुमुलं सर्वतोऽभवत् ॥ ३ ॥
+क्ष्वेलितास्फोटितोत्क्रुष्टैस् तुम् उलं सर्वतोऽभवत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -229,7 +229,7 @@ And the warriors armed with bows and swords and scimitars and maces, javelins an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनुर्भिर्ऋष्टिभिः खड्‌गैर्गदाभिः शक्तितोमरैः ।  
-योधाः प्रहरणैः शुभ्रैस्तेष्वनीकेष्ववस्थिताः ॥ ९ ॥
+योधाः प्रहरणैः शुभ्रैस् तेष्वनीकेष्व् अवस्थिताः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -330,7 +330,7 @@ And made of gold and decked with gems and blazing like fire, those banners in th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महेन्द्रकेतवः शुभ्रा महेन्द्रसदनेष्विव ।  
-संनद्धास्ते प्रवीराश्च ददृशुर्युद्धकाङ्क्षिणः ॥ १३ ॥
+संनद्धास्ते प्रवीराश्च ददृशुर् युद्ध-काङ्क्षिणः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,8 +349,8 @@ And made of gold and decked with gems and blazing like fire, those banners in th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उद्यतैरायुधैश्चित्रास्तलबद्धाः कलापिनः ।  
-ऋषभाक्षा मनुष्येन्द्राश्चमूमुखगता बभुः ॥ १४ ॥
+उद्यतैर् आयुधैश् चित्रास् तल-बद्धाः कलापिनः ।  
+ऋषभाक्षा मनुष्येन्द्राश्चमू-मुख-गता बभुः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -424,7 +424,7 @@ And Suvala's son Sakuni, and Salya, Jayadratha and the two princes of Avanti nam
 
 एते चान्ये च बहवो दुर्योधनवशानुगाः।  
 राजानो राजपुत्राश्च नीतिमन्तो महारथाः ॥ १८ ॥  
-संनद्धाः समदृश्यन्त स्वेष्वनीकेष्ववस्थिताः ।
+संनद्धाः समदृश्यन्त स्वेष्वनीकेष्व् अवस्थिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -526,7 +526,7 @@ The eleventh great division of the Kauravas, consisting of the Dhartarashtra tro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतोष्णीषं श्वेतहयं श्वेतवर्माणमच्युतम् ।  
+श्वेतोष्णीषं श्वेतहयं श्वेत-वर्माणम् अच्युतम् ।  
 अपश्याम महाराज भीष्मं चन्द्रमिवोदितम् ॥ २२ ॥
 </details>
 
@@ -553,7 +553,7 @@ With his white head-gear, white umbrella, and white mail, O monarch, we beheld B
 
 हेमतालध्वजं भीष्मं राजते स्यन्दने स्थितम्।  
 श्वेताभ्र इव तीक्ष्णांशुं ददृशुः कुरुपाण्डवाः ॥ २३ ॥  
-सृंजयाश्च महेष्वासा धृष्टद्युम्नपुरोगमाः ।
+सृंजयाश्च महेष्वासा धृष्टद्युम्न-पुरोगमाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

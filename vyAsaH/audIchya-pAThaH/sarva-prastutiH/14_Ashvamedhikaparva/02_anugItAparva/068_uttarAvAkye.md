@@ -24,7 +24,7 @@ title_full = "068 श्रीकृष्णका प्रसूतिका�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्तु राजेन्द्र केशिहा दुःखमूर्च्छितः।  
-तथेति व्याजहारोच्चैर्ह्लादयन्निव तं जनम् ॥ १ ॥
+तथेति व्याजहारोच्चैर् ह्लादयन्निव तं जनम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -263,7 +263,7 @@ When he of Vrishni's race said so and presented such a cheerful countenance, Dra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयमायाति ते भद्रे श्वशुरो मधुसूदनः ॥ ९ ॥  
-पुराणर्षिरचिन्त्यात्मा समीपमपराजितः ।
+पुराणर्षिरचिन्त्य् आत्मा समीपमपराजितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -363,7 +363,7 @@ O Janarddana, both Abhimanyu and myself have been equally slain.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वार्ष्णेय मधुहन् वीर शिरसा त्वां प्रसादये।  
-द्रोणपुत्रास्त्रनिर्दग्धं जीवयैनं ममात्मजम् ॥ १३ ॥
+द्रोण-पुत्रास् त्र-निर्दग्धं जीवयैनं ममात्मजम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

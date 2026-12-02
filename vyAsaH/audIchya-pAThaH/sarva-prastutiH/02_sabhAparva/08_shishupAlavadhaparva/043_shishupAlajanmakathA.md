@@ -174,7 +174,7 @@ But an incorporeal voice, about this time, said unto the king and his wife with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संश्रुत्योदाहृतं वाक्यं भूतमन्तर्हितं ततः।  
-पुत्रस्नेहाभिसंतप्ता जननी वाक्यमब्रवीत् ॥ ६ ॥
+पुत्र-स्नेहाभिसंतप्ता जननी वाक्यमब्रवीत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

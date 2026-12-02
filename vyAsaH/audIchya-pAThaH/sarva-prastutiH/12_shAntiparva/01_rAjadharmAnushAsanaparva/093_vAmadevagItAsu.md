@@ -383,7 +383,7 @@ The king should always, with heedfulness, cherish that devoted servant who absta
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अप्रकीर्णेन्द्रियग्राममत्यन्तानुगतं शुचिम् ।  
+अप्रकीर्णेन्द्रिय-ग्रामम् अत्यन्तानुगतं शुचिम् ।  
 शक्तं चैवानुरक्तं च युञ्ज्यान्महति कर्मणि ॥ १४ ॥
 </details>
 
@@ -411,7 +411,7 @@ On the other hand, the king becomes divested of prosperity by appointing to impo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेतैर्गुणैर्युक्तो योऽनुरज्यति भूमिपम् ।  
-भर्तुरर्थेष्वप्रमत्तं नियुज्यादर्थकर्मणि ॥ १५ ॥
+भर्तुर् अर्थेष्व् अप्रमत्तं नियुज्यादर्थकर्मणि ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -447,8 +447,8 @@ Such a king when injured falls upon the injurer like the hawk swooping down upon
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मूढमैन्द्रियकं लुब्धमनार्यचरितं शठम् ।  
-अनतीतोपधं हिंस्रं दुर्बुद्धिमबहुश्रुतम् ॥ १६ ॥  
-त्यक्तोदात्तं मद्यरतं द्यूतस्त्रीमृगयापरम् ।  
+अनतीतोपधं हिंस्रं दुर्बुद्धिम् अबहु श्रुतम् ॥ १६ ॥  
+त्यक्तोदात्तं मद्यरतं द्यूतस् त्रीमृगया परम् ।  
 कार्ये महति युञ्जानो हीयते नृपतिः श्रिया ॥ १७ ॥
 </details>
 
@@ -513,8 +513,8 @@ A king whose power has been consolidated and who is confident of his own strengt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये केचित् भूमिपतयः सर्वांस्तानन्ववेक्षयेत्।  
-सुहृद्भिरनभिख्यातैस्तेन राजातिरिच्यते ॥ १९ ॥
+ये केचित् भूमिपतयः सर्वांस् तानन्ववेक्षयेत्।  
+सुहृद्भिरनभिख्यातैस् तेन राजातिरिच्यते ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,7 +569,7 @@ A king who is devoted to virtue, having acquired the sovereignty of the earth by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृढमूलस्त्वदुष्टात्मा विदित्वा बलमात्मनः ।  
+दृढ-मूलस्त्व-दुष्टात्मा विदित्वा बलमात्मनः ।  
 अबलानभियुञ्जीत न तु ये बलवत्तराः ॥ २१ ॥
 </details>
 
@@ -924,7 +924,7 @@ That king who, abandoning his chief ministers, makes favourites of low persons, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाकाले प्रणयेदर्थान्नाप्रिये जातु संज्वरेत्।  
+नाकाले प्रणयेद् अर्थान्नाप्रिये जातु संज्वरेत्।  
 प्रिये नातिभृशं तुष्येद् युज्येतारोग्यकर्मणि ॥ ३५ ॥
 </details>
 

@@ -23,7 +23,7 @@ title_full = "133 कुन्तीके द्वारा विदुलो
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 विदुलायाश्च संवादं पुत्रस्य च परंतप ॥ १ ॥
 </details>
 
@@ -137,7 +137,7 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्मन्युश्चाप्यसंख्येयः पुरुषः क्लीबसाधनः ।  
+निर्मन्युश् चाप्य् असंख्येयः पुरुषः क्लीबसाधनः ।  
 यावज्जीवं निराशोऽसि कल्याणाय धुरं वह ॥ ६ ॥
 </details>
 
@@ -174,7 +174,7 @@ And she said, 'Thou art not my son, O enhancer of the joys of foes. Begotten tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-माऽऽत्मानमवमन्यस्व मैनमल्पेन बीभरः ।  
+माऽऽत्मानम् अवमन्यस्व मैनमल्पेन बीभरः ।  
 मनः कृत्वा सुकल्याणं मा भैस्त्वं प्रतिसंहर ॥ ७ ॥
 </details>
 
@@ -374,7 +374,7 @@ Never occupy the intermediate, the low, or the lowest station. Blaze up (like a 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलातं तिन्दुकस्येव मुहूर्तमपि विज्वल।  
-मा तुषाग्निरिवानर्चिर्धूमायस्व जिजीविषुः ॥ १४ ॥
+मा तुषाग्निरिवानर्चिर् धूमायस्व जिजीविषुः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -552,7 +552,7 @@ Therefore, O son, display thy prowess, or obtain that end which is inevitable.
 
 शत्रुर्निमज्जता ग्राह्यो जङ्घायां प्रपतिष्यता।  
 विपरिच्छिन्नमूलोऽपि न विषीदेत् कथंचन ॥ २० ॥  
-उद्यम्य धुरमुत्कर्षेदाजानेयकृतं स्मरन् ।
+उद्यम्य धुरम् उत्कर्षेद् आजानेयकृतं स्मरन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -760,9 +760,9 @@ On the other hand, he that surpasseth others in learning, asceticism, wealth, pr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यमेनमभिनन्देयुरमित्राः पुरुषं कृशम् ॥ २६ ॥  
+यम् एनम् अभिनन्देयुर् अमित्राः पुरुषं कृशम् ॥ २६ ॥  
 लोकस्य समवज्ञातं निहीनासनवाससम् ।  
-अहोलाभकरं हीनमल्पजीवनमल्पकम् ॥ २७ ॥  
+अहोलाभकरं हीनम् अल्प-जीवनम् अल्पकम् ॥ २७ ॥  
 नेदृशं बन्धुमासाद्य बान्धवः सुखमेधते।
 </details>
 
@@ -871,7 +871,7 @@ Misbehaving in the midst of those that are good, and the destroyer of thy race a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निरमर्षं निरुत्साहं निर्वीर्यमरिनन्दनम् ॥ ३० ॥  
+निरमर्षं निरुत्साहं निर्वीर्यम् अरि-नन्दनम् ॥ ३० ॥  
 मा स्म सीमन्तिनी काचिज्जनयेत् पुत्रमीदृशम्।
 </details>
 
@@ -995,7 +995,7 @@ He is a man who cherisheth wrath and forgiveth not. He, on the other hand, who i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एभ्यो निकृतिपापेभ्यः प्रमुञ्चात्मानमात्मना ॥ ३४ ॥  
+एभ्यो निकृतिपापेभ्यः प्रमुञ्चात्मानम् आत्मना ॥ ३४ ॥  
 आयसं हृदयं कृत्वा मृगयस्व पुनः स्वकम्।
 </details>
 
@@ -1027,7 +1027,7 @@ He is a man who cherisheth wrath and forgiveth not. He, on the other hand, who i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परं विषहते यस्मात् तस्मात् पुरुष उच्यते ॥ ३५ ॥  
-तमाहुर्व्यर्थनामानं स्त्रीवद् य इह जीवति।
+तमाहुर् व्यर्थ-नामानं स्त्रीवद् य इह जीवति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1064,7 +1064,7 @@ A man is called Purusha because he is competent to trouble his foe (param). He, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शूरस्योर्जितसत्त्वस्य सिंहविक्रान्तचारिणः ॥ ३६ ॥  
+शूरस्योर् जित-सत्त्वस्य सिंह-विक्रान्तचारिणः ॥ ३६ ॥  
 दिष्टभावं गतस्यापि विषये मोदते प्रजा।
 </details>
 
@@ -1091,7 +1091,7 @@ A man is called Purusha because he is competent to trouble his foe (param). He, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य आत्मनः प्रियसुखे हित्वा मृगयते श्रियम् ॥ ३७ ॥  
-अमात्यानामथो हर्षमादधात्यचिरेण सः ॥ ३८ ॥
+अमात्यानामथो हर्षमादधात्य्-अचिरेण सः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1167,7 +1167,7 @@ _पुत्र बोला—_ माँ! यदि तू मुझे न �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किमद्यकानां ये लोका द्विषन्तस्तानवाप्नुयुः।  
+किमद्यकानां ये लोका द्विषन्तस् तान-वाप्नुयुः।  
 ये त्वादृतात्मनां लोकाः सुहृदस्तान् व्रजन्तु नः ॥ ४० ॥
 </details>
 

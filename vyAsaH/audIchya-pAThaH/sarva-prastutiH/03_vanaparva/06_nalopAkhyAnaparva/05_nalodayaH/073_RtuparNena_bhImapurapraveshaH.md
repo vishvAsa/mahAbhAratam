@@ -277,7 +277,7 @@ If I do not see Nala, of face bright as the moon, that hero with countless virtu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदि वै तस्य वीरस्य बाह्वोर्नाद्याहमन्तरम्।  
+यदि वै तस्य वीरस्य बाह्वोर्नाद्याहम् अन्तरम्।  
 प्रविशामि सुखस्पर्शं न भविष्याम्यसंशयम् ॥ १० ॥
 </details>
 

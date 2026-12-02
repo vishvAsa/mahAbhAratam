@@ -78,7 +78,7 @@ What also did the Kuru king, the high-souled son of Dharma, do? And how did thos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्वत्थाम्नः श्रुतं कर्म शापश्चान्योन्यकारितः।  
+अश्वत्थाम्नः श्रुतं कर्म शापश् चान्योन्य-कारितः।  
 वृत्तान्तमुत्तरं ब्रूहि यदभाषत संजयः ॥ ३ ॥
 </details>
 
@@ -109,7 +109,7 @@ I have heard of the feats of Ashvatthama and the mutual denouncement of curses. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हते दुर्योधने चैव हते सैन्ये च सर्वशः।  
-संजयो विगतप्रज्ञो धृतराष्ट्रमुपस्थितः ॥ ४ ॥
+संजयो विगतप्रज्ञो धृतराष्ट्रम् उपस्थितः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -483,7 +483,7 @@ One also escapes with life after being engaged in battle. When one’s Time come
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न यज्ञैर्दक्षिणावद्भिर्न तपोभिर्न विद्यया।  
+न यज्ञैर् दक्षिणावद्भिर् न तपोभिर्न विद्यया।  
 तथा स्वर्गमुपायान्ति यथा शूरास्तनुत्यजः ॥ १८ ॥
 </details>
 
@@ -619,8 +619,8 @@ All of them were high-souled Kshatriyas, all of them were heroes and ornaments o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मनाऽऽत्मानमाश्वास्य मा शुचः पुरुषर्षभ।  
-नाद्य शोकाभिभूतस्त्वं कार्यमुत्स्रष्टुमर्हसि ॥ २३ ॥
+आत्मनाऽऽत्मानम् आश्वास्य मा शुचः पुरुषर्षभ।  
+नाद्य शोकाभिभूतस्त्वं कार्यम् उत्स्रष्टुम् अर्हसि ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -60,7 +60,7 @@ _शौनकजीने पूछा—_ सूतनन्दन! इन्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कश्यपस्य द्विजातेश्च कथं वै पक्षिराट् सुतः।  
-अधृष्यः सर्वभूतानामवध्यश्चाभवत् कथम् ॥ २ ॥
+अधृष्यः सर्व-भूतानाम् अवध्यश् चाभवत् कथम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -206,7 +206,7 @@ And Indra was appointed by Kasyapa to bring the sacrificial fuel; and with him t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्रस्तु वीर्यसदृशमिध्यभारं गिरिप्रभम् ।  
+शक्रस्तु वीर्य-सदृश-मिध्यभारं गिरिप्रभम् ।  
 समुद्यम्यानयामास नातिकृच्छ्रादिव प्रभुः ॥ ७ ॥
 </details>
 
@@ -231,7 +231,7 @@ And the lord Indra, taking up according to his own strength, a weight that was m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथापश्यदृषीन् ह्रस्वानङ्गुष्ठोदरवर्ष्मणः ।  
+अथापश्यदृषीन् ह्रस्वानङ्गुष्ठोदर-वर्ष्मणः ।  
 पलाशवर्तिकामेकां वहतः संहतान् पथि ॥ ८ ॥
 </details>
 
@@ -292,7 +292,7 @@ And they were so weak that they were much afflicted when sunk in the water that 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् सर्वान् विस्मयाविष्टो वीर्योन्मत्तः पुरन्दरः।  
-अवहस्याभ्यगाच्छीघ्रं लङ्घयित्वावमन्य च ॥ १० ॥
+अवहस्याभ्यगाच् छीघ्रं लङ्घयित्वावमन्य च ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -354,7 +354,7 @@ And Purandara, proud of his strength, beheld them with surprise, and laughing at
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जुहुवुस्ते सुतपसो विधिवज्जातवेदसम् ।  
-मन्त्रैरुच्चावचैर्विप्रा येन कामेन तच्छृणु ॥ १२ ॥
+मन्त्रैर् उच्चावचैर् विप्रा येन कामेन तच्छृणु ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -525,7 +525,7 @@ And the Prajapati Kasyapa pacifying them, spake unto them as follows, 'By the wo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयमिन्द्रस्त्रिभुवने नियोगाद् ब्रह्मणः कृतः।  
-इन्द्रार्थे च भवन्तोऽपि यत्नवन्तस्तपोधनाः ॥ १८ ॥
+इन्द्रार्थे च भवन्तोऽपि यत्नवन्तस् तपोधनाः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,7 +569,7 @@ Ye ascetics, ye also are striving to create another Indra! Ye excellent ones, it
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवत्वेष पतत्त्रीणामिन्द्रोऽतिबलसत्त्ववान् ।  
+भवत्वेष पतत्-त्रीणाम् इन्द्रो ऽतिबल-सत्त्ववान् ।  
 प्रसादः क्रियतामस्य देवराजस्य याचतः ॥ २० ॥
 </details>
 
@@ -595,7 +595,7 @@ Ye ascetics, ye also are striving to create another Indra! Ye excellent ones, it
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्ताः कश्यपेन वालखिल्यास्तपोधनाः ।  
-प्रत्यूचुरभिसम्पूज्य मुनिश्रेष्ठं प्रजापतिम् ॥ २१ ॥
+प्रत्यूचुर् अभिसम्पूज्य मुनिश्रेष्ठं प्रजापतिम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -769,7 +769,7 @@ And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious se
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतौ सर्वपतत्त्रीणामिन्द्रत्वं कारयिष्यतः ।  
+एतौ सर्व-पतत्-त्रीणाम् इन्द्रत्वं कारयिष्यतः ।  
 लोकसम्भावितौ वीरौ कामरूपौ विहंगमौ ॥ २९ ॥
 </details>
 
@@ -854,7 +854,7 @@ And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious se
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तो जगामेन्द्रो निर्विशङ्कस्त्रिविष्टपम् ।  
+एवमुक्तो जगामेन्द्रो निर्विशङ्कस् त्रि-विष्टपम् ।  
 विनता चापि सिद्धार्था बभूव मुदिता तथा ॥ ३३ ॥
 </details>
 
@@ -880,7 +880,7 @@ And Vinata also, her purpose fulfilled, was exceedingly glad.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जनयामास पुत्रौ द्वावरुणं गरुडं तथा।  
-विकलाङ्गोऽरुणस्तत्र भास्करस्य पुरःसरः ॥ ३४ ॥
+विकलाङ्गो ऽरुणस् तत्र भास्करस्य पुरःसरः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -910,7 +910,7 @@ And she gave birth to two sons, Aruna and Garuda. And Aruna, of undeveloped body
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पतत्त्रीणां च गरुडमिन्द्रत्वेनाभ्यषिञ्चत ।  
+पतत्त्रीणां च गरुडम् इन्द्रत्वेनाभ्यषिञ्चत ।  
 तस्यैतत् कर्म सुमहच्छ्रूयतां भृगुनन्दन ॥ ३५ ॥
 </details>
 

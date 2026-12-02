@@ -524,7 +524,7 @@ And the messenger of king Hiranyavarman, having alone approached Drupada, took h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दाशार्णराजो राजंस्त्वामिदं वचनमब्रवीत् ।  
-अभिषङ्गात् प्रकुपितो विप्रलब्धस्त्वयानघ ॥ २१ ॥
+अभिषङ्गात् प्रकुपितो विप्रलब्धस् त्वयानघ ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -551,7 +551,7 @@ And the messenger of king Hiranyavarman, having alone approached Drupada, took h
 अवमन्यसे मां नृपते नूनं दुर्मन्त्रितं तव।  
 यन्मे कन्यां स्वकन्यार्थे मोहाद् याचितवानसि ॥ २२ ॥  
 तस्याद्य विप्रलम्भस्य फलं प्राप्नुहि दुर्मते।  
-एष त्वां सजनामात्यमुद्धरामि स्थिरो भव ॥ २३ ॥
+एष त्वां सजनामात्यम् उद्ध-रामि स्थिरो भव ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -61,7 +61,7 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधिष्ठाता मनो नित्यं भूतानां महतां तथा।  
-बुद्धिरैश्वर्यमाचष्टे क्षेत्रज्ञश्च स उच्यते ॥ २ ॥
+बुद्धिर् ऐश्वर्यमाचष्टे क्षेत्रज्ञश्च स उच्यते ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -151,7 +151,7 @@ The senses, the mind, and the understanding are always joined to the Kshetrajna.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियग्रामसंयुक्तो मनःसारथिरेव च ।  
+इन्द्रिय-ग्राम-संयुक्तो मनःसारथिरेव च ।  
 बुद्धिसंयमनो नित्यं महान् ब्रह्ममयो रथः ॥ ५ ॥
 </details>
 
@@ -208,7 +208,7 @@ The senses, the mind, and the understanding are always joined to the Kshetrajna.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्यक्तादि विशेषान्तं सहस्थावरजङ्गमम् ।  
-सूर्यचन्द्रप्रभालोकं ग्रहनक्षत्रमण्डितम् ॥ ७ ॥  
+सूर्य-चन्द्र-प्रभालोकं ग्रहन-क्षत्रमण्डितम् ॥ ७ ॥  
 नदीपर्वतजालैश्च सर्वतः परिभूषितम् ।  
 विविधाभिस्तथा चाद्भिः सततं समलंकृतम् ॥ ८ ॥  
 आजीवं सर्वभूतानां सर्वप्राणभृतां गतिः।  
@@ -534,7 +534,7 @@ In like manner, the deities, endued with great powers of illusion, have attained
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आशीर्युक्तानि कर्माणि कुर्वते ये त्वतन्द्रिताः।  
-अहंकारसमायुक्तास्ते सकाशे प्रजापतेः ॥ २१ ॥
+अहंकार-समायुक्तास् ते सकाशे प्रजापतेः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -579,7 +579,7 @@ Those who without idleness perform acts with expectations, being full of egoism,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ध्यानयोगमुपागम्य प्रसन्नमतयः सदा ।  
-सुखोपचयमव्यक्तं प्रविशन्त्यात्मवित्तमाः ॥ २३ ॥
+सुखोपचयमव्यक्तं प्रविशन्त्य् आत्म-वित्तमाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -608,7 +608,7 @@ Those high-souled ones, however, who are devoid of mineness and freed from egois
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्यानयोगमादुपागम्य निर्ममा निरहंकृताः ।  
+ध्यान-योगमादुपागम्य निर्ममा निरहंकृताः ।  
 अव्यक्तं प्रविशन्तीह महतां लोकमुत्तमम् ॥ २४ ॥
 </details>
 
@@ -734,7 +734,7 @@ Those, however, that are numbered among the high-souled ancients never applaud a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्तादिविशेषान्तमविद्यालक्षणं स्मृतम् ।  
+अव्यक्तादि-विशेषान्तमविद्या-लक्षणं स्मृतम् ।  
 निबोधत तथा हीदं गुणैर्लक्षणमित्युत ॥ २८ ॥
 </details>
 
@@ -759,7 +759,7 @@ Those, however, that are numbered among the high-souled ancients never applaud a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्व्यक्षरस्तु भवेन्मृत्युस्त्र्यक्षरं ब्रह्म शाश्वतम्।  
+द्व्यक्षरस्तु भवेन्मृत्युस्त्र्य्-अक्षरं ब्रह्म शाश्वतम्।  
 ममेति च भवेन्मृत्युर्न ममेति च शाश्वतम् ॥ २९ ॥
 </details>
 
@@ -855,7 +855,7 @@ By action is a creature born with body which is made up of the sixteen.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य एवममृतं नित्यमग्राह्यं शश्वदक्षरम्।  
-वश्यात्मानमसंश्लिष्टं यो वेद न मृतो भवेत् ॥ ३३ ॥
+वश्यात्मानम् असंश्लिष्टं यो वेद न मृतो भवेत् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -880,7 +880,7 @@ By action is a creature born with body which is made up of the sixteen.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपूर्वमकृतं नित्यं य एनमविचारिणम्।  
-य एवं विन्देदात्मानमग्राह्यममृताशनम् ।  
+य एवं विन्देद् आत्मानम् अग्राह्यम् अमृताशनम् ।  
 अग्राह्योऽमृतो भवति स एभिः कारणैर्ध्रुवः ॥ ३४ ॥
 </details>
 
@@ -911,7 +911,7 @@ He dies not who understands Him that is immortal, immutable, incomprehensible, e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आयोज्य सर्वसंस्कारान् संयम्यात्मानमात्मनि ।  
+आयोज्य सर्वसंस्कारान् संयम्य् आत्मानम् आत्मनि ।  
 स तद् ब्रह्म शुभं वेत्ति यस्माद् भूयो न विद्यते॥३५॥
 </details>
 
@@ -1276,7 +1276,7 @@ If thou hast any love for me, O perpetuator of Kuru's race, do thou then, after 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्त्वं सम्यगाचीर्णे धर्मेऽस्मिन्नरिकर्षण ।  
+ततस्त्वं सम्यगाचीर्णे धर्मेऽस्मिन्न् अरि-कर्षण ।  
 सर्वपापविनिर्मुक्तो मोक्षं प्राप्स्यसि केवलम् ॥ ४८ ॥
 </details>
 
@@ -1307,7 +1307,7 @@ If thou hast any love for me, O perpetuator of Kuru's race, do thou then, after 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूर्वमप्येतदेवोक्तं युद्धकाल उपस्थिते ।  
+पूर्वम् अप्य् एतद् एवोक्तं युद्धकाल उपस्थिते ।  
 मया तव महाबाहो तस्मादत्र मनः कुरु ॥ ४९ ॥
 </details>
 

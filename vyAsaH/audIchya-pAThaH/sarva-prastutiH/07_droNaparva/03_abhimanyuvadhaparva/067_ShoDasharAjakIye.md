@@ -361,7 +361,7 @@ They that are acquainted with the history of ancient times seeing the superhuman
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यक्तं वस्वोकसारेयमित्यूचुस्तत्र विस्मिताः ।
+व्यक्तं वस्वोकसारेयमित्यूचुस् तत्र विस्मिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -386,7 +386,7 @@ They that are acquainted with the history of ancient times seeing the superhuman
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सांकृते रन्तिदेवस्य यां रात्रिमतिथिर्वसेत् ॥ १४ ॥  
-आलभ्यन्त तदा गावः सहस्राण्येकविंशतिः।
+आलभ्यन्त तदा गावः सहस्राण्येक-विंशतिः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -505,9 +505,9 @@ And all superior Brahmanas used to obtain from him (the means of gratifying) all
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृञ्जय चतुर्भद्रतरस्त्वया ॥ १८ ॥  
+स चेन्ममार सृञ्जय चतुर्-भद्रतरस् त्वया ॥ १८ ॥  
 पुत्रात् पुण्यतरस्तुभ्यं मा पुत्रमनुतप्यथाः।  
-अयज्वानमदाक्षिण्यमभि श्वैत्येत्युदाहरत् ॥ १९ ॥
+अयज्वानम् अदाक्षिण्यम् अभि श्वैत्येत्युदाहरत् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

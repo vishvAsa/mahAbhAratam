@@ -109,7 +109,7 @@ Repairing to the presence of Vyasa, I addressed him, saying,--Thou, O great asce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति पृष्टो मया राजन् पराशरशरीरजः।  
-अब्रवीन्निपुणो धर्मे निःसंशयमनुत्तमम् ॥ ४ ॥
+अब्रवीन्निपुणो धर्मे निःसंशयम् अनुत्तमम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

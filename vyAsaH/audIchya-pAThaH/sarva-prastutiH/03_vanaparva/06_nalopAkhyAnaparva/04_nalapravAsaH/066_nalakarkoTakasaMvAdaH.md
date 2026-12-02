@@ -257,7 +257,7 @@ There is no snake equal to me. I will be light in thy hands. Taking me up, do th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः संख्यातुमारब्धमदशद् दशमे पदे।  
+ततः संख्यातुम् आरब्धम् अदशद् दशमे पदे।  
 तस्य दष्टस्य तद् रूपं क्षिप्रमन्तरधीयत ॥ १२ ॥
 </details>
 
@@ -287,7 +287,7 @@ Having said this, that prince of snakes became as small as the thumb.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स दृष्ट्वा विस्मितस्तस्थावात्मानं विकृतं नलः।  
+स दृष्ट्वा विस्मितस् तस्थाव् आत्मानं विकृतं नलः।  
 स्वरूपधारिणं नागं ददर्श स महीपतिः ॥ १३ ॥
 </details>
 
@@ -443,7 +443,7 @@ And, O tiger among men, through my grace, thou shalt have (no longer) any fear f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजन् विषनिमित्ता च न ते पीडा भविष्यति।  
-संग्रामेषु च राजेन्द्र शश्वज्जयमवाप्स्यसि ॥ १९ ॥
+संग्रामेषु च राजेन्द्र शश्वज्-जयमवाप्स्यसि ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -597,7 +597,7 @@ And, O lord of men, when thou shouldst desire to behold thy proper form, thou sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं नलं च संदिश्य वासो दत्त्वा च कौरव।  
-नागराजस्ततो राजंस्तत्रैवान्तरधीयत ॥ २६ ॥
+नागराजस्ततो राजंस् तत्रैवान्तरधीयत ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -88,7 +88,7 @@ Whose is this excellent bow of good sides and easy hold, on the staff of which s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपनीयस्य शुद्धस्य षष्टिर्यस्येन्द्रगोपकाः ।  
+तपनीयस्य शुद्धस्य षष्टिर् यस्येन्द्र-गोपकाः ।  
 पृष्ठे विभक्ताः शोभान्ते कस्यैतद् धनुरुत्तमम् ॥ ३ ॥
 </details>
 
@@ -160,7 +160,7 @@ Whose is this beautiful bow which is variegated with gold and gems, and on which
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शलभा यत्र सौवर्णास्तपनीयविभूषिताः ।  
+शलभा यत्र सौवर्णास् तपनीय-विभूषिताः ।  
 सुवर्णमणिचित्रं च कस्यैतद् धनुरुत्तमम् ॥ ५ ॥
 </details>
 
@@ -236,8 +236,8 @@ Who owneth these large shafts, so thick, furnished with vulturine wings whetted 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कस्यायमसितश्चापः पञ्चशार्दूललक्षणः ।  
-वराहकर्णव्यामिश्रान् शरान् धारयते दश ॥ ८ ॥
+कस्यायमसितश्चापः पञ्च-शार्दूल-लक्षणः ।  
+वराह-कर्ण-व्यामिश्रान् शरान् धारयते दश ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ Whose are these seven hundred arrows, long and thick, capable of drinking (the e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कस्येमे पृथवो दीर्घाश्चन्द्रबिम्बार्धदर्शनाः ।  
+कस्येमे पृथवो दीर्घाश् चन्द्र-बिम्बार्ध-दर्शनाः ।  
 शतानि सप्त तिष्ठन्ति नाराचा रुधिराशनाः ॥ ९ ॥
 </details>
 
@@ -440,7 +440,7 @@ Whose is this beautiful and long sword, sable in hue as the sky, mounted with go
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कस्य पाञ्चनखे कोशे सायको हेमविग्रहः ॥ १४ ॥  
-प्रमाणरूपसम्पन्नः पीत आकाशसंनिभः ।
+प्रमाण-रूप-सम्पन्नः पीत आकाशसंनिभः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

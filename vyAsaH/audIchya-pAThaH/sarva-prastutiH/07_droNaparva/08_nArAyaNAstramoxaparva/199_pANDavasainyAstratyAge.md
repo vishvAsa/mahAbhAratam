@@ -55,7 +55,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 ध्वजद्रुमं शस्त्रशृङ्गं हतनागमहाशिलम् ।  
 अश्वकिम्पुरुषाकीर्णं शरासनलतावृतम् ॥ २ ॥  
-क्रव्यादपक्षिसंघुष्टं भूतयक्षगणाकुलम् ।  
+क्रव्याद-पक्षि-संघुष्टं भूतयक्षगणाकुलम् ।  
 निहत्य शात्रवान् भल्लैः सोऽचिनोद् देहपर्वतम् ॥ ३ ॥
 </details>
 
@@ -102,7 +102,7 @@ Slaying his enemies by means of his broad-headed arrows, Aswatthaman soon piled 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्माद् युध्यन्तमाचार्यं धर्मकञ्चुकमास्थितः ।  
+यस्माद् युध्यन्तमाचार्यं धर्म-कञ्चुकमास्थितः ।  
 मुञ्च शस्त्रमिति प्राह कुन्तीपुत्रो युधिष्ठिरः ॥ ५ ॥  
 तस्मात् सम्पश्यतस्तस्य द्रावयिष्यामि वाहिनीम्।  
 विद्राव्य सर्वान् हन्तास्मि जाल्मं पाञ्चाल्यमेव तु ॥ ६ ॥
@@ -422,8 +422,8 @@ Innumerable iron balls also, O king, then appeared, like resplendent luminaries 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शस्त्राकृतिभिराकीर्णमतीव पुरुषर्षभ ।  
-दृष्ट्वान्तरिक्षमाविग्नाः पाण्डुपाञ्चालसृञ्जयाः ॥ २० ॥
+शस्त्रा-कृतिभिर् आकीर्णम् अतीव पुरुषर्षभ ।  
+दृष्ट्वान्तरिक्षम् आविग्नाः पाण्डु-पाञ्चाल-सृञ्जयाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -478,7 +478,7 @@ In all those places, O ruler of men, where the great car-warriors of the Pandava
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वध्यमानास्तदास्त्रेण तेन नारायणेन वै।  
+वध्यमानास् तद् आस्त्रेण तेन नारायणेन वै।  
 दह्यमानानलेनेव सर्वतोऽभ्यर्दिता रणे ॥ २२ ॥
 </details>
 
@@ -554,7 +554,7 @@ Beholding that weapon filling every side, seeing his own troops destroyed in lar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रवमाणं तु तत् सैन्यं दृष्ट्‌वा विगतचेतनम्।  
-मध्यस्थतां च पार्थस्य धर्मपुत्रोऽब्रवीदिदम् ॥ २५ ॥
+मध्यस्थतां च पार्थस्य धर्म-पुत्रोऽब्रवीदिदम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -800,7 +800,7 @@ Having crossed the Bhishma and the Drona oceans in this battle, that are incapab
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जिघांसुर्धार्तराष्ट्रश्च श्रान्तेष्वश्वेषु फाल्गुनम् ।  
+जिघांसुर्धार्तराष्ट्रश् च श्रान्तेष्वश्वेषु फाल्गुनम् ।  
 कवचेन तथा गुप्तो रक्षार्थं सैन्धवस्य च ॥ ३३ ॥
 </details>
 
@@ -892,7 +892,7 @@ Even this is the means ordained by the illustrious one, (viz., Narayana himself)
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योऽसावत्यन्तमस्मासु कुर्वाणः सौहृदं परम्।  
+योऽसावत्यन्तम् अस्मासु कुर्वाणः सौहृदं परम्।  
 हतस्तदर्थे मरणं गमिष्यामि सबान्धवः ॥ ३६ ॥
 </details>
 
@@ -917,7 +917,7 @@ Even this is the means ordained by the illustrious one, (viz., Narayana himself)
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं ब्रुवति कौन्तेये दाशार्हस्त्वरितस्ततः।  
+एवं ब्रुवति कौन्तेये दाशार्हस् त्वरितस् ततः।  
 निवार्य सैन्यं बाहुभ्यामिदं वचनमब्रवीत् ॥ ३७ ॥
 </details>
 
@@ -957,7 +957,7 @@ Even this is the means ordained by the illustrious one, (viz., Narayana himself)
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्विपाश्वस्यन्दनेभ्यश्च क्षितिं सर्वेऽवरोहत ।  
+द्विपाश्वस्यन्दनेभ्यश् च क्षितिं सर्वेऽवरोहत ।  
 एवमेतन्न वो हन्यादस्त्रं भूमौ निरायुधान् ॥ ३९ ॥
 </details>
 
@@ -1035,7 +1035,7 @@ If you stand weaponless on the earth, this weapon will not slay you.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये त्वेतत्प्रतियोत्स्यन्ति मनसापीह केचन।  
+ये त्वेतत् प्रतियोत्स्यन्ति मनसापीह केचन।  
 निहनिष्यति तान् सर्वान् रसातलगतानपि ॥ ४२ ॥
 </details>
 
@@ -1091,7 +1091,7 @@ The warriors of the Pandava army, hearing, O Bharata, these words of Vasudeva, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत उत्स्रष्टुकामांस्तानस्त्राण्यालक्ष्य पाण्डवः ।  
+तत उत्स्रष्टु-कामांस्तानस् त्राण्यालक्ष्य पाण्डवः ।  
 भीमसेनोऽब्रवीद् राजन्निदं संहर्षयन् वचः ॥ ४४ ॥
 </details>
 
@@ -1112,7 +1112,7 @@ The warriors of the Pandava army, hearing, O Bharata, these words of Vasudeva, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न कथंचन शस्त्राणि मोक्तव्यानीह केनचित्।  
-अहमावारयिष्यामि द्रोणपुत्रास्त्रमाशुगैः ॥ ४५ ॥
+अहमावारयिष्यामि द्रोण-पुत्रास्त्रमाशुगैः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1328,7 +1328,7 @@ _अर्जुन बोले—_ भैया भीमसेन! नार�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तस्ततो भीमो द्रोणपुत्रमरिंदमम् ।  
+एवमुक्तस्ततो भीमो द्रोण-पुत्रम् अरिंदमम् ।  
 अभ्ययान्मेघघोषेण रथेनादित्यवर्चसा ॥ ५४ ॥
 </details>
 
@@ -1393,8 +1393,8 @@ Then Drona's son, smiling at the rushing Bhima and addressing him (in proper wor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स एनमिषुजालेन लघुत्वाच्छीघ्रविक्रमः ।  
-निमेषमात्रेणासाद्य कुन्तीपुत्रोऽभ्यवाकिरत् ॥ ५५ ॥
+स एनमिषुजालेन लघुत्वाच् छीघ्रविक्रमः ।  
+निमेषमात्रेणासाद्य कुन्ती-पुत्रोऽभ्यवाकिरत् ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1414,7 +1414,7 @@ Then Drona's son, smiling at the rushing Bhima and addressing him (in proper wor
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रौणिः प्रहस्यैनं द्रवन्तमभिभाष्य च।  
-अवाकिरत् प्रदीप्ताग्रैः शरैस्तैरभिमन्त्रितैः ॥ ५६ ॥
+अवाकिरत् प्रदीप्ताग्रैः शरैस् तैरभिमन्त्रितैः ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1433,7 +1433,7 @@ Then Drona's son, smiling at the rushing Bhima and addressing him (in proper wor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पन्नगैरिव दीप्तास्यैर्वमद्भिर्ज्वलनं रणे ।  
+पन्नगैरिव दीप्तास्यैर्वमद्भिर् ज्वलनं रणे ।  
 अवकीर्णोऽभवत् पार्थः स्फुलिङ्गैरिव काञ्चनैः ॥ ५७ ॥
 </details>
 

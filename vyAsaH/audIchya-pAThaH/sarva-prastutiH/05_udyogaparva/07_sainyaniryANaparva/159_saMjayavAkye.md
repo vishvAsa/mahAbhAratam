@@ -206,8 +206,8 @@ When such is the case, O Sanjaya, that will be which must be. Indeed, the sacrif
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वद्युक्तोऽयमनुप्रश्नो महाराज यथेच्छसि ।  
-न तु दुर्योधने दोषमिममाधातुमर्हसि ॥ ८ ॥
+त्वद्-युक्तो ऽयमनुप्रश्नो महाराज यथेच्छसि ।  
+न तु दुर्योधने दोषम् इमम् आधातुम् अर्हसि ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -295,8 +295,8 @@ Afflicted with injuries in consequence of the match at dice, the sons of Pandu, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निकारा मनुजश्रेष्ठ पाण्डवैस्त्वत्प्रतीक्षया ।  
-अनुभूताः सहामात्यैर्निकृतैरधिदेवने ॥ ११ ॥
+निकारा मनुजश्रेष्ठ पाण्डवैस्त्वत्-प्रतीक्षया ।  
+अनुभूताः सहामात्यैर् निकृतैर् अधिदेवने ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,9 +396,9 @@ In this respect, three opinions are entertained; some say that everything is ord
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केचिदीश्वरनिर्दिष्टाः केचिदेव यदृच्छया ।  
-पूर्वकर्मभिरप्यन्ये त्रैधमेतत् प्रदृश्यते ।  
-तस्मादनर्थमापन्नः स्थिरो भूत्वा निशामय ॥ १५ ॥
+केचिद् ईश्वर-निर्दिष्टाः केचिदेव यदृच्छया ।  
+पूर्वकर्मभिर् अप्य् अन्ये त्रैधमेतत् प्रदृश्यते ।  
+तस्माद् अनर्थम् आपन्नः स्थिरो भूत्वा निशामय ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

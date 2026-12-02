@@ -244,7 +244,7 @@ On that day, O scorcher of foes, Santanu's son, Bhishma, conversant with high an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स क्षिप्रं वधमन्विच्छन्नात्मनोऽभिमुखो रणे।  
+स क्षिप्रं वध-मन् विच्छन्नात्मनो ऽभिमुखो रणे।  
 न हन्यां मानवश्रेष्ठान् संग्रामे सुबहूनिति ॥ ११ ॥  
 चिन्तयित्वा महाबाहुः पिता देवव्रतस्तव।  
 अभ्याशस्थं महाराज पाण्डवं वाक्यमब्रवीत् ॥ १२ ॥
@@ -721,7 +721,7 @@ That chastiser of foes, viz., prince Vrihadvala, bearing on his standard the dev
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिखण्डिनं च पुत्रास्ते पाण्डवं च धनंजयम्।  
-राजभिः समरे पार्थमभिपेतुर्जिघांसवः ॥ ३२ ॥
+राजभिः समरे पार्थमभिपेतुर् जिघांसवः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -746,7 +746,7 @@ Thy sons, accompanied by many kings, proceeded against Sikhandin and Dhananjaya 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन्नतिमहाभीमे सेनयोर्वै पराक्रमे ।  
-सम्प्रधावत्स्वनीकेषु मेदिनी समकम्पत ॥ ३३ ॥
+सम्प्रधावत् स्वनीकेषु मेदिनी समकम्पत ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -795,7 +795,7 @@ Beholding Santanu's son in battle, the divisions of thy army and of the foe, O B
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तेषां प्रतप्तानामन्योन्यमभिधावताम् ।  
+ततस्तेषां प्रतप्तानाम् अन्योन्यम् अभिधावताम् ।  
 प्रादुरासीन्महाशब्दो दिक्षु सर्वासु भारत ॥ ३५ ॥
 </details>
 
@@ -871,7 +871,7 @@ And it was heard on all sides, O king. With the blare of conchs and the leonine 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रजोमेघास्तु संजज्ञुः शस्त्रविद्युद्भिरावृताः ।  
+रजोमेघास्तु संजज्ञुः शस्त्र-विद्युद्भिरावृताः ।  
 धनुषां चापि निर्घोषो दारुणः समपद्यत ॥ ३८ ॥
 </details>
 
@@ -916,7 +916,7 @@ And the dust that rose looked like a cloud, the flash of bright weapons constitu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रासशक्त्यृष्टिसङ्घैश्च बाणौघैश्च समाकुलम् ।  
+प्रास-शक्त्य्-ऋष्टि-सङ्घैश् च बाणौघैश्च समाकुलम् ।  
 निष्प्रकाशमिवाकाशं सेनयोः समपद्यत ॥ ४० ॥
 </details>
 
@@ -968,7 +968,7 @@ And the welkin, over the field of battle, in consequence of the bearded darts, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रासीत् सुमहद् युद्धं कुरूणां पाण्डवैः सह।  
-भीष्महेतोर्नरव्याघ्र श्येनयोरामिषे यथा ॥ ४२ ॥
+भीष्म-हेतोर् नर-व्याघ्र श्येनयोरामिषे यथा ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

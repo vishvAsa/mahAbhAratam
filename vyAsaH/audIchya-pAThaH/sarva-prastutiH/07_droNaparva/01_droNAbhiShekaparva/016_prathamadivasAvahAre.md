@@ -170,7 +170,7 @@ Mighty arrows, of blazing effulgence, shot by him, coursed in thousands, like th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाकुलिस्तु शतानीको वृषसेनं समभ्ययात्।  
-विव्याध चैनं दशभिर्नाराचैर्मर्मभेदिभिः ॥ ७ ॥
+विव्याध चैनं दशभिर् नाराचैर् मर्म-भेदिभिः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -217,7 +217,7 @@ The mighty car-warrior Vrishasena, O king, felled large bodies of steeds, of car
 कर्णात्मजं शरव्रातैरदृश्यं चक्रुरञ्जसा ।  
 तान् नदन्तोऽभ्यधावन्त द्रोणपुत्रमुखा रथाः ॥ ९ ॥  
 छादयन्तो महाराज द्रौपदेयान् महारथान्।  
-शरैर्नानाविधैस्तूर्णं पर्वताञ्जलदा इव ॥ १० ॥
+शरैर् नाना-विधैस् तूर्णं पर्वताञ्जलदा इव ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -243,7 +243,7 @@ Against them thus smiting (the son of Karna), many car-warriors headed by Drona'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् पाण्डवाः प्रत्यगृह्णंस्त्वरिताः पुत्रगृद्धिनः।  
+तान् पाण्डवाः प्रत्यगृह्णन्स् त्वरिताः पुत्रगृद्धिनः।  
 पञ्चालाः केकया मत्स्याः सृञ्जयाश्चोद्यतायुआः ॥ ११ ॥
 </details>
 
@@ -301,7 +301,7 @@ And those, O monarch, quickly covered those mighty car-warriors, viz., the sons 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं युयुधिरे वीराः संरब्धाः कुरुपाण्डवाः।  
-परस्परमुदीक्षन्तः परस्परकृतागसः ॥ १३ ॥
+परस्परम् उदीक्षन्तः परस्परकृतागसः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -350,7 +350,7 @@ Thereupon, the Pandavas, from affection for their sons, quickly encountered thos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमकर्णकृपद्रोणद्रौणिपार्षतसात्यकैः ।  
+भीम-कर्ण-कृपद्रोण-द्रौणि पार्षत-सात्यकैः ।  
 बभासे स रणोद्देशः कालसूर्य इवोदितः ॥ १५ ॥
 </details>
 
@@ -395,8 +395,8 @@ The battle then that took place between thy troops and those of the Pandavas, wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो युधिष्ठिरानीकमुद्धतार्णवनिःस्वनम् ।  
-त्वदीयमवधीत् सैन्यं सम्प्रद्रुतमहारथम् ॥ १७ ॥
+ततो युधिष्ठिरानीकम् उद्ध-तार्णव-निःस्वनम् ।  
+त्वदीयमवधीत् सैन्यं सम्प्रद्रुत-महारथम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -426,7 +426,7 @@ Even thus did the heroic Kauravas and the Pandavas, excited with rage, fight, ey
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत् प्रभग्नं बलं दृष्ट्वा शत्रुभिर्भृशमर्दितम्।  
+तत् प्रभग्नं बलं दृष्ट्वा शत्रुभिर् भृश-मर्दितम्।  
 अलं द्रुतेन वः शूरा इति दोणोऽभ्यभाषत ॥ १८ ॥
 </details>
 
@@ -464,7 +464,7 @@ The bodies of those heroes of immeasurable energy then seemed, in consequence of
 
 (भारद्वाजममर्षश्च विक्रमश्च समाविशत् ।  
 समुद्‌धृत्य निषङ्गाच्च धनुर्ज्यामवमृज्य च॥  
-महाशरधनुष्पाणिर्यन्तारमिदमब्रवीत् ।
+महाशर-धनुष्पाणिर् यन्तारम् इदम् अब्रवीत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -620,7 +620,7 @@ And with Bhima and Karna and Kripa and Drona and Drona's son and Prishata's son 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं संचोदितो यन्ता द्रोणमभ्यवहत् ततः॥  
-तदाश्वहृदयेनाश्वानभिमन्त्र्याशु हर्षयन् ।  
+तद् आश्व-हृदयेनाश्वानभिमन्त्र्याशु हर्षयन् ।  
 रथेन सवरूथेन भास्वरेण विराजता॥
 </details>
 
@@ -691,7 +691,7 @@ Then Yudhishthira's host, uttering a shout, loud as that of the surging sea, beg
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमाविध्यच्छितैर्बाणैः कङ्कपत्रैर्युधिष्ठिरः ।  
+तमा-विध्यच्छितैर् बाणैः कङ्क-पत्रैर् युधिष्ठिरः ।  
 तस्य द्रोणो धनुश्छित्त्वा तं द्रुतं समुपाद्रवत् ॥ २० ॥
 </details>
 
@@ -857,7 +857,7 @@ And then penetrating into the midst of the (Pandava) host and careering in all d
 
 शिखण्डिनं द्वादशभिर्विंशत्या चोत्तमौजसम् ।  
 नकुलं पञ्चभिर्विद्‌ध्वा सहदेवं च सप्तभिः ॥ २७ ॥  
-युधिष्ठिरं द्वादशभिर्द्रौपदेयांस्त्रिभिस्त्रिभिः ।  
+युधिष्ठिरं द्वादशभिर् द्रौपदेयांस् त्रिभिस् त्रिभिः ।  
 सात्यकिं पञ्चभिर्विद्ध्वा मत्स्यं च दशभिः शरैः ॥ २८ ॥
 </details>
 
@@ -1212,8 +1212,8 @@ Incessantly placing his arrows on the bow-string and quickly shooting them, none
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शोणितोदां रथावर्तां कृत्वा विशसने नदीम्।  
-शूरास्थिचयसंकीर्णां प्रेतकूलापहारिणीम् ॥ ४३ ॥  
-तां शरौघमहाफेनां प्रासमत्स्यसमाकुलाम् ।  
+शूरास्थिचय-संकीर्णां प्रेतकूलापहारिणीम् ॥ ४३ ॥  
+तां शरौघमहाफेनां प्रासमत्स्य-समाकुलाम् ।  
 नदीमुत्तीर्य वेगेन कुरून् विद्राव्य पाण्डवः ॥ ४४ ॥  
 ततः किरीटी सहसा द्रोणानीकमुपाद्रवत्।
 </details>
@@ -1362,7 +1362,7 @@ Neither friend nor foe could any longer be distinguished.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽवहारं चक्रुस्ते द्रोणदुर्योधनादयः ।  
-तान् विदित्वा पुनस्त्रस्तानयुद्धमनसः परान् ॥ ५० ॥  
+तान् विदित्वा पुनस् त्रस् तान-युद्ध-मनसः परान् ॥ ५० ॥  
 स्वान्यनीकानि बीभत्सुः शनकैरवहारयत् ।
 </details>
 
@@ -1457,8 +1457,8 @@ Having vanquished his foes thus, Dhananjaya then, filled with joy, retired to hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मसारगल्वर्कसुवर्णरूपै-  
-र्वज्रप्रवालस्फटिकैश्च मुख्यैः ।  
+मसार–गल्वर्क–सुवर्णरूपै-  
+र्वज्र-प्रवाल-स्फटिकैश् च मुख्यैः ।  
 चित्रे रथे पाण्डुसुतो बभासे  
 नक्षत्रचित्रे वियतीव चन्द्रः ॥ ५४ ॥
 </details>

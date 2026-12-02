@@ -152,7 +152,7 @@ So long as this Vidura doth not succeed in inducing the king to bring them back,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ पश्याम्यहं पार्थान् प्राप्तानिह कथंचन।  
-पुनः शोषं गमिष्यामि निरम्बुर्निरवग्रहः ॥ ५ ॥
+पुनः शोषं गमिष्यामि निरम्बुर् निरवग्रहः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -183,8 +183,8 @@ But I shall never be able to behold the sons of Pandu in prosperity!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विषमुद्बन्धनं चैव शस्त्रमग्निप्रवेशनम् ।  
-करिष्ये न हि तानृद्धान् पुनर्द्रष्टुमिहोत्सहे ॥ ६ ॥
+विषमुद्बन्धनं चैव शस्त्रम् अग्नि-प्रवेशनम् ।  
+करिष्ये न हि तानृद्धान् पुनर् द्रष्टुमिहोत्सहे ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -299,7 +299,7 @@ They will never, therefore, accept the words of thy father!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वे भवामो मध्यस्था राज्ञश्छन्दानुवर्तिनः।  
+सर्वे भवामो मध्यस्था राज्ञश्-छन्दानुवर्तिनः।  
 छिद्रं बहु प्रपश्यन्तः पाण्डवानां सुसंवृताः ॥ १० ॥
 </details>
 
@@ -645,7 +645,7 @@ As long as they are in distress, as long as they are in sorrow, as long as they 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिषिध्याथ तान्‌ सर्वान् भगवाल्ँलोकपूजितः।  
-प्रज्ञाचक्षुषमासीनमुवाचाभ्येत्य सत्वरम् ॥ २४ ॥
+प्रज्ञा-चक्षुषम् आसीनम् उवाचाभ्येत्य सत्वरम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

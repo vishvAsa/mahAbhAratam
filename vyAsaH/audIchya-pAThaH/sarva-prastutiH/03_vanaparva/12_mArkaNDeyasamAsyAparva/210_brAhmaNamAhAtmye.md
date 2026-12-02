@@ -212,8 +212,8 @@ And when, O good Brahmana, their friends and men of wisdom remonstrate with them
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुहृद्भिर्वार्यमाणश्च पण्डितैश्च द्विजोत्तम ॥ ७ ॥  
-उत्तरं श्रुतिसम्बद्धं ब्रवीत्यश्रुतियोजितम् ।
+सुहृद्भिर्वार्यमाणश् च पण्डितैश्च द्विजोत्तम ॥ ७ ॥  
+उत्तरं श्रुतिसम्बद्धं ब्रवीत्यश्रुति-योजितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -243,9 +243,9 @@ From their being addicted to evil ways, they are guilty of a threefold sin.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्मस्त्रिविधस्तस्य वर्तते रागदोषजः ॥ ८ ॥  
+अधर्मस् त्रि-विधस् तस्य वर्तते रागदोषजः ॥ ८ ॥  
 पापं चिन्तयते चैव ब्रवीति च करोति च।  
-तस्याधर्मप्रवृत्तस्य गुणा नश्यन्ति साधवः ॥ ९ ॥
+तस्याधर्म-प्रवृत्तस्य गुणा नश्यन्ति साधवः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -521,7 +521,7 @@ Do thou learn from me the Brahmanic philosophy. This whole universe unconquerabl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षष्ठस्तु चेतना नाम मन इत्यभिधीयते।  
-सप्तमी तु भवेद् बुद्धिरहंकारस्ततः परम् ॥ १९ ॥
+सप्तमी तु भवेद् बुद्धिर् अहंकारस् ततः परम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -546,7 +546,7 @@ Do thou learn from me the Brahmanic philosophy. This whole universe unconquerabl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियाणि च पञ्चात्मा रजः सत्त्वं तमस्तथा।  
-इत्येष सप्तदशको राशिरव्यक्तसंज्ञकः ॥ २० ॥
+इत्येष सप्तदशको राशिर् अव्यक्त-संज्ञकः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -580,7 +580,7 @@ The seventh is intelligence and after that comes egoism; and then the five sense
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वैरिहेन्द्रियार्थैस्तु व्यक्ताव्यक्तैः सुसंवृतैः ।  
+सर्वैरिहेन्द्रियार्थैस् तु व्यक्ताव्यक्तैः सुसंवृतैः ।  
 चतुर्विंशक इत्येष व्यक्ताव्यक्तमयो गुणः।  
 एतत् ते सर्वमाख्यातं किं भूयः श्रोतुमिच्छसि ॥ २१ ॥
 </details>

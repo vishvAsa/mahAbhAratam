@@ -117,7 +117,7 @@ Vaisampayana said,--"Then the vanquished sons of Pritha prepared for their exile
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अद्यैव ते सम्प्रयाताः समैर्वर्त्मभिरस्थलैः।  
+अद्यैव ते सम्प्रयाताः समैर् वर्त्मभिरस्थलैः।  
 गुणज्येष्ठास्तथा श्रेष्ठाः श्रेयांसो यद् वयं परैः ॥ ४ ॥
 </details>
 
@@ -349,7 +349,7 @@ Although in this dress of theirs the Pandavas seem like unto wise and powerful p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सूक्ष्मप्रावारानजिनोत्तरीयान्  
+सूक्ष्म-प्रावारानजिनोत्तरीयान्  
 दृष्ट्वारण्ये निर्धनानप्रतिष्ठान् ।  
 कां त्वं प्रीतिं लप्स्यसे याज्ञसेनि  
 पतिं वृणीष्वेह यमन्यमिच्छसि ॥ ११ ॥
@@ -513,7 +513,7 @@ And O Yajnaseni, what joy will be thine upon beholding in the woods these thy hu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रूर पापजनैर्जुष्टमकृतार्थं प्रभाषसे ।  
+क्रूर पाप-जनैर् जुष्टम् अकृतार्थं प्रभाषसे ।  
 गान्धारविद्यया हि त्वं राजमध्ये विकत्थसे ॥ १६ ॥
 </details>
 
@@ -611,7 +611,7 @@ Elect thou a husband, whomsoever thou likest, from among all these present here.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं ब्रुवाणमजिनैर्विवासितं  
+एवं ब्रुवाणमजिनैर् विवासितं  
 दुःशासनस्तं परिनृत्यति स्म ।  
 मध्ये कुरूणां धर्मनिबद्धमार्गं  
 गौर्गौरिति स्माह्वयन् मुक्तलज्जः ॥ १९ ॥
@@ -1134,7 +1134,7 @@ And I will send unto the regions of Yama also all those other kings that will fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न प्रदास्यति भेद् राज्यमितो वर्षे चतुर्दशे।  
-दुर्योधनोऽभिसत्कृत्य सत्यमेतद् भविष्यति ॥ ३६ ॥
+दुर्योधनो ऽभिसत्कृत्य सत्यमेतद् भविष्यति ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1310,7 +1310,7 @@ I shall assuredly slay thee in battle with all thy followers soon enough, it tho
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुतेयं यज्ञसेनस्य द्यूतेऽस्मिन् धृतराष्ट्रजैः।  
-यैर्वाचः श्राविता रूक्षाः स्थितैर्दुर्योधनप्रिये ॥ ४३ ॥  
+यैर्वाचः श्राविता रूक्षाः स्थितैर् दुर्योधन-प्रिये ॥ ४३ ॥  
 तान् धार्तराष्ट्रान् दुर्वृत्तान् मुमूर्षून् कालनोदितान्।  
 गमयिष्यामि भूयिष्ठानहं वैवस्वतक्षयम् ॥ ४४ ॥
 </details>

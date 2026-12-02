@@ -295,7 +295,7 @@ Then Space is all that remains, that element whose attribute, viz., sound dwells
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अरूपमरसस्पर्शमगन्धं न च मूर्तिमत्।  
+अरूपम् अरस-स्पर्शम् अगन्धं न च मूर्तिमत्।  
 सर्वलोकप्रणदितं खं तु तिष्ठति नादवत् ॥ १२ ॥
 </details>
 
@@ -320,7 +320,7 @@ Then sound, which is the attribute of space, is swallowed up by Mind which is th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आकाशस्य गुणं शब्दमभिव्यक्तात्मकं मनः।  
+आकाशस्य गुणं शब्दम् अभिव्यक्तात्मकं मनः।  
 मनसो व्यक्तमव्यक्तं ब्राह्मः सम्प्रतिसंचरः ॥ १३ ॥
 </details>
 
@@ -341,7 +341,7 @@ Then sound, which is the attribute of space, is swallowed up by Mind which is th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदात्मगुणमाविश्य मनो ग्रसति चन्द्रमाः।  
-मनस्युपरते चापि चन्द्रमस्युपतिष्ठते ॥ १४ ॥
+मनस्युपरते चापि चन्द्रमस्य् उपतिष्ठते ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -428,7 +428,7 @@ Then Time swallows up this Knowledge, and as the Sruti declares, Time itself, in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकाशस्य यथा घोषं तं विद्वान् कुरुतेऽऽत्मनि।  
-तदव्यक्तं परं ब्रह्म तच्छाश्वतमनुत्तमम्।  
+तदव्यक्तं परं ब्रह्म तच् छाश्वतम् अनुत्तमम्।  
 एवं सर्वाणि भूतानि ब्रह्मैव प्रतिसंचरः ॥ १७ ॥
 </details>
 
@@ -456,7 +456,7 @@ Then Time swallows up this Knowledge, and as the Sruti declares, Time itself, in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथावत् कीर्तितं सम्यगेवमेतदसंशयम् ।  
+यथावत् कीर्तितं सम्यग् एवम् एतद् असंशयम् ।  
 बोध्यं विद्यामयं दृष्ट्वा योगिभिः परमात्मभिः ॥ १८ ॥
 </details>
 
@@ -482,7 +482,7 @@ Might or energy, however, is (again) swallowed up by Time, which last is then br
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं विस्तारसंक्षेपौ ब्रह्माव्यक्ते पुनः पुनः।  
-युगसाहस्रयोरादावहोरात्रस्तथैव च ॥ १९ ॥
+युग-साहस्रयोरादावहोरात्रस्तथैव च ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

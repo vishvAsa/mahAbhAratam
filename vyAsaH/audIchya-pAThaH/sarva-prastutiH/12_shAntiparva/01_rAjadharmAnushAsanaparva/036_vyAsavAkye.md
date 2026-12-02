@@ -53,7 +53,7 @@ _युधिष्ठिरने पूछा—_ पितामह! क्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 सिद्धानां चैव संवादं मनोश्चैव प्रजापतेः ॥ २ ॥
 </details>
 
@@ -79,7 +79,7 @@ _व्यासजी बोले—_ राजन्! इस विषयम�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋषयस्तु व्रतपराः समागम्य पुरा विभुम्।  
-धर्मं पप्रच्छुरासीनमादिकाले प्रजापतिम् ॥ ३ ॥
+धर्मं पप्रच्छुरासीनम् आदि-काले प्रजापतिम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -168,7 +168,7 @@ By observing a harder vow with regard to food one may be cleansed in three years
 आत्मज्ञानं पुण्यनद्यो यत्र प्रायश्च तत्पराः ॥ ६ ॥  
 अनादिष्टं तथैतानि पुण्यानि धरणीभृतः।  
 सुवर्णप्राशनमपि रत्नादिस्नानमेव च ॥ ७ ॥  
-देवस्थानाभिगमनमाज्यप्राशनमेव च ।  
+देव-स्थानाभिगमनम् आज्य-प्राशनम् एव च ।  
 एतानि मेध्यं पुरुषं कुर्वन्त्याशु न संशयः ॥ ८ ॥
 </details>
 
@@ -319,7 +319,7 @@ This is an injunction of great authority in the Srutis.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अप्रवृत्तेरमर्त्यत्वं मर्त्यत्वं कर्मणः फलम्।  
+अप्रवृत्तेर् अमर्त्यत्वं मर्त्यत्वं कर्मणः फलम्।  
 अशुभस्याशुभं विद्याच्छुभस्य शुभमेव च।  
 एतयोश्चोभयोः स्यातां शुभाशुभतया तथा ॥ १३ ॥
 </details>
@@ -347,7 +347,7 @@ This is an injunction of great authority in the Srutis.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दैवं च दैवसंयुक्तं प्राणश्च प्राणदश्च ह।  
-अपेक्षापूर्वकरणादशुभानां शुभं फलम् ॥ १४ ॥
+अपेक्षा-पूर्व-करणादशुभानां शुभं फलम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -439,7 +439,7 @@ That man.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपवासमेकरात्रं दण्डोत्सर्गे नराधिपः ।  
-विशुद्ध्येदात्मशुद्ध्यर्थं त्रिरात्रं तु पुरोहितः ॥ १७ ॥
+विशुद्ध्येदात्म-शुद्ध्य्-अर्थं त्रिरात्रं तु पुरोहितः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -464,7 +464,7 @@ O Bharata, who gives unto even one person all that he asks for, and who, having 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षयं शोकं प्रकुर्वाणो न म्रियेत यदा नरः।  
-शस्त्रादिभिरुपाविष्टस्त्रिरात्रं तत्र निर्दिशेत् ॥ १८ ॥
+शस्त्रादिभिरुपाविष्टस् त्रि-रात्रं तत्र निर्दिशेत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -609,7 +609,7 @@ By performing the sacrifice laid down by Vrihaspati, a Brahmana who drinks alcoh
 भासा हंसाः सुपर्णाश्च चक्रवाकाः प्लवा बकाः।  
 काको मद्‌गुश्च गृध्रश्च श्येनोलूकस्तथैव च ॥ २३ ॥  
 क्रव्यादा दंष्ट्रिणः सर्वे चतुष्पात् पक्षिणश्च ये।  
-येषां चोभयतो दन्ताश्चतुर्दंष्ट्राश्च सर्वशः ॥ २४ ॥
+येषां चोभयतो दन्ताश्चतुर्दंष्ट्राश् च सर्वशः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -676,7 +676,7 @@ One who uses falsehood before one's preceptor or acts in opposition to him, beco
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रेतान्नं सूतिकान्नं च यच्च किंचिदनिर्दशम्।  
-अभोज्यं चाप्यपेयं च धेनोर्दुग्धमनिर्दशम् ॥ २६ ॥
+अभोज्यं चाप्यपेयं च धेनोर् दुग्धम् अनिर्दशम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -708,7 +708,7 @@ One who has been guilty of adultery, or of theft, may become cleansed by observi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजान्नं तेज आदत्ते शूद्रान्नं ब्रह्मवर्चसम्।  
-आयुः सुवर्णकारान्नमवीरायाश्च योषितः ॥ २७ ॥
+आयुः सुवर्णकारान्नमवीरायाश् च योषितः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -739,7 +739,7 @@ For a person at the kingly order it has been laid down that he should acquire an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विष्ठा वार्धुषिकस्यान्नं गणिकान्नमथेन्द्रियम् ।  
+विष्ठा वार्धुषिकस्यान्नं गणिकान्नम् अथेन्द्रियम् ।  
 मृष्यन्ति ये चोपपतिं स्त्रीजितान्नं च सर्वशः ॥ २८ ॥
 </details>
 
@@ -765,7 +765,7 @@ For a person at the kingly order it has been laid down that he should acquire an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दीक्षितस्य कदर्यस्य क्रतुविक्रयिकस्य च।  
-तक्ष्णश्चर्मावकर्तुश्च पुंश्चल्या रजकस्य च ॥ २९ ॥  
+तक्ष्णश्चर्मावकर्तुश् च पुंश्चल्या रजकस्य च ॥ २९ ॥  
 चिकित्सकस्य यच्चान्नमभोज्यं रक्षिणस्तथा ।
 </details>
 
@@ -839,7 +839,7 @@ Having slain a bird or an animal, or cut down living trees, a person should publ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वामहस्ताहृतं चान्नं भक्तं पर्युषितं च यत् ॥ ३१ ॥  
-सुरानुगतमुच्छिष्टमभोज्यं शेषितं च यत्।
+सुरानुगतम् उच्छिष्टम् अभोज्यं शेषितं च यत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -865,7 +865,7 @@ Having slain a bird or an animal, or cut down living trees, a person should publ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पिष्टस्य चेक्षुशाकानां विकाराः पयसस्तथा ॥ ३२ ॥  
-सक्तधानाकरम्भाणां नोपभोग्याश्चिरस्थिताः ।
+सक्तधानाकरम्भाणां नोपभोग्याश् चिर-स्थिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -896,7 +896,7 @@ Having slain a bird or an animal, or cut down living trees, a person should publ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पायसं कृसरं मांसमपूपाश्च वृथाकृताः ॥ ३३ ॥  
-अपेयाश्चाप्यभक्ष्याश्च ब्राह्मणैर्गृहमेधिभिः ।
+अपेयाश्चाप्यभक्ष्याश् च ब्राह्मणैर् गृहमेधिभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1098,7 +1098,7 @@ A person obtains in the other world the fruits, good or bad, of his acts here wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काष्ठैरार्द्रैर्यथा वह्निरुपस्तीर्णो न दीप्यते।  
-तपःस्वाध्यायचारित्रैरेवं हीनः प्रतिग्रही ॥ ४१ ॥
+तपः-स्वाध्याय-चारित्रैर् एवं हीनः प्रतिग्रही ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1153,7 +1153,7 @@ As regards sins in respect of unclean food and the like, and improper speeches, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्मन्त्रो निर्वृतो यः स्यादशास्त्रज्ञोऽनसूयकः।  
+निर्मन्त्रो निर्वृतो यः स्यादशास्त्रज्ञो ऽनसूयकः।  
 अनुक्रोशात् प्रदातव्यं हीनेष्वव्रतिकेषु च ॥ ४३ ॥
 </details>
 
@@ -1252,7 +1252,7 @@ Or, if not withstanding this, thou still regardest thyself to be sinful, perform
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा दारुमयो हस्ती यथा चर्ममयो मृगः।  
-ब्राह्मणश्चानधीयानस्त्रयस्ते नाम बिभ्रति ॥ ४६ ॥
+ब्राह्मणश्चानधीयानस् त्रयस् ते नाम बिभ्रति ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1348,7 +1348,7 @@ Do not cast away thy life in consequence of such grief that is not becoming a wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतत् ते कथितं सर्वं यथावृत्तं युधिष्ठिर।  
-समासेन महद्ध्येतच्छ्रोतव्यं भरतर्षभ ॥ ५० ॥
+समासेन महद् ध्येतच् छ्रोतव्यं भरतर्षभ ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -48,7 +48,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मार्थकामयुक्ताश्च विचित्रार्थपदाक्षराः ।  
+धर्मार्थ-काम-युक्ताश् च विचित्रार्थ-पदाक्षराः ।  
 शृण्वतो विविधा वाचो विदुरस्य महात्मनः ॥ २ ॥  
 कथाभिरनुरूपाभिः कृष्णस्यामिततेजसः ।  
 अकामस्येव कृष्णस्य सा व्यतीयाय शर्वरी ॥ ३ ॥
@@ -78,7 +78,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तु स्वरसम्पन्ना बहवः सूतमागधाः।  
-शङ्खदुन्दुभिनिर्घोषैः केशवं प्रत्यबोधयन् ॥ ४ ॥
+शङ्ख-दुन्दुभि-निर्घोषैः केशवं प्रत्यबोधयन् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -128,7 +128,7 @@ And rising from bed, Janardana of Dasarha's race, that bull amongst all the Satt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतोदकानुजप्यः स हुताग्निः समलंकृतः।  
-ततश्चादित्यमुद्यन्तमुपातिष्ठत माधवः ॥ ६ ॥
+ततश् चादित्यम् उद्यन्तम् उपातिष्ठत माधवः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -208,7 +208,7 @@ And while the unvanquished Krishna of Dasarha's race was still engaged in his mo
 ततो विमल आदित्ये ब्राह्मणेभ्यो जनार्दनः।  
 ददौ हिरण्यं वासांसि गाश्चाश्वांश्च परंतपः ॥ १० ॥  
 विसृज्य बहुरत्नानि दाशार्हमपराजितम् ।  
-तिष्ठन्तमुपसंगम्य ववन्दे सारथिस्तदा ॥ ११ ॥
+तिष्ठन्तम् उपसंगम्य ववन्दे सारथिस्तदा ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ And after he had thus given away much wealth and taken his seat, his driver (Dar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (तस्मै रथवरो युक्तः शुशुभे लोकविश्रुतः।  
-वाजिभिः शैब्यसुग्रीवमेघपुष्पबलाहकैः ॥
+वाजिभिः शैब्य-सुग्रीवमेघपुष्प-बलाहकैः ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -384,8 +384,8 @@ And after he had thus given away much wealth and taken his seat, his driver (Dar
 प्रवालमणिहेमैश्च मुक्तावैडूर्यभूषणैः ।  
 किङ्किणीशतसङ्घैश्च वालजालकृतान्तरैः ॥  
 कार्तस्वरमयीभिश्च पद्मिनीभिरलंकृतः ।  
-शुशुभे स्यन्दनश्रेष्ठस्तापनीयैश्च पादपैः ॥  
-व्याघ्रसिंहवराहैश्च गोवृषैर्मृगपक्षिभिः ।  
+शुशुभे स्यन्दन-श्रेष्ठस् तापनीयैश्च पादपैः ॥  
+व्याघ्र-सिंह-वराहैश्च गोवृषैर्मृगपक्षिभिः ।  
 ताराभिर्भास्करैश्चापि वारणैश्च हिरण्मयैः ॥  
 वज्राङ्कुशविमानैश्च कूबरावृत्तसंधिषु ।)
 </details>
@@ -417,7 +417,7 @@ And after he had thus given away much wealth and taken his seat, his driver (Dar
 महाभ्रघननिर्घोषं सर्वरत्नविभूषितम् ॥ १३ ॥  
 अग्निं प्रदक्षिणं कृत्वा ब्राह्मणांश्च जनार्दनः।  
 कौस्तुभं मणिमामुच्य श्रिया परमया ज्वलन् ॥ १४ ॥  
-कुरुभिः संवृतः कृष्णो वृष्णिभिश्चाभिरक्षितः।  
+कुरुभिः संवृतः कृष्णो वृष्णिभिश् चाभिरक्षितः।  
 आतिष्ठत रथं शौरिः सर्वयादवनन्दनः ॥ १५ ॥
 </details>
 
@@ -529,7 +529,7 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां हेमपरिष्कारैर्युक्ताः परमवाजिभिः ।  
+तेषां हेम-परिष्कारैर् युक्ताः परमवाजिभिः ।  
 गच्छतां घोषिणश्चित्ररथा राजन् विरेजिरे ॥ १९ ॥
 </details>
 
@@ -554,7 +554,7 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्मृष्टसंसिक्तरजः प्रतिपेदे महापथम् ।  
+सम्मृष्ट-संसिक्त-रजः प्रतिपेदे महापथम् ।  
 राजर्षिचरितं काले कृष्णो धीमाञ्छ्रिया ज्वलन् ॥ २० ॥
 </details>
 
@@ -585,7 +585,7 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रयाते दाशार्हे प्रावाद्यन्तैकपुष्कराः।  
+ततः प्रयाते दाशार्हे प्रावाद्य्-अन्तैक-पुष्कराः।  
 शङ्खाश्च दध्मिरे तत्र वाद्यान्यन्यानि यानि च ॥ २१ ॥
 </details>
 
@@ -661,7 +661,7 @@ And many thousands of soldiers, attired in a variegated dresses, bearing swords 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गजाः पञ्चशतास्तत्र रथाश्चासन् सहस्रशः।  
-प्रयान्तमन्वयुर्वीरं दाशार्हमपराजितम् ॥ २४ ॥
+प्रयान्तमन्वयुर् वीरं दाशार्हमपराजितम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -710,7 +710,7 @@ And, O chastiser of foes, all the citizens of the capital, of all ages and both 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदिकामाश्रिताभिश्च समाक्रान्तान्यनेकशः ।  
+वेदिकामाश्रिताभिश्च समाक्रान्ताण्य् अनेकशः ।  
 प्रचलन्तीव भारेण योषिद्भिर्भवनान्युत ॥ २६ ॥
 </details>
 
@@ -756,7 +756,7 @@ And the terraces and balconies of the houses were so thronged by ladies that the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सभां समासाद्य केशवस्यानुयायिनः।  
-सशङ्खैर्वेणुनिर्घोषैर्दिशः सर्वा व्यनादयन् ॥ २८ ॥
+सशङ्खैर् वेणु-निर्घोषैर् दिशः सर्वा व्यनादयन् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -812,7 +812,7 @@ And hearing the rattle of his car, that rumbled like the deep roll of rain-charg
 आसाद्य तु सभाद्वारमृषभः सर्वसात्वताम्।  
 अवतीर्य रथाच्छौरिः कैलासशिखरोपमात् ॥ ३१ ॥  
 नवमेघप्रतीकाशां ज्वलन्तीमिव तेजसा ।  
-महेन्द्रसदनप्रख्यां प्रविवेश सभां ततः ॥ ३२ ॥
+महेन्द्र-सदन-प्रख्यां प्रविवेश सभां ततः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -906,7 +906,7 @@ And before Vasudeva sat Karna and Duryodhana, while behind him were seated the V
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृतराष्ट्रं पुरस्कृत्य भीष्मद्रोणादयस्ततः ।  
+धृतराष्ट्रं पुरस्कृत्य भीष्मद्रोणादयस् ततः ।  
 आसनेभ्योऽचलन् सर्वे पूजयन्तो जनार्दनम् ॥ ३५ ॥
 </details>
 
@@ -931,8 +931,8 @@ And Bhishma and Drona, and others with Dhritarashtra were on the point of rising
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभ्यागच्छति दाशार्हे प्रज्ञाचक्षुर्नरेश्वरः ।  
-सहैव द्रोणभीष्माभ्यामुदतिष्ठन्महायशाः ॥ ३६ ॥
+अभ्यागच्छति दाशार्हे प्रज्ञा-चक्षुर् नरेश्वरः ।  
+सहैव द्रोणभीष्माभ्यामुदतिष्ठन् महा-यशाः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1052,10 +1052,10 @@ And all the kings of the earth, and all the Kurus also, beholding Kesava arrived
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र तिष्ठन् स दाशार्हो राजमध्ये परंतपः।  
-अपश्यदन्तरिक्षस्थानृषीन् परपुरंजयः ।  
-ततस्तानभिसम्प्रेक्ष्य नारदप्रमुखानृषीन् ॥ ४१ ॥  
+अपश्यद्-अन्तरिक्ष-स्थानृषीन् परपुरंजयः ।  
+ततस् तानभिसम्प्रेक्ष्य नारदप्रमुखानृषीन् ॥ ४१ ॥  
 अभ्यभाषत दाशार्हो भीष्मं शान्तनवं शनैः।  
-पार्थिवीं समितिं द्रष्टुमृषयोऽभ्यागता नृप ॥ ४२ ॥
+पार्थिवीं समितिं द्रष्टुम् ऋषयो ऽभ्यागता नृप ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1082,7 +1082,7 @@ And as that chastiser of foes, that vanquisher of hostile cities, that hero of D
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निमन्त्र्यन्तामासनैश्च सत्कारेण च भूयसा।  
+निमन्त्र्यन्तामासनैश् च सत्कारेण च भूयसा।  
 नैतेष्वनुपविष्टेषु शक्यं केनचिदासितुम् ॥ ४३ ॥
 </details>
 
@@ -1104,7 +1104,7 @@ And as that chastiser of foes, that vanquisher of hostile cities, that hero of D
 
 पूजा प्रयुज्यतामाशु मुनीनां भावितात्मनाम्।  
 ऋषीञ्छान्तनवो दृष्ट्वा सभाद्वारमुपस्थितान् ॥ ४४ ॥  
-त्वरमाणस्ततो भृत्यानासनानीत्यचोदयत् ।
+त्वरमाणस्ततो भृत्यानासनानीत्य-चोदयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1136,7 +1136,7 @@ And soon enough they brought large and beautiful seats embroidered with gold and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आसनान्यथ मृष्टानि महान्ति विपुलानि च ॥ ४५ ॥  
-मणिकाञ्चनचित्राणि समाजह्रुस्ततस्ततः ।
+मणिकाञ्चनचित्राणि समाजह्रुस्ततस् ततः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1259,7 +1259,7 @@ And not far from where Krishna sat, that illustrious and wrathful pair, Karna an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गान्धारराजः शकुनिर्गान्धारैरभिरक्षितः ॥ ४९ ॥  
+गान्धारराजः शकुनिर्गान् धारैर् अभिरक्षितः ॥ ४९ ॥  
 निषसादासने राजा सहपुत्रो विशाम्पते।
 </details>
 
@@ -1290,8 +1290,8 @@ And Sakuni, the king of Gandhara, surrounded by the chiefs of his country, sat t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विदुरो मणिपीठे तु शुक्लस्पर्ध्याजिनोत्तरे ॥ ५० ॥  
-संस्पृशन्नासनं शौरेर्महामतिरुपाविशत् ।
+विदुरो मणिपीठे तु शुक्ल-स्पर्ध्याजिनोत्तरे ॥ ५० ॥  
+संस्पृशन्नासनं शौरेर् महा-मतिर् उपाविशत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

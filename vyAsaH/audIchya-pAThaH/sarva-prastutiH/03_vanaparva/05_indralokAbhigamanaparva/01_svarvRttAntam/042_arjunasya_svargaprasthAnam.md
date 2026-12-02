@@ -96,7 +96,7 @@ And as Gudakesa gifted with great intelligence was thinking of it, the car endue
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नभो वितिमिरं कुर्वञ्जलदान् पाटयन्निव।  
-दिशः सम्पूरयन् नादैर्महामेघरवोपमैः ॥ ३ ॥
+दिशः सम्पूरयन् नादैर् महामेघर-वोपमैः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -122,7 +122,7 @@ And as Gudakesa gifted with great intelligence was thinking of it, the car endue
 
 असयः शक्तयो भीमा गदाश्चोग्रप्रदर्शनाः।  
 दिव्यप्रभावाः प्रासाश्च विद्युतश्च महाप्रभाः ॥ ४ ॥  
-तथैवाशनयश्चैव चक्रयुक्तास्तुलागुडाः ।  
+तथैवाशनयश्चैव चक्र-युक्तास् तुला-गुडाः ।  
 वायुस्फोटाः सनिर्घाता महामेघस्वनास्तथा ॥ ५ ॥
 </details>
 
@@ -204,8 +204,8 @@ And the car was drawn by ten thousands of horses of golden hue, endued with the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रापश्यन्महानीलं वैजयन्तं महाप्रभम् ।  
-ध्वजमिन्दीवरश्यामं वंशं कनकभूषणम् ॥ ८ ॥
+तत्रापश्यन् महा-नीलं वैजयन्तं महाप्रभम् ।  
+ध्वजम् इन्दीवर-श्यामं वंशं कनकभूषणम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -241,7 +241,7 @@ And Arjuna saw on that car the flag-staff called Vaijayanta, of blazing effulgen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् रथे स्थितं सूतं तप्तहेमविभूषितम्।  
-दृष्ट्वा पार्थो महाबाहुर्देवमेवान्वतर्कयत् ॥ ९ ॥
+दृष्ट्वा पार्थो महा-बाहुर् देवमेवान्वतर्कयत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ And beholding a charioteer decked in gold seated on that car, the mighty-armed s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा तर्कयतस्तस्य फाल्गुनस्याथ मातलिः।  
-संनतः प्रस्थितो भूत्वा वाक्यमर्जुनमब्रवीत् ॥ १० ॥
+संनतः प्रस्थितो भूत्वा वाक्यम् अर्जुनम् अब्रवीत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -330,7 +330,7 @@ _मातलि बोला—_ इन्द्रकुमार! श्र�
 आह माममरश्रेष्ठः पिता तव शतक्रतुः।  
 कुन्तीसुतमिह प्राप्तं पश्यन्तु त्रिदशालयाः ॥ १२ ॥  
 एष शक्रः परिवृतो देवैर्ऋषिगणैस्तथा।  
-गन्धर्वैरप्सरोभिश्च त्वां दिदृक्षुः प्रतीक्षते ॥ १३ ॥
+गन्धर्वैर् अप्सरोभिश्च त्वां दिदृक्षुः प्रतीक्षते ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -417,7 +417,7 @@ _अर्जुनने कहा—_ मातले! आप जल्दी 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पार्थिवैः सुमहाभागैर्यज्वभिर्भूरिदक्षिणैः ।  
+पार्थिवैः सुमहाभागैर्यज्वभिर् भूरि-दक्षिणैः ।  
 दैवतैर्वा समारोढुं दानवैर्वा रथोत्तमम् ॥ १६ ॥
 </details>
 
@@ -566,7 +566,7 @@ Arjuna then, with a cheerful heart, purified himself by a bath in the Ganges. An
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पितॄन् यथान्यायं तर्पयित्वा यथाविधि।  
-मन्दरं शैलराजं तमाप्रष्टुमुपचक्रमे ॥ २१ ॥
+मन्दरं शैलराजं तमा-प्रष्टुम् उपच-क्रमे ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -591,7 +591,7 @@ He then, duly and according to the ordinance, gratified the Pitris with oblation
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 साधूनां पुण्यशीलानां मुनीनां पुण्यकर्मणाम्।  
-त्वं सदा संश्रयः शैल स्वर्गमार्गाभिकाङ्क्षिणाम् ॥ २२ ॥
+त्वं सदा संश्रयः शैल स्वर्ग-मार्गाभिकाङ्क्षिणाम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -636,7 +636,7 @@ It is through thy grace, O mountain, that Brahmanas and Kshatriyas and Vaisyas a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्रिराज महाशैल मुनिसंश्रय तीर्थवन्।  
-गच्छाम्यामन्त्रयामि त्वां सुखमस्म्युषितस्त्वयि ॥ २४ ॥
+गच्छाम्यामन्त्रयामि त्वां सुखम् अस्म्युषितस् त्वयि ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -687,7 +687,7 @@ Oft have I seen thy tablelands and bowers, thy springs and brooks, and the sacre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 फलानि च सुगन्धीनि भक्षितानि ततस्ततः।  
-सुसुगन्धाश्च वार्योघास्त्वच्छरीरविनिःसृताः ॥ २६ ॥  
+सुसुगन्धाश्च वार्योघास् त्वच्छरीर-विनिःसृताः ॥ २६ ॥  
 अमृतास्वादनीया मे पीताः प्रस्रवणोदकाः।
 </details>
 

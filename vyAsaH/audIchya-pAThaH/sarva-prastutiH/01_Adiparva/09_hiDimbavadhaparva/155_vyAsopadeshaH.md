@@ -188,7 +188,7 @@ And the Pandavas, conversant with the science of morals, met, in course of their
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मयेदं व्यसनं पूर्वं विदितं भरतर्षभाः।  
-यथा तु तैरधर्मेण धार्तराष्ट्रैर्विवासिताः ॥ ७ ॥  
+यथा तु तैरधर्मेण धार्तराष्ट्रैर् विवासिताः ॥ ७ ॥  
 तद् विदित्वास्मि सम्प्राप्तश्चिकीर्षुः परमं हितम्।  
 न विषादोऽत्र कर्तव्यः सर्वमेतत् सुखाय वः ॥ ८ ॥
 </details>
@@ -397,7 +397,7 @@ There is little doubt that, having by means of Bhima's and Arjuna's prowess conq
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यक्ष्यन्ति च नरव्याघ्रा निर्जित्य पृथिवीमिमाम्।  
-राजसूयाश्वमेधाद्यैः क्रतुभिर्भूरिदक्षिणैः ॥ १५ ॥
+राजसूयाश्वमेधाद्यैः क्रतुभिर् भूरि-दक्षिणैः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -458,7 +458,7 @@ And these thy sons will rule their ancestral kingdom, maintaining their friends 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा निवेश्यैनान् ब्राह्मणस्य निवेशने।  
-अब्रवीत् पाण्डवश्रेष्ठमृषिर्द्वैपायनस्तदा ॥ १७ ॥
+अब्रवीत् पाण्डवश्रेष्ठ-मृषिर्द्वैपायनस् तदा ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -482,7 +482,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इह मासं प्रतीक्षध्वमागमिष्याम्यहं पुनः।  
+इह मासं प्रतीक्षध्वमागमिष्याम्य् अहं पुनः।  
 देशकालौ विदित्वैव लप्स्यध्वं परमां मुदम् ॥ १८ ॥
 </details>
 

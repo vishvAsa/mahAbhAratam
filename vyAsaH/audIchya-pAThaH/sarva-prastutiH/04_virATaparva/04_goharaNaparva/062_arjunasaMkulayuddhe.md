@@ -84,7 +84,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नदद्भिश्च महानागैर्ह्रेषमाणैश्च वाजिभिः ।  
+नदद्भिश्च महान् आगैर् ह्रेषमाणैश् च वाजिभिः ।  
 भेरीशङ्खनिनादैश्च स शब्दस्तुमुलोऽभवत् ॥ ३ ॥
 </details>
 
@@ -141,7 +141,7 @@ And penetrating through the bodies of elephants and horses as also through steel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वरमाणः शरानस्यन् पाण्डवः प्रबभौ रणे।  
-मध्यंदिनगतोऽर्चिष्माञ्छरदीव दिवाकरः ॥ ५ ॥
+मध्यंदिन-गतो ऽर्चिष्माञ्छरदीव दिवाकरः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -167,7 +167,7 @@ And penetrating through the bodies of elephants and horses as also through steel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपप्लवन्ति वित्रस्ता रथेभ्यो रथिनस्तथा।  
-सादिनश्चाश्वपृष्ठेभ्यो भूमौ चैव पदातयः ॥ ६ ॥
+सादिनश् चाश्वपृष्ठेभ्यो भूमौ चैव पदातयः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -192,7 +192,7 @@ And penetrating through the bodies of elephants and horses as also through steel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरैः संछिद्यमानानां कवचानां महात्मनाम्।  
-ताम्रराजतलौहानां प्रादुरासीन्महास्वनः ॥ ७ ॥
+ताम्रराजतलौहानां प्रादुरासीन् महास्वनः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ And penetrating through the bodies of elephants and horses as also through steel
 
 छन्नमायोधनं सर्वं शरीरैर्गतचेतसाम् ।  
 गजाश्वसादिनां तत्र शितबाणात्तजीवितैः ॥ ८ ॥  
-रथोपस्थाभिपतितैरास्तृता मानवैर्मही ।  
+रथोपस्थाभिपतितैर् आस्तृता मानवैर्मही ।  
 प्रनृत्यतीव संग्रामे चापहस्तो धनंजयः ॥ ९ ॥
 </details>
 
@@ -303,8 +303,8 @@ And the field of battle was bestrewn with severed heads decked with turbans, ear
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विशिखोन्मथितैर्गात्रैर्बाहुभिश्च सकार्मुकैः ।  
-सहस्ताभरणैश्चान्यैः प्रच्छन्ना भाति मेदिनी ॥ १२ ॥
+विशिखोन्मथितैर् गात्रैर् बाहुभिश् च सकार्मुकैः ।  
+सहस्ता-भरणैश् चान्यैः प्रच्छन्ना भाति मेदिनी ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -324,7 +324,7 @@ And the field of battle was bestrewn with severed heads decked with turbans, ear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिरसां पात्यमानानामन्तरा निशितैः शरैः।  
-अश्मवृष्टिरिवाकाशादभवद् भरतर्षभ ॥ १३ ॥
+अश्म-वृष्टिर् इवाकाशाद् अभवद् भरतर्षभ ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -451,7 +451,7 @@ And the son of Pandu then created on the field of battle a dreadful river of blo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरचापप्लवां घोरां केशशैवलशाद्वलाम् ।  
-तनुत्रोष्णीषसम्बाधां नागकूर्ममहाद्विपाम् ॥ १८ ॥
+तनुत्रोष्णीष-सम्बाधां नागकूर्ममहाद्विपाम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -500,7 +500,7 @@ And Rakshasas and other cannibals haunted it from one end to the other. And stri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तीक्ष्णशस्त्रमहाग्राहां क्रव्यादगणसेविताम् ।  
+तीक्ष्ण-शस्त्रमहाग्राहां क्रव्यादगणसेविताम् ।  
 मुक्ताहारोर्मिकलिलां चित्रालंकारबुद्‌बुदाम् ॥ २० ॥
 </details>
 
@@ -526,7 +526,7 @@ And the mighty car warrior constituted its large island, and it resounded with t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरसंघमहावर्तां नागनक्रां दुरत्ययाम् ।  
-महारथमहाद्वीपां शङ्खदुन्दुभिनिःस्वनाम् ।  
+महारथमहाद्वीपां शङ्ख-दुन्दुभि-निःस्वनाम् ।  
 चकार च तदा पार्थो नदीं दुस्तरशोणिताम् ॥ २१ ॥
 </details>
 

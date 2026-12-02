@@ -80,7 +80,7 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष नः प्रथमः कल्प एतन्नः श्रेय उत्तमम्॥  
-एवमुक्ताः सुमनसस्तेऽभिजग्मुर्जनार्दनम् ।
+एवमुक्ताः सुमनसस्तेऽभिजग्मुर् जनार्दनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ Without looking equally on all that are his, moved by avarice and a sinful heart
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गृद्धो राजा धृतराष्ट्रः स्वधर्मं नानुपश्यति।  
-वश्यत्वात्‌ पुत्रगृद्धित्वान्मन्दस्यान्वेति शासनम् ॥ ११ ॥
+वश्यत्वात्‌ पुत्र-गृद्धित्वान्मन्दस्यान्वेति शासनम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -450,7 +450,7 @@ What can be more sorrowful, O Janardana, than this, that I am unable to maintain
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काशिभिश्चेदिपञ्चालैर्मत्स्यैश्च मधुसूदन ।  
+काशिभिश् चेदिपञ्चालैर् मत्स्यैश् च मधुसूदन ।  
 भवता चैव नाथेन पञ्च ग्रामा वृता मया ॥ १४ ॥
 </details>
 
@@ -517,7 +517,7 @@ Having the Kasis, the Panchalas, the Chedis, and the Matsyas, for my allies and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न च तानपि दुष्टात्मा धार्तराष्ट्रोऽनुमन्यते।  
+न च तानपि दुष्टात्मा धार्तराष्ट्रो ऽनुमन्यते।  
 स्वाम्यमात्मनि मत्वासावतो दुःखतरं नु किम् ॥ १७ ॥
 </details>
 
@@ -629,7 +629,7 @@ Kinsmen and friends and Brahmanas shun a poor man as birds avoid, O Krishna, a t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतच्च मरणं तात यन्मत्तः पतितादिव।  
-ज्ञातयो विनिवर्तन्ते प्रेतसत्त्वादिवासवः ॥ २१ ॥
+ज्ञातयो विनिवर्तन्ते प्रेत-सत्त्वादि-वासवः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -982,7 +982,7 @@ Through sinfulness such a person contributeth to a fusion of castes.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेत् प्रबुध्यते कृष्ण नरकायैव गच्छति।  
-तस्य प्रबोधः प्रज्ञैव प्रज्ञाचक्षुस्तरिष्यति ॥ ३४ ॥
+तस्य प्रबोधः प्रज्ञैव प्रज्ञा-चक्षुस् तरिष्यति ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1824,7 +1824,7 @@ Enmity, O Kesava, is never neutralised by enmity; on the other hand, it is fomen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतोऽन्यथा नास्ति शान्तिर्नित्यमन्तरमन्ततः ॥ ६४ ॥  
+अतोऽन्यथा नास्ति शान्तिर् नित्यम् अन्तरम् अन्ततः ॥ ६४ ॥  
 अन्तरं लिप्समानानामयं दोषो निरन्तरः।
 </details>
 
@@ -1860,7 +1860,7 @@ Therefore, there can be no peace without the annihilation of one party, for flaw
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पौरुषे यो हि बलवानाधिर्हृदयबाधनः।  
+पौरुषे यो हि बलवानाधिर् हृदय-बाधनः।  
 तस्य त्यागेन वा शान्तिर्मरणेनापि वा भवेत् ॥ ६५ ॥
 </details>
 
@@ -1983,7 +1983,7 @@ Confidence in one's own prowess troubleth the core of one's heart like an incura
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वथा यतमानानामयुद्धमभिकाङ्क्षताम् ।  
+सर्वथा यत-मानानामयुद्धमभिकाङ्क्षताम् ।  
 सान्त्वे प्रतिहते युद्धं प्रसिद्धं नापराक्रमः ॥ ६९ ॥
 </details>
 
@@ -2041,7 +2041,7 @@ The peace that may be brought about by our renouncing the kingdom is hardly diff
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लाङ्‌गूलचालनं क्ष्वेडा प्रतिवाचो विवर्तनम्।  
-दन्तदर्शनमारावस्ततो युद्धं प्रवर्तते ॥ ७१ ॥
+दन्त-दर्शनम् आरावस्ततो युद्धं प्रवर्तते ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2182,7 +2182,7 @@ But, O Madhava, Dhritarashtra's affection for his son is great. Obedient to his 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र किं मन्यसे कृष्ण प्राप्तकालमनन्तरम्।  
+तत्र किं मन्यसे कृष्ण प्राप्त-कालम् अनन्तरम्।  
 कथमर्थाच्च धर्माच्च न हीयेमहि माधव ॥ ७६ ॥
 </details>
 
@@ -2207,7 +2207,7 @@ How may we, O Madhava, preserve both our interest and virtue? Whom also, besides
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईदृशेऽत्यर्थकृच्छ्रेऽस्मिन् कमन्यं मधुसूदन ।  
+ईदृशे ऽत्यर्थ-कृच्छ्रे ऽस्मिन् कमन्यं मधुसूदन ।  
 उपसम्प्रष्टुमर्हामि त्वामृते पुरुषोत्तम ॥ ७७ ॥
 </details>
 
@@ -2650,7 +2650,7 @@ Thou wilt, O Krishna, say unto Suyodhana such words as are for our benefit.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद् यद् धर्मेण संयुक्तमुपपद्येद्धितं वचः।  
+यद् यद् धर्मेण संयुक्तम् उपपद्येद् धितं वचः।  
 तत् तत् केशव भाषेथाः सान्त्वं वा यदि वेतरत्॥९३॥
 </details>
 
@@ -2686,7 +2686,7 @@ Whether peace is to be established by (apparent) sin or by any other means, O Ke
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति श्रीमहाभारते उद्योगपर्वणि भगवद्यानपर्वणि युधिष्ठिरकृतकृष्णप्रेरणे द्विसप्ततितमोऽध्यायः ॥ ७२ ॥
+इति श्रीमहाभारते उद्योगपर्वणि भगवद्यानपर्वणि युधिष्ठिर-कृत–कृष्ण-प्रेरणे द्वि-सप्ततितमो ऽध्यायः ॥ ७२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

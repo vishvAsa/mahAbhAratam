@@ -54,7 +54,7 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यूहं भीष्मेण चाभेद्यं कल्पितं प्रेक्ष्य पाण्डवः।  
-अक्षोभ्यमिव सम्प्रेक्ष्य विवर्णोऽर्जुनमब्रवीत् ॥ २ ॥
+अक्षोभ्यमिव सम्प्रेक्ष्य विवर्णो ऽर्जुनम् अब्रवीत् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -80,7 +80,7 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनंजय कथं शक्यमस्माभिर्योद्‌धुमाहवे ।  
-धार्तराष्ट्रैर्महाबाहो येषां योद्धा पितामहः ॥ ३ ॥
+धार्तराष्ट्रैर् महाबाहो येषां योद्धा पितामहः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ Seeing that impenetrable array formed by Bhishma and regarding it as really impe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्षोभ्योऽयमभेद्यश्च भीष्मेणामित्रकर्षिणा ।  
+अक्षोभ्यो ऽयमभेद्यश् च भीष्मेणामित्रकर्षिणा ।  
 कल्पितः शास्त्रदृष्टेन विधिना भूरिवर्चसा ॥ ४ ॥
 </details>
 
@@ -125,7 +125,7 @@ Seeing that impenetrable array formed by Bhishma and regarding it as really impe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वयं संशयं प्राप्ताः ससैन्याः शत्रुकर्षण।  
-कथमस्मान्महाव्यूहादुत्थानं नो भविष्यति ॥ ५ ॥
+कथम् अस्मान् महा-व्यूहाद् उत्थानं नो भविष्यति ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -179,7 +179,7 @@ How, indeed, will victory be ours in the face of this mighty array?'--Thus addre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रज्ञयाभ्यधिकाञ्शूरान् गुणयुक्तान् बहूनपि ।  
+प्रज्ञयाभ्यधिकाञ् शूरान् गुणयुक्तान् बहूनपि ।  
 जयन्त्यल्पतरा येन तन्निबोध विशाम्पते ॥ ७ ॥
 </details>
 
@@ -204,7 +204,7 @@ Thou art without malice; I shall, therefore, tell thee means, O king.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र ते कारणं राजन् प्रवक्ष्याम्यनसूयवे।  
+तत्र ते कारणं राजन् प्रवक्ष्याम्य् अनसूयवे।  
 नारदस्तमृषिर्वेद भीष्मद्रोणौ च पाण्डव ॥ ८ ॥
 </details>
 
@@ -275,7 +275,7 @@ Referring to this means, the Grandsire himself in days of old on the occasion of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्यक्त्वाधर्मं च लोभं च मोहं चोद्यममास्थिताः।  
-युद्ध्यध्वमनहंकारा यतो धर्मस्ततो जयः ॥ ११ ॥
+युद्ध्यध्वम् अनहंकारा यतो धर्मस्ततो जयः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -385,8 +385,8 @@ Govinda is possessed of energy that is infinite.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरा ह्येष हरिर्भूत्वा विकुण्ठोऽकुण्ठसायकः।  
-सुरासुरानवस्फूर्जन्नब्रवीत् के जयन्त्विति ॥ १५ ॥
+पुरा ह्येष हरिर्भूत्वा विकुण्ठो ऽकुण्ठसायकः।  
+सुरासुरान् अवस्फूर्जन्न् अब्रवीत् के जयन्त्विति ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

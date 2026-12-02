@@ -224,7 +224,7 @@ Beholding all this, venerable sire, my thighs began to quake. Then that celestia
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्वा रोमहर्षोऽभूदूरुकम्पश्च मारिष।  
+तं दृष्ट्वा रोम-हर्षो ऽभूदूरुकम्पश् च मारिष।  
 स तत्र सिंहसंकाशमनीकं व्यधमच्छरैः ॥ ९ ॥
 </details>
 

@@ -404,10 +404,10 @@ Among them there was also some food--the produce of the wilderness--such as asce
 
 मांसप्रकारान् विविधान् शाकानि विविधानि च।  
 वेसवारविकारांश्च पानकानि लघूनि च ॥ १७ ॥  
-रसालापूपकांश्चित्रान्‌ मोदकानथ खाण्डवान् ।  
+रसाला-पूप-कांश्चित्रान्‌ मोदकानथ खाण्डवान् ।  
 रसान् नानाप्रकारांश्च वन्यं च मुनिभोजनम् ॥ १८ ॥  
 फलानि च विचित्राणि राजभोज्यानि भूरिशः।  
-बदरेङ्‌गुदकाश्मर्यभल्लातकफलानि च ॥ १९ ॥  
+बदरेङ्‌गुदकाश्मर्य-भल्लातक-फलानि च ॥ १९ ॥  
 गृहस्थानां च यद् भोज्यं यच्चापि वनवासिनाम्।  
 सर्वमाहारयामास राजा शापभयात् ततः ॥ २० ॥
 </details>
@@ -439,7 +439,7 @@ There were Vadaras and Ingudas and Kasmaryas and Bhallatakas. Indeed, the food t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ सर्वमुपन्यस्तमग्रतश्च्यवनस्य तत् ।  
+अथ सर्वमुपन्यस्तमग्रतश् च्यवनस्य तत् ।  
 ततः सर्वं समानीय तच्च शय्यासनं मुनिः ॥ २१ ॥  
 वस्त्रैः शुभैरवच्छाद्य भोजनोपस्करैः सह।  
 सर्वमादीपयामास च्यवनो भृगुनन्दनः ॥ २२ ॥
@@ -469,7 +469,7 @@ All this food, brought from the kitchen, was placed before Chyavana.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च तौ चक्रतुः क्रोधं दम्पती सुमहामती।  
-तयोः सम्प्रेक्षतोरेव पुनरन्तर्हितोऽभवत् ॥ २३ ॥
+तयोः सम्प्रेक्षतोरेव पुनर्-अन्तर्हितो ऽभवत् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -575,7 +575,7 @@ Then the regenerate Rishi, addressing king Kusika, said unto him, 'Do thou with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथेति च प्राह नृपो निर्विशङ्कस्तपोधनम्।  
+तथेति च प्राह नृपो निर्विशङ्कस् तपोधनम्।  
 क्रीडारथोऽस्तु भगवन्नुत सांग्रामिको रथः ॥ २८ ॥
 </details>
 
@@ -640,7 +640,7 @@ Thus addressed by the delighted and contented monarch, the ascetic said unto him
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किङ्किणीस्वननिर्घोषो युक्तस्तोरणकल्पनैः ।  
+किङ्किणीस्वननिर्घोषो युक्तस् तोरण-कल्पनैः ।  
 जाम्बूनदनिबद्धश्च परमेषुशतान्वितः ॥ ३१ ॥
 </details>
 
@@ -840,9 +840,9 @@ On the other hand, they continued to bear the Rishi on as before.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो रत्नान्यनेकानि स्त्रियो युग्यमजाविकम्।  
-कृताकृतं च कनकं गजेन्द्राश्चाचलोपमाः ॥ ४० ॥  
+कृताकृतं च कनकं गजेन्द्राश् चाचलोपमाः ॥ ४० ॥  
 अन्वगच्छन्त तमृषिं राजामात्याश्च सर्वशः।  
-हाहाभूतं च तत् सर्वमासीन्नगरमार्तवत् ॥ ४१ ॥
+हाहाभूतं च तत् सर्वम् आसीन् नगरम् आर्तवत् ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1003,7 +1003,7 @@ The citizens, beholding the plight to which their king and queen had been reduce
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहो भगवतो वीर्यं महर्षेर्भावितात्मनः।  
+अहो भगवतो वीर्यं महर्षेर् भावितात्मनः।  
 राज्ञश्चापि सभार्यस्य धैर्यं पश्यत यादृशम् ॥ ४७ ॥
 </details>
 
@@ -1168,7 +1168,7 @@ Seeing all this, that illustrious and best of ascetics became delighted. Coming 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुकुमारौ च तौ विद्धौ कराभ्यां मुनिसत्तमः।  
-पस्पर्शामृतकल्पाभ्यां स्नेहाद् भरतसत्तम ॥ ५३ ॥
+पस्पर्शामृत-कल्पाभ्यां स्नेहाद् भरतसत्तम ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1194,7 +1194,7 @@ That best of ascetics, moved by affection, softly touched them with his hands wh
 
 अथाब्रवीन्नृपो वाक्यं श्रमो नास्त्यावयोरिह।  
 विश्रान्तौ च प्रभावात्‌ ते ऊचतुस्तौ तु भार्गवम् ॥ ५४ ॥  
-अथ तौ भगवान् प्राह प्रहृष्टश्च्यवनस्तदा।  
+अथ तौ भगवान् प्राह प्रहृष्टश् च्यवनस् तदा।  
 न वृथा व्याहृतं पूर्वं यन्मया तद् भविष्यति ॥ ५५ ॥
 </details>
 
@@ -1405,7 +1405,7 @@ I see my goddess become as beautiful in body as an Apsara. Verily, she is endued
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तव प्रसादसंवृत्तमिदं सर्वं महामुने।  
+तव प्रसाद-संवृत्तम् इदं सर्वं महामुने।  
 नैतच्चित्रं तु भगवंस्त्वयि सत्यपराक्रम ॥ ६३ ॥
 </details>
 
@@ -1495,7 +1495,7 @@ His troops and the dancing women and all his subjects, also did the same. Surrou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत एनमुपाजग्मुरमात्याः सपुरोहिताः ।  
+तत एनमुपाजग्मुर् अमात्याः सपुरोहिताः ।  
 बलस्था गणिकायुक्ताः सर्वाः प्रकृतयस्तथा ॥ ६६ ॥
 </details>
 
@@ -1597,9 +1597,9 @@ Having entered his city and performed all his morning rites, he ate with his wif
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथाप्यृषिर्भृगुकुलकीर्तिवर्धन-  
-स्तपोधनो वनमभिराममृद्धिमत् ।  
-मनीषया बहुविधरत्नभूषितं  
+अथाप्य् ऋषिर् भृगु-कुल-कीर्तिवर्धन-  
+स्तपोधनो वनम् अभिरामम् ऋद्धिमत् ।  
+मनीषया बहु-विध-रत्न-भूषितं  
 ससर्ज यन्न पुरि शतक्रतोरपि ॥ ७० ॥
 </details>
 

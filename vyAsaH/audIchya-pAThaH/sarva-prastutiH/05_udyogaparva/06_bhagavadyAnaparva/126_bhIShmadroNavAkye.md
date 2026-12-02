@@ -56,7 +56,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 यावत्‌ कृष्णावसंनद्धौ यावत् तिष्ठति गाण्डिवम्।  
 यावद् धौम्यो न मेधाग्नौ जुहोतीह द्विषद्‌बलम् ॥ २ ॥  
 यावन्न प्रेक्षते क्रुद्धः सेनां तव युधिष्ठिरः।  
-ह्रीनिषेवो महेष्वासस्तावच्छाम्यतु वैशसम् ॥ ३ ॥
+ह्रीनिषेवो महेष्वासस् तावच् छाम्यतु वैशसम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -90,7 +90,7 @@ As yet that mighty bowman, Bhimasena, the son of Pritha, is not seen stationed i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यावन्न दृश्यते पार्थः स्वेऽप्यनीके व्यवस्थितः।  
-भीमसेनो महेष्वासस्तावच्छाम्यतु वैशसम् ॥ ४ ॥
+भीमसेनो महेष्वासस् तावच् छाम्यतु वैशसम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -200,7 +200,7 @@ As yet Nakula, and Sahadeva, Dhrishtadyumna of Prishata's race, and Virata, and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यावन्न सुकुमारेषु शरीरेषु महीक्षिताम् ॥ ९ ॥  
-गार्ध्रपत्राः पतन्त्युग्रास्तावच्छाम्यतु वैशसम् ।
+गार्ध्रपत्राः पतन्त्य् उग्रास्तावच्छाम्यतु वैशसम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -232,8 +232,8 @@ As yet fierce-winged shafts do not fall upon the delicate bodies of the assemble
 
 चन्दनागुरुदिग्धेषु हारनिष्कधरेषु च ।  
 नोरःसु यावद् योधानां महेष्वासैर्महेषवः ॥ १० ॥  
-कृतास्त्रैः क्षिप्रमस्यद्भिर्दूरपातिभिरायसाः ।  
-अभिलक्ष्यैर्निपात्यन्ते तावच्छाम्यतु वैशसम् ॥ ११ ॥
+कृतास्त्रैः क्षिप्रमस्यद्भिर् दूर-पातिभिर् आयसाः ।  
+अभिलक्ष्यैर् निपात्यन्ते तावच्छाम्यतु वैशसम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -298,7 +298,7 @@ Let that elephant among kings, Yudhishthira the Just, receive thee with an embra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्वजाङ्कुशपताकाङ्कं दक्षिणं ते सुदक्षिणः।  
+ध्वजाङ्कुश-पताकाङ्कं दक्षिणं ते सुदक्षिणः।  
 स्कन्धे निक्षिपतां बाहुं शान्तये भरतर्षभ ॥ १३ ॥
 </details>
 
@@ -414,7 +414,7 @@ And, O king, saluted with reverence by those three, viz., Arjuna and the Twins, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृष्ट्वा त्वां पाण्डवैर्वीरैर्भ्रातृभिः सह संगतम्।  
+दृष्ट्वा त्वां पाण्डवैर्वीरैर् भ्रातृभिः सह संगतम्।  
 यावदानन्दजाश्रूणि प्रमुञ्चन्तु नराधिपाः ॥ १७ ॥
 </details>
 
@@ -439,7 +439,7 @@ And beholding the united with thy heroic brothers--the sons of Pandu--let all th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-घुष्यतां राजधानीषु सर्वसम्पन्महीक्षिताम् ।  
+घुष्यतां राजधानीषु सर्व-सम्पन्-मही-क्षिताम् ।  
 पृथिवी भ्रातृभावेन भुज्यतां विज्वरो भव ॥ १८ ॥
 </details>
 

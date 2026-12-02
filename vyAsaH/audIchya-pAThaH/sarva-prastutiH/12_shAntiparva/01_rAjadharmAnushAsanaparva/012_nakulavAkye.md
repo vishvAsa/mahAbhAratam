@@ -24,8 +24,8 @@ title_full = "012 नकुलका गृहस्थ-धर्मकी प�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्जुनस्य वचः श्रुत्वा नकुलो वाक्यमब्रवीत्।  
-राजानमभिसम्प्रेक्ष्य सर्वधर्मभृतां वरम् ॥ १ ॥  
-अनुरुध्य महाप्राज्ञो भ्रातुश्चित्तमरिंदम ।  
+राजानम् अभिसम्प्रेक्ष्य सर्वधर्मभृतां वरम् ॥ १ ॥  
+अनुरुध्य महाप्राज्ञो भ्रातुश् चित्तम् अरिंदम ।  
 व्यूढोरस्को महाबाहुस्ताम्रास्यो मितभाषिता ॥ २ ॥
 </details>
 
@@ -64,7 +64,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विशाखयूपे देवानां सर्वेषामग्नयश्चिताः ।  
+विशाखयूपे देवानां सर्वेषाम् अग्नयश् चिताः ।  
 तस्माद् विद्धि महाराज देवाः कर्मफले स्थिताः ॥ ३ ॥
 </details>
 
@@ -170,8 +170,8 @@ This (domestic mode of life again) has been said by all persons acquainted with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्याश्रमानयं सर्वानित्याहुर्वेदनिश्चयाः ॥ ६ ॥  
-ब्राह्मणाःश्रुतिसम्पन्नास्तान् निबोध नराधिप ।
+अत्याश्रमानयं सर्वानित्याहुर्वेद-निश्चयाः ॥ ६ ॥  
+ब्राह्मणाःश्रुति-सम्पन्नास्तान् निबोध नराधिप ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -206,7 +206,7 @@ Knowing this, O king, that the person who in sacrifices gives away his righteous
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वित्तानि धर्मलब्धानि क्रतुमुख्येष्ववासृजन् ॥ ७ ॥  
+वित्तानि धर्मलब्धानि क्रतु-मुख्येष्व् अवासृजन् ॥ ७ ॥  
 कृतात्मा स महाराज स वै त्यागी स्मृतो नरः॥८॥
 </details>
 
@@ -558,7 +558,7 @@ Tranquillity, self-restraint, fortitude, truth, purity, simplicity, sacrifices, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असृजद्धि प्रजा राजन् प्रजापतिरकल्मषः।  
-मां यक्ष्यन्तीति धर्मात्मा यज्ञैर्विविधदक्षिणैः ॥ २० ॥
+मां यक्ष्यन्तीति धर्मात्मा यज्ञैर् विविध-दक्षिणैः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -597,7 +597,7 @@ Tranquillity, self-restraint, fortitude, truth, purity, simplicity, sacrifices, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गृहस्थाश्रमिणस्तच्च यज्ञकर्म विरोधकम् ।  
+गृहस्थाश्रमिणस् तच्च यज्ञकर्म विरोधकम् ।  
 तस्माद् गार्हस्थ्यमेवेह दुष्करं दुर्लभं तथा ॥ २२ ॥
 </details>
 
@@ -685,7 +685,7 @@ Creepers and trees and deciduous herbs, and animals that are clean, and clarifie
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं मनःसमाधानं मार्गमातिष्ठतो नृप।  
-द्विजातेर्ब्रह्मभूतस्य स्पृहयन्ति दिवौकसः ॥ २५ ॥
+द्वि-जातेर् ब्रह्म-भूतस्य स्पृहयन्ति दिवौकसः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -705,7 +705,7 @@ Creepers and trees and deciduous herbs, and animals that are clean, and clarifie
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स रत्नानि विचित्राणि संहृतानि ततस्ततः।  
-मखेष्वनभिसंत्यज्य नास्तिक्यमभिजल्पसि ॥ २६ ॥
+मखेष्व् अनभिसंत्यज्य नास्तिक्यमभिजल्पसि ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -820,8 +820,8 @@ Like Sakra, the chief of the celestial, O sire, perform those other sacrifices t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्वान्‌ गाश्चैव दासीश्च करेणूश्च स्वलंकृताः।  
-ग्रामाञ्जनपदांश्चैव क्षेत्राणि च गृहाणि च ॥ ३० ॥  
-अप्रदाय द्विजातिभ्यो मात्सर्याविष्टचेतसः ।  
+ग्रामाञ्जन-पदांश्चैव क्षेत्राणि च गृहाणि च ॥ ३० ॥  
+अप्रदाय द्विजातिभ्यो मात्सर्याविष्ट-चेतसः ।  
 वयं ते राजकलयो भविष्याम विशाम्पते ॥ ३१ ॥
 </details>
 
@@ -880,7 +880,7 @@ That king, through whose heedlessness the subjects are plunged by robbers, and w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनिष्ट्वा च महायज्ञैरकृत्वा च पितृस्वधाम्।  
-तीर्थेष्वनभिसम्प्लुत्य प्रव्रजिष्यसि चेत् प्रभो ॥ ३३ ॥  
+तीर्थेष्व् अनभिसम्प्लुत्य प्रव्रजिष्यसि चेत् प्रभो ॥ ३३ ॥  
 छिन्नाभ्रमिव गन्तासि विलयं मारुतेरितम्।  
 लोकयोरुभयोर्भ्रष्टो ह्यन्तराले व्यवस्थितः ॥ ३४ ॥
 </details>
@@ -921,7 +921,7 @@ If, without giving away steeds, and kine, and female slaves, and elephants adorn
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्तर्बहिश्च यत् किंचिन्मनोव्यासंगकारकम् ।  
+अन्तर्बहिश्च यत् किंचिन्मनो-व्यासंगकारकम् ।  
 परित्यज्य भवेत् त्यागी न हित्वा प्रतितिष्ठति ॥ ३५ ॥
 </details>
 

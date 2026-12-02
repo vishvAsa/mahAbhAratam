@@ -79,7 +79,7 @@ And having first told the news of the welfare of the Pandavas, he enquired about
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वैर्भवद्भिर्विदितो राजधर्मः सनातनः ।  
+सर्वैर्भवद्भिर् विदितो राजधर्मः सनातनः ।  
 वाक्योपादानहेतोस्तु वक्ष्यामि विदिते सति ॥ ३ ॥
 </details>
 
@@ -158,7 +158,7 @@ Both Dhritarashtra and Pandu are known to be sons of the same father.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राणान्तिकैरप्युपायैः प्रयतद्भिरनेकशः ।  
+प्राणान्तिकैर् अप्य् उपायैः प्रयतद्भिरनेकशः ।  
 शेषवन्तो न शकिता नेतुं वै यमसादनम् ॥ ७ ॥
 </details>
 

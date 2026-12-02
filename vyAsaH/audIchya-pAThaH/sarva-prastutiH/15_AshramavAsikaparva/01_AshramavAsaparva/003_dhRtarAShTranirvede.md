@@ -23,7 +23,7 @@ title_full = "003 राजा धृतराष्ट्रका गान्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिरस्य नृपतेर्दुर्योधनपितुस्तदा ।  
+युधिष्ठिरस्य नृपतेर् दुर्योधन-पितुस्तदा ।  
 नान्तरं ददृशू राज्ये पुरुषाः प्रणयं प्रति ॥ १ ॥
 </details>
 
@@ -125,7 +125,7 @@ Vrikodara secretly did many acts that were disagreeable to the old king. Through
 
 स्मरन् दुर्मन्त्रितं तस्य वृत्तान्यप्यस्य कानिचित्।  
 अथ भीमः सुहृन्मध्ये बाहुशब्दं तथाकरोत् ॥ ५ ॥  
-संश्रवे धृतराष्ट्रस्य गान्धार्याश्चाप्यमर्षणः ।  
+संश्रवे धृतराष्ट्रस्य गान्धार्याश् चाप्य् अमर्षणः ।  
 स्मृत्वा दुर्योधनं शत्रुं कर्णदुःशासनावपि ॥ ६ ॥  
 प्रोवाचेदं सुसंरब्धो भीमः स परुषं वचः।
 </details>
@@ -155,7 +155,7 @@ Recollecting the evil counsels of the old king and some acts of his, Bhima, one 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्धस्य नृपतेः पुत्रा मया परिघबाहुना ॥ ७ ॥  
-नीता लोकममुं सर्वे नानाशस्त्रास्त्रयोधिनः।
+नीता लोकममुं सर्वे नाना-शस्त्रास्त्र-योधिनः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -350,7 +350,7 @@ Employed in doing the behests of the king, the twins never said anything that wa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः समानयामास धृतराष्ट्रः सुहृज्जनम् ॥ १५ ॥  
-वाष्पसंदिग्धमत्यर्थमिदमाह च तान् भृशम्।
+वाष्प-संदिग्धम् अत्यर्थम् इदम् आह च तान् भृशम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,7 +402,7 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योऽहं दुष्टमतिं मन्दो ज्ञातीनां भयवर्धनम् ॥ १७ ॥  
-दुर्योधनं कौरवाणामाधिपत्येऽभ्यषेचयम् ।
+दुर्योधनं कौरवाणाम् आधिपत्येऽभ्यषेचयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -525,7 +525,7 @@ The eldest brother of Gada foresaw the destruction of all the kings; Janarddana,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽहमेतान्यलीकानि निवृत्तान्यात्मनस्तदा ॥ २३ ॥  
+सोऽहमेतान्यलीकानि निवृत्तान्यात्मनस् तदा ॥ २३ ॥  
 हृदये शल्यभूतानि धारयामि सहस्रशः।
 </details>
 
@@ -598,7 +598,7 @@ Gandhari knows this. All my attendants are under the impression that I eat as us
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युधिष्ठिरभयादेति भृशं तप्यति पाण्डवः।  
-भूमौ शये जप्यपरो दर्भेष्वजिनसंवृतः ॥ २७ ॥  
+भूमौ शये जप्यपरो दर्भेष्व् अजिन-संवृतः ॥ २७ ॥  
 नियमव्यपदेशेन गान्धारी च यशस्विनी।
 </details>
 
@@ -624,7 +624,7 @@ Through fear of Yudhishthira alone I concealed my acts, for if the eldest son of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतं शतं तु पुत्राणां ययोर्युद्धेऽपलायिनाम् ॥ २८ ॥  
+हतं शतं तु पुत्राणां ययोर्युद्धे ऽपलायिनाम् ॥ २८ ॥  
 नानुतप्यामि तच्चाहं क्षत्रधर्मं हि ते विदुः।
 </details>
 
@@ -649,8 +649,8 @@ They have all died in the observance of Kshatriya duties.' Having said these wor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्त्वा धर्मराजानमभ्यभाषत कौरवः ॥ २९ ॥  
-भद्रं ते यादवीमातर्वचश्चेदं निबोध मे।
+इत्युक्त्वा धर्म-राजानमभ्यभाषत कौरवः ॥ २९ ॥  
+भद्रं ते यादवीमातर्वचश् चेदं निबोध मे।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -831,7 +831,7 @@ Fie on me that am of wicked understanding, devoted to the pleasures of rule, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उचितं नः कुले तात सर्वेषां भरतर्षभ।  
-पुत्रेष्वैश्वर्यमाधाय वयसोऽन्ते वनं नृप ॥ ३८ ॥
+पुत्रेष्व् ऐश्वर्यम् आधाय वयसोऽन्ते वनं नृप ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -925,7 +925,7 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योऽहं भवन्तं दुःखार्तमुपवासकृशं भृशम्।  
+योऽहं भवन्तं दुःखार्तम् उपवास-कृशं भृशम्।  
 जिताहारं क्षितिशयं न विन्दे भ्रातृभिः सह ॥ ४२ ॥
 </details>
 
@@ -971,7 +971,7 @@ Deprived of thy presence, how shall we live?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किं मे राज्येन भोगैर्वा किं यज्ञैः किं सुखेन वा।  
-यस्य मे त्वं महीपाल दुःखान्येतान्यवाप्तवान् ॥ ४४ ॥
+यस्य मे त्वं महीपाल दुःखान्य् एतान्य् अवाप्तवान् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1060,7 +1060,7 @@ O best of king, let Yuyutsu, the son of thy loins, be made king, or, indeed, any
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाहं राजा भवान् राजा भवतः परवानहम्।  
-कथं गुरुं त्वां धर्मज्ञमनुज्ञातुमिहोत्सहे ॥ ४९ ॥
+कथं गुरुं त्वां धर्म-ज्ञमनुज्ञातुमिहोत्सहे ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1135,7 +1135,7 @@ We are thy children as Duryodhana and others were. My conviction is that Gandhar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मां त्वं यदि राजेन्द्र परित्यज्य गमिष्यसि।  
-पृष्ठतस्त्वनुयास्यामि सत्यमात्मानमालभे ॥ ५२ ॥
+पृष्ठतस्त्व् अनुयास्यामि सत्यमात्मानमालभे ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1235,7 +1235,7 @@ By good luck, I had thought, that waiting upon thee and executing thy commands o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तापस्ये मे मनस्तात वर्तते कुरुनन्दन।  
-उचितं च कुलेऽस्माकमरण्यगमनं प्रभो ॥ ५६ ॥
+उचितं च कुले ऽस्माकम् अरण्य-गमनं प्रभो ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1255,7 +1255,7 @@ _धृतराष्ट्र बोले—_ बेटा! कुरुन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चिरमस्म्युषितः पुत्र चिरं शुश्रूषितस्त्वया।  
-वृद्धं मामप्यनुज्ञातुमर्हसि त्वं नराधिप ॥ ५७ ॥
+वृद्धं माम् अप्य् अनुज्ञातुम् अर्हसि त्वं नराधिप ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1285,7 +1285,7 @@ It behoveth thee, O king, to grant me permission (to take up my abode in the woo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा धर्मराजानं वेपमानं कृताञ्जलिम्।  
-उवाच वचनं राजा धृतराष्ट्रोऽम्बिकासुतः ॥ ५८ ॥  
+उवाच वचनं राजा धृतराष्ट्रो ऽम्बिकासुतः ॥ ५८ ॥  
 संजयं च महात्मानं कृपं चापि महारथम्।  
 अनुनेतुमिहेच्छामि भवद्भिर्वसुधाधिपम् ॥ ५९ ॥
 </details>
@@ -1545,7 +1545,7 @@ O ruler of men, I desire to smell thy head.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्पृश मां पाणिना भूयः परिष्वज च पाण्डव।  
-जीवामीवातिसंस्पर्शात् तव राजीवलोचन ॥ ६९ ॥
+जीवामीवाति-संस्पर्शात् तव राजीवलोचन ॥ ६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1614,7 +1614,7 @@ For not having taken my food, O child of Kuru's race, I am so weak as to be unab
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यायामश्चायमत्यर्थं कृतस्त्वामभियाचता ।  
+व्यायामश् चायम् अत्यर्थं कृतस्त्वामभियाचता ।  
 ततो ग्लानमनास्तात नष्टसंज्ञ इवाभवम् ॥ ७२ ॥
 </details>
 

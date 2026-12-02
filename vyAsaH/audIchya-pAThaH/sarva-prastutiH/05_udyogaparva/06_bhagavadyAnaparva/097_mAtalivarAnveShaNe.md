@@ -129,7 +129,7 @@ Of all the sons of Aditi, Vishnu alone is eternal. He alone is unconquerable and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निमित्तमरणाश्चान्ये चन्द्रसूर्यौ मही जलम्।  
-वायुरग्निस्तथाऽऽकाशं ग्रहास्तारागणास्तथा ॥ ४ ॥
+वायुरग्निस् तथाऽऽकाशं ग्रहास्तारागणास्तथा ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -173,7 +173,7 @@ All others, such as the sun and the moon, earth and water, wind, fire and firmam
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुहूर्तमरणास्त्वन्ये मानुषा मृगपक्षिणः ।  
+मुहूर्त-मरणास् त्व् अन्ये मानुषा मृगपक्षिणः ।  
 तैर्यग्योन्याश्च ये चान्ये जीवलोकचरास्तथा ॥ ६ ॥
 </details>
 
@@ -309,7 +309,7 @@ O Suyodhana, one should not think in this way, viz., I am strong!--for O bull am
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 मातलेर्दातुकामस्य कन्यां मृगयतो वरम् ॥ ११ ॥
 </details>
 
@@ -334,7 +334,7 @@ O Suyodhana, one should not think in this way, viz., I am strong!--for O bull am
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मतस्त्रैलोक्यराजस्य मातलिर्नाम सारथिः ।  
+मतस् त्रैलोक्य-राजस्य मातलिर्नाम सारथिः ।  
 तस्यैकैव कुले कन्या रूपतो लोकविश्रुता ॥ १२ ॥
 </details>
 
@@ -415,7 +415,7 @@ Knowing that the time for giving her way had come, Matali with his wife became v
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धिक् खल्वलघुशीलानामुच्छ्रितानां यशस्विनाम् ।  
+धिक् खल्व् अलघु-शीलानाम् उच्छ्रितानां यशस्विनाम् ।  
 नराणां मृदुसत्त्वानां कुले कन्याप्ररोहणम् ॥ १५ ॥
 </details>
 

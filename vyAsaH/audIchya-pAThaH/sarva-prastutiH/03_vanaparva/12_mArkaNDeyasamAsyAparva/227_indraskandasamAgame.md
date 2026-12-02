@@ -82,8 +82,8 @@ And the illustrious sovereign of the gods, desirous of victory but believing suc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आदाय वज्रं बलवान् सर्वैर्देवगणैर्वृतः।  
-विजिघांसुर्महासेनमिन्द्रस्तूर्णतरं ययौ ॥ ४ ॥
+आदाय वज्रं बलवान् सर्वैर् देव-गणैर् वृतः।  
+विजिघांसुर् महासेनमिन्द्रस्तूर्णतरं ययौ ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -108,8 +108,8 @@ And with the object of slaying Mahasena, he marched with terrible celestial army
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उग्रं तं च महानादं देवानीकं महाप्रभम्।  
-विचित्रध्वजसंनाहं नानावाहनकार्मुकम् ॥ ५ ॥  
-प्रवराम्बरसंवीतं श्रिया जुष्टमलङ्कृतम् ।  
+विचित्र-ध्वज-संनाहं नानावाहनकार्मुकम् ॥ ५ ॥  
+प्रवराम्बर-संवीतं श्रिया जुष्टमलङ्कृतम् ।  
 विजिघांसुं तमायान्तं कुमारः शक्रमन्वयात् ॥ ६ ॥
 </details>
 
@@ -156,7 +156,7 @@ When Mahasena beheld the gloriously decked Sakra, attired in his best clothes, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्पूज्यमानस्त्रिदशैस्तथैव परमर्षिभिः ।  
+सम्पूज्यमानस् त्रि-दशैस् तथैव परमर्षिभिः ।  
 समीपमथ सम्प्राप्तः कार्तिकेयस्य वासवः ॥ ८ ॥  
 सिंहनादं ततश्चक्रे देवेशः सहितः सुरैः।  
 गुहोऽपि शब्दं तं श्रुत्वा व्यनदत् सागरो यथा ॥ ९ ॥
@@ -224,7 +224,7 @@ And then he shouted out with other gods; and Guha too in response to this, utter
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जिघांसूनुपसम्प्राप्तान् देवान्‌ दृष्ट्वा स पावकिः।  
+जिघांसून् उपसम्प्राप्तान् देवान्‌ दृष्ट्वा स पावकिः।  
 विससर्ज मुखात् क्रुद्धः प्रवृद्धाः पावकार्चिषः ॥ ११ ॥
 </details>
 
@@ -392,7 +392,7 @@ And because he was born on account of the piercing of the thunder-bolt, he was n
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याभयं ददौ स्कन्दः सह सैन्यस्य सत्तमः।  
-ततः प्रहृष्टास्त्रिदशा वादित्राण्यभ्यवादयन् ॥ १८ ॥
+ततः प्रहृष्टास्त्रिदशा वादित्राण्य् अभ्यवादयन् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

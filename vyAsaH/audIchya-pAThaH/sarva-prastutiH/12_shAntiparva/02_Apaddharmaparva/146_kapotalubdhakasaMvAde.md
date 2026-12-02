@@ -23,7 +23,7 @@ title_full = "146 कबूतरके द्वारा अतिथि-स�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स पत्न्या वचनं श्रुत्वा धर्मयुक्तिसमन्वितम्।  
+स पत्न्या वचनं श्रुत्वा धर्म-युक्ति-समन्वितम्।  
 हर्षेण महता युक्तो वाक्यं व्याकुललोचनः ॥ १ ॥
 </details>
 
@@ -151,7 +151,7 @@ Addressing him, he said, 'Thou art welcome today. Tell me, what I shall do for t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरणागतस्य कर्तव्यमातिथ्यं हि प्रयत्नतः।  
-पञ्चयज्ञप्रवृत्तेन गृहस्थेन विशेषतः ॥ ६ ॥
+पञ्चयज्ञ-प्रवृत्तेन गृहस्थेन विशेषतः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -220,7 +220,7 @@ I will accomplish them all.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य तद् वचनं श्रुत्वा शकुनेर्लुब्धकोऽब्रवीत्।  
+तस्य तद् वचनं श्रुत्वा शकुनेर्लुब्धको ऽब्रवीत्।  
 बाधते खलु मे शीतं संत्राणं हि विधीयताम् ॥ ९ ॥
 </details>
 
@@ -291,7 +291,7 @@ Do not set thy heart on grief.' Hearing these words of the bird, the fowler repl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स संदीप्तं महत् कृत्वा तमाह शरणागतम्।  
-प्रतापय सुविश्रब्धः स्वगात्राण्यकुतोभयः ॥ १२ ॥
+प्रतापय सुविश्रब्धः स्व-गात्राण्य् अकुतोभयः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -316,7 +316,7 @@ Thus addressed, the bird gathered together a number of dry leaves on the ground,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तथोक्तस्तथेत्युक्त्वा लुब्धो गात्राण्यतापयत्।  
-अग्निं प्रत्यागतप्राणस्ततः प्राह विहङ्गमम् ॥ १३ ॥
+अग्निं प्रत्यागत-प्राणस्ततः प्राह विहङ्गमम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -429,7 +429,7 @@ I wish thee to give me some food.' Hearing his words the bird said, 'I have no s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुहूर्ताल्लब्धसंज्ञस्तु स पक्षी पक्षिघातिनम्।  
+मुहूर्ताल्लब्ध-संज्ञस् तु स पक्षी पक्षिघातिनम्।  
 उवाच तर्पयिष्ये त्वां मुहूर्तं प्रतिपालय ॥ १९ ॥
 </details>
 
@@ -505,7 +505,7 @@ Soon, however, his mind became clear.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुरुष्वानुग्रहं सौम्य सत्यमेतद् ब्रवीमि ते।  
-निश्चिता खलु मे बुद्धिरतिथिप्रतिपूजने ॥ २२ ॥
+निश्चिता खलु मे बुद्धिर् अतिथि-प्रतिपूजने ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

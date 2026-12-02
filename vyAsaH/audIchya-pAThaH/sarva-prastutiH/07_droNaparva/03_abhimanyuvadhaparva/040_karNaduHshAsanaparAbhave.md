@@ -47,7 +47,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरविक्षतगात्रं तु प्रत्यमित्रमवस्थितम् ।  
+शरविक्षतगात्रं तु प्रत्यमित्रम् अवस्थितम् ।  
 अभिमन्युः स्मयन् धीमान् दुःशासनमथाब्रवीत् ॥ १ ॥
 </details>
 
@@ -85,7 +85,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिष्ट्या पश्यामि संग्रामे मानिनं शूरमागतम्।  
-निष्ठुरं त्यक्तधर्माणमाक्रोशनपरायणम् ॥ २ ॥
+निष्ठुरं त्यक्त-धर्माणम् आक्रोशन-परायणम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -105,7 +105,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत् सभायां त्वया राज्ञो धृतराष्ट्रस्य शृण्वतः।  
-कोपितः परुषैर्वाक्यैर्धर्मराजो युधिष्ठिरः ॥ ३ ॥  
+कोपितः परुषैर् वाक्यैर् धर्म-राजो युधिष्ठिरः ॥ ३ ॥  
 जयोन्मत्तेन भीमश्च बह्वबद्धं प्रभाषितः।  
 अक्षकूटं समाश्रित्य सौबलस्यात्मनो बलम् ॥ ४ ॥  
 तत् त्वयेदमनुप्राप्तं तस्य कोपान्महात्मनः।
@@ -145,7 +145,7 @@ In the assembly (for the Kurus) and in the hearing of king Dhritarashtra, thou h
 
 परवित्तापहारस्य क्रोधस्याप्रशमस्य च ॥ ५ ॥  
 लोभस्य ज्ञाननाशस्य द्रोहस्यात्याहितस्य च।  
-पितॄणां मम राज्यस्य हरणस्योग्रधन्विनाम् ॥ ६ ॥  
+पितॄणां मम राज्यस्य हरण-स्योग्र-धन्विनाम् ॥ ६ ॥  
 तत् त्वयेदमनुप्राप्तं प्रकोपाद् वै महात्मनाम्।
 </details>
 
@@ -268,7 +268,7 @@ Having said these words, that mighty-armed warrior, that slayer of hostile heroe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्योरस्तूर्णमासाद्य जत्रुदेशे विभिद्य तम् ॥ ११ ॥  
+तस्योर् अस्तूर्णम् आसाद्य जत्रुदेशे विभिद्य तम् ॥ ११ ॥  
 जगाम सह पुङ्खेन वल्मीकमिव पन्नगः।  
 अथैनं पञ्चविंशत्या पुनरेव समार्पयत् ॥ १२ ॥
 </details>
@@ -303,7 +303,7 @@ Quickly approaching Duhsasana's bosom, that shaft fell upon his shoulder-joint a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरैरग्निसमस्पर्शैराकर्णसमचोदितैः ।  
+शरैर् अग्नि-समस्पर्शैर् आकर्ण-समचोदितैः ।  
 स गाढविद्धो व्यथितो रथोपस्थ उपाविशत् ॥ १३ ॥  
 दुःशासनो महाराज कश्मलं चाविशन्महत्।
 </details>
@@ -424,9 +424,9 @@ Afflicted thus by the arrows of Subhadra's son and deprived of his senses, Duhsa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्यन्तवैरिणं दृप्तं दृष्ट्वा शत्रुं पराजितम्।  
-धर्ममारुतशक्राणामश्विनोः प्रतिमास्तथा ॥ १८ ॥  
+धर्मम् आरुत-शक्राणाम् अश्विनोः प्रतिमास्तथा ॥ १८ ॥  
 धारयन्तो ध्वजाग्रेषु द्रौपदेया महारथाः।  
-सात्यकिश्चेकितानश्च धृष्टद्युम्नशिखण्डिनौ ॥ १९ ॥  
+सात्यकिश्चेकितानश्च धृष्टद्युम्न-शिखण्डिनौ ॥ १९ ॥  
 केकया धृष्टकेतुश्च मत्स्याः पञ्चालसृञ्जयाः।  
 पाण्डवाश्च मुदा युक्ता युधिष्ठिरपुरोगमाः ॥ २० ॥  
 अभ्यद्रवन्त त्वरिता द्रोणानीकं बिभित्सवः।
@@ -470,7 +470,7 @@ Seeing that implacable and proud foe of theirs thus vanquished, those mighty car
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभवन्महायुद्धं त्वदीयानां परैः सह ॥ २१ ॥  
+ततो ऽभवन् महा-युद्धं त्वदीयानां परैः सह ॥ २१ ॥  
 जयमाकाङ्क्षमाणानां शूराणामनिवर्तिनाम् ।
 </details>
 
@@ -496,7 +496,7 @@ Seeing that implacable and proud foe of theirs thus vanquished, those mighty car
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा तु वर्तमाने वै संग्रामेऽतिभयंकरे ॥ २२ ॥  
+तथा तु वर्तमाने वै संग्रामे ऽतिभयं-करे ॥ २२ ॥  
 दुर्योधनो महाराज राधेयमिदमब्रवीत् ।
 </details>
 
@@ -528,7 +528,7 @@ During the progress of that dreadful encounter, Duryodhana, O monarch, addressin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्य दुःशासनं वीरमभिमन्युवशं गतम् ॥ २३ ॥  
-प्रतपन्तमिवादित्यं निघ्नन्तं शात्रवान् रणे।
+प्रतपन्तम् इवादित्यं निघ्नन्तं शात्रवान् रणे।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -554,7 +554,7 @@ During the progress of that dreadful encounter, Duryodhana, O monarch, addressin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ चैते सुसंरब्धाः सिंहा इव बलोत्कटाः ॥ २४ ॥  
-सौभद्रमुद्यतास्त्रातुमभ्यधावन्त पाण्डवाः ।
+सौभद्रमुद्यतास् त्रातुमभ्यधावन्त पाण्डवाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -584,7 +584,7 @@ The Pandavas also, filled with rage and looking fierce like mighty lions, are ru
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कर्णः शरैस्तीक्ष्णैरभिमन्युं दुरासदम् ॥ २५ ॥  
+ततः कर्णः शरैस् तीक्ष्णैर् अभिमन्युं दुरासदम् ॥ २५ ॥  
 अभ्यवर्षत संक्रुद्धः पुत्रस्य हितकृत् तव।
 </details>
 
@@ -615,7 +615,7 @@ Thus addressed, Karna with rage and desirous of doing good to thy son, rained sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य चानुचरांस्तीक्ष्णैर्विव्याध परमेषुभिः ॥ २६ ॥  
+तस्य चानुचरान्स् तीक्ष्णैर् विव्याध परमेषुभिः ॥ २६ ॥  
 अवज्ञापूर्वकं शूरः सौभद्रस्य रणाजिरे।
 </details>
 
@@ -680,7 +680,7 @@ No car-warrior of thy army succeeded at that time in obstructing the progress to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं तथा नाशकत्‌ कश्चिद् द्रोणाद् वारयितुं रथी ॥ २८ ॥  
-आरुजन्तं रथव्रातान् वज्रहस्तात्मजात्मजम् ।
+आरुजन्तं रथव्रातान् वज्र-हस्तात्मजात्मजम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -706,9 +706,9 @@ No car-warrior of thy army succeeded at that time in obstructing the progress to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कर्णो जयप्रेप्सुर्मानी सर्वधनुष्मताम् ॥ २९ ॥  
-सौभद्रं शतशोऽविध्यदुत्तमास्त्राणि दर्शयन् ।  
+सौभद्रं शतशोऽविध्यद् उत्तमास्त्राणि दर्शयन् ।  
 सोऽस्त्रैरस्त्रविदां श्रेष्ठो रामशिष्यः प्रतापवान् ॥ ३० ॥  
-समरे शत्रुदुर्धर्षमभिमन्युमपीडयत् ।
+समरे शत्रुदुर्धर्षमभिमन्युम् अपीडयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -742,7 +742,7 @@ Then Karna, the most honoured of all bowmen, desirous of obtaining victory, pier
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तथा पीड्यमानस्तु राधेयेनास्त्रवृष्टिभिः ॥ ३१ ॥  
+स तथा पीड्यमानस्तु राधेयेनास्त्र-वृष्टिभिः ॥ ३१ ॥  
 समरेऽमरसंकाशः सौभद्रो न व्यशीर्यत।
 </details>
 
@@ -768,7 +768,7 @@ Then Karna, the most honoured of all bowmen, desirous of obtaining victory, pier
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शिलाशितैस्तीक्ष्णैर्भल्लैरानतपर्वभिः ॥ ३२ ॥  
+ततः शिलाशितैस् तीक्ष्णैर् भल्लैर् आनत-पर्वभिः ॥ ३२ ॥  
 छित्त्वा धनूंषि शूराणामार्जुनिः कर्णमार्दयत्।
 </details>
 
@@ -794,8 +794,8 @@ Then Karna, the most honoured of all bowmen, desirous of obtaining victory, pier
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धनुर्मण्डलनिर्मुक्तैः शरैराशीविषोपमैः ॥ ३३ ॥  
-सच्छत्रध्वजयन्तारं साश्वमाशु स्मयन्निव ।
+धनुर्-मण्डल-निर्मुक्तैः शरैराशीविषोपमैः ॥ ३३ ॥  
+सच्-छत्र-ध्वजयन्तारं साश्वमाशु स्मयन्निव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

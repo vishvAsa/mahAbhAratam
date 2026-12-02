@@ -161,7 +161,7 @@ And when, on the death of my charioteer, I was still lamenting for him with hear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सूते हते तस्मिन् क्षिपतस्तस्य मे शरान्।  
-प्रमत्तमनसो रामः प्राहिणोन्मृत्युसम्मितम् ॥ ६ ॥
+प्रमत्तमनसो रामः प्राहिणोन्मृत्यु-सम्मितम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,7 +349,7 @@ Indeed, borne up by those Brahmanas I had not to touch the ground. Like friends 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रक्ष्यमाणश्च तैर्विप्रैर्नाहं भूमिमुपास्पृशम् ।  
-अन्तरिक्षे धृतो ह्यस्मि तैर्विप्रैर्बान्धवैरिव ॥ १३ ॥
+अन्तरिक्षे धृतो ह्यस्मि तैर्विप्रैर्बान्धवैर् इव ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -582,7 +582,7 @@ Afflicted with that shaft, Rama then, his bow loosened from his grasp, fell down
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उल्काश्च शतशः पेतुः सनिर्घाताः सकम्पनाः।  
-अर्कं च सहसा दीप्तं स्वर्भानुरभिसंवृणोत् ॥ २२ ॥
+अर्कं च सहसा दीप्तं स्वर्भानुर् अभिसंवृणोत् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -642,7 +642,7 @@ Then all on a sudden rising up, Rama approached me once more, O Kaurava, for bat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दीप्तायां दिशि गोमायुर्दारुणं मुहुरुन्नदत्।  
-अनाहता दुन्दुभयो विनेदुर्भृशनिःस्वनाः ॥ २४ ॥
+अनाहता दुन्दुभयो विनेदुर् भृश-निःस्वनाः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -761,7 +761,7 @@ I then took up a shaft, resembling the blazing fire that appears at the end of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो रविर्मन्दमरीचिमण्डलो  
+ततो रविर्मन्द-मरीचि-मण्डलो  
 जगामास्तं पांसुपुञ्जावगूढः ।  
 निशाव्यगाहत् सुखशीतमारुता  
 ततो युद्धं प्रत्यवहारयावः ॥ २९ ॥

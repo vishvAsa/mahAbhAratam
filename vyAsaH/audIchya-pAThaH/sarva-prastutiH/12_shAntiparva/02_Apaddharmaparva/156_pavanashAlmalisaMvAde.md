@@ -24,7 +24,7 @@ title_full = "156 नारदजीकी बात सुनकर वाय�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा तु राजेन्द्र शाल्मलिं ब्रह्मवित्तमः।  
-नारदः पवने सर्वं शाल्मलेर्वाक्यमब्रवीत् ॥ १ ॥
+नारदः पवने सर्वं शाल्मलेर् वाक्यम् अब्रवीत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -375,7 +375,7 @@ I am superior to thee in might. I should not be afraid of thee. They are really 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ निश्चित्य मनसा शाल्मलिर्वातकारितम् ॥ १४ ॥  
-पश्यमानस्तदाऽऽत्मानमसमं मातरिश्वना ।
+पश्यमानस् तदाऽऽत्मानमसमं मातरिश्वना ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

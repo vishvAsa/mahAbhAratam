@@ -62,7 +62,7 @@ OM! HAVING BOWED down unto Narayan, and unto that most exalted of male beings, v
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमप्रतिमसत्त्वौजोबलवीर्यसमन्वितम् ।  
+तम-प्रतिम् असत्त्वौजोबल-वीर्य-समन्वितम् ।  
 हतं देवव्रतं श्रुत्वा पाञ्चाल्येन शिखण्डिना ॥ १ ॥  
 धृतराष्ट्रस्ततो राजा शोकव्याकुललोचनः ।  
 किमचेष्टत विप्रर्षे हते पितरि वीर्यवान् ॥ २ ॥
@@ -158,7 +158,7 @@ O illustrious one, his son (Duryodhana) wished for sovereignty after vanquishing
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निहतं पितरं श्रुत्वा धृतराष्ट्रो जनाधिपः।  
-लेभे न शान्तिं कौरव्यश्चिन्ताशोकपरायणः ॥ ५ ॥
+लेभे न शान्तिं कौरव्यश् चिन्ताशोक-परायणः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -247,7 +247,7 @@ Then, O monarch, Dhritarashtra, the son of Amvika, addressed Sanjaya, who had th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुत्वा भीष्मस्य निधनमप्रहृष्टमना भृशम्।  
+श्रुत्वा भीष्मस्य निधनम् अप्रहृष्ट-मना भृशम्।  
 पुत्राणां जयमाकाङ्‌क्षन् विललापातुरो यथा ॥ ८ ॥
 </details>
 
@@ -300,7 +300,7 @@ _धृतराष्ट्रने पूछा—_ तात! संजय! 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् विनिहते शूरे दुराधर्षे महात्मनि।  
-किं नु स्वित्‌ कुरवोऽकार्षुर्निमग्नाः शोकसागरे ॥ १० ॥
+किं नु स्वित्‌ कुरवोऽकार्षुर् निमग्नाः शोकसागरे ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -370,7 +370,7 @@ Indeed, that swelling and highly efficient host of the high-souled Pandavas, wou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवव्रते तु निहते कुरूणामृषभे तदा।  
-किमकार्षुर्नृपतयस्तन्ममाचक्ष्व संजय ॥ १३ ॥
+किमकार्षुर्नृपतयस् तन्ममाचक्ष्व संजय ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ The Kurus, deprived of Devavrata, were filled with great anxiety, and resembled 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु राजन्नेकमना वचनं ब्रुवतो मम।  
-यत् ते पुत्रास्तदाकार्षुर्हते देवव्रते मृधे ॥ १४ ॥
+यत् ते पुत्रास् तदाकार्षुर्हते देवव्रते मृधे ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -481,7 +481,7 @@ And all hearts turned to him, as the heart of a man in distress turneth to a fri
 क्षत्रधर्मं निशम्य ते ।  
 स्वधर्मं निन्दमानास्ते  
 प्रणिपत्य महात्मने ॥ १६ ॥  
-शयनं कल्पयामासुर्भीष्मायामितकर्मणे ।  
+शयनं कल्पयामासुर् भीष्मायामित-कर्मणे ।  
 सोपधानं नरव्याघ्र शरैः संनतपर्वभिः ॥ १७ ॥
 </details>
 
@@ -517,7 +517,7 @@ And, O Bharata, the kings then cried out saying, Karna! Karna! The son of Radha,
 
 विधाय रक्षां भीष्माय समाभाष्य परस्परम्।  
 अनुमान्य च गाङ्गेयं कृत्वा चापि प्रदक्षिणम् ॥ १८ ॥  
-क्रोधसंरक्तनयनाः समवेत्य परस्परम् ।  
+क्रोध-संरक्त-नयनाः समवेत्य परस्परम् ।  
 पुनर्युद्धाय निर्जग्मुः क्षत्रियाः कालचोदिताः ॥ १९ ॥
 </details>
 
@@ -562,7 +562,7 @@ And, O Bharata, the kings then cried out saying, Karna! Karna! The son of Radha,
 व्यावृत्तेऽर्यम्णि राजेन्द्र पतिते जाह्नवीसुते।  
 अमर्षवशमापन्नाः कालोपहतचेतसः ॥ २१ ॥  
 अनादृत्य वचः पथ्यं गाङ्गेयस्य महात्मनः।  
-निर्ययुर्भरतश्रेष्ठाः शस्त्राण्यादाय सत्वराः ॥ २२ ॥
+निर्ययुर् भरत-श्रेष्ठाः शस्त्राण्यादाय सत्वराः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -702,7 +702,7 @@ And, O Bharata, the kings then cried out saying, Karna! Karna! The son of Radha,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विष्वग्वाताहता रुग्णा नौरिवासीन्महार्णवे ।  
-बलिभिः पाण्डवैर्वीरैर्लब्धलक्षैर्भृशार्दिता ॥ २९ ॥
+बलिभिः पाण्डवैर्वीरैर् लब्ध-लक्षैर् भृशार्दिता ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -968,7 +968,7 @@ If, on the other hand, thou, O Bhishma, slain by the Pandavas, attainest to heav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मः समरविक्रान्तः पाण्डवेयस्य भारत।  
-जघान समरे योधानसंख्येयपराक्रमः ॥ ४२ ॥
+जघान समरे योधान-संख्येय-पराक्रमः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -993,7 +993,7 @@ Bhishma, of great prowess in battle and of immeasurable might, slew, O Bharata, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंस्तु निहते शूरे सत्यसंधे महौजसि।  
-त्वत्सुताः कर्णमस्मार्षुस्तर्तुकामा इव प्लवम् ॥ ४३ ॥
+त्वत्सुताः कर्णम् अस्मार्षुस् तर्तुकामा इव प्लवम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1067,7 +1067,7 @@ Thy warriors and thy sons, together with all the kings, cried out, saying, Karna
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जामदग्न्याभ्यनुज्ञातमस्त्रे दुर्वारपौरुषम् ।  
+जामदग्न्याभ्यनुज्ञातम् अस्त्रे दुर्वारपौरुषम् ।  
 अगमन्नो मनः कर्णं बन्धुमात्ययिकेष्विव ॥ ४६ ॥
 </details>
 
@@ -1134,7 +1134,7 @@ He, indeed, O king, is competent to save us from great dangers, like Govinda alw
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा तु संजयं कर्णं कीर्तयन्तं पुनः पुनः।  
-आशीविषवदुच्छ्‌वस्य धृतराष्ट्रोऽब्रवीदिदम् ॥ ४८ ॥
+आशीविषवदुच्छ्‌वस्य धृतराष्ट्रोऽब्रवीद् इदम् ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

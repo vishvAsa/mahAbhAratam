@@ -315,7 +315,7 @@ And the Muni begat upon her fifty daughters; and all those daughters were of fau
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ताः सर्वास्त्वनवद्याङ्ग्यः कन्याः कमललोचनाः।  
+ताः सर्वास्त्व् अनवद्याङ्ग्यः कन्याः कमललोचनाः।  
 पुत्रिकाः स्थापयामास नष्टपुत्रः प्रजापतिः ॥ १२ ॥
 </details>
 
@@ -368,7 +368,7 @@ And Daksha bestowed, according to the sacred ordinance, ten of his daughters on 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नामतो धर्मपत्न्यस्ताः कीर्त्यमाना निबोध मे।  
-कीर्तिर्लक्ष्मीर्धृतिर्मेधा पुष्टिः श्रद्धा क्रिया तथा ॥ १४ ॥  
+कीर्तिर् लक्ष्मीर् धृतिर् मेधा पुष्टिः श्रद्धा क्रिया तथा ॥ १४ ॥  
 बुद्धिर्लज्जा मतिश्चैव पत्न्यो धर्मस्य ता दश।  
 द्वाराण्येतानि धर्मस्य विहितानि स्वयम्भुवा ॥ १५ ॥
 </details>
@@ -590,7 +590,7 @@ And the son of Aha were Jyotih, Sama, Santa, and also Muni. And the son of Agni 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य शाखो विशाखश्च नैगमेयश्च पृष्ठजः।  
-कृत्तिकाभ्युपपत्तेश्च कार्तिकेय इति स्मृतः ॥ २४ ॥
+कृत्तिकाभ्युपपत्तेश् च कार्तिकेय इति स्मृतः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -728,7 +728,7 @@ And she brought forth the illustrious Viswakarman, the founder of all arts. And 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनुष्याश्चोपजीवन्ति यस्य शिल्पं महात्मनः।  
-पूजयन्ति च यं नित्यं विश्वकर्माणमव्ययम् ॥ ३० ॥
+पूजयन्ति च यं नित्यं विश्व-कर्माणम् अव्ययम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -858,7 +858,7 @@ And the wife of Kama is Rati, of Sama is Prapti; and the wife of Harsha is Nanda
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वाष्ट्री तु सवितुर्भार्या वडवारूपधारिणी।  
-असूयत महाभागा सान्तरिक्षेऽश्विनावुभौ ॥ ३५ ॥  
+असूयत महाभागा सान्तरिक्षे ऽश्विनावुभौ ॥ ३५ ॥  
 द्वादशैवादितेः पुत्राः शक्रमुख्या नराधिप।  
 तेषामवरजो विष्णुर्यत्र लोकाः प्रतिष्ठिताः ॥ ३६ ॥
 </details>
@@ -990,7 +990,7 @@ Garuda the son of Vinata and the mighty Aruna also, and the illustrious Vrihaspa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्विनौ गुह्यकान् विद्धि सर्वौषध्यस्तथा पशून्।  
-एते देवगणा राजन् कीर्तितास्तेऽनुपूर्वशः ॥ ४० ॥
+एते देवगणा राजन् कीर्तितास् ते ऽनुपूर्वशः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1047,7 +1047,7 @@ The twin Aswins, all annual plants, and all inferior animals, are reckoned among
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भृगोः पुत्रः कविर्विद्वाञ्छुक्रः कविसुतो ग्रहः।  
-त्रैलोक्यप्राणयात्रार्थं वर्षावर्षे भयाभये ।  
+त्रैलोक्य-प्राणयात्रार्थं वर्षावर्षे भयाभये ।  
 स्वयम्भुवा नियुक्तः सन् भुवनं परिधावति ॥ ४२ ॥
 </details>
 
@@ -1083,7 +1083,7 @@ The learned Sukra is Bhrigu's son. And the learned Sukra becoming a planet and e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योगाचार्यो महाबुद्धिर्दैत्यानामभवद् गुरुः ।  
+योगाचार्यो महा-बुद्धिर् दैत्यानाम् अभवद् गुरुः ।  
 सुराणां चापि मेधावी ब्रह्मचारी यतव्रतः ॥ ४३ ॥
 </details>
 
@@ -1199,7 +1199,7 @@ And he came out, ripping open the thigh of Arushi.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महातेजा महावीर्यो बाल एव गुणैर्युतः।  
-ऋचीकस्तस्य पुत्रस्तु जमदग्निस्ततोऽभवत् ॥ ४७ ॥
+ऋचीकस्तस्य पुत्रस्तु जमद्-अग्निस्ततो ऽभवत् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1224,7 +1224,7 @@ And Aurva begot Richika. And Richika even in his boyhood became possessed of gre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जमदग्नेस्तु चत्वार आसन् पुत्रा महात्मनः।  
-रामस्तेषां जघन्योऽभूदजघन्यैर्गुणैर्युतः ।  
+रामस्तेषां जघन्यो ऽभूदजघन्यैर् गुणैर् युतः ।  
 सर्वशस्त्रेषु कुशलः क्षत्रियान्तकरो वशी ॥ ४८ ॥
 </details>
 
@@ -1354,7 +1354,7 @@ And the daughter born of Sukra, named Divi, became the eldest wife of Varuna. Of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजानामन्नकामानामन्योन्यपरिभक्षणात् ।  
+प्रजानाम् अन्न-कामानाम् अन्योन्य-परिभक्षणात् ।  
 अधर्मस्तत्र संजातः सर्वभूतविनाशकः ॥ ५३ ॥
 </details>
 
@@ -1409,7 +1409,7 @@ And Adharma hath Niriti for his wife, whence the Rakshasas who are called Nairit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भयो महाभयश्चैव मृत्युर्भूतान्तकस्तथा ।  
+भयो महाभयश्चैव मृत्युर्भूतान्तकस् तथा ।  
 न तस्य भार्या पुत्रो वा कश्चिदस्त्यन्तको हि सः॥५५॥
 </details>
 
@@ -1516,7 +1516,7 @@ And Kaki brought forth the crows; Syeni, the hawks, the cocks and vultures, Dhri
 नव क्रोधवशा नारीः प्रजज्ञे क्रोधसम्भवाः।  
 मृगी च मृगमन्दा च हरी भद्रमना अपि ॥ ६० ॥  
 मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च।  
-सर्वलक्षणसम्पन्ना सुरसा चैव भामिनी ॥ ६१ ॥
+सर्व-लक्षण-सम्पन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1733,7 +1733,7 @@ And she had also another daughter called Suki (the mother of the parrot species)
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(सुरसाजनयत् सर्पाञ्छतमेकशिरोधरान् ।  
+(सुरसाजनयत् सर्पाञ्छतम् एक-शिरो-धरान् ।  
 सुरसाकन्यका जातास्तिस्रः कमललोचनाः ॥  
 वनस्पतीनां वृक्षाणां वीरुधां चैव मातरः।  
 अनला रुहा च द्वे प्रोक्ते वीरुधां चैव ताः स्मृताः॥  

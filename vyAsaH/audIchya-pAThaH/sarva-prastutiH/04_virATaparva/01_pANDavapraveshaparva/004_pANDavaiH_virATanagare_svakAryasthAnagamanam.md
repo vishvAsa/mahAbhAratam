@@ -67,7 +67,7 @@ _युधिष्ठिर बोले—_ विराटके यहाँ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरोहितोऽयमस्माकमग्निहोत्राणि रक्षतु ।  
+पुरोहितो ऽयमस्माकम् अग्नि-होत्राणि रक्षतु ।  
 सूदपौरोगवैः सार्द्धं द्रुपदस्य निवेशने ॥ २ ॥  
 इन्द्रसेनमुखाश्चेमे रथानादाय केवलान् ।  
 यान्तु द्वारवतीं शीघ्रमिति मे वर्तते मतिः ॥ ३ ॥
@@ -168,7 +168,7 @@ And let all of them say,--We do not know where the Pandavas have gone leaving us
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं तेऽन्योन्यमामन्त्र्य कर्माण्युक्त्वा पृथक् पृथक्।  
-धौम्यमामन्त्रयामासुः स च तान् मन्त्रमब्रवीत् ॥ ३ ॥
+धौम्यमामन्त्रयाम् आसुः स च तान् मन्त्रमब्रवीत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -577,7 +577,7 @@ Behaving thus with a sovereign, one doth not come by harm.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि पुत्रं न नप्तारं न भ्रातरमरिंदमाः।  
-समतिक्रान्तमर्यादं पूजयन्ति नराधिपाः ॥ २१ ॥
+समतिक्रान्त-मर्यादं पूजयन्ति नराधिपाः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -606,7 +606,7 @@ Even if an individual attain the highest office, he should, as long as he is not
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्नाच्चोपचरेदेनमग्निवद् देववत् त्विह ।  
+यत्नाच् चोपचरेद् एनम् अग्निवद् देववत् त्विह ।  
 अनृतेनोपचीर्णो हि हन्यादेव न संशयः ॥ २२ ॥
 </details>
 
@@ -839,7 +839,7 @@ A learned man should sit either on the king's right or the left; he should not s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपि ह्येतद् दरिद्राणां व्यलीकस्थानमुत्तमम्।  
+अपि ह्येतद् दरिद्राणां व्यलीक-स्थानम् उत्तमम्।  
 न मृषाभिहितं राज्ञां मनुष्येषु प्रकाशयेत् ॥ ३० ॥
 </details>
 
@@ -1159,7 +1159,7 @@ The favourite courtier who, having lost the royal favour for just reason, does n
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अम्लानोबलवाञ्छूरश्छायेवानुगतः सदा ।  
+अम्लानोबल-वाञ्छूरश्छायेवानुगतः सदा ।  
 सत्यवादी मृदुर्दान्तः स राजवसतिं वसेत् ॥ ४४ ॥
 </details>
 

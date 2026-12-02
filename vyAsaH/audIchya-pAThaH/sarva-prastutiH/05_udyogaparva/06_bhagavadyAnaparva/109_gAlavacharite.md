@@ -84,7 +84,7 @@ It is here that the Pitris of the three worlds have their habitation. And, O Bra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र विश्वे सदा देवाः पितृभिः सार्धमासते।  
-इज्यमानाः स्म लोकेषु सम्प्राप्तास्तुल्यभागताम् ॥ ३ ॥
+इज्यमानाः स्म लोकेषु सम्प्राप्तास् तुल्य-भागताम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -236,7 +236,7 @@ This region, O best of the twice-born, is the goal of the acts of the dead. It i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैर्ऋतानां सहस्राणि बहून्यत्र द्विजर्षभ।  
-सृष्टानि प्रतिकूलानि द्रष्टव्यान्यकृतात्मभिः ॥ ८ ॥
+सृष्टानि प्रतिकूलानि द्रष्ट-व्यान्य-कृतात्मभिः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -261,7 +261,7 @@ Here, O bull among regenerate persons, are many thousands of Malevolent Rakshasa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र मन्दरकुञ्जेषु विप्रर्षिसदनेषु च।  
-गायन्ति गाथा गन्धर्वाश्चित्तबुद्धिहरा द्विज ॥ ९ ॥
+गायन्ति गाथा गन्धर्वाश् चित्त–बुद्धि-हरा द्विज ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -377,7 +377,7 @@ It was here that the illustrious descendant of Pulastya, Ravana, the king of the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र वृत्तेन वृत्रोऽपि शक्रशत्रुत्वमीयिवान्।  
+अत्र वृत्तेन वृत्रोऽपि शक्र-शत्रुत्वमीयिवान्।  
 अत्र सर्वासवः प्राप्ताः पुनर्गच्छन्ति पञ्चधा ॥ १३ ॥
 </details>
 

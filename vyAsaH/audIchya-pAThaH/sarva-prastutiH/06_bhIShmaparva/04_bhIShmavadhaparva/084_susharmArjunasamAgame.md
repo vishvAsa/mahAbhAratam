@@ -24,7 +24,7 @@ title_full = "084 युधिष्ठिरसे राजा श्रुत
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो युधिष्ठिरो राजा मध्यं प्राप्ते दिवाकरे।  
-श्रुतायुषमभिप्रेक्ष्य प्रेषयामास वाजिनः ॥ १ ॥
+श्रुता-युषम् अभिप्रेक्ष्य प्रेषयामास वाजिनः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -54,7 +54,7 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभ्यधावत् ततो राजा श्रुतायुषमरिंदमम्।  
-विनिघ्नन् सायकैस्तीक्ष्णैर्नवभिर्नतपर्वभिः ॥ २ ॥
+विनिघ्नन् सायकैस्तीक्ष्णैर्नवभिर् नत-पर्वभिः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -220,7 +220,7 @@ Thereupon Yudhishthira, the son of Dharma, blazed up with wrath, like the fire t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रुद्धं तु पाण्डवं दृष्ट्‌वा देवगन्धर्वराक्षसाः।  
+क्रुद्धं तु पाण्डवं दृष्ट्‌वा देव-गन्धर्वराक्षसाः।  
 प्रविव्यथुर्महाराज व्याकुलं चाप्यभूज्जगत् ॥ ९ ॥
 </details>
 
@@ -245,7 +245,7 @@ Beholding the son of Pandu excited with rage, the gods, the Gandharvas, and the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वेषां चैव भूतानामिदमासीन्मनोगतम् ।  
+सर्वेषां चैव भूतानाम् इदमासीन् मनोगतम् ।  
 त्रील्ँलोकानद्य संक्रुद्धो नृपोऽयं धक्ष्यतीति वै ॥ १० ॥
 </details>
 
@@ -297,7 +297,7 @@ Indeed, when the son of Pandu was thus excited with wrath, the Rishis and the ce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स च क्रोधसमाविष्टः सृक्किणी परिसंलिहन्।  
-दधारात्मवपुर्घोरं युगान्तादित्यसंनिभम् ॥ १२ ॥
+दधारात्मवपुर्घोरं युगान्ताद् इत्य-संनिभम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -322,7 +322,7 @@ Filled with wrath and frequently licking the corners of his mouth, Yudhishthira 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सैन्यानि सर्वाणि तावकानि विशाम्पते।  
-निराशान्यभवंस्तत्र जीवितं प्रति भारत ॥ १३ ॥
+निराशान्य् अभवन्स् तत्र जीवितं प्रति भारत ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -641,7 +641,7 @@ Thereat, Chekitana excited with rage, once more hurled his mace, desirous of sla
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तामापतन्तीं विमलामश्मगर्भां महागदाम् ।  
-शरैरनेकसाहस्रैर्वारयामास गौतमः ॥ २७ ॥
+शरैर् अनेक-साहस्रैर् वारयामास गौतमः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -697,7 +697,7 @@ Then Chekitana, O Bharata, drawing his sabre from the sheath, rushed with great 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गौतमोऽपि धनुस्त्यक्त्वा प्रगृह्यासिं सुसंयतः।  
-वेगेन महता राजंश्चेकितानमुपाद्रवत् ॥ २९ ॥
+वेगेन महता राजंश् चेकितानम् उपाद्रवत् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -722,7 +722,7 @@ Thereupon Gautama also, throwing away his bow, and taking up a polished sabre, r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावुभौ बलसम्पन्नौ निस्त्रिंशवरधारिणौ ।  
-निस्त्रिंशाभ्यां सुतीक्ष्णाभ्यामन्योन्यं संततक्षतुः ॥ ३० ॥
+निस्त्रिंशाभ्यां सुतीक्ष्णाभ्याम् अन्योन्यं संततक्षतुः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -861,7 +861,7 @@ And so also the brave Sakuni, thy brother-in-law, O monarch, speedily caused Gau
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौमदत्तिरुरःस्थैस्तैर्भृशं बाणैरशोभत ।  
+सौमदत्तिर् उरःस्थैस्तैर्भृशं बाणैरशोभत ।  
 मध्यन्दिने महाराज रश्मिभिस्तपनो यथा ॥ ३६ ॥
 </details>
 
@@ -988,7 +988,7 @@ Chitrasena, and Vikarna, O king, and also Durmarshana,--these car-warriors cased
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्योस्ततस्तैस्तु घोरं युद्धमवर्तत ।  
-शरीरस्य यथा राजन् वातपित्तकफैस्त्रिभिः ॥ ४१ ॥
+शरीरस्य यथा राजन् वात-पित्तकफैस्त्रिभिः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1032,7 +1032,7 @@ Then a fierce battle took place between Abhimanyu and those warriors, like the b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो राज्ञां बहुशतैर्गजाश्वरथयायिभिः ।  
+ततो राज्ञां बहु-शतैर् गजाश्वरथयायिभिः ।  
 संवृतं समरे भीष्मं देवैरपि दुरासदम् ॥ ४३ ॥  
 प्रयान्तं शीघ्रमुद्वीक्ष्य परित्रातुं सुतांस्तव।  
 अभिमन्युं समुद्दिश्य बालमेकं महारथम् ॥ ४४ ॥  

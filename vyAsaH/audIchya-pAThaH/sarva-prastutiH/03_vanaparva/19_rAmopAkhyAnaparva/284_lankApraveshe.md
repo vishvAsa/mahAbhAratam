@@ -111,7 +111,7 @@ And his city, naturally impregnable on account of its strong ramparts and gate-w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कपाटयन्त्रदुर्धर्षा बभूवुः सहुडोपलाः ।  
+कपाट-यन्त्र-दुर्धर्षा बभूवुः सहुडोपलाः ।  
 साशीविषघटायोधाः ससर्जरसपांसवः ॥ ४ ॥
 </details>
 
@@ -141,7 +141,7 @@ And the ramparts, heaped with stones, were made impregnable by means of catapult
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुसलालातनाराचतोमरासिपरश्वधैः ।  
+मुसलालातनाराचतोमरासि-परश्वधैः ।  
 अन्विताश्च शतघ्नीभिः समधूच्छिष्टमुद्‌गराः ॥ ५ ॥
 </details>
 
@@ -235,8 +235,8 @@ And Angada, having reached one of the gates of the city, was made known to the R
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स समासाद्य पौलस्त्यममात्यैरभिसंवृतम् ।  
-रामसंदेशमामन्त्र्य वाग्मी वक्तुं प्रचक्रमे ॥ ९ ॥
+स समासाद्य पौलस् त्यममात्यैर् अभिसंवृतम् ।  
+राम-संदेशम् आमन्त्र्य वाग्मी वक्तुं प्रचक्रमे ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -281,7 +281,7 @@ And Angada, having reached one of the gates of the city, was made known to the R
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अकृतात्मानमासाद्य राजानमनये रतम् ।  
-विनश्यन्त्यनयाविष्टा देशाश्च नगराणि च ॥ ११ ॥
+विनश्यन्त्य् अनयाविष्टा देशाश्च नगराणि च ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -306,7 +306,7 @@ Provinces and towns, in consequence of their connection with sinful kings incapa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वयैकेनापराद्धं मे सीतामाहरता बलात्।  
-वधायानपराद्धानामन्येषां तद् भविष्यति ॥ १२ ॥
+वधायानपराद्धानाम् अन्येषां तद् भविष्यति ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -330,7 +330,7 @@ By the violent abduction of Sita, thou alone hast injured me!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये त्वया बलदर्पाभ्यामविष्टेन वनेचराः।  
+ये त्वया बल-दर्पाभ्यामविष्टेन वनेचराः।  
 ऋषयो हिंसिताः पूर्वं देवाश्चाप्यवमानिताः ॥ १३ ॥  
 राजर्षयश्च निहता रुदत्यश्च हृताः स्त्रियः।  
 तदिदं समनुप्राप्तं फलं तस्यानयस्य ते ॥ १४ ॥
@@ -666,7 +666,7 @@ Rama then attacked Lanka with a hundred thousand crores of monkeys, all possesse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रलम्बबाहूरुकरजङ्घान्तरविलम्बिनाम् ।  
+प्रलम्ब-बाहूरु-कर-जङ्घान्तर-विलम्बिनाम् ।  
 ऋक्षाणां धूम्रवर्णानां तिस्रः कोट्यो व्यवस्थिताः ॥ २६ ॥
 </details>
 
@@ -807,7 +807,7 @@ And the monkey warriors began to pull down pillars made of precious stones and t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राकारस्थाश्च ये केचिन्निशाचरगणास्तथा ।  
+प्राकारस्थाश्च ये केचिन्निशाचर-गणास् तथा ।  
 प्रदुद्रुवुस्ते शतशः कपिभिः समभिद्रुताः ॥ ३२ ॥
 </details>
 
@@ -874,7 +874,7 @@ And attacked thus by the monkeys, those Rakshasas that had been placed on the wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स माषराशिसदृशैर्बभूव क्षणदाचरैः ।  
+स माष-राशि-सदृशैर् बभूव क्षणदाचरैः ।  
 कृतो निर्वानरो भूयः प्राकारो भीमदर्शनैः ॥ ३५ ॥
 </details>
 
@@ -900,7 +900,7 @@ And pouring a perfect shower of arrows and driving the denizens of the forest, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पेतुः शूलविभिन्नाङ्गा बहवो वानरर्षभाः।  
-स्तम्भतोरणभग्नाश्च पेतुस्तत्र निशाचराः ॥ ३६ ॥
+स्तम्भ-तोरण-भग्नाश् च पेतुस्तत्र निशाचराः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

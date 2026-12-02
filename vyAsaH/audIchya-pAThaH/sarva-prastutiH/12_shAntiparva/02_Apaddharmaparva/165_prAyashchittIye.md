@@ -163,7 +163,7 @@ Desirous of excelling one another, they always perform sacrifices, impelled by t
 
 यज्ञश्चेत् प्रतिरुद्धः स्यादंशेनैकेन यज्वनः।  
 ब्राह्मणस्य विशेषेण धार्मिके सति राजनि ॥ ६ ॥  
-यो वैश्यः स्याद् बहुपशुर्हीनक्रतुरसोमपः।  
+यो वैश्यः स्याद् बहु-पशुर् हीन-क्रतुरसोमपः।  
 कुटुम्बात् तस्य तद् वित्तं यज्ञार्थं पार्थिवो हरेत् ॥ ७ ॥
 </details>
 
@@ -229,7 +229,7 @@ The Sudra has no competence for performing a sacrifice. The king should, therefo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योऽनाहिताग्निः शतगुरयज्वा च सहस्रगुः।  
-तयोरपि कुटुम्बाभ्यामाहरेदविचारयन् ॥ ९ ॥
+तयोरपि कुटुम्बाभ्यामाहरेद-विचारयन् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -570,7 +570,7 @@ That Brahmana who, having married a Sudra girl, resides for twelve continuous ye
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैव कन्या न युवतिर्नामन्त्रज्ञो न बालिशः ॥ २१ ॥  
-परिवेष्टाग्निहोत्रस्य भवेन्नासंस्कृतस्तथा ।
+परिवेष्टा-ग्निहोत्रस्य भवेन्नासंस्कृतस् तथा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -632,7 +632,7 @@ A falsehood spoken in jest is not sinful; nor one that is spoken to a woman.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राजापत्यमदत्त्वाश्वमग्न्याधेयस्य दक्षिणाम् ।  
+प्राजापत्यम् अदत्त्वाश्वमग्न्याधेयस्य दक्षिणाम् ।  
 अनाहिताग्निरिति स प्रोच्यते धर्मदर्शिभिः ॥ २३ ॥
 </details>
 
@@ -655,7 +655,7 @@ A falsehood spoken in jest is not sinful; nor one that is spoken to a woman.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुण्यानि यानि कुर्वीत श्रद्दधानो जितेन्द्रियः।  
-अनाप्तदक्षिणैर्यज्ञैर्न यजेत कथञ्चन ॥ २४ ॥
+अनाप्त-दक्षिणैर्यज्ञैर् न यजेत कथञ्चन ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -680,7 +680,7 @@ O king, nor one that is spoken on an occasion of marriage; nor one spoken for be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रजाः पशूंश्च स्वर्गं च हन्ति यज्ञो ह्यदक्षिणः।  
-इन्द्रियाणि यशः कीर्तिमायुश्चाप्यवकृन्तति ॥ २५ ॥
+इन्द्रियाणि यशः कीर्तिम् आयुश्चाप्यवकृन्तति ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -755,7 +755,7 @@ These five kinds of falsehood in speech, it has been said, are not sinful.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभार्यां शयने बिभ्रच्छूद्रं वृद्धं च वै द्विजः।  
-अब्राह्मणं मन्यमानस्तृणेष्वासीत पृष्ठतः ।  
+अब्राह्मणं मन्यमान-स्तृणेष्वासीत पृष्ठतः ।  
 तथा संशुध्यते राजन् शृणु चात्र वचो मम ॥ २८ ॥
 </details>
 
@@ -818,7 +818,7 @@ One may acquire useful knowledge from even a person of low pursuits, with devoti
 न नर्मयुक्तमनृतं हिनस्ति  
 न स्त्रीषु राजन् न विवाहकाले।  
 न गुर्वर्थं नात्मनो जीवितार्थे  
-पञ्चानृतान्याहुरपातकानि ॥ ३० ॥
+पञ्चानृतान्याहुर-पातकानि ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -845,7 +845,7 @@ One may take up gold, without any scruple, from even an unclean place.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रद्दधानः शुभां विद्यां हीनादपि समाप्नुयात्।  
-सुवर्णमपि चामेध्यादाददीताविचारयन् ॥ ३१ ॥
+सुवर्णमपि चामेध्याद् आददीता-विचारयन् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -890,7 +890,7 @@ A woman that is the ornament of her sex may be taken (for wife) from even a vile
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गोब्राह्मणहितार्थं च वर्णानां संकरेषु च।  
-वैश्यो गृह्णीत शस्त्राणि परित्राणार्थमात्मनः ॥ ३३ ॥
+वैश्यो गृह्णीत शस्त्राणि परित्राणार्थम् आत्मनः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1166,7 +1166,7 @@ A man that has acted sinfully destroys his sin by acting virtuously afterwards a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्तु दूषयिता तस्याः शेषं प्राप्नोति पाप्मनः।  
-ब्राह्मणानवगर्ह्येह स्पृष्ट्‌वा गुरुतरं भवेत् ॥ ४३ ॥
+ब्राह्मणान् अवगर्ह्येह स्पृष्ट्‌वा गुरुतरं भवेत् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1215,7 +1215,7 @@ A man that has acted sinfully destroys his sin by acting virtuously afterwards a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मान्नैवावगर्ह्येत नैव जातु निपातयेत्।  
+तस्मान् नैवावगर्ह्येत नैव जातु निपातयेत्।  
 शोणितं यावतः पांसून् संगृह्णीयाद् द्विजक्षतात् ॥ ४५ ॥  
 तावतीः स समा राजन् नरके प्रतिपद्यते।
 </details>
@@ -1336,7 +1336,7 @@ One guilty of foeticide becomes cleansed if he dies of wounds received in battle
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवा शिश्नवृषणावादायाञ्जलिना स्वयम् ॥ ५० ॥  
+अथवा शिश्न-वृषणावादायाञ्जलिना स्वयम् ॥ ५० ॥  
 नैर्ऋतीं दिशमास्थाय निपतेत् स त्वजिह्मगः।  
 ब्राह्मणार्थेऽपि वा प्राणान् संत्यजेत्‌ तेन शुद्ध्यति ॥ ५१ ॥
 </details>
@@ -1552,11 +1552,11 @@ For slaying a cat, a chasa, a frog, a crow, a reptile, or a rat, it has been sai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रायश्चित्तान्यथान्यानि प्रवक्ष्याम्यनुपूर्वशः ॥ ५९ ॥  
+प्रायश्चित्तान् यथा-न्यानि प्रवक्ष्याम्य्-अनुपूर्वशः ॥ ५९ ॥  
 अल्पे वाप्यथ शोचेत पृथक् संवत्सरं चरेत्।  
 त्रीणि श्रोत्रियभार्यायां परदारे च द्वे स्मृते ॥ ६० ॥  
 काले चतुर्थे भुञ्जानो ब्रह्मचारी व्रती भवेत्।  
-स्थानासनाभ्यां विहरेत् त्रिरह्नाभ्युपयन्नपः ।  
+स्थानासनाभ्यां विहरेत् त्रिरह्नाभ्युपयन्न् अपः ।  
 एवमेव निराकर्ता यश्चाग्नीनपविध्यति ॥ ६१ ॥
 </details>
 
@@ -1708,7 +1708,7 @@ One who associates with such a person for two years must wander over the earth, 
 पुमांसमुन्नयेत् प्राज्ञः शयने तप्त आयसे।  
 अप्यादधीत दारूणि तत्र दह्येत पापकृत् ॥ ६५ ॥  
 एष दण्डो महाराज स्त्रीणां भर्तृष्वतिक्रमात्।  
-संवत्सराभिशस्तस्य दुष्टस्य द्विगुणो भवेत् ॥ ६६ ॥  
+संवत्सराभिशस् तस्य दुष्टस्य द्विगुणो भवेत् ॥ ६६ ॥  
 द्वे तस्य त्रीणि वर्षाणि चत्वारि सहसेविनि।  
 कुचरः पञ्चवर्षाणि चरेद् भैक्ष्यं मुनिव्रतः ॥ ६७ ॥
 </details>
@@ -1756,7 +1756,7 @@ One associating with a sinner for four years should adopt such a mode of life fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिवित्तिः परिवेत्ता या चैव परिविद्यते।  
-पाणिग्रहास्त्वधर्मेण सर्वे ते पतिताः स्मृताः ॥ ६८ ॥
+पाणिग्रहास्त्व-धर्मेण सर्वे ते पतिताः स्मृताः ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1832,7 +1832,7 @@ All of them should observe the vows prescribed for a person who has neglected hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमानुषीषु गोवर्ज्यमनावृष्टिर्न दुष्यति ।  
+अमानुषीषु गो-वर्ज्यमनावृष्टिर् न दुष्यति ।  
 अधिष्ठात्रवमन्तारं पशूनां पुरुषं विदुः ॥ ७१ ॥
 </details>
 
@@ -1893,7 +1893,7 @@ The younger brother, wedding, should give his wife unto his unmarried elder brot
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवेत्तु मानुषेष्वेवं प्रायश्चित्तमनुत्तमम् ।  
+भवेत्तु मानुषेष्वेवं प्रायश्चित्तम् अनुत्तमम् ।  
 दानं वा दानशक्तेषु सर्वमेतत् प्रकल्पयेत् ॥ ७४ ॥
 </details>
 

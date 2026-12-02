@@ -161,11 +161,11 @@ And there the Brahmana enquired about the virtuous fowler and was answered by so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गोपुराट्टालकवतीं हर्म्यप्राकारशोभनाम् ।  
+गोपुराट्टालकवतीं हर्म्य-प्राकार-शोभनाम् ।  
 प्रविश्य नगरीं रम्यां विमानैर्बहुभिर्युताम् ॥ ७ ॥  
 पण्यैश्च बहुभिर्युक्तां सुविभक्तमहापथाम् ।  
 अश्वै रथैस्तथा नागैर्योधैश्च बहुभिर्युताम् ॥ ८ ॥  
-हृष्टपुष्टजनाकीर्णां नित्योत्सवसमाकुलाम् ।  
+हृष्ट-पुष्ट-जनाकीर्णां नित्योत्सवसमाकुलाम् ।  
 सोऽपश्यद् बहुवृत्तान्तां ब्राह्मणः समतिक्रमन् ॥ ९ ॥
 </details>
 
@@ -199,7 +199,7 @@ And repairing to the place indicated by those regenerate ones, the Brahmana behe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मव्याधमपृच्छच्च स चास्य कथितो द्विजैः।  
+धर्म-व्याधमपृच्छच्च स चास्य कथितो द्विजैः।  
 अपश्यत् तत्र गत्वा तं सूनामध्ये व्यवस्थितम् ॥ १० ॥  
 मार्गमाहिषमांसानि विक्रीणन्तं तपस्विनम् ।  
 आकुलत्वाच्च क्रेतॄणामेकान्ते संस्थितो द्विजः ॥ ११ ॥
@@ -316,7 +316,7 @@ The word that the chaste woman said unto thee, viz., Repair thou to Mithila, are
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा च तस्य तद् वाक्यं स विप्रो भृशविस्मितः।  
-द्वितीयमिदमाश्चर्यमित्यचिन्तयत द्विजिः ॥ १५ ॥
+द्वितीयम् इदम् आश्चर्यम् इत्य-चिन्तयत द्विजिः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,7 +396,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रविश्य च गृहं रम्यमासनेनाभिपूजितः।  
+प्रविश्य च गृहं रम्यम् आसनेनाभिपूजितः।  
 अर्घ्येण च स वै तेन व्याधेन द्विजसत्तमः ॥ १८ ॥
 </details>
 
@@ -512,7 +512,7 @@ And he also gave him water to wash his feet and face. And accepting these, that 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यं वदे नाभ्यसूये यथाशक्ति ददामि च।  
-देवतातिथिभृत्यानामवशिष्टेन वर्तये ॥ २२ ॥
+देवतातिथि-भृत्यानाम् अवशिष्टेन वर्तये ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -566,7 +566,7 @@ O regenerate one, grieve not for me owing to my adhering to the duties that belo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृषिगोरक्ष्यवाणिज्यमिह लोकस्य जीवनम् ।  
+कृषि–गोरक्ष्य-वाणिज्यमिह लोकस्य जीवनम् ।  
 दण्डनीतिस्त्रयी विद्या तेन लोको भवत्युत ॥ २४ ॥
 </details>
 
@@ -891,7 +891,7 @@ So also a person may become virtuous, although he may be slayer of animals by pr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भेरुण्डा वामनाः कुब्जाः स्थूलशीर्षास्तथैव च।  
-क्लीबाश्चान्धाश्च बधिरा जायन्तेऽत्युच्चलोचनाः ॥ ३६ ॥
+क्लीबाश्चान्धाश्च बधिरा जायन्तेऽत्युच्च लोचनाः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -925,7 +925,7 @@ And when all this taketh place the subjects of the kingdom begin to decay. And i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पार्थिवानामधर्मत्वात् प्रजानामभवः सदा ।  
+पार्थिवानाम् अधर्मत्वात् प्रजानामभवः सदा ।  
 स एष राजा जनकः प्रजा धर्मेण पश्यति ॥ ३७ ॥
 </details>
 
@@ -1227,7 +1227,7 @@ The learned man, however, even if he be destitute of beauty, displayeth his lust
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (साधुः सन्नतिमानेव सर्वत्र द्विजसत्तम।)  
-मूढानामवलिप्तानामसारं भावितं भवेत् ।  
+मूढानाम् अवलिप्तानाम् असारं भावितं भवेत् ।  
 दर्शयत्यन्तरात्मा तं दिवा रूपमिवांशुमान् ॥ ४८ ॥
 </details>
 
@@ -1300,7 +1300,7 @@ The learned man, however, even if he be destitute of beauty, displayeth his lust
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अब्रुवन् कस्यचिन्निन्दामात्मपूजामवर्णयन् ।  
+अब्रुवन् कस्यचिन्निन्दाम् आत्म-पूजाम् अवर्णयन् ।  
 न कश्चिद् गुणसम्पन्नः प्रकाशो भुवि दृश्यते ॥ ५० ॥
 </details>
 
@@ -1441,7 +1441,7 @@ For virtue, O Brahmana, driveth off the sin that men commit from ignorance.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पापं कृत्वा हि मन्येत नाहमस्मीति पूरुषः।  
-तं तु देवाः प्रपश्यन्ति स्वस्यैवान्तरपूरुषः ॥ ५४ ॥
+तं तु देवाः प्रपश्यन्ति स्वस्यैवान्तर-पूरुषः ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1460,7 +1460,7 @@ For virtue, O Brahmana, driveth off the sin that men commit from ignorance.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चिकीर्षेदेव कल्याणं श्रद्दधानोऽनसूयकः ।  
+चिकीर्षेदेव कल्याणं श्रद्-दधानो ऽनसूयकः ।  
 वसनस्येव छिद्राणि साधूनां विवृणोति यः ॥ ५५ ॥  
 (अपश्यन्नात्मनो दोषान् स पापः प्रेत्य नश्यति॥)
 </details>
@@ -1741,7 +1741,7 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न तेषां विद्यतेऽवृत्तं यज्ञस्वाध्यायशीलिनाम्।  
+न तेषां विद्यतेऽवृत्तं यज्ञ-स्वाध्याय-शीलिनाम्।  
 आचारपालनं चैव द्वितीयं शिष्टलक्षणम् ॥ ६४ ॥
 </details>
 
@@ -2073,7 +2073,7 @@ Our mental faculties have their proper play when their foundation is laid in tru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यमेव गरीयस्तु शिष्टाचारनिषेवितम् ।  
-आचारश्च सतां धर्मः संतश्चाचारलक्षणाः ॥ ७५ ॥
+आचारश्च सतां धर्मः संतश् चाचार-लक्षणाः ॥ ७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2098,7 +2098,7 @@ Our mental faculties have their proper play when their foundation is laid in tru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो यथाप्रकृतिर्जन्तुः स स्वां प्रकृतिमश्नुते।  
-पापात्मा क्रोधकामादीन् दोषानाप्नोत्यनात्मवान् ॥ ७६ ॥
+पापात्मा क्रोधकामादीन् दोषान् आप्नोत्य् अनात्मवान् ॥ ७६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2147,7 +2147,7 @@ Our mental faculties have their proper play when their foundation is laid in tru
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्रुद्ध्यन्तोऽनसूयन्तो निरहङ्कारमत्सराः ।  
+अक्रुद्ध्य्-अन्तो ऽनसूयन्तो निरहङ्कारमत्सराः ।  
 ऋजवः शमसम्पनाः शिष्टाचारा भवन्ति ते ॥ ७८ ॥
 </details>
 
@@ -2270,7 +2270,7 @@ These men who believe in the existence of the Deity, who are free from false pri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आस्तिका मानहीनाश्च द्विजातिजनपूजकाः ।  
-श्रुतवृत्तोपसम्पन्नाः सन्तः स्वर्गनिवासिनः ॥ ८२ ॥
+श्रुत-वृत्तोपसम्पन्नाः सन्तः स्वर्गनिवासिनः ॥ ८२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2436,7 +2436,7 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 
 दातारः संविभक्तारो दीनानुग्रहकारिणः ॥ ८७ ॥  
 सर्वपूज्याः श्रुतधनास्तथैव च तपस्विनः।  
-सर्वभूतदयावन्तस्ते शिष्टाः शिष्टसम्मताः ॥ ८८ ॥
+सर्व-भूत-दयावन्तस्ते शिष्टाः शिष्टसम्मताः ॥ ८८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2471,7 +2471,7 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दानशिष्टाः सुखाल्ँलोकानाप्नुवन्तीह च श्रियम्।  
+दानशिष्टाः सुखाल्ँलोकान् आप्नुवन्तीह च श्रियम्।  
 पीडया च कलत्रस्य भृत्यानां च समाहिताः ॥ ८९ ॥  
 अतिशक्त्या प्रयच्छन्ति सन्तः सद्भिः समागताः।  
 लोकयात्रां च पश्यन्तो धर्ममात्महितानि च ॥ ९० ॥
@@ -2504,10 +2504,10 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं सन्तो वर्तमानास्त्वेधन्ते शाश्वतीः समाः।  
-अहिंसा सत्यवचनमानृशंस्यमथार्जवम् ॥ ९१ ॥  
+अहिंसा सत्य-वचनम् आनृशंस्यम् अथार्जवम् ॥ ९१ ॥  
 अद्रोहो नाभिमानश्च ह्रीस्तितिक्षा दमः शमः।  
 धीमन्तो धृतिमन्तश्च भूतानामनुकम्पकाः ॥ ९२ ॥  
-अकामद्वेषसंयुक्तास्ते सन्तो लोकसाक्षिणः ।
+अकाम-द्वेष-संयुक्तास् ते सन्तो लोकसाक्षिणः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2581,7 +2581,7 @@ Virtuous men are always kind to all creatures, and well-disposed towards regener
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वत्र च दयावन्तः सन्तः करुणवेदिनः ॥ ९४ ॥  
-गच्छन्तीह सुसंतुष्टा धर्मपन्थानमुत्तमम् ।  
+गच्छन्तीह सुसंतुष्टा धर्म-पन्थानम् उत्तमम् ।  
 शिष्टाचारा महात्मानो येषां धर्मः सुनिश्चितः ॥ ९५ ॥
 </details>
 
@@ -2656,7 +2656,7 @@ Good men having an eye to their own welfare, as also virtue and the ways of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिष्टाचारं निषेवन्ते नित्यं धर्ममनुव्रताः ॥ ९७ ॥  
-प्रज्ञाप्रासादमारुह्य मुच्यन्ते महतो भयात्।  
+प्रज्ञा-प्रासादम् आरुह्य मुच्यन्ते महतो भयात्।  
 प्रेक्षन्तो लोकवृत्तानि विविधानि द्विजोत्तम ॥ ९८ ॥  
 अतिपुण्यानि पापानि तानि द्विजवरोत्तम।
 </details>

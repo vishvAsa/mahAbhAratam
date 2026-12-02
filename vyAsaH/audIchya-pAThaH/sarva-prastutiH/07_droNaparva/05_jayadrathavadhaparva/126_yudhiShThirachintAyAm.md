@@ -711,7 +711,7 @@ I shall, therefore, set Bhima to follow in the wake of Satyaki. Having done this
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमसेनमनुप्राप्य प्राप्तकालमचिन्तयत् ॥ २८ ॥  
+भीमसेनमनुप्राप्य प्राप्त-कालम् अचिन्तयत् ॥ २८ ॥  
 कश्मलं प्राविशद् राजा बहु तत्र समादिशन्।
 </details>
 
@@ -773,7 +773,7 @@ Indeed, overwhelmed with grief, the monarch addressed Bhima.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः सदेवान् सगन्धर्वान् दैत्यांश्चैकरथोऽजयत् ॥ ३० ॥  
+यः सदेवान् सगन्धर्वान् दैत्यांश्चैकरथो ऽजयत् ॥ ३० ॥  
 तस्य लक्ष्म न पश्यामि भीमसेनानुजस्य ते।
 </details>
 
@@ -897,7 +897,7 @@ Tell me what your commands are, O foremost one of Kuru's race!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमब्रवीदश्रुपूर्णः कृष्णसर्प इव श्वसन् ॥ ३४ ॥  
+तमब्रवीदश्रु-पूर्णः कृष्णसर्प इव श्वसन् ॥ ३४ ॥  
 भीमसेनमिदं वाक्यं प्रम्लानवदनो नृपः।
 </details>
 
@@ -966,7 +966,7 @@ Unto Bhimasena then, the king with a sorrowful face and with eyes bathed in tear
 तस्मिन् विनिहते नूनं युध्यतेऽसौ जनार्दनः।  
 यस्य सत्त्ववतो वीर्यं ह्युपजीवन्ति पाण्डवाः ॥ ३७ ॥  
 यं भयेष्वभिगच्छन्ति सहस्राक्षमिवामराः ।  
-स शूरः सैन्धवप्रेप्सुरन्वयाद् भारतीं चमूम् ॥ ३८ ॥
+स शूरः सैन्धव-प्रेप्सुरन्वयाद् भारतीं चमूम् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1012,8 +1012,8 @@ Without doubt, Arjuna having been slain, Janardana is fighting. That hero of gre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यूढोरस्को महाबाहुर्मत्तद्विरदविक्रमः ।  
-चकोरनेत्रस्ताम्रास्यो द्विषतां भयवर्धनः ॥ ४० ॥
+व्यूढोरस्को महा-बाहुर् मत्तद्विरद-विक्रमः ।  
+चकोर-नेत्रस्ताम्रास्यो द्विषतां भयवर्धनः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1113,7 +1113,7 @@ For this am I stupefied with sorrow. Without doubt, he hath been slain, and Kris
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं विद्धि पुरुषव्याघ्रं सात्वतं च महारथम्।  
-स तं महारथं पश्चादनुयातस्तवानुजम् ॥ ४३ ॥
+स तं महारथं पश्चाद् अनुयातस्तवानुजम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1143,7 +1143,7 @@ Know also that the tiger among men, that mighty car-warrior, Satwata is slain.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमपश्यन्महाबाहुमहं विन्दामि कश्मलम् ।  
+तमपश्यन् महा-बाहुमहं विन्दामि कश्मलम् ।  
 पार्थे तस्मिन् हते चैव युध्यते नूनमग्रणीः ॥ ४४ ॥
 </details>
 
@@ -1194,7 +1194,7 @@ Alas!
 वचनं मम धर्मज्ञ भ्राता ज्येष्ठो भवामि ते ॥ ४७ ॥  
 न तेऽर्जुनस्तथा ज्ञेयो ज्ञातव्यः सात्यकिर्यथा।  
 चिकीर्षुर्मत्प्रियं पार्थ स यातः सव्यसाचिनः।  
-पदवीं दुर्गमां घोरामगम्यामकृतात्मभिः ॥ ४८ ॥
+पदवीं दुर्गमां घोराम् अगम्याम् अकृतात्मभिः ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

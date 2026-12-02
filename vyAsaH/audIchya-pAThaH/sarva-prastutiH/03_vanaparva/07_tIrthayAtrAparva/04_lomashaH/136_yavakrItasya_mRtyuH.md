@@ -78,7 +78,7 @@ And O son of Bharata, in that beautiful hermitage, adorned with trees bearing bl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यवक्रीस्तामुवाचेदमुपातिष्ठस्व मामिति ।  
+यवक्रीस् ताम् उवाचेदम् उपातिष्ठस्व मामिति ।  
 निर्लज्जो लज्जया युक्तां कामेन हृतचेतनः ॥ ३ ॥
 </details>
 
@@ -223,7 +223,7 @@ O conqueror of foes, returning to his hermitage, Raivya found his daughter-in-la
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तदा मन्युनाऽऽविष्टस्तपस्वी कोपनो भृशम्।  
+स तदा मन्युनाऽऽविष्टस् तपस्वी कोपनो भृशम्।  
 अवलुच्य जटामेकां जुहावाग्नौ सुसंस्कृते ॥ ९ ॥
 </details>
 
@@ -366,7 +366,7 @@ Then those, two spake unto Raivya, saying, 'What shall we do?'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उच्छिष्टं तु यवक्रीतमपकृष्टकमण्डलुम् ।  
+उच्छिष्टं तु यवक्रीतमपकृष्ट-कमण्डलुम् ।  
 तत उद्यतशूलः स राक्षसः समुपाद्रवत् ॥ १४ ॥
 </details>
 

@@ -218,8 +218,8 @@ It is by conduct that one acquires longevity, and it is by conduct that one acqu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आचारलक्षणो धर्मः संतश्चारित्रलक्षणाः ।  
-साधूनां च यथावृत्तमेतदाचारलक्षणम् ॥ ९ ॥
+आचारलक्षणो धर्मः संतश् चारित्र-लक्षणाः ।  
+साधूनां च यथा-वृत्तम् एतद् आचार-लक्षणम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -268,7 +268,7 @@ Good conduct succeeds in dispelling the inauspiciousness and misery of even one 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये नास्तिका निष्क्रियाश्च गुरुशास्त्राभिलङ्घिनः।  
+ये नास्तिका निष्क्रियाश्च गुरु-शास्त्राभिलङ्घिनः।  
 अधर्मज्ञा दुराचारास्ते भवन्ति गतायुषः ॥ ११ ॥
 </details>
 
@@ -425,7 +425,7 @@ They that are atheists, they that are destitute of all acts, they that are disob
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेवापरां संध्यां समुपासीत वाग्यतः।  
-नेक्षेतादित्यमुद्यन्तं नास्तं यान्तं कदाचन ॥ १७ ॥
+नेक्षेतादित्यम् उद्यन्तं नास्तं यान्तं कदाचन ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -865,7 +865,7 @@ Barbed arrows and Nalikas and broadheaded shafts are capable of being extracted 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हीनांगानतिरिक्तांगान् विद्याहीनान् विगर्हितान् ।  
+हीनांगान् अतिरिक्तांगान् विद्याहीनान् विगर्हितान् ।  
 रूपद्रविणहीनांश्च सत्त्वहीनांश्च नाक्षिपेत् ॥ ३५ ॥
 </details>
 
@@ -1018,8 +1018,8 @@ These are the three things which are regarded as pure and sacred by the deities 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रीणि देवाः पवित्राणि ब्राह्मणानामकल्पयन्।  
-अदृष्टमद्भिर्निर्णिक्तं यच्च वाचा प्रशस्यते ॥ ४० ॥
+त्रीणि देवाः पवित्राणि ब्राह्मणानाम् अकल्पयन्।  
+अदृष्टमद्भिर् निर्णिक्तं यच्च वाचा प्रशस्यते ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1129,7 +1129,7 @@ One should attend every day to one's fire. One should every day give alms.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्जयेद् दन्तकाष्ठानि वर्जनीयानि नित्यशः ॥ ४४ ॥  
-भक्षयेच्छास्त्रदृष्टानि पर्वस्वपि विवर्जयेत् ।
+भक्षयेच् छास्त्र-दृष्टानि पर्वस्वपि विवर्जयेत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1515,7 +1515,7 @@ The life-breaths of a young man go upwards when an old and venerable person come
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राङ्‌मुखो नित्यमश्नीयाद् वाग्यतोऽन्नमकुत्सयन् ।  
+प्राङ्‌मुखो नित्यमश्नीयाद् वाग्यतोऽन्नम् अकुत्सयन् ।  
 प्रस्कन्दयेच्च मनसा भुक्त्वा चाग्निमुपस्पृशेत् ॥ ५६ ॥
 </details>
 
@@ -2096,7 +2096,7 @@ One should, never engage in any disputation with one's preceptor. O Yudhishthira
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्यङ्‌मिथ्याप्रवृत्तेऽपि वर्तितव्यं गुराविह ।  
-गुरुनिन्दा दहत्यायुर्मनुष्याणां न संशयः ॥ ८१ ॥
+गुरुनिन्दा दहत्यायुर् मनुष्याणां न संशयः ॥ ८१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2229,7 +2229,7 @@ When making a journey also on a road, one should wear a different piece of cloth
 
 तथा नान्यधृतं धार्यं न चापदशमेव च।  
 अन्यदेव भवेद् वासः शयनीये नरोत्तम ॥ ८६ ॥  
-अन्यद् रथ्यासु देवानामर्चायामन्यदेव हि।
+अन्यद् रथ्यासु देवानाम् अर्चायाम् अन्यद् एव हि।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2980,7 +2980,7 @@ One should never cultivate intimacy with physicians, or with children, or with p
 
 गृहे पारावता धन्याः शुकाश्च सहसारिकाः।  
 गृहेष्वेते न पापाय तथा वै तैलपायिकाः ॥ ११३ ॥  
-(देवता प्रतिमाऽऽदर्शाश्चन्दनाः पुष्पवल्लिकाः ।  
+(देवता प्रतिमाऽऽदर्शाश् चन्दनाः पुष्पवल्लिकाः ।  
 शुद्धं जलं सुवर्णं च रजतं गृहमंगलम्॥)
 </details>
 
@@ -3719,7 +3719,7 @@ One should never seek to injure women. Spouses should always be protected. Malic
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पारदार्यमनायुष्यं नापितोच्छिष्टता तथा ।  
-यत्नतो वै न कर्तव्यमभ्यासश्चैव भारत ॥ १३९ ॥
+यत्नतो वै न कर्तव्यम् अभ्यासश्चैव भारत ॥ १३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3771,7 +3771,7 @@ One should, O king, attend with great care to the Vedas and the science of arms.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणान् पूजयेच्चापि तथा स्नात्वा नराधिप।  
-देवांश्च प्रणमेत् स्नातो गुरूंश्चाप्यभिवादयेत् ॥ १४१ ॥
+देवांश्च प्रणमेत् स्नातो गुरूंश् चाप्यभिवादयेत् ॥ १४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3997,7 +3997,7 @@ By indulging in congress on the sixth day, one happens to have a son.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेन विधिना पत्नीमुपगच्छेत पण्डितः।  
-ज्ञातिसम्बन्धिमित्राणि पूजनीयानि सर्वशः ॥ १५१ ॥
+ज्ञाति-सम्बन्धि-मित्राणि पूजनीयानि सर्वशः ॥ १५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4027,7 +4027,7 @@ The man of wisdom should in the matter of congress, attend to this rule (about o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यष्टव्यं च यथाशक्ति यज्ञैर्विविधदक्षिणैः।  
+यष्टव्यं च यथाशक्ति यज्ञैर् विविध-दक्षिणैः।  
 अत ऊर्ध्वमरण्यं च सेवितव्यं नराधिप ॥ १५२ ॥
 </details>
 
@@ -4053,7 +4053,7 @@ One should, according to the best of one's power, adore the deities in sacrifice
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष ते लक्षणोद्‌देश आयुष्याणां प्रकीर्तितः।  
-शेषस्त्रैविद्यवृद्धेभ्यः प्रत्याहार्यो युधिष्ठिर ॥ १५३ ॥
+शेषस् त्रै-विद्य-वृद्धेभ्यः प्रत्याहार्यो युधिष्ठिर ॥ १५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

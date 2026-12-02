@@ -24,7 +24,7 @@ title_full = "087 धौम्यद्वारा पूर्वदिशा�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान्‌ सर्वानुत्सुकान्‌ दृष्ट्वा पाण्डवान्‌ दीनचेतसः।  
-आश्वासयंस्तथा धौम्यो बृहस्पतिसमोऽब्रवीत् ॥ १ ॥  
+आश्वासयंस्तथा धौम्यो बृहस्पति-समो ऽब्रवीत् ॥ १ ॥  
 ब्राह्मणानुमतान् पुण्यानाश्रमान् भरतर्षभ ।  
 दिशस्तीर्थानि शैलांश्च शृणु मे वदतोऽनघ ॥ २ ॥
 </details>
@@ -289,7 +289,7 @@ There, O monarch, is a great river, and spot called Gayasira. In Gayasira is a b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्र दत्तं पितृभ्योऽन्नमक्षय्यं भवति प्रभो।  
+यत्र दत्तं पितृभ्यो ऽन्नमक्षय्यं भवति प्रभो।  
 सा च पुण्यजला तत्र फल्गुर्नाम महानदी ॥ १२ ॥  
 बहुमूलफला चापि कौशिकी भरतर्षभ।  
 विश्वामित्रोऽध्यगाद् यत्र ब्राह्मणत्वं तपोधनः ॥ १३ ॥
@@ -327,7 +327,7 @@ The great river that floweth by the place is known by the name of Phalgu, and it
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गङ्गा यत्र नदी पुण्या यस्यास्तीरे भगीरथः।  
-अयजत् तत्र बहुभिः क्रतुभिर्भूरिदक्षिणैः ॥ १४ ॥
+अयजत् तत्र बहुभिः क्रतुभिर् भूरि-दक्षिणैः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -351,7 +351,7 @@ Towards that direction also is the sacred Ganga, on whose banks Bhagiratha celeb
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चालेषु च कौरव्य कथयन्त्युत्पलावनम्।  
+पञ्चालेषु च कौरव्य कथयन्त्य् उत्पलावनम्।  
 विश्वामित्रोऽयजद् यत्र पुत्रेण सह कौशिकः ॥ १५ ॥
 </details>
 
@@ -382,7 +382,7 @@ They say that in the country of Panchala, there is a wood called Utpala, where V
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्रानुवंशं भगवाञ्जामदग्न्यस्तथा जगौ ।  
+यत्रानुवंशं भगवाञ्जामदग्न्यस् तथा जगौ ।  
 विश्वामित्रस्य तां दृष्ट्वा विभूतिमतिमानुषीम् ॥ १६ ॥
 </details>
 
@@ -427,7 +427,7 @@ At Kamyaka, Kusika's son had quaffed the Soma juice with Indra. Then abandoning 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पवित्रमृषिभिर्जुष्टं पुण्यं पावनमुत्तमम् ।  
+पवित्रमृषिभिर् जुष्टं पुण्यं पावनमुत्तमम् ।  
 गङ्गायमुनयोर्वीर संगमं लोकविश्रुतम् ॥ १८ ॥
 </details>
 

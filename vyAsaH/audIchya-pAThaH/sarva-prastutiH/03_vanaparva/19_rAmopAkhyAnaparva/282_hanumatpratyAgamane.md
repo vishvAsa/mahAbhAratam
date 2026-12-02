@@ -54,7 +54,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स दृष्ट्‌वा विमले व्योम्नि निर्मलं शशलक्षणम्।  
-ग्रहनक्षत्रताराभिरनुयातममित्रहा ॥ २ ॥  
+ग्रहन-क्षत्र-ताराभिर् अनुयातममित्रहा ॥ २ ॥  
 कुमुदोत्पलपद्मानां गन्धमादाय वायुना ।  
 महीधरस्थः शीतेन सहसा प्रतिबोधितः ॥ ३ ॥
 </details>
@@ -302,7 +302,7 @@ Thus addressed by his brother, Lakshmana ever attentive to the behests and welfa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किष्किन्धाव्दारमासाद्य प्रविवेशानिवारितः ।  
+किष्किन्धाव्दारम् आसाद्य प्रविवेशानिवारितः ।  
 सक्रोध इति तं मत्वा राजा प्रत्युद्ययौ हरिः॥ १३॥
 </details>
 
@@ -527,7 +527,7 @@ Only five nights are wanting to complete that month, and then thou wilt, with Ra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स रामं सहसुग्रीवो माल्यवत्पृष्ठमास्थितम्।  
+स रामं सहसुग्रीवो माल्यवत् पृष्ठमास्थितम्।  
 अभिगम्योदयं तस्य कार्यस्य प्रत्यवेदयत् ॥ २२ ॥
 </details>
 
@@ -598,7 +598,7 @@ And soon thousands of monkey-chiefs began to return, after having carefully sear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गतास्तु दक्षिणामाशां ये वै वानरपुङ्गवाः।  
-आशावांस्तेषु काकुत्स्थः प्राणानार्तोऽभ्यधारयत् ॥ २५ ॥
+आशावांस्तेषु काकुत्स्थः प्राणानार्तो ऽभ्यधारयत् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -678,7 +678,7 @@ But they that had gone towards the South did not make their appearance And they 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वालिपुत्रोऽङ्गदश्चैव ये चान्ये प्लवगर्षभाः।  
+वालि-पुत्रो ऽङ्गदश्चैव ये चान्ये प्लवगर्षभाः।  
 विचेतुं दक्षिणामाशां राजन् प्रस्थापितास्त्वया ॥ २८ ॥
 </details>
 
@@ -974,7 +974,7 @@ Thus addressed by Rama, the son of Pavana, replied unto him, saying, 'I bring th
 
 प्रविशामो वयं तां तु बहुयोजनमायताम्।  
 सान्धकारां सुविपिनां गहनां कीटसेविताम् ॥ ३९ ॥  
-गत्वा सुमहदध्वानमादित्यस्य प्रभां ततः।  
+गत्वा सुमहद्-अध्वानम् आदित्यस्य प्रभां ततः।  
 दृष्टवन्तः स्म तत्रैव भवनं दिव्यमन्तरा ॥ ४० ॥
 </details>
 
@@ -1119,7 +1119,7 @@ Casting our eyes on the great ocean extending over many hundreds of Yojanas and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रानशनसंकल्पं कृत्वाऽऽसीना वयं तदा।  
+तत्रानशन-संकल्पं कृत्वाऽऽसीना वयं तदा।  
 ततः कथान्ते गृध्रस्य जटायोरभवत् कथा ॥ ४६ ॥
 </details>
 
@@ -1167,7 +1167,7 @@ And coming upon us unawares for devouring us, he said, 'Who are ye that are spea
 सोऽस्मानतर्कयद् भोक्तुमथाभ्येत्य वचोऽब्रवीत् ।  
 भोः क एष मम भ्रातुर्जटायोः कुरुते कथाम् ॥ ४८ ॥  
 सम्पातिर्नाम तस्याहं ज्येष्ठो भ्राता खगाधिपः।  
-अन्योन्यस्पर्धयारूढावावामादित्यसत्पदम् ॥ ४९ ॥
+अन्योन्य-स्पर्धयारूढावावामादित्य-सत्पदम् ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1496,7 +1496,7 @@ Desirous of having a sight of thee, hither have I come travelling through the sk
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वद्दर्शनमभिप्रेप्सुरिह प्राप्तो विहायसा ।  
+त्वद्-दर्शनम् अभिप्रेप्सुरिह प्राप्तो विहायसा ।  
 राजपुत्रौ कुशलिनौ भ्रातरौ रामलक्ष्मणौ ॥ ६३ ॥
 </details>
 
@@ -1572,7 +1572,7 @@ Confide in me, O adorable lady, I am a monkey and not a Rakshasa!'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुहूर्तमिव च ध्यात्वा सीता मां प्रत्युवाच ह ॥ ६६ ॥  
-अवैमि त्वां हनूमन्तमविन्ध्यवचनादहम् ।  
+अवैमि त्वां हनूमन्तम् अविन्ध्य-वचनाद् अहम् ।  
 अविन्ध्यो हि महाबाहो राक्षसो वृद्धसम्मतः ॥ ६७ ॥
 </details>
 
@@ -1654,7 +1654,7 @@ He told me that Sugriva is surrounded by counsellors like thee. Thou mayst depar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षिप्तामिषीकां काकाय चित्रकूटे महागिरौ।  
-भवता पुरुषव्याघ्र प्रत्यभिज्ञानकारणात् ॥ ७० ॥  
+भवता पुरुषव्याघ्र प्रत्यभिज्ञान-कारणात् ॥ ७० ॥  
 (एकाक्षिविकलः काकः सुदुष्टात्मा कृतश्च वै।)
 </details>
 
@@ -1686,7 +1686,7 @@ He told me that Sugriva is surrounded by counsellors like thee. Thou mayst depar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ग्राहयित्वाहमात्मानं ततो दग्ध्वा च तां पुरीम्।  
+ग्राहयित्वाहम् आत्मानं ततो दग्ध्वा च तां पुरीम्।  
 सम्प्राप्त इति तं रामः प्रियवादिनमार्चयत् ॥ ७१ ॥
 </details>
 

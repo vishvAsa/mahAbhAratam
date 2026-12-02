@@ -23,7 +23,7 @@ title_full = "304 प्रकृतिके संसर्गदोषसे 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमप्रतिबुद्धत्वादबुद्धजनसेवनात् ।  
+एवम् अप्रतिबुद्धत्वादबुद्ध-जन-सेवनात् ।  
 सर्गकोटि सहस्राणि पतनान्तानि गच्छति ॥ १ ॥
 </details>
 
@@ -49,7 +49,7 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस त
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धाम्ना धामसहस्राणि मरणान्तानि गच्छति।  
-तिर्यग्योनिमनुष्यत्वे देवलोके तथैव च ॥ २ ॥
+तिर्यग्-योनिमनुष्यत्वे देवलोके तथैव च ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -76,7 +76,7 @@ Invested with Ignorance he regards himself as robed sometimes in white cloth and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चन्द्रमा इव भुतानां पुनस्तत्र सहस्रशः।  
-लीयतेऽप्रतिबुद्धत्वादेवमेष ह्यबुद्धिमान् ॥ ३ ॥
+लीयते ऽप्रतिबुद्धत्वाद् एवम् एष ह्यबुद्धिमान् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -161,7 +161,7 @@ Under the influence of Prakriti the Soul, undergoing modification himself, obser
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षोडशी तु कला सूक्ष्मा स सोम उपधार्यताम्।  
-न तूपयुज्यते देवैर्देवानुपयुनक्ति सा ॥ ६ ॥
+न तूपयुज्यते देवैर् देवानुपयुनक्ति सा ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -214,7 +214,7 @@ Indeed, O monarch, through that Ignorance it is that Jiva imagines he should any
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदेव षोडशकलं देहमव्यक्तसंज्ञकम् ।  
+तदेव षोडशकलं देहम् अव्यक्त-संज्ञकम् ।  
 ममायमिति मन्वानस्तत्रैव परिवर्तते ॥ ८ ॥
 </details>
 
@@ -266,7 +266,7 @@ He who does acts in this way, which are all fraught with good and bad fruits, ha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैवाप्रतिबुद्धोऽपि विज्ञेयो नृपसत्तम ।  
-प्रकृतेस्त्रिगुणायास्तु सेवनात् त्रिगुणो भवेत् ॥ ११ ॥
+प्रकृतेस् त्रि-गुणायास् तु सेवनात् त्रिगुणो भवेत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

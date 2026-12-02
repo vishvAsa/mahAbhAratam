@@ -85,7 +85,7 @@ Deprived of life, O slayer of Madhu, Vikarna lieth in the midst of (slain) eleph
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्य चापग्रहेणैव पाणिः कृतकिणो महान्।  
-कथञ्चिच्छिद्यते गृध्रैरत्तुकामैस्तलत्रवान् ॥ ३ ॥
+कथञ्चिच्छिद्यते गृध्रैर् अत्तु-कामैस् तलत्रवान् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ Deprived of life, O slayer of Madhu, Vikarna lieth in the midst of (slain) eleph
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्य भार्याऽऽमिषप्रेप्सून् गृध्रकाकांस्तपस्विनी ।  
+अस्य भार्याऽऽमिषप्रेप्सून् गृध्रकाकांस् तपस्विनी ।  
 वारयत्यनिशं बाला न च शक्नोति माधव ॥ ४ ॥
 </details>
 
@@ -154,8 +154,8 @@ The youthful and brave and handsome Vikarna, O bull among men, brought up in lux
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णिनालीकनाराचैर्भिन्नमर्माणमाहवे ।  
-अद्यापि न जहात्येनं लक्ष्मीर्भरतसत्तमम् ॥ ६ ॥
+कर्णिनालीक-नाराचैर् भिन्नम् अर्माणम् आहवे ।  
+अद्यापि न जहात्येनं लक्ष्मीर् भरत-सत्तमम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -210,7 +210,7 @@ There, my son Durmukha, that slayer of large band of foes, sleepeth, with face t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यैतद् वदनं कृष्ण श्वापदैरर्धभक्षितम्।  
+तस्यैतद् वदनं कृष्ण श्वापदैर् अर्ध-भक्षितम्।  
 विभात्यभ्यधिकं तात सप्तम्यामिव चन्द्रमाः ॥ ८ ॥
 </details>
 
@@ -356,7 +356,7 @@ Those young ladies, afflicted with grief and uttering piteous cries, are now sit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युवा वृन्दारको नित्यं प्रवरस्त्रीनिषेवितः।  
+युवा वृन्दारको नित्यं प्रवरस् त्री-निषेवितः।  
 विविंशतिरसौ शेते ध्वस्तः पांसुषु माधव ॥ १४ ॥
 </details>
 
@@ -381,7 +381,7 @@ Youthful and handsome, and always waited upon and served by the most beautiful l
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरसंकृत्तवर्माणं वीरं विशसने हतम्।  
+शर-संकृत्त-वर्माणं वीरं विशसने हतम्।  
 परिवार्यासते गृध्राः पश्य कृष्ण विविंशतिम् ॥ १५ ॥
 </details>
 

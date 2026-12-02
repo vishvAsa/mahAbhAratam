@@ -24,8 +24,8 @@ title_full = "047 अभिमन्युका पराक्रम, छः �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा प्रविष्टं तरुणं सौभद्रमपराजितम्।  
-कुलानुरूपं कुर्वाणं संग्रामेष्वपलायिनम् ॥ १ ॥  
-आजानेयैः सुबलिभिर्यान्तमश्वैस्त्रिहायनैः ।  
+कुलानुरूपं कुर्वाणं संग्रामेष्व् अपलायिनम् ॥ १ ॥  
+आजानेयैः सुबलिभिर्यान्तमश्वैस्त्रिहा-यनैः ।  
 प्लवमानमिवाकाशे के शूराः समवारयन् ॥ २ ॥
 </details>
 
@@ -199,8 +199,8 @@ Subhadra's son, however, that slayer of hostile heroes, paralysed by his shafts 
 
 द्रोणं पञ्चाशताविध्यद् विंशत्या च बृहद्बलम्।  
 अशीत्या कृतवर्माणं कृपं षष्ट्या शिलीमुखैः ॥ ८ ॥  
-रुक्मपुङ्खैर्महावेगैराकर्णसमचोदितैः ।  
-अविध्यद् दशभिर्बाणैरश्वत्थामानमार्जुनिः ॥ ९ ॥
+रुक्म-पुङ्खैर् महा-वेगैर् आकर्ण-समचोदितैः ।  
+अविध्यद् दशभिर्बाणैर् अश्वत्थामानम् आर्जुनिः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -302,7 +302,7 @@ The mighty Abhimanyu, then, in the very sight of thy heroic sons, slew the brave
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं द्रौणिः पञ्चविंशत्या क्षुद्रकाणां समार्पयत्।  
-वरं वरममित्राणामारुजन्तमभीतवत् ॥ १३ ॥
+वरं वरम् अमित्राणाम् आरुजन्तम् अभीतवत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -322,7 +322,7 @@ The mighty Abhimanyu, then, in the very sight of thy heroic sons, slew the brave
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु बाणैः शितैस्तूर्णं प्रत्यविध्यत मारिष।  
-पश्यतां धार्तराष्ट्राणामश्वत्थामानमार्जुनिः ॥ १४ ॥
+पश्यतां धार्तराष्ट्राणाम् अश्वत्थामानम् आर्जुनिः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -372,7 +372,7 @@ Endued with great energy, the mighty Abhimanyu then pierced his antagonist with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु द्रौणिं त्रिसप्तत्या हेमपुङ्खैरजिह्मगैः।  
-प्रत्यविध्यन्महातेजा बलवानपकारिणम् ॥ १६ ॥
+प्रत्यविध्यन्महा-तेजा बलवानपकारिणम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -578,7 +578,7 @@ Beholding this, ten thousand illustrious kings broke and fled.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा बृहद्‌बलं हत्वा सौभद्रो व्यचरद् रणे।  
-व्यष्टम्भयन्महेष्वासो योधांस्तव शराम्बुभिः ॥ २४ ॥
+व्यष्टम्भयन्-महेष्वासो योधांस्तव शराम्बुभिः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

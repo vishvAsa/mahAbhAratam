@@ -135,7 +135,7 @@ Tell me, O Sanjaya, why did not Vrisha then engaging Phalguna in single combat, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नूनं बुद्धिविहीनश्चाप्यसहायश्च मे सुतः।  
+नूनं बुद्धि-विहीनश्चाप्यसहायश् च मे सुतः।  
 शत्रुभिर्व्यंसितः पापः कथं नु स जयेदरीन् ॥ ५ ॥
 </details>
 
@@ -289,7 +289,7 @@ Indeed, that dart which was such a mighty weapon and upon which rested his victo
 
 एतच्चिकीर्षितं ज्ञात्वा कर्णस्य मधुसूदनः।  
 नियोजयामास तदा द्वैरथे राक्षसेश्वरम् ॥ ११ ॥  
-घटोत्कचं महावीर्यं महाबुद्धिर्जनार्दनः ।  
+घटोत्कचं महावीर्यं महा-बुद्धिर् जनार्दनः ।  
 अमोघाया विघातार्थं राजन् दुर्मन्त्रिते तव ॥ १२ ॥
 </details>
 
@@ -394,7 +394,7 @@ Indeed, Partha would have been destroyed with his steeds, standard, and car, in 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स विशेषात् त्वमोघायाः कृष्णोऽरक्षत पाण्डवम्।  
-हन्यात् क्षिप्रं हि कौन्तेयं शक्तिर्वृक्षमिवाशनिः ॥ १६ ॥
+हन्यात् क्षिप्रं हि कौन्तेयं शक्तिर् वृक्षमिवाशनिः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -518,7 +518,7 @@ Why, O son of Gavalgana, didst thou too forget this great object, possessed as t
 दुर्योधनस्य शकुनेर्मम दुःशासनस्य च।  
 रात्रौ रात्रौ भवत्येषा नित्यमेव समर्थना ॥ २० ॥  
 श्वः सर्वसैन्यान्युत्सृज्य जहि कर्ण धनंजयम्।  
-प्रेष्यवत् पाण्डुपञ्चालानुपभोक्ष्यामहे ततः ॥ २१ ॥
+प्रेष्यवत् पाण्डुपञ्चालानुपभोक्ष्याम् अहे ततः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -554,7 +554,7 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथवा निहते पार्थे पाण्डवान्यतमं ततः।  
-स्थापयेद् यदि वार्ष्णेयस्तस्मात्कृष्णो हि हन्यताम् ॥ २२ ॥
+स्थापयेद् यदि वार्ष्णेयस् तस्मात् कृष्णो हि हन्यताम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -675,7 +675,7 @@ The Pandavas have Krishna for their refuge, Krishna for their might, Krishna for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि हि स निहतः शयीत भूमौ  
-यदुकुलपाण्डवनन्दनो महात्मा ।  
+यदु-कुल-पाण्डवनन्दनो महात्मा ।  
 ननु तव वसुधा नरेन्द्र सर्वा  
 सगिरिसमुद्रवना वशं व्रजेत ॥ २७ ॥
 </details>
@@ -705,7 +705,7 @@ The Pandavas have Krishna for their refuge, Krishna for their might, Krishna for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा तु बुद्धिः कृताप्येवं जाग्रति त्रिदशेश्वरे।  
-अप्रमेये हृषीकेशे युद्धकालेऽप्यमुह्यत ॥ २८ ॥
+अप्रमेये हृषीकेशे युद्ध-काले-ऽप्यमुह्यत ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -760,7 +760,7 @@ Kesava always protected Arjuna, the son of Kunti. He never placed Arjuna before 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्यांश्चास्मै रथोदारानुपास्थापयदच्युतः ।  
+अन्यांश्चास्मै रथोदारानुपास्थापयद् अच्युतः ।  
 अमोघां तां कथं शक्तिं मोघां कुर्यामिति प्रभो ॥ ३० ॥
 </details>
 
@@ -1061,7 +1061,7 @@ As long as I could not baffle that means of Phalguna's death, I had neither slee
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घटोत्कचे व्यंसितां तु दृष्ट्वा तां शिनिपुङ्गव।  
-मृत्योरास्यान्तरान्मुक्तं पश्याम्यद्य धनंजयम् ॥ ४२ ॥
+मृत्योर् आस्यान्तरान् मुक्तं पश्याम्यद्य धनंजयम् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

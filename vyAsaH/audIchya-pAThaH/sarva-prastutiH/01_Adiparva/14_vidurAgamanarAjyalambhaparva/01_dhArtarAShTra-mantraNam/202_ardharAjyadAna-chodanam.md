@@ -110,7 +110,7 @@ And, O king, the Pandavas are as much near to me as they are to prince Duryodhan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं गते विग्रहं तैर्न रोचे  
-संधाय वीरैर्दीयतामर्धभूमिः ।  
+संधाय वीरैर्दीयतामर्ध-भूमिः ।  
 तेषामपीदं प्रपितामहानां  
 राज्यं पितुश्चैव कुरूत्तमानाम् ॥ ४ ॥
 </details>
@@ -259,7 +259,7 @@ A good name is, indeed, the source of one's strength.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कीर्तिरक्षणमातिष्ठ कीर्तिर्हि परमं बलम्।  
-नष्टकीर्तेर्मनुष्यस्य जीवितं ह्यफलं स्मृतम् ॥ १० ॥
+नष्ट-कीर्तेर् मनुष्यस्य जीवितं ह्यफलं स्मृतम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -283,7 +283,7 @@ It hath been said that one liveth in vain whose reputation hath gone.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यावत्कीर्तिर्मनुष्यस्य न प्रणश्यति कौरव।  
+यावत्-कीर्तिर् मनुष्यस्य न प्रणश्यति कौरव।  
 तावज्जीवति गान्धारे नष्टकीर्तिस्तु नश्यति ॥ ११ ॥
 </details>
 

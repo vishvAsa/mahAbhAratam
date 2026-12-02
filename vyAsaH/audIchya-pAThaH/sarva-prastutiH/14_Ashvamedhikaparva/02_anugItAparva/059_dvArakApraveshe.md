@@ -129,7 +129,7 @@ Passing many lakes and rivers and forests and hills, he at last came upon the de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलंकृतस्तु स गिरिर्नानारूपैर्विचित्रितैः ।  
+अलंकृतस्तु स गिरिर् नाना-रूपैर् विचित्रितैः ।  
 बभौ रत्नमयैः कोशैः संवृतः पुरुषर्षभ ॥ ५ ॥
 </details>
 
@@ -155,7 +155,7 @@ Passing many lakes and rivers and forests and hills, he at last came upon the de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनस्रग्भिरग्र्याभिः सुमनोभिस्तथैव च ।  
+काञ्चन-स्रग्भिर् अग्र्याभिः सुमनोभिस्तथैव च ।  
 वासोभिश्च महाशैलः कल्पवृक्षैस्तथैव च ॥ ६ ॥
 </details>
 
@@ -180,7 +180,7 @@ That high mountain, decked with excellent garlands of gold and gay festoons of f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दीपवृक्षैश्च सौवर्णैरभीक्ष्णमुपशोभितः ।  
+दीपवृक्षैश्च सौवर्णैर् अभीक्ष्णम् उपशोभितः ।  
 गुहानिर्झरदेशेषु दिवाभूतो बभूव ह ॥ ७ ॥
 </details>
 
@@ -230,7 +230,7 @@ By the caves and fountains the light was so great that it seemed to be broad day
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतीव प्रेक्षणीयोऽभून्मेरुर्मुनिगणैरिव ।  
+अतीव प्रेक्षणीयो ऽभून्मेरुर् मुनि-गणैर् इव ।  
 मत्तानां हृष्टरूपाणां स्त्रीणां पुंसां च भारत ॥ ९ ॥  
 गायतां पर्वतेन्द्रस्य दिवस्पृगिव निःस्वनः।
 </details>
@@ -263,8 +263,8 @@ Men and women, excited and filled with delight, O Bharata, sang aloud.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रमत्तमत्तसम्मत्तक्ष्वेडितोत्क्रुष्टसंकुलः ॥ १० ॥  
-तथा किलकिलाशब्दैर्भूधरोऽभून्मनोहरः ।
+प्रमत्त-मत्तसम्मत्तक्ष्वेडितोत्क्रुष्ट-संकुलः ॥ १० ॥  
+तथा किल-किला-शब्दैर्भूधरो ऽभून्मनोहरः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -299,8 +299,8 @@ The swell of music that thus rose from that foremost of mountains seemed to touc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विपणापणवान् रम्यो भक्ष्यभोज्यविहारवान् ॥ ११ ॥  
-वस्त्रमाल्योत्करयुतो वीणावेणुमृदङ्गवान् ।  
+विपणापणवान् रम्यो भक्ष्य–भोज्य-विहारवान् ॥ ११ ॥  
+वस्त्र-माल्योत्कर-युतो वीणावेणुमृदङ्गवान् ।  
 सुरामैरेयमिश्रेण भक्ष्यभोज्येन चैव ह ॥ १२ ॥  
 दीनान्धकृपणादिभ्यो दीयमानेन चानिशम् ।  
 बभौ परमकल्याणो महस्तस्य महागिरेः ॥ १३ ॥
@@ -340,7 +340,7 @@ There were heaps of cloths and garlands, and the music of Vinas and flutes and M
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुण्यावसथवान् वीर पुण्यकृद्भिर्निषेवितः ।  
+पुण्यावसथवान् वीर पुण्य-कृद्भिर् निषेवितः ।  
 विहारो वृष्णिवीराणां महे रैवतकस्य ह ॥ १४ ॥  
 स नगो वेश्मसंकीर्णो देवलोक इवाबभौ।
 </details>
@@ -373,7 +373,7 @@ Food mixed with wines of diverse kinds was stored here and there. Gifts were bei
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदा च कृष्णसांनिध्यमासाद्य भरतर्षभ ॥ १५ ॥  
+तदा च कृष्ण-सांनिध्यम् आसाद्य भरतर्षभ ॥ १५ ॥  
 (स्तुवन्त्यन्तर्हिता देवा गन्धर्वाश्च सहर्षिभिः।
 </details>
 
@@ -409,7 +409,7 @@ At the arrival of Krishna, O chief of Bharata's race, that prince of mountains r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-साधकः सर्वधर्माणामसुराणां विनाशकः ।  
+साधकः सर्व-धर्माणाम् असुराणां विनाशकः ।  
 त्वं स्रष्टा सृज्यमाधारं कारणं धर्मवेदवित्॥  
 त्वया यत् क्रियते देव न जानीमोऽत्र मायया।  
 केवलं त्वाभिजानीमः शरणं परमेश्वरम्॥  
@@ -522,7 +522,7 @@ Satyaki also went to his own quarters with a delighted soul. Govinda entered his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपायान्तं तु वार्ष्णेयं भोजवृष्ण्यन्धकास्तथा ॥ १८ ॥  
+उपायान्तं तु वार्ष्णेयं भोज-वृष्ण्य्-अन्धकास् तथा ॥ १८ ॥  
 अभ्यगच्छन् महात्मानं देवा इव शतक्रतुम्।
 </details>
 

@@ -338,9 +338,9 @@ These (Ritwiks and Sadasyas) that are here engaged in making thy sacrifice, like
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विभावसुश्चित्रभानुर्महात्मा  
+विभावसुश् चित्र-भानुर् महात्मा  
 हिरण्यरेता हुतभुक् कृष्णवर्त्मा ।  
-प्रदक्षिणावर्तशिखः प्रदीप्तो  
+प्रदक्षिणावर्त-शिखः प्रदीप्तो  
 हव्यं तवेदं हुतभुग् वष्टि देवः ॥ १० ॥
 </details>
 
@@ -440,9 +440,9 @@ Like Sakra himself, thunderbolt in hand, thou art, in this world, the protector 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-खट्वाङ्गनाभागदिलीपकल्प  
-ययातिमान्धातृसमप्रभाव ।  
-आदित्यतेजःप्रतिमानतेजा  
+खट्वाङ्गनाभागदिलीप-कल्प  
+ययातिमान् धातृ-समप्रभाव ।  
+आदित्य-तेजः-प्रतिमान-तेजा  
 भीष्मो यथा राजसि सुव्रतस्त्वम् ॥ १३ ॥
 </details>
 
@@ -471,7 +471,7 @@ Thou art like Khatwanga, Nabhaga, and Dilipa. In prowess thou art like Yayati an
 
 वाल्मीकिवत् ते निभृतं स्ववीर्यं  
 वसिष्ठवत् ते नियतश्च कोपः।  
-प्रभुत्वमिन्द्रत्वसमं मतं मे  
+प्रभुत्वम् इन्द्रत्व-समं मतं मे  
 द्युतिश्च नारायणवद् विभाति ॥ १४ ॥
 </details>
 

@@ -170,7 +170,7 @@ Therefore, O Bharata, thou must know that the very ascetics also are addicted to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्मनिष्ठांश्च बुद्ध्येथास्तपोनिष्ठांश्च पार्थिव ।  
+कर्मनिष्ठांश्च बुद्ध्येथास्तपो-निष्ठांश् च पार्थिव ।  
 वैखानसानां कौन्तेय वचनं श्रूयते यथा ॥ ६ ॥
 </details>
 
@@ -200,7 +200,7 @@ The Vaikhanasas, however, are said to preach that he who does not seek for wealt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईहेत धनहेतोर्यस्तस्यानीहा गरीयसी ।  
+ईहेत धन-हेतोर् यस्तस्यानीहा गरीयसी ।  
 भूयान् दोषो हि वर्धेत यस्तं धनमुपाश्रयेत् ॥ ७ ॥
 </details>
 

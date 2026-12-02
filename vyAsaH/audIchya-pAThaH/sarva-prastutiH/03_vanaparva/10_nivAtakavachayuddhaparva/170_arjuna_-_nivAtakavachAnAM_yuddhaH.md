@@ -53,7 +53,7 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आच्छाद्य रथपन्थानमुत्क्रोशन्तो महारथाः ।  
+आच्छाद्य रथ-पन्थानम् उत्क्रोशन्तो महारथाः ।  
 आवृत्य सर्वतस्ते मां शरवर्षैरवाकिरन् ॥ २ ॥  
 ततोऽपरे महावीर्याः शूलपट्टिशपाणयः ।  
 शूलानि च भुशुण्डीश्च मुमुचुर्दानवा मयि ॥ ३ ॥
@@ -91,7 +91,7 @@ And that mighty discharge of darts, with numerous maces and clubs incessantly hu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच्छूलवर्षं सुमहद् गदाशक्तिसमाकुलम् ।  
-अनिशं सृज्यमानं तैरपतन्मद्रथोपरि ॥ ४ ॥  
+अनिशं सृज्यमानं तैरपतन्मद्-रथोपरि ॥ ४ ॥  
 अन्ये मामभ्यधावन्त निवातकवचा युधि।  
 शितशस्त्रायुधा रौद्राः कालरूपाः प्रहारिणः ॥ ५ ॥
 </details>
@@ -127,8 +127,8 @@ And other dreadful and grim-visaged smiters among the Nivata-Kavachas, furnished
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तानहं विविधैर्बाणैर्वेगवद्भिरजिह्मगैः ।  
-गाण्डीवमुक्तैरभ्यघ्नमेकैकं दशभिर्मृधे ॥ ६ ॥
+तानहं विविधैर् बाणैर् वेगवद्भिर् अजिह्मगैः ।  
+गाण्डीव-मुक्तैर् अभ्यघ्नम् एकैकं दशभिर्मृधे ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -309,7 +309,7 @@ And others accoutred in bows, being deprived of life, and having their chariotee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहं मातलेर्वीर्यमपश्यं परमाद्भुतम् ।  
+ततोऽहं मातलेर् वीर्यम् अपश्यं परमाद्भुतम् ।  
 अश्वांस्तथा वेगवतो यदयत्नादधारयत् ॥ १३ ॥
 </details>
 
@@ -329,7 +329,7 @@ And others accoutred in bows, being deprived of life, and having their chariotee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहं लघुभिश्चित्रैरस्त्रैस्तानसुरान् रणे ।  
+ततोऽहं लघुभिश् चित्रैर् अस्त्रैस् तानसुरान् रणे ।  
 चिच्छेद सायुधान् राजन् शतशोऽथ सहस्रशः ॥ १४ ॥  
 एवं मे चरतस्तत्र सर्वयत्नेन शत्रुहन्।  
 प्रीतिमानभवद् वीरो मातलिः शक्रसारथिः ॥ १५ ॥
@@ -363,7 +363,7 @@ Then, covering all sides and directions, all (the Danavas) skilled in striking e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बध्यमानास्ततस्तैस्तु हयैस्तेन रथेन च।  
+बध्यमानास्ततस्तैस् तु हयैस्तेन रथेन च।  
 अगमन् प्रक्षयं केचिन्न्यवर्तन्त तथा परे ॥ १६ ॥
 </details>
 
@@ -389,9 +389,9 @@ Then, covering all sides and directions, all (the Danavas) skilled in striking e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्पर्धमाना इवास्माभिर्निवातकवचा रणे ।  
+स्पर्धमाना इवास्माभिर्निवातक-वचा रणे ।  
 शरवर्षैः शरार्तं मां महद्भिः प्रत्यवारयन् ॥ १७ ॥  
-ततोऽहं लघुभिश्चित्रैर्ब्रह्मास्त्रपरिमन्त्रितैः ।  
+ततोऽहं लघुभिश् चित्रैर् ब्रह्मास्त्र-परिमन्त्रितैः ।  
 व्यधमं सायकैराशु शतशोऽथ सहस्रशः ॥ १८ ॥
 </details>
 
@@ -451,7 +451,7 @@ And oppressed by those steeds and that car, some (of them) met with annihilation
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहमस्त्रमातिष्ठं परमं तिग्मतैजसम् ।  
+ततो ऽहमस्त्रम् आतिष्ठं परमं तिग्मतैजसम् ।  
 दयितं देवराजस्य माधवं नाम भारत ॥ २० ॥
 </details>
 
@@ -482,7 +482,7 @@ Thereupon, with hundreds and thousands of sundry fleet weapons inspired with the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः खड्‌गांस्त्रिशूलांश्च तोमरांश्च सहस्रशः।  
-अस्त्रवीर्येण शतधा तैर्मुक्तानहमच्छिदम् ॥ २१ ॥
+अस्त्रवीर्येण शतधा तैर्मुक्तान् अहम् अच्छिदम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -533,7 +533,7 @@ Thereupon, with hundreds and thousands of sundry fleet weapons inspired with the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गाण्डीवाद्धि तदा संख्ये यथा भ्रमरपङ्क्तयः।  
-निष्पतन्ति महाबाणास्तन्मातलिरपूजयत् ॥ २३ ॥
+निष्पतन्ति महा-बाणास् तन्-मातलिर् अपूजयत् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -588,7 +588,7 @@ And in the field arrows were shot from the Gandiva like unto rows of black-bees;
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वध्यमानास्ततस्ते तु निवातकवचाः पुनः।  
-शरवर्षैर्महद्भिर्मां समन्तात् पर्यवारयन् ॥ २५ ॥
+शर-वर्षैर् महद्भिर्मां समन्तात् पर्यवारयन् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -612,7 +612,7 @@ Then on being struck the Nivata-Kavachas again covered me on all sides with a mi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरवेगान्निहत्याहमस्त्रैरस्त्रविघातिभिः ।  
+शर-वेगान्निहत्याहमस्त्रैर् अस्त्रविघातिभिः ।  
 ज्वलद्भिः परमैः शीघ्रैस्तानविध्यं सहस्रशः ॥ २६ ॥
 </details>
 
@@ -663,7 +663,7 @@ And blood began to flow from their torn frames, even as in the rainy season wate
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्राशनिसमस्पर्शैर्वेगवद्भिरजिह्मगैः ।  
+इन्द्राशनिसम् अस्पर्शैर् वेगवद्भिर् अजिह्मगैः ।  
 मद्‌बाणैर्वध्यमानास्ते समुद्विग्नाः स्म दानवाः ॥ २८ ॥
 </details>
 

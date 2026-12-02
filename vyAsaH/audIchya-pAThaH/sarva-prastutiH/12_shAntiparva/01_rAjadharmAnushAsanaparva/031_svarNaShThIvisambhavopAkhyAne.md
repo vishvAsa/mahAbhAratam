@@ -24,7 +24,7 @@ title_full = "031 सुवर्णष्ठीवीके जन्म, म�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो राजा पाण्डुसुतो नारदं प्रत्यभाषत।  
-भगवञ्छ्रोतुमिच्छामि सुवर्णष्ठीविसम्भवम् ॥ १ ॥
+भगवञ्छ्रोतुमिच्छामि सुवर्णष्ठीवि-सम्भवम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -296,7 +296,7 @@ Hearing these words, Srinjaya replied, 'If ye have been gratified with me, my ob
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रीतौ स्वो नृप सत्कारैर्भवदार्जवसम्भृतैः।  
+प्रीतौ स्वो नृप सत्कारैर् भवदार्जव-सम्भृतैः।  
 आवाभ्यामभ्यनुज्ञातो वरं नृवर चिन्तय ॥ ११ ॥
 </details>
 
@@ -488,7 +488,7 @@ Thy son shall be known by the name of Suvarnashthivin. He shall be possessed of 
 तच्छ्रुत्वा सृंजयो वाक्यं पर्वतस्य महात्मनः।  
 प्रसादयामास तदा नैतदेवं भवेदिति ॥ १८ ॥  
 आयुष्मान् मे भवेत् पुत्रो भवतस्तपसा मुने।  
-न च तं पर्वतः किंचिदुवाचेन्द्रव्यपेक्षया ॥ १९ ॥
+न च तं पर्वतः किंचिद् उवाचेन्द्र-व्यपेक्षया ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -669,7 +669,7 @@ This extraordinary fact, O best of the Kurus, soon became widely known over the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः स्वाभिभवाद् भीतो बृहस्पतिमते स्थितः।  
-कुमारस्यान्तरप्रेक्षी बभूव बलवृत्रहा ॥ २६ ॥
+कुमारस्यान्तर-प्रेक्षी बभूव बलवृत्रहा ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1088,7 +1088,7 @@ In that situation the king thought of me with concentrated attention.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत ईजे महायज्ञैर्बहुभिर्भूरिदक्षिणैः ।  
+तत ईजे महा-यज्ञैर् बहुभिर् भूरि-दक्षिणैः ।  
 तर्पयामास देवांश्च पितॄंश्चैव महाद्युतिः ॥ ४४ ॥
 </details>
 
@@ -1142,7 +1142,7 @@ Knowing that the king was thinking of me I appeared before him.
 स त्वं राजेन्द्र संजातं शोकमेनं निवर्तय।  
 यथा त्वां केशवः प्राह व्यासश्च सुमहातपाः ॥ ४६ ॥  
 पितृपैतामहं राज्यमास्थाय धुरमुद्वह ।  
-इष्ट्वा पुण्यैर्महायज्ञैरिष्टं लोकमवाप्स्यसि ॥ ४७ ॥
+इष्ट्वा पुण्यैर् महा-यज्ञैर् इष्टं लोकमवाप्स्यसि ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

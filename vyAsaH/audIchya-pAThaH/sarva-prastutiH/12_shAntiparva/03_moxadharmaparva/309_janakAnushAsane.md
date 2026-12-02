@@ -144,7 +144,7 @@ _ऋषि बोले—_ राजकुमार! यदि तुम इस
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मः सतां हितः पुंसां धर्मश्चैवाश्रयः सताम्।  
-धर्माल्लोकास्त्रयस्तात प्रवृत्ताः सचराचराः ॥ ६ ॥
+धर्माल्लोकास् त्रयस्तात प्रवृत्ताः सचराचराः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -196,8 +196,8 @@ When Jiva succeeds, O tiger among kings, in attaining to that excellent understa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा ज्ञाने परिचयः कर्तव्यस्तत्फलार्थिना।  
-तथा धर्मे परिचयः कर्तव्यस्तत्फलार्थिना ॥ ८ ॥
+यथा ज्ञाने परिचयः कर्तव्यस् तत्-फलार्थिना।  
+तथा धर्मे परिचयः कर्तव्यस् तत्-फलार्थिना ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -635,7 +635,7 @@ Since thou, O king, hast been freed from that eternal and limitless Ocean of Ign
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु स्वभावसम्पन्नस्तच्छ्रुत्वा मुनिभाषितम्।  
+स तु स्व-भाव-सम्पन्नस्तच्छ्रुत्वा मुनिभाषितम्।  
 विनिवर्त्य मनः कामाद् धर्मे बुद्धिं चकार ह ॥ २५ ॥
 </details>
 

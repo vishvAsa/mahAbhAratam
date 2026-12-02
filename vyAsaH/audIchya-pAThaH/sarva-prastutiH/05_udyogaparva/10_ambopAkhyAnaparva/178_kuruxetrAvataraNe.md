@@ -60,7 +60,7 @@ _भीष्मजी कहते हैं—_ राजन्! अम्ब�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाचा भीष्मश्च शाल्वश्च मम राज्ञि वशानुगौ।  
-भविष्यतोऽनवद्याङ्गि तत् करिष्यामि मा शुचः ॥ ३ ॥
+भविष्यतो ऽनवद्याङ्गि तत् करिष्यामि मा शुचः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -387,7 +387,7 @@ That task which the daughter of Kasi hath in her mind is a grave one, O Brahmana
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि भीष्मो रणश्लाघी न करिष्यति मे वचः।  
-हनिष्याम्येनमुद्रिक्तमिति मे निश्चिता मतिः ॥ १८ ॥
+हनिष्याम्येन मुद्रिक्तम् इति मे निश्चिता मतिः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -462,7 +462,7 @@ Then all those ascetics passing that night there, performed (on the next morning
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते तामुषित्वा तु रजनीं तत्र तापसाः।  
-हुताग्नयो जप्तजप्याः प्रतस्थुर्मज्जिघांसया ॥ २१ ॥
+हुताग्नयो जप्तजप्याः प्रतस्थुर् मज्-जिघांसया ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -512,7 +512,7 @@ And Rama, accompanied by all those devotees of Brahma, then came to Kurukshetra,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न्यविशन्त ततः सर्वे परिगृह्य सरस्वतीम्।  
-तापसास्ते महात्मानो भृगुश्रेष्ठपुरस्कृताः ॥ २३ ॥
+तापसास्ते महात्मानो भृगुश्रेष्ठ-पुरस्-कृताः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -582,7 +582,7 @@ _भीष्मजी कहते हैं—_ तदनन्तर ती�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गां पुरस्कृत्य राजेन्द्र ब्राह्मणैः परिवारितः।  
-ऋत्विग्भिर्देवकल्पैश्च तथैव च पुरोहितैः ॥ २६ ॥
+ऋत्विग्भिर्देव-कल्पैश् च तथैव च पुरोहितैः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -732,7 +732,7 @@ Rejected she hath been by Salwa, because thou, O Bharata, hadst abducted her. Ta
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तं वै विमनसमुदीक्ष्याहमथाब्रुवम् ।  
+ततस्तं वै विमन-समुदीक्ष्याहमथा-ब्रुवम् ।  
 नाहमेनां पुनर्दद्यां ब्रह्मन् भ्रात्रे कथंचन ॥ ३२ ॥
 </details>
 
@@ -784,7 +784,7 @@ O thou of Bhrigu's race, it was to myself that she said, I am Salwa's! And it wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न भयान्नाप्यनुक्रोशान्नार्थलोभान्न काम्यया ।  
+न भयान्नाप्य् अनुक्रोशान्नार्थलोभान्न काम्यया ।  
 क्षात्रं धर्ममहं जह्यामिति मे व्रतमाहितम् ॥ ३४ ॥
 </details>
 
@@ -809,7 +809,7 @@ As regards myself, even this is my firm vow that I cannot abandon Kshatriya prac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ मामब्रवीद् रामः क्रोधपर्याकुलेक्षणः।  
+अथ मामब्रवीद् रामः क्रोध-पर्याकुलेक्षणः।  
 न करिष्यसि चेदेतद् वाक्यं मे नरपुङ्गव ॥ ३५ ॥  
 हनिष्यामि सहामात्यं त्वामद्येति पुनः पुनः।
 </details>
@@ -837,7 +837,7 @@ As regards myself, even this is my firm vow that I cannot abandon Kshatriya prac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संरम्भादब्रवीद् रामः क्रोधपर्याकुलेक्षणः ॥ ३६ ॥  
+संरम्भादब्रवीद् रामः क्रोध-पर्याकुलेक्षणः ॥ ३६ ॥  
 तमहं गीर्भिरिष्टाभिः पुनः पुनररिंदम।  
 अयाचं भृगुशार्दूलं न चैव प्रशशाम सः ॥ ३७ ॥
 </details>
@@ -901,7 +901,7 @@ I also said,--O thou of mighty arms, while I was a child it was thou who instruc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो मामब्रवीद् रामः क्रोधसंरक्तलोचनः।  
+ततो मामब्रवीद् रामः क्रोध-संरक्त-लोचनः।  
 जानीषे मां गुरुं भीष्म गृह्णासीमां न चैव ह॥४०॥  
 सुतां काश्यस्य कौरव्य मत्प्रियार्थं महामते।  
 न हि ते विद्यते शान्तिरन्यथा कुरुनन्दन ॥ ४१ ॥
@@ -1129,7 +1129,7 @@ The renunciation is sanctioned by the ordinance of a preceptor who is filled wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुरुं न हन्यां समरे ब्राह्मणं च विशेषतः।  
-विशेषतस्तपोवृद्धमेवं क्षान्तं मया तव ॥ ५० ॥
+विशेषतस् तपो-वृद्धम् एवं क्षान्तं मया तव ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1245,7 +1245,7 @@ When a person acquainted with the proprieties of time and place and well-versed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्मात् संशयितेऽप्यर्थेऽयथान्यायं प्रवर्तसे ।  
+यस्मात् संशयितेऽप्यर्थे ऽयथान्यायं प्रवर्तसे ।  
 तस्माद् योत्स्यामि सहितस्त्वया राम महाहवे ॥ ५५ ॥
 </details>
 
@@ -1648,7 +1648,7 @@ O thou of Kuru's race, take with thee, O bull of Bharatas' line, thy cars and al
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति ब्रुवाणं तमहं राम परपुरंजयम्।  
-प्रणम्य शिरसा राममेवमस्त्वित्यथाब्रुवम् ॥ ७१ ॥
+प्रणम्य शिरसा रामम् एवमस्त्वित्यथा-ब्रुवम् ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1945,7 +1945,7 @@ And many Brahmanas, O king, and many ascetics having their abodes in the forest,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दिव्यानि माल्यानि प्रादुरासंस्ततस्ततः।  
+ततो दिव्यानि माल्यानि प्रादुरासंस्ततस् ततः।  
 वादित्राणि च दिव्यानि मेघवृन्दानि चैव ह ॥ ८४ ॥
 </details>
 
@@ -2216,7 +2216,7 @@ And she said unto him these words, viz.,--Do not fight Bhishma who is thy discip
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गङ्गा सुतस्नेहाद् भीष्मं पुनरुपागमत्।  
-न चास्याश्चाकरोद् वाक्यं क्रोधपर्याकुलेक्षणः ॥ ९४ ॥
+न चास्याश्चाकरोद् वाक्यं क्रोध-पर्याकुलेक्षणः ॥ ९४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

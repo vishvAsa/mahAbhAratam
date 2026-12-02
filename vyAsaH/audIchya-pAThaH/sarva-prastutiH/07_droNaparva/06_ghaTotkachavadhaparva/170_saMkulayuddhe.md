@@ -78,7 +78,7 @@ Each enraged with the other and each desirous of slaying the other, those two he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नमथायान्तं द्रोणस्यान्तचिकीर्षया ।  
+धृष्टद्युम्नम् अथायान्तं द्रोणस्यान्त-चिकीर्षया ।  
 परिवव्रुर्महाराज पञ्चालाः पाण्डवैः सह ॥ ३ ॥
 </details>
 
@@ -98,7 +98,7 @@ Each enraged with the other and each desirous of slaying the other, those two he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा परिवृतं दृष्ट्वा द्रोणमाचार्यसत्तमम्।  
+तथा परिवृतं दृष्ट्वा द्रोणम् आचार्य-सत्तमम्।  
 पुत्रास्ते सर्वतो यत्ता ररक्षुर्द्रोणमाहवे ॥ ४ ॥
 </details>
 
@@ -215,7 +215,7 @@ Indeed, O king, those two heroes in that encounter, both pierced with arrows, lo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः क्रुद्धो महाराज धृष्टद्युम्नः प्रतापवान्।  
-आददेऽन्यद् धनुःश्रेष्ठं द्रोणस्यान्तचिकीर्षया ॥ ९ ॥
+आददेऽन्यद् धनुःश्रेष्ठं द्रोणस्यान्त-चिकीर्षया ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -310,7 +310,7 @@ Then thy brother-in-law, excited with wrath, and smiling the while, pierced Madr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तु सायकमायान्तमाचार्यस्य रथं प्रति।  
+तं तु सायकम् आयान्तमाचार्यस्य रथं प्रति।  
 कर्णो द्वादशधा राजंश्चिच्छेद कृतहस्तवत् ॥ १३ ॥
 </details>
 
@@ -362,7 +362,7 @@ Deeply pierced by that great bowman, viz., thy brother-in-law, Nakula sat down o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृष्टद्युम्नं ततः कर्णो विव्याध दशभिः शरैः।  
-पञ्चभिर्द्रोणपुत्रस्तु स्वयं द्रोणस्तु सप्तभिः ॥ १५ ॥
+पञ्चभिर् द्रोण-पुत्रस् तु स्वयं द्रोणस्तु सप्तभिः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -387,7 +387,7 @@ Deeply pierced by that great bowman, viz., thy brother-in-law, Nakula sat down o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शल्यश्च दशभिर्बाणैस्त्रिभिर्दुःशासनस्तथा ।  
+शल्यश्च दशभिर्बाणैस्त्रिभिर् दुःशासनस् तथा ।  
 दुर्योधनस्तु विंशत्या शकुनिश्चापि पञ्चभिः ॥ १६ ॥
 </details>
 
@@ -413,7 +413,7 @@ Beholding his proud foe, that mortal enemy of his in that plight, Sakuni uttered
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाञ्चाल्यं त्वरयाविध्यन् सर्व एव महारथाः।  
-स विद्धः सप्तभिर्वीरैर्द्रोणस्यार्थे महाहवे ॥ १७ ॥  
+स विद्धः सप्तभिर् वीरैर् द्रोणस्यार्थे महाहवे ॥ १७ ॥  
 सर्वानसम्भ्रमाद् राजन् प्रत्यविद्ध्यत् त्रिभिस्त्रिभिः।  
 द्रोणं द्रौणिं च कर्णं च विव्याध च तवात्मजम्॥१८॥
 </details>
@@ -465,7 +465,7 @@ Beholding his proud foe, that mortal enemy of his in that plight, Sakuni uttered
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रुमसेनस्तु संक्रुद्धो राजन् विव्याध पत्रिणा।  
-त्रिभिश्चान्यैःशरैस्तूर्णं तिष्ठ तिष्ठेति चाब्रवीत् ॥ २० ॥
+त्रिभिश्चान्यैःशरैस् तूर्णं तिष्ठ तिष्ठेति चाब्रवीत् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -484,7 +484,7 @@ Beholding his proud foe, that mortal enemy of his in that plight, Sakuni uttered
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु तं प्रतिविव्याध त्रिभिस्तीक्ष्णैरजिह्मगैः।  
+स तु तं प्रतिविव्याध त्रिभिस् तीक्ष्णैर् अजिह्मगैः।  
 स्वर्णपुङ्खैः शिलाधौतैः प्राणान्तकरणैर्युधि ॥ २१ ॥
 </details>
 
@@ -504,7 +504,7 @@ Beholding his proud foe, that mortal enemy of his in that plight, Sakuni uttered
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भल्लेनान्येन तु पुनः सुवर्णोज्ज्वलकुण्डलम्।  
+भल्लेनान्येन तु पुनः सुवर्णोज्ज्वल-कुण्डलम्।  
 निचकर्त शिरः कायाद् द्रुमसेनस्य वीर्यवान् ॥ २२ ॥
 </details>
 
@@ -582,7 +582,7 @@ Beholding that brother-in-law of thine laid low and deprived of consciousness, O
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तु तन्ममृषे कर्णो धनुषश्छेदनं तथा।  
-निकर्तनमिवात्युग्रं लाङ्‌गूलस्य महाहरिः ॥ २५ ॥
+निकर्तनम् इवात्युग्रं लाङ्‌गूलस्य महाहरिः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -611,8 +611,8 @@ The Parthas, then, and all their followers, uttered a loud roar.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽन्यद् धनुः समादाय क्रोधरक्तेक्षणःश्वसन्।  
-अभ्यद्रवच्छरौघैस्तं धृष्टद्युम्नं महाबलम् ॥ २६ ॥
+सोऽन्यद् धनुः समादाय क्रोध-रक्तेक्षणःश्वसन्।  
+अभ्य-द्रवच्छरौघैस्तं धृष्टद्युम्नं महाबलम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -659,7 +659,7 @@ The Parthas, then, and all their followers, uttered a loud roar.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 षण्णां योधप्रवीराणां तावकानां पुरस्कृतम्।  
-मृत्योरास्यमनुप्राप्तं धृष्टद्युम्नममंस्महि ॥ २८ ॥
+मृत्योर् आस्यम् अनुप्राप्तं धृष्टद्युम्नम् अमंस्महि ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -705,7 +705,7 @@ The Parthas, then, and all their followers, uttered a loud roar.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमायान्तं महेष्वासं सात्यकिं युद्धदुर्मदम्।  
-राधेयो दशभिर्बाणैः प्रत्यविध्यदजिह्मगैः ॥ ३० ॥
+राधेयो दशभिर्बाणैः प्रत्यविध्यद् अजिह्मगैः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -817,7 +817,7 @@ That chastiser of foes, viz., Sikhandin, then, smiling the while, pierced with n
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विपाठकर्णिनाराचैर्वत्सदन्तैः क्षुरैरपि ।  
+विपाठ-कर्णिनाराचैर्वत्सद्-अन्तैः क्षुरैरपि ।  
 कर्णः शरशतैश्चापि शैनेयं प्रत्यविध्यत ॥ ३५ ॥
 </details>
 
@@ -1189,7 +1189,7 @@ Then commenced a battle once more, between car-warriors, O king, that struck one
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शृणु दुन्दुभिनिर्घोषमर्जुनस्य रथं प्रति ॥ ५१ ॥  
+शृणु दुन्दुभि-निर्घोषम् अर्जुनस्य रथं प्रति ॥ ५१ ॥  
 निशीथे राजशार्दूल स्तनयित्नोरिवाम्बरे ।
 </details>
 
@@ -1493,7 +1493,7 @@ As the sun, encountering the thick gloom, destroys it completely, even so the th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वृतः सहस्रैर्दशभिर्गजानामनिवर्तिनाम् ।  
+वृतः सहस्रैर्दशभिर् गजानाम् अनिवर्तिनाम् ।  
 रथैश्च दशसाहस्रैस्तूर्णं याहि धनंजयम् ॥ ६२ ॥
 </details>
 
@@ -1519,8 +1519,8 @@ As the sun, encountering the thick gloom, destroys it completely, even so the th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुःशासनो दुर्विषहः सुबाहुर्दुष्प्रधर्षणः ।  
-एते त्वामनुयास्यन्ति पत्तिभिर्बहुभिर्वृताः ॥ ६३ ॥
+दुःशासनो दुर्विषहः सुबाहुर् दुष्प्रधर्षणः ।  
+एते त्वामनुयास्यन्ति पत्तिभिर् बहुभिर् वृताः ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

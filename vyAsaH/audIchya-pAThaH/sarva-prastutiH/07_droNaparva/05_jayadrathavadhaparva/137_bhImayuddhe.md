@@ -124,7 +124,7 @@ Breathing hot and long sighs, he, once more, proceeded against the son of Pandu.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किरणैरिव सूर्यस्य महीध्रो भरतर्षभ।  
-कर्णचापच्युतैर्बाणैः प्राच्छाद्यत वृकोदरः ॥ ५ ॥
+कर्ण-चापच्युतैर् बाणैः प्राच्छाद्यत वृकोदरः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -173,7 +173,7 @@ The beautiful shafts, equipped with peacock-feathers, shot from Karna's bow, pen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णचापच्युता बाणाः सम्पतन्तस्ततस्ततः ।  
+कर्णचापच्युता बाणाः सम्प-तन्तस्ततस् ततः ।  
 रुक्मपुङ्खा व्यराजन्त हंसाः श्रेणीकृता इव ॥ ७ ॥
 </details>
 
@@ -198,7 +198,7 @@ Indeed, the arrows, equipped with wings of gold, shot from Karna's bow falling i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चापध्वजोपस्करेभ्यश्छत्रादीषामुखाद् युगात् ।  
+चापध्वजोपस्करेभ्यश् छत्रादीषामुखाद् युगात् ।  
 प्रभवन्तो व्यदृश्यन्त राजन्नाधिरथेः शराः ॥ ८ ॥
 </details>
 
@@ -230,7 +230,7 @@ So numerous were the shafts shot by Adhiratha's son that, these seemed to issue 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 खं पूरयन् महावेगान् खगमान् गृध्रवाससः।  
-सुवर्णविकृतांश्चित्रान् मुमोचाधिरथिः शरान् ॥ ९ ॥
+सुवर्ण-विकृतांश् चित्रान् मुमोचाधिरथिः शरान् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ Indeed, Adhiratha's son shot his sky-ranging shafts of impetuous energy, decked 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमन्तकमिवायस्तमापतन्तं वृकोदरः ।  
+तम् अन्तकमिवायस्तमापतन्तं वृकोदरः ।  
 त्यक्त्वा प्राणानतिक्रम्य विव्याध निशितैः शरैः ॥ १० ॥
 </details>
 
@@ -367,7 +367,7 @@ Indeed, as Pritha's son himself had before been shrouded by the Suta's son, even
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा तु भीमसेनस्य विक्रमं युधि भारत।  
-अभ्यनन्दंस्त्यदीयाश्च सम्प्रहृष्टाश्च चारणाः ॥ १४ ॥
+अभ्यनन्दंस्त्यदीयाश् च सम्प्रहृष्टाश्च चारणाः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -587,7 +587,7 @@ Excited with wrath, those seven great car-warriors began to afflict Bhimasena, O
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निरस्यन्निव देहेभ्यस्तनयानामसूंस्तव ।  
+निरस्यन्निव देहेभ्यस् तनयानाम् असूंस्तव ।  
 भीमसेनो महाराज पूर्ववैरमनुस्मरन् ॥ २५ ॥
 </details>
 
@@ -702,7 +702,7 @@ Pierced in their vital limbs by means of those arrows, they fell down on the ear
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शत्रुंजयः शत्रुसहश्चित्रश्चित्रायुधो दृढः ।  
+शत्रुंजयः शत्रु-सहश्-चित्रश् चित्रायुधो दृढः ।  
 चित्रसेनो विकर्णश्च सप्तैते विनिपातिताः ॥ ३० ॥
 </details>
 
@@ -785,7 +785,7 @@ It is for that, O Vikarna, that thou hast been slain. My vow hath been accomplis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वमागाः समरं वीर क्षात्रधर्ममनुस्मरन्।  
+त्वमागाः समरं वीर क्षात्र-धर्मम् अनुस्मरन्।  
 ततो विनिहतः संख्ये युद्धधर्मो हि निष्ठुरः ॥ ३३ ॥
 </details>
 
@@ -1104,7 +1104,7 @@ Indulging in copious lamentations, Viduara failed to persuade thee towards peace
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वया वृद्धेन धीरेण कार्यतत्त्वार्थदर्शिना।  
+त्वया वृद्धेन धीरेण कार्य-तत्त्वार्थ-दर्शिना।  
 न कृतं सुहृदां वाक्यं दैवमत्र परायणम् ॥ ४९ ॥
 </details>
 
@@ -1174,7 +1174,7 @@ O monarch, Vikarna hath fallen, and Chitrasena also of great prowess.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यानन्यान् ददृशे भीमश्चक्षुर्विषयमागतान् ।  
+यानन्यान् ददृशे भीमश्चक्षुर्-विषयमागतान् ।  
 पुत्रांस्तव महाराज त्वरया तान् जघान ह ॥ ५२ ॥
 </details>
 

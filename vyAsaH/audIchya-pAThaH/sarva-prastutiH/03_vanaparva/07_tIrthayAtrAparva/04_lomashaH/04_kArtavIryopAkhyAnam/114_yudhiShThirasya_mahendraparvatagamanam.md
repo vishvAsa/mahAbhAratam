@@ -207,7 +207,7 @@ And at the very spot it was that the god Rudra, O king of kings, seized the sacr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हृते पशौ तदा देवास्तमूचुर्भरतर्षभ।  
+हृते पशौ तदा देवास् तम् ऊचुर् भरतर्षभ।  
 मा परस्वमभिद्रोग्धा मा धर्मान् सकलान् वशीः ॥ ८ ॥
 </details>
 
@@ -237,7 +237,7 @@ O chief of the descendants of Bharata, then when the beast was carried away by S
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कल्याणरूपाभिर्वाग्भिस्ते रुद्रमस्तुवन् ।  
+ततः कल्याण-रूपाभिर्वाग्भिस्ते रुद्रमस्तुवन् ।  
 इष्ट्या चैनं तर्पयित्वा मानयांचक्रिरे तदा ॥ ९ ॥
 </details>
 
@@ -288,7 +288,7 @@ Thereupon what happened to Rudra, learn from me, O Yudhishthira!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयातयामं सर्वेभ्यो भागेभ्यो भागमुत्तमम्।  
-देवाः संकल्पयामासुर्भयाद् रुद्रस्य शाश्वतम् ॥ ११ ॥
+देवाः संकल्पयामासुर् भयाद् रुद्रस्य शाश्वतम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -354,7 +354,7 @@ Whosoever performs his ablutions at this spot, while reciting this ancient story
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वैतरणीं सर्वे पाण्डवा द्रौपदी तथा।  
-अवतीर्य महाभागास्तर्पयांचक्रिरे पितॄन् ॥ १३ ॥
+अवतीर्य महा-भागास् तर्पयांचक्रिरे पितॄन् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -633,7 +633,7 @@ And she uprose again from within the waters, and showed herself in the form of a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं च ते स्वस्त्ययनं प्रयोक्ष्ये  
-यथा त्वमेनामधिरोहसेऽद्य ।  
+यथा त्वम् एनामधिरोहसे ऽद्य ।  
 स्पृष्टा हि मर्त्येन ततः समुद्र-  
 मेषा वेदी प्रविशत्याजमीढ ॥ २५ ॥
 </details>

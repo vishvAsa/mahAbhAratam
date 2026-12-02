@@ -146,7 +146,7 @@ Raising his eyes then, and as if consuming, from wrath, the world with the celes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा तु पाण्डवः शूरः खाण्डवेऽग्निमतर्पयत्।  
+यदा तु पाण्डवः शूरः खाण्डवे ऽग्निम् अतर्पयत्।  
 पराजित्य रणे शक्रं पर्याप्तं तन्निदर्शनम् ॥ ६ ॥
 </details>
 
@@ -360,7 +360,7 @@ The son of Pritha defeated in battle the Nivatakavachas who were incapable of de
 
 को हि शक्तो रणे जेतुं पाण्डवं रभसं तदा।  
 यस्य गोप्ता जगद्‌गोप्ता शङ्खचक्रगदाधरः ॥ १४ ॥  
-वासुदेवोऽनन्तशक्तिः सृष्टिसंहारकारकः ।  
+वासुदेवो ऽनन्त-शक्तिः सृष्टिसंहारकारकः ।  
 सर्वेश्वरो देवदेवः परमात्मा सनातनः ॥ १५ ॥
 </details>
 
@@ -387,7 +387,7 @@ Vasudeva is possessed of infinite power, and is the Destroyer of the Universe.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उक्तोऽसि बहुशो राजन् नारदाद्यैर्महर्षिभिः।  
+उक्तोऽसि बहुशो राजन् नारदाद्यैर् महर्षिभिः।  
 त्वं तु मोहान्न जानीषे वाच्यावाच्यं सुयोधन ॥ १६ ॥
 </details>
 
@@ -685,7 +685,7 @@ And when the night dawned, rising up, the king, ordered all the royal warriors, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनस्य तच्छ्रुत्वा रात्रौ विलपितं बहु।  
-मन्यमानः स तं राजन् प्रत्यादेशमिवात्मनः ॥ २८ ॥
+मन्यमानः स तं राजन् प्रत्यादेशम् इवात्मनः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1090,7 +1090,7 @@ And thy sons also, taking up their position around Bhishma, proceeded to battle.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते रथैः सुसम्प्रयुक्तैर्दन्तिभिश्च महारथाः।  
+ते रथैः सुसम्प्रयुक्तैर् दन्तिभिश् च महारथाः।  
 परिवार्य रणे भीष्मं दंशिताः समवस्थिताः ॥ ४५ ॥
 </details>
 
@@ -1146,10 +1146,10 @@ And all of them took up their positions for protecting that mighty car-warrior l
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दुर्योधनो राजा पुनर्भ्रातरमब्रवीत्।  
-सव्यं चक्रं युधामन्युरुत्तमौजाश्च दक्षिणम् ॥ ४७ ॥  
-गोप्तारावर्जुनस्यैतावर्जुनोऽपि शिखण्डिनः ।  
-रक्ष्यमाणः स पार्थेन तथास्माभिर्विवर्जितः ॥ ४८ ॥  
+ततो दुर्योधनो राजा पुनर्-भ्रातरम् अब्रवीत्।  
+सव्यं चक्रं युधामन्युर् उत्तमौजाश्च दक्षिणम् ॥ ४७ ॥  
+गोप्तारावर्जुनस्यैतावर्जुनो ऽपि शिखण्डिनः ।  
+रक्ष्यमाणः स पार्थेन तथास्माभिर् विवर्जितः ॥ ४८ ॥  
 यथा भीष्मं न नो हन्याद् दुःशासन तथा कुरु।
 </details>
 

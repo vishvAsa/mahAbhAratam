@@ -69,7 +69,7 @@ _धृतराष्ट्रने पूछा—_ संजय! इस प�
 राजन् शतसहस्राणि ततः क्षत्रियपुङ्गवाः ॥ २ ॥  
 श्वेतं सेनापतिं शूरं पुरस्कृत्य महारथाः।  
 राज्ञो बलं दर्शयन्तस्तव पुत्रस्य भारत ॥ ३ ॥  
-शिखण्डिनं पुरस्कृत्य त्रातुमैच्छन्महारथाः ।  
+शिखण्डिनं पुरस्कृत्य त्रातुम् ऐच्छन्-महारथाः ।  
 अभ्यवर्तन्त भीष्मस्य रथं हेमपरिष्कृतम् ॥ ४ ॥  
 जिघांसन्तं युधां श्रेष्ठं तदाऽऽसीत् तुमुलं महत्।
 </details>
@@ -144,7 +144,7 @@ And those mighty car-warriors rushed towards Bhishma's car decked with gold desi
 
 तत्राकरोद् रथोपस्थान् शून्यान् शान्तनवो बहून् ॥ ६ ॥  
 तत्राद्भुतं महच्चक्रे शरैरार्च्छद् रथोत्तमान्।  
-समावृणोच्छरैरर्कमर्कतुल्यप्रतापवान् ॥ ७ ॥
+समावृणोच्छरैर् अर्क-मर्क-तुल्य-प्रतापवान् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -288,7 +288,7 @@ And in that combat he felled heads, by hundreds, of heroic warriors, O king, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परस्परेण धावन्तः पतिताः पुनरुत्थिताः ॥ १३ ॥  
-उत्थाय च प्रधावन्तो द्वन्द्वयुद्धमवाप्नुवन्।  
+उत्थाय च प्रधावन्तो द्वन्द्व-युद्धम् अवाप्नुवन्।  
 पीडिताः पुनरन्योन्यं लुठन्तो रणमूर्धनि ॥ १४ ॥
 </details>
 
@@ -495,7 +495,7 @@ And some warriors fell upon his car, slain by another with arrows. And a mighty 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मचापच्युतैर्बाणैरार्तानां युध्यतां मृधे ॥ २२ ॥  
+भीष्म-चापच्युतैर् बाणैर् आर्तानां युध्यतां मृधे ॥ २२ ॥  
 परस्परेषां वीराणां मनांसि समकम्पयन्।
 </details>
 
@@ -643,7 +643,7 @@ One of the wheels being broken, or the yoke being torn off or one of the steeds 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्वेतः कुरूणामकरोत् क्षयं तस्मिन् महाहवे ॥ २७ ॥  
-राजपुत्रान् रथोदारानवधीच्छतसंघशः ।
+राजपुत्रान् रथोदारानवधीच्छत-संघशः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -821,7 +821,7 @@ And all the Kurus, O son of Kuru's race, beyond the range of arrows, and abandon
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आददान इव प्राणान् सविता शिशिरात्यये ॥ ३४ ॥  
-गभस्तिभिरिवादित्यस्तस्थौ शरमरीचिमान् ।
+गभस्तिभिर् इवादित्यस् तस्थौ शरमरीचिमान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1008,7 +1008,7 @@ Thereupon, Sweta covered Bhishma with an extensive net-work of arrows. And Bhish
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ वृषाविव नर्दन्तौ मत्ताविव महाद्विपौ ॥ ४१ ॥  
-व्याघ्राविव सुसंरब्धावन्योन्यमभिजघ्नतुः ।
+व्याघ्राविव सुसंरब्धाव् अन्योन्यम् अभिजघ्नतुः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1122,7 +1122,7 @@ Baffling each other's weapons by means of their weapons, those bulls among men, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुर्योधनः क्रुद्धः पार्थिवैः परिवारितः ॥ ४५ ॥  
-ससैन्यः पाण्डवानीकमभ्यद्रवत संयुगे ।
+ससैन्यः पाण्डवानीकम् अभ्यद्रवत संयुगे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1178,7 +1178,7 @@ Duryodhana then, with wrath excited and surrounded by many kings, rushed with hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृष्ट्‌वा तु पार्थिवैः सर्वैर्दुर्योधनपुरोगमैः ॥ ४७ ॥  
+दृष्ट्‌वा तु पार्थिवैः सर्वैर् दुर्योधन–पुरोगमैः ॥ ४७ ॥  
 पाण्डवानामनीकानि वध्यमानानि संयुगे ।  
 श्वेतो गाङ्गेयमुत्सृज्य तव पुत्रस्य वाहिनीम् ॥ ४८ ॥  
 नाशयामास वेगेन वायुर्वृक्षानिवौजसा ।
@@ -1515,7 +1515,7 @@ And the Pandavas also filled with delight, blew their conches all around.
 
 ततो दुर्योधनः क्रोधात् स्वमनीकमनोदयत् ॥ ६० ॥  
 यत्ता भीष्मं परीप्सध्वं रक्षमाणाः समन्ततः।  
-मा नः प्रपश्यमानानां श्वेतान्मृत्युमवाप्स्यति ॥ ६१ ॥  
+मा नः प्रपश्यमानानां श्वेतान् मृत्युम् अवाप्स्यति ॥ ६१ ॥  
 भीष्मः शान्तनवः शूरस्तथा सत्यं ब्रवीमि वः।
 </details>
 
@@ -1613,7 +1613,7 @@ And Valhika and Kritavarman, and Kripa, and Salya also, O Bharata, and the son o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् क्रुद्धो निशितैर्बाणैस्त्वरमाणो महारथः ॥ ६५ ॥  
+तान् क्रुद्धो निशितैर् बाणैस् त्वरमाणो महारथः ॥ ६५ ॥  
 अवारयदमेयात्मा दर्शयन् पाणिलाघवम् ।
 </details>
 
@@ -2011,7 +2011,7 @@ Then loud cries of oh and alas arose among thy sons, O king, upon beholding that
 तिष्ठेदानीं सुसंरब्धः पश्य मां पुरुषो भव।  
 एवमुक्त्वा महेष्वासो भीष्मं युधि पराक्रमी ॥ ८२ ॥  
 ततः शक्तिममेयात्मा चिक्षेप भुजगोपमाम्।  
-पाण्डवार्थे पराक्रान्तस्तवानर्थं चिकीर्षुकः ॥ ८३ ॥
+पाण्डवार्थे पराक्रान्त-स्तवानर्थं चिकीर्षुकः ॥ ८३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2033,8 +2033,8 @@ Then loud cries of oh and alas arose among thy sons, O king, upon beholding that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हाहाकारो महानासीत् पुत्राणां ते विशाम्पते।  
-दृष्ट्वा शक्तिं महाघोरां मृत्योर्दण्डसमप्रभाम् ॥ ८४ ॥  
-श्वेतस्य करनिर्मुक्तां निर्मुक्तोरगसंनिभाम् ।
+दृष्ट्वा शक्तिं महाघोरां मृत्योर् दण्ड-सम-प्रभाम् ॥ ८४ ॥  
+श्वेतस्य करनिर्मुक्तां निर्मुक्तोर् अग-संनिभाम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2068,7 +2068,7 @@ And hurled from Sweta's arms, (that dart), resembling a snake that had just cast
 अपतत् सहसा राजन् महोल्केव नभस्तलात् ॥ ८५ ॥  
 ज्वलन्तीमन्तरिक्षे तां ज्वालाभिरिव संवृताम्।  
 असम्भ्रान्तस्तदा राजन् पिता देवव्रतस्तव ॥ ८६ ॥  
-अष्टभिर्नवभिर्भीष्मः शक्तिं चिच्छेद पत्रिभिः।
+अष्टभिर्नवभिर् भीष्मः शक्तिं चिच्छेद पत्रिभिः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2197,7 +2197,7 @@ Regarding his impetuosity as incapable of cheek, Bhishma endued with great prowe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य वेगमसंवार्यं मत्वा भीष्मः प्रतापवान् ॥ ९१ ॥  
-प्रहारविप्रमोक्षार्थं सहसा धरणीं गतः।
+प्रहार-विप्रमोक्षार्थं सहसा धरणीं गतः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2410,7 +2410,7 @@ Even this is the hour fixed by the Creator of the Universe for success over this
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विरथं रथिनां श्रेष्ठं श्वेतं दृष्ट्‌वा पदातिनम् ॥ ९९ ॥  
-सहितास्त्वभ्यवर्तन्त परीप्सन्तो महारथाः ।
+सहितास्त्वभ्य-वर्तन्त परीप्सन्तो महारथाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2561,7 +2561,7 @@ And when all the high-souled warriors of the Pandava side were (thus) held in ch
 
 ततः प्रचरमाणस्तु पिता देवव्रतस्तव ॥ १०४ ॥  
 अन्यत् कार्मुकमादाय त्वरमाणो महारथः।  
-क्षणेन सज्यमकरोच्छक्रचापसमप्रभम् ॥ १०५ ॥
+क्षणेन सज्यमकरोच्छक्र-चापसमप्रभम् ॥ १०५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2595,7 +2595,7 @@ Though baffled (by Sweta), thy sire Devavrata then that mighty car-warrior quick
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पिता ते भरतश्रेष्ठ श्वेतं दृष्ट्वा महारथैः।  
-वृतं तं मनुजव्याघ्रैर्भीमसेनपुरोगमैः ॥ १०६ ॥  
+वृतं तं मनुज-व्याघ्रैर् भीम-सेन पुरोगमैः ॥ १०६ ॥  
 अभ्यवर्तत गाङ्गेयः श्वेतं सेनापतिं द्रुतम्।
 </details>
 
@@ -2756,7 +2756,7 @@ And the grandsire of the Bharatas also struck Satyaki, in that combat, with a hu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ददृशुर्देवगन्धर्वाः पिशाचोरगराक्षसाः ।  
+ददृशुर् देव-गन्धर्वाः पिशाचोरगराक्षसाः ।  
 स तस्य कवचं भित्त्वा हृदयं चामितौजसः ॥ ११३ ॥  
 जगाम धरणीं बाणो महाशनिरिव ज्वलन्।
 </details>
@@ -2883,7 +2883,7 @@ And all the mighty car-warriors of the Kshatriya race belonging to the Pandava s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुःशासनो राजन्‌ श्वेतं दृष्ट्वा निपातितम् ॥ ११७ ॥  
-वादित्रनिनदैर्घोरैर्नृत्यति स्म समन्ततः ।
+वादित्र-निनदैर्घोरैर् नृत्यति स्म समन्ततः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

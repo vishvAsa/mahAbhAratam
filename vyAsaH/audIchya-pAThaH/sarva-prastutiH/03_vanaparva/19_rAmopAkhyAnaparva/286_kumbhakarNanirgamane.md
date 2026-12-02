@@ -215,7 +215,7 @@ And seeing those foremost of monkeys suddenly give way, that tiger among monkeys
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शब्दो महानासीत् तुमुलो लोमहर्षणः।  
-रामरावणसैन्यानामन्योन्यमभिधावताम् ॥ ९ ॥
+रामरावण-सैन्यानाम् अन्योन्यम् अभिधावताम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -270,7 +270,7 @@ And Dhumraksha afflicted the monkey-host with volleys of winged shafts.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं स रक्षोमहामात्रमापतन्तं सपत्नजित्।  
+तं स रक्षो-महा-मात्रम् आपतन्तं सपत्नजित्।  
 प्रतिजग्राह हनुमांस्तरसा पवनात्मजः ॥ ११ ॥
 </details>
 
@@ -301,7 +301,7 @@ Then that vanquisher of foes, Hanuman, the son of Pavana, quickly seized that ad
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोर्युद्धमभूद् घोरं हरिराक्षसवीरयोः ।  
-जिगीषतोर्युधान्योन्यमिन्द्रप्रह्लादयोरिव ॥ १२ ॥
+जिगीषतोर्युधान्योन्यम् इन्द्र-प्रह्लादयोर् इव ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -332,7 +332,7 @@ And the encounter that took place between that monkey and the Rakshasa hero, is 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गदाभिः परिघैश्चैव राक्षसो जघ्निवान् कपिम्।  
-कपिश्च जघ्निवान् रक्षः सस्कन्धविटपैर्द्रुमैः ॥ १३ ॥
+कपिश्च जघ्निवान् रक्षः सस्कन्ध-विटपैर्द्रुमैः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,7 +402,7 @@ Then Hanuman, the son of Pavana, slew in great wrath that Rakshasa along with hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते वध्यमाना हरिभिर्बलिभिर्जितकाशिभिः ।  
+ते वध्यमाना हरिभिर् बलिभिर् जित-काशिभिः ।  
 राक्षसा भग्नसंकल्पा लङ्कामभ्यपतन् भयात् ॥ १६ ॥
 </details>
 
@@ -503,7 +503,7 @@ And hearing from them that Prahasta and that mighty archer Dhumraksha, had both,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रबोध्य महता चैनं यत्नेनागतसाध्वसः।  
-स्वस्थमासीनमव्यग्रं विनिद्रं राक्षसाधिपः ॥ २१ ॥  
+स्वस्थम् आसीनम् अव्यग्रं विनिद्रं राक्षसाधिपः ॥ २१ ॥  
 ततोऽब्रवीद् दशग्रीवः कुम्भकर्णं महाबलम्।  
 धन्योऽसि यस्य ते निद्रा कुम्भकर्णेयमीदृशी ॥ २२ ॥
 </details>
@@ -661,7 +661,7 @@ The two younger brothers of Dushana, viz., Vajravega and Promathin, will join th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा राक्षसपतिः कुम्भकर्णं तरस्विनम्।  
-संदिदेशेतिकर्तव्यं वज्रवेगप्रमाथिनौ ॥ २८ ॥
+संदिदेशेति-कर्तव्यं वज्रवेगप्रमाथिनौ ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

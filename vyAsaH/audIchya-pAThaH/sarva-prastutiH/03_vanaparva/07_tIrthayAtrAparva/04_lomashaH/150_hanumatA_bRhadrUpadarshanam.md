@@ -74,9 +74,9 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भ्रातुः प्रियमभीप्सन् वै चकार सुमहद् वपुः।  
-देहस्तस्य ततोऽतीव वर्धत्यायामविस्तरैः ॥ ३ ॥  
+देहस्तस्य ततोऽतीव वर्धत्य् आयाम-विस्तरैः ॥ ३ ॥  
 सद्रुमं कदलीषण्डं छादयन्नमितद्युतिः ।  
-गिरेश्चोच्छ्रयमाक्रम्य तस्थौ तत्र च वानरः ॥ ४ ॥
+गिरेश् चोच्छ्रयम् आक्रम्य तस्थौ तत्र च वानरः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -111,7 +111,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समुच्छ्रितमहाकायो द्वितीय इव पर्वतः।  
-ताम्रेक्षणस्तीक्ष्णदंष्ट्रो भृकुटीकुटिलाननः ॥ ५ ॥
+ताम्रेक्षणस् तीक्ष्ण-दंष्ट्रो भृकुटीकुटिलाननः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -192,9 +192,9 @@ Vaisampayana continued, "Being thus addressed by Bhima, the monkey with a smile 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदद्भुतं महारौद्रं विन्ध्यपर्वतसंनिभम् ।  
+तदद्भुतं महारौद्रं विन्ध्य-पर्वत-संनिभम् ।  
 दृष्ट्वा हनूमतो वर्ष्म सम्भ्रान्तः पवनात्मजः ॥ १० ॥  
-प्रत्युवाच ततो भीमः सम्प्रहृष्टतनूरुहः।  
+प्रत्युवाच ततो भीमः सम्प्रहृष्ट-तनूरुहः।  
 कृताञ्जलिरदीनात्मा हनूमन्तमवस्थितम् ॥ ११ ॥
 </details>
 
@@ -555,7 +555,7 @@ O foremost of the Kurus, this way will lead thee to the Saugandhika wood. (Proce
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बलिहोमनमस्कारैर्मन्त्रैश्च भरतर्षभ ।  
+बलि-होम-नमस्-कारैर् मन्त्रैश् च भरतर्षभ ।  
 दैवतानि प्रसादं हि भक्त्या कुर्वन्ति भारत ॥ २४ ॥
 </details>
 
@@ -641,7 +641,7 @@ Without knowing duties and serving the old, even persons like unto Vrihaspati ca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्मो यत्र धर्माख्यो धर्मश्चाधर्मसंज्ञितः।  
+अधर्मो यत्र धर्माख्यो धर्मश् चाधर्म-संज्ञितः।  
 स विज्ञेयो विभागेन यत्र मुह्यन्त्यबुद्धयः ॥ २७ ॥
 </details>
 
@@ -701,8 +701,8 @@ From religious observances proceedeth merit; and in merit are established the Ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदाचारविधानोक्तैर्यज्ञैर्धार्यन्ति देवताः ।  
-बृहस्पत्युशनःप्रोक्तैर्नयैर्धार्यन्ति मानवाः ॥ २९ ॥
+वेदाचार-विधानोक्तैर् यज्ञैर् धार्यन्ति देवताः ।  
+बृहस्पत्य्-उशनः-प्रोक्तैर् नयैर् धार्यन्ति मानवाः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -738,7 +738,7 @@ The gods are maintained by the (celebration of) sacrifices prescribed by the Ved
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पण्याकरवणिज्याभिः कृष्यागोजाविपोषणैः ।  
-विद्यया धार्यते सर्वं धर्मैरेतैर्द्विजातिभिः ॥ ३० ॥
+विद्यया धार्यते सर्वं धर्मैर् एतैर् द्वि-जातिभिः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -769,7 +769,7 @@ The gods are maintained by the (celebration of) sacrifices prescribed by the Ved
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रयी वार्ता दण्डनीतिस्तिस्रो विद्या विजानताम्।  
-ताभिः सम्यक् प्रयुक्ताभिर्लोकयात्रा विधीयते ॥ ३१ ॥
+ताभिः सम्यक् प्रयुक्ताभिर् लोक-यात्रा विधीयते ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -837,7 +837,7 @@ And if people do not resort to (their) prescribed vocations, they perish, but by
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वार्ताधर्मे ह्यवर्तिन्यो विनश्येयुरिमाः प्रजाः।  
-सुप्रवृत्तैस्त्रिभिर्ह्येतैर्धर्मं सूयन्ति वै प्रजाः ॥ ३३ ॥
+सुप्रवृत्तैस्त्रिभिर्ह्येतैर् धर्मं सूयन्ति वै प्रजाः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -856,7 +856,7 @@ And if people do not resort to (their) prescribed vocations, they perish, but by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्विजातीनामृतं धर्मो ह्येकश्चैवैकलक्षणः ।  
+द्विजातीनामृतं धर्मो ह्येकश्चैवैक-लक्षणः ।  
 यज्ञाध्ययनदानानि त्रयः साधारणाः स्मृताः ॥ ३४ ॥
 </details>
 
@@ -918,7 +918,7 @@ To rule (the subjects) is the duty of the Kshatriya; and to tend (cattle), that 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुश्रूषा च द्विजातीनां शूद्राणां धर्म उच्यते।  
-भैक्ष्यहोमव्रतैर्हीनास्तथैव गुरुवासिताः ॥ ३६ ॥
+भैक्ष्य–होम-व्रतैर् हीनास् तथैव गुरुवासिताः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1063,7 +1063,7 @@ Spies are among the important auxiliaries of the king; and tact, diplomacy, prow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राज्ञामुपायश्चारश्च बुद्धिमन्त्रपराक्रमाः ।  
+राज्ञामुपायश्चारश्च बुद्धि-मन्त्र–पराक्रमाः ।  
 निग्रहप्रग्रहौ चैव दाक्ष्यं वै कार्यसाधकम् ॥ ४१ ॥
 </details>
 
@@ -1323,8 +1323,8 @@ The Vaisyas attain excellent state through gifts, hospitality, and religious act
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपोधर्मदमेज्याभिर्विप्रा यान्ति यथा दिवम्।  
-दानातिथ्यक्रियाधर्मैर्यान्ति वैश्याश्च सद्‌गतिम् ॥ ५१ ॥  
+तपो-धर्मदमेज्याभिर् विप्रा यान्ति यथा दिवम्।  
+दानातिथ्य-क्रिया-धर्मैर् यान्ति वैश्याश्च सद्‌गतिम् ॥ ५१ ॥  
 क्षत्रं याति तथा स्वर्गं भुवि निग्रहपालनैः।  
 सम्यक् प्रणीतदण्डा हि कामद्वेषविवर्जिताः।  
 अलुब्धा विगतक्रोधाः सतां यान्ति सलोकताम् ॥ ५२ ॥

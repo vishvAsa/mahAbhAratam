@@ -369,7 +369,7 @@ O best of Brahmanas, my wealth exists for only my subjects residing in the city 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽहं प्रतिग्रहीष्यामि ददात्वेतां भवान् मम।  
-कुमारीं देवगर्भाभामेकपुत्रभवाय मे ॥ १५ ॥
+कुमारीं देव-गर्भाभाम् एक-पुत्र-भवाय मे ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

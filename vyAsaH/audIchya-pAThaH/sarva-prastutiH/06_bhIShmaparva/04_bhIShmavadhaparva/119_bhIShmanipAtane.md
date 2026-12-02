@@ -56,7 +56,7 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 शतघ्नीभिः सुघोराभिः परिघैश्च परश्वधैः।  
 मुद्‌गरैर्मुसलैः प्रासैः क्षेपणीयैश्च सर्वशः ॥ २ ॥  
 शरैः कनकपुङ्खैश्च शक्तितोमरकम्पनैः ।  
-नाराचैर्वत्सदन्तैश्च भुशुण्डीभिश्च सर्वशः ॥ ३ ॥  
+नाराचैर्वत्सद्-अन्तैश् च भुशुण्डीभिश्च सर्वशः ॥ ३ ॥  
 अताडयन् रणे भीष्मं सहिताः सर्वसृञ्जयाः।
 </details>
 
@@ -123,10 +123,10 @@ Thus afflicted by many, his coat of mail was pierced everywhere. But though pier
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संदीप्तशरचापाग्निरस्त्रप्रसृतमारुतः ॥ ५ ॥  
+संदीप्त-शरचापाग्निरस्त्र–प्रसृतमारुतः ॥ ५ ॥  
 नेमिनिर्ह्रादसंतापो महास्त्रोदयपावकः ।  
 चित्रचापमहाज्वालो वीरक्षयमहेन्धनः ॥ ६ ॥  
-युगान्ताग्निसमप्रख्यः परेषां समपद्यत ।
+युगान्ताग्नि-सम-प्रख्यः परेषां समपद्यत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -160,8 +160,8 @@ On the other hand, he then seemed to his enemies to resemble in appearance the (
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विवृत्य रथसङ्घानामन्तरेण विनिःसृतः ॥ ७ ॥  
-दृश्यते स्म नरेन्द्राणां पुनर्मध्यगतश्चरन्।
+विवृत्य रथ-सङ्घानाम् अन्तरेण विनिःसृतः ॥ ७ ॥  
+दृश्यते स्म नरेन्द्राणां पुनर् मध्यगतश्चरन्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -192,7 +192,7 @@ His beautiful bow formed its fierce tongue, and the bodies of heroic warriors, i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पञ्चालराजं च धृष्टकेतुमचिन्त्य च ॥ ८ ॥  
-पाण्डवानीकिनीमध्यमाससाद विशाम्पते ।
+पाण्डवानीकिनी मध्यमाससाद विशाम्पते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -224,7 +224,7 @@ Then, disregarding the king of the Panchalas and Dhrishtaketu, he penetrated, O 
 
 ततः सात्यकिभीमौ च पाण्डवं च धनंजयम् ॥ ९ ॥  
 द्रुपदं च विराटं च धृष्टद्युम्नं च पार्षतम्।  
-भीमघोषैर्महावेगैर्मर्मावरणभेदिभिः ॥ १० ॥  
+भीम-घोषैर् महा-वेगैर् मर्मावरण-भेदिभिः ॥ १० ॥  
 षडेतान् निशितैर्भीष्मः प्रविव्याधोत्तमैः शरैः।
 </details>
 
@@ -265,7 +265,7 @@ He then pierced the six Pandava warriors, viz., Satyaki, and Bhima, and Dhananja
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य ते निशितान् बाणान् संनिवार्य महारथाः ॥ ११ ॥  
-दशभिर्दशभिर्भीष्ममर्दयामासुरोजसा ।
+दशभिर्दशभिर् भीष्म-मर्दयामासुरो-जसा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -431,7 +431,7 @@ And as they rushed towards Phalguni's car, the noise made by them was heard to r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-घ्नतानयत गृह्णीत विद्ध्यध्वमवकर्तत ॥ १८ ॥  
+घ्नतानयत गृह्णीत विद्ध्यध्वम् अवकर्तत ॥ १८ ॥  
 इत्यासीत् तुमुलः शब्दः फाल्गुनस्य रथं प्रति।
 </details>
 
@@ -491,7 +491,7 @@ Hearing that furious uproar, the mighty car-warriors of the Pandava army rushed 
 सात्यकिर्भीमसेनश्च धृष्टद्युम्नश्च पार्षतः ॥ २० ॥  
 विराटद्रुपदौ चोभौ राक्षसश्च घटोत्कचः।  
 अभिमन्युश्च संक्रुद्धः सप्तैते क्रोधमूर्च्छिताः ॥ २१ ॥  
-समभ्यधावंस्त्वरिताश्चित्रकार्मुकधारिणः ।
+समभ्यधावंस्त्वरिताश् चित्र–कार्मुकधारिणः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -561,7 +561,7 @@ And the battle that took place between these and the Kaurava warriors was fierce
 सारथिं दशभिश्चास्य ध्वजं चैकेन चिच्छिदे ॥ २४ ॥  
 सोऽन्यत् कार्मुकमादाय गाङ्गेयो वेगवत्तरम्।  
 (जघान निशितैर्बाणैरर्जुनं परवीरहा ।)  
-तदप्यस्य शितैर्बाणैस्त्रिभिश्चिच्छेद फाल्गुनः ॥ २५ ॥
+तदप्यस्य शितैर्बाणैस्त्रिभिश् चिच्छेद फाल्गुनः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -804,7 +804,7 @@ That hero, that subjugator of hostile cities, then began to reflect.
 
 पित्रा तुष्टेन मे पूर्वं यदा कालीमुदावहम् ॥ ३४ ॥  
 स्वच्छन्दमरणं दत्तमवध्यत्वं रणे तथा।  
-तस्मान्मृत्युमहं मन्ये प्राप्तकालमिवात्मनः ॥ ३५ ॥
+तस्मान्मृत्युमहं मन्ये प्राप्त-कालम् इवात्मनः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -912,7 +912,7 @@ I should, however, now wish my own death, this being the proper hour.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवदुन्दुभयश्चैव सम्प्रणेदुर्महास्वनाः ।  
+देवदुन्दुभयश्चैव सम्प्रणेदुर् महा-स्वनाः ।  
 पपात पुष्पवृष्टिश्च भीष्मस्योपरि मारिष ॥ ३९ ॥
 </details>
 
@@ -1121,7 +1121,7 @@ Then Vibhatsu, drawing his bow Gandiva with a laugh, pierced the son of Ganga wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनः पुनः शतैरेनं त्वरमाणो धनंजयः ॥ ४६ ॥  
-सर्वगात्रेषु संक्रुद्धः सर्वमर्मस्वताडयत् ।
+सर्वगात्रेषु संक्रुद्धः सर्वम् अर्म-स्वताडयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1383,7 +1383,7 @@ After that, Bhishma the son of Santanu, no longer desired to battle with Arjuna.
 
 सोऽतिविद्धो महेष्वासो दुःशासनमभाषत ॥ ५५ ॥  
 एष पार्थो रणे क्रुद्धः पाण्डवानां महारथः।  
-शरैरनेकसाहस्रैर्मामेवाभ्यहनद् रणे ॥ ५६ ॥
+शरैर् अनेक-साहस्रैर् मामेवाभ्यहनद् रणे ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1519,7 +1519,7 @@ While Bhishma was thus speaking to Dussasana, Phalguni with sharp shafts, and pl
 
 निकृन्तमाना मर्माणि दृढावरणभेदिनः ॥ ६१ ॥  
 मुसला इव मे घ्नन्ति नेमे बाणाः शिखण्डिनः।  
-वज्रदण्डसमस्पर्शा वज्रवेगदुरासदाः ॥ ६२ ॥
+वज्र-दण्ड-सम-स्पर्शा वज्रवेगदुरासदाः ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1715,7 +1715,7 @@ Partha, however, caused that dart to drop down, cutting it into three fragments 
 
 पश्यतां कुरुवीराणां सर्वेषां तव भारत।  
 चर्माथादत्त गाङ्गेयो जातरूपपरिष्कृतम् ॥ ६९ ॥  
-खड्‌गं चान्यतरप्रेप्सुर्मृत्योरग्रे जयाय वा।
+खड्‌गं चान्यतर-प्रेप्सुर् मृत्योर् अग्रे जयाय वा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1772,7 +1772,7 @@ Partha, however, caused that dart to drop down, cutting it into three fragments 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो युधिष्ठिरो राजा स्वान्यनीकान्यचोदयत् ॥ ७१ ॥  
+ततो युधिष्ठिरो राजा स्वान्यनीकान्य-चोदयत् ॥ ७१ ॥  
 अभिद्रवत गाङ्गेयं मा वोऽस्तु भयमण्वपि।
 </details>
 
@@ -1799,7 +1799,7 @@ Partha, however, caused that dart to drop down, cutting it into three fragments 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ ते तोमरैः प्रासैर्बाणौघैश्च समन्ततः ॥ ७२ ॥  
-पट्टिशैश्च सुनिस्त्रिंशैर्नाराचैश्च तथा शितैः।  
+पट्टिशैश्च सुनिस्त्रिंशैर् नाराचैश् च तथा शितैः।  
 वत्सदन्तैश्च भल्लैश्च तमेकमभिदुद्रुवुः ॥ ७३ ॥
 </details>
 
@@ -2046,9 +2046,9 @@ Ourselves then, afraid of Kunti's son Dhananjaya having white steeds attached to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौवीराः कितवाः प्राच्याः प्रतीच्योदीच्यमालवाः ॥ ८१ ॥  
+सौवीराः कितवाः प्राच्याः प्रतीच्योदीच्य-मालवाः ॥ ८१ ॥  
 अभीषाहाः शूरसेनाः शिबयोऽथ वसातयः।  
-शाल्वाश्रयास्त्रिगर्ताश्च अम्बष्ठाः केकयैः सह ॥ ८२ ॥  
+शाल्वाश्रयास् त्रि-गर्ताश् च अम्बष्ठाः केकयैः सह ॥ ८२ ॥  
 सर्व एते महात्मानः शरार्ता व्रणपीडिताः।  
 संग्रामे न जहुर्भीष्मं युध्यमानं किरीटिना ॥ ८३ ॥
 </details>
@@ -2221,7 +2221,7 @@ And while Bhishma fell, loud cries of alas and oh, O Bharata, were heard in the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्पतन्तमभिप्रेक्ष्य महात्मानं पितामहम् ॥ ८९ ॥  
+सम्पतन्तम् अभिप्रेक्ष्य महात्मानं पितामहम् ॥ ८९ ॥  
 सह भीष्मेण सर्वेषां प्रापतन् हृदयानि नः।
 </details>
 
@@ -2252,7 +2252,7 @@ And beholding the high-souled grandsire falling down (from his car), the hearts 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स पपात महाबाहुर्वसुधामनुनादयन् ॥ ९० ॥  
+स पपात महा-बाहुर् वसुधामनुनादयन् ॥ ९० ॥  
 इन्द्रध्वज इवोत्सृष्टः केतुः सर्वधनुष्मताम्।  
 धरणीं न स पस्पर्श शरसंघैः समावृतः ॥ ९१ ॥
 </details>
@@ -2468,7 +2468,7 @@ Then those Rishis in the forms of swans inhabiting the Manasa lake, quickly rose
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते तु भीष्मं समासाद्य ऋषयो हंसरूपिणः।  
-अपश्यञ्छरतल्पस्थं भीष्मं कुरुकुलोद्वहम् ॥ १०० ॥
+अपश्यञ्-छर-तल्प-स्थं भीष्मं कुरुकुलोद्वहम् ॥ १०० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2566,7 +2566,7 @@ Having said these words, those swans went away, proceeding towards the southern 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्प्रेक्ष्य वै महाबुद्धिश्चिन्तयित्वा च भारत ॥ १०३ ॥  
+सम्प्रेक्ष्य वै महा-बुद्धिश् चिन्तयित्वा च भारत ॥ १०३ ॥  
 तानब्रवीच्छान्तनवो नाहं गन्ता कथंचन।  
 दक्षिणावर्त आदित्ये एतन्मे मनसि स्थितम् ॥ १०४ ॥
 </details>
@@ -2626,7 +2626,7 @@ Endued with great intelligence, Bhishma, O Bharata. beholding them, reflected fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धारयिष्याम्यहं प्राणानुत्तरायणकाङ्क्षया ।  
+धारयिष्याम्यहं प्राणानुत्तरायण-काङ्क्षया ।  
 ऐश्वर्यभूतः प्राणानामुत्सर्गो हि यतो मम ॥ १०६ ॥
 </details>
 
@@ -2987,7 +2987,7 @@ And some uttered loud shrieks and some fled away, and some were deprived of thei
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षत्रं चान्येऽभ्यनिन्दन्त भीष्मं चान्येऽभ्यपूजयन्।  
-ऋषयः पितरश्चैव प्रशशंसुर्महाव्रतम् ॥ १२० ॥
+ऋषयः पितरश्चैव प्रशशंसुर् महा-व्रतम् ॥ १२० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

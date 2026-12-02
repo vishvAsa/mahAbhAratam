@@ -134,7 +134,7 @@ Are forgiveness and compassion and pity and abstention from injury not to be fou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भैक्ष्यमेवाचरिष्याम शरीरस्याविमोक्षणात् ।  
-न चेदं दारुणं युद्धमभविष्यन्महीक्षिताम् ॥ ५ ॥
+न चेदं दारुणं युद्धम् अभविष्यन् महीक्षिताम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -293,8 +293,8 @@ Or, this our act is like that of a person who having climbed up a tall tree and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा महान्तमध्वानमाशया पुरुषः पतन्।  
-स निराशो निवर्तेत कर्मैतन्नस्तथोपमम् ॥ ११ ॥
+यथा महान्तम् अध्वानम् आशया पुरुषः पतन्।  
+स निराशो निवर्तेत कर्मैतन्नस् तथोपमम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -441,7 +441,7 @@ We have become objects of censure, O Bharata, because, O king, we follow thee th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अगतीकगतीनस्मान् नष्टार्थानर्थसिद्धये ।  
+अगतीकगतीनस्मान् नष्टार्थान् अर्थ-सिद्धये ।  
 कथं वै नानुपश्येयुर्जनाः पश्यत यादृशम् ॥ १६ ॥
 </details>
 
@@ -534,7 +534,7 @@ On the other hand, they that are of clear sight think that the adoption of that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कथं तस्मात् समुत्पन्नास्तन्निष्ठास्तदुपाश्रयाः ।  
+कथं तस्मात् समुत्पन्नास् तन्-निष्ठास् तद् उपाश्रयाः ।  
 तदेव निन्दां भाषेयुर्धाता तत्र न गर्ह्यते ॥ १९ ॥
 </details>
 
@@ -564,7 +564,7 @@ How can those that have sprung from that order, that are devoted to the practice
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रिया विहीनैरधनैर्नास्तिकैः सम्प्रवर्तितम् ।  
+श्रिया विहीनैर् अधनैर्नास्तिकैः सम्प्रवर्तितम् ।  
 वेदवादस्य विज्ञानं सत्याभासमिवानृतम् ॥ २० ॥
 </details>
 
@@ -594,7 +594,7 @@ Indeed, if those duties be censurable, then why should not the Supreme Ordainer 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्यं तु मौनमास्थाय बिभ्रताऽऽत्मानमात्मना।  
+शक्यं तु मौनमास्थाय बिभ्रताऽऽत्मानम् आत्मना।  
 धर्मच्छद्म समास्थाय च्यवितुं न तु जीवितुम् ॥ २१ ॥
 </details>
 

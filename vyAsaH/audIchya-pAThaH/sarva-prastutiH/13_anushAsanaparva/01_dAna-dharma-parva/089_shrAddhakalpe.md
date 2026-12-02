@@ -79,7 +79,7 @@ That man who always performs the Sraddha under the constellation Krittika is reg
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपत्यकामो रोहिण्यां तेजस्कामो मृगोत्तमे।  
-क्रूरकर्मा ददच्छ्राद्धमार्द्रायां मानवो भवेत् ॥ ३ ॥
+क्रूरकर्मा ददच्छ्राद्ध-मार्द्रायां मानवो भवेत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -240,7 +240,7 @@ The man that desires children acquires the fruition of his wish by performing th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आधिपत्यं व्रजेन्मर्त्यो ज्येष्ठायामपवर्जयन् ।  
+आधिपत्यं व्रजेन्मर्त्यो ज्येष्ठायाम् अपवर्जयन् ।  
 नरः कुरुकुलश्रेष्ठ ऋद्धो दमपुरःसरः ॥ ९ ॥
 </details>
 
@@ -317,7 +317,7 @@ By doing the Sraddha under Mula one attains to health, and by doing it under the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज्यभागी धनिष्ठायां भवेत नियतं नरः।  
-नक्षत्रे वारुणे कुर्वन् भिषक्सिद्धिमवाप्नुयात् ॥ १२ ॥
+नक्षत्रे वारुणे कुर्वन् भिषक्-सिद्धिमवाप्नुयात् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -24,7 +24,7 @@ title_full = "305 क्षर-अक्षर एवं प्रकृति-�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अक्षरक्षरयोरेष द्वयोः सम्बन्ध इष्यते।  
-स्त्रीपुंसोर्वापि भगवन् सम्बन्धस्तद्वदुच्यते ॥ १ ॥
+स्त्रीपुंसोर्वापि भगवन् सम्बन्धस् तद्वदुच्यते ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -79,8 +79,8 @@ In consequence of his transformation into Chit invested with Ignorance, Jiva bet
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्योन्यस्याभिसम्बन्धादन्योन्यगुणसंश्रयात् ।  
-रूपं निर्वर्तयत्येतदेवं सर्वासु योनिषु ॥ ३ ॥
+अन्योन्यस्याभिसम्बन्धाद् अन्योन्य-गुण-संश्रयात् ।  
+रूपं निर्वर्तयत्य् एतद् एवं सर्वासु योनिषु ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -99,7 +99,7 @@ In consequence of his transformation into Chit invested with Ignorance, Jiva bet
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रत्यर्थमभिसम्बन्धादन्योन्यगुणसंश्रयात् ।  
+रत्यर्थमभिसम्बन्धाद् अन्योन्य-गुण-संश्रयात् ।  
 ऋतौ निर्वर्त्यते रूपं तद् वक्ष्यामि निदर्शनम् ॥ ४ ॥  
 ये गुणाः पुरुषस्येह ये च मातृगुणास्तथा।  
 अस्थि स्नायुश्च मज्जा च जानीमः पितृतो गुणाः ॥ ५ ॥  
@@ -167,9 +167,9 @@ This is truly the nature of Jiva when invested with ignorance.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्योन्यगुणसंरोधादन्योन्यगुणसंश्रयात् ।  
+अन्योन्य-गुण-संरोधाद् अन्योन्य-गुण-संश्रयात् ।  
 एवमेवाभिसम्बद्धौ नित्यं प्रकृतिपूरुषौ ॥ ८ ॥  
-पश्यामि भगवंस्तस्मान्मोक्षधर्मो न विद्यते।
+पश्यामि भगवंस्तस्मान् मोक्ष-धर्मो न विद्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -225,7 +225,7 @@ This is truly the nature of Jiva when invested with ignorance.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मोक्षकामा वयं चापि काङ्क्षामो यदनामयम्।  
-अदेहमजरं नित्यमतीन्द्रियमनीश्वरम् ॥ १० ॥
+अदेहमजरं नित्यम् अतीन्द्रिय-मनीश्वरम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -254,7 +254,7 @@ Know that Chandramas has in reality full sixteen portions.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदेतदुक्तं भवता वेदशास्त्रनिदर्शनम् ।  
+यदेतदुक्तं भवता वेद-शास्त्र-निदर्शनम् ।  
 एवमेतद् यथा चैतन्निगृह्णाति तथा भवान् ॥ ११ ॥
 </details>
 
@@ -299,8 +299,8 @@ Only fifteen of these are subject to increase and decrease.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो हि वेदे च शास्त्रे च ग्रन्थधारणतत्परः।  
-न च ग्रन्थार्थतत्त्वज्ञस्तस्य तद्धारणं वृथा ॥ १३ ॥
+यो हि वेदे च शास्त्रे च ग्रन्थ-धारण-तत्परः।  
+न च ग्रन्थार्थ-तत्त्व-ज्ञस् तस्य तद्धारणं वृथा ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -340,7 +340,7 @@ Only fifteen of these are subject to increase and decrease.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ग्रन्थस्यार्थस्य पृष्टः संस्तादृशो वक्तुमर्हति।  
-यथा तत्त्वाभिगमनादर्थं तस्य स विन्दति ॥ १५ ॥
+यथा तत्त्वाभिगमनाद् अर्थं तस्य स विन्दति ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ After the manner of Chandramas, Jiva too has full sixteen portions.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदेव योगाः पश्यन्ति सांख्यैस्तदनुगम्यते।  
+यदेव योगाः पश्यन्ति सांख्यैस् तद् अनुगम्यते।  
 एकं सांख्यं च योगं च यः पश्यति स बुद्धिमान्॥१९॥
 </details>
 
@@ -480,7 +480,7 @@ Only fifteen of these, (viz., Prakriti with Chit's reflection, the ten senses of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रव्याद् द्रव्यस्य निर्वृत्तिरिन्द्रियादिन्द्रियं तथा।  
+द्रव्याद् द्रव्यस्य निर्वृत्तिर् इन्द्रियाद् इन्द्रियं तथा।  
 देहाद् देहमवाप्नोति बीजाद् बीजं तथैव च ॥ २१ ॥
 </details>
 
@@ -506,7 +506,7 @@ The sixteenth (viz., Chit in its purity) is subject to no modification.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निरिन्द्रियस्याबीजस्य निर्द्रव्यस्याप्यदेहिनः ।  
-कथं गुणा भविष्यन्ति निर्गुणत्वान्महात्मनः ॥ २२ ॥
+कथं गुणा भविष्यन्ति निर्गुणत्वान् महात्मनः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -587,7 +587,7 @@ Since those sixteen portions are the cause of the birth of creatures, creatures 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुमांश्चैवापुमांश्चैव त्रैलिङ्ग्यं प्राकृतं स्मृतम्।  
+पुमांश् चैवापुमांश् चैव त्रैलिङ्ग्यं प्राकृतं स्मृतम्।  
 न वापुमान् पुमांश्चैव स लिङ्गीत्यभिधीयते ॥ २५ ॥
 </details>
 
@@ -612,8 +612,8 @@ They are called Prakriti.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलिङ्गात् प्रकृतिर्लिङ्गैरुपालभ्यति सात्मजैः ।  
-यथा पुष्पफलैर्नित्यमृतवोऽमूर्तयस्तथा ॥ २६ ॥
+अलिङ्गात् प्रकृतिर् लिङ्गैर् उपालभ्यति सात्मजैः ।  
+यथा पुष्प-फलैर् नित्य-मृतवो ऽमूर्तयस् तथा ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -712,9 +712,9 @@ In consequence of not knowing, That which is stainless and pure, and for its dev
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत् तद् बुद्धेः परं प्राहुः सांख्या योगाश्च सर्वशः।  
-बुद्ध्यमानं महाप्राज्ञमबुद्धपरिवर्जनात् ॥ ३१ ॥  
-अप्रबुद्धमथाव्यक्तं सगुणं प्राहुरीश्वरम् ।  
-निर्गुणं चेश्वरं नित्यमधिष्ठातारमेव च ॥ ३२ ॥  
+बुद्ध्यमानं महा-प्राज्ञम् अबुद्ध-परिवर्जनात् ॥ ३१ ॥  
+अप्रबुद्धमथा-व्यक्तं सगुणं प्राहुरीश्वरम् ।  
+निर्गुणं चेश्वरं नित्यम् अधिष्ठातारम् एव च ॥ ३२ ॥  
 प्रकृतेश्च गुणानां च पञ्चविंशतिकं बुधाः।  
 सांख्ययोगे च कुशला बुध्यन्ते परमैषिणः ॥ ३३ ॥
 </details>
@@ -754,7 +754,7 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा प्रबुद्धा ह्यव्यक्तमवस्थाजन्मभीरवः ।  
+यदा प्रबुद्धा ह्यव्यक्तम् अवस्था-जन्मभीरवः ।  
 बुध्यमानं प्रबुध्यन्ति गमयन्ति समं तदा ॥ ३४ ॥
 </details>
 
@@ -774,8 +774,8 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतन्निदर्शनं सम्यगसम्यगनिदर्शनम् ।  
-बुध्यमानाप्रबुद्धानां पृथग्पृथगरिंदम ॥ ३५ ॥
+एतन्निदर्शनं सम्यग् असम्यग् अनिदर्शनम् ।  
+बुध्यमाना-प्रबुद्धानां पृथग्पृथगरिंदम ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -807,7 +807,7 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परस्परेणैतदुक्तं क्षराक्षरनिदर्शनम् ।  
+परस्परेणैतदुक्तं क्षराक्षर-निदर्शनम् ।  
 एकत्वमक्षरं प्राहुर्नानात्वं क्षरमुच्यते ॥ ३६ ॥
 </details>
 
@@ -827,7 +827,7 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चविंशतिनिष्ठोऽयं यदा सम्यक् प्रवर्तते।  
+पञ्चविंशतिनिष्ठो ऽयं यदा सम्यक् प्रवर्तते।  
 एकत्वं दर्शनं चास्य नानात्वं चाप्यदर्शनम् ॥ ३७ ॥
 </details>
 
@@ -847,8 +847,8 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्त्वनिस्तत्त्वयोरेतत् पृथगेव निदर्शनम् ।  
-पञ्चविंशतिसर्गं तु तत्त्वमाहुर्मनीषिणः ॥ ३८ ॥  
+तत्त्व-निस्तत्त्वयोर् एतत् पृथगेव निदर्शनम् ।  
+पञ्चविंशतिसर्गं तु तत्त्वम् आहुर् मनीषिणः ॥ ३८ ॥  
 निस्तत्त्वं पञ्चविंशस्य परमाहुर्निदर्शनम् ।  
 सर्गस्य वर्गमाधारं तत्त्वं तत्त्वात् सनातनम् ॥ ३९ ॥
 </details>

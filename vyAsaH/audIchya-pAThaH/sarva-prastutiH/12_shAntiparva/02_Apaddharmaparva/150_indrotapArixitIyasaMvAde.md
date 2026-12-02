@@ -170,7 +170,7 @@ Deserted by his subjects too, he took this step for achieving high merit. Consum
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्महत्यापनोदार्थमपृच्छद् ब्राह्मणान् बहून् ।  
+ब्रह्म-हत्यापनोदार्थमपृच्छद् ब्राह्मणान् बहून् ।  
 पर्यटन् पृथिवीं कृत्स्नां देशो देशे नराधिपः ॥ ६ ॥
 </details>
 
@@ -305,7 +305,7 @@ Do not touch me by any means! Go, go away! Thy presence does not give us pleasur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्ममृत्युरशुद्धात्मा पापमेवानुचिन्तयन् ।  
+ब्रह्म-मृत्युरशुद्धात्मा पापमेवानुचिन्तयन् ।  
 प्रबुद्ध्यसे प्रस्वपिषि वर्तसे परमे सुखे ॥ १२ ॥
 </details>
 
@@ -361,7 +361,7 @@ Though thou sleepest and wakest, thy life, however, is passed in great misery. T
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहुकल्याणमिच्छन्ति ईहन्ते पितरः सुतान्।  
-तपसा दैवतेज्याभिर्वन्दनेन तितिक्षया ॥ १४ ॥
+तपसा दैवतेज्याभिर् वन्दनेन तितिक्षया ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -381,7 +381,7 @@ Though thou sleepest and wakest, thy life, however, is passed in great misery. T
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितृवंशमिमं पश्य त्वत्कृते नरकं गतम्।  
-निरर्थाः सर्व एवैषामाशाबन्धास्त्वदाश्रयाः ॥ १५ ॥
+निरर्थाः सर्व एवैषामाशा-बन्धास् त्वद्-आश्रयाः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -487,7 +487,7 @@ If thou thinkest, O king, that this world is nothing and that the next world is 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदिदं मन्यसे राजन् नायमस्ति कुतः परः।  
-प्रतिस्मारयितारस्त्वां यमदूता यमक्षये ॥ १९ ॥
+प्रतिस्मारयितारस् त्वां यमदूता यमक्षये ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

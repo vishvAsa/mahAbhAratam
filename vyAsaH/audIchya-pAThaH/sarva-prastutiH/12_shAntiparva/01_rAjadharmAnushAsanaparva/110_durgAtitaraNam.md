@@ -24,7 +24,7 @@ title_full = "110 सदाचार और ईश्वरभक्ति आ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्लिश्यमानेषु भूतेषु तैस्तैर्भावैस्ततस्ततः ।  
+क्लिश्यमानेषु भूतेषु तैस्तैर्भावैस् ततस् ततः ।  
 दुर्गाण्यतितरेद् येन तन्मे ब्रूहि पितामह ॥ १ ॥
 </details>
 
@@ -443,7 +443,7 @@ They that have checked all the qualities that appertain to Passion and Darkness,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परश्रिया न तप्यन्ति ये सन्तः पुरुषर्षभाः।  
-ग्राम्यादर्थान्निवृत्ताश्च दुर्गाण्यतितरन्ति ते ॥ १७ ॥
+ग्राम्याद् अर्थान्निवृत्ताश् च दुर्गाण्यतितरन्ति ते ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -670,7 +670,7 @@ He covers all the worlds like a leathern case, at his own pleasure. He is the pu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-य इमान् सकलाल्लोँकांश्चर्मवत् परिवेष्टयेत्।  
+य इमान् सकलाल्लोँकांश् चर्मवत् परिवेष्टयेत्।  
 इच्छन् प्रभुरचिन्त्यात्मा गोविन्दः पुरुषोत्तमः ॥ २६ ॥
 </details>
 
@@ -756,7 +756,7 @@ They that with devotion seek the refuge of this Narayana, called also Hari, succ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(अस्मिन्नर्पितकर्माणः सर्वभावेन भारत ।  
+(अस्मिन्नर्पित-कर्माणः सर्वभावेन भारत ।  
 कृष्णे कमलपत्राक्षे दुर्गाण्यतितरन्ति ते॥
 </details>
 

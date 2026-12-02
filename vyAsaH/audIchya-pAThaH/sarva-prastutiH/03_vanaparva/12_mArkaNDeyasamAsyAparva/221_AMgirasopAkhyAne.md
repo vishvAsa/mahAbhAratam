@@ -228,7 +228,7 @@ Tapa thus created the five Urjaskara fires, all bright as gold. These all share 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रशान्तेऽग्निर्महाभाग परिश्रान्तो गवां पतिः।  
+प्रशान्ते ऽग्निर्-महा-भाग परिश्रान्तो गवां पतिः।  
 असुरान् जनयन् घोरान् मर्त्यांश्चैव पृथग्विधान् ॥ ७ ॥
 </details>
 
@@ -466,7 +466,7 @@ And the fire to whom with Indra, the Agrayana oblation is enjoined to be made is
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चातुर्मास्येषु नित्यानां हविषां योनिरग्रहः।  
-चतुर्भिः सहितः पुत्रैर्भानोरेवान्वयः स्तुभः ॥ १४ ॥
+चतुर्भिः सहितः पुत्रैर् भानोर् एवान्वयः स्तुभः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -526,7 +526,7 @@ Nisa was the name of another wife of that Manu who is known by the name of Bhanu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पूज्यते हविषाग्र्येण चातुर्मास्येषु पावकः।  
-पर्जन्यसहितः श्रीमानग्निर्वैश्वानरस्तु सः ॥ १६ ॥
+पर्जन्यसहितः श्रीमानग्निर् वैश्वानरस् तु सः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -556,7 +556,7 @@ The resplendent fire-god who is honoured with the first oblations in company wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्य लोकस्य सर्वस्य यः प्रभुः परिपठ्यते।  
-सोऽग्निर्विश्वपतिर्नाम द्वितीयो वै मनोः सुतः ॥ १७ ॥  
+सोऽग्निर्विश्व-पतिर् नाम द्वितीयो वै मनोः सुतः ॥ १७ ॥  
 ततः स्विष्टं भवेदाज्यं स्विष्टकृत् परमस्तु सः।
 </details>
 
@@ -669,7 +669,7 @@ And that other fire which has its seats in the vital airs of all creatures and a
 शुक्लकृष्णगतिर्देवो यो बिभर्ति हुताशनम्।  
 अकल्मषः कल्मषाणां कर्ता क्रोधाश्रितस्तु सः ॥ २० ॥  
 कपिलं परमर्षिं च यं प्राहुर्यतयः सदा।  
-अग्निः स कपिलो नाम सांख्ययोगप्रवर्तकः ॥ २१ ॥
+अग्निः स कपिलो नाम सांख्य–योग-प्रवर्तकः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -703,7 +703,7 @@ That divine spirit whose course is marked with black and white stains, who is th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्रं यच्छन्ति भूतानां येन भूतानि नित्यदा।  
-कर्मस्विह विचित्रेषु सोऽग्रणीर्वह्निरुच्यते ॥ २२ ॥
+कर्मस्विह विचित्रेषु सो ऽग्रणीर् वह्निरुच्यते ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -733,7 +733,7 @@ The fire through whom the elementary spirits always receive the offerings called
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इमानन्यान्‌ समसृजत्‌ पावकान् प्रथितान् भुवि।  
-अग्निहोत्रस्य दुष्टस्य प्रायश्चित्तार्थमुल्बणान् ॥ २३ ॥
+अग्निहोत्रस्य दुष्टस्य प्रायश्चित्तार्थम् उल्बणान् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -762,7 +762,7 @@ And these other bright fires famous in the world, were created for the rectifica
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संस्पृशेयुर्यदान्योन्यं कथञ्चिद् वायुनाग्नयः ।  
+संस्पृशेयुर् यदान्योन्यं कथञ्चिद् वायुनाग्नयः ।  
 इष्टिरष्टाकपालेन कार्या वै शुचयेऽग्नये ॥ २४ ॥
 </details>
 
@@ -829,7 +829,7 @@ If at the time of the performance of this Agnihotra rites the death of any creat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्निं रजस्वला वै स्त्री संस्पृशेदग्निहोत्रिकम्।  
+अग्निं रजस्वला वै स्त्री संस्पृशेद् अग्निहोत्रिकम्।  
 इष्टिरष्टाकपालेन कार्या वसुमतेऽग्नये ॥ २७ ॥
 </details>
 
@@ -926,7 +926,7 @@ He who has performed the Darsa and the Paurnamasya rites must make the rectifica
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सूतिकाग्निर्यदा चाग्निं संस्पृशेदग्निहोत्रिकम् ।  
+सूतिकाग्निर्यदा चाग्निं संस्पृशेद् अग्निहोत्रिकम् ।  
 इष्टिरष्टाकपालेन कार्या चाग्निमतेऽग्नये ॥ ३१ ॥
 </details>
 

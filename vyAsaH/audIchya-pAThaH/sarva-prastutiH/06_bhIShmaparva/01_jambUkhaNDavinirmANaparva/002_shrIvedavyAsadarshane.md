@@ -383,7 +383,7 @@ As regards myself, O bull of Bharata's race, the fame of these Kurus, as also of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिष्टमेतन्नरव्याघ्र नाभिशोचितुमर्हसि ।  
+दिष्टम् एतन्नर-व्याघ्र नाभिशोचितुमर्हसि ।  
 न चैव शक्यं संयन्तुं यतो धर्मस्ततो जयः ॥ १४ ॥
 </details>
 
@@ -562,7 +562,7 @@ In both the twilights, prior and posterior, I daily behold, O Bharata, the sun d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतलोहितपर्यन्ताः कृष्णग्रीवाः सविद्युतः ।  
+श्वेत-लोहित-पर्यन्ताः कृष्णग्रीवाः सविद्युतः ।  
 विवर्णाः परिघाः संधौ भानुमन्तमवारयन् ॥ २१ ॥
 </details>
 
@@ -593,7 +593,7 @@ In both the twilights, prior and posterior, I daily behold, O Bharata, the sun d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्वलितार्केन्दुनक्षत्रं निर्विशेषदिनक्षपम् ।  
+ज्वलितार्केन्दुन-क्षत्रं निर्विशेषदिनक्षपम् ।  
 अहोरात्रं मया दृष्टं तद् भयाय भविष्यति ॥ २२ ॥
 </details>
 
@@ -630,7 +630,7 @@ Tri-coloured clouds with their extremities white and red and necks black, charge
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलक्ष्यः प्रभयाहीनः पौर्णमासीं च कार्तिकीम्।  
-चन्द्रोऽभूदग्निवर्णश्च पद्मवर्णनभस्तले ॥ २३ ॥
+चन्द्रो ऽभूदग्नि-वर्णश् च पद्मवर्णनभस्तले ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -913,7 +913,7 @@ She, O king, who is celebrated over the three worlds and is applauded by the rig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनभ्रे च महाघोरः स्तनितः श्रूयते स्वनः।  
-वाहनानां च रुदतां निपतन्त्यश्रुबिन्दवः ॥ ३३ ॥
+वाहनानां च रुदतां निपतन्त्य-श्रुबिन्दवः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

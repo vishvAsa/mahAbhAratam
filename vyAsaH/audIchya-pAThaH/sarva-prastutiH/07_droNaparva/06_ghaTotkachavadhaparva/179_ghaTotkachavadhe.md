@@ -103,8 +103,8 @@ Beholding the mighty son of Bhimasena engaged with Alayudha, the mighty-armed Ka
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दशभिर्दशभिर्बाणैर्धृष्टद्युम्नशिखण्डिनौ ।  
-दृढैः पूर्णायतोत्सृष्टैर्बिभेद नतपर्वभिः ॥ ४ ॥
+दशभिर्दशभिर्बाणैर् धृष्टद्युम्न-शिखण्डिनौ ।  
+दृढैः पूर्णायतोत्सृष्टैर् बिभेद नतपर्वभिः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -128,7 +128,7 @@ He pierced Dhrishtadyumna and Sikhandin, each with ten strong and straight shaft
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः परमनाराचैर्युधामन्यूत्तमौजसौ ।  
+ततः परमनाराचैर् युधामन्यूत्तमौजसौ ।  
 सात्यकिं च रथोदारं कम्पयामास मार्गणैः ॥ ५ ॥
 </details>
 
@@ -198,9 +198,9 @@ The bows of those warriors also, O king, while they were engaged in striking Kar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्यानेमिघोषस्तनयित्नुमान् वै  
-धनुस्तडिन्मण्डलकेतुशृङ्गः ।  
-शरौघवर्षाकुलवृष्टिमांश्च  
+ज्यानेमिघोषस् तनयित्नुमान् वै  
+धनुस्तडिन्मण्डल-केतु-शृङ्गः ।  
+शरौघ-वर्षाकुल-वृष्टिमांश्च  
 संग्राममेघः स बभूव राजन् ॥ ८ ॥
 </details>
 
@@ -261,7 +261,7 @@ Standing immovable like a hill and possessed of the strength of a prince of moun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽतुलैर्वज्रनिपातकल्पैः  
+ततो ऽतुलैर् वज्र-निपात-कल्पैः  
 शितैः शरैः काञ्चनचित्रपुङ्खैः ।  
 शत्रून् व्यपोहत् समरे महात्मा  
 वैकर्तनः पुत्रहिते रतस्ते ॥ १० ॥
@@ -290,8 +290,8 @@ Devoted to the good of thy sons, the high-souled Vaikartana, in the battle, bega
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संछिन्नभिन्नध्वजिनश्च केचित्  
-केचिच्छरैरर्दितभिन्नदेहाः ।  
+संछिन्न-भिन्न-ध्वजिनश् च केचित्  
+केचिच्छरैरर्दित-भिन्न-देहाः ।  
 केचिद् विसूता विहयाश्च केचिद्  
 वैकर्तनेनाशु कृता बभूवुः ॥ ११ ॥
 </details>
@@ -377,8 +377,8 @@ Mounted on that excellent car of his that was decked with gold and jewels, he ut
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ कर्णिनाराचशिलीमुखैश्च  
-नालीकदण्डासनवत्सदन्तैः ।  
+तौ कर्णिनाराच शिली-मुखैश् च  
+नालीक-दण्डासनवत्सद्-अन्तैः ।  
 वराहकर्णैः सविपाठशृङ्गैः  
 क्षुरप्रवर्षैश्च विनेदतुः खम् ॥ १४ ॥
 </details>
@@ -406,9 +406,9 @@ Both of them began to cover the welkin with barbed arrows, and cloth-yard shafts
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् बाणधारावृतमन्तरिक्षं  
+तद् बाण-धारा-वृतम् अन्तरिक्षं  
 तिर्यग्गताभिः समरे रराज ।  
-सुवर्णपुङ्खज्वलितप्रभाभि-  
+सुवर्ण-पुङ्ख-ज्वलित-प्रभाभि-  
 र्विचित्रपुष्पाभिरिव स्रजाभिः ॥ १५ ॥
 </details>
 
@@ -446,8 +446,8 @@ None could, in that battle, find any mark of superiority in either of those exce
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समाहितावप्रतिमप्रभावा-  
-वन्योन्यमाजघ्नतुरुत्तमास्त्रैः ।  
+समाहितावप्रतिम् अप्रभावा-  
+वन्योन्यमाजघ्न–तुरुत्तमास्त्रैः ।  
 तयोर्हि वीरोत्तमयोर्न कश्चिद्  
 ददर्श तस्मिन् समरे विशेषम् ॥ १६ ॥
 </details>
@@ -475,7 +475,7 @@ Indeed, that battle between the son of Surya and Bhima's son, characterised by a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतीव तच्चित्रमतुल्यरूपं  
+अतीव तच्-चित्रमतुल्य-रूपं  
 बभूव युद्धं रविभीमसून्वोः ।  
 समाकुलं शस्त्रनिपातघोरं  
 दिवीव राह्वंशुमतोः प्रमत्तम् ॥ १७ ॥
@@ -511,7 +511,7 @@ Indeed, that battle between the son of Surya and Bhima's son, characterised by a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घटोत्कचं यदा कर्णो न विशेषयते नृप।  
-ततः प्रादुश्चकारोग्रमस्त्रमस्त्रविदां वरः ॥ १८ ॥
+ततः प्रादुश् चकारोग्रमस्त्रमस्त्र-विदां वरः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ The welkin being covered with the darkness caused by that thick arrowy shower, a
 नैवाददानो न च संदधानो  
 न चेषुधीः स्पृश्यमानः कराग्रैः।  
 अदृश्यद् वै लाघवात् सूतपुत्रः  
-सर्वं बाणैश्छादयानोऽन्तरिक्षम् ॥ २३ ॥
+सर्वं बाणैश् छादयानो ऽन्तरि-क्षम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -702,7 +702,7 @@ So great was the lightness of hand displayed by the Suta's son, that none could 
 ततो मायां दारुणामन्तरिक्षे  
 घोरां भीमां विहितां राक्षसेन।  
 अपश्याम लोहिताभ्रप्रकाशां  
-देदीप्यन्तीमग्निशिखामिवोग्राम् ॥ २४ ॥
+देदीप्य् अन्तीमग्नि-शिखामिवोग्राम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -753,8 +753,8 @@ Then a fierce and terrible illusion was invoked into existence by the Rakshas in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शराः प्रापतन् रुक्मपुङ्खाः  
-शक्त्यृष्टिप्रासमुसलान्यायुधानि ।  
-परश्वधास्तैलधौताश्च खड्गाः  
+शक्त्य्-ऋष्टि-प्रासमुसलान्यायुधानि ।  
+परश्वधास् तैल-धौताश् च खड्गाः  
 प्रदीप्ताग्रास्तोमराः पट्टिशाश्च ॥ २६ ॥  
 मयूखिनः परिघा लोहबद्धा  
 गदाश्चित्राः शितधाराश्च शूलाः ।  
@@ -791,10 +791,10 @@ And large rocks fell from it, and thousands of thunderbolts with loud report, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महाशिलाश्चापतंस्तत्र तत्र  
+महा-शिलाश् चापतंस् तत्र तत्र  
 सहस्रशः साशनयश्च वज्राः ।  
 चक्राणि चानेकशतक्षुराणि  
-प्रादुर्बभूवुर्ज्वलनप्रभाणि ॥ २८ ॥
+प्रादुर्बभूवुर्ज्वलन-प्रभाणि ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -820,7 +820,7 @@ Loud became the uproar then of falling steeds slain by those shafts, and mighty 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तां शक्तिपाषाणपरश्वधानां  
+तां शक्ति-पाषाण–पर-श्वधानां  
 प्रासासिवज्राशनिमुद्‌गराणाम् ।  
 वृष्टिं विशालां ज्वलितां पतन्तीं  
 कर्णः शरौघैर्न शशाक हन्तुम् ॥ २९ ॥
@@ -868,7 +868,7 @@ Loud became the uproar then of falling steeds slain by those shafts, and mighty 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुभीमनानाविधशस्त्रपातै-  
+सुभीमनाना-विध-शस्त्रपातै-  
 र्घटोत्कचेनाभिहतं समन्तात् ।  
 दौर्योधनं वै बलमार्तरूप-  
 मावर्तमानं ददृशे भ्रमत् तत् ॥ ३१ ॥
@@ -963,7 +963,7 @@ Struck and crushed with those fierce shafts and darts and lances and maces and s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिवाश्च वैश्वानरदीप्तजिह्वाः  
+शिवाश्च वैश्वानर-दीप्त-जिह्वाः  
 सुभीमनादाः शतशो नदन्तीः ।  
 रक्षोगणान् नर्दतश्चापि वीक्ष्य  
 नरेन्द्र योधा व्यथिता बभूवुः ॥ ३४ ॥
@@ -987,7 +987,7 @@ Struck and crushed with those fierce shafts and darts and lances and maces and s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते दीप्तजिह्वानलतीक्ष्णदंष्ट्रा  
+ते दीप्त-जिह्वा-नल–तीक्ष्ण-दंष्ट्रा  
 विभीषणाः शैलनिकाशकायाः ।  
 नभोगताः शक्तिविषक्तहस्ता  
 मेघा व्यमुञ्चन्निव वृष्टिमुग्राम् ॥ ३५ ॥
@@ -1013,8 +1013,8 @@ Struck and crushed with those fierce shafts and darts and lances and maces and s
 
 तैराहतास्ते शरशक्तिशूलै-  
 र्गदाभिरुग्रैः परिघैश्च दीप्तैः ।  
-वज्रैः पिनाकैरशनिप्रहारैः  
-शतघ्निचक्रैर्मथिताश्च पेतुः ॥ ३६ ॥
+वज्रैः पिनाकैर् अशनि-प्रहारैः  
+शतघ्निचक्रैर् मथिताश् च पेतुः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1041,7 +1041,7 @@ Brave warriors, with weapons broken or loosened from their grasp, or deprived of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूला भुशुण्ड्योऽश्मगुडाः शतघ्न्यः  
-स्थूणाश्च कार्ष्णायसपट्टनद्धाः ।  
+स्थूणाश्च कार्ष्णायस-पट्टनद्धाः ।  
 तेऽवाकिरंस्तव पुत्रस्य सैन्यं  
 ततो रौद्रं कश्मलं प्रादुरासीत् ॥ ३७ ॥
 </details>
@@ -1263,7 +1263,7 @@ Indeed, during that terrible rout in which the soldiers showed no regard for one
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो बाणैरावृणोदन्तरिक्षं  
+ततो बाणैर् आवृणोदन्तरिक्षं  
 दिव्यां मायां योधयन् राक्षसस्य।  
 ह्रीमान् कुर्वन् दुष्करं चार्यकर्म  
 नैवामुह्यत् संयुगे सूतपुत्रः ॥ ४४ ॥
@@ -1317,8 +1317,8 @@ Only Karna, O king, could be seen there, drowned in that shower of weapons. Then
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेनोत्सृष्टा चक्रयुक्ता शतघ्नी  
-समं सर्वांश्चतुरोऽश्वाञ्जघान ।  
-ते जानुभिर्जगतीमन्वपद्यन्  
+समं सर्वांश् चतुरो ऽश्वाञ्जघान ।  
+ते जानुभिर् जगतीमन्वपद्यन्  
 गतासवो निर्दशनाक्षिजिह्वाः ॥ ४६ ॥
 </details>
 
@@ -1529,7 +1529,7 @@ Then Karna, seeing the Rakshasa alive at dead of night, and the Kuru army struck
 यां वै प्रादात् सूतपुत्राय शक्रः  
 शक्तिं श्रेष्ठां कुण्डलाभ्यां निमाय ॥ ५३ ॥  
 तां वै शक्तिं लेलिहानां प्रदीप्तां  
-पाशैर्युक्तामन्तकस्येव जिह्वाम् ।  
+पाशैर् युक्तामन्तकस्येव जिह्वाम् ।  
 मृत्योः स्वसारं ज्वलितामिवोल्कां  
 वैकर्तनः प्राहिणोद् राक्षसाय ॥ ५४ ॥
 </details>
@@ -1591,8 +1591,8 @@ Beholding that excellent and blazing weapon capable of piercing the body of ever
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा शक्तिं कर्णबाह्वन्तरस्थां  
-नेदुर्भूतान्यन्तरिक्षे नरेन्द्र ।  
-ववुर्वातास्तुमुलाश्चापि राजन्  
+नेदुर्भूतान्य् अन्तरिक्षे नरेन्द्र ।  
+ववुर्वातास् तुमुलाश्चापि राजन्  
 सनिर्घाता चाशनिर्गां जगाम ॥ ५६ ॥
 </details>
 
@@ -1617,7 +1617,7 @@ Beholding that excellent and blazing weapon capable of piercing the body of ever
 सा तां मायां भस्म कृत्वा ज्वलन्ती  
 भित्त्वा गाढं हृदयं राक्षसस्य।  
 ऊर्ध्वं ययौ दीप्यमाना निशायां  
-नक्षत्राणामन्तराण्याविवेश ॥ ५७ ॥
+नक्षत्राणाम् अन्तराण्याविवेश ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1641,7 +1641,7 @@ Beholding that excellent and blazing weapon capable of piercing the body of ever
 स निर्भिन्नो विविधैरस्त्रपूगै-  
 र्दिव्यैर्नागैर्मानुषै राक्षसैश्च ।  
 नदन् नादान् विविधान् भैरवांश्च  
-प्राणानिष्टांस्त्याजितः शक्रशक्त्या ॥ ५८ ॥
+प्राणान् इष्टांस् त्याजितः शक्रशक्त्या ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1662,7 +1662,7 @@ Beholding that excellent and blazing weapon capable of piercing the body of ever
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं चान्यच्चित्रमाश्चर्यरूपं  
+इदं चान्यच्-चित्रम् आश्चर्य-रूपं  
 चकारासौ कर्म शत्रुक्षयाय ।  
 तस्मिन् काले शक्तिनिर्भिन्नमर्मा  
 बभौ राजन् शैलमेघप्रकाशः ॥ ५९ ॥
@@ -1691,7 +1691,7 @@ Indeed, seeing that dart in Karna's hand, all creatures in the sky, O king, utte
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽन्तरिक्षादपतद् गतासुः  
+ततो ऽन्तरिक्षादपतद् गतासुः  
 स राक्षसेन्द्रो भुवि भिन्नदेहः।  
 अवाक्‌शिराः स्तब्धगात्रो विजिह्वो  
 घटोत्कचो महदास्थाय रूपम् ॥ ६० ॥

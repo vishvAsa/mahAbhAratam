@@ -48,7 +48,7 @@ _युधिष्ठिरने कहा—_ पितामह! आपन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणानां विशेषेण हव्यकव्यप्रतिग्रहे ।  
+ब्राह्मणानां विशेषेण हव्यकव्य-प्रतिग्रहे ।  
 नानाविधेषु भोज्येषु प्रायश्चित्तानि शंस मे ॥ २ ॥
 </details>
 
@@ -460,7 +460,7 @@ After the expiration of twelve days, and going through the purification ceremoni
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मृतस्य दशरात्रेण प्रायश्चित्तानि दापयेत्।  
-सावित्रीं रैवतीमिष्टिं कूष्माण्डमघमर्षणम् ॥ १७ ॥
+सावित्रीं रैवतीमिष्टिं कूष्माण्ड-मघमर्षणम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -538,7 +538,7 @@ The Brahmana who takes his food in the house of a dead person for three nights, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्तु शूद्रैः समश्नीयाद् ब्राह्मणोऽप्येकभोजने।  
+यस्तु शूद्रैः समश्नीयाद् ब्राह्मणोऽप्येक-भोजने।  
 अशौचं विधिवत् तस्य शौचमत्र विधीयते ॥ २० ॥
 </details>
 
@@ -568,7 +568,7 @@ The Brahmana who takes his food in the company of Sudras is purged from all impu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्तु वैश्यैः सहाश्नीयाद् ब्राह्मणोऽप्येकभोजने।  
+यस्तु वैश्यैः सहाश्नीयाद् ब्राह्मणोऽप्येक-भोजने।  
 स वै त्रिरात्रं दीक्षित्वा मुच्यते तेन कर्मणा ॥ २१ ॥
 </details>
 
@@ -588,7 +588,7 @@ The Brahmana who takes his food in the company of Sudras is purged from all impu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षत्रियैः सह योऽश्नीयाद् ब्राह्मणोऽप्येकभोजने।  
+क्षत्रियैः सह योऽश्नीयाद् ब्राह्मणोऽप्येक-भोजने।  
 आप्लुतः सह वासोभिस्तेन मुच्येत पाप्मना ॥ २२ ॥
 </details>
 
@@ -645,7 +645,7 @@ If a Brahmana takes his food with Kshatriyas, he should make expiation by bathin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रायश्चित्तं च शान्तिं च जुहुयात् तेन मुच्यते।  
-सावित्रीं रैवतीमिष्टिं कूष्माण्डमघमर्षणम् ॥ २४ ॥
+सावित्रीं रैवतीमिष्टिं कूष्माण्ड-मघमर्षणम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -675,8 +675,8 @@ The Savitri hymn should be recited and the Revati rites and Kushmanda penances s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथोच्छिष्टमथान्योन्यं सम्प्राशेन्नात्र संशयः ।  
-रोचना विरजा रात्रिर्मङ्गलालम्भनानि च ॥ २५ ॥
+तथोच्छिष्टम् अथान्योन्यं सम्प्राशेन्नात्र संशयः ।  
+रोचना विरजा रात्रिर् मङ्गलालम्भनानि च ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

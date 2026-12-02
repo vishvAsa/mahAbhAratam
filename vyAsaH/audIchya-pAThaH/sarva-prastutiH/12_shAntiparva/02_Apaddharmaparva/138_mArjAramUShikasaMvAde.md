@@ -55,7 +55,7 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 
 तदिच्छामि परां श्रोतुं बुद्धिं ते भरतर्षभ।  
 यथा राजा न मुह्येत शत्रुभिः परिवारितः ॥ २ ॥  
-धर्मार्थकुशलो राजा धर्मशास्त्रविशारदः ।  
+धर्मार्थकुशलो राजा धर्मशास्त्र-विशारदः ।  
 पृच्छामि त्वां कुरुश्रेष्ठ तन्मे व्याख्यातुमर्हसि ॥ ३ ॥
 </details>
 
@@ -82,7 +82,7 @@ I desire, O grandsire, to hear of that superior intelligence aided by which a ki
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शत्रुभिर्बहुभिर्ग्रस्तो यथा वर्तेत पार्थिवः।  
+शत्रुभिर् बहुभिर् ग्रस्तो यथा वर्तेत पार्थिवः।  
 एतदिच्छाम्यहं श्रोतुं सर्वमेव यथाविधि ॥ ४ ॥
 </details>
 
@@ -103,7 +103,7 @@ I desire, O grandsire, to hear of that superior intelligence aided by which a ki
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विषमस्थं हि राजानं शत्रवः परिपन्थिनः।  
-बहवोऽप्येकमुद्धर्तुं यतन्ते पूर्वतापिताः ॥ ५ ॥
+बहवोऽप्य् एकम् उद्धर्तुं यतन्ते पूर्वतापिताः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -245,7 +245,7 @@ When those that have indications of friends really become his foes, what should 
 
 एतद् वै सर्वकृत्यानां परं कृत्यं परंतप।  
 नैतस्य कश्चिद् वक्तास्ति श्रोता वापि सुदुर्लभः ॥ १० ॥  
-ऋते शान्तनवाद् भीष्मात्‌ सत्यसंधाज्जितेन्द्रियात्।  
+ऋते शान्तनवाद् भीष्मात्‌ सत्य-संधाज्जितेन्द्रियात्।  
 तदन्विष्य महाभाग सर्वमेतद् वदस्व मे ॥ ११ ॥
 </details>
 
@@ -419,7 +419,7 @@ Some time after, a Chandala came into the forest and built a hut for himself.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 मार्जारस्य च संवादं न्यग्रोधे मूषिकस्य च ॥ १८ ॥
 </details>
 
@@ -1192,7 +1192,7 @@ There are the mongoose and the owl, both waiting with evil intent.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं विचिन्तयामास मूषिकः शत्रुचेष्टितम् ॥ ४८ ॥  
-ततोऽर्थगतितत्त्वज्ञः संधिविग्रहकालवित् ।  
+ततो ऽर्थगति-तत्त्व-ज्ञः संधिविग्रहकालवित् ।  
 सान्त्वपूर्वमिदं वाक्यं मार्जारं मूषिकोऽब्रवीत् ॥ ४९ ॥
 </details>
 
@@ -1322,7 +1322,7 @@ I am exceedingly frightened by it.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं हि नकुलोलूकं पापबुद्ध्याभिसंस्थितम्।  
+इदं हि नकुलोलूकं पाप-बुद्ध्याभिसंस्थितम्।  
 न धर्षयति मार्जार तेन मे स्वस्ति साम्प्रतम् ॥ ५४ ॥
 </details>
 
@@ -1342,7 +1342,7 @@ I am exceedingly frightened by it.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कूजंश्चपलनेत्रोऽयं कौशिको मां निरीक्षते।  
+कूजंश्चपल-नेत्रो ऽयं कौशिको मां निरीक्षते।  
 नगशाखाग्रगः पापस्तस्याहं भृशमुद्विजे ॥ ५५ ॥
 </details>
 
@@ -1542,7 +1542,7 @@ Thou needst have no fear now.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा तु पलितस्तमर्थमुभयोर्हितम् ।  
+एवमुक्त्वा तु पलितस् तम् अर्थम् उभयोर् हितम् ।  
 हेतुमद् ग्रहणीयं च कालापेक्षी न्यवेक्ष्य च ॥ ६४ ॥
 </details>
 
@@ -1587,7 +1587,7 @@ Without my help, O cat, thou wilt not succeed in tearing the net.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बुद्धिमान् वाक्यसम्पन्नस्तद्वाक्यमनुवर्णयन् ।  
+बुद्धिमान् वाक्य-सम्पन्नस् तद् वाक्यम् अनुवर्णयन् ।  
 स्वामवस्थां समीक्ष्याथ साम्नैव प्रत्यपूजयत् ॥ ६६ ॥
 </details>
 
@@ -1612,7 +1612,7 @@ I, however, shall cut the net for serving thee, if thou abstain from killing me.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तीक्ष्णाग्रदशनो मणिवैदूर्यलोचनः ।  
+ततस् तीक्ष्णाग्र-दशनो मणिवैदूर्यलोचनः ।  
 मूषिकं मन्दमुद्वीक्ष्य मार्जारो लोमशोऽब्रवीत् ॥ ६७ ॥
 </details>
 
@@ -1657,7 +1657,7 @@ Thou hast lived on this tree and I have lived at its foot. Both of us have dwelt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहं हि भृशमापन्नस्त्वमापन्नतरो मम।  
+अहं हि भृशम् आपन्नस्त्वमापन्नतरो मम।  
 द्वयोरापन्नयोः संधिः क्रियतां मा चिराय च ॥ ६९ ॥
 </details>
 
@@ -1734,7 +1734,7 @@ I will rescue thee, and thou also wilt rescue me.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवमुक्तः पलितो मार्जारं वशमागतम्।  
-वाक्यं हितमुवाचेदमभिनीतार्थमर्थवित् ॥ ७२ ॥
+वाक्यं हितमुवाचेदम् अभिनीतार्थम् अर्थ-वित् ॥ ७२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2243,7 +2243,7 @@ Do not be impatient, O friend!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तस्त्वरता तेन मतिमान् पलितोऽब्रवीत्।  
-मार्जारमकृतप्रज्ञं पथ्यमात्महितं वचः ॥ ९३ ॥
+मार्जारमकृत-प्रज्ञं पथ्यमात्महितं वचः ॥ ९३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2549,7 +2549,7 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमेवंवादिनं प्राज्ञः शास्त्रबुद्धिसमन्वितः ।  
+तमेवंवादिनं प्राज्ञः शास्त्र-बुद्धि-समन्वितः ।  
 उवाचेदं वचः श्रेष्ठं मार्जारं मूषिकस्तदा ॥ १०६ ॥
 </details>
 
@@ -2752,7 +2752,7 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोः संवदतोरेवं तथैवापन्नयोर्द्वयोः ॥ ११४ ॥  
+तयोः संवदतोरेवं तथैवापन्नयोर् द्वयोः ॥ ११४ ॥  
 क्षयं जगाम सा रात्रिर्लोमशं त्वाविशद् भयम्।
 </details>
 
@@ -2820,7 +2820,7 @@ Of a large mouth that extended from car to car, and exceedingly filthy, his ears
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्‌वा यमदूताभं मार्जारस्त्रस्तचेतनः ॥ ११७ ॥  
+तं दृष्ट्‌वा यमदूताभं मार्जारस् त्रस्त-चेतनः ॥ ११७ ॥  
 उवाच वचनं भीतः किमिदानीं करिष्यसि।
 </details>
 
@@ -2935,7 +2935,7 @@ Beholding the individual who resembled a messenger of Yama, the cat became fille
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततश्चिच्छेद तं पाशं मार्जारस्य च मूषिकः ॥ १२१ ॥  
-विप्रमुक्तोऽथ मार्जारस्तमेवाभ्यपतद् द्रुमम् ।  
+विप्रमुक्तोऽथ मार्जारस् तमेवाभ्यपतद् द्रुमम् ।  
 स तस्मात्‌ सम्भ्रमावर्तान्मुक्तो घोरेण शत्रुणा ॥ १२२ ॥  
 बिलं विवेश पलितः शाखां लेभे स लोमशः।
 </details>
@@ -3099,7 +3099,7 @@ Be thou the lord of both my body and home.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्कृतोऽहं त्वया मित्र सामर्थ्यादात्मनः सखे।  
-स मां मित्रत्वमापन्नमुपभोक्तुं त्वमर्हसि ॥ १२९ ॥
+स मां मित्रत्वम् आपन्नम् उपभोक्तुं त्वमर्हसि ॥ १२९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3331,7 +3331,7 @@ He who regards his own interests ensured as long as another person lives and thi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नास्ति जातु रिपुर्नाम मित्रं नाम न विद्यते।  
-सामर्थ्ययोगाज्जायन्ते मित्राणि रिपवस्तथा ॥ १३९ ॥
+सामर्थ्य-योगाज् जायन्ते मित्राणि रिपवस्तथा ॥ १३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3679,7 +3679,7 @@ The affection between us arose from a sufficient cause.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थार्थी जीवलोकोऽयं न कश्चित्‌ कस्यचित् प्रियः।  
-सख्यं सोदर्ययोर्भ्रात्रोर्दम्पत्योर्वा परस्परम् ॥ १५२ ॥  
+सख्यं सोदर्ययोर् भ्रात्रोर् दम्-पत्योर् वा परस्परम् ॥ १५२ ॥  
 कस्यचिन्नाभिजानामि प्रीतिं निष्कारणामिह ।
 </details>
 
@@ -3738,7 +3738,7 @@ That cause exists no longer.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रियो भवति दानेन प्रियवादेन चापरः ॥ १५४ ॥  
-मन्त्रहोमजपैरन्यः कार्यार्थं प्रीयते जनः।
+मन्त्र-होम-जपैर् अन्यः कार्यार्थं प्रीयते जनः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3825,7 +3825,7 @@ Without it, that friendship also has passed away. Thou art by nature my foe.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कालो हेतुं विकुरुते स्वार्थस्तमनुवर्तते ॥ १५७ ॥  
+कालो हेतुं विकुरुते स्वार्थस् तम् अनुवर्तते ॥ १५७ ॥  
 स्वार्थं प्राज्ञोऽभिजानाति प्राज्ञं लोकोऽनुवर्तते।  
 न त्वीदृशं त्वया वाच्यं विदुषि स्वार्थपण्डिते ॥ १५८ ॥
 </details>
@@ -4372,7 +4372,7 @@ Persons who are mindful of protecting their own selves and who do all their acts
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऐश्वर्यधनरत्नानां प्रत्यमित्रे निवर्तताम् ॥ १७९ ॥  
-दृष्ट्‌वा हि पुनरावृत्तिर्जीवतामिति नः श्रुतम्।
+दृष्ट्‌वा हि पुनर्-आवृत्तिर् जीवताम् इति नः श्रुतम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4428,7 +4428,7 @@ They that are weak always know him for a foe who is possessed of greater strengt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मरक्षणतन्त्राणां सुपरीक्षितकारिणाम् ॥ १८१ ॥  
+आत्म-रक्षण-तन्त्राणां सुपरीक्षितकारिणाम् ॥ १८१ ॥  
 आपदो नोपपद्यन्ते पुरुषाणां स्वदोषजाः।
 </details>
 
@@ -4455,7 +4455,7 @@ They that are weak always know him for a foe who is possessed of greater strengt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शत्रून् सम्यग् विजानन्ति दुर्बला ये बलीयसः ॥ १८२ ॥  
-न तेषां चाल्यते बुद्धिः शास्त्रार्थकृतनिश्चया।
+न तेषां चाल्यते बुद्धिः शास्त्रार्थ-कृत-निश्चया।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4746,7 +4746,7 @@ For all that, however, I cannot trust thee. It is impossible for thee, by such e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मात् सर्वास्ववस्थासु रक्षेज्जीवितमात्मनः ॥ १९५ ॥  
+तस्मात् सर्वास्ववस्थासु रक्षेज्जीवितम् आत्मनः ॥ १९५ ॥  
 द्रव्याणि संततिश्चैव सर्वं भवति जीवितः।
 </details>
 
@@ -4777,7 +4777,7 @@ O cat, one like myself should always guard ones life from persons like thee.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संक्षेपो नीतिशास्त्राणामविश्वासः परो मतः ॥ १९६ ॥  
+संक्षेपो नीति-शास्त्राणामविश्वासः परो मतः ॥ १९६ ॥  
 नृषु तस्मादविश्वासः पुष्कलं हितमात्मनः।
 </details>
 
@@ -4840,7 +4840,7 @@ While the mouse thus spake, the cat, frightened at the mention of the hunter, ha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वद्विधेभ्यो मया ह्यात्मा रक्ष्यो मार्जार सर्वदा ॥ १९८ ॥  
-रक्ष त्वमपि चात्मानं चाण्डालाज्जातिकिल्बिषात्।
+रक्ष त्वमपि चात्मानं चाण्डालाज् जाति-किल्बिषात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4865,7 +4865,7 @@ While the mouse thus spake, the cat, frightened at the mention of the hunter, ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तस्य ब्रुवतस्त्वेवं संत्रासाज्जातसाध्वसः ॥ १९९ ॥  
+स तस्य ब्रुवतस्त्वेवं संत्रासाज् जात-साध्वसः ॥ १९९ ॥  
 शाखां हित्वा जवेनाशु मार्जारः प्रययौ ततः।
 </details>
 
@@ -4891,7 +4891,7 @@ While the mouse thus spake, the cat, frightened at the mention of the hunter, ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शास्त्रार्थतत्त्वज्ञो बुद्धिसामर्थ्यमात्मनः ॥ २०० ॥  
+ततः शास्त्रार्थतत्त्वज्ञो बुद्धि-सामर्थ्यम् आत्मनः ॥ २०० ॥  
 विश्राव्य पलितः प्राज्ञो बिलमन्यज्जगाम ह।
 </details>
 
@@ -4929,7 +4929,7 @@ Having thus displayed his power of understanding, the mouse Palita also, convers
 एवं प्रज्ञावता बुद्ध्या दुर्बलेन महाबलाः ॥ २०१ ॥  
 एकेन बहवोऽमित्राः पलितेनाभिसंधिताः ।  
 अरिणापि समर्थेन संधिं कुर्वीत पण्डितः ॥ २०२ ॥  
-मूषिकश्च बिडालश्च मुक्तावन्योन्यसंश्रयात् ।
+मूषिकश्च बिडालश्च मुक्ताव् अन्योन्य-संश्रयात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5051,7 +5051,7 @@ He, on the other hand, who is destitute of wisdom suffers himself, in consequenc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादभीतवद् भीतो विश्वस्तवदविश्वसन् ॥ २०६ ॥  
+तस्मादभीतवद् भीतो विश्वस्तवद् अविश्वसन् ॥ २०६ ॥  
 न ह्यप्रमत्तश्चलति चलितो वा विनश्यति।
 </details>
 
@@ -5109,7 +5109,7 @@ It is necessary, therefore, that, in fear one should seem to be fearless, and wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतज्ज्ञात्वा महाराज शास्त्रार्थमभिगम्य च ॥ २०८ ॥  
-अभियुक्तोऽप्रमत्तश्च प्राग्भयाद् भीतवच्चरेत् ।
+अभियुक्तो ऽप्रमत्तश् च प्राग्भयाद् भीतवच्चरेत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5140,7 +5140,7 @@ One who acts with such heedfulness never trips, or tripping, is never ruined.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीतवत् संनिधिः कार्यः प्रतिसंधिस्तथैव च ॥ २०९ ॥  
-भयादुत्पद्यते बुद्धिरप्रमत्ताभियोगजा ।
+भयादुत्पद्यते बुद्धिरप्रमत्ताभियोग-जा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5227,7 +5227,7 @@ Even thus should one conduct oneself, O king, as they have said that are convers
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादभीतवद् भीतो विश्वस्तवदविश्वसन् ॥ २१२ ॥  
+तस्मादभीतवद् भीतो विश्वस्तवद् अविश्वसन् ॥ २१२ ॥  
 कार्याणां गुरुतां प्राप्य नानृतं किंचिदाचरेत्।
 </details>
 
@@ -5289,7 +5289,7 @@ Thus have I recited to thee, O Yudhishthira, the old story (of the mouse and the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपलभ्य मतिं चाग्य्रामरिमित्रान्तरं तथा ॥ २१४ ॥  
+उपलभ्य मतिं चाग्य्रामरि-मित्रान्तरं तथा ॥ २१४ ॥  
 संधिविग्रहकालौ च मोक्षोपायस्तथैव च।
 </details>
 

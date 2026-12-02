@@ -136,7 +136,7 @@ A warrior whose armour has fallen off, or who begs for quarter, saying, 'I am th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नार्वाक्संवत्सरात् कन्या प्रष्टव्या विक्रमाहृता।  
-एवमेव धनं सर्वं यच्चान्यत्सहसाऽऽहृतम् ॥ ५ ॥
+एवमेव धनं सर्वं यच्चान्यत् सहसाऽऽहृतम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -166,7 +166,7 @@ Whether he says or does not say this, the vanquished foe, by living for a year i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तु वध्यधनं तिष्ठेत् पिबेयुर्ब्राह्मणाः पयः।  
-युञ्जीरन्नप्यनडुहः क्षन्तव्यं वा तदा भवेत् ॥ ६ ॥
+युञ्जीरन्न् अप्य् अनडुहः क्षन्तव्यं वा तदा भवेत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -191,7 +191,7 @@ Whether he says or does not say this, the vanquished foe, by living for a year i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज्ञा राजैव योद्धव्यस्तथा धर्मो विधीयते।  
-नान्यो राजानमभ्यस्येदराजन्यः कथञ्चन ॥ ७ ॥
+नान्यो राजानम् अभ्यस्येदराजन्यः कथञ्चन ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -345,8 +345,8 @@ A king desirous of obtaining victory should never follow such conduct.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भुज्यमाना ह्ययोगेन स्वराष्ट्रादभितापिताः ।  
-अमित्रास्तमुपासीरन् व्यसनौघप्रतीक्षिणः ॥ १३ ॥
+भुज्यमाना ह्ययोगेन स्वराष्ट्राद् अभितापिताः ।  
+अमित्रास्तमुपासीरन् व्यसनौघ-प्रतीक्षिणः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ A king desirous of obtaining victory should never follow such conduct.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमित्रोपग्रहं चास्य ते कुर्युः क्षिप्रमापदि।  
-संतुष्टाः सर्वतो राजन् राजव्यसनकाङ्क्षिणः ॥ १४ ॥
+संतुष्टाः सर्वतो राजन् राजव्य्-असन-काङ्क्षिणः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

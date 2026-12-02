@@ -314,8 +314,8 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्च त्रयाणां वर्णानामिच्छेदाश्रमसेवनम् ।  
-चातुराश्रम्यदृष्टांश्च धर्मांस्तान् शृणु पाण्डव ॥ ११ ॥
+यश्च त्रयाणां वर्णानाम् इच्छेद् आश्रम-सेवनम् ।  
+चातुराश्रम्य-दृष्टांश् च धर्मांस्तान् शृणु पाण्डव ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,7 +406,7 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतकृत्यो वयोऽतीतो राज्ञः कृतपरिश्रमः।  
-वैश्यो गच्छेदनुज्ञातो नृपेणाश्रमसंश्रयम् ॥ १५ ॥
+वैश्यो गच्छेदनुज्ञातो नृपेणाश्रम-संश्रयम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -725,7 +725,7 @@ all kinds of learning are connected with them; and all kinds of worldly behaviou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा जीवाः प्राकृतैर्वध्यमाना  
-धर्मश्रुतानामुपपीडनाय ।  
+धर्म-श्रुतानाम् उपपीडनाय ।  
 एवं धर्मा राजधर्मैर्वियुक्ताः  
 संचिन्वन्तो नाद्रियन्ते स्वधर्मम् ॥ ३० ॥
 </details>

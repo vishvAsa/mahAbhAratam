@@ -82,7 +82,7 @@ After the rout of that force by the high-souled son of Hridika, and upon the Par
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उवाच सारथिं तत्र क्रोधामर्षसमन्वितः।  
+उवाच सारथिं तत्र क्रोधामर्ष-समन्वितः।  
 हार्दिक्याभिमुखं सूत कुरु मे रथमुत्तमम् ॥ ४ ॥
 </details>
 
@@ -148,7 +148,7 @@ Hridika's son, Kritavarman, then excited with wrath, covered the grandson of Sin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतवर्मा तु हार्दिक्यः शैनेयं निशितैः शरैः।  
-अवाकिरत्‌ सुसंक्रुद्धस्ततोऽक्रुद्ध्यत्‌ स सात्यकिः ॥ ७ ॥
+अवाकिरत्‌ सुसंक्रुद्धस् ततोऽक्रुद्ध्यत्‌ स सात्यकिः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -295,7 +295,7 @@ Beholding, however, that army of thine that abounded with cars, steeds, elephant
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पराजित्य तु संहृष्टः कृतवर्माणमाहवे।  
-यन्तारमब्रवीच्छूरः शनैर्याहीत्यसम्भ्रमम् ॥ १३ ॥
+यन्तारम् अब्रवीच् छूरः शनैर्याहीत्य-सम्भ्रमम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -314,8 +314,8 @@ Beholding, however, that army of thine that abounded with cars, steeds, elephant
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृष्ट्वा तु तव तत् सैन्यं रथाश्वद्विपसंकुलम्।  
-पदातिजनसम्पूर्णमब्रवीत् सारथिं पुनः ॥ १४ ॥
+दृष्ट्वा तु तव तत् सैन्यं रथाश्वद्-विपसंकुलम्।  
+पदाति-जन-सम्पूर्णम् अब्रवीत् सारथिं पुनः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -488,7 +488,7 @@ Thus addressed, the charioteer, obedient to Satwata's will, proceeded slowly.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमूहुः सारथेर्वश्या वल्गमाना हयोत्तमाः ॥ २० ॥  
-वायुवेगसमाः संख्ये कुन्देन्दुरजतप्रभाः ।
+वायुवेगसमाः संख्ये कुन्देन्दु-रजत-प्रभाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -520,7 +520,7 @@ As he advanced to battle, drawn by those excellent steeds of the hue of a conch,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आपतन्तं रणे तं तु शङ्खवर्णैर्हयोत्तमैः ॥ २१ ॥  
+आपतन्तं रणे तं तु शङ्ख-वर्णैर् हयोत्तमैः ॥ २१ ॥  
 परिवव्रुस्ततः शूरा गजानीकेन सर्वतः।  
 किरन्तो विविधांस्तीक्ष्णान् सायकाल्ँलघुवेधिनः ॥ २२ ॥
 </details>
@@ -550,7 +550,7 @@ As he advanced to battle, drawn by those excellent steeds of the hue of a conch,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्वतो निशितैर्बाणैर्गजानीकमयोधयत् ।  
+सात्वतो निशितैर् बाणैर् गजानीक-मयोधयत् ।  
 पर्वतानिव वर्षेण तपान्ते जलदो महान् ॥ २३ ॥
 </details>
 
@@ -575,7 +575,7 @@ Satwata also fought with that elephant division, shooting his keen shafts, like 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वज्राशनिसमस्पर्शैर्वध्यमानाः शरैर्गजाः ।  
+वज्राशनिसमस्पर्शैर् वध्यमानाः शरैर्गजाः ।  
 प्राद्रवन् रणमुत्सृज्य शिनिवीरसमीरितैः ॥ २४ ॥
 </details>
 
@@ -606,9 +606,9 @@ Those elephants slaughtered with those shafts, whose touch resembled thunder spe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शीर्णदन्ता विरुधिरा भिन्नमस्तकपिण्डिकाः ।  
+शीर्णदन्ता विरुधिरा भिन्न-मस्तक-पिण्डिकाः ।  
 विशीर्णकर्णास्यकरा विनियन्तृपताकिनः ॥ २५ ॥  
-सम्भिन्नमर्मघण्टाश्च विनिकृत्तमहाध्वजाः ।  
+सम्भिन्नम् अर्म-घण्टाश् च विनिकृत्तमहाध्वजाः ।  
 हतारोहा दिशो राजन् भेजिरे भ्रष्टकम्बलाः ॥ २६ ॥
 </details>
 
@@ -636,8 +636,8 @@ Those elephants slaughtered with those shafts, whose touch resembled thunder spe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रुवन्तो विविधान् नादान् जलदोपमनिःस्वनाः।  
-नाराचैर्वत्सदन्तैश्च भल्लैरञ्जलिकैस्तथा ॥ २७ ॥  
-क्षुरप्रैरर्धचन्द्रैश्च सात्वतेन विदारिताः ।  
+नाराचैर्वत्सद्-अन्तैश् च भल्लैरञ्जलिकैस्तथा ॥ २७ ॥  
+क्षुरप्रैरर्ध-चन्द्रैश् च सात्वतेन विदारिताः ।  
 क्षरन्तोऽसृक् तथा मूत्रं पुरीषं च प्रदुद्रुवुः ॥ २८ ॥
 </details>
 
@@ -674,7 +674,7 @@ Many amongst them, O monarch, mangled by Satwata with long shafts and calf-tooth
 
 बभ्रमुश्च स्खलुश्चान्ये पेतुर्मम्लुस्तथापरे ।  
 एवं तत् कुञ्जरानीकं युयुधानेन पीडितम् ॥ २९ ॥  
-शरैरग्न्यर्कसंकाशैः प्रदुद्राव समन्ततः ।
+शरैरग्न्य्-अर्क-संकाशैः प्रदुद्राव समन्ततः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -956,8 +956,8 @@ And then, O Bharata, smiling the while, the heroic ruler of the Magadhas pierced
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विद्धो बहुभिर्बाणैर्जलसंधेन वीर्यवान् ॥ ३९ ॥  
-नाकम्पत महाबाहुस्तदद्भुतमिवाभवत् ।
+स विद्धो बहुभिर् बाणैर् जल-संधेन वीर्यवान् ॥ ३९ ॥  
+नाकम्पत महा-बाहुस् तद् अद्भुतम् इवाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1125,7 +1125,7 @@ That terrible lance, passing through the left arm of Madhava in fierce battle, e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्भिन्ने तु भुजे सव्ये सात्यकिः सत्यविक्रमः ॥ ४५ ॥  
-त्रिंशद्भिर्विशिखैस्तीक्ष्णैर्जलसंधमताडयत् ।
+त्रिंशद्भिर् विशिखैस् तीक्ष्णैर् जल-संध-मताडयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1156,7 +1156,7 @@ Satyaki, of prowess incapable of being baffled, struck Jalasandha with thirty ke
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रगृह्य तु ततः खड्गं जलसंधो महाबलः ॥ ४६ ॥  
-आर्षभं चर्म च महच्छतचन्द्रकसंकुलम्।  
+आर्षभं चर्म च महच्छतचन्द्रक-संकुलम्।  
 आविध्य च ततः खड्‌गं सात्वतायोत्ससर्ज ह ॥ ४७ ॥
 </details>
 
@@ -1227,7 +1227,7 @@ Cutting off the bow of Sini's grandson, that scimitar fell down on the earth, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथान्यद् धनुरादाय सर्वकायावदारणम् ।  
-शालस्कन्धप्रतीकाशमिन्द्राशनिसमस्वनम् ॥ ४९ ॥  
+शाल-स्कन्ध-प्रतीकाशमिन्द्राशनिसमस्वनम् ॥ ४९ ॥  
 विस्फार्य विव्यधे क्रुद्धो जलसंधं शरेण ह।
 </details>
 
@@ -1260,7 +1260,7 @@ Then Yuyudhana took up another bow capable of piercing everybody, large as a Sal
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः साभरणौ बाहू क्षुराभ्यां माधवोत्तमः ॥ ५० ॥  
-सात्यकिर्जलसंधस्य चिच्छेद प्रहसन्निव ।
+सात्यकिर् जल-संधस्य चिच्छेद प्रहसन्निव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1318,7 +1318,7 @@ Thereupon, those two arms, looking like a couple of spiked maces, fell down from
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सुदंष्ट्रं सुमहच्चारुकुण्डलमण्डितम् ॥ ५२ ॥  
+ततः सुदंष्ट्रं सुमहच् चारु-कुण्डलमण्डितम् ॥ ५२ ॥  
 क्षुरेणास्य तृतीयेन शिरश्चिच्छेद सात्यकिः।
 </details>
 
@@ -1349,7 +1349,7 @@ Thereupon, those two arms, looking like a couple of spiked maces, fell down from
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्पातितशिरोबाहुकबन्धं भीमदर्शनम् ॥ ५३ ॥  
+तत्-पातित-शिरो-बाहुक-बन्धं भीमदर्शनम् ॥ ५३ ॥  
 द्विरदं जलसंधस्य रुधिरेणाभ्यषिञ्चत ।
 </details>
 
@@ -1536,7 +1536,7 @@ Thy warriors then, turning their faces, fled away in all directions. Indeed, des
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतस्मिन्नन्तरे राजन् द्रोणः शस्त्रभृतां वरः ॥ ५९ ॥  
-अभ्ययाज्जवनैरश्वैर्युयुधानं महारथम् ।
+अभ्ययाज् जवनैर् अश्वैर् युयुधानं महारथम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

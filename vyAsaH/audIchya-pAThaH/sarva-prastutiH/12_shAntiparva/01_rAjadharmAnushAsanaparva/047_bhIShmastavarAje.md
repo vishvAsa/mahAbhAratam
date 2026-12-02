@@ -76,7 +76,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 (शुक्लपक्षस्य चाष्टम्यां माघमासस्य पार्थिव।  
 प्राजापत्ये च नक्षत्रे मध्यं प्राप्ते दिवाकरे॥)  
 निवृत्तमात्रे त्वयन उत्तरे वै दिवाकरे।  
-समावेशयदात्मानमात्मन्येव समाहितः ॥ ३ ॥
+समावेशयद् आत्मानम् आत्मन्येव समाहितः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -137,15 +137,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 हारीतलोमशाभ्यां च तथाऽऽत्रेयेण धीमता ॥ ७ ॥  
 बृहस्पतिश्च शुक्रश्च च्यवनश्च महामुनिः।  
 सनत्कुमारः कपिलो वाल्मीकिस्तुम्बुरुः कुरुः ॥ ८ ॥  
-मौद्‌गल्यो भार्गवो रामस्तृणबिन्दुर्महामुनिः ।  
+मौद्‌गल्यो भार्गवो रामस्तृण-बिन्दुर् महा-मुनिः ।  
 पिप्पलादोऽथ वायुश्च संवर्तः पुलहः कचः ॥ ९ ॥  
 काश्यपश्च पुलस्त्यश्च क्रतुर्दक्षः पराशरः।  
 मरीचिरंगिराः काश्यो गौतमो गालवो मुनिः ॥ १० ॥  
 धौम्यो विभाण्डो माण्डव्यो धौम्रः कृष्णानुभौतिकः।  
 उलूकः परमो विप्रो मार्कण्डेयो महामुनिः ॥ ११ ॥  
 भास्करिः पूरणः कृष्णः सूतः परमधार्मिकः।  
-एतैश्चान्यैर्मुनिगणैर्महाभागैर्महात्मभिः ॥ १२ ॥  
-श्रद्धादमशमोपेतैर्वृतश्चन्द्र इव ग्रहैः ।
+एतैश्चान्यैर्मुनि-गणैर् महा-भागैर् महात्मभिः ॥ १२ ॥  
+श्रद्धादमशमोपेतैर्वृतश् चन्द्र इव ग्रहैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,7 +349,7 @@ Thou art as immobile now, O Madhava, as a wooden post or a stone.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारायणादृषिगणास्तथा सिद्धमहोरगाः ॥ १९ ॥  
+नारायणादृषि-गणास् तथा सिद्धमहोरगाः ॥ १९ ॥  
 देवा देवर्षयश्चैव यं विदुः परमव्ययम्।
 </details>
 
@@ -369,7 +369,7 @@ Thou art as immobile now, O Madhava, as a wooden post or a stone.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवदानवगन्धर्वा यक्षराक्षसपन्नगाः ॥ २० ॥  
+देवदानवगन्धर्वा यक्ष-राक्षस-पन्नगाः ॥ २० ॥  
 यं न जानन्ति को ह्येष कुतो वा भगवानिति।
 </details>
 
@@ -435,7 +435,7 @@ Thou art as immobile now, O Madhava, as a wooden post or a stone.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हरिं सहस्रशिरसं सहस्रचरणेक्षणम् ॥ २३ ॥  
-सहस्रबाहुमुकुटं सहस्रवदनोज्ज्वलम् ।
+सहस्रबाहुमुकुटं सहस्र-वदनोज्ज्वलम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -509,7 +509,7 @@ Thou art as immobile now, O Madhava, as a wooden post or a stone.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्भिश्चतुरात्मानं सत्त्वस्थं सात्वतां पतिम्।  
+चतुर्भिश्चतुर्-आत्मानं सत्त्वस्थं सात्वतां पतिम्।  
 यं दिव्यैर्देवमर्चन्ति गुह्यैः परमनामभिः ॥ २७ ॥
 </details>
 
@@ -585,9 +585,9 @@ Thou art as immobile now, O Madhava, as a wooden post or a stone.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यमनन्यो व्यपेताशीरात्मानं वीतकल्मषम् ।  
-दृष्ट्यानन्त्याय गोविन्दं पश्यत्यात्मानमात्मनि ॥ ३० ॥  
-अतिवाय्विन्द्रकर्माणमतिसूर्यातितेजसम् ।  
-अतिबुद्धीन्द्रियात्मानं तं प्रपद्ये प्रजापतिम् ॥ ३१ ॥
+दृष्ट्यानन्त्याय गोविन्दं पश्यत्यात्मानम् आत्मनि ॥ ३० ॥  
+अतिवाय्व्-इन्द्र-कर्माणमतिसूर्यातितेजसम् ।  
+अति-बुद्धीन्द्रियात्मानं तं प्रपद्ये प्रजापतिम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -648,7 +648,7 @@ Thou art as immobile as a mass of rock.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यमेकं बहुधाऽऽत्मानं प्रादुर्भूतमधोक्षजम् ।  
+यमेकं बहुधाऽऽत्मानं प्रादुर्भूतम् अधोक्षजम् ।  
 नान्यभक्ताः क्रियावन्तो यजन्ते सर्वकामदम् ॥ ३३ ॥  
 यमाहुर्जगतः कोशं यस्मिन् संनिहिताः प्रजाः।  
 यस्मिल्ँलोकाः स्फुरन्तीमे जले शकुनयो यथा ॥ ३४ ॥  
@@ -657,7 +657,7 @@ Thou art as immobile as a mass of rock.
 यं सुरासुरगन्धर्वाः सिद्धा ऋषिमहोरगाः।  
 प्रयता नित्यमर्चन्ति परमं दुःखभेषजम् ॥ ३६ ॥  
 अनादिनिधनं देवमात्मयोनिं सनातनम् ।  
-अप्रेक्ष्यमनभिज्ञेयं हरिं नारायणं प्रभुम् ॥ ३७ ॥
+अप्रेक्ष्यम् अनभिज्ञेयं हरिं नारायणं प्रभुम् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -710,7 +710,7 @@ If I am fit to hear the cause, if it is no secret of thine, dispel, O god, my do
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यं वै विश्वस्य कर्तारं जगतस्तस्थुषां पतिम्।  
-वदन्ति जगतोऽध्यक्षमक्षरं परमं पदम् ॥ ३८ ॥
+वदन्ति जगतोऽध्यक्षम् अक्षरं परमं पदम् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -736,7 +736,7 @@ If I am fit to hear the cause, if it is no secret of thine, dispel, O god, my do
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हिरण्यवर्णं यं गर्भमदितेर्दैत्यनाशनम् ।  
+हिरण्यवर्णं यं गर्भम् अदितेर् दैत्य-नाशनम् ।  
 एकं द्वादशधा जज्ञे तस्मै सूर्यात्मने नमः ॥ ३९ ॥
 </details>
 
@@ -793,7 +793,7 @@ Thou art the Creator and thou art the Destroyer.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(हुताशनमुखैर्देवैर्धार्यते सकलं जगत् ।  
+(हुताशन-मुखैर् देवैर्धार्यते सकलं जगत् ।  
 हविःप्रथमभोक्ता यस्तस्मै होत्रात्मने नमः॥)
 </details>
 
@@ -930,7 +930,7 @@ Thou art the first and the foremost of Beings.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः सुपर्णा यजुर्नामच्छन्दोगात्रस्त्रिवृच्छिराः ।  
+यः सुपर्णा यजुर्नामच्-छन्दोगात्रस् त्रि-वृच्छिराः ।  
 रथन्तरं बृहत् साम तस्मै स्तोत्रात्मने नमः ॥ ४५ ॥
 </details>
 
@@ -986,7 +986,7 @@ Thou art the first and the foremost of Beings.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पादाङ्गं संधिपर्वाणं स्वरव्यञ्जनभूषणम् ।  
+पादाङ्गं संधिपर्वाणं स्वर-व्यञ्जन-भूषणम् ।  
 यमाहुरक्षरं दिव्यं तस्मै वागात्मने नमः ॥ ४७ ॥
 </details>
 
@@ -1091,7 +1091,7 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्तबुद्ध्यहंकारमनोबुद्धीन्द्रियाणि च ।  
+अव्यक्त-बुद्ध्य्-अहंकार–मनो-बुद्धीन्द्रियाणि च ।  
 तन्मात्राणि विशेषाश्च तस्मै तत्त्वात्मने नमः॥
 </details>
 
@@ -1192,7 +1192,7 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाराहं रूपमास्थाय महीं सवनपर्वताम्।  
-उद्धरत्येकदंष्ट्रेण तस्मै क्रोडात्मने नमः॥
+उद्धरत्य्-एकदंष्ट्रेण तस्मै क्रोडात्मने नमः॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1291,7 +1291,7 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रामो दाशरथिर्भूत्वा पुलस्त्यकुलनन्दनम् ।  
+रामो दाशरथिर्भूत्वा पुलस्त्य-कुल-नन्दनम् ।  
 जघान रावणं संख्ये तस्मै क्षत्रात्मने नमः॥
 </details>
 
@@ -1416,7 +1416,7 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दानवांस्तु वशे कृत्वा पुनर्बुद्धत्वमागतः।  
+दानवांस्तु वशे कृत्वा पुनर्-बुद्धत्वमागतः।  
 सर्गस्य रक्षणार्थाय तस्मै बुद्धात्मने नमः॥
 </details>
 
@@ -1436,7 +1436,7 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हनिष्यति कलौ प्राप्ते म्लेच्छांस्तुरगवाहनः।  
+हनिष्यति कलौ प्राप्ते म्लेच्छांस् तुरगवाहनः।  
 धर्मसंस्थापको यस्तु तस्मै कल्क्यात्मने नमः॥
 </details>
 
@@ -1580,8 +1580,8 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्तनोति सतां सेतुमृतेनामृतयोनिना ।  
-धर्मार्थव्यवहाराङ्गैस्तस्मै सत्यात्मने नमः ॥ ५० ॥
+यस्तनोति सतां सेतुमृतेनामृत-योनिना ।  
+धर्मार्थ-व्यवहाराङ्गैस्तस्मै सत्यात्मने नमः ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1630,7 +1630,7 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यतः सर्वे प्रसूयन्ते ह्यनङ्गात्माङ्गदेहिनः।  
+यतः सर्वे प्रसूयन्ते ह्यनङ्गात् माङ्गदेहिनः।  
 उन्मादः सर्वभूतानां तस्मै कामात्मने नमः ॥ ५२ ॥
 </details>
 
@@ -1691,7 +1691,7 @@ Hence my mind also was concentrated on him. My mind was concentrated upon him, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यं त्रिधाऽऽत्मानमात्मस्थं वृतं षोडशभिर्गुणैः।  
+यं त्रिधाऽऽत्मानम् आत्मस्थं वृतं षोडशभिर्गुणैः।  
 प्राहुः सप्तदशं सांख्यास्तस्मै सांख्यात्मने नमः ॥ ५४ ॥
 </details>
 
@@ -1761,7 +1761,7 @@ It was for this that I had centered my mind upon him.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योऽसौ युगसहस्रान्ते प्रदीप्तार्चिर्विभावसुः ।  
+योऽसौ युगसहस्रान्ते प्रदीप्तार्चिर्-विभावसुः ।  
 सम्भक्षयति भूतानि तस्मै घोरात्मने नमः ॥ ५७ ॥
 </details>
 
@@ -1827,7 +1827,7 @@ It was for this that I had centered my mind upon him.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहस्रशिरसे चैव पुरुषायामितात्मने ।  
-चतुःसमुद्रपर्याययोगनिद्रात्मने नमः ॥ ६० ॥
+चतुः-समुद्र-पर्याय-योग-निद्रात्मने नमः ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1852,7 +1852,7 @@ It was for this that I had centered my mind upon him.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य केशेषु जीमूता नद्यः सर्वाङ्गसंधिषु।  
-कुक्षौ समुद्राश्चत्वारस्तस्मै तोयात्मने नमः ॥ ६१ ॥
+कुक्षौ समुद्राश् चत्वारस्तस्मै तोयात्मने नमः ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1876,7 +1876,7 @@ I was thinking of him whom Ganga conceived and brought forth according to ordina
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्मात् सर्वाः प्रसूयन्ते सर्गप्रलयविक्रियाः।  
+यस्मात् सर्वाः प्रसूयन्ते सर्ग-प्रलय-विक्रियाः।  
 यस्मिंश्चैव प्रलीयन्ते तस्मै हेत्वात्मने नमः ॥ ६२ ॥
 </details>
 
@@ -1926,7 +1926,7 @@ I was thinking of that hero of mighty energy and great intelligence who possesse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अकुण्ठं सर्वकार्येषु धर्मकार्यार्थमुद्यतम् ।  
+अकुण्ठं सर्वकार्येषु धर्म-कार्यार्थम् उद्यतम् ।  
 वैकुण्ठस्य च तद् रूपं तस्मै कार्यात्मने नमः ॥ ६४ ॥
 </details>
 
@@ -1951,7 +1951,7 @@ I was thinking of that hero of mighty energy and great intelligence who possesse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिःसप्तकृत्वो यः क्षत्रं धर्मव्युत्क्रान्तगौरवम्।  
+त्रिःसप्तकृत्वो यः क्षत्रं धर्म-व्युत्क्रान्त-गौरवम्।  
 क्रुद्धो निजघ्ने समरे तस्मै क्रौर्यात्मने नमः ॥ ६५ ॥
 </details>
 
@@ -1996,7 +1996,7 @@ I was thinking of that hero of mighty energy and great intelligence who possesse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युगेष्वावर्तते योगैर्मासर्त्वयनहायनैः ।  
+युगेष्वावर्तते योगैर् मासर्त्वयन-हायनैः ।  
 सर्गप्रलययोः कर्ता तस्मै कालात्मने नमः ॥ ६७ ॥
 </details>
 
@@ -2122,7 +2122,7 @@ After that tiger among kings shall have, in consequences of his own achievements
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विषये वर्तमानानां यं ते वैशेषिकैर्गुणैः।  
-प्राहुर्विषयगोप्तारं तस्मै गोप्त्रात्मने नमः ॥ ७१ ॥
+प्राहुर्-विषयगोप्तारं तस्मै गोप्त्रात्मने नमः ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2208,7 +2208,7 @@ It is for this that I urge thee (to go to him now).'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पिङ्गेक्षणसटं यस्य रूपं दंष्ट्रानखायुधम्।  
-दानवेन्द्रान्तकरणं तस्मै दृप्तात्मने नमः ॥ ७४ ॥
+दान-वेन्द्रान्त-करणं तस्मै दृप्तात्मने नमः ॥ ७४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2382,7 +2382,7 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूलिने त्रिदशेशाय त्र्यम्बकाय महात्मने।  
-भस्मदिग्धाङ्गलिङ्गाय तस्मै रुद्रात्मने नमः ॥ ८१ ॥
+भस्म-दिग्धाङ्ग-लिङ्गाय तस्मै रुद्रात्मने नमः ॥ ८१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2407,7 +2407,7 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चन्द्रार्धकृतशीर्षाय व्यालयज्ञोपवीतिने ।  
+चन्द्रार्ध-कृत-शीर्षाय व्यालयज्ञोपवीतिने ।  
 पिनाकशूलहस्ताय तस्मा उग्रात्मने नमः ॥ ८२ ॥
 </details>
 
@@ -2717,8 +2717,8 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नमो नरकसंत्रासरक्षामण्डलकारिणे ।  
-संसारनिम्नगावर्ततरिकाष्ठाय विष्णवे ॥ ९४ ॥
+नमो नरक-संत्रास-रक्षा-मण्डलकारिणे ।  
+संसार-निम्नगावर्त-तरिकाष्ठाय विष्णवे ॥ ९४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2758,7 +2758,7 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राणकान्तारपाथेयं संसारोच्छेदभेषजम् ।  
-दुःखशोकपरित्राणं हरिरित्यक्षरद्वयम् ॥ ९६ ॥
+दुःखशोकपरित्राणं हरिरित्यक्षर-द्वयम् ॥ ९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2823,7 +2823,7 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति विद्यातपोयोनिरयोनिर्विष्णुरीडितः ।  
+इति विद्या-तपो-योनिरयोनिर्विष्णुर् ईडितः ।  
 वाग्यज्ञेनार्चितो देवः प्रीयतां मे जनार्दनः ॥ ९९ ॥
 </details>
 
@@ -2920,7 +2920,7 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 
 (यं योगिनः प्राप्तवियोगकाले  
 यत्नेन चित्ते विनिवेशयन्ति ।  
-स तं पुरस्ताद्धरिमीक्षमाणः  
+स तं पुरस्ताद् धरिम् ईक्षमाणः  
 प्राणाञ्जहौ प्राप्तफलो हि भीष्मः॥)
 </details>
 
@@ -2943,7 +2943,7 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन्नुपरते शब्दे ततस्ते ब्रह्मवादिनः।  
-भीष्मं वाग्भिर्बाष्पकण्ठास्तमानर्चुर्महामतिम् ॥ १०३ ॥
+भीष्मं वाग्भिर्बाष्प-कण्ठास्तमानर्चुर् महा-मतिम् ॥ १०३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3095,10 +3095,10 @@ That foremost of vehicles, adorned with gold, decked with a profusion of emerald
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गिरः पुरुषवरस्तवान्विता  
+ततो गिरः पुरुष-वरस्तवान्विता  
 द्विजेरिताः पथि सुमनाः स शुश्रुवे।  
 कृताञ्जलिं प्रणतमथापरं जनं  
-स केशिहा मुदितमनाभ्यनन्दत ॥ १०९ ॥
+स केशिहा मुदित-मनाभ्यनन्दत ॥ १०९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3125,8 +3125,8 @@ That foremost of vehicles, adorned with gold, decked with a profusion of emerald
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (इति स्मरन् पठति च शार्ङ्गधन्वनः  
-शृणोति वा यदुकुलनन्दनस्तवम् ।  
-स चक्रभृत्प्रतिहतसर्वकिल्बिषो  
+शृणोति वा यदु कुल-नन्दनस् तवम् ।  
+स चक्रभृत् प्रतिहत-सर्व-किल्बिषो  
 जनार्दनं प्रविशति देहसंक्षये ॥
 </details>
 
@@ -3153,7 +3153,7 @@ Having yoked it, O tiger, among kings, Daruka, with joined hands, informed Krish
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्तवराजः समाप्तोऽयं विष्णोरद्भुतकर्मणः ।  
+स्तवराजः समाप्तोऽयं विष्णोर् अद्भुत-कर्मणः ।  
 गाङ्गेयेन पुरा गीतो महापातकनाशनः॥
 </details>
 
@@ -3174,7 +3174,7 @@ Having yoked it, O tiger, among kings, Daruka, with joined hands, informed Krish
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इमं नरः स्तवराजं मुमुक्षुः  
-पठन् शुचिः कलुषितकल्मषापहम् ।  
+पठन् शुचिः कलुषित-कल्मषापहम् ।  
 अतीत्य लोकानमलान् सनातनान्  
 पदं स गच्छत्यमृतं महात्मनः॥)
 </details>

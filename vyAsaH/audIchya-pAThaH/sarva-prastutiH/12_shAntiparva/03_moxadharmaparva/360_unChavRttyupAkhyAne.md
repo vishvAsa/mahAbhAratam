@@ -44,7 +44,7 @@ _नागने पूछा—_ पवित्र मुसकानवाल
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 को हि मां मानुषः शक्तो द्रष्टुकामो यशस्विनि।  
-संदर्शनरुचिर्वाक्यमाज्ञापूर्वं वदिष्यति ॥ २ ॥
+संदर्शन-रुचिर् वाक्यम् आज्ञा-पूर्वं वदिष्यति ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -205,7 +205,7 @@ As the bird called Chataka, which is fond of rain, waits in earnest expectation 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आशया ह्यभिपन्नानामकृत्वाश्रुप्रमार्जनम् ।  
+आशया ह्यभिपन्नानामकृत्वाश्रु-प्रमार्जनम् ।  
 राजा वा राजपुत्रो वा भ्रूणहत्यैव युज्यते ॥ ९ ॥
 </details>
 
@@ -225,7 +225,7 @@ As the bird called Chataka, which is fond of rain, waits in earnest expectation 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मौने ज्ञानफलावाप्तिर्दानेन च यशो महत्।  
+मौने ज्ञान-फलावाप्तिर् दानेन च यशो महत्।  
 वाग्मित्वं सत्यवाक्येन परत्र च महीयते ॥ १० ॥
 </details>
 
@@ -250,7 +250,7 @@ Casting off that wrath which is natural to thee, it behoveth thee to go and see 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूप्रदानेन च गतिं लभत्याश्रमसम्मिताम्।  
+भूप्रदानेन च गतिं लभत्य् आश्रम-सम्मिताम्।  
 न्याय्यस्यार्थस्य सम्प्राप्तिं कृत्वा फलमुपाश्नुते ॥ ११ ॥
 </details>
 
@@ -270,7 +270,7 @@ Casting off that wrath which is natural to thee, it behoveth thee to go and see 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिप्रेतामसंश्लिष्टां कृत्वा चात्महितां क्रियाम्।  
+अभिप्रेताम् असंश्लिष्टां कृत्वा चात्महितां क्रियाम्।  
 न याति निरयं कश्चिदिति धर्मविदो विदुः ॥ १२ ॥
 </details>
 
@@ -382,7 +382,7 @@ By succumbing to the influence of wrath, the ten-headed Ravana of great prowess,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्तःपुरगतं वत्सं श्रुत्वा रामेण निर्हृतम्।  
-धर्षणारोषसंविग्नाः कार्तवीर्यसुता हताः ॥ १६ ॥
+धर्षणा-रोष-संविग्नाः कार्तवीर्यसुता हताः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

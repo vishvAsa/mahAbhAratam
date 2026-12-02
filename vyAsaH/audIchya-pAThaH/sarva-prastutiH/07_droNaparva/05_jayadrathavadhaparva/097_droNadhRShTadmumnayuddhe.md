@@ -24,7 +24,7 @@ title_full = "097 द्रोणाचार्य और धृष्टद्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा तस्मिन् प्रवृत्ते तु संग्रामे लोमहर्षणे।  
-कौरवेयांस्त्रिधाभूतान् पाण्डवाः समुपाद्रवन् ॥ १ ॥
+कौरवेयांस् त्रिधा-भूतान् पाण्डवाः समुपाद्रवन् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -131,7 +131,7 @@ Then commenced that battle between all the bowmen, eager for the encounter, of t
 संक्षये तु तथाभूते वर्तमाने महाभये।  
 द्वन्द्वीभूतेषु सैन्येषु युध्यमानेष्वभीतवत् ॥ ५ ॥  
 द्रोणः पाञ्चालपुत्रेण बली बलवता सह।  
-यदक्षिपत् पृषत्कौघांस्तदद्भुतमिवाभवत् ॥ ६ ॥
+यदक्षिपत् पृषत्कौघांस्तद्-अद्भुतम् इवाभवत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -183,7 +183,7 @@ And the clouds of arrows he shot in that encounter filled all spectators with wo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विनिकीर्णानि वीराणामनीकेषु समन्ततः ।  
-वस्त्राभरणशस्त्राणि ध्वजवर्मायुधानि च ॥ ८ ॥
+वस्त्राभरण-शस्त्राणि ध्वजवर्मायुधानि च ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -399,7 +399,7 @@ Many were the combatants that careered over the field, performing the diverse ev
 
 असिमार्गान् बहुविधान् विचेरुः सैनिका रणे।  
 ऋष्टिभिः शक्तिभिः प्रासैः शूलतोमरपट्टिशैः ॥ १७ ॥  
-गदाभिः परिघैश्चान्यैरायुधैश्च भुजैरपि ।  
+गदाभिः परिघैश्चान्यैरायुधैश् च भुजैरपि ।  
 अन्योन्यं जघ्निरे क्रुद्धा युद्धरङ्गगता नराः ॥ १८ ॥
 </details>
 
@@ -455,7 +455,7 @@ With sabres and darts and lances and spears and axes, with maces and spiked club
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षीबा इवान्ये चोन्मत्ता रङ्गेष्विव च वारणाः।  
-उच्चुक्रुशुरथान्योन्यं जघ्नुरन्योन्यमेव च ॥ २० ॥
+उच्चुक्रुशु-रथान्योन्यं जघ्नुरन्योन्यमेव च ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -643,7 +643,7 @@ And while he was moving, armed with swords, quickly upon the backs of those red 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 खड्गेन चरतस्तस्य शोणाश्वानधितिष्ठतः ।  
-न ददर्शान्तरं द्रोणस्तदद्भुतमिवाभवत् ॥ २७ ॥
+न ददर्शान्तरं द्रोणस् तद् अद्भुतम् इवाभवत् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ Indeed, like the sweep of a hawk in the woods from desire of food, seemed that s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा श्येनस्य पतनं वनेष्वामिषगृद्धिनः।  
-तथैवासीदभीसारस्तस्य द्रोणं जिघांसतः ॥ २८ ॥
+तथैवासीद् अभीसारस् तस्य द्रोणं जिघांसतः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -774,8 +774,8 @@ And then with great speed drawing his bow-string to his ear, he shot at him a fa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं चतुर्दशभिस्तीक्ष्णैर्बाणैश्चिच्छेद सात्यकिः ।  
-ग्रस्तमाचार्यमुख्येन धृष्टद्युम्नं व्यमोचयत् ॥ ३२ ॥
+तं चतुर्दशभिस् तीक्ष्णैर् बाणैश् चिच्छेद सात्यकिः ।  
+ग्रस्तम् आचार्य-मुख्येन धृष्टद्युम्नं व्यमोचयत् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -856,7 +856,7 @@ Beholding Satyaki to rescue the prince of the Panchalas in the dreadful battle, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणं शिनेः पौत्रो ग्रसन्तमपि सृञ्जयान्।  
-प्रत्यविध्यच्छितैर्बाणैः षड्विंशत्या स्तनान्तरे ॥ ३५ ॥
+प्रत्यविध्यच्छितैर् बाणैः षड्विंशत्या स्तनान्तरे ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -881,7 +881,7 @@ The grandson of Sini then, in return, pierced Drona in the centre of the chest w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सर्वे रथास्तूर्णं पाञ्चाल्या जयगृद्धिनः।  
-सात्वताभिसृते द्रोणे धृष्टद्युम्नमवाक्षिपन् ॥ ३६ ॥
+सात्वताभिसृते द्रोणे धृष्टद्युम्नम् अवाक्षिपन् ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

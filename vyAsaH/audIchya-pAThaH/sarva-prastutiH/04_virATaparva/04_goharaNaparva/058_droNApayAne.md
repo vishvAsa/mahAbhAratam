@@ -109,7 +109,7 @@ _अर्जुनने कहा—_ सारथे! तुम्हार�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथवाः शोणाः प्रकाशन्ते बृहन्तश्चारुवाहिनः।  
-स्निग्धविद्रुमसंकाशास्ताम्रास्याः प्रियदर्शनाः ।  
+स्निग्ध-विद्रुम-संकाशास् ताम्रास्याः प्रियदर्शनाः ।  
 युक्ता रथवरे यस्य सर्वशिक्षाविशारदाः ॥ ४ ॥  
 दीर्घबाहुर्महातेजा बलरूपसमन्वितः ।  
 सर्वलोकेषु विक्रान्तो भारद्वाजः प्रतापवान् ॥ ५ ॥
@@ -315,7 +315,7 @@ And seeing on the field of battle those car-warriors--the preceptor Drona and hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ शोणान् सदश्वांस्तान् हंसवर्णैर्मनोजवैः।  
+अथ शोणान् सदश्वांस्तान् हंस-वर्णैर् मनोजवैः।  
 मिश्रितान् समरे दृष्ट्वा व्यस्मयन्त रणे नराः ॥ १३ ॥
 </details>
 
@@ -571,7 +571,7 @@ Thus addressed Drona discharged at him more than twenty arrows. But the light-ha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावुभौ ख्यातकर्माणावुभौ वायुसमौ जवे।  
-उभौ दिव्यास्त्रविदुषावुभावुत्तमतेजसौ ।  
+उभौ दिव्यास्त्र-विदुषावुभावुत्तमतेजसौ ।  
 क्षिपन्तौ शरजालानि मोहयामासतुर्नृपान् ॥ २४ ॥
 </details>
 
@@ -619,7 +619,7 @@ Thus addressed Drona discharged at him more than twenty arrows. But the light-ha
 
 द्रोणं हि समरे कोऽन्यो योद्‌धुमर्हति फाल्गुनात्।  
 रौद्रः क्षत्रियधर्मोऽयं गुरुणा यदयुध्यत।  
-इत्यब्रुवञ्जनास्तत्र संग्रामशिरसि स्थिताः ॥ २६ ॥
+इत्यब्रुवञ्जनास् तत्र संग्रामशिरसि स्थिताः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -645,7 +645,7 @@ And when the battle between Drona and Kiritin thus commenced, both of them disch
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वीरौ तावभिसंरब्धौ संनिकृष्टौ महाभूजौ।  
-छादयेतां शरव्रातैरन्योन्यमपराजितौ ॥ २७ ॥
+छादयेतां शर-व्रातैर् अन्योन्यमपराजितौ ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -697,8 +697,8 @@ And Bharadwaja's son, waxing worth, drew his large and unconquerable bow plated 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स सायकमयैर्जालैरर्जुनस्य रथं प्रति।  
-भानुमद्भिः शिलाधौतैर्भानोराच्छादयत् प्रभाम् ॥ २९ ॥
+स सायकमयैर् जालैर् अर्जुनस्य रथं प्रति।  
+भानुमद्भिः शिला-धौतैर् भानोर् आच्छादयत् प्रभाम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -727,7 +727,7 @@ And discharging at Arjuna's car innumerable whetted arrows possessed of solar ef
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पार्थं च सुमहाबाहुर्महावेगैर्महारथः ।  
+पार्थं च सुमहा-बाहुर् महा-वेगैर् महारथः ।  
 विव्याध निशितैर्बाणैर्मेघो वृष्ट्येव पर्वतम् ॥ ३० ॥
 </details>
 
@@ -762,7 +762,7 @@ And that great car-warrior of mighty arms, violently pierced Pritha's son with k
 शत्रुघ्नं वेगवान् हृष्टो भारसाधनमुत्तमम् ॥ ३१ ॥  
 विससर्ज शरांश्चित्रान् सुवर्णविकृतान् बहून्।  
 नाशयन् शरवर्षाणि भारद्वाजस्य वीर्यवान्।  
-तूर्णं चापविनिर्मुक्तैस्तदद्‌भुतमिवाभवत् ॥ ३२ ॥
+तूर्णं चाप-विनिर्मुक्तैस् तद् अद्‌भुतमिवाभवत् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -795,7 +795,7 @@ Then taking up that foremost of bows, the Gandiva, destructive of foes and capab
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स रथेन चरन् पार्थः प्रेक्षणीयो धनंजयः।  
-युगपद् दिक्षु सर्वासु सर्वतोऽस्त्राण्यदर्शयत् ॥ ३३ ॥  
+युगपद् दिक्षु सर्वासु सर्वतोऽस्त्राण्य् अदर्शयत् ॥ ३३ ॥  
 एकच्छायमिवाकाशं बाणैश्चक्रे समन्ततः ।  
 नादृश्यत तदा द्रोणो नीहारेणेव संवृतः ॥ ३४ ॥
 </details>
@@ -860,9 +860,9 @@ And the entire welkin covered with his arrows, became one wide expanse of shade.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा तु पार्थस्य रणे शरैः स्वरथमावृतम्।  
-स विस्फार्य धनुः श्रेष्ठं मेघस्तनितनिःस्वनम् ॥ ३६ ॥  
+स विस्फार्य धनुः श्रेष्ठं मेघस्तनित-निःस्वनम् ॥ ३६ ॥  
 अग्निचक्रोपमं घोरं व्यकर्षत् परमायुधम्।  
-व्यशातयच्छरांस्तांस्तु द्रोणः समितिशोभनः ॥ ३७ ॥
+व्यशातयच् छरांस् तांस् तु द्रोणः समितिशोभनः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -912,7 +912,7 @@ And at this Drona become invisible like the sun enveloped in mist.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जाम्बूनदमयैः पुङ्खैश्चित्रचापविनिर्गतैः ।  
+जाम्बूनदमयैः पुङ्खैश् चित्र-चाप-विनिर्गतैः ।  
 प्राच्छादयदमेयात्मा दिशः सूर्यस्य च प्रभाम् ॥ ३९ ॥
 </details>
 
@@ -1040,7 +1040,7 @@ And beholding his own car completely enveloped by the arrows of Pritha's son, Dr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युद्धं समभवत् तत्र सुसंरब्धं महात्मनोः।  
-द्रोणपाण्डवयोर्घोरं वृत्रवासवयोरिव ॥ ४४ ॥
+द्रोण-पाण्डवयोर् घोरं वृत्रवासवयोरिव ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1060,7 +1060,7 @@ And beholding his own car completely enveloped by the arrows of Pritha's son, Dr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ गजाविव चासाद्य विषाणाग्रैः परस्परम्।  
-शरैः पूर्णायतोत्सृष्टैरन्योन्यमभिजघ्नतुः ॥ ४५ ॥
+शरैः पूर्णायतोत्सृष्टैर् अन्योन्यम् अभिजघ्नतुः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1115,7 +1115,7 @@ And beholding his own car completely enveloped by the arrows of Pritha's son, Dr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ त्वाचार्यमुख्येन शरान् सृष्टाञ्छिलाशितान्।  
-न्यवारयच्छितैर्बाणैरर्जुनो जयतां वरः ॥ ४७ ॥
+न्यवारयच्-छितैर् बाणैर् अर्जुनो जयतां वरः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1140,7 +1140,7 @@ And beholding his own car completely enveloped by the arrows of Pritha's son, Dr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दर्शयन् वीक्षमाणानामस्त्रमुग्रपराक्रमः ।  
+दर्शयन् वीक्षमाणानाम् अस्त्रमुग्रपराक्रमः ।  
 इषुभिस्तूर्णमाकाशं बहुभिश्च समावृणोत् ॥ ४८ ॥  
 जिघांसन्तं नरव्याघ्रमर्जुनं तिग्मतेजसम् ।  
 आचार्यमुख्यः समरे द्रोणः शस्त्रभृतां वरः।  
@@ -1210,8 +1210,8 @@ And Bharadwaja's son fought on with Falguna, resisting with his own the celestia
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोरासीत् सम्प्रहारः क्रुद्धयोर्नरसिंहयोः ।  
-अमर्षिणोस्तदान्योन्यं देवदानवयोरिव ॥ ५१ ॥
+तयोरासीत् सम्प्रहारः क्रुद्धयोर् नर-सिंहयोः ।  
+अमर्षिणोस् तदान्योन्यं देवदानवयोरिव ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1235,7 +1235,7 @@ And the fight that took place between those enraged lions among men, incapable o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐन्द्रं वायव्यमाग्नेयमस्त्रमस्त्रेण पाण्डवः ।  
+ऐन्द्रं वायव्यम् आग्नेयम् अस्त्रमस्त्रेण पाण्डवः ।  
 द्रोणेन मुक्तमात्रं तु ग्रसति स्म पुनः पुनः ॥ ५२ ॥
 </details>
 
@@ -1411,7 +1411,7 @@ And shaking their bows capable of bearing much strain, those combatants began to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोः समभवद् युद्धं तुमुलं भरतर्षभ।  
-द्रोणकौन्तेययोस्तत्र बलिवासवयोरिव ॥ ५९ ॥
+द्रोण-कौन्तेययोस् तत्र बलिवासवयोरिव ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1441,7 +1441,7 @@ And, O bull of the Bharata race, the encounter that took place between Drona and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ पूर्णायतोत्सृष्टैः शरैः संनतपर्वभिः।  
-व्यदारयेतामन्योन्यं प्राणद्यूते प्रवर्तिते ॥ ६० ॥
+व्यदारयेताम् अन्योन्यं प्राणद्यूते प्रवर्तिते ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1817,7 +1817,7 @@ And waxing wroth, he rushed towards Partha, and discharged at him an arrowy show
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु लब्ध्वान्तरं तूर्णमपायाज्जवनैर्हयैः।  
+स तु लब्ध्वान्तरं तूर्णम् अपायाज् जव-नैर्हयैः।  
 छिन्नवर्मध्वजः शूरो निकृत्तः परमेषुभिः ॥ ७६ ॥
 </details>
 

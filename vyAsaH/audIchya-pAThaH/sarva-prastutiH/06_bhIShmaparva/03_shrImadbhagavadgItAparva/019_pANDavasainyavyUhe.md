@@ -71,7 +71,7 @@ _धृतराष्ट्र बोले—_ संजय! मेरी ग�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धार्तराष्ट्राण्यनीकानि दृष्ट्वा व्यूढानि पाण्डवः।  
+धार्तराष्ट्राण्य् अनीकानि दृष्ट्वा व्यूढानि पाण्डवः।  
 अभ्यभाषत धर्मात्मा धर्मराजो धनंजयम् ॥ ३ ॥
 </details>
 
@@ -305,7 +305,7 @@ That foremost of men, conversant with all the appliances of battle, becoming our
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि सोऽस्ति पुमाल्ँलोके यः संक्रुद्धं वृकोदरम्।  
-द्रष्टुमत्युग्रकर्माणं विषहेत नरर्षभम् ॥ १२ ॥
+द्रष्टुम् अत्युग्र-कर्माणं विषहेत नरर्षभम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -375,7 +375,7 @@ That foremost of men, conversant with all the appliances of battle, becoming our
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रुवाणं तु तथा पार्थं सर्वसैन्यानि भारत।  
-अपूजयंस्तदा वाग्भिरनुकूलाभिराहवे ॥ १६ ॥
+अपूजयंस्तदा वाग्भिरनुकूलाभिर् आहवे ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -455,7 +455,7 @@ And the mighty army of the Pandavas beholding the Kuru army move, looked like th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमसेनोऽग्रणीस्तेषां धृष्टद्युम्नश्च वीर्यवान् ।  
+भीमसेनो ऽग्रणीस् तेषां धृष्टद्युम्नश्च वीर्यवान् ।  
 नकुलः सहदेवश्च धृष्टकेतुश्च पार्थिवः ॥ १९ ॥
 </details>
 
@@ -506,7 +506,7 @@ And king Virata, surrounded by an Akshawhini of troops and accompanied by his br
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चक्ररक्षौ तु भीमस्य माद्रीपुत्रौ महाद्युतौ।  
-द्रौपदेयाः ससौभद्राः पृष्ठगोपास्तरस्विनः ॥ २१ ॥
+द्रौपदेयाः ससौभद्राः पृष्ठ-गोपास्तरस्विनः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -567,7 +567,7 @@ And that mighty car-warrior, Dhrishtadyumna, the prince of Panchala, with those 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिखण्डी तु ततः पश्चादर्जुनेनाभिरक्षितः।  
+शिखण्डी तु ततः पश्चाद् अर्जुनेनाभिरक्षितः।  
 यत्तो भीष्मविनाशाय प्रययौ भरतर्षभ ॥ २३ ॥
 </details>
 
@@ -592,7 +592,7 @@ And behind him was Sikhandin who (in his turn) was protected by Arjuna, and who,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पृष्ठतोऽप्यर्जुनस्यासीद् युयुधानो महाबलः ।  
+पृष्ठतोऽप्य् अर्जुनस्यासीद् युयुधानो महाबलः ।  
 चक्ररक्षौ तु पाञ्चाल्यौ युधामन्यूत्तमौजसौ ॥ २४ ॥
 </details>
 
@@ -678,7 +678,7 @@ and the two princes of Panchala, viz., Yudhamanyu and Uttamaujas, became protect
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा तु मध्यमानीके कुन्तीपुत्रो युधिष्ठिरः।  
-बृहद्भिः कुञ्जरैर्मत्तैश्चलद्भिरचलैरिव ॥ २५ ॥
+बृहद्भिः कुञ्जरैर् मत्तैश्चलद्भिर् अचलैर् इव ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -739,7 +739,7 @@ The high-souled Yajnasena, the king of the Panchalas, endued with great prowess,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामादित्यचन्द्राभाः कनकोत्तमभूषणाः ।  
+तेषामादित्य-चन्द्राभाः कनकोत्तमभूषणाः ।  
 नानाचित्रधरा राजन् रथेष्वासन् महाध्वजाः ॥ २७ ॥
 </details>
 
@@ -814,7 +814,7 @@ Transcending the huge standards on all the cars on thy side and that of the enem
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पादातास्त्वग्रतोऽगच्छन्नसिशक्त्यृष्टिपाणयः ।  
+पादातास् त्वग्रतोऽगच्छन्नसि-शक्त्य्-ऋष्टि-पाणयः ।  
 अनेकशतसाहस्रा भीमसेनस्य रक्षिणः ॥ ३० ॥
 </details>
 
@@ -846,7 +846,7 @@ Foot-soldiers, by many hundreds of thousands, and armed with swords, spears, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वारणा दशसाहस्राः प्रभिन्नकरटामुखाः ।  
-शूरा हेममयैर्जालैर्दीप्यमाना इवाचलाः ॥ ३१ ॥  
+शूरा हेम-मयैर् जालैर् दीप्यमाना इवाचलाः ॥ ३१ ॥  
 क्षरन्त इव जीमूता महार्हाः पद्मगन्धिनः।  
 राजानमन्वयुः पश्चाज्जीमूता इव वार्षिकाः ॥ ३२ ॥
 </details>
@@ -1114,8 +1114,8 @@ Disposing their troops in this counter-array against thy army, the Pandavas wait
 
 प्रादुरासीद् रजस्तीव्रं न प्राज्ञायत किंचन।  
 ध्वजानां धूयमानानां सहसा मातरिश्वना ॥ ४२ ॥  
-किङ्किणीजालबद्धानां काञ्चनस्रग्वराम्बरैः ।  
-महतां सपताकानामादित्यसमतेजसाम् ॥ ४३ ॥  
+किङ्किणीजालबद्धानां काञ्चन–स्रग्-वराम्बरैः ।  
+महतां सपताकानाम् आदित्य-समतेजसाम् ॥ ४३ ॥  
 सर्वं झणझणीभूतमासीत् तालवनेष्विव ।
 </details>
 

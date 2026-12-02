@@ -23,7 +23,7 @@ title_full = "127 भीमसेनका कौरवसेनामें प
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मेशानेन्द्रवरुणानवहद् यः पुरा रथः।  
+ब्रह्मेशानेन्द्र-वरुणानवहद् यः पुरा रथः।  
 तमास्थाय गतौ कृष्णौ न तयोर्विद्यते भयम् ॥ १ ॥
 </details>
 
@@ -382,7 +382,7 @@ Before dismissing him, however, king Yudhishthira the Just, O Bharata, embraced 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृत्वा प्रदक्षिणान् विप्रानर्चितांस्तुष्टमानसान् ॥ १३ ॥  
+कृत्वा प्रदक्षिणान् विप्रानर्चितांस्तुष्ट-मानसान् ॥ १३ ॥  
 आलभ्य मङ्गलान्यष्टौ पीत्वा कैरातकं मधु।  
 द्विगुणद्रविणो वीरो मदरक्तान्तलोचनः ॥ १४ ॥
 </details>
@@ -508,7 +508,7 @@ Wearing a coloured cuirass that protected also his neck, Bhimasena looked resple
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पीतरक्तासितसितैर्वासोभिश्च सुवेष्टितः ॥ १८ ॥  
+पीतरक्तासित-सितैर् वासोभिश्च सुवेष्टितः ॥ १८ ॥  
 कण्ठत्राणेन च बभौ सेन्द्रायुध इवाम्बुदः।
 </details>
 
@@ -566,7 +566,7 @@ Wearing a coloured cuirass that protected also his neck, Bhimasena looked resple
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं श्रुत्वा निनदं घोरं त्रैलोक्यत्रासनं महत् ॥ २० ॥  
-पुनर्भीमं महाबाहुं धर्मपुत्रोऽभ्यभाषत ।
+पुनर्भीमं महाबाहुं धर्म-पुत्रोऽभ्यभाषत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -599,7 +599,7 @@ Indeed, that Prince of conchs is filling the earth and the welkin with its sound
 एष वृष्णिप्रवीरेण ध्मातः सलिलजो भृशम् ॥ २१ ॥  
 पृथिवीं चान्तरिक्षं च विनादयति शङ्खराट्।  
 नूनं व्यसनमापन्ने सुमहत् सव्यसाचिनि ॥ २२ ॥  
-कुरुभिर्युध्यते सार्धं सर्वैश्चक्रगदाधरः ।
+कुरुभिर्युध्यते सार्धं सर्वैश् चक्र-गदाधरः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -872,7 +872,7 @@ And as that mighty-armed hero proceeded, the brave Panchalas and the Somakas fol
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं समेत्य महाराज तावकाः पर्यवारयन्।  
-दुःशलश्चित्रसेनश्च कुण्डभेदी विविंशतिः ॥ ३३ ॥  
+दुःशलश्चित्र-सेनश् च कुण्डभेदी विविंशतिः ॥ ३३ ॥  
 दुर्मुखो दुःसहश्चैव विकर्णश्च शलस्तथा।  
 विन्दानुविन्दौ सुमुखो दीर्घबाहुः सुदर्शनः ॥ ३४ ॥  
 वृन्दारकः सुहस्तश्च सुषेणो दीर्घलोचनः।  
@@ -1025,7 +1025,7 @@ Indeed, like animals terrified in the forest at the roar of a Sarabha, those ele
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनश्चातीव वेगेन द्रोणानीकमुपाद्रवत् ।  
-तमवारयदाचार्यो वेलोद्वृत्तमिवार्णवम् ॥ ४२ ॥
+तमवारयदाचार्यो वेलोद्वृत्तम् इवार्णवम् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1136,7 +1136,7 @@ The preceptor thought that Bhima would show him reverence as Phalguna had done b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ भीमस्तु तच्छ्रुत्वा गुरोर्वाक्यमपेतभीः।  
-क्रुद्धः प्रोवाच वै द्रोणं रक्तताम्रेक्षणस्त्वरन् ॥ ४७ ॥
+क्रुद्धः प्रोवाच वै द्रोणं रक्त-ताम्रेक्षणस् त्वरन् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1411,7 +1411,7 @@ For that mace pressed down into the earth the car of Drona, with its steeds, dri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आपतन्तीं महाशक्तिं तव पुत्रप्रणोदिताम्।  
-द्विधा चिच्छेद तां भीमस्तदद्भुतमिवाभवत् ॥ ५९ ॥
+द्विधा चिच्छेद तां भीमस्तद्-अद्भुतम् इवाभवत् ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1435,7 +1435,7 @@ Meanwhile, Drona, that foremost of smiters mounting another chariot, proceeded t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथान्यैर्विशिखैस्तीक्ष्णैः संक्रुद्धः कुण्डभेदिनम् ।  
+अथान्यैर्विशिखैस् तीक्ष्णैः संक्रुद्धः कुण्डभेदिनम् ।  
 सुषेणं दीर्घनेत्रं च त्रिभिस्त्रीनवधीद् बली ॥ ६० ॥
 </details>
 
@@ -1556,7 +1556,7 @@ And again, with three other shafts, Bhima slew three other sons of thine, viz., 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तद् बाणमयं वर्षमश्मवर्षमिवाचलः।  
+स तद् बाणमयं वर्षम् अश्म-वर्षम् इवाचलः।  
 प्रतीच्छन् पाण्डुदायादो न प्राव्यथत शत्रुहा ॥ ६५ ॥
 </details>
 
@@ -1705,7 +1705,7 @@ Thy soldiers, O monarch, thus slaughtered by Bhimasena, fled away from battle, a
 
 विव्याध समरे राजन् कौरवेयान् समन्ततः।  
 वध्यमाना महाराज भीमसेनेन तावकाः ॥ ७१ ॥  
-त्यक्त्वा भीमं रणाज्जग्मुश्चोदयन्तो हयोत्तमान्।
+त्यक्त्वा भीमं रणाज्जग्मुश् चोदयन्तो हयोत्तमान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

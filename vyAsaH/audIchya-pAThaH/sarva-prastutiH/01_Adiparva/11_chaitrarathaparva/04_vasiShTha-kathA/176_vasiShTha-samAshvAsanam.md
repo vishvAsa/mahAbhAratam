@@ -132,7 +132,7 @@ Beholding this, O thou of Kuru's race, the distressed Muni thinking that he woul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ छित्त्वा नदी पाशांस्तस्यारिबलसूदन।  
+अथ छित्त्वा नदी पाशांस् तस्यारि-बल-सूदन।  
 स्थलस्थं तमृषिं कृत्वा विपाशं समवासृजत् ॥ ५ ॥
 </details>
 
@@ -253,7 +253,7 @@ And beholding once again a river named Haimavati (flowing from Himavat) of terri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः स्थलगतं दृष्ट्वा तत्राप्यात्मानमात्मना।  
+ततः स्थलगतं दृष्ट्वा तत्राप्यात्मानम् आत्मना।  
 मर्तुं न शक्यमित्युक्त्वा पुनरेवाश्रमं ययौ ॥ १० ॥
 </details>
 
@@ -280,7 +280,7 @@ And beholding once again a river named Haimavati (flowing from Himavat) of terri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स गत्वा विविधाञ्छैलान्‌ देशान् बहुविधांस्तथा।  
-अदृश्यन्त्याख्यया वध्वाथाश्रमेऽनुसृतोऽभवत् ॥ ११ ॥
+अदृश्यन्त्याख्यया वध्वाथाश्रमे ऽनुसृतो ऽभवत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -315,8 +315,8 @@ Seeing himself on the dry land even there he exclaimed, 'O, I cannot die by my o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ शुश्राव संगत्या वेदाध्ययननिःस्वनम्।  
-पृष्ठतः परिपूर्णार्थं षड्भिरङ्गैरलंकृतम् ॥ १२ ॥
+अथ शुश्राव संगत्या वेदाध्ययन-निःस्वनम्।  
+पृष्ठतः परिपूर्णार्थं षड्भिरङ्गैर् अलंकृतम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -385,7 +385,7 @@ His daughter-in-law then answered, 'I am Adrisyanti, the wife of Saktri. I am he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रि कस्यैष साङ्गस्य वेदस्याध्ययनस्वनः।  
+पुत्रि कस्यैष साङ्गस्य वेदस्याध्ययन-स्वनः।  
 पुरा साङ्गस्य वेदस्य शक्तेरिव मया श्रुतः ॥ १४ ॥
 </details>
 
@@ -520,7 +520,7 @@ The king, O Bharata, possessed by fierce Rakshasa, as he saw the Rishi, became f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अदृश्यन्ती तु तं दृष्ट्वा क्रूरकर्माणमग्रतः।  
+अदृश्यन्ती तु तं दृष्ट्वा क्रूर-कर्माणम् अग्रतः।  
 भयसंविग्नया वाचा वसिष्ठमिदमब्रवीत् ॥ १९ ॥
 </details>
 
@@ -934,7 +934,7 @@ But, O best of Brahmanas, I desire to obtain from thee that by which, O foremost
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपत्यमीप्सितं मह्यं दातुमर्हसि सत्तम।  
-शीलरूपगुणोपेतमिक्ष्वाकुकुलवृद्धये ॥ ३४ ॥
+शील-रूप-गुणोपेतमिक्ष्वाकुकुल-वृद्धये ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1046,7 +1046,7 @@ The citizens in great joy came out to receive the sinless and illustrious one, l
 
 सुचिराय मनुष्येन्द्रो नगरीं पुण्यलक्षणाम्।  
 विवेश सहितस्तेन वसिष्ठेन महर्षिणा ॥ ३८ ॥  
-ददृशुस्तं महीपालमयोध्यावासिनो जनाः ।  
+ददृशुस्तं मही-पालम् अयोध्या-वासिनो जनाः ।  
 पुरोहितेन सहितं दिवाकरमिवोदितम् ॥ ३९ ॥
 </details>
 
@@ -1104,7 +1104,7 @@ The monarch who was superior to everyone in beauty filled by his splendour the w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संसिक्तमृष्टपन्थानं पताकाध्वजशोभितम् ।  
+संसिक्त-मृष्ट-पन्थानं पताकाध्वजशोभितम् ।  
 मनः प्रह्लादयामास तस्य तत् पुरमुत्तमम् ॥ ४१ ॥
 </details>
 

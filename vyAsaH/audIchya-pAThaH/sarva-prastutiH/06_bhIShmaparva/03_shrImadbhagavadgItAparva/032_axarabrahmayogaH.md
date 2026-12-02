@@ -96,7 +96,7 @@ Who is here Adhiyajna, and how, in this body, O slayer of Madhu? And how at the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते।  
+अक्षरं ब्रह्म परमं स्व-भावो ऽध्यात्ममुच्यते।  
 भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ३ ॥
 </details>
 
@@ -251,7 +251,7 @@ The offering (to any godhead in a sacrifice) which causeth the production and de
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात् सर्वेषु कालेषु मामनुस्मर युध्य च।  
-मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम् ॥ ७ ॥
+मय्यर्पितमनो-बुद्धिर् माम् एवैष्यस्य संशयम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -329,7 +329,7 @@ Remembering me alone in (his) last moments, he that, casting off his body, depar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कविं पुराणमनुशासितार  
-मणोरणीयांसमनुस्मरेद् यः ।  
+मणोर् अणीयांसमनुस्मरेद् यः ।  
 सर्वस्य धातारमचिन्त्यरूपम्  
 आदित्यवर्णं तमसः परस्तात् ॥ ९ ॥  
 प्रयाणकाले मनसाचलेन  
@@ -589,7 +589,7 @@ High-souled persons who have achieved the highest perfection, attaining to me, d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहस्रयुगपर्यन्तमहर्यद् ब्रह्मणो विदुः ।  
+सहस्र-युग-पर्यन्त-महर् यद् ब्रह्मणो विदुः ।  
 रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥ १७ ॥
 </details>
 
@@ -638,7 +638,7 @@ They who know a day of Brahman to end after a thousand Yugas, and a night (of hi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे।  
-रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके ॥ १८ ॥
+रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्त-संज्ञके ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -711,7 +711,7 @@ On the advent of (Brahman's) day everything that is manifest springeth from the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्‌ सनातनः ।  
+परस्तस्मात्तु भावोऽन्योऽव्यक्तो ऽव्यक्तात्‌ सनातनः ।  
 यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ २० ॥
 </details>
 
@@ -943,7 +943,7 @@ Smoke, night, also the dark-fortnight (and) the six months of the southern solst
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।  
-एकया यात्यनावृत्तिमन्ययाऽऽवर्तते पुनः ॥ २६ ॥
+एकया यात्य्-अनावृत्तिमन्ययाऽऽवर्तते पुनः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

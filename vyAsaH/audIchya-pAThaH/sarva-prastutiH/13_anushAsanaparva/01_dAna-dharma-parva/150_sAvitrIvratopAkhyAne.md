@@ -201,7 +201,7 @@ Indeed, the man that hears it becomes endued with long life, O prince, and attai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सेवितं सततं राजन् पुरा राजर्षिसत्तमैः।  
-क्षत्रधर्मपरैर्नित्यं सत्यव्रतपरायणैः ॥ ८ ॥
+क्षत्र-धर्म-परैर् नित्यं सत्यव्रतपरायणैः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -306,7 +306,7 @@ Salutations unto Him of a thousand heads, Him that is most auspicious, Him that 
 अजैकपादहिर्बुध्न्यः पिनाकी चापराजितः ।  
 ऋतश्च पितृरूपश्च त्र्यम्बकश्च महेश्वरः ॥ १२ ॥  
 वृषाकपिश्च शम्भुश्च हवनोऽथेश्वरस्तथा ।  
-एकादशैते प्रथिता रुद्रास्त्रिभुवनेश्वराः ॥ १३ ॥
+एकादशैते प्रथिता रुद्रास्त्रि-भुवनेश्वराः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ Even these eleven high-souled ones have been mentioned as a hundred in the Satar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धरो ध्रुवश्च सोमश्च सावित्रोऽथानिलोऽनलः ॥ १६ ॥  
+धरो ध्रुवश्च सोमश्च सावित्रोऽथानिलो ऽनलः ॥ १६ ॥  
 प्रत्यूषश्च प्रभासश्च वसवोऽष्टौ प्रकीर्तिताः।
 </details>
 
@@ -403,7 +403,7 @@ Dhara, Dhruva, Some, Savitra. Anila, Anala, Pratyusha, and Prabhava, are the eig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नासत्यश्चापि दस्रश्च स्मृतौ द्वावश्विनावपि ॥ १७ ॥  
-मार्तण्डस्यात्मजावेतौ संज्ञानासाविनिर्गतौ ।
+मार्तण्डस्यात्म-जावेतौ संज्ञानासाविनिर्गतौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -437,7 +437,7 @@ They are the sons of Martanda born of his spouse Samjna, from whose nostrils the
 अपि यज्ञस्य वेत्तारो दत्तस्य सुकृतस्य च।  
 अदृश्याः सर्वभूतेषु पश्यन्ति त्रिदशेश्वराः ॥ १९ ॥  
 शुभाशुभानि कर्माणि मृत्युः कालश्च सर्वशः।  
-विश्वेदेवाः पितृगणा मूर्तिमन्तस्तपोधनाः ॥ २० ॥  
+विश्वेदेवाः पितृगणा मूर्ति-मन्तस्तपोधनाः ॥ २० ॥  
 मुनयश्चैव सिद्धाश्च तपोमोक्षपरायणाः ।  
 शुचिस्मिताः कीर्तयतां प्रयच्छन्ति शुभं नृणाम् ॥ २१ ॥
 </details>
@@ -485,7 +485,7 @@ They are Mrityu, Kala, the Viswedevas, the Pitris endued with forms, the great R
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजापतिकृतानेताल्ँलोकान् दिव्येन तेजसा ।  
+प्रजापतिकृतान् एताल्ँलोकान् दिव्येन तेजसा ।  
 वसन्ति सर्वलोकेषु प्रयताः सर्वकर्मसु ॥ २२ ॥
 </details>
 
@@ -512,7 +512,7 @@ They are Mrityu, Kala, the Viswedevas, the Pitris endued with forms, the great R
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राणानामीश्वरानेतान् कीर्तयन् प्रयतो नरः।  
-धर्मार्थकामैर्विपुलैर्युज्यते सह नित्यशः ॥ २३ ॥
+धर्मार्थ-कामैर् विपुलैर् युज्यते सह नित्यशः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -562,7 +562,7 @@ These of sweet smiles, bestow diverse benefits upon those men that recite their 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नन्दीश्वरो महाकायो ग्रामणीर्वृषभध्वजः ।  
+नन्दीश्वरो महाकायो ग्रामणीर् वृषभध्वजः ।  
 ईश्वराः सर्वलोकानां गणेश्वरविनायकाः ॥ २५ ॥  
 सौम्या रौद्रा गणाश्चैव योगभूतगणास्तथा।  
 ज्योतींषि सरितो व्योम सुपर्णः पतगेश्वरः ॥ २६ ॥  
@@ -705,7 +705,7 @@ These Rishis are the priests of Indra. They live in the east. That man who, with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उन्मुचुःप्रमुचुश्चैव स्वस्त्यात्रेयश्च वीर्यवान् ।  
-दृढव्यश्चोर्ध्वबाहुश्च तृणसोमाङ्गिरास्तथा ॥ ३४ ॥  
+दृढ-व्यश्चोर्ध्वबाहुश् च तृणसोमाङ्गिरास्तथा ॥ ३४ ॥  
 मित्रावरुणयोः पुत्रस्तथागस्त्यः प्रतापवान् ।  
 धर्मराजर्त्विजः सप्त दक्षिणां दिशमाश्रिताः ॥ ३५ ॥
 </details>
@@ -734,7 +734,7 @@ Unmachu, Pramchu, Swastyatreya of great energy, Dridhavya, Urdhvavahu, Trinasoma
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृढेयुश्च ऋतेयुश्च परिव्याधश्च कीर्तिमान्।  
-एकतश्च द्वितश्चैव त्रितश्चादित्यसांनिभाः ॥ ३६ ॥  
+एकतश्च द्वितश्चैव त्रितश्चादित्य-सांनिभाः ॥ ३६ ॥  
 अत्रेः पुत्रश्च धर्मात्मा ऋषिः सारस्वतस्तथा।  
 वरुणस्यर्त्विजः सप्त पश्चिमां दिशमाश्रिताः ॥ ३७ ॥
 </details>
@@ -983,7 +983,7 @@ One should also take the name of that celebrated king who was Emperor of all the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आदित्यवंशप्रभवं महेन्द्रसमविक्रमम् ॥ ४८ ॥  
+आदित्यवंशप्रभवं महेन्द्र-सम-विक्रमम् ॥ ४८ ॥  
 पुरूरवसमैलं च त्रिषु लोकेषु विश्रुतम्।  
 बुधस्य दयितं पुत्रं कीर्तयेद् वसुधाधिपम् ॥ ४९ ॥
 </details>
@@ -1416,7 +1416,7 @@ By reciting these excellent Savitri Mantras on board a vessel, or in a vehicle, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च राजभयं तेषां न पिशाचान्न राक्षसात्।  
-नाग्न्यम्बुपवनव्यालाद् भयं तस्योपजायते ॥ ६९ ॥
+नाग्न्य्-अम्बु-पवन-व्यालाद् भयं तस्योपजायते ॥ ६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1668,9 +1668,9 @@ There is rescue from every trouble and calamity in the daily recitation of the n
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वृद्धैः काश्यपगौतमप्रभृतिभिर्भृग्वङ्गिरोऽत्र्यादिभिः  
-शुक्रागस्त्यबृहस्पतिप्रभृतिभिर्ब्रह्मर्षिभिः सेवितम् ।  
-भारद्वाजमतमृचीकतनयैः प्राप्तं वसिष्ठात्‌ पुनः  
+वृद्धैः काश्यपगौतमप्रभृतिभिर् भृग्वङ्गिरोऽत्र्यादिभिः  
+शुक्रागस्त्य–बृहस्पति-प्रभृतिभिर् ब्रह्मर्षिभिः सेवितम् ।  
+भारद्वाज-मतम् ऋचीकतनयैः प्राप्तं वसिष्ठात्‌ पुनः  
 सावित्रीमधिगम्य शक्रवसुभिः कृत्स्ना जिता दानवाः ॥ ७९ ॥
 </details>
 

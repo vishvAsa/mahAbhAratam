@@ -215,7 +215,7 @@ She whom even the winds and the sun had seen never before in her palace is to-da
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मृष्यन्ति कुरवश्चेमे मन्ये कालस्य पर्ययम्।  
-स्नुषां दुहितरं चैव क्लिश्यमानामनर्हतीम् ॥ ७ ॥
+स्नुषां दुहितरं चैव क्लिश्यमानाम् अनर्हतीम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

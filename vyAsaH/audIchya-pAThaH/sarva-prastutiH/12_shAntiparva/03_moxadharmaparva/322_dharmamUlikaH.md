@@ -302,7 +302,7 @@ Earned by one's own acts, that wealth has never to be divided among co-owners. E
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वकर्मफलनिक्षेपं विधानपरिरक्षितम् ।  
+स्व-कर्म-फल-निक्षेपं विधानपरिरक्षितम् ।  
 भूतग्राममिमं कालः समन्तादपकर्षति ॥ ११ ॥
 </details>
 

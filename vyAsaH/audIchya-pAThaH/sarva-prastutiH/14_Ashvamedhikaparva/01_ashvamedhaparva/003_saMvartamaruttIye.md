@@ -155,7 +155,7 @@ O king, O foremost of men, sinful people are purified by sacrifice, austerities 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असुराश्च सुराश्चैव पुण्यहेतोर्मखक्रियाम् ।  
+असुराश्च सुराश्चैव पुण्य-हेतोर् मख-क्रियाम् ।  
 प्रयतन्ते महात्मानस्तस्माद् यज्ञाः परायणम् ॥ ६ ॥
 </details>
 
@@ -377,7 +377,7 @@ How, O foremost of twice-born ones, having myself destroyed the Earth can I, ove
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनापराधेन वसुधा वसुधाधिपाः ।  
-प्रणष्टा योजयित्वास्मानकीर्त्या मुनिसत्तम ॥ १५ ॥
+प्रणष्टा योजयित्वास्मान-कीर्त्या मुनिसत्तम ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -477,7 +477,7 @@ For wealth Duryodhana hath wasted the Earth; and the treasury of that wicked-min
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्तु पार्थेन कृष्णद्वैपायनस्तदा ।  
-मुहूर्तमनुसंचिन्त्य धर्मराजानमब्रवीत् ॥ १९ ॥
+मुहूर्तम् अनुसंचिन्त्य धर्मराजानमब्रवीत् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

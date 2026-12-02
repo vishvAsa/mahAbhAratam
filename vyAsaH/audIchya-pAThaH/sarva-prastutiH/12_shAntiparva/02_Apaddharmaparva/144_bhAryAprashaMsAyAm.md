@@ -129,7 +129,7 @@ Is every thing right with that dear spouse of mine in the forest? Separated from
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रपौत्रवधूभृत्यैराकीर्णमपि सर्वतः ।  
+पुत्र-पौत्रवधू-भृत्यैर् आकीर्णम् अपि सर्वतः ।  
 भार्याहीनं गृहस्थस्य शून्यमेव गृहं भवेत् ॥ ५ ॥
 </details>
 
@@ -150,7 +150,7 @@ Is every thing right with that dear spouse of mine in the forest? Separated from
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न गृहं गृहमित्याहुर्गृहिणी गृहमुच्यते।  
-गृहं तु गृहिणीहीनमरण्यसदृशं मतम् ॥ ६ ॥
+गृहं तु गृहिणी-हीनम् अरण्य-सदृशं मतम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -335,7 +335,7 @@ Devoted to me and constant in her love, my famous spouse is exceedingly sweet-te
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भार्या हि परमो ह्यर्थः पुरुषस्येह पठ्यते।  
-असहायस्य लोकेऽस्मिंल्लोकयात्रासहायिनी ॥ १४ ॥
+असहायस्य लोके ऽस्मिंल्लोकयात्रा-सहायिनी ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

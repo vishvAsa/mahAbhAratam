@@ -158,7 +158,7 @@ In the present instance, however, the time being unfavourable, no good results w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिचिन्त्य तु पार्थेन संनिपातों न नः क्षमः।  
-एकः कुरूनभ्यगच्छदेकश्चाग्निमतर्पयत् ॥ ५ ॥
+एकः कुरूनभ्यगच्छद् एकश्चाग्निमतर्पयत् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -199,7 +199,7 @@ Considering all this, an encounter with Partha is not advisible for us. Alone he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकश्च पञ्च वर्षाणि ब्रह्मचर्यमधारयत्।  
+एकश्च पञ्च वर्षाणि ब्रह्म-चर्यम् अधारयत्।  
 एकः सुभद्रामारोप्य द्वैरथे कृष्णमाह्वयत् ॥ ६ ॥
 </details>
 
@@ -249,7 +249,7 @@ Alone he fought with Rudra who stood before him as a forester. It was in this ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकश्च पञ्च वर्षाणि शक्रादस्त्राण्यशिक्षत।  
+एकश्च पञ्च वर्षाणि शक्राद् अस्त्राण्यशिक्षत।  
 एकः सोऽयमरिं जित्वा कुरूणामकरोद् यशः ॥ ८ ॥  
 एको गन्धर्वराजानं चित्रसेनमरिंदमः ।  
 विजिग्ये तरसा संख्ये सेनां प्राप्य सुदुर्जयाम् ॥ ९ ॥
@@ -362,7 +362,7 @@ Even Indra himself is unfit to encounter Partha in battle.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आशीविषस्य क्रुद्धस्य पाणिमुद्यम्य दक्षिणम्।  
-अवमुच्य प्रदेशिन्या दंष्ट्रामादातुमिच्छसि ॥ १३ ॥
+अवमुच्य प्रदेशिन्या दंष्ट्रामादातुम् इच्छसि ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -412,7 +412,7 @@ He, therefore, that desireth to fight with Arjuna should take a sedative. As to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समिद्धं पावकं चैव घृतमेदोवसाहुतम्।  
-घृताक्तश्चीरवासास्त्वं मध्येनोत्तर्तुमिच्छसि ॥ १५ ॥
+घृताक्तश् चीर-वासास्त्वं मध्येनोत्तर्तुम् इच्छसि ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

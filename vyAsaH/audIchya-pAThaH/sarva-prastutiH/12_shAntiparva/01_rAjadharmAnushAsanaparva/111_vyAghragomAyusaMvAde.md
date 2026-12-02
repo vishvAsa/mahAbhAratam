@@ -23,7 +23,7 @@ title_full = "111 मनुष्यके स्वभावकी पहचा
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असौम्याः सौम्यरूपेण सौम्याश्चासौम्यदर्शनाः ।  
+असौम्याः सौम्यरूपेण सौम्याश् चासौम्य-दर्शनाः ।  
 ईदृशान् पुरुषांस्तात कथं विद्यामहे वयम् ॥ १ ॥
 </details>
 
@@ -53,8 +53,8 @@ _युधिष्ठिरने पूछा—_ तात! बहुत-स�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
-व्याघ्रगोमायुसंवादं तं निबोध युधिष्ठिर ॥ २ ॥
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
+व्याघ्र-गोमायु-संवादं तं निबोध युधिष्ठिर ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -182,7 +182,7 @@ Stupefied by folly ye do not see the three faults that are in the end.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (पर्णाहारः कदाचिच्च नियमव्रतवानपि ।  
-कदाचिदुदकेनापि वर्तयन्ननुयन्त्रितः ॥)
+कदाचिदुदकेनापि वर्तयन् ननुयन्त्रितः ॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -301,7 +301,7 @@ Enjoy whatever articles may be desired by thee, abandoning whatever may not suit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति तेषां वचः श्रुत्वा प्रत्युवाच समाहितः।  
-मधुरैः प्रसृतैर्वाक्यैर्हेतुमद्भिरनिष्ठुरैः ॥ ११ ॥
+मधुरैः प्रसृतैर् वाक्यैर् हेतुमद्भिर् अनिष्ठुरैः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -419,7 +419,7 @@ As regards ourselves, we are known to be of a fierce disposition. We inform thee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अप्रत्ययकृतां गर्ह्यामर्थापनयदूषिताम् ।  
+अप्रत्ययकृतां गर्ह्यामर्थापनय-दूषिताम् ।  
 इह चामुत्र चानिष्टां तस्माद् वृत्तिं न रोचये ॥ १६ ॥
 </details>
 
@@ -611,7 +611,7 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहायाननुरक्तांश्च नयज्ञानुपसंहितान् ।  
-परस्परमसंसृष्टान् विजिगीषूनलोलुपान् ॥ २३ ॥  
+परस्-परम् असंसृष्टान् विजिगीषूनलोलुपान् ॥ २३ ॥  
 अनतीतोपधान् प्राज्ञान्‌ हिते युक्तान् मनस्विनः।  
 पूजयेथा महाभाग यथाऽऽचार्यान्‌ यथा पितॄन् ॥ २४ ॥
 </details>
@@ -696,7 +696,7 @@ I never act fruitlessly. I am adorned with every object of enjoyment. I am never
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संश्रयः श्लाघनीयस्त्वमन्येषामपि भास्वताम् ।  
+संश्रयः श्लाघनीयस्त्वम् अन्येषाम् अपि भास्वताम् ।  
 कृतात्मा सुमहाभागः पापकेष्वप्यदारुणः ॥ २७ ॥
 </details>
 
@@ -1037,7 +1037,7 @@ Thus addressed by the jackal, the king of beasts answered him, saying, 'Let it b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमस्त्विति तेनासौ मृगेन्द्रेणाभिपूजितः ।  
-प्राप्तवान् मतिसाचिव्यं गोमायुर्व्याघ्रयोनितः ॥ ३९ ॥
+प्राप्तवान् मतिसाचिव्यं गोमायुर् व्याघ्रयोनितः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1093,7 +1093,7 @@ Those wicked persons at first strove to gratify and win him over with friendly b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मित्रबुद्ध्या च गोमायुं सान्त्वयित्वा प्रसाद्य च।  
-दोषैस्तु समतां नेतुमैच्छन्नशुभबुद्धयः ॥ ४१ ॥
+दोषैस्तु समतां नेतुमैच्छन्न-शुभ-बुद्धयः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1552,7 +1552,7 @@ The idle hate the active. The unlearned hate the learned.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्मसंघर्षजैर्दोषैर्दुष्येताशुचिभिः शुचिः ।  
+कर्म-संघर्षजैर्दोषैर् दुष्येताशुचिभिः शुचिः ।  
 नोच्छ्रितं सहते कश्चित् प्रक्रिया वैरकारिका ॥ ५९ ॥
 </details>
 
@@ -1697,7 +1697,7 @@ In reality, however, the sky has no base and there is no fire in the fire-fly. Y
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असभ्याः सभ्यसंकाशाः सभ्याश्चासभ्यदर्शनाः ।  
+असभ्याः सभ्यसंकाशाः सभ्याश् चासभ्य-दर्शनाः ।  
 दृश्यन्ते विविधा भावास्तेषु युक्तं परीक्षणम् ॥ ६५ ॥
 </details>
 
@@ -1842,7 +1842,7 @@ The jackal's innocence being made manifest, he was acquitted and honoured by his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादप्यरिसंघाताद् गोमायोः कश्चिदागतः ।  
+तस्माद् अप्य् अरिसंघाताद् गोमायोः कश्चिदागतः ।  
 धर्मात्मा तेन चाख्यातं यथैतत् कपटं कृतम् ॥ ७१ ॥
 </details>
 
@@ -1892,7 +1892,7 @@ The king of beasts affectionately embraced him again and again.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुज्ञाप्य मृगेन्द्रं तु गोमायुर्नीतिशास्त्रवित्।  
+अनुज्ञाप्य मृगेन्द्रं तु गोमायुर् नीतिशास्त्र-वित्।  
 तेनामर्षेण संतप्तः प्रायमासितुमैच्छत ॥ ७३ ॥
 </details>
 
@@ -1942,7 +1942,7 @@ The jackal, however, who was conversant with the science of policy, burning with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं स गोमायुरालोक्य स्नेहादागतसम्भ्रमम्।  
+तं स गोमायुरालोक्य स्नेहाद् आगत-सम्भ्रमम्।  
 उवाच प्रणतो वाक्यं बाष्पगद्‌गदया गिरा ॥ ७५ ॥
 </details>
 
@@ -1996,7 +1996,7 @@ Thy behaviour towards me is calculated to make me an enemy of thine. It is not p
 स्वयं चोपहृता भृत्या ये चाप्युपहिताः परैः ॥ ७७ ॥  
 परिक्षीणाश्च लुब्धाश्च क्रुद्धा भीताः प्रतारिताः।  
 हृतस्वा मानिनो ये च त्यक्तादाना महेप्सवः ॥ ७८ ॥  
-संतापिताश्च ये केचिद् व्यसनौघप्रतीक्षिणः।  
+संतापिताश्च ये केचिद् व्यसनौघ-प्रतीक्षिणः।  
 अन्तर्हिताः सोपहितास्ते सर्वे परसाधनाः ॥ ७९ ॥
 </details>
 
@@ -2147,7 +2147,7 @@ Thyself suspicious and myself in alarm, our enemies will be on the look-out for 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शंकितस्त्वमहं भीतः परच्छिद्रानुदर्शिनः ।  
+शंकितस्त्वमहं भीतः परच्-छिद्रानुदर्शिनः ।  
 अस्निग्धाश्चैव दुस्तोषाः कर्म चैतद् बहुच्छलम् ॥ ८४ ॥
 </details>
 
@@ -2258,7 +2258,7 @@ It is difficult to reunite the two that have been separated, as, indeed, it is d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अकस्मात् प्रक्रिया नॄणामकस्माच्चापकर्षणम् ।  
+अकस्मात् प्रक्रिया नॄणाम् अकस्माच् चापकर्षणम् ।  
 शुभाशुभे महत्त्वं च प्रकार्तुं बुद्धिलाघवम् ॥ ८८ ॥
 </details>
 

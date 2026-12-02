@@ -8,7 +8,7 @@ Source: [TW](https://archive.org/details/sri-vishnu-sahasra-nama-nirukti-shlokas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रीः॥ श्रीपराशरभट्टार्यविरचितं भगवद्गुणदर्पणाख्यं श्रीविष्णुसहस्रनामभाष्यम्॥
+श्रीः॥ श्री-पराशर-भट्टार्य-विरचितं भगवद्-गुण-दर्पणाख्यं श्री-विष्णु-सहस्र-नाम-भाष्यम्॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

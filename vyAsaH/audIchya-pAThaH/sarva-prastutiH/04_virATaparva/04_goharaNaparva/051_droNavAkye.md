@@ -250,7 +250,7 @@ It is often seen that the four Vedas dwell in one object and Kshatriya attribute
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नैतत् समस्तमुभयं कस्मिंश्चिदनुशुश्रुम ।  
+नैतत् समस्तमुभयं कस्मिंश्चिद्-अनुशुश्रुम ।  
 अन्यत्र भारताचार्यात् सपुत्रादिति मे मतिः ॥ ९ ॥
 </details>
 

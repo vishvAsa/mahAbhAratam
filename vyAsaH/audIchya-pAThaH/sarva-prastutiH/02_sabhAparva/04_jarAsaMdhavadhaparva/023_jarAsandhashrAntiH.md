@@ -154,7 +154,7 @@ The priest then, bringing with him the yellow pigment obtained from the cow and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतस्वस्त्ययनो राजा ब्राह्मणेन यशस्विना।  
-समनह्यज्जरासंधः क्षात्रं धर्ममनुस्मरन् ॥ ५ ॥
+समनह्यज् जरासंधः क्षात्रं धर्ममनुस्मरन् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -284,7 +284,7 @@ And the mighty Bhimasena, on whose behalf the gods had been invoked by Krishna, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तौ नरशार्दूलौ बाहुशस्त्रौ समीयतुः।  
-वीरौ परमसंहृष्टावन्योन्यजयकङ्क्षिणौ ॥ १० ॥
+वीरौ परम् असंहृष्टावन्योन्य-जयकङ्क्षिणौ ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -456,7 +456,7 @@ And each striking every limb of the other with his own and using his arms also a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तलेनाहन्यमानौ तु अन्योन्यं कृतवीक्षणौ।  
-सिंहाविव सुसंक्रुद्धावाकृष्याकृष्य युध्यताम् ॥ १६ ॥
+सिंहाविव सुसंक्रुद्धा-वाकृष्याकृष्य युध्यताम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -546,7 +546,7 @@ The heroes then performed those grandest of all feats in wrestling called Prisht
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वातिक्रान्तमर्यादं पृष्ठभङ्गं च चक्रतुः।  
+सर्वातिक्रान्त-मर्यादं पृष्ठभङ्गं च चक्रतुः।  
 सम्पूर्णमूर्च्छां बाहुभ्यां पूर्णकुम्भं प्रचक्रतुः ॥ १९ ॥
 </details>
 
@@ -635,7 +635,7 @@ The citizens consisting of thousands, of Brahmanas, Kshatriyas and Vaisyas and S
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोरथ भुजाघातान्निग्रहप्रग्रहात् तथा ।  
+तयोरथ भुजाघातान् निग्रह-प्रग्रहात् तथा ।  
 आसीत् सुभीमसम्पातो वज्रपर्वतयोरिव ॥ २३ ॥
 </details>
 
@@ -722,7 +722,7 @@ The sound the wrestlers made by the slapping of their arms, the seizing of each 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकर्षणाकर्षणाभ्यामनुकर्षविकर्षणैः ।  
+प्रकर्षणा–कर्षणाभ्याम् अनुकर्ष-विकर्षणैः ।  
 आचकर्षतुरन्योन्यं जानुभिश्चावजघ्नतुः ॥ २६ ॥
 </details>
 
@@ -814,7 +814,7 @@ And at times they struck each other with their knee-joints. And addressing each 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कार्तिकस्य तु मासस्य प्रवृत्तं प्रथमेऽहनि।  
-अनाहारं दिवारात्रमविश्रान्तमवर्तत ॥ २९ ॥
+अनाहारं दिवारात्रम् अविश्रान्तमवर्तत ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,7 +904,7 @@ And O king, Janardana beholding the monarch tired, addressed Bhima of terrible d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्लान्तः शत्रुर्न कौन्तेय लभ्यः पीडयितुं रणे।  
-पीड्यमानो हि कार्त्स्न्येन जह्याज्जीवितमात्मनः ॥ ३२ ॥
+पीड्यमानो हि कार्त्स्न्येन जह्याज् जीवितम् आत्मनः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

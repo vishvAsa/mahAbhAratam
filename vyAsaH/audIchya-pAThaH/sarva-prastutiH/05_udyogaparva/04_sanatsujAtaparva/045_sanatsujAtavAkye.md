@@ -253,7 +253,7 @@ These are the attributes of Brahmanas endued with wisdom and regarding Brahman a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दमस्त्यागोऽथाप्रमाद इत्येतेष्वमृतं स्थितम् ।  
+दमस्त्यागो ऽथाप्रमाद इत्येतेष्वमृतं स्थितम् ।  
 एतानि ब्रह्ममुख्यानां ब्राह्मणानां मनीषिणाम् ॥ ७ ॥
 </details>
 
@@ -380,7 +380,7 @@ A wise man, therefore, should not give way to mada, for the accompaniments of ma
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईर्ष्या मोदोऽतिवादश्च संज्ञानाशोऽभ्यसूयिता ।  
+ईर्ष्या मोदोऽतिवादश्च संज्ञानाशो ऽभ्यसूयिता ।  
 तस्मात् प्राज्ञो न माद्येत सदा ह्येतद् विगर्हितम् ॥ ११ ॥
 </details>
 
@@ -580,7 +580,7 @@ When it groweth in degree, it is capable of winning regions of bliss hereafter (
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संकल्पसिद्धं पुरुषमसंकल्पोऽधितिष्ठति ।  
+संकल्पसिद्धं पुरुषम् असंकल्पो ऽधितिष्ठति ।  
 ब्राह्मणस्य विशेषण किञ्चान्यदपि मे शृणु ॥ १७ ॥
 </details>
 

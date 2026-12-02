@@ -219,7 +219,7 @@ And it seemed to fill, O king, the whole earth with loud noise. And blazing fort
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं च शब्दमसह्यं वै तस्याः संलक्ष्य मारिष।  
-प्रापतन्मनुजास्तत्र रथेभ्यो रथिनस्तदा ॥ ८ ॥
+प्राप-तन् मनुजास् तत्र रथेभ्यो रथिनस्तदा ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -270,7 +270,7 @@ Beholding that mace of impetuous course and endued with lightning flashes, cours
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तान् विद्राव्य कौन्तेयः संख्येऽमित्रान् दुरासदान्।  
-सुपर्ण इव वेगेन पक्षिराडत्यगाच्चमूम् ॥ १० ॥
+सुपर्ण इव वेगेन पक्षिराड् अत्यगाच् चमूम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -377,10 +377,10 @@ The battle that took place between Drona and the high-souled Bhima was, O king, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा तु विशिखैस्तीक्ष्णैर्द्रोणचापविनिःसृतैः ।  
+यदा तु विशिखैस् तीक्ष्णैर् द्रोण-चाप-विनिःसृतैः ।  
 वध्यन्ते समरे वीराः शतशोऽथ सहस्रशः ॥ १४ ॥  
 ततो रथादवप्लुत्य वेगमास्थाय पाण्डवः।  
-निमील्य नयने राजन् पदातिर्द्रोणमभ्ययात् ॥ १५ ॥  
+निमील्य नयने राजन् पदातिर् द्रो णमभ्ययात् ॥ १५ ॥  
 अंसे शिरो भीमसेनः करौ कृत्वोरसि स्थिरौ।  
 वेगमास्थाय बलवान् मनोऽनिलगरुत्मताम् ॥ १६ ॥
 </details>
@@ -519,7 +519,7 @@ Indeed, as a bovine bull easily bears a heavy shower of rain, even so that tiger
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यदृश्यत निमेषेण पुनः स्वरथमास्थितः।  
-दृश्यते तावकैर्योधैर्विस्मयोत्फुल्ललोचनैः ॥ २२ ॥
+दृश्यते तावकैर् योधैर् विस्मयोत्फुल्ल-लोचनैः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -631,7 +631,7 @@ And he crushed the Kshatriyas in battle, like a tempest crushing rows of trees.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भोजानीकं समासाद्य हार्दिक्येनाभिरक्षितम् ।  
-प्रमथ्य तरसा वीरस्तदप्यतिबलोऽभ्ययात् ॥ २६ ॥
+प्रमथ्य तरसा वीरस् तद् अप्यतिबलो ऽभ्ययात् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -754,7 +754,7 @@ Transgressing all thy warriors in that battle, the son of Pandu then sighted the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्वा पुरुषव्याघ्रश्चुक्रोश महतो रवान्।  
+तं दृष्ट्वा पुरुष-व्याघ्रश् चुक्रोश महतो रवान्।  
 प्रावृट्कले महाराज नर्दन्निव बलाहकः ॥ ३२ ॥
 </details>
 
@@ -1081,7 +1081,7 @@ He by whom with the aid of a single bow the Nivatakavachas were vanquished, thos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कौरवान् सहितान्‌ सर्वान् गोग्रहार्थे समागतान्।  
-योऽजयन्मत्स्यनगरे दिष्ट्या पार्थः स जीवति ॥ ४५ ॥
+योऽजयन्-मत्स्यनगरे दिष्ट्या पार्थः स जीवति ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1186,11 +1186,11 @@ Decked with diadem and garlands (of gold), endued with great strength, having wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रशोकाभिसंतप्तश्चिकीर्षन् कर्म दुष्करम् ।  
+पुत्रशोकाभिसंतप्तश् चिकीर्षन् कर्म दुष्करम् ।  
 जयद्रथवधान्वेषी प्रतिज्ञां कृतवान् हि यः ॥ ४९ ॥  
 कच्चित् स सैन्धवं संख्ये हनिष्यति धनंजयः।  
 कच्चित् तीर्णप्रतिज्ञं हि वासुदेवेन रक्षितम् ॥ ५० ॥  
-अनस्तमित आदित्ये समेष्याम्यहमर्जुनम् ।
+अनस्तमित आदित्ये समेष्याम्य् अहम् अर्जुनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1359,7 +1359,7 @@ Shall that Suyodhana, make peace with us for saving the remnant (of what is stil
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं बहुविधं तस्य राज्ञश्चिन्तयतस्तदा।  
+एवं बहुविधं तस्य राज्ञश्चिन्तयतस् तदा।  
 कृपयाभिपरीतस्य घोरं युद्धमवर्तत ॥ ५६ ॥
 </details>
 

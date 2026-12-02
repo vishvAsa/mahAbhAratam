@@ -172,7 +172,7 @@ Before now misery was yours while ye dwelt in the woods in the observance of asc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमेधाश्वमेधाभ्यां यजस्व कुरुनन्दन ।  
+सर्व-मेधाश्व-मेधाभ्यां यजस्व कुरुनन्दन ।  
 ततः पश्चान्महाराज गमिष्यसि परां गतिम् ॥ ७ ॥
 </details>
 
@@ -283,11 +283,11 @@ Those men only, O Yudhishthira, whose practices resemble those of robbers, cause
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (प्रत्यक्षमनुमानं च उपमानं तथाऽऽगमः।  
-अर्थापत्तिस्तथैतिह्यं संशयो निर्णयस्तथा ॥  
+अर्थापत्तिस् तथैतिह्यं संशयो निर्णयस्तथा ॥  
 आकारो हीङ्गितश्चैव गतिश्चेष्टा च भारत।  
 प्रतिज्ञा चैव हेतुश्च दृष्टान्तोपनयौ तथा॥  
 उक्तं निगमनं तेषां प्रमेयं च प्रयोजनम्।  
-एतानि साधनान्याहुर्बहुवर्गप्रसिद्धये ॥
+एतानि साधनान्याहुर्बहु-वर्ग-प्रसिद्धये ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -388,7 +388,7 @@ That king who, realising his tribute of a sixth, doth not protect his kingdom, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निबोध च यथाऽऽतिष्ठन् धर्मान्न च्यवते नृपः।  
-निग्रहाद् धर्मशास्त्राणामनुरुद्ध्यन्नपेतभीः ॥ १३ ॥
+निग्रहाद् धर्मशास्त्राणामनुरुद्ध्य्-अन्नपेतभीः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -525,8 +525,8 @@ Brave men, those that are respectable in their practices, they that are virtuous
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यवहारेषु धर्मेषु योक्तव्याश्च बहुश्रुताः।  
-(प्रमाणज्ञा महीपाल न्यायशास्त्रावलम्बिनः ।  
-वेदार्थतत्त्वविद् राजंस्तर्कशास्त्रबहुश्रुताः ॥  
+(प्रमाणज्ञा महीपाल न्याय-शास्त्रावलम्बिनः ।  
+वेदार्थतत्त्वविद् राजंस् तर्क-शास्त्र-बहुश्रुताः ॥  
 मन्त्रे च व्यवहारे च नियोक्तव्या विजानता।
 </details>
 
@@ -553,7 +553,7 @@ A prudent king will never repose his confidence upon one individual, however acc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तर्कशास्त्रकृता बुद्धिर्धर्मशास्त्रकृता च या॥  
+तर्कशास्त्रकृता बुद्धिर् धर्म-शास्त्र-कृता च या॥  
 दण्डनीतिकृता चैव त्रैलोक्यमपि साधयेत्।
 </details>
 
@@ -603,7 +603,7 @@ If the subjects of a king, O monarch, waste away from want of protection and are
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आन्वीक्षिकीत्रयीवार्तादण्डनीतिषु पारगाः ।  
+आन्वीक्षिकी-त्रयी-वार्ताद् अण्डनीतिषु पारगाः ।  
 ते तु सर्वत्र योक्तव्यास्ते च बुद्धेः परं गताः॥)  
 गुणयुक्तेऽपि नैकस्मिन् विश्वसेत विचक्षणः ॥ १८ ॥
 </details>
@@ -743,7 +743,7 @@ Our tasks fail or succeed through destiny. If exertion, however, be applied, sin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र ते राजशार्दूल वर्तयिष्ये कथामिमाम्।  
-यद् वृत्तं पूर्वराजर्षेर्हयग्रीवस्य पाण्डव ॥ २३ ॥
+यद् वृत्तं पूर्वराजर्षेर् हय-ग्रीवस्य पाण्डव ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -771,7 +771,7 @@ Possessed of learning, practising renunciation, actuated by faith, and full of g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शत्रून् हत्वा हतस्याजौ शूरस्याक्लिष्टकर्मणः।  
+शत्रून् हत्वा हतस्याजौ शूरस्याक्लिष्ट-कर्मणः।  
 असहायस्य संग्रामे निर्जितस्य युधिष्ठिर ॥ २४ ॥
 </details>
 
@@ -1059,7 +1059,7 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृत्तं यस्य श्लाघनीयं मनुष्याः  
-सन्तो विद्वांसोऽर्हयन्त्यर्हणीयम् ।  
+सन्तो विद्वांसो ऽर्हयन्त्य् अर्हणीयम् ।  
 स्वर्गं जित्वा वीरलोकानवाप्य  
 सिद्धिं प्राप्तः पुण्यकीर्तिर्महात्मा ॥ ३४ ॥
 </details>

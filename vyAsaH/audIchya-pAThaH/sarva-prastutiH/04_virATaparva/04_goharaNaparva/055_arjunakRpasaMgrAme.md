@@ -153,7 +153,7 @@ And that foremost of car-warriors, Kunti's son Vibhatsu of white steeds, rushed 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिव्ययोगाच्च पार्थस्य हयानामुत्तरस्य च।  
-शिक्षाशिल्पोपपन्नत्वादस्त्राणां च परिक्रमात् ।  
+शिक्षा-शिल्पोपपन्नत्वाद् अस्त्राणां च परिक्रमात् ।  
 वीर्यवत्त्वं द्रुतं चाग्र्यं दृष्ट्वा जिष्णोरपूजयन् ॥ ६ ॥
 </details>
 
@@ -210,7 +210,7 @@ And amongst those that fought on cars and horses and elephants, and amongst the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानि ग्रस्तान्यनीकानि रेजुरर्जुनमार्गणैः ।  
-शैलं प्रति बलाभ्राणि व्याप्तानीवार्करश्मिभिः ॥ ८ ॥
+शैलं प्रति बलाभ्राणि व्याप्तानीवार्क-रश्मिभिः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -302,7 +302,7 @@ Indeed, afflicted by the arrows of Partha, the soldiers looked like these, or li
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वबलत्रासनात्त्रस्ताः परिपेतुर्दिशो दश ।  
+स्व-बल-त्रासनात्त्रस्ताः परिपेतुर्दिशो दश ।  
 रथाङ्गदेशानादाय पार्थच्छिन्नयुगा हयाः ॥ ११ ॥
 </details>
 
@@ -425,7 +425,7 @@ And as that fire of blazing flames at the end of the yuga consumeth all perishab
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सर्वास्त्रतेजोभिर्धनुषो निःस्वनेन च।  
+ततः सर्वास्त्र-तेजोभिर्धनुषो निःस्वनेन च।  
 शब्देनामानुषाणां च भूतानां ध्वजवासिनाम्।  
 भैरवं शब्दमत्यर्थं वानरस्य च कुर्वतः ॥ १५ ॥  
 दैवारिपाच्च बीभत्सुस्तस्मिन् दौर्योधने वने।  
@@ -525,7 +525,7 @@ And the strength of every hostile warrior seemed, as it were, to be levelled to 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र मध्ये यथार्कस्य रश्मयस्तिग्मतेजसः।  
+अत्र मध्ये यथार्कस्य रश्मयस् तिग्म-तेजसः।  
 दिशासु च तथा राजन्नसंख्याताः शरास्तदा ॥ १९ ॥
 </details>
 
@@ -693,7 +693,7 @@ And ranging in all directions and shooting (arrows) right and left, Arjuna's bow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिशोऽनुभ्रमतः सर्वाः सव्यदक्षिणमस्यतः ।  
+दिशोऽनुभ्रमतः सर्वाः सव्य-दक्षिणम् अस्यतः ।  
 सततं दृश्यते युद्धे सायकासनमण्डलम् ॥ २५ ॥
 </details>
 
@@ -773,8 +773,8 @@ And as the track of a herd of elephants marching through the forest is made of i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नूनं पार्थजयैषित्वाच्छक्रः सर्वामरैः सह।  
-हन्त्यस्मानित्यमन्यन्त पार्थेन निहताः परे ॥ २८ ॥
+नूनं पार्थ-जयैषित्वाच् छक्रः सर्वामरैः सह।  
+हन्त्य् अस्मान् इत्य् अमन्यन्त पार्थेन निहताः परे ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -804,7 +804,7 @@ And struck and mangled by Partha, the hostile warriors thought that,--Verily, In
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-घ्नन्तमत्यर्थमहितान् विजयं तत्र मेनिरे।  
+घ्नन्तम् अत्यर्थ-महितान् विजयं तत्र मेनिरे।  
 कालमर्जुनरूपेण संहरन्तमिव प्रजाः ॥ २९ ॥
 </details>
 
@@ -896,8 +896,8 @@ For, commanded by thee, I would soon take thee thither.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्जुनानिलभिन्नानि वनान्यर्जुनविद्विषाम् ।  
-चक्रुर्लोहितधाराभिर्धरणीं लोहितान्तराम् ॥ ३२ ॥
+अर्जुनानिलभिन्नानि वनान्य् अर्जुन-विद्विषाम् ।  
+चक्रुर् लोहित-धाराभिर् धरणीं लोहितान्तराम् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -967,7 +967,7 @@ For, commanded by thee, I would soon take thee thither.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् सर्वान् समरे शूरः पौरुषे समवस्थितान्।  
-दिव्यैरस्त्रैरचिन्त्यात्मा सर्वानार्च्छद् धनुर्धरान् ॥ ३५ ॥
+दिव्यैर् अस्त्रैर् अचिन्त्यात्मा सर्वानार्च्छद् धनुर्धरान् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -993,7 +993,7 @@ For, commanded by thee, I would soon take thee thither.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु द्रोणं त्रिसप्तत्या क्षुरप्राणां समार्पयत्।  
-दुःसहं दशभिर्बाणैर्द्रौणिमष्टाभिरेव च ॥ ३६ ॥  
+दुःसहं दशभिर्बाणैर् द्रौणिमष्टाभिरेव च ॥ ३६ ॥  
 दुःशासनं द्वादशभिः कृपं शारद्वतं त्रिभिः।  
 भीष्मं शान्तनवं षष्ट्या राजानं च शतेन ह।  
 कर्णं च कर्णिना कर्णे विव्याध परवीरहा ॥ ३७ ॥
@@ -1093,7 +1093,7 @@ Do thou, therefore, circumambulate that great hero cheerfully.
 
 लोहिताश्वमरिष्टं यं वैयाघ्रमनुपश्यसि ।  
 नीलां पताकामाश्रित्य रथे तिष्ठन्तमुत्तर ॥ ४१ ॥  
-कृपस्यैतदनीकाग्र्यं प्रापयस्वैतदेव माम् ।  
+कृपस्यैतद् अनीकाग्र्यं प्रापयस्वैतदेव माम् ।  
 एतस्य दर्शयिष्यामि शीघ्रास्त्रं दृढधन्विनः ॥ ४२ ॥
 </details>
 
@@ -1449,7 +1449,7 @@ Let him be approached last of all, for he may, even now, be an obstacle to me. W
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभ्यवहदव्यग्रो वैराटिः सव्यसाचिनम् ।  
+ततोऽभ्यवहद-व्यग्रो वैराटिः सव्यसाचिनम् ।  
 यत्रातिष्ठत्‌ कृपो राजन्‌ योत्स्यमानो धनंजयम् ॥ ६० ॥
 </details>
 

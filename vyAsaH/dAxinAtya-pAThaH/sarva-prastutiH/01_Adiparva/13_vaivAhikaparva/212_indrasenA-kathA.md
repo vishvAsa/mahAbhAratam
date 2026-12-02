@@ -650,7 +650,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा प्रणिहितो ह्यात्मा तस्यास्तस्मिन्द्विजोत्तमे ॥ २८ ॥
+तथा प्रणिहितो ह्यात्मा तस्यास् तस्मिन् द्विजोत्तमे ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

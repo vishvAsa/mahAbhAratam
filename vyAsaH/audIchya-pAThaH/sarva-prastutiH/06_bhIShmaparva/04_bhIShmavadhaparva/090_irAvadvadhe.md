@@ -83,8 +83,8 @@ And so also, O monarch, Hridika's son of the Satwata race, that slayer of hostil
 वनायुजानां शुभ्राणां तथा पर्वतवासिनाम्।  
 वाजिनां बहुभिः संख्ये समन्तात् परिवारयन् ॥ ४ ॥  
 ये चापरे तित्तिरिजा जवना वातरंहसः।  
-सुवर्णालंकृतैरेतैर्वर्मवद्भिः सुकल्पितैः ॥ ५ ॥  
-हयैर्वातजवैर्मुख्यैः पाण्डवस्य सुतो बली।  
+सुवर्णालंकृतैर् एतैर् वर्मवद्भिः सुकल्पितैः ॥ ५ ॥  
+हयैर् वात-जवैर् मुख्यैः पाण्डवस्य सुतो बली।  
 अभ्यवर्तत तत् सैन्यं हृष्टरूपः परंतपः ॥ ६ ॥
 </details>
 
@@ -173,7 +173,7 @@ And with many horses, clad in mail and decked with gold, the foremost of their c
 ऐरावतेन सा दत्ता अनपत्या महात्मना।  
 पतौ हते सुपर्णेन कृपणा दीनचेतना ॥ ८ ॥  
 भार्यार्थं तां च जग्राह पार्थः कामवशानुगाम्।  
-एवमेष समुत्पन्नः परपक्षेऽर्जुनात्मजः ॥ ९ ॥
+एवमेष समुत्पन्नः पर-पक्षे ऽर्जुनात्मजः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -264,7 +264,7 @@ Hearing that Arjuna had gone to the region of Indra, he speedily went thither.
 न्यवेदयत चात्मानमर्जुनस्य महात्मनः ।  
 इरावानस्मि भद्रं ते पुत्रश्चाहं तव प्रभो ॥ १३ ॥  
 मातुः समागमो यश्च तत् सर्वं प्रत्यवेदयत्।  
-तच्च सर्वं यथावृत्तमनुसस्मार पाण्डवः ॥ १४ ॥
+तच्च सर्वं यथा-वृत्तम् अनुसस्मार पाण्डवः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -367,7 +367,7 @@ The mighty-armed Iravat then, O king, in the celestial regions was, O Bharata, j
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामवर्णजवैरश्वैर्बहुभिः संवृतो नृप ।  
+काम-वर्ण-जवैर् अश्वैर् बहुभिः संवृतो नृप ।  
 ते हयाः काञ्चनापीडा नानावर्णा मनोजवाः ॥ १८ ॥
 </details>
 
@@ -500,7 +500,7 @@ And those steeds failing upon thine of exceeding swiftness, struck their chests 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रक्षीणसायकाः शूरा निहताश्वाः श्रमातुराः।  
-विलयं समनुप्राप्तास्तक्षमाणाः परस्परम् ॥ २४ ॥
+विलयं समनुप्राप्तास् तक्षमाणाः परस्परम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -549,9 +549,9 @@ Then when those cavalry divisions were thinned and a remnant only survived, the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वायुवेगसमस्पर्शाञ्चवे वायुसमांश्च ते ।  
-आरुह्य बलसम्पन्नान् वयःस्थांस्तुरगोत्तमान् ॥ २६ ॥  
-गजो गवाक्षो वृषभश्चर्मवानार्जवः शुकः।  
+वायु-वेग-सम-स्पर्शाञ्चवे वायुसमांश्च ते ।  
+आरुह्य बलसम्पन्नान् वयः-स्थांस्तुर-गोत्तमान् ॥ २६ ॥  
+गजो गवाक्षो वृषभश् चर्म-वानार्जवः शुकः।  
 षडेते बलसम्पन्ना निर्ययुर्महतो बलात् ॥ २७ ॥
 </details>
 
@@ -757,8 +757,8 @@ Beholding that their own warriors were thus overthrown by Iravat's division, tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इरावानथ निर्भिन्नः प्रासैस्तीक्ष्णैर्महात्मभिः ।  
-स्रवता रुधिरेणाक्तस्तोत्रैर्विद्ध इव द्विपः ॥ ३६ ॥
+इरावानथ निर्भिन्नः प्रासैस् तीक्ष्णैर् महात्मभिः ।  
+स्रवता रुधिरेणाक्तस् तोत्रैर् विद्ध इव द्विपः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -860,7 +860,7 @@ And that chastiser of foes, tearing those lances from off his body, struck with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विकृष्य च शितं खड्‌गं गृहीत्वा च शरावरम्।  
-पदातिर्द्रुतमागच्छज्जिघांसुः सौबलान् युधि ॥ ४० ॥
+पदातिर् द्रुतमागच्छज् जिघांसुः सौबलान् युधि ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1153,9 +1153,9 @@ Saying 'Yes', that Rakshasa of terrible mien proceeded with a leonine roar to th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आरूढैर्युद्धकुशलैर्विमलप्रासयोधिभिः ।  
+आरूढैर् युद्ध-कुशलैर् विमल-प्रासयोधिभिः ।  
 वीरैः प्रहारिभिर्युक्तैः स्वैरनीकैः समावृतः ॥ ५३ ॥  
-हतशेषैर्महाराज द्विसाहस्रैर्हयोत्तमैः ।  
+हतशेषैर्महाराज द्वि-साहस्रैर् हयोत्तमैः ।  
 निहन्तुकामः समरे इरावन्तं महाबलम् ॥ ५४ ॥
 </details>
 
@@ -1182,7 +1182,7 @@ And he was supported by the heroic warriors of his own division, accomplished in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इरावानपि संक्रुद्धस्त्वरमाणः पराक्रमी ।  
+इरावानपि संक्रुद्धस्त्व् अरमाणः पराक्रमी ।  
 हन्तुकामममित्रघ्नो राक्षसं प्रत्यवारयत् ॥ ५५ ॥
 </details>
 
@@ -1298,8 +1298,8 @@ Beholding him advance, the mighty Rakshasa speedily set himself about for displa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आद्रवन्तमभिप्रेक्ष्य राक्षसं युद्धदुर्मदम् ।  
-इरावानथ संरब्धः प्रत्यधावन्महाबलः ॥ ६० ॥
+आद्रवन्तम् अभिप्रेक्ष्य राक्षसं युद्धदुर्मदम् ।  
+इरावानथ संरब्धः प्रत्यधावन् महा-बलः ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1380,7 +1380,7 @@ Those two thousand accomplished smiters advancing with rage, were however, soon 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽन्तरिक्षमुत्पत्य इरावानपि राक्षसम् ।  
+ततोऽन्तरिक्षम् उत्पत्य इरावानपि राक्षसम् ।  
 विमोहयित्वा मायाभिस्तस्य गात्राणि सायकैः ॥ ६३ ॥  
 चिच्छेद सर्वमर्मज्ञः कामरूपो दुरासदः।  
 तथा स राक्षसश्रेष्ठः शरैः कृत्तः पुनः पुनः ॥ ६४ ॥  
@@ -1610,7 +1610,7 @@ Surrounded on all sides, in that battle by Nagas, that Naga, O king, assumed a h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो बहुविधैर्नागैश्छादयामास राक्षसम् ॥ ७४ ॥  
+ततो बहु-विधैर्नागैश्छादयाम् आस राक्षसम् ॥ ७४ ॥  
 छाद्यमानस्तु नागैः स ध्यात्वा राक्षसपुङ्गवः।  
 सौपर्णं रूपमास्थाय भक्षयामास पन्नगान् ॥ ७५ ॥
 </details>
@@ -1671,7 +1671,7 @@ With diverse kinds of Nagas then he covered the Rakshasa. While being covered by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सकुण्डलं समुकुटं पद्मेन्दुसदृशप्रभम् ।  
+सकुण्डलं समुकुटं पद्मेन्दुसदृश-प्रभम् ।  
 इरावतः शिरो रक्षाः पातयामास भूतले ॥ ७७ ॥
 </details>
 
@@ -1826,7 +1826,7 @@ And the warriors, O king, of thy army and the Srinjayas, by thousands, poured ou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुक्तकेशा विकवचा विरथाश्छिन्नकार्मुकाः ।  
+मुक्तकेशा विकवचा विरथाश् छिन्न-कार्मुकाः ।  
 बाहुभिः समयुध्यन्त समवेताः परस्परम् ॥ ८४ ॥
 </details>
 
@@ -1948,7 +1948,7 @@ And the prowess of Bhimasena, as also that of Parshata, was hardly less, O Bhara
 
 दृष्ट्वा द्रोणस्य विक्रान्तं पाण्डवान् भयमाविशत्।  
 एक एव रणे शक्तो निहन्तुं सर्वसैनिकान् ॥ ८९ ॥  
-किं पुनः पृथिवीशूरैर्योधव्रातैः समावृतः।  
+किं पुनः पृथिवी-शूरैर् योध-व्रातैः समावृतः।  
 इत्यब्रुवन् महाराज रणे द्रोणेन पीडिताः ॥ ९० ॥
 </details>
 

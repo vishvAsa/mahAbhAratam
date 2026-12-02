@@ -132,7 +132,7 @@ And, O Bharata, he beheld herds of mad elephants besmeared with mud, resembling 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरिणैश्चपलापाङ्गैर्हरिणीसहितैर्वनम् ।  
+हरिणैश् च पलापाङ्गैर् हरिणी-सहितैर् वनम् ।  
 सशष्पकवलैः श्रीमान् पथि दृष्ट्वा द्रुतं ययौ ॥ ६ ॥
 </details>
 
@@ -183,7 +183,7 @@ And fearless from prowess, Bhimasena, as if invited by the breeze-shaken trees o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुसुमानन्तगन्धैश्च ताम्रपल्लवकोमलैः ।  
-याच्यमान इवारण्ये द्रुमैर्मारुतकम्पितैः ॥ ८ ॥
+याच्यमान इवारण्ये द्रुमैर् मारुतकम्पितैः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

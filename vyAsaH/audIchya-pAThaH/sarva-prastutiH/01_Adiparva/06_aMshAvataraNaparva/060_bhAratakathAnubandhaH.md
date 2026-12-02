@@ -28,7 +28,7 @@ title_full = "060 जनमेजयके यज्ञमें व्यास
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा तु सर्पसत्राय दीक्षितं जनमेजयम्।  
-अभ्यगच्छदृषिर्विद्वान् कृष्णद्वैपायनस्तदा ॥ १ ॥
+अभ्यगच्छद् ऋषिर् विद्वान् कृष्णद्वैपायनस्तदा ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -175,7 +175,7 @@ And he readily obtained that which no one could obtain by asceticism, by the stu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यः पाण्डुं धृतराष्ट्रं च विदुरं चाप्यजीजनत्।  
-शान्तनोः संततिं तन्वन् पुण्यकीर्तिर्महायशाः ॥ ६ ॥
+शान्तनोः संततिं तन्वन् पुण्य-कीर्तिर् महा-यशाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -211,7 +211,7 @@ Of sacred deeds and great fame, he begot Pandu and Dhritarashtra and Vidura in o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जनमेजयस्य राजर्षेः स महात्मा सदस्तदा।  
-विवेश सहितः शिष्यैर्वेदवेदाङ्गपारगैः ॥ ७ ॥
+विवेश सहितः शिष्यैर् वेद-वेदाङ्गपारगैः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -247,7 +247,7 @@ Of sacred deeds and great fame, he begot Pandu and Dhritarashtra and Vidura in o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र राजानमासीनं ददर्श जनमेजयम्।  
-वृतं सदस्यैर्बहुभिर्देवैरिव पुरन्दरम् ॥ ८ ॥
+वृतं सदस्यैर् बहुभिर् देवैर् इव पुरन्दरम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -277,7 +277,7 @@ And he saw that the king Janamejaya was seated in the sacrificial region like th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा मूर्धाभिषिक्तैश्च नानाजनपदेश्वरैः ।  
-ऋत्विग्भिर्ब्रह्मकल्पैश्च कुशलैर्यज्ञसंस्तरे ॥ ९ ॥
+ऋत्विग्भिर्ब्रह्म-कल्पैश् च कुशलैर् यज्ञ-संस्तरे ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -572,7 +572,7 @@ _जनमेजयने कहा—_ ब्रह्मन्! आप कौ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कथं समभवद् भेदस्तेषामक्लिष्टकर्मणाम् ।  
+कथं समभवद् भेदस्तेषामक्लिष्ट-कर्मणाम् ।  
 तच्च युद्धं कथं वृत्तं भूतान्तकरणं महत् ॥ १९ ॥
 </details>
 
@@ -598,7 +598,7 @@ _जनमेजयने कहा—_ ब्रह्मन्! आप कौ�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितामहानां सर्वेषां दैवेनानिष्टचेतसाम् ।  
-कार्त्स्न्येनैतन्ममाचक्ष्व यथावृत्तं द्विजोत्तम ॥ २० ॥
+कार्त्स्न्येनैतन् ममाचक्ष्व यथावृत्तं द्विजोत्तम ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

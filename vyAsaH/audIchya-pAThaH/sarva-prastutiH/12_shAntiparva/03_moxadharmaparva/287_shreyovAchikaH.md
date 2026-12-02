@@ -73,7 +73,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 गालवस्य च संवादं देवर्षेर्नारदस्य च ॥ ३ ॥
 </details>
 
@@ -151,7 +151,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवानेवंविधोऽस्माकं संशयं छेत्तुमर्हति ।  
+भवान् एवं-विधो ऽस्माकं संशयं छेत्तुमर्हति ।  
 अमूढश्चिरमूढानां लोकतत्त्वमजानताम् ॥ ६ ॥
 </details>
 
@@ -349,7 +349,7 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न यान्ति चैव ते सम्यगभिप्रेतमसंशयम्।  
+न यान्ति चैव ते सम्यग्-अभिप्रेतम् असंशयम्।  
 अन्येऽपश्यंस्तथा सम्यगाश्रमाणां परां गतिम् ॥ १४ ॥
 </details>
 
@@ -498,7 +498,7 @@ Behold, the illiterate, the destitute, the prosperous, O Narada, the blind, idio
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यस्य वचनं श्रेयः सत्यज्ञानं तु दुष्करम्।  
-यद् भूतहितमत्यन्तमेतत् सत्यं ब्रवीम्यहम् ॥ २० ॥
+यद् भूत-हितम् अत्यन्तम् एतत् सत्यं ब्रवीम्यहम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -579,7 +579,7 @@ The very deities, who exist freed from diseases, exist (in that state) by virtue
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शब्दरूपरसस्पर्शान् सह गन्धेन केवलान्।  
+शब्द-रूप-रस-स्पर्शान् सह गन्धेन केवलान्।  
 नात्यर्थमुपसेवेत श्रेयसोऽर्थी कथंचन ॥ २३ ॥
 </details>
 
@@ -633,8 +633,8 @@ The owners of thousands live.
 
 आत्मोत्कर्षं न मार्गेत परेषां परिनिन्दया।  
 स्वगुणैरेव मार्गेत विप्रकर्षं पृथग्जनात् ॥ २५ ॥  
-निर्गुणास्त्वेव भूयिष्ठमात्मसम्भाविता नराः ।  
-दोषैरन्यान् गुणवतः क्षिपन्त्यात्मगुणक्षयात् ॥ २६ ॥
+निर्गुणास्त्वेव भूयिष्ठम् आत्म-सम्भाविता नराः ।  
+दोषैरन्यान् गुणवतः क्षिपन्त्य् आत्म-गुण-क्षयात् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -680,7 +680,7 @@ The owners of hundreds also live.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अब्रुवन् कस्यचिन्निन्दामात्मपूजामवर्णयन् ।  
+अब्रुवन् कस्यचिन्निन्दाम् आत्म-पूजाम् अवर्णयन् ।  
 विपश्चिद् गुणसम्पन्नः प्राप्नोत्येव महद् यशः ॥ २८ ॥
 </details>
 
@@ -790,8 +790,8 @@ Behold, we too are living! When we, O Narada, do not give way to grief, what can
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मूढानामवलिप्तानामसारं भाषितं बहु ।  
-दर्शयत्यन्तरात्मानमग्निरूपमिवांशुमान् ॥ ३३ ॥
+मूढानाम् अवलिप्तानाम् असारं भाषितं बहु ।  
+दर्शयत्यन्तरात्मानम् अग्नि-रूपम् इवांशुमान् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -946,7 +946,7 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपश्यन्तोऽनुविषयं भुञ्जते विघसाशिनः ।  
-भुञ्जानाश्चात्मविषयान्‌ विषयान्‌ विद्धि कर्मणाम् ॥ ४० ॥
+भुञ्जानाश् चात्म-विषयान्‌ विषयान्‌ विद्धि कर्मणाम् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -971,7 +971,7 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्रागमयमानानामसत्कारेण पृच्छताम् ।  
+यत्रागमयमानानाम् असत्-कारेण पृच्छताम् ।  
 प्रब्रूयाद् ब्रह्मणो धर्मं त्यजेत् तं देशमात्मवान् ॥ ४१ ॥
 </details>
 
@@ -991,8 +991,8 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिष्योपाध्यायिकावृत्तिर्यत्र स्यात् सुसमाहिता ।  
-यथावच्छास्त्रसम्पन्ना कस्तं देशं परित्यजेत् ॥ ४२ ॥
+शिष्योपाध्यायिका-वृत्तिर् यत्र स्यात् सुसमाहिता ।  
+यथावच्छास्त्र-सम्पन्ना कस्तं देशं परित्यजेत् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1061,7 +1061,7 @@ The Understanding of the man unconversant with Yoga can never be directed toward
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्र धर्ममनाशङ्काश्चरेयुर्वीतमत्सराः ।  
+यत्र धर्म-मनाशङ्काश्चरेयुर् वीत-मत्सराः ।  
 भवेत् तत्र वसेच्चैव पुण्यशीलेषु साधुषु ॥ ४५ ॥
 </details>
 
@@ -1147,7 +1147,7 @@ Patience and the resolution to cast off sorrow, these two indicate the advent of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्र राजा च राज्ञश्च पुरुषाः प्रत्यनन्तराः।  
-कुटुम्बिनामग्रभुजस्त्यजेत् तद् राष्ट्रमात्मवान् ॥ ४९ ॥
+कुटुम्बिनाम् अग्र-भुजस् त्यजेत् तद् राष्ट्रमात्मवान् ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1166,7 +1166,7 @@ Patience and the resolution to cast off sorrow, these two indicate the advent of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रोत्रियास्त्वग्रभोक्तारो धर्मनित्याः सनातनाः ।  
+श्रोत्रियास् त्वग्-रभोक्तारो धर्मनित्याः सनातनाः ।  
 याजनाध्यापने युक्ता यत्र तद् राष्ट्रमावसेत् ॥ ५० ॥
 </details>
 
@@ -1212,7 +1212,7 @@ Grief, Fear, Pride,--these that stupefy the heart,--and also Pleasure and Pain, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अशुचीन्‌ यत्र पश्येत ब्राह्मणान् वृत्तिकर्शितान्।  
-त्यजेत् तद् राष्ट्रमासन्नमुपसृष्टमिवामिषम् ॥ ५२ ॥
+त्यजेत् तद् राष्ट्रमासन्नम् उपसृष्टम् इवामिषम् ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

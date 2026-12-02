@@ -54,7 +54,7 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभीषाहाः शूरसेनाः शिबयोऽथ वसातयः।  
-अभ्यवर्षंस्ततो राजन् शरवर्षैर्धनंजयम् ॥ २ ॥
+अभ्यवर्षंस्ततो राजन् शर-वर्षैर् धनं-जयम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -154,7 +154,7 @@ Dhananjaya then, with shafts sped from Gandiva, speedily felled the heads and ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिरोभिः पातितैस्तत्र भूमिरासीन्निरन्तरा ।  
-अभ्रच्छायेव चैवासीद् ध्वाङ्क्षगृध्रबलैर्युधि ॥ ६ ॥
+अभ्रच्छायेव चैवासीद् ध्वाङ्क्ष-गृध्र-बलैर् युधि ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -185,7 +185,7 @@ Not an inch of the field of battle was unstrewn with fallen heads, and the fligh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषु तूत्साद्यमानेषु क्रोधामर्षसमन्वितौ ।  
-श्रुतायुश्चाच्युतायुश्च धनंजयमयुध्यताम् ॥ ७ ॥
+श्रुतायुश्चाच्युतायुश् च धनंजयमयुध्यताम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -210,7 +210,7 @@ Seeing their men thus exterminated, Srutayus and Achyutayus were both filled wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बलिनौ स्पर्धिनौ वीरौ कुलजौ बाहुशालिनौ।  
-तावेनं शरवर्षाणि सव्यदक्षिणमस्यताम् ॥ ८ ॥
+तावेनं शरवर्षाणि सव्य-दक्षिणम् अस्यताम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -329,7 +329,7 @@ That crusher of foes viz., Arjuna, then, deeply pierced by his mighty foe, swoon
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतस्मिन्नेव काले तु सोऽच्युतायुर्महारथः।  
+एतस्मिन्नेव काले तु सो ऽच्युतायुर् महारथः।  
 शूलेन भृशतीक्ष्णेन ताडयामास पाण्डवम् ॥ १३ ॥
 </details>
 
@@ -400,7 +400,7 @@ By the act he seemed to pour an acid upon the wound of the high-souled son of Pa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृष्णश्च भृशसंतप्तो दृष्ट्‌वा पार्थं विचेतनम्।  
-आश्वासयत् सुहृद्याभिर्वाग्भिस्तत्र धनंजयम् ॥ १६ ॥
+आश्वासयत् सु-हृद्याभिर् वाग्भिस् तत्र धनंजयम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -566,7 +566,7 @@ Beholding his car with Kesava overwhelmed with arrows and seeing also those two 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ च फाल्गुनबाणौघैर्विबाहुशिरसौ कृतौ।  
+तौ च फाल्गुनबाणौघैर् विबाहुशिरसौ कृतौ।  
 वसुधामन्वपद्येतां वातनुन्नाविव द्रुमौ ॥ २४ ॥
 </details>
 
@@ -886,7 +886,7 @@ And the arms of warriors cut off therewith, while failing down, looked like bird
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानावेषधरा राजन् नानाशस्त्रौघसंवृताः ।  
+नानावेषधरा राजन् नाना-शस्त्रौघ-संवृताः ।  
 रुधिरेणानुलिप्ताङ्गा भान्ति चित्रैः शरैर्हताः ॥ ३८ ॥
 </details>
 
@@ -912,7 +912,7 @@ And the elephants, pierced with thousands of arrows and shedding blood (from the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शोणितं निर्वमन्ति स्म द्विपाः पार्थशराहताः।  
-सहस्रशश्छिन्नगात्राः सारोहाः सपदानुगाः ॥ ३९ ॥
+सहस्र-शश्छिन्न-गात्राः सारोहाः सपदानुगाः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -940,7 +940,7 @@ And many, exceedingly frightened, trod down and crushed their own men.
 
 चुक्रुशुश्च निपेतुश्च बभ्रमुश्चापरे दिशः।  
 भृशं त्रस्ताश्च बहवः स्वानेव ममृदुर्गजाः ॥ ४० ॥  
-सान्तरायुधिनश्चैव द्विपास्तीक्ष्णविषोपमाः ।
+सान्तरायुधिनश्चैव द्विपास्तीक्ष्ण-विषोपमाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1006,7 +1006,7 @@ And many terrible Yavanas and Paradas and Sakas and Valhikas, and Mlecchas born 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्राविडास्तत्र युध्यन्ते मत्तमातङ्गविक्रमाः ।  
+द्राविडास्तत्र युध्यन्ते मत्तमातङ्ग-विक्रमाः ।  
 गोयोनिप्रभवा म्लेच्छाः कालकल्पाः प्रहारिणः ॥ ४३ ॥
 </details>
 
@@ -1083,7 +1083,7 @@ Accomplished in various modes of warfare, those Mlecchas covered Arjuna with the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषामपि ससर्जाशु शरवृष्टिं धनंजयः।  
-सृष्टिस्तथाविधा ह्यासीच्छलभानामिवायतिः ॥ ४६ ॥
+सृष्टिस्तथाविधा ह्यासीच् छल-भानाम् इवायतिः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1113,7 +1113,7 @@ Upon them, Dhananjaya also quickly poured his arrows. And those arrows, shot fro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभ्रच्छायामिव शरैः सैन्ये कृत्वा धनंजयः।  
-मुण्डार्धमुण्डाञ्जटिलानशुचीञ्जटिलाननान् ॥ ४७ ॥  
+मुण्डार्ध-मुण्डाञ्जटिलानशुचीञ्जटिलाननान् ॥ ४७ ॥  
 म्लेच्छानशातयत् सर्वान् समेतानस्त्रतेजसा ।
 </details>
 
@@ -1182,7 +1182,7 @@ Those dwellers of hills, pierced with arrows, those denizens of mountain-caves, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजाश्वसादिम्लेच्छानां पतितानां शितैः शरैः।  
+गजाश्वसादि-म्लेच्छानां पतितानां शितैः शरैः।  
 बलाः कंका वृका भूमावपिबन् रुधिरं मुदा ॥ ४९ ॥
 </details>
 
@@ -1221,10 +1221,10 @@ And ravens and Kankas and wolves, with great glee, drank the blood of those elep
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पत्त्यश्वरथनागैश्च प्रच्छन्नकृतसंक्रमाम् ।  
+पत्त्य्-अश्वरथनागैश् च प्रच्छन्न-कृत-संक्रमाम् ।  
 शरवर्षप्लवां घोरां केशशैवलशाद्वलाम् ।  
-प्रावर्तयन्नदीमुग्रां शोणितौघतरङ्गिणीम् ॥ ५० ॥  
-छिन्नाङ्गुलीक्षुद्रमत्स्यां युगान्ते कालसंनिभाम् ।  
+प्रावर्तयन् नदीम् उग्रां शोणितौघतरङ्गिणीम् ॥ ५० ॥  
+छिन्नाङ्गुली-क्षुद्र-मत्स्यां युगान्ते कालसंनिभाम् ।  
 प्राकरोद् गजसम्बाधां नदीमुत्तरशोणिताम् ॥ ५१ ॥  
 देहेभ्यो राजपुत्राणां नागाश्वरथसादिनाम् ।
 </details>
@@ -1397,9 +1397,9 @@ And Arjuna careered over the field, slaying steeds and car-warriors and elephant
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूरिद्रुमलतागुल्मं शुष्केन्धनतृणोलपम् ॥ ५६ ॥  
-निर्दहेदनलोऽरण्यं यथा वायुसमीरितः ।  
+निर्दहेदनलो ऽरण्यं यथा वायुसमीरितः ।  
 सेनारण्यं तव तथा कृष्णानिलसमीरितः ॥ ५७ ॥  
-शरार्चिरदहत् क्रुद्धः पाण्डवाग्निर्धनंजयः ।
+शरार्चिरदहत् क्रुद्धः पाण्डवाग्निर्धनं-जयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1464,7 +1464,7 @@ Making the terraces of cars empty, and causing the earth to be strewn, with huma
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वज्रकल्पैः शरैर्भूमिं कुर्वन्नुत्तरशोणिताम् ॥ ५९ ॥  
+वज्रकल्पैः शरैर्भूमिं कुर्वन्नुत्तर-शोणिताम् ॥ ५९ ॥  
 प्राविशद् भारतीं सेनां संक्रुद्धो वै धनंजयः।  
 तं श्रुतायुस्तथाम्बष्ठो व्रजमानं न्यवारयत् ॥ ६० ॥
 </details>
@@ -1499,7 +1499,7 @@ Deluging the earth with blood by means of his shafts, endued with the strength o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यार्जुनः शरैस्तीक्ष्णैः कङ्कपत्रपरिच्छदैः ।  
+तस्यार्जुनः शरैस्तीक्ष्णैः कङ्क-पत्र-परिच्छदैः ।  
 न्यपातयद्धयान् शीघ्रं यतमानस्य मारिष ॥ ६१ ॥
 </details>
 
@@ -1524,7 +1524,7 @@ Arjuna then, O sire, speedily felled with keen shafts equipped with Kanka feathe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धनुश्चास्यापरैश्छित्त्वा शरैः पार्थो विचक्रमे।  
+धनुश् चास्यापरैश् छित्त्वा शरैः पार्थो विचक्रमे।  
 अम्बष्ठस्तु गदां गृह्य कोपपर्याकुलेक्षणः ॥ ६२ ॥  
 आससाद रणे पार्थं केशवं च महारथम्।
 </details>
@@ -1641,7 +1641,7 @@ Then that hero, uplifting his mace, stopped the (progress of Arjuna's) car by it
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथापरैः शरैश्चापि गदां तस्य महात्मनः ॥ ६६ ॥  
-अचूर्णयत् तदा पार्थस्तदद्भुतमिवाभवत् ।
+अचूर्णयत् तदा पार्थस् तद् अद्भुतम् इवाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1703,7 +1703,7 @@ Beholding that mace of his cut off in fragments, the ruler of the Amvashthas too
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यार्जुनः क्षुरप्राभ्यां सगदावुद्यतौ भुजौ ॥ ६८ ॥  
-चिच्छेदेन्द्रध्वजाकारौ शिरश्चान्येन पत्रिणा ।
+चिच्-छेदेन्द्र-ध्वजाकारौ शिरश्चान्येन पत्रिणा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1734,7 +1734,7 @@ Then, Arjuna with a couple of sharp broad-faced arrows, cut off the uplifted arm
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स पपात हतो राजन् वसुधामनुनादयन् ॥ ६९ ॥  
-इन्द्रध्वज इवोत्सृष्टो यन्त्रनिर्मुक्तबन्धनः ।
+इन्द्रध्वज इवोत्सृष्टो यन्त्र-निर्मुक्त-बन्धनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

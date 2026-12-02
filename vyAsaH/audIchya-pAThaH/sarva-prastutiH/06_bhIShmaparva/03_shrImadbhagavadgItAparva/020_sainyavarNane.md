@@ -199,7 +199,7 @@ The Kauravas belonging to the Dhritarashtra party stood facing the west, while t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चक्रे वायुः पृष्ठतः पाण्डवानां  
-धार्तराष्ट्राञ्शवापदा व्याहरन्त ।  
+धार्तराष्ट्राञ्श-वापदा व्याहरन्त ।  
 गजेन्द्राणां मदगन्धांश्च तीव्रान्  
 न सेहिरे तव पुत्रस्य नागाः ॥ ६ ॥
 </details>
@@ -374,7 +374,7 @@ In Bhishma's division were all the sons of Dhritarashtra, and also Sala who was 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शोणैर्हयै रुक्मरथो महात्मा  
-द्रोणो धनुष्पाणिरदीनसत्त्वः ।  
+द्रोणो धनुष्पाणिर् अदीन-सत्त्वः ।  
 आस्ते गुरुः प्रायशः सर्वराज्ञां  
 पश्चाच्च भूमीन्द्र इवाभियाति ॥ ११ ॥
 </details>
@@ -437,10 +437,10 @@ And on a golden car unto which were yoked red steeds, the high-souled Drona, bow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शारद्वतश्चोत्तरधूर्महात्मा  
+शारद्वतश् चोत्तर-धूर्महात्मा  
 महेष्वासो गौतमश्चित्रयोधी ।  
 शकैः किरातैर्यवनैः पह्लवैश्च  
-सार्धं चमूमुत्तरतोऽभियाति ॥ १३ ॥
+सार्धं चमूमुत्तरतो ऽभियाति ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -467,7 +467,7 @@ And Saradwat's son, that fighter in the van, that high-souled and mighty bowman,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महारथैर्वृष्णिभोजैः सुगुप्तं  
-सुराष्ट्रकैर्विहितैरात्तशस्त्रैः ।  
+सुराष्ट्रकैर्विहितैर् आत्त-शस्त्रैः ।  
 बृहद् बलं कृतवर्माभिगुप्तं  
 बलं त्वदीयं दक्षिणेनाभियाति ॥ १४ ॥
 </details>

@@ -79,7 +79,7 @@ And during the progress of that general engagement, so fierce and dreadful, Bhis
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सरथनागाश्वाः समकम्पन्त सृंजयाः।  
-मृत्योरास्यमनुप्राप्तं मेनिरे च युधिष्ठिरम् ॥ ३ ॥
+मृत्योर् आस्यम् अनुप्राप्तं मेनिरे च युधिष्ठिरम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -710,7 +710,7 @@ Thereupon the Srinjayas, beholding Bhishma in that great battle, were filled wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रववृते युद्धं व्यतिषक्तरथद्विपम्।  
+ततः प्रववृते युद्धं व्यतिषक्तरथ-द्विपम्।  
 पश्चिमां दिशमासाद्य स्थिते सवितरि प्रभो ॥ २८ ॥
 </details>
 
@@ -971,7 +971,7 @@ Arjuna also in that battle, excited with rage, fought against many bulls of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रोणस्तु समरे क्रुद्धः पुत्रस्य प्रियकृत् तव।  
-व्यधमत् सर्वपञ्चालांस्तूलराशिमिवानलः ॥ ३९ ॥
+व्यधमत् सर्व-पञ्चालांस् तूल-राशिमिवानलः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

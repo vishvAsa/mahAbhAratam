@@ -209,7 +209,7 @@ Completing the period of exile and having achieved many wonderful feats, Partha 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चिरदृष्टोऽयमस्माभिः प्रज्ञावान् बान्धवप्रियः ।  
+चिर-दृष्टो ऽयमस्माभिः प्रज्ञावान् बान्धवप्रियः ।  
 अतीव ज्वलितो लक्ष्म्या पाण्डुपुत्रो धनंजयः ॥ ८ ॥
 </details>
 
@@ -510,7 +510,7 @@ And as Arjuna went away leaving that thick array of cars, Kripa, guessing his in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न ह्येनमतिसंक्रुद्धमेको युध्येत संयुगे।  
+न ह्येनम् अतिसंक्रुद्धमेको युध्येत संयुगे।  
 अन्यो देवात्‌ सहस्राक्षात्‌ कृष्णाद् वा देवकीसुतात्।  
 आचार्याच्च सपुत्राद् वा भारद्वाजान्महारथात् ॥ १८ ॥
 </details>

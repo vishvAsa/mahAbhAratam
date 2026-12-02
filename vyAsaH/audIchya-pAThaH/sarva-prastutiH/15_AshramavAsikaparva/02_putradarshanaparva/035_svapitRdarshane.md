@@ -131,7 +131,7 @@ _सौति कहते हैं—_ राजा जनमेजयके �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तद्रूपवयसमागतं नृपतिं दिवः ।  
+ततस् तद् रूप-वय-समागतं नृपतिं दिवः ।  
 श्रीमन्तं पितरं राजा ददर्श जनमेजयः ॥ ७ ॥
 </details>
 
@@ -208,7 +208,7 @@ O, let my wish be crowned with fruition through the grace of that foremost of Ri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्नात्वा स नृपतिर्विप्रमास्तीकमिदमब्रवीत् ।  
+स्नात्वा स नृपतिर् विप्रमास्तीकम् इदम् अब्रवीत् ।  
 यायावरकुलोत्पन्नं जरत्कारुसुतं तदा ॥ १० ॥
 </details>
 
@@ -334,7 +334,7 @@ Through thy truthfulness, O monarch, Takshaka has with difficulty escaped a pain
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राप्तः सुविपुलो धर्मः श्रुत्वा पापविनाशनम्।  
-विमुक्तो हृदयग्रन्थिरुदारजनदर्शनात् ॥ १५ ॥
+विमुक्तो हृदय-ग्रन्थि-रुदार-जन-दर्शनात् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

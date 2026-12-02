@@ -194,7 +194,7 @@ And he said, 'O Kshatriya lady, I cannot admit what thou hast said, viz., that o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रियाकाले त्वनुक्रोशमकृत्वा त्वमिमं मम।  
-हीनसंस्कारसमयमद्य मां समचूचुदः ॥ ७ ॥
+हीन-संस्कार-समयम् अद्य मां समचूचुदः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -415,7 +415,7 @@ This is the time when all those have been supported by Dhritarashtra's sons shou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतार्थाः सुभृता ये हि कृत्यकाले ह्युपस्थिते।  
-अनवेक्ष्य कृतं पापा विकुर्वन्त्यनवस्थिताः ॥ १६ ॥  
+अनवेक्ष्य कृतं पापा विकुर्वन्त्य् अनवस्थिताः ॥ १६ ॥  
 राजकिल्बिषिणां तेषां भर्तृपिण्डापहारिणाम् ।  
 नैवायं न परो लोको विद्यते पापकर्मणाम् ॥ १७ ॥
 </details>
@@ -469,7 +469,7 @@ For the sake of Dhritarashtra's son, I shall fight against thy sons to the best 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आनृशंस्यमथो वृत्तं रक्षन् सत्पुरुषोचितम्।  
-अतोऽर्थकरमप्येतन्न करोम्यद्य ते वचः ॥ १९ ॥
+अतो ऽर्थकरमप्येतन्न करोम्यद्य ते वचः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

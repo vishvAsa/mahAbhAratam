@@ -50,7 +50,7 @@ _युधिष्ठिरने पूछा—_ पितामह! वह �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्षरक्षरयोर्व्यक्तिं पृच्छाम्यरिनिषूदन ।  
+अक्षर-क्षरयोर् व्यक्तिं पृच्छाम्यरिनिषूदन ।  
 उपलब्धं महाबाहो तत्त्वेन कुरुनन्दन ॥ २ ॥
 </details>
 
@@ -81,7 +81,7 @@ Comprehending with the aid of knowledge that all objects exist with faults, inde
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वं हि ज्ञाननिधिर्विप्रैरुच्यसे वेदपारगैः।  
+त्वं हि ज्ञान-निधिर् विप्रैरुच्यसे वेदपारगैः।  
 ऋषिभिश्च महाभागैर्यतिभिश्च महात्मभिः ॥ ३ ॥
 </details>
 
@@ -133,7 +133,7 @@ O foremost of eloquent men, about what is called felicity here, having a clear k
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वयि प्रतिगते श्रेयः कुतः श्रोष्यामहे वयम्।  
-कुरुवंशप्रदीपस्त्वं ज्ञानदीपेन दीप्यसे ॥ ५ ॥
+कुरुवंश-प्रदीपस्त्वं ज्ञानदीपेन दीप्यसे ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -234,8 +234,8 @@ Heat attaches itself to the Wind; and the wind has Space for its refuge; and Spa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परमध्यात्मकुशलमध्यात्मगतिनिश्चयम् ।  
-मैत्रावरुणिमासीनमभिवाद्य कृताञ्जलिः ॥ ९ ॥  
+पर-मध्यात्म-कुशल-मध्यात्म-गति-निश्चयम् ।  
+मैत्रावरुणिमासीनम् अभिवाद्य कृताञ्जलिः ॥ ९ ॥  
 स्वक्षरं प्रश्रितं वाक्यं मधुरं चाप्यनुल्बणम्।  
 पप्रच्छर्षिवरं राजा करालजनकः पुरा ॥ १० ॥
 </details>
@@ -264,7 +264,7 @@ The Understanding has its refuge in Tamas; Tamas has Rajas for its refuge; Rajas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भगवन् श्रोतुमिच्छामि परं ब्रह्म सनातनम्।  
-यस्मान्न पुनरावृत्तिमाप्नुवन्ति मनीषिणः ॥ ११ ॥
+यस्मान्न पुनर्-आवृत्तिम् आप्नुवन्ति मनीषिणः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -335,7 +335,7 @@ _वसिष्ठजीने कहा—_ भूपाल! जिस प्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युगं द्वादशसाहस्रं कल्पं विद्धि चतुर्युगम्।  
-दशकल्पशतावृत्तमहस्तद् ब्राह्ममुच्यते ॥ १४ ॥
+दश-कल्पशतावृत्तमहस् तद् ब्राह्ममुच्यते ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -355,11 +355,11 @@ _वसिष्ठजीने कहा—_ भूपाल! जिस प्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रात्रिश्चैतावती राजन् यस्यान्ते प्रतिबुद्ध्यते।  
-सृजत्यनन्तकर्माणं महान्तं भूतमग्रजम् ॥ १५ ॥  
-मूर्तिमन्तममूर्तात्मा विश्वं शम्भुः स्वयम्भुवः।  
+सृजत्य्-अनन्त-कर्माणं महान्तं भूतमग्रजम् ॥ १५ ॥  
+मूर्तिम् अन्तम् अमूर्तात्मा विश्वं शम्भुः स्वयम्भुवः।  
 अणिमा लघिमा प्राप्तिरीशानं ज्योतिरव्ययम् ॥ १६ ॥  
-सर्वतः पाणिपादं तत् सर्वतोऽक्षिशिरोमुखम्।  
-सर्वतःश्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ १७ ॥
+सर्वतः पाणिपादं तत् सर्वतो ऽक्षिशिरो-मुखम्।  
+सर्वतः-श्रुतिमल् लोके सर्वमावृत्य तिष्ठति ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -470,7 +470,7 @@ Disease and death are its gigantic alligators. The great fears that strike the h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्यक्ताद् व्यक्तमापन्नं विद्यासर्गं वदन्ति तम्।  
-महान्तं चाप्यहङ्कारमविद्यासर्गमेव च ॥ २२ ॥
+महान्तं चाप्यहङ्कारमविद्या-सर्गम् एव च ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -495,7 +495,7 @@ Wisdom constitutes the raft for crossing it. The affections entertained for obje
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविधिश्च विधिश्चैव समुत्पन्नौ तथैकतः।  
-विद्याविद्येति विख्याते श्रूतिशास्त्रार्थचिन्तकैः ॥ २३ ॥
+विद्याविद्येति विख्याते श्रूतिशास्त्रार्थ-चिन्तकैः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -550,7 +550,7 @@ The diverse sentiments of the heart constitute its mines. The diverse kinds of g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वायुर्ज्योतिरथाकाशमापोऽथ पृथिवी तथा ।  
+वायुर् ज्योतिरथाकाशम् आपो ऽथ पृथिवी तथा ।  
 शब्दः स्पर्शश्च रूपं च रसो गन्धस्तथैव च ॥ २५ ॥
 </details>
 
@@ -633,7 +633,7 @@ Renunciation of company constitutes the high refuge (of those that seek to cross
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एषा तत्त्वचतुर्विंशा सर्वाकृतिषु वर्तते।  
-यां ज्ञात्वा नाभिशोचन्ति ब्राह्मणास्तत्त्वदर्शिनः ॥ २९ ॥
+यां ज्ञात्वा नाभिशोचन्ति ब्राह्मणास् तत्त्व-दर्शिनः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -663,8 +663,8 @@ Acts of compassion towards all creatures constitute its life-buoys, and Emancipa
 सचारणपिशाचे वै सदेवर्षिनिशाचरे ॥ ३१ ॥  
 सदंशकीटमशके सपूतिकृमिमूषिके ।  
 शुनि श्वपाके चैणेये सचाण्डाले सपुल्कसे ॥ ३२ ॥  
-हस्त्यश्वखरशार्दूले सवृक्षे गवि चैव ह।  
-यच्च मूर्तिमयं किंचित् सर्वत्रैतन्निदर्शनम् ॥ ३३ ॥
+हस्त्यश्व-खर-शार्दूले सवृक्षे गवि चैव ह।  
+यच्च मूर्तिमयं किंचित् सर्वत्रैतन्-निदर्शनम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -707,7 +707,7 @@ Sattwa then bears them, O thou of pure soul, to the Supreme and puissant Narayan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जले भुवि तथाऽऽकाशे नान्यत्रेति विनिश्चयः।  
-स्थानं देहवतामासीदित्येवमनुशुश्रुम ॥ ३४ ॥
+स्थानं देहवताम् आसीद् इत्येवम् अनुशुश्रुम ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -803,8 +803,8 @@ Yudhishthira said, 'O sinless one, have those persons of firm vows after they ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चविंशतिमो विष्णुर्निस्तत्त्वस्तत्त्वसंज्ञितः ।  
-तत्त्वसंश्रयणादेतत् तत्त्वमाहुर्मनीषिणः ॥ ३८ ॥
+पञ्चविंशतिमो विष्णुर्निस्तत्त्वस्तत्त्व-संज्ञितः ।  
+तत्त्व-संश्रयणाद् एतत् तत्त्वम् आहुर् मनीषिणः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -832,8 +832,8 @@ Observing the scriptures bearing upon Emancipation, I find this great fault in t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यन्मर्त्यमसृजद् व्यक्तं तत्तन्मूर्त्यधितिष्ठति ।  
-चतुर्विंशतिमोऽव्यक्तो ह्यमूर्तः पञ्चविंशकः ॥ ३९ ॥
+यन्मर्त्यमसृजद् व्यक्तं तत्-तन्-मूर्त्य्-अधितिष्ठति ।  
+चतुर्-विंश-तिमो ऽव्यक्तो ह्यमूर्तः पञ्चविंशकः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -858,7 +858,7 @@ The senses of knowledge, O King, planted in the bodies of embodied creatures, ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स एव हृदि सर्वासु मूर्तिष्वातिष्ठतेऽऽत्मवान्।  
-केवलश्चेतनो नित्यः सर्वमूर्तिरमूर्तिमान् ॥ ४० ॥
+केवलश्चेतनो नित्यः सर्व-मूर्तिरमूर्तिमान् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -882,7 +882,7 @@ In consequence of their inability to act without their director, the senses, dur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्गप्रलयधर्मिण्या असर्गप्रलयात्मकः ।  
+सर्ग-प्रलय-धर्मिण्या असर्गप्रलयात्मकः ।  
 गोचरे वर्तते नित्यं निर्गुणं गुणसंज्ञितम् ॥ ४१ ॥
 </details>
 
@@ -914,7 +914,7 @@ All the qualities of Sattwa, all the attributes of the Under-standing, O Bharata
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेष महानात्मा सर्गप्रलयकोविदः ।  
-विकुर्वाणः प्रकृतिमानभिमन्यत्यबुद्धिमान् ॥ ४२ ॥
+विकुर्वाणः प्रकृति-मानभिमन्यत्य-बुद्धिमान् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -938,8 +938,8 @@ Like disciples waiting upon their preceptor with reverence, the senses too wait 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमःसत्त्वरजोयुक्तस्तासु तास्विह योनिषु ।  
-नियते प्रतिबुद्धित्वादबुद्धजनसेवनात् ॥ ४३ ॥
+तमः-सत्त्वरजोयुक्तस्तासु तास्विह योनिषु ।  
+नियते प्रतिबुद्धित्वादबुद्ध-जन-सेवनात् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1071,7 +1071,7 @@ All Brahmanas again that are attached to objects of the senses adore and applaud
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निष्कैवल्येन पापेन तिर्यग्योनिमवाप्नुयात् ।  
+निष्कैवल्येन पापेन तिर्यग्-योनिमवाप्नुयात् ।  
 पुण्यपापेन मानुष्यं पुण्येनैकेन देवताः ॥ ४८ ॥
 </details>
 

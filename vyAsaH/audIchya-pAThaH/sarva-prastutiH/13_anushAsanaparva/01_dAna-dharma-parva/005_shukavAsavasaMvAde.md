@@ -58,7 +58,7 @@ _युधिष्ठिरने कहा—_ धर्मज्ञ पित
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 वासवस्य च संवादं शुकस्य च महात्मनः ॥ २ ॥
 </details>
 
@@ -243,7 +243,7 @@ Motionless and without food silent and sorrowful, that grateful and virtuous par
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमुदारं महासत्त्वमतिमानुषचेष्टितम् ।  
+तमुदारं महा-सत्त्वम् अतिमानुष-चेष्टितम् ।  
 समदुःखसुखं दृष्ट्वा विस्मितः पाकशासनः ॥ ९ ॥
 </details>
 
@@ -269,7 +269,7 @@ The conqueror of Paka (Indra) was struck with wonder upon finding that high-soul
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततश्चिन्तामुपगतः शक्रः कथमयं द्विजः।  
-तिर्यग्योनावसम्भाव्यमानृशंस्यमवस्थितः ॥ १० ॥
+तिर्यग्योनावसम्भाव्यम् आनृशंस्यम् अवस्थितः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -479,7 +479,7 @@ Then the latter praised him in his mind, saying,--O, how wonderful is the knowle
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्येऽपि बहवो वृक्षाः पत्रसंच्छन्नकोटराः।  
+अन्येऽपि बहवो वृक्षाः पत्रसंच्छन्न-कोटराः।  
 शुभाः पर्याप्तसंचारा विद्यन्तेऽस्मिन् महावने ॥ १८ ॥
 </details>
 
@@ -535,7 +535,7 @@ This forest, too, is vast and in this wilderness there are numerous other fine t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदुपश्रुत्य धर्मात्मा शुकः शक्रेण भाषितम्।  
-सुदीर्घमतिनिःश्वस्य दीनो वाक्यमुवाच ह ॥ २० ॥
+सुदीर्घ-मति-निःश्वस्य दीनो वाक्यमुवाच ह ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -777,7 +777,7 @@ Do thou ask a boon of me.--At this, the compassionate parrot craved this boon of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदित्वा च दृढां भक्तिं तां शुके शीलसम्पदम्।  
-प्रीतः क्षिप्रमथो वृक्षममृतेनावसिक्तवान् ॥ २९ ॥
+प्रीतः क्षिप्रमथो वृक्षम् अमृतेनावसिक्तवान् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

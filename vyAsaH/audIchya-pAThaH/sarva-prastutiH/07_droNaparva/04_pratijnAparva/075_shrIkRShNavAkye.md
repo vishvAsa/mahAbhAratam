@@ -24,7 +24,7 @@ title_full = "075 श्रीकृष्णका अर्जुनको क
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिज्ञाते तु पार्थेन सिन्धुराजवधे तदा।  
-वासुदेवो महाबाहुर्धनंजयमभाषत ॥ १ ॥
+वासुदेवो महा-बाहुर्धनं-जयम् अभाषत ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -84,7 +84,7 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असम्मन्त्र्य मया सार्धमतिभारोऽयमुद्यतः ।  
+असम्मन्त्र्य मया सार्धमतिभारो ऽयमुद्यतः ।  
 कथं तु सर्वलोकस्य नावहास्या भवेमहि ॥ ३ ॥
 </details>
 
@@ -292,7 +292,7 @@ Then all the counsellors of Suyodhana became heartless and frightened like littl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथोत्थाय सहामात्यैर्दीनः शिबिरमात्मनः ।  
-आयात् सौवीरसिन्धूनामीश्वरो भृशदुःखितः ॥ ११ ॥
+आयात् सौवीर-सिन्धूनाम् ईश्वरो भृशदुःखितः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -388,7 +388,7 @@ That vow of Savyasachin the very gods and Gandharvas and Asuras and Uragas and R
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते मां रक्षत संग्रामे मा वो मूर्ध्नि धनंजयः।  
-पदं कृत्वाऽऽप्नुयाल्लक्ष्यं तस्मादत्र विधीयताम् ॥ १५ ॥
+पदं कृत्वाऽऽप्नुयाल् लक्ष्यं तस्मादत्र विधीयताम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -467,7 +467,7 @@ Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमार्तमभिसंप्रेक्ष्य राजा किल स सैन्धवः।  
+तम् आर्तम् अभिसंप्रेक्ष्य राजा किल स सैन्धवः।  
 मृदु चात्महितं चैव साक्षेपमिदमुक्तवान् ॥ १८ ॥
 </details>
 
@@ -494,7 +494,7 @@ Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नेह पश्यामि भवतां तथावीर्यं धनुर्धरम्।  
-योऽर्जुनस्यास्त्रमस्त्रेण प्रतिहन्यान्महाहवे ॥ १९ ॥
+योऽर्जुनस्यास्त्रम् अस्त्रेण प्रतिहन्यान्महाहवे ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -520,7 +520,7 @@ Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वासुदेवसहायस्य गाण्डीवं धुन्वतो धनुः।  
-कोऽर्जुनस्याग्रतस्तिष्ठेत् साक्षादपि शतक्रतुः ॥ २० ॥
+को ऽर्जुनस्याग्रतस् तिष्ठेत् साक्षादपि शतक्रतुः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -625,7 +625,7 @@ That son of Kunti is now allied with Vasudeva of great intelligence. I think tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽहमिच्छाम्यनुज्ञातं रक्षितुं वा महात्मना।  
+सो ऽहमिच्छाम्यनुज्ञातं रक्षितुं वा महात्मना।  
 द्रोणेन सहपुत्रेण वीरेण यदि मन्यसे ॥ २४ ॥
 </details>
 
@@ -651,7 +651,7 @@ That son of Kunti is now allied with Vasudeva of great intelligence. I think tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स राज्ञा स्वयमाचार्यो भृशमत्रार्थितोऽर्जुन।  
+स राज्ञा स्वयमाचार्यो भृशम् अत्रार्थितोऽर्जुन।  
 संविधानं च विहितं रथाश्च किल सज्जिताः ॥ २५ ॥
 </details>
 
@@ -702,7 +702,7 @@ Karna and Bhurisravas, and Drona's son, and the invincible Vrishasena, and Kripa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शकटः पद्मकश्चार्धो व्यूहो द्रोणेन निर्मितः।  
-पद्मकर्णिकमध्यस्थः सूचीपार्श्वे जयद्रथः ॥ २७ ॥  
+पद्म-कर्णिक-मध्यस्थः सूचीपार्श्वे जयद्रथः ॥ २७ ॥  
 स्थास्यते रक्षितो वीरैः सिंधुराट् स सुदुर्मदः।
 </details>
 

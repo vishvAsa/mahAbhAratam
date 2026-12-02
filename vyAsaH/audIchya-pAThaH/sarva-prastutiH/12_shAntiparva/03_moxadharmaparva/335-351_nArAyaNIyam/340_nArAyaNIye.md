@@ -222,7 +222,7 @@ The puissant Lord was somewhat of the form of Vishti. He resembled in some respe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं हि दुरनुष्ठेयो मोक्षधर्मः सनातनः ॥ ९ ॥  
-यं हित्वा देवताः सर्वा हव्यकव्यभुजोऽभवन्।
+यं हित्वा देवताः सर्वा हव्यकव्य-भुजो ऽभवन्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -673,7 +673,7 @@ Earth, Wind, Space, Water, and Light forming the fifth, the primal elements of g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्ताद् व्यक्तमुत्पन्नं लोकसृष्ट्यर्थमीश्वरात् ।  
+अव्यक्ताद् व्यक्तमुत्पन्नं लोक-सृष्ट्य्-अर्थम् ईश्वरात् ।  
 अनिरुद्धो हि लोकेषु महानात्मेति कथ्यते ॥ ३० ॥
 </details>
 
@@ -760,7 +760,7 @@ From Sankarshana arises Pradyumna who is called 'He that is born as Mind.' From 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मरीचिरङ्गिराश्चात्रिः पुलस्त्यः पुलहः क्रतुः।  
+मरीचिर् अङ्गिराश् चात्रिः पुलस्त्यः पुलहः क्रतुः।  
 वसिष्ठश्च महात्मा वै मनुः स्वायम्भुवस्तथा ॥ ३४ ॥
 </details>
 
@@ -781,7 +781,7 @@ From Sankarshana arises Pradyumna who is called 'He that is born as Mind.' From 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञेयाः प्रकृतयोऽष्टौ ता यासु लोकाः प्रतिष्ठिताः।  
-वेदवेदाङ्गसंयुक्तान् यज्ञान् यज्ञाङ्गसंयुतान् ॥ ३५ ॥  
+वेद-वेदाङ्ग-संयुक्तान् यज्ञान् यज्ञाङ्गसंयुतान् ॥ ३५ ॥  
 निर्ममे लोकसिद्ध्यर्थं ब्रह्मा लोकपितामहः।  
 अष्टाभ्यः प्रकृतिभ्यश्च जातं विश्वमिदं जगत् ॥ ३६ ॥
 </details>
@@ -856,7 +856,7 @@ It is from me, O Narada, that the indestructible and destructible, the existent 
 
 वयं सृष्टा हि भगवंस्त्वया च प्रभविष्णुना।  
 येन यस्मिन्नधीकारे वर्तितव्यं पितामह ॥ ३९ ॥  
-योऽसौ त्वयाभिनिर्दिष्टो ह्यधिकारोऽर्थचिन्तकः ।  
+योऽसौ त्वयाभिनिर्दिष्टो ह्यधिकारो ऽर्थचिन्तकः ।  
 परिपाल्यः कथं तेन साहंकारेण कर्तृणा ॥ ४० ॥
 </details>
 
@@ -878,8 +878,8 @@ It is from me, O Narada, that the indestructible and destructible, the existent 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रदिशस्व बलं तस्य योऽधिकारार्थचिन्तकः।  
-एवमुक्तो महादेवो देवांस्तानिदमब्रवीत् ॥ ४१ ॥
+प्रदिशस्व बलं तस्य योऽधिकारार्थ-चिन्तकः।  
+एवमुक्तो महादेवो देवांस्तानिदम् अब्रवीत् ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -974,7 +974,7 @@ I am known as Purusha.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते ब्रह्मणा सार्धमृषयो विबुधास्तथा।  
-क्षीरोदस्योत्तरं कूलं जग्मुर्लोकहितार्थिनः ॥ ४५ ॥
+क्षीरोदस्योत्तरं कूलं जग्मुर् लोक-हितार्थिनः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1089,7 +1089,7 @@ _श्रीभगवान् बोले—_ हे तपस्याके
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विज्ञातं वो मया कार्यं तच्च लोकहितं महत्।  
-प्रवृत्तियुक्तं कर्तव्यं युष्मत्प्राणोपबृंहणम् ॥ ५० ॥
+प्रवृत्तियुक्तं कर्तव्यं युष्मत्-प्राणोपबृंहणम् ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1326,7 +1326,7 @@ Behold also in me the eight attributes indicative of puissance, viz., those part
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतद् वो लक्षणं देवा मत्प्रसादसमुद्भवम्।  
+एतद् वो लक्षणं देवा मत्-प्रसाद-समुद्भवम्।  
 स्वयं यज्ञैर्यजमानाः समाप्तवरदक्षिणैः ॥ ६० ॥  
 युगे युगे भविष्यध्वं प्रवृत्तिफलभागिनः।
 </details>
@@ -1454,7 +1454,7 @@ At the end of a thousand Yugas I shall once more with-draw the universe into mys
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-याः क्रियाः प्रचरिष्यन्ति प्रवृत्तिफलसत्कृताः ॥ ६४ ॥  
+याः क्रियाः प्रचरिष्यन्ति प्रवृत्ति-फल-सत्-कृताः ॥ ६४ ॥  
 आभिराप्यायितबला लोकान् वै धारयिष्यथ।
 </details>
 
@@ -1537,7 +1537,7 @@ Having withdrawn all creatures, mobile and immobile into myself, I shall exist a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्माणमेतद् युष्माकं प्रवृत्तिगुणकल्पितम् ॥ ६७ ॥  
+निर्माणमेतद् युष्माकं प्रवृत्ति-गुण-कल्पितम् ॥ ६७ ॥  
 मया कृतं सुरश्रेष्ठा यावत्कल्पक्षयादिह।  
 चिन्तयध्वं लोकहितं यथाधीकारमीश्वराः ॥ ६८ ॥
 </details>
@@ -1572,7 +1572,7 @@ After the lapse of ages I shall again create the universe, with the aid of that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मरीचिरङ्गिराश्चात्रिः पुलस्त्यः पुलहः क्रतुः।  
+मरीचिर् अङ्गिराश् चात्रिः पुलस्त्यः पुलहः क्रतुः।  
 वसिष्ठ इति सप्तैते मानसा निर्मिता हि ते ॥ ६९ ॥
 </details>
 
@@ -1593,7 +1593,7 @@ After the lapse of ages I shall again create the universe, with the aid of that 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते वेदविदो मुख्या वेदाचार्याश्च कल्पिताः।  
-प्रवृत्तिधर्मिणश्चैव प्राजापत्ये च कल्पिताः ॥ ७० ॥
+प्रवृत्ति-धर्मिणश् चैव प्राजापत्ये च कल्पिताः ॥ ७० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1674,8 +1674,8 @@ That Sesha is called by the name of Sankarshana. Sankarshana creates Pradyumna. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एते योगविदो मुख्याः सांख्यज्ञानविशारदाः।  
-आचार्या धर्मशास्त्रेषु मोक्षधर्मप्रवर्तकाः ॥ ७४ ॥
+एते योगविदो मुख्याः सांख्य-ज्ञान-विशारदाः।  
+आचार्या धर्मशास्त्रेषु मोक्ष-धर्म-प्रवर्तकाः ॥ ७४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1813,7 +1813,7 @@ Creation and destruction succeed each other even as sunrise and sunset in this w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गच्छध्वं स्वानधीकारांश्चिन्तयध्वं यथाविधि ।  
+गच्छध्वं स्वान् अधीकारान्श् चिन्तयध्वं यथाविधि ।  
 प्रवर्तन्तां क्रियाः सर्वाः सर्वलोकेषु मा चिरम् ॥ ८० ॥
 </details>
 
@@ -1987,9 +1987,9 @@ I shall establish Yudhishthira with all his brothers in his ancestral kingdom.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवा देवर्षयश्चोचुस्तमेवंवादिनं गुरुम् ।  
+देवा देवर्षयश्चोचुस्तम् एवं-वादिनं गुरुम् ।  
 एकपादस्थिते धर्मे यत्र क्वचन गामिनि ॥ ८७ ॥  
-कथं कर्तव्यमस्माभिर्भगवंस्तद् वदस्व नः।
+कथं कर्तव्यम् अस्माभिर् भगवंस् तद् वदस्व नः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2026,7 +2026,7 @@ People will call me and Arjuna as Narayana and Nara, when, endued with puissance
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत्र वेदाश्च यज्ञाश्च तपः सत्यं दमस्तथा ॥ ८८ ॥  
-अहिंसाधर्मसंयुक्ताः प्रचरेयुः सुरोत्तमाः ।  
+अहिंसाधर्म-संयुक्ताः प्रचरेयुः सुरोत्तमाः ।  
 स वो देशः सेवितव्यो मा वोऽधर्मः पदा स्पृशेत्॥८९॥
 </details>
 
@@ -2107,7 +2107,7 @@ _व्यासजी कहते हैं—_ शिष्यो! भगव�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं देवो दर्शयामास कृत्वा हयशिरो महत्।  
-साङ्गानावर्तयन् वेदान् कमण्डलुत्रिदण्डधृक् ॥ ९२ ॥
+साङ्गानावर्तयन् वेदान् कमण्डलु-त्रिदण्ड-धृक् ॥ ९२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2192,10 +2192,10 @@ _श्रीभगवान् बोले—_ ब्रह्मन्! त�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वय्यावेशितभारोऽहं धृतिं प्राप्स्याम्यथाञ्जसा ।  
+त्वय्यावेशित-भारो ऽहं धृतिं प्राप्स्याम्यथाञ्जसा ।  
 यदा च सुरकार्यं ते अविषह्यं भविष्यति ॥ ९६ ॥  
-प्रादुर्भावं गमिष्यामि तदाऽऽत्मज्ञानदैशिकः ।  
-एवमुक्त्वा हयशिरास्तत्रैवान्तरधीयत ॥ ९७ ॥
+प्रादुर्भावं गमिष्यामि तदाऽऽत्म-ज्ञान-दैशिकः ।  
+एवमुक्त्वा हय-शिरास्तत्रैवान्तरधीयत ॥ ९७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2422,7 +2422,7 @@ I heard it from my sire Santanu, O son, who recited it to me formerly. Myself ha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुह्याय ज्ञानदृश्याय अक्षराय क्षराय च।  
-एष देवः संचरति सर्वत्रगतिरव्ययः ॥ १०७ ॥
+एष देवः संचरति सर्व-त्रगतिर् अव्ययः ॥ १०७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2650,7 +2650,7 @@ Ye have all undergo very severe penances and observed many high and excellent vo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लग्नगर्भा विमुच्येत गर्भिणी जनयेत् सुतम्।  
-वन्ध्या प्रसवमाप्नोति पुत्रपौत्रसमृद्धिमत् ॥ ११७ ॥
+वन्ध्या प्रसवमाप्नोति पुत्र-पौत्र-समृद्धिमत् ॥ ११७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

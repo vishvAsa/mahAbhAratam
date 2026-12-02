@@ -261,7 +261,7 @@ The king of Manipura then humbly approached Krishna, that hero armed with the di
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मै कृष्णो ददौ राज्ञे महार्हमतिपूजितम् ॥ ९ ॥  
-रथं हेमपरिष्कारं दिव्याश्वयुजमुत्तमम् ।
+रथं हेमपरिष्कारं दिव्याश्वयुजम् उत्तमम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -564,7 +564,7 @@ Those foremost of regenerate persons followed the procedure as laid down (in the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न तेषां स्खलितं किंचिदासीच्चाप्यकृतं तथा।  
+न तेषां स्खलितं किंचिद् आसीच् चाप्य्-अकृतं तथा।  
 क्रममुक्तं च युक्तं च चक्रुस्तत्र द्विजर्षभाः ॥ २० ॥
 </details>
 
@@ -701,7 +701,7 @@ Bhimasena of mighty energy at the command of the king, caused food to be ceasele
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संस्तरे कुशलाश्चापि सर्वकार्याणि याजकाः।  
-दिवसे दिवसे चक्रुर्यथाशास्त्रानुदर्शनात् ॥ २५ ॥
+दिवसे दिवसे चक्रुर् यथा-शास्त्रानुदर्शनात् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -756,7 +756,7 @@ Amongst the Sadasayas of king Yudhishthira of great intelligence there was none 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो यूपोच्छ्रये प्राप्ते षड् बैल्वान् भरतर्षभ।  
-खादिरान् बिल्वसमितांस्तावतः सर्ववर्णिनः ॥ २७ ॥  
+खादिरान् बिल्व-समितांस् तावतः सर्ववर्णिनः ॥ २७ ॥  
 देवदारुमयौ द्वौ तु यूपौ कुरुपतेर्मखे।  
 श्लेष्मातकमयं चैकं याजकाः समकल्पयन् ॥ २८ ॥
 </details>
@@ -822,7 +822,7 @@ At the command of the king, Bhima caused some other stakes to be set up, for the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते व्यराजन्त राजर्षेर्वासोभिरुपशोभिताः ।  
+ते व्यराजन्त राजर्षेर् वासोभिरुपशोभिताः ।  
 महेन्द्रानुगता देवा यथा सप्तर्षिभिर्दिवि ॥ ३० ॥
 </details>
 
@@ -872,7 +872,7 @@ A number of golden bricks were made for constructing therewith a Chayana. The Ch
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुश्चित्यश्च तस्यासीदष्टादशकरात्मकः ।  
+चतुश्चित्यश्च तस्यासीदष्टाद-शकरात्मकः ।  
 स रुक्मपक्षो निचितस्त्रिकोणो गरुडाकृतिः ॥ ३२ ॥
 </details>
 
@@ -900,7 +900,7 @@ A golden bird, of the shape of Garuda, was then made, having three angles. Follo
 ततो नियुक्ताः पशवो यथाशास्त्रं मनीषिभिः।  
 तं तं देवं समुद्दिश्य पक्षिणः पशवश्च ये ॥ ३३ ॥  
 ऋषभाः शास्त्रपठितास्तथा जलचराश्च ये।  
-सर्वांस्तानभ्ययुञ्जंस्ते तत्राग्निचयकर्मणि ॥ ३४ ॥
+सर्वांस् तानभ्ययुञ्जंस् ते तत्राग्निचयकर्मणि ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -955,7 +955,7 @@ In that sacrifice of the high-souled son of Kunti, three hundred animals were ti
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स यज्ञः शुशुभे तस्य साक्षाद् देवर्षिसंकुलः।  
-गन्धर्वगणसंगीतः प्रनृत्तोऽप्सरसां गणैः ॥ ३६ ॥
+गन्धर्वगण-संगीतः प्रनृत्तोऽप्सरसां गणैः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1011,7 +1011,7 @@ It teemed, besides, with Kimpurushas and was adorned with Kinnaras. All around i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन्‌ सदसि नित्यास्तु व्यासशिष्या द्विजर्षभाः।  
-सर्वशास्त्रप्रणेतारः कुशला यज्ञसंस्तरे ॥ ३८ ॥
+सर्व-शास्त्र-प्रणेतारः कुशला यज्ञसंस्तरे ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1036,7 +1036,7 @@ There were daily seen the disciples of Vyasa, those foremost of regenerate ones,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नारदश्च बभूवात्र तुम्बुरुश्च महाद्युतिः।  
-विश्वावसुश्चित्रसेनस्तथान्ये गीतकोविदाः ॥ ३९ ॥  
+विश्वावसुश् चित्र-सेनस्तथान्ये गीतकोविदाः ॥ ३९ ॥  
 गन्धर्वा गीतकुशला नृत्येषु च विशारदाः।  
 रमयन्ति स्म तान् विप्रान् यज्ञकर्मान्तरेषु वै ॥ ४० ॥
 </details>

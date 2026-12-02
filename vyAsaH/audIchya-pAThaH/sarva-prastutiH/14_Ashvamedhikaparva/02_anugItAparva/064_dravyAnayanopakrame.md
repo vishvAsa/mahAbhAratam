@@ -238,7 +238,7 @@ The region selected for the purpose, O chief of Bharata's race, was perfectly le
 
 षट्‌पदं नवसंख्यानं निवेशं चक्रिरे द्विजाः।  
 मत्तानां वारणेन्द्राणां निवेशं च यथाविधि ॥ १० ॥  
-कारयित्वा स राजेन्द्रो ब्राह्मणानिदमब्रवीत्।
+कारयित्वा स राजेन्द्रो ब्राह्मणान् इदम् अब्रवीत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -307,7 +307,7 @@ When everything was complete, he addressed the Brahmanas, saying, 'Ye foremost o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वैतद् वचनं राज्ञो ब्राह्मणाः सपुरोधसः।  
-इदमूचुर्वचो हृष्टा धर्मराजप्रियेप्सवः ॥ १३ ॥
+इदमूचुर्वचो हृष्टा धर्म-राज-प्रियेप्सवः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

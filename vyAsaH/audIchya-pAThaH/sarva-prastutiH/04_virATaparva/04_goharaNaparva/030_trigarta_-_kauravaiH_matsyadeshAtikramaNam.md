@@ -264,7 +264,7 @@ We will appropriate his gems and other wealth of diverse kinds, and let us go to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कौरवैः सह संगत्य त्रिगर्तैश्च विशाम्पते।  
-गास्तस्यापहरामोऽद्य सर्वैश्चैव सुसंहताः ॥ ११ ॥
+गास्तस्यापह-रामो ऽद्य सर्वैश्चैव सुसंहताः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

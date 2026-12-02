@@ -73,8 +73,8 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बललाघवशिक्षाभिस्तेषां सोऽस्त्रबलेन च ।  
-छत्रायुधध्वजरथांश्छित्त्वा प्रासान् गतव्यथः ॥ ३ ॥
+बललाघव-शिक्षाभिस् तेषां सोऽस्त्रबलेन च ।  
+छत्रायुध-ध्वजरथांश्छित्त्वा प्रासान् गतव्यथः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -124,7 +124,7 @@ Desirous of victory, those foes, accomplished in weapons, rushed against him in 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु तान् वशगान्‌ कृत्वा जित्वा चेमां वसुन्धराम्।  
-ईजे यज्ञशतैरिष्टैर्यथाशास्त्रं तथानघ ॥ ५ ॥
+ईजे यज्ञशतैर् इष्टैर् यथा-शास्त्रं तथानघ ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -143,7 +143,7 @@ Desirous of victory, those foes, accomplished in weapons, rushed against him in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बुभुजुः सर्वसम्पन्नमन्नमन्ये जनाः सदा।  
+बुभुजुः सर्व-सम्पन्नम् अन्नम् अन्ये जनाः सदा।  
 तस्मिन् यज्ञे तु विप्रेन्द्राः संतृप्ताः परमार्चिताः ॥ ६ ॥
 </details>
 
@@ -173,7 +173,7 @@ At those sacrifices, the Brahmanas were respectfully worshipped and greatly grat
 सूपान् मैरेयकापूपान् रागखाण्डवपानकान् ।  
 मृष्टान्नानि सुयुक्तानि मृदूनि सुरभीणि च ॥ ८ ॥  
 घृतं मधु पयस्तोयं दधीनि रसवन्ति च।  
-फलं मूलं च सुस्वादु द्विजास्तत्रोपभुञ्जते ॥ ९ ॥
+फलं मूलं च सुस्वादु द्विजास् तत्रोपभुञ्जते ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -297,7 +297,7 @@ Avid others, by thousands, intoxicated with what they drank, danced and merrily 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हिरण्यकवचान्‌ सर्वान् श्वेतच्छत्रप्रकीर्णकान् ।  
+हिरण्यकवचान्‌ सर्वान् श्वेतच्छत्र प्रकीर्णकान् ।  
 हिरण्यस्यन्दनारूढान् सानुयात्रपरिच्छदान् ॥ १३ ॥
 </details>
 
@@ -380,9 +380,9 @@ The great Rishis, seeing what he did, were highly gratified, and said, 'None amo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृञ्जय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृञ्जय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरस्तुभ्यं मा पुत्रमनुतप्यथाः।  
-अयज्वानमदाक्षिण्यमभि श्वैत्येत्युदाहरत् ॥ १७ ॥
+अयज्वानम् अदाक्षिण्यम् अभि श्वैत्येत्युदाहरत् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

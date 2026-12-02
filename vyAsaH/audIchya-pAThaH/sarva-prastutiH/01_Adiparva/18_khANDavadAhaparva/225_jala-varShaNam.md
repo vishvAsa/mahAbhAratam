@@ -195,7 +195,7 @@ Indeed those two excellent cars seemed to be but one, and the two warriors also 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संदष्टदशनाश्चान्ये समुत्पेतुरनेकशः ।  
+संदष्ट-दशनाश् चान्ये समुत्पेतुरनेकशः ।  
 ततस्तेऽतीव घूर्णन्तः पुनरग्नौ प्रपेदिरे ॥ ७ ॥
 </details>
 
@@ -382,7 +382,7 @@ These creatures were all seen to perish there almost soon enough.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वह्नेश्चापि प्रदीप्तस्य खमुत्पेतुर्महार्चिषः ।  
+वह्नेश्चापि प्रदीप्तस्य खम् उत्पेतुर् महार्चिषः ।  
 जनयामासुरुद्वेगं सुमहान्तं दिवौकसाम् ॥ १४ ॥
 </details>
 
@@ -600,7 +600,7 @@ But the showers were all dried up in the sky itself by the heat of the fire and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्चिर्धाराभिसम्बद्धं धूमविद्युत्समाकुलम् ।  
+अर्चिर्-धारा-भिसम्बद्धं धूमविद्युत्समाकुलम् ।  
 बभूव तद् वनं घोरं स्तनयित्नुसमाकुलम् ॥ २२ ॥
 </details>
 

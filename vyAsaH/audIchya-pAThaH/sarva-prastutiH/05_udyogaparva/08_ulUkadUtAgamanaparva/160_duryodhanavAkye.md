@@ -116,7 +116,7 @@ _संजय कहते हैं—_ महाराज! महात्म�
 तत्र दुर्योधनो राजा कर्णेन सह भारत ॥ ४ ॥  
 सम्भाषित्वा च कर्णेन भ्रात्रा दुःशासनेन च।  
 सौबलेन च राजेन्द्र मन्त्रयित्वा नरर्षभ ॥ ५ ॥  
-आहूयोपह्वरे राजन्नुलूकमिदमब्रवीत् ।
+आहूयोपह्वरे राजन्नुलूकम् इदम् अब्रवीत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -577,7 +577,7 @@ Let this one, therefore, become our maternal uncle, and let him always protect a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपगम्य तु ते सर्वे बिडालमिदमब्रुवन्।  
-भवत्प्रसादादिच्छामश्चर्तुं चैव यथासुखम् ॥ २३ ॥  
+भवत्-प्रसादादिच्छामश्चर्तुं चैव यथासुखम् ॥ २३ ॥  
 भवान् नो गतिरव्यग्रा भवान् नः परमः सुहृत्।  
 ते वयं सहिताः सर्वे भवन्तं शरणं गताः ॥ २४ ॥
 </details>
@@ -763,7 +763,7 @@ And thus while the mice began to be reduced in number, the cat began to grow in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते मूषिकाः सर्वे समेत्यान्योऽन्यमब्रुवन्।  
+ततस्ते मूषिकाः सर्वे समेत्यान्योऽन्यम् अब्रुवन्।  
 मातुलो वर्धते नित्यं वयं क्षीयामहे भृशम् ॥ ३३ ॥
 </details>
 
@@ -877,7 +877,7 @@ Then a certain mouse endued with wisdom, named Dindika, said, O king these words
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न मातुलो धर्मकामश्छद्ममात्रं कृता शिखा।  
+न मातुलो धर्म-कामश् छद्म-मात्रं कृता शिखा।  
 न मूलफलभक्षस्य विष्ठा भवति लोमशा ॥ ३९ ॥
 </details>
 
@@ -1089,7 +1089,7 @@ O thou of wicked soul, thou too art a practiser of such feline behaviour. Thou b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्च ग्रामा वृता यत्नान्नास्माभिरपवर्जिताः।  
+पञ्च ग्रामा वृता यत्नान् नास्माभिर् अपवर्जिताः।  
 युध्यामहे कथं संख्ये कोपयेम च पाण्डवान् ॥ ४७ ॥
 </details>
 
@@ -1134,7 +1134,7 @@ Thy speech is of one kind, and thy conduct is of another.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यच्च कृष्णमवोचस्त्वमायान्तं कुरुसंसदि ।  
+यच्च कृष्णम् अवोचस् त्वम् आयान्तं कुरुसंसदि ।  
 अयमस्मि स्थितो राजन् शमाय समराय च ॥ ४९ ॥  
 तस्यायमागतः कालः समरस्य नराधिप।  
 एतदर्थं मया सर्वं कृतमेतद् युधिष्ठिर ॥ ५० ॥
@@ -1902,7 +1902,7 @@ Accomplish that feat which is difficult of accomplishment!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा ततो राजा प्रहस्योलूकमब्रवीत्।  
+एवमुक्त्वा ततो राजा प्रहस्योलूकम-ब्रवीत्।  
 धनंजयं पुनर्ब्रूहि वासुदेवस्य शृण्वतः ॥ ८० ॥
 </details>
 
@@ -1947,7 +1947,7 @@ And addressing Uluka again, he said, 'Say once more unto Dhananjaya in the beari
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राष्ट्रान्निर्वासनक्लेशं वनवासं च पाण्डव।  
+राष्ट्रान् निर्वासन-क्लेशं वनवासं च पाण्डव।  
 कृष्णायाश्च परिक्लेश संस्मरन् पुरुषो भव ॥ ८२ ॥
 </details>
 
@@ -2038,7 +2038,7 @@ That for which a Kshatriya lady bringeth forth a son is now arrived! Displaying,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुले जातस्य शूरस्य परवित्तेष्वगृध्यतः।  
+कुले जातस्य शूरस्य पर-वित्तेष्वगृध्यतः।  
 आस्थितं राज्यमाक्रम्य कोपं कस्य न दीपयेत् ॥ ८५ ॥
 </details>
 
@@ -2180,7 +2180,7 @@ For twelve long years hadst thou been exiled from home into the woods, and one w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राष्ट्रान्निर्वासनक्लेशं वनवासं च पाण्डव।  
+राष्ट्रान् निर्वासन-क्लेशं वनवासं च पाण्डव।  
 कृष्णायाश्च परिक्लेशं संस्मरन् पुरुषो भव ॥ ९० ॥
 </details>
 
@@ -2225,7 +2225,7 @@ For twelve long years hadst thou been exiled from home into the woods, and one w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रोधो बलं तथा वीर्यं ज्ञानयोगोऽस्त्रलाघवम्।  
+क्रोधो बलं तथा वीर्यं ज्ञान-योगो ऽस्त्रलाघवम्।  
 इह ते दृश्यतां पार्थ युद्ध्यस्व पुरुषो भव ॥ ९२ ॥
 </details>
 
@@ -2250,7 +2250,7 @@ Remembering the pangs of banishment from the kingdom and of thy sojourn in the w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लोहाभिसारो निर्वृत्तः कुरुक्षेत्रमकर्दमम् ।  
+लोहाभिसारो निर्वृत्तः कुरु-क्षेत्रम् अकर्दमम् ।  
 पुष्टास्तेऽश्वा भृता योधाः श्वो युद्ध्यस्व सकेशवः ॥ ९३ ॥
 </details>
 
@@ -2351,7 +2351,7 @@ He that is a preceptor of both Vedic lore and bowmanship, he that hath crossed b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मे धनुषि चाचार्यं वेदयोरन्तगं द्वयोः।  
-युधि धुर्यमविक्षोभ्यमनीकचरमच्युतम् ॥ ९७ ॥  
+युधि धुर्यमविक्षोभ्यम् अनीक-चरम् अच्युतम् ॥ ९७ ॥  
 द्रोणं महाद्युतिं पार्थ जेतुमिच्छसि तन्मृषा।  
 न हि शुश्रुम वातेन मेरुमुन्मथितं गिरिम् ॥ ९८ ॥
 </details>
@@ -2420,7 +2420,7 @@ Yet even the wind will bear away Sumeru, heaven itself will fall down on the ear
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-को ह्यस्ति जीविताकाङ्क्षी प्राप्येममरिमर्दनम्।  
+को ह्यस्ति जीविताकाङ्क्षी प्राप्येमम् अरिमर्दनम्।  
 पार्थो वा इतरो वापि कोऽन्यःस्वस्ति गृहान् व्रजेत् ॥ १०० ॥
 </details>
 
@@ -2468,11 +2468,11 @@ Yet even the wind will bear away Sumeru, heaven itself will fall down on the ear
 किं दर्दुरः कूपशयो यथेमां  
 न बुध्यसे राजचमूं समेताम्।  
 दुराधर्षां देवचमूप्रकाशां  
-गुप्तां नरेन्द्रैस्त्रिदशैरिव द्याम् ॥ १०२ ॥  
+गुप्तां नरेन्द्रैस्त्रि-दशैर् इव द्याम् ॥ १०२ ॥  
 प्राच्यैः प्रतीच्यैरथ दाक्षिणात्यै-  
 रुदीच्यकाम्बोजशकैः खशैश्च ।  
 शाल्वैः समत्स्यैः कुरुमध्यदेश्यै-  
-र्म्लेच्छैः पुलिन्दैर्द्रविडान्ध्रकाञ्चयैः ॥ १०३ ॥
+र्म्लेच्छैः पुलिन्दैर् द्रविडान्ध्र-काञ्चयैः ॥ १०३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2781,7 +2781,7 @@ Your deliverance then came neither from Bhimasena, armed with mace, nor from you
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा वो दास्ये समापन्नान् मोचयामास पार्षती।  
-अमानुष्यं समापन्नान् दासकर्मण्यवस्थितान् ॥ ११३ ॥
+अमानुष्यं समापन्नान् दास-कर्मण्यवस्थितान् ॥ ११३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3020,8 +3020,8 @@ Encounter Bhishma in combat, or strike the hill with thy head, or cross with the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मवेगमपर्यन्तं द्रोणग्राहदुरासदम् ।  
-कर्णशल्यझषावर्तं काम्बोजवडवामुखम् ॥ १२२ ॥
+भीष्म-वेगमपर्यन्तं द्रोणग्राहदुरासदम् ।  
+कर्ण-शल्य-झषावर्तं काम्बोजवडवामुखम् ॥ १२२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3041,7 +3041,7 @@ Encounter Bhishma in combat, or strike the hill with thy head, or cross with the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःशासनौघं शलशल्यमत्स्यं  
-सुषेणचित्रायुधनागनक्रम् ।  
+सुषेण-चित्रायुध-नागनक्रम् ।  
 जयद्रथाद्रिं पुरुमित्रगाधं  
 दुर्मर्षणोदं शकुनिप्रपातम् ॥ १२३ ॥
 </details>
@@ -3074,7 +3074,7 @@ As regards my army, it is a veritable main with Saradwat's son as its large fish
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शस्त्रौघमक्षय्यमभिप्रवृद्धं  
+शस्त्रौघम् अक्षय्यम् अभिप्रवृद्धं  
 यदावगाह्य श्रमनष्टचेताः ।  
 भविष्यसि त्वं हतसर्वबान्धव-  
 स्तदा मनस्ते परितापमेष्यति ॥ १२४ ॥

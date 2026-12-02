@@ -260,7 +260,7 @@ And Karna endued with great energy rushed against Jishnu for fight.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनादयः सर्वे ब्राह्मणैः सह संगताः।  
-मृदुपूर्वमयत्नेन प्रत्ययुध्यंस्तदाहवे ॥ ९ ॥
+मृदुपूर्वमयत्नेन प्रत्ययुध्यंस्तद्-आहवे ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -284,7 +284,7 @@ And Salya the mighty king of Madra rushed against Bhima like an elephant rushing
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनः प्रत्यविध्यदापतन्तं शितैः शरैः।  
+ततोऽर्जुनः प्रत्यविध्यद् आपतन्तं शितैः शरैः।  
 कर्णं वैकर्तनं श्रीमान् विकृष्य बलवद् धनुः ॥ १० ॥
 </details>
 
@@ -335,7 +335,7 @@ And the impetus of those whetted arrows furnished with fierce energy made Radhey
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावुभावप्यनिर्देश्यौ लाघवाज्जयतां वरौ ।  
-अयुध्येतां सुसंरब्धावन्योन्यविजिगीषिणौ ॥ १२ ॥
+अयुध्येतां सुसंरब्धाव् अन्योन्य-विजिगीषिणौ ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -360,7 +360,7 @@ And the impetus of those whetted arrows furnished with fierce energy made Radhey
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृते प्रतिकृतं पश्य पश्य बाहुबलं च मे।  
-इति शूरार्थवचनैरभाषेतां परस्परम् ॥ १३ ॥
+इति शूरार्थ-वचनैरभाषेतां परस्परम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -389,7 +389,7 @@ And the impetus of those whetted arrows furnished with fierce energy made Radhey
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनस्य भुजयोर्वीर्यमप्रतिमं भुवि ।  
+ततोऽर्जुनस्य भुजयोर् वीर्यम् अप्रतिमं भुवि ।  
 ज्ञात्वा वैकर्तनः कर्णः संरब्धः समयोधयत् ॥ १४ ॥
 </details>
 
@@ -697,7 +697,7 @@ Meanwhile on another part of the field, the mighty heroes Salya and Vrikodara, w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुष्टिभिर्जानुभिश्चैव निघ्नन्तावितरेतरम् ।  
-प्रकर्षणाकर्षणयोरभ्याकर्षविकर्षणैः ॥ २५ ॥
+प्रकर्षणा-कर्षणयोर् अभ्याकर्ष-विकर्षणैः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -914,7 +914,7 @@ Who also can encounter Duryodhana in battle except Krishna, the son of Devaki, a
 तथैव मद्राधिपतिं शल्यं बलवतां वरम्।  
 बलदेवादृते वीरात् पाण्डवाद् वा वृकोदरात् ॥ ३४ ॥  
 वीराद् दुर्योधनाद् वान्यः शक्तः पातयितुं रणे।  
-क्रियतामवहारोऽस्माद्‌ युद्धाद् ब्राह्मणसंवृतात् ॥ ३५ ॥
+क्रियताम् अवहारो ऽस्माद्‌ युद्धाद् ब्राह्मणसंवृतात् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1126,7 +1126,7 @@ And surrounded by Brahmanas dressed in skins of deer and other wild animals, Bhi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विमुक्तौ जनसम्बाधाच्छत्रुभिः परिवीक्षितौ ।  
+विमुक्तौ जन-सम्बाधाच्छत्रुभिः परिवीक्षितौ ।  
 कृष्णयानुगतौ तत्र नृवीरौ तौ विरेजतुः ॥ ४२ ॥
 </details>
 

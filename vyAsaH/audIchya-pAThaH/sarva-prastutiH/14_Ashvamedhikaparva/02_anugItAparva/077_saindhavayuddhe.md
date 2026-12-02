@@ -64,8 +64,8 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेऽवतीर्णमुपश्रुत्य विषयं श्वेतवाहनम् ।  
-प्रत्युद्ययुरमृष्यन्तो राजानः पाण्डवर्षभम् ॥ २ ॥
+ते ऽवतीर्णम् उपश्रुत्य विषयं श्वेतवाहनम् ।  
+प्रत्युद्ययुर् अमृष्यन्तो राजानः पाण्डवर्षभम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -209,7 +209,7 @@ Proclaiming their names and families and their diverse feats, they showered thei
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते समीक्ष्य च तं कृष्णमुग्रकर्माणमाहवे।  
+ते समीक्ष्य च तं कृष्णमुग्रकर्माणम् आहवे।  
 सर्वे युयुधिरे वीरा रथस्थास्तं पदातिनम् ॥ ८ ॥
 </details>
 
@@ -235,7 +235,7 @@ Themselves seated on cars, they fought Arjuna of fierce feats who was, on foot.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते तमाजघ्निरे वीरं निवातकवचान्तकम्।  
-संशप्तकनिहन्तारं हन्तारं सैन्धवस्य च ॥ ९ ॥
+संशप्तक-निहन्तारं हन्तारं सैन्धवस्य च ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ From every side they began to strike that hero, that slayer of the Nivatakavacha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो रथसहस्रेण हयानामयुतेन च।  
-कोष्ठकीकृत्य बीभत्सुं प्रहृष्टमनसोऽभवन् ॥ १० ॥
+कोष्ठकीकृत्य बीभत्सुं प्रहृष्टमनसो ऽभवन् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -586,7 +586,7 @@ Overwhelmed by that dense cloud of arrows, Arjuna became stupefied.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो मोहसमापन्नं ज्ञात्वा पार्थं दिवौकसः।  
-सर्वे वित्रस्तमनसस्तस्य शान्तिकृतोऽभवन् ॥ २३ ॥
+सर्वे वित्रस्तमनसस् तस्य शान्तिकृतोऽभवन् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -656,7 +656,7 @@ The delighter of the Kurus then drew his celestial bow.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विचकर्ष धनुर्दिव्यं ततः कौरवनन्दनः।  
-यन्त्रस्येवेह शब्दोऽभून्महांस्तस्य पुनः पुनः ॥ २६ ॥
+यन्त्रस्येवेह शब्दो ऽभून्महांस्तस्य पुनः पुनः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -783,7 +783,7 @@ The mighty warrior moved amidst that host of foes with the celerity of a fiery w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदिन्द्रजालप्रतिमं बाणजालममित्रहा ।  
+तद् इन्द्र-जाल-प्रतिमं बाणजालममित्रहा ।  
 विसृज्य दिक्षु सर्वासु महेन्द्र इव वज्रभृत् ॥ ३१ ॥
 </details>
 

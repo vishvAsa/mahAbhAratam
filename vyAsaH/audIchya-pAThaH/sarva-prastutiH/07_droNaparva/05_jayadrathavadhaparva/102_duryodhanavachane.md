@@ -23,7 +23,7 @@ title_full = "102 श्रीकृष्णका अर्जुनकी प
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्योधनमतिक्रान्तमेतं पश्य धनंजय ।  
+दुर्योधनम् अतिक्रान्तम् एतं पश्य धनंजय ।  
 अत्यद्भुतमिमं मन्ये नास्त्यस्य सदृशो रथः ॥ १ ॥
 </details>
 
@@ -445,7 +445,7 @@ Even this should be done by me.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्मिन् हते त्वया सैन्यमनाथं भिद्यतामिदम्।  
-वैरस्यास्यास्त्ववभृथो मूलं छिन्धि दुरात्मनाम् ॥ १८ ॥
+वैरस्यास्यास् त्ववभृथो मूलं छिन्धि दुरात्मनाम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -661,7 +661,7 @@ Those words, again, that the wise and high-souled Vidura, with tears in his eyes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् जनसमुन्नादे प्रवृत्ते भैरवे सति।  
-कदर्थीकृत्य ते पुत्रः प्रत्यमित्रमवारयत् ॥ २६ ॥
+कदर्थीकृत्य ते पुत्रः प्रत्यमित्रम् अवारयत् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -770,7 +770,7 @@ United with Duhsasana, Karna then fanned that wrath. Disregarding the words of V
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रहृष्टो दाशार्हः पाण्डवश्च धनंजयः।  
-व्यक्रोशेतां महानादं दध्मतुश्चाम्बुजोत्तमौ ॥ ३० ॥
+व्यक्रोशेतां महानादं दध्मतुश् चाम्बुजोत्तमौ ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -621,7 +621,7 @@ When circumstances of fear arise, he becomes freed from fear who frees others fr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जातिजन्मजरादुःखैर्नित्यं संसारसागरे ।  
+जाति-जन्म-जरादुःखैर्नित्यं संसारसागरे ।  
 जन्तवः परिवर्तन्ते मरणादुद्विजन्ति च ॥ १८ ॥
 </details>
 
@@ -671,7 +671,7 @@ When the time comes for Death, a trembling of the whole frame is seen in all cre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जाताश्चाप्यवशास्तत्र च्छिद्यमानाः पुनः पुनः।  
+जाताश्चाप्यवशास् तत्र च्छिद्यमानाः पुनः पुनः।  
 पाच्यमानाश्च दृश्यन्ते विवशा मांसगृद्धिनः ॥ २० ॥
 </details>
 

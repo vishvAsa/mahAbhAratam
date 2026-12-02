@@ -23,8 +23,8 @@ title_full = "249 दुर्योधनका कर्णसे अपनी
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रसेनं समागम्य प्रहसन्नर्जुनस्तदा ।  
-इदं वचनमक्लीबमब्रवीत् परवीरहा ॥ १ ॥
+चित्रसेनं समागम्य प्रहसन्नर्जुनस् तदा ।  
+इदं वचनम् अक्लीबम् अब्रवीत् परवीरहा ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -112,7 +112,7 @@ And while the Gandharva was disclosing those counsels of ours, overwhelmed with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन्नुच्चार्यमाणे तु गन्धर्वेण वचस्तथा ॥ ४ ॥  
-भूमेर्विवरमन्वैच्छं प्रवेष्टुं व्रीडयान्वितः ।
+भूमेर् विवरमन्वैच्छं प्रवेष्टुं व्रीडयान्वितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -262,7 +262,7 @@ If, O hero, I had met with my death in that great battle, that would have been f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवेद् यशः पृथिव्यां मे ख्यातं गन्धर्वतो वधात् ॥ ९ ॥  
-प्राप्ताश्च पुण्यलोकाः स्युर्महेन्द्रसदनेऽक्षयाः ।
+प्राप्ताश्च पुण्यलोकाः स्युर् महेन्द्र-सदने ऽक्षयाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -538,7 +538,7 @@ Therefore, will I perish by starving, life having become insupportable to me.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शत्रुभिश्चावहसितो मानी पौरुषवर्जितः ।  
-पाण्डवैर्विक्रमाढ्यैश्च सावमानमवेक्षितः ॥ २१ ॥
+पाण्डवैर् विक्रमाढ्यैश् च सावमानमवेक्षितः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -653,7 +653,7 @@ Like Indra himself looking after the Maruts, cherish thou thy brothers in such a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणेषु सदा वृत्तिं कुर्वीथाश्चाप्रमादतः।  
+ब्राह्मणेषु सदा वृत्तिं कुर्वीथाश् चाप्रमादतः।  
 बन्धूनां सुहृदां चैव भवेथास्त्वं गतिः सदा ॥ २५ ॥
 </details>
 
@@ -673,9 +673,9 @@ Like Indra himself looking after the Maruts, cherish thou thy brothers in such a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञातींश्चाप्यनुपश्येथा विष्णुर्देवगणान् यथा ।  
+ज्ञातींश् चाप्य् अनुपश्येथा विष्णुर्देवगणान् यथा ।  
 गुरवः पालनीयास्ते गच्छ पालय मेदिनीम् ॥ २६ ॥  
-नन्दयन् सुहृदः सर्वान् शात्रवांश्चावभर्त्सयन्।  
+नन्दयन् सुहृदः सर्वान् शात्रवांश् चावभर्त्सयन्।  
 कण्ठे चैनं परिष्वज्य गम्यतामित्युवाच ह ॥ २७ ॥
 </details>
 

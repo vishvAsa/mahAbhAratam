@@ -511,7 +511,7 @@ The Gandharvas do not know that place.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा भद्रे करिष्यामि यथा त्वं भीरु मन्यसे।  
-एकः सन् नर्तनागारमागमिष्यामि शोभने॥  
+एकः सन् नर्तनागारम् आगमिष्यामि शोभने॥  
 समागमार्थं सुश्रोणि शपे च सुकृतेन मे।
 </details>
 
@@ -673,7 +673,7 @@ We shall then without doubt, escape all censure.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतसम्प्रत्ययस्तस्याः कीचकः काममोहितः ।  
+कृत-सम्प्रत्ययस् तस्याः कीचकः काममोहितः ।  
 नाजानाद् दिवसं यान्तं चिन्तयानः समागमम् ॥ २३ ॥
 </details>
 
@@ -753,7 +753,7 @@ And that lady with tresses ending in beautiful curls then spake unto him, saying
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शून्यं स नर्तनागारमागमिष्यति कीचकः।  
+शून्यं स नर्तनागारम् आगम् इष्यति कीचकः।  
 एको निशि महाबाहो कीचकं तं निषूदय ॥ २६ ॥
 </details>
 
@@ -1100,7 +1100,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कीचकश्चाप्यलंकृत्य यथाकाममुपागमत् ।  
+कीचकश् चाप्य् अलंकृत्य यथाकाममुपागमत् ।  
 तां वेलां नर्तनागारं पाञ्चालीसंगमाशया ॥ ३९ ॥
 </details>
 
@@ -1190,7 +1190,7 @@ I shall, O faultless lady, crush, even as an elephant crusheth a vela fruit, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपसंगम्य चैवैनं कीचकः काममोहितः।  
-हर्षोन्मथितचित्तात्मा स्मयमानोऽभ्यभाषत ॥ ४३ ॥
+हर्षोन्मथित-चित्तात्मा स्मयमानोऽभ्यभाषत ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1216,7 +1216,7 @@ And he waited there in expectation of Kichaka, like a lion lying in wait for a d
 
 प्रापितं ते मया वित्तं बहुरूपमनन्तकम्।  
 यत् कृतं धनरत्नाढ्यं दासीशतपरिच्छदम् ॥ ४४ ॥  
-रूपलावण्ययुक्ताभिर्युवतीभिरलंकृतम् ।  
+रूपलावण्य-युक्ताभिर् युवतीभिर् अलंकृतम् ।  
 गृहं चान्तःपुरं सुभ्रु क्रीडारतिविराजितम्।  
 तत् सर्वं त्वां समुद्दिश्य सहसाहमुपागतः ॥ ४५ ॥
 </details>
@@ -1368,7 +1368,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्य त्वां भगिनी पापं कृष्यमाणं मया भुवि।  
-द्रक्ष्यतेऽद्रिप्रतीकाशं सिंहेनेव महागजम् ॥ ५० ॥
+द्रक्ष्यते ऽद्रिप्रतीकाशं सिंहेनेव महागजम् ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1431,8 +1431,8 @@ Thyself slain Sairindhri will live in peace, and we, her husbands, will also liv
 ततो जग्राह केशेषु माल्यवत्सु महाबलः।  
 स केशेषु परामृष्टो बलेन बलिनां वरः ॥ ५२ ॥  
 आक्षिप्य केशान् वेगेन बाह्वोर्जग्राह पाण्डवम्।  
-बाहुयुद्धं तयोरासीत् क्रुद्धयोर्नरसिंहयोः ॥ ५३ ॥  
-वसन्ते वासिताहेतोर्बलवद्गजयोरिव ।
+बाहुयुद्धं तयोरासीत् क्रुद्धयोर् नर-सिंहयोः ॥ ५३ ॥  
+वसन्ते वासिता-हेतोर् बलवद्-गजयोर् इव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1463,7 +1463,7 @@ Thyself slain Sairindhri will live in peace, and we, her husbands, will also liv
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कीचकानां तु मुख्यस्य नराणामुत्तमस्य च ॥ ५४ ॥  
-वालिसुग्रीवयोर्भ्रात्रोः पुरेव कपिसिंहयोः ।  
+वालि-सुग्रीवयोर् भ्रात्रोः पुरेव कपिसिंहयोः ।  
 अन्योन्यमपि संरब्धौ परस्परजयैषिणौ ॥ ५५ ॥
 </details>
 
@@ -1509,7 +1509,7 @@ And Bhima then said, 'Slaying this wretch who intended to violate our wife,--thi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः समुद्यम्य भुजौ पञ्चशीर्षाविवोरगौ।  
-नखदंष्ट्राभिरन्योन्यं घ्नतः क्रोधविषोद्धतौ ॥ ५६ ॥
+नख-दंष्ट्राभिर् अन्योन्यं घ्नतः क्रोधविषोद्धतौ ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1569,7 +1569,7 @@ And Bhima then said, 'Slaying this wretch who intended to violate our wife,--thi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोर्ह्यासीत् सुतुमुलः सम्प्रहारः सुदारुणः।  
-नखदन्तायुधवतोर्व्याघ्रयोरिव दृप्तयोः ॥ ५९ ॥
+नखदन्तायुधवतोर् व्याघ्रयोर् इव दृप्तयोः ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1588,7 +1588,7 @@ And Bhima then said, 'Slaying this wretch who intended to violate our wife,--thi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिपत्याथ बाहुभ्यां प्रत्यगृह्णादमर्षितः ।  
+अभिपत्याथ बाहुभ्यां प्रत्यगृह्णाद् अमर्षितः ।  
 मातङ्ग इव मातङ्गं प्रभिन्नकरटामुखम् ॥ ६० ॥
 </details>
 
@@ -1638,7 +1638,7 @@ And that foremost of mighty persons, squeezing his own hands, and biting his lip
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्भुजविनिष्येषादुभयोर्बलिनोस्तदा ।  
+तयोर् भुजविनिष्येषाद् उभयोर् बलिनोस् तदा ।  
 शब्दः समभवद् घोरो वेणुस्फोटसमो युधि ॥ ६२ ॥
 </details>
 
@@ -2006,7 +2006,7 @@ And lighting a torch then and showing Draupadi the body of Kichaka, that hero ad
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ तं भग्नसर्वाङ्गं व्याविद्धनयनाम्बरम्।  
+अथ तं भग्नसर्वाङ्गं व्याविद्ध-नयनाम्बरम्।  
 आक्रम्य च कटीदेशे जानुना कीचकाधमम्।  
 अपीडयत बाहुभ्यां पशुमारममारयत् ॥ ७७ ॥
 </details>
@@ -2065,7 +2065,7 @@ And all the Kichakas assembled there, exclaimed, 'Let this unchaste woman be sla
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अद्याहमनृणो भूत्वा भ्रातुर्भार्यापहारिणम् ।  
+अद्याहमनृणो भूत्वा भ्रातुर् भार्यापहारिणम् ।  
 शान्तिं लब्धास्मि परमां हत्वा सैरन्ध्रिकण्टकम् ॥ ७९ ॥
 </details>
 
@@ -2097,7 +2097,7 @@ Or, without slaying her here, let us cremate her with him that had lusted after 
 
 इत्येवमुक्त्वा पुरुषप्रवीर-  
 स्तं कीचकं क्रोधसरागनेत्रः ।  
-आस्रस्तवस्त्राभरणं स्फुरन्त-  
+आस्रस्त-वस्त्राभरणं स्फुरन्त-  
 मुद्भ्रान्तनेत्रं व्यसुमुत्ससर्ज ॥ ८० ॥
 </details>
 
@@ -2301,7 +2301,7 @@ Thou hast, therefore, O timid lady, no more fear at the hands of the Sutas.
 
 तत्‌ कृत्वा दुष्करं कर्म कृष्णायाः प्रियमुत्तमम्।  
 तथा स कीचकं हत्वा गत्वा रोषस्य वै शमम्॥८८॥  
-आमन्त्र्य द्रौपदीं कृष्णां क्षिप्रमायान्महानसम्।  
+आमन्त्र्य द्रौपदीं कृष्णां क्षिप्रमायान् महानसम्।  
 कीचकं घातयित्वा तु द्रौपदी योषितां वरा।  
 प्रहृष्टा गतसंतापा सभापालानुवाच ह ॥ ८९ ॥
 </details>
@@ -2336,7 +2336,7 @@ Thou hast, therefore, O timid lady, no more fear at the hands of the Sutas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कीचकोऽयं हतः शेते गन्धर्वैः पतिभिर्मम।  
-परस्त्रीकामसम्मत्तस्तत्रागच्छत पश्यत ॥ ९० ॥
+परस्त्री-काम-सम्मत्तस्तत्रागच्छत पश्यत ॥ ९० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

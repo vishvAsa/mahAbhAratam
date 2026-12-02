@@ -82,7 +82,7 @@ Once on a time, the gods were subjugated by the Asuras upon which they became ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कदाचित् ते राजन् दीप्तमादित्यवर्चसम्।  
+ततः कदाचित् ते राजन् दीप्तम् आदित्य-वर्चसम्।  
 ददृशुस्तेजसा युक्तमगस्त्यं विपुलव्रतम् ॥ ४ ॥
 </details>
 
@@ -542,8 +542,8 @@ Possessed of wealth of penances, the Rishi brought the River Ganga, who had gone
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं सेन्द्रा वसिष्ठेन रक्षितास्त्रिदिवौकसः।  
-ब्रह्मदत्तवराश्चैव हता दैत्या महात्मना ॥ २५ ॥
+एवं सेन्द्रा वसिष्ठेन रक्षितास् त्रिदिवौकसः।  
+ब्रह्मदत्त-वराश्चैव हता दैत्या महात्मना ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -133,7 +133,7 @@ Vaisampayana said, "When the high-souled Partha went to Indra's region for obtai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनंजयवियोगाच्च राज्यभ्रंशाच्च दुःखिताः ।  
-अथ भीमो महाबाहुर्युधिष्ठिरमभाषत ॥ ५ ॥
+अथ भीमो महा-बाहुर्युधिष्ठिरमभाषत ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -298,7 +298,7 @@ It was for the sake of that mighty warrior that I refrained from sending to the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते वयं बाहुबलिनः क्रोधमुत्थितमात्मनः।  
+ते वयं बाहुबलिनः क्रोधम् उत्थितम् आत्मनः।  
 सहामहे भवन्मूलं वासुदेवेन पालिताः ॥ ११ ॥
 </details>
 
@@ -743,7 +743,7 @@ O represser of foes, this is the time to slay Duryodhana with his adherents. Els
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्यूतप्रियेण राजेन्द्र तथा तद् भवता कृतम्।  
-प्रायेणाज्ञातचर्यायां वयं सर्वे निपातिताः ॥ २७ ॥
+प्रायेणाज्ञात-चर्यायां वयं सर्वे निपातिताः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -765,7 +765,7 @@ O represser of foes, this is the time to slay Duryodhana with his adherents. Els
 न तं देशं प्रपश्यामि यत्र सोऽस्मान् सुदुर्जनः।  
 न विज्ञास्यति दुष्टात्मा चारैरिति सुयोधनः ॥ २८ ॥  
 अधिगम्य च सर्वान् नो वनवासमिमं ततः।  
-प्रव्राजयिष्यति पुनर्निकृत्याधमपूरुषः ॥ २९ ॥
+प्रव्राजयिष्यति पुनर्-निकृत्याधम-पूरुषः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -792,7 +792,7 @@ I do not find the country where, if we live, the wicked-minded Suyodhana may not
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्यस्मानभिगच्छेत पापः स हि कथंचन।  
-अज्ञातचर्यामुत्तीर्णान् दृष्ट्वा च पुनराह्वयेत् ॥ ३० ॥
+अज्ञात-चर्यामुत्तीर्णान् दृष्ट्वा च पुनराह्वयेत् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1063,7 +1063,7 @@ O son of Kunti, without the help of fraud, wilt thou kill the wicked and irrepre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमभिप्रेक्ष्य धर्मात्मा सम्प्राप्तं धर्मचारिणम्।  
-शास्त्रवन्मधुपर्केण पूजयामास धर्मराट् ॥ ४१ ॥
+शास्त्रवन् मधुपर्केण पूजयामास धर्मराट् ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1193,7 +1193,7 @@ Recollecting them I pass the whole night in (sleepless) anxiety.
 अहं वने दुर्वसतीर्वसन् परमदुःखितः।  
 अक्षद्यूताधिकारे च गिरः शृण्वन् सुदारुणाः ॥ ४६ ॥  
 आर्तानां सुहृदां वाचो द्यूतप्रभृति शंसताम्।  
-अहं हृदि श्रिताः स्मृत्वा सर्वरात्रीर्विचिन्तयन् ॥ ४७ ॥
+अहं हृदि श्रिताः स्मृत्वा सर्व-रात्रीर् विचिन्तयन् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1245,7 +1245,7 @@ Is there a king on this earth who is more unfortunate than myself?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कदा द्रक्ष्यामि बीभत्सुं कृतास्त्रं पुनरागतम्।  
-प्रियवादिनमक्षुद्रं दयायुक्तमतन्द्रितः ॥ ४९ ॥
+प्रिय-वादिनमक्षुद्रं दया-युक्तमतन्द्रितः ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1496,8 +1496,8 @@ It hath been heard by us that, that king was deceitfully defeated by Pushkara, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवान् हि संवृतो वीरैर्भ्रातृभिर्देवसम्मितैः।  
-ब्रह्मकल्पैर्द्विजाग्र्यैश्च तस्मान्नार्हसि शोचितुम् ॥ ५८ ॥
+भवान् हि संवृतो वीरैर् भ्रातृभिर् देव-सम्मितैः।  
+ब्रह्म-कल्पैर् द्विजाग्र्यैश् च तस्मान्नार्हसि शोचितुम् ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

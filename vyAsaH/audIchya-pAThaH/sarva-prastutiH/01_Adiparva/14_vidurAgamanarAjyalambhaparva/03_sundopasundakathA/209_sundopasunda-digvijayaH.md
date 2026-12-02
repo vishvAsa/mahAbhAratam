@@ -128,8 +128,8 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तावन्तरिक्षमुत्प्लुत्य दैत्यौ कामगमावुभौ ।  
-देवानामेव भवनं जग्मतुर्युद्धदुर्मदौ ॥ ५ ॥
+तावन्तरिक्षम् उत्प्लुत्य दैत्यौ कामगमावुभौ ।  
+देवानामेव भवनं जग्मतुर्-युद्ध-दुर्मदौ ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -179,8 +179,8 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ताविन्द्रलोकं निर्जित्य यक्षरक्षोगणांस्तदा ।  
-खेचराण्यपि भूतानि जघ्नतुस्तीव्रविक्रमौ ॥ ७ ॥
+ताविन्द्रलोकं निर्जित्य यक्ष-रक्षो-गणांस् तदा ।  
+खेचराण्यपि भूतानि जघ्न-तुस्तीव्रविक्रमौ ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -205,7 +205,7 @@ Obtaining the assent of their friends and relatives, of the elders of the Daitya
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्तर्भूमिगतान् नागाञ्जित्वा तौ च महारथौ।  
-समुद्रवासिनीः सर्वा म्लेच्छजातीर्विजिग्यतुः ॥ ८ ॥
+समुद्रवासिनीः सर्वा म्लेच्छ-जातीर्विजिग्यतुः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -229,7 +229,7 @@ Those mighty car-warriors next subjugated the Nagas of the nether region, and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सर्वां महीं जेतुमारब्धावुग्रशासनौ।  
+ततः सर्वां महीं जेतुम् आरब्धावुग्र-शासनौ।  
 सैनिकांश्च समाहूय सुतीक्ष्णं वाक्यमूचतुः ॥ ९ ॥
 </details>
 
@@ -249,7 +249,7 @@ Those mighty car-warriors next subjugated the Nagas of the nether region, and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजर्षयो महायज्ञैर्हव्यकव्यैर्द्विजातयः ।  
+राजर्षयो महा-यज्ञैर् हव्य-कव्यैर् द्वि-जातयः ।  
 तेजो बलं च देवानां वर्धयन्ति श्रियं तथा ॥ १० ॥
 </details>
 
@@ -274,7 +274,7 @@ Desirous next of subjugating the whole earth, those heroes of irresistible sway,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामेवंप्रवृत्तानां सर्वेषामसुरद्विषाम् ।  
+तेषामेवं-प्रवृत्तानां सर्वेषामसुरद्विषाम् ।  
 सम्भूय सर्वैरस्माभिः कार्यः सर्वात्मना वधः ॥ ११ ॥
 </details>
 
@@ -444,7 +444,7 @@ Even those Rishis on earth that were crowned with ascetic success, and had their
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मथितैराश्रमैर्भग्नैर्विकीर्णकलशस्रुवैः ।  
+मथितैर् आश्रमैर् भग्नैर् विकीर्ण-कलश-स्रुवैः ।  
 शून्यमासीज्जगत् सर्वं कालेनेव हतं तदा ॥ १८ ॥
 </details>
 
@@ -531,7 +531,7 @@ Sometimes becoming as lions and again as tigers and disappearing the next moment
 
 सिंहौ भूत्वा पुनर्व्याघ्रौ पुनश्चान्तर्हितावुभौ।  
 तैस्तैरुपायैस्तौ क्रूरावृषीन् दृष्ट्‌वा निजघ्नतुः ॥ २१ ॥  
-निवृत्तयज्ञस्वाध्याया प्रणष्टनृपतिद्विजा ।  
+निवृत्त-यज्ञ-स्वाध्याया प्रणष्टनृपतिद्विजा ।  
 उत्सन्नोत्सवयज्ञा च बभूव वसुधा तदा ॥ २२ ॥
 </details>
 

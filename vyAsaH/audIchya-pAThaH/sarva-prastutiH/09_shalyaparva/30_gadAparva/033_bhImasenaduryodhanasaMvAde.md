@@ -136,7 +136,7 @@ From desire of slaying Bhimasena, O king, for these thirteen years hath Duryodha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कथं नाम भवेत् कार्यमस्माभिर्भरतर्षभ ॥ ५ ॥  
+कथं नाम भवेत् कार्यमस्माभिर् भरतर्षभ ॥ ५ ॥  
 साहसं कृतवांस्त्वं तु ह्यनुक्रोशान्नृपोत्तम।
 </details>
 
@@ -886,7 +886,7 @@ This wretch among men is not competent to vanquish me in fight!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्य क्रोधं विमोक्ष्यामि निहितं हृदये भृशम्।  
-सुयोधने धार्तराष्ट्रे खाण्डवेऽग्निमिवार्जुनः ॥ ३३ ॥
+सुयोधने धार्तराष्ट्रे खाण्डवे ऽग्निमिवार्जुनः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -910,7 +910,7 @@ Today I shall vomit that wrath which hath been nursed in my bosom upon Suyodhana
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शल्यमद्योद्धरिष्यामि तव पाण्डव हृच्छयम्।  
+शल्यम् अद्योद्धरिष्यामि तव पाण्डव हृच्छयम्।  
 निहत्य गदया पापमद्य राजन् सुखी भव ॥ ३४ ॥
 </details>
 
@@ -1174,7 +1174,7 @@ Recollect what happened at Varanavata! Recollect how Draupadi, while in her seas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रौपदी च परिक्लिष्टा सभामध्ये रजस्वला।  
-द्यूते यद् विजितो राजा शकुनेर्बुद्धिनिश्चयात् ॥ ४४ ॥  
+द्यूते यद् विजितो राजा शकुनेर् बुद्धि-निश्चयात् ॥ ४४ ॥  
 यानि चान्यानि दुष्टात्मन् पापानि कृतवानसि।  
 अनागःसु च पार्थेषु तस्य पश्य महत् फलम् ॥ ४५ ॥
 </details>
@@ -1478,7 +1478,7 @@ Show all the strength thou hast in battle now!"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तद् वचनं श्रुत्वा पाण्डवाः सहसृञ्जयाः।  
-सर्वे सम्पूजयामासुस्तद्वचो विजिगीषवः ॥ ५६ ॥
+सर्वे सम्पूजयामासुस् तद् वचो विजिगीषवः ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

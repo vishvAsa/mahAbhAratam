@@ -24,7 +24,7 @@ title_full = "188 वर्णविभागपूर्वक मनुष्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असृजद् ब्राह्मणानेव पूर्वं ब्रह्मा प्रजापतीन्।  
-आत्मतेजोभिनिर्वृत्तान् भास्कराग्निसमप्रभान् ॥ १ ॥
+आत्मतेजोभिनिर्वृत्तान् भास्कराग्नि-सम-प्रभान् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -263,7 +263,7 @@ Of mobile objects the number is infinite; the species also of immobile objects a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जङ्गमानामसंख्येयाः स्थावराणां च जातयः।  
+जङ्गमानाम् असंख्येयाः स्थावराणां च जातयः।  
 तेषां विविधवर्णानां कुतो वर्णविनिश्चयः ॥ ९ ॥
 </details>
 
@@ -330,7 +330,7 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामभोगप्रियास्तीक्ष्णाः क्रोधनाः प्रियसाहसाः ।  
+काम-भोग-प्रियास्तीक्ष्णाः क्रोधनाः प्रियसाहसाः ।  
 त्यक्तस्वधर्मा रक्ताङ्गास्ते द्विजाः क्षत्रतां गताः ॥ ११ ॥
 </details>
 
@@ -480,7 +480,7 @@ Even thus were the four orders at first created equal by Brahman who ordained fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणा ब्रह्मतन्त्रस्थास्तपस्तेषां न नश्यति।  
+ब्राह्मणा ब्रह्म-तन्त्र-स्थास्तपस्-तेषां न नश्यति।  
 ब्रह्म धारयतां नित्यं व्रतानि नियमांस्तथा ॥ १६ ॥
 </details>
 
@@ -506,7 +506,7 @@ Even thus were the four orders at first created equal by Brahman who ordained fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्म चैव परं सृष्टं ये न जानन्ति तेऽद्विजाः।  
-तेषां बहुविधास्त्वन्यास्तत्र तत्र हि जातयः ॥ १७ ॥
+तेषां बहु-विधास्त्वन्यास् तत्र तत्र हि जातयः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -536,7 +536,7 @@ Their penances therefore, never go for nothing. They amongst them are not Brahma
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पिशाचा राक्षसाः प्रेता विविधा म्लेच्छजातयः।  
-प्रणष्टज्ञानविज्ञानाः स्वच्छन्दाचारचेष्टिता ॥ १८ ॥
+प्रणष्ट-ज्ञान-विज्ञानाः स्वच्छन्दाचार-चेष्टिता ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -571,7 +571,7 @@ Losing the light of knowledge, and betaking themselves to an unrestrained course
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजा ब्राह्मणसंस्काराः स्वकर्मकृतनिश्चयाः ।  
+प्रजा ब्राह्मणसंस्काराः स्व-कर्म-कृत-निश्चयाः ।  
 ऋषिभिः स्वेन तपसा सृज्यन्ते चापरे परैः ॥ १९ ॥
 </details>
 
@@ -602,7 +602,7 @@ Losing the light of knowledge, and betaking themselves to an unrestrained course
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आदिदेवसमुद्भूता ब्रह्ममूलाक्षयाव्यया ।  
+आदिदेवसमुद्भूता ब्रह्म-मूलाक्षयाव्यया ।  
 सा सृष्टिर्मानसी नाम धर्मतन्त्रपरायणा ॥ २० ॥
 </details>
 

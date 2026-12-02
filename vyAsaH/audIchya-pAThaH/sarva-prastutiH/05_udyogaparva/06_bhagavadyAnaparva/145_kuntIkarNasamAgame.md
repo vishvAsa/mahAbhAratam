@@ -296,7 +296,7 @@ Let Karna and Arjuna be named in the same breath as Rama and Janardana. If you t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्ण शोभिष्यसे नूनं पञ्चभिर्भ्रातृभिर्वृतः।  
+कर्ण शोभिष्यसे नूनं पञ्चभिर् भ्रातृभिर् वृतः।  
 देवैः परिवृतो ब्रह्मा वेद्यामिव महाध्वरे ॥ ११ ॥
 </details>
 

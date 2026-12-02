@@ -114,8 +114,8 @@ When the sons of both Pandu and Dhritarashtra were excited with wrath, this Drau
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् वै श्रुत्वा भीमसेनः कुरुमध्येऽत्यमर्षणः।  
-स्त्रीगतिः पाण्डुपुत्राणामित्युवाच सुदुर्मनाः ॥ ४ ॥
+तद् वै श्रुत्वा भीमसेनः कुरु-मध्ये ऽत्यमर्षणः।  
+स्त्रीगतिः पाण्डुपुत्राणाम् इत्य् उवाच सुदुर्मनाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -210,7 +210,7 @@ When life becometh extinct and the body becometh impure and is cast off by relat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन्नो ज्योतिरभिहतं दाराणामभिमर्शनात् ।  
-धनंजय कथंस्वित् स्यादपत्यमभिमृष्टजम् ॥ ७ ॥
+धनंजय कथंस्वित् स्याद् अपत्यम् अभिमृष्ट-जम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -412,8 +412,8 @@ I shall slay all these even now, and rule thou the whole earth, O king, without 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सान्त्व्यमानो वीक्षमाणः पार्थेनाक्लिष्टकर्मणा ।  
-खिद्यत्येव महाबाहुरन्तर्दाहेन वीर्यवान् ॥ १३ ॥
+सान्त्व्यमानो वीक्षमाणः पार्थेनाक्लिष्ट-कर्मणा ।  
+खिद्यत्येव महा-बाहुर् अन्तर्दाहेन वीर्यवान् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -462,7 +462,7 @@ And, O king, this fire began to issue out of Vrikodara's ears and other senses w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भ्रुकुटीकृतदुष्प्रेक्ष्यमभवत् तस्य तन्मुखम् ।  
+भ्रुकुटी-कृत-दुष्प्रेक्ष्यम् अभवत् तस्य तन्मुखम् ।  
 युगान्तकाले सम्प्राप्ते कृतान्तस्येव रूपिणः ॥ १५ ॥
 </details>
 
@@ -488,7 +488,7 @@ And his face became terrible to behold in consequence of his furrowed brows like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युधिष्ठिरस्तमावार्य बाहुना बाहुशालिनम् ।  
-मैवमित्यब्रवीच्चैनं जोषमास्स्वेति भारत ॥ १६ ॥
+मैवम् इत्यब्रवीच् चैनं जोषमास्स्वेति भारत ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

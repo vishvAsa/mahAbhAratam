@@ -330,7 +330,7 @@ And, O foremost of kings, if he had rejected my gentle counsels offered as medic
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथैनमपनीतेन सुहृदो नाम दुर्हृदः।  
-सभासदोऽनुवर्तेरंस्तांश्च हन्यां दुरोदरान् ॥ १३ ॥
+सभासदो ऽनुवर्तेर् अंस्तांश्च हन्यां दुरोदरान् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -122,7 +122,7 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सृष्टिप्रलयसंयुक्तमाचार्यैः परिदर्शितम् ।  
+सृष्टि-प्रलय-संयुक्तमाचार्यैः परिदर्शितम् ।  
 यज्ज्ञात्वा पुरुषो लोके प्रीतिं सौख्यं च विन्दति।  
 फललाभश्च तस्य स्यात् सर्वभूतहितं च तत् ॥ ४ ॥
 </details>
@@ -416,7 +416,7 @@ The senses and the mind, O Bharata, are (the sources of all) the perceptions of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऊर्ध्वं पादतलाभ्यां यदर्वाक्चोर्ध्वं च पश्यति।  
-एतेन सर्वमेवेदं विद्ध्यभिव्याप्तमन्तरम् ॥ १४ ॥
+एतेन सर्वमेवेदं विद्ध्य्-अभिव्याप्तम् अन्तरम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -512,7 +512,7 @@ The Soul exists as a witness (without acting).
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणैर्नेनीयते बुद्धिर्बुद्धेरेवेन्द्रियाण्यपि ।  
+गुणैर्नेनीयते बुद्धिर् बुद्धेरेवेन्द्रियाण्यपि ।  
 मनःषष्ठानि सर्वाणि तदभावे कुतो गुणाः ॥ १७ ॥
 </details>
 
@@ -592,7 +592,7 @@ All that is above the two feet, all that is behind, and all that is above, are s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वचा स्पर्शयते स्पर्शं बुद्धिर्विक्रियतेऽसकृत्।  
+त्वचा स्पर्शयते स्पर्शं बुद्धिर् विक्रियते ऽसकृत्।  
 येन प्रार्थयते किञ्चित् तदा भवति तन्मनः ॥ २० ॥
 </details>
 
@@ -623,7 +623,7 @@ Know that the Soul pervades the entire being without any space being left unoccu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधिष्ठानानि बुद्धेर्हि पृथगर्थानि पञ्चधा।  
-इन्द्रियाणीति यान्याहुस्तान्यदृश्योऽधितिष्ठति ॥ २१ ॥
+इन्द्रियाणीति यान्याहुस्तान्य-दृश्यो ऽधितिष्ठति ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -695,7 +695,7 @@ Every state of happiness that appears in the body or the mind is said to be due 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं नराणां मनसि त्रिषु भावेष्ववस्थिता ॥ २३ ॥  
-सेयं भावात्मिका भावांस्त्रीनेतानतिवर्तते ।  
+सेयं भावात्मिका भावांस्त्री-नेतानतिवर्तते ।  
 सरितां सागरो भर्ता महावेलामिवोर्मिमान् ॥ २४ ॥
 </details>
 
@@ -735,7 +735,7 @@ Every state of happiness that appears in the body or the mind is said to be due 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतिभावगता बुद्धिर्भावे मनसि वर्तते।  
-प्रवर्तमानं तु रजस्तद्भावमनुवर्तते ॥ २५ ॥
+प्रवर्तमानं तु रजस् तद् भावम् अनुवर्तते ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -949,7 +949,7 @@ Disgrace, delusion, error, sleep and stupefaction, that overtake one through exc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ यद् दुःखसंयुक्तमप्रीतिकरमात्मनः ।  
+अथ यद् दुःख-संयुक्तमप्रीतिकरम् आत्मनः ।  
 प्रवृत्तं रज इत्येव तन्न संरभ्य चिन्तयेत् ॥ ३२ ॥
 </details>
 
@@ -974,8 +974,8 @@ Disgrace, delusion, error, sleep and stupefaction, that overtake one through exc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ यन्मोहसंयुक्तमव्यक्तविषयं भवेत् ।  
-अप्रतर्क्यमविज्ञेयं तमस्तदुपधारयेत् ॥ ३३ ॥
+अथ यन्-मोह-संयुक्तम् अव्यक्त-विषयं भवेत् ।  
+अप्रतर्क्यम् अविज्ञेयं तमस्तदुपधारयेत् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1086,7 +1086,7 @@ The qualities do not know the Soul, but the Soul knows them all. The Soul is the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दूरगं बहुधागामि प्रार्थनासंशयात्मकम् ।  
+दूरगं बहुधागामि प्रार्थना-संशयात्मकम् ।  
 मनः सुनियतं यस्य स सुखी प्रेत्य चेह च॥३७॥
 </details>
 
@@ -1111,7 +1111,7 @@ The qualities do not know the Soul, but the Soul knows them all. The Soul is the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्त्वक्षेत्रज्ञयोरेतदन्तरं पश्य सूक्ष्मयोः ।  
+सत्त्व–क्षेत्रज्ञयोर् एतद् अन्तरं पश्य सूक्ष्मयोः ।  
 सृजते तु गुणानेक एको न सृजते गुणान् ॥ ३८ ॥
 </details>
 
@@ -1229,7 +1229,7 @@ That person who renounces all ordinary acts, practises penances, devotes himself
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियैस्तु प्रदीपार्थं कुरुते बुद्धिसप्तमैः।  
-निर्विचेष्टैरजानद्भिः परमात्मा प्रदीपवत् ॥ ४२ ॥
+निर्विचेष्टैर् अजानद्भिः परमात्मा प्रदीपवत् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1259,7 +1259,7 @@ As an aquatic fowl, while moving over the waters, is never drenched in that elem
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सृजते हि गुणान् सत्त्वं क्षेत्रज्ञः परिपश्यति।  
-सम्प्रयोगस्तयोरेष सत्त्वक्षेत्रज्ञयोर्ध्रुवः ॥ ४३ ॥
+सम्प्रयोगस्तयोरेष सत्त्व–क्षेत्र-ज्ञयोर् ध्रुवः ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1343,8 +1343,8 @@ One living in this way succeeds in creating the qualities (instead of being ones
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्यक्त्वा यः प्राकृतं कर्म नित्यमात्मरतिर्मुनिः।  
-सर्वभूतात्मभूस्तस्मात् स गच्छेदुत्तमां गतिम् ॥ ४६ ॥
+त्यक्त्वा यः प्राकृतं कर्म नित्यम् आत्मरतिर् मुनिः।  
+सर्वभूतात्मभूस् तस्मात् स गच्छेदुत्तमां गतिम् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1399,7 +1399,7 @@ Some say that they are all lost.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं स्वभावमेवैतत् स्वबुद्ध्या विहरेन्नरः।  
-अशोचन्नप्रहृष्यंश्च समो विगतमत्सरः ॥ ४८ ॥
+अशोचन्न् अप्रहृष्यंश्च समो विगतमत्सरः ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1651,7 +1651,7 @@ Mark with close attention the vicious in this world who grieve exceedingly for t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चात्मा शक्यते द्रष्टुमिन्द्रियैश्च विभागशः।  
-तत्र तत्र विसृष्टैश्च दुर्वार्यैश्चाकृतात्मभिः ॥ ५८ ॥
+तत्र तत्र विसृष्टैश्च दुर्वार्यैश् चाकृतात्मभिः ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1739,7 +1739,7 @@ Those that are conversant with both (i.e., with gradual Emancipation and immedia
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः करोत्यनभिसंधिपूर्वकं  
+यः करोत्य् अनभिसंधि-पूर्वकं  
 तच्च निर्णुदति यत्पुराकृतम् ।  
 नाप्रियं तदुभयं कुतः प्रियं  
 तस्य तज्जनयतीह सर्वतः ॥ ६१ ॥

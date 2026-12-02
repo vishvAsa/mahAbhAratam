@@ -57,7 +57,7 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 देशजाश्च हया राजन् स्वारूढा हयसादिभिः।  
 गजेन्द्राश्च मदोद्‌वृत्ताः प्रभिन्नकरटामुखाः ॥ ५ ॥  
 पादाताश्च तथा शूरा नानाप्रहरणध्वजाः।  
-नानादेशसमुत्पन्नास्त्वदर्थे योद्‌धुमुद्यताः ॥ ६ ॥
+नानादेश-समुत्पन्नास् त्वद्-अर्थे योद्‌धुमुद्यताः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ I should, however, always tell thee, O king, what is for thy good. The Pandavas 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वासुदेवसहायाश्च महेन्द्रसमविक्रमाः ।  
+वासुदेवसहायाश्च महेन्द्र-सम-विक्रमाः ।  
 सर्वथाहं तु राजेन्द्र करिष्ये वचनं तव ॥ ९ ॥
 </details>
 
@@ -258,7 +258,7 @@ Having said these words, the grandsire gave him an excellent herb of great effic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्ववृन्दैर्महद्भिश्च ऋष्टितोमरधारिभिः ।  
+अश्ववृन्दैर्महद्भिश् च ऋष्टितोमरधारिभिः ।  
 नागे नागे रथाः सप्त सप्त चाश्वा रथे रथे॥१४॥  
 अन्वश्वं दश धानुष्का धानुष्के दश चर्मिणः।
 </details>
@@ -439,7 +439,7 @@ Then, O Bharata, loud were the shouts uttered by thy sons and deafening the clat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मेण धार्तराष्ट्राणां व्यूढः प्रत्यङ्‌मुखो युधि।  
-मण्डलः स महाव्यूहो दुर्भेद्योऽमित्रघातनः ॥ २१ ॥
+मण्डलः स महाव्यूहो दुर्भेद्यो ऽमित्र-घातनः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -522,7 +522,7 @@ Beholding then the array called Mandala that was exceedingly fierce, king Yudhis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बिभित्सवस्ततो व्यूहं निर्ययुर्युद्धकाङ्क्षिणः ॥ २४ ॥  
+बिभित्सवस्ततो व्यूहं निर्ययुर् युद्ध-काङ्क्षिणः ॥ २४ ॥  
 इतरेतरतः शूराः सहसैन्याः प्रहारिणः।
 </details>
 
@@ -801,8 +801,8 @@ And Chekitana in that battle fought against Kripa. And others (among the Kuru wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो राजसमूहास्ते परिवव्रुर्धनंजयम् ॥ ३३ ॥  
-शक्तितोमरनाराचगदापरिघपाणयः ।
+ततो राजसमूहास्ते परिवव्रुर्धनं-जयम् ॥ ३३ ॥  
+शक्तितो-मर–नाराचगदा-परिघ-पाणयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -832,7 +832,7 @@ And thousands of (other) kings surrounded Dhananjaya, with darts, lances, arrows
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्जुनोऽथ भृशं क्रुद्धो वार्ष्णेयमिदमब्रवीत् ॥ ३४ ॥  
+अर्जुनोऽथ भृशं क्रुद्धो वार्ष्णेयम् इदम् अब्रवीत् ॥ ३४ ॥  
 पश्य माधव सैन्यानि धार्तराष्ट्रस्य संयुगे।  
 व्यूढानि व्यूहविदुषा गाङ्गेयेन महात्मना ॥ ३५ ॥
 </details>
@@ -1014,7 +1014,7 @@ And the gods, the celestial Rishis, and the Gandharvas with the Uragas, beholdin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः क्रुद्धोऽर्जुनो राजन्नैन्द्रमस्त्रमुदैरयत् ।  
+ततः क्रुद्धोऽर्जुनो राजन्नैन्द्र-मस्त्रमुदैर् अयत् ।  
 तत्राद्भुतमपश्याम विजयस्य पराक्रमम् ॥ ४२ ॥
 </details>
 

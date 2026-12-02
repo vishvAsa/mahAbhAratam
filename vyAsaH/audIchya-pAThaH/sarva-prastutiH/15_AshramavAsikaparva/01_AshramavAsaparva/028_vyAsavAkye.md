@@ -499,7 +499,7 @@ He is, O king of kings, capable of going everywhere and exists, pervading the wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वगश्चैव राजेन्द्र सर्वं व्याप्य चराचरम्।  
-दृश्यते देवदेवैः स सिद्धैर्निर्मुक्तकल्मषैः ॥ २० ॥
+दृश्यते देवदेवैः स सिद्धैर् निर्मुक्त-कल्मषैः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -113,7 +113,7 @@ Learn what was told by a preceptor to a disciple that came unto him. Hearing it 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हिंसापराश्च ये केचिद् ये च नास्तिकवृत्तयः।  
-लोभमोहसमायुक्तास्ते वै निरयगामिनः ॥ ४ ॥
+लोभ-मोह-समायुक्तास् ते वै निरयगामिनः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -171,7 +171,7 @@ Hence, one becomes released of all sins by pure knowledge. They that are engaged
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुर्वते ये तु कर्माणि श्रद्दधाना विपश्चितः।  
-अनाशीर्योगसंयुक्तास्ते धीराः साधुदर्शिनः ॥ ६ ॥
+अनाशीर् योग-संयुक्तास् ते धीराः साधुदर्शिनः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -195,7 +195,7 @@ Those men who, endued with learning and wisdom, perform acts with faith, free fr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतः परं प्रवक्ष्यामि सत्त्वक्षेत्रज्ञयोर्यथा।  
+अतः परं प्रवक्ष्यामि सत्त्व-क्षेत्रज्ञयोर् यथा।  
 संयोगो विप्रयोगश्च तन्निबोधत सत्तमाः ॥ ७ ॥
 </details>
 
@@ -220,7 +220,7 @@ I shall, after this, declare how the association and the dissociation takes plac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विषयो विषयित्वं च सम्बन्धोऽयमिहोच्यते।  
+विषयो विषयित्वं च सम्बन्धो ऽयमिहोच्यते।  
 विषयी पुरुषो नित्यं सत्त्वं च विषयः स्मृतः ॥ ८ ॥
 </details>
 
@@ -279,7 +279,7 @@ He, however, who enjoys it, is said to know it.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यं द्वन्द्वसमायुक्तं सत्त्वमाहुर्मनीषिणः ।  
+नित्यं द्वन्द्वसमायुक्तं सत्त्वमाहुर् मनीषिणः ।  
 निर्द्वन्द्वो निष्कलो नित्यः क्षेत्रज्ञो निर्गुणात्मकः ॥ १० ॥
 </details>
 
@@ -346,7 +346,7 @@ He resides in everything alike, and walks, with knowledge. He always enjoys Natu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वैरपि गुणैर्विद्वान् व्यतिषक्तो न लिप्यते।  
-जलबिन्दुर्यथा लोलः पद्मिनीपत्रसंस्थितः ॥ १२ ॥  
+जलबिन्दुर्यथा लोलः पद्मिनीपत्र-संस्थितः ॥ १२ ॥  
 एवमेवाप्यसंयुक्तः पुरुषः स्यान्न संशयः।
 </details>
 
@@ -384,7 +384,7 @@ Without doubt, Purusha is unattached like the unsteady drop of water on the lotu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रव्यमात्रभूत् सत्त्वं पुरुषस्येति निश्चयः ॥ १३ ॥  
-यथा द्रव्यं च कर्ता च संयोगोऽप्यनयोस्तथा।
+यथा द्रव्यं च कर्ता च संयोगो ऽप्यनयोस् तथा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -579,7 +579,7 @@ As some man travelling along a road without provisions for his journey, proceeds
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा कर्मसु विज्ञेयं फलं भवति वा न वा।  
-पुरुषस्यात्मनिःश्रेयः शुभाशुभनिदर्शनम् ॥ २० ॥
+पुरुषस्यात्म-निःश्रेयः शुभाशुभनिदर्शनम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -609,7 +609,7 @@ Conversant with the qualities, such a man proceeds, comprehending what is next a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा च दीर्घमध्वानं पद्भ्यामेव प्रपद्यते।  
-अदृष्टपूर्वं सहसा तत्त्वदर्शनवर्जितः ॥ २१ ॥
+अदृष्टपूर्वं सहसा तत्त्व-दर्शन-वर्जितः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -639,7 +639,7 @@ As one that plunges, without a boat, into the terrible ocean, with only one's tw
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमेव च यथाध्यानं रथेनेहाशुगामिना।  
-गच्छत्यश्वप्रयुक्तेन तथा बुद्धिमतां गतिः ॥ २२ ॥  
+गच्छत्य् अश्व-प्रयुक्तेन तथा बुद्धिमतां गतिः ॥ २२ ॥  
 ऊर्ध्वं पर्वतमारुह्य नान्ववेक्षेत भूतलम्।
 </details>
 
@@ -899,7 +899,7 @@ That which is void of smell, void of taste, and void of touch and sound, that wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र प्रधानमव्यक्तमव्यक्तस्य गुणो महान्।  
+तत्र प्रधानम् अव्यक्तम् अव्यक्तस्य गुणो महान्।  
 महत्प्रधानभूतस्य गुणोऽहंकार एव च ॥ ३३ ॥
 </details>
 
@@ -990,7 +990,7 @@ From egoism is produced the development called the great elements.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बीजधर्मस्त्वहंकारः प्रसवश्च पुनः पुनः।  
+बीजधर्मस्त्व् अहंकारः प्रसवश्च पुनः पुनः।  
 बीजप्रसवधर्माणि महाभूतानि पञ्च वै ॥ ३६ ॥
 </details>
 
@@ -1046,7 +1046,7 @@ And of the great elements respectively, the objects of sense are said to be the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रैकगुणमाकाशं द्विगुणो वायुरुच्यते ।  
-त्रिगुणं ज्योतिरित्याहुरापश्चापि चतुर्गुणाः ॥ ३८ ॥
+त्रिगुणं ज्योतिर् इत्याहुरापश्चापि चतुर्गुणाः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1158,7 +1158,7 @@ Taste has been said to be of various kinds.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इष्टश्चानिष्टगन्धश्च मधुरोऽम्लः कटुस्तथा ।  
+इष्टश् चानिष्ट-गन्धश् च मधुरोऽम्लः कटुस्तथा ।  
 निर्हारी संहतः स्निग्धो रूक्षो विशद एव च ॥ ४२ ॥  
 एवं दशविधो ज्ञेयः पार्थिवो गन्ध इत्युत।
 </details>
@@ -1277,7 +1277,7 @@ Taste, which has been said to appertain to water, is thus of six varieties. Soun
 शुक्लं कृष्णं तथा रक्तं नीलं पीतारुणं तथा ॥ ४६ ॥  
 ह्रस्वं दीर्घं कृशं स्थूलं चतुरस्रं तु वृत्तवत्।  
 एवं द्वादशविस्तारं तेजसो रूपमुच्यते ॥ ४७ ॥  
-विज्ञेयं ब्राह्मणैर्वृद्धैर्धर्मज्ञैः सत्यवादिभिः ।
+विज्ञेयं ब्राह्मणैर् वृद्धैर् धर्मज्ञैः सत्यवादिभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1340,7 +1340,7 @@ Rough, cold and like wise hot, tender and clear, hard, oily, smooth, slippery, p
 रूक्षः शीतस्तथैवोष्णः स्निग्धो विशद एव च ॥ ४९ ॥  
 कठिनश्चिक्कणः श्लक्ष्णः पिच्छिलो दारुणो मृदुः।  
 एवं द्वादशविस्तारो वायव्यो गुण उच्यते ॥ ५० ॥  
-विधिवद् ब्राह्मणैः सिद्धैर्धर्मज्ञैस्तत्त्वदर्शिभिः ॥ ५१ ॥
+विधिवद् ब्राह्मणैः सिद्धैर् धर्मज्ञैस् तत्त्व-दर्शिभिः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1401,7 +1401,7 @@ I shall speak at length of the numerous qualities of sound.
 तस्य शब्दस्य वक्ष्यामि विस्तरेण बहून् गुणान् ॥ ५२ ॥  
 षडजर्षभः स गान्धारो मध्यमः पञ्चमस्तथा।  
 अतः परं तु विज्ञेयो निषादो धैवतस्तथा।  
-इष्टश्चानिष्टशब्दश्च संहतः प्रविभागवान् ॥ ५३ ॥  
+इष्टश् चानिष्ट-शब्दश् च संहतः प्रविभागवान् ॥ ५३ ॥  
 एवं दशविधो ज्ञेयः शब्द आकाशसम्भवः।
 </details>
 
@@ -1442,7 +1442,7 @@ Above egoism is understanding. Above understanding is the soul. Above the soul i
 
 आकाशमुत्तमं भूतमहंकारस्ततः परः ॥ ५४ ॥  
 अहंकारात् परा बुद्धिर्बुद्धेरात्मा ततः परः।  
-तस्मात् तु परमव्यक्तमव्यक्तात् पुरुषः परः ॥ ५५ ॥
+तस्मात् तु परम् अव्यक्तमव्यक्तात् पुरुषः परः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1476,7 +1476,7 @@ Above the Unmanifest is Purusha. One who knows which is superior and inferior am
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परापरज्ञो भूतानां विधिज्ञः सर्वकर्मणाम्।  
-सर्वभूतात्मभूतात्मा गच्छत्यात्मानमव्ययम् ॥ ५६ ॥
+सर्वभूतात्मभूतात्मा गच्छत्य् आत्मानम् अव्ययम् ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -32,7 +32,7 @@ title_full = "128 भीमसेनके न आनेसे कुन्त�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते कौरवाः सर्वे विना भीमं च पाण्डवाः।  
-वृत्तक्रीडाविहारास्तु प्रतस्थुर्गजसाह्वयम् ॥ १ ॥
+वृत्तक्रीडाविहारास्तु प्रतस्थुर् गज-साह्वयम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -70,7 +70,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथैर्गजैस्तथा चाश्वैर्यानैश्चान्यैरनेकशः ।  
+रथैर्गजैस्तथा चाश्वैर् यानैश् चान्यैर् अनेकशः ।  
 ब्रुवन्तो भीमसेनस्तु यातो ह्यग्रत एव नः ॥ २ ॥  
 ततो दुर्योधनः पापस्तत्रापश्यन् वृकोदरम्।  
 भ्रातृभिः सहितो हृष्टो नगरं प्रविवेश ह ॥ ३ ॥
@@ -331,7 +331,7 @@ Where has he gone? The other brothers have all come back from the gardens, only 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च प्रीणयते चक्षुः सदा दुर्योधनस्य सः।  
-क्रूरोऽसौ दुर्मतिः क्षुद्रो राज्यलुब्धोऽनपत्रपः ॥ १५ ॥
+क्रूरोऽसौ दुर्मतिः क्षुद्रो राज्य-लुब्धो ऽनपत्रपः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -493,7 +493,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं दृष्ट्वा प्रतिबुध्यन्तं पाण्डवं ते भुजङ्गमाः।  
-सान्त्वयामासुरव्यग्रा वचनं चेदमब्रुवन् ॥ २१ ॥
+सान्त्वयामासुर-व्यग्रा वचनं चेदमब्रुवन् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -543,7 +543,7 @@ Seeing him awake, the Nagas began to console and cheer him, saying, 'O thou of m
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गच्छाद्य त्वं च स्वगृहं स्नातो दिव्यैरिमैर्जलैः।  
-भ्रातरस्तेऽनुतप्यन्ति त्वां विना कुरुपुङ्गव ॥ २३ ॥
+भ्रातरस् ते ऽनुतप्यन्ति त्वां विना कुरुपुङ्गव ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -665,7 +665,7 @@ Bearing up the lotus-eyed Pandava from under the waters, the Nagas placed him in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत उत्थाय कौन्तेयो भीमसेनो महाबलः।  
-आजगाम महाबाहुर्मातुरन्तिकमञ्जसा ॥ २९ ॥
+आजगाम महा-बाहुर्मातुरन्तिकम् अञ्जसा ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -690,7 +690,7 @@ Bearing up the lotus-eyed Pandava from under the waters, the Nagas placed him in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभिवाद्य जननीं ज्येष्ठं भ्रातरमेव च।  
-कनीयसः समाघ्राय शिरःस्वरिविमर्दनः ॥ ३० ॥
+कनीयसः समाघ्राय शिरः-स्वरिविमर्दनः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -810,7 +810,7 @@ Thereupon Yudhishthira said, 'Do thou observe silence on this. Do not speak of t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा महाबाहुर्धर्मराजो युधिष्ठिरः ।  
-भ्रातृभिः सहितः सर्वैरप्रमत्तोऽभवत् तदा ॥ ३५ ॥
+भ्रातृभिः सहितः सर्वैर-प्रमत्तो ऽभवत् तदा ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -885,8 +885,8 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वैश्यापुत्रस्तदाचष्ट पार्थानां हितकाम्यया ।  
-तच्चापि भुक्त्वाजरयदविकारं वृकोदरः ॥ ३८ ॥
+वैश्यापुत्रस् तदाचष्ट पार्थानां हितकाम्यया ।  
+तच्चापि भुक्त्वाजर–यद-विकारं वृकोदरः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -932,7 +932,7 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं दुर्योधनः कर्णः शकुनिश्चापि सौबलः।  
-अनेकैरभ्युपायैस्ताञ्जिघांसन्ति स्म पाण्डवान् ॥ ४० ॥
+अनेकैर् अभ्युपायैस् तान् जिघांसन्ति स्म पाण्डवान् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -963,7 +963,7 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्डवाश्चापि तत् सर्वं प्रत्यजानन्नमर्षिताः।  
+पाण्डवाश्चापि तत् सर्वं प्रत्यजानन्न् अमर्षिताः।  
 उद्भावनमकुर्वन्तो विदुरस्य मते स्थिताः ॥ ४१ ॥
 </details>
 
@@ -990,7 +990,7 @@ And though every one of these contrivances was fully known to the Pandavas, yet 
 
 कुमारान् क्रीडमानांस्तान् दृष्ट्‌वा राजातिदुर्मदान्।  
 गुरुं शिक्षार्थमन्विष्य गौतमं तान् न्यवेदयत् ॥ ४२ ॥  
-शरस्तम्बे समुद्‌भूतं वेदशास्त्रार्थपारगम् ।  
+शरस्तम्बे समुद्‌भूतं वेद-शास्त्रार्थ-पारगम् ।  
 अधिजग्मुश्च कुरवो धनुर्वेदं कृपात् तु ते ॥ ४३ ॥
 </details>
 

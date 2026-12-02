@@ -250,7 +250,7 @@ Virata and Drupada whom I had waged hostilities with, obedient to Vasudeva, both
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भविता विग्रहः सोऽयं तुमुलो लोमहर्षणः।  
-तस्मात् सांग्रामिकं सर्वं कारयध्वमतन्द्रिताः ॥ १३ ॥
+तस्मात् सांग्रामिकं सर्वं कारय-ध्वमतन्द्रिताः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -377,7 +377,7 @@ Let the road from our city to the camp be made level for their march. Let it be 
 ततस्ते पार्थिवाः सर्वे तच्छ्रुत्वा राजशासनम् ॥ १८ ॥  
 आसनेभ्यो महार्हेभ्य उदतिष्ठन्नमर्षिताः ।  
 बाहून् परिघसंकाशान् संस्पृशन्तः शनैः शनैः ॥ १९ ॥  
-काञ्चनाङ्गददीप्तांश्च चन्दनागुरुभूषितान् ।
+काञ्चनाङ्गद-दीप्तांश् च चन्दनागुरुभूषितान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -449,7 +449,7 @@ And many foremost of car-warriors began to superintend the furnishing of their c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते रथान् रथिनः श्रेष्ठा हयांश्च हयकोविदाः।  
-सज्जयन्ति स्म नागांश्च नागशिक्षास्वनुष्ठिताः ॥ २१ ॥
+सज्जयन्ति स्म नागांश्च नाग-शिक्षास्व् अनुष्ठिताः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -518,7 +518,7 @@ And all those warriors began to wear diverse kinds of beautiful armour made of g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदुत्सव इवोदग्रं सम्प्रहृष्टनरावृतम् ।  
+तदुत्सव इवोदग्रं सम्प्रहृष्ट-नरावृतम् ।  
 नगरं धार्तराष्ट्रस्य भारतासीत् समाकुलम् ॥ २४ ॥
 </details>
 
@@ -539,10 +539,10 @@ And all those warriors began to wear diverse kinds of beautiful armour made of g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जनौघसलिलावर्तो रथनागाश्वमीनवान् ।  
-शङ्खदुन्दुभिनिर्घोषः कोशसंचयरत्नवान् ॥ २५ ॥  
-चित्राभरणवर्मोर्मिः शस्त्रनिर्मलफेनवान् ।  
+शङ्ख-दुन्दुभि-निर्घोषः कोशसंचयरत्नवान् ॥ २५ ॥  
+चित्राभरण-वर्मोर्मिः शस्त्र-निर्मलफेनवान् ।  
 प्रासादमालाद्रिवृतो रथ्यापणमहाह्रदः ॥ २६ ॥  
-योधचन्द्रोदयोद्भूतः कुरुराजमहार्णवः ।  
+योध-चन्द्रोदयोद्भूतः कुरुराजमहार्णवः ।  
 व्यदृश्यत तदा राजंश्चन्द्रोदय इवोदधिः ॥ २७ ॥
 </details>
 

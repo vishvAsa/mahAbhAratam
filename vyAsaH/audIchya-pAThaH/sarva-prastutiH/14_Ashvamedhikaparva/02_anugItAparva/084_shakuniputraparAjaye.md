@@ -60,7 +60,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्त्यश्वरथयुक्तेन पताकाध्वजमालिना ।  
+हस्त्य्-अश्वरथ-युक्तेन पताकाध्वजमालिना ।  
 अमृष्यमाणास्ते योधा तृपस्य शकुनेर्वधम् ॥ २ ॥  
 अभ्ययुः सहिताः पार्थं प्रगृहीतशरासनाः।
 </details>
@@ -124,7 +124,7 @@ The unvanquished Vibhatsu of righteous soul addressed them peacefully, but they 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वार्यमाणाऽपि पार्थेन सान्त्वपूर्वममर्षिताः ॥ ४ ॥  
+वार्यमाणाऽपि पार्थेन सान्त्व-पूर्वम् अमर्षिताः ॥ ४ ॥  
 परिवार्य हयं जग्मुस्ततश्चुक्रोध पाण्डवः।
 </details>
 
@@ -156,7 +156,7 @@ Though forbidden by Partha with sweet words, they still gave themselves up to wr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शिरांसि दीप्ताग्रैस्तेषां चिच्छेद पाण्डवः ॥ ५ ॥  
-क्षुरैर्गाण्डीवनिर्मुक्तैर्नातियत्नादिवार्जुनः ।
+क्षुरैर् गाण्डीव निर्मुक्तैर्नातियत्नादि-वार्जुनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -336,7 +336,7 @@ Thus addressed the son of Sakuni, stupefied by folly, disregarded that advice an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य पार्थः शिरस्त्राणमर्धचन्द्रेण पत्रिणा।  
+तस्य पार्थः शिरस्-त्राणम् अर्ध-चन्द्रेण पत्रिणा।  
 अपाहरदमेयात्मा जयद्रथशिरो यथा ॥ १२ ॥
 </details>
 
@@ -438,7 +438,7 @@ The prince of the Gandharas then began to fly away from the field, accompanied b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उच्छ्रितांस्तु भुजान् केचिन्नाबुध्यन्त शरैर्हृतान्।  
-शरैर्गाण्डीवनिर्मुक्तैः पृथुभिः पार्थचोदितैः ॥ १६ ॥
+शरैर् गाण्डीव निर्मुक्तैः पृथुभिः पार्थचोदितैः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -468,8 +468,8 @@ That army, which then consisted of frightened men and elephants and horses, whic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्भ्रान्तनरनागाश्वमपतद् विद्रुतं बलम् ।  
-हतविध्वस्तभूयिष्ठमावर्तत मुहुर्मुहुः ॥ १७ ॥
+सम्भ्रान्त-नरनागाश्वमपतद् विद्रुतं बलम् ।  
+हत-विध्वस्त-भूयिष्ठम् आवर्तत मुहुर्मुहुः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -499,7 +499,7 @@ Among those foes who were thus being slaughtered none could be seen standing in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाभ्यदृश्यन्त वीरस्य केचिदग्रेऽग्र्यकर्मणः ।  
+नाभ्यदृश्यन्त वीरस्य केचिद् अग्रेऽग्र्यकर्मणः ।  
 रिपवः पात्यमाना वै ये सहेयुर्धनंजयम् ॥ १८ ॥
 </details>
 
@@ -524,8 +524,8 @@ No one could be seen who was able to bear the prowess of Dhananjaya.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गान्धारराजस्य मन्त्रिवृद्धपुरःसरा ।  
-जननी निर्ययौ भीता पुरस्कृत्यार्घ्यमुत्तमम् ॥ १९ ॥
+ततो गान्धारराजस्य मन्त्रि-वृद्ध-पुरःसरा ।  
+जननी निर्ययौ भीता पुरस्-कृत्यार्घ्यम् उत्तमम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -556,7 +556,7 @@ Then the mother of the ruler of the Gandharas, filled with fear, and with all th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा न्यवारयदव्यग्रं तं पुत्रं युद्धदुर्मदम्।  
-प्रसादयामास च तं जिष्णुमक्लिष्टकारिणम् ॥ २० ॥
+प्रसादयामास च तं जिष्णुम् अक्लिष्टकारिणम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -582,7 +582,7 @@ Then the mother of the ruler of the Gandharas, filled with fear, and with all th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तां पूजयित्वा बीभत्सुः प्रसादमकरोत् प्रभुः।  
-शकुनेश्चापि तनयं सान्त्वयन्निदमब्रवीत् ॥ २१ ॥
+शकुनेश्चापि तनयं सान्त्वयन्निदम् अब्रवीत् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -607,7 +607,7 @@ Comforting the son of Sakuni, he said, 'Thou hast not, O mighty-armed hero, done
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न मे प्रियं महाबाहो यत्ते बुद्धिरियं कृता।  
-प्रतियोद्धुममित्रघ्न भ्रातैव त्वं ममानघ ॥ २२ ॥
+प्रतियोद्धुम् अमित्रघ्न भ्रातैव त्वं ममानघ ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

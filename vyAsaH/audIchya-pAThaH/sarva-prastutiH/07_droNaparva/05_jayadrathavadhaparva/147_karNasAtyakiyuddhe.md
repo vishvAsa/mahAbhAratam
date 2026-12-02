@@ -88,7 +88,7 @@ _संजयने कहा—_ भरतनन्दन! सिंधुर�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावेतौ रथिनां श्रेष्ठौ रथाभ्यां रथसत्तमौ।  
-उभावुभयतस्तीक्ष्णैर्विशिखैरभ्यवर्षताम् ॥ ४ ॥
+उभावुभयतस्तीक्ष्णैर्विशिखैर् अभ्यवर्षताम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -163,7 +163,7 @@ Without desiring, however, to slay his preceptor (Kripa) as also the son of (his
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्त्रैरस्त्राणि संवार्य द्रौणेः शारद्वतस्य च।  
-मन्दवेगानिषूंस्ताभ्यामजिघांसुरवासृजत् ॥ ७ ॥
+मन्द-वेगानिषूंस्ताभ्यामजिघांसुर् अवासृजत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -412,7 +412,7 @@ Fie on the practices of Kshatriya! Fie on my might and prowess! Who else like me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-को हि ब्राह्मणमाचार्यमभिद्रुह्येत मादृशः।  
+को हि ब्राह्मणम् आचार्यमभिद्रुह्येत मादृशः।  
 ऋषिपुत्रो ममाचार्यो द्रोणस्य परमः सखा ॥ १७ ॥  
 एष शेते रथोपस्थे कृपो मद्बाणपीडितः।
 </details>
@@ -477,7 +477,7 @@ Though not wishing it, I have still been the means of crushing him with my shaft
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुत्रशोकाभितप्तेन शरैरभ्यर्दितेन च ॥ १९ ॥  
-अभ्यस्तो बहुभिर्बाणैर्दशधर्मगतेन वै ।
+अभ्यस्तो बहुभिर् बाणैर् दश-धर्म-गतेन वै ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -631,7 +631,7 @@ Behold, O Krishna, to what plight he hath been reduced, thus lying miserably and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् तत् पूर्वमुपाकुर्वन्नस्त्रं मामब्रवीत् कृपः ॥ २४ ॥  
+यत् तत् पूर्वम् उपाकुर्वन्न् अस्त्रं मामब्रवीत् कृपः ॥ २४ ॥  
 न कथंचन कौरव्य प्रहर्तव्यं गुराविति।
 </details>
 
@@ -1271,7 +1271,7 @@ Beholding Satyaki carless and Karna ready for battle Madhava blew his conch of l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दारुकोऽवेत्य संदेशं श्रुत्वा शङ्खस्य च स्वनम् ॥ ४५ ॥  
-रथमन्वानयत् तस्मै सुपर्णोच्छ्रितकेतनम् ।
+रथमन्वानयत् तस्मै सुपर्णोच्छ्रित-केतनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1302,7 +1302,7 @@ Beholding Satyaki carless and Karna ready for battle Madhava blew his conch of l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स केशवस्यानुमते रथं दारुकसंयुतम् ॥ ४६ ॥  
-आरुरोह शिनेः पौत्रो ज्वलनादित्यसंनिभम्।
+आरुरोह शिनेः पौत्रो ज्वलनाद् इत्य-संनिभम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1332,8 +1332,8 @@ Daruka, hearing the blare of (Kesava's) conch, understood the meaning, and soon 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामगैः शैब्यसुग्रीवमेघपुष्पबलाहकैः ॥ ४७ ॥  
-हयोदग्रैर्महावेगैर्हेमभाण्डविभूषितैः ।  
+कामगैः शैब्य-सुग्रीवमेघपुष्प-बलाहकैः ॥ ४७ ॥  
+हयोदग्रैर् महा-वेगैर् हेम-भाण्ड-विभूषितैः ।  
 युक्तं समारुह्य च तं विमानप्रतिमं रथम् ॥ ४८ ॥  
 अभ्यद्रवत राधेयं प्रवपन् सायकान् बहून्।
 </details>
@@ -1499,7 +1499,7 @@ All became silent spectators of that superhuman battle between those two human h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गतप्रत्यागतावृत्तैर्मण्डलैः संनिवर्तनैः ॥ ५४ ॥  
+गत-प्रत्यागता-वृत्तैर् मण्डलैः संनिवर्तनैः ॥ ५४ ॥  
 सारथेस्तु रथस्थस्य काश्यपेयस्य विस्मिताः।  
 नभस्तलगताश्चैव देवगन्धर्वदानवाः ॥ ५५ ॥  
 अतीवावहिता द्रष्टुं कर्णशैनेययो रणम्।  
@@ -1815,7 +1815,7 @@ Indeed, when the heroic Karna was made carless by Satyaki, cries of Oh and Alas 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हाहाकारस्ततो राजन् सर्वसैन्येष्वभून्महान् ।  
+हाहाकारस्ततो राजन् सर्व-सैन्येष्वभून् महान् ।  
 कर्णोऽपि विरथो राजन् सात्वतेन कृतः शरैः ॥ ६८ ॥  
 दुर्योधनरथं तूर्णमारुरोह विनिःश्वसन् ।
 </details>
@@ -2128,7 +2128,7 @@ Tell me all, O Sanjaya!'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु राजन् यथावृत्तं रथमन्यं महामतिः।  
-दारुकस्यानुजस्तूर्णं कल्पनाविधिकल्पितम् ॥ ८१ ॥
+दारुकस्यानुजस् तूर्णं कल्पनाविधिकल्पितम् ॥ ८१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2172,8 +2172,8 @@ _संजयने कहा—_ राजन्! सारा वृत्त�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्वैर्वातजवैर्युक्तं हेमभाण्डपरिच्छदैः ।  
-सैन्धवैरिन्दुसंकाशैः सर्वशब्दातिगैर्दृढैः ॥ ८३ ॥
+अश्वैर् वातजवैर्युक्तं हेमभाण्डपरिच्छदैः ।  
+सैन्धवैर् इन्दु-संकाशैः सर्व-शब्दातिगैर् दृढैः ॥ ८३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2203,7 +2203,7 @@ With shafts attached to it by chains of iron and gold and bands of silk, decked 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रकाञ्चनसंनाहैर्वाजिमुख्यैर्विशाम्पते ।  
+चित्र-काञ्चन-संनाहैर् वाजि-मुख्यैर् विशाम्पते ।  
 घण्टाजालाकुलरवं शक्तितोमरविद्युतम् ॥ ८४ ॥
 </details>
 
@@ -2229,8 +2229,8 @@ With shafts attached to it by chains of iron and gold and bands of silk, decked 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युक्तं सांग्रामिकैर्द्रव्यैर्बहुशस्त्रपरिच्छदैः ।  
-रथं सम्पादयामास मेघगम्भीरनिःस्वनम् ॥ ८५ ॥
+युक्तं सांग्रामिकैर् द्रव्यैर् बहु-शस्त्र-परिच्छदैः ।  
+रथं सम्पादयामास मेघ-गम्भीर-निःस्वनम् ॥ ८५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2279,8 +2279,8 @@ Daruka, meanwhile, went as he listed to Kesava's side.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णस्यापि रथं राजन् शंखगोक्षीरपाण्डुरैः।  
-चित्रकाञ्चनसंनाहैः सदश्वैर्वेगवत्तरैः ॥ ८७ ॥
+कर्णस्यापि रथं राजन् शंख-गोक्षीर-पाण्डुरैः।  
+चित्र-काञ्चन-संनाहैः सदश्वैर् वेगवत्तरैः ॥ ८७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2305,8 +2305,8 @@ Daruka, meanwhile, went as he listed to Kesava's side.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हेमकक्ष्याध्वजोपेतं क्लृप्तयन्त्रपताकिनम् ।  
-अग्र्यं रथं सुयन्तारं बहुशस्त्रपरिच्छदम् ॥ ८८ ॥
+हेम-कक्ष्याध्वजोपेतं क्लृप्त-यन्त्र-पताकिनम् ।  
+अग्र्यं रथं सुयन्तारं बहु-शस्त्र-परिच्छदम् ॥ ८८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -171,7 +171,7 @@ And Nakula, Sahadeva, and the valiant king Yudhishthira also, and all the rest o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्युद्ययुस्तावकाश्च समेतांस्तान् महारथान् ॥ ७ ॥  
+प्रत्युद्ययुस्तावकाश् च समेतांस्तान् महारथान् ॥ ७ ॥  
 यथाशक्ति यथोत्साहं तन्मे निगदतः शृणु।
 </details>
 
@@ -265,7 +265,7 @@ Kritavarman, O king, resisted Dhrishtadyumna who had reached the presence of Bhi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनं सुसंक्रुद्धं गाङ्गेयस्य वधैषिणम् ॥ १० ॥  
-त्वरमाणो महाराज सौमदत्तिर्न्यवारयत् ।
+त्वरमाणो महाराज सौमदत्तिर् न्यवारयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,7 +569,7 @@ And that great bowman, viz., Dussasana, in that battle, resisted Arjuna who was 
 एषोऽर्जुनो रणे भीष्मं प्रयाति कुरुनन्दनः ॥ २१ ॥  
 अभिद्रवत मा भैष्ट भीष्मो हि प्राप्स्यते न वः।  
 अर्जुनं समरे योद्‌धुं नोत्सहेतापि वासवः ॥ २२ ॥  
-किमु भीष्मो रणे वीरा गतसत्त्वोऽल्पजीवितः।
+किमु भीष्मो रणे वीरा गत-सत्त्वो ऽल्पजीवितः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -802,7 +802,7 @@ And then, O king we beheld a highly wonderful incident, viz., that Partha, havin
 
 उभौ तौ रथिनां श्रेष्ठावुभौ भारत दुर्जयौ ॥ २९ ॥  
 उभौ चन्द्रार्कसदृशौ कान्त्या दीप्त्या च भारत।  
-तथा तौ जातसंरम्भावन्योन्यवधकाङ्‌क्षिणौ ॥ ३० ॥  
+तथा तौ जात-संरम्भावन्योन्यवधकाङ्‌क्षिणौ ॥ ३० ॥  
 (दुःशासनार्जुनौ वीरौ वृत्रेन्द्रसमतेजसौ ।)  
 समीयतुर्महासंख्ये मयशक्रौ यथा पुरा।
 </details>
@@ -958,7 +958,7 @@ Then Dussasana, excited with wrath, pierced Partha with five shafts. And once mo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ललाटस्थैस्तु तैर्बाणैः शुशुभे पाण्डवो रणे।  
-यथा मेरुर्महाराज शृङ्गैरत्यर्थमुच्छ्रितैः ॥ ३५ ॥
+यथा मेरुर्महाराज शृङ्गैर् अत्यर्थम् उच्छ्रितैः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1162,7 +1162,7 @@ Thus afflicted by that mighty warrior, thy son, O king, pierced Partha in that b
 
 पार्थं च निशितैर्बाणैरविध्यत् तनयस्तव।  
 ततः क्रुद्धो रणे पार्थः शरान् संधाय कार्मुके ॥ ४३ ॥  
-प्रेषयामास समरे स्वर्णपुङ्खाञ्छिलाशितान् ।
+प्रेषयामास समरे स्वर्ण-पुङ्खाञ्छिलाशितान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

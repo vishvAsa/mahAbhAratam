@@ -87,7 +87,7 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वृद्धांश्च बालांश्च राक्षसान् स महामुनिः।  
-ददाह वितते यज्ञे शक्तेर्वधमनुस्मरन् ॥ ३ ॥
+ददाह वितते यज्ञे शक्तेर् वधम् अनुस्मरन् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -243,7 +243,7 @@ Then the great Rishi Atri of liberal soul desirous of ending that sacrifice, an 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा पुलस्त्यः पुलहः क्रतुश्चैव महाक्रतुः।  
-तत्राजग्मुरमित्रघ्न रक्षसां जीवितेप्सया ॥ ९ ॥
+तत्राजग्मुर् अमित्रघ्न रक्षसां जीवितेप्सया ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -481,7 +481,7 @@ O Muni, no Rakshasa was capable of devouring Saktri; he himself provided for his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निमित्तभूतस्तत्रासीद् विश्वामित्रः पराशर ।  
+निमित्त-भूतस्तत्रासीद् विश्वामित्रः पराशर ।  
 राजा कल्माषपादश्च दिवमारुह्य मोदते ॥ १७ ॥
 </details>
 

@@ -296,7 +296,7 @@ The land that is beyond Hemakuta is called Harivarsha, South of the Nila range a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिमण्डलस्तयोर्मध्ये मेरुः कनकपर्वतः ।  
+परिमण्डलस्तयोर् मध्ये मेरुः कनकपर्वतः ।  
 आदित्यतरुणाभासो विधूम इव पावकः ॥ १० ॥
 </details>
 
@@ -327,7 +327,7 @@ Effulgent as the morning sun, it is like fire without smoke.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योजनानां सहस्राणि चतुरशीतिरुच्छ्रितः ।  
-अधस्ताच्चतुरशीतिर्योजनानां महीपते ॥ ११ ॥
+अधस्ताच् चतुर्-अशीतिर्योजनानां महीपते ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -393,7 +393,7 @@ It standeth bearing the worlds above, below and transversely.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भद्राश्वः केतुमालश्च जम्बूद्वीपश्च भारत।  
-उत्तराश्चैव कुरवः कृतपुण्यप्रतिश्रयाः ॥ १३ ॥
+उत्तराश्चैव कुरवः कृत-पुण्य-प्रतिश्रयाः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -424,7 +424,7 @@ Besides Meru are situated, O lord, these four islands, viz., Bhadraswa, and Ketu
 
 विहगः सुमुखो यस्तु सुपर्णस्यात्मजः किल।  
 स वै विचिन्तयामास सौवर्णान् वीक्ष्य वायसान् ॥ १४ ॥  
-मेरुरुत्तममध्यानामधमानां च पक्षिणाम् ।  
+मेरुर् उत्तममध्यानामधमानां च पक्षिणाम् ।  
 अविशेषकरो यस्मात् तस्मादेनं त्यजाम्यहम् ॥ १५ ॥
 </details>
 
@@ -483,8 +483,8 @@ The bird Sumukha, the son of Suparna, beholding that all the birds on Meru were 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स पर्वतो महाराज दिव्यपुष्पफलान्वितः।  
-भवनैरावृतः सर्वैर्जाम्बूनदपरिष्कृतैः ॥ १७ ॥
+स पर्वतो महाराज दिव्य-पुष्प-फलान्वितः।  
+भवनैरावृतः सर्वैर् जाम्बूनदपरिष्कृतैः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -508,7 +508,7 @@ The mountain, O king, is endued with celestial fruits and flowers, and it is cov
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र देवगणा राजन् गन्धर्वासुरराक्षसाः।  
+तत्र देवगणा राजन् गन्धर्वासुर् अराक्षसाः।  
 अप्सरोगणसंयुक्ताः शैले क्रीडन्ति सर्वदा ॥ १८ ॥
 </details>
 
@@ -534,7 +534,7 @@ There, on that mountain, O king, the celestials, the Gandharvas, the Asuras, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र ब्रह्मा च रुद्रश्च शक्रश्चापि सुरेश्वरः।  
-समेत्य विविधैर्यज्ञैर्यजन्तेऽनेकदक्षिणैः ॥ १९ ॥
+समेत्य विविधैर् यज्ञैर् यजन्ते ऽनेकदक्षिणैः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -559,7 +559,7 @@ There Brahman, and Rudra, and also Sakra the chief of the celestials, assembled 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तुम्बुरुर्नारदश्चैव विश्वावसुर्हहा हुहूः ।  
-अभिगम्यामरश्रेष्ठांस्तुष्टुवुर्विविधैः स्तवैः ॥ २० ॥
+अभिगम्या-मरश्रेष्ठांस्तुष्टुवुर् विविधैः स्तवैः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -674,7 +674,7 @@ Therefrom a fourth part is enjoyed by the holy Kuvera. Only a sixteenth part of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पार्श्वे तस्योत्तरे दिव्यं सर्वर्तुकुसुमैश्चितम्।  
+पार्श्वे तस्योत्तरे दिव्यं सर्वर्तु-कुसुमैश् चितम्।  
 कर्णिकारवनं रम्यं शिलाजालसमुद्‌गतम् ॥ २४ ॥
 </details>
 
@@ -704,9 +704,9 @@ On the northern side of Meru is a delightful and excellent forest of Karnikaras,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र साक्षात् पशुपतिर्दिव्यैर्भूतैः समावृतः।  
+तत्र साक्षात् पशुपतिर् दिव्यैर् भूतैः समावृतः।  
 उमासहायो भगवान् रमते भूतभावनः ॥ २५ ॥  
-कर्णिकारमयीं मालां बिभ्रत्पादावलम्बिनीम् ।  
+कर्णिकारमयीं मालां बिभ्रत् पादावलम्बिनीम् ।  
 त्रिभिर्नेत्रैः कृतोद्योतस्त्रिभिः सूर्यैरिवोदितैः ॥ २६ ॥
 </details>
 
@@ -871,7 +871,7 @@ On the western side of Meru, O king, is Ketumala. And there also is Jamvukhanda.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णवर्णाश्च नराः स्त्रियश्चाप्सरसोपमाः ।  
+सुवर्णवर्णाश्च नराः स्त्रियश् चाप्सरसोपमाः ।  
 अनामया वीतशोका नित्यं मुदितमानसाः ॥ ३३ ॥
 </details>
 
@@ -903,7 +903,7 @@ The men are all of a golden complexion, and the women are like Apsaras. And all 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जायन्ते मानवास्तत्र निष्टप्तकनकप्रभाः ।  
+जायन्ते मानवास्तत्र निष्टप्तकनक-प्रभाः ।  
 गन्धमादनशृङ्गेषु कुबेरः सह राक्षसैः ॥ ३४ ॥  
 संवृतोऽप्सरसां सङ्घैर्मोदते गुह्यकाधिपः ।
 </details>
@@ -978,7 +978,7 @@ Besides Gandhamadana there are many smaller mountains and hills. The measure of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र हृष्टा नरा राजंस्तेजोयुक्ता महाबलाः।  
-स्त्रियश्चोत्पलवर्णाभाः सर्वाः सुप्रियदर्शनाः ॥ ३६ ॥
+स्त्रियश् चोत्पल-वर्णाभाः सर्वाः सुप्रियदर्शनाः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1302,7 +1302,7 @@ There Nara and Narayana, Brahman, and Manu, and Sthanu as the fifth, are (ever p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र दिव्या त्रिपथगा प्रथमं तु प्रतिष्ठिता।  
-ब्रह्मलोकादपक्रान्ता सप्तधा प्रतिपद्यते ॥ ४७ ॥
+ब्रह्म-लोकाद् अपक्रान्ता सप्तधा प्रतिपद्यते ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

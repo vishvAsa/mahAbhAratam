@@ -54,7 +54,7 @@ _संजय कहते हैं—_ राजन्! सब प्रका
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महागजाविवासाद्य विषाणाग्रैः परस्परम् ।  
-शरैः पूर्णायतोत्सृष्टैरन्योन्यमभिजघ्नतुः ॥ २ ॥
+शरैः पूर्णायतोत्सृष्टैर् अन्योन्यम् अभिजघ्नतुः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -103,7 +103,7 @@ Then Karna, striking Bhimasena with showers of shafts, uttered a loud roar, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं भीमो दशभिर्बाणैः प्रत्यविध्यदजिह्मगैः।  
+तं भीमो दशभिर्बाणैः प्रत्यविध्यद् अजिह्मगैः।  
 पुनर्विव्याध सप्तत्या शराणां नतपर्वणाम् ॥ ४ ॥
 </details>
 
@@ -179,7 +179,7 @@ The son of Pritha then pierced Karna in return with three and sixty arrows, like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽतिविद्धो महाराज पाण्डवेन यशस्विना।  
-सृक्किणी लेलिहन् वीरः क्रोधरक्तान्तलोचनः ॥ ७ ॥
+सृक्किणी लेलिहन् वीरः क्रोध-रक्तान्त-लोचनः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -223,7 +223,7 @@ Then, O monarch, Karna, sped at Bhimasena, for his destruction, a shaft capable 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स निर्भिद्य रणे पार्थं सूतपुत्रधनुश्च्युतः।  
+स निर्भिद्य रणे पार्थं सूत-पुत्र-धनुश् च्युतः।  
 अगच्छद् दारयन् भूमिं चित्रपुङ्खः शिलीमुखः ॥ ९ ॥
 </details>
 
@@ -248,7 +248,7 @@ That shaft equipped with beautiful feathers sped from the bow of the Suta's son,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो भीमो महाबाहुः क्रोधसंरक्तलोचनः।  
+ततो भीमो महाबाहुः क्रोध-संरक्त-लोचनः।  
 वज्रकल्पां चतुष्किष्कुं गुर्वीं रुक्माङ्गदां गदाम् ॥ १० ॥  
 प्राहिणोत् सूतपुत्राय षडस्रामविचारयन् ।
 </details>
@@ -308,7 +308,7 @@ Then the mighty-armed Bhima, with eyes red in wrath, hurled without a moment's r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो भीमो महाबाहुः क्षुराभ्यां भरतर्षभ ॥ १२ ॥  
-ध्वजमाधिरथेश्छित्त्वा सूतमभ्यहनच्छरैः ।
+ध्वजम् आधिरथेश् छित्त्वा सूतमभ्यहनच्छरैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -390,7 +390,7 @@ Then, O bull of Bharata's race, the mighty-armed Bhima, with a couple of razor-f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विरथं तं नरश्रेष्ठं दृष्ट्वाऽऽधिरथिमाहवे ॥ १५ ॥  
+विरथं तं नरश्रेष्ठं दृष्ट्वाऽऽधिरथिम् आहवे ॥ १५ ॥  
 दुर्योधनस्ततो राजन्नभ्यभाषत दुर्मुखम् ।  
 एष दुर्मुख राधेयो भीमेन विरथीकृतः ॥ १६ ॥  
 तं रथेन नरश्रेष्ठं सम्पादय महारथम्।
@@ -699,7 +699,7 @@ Those blood-drinking shafts of golden wings, endued with great force illuminatin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं प्रत्यविध्यद् राधेयो जाम्बूनदविभूषितैः ॥ २८ ॥  
-चतुर्दशभिरत्युग्रैर्नाराचैरविचारयन् ।
+चतुर्दशभिर् अत्युग्रैर् नाराचैर् अविचारयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -849,7 +849,7 @@ Then Bhima pierced the Suta's son in return with three shafts endued with the im
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स विह्वलो महाराज कर्णो भीमशराहतः ॥ ३३ ॥  
-प्राद्रवज्जवनैरश्वै रणं हित्वा महाभयात्।
+प्राद्रवज् जवनैर् अश्वै रणं हित्वा महाभयात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -885,7 +885,7 @@ And that illustrious warrior then fled, forsaking the battle, borne away by his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनस्तु विस्फार्य चापं हेमपरिष्कृतम् ॥ ३४ ॥  
-आहवेऽतिरथोऽतिष्ठज्ज्वलन्निव हुताशनः ॥ ३५ ॥
+आहवे ऽतिरथोऽतिष्ठज्ज्वलन्निव हुताशनः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

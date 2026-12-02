@@ -154,7 +154,7 @@ Dwaipayana said of thee that thou art Vasudeva of the Vasus, the establisher of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पूर्वे प्रजानिसर्गे च दक्षमाहुः प्रजापतिम्।  
-स्रष्टारं सर्वलोकानामङ्गिस्त्वां तथाब्रवीत् ॥ ६ ॥
+स्रष्टारं सर्व-लोकानाम् अङ्गिस्त्वां तथाब्रवीत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -185,7 +185,7 @@ In days of old on the occasion of procreating creatures, the sages spoke of thee
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अव्यक्तं ते शरीरोत्थं व्यक्तं ते मनसि स्थितम्।  
-देवास्त्वत्सम्भवाश्चैव देवलस्त्वसितोऽब्रवीत् ॥ ७ ॥
+देवास्त्वत्-सम्भवाश्चैव देवलस्त्व् असितो ऽब्रवीत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -212,7 +212,7 @@ Devala said of thee that the unmanifest all is thy body, and the manifest is in 
 शिरसा ते दिवं व्याप्तं बाहुभ्यां पृथिवी तथा।  
 जठरं ते त्रयो लोकाः पुरुषोऽसि सनातनः ॥ ८ ॥  
 एवं त्वामभिजानन्ति तपसा भाविता नराः।  
-आत्मदर्शनतृप्तानामृषीणां चासि सत्तमः ॥ ९ ॥
+आत्म-दर्शन-तृप्तानाम् ऋषीणां चासि सत्तमः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -233,8 +233,8 @@ Devala said of thee that the unmanifest all is thy body, and the manifest is in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजर्षीणामुदाराणामाहवेष्वनिवर्तिनाम् ।  
-सर्वधर्मप्रधानानां त्वं गतिर्मधुसूदन ॥ १० ॥
+राजर्षीणामुदाराणामाहवेष्व् अनिवर्तिनाम् ।  
+सर्व-धर्म-प्रधानानां त्वं गतिर्मधुसूदन ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -115,7 +115,7 @@ Dhritarashtra said, "When the generalissimo Sweta, O son, was slain in battle by
 
 सर्वं बलं परित्यज्य दुर्गं संश्रित्य तिष्ठति ॥ ५ ॥  
 पाण्डवानां प्रतापेन दुर्गं देशं निवेश्य च।  
-सपत्नान् सततं बाधन्नार्यवृत्तिमनुष्ठितः ॥ ६ ॥
+सपत्नान् सततं बाधन्न् आर्य-वृत्तिम् अनुष्ठितः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -346,7 +346,7 @@ Indeed, it is from Arjuna that my fears arise, and those fears, O Sanjaya, canno
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐन्द्रिमिन्द्रानुजसमं महेन्द्रसदृशं बले ।  
+ऐन्द्रिमिन्द्रानुज-समं महेन्द्रसदृशं बले ।  
 अमोघक्रोधसंकल्पं दृष्ट्‌वा वः किमभून्मनः ॥ १६ ॥
 </details>
 
@@ -371,9 +371,9 @@ The son of Indra, and in battle equal unto Upendra the younger brother of Indra,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैव वेदविच्छूरो ज्वलनार्कसमद्युतिः ।  
-इन्द्रास्त्रविदमेयात्मा प्रपतन् समितिंजयः ॥ १७ ॥  
-वज्रसंस्पर्शरूपाणामस्त्राणां च प्रयोजकः ।  
+तथैव वेदविच्छूरो ज्वलनार्कसमद्-युतिः ।  
+इन्द्रास्त्र-विदमेयात्मा प्रपतन् समितिंजयः ॥ १७ ॥  
+वज्र-संस्पर्श-रूपाणाम् अस्त्राणां च प्रयोजकः ।  
 स खड्‌गाक्षेपहस्तस्तु घोषं चक्रे महारथः ॥ १८ ॥
 </details>
 
@@ -495,7 +495,7 @@ Sanjaya said, "Hear, O king, quietly about thy transgressions. It behoveth thee 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु राजन् स्थिरो भूत्वा तवापनयनो महान्।  
-न च दुर्योधने दोषमिममाधातुमर्हसि ॥ २२ ॥
+न च दुर्योधने दोषम् इमम् आधातुम् अर्हसि ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -699,7 +699,7 @@ And beholding him advancing like an infuriate elephant, seven mighty car-warrior
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नानाधातुविचित्राणि कार्मुकाणि महात्मनाम् ।  
-विस्फारितान्यदृश्यन्त तोयदेष्विव विद्युतः ॥ ३२ ॥
+विस्फारिताण्य् अदृश्यन्त तोयदेष्विव विद्युतः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -788,7 +788,7 @@ And beholding that mighty car-warrior and great bowman thus rushing, the Pandava
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमुद्यन्तमुदीक्ष्याथ महेष्वासं महाबलम् ।  
+तम् उद्यन्तमुदीक्ष्याथ महेष्वासं महाबलम् ।  
 संत्रस्ता पाण्डवी सेना वातवेगहतेव नौः ॥ ३६ ॥
 </details>
 
@@ -993,7 +993,7 @@ And soon abandoning in that battle, Pandu's son (Arjuna) capable of drawing the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्निनेव प्रदग्धानि वनानि शिशिरात्यये ॥ ४४ ॥  
-शरदग्धान्यदृश्यन्त सैन्यानि द्रुपदस्य ह।
+शर-दग्धान्य् अदृश्यन्त सैन्यानि द्रुपदस्य ह।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1125,7 +1125,7 @@ And Bhishma stood in that battle like a blazing fire without smoke, or like the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो भीष्मः शान्तनवो नित्यं मण्डलकार्मुकः।  
-मुमोच बाणान् दीप्ताग्रानहीनाशीविषानिव ॥ ५० ॥
+मुमोच बाणान् दीप्ताग्रानहीनाशी-विषान् इव ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1145,7 +1145,7 @@ And Bhishma stood in that battle like a blazing fire without smoke, or like the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरैरेकायनीकुर्वन् दिशः सर्वा यतव्रतः।  
-जघान पाण्डवरथानादिश्यादिश्य भारत ॥ ५१ ॥
+जघान पाण्डव-रथान् आदिश्यादिश्य भारत ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

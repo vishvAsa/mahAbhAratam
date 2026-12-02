@@ -24,7 +24,7 @@ title_full = "041 विपुलका देवराज इन्द्रस
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कदाचित् देवेन्द्रो दिव्यरूपवपुर्धरः।  
-इदमन्तरमित्येवमभ्यगात् तमथाश्रमम् ॥ १ ॥
+इदमन्तरमित्य्-एवमभ्यगात् तमथाश्रमम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -116,7 +116,7 @@ He saw the body of Vipula staying in a sitting posture, immovable as a stake, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रुचिं च रुचिरापाङ्गीं पीनश्रोणिपयोधराम्।  
-पद्मपत्रविशालाक्षीं सम्पूर्णेन्दुनिभाननाम् ॥ ४ ॥
+पद्म-पत्र-विशालाक्षीं सम्पूर्णेन्दु-निभाननाम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ Her senses restrained by Vipula, she was unable to utter a word in reply.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न शशाक च सा राजन् प्रत्युत्थातुमनिन्दिता।  
+न शशाक च सा राजन् प्रत्युत्थातुम् अनिन्दिता।  
 वक्तुं च नाशकद् राजन्‌ विष्टब्धा विपुलेन सा ॥ १० ॥
 </details>
 
@@ -379,7 +379,7 @@ Vipula, however restrained the words that she intended to utter. The words, ther
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वक्त्राच्छशाङ्कसदृशाद् वाणी संस्कारभूषणा ।  
+वक्त्राच् छशाङ्कसदृशाद् वाणी संस्कारभूषणा ।  
 व्रीडिता सा तु तद्वाक्यमुक्त्वा परवशा तदा ॥ १५ ॥
 </details>
 
@@ -566,7 +566,7 @@ O Sakra,--does it not still dwell in thy remembrance,--that Gautama had cursed t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जाने त्वां बालिशमतिमकृतात्मानमस्थिरम् ।  
+जाने त्वां बालिशम् अतिमकृतात्मानमस्थिरम् ।  
 ममेयं रक्ष्यते मूढ गच्छ पाप यथागतम् ॥ २२ ॥
 </details>
 
@@ -711,7 +711,7 @@ The Brahmanas should be regarded by thee. See that thou dost not, with thy sons 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत् श्रुत्वा वचनं शक्रो विपुलस्य महात्मनः।  
-अकिंचिदुक्त्वा व्रीडार्तस्तत्रैवान्तरधीयत ॥ २७ ॥
+अकिंचिदुक्त्वा व्रीडार्तस् तत्रैवान्तरधीयत ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

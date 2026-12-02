@@ -61,7 +61,7 @@ _ब्राह्मण बोले—_ नरेश्वर! अब आप 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा तु वचनं तेषां ब्राह्मणानां युधिष्ठिरः।  
-गिरीशस्य यथान्यायमुपहारमुपाहरत् ॥ २ ॥
+गिरीशस्य यथा-न्यायमुपहारमुपाहरत् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -112,7 +112,7 @@ Gratifying the (sacrificial) fire with (libations of) sanctified butter accordin
 
 स गृहीत्वा सुमनसो मन्त्रपूता जनाधिप।  
 मोदकैः पायसेनाथ मांसैश्चोपाहरद् बलिम् ॥ ४ ॥  
-सुमनोभिश्च चित्राभिर्लाजैरुच्चावचैरपि ।
+सुमनोभिश्च चित्राभिर्लाजैर् उच्चा-वचैर् अपि ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -300,7 +300,7 @@ Having performed the worship of Rudra and of all the Ganas, the king, placing Vy
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पूजयित्वा धनाध्यक्षं प्रणिपत्याभिवाद्य च ॥ ११ ॥  
-सुमनोभिर्विचित्राभिरपूपैः कृसरेण च ।  
+सुमनोभिर्विचित्राभिर् अपूपैः कृसरेण च ।  
 शङ्खादींश्च निधीन् सर्वान् निधिपालांश्च सर्वशः ॥ १२ ॥  
 अर्चयित्वा द्विजाग्र्यान् स स्वस्ति वाच्य च वीर्यवान्।  
 तेषां पुण्याहघोषेण तेजसा समवस्थितः ॥ १३ ॥  
@@ -385,7 +385,7 @@ Then numerous vessels of diverse and delightful forms, and Bhringaras and Kataha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उद्धारयामास तदा धर्मराजो युधिष्ठिरः।  
-तेषां रक्षणमप्यासीन्महान् करपुटस्तथा ॥ १६ ॥
+तेषां रक्षणम् अप्य् आसीन् महान् करपुटस्तथा ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -409,7 +409,7 @@ The wealth thus dug out was placed in large 'Karaputas' for protection. A portio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नद्धं च भाजनं राजंस्तुलार्धमभवन्नृप।  
+नद्धं च भाजनं राजंस् तुलार्धम् अभवन् नृप।  
 वाहनं पाण्डुपुत्रस्य तत्रासीत् तु विशाम्पते ॥ १७ ॥
 </details>
 
@@ -440,7 +440,7 @@ The wealth thus dug out was placed in large 'Karaputas' for protection. A portio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-षष्टिरुष्ट्रसहस्राणि शतानि द्विगुणा हयाः।  
+षष्टिर् उष्ट्र-सहस्राणि शतानि द्विगुणा हयाः।  
 वारणाश्च महाराज सहस्रशतसम्मिताः ॥ १८ ॥  
 शकटानि रथाश्चैव तावदेव करेणवः।  
 खराणां पुरुषाणां च परिसंख्या न विद्यते ॥ १९ ॥

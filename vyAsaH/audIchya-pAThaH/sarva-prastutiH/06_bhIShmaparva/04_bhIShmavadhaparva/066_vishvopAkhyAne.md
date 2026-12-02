@@ -125,7 +125,7 @@ Then the gods, Rishis, and Gandharvas, filled with great wonder and curiosity al
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्तु भगवान् प्रत्युवाच पितामहः।  
-देवब्रह्मर्षिगन्धर्वान् सर्वान् मधुरया गिरा ॥ ५ ॥
+देव-ब्रह्मर्षिगन्धर्वान् सर्वान् मधुरया गिरा ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -340,7 +340,7 @@ He, from whose Self, I, Brahman, the Lord of the whole Universe, have sprung tha
 
 एतत् परमकं गुह्यमेतत् परमकं पदम्।  
 एतत् परमकं ब्रह्म एतत् परमकं यशः ॥ १५ ॥  
-एतदक्षरमव्यक्तमेतद् वै शाश्वतं महः।
+एतद् अक्षरमव्यक्तम् एतद् वै शाश्वतं महः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,7 +406,7 @@ He it is who hath been sung as Purusha, though none can comprehend him. The divi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मात् सेन्द्रैः सुरैः सर्वैर्लोकैश्चामितविक्रमः।  
+तस्मात् सेन्द्रैः सुरैः सर्वैर् लोकैश् चामित-विक्रमः।  
 नावज्ञेयो वासुदेवो मानुषोऽयमिति प्रभुः ॥ १८ ॥
 </details>
 
@@ -713,7 +713,7 @@ Having learnt all this and heard of the illustrious Vasudeva as the Eternal Lord
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य चैवात्मजो ब्रह्मा सर्वस्य जगतः पिता।  
-कथं न वासुदेवोऽयमर्च्यश्चेज्यश्च मानवैः ॥ २९ ॥
+कथं न वासुदेवो ऽयमर्च्यश्चेज्यश् च मानवैः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -814,8 +814,8 @@ It is for this that thou hatest Govinda and Dhananjaya the son of Pandu, for who
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो धारयति लोकांस्त्रींश्चराचरगुरुः प्रभुः।  
-योद्धा जयश्च जेता च सर्वप्रकृतिरीश्वरः ॥ ३४ ॥
+यो धारयति लोकांस्त्रींश्चराचर-गुरुः प्रभुः।  
+योद्धा जयश्च जेता च सर्व-प्रकृतिरीश्वरः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1003,7 +1003,7 @@ He it is who, towards the close of the Dwapara Yuga and the beginning of the Kal
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स एष सर्वं सुरमर्त्यलोकं  
-समुद्रकक्ष्यान्तरितां पुरीं च ।  
+समुद्र-कक्ष्यान्तरितां पुरीं च ।  
 युगे युगे मानुषं चैव वासं  
 पुनः पुनः सृजते वासुदेवः ॥ ४१ ॥
 </details>

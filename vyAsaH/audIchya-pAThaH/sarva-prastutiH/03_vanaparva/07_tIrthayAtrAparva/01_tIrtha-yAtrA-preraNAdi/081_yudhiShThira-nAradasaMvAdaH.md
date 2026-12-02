@@ -249,7 +249,7 @@ At this, the royal son of Dharma bowing with his brothers unto Narada, who was t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि त्वहमनुग्राह्यो भ्रातृभिः सहितोऽनघ।  
-संदेहं मे मुनिश्रेष्ठ तत्त्वतश्छेत्तुमर्हसि ॥ १० ॥
+संदेहं मे मुनिश्रेष्ठ तत्त्वतश्छेत्तुम् अर्हसि ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -378,7 +378,7 @@ Once, O blessed one, that foremost of virtuous men, Bhishma, while in the observ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कस्यचित् त्वथ कालस्य जपन्नेव महायशाः।  
-ददर्शाद्भुतसंकाशं पुलस्त्यमृषिसत्तमम् ॥ १६ ॥
+ददर्शाद्भुत-संकाशं पुलस्त्यम् ऋषि-सत्तमम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -545,7 +545,7 @@ And saying this, that foremost of virtuous men, Bhishma, restraining speeches st
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्वा नियमेनाथ स्वाध्यायाम्नायकर्शितम्।  
+तं दृष्ट्वा नियमेनाथ स्वाध्यायाम्नाय-कर्शितम्।  
 भीष्मं कुरुकुलश्रेष्ठं मुनिः प्रीतमनाभवत् ॥ २२ ॥
 </details>
 

@@ -150,7 +150,7 @@ All the flowers (there) are fragrant, and the fruits of excellent taste. Some of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वा मणिमयी भूमिः सूक्ष्मकाञ्चनवालुका।  
-सर्वर्तुसुखसंस्पर्शा निष्पङ्का च जनाधिप।  
+सर्वर्तु-सुख-संस्पर्शा निष्पङ्का च जनाधिप।  
 पुष्करिण्यः शुभास्तत्र सुखस्पर्शा मनोरमाः ॥ ६ ॥
 </details>
 
@@ -172,7 +172,7 @@ All the flowers (there) are fragrant, and the fruits of excellent taste. Some of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवलोकच्युताः सर्वे जायन्ते तत्र मानवाः।  
-शुक्लाभिजनसम्पन्नाः सर्वे सुप्रियदर्शनाः ॥ ७ ॥
+शुक्लाभिजन-सम्पन्नाः सर्वे सुप्रियदर्शनाः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -201,8 +201,8 @@ There are again some other trees, O king, that are called milk-yielding.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मिथुनानि च जायन्ते स्त्रियश्चाप्सरसोपमाः।  
-तेषां ते क्षीरिणां क्षीरं पिबन्त्यमृतसंनिभम् ॥ ८ ॥
+मिथुनानि च जायन्ते स्त्रियश् चाप्सरसोपमाः।  
+तेषां ते क्षीरिणां क्षीरं पिबन्त्य–मृत-संनिभम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -436,8 +436,8 @@ This Kalamra, O king, is always graced with fruits and flowers. That tree again 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चन्द्रप्रभाश्चन्द्रवर्णाः पूर्णचन्द्रनिभाननाः ।  
-चन्द्रशीतलगात्र्यश्च नृत्यगीतविशारदाः ॥ १७ ॥
+चन्द्र-प्रभाश् चन्द्र-वर्णाः पूर्ण-चन्द्र-निभाननाः ।  
+चन्द्रशीतल-गात्र्यश् च नृत्यगीतविशारदाः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

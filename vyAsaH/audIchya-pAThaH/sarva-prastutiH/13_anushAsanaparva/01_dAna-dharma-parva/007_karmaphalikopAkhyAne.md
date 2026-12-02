@@ -221,8 +221,8 @@ This is called Panchadakshin Sacrifice, (the sacrifice with five gifts). He who 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो दद्यादपरिक्लिष्टमन्नमध्वनि वर्तते ।  
-श्रान्तायादृष्टपूर्वाय तस्य पुण्यफलं महत् ॥ ७ ॥
+यो दद्यादपरिक्लिष्टम् अन्नम् अध्वनि वर्तते ।  
+श्रान्तायाद् ऋष्ट-पूर्वाय तस्य पुण्यफलं महत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -426,7 +426,7 @@ The man who renounces the enjoyment of all delicacies, attains to prosperity, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रूपमैश्वर्यमारोग्यमहिंसाफलमश्नुते ।  
+रूपम् ऐश्वर्यम् आरोग्यम् अहिंसाफलम् अश्नुते ।  
 फलमूलाशिनो राज्यं स्वर्गः पर्णाशिनां भवेत् ॥ १५ ॥
 </details>
 
@@ -765,7 +765,7 @@ Virtue is honoured by him who honours these three. The acts of those that despis
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मस्यैतद् वचःश्रुत्वा विस्मिताः कुरुपुङ्गवाः।  
-आसन् प्रहृष्टमनसः प्रीतिमन्तोऽभवंस्तदा ॥ २७ ॥
+आसन् प्रहृष्टमनसः प्रीतिमन्तो ऽभवंस्तदा ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

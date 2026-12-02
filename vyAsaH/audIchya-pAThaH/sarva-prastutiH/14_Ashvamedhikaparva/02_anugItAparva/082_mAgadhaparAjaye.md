@@ -134,7 +134,7 @@ Coming out of his city, Meghasandhi, mounted on his car and equipt with bow and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आसाद्य च महातेजा मेघसन्धिर्धनंजयम्।  
+आसाद्य च महातेजा मेघसन्धिर्धनं-जयम्।  
 बालभावान्महाराज प्रोवाचेदं न कौशलात् ॥ ५ ॥
 </details>
 
@@ -579,7 +579,7 @@ The ape-bannered hero then, comforting his cheerless foe who had been observant 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युधिष्ठिरस्य संदेशो न हन्तव्या नृपा इति।  
-तेन जीवसि राजंस्त्वमपराद्धोऽपि मे रणे ॥ २४ ॥
+तेन जीवसि राजंस्त्वमपराद्धो ऽपि मे रणे ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -604,7 +604,7 @@ The command I received from Yudhishthira was that kings who oppose me should not
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति मत्वा तदात्मानं प्रत्यादिष्टं स्म मागधः।  
-तथ्यमित्यभिगम्यैनं प्राञ्जलिः प्रत्यपूजयत् ॥ २५ ॥
+तथ्यमित्य् अभिगम्यैनं प्राञ्जलिः प्रत्यपूजयत् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -737,7 +737,7 @@ The sacrificial horse then, equipt with beautiful manes, proceeded at his will a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र तत्र च भूरीणि म्लेच्छसैन्यान्यनेकशः।  
+तत्र तत्र च भूरीणि म्लेच्छ-सैन्यान्य् अनेकशः।  
 विजिग्ये धनुषा राजन् गाण्डीवेन धनंजयः ॥ ३० ॥
 </details>
 

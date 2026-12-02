@@ -94,7 +94,7 @@ The learned say that that Prakriti, which is fraught with the attributes of Crea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न त्वेव बुध्यतेऽव्यक्तं सगुणं तात निर्गुणम्।  
-कदाचित् त्वेव खल्वेतदाहुरप्रतिबुद्धकम् ॥ ४ ॥
+कदाचित् त्वेव खल्वेतद् आहुरप्रतिबुद्धकम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -121,7 +121,7 @@ The learned say that that Prakriti, which is fraught with the attributes of Crea
 
 बुध्यते यदि वाव्यक्तमेतद् वै पञ्चविंशकम्।  
 बुध्यमानो भवत्येव सङ्गात्मक इति श्रुतिः।  
-अनेनाप्रतिबुद्धेति वदन्त्यव्यक्तमच्युतम् ॥ ५ ॥
+अनेनाप्रतिबुद्धेति वदन्त्य्-अव्यक्तम् अच्युतम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -204,8 +204,8 @@ Of Consciousness and Mahat, Mahat, O king, is Vidya.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केवलं पञ्चविंशं च चतुर्विंशं न पश्यति।  
-बुध्यमानो यदाऽऽत्मानमन्योऽहमिति मन्यते ॥ ९ ॥  
-तदा प्रकृतिमानेष भवत्यव्यक्तलोचनः ।
+बुध्यमानो यदाऽऽत्मानम् अन्योऽहम् इति मन्यते ॥ ९ ॥  
+तदा प्रकृतिमानेष भवत्य-व्यक्त-लोचनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -278,7 +278,7 @@ Alas, by her was I so long subdued without having been able to know it.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्गुणः प्रकृतिं वेद गुणयुक्तामचेतनाम्।  
-ततः केवलधर्मासौ भवत्यव्यक्तदर्शनात् ॥ १२ ॥
+ततः केवलधर्मासौ भवत्य-व्यक्त-दर्शनात् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -302,8 +302,8 @@ Various are the forms--high, middling, and low, that Prakriti assume. Oh, how sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केवलेन समागम्य विमुक्तोऽऽत्मानमाप्नुयात् ।  
-एतत् तु तत्त्वमित्याहुर्निस्तत्त्वमजरामरम् ॥ १३ ॥
+केवलेन समागम्य विमुक्तोऽऽत्मानम् आप्नुयात् ।  
+एतत् तु तत्त्वम् इत्याहुर् निस्तत्त्वम् अजरामरम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -322,7 +322,7 @@ Various are the forms--high, middling, and low, that Prakriti assume. Oh, how sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्त्वसंश्रयणादेतत् तत्त्ववन्न च मानद।  
+तत्त्व-संश्रयणाद् एतत् तत्त्ववन्न च मानद।  
 पञ्चविंशति तत्त्वानि प्रवदन्ति मनीषिणः ॥ १४ ॥
 </details>
 
@@ -398,8 +398,8 @@ In consequence only of my ignorance I repair to her companionship.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-षड्‌विंशेन प्रबुद्धेन बुध्यमानोऽप्यबुद्धिमान् ।  
-एतन्नानात्वमित्युक्तं सांख्यश्रुतिनिदर्शनात् ॥ १७ ॥
+षड्‌विंशेन प्रबुद्धेन बुध्यमानोऽप्य-बुद्धिमान् ।  
+एतन्-नानात्वमित्य् उक्तं सांख्य-श्रुति-निदर्शनात् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -449,7 +449,7 @@ Casting off that sense of meum which I always have with respect to her and whose
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बुध्यमानोऽप्रबुद्धेन समतां याति मैथिल।  
+बुध्यमानो ऽप्रबुद्धेन समतां याति मैथिल।  
 सङ्गधर्मा भवत्येष निःसङ्गात्मा नराधिप ॥ १९ ॥
 </details>
 
@@ -469,7 +469,7 @@ Casting off that sense of meum which I always have with respect to her and whose
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निःसङ्गात्मानमासाद्य षड्विंशकमजं विभुम् ।  
+निःसङ्गात्मानम् आसाद्य षड्विंशकमजं विभुम् ।  
 विभुस्त्यजति चाव्यक्तं यदा त्वेतद् विबुद्ध्यते ॥ २० ॥  
 चतुर्विंशमसारं च षड्‌विंशस्य प्रबोधनात्।
 </details>
@@ -533,7 +533,7 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मशकोदुम्बरे यद्वदन्यत्वं तद्वदेतयोः ।  
-मत्स्योदके यथा तद्वदन्यत्वमुपलभ्यते ॥ २३ ॥
+मत्स्योदके यथा तद्वद् अन्यत्वम् उपलभ्यते ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -553,7 +553,7 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेवावगन्तव्यं नानात्वैकत्वमेतयोः ।  
-एतद्धि मोक्ष इत्युक्तमव्यक्तज्ञानसंहितम् ॥ २४ ॥
+एतद्धि मोक्ष इत्य् उक्तम् अव्यक्त-ज्ञान-संहितम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -572,8 +572,8 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चविंशतिकस्यास्य योऽयं देहेषु वर्तते।  
-एष मोक्षयितव्येति प्राहुरव्यक्तगोचरात् ॥ २५ ॥
+पञ्च-विंशतिकस्यास्य योऽयं देहेषु वर्तते।  
+एष मोक्षयितव्येति प्राहुर् अव्यक्त–गोचरात् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -690,7 +690,7 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केवलात्मा तथा चैव केवलेन समेत्य वै।  
-स्वतन्त्रश्च स्वतन्त्रेण स्वतन्त्रत्वमवाप्नुते ॥ ३० ॥
+स्वतन्त्रश्च स्वतन्त्रेण स्व-तन्त्रत्वमवाप्नुते ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -765,7 +765,7 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 न देयमेतच्च तथानृतात्मने  
 शठाय क्लीबाय न जिह्मबुद्धये।  
-न पण्डितज्ञानपरोपतापिने  
+न पण्डित-ज्ञान–परोपतापिने  
 देयं तु देयं च निबोध यादृशे ॥ ३३ ॥
 </details>
 
@@ -822,7 +822,7 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 एतैर्गुणैर्हीनतमे न देय-  
 मेतत् परं ब्रह्म विशुद्धमाहुः।  
 न श्रेयसा योक्ष्यति तादृशे कृतं  
-धर्मप्रवक्तारमपात्रदानात् ॥ ३६ ॥
+धर्म-प्रवक्तारम् अपात्र-दानात् ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -845,7 +845,7 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 पृथ्वीमिमां यद्यपि रत्नपूर्णां  
 दद्यान्न देयं त्विदमव्रताय ।  
-जितेन्द्रियायैतदसंशयं ते  
+जितेन्द्रियायैतद-संशयं ते  
 भवेत् प्रदेयं परमं नरेन्द्र ॥ ३७ ॥
 </details>
 
@@ -870,7 +870,7 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 कराल मा ते भयमस्तु किञ्चि-  
 देतच्छ्रुतं ब्रह्म परं त्वयाद्य।  
 यथावदुक्तं परमं पवित्रं  
-विशोकमत्यन्तमनादिमध्यम् ॥ ३८ ॥  
+विशोकम् अत्यन्तमनादि-मध्यम् ॥ ३८ ॥  
 अगाधजन्मामरणं च राजन्  
 निरामयं वीतभयं शिवं च।  
 समीक्ष्य मोहं त्यज वाद्य सर्व-  
@@ -1019,7 +1019,7 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हिरण्यगर्भादृषिणा वसिष्ठेन महात्मना ।  
-वसिष्ठादृषिशार्दूलान्नारदोऽवाप्तवानिदम् ॥ ४५ ॥  
+वसिष्ठादृषि-शार्दूलान्नारदो ऽवाप्तवान् इदम् ॥ ४५ ॥  
 नारदाद् विदितं मह्यमेतद् ब्रह्म सनातनम्।  
 मा शुचः कौरवेन्द्र त्वं श्रुत्वैतत् परमं पदम् ॥ ४६ ॥
 </details>
@@ -1130,7 +1130,7 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्मादगाधादव्यक्तादुत्तीर्णस्त्वं सनातनात् ।  
+यस्माद् अगाधाद् अव्यक्तादुत्तीर्णस्त्वं सनातनात् ।  
 तस्मात् त्वं विरजाश्चैव वितमस्कश्च पार्थिव ॥ ५१ ॥
 </details>
 

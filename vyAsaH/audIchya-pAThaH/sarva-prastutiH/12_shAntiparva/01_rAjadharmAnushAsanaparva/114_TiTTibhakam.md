@@ -177,7 +177,7 @@ An intelligent man should disregard an abusive language who resembles, after all
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपेक्षितव्यो यत्नेन तादृशः पुरुषाधमः।  
-यद् यद् ब्रूयादल्पमतिस्तत्तदस्य सहेद्‌बुधः ॥ ७ ॥
+यद् यद् ब्रूयादल्पमतिस्तत्-तदस्य सहेद्‌बुधः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -446,9 +446,9 @@ That wicked-souled wretch who proclaims the faults of a high-souled person, real
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनुष्यशालावृकमप्रशान्तं  
+मनुष्य–शाला-वृकम् अप्रशान्तं  
 जनापवादे सततं निविष्टम् ।  
-मातङ्गमुन्मत्तमिवोन्नदन्तं  
+मातङ्गम् उन्मत्तम् इवोन्नदन्तं  
 त्यजेत तं श्वानमिवातिरौद्रम् ॥ १७ ॥
 </details>
 
@@ -504,7 +504,7 @@ Fie on that sinful wretch who has betaken himself to the path of the foolish and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्युच्यमानस्त्वभिभूय एभि-  
+प्रत्युच्यमानस्त्व् अभिभूय एभि-  
 र्निशाम्य मा भूस्त्वमथार्तरूपः ।  
 उच्चस्य नीचेन हि सम्प्रयोगं  
 विगर्हयन्ति स्थिरबुद्धयो ये ॥ १९ ॥

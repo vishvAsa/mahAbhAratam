@@ -118,9 +118,9 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रिःसप्तकृत्वः पृथिवीं कृत्वा निःक्षत्रियां पुरा।  
-जामदग्न्यस्तपस्तेपे महेन्द्रे पर्वतोत्तमे ॥ ४ ॥  
+जामदग्न्यस्तपस्-तेपे महेन्द्रे पर्वतोत्तमे ॥ ४ ॥  
 तदा निःक्षत्रिये लोके भार्गवेण कृते सति।  
-ब्राह्मणान् क्षत्रिया राजन् सुतार्थिन्योऽभिचक्रमुः ॥ ५ ॥
+ब्राह्मणान् क्षत्रिया राजन् सुतार्थिन्यो ऽभिचक्रमुः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -176,7 +176,7 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 कुमारांश्च कुमारीश्च पुनः क्षत्राभिवृद्धये।  
 एवं तद् ब्राह्मणैः क्षत्रं क्षत्रियासु तपस्विभिः ॥ ८ ॥  
 जातं वृद्धं च धर्मेण सुदीर्घेणायुषान्वितम्।  
-चत्वारोऽपि ततो वर्णा बभूवुर्ब्राह्मणोत्तराः ॥ ९ ॥
+चत्वारोऽपि ततो वर्णा बभूवुर् ब्राह्मणोत्तराः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -399,7 +399,7 @@ And when the earth began to be again governed virtuously by the Kshatriyas, the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न बाल एव म्रियते तदा कश्चिज्जनाधिप।  
-न च स्त्रियं प्रजानाति कश्चिदप्राप्तयौवनः ॥ १७ ॥
+न च स्त्रियं प्रजानाति कश्चिद् अप्राप्तयौवनः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -527,7 +527,7 @@ And, O king, no Brahmana in those days ever sold the Vedas (i.e., taught for mon
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह।  
-युञ्जते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
+युञ्जते धुरि नो गाश्च कृशाङ्गांश् चाप्य् अजीवयन् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -594,7 +594,7 @@ And they never yoked the cattle themselves. And they fed with care all cattle th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्माणि च नरव्याघ्र धर्मोपेतानि मानवाः।  
-धर्ममेवानुपश्यन्तश्चक्रुर्धर्मपरायणाः ॥ २३ ॥
+धर्ममेवानुपश्यन्तश् चक्रुर् धर्म-परायणाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -613,7 +613,7 @@ And they never yoked the cattle themselves. And they fed with care all cattle th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वकर्मनिरताश्चासन् सर्वे वर्णा नराधिप।  
+स्व-कर्म-निरताश् चासन् सर्वे वर्णा नराधिप।  
 एवं तदा नरव्याघ्र धर्मो न ह्रसते क्वचित् ॥ २४ ॥
 </details>
 
@@ -674,7 +674,7 @@ And, O bull of the Bharata race, both kine and women gave birth to their offspri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं कृतयुगे सम्यग् वर्तमाने तदा नृप।  
-आपूर्यत मही कृत्स्ना प्राणिभिर्बहुभिर्भृशम् ॥ २६ ॥
+आपूर्यत मही कृत्स्ना प्राणिभिर् बहुभिर् भृशम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -797,7 +797,7 @@ And, O king, the Asuras being possessed of great powers, and desirous of soverei
 गोष्वश्वेषु च राजेन्द्र खरोष्ट्रमहिषेषु च।  
 क्रव्यात्सु चैव भूतेषु गजेषु च मृगेषु च ॥ ३० ॥  
 जातैरिह महीपाल जायमानैश्च तैर्मही।  
-न शशाकात्मनाऽऽत्मानमियं धारयितुं धरा ॥ ३१ ॥
+न शशाकात्मनाऽऽत्मानम् इयं धारयितुं धरा ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -830,7 +830,7 @@ Capable of oppressing all foes, they filled the earth having the ocean for its b
 
 अथ जाता महीपालाः केचिद् बहुमदान्विताः।  
 दितेः पुत्रा दनोश्चैव तदा लोक इह च्युताः ॥ ३२ ॥  
-वीर्यवन्तोऽवलिप्तास्ते नानारूपधरा महीम् ।  
+वीर्य-वन्तोऽवलिप्तास् ते नानारूपधरा महीम् ।  
 इमां सागरपर्यन्तां परीयुररिमर्दनाः ॥ ३३ ॥
 </details>
 
@@ -867,7 +867,7 @@ Capable of oppressing all foes, they filled the earth having the ocean for its b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणान् क्षत्रियान् वैश्याञ्छूद्रांश्चैवाप्यपीडयन् ।  
+ब्राह्मणान् क्षत्रियान् वैश्याञ्छूद्रांश्चैवाप्य् अपीडयन् ।  
 अन्यानि चैव सत्त्वानि पीडयामासुरोजसा ॥ ३४ ॥
 </details>
 
@@ -918,7 +918,7 @@ And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्रमस्थान् महर्षींश्च धर्षयन्तस्ततस्ततः ।  
+आश्रमस्थान् महर्षींश्च धर्षयन्तस् ततस् ततः ।  
 अब्रह्मण्या वीर्यमदा मत्ता मदबलेन च ॥ ३६ ॥
 </details>
 
@@ -938,7 +938,7 @@ And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं वीर्यबलोत्सिक्तैर्भूरियत्नैर्महासुरैः ।  
+एवं वीर्य-बलोत्सिक्तैर् भूरि-यत्नैर् महासुरैः ।  
 पीड्यमाना मही राजन् ब्रह्माणमुपचक्रमे ॥ ३७ ॥
 </details>
 
@@ -973,7 +973,7 @@ And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas
 तदा धारयितुं शेकुः संक्रान्तां दानवैर्बलात् ॥ ३८ ॥  
 ततो मही महीपाल भारार्ता भयपीडिता।  
 जगाम शरणं देवं सर्वभूतपितामहम् ॥ ३९ ॥  
-सा संवृतं महाभागैर्देवद्विजमहर्षिभिः ।  
+सा संवृतं महाभागैर्देवद्-विजमहर्षिभिः ।  
 ददर्श देवं ब्रह्माणं लोककर्तारमव्ययम् ॥ ४० ॥
 </details>
 
@@ -1028,7 +1028,7 @@ Terrifying and killing all creatures, they traversed the earth, O king, in bands
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गन्धर्वैरप्सतेभिश्च दैवकर्मसु निष्ठितैः ।  
+गन्धर्वैर् अप्सतेभिश् च दैवकर्मसु निष्ठितैः ।  
 वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 </details>
 
@@ -1110,7 +1110,7 @@ And the Earth, desirous of protection, then represented everything to him, in th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्रष्टा हि जगतः कस्मान्न सम्बुध्येत भारत।  
-ससुरासुरलोकानामशेषेण मनोगतम् ॥ ४४ ॥
+ससुरासुर-लोकानाम् अशेषेण मनोगतम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1174,7 +1174,7 @@ O king, the Lord of the Earth, the Creator of all creatures, also called Isa, Sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदर्थमभिसम्प्राप्ता मत्सकाशं वसुन्धरे ।  
+यद् अर्थम् अभिसम्प्राप्ता मत्सकाशं वसुन्धरे ।  
 तदर्थं संनियोक्ष्यामि सर्वानेव दिवौकसः ॥ ४६ ॥
 </details>
 
@@ -1361,7 +1361,7 @@ And they all having resolved to come down on earth in their respected parts, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यः स चक्रगदापाणिः पीतवासाः शितिप्रभः।  
-पद्मनाभः सुरारिघ्नः पृथुचार्वञ्चितेक्षणः ॥ ५२ ॥
+पद्मनाभः सुरारिघ्नः पृथुचार्व्-अञ्चितेक्षणः ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

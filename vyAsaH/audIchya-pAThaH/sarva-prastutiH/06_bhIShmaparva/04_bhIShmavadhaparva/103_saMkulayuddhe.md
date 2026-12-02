@@ -54,7 +54,7 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गाङ्गेयो रथिनां श्रेष्ठः पाण्डवानामनीकिनीम्।  
-व्यधमन्निशितैर्बाणैः शतशोऽथ सहस्रशः ॥ २ ॥
+व्यधमन्निशितैर् बाणैः शतशोऽथ सहस्रशः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ Thy sire Devavrata began to grind those troops like a herd of bulls grinding (wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृष्टद्युम्नः शिखण्डी च विराटो द्रुपदस्तथा।  
-भीष्ममासाद्य समरे शरैर्जघ्नुर्महारथम् ॥ ४ ॥
+भीष्ममासाद्य समरे शरैर् जघ्नुर् महारथम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -215,7 +215,7 @@ Then Sikhandin pierced the grandsire of the Bharatas (with many shafts). Of unfa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृष्टद्युम्नस्तु समरे क्रोधेनाग्निरिव ज्वलन्।  
-पितामहं त्रिभिर्बाणैर्बाह्वोरुरसि चार्पयत् ॥ ८ ॥
+पितामहं त्रिभिर् बाणैर् बाह्वोरुरसि चार्पयत् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -289,7 +289,7 @@ Deeply pierced (with those shafts) he became covered with blood, and looked beau
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् प्रत्यविध्यद्‌ गाङ्गेयस्त्रिभिस्त्रिभिरजिह्मगैः ।  
+तान् प्रत्यविध्यद्‌ गाङ्गेयस्त्रिभिस्त्रिभिर् अजिह्मगैः ।  
 द्रुपदस्य च भल्लेन धनुश्चिच्छेद मारिष ॥ ११ ॥
 </details>
 
@@ -344,7 +344,7 @@ And he pierced Bhishma's charioteer also with three sharp shafts on the field of
 तथा भीमो महाराज द्रौपद्याः पञ्च चात्मजाः।  
 केकया भ्रातरः पञ्च सात्यकिश्चैव सात्वतः ॥ १३ ॥  
 अभ्यद्रवन्त गाङ्गेयं युधिष्ठिरपुरोगमाः ॥  
-रिरक्षिषन्तः पाञ्चाल्यं धृष्टद्युम्नपुरोगमाः ॥ १४ ॥
+रिरक्षिषन्तः पाञ्चाल्यं धृष्टद्युम्न-पुरोगमाः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -378,7 +378,7 @@ Then the five sons of Draupadi, and the five Kaikeya brothers and Satyaki also o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैव तावकाः सर्वे भीष्मरक्षार्थमुद्यताः।  
+तथैव तावकाः सर्वे भीष्म-रक्षार्थम् उद्यताः।  
 प्रत्युद्ययुः पाण्डुसेनां सहसैन्या नराधिप ॥ १५ ॥
 </details>
 
@@ -399,7 +399,7 @@ Then the five sons of Draupadi, and the five Kaikeya brothers and Satyaki also o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रासीत् सुमहद् युद्धं तव तेषां च संकुलम्।  
-नराश्वरथनागानां यमराष्ट्रविवर्धनम् ॥ १६ ॥
+नराश्वरथनागानां यमराष्ट्र-विवर्धनम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -573,9 +573,9 @@ And then happened there a fierce general engagement between thy army of men and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चर्मभिश्चामरैश्चित्रैः पताकाभिश्च मारिष ।  
-छत्रैः सितैर्हेमदण्डैश्चामरैश्च समन्ततः ॥ २५ ॥  
-विशीर्णैर्विप्रधावन्तो दृश्यन्ते स्म दिशो दश।  
+चर्मभिश् चामरैश् चित्रैः पताकाभिश्च मारिष ।  
+छत्रैः सितैर् हेम-दण्डैश् चामरैश् च समन्ततः ॥ २५ ॥  
+विशीर्णैर् विप्रधावन्तो दृश्यन्ते स्म दिशो दश।  
 नवमेघप्रतीकाशा जलदोपमनिःस्वनाः ॥ २६ ॥
 </details>
 
@@ -832,7 +832,7 @@ And it abounded with cannibals that formed its swans.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पताकाध्वजवृक्षाढ्या मर्त्यकूलापहारिणी ।  
-क्रव्यादहंससंकीर्णा यमराष्ट्रविवर्धनी ॥ ३६ ॥
+क्रव्यादहंस-संकीर्णा यमराष्ट्रविवर्धनी ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -957,7 +957,7 @@ Why, Oh, Dhritarashtra of sinful soul, deluded by avarice, harboured envy for th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं बहुविधा वाचः श्रूयन्ते स्म परस्परम्।  
-पाण्डवस्तवसंयुक्ताः पुत्राणां ते सुदारुणाः ॥ ४१ ॥
+पाण्डवस्तव-संयुक्ताः पुत्राणां ते सुदारुणाः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -984,7 +984,7 @@ Diverse exclamations of this kind were heard there, made by one another, fraught
 ता निशम्य ततो वाचः सर्वयोधैरुदाहृताः।  
 आगस्कृत् सर्वलोकस्य पुत्रो दुर्योधनस्तव ॥ ४२ ॥  
 भीष्मं द्रोणं कृपं चैव शल्यं चोवाच भारत।  
-युध्यध्वमनहंकाराः किं चिरं कुरुथेति च ॥ ४३ ॥
+युध्यध्वम् अनहंकाराः किं चिरं कुरुथेति च ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

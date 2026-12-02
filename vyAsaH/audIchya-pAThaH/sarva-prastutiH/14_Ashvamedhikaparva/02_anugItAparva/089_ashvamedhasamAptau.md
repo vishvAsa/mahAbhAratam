@@ -143,7 +143,7 @@ The Brahmanas then with cool minds, taking up the marrow of that steed, cooked i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिष्टान्यङ्गानि यान्यासंस्तस्याश्वस्य नराधिप ॥ ५ ॥  
+शिष्टान्यङ्गानि यान्यासंस् तस्याश्वस्य नराधिप ॥ ५ ॥  
 तान्यग्नौ जुहुवुर्धीराः समस्ताः षोडशर्त्विजः।
 </details>
 
@@ -347,7 +347,7 @@ The high-souled Yudhishthira of great intelligence staying with his brothers in 
 अश्वमेधे महायज्ञे पृथिवी दक्षिणा स्मृता ॥ ११ ॥  
 अर्जुनेन जिता चेयमृत्विग्भ्यः प्रापिता मया।  
 वनं प्रवेक्ष्ये विप्राग्र्या विभजध्वं महीमिमाम् ॥ १२ ॥  
-चतुर्धा पृथिवीं कृत्वा चातुर्होत्रप्रमाणतः।  
+चतुर्धा पृथिवीं कृत्वा चातुर्होत्र-प्रमाणतः।  
 नाहमादातुमिच्छामि ब्रह्मस्वं द्विजसत्तमाः ॥ १३ ॥  
 इदं नित्यं मनो विप्रा भ्रातॄणां चैव मे सदा।
 </details>
@@ -388,7 +388,7 @@ Hence, I have given away unto the sacrificial priests the Earth conquered by Arj
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तवति तस्मिंस्तु भ्रातरो द्रौपदी च सा ॥ १४ ॥  
-एवमेतदिति प्राहुस्तदभूल्लोमहर्षणम् ।
+एवमेतदिति प्राहुस् तदभूल्लोमहर्षणम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ Having paid that wealth as the price of the Earth, Yudhishthira, cleansed of his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋत्विजस्तमपर्यन्तं सुवर्णनिचयं तथा ॥ २३ ॥  
+ऋत्विजस् तमपर्यन्तं सुवर्णनिचयं तथा ॥ २३ ॥  
 व्यभजन्त द्विजातिभ्यो यथोत्साहं यथासुखम्।
 </details>
 
@@ -840,7 +840,7 @@ Receiving that gift of affection from her father-in-law, Pritha became glad of h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गत्वा त्ववभृथं राजा विपाप्मा भ्रातृभिः सह।  
-सभाज्यमानः शुशुभे महेन्द्रस्त्रिदशैरिव ॥ ३० ॥
+सभाज्यमानः शुशुभे महेन्द्रस् त्रि-दशैर् इव ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1017,7 +1017,7 @@ The Kuru king Yudhishthira, having a full control over his senses, then dismisse
 गोविन्दं च महात्मानं बलदेवं महाबलम्।  
 तथान्यान्‌ वृष्णिवीरांश्च प्रद्युम्नाद्यान् सहस्रशः ॥ ३७ ॥  
 पूजयित्वा महाराज यथाविधि महाद्युतिः।  
-भ्रातृभिः सहितो राजा प्रास्थापयदरिंदमः ॥ ३८ ॥
+भ्रातृभिः सहितो राजा प्रास्थापयद् अरिंदमः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1044,8 +1044,8 @@ The illustrious son of Pandu, that chastiser of foes, then duly worshipped the h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं बभूव यज्ञः स धर्मराजस्य धीमतः।  
-बह्वन्नधनरत्नौघः सुरामैरेयसागरः ॥ ३९ ॥  
-सर्पिःपङ्का ह्रदा यत्र बभूवुश्चान्नपर्वताः।  
+बह्वन्न-धन-रत्नौघः सुरामैरेयसागरः ॥ ३९ ॥  
+सर्पिःपङ्का ह्रदा यत्र बभूवुश् चान्न-पर्वताः।  
 रसालाकर्दमा नद्यो बभूवुर्भरतर्षभ ॥ ४० ॥
 </details>
 
@@ -1077,7 +1077,7 @@ Assisted by his brothers, he then dismissed them for returning to Dwaraka. Even 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भक्ष्यखाण्डवरागाणां क्रियतां भुज्यतां तथा।  
+भक्ष्य-खाण्ड-वरागाणां क्रियतां भुज्यतां तथा।  
 पशूनां बध्यतां चैव नान्तं ददृशिरे जनाः ॥ ४१ ॥
 </details>
 
@@ -1107,7 +1107,7 @@ Of men employed in making and eating the sweetmeats called Khandavaragas, and of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्तप्रमत्तमुदितं सुप्रीतयुवतीजनम् ।  
+मत्त-प्रमत्तमुदितं सुप्रीतयुवतीजनम् ।  
 मृदङ्गशङ्खनादैश्च मनोरममभूत् तदा ॥ ४२ ॥
 </details>
 

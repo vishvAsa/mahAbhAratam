@@ -83,7 +83,7 @@ _ब्राह्मण बोला—_ धर्मात्माओंम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूमिरापस्तथा ज्योतिर्वायुराकाशमेव च ।  
+भूमिरापस्तथा ज्योतिर् वायुर् आकाशम् एव च ।  
 गुणोत्तराणि सर्वाणि तेषां वक्ष्यामि ते गुणान् ॥ ३ ॥
 </details>
 
@@ -304,7 +304,7 @@ And there are present the five elementary substances of which all the mobile and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियैः सृज्यते यद् यत् तत् तद् व्यक्तमिति स्मृतम्।  
-तदव्यक्तमिति ज्ञेयं लिङ्गग्राह्यमतीन्द्रियम् ॥ १२ ॥
+तदव्यक्तमिति ज्ञेयं लिङ्गग्राह्यम् अतीन्द्रियम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -587,7 +587,7 @@ This subjugation of the senses is the highest means of attaining spiritual light
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणां प्रसङ्गेन दोषमार्च्छन्त्यसंशयम् ।  
+इन्द्रियाणां प्रसङ्गेन दोषमार्च्छन्त्य-संशयम् ।  
 संनियम्य तु तान्येव ततः सिद्धिं समाप्नुयात् ॥ २१ ॥
 </details>
 

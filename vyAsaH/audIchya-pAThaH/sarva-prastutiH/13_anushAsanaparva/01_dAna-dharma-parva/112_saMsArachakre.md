@@ -170,9 +170,9 @@ That man who, having perpetrated sinful acts through stupefaction of mind, feels
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा यथा नरः सम्यगधर्ममनुभाषते।  
+यथा यथा नरः सम्यग् अधर्ममनुभाषते।  
 समाहितेन मनसा विमुच्येत तथा तथा।  
-भुजंग इव निर्मोकात् पूर्वमुक्ताज्जरान्वितात् ॥ ७ ॥
+भुजंग इव निर्मोकात् पूर्व-मुक्ताज् जरान्वितात् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -204,7 +204,7 @@ If one having committed a sin, O king, proclaims it in the presence of Brahmanas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दत्त्वा विप्रस्य दानानि विविधानि समाहितः।  
-मनःसमाधिसंयुक्तः सुगतिं प्रतिपद्यते ॥ ८ ॥
+मनः-समाधि-संयुक्तः सुगतिं प्रतिपद्यते ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -342,7 +342,7 @@ King Rantideva, in days of old, proceeded to Heaven by making gifts of food.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न्यायलब्धं प्रदातव्यं द्विजातिभ्योऽन्नमुत्तमम् ।  
+न्यायलब्धं प्रदातव्यं द्विजातिभ्यो ऽन्नमुत्तमम् ।  
 स्वाध्यायं समुपेतेभ्यः प्रहृष्टेनान्तरात्मना ॥ १३ ॥
 </details>
 
@@ -592,7 +592,7 @@ That Sudra who, earning food by hard labour and at the risk of life itself, make
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-औरसेन बलेनान्नमर्जयित्वाविहिंसकः ।  
+औरसेन बलेनान्नमर्जयित्वा-विहिंसकः ।  
 यः प्रयच्छति विप्रेभ्यो न स दुर्गाणि पश्यति ॥ २१ ॥
 </details>
 
@@ -699,7 +699,7 @@ The merit they acquire by such gifts is eternal.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वावस्थं मनुष्येण न्यायेनान्नमुपार्जितम् ।  
+सर्वावस्थं मनुष्येण न्यायेनान्नम् उपार्जितम् ।  
 कार्यं पात्रागतं नित्यमन्नं हि परमा गतिः ॥ २५ ॥
 </details>
 
@@ -725,7 +725,7 @@ Hence, a person should, under all circumstances, seek to earn food by lawful mea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्नस्य हि प्रदानेन नरो रौद्रं न सेवते।  
-तस्मादन्नं प्रदातव्यमन्यायपरिवर्जितम् ॥ २६ ॥
+तस्मादन्नं प्रदातव्यम् अन्याय-परिवर्जितम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -770,7 +770,7 @@ Every man should make the day fruitful by making gifts of food.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भोजयित्वा दशशतं नरो वेदविदां नृप।  
-न्यायविद्धर्मविदुषामितिहासविदां तथा ॥ २८ ॥  
+न्याय-विद्धर्म-विदुषाम् इतिहास-विदां तथा ॥ २८ ॥  
 न याति नरकं घोरं संसारांश्च न सेवते।  
 सर्वकामसमायुक्तः प्रेत्य चाप्यश्नुते सुखम् ॥ २९ ॥
 </details>
@@ -825,7 +825,7 @@ I have thus told thee all about the high merit of gifts of food.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् ते सर्वमाख्यातमन्नदानफलं महत्।  
+एतत् ते सर्वमाख्यातम् अन्न-दान-फलं महत्।  
 मूलमेतत् तु धर्माणां प्रदानानां च भारत ॥ ३१ ॥
 </details>
 

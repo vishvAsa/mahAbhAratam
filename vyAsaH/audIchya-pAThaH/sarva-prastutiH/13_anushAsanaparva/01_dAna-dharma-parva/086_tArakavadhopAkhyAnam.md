@@ -79,7 +79,7 @@ Do thou tell me now how Taraka met with destruction. Thou hast said, O king, tha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उक्तं स देवतानां हि अवध्य इति पार्थिव।  
-कथं तस्याभवन्मृत्युर्विस्तरेण प्रकीर्तय ॥ ३ ॥
+कथं तस्याभवन् मृत्युर् विस्तरेण प्रकीर्तय ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -148,7 +148,7 @@ O perpetuator of Kuru's race, I desire to hear this from thee. I mean the detail
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विपन्नकृत्या राजेन्द्र देवता ऋषयस्तथा।  
-कृत्तिकाश्चोदयामासुरपत्यभरणाय वै ॥ ५ ॥
+कृत्तिकाश् चोदयामासुर-पत्य-भरणाय वै ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -544,7 +544,7 @@ Chandramas gave him a sheep, and Aditya gave him some dazzling rays of his. The 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छागमग्निर्गुणोपेतमिला पुष्पफलं बहु ।  
+छागमग्निर् गुणोपेतम् इला पुष्पफलं बहु ।  
 सुधन्वा शकटं चैव रथं चामितकूबरम् ॥ २४ ॥
 </details>
 
@@ -740,7 +740,7 @@ The puissant Skanda became the protector of the deities and did what was agreeab
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हिरण्यमूर्तिर्भगवानेष एव च पावकिः।  
+हिरण्य-मूर्तिर् भगवान् एष एव च पावकिः।  
 सदा कुमारो देवानां सैनापत्यमवाप्तवान् ॥ ३२ ॥
 </details>
 
@@ -765,7 +765,7 @@ The illustrious son of Pavaka was endued with a golden form. Verily, Kumara is a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मात् सुवर्णं मंगल्यं रत्नमक्षय्यमुत्तमम्।  
+तस्मात् सुवर्णं मंगल्यं रत्नम् अक्षय्यम् उत्तमम्।  
 सहजं कार्तिकेयस्य वह्नेस्तेजः परं मतम् ॥ ३३ ॥
 </details>
 

@@ -274,7 +274,7 @@ How also, O Sanjaya, when everything was enveloped in darkness, did the Pandava 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सर्वाणि सैन्यानि हतशिष्टानि यानि वै।  
-सेनागोप्तॄनथादिश्य पुनर्व्यूहमकल्पयत् ॥ १० ॥
+सेनागोप्तॄनथादिश्य पुनर्-व्यूहम् अकल्पयत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -364,9 +364,9 @@ And king Duryodhana himself, O monarch, on that night, busied himself in protect
 
 ते चोदिताः पार्थिवसत्तमेन  
 ततः प्रहृष्टा जगृहुः प्रदीपान्।  
-देवर्षिगन्धर्वसुरर्षिसङ्घा  
-विद्याधराश्चाप्सरसां गणाश्च ॥ १३ ॥  
-नागाः सयक्षोरगकिन्नराश्च  
+देवर्षि-गन्धर्व-सुरर्षि-सङ्घा  
+विद्या-धराश् चाप्सरसां गणाश्च ॥ १३ ॥  
+नागाः सयक्षोर् अगकिन्नराश् च  
 हृष्टा दिविस्था जगृहुः प्रदीपान्।
 </details>
 
@@ -577,7 +577,7 @@ The light of those lamps began to be reflected from the golden ornaments, the br
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जाम्बूनदेष्वाभरणेषु चैव  
+जाम्बूनदेष्व् आभरणेषु चैव  
 निष्केषु शुद्धेषु शरासनेषु ।  
 पीतेषु शस्त्रेषु च पावकस्य  
 प्रतिप्रभास्तत्र तदा बभूवुः ॥ २० ॥
@@ -603,7 +603,7 @@ The light of those lamps began to be reflected from the golden ornaments, the br
 
 गदाश्च शैक्याः परिघाश्च शुभ्रा  
 रथेषु शक्त्यश्च विवर्तमानाः ।  
-प्रतिप्रभारश्मिभिराजमीढ  
+प्रतिप्रभारश्मिभिर् आजमीढ  
 पुनः पुनः संजनयन्ति दीपान् ॥ २१ ॥
 </details>
 
@@ -689,7 +689,7 @@ And umbrellas and yak-tails and scimitars and blazing brands, O king, and neckla
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पीतानि शस्त्राण्यसृगुक्षितानि  
+पीतानि शस्त्राण्य् असृग्-उक्षितानि  
 वीरावधूतानि तनुच्छदानि ।  
 दीप्तां प्रभां प्राजनयन्त तत्र  
 तपात्यये विद्युदिवान्तरिक्षे ॥ २४ ॥
@@ -713,7 +713,7 @@ And umbrellas and yak-tails and scimitars and blazing brands, O king, and neckla
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकम्पितानामभिघातवेगै-  
+प्रकम्पितानाम् अभिघातवेगै-  
 रभिघ्नतां चापततां जवेन ।  
 वक्त्राण्यकाशन्त तदा नराणां  
 वाय्वीरितानीव महाम्बुजानि ॥ २५ ॥
@@ -767,7 +767,7 @@ Illuminated by the light of those lamps and irradiated by the reflection from we
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत् सम्प्रदीप्तं बलमस्मदीयं  
-निशम्य पार्थास्त्वरितास्तथैव ।  
+निशम्य पार्थास् त्वरितास् तथैव ।  
 सर्वेषु सैन्येषु पदातिसंघा-  
 नचोदयंस्तेऽपि चक्रुः प्रदीपान् ॥ २७ ॥
 </details>
@@ -896,7 +896,7 @@ Throughout the host, the foot-soldiers became mingled with elephants and cars an
 तेन प्रदीप्तेन तथा प्रदीप्तं  
 बलं तवासीद् बलवद् बलेन ॥ ३१ ॥  
 भाः कुर्वता भानुमता ग्रहेण  
-दिवाकरेणाग्निरिवाभिगुप्तः ।
+दिवाकरेणाग्निर् इवाभिगुप्तः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -960,8 +960,8 @@ The splendour of both the armies, over-spreading the earth, the welkin, and all 
 
 तेन प्रकाशेन दिवं गतेन  
 सम्बोधिता देवगणाश्च राजन् ॥ ३३ ॥  
-गन्धर्वयक्षासुरसिद्धसंघाः  
-समागमन्नप्सरसश्च सर्वाः ।
+गन्धर्व-यक्षा-सुर-सिद्ध-संघाः  
+समागमन्नप्सरसश् च सर्वाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -993,8 +993,8 @@ Awakened by that light which reached the skies, the gods, the Gandharvas, the Ya
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् देवगन्धर्वसमाकुलं च  
-यक्षासुरेन्द्राप्सरसां गणैश्च ॥ ३४ ॥  
+तद् देव-गन्धर्वसमाकुलं च  
+यक्षा-सुरेन्द्राप्सरसां गणैश्च ॥ ३४ ॥  
 हतैश्च शूरैर्दिवमारुहद्भि-  
 रायोधनं दिव्यकल्पं बभूव ।
 </details>
@@ -1028,7 +1028,7 @@ Crowded then with gods and Gandharvas, and Yakshas, and Rishis crowned with (asc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथाश्वनागाकुलदीपदीप्तं  
+रथाश्वनागाकुल-दीप-दीप्तं  
 संरब्धयोधं हतविद्रुताश्वम् ॥ ३५ ॥  
 महद् बलं व्यूढरथाश्वनागं  
 सुरासुरव्यूहसमं बभूव ।
@@ -1063,7 +1063,7 @@ Teeming with cars and steeds and elephants, brilliantly illumined with lamps, wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तच्छक्तिसंघाकुलचण्डवातं  
+तच्छक्तिसंघा-कुल-चण्ड-वातं  
 महारथाभ्रं गजवाजिघोषम् ॥ ३६ ॥  
 शस्त्रौघवर्षं रुधिराम्बुधारं  
 निशि प्रवृत्तं रणदुर्दिनं तत्।

@@ -415,7 +415,7 @@ Thou wilt, however, understand it in time. I repeat what I have already said. Do
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हेतुमदुपपन्नार्थैर्माधुर्यकृतभूषणैः ।  
+हेतुमदुपपन्नार्थैर् माधुर्यकृत-भूषणैः ।  
 पुरन्दरस्य कर्ण त्वं बुद्धिमेतामपानुद ॥ १५ ॥
 </details>
 

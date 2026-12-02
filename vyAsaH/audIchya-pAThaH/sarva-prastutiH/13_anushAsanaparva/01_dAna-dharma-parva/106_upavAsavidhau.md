@@ -78,7 +78,7 @@ It has been heard by us that only Brahmanas and Kshatriyas should observe the vo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नियमांश्चोपवासांश्च सर्वेषां ब्रूहि पार्थिव।  
+नियमांश्चोप-वासांश् च सर्वेषां ब्रूहि पार्थिव।  
 आप्नोति कां गतिं तात उपवासपरायणः ॥ ३ ॥
 </details>
 
@@ -291,7 +291,7 @@ _भीष्मजीने कहा—_ राजन्! भरतश्र�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मक्षत्रे त्रिरात्रं तु विहितं कुरुनन्दन।  
-द्विस्त्रिरात्रमथैकाहं निर्दिष्टं पुरुषर्षभ ॥ ११ ॥
+द्विस्त्रि-रात्रमथैकाहं निर्दिष्टं पुरुषर्षभ ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -350,7 +350,7 @@ As regards Vaisyas and Sudras, the duration of fasts prescribed for them is a si
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्थभक्तक्षपणं वैश्ये शूद्रे विधीयते।  
+चतुर्थ-भक्त-क्षपणं वैश्ये शूद्रे विधीयते।  
 त्रिरात्रं न तु धर्मज्ञैर्विहितं धर्मदर्शिभिः ॥ १३ ॥
 </details>
 
@@ -478,7 +478,7 @@ The man who abstains from one meal every day throughout the month called Margasi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वकल्याणसम्पूर्णः सर्वौषधिसमन्वितः ॥ १८ ॥  
+सर्व-कल्याण-सम्पूर्णः सर्वौषधिसमन्वितः ॥ १८ ॥  
 उपोष्य व्याधिरहितो वीर्यवानभिजायते ।  
 कृषिभागी बहुधनो बहुधान्यश्च जायते ॥ १९ ॥
 </details>
@@ -710,7 +710,7 @@ If a woman, she reaps the same reward. He who passes the month of Ashadha confin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रौष्ठपदं तु यो मासमेकाहारो भवेन्नरः।  
-गवाढ्‌यं स्फीतमचलमैश्वर्यं प्रतिपद्यते ॥ २८ ॥
+गवाढ्‌यं स्फीतम् अचलम् ऐश्वर्यं प्रतिपद्यते ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -944,7 +944,7 @@ Endued with merit and freed from every kind of stain, he attains to the region o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तप्तकाञ्चनवर्णाभं विमानमधिरोहति ।  
+तप्त-काञ्चन-वर्णाभं विमानमधिरोहति ।  
 पूर्णं वर्षसहस्रं च ब्रह्मलोके महीयते ॥ ३८ ॥  
 तत्क्षयादिह चागम्य माहात्म्यं प्रतिपद्यते।
 </details>
@@ -1201,7 +1201,7 @@ The chariot he rides is drawn by swans and cranes. Such a person enjoys all kind
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पक्षे पक्षे गते राजन् योऽश्नीयाद् वर्षमेव तु ॥ ४७ ॥  
-षण्मासानशनं तस्य भगवानङ्गिराऽब्रवीत् ।
+षण्मासानशनं तस्य भगवान् अङ्गिराऽब्रवीत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1236,7 +1236,7 @@ This has been said by the illustrious Angiras himself. Such a man dwells in heav
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-षष्टिर्वर्षसहस्राणि दिवमावसते च सः ॥ ४८ ॥  
+षष्टिर् वर्ष-सहस्राणि दिवमावसते च सः ॥ ४८ ॥  
 वीणानां वल्लकीनां च वेणूनां च विशाम्पते।  
 सुघोषैर्मधुरैः शब्दैः सुप्तः स प्रतिबोध्यते ॥ ४९ ॥
 </details>
@@ -1301,7 +1301,7 @@ He who passes a whole year, drinking only a little water at the expiration of ev
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहव्याघ्रप्रयुक्तेन विमानेन स गच्छति।  
+सिंह-व्याघ्र-प्रयुक्तेन विमानेन स गच्छति।  
 सप्ततिं च सहस्राणि वर्षाणां दिवि मोदते ॥ ५१ ॥
 </details>
 
@@ -1465,8 +1465,8 @@ The person who is desirous of heaven does not like the accession of strength whe
 
 स गत्वा स्त्रीशताकीर्णे रमते भरतर्षभ ॥ ५७ ॥  
 क्षीणस्याप्यायनं दृष्टं क्षतस्य क्षतरोहणम्।  
-व्याधितस्यौषधग्रामः क्रुद्धस्य च प्रसादनम् ॥ ५८ ॥  
-दुःखितस्यार्थमानाभ्यां दुःखानां प्रतिषेधनम् ।  
+व्याधितस्यौषध-ग्रामः क्रुद्धस्य च प्रसादनम् ॥ ५८ ॥  
+दुःखितस्यार्थ-मानाभ्यां दुःखानां प्रतिषेधनम् ।  
 न चैते स्वर्गकामस्य रोचन्ते सुखमेधसः ॥ ५९ ॥
 </details>
 
@@ -1644,7 +1644,7 @@ There is no Sastra superior to the Veda. There is no person more worthy of rever
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपोष्य विधिवद् देवास्त्रिदिवं प्रतिपेदिरे।  
-ऋषयश्च परां सिद्धिमुपवासैरवाप्नुवन् ॥ ६७ ॥
+ऋषयश्च परां सिद्धिमुपवासैर-वाप्नुवन् ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

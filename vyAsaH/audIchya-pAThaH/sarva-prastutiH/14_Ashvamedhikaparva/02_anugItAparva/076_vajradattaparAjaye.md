@@ -160,7 +160,7 @@ Having said these words, O thou of Kuru's race, king Vajradatta, filled with rag
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्प्रेष्यमाणो नागेन्द्रो वज्रदत्तेन धीमता।  
-उत्पतिष्यन्निवाकाशमभिदुद्राव पाण्डवम् ॥ ६ ॥
+उत्पतिष्यन्न् इवाकाशम् अभिदुद्राव पाण्डवम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -216,7 +216,7 @@ That prince of elephants drenched Arjuna with a shower of juice emitted from the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तेन प्रेषितो राज्ञा मेघवद् विनदन् मुहुः।  
-मुखाडम्बरसंह्रादैरभ्यद्रवत फाल्गुनम् ॥ ८ ॥
+मुखाडम्बर-संह्रादैरभ्यद्रवत फाल्गुनम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -240,7 +240,7 @@ Indeed, urged on by the king, elephant, repeatedly roaring like a cloud, rushed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स नृत्यन्निव नागेन्द्रो वज्रदत्तप्रचोदितः।  
+स नृत्यन्निव नागेन्द्रो वज्र-दत्त–प्रचोदितः।  
 आससाद द्रुतं राजन् कौरवाणां महारथम् ॥ ९ ॥
 </details>
 
@@ -293,7 +293,7 @@ Recollecting what an obstacle Vajradatta was proving to the accomplishment of hi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चुक्रोध बलवच्चापि पाण्डवस्तस्य भूपतेः।  
-कार्यविघ्नमनुस्मृत्य पूर्ववैरं च भारत ॥ ११ ॥
+कार्य-विघ्नम् अनुस्मृत्य पूर्ववैरं च भारत ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,7 +569,7 @@ Indeed, Yudhishthira of mighty energy said unto me while commissioning me for th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमेतन्नरव्याघ्र भवत्येतावता कृतम् ।  
+सर्वम् एतन्नरव्याघ्र भवत्येतावता कृतम् ।  
 योधाश्चापि न हन्तव्या धनंजय रणे त्वया ॥ २२ ॥
 </details>
 

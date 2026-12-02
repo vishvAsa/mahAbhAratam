@@ -69,7 +69,7 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्‌वा दुर्योधनो राजा रणे पार्थस्य विक्रमम्।  
-त्वरमाणः समभ्येत्य सर्वांस्तानब्रवीन्नृपान् ॥ ३ ॥
+त्वरमाणः समभ्येत्य सर्वांस् तानब्रवीन्नृपान् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -190,7 +190,7 @@ Saying, 'Yes,' all those divisions, belonging to those kings, O monarch, proceed
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रयातः सहसा भीष्मः शान्तनवोऽर्जुनम्।  
-रणे भारतमायान्तमाससाद महाबलः ॥ ८ ॥
+रणे भारतम् आयान्तमाससाद महाबलः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -234,7 +234,7 @@ Then the mighty Bhishma, the son of Santanu, (thus rushing to battle), speedily 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समरे सर्वसैन्यानामुपयान्तं धनंजयम् ।  
+समरे सर्व-सैन्यानाम् उपयान्तं धनंजयम् ।  
 अभवत्‌ तुमुलो नादो भयाद्‌ दृष्ट्‌वा किरीटिनम् ॥ १० ॥
 </details>
 
@@ -374,7 +374,7 @@ And the latter was surrounded on all sides by the high-souled warriors of the Tr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरांश्चाशीविषाकाराञ्ज्वलितान् पन्नगानिव ।  
+शरांश् चाशीविषाकारान् ज्वलितान् पन्नगानिव ।  
 द्रोणं त्रिभिश्च विव्याध चतुर्भिश्चास्य वाजिनः ॥ १६ ॥
 </details>
 
@@ -434,7 +434,7 @@ And the latter was surrounded on all sides by the high-souled warriors of the Tr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स हताश्वादवप्लुत्य स्यन्दनाद्धतसारथिः ।  
+स हताश्वादवप्लुत्य स्यन्दनाद्धत-सारथिः ।  
 आरुरोह रथं तूर्णं पुत्रस्य रथिनां वरः ॥ १९ ॥
 </details>
 
@@ -516,7 +516,7 @@ And he pierced Drona in return with three (of these) and his (four) steeds with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तस्य हृदयं भित्त्वा पीत्वा शोणितमाहवे।  
-जगाम धरणीं बाणो लोहितार्द्रवरच्छदः ॥ २२ ॥
+जगाम धरणीं बाणो लोहितार्द्र-वर-च्छदः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -561,7 +561,7 @@ And he also pierced Drona's bow with one arrow, and (at all this) that bull amon
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हतं तमात्मजं दृष्ट्‌वा विराटः प्राद्रवद् भयात्।  
-उत्सृज्य समरे द्रोणं व्यात्ताननमिवान्तकम् ॥ २४ ॥
+उत्सृज्य समरे द्रोणं व्यात्ताननम् इवान्तकम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -585,7 +585,7 @@ Then Drona slew Virata's steeds with eight straight shafts, and then his chariot
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भारद्वाजस्ततस्तूर्णं पाण्डवानां महाचमूम् ।  
+भारद्-वाजस्ततस्तूर्णं पाण्डवानां महाचमूम् ।  
 दारयामास समरे शतशोऽथ सहस्रशः ॥ २५ ॥
 </details>
 
@@ -642,7 +642,7 @@ Then sire and son, staying on the same car, began with great might to resist the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स बभौ रथशार्दूलो ललाटे संस्थितैस्त्रिभिः।  
-शिखरैः काञ्चनमयैर्मेरुस्त्रिभिरिवोच्छ्रितैः ॥ २७ ॥
+शिखरैः काञ्चनमयैर् मेरुस्त्रिभिर् इवोच्छ्रितैः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -662,7 +662,7 @@ Then sire and son, staying on the same car, began with great might to resist the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्वत्थामा ततः क्रुद्धो निमेषार्धाच्छिखण्डिनः।  
-ध्वजं सूतमथो राजंस्तुरगानायुधानि च ॥ २८ ॥  
+ध्वजं सूतमथो राजंस् तुरगानायुधानि च ॥ २८ ॥  
 शरैर्बहुभिराच्छिद्य पातयामास संयुगे ।
 </details>
 
@@ -730,7 +730,7 @@ Then that foremost of car-warriors, viz., Sikhandin, that scorcher of foes, jump
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सखड्‌गस्य महाराज चरतस्तस्य संयुगे।  
-नान्तरं ददृशे द्रौणिस्तदद्भुतमिवाभवत् ॥ ३१ ॥
+नान्तरं ददृशे द्रौणिस् तद् अद्भुतम् इवाभवत् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -914,7 +914,7 @@ Then Sikhandin, O King, exceedingly afflicted with those whetted arrows, speedil
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राक्षसेन्द्रस्ततस्तस्य धनुश्चिच्छेद भारत ।  
+राक्षसेन्द्रस्ततस् तस्य धनुश्चिच्छेद भारत ।  
 अर्धचन्द्रेण समरे तं च विव्याध सायकैः ॥ ४० ॥
 </details>
 
@@ -993,7 +993,7 @@ On the other hand, O Bharata, that son of Vrishni's race applied (with Mantras) 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदस्त्रं भस्मसात् कृत्वा मायां तां राक्षसीं तदा ॥ ४३ ॥  
-अलम्बुषं शरैरन्यैरभ्याकिरत सर्वतः ।  
+अलम्बुषं शरैर् अन्यैर् अभ्याकिरत सर्वतः ।  
 पर्वतं वारिधाराभिः प्रावृषीव बलाहकः ॥ ४४ ॥
 </details>
 
@@ -1078,7 +1078,7 @@ Then the grandson of Sini, having vanquished that prince of Rakshasas who was in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न्यहनत् तावकांश्चापि सात्यकिः सत्यविक्रमः।  
-निशितैर्बहुभिर्बाणैस्तेऽद्रवन्त भयार्दिताः ॥ ४७ ॥
+निशितैर् बहुभिर् बाणैस्तेऽद्रवन्त भयार्दिताः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1209,7 +1209,7 @@ And all these seemed highly wonderful.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स हताश्वान्महाबाहुरवप्लुत्य रथाद् बली।  
+स हताश्वान् महा-बाहुर् अवप्लुत्य रथाद् बली।  
 पदातिरसिमुद्यम्य प्राद्रवत् पार्षतं प्रति ॥ ५३ ॥
 </details>
 
@@ -1290,7 +1290,7 @@ Then that slayer of foes, the son of Prishata, having vanquished the king, began
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतवर्मा रणे भीमं शरैरार्च्छन्महारथः।  
+कृतवर्मा रणे भीमं शरैरार्च्छन्महा-रथः।  
 प्रच्छादयामास च तं महामेघो रविं यथा ॥ ५६ ॥
 </details>
 
@@ -1346,7 +1346,7 @@ Then that chastiser of foes viz., Bhimasena, excited with wrath, and laughing th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैरर्द्यमानोऽतिरथः सात्वतः सत्यकोविदः ।  
+तैरर्द्यमानो ऽतिरथः सात्वतः सत्यकोविदः ।  
 नाकम्पत महाराज भीमं चार्च्छच्छितैः शरैः ॥ ५८ ॥
 </details>
 
@@ -1397,7 +1397,7 @@ Goaded to fury, he began to slay them, like the destroyer himself armed with his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरैर्बहुविधैश्चैनमाचिनोत् परवीरहा ।  
+शरैर् बहु-विधैश्चैनमाचिनोत् परवीरहा ।  
 शकलीकृतसर्वाङ्गो हताश्वः प्रत्यदृश्यत ॥ ६० ॥
 </details>
 

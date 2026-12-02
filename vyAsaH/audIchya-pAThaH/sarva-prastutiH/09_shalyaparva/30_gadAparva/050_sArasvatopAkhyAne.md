@@ -80,8 +80,8 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्रोधनो महाराज तुल्यनिन्दात्मसंस्तुतिः ।  
-प्रियाप्रिये तुल्यवृत्तिर्यमवत्समदर्शनः ॥ ३ ॥
+अक्रोधनो महाराज तुल्य-निन्दात्म-संस्तुतिः ।  
+प्रियाप्रिये तुल्य-वृत्तिर् यमवत् सम-दर्शनः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -106,7 +106,7 @@ In word, deed, and thought, he maintained an equal behaviour towards all creatur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काञ्चने लोष्ठभावे च समदर्शी महातपाः।  
-देवानपूजयन्नित्यमतिथींश्च द्विजैः सह ॥ ४ ॥
+देवान-पूजयन्नित्यमतिथींश्च द्विजैः सह ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -132,7 +132,7 @@ Of equal attitude towards the agreeable and the disagreeable, he was, like Yama 
 
 ब्रह्मचर्यरतो नित्यं सदा धर्मपरायणः।  
 ततोऽभ्येत्य महाभाग योगमास्थाय भिक्षुकः ॥ ५ ॥  
-जैगीषव्यो मुनिर्धीमांस्तस्मिंस्तीर्थे समाहितः ।
+जैगीषव्यो मुनिर्धीमांस् तस्मिंस्तीर्थे समाहितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -486,7 +486,7 @@ The lord Asita, at this sight, became filled with wonder and thought within hims
 ततः स प्रविशन्नेव स्वमाश्रमपदं मुनिः ॥ १९ ॥  
 आसीनमाश्रमे तत्र जैगीषव्यमपश्यत ।  
 न व्याहरति चैवेनं जैगीषव्यः कथंचन ॥ २० ॥  
-काष्ठभूतोऽऽश्रमपदे वसति स्म महातपाः।
+काष्ठभूतोऽऽश्रम-पदे वसति स्म महातपाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -706,7 +706,7 @@ From Yama's region the great ascetic Jaigishavya was then seen to soar aloft and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लोकान् समुत्पतन्तं तु शुभानेकान्तयाजिनाम्।  
-ततोऽग्निहोत्रिणां लोकांस्ततश्चाप्युत्पपात ह ॥ ३० ॥
+ततोऽग्निहोत्रिणां लोकांस् ततश्चाप्युत्पपात ह ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -762,7 +762,7 @@ Thence he proceeded to the regions of the Agnihotris and thence to the region of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्रजन्तं लोकममलमपश्यद् देवपूजितम् ।  
-चातुर्मास्यैर्बहुविधैर्यजन्ते ये तपोधनाः ॥ ३२ ॥
+चातुर्मास्यैर् बहु-विधैर् यजन्ते ये तपोधनाः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -783,7 +783,7 @@ Thence he proceeded to the regions of the Agnihotris and thence to the region of
 
 तेषां स्थानं ततो यातं तथाग्निष्टोमयाजिनाम्।  
 अग्निष्टुतेन च तथा ये यजन्ति तपोधनाः ॥ ३३ ॥  
-तत् स्थानमनुसम्प्राप्तमन्वपश्यत देवलः ।
+तत् स्थानम् अनुसम्प्राप्तमन्वपश्यत देवलः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -969,8 +969,8 @@ Jaigishavya was then seen in the regions of those that perform the sacrifice cal
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मैत्रावरुणयोर्लोकानादित्यानां तथैव च ॥ ३९ ॥  
-सलोकतामनुप्राप्तमपश्यत ततोऽसितः ।
+मैत्रावरुणयोर् लोकानादित्यानां तथैव च ॥ ३९ ॥  
+सलोकतामनुप्राप्तम् अपश्यत ततोऽसितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1094,7 +1094,7 @@ Having by his energy passed through three other regions, he was seen to proceed 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो मुनिवरं भूयो जैगीषव्यमथासितः ॥ ४३ ॥  
-नान्वपश्यत लोकस्थमन्तर्हितमरिंदम ।
+नान्वपश्यत लोकस्थमन्तर्हितम् अरिंदम ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1244,7 +1244,7 @@ _सिद्धोंने कहा—_ दृढ़तापूर्वक 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स श्रुत्वा वचनं तेषां सिद्धानां ब्रह्मसत्रिणाम् ॥ ४८ ॥  
-असितो देवलस्तूर्णमुत्पपात पपात च।  
+असितो देवलस्-तूर्णमुत्पपात पपात च।  
 ततः सिद्धास्त ऊचुर्हि देवलं पुनरेव ह ॥ ४९ ॥
 </details>
 
@@ -1395,7 +1395,7 @@ Then Devala, beholding the power derived through Yoga of Jaigishavya's penances,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीन्महात्मानं जैगीषव्यं स देवलः।  
+ततोऽब्रवीन् महात्मानं जैगीषव्यं स देवलः।  
 विनयावनतो राजन्नुपसर्प्य महामुनिम् ॥ ५४ ॥
 </details>
 

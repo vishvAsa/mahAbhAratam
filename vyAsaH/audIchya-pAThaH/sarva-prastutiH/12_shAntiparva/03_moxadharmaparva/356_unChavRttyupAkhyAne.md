@@ -105,7 +105,7 @@ The gratification that a traveller who has made a long journey on foot feels whe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दत्तचक्षुरिवाकाशे पश्यामि विमृशामि च।  
-प्रज्ञानवचनाद्योऽयमुपदेशो हि मे कृतः ॥ ५ ॥
+प्रज्ञान-वचनाद्योऽयमुपदेशो हि मे कृतः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -192,7 +192,7 @@ _भीष्मजी कहते हैं—_ शत्रुसूदन! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्थधर्मसंयुक्तं तयोः कथयतोस्तदा ।  
+चतुर्थ-धर्म-संयुक्तं तयोः कथयतोस्तदा ।  
 व्यतीता सा निशा कृत्स्ना सुखेन दिवसोपमा ॥ ९ ॥
 </details>
 
@@ -218,7 +218,7 @@ Indeed, both of them passed the night happily, conversing cheerfully with each o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रभातसमये सोऽतिथिस्तेन पूजितः।  
-ब्राह्मणेन यथाशक्त्या स्वकार्यमभिकाङ्क्षता ॥ १० ॥
+ब्राह्मणेन यथाशक्त्या स्व-कार्यम् अभिकाङ्क्षता ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

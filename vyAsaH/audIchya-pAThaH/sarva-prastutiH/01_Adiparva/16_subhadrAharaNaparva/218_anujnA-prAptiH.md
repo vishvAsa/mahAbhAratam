@@ -33,7 +33,7 @@ title_full = "218 रैवतक पर्वतके उत्सवमें
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कतिपयाहस्य तस्मिन् रैवतके गिरौ।  
-वृष्ण्यन्धकानामभवदुत्सवो नृपसत्तम ॥ १ ॥
+वृष्ण्य्-अन्धकानाम् अभवद्-उत्सवो नृपसत्तम ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -65,7 +65,7 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र दानं ददुर्वीरा ब्राह्मणेभ्यः सहस्रशः।  
-भोजवृष्ण्यन्धकाश्चैव महे तस्य गिरेस्तदा ॥ २ ॥
+भोज-वृष्ण्यन्धकाश्चैव महे तस्य गिरेस्तदा ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -223,7 +223,7 @@ The citizens, some on foot and some in excellent cars, with their wives and foll
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव राजा वृष्णीनामुग्रसेनः प्रतापवान्।  
-अनुगीयमानो गन्धर्वैः स्त्रीसहस्रसहायवान् ॥ ८ ॥
+अनुगीयमानो गन्धर्वैः स्त्री-सहस्र-सहायवान् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -541,7 +541,7 @@ Tell me, O Janardana, by what means I may obtain her. To get her I will achieve 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वयंवरः क्षत्रियाणां विवाहः पुरुषर्षभ।  
-स च संशयितः पार्थ स्वभावस्यानिमित्ततः ॥ २१ ॥
+स च संशयितः पार्थ स्व-भावस्यानिमित्ततः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -627,7 +627,7 @@ Therefore O Arjuna, carry away this my beautiful sister by force, for who knows 
 
 ततोऽर्जुनश्च कृष्णश्च विनिश्चित्येति कृत्यताम्।  
 शीघ्रगान् पुरुषानन्याम् प्रेषयामासतुस्तदा ॥ २४ ॥  
-धर्मराजाय तत् सर्वमिन्द्रप्रस्थगताय वै।  
+धर्मराजाय तत् सर्वम् इन्द्र-प्रस्थ-गताय वै।  
 श्रुत्वैव च महाबाहुरनुजज्ञे स पाण्डवः ॥ २५ ॥
 </details>
 
@@ -672,7 +672,7 @@ Then Krishna and Arjuna, having thus settled as to what should be done sent some
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(भीमसेनस्तु तच्छ्रुत्वा कृतकृत्योऽभ्यमन्यत ।  
+(भीमसेनस्तु तच्छ्रुत्वा कृत-कृत्योऽभ्यमन्यत ।  
 इत्येवं मनुजैः सार्धमुक्त्वा प्रीतिमुपेयिवान्॥)
 </details>
 

@@ -164,7 +164,7 @@ The motion of his thighs raised a wind like unto that which blows during the mon
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गच्छतस्तस्य वेगेन तार्क्ष्यमारुतरंहसः ।  
+गच्छतस्तस्य वेगेन तार्क्ष्यम् आरुतरंहसः ।  
 भीमस्य पाण्डुपुत्राणां मूर्च्छेव समजायत ॥ ५ ॥
 </details>
 
@@ -190,7 +190,7 @@ Indeed, so great was the force with which Bhima endued with the speed of Garuda 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असकृच्चापि संतीर्य दूरपारं भुजप्लवैः।  
-पथि प्रच्छन्नमासेदुर्धार्तराष्ट्रभयात् तदा ॥ ६ ॥
+पथि प्रच्छन्नमासेदुर् धार्तराष्ट्र-भयात् तदा ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -255,7 +255,7 @@ Frequently swimming across streams difficult of being crossed, the Pandavas disg
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अगमच्च वनोद्देशमल्पमूलफलोदकम् ।  
+अगमच्च वनोद्देशम् अल्प-मूल-फलोदकम् ।  
 क्रूरपक्षिमृगं घोरं सायाह्ने भरतर्षभ ॥ ८ ॥
 </details>
 
@@ -315,8 +315,8 @@ Towards the evening, O bull of Bharata's race, Bhima (bearing his brothers and m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शीर्णपर्णफलै राजन् बहुगुल्मक्षुपैर्द्रुमैः ।  
-भग्नावभग्नभूयिष्ठैर्नानाद्रुमसमाकुलैः ॥ १० ॥
+शीर्णपर्णफलै राजन् बहु-गुल्म-क्षुपैर् द्रुमैः ।  
+भग्नाव–भग्न-भूयिष्ठैर् नाना-द्रुम-समाकुलैः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -687,7 +687,7 @@ Alas, they who formerly at Varanavata could not sleep on the softest and costlie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वसारं वसुदेवस्य शत्रुसङ्घावमर्दिनः ।  
+स्वसारं वसुदेवस्य शत्रु-सङ्घावमर्दिनः ।  
 कुन्तिराजसुतां कुन्तीं सर्वलक्षणपूजिताम् ॥ २४ ॥  
 स्नुषां विचित्रवीर्यस्य भार्यां पाण्डोर्महात्मनः।  
 तथैव चास्मज्जननीं पुण्डरीकोदरप्रभाम् ॥ २५ ॥  
@@ -790,7 +790,7 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयं नीलाम्बुदश्यामो नरेष्वप्रतिमोऽर्जुनः ।  
+अयं नीलाम्बुदश्यामो नरेष्वप्रतिमो ऽर्जुनः ।  
 शेते प्राकृतवद् भूमौ ततो दुःखतरं नु किम् ॥ ३० ॥
 </details>
 
@@ -895,8 +895,8 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बलवन्तः समृद्धार्था मित्रबान्धवनन्दनाः ।  
-जीवन्त्यन्योन्यमाश्रित्य द्रुमाः काननजा इव ॥ ३५ ॥
+बलवन्तः समृद्धार्था मित्र-बान्धव-नन्दनाः ।  
+जीवन्त्य् अन्योन्यम् आश्रित्य द्रुमाः काननजा इव ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -972,14 +972,14 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सकामो भव दुर्बुद्धे धार्तराष्ट्राल्पदर्शन।  
+सकामो भव दुर्बुद्धे धार्तराष्ट्राल्प-दर्शन।  
 नूनं देवाः प्रसन्नास्ते नानुज्ञां मे युधिष्ठिरः ॥ ३८ ॥  
 प्रयच्छति वधे तुभ्यं तेन जीवसि दुर्मते।  
 नन्वद्य त्वां सहामात्यं सकर्णानुजसौबलम् ॥ ३९ ॥  
 गत्वा क्रोधसमाविष्टः प्रेषयिष्ये यमक्षयम्।  
 किं नु शक्यं मया कर्तुं यत् ते न क्रुध्यते नृपः॥४०॥  
 धर्मात्मा पाण्डवश्रेष्ठः पापाचार युधिष्ठिरः।  
-एवमुक्त्वा महाबाहुः क्रोधसंदीप्तमानसः ॥ ४१ ॥  
+एवमुक्त्वा महाबाहुः क्रोध-संदीप्त-मानसः ॥ ४१ ॥  
 करं करेण निष्पिष्य निःश्वसन् दीनमानसः।  
 पुनर्दीनमना भूत्वा शान्तार्चिरिव पावकः ॥ ४२ ॥  
 भ्रातॄन् महीतले सुप्तानवैक्षत वृकोदरः।  

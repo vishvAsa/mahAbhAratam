@@ -24,7 +24,7 @@ title_full = "079 अर्जुन और बभ्रुवाहनका �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा तु नृपतिः प्राप्तं पितरं बभ्रुवाहनः।  
-निर्ययौ विनयेनाथ ब्राह्मणार्थपुरःसरः ॥ १ ॥
+निर्ययौ विनयेनाथ ब्राह्मणार्थ-पुरःसरः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -44,7 +44,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मणिपूरेश्वरं त्वेवमुपयातं धनंजयः ।  
-नाभ्यनन्दत् स मेधावी क्षत्रधर्ममनुस्मरन् ॥ २ ॥
+नाभ्यनन्दत् स मेधावी क्षत्रधर्मम् अनुस्मरन् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -123,7 +123,7 @@ I have come here as the protector of Yudhishthira's sacrificial horse. Why, O so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धिक् त्वामस्तु सुदुर्बुद्धिं क्षत्रधर्मबहिष्कृतम्।  
+धिक् त्वामस्तु सुदुर्बुद्धिं क्षत्र-धर्म-बहिष्-कृतम्।  
 यो मां युद्धाय सम्प्राप्तं साम्नैव प्रत्यगृह्णथाः ॥ ५ ॥
 </details>
 
@@ -174,7 +174,7 @@ Fie on thee, O thou of foolish understanding, fie on thee that hast fallen away 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद्यहं न्यस्तशस्त्रस्त्वामागच्छेयं सुदुर्मते ।  
+यद्यहं न्यस्त-शस्त्रस्त्वामागच्छेयं सुदुर्मते ।  
 प्रक्रियेयं भवेद् युक्ता तावत् तव नराधम ॥ ७ ॥
 </details>
 
@@ -231,7 +231,7 @@ Learning that these words were addressed by her husband, the daughter of the Sna
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा ददर्श ततः पुत्रं विमृशन्तमधोमुखम्।  
-संतर्ज्यमानमसकृत् पित्रा युद्धार्थिना प्रभो ॥ ९ ॥  
+संतर्ज्यमानम् असकृत् पित्रा युद्धार्थिना प्रभो ॥ ९ ॥  
 ततः सा चारुसर्वाङ्गी समुपेत्योरगात्मजा।  
 उलूपी प्राह वचनं धर्म्यं धर्मविशारदम् ॥ १० ॥
 </details>
@@ -341,7 +341,7 @@ In this way was king Vabhruvahana incited against his sire by his (step) mother.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संनह्य काञ्चनं वर्म शिरस्त्राणं च भानुमत्।  
-तूणीरशतसम्बाधमारुरोह रथोत्तमम् ॥ १४ ॥
+तूणीरशत-सम्बाधमारुरोह रथोत्तमम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -365,9 +365,9 @@ At last, endued as he was with great energy, he made up his mind, O chief of the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वोपकरणोपेतं युक्तमश्वैर्मनोजवैः ।  
+सर्वोपकरणोपेतं युक्तमश्वैर्मनो-जवैः ।  
 सचक्रोपस्करं श्रीमान् हेमभाण्डपरिष्कृतम् ॥ १५ ॥  
-परमार्चितमुच्छ्रित्य ध्वजं सिंहं हिरण्मयम्।  
+परमार्चितम् उच्छ्रित्य ध्वजं सिंहं हिरण्मयम्।  
 प्रययौ पार्थमुद्दिश्य स राजा बभ्रुवाहनः ॥ १६ ॥
 </details>
 
@@ -395,7 +395,7 @@ It had excellent wheels and a strong Upashkara, and was adorned with golden orna
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभ्येत्य हयं वीरो यज्ञियं पार्थरक्षितम्।  
-ग्राहयामास पुरुषैर्हयशिक्षाविशारदैः ॥ १७ ॥
+ग्राहयामास पुरुषैर् हय-शिक्षा-विशारदैः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -447,7 +447,7 @@ Standing on the Earth, that hero began to resist the advance of his son who was 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तत्र राजा तं वीरं शरसंघैरनेकशः।  
-अर्दयामास निशितैराशीविषविषोपमैः ॥ १९ ॥
+अर्दयामास निशितैर् आशीविष-विषोपमैः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -478,7 +478,7 @@ The king afflicted the hero with repeated showers of shafts endued with whetted 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोः समभवद् युद्धं पितुः पुत्रस्य चातुलम्।  
-देवासुररणप्रख्यमुभयोः प्रीयमाणयोः ॥ २० ॥
+देवासुररण-प्रख्यम् उभयोः प्रीयमाणयोः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -644,7 +644,7 @@ Possessed of great splendour, the son of Sakra said, 'Excellent, Excellent, O mi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विमुञ्चाम्येष ते बाणान् पुत्र युद्धे स्थिरो भव।  
-इत्येवमुक्त्वा नाराचैरभ्यवर्षदमित्रहा ॥ २६ ॥
+इत्येवमुक्त्वा नाराचैरभ्यवर्षद-मित्रहा ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -843,7 +843,7 @@ The delighter of the Kurus, Dhananjaya, deeply pierced therewith by his son, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् निपतिते वीरे कौरवाणां धुरंधरे ॥ ३५ ॥  
-सोऽपि मोहं जगामाथ ततश्चित्राङ्गदासुतः।
+सोऽपि मोहं जगामाथ ततश्-चित्राङ्गदासुतः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -874,7 +874,7 @@ When that hero, that bearer of the burthens of the Kuru's fell down, the son of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यायम्य संयुगे राजा दृष्ट्वा च पितरं हतम् ॥ ३६ ॥  
-पूर्वमेव स बाणौघैर्गाढविद्धोऽर्जुनेन ह।  
+पूर्वमेव स बाणौघैर् गाढ-विद्धो ऽर्जुनेन ह।  
 पपात सोऽपि धरणीमालिङ्ग्य रणमूर्धनि ॥ ३७ ॥
 </details>
 

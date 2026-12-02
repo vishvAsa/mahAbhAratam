@@ -24,7 +24,7 @@ title_full = "103 दुर्योधन और अर्जुनका य�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वार्जुनं राजा त्रिभिर्मर्मातिगैः शरैः।  
-अभ्यविध्यन्महावेगैश्चतुर्भिश्चतुरो हयान् ॥ १ ॥
+अभ्य-विध्यन्महा-वेगैश् चतुर्भिश्चतुरो हयान् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -516,7 +516,7 @@ The chief of the celestials gave this effulgent armour to Angiras. From the latt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वार्जुनो बाणमभिमन्त्र्य व्यकर्षयत् ॥ २१ ॥  
-मानवास्त्रेण मानार्हस्तीक्ष्णावरणभेदिना ।
+मानवास्त्रेण मानार्हस्तीक्ष्णावरण-भेदिना ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -660,7 +660,7 @@ Even if this armour were divine, if it were created by Brahma himself, still the
 
 भूय एवाभ्यवर्षच्च समरे कृष्णपाण्डवौ ॥ २६ ॥  
 शरवर्षेण महता ततोऽहृष्यन्त तावकाः।  
-चक्रुर्वादित्रनिनदान् सिंहनादरवांस्तथा ॥ २७ ॥
+चक्रुर् वादित्र-निनदान् सिंहनादरवांस्तथा ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -775,7 +775,7 @@ Then, Savyasachin commenced to cut off his enemy's car in fragments.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनं च बाणाभ्यां तीक्ष्णाभ्यां विरथीकृतम्।  
-आविध्यद्धस्ततलयोरुभयोरर्जुनस्तदा ॥ ३१ ॥
+आविध्यद्धस्ततलयोर् उभयोर् अर्जुनस् तदा ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -856,7 +856,7 @@ Beholding that great bowman afflicted with the shafts of Dhananjaya and fallen i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं रथैर्बहुसाहस्रैः कल्पितैः कुञ्जरैर्हयैः।  
-पदात्योघैश्च संरब्धैः परिवव्रुर्धनंजयम् ॥ ३४ ॥
+पदात्योघैश्च संरब्धैः परिवव्रुर्धनं-जयम् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -900,7 +900,7 @@ These, with many thousands of cars, well-equipped elephants and horses, as also 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनोऽस्त्रवीर्येण निजघ्ने तां वरूथिनीम्।  
+ततो ऽर्जुनो ऽस्त्रवीर्येण निजघ्ने तां वरूथिनीम्।  
 तत्र व्यङ्गीकृताः पेतुः शतशोऽथ रथद्विपाः ॥ ३६ ॥
 </details>
 
@@ -952,7 +952,7 @@ These, with many thousands of cars, well-equipped elephants and horses, as also 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽर्जुनं वृष्णिवीरस्त्वरितो वाक्यमब्रवीत् ।  
-धनुर्विस्फारयात्यर्थमहं ध्मास्यामि चाम्बुजम् ॥ ३८ ॥
+धनुर्-विस्फारयात्य्-अर्थमहं ध्मास्यामि चाम्बुजम् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1032,9 +1032,9 @@ Kesava meanwhile forcibly and very loudly blew his conch Panchajanya, his face c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(तेनाच्युतोष्ठयुगपूरितमारुतेन  
-शंखान्तरोदरविवृद्धविनिःसृतेन ।  
-नादेन सासुरवियत्सुरलोकपाल-  
+(तेनाच्युतोष्ठ-युग-पूरितम् आरुतेन  
+शंखान्तरोदर-विवृद्ध-विनिःसृतेन ।  
+नादेन सासुर-वियत्सुर-लोक-पाल-  
 मुद्विग्नमीश्वर जगत् स्फुटतीव सर्वम्॥)  
 तस्य शङ्खस्य नादेन धनुषो निःस्वनेन च।  
 निःसत्त्वाश्च ससत्त्वाश्च क्षितौ पेतुस्तदा जनाः ॥ ४१ ॥
@@ -1123,8 +1123,8 @@ Indeed, those mighty bowmen, the protectors of the ruler of Sindhus, suddenly be
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बाणशब्दरवांश्चोग्रान्‌ विमिश्रान्‌ शङ्खनिःस्वनैः ।  
-प्रादुश्चक्रुर्महात्मानः सिंहनादरवानपि ॥ ४४ ॥
+बाण-शब्दरवांश्चोग्रान्‌ विमिश्रान्‌ शङ्खनिःस्वनैः ।  
+प्रादुश् चक्रुर् महात्मानः सिंहनादरवानपि ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1244,7 +1244,7 @@ Then thy car-warriors, beholding Krishna and Dhananjaya, became very much fright
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ कृष्णौ महाभागौ तावका वीक्ष्य दंशितौ।  
-अभ्यद्रवन्त संक्रुद्धास्तदद्भुतमिवाभवत् ॥ ४९ ॥
+अभ्यद्रवन्त संक्रुद्धास् तद् अद्भुतम् इवाभवत् ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

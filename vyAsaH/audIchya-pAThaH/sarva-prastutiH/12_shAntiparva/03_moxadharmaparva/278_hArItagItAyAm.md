@@ -78,7 +78,7 @@ _भीष्मजीने कहा—_ राजन्! जो पुरु�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+(अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 हारीतेन पुरा गीतं तं निबोध युधिष्ठिर॥)
 </details>
 
@@ -276,7 +276,7 @@ One should be fearless; one should refrain from self-laudation.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राणयात्रिकमात्रः स्यान्मात्रालाभेष्वनादृतः ।  
+प्राणयात्रिकमात्रः स्यान्मात्रालाभेष्व् अनादृतः ।  
 अलाभे न विहन्येत लाभश्चैनं न हर्षयेत् ॥ १० ॥
 </details>
 
@@ -346,7 +346,7 @@ He should content himself with only as much as is barely necessary for keeping b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शून्यागारं वृक्षमूलमरण्यमथवा गुहाम् ।  
+शून्यागारं वृक्ष-मूलम् अरण्यम् अथवा गुहाम् ।  
 अज्ञातचर्यां गत्वान्यां ततोऽन्यत्रैव संविशेत् ॥ १३ ॥
 </details>
 
@@ -393,7 +393,7 @@ By association with Yoga and dissociation from company, he should be perfectly e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यतृप्तः सुसंतुष्टः प्रसन्नवदनेन्द्रियः ।  
+नित्यतृप्तः सुसंतुष्टः प्रसन्नवद् अनेन्द्रियः ।  
 विभीर्जप्यपरो मौनी वैराग्यं समुपाश्रितः ॥ १५ ॥
 </details>
 
@@ -441,7 +441,7 @@ One should live, having assumed a status of neutrality with respect to all creat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाचो वेगं मनसः क्रोधवेगं  
-हिंसावेगमुदरोपस्थवेगम् ।  
+हिंसा-वेगमुदरोपस्थ-वेगम् ।  
 एतान् वेगान् विषहेद् वै तपस्वी  
 निन्दा चास्य हृदयं नोपहन्यात् ॥ १७ ॥
 </details>
@@ -516,7 +516,7 @@ Agreeable to all creatures, and without a fixed home, he should be devoted to th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वानप्रस्थगृहस्थाभ्यां न संसृज्येत कर्हिचित्।  
+वानप्रस्थ-गृहस्थाभ्यां न संसृज्येत कर्हिचित्।  
 अज्ञातलिप्सं लिप्सेत न चैनं हर्ष आविशेत् ॥ २० ॥
 </details>
 

@@ -78,7 +78,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वाध्याययज्ञसंसिद्धा दृश्यन्ते बहवो जनाः।  
+स्वाध्याय-यज्ञ-संसिद्धा दृश्यन्ते बहवो जनाः।  
 तपोरताश्च मुनयो येषां लोकाः सनातनाः ॥ ३ ॥
 </details>
 
@@ -133,7 +133,7 @@ They, O Dhananjaya, who always observe the practices of the Rishis by betaking t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वाध्यायनिष्ठान्‌ हि ऋषीन् ज्ञाननिष्ठांस्तथापरान्।  
+स्वाध्यायनिष्ठान्‌ हि ऋषीन् ज्ञान-निष्ठांस् तथापरान्।  
 बुद्ध्येथाः संततं चापि धर्मनिष्ठान् धनंजय ॥ ५ ॥
 </details>
 
@@ -421,7 +421,7 @@ When one cherishes no fear of anything, when one is not feared by anything, when
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विनीतमानमोहश्च बहुसङ्गविवर्जितः ।  
-तदाऽऽत्मज्योतिषः साधोर्निर्वाणमुपपद्यते ॥ १६ ॥
+तदाऽऽत्मज्योतिषः साधोर्निर्वाणम् उपपद्यते ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -518,8 +518,8 @@ The abandonment, however, of such desire would be better for him. There are many
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्यक्षमनुपश्यामि त्वमपि द्रष्टुमर्हसि ।  
-वर्जनं वर्जनीयानामीहमानेन दुष्करम् ॥ १९ ॥
+प्रत्यक्षम् अनुपश्यामि त्वमपि द्रष्टुमर्हसि ।  
+वर्जनं वर्जनीयानाम् ईहमानेन दुष्करम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -659,7 +659,7 @@ Obtaining wealth which is so difficult of acquisition, one burns with grief if o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र गाथां यज्ञगीतां कीर्तयन्ति पुराविदः।  
-त्रयीमुपाश्रितां लोके यज्ञसंस्तरकारिकाम् ॥ २४ ॥
+त्रयीमुपाश्रितां लोके यज्ञ-संस्तर-कारिकाम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -820,7 +820,7 @@ No one, however, can be happy by the acquisition of wealth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये स्वधर्मादपेतेभ्यः प्रयच्छन्त्यल्पबुद्धयः ।  
+ये स्वधर्मादपेतेभ्यः प्रयच्छन्त्य् अल्प-बुद्धयः ।  
 शतं वर्षाणि ते प्रेत्य पुरीषं भुञ्जते जनाः ॥ २९ ॥
 </details>
 

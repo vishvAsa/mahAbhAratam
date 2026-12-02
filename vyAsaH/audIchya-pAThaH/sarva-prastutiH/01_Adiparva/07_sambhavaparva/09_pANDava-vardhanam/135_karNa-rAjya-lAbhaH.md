@@ -33,7 +33,7 @@ title_full = "135 कर्णका रंगभूमिमें प्रव
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दत्तेऽवकाशे पुरुषैर्विस्मयोत्फुल्ललोचनैः ।  
+दत्तेऽवकाशे पुरुषैर् विस्मयोत्फुल्ललोचनैः ।  
 विवेश रङ्गं विस्तीर्णं कर्णः परपुरंजयः ॥ १ ॥
 </details>
 
@@ -66,7 +66,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहजं कवचं बिभ्रत् कुण्डलोद्योतिताननः।  
-सधनुर्बद्धनिस्त्रिंशः पादचारीव पर्वतः ॥ २ ॥
+सधनुर्-बद्ध-निस्त्रिंशः पादचारीव पर्वतः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -99,7 +99,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कन्यागर्भः पृथुयशाः पृथायाः पृथुलोचनः।  
-तीक्ष्णांशोर्भास्करस्यांशः कर्णोऽरिगणसूदनः ॥ ३ ॥
+तीक्ष्णांशोर् भास्करस्यांशः कर्णोऽरिगणसूदनः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -123,8 +123,8 @@ That far-famed destroyer of hostile hosts, the large-eyed Karna, was born of Pri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहर्षभगजेन्द्राणां बलवीर्यपराक्रमः ।  
-दीप्तिकान्तिद्युतिगुणैः सूर्येन्दुज्वलनोपमः ॥ ४ ॥
+सिंहर्ष-भगजेन्द्राणां बलवीर्यपराक्रमः ।  
+दीप्तिकान्ति-द्युति-गुणैः सूर्येन्दु-ज्वलनोपमः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -169,7 +169,7 @@ Begotten by the Sun himself, he was tall in stature like a golden palm tree, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स निरीक्ष्य महाबाहुः सर्वतो रङ्गमण्डलम्।  
-प्रणामं द्रोणकृपयोर्नात्यादृतमिवाकरोत् ॥ ६ ॥
+प्रणामं द्रोण-कृपयोर्नात्यादृतमिवाकरोत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -194,7 +194,7 @@ Handsome in features, he was possessed of countless accomplishments. The mighty-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स समाजजनः सर्वो निश्चलः स्थिरलोचनः।  
-कोऽयमित्यागतक्षोभः कौतूहलपरोऽभवत् ॥ ७ ॥
+कोऽयमित्यागत-क्षोभः कौतूहलपरोऽभवत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -213,7 +213,7 @@ Handsome in features, he was possessed of countless accomplishments. The mighty-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽब्रवीन्मेघगम्भीरस्वरेण वदतां वरः ।  
+सोऽब्रवीन् मेघ-गम्भीर-स्वरेण वदतां वरः ।  
 भ्राता भ्रातरमज्ञातं सावित्रः पाकशासनिम् ॥ ८ ॥
 </details>
 
@@ -491,7 +491,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनाहूतोपसृष्टानामनाहूतोपजल्पिनाम् ।  
+अनाहूतोपसृष्टानामना-हूतोपजल्पिनाम् ।  
 ये लोकास्तान् हतः कर्ण मया त्वं प्रतिपत्स्यसे ॥ १८ ॥
 </details>
 
@@ -572,7 +572,7 @@ O Bharata, speak then in arrows until with arrows I strike off thy head today be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणाभ्यनुज्ञातः पार्थः परपुरंजयः।  
-भ्रातृभिस्त्वरयाऽऽश्लिष्टो रणायोपजगाम तम् ॥ २१ ॥
+भ्रातृभिस् त्वरयाऽऽश्लिष्टो रणायोपजगाम तम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -622,7 +622,7 @@ On the other side, Karna, having been embraced by Duryodhana with his brothers, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सविद्युत्स्यनितैः सेन्द्रायुधपुरोगमैः ।  
-आवृतं गगनं मेघैर्बलाकापङ्क्तिहासिभिः ॥ २३ ॥
+आवृतं गगनं मेघैर् बलाकापङ्क्ति-हासिभिः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -653,7 +653,7 @@ Then the firmament became enveloped in clouds emitting flashes of lightning, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः स्नेहाद्धरिहयं दृष्ट्वा रङ्गावलोकिनम्।  
-भास्करोऽप्यनयन्नाशं समीपोपगतान् घनान् ॥ २४ ॥
+भास्करोऽप्यनयन् नाशं समीपोपगतान् घनान् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -673,7 +673,7 @@ Then the firmament became enveloped in clouds emitting flashes of lightning, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मेघच्छायोपगूढस्तु ततोऽदृश्यत फाल्गुनः ।  
-सूर्यातपपरिक्षिप्तः कर्णोऽपि समदृश्यत ॥ २५ ॥
+सूर्यातप-परिक्षिप्तः कर्णोऽपि समदृश्यत ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -754,7 +754,7 @@ And knowing the state of things, Kunti the daughter of Bhoja, swooned away.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तां तथा मोहमापन्नां विदुरः सर्वधर्मवित्।  
-कुन्तीमाश्वासयामास प्रेष्याभिश्चन्दनोदकैः ॥ २८ ॥
+कुन्तीमाश्वासयामास प्रेष्याभिश् चन्दनोदकैः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -799,7 +799,7 @@ And by the help of female attendants, Vidura, versed in the lore of all duties, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावुद्यतमहाचापौ कृपः शारद्वतोऽब्रवीत् ।  
-द्वन्द्वयुद्धसमाचारे कुशलः सर्वधर्मवित् ॥ ३० ॥
+द्वन्द्व-युद्ध-समाचारे कुशलः सर्वधर्मवित् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -967,10 +967,10 @@ If Phalguna is unwilling to fight with one who is not a king, I will install Kar
 (ततो राजानमामन्त्र्य गाङ्गेयं च पितामहम्।  
 अभिषेकस्य सम्भारान् समानीय द्विजातिभिः॥)  
 ततस्तस्मिन् क्षणे कर्णः सलाजकुसुमैर्घटैः।  
-काञ्चनैः काञ्चने पीठे मन्त्रविद्भिर्महारथः ॥ ३७ ॥  
+काञ्चनैः काञ्चने पीठे मन्त्र-विद्भिर्महारथः ॥ ३७ ॥  
 अभिषिक्तोऽङ्गराज्ये स श्रिया युक्तो महाबलः।  
 (समौलिहारकेयूरैः सहस्ताभरणाङ्गदैः ।  
-राजलिङ्गैस्तथान्यैश्च भूषितो भूषणैः शुभैः॥)  
+राज-लिङ्गैस् तथान्यैश्च भूषितो भूषणैः शुभैः॥)  
 सच्छत्रवालव्यजनो जयशब्दोत्तरेण च ॥ ३८ ॥
 </details>
 

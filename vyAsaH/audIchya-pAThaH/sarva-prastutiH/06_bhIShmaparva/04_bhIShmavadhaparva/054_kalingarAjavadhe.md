@@ -48,7 +48,7 @@ _धृतराष्ट्रने पूछा—_ संजय! दुर�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चरन्तं गदया वीरं दण्डहस्तमिवान्तकम्।  
+चरन्तं गदया वीरं दण्ड-हस्तम् इवान्तकम्।  
 योधयामास समरे कालिङ्गः सह सेनया ॥ २ ॥
 </details>
 
@@ -625,7 +625,7 @@ And beholding that chastiser of foes Bhimasena deprived of his car, Sakradeva ru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हतमात्मसुतं दृष्ट्‌वा कलिङ्गानां जनाधिपः ॥ २५ ॥  
-रथैरनेकसाहस्रैर्भीमस्यावारयद् दिशः ।
+रथैर् अनेक-साहस्रैर् भीमस्यावारयद् दिशः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -658,7 +658,7 @@ And slain by that mace, O king, the son of the ruler of the Kalingas, from his c
 ततो भीमो महावेगां त्यक्त्वा गुर्वीं महागदाम् ॥ २६ ॥  
 निस्त्रिंशमाददे घोरं चिकीर्षुः कर्म दारुणम्।  
 चर्म चाप्रतिमं राजन्नार्षभं पुरुषर्षभ ॥ २७ ॥  
-नक्षत्रैरर्धचन्द्रैश्च शातकुम्भमयैश्चितम् ।
+नक्षत्रैर् अर्ध-चन्द्रैश् च शातकुम्भमयैश्चितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1028,7 +1028,7 @@ His head cut off, that prince of elephants fell down with a loud roar, like a cr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तस्मादवप्लुत्य गजाद् भारत भारतः।  
+ततस् तस्माद् अवप्लुत्य गजाद् भारत भारतः।  
 खड्‌गपाणिरदीनात्मा तस्थौ भूमौ सुदंशितः ॥ ४२ ॥
 </details>
 
@@ -1225,7 +1225,7 @@ And that lord among men, the mighty Bhima, was seen to move over the field with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनश्चरन् मार्गान् सुबहून् प्रत्यदृश्यत ॥ ४९ ॥  
-भ्रान्तमाविद्धमुद्भ्रान्तमाप्लुतं प्रसृतं प्लुतम् ।  
+भ्रान्तमाविद्धम् उद्भ्रान्तम् आप्लुतं प्रसृतं प्लुतम् ।  
 सम्पातं समुदीर्णं च दर्शयामास पाण्डवः ॥ ५० ॥
 </details>
 
@@ -1291,7 +1291,7 @@ Only they that were senseless rushed with loud shouts at him wandering in that g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छिन्नदन्ताग्रहस्ताश्च भिन्नकुम्भास्तथा परे ।  
+छिन्न-दन्ताग्रहस्ताश् च भिन्नकुम्भास्तथा परे ।  
 वियोधाः स्वान्यनीकानि जघ्नुर्भारत वारणाः ॥ ५२ ॥  
 निपेतुरुर्व्यां च तथा विनदन्तो महारवान्।
 </details>
@@ -1375,7 +1375,7 @@ And Bhimasena was seen, O Bharata, to display diverse kinds of motions there. He
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छिन्नगात्रावरकरैर्निहतैश्चापि वारणैः ।  
+छिन्न-गात्रावर-करैर्निहतैश्चापि वारणैः ।  
 आसीद् भूमिः समास्तीर्णा पतितैर्भूधरैरिव ॥ ५७ ॥
 </details>
 
@@ -1479,7 +1479,7 @@ And broken lances, O king, and the head of elephant drivers, and beautiful housi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रासैर्यन्त्रैर्विचित्रैश्च शस्त्रैश्च विमलैस्तथा ॥ ६१ ॥  
+प्रासैर् यन्त्रैर् विचित्रैश् च शस्त्रैश्च विमलैस्तथा ॥ ६१ ॥  
 स चक्रे वसुधां कीर्णां शबलैः कुसुमैरिव।
 </details>
 
@@ -1641,7 +1641,7 @@ And others, beholding him, fled away in terror.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कालिङ्गसैन्यानां प्रमुखे भरतर्षभ ॥ ६७ ॥  
-श्रुतायुषमभिप्रेक्ष्य भीमसेनः समभ्ययात् ।
+श्रुता-युषम् अभिप्रेक्ष्य भीमसेनः समभ्ययात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1671,7 +1671,7 @@ It was thus that that vast force of the Kalingas endued with great activity, sur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमायान्तमभिप्रेक्ष्य कालिङ्गो नवभिः शरैः ॥ ६८ ॥  
+तमायान्तम् अभिप्रेक्ष्य कालिङ्गो नवभिः शरैः ॥ ६८ ॥  
 भीमसेनममेयात्मा प्रत्यविध्यत् स्तनान्तरे ।
 </details>
 
@@ -1697,7 +1697,7 @@ It was thus that that vast force of the Kalingas endued with great activity, sur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कालिङ्गबाणाभिहतस्तोत्रार्दित इव द्विपः ॥ ६९ ॥  
+कालिङ्ग-बाणाभिहत-स्तोत्रार्दित इव द्विपः ॥ ६९ ॥  
 भीमसेनः प्रजज्वाल क्रोधेनाग्निरिवैधितः ।
 </details>
 
@@ -1823,7 +1823,7 @@ And then the mighty Srutayush excited with wrath, shot at Bhima many sharp arrow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स कार्मुकवरोत्सृष्टैर्नवभिर्निशितैः शरैः ॥ ७३ ॥  
+स कार्मुक-वरोत्सृष्टैर्नवभिर् निशितैः शरैः ॥ ७३ ॥  
 समाहतो महाराज कालिङ्गेन महात्मना।  
 संचुक्रुशे भृशं भीमो दण्डाहत इवोरगः ॥ ७४ ॥
 </details>
@@ -1903,7 +1903,7 @@ And he also despatched Satyadeva and Satya to the abode of Yama.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पुनरमेयात्मा नाराचैर्निशितैस्त्रिभिः ।  
+ततः पुनरमेयात्मा नाराचैर् निशितैस्त्रिभिः ।  
 केतुमन्तं रणे भीमोऽगमयद् यमसादनम् ॥ ७७ ॥
 </details>
 
@@ -1959,7 +1959,7 @@ Then the Kshatriyas of the Kalinga country, excited with rage and supported by m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शक्तिगदाखड्‌गतोमरर्ष्टिपरश्वधैः ।  
+ततः शक्तिगदाखड्‌गतो-मरर्ष्टिपरश्वधैः ।  
 कलिङ्गाश्च ततो राजन् भीमसेनमवाकिरन् ॥ ७९ ॥
 </details>
 
@@ -2111,7 +2111,7 @@ And all the combatants and all the animals shook with terror.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वकालिङ्गसैन्यानां मनांसि समकम्पयत् ।  
+सर्व-कालिङ्ग-सैन्यानां मनांसि समकम्पयत् ।  
 मोहश्चापि कलिङ्गानामाविवेश परंतप ॥ ८६ ॥
 </details>
 
@@ -2166,7 +2166,7 @@ When, however, they were rallied again, the commander of the Pandava army (Dhris
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनभयत्रस्तं सैन्यं च समकम्पत।  
-क्षोभ्यमाणमसम्बाधं ग्राहेणेव महत् सरः ॥ ८९ ॥
+क्षोभ्यमाणम् असम्बाधं ग्राहेणेव महत् सरः ॥ ८९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2605,7 +2605,7 @@ Thereupon, Satyaki and Bhimasena and Dhrishtadyumna of Prishata's race, rushed t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिवार्य तु ते सर्वे गाङ्गेयं तरसा रणे।  
-त्रिभिस्त्रिभिः शरैर्घोरै र्भीष्ममानर्च्छुरोजसा ॥ १०८ ॥
+त्रिभिस्त्रिभिः शरैर्घोरै र्भीष्म-मानर्च्छुरोजसा ॥ १०८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2641,7 +2641,7 @@ And all of them quickly surrounding Ganga's son in battle, pierced Bhishma, each
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्यविध्यत तान् सर्वान् पिता देवव्रतस्तव।  
-यतमानान् महेष्वासांस्त्रिभिस्त्रिभिरजिह्मगैः ॥ १०९ ॥
+यतमानान् महेष्वासांस्त्रिभिस्त्रिभिर् अजिह्मगैः ॥ १०९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2742,7 +2742,7 @@ And Dhrishtadyumna quickly taking up that foremost of car-warriors on his own ca
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शैक्यायसीं गुर्वीं प्रगृह्य बलवान् गदाम्।  
-भीमसेनस्ततस्तूर्णं पुप्लुवे मनुजर्षभ ॥ ११३ ॥
+भीम-सेनस्ततस्-तूर्णं पुप्लुवे मनुजर्षभ ॥ ११३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2787,7 +2787,7 @@ And Satyaki then from desire of doing what was agreeable to Bhima, felled with h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मस्तु निहते तस्मिन् सारथौ रथिनां वरः।  
-वातायमानैस्तैरश्वैरपनीतो रणाजिरात् ॥ ११५ ॥
+वातायमानैस् तैरश्वैर् अपनीतो रणाजिरात् ॥ ११५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2872,8 +2872,8 @@ And slaying all the Kalingas, he stayed in the midst of the troops, and none, O 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नस्तमारोप्य स्वरथे रथिनां वरः।  
-पश्यतां सर्वसैन्यानामपोवाह यशस्विनम् ॥ ११८ ॥
+धृष्टद्युम्नस् तम् आरोप्य स्वरथे रथिनां वरः।  
+पश्यतां सर्व-सैन्यानाम् अपोवाह यशस्विनम् ॥ ११८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

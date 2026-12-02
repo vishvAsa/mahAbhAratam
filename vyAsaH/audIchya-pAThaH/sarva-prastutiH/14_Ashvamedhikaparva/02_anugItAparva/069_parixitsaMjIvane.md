@@ -86,7 +86,7 @@ Beholding the princess fallen on the earth deprived of her son and with her body
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुहूर्तमिव राजेन्द्र पाण्डवानां निवेशनम्।  
-अप्रेक्षणीयमभवदार्तस्वनविनादितम् ॥ ३ ॥
+अप्रेक्षणीयमभवदार्तस्वन-विनादितम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -362,7 +362,7 @@ Behold myself, exceedingly afflicted with grief, and resembling a deer pierced b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं विप्रलपन्तीं तु दृष्ट्वा निपतितां पुनः।  
-उत्तरां तां स्त्रियं सर्वाः पुनरुत्थापयंस्ततः ॥ १४ ॥
+उत्तरां तां स्त्रियं सर्वाः पुनर्-उत्थापयंस्ततः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

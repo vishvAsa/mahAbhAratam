@@ -23,7 +23,7 @@ title_full = "009 युधिष्ठिरका वानप्रस्थ 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुहूर्तं तावदेकाग्रो मनःश्रोत्रेऽन्तरात्मनि ।  
+मुहूर्तं तावदेकाग्रो मनःश्रोत्रे ऽन्तरात्मनि ।  
 धारयन्नपि तच्छ्रुत्वा रोचेत वचनं मम ॥ १ ॥
 </details>
 
@@ -145,7 +145,7 @@ I shall not, for thy sake, tread along the path thou recommendest.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जुह्वानोऽग्निं यथाकालमुभौ कालावुपस्पृशन् ।  
-कृशः परिमिताहारश्चर्मचीरजटाधरः ॥ ५ ॥
+कृशः परिमिताहारश्चर्म-चीर-जटाधरः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -164,7 +164,7 @@ I shall not, for thy sake, tread along the path thou recommendest.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शीतवातातपसहः क्षुत्पिपासाश्रमक्षमः ।  
+शीतवातातपसहः क्षुत्-पिपासा-श्रम-क्षमः ।  
 तपसा विधिदृष्टेन शरीरमुपशोषयन् ॥ ६ ॥
 </details>
 
@@ -245,7 +245,7 @@ Pouring libations on the: fire at due hours, and performing ablutions at morn an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वानप्रस्थजनस्यापि दर्शनं कुलवासिनाम् ।  
-नाप्रियाण्याचरिष्यामि किंपुनर्ग्रामवासिनाम् ॥ ९ ॥
+नाप्रियाण्याचरिष्यामि किं-पुनर् ग्राम-वासिनाम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -302,7 +302,7 @@ Or, living alone and observing the vow of taciturnity, with my head shaved clean
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमारण्यशास्त्राणामुग्रमुग्रतरं विधिम् ।  
+एवम् आरण्य-शास्त्राणाम् उग्रमुग्रतरं विधिम् ।  
 सेवमानः प्रतीक्षिष्ये देहस्यास्य समापनम् ॥ ११ ॥
 </details>
 
@@ -327,7 +327,7 @@ Restraining all my senses, I shall always be of a cheerful face.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवैकोऽहमेकाहमेकैकस्मिन् वनस्पतौ ।  
+अथवैकोऽहम् एकाहम् एकैकस्मिन् वनस्पतौ ।  
 चरन् भैक्ष्यं मुनिर्मुण्डः क्षपयिष्ये कलेवरम् ॥ १२ ॥
 </details>
 
@@ -352,8 +352,8 @@ Restraining all my senses, I shall always be of a cheerful face.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पांसुभिः समभिच्छन्नः शून्यागारप्रतिश्रयः ।  
-वृक्षमूलनिकेतो वा त्यक्तसर्वप्रियाप्रियः ॥ १३ ॥
+पांसुभिः समभिच्छन्नः शून्यागार-प्रतिश्रयः ।  
+वृक्षमूलनिकेतो वा त्यक्त–सर्व-प्रियाप्रियः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -377,7 +377,7 @@ Without asking anybody about the way, proceeding along any route that I may happ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न शोचन्न प्रहृष्यंश्च तुल्यनिन्दात्मसंस्तुतिः।  
+न शोचन्न प्रहृष्यंश्च तुल्य-निन्दात्म-संस्तुतिः।  
 निराशीर्निर्ममो भूत्वा निर्द्वन्द्वो निष्परिग्रहः ॥ १४ ॥
 </details>
 
@@ -433,7 +433,7 @@ Regardless of whither I may proceed, I shall not look behind. Divesting myself o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जङ्गमाजङ्गमान् सर्वानविहिंसंश्चतुर्विधान् ।  
+जङ्गमाजङ्गमान् सर्वान-विहिंसंश्चतुर्विधान् ।  
 प्रजाः सर्वाः स्वधर्मस्थाः समः प्राणभृतः प्रति ॥ १६ ॥
 </details>
 
@@ -470,7 +470,7 @@ Nature always walks ahead; hence, food and drink will somehow be accomplished.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चाप्यवहसन् कञ्चिन्न कुर्वन् भ्रुकुटीः क्वचित्।  
-प्रसन्नवदनो नित्यं सर्वेन्द्रियसुसंयतः ॥ १७ ॥
+प्रसन्नवदनो नित्यं सर्वेन्द्रिय-सुसंयतः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -550,7 +550,7 @@ I shall not think of those pairs of opposites that stand in the way of such a li
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वभावस्तु प्रयात्यग्रे प्रभवन्त्यशनान्यपि ।  
+स्वभावस्तु प्रयात्यग्रे प्रभवन्त्य् अशनान्य् अपि ।  
 द्वन्द्वानि च विरुद्धानि तानि सर्वाण्यचिन्तयन् ॥ २० ॥
 </details>
 
@@ -679,7 +679,7 @@ I shall behave neither like one that is fond of life nor like one that is about 
 
 जीवितं मरणं चैव नाभिनन्दन्न च द्विषन्।  
 वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षतः ॥ २५ ॥  
-नाकल्याणं न कल्याणं चिन्तयन्नुभयोस्तयोः।
+नाकल्याणं न कल्याणं चिन्तयन्नुभयोस् तयोः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -715,7 +715,7 @@ If one strikes off one arm of mine and another smears the other arm with sandal-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-याः काश्चिज्जीवता शक्याः कर्तुमभ्युदयक्रियाः।  
+याः काश्चिज्जीवता शक्याः कर्तुम् अभ्युदय-क्रियाः।  
 सर्वास्ताः समभित्यज्य निमेषादिव्यवस्थितः ॥ २६ ॥
 </details>
 
@@ -747,8 +747,8 @@ If one strikes off one arm of mine and another smears the other arm with sandal-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषु नित्यमसक्तश्च त्यक्तसर्वेन्द्रियक्रियः ।  
-सुपरित्यक्तसंकल्पः सुनिर्णिक्तात्मकल्मषः ॥ २७ ॥
+तेषु नित्यमसक्तश्च त्यक्त-सर्वेन्द्रिय-क्रियः ।  
+सुपरित्यक्त-संकल्पः सुनिर्णिक्तात्म-कल्मषः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -834,7 +834,7 @@ When the period of their life runs out, casting off their weakened bodies, they 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुशलाकुशलान्येके कृत्वा कर्माणि मानवाः।  
-कार्यकारणसंश्लिष्टं स्वजनं नाम बिभ्रति ॥ ३० ॥
+कार्य-कारण-संश्लिष्टं स्वजनं नाम बिभ्रति ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -913,7 +913,7 @@ Even thus, endued with actions, creatures come into this wheel of life that is c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जन्ममृत्युजराव्याधिवेदनाभिरभिद्रुतम् ।  
+जन्म-मृत्यु–जरा-व्याधि-वेदनाभिर् अभिद्रुतम् ।  
 अपारमिव चास्वस्थं संसारं त्यजतः सुखम् ॥ ३३ ॥
 </details>
 
@@ -1034,7 +1034,7 @@ Reflecting on these circumstances, this nectar of wisdom hath come to me. Having
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतया संततं धृत्या चरन्नेवंप्रकारया।  
-जन्ममृत्युजराव्याधिवेदनाभिरभिद्रुतम् ।  
+जन्म-मृत्यु–जरा-व्याधि-वेदनाभिर् अभिद्रुतम् ।  
 देहं संस्थापयिष्यामि निर्भयं मार्गमास्थितः ॥ ३७ ॥
 </details>
 

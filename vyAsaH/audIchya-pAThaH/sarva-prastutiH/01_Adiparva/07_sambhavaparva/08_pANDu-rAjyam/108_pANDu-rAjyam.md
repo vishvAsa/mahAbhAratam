@@ -170,7 +170,7 @@ And the draught cattle were all happy and the birds and other animals rejoiced e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मक्रिया यज्ञशीलाः सत्यव्रतपरायणाः ।  
-अन्योन्यप्रीतिसंयुक्ता व्यवर्धन्त प्रजास्तदा ॥ ६ ॥
+अन्योन्य-प्रीति-संयुक्ता व्यवर्धन्त प्रजास्तदा ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -195,7 +195,7 @@ And the flowers became fragrant and the fruits became sweet; the cities and town
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मानक्रोधविहीनाश्च नरा लोभविवर्जिताः ।  
-अन्योन्यमभ्यनन्दन्त धर्मोत्तरमवर्तत ॥ ७ ॥
+अन्योन्यम् अभ्यनन्दन्त धर्मोत्तरमवर्तत ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -215,7 +215,7 @@ And the flowers became fragrant and the fruits became sweet; the cities and town
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन्महोदधिवत् पूर्णं नगरं वै व्यरोचत।  
-द्वारतोरणनिर्यूहैर्युक्तमभ्रचयोपमैः ॥ ८ ॥
+द्वार–तोरण–निर्यूहैर् युक्तम् अभ्रचयोपमैः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -239,7 +239,7 @@ And the flowers became fragrant and the fruits became sweet; the cities and town
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रासादशतसम्बाधं महेन्द्रपुरसंनिभम् ।  
+प्रासादशतसम्बाधं महेन्द्र–पुर-संनिभम् ।  
 नदीषु वनखण्डेषु वापीपल्वलसानुषु ।  
 काननेषु च रम्येषु विजह्रुर्मुदिता जनाः ॥ ९ ॥
 </details>
@@ -319,7 +319,7 @@ And all over that delightful country whose prosperity was thus increased by the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कूपारामसभावाप्यो ब्राह्मणावसथास्तथा ।  
-बभूवुः सर्वर्द्धियुतास्तस्मिन् राष्ट्रे सदोत्सवाः ॥ १२ ॥
+बभूवुः सर्वर्द्धियुतास् तस्मिन् राष्ट्रे सदोत्सवाः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -465,7 +465,7 @@ And Dhritarashtra and Pandu and Vidura of great intelligence were from their bir
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संस्कारैः संस्कृतास्ते तु व्रताध्ययनसंयुताः।  
+संस्कारैः संस्कृतास्ते तु व्रताध्ययन-संयुताः।  
 श्रमव्यायामकुशलाः समपद्यन्त यौवनम् ॥ १८ ॥
 </details>
 
@@ -522,7 +522,7 @@ And the children, having passed through the usual rites of their order, devoted 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतिहासपुराणेषु नानाशिक्षासु बोधिताः ।  
-वेदवेदाङ्गतत्त्वज्ञाः सर्वत्र कृतनिश्चयाः ॥ २० ॥
+वेद-वेदाङ्ग-तत्त्वज्ञाः सर्वत्र कृतनिश्चयाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -546,7 +546,7 @@ And they grew up into fine young men skilled in the Vedas and all athletic sport
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्डुर्धनुषि विक्रान्तो नरेष्वभ्यधिकोऽभवत् ।  
+पाण्डुर्धनुषि विक्रान्तो नरेष्व् अभ्यधिको ऽभवत् ।  
 अन्येभ्यो बलवानासीद् धृतराष्ट्रो महीपतिः ॥ २१ ॥
 </details>
 
@@ -611,7 +611,7 @@ And Pandu, possessed of great prowess, excelled all men in archery while Dhritar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रणष्टं शन्तनोर्वंशं समीक्ष्य पुनरुद्‌धृतम्।  
-ततो निर्वचनं लोके सर्वराष्ट्रेष्ववर्तत ॥ २३ ॥
+ततो निर्वचनं लोके सर्व-राष्ट्रेष्व् अवर्तत ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -643,7 +643,7 @@ And Pandu, possessed of great prowess, excelled all men in archery while Dhritar
 
 वीरसूनां काशिसुते देशानां कुरुजाङ्गलम्।  
 सर्वधर्मविदां भीष्मः पुराणां गजसाह्वयम् ॥ २४ ॥  
-धृतराष्ट्रस्त्वचक्षुष्ट्‌वाद् राज्यं न प्रत्यपद्यत।  
+धृत-राष्ट्रस्त्वचक्षुष्ट्‌वाद् राज्यं न प्रत्यपद्यत।  
 पारसवत्वाद् विदुरो राजा पाण्डुर्बभूव ह ॥ २५ ॥
 </details>
 

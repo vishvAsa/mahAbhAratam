@@ -24,7 +24,7 @@ title_full = "017 कौरवमहारथियोंका युद्ध�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा स भगवान् व्यासः कृष्णद्वैपायनोऽब्‌वीत्।  
-तथैव सहिताः सर्वे समाजग्मुर्महीक्षितः ॥ १ ॥
+तथैव सहिताः सर्वे समाजग्मुर् महीक्षितः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -148,7 +148,7 @@ Carnivorous jackals and crows, expecting dead bodies to feast upon, began to utt
 
 अहन्यहनि पार्थानां वृद्धः कुरुपितामहः।  
 भरद्वाजात्मजश्चैव प्रातरुत्थाय संयतौ ॥ ५ ॥  
-जयोऽस्तु पाण्डुपुत्राणामित्यूचतुररिंदमौ ।  
+जयोऽस्तु पाण्डु-पुत्राणाम् इत्य् ऊचतुर् अरिंदमौ ।  
 युयुधाते तवार्थाय यथा स समयः कृतः ॥ ६ ॥
 </details>
 
@@ -183,7 +183,7 @@ Every day the old grandsire of the Kurus, and the son of Bharadwaja, rising from
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वधर्मविशेषज्ञः पिता देवव्रतस्तव ।  
+सर्व-धर्म-विशेष-ज्ञः पिता देवव्रतस्तव ।  
 समानीय महीपालानिदं वचनमब्रवीत् ॥ ७ ॥
 </details>
 
@@ -234,7 +234,7 @@ Thy father Devavrata, fully conversant with every duty, summoning all the kings,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष वः शाश्वतः पन्थाः पूर्वैः पूर्वतरैः कृतः।  
-सम्भावयध्वमात्मानमव्यग्रमनसो युधि ॥ ९ ॥
+सम्भावयध्वम् आत्मानम् अव्यग्र-मनसो युधि ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -394,7 +394,7 @@ Without Karna then, thy sons and all the kings on thy side proceeded, making the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतैश्छत्रैः पताकाभिर्ध्वजवारणवाजिभिः ।  
+श्वेतैश्छत्रैः पताकाभिर् ध्वज–वारण-वाजिभिः ।  
 तान्यनीकानि शोभन्ते रथैरथ पदातिभिः ॥ १५ ॥
 </details>
 
@@ -466,7 +466,7 @@ And their divisions shone brightly, O king, with white umbrellas, banners, stand
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तालेन महता भीष्मः पञ्चतारेण केतुना।  
-विमलादित्यसंकाशस्तस्थौ कुरुचमूपरि ॥ १८ ॥
+विमलादित्य-संकाशस्तस्थौ कुरुचमूपरि ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -517,7 +517,7 @@ Those mighty bowmen of royal birth, O bull of Bharata's race, that were on thy s
 
 स तु गोवासनः शैब्यः सहितः सर्वराजभिः।  
 ययौ मातङ्गराजेन राजार्हेण पताकिना।  
-पद्मवर्णस्त्वनीकानां सर्वेषामग्रतः स्थितः ॥ २० ॥  
+पद्म-वर्णस् त्वनीकानां सर्वेषामग्रतः स्थितः ॥ २० ॥  
 अश्वत्थामा ययौ यत्तः सिंहलाङ्‌गूलकेतुना।
 </details>
 
@@ -558,10 +558,10 @@ And Aswatthaman, of the complexion of the lotus, went out ready for every emerge
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुतायुधश्चित्रसेनः पुरुमित्रो विविंशतिः ॥ २१ ॥  
+श्रुतायुधश् चित्र-सेनः पुरुमित्रो विविंशतिः ॥ २१ ॥  
 शल्यो भूरिश्रवाश्चैव विकर्णश्च महारथः।  
 एते सप्त महेष्वासा द्रोणपुत्रपुरोगमाः ॥ २२ ॥  
-स्यन्दनैर्वरवर्माणो भीष्मस्यासन् पुरोगमाः ।
+स्यन्दनैर् वर-वर्माणो भीष्मस्यासन् पुरोगमाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -647,7 +647,7 @@ And Srutayudha and Chitrasena and Purumitra and Vivinsati, and Salya and Bhurisr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनेकशतसाहस्रमनीकमनुकर्षतः ॥ २५ ॥  
+अनेक-शत-साहस्र-मनीकम् अनुकर्षतः ॥ २५ ॥  
 महान् दुर्योधनस्यासीन्नागो मणिमयो ध्वजः।
 </details>
 
@@ -733,7 +733,7 @@ On a costly car with his standard bearing the device of a bull, and guiding the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदङ्गपतिना गुप्तं कृपेण च मनस्विना।  
-शारदाम्बुधरप्रख्यं प्राच्यानां सुमहद् बलम् ॥ २८ ॥
+शारदाम्बु-धर-प्रख्यं प्राच्यानां सुमहद् बलम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -819,7 +819,7 @@ A hundred thousand cars, eight thousand elephants, and sixty thousand cavalry we
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्सिन्धुपतिना राज्ञा पालितं ध्वजिनीमुखम्।  
-अनन्तरथनागाश्वमशोभत महद् बलम् ॥ ३१ ॥
+अनन्तरथनागाश्वम् अशोभत महद् बलम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -945,7 +945,7 @@ And the ruler of the Kalingas, with his tall standard effulgent as fire, with hi
 
 तेजसा दीप्यमानस्तु वारणोत्तममास्थितः ।  
 भगदत्तो ययौ राजा यथा वज्रधरस्तथा ॥ ३६ ॥  
-गजस्कन्धगतावास्तां भगदत्तेन सम्मितौ ।  
+गजस्-कन्धगतावास्तां भगदत्तेन सम्मितौ ।  
 विन्दानुविन्दावावन्त्यौ केतुमन्तमनुव्रतौ ॥ ३७ ॥
 </details>
 

@@ -84,7 +84,7 @@ _भीष्मजीने कहा—_ राजन्! ब्राह्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विकर्मस्थाश्च नोपेक्ष्या विप्रा राज्ञा कथञ्चन।  
-इति राज्ञां पुरावृत्तमभिजल्पन्ति साधवः ॥ ३ ॥
+इति राज्ञां पुरावृत्तम् अभिजल्पन्ति साधवः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -129,7 +129,7 @@ The righteous say that this is the ancient custom of kings. That king, O monarch
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिशस्तमिवात्मानं मन्यन्ते येन कर्मणा।  
-तस्माद् राजर्षयः सर्वे ब्राह्मणानन्वपालयन् ॥ ५ ॥
+तस्माद् राजर्षयः सर्वे ब्राह्मणान् अन्व-पालयन् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -158,7 +158,7 @@ In consequence of such a circumstance, kings regard themselves to be worthy of r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 गीतं कैकेयराजेन ह्रियमाणेन रक्षसा ॥ ६ ॥
 </details>
 
@@ -245,7 +245,7 @@ _यह देख राजाने उस राक्षससे कहा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न च मे ब्राह्मणोऽविद्वान्नाव्रती नाप्यसोमपः।  
+न च मे ब्राह्मणो ऽविद्वान्नाव्रती नाप्यसोमपः।  
 नानाहिताग्निर्नायज्वा मामकान्तरमाविशः ॥ ९ ॥
 </details>
 
@@ -275,7 +275,7 @@ There is no Brahmana in my dominions who is not possessed of learning or who is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानाप्रदक्षिणैर्यज्ञैर्यजन्ते विषये मम ।  
+नाना-प्रदक्षिणैर् यज्ञैर् यजन्ते विषये मम ।  
 नाधीते नाव्रती कश्चिन्मामकान्तरमाविशः ॥ १० ॥
 </details>
 
@@ -346,8 +346,8 @@ The Brahmanas in my kingdom teach, study, sacrifice, officiate at other's sacrif
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न याचन्ते प्रयच्छन्ति सत्यधर्मविशारदाः।  
-नाध्यापयन्त्यधीयन्ते यजन्ते याजयन्ति न ॥ १३ ॥  
-ब्राह्मणान् परिरक्षन्ति संग्रामेष्वपलायिनः ।  
+नाध्यापयन्त्य् अधीयन्ते यजन्ते याजयन्ति न ॥ १३ ॥  
+ब्राह्मणान् परिरक्षन्ति संग्रामेष्व् अपलायिनः ।  
 क्षत्रिया मे स्वकर्मस्था मामकान्तरमाविशः ॥ १४ ॥
 </details>
 
@@ -379,7 +379,7 @@ The Kshatriyas in my kingdom are all devoted to the duties or their order. They 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृषिगोरक्षवाणिज्यमुपजीवन्त्यमायया ।  
+कृषि–गोरक्षवाणि-ज्यमुपजीवन्त्यमायया ।  
 अप्रमत्ताः क्रियावन्तः सुव्रताः सत्यवादिनः ॥ १५ ॥  
 संविभागं दमं शौचं सौहृदं च व्यपाश्रिताः।  
 मम वैश्याः स्वकर्मस्था मामकान्तरमाविशः ॥ १६ ॥
@@ -523,7 +523,7 @@ I support the helpless and the old, the weak, the ill, and women (without guardi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाब्रह्मचारी भिक्षावान्भिक्षुर्वाऽब्रह्मचर्यवान् ।  
+नाब्रह्मचारी भिक्षावान् भिक्षुर्वाऽब्रह्मचर्यवान् ।  
 अनृत्विजा हुतं नास्ति मामकान्तरमाविशः ॥ २२ ॥
 </details>
 
@@ -551,7 +551,7 @@ No one who is not a Ritwij pours libations (of clarified butter) upon the sacrif
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (कृतं राज्यं मया सर्वं राज्यस्थेनापि कार्यवत्।  
-नाहं व्युत्क्रमितः सत्यान्मामकान्तरमाविशः ॥)
+नाहं व्युत्क्रमितः सत्यान् मामकान्तरमाविशः ॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -597,7 +597,7 @@ No one who is not a Ritwij pours libations (of clarified butter) upon the sacrif
 
 (शुक्लकर्मास्मि सर्वत्र न दुर्गतिभयं मम।  
 धर्मचारी गृहस्थश्च मामकान्तरमाविशः ॥)  
-आत्मविज्ञानसम्पन्नस्तपस्वी सर्वधर्मवित् ।  
+आत्म-विज्ञान-सम्पन्नस् तपस्वी सर्वधर्मवित् ।  
 स्वामी सर्वस्य राष्ट्रस्य धीमान् मम पुरोहितः ॥ २४ ॥
 </details>
 
@@ -788,7 +788,7 @@ By gifts I desire to acquire knowledge, and by truth and the protection of Brahm
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यक्षरक्षःपिशाचेभ्यो नासुरेभ्यः कथञ्चन ।  
+यक्ष-रक्षः-पिशाचेभ्यो नासुरेभ्यः कथञ्चन ।  
 भयमुत्पद्यते तत्र यत्र विप्राः सुसंयताः॥)
 </details>
 
@@ -948,7 +948,7 @@ For the sake of righteousness, those Brahmanas that are not observant of the dut
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं यो वर्तते राजा पौरजानपदेष्विह।  
-अनुभूयेह भद्राणि प्राप्नोतीन्द्रसलोकताम् ॥ ३४ ॥
+अनुभूयेह भद्राणि प्राप्नोतीन्द्रस-लोकताम् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

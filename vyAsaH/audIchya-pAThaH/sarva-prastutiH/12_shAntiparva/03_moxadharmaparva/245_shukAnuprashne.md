@@ -60,7 +60,7 @@ _शुकदेवजीने पूछा—_ पिताजी! ब्र�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राप्य संस्कारमेताभ्यामाश्रमाभ्यां ततः परम्।  
+प्राप्य संस्कारम् एताभ्याम् आश्रमाभ्यां ततः परम्।  
 यत्कार्यं परमार्थं तु तदिहैकमनाः शृणु ॥ २ ॥
 </details>
 
@@ -86,7 +86,7 @@ _व्यासजीने कहा—_ बेटा! ब्रह्मच�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कषायं पाचयित्वाऽऽशु श्रेणिस्थानेषु च त्रिषु।  
-प्रव्रजेच्च परं स्थानं पारिव्राज्यमनुत्तमम् ॥ ३ ॥
+प्रव्रजेच्च परं स्थानं पारिव्राज्यम् अनुत्तमम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -117,7 +117,7 @@ Do thou then pass thy days, having acquired that purity. Listen also to me. One 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत् भवानेवमभ्यस्थ वर्ततां श्रूयतां तथा।  
-एक एव चरेद् धर्मं सिद्ध्यर्थमसहायवान् ॥ ४ ॥
+एक एव चरेद् धर्मं सिद्ध्य्-अर्थम् असहायवान् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -143,7 +143,7 @@ Do thou then pass thy days, having acquired that purity. Listen also to me. One 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकश्चरति यः पश्यन् न जहाति न हीयते।  
-अनग्निरनिकेतश्च ग्राममन्नार्थमाश्रयेत् ॥ ५ ॥
+अनग्निरनिकेतश्च ग्रामम् अन्नार्थमाश्रयेत् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -167,7 +167,7 @@ Eating little and that even under proper regulations, he should not eat more tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्वस्तनविधाता स्यान्मुनिर्भावसमाहितः ।  
+अश्वस्तनविधाता स्यान्मुनिर्भाव-समाहितः ।  
 लघ्वाशी नियताहारः सकृदन्ननिषेविता ॥ ६ ॥
 </details>
 
@@ -365,7 +365,7 @@ Him the gods know for a Brahmana who is afraid of company as of a snake; of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न क्रुद्ध्येन्न प्रहृष्येच्च मानितोऽमानितश्च यः।  
-सर्वभूतेष्वभयदस्तं देवा ब्राह्मणं विदुः ॥ १४ ॥
+सर्व-भूतेष्वभयदस्तं देवा ब्राह्मणं विदुः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -485,7 +485,7 @@ One in the observance of the last mode of life should not view death with joy. N
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहिंसकः समः सत्यो धृतिमान् नियतेन्द्रियः।  
-शरण्यः सर्वभूतानां गतिमाप्नोत्यनुत्तमाम् ॥ २० ॥
+शरण्यः सर्वभूतानां गतिम् आप्नोत्य् अनुत्तमाम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -576,7 +576,7 @@ On the other hand, such a person succeeds in transcending death. Him the gods kn
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निराशिषमनारम्भं निर्नमस्कारमस्तुतिम् ।  
+निराशिषमनारम्भं निर्नमस्कारम् अस्तुतिम् ।  
 निर्मुक्तं बन्धनैः सर्वैस्तं देवा ब्राह्मणं विदुः ॥ २४ ॥
 </details>
 
@@ -605,7 +605,7 @@ That man who does not pour into his open mouth even the five or six mouthfuls th
 
 सर्वाणि भूतानि सुखे रमन्ते  
 सर्वाणि दुःखस्य भृशं त्रसन्ते।  
-तेषां भयोत्पादनजातखेदः  
+तेषां भयोत्पादन-जात-खेदः  
 कुर्यान्न कर्माणि हि श्रद्दधानः ॥ २५ ॥
 </details>
 
@@ -630,7 +630,7 @@ That man who does not pour into his open mouth even the five or six mouthfuls th
 दानं हि भूताभयदक्षिणायाः  
 सर्वाणि दानान्यधितिष्ठतीह ।  
 तीक्ष्णां तनुं यः प्रथमं जहाति  
-सोऽऽनन्त्यमाप्नोत्यभयं प्रजाभ्यः ॥ २६ ॥
+सोऽऽनन्त्यमाप्नोत्य् अभयं प्रजाभ्यः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -843,7 +843,7 @@ He of whom no creature is afraid, has never to fear any creature.
 यः सम्प्रसादो जगतः शरीरं  
 सर्वान् स लोकानधिगच्छतीह ।  
 तस्मिन् हितं तर्पयतीह देवां-  
-स्ते वै तृप्तास्तर्पयन्त्यास्यमस्य ॥ ३३ ॥
+स्ते वै तृप्तास्तर्पयन्त्यास्यम् अस्य ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -865,7 +865,7 @@ He of whom no creature is afraid, has never to fear any creature.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेजोमयो नित्यमयः पुराणो  
-लोकाननन्तानभयानुपैति ।  
+लोकाननन्तान-भयानुपैति ।  
 भूतानि यस्मान्न त्रसन्ते कदाचित्  
 स भूतानां न त्रसते कदाचित् ॥ ३४ ॥
 </details>
@@ -931,8 +931,8 @@ He who never does anything censurable and who never censures another, is said to
 
 अरोषमोहः समलोष्टकाञ्चनः  
 प्रहीणकोशो गतसंधिविग्रहः ।  
-अपेतनिन्दास्तुतिरप्रियाप्रिय-  
-श्चरन्नुदासीनवदेष भिक्षुकः ॥ ३६ ॥
+अपेत-निन्दास्तुतिर् अप्रियाप्रिय-  
+श्चरन्नुदासीन् अवद् एष भिक्षुकः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

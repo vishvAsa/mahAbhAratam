@@ -27,7 +27,7 @@ title_full = "019 प्रद्युम्नके द्वारा शा
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तस्तु कौन्तेय सूतपुत्रस्ततोऽब्रवीत् ।  
+एवमुक्तस्तु कौन्तेय सूत-पुत्रस् ततो ऽब्रवीत् ।  
 प्रद्युम्नं बलिनां श्रेष्ठं मधुरं श्लक्ष्णमञ्जसा ॥ १ ॥
 </details>
 
@@ -265,7 +265,7 @@ And, O king, struck with the whip and pulled by the reins those excellent steeds
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते हस्तलाघवोपेतं विज्ञाय नृप दारुकिम्।  
-दह्यमाना इव तदा नास्पृशंश्चरणैर्महीम् ॥ १० ॥
+दह्यमाना इव तदा नास्पृशंश्चरणैर् महीम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -355,7 +355,7 @@ And the lord of Saubha, unable to bear that manoeuvre of Pradyumna, instantly se
 भूय एव महाबाहो प्रययावपसव्यतः ॥ १३ ॥  
 ततो बाणान् बहुविधान् पुनरेव स सौभराट्।  
 मुमोच तनये वीर मम रुक्मिणिनन्दने ॥ १४ ॥  
-तानप्राप्ताञ्छितैर्बाणैश्चिच्छेद परवीरहा ।  
+तान-प्राप्ताञ्छितैर् बाणैश् चिच्छेद परवीरहा ।  
 रौक्मिणेयः स्मितं कृत्वा दर्शयन् हस्तलाघवम् ॥ १५ ॥  
 छिन्नान्‌ दृष्ट्वा तु तान् बाणान् प्रद्युम्नेन च सौभराट्।  
 आसुरीं दारुणीं मायामास्थाय व्यसृजच्छरान् ॥ १६ ॥
@@ -401,7 +401,7 @@ Finding his arrows cut by Pradyumna, the lord of Saubha, having recourse to the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रयुज्यमानमाज्ञाय दैतेयास्त्रं महाबलम् ।  
-ब्रह्मास्त्रेणान्तराच्छित्त्वा मुमोचान्यान् पतत्रिणः ॥ १७ ॥
+ब्रह्मास्त्रेणान्तराच् छित्त्वा मुमोचान्यान् पतत्रिणः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -471,7 +471,7 @@ And at those wounds Salwa fell down senseless. And on the mean-minded Salwa fall
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमर्चितं सर्वदशार्हपूगै-  
-राशीविषाग्निज्वलनप्रकाशम् ।  
+राशी-विषाग्नि-ज्वलन-प्रकाशम् ।  
 दृष्ट्वा शरं ज्यामभिनीयमानं  
 बभूव हाहाकृतमन्तरिक्षम् ॥ २० ॥
 </details>
@@ -555,7 +555,7 @@ And these two approaching the son of Rukmini delivered unto him the message of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संहरस्व पुनर्बाणमवध्योऽयं त्वया रणे।  
+संहरस्व पुनर्बाणमवध्यो ऽयं त्वया रणे।  
 एतस्य च शरस्याजौ नावध्योऽस्ति पुमान् क्वचित् ॥ २३ ॥
 </details>
 
@@ -626,7 +626,7 @@ Let this be not falsified!--Thereupon with a glad heart, Pradyumna withdrew that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत उत्थाय राजेन्द्र शाल्वः परमदुर्मनाः।  
-व्यपायात् सबलस्तूर्णं प्रद्युम्नशरपीडितः ॥ २६ ॥
+व्यपायात् सबलस्तूर्णं प्रद्युम्नशर-पीडितः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

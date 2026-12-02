@@ -187,7 +187,7 @@ By doing this, O Janardana, thou shalt have done that noble act which a friend s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभ्यावृत्य वार्ष्णेयो दुर्योधनममर्षणम् ॥ ७ ॥  
-अब्रवीन्मधुरां वाचं सर्वधर्मार्थतत्त्ववित् ।
+अब्रवीन्मधुरां वाचं सर्व-धर्मार्थ-तत्त्व-वित् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -249,7 +249,7 @@ Thus addressed, he of Vrishni's race, conversant with the truths of virtue and p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महाप्राज्ञकुले जातः साध्वेतत् कर्तुमर्हसि ॥ ९ ॥  
-श्रुतवृत्तोपसम्पन्नः सर्वैः समुदितो गुणैः।
+श्रुत-वृत्तोपसम्पन्नः सर्वैः समुदितो गुणैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -336,8 +336,8 @@ They that are born in ignoble families, or are wicked-souled, cruel, and shamele
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विपरीता त्वियं वृत्तिरसकृल्लक्ष्यते त्वयि ॥ १२ ॥  
-अधर्मश्चानुबन्धोऽत्र घोरः प्राणहरो महान्।  
+विपरीता त्वियं वृत्तिर् असकृल्-लक्ष्यते त्वयि ॥ १२ ॥  
+अधर्मश्चानुबन्धो ऽत्र घोरः प्राणहरो महान्।  
 अनिष्टश्चानिमित्तश्च न च शक्यश्च भारत ॥ १३ ॥
 </details>
 
@@ -371,7 +371,7 @@ O bull of Bharata's race, the disposition that thou art repeatedly manifesting i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमनर्थं परिहरन्नात्मश्रेयः करिष्यसि ।  
+तमनर्थं परिहरन्न् आत्म-श्रेयः करिष्यसि ।  
 भ्रातॄणामथ भृत्यानां मित्राणां च परंतप ॥ १४ ॥
 </details>
 
@@ -397,7 +397,7 @@ Persistence in such behaviour is sinful, frightful, highly wicked, and capable o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधर्म्यादयशस्याच्च कर्मणस्त्वं प्रमोक्ष्यसे ।  
-प्राज्ञैः शूरैर्महोत्साहैरात्मवद्भिर्बहुश्रुतैः ॥ १५ ॥  
+प्राज्ञैः शूरैर् महोत्साहैर् आत्मवद्भिर् बहुश्रुतैः ॥ १५ ॥  
 संधत्स्व पुरुषव्याघ्र पाण्डवैर्भरतर्षभ ।
 </details>
 
@@ -681,7 +681,7 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुख्यानमात्यानुत्सृज्य योनिहीनान् निषेवते ।  
+मुख्यान् अमात्यान् उत्सृज्य योनिहीनान् निषेवते ।  
 स घोरामापदं प्राप्य नोत्तारमधिगच्छति ॥ २७ ॥
 </details>
 
@@ -721,8 +721,8 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स त्वं विरुध्य तैर्वीरैरन्येभ्यस्त्राणमिच्छसि।  
-अशिष्टेभ्योऽसमर्थेभ्यो मूढेभ्यो भरतर्षभ ॥ २९ ॥
+स त्वं विरुध्य तैर्वीरैर् अन्येभ्यस् त्राणम् इच्छसि।  
+अशिष्टेभ्यो ऽसमर्थेभ्यो मूढेभ्यो भरतर्षभ ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -749,7 +749,7 @@ Forsaking superior counsellors he that seeketh the advice of inferior ones, soon
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 को हि शक्रसमान् ज्ञातीनतिक्रम्य महारथान्।  
-अन्येभ्यस्त्राणमाशंसेत् त्वदन्यो भुवि मानवः ॥ ३० ॥
+अन्येभ्यस् त्राणम् आशंसेत् त्वदन्यो भुवि मानवः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -861,7 +861,7 @@ They have not been angry with thee, for the sons of Pandu are indeed virtuous.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रिवर्गयुक्तः प्राज्ञानामारम्भो भरतर्षभ ।  
-धर्मार्थावनुरुध्यन्ते त्रिवर्गासम्भवे नराः ॥ ३४ ॥
+धर्मार्थाव् अनुरुध्यन्ते त्रिवर्गासम्भवे नराः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -960,7 +960,7 @@ If, indeed, all these three cannot be attained, men follow at least virtue and p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपायं धर्ममेवाहुस्त्रिवर्गस्य विशाम्पते ।  
+उपायं धर्ममेवाहुस् त्रि-वर्गस्य विशाम्पते ।  
 लिप्समानो हि तेनाशु कक्षेऽग्निरिव वर्धते ॥ ३८ ॥
 </details>
 
@@ -1118,7 +1118,7 @@ One that hath his soul under control never, O Bharata, disregardeth anybody in t
 
 तैर्हि सम्प्रीयमाणस्त्वं सर्वान् कामानवाप्स्यसि।  
 पाण्डवैर्निर्मितां भूमिं भुञ्जानो राजसत्तम ॥ ४४ ॥  
-पाण्डवान् पृष्ठतः कृत्वा त्राणमाशंससेऽन्यतः।
+पाण्डवान् पृष्ठतः कृत्वा त्राणमाशंससे ऽन्यतः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1581,7 +1581,7 @@ Do not, O sire, disregard the prosperity that is awaiting thee and is sure to co
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मा तात श्रियमायान्तीमवमंस्थाः समुद्यताम्।  
+मा तात श्रियम् आयान्तीमवमंस्थाः समुद्यताम्।  
 अर्धं प्रदाय पार्थेभ्यो महतीं श्रियमाप्नुहि ॥ ६१ ॥
 </details>
 

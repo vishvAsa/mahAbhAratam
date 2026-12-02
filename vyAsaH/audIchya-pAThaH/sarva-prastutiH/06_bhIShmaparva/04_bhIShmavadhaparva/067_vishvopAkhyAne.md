@@ -243,7 +243,7 @@ It was thus that he created first the Worlds and also the gods along with the di
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋषींश्चैव हि गोविन्दस्तपश्चैवाभ्यकल्पयत् ।  
+ऋषींश्चैव हि गोविन्दस्त-पश्चैवाभ्यकल्पयत् ।  
 स्रष्टारं जगतश्चापि महात्मा प्रभुरव्ययः ॥ १० ॥
 </details>
 
@@ -268,7 +268,7 @@ He is the Actor and Action, and He is himself the Divine Master. He first made t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्रजं सर्वभूतानां संकर्षणमकल्पयत् ।  
+अग्रजं सर्वभूतानां संकर्षणम् अकल्पयत् ।  
 तस्मान्नारायणो जज्ञे देवदेवः सनातनः ॥ ११ ॥
 </details>
 
@@ -294,7 +294,7 @@ He created Sankarshana, the First-born of all creatures.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाभौ पद्मं बभूवास्य सर्वलोकस्य सम्भवात्।  
-तस्मात्‌ पितामहो जातस्तस्माज्जातास्त्विमाः प्रजाः ॥ १२ ॥
+तस्मात्‌ पितामहो जातस् तस्माज्जातास्त्विमाः प्रजाः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -466,7 +466,7 @@ From His mouth He created the Brahmanas: and from His two arms the Kshatriyas, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपसा नियतो देवं विधानं सर्वदेहिनाम् ॥ १९ ॥  
-ब्रह्मभूतममावास्यां पौर्णमास्यां तथैव च।  
+ब्रह्म-भूतममावास्यां पौर्णमास्यां तथैव च।  
 योगभूतं परिचरन् केशवं महदाप्नुयात् ॥ २० ॥
 </details>
 

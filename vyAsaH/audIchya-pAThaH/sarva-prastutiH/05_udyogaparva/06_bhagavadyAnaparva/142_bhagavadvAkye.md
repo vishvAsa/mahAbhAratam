@@ -147,7 +147,7 @@ The victory of the Pandavas, therefore, is very certain. There seems to be no do
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न सज्जते शैलवनस्पतिभ्य  
-ऊर्ध्वं तिर्यग्योजनमात्ररूपः ।  
+ऊर्ध्वं तिर्यग्-योजन–मात्र-रूपः ।  
 श्रीमान् ध्वजः कर्ण धनंजयस्य  
 समुच्छ्रितः पावकतुल्यरूपः ॥ ५ ॥
 </details>
@@ -271,7 +271,7 @@ When thou wilt behold in battle the mighty Bhimasena dancing, after having quaff
 
 यदा द्रक्ष्यसि संग्रामे द्रोणं शान्तनवं कृपम्।  
 सुयोधनं च राजानं सैन्धवं च जयद्रथम् ॥ १२ ॥  
-युद्धायापततस्तूर्णं वारितान् सव्यसाचिना ।  
+युद्धायापततस् तूर्णं वारितान् सव्यसाचिना ।  
 न तदा भविता त्रेता न कृतं द्वापरं न च॥१३॥
 </details>
 

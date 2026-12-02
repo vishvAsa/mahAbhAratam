@@ -90,7 +90,7 @@ And the army headed by king Salwa, consisting of four kings of forces, occupied 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्जयित्वा श्मशानानि देवताऽऽयतनानि च।  
-वल्मीकांश्चैत्यवृक्षांश्च तन्निविष्टमभूद् बलम् ॥ ३ ॥
+वल्मीकांश् चैत्य-वृक्षांश् च तन्निविष्टमभूद् बलम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -145,10 +145,10 @@ And the roads (leading to the city) were blocked up by the divisions of the army
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वायुधसमोपेतं सर्वशस्त्रविशारदम् ।  
+सर्वायुधसमोपेतं सर्व-शस्त्र-विशारदम् ।  
 रथनागाश्वकलिलं पदातिध्वजसंकुलम् ॥ ५ ॥  
 तुष्टपुष्टबलोपेतं वीरलक्षणलक्षितम् ।  
-विचित्रध्वजसन्नाहं विचित्ररथकार्मुकम् ॥ ६ ॥  
+विचित्र-ध्वज-सन्नाहं विचित्ररथकार्मुकम् ॥ ६ ॥  
 संनिवेश्य च कौरव्य द्वारकायां नरर्षभ।  
 अभिसारयामास तदा वेगेन पतगेन्द्रवत् ॥ ७ ॥
 </details>
@@ -343,7 +343,7 @@ And, O thou foremost of Bharatas, the son of Jambavati then began to shower arro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः स विद्धः साम्बेन क्षेमवृद्धिश्चमूपतिः।  
+ततः स विद्धः साम्बेन क्षेम-वृद्धिश् चमूपतिः।  
 अपायाज्जवनैरश्वैः साम्बबाणप्रपीडितः ॥ १६ ॥
 </details>
 
@@ -539,7 +539,7 @@ And, O great king, a well-known Danava named Vivindhya, a mighty warrior wieldin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सुतुमुलं युद्धं चारुदेष्णविविन्ध्ययोः।  
+ततः सुतुमुलं युद्धं चारु-देष्ण–विविन्ध्ययोः।  
 वृत्रवासवयो राजन् यथा पूर्वं तथाभवत् ॥ २३ ॥
 </details>
 
@@ -584,7 +584,7 @@ And, O monarch, the encounter between Charudeshna and Vivindhya was as fierce as
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रौक्मिणेयस्ततो बाणमग्न्यर्कोपमवर्चसम् ।  
+रौक्मिणेयस्ततो बाणमग्न्य्-अर्कोपमवर्चसम् ।  
 अभिमन्त्र्य महास्त्रेण संदधे शत्रुनाशनम् ॥ २५ ॥
 </details>
 
@@ -740,8 +740,8 @@ But, O thou of the Kuru race, Pradyumna sailed out, and, O great king, bidding t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहं सौभपतेः सेनामायसैर्भुजगैरिव ।  
-धनुर्भुजविनिर्मुक्तैर्नाशयाम्यद्य यादवाः ॥ ३१ ॥
+अहं सौभपतेः सेनाम् आयसैर् भुजगैर् इव ।  
+धनुर्-भुज-विनिर्मुक्तैर् नाशयाम्यद्य यादवाः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

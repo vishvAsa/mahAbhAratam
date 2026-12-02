@@ -53,8 +53,8 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यं पूजितमस्माभिरभिकामं च नः सदा।  
-प्रौढमत्यद्भुताकारं पुरस्ताद् दृष्टविक्रमम् ॥ २ ॥
+नित्यं पूजितमस्माभिर् अभिकामं च नः सदा।  
+प्रौढम् अत्यद्भुताकारं पुरस्ताद् दृष्टविक्रमम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -108,8 +108,8 @@ It is always well-treated by us, and is always devoted to us.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्तसंनाहसंछन्नं बहुशस्त्रपरिच्छदम् ।  
-शस्त्रग्रहणविद्यासु बह्वीषु परिनिष्ठितम् ॥ ४ ॥
+आत्त-संनाह-संछन्नं बहु-शस्त्र-परिच्छदम् ।  
+शस्त्र-ग्रहण-विद्यासु बह्वीषु परिनिष्ठितम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -224,7 +224,7 @@ Oftentimes have they been tested in the management of elephants and steeds and c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुलीनार्यजनोपेतं तुष्टपुष्टमनुद्धतम् ।  
+कुलीनार्यजनोपेतं तुष्ट-पुष्टम् अनुद्धतम् ।  
 कृतमानोपचारं च यशस्वि च मनस्वि च ॥ ८ ॥
 </details>
 
@@ -249,7 +249,7 @@ My army consists of well-born and respectable men, who are, again, contented, we
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सचिवैश्चापरैर्मुख्यैर्बहुभिः पुण्यकर्मभिः ।  
+सचिवैश्चापरैर् मुख्यैर् बहुभिः पुण्यकर्मभिः ।  
 लोकपालोपमैस्तात पालितं नरसत्तमैः ॥ ९ ॥
 </details>
 
@@ -276,7 +276,7 @@ Innumerable rulers of earth, seeking to do what is agreeable to us, and who have
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बहुभिः पार्थिवैर्गुप्तमस्मत्प्रियचिकीर्षुभिः ।  
+बहुभिः पार्थिवैर्गुप्तम् अस्मत्-प्रिय-चिकीर्षुभिः ।  
 अस्मानभिसृतैः कामात् सबलैः सपदानुगैः ॥ १० ॥
 </details>
 
@@ -307,7 +307,7 @@ Indeed, our army is like the vast ocean filled with the waters of innumerable ri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महोदधिमिवापूर्णमापगाभिः समन्ततः ।  
+महोदधिम् इवापूर्णम् आपगाभिः समन्ततः ।  
 अपक्षैः पक्षिसंकाशै रथैरश्वैश्च संवृतम् ॥ ११ ॥
 </details>
 
@@ -364,11 +364,11 @@ It abounds in steeds and cars which, though destitute of wings, still resemble t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योधाक्षय्यजलं भीमं वाहनोर्मितरङ्गिणम् ।  
-क्षेपण्यसिगदाशक्तिशरप्रासझषाकुलम् ॥ १३ ॥  
-ध्वजभूषणसम्बाधरत्नोपलसुसंचितम् ।  
-वाहनैरभिधावद्भिर्वायुवेगविकम्पितम् ॥ १४ ॥  
+क्षेपण्यसिगदा-शक्ति-शर-प्रासझषाकुलम् ॥ १३ ॥  
+ध्वज-भूषण-सम्बाधरत्नोपलसु-संचितम् ।  
+वाहनैर् अभिधावद्भिर् वायु-वेग-विकम्पितम् ॥ १४ ॥  
 द्रोणगम्भीरपातालं कृतवर्ममहाह्रदम् ।  
-जलसंधमहाग्राहं कर्णचन्द्रोदयोद्धतम् ॥ १५ ॥
+जलसंधमहाग्राहं कर्ण-चन्द्रोदयोद्धतम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -897,7 +897,7 @@ I think, seeing their car-warriors retreat in despair of subjugating the foe and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महानागान् विद्रवतो दृष्ट्वार्जुनशराहतान् ।  
+महानागान् विद्रवतो दृष्ट्वार्जुन-शराहतान् ।  
 पतितान् पततश्चान्यान् मन्ये शोचन्ति पुत्रकाः ॥ ३६ ॥
 </details>
 
@@ -953,7 +953,7 @@ I think, seeing steeds deprived of riders and warriors deprived of cars by Satya
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हयौघान् निहतान् दृष्ट्वा द्रवमाणांस्ततस्ततः।  
+हयौघान् निहतान् दृष्ट्वा द्रवमाणांस् ततस् ततः।  
 रणे माधवपार्थाभ्यां मन्ये शोचन्ति पुत्रकाः ॥ ३८ ॥
 </details>
 
@@ -1003,7 +1003,7 @@ I think, seeing large bodies of foot-soldiers flying away in all directions, my 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणस्य समतिक्रान्तावनीकमपराजितौ ।  
+द्रोणस्य समतिक्रान्तावनीकम् अपराजितौ ।  
 क्षणेन दृष्ट्वा तौ वीरौ मन्ये शोचन्ति पुत्रकाः ॥ ४० ॥
 </details>
 
@@ -1559,8 +1559,8 @@ Then Sahadeva pierced the son of Hridika with twenty shafts, and Yudhishthira th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रौपदेयास्त्रिसप्तत्या सप्तभिश्च घटोत्कचः ।  
-धृष्टद्युम्नस्त्रिभिश्चापि कृतवर्माणमार्दयत् ॥ ६३ ॥
+द्रौपदेयास् त्रि-सप्तत्या सप्तभिश्च घटोत्कचः ।  
+धृष्टद्युम्नस् त्रिभिश् चापि कृतवर्माणमार्दयत् ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1800,7 +1800,7 @@ That dart resembling a snake freed from its slough, hurled from Bhima's hands, f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तामापतन्तीं सहसा युगान्ताग्निसमप्रभाम् ॥ ७३ ॥  
+तामापतन्तीं सहसा युगान्ताग्नि-सम-प्रभाम् ॥ ७३ ॥  
 द्वाभ्यां शराभ्यां हार्दिक्यो निजघान द्विधा तदा।
 </details>
 
@@ -1902,7 +1902,7 @@ Then taking tip another bow which was tougher and whose twang was louder, Bhimas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथैनं पञ्चभिर्बाणैराजघान स्तनान्तरे ।  
+अथैनं पञ्चभिर् बाणैर् आजघान स्तनान्तरे ।  
 भीमो भीमबलो राजंस्तव दुर्मन्त्रितेन च ॥ ७७ ॥
 </details>
 
@@ -1952,9 +1952,9 @@ The ruler of the Bhoja then, mangled in every limb, O sire, by Bhimasena, shone 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः क्रुद्धस्त्रिभिर्बाणैर्भीमसेनं हसन्निव ।  
+ततः क्रुद्धस्त्रिभिर् बाणैर् भीमसेनं हसन्निव ।  
 अभिहत्य दृढं युद्धे तान् सर्वान् प्रत्यविध्यत ॥ ७९ ॥  
-त्रिभिस्त्रिभिर्महेष्वासो यतमानान् महारथान् ।
+त्रिभिस्त्रिभिर् महेष्वासो यतमानान् महारथान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2128,7 +2128,7 @@ Meanwhile, those mighty car-warriors quickly and deeply pierced Kritavarman with
 
 अथान्यद् धनुरादाय त्यक्त्वा तच्च महद् धनुः।  
 विशीर्णं भरतश्रेष्ठः हार्दिक्यः परवीरहा ॥ ८६ ॥  
-विव्याध पाण्डवान् युद्धे त्रिभिस्त्रिभिरजिह्मगैः।  
+विव्याध पाण्डवान् युद्धे त्रिभिस्त्रिभिर् अजिह्मगैः।  
 शिखण्डिनं च विव्याध त्रिभिः पञ्चभिरेव च ॥ ८७ ॥
 </details>
 
@@ -2159,7 +2159,7 @@ Meanwhile, those mighty car-warriors quickly and deeply pierced Kritavarman with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनुरन्यत् समादाय शिखण्डी तु महायशाः।  
-अवारयन् कूर्मनखैराशुगैर्हृदिकात्मजम् ॥ ८८ ॥
+अवारयन् कूर्म-नखैर् आशुगैर् हृदिकात्मजम् ॥ ८८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2281,7 +2281,7 @@ Then those two chastisers of foes, who resembled a couple of huge elephants or t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तापयन्तौ शरैस्तीक्ष्णैरन्योन्यं तौ महारथौ।  
+तापयन्तौ शरैस् तीक्ष्णैर् अन्योन्यं तौ महारथौ।  
 युगान्तप्रतिमौ वीरौ रेजतुर्भास्कराविव ॥ ९३ ॥
 </details>
 
@@ -2307,7 +2307,7 @@ And those two mighty car-warriors scorched each other with their keen shafts, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतवर्मा च समरे याज्ञसेनिं महारथम्।  
-विद्ध्वेषुभिस्त्रिसप्तत्या पुनर्विव्याध सप्तभिः ॥ ९४ ॥
+विद्ध्वेषुभिस् त्रि-सप्तत्या पुनर्विव्याध सप्तभिः ॥ ९४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2332,7 +2332,7 @@ And Kritavarman in that battle pierced that mighty car-warrior viz., Yajnasena's
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स गाढविद्धो व्यथितो रथोपस्थ उपाविशत्।  
-विसृज्य सशरं चापं मूर्च्छयाभिपरिप्लुतः ॥ ९५ ॥
+विसृज्य सशरं चापं मूर्च्छयाभि-परिप्लुतः ॥ ९५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2352,7 +2352,7 @@ And Kritavarman in that battle pierced that mighty car-warrior viz., Yajnasena's
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं विषण्णं रणे दृष्ट्वा तावकाः पुरुषर्षभ।  
-हार्दिक्यं पूजयामासुर्वासांस्यादुधुवुश्च ह ॥ ९६ ॥
+हार्दिक्यं पूजयामासुर् वासांस्यादुधुवुश्च ह ॥ ९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

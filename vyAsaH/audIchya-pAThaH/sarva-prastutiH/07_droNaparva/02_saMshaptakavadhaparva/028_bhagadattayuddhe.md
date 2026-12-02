@@ -24,7 +24,7 @@ title_full = "028 संशप्तकोंका संहार करके
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यियासतस्ततः कृष्णः पार्थस्याश्वान् मनोजवान्।  
-सम्प्रैषीद्धेमसंछन्नान् द्रोणानीकाय सत्वरन् ॥ १ ॥
+सम्प्रैषीद्धेम-संछन्नान् द्रोणानीकाय सत्वरन् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -86,7 +86,7 @@ While that foremost one of the Kurus was thus proceeding towards his brothers wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः श्वेतहयः कृष्णमब्रवीदजितं जयः।  
-एष मां भ्रातृभिः सार्धं सुशर्माऽऽह्वयतेऽच्युत ॥ ३ ॥
+एष मां भ्रातृभिः सार्धं सुशर्माऽऽह्वयते ऽच्युत ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -292,7 +292,7 @@ Cutting off that dart with three arrows and that lance also with three other arr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं वासवमिवायान्तं भूरिवर्षं शरौघिणम्।  
-राजंस्तावकसैन्यानां नोग्रं कश्चिदवारयत् ॥ ११ ॥
+राजंस् तावक-सैन्यानां नोग्रं कश्चिदवारयत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,8 +402,8 @@ Indeed, the son of Pandu, overwhelming the hostile host by means of his arrows, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् तदानामयज्जिष्णुर्भरतानामपापिनाम् ।  
-धनुः क्षेमकरं संख्ये द्विषतामश्रुवर्धनम् ॥ १५ ॥  
+यत् तदानामयज्-जिष्णुर् भरतानामपापिनाम् ।  
+धनुः क्षेमकरं संख्ये द्विषताम् अश्रु-वर्धनम् ॥ १५ ॥  
 तदेव तव पुत्रस्य राजन् दुर्द्यूतदेविनः।  
 कृते क्षत्रविनाशाय धनुरायच्छदर्जुनः ॥ १६ ॥
 </details>
@@ -602,7 +602,7 @@ And when that division was being thus crushed, king Bhagadatta, on that same ele
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो जीमूतसंकाशान्नागादिन्द्र इव प्रभुः।  
+ततो जीमूत-संकाशान् नागाद् इन्द्र इव प्रभुः।  
 अभ्यवर्षच्छरौघेण भगदत्तो धनंजयम् ॥ २४ ॥
 </details>
 

@@ -241,7 +241,7 @@ And the shafts of Arjuna, engraved with his name, well-tempered, resembling the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तार्क्ष्यमारुतरंहोभिर्वाजिभिः साधुवाहिभिः ।  
+तार्क्ष्यम् आरुतरंहोभिर्वाजिभिः साधुवाहिभिः ।  
 तदागच्छद्धृषीकेशः कृत्स्नं विस्मापयन् जगत् ॥ १० ॥
 </details>
 
@@ -292,7 +292,7 @@ Indeed, O king, the car of Surya himself, or that of Rudra or that of Vaisravana
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नान्यस्य समरे राजन् गतपूर्वस्तथा रथः।  
-यथा ययावर्जुनस्य मनोऽभिप्रायशीघ्रगः ॥ १२ ॥
+यथा ययावर्जुनस्य मनो ऽभिप्रायशीघ्रगः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -342,7 +342,7 @@ Then Kesava, O king, that slayer of hostile heroes, having taken the car of batt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तस्य रथौघस्य मध्यं प्राप्य हयोत्तमाः।  
-कृच्छ्रेण रथमूहुस्तं क्षुत्पिपासासमन्विताः ॥ १४ ॥
+कृच्छ्रेण रथमूहुस्तं क्षुत्-पिपासा-समन्विताः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -361,7 +361,7 @@ Then Kesava, O king, that slayer of hostile heroes, having taken the car of batt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षताश्च बहुभिः शस्त्रैर्युद्धशौण्डैरनेकशः ।  
+क्षताश्च बहुभिः शस्त्रैर् युद्ध-शौण्डैर् अनेकशः ।  
 मण्डलानि विचित्राणि विचेरुस्ते मुहुर्मुहुः ॥ १५ ॥
 </details>
 
@@ -536,7 +536,7 @@ Thereupon, the two brothers, filled with rage, covered Vibhatsu and Kesava with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथान्ये धनुषी राजन् प्रगृह्य समरे तदा।  
-पाण्डवं भृशसंक्रुद्धावर्दयामासतुः शरैः ॥ २२ ॥
+पाण्डवं भृश-संक्रुद्धावर्दयाम् आसतुः शरैः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -575,7 +575,7 @@ Thereupon, the two brothers, filled with rage, covered Vibhatsu and Kesava with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथान्यैर्विशिखैस्तूर्णं रुक्मपुङ्खैः शिलाशितैः ।  
+तथान्यैर्विशिखैस् तूर्णं रुक्मपुङ्खैः शिलाशितैः ।  
 जघानाश्वांस्तथा सूतौ पार्ष्णी च सपदानुगौ ॥ २४ ॥
 </details>
 
@@ -628,7 +628,7 @@ Thereupon, the two brothers, filled with rage, covered Vibhatsu and Kesava with 
 
 विन्दं तु निहतं दृष्ट्वा ह्यनुविन्दः प्रतापवान्।  
 हताश्वं रथमुत्सृज्य गदां गृह्य महाबलः ॥ २६ ॥  
-अभ्यवर्तत संग्रामे भ्रातुर्वधमनुस्मरन् ।
+अभ्यवर्तत संग्रामे भ्रातुर् वधम् अनु-स्मरन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -995,7 +995,7 @@ _अर्जुन बोले—_ केशव! मैं इन समस्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽवतीर्य रथोपस्थादसम्भ्रान्तो धनंजयः ।  
+सोऽवतीर्य रथोपस्थाद-सम्भ्रान्तो धनंजयः ।  
 गाण्डीवं धनुरादाय तस्थौ गिरिरिवाचलः ॥ ४१ ॥
 </details>
 
@@ -1115,7 +1115,7 @@ And the great Kshatriya warriors impetuously rushed against that bull among Ksha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र पार्थस्य भुजयोर्महद्बलमदृश्यत ।  
+तत्र पार्थस्य भुजयोर् महद्-बलम् अदृश्यत ।  
 यत् क्रुद्धो बहुलाः सेनाः सर्वतः समवारयत् ॥ ४६ ॥
 </details>
 
@@ -1192,8 +1192,8 @@ The might then that we beheld, of Partha's arms was exceedingly great, since, fi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र तत्र महेष्वासैः श्वसद्भिः शोणितोक्षितैः।  
-हयैर्नागैश्च सम्भिन्नैर्नदद्भिश्चारिकर्षणैः ॥ ४९ ॥  
-संरब्धैश्चारिभिर्वीरैः प्रार्थयद्भिर्जयं मृधे ।  
+हयैर्नागैश्च सम्भिन्नैर्नदद्भिश् चारिकर्षणैः ॥ ४९ ॥  
+संरब्धैश् चारिभिर् वीरैः प्रार्थयद्भिर्जयं मृधे ।  
 एकस्थैर्बहुभिः क्रुद्धैरूष्मेव समजायत ॥ ५० ॥
 </details>
 
@@ -1216,9 +1216,9 @@ The might then that we beheld, of Partha's arms was exceedingly great, since, fi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरोर्मिणं ध्वजावर्तं नागनक्रं दुरत्ययम्।  
-पदातिमत्स्यकलिलं शङ्खदुन्दुभिनिःस्वनम् ॥ ५१ ॥  
+पदातिमत्स्यकलिलं शङ्ख-दुन्दुभि-निःस्वनम् ॥ ५१ ॥  
 असंख्येयमपारं च रथोर्मिणमतीव च।  
-उष्णीषकमठं छत्रपताकाफेनमालिनम् ॥ ५२ ॥  
+उष्णीषकमठं छत्र-पताका-फेन-मालिनम् ॥ ५२ ॥  
 रणसागरमक्षोभ्यं मातङ्गाङ्गशिलाचितम् ।  
 वेलाभूतस्तदा पार्थः पत्रिभिः समवारयत् ॥ ५३ ॥
 </details>
@@ -1403,7 +1403,7 @@ Then, in course of that battle, the mighty-armed Janardana, fearlessly addressin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदमस्तीत्यसम्भ्रान्तो ब्रुवन्नस्त्रेण मेदिनीम् ।  
+इदमस्तीत्य-सम्भ्रान्तो ब्रुवन्नस्त्रेण मेदिनीम् ।  
 अभिहत्यार्जुनश्चक्रे वाजिपानं सरः शुभम् ॥ ५९ ॥
 </details>
 
@@ -1433,8 +1433,8 @@ And so saying, he pierced the earth with a weapon and made an excellent lake fro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हंसकारण्डवाकीर्णं चक्रवाकोपशोभितम् ।  
-सुविस्तीर्णं प्रसन्नाम्भः प्रफुल्लवरपङ्कजम् ॥ ६० ॥
+हंस-कारण्ड-वाकीर्णं चक्रवाकोपशोभितम् ।  
+सुविस्तीर्णं प्रसन्नाम्भः प्रफुल्ल-वर-पङ्कजम् ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1463,8 +1463,8 @@ And that lake abounded in swans and ducks, and was adorned with Chakravakas. And
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कूर्ममत्स्यगणाकीर्णमगाधमृषिसेवितम् ।  
-आगच्छन्नारदमुनिर्दर्शनार्थं कृतं क्षणात् ॥ ६१ ॥
+कूर्म-मत्स्य-गणाकीर्णम् अगाधम् ऋषि-सेवितम् ।  
+आगच्छन्नारद-मुनिर्दर्शनार्थं कृतं क्षणात् ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1489,7 +1489,7 @@ And the celestial Rishi, Narada, came to have a look at that lake created there 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरवंशं शरस्थूणं शराच्छादनमद्भुतम् ।  
-शरवेश्माकरोत् पार्थस्त्वष्टेवाद्भुतकर्मकृत् ॥ ६२ ॥
+शरवेश्माकरोत् पार्थस्त्वष्टे वाद्भुत-कर्म-कृत् ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

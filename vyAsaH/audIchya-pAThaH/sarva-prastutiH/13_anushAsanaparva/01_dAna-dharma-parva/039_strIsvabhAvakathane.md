@@ -264,8 +264,8 @@ Whether treated by men with respect or with disdain, women are seen to turn the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्रीणां बुद्‌ध्यर्थनिष्कर्षादर्थशास्त्राणि शत्रुहन् ॥ १० ॥  
-बृहस्पतिप्रभृतिभिर्मन्ये सद्भिः कृतानि वै।
+स्त्रीणां बुद्‌ध्यर्थ-निष्कर्षाद् अर्थ-शास्त्राणि शत्रुहन् ॥ १० ॥  
+बृहस्पति-प्रभृतिभिर् मन्ये सद्भिः कृतानि वै।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

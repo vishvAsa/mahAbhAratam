@@ -24,7 +24,7 @@ title_full = "163 युधिष्ठिरका विद्या, बल �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाभागधेयः प्राप्नोति धनं सुबलवानपि।  
-भागधेयान्वितस्त्वर्थान् कृशो बालश्च विन्दति ॥ १ ॥
+भागधेयान्वितस्त्व् अर्थान् कृशो बालश्च विन्दति ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ Verily, if the case were so, no man of learning could then be seen to take the p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रयत्नं कृतवन्तोऽपि दृश्यन्ते ह्यफला नराः।  
-मार्गत्यायशतैरर्थानमार्गश्चापरः सुखी ॥ ५ ॥
+मार्गत्यायशतैर् अर्थानमार्गश् चापरः सुखी ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -210,7 +210,7 @@ One may be seen to seek wealth by hundreds of means (and yet failing to acquire 
 
 विद्यायुक्तो ह्यविद्यश्च धनवान् दुर्मतिस्तथा।  
 यदि विद्यामुपाश्रित्य नरः सुखमवाप्नुयात् ॥ ८ ॥  
-न विद्वान् विद्यया हीनं वृत्त्यर्थमुपसंश्रयेत्।
+न विद्वान् विद्यया हीनं वृत्त्यर्थम् उपसंश्रयेत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -352,7 +352,7 @@ One should seek to attain to purity (both mental and external).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्माद् दद्यान्न याचेत पूजयेद् धार्मिकानपि।  
-सुभाषी प्रियकृच्छान्तः सर्वसत्त्वाविहिंसकः ॥ १३ ॥
+सुभाषी प्रियकृच्छान्तः सर्व-सत्त्वाविहिंसकः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -132,7 +132,7 @@ Once before Karna had been vanquished by Bhimasena in battle.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मद्रोणावतिक्रम्य धर्मराजो युधिष्ठिरः ।  
+भीष्म-द्रोणावतिक्रम्य धर्मराजो युधिष्ठिरः ।  
 नान्यतो भयमादत्त विना कर्णान्महारथात् ॥ ६ ॥
 </details>
 
@@ -657,8 +657,8 @@ Bhimasena, hearing that challenge of Karna, brooked it not, but wheeling his car
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवक्रगामिभिर्बाणैरभ्यवर्षन्महायशाः ।  
-दंशितं द्वैरथे यत्तं सर्वशस्त्रविशारदम् ॥ २५ ॥
+अवक्र-गामिभिर्बाणैरभ्यवर्षन्महायशाः ।  
+दंशितं द्वैरथे यत्तं सर्व-शस्त्र-विशारदम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -734,7 +734,7 @@ Then mighty Bhima, that scorcher of foes, that wrathful son of Pandu, having sla
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तानीषुवर्षाणि मत्तद्विरदगामिनः ।  
-सूतपुत्रोऽस्त्रमायाभिरग्रसत् परमास्त्रवित् ॥ २८ ॥
+सूत-पुत्रो ऽस्त्रमायाभिरग्रसत् परमास्त्रवित् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -758,7 +758,7 @@ The Suta's son, endued with great strength, swallowed, by means of the power of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स यथावन्महाबाहुर्विद्यया वै सुपूजितः।  
+स यथावन् महा-बाहुर् विद्यया वै सुपूजितः।  
 आचार्यवन्महेष्वासः कर्णः पर्यचरद् बली ॥ २९ ॥
 </details>
 
@@ -841,7 +841,7 @@ The wrathful son of Radha, smiling the while, seemed to mock Bhimasena as the la
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनश्च सूतपुत्रं तु स्वर्णपुङ्खैः शिलाशितैः।  
-सुमुक्तैश्चित्रवर्माणं निर्बिभेद त्रिसप्तभिः ॥ ३३ ॥
+सुमुक्तैश् चित्र-वर्माणं निर्बिभेद त्रिसप्तभिः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -961,8 +961,8 @@ And soon, within the twinkling of the eye, was seen a network of shafts about Bh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽचिन्त्य महाबाहुः कर्णकार्मुकनिःसृतान् ।  
-समाश्लिष्यदसम्भ्रान्तः सूतपुत्रं वृकोदरः ॥ ३८ ॥
+ततोऽचिन्त्य महाबाहुः कर्ण-कार्मुक-निःसृतान् ।  
+समाश्लिष्यद-सम्भ्रान्तः सूतपुत्रं वृकोदरः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -991,7 +991,7 @@ The mighty-armed Vrikodara, however, disregarding those shafts shot from Karna's
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स कर्णचापप्रभवानिषूनाशीविषोपमान् ।  
+स कर्ण-चाप-प्रभवानिषूनाशी-विषोपमान् ।  
 बिभ्रद् भीमो महाराज न जगाम व्यथां रणे ॥ ३९ ॥
 </details>
 
@@ -1017,7 +1017,7 @@ The mighty-armed Vrikodara, however, disregarding those shafts shot from Karna's
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो द्वात्रिंशता भल्लैर्निशितैस्तिग्मतेजनैः ।  
+ततो द्वात्रिंशता भल्लैर् निशितैस् तिग्म-तेजनैः ।  
 विव्याध समरे कर्णं भीमसेनः प्रतापवान् ॥ ४० ॥
 </details>
 
@@ -1082,7 +1082,7 @@ The valiant Bhima then, in that encounter, pierced Karna with two and thirty bro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं भीमसेनो नामृष्यदवमानममर्षणः ।  
+तं भीमसेनो नामृष्यदवमानम् अमर्षणः ।  
 स तस्मै व्यसृजत् तूर्णं शरवर्षममित्रहा ॥ ४३ ॥
 </details>
 
@@ -1173,7 +1173,7 @@ The wrathful Bhimasena could not brook that disregard by Karna.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तानशनिप्रख्यानिषून् समरशोभिनः ।  
-चिच्छेद बहुभिर्भल्लैरसम्प्राप्तान् वृकोदरः ॥ ४७ ॥
+चिच्छेद बहुभिर् भल्लैर् असम्प्राप्तान् वृकोदरः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1266,7 +1266,7 @@ We then, O Bharata, beheld Bhima so pierced in that encounter with arrows as to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रुधिरोक्षितसर्वाङ्गो भीमसेनो व्यराजत ।  
-समृद्धकुसुमापीडो वसन्तेऽशोकवृक्षवत् ॥ ५१ ॥
+समृद्धकुसुमापीडो वसन्ते ऽशोकवृक्षवत् ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1332,7 +1332,7 @@ We then, O Bharata, beheld Bhima so pierced in that encounter with arrows as to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनरेव च विव्याध षड्भिरष्टाभिरेव च।  
-मर्मस्वमरविक्रान्तः सूतपुत्रं तनुत्यजम् ॥ ५४ ॥
+मर्म-स्वम् अर-विक्रान्तः सूतपुत्रं तनुत्यजम् ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1382,7 +1382,7 @@ All his limbs bathed in blood, Bhimasena looked resplendent like an Asoka tree i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जघान चतुरश्चाश्वान् सूतं च त्वरितः शरैः।  
-नाराचैरर्करश्म्याभैः कर्णं विव्याध चोरसि ॥ ५६ ॥
+नाराचैर् अर्करश्म्याभैः कर्णं विव्याध चोरसि ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

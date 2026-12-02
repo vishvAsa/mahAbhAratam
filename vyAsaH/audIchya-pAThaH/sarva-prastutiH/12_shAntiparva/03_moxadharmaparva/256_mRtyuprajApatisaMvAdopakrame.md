@@ -74,7 +74,7 @@ Alas! these have all been slain by men possessed of equal prowess and might.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैषां पश्यामि हन्तारं प्राणिनां संयुगे परम्।  
-विक्रमेणोपसम्पन्नास्तेजोबलसमन्विताः ॥ ३ ॥
+विक्रमेणोपसम्पन्नास्तेजो-बल-समन्विताः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -340,7 +340,7 @@ Endued with great energy, the Grandsire, at the time of the creation of the univ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न ह्यन्तरमभूत् किञ्चित् क्वचिज्जन्तुभिरच्युत।  
+न ह्यन्तरमभूत् किञ्चित् क्वचिज्जन्तुभिर् अच्युत।  
 निरुच्छ्‌वासमिवोन्नद्धं त्रैलोक्यमभवन्नृप ॥ १४ ॥
 </details>
 
@@ -460,7 +460,7 @@ Indeed, that conflagration born of the Divine lord's anger, O king, burnt heaven
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽध्वरजटः स्थाणुर्वेदाध्वरपतिः शिवः ।  
+ततोऽध्वरजटः स्थाणुर् वेदाध्वर-पतिः शिवः ।  
 जगाम शरणं देवो ब्रह्माणं परवीरहा ॥ १९ ॥
 </details>
 

@@ -104,7 +104,7 @@ Thus addressed on the way by Narada who was proceeding towards his destination, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमुवाचाथ स मुनिर्गच्छावः सहिताविति।  
-सलिलेशदिदृक्षार्थमहमप्युद्यतो दिवः ॥ ४ ॥
+सलिलेश-दिदृक्षार्थम् अहम् अप्य् उद्यतो दिवः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -235,7 +235,7 @@ And both of them skilful in business, informed Varuna of their purpose, and obta
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारदः सर्वभूतानामन्तर्भूमिनिवासिनाम् ।  
+नारदः सर्व-भूतानाम् अन्तर्-भूमि-निवासिनाम् ।  
 जानंश्चकार व्याख्यानं यन्तुः सर्वमशेषतः ॥ ९ ॥
 </details>
 
@@ -268,7 +268,7 @@ And Narada who knew all the residents of the nether regions then began to descri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्टस्ते वरुणः सूत पुत्रपौत्रसमावृतः।  
-पश्योदकपतेः स्थानं सर्वतोभद्रमृद्धिमत् ॥ १० ॥
+पश्योदकपतेः स्थानं सर्वतो भद्रम् ऋद्धिमत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -482,7 +482,7 @@ Obtained by the gods as the booty of war, they require considerable mental energ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र राक्षसजात्यश्च दैत्यजात्यश्च मातले।  
-दिव्यप्रहरणाश्चासन् पूर्वदैवतनिर्मिताः ॥ १७ ॥
+दिव्य-प्रहरणाश् चासन् पूर्वदैवतनिर्मिताः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -647,7 +647,7 @@ This fierce weapon was first created by Brahman, the utterer of the Vedas. The g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् सलिलराजस्यच्छत्रं छत्रगृहे स्थितम्।  
+एतत् सलिल-राजस्यच्छत्रं छत्रगृहे स्थितम्।  
 सर्वतः सलिलं शीतं जीमूत इव वर्षति ॥ २३ ॥
 </details>
 

@@ -584,7 +584,7 @@ Since the king shares the sins of his subjects like their merits, he should, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आपद्येव तु याचन्ते येषां नास्ति परिग्रहः।  
-दातव्यं धर्मतस्तेभ्यस्त्वनुक्रोशाद् भयान्न तु ॥ २३ ॥
+दातव्यं धर्मतस्तेभ्यस्त्व् अनुक्रोशाद् भयान्न तु ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -688,7 +688,7 @@ Those officers, O king, that take from the subjects more than what is due should
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृषिगोरक्ष्यवाणिज्यं यच्चान्यत्‌ किंचिदीदृशम् ।  
+कृषिगोरक्ष्य-वाणिज्यं यच्चान्यत्‌ किंचिदीदृशम् ।  
 पुरुषैः कारयेत् कर्म बहुभिः कर्मभेदतः ॥ २७ ॥
 </details>
 
@@ -718,7 +718,7 @@ Agriculture, rearing of cattle, trade and other acts of a similar nature, should
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नरश्चेत्कृषिगोरक्ष्यवाणिज्यं चाप्यनुष्ठितः ।  
+नरश् चेत् कृषिगोरक्ष्य-वाणिज्यं चाप्यनुष्ठितः ।  
 संशयं लभते किंचित् तेन राजा विगर्ह्यते ॥ २८ ॥
 </details>
 
@@ -749,7 +749,7 @@ If a person engaged in agriculture, cattle-rearing, or trade, becomes inspired w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनिनः पूजयेन्नित्यं पानाच्छादनभोजनैः ।  
-वक्तव्याश्चानुगृह्णीध्वं प्रजाः सह मयेति वै ॥ २९ ॥
+वक्तव्याश् चानुगृह्णीध्वं प्रजाः सह मयेति वै ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -826,7 +826,7 @@ Thou shouldst thus wield the rod of chastisement, and enhance thy treasury and s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात् सर्वेषु भूतेषु प्रीतिमान् भव पार्थिव।  
-सत्यमार्जवमक्रोधमानृशंस्यं च पालय ॥ ३२ ॥
+सत्यम् आर्जवम् अक्रोधमानृशंस्यं च पालय ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -24,7 +24,7 @@ title_full = "315 प्रकृति-पुरुषका विवेक �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न शक्यो निर्गुणस्तात गुणीकर्तुं विशाम्पते।  
-गुणवांश्चाप्यगुणवान् यथातत्त्वं निबोध मे ॥ १ ॥
+गुणवांश् चाप्यगुणवान् यथातत्त्वं निबोध मे ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -49,7 +49,7 @@ _याज्ञवल्क्यजी कहते हैं—_ तात! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुणैर्हि गुणवानेव निर्गुणश्चागुणस्तथा ।  
-प्राहुरेवं महात्मानो मुनयस्तत्त्वदर्शिनः ॥ २ ॥
+प्राहुरेवं महात्मानो मुनयस् तत्त्व-दर्शिनः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -74,7 +74,7 @@ _याज्ञवल्क्यजी कहते हैं—_ तात! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणस्वभावस्त्वव्यक्तो गुणान् नैवातिवर्तते ।  
+गुण-स्वभावस्त्व-व्यक्तो गुणान् नैवातिवर्तते ।  
 उपयुंक्ते च तानेव स चैवाज्ञः स्वभावतः ॥ ३ ॥
 </details>
 
@@ -125,7 +125,7 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनेन कारणेनैतदव्यक्तं स्यादचेतनम् ।  
-नित्यत्वाच्चाक्षरत्वाच्च क्षरत्वान्न तदन्यथा ॥ ५ ॥
+नित्यत्वाच्चाक्षरत्वाच् च क्षरत्वान्न तदन्यथा ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -222,7 +222,7 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपेक्षत्वादनन्यत्वादभिमानाच्च केवलम् ।  
+उपेक्षत्वाद् अनन्यत्वाद् अभिमानाच् च केवलम् ।  
 मन्यन्ते यतयः सिद्धा अध्यात्मज्ञा गतज्वराः।  
 अनित्यं नित्यमव्यक्तं व्यक्तमेतद्धि शुश्रुम ॥ १० ॥
 </details>
@@ -249,7 +249,7 @@ Those that are conversant with the science of Adhyatma, say that unto the attrib
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्तैकत्वमित्याहुर्नानात्वं पुरुषे तथा ।  
+अव्यक्त-ैकत्वम् इत्याहुर् नानात्वं पुरुषे तथा ।  
 सर्वभूतदयावन्तः केवलं ज्ञानमास्थिता ॥ ११ ॥
 </details>
 
@@ -280,7 +280,7 @@ Thou hadst asked me about the nature of the Supreme residing in the Unmanifest, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्यः स पुरुषोऽव्यक्तस्त्वध्रुवो ध्रुवसंज्ञकः।  
+अन्यः स पुरुषोऽव्यक्तस्त्व-ध्रुवो ध्रुवसंज्ञकः।  
 यथा मुञ्ज इषीकाणां तथैवैतद्धि जायते ॥ १२ ॥
 </details>
 
@@ -309,9 +309,9 @@ When presided over by Purusha, then only can she create and destroy. [^g12_12_31
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्यच्च मशकं विद्यादन्यच्चोदुम्बरं तथा।  
-न चोदुम्बरसंयोगैर्मशकस्तत्र लिप्यते ॥ १३ ॥  
-अन्य एव तथा मत्स्यस्तदन्यदुदकं स्मृतम्।  
+अन्यच्च मशकं विद्याद् अन्यच्चोदुम्बरं तथा।  
+न चोदुम्बर-संयोगैर् मशकस् तत्र लिप्यते ॥ १३ ॥  
+अन्य एव तथा मत्स्यस् तद् अन्यद् उदकं स्मृतम्।  
 न चोदकस्य स्पर्शेन मत्स्यो लिप्यति सर्वशः ॥ १४ ॥
 </details>
 
@@ -339,7 +339,7 @@ Both of them are without form. Both of them are undecaying.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यो ह्यग्निरुखाप्यन्या नित्यमेवमवेहि भोः।  
-न चोपलिप्यते सोऽग्निरुखासंस्पर्शनेन वै ॥ १५ ॥
+न चोपलिप्यते सो ऽग्निरुखासंस्पर्शनेन वै ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -412,7 +412,7 @@ How then, O foremost of Rishis, can it be said that one of them is inanimate and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सांख्यदर्शनमेतत् ते परिसंख्यानमुत्तमम् ।  
+सांख्यदर्शनमेतत् ते परिसंख्यानम् उत्तमम् ।  
 एवं हि परिसंख्याय सांख्याः केवलतां गताः ॥ १९ ॥
 </details>
 
@@ -437,7 +437,7 @@ Tell me also of the Knowledge described in the Sankhya system, and of the Yoga s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये त्वन्ये तत्त्वकुशलास्तेषामेतन्निदर्शनम् ।  
+ये त्वन्ये तत्त्व-कुशलास्तेषामेतन्-निदर्शनम् ।  
 अतः परं प्रवक्ष्यामि योगानामनुदर्शनम् ॥ २० ॥
 </details>
 

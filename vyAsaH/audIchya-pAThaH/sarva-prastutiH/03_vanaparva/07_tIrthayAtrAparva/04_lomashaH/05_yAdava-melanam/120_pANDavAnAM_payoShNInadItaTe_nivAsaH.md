@@ -129,7 +129,7 @@ Likewise, O Rama! those who have appointed functionaries to undertake their work
 कस्मादिमौ रामजनार्दनौ च  
 प्रद्युम्नसाम्बौ च मया समेतौ।  
 वसन्त्यरण्ये सहसोदरीयै-  
-स्त्रैलोक्यनाथानभिगम्य पार्थाः ॥ ४ ॥
+स्त्रैलोक्य-नाथानभिगम्य पार्थाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -162,7 +162,7 @@ How is it that when the sons of Pritha have for their patrons these two men, Ram
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्यातु साध्वद्य दशार्हसेना  
-प्रभूतनानायुधचित्रवर्मा ।  
+प्रभूत-नानायुध-चित्र-वर्मा ।  
 यमक्षयं गच्छतु धार्तराष्ट्रः  
 सबान्धवो वृष्णिबलाभिभूतः ॥ ५ ॥  
 त्वं ह्येव कोपात् पृथिवीमपीमां  
@@ -199,9 +199,9 @@ It is fit that this very day the army of the Dasarhas should march out, variousl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भ्राता च मे यः स सखा गुरुश्च  
-जनार्दनस्यात्मसमश्च पार्थः ।  
+जनार्दनस्यात्म-समश् च पार्थः ।  
 यदर्थमैच्छन् मनुजाः सुपुत्रं  
-शिष्यं गुरुश्चाप्रतिकूलवादम् ॥ ७ ॥
+शिष्यं गुरुश् चाप्रतिकूल-वादम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -233,9 +233,9 @@ It is fit that this very day the army of the Dasarhas should march out, variousl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदर्थमभ्युद्यतमुत्तमं तत्  
-करोति कर्माग्र्यमपारणीयम् ।  
-तस्यास्त्रवर्षाण्यहमुत्तमास्त्रै-  
+यद् अर्थमभ्युद्यतमुत्तमं तत्  
+करोति कर्माग्र्यम् अपारणीयम् ।  
+तस्यास्त्र-वर्षाण्य् अहम् उत्तमास्त्रै-  
 र्विहत्य सर्वाणि रणेऽभिभूय ॥ ८ ॥
 </details>
 
@@ -268,7 +268,7 @@ Arjuna, the son of Pritha, is my brother, and also my friend, and also my precep
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कायाच्छिरः सर्पविषाग्निकल्पैः  
-शरोत्तमैरुन्मथितास्मि राम ।  
+शरोत्तमैर् उन्मथितास्मि राम ।  
 खड्‌गेन चाहं निशितेन संख्ये  
 कायाच्छिरस्तस्य बलात् प्रमथ्य ॥ ९ ॥
 </details>
@@ -332,9 +332,9 @@ It is for this that men desire for a worthy son, and that preceptor seeks a pupi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निघ्नन्तमेकं कुरुयोधमुख्या-  
-नग्निं महाकक्षमिवान्तकाले ।  
+नग्निं महा-कक्षमिवान्त-काले ।  
 प्रद्युम्नमुक्तान् निशितान् न शक्ताः  
-सोढुं कृपद्रोणविकर्णकर्णाः ॥ ११ ॥
+सोढुं कृपद्रोण-विकर्ण-कर्णाः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -429,7 +429,7 @@ In the field of battle when the son of Jamvavati becomes irresistible in fight, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वृत्तोरुरत्यायतपीनबाहु-  
+वृत्तोरुरत्यायतपीन-बाहु-  
 रेतेन संख्ये निहतोऽश्वचक्रः ।  
 को नाम साम्बस्य महारथस्य  
 रणे समक्षं रथमभ्युदीयात् ॥ १४ ॥
@@ -458,7 +458,7 @@ By him was killed in fight Asvachakra, whose thighs were round, and whose muscul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा प्रविश्यान्तरमन्तकस्य  
+यथा प्रविश्यान्तरम् अन्तकस्य  
 काले मनुष्यो न विनिष्क्रमेत।  
 तथा प्रविश्यान्तरमस्य संख्ये  
 को नाम जीवन् पुनराव्रजेत ॥ १५ ॥
@@ -519,8 +519,8 @@ Who is there that would be able to go forward to the car of Samva, who is great 
 
 किं नाम लोकेष्वविषह्यमस्ति  
 कृष्णस्य सर्वेषु सदेवकेषु ।  
-आत्तायुधस्योत्तमबाणपाणे-  
-श्चक्रायुधस्याप्रतिमस्य युद्धे ॥ १७ ॥
+आत्तायुधस्योत्तम-बाण-पाणे-  
+श्चक्र-ायुधस्याप्रतिमस्य युद्धे ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -547,10 +547,10 @@ Who is there that would be able to go forward to the car of Samva, who is great 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽनिरुद्धोऽप्यसिचर्मपाणि-  
-र्महीमिमां धार्तराष्ट्रैर्विसंज्ञैः ।  
-हृतोत्तमाङ्गैर्निहतैः करोतु  
-कीर्णां कुशैर्वेदिमिवाध्वरेषु ॥ १८ ॥  
+ततोऽनिरुद्धोऽप्यसि-चर्म-पाणि-  
+र्महीमिमां धार्तराष्ट्रैर् विसंज्ञैः ।  
+हृतोत्तमाङ्गैर् निहतैः करोतु  
+कीर्णां कुशैर् वेदिम् इवाध्वरेषु ॥ १८ ॥  
 गदोल्मुकौ बाहुकभानुनीथाः  
 शूरश्च संख्ये निशठः कुमारः।  
 रणोत्कटौ सारणचारुदेष्णौ  
@@ -584,7 +584,7 @@ Then let Aniruddha also take up in his hand his buckler and sword, and let him c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सवृष्णिभोजान्धकयोधमुख्या  
+सवृष्णि–भोजान्धक-योध-मुख्या  
 समागता सात्वतशूरसेना ।  
 हत्वा रणे तान् धृतराष्ट्रपुत्राँ-  
 ल्लोके यशः स्फीतमुपाकरोतु ॥ २० ॥
@@ -648,7 +648,7 @@ Then let Abhimanyu rule the world so long as this most excellent of virtuous men
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्मत्प्रमुक्तैर्विशिखैर्जितारि-  
+अस्मत्-प्रमुक्तैर् विशिखैर् जितारि-  
 स्ततो महीं भोक्ष्यति धर्मराजः।  
 निर्धार्तराष्ट्रां हतसूतपुत्रा-  
 मेतद्धि नः कृत्यतमं यशस्यम् ॥ २२ ॥
@@ -777,7 +777,7 @@ And why should not this king rule over the entire world when he hath the two son
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदा तु पञ्चालपतिर्महात्मा  
-सकेकयश्चेदिपतिर्वयं च ।  
+सकेकयश् चेदिपतिर्वयं च ।  
 युध्येम विक्रम्य रणे समेता-  
 स्तदैव सर्वे रिपवो हि न स्युः ॥ २६ ॥
 </details>
@@ -900,7 +900,7 @@ Let the brave men of the Dasarha race go back today. They are my patrons; and th
 तेऽन्योन्यमामन्त्र्य तथाभिवाद्य  
 वृद्धान् परिष्वज्य शिशूंश्च सर्वान्।  
 यदुप्रवीराः स्वगृहाणि जग्मु-  
-स्ते चापि तीर्थान्यनुसंविचेरुः ॥ ३० ॥
+स्ते चापि तीर्थान्य् अनुसंविचेरुः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -963,7 +963,7 @@ Then having parted with Krishna, the virtuous king, accompanied by his brothers 
 
 सुतेन सोमेन विमिश्रतोयां  
 पयः पयोष्णीं प्रति सोऽध्युवास।  
-द्विजातिमुख्यैर्मुदितैर्महात्मा  
+द्विजाति-मुख्यैर् मुदितैर् महात्मा  
 संस्तूयमानः स्तुतिभिर्वराभिः ॥ ३२ ॥
 </details>
 

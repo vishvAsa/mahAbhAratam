@@ -113,7 +113,7 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 निर्वेदान्मङ्किना गीतं तन्निबोध युधिष्ठिर ॥ ४ ॥
 </details>
 
@@ -195,7 +195,7 @@ Beholding his two bulls thus borne away by that strong camel, and seeing that th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोः सम्प्राप्तयोरुष्ट्रः स्कन्धदेशममर्षणः ।  
+तयोः सम्प्राप्तयोरुष्ट्रः स्कन्ध-देशम् अमर्षणः ।  
 उत्थायोत्क्षिप्य तौ दम्यौ प्रससार महाजवः ॥ ७ ॥
 </details>
 
@@ -232,7 +232,7 @@ Alas, those dear bulls of mine are dangling on the camel's neck like a couple of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ह्रियमाणौ तु तौ दम्यौ तेनोष्ट्रेण प्रमाथिना।  
-म्रियमाणौ च सम्प्रेक्ष्य मङ्किस्तत्राब्रवीदिदम् ॥ ८ ॥
+म्रियमाणौ च सम्प्रेक्ष्य मङ्किस् तत्राब्रवीद् इदम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -286,7 +286,7 @@ Exertion is futile in what is due to Chance. Or, if the existence of anything li
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतस्य पूर्वं चानर्थैर्युक्तस्याप्यनुतिष्ठतः ।  
+कृतस्य पूर्वं चानर्थैर् युक्तस्याप्यनुतिष्ठतः ।  
 इमं पश्यत संगत्या मम दैवमुपप्लवम् ॥ १० ॥
 </details>
 
@@ -312,7 +312,7 @@ Exertion is futile in what is due to Chance. Or, if the existence of anything li
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उद्यम्योद्यम्य मे दम्यौ विषमेणैव गच्छतः।  
-उत्क्षिप्य काकतालीयमुत्पथेनैव धावतः ॥ ११ ॥  
+उत्क्षिप्य काकतालीयम् उत्पथेनैव धावतः ॥ ११ ॥  
 मणी वोष्ट्रस्य लम्बेते प्रियौ वत्सतरौ मम।  
 शुद्धं हि दैवमेवेदं हठेनैवास्ति पौरुषम् ॥ १२ ॥
 </details>
@@ -648,7 +648,7 @@ If acquired, great is the anxiety that the acquirer feels. If lost after acquisi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जानामि काम त्वां चैव यच्च किंचित् प्रियं तव।  
-तवाहं प्रियमन्विच्छन्नात्मन्युपलभे सुखम् ॥ २४ ॥
+तवाहं प्रियम् अन्विच्छन्न् आत्मन्य् उपलभे सुखम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -832,7 +832,7 @@ Kinsmen and friends disregard him that has lost his wealth. With various kinds o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न युष्मास्विह मे प्रीतिः कामलोभानुसारिषु।  
-तस्मादुत्सृज्य कामान् वै सत्त्वमेवाश्रयाम्यहम् ॥ ३० ॥
+तस्मादुत्सृज्य कामान् वै सत्त्वमेवाश्रयाम्य् अहम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -858,7 +858,7 @@ Kinsmen and friends disregard him that has lost his wealth. With various kinds o
 
 सर्वभूतान्यहं देहे पश्यन् मनसि चात्मनः।  
 योगे बुद्धिं श्रुते सत्त्वं मनो ब्रह्मणि धारयन् ॥ ३१ ॥  
-विहरिष्याम्यनासक्तः सुखी लोकान् निरामयः।  
+विहरिष्याम्य् अनासक्तः सुखी लोकान् निरामयः।  
 यया मां त्वं पुनर्नैवं दुःखेषु प्रणिधास्यसि ॥ ३२ ॥
 </details>
 
@@ -968,7 +968,7 @@ Thou art difficult of being contented.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनमस्येति पुरुषं पुरो निघ्नन्ति दस्यवः।  
-क्लिश्यन्ति विविधैर्दण्डैर्नित्यमुद्वेजयन्ति च ॥ ३६ ॥
+क्लिश्यन्ति विविधैर् दण्डैर् नित्यम् उद्वेजयन्ति च ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1012,7 +1012,7 @@ Thou art difficult of being contented.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतत्त्वज्ञोऽसि बालश्च दुस्तोषोऽपूरणोऽनलः ।  
+अतत्त्वज्ञोऽसि बालश्च दुस्तोषो ऽपूरणो ऽनलः ।  
 नैव त्वं वेत्थ सुलभं नैव त्वं वेत्थ दुर्लभम्॥३८॥
 </details>
 
@@ -1280,7 +1280,7 @@ I shall no longer yield to the influence of Cupidity and no longer suffer misery
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कामानुबन्धं नुदते यत् किंचित् पुरुषो रजः।  
-कामक्रोधोद्भवं दुःखमह्रीररतिरेव च ॥ ४९ ॥
+कामक्रोधोद्भवं दुःखम् अह्रीररतिरेव च ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1395,7 +1395,7 @@ Killing the principle of desire, which with the body makes an aggregate of seven
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतां बुद्धिं समास्थाय मङ्किर्निर्वेदमागतः।  
+एतां बुद्धिं समास्थाय मङ्किर् निर्वेदमागतः।  
 सर्वान् कामान् परित्यज्य प्राप्य ब्रह्म महत्सुखम् ॥ ५३ ॥
 </details>
 

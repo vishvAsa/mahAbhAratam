@@ -65,9 +65,9 @@ _ऋष्यशृंगने कहा—_ पिताजी! यहाँ �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समृद्धरूपः सवितेव दीप्तः  
-सुश्लक्ष्णकृष्णाक्षिरतीव गौरः ।  
+सुश्लक्ष्ण-कृष्णाक्षिर् अतीव गौरः ।  
 नीलः प्रसन्नाश्च जटाः सुगन्धा  
-हिरण्यरज्जुग्रथिताः सुदीर्घाः ॥ २ ॥
+हिरण्य-रज्जुग्रथिताः सुदीर्घाः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -168,7 +168,7 @@ And his twisted hair was blue-black and neat and long and of a fragrant scent an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्यच्च तस्याद्भुतदर्शनीयं  
+अन्यच्च तस्याद्भुत-दर्शनीयं  
 विकूजितं पादयोः सम्प्रभाति ।  
 पाण्योश्च तद्वत् स्वनवन्निबद्धौ  
 कलापकावक्षमाला यथेयम् ॥ ५ ॥
@@ -226,7 +226,7 @@ Then again there shone a golden string from under his cloth, just like this wais
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वक्त्रं च तस्याद्भुतदर्शनीयं  
+वक्त्रं च तस्याद्भुत-दर्शनीयं  
 प्रव्याहृतं ह्लादयतीव चेतः ।  
 पुंस्कोकिलस्येव च तस्य वाणी  
 तां शृण्वतो मे व्यथितोऽन्तरात्मा ॥ ७ ॥
@@ -257,7 +257,7 @@ Upon his wrists likewise was tied a pair of ornaments that made a similar sound 
 
 यथा वनं माधवमासि मध्ये  
 समीरितं श्वसनेनेव भाति ।  
-तथा स भात्युत्तमपुण्यगन्धी  
+तथा स भात्य् उत्तम् अपुण्यगन्धी  
 निषेव्यमाणः पवनेन तात ॥ ८ ॥
 </details>
 
@@ -316,7 +316,7 @@ And his two eyes seemed to be covered with wonderful Chakravaka birds of an exce
 तथा फलं वृत्तमथो विचित्रं  
 समाहरत् पाणिना दक्षिणेन ।  
 तद् भूमिमासाद्य पुनः पुनश्च  
-समुत्पतत्यद्भुतरूपमुच्चैः ॥ १० ॥
+समुत्पतत्यद्भुतरूपम् उच्चैः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

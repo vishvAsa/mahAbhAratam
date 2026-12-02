@@ -64,7 +64,7 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 नारदस्य च संवादं वासुदेवस्य चोभयोः ॥ २ ॥
 </details>
 
@@ -115,7 +115,7 @@ Beholding Narada on one occasion worshipping many foremost of Brahmanas with joi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहुमानपरस्तेषु भगवन् यान् नमस्यसि।  
-शक्यं चेच्छ्रोतुमस्माभिर्ब्रूह्येतद् धर्मवित्तम ॥ ४ ॥
+शक्यं चेच्छ्रोतुमस्माभिर् ब्रूह्य् एतद् धर्मवित्तम ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -399,7 +399,7 @@ I worship them that have become irresistible by studying the Vedas, that are elo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुरुप्रसादे स्वाध्याये यतन्तो ये स्थिरव्रताः।  
-शुश्रूषवोऽनसूयन्तस्तान् नमस्यामि यादव ॥ १५ ॥
+शुश्रूषवो ऽनसूयन्तस्तान् नमस्यामि यादव ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -557,7 +557,7 @@ I bow unto them, O Madhava, that subsist upon water only, or upon air alone, or 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 येषां त्रिवर्गः कृत्येषु वर्तते नोपहीयते।  
-शिष्टाचारप्रवृत्ताश्च तान् नमस्याम्यहं सदा ॥ २१ ॥
+शिष्टाचार-प्रवृत्ताश् च तान् नमस्याम्यहं सदा ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -647,7 +647,7 @@ For these reasons, do thou also, O scion of Vrishni's race, worship every day th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयोनीनग्नियोनींश्च ब्रह्मयोनींस्तथैव च ।  
-सर्वभूतात्मयोनींश्च तान् नमस्याम्यहं सदा ॥ २४ ॥
+सर्व-भूतात्म-योनींश्च तान् नमस्याम्यहं सदा ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -672,7 +672,7 @@ For these reasons, do thou also, O scion of Vrishni's race, worship every day th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नित्यमेतान् नमस्यामि कृष्ण लोककरानृषीन्।  
-लोकज्येष्ठान् कुलज्येष्ठांस्तमोघ्नाल्ँलोकभास्करान् ॥ २५ ॥
+लोकज्येष्ठान् कुल-ज्येष्ठांस्तमोघ्नाल्ँलोक-भास्करान् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -930,7 +930,7 @@ They who are engaged in the practice of penances, they who are always observant 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मातापित्रोर्गुरुषु च सम्यग् वर्तन्ति ये सदा।  
-यथा त्वं वृष्णिशार्दूलेत्युक्त्वैवं विरराम सः ॥ ३५ ॥
+यथा त्वं वृष्णि-शार्दूलेत्युक्त्वैवं विरराम सः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

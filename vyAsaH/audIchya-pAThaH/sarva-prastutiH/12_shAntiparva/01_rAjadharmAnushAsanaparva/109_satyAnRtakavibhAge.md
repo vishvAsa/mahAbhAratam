@@ -202,7 +202,7 @@ That ignorant person incurs sin who says truth which is dissociated from righteo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अप्यनार्योऽकृतप्रज्ञः पुरुषोऽप्यतिदारुणः ।  
+अप्य् अनार्यो ऽकृतप्रज्ञः पुरुषोऽप्यतिदारुणः ।  
 सुमहत् प्राप्नुयात् पुण्यं बलाकोऽन्धवधादिव ॥ ७ ॥
 </details>
 
@@ -234,7 +234,7 @@ Even a person that is disrespectable, that is of uncleansed soul, and that is ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किमाश्चर्यं च यन्मूढो धर्मकामोऽप्यधर्मवित्।  
+किमाश्चर्यं च यन्मूढो धर्म-कामोऽप्यधर्म-वित्।  
 सुमहत् प्राप्नुयात् पुण्यं गङ्गायामिव कौशिकः ॥ ८ ॥
 </details>
 
@@ -316,7 +316,7 @@ An owl again, on the banks of the Ganges, (by doing an unrighteous deed) obtaine
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धारणाद् धर्ममित्याहुर्धर्मेण विधृताः प्रजाः।  
+धारणाद् धर्मम् इत्याहुर् धर्मेण विधृताः प्रजाः।  
 यः स्याद् धारणसंयुक्तः स धर्म इति निश्चयः ॥ ११ ॥
 </details>
 
@@ -363,7 +363,7 @@ An owl again, on the banks of the Ganges, (by doing an unrighteous deed) obtaine
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (अहिंसा सत्यमक्रोधस्तपो दानं दमो मतिः।  
-अनसूयाप्यमात्सर्यमनीर्ष्या शीलमेव च ॥  
+अनसूयाप्यमात्सर्य-मनीर्ष्या शीलमेव च ॥  
 एष धर्मः कुरुश्रेष्ठ कथितः परमेष्ठिना।  
 ब्रह्मणा देवदेवेन अयं चैव सनातनः॥  
 अस्मिन् धर्मे स्थितो राजन्‌ नरो भद्राणि पश्यति।)
@@ -524,7 +524,7 @@ This is a settled conclusion. If one can escape from sinful men by even a (false
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वशरीरोपरोधेन धनमादातुमिच्छतः ।  
-सत्यसम्प्रतिपत्त्यर्थं यद् ब्रूयुः साक्षिणः क्वचित् ॥ १८ ॥  
+सत्य-सम्प्रतिपत्त्य्-अर्थं यद् ब्रूयुः साक्षिणः क्वचित् ॥ १८ ॥  
 अनुक्त्वा तत्र तद्वाच्यं सर्वे तेऽनृतवादिनः।
 </details>
 
@@ -668,7 +668,7 @@ A deceitful person, falling away from all duties and abandoning those of his own
 
 च्युतः सदैव धर्मेभ्योऽमानवं धर्ममास्थितः ॥ २२ ॥  
 शठः स्वधर्ममुत्सृज्य तमिच्छेदुपजीवितुम् ।  
-सर्वोपायैर्निहन्तव्यः पापो निकृतिजीवनः ॥ २३ ॥  
+सर्वोपायैर् निहन्तव्यः पापो निकृतिजीवनः ॥ २३ ॥  
 धनमित्येव पापानां सर्वेषामिह निश्चयः।
 </details>
 

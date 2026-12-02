@@ -48,8 +48,8 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गाण्डीवमुक्ता विशिखाः सम्यगस्त्रप्रचोदिताः ।  
-अच्छिन्दन्नुत्तमाङ्गानि यत्र यत्र स्म तेऽभवन् ॥ २ ॥
+गाण्डीवमुक्ता विशिखाः सम्यग् अस्त्र-प्रचोदिताः ।  
+अच्छिन्दन्न् उत्तमाङ्गानि यत्र यत्र स्म तेऽभवन् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -126,7 +126,7 @@ And the horses could not find room for moving from one place to another; and on 
 विनिष्पिष्टानि तत्रैषां शस्त्राण्याभरणानि च।  
 शतशः स्म प्रदृश्यन्ते गात्राणि कवचानि च ॥ ५ ॥  
 हयानां नान्तरं ह्यासीत् पदाद् विचलितुं पदम्।  
-उत्पत्य सहसा तस्थुरन्तरिक्षगमास्ततः ॥ ६ ॥
+उत्पत्य सहसा तस्थुर् अन्तरिक्ष-गमास् ततः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -247,7 +247,7 @@ And with the crags that had fallen and with others that were falling, the place 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पर्वतैश्छाद्यमानोऽहं निगृहीतैश्च वाजिभिः ।  
+पर्वतैश्छाद्यमानो ऽहं निगृहीतैश्च वाजिभिः ।  
 अगच्छं परमामार्तिं मातलिस्तदलक्षयत् ॥ ११ ॥
 </details>
 
@@ -335,7 +335,7 @@ Hearing those words of his, I then discharged the favourite weapon of the king o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अचलं स्थानमासाद्य गाण्डीवमनुमन्त्र्य च।  
-अमुञ्चं वज्रसंस्पर्शानायसान्‌ निशितान्‌ शरान् ॥ १४ ॥
+अमुञ्चं वज्र-संस्पर्शानायसान्‌ निशितान्‌ शरान् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -434,7 +434,7 @@ And entering amongst those Danavas that had carried away the steeds of the car i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतैर्निवातकवचैर्निरस्तैः पर्वतोपमैः ।  
+हतैर् निवातक-वचैर् निरस्तैः पर्वतोपमैः ।  
 समाच्छाद्यत देशः स विकीर्णैरिव पर्वतैः ॥ १८ ॥
 </details>
 
@@ -785,7 +785,7 @@ Then Sakra addressed the self-create lord saying, 'Do thou, O lord, desirous of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत उक्तो भगवता दिष्टमत्रेति भारत  
-भवितान्तस्त्वमप्येषां देहेनान्येन शत्रुहन् ॥ ३१ ॥
+भवितान्तस् त्वमप्येषां देहेनान्येन शत्रुहन् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

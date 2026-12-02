@@ -281,7 +281,7 @@ O grinder of foes, allies such as these, always play the part of faithful counse
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सन्ति नैकतमा भूयः सुहृदस्तव संजय।  
-सुखदुःखसहा वीर संग्रामादनिवर्तिनः ॥ १० ॥
+सुखदुःखसहा वीर संग्रामाद् अनिवर्तिनः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -326,7 +326,7 @@ O grinder of foes, allies such as these, always play the part of faithful counse
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्यास्त्वीदृशकं वाक्यं श्रुत्वापि स्वल्पचेतसः।  
-तमस्त्वपागमत् तस्य सुचित्रार्थपदाक्षरम् ॥ १२ ॥
+तमस्त्वपागमत् तस्य सुचित्रार्थ-पदाक्षरम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -386,7 +386,7 @@ _पुत्र बोला—_ माँ! मेरा यह राज्य
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं हि वचनं त्वत्तः शुश्रूषुरपरापरम्।  
-किंचित् किंचित् प्रतिवदंस्तूष्णीमासं मुहुर्मुहुः ॥ १४ ॥
+किंचित् किंचित् प्रतिवद्-अंस्तूष्णीमासं मुहुर्मुहुः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

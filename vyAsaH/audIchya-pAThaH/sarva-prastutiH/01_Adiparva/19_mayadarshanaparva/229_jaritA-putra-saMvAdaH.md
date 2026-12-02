@@ -196,7 +196,7 @@ Oh, this fire approacheth, spreading fear all around, and licking with its tongu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आदाय च न शक्नोमि पुत्रांस्तरितुमात्मना।  
+आदाय च न शक्नोमि पुत्रांस्तरितुम् आत्मना।  
 न च त्यक्तुमहं शक्ता हृदयं दूयतीव मे ॥ ६ ॥
 </details>
 
@@ -554,7 +554,7 @@ This is the only means of escape that I see from the blazing fire. Then when the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अबर्हान्‌ मांसभूतान्‌ नः क्रव्यादाखुर्विनाशयेत्।  
+अबर्हान्‌ मांसभूतान्‌ नः क्रव्यादाखुर् विनाशयेत्।  
 पश्यमाना भयमिदं प्रवेष्टुं नात्र शक्नुमः ॥ १९ ॥
 </details>
 
@@ -616,7 +616,7 @@ Beholding this danger before us, we cannot enter this hole. Alas, we do not see 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बिल आखोर्विनाशः स्यादग्नेराकाशचारिणाम् ।  
+बिल आखोर्विनाशः स्याद् अग्नेर् आकाशचारिणाम् ।  
 अन्ववेक्ष्यैतदुभयं श्रेयान् दाहो न भक्षणम् ॥ २१ ॥
 </details>
 

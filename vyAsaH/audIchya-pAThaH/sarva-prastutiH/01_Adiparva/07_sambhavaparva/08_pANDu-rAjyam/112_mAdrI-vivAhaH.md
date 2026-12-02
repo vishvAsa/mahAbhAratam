@@ -117,7 +117,7 @@ Accompanied by an army composed of four kinds of force, and also by aged council
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दत्त्वा तस्यासनं शुभ्रं पाद्यमर्घ्यं तथैव च।  
-मधुपर्कं च महेशः पप्रच्छागमनेऽर्थिताम् ॥ ४ ॥
+मधुपर्कं च महेशः पप्रच्छागमने ऽर्थिताम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -248,7 +248,7 @@ Reflecting upon all this, O king of Madra, accept us duly.' The ruler of Madra, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पूर्वैः प्रवर्तितं किंचित् कुलेऽस्मिन् नृपसत्तमैः।  
-साधु वा यदि वासाधु तन्नातिक्रान्तुमुत्सहे ॥ ९ ॥
+साधु वा यदि वासाधु तन्नातिक्रान्तुम् उत्सहे ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -298,7 +298,7 @@ But there is a custom in our family observed by our ancestors, which, be it good
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुलधर्मः स नो वीर प्रमाणं परमं च तत्।  
-तेन त्वां न ब्रवीम्येतदसंदिग्धं वचोऽरिहन् ॥ ११ ॥
+तेन त्वां न ब्रवीम्य् एतद् असंदिग्धं वचोऽरिहन् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -578,7 +578,7 @@ And, O king of kings, that best of monarchs then gave himself up to enjoyment in
 स भीष्मप्रमुखान् वृद्धानभिवाद्य प्रणम्य च।  
 धृतराष्ट्रं च कौरव्यं तथान्यान् कुरुसत्तमान्।  
 आमन्त्र्य प्रययौ राजा तैश्चैवाप्यनुमोदितः ॥ २२ ॥  
-मङ्गलाचारयुक्ताभिराशीर्भिरभिनन्दितः ।  
+मङ्गलाचार-युक्ताभिर् आशीर्भिरभिनन्दितः ।  
 गजवाजिरथीघेन बलेन महतागमत् ॥ २३ ॥
 </details>
 
@@ -662,8 +662,8 @@ And after thirty days had elapsed, the Kuru king, O monarch, started from his ca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सेनामुपादाय पाण्डुर्नानाविधध्वजाम् ।  
-प्रभूतहस्त्यश्वयुतां पदातिरथसंकुलाम् ॥ २६ ॥  
+ततः सेनामुपादाय पाण्डुर् नाना-विध-ध्वजाम् ।  
+प्रभूत-हस्त्यश्वयुतां पदातिरथसंकुलाम् ॥ २६ ॥  
 आगस्कारी महीपानां बहूनां बलदर्पितः।  
 गोप्ता मगधराष्ट्रस्य दीर्घो राजगृहे हतः ॥ २७ ॥
 </details>
@@ -741,7 +741,7 @@ And then, O bull among men, Pandu led his army against Kasi, Sumbha, and Pundra,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं शरौघमहाच्वालं शस्त्रार्चिषमरिन्दमम् ।  
+तं शरौघमहाच्वालं शस्त्रार्चिषम् अरिन्दमम् ।  
 पाण्डुपावकमासाद्य व्यदह्यन्त नराधिपाः ॥ ३० ॥
 </details>
 
@@ -854,7 +854,7 @@ And all kings of the world, thus vanquished by him, regarded him as the one sing
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मणिमुक्ताप्रवालं च सुवर्णं रजतं बहु।  
-गोरत्नान्यश्वरत्नानि रथरत्नानि कुञ्जरान् ॥ ३४ ॥  
+गो-रत्नान्य् अश्व-रत्नानि रथरत्नानि कुञ्जरान् ॥ ३४ ॥  
 खरोष्ट्रमहिषीश्चैव यच्च किंचिदजाविकम् ।  
 कम्बलाजिनरत्नानि राङ्कवास्तरणानि च ।  
 तत् सर्वं प्रतिजग्राह राजा नागपुराधिपः ॥ ३५ ॥
@@ -1009,7 +1009,7 @@ They who robbed before the Kurus of both territory and wealth have been subjugat
 ते नदूरमिवाध्वानं गत्वा नागपुरालयात् ॥ ४० ॥  
 आवृतं ददृशुर्हृष्टा लोकं बहुविधैर्धनैः।  
 नानायानसमानीतै रत्नैरुच्चावचैस्तदा ॥ ४१ ॥  
-हस्त्यश्वरथरत्नैश्च गोभिरुष्ट्रैस्तथाविभिः ।  
+हस्त्य्-अश्वरथ-रत्नैश् च गोभिर् उष्ट्रैस् तथा-विभिः ।  
 नान्तं ददृशुरासाद्य भीष्मेण सह कौरवाः ॥ ४२ ॥
 </details>
 
@@ -1053,7 +1053,7 @@ Then Pandu, beholding Bhishma, who was a father to him, worshipped his feet and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽभिवाद्य पितुः पादौ कौसल्यानन्दवर्धनः।  
+सोऽभिवाद्य पितुः पादौ कौसल्यानन्द-वर्धनः।  
 यथार्हं मानयामास पौरजानपदानपि ॥ ४३ ॥
 </details>
 
@@ -1081,7 +1081,7 @@ And Pandu, instilling joy into the hearts of his people with a flourish of trump
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रमृद्य परराष्ट्राणि कृतार्थं पुनरागतम्।  
-पुत्रमाश्लिष्य भीष्मस्तु हर्षादश्रूण्यवर्तयत् ॥ ४४ ॥
+पुत्रमाश्लिष्य भीष्मस्तु हर्षाद् अश्रूण्य् अवर्तयत् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

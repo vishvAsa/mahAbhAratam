@@ -83,7 +83,7 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रज्ञया प्रापितार्थो हि बलिरैश्वर्यसंक्षये।  
+प्रज्ञया प्रापितार्थो हि बलिर् ऐश्वर्य-संक्षये।  
 प्रह्रादो नमुचिर्मङ्किस्तस्याः किं विद्यते परम् ॥ ३ ॥
 </details>
 
@@ -114,8 +114,8 @@ It was through wisdom that Vali, Prahlada, Namuchi, and Manki, when they lost th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
-इन्द्रकाश्यपसंवादं तन्निबोध युधिष्ठिर ॥ ४ ॥
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
+इन्द्र-काश्यप-संवादं तन्निबोध युधिष्ठिर ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -174,7 +174,7 @@ Once on a time a prosperous Vaisya, in the enjoyment of prosperity, and proud of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आर्तः स पतितः क्रुद्धस्त्यक्त्वाऽऽत्मानमथाब्रवीत्।  
+आर्तः स पतितः क्रुद्धस् त्यक्त्वाऽऽत्मानमथाब्रवीत्।  
 मरिष्याम्यधनस्येह जीवितार्थो न विद्यते ॥ ६ ॥
 </details>
 
@@ -204,7 +204,7 @@ A poor man has no need of life in this world.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा मुमूर्षमासीनमकूजन्तमचेतसम् ।  
+तथा मुमूर्षम् आसीनम् अकूजन्तम् अचेतसम् ।  
 इन्द्रः शृगालरूपेण बभाषे लुब्धमानसम् ॥ ७ ॥
 </details>
 
@@ -276,7 +276,7 @@ Among men again, the status of a Brahmana is much desired.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनुष्यो ब्राह्मणश्चासि श्रोत्रियश्चासि काश्यप।  
-सुदुर्लभमवाप्यैतन्न दोषान्मर्तुमर्हसि ॥ ९ ॥
+सुदुर्लभम् अवाप्यैतन् न दोषान्मर्तुमर्हसि ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -685,7 +685,7 @@ But I never see that there is any order of being which can be said to be in the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनुष्या ह्याढ्यतां प्राप्य राज्यमिच्छन्त्यनन्तरम्।  
+मनुष्या ह्याढ्यतां प्राप्य राज्यम् इच्छन्त्य् अनन्तरम्।  
 राज्याद् देवत्वमिच्छन्ति देवत्वादिन्द्रतामपि ॥ २४ ॥
 </details>
 
@@ -951,7 +951,7 @@ Thou hast no idea also, O Kasyapa, of every other superior kind of drink and foo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अप्राशनमसंस्पर्शमसंदर्शनमेव च ।  
+अप्राशनमसंस्पर्शमसंदर्शनम् एव च ।  
 पुरुषस्यैष नियमो मन्ये श्रेयो न संशयः ॥ ३३ ॥
 </details>
 
@@ -1051,7 +1051,7 @@ Creatures that have hands, without doubt, become strong and earn wealth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्सहन्ते च ते वृत्तिमन्यामप्युपसेवितुम्।  
+उत्सहन्ते च ते वृत्तिम् अन्याम् अप्य् उपसेवितुम्।  
 स्वकर्मणा तु नियतं भवितव्यं तु तत् तथा ॥ ३७ ॥
 </details>
 
@@ -1183,7 +1183,7 @@ It is not meet that thou shouldst throw away thy life! If, O regenerate one, tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदि ब्रह्मन् शृणोष्येतच्छ्रद्दधासि च मे वचः।  
+यदि ब्रह्मन् शृणोष्य् एतच्छ्रद्-दधासि च मे वचः।  
 वेदोक्तस्यैव धर्मस्य फलं मुख्यमवाप्स्यसि ॥ ४२ ॥
 </details>
 
@@ -1213,7 +1213,7 @@ Do thou set thyself to Vedic studies, and duly maintain thy sacred fire, and obs
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वाध्यायमग्निसंस्कारमप्रमत्तोऽनुपालय ।  
+स्वाध्यायम् अग्नि-संस्कारमप्रमत्तो ऽनुपालय ।  
 सत्यं दमं च दानं च स्पर्धिष्ठा मा च केनचित्॥४३॥
 </details>
 
@@ -1239,7 +1239,7 @@ They who, by devoting themselves to the study of the Vedas, become competent for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये केचन स्वध्ययनाः प्राप्ता यजनयाजनम्।  
-कथं ते चानुशोचेयुर्ध्यायेयुर्वाप्यशोभनम् ।  
+कथं ते चानुशोचेयुर् ध्यायेयुर् वाप्य-शोभनम् ।  
 इच्छन्तस्ते विहाराय सुखं महदवाप्नुयुः ॥ ४४ ॥
 </details>
 
@@ -1297,8 +1297,8 @@ They that are born under an auspicious constellation on an auspicious lunation a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नक्षत्रेष्वासुरेष्वन्ये दुस्तिथौ दुर्मुहूर्तजाः ।  
-सम्पतन्त्यासुरीं योनिं यज्ञप्रसववर्जिताः ॥ ४६ ॥
+नक्षत्रेष्वासुरेष्व् अन्ये दुस्तिथौ दुर्मुहूर्तजाः ।  
+सम्पतन्त्यासुरीं योनिं यज्ञ-प्रसव-वर्जिताः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1424,7 +1424,7 @@ I used to utter words based on (plausible) reasons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपि जातु तथा तस्मादहोरात्रशतैरपि।  
+अपि जातु तथा तस्मादहोरात्र-शतैर् अपि।  
 यदहं मानुषीं योनिं शृगालः प्राप्नुयां पुनः ॥ ५० ॥
 </details>
 
@@ -1460,7 +1460,7 @@ Indeed, in assemblies, I always spoke of reasons (and never faith).
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संतुष्टश्चाप्रमत्तश्च यज्ञदानतपोरतिः ।  
+संतुष्टश्चाप्रमत्तश् च यज्ञदानतपोरतिः ।  
 ज्ञेयज्ञाता भवेयं वै वर्ज्यवर्जयिता तथा ॥ ५१ ॥
 </details>
 

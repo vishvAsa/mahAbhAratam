@@ -166,7 +166,7 @@ Thence that best of men proceeded to the sacred asylum called Hiranyavindu. Perf
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवतीर्य नरश्रेष्ठो ब्राह्मणैः सह भारत।  
-प्राचीं दिशमभिप्रेप्सुर्जगाम भरतर्षभः ॥ ५ ॥
+प्राचीं दिशम् अभिप्रेप्सुर्ज-गाम भरतर्षभः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -224,7 +224,7 @@ That foremost one of Kuru's race saw many regions of sacred waters one after ano
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं तीर्थानि सर्वाणि पश्यमानस्तथाऽऽश्रमान्।  
+एवं तीर्थानि सर्वाणि पश्यमानस् तथाऽऽश्रमान्।  
 आत्मनः पावनं कुर्वन् ब्राह्मणेभ्यो ददौ च गाः ॥ ८ ॥
 </details>
 
@@ -270,7 +270,7 @@ Whatever regions of sacred waters and whatever other holy palaces there were in 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्‌वा च विधिवत् तानि धनं चापि ददौ ततः।  
-कलिङ्गराष्ट्रद्वारेषु ब्राह्मणाः पाण्डवानुगाः ।  
+कलिङ्गराष्ट्र-द्वारेषु ब्राह्मणाः पाण्डवानुगाः ।  
 अभ्यनुज्ञाय कौन्तेयमुपावर्तन्त भारत ॥ १० ॥
 </details>
 
@@ -377,7 +377,7 @@ Beholding the Mahendra mountain adorned with the ascetics (residing there), he w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र सर्वाणि तीर्थानि पुण्यान्यायतनानि च।  
-अभिगम्य महाबाहुरभ्यगच्छन्महीपतिम् ॥ १४ ॥
+अभिगम्य महा-बाहुरभ्यगच्छन्मही-पतिम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

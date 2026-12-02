@@ -198,9 +198,9 @@ Having forced through that impenetrable division of Drona, the way through which
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्त्रसम्बाधनिर्मुक्तौ विमुक्तौ शस्त्रसंकटात् ।  
+अस्त्र-सम्बाध-निर्मुक्तौ विमुक्तौ शस्त्रसंकटात् ।  
 अदृश्येतां महात्मानौ शत्रुसम्बाधकारिणौ ॥ ८ ॥  
-विमुक्तौ ज्वलनस्पर्शान्मकरास्याज्झषाविव ।
+विमुक्तौ ज्वलन-स्पर्शान् मकरास्याज्झषाविव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -232,7 +232,7 @@ Piercing through those dense showers of weapons and freed from that imminent dan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अक्षोभयेतां सेनां तौ समुद्रं मकराविव ॥ ९ ॥  
-तावकास्तव पुत्राश्च द्रोणानीकस्थयोस्तयोः ।  
+तावकास्तव पुत्राश्च द्रोणानीक-स्थयोस्तयोः ।  
 नैतौ तरिष्यतो द्रोणमिति चक्रुस्तदा मतिम् ॥ १० ॥
 </details>
 
@@ -376,8 +376,8 @@ Beholding, however, those two heroes of great splendour issue out of Drona's div
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असौ मध्ये कृतः षड्भिर्धार्तराष्ट्रैर्महारथैः।  
-चक्षुर्विषयसम्प्राप्तो न मे मोक्ष्यति सैन्धवः ॥ १६ ॥
+असौ मध्ये कृतः षड्भिर्धार्तराष्ट्रैर् महारथैः।  
+चक्षुर्-विषय-सम्प्राप्तो न मे मोक्ष्यति सैन्धवः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -478,7 +478,7 @@ The ruler of the Sindhus, however, shall not escape me if once he is seen by me.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याघ्रसिंहगजाकीर्णानतिक्रम्य च पर्वतान् ।  
+व्याघ्र-सिंह-गजा-कीर्णानतिक्रम्य च पर्वतान् ।  
 वणिजाविव दृश्येतां हीनमृत्यू जरातिगौ ॥ २० ॥
 </details>
 
@@ -503,9 +503,9 @@ If Sakra himself, with all the celestials, become his protector in battle, yet s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा हि मुखवर्णोऽयमनयोरिति मेनिरे।  
+तथा हि मुख-वर्णो ऽयमनयोर् इति मेनिरे।  
 तावका वीक्ष्य मुक्तौ तौ विक्रोशन्ति स्म सर्वशः ॥ २१ ॥  
-द्रोणादाशीविषाकाराज्ज्वलितादिव पावकात् ।  
+द्रोणाद् आशी-विषाकाराज्ज्वलितादिव पावकात् ।  
 अन्येभ्यः पार्थिवेभ्यश्च भास्वन्ताविव भास्करौ ॥ २२ ॥
 </details>
 
@@ -554,8 +554,8 @@ Thus did the two Krishnas talk. Even so, O mighty-armed one, did they converse a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्त्रौघान्महतो मुक्तौ द्रोणहार्दिक्यरक्षितात् ।  
-रोचमानावदृश्येतामिन्द्राग्न्योः सदृशौ रणे ॥ २४ ॥
+अस्त्रौघान्महतो मुक्तौ द्रोण-हार्दिक्य-रक्षितात् ।  
+रोचमानावदृश्येताम् इन्द्राग्न्योः सदृशौ रणे ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -604,10 +604,10 @@ The two Krishnas, pierced with sharp shafts of Bharadwaja's son, and with bodies
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणग्राहह्रदान्मुक्तौ शक्त्याशीविषसंकटात् ।  
-अयःशरोग्रमकरात् क्षत्रियप्रवराम्भसः ॥ २६ ॥  
-ज्याघोषतलनिर्ह्रादाद् गदानिस्त्रिंशविद्युतः ।  
-द्रोणास्त्रमेघान्निर्मुक्तौ सूर्येन्दू तिमिरादिव ॥ २७ ॥
+द्रोणग्राहह्रदान् मुक्तौ शक्त्य्-आशी-विष-संकटात् ।  
+अयःशरोग्रमकरात् क्षत्रिय-प्रवराम्भसः ॥ २६ ॥  
+ज्याघोष-तल-निर्ह्रादाद् गदा-निस्त्रिंश-विद्युतः ।  
+द्रोणास्त्रमेघान् निर्मुक्तौ सूर्येन्दू तिमिरादिव ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -666,7 +666,7 @@ Having forded that wide lake, of which Drona constituted the alligator, darts fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति कृष्णौ महेष्वासौ प्रशस्तौ लोकविश्रुतौ।  
-सर्वभूतान्यमन्यन्त द्रोणास्त्रबलवारणात् ॥ २९ ॥
+सर्वभूतान्य् अमन्यन्त द्रोणास्त्र-बल-वारणात् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -720,7 +720,7 @@ Casting their eyes, from desire of slaughter, on Jayadratha who was not far off 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा हि मुखवर्णोऽयमनयोरिति मेनिरे।  
+यथा हि मुख-वर्णो ऽयमनयोर् इति मेनिरे।  
 तव योधा महाराज हतमेव जयद्रथम् ॥ ३१ ॥
 </details>
 
@@ -746,7 +746,7 @@ Such was then the colour of their faces, that thy warriors, O monarch, regarded 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लोहिताक्षौ महाबाहू संयुक्तौ कृष्णपाण्डवौ।  
-सिन्धुराजमभिप्रेक्ष्य हृष्टौ व्यनदतां मुहुः ॥ ३२ ॥
+सिन्धुराजम् अभिप्रेक्ष्य हृष्टौ व्यनदतां मुहुः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -790,7 +790,7 @@ Indeed, O monarch, the splendour then of Sauri, standing with reins in hand, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हर्ष एव तयोरासीद् द्रोणानीकप्रमुक्तयोः।  
+हर्ष एव तयोरासीद् द्रोणानीक-प्रमुक्तयोः।  
 समीपे सैन्धवं दृष्ट्वा श्येनयोरामिषं यथा ॥ ३४ ॥
 </details>
 
@@ -925,7 +925,7 @@ When thy son thus outran Dhananjaya, diverse musical instruments were joyfully b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहनादरवाश्चासन् शङ्खशब्दविमिश्रिताः ।  
+सिंहनादरवाश्चासन् शङ्ख-शब्द-विमिश्रिताः ।  
 दृष्ट्‌वा दुर्योधनं तत्र कृष्णयोः प्रमुखे स्थितम् ॥ ४० ॥
 </details>
 

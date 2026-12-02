@@ -23,7 +23,7 @@ title_full = "214 ब्रह्मचर्य तथा वैराग्य
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रोपायं प्रवक्ष्यामि यथावच्छास्त्रचक्षुषा ।  
+अत्रोपायं प्रवक्ष्यामि यथावच्छास्त्र-चक्षुषा ।  
 तत्त्वज्ञानाच्चरन् राजन् प्राप्नुयात्परमां गतिम् ॥ १ ॥
 </details>
 
@@ -74,7 +74,7 @@ Amongst all living creatures man is said to be the foremost.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वभूतात्मभूतास्ते सर्वज्ञाः सर्वदर्शिनः ।  
-ब्राह्मणा वेदशास्त्रज्ञास्तत्त्वार्थगतनिश्चयाः ॥ ३ ॥
+ब्राह्मणा वेद-शास्त्रज्ञास् तत्त्वार्थ-गत-निश्चयाः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -99,7 +99,7 @@ Among men, those that are regenerate have been called the foremost; and amongst 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नेत्रहीनो यथा ह्येकः कृच्छ्राणि लभतेऽध्वनि।  
-ज्ञानहीनस्तथा लोके तस्माज्ज्ञानविदोऽधिकाः ॥ ४ ॥
+ज्ञानहीनस्तथा लोके तस्माज्ज्ञान-विदो ऽधिकाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -124,7 +124,7 @@ As a blind man, without a guide, encounters many difficulties on a road, so has 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तांस्तानुपासते धर्मान् धर्मकामा यथागमम्।  
-न त्वेषामर्थसामान्यमन्तरेण गुणानिमान् ॥ ५ ॥
+न त्वेषाम् अर्थ-सामान्यम् अन्तरेण गुणानिमान् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -201,10 +201,10 @@ It is on that account free from all the perceptions that the senses give. It is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लिङ्गसंयोगहीनं यच्छब्दस्पर्शविवर्जितम् ।  
+लिङ्गसंयोगहीनं यच्छब्दस्पर्श-विवर्जितम् ।  
 श्रोत्रेण श्रवणं चैव चक्षुषा चैव दर्शनम् ॥ ८ ॥  
-वाक्सम्भाषाप्रवृत्तं यत् तन्मनःपरिवर्जितम् ।  
-बुद्ध्या चाध्यवसीयीत ब्रह्मचर्यमकल्मषम् ॥ ९ ॥
+वाक्सम्भाषाप्रवृत्तं यत् तन्-मनः-परिवर्जितम् ।  
+बुद्ध्या चाध्यवसीयीत ब्रह्मचर्यम् अकल्मषम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -225,7 +225,7 @@ It is on that account free from all the perceptions that the senses give. It is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्यग्वृत्तिर्ब्रह्मलोकं प्राप्नुयान्मध्यमः सुरान् ।  
+सम्यग्-वृत्तिर् ब्रह्म-लोकं प्राप्नुयान्मध्यमः सुरान् ।  
 द्विजाग्य्रो जायते विद्वान्‌ कन्यसीं वृत्तिमास्थितः ॥ १० ॥
 </details>
 
@@ -302,7 +302,7 @@ One that has betaken oneself to that vow should not speak with women. He should 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रागोत्पन्नश्चरेत् कृच्छ्रं महार्तिः प्रविशेदपः।  
-मग्नः स्वप्ने च मनसा त्रिर्जपेदघमर्षणम् ॥ १३ ॥
+मग्नः स्वप्ने च मनसा त्रिर् जपेदघमर्षणम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -330,7 +330,7 @@ That wise man who has betaken himself to the practice of this vow should, with a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाप्मानं निर्दहेदेवमन्तर्भूतरजोमयम् ।  
+पाप्मानं निर्दहेद् एवम् अन्तर्भूतरजोमयम् ।  
 ज्ञानयुक्तेन मनसा संततेन विचक्षणः ॥ १४ ॥
 </details>
 
@@ -350,7 +350,7 @@ That wise man who has betaken himself to the practice of this vow should, with a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुणपामेध्यसंयुक्तं यद्वदच्छिद्रबन्धनम् ।  
+कुण-पामेध्य-संयुक्तं यद् वद् अच्छिद्र-बन्धनम् ।  
 तद्वद् देहगतं विद्यादात्मानं देहबन्धनम् ॥ १५ ॥
 </details>
 
@@ -395,7 +395,7 @@ As the duct that bears away the refuse of the body is very closely connected wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दश विद्याद् धमन्योऽत्र पञ्चेन्द्रियगुणावहाः।  
+दश विद्याद् धमन्योऽत्र पञ्चेन्द्रिय-गुणावहाः।  
 याभिः सूक्ष्माः प्रतायन्ते धमन्योऽन्याः सहस्रशः ॥ १७ ॥
 </details>
 
@@ -446,7 +446,7 @@ Know that there are ten principal ducts. These assist the functions of the five 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मध्ये च हृदयस्यैका शिरा तत्र मनोवहा।  
-शुक्रं संकल्पजं नॄणां सर्वगात्रैर्विमुञ्चति ॥ १९ ॥
+शुक्रं संकल्पजं नॄणां सर्व-गात्रैर् विमुञ्चति ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -470,7 +470,7 @@ Leading to the heart there is a duct called Manovaha. It draws from every part o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वगात्रप्रतायिन्यस्तस्या ह्यनुगताः शिराः ।  
+सर्व-गात्र-प्रतायिन्यस् तस्या ह्यनुगताः शिराः ।  
 नेत्रयोः प्रतिपद्यन्ते वहन्त्यस्तैजसं गुणम् ॥ २० ॥
 </details>
 
@@ -490,7 +490,7 @@ Leading to the heart there is a duct called Manovaha. It draws from every part o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पयस्यन्तर्हितं सर्पिर्यद्वन्निर्मथ्यते खजैः ।  
+पयस्यन्तर्हितं सर्पिर् यद्वन्निर्मथ्यते खजैः ।  
 शुक्रं निर्मथ्यते तद्वत् देहसंकल्पजैः खजैः ॥ २१ ॥
 </details>
 
@@ -552,8 +552,8 @@ In the midst of even our dreams passion having birth in imagination assails the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महर्षिर्भगवानत्रिर्वेद तच्छ्रुक्रसम्भवम् ।  
-त्रिबीजमिन्द्रदैवत्यं तस्मादिन्द्रियमुच्यते ॥ २३ ॥
+महर्षिर् भगवानत्रिर् वेद तच्छ्रुक्रसम्भवम् ।  
+त्रि-बीजम् इन्द्र-दैवत्यं तस्माद् इन्द्रियमुच्यते ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -583,8 +583,8 @@ The great and divine Rishi Atri is well-conversant with the subject of the gener
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये वै शुक्रगतिं विद्युर्भूतसंकरकारिकाम्।  
-विरागा दग्धदोषास्ते नाप्नुयुर्देहसम्भवम् ॥ २४ ॥
+ये वै शुक्रगतिं विद्युर् भूत-संकर-कारिकाम्।  
+विरागा दग्धदोषास्ते नाप्नुयुर्देह-सम्भवम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -706,7 +706,7 @@ A person, however, of ripe understanding succeeds, through the auspicious effect
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुदुर्गमिव पन्थानमतीत्य गुणबन्धनम् ।  
-यथा पश्येत् तथा दोषानतीत्यामृतमश्नुते ॥ २९ ॥
+यथा पश्येत् तथा दोषानतीत्यामृतम् अश्नुते ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

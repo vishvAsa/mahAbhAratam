@@ -91,7 +91,7 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दैवे पूर्वं प्रकुपिते मानुषे कालचोदिते।  
-तद्विद्वांसोऽनुपश्यन्ति ज्ञानदिव्येन चक्षुषा ॥ ३ ॥  
+तद् विद्वांसो ऽनुपश्यन्ति ज्ञानदिव्येन चक्षुषा ॥ ३ ॥  
 प्रायश्चित्तविधिं चात्र जपहोमांश्च तद्विदः।  
 मङ्गलानि च कुर्वन्ति शमयन्त्यहितानि च ॥ ४ ॥
 </details>
@@ -303,7 +303,7 @@ If they appear to the right of the warriors while about to engage in slaughter, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शस्त्रैर्यन्त्रैः कवचैः केतुभिश्च  
-सुभानुभिर्मुखवर्णैश्च यूनाम् ।  
+सुभानुभिर् मुख-वर्णैश् च यूनाम् ।  
 भ्राजिष्मती दुष्प्रतिवीक्षणीया  
 येषां चमूस्तेऽभिभवन्ति शत्रून् ॥ १२ ॥
 </details>
@@ -326,7 +326,7 @@ If they appear to the right of the warriors while about to engage in slaughter, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शुश्रूषवश्चानभिमानिनश्च  
+शुश्रूष-वश्चानभिमानिनश् च  
 परस्परं सौहृदमास्थिताश्च ।  
 येषां योधाः शौचमनुष्ठिताश्च  
 जयस्यैतद् भाविनो रूपमाहुः ॥ १३ ॥
@@ -381,7 +381,7 @@ Appearing at the back, it indicates non-fulfilment of the objects in view, while
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इष्टो वामः प्रविष्टस्य दक्षिणः प्रविविक्षतः।  
-पश्चात्संसाधयत्यर्थं पुरस्ताच्च निषेधति ॥ १५ ॥
+पश्चात् संसाधयत्य्-अर्थं पुरस्ताच्च निषेधति ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -507,7 +507,7 @@ A large army, consisting of even brave soldiers, is like a large herd of Ruru de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परस्परज्ञाः संहृष्टास्त्यक्तप्राणाः सुनिश्चिताः ।  
+परस्परज्ञाः संहृष्टास् त्यक्त-प्राणाः सुनिश्चिताः ।  
 अपि पञ्चाशतं शूरा निघ्नन्ति परवाहिनीम् ॥ २० ॥
 </details>
 
@@ -560,7 +560,7 @@ At the very sight of a (hostile) force, fear paralyses the timid, even as at the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संनिपातो न मन्तव्यः शक्ये सति कथंचन।  
-सान्त्वभेदप्रदानानां युद्धमुत्तरमुच्यते ॥ २२ ॥
+सान्त्व-भेद-प्रदानानां युद्धमुत्तरमुच्यते ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -767,7 +767,7 @@ If the invader does not proceed in the way, he can never succeed in completely c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षमा वै साधुमायाति न ह्यसाधून्क्षमा सदा।  
-क्षमायाश्चाक्षमायाश्च पार्थ विद्धि प्रयोजनम् ॥ २९ ॥
+क्षमायाश्चाक्षमायाश् च पार्थ विद्धि प्रयोजनम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -965,8 +965,8 @@ Before smiting, O Bharata, and while smiting, utter sweet words; and having smit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहो जीवितमाकाङ्क्षेन्नेदृशो वधमर्हति ।  
-सुदुर्लभाः सुपुरुषाः संग्रामेष्वपलायिनः ॥ ३६ ॥  
+अहो जीवितम् आकाङ्क्षेन्नेदृशो वधमर्हति ।  
+सुदुर्लभाः सुपुरुषाः संग्रामेष्व् अपलायिनः ॥ ३६ ॥  
 कृतं ममाप्रियं तेन तेनायं निहतो मृधे।  
 इति वाचा बदन् इन्तॄन् पूजयेत रहोगतः ॥ ३७ ॥
 </details>

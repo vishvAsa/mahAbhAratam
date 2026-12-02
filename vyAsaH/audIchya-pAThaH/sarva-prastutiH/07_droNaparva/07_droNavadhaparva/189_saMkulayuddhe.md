@@ -24,7 +24,7 @@ title_full = "189 धृष्टद्युम्नका दुःशास�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंस्तथा वर्तमाने गजाश्वनरसंक्षये ।  
-दुःशासनो महाराज धृष्टद्युम्नमयोधयत् ॥ १ ॥
+दुःशासनो महाराज धृष्ट-द्युम्नमयोधयत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -217,7 +217,7 @@ At the time Hridika's son, Kritavarman, with three of his uterine brothers, appe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्प्रहारमकुर्वंस्ते सर्वे च सुमहारथाः।  
+सम्प्रहारम-कुर्वंस्ते सर्वे च सुमहारथाः।  
 अमर्षिताः सत्त्ववन्तः कृत्वा मरणमग्रतः ॥ ८ ॥
 </details>
 
@@ -263,7 +263,7 @@ Those bulls among men, however, viz., the twins, Nakula and Sahadeva following i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुक्लाभिजनकर्माणो मतिमन्तो जनाधिप ।  
-धर्मयुद्धमयुध्यन्त प्रेप्सन्तो गतिमुत्तमाम् ॥ १० ॥
+धर्मयुद्धम् अयुध्यन्त प्रेप्सन्तो गतिमुत्तमाम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -292,7 +292,7 @@ There was nothing unfair in that fight and no weapon was used that was regarded 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न तत्रासीदधर्मिष्ठमशस्तं युद्धमेव च।  
+न तत्रासीद् अधर्मिष्ठम् अशस्तं युद्धमेव च।  
 नात्र कर्णी न नालीको न लिप्तो न च बस्तिकः॥११॥
 </details>
 
@@ -477,7 +477,7 @@ Each of the twins--those great car-warriors--was engaged with a couple of arrows
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्‌वा द्रोणाय पाञ्चाल्यं व्रजन्तं युद्धदुर्मदम्।  
-यमाभ्यां तांश्च संसक्तांस्तदन्तरमुपाद्रवत् ॥ १८ ॥  
+यमाभ्यां तांश्च संसक्तांस् तद् अन्तरम् उपाद्रवत् ॥ १८ ॥  
 दुर्योधनो महाराज किरञ्छोणितभोजनान् ।
 </details>
 
@@ -672,9 +672,9 @@ Alas, all those acts of childhood that I remember, of both thyself and mine, bec
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किमन्यत्क्रोधलोभाभ्यां युद्धमेवाद्य सात्वत ।  
+किम् अन्यत् क्रोध-लोभाभ्यां युद्धमेवाद्य सात्वत ।  
 तं तथावादिनं तत्र सात्यकिः प्रत्यभाषत ॥ २६ ॥  
-प्रहसन् विशिखांस्तीक्ष्णानुद्यम्य परमास्त्रवित् ।
+प्रहसन् विशिखांस् तीक्ष्णानुद्यम्य परमास्त्रवित् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -993,8 +993,8 @@ Duryodhana answered, 'Where have those sports of our childhood gone, O bull of S
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्यकिं तु रणे राजन् प्रहसंस्तनयस्तव ॥ ३८ ॥  
-आकर्णपूर्णैर्निशितैर्विव्याध त्रिंशता शरैः ।
+सात्यकिं तु रणे राजन् प्रहसंस् तनयस् तव ॥ ३८ ॥  
+आकर्ण-पूर्णैर् निशितैर्विव्याध त्रिंशता शरैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1026,7 +1026,7 @@ It seems that the influence of Time is irresistible.
 
 ततोऽस्य सशरं चापं क्षुरप्रेण द्विधाच्छिनत् ॥ ३९ ॥  
 सोऽन्यत् कार्मुकमादाय लघुहस्तस्ततो दृढम्।  
-सात्यकिर्व्यसृजच्चापि शरश्रेणीं सुतस्य ते ॥ ४० ॥
+सात्यकिर् व्यसृजच् चापि शरश्रेणीं सुतस्य ते ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1075,7 +1075,7 @@ It seems that the influence of Time is irresistible.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सात्यकिं च त्रिसप्तत्या पीडयामास वेगितः।  
-स्वर्णपुङ्खैः शिलाधौतैराकर्णापूर्णनिःसृतैः ॥ ४२ ॥
+स्वर्णपुङ्खैः शिलाधौतैर् आकर्णापूर्ण-निःसृतैः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1246,7 +1246,7 @@ The shafts of both mingled with one another in the welkin.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्राप्यधिकमालक्ष्य माधवं रथसत्तमम् ।  
+तत्राप्यधिकम् आलक्ष्य माधवं रथसत्तमम् ।  
 क्षिप्रमभ्यपतत् कर्णः परीप्संस्तनयं तव ॥ ४९ ॥
 </details>
 
@@ -1510,7 +1510,7 @@ When the engagement became general ant confused, (Yudhishthira) the son of Dharm
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जयन्तो वध्यमानाश्च गतिमिष्टां गमिष्यथ।  
-जित्वा वा बहुभिर्यज्ञैर्यजध्वं भूरिदक्षिणैः ॥ ६० ॥  
+जित्वा वा बहुभिर् यज्ञैर् यजध्वं भूरिदक्षिणैः ॥ ६० ॥  
 हता वा देवसाद् भूत्वा लोकान् प्राप्स्यथ पुष्कलान्।
 </details>
 
@@ -1576,7 +1576,7 @@ If you prove victors, you may perform diverse sacrifices with profuse gifts to B
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चालास्त्वेकतो द्रोणमभ्यघ्नन् निशितैः शरैः ॥ ६२ ॥  
-भीमसेनपुरोगाश्चाप्येकतः पर्यवारयन् ।
+भीम-सेन-पुरोगाश्चाप्येकतः पर्यवारयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1666,7 +1666,7 @@ If the preceptor can be derived of his protectors, the Panchalas may then slay h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चालानेव तु द्रोणो धृष्टद्युम्नपुरोगमान्।  
+पञ्चालानेव तु द्रोणो धृष्टद्युम्न-पुरोगमान्।  
 ममर्दुस्तरसा वीराः पञ्चमेऽहनि भारत ॥ ६६ ॥
 </details>
 

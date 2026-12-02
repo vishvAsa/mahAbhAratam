@@ -31,7 +31,7 @@ title_full = "025 महर्षि मार्कण्डेयका पा
 
 तत् काननं प्राप्य नरेन्द्रपुत्राः  
 सुखोचिता वासमुपेत्य कृच्छ्रम् ।  
-विजह्रुरिन्द्रप्रतिमाः शिवेषु  
+विजह्रुर् इन्द्र-प्रतिमाः शिवेषु  
 सरस्वतीशालवनेषु तेषु ॥ १ ॥
 </details>
 
@@ -152,10 +152,10 @@ And there came, as a guest, unto the abode of the accomplished Pandavas living i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमागतं ज्वलितहुताशनप्रभं  
+तमागतं ज्वलित-हुताशन-प्रभं  
 महामनाः कुरुवृषभो युधिष्ठिरः ।  
 अपूजयत् सुरऋषिमानवार्चितं  
-महामुनिं ह्यनुपमसत्त्ववीर्यवान् ॥ ५ ॥
+महामुनिं ह्यनुपम् असत्त्व–वीर्यवान् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -184,7 +184,7 @@ And that bull of the Kuru race, the high-souled Yudhishthira, possessed of unriv
 स सर्वविद् द्रौपदीं वीक्ष्य कृष्णां  
 युधिष्ठिरं भीमसेनार्जुनौ च ।  
 संस्मृत्य रामं मनसा महात्मा  
-तपस्विमध्येऽस्मयतामितौजाः ॥ ६ ॥
+तपस्विमध्ये ऽस्मयतामितौ जाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -409,7 +409,7 @@ Kings Nabhaga and Bhagiratha and others, having subjugated by truth this world b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलर्कमाहुर्नरवर्य सन्तं  
+अलर्कमाहुर् नर-वर्य सन्तं  
 सत्यव्रतं काशिकरूषराजम् ।  
 विहाय राज्यानि वसूनि चैव  
 नेशे बलस्येति चरेदधर्मम् ॥ १३ ॥
@@ -548,7 +548,7 @@ Vaisampayana continued, "Having spoken these words unto Yudhishthira (seated) in
 सत्येन धर्मेण यथार्हवृत्त्या  
 ह्रिया तथा सर्वभूतान्यतीत्य ।  
 यशश्च तेजश्च तवापि दीप्तं  
-विभावसोर्भास्करस्येव पार्थ ॥ १७ ॥
+विभावसोर् भास्करस्येव पार्थ ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

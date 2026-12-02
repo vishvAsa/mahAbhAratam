@@ -53,7 +53,7 @@ _युधिष्ठिरने पूछा—_ पितामह! आप �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 चिरकारेस्तु यत् पूर्वं वृत्तमाङ्गिरसे कुले ॥ २ ॥
 </details>
 
@@ -128,7 +128,7 @@ There was once a man of great wisdom, of the name of Chirakarin, who was the son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चिरं स चिन्तयत्यर्थांश्चिरं जाग्रच्चिरं स्वपन्।  
+चिरं स चिन्तयत्य् अर्थांश् चिरं जाग्रच्चिरं स्वपन्।  
 चिरं कार्याभिपत्तिं च चिरकारी तथोच्यते ॥ ५ ॥
 </details>
 
@@ -219,7 +219,7 @@ He was also regarded as a foolish person, by every person of a light understandi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तथेति चिरेणोक्त्वा स्वभावाच्चिरकारिकः।  
-विमृश्य चिरकारित्वाच्चिन्तयामास वै चिरम् ॥ ९ ॥
+विमृश्य चिर-कारित्वाच्चिन्तयामास वै चिरम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -687,7 +687,7 @@ The fruit is seen to fall away from the tree. But the sire, whatever his distres
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रपौत्रोपपन्नोऽपि जननीं यः समाश्रितः।  
+पुत्रपौत्रोपपन्नो ऽपि जननीं यः समाश्रितः।  
 अपि वर्षशतस्यान्ते स द्विहायनवच्चरेत् ॥ २८ ॥
 </details>
 
@@ -815,7 +815,7 @@ For having borne him in her womb the mother is the son's Dhatri. For having been
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिशोः शुश्रूषणाच्छुश्रूर्माता देहमनन्तरम् ।  
+शिशोः शुश्रूषणाच् छुश्रूर्माता देहमनन्तरम् ।  
 चेतनावान् नरो हन्याद् यस्य नासुषिरं शिरः ॥ ३३ ॥
 </details>
 
@@ -1000,7 +1000,7 @@ Indeed, in consequence of the natural weakness of the sex as displayed in every 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नापराधोऽस्ति नारीणां नर एवापराध्यति।  
-सर्वकार्यापराध्यत्वान्नापराध्यन्ति चाङ्गनाः ॥ ४० ॥
+सर्व-कार्यापराध्यत्वान्नापराध्यन्ति चाङ्गनाः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1051,7 +1051,7 @@ There is no doubt that my mother is innocent. She whom I have been commanded to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं नारीं मातरं च गौरवे चाधिके स्थिताम्।  
-अवध्यां तु विजानीयुः पशवोऽप्यविचक्षणाः ॥ ४२ ॥
+अवध्यां तु विजानीयुः पशवोऽप्य-विचक्षणाः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1102,7 +1102,7 @@ To the mother, however, attaches a combination of all mortal creatures and all t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं विमृशतस्तस्य चिरकारितया बहु।  
-दीर्घःकालो व्यतिक्रान्तस्ततोऽस्याभ्यागमत् पिता ॥ ४४ ॥
+दीर्घःकालो व्यतिक्रान्तस् ततोऽस्याभ्यागमत् पिता ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1155,7 +1155,7 @@ Endued with great wisdom, Medhatithi of Gautama's race, engaged in the practice 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्रमं मम सम्प्राप्तस्त्रिलोकेशः पुरंदरः।  
+आश्रमं मम सम्प्राप्तस् त्रि-लोकेशः पुरंदरः।  
 अतिथिव्रतमास्थाय ब्राह्मणं रूपमास्थितः ॥ ४७ ॥  
 स मया सान्त्वितो वाग्भिः स्वागतेनाभिपूजितः।  
 अर्घ्यं पाद्यं यथान्यायं मया च प्रतिपादितः ॥ ४८ ॥
@@ -1204,8 +1204,8 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं न स्त्री न चैवाहं नाध्वगस्त्रिदशेश्वरः।  
-अपराध्यति धर्मस्य प्रमादस्त्वपराध्यति ॥ ५० ॥
+एवं न स्त्री न चैवाहं नाध्वगस् त्रि-दशेश्वरः।  
+अपराध्यति धर्मस्य प्रमादस्त्व् अपराध्यति ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1270,7 +1270,7 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्तरेण मयाऽऽज्ञप्तश्चिरकारीत्युदारधीः ।  
+अन्तरेण मयाऽऽज्ञप्तश् चिर–कारीत्य् उदारधीः ।  
 यद्यद्य चिरकारी स्यात् स मां त्रायेत पातकात् ॥ ५३ ॥
 </details>
 
@@ -1340,7 +1340,7 @@ It seems that neither my wife, nor myself, nor Indra himself who while passing t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहजं चिरकारित्वमतिप्रज्ञतया तव ।  
+सहजं चिर-कारित्वमतिप्रज्ञतया तव ।  
 सफलं तत् तथा तेऽस्तु भवाद्य चिरकारिकः ॥ ५६ ॥
 </details>
 
@@ -1386,7 +1386,7 @@ The sages have said that all calamities spring from envy, which, in its turn, ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चिरायते च संतापाच्चिरं स्वपिति वारितः।  
-आवयोश्चिरसंतापादवेक्ष्य चिरकारिकः ॥ ५८ ॥
+आवयोश् चिर-संतापादवेक्ष्य चिरकारिकः ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1553,7 +1553,7 @@ Do thou always reflect long before acting.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बुद्धिश्चासीत्‌ सुतं दृष्ट्‌वा पितुश्चरणयोर्नतम्।  
-शस्त्रग्रहणचापल्यं संवृणोति भयादिति ॥ ६४ ॥
+शस्त्र-ग्रहण-चापल्यं संवृणोति भयादिति ॥ ६४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1608,7 +1608,7 @@ If it is the abandonment of a project already begun, one should abandon it after
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं स गौतमः पुत्रं प्रीतिहर्षगुणैर्युतः।  
+एवं स गौतमः पुत्रं प्रीतिहर्ष-गुणैर् युतः।  
 अभिनन्द्य महाप्राज्ञ इदं वचनमब्रवीत् ॥ ६६ ॥
 </details>
 
@@ -1884,7 +1884,7 @@ He may then avoid indulging in repentance (for returning an incorrect answer who
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपास्य बहुलास्तस्मिन्नाश्रमे सुमहातपाः ।  
+उपास्य बहुलास् तस्मिन्नाश्रमे सुमहातपाः ।  
 समाः स्वर्गं गतो विप्रः पुत्रेण सहितस्तदा ॥ ७८ ॥
 </details>
 

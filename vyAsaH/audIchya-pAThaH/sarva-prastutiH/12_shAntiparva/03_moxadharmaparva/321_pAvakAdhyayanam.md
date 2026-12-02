@@ -48,7 +48,7 @@ _युधिष्ठिरने पूछा—_ पितामह! पू�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्तव्यक्ततत्त्वानां निश्चयं बुद्धिनिश्चयम् ।  
+अव्यक्तव्यक्त-तत्त्वानां निश्चयं बुद्धिनिश्चयम् ।  
 वक्तुमर्हसि कौरव्य देवस्याजस्य या कृतिः ॥ २ ॥
 </details>
 
@@ -140,7 +140,7 @@ _व्यासजीने कहा—_ बेटा! तुम सदा ध
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्यमार्जवमक्रोधमनसूयां दमं तपः ।  
+सत्यम् आर्जवम् अक्रोधमनसूयां दमं तपः ।  
 अहिंसां चानृशंस्यं च विधिवत् परिपालय ॥ ५ ॥
 </details>
 
@@ -323,7 +323,7 @@ I am the beloved disciple of the high-souled and venerable Panchasikha, belongin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये तु तुष्टाः श्रुतिपरा महात्मानो महाबलाः।  
-धर्म्यं पन्थानमारूढास्तानुपास्स्व च पृच्छ च ॥ १२ ॥
+धर्म्यं पन्थानम् आरूढास्तानुपास्स्व च पृच्छ च ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -493,7 +493,7 @@ That foremost of Sankhyas discoursed to me, agreeably to the truth, and in an in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तिष्ठन्तं च शयानं च मृत्युरन्वेषते यदा।  
-निर्वृत्तिं लभते कस्मादकस्मान्मृत्युनाशितः ॥ १९ ॥
+निर्वृत्तिं लभते कस्मादकस्मान् मृत्युनाशितः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,10 +652,10 @@ As regards myself then, I tell thee that I have become freed in this way.
 
 अव्यक्तप्रकृतिरयं कलाशरीरः  
 सूक्ष्मात्मा क्षणत्रुटिशो निमेषरोमा ।  
-ऋत्वास्यः समबलशुक्लकृष्णनेत्रो  
+ऋत्वास्यः सम-बल-शुक्ल-कृष्ण-नेत्रो  
 मासाङ्गो द्रवति वयोहयो नराणाम् ॥ २५ ॥  
-तं दृष्ट्वा प्रसूतमजस्रमुग्रवेगं  
-गच्छन्तं सततमिहाव्यपेक्षमाणम् ।  
+तं दृष्ट्वा प्रसूतम् अजस्रमुग्रवेगं  
+गच्छन्तं सततम् इहाव्यपेक्षमाणम् ।  
 चक्षुस्ते यदि न परप्रणेतृनेयं  
 धर्मे ते भवतु मनः परं निशाम्य ॥ २६ ॥
 </details>
@@ -695,10 +695,10 @@ O lady of the mendicant order, I cherish an affection for thee.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये चात्र प्रचलितधर्मकामवृत्ताः  
-क्रोशन्तः सततमनिष्टसम्प्रयोगाः ।  
-क्लिश्यन्तः परिगतवेदनाशरीरा  
-बह्वीभिः सुभृशमधर्मकारणाभिः ॥ २७ ॥
+ये चात्र प्रचलित-धर्मकामवृत्ताः  
+क्रोशन्तः सततम् अनिष्ट-सम्प्रयोगाः ।  
+क्लिश्यन्तः परिगत-वेदनाशरीरा  
+बह्वीभिः सुभृशम् अधर्म-कारणाभिः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -755,7 +755,7 @@ But that should not prevent me from telling thee that thy behaviour does not cor
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्वानो भीषणकाया अयोमुखानि वयांसि  
-बलगृध्रकुलपक्षिणां च संघाः ।  
+बल-गृध्र–कुल-पक्षिणां च संघाः ।  
 नरकदने रुधिरपा गुरुवचन-  
 नुदमुपरतं विशसन्ति ॥ २९ ॥
 </details>
@@ -827,9 +827,9 @@ Thou hast all these, and thou hast Niyama (subjugation of the senses).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो लुब्धः सुभृशं प्रियानृतश्च मनुष्यः  
-सततनिकृतिवञ्चनाभिरतिः स्यात् ।  
-उपनिधिभिरसुखकृत्स परमनिरयगो  
-भृशमसुखमनुभवति दुष्कृतकर्मा ॥ ३१ ॥
+सतत-निकृति-वञ्चनाभिरतिः स्यात् ।  
+उपनिधिभिर् असुख-कृत्स परमनिरयगो  
+भृशम् असुखम् अनुभवति दुष्कृतकर्मा ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -862,7 +862,7 @@ I doubt it verily.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उष्णां वैतरणीं महानदी-  
-मवगाढोऽसिपत्रवनभिन्नगात्रः ।  
+मवगाढो ऽसिपत्रवन-भिन्न-गात्रः ।  
 परशुवनशयो निपतितो  
 वसति च महानिरये भृशार्तः ॥ ३२ ॥
 </details>
@@ -891,7 +891,7 @@ Thou hast stopped up my body (by entering into me with the aid of the Yoga power
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महापदानि कत्थसे न चाप्यवेक्षसे परम्।  
-चिरस्य मृत्युकारिकामनागतां न बुध्यसे ॥ ३३ ॥
+चिरस्य मृत्यु-कारि-कामना-गतां न बुध्यसे ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -972,7 +972,7 @@ It behoves thee not, that thus disguisest thyself, to conceal from me what thy o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरा समूलबान्धवं प्रभुर्हरत्यदुःखवित् ।  
+पुरा समूलबान्धवं प्रभुर्हरत्यदुःख-वित् ।  
 तवेह जीवितं यमो न चास्ति तस्य वारकः ॥ ३६ ॥
 </details>
 
@@ -1165,8 +1165,8 @@ Ambiguity, ascertainment of the faults and merits of premises and conclusions, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरान्धकारमेककोऽनुपश्यसि त्वरस्व वै ।  
-पुरा हिरण्मयान् नगान् निरीक्षसेऽद्रिमूर्धनि ॥ ४४ ॥
+पुरान्धकारमेकको ऽनुपश्यसि त्वरस्व वै ।  
+पुरा हिरण्मयान् नगान् निरीक्षसे ऽद्रिमूर्धनि ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1386,7 +1386,7 @@ Some persons regard unmanifest Prakriti to be the source or cause of these thirt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हिरण्यरत्नसंचयाः शुभाशुभेन संचिताः ।  
+हिरण्य-रत्न-संचयाः शुभाशुभेन संचिताः ।  
 न तस्य देहसंक्षये भवन्ति कार्यसाधकाः ॥ ५२ ॥
 </details>
 
@@ -1457,7 +1457,7 @@ Some persons regard unmanifest Prakriti to be the source or cause of these thirt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इहाग्निसूर्यवायवः शरीरमाश्रितास्त्रयः ।  
+इहाग्निसूर्यवायवः शरीरमाश्रितास् त्रयः ।  
 त एव तस्य साक्षिणो भवन्ति धर्मदर्शिनः ॥ ५५ ॥
 </details>
 
@@ -1631,7 +1631,7 @@ If it is true that thou seest an identity with thyself and others, why then dids
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहस्रशोऽप्यनेकशः प्रवक्तुमुत्सहाम ते ।  
+सहस्रशोऽप्य् अनेकशः प्रवक्तुमुत्सहाम ते ।  
 अबुद्धिमोहनं पुनः प्रभुर्निनाय पावकः ॥ ६२ ॥
 </details>
 
@@ -1679,7 +1679,7 @@ What else can be looked upon as the indication of Emancipation? Listen now to me
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरा करोति सोऽन्तकः प्रमादगोमुखां चमूम्।  
-यथागृहीतमुत्थितस्त्वरस्व धर्मपालने ॥ ६४ ॥
+यथा-गृहीतम् उत्थितस् त्वरस्व धर्मपालने ॥ ६४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1761,7 +1761,7 @@ If the king desires to sleep, he cannot gratify his desire, resisted by those wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सकूलमूलबान्धवं प्रभुर्हरत्यसङ्गवान् ।  
+सकूलमूलबान्धवं प्रभुर्हरत्य-सङ्गवान् ।  
 न सन्ति यस्य वारकाः कुरुष्व धर्मसंनिधिम् ॥ ६७ ॥
 </details>
 
@@ -1827,7 +1827,7 @@ Men come in batches to the king and solicit him for gifts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुतं समस्तमश्नुते प्रकुर्वतः शुभाः क्रियाः।  
-तदेतदर्थदर्शनं कृतज्ञमर्थसंहितम् ॥ ७० ॥
+तदेतदर्थदर्शनं कृतज्ञमर्थ-संहितम् ॥ ७० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2112,7 +2112,7 @@ By ruling a kingdom well, a king earns the merit that attaches to a Horse-sacrif
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य नोत्क्रामति मतिः स्वर्गमार्गानुसारिणी।  
-तमाहुः पुण्यकर्माणमशोच्यं पुत्रबान्धवैः ॥ ८१ ॥
+तमाहुः पुण्य-कर्माणमशोच्यं पुत्रबान्धवैः ॥ ८१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2403,9 +2403,9 @@ Though the hand and pot, the pot and milk, and the milk and the fly, exist toget
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मासर्तुसंज्ञापरिवर्तकेण  
+मासर्तु-संज्ञा-परिवर्तकेण  
 सूर्याग्निना रात्रिदिवेन्धनेन ।  
-स्वकर्मनिष्ठाफलसाक्षिकेण  
+स्व-कर्म-निष्ठाफल-साक्षिकेण  
 भूतानि कालः पचति प्रसह्य ॥ ९२ ॥
 </details>
 

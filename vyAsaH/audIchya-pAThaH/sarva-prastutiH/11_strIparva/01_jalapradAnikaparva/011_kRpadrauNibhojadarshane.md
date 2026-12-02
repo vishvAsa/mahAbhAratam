@@ -53,7 +53,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते तु दृष्ट्वैव राजानं प्रज्ञाचक्षुषमीश्वरम्।  
+ते तु दृष्ट्वैव राजानं प्रज्ञा-चक्षुषम् ईश्वरम्।  
 अश्रुकण्ठा विनिःश्वस्य रुदन्तमिदमब्रुवन् ॥ २ ॥
 </details>
 
@@ -261,8 +261,8 @@ Death in battle at the end or edge of weapons has been said by the ancients to b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न चापि शत्रवस्तेषामृद्ध्यन्ते राज्ञि पाण्डवाः।  
-शृणु यत् कृतमस्माभिरश्वत्थामपुरोगमैः ॥ १० ॥
+न चापि शत्रवस् तेषाम् ऋद्ध्यन्ते राज्ञि पाण्डवाः।  
+शृणु यत् कृतमस्माभिर् अश्वत्थामपुरोगमैः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -306,8 +306,8 @@ Listen, what we, headed by Ashvatthama, have done unto them. Learning that thy s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चाला निहताः सर्वे धृष्टद्युम्नपुरोगमाः।  
-द्रुपदस्यात्मजाश्चैव द्रौपदेयाश्च पातिताः ॥ १२ ॥
+पञ्चाला निहताः सर्वे धृष्टद्युम्न-पुरोगमाः।  
+द्रुपदस्यात्मजाश् चैव द्रौपदेयाश्च पातिताः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -483,7 +483,7 @@ Having said these words unto the king, and circumambulating him, Kripa and Krita
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपक्रम्य तु ते राजन् सर्व एव महारथाः।  
-आमन्त्र्यान्योन्यमुद्विग्नास्त्रिधा ते प्रययुस्तदा ॥ २० ॥
+आमन्त्र्यान्योन्यमुद्विग्नास् त्रिधा ते प्रययुस्तदा ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -533,7 +533,7 @@ Sharadvata’s son, Kripa, went to Hastinapura; Hridika’s son repaired to his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं ते प्रययुर्वीरा वीक्षमाणाः परस्परम्।  
-भयार्ताः पाण्डुपुत्राणामागस्कृत्वा महात्मनाम् ॥ २२ ॥
+भयार्ताः पाण्डुपुत्राणाम् आगस्कृत्वा महात्मनाम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -553,7 +553,7 @@ Sharadvata’s son, Kripa, went to Hastinapura; Hridika’s son repaired to his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समेत्य वीरा राजानं तदा त्वनुदिते रवौ।  
-विप्रजग्मुर्महात्मानो यथेच्छकमरिंदमाः ॥ २३ ॥
+विप्र-जग्मुर् महात्मानो यथेच्छकमरिंदमाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

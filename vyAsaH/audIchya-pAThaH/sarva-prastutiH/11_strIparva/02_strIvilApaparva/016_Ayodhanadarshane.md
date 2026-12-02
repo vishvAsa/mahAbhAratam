@@ -133,7 +133,7 @@ Covered with the blood of elephants and horses and car-warriors and combatants o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्थिकेशवसाकीर्णं शोणितौघपरिप्लुतम् ।  
-शरीरैर्बहुसाहस्रैर्विनिकीर्णं समन्ततः ॥ ५ ॥
+शरीरैर् बहु-साहस्रैर् विनिकीर्णं समन्ततः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -172,8 +172,8 @@ Covered with the blood of elephants and horses and car-warriors and combatants o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजाश्वनरनारीणां निःस्वनैरभिसंवृतम् ।  
-शृगालबककाकोलकङ्ककाकनिषेवितम् ॥ ७ ॥
+गजाश्वनरनारीणां निःस्वनैर् अभिसंवृतम् ।  
+शृगालबकका-कोल-कङ्ककाक-निषेवितम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -286,7 +286,7 @@ Then king Dhritarashtra, at the command of Vyasa, and all the sons of Pandu with
 
 समासाद्य कुरुक्षेत्रं ताः स्त्रियो निहतेश्वराः।  
 अपश्यन्त हतांस्तत्र पुत्रान् भ्रातॄन् पितॄन् पतीन् ॥ ११ ॥  
-क्रव्यादैर्भक्ष्यमाणान् वै गोमायुबलवायसैः ।  
+क्रव्यादैर् भक्ष्यमाणान् वै गोमायुबलवायसैः ।  
 भूतैः पिशाचै रक्षोभिर्विविधैश्च निशाचरैः ॥ १२ ॥
 </details>
 
@@ -339,7 +339,7 @@ Beholding that carnage which resembled the sights seen on the sporting ground of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदृष्टपूर्वं पश्यन्त्यो दुःखार्ता भरतस्त्रियः।  
-शरीरेष्वस्खलन्नन्याः पतन्त्यश्चापरा भुवि ॥ १४ ॥
+शरीरेष्व् अस्खलन्न् अन्याः पतन्त्यश्चापरा भुवि ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,8 +395,8 @@ Indeed, the Pancala and the Kuru ladies were plunged into unutterable distress.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःखोपहतचित्ताभिः समन्तादनुनादितम् ।  
-दृष्ट्वाऽऽयोधनमत्युग्रं धर्मज्ञा सुबलात्मजा ॥ १६ ॥  
-ततः सा पुण्डरीकाक्षमामन्त्र्य पुरुषोत्तमम्।  
+दृष्ट्वाऽऽयोधनम् अत्युग्रं धर्मज्ञा सुबलात्मजा ॥ १६ ॥  
+ततः सा पुण्डरीकाक्षम् आमन्त्र्य पुरुषोत्तमम्।  
 कुरूणां वैशसं दृष्ट्वा इदं वचनमब्रवीत् ॥ १७ ॥
 </details>
 
@@ -458,7 +458,7 @@ Beholding that dreadful field of battle resounding on every direction with the c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमूस्त्वभिसमागम्य स्मरन्त्यो भर्तृजान् गुणान्।  
-पृथगेवाभ्यधावन्त्यः पुत्रान् भ्रातॄन् पितॄन् पतीन् ॥ १९ ॥
+पृथग् एवाभ्य-धावन्त्यः पुत्रान् भ्रातॄन् पितॄन् पतीन् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -485,7 +485,7 @@ Meeting with those dead bodies, they are calling back to their memories the grea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वीरसूभिर्महाराज हतपुत्राभिरावृतम् ।  
-क्वचिच्च वीरपत्नीभिर्हतवीराभिरावृतम् ॥ २० ॥
+क्वचिच्च वीर-पत्नीभिर् हत-वीराभिर् आवृतम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -515,8 +515,8 @@ Behold, O mighty-armed one, the field is covered with mothers of heroes, all of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शोभितं पुरुषव्याघ्रैः कर्णभीष्माभिमन्युभिः ।  
-द्रोणद्रुपदशल्यैश्च ज्वलद्भिरिव पावकैः ॥ २१ ॥
+शोभितं पुरुषव्याघ्रैः कर्ण-भीष्माभिमन्युभिः ।  
+द्रोण-द्रु-पदशल्यैश् च ज्वलद्भिरिव पावकैः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -540,7 +540,7 @@ Behold, the field of battle is adorned with those tigers among men, Bhishma and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनैः कवचैर्निष्कैर्मणिभिश्च महात्मनाम् ।  
+काञ्चनैः कवचैर् निष्कैर् मणिभिश् च महात्मनाम् ।  
 अङ्गदैर्हस्तकेयूरैः स्रग्भिश्च समलङ्कृतम् ॥ २२ ॥
 </details>
 
@@ -573,7 +573,7 @@ Behold, it is adorned also with the golden coats of mail, and with the costly ge
 
 वीरबाहुविसृष्टाभिः शक्तिभिः परिघैरपि ।  
 खड्‌गैश्च विविधैस्तीक्ष्णैः सशरैश्च शरासनैः ॥ २३ ॥  
-क्रव्यादसंघैर्मुदितैस्तिष्ठद्भिः सहितैः क्वचित् ।  
+क्रव्याद-संघैर् मुदितैस्तिष्ठद्भिः सहितैः क्वचित् ।  
 क्वचिदाक्रीडमानैश्च शयानैश्चापरैः क्वचित् ॥ २४ ॥  
 एतदेवंविधं वीर सम्पश्यायोधनं विभो।  
 पश्यमाना हि दह्यामि शोकेनाहं जनार्दन ॥ २५ ॥
@@ -650,7 +650,7 @@ In the destruction of the Pancalas and the Kurus, O slayer of Madhu, I think, th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् सुपर्णाश्च गृध्राश्च कर्षयन्त्यसृगुक्षिताः।  
+तान् सुपर्णाश्च गृध्राश्च कर्षयन्त्य् असृगुक्षिताः।  
 विगृह्य चरणैर्गृध्रा भक्षयन्ति सहस्रशः ॥ २७ ॥
 </details>
 
@@ -701,7 +701,7 @@ Who is there that could think of the death of such heroes as Jayadratha and Karn
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवध्यकल्पान् निहतान् गतसत्त्वानचेतसः ।  
-गृध्रकङ्कवटश्येनश्वशृगालादनीकृतान् ॥ २९ ॥
+गृध्र-कङ्क-वटश्येनश्वशृगालादनीकृतान् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -787,7 +787,7 @@ There, those tigers among men, that fought on Duryodhana’s side, and took the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बन्दिभिः सततं काले स्तुवद्भिरभिनन्दिताः।  
+बन्दिभिः सततं काले स्तुवद्भिर् अभिनन्दिताः।  
 शिवानामशिवा घोराः शृण्वन्ति विविधा गिरः ॥ ३२ ॥
 </details>
 
@@ -813,7 +813,7 @@ All of them are worthy of sleeping on soft and clean beds. But, alas, plunged in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये पुरा शेरते वीराः शयनेषु यशस्विनः।  
-चन्दनागुरुदिग्धाङ्गास्तेऽद्य पांसुषु शेरते ॥ ३३ ॥
+चन्दनागुरुदिग्धाङ्गास् ते ऽद्य पांसुषु शेरते ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -893,7 +893,7 @@ Others, with massive arms, are sleeping with maces in their embrace, as if those
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुरूपवर्णा बहवः क्रव्यादैरवघट्टिताः ।  
+सुरूपवर्णा बहवः क्रव्यादैर् अवघट्टिताः ।  
 ऋषभप्रतिरूपाश्च शेरते हरितस्रजः ॥ ३६ ॥
 </details>
 
@@ -969,7 +969,7 @@ Beasts of prey are not mangling them, O Janardana, regarding them to be still al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रव्यादैः कृष्यमाणानामपरेषां महात्मनाम् ।  
+क्रव्यादैः कृष्यमाणानाम् अपरेषां महात्मनाम् ।  
 शातकौम्भ्यः स्रजश्चित्रा विप्रकीर्णाः समन्ततः ॥ ३९ ॥
 </details>
 
@@ -1010,7 +1010,7 @@ Beasts of prey are not mangling them, O Janardana, regarding them to be still al
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वेष्वपररात्रेषु याननन्दन्त बन्दिनः ।  
-स्तुतिभिश्च परार्घ्याभिरुपचारैश्च शिक्षिताः ॥ ४१ ॥  
+स्तुतिभिश्च परार्घ्याभिर् उपचारैश् च शिक्षिताः ॥ ४१ ॥  
 तानिमाः परिदेवन्ति दुःखार्ताः परमाङ्गनाः।  
 कृपणं वृष्णिशार्दूल दुःखशोकार्दिता भृशम् ॥ ४२ ॥
 </details>
@@ -1067,7 +1067,7 @@ The beautiful garlands of pure gold on the necks of other illustrious heroes, as
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रुदिताद् विरता ह्योता ध्यायन्त्यः सपरिच्छदाः।  
-कुरुस्त्रियोऽभिगच्छन्ति तेन तेनैव दुःखिताः ॥ ४४ ॥
+कुरुस् त्रियो ऽभिगच्छन्ति तेन तेनैव दुःखिताः ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1124,7 +1124,7 @@ Those Kuru ladies have ceased to weep, with their respective followers and compa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्यामानां वरवर्णानां गौरीणामेकवाससाम् ।  
-दुर्योधनवरस्त्रीणां पश्य वृन्दानि केशव ॥ ४६ ॥
+दुर्योधन-वरस्त्रीणां पश्य वृन्दानि केशव ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1144,7 +1144,7 @@ Those Kuru ladies have ceased to weep, with their respective followers and compa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आसामपरिपूर्णार्थं निशम्य परिदेवितम् ।  
-इतरेतरसंक्रन्दान्न विजानन्ति योषितः ॥ ४७ ॥
+इतरेतर-संक्रन्दान्न विजानन्ति योषितः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1220,7 +1220,7 @@ They are all filled with anxiety.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिरोभिः पतितैर्हस्तैः सर्वाङ्गैर्यूथशः कृतैः।  
-इतरेतरसम्पृक्तैराकीर्णा भाति मेदिनी ॥ ५० ॥
+इतरेतर-सम्पृक्तैर् आकीर्णा भाति मेदिनी ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1298,7 +1298,7 @@ Some amongst them, drawing long sighs and indulging in repeated lamentations, ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बाहूरुचरणानन्यान् विशिखोन्मथितान् पृथक् ।  
-संदधत्योऽसुखाविष्टा मूर्च्छन्त्येताः पुनः पुनः ॥ ५३ ॥
+संदधत्यो ऽसुखाविष्टा मूर्च्छन्त्येताः पुनः पुनः ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1328,7 +1328,7 @@ Beholding many headless trunks of great beauty, and many heads without trunks, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्कृत्तशिरसश्चान्यान् विजग्धान् मृगपक्षिभिः ।  
+उत्कृत्त-शिर-सश्चान्यान् विजग्धान् मृगपक्षिभिः ।  
 दृष्ट्वा काश्चिन्न जानन्ति भर्तॄन् भरतयोषितः ॥ ५४ ॥
 </details>
 

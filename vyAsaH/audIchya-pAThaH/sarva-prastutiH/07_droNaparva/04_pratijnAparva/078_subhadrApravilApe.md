@@ -54,7 +54,7 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हा पुत्र मम मन्दायाः कथमेत्यासि संयुगे।  
-निधनं प्राप्तवांस्तात पितुस्तुल्यपराक्रमः ॥ २ ॥
+निधनं प्राप्तवांस्तात पितुस्तुल्य-पराक्रमः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -105,7 +105,7 @@ Alas, how doth that face of thine which resembleth the blue lotus and is graced 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नूनं शूरं निपतितं त्वां पश्यन्त्यनिवर्तिनम्।  
-सुशिरोग्रीवबाह्वंसं व्यूढोरस्कं नतोदरम् ॥ ४ ॥  
+सुशिरो-ग्रीव-बाह्व्-अंसं व्यूढोरस्कं नतोदरम् ॥ ४ ॥  
 चारूपचितसर्वाङ्गं स्वक्षं शस्त्रक्षताचितम् ।  
 भूतानि त्वां निरीक्षन्ते नूनं चन्द्रमिवोदितम् ॥ ५ ॥
 </details>
@@ -133,7 +133,7 @@ Alas, thou whose bed used to be overlaid with the whitest and costliest sheets, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शयनीयं पुरा यस्य स्पर्ध्यास्तरणसंवृतम्।  
+शयनीयं पुरा यस्य स्पर्ध्यास्तरण-संवृतम्।  
 भूमावद्य कथं शेषे विप्रविद्धः सुखोचितः ॥ ६ ॥
 </details>
 
@@ -153,7 +153,7 @@ Alas, thou whose bed used to be overlaid with the whitest and costliest sheets, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योऽन्वास्यत पुरा वीरो वरस्त्रीभिर्महाभुजः।  
+योऽन्वास्यत पुरा वीरो वरस्त्रीभिर् महाभुजः।  
 कथमन्वास्यते सोऽद्य शिवाभिः पतितो मृधे ॥ ७ ॥
 </details>
 
@@ -185,7 +185,7 @@ That hero of mighty arms who used of old to be waited upon by the foremost of be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योऽस्तूयत पुरा हृष्टैः सूतमागधवन्दिभिः।  
-सोऽद्य क्रव्याद्‌गणैर्घोरैर्विनदद्भिरुपास्यते ॥ ८ ॥
+सोऽद्य क्रव्याद्‌गणैर्घोरैर्विनदद्भिर् उपास्यते ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -454,9 +454,9 @@ Oh, every thing human is as transitory as a bubble of water.
 
 (उत्तरामुत्तमां जात्या सुशीलां प्रियभाषिणीम्।  
 शनकैः परिरभ्यैनां स्नुषां मम यशस्विनीम्॥  
-सुकुमारीं विशालाक्षीं पूर्णचन्द्रनिभाननाम् ।  
-बालपल्लवतन्वङ्गीं मत्तमात्तङ्गगामिनीम् ॥  
-बिम्बाधरोष्ठीमबलामभिमन्यो प्रहर्षय ।)
+सुकुमारीं विशालाक्षीं पूर्ण-चन्द्र-निभाननाम् ।  
+बाल-पल्लव-तन्व्-अङ्गीं मत्त-मात्तङ्ग-गामिनीम् ॥  
+बिम्बाध-रोष्ठीमबलामभिमन्यो प्रहर्षय ।)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -504,7 +504,7 @@ This thy young wife is overwhelmed with grief on account of the evil that hath b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नूनं गतिः कृतान्तस्य प्राज्ञैरपि सुदुर्विदा।  
-यत्र त्वं केशवे नाथे संग्रामेऽनाथवद्धतः ॥ २० ॥
+यत्र त्वं केशवे नाथे संग्रामे ऽनाथवद्धतः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -529,7 +529,7 @@ Without, doubt, the conduct of the Destroyer cannot be understood even by the wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्वनां दानशीलानां ब्राह्मणानां कृतात्मनाम्।  
-चरितब्रह्मचर्याणां पुण्यतीर्थावगाहिनाम् ॥ २१ ॥  
+चरित-ब्रह्मचर्याणां पुण्यतीर्थावगाहिनाम् ॥ २१ ॥  
 कृतज्ञानां वदान्यानां गुरुशुश्रूषिणामपि ।  
 सहस्रदक्षिणानां च या गतिस्तामवाप्नुहि ॥ २२ ॥
 </details>
@@ -958,7 +958,7 @@ O Panchali, console Uttara! Abhimanyu, that bull among Kshatriyas, hath obtained
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये चान्येऽपि कुले सन्ति पुरुषा नो वरानने।  
-सर्वे ते तां गतिं यान्तु ह्यभिमन्योर्यशस्विनः ॥ ४१ ॥
+सर्वे ते तां गतिं यान्तु ह्य् अभिमन्योर् यशस्विनः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1009,7 +1009,7 @@ Ourselves with all our friends, wish to achieve, in this battle, that feat, the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमाश्वास्य भगिनीं द्रौपदीमपि चोत्तराम्।  
-पार्थस्यैव महाबाहुः पार्श्वमागादरिंदमः ॥ ४३ ॥
+पार्थस्यैव महाबाहुः पार्श्वम् आगाद् अरिंदमः ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -53,9 +53,9 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्विरदनररथाश्वशङ्खशब्दैः  
+द्विरद-नर–रथाश्वशङ्ख-शब्दैः  
 परिहृषिता विविधैश्च शस्त्रपातैः ।  
-द्विरदरथपदातिसादिसंघाः  
+द्विर–दरथ-पदातिसादि-संघाः  
 परिकुपिताभिमुखाः प्रजघ्निरे ते ॥ २ ॥
 </details>
 
@@ -77,7 +77,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शितपरश्वधसासिपट्टिशै-  
+शित-पर-श्वधसासिपट्टिशै-  
 रिषुभिरनेकविधैश्च सूदिताः ।  
 द्विरदरथहया महाहवे  
 वरपुरुषैः पुरुषाश्च वाहनैः ॥ ३ ॥
@@ -106,10 +106,10 @@ Excited by the loud uproar made by elephants and men and cars and steeds and con
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कमलदिनकरेन्दुसंनिभैः  
+कमल-दिन-करेन्दु-संनिभैः  
 सितदशनैः सुमुखाक्षिनासिकः ।  
-रुचिरमुकुटकुण्डलैर्मही  
-पुरुषशिरोभिरुपस्तृता बभौ ॥ ४ ॥
+रुचिरमुकुट-कुण्डलैर् मही  
+पुरुष-शिरोभिरुपस्तृता बभौ ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -141,10 +141,10 @@ Elephants and men and steeds, by thousands, were slain with hundreds of spiked c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिघमुसलशक्तितोमरै-  
-र्नखरभुशुण्डिगदाशतैर्हताः ।  
+परिघ-मुसल-शक्तितोमरै-  
+र्नखरभु-शुण्डिगदाशतैर् हताः ।  
 द्विरदनरहयाः सहस्रशो  
-रुधिरनदीप्रवहास्तदाभवन् ॥ ५ ॥
+रुधिर् अनदीप्रवहास् तदाभवन् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -170,8 +170,8 @@ In consequence of those car-warriors and men and steeds and elephants slain by t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रहतरथनराश्वकुञ्जरं  
-प्रतिभयदर्शनमुल्बणव्रणम् ।  
+प्रहत-रथनराश्व-कुञ्जरं  
+प्रतिभय-दर्शनम् उल्बण-व्रणम् ।  
 तदहितहतमाबभौ बलं  
 पितृपतिराष्ट्रमिव प्रजाक्षये ॥ ६ ॥
 </details>
@@ -229,10 +229,10 @@ Then, O god among men, thy troops, and those bulls amongst the Kurus, viz., thy 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदतिरुधिरभीममाबभौ  
-पुरुषवराश्वरथद्विपाकुलम् ।  
-लवणजलसमुद्धतस्वनं  
-बलमसुरामरसैन्यसप्रभम् ॥ ८ ॥
+तदतिरुधिर् अभीममाबभौ  
+पुरुष-वराश्वरथद्-विपाकुलम् ।  
+लवण-जल-समुद्धत-स्वनं  
+बलम् असुरा-मरसैन्यस-प्रभम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -263,10 +263,10 @@ Thereupon that host, teeming with many foremost of men and steeds and cars and e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुरपतिसमविक्रमस्तत-  
-स्त्रिदशवरावरजोपमं युधि ।  
-दिनकरकिरणप्रभैः पृषत्कै  
-रवितनयोऽभ्यहनच्छिनिप्रवीरम् ॥ ९ ॥
+सुर-पति-सम-विक्रमस् तत-  
+स्त्रि-दश-वरावर-जोपमं युधि ।  
+दिनकर-किरण-प्रभैः पृषत्कै  
+रवितनयो ऽभ्यहनच्छिनिप्रवीरम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -321,10 +321,10 @@ Then the son of Surya, resembling the chief of the celestials himself in prowess
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिनिवृषभशरैर्निपीडितं  
+शिनि-वृषभशरैर् निपीडितं  
 तव सुहृदो वसुषेणमभ्ययुः ।  
 त्वरितमतिरथा रथर्षभं  
-द्विरदरथाश्वपदातिभिः सह ॥ ११ ॥
+द्विरद-रथाश्व-पदातिभिः सह ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -350,10 +350,10 @@ That bull of Sini's race also, in that battle, then quickly shrouded that foremo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदुदधिनिभमाद्रवद् बलं  
+तद् उदधि-निभमाद्रवद् बलं  
 त्वरिततरैः समभिद्रुतं परैः ।  
-द्रुपदसुतमुखैस्तदाभवत्  
-पुरुषरथाश्वगजक्षयो महान् ॥ १२ ॥
+द्रुपद-सुत-मुखैस् तदाभवत्  
+पुरुष–रथाश्वगज-क्षयो महान् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -413,9 +413,9 @@ Then those two foremost of men, viz., Arjuna and Keshava, having said their dail
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जलदनिनदनिःस्वनं रथं  
-पवनविधूतपताककेतनम् ।  
-सितहयमुपयान्तमन्तिकं  
+जलदनिनद-निःस्वनं रथं  
+पवन-विधूत-पताक-केतनम् ।  
+सितहयम् उपयान्तम् अन्तिकं  
 हृतमनसो ददृशुस्तदारयः ॥ १४ ॥
 </details>
 
@@ -474,7 +474,7 @@ Then Arjuna, bending Gandiva and as if dancing on his car, filled the welkin and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथान् विमानप्रतिमान् मज्जयन् सायुधध्वजान्।  
-स सारथींस्तदा बाणैरभ्राणीवानिलोऽवधीत् ॥ १६ ॥
+स सारथींस्तदा बाणैर् अभ्राणीवा निलो ऽवधीत् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -493,7 +493,7 @@ Then Arjuna, bending Gandiva and as if dancing on his car, filled the welkin and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजान् गजप्रयन्तॄंश्च वैजयन्त्यायुधध्वजान् ।  
+गजान् गजप्रयन्तॄंश्च वैजयन्त्यायुध-ध्वजान् ।  
 सादिनोऽश्वांश्च पत्तींश्च शरैर्निन्ये यमक्षयम् ॥ १७ ॥
 </details>
 
@@ -617,7 +617,7 @@ Then cutting off the bow of Hridika's son, he felled the latter's standard and s
 
 हार्दिक्यस्य धनुश्छित्त्वा  
 ध्वजं चाश्वांस्तदावधीत् ।  
-दुःशासनस्येष्वसनं  
+दुःशासनस्येष्व् असनं  
 छित्त्वा राधेयमभ्ययात् ॥ २२ ॥
 </details>
 
@@ -851,7 +851,7 @@ Cutting off that shower of weapons with his sharp shafts, Karna dispersed his as
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ कर्णास्त्रमस्त्रेण प्रतिहत्यार्जुनः स्मयन्।  
-दिशं खं चैव भूमिं च प्रावृणोच्छरवृष्टिभिः ॥ ३३ ॥
+दिशं खं चैव भूमिं च प्रावृणोच् छर-वृष्टिभिः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -906,8 +906,8 @@ And some amongst them fell like Sataghnis and some fell like fierce thunderbolts
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैर्वध्यमानं तत् सैन्यं सपत्त्यश्वरथद्विपम्।  
-निमीलिताक्षमत्यर्थं बभ्राम च ननाद च ॥ ३५ ॥
+तैर्वध्यमानं तत् सैन्यं सपत्त्यश्वरथद्-विपम्।  
+निमीलिताक्षम् अत्यर्थं बभ्राम च ननाद च ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -926,7 +926,7 @@ And some amongst them fell like Sataghnis and some fell like fierce thunderbolts
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निष्कैवल्यं तदा युद्धं प्रापुरश्वनरद्विपाः।  
+निष्कैवल्यं तदा युद्धं प्रापुरश्वनर-द्विपाः।  
 हन्यमानाः शरैरार्तास्तदा भीताः प्रदुद्रुवुः ॥ ३६ ॥
 </details>
 
@@ -1044,8 +1044,8 @@ The mighty bowmen (amongst the Kauravas), fearing a night-battle, O Bharata, the
 
 कौरवेष्वपयातेषु तदा राजन् दिनक्षये।  
 जयं सुमनसः प्राप्य पार्थाः स्वशिबिरं ययुः ॥ ४० ॥  
-वादित्रशब्दैर्विविधैः सिंहनादैः सगर्जितैः ।  
-परानुपहसन्तश्च स्तुवन्तश्चाच्युतार्जुनौ ॥ ४१ ॥
+वादित्र-शब्दैर् विविधैः सिंहनादैः सगर्जितैः ।  
+परानुपहसन्तश्च स्तुवन्तश् चाच्युत-ार्जुनौ ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1117,7 +1117,7 @@ After those heroes had thus withdrawn the army, all the troops and all the kings
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो रक्षः पिशाचाश्च श्वापदाश्चैव संघशः।  
-जग्मुरायोधनं घोरं रुद्रस्याक्रीडसंनिभम् ॥ ४४ ॥
+जग्मुरायोधनं घोरं रुद्रस्याक्रीड-संनिभम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

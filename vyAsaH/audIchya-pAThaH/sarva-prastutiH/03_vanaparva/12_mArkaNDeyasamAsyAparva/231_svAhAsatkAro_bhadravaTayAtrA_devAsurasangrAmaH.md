@@ -253,7 +253,7 @@ Rudra coalescing with Agni (the Fire-god) and Uma with Swaha have combined to ma
 उमायोन्यां च रुद्रेण शुक्रं सिक्तं महात्मना।  
 अस्मिन् गिरौ निपतितं मिञ्जिकामिञ्जिकं यतः ॥ १० ॥  
 सम्भूतं लोहितोदे तु शुक्रशेषमवापतत्।  
-सूर्यरश्मिषु चाप्यन्यदन्यच्चैवापतद् भुवि ॥ ११ ॥  
+सूर्यरश्मिषु चाप्यन्यद् अन्यच्चैवापतद् भुवि ॥ ११ ॥  
 आसक्तमन्यद् वृक्षेषु तदेवं पञ्चधापतत्।  
 तत्र ते विविधाकारा गणा ज्ञेया मनीषिभिः।  
 तव पारिषदा घोरा य एते पिशिताशिनः ॥ १२ ॥
@@ -511,7 +511,7 @@ Surrounded by hosts of gods and Pisachas and seated on the Golden Mountain, he l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेन वीरेण शुशुभे स शैलः शुभकाननः।  
-आदित्येनेवांशुमता मन्दरश्चारुकन्दरः ॥ २२ ॥
+आदित्येनेवांशुमता मन्दरश् चारु-कन्दरः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -565,7 +565,7 @@ The White Mountain was adorned with whole tracts of wood-land covered with bloss
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र देवगणाः सर्वे सर्वे देवर्षयस्तथा।  
-मेघतूर्यरवाश्चैव क्षुब्धोदधिसमस्वनाः ॥ २५ ॥
+मेघतूर्यरवाश्चैव क्षुब्धोदधि-समस्वनाः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -584,7 +584,7 @@ The White Mountain was adorned with whole tracts of wood-land covered with bloss
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र दिव्याश्च गन्धर्वा नृत्यन्तेऽप्सरसस्तथा।  
+तत्र दिव्याश्च गन्धर्वा नृत्यन्ते ऽप्सरसस् तथा।  
 हृष्टानां तत्र भूतानां श्रूयते निनदो महान् ॥ २६ ॥
 </details>
 
@@ -609,7 +609,7 @@ And the rumbling of clouds serving the purpose of musical instruments sounded li
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं सेन्द्रं जगत् सर्वं श्वेतपर्वतसंस्थितम्।  
+एवं सेन्द्रं जगत् सर्वं श्वेत-पर्वत-संस्थितम्।  
 प्रहृष्टं प्रेक्षते स्कन्दं न च ग्लायति दर्शनात् ॥ २७ ॥
 </details>
 
@@ -680,7 +680,7 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्पपात दिवं शुभ्रं कालेनाभिप्रचोदितम्।  
-ते पिबन्त इवाकाशं त्रासयन्तश्चराचरान् ॥ ३० ॥  
+ते पिबन्त इवाकाशं त्रासयन्तश् चराचरान् ॥ ३० ॥  
 सिंहा नभस्यगच्छन्त नदन्तश्चारुकेसराः ।
 </details>
 
@@ -800,7 +800,7 @@ And Sakra too riding on his elephant Airavata and accompanied by other gods brou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जृम्भकैर्यक्षरक्षोभिः स्रग्विभिः समलङ्कृतः ॥ ३४ ॥  
+जृम्भकैर् यक्ष-रक्षोभिः स्रग्विभिः समलङ्कृतः ॥ ३४ ॥  
 यात्यमोघो महायक्षो दक्षिणं पक्षमास्थितः।
 </details>
 
@@ -951,7 +951,7 @@ And Varuna, the adorable lord of waters with his terrible Pasa, and surrounded b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृष्ठतो विजयस्यापि याति रुद्रस्य पट्टिशः ॥ ३९ ॥  
-गदामुसलशक्त्याद्यैर्वृतः प्रहरणोत्तमैः ।
+गदा मुसल-शक्त्याद्यैर् वृतः प्रहरणोत्तमैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1128,7 +1128,7 @@ And rivers and lakes and seas, Apsaras, Rishis, Celestials, Gandharvas and serpe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पर्जन्यश्चाप्यनुययौ नमस्कृत्य पिनाकिनम् ।  
+पर्जन्यश् चाप्यनु-ययौ नमस्कृत्य पिनाकिनम् ।  
 छत्रं च पाण्डुरं सोमस्तस्य मूर्धन्यधारयत् ॥ ४६ ॥
 </details>
 
@@ -1530,7 +1530,7 @@ Then observing this terrible catastrophe, Sankara with the estimable Uma, and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तेषु प्रमूढेषु पर्वताम्बुदसंनिभम् ॥ ६१ ॥  
+ततस्तेषु प्रमूढेषु पर्वताम्बुद-संनिभम् ॥ ६१ ॥  
 नानाप्रहरणं घोरमदृश्यत महद् बलम्।  
 तद् वै घोरमसंख्येयं गर्जच्च विविधा गिरः ॥ ६२ ॥
 </details>
@@ -1763,7 +1763,7 @@ The Danavas made a great havoc by cutting up their soldiers, horses, elephants, 
 
 दानवान् प्रत्ययुध्यन्त शक्रं कृत्वा व्यपाश्रयम्।  
 ततस्ते त्रिदशाः सर्वे मरुतश्च महाबलाः ॥ ७२ ॥  
-प्रत्युद्ययुर्महाभागाः साध्याश्च वसुभिः सह।
+प्रत्युद्ययुर् महाभागाः साध्याश्च वसुभिः सह।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1934,7 +1934,7 @@ And, O lord of the world, by the falling of that mass of rock, ten thousand warr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमन्योन्यसंयुक्तं युद्धमासीत् सुदारुणम् ॥ ७८ ॥  
+एवम् अन्योन्य-संयुक्तं युद्धमासीत् सुदारुणम् ॥ ७८ ॥  
 देवानां दानवानां च मांसशोणितकर्दमम्।  
 अनयो देवलोकस्य सहसैवाभ्यदृश्यत ॥ ७९ ॥  
 तथा हि दानवा घोरा विनिघ्नन्ति दिवौकसः।
@@ -1976,8 +1976,8 @@ And this act of Mahisha struck terror into the hearts of the gods, and with his 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तूर्यप्रणादाश्च भेरीणां च महास्वनः ॥ ८० ॥  
-बभूवुर्दानवेन्द्राणां सिंहनादाश्च दारुणाः ।
+ततस् तूर्य-प्रणादाश् च भेरीणां च महास्वनः ॥ ८० ॥  
+बभूवुर् दान-वेन्द्राणां सिंहनादाश्च दारुणाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2309,7 +2309,7 @@ And when the gods were in that fearful predicament, the mighty Mahasena, burning
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लोहिताम्बरसंवीतो लोहितस्रग्विभूषणः ।  
-लोहिताश्वो महाबाहुर्हिरण्यकवचः प्रभुः ॥ ९३ ॥
+लोहिताश्वो महा-बाहुर् हिरण्यक-वचः प्रभुः ॥ ९३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2339,7 +2339,7 @@ And that lordly being was clad in blazing red and decked with a wreath of red fl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथमादित्यसंकाशमास्थितः कनकप्रभम् ।  
+रथम् आदित्य-संकाशमास्थितः कनकप्रभम् ।  
 तं दृष्ट्वा दैत्यसेना सा व्यद्रवत् सहसा रणे ॥ ९४ ॥
 </details>
 
@@ -2390,7 +2390,7 @@ And, O great king, the mighty Mahasena discharged a bright Sakti for the destruc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा मुक्ताभ्यहरत् तस्य महिषस्य शिरो महत्।  
-पपात भिन्ने शिरसि महिषस्त्यक्तजीवितः ॥ ९६ ॥
+पपात भिन्ने शिरसि महिषस् त्यक्त-जीवितः ॥ ९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2446,7 +2446,7 @@ And his head massive as a hillock, falling on the ground, barred the entrance to
 
 उत्तराः कुरवस्तेन गच्छन्त्यद्य यथासुखम्।  
 क्षिप्ताक्षिप्ता तु सा शक्तिर्हत्वा शत्रून् सहस्रशः ॥ ९८ ॥  
-स्कन्दहस्तमनुप्राप्ता दृश्यते देवदानवैः ।
+स्कन्द-हस्तम् अनुप्राप्ता दृश्यते देवदानवैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2484,7 +2484,7 @@ And his head massive as a hillock, falling on the ground, barred the entrance to
 
 प्रायः शरैर्विनिहता महासेनेन धीमता ॥ ९९ ॥  
 शेषा दैत्यगणा घोरा भीतास्त्रस्ता दुरासदैः।  
-स्कन्दपारिषदैर्हत्वा भक्षिताश्च सहस्रशः ॥ १०० ॥
+स्कन्द-पारिषदैर् हत्वा भक्षिताश्च सहस्रशः ॥ १०० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2518,7 +2518,7 @@ And then a panic seized them, and the followers of Skanda began to slay and eat 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दानवान् भक्षयन्तस्ते प्रपिबन्तश्च शोणितम्।  
-क्षणान्निर्दानवं सर्वमकार्षुर्भृशहर्षिताः ॥ १०१ ॥
+क्षणान्निर्दानवं सर्व-मकार्षुर्भृश-हर्षिताः ॥ १०१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2568,7 +2568,7 @@ And they joyously exterminated the Danavas in no time, just as the sun destroys 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्पूज्यमानस्त्रिदशैरभिवाद्य महेश्वरम् ।  
+सम्पूज्यमानस् त्रि-दशैर् अभिवाद्य महेश्वरम् ।  
 शुशुभे कृत्तिकापुत्रः प्रकीर्णांशुरिवांशुमान् ॥ १०३ ॥
 </details>
 
@@ -2618,7 +2618,7 @@ And in this manner the famous Skanda defeated all his enemies. And the gods came
 सोऽयं त्वया महाबाहो शमितो देवकण्टकः।  
 शतं महिषतुल्यानां दानवानां त्वया रणे ॥ १०६ ॥  
 निहतं देवशत्रूणां यैर्वयं पूर्वतापिताः।  
-तावकैर्भक्षिताश्चान्ये दानवाः शतसङ्घशः ॥ १०७ ॥
+तावकैर् भक्षिताश् चान्ये दानवाः शतसङ्घशः ॥ १०७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2641,7 +2641,7 @@ And in this manner the famous Skanda defeated all his enemies. And the gods came
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अजेयस्त्वं रणेऽरीणामुमापतिरिव प्रभुः ।  
+अजेयस्त्वं रणेऽरीणामुमापतिर् इव प्रभुः ।  
 एतत् ते प्रथमं देव ख्यातं कर्म भविष्यति ॥ १०८ ॥  
 त्रिषु लोकेषु कीर्तिश्च तवाक्षय्या भविष्यति।  
 वशगाश्च भविष्यन्ति सुरास्तव महाभुज ॥ १०९ ॥
@@ -2738,7 +2738,7 @@ And in this manner the famous Skanda defeated all his enemies. And the gods came
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्कन्दस्य य इदं विप्रः पठेज्जन्म समाहितः।  
-स पुष्टिमिह सम्प्राप्य स्कन्दसालोक्यमाप्नुयात् ॥ ११३ ॥
+स पुष्टिमिह सम्प्राप्य स्कन्द-सालोक्यम् आप्नुयात् ॥ ११३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

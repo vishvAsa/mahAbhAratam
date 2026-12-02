@@ -54,7 +54,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चत्वारः पाण्डवा वीरा गन्धर्वाश्च सहस्रशः।  
-रणे संन्यपतन् राजंस्तदद्भुतमिवाभवत् ॥ २ ॥
+रणे संन्यपतन् राजंस् तद् अद्भुतम् इवाभवत् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -150,8 +150,8 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिक्रुद्धानभिक्रुद्धो गन्धर्वानर्जुनस्तदा ।  
-लक्षयित्वाथ दिव्यानि महास्त्राण्युपचक्रमे ॥ ६ ॥
+अभिक्रुद्धानभिक्रुद्धो गन्धर्वान् अर्जुनस् तदा ।  
+लक्षयित्वाथ दिव्यानि महास्त्राण्य् उपच-क्रमे ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -251,8 +251,8 @@ And the mighty sons of Madri also, battling with vigour, encountered hundreds of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते वध्यमाना गन्धर्वा दिव्यैरस्त्रैर्महारथैः।  
-उत्पेतुः खमुपादाय धृतराष्ट्रसुतांस्ततः ॥ १० ॥
+ते वध्यमाना गन्धर्वा दिव्यैर् अस्त्रैर् महा-रथैः।  
+उत्पेतुः खमुपादाय धृतराष्ट्र-सुतांस् ततः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -308,7 +308,7 @@ But Dhananjaya, the son of Kunti, beholding them rise up to the skies, surrounde
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते बद्धाः शरजालेन शकुन्ता इव पञ्जरे।  
-ववर्षुरर्जुनं क्रोधाद् गदाशक्त्यृष्टिवृष्टिभिः ॥ १२ ॥
+ववर्षुरर्जुनं क्रोधाद् गदा-शक्त्य्-ऋष्टि-वृष्टिभिः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -338,7 +338,7 @@ And confined within that arrowy net like birds within a cage, they showered in w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गदाशक्त्यृष्टिवृष्टीस्ता निहत्य परमास्त्रवित् ।  
+गदा-शक्त्य्-ऋष्टि-वृष्टीस्ता निहत्य परमास्त्रवित् ।  
 गात्राणि चाहनद् भल्लैर्गन्धर्वाणां धनंजयः ॥ १३ ॥
 </details>
 
@@ -384,7 +384,7 @@ But Arjuna who was conversant with the most efficacious weapons, soon checked th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमाना गन्धर्वाः पाण्डवेन महात्मना।  
-भूमिष्ठमन्तरिक्षस्थाः शरवर्षैरवाकिरन् ॥ १५ ॥
+भूमिष्ठम् अन्तरिक्षस्थाः शरवर्षैरवाकिरन् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -535,7 +535,7 @@ And beholding the Gandharvas put in fear by Kunti's son, Chitrasena rushed, O Bh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्याभिपततस्तूर्णं गदाहस्तस्य संयुगे ।  
+तस्याभिपततस् तूर्णं गदाहस्तस्य संयुगे ।  
 गदां सर्वायसीं पार्थः शरैश्चिच्छेद सप्तधा ॥ २१ ॥
 </details>
 
@@ -606,7 +606,7 @@ And beholding the Gandharvas put in fear by Kunti's son, Chitrasena rushed, O Bh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वार्यमाणस्तैरस्त्रैरर्जुनेन महात्मना ।  
+स वार्यमाणस्तैरस् त्रैरर्जुनेन महात्मना ।  
 गन्धर्वराजो बलवान् माययान्तर्हितस्तदा ॥ २४ ॥
 </details>
 
@@ -631,8 +631,8 @@ The heroic Arjuna, however, by means of his own celestial weapons checked all th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्तर्हितं तमालक्ष्य प्रहरन्तमथार्जुनः ।  
-ताडयामास खचरैर्दिव्यास्त्रप्रतिमन्त्रितैः ॥ २५ ॥
+अन्तर्हितं तमालक्ष्य प्रहरन्त-मथार्जुनः ।  
+ताडयामास खचरैर् दिव्यास्त्र-प्रतिमन्त्रितैः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -676,7 +676,7 @@ And the multiform Dhananjaya filled with wrath, prevented the disappearance of h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वध्यमानस्तैरस्त्रैरर्जुनेन महात्मना ।  
+स वध्यमानस्तैरस् त्रैरर्जुनेन महात्मना ।  
 ततोऽस्य दर्शयामास तदाऽऽत्मानं प्रियः सखा ॥ २७ ॥
 </details>
 
@@ -705,7 +705,7 @@ And assailed with those weapons by the illustrious Arjuna, his dear friend, the 
 चित्रसेनमथालक्ष्य सखायं युधि दुर्बलम् ॥ २८ ॥  
 संजहारास्त्रमथ तत् प्रसृष्टं पाण्डवर्षभः।  
 दृष्ट्वा तु पाण्डवाः सर्वे संहृतास्त्रं धनंजयम् ॥ २९ ॥  
-संजह्रुः प्रद्रुतानश्वाञ्छरवेगान् धनूंषि च।
+संजह्रुः प्रद्रुतान् अश्वाञ् छर-वेगान् धनूंषि च।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

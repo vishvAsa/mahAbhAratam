@@ -170,7 +170,7 @@ Verily, O hero, I have not been satiated with hearing thy nectar-like words!'
 रुष्टा दुष्टा व्याधिता दुर्बला वा  
 नो दातव्या याश्च मूल्यैरदत्तैः।  
 क्लेशैर्विप्रं योऽफलैः संयुनक्ति  
-तस्यावीर्याश्चाफलाश्चैव लोकाः ॥ ७ ॥
+तस्यावीर्याश् चाफलाश् चैव लोकाः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -416,7 +416,7 @@ The gods become gratified through sacrifices. As regards the Creation then, the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इतीदं मनसा गत्वा प्रजासर्गार्थमात्मनः।  
+इतीदं मनसा गत्वा प्रजासर्गार्थम् आत्मनः।  
 प्रजापतिस्तु भगवानमृतं प्रापिबत् तदा ॥ १६ ॥
 </details>
 
@@ -442,7 +442,7 @@ As the result of that eructation.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स गतस्तस्य तृप्तिं तु गन्धं सुरभिमुद्गिरन्।  
-ददर्शोद्गारसंवृत्तां सुरभिं मुखजां सुताम् ॥ १७ ॥
+ददर्शोद्गार-संवृत्तां सुरभिं मुखजां सुताम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -500,7 +500,7 @@ Their complexion was like that of gold, and they were all Kapilas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तासाममृतवर्णानां क्षरन्तीनां समन्ततः ।  
-बभूवामृतजः फेनः स्रवन्तीनामिवोर्मिजः ॥ १९ ॥
+बभूवामृतजः फेनः स्रवन्तीनाम् इवोर्मिजः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -548,7 +548,7 @@ Their complexion was like that of gold, and they were all Kapilas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्तेजस्तु ततो रौद्रं कपिलास्ता विशाम्पते ॥ २१ ॥  
-नानावर्णत्वमनयन्मेघानिव दिवाकरः ।
+नाना-वर्णत्वम् अनयन् मेघानिव दिवाकरः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -617,7 +617,7 @@ The milk or the froth that escapes from the mouths of calves sucking their dams 
 
 अमृतेनावसिक्तस्त्वं नोच्छिष्टं विद्यते गवाम्।  
 यथा ह्यमृतमादाय सोमो विस्यन्दते पुनः ॥ २४ ॥  
-तथा क्षीरं क्षरन्त्येता रोहिण्योऽमृतसम्भवम्।
+तथा क्षीरं क्षरन्त्येता रोहिण्यो ऽमृतसम्भवम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -815,7 +815,7 @@ They are auspicious and sacred, and grantors of every wish and givers of life. A
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं गवां प्रभवविधानमुत्तमं  
+इदं गवां प्रभव-विधानम् उत्तमं  
 पठन् सदाशुचिरपि मंगलप्रियः ।  
 विमुच्यते कलिकलुषेण मानवः  
 श्रियं सुतान् धनपशुमाप्नुयात्‌ सदा ॥ ३२ ॥
@@ -880,7 +880,7 @@ He who makes a gift of a cow, O king, always succeeds in acquiring the merits th
 
 पितामहस्याथ निशम्य वाक्यं  
 राजा सह भ्रातृभिराजमीढः ।  
-सुवर्णवर्णानडुहस्तथा गाः  
+सुवर्ण-वर्णानडुहस्तथा गाः  
 पार्थो ददौ ब्राह्मणसत्तमेभ्यः ॥ ३४ ॥
 </details>
 

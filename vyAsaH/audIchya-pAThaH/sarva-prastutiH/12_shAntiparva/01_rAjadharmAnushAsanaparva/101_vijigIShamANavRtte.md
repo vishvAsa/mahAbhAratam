@@ -201,7 +201,7 @@ The Yavanas, the Kamvojas, and those that dwell around Mathura are well skilled 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहशार्दूलवाङ्नेत्राः सिंहशार्दूलगामिनः ।  
+सिंह-शार्दूलवाङ्नेत्राः सिंहशार्दूलगामिनः ।  
 पारावतकुलिङ्गाक्षाः सर्वे शूराः प्रमाथिनः ॥ ७ ॥
 </details>
 
@@ -257,7 +257,7 @@ They that have bodies curved like that of the cat, and thin hair and thin skin, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मेघस्वनाः क्रोधमुखाः केचित् करभसंनिभाः।  
-जिह्मनासाग्रजिह्वाश्च दूरगा दूरपातिनः ॥ ९ ॥
+जिह्म-नासाग्र-जिह्वाश् च दूरगा दूरपातिनः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -286,8 +286,8 @@ Some that are possessed of eyes closed like those of the iguana, disposition tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बिडालकुब्जतनवस्तनुकेशास्तनुत्वचः ।  
-शीघ्राश्चपलवृत्ताश्च ते भवन्ति दुरासदाः ॥ १० ॥
+बिडाल-कुब्जतनवस्तनुकेशास्तनुत्वचः ।  
+शीघ्राश् चपल-वृत्ताश् च ते भवन्ति दुरासदाः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -317,8 +317,8 @@ They that are of well-knit and handsome and symmetrical frames, and broad chests
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गोधानिमीलिताः केचिन्मृदुप्रकृतयस्तथा ।  
-तरङ्गगतिनिर्घोषास्ते नराः पारयिष्णवः ॥ ११ ॥
+गोधानिमीलिताः केचिन्मृदु-प्रकृतयस् तथा ।  
+तरङ्ग-गति-निर्घोषास् ते नराः पारयिष्णवः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -383,7 +383,7 @@ They that have crooked eyes and broad foreheads and cheek-bones not covered with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जिह्माक्षाः प्रललाटाश्च निर्मांसहनवोऽपि च।  
-वज्रबाह्वंगुलीचक्राः कृशा धमनिसंतताः ॥ १४ ॥  
+वज्र-बाह्वंगुली-चक्राः कृशा धमनिसंतताः ॥ १४ ॥  
 प्रविशन्ति च वेगेन साम्पराये ह्युपस्थिते।  
 वारणा इव सम्मत्तास्ते भवन्ति दुरासदाः ॥ १५ ॥
 </details>
@@ -416,10 +416,10 @@ Resembling infuriated elephants, they become irresistible.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दीप्तस्फुटितकेशान्ताः स्थूलपार्श्वहनूमुखाः ।  
+दीप्त-स्फुटितकेशान्ताः स्थूल-पार्श्व-हनू-मुखाः ।  
 उन्नतांसाः पृथुग्रीवा विकटाः स्थूलपिण्डिकाः ॥ १६ ॥  
 उद्धता इव सुग्रीवा विनताविहगा इव।  
-पिण्डशीर्षातिवक्त्राश्च वृषदंशमुखास्तथा ॥ १७ ॥  
+पिण्डशीर्षातिवक्त्राश् च वृषदंशमुखास्तथा ॥ १७ ॥  
 उग्रस्वरा मन्युमन्तो युद्धेष्वारावसारिणः ।  
 अधर्मज्ञावलिप्ताश्च घोरा रौद्रप्रदर्शनाः ॥ १८ ॥
 </details>

@@ -226,7 +226,7 @@ O Janardana, the cause must be very grave when at such a time thou feelest such 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद्येतन्न रहस्यं ते वक्तुमर्हस्यरिंदम।  
+यद्येतन्न रहस्यं ते वक्तुम् अर्हस्य् अरिंदम।  
 धैर्यस्य वैकृतं ब्रूहि त्वमद्य मधुसूदन ॥ ९ ॥
 </details>
 
@@ -356,7 +356,7 @@ The man does not exist in this world that could not stay before Karna armed with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिष्ट्यापनीतकवचो दिष्ट्यापहृतकुण्डलः ।  
+दिष्ट्यापनीतकवचो दिष्ट्यापहृत-कुण्डलः ।  
 दिष्ट्या सा व्यंसिता शक्तिरमोघास्य घटोत्कचे ॥ १४ ॥
 </details>
 
@@ -634,7 +634,7 @@ Contending with all the illustrious and foremost of warriors of thy army, O tige
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युद्धशौण्डो महाबाहुर्नित्योद्यतशरासनः ।  
+युद्धशौण्डो महा-बाहुर् नित्योद्यत-शरासनः ।  
 केसरीव वने नर्दन् मातङ्ग इव यूथपान् ॥ २५ ॥  
 विमदान् रथशार्दूलान् कुरुते रणमूर्धनि।
 </details>
@@ -668,7 +668,7 @@ Deprived, however, of his armour as also of his car-rings, O son of Pandu, and d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मध्यं गत इवादित्यो यो न शक्यो निरीक्षितुम् ॥ २६ ॥  
-त्वदीयैः पुरुषव्याघ्र योधमुख्यैर्महात्मभिः ।  
+त्वदीयैः पुरुषव्याघ्र योध-मुख्यैर् महात्मभिः ।  
 शरजालसहस्रांशुः शरदीव दिवाकरः ॥ २७ ॥
 </details>
 
@@ -723,7 +723,7 @@ When his car-wheels will sink in the earth, availing thyself of that opportunity
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रिदशैरपि चास्यद्भिः शरवर्षं समन्ततः।  
-अशक्यस्तदयं जेतुं स्रवद्भिर्मांसशोणितम् ॥ २९ ॥
+अशक्यस्तदयं जेतुं स्रवद्भिर् मांस-शोणितम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -807,7 +807,7 @@ The vanquisher of Vala himself, that foremost of heroes, wielding his thunder, i
 जरासंधश्चेदिराजो महात्मा  
 महाबाहुश्चैकलव्यो निषादः ॥ ३२ ॥  
 एकैकशो निहताः सर्व एते  
-योगैस्तैस्तैस्त्वद्धितार्थं मयैव ।
+योगैस्तैस्तैस्त्वद्-धितार्थं मयैव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -842,9 +842,9 @@ Indeed, O Arjuna, for thy good, with the aid of diverse contrivances I have slai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथापरे निहता राक्षसेन्द्रा  
-हिडिम्बकिर्मीरवकप्रधानाः ।  
+हिडिम्ब-किर्मीरवक-प्रधानाः ।  
 अलायुधः परचक्रावमर्दी  
-घटोत्कचश्चोग्रकर्मा तरस्वी ॥ ३३ ॥
+घटोत्कचश् चोग्रकर्मा तरस्वी ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

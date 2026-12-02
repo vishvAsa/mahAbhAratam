@@ -225,7 +225,7 @@ Amongst mobile creatures man differeth in this respect that he aspireth, O bull 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वे हि स्वं समुत्थानमुपजीवन्ति जन्तवः।  
+सर्वे हि स्वं समुत्थानम् उपजीवन्ति जन्तवः।  
 अपि धाता विधाता च यथायमुदके बकः ॥ ७ ॥
 </details>
 
@@ -548,7 +548,7 @@ Cover thyself up, as with an armour, with action.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यत् स्वयं कर्मणा किंचित् फलमाप्नोति पूरुषः।  
-प्रत्यक्षमेतल्लोकेषु तत् पौरुषमिति श्रुतम् ॥ १८ ॥
+प्रत्यक्षम् एतल् लोकेषु तत् पौरुषमिति श्रुतम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -650,7 +650,7 @@ One must act for protecting as also increasing his wealth; for if without seekin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धातापि हि स्वकर्मैव तैस्तैर्हेतुभिरीश्वरः।  
+धातापि हि स्वकर्मैव तैस्तैर्हेतुभिर् ईश्वरः।  
 विदधाति विभज्येह फलं पूर्वकृतं नृणाम् ॥ २१ ॥
 </details>
 
@@ -959,7 +959,7 @@ And creatures support their lives by the results achieved in these directions by
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वमेव हठेनैके दैवेनैके वदन्त्युत।  
-पुंसः प्रयत्नजं केचित्त्रैधमेतन्निरुच्यते ॥ ३२ ॥
+पुंसः प्रयत्नजं केचित् त्रैधम् एतन्निरुच्यते ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1064,7 +1064,7 @@ They, therefore, that regard the three alone (mentioned above) as the doors of a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैव धाता भूतानामिष्टानिष्टफलप्रदः ।  
+तथैव धाता भूतानाम् इष्टानिष्ट-फल-प्रदः ।  
 यदि न स्यान्न भूतानां कृपणो नाम कश्चन ॥ ३६ ॥
 </details>
 
@@ -1404,7 +1404,7 @@ If however, the clouds favour him not, the tiller is absolved from all blame.
 
 पृथिवीं लाङ्गलेनेह भित्त्वा बीजं वपत्युत।  
 आस्तेऽथ कर्षकस्तूष्णीं पर्जन्यस्तत्र कारणम् ॥ ४७ ॥  
-वृष्टिश्चेन्नानुगृह्णीयादनेनास्तत्र कर्षकः ।  
+वृष्टिश्चेन्नानुगृह्णीयाद् अनेनास् तत्र कर्षकः ।  
 यदन्यः पुरुषः कुर्यात् तत् कृतं सफलं मया ॥ ४८ ॥  
 तच्चेदं फलमस्माकमपराधो न मे क्वचित्।  
 इति धीरोऽन्ववेक्ष्यैव नात्मानं तत्र गर्हयेत् ॥ ४९ ॥
@@ -1475,7 +1475,7 @@ O Bharata, no one should despair saying, 'Oh, I am acting, yet success is not mi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिद्धिर्वाप्यथवासिद्धिरप्रवृत्तिरतोऽन्यथा ।  
+सिद्धिर् वाप्यथवासिद्धिरप्रवृत्तिरतो ऽन्यथा ।  
 बहूनां समवाये हि भावानां कर्म सिद्ध्यति ॥ ५१ ॥
 </details>
 
@@ -1786,7 +1786,7 @@ O Bharata, success in this world is attainable on such conditions! In fact, succ
 ब्राह्मणं मे पिता पूर्वं वासयामास पण्डितम्।  
 सोऽपि सर्वामिमां प्राह पित्रे मे भरतर्षभ ॥ ६० ॥  
 नीतिं बृहस्पतिप्रोक्तां भ्रातॄन् मेऽग्राहयत् पुरा।  
-तेषां सकाशादश्रौषमहमेतां तदा गृहे ॥ ६१ ॥
+तेषां सकाशाद् अश्रौषम् अहम् एतां तदा गृहे ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

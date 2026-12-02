@@ -57,7 +57,7 @@ _संजय कहते हैं—_ महाराज! जब रात �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कन्याश्चन्दनचूर्णैश्च लाजैर्माल्यैश्च सर्वशः ।  
+कन्याश् चन्दन-चूर्णैश् च लाजैर्माल्यैश्च सर्वशः ।  
 अवाकिरञ्छान्तनवं तत्र गत्वा सहस्रशः ॥ ३ ॥
 </details>
 
@@ -222,7 +222,7 @@ And that conclave of kings engaged in honouring the son of Ganga looked as beaut
 
 भीष्मस्तु वेदनां धैर्यान्निगृह्य भरतर्षभ।  
 अभितप्तः शरैश्चैव निःश्वसन्नुरगो यथा ॥ १० ॥  
-शराभितप्तकायोऽपि शस्त्रसम्पातमूर्च्छितः ।  
+शराभितप्तकायोऽपि शस्त्र-सम्पात-मूर्च्छितः ।  
 पानीयमिति सम्प्रेक्ष्य राज्ञस्तान् प्रत्यभाषत ॥ ११ ॥
 </details>
 
@@ -285,7 +285,7 @@ Then those Kshatriyas, O king, brought thither excellent viands and several vess
 उपानीतं तु पानीयं दृष्ट्वा शान्तनवोऽब्रवीत्।  
 नाद्यातीता मया शक्या भोगाः केचन मानुषाः ॥ १३ ॥  
 अपक्रान्तो मनुष्येभ्यः शरशय्यां गतो ह्यहम्।  
-प्रतीक्षमाणस्तिष्ठामि निवृत्तिं शशिसूर्ययोः ॥ १४ ॥
+प्रतीक्षमाणस् तिष्ठामि निवृत्तिं शशिसूर्ययोः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -315,7 +315,7 @@ Then those Kshatriyas, O king, brought thither excellent viands and several vess
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा शान्तनवो निन्दन्‌ वाक्येन पार्थिवान्।  
-अर्जुनं द्रष्टुमिच्छामीत्यभ्यभाषत भारत ॥ १५ ॥
+अर्जुनं द्रष्टुम् इच्छामीत्यभ्यभाषत भारत ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -359,7 +359,7 @@ Beholding that water brought for him, Santanu's son said,--I cannot, O sire, now
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्वा पाण्डवं राजन्नभिवाद्याग्रतः स्थितम्।  
+तं दृष्ट्वा पाण्डवं राजन्न् अभिवाद्याग्रतः स्थितम्।  
 अभ्यभाषत धर्मात्मा भीष्मः प्रीतो धनंजयम् ॥ १७ ॥
 </details>
 
@@ -524,7 +524,7 @@ Then that foremost of car-warriors, mounted on his car, circumambulated that pro
 उत्पपात ततो धारा वारिणो विमला शुभा ॥ २४ ॥  
 शीतस्यामृतकल्पस्य दिव्यगन्धरसस्य च ।  
 अतर्पयत् ततः पार्थः शीतया जलधारया ॥ २५ ॥  
-भीष्मं कुरूणामृषभं दिव्यकर्मपराक्रमम् ।
+भीष्मं कुरूणामृषभं दिव्य-कर्म-पराक्रमम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -594,7 +594,7 @@ And at that feat of Partha who resembled Sakra himself in his acts, all those ru
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत् कर्म प्रेक्ष्य बीभत्सोरतिमानुषविक्रमम् ॥ २७ ॥  
+तत् कर्म प्रेक्ष्य बीभत्सोरतिमानुष-विक्रमम् ॥ २७ ॥  
 सम्प्रावेपन्त कुरवो गावः शीतार्दिता इव।
 </details>
 
@@ -621,7 +621,7 @@ And at that feat of Partha who resembled Sakra himself in his acts, all those ru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विस्मयाच्चोत्तरीयाणि व्याविध्यन् सर्वतो नृपाः ॥ २८ ॥  
-शङ्खदुन्दुभिनिर्घोषस्तुमुलः सर्वतोऽभवत् ।
+शङ्ख-दुन्दुभि-निर्घोषस्तुम् उलः सर्वतोऽभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -722,7 +722,7 @@ O thou of immeasurable effulgence, even Narada spoke of thee as an ancient Rishi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदुस्त्वां निधनं पार्थ सर्वक्षत्रस्य तद्विदः ॥ ३२ ॥  
-धनुर्धराणामेकस्त्वं पृथिव्यां प्रवरो नृषु ॥ ३३ ॥
+धनुर्-धराणाम् एकस्त्वं पृथिव्यां प्रवरो नृषु ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -874,7 +874,7 @@ Reft of his senses, like unto an idiot, Duryodhana placed no reliance on those u
 
 एतच्छ्रुत्वा तद्वचः कौरवेन्द्रो  
 दुर्योधनो दीनमना बभूव ।  
-तमब्रवीच्छान्तनवोऽभिवीक्ष्य  
+तमब्रवीच्छान्तनवो ऽभिवीक्ष्य  
 निबोध राजन् भव वीतमन्युः ॥ ३८ ॥
 </details>
 
@@ -929,7 +929,7 @@ Thou hast seen, O Duryodhana how the intelligent Partha created that jet of cool
 एतस्य कर्ता लोकेऽस्मिन् नान्यः कश्चन विद्यते।  
 आग्नेयं वारुणं सौम्यं वायव्यमथ वैष्णवम् ॥ ४० ॥  
 ऐन्द्रं पाशुपतं ब्राह्मं पारमेष्ठ्यं प्रजापतेः।  
-धातुस्त्वष्टुश्च सवितुर्वैवस्वतमथापि वा ॥ ४१ ॥  
+धातुस्त्वष्टुश्च सवितुर्वैवस्वतम् अथापि वा ॥ ४१ ॥  
 सर्वस्मिन् मानुषे लोके वेत्त्येको हि धनंजयः।  
 कृष्णो वा देवकीपुत्रो नान्यो वेदेह कश्चन ॥ ४२ ॥
 </details>
@@ -1014,7 +1014,7 @@ This son of Pandu, O sire, is incapable of being defeated in battle by even the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यावन्न ते चमूः सर्वाः शरैः संनतपर्वभिः।  
-नाशयत्यर्जुनस्तावत् संधिस्ते तात युज्यताम् ॥ ४६ ॥
+नाशयत्य्-अर्जुनस् तावत् संधिस्ते तात युज्यताम् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1064,7 +1064,7 @@ As long as this remnant of thy brothers is not slain, let peace, O monarch, be m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न निर्दहति ते यावत् क्रोधदीप्तेक्षणश्चमूम्।  
+न निर्दहति ते यावत् क्रोध-दीप्तेक्षणश् चमूम्।  
 युधिष्ठिरो रणे तावत् संधिस्ते तात युज्यताम् ॥ ४८ ॥
 </details>
 
@@ -1219,7 +1219,7 @@ Let half the kingdom be given to the Pandavas. Let king Yudhishthira the just, g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ममावसानाच्छान्तिरस्तु प्रजानां  
+ममावसानाच् छान्तिर् अस्तु प्रजानां  
 संगच्छन्तां पार्थिवाः प्रीतिमन्तः ।  
 पिता पुत्रं मातुलं भागिनेयो  
 भ्राता चैव भ्रातरं प्रैतु राजन् ॥ ५४ ॥
@@ -1244,7 +1244,7 @@ Let half the kingdom be given to the Pandavas. Let king Yudhishthira the just, g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेदेवं प्राप्तकालं वचो मे  
-मोहाविष्टः प्रतिपत्स्यस्यबुद्ध्या ।  
+मोहाविष्टः प्रतिपत्स्यस्य बुद्ध्या ।  
 तप्स्यस्यन्ते एतदन्ताः स्थ सर्वे  
 सत्यामेतां भारतीमीरयामि ॥ ५५ ॥
 </details>
@@ -1274,7 +1274,7 @@ What I say is true. Therefore, desist even now!
 
 एतद् वाक्यं सौहृदादापगेयो  
 मध्ये राज्ञां भारतं श्रावयित्वा।  
-तूष्णीमासीच्छल्यसंतप्तमर्मा  
+तूष्णीमासीच्छल्य-संतप्तमर्मा  
 योज्यात्मानं वेदनां संनियम्य ॥ ५६ ॥
 </details>
 

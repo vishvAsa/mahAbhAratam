@@ -59,7 +59,7 @@ _भरद्वाजने पूछा—_ वक्ताओंमें श
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जातकर्मादिभिर्यस्तु संस्कारैः संस्कृतः शुचिः।  
-वेदाध्ययनसम्पन्नः षट्‌सु कर्मस्ववस्थितः ॥ २ ॥  
+वेदाध्ययन-सम्पन्नः षट्‌सु कर्मस्ववस्थितः ॥ २ ॥  
 शौचाचारस्थितः सम्यग्विघसाशी गुरुप्रियः ।  
 नित्यव्रती सत्यपरः स वै ब्राह्मण उच्यते ॥ ३ ॥
 </details>
@@ -165,7 +165,7 @@ By what, a Kshatriya? O best of regenerate ones, by what acts again does one bec
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वणिज्या पशुरक्षा च कृष्यादानरतिः शुचिः।  
-वेदाध्ययनसम्पन्नः स वैश्य इति संज्ञितः ॥ ६ ॥
+वेदाध्ययन-सम्पन्नः स वैश्य इति संज्ञितः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -194,8 +194,8 @@ He who earns fame from keep of cattle, who is employed in agriculture and the me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वभक्षरतिर्नित्यं सर्वकर्मकरोऽशुचिः ।  
-त्यक्तवेदस्त्वनाचारः स वै शूद्र इति स्मृतः ॥ ७ ॥
+सर्वभक्षर-तिर्नित्यं सर्व-कर्मकरो ऽशुचिः ।  
+त्यक्तवेदस्त्व् अनाचारः स वै शूद्र इति स्मृतः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -274,9 +274,9 @@ By every means should cupidity and wrath be restrained. This as also self-restra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वार्यौ सर्वात्मना तौ हि श्रेयोघातार्थमुच्छ्रितौ।  
+वार्यौ सर्वात्मना तौ हि श्रेयोघातार्थम् उच्छ्रितौ।  
 नित्यं क्रोधाच्छ्रियं रक्षेत् तपो रक्षेच्च मत्सरात् ॥ १० ॥  
-विद्यां मानापमानाभ्यामात्मानं तु प्रमादतः।
+विद्यां मानापमानाभ्याम् आत्मानं तु प्रमादतः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -411,7 +411,7 @@ One should live always devoted to penances, and with all passions completely res
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियैर्गृह्यते यद् यत् तत्तद् व्यक्तमिति स्थितिः।  
-अव्यक्तमिति विज्ञेयं लिङ्गग्राह्यमतीन्द्रियम् ॥ १५ ॥
+अव्यक्तमिति विज्ञेयं लिङ्गग्राह्यम् अतीन्द्रियम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

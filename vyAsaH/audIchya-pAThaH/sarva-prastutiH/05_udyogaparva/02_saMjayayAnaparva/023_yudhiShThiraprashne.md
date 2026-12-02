@@ -676,7 +676,7 @@ I hope all the Kurus look up to king Dhritarashtra and his sons as the protector
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मौर्वीभुजाग्रप्रहितान् स्म तात  
+मौर्वीभुजाग्र-प्रहितान् स्म तात  
 दोधूयमानेन धनुर्गुणेन ।  
 गाण्डीवनुन्नान् स्तनयित्नुघोषा-  
 नजिह्मगान् कच्चिदनुस्मरन्ति ॥ २१ ॥
@@ -713,7 +713,7 @@ I hope all the Kurus look up to king Dhritarashtra and his sons as the protector
 
 न चापश्यं कंचिदहं पृथिव्यां  
 योधं समं वाधिकमर्जुनेन ।  
-यस्यैकषष्टिर्निशितास्तीक्ष्णधाराः  
+यस्यैकषष्टिर् निशितास् तीक्ष्ण-धाराः  
 सुवाससः सम्मतो हस्तवापः ॥ २२ ॥
 </details>
 
@@ -751,8 +751,8 @@ I hope when they see a horde of robbers, they remember the deeds of Arjuna, the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गदापाणिर्भीमसेनस्तरस्वी  
-प्रवेपयञ्छत्रुसङ्घाननीके ।  
+गदा-पाणिर् भीम-सेनस् तरस्वी  
+प्रवेपयञ् छत्रु-सङ्घान् अनीके ।  
 नागः प्रभिन्न इव नड्वलेषु  
 चंक्रम्यते कच्चिदेनं स्मरन्ति ॥ २३ ॥
 </details>
@@ -882,7 +882,7 @@ Do they remember the disgrace that was theirs when under evil counsels they came
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहं पश्चादर्जुनमभ्यरक्षं  
+अहं पश्चाद् अर्जुनम् अभ्य-रक्षं  
 माद्रीपुत्रौ भीमसेनोऽप्यरक्षत् ।  
 गाण्डीवधन्वा शत्रुसङ्घानुदस्य  
 स्वस्त्यागमत् कच्चिदेनं स्मरन्ति ॥ २७ ॥

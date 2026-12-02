@@ -721,7 +721,7 @@ And because he hath been unable to pacify his son possessed by anger, therefore 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंश्च गतमात्रेऽथ राजा गौरमुखे तदा।  
-मन्त्रिभिर्मन्त्रयामास सह संविग्नमानसः ॥ २८ ॥
+मन्त्रिभिर् मन्त्रयाम् आस सह संविग्नमानसः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -907,7 +907,7 @@ He had heard all that had taken place, viz., that Takshaka, that first of snakes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दष्टं पन्नगेन्द्रेण करिष्येऽहमपज्वरम्।  
+तं दष्टं पन्नगेन्द्रेण करिष्ये ऽहमपज्वरम्।  
 तत्र मेऽर्थश्च धर्मश्च भवितेति विचिन्तयन् ॥ ३५ ॥
 </details>
 
@@ -974,7 +974,7 @@ But that prince of snakes, Takshaka, in the form of an old Brahmana, saw Kasyapa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नृपं कुरुकुलोत्पन्नं परिक्षितमरिन्दमम् ।  
-तक्षकः पन्नगश्रेष्ठस्तेजसाद्य प्रधक्ष्यति ॥ ३८ ॥
+तक्षकः पन्नगश्रेष्ठस् तेजसाद्य प्रधक्ष्यति ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1053,7 +1053,7 @@ _तक्षक बोला—_ ब्रह्मन्! मैं ही व
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं तं नृपतिं गत्वा त्वया दष्टमपज्वरम्।  
-करिष्यामीति मे बुद्धिर्विद्याबलसमन्विता ॥ ४१ ॥
+करिष्यामीति मे बुद्धिर् विद्या-बल-समन्विता ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

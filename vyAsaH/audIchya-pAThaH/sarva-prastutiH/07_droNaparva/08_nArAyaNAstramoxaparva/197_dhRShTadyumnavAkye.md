@@ -53,7 +53,7 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः क्रुद्धो महाबाहुर्भीमसेनोऽभ्यभाषत ।  
+ततः क्रुद्धो महा-बाहुर्भीमसेनोऽभ्यभाषत ।  
 कुत्सयन्निव कौन्तेयमर्जुनं भरतर्षभ ॥ २ ॥
 </details>
 
@@ -270,7 +270,7 @@ Though, however, thou art inclined to adopt the path of virtue, thy kingdom was 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतान्यमर्षस्थानानि मर्षितानि मयानघ ।  
-क्षत्रधर्मप्रसक्तेन सर्वमेतदनुष्ठितम् ॥ ११ ॥
+क्षत्र-धर्म-प्रसक्तेन सर्वमेतदनुष्ठितम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -690,7 +690,7 @@ I do not think it at all wonderful that Drona's son, urging the Kauravas to batt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यच्च मां धार्मिको भूत्वा ब्रवीषि गुरुघातिनम्।  
-तदर्थमहमुत्पन्नः पाञ्चाल्यस्य सुतोऽनलात् ॥ ३० ॥
+तद् अर्थम् अहम् उत्पन्नः पाञ्चाल्यस्य सुतोऽनलात् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1002,7 +1002,7 @@ In consequence of our relationship, O Partha, I cannot raise my head in thy pres
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षमामि ते सर्वमेव वाग्व्यतिक्रममर्जुन।  
+क्षमामि ते सर्वमेव वाग्-व्यतिक्रमम् अर्जुन।  
 द्रौपद्या द्रौपदेयानां कृते नान्येन हेतुना ॥ ४२ ॥
 </details>
 

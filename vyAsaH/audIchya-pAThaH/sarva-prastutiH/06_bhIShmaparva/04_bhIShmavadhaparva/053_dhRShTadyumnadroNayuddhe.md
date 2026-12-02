@@ -75,7 +75,7 @@ _धृतराष्ट्रने पूछा—_ संजय! महा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मो हि समरे क्रुद्धो हन्याल्लोकांश्चराचरान्।  
+भीष्मो हि समरे क्रुद्धो हन्याल्-लोकांश्-चराचरान्।  
 स कथं पाण्डवं युद्धे नातरत् संजयौजसा ॥ ३ ॥
 </details>
 
@@ -130,7 +130,7 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणस्तु निशितैर्बाणैर्धृष्टद्युम्नमविध्यत ।  
+द्रोणस्तु निशितैर् बाणैर्धृष्टद्युम्नमविध्यत ।  
 सारथिं चास्य भल्लेन रथनीडादपातयत् ॥ ५ ॥
 </details>
 
@@ -211,7 +211,7 @@ And the heroic Dhrishtadyumna too pierced Drona in the combat with nine sharp ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पुनरमेयात्मा भारद्वाजः प्रतापवान्।  
-शरैः प्रच्छादयामास धृष्टद्युम्नममर्षणम् ॥ ८ ॥
+शरैः प्रच्छादयामास धृष्टद्युम्नम् अमर्षणम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -236,7 +236,7 @@ And the heroic Dhrishtadyumna too pierced Drona in the combat with nine sharp ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आददे च शरं घोरं पार्षतान्तचिकीर्षया।  
-शक्राशनिसमस्पर्शं कालदण्डमिवापरम् ॥ ९ ॥
+शक्राशनि-सम-स्पर्शं कालदण्डमिवापरम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -366,7 +366,7 @@ And beholding that difficult feat achieved by Dhrishtadyumna, the Panchalas with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शक्तिं महावेगां स्वर्णवैदूर्यभूषिताम्।  
+ततः शक्तिं महावेगां स्वर्ण-वैदूर्य-भूषिताम्।  
 द्रोणस्य निधनाकाङ्क्षी चिक्षेप स पराक्रमी ॥ १४ ॥
 </details>
 
@@ -684,9 +684,9 @@ His bow cut off, deprived of car, his steeds slain, and charioteer overthrown, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सारथिं चास्य भल्लेन रथनीडादपातयत्।  
-अथास्य चतुरो वाहांश्चतुर्भिर्निशितैः शरैः ॥ २६ ॥  
+अथास्य चतुरो वाहांश् चतुर्भिर्निशितैः शरैः ॥ २६ ॥  
 पातयामास समरे सिंहनादं ननाद च।  
-ततोऽपरेण भल्लेन हस्ताच्चापमथाच्छिनत् ॥ २७ ॥
+ततोऽपरेण भल्लेन हस्ताच् चाप मथाच्छिनत् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -821,7 +821,7 @@ And although possessed of great might in battle, he was unable to proceed furthe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवारितस्तु द्रोणेन धृष्टद्युम्नो महारथः।  
-न्यवारयच्छरौघांस्तांश्चर्मणा कृतहस्तवत् ॥ ३४ ॥
+न्यवारयच् छरौघांस् तांश् चर्मणा कृतहस्तवत् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

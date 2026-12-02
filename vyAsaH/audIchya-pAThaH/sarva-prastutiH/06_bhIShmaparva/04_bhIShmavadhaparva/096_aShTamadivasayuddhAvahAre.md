@@ -463,7 +463,7 @@ Then Santanu's son, Bhishma, and that foremost of car-warriors, viz., Kripa, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हार्दिक्यो बाह्लिकश्चैव सात्यकिं समभिद्रुतौ।  
-अम्बष्ठकस्तु नृपतिरभिमन्युमवस्थितः ॥ १८ ॥
+अम्बष्ठकस्तु नृपतिर् अभिमन्युम् अवस्थितः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -837,7 +837,7 @@ Indeed, as a bull beareth a shower of rain falling from above.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रेषु तव वीरेषु चिक्रीडार्जुनपूर्वजः।  
+पुत्रेषु तव वीरेषु चिक्रीडार्जुन-पूर्वजः।  
 मृगेष्विव महाराज चरन् व्याघ्रो महाबलः ॥ ३४ ॥
 </details>
 
@@ -1042,7 +1042,7 @@ Seeing that sword thus baffled in that battle by Subhadra's son, loud cries of '
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नमुखास्त्वन्ये तव सैन्यमयोधयन् ।  
+धृष्टद्युम्न-मुखास् त्वन्ये तव सैन्यमयोधयन् ।  
 तथैव तावकाः सर्वे पाण्डुसैन्यमयोधयन् ॥ ४३ ॥
 </details>
 
@@ -1231,7 +1231,7 @@ Beautiful bows with golden staves, O Bharata, loosened from the grasp of slain w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्तिदन्तत्सरून् खड्‌गाञ्जातरूपपरिष्कृतान् ।  
+हस्तिदन्तत्सरून् खड्‌गाञ्जात-रूप-परिष्कृतान् ।  
 चर्माणि चापविद्धानि रुक्मचित्राणि धन्विनाम् ॥ ५० ॥
 </details>
 
@@ -1257,7 +1257,7 @@ And men lay on the field with limbs shattered with maces and heads smashed with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुवर्णविकृतप्रासान् पट्टिशान् हेमभूषितान् ।  
-जातरूपमयाश्चर्ष्टीः शक्तीश्च कनकोज्ज्वलाः ॥ ५१ ॥
+जात-रूपमयाश्चर्ष्टीः शक्तीश्च कनकोज्ज्वलाः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1296,8 +1296,8 @@ And men lay on the field with limbs shattered with maces and heads smashed with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पतितान् विविधांश्चापांश्चित्रान्‌ हेमपरिष्कृतान् ।  
-कुथा बहुविधाकाराश्चामरान् व्यजनानि च ॥ ५३ ॥
+पतितान् विविधांश् चापांश् चित्रान्‌ हेमपरिष्कृतान् ।  
+कुथा बहु-विधाकाराश् चामरान् व्यजनानि च ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1336,7 +1336,7 @@ And men lay on the field with limbs shattered with maces and heads smashed with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गदाविमथितैर्गात्रैर्मुसलैर्भिन्नमस्तकाः ।  
+गदाविमथितैर् गात्रैर् मुसलैर् भिन्नमस्तकाः ।  
 गजवाजिरथक्षुण्णाः शेरते स्म नराः क्षितौ ॥ ५५ ॥
 </details>
 
@@ -1382,7 +1382,7 @@ And men lay on the field with limbs shattered with maces and heads smashed with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समरे पतितैश्चैव शक्त्यृष्टिशरतोमरैः ।  
+समरे पतितैश्चैव शक्त्य्-ऋष्टि-शर-तोमरैः ।  
 निस्त्रिंशैः पट्टिशैः प्रासैरयस्कुन्तैः परश्वधैः ॥ ५७ ॥  
 परिघैर्भिन्दिपालैश्च शतघ्नीभिश्च मारिष ।  
 शरीरैः शस्त्रनिर्भिन्नैः समास्तीर्यत मेदिनी ॥ ५८ ॥
@@ -1419,7 +1419,7 @@ And the field of battle lay covered with fallen darts and swords and arrows and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विशब्दैरल्पशब्दैश्च शोणितौघपरिप्लुतैः ।  
+विशब्दैर् अल्प-शब्दैश् च शोणितौघपरिप्लुतैः ।  
 गतासुभिरमित्रघ्न विबभौ निचिता मही ॥ ५९ ॥
 </details>
 
@@ -1444,8 +1444,8 @@ And the earth, strewn with those bodies, presented a variegated sight.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सतलत्रैः सकेयूरैर्बाहुभिश्चन्दनोक्षितैः ।  
-हस्तिहस्तोपमैश्छिन्नैरूरुभिश्च तरस्विनाम् ॥ ६० ॥  
+सतलत्रैः सकेयूरैर्बाहुभिश् चन्दनोक्षितैः ।  
+हस्ति-हस्तोपमैश्छिन्नैर् ऊरुभिश् च तरस्विनाम् ॥ ६० ॥  
 बद्धचूडामणिवरैः शिरोभिश्च सकुण्डलैः ।  
 पातितैर्ऋषभाक्षाणां बभौ भारत मेदिनी ॥ ६१ ॥
 </details>
@@ -1473,7 +1473,7 @@ And strewn with the arms of strong warriors smeared with sandal paste and decked
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कवचैः शोणितादिग्धैर्विप्रकीर्णैश्च काञ्चनैः ।  
+कवचैः शोणितादिग्धैर् विप्रकीर्णैश् च काञ्चनैः ।  
 रराज सुभृशं भूमिः शान्तार्चिभिरिवानलैः ॥ ६२ ॥
 </details>
 
@@ -1538,8 +1538,8 @@ And the field of battle, overspread with blood, dyed coats of mail and golden or
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुकर्षैः पताकाभिरुपासङ्गैर्ध्वजैरपि ।  
-प्रवीराणां महाशङ्खैर्विप्रकीर्णैश्च पाण्डुरैः ॥ ६५ ॥
+अनुकर्षैः पताकाभिर् उपासङ्गैर् ध्वजैर् अपि ।  
+प्रवीराणां महा-शङ्खैर् विप्रकीर्णैश् च पाण्डुरैः ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1578,7 +1578,7 @@ And the field of battle, overspread with blood, dyed coats of mail and golden or
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दन्तिभिश्चापरैस्तत्र सप्रासैर्गाढवेदनैः ।  
+दन्तिभिश् चापरैस्तत्र सप्रासैर्गाढवेदनैः ।  
 करैः शब्दं विमुञ्चद्भिः शीकरं मुहुर्मुहुः ॥ ६७ ॥
 </details>
 
@@ -1639,7 +1639,7 @@ And with ornaments of diverse kinds fallen off from their places, with bows lyin
 
 घण्टाभिश्च गजेन्द्राणां पतिताभिः समन्ततः ॥ ६९ ॥  
 विपाटितविचित्राभिः कुथाभिरङ्‌कुशैस्तथा ।  
-ग्रैवेयैश्चित्ररूपैश्च रुक्मकक्ष्याभिरेव च ॥ ७० ॥
+ग्रैवेयैश् चित्र-रूपैश् च रुक्मकक्ष्याभिरेव च ॥ ७० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1667,10 +1667,10 @@ And with ornaments of diverse kinds fallen off from their places, with bows lyin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यन्त्रैश्च बहुधाच्छिन्नैस्तोमरैश्चापि काञ्चनैः ।  
-अश्वानां रेणुकपिलै रुक्मच्छन्नैरुरश्छदैः ॥ ७१ ॥  
+यन्त्रैश्च बहुधाच्छिन्नैस् तोमरैश् चापि काञ्चनैः ।  
+अश्वानां रेणुकपिलै रुक्म-च्छन्नैर् उरश्-छदैः ॥ ७१ ॥  
 सादिनां भुजगैश्छिन्नैः पतितैः साङ्गदैस्तथा।  
-प्रासैश्च विमलैस्तीक्ष्णैर्विमलाभिस्तथर्ष्टिभिः ॥ ७२ ॥
+प्रासैश्च विमलैस् तीक्ष्णैर् विमलाभिस् तथर्ष्टिभिः ॥ ७२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1704,10 +1704,10 @@ And there, with other elephants pierced with lances and in great agony, and freq
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उष्णीषैश्च तथा चित्रैर्विप्रविद्धैस्ततस्ततः ।  
+उष्णीषैश्च तथा चित्रैर् विप्रविद्धैस् ततस् ततः ।  
 विचित्रैर्बाणवषैश्च जातरूपपरिष्कृतैः ॥ ७३ ॥  
 अश्वास्तरपरिस्तोमै राङ्कवैर्मृदितैस्तथा ।  
-नरेन्द्रचूडामणिभिर्विचित्रैश्च महाधनैः ॥ ७४ ॥
+नरेन्द्र-चूडा-मणिभिर् विचित्रैश् च महाधनैः ॥ ७४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1741,10 +1741,10 @@ With blankets of diverse hue, and housings of elephants, with beautiful hooks fa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छत्रैस्तथापविद्धैश्च चामरैर्व्यजनैरपि ।  
-पद्मेन्दुद्युतिभिश्चैव वदनैश्चारुकुण्डलैः ॥ ७५ ॥  
-क्लृप्तश्मश्रुभिरत्यर्थं वीराणां समलंकृतैः ।  
-अपविद्धैर्महाराज सुवर्णोज्ज्वलकुण्डलैः ॥ ७६ ॥  
+छत्रैस् तथापविद्धैश् च चामरैर्व्यजनैरपि ।  
+पद्मेन्दु-द्युतिभिश् चैव वदनैश्चारुकुण्डलैः ॥ ७५ ॥  
+क्लृप्तश्मश्रुभिर् अत्यर्थं वीराणां समलंकृतैः ।  
+अपविद्धैर्महाराज सुवर्णोज्ज्वल-कुण्डलैः ॥ ७६ ॥  
 ग्रहनक्षत्रशबला द्यौरिवासीद् वसुन्धरा ।
 </details>
 

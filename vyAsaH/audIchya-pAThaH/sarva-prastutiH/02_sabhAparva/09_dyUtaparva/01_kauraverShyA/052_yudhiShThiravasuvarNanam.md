@@ -108,12 +108,12 @@ Duryodhana said,--'O sinless one, listen to me as I describe that large mass of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृष्णाल्ँललामांश्चमराञ्छुक्लांश्चान्याञ्छशिप्रभान् ।  
+कृष्णाल्ँललामांश्चमराञ्छु-क्लांश्चान्याञ्छशि-प्रभान् ।  
 हिमवत्पुष्पजं चैव स्वादु क्षौद्रं तथा बहु ॥ ५ ॥  
 उत्तरेभ्यः कुरुभ्यश्चाप्यपोढं माल्यमम्बुभिः ।  
 उत्तरादपि कैलासादोषधीः सुमहाबलाः ॥ ६ ॥  
 पर्वतीया बलिं चान्यमाहृत्य प्रणताः स्थिताः।  
-अजातशत्रोर्नृपतेर्द्वारि तिष्ठन्ति वारिताः ॥ ७ ॥
+अजात-शत्रोर् नृपतेर् द्वारि तिष्ठन्ति वारिताः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -191,7 +191,7 @@ I also beheld there numberless chiefs of the Kiratas armed with cruel weapons an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चन्दनागुरुकाष्ठानां भारान् कालीयकस्य च।  
-चर्मरत्नसुवर्णानां गन्धानां चैव राशयः ॥ १० ॥  
+चर्म-रत्न-सुवर्णानां गन्धानां चैव राशयः ॥ १० ॥  
 कैरातकीनामयुतं दासीनां च विशाम्पते।  
 आहृत्य रमणीयार्थान् दूरजान् मृगपक्षिणः ॥ ११ ॥  
 निचितं पर्वतेभ्यश्च हिरण्यं भूरिवर्चसम्।  
@@ -342,7 +342,7 @@ Then the kings of those nations each gave a thousand elephants furnished with tu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईषादन्तान् हेमकक्षान् पद्मवर्णान् कुथावृतान्।  
-शैलाभान् नित्यमत्तांश्चाप्यभितः काम्यकं सरः ॥ २० ॥  
+शैलाभान् नित्य-मत्तांश्चाप्यभितः काम्यकं सरः ॥ २० ॥  
 दत्त्वैकैको दश शतान्‌ कुञ्जरान् कवचावृतान्।  
 क्षमावन्तः कुलीनाश्च द्वारेण प्राविशंस्तदा ॥ २१ ॥
 </details>
@@ -410,7 +410,7 @@ O king, these and many others, coming from various regions, and numberless other
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा चित्ररथो नाम गन्धर्वो वासवानुगः।  
-शतानि चत्वार्यददद्धयानां वातरंहसाम् ॥ २३ ॥
+शतानि चत्वार्य् अददद् धयानां वातरंहसाम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ And Chitraratha, also the king of Gandharvas, the friend of Indra, gave four hun
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तुम्बुरुस्तु प्रमुदितो गन्धर्वो वाजिनां शतम्।  
-आम्रपत्रसवर्णानामददाद्धेममालिनाम् ॥ २४ ॥
+आम्र-पत्र-सवर्णानाम् अददाद्धेममालिनाम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -528,7 +528,7 @@ And Virata, the king of Matsya, gave as tribute two thousand elephants decked in
 
 पांशुराष्ट्राद्‌ वसुदानो राजा षड्विंशतिं गजान्।  
 अश्वानां च सहस्रे द्वे राजन् काञ्चनमालिनाम् ॥ २७ ॥  
-जवसत्त्वोपपन्नानां वयस्थानां नराधिप ।  
+जव-सत्त्वोपपन्नानां वयस्थानां नराधिप ।  
 बलिं च कृत्स्नमादाय पाण्डवेभ्यो न्यवेदयत् ॥ २८ ॥
 </details>
 
@@ -665,7 +665,7 @@ Indeed, Krishna is the soul of Arjuna and Arjuna is the soul of Krishna, and wha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पार्थः कृष्णार्थे प्राणानपि परित्यजेत्।  
-सुरभींश्चन्दनरसान् हेमकुम्भसमास्थितान् ॥ ३३ ॥  
+सुरभींश्चन्दन-रसान् हेमकुम्भसमास्थितान् ॥ ३३ ॥  
 मलयाद् दर्दुराच्चैव चन्दनागुरुसंचयान् ।
 </details>
 
@@ -759,7 +759,7 @@ And the king of the Singhalas gave those best of sea-born gems called the lapis 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संवृता मणिचीरैस्तु श्यामास्ताम्रान्तलोचनाः ॥ ३६ ॥  
+संवृता मणिचीरैस्तु श्यामास्ताम्रान्त-लोचनाः ॥ ३६ ॥  
 ता गृहीत्वा नरास्तत्र द्वारि तिष्ठन्ति वारिताः।  
 प्रीत्यर्थं ब्राह्मणाश्चैव क्षत्रियाश्च विनिर्जिताः ॥ ३७ ॥  
 उपाजह्रुर्विशश्चैव शूद्राः शुश्रूषवस्तथा ।
@@ -801,7 +801,7 @@ And numberless Brahmanas and Kshatriyas who had been vanquished, and Vaisyas and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रीत्या च बहुमानाच्चाप्युपागच्छन् युधिष्ठिरम् ॥ ३८ ॥  
+प्रीत्या च बहु-मानाच्चाप्युपागच्छन् युधिष्ठिरम् ॥ ३८ ॥  
 सर्वे म्लेच्छाः सर्ववर्णा आदिमध्यान्तजास्तथा।
 </details>
 
@@ -1024,7 +1024,7 @@ At one place raw provisions are being measured out; at another they are being co
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुप्रीताः परितुष्टाश्च ते ह्याशंसन्त्यरिक्षयम् ॥ ४६ ॥
+सुप्रीताः परितुष्टाश्च ते ह्याशंसन्त्य् अरिक्षयम् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1049,7 +1049,7 @@ At one place raw provisions are being measured out; at another they are being co
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दशान्यानि सहस्राणि यतीनामूर्ध्वरेतसाम् ।  
-भुञ्जते रुक्मपात्रीभिर्युधिष्ठिरनिवेशने ॥ ४७ ॥
+भुञ्जते रुक्म-पात्रीभिर् युधिष्ठिरनिवेशने ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1099,7 +1099,7 @@ And, O king, Yajnaseni, without having eaten herself, daily seeth whether everyb
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वौ करौ न प्रयच्छेतां कुन्तीपुत्राय भारत।  
-सम्बन्धिकेन पञ्चालाः सख्येनान्धकवृष्णयः ॥ ४९ ॥
+सम्बन्धिकेन पञ्चालाः सख्येनान्धक-वृष्णयः ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

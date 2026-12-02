@@ -186,7 +186,7 @@ And when Jarasandha, O thou of the Kuru race, asked Krishna and Bhima and Dhanan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्ययं जगतः कर्ता यथैनं मूर्ख मन्यसे।  
-कस्मान्न ब्राह्मणं सम्यगात्मानमवगच्छति ॥ ६ ॥
+कस्मान्न ब्राह्मणं सम्यग्-आत्मानम् अवगच्छति ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -393,7 +393,7 @@ And the assembled monarchs beheld on his forehead three lines of wrinkles like t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्पतन्तं तु वेगेन जग्राहैनं मनस्विनम्।  
-भीष्म एव महाबाहुर्महासेनमिवेश्वरः ॥ १३ ॥
+भीष्म एव महा-बाहुर् महासेनमिवेश्वरः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -563,7 +563,7 @@ The powerful king of Chedi, beholding Bhima of terrible prowess in such rage, la
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुञ्चैनं भीष्म पश्यन्तु यावदेनं नराधिपाः।  
-मत्प्रभावविनिर्दग्धं पतङ्गमिव वह्निना ॥ १९ ॥
+मत्-प्रभाव-विनिर्दग्धं पतङ्गमिव वह्निना ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -593,7 +593,7 @@ Let all the monarchs behold him scorched by my prowess like an insect in fire.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततश्चेदिपतेर्वाक्यं श्रुत्वा तत् कुरुसत्तमः।  
+ततश् चेदि-पतेर् वाक्यं श्रुत्वा तत् कुरुसत्तमः।  
 भीमसेनमुवाचेदं भीष्मो मतिमतां वरः ॥ २० ॥
 </details>
 

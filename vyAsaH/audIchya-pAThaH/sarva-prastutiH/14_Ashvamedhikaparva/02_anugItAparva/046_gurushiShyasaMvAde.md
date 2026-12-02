@@ -57,7 +57,7 @@ _ब्रह्माजीने कहा—_ महर्षिगण! इ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुरुणा समनुज्ञातो भुञ्जीतान्नमकुत्सयन् ।  
+गुरुणा समनुज्ञातो भुञ्जीतान्नम् अकुत्सयन् ।  
 हविष्यभैक्ष्यभुक् चापि स्थानासनविहारवान् ॥ ३ ॥
 </details>
 
@@ -204,7 +204,7 @@ Clad in animal skins or barks of trees he should perform his ablutions morning a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संस्कृतः सर्वसंस्कारैस्तथैव ब्रह्मचर्यवान् ।  
+संस्कृतः सर्व-संस्कारैस् तथैव ब्रह्मचर्यवान् ।  
 ग्रामान्निष्क्रम्य चारण्ये मुनिः प्रव्रजितो वसेत् ॥ ९ ॥
 </details>
 
@@ -287,7 +287,7 @@ Restraining speech the while, he should eat after gratifying deities and guests.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवृत्तमुदकं वायुं सर्वं वानेयमाश्रयेत्।  
-प्राश्नीयादानुपूर्व्येण यथादीक्षमतन्द्रितः ॥ १२ ॥
+प्राश्नीयाद् आनुपूर्व्येण यथादीक्षम् अतन्द्रितः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,7 +312,7 @@ Restraining speech the while, he should eat after gratifying deities and guests.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समूलफलभिक्षाभिरर्चेदतिथिमागतम् ।  
+समूल-फलभिक्षाभिर् अर्चेद् अतिथिम् आगतम् ।  
 यद् भक्ष्यं स्यात्‌ ततो दद्याद् भिक्षां नित्यमतन्द्रितः ॥ १३ ॥
 </details>
 
@@ -398,7 +398,7 @@ Performing sacrifices and devoting himself to the study of the scriptures, he sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गृहस्थो ब्रह्मचारी च वानप्रस्थोऽथ वा पुनः।  
-य इच्छेन्मोक्षमास्थातुमुत्तमां वृत्तिमाश्रयेत् ॥ १७ ॥
+य इच्छेन् मोक्षम् आस्थातुम् उत्तमां वृत्तिमाश्रयेत् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -453,7 +453,7 @@ Subsisting upon food obtained without asking and without trouble, and that has c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयाचितमसंक्लृप्तमुपपन्नं यदृच्छया ।  
+अयाचितम् असंक्लृप्तम् उपपन्नं यदृच्छया ।  
 कृत्वा प्राह्णे चरेद् भैक्ष्यं विधूमे भुक्तवज्जने ॥ १९ ॥  
 वृत्ते शरावसम्पाते भैक्ष्यं लिप्सेत मोक्षवित्।
 </details>
@@ -779,7 +779,7 @@ He should eat just enough for livelihood, for the support of life. He should eat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यात्रामात्रं च भुञ्जीत केवलं प्राणयात्रिकम्।  
-धर्मलब्धमथाश्नीयान्न काममनुवर्तयेत् ॥ ३२ ॥
+धर्म-लब्धमथाश्नीयान्न काममनुवर्तयेत् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -803,7 +803,7 @@ He should not appropriate what belongs to others, nor should he take anything wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ग्रासादाच्छादनादन्यन्न गृह्णीयात् कथंचन ।  
+ग्रासाद् आच्छादनादन्यन्न गृह्णीयात् कथंचन ।  
 यावदाहारयेत् तावत् प्रतिगृह्णीत नाधिकम् ॥ ३३ ॥
 </details>
 
@@ -1011,7 +1011,7 @@ He who is trusted by all creatures is regarded as the foremost of those persons 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनागतं च न ध्यायेन्नातीतमनुचिन्तयेत्।  
+अनागतं च न ध्यायेन् नातीतम् अनुचिन्तयेत्।  
 वर्तमानमुपेक्षेत कालाकाङ्क्षी समाहितः ॥ ४२ ॥
 </details>
 
@@ -1062,8 +1062,8 @@ One should not think of the past, nor feel anxious about the future. One should 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाण्युपसंहृत्य कूर्मोऽङ्गानीव सर्वशः ।  
-क्षीणेन्द्रियमनोबुद्धिर्निरीहः सर्वतत्त्ववित् ॥ ४४ ॥
+इन्द्रियाण्य् उपसंहृत्य कूर्मोऽङ्गानीव सर्वशः ।  
+क्षीणेन्द्रिय-मनो-बुद्धिर् निरीहः सर्वतत्त्ववित् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1132,12 +1132,12 @@ Nor should one do anything that is wrong, openly or in secret.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपादपाणिपृष्ठं तदशिरस्कमनूदरम् ।  
+अपादपाणिपृष्ठं तद् अशिरस्कमनूदरम् ।  
 प्रहीणगुणकर्माणं केवलं विमलं स्थिरम् ॥ ४७ ॥  
-अगन्धमरसस्पर्शमरूपाशब्दमेव च ।  
-अनुगम्यमनासक्तममांसमपि चैव यत् ॥ ४८ ॥  
+अगन्धमरस-स्पर्शमरूपाशब्दम् एव च ।  
+अनुगम्यम् अनासक्त-ममांसम् अपि चैव यत् ॥ ४८ ॥  
 निश्चिन्तमव्ययं दिव्यं कूटस्थमपि सर्वदा।  
-सर्वभूतस्थमात्मानं ये पश्यन्ति न ते मृताः ॥ ४९ ॥
+सर्व-भूत-स्थमात्मानं ये पश्यन्ति न ते मृताः ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1179,8 +1179,8 @@ Attached to one's own self and comprehending all topics, one becomes emancipated
 
 न तत्र क्रमते बुद्धिर्नेन्द्रियाणि न देवताः।  
 वेदा यज्ञाश्च लोकाश्च न तपो न व्रतानि च॥५०॥  
-यत्र ज्ञानवतां प्राप्तिरलिङ्गग्रहणा स्मृता।  
-तस्मादलिङ्गधर्मज्ञो धर्मतत्त्वमुपाचरेत् ॥ ५१ ॥
+यत्र ज्ञानवतां प्राप्तिरलिङ्ग-ग्रहणा स्मृता।  
+तस्माद् अलिङ्ग-धर्मज्ञो धर्म-तत्त्वम् उपाचरेत् ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1227,7 +1227,7 @@ Those who perceive the self, which is without hands and feet and back, which is 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैनमवमन्येरन् परे सततमेव हि।  
-यथावृत्तश्चरेच्छान्तः सतां धर्मानकुत्सयन् ॥ ५३ ॥  
+यथा-वृत्तश्चरेच्छान्तः सतां धर्मानकुत्सयन् ॥ ५३ ॥  
 य एवं वृत्तसम्पन्नः स मुनिः श्रेष्ठ उच्यते।
 </details>
 
@@ -1259,8 +1259,8 @@ There the understanding reaches not, nor the senses, nor the deities, nor the Ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणीन्द्रियार्थाश्च महाभूतानि पञ्च च ॥ ५४ ॥  
-मनो बुद्धिरहंकारमव्यक्तं पुरुषं तथा।  
+इन्द्रियाणीन्द्रियार्थाश् च महाभूतानि पञ्च च ॥ ५४ ॥  
+मनो बुद्धिर् अहंकारम् अव्यक्तं पुरुषं तथा।  
 एतत् सर्वं प्रसंख्याय यथावत् तत्त्वनिश्चयात् ॥ ५५ ॥  
 ततः स्वर्गमवाप्नोति विमुक्तः सर्वबन्धनैः।
 </details>

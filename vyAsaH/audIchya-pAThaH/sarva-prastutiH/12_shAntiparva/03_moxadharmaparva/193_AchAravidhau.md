@@ -61,7 +61,7 @@ _युधिष्ठिरने पूछा—_ धर्मज्ञ पि
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुराचारा दुर्विचेष्टा दुष्प्रज्ञाः प्रियसाहसाः।  
-असंतस्त्विति विख्याताः संतश्चाचारलक्षणाः ॥ २ ॥
+असंतस्त्विति विख्याताः संतश् चाचार-लक्षणाः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -111,7 +111,7 @@ _भीष्मजीने कहा—_ राजन्! जो दुरा�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शौचमावश्यकं कृत्वा देवतानां च तर्पणम्।  
-धर्ममाहुर्मनुष्याणामुपस्मृश्य नदीं तरेत् ॥ ४ ॥
+धर्ममाहुर्-मनुष्याणामुपस्मृश्य नदीं तरेत् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -172,7 +172,7 @@ After eating one should wash one's hands and rise.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चार्द्रो भोजनं भुञ्ज्यात् प्राङ्‌मुखो मौनमास्थितः।  
-न निन्द्यादन्नभक्ष्यांश्च स्वाद्वस्वादु च भक्षयेत् ॥ ६ ॥
+न निन्द्याद् अन्न-भक्ष्यांश्च स्वाद्वस्वादु च भक्षयेत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -203,7 +203,7 @@ One should never go to sleep at night with wet feet.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आर्द्रपाणिः समुत्तिष्ठेन्नार्द्रपादः स्वपेन्निशि ।  
+आर्द्रपाणिः समुत्तिष्ठेन्नार्द्र-पादः स्वपेन्निशि ।  
 देवर्षिर्नारदः प्राह एतदाचारलक्षणम् ॥ ७ ॥
 </details>
 
@@ -279,7 +279,7 @@ It is not laid down that one should eat (once more) at any intermediate period. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सायं प्रातर्मनुष्याणामशनं वेदनिर्मितम् ।  
+सायं प्रातर्-मनुष्याणाम् अशनं वेदनिर्मितम् ।  
 नान्तरा भोजनं दृष्टमुपवासी तथा भवेत् ॥ १० ॥
 </details>
 
@@ -476,7 +476,7 @@ One should also avoid the flesh about the vertebral column (of any animal) and t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नेक्षेतादित्यमुद्यन्तं न च नग्नां परस्त्रियम्।  
+नेक्षेतादित्यम् उद्यन्तं न च नग्नां परस्त्रियम्।  
 मैथुनं सततं धर्म्यं गुह्मे चैव समाचरेत् ॥ १७ ॥
 </details>
 
@@ -671,7 +671,7 @@ When giving eatables to another (seated at his dish), one should say, 'Is it suf
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्मश्रुकर्मणि सम्प्राप्ते क्षुते स्नानेऽथ भोजने।  
-व्याधितानां च सर्वेषामायुष्यमभिनन्दनम् ॥ २३ ॥
+व्याधितानां च सर्वेषाम् आयुष्यम् अभिनन्दनम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -960,7 +960,7 @@ If one obtains only the ordinances of the scriptures, what can an associate do?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मो योनिर्मनुष्याणां देवानाममृतं दिवि।  
-प्रेत्यभावे सुखं धर्माच्छश्वत्तैरुपभुज्यते ॥ ३३ ॥
+प्रेत्यभावे सुखं धर्माच् छश्वत्तैर् उपभुज्यते ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

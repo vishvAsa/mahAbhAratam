@@ -118,7 +118,7 @@ O lord of Earth, tell me if any householder has ever succeeded in conquering Mri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 यथा मृत्युर्गृहस्थेन धर्ममाश्रित्य निर्जितः ॥ ४ ॥
 </details>
 
@@ -143,7 +143,7 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनोः प्रजापते राजन्निक्ष्वाकुरभवत् सुतः।  
+मनोः प्रजापते राजन्-निक्ष्वाकुर् अभवत् सुतः।  
 तस्य पुत्रशतं जज्ञे नृपतेः सूर्यवर्चसः ॥ ५ ॥
 </details>
 
@@ -301,7 +301,7 @@ Dyutimat's son was the highly devout and pious king who was famous in all the wo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवीरस्य तु पुत्रोऽभूत् सर्वसंग्रामदुर्जयः ॥ ११ ॥  
+सुवीरस्य तु पुत्रोऽभूत् सर्व-संग्रामदुर्जयः ॥ ११ ॥  
 स दुर्जय इति ख्यातः सर्वशस्त्रभृतां वरः।
 </details>
 
@@ -332,7 +332,7 @@ Suvira too had a son who was invincible in battle, and who was the best of all w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्जयस्येन्द्रवपुषः पुत्रोऽश्विसदृशद्युतिः ॥ १२ ॥  
+दुर्जयस्येन्द्र-वपुषः पुत्रोऽश्विसदृश-द्युतिः ॥ १२ ॥  
 दुर्योधनो नाम महान् राजा राजर्षिसत्तमः।
 </details>
 
@@ -363,7 +363,7 @@ And Durjya too, possessed of a body like that of Indra, had a son who beamed wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्येन्द्रसमवीर्यस्य संग्रामेष्वनिवर्तिनः ॥ १३ ॥  
+तस्येन्द्र-समवीर्यस्य संग्रामेष्व् अनिवर्तिनः ॥ १३ ॥  
 विषये वासवस्तस्य सम्यगेव प्रवर्षति।
 </details>
 
@@ -395,7 +395,7 @@ Indra used to pour rain profusely in the kingdom of this monarch, who never fled
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रत्नैर्धनैश्च पशुभिः सस्यैश्चापि पृथग्विधैः ॥ १४ ॥  
-नगरं विषयश्चास्य प्रतिपूर्णस्तदाभवत् ।
+नगरं विषयश्चास्य प्रतिपूर्णस् तदाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -456,8 +456,8 @@ There was no miser in his kingdom nor any person afflicted with distress or pove
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुदक्षिणो मधुरवागनसूयुर्जितेन्द्रियः ।  
-धर्मात्मा चानृशंसश्च विक्रान्तोऽथाविकत्थनः ॥ १६ ॥
+सुदक्षिणो मधुर-वाग् अनसूयुर् जितेन्द्रियः ।  
+धर्मात्मा चानृशंसश्च विक्रान्तो ऽथाविकत्थनः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -624,7 +624,7 @@ The god Agni himself courted the beautiful princess Sudarsana, and taking the sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दरिद्रश्चासवर्णश्च ममायमिति पार्थिवः ।  
+दरिद्रश्चासवर्णश् च ममायमिति पार्थिवः ।  
 न दित्सति सुतां तस्मै तां विप्राय सुदर्शनाम् ॥ २२ ॥
 </details>
 
@@ -649,7 +649,7 @@ The god Agni himself courted the beautiful princess Sudarsana, and taking the sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽस्य वितते यज्ञे नष्टोऽभूद्धव्यवाहनः।  
+ततोऽस्य वितते यज्ञे नष्टो ऽभूद्धव्यवाहनः।  
 ततः सुदुःखितो राजा वाक्यमाह द्विजांस्तदा ॥ २३ ॥
 </details>
 
@@ -780,7 +780,7 @@ The divine carrier of oblations, resplendent as the autumnal Sun, appeared befor
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो महात्मा तानाह दहनो ब्राह्मणर्षभान्।  
-वरयाम्यात्मनोऽर्थाय दुर्योधनसुतामिति ॥ २८ ॥
+वरयाम्य् आत्मनो ऽर्थाय दुर्योधनसुतामिति ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -880,7 +880,7 @@ At this all those Brahmanas were struck with wonder, and rising on the morrow, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमाह भगवानग्निरेवमस्त्विति पार्थिवम् ।  
+तमाह भगवानग्निर् एवम् अस्त्व् इति पार्थिवम् ।  
 ततः सांनिध्यमद्यापि माहिष्मत्यां विभावसोः ॥ ३२ ॥
 </details>
 
@@ -1048,7 +1048,7 @@ Sudarsana also was, in appearance, as beautiful as the full moon, and even in hi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथौघवान् नाम नृपो नृगस्यासीत् पितामहः।  
-तस्याथौघवती कन्या पुत्रश्चौघरथोऽभवत् ॥ ३८ ॥
+तस्याथौघवती कन्या पुत्रश्चौघरथो ऽभवत् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1097,7 +1097,7 @@ King Oghavat gave his daughter Oghavati, beautiful as a goddess, to the learned 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स गृहस्थाश्रमरतस्तया सह सुदर्शनः।  
+स गृहस्थाश्रमरतस् तया सह सुदर्शनः।  
 कुरुक्षेत्रेऽवसद् राजन्नोघवत्या समन्वितः ॥ ४० ॥
 </details>
 
@@ -1258,7 +1258,7 @@ O beautiful one, this vow is always present in the mind, since for householders,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निष्क्रान्ते मयि कल्याणि तथा संनिहितेऽनघे।  
-नातिथिस्तेऽवमन्तव्यः प्रमाणं यद्यहं तव ॥ ४६ ॥
+नातिथिस् ते ऽवमन्तव्यः प्रमाणं यद्यहं तव ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1357,7 +1357,7 @@ If the duties prescribed for householders be acceptable to thee, do thou, O prin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इध्मार्धं तु गते तस्मिन्नग्निपुत्रे सुदर्शने।  
-अतिथिर्ब्राह्मणः श्रीमांस्तामाहौघवतीं तदा ॥ ४९ ॥
+अतिथिर्ब्राह्मणः श्रीमांस् ताम् आहौघवतीं तदा ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1387,7 +1387,7 @@ Meanwhile, the son of Agni, having collected his firewood, returned to his home.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आतिथ्यं कृतमिच्छामि त्वयाद्य वरवर्णिनि।  
-प्रमाणं यदि धर्मस्ते गृहस्थाश्रमसम्मतः ॥ ५० ॥
+प्रमाणं यदि धर्मस्ते गृहस्थाश्रम-सम्मतः ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1493,7 +1493,7 @@ Sudarsana, addressing her again, exclaimed,--Where can my chaste wife be?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदि प्रमाणं धर्मस्ते गृहस्थाश्रमसम्मतः।  
+यदि प्रमाणं धर्मस्ते गृहस्थाश्रम-सम्मतः।  
 प्रदानेनात्मनो राज्ञि कर्तुमर्हसि मे प्रियम् ॥ ५४ ॥
 </details>
 
@@ -1518,7 +1518,7 @@ Sudarsana, addressing her again, exclaimed,--Where can my chaste wife be?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तया छन्द्यमानोऽन्यैरीप्सितैर्नृपकन्यया ।  
+स तया छन्द्यमानोऽन्यैरीप्सितैर् नृपकन्यया ।  
 नान्यमात्मप्रदानात् स तस्या वव्रे वरं द्विजः ॥ ५५ ॥
 </details>
 
@@ -1574,7 +1574,7 @@ Whither has she gone?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो विहस्य विप्रर्षिः सा चैवाथ विवेश ह।  
-संस्मृत्य भर्तुर्वचनं गृहस्थाश्रमकाङ्क्षिणः ॥ ५७ ॥
+संस्मृत्य भर्तुर्वचनं गृहस्थाश्रम-काङ्क्षिणः ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1629,7 +1629,7 @@ Whither has she gone?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्त्वाश्रममागम्य स पावकसुतस्तदा ।  
+ततस्त्वाश्रमम् आगम्य स पावकसुतस्तदा ।  
 तां व्याजहारौघवतीं क्वासि यातेति चासकृत् ॥ ५९ ॥
 </details>
 
@@ -1741,7 +1741,7 @@ Why does not that simple and truthful lady, devoted to her husband, alas, answer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनया छन्द्यमानोऽहं भार्यया तव सत्तम।  
-तैस्तैरतिथिसत्कारैर्ब्रह्मन्नेषा वृता मया ॥ ६५ ॥
+तैस्तैरतिथि-सत्कारैर् ब्रह्मन्नेषा वृता मया ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1802,7 +1802,7 @@ Thou art at liberty to do whatever thou thinkest to be suitable to this occasion
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कूटमुद्‌गरहस्तस्तु मृत्युस्तं वै समन्वगात्।  
-हीनप्रतिज्ञमत्रैनं वधिष्यामीति चिन्तयन् ॥ ६७ ॥
+हीन-प्रतिज्ञमत्रैनं वधिष्यामीति चिन्तयन् ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1832,7 +1832,7 @@ Mrityu, armed with the iron club, pursued the Rishi at that moment, desirous of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुदर्शनस्तु मनसा कर्मणा चक्षुषा गिरा।  
-त्यक्तेर्ष्यस्त्यक्तमन्युश्च स्मयमानोऽब्रवीदिदम् ॥ ६८ ॥
+त्यक्तेर्ष्यस् त्यक्त-मन्युश् च स्मयमानोऽब्रवीद् इदम् ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1857,7 +1857,7 @@ Sudarsana was struck with wonder, but casting off all jealousy and anger by look
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुरतं तेऽस्तु विप्राग्र्य प्रीतिर्हि परमा मम।  
-गृहस्थस्य हि धर्मोऽग्र्यः सम्प्राप्तातिथिपूजनम् ॥ ६९ ॥
+गृहस्थस्य हि धर्मोऽग्र्यः सम्प्राप्तातिथि-पूजनम् ॥ ६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2038,7 +2038,7 @@ At this, O Bharata, there arose in all directions, in repeated echoes, a voice, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उटजात् तु ततस्तस्मान्निश्चक्राम स वै द्विजः।  
+उटजात् तु ततस् तस्मान् निश्चक्राम स वै द्विजः।  
 वपुषा द्यां च भूमिं च व्याप्य वायुरिवोद्यतः ॥ ७७ ॥
 </details>
 
@@ -2058,7 +2058,7 @@ At this, O Bharata, there arose in all directions, in repeated echoes, a voice, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वरेण विप्रः शैक्षेण त्रील्लोँकाननुनादयन्।  
+स्वरेण विप्रः शैक्षेण त्रील्लोँकान् अनुनादयन्।  
 उवाच चैनं धर्मज्ञं पूर्वमामन्त्र्य नामतः ॥ ७८ ॥
 </details>
 
@@ -2261,7 +2261,7 @@ And thou shalt attain to all the worlds in this thy body, and as truly as the sc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनेन चैव देहेन लोकांस्त्वमभिपत्स्यसे।  
+अनेन चैव देहेन लोकांस् त्वम् अभिपत्स्यसे।  
 निर्जितश्च त्वया मृत्युरैश्वर्यं च तवोत्तमम् ॥ ८६ ॥
 </details>
 
@@ -2281,7 +2281,7 @@ And thou shalt attain to all the worlds in this thy body, and as truly as the sc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चभूतान्यतिक्रान्तः स्ववीर्याच्च मनोजवः ।  
+पञ्च-भूतान्य् अतिक्रान्तः स्ववीर्याच्च मनोजवः ।  
 गृहस्थधर्मेणानेन कामक्रोधौ च ते जितौ ॥ ८७ ॥
 </details>
 
@@ -2499,7 +2499,7 @@ I have now recited to thee, my son, this excellent story as to how Death was con
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् ते कथितं पुत्र मयाऽऽख्यानमनुत्तमम्।  
+एतत् ते कथितं पुत्र मयाऽऽख्यानम् अनुत्तमम्।  
 यथा हि विजितो मृत्युर्गृहस्थेन पुराभवत् ॥ ९४ ॥
 </details>
 
@@ -2530,7 +2530,7 @@ The recital of this excellent story confers glory, fame, and longevity (upon tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धन्यं यशस्यमायुष्यमिदमाख्यानमुत्तमम् ।  
+धन्यं यशस्यम् आयुष्यम् इदम् आख्यानम् उत्तमम् ।  
 बुभूषताभिमन्तव्यं सर्वदुश्चरितापहम् ॥ ९५ ॥
 </details>
 
@@ -2561,7 +2561,7 @@ The man that seeks worldly prosperity should consider it as efficacious in remov
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदं यः कथयेद् विद्वानहन्यहनि भारत।  
-सुदर्शनस्य चरितं पुण्याल्ँलोकानवाप्नुयात् ॥ ९६ ॥
+सुदर्शनस्य चरितं पुण्याल्ँलोकान-वाप्नुयात् ॥ ९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

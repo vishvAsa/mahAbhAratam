@@ -78,7 +78,7 @@ Made up of the essence of speech, the goddess Saraswati will enter into thy body
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 भिक्षोः पञ्चशिखस्येह संवादं जनकस्य च ॥ ३ ॥
 </details>
 
@@ -112,7 +112,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैदेहो जनको राजा महर्षिं वेदवित्तमम्।  
-पर्यपृच्छत् पञ्चशिखं छिन्नधर्मार्थसंशयम् ॥ ४ ॥
+पर्यपृच्छत् पञ्चशिखं छिन्न-धर्मार्थ-संशयम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -146,7 +146,7 @@ I now turn to the question, which, O Gandharva, thou askest, viz., What is Unive
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केन वृत्तेन भगवन्नतिक्रामेज्जरान्तकौ ।  
+केन वृत्तेन भगवन्न् अतिक्रामेज् जरान्तकौ ।  
 तपसा वाथ बुद्ध्या वा कर्मणा वा श्रुतेन वा॥५॥
 </details>
 
@@ -173,7 +173,7 @@ The Immobile is Purusha, for without himself undergoing modifications he assists
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तः स वैदेहं प्रत्युवाचापरोक्षवित्।  
+एवमुक्तः स वैदेहं प्रत्युवाचापरोक्ष-वित्।  
 निवृत्तिर्न तयोरस्ति नानिवृत्तिः कथञ्चन ॥ ६ ॥
 </details>
 
@@ -424,7 +424,7 @@ From the mouth of Brahma sprung the Brahmanas; from his arms, sprung the Kshatri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रष्टा स्वर्गस्य कोऽन्योऽस्ति तथैव नरकस्य च।  
-आगमांस्त्वनतिक्रम्य दद्याच्चैव यजेत च ॥ १५ ॥
+आगमांस् त्व् अनतिक्रम्य दद्याच्चैव यजेत च ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

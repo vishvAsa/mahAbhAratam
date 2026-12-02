@@ -79,7 +79,7 @@ O blessed one, O faultless one, approaching him, cautiously and with suit words,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र मे महती शङ्का भवेदेष नलो नृपः।  
-यथा च मनसस्तुष्टिर्हृदयस्य च निर्वृतिः ॥ ३ ॥
+यथा च मनसस्तुष्टिर् हृदयस्य च निर्वृतिः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ Having regard to the feeling of satisfaction my mind experienceth, and the delig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रूयाश्चैनं कथान्ते त्वं पर्णादवचनं यथा।  
-प्रतिवाक्यं च सुश्रोणि बुद्ध्येथास्त्वमनिन्दिते ॥ ४ ॥
+प्रतिवाक्यं च सुश्रोणि बुद्ध्येथास् त्वम् अनिन्दिते ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -257,7 +257,7 @@ _बाहुक बोला—_ महात्मा कोसलराजन
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वैतत् प्रस्थितो राजा शतयोजनयायिभिः।  
-हयैर्वातजवैर्मुख्यैरहमस्य च सारथिः ॥ ९ ॥
+हयैर् वात-जवैर् मुख्यैर् अहम् अस्य च सारथिः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -583,7 +583,7 @@ O illustrious one, do thou speak the words agreeable to her for the blameless on
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यास्तत् प्रियमाख्यानं प्रवदस्व महामते।  
-तदेव वाक्यं वैदर्भी श्रोतुमिच्छत्यनिन्दिता ॥ २१ ॥
+तदेव वाक्यं वैदर्भी श्रोतुमिच्छत्य-निन्दिता ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -709,7 +709,7 @@ _बाहुक बोला—_ उत्तम कुलकी स्त्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रहिता भर्तृभिश्चापि न क्रुध्यन्ति कदाचन।  
-प्राणांश्चारित्रकवचान् धारयन्ति वरस्त्रियः ॥ २६ ॥
+प्राणांश् चारित्रक-वचान् धारयन्ति वरस्त्रियः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -23,7 +23,7 @@ title_full = "025 चातुर्होम यज्ञका वर्णन
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 चातुर्होत्रविधानस्य विधानमिह यादृशम् ॥ १ ॥
 </details>
 
@@ -245,7 +245,7 @@ The nose, the tongue, the eye, the skin, the ear numbering the fifth, the mind, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अदन्नन्नान्यथोऽविद्वान् ममत्वेनोपपद्यते ।  
+अदन्न् अन्नान्य् अथोऽविद्वान् ममत्वेनोपपद्यते ।  
 आत्मार्थे पाचयन्नन्नं ममत्वेनोपहन्यते ॥ ९ ॥
 </details>
 
@@ -335,7 +335,7 @@ The man of learning, however, being possessed of puissance, destroys his food fo
 श्रोत्रेण श्रूयते यच्च चक्षुषा यच्च दृश्यते ॥ १२ ॥  
 स्पर्शेन स्पृश्यते यच्च घ्राणेन घ्रायते च यत्।  
 मनःषष्ठानि संयम्य हवींष्येतानि सर्वशः ॥ १३ ॥  
-गुणवत्पावको मह्यं दीव्यतेऽन्तःशरीरगः ।
+गुणवत्पावको मह्यं दीव्यते ऽन्तःशरीरगः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -375,8 +375,8 @@ The minutest transgression does not arise in him from the food he takes.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योगयज्ञः प्रवृत्तो मे ज्ञानवह्निप्रदोद्भवः।  
-प्राणस्तोत्रोऽपानशस्त्रः सर्वत्यागसुदक्षिणः ॥ १४ ॥
+योगयज्ञः प्रवृत्तो मे ज्ञान-वह्नि-प्रदोद्भवः।  
+प्राणस् तोत्रो ऽपानशस्त्रः सर्व-त्याग-सुदक्षिणः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -413,7 +413,7 @@ Whatever is thought of by the mind, whatever is uttered by speech, whatever is h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्तानुमन्ता ब्रह्मात्मा होताध्वर्युः कृतस्तुतिः।  
-ऋतं प्रशास्ता तच्छस्त्रमपवर्गोऽस्य दक्षिणा ॥ १५ ॥
+ऋतं प्रशास्ता तच्छस्त्रमपवर्गो ऽस्य दक्षिणा ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

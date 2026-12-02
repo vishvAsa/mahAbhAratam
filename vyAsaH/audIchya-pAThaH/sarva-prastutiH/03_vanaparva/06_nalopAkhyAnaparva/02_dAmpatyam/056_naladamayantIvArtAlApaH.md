@@ -504,7 +504,7 @@ Then Damayanti of luminous smiles slowly spake unto king Nala, in words choked w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वं चैव हि नरश्रेष्ठ देवाश्चेन्द्रपुरोगमाः।  
+त्वं चैव हि नरश्रेष्ठ देवाश्चेन्द्र-पुरो-गमाः।  
 आयान्तु सहिताः सर्वे मम यत्र स्वयंवरः ॥ २० ॥
 </details>
 
@@ -579,7 +579,7 @@ Thus addressed, O monarch, by the daughter of Vidarbha, king Nala returned to wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमपश्यंस्तथाऽऽयान्तं लोकपाला महेश्वराः ।  
+तम् अपश्यंस्तथाऽऽयान्तं लोकपाला महेश्वराः ।  
 दृष्ट्वा चैनं ततोऽपृच्छन् वृत्तान्तं सर्वमेव तम् ॥ २३ ॥
 </details>
 
@@ -691,7 +691,7 @@ And as I entered, no one perceived me, by virtue of your power, except the princ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सख्यश्चास्या मया दृष्टास्ताभिश्चाप्युपलक्षितः ।  
+सख्यश्चास्या मया दृष्टास् ताभिश् चाप्युपलक्षितः ।  
 विस्मिताश्चाभवन् सर्वा दृष्ट्वा मां विबुधेश्वराः ॥ २७ ॥
 </details>
 
@@ -782,7 +782,7 @@ And the maiden said, 'Let the gods, O tiger among men, come with thee to the Swa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतावदेव विबुधा यथावृत्तमुपाहृतम् ।  
-मयाऽशेषे प्रमाणं तु भवन्तस्त्रिदशेश्वराः ॥ ३१ ॥
+मयाऽशेषे प्रमाणं तु भवन्तस् त्रि-दशेश्वराः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

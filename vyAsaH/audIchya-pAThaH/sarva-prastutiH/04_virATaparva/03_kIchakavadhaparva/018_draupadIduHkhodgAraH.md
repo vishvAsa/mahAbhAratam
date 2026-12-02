@@ -44,7 +44,7 @@ _वैशम्पायनजी कहते हैं_ —जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथाब्रवीद् भीमपराक्रमो बली  
-वृकोदरः पाण्डवमुख्यसम्मतः ।  
+वृकोदरः पाण्डव-मुख्य-सम्मतः ।  
 प्रब्रूहि किं ते करवाणि सुन्दरि
 </details>
 
@@ -262,7 +262,7 @@ Who else, save myself, could bear such second insult as the wicked Saindhava off
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (पद्भ्यां पर्यचरं चाहं देशान् विषमसंस्थितान्।  
-दुर्गाञ्छ्‌वापदसंकीर्णांस्त्वयि जीवति पाण्डव ॥
+दुर्गाञ्छ्‌वापद-संकीर्णांस्त्वयि जीवति पाण्डव ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -589,9 +589,9 @@ But now deprived of prosperity by the rivalry of dice, he sits dumb like a fool,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि निष्कसहस्रेण यच्चान्यत् सारवद् धनम्।  
-सायम्प्रातरदेविष्यदपि संवत्सरान् बहून् ॥ १२ ॥  
+सायम्प्रातर-देविष्यदपि संवत्सरान् बहून् ॥ १२ ॥  
 रुक्मं हिरण्यं वासांसि यानं युग्यमजाविकम्।  
-अश्वाश्वतरसङ्घांश्च न जातु क्षयमावहेत् ॥ १३ ॥
+अश्वाश्वतर-सङ्घांश् च न जातु क्षयमावहेत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -678,7 +678,7 @@ Alas, he who, while sojourning, was followed by ten thousand elephants adorned w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथाः शतसहस्राणि नृपाणाममितौजसाम् ।  
-उपासन्त महाराजमिन्द्रप्रस्थे युधिष्ठिरम् ॥ १६ ॥  
+उपासन्त महा-राजम् इन्द्र-प्रस्थे युधिष्ठिरम् ॥ १६ ॥  
 शतं दासीसहस्राणां यस्य नित्यं महानसे।  
 पात्रीहस्तं दिवारात्रमतिथीन् भोजयन्त्युत ॥ १७ ॥  
 एष निष्कसहस्राणि प्रदाय ददतां वरः।  
@@ -730,7 +730,7 @@ That Yudhishthira who at Indraprastha was adored by kings of incomparable prowes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एनं हि स्वरसम्पन्ना बहवः सूतमागधा।  
-सायम्प्रातरुपातिष्ठन् सुमृष्टमणिकुण्डलाः ॥ १९ ॥
+सायम्प्रातर् उपातिष्ठन् सुमृष्टमणिकुण्डलाः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -761,7 +761,7 @@ That Yudhishthira who at Indraprastha was adored by kings of incomparable prowes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहस्रमृषयो यस्य नित्यमासन् सभासदः।  
-तपःश्रुतोपसम्पन्नाः सर्वकामैरुपस्थिताः ॥ २० ॥
+तपः-श्रुतोपसम्पन्नाः सर्वकामैरुपस्थिताः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -943,7 +943,7 @@ Alas, that Yudhishthira becoming a dependant and a servant of Matsya, a caster o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रप्रस्थे निवसतः समये यस्य पार्थिवाः।  
-आसन् बलिभृतः सर्वे सोऽद्यान्यैर्भृतिमिच्छति ॥ २६ ॥
+आसन् बलिभृतः सर्वे सोऽद्यान्यैर्भृतिम् इच्छति ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1084,7 +1084,7 @@ Alas, beholding Yudhishthira a courtier sitting beside another and breathing adu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतदर्हं महाप्राज्ञं जीवितार्थेऽभिसंस्थितम् ।  
+अतदर्हं महाप्राज्ञं जीवितार्थे ऽभिसंस्थितम् ।  
 दृष्ट्वा कस्य न दुःखं स्याद् धर्मात्मानं युधिष्ठिरम् ॥ ३१ ॥
 </details>
 

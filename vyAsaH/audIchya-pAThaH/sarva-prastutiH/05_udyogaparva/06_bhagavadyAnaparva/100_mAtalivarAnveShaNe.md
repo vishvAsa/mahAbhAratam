@@ -362,7 +362,7 @@ Of spacious proportions and great architectural beauty, it is impossible to say 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जलदाभांस्तथा शैलांस्तोयप्रस्रवणानि च ।  
+जलदाभांस्तथा शैलांस् तोय-प्रस्रवणानि च ।  
 कामपुष्पफलांश्चापि पादपान् कामचारिणः ॥ १५ ॥
 </details>
 
@@ -413,7 +413,7 @@ Indeed, they are exceedingly beautiful in consequence of their decorations. Beho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मातलिस्त्वब्रवीदेनं भाषमाणं तथाविधम् ।  
+मातलिस् त्व् अब्रवीद् एनं भाषमाणं तथाविधम् ।  
 देवर्षे नैव मे कार्यं विप्रियं त्रिदिवौकसाम् ॥ १७ ॥
 </details>
 

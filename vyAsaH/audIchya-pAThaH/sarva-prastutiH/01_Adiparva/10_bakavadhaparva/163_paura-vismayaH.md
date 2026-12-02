@@ -164,7 +164,7 @@ Bhima, that foremost of smiters, seeing them so terrified and deprived of reason
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा भीमबलोद्भूतं बकं विनिहतं तदा।  
-ज्ञातयोऽस्य भयोद्विग्नाः प्रतिजग्मुस्ततस्ततः ॥ ८ ॥
+ज्ञातयोऽस्य भयोद्विग्नाः प्रतिजग्मुस् ततस् ततः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -267,9 +267,9 @@ Those Rakshasas hearing this speech of Bhima, said, 'So be it,' and gave, O king
 
 एकचक्रां ततो गत्वा प्रवृत्तिं प्रददुः पुरे।  
 ततः सहस्रशो राजन् नरा नगरवासिनः ॥ १२ ॥  
-तत्राजग्मुर्बकं द्रष्टुं सस्त्रीवृद्धकुमारकाः ।  
+तत्राजग्मुर्बकं द्रष्टुं सस् त्री-वृद्ध-कुमारकाः ।  
 ततस्ते विस्मिताः सर्वे कर्म दृष्ट्वातिमानुषम्।  
-दैवतान्यर्चयांचक्रुः सर्व एव विशाम्पते ॥ १३ ॥
+दैवतान्य्-अर्चयांचक्रुः सर्व एव विशाम्पते ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -452,7 +452,7 @@ Saying this he conveyed the food towards the forest of Vaka. This deed, so benef
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते ब्राह्मणाः सर्वे क्षत्रियाश्च सुविस्मिताः।  
-वैश्याः शूद्राश्च मुदिताश्चक्रुर्ब्रह्ममहं तदा ॥ २० ॥
+वैश्याः शूद्राश्च मुदिताश् चक्रुर् ब्रह्ममहं तदा ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

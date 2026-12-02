@@ -86,7 +86,7 @@ This battle between the Kurus and the Pandavas, resembling that (of old) between
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि मे तृप्तिरस्तीह शृण्वतो युद्धमुत्तमम्।  
-तस्मादार्तायनेर्युद्धं सौभद्रस्य च शंस मे ॥ ३ ॥
+तस्माद् आर्तायनेर् युद्धं सौभद्रस्य च शंस मे ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -140,7 +140,7 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दीप्तमिव कालाग्निं दण्डहस्तमिवान्तकम्।  
+तं दीप्तमिव कालाग्निं दण्ड-हस्तम् इवान्तकम्।  
 जवेनाभ्यपतद् भीमः प्रगृह्य महतीं गदाम् ॥ ५ ॥
 </details>
 
@@ -165,8 +165,8 @@ Bhima, however, with much ado, persuaded him to stand aside.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौभद्रोऽप्यशनिप्रख्यां प्रगृह्य महतीं गदाम्।  
-एह्येहीत्यब्रवीच्छल्यं यत्नाद् भीमेन वारितः ॥ ६ ॥
+सौभद्रोऽप्य् अशनि-प्रख्यां प्रगृह्य महतीं गदाम्।  
+एह्येहीत्य् अब्रवीच् छल्यं यत्नाद् भीमेन वारितः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ Then was heard there the loud blare of trumpets and conchs by thousands and leon
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पश्यतां शतशो ह्यासीदन्योन्यमभिधावताम् ।  
+पश्यतां शतशो ह्यासीद् अन्योन्यम् अभिधावताम् ।  
 पाण्डवानां कुरूणां च साधु साध्विति निःस्वनः ॥ १० ॥
 </details>
 
@@ -389,7 +389,7 @@ Both of them roared like bulls, and both coursed in circles.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ वृषाविव नर्दन्तौ मण्डलानि विचेरतुः।  
-आवर्तितगदाशृङ्गावुभौ शल्यवृकोदरौ ॥ १५ ॥
+आवर्तित-गदाशृङ्गावुभौ शल्यवृकोदरौ ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -675,8 +675,8 @@ Struck by the ruler of Madras with his mace on both the left and the right side,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा भीमगदावेगैस्ताड्यमानो महाबलः ।  
-धैर्यान्मद्राधिपस्तस्थौ वज्रैर्गिरिरिवाहतः ॥ २६ ॥
+तथा भीमगदावेगैस् ताड्यमानो महाबलः ।  
+धैर्यान् मद्राधिपस्तस्थौ वज्रैर्गिरिरिवाहतः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -721,7 +721,7 @@ Similarly, the mighty ruler of Madras, struck by Bhima with his mace, patiently 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथाप्लुत्य पदान्यष्टौ संनिपत्य गजाविव।  
-सहसा लोहदण्डाभ्यामन्योन्यमभिजघ्नतुः ॥ २८ ॥
+सहसा लोहद्-अण्डाभ्याम् अन्योन्यम् अभिजघ्नतुः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -746,7 +746,7 @@ Quickly nearing each other, then by eight steps and falling upon each other like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ परस्परवेगाच्च गदाभ्यां च भृशाहतौ।  
-युगपत् पेततुर्वीरौ क्षिताविन्द्रध्वजाविव ॥ २९ ॥
+युगपत् पेततुर्वीरौ क्षिताविन्द्र-ध्वजाव् इव ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -796,7 +796,7 @@ Then the mighty car-warrior Kritavarman quickly approached Salya who, deprived o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा चैनं महाराज गदयाभिनिपीडितम्।  
-विचेष्टन्तं यथा नागं मूर्च्छयाभिपरिप्लुतम् ॥ ३१ ॥
+विचेष्टन्तं यथा नागं मूर्च्छया-भिपरिप्लुतम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -843,7 +843,7 @@ Ground then by the Pandavas desirous of victory, those warriors of thy army, str
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षीबवद् विह्वलो वीरो निमेषात् पुनरुत्थितः।  
-भीमोऽपि सुमहाबाहुर्गदापाणिरदृश्यत ॥ ३३ ॥
+भीमोऽपि सुमहा-बाहुर् गदा पाणिर् अदृश्यत ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -873,7 +873,7 @@ And they uttered loud leonine roars, and blew their conchs, elated with joy.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो मद्राधिपं दृष्ट्वा तव पुत्राः पराङ्‌मुखम्।  
-सनागपत्त्यश्वरथाः समकम्पन्त मारिष ॥ ३४ ॥
+सनागपत्त्य्-अश्वरथाः समकम्पन्त मारिष ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -892,7 +892,7 @@ And they uttered loud leonine roars, and blew their conchs, elated with joy.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते पाण्डवैरर्द्यमानास्तावका जितकाशिभिः ।  
+ते पाण्ड-वैरर्द्यमानास् तावका जितकाशिभिः ।  
 भीता दिशोऽन्वपद्यन्त वातनुन्ना घना इव ॥ ३५ ॥
 </details>
 
@@ -938,7 +938,7 @@ And they beat their drums, large and small, and cymbals and other instruments.'"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिंहनादान् भृशं चक्रुः शङ्खान्‌ दध्मुश्च हर्षिताः।  
-भेरीश्च वादयामासुर्मृदङ्गांश्चानकैः सह ॥ ३७ ॥
+भेरीश्च वादयामासुर् मृद्-अङ्गांश् चानकैः सह ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

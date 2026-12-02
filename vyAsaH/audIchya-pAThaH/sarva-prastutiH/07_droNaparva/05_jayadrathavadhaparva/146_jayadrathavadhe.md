@@ -24,11 +24,11 @@ title_full = "146 अर्जुनका अद्\u200cभुत पराक
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा निनादं धनुषश्च तस्य  
-विस्पष्टमुत्क्रुष्टमिवान्तकस्य ।  
+विस्पष्टम् उत्क्रुष्टमिवान्तकस्य ।  
 शक्राशनिस्फोटसमं सुघोरं  
 विकृष्यमाणस्य धनंजयेन ॥ १ ॥  
 त्रासोद्विग्नं तथोद्भ्रान्तं त्वदीयं तद् बलं नृप।  
-युगान्तवातसंक्षुब्धं चलद्वीचितरङ्गितम् ॥ २ ॥  
+युगान्त-वात-संक्षुब्धं चलद्वीचितरङ्गितम् ॥ २ ॥  
 प्रलीनमीनमकरं सागराम्भ इवाभवत् ।
 </details>
 
@@ -127,7 +127,7 @@ Then Dhananjaya, the son of Pritha, careered in battle in such a way that he was
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः क्रुद्धो महाबाहुरैन्द्रमस्त्रं दुरासदम् ॥ ५ ॥  
+ततः क्रुद्धो महा-बाहुरैन्द्रमस्त्रं दुरासदम् ॥ ५ ॥  
 प्रादुश्चक्रे महाराज त्रासयन् सर्वभारतान्।
 </details>
 
@@ -158,7 +158,7 @@ Indeed, so light-handed was the son of Pandu that we could not mark when he took
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शराः प्रादुरासन् दिव्यास्त्रप्रतिमन्त्रिताः ॥ ६ ॥  
+ततः शराः प्रादुरासन् दिव्यास्त्र-प्रतिमन्त्रिताः ॥ ६ ॥  
 प्रदीप्ताश्च शिखिमुखाः शतशोऽथ सहस्रशः।
 </details>
 
@@ -189,8 +189,8 @@ Hundreds and thousands of blazing shafts of fiery mouths, inspired by mantras wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आकर्णपूर्णनिर्मुक्तैरग्न्यर्कांशुनिभैः शरैः ॥ ७ ॥  
-नभोऽभवत् तद् दुष्प्रेक्ष्यमुल्काभिरिव संवृतम्।
+आकर्ण-पूर्ण-निर्मुक्तैर् अग्न्य्-अर्कांशु-निभैः शरैः ॥ ७ ॥  
+नभोऽभवत् तद् दुष्प्रेक्ष्यम् उल्काभिर् इव संवृतम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -222,7 +222,7 @@ With those shafts resembling fire or the rays of the sun, coursing with fierce i
 
 ततः शस्त्रान्धकारं तत् कौरवैः समुदीरितम् ॥ ८ ॥  
 अशक्यं मनसाप्यन्यैः पाण्डवः सम्भ्रमन्निव।  
-नाशयामास विक्रम्य शरैर्दिव्यास्त्रमन्त्रितैः ॥ ९ ॥  
+नाशयामास विक्रम्य शरैर् दिव्यास्त्र-मन्त्रितैः ॥ ९ ॥  
 नैशं तमोंऽशुभिः क्षिप्रं दिनादाविव भास्करः।
 </details>
 
@@ -458,7 +458,7 @@ The arms, with spears, of elephant-riders; those, with lances, of horsemen; thos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रदीप्तोग्रशरार्चिष्मान् बभौ तत्र धनंजयः।  
+प्रदीप्तो ग्र-शरार्चिष्मान् बभौ तत्र धनंजयः।  
 सविस्फुलिङ्गाग्रशिखो ज्वलन्निव हुताशनः ॥ १८ ॥
 </details>
 
@@ -518,8 +518,8 @@ Portions of the field, strewn with the trunks of elephants cut off with razor-he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दीप्तोग्रसम्भृतशरः किरीटी विरराज ह।  
-वर्षास्विवोदीर्णजलः सेन्द्रधन्वाम्बुदो महान् ॥ २२ ॥
+दीप्तो ग्र-सम्भृत-शरः किरीटी विरराज ह।  
+वर्षास्विवोदीर्ण-जलः सेन्द्रधन्वाम्बुदो महान् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -539,7 +539,7 @@ Portions of the field, strewn with the trunks of elephants cut off with razor-he
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महास्त्रसम्प्लवे तस्मिन् जिष्णुना सम्प्रवर्तिते।  
-सुदुस्तरे महाघोरे ममज्जुर्योधपुङ्गवाः ॥ २३ ॥
+सुदुस्तरे महाघोरे ममज्जुर् योध-पुङ्गवाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -565,10 +565,10 @@ Umbrellas and bows formed the waves.
 
 उत्कृत्तवदनैर्देहैः शरीरैः कृत्तबाहुभिः ।  
 भुजैश्च पाणिनिर्मुक्तैः पाणिभिर्व्यङ्‌गुलीकृतैः ॥ २४ ॥  
-कृत्ताग्रहस्तैः करिभिः कृत्तदन्तैर्मदोत्कटैः ।  
+कृत्ताग्रहस्तैः करिभिः कृत्तद्-अन्तैर् मदोत्कटैः ।  
 हयैश्च विधुरग्रीवै रथैश्च शकलीकृतैः ॥ २५ ॥  
 निकृत्तान्त्रैः कृत्तपादैस्तथान्यैः कृत्तसंधिभिः ।  
-निश्चेष्टैर्विस्फुरद्भिश्च शतशोऽथ सहस्रशः ॥ २६ ॥  
+निश्चेष्टैर्विस्फुरद्भिश् च शतशोऽथ सहस्रशः ॥ २६ ॥  
 मृत्योराघातललितं तत्पार्थायोधनं महत् ।  
 अपश्याम महीपाल भीरूणां भयवर्धनम् ॥ २७ ॥  
 आक्रीडमिव रुद्रस्य पुराभ्यर्दयतः पशून्।
@@ -641,7 +641,7 @@ And it abounded with bodies of huge elephants deprived of life, and it teemed wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विचित्रोष्णीषमुकुटैः केयूराङ्गदकुण्डलैः ॥ २९ ॥  
-स्वर्णचित्रतनुत्रैश्च भाण्डैश्च गजवाजिनाम् ।  
+स्वर्ण-चित्र-तनुत्रैश् च भाण्डैश्च गजवाजिनाम् ।  
 किरीटशतसंकीर्णा तत्र तत्र समाचिता ॥ ३० ॥  
 विरराज भृशं चित्रा मही नववधूरिव।
 </details>
@@ -677,18 +677,18 @@ And the carcases of countless steeds formed its banks.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मज्जामेदःकर्दमिनीं शोणितौघतरङ्गिणीम् ॥ ३१ ॥  
+मज्जामेदः-कर्दमिनीं शोणितौघतरङ्गिणीम् ॥ ३१ ॥  
 मर्मास्थिभिरगाधां च केशशैवलशाद्वलाम् ।  
-शिरोबाहूपलतटां रुग्णक्रोडास्थिसंकटाम् ॥ ३२ ॥  
+शिरोबाहूपलतटां रुग्ण-क्रोडास्थि-संकटाम् ॥ ३२ ॥  
 चित्रध्वजपताकाढ्‌यां छत्रचापोर्मिमालिनीम् ।  
 विगतासुमहाकायां गजदेहाभिसंकुलाम् ॥ ३३ ॥  
 रथोडुपशताकीर्णां हयसंघातरोधसम् ।  
-रथचक्रयुगेषाक्षकूबरैरतिदुर्गमाम् ॥ ३४ ॥  
-प्रासासिशक्तिपरशुविशिखाहिदुरासदाम् ।  
+रथ-चक्रयुगेषाक्षकूबरैर् अतिदुर्गमाम् ॥ ३४ ॥  
+प्रासासि-शक्ति-परशुविशिखाहिदुर्-आसदाम् ।  
 बलकङ्कमहानक्रां गोमायुमकरोत्कटाम् ॥ ३५ ॥  
-गृध्रोदग्रमहाग्राहां शिवाविरुतभैरवाम् ।  
-नृत्यत्प्रेतपिशाचाद्यैर्भूताकीर्णां सहस्रशः ॥ ३६ ॥  
-गतासुयोधनिश्चेष्टशरीरशतवाहिनीम् ।  
+गृध्रोदग्र-महा-ग्राहां शिवाविरुतभैरवाम् ।  
+नृत्यत् प्रेत-पिशाचाद्यैर् भूताकीर्णां सहस्रशः ॥ ३६ ॥  
+गतासु-योध-निश्चेष्ट-शरीर-शत-वाहिनीम् ।  
 महाप्रतिभयां रौद्रां घोरां वैतरणीमिव ॥ ३७ ॥  
 नदीं प्रवर्तयामास भीरूणां भयवर्धिनीम्।
 </details>
@@ -746,7 +746,7 @@ And jackals, forming its Makaras, made in terrible. And fierce vultures formed i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं दृष्ट्वा तस्य विक्रान्तमन्तकस्येव रूपिणः ॥ ३८ ॥  
+तं दृष्ट्वा तस्य विक्रान्तम् अन्तकस्येव रूपिणः ॥ ३८ ॥  
 अभूतपूर्वं कुरुषु भयमागाद् रणाजिरे।
 </details>
 
@@ -772,8 +772,8 @@ And jackals, forming its Makaras, made in terrible. And fierce vultures formed i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत आदाय वीराणामस्त्रैरस्त्राणि पाण्डवः ॥ ३९ ॥  
-आत्मानं रौद्रमाचष्ट रौद्रकर्मण्यधिष्ठितः ।
+तत आदाय वीराणाम् अस्त्रैर् अस्त्राणि पाण्डवः ॥ ३९ ॥  
+आत्मानं रौद्रमाचष्ट रौद्र-कर्मण्य् अधिष्ठितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -803,7 +803,7 @@ And on it floated countless bodies of warriors destitute of life.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो रथवरान् राजन्नत्यतिक्रामदर्जुनः ॥ ४० ॥  
+ततो रथवरान् राजन्नत्यतिक्राम-दर्जुनः ॥ ४० ॥  
 मध्यंदिनगतं सूर्यं प्रतपन्तमिवाम्बरे ।  
 न शेकुः सर्वभूतानि पाण्डवं प्रतिवीक्षितुम् ॥ ४१ ॥
 </details>
@@ -839,7 +839,7 @@ Beholding that prowess of Arjuna whose visage then resembled that of the Destroy
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रसृतांस्तस्य गाण्डीवाच्छरव्रातान् महात्मनः ।  
-संग्रामे सम्प्रपश्यामो हंसपङ्क्तिमिवाम्बरे ॥ ४२ ॥
+संग्रामे सम्प्रपश्यामो हंस-पङ्क्तिमिवाम्बरे ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -858,7 +858,7 @@ Beholding that prowess of Arjuna whose visage then resembled that of the Destroy
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विनिवार्य स वीराणामस्त्रैरस्त्राणि सर्वतः।  
+विनिवार्य स वीराणाम् अस्त्रैर् अस्त्राणि सर्वतः।  
 दर्शयन् रौद्रमात्मानमुग्रे कर्मणि धिष्ठितः ॥ ४३ ॥
 </details>
 
@@ -884,7 +884,7 @@ The son of Pandu, then, baffling with his weapons those of the hostile heroes, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तान् रथवरान् राजन्नत्याक्रामत् तदार्जुनः।  
-मोहयन्निव नाराचैर्जयद्रथवधेप्सया ।  
+मोहयन्निव नाराचैर् जयद् रथवधेप्सया ।  
 विसृजन् दिक्षु सर्वासु शरानसितसारथिः ॥ ४४ ॥  
 सरथो व्यचरत् तूर्णं प्रेक्षणीयो धनंजयः।
 </details>
@@ -920,7 +920,7 @@ Then Arjuna transgressed all those foremost of car-warriors, like the midday sun
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भ्रमन्त इव शूरस्य शरव्राता महात्मनः ॥ ४५ ॥  
-अदृश्यन्तान्तरिक्षस्थाः शतशोऽथ सहस्रशः ।
+अदृश्यन् तान्तरिक्षस्थाः शतशोऽथ सहस्रशः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1063,7 +1063,7 @@ Then, O king, filling all the points of the compass with his shafts and afflicti
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कबन्धसंकुलं चक्रे तव सैन्यं महारथः।  
-अर्जुनो जयतां श्रेष्ठः शरैरग्न्यंशुसंनिभैः ॥ ५१ ॥
+अर्जुनो जयतां श्रेष्ठः शरैरग्न्य्-अंशु-संनिभैः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1158,7 +1158,7 @@ And the son of Kunti mildly struck Kripa with nine arrows, and he struck Salya w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सैन्धवस्तु तथा विद्धः शरैर्गाण्डीवधन्वना।  
-न चक्षमे सुसंक्रुद्धस्तोत्रार्दित इव द्विपः ॥ ५५ ॥
+न चक्षमे सुसंक्रुद्ध-स्तोत्रार्दित इव द्विपः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1184,8 +1184,8 @@ The ruler of the Sindhus, however, thus pierced by the wielder of Gandiva with h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वराहध्वजस्तूर्णं गार्धपत्रानजिह्मगान् ।  
-क्रुद्धाशीविषसंकाशान् कर्मारपरिमार्जितान् ॥ ५६ ॥  
+स वराहध्वजस्तूर्णं गार्ध-पत्रान-जिह्मगान् ।  
+क्रुद्धाशी-विष-संकाशान् कर्मारपरिमार्जितान् ॥ ५६ ॥  
 आकर्णपूर्णान् चिक्षेप फाल्गुनस्य रथं प्रति।
 </details>
 
@@ -1218,7 +1218,7 @@ Bearing the device of the boar on his banner, he quickly sped towards Phalguna's
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रिभिस्तु विद्ध्वा गोविन्दं नाराचैः षड्भिरर्जुनम् ॥ ५७ ॥  
-अष्टभिर्वाजिनोऽविध्यद् ध्वजं चैकेन पत्रिणा।
+अष्टभिर् वाजिनो ऽविध्यद् ध्वजं चैकेन पत्रिणा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1248,7 +1248,7 @@ Then piercing Govinda with three shafts, he struck Arjuna with six.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विक्षिप्यार्जुनस्तूर्णं सैन्धवप्रहितान् शरान् ॥ ५८ ॥  
+स विक्षिप्यार्जुनस् तूर्णं सैन्धवप्रहितान् शरान् ॥ ५८ ॥  
 युगपत् तस्य चिच्छेद शराभ्यां सैन्धवस्य ह।  
 सारथेश्च शिरः कायाद् ध्वजं च समलंकृतम् ॥ ५९ ॥
 </details>
@@ -1645,7 +1645,7 @@ This is the hour, O mighty-armed one, for the slaughter of that wicked-souled wr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवं केशवेनोक्तः पाण्डुपुत्रः प्रतापवान् ॥ ७३ ॥  
-न्यवधीत् तावकं सैन्यं शरैरर्काग्निसंनिभैः।
+न्यवधीत् तावकं सैन्यं शरैर् अर्काग्नि-संनिभैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2257,7 +2257,7 @@ Then cutting off Karna's bow as also of Vrishasena's, Arjuna felled Salya's driv
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं तान् व्याकुलीकृत्य त्वदीयानां महारथान्।  
-उज्जहार शरं घोरं पाण्डवोऽनलसंनिभम् ॥ १०० ॥
+उज्जहार शरं घोरं पाण्डवो ऽनलसंनिभम् ॥ १०० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2282,7 +2282,7 @@ Then cutting off Karna's bow as also of Vrishasena's, Arjuna felled Salya's driv
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्राशनिसमप्रख्यं दिव्यमस्त्राभिमन्त्रितम् ।  
+इन्द्राशनि-सम-प्रख्यं दिव्यम् अस्त्राभिमन्त्रितम् ।  
 सर्वभारसहं शश्वद् गन्धमाल्यार्चितं महत् ॥ १०१ ॥
 </details>
 
@@ -2308,7 +2308,7 @@ With many arrows that foremost of victors, viz., Dhananjaya, then deeply pierced
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वज्रेणास्त्रेण संयोज्य विधिवत् कुरुनन्दनः।  
-समादधन्महाबाहुर्गाण्डीवे क्षिप्रमर्जुनः ॥ १०२ ॥
+समादधन् महा-बाहुर् गाण्डीवे क्षिप्रमर्जुनः ॥ १०२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2432,7 +2432,7 @@ The sun is about to get at the mountain of Asta. Listen, however, to the words I
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जयद्रथममित्रघ्नं वागुवाचाशरीरिणी ।  
+जयद्-रथम् अमित्रघ्नं वागुवाचाशरीरिणी ।  
 नृपमन्तर्हिता वाणी मेघदुन्दुभिनिःस्वना ॥ १०७ ॥
 </details>
 
@@ -2597,7 +2597,7 @@ Having spoken these words and installed Jayadratha on the throne, Vriddhakshatra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽयं तप्यति तेजस्वी तपो घोरं दुरासदम्।  
-समन्तपञ्चकादस्माद् बहिर्वानरकेतन ॥ ११४ ॥
+समन्त–पञ्चकाद् अस्माद् बहिर्वानरकेतन ॥ ११४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2679,7 +2679,7 @@ Therefore, cutting off Jayadratha's head in this dreadful battle, thou, O slayer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा चेदं न जानीयात् स राजा तपसि स्थितः।  
-तथा कुरु कुरुश्रेष्ठ दिव्यमस्त्रमुपाश्रितः ॥ ११८ ॥
+तथा कुरु कुरुश्रेष्ठ दिव्यम् अस्त्रम् उपाश्रितः ॥ ११८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2724,9 +2724,9 @@ Truly, O Arjuna, there is nothing in the three worlds which thou canst not achie
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतच्छ्रुत्वा तु वचनं सृक्किणी परिसंलिहन्।  
-इन्द्राशनिसमस्पर्शं दिव्यमन्त्राभिमन्त्रितम् ॥ १२० ॥  
+इन्द्राशनि-समस्पर्शं दिव्य-मन्त्राभिमन्त्रितम् ॥ १२० ॥  
 सर्वभारसहं शश्वद् गन्धमाल्यार्चितं शरम्।  
-विससर्जार्जुनस्तूर्णं सैन्धवस्य वधे धृतम् ॥ १२१ ॥
+विस-सर्जार्जुनस्तूर्णं सैन्धवस्य वधे धृतम् ॥ १२१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2885,8 +2885,8 @@ For grieving his foes and gladdening his friends, the son of Pandu, by shooting 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्योत्सङ्गे निपतितं शिरस्तच्चारुकुण्डलम् ।  
-वृद्धक्षत्रस्य नृपतेरलक्षितमरिंदम ॥ १२८ ॥
+तस्योत्सङ्गे निपतितं शिरस् तच् चारु-कुण्डलम् ।  
+वृद्धक्षत्रस्य नृपतेरलक्षितम् अरिंदम ॥ १२८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2967,7 +2967,7 @@ At the sight of this, all creatures were filled with wonder.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सर्वाणि सैन्यानि विस्मयं जग्मुरुत्तमम्।  
-वासुदेवं च बीभत्सुं प्रशशंसुर्महारथम् ॥ १३१ ॥
+वासुदेवं च बीभत्सुं प्रशशंसुर् महारथम् ॥ १३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3067,7 +3067,7 @@ Even thus, O king, was thy son-in-law, the ruler of the Sindhus, having caused e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हतं जयद्रथं दृष्ट्वा तव पुत्रा नराधिप।  
-दुःखादश्रूणि मुमुचुर्निराशाश्चाभवन् जये ॥ १३५ ॥
+दुःखादश्रूणि मुमुचुर्निराशाश् चाभवन् जये ॥ १३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3237,7 +3237,7 @@ Desirous of slaying him, those mighty car-warriors after the fall of Jayadratha,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाण्डवास्तु जयं लब्ध्वा सैन्धवं विनिहत्य च।  
-अयोधयंस्तु ते द्रोणं जयोन्मत्तास्ततस्ततः ॥ १४२ ॥
+अयोधयंस्तु ते द्रोणं जयोन्मत्तास्ततस् ततः ॥ १४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3262,7 +3262,7 @@ Indeed, the Pandavas, having got the victory by slaying the ruler of the Sindhus
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्जुनोऽपि ततो योधांस्तावकान् रथसत्तमान्।  
-अयोधयन्महाबाहुर्हत्वा सैन्धवकं नृपम् ॥ १४३ ॥
+अयोधयन्महा-बाहुर् हत्वा सैन्धवकं नृपम् ॥ १४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3288,7 +3288,7 @@ Arjuna, also, O king, having slain king Jayadratha, fought with many mighty car-
 
 स देवशत्रूनिव देवराजः  
 किरीटमाली व्यधमत् समन्तात् ।  
-यथा तमांस्यभ्युदितस्तमोघ्नः  
+यथा तमांस्य् अभ्युदितस् तमो-घ्नः  
 पूर्वप्रतिज्ञां समवाप्य वीरः ॥ १४४ ॥
 </details>
 

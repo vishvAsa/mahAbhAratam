@@ -121,7 +121,7 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ज�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्तु धर्मात्मा शौनकः प्राहसत् तदा।  
-उग्रश्रवासमामन्त्र्य उपपन्नमिति ब्रुवन् ॥ ५ ॥
+उग्रश्र-वासम् आमन्त्र्य उपपन्नमिति ब्रुवन् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -325,7 +325,7 @@ That high-souled Rishi, engaged in studies and deeply devoted to asceticism, his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा पाण्डुर्महाबाहुर्धनुर्धरवरो युधि ।  
+यथा पाण्डुर् महा-बाहुर्-धनुर्-धर-वरो युधि ।  
 बभूव मृगयाशीलः पुरास्य प्रपितामहः ॥ ११ ॥
 </details>
 
@@ -391,7 +391,7 @@ And the monarch wandered about, hunting deer, and wild boars, and wolves, and bu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथैव भगवान् रुद्रो विद्‌ध्वा यज्ञमृगं दिवि।  
-अन्वगच्छद् धनुष्पाणिः पर्यन्वेष्टुमितस्ततः ॥ १४ ॥
+अन्वगच्छद् धनुष्पाणिः पर्यन्वेष्टुम् इतस् ततः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -564,7 +564,7 @@ And the king seeing him in that state, cast off his anger and became sorry. And 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि तं राजशार्दूलं क्षमाशीलो महामुनिः।  
-स्वधर्मनिरतं भूपं समाक्षिप्तोऽप्यधर्षयत् ॥ २३ ॥
+स्वधर्मनिरतं भूपं समाक्षिप्तोऽप्य् अधर्षयत् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -749,7 +749,7 @@ _कृशने कहा—_ शृंगिन्! तुम बड़े त
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याहरत्स्वृषिपुत्रेषु मा स्म किंचिद् वचो वद।  
+व्याहरत् स्वृषिपुत्रेषु मा स्म किंचिद् वचो वद।  
 अस्मद्विधेषु सिद्धेषु ब्रह्मवित्सु तपस्विषु ॥ ३० ॥
 </details>
 

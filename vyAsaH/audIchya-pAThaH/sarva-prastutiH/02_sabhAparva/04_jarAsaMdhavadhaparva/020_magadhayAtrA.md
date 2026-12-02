@@ -138,8 +138,8 @@ In me is policy, in Bhima is strength and in Arjuna is triumph; and therefore, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिभिरासादितोऽस्माभिर्विजने स नराधिपः ।  
-न संदेहो यथा युद्धमेकेनाप्युपयास्यति ॥ ४ ॥  
+त्रिभिर् आसादितोऽस्माभिर्विजने स नराधिपः ।  
+न संदेहो यथा युद्धमेकेनाप्य् उपयास्यति ॥ ४ ॥  
 अवमानाच्च लोभाच्च बाहुवीर्याच्च दर्पितः।  
 भीमसेनेन युद्धाय ध्रुवमप्युपयास्यति ॥ ५ ॥
 </details>
@@ -352,7 +352,7 @@ I who stay under thy command regard that Jarasandha is already slain, that the m
 त्रिभिर्भवद्भिर्हि विना नाहं जीवितुमुत्सहे।  
 धर्मकामार्थरहितो रोगार्त इव दुःखितः ॥ १३ ॥  
 न शौरिणा विना पार्थो न शौरिः पाण्डवं विना।  
-नाजेयोऽस्त्यनयोर्लोके कृष्णयोरिति मे मतिः ॥ १४ ॥
+नाजेयो ऽस्त्यनयोर् लोके कृष्णयोरिति मे मतिः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -481,7 +481,7 @@ A force without a leader hath been called inert by the wise. Forces, therefore, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मान्नयविधानज्ञं पुरुषं लोकविश्रुतम् ।  
+तस्मान्नय-विधानज्ञं पुरुषं लोकविश्रुतम् ।  
 वयमाश्रित्य गोविन्दं यतामः कार्यसिद्धये ॥ १८ ॥
 </details>
 
@@ -547,7 +547,7 @@ For the successful accomplishment of one's purposes one should ever place Krishn
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमेव यदुश्रेष्ठ यावत्कार्यार्थसिद्धये ।  
+एवमेव यदुश्रेष्ठ यावत्कार्यार्थ-सिद्धये ।  
 अर्जुनः कृष्णमन्वेतु भीमोऽन्वेतु धनंजयम्।  
 नयो जयो बलं चैव विक्रमे सिद्धिमेष्यति ॥ २० ॥
 </details>
@@ -617,7 +617,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्चस्विनां ब्राह्मणानां स्नातकानां परिच्छदम्।  
-आच्छाद्य सुहृदां वाक्यैर्मनोज्ञैरभिनन्दिताः ॥ २२ ॥
+आच्छाद्य सुहृदां वाक्यैर् मनोज्ञैर् अभिनन्दिताः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -696,7 +696,7 @@ And the people, beholding Krishna and Arjuna, both of whom had never before been
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईशौ हि तौ महात्मानौ सर्वकार्यप्रवर्तिनौ।  
+ईशौ हि तौ महात्मानौ सर्व-कार्य-प्रवर्तिनौ।  
 धर्मकामार्थलोकानां कार्याणां च प्रवर्तकौ ॥ २५ ॥
 </details>
 
@@ -823,7 +823,7 @@ They then crossed the delightful Sarayu and saw the country of Eastern Kosala. P
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते शश्वद् गोधनाकीर्णमम्बुमन्तं शुभद्रुमम्।  
+ते शश्वद् गोधनाकीर्णम् अम्बुमन्तं शुभद्रुमम्।  
 गोरथं गिरिमासाद्य ददृशुर्मागधं पुरम् ॥ ३० ॥
 </details>
 

@@ -150,7 +150,7 @@ Then thy sire Devavrata, O great king, that foremost of car-warriors, proceeded 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इतरेतरमन्वीयुर्यथाभागमवस्थिताः ।  
+इतरेतरमन्वीयुर् यथा-भागम् अवस्थिताः ।  
 रथिनः पत्तयश्चैव दन्तिनः सादिनस्तथा ॥ ६ ॥
 </details>
 
@@ -588,7 +588,7 @@ Thus addressed in battle by thy son, Drona penetrated into the Pandava array in 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शैनेयं तु रणे क्रुद्धो भारद्वाजः प्रतापवान्।  
-अविध्यन्निशितैर्बाणैर्जत्रुदेशे हसन्निव ॥ २३ ॥
+अविध्यन्निशितैर् बाणैर् जत्रु-देशे हसन्निव ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -633,7 +633,7 @@ Then O Bharata, Satyaki checked the son of Bharadwaja, (and thereupon) ensued a 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणश्च भीष्मश्च तथा शल्यश्च मारिष।  
-भीमसेनं रणे क्रुद्धाश्छादयांचक्रिरे शरैः ॥ २५ ॥
+भीमसेनं रणे क्रुद्धाश् छादयांचक्रिरे शरैः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -658,7 +658,7 @@ Then Drona and Bhishma, and Salya also, O sire, excited with rage, covered Bhima
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्राभिमन्युः संक्रुद्धो द्रौपदेयाश्च मारिष।  
-विव्यधुर्निशितैर्बाणैः सर्वांस्तानुद्यतायुधान् ॥ २६ ॥
+विव्यधुर्निशितैर् बाणैः सर्वांस्तानुद्यता-युधान् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -707,8 +707,8 @@ Then in that fierce battle, the great bowman Sikhandin rushed against those two 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रगृह्य बलवद् वीरो धनुर्जलदनिःस्वनम्।  
-अभ्यवर्षच्छरैस्तूर्णं छादयानो दिवाकरम् ॥ २८ ॥
+प्रगृह्य बलवद् वीरो धनुर्-जलदनिःस्वनम्।  
+अभ्यवर्षच् छरैस् तूर्णं छादयानो दिवाकरम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -823,7 +823,7 @@ Sikhandin, however, approaching Drona that foremost of all wielders of weapons, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पाण्डवा राजन् पुरस्कृत्य धनंजयम्।  
-भीष्ममेवाभ्यवर्तन्त जये कृत्वा दृढ़ां मतिम् ॥ ३३ ॥
+भीष्मम् एवाभ्य-वर्तन्त जये कृत्वा दृढ़ां मतिम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

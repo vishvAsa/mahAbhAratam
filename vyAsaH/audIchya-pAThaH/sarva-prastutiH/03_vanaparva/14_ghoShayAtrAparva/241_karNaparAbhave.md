@@ -188,7 +188,7 @@ And filling the ten sides with loud leonine roars and rushing at those Gandharva
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गन्धर्वराजस्तान् सर्वानब्रवीत् कौरवान् प्रति ॥ ८ ॥  
-अनार्याञ्छासतेत्येतांश्चित्रसेनोऽत्यमर्षणः ।
+अनार्याञ्छा-सतेत्येतांश्चित्रसेनो ऽत्यमर्षणः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -213,8 +213,8 @@ And filling the ten sides with loud leonine roars and rushing at those Gandharva
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुज्ञाताश्च गन्धर्वाश्चित्रसेनेन भारत ॥ ९ ॥  
-प्रगृहीतायुधाः सर्वे धार्तराष्ट्रानभिद्रवन् ।
+अनुज्ञाताश्च गन्धर्वाश् चित्रसेनेन भारत ॥ ९ ॥  
+प्रगृहीतायुधाः सर्वे धार्तराष्ट्रान् अभिद्रवन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -244,7 +244,7 @@ And, O Bharata, when the Gandharvas were so commanded by Chitrasena, they rushed
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् दृष्ट्वा पततः शीघ्रान्‌ गन्धर्वानुद्यतायुधान् ॥ १० ॥  
+तान् दृष्ट्वा पततः शीघ्रान्‌ गन्धर्वानुद्यता-युधान् ॥ १० ॥  
 प्राद्रवंस्ते दिशः सर्वे धार्तराष्ट्रस्य पश्यतः।
 </details>
 
@@ -337,8 +337,8 @@ And seeing the mighty host of the Gandharvas rushing towards him, Radheya checke
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षुरप्रैर्विशिखैर्भल्लैर्वत्सदन्तैस्तथाऽऽयसैः ॥ १३ ॥  
-गन्धर्वाञ्छतशोऽभ्यघ्नल्ँलघुत्वात् सूतनन्दन ।
+क्षुरप्रैर्विशिखैर् भल्लैर् वत्सदन्तैस् तथाऽऽयसैः ॥ १३ ॥  
+गन्धर्वाञ् छतशोऽभ्यघ्नल्ँ लघुत्वात् सूतनन्दन ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,7 +402,7 @@ And that mighty warrior, causing the heads of numerous Gandharvas to roll down w
 ते वध्यमाना गन्धर्वाः सूतपुत्रेण धीमता ॥ १५ ॥  
 भूय एवाभ्यवर्तन्त शतशोऽथ सहस्रशः।  
 गन्धर्वभूता पृथिवी क्षणेन समपद्यत ॥ १६ ॥  
-आपतद्भिर्महावेगैश्चित्रसेनस्य सैनिकैः ।
+आपतद्भिर् महा-वेगैश् चित्र-सेनस्य सैनिकैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -438,7 +438,7 @@ And although they were slaughtered in great numbers by Karna endued with great i
 
 अथ दुर्योधनो राजा शकुनिश्चापि सौबलः ॥ १७ ॥  
 दुःशासनो विकर्णश्च ये चान्ये धृतराष्ट्रजाः।  
-न्यहनंस्तत् तदा सैन्यं रथैर्गरुडनिःस्वनैः ॥ १८ ॥
+न्यहनंस्तत् तदा सैन्यं रथैर् गरुड-निःस्वनैः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -505,7 +505,7 @@ And desirous of supporting Karna, these princes invested the Gandharva army, wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः संन्यपतन् सर्वे गन्धर्वाः कौरवैः सह ॥ २० ॥  
-तदा सुतुमुलं युद्धमभवल्लोमहर्षणम् ।  
+तदा सुतुमुलं युद्धम् अभवल्लोमहर्षणम् ।  
 ततस्ते मृदवोऽभूवन् गन्धर्वाः शरपीडिताः ॥ २१ ॥  
 उच्चक्रुशुश्च कौरव्या गन्धर्वान् प्रेक्ष्य पीडितान्।
 </details>
@@ -575,7 +575,7 @@ And the encounter that took place between the contending hosts was fierce in the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो मायास्त्रमास्थाय युयुधे चित्रमार्गवित्।  
-तयामुह्यन्त कौरव्याश्चित्रसेनस्य मायया ॥ २३ ॥
+तयामुह्यन्त कौरव्याश् चित्र-सेनस्य मायया ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -607,7 +607,7 @@ And the Kaurava warriors were then all deprived of their senses by the illusion 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकैको हि तदा योधो धार्तराष्ट्रस्य भारत।  
-पर्यवर्तत गन्धर्वैर्दशभिर्दशभिः सह ॥ २४ ॥
+पर्यवर्तत गन्धर्वैर् दशभिर्-दशभिः सह ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -830,7 +830,7 @@ It was thus that many thousands of Gandharvas, together attacking his car, broke
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो रथादवप्लुत्य सूतपुत्रोऽसिचर्मभृत् ।  
+ततो रथादवप्लुत्य सूत-पुत्रोऽसिचर्मभृत् ।  
 विकर्णरथमास्थाय मोक्षायाश्वानचोदयत् ॥ ३२ ॥
 </details>
 

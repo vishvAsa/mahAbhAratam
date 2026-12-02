@@ -161,7 +161,7 @@ The merit that a man acquires by making gifts of food and drink is such that the
 
 तस्मादन्नं परं लोके सर्वलोकेषु कथ्यते।  
 अन्नाद् बलं च तेजश्च प्राणिनां वर्धते सदा ॥ ६ ॥  
-अन्नदानमतस्तस्माच्छ्रेष्ठमाह प्रजापतिः ।
+अन्नदानमतस्तस्माच् छ्रेष्ठमाह प्रजापतिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -475,7 +475,7 @@ Hence, there is nothing superior to the gift of water or drink. If a person wish
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तोयदो मनुजव्याघ्र स्वर्गं गत्वा महाद्युते।  
-अक्षयान् समवाप्नोति लोकानित्यब्रवीन्मनुः ॥ १९ ॥
+अक्षयान् समवाप्नोति लोकानित्यब्रवीन् मनुः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

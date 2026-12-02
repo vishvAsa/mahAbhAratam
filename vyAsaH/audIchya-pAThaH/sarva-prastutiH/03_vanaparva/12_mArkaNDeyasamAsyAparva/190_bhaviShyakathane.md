@@ -227,7 +227,7 @@ _मार्कण्डेय बोले—_ भरतश्रेष्ठ 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृते चतुष्पात् सकलो निर्व्याजोपाधिवर्जितः।  
+कृते चतुष्पात् सकलो निर्व्याजोपाधि-वर्जितः।  
 वृषः प्रतिष्ठितो धर्मो मनुष्ये भरतर्षभ ॥ ९ ॥
 </details>
 
@@ -287,7 +287,7 @@ In the Treta age sin took away one of these legs and morality had three legs. In
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिभिरंशैरधर्मस्तु लोकानाक्रम्य तिष्ठति ।  
+त्रिभिर् अंशैरधर्मस्तु लोकानाक्रम्य तिष्ठति ।  
 तामसं युगमासाद्य तदा भरतसत्तम ॥ ११ ॥  
 चतुर्थांशेन धर्मस्तु मनुष्यानुपतिष्ठति ।  
 आयुर्वीर्यमथो बुद्धिर्बलं तेजश्च पाण्डव ॥ १२ ॥  
@@ -351,7 +351,7 @@ And in consequence of the shortness of their lives they will not be able to acqu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद्याहीनानविज्ञानाल्लोभोऽप्यभिभविष्यति ।  
+विद्या-हीनान-विज्ञानाल्लोभोऽप्यभिभविष्यति ।  
 लोभक्रोधपरा मूढाः कामासक्ताश्च मानवाः ॥ १६ ॥  
 वैरबद्धा भविष्यन्ति परस्परवधैषिणः ।
 </details>
@@ -385,7 +385,7 @@ And wedded to avarice and wrath and ignorance and lust men will entertain animos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणाः क्षत्रिया वैश्याः संकीर्यन्तः परस्परम् ॥ १७ ॥  
-शूद्रतुल्या भविष्यन्ति तपःसत्यविवर्जिताः ।  
+शूद्रतुल्या भविष्यन्ति तपः-सत्य-विवर्जिताः ।  
 अन्त्या मध्या भविष्यन्ति मध्याश्चान्त्या न संशयः ॥ १८ ॥
 </details>
 
@@ -450,7 +450,7 @@ And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divest
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भार्यामित्राश्च पुरुषा भविष्यन्ति युगक्षये।  
-मत्स्यामिषेण जीवन्तो दुहन्तश्चाप्यजैडकम् ॥ २० ॥  
+मत्स्यामिषेण जीवन्तो दुहन्तश् चाप्यजैडकम् ॥ २० ॥  
 गोषु नष्टासु पुरुषा येऽपि नित्यं धृतव्रताः।  
 तेऽपि लोभसमायुक्ता भविष्यन्ति युगक्षये ॥ २१ ॥
 </details>
@@ -493,8 +493,8 @@ And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divest
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सरित्तीरेषु कुद्दालैर्वापयिष्यन्ति चौषधीः ।  
-ताश्चाप्यल्पफलास्तेषां भविष्यन्ति युगक्षये ॥ २३ ॥
+सरित्तीरेषु कुद्दालैर् वापयिष्यन्ति चौषधीः ।  
+ताश्चाप्यल्प-फलास्तेषां भविष्यन्ति युगक्षये ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -648,7 +648,7 @@ And deceived by the false science of reasons, they will direct their hearts towa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म्लेच्छभूतं जगत् सर्वं निष्क्रियं यज्ञवर्जितम्।  
-भविष्यति निरानन्दमनुत्सवमथो तथा ॥ २९ ॥
+भविष्यति निरानन्दमनुत्सवम् अथो तथा ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -802,8 +802,8 @@ And the kings of the earth with souls steeped in ignorance, and discontented wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजानश्चाप्यसंतुष्टाः परार्थान् मूढचेतसः ।  
-सर्वोपायैर्हरिष्यन्ति युगान्ते पर्युपस्थिते ॥ ३७ ॥
+राजानश् चाप्यसंतुष्टाः परार्थान् मूढचेतसः ।  
+सर्वोपायैर् हरिष्यन्ति युगान्ते पर्युपस्थिते ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1048,7 +1048,7 @@ And at such a time men will seek those countries where wheat and barley form the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 म्लेच्छभूतं जगत् सर्वं भविष्यति युधिष्ठिर।  
-न श्राद्धैस्तर्पयिष्यन्ति दैवतानीह मानवाः ॥ ४६ ॥
+न श्राद्धैस् तर्पयिष्यन्ति दैवतानीह मानवाः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1100,7 +1100,7 @@ And, O ruler of men, intellectual darkness will envelop the whole earth, and the
 परमायुश्च भविता तदा वर्षाणि षोडश।  
 ततः प्राणान् विमोक्ष्यन्ति युगान्ते समुपस्थिते ॥ ४८ ॥  
 पञ्चमे वाथ षष्ठे वा वर्षे कन्या प्रसूयते।  
-सप्तवर्षाष्टवर्षाश्च प्रजास्यन्ति नरास्तदा ॥ ४९ ॥
+सप्त-वर्षाष्ट-वर्षाश् च प्रजास्यन्ति नरास्तदा ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1274,7 +1274,7 @@ And without doubt all men will adopt the behaviour of the mlecchas, become omniv
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वभावात् क्रूरकर्माणश्चान्योन्यमभिशंसिनः ।  
+स्वभावात् क्रूर-कर्माणश्चान्योन्यमभिशंसिनः ।  
 भवितारो जनाः सर्वे सम्प्राप्ते तु युगक्षये ॥ ५६ ॥  
 आरामांश्चैव वृक्षांश्च नाशयिष्यन्ति निर्व्यथाः।  
 भविता संशयो लोके जीवितस्य हि देहिनाम् ॥ ५७ ॥
@@ -1304,7 +1304,7 @@ And without a knowledge of the ordinance, men will perform ceremonies and rites,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा लोभाभिभूताश्च भविष्यन्ति नरा नृप।  
-ब्राह्मणांश्च हनिष्यन्ति ब्राह्मणस्वोपभोगिनः ॥ ५८ ॥
+ब्राह्मणांश्च हनिष्यन्ति ब्राह्मण-स्वोपभोगिनः ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1452,7 +1452,7 @@ And when men will begin to slay one another, and become wicked and fierce and wi
 
 शूद्रा धर्मं प्रवक्ष्यन्ति ब्राह्मणाः पर्युपासकाः।  
 श्रोतारश्च भविष्यन्ति प्रामाण्येन व्यवस्थिताः ॥ ६४ ॥  
-विपरीतश्च लोकोऽयं भविष्यत्यधरोत्तरः ।  
+विपरीतश्च लोकोऽयं भविष्यत्य् अधरोत्तरः ।  
 एडूकान् पूजयिष्यन्ति वर्जयिष्यन्ति देवताः ॥ ६५ ॥
 </details>
 
@@ -1669,7 +1669,7 @@ And the world will be so afflicted, that rectitude of conduct will cease to be e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आचार्योऽपनिधिश्चैव भर्त्स्यते तदनन्तरम् ।  
-अर्थयुक्त्या प्रवत्स्यन्ति मित्रसम्बन्धिबान्धवाः ॥ ७५ ॥
+अर्थयुक्त्या प्रवत्स्यन्ति मित्र-सम्बन्धि-बान्धवाः ॥ ७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1910,7 +1910,7 @@ And when the end of the Yuga comes, crows and snakes and vultures and kites and 
 
 निर्घातवायसा नागाः शकुनाः समृगद्विजाः ॥ ८४ ॥  
 रूक्षा वाचो विमोक्ष्यन्ति युगान्ते पर्युपस्थिते।  
-मित्रसम्बन्धिनश्चापि संत्यक्ष्यन्ति नरास्तदा ॥ ८५ ॥  
+मित्र-सम्बन्धिनश्चापि संत्यक्ष्यन्ति नरास्तदा ॥ ८५ ॥  
 जनं परिजनं चापि युगान्ते पर्युपस्थिते।
 </details>
 
@@ -1952,7 +1952,7 @@ And people will wander over the earth, uttering, 'O father, O son', and such oth
 अथ देशान् दिशश्चापि पत्तनानि पुराणि च ॥ ८६ ॥  
 क्रमशः संश्रयिष्यन्ति युगान्ते पर्युपस्थिते।  
 हा तात हा सुतेत्येवं तदा वाचः सुदारुणाः ॥ ८७ ॥  
-विक्रोशमानश्चान्योन्यं जनो गां पर्यटिष्यति।  
+विक्रोशमानश् चान्योन्यं जनो गां पर्यटिष्यति।  
 ततस्तुमुलसङ्घाते वर्तमाने युगक्षये ॥ ८८ ॥
 </details>
 
@@ -2028,7 +2028,7 @@ And about that time, in order that men may increase, Providence, according to it
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रदक्षिणा ग्रहाश्चापि भविष्यन्त्यनुलोमगाः ।  
+प्रदक्षिणा ग्रहाश्चापि भविष्यन्त्य् अनुलोमगाः ।  
 क्षेमं सुभिक्षमारोग्यं भविष्यति निरामयम् ॥ ९२ ॥
 </details>
 

@@ -24,7 +24,7 @@ title_full = "083 सभासद् आदिके लक्षण, गुप�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सभासदः सहायाश्च सुहृदश्च विशाम्पते।  
-परिच्छदास्तथामात्याः कीदृशाः स्युः पितामह ॥ १ ॥
+परिच्छदास् तथा-मात्याः कीदृशाः स्युः पितामह ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -48,7 +48,7 @@ _युधिष्ठिरने पूछा—_ प्रजापालक 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ह्रीनिषेवास्तथा दान्ताः सत्यार्जवसमन्विताः ।  
+ह्रीनिषेवास्तथा दान्ताः सत्यार्जव-समन्विताः ।  
 शक्ताः कथयितुं सम्यक् ते तव स्युः सभासदः ॥ २ ॥
 </details>
 
@@ -80,7 +80,7 @@ _भीष्मजीने कहा—_ बेटा! जो लज्जा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमात्यांश्चातिशूरांश्च ब्राह्मणांश्च परिश्रुतान् ।  
+अमात्यांश् चाति-शूरांश् च ब्राह्मणांश्च परिश्रुतान् ।  
 सुसंतुष्टांश्च कौन्तेय महोत्साहांश्च कर्मसु ॥ ३ ॥  
 एतान् सहायाल्ँलिप्सेथाः सर्वास्वापत्सु भारत।
 </details>
@@ -154,7 +154,7 @@ They that are always by thy side, that are possessed of great courage, that are 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुलीना देशजाः प्राज्ञा रूपवन्तो बहुश्रुताः।  
-प्रगल्भाश्चानुरक्ताश्च ते तव स्युः परिच्छदाः ॥ ६ ॥
+प्रगल्भाश्चानुरक्ताश् च ते तव स्युः परिच्छदाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -179,7 +179,7 @@ One who is of high descent, who, treated with honour by thee, always exerts his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दौष्कुलेयाश्च लुब्धाश्च नृशंसा निरपत्रपाः।  
-ते त्वां तात निषेवेयुर्यावदार्द्रकपाणयः ॥ ७ ॥
+ते त्वां तात निषेवेयुर् यावद्-आर्द्रक-पाणयः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -203,7 +203,7 @@ One who is of high descent, who, treated with honour by thee, always exerts his 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुलीनात् शीलसम्पन्नानिङ्गितज्ञाननिष्ठुरान् ।  
+कुलीनात् शील-सम्पन्नानिङ्गित-ज्ञान-निष्ठुरान् ।  
 देशकालविधानज्ञान् भर्तृकार्यहितैषिणः ॥ ८ ॥  
 नित्यमर्थेषु सर्वेषु राजा कुर्वीत मन्त्रिणः।
 </details>
@@ -241,7 +241,7 @@ They that are of high birth, that are born in thy kingdom, that have wisdom, bea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्थमानार्घ्यसत्कारैर्भोगैरुच्चावचैः प्रियान् ॥ ९ ॥  
+अर्थमानार्घ्य-सत्कारैर् भोगैर् उच्चावचैः प्रियान् ॥ ९ ॥  
 यानर्थभाजो मन्येथास्ते ते स्युः सुखभागिनः।
 </details>
 
@@ -341,7 +341,7 @@ They that are unchangeable in conduct, possessed of learning and good behaviour,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नैकमिच्छेद् गणं हित्वा स्वाच्चेदन्यतरग्रहः।  
+नैकमिच्छेद् गणं हित्वा स्वाच्चेदन्यतर-ग्रहः।  
 यस्त्वेको बहुभिः श्रेयान् कामं तेन गणं त्यजेत् ॥ १२ ॥
 </details>
 
@@ -382,7 +382,7 @@ When, however, that one person transcends the many in consequence of the possess
 समर्थान् पूजयेद् यश्च नास्पर्धैः स्पर्धते च यः।  
 न च कामाद् भयात् क्रोधाल्लोभाद् वा धर्ममुत्सृजेत् ॥ १४ ॥  
 अमानी सत्यवान् क्षान्तो जितात्मा मानसंयुतः।  
-स ते मन्त्रसहायः स्यात् सर्वावस्थापरीक्षितः ॥ १५ ॥
+स ते मन्त्रसहायः स्यात् सर्वावस्था-परीक्षितः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -425,7 +425,7 @@ These are regarded as marks of superiority, viz., prowess, devotion to pursuits 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुलीनः कुलसम्पन्नस्तितिक्षुर्दक्ष आत्मवान् ।  
+कुलीनः कुलसम्पन्नस्तितिक्षुर् दक्ष आत्मवान् ।  
 शूरः कृतज्ञः सत्यश्च श्रेयसः पार्थ लक्षणम् ॥ १६ ॥
 </details>
 
@@ -500,9 +500,9 @@ He, again, that honours all persons possessed of ability, that never indulges in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्बन्धिपुरुषैराप्तैरभिजातैः स्वदेशजैः ।  
+सम्बन्धि-पुरुषैराप्तैर् अभिजातैः स्वदेशजैः ।  
 अहार्यैरव्यभीचारैः सर्वशः सुपरीक्षितैः ॥ १९ ॥  
-यौनाः श्रौतास्तथा मौलास्तथैवाप्यनहंकृताः ।  
+यौनाः श्रौतास्तथा मौलास्तथैवाप्यनहं-कृताः ।  
 कर्तव्या भूतिकामेन पुरुषेण बुभूषता ॥ २० ॥
 </details>
 
@@ -539,7 +539,7 @@ High descent, purity of blood, forgiveness, cleverness, and purity of soul, brav
 येषां वैनयिकी बुद्धिः प्रकृतिश्चैव शोभना।  
 तेजो धैर्यं क्षमा शौचमनुरागः स्थितिर्धृतिः ॥ २१ ॥  
 परीक्ष्य च गुणान् नित्यं प्रौढभावान् धुरंधरान्।  
-पञ्चोपधाव्यतीतांश्च कुर्याद् राजार्थकारिणः ॥ २२ ॥
+पञ्चोपधा-व्यतीतांश् च कुर्याद् राजार्थकारिणः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -576,7 +576,7 @@ High descent, purity of blood, forgiveness, cleverness, and purity of soul, brav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पर्याप्तवचनान् वीरान् प्रतिपत्तिविशारदान् ।  
-कुलीनात् सत्त्वसम्पन्नानिङ्गितज्ञाननिष्ठुरान् ॥ २३ ॥  
+कुलीनात् सत्त्व-सम्पन्नानिङ्गित-ज्ञान-निष्ठुरान् ॥ २३ ॥  
 देशकालविधानज्ञान् भर्तृकार्यहितैषिणः ।  
 नित्यमर्थेषु सर्वेषु राजन् कुर्वीत मन्त्रिणः ॥ २४ ॥
 </details>
@@ -645,7 +645,7 @@ The king should employ five such persons to look after his affairs as are posses
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमल्पश्रुतो मन्त्री कल्याणाभिजनोऽप्युत ।  
-धर्मार्थकामसंयुक्तो नालं मन्त्रं परीक्षितुम् ॥ २६ ॥
+धर्मार्थ-काम-संयुक्तो नालं मन्त्रं परीक्षितुम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -675,7 +675,7 @@ One who is bereft of energy and who has been abandoned by friends can never work
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैवानभिजातोऽपि काममस्तु बहुश्रुतः ।  
-अनायक इवाचक्षुर्मुह्यत्यणुषु कर्मसु ॥ २७ ॥
+अनायक इवाचक्षुर् मुह्यत्य् अणुषु कर्मसु ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -730,7 +730,7 @@ Such a man, if employed, fails in almost every business.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केवलात् पुनरादानात् कर्मणो नोपपद्यते।  
-परामर्शो विशेषाणामश्रुतस्येह दुर्मतेः ॥ २९ ॥
+परामर्शो विशेषाणाम् अश्रुतस्येह दुर्मतेः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -880,7 +880,7 @@ A man of wicked heart and possessed of no learning may set his hand to work but 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनृजुस्त्वनुरक्तोऽपि सम्पन्नश्चेतरैर्गुणैः ।  
+अनृजुस्त्वनुरक्तोऽपि सम्पन्नश्चेतरैर् गुणैः ।  
 राज्ञः प्रज्ञानयुक्तोऽपि न मन्त्रं श्रोतुमर्हति ॥ ३५ ॥
 </details>
 
@@ -1008,7 +1008,7 @@ One who is a stranger, even if he be devoted to the king and possessed of great 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यः स्वल्पेनापि कार्येण सुहृदाक्षारितो भवेत्।  
-पुनरन्यैर्गुणैर्युक्तो न मन्त्रं श्रोतुमर्हति ॥ ४० ॥
+पुनर् अन्यैर् गुणैर् युक्तो न मन्त्रं श्रोतुमर्हति ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1067,7 +1067,7 @@ A well-wisher whose property was once confiscated for a slight transgression, ev
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञानविज्ञानसम्पन्नः प्रकृतिज्ञः परात्मनोः ।  
+ज्ञान-विज्ञान-सम्पन्नः प्रकृतिज्ञः परात्मनोः ।  
 सुहृदात्मसमो राज्ञः स मन्त्रं श्रोतुमर्हति ॥ ४२ ॥
 </details>
 
@@ -1197,7 +1197,7 @@ One who is endued with knowledge and wisdom, who is acquainted with the disposit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मात् सर्वैर्गुणैरेतैरुपपन्नाः सुपूजिताः ।  
+तस्मात् सर्वैर्गुणैर् एतैर् उपपन्नाः सुपूजिताः ।  
 मन्त्रिणः प्रकृतिज्ञाः स्युस्त्र्यवरा महदीप्सवः ॥ ४७ ॥
 </details>
 
@@ -1340,7 +1340,7 @@ One who is truthful in speech and modest and mild and who is a hereditary servan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संविनीय मदक्रोधौ मानमीर्ष्यां च निर्वृताः।  
-नित्यं पञ्चोपधातीतैर्मन्त्रयेत् सह मन्त्रिभिः ॥ ५२ ॥
+नित्यं पञ्चोपधातीतैर् मन्त्रयेत् सह मन्त्रिभिः ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1373,7 +1373,7 @@ One who is truthful in speech and modest and mild and who is a hereditary servan
 तेषां त्रयाणां विविधं विमर्शं  
 विबुद्ध्य चित्तं विनिवेश्य तत्र।  
 स्वनिश्चयं तं परनिश्चयं च  
-निवेदयेदुत्तरमन्त्रकाले ॥ ५३ ॥
+निवेदयेद् उत्तर-मन्त्र-काले ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1410,7 +1410,7 @@ One who is contented and honoured, who is truthful and dignified, who hates wick
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मार्थकामज्ञमुपेत्य पृच्छेद्  
+धर्मार्थकामज्ञम् उपेत्य पृच्छेद्  
 युक्तो गुरुं ब्राह्मणमुत्तरार्थम् ।  
 निष्ठा कृता तेन यदा सहः स्यात्  
 तं मन्त्रमार्गं प्रणयेदसक्तः ॥ ५४ ॥
@@ -1445,7 +1445,7 @@ Their number also should not be less than three.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं सदा मन्त्रयितव्यमाहु-  
-र्ये मन्त्रतत्त्वार्थविनिश्चयज्ञाः ।  
+र्ये मन्त्र-तत्त्वार्थ-विनिश्चयज्ञाः ।  
 तस्मात् तमेवं प्रणयेत् सदैव  
 मन्त्रं प्रजासंग्रहणे समर्थम् ॥ ५५ ॥
 </details>

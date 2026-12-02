@@ -48,7 +48,7 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मन्दप्राणगतिर्धीमान् कृच्छ्रादिव समुद्वहन् ।  
+मन्द-प्राण-गतिर् धीमान् कृच्छ्रादिव समुद्वहन् ।  
 पदातिः स महीपालो जीर्णो गजपतिर्यथा ॥ २ ॥
 </details>
 
@@ -93,8 +93,8 @@ Each is of two kinds. The means are various, and the circumstances also, under w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स प्रविश्य गृहं राजन् कृतपूर्वाह्णिकक्रियः।  
-तर्पयित्वा द्विजश्रेष्ठानाहारमकरोत् तदा ॥ ४ ॥
+स प्रविश्य गृहं राजन् कृत-पूर्वाह्णिक-क्रियः।  
+तर्पयित्वा द्विज-श्रेष्ठानाहारम् अकरोत् तदा ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -144,7 +144,7 @@ On the other hand, thou shouldst think carefully of the means of vanquishing him
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृताहारं कृताहाराः सर्वे ते विदुरादयः।  
-पाण्डवाश्च कुरुश्रेष्ठमुपातिष्ठन्त तं नृपम् ॥ ६ ॥
+पाण्डवाश्च कुरु-श्रेष्ठमुपातिष्ठन्त तं नृपम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -169,7 +169,7 @@ Thou shouldst march against a foe that is not provided with contented and health
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽब्रवीन्महाराज कुन्तीपुत्रमुपह्वरे ।  
-निषण्णं पाणिना पृष्ठे संस्पृशन्नम्बिकासुतः ॥ ७ ॥
+निषण्णं पाणिना पृष्ठे संस्पृशन्नम्बिका-सुतः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,7 +349,7 @@ Only that king, O Bharata, who is endued with alacrity, discipline, and strength
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चारयेथाश्च सततं चारैरविदितः परैः।  
-परीक्षितैर्बहुविधैः स्वराष्ट्रप्रतिवासिभिः ॥ १५ ॥
+परीक्षितैर्बहुविधैः स्वराष्ट्र-प्रतिवासिभिः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -439,7 +439,7 @@ The king should provide himself with power of wealth, power of allies, power of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विहाराहारकालेषु माल्यशय्यासनेषु च ।  
-स्त्रियश्च ते सुगुप्ताः स्युर्वृद्धैराप्तैरधिष्ठिताः ॥ १९ ॥  
+स्त्रियश्च ते सुगुप्ताः स्युर् वृद्धैर् आप्तैर् अधिष्ठिताः ॥ १९ ॥  
 शीलवद्भिः कुलीनैश्च विद्वद्भिश्च युधिष्ठिर।
 </details>
 
@@ -599,7 +599,7 @@ Listen, O thou of Kuru's race, as to what those diverge forms are.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यवहारश्च ते राजन् नित्यमाप्तैरधिष्ठितः ॥ २७ ॥  
+व्यवहारश्च ते राजन् नित्यम् आप्तैर् अधिष्ठितः ॥ २७ ॥  
 योज्यस्तुष्टैर्हितै राजन् नित्यं चारैरनुष्ठितः।
 </details>
 
@@ -620,7 +620,7 @@ Listen, O thou of Kuru's race, as to what those diverge forms are.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिमाणं विदित्वा च दण्डं दण्ड्येषु भारत ॥ २८ ॥  
-प्रणयेयुर्यथान्यायं पुरुषास्ते युधिष्ठिर ।
+प्रणयेयुर् यथा-न्यायं पुरुषास्ते युधिष्ठिर ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -798,7 +798,7 @@ The king should make a river having quivers for its stones, steeds and cars for 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्म दृष्ट्वाथ भृत्यांस्त्वं वरयेथाः कुरूद्वह ॥ ३८ ॥  
-कारयेथाश्च कर्माणि युक्तायुक्तैरधिष्ठितैः ।
+कारयेथाश्च कर्माणि युक्ता-युक्तैर् अधिष्ठितैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -883,7 +883,7 @@ Even such a river should the king apply for the destruction of his foe.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देशजाश्चैव पुरुषा विक्रान्ताः स्वेषु कर्मसु ॥ ४२ ॥  
-यात्राभिरनुरूपाभिरनुग्राह्या हितास्त्वया ।  
+यात्राभिर् अनुरूपाभिर् अनुग्राह्या हितास्त्वया ।  
 गुणार्थिनां गुणः कार्यो विदुषां वै जनाधिप।  
 अविचार्याश्च ते ते स्युरचला इव नित्यशः ॥ ४३ ॥
 </details>

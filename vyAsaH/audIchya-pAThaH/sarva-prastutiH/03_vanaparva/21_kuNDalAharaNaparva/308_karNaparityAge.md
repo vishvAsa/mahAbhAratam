@@ -131,7 +131,7 @@ And in due time that beauteous maiden, by the grace of deity, brought forth a so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैवाबद्धकवचं कनकोज्ज्वलकुण्डलम् ।  
+तथैवाबद्धकवचं कनकोज्ज्वल-कुण्डलम् ।  
 हर्यक्षं वृषभस्कन्धं यथास्य पितरं तथा ॥ ५ ॥
 </details>
 
@@ -164,7 +164,7 @@ And he was possessed of leonine eyes and shoulders like those of a bull. And no 
 जातमात्रं च तं गर्भं धात्र्या सम्मन्त्र्य भाविनी।  
 मञ्जूषायां समाधाय स्वास्तीर्णायां समन्ततः ॥ ६ ॥  
 मधूच्छिष्टस्थितायां सा सुखायां रुदती तथा।  
-श्लक्ष्णायां सुपिधानायामश्वनद्यामवासृजत् ॥ ७ ॥
+श्लक्ष्णायां सुपिधानायाम् अश्व-नद्याम् अवासृजत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -274,7 +274,7 @@ Do thou listen to the words Kunti weepingly uttered, while consigning the box to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिवास्ते सन्तु पन्थानो मा च ते परिपन्थिनः।  
-आगताश्च तथा पुत्र भवन्त्वद्रोहचेतसः ॥ ११ ॥
+आगताश्च तथा पुत्र भवन्त्वद्-रोह-चेतसः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -299,7 +299,7 @@ May all thy paths be auspicious! May no one obstruct thy way!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पातु त्वां वरुणो राजा सलिले सलिलेश्वरः।  
-अन्तरिक्षेऽन्तरिक्षस्थः पवनः सर्वगस्तथा ॥ १२ ॥
+अन्तरिक्षे ऽन्तरिक्षस्थः पवनः सर्वगस्तथा ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -428,8 +428,8 @@ Surely, thy sire, O son, the divine Surya possessed of the wealth of splendour, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 को नु स्वप्नस्तया दृष्टो या त्वामादित्यवर्चसम्।  
-दिव्यवर्मसमायुक्तं दिव्यकुण्डलभूषितम् ॥ १८ ॥  
-पद्मायतविशालाक्षं पद्मताम्रदलोज्ज्वलम् ।  
+दिव्य-वर्म-समायुक्तं दिव्यकुण्डलभूषितम् ॥ १८ ॥  
+पद्मायतविशालाक्षं पद्मताम्र-दलोज्ज्वलम् ।  
 सुललाटं सुकेशान्तं पुत्रत्वे कल्पयिष्यति ॥ १९ ॥
 </details>
 
@@ -502,7 +502,7 @@ And what a lucky dream hath been dreamt by her that will adopt thee for her son,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं बहुविधं राजन् विलप्य करुणं पृथा।  
-अवासृजत मञ्जूषामश्वनद्यास्तदा जले ॥ २२ ॥
+अवासृजत मञ्जूषामश्वनद्यास् तदा जले ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -600,7 +600,7 @@ And she also, O son, that will behold thee arrive at thy youthful prime like man
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गङ्गायाः सूतविषयं चम्पामनुययौ पुरीम्।  
-स मञ्जूषागतो गर्भस्तरङ्गैरुह्यमानकः ॥ २६ ॥
+स मञ्जूषागतो गर्भस् तरङ्गैर् उह्यमानकः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

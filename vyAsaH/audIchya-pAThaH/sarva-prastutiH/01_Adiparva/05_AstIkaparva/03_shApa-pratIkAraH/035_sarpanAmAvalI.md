@@ -242,7 +242,7 @@ So ends the thirty-fifth section in the Astika Parva of the Adi Parva.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते प्राधान्यतो नागाः कीर्तिता द्विजसत्तम।  
-बहुत्वान्नामधेयानामितरे नानुकीर्तिताः ॥ १७ ॥
+बहुत्वान् नामधेयानाम् इतरे नानुकीर्तिताः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

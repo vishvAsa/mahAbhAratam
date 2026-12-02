@@ -89,7 +89,7 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृत्वा व्यूहं महाराज सर्वशत्रुनिबर्हणम्।  
+कृत्वा व्यूहं महाराज सर्व-शत्रु-निबर्हणम्।  
 शिखण्डी सर्वसैन्यानामग्र आसीद् विशाम्पते ॥ ४ ॥
 </details>
 
@@ -418,7 +418,7 @@ As each day came, Bhishma the son of Santanu, formed arrays in battle, sometimes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रववृते युद्धं तव तेषां च भारत।  
-अन्योन्यं निघ्नतां राजन् यमराष्ट्रविवर्धनम् ॥ १७ ॥
+अन्योन्यं निघ्नतां राजन् यमराष्ट्र-विवर्धनम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -610,7 +610,7 @@ Slaughtered with sharp shafts by the Pandavas and the Srinjayas they found not a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पीड्यमानं बलं दृष्ट्‌वा पार्थैर्भीष्मः पराक्रमी।  
-यदकार्षीद् रणे क्रुद्धस्तन्ममाचक्ष्व संजय ॥ २४ ॥
+यदकार्षीद् रणे क्रुद्धस् तन्ममाचक्ष्व संजय ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -732,7 +732,7 @@ That carnage, O chief of men, of human beings, elephants and steeds, that destru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स पाण्डवान् महेष्वासः पञ्चालांश्चैव सृंजयान्।  
-नाराचैर्वत्सदन्तैश्च शितैरञ्जलिकैस्तथा ॥ २९ ॥  
+नाराचैर्वत्सद्-अन्तैश् च शितैरञ्जलिकैस्तथा ॥ २९ ॥  
 अभ्यवर्षत दुर्धर्षस्त्यक्त्वा जीवितमात्मनः ।
 </details>
 
@@ -795,7 +795,7 @@ Excited with wrath, he slaughtered in that battle countless elephants and steeds
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानाशस्त्रास्त्रवर्षैस्तान् वीर्यामर्षप्रवेरितैः ॥ ३१ ॥  
+नाना-शस्त्रास्त्र-वर्षैस्तान् वीर्यामर्ष-प्रवेरितैः ॥ ३१ ॥  
 निजघ्ने समरे क्रुद्धो हस्त्यश्वं चामितं बहु।
 </details>
 
@@ -822,7 +822,7 @@ Excited with wrath, he slaughtered in that battle countless elephants and steeds
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथिनोऽपातयद् राजन् रथेभ्यः पुरुषर्षभः ॥ ३२ ॥  
-सादिनश्चाश्वपृष्ठेभ्यः पादातांश्च समागतान् ।  
+सादिनश् चाश्वपृष्ठेभ्यः पादातांश्च समागतान् ।  
 गजारोहान् गजेभ्यश्च परेषां जयकारिणः ॥ ३३ ॥
 </details>
 
@@ -886,7 +886,7 @@ And the Pandava warriors all rushed together upon Bhishma singly, upon that migh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्राशनिसमस्पर्शान् विमुञ्चन् निशिताञ्छरान् ।  
+शक्राशनि-सम-स्पर्शान् विमुञ्चन् निशिताञ्छरान् ।  
 दिक्ष्वदृश्यत सर्वासु घोरं संधारयन् वपुः ॥ ३५ ॥
 </details>
 
@@ -1005,7 +1005,7 @@ The Parthas cast their eyes, with cheerless hearts, upon thy heroic sire struggl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न चैनं वारयामासुर्व्यात्ताननमिवान्तकम् ॥ ३९ ॥  
+न चैनं वारयामासुर् व्यात्ताननमिवान्तकम् ॥ ३९ ॥  
 दशमेऽहनि सम्प्राप्ते रथानीकं शिखण्डिनः।  
 अदहन्निशितैर्बाणैः कृष्णवर्त्मेव काननम् ॥ ४० ॥
 </details>
@@ -1040,7 +1040,7 @@ In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the di
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं शिखण्डी त्रिभिर्बाणैरभ्यविध्यत् स्तनान्तरे।  
+तं शिखण्डी त्रिभिर् बाणैर् अभ्य-विध्यत् स्तनान्तरे।  
 आशीविषमिव क्रुद्धं कालसृष्टमिवान्तकम् ॥ ४१ ॥
 </details>
 
@@ -1061,7 +1061,7 @@ In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the di
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तेनातिभृशं विद्धः प्रेक्ष्य भीष्मः शिखण्डिनम्।  
-अनिच्छन्निव संक्रुद्धः प्रहसन्निदमब्रवीत् ॥ ४२ ॥
+अनिच्छन्निव संक्रुद्धः प्रहसन्निदम् अब्रवीत् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1256,7 +1256,7 @@ Knowing thy prowess I will still fight with thee today. For doing what is agreea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा ततो भीष्मं पञ्चभिर्नतपर्वभिः।  
+एवमुक्त्वा ततो भीष्मं पञ्चभिर् नत-पर्वभिः।  
 अविध्यत रणे भीष्मं प्रणुन्नं वाक्यसायकैः ॥ ५० ॥
 </details>
 

@@ -65,7 +65,7 @@ _संजय कहते हैं—_ महाराज! जब युयु
 ततः पाञ्चालराजस्य पुत्रः समरदुर्मदः ॥ २ ॥  
 प्राक्रोशत् पाण्डवानीके वसुदानश्च पार्थिवः।  
 आगच्छत प्रहरत द्रुतं विपरिधावत ॥ ३ ॥  
-यथा सुखेन गच्छेत सात्यकिर्युद्धदुर्मदः।  
+यथा सुखेन गच्छेत सात्यकिर्-युद्ध-दुर्मदः।  
 महारथा हि बहवो यतिष्यन्त्यस्य निर्जये ॥ ४ ॥
 </details>
 
@@ -104,7 +104,7 @@ Then the son of the king of the Panchalas, viz., the invincible warrior Dhrishta
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति ब्रुवन्तो वेगेन निपेतुस्ते महारथाः।  
-वयं प्रतिजिगीषन्तस्तत्र तान् समभिद्रुताः ॥ ५ ॥
+वयं प्रतिजिगीषन्तस् तत्र तान् समभिद्रुताः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -177,7 +177,7 @@ Indeed, O king that host was broken into a hundred struggling bodies by him of t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यां विदीर्यमाणायां शिनेः पौत्रो महारथः ॥ ७ ॥  
-सप्त वीरान् महेष्वासानग्रानीकेष्वपोथयत् ।
+सप्त वीरान् महेष्व् आसानग्रानीकेष्वपोथयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -208,7 +208,7 @@ And while that force was breaking, that mighty car-warrior, viz., the (grandson)
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथान्यानपि राजेन्द्र नानाजनपदेश्वरान् ॥ ८ ॥  
-शरैरनलसंकाशैर्निन्ये वीरान् यमक्षयम् ।
+शरैर् अनल-संकाशैर् निन्ये वीरान् यमक्षयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -331,9 +331,9 @@ Struck with panic and crushed grounded thus by that hero of long arms, those bra
 
 तमेकं बहुधापश्यन् मोहितास्तस्य तेजसा।  
 रथैर्विमथितैश्चैव भग्ननीडैश्च मारिष ॥ १३ ॥  
-चक्रैर्विमथितैश्छत्रैर्ध्वजैश्च विनिपातितैः ।  
+चक्रैर् विमथितैश् छत्रैर् ध्वजैश् च विनिपातितैः ।  
 अनुकर्षैः पताकाभिः शिरस्त्राणैः सकाञ्चनैः ॥ १४ ॥  
-बाहुभिश्चन्दनादिग्धैः साङ्गदैश्च विशाम्पते ।  
+बाहुभिश् चन्दनादिग्धैः साङ्गदैश्च विशाम्पते ।  
 हस्तिहस्तोपमैश्चापि भुजङ्गाभोगसंनिभैः ॥ १५ ॥  
 ऊरुभिः पृथिवी च्छन्ना मनुजानां नराधिप।
 </details>
@@ -436,7 +436,7 @@ And the ground there looked exceedingly beautiful with the huge bodies of fallen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपनीयमयैर्योक्त्रैर्मुक्ताजालविभूषितैः ॥ १८ ॥  
+तपनीयमयैर् योक्त्रैर् मुक्ता-जाल-विभूषितैः ॥ १८ ॥  
 उरश्छदैर्विचित्रैश्च व्यशोभन्त तुरङ्गमाः ।  
 गतसत्त्वा महीं प्राप्य प्रमृष्टा दीर्घबाहुना ॥ १९ ॥
 </details>
@@ -547,7 +547,7 @@ Encountering the son of Bharadwaja, Yuyudhana., filled with rage, stopped not li
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवार्य तु रणे द्रोणो युयुधानं महारथम्।  
-विव्याध निशितैर्बाणैः पञ्चभिर्मर्मभेदिभिः ॥ २३ ॥
+विव्याध निशितैर्बाणैः पञ्चभिर् मर्म-भेदिभिः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -596,7 +596,7 @@ And with another shaft, O sire, Satyaki struck Drona's standard.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं षड्भिः सायकैर्द्रोणः साश्वयन्तारमार्दयत्।  
+तं षड्भिः सायकैर्द्रोणः साश्व-यन्तारम् आर्दयत्।  
 स तं न ममृषे द्रोणं युयुधानो महारथः ॥ २५ ॥
 </details>
 
@@ -701,7 +701,7 @@ Similarly, Yuyudhana fearlessly covered Drona with countless shafts of great spe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव युयुधानोऽपि द्रोणं बहुभिराशुगैः ॥ २९ ॥  
-आच्छादयदसम्भ्रान्तस्ततो द्रोण उवाच ह।
+आच्छादयदसम्भ्रान्तस् ततो द्रोण उवाच ह।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -882,7 +882,7 @@ Proceed carefully, O Suta, in battle and listen to these grave words of mine.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतदालोक्यते सैन्यमावन्त्यानां महाप्रभम् ॥ ३६ ॥  
-अस्यानन्तरतस्त्वेतद् दाक्षिणात्यं महद् बलम्।  
+अस्यानन्तरतस् त्व् एतद् दाक्षिणात्यं महद् बलम्।  
 तदनन्तरमेतच्च बाह्लिकानां महद् बलम् ॥ ३७ ॥
 </details>
 
@@ -994,7 +994,7 @@ Next to them, is the mighty host of the Southerners.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दाक्षिणात्याश्च बहवः सूतपुत्रपुरोगमाः ।  
-हस्त्यश्वरथसम्बाधं यच्चानीकं विलोक्यते ॥ ४१ ॥  
+हस्त्य्-अश्वरथ-सम्बाधं यच्चानीकं विलोक्यते ॥ ४१ ॥  
 नानादेशसमुत्थैश्च पदातिभिरधिष्ठितम् ।
 </details>
 
@@ -1053,7 +1053,7 @@ And next to it, is the great host of the Valhikas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं द्रोणोऽनुययौ क्रुद्धो विकिरन् विशिखान् बहून् ॥ ४३ ॥  
-युयुधानं महाभागं गच्छन्तमनिवर्तिनम् ।
+युयुधानं महाभागं गच्छन्तम् अनिवर्तिनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1148,7 +1148,7 @@ When Yuyudhana, however, entered the army, the troops (opposed to him) fled away
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमापतन्तं विशिखैः षड्भिराहत्य सात्यकिः ॥ ४६ ॥  
-चतुर्भिश्चतुरोऽस्याश्वानाजघानाशु वीर्यवान् ।
+चतुर्भिश् चतुरोऽस्याश्वानाजघानाशु वीर्यवान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1173,7 +1173,7 @@ When Yuyudhana, however, entered the army, the troops (opposed to him) fled away
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पुनः षोडशभिर्नतपर्वभिराशुगैः ॥ ४७ ॥  
+ततः पुनः षोडशभिर्नतपर्वभिर् आशुगैः ॥ ४७ ॥  
 सात्यकिः कृतवर्माणं प्रत्यविध्यत् स्तनान्तरे।
 </details>
 
@@ -1204,7 +1204,7 @@ And once again, he pierced Kritavarman in the centre of the chest with four othe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स ताड्यमानो विशिखैर्बहुभिस्तिग्मतेजनैः ॥ ४८ ॥  
+स ताड्यमानो विशिखैर् बहुभिस् तिग्म-तेजनैः ॥ ४८ ॥  
 सात्वतेन महाराज कृतवर्मा न चक्षमे।
 </details>
 
@@ -1329,7 +1329,7 @@ That shaft, equipped with beautiful feathers, penetrating through his armour and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विव्याध च रणे राजन् सात्यकिं सत्यविक्रमम् ॥ ५२ ॥  
-दशभिर्विशिखैस्तीक्ष्णैरभिक्रुद्धः स्तनान्तरे ।
+दशभिर् विशिखैस् तीक्ष्णैर् अभिक्रुद्धः स्तनान्तरे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1488,7 +1488,7 @@ The ruler of the Bhojas, then, in great agitation, himself checked those steeds.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मुहूर्तमिवाश्वस्य सदश्वान् समनोदयत्।  
-व्यपेतभीरमित्राणामावहत् सुमहद् भयम् ॥ ५९ ॥
+व्यपेत–भीर-मित्राणाम् आवहत् सुमहद् भयम् ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1640,7 +1640,7 @@ The Panchalas, however, who were headed by Bhimasena, having approached the son 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विक्रम्य वारिता राजन् वीरेण कृतवर्मणा ॥ ६५ ॥  
-यतमानांश्च तान् सर्वानीषद्विगतचेतसः ।  
+यतमानांश्च तान् सर्वानीषद्-विगत-चेतसः ।  
 अभितस्तान् शरौघेण क्लान्तवाहानकारयत् ॥ ६६ ॥
 </details>
 

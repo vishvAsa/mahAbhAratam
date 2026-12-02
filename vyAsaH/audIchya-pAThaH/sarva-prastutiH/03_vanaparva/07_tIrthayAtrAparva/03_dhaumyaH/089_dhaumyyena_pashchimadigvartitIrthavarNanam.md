@@ -133,7 +133,7 @@ And it hath been heard by us that the sacred asylum of the Muni Visravas, had st
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैदूर्यशिखरो नाम पुण्यो गिरिवरः शिवः।  
-नित्यपुष्पफलास्तत्र पादपा हरितच्छदाः ॥ ६ ॥
+नित्य-पुष्प-फलास्तत्र पादपा हरितच्छदाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -256,7 +256,7 @@ There, O subjugator of hostile cities, is the sacred river called Viswamitra bel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र पुण्यो ह्रदः ख्यातो मैनाकश्चैव पर्वतः।  
-बहुमूलफलोपेतस्त्वसितो नाम पर्वतः ॥ ११ ॥
+बहु-मूल-फलोपेतस्त्वसितो नाम पर्वतः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -287,7 +287,7 @@ Here also are the well-known lake called Punya, the mountain called Mainaka, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आश्रमः कक्षसेनस्य पुण्यस्तत्र युधिष्ठिर।  
-च्यवनस्याश्रमश्चैव विख्यातस्तत्र पाण्डव ॥ १२ ॥
+च्यवनस्य् आश्रमश् चैव विख्यातस्तत्र पाण्डव ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -380,7 +380,7 @@ Next lie the exceedingly sacred Ketumala, and Medhya ever graced with ascetics, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितामहसरः पुण्यं पुष्करं नाम नामतः।  
-वैखानसानां सिद्धानामृषीणामाश्रमः प्रियः ॥ १६ ॥
+वैखानसानां सिद्धानाम् ऋषीणाम् आश्रमः प्रियः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

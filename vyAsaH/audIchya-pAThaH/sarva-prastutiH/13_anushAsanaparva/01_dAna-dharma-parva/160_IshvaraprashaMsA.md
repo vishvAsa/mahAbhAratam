@@ -444,7 +444,7 @@ The light of all the luminaries became darkened, along with that of the sun hims
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भृशं भीतास्ततः शान्तिं चक्रुः स्वस्त्ययनानि च।  
-ऋषयः सर्वभूतानामात्मनश्च हितैषिणः ॥ १७ ॥
+ऋषयः सर्व-भूतानाम् आत्मनश् च हितैषिणः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,7 +569,7 @@ Without being appeased, Rudra once more placed on his bow-string a sharp and bla
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जेपुश्च शतरुद्रीयं देवाः कृत्वाञ्जलिं तदा।  
-संस्तूयमानस्त्रिदशैः प्रससाद महेश्वरः ॥ २२ ॥
+संस्तूयमानस् त्रि-दशैः प्रससाद महेश्वरः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -24,8 +24,8 @@ title_full = "211 संसारचक्र और जीवात्माक
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चतुर्विधानि भूतानि स्थावराणि चराणि च।  
-अव्यक्तप्रभवान्याहुरव्यक्तनिधनानि च ।  
-अव्यक्तलक्षणं विद्यादव्यक्तात्मात्मकं मनः ॥ १ ॥
+अव्यक्त-प्रभवान्याहुर् अव्यक्त-निधनानि च ।  
+अव्यक्तलक्षणं विद्याद् अव्यक्तात्मात्मकं मनः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -58,7 +58,7 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथाश्वत्थकणीकायामन्तर्भूतो महाद्रुमः ।  
+यथाश्वत्थ-कणीकायामन्तर्भूतो महाद्रुमः ।  
 निष्पन्नो दृश्यते व्यक्तमव्यक्तात् सम्भवस्तथा ॥ २ ॥
 </details>
 
@@ -78,7 +78,7 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिद्रवत्ययस्कान्तमयो निश्चेतनं यथा ।  
+अभिद्रवत्य् अयस्कान्तम् अयो निश्चेतनं यथा ।  
 स्वभावहेतुजा भावा यद्वदन्यदपीदृशम् ॥ ३ ॥
 </details>
 
@@ -174,7 +174,7 @@ It is without attributes, This universe that we perceive hath been declared (in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्कारणैर्हि संयुक्तं कार्यसंग्रहकारकम् ।  
+तत्कारणैर्हि संयुक्तं कार्य-संग्रह-कारकम् ।  
 येनैतद् वर्तते चक्रमनादिनिधनं महत् ॥ ७ ॥
 </details>
 
@@ -250,7 +250,7 @@ The Unmanifest, viz., the Understanding (with the desires), is the nave of that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्म तत् कुरुते तर्षादहंकारपरिग्रहात्।  
+कर्म तत् कुरुते तर्षाद् अहंकार-परिग्रहात्।  
 कार्यकारणसंयोगे स हेतुरुपपादितः ॥ १० ॥
 </details>
 
@@ -332,7 +332,7 @@ Nor do causes enter into effects. In the production of effects, Time is the Caus
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजसैस्तामसैर्भावैर्युतो हेतुबलान्वितः ।  
+राजसैस् तामसैर् भावैर् युतो हेतुबलान्वितः ।  
 क्षेत्रज्ञमेवानुयाति पांसुर्वातेरितो यथा ॥ १३ ॥
 </details>
 
@@ -364,7 +364,7 @@ Like dust following the wind that moves it, the creature-Soul, divested of body,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च तैः स्पृश्यते भावैर्न ते तेन महात्मना।  
-सरजस्कोऽरजस्कश्च नैव वायुर्भवेद् यथा ॥ १४ ॥
+सरजस्को ऽरजस्कश् च नैव वायुर्भवेद् यथा ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -388,7 +388,7 @@ The wind, which is naturally pure, is never stained by the dust it bears away. A
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैतदन्तरं विद्यात् सत्त्वक्षेत्रज्ञयोर्बुधः ।  
+तथैतदन्तरं विद्यात् सत्त्व–क्षेत्र-ज्ञयोर्बुधः ।  
 अभ्यासात्‌ स तथा युक्तो न गच्छेत् प्रकृतिं पुनः॥१५॥
 </details>
 
@@ -413,7 +413,7 @@ No one should take it that the Soul, in consequence of its apparent union with t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संदेहमेतमुत्पन्नमच्छिनद् भगवानृषिः ।  
+संदेहम् एतम् उत्पन्नम् अच्छिनद् भगवानृषिः ।  
 तथा वार्तां समीक्षेत कृतलक्षणसम्मिताम् ॥ १६ ॥
 </details>
 
@@ -438,7 +438,7 @@ On the other hand, the Soul should be taken as existing in its own nature. Thus 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बीजान्यग्न्युपदग्धानि न रोहन्ति यथा पुनः।  
+बीजान्य् अग्न्य्-उपदग्धानि न रोहन्ति यथा पुनः।  
 ज्ञानदग्धैस्तथा क्लेशैर्नात्मा सम्पद्यते पुनः ॥ १७ ॥
 </details>
 

@@ -60,8 +60,8 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संसक्तमतितेजोभिस्तमेकं ददृशुर्जनाः ।  
-पञ्चभिर्मनुजव्याघ्रैर्गजैः सिंहशिशुं यथा ॥ २ ॥
+संसक्त-मति-तेजोभिस्तमेकं ददृशुर्जनाः ।  
+पञ्चभिर् मनुज-व्याघ्रैर् गजैः सिंहशिशुं यथा ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -111,7 +111,7 @@ And no one among them equalled Krishna's son in sureness of aim, in bravery, in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा तमात्मजं युद्धे विक्रमन्तमरिंदमम्।  
+तथा तमात्मजं युद्धे विक्रमन्तम् अरिंदमम्।  
 दृष्ट्वा पार्थः सुसंयत्तं सिंहनादमथानदत् ॥ ४ ॥
 </details>
 
@@ -181,7 +181,7 @@ And seeing thy grandson, O king, thus afflicting thy host, thy warriors, O monar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य लाघवमार्गस्थमादित्यसदृशप्रभम् ।  
+तस्य लाघव–मार्ग-स्थमादित्य-सदृश-प्रभम् ।  
 व्यदृश्यत महच्चापं समरे युध्यतः परैः ॥ ७ ॥
 </details>
 
@@ -296,7 +296,7 @@ And the heir of Arjuna, baffling in the very sight of Salya, his hundreds of ter
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूरिश्रवाश्च शल्यश्च द्रौणिः सांयमनिः शलः।  
-नाभ्यवर्तन्त संरब्धाः कार्ष्णेर्बाहुबलोदयम् ॥ ११ ॥
+नाभ्यवर्तन्त संरब्धाः कार्ष्णेर् बाहु-बलोदयम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -321,7 +321,7 @@ Thereupon Bhurisravas, and Salya, and Drona's son and Samyamani, and Sala struck
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्त्रिगर्ता राजेन्द्र मद्राश्च सह केकयैः।  
-पञ्चविंशतिसाहस्रास्तव पुत्रेण चोदिताः ॥ १२ ॥  
+पञ्चविंशति-साहस्रास्तव पुत्रेण चोदिताः ॥ १२ ॥  
 धनुर्वेदविदो मुख्या अजेयाः शत्रुभिर्युधि।  
 सहपुत्रं जिघांसन्तं परिवव्रुः किरीटिनम् ॥ १३ ॥
 </details>
@@ -351,7 +351,7 @@ Then, O great king, the Trigartas and the Madras, with the Kekayas, numbering fi
 
 तौ तु तत्र पितापुत्रौ परिक्षिप्तौ महारथौ।  
 ददर्श राजन् पाञ्चाल्यः सेनापतिररिंदम ॥ १४ ॥  
-स वारणरथौघानां सहस्रैर्बहुभिर्वृतः ।  
+स वारणरथौघानां सहस्रैर् बहुभिर् वृतः ।  
 वाजिभिः पत्तिभिश्चैव वृतः शतसहस्रशः ॥ १५ ॥  
 धनुर्विस्फार्य संक्रुद्धो नोदयित्वा च वाहिनीम्।  
 ययौ तं मद्रकानीकं केकयांश्च परंतप ॥ १६ ॥
@@ -393,7 +393,7 @@ Supported by many thousands of elephants and cars, and by hundred thousands of c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेन कीर्तिमता गुप्तमनीकं दृढधन्वना।  
-संरब्धरथनागाश्वं योत्स्यमानमशोभत ॥ १७ ॥
+संरब्ध-रथनागाश्वं योत्स्यमानमशोभत ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -586,8 +586,8 @@ Then, O bull of Bharata's race, Samyamani's son, standing on that car whose stee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स प्रगृह्य महाघोरं निस्त्रिंशवरमायसम्।  
-पदातिस्तूर्णमानर्च्छद् रथस्थं पुरुषर्षभः ॥ २५ ॥
+स प्रगृह्य महाघोरं निस्त्रिंश-वरम् आयसम्।  
+पदातिस् तूर्णम् आनर्च्छद् रथस्थं पुरुषर्षभः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -612,7 +612,7 @@ Then taking up a terrible scimitar of the best kind, made of steel, Samyamani's 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं महौघमिवायान्तं खात् पतन्तमिवोरगम्।  
-भ्रान्तावरणनिस्त्रिंशं कालोत्सृष्टमिवान्तकम् ॥ २६ ॥  
+भ्रान्तावरण-निस्त्रिंशं कालोत्सृष्टम् इवान्तकम् ॥ २६ ॥  
 दीप्यमानमिवादित्यं मत्तवारणविक्रमम् ।  
 अपश्यन् पाण्डवास्तत्र धृष्टद्युम्नश्च पार्षतः ॥ २७ ॥
 </details>
@@ -641,7 +641,7 @@ And the Pandavas, soldiers and Dhrishtadyumna also of Prishata's race beheld him
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य पाञ्चालदायादः प्रतीपमभिधावतः ।  
-शितनिस्त्रिंशहस्तस्य शरावरणधारिणः ॥ २८ ॥  
+शित-निस्त्रिंश-हस्तस्य शरावरणधारिणः ॥ २८ ॥  
 बाणवेगमतीतस्य तथाभ्याशमुपेयुषः ।  
 त्वरन् सेनापतिः क्रुद्धो बिभेद गदया शिरः ॥ २९ ॥
 </details>
@@ -787,7 +787,7 @@ Then that slayer of hostile heroes Samyamani, excited with wrath, struck Prishat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सांयमनिः क्रुद्धः पार्षतं परवीरहा।  
-आजघान त्रिभिर्बाणैस्तोत्रैरिव महाद्विपम् ॥ ३५ ॥
+आजघान त्रिभिर्बाणैस्तोत्रैर् इव महाद्विपम् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -25,7 +25,7 @@ title_full = "046 अभिमन्युके द्वारा लक्ष
 
 यथा वदसि मे सूत एकस्य बहुभिः सह।  
 संग्रामं तुमुलं घोरं जयं चैव महात्मनः ॥ १ ॥  
-अश्रद्धेयमिवाश्चर्यं सौभद्रस्याथ विक्रमम् ।  
+अश्रद्धेयम् इवाश्चर्यं सौभद्रस्याथ विक्रमम् ।  
 किं तु नात्यद्भुतं तेषां येषां धर्मो व्यपाश्रयः ॥ २ ॥
 </details>
 
@@ -101,7 +101,7 @@ After Duryodhana was beaten back and a hundred princes slain, what course was pu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संशुष्कास्याश्चलन्नेत्राः प्रस्विन्ना लोमहर्षणाः ।  
+संशुष्कास्याश्चलन्-नेत्राः प्रस्विन्ना लोमहर्षणाः ।  
 पलायनकृतोत्साहा निरुत्साहा द्विषज्जये ॥ ४ ॥
 </details>
 
@@ -121,7 +121,7 @@ _संजयने कहा—_ महाराज! आपके सभी स
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतान् भ्रातॄन् पितॄन् पुत्रान्‌ सुहृत्सम्बन्धिबान्धवान्।  
+हतान् भ्रातॄन् पितॄन् पुत्रान्‌ सुहृत्-सम्बन्धि-बान्धवान्।  
 उत्सृज्योत्सृज्य संजग्मुस्त्वरयन्तो हयद्विपान् ॥ ५ ॥
 </details>
 
@@ -176,7 +176,7 @@ Beholding them broken and routed, Drona and Drona's son, and Vrihadvala, and Kri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकस्तु सुखसंवृद्धो बाल्याद् दर्पाच्च निर्भयः।  
-इष्वस्त्रविन्महातेजा लक्ष्मणोऽऽर्जुनिमभ्ययात् ॥ ८ ॥
+इष्वस्त्रविन्महातेजा लक्ष्मणोऽऽर्जुनिम् अभ्ययात् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -220,7 +220,7 @@ Other mighty car warriors, turned back for following Duryodhana.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तेऽभिषिषिचुर्बाणैर्मेघा गिरिमिवाम्बुभिः ।  
+तं ते ऽभिषिषिचुर्बाणैर् मेघा गिरिमिवाम्बुभिः ।  
 स तु तान् प्रममाथैको विष्वग्वातो यथाम्बुदान् ॥ १० ॥
 </details>
 
@@ -247,7 +247,7 @@ Other mighty car warriors, turned back for following Duryodhana.
 
 पौत्रं तव च दुर्धर्षं लक्ष्मणं प्रियदर्शनम्।  
 पितुः समीपे तिष्ठन्तं शूरमुद्यतकार्मुकम् ॥ ११ ॥  
-अत्यन्तसुखसंवृद्धं धनेश्वरसुतोपमम् ।  
+अत्यन्त-सुख-संवृद्धं धनेश्वरसुतोपमम् ।  
 आससाद रणे कार्ष्णिर्मत्तो मत्तमिव द्विपम् ॥ १२ ॥
 </details>
 
@@ -283,7 +283,7 @@ All of them then drenched Abhimanyu with showers of arrows, like clouds pouring 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लक्ष्मणेन तु संगम्य सौभद्रः परवीरहा।  
-शरैः सुनिशितैस्तीक्ष्णैर्बाह्वोरुरसि चार्पितः ॥ १३ ॥
+शरैः सुनिशितैस् तीक्ष्णैर् बाह्वोरुरसि चार्पितः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -359,7 +359,7 @@ Thy grandson, the mighty-armed Abhimanyu then, filled with rage like a snake str
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा ततो भल्लं सौभद्रः परवीरहा।  
-उद्बबर्ह महाबाहुर्निर्मुक्तोरगसंनिभम् ॥ १६ ॥
+उद्बबर्ह महा-बाहुर् निर्मुक्तोर् अग-संनिभम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -425,7 +425,7 @@ That shaft, sped by Abhimanyu's arms, cut off the beautiful head, decked with ea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लक्ष्मणं निहतं दृष्ट्वा हाहेत्युच्चुक्रुशुर्जनाः।  
+लक्ष्मणं निहतं दृष्ट्वा हाहेत्युच्चुक्रुशुर् जनाः।  
 ततो दुर्योधनः क्रुद्धः प्रिये पुत्रे निपातिते ॥ १८ ॥  
 घ्नतैनमिति चुक्रोश क्षत्रियान् क्षत्रियर्षभः।
 </details>
@@ -489,7 +489,7 @@ Then Drona, and Kripa, and Karna, and Drona's son and Vrihadvala, and Kritavarma
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तांस्तु विद्ध्वा शितैर्बाणैर्विमुखीकृत्य चार्जुनिः ॥ २० ॥  
+तांस्तु विद्ध्वा शितैर् बाणैर् विमुखी-कृत्य चार्जुनिः ॥ २० ॥  
 वेगेनाभ्यपतत् क्रुद्धः सैन्धवस्य महद् बलम्।
 </details>
 
@@ -553,7 +553,7 @@ Thereupon, the Kalingas, the Nishadas, and the valiant son of Kratha, all clad i
 
 तत् प्रसक्तमिवात्यर्थं युद्धमासीद् विशाम्पते ॥ २२ ॥  
 ततस्तत् कुञ्जरानीकं व्यधमद् धृष्टमार्जुनिः।  
-यथा वायुर्नित्यगतिर्जलदान् शतशोऽम्बरे ॥ २३ ॥
+यथा वायुर् नित्य-गतिर् जलदान् शतशोऽम्बरे ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -617,7 +617,7 @@ Then the son of Arjuna began to destroy that elephant-division as the wind cours
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परमास्त्राणि धुन्वानाः सौभद्रमभिदुद्रुवुः ।  
-तान् निवार्यार्जुनिर्बाणैः क्राथपुत्रमथार्दयत् ॥ २५ ॥
+तान् निवार्यार्जुनिर्बाणैः क्राथ-पुत्र-मथार्दयत् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -643,7 +643,7 @@ Checking all those weapons by means of his own arrows, the son of Arjuna began t
 
 शरौघेणाप्रमेयेण त्वरमाणो जिघांसया ।  
 सधनुर्बाणकेयूरो बाहू समुकुटं शिरः ॥ २६ ॥  
-सच्छत्रध्वजयन्तारं रथं चाश्वान् न्यपातयत्।
+सच्-छत्र-ध्वजयन्तारं रथं चाश्वान् न्यपातयत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

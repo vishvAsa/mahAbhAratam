@@ -924,7 +924,7 @@ This sky is limitless, served by siddhas and Caraṇas, it is delightful and con
 ऊर्ध्वं गतेर् अधस्तात् तु  
 चन्द्रादित्यौ न दृश्यतः।  
 तत्र देवाः स्वयं दीप्ता  
-भास्वराभाग्निवर्चसः ॥ २४ ॥
+भास्वराभाग्नि-वर्चसः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -180,7 +180,7 @@ And in consequence of the illustrious Pandavas being exceedingly virtuous in the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ह्रियमाणे धने तस्मिन् ब्राह्मणः क्रोधमूर्च्छितः।  
-आगम्य खाण्डवप्रस्थमुदक्रोशत् स पाण्डवान् ॥ ६ ॥
+आगम्य खाण्डव-प्रस्थमुदक्रोशत् स पाण्डवान् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -204,8 +204,8 @@ And in consequence of the illustrious Pandavas being exceedingly virtuous in the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ह्रियते गोधनं क्षुद्रैर्नृशंसैरकृतात्मभिः ।  
-प्रसह्य चास्मद्विषयादभ्यधावत पाण्डवाः ॥ ७ ॥
+ह्रियते गोधनं क्षुद्रैर् नृशंसैर् अकृतात्मभिः ।  
+प्रसह्य चास्मद्-विषयाद् अभ्यधावत पाण्डवाः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -275,7 +275,7 @@ The Brahmana said, 'Ye Pandavas, from this your dominion, my kine are even now b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणस्वे हृते चौरैर्धर्मार्थे च विलोपिते।  
-रोरूयमाणे च मयि क्रियतामस्त्रधारणम् ॥ १० ॥
+रोरूयमाणे च मयि क्रियताम् अस्त्र-धारणम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -461,7 +461,7 @@ Summoned by the Brahmana, Arjuna reflected, with a sorrowful heart, Alas, this i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनास्तिक्यं च सर्वेषामस्माकमपि रक्षणे।  
-प्रतितिष्ठेत लोकेऽस्मिन्नधर्मश्चैव नो भवेत् ॥ १७ ॥
+प्रतितिष्ठेत लोके ऽस्मिन्नधर्मश्चैव नो भवेत् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -491,7 +491,7 @@ I should certainly dry up his tears.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनादृत्य तु राजानं गते मयि न संशयः।  
-अजातशत्रोर्नृपतेर्मम चैवानृतं भवेत् ॥ १८ ॥
+अजातशत्रोर् नृपतेर् मम चैवानृतं भवेत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -621,7 +621,7 @@ Dhananjaya, arriving at this resolution, entered the chamber and talked with Yud
 
 ब्राह्मणागम्यतां शीघ्रं यावत् परधनैषिणः ॥ २२ ॥  
 न दूरे ते गताः क्षुद्रास्तावद् गच्छावहे सह।  
-यावन्निवर्तयाम्यद्य चौरहस्ताद् धनं तव ॥ २३ ॥
+यावन्-निवर्तयाम्यद्य चौरहस्ताद् धनं तव ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -683,7 +683,7 @@ I shall accompany thee and restore unto thee thy wealth that hath fallen into th
 ब्राह्मणं समुपाकृत्य यशः प्राप्य च पाण्डवः।  
 ततस्तद् गोधनं पार्थो दत्त्वा तस्मै द्विजातये ॥ २५ ॥  
 आजगाम पुरं वीरः सव्यसाची धनंजयः।  
-सोऽभिवाद्य गुरून् सर्वान् सर्वैश्चाप्यभिनन्दितः ॥ २६ ॥
+सोऽभिवाद्य गुरून् सर्वान् सर्वैश् चाप्यभिनन्दितः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

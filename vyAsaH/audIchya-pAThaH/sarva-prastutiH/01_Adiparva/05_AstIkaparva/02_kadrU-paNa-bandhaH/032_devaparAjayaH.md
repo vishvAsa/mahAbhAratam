@@ -65,7 +65,7 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र चासीदमेयात्मा विद्युदग्निसमप्रभः ।  
+तत्र चासीदमेयात्मा विद्युदग्नि-सम-प्रभः ।  
 भौमनः सुमहावीर्यः सोमस्य परिरक्षिता ॥ ३ ॥
 </details>
 
@@ -95,7 +95,7 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तेन पतगेन्द्रेण पक्षतुण्डनखक्षतः।  
+स तेन पतगेन्द्रेण पक्ष-तुण्ड-नख-क्षतः।  
 मुहूर्तमतुलं युद्धं कृत्वा विनिहतो युधि ॥ ४ ॥
 </details>
 
@@ -176,7 +176,7 @@ And the ranger of the skies making the worlds dark with the dust raised by the h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं संलोडयामास गरुडस्त्रिदिवालयम् ।  
-पक्षतुण्डप्रहारैस्तु देवान् स विददार ह ॥ ७ ॥
+पक्ष-तुण्ड-प्रहारैस् तु देवान् स विददार ह ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -317,8 +317,8 @@ Then the mighty Vayu soon drove away that dust.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षुरप्रैर्ज्वलितैश्चापि चक्रैरादित्यरूपिभिः ।  
-नानाशस्त्रविसर्गैस्तैर्वध्यमानः समन्ततः ॥ १३ ॥
+क्षुरप्रैर् ज्वलितैश् चापि चक्रैरादित्यरूपिभिः ।  
+नाना-शस्त्र-विसर्गैस्तैर्वध्यमानः समन्ततः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ Then the mighty Vayu soon drove away that dust.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते विक्षिप्तास्ततो देवा दुद्रुवुर्गरुडार्दिताः।  
+ते विक्षिप्तास्ततो देवा दुद्रुवुर् गरु-डार्दिताः।  
 नखतुण्डक्षताश्चैव सुस्रुवुः शोणितं बहु ॥ १५ ॥
 </details>
 
@@ -397,7 +397,7 @@ And when the darkness had disappeared, the celestials attacked Garuda. And as he
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 साध्याः प्राचीं सगन्धर्वा वसवो दक्षिणां दिशम्।  
-प्रजग्मुः सहिता रुद्राः पतगेन्द्रप्रधर्षिताः ॥ १६ ॥
+प्रजग्मुः सहिता रुद्राः पत-गेन्द्र-प्रधर्षिताः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -491,7 +491,7 @@ Gifted with great energy, they retreated fighting, looking back every moment on 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् पक्षनखतुण्डाग्रैरभिनद् विनतासुतः ।  
+तान् पक्षनख-तुण्डाग्रैरभिनद् विनतासुतः ।  
 युगान्तकाले संक्रुद्धः पिनाकीव परंतपः ॥ २० ॥
 </details>
 
@@ -547,8 +547,8 @@ And the son of Vinata mangled them with his wings, talons, and beak, like Siva h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान्‌ कृत्वा पतगश्रेष्ठः सर्वानुत्क्रान्तजीवितान्।  
-अतिक्रान्तोऽमृतस्यार्थे सर्वतोऽग्निमपश्यत ॥ २२ ॥
+तान्‌ कृत्वा पतगश्रेष्ठः सर्वानुत्क्रान्त-जीवितान्।  
+अतिक्रान्तो ऽमृतस्यार्थे सर्वतोऽग्निम-पश्यत ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -609,7 +609,7 @@ So ends the thirty-second section in the Astika Parva of the Adi Parva.
 ज्वलन्तमग्निं तममित्रतापनः  
 समास्तरत्पत्ररथो नदीभिः ।  
 ततः प्रचक्रे वपुरन्यदल्पं  
-प्रवेष्टुकामोऽग्निमभिप्रशाम्य ॥ २५ ॥
+प्रवेष्टुकामो ऽग्निमभिप्रशाम्य ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

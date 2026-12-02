@@ -24,7 +24,7 @@ title_full = "043 चराचर प्राणियोंके अधिप
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनुष्याणां तु राजन्यः क्षत्रियो मध्यमो गुणः।  
-कुञ्जरो वाहनानां च सिंहश्चारण्यवासिनाम् ॥ १ ॥  
+कुञ्जरो वाहनानां च सिंहश् चारण्य-वासिनाम् ॥ १ ॥  
 अविः पशूनां सर्वेषामहिस्तु बिलवासिनाम्।  
 गवां गोवृषभश्चैव स्त्रीणां पुरुष एव च ॥ २ ॥
 </details>
@@ -157,7 +157,7 @@ Varuna is the king of the waters. Indra is said to be the king of the Maruts. Ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्कोऽधिपतिरुष्णानां ज्योतिषामिन्दुरुच्यते ।  
-अग्निर्भूतपतिर्नित्यं ब्राह्मणानां बृहस्पतिः ॥ ८ ॥
+अग्निर् भूतपतिर्नित्यं ब्राह्मणानां बृहस्पतिः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -326,7 +326,7 @@ There is no entity that is higher than myself or Vishnu. The great Vishnu, who i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नरकिन्नरयक्षाणां गन्धर्वोरगरक्षसाम् ।  
+नरकिन्नरयक्षाणां गन्धर्वोरग-रक्षसाम् ।  
 देवदानवनागानां सर्वेषामीश्वरो हि सः ॥ १४ ॥
 </details>
 
@@ -354,7 +354,7 @@ He is the ruler of men and Kinnaras and Yakshas and Gandharvas, and Snakes and R
 भगदेवानुयातानां सर्वासां वामलोचना ।  
 माहेश्वरी महादेवी प्रोच्यते पार्वती हि सा ॥ १५ ॥  
 उमां देवीं विजानीध्वं नारीणामुत्तमां शुभाम्।  
-रतीनां वसुमत्यस्तु स्त्रीणामप्सरसस्तथा ॥ १६ ॥
+रतीनां वसुमत्यस्तु स्त्रीणामप्सरसस् तथा ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -530,7 +530,7 @@ Taste is the essence of water. That is seized by the tongue. Soma, who resides i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धारिणी सर्वभूतानां पृथिवी गन्धलक्षणा।  
-स्वरव्यञ्जनसंस्कारा भारती शब्दलक्षणा ॥ २३ ॥
+स्वर-व्यञ्जन-संस्कारा भारती शब्दलक्षणा ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,7 +652,7 @@ The quality of a lighted body is colour.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मलक्षणसंयुक्तमुक्तं वो विधिवन्मया ।  
+धर्म-लक्षण-संयुक्तमुक्तं वो विधिवन्मया ।  
 गुणानां ग्रहणं सम्यग् वक्ष्माम्यहमतः परम् ॥ २८ ॥
 </details>
 

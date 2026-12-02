@@ -130,7 +130,7 @@ The duties of a person who is well off are of one kind. Those of a person who ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सदाचारो मतो धर्मः सन्तस्त्वाचारलक्षणाः।  
+सदाचारो मतो धर्मः सन्तस्त्वाचार-लक्षणाः।  
 साध्यासाध्यं कथं शक्यं सदाचारो ह्यलक्षणः ॥ ५ ॥
 </details>
 
@@ -156,7 +156,7 @@ The acts of the good, thou hast said, constitute righteousness (or duty). The go
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृश्यते हि धर्मरूपेणाधर्मं प्राकृतश्चरन्।  
-धर्मं चाधर्मरूपेण कश्चिदप्राकृतश्चरन् ॥ ६ ॥
+धर्मं चाधर्मरूपेण कश्चिद् अप्राकृतश्चरन् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -259,7 +259,7 @@ When, therefore, all the declarations in the Vedas do not apply equally to all t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते चेत् सर्वप्रमाणं वै प्रमाणं ह्यत्र विद्यते।  
-प्रमाणेऽप्यप्रमाणेन विरुद्धे शास्त्रता कुतः ॥ १० ॥
+प्रमाणे ऽप्यप्रमाणेन विरुद्धे शास्त्रता कुतः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -284,7 +284,7 @@ When, therefore, all the declarations in the Vedas do not apply equally to all t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मस्य क्रियमाणस्य बलवद्भिर्दुरात्मभिः ।  
+धर्मस्य क्रियमाणस्य बलवद्भिर् दुरात्मभिः ।  
 या या विक्रियते संस्था ततः सापि प्रणश्यति ॥ ११ ॥
 </details>
 
@@ -330,7 +330,7 @@ When, however, the Srutis and the Smritis contradict each other, how can either 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गन्धर्वनगराकारः प्रथमं सम्प्रदृश्यते ।  
-अन्वीक्ष्यमाणः कविभिः पुनर्गच्छत्यदर्शनम् ॥ १३ ॥
+अन्वीक्ष्यमाणः कविभिः पुनर्गच्छत्य-दर्शनम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -411,7 +411,7 @@ Others, numbering many, tread in the same path, influenced by diverse other moti
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मो भवति स क्षिप्रं प्रलापस्त्वेव साधुषु।  
-अथैतानाहुरुन्मत्तानपि चावहसन्त्युत ॥ १६ ॥
+अथैतानाहुरुन्मत्तान् अपि चावहसन्त्युत ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

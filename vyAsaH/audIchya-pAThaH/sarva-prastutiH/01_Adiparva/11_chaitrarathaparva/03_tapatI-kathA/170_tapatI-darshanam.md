@@ -325,7 +325,7 @@ At that time, O son of Kunti, Riksha's son, that bull amongst the Kurus, the mig
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्घ्यमाल्योपहाराद्यैर्गन्धैश्च नियतः शुचिः ।  
+अर्घ्यमाल्योपहाराद्यैर् गन्धैश् च नियतः शुचिः ।  
 नियमैरुपवासैश्च तपोभिर्विविधैरपि ॥ १३ ॥  
 शुश्रूषुरनहंवादी शुचिः पौरवनन्दन ।  
 अंशुमन्तं समुद्यन्तं पूजयामास भक्तिमान् ॥ १४ ॥
@@ -541,7 +541,7 @@ And, O Kaurava, Tapana (Surya) himself was resolved upon bestowing his daughter 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चरतो मृगयां तस्य क्षुत्पिपासासमन्वितः।  
+चरतो मृगयां तस्य क्षुत्पिपासा-समन्वितः।  
 ममार राज्ञः कौन्तेय गिरावप्रतिमो हयः ॥ २२ ॥  
 स मृताश्वश्चरन् पार्थ पद्‌भ्यामेव गिरौ नृपः।  
 ददर्शासदृशीं लोके कन्यामायतलोचनाम् ॥ २३ ॥
@@ -571,7 +571,7 @@ While wandering in quest of deer, the excellent steed the king rode, overcome, O
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स एक एकामासाद्य कन्यां परबलार्दनः।  
-तस्थौ नृपतिशार्दूलः पश्यन्नविचलेक्षणः ॥ २४ ॥
+तस्थौ नृपतिशार्दूलः पश्यन्न-विचलेक्षणः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

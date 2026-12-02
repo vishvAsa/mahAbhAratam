@@ -141,7 +141,7 @@ These are the seven forms of the Sarasvati: Suprava, Kanchanakshi, Visala, Manor
 
 पितामहस्य महतो वर्तमाने महामखे।  
 वितते यज्ञवाटे च संसिद्धेषु द्विजातिषु ॥ ५ ॥  
-पुण्याहघोषैर्विमलैर्वेदानां निनदैस्तथा ।  
+पुण्याह-घोषैर् विमलैर् वेदानां निनदैस्तथा ।  
 देवेषु चैव व्यग्रेषु तस्मिन् यज्ञविधौ तदा ॥ ६ ॥
 </details>
 
@@ -339,7 +339,7 @@ Hearing these words, the divine Brahman cheerfully thought of Sarasvati.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुप्रभा नाम राजेन्द्र नाम्ना तत्र सरस्वती ॥ १३ ॥  
-तां दृष्ट्वा मुनयस्तुष्टास्त्वरायुक्तां सरस्वतीम्।  
+तां दृष्ट्वा मुनयस् तुष्टास् त्वरायुक्तां सरस्वतीम्।  
 पितामहं मानयन्तीं क्रतुं ते बहु मेनिरे ॥ १४ ॥
 </details>
 
@@ -621,7 +621,7 @@ Auddalaka had also, O Bharata, performed a sacrifice. A large concourse of Munis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूज्यमाना मुनिगणैर्वल्कलाजिनसंवृतैः ।  
+पूज्यमाना मुनि-गणैर् वल्क-लाजिन-संवृतैः ।  
 मनोरमेति विख्याता सा हि तैर्मनसा कृता ॥ २५ ॥
 </details>
 

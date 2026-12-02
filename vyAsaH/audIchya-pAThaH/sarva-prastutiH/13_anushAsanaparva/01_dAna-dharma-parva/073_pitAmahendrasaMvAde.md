@@ -24,7 +24,7 @@ title_full = "073 ब्रह्माजीका इन्द्रसे ग
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योऽयं प्रश्नस्त्वया पृष्टो गोप्रदानादिकारितः।  
-नास्ति प्रष्टास्ति लोकेऽस्मिंस्त्वत्तोऽन्यो हि शतक्रतो ॥ १ ॥
+नास्ति प्रष्टास्ति लोके ऽस्मिंस्त्वत्तो ऽन्यो हि शतक्रतो ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -329,7 +329,7 @@ Such men are incapable of beholding in even imagination the region of kine that 
 सदा प्रवादी ब्राह्मणेष्वात्तवैरो  
 दोषैरेतैर्यश्च युक्तो दुरात्मा ॥ १४ ॥  
 न मित्रध्रुङ्‌नैकृतिकः कृतघ्नः  
-शठोऽनृजुर्धर्मविद्वेषकश्च ।  
+शठो ऽनृजुर्-धर्म-विद्वेषकश्च ।  
 न ब्रह्महा मनसापि प्रपश्येद्  
 गवां लोकं पुण्यकृतां निवासम् ॥ १५ ॥
 </details>
@@ -381,7 +381,7 @@ Such men are incapable of beholding in even imagination the region of kine that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दायाद्यलब्धैरर्थैर्यो गाः क्रीत्वा सम्प्रयच्छति।  
+दायाद्य्-अलब्धैरर्थैर्यो गाः क्रीत्वा सम्प्रयच्छति।  
 धर्मार्जितान्‌ धनैः क्रीतान् स लोकानाप्नुतेऽक्षयान् ॥ १७ ॥
 </details>
 
@@ -443,7 +443,7 @@ He, who makes a gift of a cow, having acquired it with wealth won at dice, enjoy
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दायाद्याद्‌ याः स्म वै गावो न्यायपूर्वैरुपार्जिताः।  
+दायाद्याद्‌ याः स्म वै गावो न्याय-पूर्वैर् उपार्जिताः।  
 प्रदद्यात् ताः प्रदातॄणां सम्भवन्त्यपि च ध्रुवाः ॥ १९ ॥
 </details>
 
@@ -469,7 +469,7 @@ They that make gifts of kine so acquired obtain many eternal regions of felicity
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिगृह्य तु यो दद्याद् गाः संशुद्धेन चेतसा।  
-तस्यापीहाक्षयाल्लोँकान् ध्रुवान्‌ विद्धि शचीपते ॥ २० ॥
+तस्यापीहाक्षयाल् लोँकान् ध्रुवान्‌ विद्धि शचीपते ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -530,7 +530,7 @@ One, again, should not, in even one's mind, do an injury to a cow.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न जातु ब्राह्मणो वाच्यो यदवाच्यं शचीपते।  
-मनसा गोषु न द्रुह्येद् गोवृत्तिर्गोऽनुकल्पकः ॥ २२ ॥  
+मनसा गोषु न द्रुह्येद् गो-वृत्तिर्गोऽनुकल्पकः ॥ २२ ॥  
 सत्ये धर्मे च निरतस्तस्य शक्र फलं शृणु।  
 गोसहस्रेण समिता तस्य धेनुर्भवत्युत ॥ २३ ॥
 </details>
@@ -892,9 +892,9 @@ That man, who sells himself and with the proceeds thereof purchases kine and giv
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रोम्णि रोम्णि महाभाग लोकाश्चास्याऽक्षयाःस्मृताः।  
+रोम्णि रोम्णि महाभाग लोकाश् चास्याऽक्षयाः स्मृताः।  
 संग्रामेष्वर्जयित्वा तु यो वै गाः सम्प्रयच्छति।  
-आत्मविक्रयतुल्यास्ताः शाश्वता विद्धि कौशिक ॥ ३६ ॥
+आत्म-विक्रय-तुल्यास्ताः शाश्वता विद्धि कौशिक ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1123,7 +1123,7 @@ As Ganga is the foremost of all streams, even so is a Kapila cow the foremost of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दत्त्वा धेनुं सुव्रतां साधुदोहां  
-कल्याणवत्सामपलायिनीं च ।  
+कल्याणवत् सामपलायिनीं च ।  
 यावन्ति रोमाणि भवन्ति तस्या-  
 स्तावन्ति वर्षाणि भवन्त्यमुत्र ॥ ४४ ॥
 </details>
@@ -1201,7 +1201,7 @@ Abstaining from all food and living only upon water for three nights, and sleepi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्वमेधक्रतोस्तुल्यं फलं भवति शाश्वतम्।  
+अश्वमेध-क्रतोस् तुल्यं फलं भवति शाश्वतम्।  
 मृत्युकाले सहस्राक्ष यां वृत्तिमनुकाङ्‌क्षते ॥ ४७ ॥
 </details>
 

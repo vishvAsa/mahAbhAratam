@@ -56,7 +56,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो हते दशग्रीवे देवाः सर्षिपुरोगमाः।  
-आशीर्भिर्जययुक्ताभिरानर्चुस्तं महाभुजम् ॥ २ ॥
+आशीर्भिर्जय-युक्ताभिर् आनर्चुस् तं महाभुजम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -107,8 +107,8 @@ O princess of Mithila whether thou art chaste or unchaste, I dare not enjoy thee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूजयित्वा यथा रामं प्रतिजग्मुर्यथागतम्।  
-तन्महोत्सवसंकाशमासीदाकाशमच्युत ॥ ४ ॥
+पूजयित्वा यथा रामं प्रतिजग्मुर् यथागतम्।  
+तन्-महोत्सव-संकाशमासीद् आकाशम् अच्युत ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -206,7 +206,7 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतच्छ्रुत्वा वचस्तस्मादवतीर्य रथोत्तमात् ।  
-बाष्पेणापिहितां सीतां ददर्शेक्ष्वाकुनन्दनः ॥ ८ ॥
+बाष्पेणापिहितां सीतां ददर्शेक्ष्वाकु-नन्दनः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -398,7 +398,7 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो देवो विशुद्धात्मा विमानेन चतुर्मुखः।  
-पद्मयोनिर्जगत्स्रष्टा दर्शयामास राघवम् ॥ १७ ॥
+पद्मयोनिर्-जगत्-स्रष्टा दर्शयामास राघवम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -437,7 +437,7 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजा दशरथश्चैव दिव्यभास्वरमूर्तिमान् ।  
+राजा दशरथश्चैव दिव्यभास्वर-मूर्तिमान् ।  
 विमानेन महार्हेण हंसयुक्तेन भास्वता ॥ १९ ॥
 </details>
 
@@ -457,7 +457,7 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽन्तरिक्षं तत् सर्वं देवगन्धर्वसंकुलम्।  
+ततोऽन्तरिक्षं तत् सर्वं देव-गन्धर्वसंकुलम्।  
 शुशुभे तारकाचित्रं शरदीव नभस्तलम् ॥ २० ॥
 </details>
 
@@ -537,7 +537,7 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्निरापस्तथाऽऽकाशं पृथिवी वायुरेव च।  
+अग्निर् आपस्तथाऽऽकाशं पृथिवी वायुरेव च।  
 विमुञ्चन्तु मम प्राणान् यदि पापं चराम्यहम् ॥ २४ ॥
 </details>
 
@@ -563,7 +563,7 @@ The princess of Mithila is sinless!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथाहं त्वदृते वीर नान्यं स्वप्नेऽप्यचिन्तयम्।  
-तथा मे देवनिर्दिष्टस्त्वमेव हि पतिर्भव ॥ २५ ॥
+तथा मे देवनिर्दिष्टस्त्वम् एव हि पतिर्भव ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1018,7 +1018,7 @@ And that chastiser of foes then gave a boon to Avindhya. And he also bestowed bo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमुवाच ततो ब्रह्मा देवैः शक्रपुरोगमैः ॥ ४१ ॥  
-कौसल्यामातरिष्टांस्ते वरानद्य ददानि कान्।
+कौसल्यामातर् इष्टांस् ते वरानद्य ददानि कान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1136,7 +1136,7 @@ And, O Hanuman of yellow eyes, let celestial viands and drinks be ever available
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिव्यास्त्वामुपभोगाश्च मत्प्रसादकृताः सदा ॥ ४५ ॥  
+दिव्यास्त्वामुपभोगाश् च मत्प्रसादकृताः सदा ॥ ४५ ॥  
 उपस्थास्यन्ति हनुमन्निति स्म हरिलोचन।
 </details>
 
@@ -1162,7 +1162,7 @@ And, O Hanuman of yellow eyes, let celestial viands and drinks be ever available
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते प्रेक्षमाणानां तेषामक्लिष्टकर्मणाम् ॥ ४६ ॥  
+ततस्ते प्रेक्षमाणानां तेषामक्लिष्ट-कर्मणाम् ॥ ४६ ॥  
 अन्तर्धानं ययुर्देवाः सर्वे शक्रपुरोगमाः।
 </details>
 
@@ -1195,7 +1195,7 @@ And, O Hanuman of yellow eyes, let celestial viands and drinks be ever available
 
 दृष्ट्वा रामं तु जानक्या संगतं शक्रसारथिः ॥ ४७ ॥  
 उवाच परमप्रीतः सुहृन्मध्य इदं वचः।  
-देवगन्धर्वयक्षाणां मानुषासुरभोगिनाम् ॥ ४८ ॥  
+देव-गन्धर्व-यक्षाणां मानुषासुरभोगिनाम् ॥ ४८ ॥  
 अपनीतं त्वया दुःखमिदं सत्यपराक्रम।
 </details>
 
@@ -1230,7 +1230,7 @@ And beholding Rama united with the daughter of Janaka, the charioteer of Sakra, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सदेवासुरगन्धर्वा यक्षराक्षसपन्नगाः ॥ ४९ ॥  
+सदेवासुरगन्धर्वा यक्ष-राक्षस-पन्नगाः ॥ ४९ ॥  
 कथयिष्यन्ति लोकास्त्वां यावद् भूमिर्धरिष्यति।
 </details>
 
@@ -1261,7 +1261,7 @@ As long, therefore, as the Earth will hold together, so long will all creatures 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्येवमुक्त्वानुज्ञाप्य रामं शस्त्रभृतां बरम् ॥ ५० ॥  
+इत्य् एवम् उक्त्वानुज्ञाप्य रामं शस्त्रभृतां बरम् ॥ ५० ॥  
 सम्पूज्यापाक्रमत् तेन रथेनादित्यवर्चसा ।
 </details>
 
@@ -1436,7 +1436,7 @@ And after all the monkey-chiefs, and the apes with bovine tails, and the bears, 
 विभीषणेनानुगतः सुग्रीवसहितस्तदा ॥ ५७ ॥  
 पुष्पकेण विमानेन वैदेह्या दर्शयन् वनम्।  
 किष्किन्धां तु समासाद्य रामः प्रहरतां वरः ॥ ५८ ॥  
-अङ्गदं कृतकर्माणं यौवराज्येऽभ्यषेचयत् ।
+अङ्गदं कृतकर्माणं यौवराज्ये ऽभ्यषेचयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1656,7 +1656,7 @@ And Bharata and Shatrughna also, united with their eldest brother, and beholding
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मै तद् भरतो राज्यमागतायातिसत्कृतम्।  
+तस्मै तद् भरतो राज्यम् आगतायाति-सत्-कृतम्।  
 न्यासं निर्यातयामास युक्तः परमया मुदा ॥ ६५ ॥
 </details>
 
@@ -1683,7 +1683,7 @@ And Bharata and Shatrughna also, united with their eldest brother, and beholding
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तं वैष्णवे शूंर नक्षत्रेऽभिमतेऽहनि।  
+ततस्तं वैष्णवे शूंर नक्षत्रे ऽभिमतेऽहनि।  
 वसिष्ठो वामदेवश्च सहितावभ्यषिञ्चताम् ॥ ६६ ॥
 </details>
 

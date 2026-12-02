@@ -24,7 +24,7 @@ title_full = "042 विपुलका गुरुकी आज्ञासे
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विपुलस्त्वकरोत् तीव्रं तपः कृत्वा गुरोर्वचः।  
-तपोयुक्तमथात्मानममन्यत स वीर्यवान् ॥ १ ॥
+तपो-युक्तमथात्मानम् अमन्यत स वीर्यवान् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -253,7 +253,7 @@ Ruchi, of very superior complexion, having attached those flowers to her hair, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुष्पाणि तानि दृष्ट्वा तु तदाङ्गेन्द्रवराङ्गना।  
+पुष्पाणि तानि दृष्ट्वा तु तदाङ्गेन्द्र-वराङ्गना।  
 भगिनीं चोदयामास पुष्पार्थे चारुलोचना ॥ १० ॥
 </details>
 
@@ -284,7 +284,7 @@ Beholding those flowers on her hair the queen of the Angas, possessed of beautif
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा भर्त्रे सर्वमाचष्ट रुचिः सुरुचिरानना।  
-भगिन्या भाषितं सर्वमृषिस्तच्चाभ्यनन्दत ॥ ११ ॥
+भगिन्या भाषितं सर्व-मृषिस्तच्चाभ्यनन्दत ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -448,7 +448,7 @@ Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रैकस्तूर्णमगमत् तत्पदे च विवर्तयन्।  
+तत्रैकस्तूर्णम् अगमत् तत्पदे च विवर्तयन्।  
 एकस्तु न तदा राजंश्चक्रतुः कलहं ततः ॥ १८ ॥
 </details>
 
@@ -473,7 +473,7 @@ Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वं शीघ्रं गच्छसीत्येकोऽब्रवीन्नेति तथा परः।  
+त्वं शीघ्रं गच्छसीत्य् एकोऽब्रवीन् नेति तथा परः।  
 नेति नेति च तौ राजन् परस्परमथोचतुः ॥ १९ ॥
 </details>
 
@@ -498,7 +498,7 @@ Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्विस्पर्धतोरेवं शपथोऽयमभूत् तदा ।  
+तयोर् विस्पर्धतोरेवं शपथोऽयमभूत् तदा ।  
 सहसोद्दिश्य विपुलं ततो वाक्यमथोचतुः ॥ २० ॥
 </details>
 
@@ -630,7 +630,7 @@ What is the sin of which I have been guilty that both these persons should refer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः षडन्यान् पुरुषानक्षैः काञ्चनराजतैः।  
-अपश्यद्‌ दीव्यमानान् वै लोभहर्षान्वितांस्तथा ॥ २५ ॥  
+अपश्यद्‌ दीव्यमानान् वै लोभ-हर्षान्वितांस् तथा ॥ २५ ॥  
 कुर्वतः शपथं तेन यः कृतो मिथुनेन तु।  
 विपुलं वै समुद्दिश्य तेऽपि वाक्यमथाब्रुवन् ॥ २६ ॥
 </details>
@@ -724,7 +724,7 @@ Indeed, their words had reference in the same way to Vipula, 'He amongst us who,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्प्रदध्यौ तथा राजन्नग्नावग्निरिवाहितः ।  
+सम्प्रदध्यौ तथा राजन्नग्नावग्निर् इवाहितः ।  
 दह्यमानेन मनसा शापं श्रुत्वा तथाविधम् ॥ २९ ॥
 </details>
 

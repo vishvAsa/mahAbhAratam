@@ -83,7 +83,7 @@ That kingdom enjoys true felicity where the invisible fears of the subjects are 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 मुचुकुन्दस्य संवादं राज्ञो वैश्रवणस्य च ॥ ३ ॥
 </details>
 
@@ -109,7 +109,7 @@ In this connection is cited the old narrative of the discourse between king Much
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुचुकुन्दो विजित्येमां पृथिवी पृथिवीपतिः।  
-जिज्ञासमानः स्वबलमभ्ययादलकाधिपम् ॥ ४ ॥
+जिज्ञासमानः स्व-बलमभ्ययादलकाधिपम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -327,7 +327,7 @@ Why dost thou act so proudly, aided by Brahmana might?'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुचुकुन्दस्ततः क्रुद्धः प्रत्युवाच धनेश्वरम्।  
-न्यायपूर्वमसंरब्धमसम्भ्रान्तमिदं वचः ॥ १२ ॥
+न्याय-पूर्वम् असंरब्धमसम्भ्रान्तम् इदं वचः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -495,7 +495,7 @@ _मुचुकुन्द बोले—_ राजाधिराज! म�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वैश्रवणो राजा विस्मयं परमं ययौ।  
-क्षत्रधर्मे स्थितं दृष्ट्वा मुचुकुन्दमसम्भ्रमम् ॥ १९ ॥
+क्षत्रधर्मे स्थितं दृष्ट्वा मुचुकुन्दम् असम्भ्रमम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -522,7 +522,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो राजा मुचुकुन्दः सोऽन्वशासद् वसुन्धराम्।  
-बाहुवीर्यार्जितां सम्यक्‌क्षत्रधर्ममनुव्रतः ॥ २० ॥
+बाहुवीर्यार्जितां सम्यक्‌क्षत्र-धर्मम् अनुव्रतः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -571,7 +571,7 @@ That virtuous king who rules his kingdom, aided by and yielding precedence to th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्योदकी ब्राह्मणःस्यान्नित्यशस्त्रश्च क्षत्रियः ।  
+नित्योदकी ब्राह्मणःस्यान्नित्य-शस्त्रश् च क्षत्रियः ।  
 तयोर्हि सर्वमायत्तं यत् किञ्चिज्जगतीगतम् ॥ २२ ॥
 </details>
 

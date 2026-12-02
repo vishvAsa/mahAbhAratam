@@ -97,8 +97,8 @@ _भीष्मजी कहते हैं—_ भीमसेन यह च�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एष ह्यस्य महाबाहुस्तेजोंऽशश्च हरेर्ध्रुवम्।  
-तमेव पुनरादातुमिच्छत्युत तथा विभुः ॥ ३ ॥
+एष ह्यस्य महा-बाहुस्तेजोंऽशश्च हरेर्ध्रुवम्।  
+तमेव पुनर्-आदातुमिच्छत्युत तथा विभुः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ O Bhima, what king is there on earth that would dare abuse me thus, as this wret
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 येनैष कुरुशार्दूल शार्दूल इव चेदिराट्।  
-गर्जत्यतीव दुर्बुद्धिः सर्वानस्मानचिन्तयन् ॥ ४ ॥
+गर्जत्यतीव दुर्बुद्धिः सर्वान् अस्मानचिन्तयन् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -169,7 +169,7 @@ In consequence of this, O tiger of the Kuru race, this tiger-like king of Chedi,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो न ममृषे चैद्यस्तद् भीष्मवचनं तदा।  
-उवाच चैनं संक्रुद्धः पुनर्भीष्ममथोत्तरम् ॥ ५ ॥
+उवाच चैनं संक्रुद्धः पुनर्-भीष्म-मथोत्तरम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,7 +312,7 @@ Praise thou this excellent of kings, Darada, the ruler of Valhika, who rent this
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वङ्गाङ्गविषयाध्यक्षं सहस्राक्षसमं बले ।  
+वङ्गाङ्ग-विषयाध्यक्षं सहस्राक्षसमं बले ।  
 स्तुहि कर्णमिमं भीष्म महाचापविकर्षणम् ॥ ९ ॥
 </details>
 
@@ -362,7 +362,7 @@ Praise thou this excellent of kings, Darada, the ruler of Valhika, who rent this
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वासवप्रतिमो येन जरासंधोऽतिदुर्जयः ।  
+वासवप्रतिमो येन जरासंधो ऽतिदुर्जयः ।  
 विजितो बाहुयुद्धेन देहभेदं च लम्भितः ॥ ११ ॥
 </details>
 
@@ -659,7 +659,7 @@ And, O Bhishma, if thy mind is always inclined to sing the praises of others, wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मनिन्दाऽऽत्मपूजा च परनिन्दा परस्तवः।  
-अनाचरितमार्याणां वृत्तमेतच्चतुर्विधम् ॥ २४ ॥
+अनाचरितमार्याणां वृत्तम् एतच् चतुर्-विधम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -795,7 +795,7 @@ Perhaps, O Bharata, this thy inclination is not conformable to thy true nature, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूलिङ्गशकुनिर्नाम पार्श्वे हिमवतः परे।  
-भीष्म तस्याः सदा वाचः श्रूयन्तेऽर्थविगर्हिताः ॥ २८ ॥
+भीष्म तस्याः सदा वाचः श्रूयन्ते ऽर्थविगर्हिताः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -972,7 +972,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इच्छतां किल नामाहं जीवाम्येषां महीक्षिताम्।  
-सोऽहं न गणयाम्येतांस्तृणेनापि नराधिपान् ॥ ३४ ॥
+सोऽहं न गणयाम्य् एतांस् तृणेनापि नराधिपान् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1162,7 +1162,7 @@ Whether I be slain like an animal or burnt in a fire of grass and straw, thus do
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एष तिष्ठति गोविन्दः पूजितोऽस्माभिरच्युतः।  
+एष तिष्ठति गोविन्दः पूजितोऽस्माभिर् अच्युतः।  
 यस्य वस्त्वरते बुद्धिर्मरणाय स माधवम् ॥ ४१ ॥  
 कृष्णमाह्वयतामद्य युद्धे चक्रगदाधरम् ।  
 यादवस्यैव देवस्य देहं विशतु पातितः ॥ ४२ ॥

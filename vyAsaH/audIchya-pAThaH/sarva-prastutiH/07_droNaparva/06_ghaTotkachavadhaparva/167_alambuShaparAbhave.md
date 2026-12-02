@@ -54,7 +54,7 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहदेवस्तु राधेयं विद््ध्वा नवभिराशुगैः।  
-पुनर्विव्याध दशभिर्विशिखैर्नतपर्वभिः ॥ २ ॥
+पुनर्विव्याध दशभिर् विशिखैर् नत-पर्वभिः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -204,8 +204,8 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गदां विनिहतां दृष्ट्वा सहदेवस्त्वरान्वितः।  
-शक्तिं चिक्षेप कर्णाय तामप्यस्याच्छिनच्छरैः ॥ ९ ॥
+गदां विनिहतां दृष्ट्वा सहदे वस्त्वरान्वितः।  
+शक्तिं चिक्षेप कर्णाय ताम् अप्य् अस्याच्छिनच् छरैः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -224,7 +224,7 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ससम्भ्रमं ततस्तूर्णमवप्लुत्य रथोत्तमात् ।  
+ससम्भ्रमं ततस् तूर्णम् अवप्लुत्य रथोत्तमात् ।  
 सहदेवो महाराज दृष्ट्वा कर्णं व्यवस्थितम् ॥ १० ॥  
 रथचक्रं प्रगृह्याजौ मुमोचाधिरथिं प्रति।
 </details>
@@ -253,7 +253,7 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदापतद् वै सहसा कालचक्रमिवोद्यतम् ॥ ११ ॥  
-शरैरनेकसाहस्रैराच्छिनत् सूतनन्दनः ।
+शरैर् अनेक-साहस्रैराच्छिनत् सूतनन्दनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -279,7 +279,7 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंस्तु निहते चक्रे सूतजेन महात्मना ॥ १२ ॥  
-ईषादण्डकयोक्त्रांश्च युगानि विविधानि च।  
+ईषाद् अण्डक-योक्त्रांश् च युगानि विविधानि च।  
 हस्त्यङ्गानि तथाश्वांश्च मृतांश्च पुरुषान् बहुन् ॥ १३ ॥  
 चिक्षेप कर्णमुद्दिश्य कर्णस्तान् व्यधमच्छरैः।
 </details>
@@ -484,7 +484,7 @@ The slayer of foes, that mighty car-warrior, devoted to truth, slew not the son 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहदेवस्ततो राजन् विमनाः शरपीडितः।  
-कर्णवाक्छरतप्तश्च जीवितान्निरविद्यत ॥ २१ ॥
+कर्ण-वाक्छरतप्तश् च जीवितान्निरविद्यत ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -688,7 +688,7 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शतानीकमथायान्तं मद्रराजो महामृधे ।  
-विशिखैर्बहुभिर्विद््ध्वा ततो निन्ये यमक्षयम् ॥ ३० ॥
+विशिखैर् बहुभिर् विद््ध्वा ततो निन्ये यमक्षयम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -848,7 +848,7 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ तु प्रत्युद्ययौ राजन् राक्षसेन्द्रो ह्यलम्बुषः ॥ ३७ ॥  
-अष्टचक्रसमायुक्तमास्थाय प्रवरं रथम् ।
+अष्ट-चक्र-समायुक्तम् आस्थाय प्रवरं रथम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -873,9 +873,9 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तुरङ्गममुखैर्युक्तं पिशाचैर्घोरदर्शनैः ॥ ३८ ॥  
+तुरङ्गम-मुखैर् युक्तं पिशाचैर्घोरदर्शनैः ॥ ३८ ॥  
 लोहितार्द्रपताकं तं रक्तमाल्यविभूषितम् ।  
-कार्ष्णायसमयं घोरमृक्षचर्मसमावृतम् ॥ ३९ ॥
+कार्ष्णायसमयं घोर-मृक्ष-चर्म-समावृतम् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,7 +904,7 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रौद्रेण चित्रपक्षेण विवृताक्षेण कूजता।  
-ध्वजेनोच्छ्रितदण्डेन गृध्रराजेन राजता ॥ ४० ॥  
+ध्वजेनोच्छ्रित-दण्डेन गृध्रराजेन राजता ॥ ४० ॥  
 स बभौ राक्षसो राजन् भिन्नाञ्जनचयोपमः।
 </details>
 
@@ -931,7 +931,7 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुरोधार्जुनमायान्तं प्रभञ्जनमिवाद्रिराट् ॥ ४१ ॥  
+रुरोधार्जुनमायान्तं प्रभञ्जनम् इवाद्रिराट् ॥ ४१ ॥  
 किरन् बाणगणान् राजन् शतशोऽर्जुनमूर्धनि।
 </details>
 
@@ -959,7 +959,7 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 अतितीव्रं महद् युद्धं नरराक्षसयोस्तदा ॥ ४२ ॥  
 द्रष्टॄणां प्रीतिजननं सर्वेषां तत्र भारत।  
-गृध्रकाकबलोलूककङ्कगोमायुहर्षणम् ॥ ४३ ॥
+गृध्रकाक-बलोलूक-कङ्क-गोमायुहर्षणम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1013,7 +1013,7 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सारथिं च त्रिभिर्बाणैस्त्रिभिरेव त्रिवेणुकम्।  
+सारथिं च त्रिभिर्बाणैस्त्रिभिर् एव त्रिवेणुकम्।  
 धनुरेकेन चिच्छेद चतुर्भिश्चतुरो हयान् ॥ ४५ ॥
 </details>
 
@@ -1053,7 +1053,7 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथैनं निशितैर्बाणैश्चतुर्भिर्भरतर्षभ ।  
+अथैनं निशितैर् बाणैश् चतुर्भिर् भरतर्षभ ।  
 पार्थोऽविध्यद् राक्षसेन्द्रं स विद्धः प्राद्रवद् भयात् ॥ ४७ ॥
 </details>
 

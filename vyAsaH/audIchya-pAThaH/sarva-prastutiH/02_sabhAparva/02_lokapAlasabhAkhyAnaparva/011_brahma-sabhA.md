@@ -66,7 +66,7 @@ _नारदजी कहते हैं—_ तात भारत! अब �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरा देवयुगे राजन्नादित्यो भगवान् दिवः।  
-आगच्छन्मानुषं लोकं दिदृक्षुर्विगतक्लमः ॥ २ ॥  
+आगच्छन्मानुषं लोकं दिदृक्षुर् विगत-क्लमः ॥ २ ॥  
 चरन् मानुषरूपेण सभां दृष्ट्वा स्वयम्भुवः।  
 स तामकथयन्मह्यं ब्राह्मीं तत्त्वेन पाण्डव ॥ ३ ॥
 </details>
@@ -138,7 +138,7 @@ It was on that occasion, O son of Pandu, that the god of day spoke unto me, O bu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा गुणानहं तस्याः सभायाः पाण्डवर्षभ।  
-दर्शनेप्सुस्तथा राजन्नादित्यमिदमब्रुवम् ॥ ५ ॥
+दर्शनेप्सुस्तथा राजन्न् आदित्यम् इदम् अब्रुवम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -199,7 +199,7 @@ I then asked Aditya, saying,--O exalted one, I desire to behold the sacred Sabha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तन्मम वचः श्रुत्वा सहस्रांशुर्दिवाकरः।  
+स तन्मम वचः श्रुत्वा सहस्रांशुर् दिवाकरः।  
 प्रोवाच भरतश्रेष्ठ व्रतं वर्षसहस्रिकम् ॥ ८ ॥  
 ब्रह्मव्रतमुपास्स्व त्वं प्रयतेनान्तरात्मना ।  
 ततोऽहं हिमवत्पृष्ठे समारब्धो महाव्रतम् ॥ ९ ॥
@@ -272,7 +272,7 @@ Repairing then to the breast of the Himavat, I commenced that great vow, and aft
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवंरूपेति सा शक्या न निर्देष्टुं नराधिप।  
-क्षणेन हि बिभर्त्यन्यदनिर्देश्यं वपुस्तथा ॥ ११ ॥
+क्षणेन हि बिभर्त्यन्यद-निर्देश्यं वपुस्तथा ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,7 +395,7 @@ It doth not seem to be supported on columns, it knoweth no deterioration, being 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिव्यैर्नानाविधैर्भावैर्भासद्भिरमितप्रभैः ॥ १५ ॥  
+दिव्यैर् नाना-विधैर् भावैर् भासद्भिर् अमित-प्रभैः ॥ १५ ॥  
 अति चन्द्रं च सूर्यं च शिखिनं च स्वयम्प्रभा।  
 दीप्यते नाकपृष्ठस्था भर्त्सयन्तीव भास्करम् ॥ १६ ॥
 </details>
@@ -472,7 +472,7 @@ It doth not seem to be supported on columns, it knoweth no deterioration, being 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भृगुरत्रिर्वसिष्ठश्च गौतमोऽथ तथाङ्गिराः ।  
+भृगुरत्रिर् वसिष्ठश् च गौतमोऽथ तथाङ्गिराः ।  
 पुलस्त्यश्च क्रतुश्चैव प्रह्रादः कर्दमस्तथा ॥ १९ ॥
 </details>
 
@@ -548,7 +548,7 @@ Intelligence, Space, Knowledge, Air, Heat, Water, Earth, Sound, Touch, Form, Tas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अगस्त्यश्च महातेजा मार्कण्डेयश्च वीर्यवान्।  
-जमदग्निर्भरद्वाजः संवर्तश्च्यवनस्तथा ॥ २२ ॥
+जमद्-अग्निर्भरद्वाजः संवर्तश् च्यवनस् तथा ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -724,7 +724,7 @@ The twenty tribes of the Gandharvas and Apsaras, as also their seven other tribe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मन्त्रो रथन्तरं चैव हरिमान् वसुमानपि।  
-आदित्याः साधिराजानो नामद्वन्द्वैरुदाहृताः ॥ ३० ॥
+आदित्याः साधिराजानो नाम-द्वन्द्वैर् उदाहृताः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -904,8 +904,8 @@ The twenty tribes of the Gandharvas and Apsaras, as also their seven other tribe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संवत्सराः पञ्च युगमहोरात्रश्चतुर्विधः ।  
-कालचक्रं च तद् दिव्यं नित्यमक्षयमव्ययम् ॥ ३८ ॥  
+संवत्सराः पञ्च युगम् अहो-रात्रश् चतुर्-विधः ।  
+कालचक्रं च तद् दिव्यं नित्य-मक्षयम् अव्ययम् ॥ ३८ ॥  
 धर्मचक्रं तथा चापि नित्यमास्ते युधिष्ठिर।
 </details>
 
@@ -942,7 +942,7 @@ O Yudhishthira;
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अदितिर्दितिर्दनुश्चैव सुरसा विनता इरा ॥ ३९ ॥  
+अदितिर्दितिर् दनुश्चैव सुरसा विनता इरा ॥ ३९ ॥  
 कालिका सुरभी देवी सरमा चाथ गौतमी ॥ ४० ॥  
 प्रभा कद्रूश्च वै देव्यौ देवतानां च मातरः।  
 रुद्राणी श्रीश्च लक्ष्मीश्च भद्रा षष्ठी तथापरा ॥ ४१ ॥  
@@ -1018,7 +1018,7 @@ The Adityas, Vasus, Rudras, Marutas, Aswinas, the Viswadevas Sadhyas, and the Pi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितॄणां च गणान् विद्धि सप्तैव पुरुषर्षभ।  
-मूर्तिमन्तो हि चत्वारस्त्रयश्चाप्यशरीरिणः ॥ ४५ ॥
+मूर्तिमन्तो हि चत्वारस् त्रयश्चाप्यशरीरिणः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1271,8 +1271,8 @@ And all the dwellers in heaven repairing thither behold the Supreme Deity when t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतिथीनागतान् देवान् दैत्यान् नागांस्तथा द्विजान्।  
-यक्षान् सुपर्णान् कालेयान् गन्धर्वाप्सरसस्तथा ॥ ५६ ॥  
-महाभागानमितधीर्ब्रह्मा लोकपितामहः ।  
+यक्षान् सुपर्णान् कालेयान् गन्धर्वाप्सरसस् तथा ॥ ५६ ॥  
+महाभागानमितधीर् ब्रह्मा लोकपितामहः ।  
 दयावान् सर्वभूतेषु यथार्हं प्रतिपद्यते ॥ ५७ ॥
 </details>
 
@@ -1299,8 +1299,8 @@ And, O king of men, the Grandsire of all created beings, the Soul of the univers
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिगृह्य तु विश्वात्मा स्वयम्भूरमितद्युतिः।  
-सान्त्वमानार्थसम्भोगैर्युनक्ति मनुजाधिप ॥ ५८ ॥
+प्रतिगृह्य तु विश्वात्मा स्वयम्-भूरमितद्-युतिः।  
+सान्त्व-मानार्थ-सम्भोगैर् युनक्ति मनुजाधिप ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

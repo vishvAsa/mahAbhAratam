@@ -25,9 +25,9 @@ title_full = "065 दुर्योधनकी दशा देखकर अ�
 
 वार्तिकाणां सकाशात् तु श्रुत्वा दुर्योधनं हतम्।  
 हतशिष्टास्ततो राजन् कौरवाणां महारथाः ॥ १ ॥  
-विनिर्भिन्नाः शितैर्बाणैर्गदातोमरशक्तिभिः ।  
+विनिर्भिन्नाः शितैर्बाणैर्गदातो मर-शक्तिभिः ।  
 अश्वत्थामा कृपश्चैव कृतवर्मा च सात्वतः ॥ २ ॥  
-त्वरिता जवनैरश्वैरायोधनमुपागमन् ।
+त्वरिता जवनैर् अश्वैर् आयोधनम् उपागमन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ They beheld there the high-souled son of Dhritarashtra prostrate on the ground l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृतं भूतगणैर्घोरैः क्रव्यादैश्च समन्ततः।  
-यथा धनं लिप्समानैर्भृत्यैर्नृपतिसत्तमम् ॥ ८ ॥
+यथा धनं लिप्समानैर् भृत्यैर् नृपति-सत्तमम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -169,7 +169,7 @@ They beheld him writhing on the bare ground and covered with blood even like a m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भ्रुकुटीकृतवक्त्रान्तं क्रोधादुद्‌वृत्तचक्षुषम् ।  
+भ्रुकुटी-कृत-वक्त्रान्तं क्रोधादुद्‌वृत्तचक्षुषम् ।  
 सामर्षं तं नरव्याघ्रं व्याघ्रं निपतितं यथा ॥ ९ ॥
 </details>
 
@@ -252,7 +252,7 @@ Seeing Duryodhana, all of them sat on the earth around him.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रौणिर्महाराज बाष्पपूर्णेक्षणः श्वसन्।  
-उवाच भरतश्रेष्ठं सर्वलोकेश्वरेश्वरम् ॥ १२ ॥
+उवाच भरतश्रेष्ठं सर्व-लोकेश्वरेश्वरम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -610,7 +610,7 @@ Death comes to all beings in course of time. That death hath now come to me, bef
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिष्ट्‌या च वोऽहं पश्यामि मुक्तानस्माज्जनक्षयात्।  
+दिष्ट्‌या च वोऽहं पश्यामि मुक्तानस्माज् जन-क्षयात्।  
 स्वस्तियुक्तांश्च कल्यांश्च तन्मे प्रियमनुत्तमम् ॥ २७ ॥
 </details>
 
@@ -695,7 +695,7 @@ Ye have done what persons like ye should do. Ye have always striven for my succe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतं भवद्भिः सदृशमनुरूपमिवात्मनः ॥ ३० ॥  
+कृतं भवद्भिः सदृशम् अनुरूपम् इवात्मनः ॥ ३० ॥  
 यतितं विजये नित्यं दैवं तु दुरतिक्रमम्।
 </details>
 
@@ -910,7 +910,7 @@ It behoveth thee, O monarch, to grant me permission!" Hearing these words of Dro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तद् वचनमाज्ञाय राज्ञो ब्राह्मणसत्तमः ॥ ३९ ॥  
-कलशं पूर्णमादाय राज्ञोऽन्तिकमुपागमत् ।
+कलशं पूर्णमादाय राज्ञो ऽन्तिकमुपागमत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -936,7 +936,7 @@ It behoveth thee, O monarch, to grant me permission!" Hearing these words of Dro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमब्रवीन्महाराज पुत्रस्तव विशाम्पते ॥ ४० ॥  
-ममाज्ञया द्विजश्रेष्ठ द्रोणपुत्रोऽभिषिच्यताम् ।  
+ममाज्ञया द्विजश्रेष्ठ द्रोण-पुत्रो ऽभिषिच्यताम् ।  
 सैनापत्येन भद्रं ते मम चेदिच्छसि प्रियम् ॥ ४१ ॥
 </details>
 
@@ -998,7 +998,7 @@ At the command of the king, even a Brahmana may fight, specially one that has ad
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज्ञस्तु वचनं श्रुत्वा कृपः शारद्वतस्तथा।  
-द्रौणिं राज्ञो नियोगेन सैनापत्येऽभ्यषेचयत् ॥ ४३ ॥
+द्रौणिं राज्ञो नियोगेन सैनापत्ये ऽभ्यषेचयत् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1070,7 +1070,7 @@ The End of Shalya-parva
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपक्रम्य तु ते तूर्णं तस्मादायोधनान्नृप।  
-शोकसंविग्नमनसश्चिन्ताध्यानपराभवन् ॥ ४६ ॥
+शोकसंविग्नमनसश् चिन्ताध्यान-पराभवन् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -23,7 +23,7 @@ title_full = "049 धर्मका निर्णय जाननेके �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-को वा स्विदिह धर्माणामनुष्ठेयतमो मतः।  
+को वा स्विदिह धर्माणाम् अनुष्ठेयतमो मतः।  
 व्याहतामिव पश्यामो धर्मस्य विविधां गतिम् ॥ १ ॥
 </details>
 
@@ -113,7 +113,7 @@ Some say that the eternal (principle) is not eternal. Some say that it exists, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मन्यन्ते ब्राह्मणा एव ब्रह्मज्ञास्तत्त्वदर्शिनः।  
+मन्यन्ते ब्राह्मणा एव ब्रह्मज्ञास् तत्त्व-दर्शिनः।  
 एकमेके पृथक् चान्ये बहुत्वमिति चापरे ॥ ४ ॥
 </details>
 
@@ -169,7 +169,7 @@ Some say it is of one form, or two-fold, and others that it is mixed.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्नानं केचिदिच्छन्ति स्नानमप्यपरे जनाः।  
-मन्यन्ते ब्राह्मणा देवा ब्रह्मज्ञास्तत्त्वदर्शिनः ॥ ६ ॥
+मन्यन्ते ब्राह्मणा देवा ब्रह्मज्ञास् तत्त्व-दर्शिनः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -443,7 +443,7 @@ Others applaud penances; others, the study of the scriptures. Some say that know
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः परं तु यद् गुह्यं तद् भवान्‌ वक्तुमर्हति।  
-सत्त्वक्षेत्रज्ञयोश्चापि सम्बन्धः केन हेतुना ॥ १६ ॥
+सत्त्व-क्षेत्र-ज्ञयोश्चापि सम्बन्धः केन हेतुना ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -472,7 +472,7 @@ It behoves thee to declare to us, after this, what is (so) mysterious, and what 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तः स तैर्विप्रैर्भगवाल्ँलोकभावनः ।  
+एवमुक्तः स तैर्विप्रैर् भगवाल्ँलोक-भावनः ।  
 तेभ्यः शशंस धर्मात्मा याथातथ्येन बुद्धिमान् ॥ १७ ॥
 </details>
 

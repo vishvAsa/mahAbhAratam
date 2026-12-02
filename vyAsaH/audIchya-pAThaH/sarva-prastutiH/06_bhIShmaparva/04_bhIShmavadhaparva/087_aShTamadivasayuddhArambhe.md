@@ -128,7 +128,7 @@ Then king Duryodhana, and Chitrasena, and Vivinsati, and that foremost of car-wa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्रतः सर्वसैन्यानां भीष्मः शान्तनवो ययौ।  
-मालवैर्दाक्षिणात्यैश्च आवन्त्यैश्च समन्वितः ॥ ६ ॥
+मालवैर् दाक्षिणात्यैश् च आवन्त्यैश्च समन्वितः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -442,7 +442,7 @@ Do thou also, O son of Prishata, form without delay thy counter-array.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृङ्गाभ्यां भीमसेनश्च सात्यकिश्च महारथः।  
-रथैरनेकसाहस्रैस्तथा हयपदातिभिः ॥ १८ ॥
+रथैर् अनेक-साहस्रैस् तथा हयपदातिभिः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -497,7 +497,7 @@ Next to them was that foremost of men, (viz., Arjuna) of white steeds and having
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथोत्तरे महेष्वासाः सहसैन्या नराधिपाः।  
-व्यूहं तं पूरयामासुर्व्यूहशास्त्रविशारदाः ॥ २० ॥
+व्यूहं तं पूरयामासुर् व्यूह-शास्त्र-विशारदाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -578,7 +578,7 @@ Thus, O Bharata, having formed their mighty array, the heroic Pandavas waited on
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भेरीशब्दैश्च विमलैर्विमिश्रैः शङ्खनिःस्वनैः ।  
-क्ष्वेडितास्फोटितोत्क्रुष्टैर्नादिताः सर्वतो दिशः ॥ २३ ॥
+क्ष्वेडितास्फोटितोत्क्रुष्टैर् नादिताः सर्वतो दिशः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -896,7 +896,7 @@ from crests of hills.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पादाताश्चाप्यदृश्यन्त निघ्नन्तोऽथ परस्परम् ।  
+पादाताश् चाप्यदृश्यन्त निघ्नन्तोऽथ परस्परम् ।  
 चित्ररूपधराः शूरा नखरप्रासयोधिनः ॥ ३६ ॥
 </details>
 
@@ -967,7 +967,7 @@ And the warriors of the Kaurava and the Pandava hosts, coming upon one another i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाण्डवानां रथाश्चापि नदन्तो भैरवं स्वनम्।  
-अभ्यद्रवन्त संयत्ता धृष्टद्युम्नपुरोगमाः ॥ ३९ ॥
+अभ्यद्रवन्त संयत्ता धृष्टद्युम्न-पुरोगमाः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -64,7 +64,7 @@ _युधिष्ठिरने पूछा—_ सत्पुरुषो�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 मैत्रेयस्य च संवादं कृष्णद्वैपायनस्य च ॥ २ ॥
 </details>
 
@@ -90,7 +90,7 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृष्णद्वैपायनो राजन्नज्ञातचरितं चरन् ।  
-वाराणस्यामुपातिष्ठन्मैत्रेयं स्वैरिणीकुले ॥ ३ ॥
+वाराणस्यामुपातिष्ठन् मैत्रेयं स्वैरिणीकुले ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -120,7 +120,7 @@ Seeing Vyasa arrive, that foremost of Rishis, viz., Maitreya, gave him a seat an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमुपस्थितमासीनं ज्ञात्वा स मुनिसत्तम।  
-अर्चित्वा भोजयामास मैत्रेयोऽशनमुत्तमम् ॥ ४ ॥
+अर्चित्वा भोजयामास मैत्रेयो ऽशनम् उत्तमम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -146,7 +146,7 @@ Seeing Vyasa arrive, that foremost of Rishis, viz., Maitreya, gave him a seat an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदन्नमुत्तमं भुक्त्वा गुणवत् सार्वकामिकम्।  
-प्रतिष्ठमानोऽस्मयत प्रीतः कृष्णो महामनाः ॥ ५ ॥
+प्रतिष्ठमानो ऽस्मयत प्रीतः कृष्णो महामनाः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -449,7 +449,7 @@ Thyself thirsty and hungry, thou hast, by giving me such food, conquered many hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुण्यस्यैवाभिगन्धस्ते मन्ये कर्मविधानजम् ।  
+पुण्यस्यैवाभिगन्धस् ते मन्ये कर्मविधानजम् ।  
 अधिकं मार्जनात् तात तथा चैवानुलेपनात् ॥ १५ ॥
 </details>
 
@@ -580,7 +580,7 @@ All those rites laid down in the Vedas which thou applaudest do not come up to g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वं हि तात महाबुद्धे सुखमेष्यसि शोभनम्।  
-सुखात् सुखतरप्राप्तिमाप्नुते मतिमान्नरः ॥ २० ॥
+सुखात् सुखतर-प्राप्तिमाप्नुते मतिमान्नरः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -599,7 +599,7 @@ All those rites laid down in the Vedas which thou applaudest do not come up to g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तन्नः प्रत्यक्षमेवेदमुपलभ्यमसंशयम् ।  
+तन्नः प्रत्यक्षमेवेदमुपलभ्यम् असंशयम् ।  
 श्रीमन्तः प्राप्नुवन्त्यर्थान् दानं यज्ञं तथा सुखम् ॥ २१ ॥
 </details>
 

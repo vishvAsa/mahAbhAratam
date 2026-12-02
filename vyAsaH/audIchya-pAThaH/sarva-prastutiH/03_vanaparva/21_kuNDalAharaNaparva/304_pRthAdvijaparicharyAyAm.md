@@ -435,7 +435,7 @@ And having said this the illustrious Kuntibhoja, who was devoted to the Brahmana
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथेति ब्राह्मणेनोक्तं स राजा प्रीतमानसः।  
-हंसचन्द्रांशुसंकाशं गृहमस्मै न्यवेदयत् ॥ १७ ॥
+हंस-चन्द्रांशु-संकाशं गृहमस्मै न्यवेदयत् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

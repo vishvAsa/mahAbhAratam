@@ -125,7 +125,7 @@ Accompanied by a large force, he approached Duryodhana. Indeed, surrounded by ma
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विज्ञायैतन्निशायुद्धं जिघांसुर्भीममाहवे ।  
+विज्ञायैतन्-निशायुद्धं जिघांसुर्भीममाहवे ।  
 स मत्त इव मातङ्गः संक्रुद्ध इव चोरगः ॥ ५ ॥  
 दुर्योधनमिदं वाक्यमब्रवीद् युद्धलालसः ।
 </details>
@@ -185,7 +185,7 @@ What shall I say more, the virgin Hidimva was formerly deflowered by him, disreg
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परामर्शश्च कन्याया हिडिम्बायाः कृतः पुरा ॥ ७ ॥  
-किमन्यद् राक्षसानन्यानस्मांश्च परिभूय ह।
+किमन्यद् राक्षसान् अन्यान् अस्मांश् च परिभूय ह।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -470,7 +470,7 @@ His steeds, like those of Ghatotkacha, were endued with great speed, resembled e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यापि गोमायुबलाभिगुप्तो  
-बभूव केतुर्ज्वलनार्कतुल्यः ।  
+बभूव केतुर् ज्वलनार्क-तुल्यः ।  
 स चापि रूपेण घटोत्कचस्य  
 श्रीमत्तमो व्याकुलदीपितास्यः ॥ १९ ॥
 </details>
@@ -499,7 +499,7 @@ In form, he was more handsome than Ghatotkacha, and his face, agitated (with wra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दीप्ताङ्गदो दीप्तकिरीटमाली  
-बद्धस्रगुष्णीषनिबद्धखड्‌गः ।  
+बद्ध-स्रगुष्णीष-निबद्धखड्‌गः ।  
 गदी भुशुण्डी मुसली हली च  
 शरासनी वारणतुल्यवर्ष्मा ॥ २० ॥
 </details>

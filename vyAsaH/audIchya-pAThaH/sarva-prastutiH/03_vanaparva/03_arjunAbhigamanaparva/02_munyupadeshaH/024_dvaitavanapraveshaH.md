@@ -400,7 +400,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ब्राह्मणाः साग्निहोत्राश्च तथैव च निरग्नयः।  
 स्वाध्यायिनो भिक्षवश्च तथैव वनवासिनः ॥ १४ ॥  
-बहवो ब्राह्मणास्तत्र परिवव्रुर्युधिष्ठिरम् ।  
+बहवो ब्राह्मणास्तत्र परिवव्रुर् युधिष्ठिरम् ।  
 तपःसिद्धा महात्मानः शतशः संशितव्रताः ॥ १५ ॥
 </details>
 
@@ -457,8 +457,8 @@ And those bulls of the Bharata race, the sons of Pandu setting out with those nu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमालतालाम्रमधूकनीप-  
-कदम्बसर्जार्जुनकर्णिकारैः ।  
+तमालतालाम्र-मधूक-नीप-  
+कदम्ब-सर्जार्जुन-कर्णिकारैः ।  
 तपात्यये पुष्पधरैरुपेतं  
 महावनं राष्ट्रपतिर्ददर्श ॥ १७ ॥
 </details>
@@ -499,7 +499,7 @@ And the king saw that mighty forest covered on the close of summer with Salas, a
 
 महाद्रुमाणां शिखरेषु तस्थु-  
 र्मनोरमां वाचमुदीरयन्तः ।  
-मयूरदात्यूहचकोरसङ्घा-  
+मयूर-दात्यूह-चकोर-सङ्घा-  
 स्तस्मिन् वने बर्हिणकोकिलाश्च ॥ १८ ॥
 </details>
 
@@ -527,7 +527,7 @@ And flocks of peacocks and Datyuhas and Chakoras and Varhins and Kokilas, seated
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 करेणुयूथैः सह यूथपानां  
-मदोत्कटानामचलप्रभाणाम् ।  
+मदोत्कटानाम् अचल-प्रभाणाम् ।  
 महान्ति यूथानि महाद्विपानां  
 तस्मिन् वने राष्ट्रपतिर्ददर्श ॥ १९ ॥
 </details>
@@ -624,7 +624,7 @@ And the dwellers of that forest stood surrounding that lion among king possessed
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं सत्यसंधं सहसाभिपेतु-  
-र्दिदृक्षवश्चारणसिद्धसङ्घाः ।  
+र्दिदृक्षवश् चारण-सिद्ध-सङ्घाः ।  
 वनौकसश्चापि नरेन्द्रसिंहं  
 मनस्विनं तं परिवार्य तस्थुः ॥ २२ ॥
 </details>
@@ -666,7 +666,7 @@ And saluting all the Siddhas, and saluted by them in return as a king or a god s
 स तत्र सिद्धानभिवाद्य सर्वान्  
 प्रत्यर्चितो राजवद् देववच्च ।  
 विवेश सर्वैः सहितो द्विजाग्र्यैः  
-कृताञ्जलिर्धर्मभृतां वरिष्ठः ॥ २३ ॥
+कृताञ्जलिर् धर्म-भृतां वरिष्ठः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -688,9 +688,9 @@ And saluting all the Siddhas, and saluted by them in return as a king or a god s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स पुण्यशीलः पितृवन्महात्मा  
-तपस्विभिर्धर्मपरैरुपेत्य ।  
+तपस्विभिर् धर्म-परैर् उपेत्य ।  
 प्रत्यर्चितः पुष्पधरस्य मूले  
-महाद्रुमस्योपविवेश राजा ॥ २४ ॥
+महा-द्रुमस्योपविवेश राजा ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -719,7 +719,7 @@ And saluting all the Siddhas, and saluted by them in return as a king or a god s
 भीमश्च कृष्णा च धनंजयश्च  
 यमौ च ते चानुचरा नरेन्द्रम्।  
 विमुच्य वाहानवशाश्च सर्वे  
-तत्रोपतस्थुर्भरतप्रबर्हाः ॥ २५ ॥
+तत्रोपतस्थुर्भरत-प्रबर्हाः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -753,8 +753,8 @@ And those chiefs of the Bharata race viz., Bhima and Dhananjaya and the twins an
 
 लतावतानावनतः स पाण्डवै-  
 र्महाद्रुमः पञ्चभिरेव धन्विभिः ।  
-बभौ निवासोपगतैर्महात्मभि-  
-र्महागिरिर्वारणयूथपैरिव ॥ २६ ॥
+बभौ निवासोपगतैर् महात्मभि-  
+र्महागिरिर् वारण–यूथपैर् इव ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

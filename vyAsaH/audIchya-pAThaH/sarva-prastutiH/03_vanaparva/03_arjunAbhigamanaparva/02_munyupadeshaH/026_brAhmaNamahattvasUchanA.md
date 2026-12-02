@@ -132,7 +132,7 @@ And the Vedic recitations of the Brahmanas mingling with the twang of bows of th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथाब्रवीद् बको दाल्भ्यो धर्मराजं युधिष्ठिरम्।  
-संध्यां कौन्तेयमासीनमृषिभिः परिवारितम् ॥ ५ ॥
+संध्यां कौन्तेयमासीन् अमृषिभिः परिवारितम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -162,7 +162,7 @@ And one evening the Rishi Vaka of the Dalvya family addressed Yudhishthira, the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्य द्वैतवने पार्थ ब्राह्मणानां तपस्विनाम्।  
-होमवेलां कुरुश्रेष्ठ सम्प्रज्वलितपावकाम् ॥ ६ ॥
+होमवेलां कुरुश्रेष्ठ सम्प्रज्वलित-पावकाम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -188,7 +188,7 @@ These all, of rigid vows, protected by thee, are performing the rites of religio
 
 चरन्ति धर्मं पुण्येऽस्मिंस्त्वया गुप्ता धृतव्रताः।  
 भृगवोऽङ्गिरसश्चैव वासिष्ठाः काश्यपैः सह ॥ ७ ॥  
-आगस्त्याश्च महाभागा आत्रेयाश्चोत्तमव्रताः ।  
+आगस्त्याश्च महाभागा आत्रेयाश्चोत्तम-व्रताः ।  
 सर्वस्य जगतः श्रेष्ठा ब्राह्मणाः संगतास्त्वया ॥ ८ ॥
 </details>
 
@@ -272,7 +272,7 @@ As are aided by the wind consumeth the forest, so Brahma energy mingling with Ks
 
 नाब्राह्मणस्तात चिरं बुभूषे-  
 दिच्छन्निमं लोकममुं च जेतुम्।  
-विनीतधर्मार्थमपेतमोहं  
+विनीत-धर्मार्थम् अपेत-मोहं  
 लब्ध्वा द्विजं नुदति नृपः सपत्नान् ॥ ११ ॥
 </details>
 
@@ -417,8 +417,8 @@ Having obtained the whole earth through the aid of the Brahmanas, he met with de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुञ्जरस्येव संग्रामे परिगृह्याङ्कुशग्रहम् ।  
-ब्राह्मणैर्विप्रहीणस्य क्षत्रस्य क्षीयते बलम् ॥ १५ ॥
+कुञ्जरस्येव संग्रामे परिगृह्याङ्कुश-ग्रहम् ।  
+ब्राह्मणैर् विप्रहीणस्य क्षत्रस्य क्षीयते बलम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -540,7 +540,7 @@ The Brahmana's sight is without compare, and the Kshatriya's might also is unpar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलब्धलाभाय च लब्धवृद्धये  
-यथार्हतीर्थप्रतिपादनाय ।  
+यथार्हतीर्थ-प्रतिपादनाय ।  
 यशस्विनं वेदविदं विपश्चितं  
 बहुश्रुतं ब्राह्मणमेव वासय ॥ १९ ॥
 </details>

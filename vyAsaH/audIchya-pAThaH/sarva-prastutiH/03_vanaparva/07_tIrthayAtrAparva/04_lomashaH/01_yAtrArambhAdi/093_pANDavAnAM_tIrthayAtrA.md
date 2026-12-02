@@ -175,8 +175,8 @@ Surrounded by dangers and difficult of access, they are infested by beasts of pr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तव वीर्यपरित्राताः शुद्धास्तीर्थपरिप्लुताः ।  
-भवेम धूतपाप्मानस्तीर्थसंदर्शनान्नृप ॥ ७ ॥
+तव वीर्यपरित्राताः शुद्धास् तीर्थ-परिप्लुताः ।  
+भवेम धूतपाप्मानस् तीर्थ-संदर्शनान् नृप ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -198,7 +198,7 @@ Surrounded by dangers and difficult of access, they are infested by beasts of pr
 भवानपि नरेन्द्रस्य कार्तवीर्यस्य भारत।  
 अष्टकस्य च राजर्षेर्लोमपादस्य चैव ह ॥ ८ ॥  
 भरतस्य च वीरस्य सार्वभौमस्य पार्थिव।  
-ध्रुवं प्राप्स्यसि दुष्प्रापाल्ँलोकांस्तीर्थपरिप्लुतः ॥ ९ ॥
+ध्रुवं प्राप्स्यसि दुष्प्रापाल्ँलोकांस् तीर्थ-परिप्लुतः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -305,7 +305,7 @@ It behoveth thee to protect us from them.
 तीर्थान्युक्तानि धौम्येन नारदेन च धीमता ॥ १३ ॥  
 यान्युवाच च देवर्षिर्लोमशः सुमहातपाः।  
 विधिवत् तानि सर्वाणि पर्यटस्व नराधिप ॥ १४ ॥  
-धूतपाप्मा सहास्माभिर्लोमशेनाभिपालितः ।
+धूतपाप्मा सहास्माभिर् लोमशेनाभिपालितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -346,8 +346,8 @@ Protected by Lomasa and taking us with thee, go thou to all the tirthas spoken o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स राजा पूज्यमानस्तैर्हर्षादश्रुपरिप्लुतः ॥ १५ ॥  
-भीमसेनादिभिर्वीरैर्भ्रातृभिः परिवारितः ।  
+स राजा पूज्यमानस्तैर् हर्षाद् अश्रु-परि प्लुतः ॥ १५ ॥  
+भीम-सेनादिभिर् वीरैर् भ्रातृभिः परिवारितः ।  
 बाढमित्यब्रवीत् सर्वांस्तानृषीन् पाण्डवर्षभः ॥ १६ ॥  
 लोमशं समनुज्ञाप्य धौम्यं चैव पुरोहितम्।
 </details>
@@ -593,7 +593,7 @@ Observing earthly vows in respect of your bodies and purifying your minds by spi
 लोमशस्योपसंगृह्य पादौ द्वैपायनस्य च।  
 नारदस्य च राजेन्द्र देवर्षेः पर्वतस्य च ॥ २५ ॥  
 धौम्येन सहिता वीरास्तथा तैर्वनवासिभिः।  
-मार्गशीर्ष्यामतीतायां पुष्येण प्रययुस्ततः ॥ २६ ॥
+मार्गशीर्ष्याम् अतीतायां पुष्येण प्रययुस्ततः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -620,7 +620,7 @@ Observing earthly vows in respect of your bodies and purifying your minds by spi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कठिनानि समादाय चीराजिनजटाधराः ।  
-अभेद्यैः कवचैर्युक्तास्तीर्थान्यन्वचरंस्ततः ॥ २७ ॥
+अभेद्यैः कवचैर्युक्तास् तीर्थान्यन्वचरंस्ततः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -679,7 +679,7 @@ And O Janamejaya, the heroic sons of Pandu with quivers and arrows and scimitars
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सायुधा बद्धनिस्त्रिंशास्तूणवन्तः समार्गणाः ।  
+सायुधा बद्ध-निस्त्रिंशास् तूणवन्तः समार्गणाः ।  
 प्राङ्‌मुखाः प्रययुर्वीराः पाण्डवा जनमेजय ॥ २९ ॥
 </details>
 

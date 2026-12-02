@@ -76,7 +76,7 @@ It is also known to you how Pandu, my brother, was dear to me as also to you. He
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मया च भवतां सम्यक् शुश्रूषा या कृतानघाः ॥ ३ ॥  
-असम्यग् वा महाभागास्तत् क्षन्तव्यमतन्द्रितैः।
+असम्यग् वा महाभागास्तत् क्षन्तव्यम् अतन्द्रितैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -101,7 +101,7 @@ Whether those services have come up to the mark or fallen short of it, it behove
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदा दुर्योधनेनेदं भुक्तं राज्यमकण्टकम् ॥ ४ ॥  
-अपि तत्र न वो मन्दो दुर्बुद्धिरपराद्धवान्।
+अपि तत्र न वो मन्दो दुर्बुद्धिर् अपराद्धवान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -125,7 +125,7 @@ Duryodhana also enjoyed this kingdom without a thorn in his side. Foolish as he 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यापराधाद् दुर्बुद्धेरभिमानान्महीक्षिताम् ॥ ५ ॥  
+तस्यापराधाद् दुर्बुद्धेर् अभिमानान् महीक्षिताम् ॥ ५ ॥  
 विमर्दः सुमहानासीदनयात् स्वकृतादथ ।  
 (घातिताः कौरवेयाश्च पृथिवी च विनाशिता।)
 </details>
@@ -243,7 +243,7 @@ Blessed be you, we seek your protection.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं च कौरवो राजा कुन्तीपुत्रो युधिष्ठिरः ॥ १० ॥  
-सर्वैर्भवद्भिर्द्रष्टव्यः समेषु विषमेषु च।
+सर्वैर्भवद्भिर् द्रष्टव्यः समेषु विषमेषु च।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -269,9 +269,9 @@ This Kuru king, Yudhishthira, the son of Kunti, should be looked after by you al
 
 न जातु विषमं चैव गमिष्यति कदाचन ॥ ११ ॥  
 चत्वारः सचिवा यस्य भ्रातरो विपुलौजसः।  
-लोकपालसमा ह्येते सर्वधर्मार्थदर्शिनः ॥ १२ ॥  
+लोकपालसमा ह्येते सर्व-धर्मार्थ-दर्शिनः ॥ १२ ॥  
 ब्रह्मेव भगवानेष सर्वभूतजगत्पतिः ।  
-(एवमेव महाबाहुर्भीमार्जुनयमैर्वृतः ।)  
+(एवमेव महा-बाहुर्भीमार्जुनयमैर् वृतः ।)  
 युधिष्ठिरो महातेजा भवतः पालयिष्यति ॥ १३ ॥
 </details>
 
@@ -343,7 +343,7 @@ Like the illustrious Brahman himself, the Lord of the universe of creatures, thi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवद्भिर्न हि मे मन्युः कृतपूर्वः कथंचन ॥ १६ ॥  
-अत्यन्तगुरुभक्तानामेषोऽञ्जलिरिदं नमः ।
+अत्यन्त-गुरु-भक्तानाम् एषो ऽञ्जलिर् इदं नमः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

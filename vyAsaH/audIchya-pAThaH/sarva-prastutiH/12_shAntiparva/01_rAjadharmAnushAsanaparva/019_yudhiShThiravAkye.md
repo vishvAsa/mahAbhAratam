@@ -113,7 +113,7 @@ Thou art conversant only with weapons and observant of the practices of heroes. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रार्थसूक्ष्मदर्शी यो धर्मनिश्चयकोविदः ।  
+शास्त्रार्थ-सूक्ष्मदर्शी यो धर्मनिश्चयकोविदः ।  
 तेनाप्येवं न वाच्योऽहं यदि धर्मं प्रपश्यसि ॥ ४ ॥
 </details>
 
@@ -189,7 +189,7 @@ There is no one equal to thee in the three worlds in all duties connected with b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मं सूक्ष्मतरं वाच्यं तत्र दुष्प्रतरं त्वया।  
-धनञ्जय न मे बुद्धिमभिशङ्कितुमर्हसि ॥ ७ ॥
+धनञ्जय न मे बुद्धिमभिशङ्कितुम् अर्हसि ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ It behoveth thee not, however, O Dhananjaya, to doubt my intelligence. Thou art 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युद्धशास्त्रविदेव त्वं न वृद्धाः सेवितास्त्वया।  
-संक्षिप्तविस्तरविदां न तेषां वेत्सि निश्चयम् ॥ ८ ॥
+संक्षिप्त-विस्तर-विदां न तेषां वेत्सि निश्चयम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -514,7 +514,7 @@ Having mastered, however, the Vedas, the Aranyakas, and the other scriptures, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथैकान्तव्युदासेन शरीरे पाञ्चभौतिके ।  
-इच्छाद्वेषसमासक्तमात्मानं प्राहुरिङ्गितैः ॥ १८ ॥
+इच्छा-द्वेष-समासक्तमात्मानं प्राहुरिङ्गितैः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,7 +569,7 @@ Having made the Soul advance towards itself which is the spring of every kind of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कल्याणगोचरं कृत्वा मनस्तृष्णां निगृह्य च।  
-कर्मसंततिमुत्सृज्य स्यान्निरालम्बनः सुखी ॥ २० ॥
+कर्म-संततिम् उत्सृज्य स्यान्निरालम्बनः सुखी ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -594,7 +594,7 @@ Having made the Soul advance towards itself which is the spring of every kind of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्मिन्नेवं सूक्ष्मगम्ये मार्गे सद्भिर्निषेविते।  
-कथमर्थमनर्थाढ्यमर्जुन त्वं प्रशंससि ॥ २१ ॥
+कथम् अर्थम् अनर्थाढ्यम् अर्जुन त्वं प्रशंससि ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -623,7 +623,7 @@ When there is such a path that is trod by the righteous and that is attainable b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूर्वशास्त्रविदोऽप्येवं जनाः पश्यन्ति भारत।  
+पूर्व-शास्त्र-विदोऽप्येवं जनाः पश्यन्ति भारत।  
 क्रियासु निरता नित्यं दाने यज्ञे च कर्मणि ॥ २२ ॥
 </details>
 

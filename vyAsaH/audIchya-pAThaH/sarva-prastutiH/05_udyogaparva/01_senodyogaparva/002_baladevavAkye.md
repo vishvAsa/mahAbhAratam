@@ -23,7 +23,7 @@ title_full = "002 बलरामजीका भाषण"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुतं भवद्भिर्गदपूर्वजस्य  
+श्रुतं भवद्भिर् गद-पूर्वजस्य  
 वाक्यं यथा धर्मवदर्थवच्च ।  
 अजातशत्रोश्च हितं हितं च  
 दुर्योधनस्यापि तथैव राज्ञः ॥ १ ॥
@@ -171,7 +171,7 @@ And I should be well-pleased if somebody from here, with the view of pacifying b
 एतेषु सर्वेषु समागतेषु  
 पौरेषु वृद्धेषु च संगतेषु।  
 ब्रवीतु वाक्यं प्रणिपातयुक्तं  
-कुन्तीसुतस्यार्थकरं यथा स्यात् ॥ ७ ॥
+कुन्ती-सुतस्यार्थ-करं यथा स्यात् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -213,7 +213,7 @@ Let him respectfully salute Bhishma the heroic scion of Kuru's race, and the mag
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वास्ववस्थासु च ते न कोप्या  
-ग्रस्तो हि सोऽर्थोबलमाश्रितैस्तैः ।  
+ग्रस्तो हि सो ऽर्थोबलमाश्रितैस्तैः ।  
 प्रियाभ्युपेतस्य युधिष्ठिरस्य  
 द्यूते प्रसक्तस्य हृतं च राज्यम् ॥ ८ ॥
 </details>
@@ -376,7 +376,7 @@ Let the messenger make use of words characterised by humility, words intended to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयुद्धमाकाङ्क्षत कौरवाणां  
-साम्नैव दुर्योधनमाह्वयध्वम् ॥ १३ ॥  
+साम्नैव दुर्योधनम् आह्वयध्वम् ॥ १३ ॥  
 साम्ना जितोऽर्थोऽर्थकरो भवेत  
 युद्धेऽनयो भविता नेह सोऽर्थः ॥ १४ ॥
 </details>

@@ -53,7 +53,7 @@ _व्यासजी कहते हैं—_ बेटा! मनुष्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्मोहचिन्ताविटपः शोकशाखो भयाङ्कुरः ।  
-मोहनीभिः पिपासाभिर्लताभिरनुवेष्टितः ॥ ३ ॥
+मोहनीभिः पिपासाभिर्लताभिर् अनुवेष्टितः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -77,7 +77,7 @@ The wish for action is the basin around its foot (for holding the water that is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपासते महावृक्षं सुलुब्धास्तत्फलेप्सवः ।  
+उपासते महावृक्षं सुलुब्धास् तत्-फलेप्सवः ।  
 आयसैः संयुताः पाशैः फलदं परिवेष्ट्य तम् ॥ ४ ॥
 </details>
 
@@ -128,7 +128,7 @@ Ignorance is the root of that tree, and heedlessness is the water that gives it 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संरोहत्यकृतप्रज्ञः सदा येन हि पादपम्।  
+संरोहत्य-कृत-प्रज्ञः सदा येन हि पादपम्।  
 स तमेव ततो हन्ति विषग्रन्थिरिवातुरम् ॥ ६ ॥
 </details>
 
@@ -281,7 +281,7 @@ Upon the fruits of those acts rest those citizens along with the chiefs of the c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पौराश्चापि मनस्त्रस्तास्तेषामपि चला स्थितिः।  
+पौराश्चापि मनस् त्रस्तास्तेषाम् अपि चला स्थितिः।  
 तदर्थं बुद्धिरध्यास्ते सोऽनर्थः परिषीदति ॥ १२ ॥
 </details>
 

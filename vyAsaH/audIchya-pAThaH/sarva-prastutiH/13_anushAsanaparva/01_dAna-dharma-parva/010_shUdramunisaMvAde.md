@@ -184,7 +184,7 @@ The incident which I shall relate occurred in the asylum of certain regenerate s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नानागुल्मलताकीर्णं मृगद्विजनिषेवितम् ।  
-सिद्धचारणसंयुक्तं रम्यं पुष्पितकाननम् ॥ ७ ॥
+सिद्ध-चारण-संयुक्तं रम्यं पुष्पितकाननम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -209,7 +209,7 @@ Inhabited by Siddhas and Charanas also, it was exceedingly delightful in consequ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्रतिभिर्बहुभिः कीर्णं तापसैरुपसेवितम् ।  
-ब्राह्मणैश्च महाभागैः सूर्यज्वलनसंनिभैः ॥ ८ ॥
+ब्राह्मणैश्च महाभागैः सूर्य-ज्वलन-संनिभैः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -238,8 +238,8 @@ Many also were the Brahmanas that took up their residence there, that were highl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नियमव्रतसम्पन्नैः समाकीर्णं तपस्विभिः ।  
-दीक्षितैर्भरतश्रेष्ठ यताहारैः कृतात्मभिः ॥ ९ ॥
+नियम-व्रत-सम्पन्नैः समाकीर्णं तपस्विभिः ।  
+दीक्षितैर् भरत-श्रेष्ठ यताहारैः कृतात्मभिः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -445,7 +445,7 @@ Beholding everything, O chief of Bharata's race, the Sudra felt inclined to devo
 
 न शक्यमिह शूद्रेण लिङ्गमाश्रित्य वर्तितुम्।  
 आस्यतां यदि ते बुद्धिः शुश्रूषानिरतो भव ॥ १६ ॥  
-शुश्रूषया पराल्ँलोकानवाप्स्यसि न संशयः ॥ १७ ॥
+शुश्रूषया पराल्ँलोकान् अवाप्स्यसि न संशयः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -529,7 +529,7 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र वेदीं च भूमिं च देवतायतनानि च।  
-निवेश्य भरतश्रेष्ठ नियमस्थोऽभवन्मुनिः ॥ २० ॥
+निवेश्य भरतश्रेष्ठ नियमस्थो ऽभवन्-मुनिः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -630,7 +630,7 @@ Without doubt, by such service thou shalt attain to many regions of high felicit
 अनुकूलाः कथाः कृत्वा यथागतमपृच्छत।  
 ऋषिः परमतेजस्वी धर्मात्मा संशितव्रतः ॥ २५ ॥  
 एवं सुबहुशस्तस्य शूद्रस्य भरतर्षभ।  
-सोऽगच्छदाश्रममृषिः शूद्रं द्रष्टुं नरर्षभ ॥ २६ ॥
+सो ऽगच्छ-दाश्रमम् ऋषिः शूद्रं द्रष्टुं नरर्षभ ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1105,7 +1105,7 @@ From the affection I bear thee and the reverence in which I hold thee, there is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीन्नरेन्द्रं स पुरोधा भरतर्षभ ॥ ४५ ॥  
+ततोऽब्रवीन् नरेन्द्रं स पुरोधा भरतर्षभ ॥ ४५ ॥  
 वरमिच्छाम्यहं त्वेकं त्वया दत्तं महाद्युते ॥ ४६ ॥
 </details>
 
@@ -1802,7 +1802,7 @@ The course of morality is exceedingly subtile and incapable of being comprehende
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धार्मिका गुणसम्पन्नाः सत्यार्जवसमन्विताः ।  
+धार्मिका गुणसम्पन्नाः सत्यार्जव-समन्विताः ।  
 दुरुक्तवाचाभिहितैः प्राप्नुवन्तीह दुष्कृतम् ॥ ७१ ॥
 </details>
 
@@ -1908,7 +1908,7 @@ Even men that are righteous and possessed of every accomplishment, and endued wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् ते सर्वमाख्यातमुपदेशकृते मया।  
+एतत् ते सर्वम् आख्यातम् उपदेश-कृते मया।  
 महान् क्लेशो हि भवति तस्मान्नोपदिशेदिह ॥ ७५ ॥
 </details>
 

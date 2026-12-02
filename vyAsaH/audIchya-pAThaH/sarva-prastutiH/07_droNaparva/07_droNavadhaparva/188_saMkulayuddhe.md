@@ -55,8 +55,8 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यापतत एवाशु भल्लेनामित्रकर्शनः ।  
-माद्रीपुत्रः शिरो यन्तुः सशिरस्त्राणमच्छिनत् ॥ २ ॥
+तस्यापतत एवाशु भल्लेनामित्र-कर्शनः ।  
+माद्रीपुत्रः शिरो यन्तुः सशिरस्-त्राणम् अच्छिनत् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -81,7 +81,7 @@ Conversant with the management of steeds, that foremost of car-warriors, himself
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैनं दुःशासनः सूतं नापि कश्चन सैनिकः।  
-कृत्तोत्तमाङ्गमाशुत्वात् सहदेवेन बुद्धवान् ॥ ३ ॥
+कृत्तोत्तमाङ्गम् आशुत्वात् सहदेवेन बुद्धवान् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -171,7 +171,7 @@ That feat of his was applauded by friends and foes, since riding on that driverl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहदेवस्तु तानश्वांस्तीक्ष्णैर्बाणैरवाकिरत् ।  
+सहदेवस्तु तानश्वांस्तीक्ष्णैर्बाणैर् अवाकिरत् ।  
 पीड्यमानाः शरैश्चाशु प्राद्रवंस्ते ततस्ततः ॥ ७ ॥
 </details>
 
@@ -196,7 +196,7 @@ Then Sahadeva pierced those steeds with keen shafts. Afflicted with those shafts
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स रश्मिषु विषक्तत्वादुत्ससर्ज शरासनम्।  
+स रश्मिषु विषक्तत्वाद् उत्ससर्ज शरासनम्।  
 धनुषा कर्म कुर्वंस्तु रश्मींश्च पुनरुत्सृजत् ॥ ८ ॥
 </details>
 
@@ -221,8 +221,8 @@ Then Karna, desirous of rescuing thy son, rushed to that spot.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छिद्रेष्वेतेषु तं बाणैर्माद्रीपुत्रोऽभ्यवाकिरत् ।  
-परीप्संस्त्वत्सुतं कर्णस्तदन्तरमवाप तत् ॥ ९ ॥
+छिद्रेष्वेतेषु तं बाणैर् माद्री-पुत्रोऽभ्यवाकिरत् ।  
+परीप्संस्त्वत्सुतं कर्णस् तद् अन्तरम् अवाप तत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -242,7 +242,7 @@ Then Karna, desirous of rescuing thy son, rushed to that spot.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृकोदरस्ततः कर्णं त्रिभिर्भल्लैः समाहितः।  
-आकर्णपूर्णैरभ्यघ्नद् बाह्वोरुरसि चानदत् ॥ १० ॥
+आकर्ण-पूर्णैरभ्यघ्नद् बाह्वोरुरसि चानदत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -319,8 +319,8 @@ Thereupon, Vrikodara, with great care, pierced Karna in the chest and arms with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेगेन महतान्योन्यं संरब्धावभिपेततुः ।  
-अभिसंश्लिष्टयोस्तत्र तयोराहवशौण्डयोः ॥ १३ ॥  
-विच्छिन्नशरपातत्वाद् गदायुद्धमवर्तत ।
+अभिसंश्लिष्टयोस् तत्र तयोराहवशौण्डयोः ॥ १३ ॥  
+विच्छिन्न-शर-पातत्वाद् गदायुद्धमवर्तत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -347,7 +347,7 @@ Thereupon, Vrikodara, with great care, pierced Karna in the chest and arms with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गदया भीमसेनस्तु कर्णस्य रथकूबरम् ॥ १४ ॥  
-बिभेद शतधा राजंस्तदद्भुतमिवाभवत् ।
+बिभेद शतधा राजंस् तद् अद्भुतम् इवाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -472,7 +472,7 @@ With the rebound of that mace, the huge standard of Bhima, broke and fell down. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स कर्णं सायकानष्टौ व्यसृजत् क्रोधमूर्च्छितः ॥ १९ ॥  
-तैस्तस्य निशितैस्तीक्ष्णैर्भीमसेनो महाबलः ।  
+तैस्तस्य निशितैस् तीक्ष्णैर् भीमसेनो महाबलः ।  
 चिच्छेद परवीरघ्नः प्रहसन्निव भारत ॥ २० ॥  
 ध्वजं शरासनं चैव शरावापं च भारत।
 </details>
@@ -654,7 +654,7 @@ When his car was thus injured, Bhima, that chastiser of foes, quickly jumped int
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पराक्रमं तयोर्योधा ददृशुस्ते सुविस्मिताः।  
-तयोः समभवद् युद्धं द्रोणपाण्डवयोर्महत् ॥ २८ ॥  
+तयोः समभवद् युद्धं द्रोण-पाण्डवयोर् महत् ॥ २८ ॥  
 आमिषार्थे महाराज गगने श्येनयोरिव।
 </details>
 
@@ -713,7 +713,7 @@ Beholding that battle, the like of which had never been witnessed before, betwee
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदा द्रोणो न शक्नोति पाण्डवं स्म विशेषितुम् ॥ ३० ॥  
-ततः प्रादुश्चकारास्त्रमस्त्रमार्गविशारदः ।
+ततः प्रादुश् च कारास्त्रमस्त्र–मार्ग-विशारदः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -886,7 +886,7 @@ Every weapon, however, that Drona shot at Partha from desire of vanquishing the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वार्यमाणस्तु पार्थेन तथा मध्ये महात्मनाम् ॥ ३६ ॥  
-यतमानोऽर्जुनं प्रीत्या प्रत्यवारयदुत्स्मयन् ।
+यतमानोऽर्जुनं प्रीत्या प्रत्यवारयद् उत्स्मयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -942,7 +942,7 @@ Then the celestials and Gandharvas in thousands, and Rishis and bodies of Siddha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदप्सरोभिराकीर्णं यक्षगन्धर्वसंकुलम् ॥ ३८ ॥  
+तदप्सरोभिराकीर्णं यक्ष-गन्धर्वसंकुलम् ॥ ३८ ॥  
 श्रीमदाकाशमभवद् भूयो मेघाकुलं यथा।
 </details>
 
@@ -1004,7 +1004,7 @@ An invisible voice, fraught with the praises of Drona and the high-souled Partha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विसृज्यमानेष्वस्त्रेषु ज्वालयत्सु दिशो दश ॥ ४० ॥  
+विसृज्यमानेष्व् अस्त्रेषु ज्वालयत्सु दिशो दश ॥ ४० ॥  
 अब्रुवंस्तत्र सिद्धाश्च ऋषयश्च समागताः।
 </details>
 
@@ -1032,7 +1032,7 @@ An invisible voice, fraught with the praises of Drona and the high-souled Partha
 
 नैवेदं मानुषं युद्धं नासुरं न च राक्षसम् ॥ ४१ ॥  
 न दैवं न च गान्धर्वं ब्राह्मं ध्रुवमिदं परम्।  
-विचित्रमिदमाश्चर्यं न नो दृष्टं न च श्रुतम् ॥ ४२ ॥
+विचित्रम् इदम् आश्चर्यं न नो दृष्टं न च श्रुतम् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1257,7 +1257,7 @@ If they wish, both of them can destroy the universe with the gods.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पार्थोऽप्यसम्भ्रान्तस्तदस्त्रं प्रतिजघ्निवान् ।  
+ततः पार्थोऽप्य-सम्भ्रान्तस् तद् अस्त्रं प्रतिजघ्निवान् ।  
 ब्रह्मास्त्रेणैव राजेन्द्र ततः सर्वमशीशमत् ॥ ५१ ॥
 </details>
 
@@ -1373,7 +1373,7 @@ The high-souled Drona then, in that battle, invoked into existence the Brahma we
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरजालैः समाकीर्णे मेघजालैरिवाम्बरे ।  
-नापतच्च ततः कश्चिदन्तरिक्षचरस्तदा ॥ ५४ ॥
+नापतच्च ततः कश्चिद् अन्तरिक्ष-चरस्तदा ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

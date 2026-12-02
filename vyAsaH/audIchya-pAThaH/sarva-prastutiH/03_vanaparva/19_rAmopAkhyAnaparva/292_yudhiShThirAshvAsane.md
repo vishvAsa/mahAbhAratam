@@ -214,7 +214,7 @@ These are capable of vanquishing the army of the wielder himself of the thunderb
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वमप्येभिर्महेष्वासैः सहायैर्देवरूपिभिः ।  
+त्वम् अप्य् एभिर् महेष्वासैः सहायैर्देवरूपिभिः ।  
 विजेष्यसे रणे सर्वानमित्रान् भरतर्षभ ॥ ८ ॥
 </details>
 

@@ -110,7 +110,7 @@ Listen to me as I describe their forms and names.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनाः काञ्चनापीडाः काञ्चनस्रगलंकृताः ।  
+काञ्चनाः काञ्चनापीडाः काञ्चन–स्रगलं-कृताः ।  
 काञ्चनानीव शृङ्गाणि काञ्चनस्य महागिरेः ॥ ४ ॥
 </details>
 
@@ -298,7 +298,7 @@ Similarly, the lion-tail standard-top of Drona's son, O Bharata, we saw, was end
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनं पवनोद्‌धूतं शक्रध्वजसमप्रभम् ॥ ११ ॥  
+काञ्चनं पवनोद्‌धूतं शक्र-ध्वज-सम-प्रभम् ॥ ११ ॥  
 नन्दनं कौरवेन्द्राणां द्रौणेर्लक्ष्म समुच्छ्रितम्।
 </details>
 
@@ -434,7 +434,7 @@ The preceptor of the Pandavas, that Brahmana, given to ascetic penances, viz., K
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मयूरो वृषसेनस्य काञ्चनो मणिरत्नवान् ॥ १६ ॥  
-व्याहरिष्यन्निवातिष्ठत् सेनाग्रमुपशोभयन् ।
+व्याहरिष्यन्न् इवातिष्ठत् सेनाग्रमुपशोभयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -500,7 +500,7 @@ And it stood on his standard, as if in the act of crowing, and always adorned th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मद्रराजस्य शल्यस्य ध्वजाग्रेऽग्निशिखामिव ॥ १८ ॥  
+मद्रराजस्य शल्यस्य ध्वजाग्रे ऽग्निशिखाम् इव ॥ १८ ॥  
 सौवर्णीं प्रतिपश्याम सीतामप्रतिमां शुभाम्।
 </details>
 
@@ -687,7 +687,7 @@ That sacrificial stake made of gold, O king of Somadatta's son, looked resplende
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शलस्य तु महाराज राजतो द्विरदो महान् ॥ २४ ॥  
-केतुः काञ्चनचित्राङ्गैर्मयूरैरुपशोभितः ।  
+केतुः काञ्चन-चित्राङ्गैर् मयूरैर् उपशोभितः ।  
 स केतुः शोभयामास सैन्यं ते भरतर्षभ ॥ २५ ॥
 </details>
 
@@ -780,7 +780,7 @@ And, O king, thy son, that bull among the Kurus, looked resplendent, O monarch, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नवैते तव वाहिन्यामुच्छ्रिताः परमध्वजाः ॥ २८ ॥  
-व्यदीपयंस्ते पृतनां युगान्तादित्यसंनिभाः ।
+व्यदीपयंस्ते पृतनां युगान्तादित्य-संनिभाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -810,7 +810,7 @@ These nine excellent standards stood erect among thy divisions.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दशमस्त्वर्जुनस्यासीदेक एव महाकपिः ॥ २९ ॥  
+दशमस्त्व्-अर्जुनस्यासीद् एक एव महाकपिः ॥ २९ ॥  
 अदीप्यतार्जुनो येन हिमवानिव वह्निना।
 </details>
 
@@ -842,7 +842,7 @@ The tenth standard seen there was of Arjuna, decked with that huge ape. And with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततश्चित्राणि शुभ्राणि सुमहान्ति महारथाः ॥ ३० ॥  
-कार्मुकाण्याददुस्तूर्णमर्जुनार्थे परंतपाः ।
+कार्मुकाण्याद-दुस्तूर्णमर्जुनार्थे परंतपाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

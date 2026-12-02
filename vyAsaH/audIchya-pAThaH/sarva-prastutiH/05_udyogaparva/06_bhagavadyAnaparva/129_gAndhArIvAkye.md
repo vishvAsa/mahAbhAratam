@@ -99,7 +99,7 @@ And the king said, 'Go, O child, unto Gandhari, possessed of great wisdom and fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि लोभाभिभूतस्य पन्थानमनुदर्शयेत् ।  
-दुर्बुद्धेर्दुःसहायस्य शमार्थं ब्रुवती वचः ॥ ४ ॥
+दुर्बुद्धेर् दुः-सहायस्य शमार्थं ब्रुवती वचः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -184,7 +184,7 @@ Hearing these words of the king, Vidura, at Dhritarashtra's command, brought (th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष गान्धारि पुत्रस्ते दुरात्मा शासनातिगः।  
-ऐश्वर्यलोभादैश्वर्यं जीवितं च प्रहास्यति ॥ ७ ॥
+ऐश्वर्य-लोभाद् ऐश्वर्यं जीवितं च प्रहास्यति ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -293,7 +293,7 @@ _गान्धारीने कहा—_ महाराज! राज्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वं ह्येवात्र भृशं गर्ह्यो धृतराष्ट्र सुतप्रियः ॥ ११ ॥  
-यो जानन् पापतामस्य तत्प्रज्ञामनुवर्तसे।
+यो जानन् पापतामस्य तत्-प्रज्ञामनुवर्तसे।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -460,7 +460,7 @@ Expectant of his mother's words, the prince re-entered the court, with eyes red 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं प्रविष्टमभिप्रेक्ष्य पुत्रमुत्पथमास्थितम् ।  
+तं प्रविष्टमभिप्रेक्ष्य पुत्रम् उत्पथमास्थितम् ।  
 विगर्हमाणा गान्धारी शमार्थं वाक्यमब्रवीत् ॥ १८ ॥
 </details>
 
@@ -676,8 +676,8 @@ He that hath his soul under control and is endued with great intelligence, can r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणि महत्प्रेप्सुर्नियच्छेदर्थधर्मयोः ।  
-इन्द्रियैर्नियतैर्बुद्धिर्वर्धतेऽग्निरिवेन्धनैः ॥ २६ ॥
+इन्द्रियाणि महत्-प्रेप्सुर्नियच्छेदर्थ-धर्मयोः ।  
+इन्द्रियैर् नियतैर् बुद्धिर् वर्धते ऽग्निरिवेन्धनैः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -754,7 +754,7 @@ One that seeketh to conquer his counsellors without conquering his own self, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मानमेव प्रथमं द्वेष्यरूपेण योजयेत्।  
-ततोऽमात्यानमित्रांश्च न मोघं विजिगीषते ॥ २९ ॥
+ततो ऽमात्यानमित्रांश्च न मोघं विजिगीषते ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -997,7 +997,7 @@ What Bhishma, the son of Santanu, and that mighty car-warrior, Drona, have told 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रपद्यस्व महाबाहुं कृष्णमक्लिष्टकारिणम् ।  
+प्रपद्यस्व महाबाहुं कृष्णम् अक्लिष्टकारिणम् ।  
 प्रसन्नो हि सुखाय स्यादुभयोरेव केशवः ॥ ३८ ॥
 </details>
 
@@ -1185,8 +1185,8 @@ By acting according to the words of thy well-wishers, thou wilt, O Bharata, win 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रीमद्भिरात्मवद्भिस्तैर्बुद्धिमद्भिर्जितेन्द्रियैः ।  
-पाण्डवैर्विग्रहस्तात भ्रंशयेन्महतः सुखात् ॥ ४५ ॥
+श्रीमद्भिर् आत्मवद्भिस्तैर्बुद्धिमद्भिर् जितेन्द्रियैः ।  
+पाण्डवैर् विग्रहस् तात भ्रंशयेन्महतः सुखात् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1265,7 +1265,7 @@ O son, persecution of the sons of Pandu for full thirteen years hath been enough
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न चैष शक्तः पार्थानां यस्त्वमर्थमभीप्ससि।  
+न चैष शक्तः पार्थानां यस्त्वम् अर्थम् अभीप्ससि।  
 सूतपुत्रो दृढक्रोधो भ्राता दुःशासनश्च ते ॥ ४८ ॥
 </details>
 
@@ -1376,7 +1376,7 @@ Let not the wide earth be destroyed for thy sake.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समं हि राज्यं प्रीतिश्च स्थानं हि विदितात्मनाम्।  
-पाण्डवेष्वथ युष्मासु धर्मस्त्वभ्यधिकस्ततः ॥ ५२ ॥
+पाण्डवेष्वथ युष्मासु धर्मस्त्व् अभ्यधिकस् ततः ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1425,7 +1425,7 @@ If for the sake of the sustenance they have obtained from the king (Dhritarashtr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न लोभादर्थसम्पत्तिर्नराणामिह दृश्यते ।  
+न लोभाद् अर्थ-सम्पत्तिर् नराणाम् इह दृश्यते ।  
 तदलं तात लोभेन प्रशाम्य भरतर्षभ ॥ ५४ ॥
 </details>
 

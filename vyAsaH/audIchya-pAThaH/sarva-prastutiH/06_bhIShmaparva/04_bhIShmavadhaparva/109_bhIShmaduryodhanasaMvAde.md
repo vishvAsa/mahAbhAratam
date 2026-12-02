@@ -99,7 +99,7 @@ How also did Bhishma the son of Santanu, endued with great energy, fight on that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न मृष्यामि रणे भीष्मं प्रत्युद्यातं शिखण्डिना।  
-कच्चिन्न रथभङ्गोऽस्य धनुर्वाशीर्यतास्यतः ॥ ४ ॥
+कच्चिन्न रथभङ्गोऽस्य धनुर्-वाशीर्यतास्यतः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -167,7 +167,7 @@ _संजयने कहा—_ भरतश्रेष्ठ! संग्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनेकशतसाहस्रास्तावकानां महारथाः ॥ ६ ॥  
+अनेक-शत-साहस्रास्तावकानां महारथाः ॥ ६ ॥  
 तथा दन्तिगणा राजन् हयाश्चैव सुसज्जिताः।  
 अभ्यवर्तन्त युद्धाय पुरस्कृत्य पितामहम् ॥ ७ ॥
 </details>
@@ -328,7 +328,7 @@ O elder brother of Pandu, the sons of Pandu were incapable of defeating in battl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहवद् विनदन्नुच्चैर्धनुर्ज्यां विक्षिपन् मुहुः।  
+सिंहवद् विनदन्नुच्चैर् धनुर्ज्यां विक्षिपन् मुहुः।  
 शरौघान्‌ विसृजन् पार्थो व्यचरत्‌ कालवद्‌ रणे ॥ १३ ॥
 </details>
 
@@ -469,7 +469,7 @@ Beholding the son of Pandu crowned with victory and thus afflicting that host, D
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धनंजयशरैर्भग्नं द्रवमाणं ततस्ततः ।  
+धनं-जय-शरैर् भग्नं द्रवमाणं ततस्ततः ।  
 भीमोऽप्येवं दुराधर्षो विद्रावयति मे बलम् ॥ १९ ॥
 </details>
 
@@ -596,7 +596,7 @@ Of these troops that are being slaughtered by all those mighty car-warriors, I d
 
 एवमुक्तो महाराज पिता देवव्रतस्तव।  
 चिन्तयित्वा मुहूर्तं तु कृत्वा निश्चयमात्मनः ॥ २४ ॥  
-तव संधारयन् पुत्रमब्रवीच्छान्तनोः सुतः।  
+तव संधारयन् पुत्रम् अब्रवीच् छान्तनोः सुतः।  
 दुर्योधन विजानीहि स्थिरो भूत्वा विशाम्पते ॥ २५ ॥
 </details>
 
@@ -757,7 +757,7 @@ And the Pandavas then, O bull of Bharata's race, began to resist the son of Gang
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दशमेऽहनि भीष्मस्तु दर्शयञ्शक्तिमात्मनः ।  
+दशमेऽहनि भीष्मस्तु दर्शयञ्शक्तिम् आत्मनः ।  
 राजञ्छतसहस्राणि सोऽवधीत् कुरुनन्दन ॥ ३२ ॥
 </details>
 
@@ -850,7 +850,7 @@ Having slain ten thousand elephants of great activity and ten thousand steeds al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न चैनं पाण्डवेयानां केचिच्छेकुर्निरीक्षितुम्।  
+न चैनं पाण्डवेयानां केचिच् छेकुर् निरीक्षितुम्।  
 उत्तरं मार्गमास्थाय तपन्तमिव भास्करम् ॥ ३६ ॥
 </details>
 

@@ -124,7 +124,7 @@ Of mighty arms, and in energy equal unto Sakra himself, I see not in this whole 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमर्षणश्च कौन्तेयो दृढवैरश्च पाण्डवः।  
-अनर्महासी सोन्मादस्तिर्यक्प्रेक्षी महास्वनः ॥ ५ ॥
+अनर्महासी सोन्मादस् तिर्यक्प्रेक्षी महास्वनः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -210,7 +210,7 @@ Indeed, Vrikodara, that bull among the Kurus, whirling his mace in battle, will,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अष्टास्रिमायसीं घोरां गदां काञ्चनभूषणाम्।  
-मनसाहं प्रपश्यामि ब्रह्मदण्डमिवोद्यतम् ॥ ८ ॥
+मनसाहं प्रपश्यामि ब्रह्म-दण्डम् इवोद्यतम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -515,7 +515,7 @@ Of oblique glances and contracted eye-brows, how can he be induced to remain qui
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूरस्तथाप्रतिबलो गौरस्ताल इवोन्नतः ।  
-प्रमाणतो भीमसेनः प्रादेशेनाधिकोऽर्जुनात् ॥ १९ ॥
+प्रमाणतो भीमसेनः प्रादेशेनाधिको ऽर्जुनात् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1048,7 +1048,7 @@ Like the foremost of the celestials, the great Indra, smiting the Danavas with h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविषह्यमनावार्यं तीव्रवेगपराक्रमम् ।  
-पश्यामीवातिताम्राक्षमापतन्तं वृकोदरम् ॥ ४३ ॥
+पश्यामीवाति-ताम्राक्षम् आपतन्तं वृकोदरम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1228,7 +1228,7 @@ Acquainted with the practice of those that are noble, and desirous of death in b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदस्मदाश्रयं किंचिद् दत्तमिष्टं च संजय।  
-तस्यापचितिमार्यत्वात् कर्तारः स्थविरास्त्रयः ॥ ५० ॥
+तस्यापचिति-मार्यत्वात् कर्तारः स्थविरास्त्रयः ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1319,7 +1319,7 @@ That very danger hath now come which was foreseen by Vidura at the outset.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तु मन्ये विघाताय ज्ञानं दुःखस्य संजय।  
-भवत्यतिबलं ह्येतज्ज्ञानस्याप्युपघातकम् ॥ ५३ ॥
+भवत्यतिबलं ह्येतज्-ज्ञानस्याप्युपघातकम् ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1375,7 +1375,7 @@ When the very sages, that are emancipated from all worldly concerns and that beh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किं पुनर्मोहमासक्तस्तत्र तत्र सहस्रधा।  
+किं पुनर् मोहमासक्तस् तत्र तत्र सहस्रधा।  
 पुत्रेषु राज्यदारेषु पौत्रेष्वपि च बन्धुषु ॥ ५५ ॥
 </details>
 
@@ -1455,7 +1455,7 @@ That match at dice seems to be the cause of this great danger of the Kurus.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मन्ये पर्यायधर्मोऽयं कालस्यात्यन्तगामिनः ।  
+मन्ये पर्यायधर्मोऽयं कालस्यात्यन्त-गामिनः ।  
 चक्रे प्रधिरिवासक्तो नास्य शक्यं पलायितुम् ॥ ५८ ॥
 </details>
 

@@ -23,8 +23,8 @@ title_full = "081 अर्जुनको स्वप्नमें ही �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पार्थः प्रसन्नात्मा प्राञ्जलिर्वृषभध्वजम्।  
-ददर्शोत्फुल्लनयनः समस्तं तेजसां निधिम् ॥ १ ॥
+ततः पार्थः प्रसन्नात्मा प्राञ्जलिर् वृषभध्वजम्।  
+ददर्शोत्फुल्ल-नयनः समस्तं तेजसां निधिम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -84,7 +84,7 @@ And he beheld the offerings he made every night to Vasudeva lying by the side of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभिपूज्य मनसा कृष्णं शर्वं च पाण्डवः।  
-इच्छाम्यहं दिव्यमस्त्रमित्यभाषत शङ्करम् ॥ ३ ॥
+इच्छाम्यहं दिव्यम् अस्त्रम् इत्यभाषत शङ्करम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -186,7 +186,7 @@ Hearing these words of Partha desiring the boon he sought, god Siva smilingly sa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथेत्युक्त्वा तु तौ वीरौ सर्वपारिषदैः सह।  
-प्रस्थितौ तत्सरो दिव्यं दिव्यैश्वर्यशतैर्युतम् ॥ ८ ॥  
+प्रस्थितौ तत्सरो दिव्यं दिव्यैश्वर्य-शतैर् युतम् ॥ ८ ॥  
 निर्दिष्टं यद् वृषाङ्केण पुण्यं सर्वार्थसाधकम्।  
 तौ जग्मतुरसम्भ्रान्तौ नरनारायणावृषी ॥ ९ ॥
 </details>
@@ -209,7 +209,7 @@ Hearing these words of Partha desiring the boon he sought, god Siva smilingly sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तौ तत् सरो गत्वा सूर्यमण्डलसंनिभम्।  
+ततस्तौ तत् सरो गत्वा सूर्य-मण्डल-संनिभम्।  
 नागमन्तर्जले घोरं ददृशातेऽर्जुनाच्युतौ ॥ १० ॥
 </details>
 
@@ -235,7 +235,7 @@ And having reached that lake, bright as the disc of the sun, Arjuna and Achyuta 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वितीयं चापरं नागं सहस्रशिरसं वरम्।  
-वमन्तं विपुला ज्वाला ददृशातेऽग्निवर्चसम् ॥ ११ ॥
+वमन्तं विपुला ज्वाला ददृशाते ऽग्निवर्चसम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -422,7 +422,7 @@ Beholding the manner of his seizing the handle of the bow and drawing the string
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य मौर्वीं च मुष्टिं च स्थानं चालक्ष्य पाण्डवः।  
-श्रुत्वा मन्त्रं भवप्रोक्तं जग्राहाचिन्त्यविक्रमः ॥ १८ ॥
+श्रुत्वा मन्त्रं भवप्रोक्तं जग्राहा-चिन्त्य-विक्रमः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

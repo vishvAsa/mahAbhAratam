@@ -279,7 +279,7 @@ They that are disposed to take bribes, they that are the violators of the chasti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽयं मयाभ्यनुज्ञातस्त्वया च पृथिवीपतिः।  
+सोऽयं मयाभ्यनुज्ञातस् त्वया च पृथिवीपतिः।  
 करोतु स्वमभिप्रायं मास्य विघ्नकरो भव ॥ ११ ॥
 </details>
 
@@ -351,7 +351,7 @@ The latter end of the night should be devoted by thee to settle what acts should
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रतुभिर्दक्षिणावद्भी रत्नपर्वतशोभितैः ।  
+क्रतुभिर् दक्षिणावद्भी रत्नपर्वतशोभितैः ।  
 महद्भिरिष्टं गौर्भुक्ता प्रजाश्च परिपालिताः ॥ १४ ॥
 </details>
 
@@ -514,7 +514,7 @@ Himself protecting his own kingdom, the king, possessed of great might, should d
 
 यदाह भगवान् व्यासो यच्चापि भवतो मतम्।  
 यथाऽऽह च महेष्वासः कृपो विदुर एव च ॥ २० ॥  
-युयुत्सुः संजयश्चैव तत्कर्तास्म्यहमञ्जसा ।  
+युयुत्सुः संजयश्चैव तत्-कर्तास्म्य् अहम् अञ्जसा ।  
 सर्व एव हि मान्या मे कुलस्य हि हितैषिणः॥२१॥
 </details>
 

@@ -120,7 +120,7 @@ Thou knowest everything, but yet confoundest me. Like a boat fastened to another
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परनेयोऽग्रणीर्यस्य स मार्गान् प्रति मुह्यति।  
+परनेयो ऽग्रणीर्यस्य स मार्गान् प्रति मुह्यति।  
 पन्थानमनुगच्छेयुः कथं तस्य पदानुगाः ॥ ४ ॥
 </details>
 
@@ -505,7 +505,7 @@ O Bharata, O Ajamida, let not the prosperity of the foe be acceptable to thee. T
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जन्मवृद्धिमिवार्थानां यो वृद्धिमभिकाङ्क्षते ।  
+जन्म-वृद्धिमिवार्थानां यो वृद्धिमभिकाङ्क्षते ।  
 एधते ज्ञातिषु स वै सद्यो वृद्धिर्हि विक्रमः ॥ १९ ॥
 </details>
 

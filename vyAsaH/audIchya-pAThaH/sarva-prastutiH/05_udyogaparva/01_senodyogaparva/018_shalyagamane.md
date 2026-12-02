@@ -28,7 +28,7 @@ title_full = "018 इन्द्रका स्वर्गमें जाक
 पावकः सुमहातेजा महर्षिश्च बृहस्पतिः।  
 यमश्च वरुणश्चैव कुबेरश्च धनेश्वरः ॥ २ ॥  
 सर्वैर्देवैः परिवृतः शक्रो वृत्रनिषूदनः।  
-गन्धर्वैरप्सरोभिश्च यातस्त्रिभुवनं प्रभुः ॥ ३ ॥
+गन्धर्वैर् अप्सरोभिश्च यातस्त्रिभुवनं प्रभुः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -151,7 +151,7 @@ Then the illustrious divine saint Angiras arrived in the assembly of Indra and w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं सम्पूज्य भगवानथर्वाङ्गिरसं तदा।  
+एवं सम्पूज्य भगवान् अथर्वाङ्गिरसं तदा।  
 व्यसर्जयन्महाराज देवराजः शतक्रतुः ॥ ८ ॥
 </details>
 
@@ -176,7 +176,7 @@ And he honoured all the deities and all the saints endued with wealth of ascetic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्पूज्य सर्वांस्त्रिदशानृषींश्चापि तपोधनान् ।  
+सम्पूज्य सर्वांस् त्रि-दशानृषींश्चापि तपोधनान् ।  
 इन्द्रः प्रमुदितो राजन् धर्मेणापालयत् प्रजाः ॥ ९ ॥
 </details>
 
@@ -201,7 +201,7 @@ And, O king, Indra, well-pleased, governed the people virtuously. Thus was miser
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं दुःखमनुप्राप्तमिन्द्रेण सह भार्यया।  
+एवं दुःखम् अनुप्राप्तम् इन्द्रेण सह भार्यया।  
 अज्ञातवासश्च कृतः शत्रूणां वधकाङ्क्षया ॥ १० ॥
 </details>
 
@@ -375,7 +375,7 @@ Therefore, O best of victors, I am reciting it to thee for thy victory, O Yudhis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षत्रियाणामभावोऽयं युधिष्ठिर महात्मनाम् ।  
+क्षत्रियाणाम् अभावो ऽयं युधिष्ठिर महात्मनाम् ।  
 दुर्योधनापराधेन भीमार्जुनबलेन च ॥ १८ ॥
 </details>
 
@@ -490,7 +490,7 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुत्वा तु शल्यवचनं कुन्तीपुत्रो युधिष्ठिरः।  
-प्रत्युवाच महाबाहुर्मद्रराजमिदं वचः ॥ २२ ॥
+प्रत्युवाच महा-बाहुर् मद्र-राजम् इदं वचः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -519,7 +519,7 @@ And Yudhishthira, the son of Kunti, of powerful arms, having beard the words of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवान् कर्णस्य सारथ्यं करिष्यति न संशयः।  
-तत्र तेजोवधः कार्यः कर्णस्यार्जुनसंस्तवः ॥ २३ ॥
+तत्र तेजोवधः कार्यः कर्णस्यार्जुन-संस्तवः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

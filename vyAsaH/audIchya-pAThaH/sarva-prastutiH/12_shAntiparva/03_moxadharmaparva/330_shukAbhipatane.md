@@ -73,7 +73,7 @@ Beholding the celestial Rishi Narada arrived at his retreat, Suka worshipped him
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादनिष्टनाशार्थमितिहासं निबोध मे ।  
+तस्माद् अनिष्टनाशार्थमितिहासं निबोध मे ।  
 तिष्ठते चेद् वशे बुद्धिर्लभते शोकनाशनम् ॥ ३ ॥
 </details>
 
@@ -94,7 +94,7 @@ Beholding the celestial Rishi Narada arrived at his retreat, Suka worshipped him
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनिष्टसम्प्रयोगाच्च विप्रयोगात् प्रियस्य च।  
-मनुष्या मानसैर्दुःखैर्युज्यन्ते स्वल्पबुद्धयः ॥ ४ ॥
+मनुष्या मानसैर् दुःखैर् युज्यन्ते स्वल्पबुद्धयः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -272,7 +272,7 @@ That man who lives in happiness by himself in the midst of creatures who are see
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःखोपघाते शारीरे मानसे चाप्युपस्थिते।  
-यस्मिन् न शक्यते कर्तुं यलस्तन्नानुचिन्तयेत् ॥ ११ ॥
+यस्मिन् न शक्यते कर्तुं यलस्-तन्नानुचिन्तयेत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

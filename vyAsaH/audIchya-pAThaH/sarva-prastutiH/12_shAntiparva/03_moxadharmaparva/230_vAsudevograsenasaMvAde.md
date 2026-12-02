@@ -23,7 +23,7 @@ title_full = "230 श्रीकृष्ण और उग्रसेनका
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रियः सर्वस्य लोकस्य सर्वसत्त्वाभिनन्दिता।  
+प्रियः सर्वस्य लोकस्य सर्व-सत्त्वाभिनन्दिता।  
 गुणैः सर्वैरुपेतश्च को न्वस्ति भुवि मानवः ॥ १ ॥
 </details>
 
@@ -135,8 +135,8 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न चारित्रनिमित्तोऽस्याहंकारो देहतापनः ।  
-अभिन्नश्रुतचारित्रस्तस्मात् सर्वत्र पूजितः ॥ ५ ॥
+न चारित्र-निमित्तोऽस्याहंकारो देहतापनः ।  
+अभिन्न-श्रुत-चारित्रस् तस्मात् सर्वत्र पूजितः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -211,7 +211,7 @@ Narada deserves the respectful worship of all.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अध्यात्मविधितत्त्वज्ञः क्षान्तः शक्तो जितेन्द्रियः।  
+अध्यात्म-विधि-तत्त्वज्ञः क्षान्तः शक्तो जितेन्द्रियः।  
 ऋजुश्च सत्यवादी च तस्मात् सर्वत्र पूजितः ॥ ८ ॥
 </details>
 
@@ -259,7 +259,7 @@ For this he is everywhere worshipped with respect. He always seeks to conquer al
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुशीलः सुखसंवेशः सुभोजः स्वादरः शुचिः।  
-सुवाक्यश्चाप्यनीर्ष्यश्च तस्मात् सर्वत्र पूजितः ॥ १० ॥
+सुवाक्यश्चाप्यनीर्ष्यश् च तस्मात् सर्वत्र पूजितः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -303,7 +303,7 @@ For this he is everywhere worshipped with respect.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदश्रुतिभिराख्यानैरर्थानभिजिगीषति ।  
+वेद-श्रुतिभिर् आख्यानैर् अर्थानभिजिगीषति ।  
 तितिक्षुरनवज्ञाता तस्मात् सर्वत्र पूजितः ॥ १२ ॥
 </details>
 
@@ -354,8 +354,8 @@ He has never quarrelled with any one for any subject connected with profit or pl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बहुश्रुतश्चित्रकथः पण्डितोऽलालसोऽशठः ।  
-अदीनोऽक्रोधनोऽलुब्धस्तस्मात् सर्वत्र पूजितः ॥ १४ ॥
+बहु-श्रुतश् चित्र-कथः पण्डितोऽलालसो ऽशठः ।  
+अदीनो ऽक्रोधनो ऽलुब्धस् तस्मात् सर्वत्र पूजितः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -399,7 +399,7 @@ He is free from cruelty.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृढभक्तिरनिन्द्यात्मा श्रुतवाननृशंसवान् ।  
+दृढ-भक्तिरनिन्द्यात्मा श्रुतवाननृशंसवान् ।  
 वीतसम्मोहदोषश्च तस्मात् सर्वत्र पूजितः ॥ १६ ॥
 </details>
 
@@ -451,7 +451,7 @@ He is beyond the influence of delusion or faults.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समाधिर्नास्य कामार्थे नात्मानं स्तौति कर्हिचित्।  
-अनीर्षुर्मृदुसंवादस्तस्मात् सर्वत्र पूजितः ॥ १८ ॥
+अनीर्षुर् मृदु-संवादस् तस्मात् सर्वत्र पूजितः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -476,7 +476,7 @@ For this he is worshipped everywhere with respect.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लोकस्य विविधं चित्तं प्रेक्षते चाप्यकुत्सयन्।  
-संसर्गविद्याकुशलस्तस्मात् सर्वत्र पूजितः ॥ १९ ॥
+संसर्ग-विद्या-कुशलस् तस्मात् सर्वत्र पूजितः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -523,7 +523,7 @@ He is free from malice. He is mild in speech. For this he is everywhere worshipp
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतश्रमः कृतप्रज्ञो न च तृप्तः समाधितः।  
-नित्ययुक्तोऽप्रमत्तश्च तस्मात् सर्वत्र पूजितः ॥ २१ ॥
+नित्य-युक्तो ऽप्रमत्तश् च तस्मात् सर्वत्र पूजितः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -573,7 +573,7 @@ For this he is everywhere worshipped with respect. He never yields to transports
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हृष्यत्यर्थलाभेषु नालाभे तु व्यथत्यपि।  
-स्थिरबुद्धिरसक्तात्मा तस्मात् सर्वत्र पूजितः ॥ २३ ॥
+स्थिर-बुद्धिर् असक्तात्मा तस्मात् सर्वत्र पूजितः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -23,7 +23,7 @@ title_full = "365 नागराजसे विदा ले ब्राह�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चामन्त्र्योरगश्रेष्ठं ब्राह्मणः कृतनिश्चयः।  
+स चामन्त्र्योर् अगश्रेष्ठं ब्राह्मणः कृतनिश्चयः।  
 दीक्षाकाङ्क्षी तदा राजंश्च्यवनं भार्गवं श्रितः ॥ १ ॥
 </details>
 
@@ -102,7 +102,7 @@ The son of Bhrigu, O monarch, recited this history to king Janaka in his place. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नारदेनापि राजेन्द्र देवेन्द्रस्य निवेशने।  
-कथिता भरतश्रेष्ठ पृष्टेनाक्लिष्टकर्मणा ॥ ४ ॥
+कथिता भरतश्रेष्ठ पृष्टेनाक्लिष्ट-कर्मणा ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -212,9 +212,9 @@ Thou hadst asked me about that constitutes the highest duty, O king.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स च किल कृतनिश्चयो द्विजो  
-भुजगपतिप्रतिदेशितात्मकृत्यः ।  
+भुजगपति-प्रतिदेशितात्म-कृत्यः ।  
 यमनियमसहो वनान्तरं  
-परिगणितोञ्छशिलाशनः प्रविष्टः ॥ ९ ॥
+परिगणितोञ्छ-शिलाशनः प्रविष्टः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

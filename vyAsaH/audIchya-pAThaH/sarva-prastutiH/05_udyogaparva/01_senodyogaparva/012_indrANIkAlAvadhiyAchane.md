@@ -169,7 +169,7 @@ And the king spoke to the gods, in allusion to Indra, 'Ahalya of spotless fame, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहूनि च नृशंसानि कृतानीन्द्रेण वै पुरा।  
-वैधर्म्याण्युपधाश्चैव स वः किं न निवारितः ॥ ७ ॥
+वैधर्म्याण्य्-उपधाश्चैव स वः किं न निवारितः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -774,7 +774,7 @@ That vicious being, lustful after thee, will shortly fall: and Indra, O goddess,
 त्वया जगदिदं सर्वं धृतं स्थावरजङ्गमम्।  
 एकपत्न्यसि सत्या च गच्छस्व नहुषं प्रति ॥ २९ ॥  
 क्षिप्रं त्वामभिकामश्च विनशिष्यति पापकृत्।  
-नहुषो देवि शक्रश्च सुरैश्वर्यमवाप्स्यति ॥ ३० ॥
+नहुषो देवि शक्रश्च सुरैश्वर्यम् अवाप्स्यति ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

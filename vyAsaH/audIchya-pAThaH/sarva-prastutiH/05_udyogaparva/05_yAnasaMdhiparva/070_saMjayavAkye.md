@@ -61,7 +61,7 @@ _धृतराष्ट्र बोले—_ संजय! तुम भग�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुतं मे वासुदेवस्य नामनिर्वचनं शुभम्।  
-यावत् तत्राभिजानेऽहमप्रमेयो हि केशवः ॥ २ ॥
+यावत् तत्राभिजाने ऽहमप्रमेयो हि केशवः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -121,7 +121,7 @@ He is called Vasudeva in consequence of his enveloping all creatures with the sc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मौनाद् ध्यानाच्च योगाच्च विद्धि भारत माधवम्।  
-सर्वतत्त्वमयत्वाच्च मधुहा मधुसूदनः ॥ ४ ॥
+सर्व-तत्त्वमयत्वाच् च मधुहा मधुसूदनः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -151,7 +151,7 @@ He is called Madava, O Bharata, because of his practising as a Muni, concentrati
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृषिर्भूवाचकः शब्दो णश्च निर्वृतिवाचकः।  
-विष्णुस्तद्भावयोगाच्च कृष्णो भवति सात्वतः ॥ ५ ॥
+विष्णुस् तद् भाव-योगाच् च कृष्णो भवति सात्वतः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -180,8 +180,8 @@ Born of the Sattwata race, he is called Krishna because he uniteth in himself wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुण्डरीकं परं धाम नित्यमक्षयमव्ययम्।  
-तद्भावात् पुण्डरीकाक्षो दस्युत्रासाज्जनार्दनः ॥ ६ ॥
+पुण्डरीकं परं धाम नित्य-मक्षयम् अव्ययम्।  
+तद्भावात् पुण्डरीकाक्षो दस्युत्रासाज् जनार्दनः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -211,7 +211,7 @@ He is called Pundarikaksha from Pundarika implying his high and eternal abode, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यतः सत्त्वान्न च्यवते यच्च सत्त्वान्न हीयते।  
-सत्त्वतः सात्वतस्तस्मादार्षभाद् वृषभेक्षणः ॥ ७ ॥
+सत्त्वतः सात्वतस् तस्माद् आर्षभाद् वृषभेक्षणः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -246,7 +246,7 @@ He is called Sattwata, because the attribute of Sattwa is never dissociated from
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न जायते जनित्रायमजस्तस्मादनीकजित् ।  
+न जायते जनित्रायमजस् तस्माद् अनीक-जित् ।  
 देवानां स्वप्रकाशत्वाद् दमाद् दामोदरो विभुः ॥ ८ ॥
 </details>
 
@@ -417,7 +417,7 @@ He possesseth a knowledge of all things, and, therefore, is called Sarva, Krishn
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विष्णुर्विक्रमणाद् देवो जयनाज्जिष्णुरुच्यते ॥ १३ ॥  
-शाश्वतत्वादनन्तश्च गोविन्दो वेदनाद् गवाम्।
+शाश्वतत्वाद् अनन्तश् च गोविन्दो वेदनाद् गवाम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -487,7 +487,7 @@ He maketh the unreal appear as real and thereby beguileth all creatures.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवंविधो धर्मनित्यो भगवान् मधुसूदनः।  
-आगन्ता हि महाबाहुरानृशंस्यार्थमच्युतः ॥ १५ ॥
+आगन्ता हि महा-बाहुर् आनृशंस्यार्थम् अच्युतः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -73,7 +73,7 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आसीत् किलकिलाशब्दस्तलशङ्खरवैः सह ।  
+आसीत् किल-किला-शब्दस् तल-शङ्खरवैः सह ।  
 जज्ञिरे सिंहनादाश्च शूराणां प्रतिगर्जताम् ॥ ३ ॥
 </details>
 
@@ -101,7 +101,7 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 तलत्राभिहताश्चैव ज्याशब्दा भरतर्षभ ।  
 पत्तीनां पादशब्दश्च वाजिनां च महास्वनः ॥ ४ ॥  
 तोत्राङ्‌कुशनिपातश्च आयुधानां च निःस्वनः।  
-घण्टाशब्दश्च नागानामन्योन्यमभिधावताम् ॥ ५ ॥  
+घण्टाशब्दश्च नागानाम् अन्योन्यम् अभिधावताम् ॥ ५ ॥  
 तस्मिन् समुदिते शब्दे तुमुले लोमहर्षणे।  
 बभूव रथनिर्घोषः पर्जन्यनिनदोपमः ॥ ६ ॥
 </details>
@@ -132,7 +132,7 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते मनः क्रूरमाधाय समभित्यक्तजीविताः।  
-पाण्डवानभ्यवर्तन्त सर्व एवोच्छ्रितध्वजाः ॥ ७ ॥
+पाण्डवानभ्य-वर्तन्त सर्व एवोच्छ्रितध्वजाः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -339,7 +339,7 @@ And pierced all over with arrows those mighty warriors shone like two blossoming
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्युर्महेष्वासं बृहद्‌बलमयोधयत् ॥ १४ ॥  
-ततः कोसलराजासावभिमन्योर्विशाम्पते ।  
+ततः कोसल-राजासावभिमन्योर् विशाम्पते ।  
 ध्वजं चिच्छेद समरे सारथिं च न्यपातयत् ॥ १५ ॥
 </details>
 
@@ -540,7 +540,7 @@ And beholding those high-souled and accomplished warriors conversant with all mo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःशासनस्तु नकुलं प्रत्युद्याय महाबलम् ॥ २१ ॥  
-अविध्यन्निशितैर्बाणैर्बहुभिर्मर्मभेदिभिः ।
+अविध्यन्निशितैर् बाणैर् बहुभिर् मर्म-भेदिभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -976,7 +976,7 @@ And the impetuous Sankha encountered Somadatta's son who was equally impetuous i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बाह्लीकस्तु रणे राजन् धृष्टकेतुममर्षणः।  
-शरैर्बहुभिरानर्च्छत् सिंहनादमथानदत् ॥ ३९ ॥
+शरैर् बहुभिर् आनर्च्छत् सिंहनादमथानदत् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1026,7 +1026,7 @@ The king of the Chedis, however, exceedingly provoked, quickly pierced Valhika i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ तत्र समरे क्रुद्धौ नर्दन्तौ च पुनः पुनः।  
-समीयतुः सुसंक्रुद्धावङ्गारकबुधाविव ॥ ४१ ॥
+समीयतुः सुसंक्रुद्धावङ्गारक-बुधाविव ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1081,7 +1081,7 @@ And Ghatotkacha of cruel deeds encountered the Rakshasa Alamvusha of cruel deeds
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घटोत्कचस्ततः क्रुद्धो राक्षसं तं महाबलम्।  
-नवत्या सायकैस्तीक्ष्णैर्दारयामास भारत ॥ ४३ ॥
+नवत्या सायकैस् तीक्ष्णैर् दारयाम् आस भारत ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1263,7 +1263,7 @@ And against the heroic Bhagadatta in battle, Virata, the commander of a large di
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भगदत्तस्ततस्तूर्णं विराटं पृथिवीपतिम् ।  
+भगदत्तस् ततस् तूर्णं विराटं पृथिवीपतिम् ।  
 छादयामास समरे मेघः सूर्यमिवोदितम् ॥ ५१ ॥
 </details>
 
@@ -1285,7 +1285,7 @@ And against the heroic Bhagadatta in battle, Virata, the commander of a large di
 
 बृहत्क्षत्रं तु कैकेयं कृपः शारद्वतो ययौ।  
 तं कृपः शरवर्षेण छादयामास भारत ॥ ५२ ॥  
-गौतमं कैकयः क्रुद्धः शरवृष्ट्याभ्यपूरयत्।
+गौतमं कैकयः क्रुद्धः शर-वृष्ट्याभ्यपूरयत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1435,7 +1435,7 @@ And the battle that took place between them was terrible and fierce, and product
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विकर्णस्तु सुतस्तुभ्यं सुतसोमं महाबलम्।  
-अभ्ययाज्जवनैरश्वैस्ततो युद्धमवर्तत ॥ ५८ ॥
+अभ्ययाज् जवनैर् अश्वैस् ततो युद्धमवर्तत ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1623,7 +1623,7 @@ Thereupon the son of Yudhishthira, in exceeding wrath, mangled Suvala's son in t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शकुनिः प्रतिविन्ध्यं तु प्रतिविध्यन्तमाहवे।  
-व्यदारयन्महाप्राज्ञः शरैः संनतपर्वभिः ॥ ६५ ॥
+व्यदारयन्महा-प्राज्ञः शरैः संनतपर्वभिः ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1648,7 +1648,7 @@ And Sakuni also, in that fierce conflict, pierced Prativindhya in return and man
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुदक्षिणं तु राजेन्द्र काम्बोजानां महारथम्।  
-श्रुतकर्मा पराक्रान्तमभ्यद्रवत संयुगे ॥ ६६ ॥
+श्रुतकर्मा पराक्रान्तम् अभ्यद्रवत संयुगे ॥ ६६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1698,7 +1698,7 @@ Sudakshina, however, O great king, piercing that mighty car-warrior, viz., the s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुतकर्मा ततः क्रुद्धः काम्बोजानां महारथम्।  
-शरैर्बहुभिरानर्च्छद् दारयन्निव सर्वशः ॥ ६८ ॥
+शरैर् बहुभिर् आनर्च्छद् दारयन्निव सर्वशः ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1994,7 +1994,7 @@ And thy son Viravahu battled with that best of car-warriors Uttara, the son of V
 
 चेदिराट् समरे राजन्नुलूकं समभिद्रवत् ॥ ७८ ॥  
 तथैव शरवर्षेण उलूकं समविद्ध्यत।  
-उलूकश्चापि तं बाणैर्निशितैर्लोमवाहिभिः ॥ ७९ ॥
+उलूकश्चापि तं बाणैर् निशितैर् लोम-वाहिभिः ॥ ७९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2028,7 +2028,7 @@ And the ruler of the Chedis, O king, rushed in battle against Uluka. And he pier
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोर्युद्धं समभवद् घोररूपं विशाम्पते।  
-दारयेतां सुसंक्रुद्धावन्योन्यमपराजितौ ॥ ८० ॥
+दारयेतां सुसंक्रुद्धाव् अन्योन्यम् अपराजितौ ॥ ८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2083,7 +2083,7 @@ And thus in that general engagement thousands of single combats took place betwe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुहूर्तमिव तद् युद्धमासीन्मधुरदर्शनम् ।  
+मुहूर्तमिव तद् युद्धमासीन् मधुर-दर्शनम् ।  
 तत उन्मत्तवद् राजन् न प्राज्ञायत किंचन ॥ ८२ ॥
 </details>
 

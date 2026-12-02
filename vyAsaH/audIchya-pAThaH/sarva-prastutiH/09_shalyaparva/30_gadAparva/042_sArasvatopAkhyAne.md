@@ -74,7 +74,7 @@ _जनमेजयने पूछा—_ प्रभो! वसिष्ठ�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विश्वामित्रस्य विप्रर्षेर्वसिष्ठस्य च भारत।  
-भृशं वैरमभूद् राजंस्तपःस्पर्धाकृतं महत् ॥ ३ ॥
+भृशं वैरमभूद् राजंस्तपः-स्पर्धा-कृतं महत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -100,7 +100,7 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्रमो वै वसिष्ठस्य स्थाणुतीर्थेऽभवन्महान्।  
+आश्रमो वै वसिष्ठस्य स्थाणु-तीर्थे ऽभवन् महान्।  
 पूर्वतः पार्श्वतश्चासीद् विश्वामित्रस्य धीमतः ॥ ४ ॥
 </details>
 
@@ -165,7 +165,7 @@ The high abode of Vasishtha was in the tirtha called Sthanu on the eastern bank 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र तीर्थे सुराः स्कन्दमभ्यषिञ्चन्नराधिप।  
+तत्र तीर्थे सुराः स्कन्दम् अभ्यषिञ्चन् नराधिप।  
 सैनापत्येन महता सुरारिविनिबर्हणम् ॥ ७ ॥
 </details>
 
@@ -287,7 +287,7 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं निश्चित्य भगवान् विश्वामित्रो महामुनिः।  
-सस्मार सरितां श्रेष्ठां क्रोधसंरक्तलोचनः ॥ १३ ॥
+सस्मार सरितां श्रेष्ठां क्रोध-संरक्त-लोचनः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -495,7 +495,7 @@ Hearing these words of his, and knowing the evil he intended to do, and acquaint
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उभयोः शापयोर्भीता वेपमाना पुनः पुनः।  
-चिन्तयित्वा महाशापमृषिवित्रासिता भृशम् ॥ २२ ॥
+चिन्तयित्वा महाशापमृषि-वित्रासिता भृशम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -627,7 +627,7 @@ Even these were the thoughts that arose in her mind: 'Vasishtha showeth great co
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ कूले स्वके राजन् जपन्तमृषिसत्तमम्।  
-जुह्वानं कौशिकं प्रेक्ष्य सरस्वत्यभ्यचिन्तयत् ॥ २७ ॥  
+जुह्वानं कौशिकं प्रेक्ष्य सरस्वत्यभ्य चिन्तयत् ॥ २७ ॥  
 इदमन्तरमित्येवं ततः सा सरितां वरा।  
 कूलापहारमकरोत् स्वेन वेगेन सा सरित् ॥ २८ ॥
 </details>
@@ -701,7 +701,7 @@ Beholding then that best of Rishis, (Vasishtha) engaged in silent recitation (of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वमेवाकाशगा देवि मेघेषु सृजसे पयः।  
-सर्वाश्चापस्त्वमेवेति त्वत्तो वयमधीमहि ॥ ३१ ॥
+सर्वाश् चापस्त्वमेवेति त्वत्तो वयमधीमहि ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -815,7 +815,7 @@ Thus praised by that great Rishi, Sarasvati, O king, speedily bore that Brahmana
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तु क्रुद्धमभिप्रेक्ष्य ब्रह्मवध्याभयान्नदी।  
+तं तु क्रुद्धमभिप्रेक्ष्य ब्रह्म-वध्याभयान् नदी।  
 अपोवाह वसिष्ठं तु प्राचीं दिशमतन्द्रिता ॥ ३६ ॥  
 उभयोः कुर्वती वाक्यं वञ्चयित्वा च गाधिजम्।
 </details>
@@ -851,7 +851,7 @@ Seeing him filled with wrath, the river from fear of (witnessing and aiding in) 
 ततोऽपवाहितं दृष्ट्वा वसिष्ठमृषिसत्तमम् ॥ ३७ ॥  
 अब्रवीद् दुःखसंक्रुद्धो विश्वामित्रो ह्यमर्षणः।  
 यस्मान्मां त्वं सरिच्छ्रेष्ठे वञ्चयित्वा पुनर्गता ॥ ३८ ॥  
-शोणितं वह कल्याणि रक्षोग्रामणिसम्मतम्।
+शोणितं वह कल्याणि रक्षोग्रा-मणि-सम्मतम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -916,7 +916,7 @@ Seeing that best of Rishis, Vasishtha, borne away, the vindictive Vishvamitra, f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथर्षयश्च देवाश्च गन्धर्वाप्सरसस्तदा ॥ ४० ॥  
+अथर्षयश्च देवाश्च गन्धर्वाप्सरसस् तदा ॥ ४० ॥  
 सरस्वतीं तथा दृष्ट्वा बभूवुर्भृशदुःखिताः।
 </details>
 

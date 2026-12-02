@@ -85,7 +85,7 @@ Surely, I consider the life of that virtuous person as having borne fruit with w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिलोञ्छवृत्तिर्धर्मात्मा मुद्‌गलः संयतेन्द्रियः ।  
+शिलोञ्छ-वृत्तिर् धर्मात्मा मुद्‌गलः संयतेन्द्रियः ।  
 आसीद् राजन् कुरुक्षेत्रे सत्यवागनसूयकः ॥ ३ ॥
 </details>
 
@@ -120,7 +120,7 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 अतिथिव्रती क्रियावांश्च कापोतीं वृत्तिमास्थितः।  
 सत्रमिष्टीकृतं नाम समुपास्ते महातपाः ॥ ४ ॥  
 सपुत्रदारो हि मुनिः पक्षाहारो बभूव ह।  
-कपोतवृत्त्या पक्षेण व्रीहिद्रोणमुपार्जयत् ॥ ५ ॥
+कपोतवृत्त्या पक्षेण व्रीहि-द्रोणम् उपार्जयत् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -177,7 +177,7 @@ And although living like a pigeon, yet that one of mighty austerities entertaine
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्येन्द्रः सहितो देवैः साक्षात् त्रिभुवनेश्वरः।  
-प्रत्यगृह्णान्महाराज भागं पर्वणि पर्वणि ॥ ७ ॥
+प्रत्यगृह्णान्महा-राज भागं पर्वणि पर्वणि ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -227,7 +227,7 @@ And that sage together with his son and wife, ate for a fortnight, and during th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्रीहिद्रोणस्य तद्ध्यस्य ददतोऽन्नं महात्मनः।  
-शिष्टं मात्सर्यहीनस्य वर्धतेऽतिथिदर्शनात् ॥ ९ ॥
+शिष्टं मात्सर्यहीनस्य वर्धते ऽतिथिदर्शनात् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -301,7 +301,7 @@ And by virtue of the pure spirit in which the sage gave a way, that food of his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं तु शुश्राव धर्मिष्ठं मुद्‌गलं संशितव्रतम्।  
-दुर्वासा नृप दिग्वासास्तमथाभ्याजगाम ह ॥ ११ ॥
+दुर्वासा नृप दिग्वासास् तम् अथाभ्याजगाम ह ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -356,7 +356,7 @@ And by virtue of the pure spirit in which the sage gave a way, that food of his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिगम्याथ तं विप्रमुवाच मुनिसत्तमः।  
-अन्नार्थिनमनुप्राप्तं विद्धि मां द्विजसत्तम ॥ १३ ॥
+अन्नार्थिनम् अनुप्राप्तं विद्धि मां द्विजसत्तम ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -376,7 +376,7 @@ And by virtue of the pure spirit in which the sage gave a way, that food of his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वागतं तेऽस्त्विति मुनिं मुद्‌गलः प्रत्यभाषत।  
-पाद्यमाचमनीयं च प्रतिपाद्यार्घ्यमुत्तमम् ॥ १४ ॥  
+पाद्यमाचमनीयं च प्रतिपाद्यार्घ्यम् उत्तमम् ॥ १४ ॥  
 प्रादात् स तापसायान्नं क्षुधितायातिथिव्रती।  
 उन्मत्ताय परां श्रद्धामास्थाय स धृतव्रतः ॥ १५ ॥  
 ततस्तदन्नं रसवत् स एव क्षुधयान्वितः।  
@@ -408,7 +408,7 @@ Then having eaten up all that food, he besmeared his body with the unclean orts 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भुक्त्वा चान्नं ततः सर्वमुच्छिष्टेनात्मनस्ततः।  
+भुक्त्वा चान्नं ततः सर्वमुच्छिष्टेनात्मनस् ततः।  
 अथाङ्गं लिलिपेऽन्नेन यथागतमगाच्च सः ॥ १७ ॥
 </details>
 
@@ -429,7 +429,7 @@ Then having eaten up all that food, he besmeared his body with the unclean orts 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं द्वितीये सम्प्राप्ते यथाकाले मनीषिणः।  
-आगम्य बुभुजे सर्वमन्नमुञ्छोपजीविनः ॥ १८ ॥
+आगम्य बुभुजे सर्वम् अन्नम् उञ्छोपजीविनः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -484,7 +484,7 @@ Thereupon, without partaking any food himself, the sage Mudgala again became eng
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न क्रोधो न च मात्सर्यं नावमानो न सम्भ्रमः।  
-सपुत्रदारमुञ्छन्तमाविवेश द्विजोत्तमम् ॥ २० ॥
+सपुत्र-दारमुञ्छन्तम् आविवेश द्विजोत्तमम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -682,7 +682,7 @@ Yet, O pious one, all this hath been duly achieved by thee.
 प्रीताः स्मोऽनुगृहीताश्च समेत्य भवता सह।  
 इन्द्रियाभिजयो धैर्यं संविभागो दमः शमः ॥ २७ ॥  
 दया सत्यं च धर्मश्च त्वयि सर्वं प्रतिष्ठितम्।  
-(विशुद्धसत्त्वसम्पन्नो न त्वदन्योऽस्ति कश्चन।)  
+(विशुद्ध-सत्त्व-सम्पन्नो न त्वदन्योऽस्ति कश्चन।)  
 जितास्ते कर्मभिर्लोकाः प्राप्तोऽसि परमां गतिम् ॥ २८ ॥
 </details>
 
@@ -820,7 +820,7 @@ And he addressed the Brahmana sage, saying, 'O sage, do thou ascend into this ch
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमेवंवादिनमृषिर्देवदूतमुवाच ह ।  
+तम् एवं-वादिनमृषिर् देवदूतम् उवाच ह ।  
 इच्छामि भवता प्रोक्तान्‌ गुणान् स्वर्गनिवासिनाम् ॥ ३३ ॥  
 के गुणास्तत्र वसतां किं तपः कश्च निश्चयः।  
 स्वर्गे तत्र सुखं किं च दोषो वा देवदूतक॥३४॥

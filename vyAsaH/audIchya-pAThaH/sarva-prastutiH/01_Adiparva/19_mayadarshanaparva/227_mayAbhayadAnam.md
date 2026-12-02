@@ -33,7 +33,7 @@ title_full = "227 देवताओंकी पराजय, खाण्ड�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा शैलनिपातेन भीषिताः खाण्डवालयाः।  
-दानवा राक्षसा नागास्तरक्ष्वृक्षवनौकसः ॥ १ ॥
+दानवा राक्षसा नागास् तरक्ष्व्-ऋक्ष-वनौकसः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -93,7 +93,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 तं दावं समुदैक्षन्त कृष्णौ चाभ्युद्यतायुधौ ॥ ३ ॥  
 उत्पातनादशब्देन त्रासिता इव च स्थिताः।  
 ते वनं प्रसमीक्ष्याथ दह्यमानमनेकधा ॥ ४ ॥  
-कृष्णमभ्युद्यतास्त्रं च नादं मुमुचुरुल्बणम्।
+कृष्णम् अभ्युद्यतास्त्रं च नादं मुमुचुरुल्बणम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -137,7 +137,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेन नादेन रौद्रेण नादेन च विभावसोः ॥ ५ ॥  
-ररास गगनं कृत्स्नमुत्पातजलदैरिव ।
+ररास गगनं कृत्स्नम् उत्पात-जलदैर् इव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,7 +312,7 @@ And, O Bharata, he of the Vrishni race moved able like death itself, slaying Pis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षिप्तं क्षिप्तं पुनश्चक्रं कृष्णस्यामित्रघातिनः ॥ १० ॥  
+क्षिप्तं क्षिप्तं पुनश्चक्रं कृष्णस्यामित्र-घातिनः ॥ १० ॥  
 छित्त्वानेकानि सत्त्वानि पाणिमेति पुनः पुनः।
 </details>
 
@@ -556,8 +556,8 @@ Know from my words, O Vasava, that Vasudeva and Arjuna are incapable of being va
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि सर्वेषु लोकेषु पुराणावृषिसत्तमौ।  
-पूजनीयतमावेतावपि सर्वैः सुरासुरैः ॥ २० ॥  
-यक्षराक्षसगन्धर्वनरकिन्नरपन्नगैः ।
+पूजनीयतमाव् एताव् अपि सर्वैः सुरासुरैः ॥ २० ॥  
+यक्ष-राक्षस-गन्धर्वनर-किन्नर-पन्नगैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -619,7 +619,7 @@ Therefore, O Vasava, it behoveth thee to go hence with all the celestials.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति वाक्यमुपश्रुत्य तथ्यमित्यमरेश्वरः ॥ २२ ॥  
+इति वाक्यमुपश्रुत्य तथ्यमित्य् अमरेश्वरः ॥ २२ ॥  
 क्रोधामर्षौ समुत्सृज्य सम्प्रतस्थे दिवं तदा।
 </details>
 
@@ -739,7 +739,7 @@ And, O monarch, Kesava and Arjuna, after Indra had left the scene, became exceed
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मारुत इवाभ्राणि नाशयित्वार्जुनः सुरान् ॥ २६ ॥  
-व्यधमच्छरसङ्घातैर्देहिनः खाण्डवालयान् ।
+व्यधमच्छरसङ्घातैर् देहिनः खाण्डवालयान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -770,7 +770,7 @@ Arjuna scattered the celestials like the wind scattering the clouds, and slew wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च स्म किंचिच्छक्नोति भूतं निश्चरितुं ततः ॥ २७ ॥  
-संछिद्यमानमिषुभिरस्यता सव्यसाचिना ।
+संछिद्यमानमिषुभिर् अस्यता सव्यसाचिना ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -796,7 +796,7 @@ Arjuna scattered the celestials like the wind scattering the clouds, and slew wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाशक्नुवंश्च भूतानि महान्त्यपि रणेऽर्जुनम् ॥ २८ ॥  
-निरीक्षितुममोघास्त्रं योद्‌धुं चापि कुतो रणे।  
+निरीक्षितुम् अमोघास्त्रं योद्‌धुं चापि कुतो रणे।  
 शतं चैकेन विव्याध शतेनैकं पतत्त्रिणाम् ॥ २९ ॥
 </details>
 
@@ -830,7 +830,7 @@ The creatures themselves, deprived of life, began to fall into the mouth of Agni
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यसवस्तेऽपतन्नग्नौ साक्षात् कालहता इव।  
+व्यसवस् ते ऽपतन्नग्नौ साक्षात् कालहता इव।  
 न चालभन्त ते शर्म रोधस्सु विषमेषु च ॥ ३० ॥
 </details>
 
@@ -857,7 +857,7 @@ The creatures themselves, deprived of life, began to fall into the mouth of Agni
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितृदेवनिवासेषु संतापश्चाप्यजायत ।  
-भूतसङ्घाश्च बहवो दीनाश्चक्रुर्महास्वनम् ॥ ३१ ॥
+भूतसङ्घाश्च बहवो दीनाश् चक्रुर् महास्वनम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -882,7 +882,7 @@ On the banks of rivers or on uneven plains or on crematoriums, go where they did
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रुरुदुर्वारणाश्चैव तथा मृगतरक्षवः ।  
-तेन शब्देन वित्रेसुर्गङ्गोदधिचरा झषाः ॥ ३२ ॥
+तेन शब्देन वित्रेसुर् गङ्गोदधि-चरा झषाः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -980,7 +980,7 @@ Hari slew with his discus those Rakshasas and Danavas and Nagas that rushed at h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते तु भिन्नशिरोदेहाश्चक्रवेगाद् गतासवः ॥ ३५ ॥  
+ते तु भिन्न-शिरो-देहाश् चक्र-वेगाद् गतासवः ॥ ३५ ॥  
 पेतुरन्ये महाकायाः प्रदीप्ते वसुरेतसि।
 </details>
 
@@ -1008,7 +1008,7 @@ Hari slew with his discus those Rakshasas and Danavas and Nagas that rushed at h
 
 स मांसरुधिरौघैश्च वसाभिश्चापि तर्पितः ॥ ३६ ॥  
 उपर्याकाशगो भूत्वा विधूमः समपद्यत।  
-दीप्ताक्षो दीप्तजिह्वश्च सम्प्रदीप्तमहाननः ॥ ३७ ॥
+दीप्ताक्षो दीप्तजिह्वश्च सम्प्रदीप्त-महाननः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1137,7 +1137,7 @@ Hutasana (fire-god) with blazing and coppery eyes, and flaming tongue and large 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विज्ञाय दानवेन्द्राणां मयं वै शिल्पिनां वरम् ॥ ४१ ॥  
-जिघांसुर्वासुदेवस्तं चक्रमुद्यम्य धिष्ठितः ।  
+जिघांसुर्वासुदे वस्तं चक्रमुद्यम्य धिष्ठितः ।  
 स चक्रमुद्यतं दृष्ट्‌वा दिधक्षन्तं च पावकम् ॥ ४२ ॥  
 अभिधावार्जुनेत्येवं मयस्त्राहीति चाब्रवीत् ।
 </details>

@@ -116,7 +116,7 @@ _भीष्मजी बोले—_ शत्रुओंको संता
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवासुरमनुष्याणां गन्धर्वोरगरक्षसाम् ।  
+देवासुरमनुष्याणां गन्धर्वोरग-रक्षसाम् ।  
 पिशाचकिन्नराणां च पूज्या वै पितरः सदा ॥ ४ ॥
 </details>
 
@@ -141,7 +141,7 @@ Gods or Asuras or human beings, Gandharvas or Uragas or Rakshasas, Pisachas or K
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पितॄन् पूज्यादितः पश्चाद्देवतास्तर्पयन्ति वै।  
+पितॄन् पूज्यादितः पश्चाद्देवतास् तर्पयन्ति वै।  
 तस्मात् तान् सर्वयज्ञेन पुरुषः पूजयेत् सदा ॥ ५ ॥
 </details>
 
@@ -202,7 +202,7 @@ It is said, O king, that the Sraddha performed in honour of the Pitris is perfor
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वेष्वहःसु प्रीयन्ते कृते श्राद्धे पितामहाः।  
-प्रवक्ष्यामि तु ते सर्वांस्तिथ्यातिथ्यगुणागुणान् ॥ ७ ॥
+प्रवक्ष्यामि तु ते सर्वांस्तिथ्यातिथ्य-गुणा-गुणान् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

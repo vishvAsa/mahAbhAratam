@@ -82,7 +82,7 @@ The Maruts also with Indra, the Vasus with Agni, the Adityas, the Sadhyas, the s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नमस्कृत्योपजग्मुस्ते लोकवृद्धं पितामहम् ।  
+नमस्कृत्योपजग्मुस् ते लोकवृद्धं पितामहम् ।  
 परिवार्य च विश्वेशं पर्यासत दिवौकसः ॥ ४ ॥
 </details>
 
@@ -112,7 +112,7 @@ And having bowed down unto the Lord of the universe, all those dwellers of heave
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां मनश्च तेजश्चाप्याददानाविवौजसा ।  
+तेषां मनश्च तेजश् चाप्याददानाव् इवौजसा ।  
 पूर्वदेवौ व्यतिक्रान्तौ नरनारायणावृषी ॥ ५ ॥
 </details>
 
@@ -201,7 +201,7 @@ _ब्रह्माजी बोले—_ बृहस्पते! ये �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतौ हि कर्मणा लोकं नन्दयामासतुर्ध्रुवम्।  
+एतौ हि कर्मणा लोकं नन्दयामासतुर् ध्रुवम्।  
 द्विधाभूतौ महाप्राज्ञौ विद्धि ब्रह्मन् परंतपौ।  
 असुराणां विनाशाय देवगन्धर्वपूजितौ ॥ ९ ॥
 </details>
@@ -234,7 +234,7 @@ Worshipped by the gods and the Gandharvas, they exist only for the destruction o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जगाम शक्रस्तच्छ्रुत्वा यत्र तौ तेपतुस्तपः।  
-सार्धं देवगणैः सर्वैर्बृहस्पतिपुरोगमैः ॥ १० ॥
+सार्धं देवगणैः सर्वैर् बृहस्पति-पुरोगमैः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -447,7 +447,7 @@ It was he who afflicted (the Daitya city of Hiranyapura) on the other side of th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष देवान् सहेन्द्रेण जित्वा परपुरञ्जयः।  
-अतर्पयन्महाबाहुरर्जुनो जातवेदसम् ॥ १७ ॥
+अतर्पयन्महा-बाहुर् अर्जुनो जातवेदसम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -553,7 +553,7 @@ Amongst all on earth they are incapable of being vanquished by the Asuras and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतौ हि कर्मणा लोकानश्नुवातेऽक्षयान् ध्रुवान्।  
+एतौ हि कर्मणा लोकान् अश्नुवाते ऽक्षयान् ध्रुवान्।  
 तत्र तत्रैव जायेते युद्धकाले पुनः पुनः ॥ २१ ॥
 </details>
 
@@ -614,7 +614,7 @@ Indeed, they are one Soul born in twain. These two, by their acts, enjoy numerou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शङ्खचक्रगदाहस्तं यदा द्रक्ष्यसि केशवम्।  
+शङ्ख-चक्र-गदा-हस्तं यदा द्रक्ष्यसि केशवम्।  
 पर्याददानं चास्त्राणि भीमधन्वानमर्जुनम् ॥ २३ ॥  
 सनातनौ महात्मानौ कृष्णावेकरथे स्थितौ।  
 दुर्योधन तदा तात स्मर्तासि वचनं मम ॥ २४ ॥
@@ -1023,7 +1023,7 @@ When Dhananjaya, rushing against all the assembled Kurus, crushed them and took 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गन्धर्वैर्घोषयात्रायां ह्रियते यत् सुतस्तव।  
+गन्धर्वैर् घोष-यात्रायां ह्रियते यत् सुतस्तव।  
 क्व तदा सूतपुत्रोऽभूद् य इदानीं वृषायते ॥ ४० ॥
 </details>
 

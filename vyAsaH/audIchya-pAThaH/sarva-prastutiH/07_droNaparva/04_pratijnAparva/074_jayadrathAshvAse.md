@@ -106,7 +106,7 @@ Blessed be ye, I shall, therefore go back to my home from desire of life!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवास्त्रप्रतिबलास्त्रात मां क्षत्रियर्षभाः ।  
+अथ-वास्त्र-प्रतिबलास् त्रात मां क्षत्रियर्षभाः ।  
 पार्थेन प्रार्थितं वीरास्ते संदत्त ममाभयम् ॥ ६ ॥
 </details>
 
@@ -137,7 +137,7 @@ Or, ye bulls among Kshatriyas, protect me by the force of your weapons! Partha s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणदुर्योधनकृपाः कर्णमद्रेशबाह्लिकाः ।  
+द्रोणदुर्योधनकृपाः कर्ण-मद्रेश-बाह्लिकाः ।  
 दुःशासनादयः शक्तास्त्रातुं मामन्तकार्दितम् ॥ ७ ॥  
 किमङ्ग पुनरेकेन फाल्गुनेन जिघांसता।  
 न त्रायेयुर्भवन्तो मां समस्ताः पतयः क्षितेः ॥ ८ ॥
@@ -215,7 +215,7 @@ Drona and Duryodhana and Kripa, and Karna, and the ruler of the Madras, and Valh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन्न देवा न गन्धर्वा नासुरोरगराक्षसाः।  
-उत्सहन्तेऽन्यथाकर्तुं कुत एव नराधिपाः ॥ ११ ॥
+उत्सहन्ते ऽन्यथाकर्तुं कुत एव नराधिपाः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -260,7 +260,7 @@ Having heard the shouts of joy of the Pandavas, great hath been my fear. My limb
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं विलपमानं तं भयाद् व्याकुलचेतसम्।  
-आत्मकार्यगरीयस्त्वाद् राजा दुर्योधनोऽब्रवीत् ॥ १३ ॥
+आत्म-कार्य-गरीयस्त्वाद् राजा दुर्योधनोऽब्रवीत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -313,7 +313,7 @@ O bull among men, who will seek to encounter thee in battle when thou will remai
 भूरिश्रवाः शलः शल्यो वृषसेनो दुरासदः ॥ १५ ॥  
 पुरुमित्रो जयो भोजः काम्बोजश्च सुदक्षिणः।  
 सत्यव्रतो महाबाहुर्विकर्णो दुर्मुखश्च ह ॥ १६ ॥  
-दुःशासनः सुबाहुश्च कालिङ्गश्चाप्युदायुधः ।  
+दुःशासनः सुबाहुश्च कालिङ्गश् चाप्युदायुधः ।  
 विन्दानुविन्दावावन्त्यौ द्रोणो द्रौणिश्च सौबलः ॥ १७ ॥  
 एते चान्ये च बहवो नानाजनपदेश्वराः।  
 ससैन्यास्त्वाभियास्यन्ति व्येतु ते मानसो ज्वरः ॥ १८ ॥
@@ -525,7 +525,7 @@ O preceptor, I wish to know accurately the difference as regards proficiency (in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सममाचार्यकं तात तव चैवार्जुनस्य च।  
-योगाद् दुःखोषितत्वाच्च तस्मात्त्वतोऽधिकोऽर्जुनः ॥ २५ ॥
+योगाद् दुःखोषितत्वाच्च तस्मात्त्वतो ऽधिकोऽर्जुनः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -641,8 +641,8 @@ Therefore contained thou in battle, do not fear, observing the duties of thy own
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्लभं मानुषैर्मन्दैर्महाभाग्यमवाप्य तु ।  
-भुजवीर्यार्जिताल्ँलोकान् दिव्यान् प्राप्स्यस्यनुत्तमान् ॥ ३० ॥
+दुर्लभं मानुषैर् मन्दैर् महा-भाग्यम् अवाप्य तु ।  
+भुज-वीर्यार्जिताल्ँलोकान् दिव्यान् प्राप्स्यस्यनुत्तमान् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

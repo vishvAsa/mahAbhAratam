@@ -187,8 +187,8 @@ Drona also, possessed of great prowess in battle, with deliberate aim, quickly p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दीर्घबाहुरभिक्रुद्धस्तोत्रार्दित इव द्विपः ।  
-द्रोणं पञ्चाशताविध्यन्नाराचैरग्निसंनिभैः ॥ ७ ॥
+दीर्घ-बाहुर् अभिक्रुद्ध-स्तोत्रार्दित इव द्विपः ।  
+द्रोणं पञ्चाशता-विध्यन्नाराचैर् अग्नि-संनिभैः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -213,7 +213,7 @@ Those arrows, piercing the hard mount of the foe and drinking his life-blood, en
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भारद्वाजो रणे विद्धो युयुधानेन सत्वरम्।  
-सात्यकिं बहुभिर्बाणैर्यतमानमविध्यत ॥ ८ ॥
+सात्यकिं बहुभिर् बाणैर् यतमानमविध्यत ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -620,7 +620,7 @@ With the shafts of Bharadwaja's bow-wielding son, those heroes were well-gratifi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भारद्वाजं च ते सर्वे न शेकुः प्रतिवीक्षितुम्।  
-मध्यंदिनमनुप्राप्तं सहस्रांशुमिव प्रभो ॥ २५ ॥
+मध्यंदिनम् अनुप्राप्तं सहस्रांशुमिव प्रभो ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -651,7 +651,7 @@ And none of them, O lord, could even gaze at the son of Bharadwaja who then rese
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तांस्तु सर्वान् महेष्वासान् द्रोणः शस्त्रभृतां वरः।  
-अतापयच्छरव्रातैर्गभस्तिभिरिवांशुमान् ॥ २६ ॥
+अतापयच्छर-व्रातैर्गभस्तिभिर् इवांशुमान् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -812,7 +812,7 @@ Having slain a hundred warriors amongst the Kekayas and routing them on all side
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चालान् सृञ्जयान् मत्स्यान् केकयांश्च नराधिप।  
-द्रोणोऽजयन्महाबाहुः शतशोऽथ सहस्रशः ॥ ३२ ॥
+द्रोणो ऽजयन्महा-बाहुः शतशोऽथ सहस्रशः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1141,7 +1141,7 @@ He who is always well-affected, he who is always obedient, I think, he should be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा च केशवो नित्यं पाण्डवानां परायणम्।  
-तथा त्वमपि वार्ष्णेय कृष्णतुल्यपराक्रमः ॥ ४५ ॥
+तथा त्वमपि वार्ष्णेय कृष्ण-तुल्य-पराक्रमः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1499,7 +1499,7 @@ Becoming my ally, Yuyudhana will crush the Kauravas.
 अस्मदर्थं च राजेन्द्र संनह्येद् यदि केशवः।  
 रामो वाप्यनिरुद्धो वा प्रद्युम्नो वा महारथः ॥ ५९ ॥  
 गदो वा सारणो वापि साम्बो वा सह वृष्णिभिः।  
-सहायार्थं महाराज संग्रामोत्तममूर्धनि ॥ ६० ॥  
+सहायार्थं महाराज संग्रामोत्तम-मूर्धनि ॥ ६० ॥  
 तथाप्यहं नरव्याघ्रं शैनेयं सत्यविक्रमम्।  
 साहाय्ये विनियोक्ष्यामि नास्ति मेऽन्यो हि तत्समः ॥ ६१ ॥
 </details>
@@ -1785,7 +1785,7 @@ Like the very ocean at full tide agitated by a mighty tempest, the Dhartarashtra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथैर्विपरिधावद्भिर्मनुष्यैश्च हयैश्च ह ।  
+रथैर् विपरिधावद्भिर् मनुष्यैश् च हयैश्च ह ।  
 सैन्यं रजःसमुद्धूतमेतत् सम्परिवर्तते ॥ ७३ ॥
 </details>
 
@@ -1810,7 +1810,7 @@ Behold, in consequence of countless cars and men and steeds moving quickly, the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संवृतः सिन्धुसौवीरैर्नखरप्रासयोधिभिः ।  
+संवृतः सिन्धु-सौवीरैर् नखर-प्रासयोधिभिः ।  
 अत्यन्तोपचितैः शूरैः फाल्गुनः परवीरहा ॥ ७४ ॥
 </details>
 
@@ -1867,7 +1867,7 @@ Without vanquishing this force it will not be possible to vanquish Jayadratha. T
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरशक्तिध्वजवरं हयनागसमाकुलम् ।  
-पश्यैतद् धार्तराष्ट्राणामनीकं सुदुरासदम् ॥ ७६ ॥
+पश्यैतद् धार्तराष्ट्राणाम् अनीकं सुदुरासदम् ॥ ७६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1964,7 +1964,7 @@ The day is about to end.
 
 अपर्यन्ते बले मग्नो जह्यादपि च जीवितम्।  
 तस्मिंश्च निहते युद्धे कथं जीवेत मादृशः ॥ ८० ॥  
-सर्वथाहमनुप्राप्तः सुकृच्छ्रं त्वयि जीवति।
+सर्वथाहम् अनुप्राप्तः सुकृच्छ्रं त्वयि जीवति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1997,7 +1997,7 @@ O thou of Vrishni's race, I do not know whether he liveth or not.
 
 श्यामो युवा गुडाकेशो दर्शनीयश्च पाण्डवः ॥ ८१ ॥  
 लघ्वस्त्रश्चित्रयोधी च प्रविष्टस्तात भारतीम्।  
-सूर्योदये महाबाहुर्दिवसश्चातिवर्तते ॥ ८२ ॥
+सूर्योदये महा-बाहुर् दिवसश्चातिवर्तते ॥ ८२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2309,7 +2309,7 @@ In weapons, thou art equal to Narayana himself, and in strength to Sankarshana. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मद्रोणावतिक्रम्य सर्वयुद्धविशारदम् ॥ ९४ ॥  
+भीष्म-द्रोणावतिक्रम्य सर्वयुद्धविशारदम् ॥ ९४ ॥  
 त्वामेव पुरुषव्याघ्रं लोके सन्तः प्रचक्षते।
 </details>
 
@@ -2372,7 +2372,7 @@ O tiger among men, the wise speak of thee, saying.
 नाशक्यं विद्यते लोके सात्यकेरिति माधव ॥ ९५ ॥  
 तत् त्वां यदभिवक्ष्यामि तत् कुरुष्व महाबल।  
 सम्भावना हि लोकस्य मम पार्थस्य चोभयोः ॥ ९६ ॥  
-नान्यथा तां महाबाहो सम्प्रकर्तुमिहार्हसि।  
+नान्यथा तां महाबाहो सम्प्रकर्तुम् इहार्हसि।  
 परित्यज्य प्रियान् प्राणान् रणे चर विभीतवत् ॥ ९७ ॥
 </details>
 
@@ -2481,7 +2481,7 @@ O thou of great strength, do thou, therefore, that which I say unto thee, viz., 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कारणद्वयमेतद्धि जानंस्त्वामहमब्रुवम् ॥ १०० ॥  
+कारणद्वयमेतद्धि जानंस् त्वाम् अहम् अब्रुवम् ॥ १०० ॥  
 मावमंस्था वचो मह्यं गुरुस्तव गुरोर्ह्यहम्।
 </details>
 

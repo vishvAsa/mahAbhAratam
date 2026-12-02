@@ -24,7 +24,7 @@ title_full = "055 बलरामजीकी सलाहसे सबका �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं तदभवद् युद्धं तुमुलं जनमेजय।  
-यत्र दुःखान्वितो राजा धृतराष्ट्रोऽब्रवीदिदम् ॥ १ ॥
+यत्र दुःखान्वितो राजा धृतराष्ट्रोऽब्रवीद् इदम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1167,7 +1167,7 @@ In the midst of that concourse the mighty-armed and handsome elder brother of Ke
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ तथा तु महाराज गदाहस्तौ सुदुःसहौ।  
-अन्योन्यं वाग्भिरुग्राभिस्तक्षमाणौ व्यवस्थितौ ॥ ५० ॥
+अन्योन्यं वाग्भिरुग्राभिस्त-क्षमाणौ व्यवस्थितौ ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

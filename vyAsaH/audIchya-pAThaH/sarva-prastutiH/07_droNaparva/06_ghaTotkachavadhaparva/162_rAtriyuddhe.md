@@ -85,7 +85,7 @@ I tell thee truely, O Suta, that I shall not return from battle today without ha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सम्प्रैषयद् यन्ता सैन्धवांस्तान् मनोजवान्।  
-तुरङ्गमाञ्छङ्खवर्णान् सर्वशब्दातिगान् रणे ॥ ३ ॥
+तुरङ्गमाञ्छङ्ख-वर्णान् सर्वशब्दातिगान् रणे ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -343,7 +343,7 @@ Pierced with countless shafts, equipped with wings of gold, the two warriors loo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णपुङ्खैरिषुभिराचितौ तौ व्यराजताम् ।  
+सुवर्णपुङ्खैरिषुभिर् आचितौ तौ व्यराजताम् ।  
 खद्योतैरावृतौ राजन् प्रावृषीव वनस्पती ॥ १३ ॥
 </details>
 
@@ -363,7 +363,7 @@ Pierced with countless shafts, equipped with wings of gold, the two warriors loo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्प्रदीपितसर्वाङ्गौ सायकैस्तैर्महारथौ ।  
+सम्प्रदीपित-सर्वाङ्गौ सायकैस्तैर्महारथौ ।  
 अदृश्येतां रणे क्रुद्धावुल्काभिरिव कुञ्जरौ ॥ १४ ॥
 </details>
 
@@ -428,7 +428,7 @@ Then, O monarch, the mighty car-warrior, Somadatta, in that battle, cut off with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथान्यद् धनुरादाय सात्यकिर्वेगवत्तरम् ।  
+अथान्यद् धनुरादाय सात्य-किर्वेगवत्तरम् ।  
 पञ्चभिः सायकैस्तूर्णं सोमदत्तमविध्यत ॥ १७ ॥
 </details>
 
@@ -483,7 +483,7 @@ With another broad-headed arrow, Satyaki also, O king, smiling the while, cut of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोमदत्तस्त्वसम्भ्रान्तो दृष्ट्वा केतुं निपातितम्।  
+सोमदत्तस्त्व-सम्भ्रान्तो दृष्ट्वा केतुं निपातितम्।  
 शैनेयं पञ्चविंशत्या सायकानां समाचिनोत् ॥ १९ ॥
 </details>
 
@@ -574,7 +574,7 @@ Satwata also, excited with rage, cut off with a razor-faced arrow the bow of Som
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोमदत्तं तु संक्रुद्धो रणे विव्याध सात्यकिः।  
-सात्यकिं शरजालेन सोमदत्तोऽप्यपीडयत् ॥ २३ ॥
+सात्यकिं शरजालेन सोम-दत्तोऽप्यपीडयत् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -599,7 +599,7 @@ The mighty car-warrior Somadatta, then, who was endued with great strength takin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दशभिः सात्वतस्यार्थे भीमोऽहन् बाह्लिकात्मजम्।  
-सोमदत्तोऽप्यसम्भ्रान्तो भीममार्च्छच्छितैः शरैः ॥ २४ ॥
+सोम-दत्तोऽप्य-सम्भ्रान्तो भीममार्च्छच्छितैः शरैः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -910,7 +910,7 @@ Then Yudhishthira, excited with wrath, began, with his shafts, to strike and rou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सैन्यानि द्रावयन्तं तु द्रोणो दृष्ट्‌वा युधिष्ठिरम्।  
-अभिदुद्राव वेगेन क्रोधसंरक्तलोचनः ॥ ३७ ॥
+अभिदुद्राव वेगेन क्रोध-संरक्त-लोचनः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1035,7 +1035,7 @@ Afflicted with the strokes of those arrows and feeling great pain, Drona, that b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिलभ्य ततः संज्ञां मुहूर्ताद् द्विजसत्तमः।  
-क्रोधेन महताऽऽविष्टो वायव्यास्त्रमवासृजत् ॥ ४३ ॥
+क्रोधेन महताऽऽविष्टो वायव्यास्त्रम् अवासृजत् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1060,7 +1060,7 @@ Recovering his senses, sighing like a snake, and filled with great rage, the pre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असम्भ्रान्तस्ततः पार्थो धनुराकृष्य वीर्यवान्।  
-ततस्तदस्त्रमस्त्रेण स्तम्भयामास भारत ॥ ४४ ॥
+ततस् तद् अस्त्रमस्त्रेण स्तम्भयामास भारत ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1203,7 +1203,7 @@ Leaving the preceptor, go where king Suyodhana is.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा राज्ञा हि योद्धव्यो नाराज्ञा युद्धमिष्यते।  
-तत्र त्वं गच्छ कौन्तेय हस्त्यश्वरथसंवृतः ॥ ५० ॥
+तत्र त्वं गच्छ कौन्तेय हस्त्य्-अश्वरथ-संवृतः ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

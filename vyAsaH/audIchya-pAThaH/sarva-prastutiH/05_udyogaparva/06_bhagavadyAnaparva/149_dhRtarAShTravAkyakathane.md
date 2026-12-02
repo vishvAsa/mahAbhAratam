@@ -183,7 +183,7 @@ Endued with great strength and prowess, that progenitor of the Yadavas, filled w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चातिष्ठत् पितुः शास्त्रे बलदर्पविमोहितः।  
-अवमेने च पितरं भ्रातॄंश्चाप्यपराजितः ॥ ८ ॥
+अवमेने च पितरं भ्रातॄंश्चाप्य-पराजितः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -387,7 +387,7 @@ Unto that lion among kings, who ruled his kingdom virtuously were born three son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवापिरभवच्छ्रेष्ठो बाह्लीकस्तदनन्तरम् ।  
+देवापिरभवच्छ्रेष्ठो बाह्लीकस् तद् अनन्तरम् ।  
 तृतीयः शान्तनुस्तात धृतिमान् मे पितामहः ॥ १६ ॥
 </details>
 
@@ -508,7 +508,7 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 
 कारयामास सर्वाणि मङ्गलार्थानि वै विभुः।  
 तं ब्राह्मणाश्च वृद्धाश्च पौरजानपदैः सह ॥ २२ ॥  
-सर्वे निवारयामासुर्देवापेरभिषेचनम् ।
+सर्वे निवारयामासुर् देवापेर् अभिषेचनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -534,7 +534,7 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तच्छ्रुत्वा तु नृपतिरभिषेकनिवारणम्।  
+स तच्छ्रुत्वा तु नृपतिरभिषेक-निवारणम्।  
 अश्रुकण्ठोऽभवद् राजा पर्यशोचत चात्मजम् ॥ २३ ॥
 </details>
 
@@ -661,7 +661,7 @@ The installation of Devapi, however, was forbidden by the Brahmanas and all aged
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बाह्लीकेन त्वनुज्ञातः शान्तनुर्लोकविश्रुतः ।  
+बाह्लीकेन त्वनुज्ञातः शान्तनुर् लोक-विश्रुतः ।  
 पितर्युपरते राजन् राजा राज्यमकारयत् ॥ २८ ॥
 </details>
 
@@ -854,7 +854,7 @@ Thou art not the son of a king, and art always sinfully inclined towards thy rel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अराजपुत्रस्त्वमनार्यवृत्तो  
+अराजपुत्रस् त्वमनार्य-वृत्तो  
 लुब्धः सदा बन्धुषु पापबुद्धिः।  
 क्रमागतं राज्यमिदं परेषां  
 हर्तुं कथं शक्ष्यसि दुर्विनीत ॥ ३५ ॥

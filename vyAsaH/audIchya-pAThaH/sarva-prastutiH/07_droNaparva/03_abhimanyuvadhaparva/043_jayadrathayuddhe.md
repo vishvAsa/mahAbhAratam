@@ -109,8 +109,8 @@ His standard bearing the device of a large boar in silver, looked exceedingly be
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतच्छत्रपताकाभिश्चामरव्यजनेन च ।  
-स बभौ राजलिङ्गैस्तैस्तारापतिरिवाम्बरे ॥ ४ ॥
+श्वेतच्छत्र-पताकाभिश् चामर-व्यजनेन च ।  
+स बभौ राज-लिङ्गैस्तैस्तारापतिर् इवाम्बरे ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -129,7 +129,7 @@ His standard bearing the device of a large boar in silver, looked exceedingly be
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुक्तावज्रमणिस्वर्णैर्भूषितं तदयस्मयम् ।  
+मुक्तावज्रमणि-स्वर्णैर् भूषितं तदयस्मयम् ।  
 वरूथं विबभौ तस्य ज्योतिर्भिः खमिवावृतम् ॥ ५ ॥
 </details>
 
@@ -190,10 +190,10 @@ Drawing his large bow and scattering countless shafts, he once more filled up th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स सात्यकिं त्रिभिर्बाणैरष्टभिश्च वृकोदरम्।  
+स सात्यकिं त्रिभिर्बाणैरष्टभिश् च वृकोदरम्।  
 धृष्टद्युम्नं तथा षष्ट्या विराटं दशभिः शरैः ॥ ७ ॥  
 द्रुपदं पञ्चभिस्तीक्ष्णैः सप्तभिश्च शिखण्डिनम्।  
-केकयान् पञ्चविंशत्या द्रौपदेयांस्त्रिभिस्त्रिभिः ॥ ८ ॥  
+केकयान् पञ्चविंशत्या द्रौपदेयांस् त्रिभिस् त्रिभिः ॥ ८ ॥  
 युधिष्ठिरं तु सप्तत्या ततः शेषानपानुदत्।  
 इषुजालेन महता तदद्भुतमिवाभवत् ॥ ९ ॥
 </details>
@@ -249,7 +249,7 @@ And he pierced Satyaki with three arrows, and Vrikodara with eight; and having p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अक्ष्णोर्निमेषमात्रेण सोऽन्यदादाय कार्मुकम् ।  
-विव्याध दशभिः पार्थं तांश्चैवान्यांस्त्रिभिस्त्रिभिः ॥ ११ ॥
+विव्याध दशभिः पार्थं तांश् चैवान्यान्स् त्रिभिस् त्रिभिः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -376,7 +376,7 @@ Seeing this, thy troops were filled with joy. And they loudly shouted, 'Excellen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संक्रुद्धान् पाण्डवानेको यद् दधारास्त्रतेजसा।  
-तत् तस्य कर्म भूतानि सर्वाण्येवाभ्यपूजयन् ॥ १६ ॥
+तत् तस्य कर्म भूतानि सर्वाण्य् एवाभ्यपूजयन् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,7 +395,7 @@ Seeing this, thy troops were filled with joy. And they loudly shouted, 'Excellen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौभद्रेण हतैः पूर्वं सोत्तरायोधिभिर्द्विपैः।  
+सौभद्रेण हतैः पूर्वं सोत्तरायोधिभिर् द्विपैः।  
 पाण्डूनां दर्शितः पन्थाः सैन्धवेन निवारितः ॥ १७ ॥
 </details>
 
@@ -420,8 +420,8 @@ Indeed, all creatures highly applauded that feat of his, which consisted in his 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यतमानास्तु ते वीरा मत्स्यपञ्चालकेकयाः।  
-पाण्डवाश्चान्वपद्यन्त प्रतिशेकुर्न सैन्धवम् ॥ १८ ॥
+यतमानास्तु ते वीरा मत्स्य-पञ्चालकेकयाः।  
+पाण्डवाश् चान्वपद्यन्त प्रतिशेकुर्न सैन्धवम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

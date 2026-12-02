@@ -98,7 +98,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मुहूर्तमिव ध्यात्वा विनिश्चित्येतिकृत्यताम्।  
-भीमसेनमिदं वाक्यमपदान्तरमब्रवीत् ॥ ४ ॥
+भीमसेनमिदं वाक्यमपदान्तरम् अब्रवीत् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -366,7 +366,7 @@ Although the behaviour of Bhishma, Drona, and the illustrious Kripa, is the same
 
 समा यद्यपि भीष्मस्य वृत्तिरस्मासु तेषु च।  
 द्रोणस्य च महाबाहो कृपस्य च महात्मनः ॥ १५ ॥  
-अवश्यं राजपिण्डस्तैर्निर्वेश्य इति मे मतिः।  
+अवश्यं राज-पिण्डस्तैर् निर्वेश्य इति मे मतिः।  
 तस्मात् त्यक्ष्यन्ति संग्रामे प्राणानपि सुदुस्त्यजान् ॥ १६ ॥
 </details>
 
@@ -429,7 +429,7 @@ I think they are incapable of being vanquished even by gods led by Vasava himsel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमर्षी नित्यसंरब्धस्तत्र कर्णो महारथः।  
-सर्वास्त्रविदनाधृष्यो ह्यभेद्यकवचावृतः ॥ १८ ॥
+सर्वास्त्र-विदनाधृष्यो ह्यभेद्यकवचावृतः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -525,7 +525,7 @@ O Vrikodara, I cannot sleep thinking of the lightness of hand of that Suta's son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतद् वचनमाज्ञाय भीमसेनोऽत्यमर्षणः ।  
+एतद् वचनमाज्ञाय भीमसेनो ऽत्यमर्षणः ।  
 बभूव विमनास्त्रस्तो न चैवोवाच किंचन ॥ २१ ॥
 </details>
 
@@ -700,7 +700,7 @@ Hearing it from me, accomplish it thou with patience, and having accomplished it
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत एकान्तमुन्नीय पाराशर्यो युधिष्ठिरम्।  
-अब्रवीदुपपन्नार्थमिदं वाक्यविशारदः ॥ २८ ॥
+अब्रवीद् उपपन्नार्थम् इदं वाक्यविशारदः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1082,7 +1082,7 @@ And possessed of energy, those heroes, O king, lived there for some time, devote
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चरन्तो मृगयां नित्यं शुद्धैर्बाणैर्मृगार्थिनः।  
+चरन्तो मृगयां नित्यं शुद्धैर् बाणैर् मृगार्थिनः।  
 पितृदैवतविप्रेभ्यो निर्वपन्तो यथाविधि ॥ ४५ ॥
 </details>
 

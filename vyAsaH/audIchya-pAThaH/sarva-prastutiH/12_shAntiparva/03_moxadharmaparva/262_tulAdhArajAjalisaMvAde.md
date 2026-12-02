@@ -172,7 +172,7 @@ _तुलाधार बोले—_ जाजले! जो समस्त 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परच्छिन्नैः काष्ठतृणैर्मयेदं शरणं कृतम्।  
-अलक्तं पद्मकं तुङ्गं गन्धांश्चोच्चावचांस्तथा ॥ ७ ॥
+अलक्तं पद्मकं तुङ्गं गन्धांश् चोच्चावचांस् तथा ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -291,7 +291,7 @@ O foremost of intelligent men, I see no difference between a clod of earth a pie
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति मां त्वं विजानीहि सर्वलोकस्य जाजले।  
-समं मतिमतां श्रेष्ठ समलोष्टाश्मकाञ्चनम् ॥ १२ ॥
+समं मतिमतां श्रेष्ठ समलोष्टाश्म-काञ्चनम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -499,7 +499,7 @@ One, however, that is endued with learning, or one that has subdued one's senses
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आचाराज्जाजले प्राज्ञः क्षिप्रं धर्ममवाप्नुयात्।  
-एवं यः साधुभिर्दान्तश्चरेदद्रोहचेतसा ॥ २१ ॥
+एवं यः साधुभिर् दान्तश्चरेद-द्रोह-चेतसा ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -647,7 +647,7 @@ Whatever fruits one enjoys by penances, by sacrifices, by practising liberality,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तानेव कवयः शास्त्रेषु प्रवदन्त्युत।  
-कीर्त्यर्थमल्पहृल्लेखाः पटवः कृत्स्ननिर्णयाः ॥ २७ ॥
+कीर्त्य्-अर्थम् अल्पहृल्लेखाः पटवः कृत्स्ननिर्णयाः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -672,7 +672,7 @@ That person who gives unto all creatures the assurance of harmlessness obtains t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपोभिर्यज्ञदानैश्च वाक्यैः प्रज्ञाश्रितैस्तथा ।  
-प्राप्नोत्यभयदानस्य यद् यत् फलमिहाश्नुते ॥ २८ ॥
+प्राप्नोत्य् अभय-दानस्य यद् यत् फलमिहाश्नुते ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -697,7 +697,7 @@ There is no duty superior to the duty of abstention from injuring other creature
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 लोके यः सर्वभूतेभ्यो ददात्यभयदक्षिणाम्।  
-स सर्वयज्ञैरीजानः प्राप्नोत्यभयदक्षिणाम् ॥ २९ ॥
+स सर्वयज्ञैरीजानः प्राप्नोत्य् अभय-दक्षिणाम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -869,7 +869,7 @@ There is no duty, O Jajali, that is not prompted by some motive (of happiness).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सूक्ष्मत्वान्न स विज्ञातुं शक्यते बहुनिह्नवः।  
-उपलभ्यान्तरा चान्यानाचारानवबुध्यते ॥ ३६ ॥
+उपलभ्यान्तरा चान्यानाचारानव-बुध्यते ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1133,7 +1133,7 @@ Thus said those high-souled Rishis and Yatis conversant with the truths of all t
 
 ऋषयो यतयो ह्येतन्नहुषे प्रत्यवेदयन्।  
 गां मातरं चाप्यवधीर्वृषभं च प्रजापतिम् ॥ ४८ ॥  
-अकार्यं नहुषाकार्षीर्लप्स्यामस्त्वत्कृते व्यथाम् ।  
+अकार्यं नहुषाकार्षीर् लप्स्यामस् त्वत्-कृते व्यथाम् ।  
 शतं चैकं च रोगाणां सर्वभूतेष्वपातयन् ॥ ४९ ॥  
 ऋषयस्ते महाभागाः प्रजास्वेव हि जाजले।  
 भ्रूणहं नहुषं त्वाहुर्न ते होष्यामहे हविः ॥ ५० ॥

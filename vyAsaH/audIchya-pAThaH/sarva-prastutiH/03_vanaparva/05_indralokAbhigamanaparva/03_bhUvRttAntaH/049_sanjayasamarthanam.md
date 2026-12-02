@@ -164,7 +164,7 @@ And there it was that the Lokapala, in order to give away their weapons unto tha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैतदुत्सहते चान्यो लब्धुमन्यत्र फाल्गुनात्।  
-साक्षाद् दर्शनमेतेषामीश्वराणां नरो भुवि ॥ ७ ॥
+साक्षाद् दर्शनम् एतेषाम् ईश्वराणां नरो भुवि ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -327,7 +327,7 @@ All the sons of Pandu are the foremost of smiters; all of them are of immeasurab
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मन्ये मन्युसमुद्‌धूताः पुत्राणां तव संयुगे।  
-अन्तं पार्थाः करिष्यन्ति भार्यामर्षसमन्विताः ॥ १३ ॥
+अन्तं पार्थाः करिष्यन्ति भार्यामर्ष-समन्विताः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -496,7 +496,7 @@ Incensed at the insult offered to their wedded wife, Pritha's sons, urged by wra
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पार्थबाहुबलोत्सृष्टा महाचापविनिःसृताः ।  
-दिव्यास्त्रमन्त्रमुदिताः सादयेयुः सुरानपि ॥ १९ ॥
+दिव्यास्त्र-मन्त्रमुदिताः सादयेयुः सुरानपि ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -540,7 +540,7 @@ Seeing me void of eye-sight, and incapable of exerting myself actively, my wretc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं हि सुमहच्चित्रमर्जुनस्येह संजय।  
+इदं हि सुमहच्-चित्र-मर्जुनस्येह संजय।  
 महादेवेन बाहुभ्यां यत् समेत इति श्रुतिः ॥ २१ ॥
 </details>
 

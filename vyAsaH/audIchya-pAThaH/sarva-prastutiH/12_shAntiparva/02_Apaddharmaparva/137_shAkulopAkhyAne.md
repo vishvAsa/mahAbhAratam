@@ -53,8 +53,8 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रैव चेदमव्यग्रं शृणुष्वाख्यानमुत्तमम् ।  
-दीर्घसूत्रमुपाश्रित्य कार्याकार्यविनिश्चये ॥ २ ॥
+अत्रैव चेदमव्यग्रं शृणुष्वाख्यानम् उत्तमम् ।  
+दीर्घ-सूत्रम् उपाश्रित्य कार्याकार्यविनिश्चये ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ In this connection, listen attentively to the following excellent story of a pro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रैको दीर्घकालज्ञ उत्पन्नप्रतिभोऽपरः ।  
+तत्रैको दीर्घकालज्ञ उत्पन्न-प्रतिभो ऽपरः ।  
 दीर्घसूत्रश्च तत्रैकस्त्रयाणां सहचारिणाम् ॥ ४ ॥
 </details>
 
@@ -324,7 +324,7 @@ The third was procrastinating. One day certain fishermen coming to that lake beg
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रसृततोयं तं प्रसमीक्ष्य जलाशयम्।  
-बबन्धुर्विविधैर्योगैर्मत्स्यान् मत्स्योपजीविनः ॥ १२ ॥
+बबन्धुर् विविधैर् योगैर् मत्स्यान् मत्स्योपजीविनः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -379,7 +379,7 @@ The fishermen, Seeing that all the water had been baled out, shut in the fishes 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उद्याने क्रियमाणे तु मत्स्यानां तत्र रज्जुभिः।  
-प्रविश्यान्तरमेतेषां स्थितः सम्प्रतिपत्तिमान् ॥ १४ ॥
+प्रविश्यान्तरम् एतेषां स्थितः सम्प्रतिपत्तिमान् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -558,7 +558,7 @@ He, however, that is procrastinating meets with destruction.
 काष्ठाः कला मुहूर्ताश्च दिवा रात्रिस्तथा लवाः।  
 मासाः पक्षाः षड् ऋतवः कल्पः संवत्सरास्तथा ॥ २१ ॥  
 पृथिवी देश इत्युक्तः कालः स च न दृश्यते।  
-अभिप्रेतार्थसिद्ध्यर्थं ध्यायते यच्च तत्तथा ॥ २२ ॥
+अभिप्रेतार्थ-सिद्ध्य्-अर्थं ध्यायते यच्च तत्तथा ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -159,7 +159,7 @@ The unslain remnant of the (assembled) kings with Yudhishthira at their head, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राप्तकालं समाचक्षे भीष्मोऽयमनुयुज्यताम् ।  
+प्राप्तकालं समाचक्षे भीष्मो ऽयमनुयुज्यताम् ।  
 अस्तमेति हि गाङ्गेयो भानुमानिव भारत ॥ ८ ॥
 </details>
 
@@ -190,7 +190,7 @@ Those high-souled persons, approaching the grandsire of the Bharatas who looked 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं प्राणानुत्सिसृक्षुस्तं सर्वेऽभ्यनुपृच्छत ।  
-कृत्स्नान्‌ हि विविधान् धर्मांश्चातुर्वर्ण्यस्य वेत्त्ययम् ॥ ९ ॥
+कृत्स्नान्‌ हि विविधान् धर्मांश् चातुर्वर्ण्यस्य वेत्त्ययम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -319,7 +319,7 @@ Then Yudhishthira the son of Pandu, addressing Hrishikesa said, "There is no one
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रव्याहर यदुश्रेष्ठ त्वमग्रे मधुसूदन।  
-त्वं हि नस्तात सर्वेषां सर्वधर्मविदुत्तमः ॥ १३ ॥
+त्वं हि नस्तात सर्वेषां सर्व-धर्म-विदुत्तमः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -344,7 +344,7 @@ O foremost one of Yadu's race, do thou, therefore, O slayer of Madhu, speak firs
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तः पाण्डवेन भगवान् केशवस्तदा।  
-अभिगम्य दुराधर्षं प्रव्याहारयदच्युतः ॥ १४ ॥
+अभिगम्य दुराधर्षं प्रव्याहारयद् अच्युतः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -596,8 +596,8 @@ Whatever should at whatever time be said, I would say, O Janardana! Through thy 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युवेवास्मि समावृत्तस्त्वदनुध्यानबृंहितः ।  
-वक्तुं श्रेयः समर्थोऽस्मि त्वत्प्रसादाज्जनार्दन ॥ २३ ॥
+युवेवास्मि समावृत्तस् त्वद्-अनुध्यान-बृंहितः ।  
+वक्तुं श्रेयः समर्थोऽस्मि त्वत्-प्रसादाज्जनार्दन ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -736,7 +736,7 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यावद्धि पृथिवीपाल पृथ्वीयं स्थास्यति ध्रुवा।  
-तावत् तवाक्षया कीर्तिर्लोकाननुचरिष्यति ॥ २८ ॥
+तावत् तवाक्षया कीर्तिर् लोकान् अनुचरिष्यति ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -786,7 +786,7 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्चैतेन प्रमाणेन योक्ष्यत्यात्मानमात्मना ।  
+यश्चैतेन प्रमाणेन योक्ष्यत्य् आत्मानम् आत्मना ।  
 स फलं सर्वपुण्यानां प्रेत्य चानुभविष्यति ॥ ३० ॥
 </details>
 
@@ -862,7 +862,7 @@ For this reason, O Bhishma, I have imparted to thee celestial understanding so t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजानो हतशिष्टास्त्वां राजन्नभित आसते।  
-धर्माननुयुयुक्षन्तस्तेभ्यः प्रब्रूहि भारत ॥ ३३ ॥
+धर्माननुयुयुक्षन्तस् तेभ्यः प्रब्रूहि भारत ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -989,7 +989,7 @@ Do thou speak unto them, O Bharata! Thou art old in years and thy behaviour is c
 
 अप्रतिब्रुवतः कष्टो दोषो हि भविता प्रभो ॥ ३८ ॥  
 तस्मात् पुत्रैश्च पौत्रैश्च धर्मान्‌ पृष्टान् सनातनान्।  
-विद्वाञ्जिज्ञासमानैस्त्वं प्रब्रूहि भरतर्षभ ॥ ३९ ॥
+विद्वाञ् जिज्ञासमानैस् त्वं प्रब्रूहि भरतर्षभ ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

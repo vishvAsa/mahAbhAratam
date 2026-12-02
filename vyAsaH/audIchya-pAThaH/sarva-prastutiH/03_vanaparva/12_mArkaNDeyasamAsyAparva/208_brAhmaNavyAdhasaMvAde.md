@@ -581,7 +581,7 @@ After consideration of the propriety and impropriety of the matter, this rule ha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अध्याक्रम्य पशूंश्चापि घ्नन्ति वै भक्षयन्ति च।  
-वृक्षांस्तथौषधीश्चापि छिन्दन्ति पुरुषा द्विज ॥ १६ ॥  
+वृक्षांस् तथौषधीश् चापि छिन्दन्ति पुरुषा द्विज ॥ १६ ॥  
 जीवा हि बहवो ब्रह्मन् वृक्षेषु च फलेषु च।  
 उदके बहवश्चापि तत्र किं प्रतिभाति ते ॥ १७ ॥
 </details>
@@ -644,7 +644,7 @@ King Saudasa, O Brahmana, when under a curse, often used to prey upon men; what 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्त्वैः सत्त्वानि जीवन्ति बहुधा द्विजसत्तम।  
-प्राणिनोऽन्योन्यभक्षाश्च तत्र किं प्रतिभाति ते ॥ १९ ॥
+प्राणिनो ऽन्योन्य-भक्षाश् च तत्र किं प्रतिभाति ते ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -711,7 +711,7 @@ Accordingly, O good Brahmana, I am charitable, truthful, assiduous in attending 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपविष्टाः शयानाश्च घ्नन्ति जीवाननेकशः।  
-ज्ञानविज्ञानवन्तश्च तत्र किं प्रतिभाति ते ॥ २१ ॥
+ज्ञान-विज्ञानवन्तश् च तत्र किं प्रतिभाति ते ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

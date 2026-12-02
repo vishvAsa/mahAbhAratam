@@ -339,7 +339,7 @@ Returning he took up his abode in the retreat of Satayupa. The high-souled Satay
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं स तपसा राजन् धृतराष्ट्रो महामनाः।  
-योजयामास चात्मानं तांश्चाप्यनुचरांस्तदा ॥ १४ ॥
+योजयामास चात्मानं तांश् चाप्य् अनुचरांस् तदा ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -389,7 +389,7 @@ Queen Gandhari also, O monarch, along with Kunti, assumed barks of trees and dee
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्मणा मनसा वाचा चक्षुषा चैव ते नृप।  
-संनियम्येन्द्रियग्राममास्थिते परमं तपः ॥ १६ ॥
+संनियम्येन्द्रिय-ग्राममास्थिते परमं तपः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -411,7 +411,7 @@ Queen Gandhari also, O monarch, along with Kunti, assumed barks of trees and dee
 त्वगस्थिभूतः परिशुष्कमांसो  
 जटाजिनी वल्कलसंवृताङ्गः ।  
 स पार्थिवस्तत्र तपश्चचार  
-महर्षिवत्तीव्रमपेतमोहः ॥ १७ ॥
+महर्षिवत्ती-व्रमपेत-मोहः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -437,7 +437,7 @@ Divested of all stupefaction of mind, king Dhritarashtra began to practise vows 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षत्ता च धर्मार्थविदग्र्यबुद्धिः  
+क्षत्ता च धर्मार्थ-विदग्र्य-बुद्धिः  
 ससंजयस्तं नृपतिं सदारम् ।  
 उपाचरद् घोरतपो जितात्मा  
 तदा कृशो वल्कलचीरवासाः ॥ १८ ॥

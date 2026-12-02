@@ -377,7 +377,7 @@ They deserve death at the hands of all, how much more then of thee, O Bharata?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वाग्भिस्त्वप्रतिरूपाभिरतुदत् त्वां सहानुजम् ।  
+वाग्भिस्त्व-प्रतिरूपाभिर् अतुदत् त्वां सहानुजम् ।  
 श्लाघमानः प्रहृष्टः सन् भ्रातृभिः सह भाषते ॥ १५ ॥  
 एतावत् पाण्डवानां हि नास्ति किंचिदिह स्वकम्।  
 नामधेयं च गोत्रं च तदप्येषां न शिष्यते ॥ १६ ॥
@@ -594,7 +594,7 @@ Knowing thee innocent, they that were assembled sat silent in the assembly-house
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईषत् कार्यो वधस्तस्य यस्य चारित्रमीदृशम्।  
-प्रस्कन्देन प्रतिस्तब्धश्छिन्नमूल इव द्रुमः ॥ २६ ॥
+प्रस्कन्देन प्रतिस्तब्धश् छिन्न-मूल इव द्रुमः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -734,7 +734,7 @@ I will also tell the vice of Duryodhana, before both the citizens and the inhabi
 ब्रुवतस्तत्र मे वाक्यं धर्मार्थसहितं हितम्।  
 निशम्य पार्थिवाः सर्वे नानाजनपदेश्वराः ॥ ३१ ॥  
 त्वयि सम्प्रतिपत्स्यन्ते धर्मात्मा सत्यवागिति।  
-तस्मिंश्चाधिगमिष्यन्ति यथा लोभादवर्तत ॥ ३२ ॥
+तस्मिंश् चाधिगमिष्यन्ति यथा लोभादवर्तत ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -803,7 +803,7 @@ I will also tell the vice of Duryodhana, before both the citizens and the inhabi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मिल्ँलोकपरित्यक्ते किं कार्यमवशिष्यते ।  
+तस्मिल्ँलोक-परित्यक्ते किं कार्यमवशिष्यते ।  
 हते दुर्योधने राजन् यदन्यत् क्रियतामिति ॥ ३५ ॥
 </details>
 
@@ -894,7 +894,7 @@ Going unto the Kurus, I shall strive to make peace without sacrificing thy inter
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वथा युद्धमेवाहमाशंसामि परैः सह।  
+सर्वथा युद्धम् एवाहम् आशंसामि परैः सह।  
 निमित्तानि हि सर्वाणि तथा प्रादुर्भवन्ति मे ॥ ३८ ॥
 </details>
 

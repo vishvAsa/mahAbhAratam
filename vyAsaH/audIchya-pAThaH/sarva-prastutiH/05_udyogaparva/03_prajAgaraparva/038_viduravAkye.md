@@ -55,7 +55,7 @@ _विदुरजी कहते हैं—_ राजन्! जब को
 
 पीठं दत्त्वा साधवेऽभ्यागताय  
 आनीयापः परिनिर्णिज्य पादौ ।  
-सुखं पृष्ट्वा प्रतिवेद्यात्मसंस्थां  
+सुखं पृष्ट्वा प्रतिवेद्यात्म-संस्थां  
 ततो दद्यादन्नमवेक्ष्य धीरः ॥ २ ॥
 </details>
 
@@ -124,7 +124,7 @@ The wise have said that man liveth in vain in whose dwelling a Brahmana conversa
 चिकित्सकः शल्यकर्तावकीर्णी  
 स्तेनः क्रूरो मद्यपो भ्रूणहा च।  
 सेनाजीवी श्रुतिविक्रायकश्च  
-भृशं प्रियोऽप्यतिथिर्नोदकार्हः ॥ ४ ॥
+भृशं प्रियोऽप्यतिथिर् नोदकार्हः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -190,10 +190,10 @@ A Brahmana should never be a seller of salt, of cooked food, curds, milk, honey,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अरोषणो यः समलोष्टाश्मकाञ्चनः  
+अरोषणो यः समलोष्टाश्म-काञ्चनः  
 प्रहीणशोको गतसन्धिविग्रहः ।  
-निन्दाप्रशंसोपरतः प्रियाप्रिये  
-त्यजन्नुदासीनवदेष भिक्षुकः ॥ ६ ॥
+निन्दा-प्रशंसोपरतः प्रियाप्रिये  
+त्यजन्नुदासीन् अवद् एष भिक्षुकः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -233,8 +233,8 @@ He that never giveth way to anger, he that is above grief, he that is no longer 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नीवारमूलेङ्‌गुदशाकवृत्तिः  
-सुसंयतात्माग्निकार्येषु चोद्यः ।  
-वने वसन्नतिथिष्वप्रमत्तो  
+सुसंयतात्माग्नि-कार्येषु चोद्यः ।  
+वने वसन्न् अतिथिष्व् अप्रमत्तो  
 धुरन्धरः पुण्यकृदेष तापसः ॥ ७ ॥
 </details>
 
@@ -361,7 +361,7 @@ That virtuous ascetic who liveth on rice growing wild, or roots, or potherbs, wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पितुरन्तःपुरं दद्यान्मातुर्दद्यान्महानसम् ।  
+पितुरन्तःपुरं दद्यान् मातुर्दद्यान् महानसम् ।  
 गोषु चात्मसमं दद्यात् स्वयमेव कृषिं व्रजेत् ॥ १२ ॥  
 भृत्यैर्वाणिज्यचारं च पुत्रैः सेवेत च द्विजान्।
 </details>
@@ -459,7 +459,7 @@ Fire hath its origin in water; Kshatriyas in Brahmanas; and iron in stone. The e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य मन्त्रं न जानन्ति बाह्याश्चाभ्यन्तराश्च ये ॥ १५ ॥  
-स राजा सर्वतश्चक्षुश्चिरमैश्वर्यमश्नुते ।
+स राजा सर्वतश्चक्षुश्चिरम् ऐश्वर्यम् अश्नुते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -666,7 +666,7 @@ O king, never make one thy minister without examining him well, for a king's fin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्मणां तु प्रशस्तानामनुष्ठानं सुखावहम्।  
+कर्मणां तु प्रशस्तानाम् अनुष्ठानं सुखावहम्।  
 तेषामेवाननुष्ठानं पश्चात्तापकरं मतम् ॥ २३ ॥
 </details>
 
@@ -716,7 +716,7 @@ That king is the foremost of rulers, whose ministers know his acts in respect of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्थानवृद्धिक्षयज्ञस्य षाड्गुण्यविदितात्मनः ।  
+स्थान-वृद्धि-क्षयज्ञस्य षाड्गुण्य-विदितात्मनः ।  
 अनवज्ञातशीलस्य स्वाधीना पृथिवी नृप ॥ २५ ॥
 </details>
 
@@ -928,7 +928,7 @@ The doing of acts that are praise-worthy is always attended with ease.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न बुद्धिर्धनलाभाय न जाड्यमसमृद्धये।  
-लोकपर्यायवृत्तान्तं प्राज्ञो जानाति नेतरः ॥ ३३ ॥
+लोक-पर्याय-वृत्तान्तं प्राज्ञो जानाति नेतरः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -984,7 +984,7 @@ A Brahmana knoweth a Brahmana, the husband understandeth the wife, the king know
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनार्यवृत्तमप्राज्ञमसूयकमधार्मिकम् ।  
+अनार्य-वृत्तम् अप्राज्ञमसूयकमधार्मिकम् ।  
 अनर्थाः क्षिप्रमायान्ति वाग्दुष्टं क्रोधनं तथा ॥ ३५ ॥
 </details>
 

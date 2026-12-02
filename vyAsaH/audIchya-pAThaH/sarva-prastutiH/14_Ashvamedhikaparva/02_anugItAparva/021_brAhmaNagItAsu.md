@@ -23,7 +23,7 @@ title_full = "021 दस होताओंसे सम्पन्न हो�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 निबोध दशहोतॄणां विधानमथ यादृशम् ॥ १ ॥
 </details>
 
@@ -115,7 +115,7 @@ The ear, the skin, the two eyes, the tongue, the nose, the two feet, the two han
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिशो वायू रविश्चन्द्रः पृथ्व्यग्नी विष्णुरेव च।  
-इन्द्रः प्रजापतिर्मित्रमग्नयो दश भामिनि ॥ ४ ॥
+इन्द्रः प्रजापतिर् मित्रमग्नयो दश भामिनि ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ The knower (or Jiva), encased in subtle form, lives within the gross body that i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरीरभृद् गार्हपत्यस्तस्मादन्यः प्रणीयते ।  
+शरीरभृद् गार्हपत्यस् तस्माद् अन्यः प्रणीयते ।  
 मनश्चाहवनीयस्तु तस्मिन् प्रक्षिप्यते हविः ॥ ८ ॥
 </details>
 
@@ -353,7 +353,7 @@ What is that which restrains it then?'" [^g14_14_21_2_n1]
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तामपानः पतिर्भूत्वा तस्मात् प्रेषत्यपानताम्।  
-तां गतिं मनसः प्राहुर्मनस्तस्मादपेक्षते ॥ १२ ॥
+तां गतिं मनसः प्राहुर् मनस् तस्माद् अपेक्षते ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -211,7 +211,7 @@ The Sun himself seems to have lost hue. The quarters are all ablaze. The Earth s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पपात महती चोल्का मध्येनादित्यमण्डलात्।  
+पपात महती चोल्का मध्येनादित्य-मण्डलात्।  
 सकबन्धश्च परिघो भानुमावृत्य तिष्ठति ॥ ९ ॥
 </details>
 
@@ -236,7 +236,7 @@ The constellation called Parigha, with a trunkless form, appeareth around the Su
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिवेषस्तथा घोरश्चन्द्रभास्करयोरभूत् ।  
+परिवेषस्तथा घोरश् चन्द्र–भास्करयोर् अभूत् ।  
 वेदयानो भयं घोरं राज्ञां देहावकर्तनम् ॥ १० ॥
 </details>
 
@@ -281,7 +281,7 @@ The solar and the lunar discs have become awful, foreboding great danger to Ksha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अपसव्यं ग्रहाश्चक्रुरलक्ष्माणं दिवाकरम् ।  
+अपसव्यं ग्रहाश् च क्रुरलक्ष्माणं दिवाकरम् ।  
 अवाक्‌शिराश्च भगवानुपातिष्ठत चन्द्रमाः ॥ १२ ॥
 </details>
 
@@ -362,7 +362,7 @@ The loud blare of Panchajanya and the twang of Gandiva are heard on all sides of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्रुवमास्थाय बीभत्सुरुत्तमास्त्राणि संयुगे ।  
+ध्रुवमास्थाय बीभत्सुर् उत्तमास्त्राणि संयुगे ।  
 अपास्यान्यान् रणे योधानभ्येष्यति पितामहम् ॥ १५ ॥
 </details>
 
@@ -519,7 +519,7 @@ That mighty son of Yajnasena is also an inauspicious omen (by himself). The son 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिरस्य च क्रोधो भीष्मश्चार्जुनसङ्गतः।  
+युधिष्ठिरस्य च क्रोधो भीष्मश्चार्जुन-सङ्गतः।  
 मम चास्त्रसमारम्भः प्रजानामशिवं ध्रुवम् ॥ २१ ॥
 </details>
 
@@ -885,7 +885,7 @@ Go, encounter the heir of the Panchala king.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्गमं ह्यन्तरं राज्ञो व्यूहस्यामिततेजसः।  
-समुद्रकुक्षिप्रतिमं सर्वतोऽतिरथैः स्थितैः ॥ ३६ ॥
+समुद्र-कुक्षि-प्रतिमं सर्वतोऽतिरथैः स्थितैः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -909,7 +909,7 @@ As for myself, I will proceed against Yudhishthira. The heart of king Yudhishthi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्यकिश्चाभिमन्युश्च धृष्टद्युम्नवृकोदरौ ।  
+सात्यकिश्चाभिमन्युश् च धृष्टद्युम्नवृकोदरौ ।  
 पर्यरक्षन्त राजानं यमौ च मनुजेश्वरम् ॥ ३७ ॥
 </details>
 

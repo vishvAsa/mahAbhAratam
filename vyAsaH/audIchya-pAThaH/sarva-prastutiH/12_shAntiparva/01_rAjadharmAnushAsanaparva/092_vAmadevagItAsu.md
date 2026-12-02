@@ -65,7 +65,7 @@ _युधिष्ठिरने पूछा—_ कुरुश्रेष�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 गीतं दृष्टार्थतत्त्वेन वामदेवेन धीमता ॥ २ ॥
 </details>
 
@@ -116,7 +116,7 @@ I ask thee this, O foremost of men!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मार्थसहितैर्वाक्यैर्भगवन्ननुशाधि माम् ।  
+धर्मार्थ-सहितैर् वाक्यैर् भगवन्ननुशाधि माम् ।  
 येन वृत्तेन वै तिष्ठन् न हीयेयं स्वधर्मतः ॥ ४ ॥
 </details>
 
@@ -241,7 +241,7 @@ That king who disregards righteousness and desires to act with brute force, soon
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधर्मदर्शी यो राजा बलादेव प्रवर्तते।  
-क्षिप्रमेवापयातोऽस्मादुभौ प्रथममध्यमौ ॥ ८ ॥
+क्षि-प्रमेवापयातोऽस्मादुभौ प्रथममध्यमौ ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -320,7 +320,7 @@ That king, on the other hand, who is desirous of prosperity, who is free from ma
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथाददानः कल्याणमनसूयुर्जितेन्द्रियः ।  
+अथाददानः कल्याण-मनसूयुर्जितेन्द्रियः ।  
 वर्धते मतिमान् राजा स्रोतोभिरिव सागरः ॥ ११ ॥
 </details>
 
@@ -401,7 +401,7 @@ By listening to these counsels, a king obtains fame', achievements, prosperity, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं यो धर्मसंरम्भी धर्मार्थपरिचिन्तकः।  
+एवं यो धर्मसंरम्भी धर्मार्थ-परिचिन्तकः।  
 अर्थान् समीक्ष्य भजते स ध्रुवं महदश्नुते ॥ १४ ॥
 </details>
 
@@ -508,7 +508,7 @@ If the king gives proper honour to them that deserve it, makes gifts, and recogn
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य नास्ति गुरुर्धर्मे न चान्यानपि पृच्छति।  
-सुखतन्त्रोऽर्थलाभेषु न चिरं सुखमश्नुते ॥ १८ ॥
+सुख-तन्त्रो ऽर्थलाभेषु न चिरं सुखमश्नुते ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

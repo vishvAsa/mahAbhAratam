@@ -25,7 +25,7 @@ title_full = "008 अर्जुनका युधिष्ठिरके म
 
 अथार्जुन उवाचेदमधिक्षिप्त इवाक्षमी ।  
 अभिनीततरं वाक्यं दृढवादपराक्रमः ॥ १ ॥  
-दर्शयन्नैन्द्रिरात्मानमुग्रमुग्रपराक्रमः ।  
+दर्शयन्न् ऐन्द्रिर् आत्मानम् उग्रम् उग्र-पराक्रमः ।  
 स्मयमानो महातेजाः सृक्किणी परिसंलिहन् ॥ २ ॥
 </details>
 
@@ -157,7 +157,7 @@ Why then didst thou, insensate with rage, slay all the kings of the earth? He th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो ह्याजिजीविषेद् भैक्ष्यं कर्मणा नैव कस्यचित्।  
-समारम्भान् बुभूषेत हतस्वस्तिरकिंचनः ।  
+समारम्भान् बुभूषेत हतस्वस्तिर् अकिंचनः ।  
 सर्वलोकेषु विख्यातो न पुत्रपशुसंहितः ॥ ६ ॥
 </details>
 
@@ -215,7 +215,7 @@ Having won by conquest the whole earth, wishest thou from folly to live in the w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वारम्भान् समुत्सृज्य हतस्वस्तिरकिंचनः ।  
+सर्वारम्भान् समुत्सृज्य हतस्वस्तिर् अकिंचनः ।  
 कस्मादाशंससे भैक्ष्यं कर्तुं प्राकृतवत् प्रभो ॥ ८ ॥
 </details>
 
@@ -265,7 +265,7 @@ If thou retirest into the woods, in thy absence, dishonest men will destroy sacr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदीमानि हवींषीह विमथिष्यन्त्यसाधवः ।  
+यदीमानि हवींषीह विमथिष्यन्त्य-साधवः ।  
 भवता विप्रहीणानि प्राप्तं त्वामेव किल्बिषम् ॥ १० ॥
 </details>
 
@@ -332,7 +332,7 @@ Making no provision for the morrow is a practice that suits Rishis. Thou knowest
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्वस्तनमृषीणां हि विद्यते वेद तद् भवान्।  
-यं त्विमं धर्ममित्याहुर्धनादेष प्रवर्तते ॥ १२ ॥
+यं त्विमं धर्ममित्याहुर्धनाद् एष प्रवर्तते ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -442,7 +442,7 @@ It is seen that a poor man, even when he stands near, is accused falsely.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्थेभ्यो हि विवृद्धेभ्यः सम्भृतेभ्यस्ततस्ततः।  
+अर्थेभ्यो हि विवृद्धेभ्यः सम्भृतेभ्यस्ततस् ततः।  
 क्रियाः सर्वाः प्रवर्तन्ते पर्वतेभ्य इवापगाः ॥ १६ ॥
 </details>
 
@@ -772,7 +772,7 @@ If the appropriation of wealth belonging to others be not regarded as righteous,
 
 इति देवा व्यवसिता वेदवादाश्च शाश्वताः।  
 अधीयतेऽध्यापयन्ते यजन्ते याजयन्ति च ॥ २९ ॥  
-कृत्स्नं तदेव तच्छ्रेयो यदप्याददतेऽन्यतः।  
+कृत्स्नं तदेव तच्छ्रेयो यद् अप्याददते ऽन्यतः।  
 न पश्यामोऽनपकृतं धनं किंचित् क्वचिद् वयम् ॥ ३० ॥
 </details>
 

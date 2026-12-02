@@ -55,7 +55,7 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 संग्रामांश्च बहून् जित्वा लब्धवा च विपुलं धनम्।  
 विजित्य च परां सेनां नाहुः किंचन पौरुषम् ॥ २ ॥  
-दहत्यग्निरवाक्यस्तु तूष्णीं भाति दिवाकरः।  
+दहत्यग्निर् अवाक्यस्तु तूष्णीं भाति दिवाकरः।  
 तूष्णीं धारयते लोकान् वसुधा सचराचरान् ॥ ३ ॥
 </details>
 
@@ -147,7 +147,7 @@ A Brahmana, having studied the Vedas, should perform sacrifices himself, and off
 
 वैश्योऽधिगम्य वित्तानि ब्रह्मकर्माणि कारयेत्।  
 शूद्रः शुश्रूषणं कुर्यात् त्रिषु वर्णेषु नित्यशः।  
-वन्दनायोगविधिभिर्वैतसीं वृत्तिमास्थितः ॥ ६ ॥
+वन्दनायोग-विधिभिर्वैतसीं वृत्तिमास्थितः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -214,7 +214,7 @@ A Sudra should always wait upon and serve the other three orders.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राप्य द्यूतेन को राज्यं क्षत्रियस्तोष्टुमर्हति।  
+प्राप्य द्यूतेन को राज्यं क्षत्रियस् तोष्टुम् अर्हति।  
 तथा नृशंसरूपोऽयं धार्तराष्ट्रश्च निर्घृणः ॥ ८ ॥
 </details>
 
@@ -276,7 +276,7 @@ Having acquired wealth in this way by deceit and fraud like a vendor of meat, wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कतमद् द्वैरथं युद्धं यत्राजैषीर्धनंजयम्।  
+कतमद् द्वैरथं युद्धं यत्राजैषीर्धनं-जयम्।  
 नकुलं सहदेवं वा धनं येषां त्वया हृतम् ॥ १० ॥
 </details>
 
@@ -624,7 +624,7 @@ Those acquainted with the scriptures declare that a disciple is no way inferior 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा त्वमकरोर्द्यूतमिन्द्रप्रस्थं यथाऽऽहरः ।  
+यथा त्वम् अकरोर्द्यूतम् इन्द्र-प्रस्थं यथाऽऽहरः ।  
 यथाऽऽनैषीः सभां कृष्णां तथा युध्यस्व पाण्डवम् ॥ २२ ॥
 </details>
 
@@ -721,7 +721,7 @@ The Gandiva, however, doth not cast dice such as the Krita or the Dwapara, but i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि गाण्डीवनिर्मुक्ता गार्ध्रपक्षाः सुतेजनाः।  
-नान्तरेष्ववतिष्ठन्ते गिरीणामपि दारणाः ॥ २५ ॥
+नान्तरेष्व् अवतिष्ठन्ते गिरीणामपि दारणाः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -745,7 +745,7 @@ The fierce arrows shot from the Gandiva, endued with great energy and furnished 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्तकः पवनो मृत्युस्तथाग्निर्वडवामुखः ।  
+अन्तकः पवनो मृत्युस्तथाग्निर् वड-वामुखः ।  
 कुर्युरेते क्वचिच्छेषं न तु क्रुद्धो धनंजयः ॥ २६ ॥
 </details>
 

@@ -24,7 +24,7 @@ title_full = "041 अर्जुनके पास दिक्पालों
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य सम्पश्यतस्त्वेव पिनाकी वृषभध्वजः।  
-जगामादर्शनं भानुर्लोकस्येवास्तमीयिवान् ॥ १ ॥
+जगामादर्शनं भानुर् लोकस्येवास्तमीयिवान् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -78,7 +78,7 @@ Arjuna, that slayer of hostile heroes, wondered much at this, saying, 'O, I have
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धन्योऽस्म्यनुगृहीतोऽस्मि यन्मया त्र्यम्बको हरः।  
+धन्योऽस्म्यनुगृहीतो ऽस्मि यन्मया त्र्यम्बको हरः।  
 पिनाकी वरदो रूपी दृष्टः स्पृष्टश्च पाणिना ॥ ३ ॥
 </details>
 
@@ -190,7 +190,7 @@ And while the son of Pritha, endued with immeasurable energy, was thinking thus,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ जाम्बूनदवपुर्विमानेन महार्चिषा ।  
+अथ जाम्बूनद्-अवपुर्विमानेन महार्चिषा ।  
 कुबेरः समनुप्राप्तो यक्षैरनुगतः प्रभुः ॥ ७ ॥
 </details>
 
@@ -221,7 +221,7 @@ There came also the lord Kuvera of body resembling pure gold, seated on his car 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद्योतयन्निवाकाशमद्भुतोपमदर्शनः ।  
+विद्योतयन्न् इवाकाशम् अद्भुतोपम-दर्शनः ।  
 धनानामीश्वरः श्रीमानर्जुनं द्रष्टुमागतः ॥ ८ ॥
 </details>
 
@@ -271,7 +271,7 @@ And there came also Yama himself, of great beauty, the powerful destroyer of all
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दण्डपाणिरचिन्त्यात्मा सर्वभूतविनाशकृत् ।  
+दण्ड-पाणिर् अचिन्त्यात्मा सर्वभूतविनाशकृत् ।  
 वैवस्वतो धर्मराजो विमानेनावभासयन् ॥ १० ॥  
 त्रील्ँलोकान् गुह्यकांश्चैव गन्धर्वांश्च सपन्नगान्।  
 द्वितीय इव मार्तण्डो युगान्ते समुपस्थिते ॥ ११ ॥
@@ -338,7 +338,7 @@ Having arrived there, they beheld, from the effulgent and variegated summits of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो मुहूर्ताद् भगवानैरावतशिरोगतः ।  
+ततो मुहूर्ताद् भगवानैरावत-शिरोगतः ।  
 आजगाम सहेन्द्राण्या शक्रः सुरगणैर्वृतः ॥ १३ ॥
 </details>
 
@@ -522,7 +522,7 @@ Thou wert in thy former life a Rishi of immeasurable soul, known as Nara of grea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अंशाश्च क्षितिसम्प्राप्ता देवदानवरक्षसाम् ॥ २२ ॥  
-त्वया निपातिता युद्धे स्वकर्मफलनिर्जिताम्।  
+त्वया निपातिता युद्धे स्व-कर्म-फल-निर्जिताम्।  
 गतिं प्राप्स्यन्ति कौन्तेय यथास्वमरिकर्षण ॥ २३ ॥
 </details>
 
@@ -557,7 +557,7 @@ And, O son of Kunti, smiter of all foes, thou shalt also slay all the portions o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अक्षया तव कीर्तिश्च लोके स्थास्यति फाल्गुन।  
-त्वया साक्षान्महादेवस्तोषितो हि महामृधे ॥ २४ ॥
+त्वया साक्षान् महादे वस्तोषितो हि महामृधे ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -771,8 +771,8 @@ With these, O hero, in the battle that ensued of your on account of Taraka (the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादिमान् महासत्त्व मत्प्रसादसमुत्थितान् ।  
-गृहाण न हि ते मुच्येदन्तकोऽप्याततायिनः ॥ ३१ ॥
+तस्मादिमान् महासत्त्व मत्-प्रसाद-समुत्थितान् ।  
+गृहाण न हि ते मुच्येदन्तको ऽप्याततायिनः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -861,7 +861,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सव्यसाचिन् महाबाहो पूर्वदेव सनातन।  
-सहास्माभिर्भवाञ्छ्रान्तः पुराकल्पेषु नित्यशः ॥ ३५ ॥  
+सहास्माभिर् भवाञ् छ्रान्तः पुराकल्पेषु नित्यशः ॥ ३५ ॥  
 दर्शनात् ते त्विदं दिव्यं प्रदिशामि नरर्षभ।  
 अमनुष्यान् महाबाहो दुर्जयानपि जेष्यसि ॥ ३६ ॥
 </details>
@@ -902,7 +902,7 @@ In ancient Kalpas, thou hadst every day gone through ascetic austerities along w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्तश्चैव भवानाशु गृह्णात्वस्त्रमनुत्तमम् ।  
+मत्तश्चैव भवानाशु गृह्णात्वस्त्रम् अनुत्तमम् ।  
 अनेन त्वमनीकानि धार्तराष्ट्रस्य धक्ष्यसि ॥ ३७ ॥
 </details>
 
@@ -1032,8 +1032,8 @@ O thou of invincible prowess I take it up for giving it to thee. Endued with the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीद् देवराजः पार्थमक्लिष्टकारिणम् ।  
-सान्त्वयञ्श्लक्ष्णया वाचा मेघदुन्दुभिनिःस्वनः ॥ ४२ ॥
+ततोऽब्रवीद् देवराजः पार्थम् अक्लिष्टकारिणम् ।  
+सान्त्वयञ्श्लक्ष्णया वाचा मेघ-दुन्दुभि-निःस्वनः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

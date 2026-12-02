@@ -27,7 +27,7 @@ title_full = "029 धृतराष्ट्रका मृत बान्ध
 वनवासं गते विप्र धृतराष्ट्रे महीपतौ।  
 सभार्ये नृपशार्दूल वध्वा कुन्त्या समन्विते ॥ १ ॥  
 विदुरे चापि संसिद्धे धर्मराजं व्यपाश्रिते।  
-वसत्सु पाण्डुपुत्रेषु सर्वेष्वाश्रममण्डले ॥ २ ॥  
+वसत्सु पाण्डुपुत्रेषु सर्वेष्वाश्रम् अमण्डले ॥ २ ॥  
 यत् तदाश्चर्यमिति वै करिष्यामीत्युवाच ह।  
 व्यासः परमतेजस्वी महर्षिस्तद् वदस्व मे ॥ ३ ॥
 </details>
@@ -183,7 +183,7 @@ Towards the close of that period, O sinless one, Vyasa came there. While all tho
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नारदः पर्वतश्चैव देवलश्च महातपाः।  
-विश्वावसुस्तुम्बुरुश्च चित्रसेनश्च भारत ॥ ९ ॥
+विश्वावसुस्तुम्बुरुश् च चित्रसेनश्च भारत ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -208,7 +208,7 @@ They were Narada, and Parvata and Devala of austere penances, and Viswavasu and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषामपि यथान्यायं पूजां चक्रे महातपाः।  
-धृतराष्ट्राभ्यनुज्ञातः कुरुराजो युधिष्ठिरः ॥ १० ॥
+धृत-राष्ट्राभ्यनुज्ञातः कुरुराजो युधिष्ठिरः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -283,7 +283,7 @@ After they had all taken their seats, the Kuru king of high intelligence took hi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गान्धारी चैव कुन्ती च द्रौपदी सात्वती तथा।  
-स्त्रियश्चान्यास्तथान्याभिः सहोपविविशुस्ततः ॥ १३ ॥
+स्त्रियश्चान्यास् तथान्याभिः सहोपविविशुस्ततः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -332,7 +332,7 @@ The conversation that then arose was excellent and had reference to topics conne
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कथान्ते व्यासस्तं प्रज्ञाचक्षुषमीश्वरम्।  
+ततः कथान्ते व्यासस्तं प्रज्ञा-चक्षुषम् ईश्वरम्।  
 प्रोवाच वदतां श्रेष्ठः पुनरेव स तद् वचः ॥ १५ ॥  
 प्रीयमाणो महातेजाः सर्ववेदविदां वरः।
 </details>
@@ -519,7 +519,7 @@ Therefore, O king, tell me what wish of thine I shall grant today.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धन्योऽस्म्यनुगृहीतश्च सफलं जीवितं च मे ॥ २३ ॥  
+धन्योऽस्म्यनुगृहीतश् च सफलं जीवितं च मे ॥ २३ ॥  
 यन्मे समागमोऽद्येह भवद्भिः सह साधुभिः।
 </details>
 
@@ -540,7 +540,7 @@ Therefore, O king, tell me what wish of thine I shall grant today.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अद्य चाप्यवगच्छामि गतिमिष्टामिहात्मनः ॥ २४ ॥  
-ब्रह्मकल्पैर्भवद्भिर्यत् समेतोऽहं तपोधनाः ।
+ब्रह्म-कल्पैर् भवद्भिर् यत् समेतोऽहं तपोधनाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -584,7 +584,7 @@ I am puissant enough to grant thee a boon.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किं तु तस्य सुदुर्बुद्धेर्मन्दस्यापनयैर्भृशम् ॥ २६ ॥  
+किं तु तस्य सुदुर्बुद्धेर् मन्दस्यापनयैर् भृशम् ॥ २६ ॥  
 दूयते मे मनो नित्यं स्मरतः पुत्रगृद्धिनः।
 </details>
 
@@ -1002,7 +1002,7 @@ This lady that is respected by all, that is the wife of Bhurisravas, afflicted w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रीमतोऽस्य महाबुद्धेः संग्रामेष्वपलायिनः ।  
+श्रीमतोऽस्य महाबुद्धेः संग्रामेष्व् अपलायिनः ।  
 पुत्रस्य ते पुत्रशतं निहतं यद् रणाजिरे ॥ ४५ ॥  
 तस्य भार्याशतमिदं दुःखशोकसमाहतम् ।  
 पुनः पुनर्वर्धयानं शोकं राज्ञो ममैव च ॥ ४६ ॥  
@@ -1084,7 +1084,7 @@ Through thy grace, O holy one, that will happen in consequence of which this lor
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तवत्यां गान्धार्यां कुन्ती व्रतकृशानना ॥ ४९ ॥  
-प्रच्छन्नजातं पुत्रं तं सस्मारादित्यसंनिभम्।
+प्रच्छन्नजातं पुत्रं तं सस्मारादित्य-संनिभम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

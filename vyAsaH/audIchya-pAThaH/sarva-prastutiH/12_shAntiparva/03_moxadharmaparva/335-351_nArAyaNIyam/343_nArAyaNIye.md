@@ -149,7 +149,7 @@ The two other orders, viz., Kshatras and Vaisyas, that are included within the r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद् दृष्टवान् जगन्नाथमनिरुद्धतनौ स्थितम्।  
+यद् दृष्टवान् जगन्नाथम् अनिरुद्ध-तनौ स्थितम्।  
 यत् प्राद्रवत् पुनर्भूयो नारदो देवसत्तमौ ॥ ६ ॥  
 नरनारायणौ द्रष्टुं कारणं तद् ब्रवीहि मे।
 </details>
@@ -232,7 +232,7 @@ _सूतपुत्रने कहा—_ शौनक! राजा जन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतद्वीपान्निवृत्तेन नारदेन सुरर्षिणा ॥ ९ ॥  
+श्वेत-द्वीपान् निवृत्तेन नारदेन सुरर्षिणा ॥ ९ ॥  
 ध्यायता भगवद्वाक्यं चेष्टितं किमतः परम्।
 </details>
 
@@ -438,7 +438,7 @@ From that time, the waters of the ocean have become infested with diverse kinds 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वथा पाविताः स्मेह श्रुत्वेमामादितः कथाम्।  
-हरेर्विश्वेश्वरस्येह सर्वपापप्रणाशनीम् ॥ १८ ॥
+हरेर् विश्वेश्वरस्येह सर्वपापप्रणाशनीम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -471,7 +471,7 @@ King Hiranyakasipu, upon the arrival of Trisiras, dismissed his old Hotri, viz.,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चित्रं कृतवांस्तत्र यदार्यो मे धनंजयः।  
-वासुदेवसहायो यः प्राप्तवाञ्जयमुत्तमम् ॥ १९ ॥
+वासुदेवसहायो यः प्राप्त-वाञ्जयम् उत्तमम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -547,7 +547,7 @@ In fact, we shall return to that place whence we came.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपसाथ सुदृश्यो हि भगवान् लोकपूजितः।  
-यं दृष्टवन्तस्ते साक्षाच्छ्रीवत्साङ्कविभूषणम् ॥ २२ ॥
+यं दृष्टवन्तस्ते साक्षाच्छ्रीवत्साङ्क-विभूषणम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -641,7 +641,7 @@ It behoveth thee not to assail another person's wife.--Nahusha, thus addressed b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतद्वीपान्निवृत्तश्च नारदः परमेष्ठिजः ॥ २६ ॥  
+श्वेतद्वीपान्निवृत्तश् च नारदः परमेष्ठिजः ॥ २६ ॥  
 बदरीमाश्रमं प्राप्य समागम्य च तावृषी।  
 कियन्तं कालमवसत् प्रश्नान्‌ कान् पृष्टवांश्च ह ॥ २७ ॥
 </details>
@@ -889,7 +889,7 @@ Beholding that strange sight, Bharadwaja assailed Vishnu with a handful of water
 
 जालपादभुजौ तौ तु पादयोश्चक्रलक्षणौ।  
 व्यूढोरस्कौ दीर्घभुजौ तथा मुष्कचतुष्किणौ ॥ ३६ ॥  
-षष्टिदन्तावष्टदंष्ट्रौ मेघौघसदृशस्वनौ ।  
+षष्टिद्-अन्तावष्ट-दंष्ट्रौ मेघौघसदृशस्वनौ ।  
 स्वास्यौ पृथुललाटौ च सुभ्रू सुहनुनासिकौ ॥ ३७ ॥
 </details>
 
@@ -951,9 +951,9 @@ While he was thus gratified with the delicious breeze that fanned him, the trees
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बभूवान्तर्गतमतिर्निरीक्ष्य पुरुषोत्तमौ ।  
+बभूवान्तर्गत-मतिर् निरीक्ष्य पुरुषोत्तमौ ।  
 सदोगतास्तत्र ये वै सर्वभूतनमस्कृताः ॥ ४० ॥  
-श्वेतद्वीपे मया दृष्टास्तादृशावृषिसत्तमौ ।
+श्वेतद्वीपे मया दृष्टास् तादृशा-वृषि-सत्तमौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1012,7 +1012,7 @@ While engaged in practising severe austerities on the breast of Meru, he summone
 
 ततस्तौ तपसां वासौ यशसां तेजसामपि ॥ ४२ ॥  
 ऋषी शमदमोपेतौ कृत्वा पौर्वाह्णिकं विधिम्।  
-पश्चान्नारदमव्यग्रौ पाद्यार्घ्याभ्यामथार्चतः ॥ ४३ ॥
+पश्चान् नार–दम-व्यग्रौ पाद्यार्घ्याभ्याम् अथार्चतः ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1049,7 +1049,7 @@ Himavat replied unto him, saying,--Rudra is the bridegroom already selected by m
 
 पीठयोश्चोपविष्टौ तौ कृतातिथ्याह्निकौ नृप।  
 तेषु तत्रोपविष्टेषु स देशोऽभिव्यराजत ॥ ४४ ॥  
-आज्याहुतिमहाज्वालैर्यज्ञवाटो यथाग्निभिः ।
+आज्या-हुति-महा-ज्वालैर् यज्ञ-वाटो यथाग्निभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1155,7 +1155,7 @@ _नर-नारायण बोले—_ देवर्षे! क्या 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृष्टो मे पुरुषः श्रीमान् विश्वरूपधरोऽव्ययः ॥ ४७ ॥  
+दृष्टो मे पुरुषः श्रीमान् विश्व-रूप–धरो ऽव्ययः ॥ ४७ ॥  
 सर्वे लोका हि तत्रस्थास्तथा देवाः सहर्षिभिः।
 </details>
 
@@ -1298,7 +1298,7 @@ I am the Kshetrajna of all creatures. Hence am I called by the name of Aja (unbo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र ये पुरुषाः श्वेताः पञ्चेन्द्रियविवर्जिताः।  
+तत्र ये पुरुषाः श्वेताः पञ्चेन्द्रिय-विवर्जिताः।  
 प्रतिबुद्धाश्च ते सर्वे भक्ताश्च पुरुषोत्तमम् ॥ ५३ ॥
 </details>
 
@@ -1394,7 +1394,7 @@ The Rishis dwelling in Pushkara, which is regarded as the abode of Brahman, call
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपसा योज्य सोऽऽत्मानं श्वेतद्वीपात् परं हि यत्।  
-तेज इत्यभिविख्यातं स्वयंभासाऽवभासितम् ॥ ५७ ॥
+तेज इत्यभिविख्यातं स्वयं-भासा ऽवभासितम् ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1581,7 +1581,7 @@ The vault of the firmament seemed to divide in twain. All the luminaries became 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न तस्यान्यः प्रियतरः प्रतिबुद्धैर्महात्मभिः।  
+न तस्यान्यः प्रियतरः प्रतिबुद्धैर् महात्मभिः।  
 विद्यते त्रिषु लोकेषु ततोऽस्यैकान्तिकं गतः ॥ ६५ ॥
 </details>
 

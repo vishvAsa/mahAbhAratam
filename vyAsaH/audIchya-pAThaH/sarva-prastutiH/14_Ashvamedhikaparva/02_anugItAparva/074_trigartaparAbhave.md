@@ -24,7 +24,7 @@ title_full = "074 अर्जुनके द्वारा त्रिगर
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रिगर्तैरभवद् युद्धं कुतवैरैः किरीटिनः।  
-महारथसमाज्ञातैर्हतानां पुत्रनप्तृभिः ॥ १ ॥
+महारथ-समाज्ञातैर् हतानां पुत्रनप्तृभिः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -80,7 +80,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः किरीटी संचिन्त्य तेषां तत्र चिकीर्षितम्।  
-वारयामास तान् वीरान् सान्त्वपूर्वमरिंदमः ॥ ४ ॥
+वारयामास तान् वीरान् सान्त्व–पूर्वम् अरिंदमः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -125,7 +125,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानब्रवीत् ततो जिष्णुः प्रहसन्निव भारत।  
-निवर्तध्वमधर्मज्ञाः श्रेयो जीवितमेव च ॥ ६ ॥
+निवर्तध्वम् अधर्मज्ञाः श्रेयो जीवितमेव च ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -194,7 +194,7 @@ Life is a benefit (that should not be thrown away).' At the time of his setting 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्त्रिगर्तराजानं सूर्यवर्माणमाहवे ।  
+ततस् त्रि-गर्तराजानं सूर्यवर्माणमाहवे ।  
 विचित्य शरजालेन प्रजहास धनंजयः ॥ ९ ॥
 </details>
 
@@ -242,7 +242,7 @@ The Trigarta warriors, however, filling the ten points with the clatter of their
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सूर्यवर्मा ततः पार्थे शराणां नतपर्वणाम्।  
-शतान्यमुञ्चद् राजेन्द्र लघ्वस्त्रमभिदर्शयन् ॥ ११ ॥
+शतान्यमुञ्चद् राजेन्द्र लघ्वस्त्रम् अभिदर्शयन् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -286,7 +286,7 @@ The other great bowmen who followed the king and who were all desirous of compas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तान् ज्यामुखनिर्मुक्तैर्बहुभिः सुबहून्‌ शरान्।  
+स तान् ज्या-मुख-निर्मुक्तैर् बहुभिः सुबहून्‌ शरान्।  
 चिच्छेद पाण्डवो राजंस्ते भूमौ न्यपतंस्तदा ॥ १३ ॥
 </details>
 
@@ -337,7 +337,7 @@ Endued with great energy, Ketuvarman, the younger brother of Suryavarman, and po
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमापतन्तं सम्प्रेक्ष्य केतुवर्माणमाहवे ।  
-अभ्यघ्नन्निशितैर्बाणैर्बीभत्सुः परवीरहा ॥ १५ ॥
+अभ्यघ्नन्निशितैर् बाणैर् बीभत्सुः परवीरहा ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -683,7 +683,7 @@ Then a loud and confused noise arose, filling the welkin and touching the very h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो योधान् जघानाशु तेषां स दश चाष्ट च।  
-महेन्द्रवज्रप्रतिमैरायसैर्बहुभिः शरैः ॥ २९ ॥
+महेन्द्र-वज्र-प्रतिमैरायसैर् बहुभिः शरैः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -708,7 +708,7 @@ He then quickly despatched eight and ten of their foremost warriors with many sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् सम्प्रभग्नान् सम्प्रेक्ष्य त्वरमाणो धनंजयः।  
-शरैराशीविषाकारैर्जघान स्वनवद्धसन् ॥ ३० ॥
+शरैर् आशी-विषाकारैर् जघान स्वनवद्धसन् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -57,7 +57,7 @@ _संजय कहते हैं—_ राजन्! उस अत्यन
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतैरतिरथैर्गुप्तः पञ्चभिर्भरतर्षभः ।  
+एतैरतिरथैर्गुप्तः पञ्चभिर् भर-तर्षभः ।  
 पाण्डवानामनीकानि विजगाहे महारथः ॥ ३ ॥
 </details>
 
@@ -83,7 +83,7 @@ O bull of Bharata's race, that great car-warrior penetrated the Pandava host.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चेदिकाशिकरूषेषु पञ्चालेघु च भारत।  
-भीष्मस्य बहुधा तालश्चलत्केतुरदृश्यत ॥ ४ ॥
+भीष्मस्य बहुधा तालश्-चलत्केतुर् अदृश्यत ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -168,7 +168,7 @@ And, O bull of Bharata's race, Bhishma seemed to dance on his car as it coursed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिमन्युः सुसंक्रुद्धः पिशङ्गैस्तुरगोत्तमैः ।  
+अभिमन्युः सुसंक्रुद्धः पिशङ्गैस् तुर-गोत्तमैः ।  
 संयुक्तं रथमास्थाय प्रायाद् भीष्मरथं प्रति ॥ ७ ॥  
 जाम्बूनदविचित्रेण कर्णिकारेण केतुना ।  
 अभ्यवर्तत भीष्मं च तांश्चैव रथसत्तमान् ॥ ८ ॥
@@ -243,7 +243,7 @@ And striking with a keen-edged shaft the standard of the palmyra-bannered (warri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतवर्माणमेकेन शल्यं पञ्चभिराशुगैः ।  
-विद्ध्वा नवभिरानर्च्छच्छिताग्रैः प्रपितामहम् ॥ १० ॥
+विद्ध्वा नवभिर् आनर्च्छच् छिताग्रैः प्रपितामहम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -357,7 +357,7 @@ And with another keen-edged arrow he cut in twain the gold-decked bow of Kripa. 
 
 तस्य लाघवमुद्वीक्ष्य तुतुषुर्देवता अपि ॥ १४ ॥  
 लब्धलक्षतया कार्ष्णेः सर्वे भीष्ममुखा रथाः।  
-सत्त्ववन्तममन्यन्त साक्षादिव धनंजयम् ॥ १५ ॥
+सत्त्ववन्तम् अमन्यन्त साक्षादिव धनंजयम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,7 +395,7 @@ And in consequence of Abhimanyu's sureness of aim, all the car-warriors headed b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य लाघवमार्गस्थमलातसदृशप्रभम् ।  
+तस्य लाघव–मार्गस्थम् अलात-सदृश-प्रभम् ।  
 दिशः पर्यपतच्चापं गाण्डीवमिव घोषवत् ॥ १६ ॥
 </details>
 
@@ -512,7 +512,7 @@ And Kritavarman, and Kripa, and Salya also, O sire, piercing Arjuna's son, all f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तैः परिवृतः शूरो धार्तराष्ट्रैर्महारथैः।  
+स तैः परिवृतः शूरो धार्तराष्ट्रैर् महा-रथैः।  
 ववर्ष शरवर्षाणि कार्ष्णिः पञ्चरथान् प्रति ॥ २० ॥
 </details>
 
@@ -608,7 +608,7 @@ And baffling their mighty weapons by his arrowy showers, and pouring on Bhishma 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो ध्वजममोघेषुर्भीष्मस्य नवभिः शरैः।  
+ततो ध्वजममोघेषुर् भीष्मस्य नवभिः शरैः।  
 चिच्छेद समरे वीरस्तत उच्चुक्रुशुर्जनाः ॥ २४ ॥
 </details>
 
@@ -634,7 +634,7 @@ But he cut off in that combat the arrows shot from Bhishma's bow.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स राजतो महास्कन्धस्तालो हेमविभूषितः।  
-सौभद्रविशिखैश्छिन्नः पपात भुवि भारत ॥ २५ ॥
+सौभद्र-विशिखैश् छिन्नः पपात भुवि भारत ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -729,7 +729,7 @@ And the great grandsire of immeasurable soul then covered Subhadra's son with th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दश महेष्वासाः पाण्डवानां महारथाः।  
-रक्षार्थमभ्यधावन्त सौभद्रं त्वरिता रथैः ॥ २९ ॥  
+रक्षार्थम् अभ्यधावन्त सौभद्रं त्वरिता रथैः ॥ २९ ॥  
 विराटः सह पुत्रेण धृष्टद्युम्नश्च पार्षतः।  
 भीमश्च केकयाश्चैव सात्यकिश्च विशाम्पते ॥ ३० ॥
 </details>
@@ -1032,7 +1032,7 @@ And Salya then, taking up his sword and jumping down from his excellent car, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भिन्नमर्मा शरशतैश्छिन्नहस्तः स वारणः।  
+भिन्नमर्मा शर-शतैश् छिन्न-हस्तः स वारणः।  
 भीममार्तस्वरं कृत्वा पपात च ममार च ॥ ४१ ॥
 </details>
 
@@ -1269,7 +1269,7 @@ And the stretched bows of those high-souled warriors, decorated with diverse col
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते तु बाणमयं वर्षं श्वेतमूर्धन्यपातयन्।  
+ते तु बाणमयं वर्षं श्वेत-मूर्धन्यपातयन्।  
 निदाघान्तेऽनिलोद्धूता मेघा इव नगे जलम् ॥ ५१ ॥
 </details>
 
@@ -1359,7 +1359,7 @@ And those bows we saw were cut off, O Bharata, and thereupon they all took up, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते निकृत्तमहाचापास्त्वरमाणा महारथाः ।  
+ते निकृत्त-महाचापास्त्व-रमाणा महारथाः ।  
 रथशक्तीः परामृश्य विनेदुर्भैरवान् रवान् ॥ ५५ ॥
 </details>
 
@@ -1385,7 +1385,7 @@ Those warriors then, whose large bows had been cut off, those mighty car-warrior
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्वयुर्भरतश्रेष्ठ सप्त श्वेतरथं प्रति।  
-ततस्ता ज्वलिताः सप्त महेन्द्राशनिनिःस्वनाः ॥ ५६ ॥
+ततस्ता ज्वलिताः सप्त महेन्द्राशनि-निःस्वनाः ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1409,7 +1409,7 @@ And, O chief of the Bharatas, they hurled those seven darts at Sweta's car.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अप्राप्ताः सप्तभिर्भल्लैश्चिच्छेद परमास्त्रवित् ।  
+अप्राप्ताः सप्तभिर् भल्लैश् चिच्छेद परमास्त्रवित् ।  
 ततः समादाय शरं सर्वकायविदारणम् ॥ ५७ ॥  
 प्राहिणोद् भरतश्रेष्ठ श्वेतो रुक्मरथं प्रति।
 </details>
@@ -1498,7 +1498,7 @@ His charioteer then, without betraying any fear, bore him away, senseless and in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽन्यान्‌ षट् समादाय श्वेतो हेमविभूषितान्।  
-तेषां षण्णां महाबाहुर्ध्वजशीर्षाण्यपातयत् ॥ ६१ ॥
+तेषां षण्णां महा-बाहुर्ध्वजशीर्षाण्यपातयत् ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1569,7 +1569,7 @@ And that chastiser of foes then, piercing their steeds and charioteers also, and
 
 ततो भीष्मं पुरस्कृत्य तव पुत्रो महाबलः।  
 वृतस्तु सर्वसैन्येन प्रायाच्छ्‌वेतरथं प्रति ॥ ६४ ॥  
-मृत्योरास्यमनुप्राप्तं मद्रराजममोचयत् ।
+मृत्योर् आस्यम् अनुप्राप्तं मद्रराजममोचयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1601,7 +1601,7 @@ Then thy mighty son, with Bhishma at the head, and supported by heroic warriors 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो युद्धं समभवत् तुमुलं लोमहर्षणम् ॥ ६५ ॥  
-तावकानां परेषां च व्यतिषक्तरथद्विपम्।
+तावकानां परेषां च व्यतिषक्तरथ-द्विपम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

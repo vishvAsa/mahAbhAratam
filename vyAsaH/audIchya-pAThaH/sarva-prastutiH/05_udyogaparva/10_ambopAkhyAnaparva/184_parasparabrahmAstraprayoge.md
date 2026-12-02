@@ -123,7 +123,7 @@ And Bhargava poured on me an arrowy shower which I baffled with an arrowy shower
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्राशनिसमस्पर्शां यमदण्डसमप्रभाम् ।  
+इन्द्राशनि-सम-स्पर्शां यमदण्डसमप्रभाम् ।  
 ज्वलन्तीमग्निवत् संख्ये लेलिहानां समन्ततः ॥ ५ ॥
 </details>
 
@@ -290,7 +290,7 @@ Extremely angry, that hero then, changing his position and drawing the bow-strin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स वक्षसि पपातोग्रः शरो व्याल इव श्वसन्।  
-महीं राजंस्ततश्चाहमगमं रुधिराविलः ॥ ११ ॥
+महीं राजंस्ततश् चाहम-गमं रुधिराविलः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ Deprived of his senses at this, Rama began to tremble all over.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत एनं परिष्वज्य सखा विप्रो महातपाः।  
-अकृतव्रणः शुभैर्वाक्यैराश्वासयदनेकधा ॥ १४ ॥
+अकृतव्रणः शुभैर् वाक्यैराश्वासयद् अनेकधा ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,7 +395,7 @@ That great ascetic then, viz., his friend, the regenerate Akritavrana, embraced 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समाश्वस्तस्ततो रामः क्रोधामर्षसमन्वितः ।  
+समाश्वस्तस्ततो रामः क्रोधामर्ष-समन्वितः ।  
 प्रादुश्चके तदा ब्राह्मं परमास्त्रं महाव्रतः ॥ १५ ॥
 </details>
 
@@ -426,7 +426,7 @@ Reassured thus, Rama of high vows was then filled with wrath and vindictiveness.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तत्प्रतिघातार्थं ब्राह्ममेवास्त्रमुत्तमम् ।  
+ततस् तत्-प्रतिघातार्थं ब्राह्मम् एवास्त्रम् उत्तमम् ।  
 मया प्रयुक्तं जज्वाल युगान्तमिव दर्शयत् ॥ १६ ॥
 </details>
 
@@ -451,7 +451,7 @@ Clashing against each other, the two weapons began to blaze forth brightly, show
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्ब्रह्मास्त्रयोरासीदन्तरा वै समागमः ।  
+तयोर् ब्रह्मास्त्रयोर् आसीद् अन्तरा वै समागमः ।  
 असम्प्राप्यैव रामं च मां च भारतसत्तम ॥ १७ ॥
 </details>
 
@@ -502,7 +502,7 @@ Then the whole welkin seemed to be ablaze, and all creatures, O monarch, became 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋषयश्च सगन्धर्वा देवताश्चैव भारत।  
-संतापं परमं जग्मुरस्त्रतेजोऽभिपीडिताः ॥ १९ ॥
+संतापं परमं जग्मुर् अस्त्र-तेजो-ऽभिपीडिताः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -54,7 +54,7 @@ _युधिष्ठिरने पूछा—_ वक्ताओंमे�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्व च तत् साम्प्रतं द्रव्यं भगवन्नवतिष्ठते।  
-कथं च शक्यमस्माभिस्तदवाप्तुं तपोधन ॥ २ ॥
+कथं च शक्यमस्माभिस् तदवाप्तुं तपोधन ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -111,7 +111,7 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैवाङ्गिरसः पुत्रौ व्रततुल्यौ बभूवतुः।  
-बृहस्पतिर्बृहत्तेजाः संवर्तश्च तपोधनः ॥ ४ ॥
+बृहस्पतिर् बृहत्तेजाः संवर्तश्च तपोधनः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -326,8 +326,8 @@ And his son named Avikshit--conqueror of foes,--righteous like unto Yayati, brou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य वासवतुल्योऽभून्मरुत्तो नाम वीर्यवान्।  
-पुत्रस्तमनुरक्ताभूत् पृथिवी सागराम्बरा ॥ १४ ॥
+तस्य वासव-तुल्यो ऽभून्मरुत्तो नाम वीर्यवान्।  
+पुत्र-स्तम् अनुरक्ताभूत् पृथिवी सागराम्बरा ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -511,7 +511,7 @@ Indra said. "I know thy priest, this highly energetic ascetic, the younger broth
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथं ह्यमर्त्यं ब्रह्मंस्त्वं याजयित्वा सुराधिपम्।  
-याजयेर्मृत्युसंयुक्तं मरुत्तमविशङ्कया ॥ २० ॥
+याजयेर् मृत्यु-संयुक्तं मरुत्तमविशङ्कया ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -570,7 +570,7 @@ Indra said. "I know thy priest, this highly energetic ascetic, the younger broth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वं भूतानामधिपतिस्त्वयि लोकाः प्रतिष्ठिताः।  
+त्वं भूतानाम् अधिपतिस् त्वयि लोकाः प्रतिष्ठिताः।  
 नमुचेर्विश्वरूपस्य निहन्ता त्वं बलस्य च ॥ २३ ॥
 </details>
 

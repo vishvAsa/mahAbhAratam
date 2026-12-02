@@ -587,7 +587,7 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मातापित्रोर्वचनकृद्धितः पथ्यश्च यः सुतः।  
+माता-पित्रोर् वचन-कृद् धितः पथ्यश्च यः सुतः।  
 स पुत्रः पुत्रवद् यश्च वर्तते पितृमातृषु ॥ २५ ॥
 </details>
 
@@ -661,7 +661,7 @@ How doth the youngest deserve the throne, passing all his elder brothers over? T
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदुनाहमवज्ञातस्तथा तुर्वसुनापि च ।  
+यदुनाहम् अवज्ञातस् तथा तुर्वसुनापि च ।  
 द्रुह्युना चानुना चैव मय्यवज्ञा कृता भृशम् ॥ २६ ॥
 </details>
 
@@ -818,7 +818,7 @@ Therefore, doth Puru, who hath done the good, deserve the crown. And as Sukra hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पौरजानपदैस्तुष्टैरित्युक्तो नाहुषस्तदा ।  
+पौर-जान-पदैस्तुष्टैर् इत्युक्तो नाहुषस्तदा ।  
 अभ्यषिञ्चत् ततः पूरुं राज्ये स्वे सुतमात्मनः ॥ ३२ ॥
 </details>
 
@@ -868,7 +868,7 @@ And soon after he left his capital, followed by Brahmanas and ascetics.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदोस्तु यादवा जातास्तुर्वसोर्यवनाः स्मृताः।  
+यदोस्तु यादवा जातास् तुर्वसोर्य्-अवनाः स्मृताः।  
 द्रुह्योः सुतास्तु वै भोजा अनोस्तु म्लेच्छजातयः ॥ ३४ ॥
 </details>
 

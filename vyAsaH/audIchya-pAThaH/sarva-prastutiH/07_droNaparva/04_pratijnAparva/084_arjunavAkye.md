@@ -24,7 +24,7 @@ title_full = "084 युधिष्ठिरका अर्जुनको आ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा तु वदतां तेषां प्रादुरासीद् धनंजयः।  
-दिदृक्षुर्भरतश्रेष्ठं राजानं ससुहृद्‌गणम् ॥ १ ॥
+दिदृक्षुर् भरत-श्रेष्ठं राजानं ससुहृद्‌गणम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -135,7 +135,7 @@ And addressing him smilingly, he said, 'It is evident, O Arjuna, that complete v
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमब्रवीत् ततो जिष्णुर्महदाश्चर्यमुत्तमम् ।  
+तमब्रवीत् ततो जिष्णुर्महद्-आश्चर्यम् उत्तमम् ।  
 दृष्टवानस्मि भद्रं ते केशवस्य प्रसादजम् ॥ ५ ॥
 </details>
 
@@ -306,7 +306,7 @@ Arrived there, Hrishikesa, like a charioteer (by profession), began to equip tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स मेघसमनिर्घोषस्तप्तकाञ्चनसप्रभः ।  
+स मेघ-समनिर्घोषस्तप्त-काञ्चनस-प्रभः ।  
 बभौ रथवरः क्लृप्तः शिशुर्दिवसकृद् यथा ॥ १२ ॥
 </details>
 
@@ -386,7 +386,7 @@ Then that foremost of men in this world, viz., the diadem-decked (Arjuna), clad 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपोविद्यावयोवृद्धैः क्रियावद्भिर्जितेन्द्रियैः ।  
+तपोविद्यावयोवृद्धैः क्रियावद्भिर् जितेन्द्रियैः ।  
 स्तूयमानो जयाशीर्भिरारुरोह महारथम् ॥ १५ ॥
 </details>
 
@@ -462,7 +462,7 @@ And that foremost of car-warriors decked with gold, in consequence or those gold
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्वारुरुहतुः पार्थं युयुधानजनार्दनौ ।  
-शर्यातेर्यज्ञमायान्तं यथेन्द्रं देवमश्विनौ ॥ १८ ॥
+शर्यातेर् यज्ञम् आयान्तं यथेन्द्रं देवमश्विनौ ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -540,7 +540,7 @@ Then Govinda, that foremost of charioteers, took the reins (of the steeds), like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सैन्धवस्य वधं प्रेप्सुः प्रयातः शत्रुपूगहा।  
-सहाम्बुपतिमित्राभ्यां यथेन्द्रस्तारकामये ॥ २१ ॥
+सहाम्बु-पति-मित्राभ्यां यथेन्द्रस्तारकामये ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -564,7 +564,7 @@ Mounted on that best of cars with those two friends, that slayer of large bodies
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो वादित्रनिर्घोषैर्माङ्गल्यैश्च स्तवैः शुभैः।  
+ततो वादित्र-निर्घोषैर् माङ्गल्यैश् च स्तवैः शुभैः।  
 प्रयान्तमर्जुनं वीरं मागधाश्चैव तुष्टुवुः ॥ २२ ॥
 </details>
 
@@ -817,7 +817,7 @@ O thou of mighty arms, be thou today the king's protector. Thou wilt protect him
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न पश्यामि च तं लोके यस्त्वां युद्धे पराजयेत्।  
-वासुदेवसमं युद्धे स्वयमप्यमरेश्वरः ॥ ३१ ॥
+वासुदेवसमं युद्धे स्वयम् अप्य् अमरेश्वरः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

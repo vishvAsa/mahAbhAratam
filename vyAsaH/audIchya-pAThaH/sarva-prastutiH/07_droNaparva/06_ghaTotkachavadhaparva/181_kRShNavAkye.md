@@ -83,7 +83,7 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्योधनस्तानवश्यं वृणुयाद् रथसत्तमान् ।  
+दुर्योधनस् तान-वश्यं वृणुयाद् रथसत्तमान् ।  
 तेऽस्मासु नित्यविद्विष्टाः संश्रयेयुश्च कौरवान् ॥ ३ ॥
 </details>
 
@@ -352,7 +352,7 @@ There was a terrible Rakshasa of the name Jara, endued with great prowess. She, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वाभ्यां जातो हि मातृभ्यामर्धदेहः पृथक् पृथक्।  
-जरया संधितो यस्माज्जरासंधस्ततोऽभवत् ॥ १३ ॥
+जरया संधितो यस्माज्जरासंधस् ततो ऽभवत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -610,7 +610,7 @@ He also was incapable of being vanquished in battle by the gods and the Asuras t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हिडिम्बवककिर्मीरा भीमसेनेन पातिताः ॥ २३ ॥  
-रावणेन समप्राणा ब्रह्मयज्ञविनाशनाः ।
+रावणेन समप्राणा ब्रह्म-यज्ञ-विनाशनाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

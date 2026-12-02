@@ -91,8 +91,8 @@ And it was adorned with the flowers of every season, and with sacred trees of al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नन्दनं च वनं दिव्यमप्सरोगणसेवितम्।  
-ददर्श दिव्यकुसुमैराह्वयद्भिरिव द्रुमैः ॥ ३ ॥
+नन्दनं च वनं दिव्यम् अप्सरो-गण-सेवितम्।  
+ददर्श दिव्य-कुसुमैर् आह्वयद्भिर् इव द्रुमैः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -146,8 +146,8 @@ And he beheld also celestial gardens called Nandana--the favourite resort of Aps
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नायज्वभिर्नाव्रतिकैर्न वेदश्रुतिवर्जितैः ।  
-नानाप्लुताङ्गैस्तीर्थेषु यज्ञदानबहिष्कृतैः ॥ ५ ॥
+नायज्वभिर्नाव्रतिकैर् न वेदश्रुतिवर्जितैः ।  
+नाना-प्लुताङ्गैस् तीर्थेषु यज्ञदानबहिष्कृतैः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -234,8 +234,8 @@ And having beheld those celestial gardens resounding with celestial music, the s
 
 तत्र देवविमानानि कामगानि सहस्रशः।  
 संस्थितान्यभियातानि ददर्शायुतशस्तदा ॥ ८ ॥  
-संस्तूयमानो गन्धर्वैरप्सरोभिश्च पाण्डवः ।  
-पुष्पगन्धवहैः पुण्यैर्वायुभिश्चानुवीजितः ॥ ९ ॥
+संस्तूयमानो गन्धर्वैर् अप्सरोभिश्च पाण्डवः ।  
+पुष्पगन्धवहैः पुण्यैर् वायुभिश्चानुवीजितः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -277,7 +277,7 @@ And fanned by pleasant breezes charged with the perfumes of flowers, the son of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो देवाः सगन्धर्वाः सिद्धाश्च परमर्षयः।  
-हृष्टाः सम्पूजयामासुः पार्थमक्लिष्टकारिणम् ॥ १० ॥
+हृष्टाः सम्पूजयामासुः पार्थम् अक्लिष्टकारिणम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -301,7 +301,7 @@ And the celestials then, accompanied by the Gandharvas and Siddhas and great Ris
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आशीर्वादैः स्तूयमानो दिव्यवादित्रनिःस्वनैः ।  
+आशीर्वादैः स्तूयमानो दिव्य-वादित्र-निःस्वनैः ।  
 प्रतिपेदे महाबाहुः शङ्खदुन्दुभिनादितम् ॥ ११ ॥  
 नक्षत्रमार्गं विपुलं सुरवीथीति विश्रुतम्।  
 इन्द्राज्ञया ययौ पार्थः स्तूयमानः समन्ततः ॥ १२ ॥
@@ -447,7 +447,7 @@ And a beautiful white umbrella furnished with a golden staff was held over the c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विश्वावसुप्रभृतिभिर्गन्धर्वैः स्तुतिवन्दनैः ।  
+विश्वावसु-प्रभृतिभिर् गन्धर्वैः स्तुतिवन्दनैः ।  
 स्तूयमानं द्विजाग्र्यैश्च ऋग्यजुःसामसम्भवैः ॥ १८ ॥
 </details>
 
@@ -504,7 +504,7 @@ And he was eulogised by many Gandharvas headed by Viswavasu and others, by bards
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शक्रासने पुण्ये देवर्षिगणसेविते।  
-शक्रः पाणौ गृहीत्वैनमुपावेशयदन्तिके ॥ २० ॥
+शक्रः पाणौ गृहीत्वैनमुपावेशय-दन्तिके ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -578,7 +578,7 @@ And taking his hand, Sakra made him sit by him on a portion of his own seat, tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रेम्णा वृत्रशत्रुरर्जुनस्य शुभं मुखम्।  
+ततः प्रेम्णा वृत्र-शत्रुर् अर्जुनस्य शुभं मुखम्।  
 पस्पर्श पुण्यगन्धेन करेण परिसान्त्वयन् ॥ २३ ॥
 </details>
 
@@ -722,7 +722,7 @@ And seated on one seat, the father and son enhanced the beauty of the assembly, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र स्म गाथा गायन्ति साम्ना परमवल्गुना।  
-गन्धर्वास्तुम्बुरुश्रेष्ठाः कुशला गीतसामसु ॥ २८ ॥
+गन्धर्वास्तुम्बुरु-श्रेष्ठाः कुशला गीतसामसु ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -763,7 +763,7 @@ And a band of Gandharvas headed by Tumvuru skilled in music sacred and profane, 
 एताश्चान्याश्च ननृतुस्तत्र तत्र सहस्रशः।  
 चित्तप्रसादने युक्ताः सिद्धानां पद्मलोचनाः ॥ ३१ ॥  
 महाकटितटश्रोण्यः कम्पमानैः पयोधरैः ।  
-कटाक्षहावमाधुर्यैश्चेतोबुद्धिमनोहरैः ॥ ३२ ॥
+कटाक्षहावमाधुर्यैश् चेतो बुद्धि-मनो-हरैः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

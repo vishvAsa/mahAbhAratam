@@ -74,7 +74,7 @@ _संजय कहते हैं—_ भारत! एक ओरसे न�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चित्रसेनो महाराज शतानीकं पुनर्युधि।  
-नवभिर्निशितैर्बाणैराजघान स्तनान्तरे ॥ ३ ॥
+नवभिर् निशितैर्बाणैराजघान स्तनान्तरे ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -193,7 +193,7 @@ _संजय कहते हैं—_ भारत! एक ओरसे न�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शतानीकोऽथ संक्रुद्धश्चित्रसेनस्य मारिष ।  
+शतानीकोऽथ संक्रुद्धश् चित्र-सेनस्य मारिष ।  
 जघान चतुरो वाहान् सारथिं च नरोत्तमः ॥ ९ ॥
 </details>
 
@@ -325,7 +325,7 @@ The ruler of the Madras, O monarch, with great activity, struck Virata, that com
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृषसेनस्तु संक्रुद्धो यज्ञसेनं रथे स्थितम्।  
-बहुभिः सायकैस्तीक्ष्णैराजघान स्तनान्तरे ॥ १५ ॥
+बहुभिः सायकैस् तीक्ष्णैराजघान स्तनान्तरे ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -405,7 +405,7 @@ The ruler of the Madras, O monarch, with great activity, struck Virata, that com
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृषसेनस्ततो राजन् द्रुपदं नवभिः शरैः।  
-विद््ध्वा विव्याध सप्तत्या पुनरन्यैस्त्रिभिस्त्रिभिः ॥ १९ ॥
+विद््ध्वा विव्याध सप्तत्या पुनर् अन्यैस् त्रिभिस् त्रिभिः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -522,7 +522,7 @@ The ruler of the Madras, O monarch, with great activity, struck Virata, that com
 
 सारथिस्तमपोवाह स्मरन् सारथिचेष्टितम् ।  
 तस्मिन् प्रभग्ने राजेन्द्र पञ्चालानां महारथे ॥ २५ ॥  
-ततस्तु द्रुपदानीकं शरैश्छिन्नतनुच्छदम् ।  
+ततस्तु द्रुपदानीकं शरैश्-छिन्नतनुच्छदम् ।  
 सम्प्राद्रवत् तदा राजन् निशीथे भैरवे सति ॥ २६ ॥
 </details>
 
@@ -549,7 +549,7 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रदीपैर्हि परित्यक्तैर्ज्वलद्भिस्तैः समन्ततः ।  
+प्रदीपैर्हि परित्यक्तैर् ज्वलद्भिस्तैः समन्ततः ।  
 व्यराजत मही राजन् वीताभ्रा द्यौरिव ग्रहैः ॥ २७ ॥
 </details>
 
@@ -575,7 +575,7 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथाङ्गदैर्निपतितैर्व्यराजत वसुंधरा ।  
+तथाङ्गदैर् निपतितैर् व्यराजत वसुंधरा ।  
 प्रावृट्काले महाराज विद्युद्‌भिरिव तोयदः ॥ २८ ॥
 </details>
 
@@ -596,7 +596,7 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कर्णसुतात् त्रस्ताः सोमका विप्रदुद्रुवुः।  
-यथेन्द्रभयवित्रस्ता दानवास्तारकामये ॥ २९ ॥
+यथेन्द्र-भय-वित्रस्ता दानवास्तारकामये ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -646,8 +646,8 @@ His driver, then, beholding him mangled with shafts in that encounter, bore him 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तांस्तु निर्जित्य समरे कर्णपुत्रोऽप्यरोचत।  
-मध्यंदिनमनुप्राप्तो घर्मांशुरिव भारत ॥ ३१ ॥
+तांस्तु निर्जित्य समरे कर्ण-पुत्रोऽप्यरोचत।  
+मध्यंदिनम् अनुप्राप्तो घर्मांशुरिव भारत ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -728,7 +728,7 @@ The battle then that commenced between the Rakshasa and that human warrior, was 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिविन्ध्यमथ क्रुद्धं प्रदहन्तं रणे रिपून्।  
-दुःशासनस्तव सुतः प्रत्यगच्छन्महारथः ॥ ३४ ॥
+दुःशासनस्तव सुतः प्रत्यगच्छन्महा-रथः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -779,7 +779,7 @@ Arjuna struck Alamvusha with six shafts and then cut off his standard with ten s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिविन्ध्यं तु समरे कुर्वाणं कर्म दुष्करम्।  
-दुःशासनस्त्रिभिर्बाणैर्ललाटे समविध्यत ॥ ३६ ॥
+दुःशासनस्त्रिभिर् बाणैर् ललाटे समविध्यत ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -850,7 +850,7 @@ With a few other arrows, he cut off his driver, and with some others his Trivenu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र भारत पुत्रस्ते कृतवान् कर्म दुष्करम्।  
-प्रतिविन्ध्यहयानुग्रैः पातयामास सायकैः ॥ ३९ ॥
+प्रतिविन्ध्य-हयानुग्रैः पातयामास सायकैः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -935,7 +935,7 @@ Alamvusha strung another bow, but that also Arjuna cut off in two fragments.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षुरप्रेण धनुस्तस्य चिच्छेद तनयस्तव।  
-अथैनं दशभिर्बाणैश्छिन्नधन्वानमार्दयत् ॥ ४३ ॥
+अथैनं दशभिर्बाणैश् छिन्न-धन्वानम् आर्दयत् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1027,7 +1027,7 @@ Thus treated by the illustrious son of Pandu, all of them fled like a frightened
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रववृते युद्धं तव तेषां च भारत।  
-निशीथे दारुणे काले यमराष्ट्रविवर्धनम् ॥ ४७ ॥
+निशीथे दारुणे काले यमराष्ट्र-विवर्धनम् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -132,7 +132,7 @@ The foolish Duryodhana of limited sight, having assembled a huge army regardeth,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मूढश्चाकृतबुद्धिश्च इन्द्रियाणामनीश्वरः ।  
-कामानुसारी कृत्येषु सर्वेष्वकृतनिश्चयः ॥ ५ ॥
+कामानुसारी कृत्येषु सर्वेष्वकृत-निश्चयः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -382,7 +382,7 @@ It doth not seem proper to me, O Krishna, that going thither thou shouldst utter
 
 तेषां समुपविष्टानां सर्वेषां पापचेतसाम्।  
 तव मध्यावतरणं मम कृष्ण न रोचते ॥ १६ ॥  
-दुर्बुद्धीनामशिष्टानां बहूनां दुष्टचेतसाम् ।  
+दुर्बुद्धीनाम् अशिष्टानां बहूनां दुष्टचेतसाम् ।  
 प्रतीपं वचनं मध्ये तव कृष्ण न रोचते ॥ १७ ॥
 </details>
 
@@ -404,7 +404,7 @@ It doth not seem proper to me, O Krishna, that going thither thou shouldst utter
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुपासितवृद्धत्वाच्छ्रियो दर्पाच्च मोहितः ।  
+अनुपासित-वृद्धत्वाच् छ्रियो दर्पाच्च मोहितः ।  
 वयोदर्पादमर्षाच्च न ते श्रेयो ग्रहीष्यति ॥ १८ ॥
 </details>
 
@@ -700,7 +700,7 @@ O Madhava, the love I bear to thee is equal to that I bear to the sons of Pandu.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-या मे प्रीतिः पुष्कराक्ष त्वद्दर्शनसमुद्भवा।  
+या मे प्रीतिः पुष्कराक्ष त्वद्-दर्शन-समुद्भवा।  
 सा किमाख्यायते तुभ्यमन्तरात्मासि देहिनाम् ॥ ३० ॥
 </details>
 

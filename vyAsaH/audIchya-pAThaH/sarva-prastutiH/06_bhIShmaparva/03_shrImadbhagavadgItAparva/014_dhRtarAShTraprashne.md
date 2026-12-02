@@ -186,7 +186,7 @@ What brave combatants followed behind (protecting his rear) that tiger among car
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्तमोऽर्क इवापोहन् परसैन्यममित्रहा ।  
-सहस्ररश्मिप्रतिमः परेषां भयमादधत् ॥ ७ ॥
+सहस्ररश्मि-प्रतिमः परेषां भयमादधत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -266,7 +266,7 @@ Slaughtering the (hostile) ranks, having arrows for his teeth, and full of energ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उग्रधन्वानमुग्रेषुं वर्तमानं रथोत्तमे ।  
-परेषामुत्तमाङ्गानि प्रचिन्वन्तमथेषुभिः ॥ १२ ॥
+परेषामुत्तमाङ्गानि प्रचिन्वन्तम् अथेषुभिः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -458,7 +458,7 @@ How could Bhishma who was reckoned as an Atiratha and who could not be resisted 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यः स्पर्धते रणे नित्यं जामदग्न्यं महाबलम्।  
-अजितं जामदग्न्येन शक्रतुल्यपराक्रमम् ॥ २१ ॥  
+अजितं जामदग्न्येन शक्र-तुल्य-पराक्रमम् ॥ २१ ॥  
 तं हतं समरे भीष्मं महारथकुलोदितम्।  
 संजयाचक्ष्व मे वीरं येन शर्म न विद्महे ॥ २२ ॥
 </details>
@@ -597,7 +597,7 @@ In that irresistible bull of Bharata's race, were truth, and intelligence, and p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मौर्वीघोषस्तनयित्नुः पृषत्कपृषतो महान् ।  
+मौर्वीघोषस् तनयित्नुः पृषत्कपृषतो महान् ।  
 धनुर्ह्रादमहाशब्दो महामेघ इवोन्नतः ॥ २७ ॥
 </details>
 
@@ -665,7 +665,7 @@ Like unto a mighty cloud of high altitude, having the twang of his bowstring for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इष्वस्त्रसागरं घोरं बाणग्राहं दुरासदम्।  
-कार्मुकोर्मिणमक्षय्यमद्वीपं चलमप्लवम् ॥ २९ ॥
+कार्मुकोर्मिणम् अक्षय्यम् अद्वीपं चलमप्लवम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -696,7 +696,7 @@ Like unto a mighty cloud of high altitude, having the twang of his bowstring for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गदासिमकरावासं हयावर्तं गजाकुलम् ।  
-पदातिमत्स्यकलिलं शङ्खदुन्दुभिनिःस्वनम् ॥ ३० ॥
+पदातिमत्स्यकलिलं शङ्ख-दुन्दुभि-निःस्वनम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -961,7 +961,7 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 यस्मिञ्जाते महावीर्ये शान्तनुलोकविश्रुतः ।  
 शोकं दैन्यं च दुःखं च प्राजहात् पुत्रलक्ष्मणि ॥ ४३ ॥  
 प्रोक्तं परायणं प्राज्ञं स्वधर्मनिरतं शुचिम्।  
-वेदवेदाङ्गतत्त्वज्ञं कथं शंससि मे हतम् ॥ ४४ ॥
+वेद-वेदाङ्ग-तत्त्व-ज्ञं कथं शंससि मे हतम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1006,7 +1006,7 @@ In days of yore, all the gods while engaged in slaying the Danavas, sought the a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वास्त्रविनयोपेतं शान्तं दान्तं मनस्विनम्।  
+सर्वास्त्र-विनयोपेतं शान्तं दान्तं मनस्विनम्।  
 हतं शान्तनवं श्रुत्वा मन्ये शेषं हतं बलम् ॥ ४५ ॥
 </details>
 
@@ -1051,9 +1051,9 @@ In days of yore, all the gods while engaged in slaying the Danavas, sought the a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जामदग्न्यः पुरा रामः सर्वास्त्रविदनुत्तमः।  
+जामदग्न्यः पुरा रामः सर्वास्त्र-विदनुत्तमः।  
 अम्बार्थमुद्यतः संख्ये भीष्मेण युधि निर्जितः ॥ ४७ ॥  
-तमिन्द्रसमकर्माणं ककुदं सर्वधन्विनाम् ।  
+तम् इन्द्र-सम-कर्माणं ककुदं सर्वधन्विनाम् ।  
 हतं शंससि मे भीष्मं किं नु दुःखमतः परम्॥४८॥
 </details>
 
@@ -1115,7 +1115,7 @@ Endued with great intelligence, he that was not slain even by that slayer of hos
 
 तस्मान्नूनं महावीर्याद्भार्गवाद् युद्धदुर्मदात् ॥ ५० ॥  
 तेजोवीर्यबलैर्भूयान् शिखण्डी द्रुपदात्मजः ।  
-यः शूरं कृतिनं युद्धे सर्वशास्त्रविशारदम् ॥ ५१ ॥  
+यः शूरं कृतिनं युद्धे सर्व-शास्त्र-विशारदम् ॥ ५१ ॥  
 परमास्त्रविदं वीरं जघान भरतर्षभम्।
 </details>
 
@@ -1150,7 +1150,7 @@ Without doubt, Drupada's son Sikhandin, therefore who hath slain in battle that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-के वीरास्तममित्रघ्नमन्वयुः शस्त्रसंसदि ॥ ५२ ॥  
+के वीरास् तम् अमित्रघ्नमन्वयुः शस्त्रसंसदि ॥ ५२ ॥  
 शंस मे तद् तथा चासीद् युद्धं भीष्मस्य पाण्डवैः।  
 योषेव हतवीरा मे सेना पुत्रस्य संजय ॥ ५३ ॥
 </details>
@@ -1382,7 +1382,7 @@ Indeed, time, endued with great energy, is incapable of being transgressed by an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुत्रशोकाभिसंतप्तो महद् दुःखमचिन्तयम् ॥ ६१ ॥  
-आशंसेऽहं परं त्राणं भीष्माच्छान्तनुनन्दनात्।
+आशंसेऽहं परं त्राणं भीष्माच् छान्तनुनन्दनात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1412,7 +1412,7 @@ Burning with grief on account of my sons, in fact, overwhelmed with great sorrow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदाऽऽदित्यमिवापश्यत् पतितं भुवि संजय ॥ ६२ ॥  
+यदाऽऽदित्यम् इवापश्यत् पतितं भुवि संजय ॥ ६२ ॥  
 दुर्योधनः शान्तनवं किं तदा प्रत्यपद्यत।
 </details>
 
@@ -1474,7 +1474,7 @@ O Sanjaya, reflecting with the aid of my understanding, I do not see what the en
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दारुणः क्षत्रधर्मोऽयमृषिभिः सम्प्रदर्शितः ॥ ६४ ॥  
+दारुणः क्षत्र-धर्मो ऽयमृषिभिः सम्प्रदर्शितः ॥ ६४ ॥  
 यत्र शान्तनवं हत्वा राज्यमिच्छन्ति पाण्डवाः।
 </details>
 
@@ -1609,8 +1609,8 @@ How, O Sanjaya, was my father Bhishma slain by the enemy? Duryodhana and Karna a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यच्छरीरैरुपास्तीर्णां नरवारणवाजिनाम् ॥ ७० ॥  
-शरशक्तिमहाखड्गतोमराक्षां महाभयाम् ।  
+यच्छरीरैर् उपास्तीर्णां नरवारणवाजिनाम् ॥ ७० ॥  
+शर-शक्ति-महाखड्गतो मराक्षां महाभयाम् ।  
 प्राविशन् कितवा मन्दाः सभां युद्धदुरासदाम् ॥ ७१ ॥  
 प्राणद्यूते प्रतिभये केऽदीव्यन्त नरर्षभाः।
 </details>
@@ -1680,7 +1680,7 @@ Who won, who were vanquished, who cast the dice successfully, and who have been 
 न हि मे शान्तिरस्तीह श्रुत्वा देवव्रतं हतम् ॥ ७३ ॥  
 पितरं भीमकर्माणं भीष्ममाहवशोभिनम् ।  
 आर्तिं मे हृदये रूढां महतीं पुत्रहानिजाम् ॥ ७४ ॥  
-त्वं हि मे सर्पिषेवाग्निमुद्दीपयसि संजय।
+त्वं हि मे सर्पिषेवाग्निम् उद्दीपयसि संजय।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1749,7 +1749,7 @@ I will listen to all those sorrows arising from Duryodhana's act.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मान्मे सर्वमाचक्ष्व यद् वृत्तं तत्र संजय।  
-यद् वृत्तं तत्र संग्रामे मन्दस्याबुद्धिसम्भवम् ॥ ७७ ॥  
+यद् वृत्तं तत्र संग्रामे मन्दस्याबुद्धि-सम्भवम् ॥ ७७ ॥  
 अपनीतं सुनीतं यत् तन्ममाचक्ष्व संजय।
 </details>
 

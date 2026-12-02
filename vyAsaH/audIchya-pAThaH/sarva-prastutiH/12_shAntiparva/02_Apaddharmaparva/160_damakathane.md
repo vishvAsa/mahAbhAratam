@@ -85,7 +85,7 @@ That which is regarded in this world as productive of high merit is of diverse k
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महानयं धर्मपथो बहुशाखश्च भारत।  
-किंस्विदेवेह धर्माणामनुष्ठेयतमं मतम् ॥ ३ ॥
+किंस्विदेवेह धर्माणाम् अनुष्ठेयतमं मतम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ I will impart to thee, like a person gratified with having quaffed nectar. The r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दमात् तस्य क्रियासिद्धिर्यथावदुपलभ्यते ।  
+दमात् तस्य क्रिया-सिद्धिर् यथावद् उपलभ्यते ।  
 दमो दानं तथा यज्ञानधीतं चातिवर्तते ॥ ८ ॥
 </details>
 
@@ -337,7 +337,7 @@ The man who is without self-restraint always suffers misery.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदान्तः पुरुषः क्लेशमभीक्ष्णं प्रतिपद्यते।  
-अनर्थांश्च बहूनन्यान् प्रसृजत्यात्मदोषजान् ॥ १३ ॥
+अनर्थांश्च बहूनन्यान् प्रसृजत्य्-आत्मदोषजान् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -356,7 +356,7 @@ The man who is without self-restraint always suffers misery.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आश्रमेषु चतुर्ष्वाहुर्दममेवोत्तमं व्रतम् ।  
+आश्रमेषु चतुर्ष्वाहुर् दमम् एवोत्तमं व्रतम् ।  
 तस्य लिङ्गानि वक्ष्यामि येषां समुदयो दमः ॥ १४ ॥
 </details>
 
@@ -389,7 +389,7 @@ Such a man brings upon himself many calamities all born of his own faults.
 
 क्षमा धृतिरहिंसा च समता सत्यमार्जवम्।  
 इन्द्रियाभिजयो दाक्ष्यं मार्दवं ह्रीरचापलम् ॥ १५ ॥  
-अकार्पण्यमसंरम्भः संतोषः प्रियवादिता ।  
+अकार्पण्यम् असंरम्भः संतोषः प्रियवादिता ।  
 अविहिंसानसूया चाप्येषां समुदयो दमः ॥ १६ ॥
 </details>
 
@@ -412,7 +412,7 @@ Such a man brings upon himself many calamities all born of his own faults.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुरुपूजा च कौरव्य दया भूतेष्वपैशुनम्।  
-जनवादं मृषावादं स्तुतिनिन्दाविसर्जनम् ॥ १७ ॥  
+जनवादं मृषावादं स्तुति-निन्दा-विसर्जनम् ॥ १७ ॥  
 कामं क्रोधं च लोभं च दर्पं स्तम्भं विकत्थनम्।  
 रोषमीर्ष्यावमानं च नैव दान्तो निषेवते ॥ १८ ॥
 </details>
@@ -455,7 +455,7 @@ It has been said that in all the four modes of life self-restraint is the best o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनिन्दितो ह्यकामात्मा नाल्पेष्वर्थ्यनसूयकः ।  
+अनिन्दितो ह्यकामात्मा नाल्पेष्व् अर्थ्य् अनसूयकः ।  
 समुद्रकल्पः स नरो न कथंचन पूर्यते ॥ १९ ॥
 </details>
 
@@ -486,7 +486,7 @@ I shall now tell thee those indications whose sum total is called self-restraint
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं त्वयि मयि त्वं च मयि ते तेषु चाप्यहम्।  
-पूर्वसम्बन्धिसंयोगं नैतद् दान्तो निषेवते ॥ २० ॥
+पूर्व-सम्बन्धि-संयोगं नैतद् दान्तो निषेवते ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -516,7 +516,7 @@ The self-restrained man avoids both adulation and slander.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वाग्राम्यास्तथाऽऽरण्या याश्च लोके प्रवृत्तयः।  
+सर्वाग्राम्यास् तथाऽऽरण्या याश्च लोके प्रवृत्तयः।  
 निन्दां चैव प्रशंसां च यो नाश्रयति मुच्यते ॥ २१ ॥
 </details>
 
@@ -541,7 +541,7 @@ Depravity, infamy, false speech, lust, covetousness, pride, arrogance, self-glor
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मैत्रोऽथ शीलसम्पन्नः प्रसन्नात्माऽऽत्मविच्च यः।  
+मैत्रोऽथ शीलसम्पन्नः प्रसन्नात्माऽऽत्म-विच् च यः।  
 मुक्तस्य विविधैः सङ्गैस्तस्य प्रेत्य फलं महत् ॥ २२ ॥
 </details>
 
@@ -746,7 +746,7 @@ He who exhausts his merits (by actual enjoyment) without seeking to store them u
 
 संन्यस्य सर्वकर्माणि संन्यस्य विधिवत् तपः।  
 संन्यस्य विविधा विद्याः सर्वं संन्यस्य चैव ह ॥ ३० ॥  
-कामे शुचिरनावृत्तः प्रसन्नात्माऽऽत्मविच्छुचिः ।  
+कामे शुचिरनावृत्तः प्रसन्नात्माऽऽत्म-विच्छुचिः ।  
 प्राप्येह लोके सत्कारं स्वर्गं समभिपद्यते ॥ ३१ ॥
 </details>
 
@@ -781,7 +781,7 @@ He who exhausts his merits (by actual enjoyment) without seeking to store them u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यच्च पैतामहं स्थानं ब्रह्मराशिसमुद्भवम्।  
+यच्च पैतामहं स्थानं ब्रह्म-राशि-समुद्भवम्।  
 गुहायां पिहितं नित्यं तद् दमेनाभिगम्यते ॥ ३२ ॥
 </details>
 

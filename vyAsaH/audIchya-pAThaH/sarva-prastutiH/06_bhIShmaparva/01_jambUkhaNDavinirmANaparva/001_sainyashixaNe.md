@@ -157,7 +157,7 @@ Vaisampayana said,--"Listen thou, O lord of the earth, how those heroes,--the Ku
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदाध्ययनसम्पन्नाः सर्वे युद्धाभिनन्दिनः ।  
+वेदाध्ययन-सम्पन्नाः सर्वे युद्धाभिनन्दिनः ।  
 आशंसन्तो जयं युद्धे बलेनाभिमुखा रणे ॥ ४ ॥
 </details>
 
@@ -341,7 +341,7 @@ Men of all races, assembled together, occupied an area extending for many Yojana
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां युधिष्ठिरो राजा सर्वेषां पुरुषर्षभ।  
-व्यादिदेश सवाह्यानां भक्ष्यभोज्यमनुत्तमम् ॥ १० ॥
+व्यादिदेश सवाह्यानां भक्ष्य-भोज्यम् अनुत्तमम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,7 +652,7 @@ A wind rose there, bearing along the earth myriads of stony nodules, and afflict
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वायुस्ततः प्रादुरभून्नीचैः शर्करकर्षणः ।  
-विनिघ्नंस्तान्यनीकानि शतशोऽथ सहस्रशः ॥ २२ ॥
+विनिघ्नंस् तान्य् अनीकानि शतशोऽथ सहस्रशः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

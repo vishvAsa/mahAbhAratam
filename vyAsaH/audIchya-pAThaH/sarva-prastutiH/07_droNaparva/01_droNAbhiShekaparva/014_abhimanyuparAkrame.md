@@ -48,7 +48,7 @@ _संजय कहते हैं—_ राजन्! जैसे आग �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्दहन्तमनीकानि साक्षादग्निमिवोत्थितम् ।  
+निर्दहन्तमनीकानि साक्षाद्-अग्निम् इवोत्थितम् ।  
 दृष्ट्वा रुक्मरथं क्रुद्धं समकम्पन्त सृञ्जयाः ॥ २ ॥
 </details>
 
@@ -230,7 +230,7 @@ That hero, firm in truth, endued with wisdom, and always devoted, besides, to ri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमर्षवेगप्रभवां क्रव्यादगणसंकुलाम् ।  
+अमर्षवेगप्रभवां क्रव्याद-गण-संकुलाम् ।  
 बलौघैः सर्वतः पूर्णां ध्वजवृक्षापहारिणीम् ॥ ९ ॥
 </details>
 
@@ -250,7 +250,7 @@ That hero, firm in truth, endued with wisdom, and always devoted, besides, to ri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शोणितोदां रथावर्तां हस्त्यश्वकृतरोधसम् ।  
+शोणितोदां रथावर्तां हस्त्यश्व-कृत–रोधसम् ।  
 कवचोडुपसंयुक्तां मांसपङ्कसमाकुलाम् ॥ १० ॥
 </details>
 
@@ -275,8 +275,8 @@ And that river had its source in the impetuosity of Drona's wrath, and it was ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मेदोमज्जास्थिसिकतामुष्णीषचयफेनिलाम् ।  
-संग्रामजलदापूर्णां प्रासमत्स्यसमाकुलाम् ॥ ११ ॥
+मेदोमज्जास्थिसिकताम् उष्णीष-चय-फेनिलाम् ।  
+संग्राम-जलदापूर्णां प्रासमत्स्य-समाकुलाम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -320,7 +320,7 @@ And the combatants constituted the waves that filled its entire surface. And her
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्तमाङ्गैः पङ्कजिनीं निस्त्रिंशझषसंकुलाम् ।  
+उत्तमाङ्गैः पङ्कजिनीं निस्त्रिंश-झष-संकुलाम् ।  
 रथनागह्रदोपेतां नानाभरणभूषिताम् ॥ १३ ॥
 </details>
 
@@ -402,7 +402,7 @@ And it was the haunt of Kankas and vultures and other birds of prey.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूलव्यालसमाकीर्णां प्राणिवाजिनिषेविताम् ।  
-छिन्नक्षत्रमहाहंसां मुकुटाण्डजसेविताम् ॥ १६ ॥
+छिन्न-क्षत्र-महाहंसां मुकुटाण्डजसेविताम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -681,7 +681,7 @@ Drona, having pierced the ruler of the Panchalas with ten shafts, was, in return
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विविंशतिं भीमसेनो विंशत्या निशितैः शरैः।  
-विद्‌ध्वा नाकम्पयद् वीरस्तदद्भुतमिवाभवत् ॥ २७ ॥
+विद्‌ध्वा नाकम्पयद् वीरस्तद्-अद्भुतम् इवाभवत् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -975,7 +975,7 @@ Susarman also struck his antagonist with a lance on the shoulder-joint.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैकर्तनं तु समरे विराटः प्रत्यवारयत्।  
-सह मत्स्यैर्महावीर्यैस्तदद्भुतमिवाभवत् ॥ ३८ ॥
+सह मत्स्यैर् महावीर्यैस् तद् अद्भुतम् इवाभवत् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1095,7 +1095,7 @@ That bull among men, viz., Bhagadatta, pierced king Drupada and his driver and s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युद्धं योधवरौ लोके सौमदत्तिशिखण्डिनौ।  
-भूतानां त्रासजननं चक्रातेऽस्त्रविशारदौ ॥ ४३ ॥
+भूतानां त्रासजननं चक्राते ऽस्त्रविशारदौ ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1287,7 +1287,7 @@ Lakshmana fought fiercely with Kshatradeva, even as Vishnu, O monarch, in days o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभ्ययात् सत्वरितो युद्धाकाङ्क्षी महाबलः।  
-तेन चक्रे महद् युद्धमभिमन्युररिंदमः ॥ ५१ ॥
+तेन चक्रे महद् युद्धम् अभिमन्युर् अरिंदमः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1312,7 +1312,7 @@ With his fleet steeds and upon his car duly equipped, Paurava, O king, roared at
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पौरवस्त्वथ सौभद्रं शरव्रातैरवाकिरत् ।  
-तस्यार्जुनिर्ध्वजं छत्रं धनुश्चोर्व्यामपातयत् ॥ ५२ ॥
+तस्यार्जुनिर्ध्वजं छत्रं धनुश् चोर्व्याम् अपातयत् ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1362,7 +1362,7 @@ Gladdening his troops thus, he then repeatedly roared like a lion.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रहर्षयन् सेनां सिंहवद् विनदन् मुहुः।  
-समादत्तार्जुनिस्तूर्णं पैरवान्तकरं शरम् ॥ ५४ ॥
+समादत्तार्जुनिस् तूर्णं पैरवान्तकरं शरम् ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1438,7 +1438,7 @@ Then Arjuna's son quickly fixed an arrow on his bow-string that was certain to t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तेनानेकतारेण चर्मणा कृतहस्तवत्।  
-भ्रान्तासिर्व्यचरन्मार्गान् दर्शयन् वीर्यमात्मनः ॥ ५७ ॥
+भ्रान्तासिर्व्यचरन् मार्गान् दर्शयन् वीर्यमात्मनः ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1463,7 +1463,7 @@ Then Arjuna's son quickly fixed an arrow on his bow-string that was certain to t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भ्रामितं पुनरुद्भ्रान्तमाधूतं पुनरुत्थितम् ।  
+भ्रामितं पुनर् उद्भ्रान्तमाधूतं पुनरुत्थितम् ।  
 चर्मनिस्त्रिंशयो राजन् निर्विशेषमदृश्यत ॥ ५८ ॥
 </details>
 
@@ -1494,7 +1494,7 @@ Beholding however, that arrow of frightful mien fixed on Abhimanyu's bow-string,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स पौरवरथस्येषामाप्लुत्य सहसा नदन्।  
+स पौरवरथस्येषाम् आप्लुत्य सहसा नदन्।  
 पौरवं रथमास्थाय केशपक्षे परामृशत् ॥ ५९ ॥
 </details>
 
@@ -1629,7 +1629,7 @@ The lances and aves and scimitars hurled by his foes--Arjuna's son cut off by me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रासपट्टिशनिस्त्रिंशाञ्छत्रुभिः सम्प्रचोदितान् ।  
+प्रास-पट्टिश-निस्त्रिंशाञ्छत्रुभिः सम्प्रचोदितान् ।  
 चिच्छेद चासिना कार्ष्णिश्चर्मणा संरुरोध च ॥ ६५ ॥
 </details>
 
@@ -1737,7 +1737,7 @@ Approaching they cheerfully attacked each other with their swords like a tiger a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवक्षेपोऽसिनिर्ह्रादः शस्त्रान्तरनिदर्शनम् ।  
+अवक्षेपो ऽसिनिर्ह्रादः शस्त्रान्तर-निदर्शनम् ।  
 बाह्यान्तरनिपातश्च निर्विशेषमदृश्यत ॥ ७० ॥
 </details>
 
@@ -1802,7 +1802,7 @@ And none could notice any difference between those two lions among men as regard
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुक्मपत्रान्तरे सक्तस्तस्मिंश्चर्मणि भास्वरे ।  
+रुक्मपत्रान्तरे सक्तस् तस्मिंश् चर्मणि भास्वरे ।  
 सिन्धुराजबलोद्धूतः सोऽभज्यत महानसिः ॥ ७३ ॥
 </details>
 
@@ -1852,7 +1852,7 @@ Coursing, beautifully in outward and inward tracks, those two illustrious warrio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं कार्ष्णिं समरान्मुक्तमास्थितं रथमुत्तमम्।  
+तं कार्ष्णिं समरान् मुक्तमास्थितं रथमुत्तमम्।  
 सहिताः सर्वराजानः परिवव्रुः समन्ततः ॥ ७५ ॥
 </details>
 
@@ -2044,8 +2044,8 @@ Resembling a snake that has recently cast off its slough, that dart, reaching Sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो विराटद्रुपदौ धृष्टकेतुर्युधिष्ठिरः ।  
-सात्यकिः केकया भीमो धृष्टद्युम्नशिखण्डिनौ ॥ ८३ ॥  
+ततो विराटद्रुपदौ धृष्ट-केतुर्युधिष्ठिरः ।  
+सात्यकिः केकया भीमो धृष्टद्युम्न-शिखण्डिनौ ॥ ८३ ॥  
 यमौ च द्रौपदेयाश्च साधु साध्विति चुक्रुशुः।
 </details>
 
@@ -2105,7 +2105,7 @@ Excellent!' And diverse kinds of sounds due to the shooting of arrows, and many 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तन्नामृष्यन्त पुत्रास्ते शत्रोर्विजयलक्षणम् ॥ ८५ ॥  
+तन्नामृष्यन्त पुत्रास्ते शत्रोर् विजय-लक्षणम् ॥ ८५ ॥  
 अथैनं सहसा सर्वे समन्तान्निशितैः शरैः।  
 अभ्याकिरन् महाराज जलदा इव पर्वतम् ॥ ८६ ॥
 </details>

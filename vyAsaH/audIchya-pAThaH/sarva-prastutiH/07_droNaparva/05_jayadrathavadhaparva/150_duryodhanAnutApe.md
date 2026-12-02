@@ -266,7 +266,7 @@ Grieving so within his heart, that offender against the whole world, O king, wen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तत्सर्वमाचख्यौ कुरूणां वैशसं महत्।  
+ततस् तत् सर्वमाचख्यौ कुरूणां वैशसं महत्।  
 परान् विजयतश्चापि धार्तराष्ट्रान् निमज्जतः ॥ ११ ॥
 </details>
 
@@ -296,7 +296,7 @@ Repairing unto him, he informed Drona of that immense slaughter of the Kurus, th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पश्य मूर्धाभिषिक्तानामाचार्य कदनं महत्।  
+पश्य मूर्धाभिषिक्तानाम् आचार्य कदनं महत्।  
 कृत्वा प्रमुखतः शूरं भीष्मं मम पितामहम् ॥ १२ ॥
 </details>
 
@@ -501,7 +501,7 @@ Truly, I am a coward.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं मामनार्यपुरुषं मित्रद्रुहमधार्मिकम् ।  
+तं मामनार्यपुरुषं मित्र-द्रुहमधार्मिकम् ।  
 किं वक्ष्यति हि दुर्धर्षः समेत्य परलोकजित् ॥ २१ ॥
 </details>
 
@@ -670,7 +670,7 @@ O foremost of all bearers of arms, I tell thee truly and swear by the good acts 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न हीदानीं सहाया मे परीप्सन्त्यनुपस्कृताः।  
+न हीदानीं सहाया मे परीप्सन्त्य्-अनुपस्कृताः।  
 श्रेयो हि पाण्डून्‌ मन्यन्ते न तथास्मान्‌ महाभुज ॥ २९ ॥
 </details>
 
@@ -715,8 +715,8 @@ I shall certainly proceed thither whither those bulls among men, slain, while en
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतो विनिहताः सर्वे येऽस्मज्जयचिकीर्षवः।  
-कर्णमेव तु पश्यामि सम्प्रत्यस्मज्जयैषिणम् ॥ ३१ ॥
+अतो विनिहताः सर्वे ये ऽस्मज्-जय-चिकीर्षवः।  
+कर्णमेव तु पश्यामि सम्प्रत्य् अस्मज्-जयैषिणम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -850,7 +850,7 @@ Alas, king Jayadratha hath been slain, and Somadatta's son also of great energy,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि मे जीवितेनार्थस्तानृते पुरुषर्षभान्।  
-आचार्यः पाण्डुपुत्राणामनुजानातु नो भवान् ॥ ३६ ॥
+आचार्यः पाण्डुपुत्राणाम् अनुजानातु नो भवान् ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

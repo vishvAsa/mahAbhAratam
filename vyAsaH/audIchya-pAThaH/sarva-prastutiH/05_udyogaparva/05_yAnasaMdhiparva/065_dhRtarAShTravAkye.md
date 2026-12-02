@@ -194,7 +194,7 @@ What man is there whom Dhrishtadyumna, the prince of Panchala, cannot overthrow,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्यकिश्चापि दुर्धर्षः सम्मतोऽन्धकवृष्णिषु ।  
+सात्यकिश्चापि दुर्धर्षः सम्मतोऽन्धक-वृष्णिषु ।  
 ध्वंसयिष्यति ते सेनां पाण्डवेयहिते रतः ॥ ७ ॥
 </details>
 
@@ -219,7 +219,7 @@ That honoured warrior among the Andhakas and the Vrishnis, the irresistible Saty
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः पुनः प्रतिमानेन त्रील्लोँकानतिरिच्यते।  
+यः पुनः प्रतिमानेन त्रील्लोँकान् अतिरिच्यते।  
 तं कृष्णं पुण्डरीकाक्षं को नु युद्ध्येत बुद्धिमान् ॥ ८ ॥
 </details>
 

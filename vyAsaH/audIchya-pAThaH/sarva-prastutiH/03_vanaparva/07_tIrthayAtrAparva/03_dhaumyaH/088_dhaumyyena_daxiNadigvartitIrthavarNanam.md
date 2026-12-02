@@ -131,7 +131,7 @@ In that region also, O bull of the Bharata race, is the tirtha of the royal asce
 अपि चात्र महायोगी मार्कण्डेयो महायशाः।  
 अनुवंश्यां जगौ गाथां नृगस्य धरणीपतेः ॥ ५ ॥  
 नृगस्य यजमानस्य प्रत्यक्षमिति नः श्रुतम्।  
-अमाद्यदिन्द्रः सोमेन दक्षिणाभिर्द्विजातयः ॥ ६ ॥  
+अमाद्यदिन्द्रः सोमेन दक्षिणाभिर् द्वि-जातयः ॥ ६ ॥  
 पयोष्ण्यां यजमानस्य वाराहे तीर्थ उत्तमे।  
 उद्धृतं भूतलस्थं वा वायुना समुदीरितम्।  
 पयोष्ण्या हरते तोयं पापमामरणान्तिकम् ॥ ७ ॥
@@ -168,7 +168,7 @@ There the illustrious Markandeya, of high ascetic merit sang the praises in vers
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वर्गादुत्तुङ्गममलं विषाणं यत्र शूलिनः।  
+स्वर्गादुत्तुङ्गमम् अलं विषाणं यत्र शूलिनः।  
 स्वमात्मविहितं दृष्ट्वा मर्त्यः शिवपुरं व्रजेत् ॥ ८ ॥
 </details>
 
@@ -263,7 +263,7 @@ Then, O king, it is said that in the region on the north of the Praveni, and abo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदी शूर्पारके तात जमदग्नेर्महात्मनः।  
+वेदी शूर्पारके तात जमद्-अग्नेर् महात्मनः।  
 रम्या पाषाणतीर्था च पुनश्चन्द्रा च भारत ॥ १२ ॥
 </details>
 
@@ -384,7 +384,7 @@ That lake is extremely difficult of access to men of unpurified souls.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र वृक्षतृणाद्यैश्च सम्पन्नः फलमूलवान्।  
-आश्रमोऽगस्त्यशिष्यस्य पुण्यो देवसमो गिरिः ॥ १७ ॥
+आश्रमो ऽगस्त्य-शिष्यस्य पुण्यो देवसमो गिरिः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -408,8 +408,8 @@ Near to that tirtha is the sacred asylum of Agastya's disciple, the mountain Dev
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वैदूर्यपर्वतस्तत्र श्रीमान् मणिमयः शिवः।  
-अगस्त्यस्याश्रमश्चैव बहुमूलफलोदकः ॥ १८ ॥
+वैदूर्य-पर्वतस् तत्र श्रीमान् मणिमयः शिवः।  
+अगस्त्यस्याश्रमश् चैव बहुमूलफलोदकः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

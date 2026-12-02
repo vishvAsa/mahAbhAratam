@@ -98,7 +98,7 @@ And those tigers among men, beholding the diadem-decked (Arjuna) come towards th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽतीव सम्प्रहृष्टांस्तानुपलभ्य धनंजयः ।  
+सोऽतीव सम्प्रहृष्टान्स् तान् उपलभ्य धनंजयः ।  
 किंचिदभ्युत्स्मयन् कृष्णमिदं वचनमब्रवीत् ॥ ४ ॥
 </details>
 
@@ -123,8 +123,8 @@ Ascertaining them to be exceedingly delighted, Dhananjaya, with a little smile, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पश्यैतान् देवकीमातर्मुमूर्षूनद्य संयुगे ।  
-भ्रातॄंस्त्रैगर्तकानेवं रोदितव्ये प्रहर्षितान् ॥ ५ ॥
+पश्यैतान् देवकीमातर् मुमूर्षून् अद्य संयुगे ।  
+भ्रातॄंस्त्रैगर्तकान् एवं रोदितव्ये प्रहर्षितान् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -148,7 +148,7 @@ Or, this is, without doubt, the hour of delight (with them) since they will obta
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवा हर्षकालोऽयं त्रैगर्तानामसंशयम् ।  
+अथवा हर्षकालोऽयं त्रैगर्तानाम् असंशयम् ।  
 कुनरैर्दुरवापान् हि लोकान् प्राप्स्यन्त्यनुत्तमान् ॥ ६ ॥
 </details>
 
@@ -292,7 +292,7 @@ Terrified by that blare, that car-host of the Samsaptakas stood motionless in ba
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वाहास्तेषां विवृत्ताक्षाः स्तब्धकर्णशिरोधराः ।  
+वाहास्तेषां विवृत्ताक्षाः स्तब्ध-कर्ण-शिरोधराः ।  
 विष्टब्धचरणा मूत्रं रुधिरं च प्रसुस्रुवुः ॥ १० ॥
 </details>
 
@@ -359,7 +359,7 @@ Regaining consciousness then, and placing their ranks in proper order, they shot
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनं शितैर्बाणैर्दशभिर्दशभिः पुनः ।  
+ततोऽर्जुनं शितैर् बाणैर् दशभिर् दशभिः पुनः ।  
 प्राविध्यन्त ततः पार्थस्तानविध्यत् त्रिभिस्त्रिभिः ॥ १३ ॥
 </details>
 
@@ -416,7 +416,7 @@ Then each of them, O king, pierced Partha with five arrows. Endued with great pr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूय एव तु संक्रुद्धास्त्वर्जुनं सहकेशवम्।  
-आपूरयन् शरैस्तीक्ष्णैस्तडागमिव वृष्टिभिः ॥ १५ ॥
+आपूरयन् शरैस्तीक्ष्णैस्तडागम् इव वृष्टिभिः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -465,7 +465,7 @@ Then deeply pierced Arjuna's diadem with thirty shafts, endued with the strength
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सुबाहुस्त्रिंशद्भिरद्रिसारमयैः शरैः ।  
+ततः सुबाहुस्त्रिंशद्भिर् अद्रि-सारमयैः शरैः ।  
 अविध्यदिषुभिर्गाढं किरीटे सव्यसाचिनम् ॥ १७ ॥
 </details>
 
@@ -485,7 +485,7 @@ Then deeply pierced Arjuna's diadem with thirty shafts, endued with the strength
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैः किरीटी किरीटस्थैर्हेमपुङ्खैरजिह्मगैः ।  
+तैः किरीटी किरीटस्थैर्हेम-पुङ्खैर् अजिह्मगैः ।  
 शातकुम्भमयापीडो बभौ सूर्य इवोत्थितः ॥ १८ ॥
 </details>
 
@@ -545,7 +545,7 @@ Then deeply pierced Arjuna's diadem with thirty shafts, endued with the strength
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तांस्तु सर्वान् पृथग्बाणैर्वानरप्रवरध्वजः ।  
+तांस्तु सर्वान् पृथग्-बाणैर् वानर-प्रवर-ध्वजः ।  
 प्रत्यविध्यद् ध्वजांश्चैषां भल्लैश्चिच्छेद सायकान् ॥ २१ ॥
 </details>
 
@@ -565,7 +565,7 @@ Then deeply pierced Arjuna's diadem with thirty shafts, endued with the strength
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुधन्वनो धनुश्छित्त्वा हयांश्चास्यावधीच्छरैः ।  
+सुधन्वनो धनुश्छित्त्वा हयांश् चास्यावधीच्-छरैः ।  
 अथास्य सशिरस्त्राणं शिरः कायादपातयत् ॥ २२ ॥
 </details>
 
@@ -618,7 +618,7 @@ And stricken with panic, they all fled away to where Duryodhana's forces were.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो जघान संक्रुद्धो वासविस्तां महाचमूम्।  
-शरजालैरविच्छिन्नैस्तमः सूर्य इवांशुभिः ॥ २४ ॥
+शर-जालैर् अविच्छिन्नैस्तमः सूर्य इवांशुभिः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

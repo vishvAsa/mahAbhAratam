@@ -224,7 +224,7 @@ Verily, Time is irresistible' Bhimasena said, 'Tell me of the duration of the di
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युगसंख्यां समाचक्ष्व आचारं च युगे युगे।  
-धर्मकामार्थभावांश्च कर्मवीर्ये भवाभवौ ॥ १० ॥
+धर्म-कामार्थ-भावांश् च कर्मवीर्ये भवाभवौ ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -313,7 +313,7 @@ And then virtue knew no deterioration; nor did people decrease. It is for this t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवदानवगन्धर्वयक्षराक्षसपन्नगाः ।  
+देव-दानव-गन्धर्व-यक्ष-राक्षस-पन्नगाः ।  
 नासन् कृतयुगे तात तदा न क्रयविक्रयः ॥ १३ ॥
 </details>
 
@@ -522,7 +522,7 @@ And in the Krita Yuga, the distinctive characteristics of Brahmanas, Kshatriyas,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकदेवसदायुक्ता एकमन्त्रविधिक्रियाः ।  
-पृथग्धर्मास्त्वेकवेदा धर्ममेकमनुव्रताः ॥ २० ॥
+पृथग्धर्मास्त्वेक-वेदा धर्ममेकमनुव्रताः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -583,7 +583,7 @@ And then Brahma was the sole refuge, and their manners and customs were naturall
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मयोगसमायुक्तो धर्मोऽयं कृतलक्षणः ।  
-कृते युगे चतुष्पादश्चातुर्वण्यस्य शाश्वतः ॥ २२ ॥
+कृते युगे चतुष्-पादश् चातुर्वण्यस्य शाश्वतः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -618,7 +618,7 @@ And according to the divisions of time, they led the four modes of life, without
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् कृतयुगं नाम त्रैगुण्यपरिवर्जितम्  
+एतत् कृतयुगं नाम त्रै-गुण्य-परिवर्जितम्  
 त्रेतामपि निबोध त्वं यस्मिन् सत्रं प्रवर्तते ॥ २३ ॥
 </details>
 
@@ -711,7 +711,7 @@ And the Veda becometh divided into four parts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रचलन्ति न वै धर्मात् तपोदानपरायणाः।  
-स्वधर्मस्थाः क्रियावन्तो नरास्त्रेतायुगेऽभवन् ॥ २६ ॥
+स्वधर्मस्थाः क्रियावन्तो नरास्त्रेता-युगे ऽभवन् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -760,8 +760,8 @@ And then some men retain (the knowledge of) the four Vedas, and some of three Ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽन्ये च चतुर्वेदास्त्रिवेदाश्च तथापरे।  
-द्विवेदाश्चैकवेदाश्चाप्यनृचश्च तथापरे ॥ २८ ॥
+ततोऽन्ये च चतुर्-वेदास् त्रि-वेदाश् च तथापरे।  
+द्विवेदाश्चैकवेदाश्चाप्यनृचश् च तथापरे ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -928,7 +928,7 @@ On the coming of the Dwapara Yuga, men become degenerate, in consequence of impi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तामसं युगमासाद्य कृष्णो भवति केशवः।  
-वेदाचाराः प्रशाम्यन्ति धर्मयज्ञक्रियास्तथा ॥ ३४ ॥
+वेदाचाराः प्रशाम्यन्ति धर्म-यज्ञ-क्रियास् तथा ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

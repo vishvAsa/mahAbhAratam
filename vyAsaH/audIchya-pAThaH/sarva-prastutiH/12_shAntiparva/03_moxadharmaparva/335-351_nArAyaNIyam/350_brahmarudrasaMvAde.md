@@ -138,7 +138,7 @@ Do all these systems preach the same course of duties, or are the courses of dut
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्सर्गेणापवादेन ऋषिभिः कपिलादिभिः ।  
-अध्यात्मचिन्तामाश्रित्य शास्त्राण्युक्तानि भारत ॥ ६ ॥
+अध्यात्म-चिन्ताम् आश्रित्य शास्त्राण्युक्तानि भारत ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -182,7 +182,7 @@ Questioned by me, do thou discourse to me on Pravritti in due order!"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 ब्रह्मणा सह संवादं त्र्यम्बकस्य विशाम्पते ॥ ८ ॥
 </details>
 
@@ -294,7 +294,7 @@ Possessed of penances, they will at diverse times succeed in acquiring many exce
 अग्रतश्चाभवत् प्रीतो ववन्दे चापि पादयोः।  
 तं पादयोर्निपतितं दृष्ट्वा सव्येन पाणिना ॥ १३ ॥  
 उत्थापयामास तदा प्रभुरेकः प्रजापतिः।  
-उवाच चैनं भगवांश्चिरस्यागतमात्मजम् ॥ १४ ॥
+उवाच चैनं भगवांश् चिरस्यागतम् आत्मजम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -426,9 +426,9 @@ Doubts thou wilt have none with respect to the imports of things past, present, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किं नु तत्सदनं श्रेष्ठं क्षुत्पिपासाविवर्जितम्।  
+किं नु तत्सदनं श्रेष्ठं क्षुत्-पिपासा-विवर्जितम्।  
 सुरासुरैरध्युषितं ऋषिभिश्चामितप्रभैः ॥ २० ॥  
-गन्धर्वैरप्सरोभिश्च सततं संनिषेवितम् ।  
+गन्धर्वैर् अप्सरोभिश्च सततं संनिषेवितम् ।  
 उत्सृज्येमं गिरिवरमेकाकी प्राप्तवानसि ॥ २१ ॥
 </details>
 

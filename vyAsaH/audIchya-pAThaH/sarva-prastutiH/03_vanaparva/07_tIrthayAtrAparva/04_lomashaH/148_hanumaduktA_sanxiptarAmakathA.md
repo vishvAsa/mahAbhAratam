@@ -153,8 +153,8 @@ Then a mighty vulture Sampati by name, communicated the tidings that Sita was in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहं कार्यसिद्ध्यर्थं रामस्याक्लिष्टकर्मणः ।  
-शतयोजनविस्तीर्णमर्णवं सहसाऽऽप्लुतः ॥ ६ ॥
+ततोऽहं कार्यसिद्ध्यर्थं रामस्याक्लिष्ट-कर्मणः ।  
+शत-योजन-विस्तीर्णमर्णवं सहसाऽऽप्लुतः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

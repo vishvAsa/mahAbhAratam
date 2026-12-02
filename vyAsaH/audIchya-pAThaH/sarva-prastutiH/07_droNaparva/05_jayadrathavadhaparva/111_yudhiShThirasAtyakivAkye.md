@@ -26,7 +26,7 @@ title_full = "111 सात्यकि और युधिष्ठिरका
 प्रीतियुक्तं च हृद्यं च मधुराक्षरमेव च।  
 कालयुक्तं च चित्रं च न्याय्यं यच्चापि भाषितुम् ॥ १ ॥  
 धर्मराजस्य तद् वाक्यं निशम्य शिनिपुङ्गवः।  
-सात्यकिर्भरतश्रेष्ठ प्रत्युवाच युधिष्ठिरम् ॥ २ ॥
+सात्यकिर् भरत-श्रेष्ठ प्रत्युवाच युधिष्ठिरम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -233,7 +233,7 @@ Safely shall I reach Dhananjaya himself in safety, and after Jayadratha is slain
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृढं त्वभिपरीतोऽहमर्जुनेन पुनः पुनः।  
+दृढं त्वभिपरीतो ऽहमर्जुनेन पुनः पुनः।  
 मध्ये सर्वस्य सैन्यस्य वासुदेवस्य शृण्वतः ॥ १० ॥
 </details>
 
@@ -263,7 +263,7 @@ I must, however, O king, inform thee of the words of Vasudeva as also those of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अद्य माधव राजानमप्रमत्तोऽनुपालय ।  
+अद्य माधव राजानम् अप्रमत्तो ऽनुपालय ।  
 आर्यां युद्धे मतिं कृत्वा यावद्धन्मि जयद्रथम् ॥ ११ ॥
 </details>
 
@@ -602,7 +602,7 @@ I also am regarded to be a match for the intelligent son of Bharadwaja in battle
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आचार्यो लघुहस्तत्वादभेद्यकवचावृतः ॥ २४ ॥  
+आचार्यो लघु-हस्तत्वाद् अभेद्यक-वचावृतः ॥ २४ ॥  
 उपलभ्य रणे क्रीडेद् यथा शकुनिना शिशुः।
 </details>
 
@@ -628,7 +628,7 @@ I also am regarded to be a match for the intelligent son of Bharadwaja in battle
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदि कार्ष्णिर्धनुष्पाणिरिह स्यान्मकरध्वजः ॥ २५ ॥  
+यदि कार्ष्णिर् धनुष्पाणिर् इह स्यान्मकरध्वजः ॥ २५ ॥  
 तस्मै त्वां विसृजेयं वै स त्वां रक्षेद् यथार्जुनः।
 </details>
 
@@ -685,8 +685,8 @@ It is plain, therefore, I cannot dare falsify that reputation which I have, or d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मा च ते भयमद्यास्तु राजन्नर्जुनसम्भवम् ॥ २७ ॥  
-न स जातु महाबाहुर्भारमुद्यम्य सीदति।
+मा च ते भयमद्यास्तु राजन्नर्जुन-सम्भवम् ॥ २७ ॥  
+न स जातु महा-बाहुर् भारम् उद्यम्य सीदति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -827,7 +827,7 @@ Knowing this, O king, let thy fear on Dhananjaya's account be dispelled. There w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दैवं कृतास्त्रतां योगममर्षमपि चाहवे ॥ ३३ ॥  
-कृतज्ञतां दयां चैव भ्रातुस्त्वमनुचिन्तय।
+कृतज्ञतां दयां चैव भ्रातुस् त्वम् अनु-चिन्तय।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -863,7 +863,7 @@ Think of the celestial puissance, the accomplishment in weapons, the resourceful
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मयि चापि सहाये ते गच्छमानेऽर्जुनं प्रति ॥ ३४ ॥  
-द्रोणे चित्रास्त्रतां संख्ये राजंस्त्वमनुचिन्तय।
+द्रोणे चित्रास्त्रतां संख्ये राजंस् त्वम् अनुचिन्तय।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

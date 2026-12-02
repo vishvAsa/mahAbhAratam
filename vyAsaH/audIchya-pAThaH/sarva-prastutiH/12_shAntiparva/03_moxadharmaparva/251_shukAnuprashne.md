@@ -52,7 +52,7 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वान् वेदानधीयीत शुश्रूषुर्ब्रह्मचर्यवान् ।  
+सर्वान् वेदानधीयीत शुश्रूषुर् ब्रह्मचर्यवान् ।  
 ऋचो यजूंसि सामानि न तेन न स वै द्विजः॥२॥
 </details>
 
@@ -108,7 +108,7 @@ One that behaves towards all creatures as if one is their kinsman, and one that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इष्टीश्च विविधाः प्राप्य क्रतूंश्चैवाप्तदक्षिणान्।  
+इष्टीश्च विविधाः प्राप्य क्रतूंश्चैवाप्त-दक्षिणान्।  
 प्राप्नोति नैव ब्राह्मण्यमविधानात् कथंचन ॥ ४ ॥
 </details>
 
@@ -230,7 +230,7 @@ When one ceases to fear all creatures and when all creatures cease to fear one, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आपूर्यमाणमचलप्रतिष्ठं  
+आपूर्यमाणम् अचल-प्रतिष्ठं  
 समुद्रमापः प्रविशन्ति यद्वत् ।  
 तद्वत् कामा यं प्रविशन्ति सर्वे  
 स शान्तिमाप्नोति न कामकामः ॥ ९ ॥
@@ -311,8 +311,8 @@ The Vedas have truth for their recondite object. Truth hath the subjugation of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपसोपनिषत् त्यागस्त्यागस्योपनिषत् सुखम् ।  
-सुखस्योपनिषत् स्वर्गः स्वर्गस्योपनिषच्छमः ॥ १२ ॥
+तपसोपनिषत् त्यागस् त्यागस्योपनिषत् सुखम् ।  
+सुखस्योपनिषत् स्वर्गः स्वर्गस्योपनिषच्-छमः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -337,7 +337,7 @@ Happiness hath heaven for its recondite object. Heaven hath tranquillity for its
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्लेदनं शोकमनसोः संतापं तृष्णया सह।  
-सत्त्वमिच्छसि संतोषाच्छान्तिलक्षणमुत्तमम् ॥ १३ ॥
+सत्त्वमिच्छसि संतोषाच् छान्तिलक्षणम् उत्तमम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -554,7 +554,7 @@ Like the Sun dispelling darkness, felicity dispels the sorrows of that Yogin who
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमतिक्रान्तकर्माणमतिक्रान्तगुणक्षयम् ।  
+तम् अतिक्रान्त-कर्माणम् अतिक्रान्त-गुण-क्षयम् ।  
 ब्राह्मणं विषयाश्लिष्टं जरामृत्यू न विन्दतः ॥ २२ ॥
 </details>
 

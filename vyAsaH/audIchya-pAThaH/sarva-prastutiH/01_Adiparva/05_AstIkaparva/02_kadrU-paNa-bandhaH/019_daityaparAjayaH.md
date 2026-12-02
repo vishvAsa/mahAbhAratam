@@ -145,7 +145,7 @@ In the meantime the valiant Lord Vishnu in the form of an enchantress accompanie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो भगवता तस्य शिरश्छिन्नमलंकृतम्।  
+ततो भगवता तस्य शिरश्छिन्नम् अलं-कृतम्।  
 चक्रायुधेन चक्रेण पिबतोऽमृतमोजसा ॥ ६ ॥
 </details>
 
@@ -170,7 +170,7 @@ In the meantime the valiant Lord Vishnu in the form of an enchantress accompanie
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तच्छैलशृङ्गप्रतिमं दानवस्य शिरो महत्।  
+तच्छैलशृङ्ग-प्रतिमं दानवस्य शिरो महत्।  
 चक्रच्छिन्नं खमुत्पत्य ननादातिभयंकरम् ॥ ७ ॥
 </details>
 
@@ -216,7 +216,7 @@ And Narayana instantly cut off with his discus the well-adorned head of the Dana
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो वैरविनिर्बन्धः कृतो राहुमुखेन वै।  
-शाश्वतश्चन्द्रसूर्याभ्यां ग्रसत्यद्यापि चैव तौ ॥ ९ ॥
+शाश्वतश्-चन्द्र-सूर्याभ्यां ग्रसत्यद्यापि चैव तौ ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -246,7 +246,7 @@ And from that time there is a long-standing quarrel between Rahu's head and Sury
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विहाय भगवांश्चापि स्त्रीरूपमतुलं हरिः।  
-नानाप्रहरणैर्भीमैर्दानवान् समकम्पयत् ॥ १० ॥
+नाना-प्रहरणैर् भीमैर् दानवान् समकम्पयत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -320,7 +320,7 @@ And thus on the shores of the salt-water sea, commenced the dreadful battle of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽसुराश्चक्रभिन्ना वमन्तो रुधिरं बहु।  
+ततो ऽसुराश् चक्र-भिन्ना वमन्तो रुधिरं बहु।  
 असिशक्तिगदारुग्णा निपेतुर्धरणीतले ॥ १३ ॥  
 छिन्नानि पट्टिशैश्चैव शिरांसि युधि दारुणैः।  
 तप्तकाञ्चनमालीनि निपेतुरनिशं तदा ॥ १४ ॥
@@ -406,7 +406,7 @@ The warriors fighting at a distance from one another brought one another down by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिघैरायसैस्तीक्ष्णैः संनिकर्षे च मुष्टिभिः।  
+परिघैरायसैस् तीक्ष्णैः संनिकर्षे च मुष्टिभिः।  
 निघ्नतां समरेऽन्योन्यं शब्दो दिवमिवास्पृशत् ॥ १७ ॥
 </details>
 
@@ -512,9 +512,9 @@ And Narayana seeing the celestial bow in the hand of Nara, called to mind his ow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽम्बराच्चिन्तितमात्रमागतं  
+ततो ऽम्बराच्-चिन्तित-मात्रम् आगतं  
 महाप्रभं चक्रममित्रतापनम् ।  
-विभावसोस्तुल्यमकुण्ठमण्डलं  
+विभावसोस्तुल्यमकुण्ठ-मण्डलं  
 सुदर्शनं संयति भीमदर्शनम् ॥ २१ ॥
 </details>
 
@@ -546,9 +546,9 @@ And lo! the discus, Sudarsana, destroyer of enemies, like to Agni in effulgence 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदागतं ज्वलितहुताशनप्रभं  
-भयंकरं करिकरबाहुरच्युतः ।  
-मुमोच वै प्रबलवदुग्रवेगवान्  
+तदागतं ज्वलित-हुताशन-प्रभं  
+भयंकरं करि-कर-बाहुर् अच्युतः ।  
+मुमोच वै प्रबलवद् उग्रवेगवान्  
 महाप्रभं परनगरावदारणम् ॥ २२ ॥
 </details>
 
@@ -575,7 +575,7 @@ And when it came, Narayana of fierce energy, possessing arms like the trunk of a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदन्तकज्वलनसमानवर्चसं  
+तद् अन्तक-ज्वलन-समानवर्चसं  
 पुनः पुनर्न्यपतत वेगवत्तदा ।  
 विदारयद् दितिदनुजान् सहस्रशः  
 करेरितं पुरुषवरेण संयुगे ॥ २३ ॥
@@ -629,8 +629,8 @@ And that discus blazing like the fire that consumeth all things at the end of Yu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथासुरा गिरिभिरदीनचेतसो  
-मुहुर्मुहुः सुरगणमार्दयंस्तदा ।  
-महाबला विगलितमेघवर्चसः  
+मुहुर्मुहुः सुर-गणमार्दयंस्तदा ।  
+महाबला विगलित-मेघ-वर्चसः  
 सहस्रशो गगनमभिप्रपद्य ह ॥ २५ ॥
 </details>
 
@@ -664,7 +664,7 @@ Sometimes it blazed like fire and consumed them all; sometimes it struck them do
 
 अथाम्बराद् भयजननाः प्रपेदिरे  
 सपादपा बहुविधमेघरूपिणः ।  
-महाद्रयः परिगलिताग्रसानवः  
+महाद्रयः परिगलिताग्र-सानवः  
 परस्परं द्रुतमभिहत्य सस्वनाः ॥ २६ ॥
 </details>
 
@@ -699,7 +699,7 @@ Sometimes it blazed like fire and consumed them all; sometimes it struck them do
 ततो मही प्रविचलिता सकानना  
 महाद्रिपाताभिहता समन्ततः ।  
 परस्परं भृशमभिगर्जतां मुहू  
-रणाजिरे भृशमभिसम्प्रवर्तिते ॥ २७ ॥
+रणाजिरे भृशम् अभिसम्प्रवर्तिते ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -726,9 +726,9 @@ And when thousands of warriors shouted without intermission in the field of batt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नरस्ततो वरकनकाग्रभूषणै-  
-र्महेषुभिर्गगनपथं समावृणोत् ।  
+र्महेषुभिर् गगन-पथं समावृणोत् ।  
 विदारयन् गिरिशिखराणि पत्रिभिः  
-महाभयेऽसुरगणविग्रहे तदा ॥ २८ ॥
+महाभये ऽसुरगण-विग्रहे तदा ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -769,7 +769,7 @@ Then the divine Nara appeared at the scene of the dreadful conflict between the 
 
 ततो महीं लवणजलं च सागरं  
 महासुराः प्रविविशुरर्दिताः सुरैः ।  
-वियद्‌गतं ज्वलितहुताशनप्रभं  
+वियद्‌गतं ज्वलित-हुताशन-प्रभं  
 सुदर्शनं परिकुपितं निशम्य ते ॥ २९ ॥
 </details>
 

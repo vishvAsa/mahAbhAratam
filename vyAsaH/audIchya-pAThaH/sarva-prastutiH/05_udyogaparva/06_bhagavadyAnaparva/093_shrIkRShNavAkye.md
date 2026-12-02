@@ -475,7 +475,7 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उभयोः साधयन्नर्थमहमागत इत्युत ।  
+उभयोः साधयन्नर्थम् अहम् आगत इत्युत ।  
 तत्र यत्नमहं कृत्वा गच्छेयं नृष्ववाच्यताम् ॥ १७ ॥
 </details>
 
@@ -545,7 +545,7 @@ If without sacrificing the interests of the Pandavas I can bring about peace amo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि वाचं भाषमाणस्य काव्यां  
-धर्मासमामर्थवतीमहिंस्राम् ।  
+धर्मासमामर्थ-वतीम-हिंस्राम् ।  
 अवेक्षेरन् धार्तराष्ट्राः शमार्थं  
 मां च प्राप्तं कुरवः पूजयेयुः ॥ २० ॥
 </details>

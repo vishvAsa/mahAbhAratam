@@ -54,7 +54,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मुहूर्तमिव ध्यात्वा विनिःश्वस्य मुहुर्मुहुः।  
-संजयं संशितात्मानमपृच्छद् भरतर्षभ ॥ २ ॥
+संजयं संशितात्मानम् अपृच्छद् भरतर्षभ ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -82,7 +82,7 @@ And, soon, O bull of Bharata's race, the king asked Sanjaya of soul worthy of pr
 अन्योन्यमभिनिघ्नन्ति शस्त्रैरुच्चावचैरिह ॥ ३ ॥  
 पार्थिवाः पृथिवीहेतोः समभित्यज्य जीवितम्।  
 न वा शाम्यन्ति निघ्नन्तो वर्धयन्ति यमक्षयम् ॥ ४ ॥  
-भौममैश्वर्यमिच्छन्तो न मृष्यन्ते परस्परम्।  
+भौमम् ऐश्वर्यम् इच्छन्तो न मृष्यन्ते परस्परम्।  
 मन्ये बहुगुणा भूमिस्तन्ममाचक्ष्व संजय ॥ ५ ॥
 </details>
 
@@ -165,7 +165,7 @@ Incapable of being restrained, they are, indeed, smiting one another for increas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिव्यबुद्धिप्रदीपेन युक्तस्त्वं ज्ञानचक्षुषा ।  
-प्रभावात् तस्य विप्रर्षेर्व्यासस्यामिततेजसः ॥ ८ ॥
+प्रभावात् तस्य विप्रर्षेर् व्यासस्यामित-तेजसः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -195,7 +195,7 @@ Incapable of being restrained, they are, indeed, smiting one another for increas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथाप्रज्ञं महाप्राज्ञ भौमान् वक्ष्यामि ते गुणान्।  
-शास्त्रचक्षुरवेक्षस्व नमस्ते भरतर्षभ ॥ ९ ॥
+शास्त्रचक्षुर् अवेक्षस्व नमस्ते भरतर्षभ ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -225,7 +225,7 @@ _संजयने कहा—_ महाप्राज्ञ! मैं अ�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्विविधानीह भूतानि चराणि स्थावराणि च।  
-त्रसानां त्रिविधा योनिरण्डस्वेदजरायुजाः ॥ १० ॥
+त्रसानां त्रिविधा योनिरण्ड-स्वेद-जरा-युजाः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -299,8 +299,8 @@ Creatures in this world are of two kinds, mobile and immobile. Mobile creatures 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ग्राम्याणां पुरुषाः श्रेष्ठाः सिंहाश्चारण्यवासिनाम्।  
-सर्वेषामेव भूतानामन्योन्येनोपजीवनम् ॥ १३ ॥
+ग्राम्याणां पुरुषाः श्रेष्ठाः सिंहाश् चारण्य-वासिनाम्।  
+सर्वेषामेव भूतानाम् अन्योन्येनोपजीवनम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -325,7 +325,7 @@ Creatures in this world are of two kinds, mobile and immobile. Mobile creatures 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उद्भिज्जाः स्थावराः प्रोक्तास्तेषां पञ्चैव जातयः।  
-वृक्षगुल्मलतावल्ल्यस्त्वक्सारास्तृणजातयः ॥ १४ ॥
+वृक्ष-गुल्मलतावल्ल्यस् त्वक्-सारास् तृण-जातयः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -350,7 +350,7 @@ Creatures in this world are of two kinds, mobile and immobile. Mobile creatures 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां विंशतिरेकोना महाभूतेषु पञ्चसु।  
-चतुर्विंशतिरुद्दिष्टा गायत्री लोकसम्मता ॥ १५ ॥
+चतुर्-विंशतिरुद्दिष्टा गायत्री लोकसम्मता ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -440,7 +440,7 @@ Of mobile and immobile creatures, there are thus one less twenty; and as regards
 
 गौरजाविमनुष्याश्च अश्वाश्वतरगर्दभाः ॥ १८ ॥  
 एते ग्राम्याः समाख्याताः पशवः सप्त साधुभिः।  
-एते वै पशवो राजन् ग्राम्यारण्याश्चतुर्दश ॥ १९ ॥
+एते वै पशवो राजन् ग्राम्यारण्याश् चतुर्-दश ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

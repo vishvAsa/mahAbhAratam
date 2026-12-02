@@ -478,7 +478,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृतराष्ट्रश्च सामात्यः प्रययौ सह पाण्डवैः।  
-सहितो मुनिशार्दूलैर्गन्धर्वैश्च समागतैः ॥ २१ ॥
+सहितो मुनिशार्दूलैर् गन्धर्वैश् च समागतैः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -528,7 +528,7 @@ Arrived at the banks of Ganga, that sea of men took up their abode as pleased th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा च पाण्डवैः सार्धमिष्टे देशे सहानुगः।  
-निवासमकरोद् धीमान् सस्त्रीवृद्धपुरःसरः ॥ २३ ॥
+निवासमकरोद् धीमान् सस् त्री-वृद्ध-पुरःसरः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -572,7 +572,7 @@ The king possessed of great intelligence, with the Pandavas, took up his abode i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ पुण्यं गिरिवरमस्तमभ्यगमद् रविः।  
+अथ पुण्यं गिरि-वरमस्तमभ्यगमद् रविः।  
 ततः कृताभिषेकास्ते नैशं कर्म समाचरन् ॥ २५ ॥
 </details>
 

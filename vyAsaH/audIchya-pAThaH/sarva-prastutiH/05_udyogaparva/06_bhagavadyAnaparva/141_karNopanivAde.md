@@ -397,7 +397,7 @@ In consequence also of my connection with Duryodhana of Dhritarashtra's race, I 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्माद् रणे द्वैरथे मां प्रत्युद्यातारमच्युत।  
+तस्माद् रणे द्वैरथे मां प्रत्युद्यातारम् अच्युत।  
 वृतवान् परमं कृष्ण प्रतीपं सव्यसाचिनः ॥ १६ ॥
 </details>
 
@@ -575,7 +575,7 @@ If king Yudhishthira, of virtuous soul and well-controlled senses, cometh to kno
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राप्य चापि महद् राज्यं तदहं मधुसूदन।  
-स्फीतं दुर्योधनायैव सम्प्रदद्यामरिंदम ॥ २२ ॥
+स्फीतं दुर्योधनायैव सम्प्रदद्याम् अरिंदम ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -930,7 +930,7 @@ The sounds of conchs, tabors, and drums, and the leonine roaring rising high in 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कल्माषदण्डा गोविन्द विमला रथपङ्क्तयः।  
-यूपाः समुपकल्पन्तामस्मिन् यज्ञे जनार्दन ॥ ३७ ॥
+यूपाः समुपकल्पन्ताम् अस्मिन् यज्ञे जनार्दन ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -959,7 +959,7 @@ The two sons of Madri, Nakula and Sahadeva, of great fame and prowess, will be t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णिनालीकनाराचा वत्सदन्तोपबृंहणाः ।  
+कर्णिनालीकनाराचा वत्स-दन्तोपबृंहणाः ।  
 तोमराः सोमकलशाः पवित्राणि धनूंषि च ॥ ३८ ॥
 </details>
 
@@ -1050,7 +1050,7 @@ The disciples of Drona and Kripa, the son of Saradwat, will be the Sadasyas (ass
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इषवोऽत्र परिस्तोमा मुक्ता गाण्डीवधन्वना।  
-महारथप्रयुक्ताश्च द्रोणद्रौणिप्रचोदिताः ॥ ४१ ॥
+महारथप्रयुक्ताश्च द्रोणद्रौणि प्रचोदिताः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

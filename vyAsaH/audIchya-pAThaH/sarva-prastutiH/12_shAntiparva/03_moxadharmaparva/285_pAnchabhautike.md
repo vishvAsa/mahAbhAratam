@@ -440,7 +440,7 @@ O lord of all the lords of the gods, thou art the four orders of living creature
 चक्षुरालोचनायैव संशयं कुरुते मनः।  
 बुद्धिरध्यवसानाय साक्षी क्षेत्रज्ञ उच्यते।  
 तमः सत्त्वं रजश्चेति कालः कर्म च भारत ॥ १७ ॥  
-गुणैर्नेनीयते बुद्धिर्बुद्धिरेवेन्द्रियाणि च ।  
+गुणैर्नेनीयते बुद्धिर् बुद्धिर् एवेन्द्रियाणि च ।  
 मनःषष्ठानि सर्वाणि बुद्ध्यभावे कुतो गुणाः ॥ १८ ॥
 </details>
 
@@ -479,7 +479,7 @@ The hymns contained in the Vedas and the Upanishads adore thee! Thou art the Bra
 
 येन पश्यति तच्चक्षुः शृण्वती श्रोत्रमुच्यते।  
 जिघ्रती भवति घ्राणं रसती रसना रसान् ॥ १९ ॥  
-स्पर्शनं स्पर्शती स्पर्शान्‌ बुद्धिर्विक्रियतेऽसकृत्।  
+स्पर्शनं स्पर्शती स्पर्शान्‌ बुद्धिर् विक्रियते ऽसकृत्।  
 यदा प्रार्थयते किञ्चित् तदा भवति सा मनः ॥ २० ॥
 </details>
 
@@ -608,7 +608,7 @@ Thou art the Chit that dwellest in the human form. Invested with attributes, tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रवर्तमानं तु रजस्तद्भावेनानुवर्तते ।  
+प्रवर्तमानं तु रजस् तद् भावेनानुवर्तते ।  
 प्रहर्षः प्रीतिरानन्दः सुखं संशान्तचित्तता ॥ २५ ॥  
 कथंचिदुपपद्यन्ते पुरुषे सात्त्विका गुणाः।
 </details>
@@ -643,7 +643,7 @@ Thou art the breaths called Prana, Apana, Samana, Udana, and Vyana. Thou art the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिदाहस्तथा शोकः संतापोऽपूर्तिरक्षमा ॥ २६ ॥  
+परिदाहस्तथा शोकः संतापो ऽपूर्तिर् अक्षमा ॥ २६ ॥  
 लिङ्गानि रजसस्तानि दृश्यन्ते हेत्वहेतुभिः।
 </details>
 
@@ -736,7 +736,7 @@ Thou art the artisan; thou art the foremost of artists; and it is thou from whom
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ यद् दुःखसंयुक्तमप्रीतिकरमात्मनः ।  
+अथ यद् दुःख-संयुक्तमप्रीतिकरम् आत्मनः ।  
 प्रवृत्तं रज इत्येव तदसंरभ्य चिन्तयेत् ॥ ३० ॥
 </details>
 
@@ -762,7 +762,7 @@ Thou art Pranava; thou art the firmament bespangled with myriads of stars. Thou 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ यन्मोहसंयुक्तं काये मनसि वा भवेत्।  
-अप्रतर्क्यमविज्ञेयं तमस्तदुपधारयेत् ॥ ३१ ॥
+अप्रतर्क्यम् अविज्ञेयं तमस्तदुपधारयेत् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -813,7 +813,7 @@ Thou art Earth, thou art Firmament, and thou art Heaven.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्त्वक्षेत्रज्ञयोरेतदन्तरं विद्धि सूक्ष्मयोः ।  
+सत्त्व–क्षेत्रज्ञयोर् एतद् अन्तरं विद्धि सूक्ष्मयोः ।  
 सृजतेऽत्र गुणानेक एको न सृजते गुणान् ॥ ३३ ॥
 </details>
 
@@ -926,7 +926,7 @@ O, protect one! I deserve thy protection. I bow to thee, O sinless one! Thou, O 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सृजते हि गुणान् सत्त्वं क्षेत्रज्ञः परिपश्यति।  
-सम्प्रयोगस्तयोरेष सत्त्वक्षेत्रज्ञयोर्ध्रुवः ॥ ३७ ॥
+सम्प्रयोगस्तयोरेष सत्त्व–क्षेत्र-ज्ञयोर् ध्रुवः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -955,7 +955,7 @@ Since thou, O Rudra, art the Creator of all creatures, since, O Hara, thou art t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियैस्तु प्रदीपार्थं क्रियते बुद्धिरन्तरा।  
-निश्चक्षुर्भिरजानद्भिरिन्द्रियाणि प्रदीपवत् ॥ ३८ ॥
+निश्चक्षुर्भिरजानद्भिर् इन्द्रियाणि प्रदीपवत् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -986,7 +986,7 @@ Or, perhaps, O god, stupefied by thy subtile illusion I failed to invite thee. B
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं स्वभावमेवैतत् तद् बुद्‌ध्वा विहरेन्नरः।  
-अशोचन्नप्रहृष्यंश्च स वै विगतमत्सरः ॥ ३९ ॥
+अशोचन्न् अप्रहृष्यंश्च स वै विगतमत्सरः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1044,7 +1044,7 @@ My Mind, my Understanding, and my Chitta all dwell in thee, O god!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रध्वस्ता न निवर्तन्ते प्रवृत्तिर्नोपलभ्यते।  
+प्रध्वस्ता न निवर्तन्ते प्रवृत्तिर् नोपलभ्यते।  
 एवमेके व्यवस्यन्ति निवृत्तिरिति चापरे ॥ ४१ ॥
 </details>
 
@@ -1072,7 +1072,7 @@ Thou needst not praise me more. Thou shalt attain to my companionship. Through m
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतीदं हृदयग्रन्थिं बुद्धिचिन्तामयं दृढम्।  
-विमुच्य सुखमासीत विशोकश्छिन्नसंशयः ॥ ४२ ॥
+विमुच्य सुखमासीत विशोकश् छिन्न-संशयः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

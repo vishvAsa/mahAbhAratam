@@ -145,7 +145,7 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मानं च सहामात्यं सपुत्रभ्रातृबान्धवम्।  
+आत्मानं च सहामात्यं सपुत्र-भ्रातृबान्धवम्।  
 अहमित्यनया बुद्ध्या जीविताद् भ्रंशयिष्यसि ॥ ६ ॥
 </details>
 
@@ -244,7 +244,7 @@ After Bhishma had concluded, Drona also said these words unto Duryodhana, who, f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मार्थयुक्तं वचनमाह त्वां तात केशवः।  
-तथा भीष्मः शान्तनवस्तज्जुषस्व नराधिप ॥ १० ॥
+तथा भीष्मः शान्तनवस्तज्-जुषस्व नराधिप ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -454,7 +454,7 @@ Arjuna is even greater than what Jamadagni's son hath described him to be. As re
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन्‌ वाक्यान्तरे वाक्यं क्षत्तापि विदुरोऽब्रवीत्।  
-दुर्योधनमभिप्रेक्ष्य धार्तराष्ट्रममर्षणम् ॥ १८ ॥
+दुर्योधनम् अभिप्रेक्ष्य धार्तराष्ट्रम् अमर्षणम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -611,7 +611,7 @@ After this, king Dhritarashtra, addressing Duryodhana, seated in the midst of hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनेन हि सहायेन कृष्णेनाक्लिष्टकर्मणा।  
+अनेन हि सहायेन कृष्णेनाक्लिष्ट-कर्मणा।  
 इष्टान् सर्वानभिप्रायान् प्राप्स्यामः सर्वराजसु ॥ २४ ॥
 </details>
 
@@ -697,7 +697,7 @@ Through Vasudeva's agency, bind thyself closely with the Pandavas. I think, the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शमं चेद् याचमानं त्वं प्रत्याख्यास्यसि केशवम्।  
-त्वदर्थमभिजल्पन्तं न तवास्त्यपराभवः ॥ २७ ॥
+त्वद्-अर्थम् अभिजल्पन्तं न तवास्त्यपराभवः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

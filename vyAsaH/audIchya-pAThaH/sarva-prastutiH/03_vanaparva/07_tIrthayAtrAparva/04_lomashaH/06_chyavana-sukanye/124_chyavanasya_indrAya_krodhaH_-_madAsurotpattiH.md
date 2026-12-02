@@ -128,7 +128,7 @@ And he saw Chyavana and Sukanya, like two children sprung from celestials, and h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रशस्तेऽहनि यज्ञीये सर्वकामसमृद्धिमत् ।  
-कारयामास शर्यातिर्यज्ञायतनमुत्तमम् ॥ ६ ॥
+कारयामास शर्यातिर्य-ज्ञायतनम् उत्तमम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -167,7 +167,7 @@ And he saw Chyavana and Sukanya, like two children sprung from celestials, and h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अगृह्णाच्च्यवनः सोममश्विनोर्देवयोस्तदा ।  
+अगृह्णाच्च्यवनः सोमम् अश्विनोर् देवयोस् तदा ।  
 तमिन्द्रो वारयामास गृह्णानं स तयोर्ग्रहम् ॥ ८ ॥
 </details>
 
@@ -378,8 +378,8 @@ O lord of the celestials, O demolisher of hostile towns! be it known to thee tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तः स्मयन्निन्द्रमभिवीक्ष्य स भार्गवः।  
-जग्राह विधिवत् सोममश्विभ्यामुत्तमं ग्रहम् ॥ १६ ॥
+एवमुक्तः स्मयन्निन्द्रम् अभिवीक्ष्य स भार्गवः।  
+जग्राह विधिवत् सोमम् अश्विभ्याम् उत्तमं ग्रहम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -517,10 +517,10 @@ Then by the virtue of that saint's ascetic energy, an evil spirit came into bein
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बाहू पर्वतसंकाशावायतावयुतं समौ ।  
+बाहू पर्वत-संकाशावायतावयुतं समौ ।  
 नेत्रे रविशशिप्रख्ये वक्त्रं कालाग्निसंनिभम् ॥ २३ ॥  
 लेलिहञ्जिह्वया वक्त्रं विद्युच्चपललोलया ।  
-व्यात्ताननो घोरदृष्टिर्ग्रसन्निव जगद् बलात् ॥ २४ ॥  
+व्यात्ताननो घोर-दृष्टिर्ग्रसन्निव जगद् बलात् ॥ २४ ॥  
 स भक्षयिष्यन् संक्रुद्धः शतक्रतुमुपाद्रवत्।  
 महता घोररूपेण लोकाञ्छब्देन नादयन् ॥ २५ ॥
 </details>

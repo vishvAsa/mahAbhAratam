@@ -213,7 +213,7 @@ Here is that steed of thine.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा सा तदा देवीमुलूपीं पन्नगात्मजाम्।  
-भर्तारमभिगम्येदमित्युवाच यशस्विनी ॥ ८ ॥
+भर्तारमभिगम्येदमित्य् उवाच यशस्विनी ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -264,7 +264,7 @@ It has been set free by me.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ननु त्वया नाम विभो धर्मराजस्य यज्ञियः।  
-अयमश्वोऽनुसर्तव्यः स शेषे किं महीतले ॥ १० ॥
+अयम् अश्वो ऽनुसर्तव्यः स शेषे किं महीतले ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -801,7 +801,7 @@ Verily, by slaying Arjuna in battle I have accomplished what is agreeable to the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽहमद्य गमिष्यामि गतिं पितृनिषेविताम्।  
-न शक्नोम्यात्मनाऽऽत्मानमहं धारयितुं शुभे ॥ ३२ ॥
+न शक्नोम्यात्मनाऽऽत्मानम् अहं धारयितुं शुभे ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1345,7 +1345,7 @@ When that tiger among men, O puissant one, awoke from the slumber of death with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनाहता दुन्दुभयो विनेदुर्मेघनिःस्वनाः ।  
+अनाहता दुन्दुभयो विनेदुर् मेघ-निःस्वनाः ।  
 साधु साध्विति चाकाशे बभूव सुमहान् स्वनः ॥ ५५ ॥
 </details>
 

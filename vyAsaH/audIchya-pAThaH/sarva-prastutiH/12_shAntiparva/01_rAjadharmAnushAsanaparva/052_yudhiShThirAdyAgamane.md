@@ -134,7 +134,7 @@ Whatever in either world should be done or is done, proceeds from thy intelligen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथयेद् देवलोकं यो देवराजसमीपतः।  
-धर्मकामार्थमोक्षाणां सोऽर्थं ब्रूयात् तवाग्रतः ॥ ५ ॥
+धर्म-कामार्थ-मोक्षाणां सोऽर्थं ब्रूयात् तवाग्रतः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -489,7 +489,7 @@ The understanding shall not fail thee. The mind, O Bhishma, freed from the quali
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद् यच्च धर्मसंयुक्तमर्थयुक्तमथापि च।  
+यद् यच्च धर्म-संयुक्तम् अर्थ-युक्तम् अथापि च।  
 चिन्तयिष्यसि तत्राग्य्रा बुद्धिस्तव भविष्यति ॥ १९ ॥
 </details>
 
@@ -543,7 +543,7 @@ O tiger among kings, obtaining celestial vision, thou wilt, O thou of immeasurab
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इमं च राजशार्दूल भूतग्रामं चतुर्विधम्।  
-चक्षुर्दिव्यं समाश्रित्य द्रक्ष्यस्यमितविक्रम ॥ २० ॥
+चक्षुर्दिव्यं समाश्रित्य द्रक्ष्यस्यमित-विक्रम ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -600,7 +600,7 @@ Endued with the eye of knowledge, thou wilt, O Bhishma, behold, like fishes in a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते व्याससहिताः सर्व एव महर्षयः।  
-ऋग्यजुःसामसहितैर्वचोभिः कृष्णमार्चयन् ॥ २२ ॥
+ऋग्यजुः-साम-सहितैर् वचोभिः कृष्णमार्चयन् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -712,7 +712,7 @@ Celestial instruments of every kind played in the welkin and the tribes of Apsar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो मुहूर्ताद् भगवान् सहस्रांशुर्दिवाकरः।  
+ततो मुहूर्ताद् भगवान् सहस्रांशुर् दिवाकरः।  
 दहन् वनमिवैकान्ते प्रतीच्यां प्रत्यदृश्यत ॥ २६ ॥
 </details>
 
@@ -744,7 +744,7 @@ Soon after, like a fire at the extremity of a great forest, the divine Surya of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो महर्षयः सर्वे समुत्थाय जनार्दनम्।  
-भीष्ममामन्त्रयाञ्चक्रू राजानं च युधिष्ठिरम् ॥ २७ ॥
+भीष्मम् आमन्त्रयाञ्चक्रू राजानं च युधिष्ठिरम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -842,9 +842,9 @@ Upon this, Kesava, and the sons of Pandu, and Satyaki, and Sanjaya, and Saradwat
 ततो रथैः काञ्चनचित्रकूबरै-  
 र्महीधराभैः समदैश्च दन्तिभिः ।  
 हयैः सुपर्णैरिव चाशुगामिभिः  
-पदातिभिश्चात्तशरासनादिभिः ॥ ३१ ॥  
+पदातिभिश् चात्त-शरासनादिभिः ॥ ३१ ॥  
 ययौ रथानां पुरतो हि सा चमू-  
-स्तथैव पश्चादतिमात्रसारिणी ।  
+स्तथैव पश्चाद् अतिमात्र-सारिणी ।  
 पुरश्च पश्चाच्च यथा महानदी  
 तमृक्षवन्तं गिरिमेत्य नर्मदा ॥ ३२ ॥
 </details>
@@ -885,7 +885,7 @@ Those heroes then proceeded, accompanied by many other cars decked with golden K
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पुरस्ताद् भगवान् निशाकरः  
-समुत्थितस्तामभिहर्षयंश्चमूम् ।  
+समुत्थितस् तामभिहर्षयंश्चमूम् ।  
 दिवाकरापीतरसा महौषधीः  
 पुनः स्वकेनैव गुणेन योजयन् ॥ ३३ ॥
 </details>
@@ -914,8 +914,8 @@ Those heroes then proceeded, accompanied by many other cars decked with golden K
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पुरं सुरपुरसम्मितद्युति  
-प्रविश्य ते यदुवृषपाण्डवास्तदा ।  
+ततः पुरं सुर-पुर-सम्मितद्युति  
+प्रविश्य ते यदु-वृष–पाण्डवास्तदा ।  
 यथोचितान् भवनवरान् समाविशन्  
 श्रमान्विता मृगपतयो गुहा इव ॥ ३४ ॥
 </details>

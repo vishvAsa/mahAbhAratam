@@ -151,7 +151,7 @@ Dreadful was the battle that took place between car-warriors and car-warriors wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हयारोहान् हयारोहाः प्रासशक्तिपरश्वधैः ।  
+हयारोहान् हयारोहाः प्रास-शक्ति-परश्वधैः ।  
 बिभिदुस्तुमुले युद्धे प्रार्थयन्तो महद् यशः ॥ ६ ॥
 </details>
 
@@ -348,8 +348,8 @@ Afflicted with those keen shafts, the Pandava troops began to fall down on the g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स संनिपातस्तुमुलस्तस्य तेषां च भारत।  
-अभवत् सर्वसैन्यानामभावकरणो महान् ॥ १४ ॥
+स संनिपातस्तुमुलस् तस्य तेषां च भारत।  
+अभवत् सर्व-सैन्यानामभाव-करणो महान् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -655,7 +655,7 @@ _संजयने कहा—_ भरतवंशी नरेश! आपक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षीणतोयानिलार्काभ्यां हतत्विडिव पद्मिनी ॥ २० ॥  
+क्षीण-तोया-निलार्काभ्यां हतत्विडिव पद्मिनी ॥ २० ॥  
 बभूव पाण्डवी सेना तव पुत्रस्य तेजसा।
 </details>
 
@@ -744,7 +744,7 @@ As, again, an assemblage of lotuses becomes shorn of its beauty when the water (
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्वतं पञ्चभिर्विद्ध्वा द्रौपदेयांस्त्रिभिस्त्रिभिः ॥ २४ ॥  
+सात्वतं पञ्चभिर्विद्ध्वा द्रौपदेयांस् त्रिभिस् त्रिभिः ॥ २४ ॥  
 घटोत्कचं च समरे विद्ध्वा सिंह इवानदत्।
 </details>
 
@@ -1091,7 +1091,7 @@ The fierce whizz of arrows also was heard there, O Bharata.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः परिवृता योधाः परिवव्रुर्युधिष्ठिरम् ॥ ३६ ॥  
+ततः परिवृता योधाः परिवव्रुर् युधिष्ठिरम् ॥ ३६ ॥  
 वृत्रहत्यै यथा देवाः परिवव्रुः पुरंदरम्।
 </details>
 
@@ -1118,7 +1118,7 @@ The fierce whizz of arrows also was heard there, O Bharata.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो युधिष्ठिरो राजा तव पुत्रस्य मारिष।  
-शरं च सूर्यरश्म्याभमत्युग्रमनिवारणम् ॥ ३७ ॥  
+शरं च सूर्यरश्म्याभम् अत्य्-उग्रमनिवारणम् ॥ ३७ ॥  
 हा हतोऽसीति राजानमुक्त्वामुञ्चद् युधिष्ठिरः।
 </details>
 
@@ -1184,7 +1184,7 @@ Then Drona quickly showed himself there in that battle.
 
 ततः पाञ्चाल्यसेनानां भृशमासीद् रवो महान् ॥ ३९ ॥  
 हतो राजेति राजेन्द्र मुदितानां समन्ततः।  
-बाणशब्दरवश्चोग्रः शुश्रुवे तत्र मारिष ॥ ४० ॥
+बाणशब्दरवश् चोग्रः शुश्रुवे तत्र मारिष ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

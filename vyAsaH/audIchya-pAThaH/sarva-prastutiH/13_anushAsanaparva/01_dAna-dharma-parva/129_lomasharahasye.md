@@ -333,7 +333,7 @@ He who makes gifts of kine, he who makes gifts of land that are productive of et
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वर्गे च पितृलोके च पितृदेवाभिपूजितम्।  
-एवमेतन्मयोद्दिष्टमृषिदृष्टं पुरातनम् ॥ १५ ॥
+एवम् एतन्मयोद्दिष्टम् ऋषि-दृष्टं पुरातनम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

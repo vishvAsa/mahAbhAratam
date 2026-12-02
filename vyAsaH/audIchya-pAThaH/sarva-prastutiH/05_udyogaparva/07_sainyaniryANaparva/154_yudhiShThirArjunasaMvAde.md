@@ -296,7 +296,7 @@ Neither Bhishma nor Drona said anything on that subject.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शकुनिः सौबलश्चैव कर्णदुःशासनावपि ।  
-त्वय्ययुक्तान्यभाषन्त मूढा मूढममर्षणम् ॥ १२ ॥
+त्वय्य-युक्तान्यभाषन्त मूढा मूढममर्षणम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिरस्त्वभिप्रायमभिलक्ष्य महीक्षिताम् ।  
+युधिष्ठिरस्त्व् अभिप्रायम् अभिलक्ष्य महीक्षिताम् ।  
 योगमाज्ञापयामास भीमार्जुनयमैः सह ॥ १७ ॥
 </details>
 
@@ -536,7 +536,7 @@ And the word of command having been passed, a great uproar rose amongst the Pand
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् यत्नः कृतोऽस्माभिः स नो हीनः प्रयत्नतः।  
-अकृते तु प्रयत्नेऽस्मानुपावृत्तः कलिर्महान् ॥ २१ ॥
+अकृते तु प्रयत्ने ऽस्मानुपावृत्तः कलिर्महान् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

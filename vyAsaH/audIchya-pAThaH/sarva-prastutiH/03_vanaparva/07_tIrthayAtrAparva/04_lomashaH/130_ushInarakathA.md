@@ -92,7 +92,7 @@ A blessing was pronounced on this spot by Daksha, when he was engaged in sacrifi
 द्वारं निषादराष्ट्रस्य येषां दोषात् सरस्वती।  
 प्रविष्टा पृथिवीं वीर मा निषादा हि मां विदुः॥४॥  
 एष वै चमसोद्भेदो यत्र दृश्या सरस्वती।  
-यत्रैनामभ्यवर्तन्त सर्वाः पुण्याः समुद्रगाः ॥ ५ ॥
+यत्रैनाम् अभ्य-वर्तन्त सर्वाः पुण्याः समुद्रगाः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -118,7 +118,7 @@ Here is the gate of the kingdom of the Nishadas and it is from hatred for them t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् सिन्धोर्महत् तीर्थं यत्रागस्त्यमरिंदम।  
+एतत् सिन्धोर्महत् तीर्थं यत्रागस्त्यम् अरिंदम।  
 लोपामुद्रा समागम्य भर्तारमवृणीत वै ॥ ६ ॥
 </details>
 
@@ -200,7 +200,7 @@ Yonder is visible the region of Vishnupada. And here is the delightful and sacre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काश्मीरमण्डलं चैतत् सर्वपुण्यमरिंदम ।  
-महर्षिभिश्चाध्युषितं पश्येदं भ्रातृभिः सह ॥ १० ॥  
+महर्षिभिश् चाध्युषितं पश्येदं भ्रातृभिः सह ॥ १० ॥  
 यत्रोत्तराणां सर्वेषामृषीणां नाहुषस्य च।  
 अग्नेश्चैवात्र संवादः काश्यपस्य च भारत ॥ ११ ॥
 </details>
@@ -434,7 +434,7 @@ I think, O prince, that thou hast heard something about that man of meditations,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वितस्तां पश्य राजेन्द्र सर्वपापप्रमोचनीम्।  
-महर्षिभिश्चाध्युषितां शीततोयां सुनिर्मलाम् ॥ २० ॥
+महर्षिभिश् चाध्युषितां शीततोयां सुनिर्मलाम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

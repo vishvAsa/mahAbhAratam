@@ -114,7 +114,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किं श्रेयः सर्वभूतानामस्मिंल्लोके परत्र च।  
+किं श्रेयः सर्व-भूतानाम् अस्मिंल्लोके परत्र च।  
 यद् भवेत् प्रतिपत्तव्यं तद् भवान् प्रब्रवीतु मे ॥ ४ ॥
 </details>
 
@@ -140,7 +140,7 @@ O sinless one, I shall narrate these matters to thee as I have heard and underst
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः स तपसा युक्तः सर्वधर्मविधानवित्।  
-नृपायानुग्रहमना मुनिर्वाक्यमथाब्रवीत् ॥ ५ ॥
+नृपायानुग्रहमना मुनिर् वाक्य–मथाब्रवीत् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -263,7 +263,7 @@ Indeed, having taken up that foremost of weapons, the great god began to say, 'W
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुकृतासुकृतं कर्म निषेव्य विविधैः क्रमैः।  
-दशार्धप्रविभक्तानां भूतानां बहुधा गतिः ॥ १० ॥
+दशार्ध-प्रविभक्तानां भूतानां बहुधा गतिः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -496,7 +496,7 @@ The puissant and high-souled Usanas of Bhrigu's race, entering the stomach of Ma
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दमः क्षमा धृतिस्तेजः संतोषः सत्यवादिता।  
-ह्रीरहिंसाऽव्यसनिता दाक्ष्यं चेति सुखावहाः ॥ २० ॥
+ह्रीरहिंसाऽव्यसन् इता दाक्ष्यं चेति सुखावहाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

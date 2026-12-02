@@ -25,7 +25,7 @@ title_full = "265 कोटिकास्यका द्रौपदीसे 
 
 का त्वं कदम्बस्य विनाम्य शाखा-  
 मेकाऽऽश्रमे तिष्ठसि शोभमाना ।  
-देदीप्यमानाग्निशिखेव नक्तं  
+देदीप्यमानाग्नि-शिखेव नक्तं  
 व्याधूयमाना पवनेन सुभ्रूः ॥ १ ॥
 </details>
 
@@ -236,7 +236,7 @@ As for us, I am king Suratha's son whom people know by the name of Kotika, and t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्मात् परस्त्वेष महाधनुष्मान्  
-पुत्रः कुलिन्दाधिपतेर्वरिष्ठः ॥ ७ ॥  
+पुत्रः कुलिन्दाधिपतेर् वरिष्ठः ॥ ७ ॥  
 निरीक्षते त्वां विपुलायताक्षः  
 सुपुष्पितः पर्वतवासनित्यः ।
 </details>
@@ -368,7 +368,7 @@ And if, O excellent lady, thou hast ever heard the name of Jayadratha, the king 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यापरे भ्रातरोऽदीनसत्त्वा  
-बलाहकानीकविदारणाद्याः ॥ १२ ॥
+बलाहकानीक-विदारणाद्याः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

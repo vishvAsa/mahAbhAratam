@@ -285,7 +285,7 @@ And Somaka got up together with his ministers and hastened towards the female ap
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वरमाणः स चोत्थाय सोमकः सह मन्त्रिभिः।  
-प्रविश्यान्तःपुरं पुत्रमाश्वासयदरिंदमः ॥ १० ॥
+प्रविश्यान्तःपुरं पुत्रम् आश्वासयद् अरिंदमः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -304,7 +304,7 @@ And Somaka got up together with his ministers and hastened towards the female ap
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सान्त्वयित्वा तु तं पुत्रं निष्क्रम्यान्तःपुरान्नृपः।  
+सान्त्वयित्वा तु तं पुत्रं निष्क्रम्यान्तः-पुरान्नृपः।  
 ऋत्विजा सहितो राजन् सहामात्य उपाविशत् ॥ ११ ॥
 </details>
 
@@ -334,7 +334,7 @@ And Somaka got up together with his ministers and hastened towards the female ap
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धिगस्त्विहैकपुत्रत्वमपुत्रत्वं वरं भवेत् ।  
+धिगस्त्विहैकपुत्रत्वम् अपुत्रत्वं वरं भवेत् ।  
 नित्यातुरत्वाद् भूतानां शोक एवैकपुत्रता ॥ १२ ॥
 </details>
 
@@ -526,7 +526,7 @@ _पुरोहितने कहा—_ राजन्! मैं एक य
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वपायां हूयमानायां धूममाघ्राय मातरः।  
-ततस्ताः सुमहावीर्याञ्जनयिष्यन्ति ते सुतान् ॥ २० ॥
+ततस्ताः सुमहा-वीर्याञ्जनयिष्यन्ति ते सुतान् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

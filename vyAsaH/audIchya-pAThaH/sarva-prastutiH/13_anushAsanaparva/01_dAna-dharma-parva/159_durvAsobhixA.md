@@ -194,7 +194,7 @@ When these words were addressed to me by Pradyumna, I answered him as follows, D
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणप्रमुखं सौम्यं न मेऽत्रास्ति विचारणा ॥ ८ ॥  
-ब्राह्मणप्रतिपूजायामायुः कीर्तिर्यशो बलम् ।  
+ब्राह्मण-प्रतिपूजायाम् आयुः कीर्तिर्यशो बलम् ।  
 लोका लोकेश्वराश्चैव सर्वे ब्राह्मणपूजकाः ॥ ९ ॥
 </details>
 
@@ -260,7 +260,7 @@ I have no doubt in this! From the worship of the Brahmanas flow mighty achieveme
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्कथं वै नाद्रियेयमीश्वरोऽस्मीति पुत्रक।  
+तत्कथं वै नाद्रियेयमीश्वरो ऽस्मीति पुत्रक।  
 मा ते मन्युर्महाबाहो भवत्वत्र द्विजान् प्रति ॥ ११ ॥
 </details>
 
@@ -306,7 +306,7 @@ I have no doubt in this! From the worship of the Brahmanas flow mighty achieveme
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्यानपि सृजेयुश्च लोकाल्ँलोकेश्वरांस्तथा ।  
+अन्यानपि सृजेयुश्च लोकाल्ँलोकेश्वरांस् तथा ।  
 कथं तेषु न वर्तेरन् सम्यग् ज्ञानात् सुतेजसः ॥ १३ ॥
 </details>
 
@@ -546,7 +546,7 @@ One day, entering the quarters assigned to him he burnt all the beds and coverle
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदैव तु मया तस्य चित्तज्ञेन गृहे जनः।  
-सर्वाण्यन्नानि पानानि भक्ष्याश्चोच्चावचास्तथा ॥ २३ ॥  
+सर्वाण्यन्नानि पानानि भक्ष्याश्चोच्चावचास् तथा ॥ २३ ॥  
 भवन्तु सत्कृतानीह पूर्वमेव प्रचोदितः।  
 ततोऽहं ज्वलमानं वै पायसं प्रत्यवेदयम् ॥ २४ ॥
 </details>
@@ -606,7 +606,7 @@ Indeed, many excellent viands had been kept ready.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविमृश्यैव च ततः कृतवानस्मि तत् तथा।  
-तेनोच्छिष्टेन गात्राणि शिरश्चैवाभ्यमृक्षयम् ॥ २६ ॥
+तेनोच्छिष्टेन गात्राणि शिरश्चैवाभ्य-मृक्षयम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -749,7 +749,7 @@ At last, filled with a towering passion, the Brahmana leapt down from the car, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आशीविषविषं तीक्ष्णं ततस्तीक्ष्णतरो द्विजः।  
-ब्रह्माशीविषदग्धस्य नास्ति कश्चिच्चिकित्सकः ॥ ३३ ॥
+ब्रह्माशी-विषदग्धस्य नास्ति कश्चिच्चिकित्सकः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -769,7 +769,7 @@ At last, filled with a towering passion, the Brahmana leapt down from the car, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् व्रजति दुर्धर्षे प्रास्खलद् रुक्मिणी पथि।  
-तन्नामर्षयत श्रीमांस्ततस्तूर्णमचोदयत् ॥ ३४ ॥
+तन्नामर्षयत श्रीमांस्ततस् तूर्णम् अचोदयत् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1115,7 +1115,7 @@ Indeed, the Rishi Durvasa, blazing like a fire, said, 'O Kesava, let thy underst
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा स तदा पुत्र तत्रैवान्तरधीयत।  
-तस्मिन्नन्तर्हिते चाहमुपांशुव्रतमाचरम् ॥ ५० ॥  
+तस्मिन्नन्तर्हिते चाहमुपांशु-व्रतम् आचरम् ॥ ५० ॥  
 यत्किंचिद् ब्राह्मणो ब्रूयात्‌ सर्वं कुर्यामिति प्रभो।
 </details>
 
@@ -1236,7 +1236,7 @@ Having adopted this vow, O son, along with thy mother, both of us, with hearts f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्यहं रौक्मिणेयस्य पृच्छतो भरतर्षभ ॥ ५४ ॥  
-माहात्म्यं द्विजमुख्यस्य सर्वमाख्यातवांस्तदा ।
+माहात्म्यं द्विजमुख्यस्य सर्वम् आख्यातवांस् तदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -146,7 +146,7 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वभूतपरित्राणं क्षत्रधर्म इहोच्यते ।  
-वैश्यानां यज्ञसंवृत्तिरातिथेयसमन्विता ॥ ६ ॥
+वैश्यानां यज्ञ-संवृत्तिर् आतिथेय-समन्विता ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -165,7 +165,7 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विप्रक्षत्रियवैश्यानां शुश्रूषा शूद्रकर्म तत्।  
+विप्रक्षत्रिय-वैश्यानां शुश्रूषा शूद्रकर्म तत्।  
 गृहस्थधर्मो नागेन्द्र सर्वभूतहितैषिता ॥ ७ ॥
 </details>
 
@@ -191,7 +191,7 @@ It is said that the duties of a Kshatriya embrace the protection of all creature
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नियताहारता नित्यं व्रतचर्या यथाक्रमम्।  
-धर्मो हि धर्मसम्बन्धादिन्द्रियाणां विशेषतः ॥ ८ ॥
+धर्मो हि धर्म-सम्बन्धाद् इन्द्रियाणां विशेषतः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -211,7 +211,7 @@ It is said that the duties of a Kshatriya embrace the protection of all creature
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं कस्य कुतो वापि कः को मे ह भवेदिति।  
-प्रयोजनमतिर्नित्यमेवं मोक्षाश्रमे वसेत् ॥ ९ ॥
+प्रयोजनमतिर् नित्यम् एवं मोक्षाश्रमे वसेत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -286,7 +286,7 @@ Chastity and obedience to the husband constitute the highest duty of the wife. T
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवतानां महाभाग धर्मचर्या न हीयते।  
-अतिथीनां च सत्कारे नित्ययुक्तास्म्यतन्द्रिता ॥ १२ ॥
+अतिथीनां च सत्कारे नित्य-युक्तास्म्य-तन्द्रिता ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -311,7 +311,7 @@ Chastity and obedience to the husband constitute the highest duty of the wife. T
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सप्ताष्टदिवसास्त्वद्य विप्रस्येहागतस्य वै ।  
+सप्ताष्ट-दिवसास्त्वद्य विप्रस्येहागतस्य वै ।  
 तच्च कार्यं न मे ख्याति दर्शनं तव काङ्क्षति॥१३॥
 </details>
 

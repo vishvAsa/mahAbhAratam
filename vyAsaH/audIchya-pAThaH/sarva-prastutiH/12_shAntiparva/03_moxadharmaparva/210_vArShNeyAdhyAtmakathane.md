@@ -55,7 +55,7 @@ _युधिष्ठिरने कहा—_ वक्ताओंमें 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 संवादं मोक्षसंयुक्तं शिष्यस्य गुरुणा सह ॥ २ ॥
 </details>
 
@@ -80,7 +80,7 @@ _भीष्मजी बोले—_ राजन्! इस विषयम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कश्चिद् ब्राह्मणमासीनमाचार्यमृषिसत्तमम् ।  
+कश्चिद् ब्राह्मणमासीनमाचार्यम् ऋषि-सत्तमम् ।  
 तेजोराशिं महात्मानं सत्यसंधं जितेन्द्रियम् ॥ ३ ॥  
 शिष्यः परममेधावी श्रेयोऽर्थी सुसमाहितः।  
 चरणावुपसंगृह्य स्थितः प्राञ्जलिरब्रवीत् ॥ ४ ॥
@@ -192,7 +192,7 @@ Why also, O best of regenerate ones, when the material cause in all beings is th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु शिष्य महाप्राज्ञ ब्रह्मगुह्यमिदं परम्।  
-अध्यात्मं सर्वविद्यानामागमानां च यद्वसु ॥ ८ ॥
+अध्यात्मं सर्व-विद्यानाम् आगमानां च यद्वसु ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -242,7 +242,7 @@ Vasudeva is the Supreme (cause) of the universe.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरुषं सनातनं विष्णुं यं तं वेदविदो विदुः।  
-स्वर्गप्रलयकर्तारमव्यक्तं ब्रह्म शाश्वतम् ॥ १० ॥
+स्वर्ग-प्रलय-कर्तारम् अव्यक्तं ब्रह्म शाश्वतम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -296,7 +296,7 @@ Persons conversant with the Vedas know Him as All-pervading, Eternal, Omnipresen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्हस्त्वमसि कल्याणं वार्ष्णेयं शृणु यत्परम्।  
-कालचक्रमनाद्यन्तं भावाभावस्वलक्षणम् ॥ १३ ॥  
+काल-चक्रमनाद्य्-अन्तं भावाभावस्वलक्षणम् ॥ १३ ॥  
 त्रैलोक्यं सर्वभूतेशे चक्रवत्परिवर्तते ।
 </details>
 
@@ -328,7 +328,7 @@ The universe revolves like a wheel depending upon that Lord of all beings.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्तदक्षरमव्यक्तममृतं ब्रह्म शाश्वतम् ।  
+यत् तद् अक्षरम् अव्यक्तम् अमृतं ब्रह्म शाश्वतम् ।  
 वदन्ति पुरुषव्याघ्र केशवं पुरुषर्षभम् ॥ १४ ॥
 </details>
 
@@ -518,7 +518,7 @@ In consequence of the grace of the Self-born, the great Rishis, through their pe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गान्धर्वं नारदो वेद भरद्वाजो धनुर्ग्रहम्।  
-देवर्षिचरितं गार्ग्यः कृष्णात्रेयश्चिकित्सितम् ॥ २१ ॥
+देवर्षिचरितं गार्ग्यः कृष्णात्रेयश् चिकित्सितम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -544,8 +544,8 @@ that of arms by Bharadwaja; the history of the celestial Rishis by Gargya: that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न्यायतन्त्राण्यनेकानि तैस्तैरुक्तानि वादिभिः ।  
-हेत्वागमसदाचारैर्यदुक्तं तदुपास्यताम् ॥ २२ ॥
+न्याय-तन्त्राण्य् अनेकानि तैस्तैरुक्तानि वादिभिः ।  
+हेत्व्-आगम-सदाचारैर् यद् उक्तं तदुपास्यताम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -594,7 +594,7 @@ Only the divine creator of all things, viz., the puissant Narayana, had knowledg
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारायणादृषिगणास्तथा मुख्याः सुरासुराः ।  
+नारायणादृषि-गणास् तथा मुख्याः सुरासुराः ।  
 राजर्षयः पुराणाश्च परमं दुःखभेषजम् ॥ २४ ॥
 </details>
 
@@ -792,7 +792,7 @@ From those Eight have originated the five organs of knowledge, the five organs o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रसज्ञाने तु जिह्वेयं व्याहृते वाक् तथोच्यते।  
-इन्द्रियैर्विविधैर्युक्तं सर्वं व्यक्तं मनस्तथा ॥ ३२ ॥
+इन्द्रियैर् विविधैर् युक्तं सर्वं व्यक्तं मनस्तथा ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -817,7 +817,7 @@ The ear, the skin, the two eyes, the tongue, and the nose are the five organs of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विद्यात् तु षोडशैतानि दैवतानि विभागशः।  
-देहेषु ज्ञानकर्तारमुपासीनमुपासते ॥ ३३ ॥
+देहेषु ज्ञान-कर्तारम् उपासीनम् उपासते ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -837,7 +837,7 @@ The ear, the skin, the two eyes, the tongue, and the nose are the five organs of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्वत् सोमगुणा जिह्वा गन्धस्तु पृथिवीगुणः।  
-श्रोत्रं नभोगुणं चैव चक्षुरग्नेर्गुणस्तथा।  
+श्रोत्रं नभोगुणं चैव चक्षुरग्नेर् गुणस् तथा।  
 स्पर्शं वायुगुणं विद्यात् सर्वभूतेषु सर्वदा ॥ ३४ ॥
 </details>
 
@@ -871,7 +871,7 @@ The two feet, the lower duct, the organ of generation, the two arms, and speech,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनः सत्त्वगुणं प्राहुः सत्त्वमव्यक्तजं तथा।  
-सर्वभूतात्मभूतस्थं तस्माद् बुद्ध्येत बुद्धिमान् ॥ ३५ ॥
+सर्व-भूतात्म-भूतस्थं तस्माद् बुद्ध्येत बुद्धिमान् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1069,7 +1069,7 @@ After the same manner, the Soul dwells within the body, but it can never be seen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वप्नयोगे यथैवात्मा पञ्चेन्द्रियसमायुतः ।  
+स्वप्नयोगे यथैवात्मा पञ्चेन्द्रिय-समायुतः ।  
 देहमुत्सृज्य वै याति तथैवात्मोपलभ्यते ॥ ४४ ॥
 </details>
 

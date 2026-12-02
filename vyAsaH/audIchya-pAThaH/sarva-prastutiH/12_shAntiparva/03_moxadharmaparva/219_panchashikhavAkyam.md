@@ -169,7 +169,7 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 उच्छेदनिष्ठा नेहास्ति भावनिष्ठा न विद्यते।  
 अयं ह्यपि समाहारः शरीरेन्द्रियचेतसाम्।  
-वर्तते पृथगन्योन्यमप्यपाश्रित्य कर्मसु ॥ ६ ॥
+वर्तते पृथग् अन्योन्यम् अप्यपाश्रित्य कर्मसु ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -251,7 +251,7 @@ Intelligence, stomachic heat, and the vital breaths, called Prana, etc., that ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानमूष्मा च वायुश्च त्रिविधः कार्यसंग्रहः।  
-इन्द्रियाणीन्द्रियार्थाश्च स्वभावश्चेतना मनः ।  
+इन्द्रियाणीन्द्रियार्थाश् च स्वभावश्चेतना मनः ।  
 प्राणापानौ विकारश्च धातवश्चात्र निःसृताः ॥ ९ ॥
 </details>
 
@@ -310,7 +310,7 @@ Hearing, touch, taste, vision, and scent,--these are the five senses.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र विज्ञानसंयुक्ता त्रिविधा चेतना ध्रुवा।  
-सुखदुःखेति यामाहुरदुःखामसुखेति च ॥ ११ ॥
+सुखदुःखेति याम् आहुर् अदुःखाम् असुखेति च ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -354,7 +354,7 @@ They have derived their attributes from the mind which, indeed, is their cause. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषु कर्मविसर्गश्च सर्वतत्त्वार्थनिश्चयः ।  
+तेषु कर्मविसर्गश्च सर्व-तत्त्वार्थ-निश्चयः ।  
 तमाहुः परमं शुक्रं बुद्धिरित्यव्ययं महत् ॥ १३ ॥
 </details>
 
@@ -379,8 +379,8 @@ Sound, touch, form, taste, scent, and the objects to which they inhere,--these t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इमं गुणसमाहारमात्मभावेन पश्यतः ।  
-असम्यग्दर्शनैर्दुःखमनन्तं नोपशाम्यति ॥ १४ ॥
+इमं गुण-समाहारमात्मभावेन पश्यतः ।  
+असम्यग्-दर्शनैर् दुःखम् अनन्तं नोपशाम्यति ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ The learned say that ascertainment (of truth) is the highest object of existence
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र सम्यग्वधो नाम त्यागशास्त्रमनुत्तमम्।  
+अत्र सम्यग्वधो नाम त्याग-शास्त्रम् अनुत्तमम्।  
 शृणु यत् तव मोक्षाय भाष्यमाणं भविष्यति ॥ १६ ॥
 </details>
 
@@ -525,7 +525,7 @@ Those persons, on the other hand, who regard all worldly objects as not-Soul, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चज्ञानेन्द्रियाण्युक्त्वा मनःषष्ठानि चेतसि ।  
+पञ्च-ज्ञानेन्द्रियाण्युक्त्वा मनःषष्ठानि चेतसि ।  
 बलषष्ठानि वक्ष्यामि पञ्चकर्मेन्द्रियाणि तु ॥ २० ॥
 </details>
 
@@ -782,7 +782,7 @@ In the act of hearing, three causes must exist together, viz., two ears, sound, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् त्वसंतोषसंयुक्तमप्रीतिकरमात्मनः ।  
+यत् त्व-संतोष-संयुक्तम् अप्रीति-करम् आत्मनः ।  
 प्रवृत्तं रज इत्येवं ततस्तदपि चिन्तयेत् ॥ ३० ॥
 </details>
 
@@ -808,7 +808,7 @@ The same is the case with the perception of touch; the same with that of form; t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ यन्मोहसंयुक्तं काये मनसि वा भवेत्।  
-अप्रतर्क्यमविज्ञेयं तमस्तदुपधारयेत् ॥ ३१ ॥
+अप्रतर्क्यम् अविज्ञेयं तमस्तदुपधारयेत् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -985,7 +985,7 @@ If it be said that these twelve do not exist together, then the consequence that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद् यदागमसंयुक्तं न कृच्छ्रमनुपश्यति।  
-अथ तत्राप्युपादत्ते तमोऽव्यक्तमिवानृतम् ॥ ३८ ॥
+अथ तत्राप्युपादत्ते तमो ऽव्यक्तमिवानृतम् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1031,7 +1031,7 @@ Over the felicity of Emancipation also, the felicity, viz., which is awakened by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतदाहुः समाहारं क्षेत्रमध्यात्मचिन्तकाः ।  
+एतदाहुः समाहारं क्षेत्र-मध्यात्म-चिन्तकाः ।  
 स्थितो मनसि यो भावः स वै क्षेत्रज्ञ उच्यते॥४०॥
 </details>
 
@@ -1152,7 +1152,7 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृढैर्हि पाशैर्बहुभिर्विमुक्तः  
+दृढैर्हि पाशैर् बहुभिर् विमुक्तः  
 प्रजानिमित्तैरपि दैवतैश्च ।  
 यदा ह्यसौ सुखदुःखे जहाति  
 मुक्तस्तदाग्र्यां गतिमेत्यलिङ्गः ॥ ४५ ॥
@@ -1182,11 +1182,11 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुतिप्रमाणागममङ्गलैश्च  
-शेते जरामृत्युभयादभीतः ।  
+श्रुति-प्रमाणागम-मङ्गलैश् च  
+शेते जरा-मृत्युभयाद् अभीतः ।  
 क्षीणे च पुण्ये विगते च पापे  
 ततो निमित्ते च फले विनष्टे।  
-अलेपमाकाशमलिङ्गमेव-  
+अलेपम् आकाश-मलिङ्गम् एव-  
 मास्थाय पश्यन्ति महत्यसक्ताः ॥ ४६ ॥
 </details>
 
@@ -1310,7 +1310,7 @@ As small rivers falling into larger ones lose their forms and names, and the lar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि च भवति मैथिलेन गीतं  
-नगरमुपाहितमग्निनाभिवीक्ष्य ।  
+नगरम् उपाहितमग्निनाभिवीक्ष्य ।  
 न खलु मम हि दह्यतेऽत्र किंचित्  
 स्वयमिदमाह किल स्म भूमिपालः ॥ ५० ॥  
 इदममृतपदं निशम्य राजा  
@@ -1422,7 +1422,7 @@ One who is conversant with that understanding which is directed towards the acco
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यजन् ददंस्तथा जुह्वन् पालयन् पृथिवीमिमाम्।  
-अध्यात्मविन्महाप्राज्ञस्तन्मयत्वेन निष्ठितः ॥
+अध्यात्मविन्महा-प्राज्ञस् तन्-मयत्वेन निष्ठितः ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1554,7 +1554,7 @@ Like the freed silk-worm again that abandons its cell, jiva also abandons its ho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्त्वा प्रययौ विप्रस्तज्जिज्ञासुर्द्विजोत्तमः ।  
+इत्युक्त्वा प्रययौ विप्रस्तज्-जिज्ञासुर्द्विजोत्तमः ।  
 अदहच्चाग्निना तस्य मिथिलां भगवान् स्वयम्॥
 </details>
 

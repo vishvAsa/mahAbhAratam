@@ -23,8 +23,8 @@ title_full = "200 निन्दित दान, निन्दित जन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुत्वा स राजा राजर्षेरिन्द्रद्युम्नस्य तत् तदा।  
-मार्कण्डेयान्महाभागात् स्वर्गस्य प्रतिपादनम् ॥ १ ॥  
+श्रुत्वा स राजा राजर्षेर् इन्द्रद्युम्नस्य तत् तदा।  
+मार्कण्डेयान् महाभागात् स्वर्गस्य प्रतिपादनम् ॥ १ ॥  
 युधिष्ठिरो महाराज पुनः पप्रच्छ तं मुनिम्।
 </details>
 
@@ -358,7 +358,7 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मणांस्तोषयेद् यस्तु तुष्यन्ते तस्य देवताः।  
-वचनाच्चापि विप्राणां स्वर्गलोकमवाप्नुयात् ॥ १४ ॥
+वचनाच्चापि विप्राणां स्वर्ग-लोकम् अवाप्नुयात् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -382,7 +382,7 @@ Indeed, a man may attain heaven at the command of a Brahmana.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पितृदैवतपूजाभिर्ब्राह्मणाभ्यर्चनेन च ।  
+पितृ-दैवत-पूजाभिर् ब्राह्मणाभ्यर्चनेन च ।  
 अनन्तं पुण्यलोकं तु गन्तासि त्वं न संशयः ॥ १५ ॥
 </details>
 
@@ -402,7 +402,7 @@ Indeed, a man may attain heaven at the command of a Brahmana.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्लेष्मादिभिर्व्याप्ततनुर्म्रियमाणो विचेतनः ।  
+श्लेष्मादिभिर् व्याप्त–तनुर् म्रियमाणो विचेतनः ।  
 ब्राह्मणा एव सम्पूज्याः पुण्यं स्वर्गमभीप्सता ॥ १६ ॥
 </details>
 
@@ -436,7 +436,7 @@ Thou wilt, O king, without doubt ascend to regions of everlasting bliss, in cons
 श्राद्धकाले तु यत्नेन भोक्तव्या ह्यजुगुप्सिताः।  
 दुर्वर्णः कुनखी कुष्ठी मायावी कुण्डगोलकी ॥ १७ ॥  
 वर्जनीयाः प्रयत्नेन काण्डपृष्ठाश्च देहिनः।  
-जुगुप्सितं हि यच्छ्राद्धं दहत्यग्निरिवेन्धनम् ॥ १८ ॥
+जुगुप्सितं हि यच्छ्राद्धं दहत्य् अग्निर् इवेन्धनम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -709,7 +709,7 @@ A person, without doubt, rescueth himself by the gift of a Kapila cow. Therefore
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवंविधेषु दातव्या न समृद्धेषु भारत।  
-को गुणो भरतश्रेष्ठ समृद्धेष्वभिवर्जितम् ॥ २८ ॥
+को गुणो भरतश्रेष्ठ समृद्धेष्व् अभिवर्जितम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1044,7 +1044,7 @@ With him who gives rice, and wealth earned by his labour, unto Brahmana of good 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धान्यं श्रमेणार्जितवित्तसंचितं  
+धान्यं श्रमेणार्जित-वित्त-संचितं  
 विप्रे सुशीले च प्रयच्छते यः।  
 वसुन्धरा तस्य भवेत् सुतुष्टा  
 धारां वसूनां प्रतिमुञ्चतीव ॥ ४१ ॥
@@ -1164,7 +1164,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वगुह्यतमं प्रश्नं पवित्रमृषिसंस्तुतम् ।  
+सर्वगुह्यतमं प्रश्नं पवित्रम् ऋषि-संस्तुतम् ।  
 कथयिष्यामि ते राजन् धर्म्यं धर्मभृतां वर ॥ ४५ ॥
 </details>
 
@@ -1254,7 +1254,7 @@ The way is over space, without water, and very terrible to behold; Nowhere on th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नीयते यमदूतैस्तु यमस्याज्ञाकरैर्बलात् ॥ ४८ ॥  
+नीयते यमदूतैस्तु यमस्याज्ञा-करैर् बलात् ॥ ४८ ॥  
 नराः स्त्रियस्तथैवान्ये पृथिव्यां जीवसंज्ञिताः।
 </details>
 
@@ -1320,7 +1320,7 @@ And they that have given umbrellas proceed along this way with umbrellas warding
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तृप्ताश्चैवान्नदातारो ह्यतृप्ताश्चाप्यनन्नदाः ।  
+तृप्ताश्चैवान्नदातारो ह्य् अतृप्ताश् चाप्य् अनन्नदाः ।  
 वस्त्रिणो वस्त्रदा यान्ति अवस्त्रा यान्त्यवस्त्रदाः ॥ ५१ ॥
 </details>
 
@@ -1340,7 +1340,7 @@ And they that have given umbrellas proceed along this way with umbrellas warding
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हिरण्यदाः सुखं यान्ति पुरुषास्त्वभ्यलंकृताः।  
+हिरण्यदाः सुखं यान्ति पुरुषास्त्वभ्यलं-कृताः।  
 भूमिदास्तु सुखं यान्ति सर्वैः कामैः सुतर्पिताः ॥ ५२ ॥
 </details>
 
@@ -1417,7 +1417,7 @@ And they who have fasted for six nights, proceed on cars drawn by peacocks.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गोप्रदास्तु सुखं यान्ति निर्मुक्ताः सर्वपातकैः।  
-विमानैर्हंससंयुक्तैर्यान्ति मासोपवासिनः ॥ ५५ ॥
+विमानैर् हंस-संयुक्तैर् यान्ति मासोपवासिनः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1734,7 +1734,7 @@ If the guest is welcomed (with enquiries about his welfare), the deities of fire
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वागतेनाग्नयस्तृप्ता आसनेन शतक्रतुः ।  
+स्वागतेनाग्नयस् तृप्ता आसनेन शतक्रतुः ।  
 पितरः पादशौचेन अन्नाद्येन प्रजापतिः ॥ ६८ ॥
 </details>
 
@@ -1836,7 +1836,7 @@ And he that giveth away such a cow, is adored in heaven for as many thousands of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुवर्णनासां यः कृत्वा सुखुरां कृष्णधेनुकाम्।  
-तिलैः प्रच्छादितां दद्यात् सर्वरत्नैरलंकृताम् ॥ ७२ ॥  
+तिलैः प्रच्छादितां दद्यात् सर्व-रत्नैर् अलंकृताम् ॥ ७२ ॥  
 प्रतिग्रहं गृहीत्वा यः पुनर्ददति साधवे।  
 फलानां फलमश्नाति तदा दत्त्वा च भारत ॥ ७३ ॥
 </details>
@@ -2118,7 +2118,7 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सायं प्रातश्च संध्यां यो ब्राह्मणोऽभ्युपसेवते।  
+सायं प्रातश्च संध्यां यो ब्राह्मणो ऽभ्युपसेवते।  
 प्रजपन् पावनीं देवीं गायत्रीं वेदमातरम् ॥ ८३ ॥  
 स तया पावितो देव्या ब्राह्मणो नष्टकिल्बिषः।  
 न सीदेत् प्रतिगृह्णानो महीमपि ससागराम् ॥ ८४ ॥
@@ -2308,7 +2308,7 @@ O son of Pritha, that spot, be it a wood or pasture land, where learned Brahmana
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदाढ्या वृत्तसम्पन्ना ज्ञानवन्तस्तपस्विनः ।  
+वेदाढ्या वृत्तसम्पन्ना ज्ञानवन्तस् तपस्विनः ।  
 यत्र तिष्ठन्ति वै विप्रास्तन्नाम नगरं नृप ॥ ९१ ॥
 </details>
 
@@ -2434,7 +2434,7 @@ They that are virtuous and honest always regard themselves as sanctified by the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रिदण्डधारणं मौनं जटाभारोऽथ मुण्डनम्।  
-वल्कलाजिनसंवेष्टं व्रतचर्याभिषेचनम् ॥ ९६ ॥  
+वल्क-लाजिन-संवेष्टं व्रतचर्याभिषेचनम् ॥ ९६ ॥  
 अग्निहोत्रं वने वासः शरीरपरिशोषणम्।  
 सर्वाण्येतानि मिथ्या स्युर्यदि भावो न निर्मलः ॥ ९७ ॥
 </details>
@@ -2480,7 +2480,7 @@ The indulgence of the six senses is easy, if purity be not sought in the object 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न दुष्करमनाशित्वं सुकरं ह्यशनं विना।  
-विशुद्धिं चक्षुरादीनां षण्णामिन्द्रियगामिनाम् ॥ ९८ ॥  
+विशुद्धिं चक्षुरादीनां षण्णामिन्द्रिय-गामिनाम् ॥ ९८ ॥  
 विकारि तेषां राजेन्द्र सुदुष्करकरं मनः।
 </details>
 
@@ -2513,7 +2513,7 @@ The indulgence of the six senses is easy, if purity be not sought in the object 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये पापानि न कुर्वन्ति मनोवाक्कर्मबुद्धिभिः।  
+ये पापानि न कुर्वन्ति मनोवाक्-कर्म-बुद्धिभिः।  
 ते तपन्ति महात्मानो न शरीरस्य शोषणम् ॥ ९९ ॥
 </details>
 
@@ -2538,7 +2538,7 @@ O king of kings, among the six senses, the mind alone that is easily moved is th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न ज्ञातिभ्यो दया यस्य शुक्लदेहोऽविकल्मषः।  
+न ज्ञातिभ्यो दया यस्य शुक्ल-देहो ऽविकल्मषः।  
 हिंसा सा तपसस्तस्य नानाशित्वं तपः स्मृतम् ॥ १०० ॥
 </details>
 
@@ -2601,7 +2601,7 @@ They only that are possessed of holiness succeed, by knowledge and deeds, to con
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न हि पापानि कर्माणि शुद्ध्यबन्त्यनशनादिभिः।  
+न हि पापानि कर्माणि शुद्ध्यबन्त्य्-अनशनादिभिः।  
 सीदत्यनशनादेव मांसशोणितलेपनः ॥ १०२ ॥
 </details>
 
@@ -2817,7 +2817,7 @@ He that obtaineth a view of his soul, the soul that resideth in every body, by h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्व्यक्षरादभिसंधाय केचिच्छ्‌लोकपदाङ्कितैः ।  
+द्व्यक्षराद् अभिसंधाय केचिच्छ्‌लोकपदाङ्कितैः ।  
 शतैरन्यैः सहस्रैश्च प्रत्ययो मोक्षलक्षणम् ॥ १११ ॥
 </details>
 
@@ -2986,7 +2986,7 @@ As men cross seas by vessels, so are the givers mentioned above are saved from a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदोक्तमायुर्देवानामाशिषश्चैव कर्मणाम् ।  
+वेदोक्तम् आयुर् देवानाम् आशिषश्चैव कर्मणाम् ।  
 फलत्यनुयुगं लोके प्रभावश्च शरीरिणाम् ॥ ११६ ॥
 </details>
 
@@ -3007,7 +3007,7 @@ As men cross seas by vessels, so are the givers mentioned above are saved from a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियाणां प्रसादेन तदेतत् परिवर्जयेत्।  
-तस्मादनशनं दिव्यं निरुद्धेन्द्रियगोचरम् ॥ ११७ ॥
+तस्मादनशनं दिव्यं निरुद्धेन्द्रिय-गोचरम् ॥ ११७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3037,7 +3037,7 @@ So what is given unto Brahmanas produceth, like gift of curds, inexhaustible mer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपसा स्वर्गगमनं भोगो दानेन जायते।  
-ज्ञानेन मोक्षो विज्ञेयस्तीर्थस्नानादघक्षयः ॥ ११८ ॥
+ज्ञानेन मोक्षो विज्ञेयस् तीर्थ-स्नानाद् अघक्षयः ॥ ११८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3191,7 +3191,7 @@ And lastly, a gift on the last day of the last month of the year produceth merit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिस्रोतश्चित्रवाहाः पर्जन्योऽन्नानुसंचरन् ।  
+प्रतिस्रोतश् चित्र-वाहाः पर्जन्योऽन्नानुसंचरन् ।  
 महाधुरि यथा नावा महापापैः प्रमुच्यते ॥ १२३ ॥  
 विप्लवे विप्रदत्तानि दधिमस्त्वक्षयाणि च।
 </details>
@@ -3267,7 +3267,7 @@ A gift also that is made while the Sun is on the solstitial points, one again th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋतुषु दशगुणं वदन्ति दत्तं  
-शतगुणमृत्वयनादिषु ध्रुवम् ।  
+शत-गुणमृत्वयनादिषु ध्रुवम् ।  
 भवति सहस्रगुणं दिनस्य राहो-  
 र्विषुवति चाक्षयमश्नुते फलम् ॥ १२६ ॥
 </details>

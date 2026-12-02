@@ -174,8 +174,8 @@ And Arjuna, too, endued with great energy, rained upon Bhishma innumerable sharp
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रहस्य बीभत्सुर्दिव्यमैन्द्रं महारथः।  
-अस्त्रमादित्यसंकाशं गाण्डीवे समयोजयत् ॥ ८ ॥
+ततः प्रहस्य बीभत्सुर् दिव्यम् ऐन्द्रं महारथः।  
+अस्त्रम् आदित्य-संकाशं गाण्डीवे समयोजयत् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -220,7 +220,7 @@ And Bhishma also shot clouds of arrows upon Pandu's son. And conversant with cel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा बलाहके विद्युत् पावको वा शिलोच्चये।  
-तथा गाण्डीवमभवदिन्द्रायुधमिवानतम् ॥ १० ॥
+तथा गाण्डीवमभवद्-इन्द्रायुधम् इवानतम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -24,7 +24,7 @@ title_full = "317 विभिन्न अंगोंसे प्राणो
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैवोत्क्रममाणं तु शृणुष्वावहितो नृप।  
-पद्भ्यामुत्क्रममाणस्य वैष्णवं स्थानमुच्यते ॥ १ ॥
+पद्भ्याम् उत्क्रममाणस्य वैष्णवं स्थानमुच्यते ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -101,7 +101,7 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पार्श्वाभ्यां मरुतो देवान् नाभ्यामिन्द्रत्वमेव च।  
-बाहुभ्यामिन्द्रमेवाहुरुरसा रुद्रमेव च ॥ ४ ॥
+बाहुभ्याम् इन्द्रमेवाहुरुर् असा रुद्रमेव च ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -125,7 +125,7 @@ There is no knowledge that can compare with that of the Sankhyas.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ग्रीवया तु मुनिश्रेष्ठं नरमाप्नोत्यनुत्तमम्।  
+ग्रीवया तु मुनिश्रेष्ठं नरमाप्नोत्य् अनुत्तमम्।  
 विश्वेदेवान् मुखेनाथ दिशः श्रोत्रेण चाप्नुयात् ॥ ५ ॥
 </details>
 
@@ -172,7 +172,7 @@ There is no knowledge that can compare with that of the Sankhyas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्माणमाप्नोति विभुं मूर्ध्ना देवाग्रजं तथा।  
-एतान्युत्क्रमणस्थानान्युक्तानि मिथिलेश्वर ॥ ७ ॥
+एतान्युत्क्रमण-स्थानान्युक्तानि मिथिलेश्वर ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -280,7 +280,7 @@ Without doubt, one endued with tranquillity, of subdued senses, living in retire
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतिद्युतिरतिप्रज्ञा अप्रज्ञा चाद्युतिस्तथा ॥ ११ ॥  
-प्रकृतेर्विक्रियापत्तिः षण्मासान्मृत्युलक्षणम् ।
+प्रकृतेर् विक्रिया-पत्तिः षण्मासान् मृत्यु-लक्षणम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -311,7 +311,7 @@ The mind should then be fixed on Consciousness, O king, Consciousness should nex
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दैवतान्यवजानाति ब्राह्मणैश्च विरुद्ध्यते ॥ १२ ॥  
-कृष्णश्यावच्छविच्छायः षण्मासान्मृत्युलक्षणम् ।
+कृष्णश्यावच्छ-विच्छायः षण्मासान् मृत्यु-लक्षणम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -399,7 +399,7 @@ Listen now, O monarch, to the indications of one that is in Yoga.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्णनासावनमनं दन्तदृष्टिविरागिता ॥ १५ ॥  
-संज्ञालोपो निरूष्मत्वं सद्योमृत्युनिदर्शनम् ।  
+संज्ञालोपो निरूष्मत्वं सद्योमृत्यु-निदर्शनम् ।  
 अकस्माच्च स्रवेद् यस्य वाममक्षि नराधिप ॥ १६ ॥  
 मूर्धतश्चोत्पतेद् धूमः सद्यो मृत्युनिदर्शनम्।
 </details>
@@ -432,7 +432,7 @@ Listen now, O monarch, to the indications of one that is in Yoga.
 
 एतावन्ति त्वरिष्टानि विदित्वा मानवोऽऽत्मवान् ॥ १७ ॥  
 निशि चाहनि चात्मानं योजयेत् परमात्मनि।  
-प्रतीक्षमाणस्तत्कालं यत्कालं प्रेतता भवेत् ॥ १८ ॥
+प्रतीक्षमाणस् तत्-कालं यत्कालं प्रेतता भवेत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -515,7 +515,7 @@ As a man of cool courage and determination, while ascending a flight of steps wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गच्छेत् प्राप्याक्षयं कृत्स्नमजन्म शिवमव्ययम्।  
-शाश्वतं स्थानमचलं दुष्प्रापमकृतात्मभिः ॥ २१ ॥
+शाश्वतं स्थानमचलं दुष्प्रापम-कृतात्मभिः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

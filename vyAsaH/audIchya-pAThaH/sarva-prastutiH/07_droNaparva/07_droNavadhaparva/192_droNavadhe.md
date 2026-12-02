@@ -144,7 +144,7 @@ The field of battle became full of many cruel sights upon that encounter of thos
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषामस्त्राणि दिव्यानि संहितानि महात्मनाम्।  
-वारयामास विधिवद् दिव्यैरस्त्रैर्महामृधे ॥ ६ ॥
+वारयामास विधिवद् दिव्यैर् अस्त्रैर् महामृधे ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -190,7 +190,7 @@ The earth became quickly strewn with broken wheels and cars, and massive arms lo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्तानामुत्तमाङ्गानां कार्मुकाणां च भारत।  
+हस्तानाम् उत्तमाङ्गानां कार्मुकाणां च भारत।  
 छत्राणां चापविद्धानां चामराणां च संचयैः ॥ ८ ॥  
 राशयः स्म व्यदृश्यन्त तत्र तत्र रणाजिरे।
 </details>
@@ -368,7 +368,7 @@ Yonder the heroic son of Prishata is engaged with Drona!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिरसमाज्ञप्ताः सृञ्जयानां महारथाः ॥ १५ ॥  
+युधिष्ठिर-समाज्ञप्ताः सृञ्जयानां महारथाः ॥ १५ ॥  
 अभ्यद्रवन्त संयत्ता भारद्वाजजिघांसवः ।
 </details>
 
@@ -456,7 +456,7 @@ When Drona, of sure aim, thus proceeded, the earth trembled violently. Fierce wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पपात महती चोल्का आदित्यान्निश्चरन्त्युत ॥ १८ ॥  
+पपात महती चोल्का आदित्यान्निश्चरन्त्य् उत ॥ १८ ॥  
 दीपयन्ती उभे सेने शंसन्तीव महद् भयम्।
 </details>
 
@@ -490,7 +490,7 @@ The mighty car-warrior, Drona, seemed to be divested of his energy, His left eye
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जज्वलुश्चैव शस्त्राणि भारद्वाजस्य मारिष ॥ १९ ॥  
-रथाः स्वनन्ति चात्यर्थं हयाश्चाश्रूण्यवासृजन्।
+रथाः स्वनन्ति चात्यर्थं हयाश् चाश्रूण्य् अवासृजन्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -548,7 +548,7 @@ Beholding Prishata's son, again, before him, and bearing in mind the words of th
 
 विमनाश्चाभवद् युद्धे दृष्ट्‌वा पार्षतमग्रतः ॥ २१ ॥  
 ऋषीणां ब्रह्मवादानां स्वर्गस्य गमनं प्रति।  
-सुयुद्धेन ततः प्राणानुत्स्रष्टुमुपचक्रमे ॥ २२ ॥
+सुयुद्धेन ततः प्राणानुत्स्रष्टुमुपच-क्रमे ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -586,7 +586,7 @@ He then desired to give up life by fighting fairly.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततश्चतुर्दिशं सैन्यैर्द्रुपदस्याभिसंवृतः ।  
+ततश्चतुर्दिशं सैन्यैर् द्रुपदस्याभिसंवृतः ।  
 निर्दहन् क्षत्रियव्रातान् द्रोणः पर्यचरद् रणे ॥ २३ ॥
 </details>
 
@@ -611,7 +611,7 @@ Encompassed on all sides by the troops of Drupada's son, Drona began to career i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हत्वा विंशतिसाहस्रान् क्षत्रियानरिमर्दनः ।  
+हत्वा विंशतिसाहस्रान् क्षत्रियान् अरिमर्दनः ।  
 दशायुतानि करिणामवधीद् विशिखैः शितैः ॥ २४ ॥
 </details>
 
@@ -669,8 +669,8 @@ Beholding him striking at Drona from a near point, that grinder of foes took up 
 
 पाञ्चाल्यं विरथं भीमो हतसर्वायुधं बली।  
 सुविषण्णं महात्मानं त्वरमाणः समभ्ययात् ॥ २६ ॥  
-ततः स्वरथमारोप्य पाञ्चाल्यमरिमर्दनः ।  
-अब्रवीदभिसम्प्रेक्ष्य द्रोणमस्यन्तमन्तिकात् ॥ २७ ॥
+ततः स्वरथमारोप्य पाञ्चाल्यम् अरि-मर्दनः ।  
+अब्रवीद् अभिसम्प्रेक्ष्य द्रोणम् अस्यन्तमन्तिकात् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -717,7 +717,7 @@ Filled with rage, and shooting his arrows in that battle at the irresistible Dro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तथोक्तो महाबाहुः सर्वभारसहं धनुः।  
-अभिपत्याददे क्षिप्रमायुधप्रवरं दृढम् ॥ २९ ॥
+अभिपत्याददे क्षिप्रमायुध-प्रवरं दृढम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -762,7 +762,7 @@ Those two ornaments of battle then, both foremost of fighters and both filled wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ न्यवारयतां श्रेष्ठौ संरब्धौ रणशोभिनौ।  
-उदीरयेतां ब्रह्माणि दिव्यान्यस्त्राण्यनेकशः ॥ ३१ ॥
+उदीरयेतां ब्रह्माणि दिव्यान्यस्त्राण्य् अनेकशः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -914,7 +914,7 @@ Thus pierced, the prince felt great pain.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि नाम न युध्येरन् शिक्षिता ब्रह्मबन्धवः।  
-स्वकर्मभिरसंतुष्टा न स्म क्षत्रं क्षयं व्रजेत् ॥ ३७ ॥
+स्वकर्मभिर् असंतुष्टा न स्म क्षत्रं क्षयं व्रजेत् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -960,7 +960,7 @@ Slaying all those Mlecchas and other warriors, who, however, are all engaged in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वपाकवन्म्लेच्छगणान् हत्वा चान्यान्‌ पृथग्विधान्।  
+श्व-पाकवन्म्लेच्छ-गणान् हत्वा चान्यान्‌ पृथग्विधान्।  
 अज्ञानान्मूढवद् ब्रह्मन् पुत्रदारधनेप्सया ॥ ३९ ॥
 </details>
 
@@ -985,7 +985,7 @@ As regards myself, I lay aside my weapons.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकस्यार्थे बहून् हत्वा पुत्रस्याधर्मविद्यया।  
+एकस्यार्थे बहून् हत्वा पुत्रस्याधर्म-विद्यया।  
 स्वकर्मस्थान् विकर्मस्थो न व्यपत्रपसे कथम् ॥ ४० ॥
 </details>
 
@@ -1066,7 +1066,7 @@ Saying these words, he began loudly to take the name of Aswatthaman.
 
 कर्ण कर्ण महेष्वास कृप दुर्योधनेति च ॥ ४३ ॥  
 संग्रामे क्रियतां यत्नो ब्रवीम्येष पुनः पुनः।  
-पाण्डवेभ्यः शिवं वोऽस्तु शस्त्रमभ्युत्सृजाम्यहम् ॥ ४४ ॥
+पाण्डवेभ्यः शिवं वोऽस्तु शस्त्रम् अभ्युत्सृजाम्य् अहम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1332,7 +1332,7 @@ The whole welkin was ablaze and seemed to be one vast expanse of equal light whe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निमेषमात्रेण च तज्ज्योतिरन्तरधीयत ।  
+निमेषमात्रेण च तज्-ज्योतिर् अन्तरधीयत ।  
 आसीत्‌ किलकिलाशब्दः प्रहृष्टानां दिवौकसाम् ॥ ५५ ॥  
 ब्रह्मलोकगते द्रोणे धृष्टद्युम्ने च मोहिते।
 </details>
@@ -1438,7 +1438,7 @@ Nobody else, O king, could see that glory of the wise Drona, devoted to Yoga, wh
 ब्रह्मलोकं महद् दिव्यं देवगुह्यं हि तत् परम् ॥ ५९ ॥  
 गतिं परमिकां प्राप्तमजानन्तो नृयोनयः।  
 नापश्यन् गच्छमानं हि तं सार्धमृषिपुङ्गवैः ॥ ६० ॥  
-आचार्यं योगमास्थाय ब्रह्मलोकमरिंदमम् ।
+आचार्यं योगमास्थाय ब्रह्म-लोकम् अरिंदमम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1467,7 +1467,7 @@ Nobody else, O king, could see that glory of the wise Drona, devoted to Yoga, wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वितुन्नाङ्गं शरव्रातैर्न्यस्तायुधमसृक्‌क्षरम् ॥ ६१ ॥  
+वितुन्नाङ्गं शर-व्रातैर् न्यस्तायुधम् असृक्‌क्षरम् ॥ ६१ ॥  
 धिक्कृतः पार्षतस्तं तु सर्वभूतैः परामृशत्।
 </details>
 
@@ -1623,7 +1623,7 @@ He should not be slain.' Even thus all the troops also had cried out.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्क्रोशन्नर्जुनश्चैव सानुक्रोशस्तमाव्रजत् ।  
+उत्क्रोशन्न् अर्जुनश्चैव सानुक्रोशस् तम् आव्रजत् ।  
 क्रोशमानेऽर्जुने चैव पार्थिवेषु च सर्वशः ॥ ६७ ॥  
 धृष्टद्युम्नोऽवधीद् द्रोणं रथतल्पे नरर्षभम्।
 </details>

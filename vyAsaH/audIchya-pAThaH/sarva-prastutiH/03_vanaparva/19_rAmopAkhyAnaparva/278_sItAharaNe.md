@@ -53,7 +53,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विश्रान्तं चैनमासीनमन्वासीनः स राक्षसः।  
+विश्रान्तं चैनम् आसीनम् अन्वासीनः स राक्षसः।  
 उवाच प्रश्रितं वाक्यं वाक्यज्ञो वाक्यकोविदम् ॥ २ ॥
 </details>
 
@@ -140,7 +140,7 @@ What business hath brought thee here? Know that it is already fulfilled, even if
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शशंस रावणस्तस्मै तत् सर्वं रामचेष्टितम्।  
-समासेनैव कार्याणि क्रोधामर्षसमन्वितः ॥ ५ ॥
+समासेनैव कार्याणि क्रोधामर्ष-समन्वितः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -164,7 +164,7 @@ Ravana, whose heart was agitated with wrath and humiliation informed him briefly
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मारीचस्त्वब्रवीच्छ्रुत्वा समासेनैव रावणम् ।  
+मारीचस् त्व् अब्रवीच् छ्रुत्वा समासेनैव रावणम् ।  
 अलं ते राममासाद्य वीर्यज्ञो ह्यस्मि तस्य वै ॥ ६ ॥
 </details>
 
@@ -228,7 +228,7 @@ Is there a person who is capable of withstanding the impetus of his arrows? That
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमुवाचाथ सक्रोधो रावणः परिभर्त्सयन् ॥ ८ ॥  
-अकुर्वतोऽस्मद्वचनं स्यान्मृत्युरपि ते ध्रुवम्।
+अकुर्वतो ऽस्मद्-वचनं स्यान्मृत्युरपि ते ध्रुवम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -429,7 +429,7 @@ And then Sita will surely come within my power, and I shall forcibly carry her a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तस्याश्रमं गत्वा रामस्याक्लिष्टकर्मणः ॥ १५ ॥  
+ततस्तस्याश्रमं गत्वा रामस्याक्लिष्ट-कर्मणः ॥ १५ ॥  
 चक्रतुस्तत् तथा सर्वमुभौ यत् पूर्वमन्त्रितम्।
 </details>
 
@@ -812,7 +812,7 @@ When the good natured Lakshmana, who was very fond of his brother, heard these w
 
 एतस्मिन्नन्तरे रक्षो रावणः प्रत्यदृश्यत ॥ ३१ ॥  
 अभव्यो भव्यरूपेण भस्मच्छन्न इवानलः।  
-यतिवेषप्रतिच्छन्नो जिहीर्षुस्तामनिन्दिताम् ॥ ३२ ॥
+यतिवेषप्रतिच्छन्नो जिहीर्षुस् तामनिन्दिताम् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -953,7 +953,7 @@ But Ravana seized her by the hair of her head, and rose up into the air.
 एवमादीनि वाक्यानि श्रुत्वा तस्याथ जानकी।  
 पिधाय कर्णौ सुश्रोणी मैवमित्यब्रवीद् वचः ॥ ३७ ॥  
 प्रपतेद् द्यौः सनक्षत्रा पृथिवी शकलीभवेत्।  
-शैत्यमग्निरियान्नाहं त्यजेयं रघुनन्दनम् ॥ ३८ ॥
+शैत्यम् अग्निर् इयान् नाहं त्यजेयं रघुनन्दनम् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

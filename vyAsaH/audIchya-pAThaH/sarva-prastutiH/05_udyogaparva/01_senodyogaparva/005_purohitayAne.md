@@ -438,7 +438,7 @@ And when the sons of Dhritarashtra heard that the Pandavas had collected a large
 
 समाकुला मही राजन् कुरुपाण्डवकारणात्।  
 तदा समभवत् कृत्स्ना सम्प्रयाणे महीक्षिताम् ॥ १६ ॥  
-संकुला च तदा भूमिश्चतुरङ्गबलान्विता।
+संकुला च तदा भूमिश् चतुर्-अङ्ग-बलान्विता।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

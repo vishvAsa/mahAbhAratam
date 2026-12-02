@@ -530,7 +530,7 @@ _यह सुनकर भीष्मजीने कहा—_ धृतर�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इममुत्पथि वर्तन्तं पापं पापानुबन्धिनम्।  
-वाक्यानि सुहृदां हित्वा त्वमप्यस्यानुवर्तसे ॥ २० ॥
+वाक्यानि सुहृदां हित्वा त्वम् अप्यस्यानुवर्तसे ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -554,7 +554,7 @@ Thou also followest in the wake of this wicked wretch of sinful surroundings, wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृष्णमक्लिष्टकर्माणमासाद्यायं सुदुर्मतिः ।  
+कृष्णम् अक्लिष्ट-कर्माणमासाद्यायं सुदुर्मतिः ।  
 तव पुत्रः सहामात्यः क्षणेन न भविष्यति ॥ २१ ॥
 </details>
 
@@ -575,7 +575,7 @@ Thou also followest in the wake of this wicked wretch of sinful surroundings, wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पापस्यास्य नृशंसस्य त्यक्तधर्मस्य दुर्मतेः।  
-नोत्सहेऽनर्थसंयुक्ताः श्रोतुं वाचः कथंचन ॥ २२ ॥
+नोत्सहे ऽनर्थ-संयुक्ताः श्रोतुं वाचः कथंचन ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

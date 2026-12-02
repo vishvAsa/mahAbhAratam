@@ -113,10 +113,10 @@ Indeed, those heroes passed that night, having eaten the food which was the food
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यतीतायां तु शर्वर्यां कृतपौर्वाह्णिकक्रियः।  
-भ्रातृभिः सहितो राजा ददर्शाश्रममण्डलम् ॥ ५ ॥  
+व्यतीतायां तु शर्वर्यां कृत-पौर्वाह्णिक-क्रियः।  
+भ्रातृभिः सहितो राजा ददर्शाश्रम-मण्डलम् ॥ ५ ॥  
 सान्तःपुरपरीवारः सभृत्यः सपुरोहितः ।  
-यथासुखं यथोद्देशं धृतराष्ट्राभ्यनुज्ञया ॥ ६ ॥
+यथासुखं यथोद्देशं धृत-राष्ट्राभ्यनुज्ञया ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -137,9 +137,9 @@ Indeed, those heroes passed that night, having eaten the food which was the food
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ददर्श तत्र वेदीश्च संप्रज्वलितपावकाः।  
-कृताभिषेकैर्मुनिभिर्हुताग्निभिरुपस्थिताः ॥ ७ ॥  
-वानेयपुष्पनिकरैराज्यधूमोद्‌गमैरपि ।  
+ददर्श तत्र वेदीश्च संप्रज्वलित-पावकाः।  
+कृताभिषेकैर् मुनिभिर् हुताग्निभिर् उपस्थिताः ॥ ७ ॥  
+वानेय-पुष्प-निकरैर् आज्य-धूमोद्‌गमैरपि ।  
 ब्राह्मेण वपुषा युक्ता युक्तता मुनिगणस्य ताः ॥ ८ ॥
 </details>
 
@@ -166,7 +166,7 @@ He beheld many sacrificial altars with sacred fires blazing on them and with man
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मृगयूथैरनुद्विग्नैस्तत्र तत्र समाश्रितैः ।  
+मृग-यूथैर् अनुद्विग्नैस् तत्र तत्र समाश्रितैः ।  
 अशङ्कितैः पक्षिगणैः प्रगीतैरिव च प्रभो ॥ ९ ॥
 </details>
 
@@ -196,7 +196,7 @@ Innumerable birds also were there, engaged in uttering their melodious notes, O 
 केकाभिर्नीलकण्ठानां दात्यूहानां च कूजितैः।  
 कोकिलानां कुहुरवैः सुखैः श्रुतिमनोहरैः ॥ १० ॥  
 प्राधीतद्विजघोषैश्च क्वचित् क्वचिदलंकृतम् ।  
-फलमूलसमाहारैर्महद्भिश्चोपशोभितम् ॥ ११ ॥
+फल-मूल-समाहारैर्महद्भिश् चोपशोभितम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -223,7 +223,7 @@ The whole forest seemed to resound with the notes of peacocks and Datyuhas and K
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः स राजा प्रददौ तापसार्थमुपाहृतान्।  
-कलशान् काञ्चनान् राजंस्तथैवौदुम्बरानपि ॥ १२ ॥  
+कलशान् काञ्चनान् राजंस्तथैवौदुम्बरान् अपि ॥ १२ ॥  
 अजिनानि प्रवेणीश्च स्रुक् स्रुवं च महीपतिः।  
 कमण्डलूंश्च स्थालीश्च पिठराणि च भारत ॥ १३ ॥  
 भाजनानि च लौहानि पात्रीश्च विविधा नृप।  
@@ -250,7 +250,7 @@ The whole forest seemed to resound with the notes of peacocks and Datyuhas and K
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं स राजा धर्मात्मा परीत्याश्रममण्डलम्।  
+एवं स राजा धर्मात्मा परीत्याश्रम् अमण्डलम्।  
 वसु विश्राण्य तत् सर्वं पुनरायान्महीपतिः ॥ १५ ॥
 </details>
 
@@ -276,7 +276,7 @@ Some were adorned with large heaps of fruits and roots gathered from the wildern
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृताह्निकं च राजानं धृतराष्ट्रं महीपतिम्।  
-ददर्शासीनमव्यग्रं गान्धारीसहितं तदा ॥ १६ ॥  
+ददर्शासीनम् अव्यग्रं गान्धारीसहितं तदा ॥ १६ ॥  
 मातरं चाविदूरस्थां शिष्यवत् प्रणतां स्थिताम्।  
 कुन्तीं ददर्श धर्मात्मा शिष्टाचारसमन्विताम् ॥ १७ ॥
 </details>
@@ -374,7 +374,7 @@ Indeed, he blazed with a Vedic splendour like Vrihaspati in the midst of the cel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा तेषूपविष्टेषु समाजग्मुर्महर्षयः ।  
+तथा तेषूपविष्टेषु समा-जग्मुर् महर्षयः ।  
 शतयूपप्रभृतयः कुरुक्षेत्रनिवासिनः ॥ २१ ॥
 </details>
 
@@ -450,7 +450,7 @@ The Kuru king Dhritarashtra, Kunti's son Yudhishthira of great energy, and Bhima
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समागतस्ततो व्यासः शतयूपादिभिर्वृतः ।  
-धृतराष्ट्रं महीपालमास्यतामित्यभाषत ॥ २४ ॥
+धृतराष्ट्रं मही-पालम् आस्यताम् इत्यभाषत ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -475,7 +475,7 @@ Approaching near, Vyasa, surrounded by Satayupa and others, addressed king Dhrit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वरं तु विष्टरं कौश्यं कृष्णाजिनकुशोत्तरम्।  
-प्रतिपेदे तदा व्यासस्तदर्थमुपकल्पितम् ॥ २५ ॥
+प्रतिपेदे तदा व्यासस् तद् अर्थम् उपकल्पितम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

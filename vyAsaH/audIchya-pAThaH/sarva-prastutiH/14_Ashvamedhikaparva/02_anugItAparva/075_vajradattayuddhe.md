@@ -24,8 +24,8 @@ title_full = "075 अर्जुनका प्राग्ज्योति�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राग्ज्योतिषमथाभ्येत्य व्यचरत् स हयोत्तमः।  
-भगदत्तात्मजस्तत्र निर्ययौ रणकर्कशः ॥ १ ॥  
+प्राग्-ज्योतिषमथाभ्येत्य व्यचरत् स हयोत्तमः।  
+भगदत्तात्मजस्-तत्र निर्ययौ रणकर्कशः ॥ १ ॥  
 स हयं पाण्डुपुत्रस्य विषयान्तमुपागतम्।  
 युयुधे भरतश्रेष्ठ वज्रदत्तो महीपतिः ॥ २ ॥
 </details>
@@ -103,7 +103,7 @@ The royal son of Bhagadatta, issuing out of his city, afflicted the steed that w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गाण्डीवनिर्मुक्तैरिषुभिर्मोहितो नृपः ।  
+ततो गाण्डीव-निर्मुक्तैर् इषुभिर् मोहितो नृपः ।  
 हयमुत्सृज्य तं वीरस्ततः पार्थमुपाद्रवत् ॥ ५ ॥  
 पुनः प्रविश्य नगरं दंशितः स नृपोत्तमः।  
 आरुह्य नागप्रवरं निर्ययौ रणकर्कशः ॥ ६ ॥
@@ -213,7 +213,7 @@ Indeed, that elephant showered its secretions like a mighty mass of clouds pouri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रचोद्यमानः स गजस्तेन राज्ञा महाबलः।  
-तदाङ्कुशेन विबभावुत्पतिष्यन्निवाम्बरम् ॥ ११ ॥
+तदाङ्कुशेन विबभाव् उत्पतिष्यन्न् इवाम्बरम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -293,7 +293,7 @@ Filled with wrath, Vajradatta quickly sped at Arjuna a number of broad-headed sh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्जुनस्तानसम्प्राप्तान् गाण्डीवप्रभवैः शरैः ।  
+अर्जुनस् तान-सम्प्राप्तान् गाण्डीवप्रभवैः शरैः ।  
 द्विधा त्रिधा च चिच्छेद ख एव खगमैस्तदा ॥ १४ ॥
 </details>
 
@@ -325,7 +325,7 @@ Arjuna, however, with shafts sped from Gandiva, cut off those arrows, some into 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तान्‌ दृष्ट्वा तथा छिन्नांस्तोमरान् भगदत्तजः।  
-इषूनसक्तांस्त्वरितः प्राहिणोत् पाण्डवं प्रति ॥ १५ ॥
+इषून् असक्तांस् त्वरितः प्राहिणोत् पाण्डवं प्रति ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,7 +349,7 @@ He cut them off in the welkin itself with those shafts of his coursing through t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्जुनस्तूर्णतरं रुक्मपुङ्खानजिह्मगान् ।  
+ततो ऽर्जुनस्तूर्णतरं रुक्म-पुङ्खान-जिह्मगान् ।  
 प्रेषयामास संक्रुद्धो भगदत्तात्मजं प्रति ॥ १६ ॥  
 स तैर्विद्धो महातेजा वज्रदत्तो महामृधे।  
 भृशाहतः पपातोर्व्यां न त्वेनमजहात् स्मृतिः ॥ १७ ॥
@@ -412,7 +412,7 @@ The son of Bhagadatta, beholding his broad-headed shafts thus cut off, quickly s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मै बाणांस्ततो जिष्णुर्निर्मुक्ताशीविषोपमान् ।  
+तस्मै बाणांस्ततो जिष्णुर् निर्मुक्ताशी-विषोपमान् ।  
 प्रेषयामास संक्रुद्धो ज्वलितज्वलनोपमान् ॥ १९ ॥
 </details>
 
@@ -433,7 +433,7 @@ The son of Bhagadatta, beholding his broad-headed shafts thus cut off, quickly s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तैर्विद्धो महानागो विस्रवन् रुधिरं वभौ।  
-गैरिकाक्तमिवाम्भोऽद्रिर्बहुप्रस्रवणं तदा ॥ २० ॥
+गैरिकाक्तमिवाम्भोऽद्रिर्बहु-प्रस्रवणं तदा ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

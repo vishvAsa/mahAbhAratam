@@ -73,7 +73,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तच्छीलमनुवर्त्स्यन्ति मनुष्या लोकवासिनः ।  
+तच् छीलम् अनुवर्त्स्यन्ति मनुष्या लोकवासिनः ।  
 विप्रैश्चोरक्षये चैव कृते क्षेमं भविष्यति ॥ ३ ॥
 </details>
 
@@ -379,8 +379,8 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् ते सर्वमाख्यातमतीतानागतं तथा।  
-वायुप्रोक्तमनुस्मृत्य पुराणमृषिसंस्तुतम् ॥ १६ ॥
+एतत् ते सर्वम् आख्यातम् अतीतानागतं तथा।  
+वायु-प्रोक्तम् अनुस्मृत्य पुराणमृषिसंस्तुतम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -420,7 +420,7 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदं चैवापरं भूयः सह भ्रातृभिरच्युत।  
-धर्मसंशयमोक्षार्थं निबोध वचनं मम ॥ १८ ॥
+धर्म-संशय-मोक्षार्थं निबोध वचनं मम ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

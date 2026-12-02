@@ -164,7 +164,7 @@ O virtuous one, I will in thy presence, offer worship unto that illustrious scio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकवर्णैः सुक्लृप्ताङ्गैर्बाह्लिजातैर्हयोत्तमैः ।  
+एकवर्णैः सुक्लृप्ताङ्गैर् बाह्लिजातैर्हयोत्तमैः ।  
 चतुर्युक्तान् रथांस्तस्मै रौक्मान् दास्यामि षोडश ॥ ६ ॥
 </details>
 
@@ -190,7 +190,7 @@ Listen to me about that worship. I will give him sixteen cars made of gold, each
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नित्यप्रभिन्नान् मातङ्गानीषादन्तान् प्रहारिणः ।  
-अष्टानुचरमेकैकमष्टौ दास्यामि कौरव ॥ ७ ॥
+अष्टानुचरम् एकैकम् अष्टौ दास्यामि कौरव ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -340,7 +340,7 @@ This car of mine drawn by mules that makes a round of full fourteen Yojanas a da
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यावन्ति वाहनान्यस्य यावन्तः पुरुषाश्च ते।  
-ततोऽष्टगुणमप्यस्मै भोज्यं दास्याम्यहं सदा ॥ १३ ॥
+ततो ऽष्टगुणमप्यस्मै भोज्यं दास्याम्यहं सदा ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -480,7 +480,7 @@ Let all the citizens with their wives and children behold the illustrious slayer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःशासनस्य च गृहं दुर्योधनगृहाद् वरम्।  
-तदद्य क्रियतां क्षिप्रं सुसम्मृष्टमलंकृतम् ॥ १९ ॥
+तदद्य क्रियतां क्षिप्रं सुसम्मृष्टम् अलंकृतम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

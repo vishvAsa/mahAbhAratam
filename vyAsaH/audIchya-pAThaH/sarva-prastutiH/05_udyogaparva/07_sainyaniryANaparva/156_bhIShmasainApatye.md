@@ -23,7 +23,7 @@ title_full = "156 दुर्योधनके द्वारा भीष्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शान्तनवं भीष्मं प्राञ्जलिर्धृतराष्ट्रजः।  
+ततः शान्तनवं भीष्मं प्राञ्जलिर्धृत-राष्ट्रजः।  
 सह सर्वैर्महीपालैरिदं वचनमब्रवीत् ॥ १ ॥
 </details>
 
@@ -99,7 +99,7 @@ The intelligence of two persons can never agree.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रूयते च महाप्राज्ञ हैहयानमितौजसः।  
-अभ्ययुर्ब्राह्मणाः सर्वे समुच्छ्रितकुशध्वजाः ॥ ४ ॥
+अभ्ययुर्ब्राह्मणाः सर्वे समुच्छ्रित-कुशध्वजाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -179,7 +179,7 @@ In the battles, however, that ensued, the three orders repeatedly broke, while t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते क्षत्रियानेव पप्रच्छुर्द्विजसत्तमाः ।  
+ततस्ते क्षत्रियानेव पप्रच्छुर् द्विज-सत्तमाः ।  
 तेभ्यः शशंसुर्धर्मज्ञा याथातथ्यं पितामह ॥ ७ ॥
 </details>
 
@@ -205,7 +205,7 @@ O grandsire, those that were virtuous among the Kshatriyas returned the true ans
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वयमेकस्य शृण्वाना महाबुद्धिमतो रणे।  
-भवन्तस्तु पृथक् सर्वे स्वबुद्धिवशवर्तिनः ॥ ८ ॥
+भवन्तस्तु पृथक् सर्वे स्व-बुद्धि-वश-वर्तिनः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -344,7 +344,7 @@ Be thou, therefore, our commander. Like the sun among all luminaries, like the m
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवता हि वंय गुप्ताः शक्रेणेव दिवौकसः।  
-अनाधृष्या भविष्यामस्त्रिदशानामपि ध्रुवम् ॥ १४ ॥
+अनाधृष्या भविष्यामस् त्रि-दशानाम् अपि ध्रुवम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -484,7 +484,7 @@ I do not see the warrior on earth that is equal to me, except that tiger among m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स हि वेद महाबुद्धिर्दिव्यान्यस्त्राण्यनेकशः।  
+स हि वेद महा-बुद्धिर् दिव्यान्यस्त्राण्य् अनेकशः।  
 न तु मां विवृतो युद्धे जातु युध्येत पाण्डवः॥१९॥
 </details>
 
@@ -725,7 +725,7 @@ And although the sky was cloudless, a bloody shower fell and made the ground mir
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्घाताः पृथिवीकम्पा गजबृंहितनिःस्वनाः ।  
+निर्घाताः पृथिवीकम्पा गज-बृंहित-निःस्वनाः ।  
 आसंश्च सर्वयोधानां पातयन्तो मनांस्युत ॥ २९ ॥
 </details>
 

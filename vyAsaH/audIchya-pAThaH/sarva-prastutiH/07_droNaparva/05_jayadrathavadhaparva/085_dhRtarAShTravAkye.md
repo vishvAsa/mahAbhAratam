@@ -232,7 +232,7 @@ Alas, in the camp of my sons, the sounds of countless bards and panegyrists sing
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवेशने सत्यधृतेः सोमदत्तस्य संजय।  
-आसीनोऽहं पुरा तात शब्दमश्रौषमुत्तमम् ॥ ९ ॥
+आसीनोऽहं पुरा तात शब्दम् अश्रौषम् उत्तमम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -256,7 +256,7 @@ Formerly, such sounds used to strike my ears incessantly. Alas, as they are plun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदद्य पुण्यहीनोऽहमार्तस्वरनिनादितम् ।  
+तदद्य पुण्य-हीनो ऽहमार्त-स्वर-निनादितम् ।  
 निवेशनं गतोत्साहं पुत्राणां मम लक्षये ॥ १० ॥
 </details>
 
@@ -281,7 +281,7 @@ Alas, how destitute of (religious) merit I am, for I observe the abode of my son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विविंशतेर्दुर्मुखस्य चित्रसेनविकर्णयोः ।  
+विविंशतेर् दुर्मुखस्य चित्रसेनविकर्णयोः ।  
 अन्येषां च सुतानां मे न तथा श्रूयते ध्वनिः॥११॥
 </details>
 
@@ -308,7 +308,7 @@ In the houses of Vivinsati, Durmukha, Chitrasena, Vikarna, and other sons of min
 
 ब्राह्मणाः क्षत्रिया वैश्या यं शिष्याः पर्युपासते।  
 द्रोणपुत्रं महेष्वासं पुत्राणां मे परायणम् ॥ १२ ॥  
-वितण्डालापसंलापैर्द्रुतवादित्रवादितैः ।  
+वितण्डालापसंलापैर् द्रुत-वादित्र-वादितैः ।  
 गीतैश्च विविधैरिष्टै रमते यो दिवानिशम् ॥ १३ ॥  
 उपास्यमानो बहुभिः कुरुपाण्डवसात्वतैः ।  
 सूत तस्य गृहे शब्दो नाद्य द्रौणेर्यथा पुरा ॥ १४ ॥
@@ -500,8 +500,8 @@ Alas, those sounds can no longer be heard there. That swell of songs of diverse 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा प्रभृत्युपप्लव्याच्छान्तिमिच्छञ्जनार्दनः ॥ २१ ॥  
-आगतः सर्वभूतानामनुकम्पार्थमच्युतः ।  
+यदा प्रभृत्य्-उपप्लव्याच्छान्तिमिच्छञ्जनार्दनः ॥ २१ ॥  
+आगतः सर्व-भूतानाम् अनुकम्पार्थम् अच्युतः ।  
 ततोऽहमब्रुवं सूत मन्दं दुर्योधनं तदा ॥ २२ ॥
 </details>
 
@@ -572,7 +572,7 @@ Do not, O Duryodhana, transgress my command. If thou settest Vasudeva aside, who
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शमं चेद् याचमानं त्वं प्रत्याख्यास्यसि केशवम्।  
-हितार्थमभिजल्पन्तं न तवास्ति रणे जयः ॥ २४ ॥
+हितार्थम् अभिजल्पन्तं न तवास्ति रणे जयः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -592,7 +592,7 @@ Do not, O Duryodhana, transgress my command. If thou settest Vasudeva aside, who
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्याचष्ट स दाशार्हमृषभं सर्वधन्विनाम्।  
-अनुनेयानि जल्पन्तमनयान्नान्वपद्यत ॥ २५ ॥
+अनुनेयानि जल्पन्तम् अनयान्नान्वपद्यत ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -746,7 +746,7 @@ If my son had conducted himself according to the counsels of these persons, he w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्लक्ष्णा मधुरसम्भाषा ज्ञातिबन्धुप्रियंवदाः ।  
+श्लक्ष्णा मधुरसम्भाषा ज्ञाति-बन्धु-प्रियंवदाः ।  
 कुलीनाः सम्मताः प्राज्ञाः सुखं प्राप्स्यन्ति पाण्डवाः ॥ ३० ॥
 </details>
 
@@ -1116,7 +1116,7 @@ Doth not Duryodhana now recollect those lamentations of mine? The tiger among me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां विदुरवाक्यानामुक्तानां दीर्घदर्शनात् ॥ ४६ ॥  
+तेषां विदुर-वाक्यानाम् उक्तानां दीर्घदर्शनात् ॥ ४६ ॥  
 दृष्ट्वेमां फलनिर्वृत्तिं मन्ये शोचन्ति पुत्रकाः।  
 सेनां दृष्ट्वाभिभूतां मे शैनेयेनार्जुनेन च ॥ ४७ ॥
 </details>
@@ -1284,7 +1284,7 @@ What measures were resolved upon by Duryodhana and what by Karna? What also did 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वेषां समवेतानां पुत्राणां मम संजय।  
-यद् वृत्तं तात संग्रामे मन्दस्यापनयैर्भृशम् ॥ ५३ ॥  
+यद् वृत्तं तात संग्रामे मन्दस्यापनयैर् भृशम् ॥ ५३ ॥  
 लोभानुगस्य दुर्बुद्धेः क्रोधेन विकृतात्मनः।  
 राज्यकामस्य मूढस्य रागोपहतचेतसः ।  
 दुर्नीतं वा सुनीतं वा तन्ममाचक्ष्व संजय ॥ ५४ ॥

@@ -111,7 +111,7 @@ Agni (gratified with his proof of great devotion) offered to give him a boon. Ga
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स दर्शपौर्णमासाभ्यां कालेष्वाग्रयणेन च।  
-चातुर्मास्यैश्च विविधैर्यज्ञैश्चावाप्तदक्षिणैः ॥ ७ ॥  
+चातुर्मास्यैश्च विविधैर् यज्ञैश्चावाप्त-दक्षिणैः ॥ ७ ॥  
 अयजच्छ्रद्धया राजा परिसंवत्सरान् शतम्।
 </details>
 
@@ -178,7 +178,7 @@ Every year, for a century, the king gave (unto the Brahmanas) one hundred and si
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नक्षत्रेषु च सर्वेषु ददन्नक्षत्रदक्षिणाः।  
+नक्षत्रेषु च सर्वेषु दद्-अन्न-क्षत्र-दक्षिणाः।  
 ईजे च विविधैर्यज्ञैर्यथा सोमोऽङ्गिरा यथा ॥ १० ॥
 </details>
 
@@ -278,7 +278,7 @@ Capable of killing every wish, Gaya gave those stakes unto well-pleased Brahmana
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स समुद्रवनद्वीपनदीनदवनेषु च ।  
+स समुद्रवनद्वीपन-दीनदवनेषु च ।  
 नगरेषु च राष्ट्रेषु दिवि व्योम्नि च येऽवसन् ॥ १४ ॥  
 भूतग्रामाश्च विविधाः संतृप्ता यज्ञसम्पदा।  
 गयस्य सदृशो यज्ञो नास्त्यन्य इति तेऽब्रुवन् ॥ १५ ॥
@@ -350,7 +350,7 @@ The sacrificial altar of Gaya was thirty Yojanas in length, six and twenty Yojan
 
 यत्र भोजनशिष्टस्य पर्वताः पञ्चविंशतिः ॥ १८ ॥  
 कुल्याः कुशलवाहिन्यो रसानामभवंस्तदा ।  
-वस्त्राभरणगन्धानां राशयश्च पृथग्विधाः ॥ १९ ॥
+वस्त्राभरण-गन्धानां राशयश्च पृथग्विधाः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -384,7 +384,7 @@ Upon the completion of that sacrifice five and twenty hills of food remained unt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य प्रभावाच्च गयस्त्रिषु लोकेषु विश्रुतः।  
-वटश्चाक्षय्यकरणः पुण्यं ब्रह्मसरश्च तत् ॥ २० ॥
+वटश् चाक्षय्य-करणः पुण्यं ब्रह्मसरश्च तत् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -408,9 +408,9 @@ And in consequence of the merit of that great sacrifice, Gaya came to be well-kn
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृञ्जय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृञ्जय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरस्तुभ्यं मा पुत्रमनुतप्यथाः।  
-अयज्वानमदाक्षिण्यमभि श्वैत्येत्युदाहरत् ॥ २१ ॥
+अयज्वानम् अदाक्षिण्यम् अभि श्वैत्येत्युदाहरत् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

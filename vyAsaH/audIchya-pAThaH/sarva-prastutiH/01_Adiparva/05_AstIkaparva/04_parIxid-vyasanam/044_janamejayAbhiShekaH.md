@@ -139,7 +139,7 @@ And the king's councillors, on beholding it, fled away in all directions. And th
 तथैव ते तस्य नृपस्य मन्त्रिणः ॥ ५ ॥  
 नृपं शिशुं तस्य सुतं प्रचक्रिरे  
 समेत्य सर्वे पुरवासिनो जनाः।  
-नृपं यमाहुस्तममित्रघातिनं  
+नृपं यमाहुस्तम् अमित्र-घातिनं  
 कुरुप्रवीरं जनमेजयं जनाः ॥ ६ ॥
 </details>
 
@@ -178,8 +178,8 @@ And the king's councillors, on beholding it, fled away in all directions. And th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स बाल एवार्यमतिर्नृपोत्तमः  
-सहैव तैर्मन्त्रिपुरोहितैस्तदा ।  
+स बाल एवार्य-मतिर् नृपोत्तमः  
+सहैव तैर्मन्त्रिपुरोहितैस् तदा ।  
 शशास राज्यं कुरुपुङ्गवाग्रजो  
 यथास्य वीरः प्रपितामहस्तथा ॥ ७ ॥
 </details>
@@ -212,9 +212,9 @@ And with his councillors and priest, the eldest son Parikshita, that bull amongs
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तु राजानममित्रतापनं  
+ततस्तु राजानम् अमित्र-तापनं  
 समीक्ष्य ते तस्य नृपस्य मन्त्रिणः।  
-सुवर्णवर्माणमुपेत्य काशिपं  
+सुवर्ण-वर्माणम् उपेत्य काशिपं  
 वपुष्टमार्थं वरयाम्प्रचक्रमुः ॥ ८ ॥
 </details>
 
@@ -313,7 +313,7 @@ And that first of monarchs passed his time in pleasure as Pururavas of old did, 
 वपुष्टमा चापि वरं पतिव्रता  
 प्रतीतरूपा समवाप्य भूपतिम् ।  
 भावेन रामा रमयाम्बभूव सा  
-विहारकालेष्ववरोधसुन्दरी ॥ ११ ॥
+विहार-कालेष्व् अवरोध-सुन्दरी ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

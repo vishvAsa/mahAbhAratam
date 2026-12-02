@@ -125,8 +125,8 @@ Having studied the scriptures called Aranyakas, having drawn up his vital fluid 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रारण्यकशास्त्राणि समधीत्य स धर्मवित्।  
-ऊर्ध्वरेताः प्रव्रजित्वा गच्छत्यक्षरसात्मताम् ॥ ५ ॥
+तत्रारण्यक-शास्त्राणि समधीत्य स धर्मवित्।  
+ऊर्ध्वरेताः प्रव्रजित्वा गच्छत्य् अक्षर-सात्मताम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -180,8 +180,8 @@ These are the indications of Munis that have drawn up their vital fluid. A learn
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चरितब्रह्मचर्यस्य ब्राह्मणस्य विशाम्पते ।  
-भैक्षचर्यास्वधीकारः प्रशस्त इह मोक्षिणः ॥ ७ ॥
+चरित-ब्रह्मचर्यस्य ब्राह्मणस्य विशाम्पते ।  
+भैक्ष-चर्यास्व् अधीकारः प्रशस्त इह मोक्षिणः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -212,7 +212,7 @@ Sleeping at that place (in the course of the wanderings) where evening overtakes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्रास्तमितशायी स्यान्निराशीरनिकेतनः ।  
+यत्रास्तमितशायी स्यान्निराशीर-निकेतनः ।  
 यथोपलब्धजीवी स्यान्मुनिर्दान्तो जितेन्द्रियः ॥ ८ ॥
 </details>
 
@@ -233,7 +233,7 @@ Sleeping at that place (in the course of the wanderings) where evening overtakes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निराशीः स्यात् सर्वसमो निर्भोगो निर्विकारवान्।  
-विप्रः क्षेमाश्रमं प्राप्तो गच्छत्यक्षरसात्मताम् ॥ ९ ॥
+विप्रः क्षेमाश्रमं प्राप्तो गच्छत्य् अक्षर-सात्मताम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -291,7 +291,7 @@ The person leading the Garhasthya mode of life should, after studying the Vedas,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वदारतुष्टस्त्वृतुकालगामी  
+स्वदार–तुष्टस्त्वृतुकालगामी  
 नियोगसेवी न शठो न जिह्मः।  
 मिताशनो देवरतः कृतज्ञः  
 सत्यो मृदुश्चानृशंसः क्षमावान् ॥ ११ ॥
@@ -351,7 +351,7 @@ The person leading the Garhasthya mode of life should, after studying the Vedas,
 
 अथात्र नारायणगीतमाहु-  
 र्महर्षयस्तात महानुभावाः ।  
-महार्थमत्यन्ततपःप्रयुक्तं  
+महार्थम् अत्यन्त-तपः-प्रयुक्तं  
 तदुच्यमानं हि मया निबोध ॥ १३ ॥
 </details>
 
@@ -428,7 +428,7 @@ He should be satisfied with his own wedded wife and should never approach her ex
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं हि यो ब्राह्मणो यज्ञशीलो  
-गार्हस्थ्यमध्यावसते यथावत् ।  
+गार्हस्थ्यम् अध्यावसते यथावत् ।  
 गृहस्थवृत्तिं प्रविशोध्य सम्यक्  
 स्वर्गे विशुद्धं फलमाप्नुते सः ॥ १६ ॥
 </details>
@@ -462,7 +462,7 @@ He should always be hospitable to the Brahmanas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य देहपरित्यागादिष्टाः कामाक्षया मताः।  
-आनन्त्यायोपतिष्ठन्ति सर्वतोऽक्षिशिरोमुखाः ॥ १७ ॥
+आनन्त्यायोपतिष्ठन्ति सर्वतो ऽक्षिशिरो-मुखाः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -500,7 +500,7 @@ In this connection, the illustrious and great Rishis cite a verse sung by Naraya
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्मरन्नेको जपन्नेकः सर्वानेको युधिष्ठिर।  
-एकस्मिन्नेव चाचार्ये शुश्रूषुर्मलपङ्कवान् ॥ १८ ॥
+एकस्मिन्नेव चाचार्ये शुश्रूषुर् मल-पङ्कवान् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

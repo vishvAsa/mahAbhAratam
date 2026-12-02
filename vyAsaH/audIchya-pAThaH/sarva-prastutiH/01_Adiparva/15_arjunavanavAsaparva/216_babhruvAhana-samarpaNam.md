@@ -238,8 +238,8 @@ _वैशम्पायनजी कहते हैं—_ वीरवर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शतं शतसहस्रं तु सर्वमक्षय्यवाचकम्।  
-परिमाणं शतं त्वेतन्नेदमक्षय्यवाचकम् ॥ ८ ॥
+शतं शतसहस्रं तु सर्वम् अक्षय्यवाचकम्।  
+परिमाणं शतं त्वेतन्नेदम् अक्षय्य-वाचकम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -613,7 +613,7 @@ Freeing those sacred waters (from the danger for which they had been notorious),
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यामजनयत् पुत्रं राजानं बभ्रुवाहनम्।  
-तं दृष्ट्वा पाण्डवो राजंश्चित्रवाहनमब्रवीत् ॥ २४ ॥
+तं दृष्ट्वा पाण्डवो राजंश्चित्र-वाहनम् अब्रवीत् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -821,7 +821,7 @@ Arrived there, he beheld on the throne the son he had begotten upon Chitrangada,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विप्रयोगेन संतापं मा कृथास्त्वमनिन्दिते।  
-चित्राङ्गदामेवमुक्त्वा गोकर्णमभितोऽगमत् ॥ ३४ ॥
+चित्राङ्गदाम् एवम् उक्त्वा गोकर्णमभितोऽगमत् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

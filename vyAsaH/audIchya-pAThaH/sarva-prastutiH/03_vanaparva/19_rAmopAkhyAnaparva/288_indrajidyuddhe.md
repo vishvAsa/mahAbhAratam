@@ -117,7 +117,7 @@ Having the power of appearing and vanishing at thy will, slay thou, O smiter of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रामलक्ष्मणसुग्रीवाः शरस्पर्शं न तेऽनघ।  
+राम-लक्ष्मण-सुग्रीवाः शरस्पर्शं न तेऽनघ।  
 समर्थाः प्रतिसोढुं च कुतस्तदनुयायिनः ॥ ५ ॥
 </details>
 
@@ -199,7 +199,7 @@ Slaying my enemies with all their army by means of thy keen-edged shafts, enhanc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तः स तथेत्युक्त्वा रथमास्थाय दंशितः।  
-प्रययाविन्द्रजिद् राजंस्तूर्णमायोधनं प्रति ॥ ८ ॥
+प्रययाविन्द्रजिद् राजंस्तूर्णम् आयोधनं प्रति ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -276,7 +276,7 @@ And Lakshmana, thus challenged, rushed towards that Rakshasa, with his bow and a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोः समभवद् युद्धं सुमहज्जयगृद्धिनोः।  
-दिव्यास्त्रविदुषोस्तीव्रमन्योन्यस्पर्धिनोस्तदा ॥ ११ ॥
+दिव्यास्त्र-विदुषोस् तीव्रम् अन्योन्य-स्पर्धिनोस्तदा ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -352,10 +352,10 @@ And the encounter that took place between those warriors that defied each other'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते निकृत्ताः शरैस्तीक्ष्णैर्न्यपतन् धरणीतले।  
+ते निकृत्ताः शरैस् तीक्ष्णैर् न्यपतन् धरणीतले।  
 तमङ्गदो वालिसुतः श्रीमानुद्यम्य पादपम् ॥ १४ ॥  
 अभिद्रुत्य महावेगस्ताडयामास मूर्धनि ।  
-तस्येन्द्रजिदसम्भ्रान्तः प्रासेनोरसि वीर्यवान् ॥ १५ ॥  
+तस्येन्द्रजिद् असम्भ्रान्तः प्रासेनोरसि वीर्यवान् ॥ १५ ॥  
 प्रहर्तुमैच्छत् तं चास्य प्रासं चिच्छेद लक्ष्मणः।
 </details>
 
@@ -455,7 +455,7 @@ And hurled in wrath by Angada for the destruction of Indrajit, that tree, O son 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽङ्गदेन रुषोत्सृष्टो वधायेन्द्रजितस्तरुः ॥ १८ ॥  
+सोऽङ्गदेन रुषोत्सृष्टो वधायेन्द्र-जितस् तरुः ॥ १८ ॥  
 जघानेन्द्रजितः पार्थ रथं साश्वं ससारथिम्।
 </details>
 
@@ -658,7 +658,7 @@ And seeking that invisible warrior who was ceaselessly showering his arrows, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तांश्च तौ चाप्यदृश्यः स शरैर्विव्याध राक्षसः ॥ २५ ॥  
-स भृशं ताडयामास रावणिर्माययाऽऽवृतः।
+स भृशं ताडयामास रावणिर् माययाऽऽवृतः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

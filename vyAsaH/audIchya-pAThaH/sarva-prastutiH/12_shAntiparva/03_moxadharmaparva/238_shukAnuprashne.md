@@ -87,7 +87,7 @@ The doubt to which we refer is this: whether acts are obligatory or whether they
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र वेदविधिः स स्याज्ज्ञानं चेत् पुरुषं प्रति।  
-उपपत्त्युपलब्धिभ्यां वर्णयिष्यामि तच्छृणु ॥ ३ ॥
+उपपत्त्य्-उपलब्धिभ्यां वर्णयिष्यामि तच्छृणु ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -422,7 +422,7 @@ In consequence, however, of the duration of life being decreased in Dwapara, tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्मान्तर्हिता वेदा वेदधर्मास्तथाऽऽश्रमाः ।  
+अधर्मान्तर्हिता वेदा वेद-धर्मास् तथाऽऽश्रमाः ।  
 विक्रियन्ते स्वधर्मस्थाः स्थावराणि चराणि च ॥ १७ ॥
 </details>
 
@@ -472,7 +472,7 @@ Through (universal) iniquity the Vedas disappear and with them all the duties in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निश्चितं कालनानात्वमनादिनिधनं च यत्।  
+निश्चितं कालनानात्वम् अनादि-निधनं च यत्।  
 कीर्तितं यत् पुरस्तान्मे सूते यच्चात्ति च प्रजाः ॥ १९ ॥
 </details>
 

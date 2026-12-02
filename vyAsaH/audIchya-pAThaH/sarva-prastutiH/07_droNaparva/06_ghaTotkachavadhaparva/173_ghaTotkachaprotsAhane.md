@@ -24,7 +24,7 @@ title_full = "173 कर्णद्वारा धृष्टद्युम�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कर्णो रणे दृष्ट्वा पार्षतं परवीरहा।  
-आजघानोरसि शरैर्दशभिर्मर्मभेदिभिः ॥ १ ॥
+आजघानोरसि शरैर्दशभिर् मर्म-भेदिभिः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -74,7 +74,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावन्योन्यं शरैः संख्ये संछाद्य सुमहारथैः।  
-पुनः पूर्णायतोत्सृष्टैर्विव्यघाते परस्परम् ॥ ३ ॥
+पुनः पूर्णायतोत्सृष्टैर् विव्यघाते परस्परम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -151,7 +151,7 @@ You are beholding with indifference the slaughter of my army by the forces of th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृष्टद्युम्नस्तु विरथो हताश्वो हतसारथिः।  
-गृहीत्वा परिघं घोरं कर्णस्याश्वानपीपिषत् ॥ ६ ॥
+गृहीत्वा परिघं घोरं कर्णस्याश्वान् अपीपिषत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -177,7 +177,7 @@ You are beholding with indifference the slaughter of my army by the forces of th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विद्धश्च बहुभिस्तेन शरैराशीविषोपमैः ।  
-ततो युधिष्ठिरानीकं पद्भ्यामेवान्वपद्यत ॥ ७ ॥
+ततो युधिष्ठिरानीकं पद्भ्याम् एवान्व-पद्यत ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -348,7 +348,7 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पतितास्तुरगेभ्यश्च गजेभ्यश्च महीतले ।  
-रथेभ्यश्च नरास्तूर्णमदृश्यन्त ततस्ततः ॥ १५ ॥
+रथेभ्यश्च नरास् तूर्णम् अदृश्यन्त ततस्ततः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -408,7 +408,7 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाज्ञासिषुर्धावमाना बहवश्च महारथाः ।  
-संछिन्नान्यात्मगात्राणि वाहनानि च संयुगे ॥ १८ ॥
+संछिन्नान्यात्म-गात्राणि वाहनानि च संयुगे ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -428,7 +428,7 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमानाः समरे पञ्चालाः सृञ्जयैः सह।  
-तृणप्रस्पन्दनाच्चापि सूतपुत्रं स्म मेनिरे ॥ १९ ॥
+तृण-प्रस्पन्दनाच्चापि सूतपुत्रं स्म मेनिरे ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -504,8 +504,8 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवेक्षमाणास्त्वन्योन्यं सुसम्मूढा विचेतसः ।  
-नाशक्नुवन्नवस्थातुं काल्यमाना महात्मना ॥ २२ ॥
+अवेक्षमाणास् त्व् अन्योन्यं सुसम्मूढा विचेतसः ।  
+नाशक्नुवन्न् अवस्थातुं काल्यमाना महात्मना ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -608,7 +608,7 @@ Thus pierced by the goad of speech of thy son, those two heroes once more engage
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्णसायकनुन्नानां क्रोशतामेष निःस्वनः ।  
-अनिशं श्रूयते पार्थ त्वद्बन्धूनामनाथवत् ॥ २६ ॥
+अनिशं श्रूयते पार्थ त्वद्-बन्धूनाम् अनाथवत् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -715,7 +715,7 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रोणसायकनुन्नानां भग्नानां मधुसूदन ।  
-कर्णेन त्रास्यमानानामवस्थानं न विद्यते ॥ ३१ ॥
+कर्णेन त्रास्यमानानाम् अवस्थानं न विद्यते ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -810,7 +810,7 @@ In that impervious wall of Kauravas around the grandson of Sini, these also stat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्यामि कर्णं कौन्तेय देवराजमिवाहवे।  
-विचरन्तं नरव्याघ्रमतिमानुषविक्रमम् ॥ ३५ ॥
+विचरन्तं नर-व्याघ्रम् अतिमानुष-विक्रमम् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -976,7 +976,7 @@ Thus afflicted by that illustrious hero, the Pandava host, that night, O king, f
 
 कवची सशरः खड्गी सधन्वा च विशाम्पते।  
 अभिवाद्य ततः कृष्णं पाण्डवं च धनंजयम्।  
-अब्रवीच्च तदा कृष्णमयमस्म्यनुशाधि माम् ॥ ४३ ॥
+अब्रवीच्च तदा कृष्णम् अयमस्म्यनुशाधि माम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1221,7 +1221,7 @@ Accompanied by all the forces and arraying then, in good order, both of us, with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इच्छन्ति पितरः पुत्रान् स्वार्थहेतोर्घटोत्कच।  
+इच्छन्ति पितरः पुत्रान् स्वार्थ-हेतोर् घटोत्कच।  
 इहलोकात् परे लोके तारयिष्यन्ति ये हिताः ॥ ५४ ॥
 </details>
 
@@ -1286,7 +1286,7 @@ On that terrible night when the world was enveloped with gloom and dust, the com
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रात्रौ हि राक्षसा भूयो भवन्त्यमितविक्रमाः।  
+रात्रौ हि राक्षसा भूयो भवन्त्य्-अमित-विक्रमाः।  
 बलवन्तः सुदुर्धर्षाः शूरा विक्रान्तचारिणः ॥ ५७ ॥
 </details>
 
@@ -1307,7 +1307,7 @@ On that terrible night when the world was enveloped with gloom and dust, the com
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जहि कर्णं महेष्वासं निशीथे मायया रणे।  
-पार्था द्रोणं वधिष्यन्ति धृष्टद्युम्नपुरोगमाः ॥ ५८ ॥
+पार्था द्रोणं वधिष्यन्ति धृष्टद्युम्न-पुरोगमाः ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1520,7 +1520,7 @@ And as the Pandavas, O king, and the Kauravas, contended with each other in batt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा महाबाहुर्हैडिम्बिर्वरवीरहा ।  
+एवमुक्त्वा महा-बाहुर्-हैडिम्बिर् वरवीरहा ।  
 अभ्ययात् तुमुले कर्णं तव सैन्यं विभीषयन् ॥ ६६ ॥
 </details>
 

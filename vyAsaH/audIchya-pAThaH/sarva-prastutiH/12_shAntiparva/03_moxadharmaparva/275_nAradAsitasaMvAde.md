@@ -23,7 +23,7 @@ title_full = "275 जीवात्माके देहाभिमानस�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ।  
 नारदस्य च संवादं देवलस्यासितस्य च ॥ १ ॥
 </details>
 
@@ -103,7 +103,7 @@ _नारदजीने पूछा—_ ब्रह्मन्! इस स�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 येभ्यः सृजति भूतानि काले भावप्रचोदितः।  
-महाभूतानि पञ्चेति तान्याहुर्भूतचिन्तकाः ॥ ४ ॥
+महाभूतानि पञ्चेति तान्याहुर्भूत-चिन्तकाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -204,7 +204,7 @@ Know, O Narada, that these five are eternal, indestructible, and without beginni
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नोपपत्त्या न वा युक्त्या त्वसद् ब्रूयादसंशयम्।  
-वेत्थैतानभिनिर्वृत्तान् षडेते यस्य राशयः ॥ ८ ॥
+वेत्थैतान् अभिनिर्वृत्तान् षडेते यस्य राशयः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -275,8 +275,8 @@ His body is made of earth; his ear has its origin in space; his eye hath light f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य भूमिमयो देहः श्रोत्रमाकाशसम्भवम्।  
-सूर्याच्चक्षुरसुर्वायोरद्भ्यस्तु खलु शोणितम् ॥ ११ ॥
+तस्य भूमिमयो देहः श्रोत्रम् आकाश-सम्भवम्।  
+सूर्याच्चक्षुर् असुर्वायोर् अद्भ्यस् तु खलु शोणितम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,7 +396,7 @@ Form, scent, taste, touch, and sound, are the five properties that are (respecti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्तमिन्द्रियसंघातात् परं तस्मात् परं मनः।  
+चित्तम् इन्द्रिय-संघातात् परं तस्मात् परं मनः।  
 मनसस्तु परा बुद्धिः क्षेत्रज्ञो बुद्धितः परः ॥ १६ ॥
 </details>
 
@@ -423,9 +423,9 @@ The five senses, Chitta, Mind and Understanding (which is the eighth in the tale
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूर्वं चेतयते जन्तुरिन्द्रियैर्विषयान् पृथक्।  
+पूर्वं चेतयते जन्तुर् इन्द्रियैर् विषयान् पृथक्।  
 विचार्य मनसा पश्चादथ बुद्ध्या व्यवस्यति।  
-इन्द्रियैरुपलब्धार्थान् बुद्धिमांस्तु व्यवस्यति ॥ १७ ॥
+इन्द्रियैर् उपलब्धार्थान् बुद्धिमांस्तु व्यवस्यति ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -450,8 +450,8 @@ The mouth is spoken of as an organ of action because it contains the apparatus o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्तमिन्द्रियसंघातं मनो बुद्धिस्तथाष्टमी ।  
-अष्टौ ज्ञानेन्द्रियाण्याहुरेतान्यध्यात्मचिन्तकाः ॥ १८ ॥
+चित्तम् इन्द्रिय-संघातं मनो बुद्धिस्तथाष्टमी ।  
+अष्टौ ज्ञानेन्द्रियाण्याहुरेतान्यध्यात्म-चिन्तकाः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -541,7 +541,7 @@ These then are the names of the six organs of action according to the (approved)
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बलं षष्ठं षडेतानि वाचा सम्यग्यथा मम।  
-ज्ञानचेष्टेन्द्रियगुणाः सर्वेषां शब्दिता मया ॥ २२ ॥
+ज्ञान-चेष्टेन्द्रिय-गुणाः सर्वेषां शब्दिता मया ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -566,7 +566,7 @@ I have now mentioned to thee the names of all the organs of knowledge and of act
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियाणां स्वकर्मेभ्यः श्रमादुपरमो यदा।  
-भवतीन्द्रियसंत्यागादथ स्वपिति वै नरः ॥ २३ ॥
+भवतीन्द्रिय-संत्यागाद् अथ स्वपिति वै नरः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -616,7 +616,7 @@ If, when the functions of these organs are suspended, the functions of the mind 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सात्त्विकाश्चैव ये भावास्तथा तामसराजसाः।  
-कर्मयुक्तान् प्रशंसन्ति सात्त्विकानितरांस्तथा ॥ २५ ॥
+कर्मयुक्तान् प्रशंसन्ति सात्त्विकान् इतरांस् तथा ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -660,7 +660,7 @@ During wakefulness there are three states of the mind, viz., that connected with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जन्तुष्वेकतमेष्वेवं भावा ये विधिमास्थिताः।  
+जन्तुष्वेकतमेष्व् एवं भावा ये विधिमास्थिताः।  
 भावयोरीप्सितं नित्यं प्रत्यक्षं गमनं तयोः ॥ २७ ॥
 </details>
 
@@ -730,7 +730,7 @@ That is eternal, and that is desirable.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऊष्मणा सह विंशो वा संघातः पाञ्चभौतिकः।  
-महान् संधारयत्येतच्छरीरं वायुना सह ॥ ३१ ॥
+महान् संधारयत्य् एतच्छरीरं वायुना सह ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -813,7 +813,7 @@ There are five organs of knowledge, and five of actions; with muscular power, mi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र नैवानुतप्यन्ते प्राज्ञा निश्चितनिश्चयाः।  
-कृपणास्त्वनुतप्यन्ते जनाः सम्बन्धदर्शिनः ॥ ३५ ॥
+कृपणास्त्व्-अनुतप्यन्ते जनाः सम्बन्धदर्शिनः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -893,7 +893,7 @@ there is none again that may be said to belong to him. He is always alone, and h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुण्यपापमयं देहं क्षपयन् कर्मसंक्षयात्।  
-क्षीणदेहः पुनर्देही ब्रह्मत्वमुपगच्छति ॥ ३८ ॥
+क्षीणदेहः पुनर्देही ब्रह्मत्वम् उपगच्छति ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

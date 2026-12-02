@@ -349,7 +349,7 @@ Beholding her thus, the god of gods, that lord of lords, became silent.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपसृत्याप्रतिश्रुत्य प्रजासंहरणं तदा ।  
-त्वरमाणेव राजेन्द्र मृत्युर्धेनुकमभ्यगात् ॥ १५ ॥
+त्वरमाणेव राजेन्द्र मृत्युर् धेनुकमभ्यगात् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -635,7 +635,7 @@ This other wish that is in thy heart I grant thee.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीत् पुनर्मृत्युर्भगवन्तं पितामहम् ।  
+ततोऽब्रवीत् पुनर्मृत्युर् भगवन्तं पितामहम् ।  
 न हरेयं प्रजा देव पुनश्चाहं प्रसादये ॥ २६ ॥
 </details>
 
@@ -707,7 +707,7 @@ Those tear drops that I see fallen from thy eyes, and that thou still boldest in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मः सनातनश्च त्वामिहैवानुप्रवेक्ष्यति ।  
+धर्मः सनातनश्च त्वाम् इहैवानुप्रवेक्ष्यति ।  
 अहं च विबुधाश्चैव त्वद्धिते निरताः सदा ॥ २९ ॥
 </details>
 
@@ -844,7 +844,7 @@ The element called wind, that is endued with terrible energy and mighty prowess 
 
 सर्वेषां त्वं प्राणिनामन्तकाले  
 कामक्रोधौ सहितौ योजयेथाः ।  
-एवं धर्मस्त्वामुपैष्यत्यमेयो  
+एवं धर्मस् त्वाम् उपैष्यत्य् अमेयो  
 न चाधर्मं लप्स्यसे तुल्यवृत्तिः ॥ ३५ ॥
 </details>
 
@@ -1026,7 +1026,7 @@ Similarly, all mortal creatures also (when they acquire sufficient merit), succe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वे देवा मर्त्यसंज्ञाविशिष्टाः  
+सर्वे देवा मर्त्य-संज्ञा-विशिष्टाः  
 सर्वे मर्त्या देवसंज्ञाविशिष्टाः ।  
 तस्मात् पुत्रं मा शुचो राजसिंह  
 पुत्रः स्वर्गं प्राप्य ते मोदते ह ॥ ४१ ॥

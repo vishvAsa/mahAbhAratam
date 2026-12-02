@@ -93,7 +93,7 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एते प्रमत्तं पुरुषमप्रमत्तास्तुदन्ति च।  
+एते प्रमत्तं पुरुषम् अप्रमत्तास् तुदन्ति च।  
 वृका इव विलुम्पन्ति दृष्ट्‌वैव पुरुषं बलात् ॥ ४ ॥
 </details>
 
@@ -146,7 +146,7 @@ Indeed, as soon as they see a person, they assail him powerfully like wolves jum
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेषामुदयं स्थानं क्षयं च पृथिवीपते।  
-हन्त ते कथयिष्यामि क्रोधस्योत्पत्तिमादितः ॥ ६ ॥  
+हन्त ते कथयिष्यामि क्रोधस्योत्पत्तिम् आदितः ॥ ६ ॥  
 यथातत्त्वं क्षितिपते तदिहैकमनाः शृणु।
 </details>
 
@@ -311,7 +311,7 @@ In consequence of compassion for all creatures, and of that disregard for all wo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विरुद्धानीह शास्त्राणि ये पश्यन्ति कुरूद्वह।  
-विधित्सा जायते तेषां तत्त्वज्ञानान्निवर्तते ॥ १२ ॥
+विधित्सा जायते तेषां तत्त्व-ज्ञानान्निवर्तते ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -465,7 +465,7 @@ Jealousy springs from lust and delight in low and vulgar people. In consequence 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विभ्रमाल्लोकबाह्यानां द्वेष्यैर्वाक्यैरसम्मतैः ।  
+विभ्रमाल् लोक-बाह्यानां द्वेष्यैर् वाक्यैर् असम्मतैः ।  
 कुत्सा संजायते राजल्ँलोकान् प्रेक्ष्याभिशाम्यति ॥ १८ ॥
 </details>
 

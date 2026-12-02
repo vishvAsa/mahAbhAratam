@@ -176,7 +176,7 @@ The illustrious Purandara, in consequence of his having coveted the body of Ahal
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा समुद्रो नृपते पूर्णो मृष्टस्य वारिणः।  
-ब्राह्मणैरभिशप्तश्च बभूव लवणोदकः ॥ ७ ॥
+ब्राह्मणैर् अभिशप्तश् च बभूव लवणोदकः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -281,7 +281,7 @@ Behold, the sixty thousand sons of Sagara, who came here to adore the Ocean, hav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दण्डकानां महद् राज्यं ब्राह्मणेन विनाशितम्।  
-तालजंघं महाक्षत्रमौर्वेणैकेन नाशितम् ॥ ११ ॥
+तालजंघं महा-क्षत्रमौर्वेणैकेन नाशितम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -366,7 +366,7 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवा ब्राह्मणश्रेष्ठमनुभूतानुपालकम् ।  
+अथवा ब्राह्मण-श्रेष्ठम् अनुभूतानुपालकम् ।  
 कर्तारं जीवलोकस्य कस्माज्जानन् विमुह्यसे ॥ १४ ॥
 </details>
 
@@ -411,7 +411,7 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अण्डजातं तु ब्रह्माणं केचिदिच्छन्त्यपण्डिताः।  
+अण्डजातं तु ब्रह्माणं केचिद् इच्छन्त्य् अपण्डिताः।  
 अण्डाद् भिन्नाद् बभुः शैला दिशोऽम्भःपृथिवी दिवम् ॥ १६ ॥
 </details>
 

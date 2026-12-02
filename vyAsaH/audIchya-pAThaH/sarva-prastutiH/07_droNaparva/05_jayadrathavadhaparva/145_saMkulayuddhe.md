@@ -199,7 +199,7 @@ O tiger among men, this great task should be achieved by me. The ruler of the Si
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं प्रयान्तममोघेषुमुत्पतद्भिरिवाशुगैः ।  
+तं प्रयान्तममोघेषुमुत्पतद्भिर् इवाशुगैः ।  
 त्वरमाणा महाराज सेनामुख्याः समाद्रवन् ॥ ८ ॥
 </details>
 
@@ -250,7 +250,7 @@ Then, O king, many leaders of the Kuru army, such as Duryodhana and Karna and Vr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समासाद्य च बीभत्सुः सैन्धवं समुपस्थितम्।  
-नेत्राभ्यां क्रोधदीप्ताभ्यां सम्प्रैक्षन्निर्दहन्निव ॥ १० ॥
+नेत्राभ्यां क्रोधदीप्ताभ्यां सम्प्रैक्षन् निर्दहन्न् इव ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -308,7 +308,7 @@ O foremost of men, the day is about to expire, strike now the foe with clouds of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं स वैकर्तन युद्धकालो  
-विदर्शयस्वात्मबलं महात्मन् ।  
+विदर्शयस्वात्म-बलं महात्मन् ।  
 यथा न वध्येत रणेऽर्जुनेन  
 जयद्रथः कर्ण तथा कुरुष्व ॥ १२ ॥
 </details>
@@ -585,7 +585,7 @@ Partha will not even get at Jayadratha in battle, O giver of honours.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स त्वं कर्ण मया सार्धं शूरैश्चान्यैर्महारथैः।  
+स त्वं कर्ण मया सार्धं शूरैश् चान्यैर् महारथैः।  
 द्रौणिना त्वं हि सहितो मद्रेशेन कृपेण च ॥ २३ ॥  
 युध्यस्व यत्नमास्थाय परं पार्थेन संयुगे।
 </details>
@@ -1008,7 +1008,7 @@ And Vibhatsu also cut off the trunks of elephants and the necks of steeds and th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कक्षमग्निरिवोद्धूतः प्रदहंस्तव वाहिनीम् ॥ ३८ ॥  
+कक्षमग्निर् इवोद्धूतः प्रदहंस्तव वाहिनीम् ॥ ३८ ॥  
 अचिरेण महीं पार्थश्चकार रुधिरोत्तराम्।
 </details>
 
@@ -1162,9 +1162,9 @@ Then Duryodhana and Karna and Vrishasena and the ruler of the Madras, and Aswatt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नृत्यन्तं रथमार्गेषु धनुर्ज्यातलनिःस्वनैः ।  
+नृत्यन्तं रथमार्गेषु धनुर्-ज्यातल-निःस्वनैः ।  
 संग्रामकोविदं पार्थं सर्वे युद्धविशारदाः ॥ ४४ ॥  
-अभीताः पर्यवर्तन्त व्यादितास्यमिवान्तकम् ।
+अभीताः पर्यवर्तन्त व्यादितास्यम् इवान्तकम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1190,8 +1190,8 @@ Then Duryodhana and Karna and Vrishasena and the ruler of the Madras, and Aswatt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सैन्धवं पृष्ठतः कृत्वा जिघांसन्तोऽच्युतार्जुनौ ॥ ४५ ॥  
-सूर्यास्तमनमिच्छन्तो लोहितायति भास्करे ।
+सैन्धवं पृष्ठतः कृत्वा जिघांसन्तो ऽच्युतार्जुनौ ॥ ४५ ॥  
+सूर्यास् तमनमिच्छन्तो लोहितायति भास्करे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1221,7 +1221,7 @@ All those warriors, skilled in battle, placing the ruler of the Sindhus at their
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते भुजैर्भोगिभोगाभैर्धनूंष्यानम्य सायकान् ॥ ४६ ॥  
+ते भुजैर्भोगिभोगाभैर् धनूंष्यानम्य सायकान् ॥ ४६ ॥  
 मुमुचुः सूर्यरश्म्याभान् शतशः फाल्गुनं प्रति।
 </details>
 
@@ -1252,7 +1252,7 @@ Desirous of his (speedy) setting, the Kaurava warriors, bending their bows with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तानस्यमानांश्च किरीटी युद्धदुर्मदः ॥ ४७ ॥  
+ततस् तानस्यमानांश्च किरीटी युद्धदुर्मदः ॥ ४७ ॥  
 द्विधा त्रिधाष्टधैकैकं छित्त्वा विव्याध तान् रथान्।
 </details>
 
@@ -1519,7 +1519,7 @@ And soon they caused their cars to be drawn up in a serried line around Arjuna.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्लिष्टं च सर्वतश्चक्रू रथमण्डलमाशु ते ॥ ५६ ॥  
-सूर्यास्तमनमिच्छन्तस्त्वरमाणा महारथाः ।
+सूर्यास्तमनमिच्छन्तस्त्व् अरमाणा महारथाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1545,7 +1545,7 @@ And soon they caused their cars to be drawn up in a serried line around Arjuna.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त एनमभिनर्दन्तो विधुन्वाना धनूंषि च ॥ ५७ ॥  
-सिषिचुर्मार्गणैस्तीक्ष्णैर्गिरिं मेघा इवाम्बुभिः ।
+सिषिचुर्मार्गणैस् तीक्ष्णैर्गिरिं मेघा इवाम्बुभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1778,7 +1778,7 @@ Then Satwata, O sire, pierced Karna with three arrows. And Bhimasena pierced him
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 फाल्गुनस्तु महाबाहुः कर्णं वैकर्तनं रणे ॥ ६५ ॥  
-सायकानां शतेनैव सर्वमर्मस्वताडयत् ।
+सायकानां शतेनैव सर्वम् अर्म-स्वताडयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1810,7 +1810,7 @@ Drona's son, however, with a crescent-shaped arrow, cut off that shaft as it cou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुधिरोक्षितसर्वाङ्गः सूतपुत्रः प्रतापवान् ॥ ६६ ॥  
+रुधि-रोक्षित-सर्वाङ्गः सूतपुत्रः प्रतापवान् ॥ ६६ ॥  
 शरैः पञ्चाशता वीरः फाल्गुनं प्रत्यविध्यत।  
 तस्य तल्लाघवं दृष्ट्वा नामृष्यत रणेऽर्जुनः ॥ ६७ ॥
 </details>
@@ -1846,7 +1846,7 @@ Endued with great prowess, the Suta's son, then, O king, took up another bow, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पार्थो धनुश्छित्त्वा विव्याधैनं स्तनान्तरे।  
-सायकैर्नवभिर्वीरस्त्वरमाणो धनंजयः ॥ ६८ ॥
+सायकैर्नवभिर् वीरस् त्वरमाणो धनंजयः ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1866,7 +1866,7 @@ Endued with great prowess, the Suta's son, then, O king, took up another bow, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथान्यद् धनुरादाय सूतपुत्रः प्रतापवान्।  
-सायकैरष्टसाहस्रैश्छादयामास पाण्डवम् ॥ ६९ ॥
+सायकैर् अष्ट-साहस्रैश्छादयाम् आस पाण्डवम् ॥ ६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2119,7 +2119,7 @@ And applauded by Siddhas, Charnas and Pannagas, they fought with each other, O k
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दुर्योधनो राजंस्तावकानभ्यभाषत ॥ ७९ ॥  
+ततो दुर्योधनो राजंस् तावकान् अभ्यभाषत ॥ ७९ ॥  
 यत्नाद् रक्षत राधेयं नाहत्वा समरेऽर्जुनम्।  
 निवर्तिष्यति राधेय इति मामुक्तवान् वृषः ॥ ८० ॥
 </details>
@@ -2304,7 +2304,7 @@ And the ruler of the Sindhus pierced each with four arrows, and Vrishasena also 
 
 तथैव तान् प्रत्यविध्यत् कुन्तीपुत्रो धनंजयः।  
 द्रोणपुत्रं चतुःषष्ट्या मद्रराजं शतेन च ॥ ८८ ॥  
-सैन्धवं दशभिर्बाणैर्वृषसेनं त्रिभिः शरैः।  
+सैन्धवं दशभिर्बाणैर् वृष-सेनं त्रिभिः शरैः।  
 शारद्वतं च विंशत्या विद्ध्वा पार्थो ननाद ह ॥ ८९ ॥
 </details>
 
@@ -2331,8 +2331,8 @@ Kunti's son, Dhananjaya, pierced all of them in return. Indeed, piercing Drona's
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते प्रतिज्ञाप्रतीघातमिच्छन्तः सव्यसाचिनः ।  
-सहितास्तावकास्तूर्णमभिपेतुर्धनंजयम् ॥ ९० ॥
+ते प्रतिज्ञा-प्रतीघातमिच्छन्तः सव्यसाचिनः ।  
+सहिता-स्तावकास् तूर्णम् अभिपेतुर् धनं-जयम् ॥ ९० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2416,7 +2416,7 @@ Then Arjuna, frightening the Dhartarashtras, invoked into existence the Varuna w
 
 राज्यप्रेप्सुः सव्यसाची कुरूणां  
 स्मरन् क्लेशान् द्वादशवर्षवृत्तान् ।  
-गाण्डीवमुक्तैरिषुभिर्महात्मा  
+गाण्डीवमुक्तैर् इषुभिर् महात्मा  
 सर्वा दिशो व्यावृणोदप्रमेयः ॥ ९३ ॥
 </details>
 
@@ -2469,8 +2469,8 @@ Then the illustrious Kiritin, that subjugator of (hostile) ranks, dispersing the
 
 ततः किरीटी महता महायशाः  
 शरासनेनास्य शराननीकजित् ।  
-हयप्रवेकोत्तमनागधूर्गतान्  
-कुरुप्रवीरानिषुभिर्व्यपातयत् ॥ ९५ ॥
+हय-प्रवेकोत्तमनागधूर्गतान्  
+कुरु-प्रवीरानिषुभिर् व्यपातयत् ॥ ९५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2531,8 +2531,8 @@ Then many kings, taking up heavy maces and clubs of iron and swords and darts an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो युगान्ताभ्रसमस्वनं मह-  
-न्महेन्द्रचापप्रतिमं च गाण्डिवम् ।  
+ततो युगान्ताभ्र-समस्वनं मह-  
+न्महेन्द्र-चाप-प्रतिमं च गाण्डिवम् ।  
 चकर्ष दोर्भ्यां विहसन् भृशं ययौ  
 दहंस्त्वदीयान् यमराष्ट्रवर्धनः ॥ १७ ॥
 </details>
@@ -2562,7 +2562,7 @@ Then Arjuna, bending with his arms his formidable bow Gandiva which resembled th
 
 स तानुदीर्णान् सरथान् सवारणान्  
 पदातिसङ्घांश्च महाधनुर्धरः ।  
-विपन्नसर्वायुधजीवितान् रणे  
+विपन्न–सर्वायुध-जीवितान् रणे  
 चकार वीरो यमराष्ट्रवर्धनान् ॥ ९८ ॥
 </details>
 

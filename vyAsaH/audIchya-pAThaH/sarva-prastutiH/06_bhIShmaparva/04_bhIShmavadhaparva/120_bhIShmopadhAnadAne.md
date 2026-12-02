@@ -342,7 +342,7 @@ Beholding Bhishma, the son of Santanu, with his standard overthrown and his armo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-खं तमःसंवृतमभूदासीद् भानुर्गतप्रभः ।  
+खं तमः-संवृतमभूद् आसीद् भानुर्गतप्रभः ।  
 ररास पृथिवी चैव भीष्मे शान्तनवे हते ॥ १२ ॥
 </details>
 
@@ -640,7 +640,7 @@ Beholding Bhishma fallen, thy son Dussasana, with great speed, entered the divis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमायान्तमभिप्रेक्ष्य कुरवः पर्यवारयन् ।  
+तमायान्तम् अभिप्रेक्ष्य कुरवः पर्यवारयन् ।  
 दुःशासनं महाराज किमयं वक्ष्यतीति च ॥ २५ ॥
 </details>
 
@@ -861,7 +861,7 @@ Then Santanu's son Bhishma of righteous soul addressed the Pandavas and the Kuru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्त्र्याथ तानेवं शिरसा लम्बताब्रवीत्।  
-शिरो मे लम्बतेऽत्यर्थमुपधानं प्रदीयताम् ॥ ३४ ॥
+शिरो मे लम्बते ऽत्यर्थमुपधानं प्रदीयताम् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -910,7 +910,7 @@ Let a pillow be given to me!--The kings (standing there) then fetched many excel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथाब्रवीन्नरव्याघ्रः प्रहसन्निव तान् नृपान्।  
+अथाब्रवीन् नर-व्याघ्रः प्रहसन्निव तान् नृपान्।  
 नैतानि वीरशय्यासु युक्तरूपाणि पार्थिवाः ॥ ३६ ॥
 </details>
 
@@ -935,7 +935,7 @@ The grandsire, however, desired them not.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो वीक्ष्य नरश्रेष्ठमभ्यभाषत पाण्डवम्।  
+ततो वीक्ष्य नर-श्रेष्ठमभ्यभाषत पाण्डवम्।  
 धनंजयं दीर्घबाहुं सर्वलोकमहारथम् ॥ ३७ ॥
 </details>
 
@@ -1004,7 +1004,7 @@ Give me a pillow such as thou regardest to be fit!--'"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समारोप्य महच्चापमभिवाद्य पितामहम् ।  
-नेत्राभ्यामश्रुपूर्णाभ्यामिदं वचनमब्रवीत् ॥ ३९ ॥
+नेत्राभ्यामश्रुपूर्णाभ्याम् इदं वचनमब्रवीत् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1056,7 +1056,7 @@ _संजय कहते हैं—_ राजन्! तब अर्जु
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमब्रवीच्छान्तनवः शिरो मे तात लम्बते।  
+तम् अब्रवीच् छान्तनवः शिरो मे तात लम्बते।  
 उपधानं कुरुश्रेष्ठ फाल्गुनोपदधत्स्व मे ॥ ४१ ॥
 </details>
 
@@ -1089,7 +1089,7 @@ What shall I do, O grandsire!--Unto him Santanu's son said,--My head, O sire, ha
 
 शयनस्यानुरूपं वै शीघ्रं वीर प्रयच्छ मे।  
 त्वं हि पार्थ समर्थो वै श्रेष्ठः सर्वधनुष्मताम् ॥ ४२ ॥  
-क्षत्रधर्मस्य वेत्ता च बुद्धिसत्त्वगुणान्वितः।
+क्षत्रधर्मस्य वेत्ता च बुद्धि-सत्त्व-गुणान् वितः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1123,7 +1123,7 @@ Thou O Partha, art competent, thou art the foremost of all wielders of bows! Tho
 फाल्गुनोऽपि तथेत्युक्त्वा व्यवसायमरोचयत् ॥ ४३ ॥  
 गृह्यानुमन्त्र्य गाण्डीवं शरान् संनतपर्वणः।  
 अनुमान्य महात्मानं भरतानां महारथम् ॥ ४४ ॥  
-त्रिभिस्तीक्ष्णैर्महावेगैरन्वगृह्णाच्छिरः शरैः ।
+त्रिभिस् तीक्ष्णैर् महावेगैरन्वगृह्णाच्छिरः शरैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1292,7 +1292,7 @@ I have won the most laudable and the highest state ordained in Kshatriya observa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा तु बीभत्सुं सर्वांस्तानब्रवीद् वचः।  
-राज्ञश्च राजपुत्रांश्च पाण्डवानभिसंस्थितान् ॥ ५० ॥
+राज्ञश्च राजपुत्रांश्च पाण्डवानभि-संस्थितान् ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1420,7 +1420,7 @@ Ye kings, lying as I do on a bed of arrows, it is not proper for me to submit no
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपातिष्ठन्नथो वैद्याः शल्योद्धरणकोविदाः ॥ ५५ ॥  
-सर्वोपकरणैर्युक्ताः कुशलैः साधु शिक्षिताः।
+सर्वोपकरणैर् युक्ताः कुशलैः साधु शिक्षिताः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1534,7 +1534,7 @@ With these arrows on my body, ye rulers of men, should I be burnt!'--Hearing the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते विस्मयं जग्मुर्नानाजनपदेश्वराः ॥ ६० ॥  
+ततस्ते विस्मयं जग्मुर् नानाजन-पदेश्वराः ॥ ६० ॥  
 स्थितिं धर्मे परां दृष्ट्वा भीष्मस्यामिततेजसः।
 </details>
 

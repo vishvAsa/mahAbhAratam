@@ -262,7 +262,7 @@ In two of them (viz., the one taken from his own order and the other that is tak
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतोऽविशिष्टस्त्वधमो गुरुदारप्रधर्षकः ।  
-बाह्यं वर्णं जनयति चातुर्वर्ण्यविगर्हितम् ॥ ९ ॥
+बाह्यं वर्णं जनयति चातुर्वर्ण्य-विगर्हितम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -327,7 +327,7 @@ In both of them (viz., the one taken from his own order, and the other from the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शूद्रश्चाण्डालमत्युग्रं वध्यघ्नं बाह्यवासिनम् ।  
+शूद्रश् चाण्डालमत्य्-उग्रं वध्यघ्नं बाह्यवासिनम् ।  
 ब्राह्मण्यां सम्प्रजायन्त इत्येते कुलपांसनाः।  
 एते मतिमतां श्रेष्ठ वर्णसंकरजाः प्रभो ॥ ११ ॥
 </details>
@@ -399,7 +399,7 @@ The duties assigned to him are the charge of bars and bolts for protecting the p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूद्रादायोगवश्चापि वैश्यायां ग्राम्यधर्मिणः ।  
-ब्राह्मणैरप्रतिग्राह्यस्तक्षा स्वधनजीवनः ॥ १३ ॥
+ब्राह्मणैरप्रतिग्राह्यस् तक्षा स्वधनजीवनः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -556,7 +556,7 @@ They are not entitled to possess any kind of wealth.
 
 अगम्यागमनाच्चैव जायते वर्णसंकरः ।  
 बाह्यानामनुजायन्ते सैरन्ध्र्यां मागधेषु च।  
-प्रसाधनोपचारज्ञमदासं दासजीवनम् ॥ १९ ॥
+प्रसाधनोपचार-ज्ञमदासं दासजीवनम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -723,7 +723,7 @@ From the Nishadas again springs up the Madranabha caste whose members are seen t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चाण्डालात् पुल्कसं चापि खराश्वगजभोजिनम्।  
-मृतचैलप्रतिच्छन्नं भिन्नभाजनभोजिनम् ॥ २४ ॥
+मृत-चैल-प्रतिच्छन्नं भिन्नभाजनभोजिनम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -748,7 +748,7 @@ From the Chandalas springs up the caste called Pukkasa whose members are seen to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आयोगवीषु जायन्ते हीनवर्णास्तु ते त्रयः।  
-क्षुद्रो वैदेहकादन्ध्रो बहिर्ग्रामप्रतिश्रयः ॥ २५ ॥  
+क्षुद्रो वैदेहकादन्ध्रो बहिर् ग्राम-प्रतिश्रयः ॥ २५ ॥  
 कारावरो निषाद्यां तु चर्मकारः प्रसूयते।
 </details>
 
@@ -785,9 +785,9 @@ These three castes of very low status are born of women of the Ayogava caste (by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चाण्डालात्‌ पाण्डुसौपाकस्त्वक्सारव्यवहारवान् ॥ २६ ॥  
+चाण्डालात्‌ पाण्डु-सौपाकस् त्वक्-सार-व्यवहारवान् ॥ २६ ॥  
 आहिण्डको निषादेन वैदेह्यां सम्प्रसूयते।  
-चण्डालेन तु सौपाकश्चण्डालसमवृत्तिमान् ॥ २७ ॥
+चण्डालेन तु सौपाकश् चण्डाल-सम-वृत्तिमान् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -902,7 +902,7 @@ From the union of the Nishada with a woman of the Vaidehi caste springs one who 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदृच्छयोपसम्पन्नैर्यज्ञसाधुबहिष्कृतैः ।  
+यद् ऋच्छयोपसम्पन्नैर् यज्ञ–साधु-बहिष्कृतैः ।  
 बाह्या बाह्यैश्च जायन्ते यथावृत्ति यथाश्रयम् ॥ ३१ ॥
 </details>
 
@@ -928,7 +928,7 @@ From the union of the Nishada with a woman of the Vaidehi caste springs one who 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चतुष्पथश्मशानानि शैलांश्चान्यान् वनस्पतीन् ।  
-कार्ष्णायसमलंकारं परिगृह्य च नित्यशः ॥ ३२ ॥
+कार्ष्णाय-समलंकारं परिगृह्य च नित्यशः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -948,7 +948,7 @@ From the union of the Nishada with a woman of the Vaidehi caste springs one who 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वसेयुरेते विज्ञाता वर्तयन्तः स्वकर्मभिः।  
-युञ्जन्तो वाप्यलंकारांस्तथोपकरणानि च ॥ ३३ ॥
+युञ्जन्तो वाप्य-लंकारांस्तथोपकरणानि च ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1130,7 +1130,7 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योनिसंकलुषे जातं नानाभावसमन्वितम् ।  
-कर्मभिः सज्जनाचीर्णैर्विज्ञेया योनिशुद्धता ॥ ४० ॥
+कर्मभिः सज्जनाचीर्णैर् विज्ञेया योनिशुद्धता ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

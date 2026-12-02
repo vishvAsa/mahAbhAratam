@@ -79,7 +79,7 @@ Thou hast also told me, O grandsire of great intelligence, of the exceedingly af
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वारवत्यां यथा चासौ निविशन्त्यां समुद्धृतः।  
-मोक्षहेतुरभूत् कृष्णस्तदप्यवधृतं मया ॥ ३ ॥
+मोक्षहेतुरभूत् कृष्णस् तदप्यवधृतं मया ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -133,7 +133,7 @@ He had to dwell for a tong time at Dwaravati (in the form of a mighty lizard) an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 यथापृच्छत् पद्मयोनिमेतदेव शतक्रतुः ॥ ५ ॥
 </details>
 

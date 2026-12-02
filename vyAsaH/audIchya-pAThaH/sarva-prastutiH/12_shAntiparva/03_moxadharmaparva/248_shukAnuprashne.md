@@ -68,7 +68,7 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बुद्धिरात्मा मनुष्यस्य बुद्धिरेवात्मनाऽऽत्मनि ।  
+बुद्धिरात्मा मनुष्यस्य बुद्धिर् एवात्मनाऽऽत्मनि ।  
 यदा विकुरुते भावं तदा भवति सा मनः ॥ ३ ॥
 </details>
 
@@ -144,7 +144,7 @@ Similarly, when it sees, it becomes the organ of vision, and when it tastes, it 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणि तु तान्याहुस्तेष्वदृश्योऽधितिष्ठति ।  
+इन्द्रियाणि तु तान्याहुस्तेष्व-दृश्यो ऽधितिष्ठति ।  
 तिष्ठती पुरुषे बुद्धिस्त्रिषु भावेषु वर्तते ॥ ६ ॥
 </details>
 
@@ -194,7 +194,7 @@ The senses again, though (apparently different) should all be taken as included 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेयं भावात्मिका भावांस्त्रीनेतानतिवर्तते ।  
+सेयं भावात्मिका भावांस्त्री-नेतानतिवर्तते ।  
 सरितां सागरो भर्ता महावेलामिवोर्मिमान् ॥ ८ ॥
 </details>
 
@@ -241,7 +241,7 @@ The senses, which are engaged in bearing impressions of form, scent etc., should
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वाण्येवानुपूर्व्येण यद् यदानुविधीयते ।  
+सर्वाण्य् एवानुपूर्व्येण यद् यदानुविधीयते ।  
 अविभागगता बुद्धिर्भावे मनसि वर्तते ॥ १० ॥
 </details>
 
@@ -286,8 +286,8 @@ When a particular sense becomes subservient to the Understanding, the latter tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रदीपार्थं मनः कुर्यादिन्द्रियैर्बुद्धिसत्तमैः ।  
-निश्चरद्भिर्यथायोगमुदासीनैर्यदृच्छया ॥ १२ ॥
+प्रदीपार्थं मनः कुर्याद् इन्द्रियैर् बुद्धि-सत्तमैः ।  
+निश्चरद्भिर् यथा–योगम् उदासीनैर्यदृच्छया ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -453,7 +453,7 @@ As an aquatic fowl, though moving on the water, is never drenched by that elemen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्यक्त्वा पूर्वकृतं कर्म रतिर्यस्य सदाऽऽत्मनि।  
-सर्वभूतात्मभूतस्य गुणवर्गेष्वसज्जतः ॥ १९ ॥
+सर्वभूतात्मभूतस्य गुण-वर्गेष्वसज्जतः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -475,7 +475,7 @@ As an aquatic fowl, though moving on the water, is never drenched by that elemen
 सत्त्वमात्मा प्रसरति गुणान् वापि कदाचन।  
 न गुणा विदुरात्मानं गुणान् वेद स सर्वदा ॥ २० ॥  
 परिद्रष्टा गुणानां च परिस्रष्टा यथातथम्।  
-सत्त्वक्षेत्रज्ञयोरेतदन्तरं विद्धि सूक्ष्मयोः ॥ २१ ॥
+सत्त्व–क्षेत्रज्ञयोर् एतद् अन्तरं विद्धि सूक्ष्मयोः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -547,7 +547,7 @@ As the blade in a clump of grass, though distinct from the clump, nevertheless e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इषीका वा यथा मुञ्जे पृथक् च सह चैव च।  
-तथैव सहितावेतावन्योन्यस्मिन् प्रतिष्ठितौ ॥ २४ ॥
+तथैव सहितावेताव् अन्योन्यस्मिन् प्रतिष्ठितौ ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

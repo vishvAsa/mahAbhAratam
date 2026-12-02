@@ -296,7 +296,7 @@ My brother is able to officiate at sacrifices, and he has gone over to Vasava (I
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नाहं तेनाननुज्ञातस्त्वामाविक्षित कर्हिचित् ।  
+नाहं तेनाननुज्ञातस्त्वामा-विक्षित कर्हिचित् ।  
 याजयेयं कथंचिद् वै स हि पूज्यतमो मम ॥ ११ ॥
 </details>
 
@@ -509,7 +509,7 @@ _संवर्तने कहा—_ पृथ्वीनाथ! यदि �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 याज्यमानं मया हि त्वां बृहस्पतिपुरन्दरौ।  
-द्विषेतां समभिक्रुद्धावेतदेकं समर्थसेः ॥ २० ॥
+द्विषेतां समभिक्रुद्धाव् एतद् एकं समर्थसेः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -564,7 +564,7 @@ Samvarta said, 'I can certainly, O king, accomplish all that thou desirest, if o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यावत् तपेत् सहस्रांशुस्तिष्ठेरंश्चापि पर्वताः।  
+यावत् तपेत् सहस्रांशुस् तिष्ठेरंश् चापि पर्वताः।  
 तावल्लोकान्न लभेयं त्यजेयं सङ्गतं यदि ॥ २२ ॥
 </details>
 

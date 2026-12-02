@@ -23,7 +23,7 @@ title_full = "064 राजधर्मकी श्रेष्ठताका 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चातुराश्रम्यधर्माश्च यतिधर्माश्च पाण्डव ।  
+चातुराश्रम्य-धर्माश् च यतिधर्माश्च पाण्डव ।  
 लोकवेदोत्तराश्चैव क्षात्रधर्मे समाहिताः ॥ १ ॥
 </details>
 
@@ -54,7 +54,7 @@ _भीष्मजी कहते हैं—_ पाण्डुनन्द
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वाण्येतानि कर्माणि क्षात्रे भरतसत्तम।  
-निराशिषो जीवलोकाः क्षत्रधर्मेऽव्यवस्थिते ॥ २ ॥
+निराशिषो जीवलोकाः क्षत्र-धर्मे ऽव्यवस्थिते ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -139,7 +139,7 @@ Others who pin their faith to the conclusions arrived at by men, without really 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्यक्षं सुखभूयिष्ठमात्मसाक्षिकमच्छलम् ।  
+प्रत्यक्षं सुख-भूयिष्ठम् आत्म-साक्षिकमच्छलम् ।  
 सर्वलोकहितं धर्मं क्षत्रियेषु प्रतिष्ठितम् ॥ ५ ॥
 </details>
 
@@ -288,7 +288,7 @@ Those deities, viz., the Sadhyas, the Vasus, the Aswins, the Rudras, the Viswas,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्र ते वर्तयिष्यामि धर्ममर्थविनिश्चयम्।  
+अत्र ते वर्तयिष्यामि धर्मम् अर्थ-विनिश्चयम्।  
 निर्मर्यादे वर्तमाने दानवैकार्णवे पुरा ॥ ११ ॥
 </details>
 
@@ -430,7 +430,7 @@ Neither myself, nor Brahman himself, can obtain a sight of that god of universal
 
 किमिष्यते धर्मभृतां वरिष्ठ  
 यद् द्रष्टुकामोऽसि तमप्रमेयम् ।  
-अनन्तमायामितमन्त्रवीर्यं  
+अनन्तमायाम् इत-मन्त्र-वीर्यं  
 नारायणं ह्यादिदेवं पुराणम् ॥ १६ ॥
 </details>
 
@@ -698,7 +698,7 @@ In days of old, Vishnu, by acting according to Kshatriya duties, forcibly suppre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि ह्यसौ भगवान् नाहनिष्यद्  
-रिपून् सर्वानसुरानप्रमेयः ।  
+रिपून् सर्वान-सुरान-प्रमेयः ।  
 न ब्राह्मणा न च लोकादिकर्ता  
 नायं धर्मो नादिधर्मोऽभविष्यत् ॥ २४ ॥
 </details>
@@ -873,7 +873,7 @@ Others that are docile and of righteous behaviour succeed, in consequence of the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वधर्मपरं क्षात्रं लोकश्रेष्ठं सनातनम्।  
-शश्वदक्षरपर्यन्तमक्षरं सर्वतोमुखम् ॥ ३० ॥
+शश्वद् अक्षर-पर्यन्तम् अक्षरं सर्वतोमुखम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

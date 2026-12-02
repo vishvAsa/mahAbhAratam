@@ -74,7 +74,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमभ्येत्याशु हरयः परिवव्रुः समन्ततः।  
-अभ्यघ्नंश्च महाकायैर्बहुभिर्जगतीरुहैः ॥ ३ ॥
+अभ्यघ्नंश्च महा-कायैर् बहुभिर् जगतीरुहैः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -100,7 +100,7 @@ Then the monkey warriors, speedily advancing towards him, surrounded him on all 
 
 करजैरतुदंश्चान्ये विहाय भयमुत्तमम् ।  
 बहुधा युध्यमानास्ते युद्धमार्गैः प्लवङ्गमाः ॥ ४ ॥  
-नानाप्रहरणैर्भीमै राक्षसेन्द्रमताडयन् ।
+नानाप्रहरणैर्भीमै राक्षसेन्द्र-मताडयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -163,7 +163,7 @@ And those monkeys began to fight with him in various ways approved by the laws o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् दृष्ट्‌वा व्यथनं कर्म कुम्भकर्णस्य रक्षसः ॥ ६ ॥  
-उदक्रोशन् परित्रस्तास्तारप्रभृतयस्तदा ।
+उदक्रोशन् परित्रस्तास् तार-प्रभृतयस्तदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -303,7 +303,7 @@ And hearing the screams of those monkey-leaders, Sugriva boldly advanced towards
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ह्रियमाणं तु सुग्रीवं कुम्भकर्णेन रक्षसा ॥ ११ ॥  
-अवेक्ष्याभ्यद्रवद् वीरः सौमित्रिर्मित्रनन्दनः ।
+अवेक्ष्याभ्यद्रवद् वीरः सौमित्रिर् मित्र-नन्दनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -424,7 +424,7 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्याभिपततस्तूर्णं क्षुराभ्यामुच्छ्रितौ करौ ।  
+तस्याभिपततस् तूर्णं क्षुराभ्यामुच्छ्रितौ करौ ।  
 चिच्छेद निशिताग्राभ्यां स बभूव चतुर्भुजः ॥ १६ ॥
 </details>
 
@@ -471,7 +471,7 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स बभूवातिकायश्च बहुपादशिरोभुजः ।  
-तं ब्रह्मास्त्रेण सौमित्रिर्ददाराद्रिचयोपमम् ॥ १८ ॥
+तं ब्रह्मास्त्रेण सौमित्रिर्ददाराद् रिचयोपमम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -591,7 +591,7 @@ Sumitra's son, however, with a loud roar, received with his winged shafts both t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सुतुमुलं युद्धमभवल्लोमहर्षणम् ।  
+ततः सुतुमुलं युद्धम् अभवल्लोमहर्षणम् ।  
 दूषणानुजयोः पार्थ लक्ष्मणस्य च धीमतः ॥ २३ ॥
 </details>
 
@@ -710,7 +710,7 @@ And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रावर्तत पुनः संग्रामः कटुकोदयः।  
-रामरावणसैन्यानामन्योन्यमभिधावताम् ॥ २८ ॥
+रामरावण-सैन्यानाम् अन्योन्यम् अभिधावताम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

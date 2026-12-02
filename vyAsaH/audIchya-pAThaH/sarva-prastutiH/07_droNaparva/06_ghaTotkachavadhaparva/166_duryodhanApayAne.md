@@ -90,7 +90,7 @@ The Satyaki, excited with wrath, pierced his foe in chest with five keen shafts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव कौरवो युद्धे शैनेयं युद्धदुर्मदम्।  
-दशभिर्निशितैस्तीक्ष्णैरविध्यत भुजान्तरे ॥ ३ ॥
+दशभिर् निशितैस् तीक्ष्णैरविध्यत भुजान्तरे ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -130,7 +130,7 @@ The Satyaki, excited with wrath, pierced his foe in chest with five keen shafts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोरासीन्महाराज शस्त्रवृष्टिः सुदारुणा ।  
-क्रुद्धयोः सायकमुचोर्यमान्तकनिकाशयोः ॥ ५ ॥
+क्रुद्धयोः सायकमुचोर्यमान्तक-निकाशयोः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -290,7 +290,7 @@ His bow being cut off, Satyaki, O king, maddened with rage, hurled an impetuous 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु शक्त्या विभिन्नाङ्गो निपपात रथोत्तमात्।  
-लोहिताङ्ग इवाकाशाद् दीप्तरश्मिर्यदृच्छया ॥ १२ ॥
+लोहिताङ्ग इवाकाशाद् दीप्तरश्मिर् यदृच्छया ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -442,7 +442,7 @@ I shall today, on the field, purge thy heart of all desire of battle.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथाक्षमात्रैरिषुभिरभ्यवर्षद् घटोत्कचः ॥ १८ ॥  
+रथाक्ष-मात्रैरिषुभिरभ्यवर्षद् घटोत्कचः ॥ १८ ॥  
 रथिनामृषभं द्रौणिं धाराभिरिव तोयदः।
 </details>
 
@@ -494,7 +494,7 @@ I shall today, on the field, purge thy heart of all desire of battle.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शरशतैस्तीक्ष्णैर्मर्मभेदिभिराशुगैः ॥ २० ॥  
+ततः शर-शतैस् तीक्ष्णैर् मर्म-भेदिभिर् आशुगैः ॥ २० ॥  
 समाचिनोद् राक्षसेन्द्रं घटोत्कचमरिंदमम् ।
 </details>
 
@@ -559,9 +559,9 @@ Thus pierced with those shafts by Aswatthaman, that Rakshasas, on the field of b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः क्रोधसमाविष्टो भैमसेनिः प्रतापवान् ॥ २२ ॥  
-शरैरवचकर्तोग्रैर्द्रौणिं वज्राशनिप्रभैः ।  
-क्षुरप्रैरर्धचन्द्रैश्च नाराचैः सशिलीमुखैः ॥ २३ ॥  
-वराहकर्णैर्नालीकैर्विकर्णैश्चाभ्यवीवृषत् ।
+शरैर् अवच-कर्तोग्रैर्द्रौणिं वज्राशनिप्रभैः ।  
+क्षुरप्रैरर्ध-चन्द्रैश् च नाराचैः सशिलीमुखैः ॥ २३ ॥  
+वराह-कर्णैर् नालीकैर् विकर्णैश्चाभ्यवीवृषत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -601,8 +601,8 @@ Then the valiant son of Bhimasena, filled with rage, mangled the son of Drona wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तां शस्त्रवृष्टिमतुलां वज्राशनिसमस्वनाम् ॥ २४ ॥  
-पतन्तीमुपरि क्रुद्धो द्रौणिरव्यथितेन्द्रियः ।  
-सुदुःसहां शरैर्घोरैर्दिव्यास्त्रप्रतिमन्त्रितैः ॥ २५ ॥  
+पतन्तीमुपरि क्रुद्धो द्रौणिर् अव्यथितेन्द्रियः ।  
+सुदुःसहां शरैर् घोरैर् दिव्यास्त्र-प्रतिमन्त्रितैः ॥ २५ ॥  
 व्यधमत् सुमहातेजा महाभ्राणीव मारुतः।
 </details>
 
@@ -663,7 +663,7 @@ Like the wind dispersing mighty masses of clouds, Drona's son, O king, without h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽस्त्रसंघर्षकृतैर्विस्फुलिङ्गैः समन्ततः ॥ २७ ॥  
+ततो ऽस्त्रसंघर्ष-कृतैर् विस्फुलिङ्गैः समन्ततः ॥ २७ ॥  
 बभौ निशामुखे व्योम खद्योतैरिव संवृतम्।
 </details>
 
@@ -694,7 +694,7 @@ It seemed then that another encounter was taking place in the welkin between wea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स मार्गणगणैर्द्रौणिर्दिशः प्रच्छाद्य सर्वतः ॥ २८ ॥  
+स मार्गण-गणैर् द्रौणिर्दिशः प्रच्छाद्य सर्वतः ॥ २८ ॥  
 प्रियार्थं तव पुत्राणां राक्षसं समवाकिरत्।
 </details>
 
@@ -756,7 +756,7 @@ Then commenced a battle once more between Drona's son and the Rakshasa on that n
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो घटोत्कचो बाणैर्दशभिर्द्रौणिमाहवे ॥ ३० ॥  
+ततो घटोत्कचो बाणैर्दशभिर् द्रौणिमाहवे ॥ ३० ॥  
 जघानोरसि संक्रुद्धः कालज्वलनसंनिभैः ।
 </details>
 
@@ -847,7 +847,7 @@ Indeed, O monarch, all thy warriors then regarded Drona's son as slain.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तु दृष्ट्वा तथावस्थमश्वत्थामानमाहवे।  
+तं तु दृष्ट्वा तथावस्थमश्वत्थामानम् आहवे।  
 पञ्चालाः सृञ्जयाश्चैव सिंहनादं प्रचक्रिरे ॥ ३४ ॥
 </details>
 
@@ -947,7 +947,7 @@ That excellent shafts, fierce and equipped with golden wings, piercing through t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा विमूढं हैडिम्बं सारथिस्तु रणाजिरात्।  
-द्रौणेः सकाशात् सम्भ्रान्तस्त्वपनिन्ये त्वरान्वितः ॥ ३९ ॥
+द्रौणेः सकाशात् सम्भ्रान्तस्त्वप-निन्ये त्वरान्वितः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1058,7 +1058,7 @@ Worshipped by thy sons as also by all thy warriors, O Bharata, Aswatthaman's bod
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ सायकैरवच्छिन्नावदृश्येतां रणाजिरे ।  
+तौ सायकैर् अवच्छिन्नावदृश्येतां रणाजिरे ।  
 मेघजालसमाच्छन्नौ नभसीवेन्दुभास्करौ ॥ ४४ ॥
 </details>
 
@@ -1079,7 +1079,7 @@ Worshipped by thy sons as also by all thy warriors, O Bharata, Aswatthaman's bod
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ दुर्योधनो राजा भीमं विव्याध पत्रिभिः।  
-पञ्चभिर्भरतश्रेष्ठ तिष्ठ तिष्ठेति चाब्रवीत् ॥ ४५ ॥
+पञ्चभिर् भरत-श्रेष्ठ तिष्ठ तिष्ठेति चाब्रवीत् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1118,7 +1118,7 @@ Worshipped by thy sons as also by all thy warriors, O Bharata, Aswatthaman's bod
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दुर्योधनः क्रुद्धो धनुरन्यन्महत्तरम्।  
+ततो दुर्योधनः क्रुद्धो धनुर् अन्यन् महत्तरम्।  
 गृहीत्वा भरतश्रेष्ठो भीमसेनं शितैः शरैः ॥ ४७ ॥  
 अपीडयद् रणमुखे पश्यतां सर्वधन्विनाम्।
 </details>
@@ -1145,7 +1145,7 @@ Worshipped by thy sons as also by all thy warriors, O Bharata, Aswatthaman's bod
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् निहत्य शरान् भीमो दुर्योधनधनुश्च्युतान् ॥ ४८ ॥  
+तान् निहत्य शरान् भीमो दुर्योधन-धनुश् च्युतान् ॥ ४८ ॥  
 कौरवं पञ्चविंशत्या क्षुद्रकाणां समार्पयत्।
 </details>
 
@@ -1274,7 +1274,7 @@ The second, the third, the fourth, and the fifth, bow that Bhima took up were si
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सीमन्तमिव कुर्वन्तीं नभसोऽग्निसमप्रभाम् ।  
+सीमन्तमिव कुर्वन्तीं नभसोऽग्नि-समप्रभाम् ।  
 अप्राप्तामेव तां शक्तिं त्रिधा चिच्छेद कौरवः ॥ ५५ ॥  
 पश्यतः सर्वलोकस्य भीमस्य च महात्मनः।
 </details>
@@ -1457,7 +1457,7 @@ Then Bhima, regarding Suyodhana to have been slain amid the darkness of that nig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चालाः केकया मत्स्याः सृञ्जयाश्च विशाम्पते।  
-सर्वोद्योगेनाभिजग्मुर्द्रोणमेव युयुत्सया ॥ ६३ ॥
+सर्वोद्योगेनाभिजग्मुर् द्रोणम् एव युयुत्सया ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

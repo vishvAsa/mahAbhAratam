@@ -90,7 +90,7 @@ That island had been fixed by the Creator of the Universe as the abode of the ma
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुपर्णसहिताः सर्पाः काननं च मनोरमम्।  
-सागराम्बुपरिक्षिप्तं पक्षिसङ्घनिनादितम् ॥ ३ ॥
+सागराम्बु-परिक्षिप्तं पक्षिसङ्घनिनादितम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -109,7 +109,7 @@ That island had been fixed by the Creator of the Universe as the abode of the ma
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विचित्रफलपुष्पाभिर्वनराजिभिरावृतम् ।  
+विचित्र-फल-पुष्पाभिर् वन-राजिभिर् आवृतम् ।  
 भवनैरावृतं रम्यैस्तथा पद्माकरैरपि ॥ ४ ॥
 </details>
 
@@ -139,8 +139,8 @@ There they saw the terrible Lavana Samudra (ocean of salt).
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रसन्नसलिलैश्चापि ह्रदैर्दिव्यैर्विभूषितम् ।  
-दिव्यगन्धवहैः पुण्यैर्मारुतैरुपवीजितम् ॥ ५ ॥
+प्रसन्नसलिलैश्चापि ह्रदैर् दिव्यैर् विभूषितम् ।  
+दिव्यगन्धवहैः पुण्यैर् मारुतैर् उपवीजितम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -170,7 +170,7 @@ On arriving there with Garuda, they saw there a beautiful forest washed by the w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्पतद्भिरिवाकाशं वृक्षैर्मलयजैरपि ।  
-शोभितं पुष्पवर्षाणि मुञ्चद्भिर्मारुतोद्धतैः ॥ ६ ॥
+शोभितं पुष्पवर्षाणि मुञ्चद्भिर् मारुतोद्धतैः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -194,7 +194,7 @@ And it was adorned with many a tree that grew only on the hills of Malaya, and s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वायुविक्षिप्तकुसुमैस्तथान्यैरपि पादपैः ।  
+वायु-विक्षिप्त-कुसुमैस् तथान्यैरपि पादपैः ।  
 किरद्भिरिव तत्रस्थान् नागान् पुष्पाम्बुवृष्टिभिः ॥ ७ ॥
 </details>
 
@@ -220,7 +220,7 @@ And there were also various other trees whose flowers were scattered all around 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनःसंहर्षजं दिव्यं गन्धर्वाप्ससां प्रियम्।  
-मत्तभ्रमरसंघुष्टं मनोज्ञाकृतिदर्शनम् ॥ ८ ॥
+मत्त-भ्रमर-संघुष्टं मनोज्ञाकृतिदर्शनम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -256,7 +256,7 @@ And that forest was charming and dear to the Gandharvas and always gave them ple
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रमणीयं शिवं पुण्यं सर्वैर्जनमनोहरैः।  
-नानापक्षिरुतं रम्यं कद्रूपुत्रप्रहर्षणम् ॥ ९ ॥
+नानापक्षिरुतं रम्यं कद्रू-पुत्र-प्रहर्षणम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

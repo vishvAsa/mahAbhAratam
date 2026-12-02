@@ -145,7 +145,7 @@ Of them tamas is characterised by illusion (spiritual), rajas incites (men to ac
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविद्याबहुलो मूढः स्वप्नशीलो विचेतनः।  
-दुर्हृषीकस्तमोध्वस्तः सक्रोधस्तामसोऽलसः ॥ ५ ॥
+दुर्हृषीक-स्तमोध्वस्तः सक्रोधस्तामसो ऽलसः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -204,7 +204,7 @@ And, O Brahmana rishi, that excellent man who is agreeable in speech, thoughtful
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकाशबहुलो धीरो निर्विधित्सोऽनसूयकः ।  
+प्रकाशबहुलो धीरो निर्विधित्सो ऽनसूयकः ।  
 अक्रोधनो नरो धीमान् दान्तश्चैव स सात्त्विकः ॥ ७ ॥
 </details>
 
@@ -260,7 +260,7 @@ When a man endowed with the sattwa quality, is influenced by worldliness, he suf
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैराग्यस्य च रूपं तु पूर्वमेव प्रवर्तते।  
-मृदुर्भवत्यहङ्कारः प्रसीदत्यार्जवं च यत् ॥ ९ ॥
+मृदुर्भवत्य् अहङ्कारः प्रसीदत्यार्जवं च यत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -91,7 +91,7 @@ The son of Kunti was followed by the high-souled and heroic Krishna of Dasharha�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमन्वगात् सुदुःखार्ता द्रौपदी शोककर्शिता।  
-सह पाञ्चालयोषिद्भिर्यास्तत्रासन् समागताः ॥ ४ ॥
+सह पाञ्चालयोषिद्भिर्यास् तत्रासन् समागताः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -265,7 +265,7 @@ Passing over those ladies crying like a flight of she-ospreys, the mighty-armed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभिवाद्य पितरं धर्मेणामित्रकर्षणाः ।  
+ततोऽभिवाद्य पितरं धर्मेणामित्र-कर्षणाः ।  
 न्यवेदयन्त नामानि पाण्डवास्तेऽपि सर्वशः ॥ ११ ॥
 </details>
 
@@ -473,7 +473,7 @@ Vaishampayana said, "Certain maid-servants then came to the king for washing him
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पपात मेदिन्यां तथैव रुधिरोक्षितः।  
-प्रपुष्पिताग्रशिखरः पारिजात इव द्रुमः ॥ १९ ॥
+प्रपुष्पिताग्र-शिखरः पारिजात इव द्रुमः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -498,7 +498,7 @@ After he had been duly washed, the slayer of Madhu again addressed him, saying, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्यगृह्णाच्च तं विद्वान् सूतो गावल्गणिस्तदा।  
-मैवमित्यब्रवीच्चैनं शमयन् सान्त्वयन्निव ॥ २० ॥
+मैवम् इत्यब्रवीच् चैनं शमयन् सान्त्वयन्निव ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -734,7 +734,7 @@ Having said these words, the old king then embraced those princes of excellent f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्माद् यत् कृतमस्माभिर्मन्यमानैः शमं प्रति।  
+तस्माद् यत् कृतमस्माभिर् मन्यमानैः शमं प्रति।  
 अनुमन्यस्व तत् सर्वं मा च शोके मनः कृथाः॥३०॥
 </details>
 

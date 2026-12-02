@@ -282,7 +282,7 @@ Then that chastiser of foes, Savyasachin, beholding the host disposed in battle-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानाशस्त्रौघसम्पन्नैर्नानादेश्यैर्नृपैर्वृतः ।  
+नाना-शस्त्रौघ-सम्पन्नैर् नाना-देश्यैर् नृपैर् वृतः ।  
 तदन्वेव विराटश्च द्रुपदश्च महारथः ॥ १२ ॥
 </details>
 
@@ -307,7 +307,7 @@ Next to him were those mighty car-warriors Virata and Drupada; and next to them 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदनन्तरमेवासीन्नीलो नीलायुधैः सह ।  
+तद् अनन्तरमेवासीन्नीलो नीलायुधैः सह ।  
 नीलादनन्तरश्चैव धृष्टकेतुर्महाबलः ॥ १३ ॥
 </details>
 
@@ -440,7 +440,7 @@ And next to him were Bhimasena's son (Ghatotkacha) and those mighty car-warriors
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रववृते युद्धं व्यतिषक्तरथद्विपम् ॥ १९ ॥  
+ततः प्रववृते युद्धं व्यतिषक्तरथ-द्विपम् ॥ १९ ॥  
 तावकानां परेषां च निघ्नतामितरेतरम्।
 </details>
 

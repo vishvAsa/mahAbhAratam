@@ -254,7 +254,7 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अप्सु वृत्रगृहीतासु रसे च विषये हृते ॥ १० ॥  
-शतक्रतुरतिक्रुद्धस्तत्र वज्रमवासृजत् ।
+शत-क्रतुर् अतिक्रुद्धस् तत्र वज्रमवासृजत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -311,7 +311,7 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्याप्ते ज्योतिषि वृत्रेण रूपेऽथ विषये हृते ॥ १२ ॥  
-शतक्रतुरतिक्रुद्धस्तत्र वज्रमवासृजत् ।
+शत-क्रतुर् अतिक्रुद्धस् तत्र वज्रमवासृजत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -368,7 +368,7 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्याप्ते वायौ तु वृत्रेण स्पर्शेऽथ विषये हृते ॥ १४ ॥  
-शतक्रतुरतिक्रुद्धस्तत्र वज्रमवासृजत् ।
+शत-क्रतुर् अतिक्रुद्धस् तत्र वज्रमवासृजत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -430,7 +430,7 @@ And wounded therein by the mighty (Indra), he overwhelmed the Akasa (ether), and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकाशे वृत्रभूतेऽथ शब्दे च विषये हृते ॥ १६ ॥  
-शतक्रतुरभिक्रुद्धस्तत्र वज्रमवासृजत् ।
+शतक्रतुरभिक्रुद्धस् तत्र वज्रमवासृजत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

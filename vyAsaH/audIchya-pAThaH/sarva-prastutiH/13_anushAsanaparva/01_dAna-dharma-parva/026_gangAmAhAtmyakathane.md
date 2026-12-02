@@ -24,11 +24,11 @@ title_full = "026 श्रीगंगाजीके माहात्म्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बृहस्पतिसमं बुद्‌ध्या क्षमया ब्रह्मणः समम्।  
-पराक्रमे शक्रसममादित्यसमतेजसम् ॥ १ ॥  
+पराक्रमे शक्र-सममादित्य-समतेजसम् ॥ १ ॥  
 गाङ्गेयमर्जुनेनाजौ निहतं भूरितेजसम् ।  
 भ्रातृभिः सहितोऽन्यैश्च पर्यपृच्छद् युधिष्ठिरः ॥ २ ॥  
-शयानं वीरशयने कालाकाङ्क्षिणमच्युतम् ।  
-आजग्मुर्भरतश्रेष्ठं द्रष्टुकामा महर्षयः ॥ ३ ॥
+शयानं वीरशयने कालाकाङ्क्षिणम् अच्युतम् ।  
+आजग्मुर् भरत-श्रेष्ठं द्रष्टुकामा महर्षयः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -64,14 +64,14 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्रिर्वसिष्ठोऽथ भृगुः पुलस्त्यः पुलहः क्रतुः।  
-अङ्गिरागौतमोऽगस्त्यः सुमतिः सुयतात्मवान् ॥ ४ ॥  
+अङ्गिरागौतमो ऽगस्त्यः सुमतिः सुयतात्मवान् ॥ ४ ॥  
 विश्वामित्रः स्थूलशिराः संवर्तः प्रमतिर्दमः।  
-बृहस्पत्युशनोव्यासाश्च्यवनः काश्यपो ध्रुवः ॥ ५ ॥  
+बृहस्पत्य्-उशनो-व्यासाश् च्यवनः काश्यपो ध्रुवः ॥ ५ ॥  
 दुर्वासा जमदग्निश्च मार्कण्डेयोऽथ गालवः।  
-भरद्वाजोऽथ रैभ्यश्च यवक्रीतस्त्रितस्तथा ॥ ६ ॥  
+भरद्वाजोऽथ रैभ्यश्च यवक्रीतस् त्रितस् तथा ॥ ६ ॥  
 स्थूलाक्षः शबलाक्षश्च कण्वो मेधातिथिः कृशः।  
 नारदः पर्वतश्चैव सुधन्वाथैकतो द्विजः ॥ ७ ॥  
-नितम्भूर्भुवनो धौम्यः शतानन्दोऽकृतव्रणः ।  
+नितम्भूर्भुवनो धौम्यः शतानन्दो ऽकृतव्रणः ।  
 जामदग्न्यस्तथा रामः कचश्चेत्येवमादयः ॥ ८ ॥
 </details>
 
@@ -137,8 +137,8 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते पूजिताः सुखासीनाः कथाश्चक्रुर्महर्षयः ॥ १० ॥  
-भीष्माश्रिताः सुमधुराः सर्वेन्द्रियमनोहराः ।
+ते पूजिताः सुखासीनाः कथाश् चक्रुर् महर्षयः ॥ १० ॥  
+भीष्माश्रिताः सुमधुराः सर्वेन्द्रिय-मनोहराः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -215,7 +215,7 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तानृषीन् सुमहाभागानन्तर्धानगतानपि ॥ १३ ॥  
+तानृषीन् सुमहाभागानन्तर्धान-गतान् अपि ॥ १३ ॥  
 पाण्डवास्तुष्टुवुः सर्वे प्रणेमुश्च मुहुर्मुहुः।
 </details>
 
@@ -242,7 +242,7 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रसन्नमनसः सर्वे गाङ्गेयं कुरुसत्तमम् ॥ १४ ॥  
-उपतस्थुर्यथोद्यन्तमादित्यं मन्त्रकोविदाः ।
+उपतस्थुर् यथोद्यन्तम् आदित्यं मन्त्रकोविदाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -298,8 +298,8 @@ Receiving that worship, those foremost of Rishis sat themselves down and began t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महाभाग्यं परं तेषामृषीणामनुचिन्त्य ते।  
-पाण्डवाः सह भीष्मेण कथाश्चक्रुस्तदाश्रयाः ॥ १६ ॥
+महाभाग्यं परं तेषाम् ऋषीणाम् अनुचिन्त्य ते।  
+पाण्डवाः सह भीष्मेण कथाश् चक्रुस् तद् आश्रयाः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,7 +406,7 @@ _युधिष्ठिर बोले—_ पितामह! कौन-स�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 शिलोञ्छवृत्तेः संवादं सिद्धस्य च युधिष्ठिर ॥ १९ ॥
 </details>
 
@@ -488,7 +488,7 @@ The next morning the Brahmana in the observance of the Sila vow, having finished
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ समेत्य महात्मानौ सुखासीनौ कथाः शुभाः।  
-चक्रतुर्वेदसम्बद्धास्तच्छेषकृतलक्षणाः ॥ २३ ॥
+चक्रतुर्-वेद–सम्बद्धास्तच्छेषकृत-लक्षणाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -586,7 +586,7 @@ _शिलवृत्तिवाले ब्राह्मणने पू�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते देशास्ते जनपदास्तेऽऽश्रमास्ते च पर्वताः।  
+ते देशास्ते जन-पदास्तेऽऽश्रमास् ते च पर्वताः।  
 येषां भागीरथी गङ्गा मध्येनैति सरिद्वरा ॥ २६ ॥
 </details>
 
@@ -636,7 +636,7 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्पृष्टानि येषां गाङ्गेयैस्तोयैर्गात्राणि देहिनाम्।  
+स्पृष्टानि येषां गाङ्गेयैस् तोयैर् गात्राणि देहिनाम्।  
 न्यस्तानि न पुनस्तेषां त्यागः स्वर्गाद् विधीयते ॥ २८ ॥
 </details>
 
@@ -717,7 +717,7 @@ Hundreds of sacrifices cannot produce that merit which men of restrained souls a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्नातानां शुचिभिस्तोयैर्गाङ्गेयैः प्रयतात्मनाम् ।  
+स्नातानां शुचिभिस् तोयैर् गाङ्गेयैः प्रयतात्मनाम् ।  
 व्युष्टिर्भवति या पुंसां न सा क्रतुशतैरपि ॥ ३१ ॥
 </details>
 
@@ -807,7 +807,7 @@ A person is treated with respect and worshipped in heaven for as long a period a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वर्णाश्रमा यथा सर्वे धर्मज्ञानविवर्जिताः।  
+वर्णाश्रमा यथा सर्वे धर्म-ज्ञान-विवर्जिताः।  
 क्रतवश्च यथासोमास्तथा गङ्गां विना जगत् ॥ ३५ ॥
 </details>
 
@@ -1057,7 +1057,7 @@ They that are without good name and that are addicted to deeds of sinfulness, ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अप्रतिष्ठाश्च ये केचिदधर्मशरणाश्च ये।  
+अप्रतिष्ठाश्च ये केचिदधर्म-शरणाश् च ये।  
 तेषां प्रतिष्ठा गङ्गेह शरणं शर्म वर्म च ॥ ४५ ॥
 </details>
 
@@ -1077,7 +1077,7 @@ They that are without good name and that are addicted to deeds of sinfulness, ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकृष्टैरशुभैर्ग्रस्ताननेकैः पुरुषाधमान् ।  
+प्रकृष्टैर् अशुभैर् ग्रस् ताननेकैः पुरुषाधमान् ।  
 पततो नरके गङ्गा संश्रितान् प्रेत्य तारयेत् ॥ ४६ ॥
 </details>
 
@@ -1372,7 +1372,7 @@ A person afflicted by calamities and about to sink under their weight, finds all
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्यसनैरभितप्तस्य नरस्य विनशिष्यतः ।  
-गङ्गादर्शनजा प्रीतिर्व्यसनान्यपकर्षति ॥ ५७ ॥
+गङ्गादर्शनजा प्रीतिर् व्यसनान्यपकर्षति ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1471,7 +1471,7 @@ Beholding her surface teeming with swans and diverse other aquatic fowls, and ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वाङ्‌मनःकर्मजैर्ग्रस्तः पापैरपि पुमानिह ।  
+वाङ्‌मनः-कर्मजैर्ग्रस्तः पापैरपि पुमानिह ।  
 वीक्ष्य गङ्गां भवेत् पूतो अत्र मे नास्ति संशयः॥६१॥
 </details>
 
@@ -1644,7 +1644,7 @@ I have no doubt in this that the person who is afflicted with sins perpetrated i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूतभव्यभविष्यज्ञैर्महर्षिभिरुपस्थिताम् ।  
+भूतभव्यभविष्-यज्ञैर् महर्षिभिर् उपस्थिताम् ।  
 देवैः सेन्द्रैश्च को गङ्गां नोपसेवेत मानवः ॥ ६८ ॥
 </details>
 
@@ -1676,7 +1676,7 @@ The merit that one earns by bathing in Ganga is such that the like of it is inca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वानप्रस्थैर्गृहस्थैश्च यतिभिर्ब्रह्मचारिभिः ।  
+वानप्रस्थैर् गृहस्थैश् च यतिभिर् ब्रह्म-चारिभिः ।  
 विद्यावद्भिः श्रितां गङ्गां पुमान् को नाम नाश्रयेत् ॥ ६९ ॥
 </details>
 
@@ -1789,7 +1789,7 @@ The man who uses the waters of that stream becomes certainly crowned with succes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलंकृतास्त्रयो लोकाः पथिभिर्विमलैस्त्रिभिः ।  
+अलंकृतास्त्रयो लोकाः पथिभिर् विमलैस् त्रिभिः ।  
 यस्तु तस्या जलं सेवेत्‌ कृतकृत्यः पुमान् भवेत् ॥ ७३ ॥
 </details>
 
@@ -1845,7 +1845,7 @@ As the solar ray is to the deities in heaven, as Chandramas is to the Pitris, as
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मात्रा पित्रा सुतैर्दारैर्विमुक्तस्य धनेन वा।  
+मात्रा पित्रा सुतैर् दारैर् विमुक्तस्य धनेन वा।  
 न भवेद्धि तथा दुःख यथा गङ्गावियोगजम् ॥ ७५ ॥
 </details>
 
@@ -1876,7 +1876,7 @@ Men who are washed by the bright, beautiful, high, and rapidly moving waves, rai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारण्यैर्नेष्टविषयैर्न सुतैर्न धनागमैः ।  
+नारण्यैर् नेष्ट-विषयैर् न सुतैर्न धनागमैः ।  
 तथा प्रसादो भवति गङ्गां वीक्ष्य यथा भवेत् ॥ ७६ ॥
 </details>
 
@@ -1932,7 +1932,7 @@ Those men of tranquil souls that have cast off their bodies in the waters of Gan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद्भावस्तद्‌गतमनास्तन्निष्ठस्तत्परायणः ।  
+तद्भावस्तद्‌गत-मनास् तन्-निष्ठस् तत्-परायणः ।  
 गङ्गां योऽनुगतो भक्त्या स तस्याः प्रियतां व्रजेत् ॥ ७८ ॥
 </details>
 
@@ -1989,7 +1989,7 @@ Verily, Ganga, possessed of fame and vast extent and identical with the entire u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विश्वलोकेषु पुण्यत्वाद् गङ्गायाः प्रथितं यशः।  
-यत्पुत्रान्सगरस्येतो भस्माख्याननयद् दिवम् ॥ ८० ॥
+यत् पुत्रान् सगरस्येतो भस्माख्याननयद् दिवम् ॥ ८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2021,8 +2021,8 @@ She is identical with the Word or Speech. She is very remote, being incapable of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाय्वीरिताभिः सुमनोहराभि-  
-द्रुताभिरत्यर्थसमुत्थिताभिः ।  
-गङ्गोर्मिभिर्भानुमतीभिरिद्धाः  
+द्रुताभिर् अत्यर्थ-समुत्थिताभिः ।  
+गङ्गोर्मिभिर्भानुमतीभिर् इद्धाः  
 सहस्ररश्मिप्रतिमा भवन्ति ॥ ८१ ॥
 </details>
 
@@ -2096,7 +2096,7 @@ She is capable of bestowing the six well-known attributes beginning with lordshi
 
 अन्धान् जडान् द्रव्यहीनांश्च गङ्गा  
 यशस्विनी बृहती विश्वरूपा ।  
-देवैः सेन्द्रैर्मुनिभिर्मानवैश्च  
+देवैः सेन्द्रैर् मुनिभिर् मानवैश्च  
 निषेविता सर्वकामैर्युनक्ति ॥ ८३ ॥
 </details>
 
@@ -2501,7 +2501,7 @@ Verily, Ganga is the path to Heaven of those that have bathed in her current.
 लोकानवेक्ष्य जननीव पुत्रान्  
 सर्वात्मना सर्वगुणोपपन्नान् ।  
 तत्स्थनकं ब्राह्ममभीप्समानै-  
-र्गङ्गा सदैवात्मवशैरुपास्या ॥ ९४ ॥
+र्गङ्गा सदैवात्म-वशैर् उपास्या ॥ ९४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2573,7 +2573,7 @@ The men of cleansed soul who is desirous of achieving success should seek the pr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रसाद्य देवान् सविभून् समस्तान्  
-भगीरथस्तपसोग्रेण गङ्गाम् ।  
+भगीरथस् तप-सोग्रेण गङ्गाम् ।  
 गामानयत् तामभिगम्य शश्वत्  
 पुंसां भयं नेह चामुत्र विद्यात् ॥ ९६ ॥
 </details>
@@ -2647,7 +2647,7 @@ Repairing unto her, men always succeed in freeing themselves from every kind of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मेरोः समुद्रस्य च सर्वयत्नैः  
-संख्योपलानामुदकस्य वापि ।  
+संख्योपलानाम् उदकस्य वापि ।  
 शक्यं वक्तुं नेह गङ्गाजलानां  
 गुणाख्यानं परिमातुं तथैव ॥ ९८ ॥
 </details>
@@ -2794,7 +2794,7 @@ Verily, thou shalt, soon after that, sport in joy many a region of great felicit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति परममतिर्गुणानशेषान्  
+इति परममतिर् गुणानशेषान्  
 शिलरतये त्रिपथानुयोगरूपान् ।  
 बहुविधमनुशास्य तथ्यरूपान्  
 गगनतलं द्युतिमान् विवेश सिद्धः ॥ १०२ ॥

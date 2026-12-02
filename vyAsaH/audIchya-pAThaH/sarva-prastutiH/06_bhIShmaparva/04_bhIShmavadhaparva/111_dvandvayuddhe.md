@@ -24,7 +24,7 @@ title_full = "111 कौरव-पाण्डवपक्षके प्रम
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सात्यकिं दंशितं युद्धे भीष्मायाभ्युद्यतं रणे।  
-आर्ष्यशृङ्गिर्महेष्वासो वारयामास संयुगे ॥ १ ॥
+आर्ष्यशृङ्गिर् महेष्वासो वारयामास संयुगे ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -280,7 +280,7 @@ Then that slayer of hostile heroes, excited with rage and taking up another bow 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽतिविद्धो महेष्वासः सृक्किणी परिसंलिहन्।  
-शक्तिं कनकवैदूर्यभूषितामायसीं दृढाम् ॥ ११ ॥  
+शक्तिं कनक-वैदूर्य-भूषितामायसीं दृढाम् ॥ ११ ॥  
 यमदण्डोपमां घोरां चिक्षेप परमाहवे।
 </details>
 
@@ -425,7 +425,7 @@ Beholding the dart baffled, thy son (Duryodhana), O monarch, surrounded him of M
 
 तस्मिन् हते हतं मन्ये पाण्डवानां महद् बलम्।  
 तथेति च वचस्तस्य परिगृह्य महारथाः ॥ १७ ॥  
-शैनेयं योधयामासुर्भीष्मायाभ्युद्यतं रणे ।
+शैनेयं योधयामासुर् भीष्मायाभ्युद्यतं रणे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -613,7 +613,7 @@ That best of car-warriors, viz., Aswatthaman, excited with rage, encountered bot
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विराटो दशभिर्भल्लैराजघान परंतप ।  
+विराटो दशभिर् भल्लैराजघान परंतप ।  
 यतमानं महेष्वासं द्रौणिमाहवशोभिनम् ॥ २४ ॥
 </details>
 
@@ -809,7 +809,7 @@ The son of Madri, however, cut Kripa's bow in twain by means of his shafts. And 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैव पाण्डवो राजञ्छारद्वतममर्षणम् ॥ ३२ ॥  
+तथैव पाण्डवो राजञ् छारद्वतम् अमर्षणम् ॥ ३२ ॥  
 आजघानोरसि क्रुद्धो भीष्मस्य वधकाङ्क्षया।  
 तयोर्युद्धं समभवद् घोररूपं भयावहम् ॥ ३३ ॥
 </details>
@@ -1041,7 +1041,7 @@ The son of Prishata, however, having pierced Kritavarman with five shafts made w
 
 आजघान महाबाहुः पार्षतं तं महारथम्।  
 तं चैव पार्षतो राजन् हार्दिक्यं नवभिः शरैः ॥ ४२ ॥  
-विव्याध निशितैस्तीक्ष्णैः कङ्कपत्रैरजिह्मगैः ।
+विव्याध निशितैस्तीक्ष्णैः कङ्क-पत्रैर् अजिह्मगैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1360,7 +1360,7 @@ Thy son Chitrasena, O king, resisted Chekitana of wrathful visage who was exerti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्महेतोः पराक्रान्तश्चित्रसेनः पराक्रमी ।  
+भीष्महेतोः पराक्रान्तश्चित्र-सेनः पराक्रमी ।  
 चेकितानं परं शक्त्या योधयामास भारत ॥ ५४ ॥  
 तथैव चेकितानोऽपि चित्रसेनमवारयत् ।  
 तद् युद्धमासीत् सुमहत् तयोस्तत्र समागमे ॥ ५५ ॥

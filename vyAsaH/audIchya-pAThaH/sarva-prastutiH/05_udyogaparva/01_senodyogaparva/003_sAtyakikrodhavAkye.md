@@ -154,7 +154,7 @@ As upon a single large tree there may be two boughs one of which beareth fruits 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समाहूय महात्मानं जितवन्तोऽक्षकोविदाः ।  
+समाहूय महात्मानं जितवन्तो ऽक्षकोविदाः ।  
 अनक्षज्ञं यथाश्रद्धं तेषु धर्मजयः कुतः ॥ ६ ॥
 </details>
 
@@ -325,7 +325,7 @@ How can they be said to be righteous and not intent on usurping the throne when,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहं तु ताञ्छितैर्बाणैरनुनीय रणे बलात् ॥ १२ ॥  
+अहं तु ताञ्छितैर् बाणैर् अनुनीय रणे बलात् ॥ १२ ॥  
 पादयोः पातयिष्यामि कौन्तेयस्य महात्मनः।
 </details>
 
@@ -466,7 +466,7 @@ Who can withstand Arjuna in fight, or him who hath the discus for his weapon in 
 पञ्चैतान् पाण्डवेयांस्तु द्रौपद्याः कीर्तिवर्धनान् ॥ १७ ॥  
 समप्रमाणान् पाण्डूनां समवीर्यान् मदोत्कटान्।  
 सौभद्रं च महेष्वासममरैरपि दुःसहम् ॥ १८ ॥  
-गदप्रद्युम्नसाम्बांश्च कालसूर्यानलोपमान् ।
+गद-प्रद्युम्न-साम्बांश् च कालसूर्यानलोपमान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -508,7 +508,7 @@ Who can withstand the unapproachable Bhima? And who, having regard for his life,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वयं धृतराष्ट्रस्य पुत्रं शकुनिना सह ॥ १९ ॥  
-कर्णं चैव निहत्याजावभिषेक्ष्याम पाण्डवम्।
+कर्णं चैव निहत्याजाव् अभिषेक्ष्याम पाण्डवम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

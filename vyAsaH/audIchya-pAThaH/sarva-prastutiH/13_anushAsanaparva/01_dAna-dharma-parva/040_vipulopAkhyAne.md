@@ -306,8 +306,8 @@ The puissant lord of the deities created Wrath as the companion of Lust. Persons
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अरक्तमनसां नित्यं ब्रह्मचर्यामलात्मनाम् ।  
-तपोदमार्चनध्यानयुक्तानां शुद्धिरुत्तमा ॥)
+अरक्तमनसां नित्यं ब्रह्म-चर्यामलात्मनाम् ।  
+तपोदमार्चन-ध्यान-युक्तानां शुद्धिरुत्तमा ॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -328,7 +328,7 @@ The puissant lord of the deities created Wrath as the companion of Lust. Persons
 
 न च स्त्रीणां क्रियाः काश्चिदिति धर्मो व्यवस्थितः ॥ ११ ॥  
 निरिन्द्रिया ह्यशास्त्राश्च स्त्रियोऽनृतमिति श्रुतिः।  
-शय्यासनमलंकारमन्नपानमनार्यताम् ॥ १२ ॥  
+शय्यासनमलंकारम् अन्न-पानम् अनार्यताम् ॥ १२ ॥  
 दुर्वाग्भावं रतिं चैव ददौ स्त्रीभ्यः प्रजापतिः।
 </details>
 
@@ -415,7 +415,7 @@ The Sruti declares that women are endued with senses the most powerful, that the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं तु पुरुषव्याघ्र पुरस्ताच्छ्रुतवानहम् ॥ १५ ॥  
+इदं तु पुरुषव्याघ्र पुरस्ताच् छ्रुतवान् अहम् ॥ १५ ॥  
 यथा रक्षा कृता पूर्वं विपुलेन गुरुस्त्रियाः।
 </details>
 
@@ -693,7 +693,7 @@ Thou shalt pass thy time heedfully in view of Purandara. O foremost one of Bhrig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तो विपुलस्तेन तपस्वी नियतेन्द्रियः ॥ २४ ॥  
-सदैवोग्रतपा राजन्नग्न्यर्कसदृशद्युतिः ।  
+सदैवोग्रतपा राजन्नग्न्य्-अर्क-सदृश-द्युतिः ।  
 धर्मज्ञः सत्यवादी च तथेति प्रत्यभाषत।  
 पुनश्चेदं महाराज पप्रच्छ प्रस्थितं गुरुम् ॥ २५ ॥
 </details>
@@ -1096,7 +1096,7 @@ Do thou, therefore, O Vipula, protect this slender-waisted spouse of mine with g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमाख्याय स मुनिर्यज्ञकारोऽगमत् तदा ॥ ४० ॥  
+एवमाख्याय स मुनिर् यज्ञ–कारो ऽगमत् तदा ॥ ४० ॥  
 देवशर्मा महाभागस्ततो भरतसत्तम ।
 </details>
 

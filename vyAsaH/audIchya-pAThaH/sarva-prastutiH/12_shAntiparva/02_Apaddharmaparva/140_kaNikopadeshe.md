@@ -97,7 +97,7 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 भारद्वाजस्य संवादं राज्ञः शत्रुंजयस्य च ॥ ३ ॥
 </details>
 
@@ -129,7 +129,7 @@ In this connection is cited the old story of the discourse between Bharadwaja an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा शत्रुंजयो नाम सौवीरेषु महारथः।  
-भारद्वाजमुपागम्य पप्रच्छार्थविनिश्चयम् ॥ ४ ॥
+भारद्वाजमुपागम्य पप्रच्छार्थ-विनिश्चयम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -184,7 +184,7 @@ How again, when acquired, can it be increased?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मै विनिश्चितार्थाय परिपृष्टोऽर्थनिश्चयम् ।  
+तस्मै विनिश्चितार्थाय परिपृष्टो ऽर्थनिश्चयम् ।  
 उवाच ब्राह्मणो वाक्यमिदं हेतुमदुत्तमम् ॥ ६ ॥
 </details>
 
@@ -229,7 +229,7 @@ How also, when increased, can it be protected?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नित्यमुद्यतदण्डस्य भृशमुद्विजते नरः ।  
+नित्यम् उद्य तद् अण्डस्य भृशमुद्विजते नरः ।  
 तस्मात् सर्वाणि भूतानि दण्डेनैव प्रसाधयेत् ॥ ८ ॥
 </details>
 
@@ -249,7 +249,7 @@ How also, when increased, can it be protected?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं दण्डं प्रशंसन्ति पण्डितास्तत्त्वदर्शिनः।  
+एवं दण्डं प्रशंसन्ति पण्डितास् तत्त्व-दर्शिनः।  
 तस्माच्चतुष्टये तस्मिन् प्रधानो दण्ड उच्यते ॥ ९ ॥
 </details>
 
@@ -275,7 +275,7 @@ And how, when protected, should it be used?--Thus questioned about the truths of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 छिन्नमूले त्वधिष्ठाने सर्वेषां जीवनं हतम्।  
-कथं हि शाखास्तिष्ठेयुश्छिन्नमूले वनस्पतौ ॥ १० ॥
+कथं हि शाखास्तिष्ठेयुश् छिन्न-मूले वनस्पतौ ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -305,7 +305,7 @@ And how, when protected, should it be used?--Thus questioned about the truths of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मूलमेवादितश्छिन्द्यात् परपक्षस्य पण्डितः ।  
+मूलमेवादितश्-छिन्द्यात् परपक्षस्य पण्डितः ।  
 ततः सहायान् पक्षं च मूलमेवानुसाधयेत् ॥ ११ ॥
 </details>
 
@@ -507,8 +507,8 @@ The king should act in such a way that his foe may not succeed in detecting his 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुहूर्तमपि राजेन्द्र तिन्दुकालातवज्ज्वलेत् ।  
-न तुषाग्निरिवानर्चिर्धूमायेत चिरं नरः ॥ १९ ॥
+मुहूर्तमपि राजेन्द्र तिन्दुकालातवज् ज्वलेत् ।  
+न तुषाग्निरिवानर्चिर् धूमायेत चिरं नरः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -537,7 +537,7 @@ He should put forth his prowess like a lion. He should lie in wait like a wolf a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानार्थिकोऽर्थसम्बन्धं कृतघ्नेन समाचरेत् ।  
+नानार्थिको ऽर्थसम्बन्धं कृतघ्नेन समाचरेत् ।  
 अर्थी तु शक्यते भोक्तुं कृतकार्योऽवमन्यते।  
 तस्मात् सर्वाणि कार्याणि सावशेषाणि कारयेत् ॥ २० ॥
 </details>
@@ -686,7 +686,7 @@ That king who does not crush a foe reduced to subjection by military force, prov
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बकवच्चिन्तयेदर्थान् सिंहवच्च पराक्रमेत् ।  
+बकवच्-चिन्तयेद् अर्थान् सिंहवच्च पराक्रमेत् ।  
 वृकवच्चावलुम्पेत शरवच्च विनिष्पतेत् ॥ २५ ॥
 </details>
 
@@ -895,7 +895,7 @@ A king should ascertain all future dangers; when they are present, he should con
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीतवत् संविधातव्यं यावद् भयमनागतम्।  
-आगतं तु भयं दृष्ट्‌वा प्रहर्तव्यमभीतवत् ॥ ३३ ॥
+आगतं तु भयं दृष्ट्‌वा प्रहर्तव्यम् अभीतवत् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -964,7 +964,7 @@ The abandonment of present happiness and the pursuit of that which is future, is
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्युपस्थितकालस्य सुखस्य परिवर्जनम् ।  
+प्रत्य्-उपस्थित-कालस्य सुखस्य परिवर्जनम् ।  
 अनागतसुखाशा च नैव बुद्धिमतां नयः ॥ ३६ ॥
 </details>
 
@@ -1034,7 +1034,7 @@ When one falls into distress, one should raise one's self by all means in one's 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये सपत्नाः सपत्नानां सर्वांस्तानुपसेवयेत्।  
+ये सपत्नाः सपत्नानां सर्वांस् तान् उपसेवयेत्।  
 आत्मनश्चापि बोद्धव्याश्चारा विनिहताः परैः ॥ ३९ ॥
 </details>
 
@@ -1066,7 +1066,7 @@ He should make spies of atheists and ascetics and send them to the territories o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चारस्त्वविदितः कार्य आत्मनोऽथ परस्य च।  
-पाषण्डांस्तापसादींश्च परराष्ट्रे प्रवेशयेत् ॥ ४० ॥
+पाषण्डांस् तापसादींश् च परराष्ट्रे प्रवेशयेत् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1347,7 +1347,7 @@ By, eating them one's teeth are broken while the taste is not gratified.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नास्ति जात्या रिपुर्नाम मित्रं वापि न विद्यते।  
-सामर्थ्ययोगाज्जायन्ते मित्राणि रिपवस्तथा ॥ ५१ ॥
+सामर्थ्य-योगाज् जायन्ते मित्राणि रिपवस्तथा ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1563,7 +1563,7 @@ A king should win over a hero by joining his palms, a coward by inspiring him wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्धमानमृणं तिष्ठेत् परिभूताश्च शत्रवः।  
-जनयन्ति भयं तीव्रं व्याधयश्चाप्युपेक्षिताः ॥ ५९ ॥
+जनयन्ति भयं तीव्रं व्याधयश् चाप्युपेक्षिताः ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1627,7 +1627,7 @@ He should be mindful of producing disunion among the leaders of sects and of con
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गृध्रदृष्टिर्बकालीनः श्वचेष्टः सिंहविक्रमः ।  
+गृध्र-दृष्टिर् बकालीनः श्वचेष्टः सिंहविक्रमः ।  
 अनुद्विग्नः काकशङ्की भुजङ्गरितं चरेत् ॥ ६२ ॥
 </details>
 

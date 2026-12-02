@@ -117,7 +117,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य यज्ञो महानासीदश्वमेधो महात्मनः।  
-बृहस्पतिरुपाध्यायस्तत्र होता बभूव ह ॥ ५ ॥
+बृहस्-पतिरुपाध्यायस् तत्र होता बभूव ह ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -136,7 +136,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रजापतिसुताश्चात्र सदस्याश्चाभवंस्त्रयः ।  
+प्रजापतिसुताश्चात्र सदस्याश् चाभवंस् त्रयः ।  
 एकतश्च द्वितश्चैव त्रितश्चैव महर्षयः ॥ ६ ॥
 </details>
 
@@ -225,7 +225,7 @@ O lord of the universe, I have studied the Vedas with care. I have undergone aus
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहिंस्रः शुचिरक्षुद्रो निराशीः कर्मसंस्तुतः।  
-आरण्यकपदोद्‌भूता भागास्तत्रोपकल्पिताः ॥ ११ ॥
+आरण्यकपदोद्‌भूता भागास् तत्रोपकल्पिताः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -290,7 +290,7 @@ He than cast his eyes towards the north western direction and beheld an exceedin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बृहस्पतिस्ततः क्रुद्धः स्रुचमुद्यम्य वेगितः।  
-आकाशं घ्नन् स्रुचः पातै रोषादश्रूण्यवर्तयत् ॥ १४ ॥
+आकाशं घ्नन् स्रुचः पातै रोषाद् अश्रूण्य् अवर्तयत् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -470,7 +470,7 @@ Indeed, they seem to be capable of devouring that deity from whom hath sprung th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकतद्वितत्रिताश्चोचुस्ततश्चित्रशिखण्डिनः ॥ २० ॥  
+एक-तद्वितत्रिताश्चोचुस्ततश्-चित्र-शिखण्डिनः ॥ २० ॥  
 वयं हि ब्रह्मणः पुत्रा मानसाः परिकीर्तिताः।  
 गता निःश्रेयसार्थं हि कदाचिद् दिशमुत्तराम् ॥ २१ ॥
 </details>
@@ -595,7 +595,7 @@ His kingdom and wealth and spouses and animals were all regarded by him as obtai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षीरोदधेरुत्तरतः श्वेतद्वीपो महाप्रभः ॥ २७ ॥  
-तत्र नारायणपरा मानवाश्चन्द्रवर्चसः ।
+तत्र नारायणपरा मानवाश् चन्द्र-वर्चसः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -768,7 +768,7 @@ With their senses and minds under complete control, and ever devoted to Yoga, th
 
 ततः पुनर्वर्षशतं तप्त्वा तात्कालिकं महत् ॥ ३४ ॥  
 व्रतावसाने च शुभान् नरान् ददृशिरे वयम्।  
-श्वेतांश्चन्द्रप्रतीकाशान् सर्वलक्षणलक्षितान् ॥ ३५ ॥
+श्वेतांश् चन्द्र-प्रतीकाशान् सर्व-लक्षण-लक्षितान् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -954,7 +954,7 @@ In that treatise the authors discoursed on Religion and Wealth and Pleasure, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वयं तु तेजसा तस्य सहसा हृतचेतसः ॥ ४२ ॥  
-न किंचिदपि पश्यामो हतचक्षुर्बलेन्द्रियाः।
+न किंचिदपि पश्यामो हत-चक्षुर्-बलेन्द्रियाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -979,7 +979,7 @@ In that treatise the authors discoursed on Religion and Wealth and Pleasure, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकस्तु शब्दो विततः श्रुतोऽस्माभिरुदीरितः ॥ ४३ ॥  
+एकस्तु शब्दो विततः श्रुतोऽस्माभिर् उदीरितः ॥ ४३ ॥  
 जितं ते पुण्डरीकाक्ष नमस्ते विश्वभावन।  
 नमस्तेऽस्तु हृषीकेश महापुरुषपूर्वज ॥ ४४ ॥
 </details>
@@ -1014,11 +1014,11 @@ They also laid down in it the various restrictions and limitations intended for 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इति शब्दः श्रुतोऽस्माभिः शिक्षाक्षरसमन्वितः।  
+इति शब्दः श्रुतोऽस्माभिः शिक्षाक्षर-समन्वितः।  
 एतस्मिन्नन्तरे वायुः सर्वगन्धवहः शुचिः ॥ ४५ ॥  
-दिव्यान्युवाह पुष्पाणि कर्मण्याश्चौषधीस्तथा ।  
-तैरिष्टः पञ्चकालज्ञैर्हरिरेकान्तिभिर्नरैः ॥ ४६ ॥  
-भक्त्या परमया युक्तैर्मनोवाक्कर्मभिस्तदा ।
+दिव्यान्युवाह पुष्पाणि कर्मण्याश्चौषधीस् तथा ।  
+तैरिष्टः पञ्च-कालज्ञैर्हरिरेकान्तिभिर् नरैः ॥ ४६ ॥  
+भक्त्या परमया युक्तैर्मनोवाक्-कर्मभिस् तदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1139,7 +1139,7 @@ In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेऽपि स्वस्था मुनिगणा एकभावमनुव्रताः ॥ ५० ॥  
-नास्मासु दधिरे भावं ब्रह्मभावमनुष्ठिताः।
+नास्मासु दधिरे भावं ब्रह्म-भावम् अनुष्ठिताः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1164,7 +1164,7 @@ In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽस्मान् सुपरिश्रान्तांस्तपसा चातिकर्शितान् ॥ ५१ ॥  
+ततोऽस्मान् सुपरिश्रान्तांस् तपसा चातिकर्शितान् ॥ ५१ ॥  
 उवाच स्वस्थं किमपि भूतं तत्राशरीरकम्।
 </details>
 
@@ -1195,8 +1195,8 @@ In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृष्टा वः पुरुषाः श्वेताः सर्वेन्द्रियविवर्जिताः ॥ ५२ ॥  
-दृष्टो भवति देवेश एभिर्दृष्टैर्द्विजोत्तमैः।
+दृष्टा वः पुरुषाः श्वेताः सर्वेन्द्रिय-विवर्जिताः ॥ ५२ ॥  
+दृष्टो भवति देवेश एभिर्दृष्टैर् द्विजोत्तमैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1249,7 +1249,7 @@ _देवता बोले—_ मुनिवरो! तुमलोगो�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कामं कालेन महता एकान्तित्वमुपागतैः ॥ ५४ ॥  
-शक्यो द्रष्टुं स भगवान् प्रभामण्डलदुर्दृशः।
+शक्यो द्रष्टुं स भगवान् प्रभामण्डल–दुर्दृशः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1279,7 +1279,7 @@ Agreeably to the authority of the scriptures I have created Brahman from the att
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महत् कार्यं च कर्तव्यं युष्माभिर्द्विजसत्तमाः ॥ ५५ ॥  
+महत् कार्यं च कर्तव्यं युष्माभिर् द्विजसत्तमाः ॥ ५५ ॥  
 इतः कृतयुगेऽतीते विपर्यासं गतेऽपि च।  
 वैवस्वतेऽन्तरे विप्राः प्राप्ते त्रेतायुगे पुनः ॥ ५६ ॥  
 सुराणां कार्यसिद्ध्यर्थं सहाया वै भविष्यथ।

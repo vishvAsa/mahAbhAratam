@@ -69,7 +69,7 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहःक्षयमथो बुद्‌ध्वा निशि स्वप्नमनास्तथा।  
-चोदयामास भगवानव्यक्तोऽहंकृतं नरम् ॥ ३ ॥
+चोदयामास भगवानव्यक्तो ऽहंकृतं नरम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -93,8 +93,8 @@ The duration of his night is equal.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शतसहस्रांशुरव्यक्तेनाभिचोदितः ।  
-कृत्वा द्वादशधाऽऽत्मानमादित्यो ज्वलदग्निवत् ॥ ४ ॥
+ततः शत-सहस्रांशुरव्यक्तेनाभिचोदितः ।  
+कृत्वा द्वादशधाऽऽत्मानम् आदित्यो ज्वलदग्निवत् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -119,7 +119,7 @@ When his night expires, he awakes, O monarch, and first creates herbs and plants
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चतुर्विधं महीपाल निर्दहत्याशु तेजसा।  
-जरायुजाण्डजस्वेदजोद्भिज्जं च नराधिप ॥ ५ ॥
+जरायुजाण्डजस्वेद-जोद्भिज्जं च नराधिप ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -216,7 +216,7 @@ Persons conversant with the science of Adhyatma say that his night also is of an
 तमप्रमेयोऽतिबलं ज्वलमानं विभावसुम् ।  
 ऊष्माणं सर्वभूतानां सप्तार्चिषमथाञ्जसा ॥ ९ ॥  
 भक्षयामास भगवान् वायुरष्टात्मको बली।  
-विचरन्नमितप्राणस्तिर्यगूर्ध्वमधस्तथा ॥ १० ॥
+विचरन्नमित-प्राणस्तिर्यग् ऊर्ध्वम् अधस्तथा ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -243,7 +243,7 @@ All creatures, O king, incessantly pervaded by these five, desire one another's 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमप्रतिबलं भीममाकाशं ग्रसतेऽऽत्मना ।  
-आकाशमप्यभिनदन्मनो ग्रसति चाधिकम् ॥ ११ ॥
+आकाशम् अप्य् अभिनदन्मनो ग्रसति चाधिकम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -300,7 +300,7 @@ The measure of their night also is the same. The Mind roveth over all things, O 
 
 तमप्यनुपमात्मानं विश्वं शम्भुः प्रजापतिः।  
 अणिमा लघिमा प्राप्तिरीशानो ज्योतिरव्ययः ॥ १३ ॥  
-सर्वतः पाणिपादान्तः सर्वतोऽक्षिशिरोमुखः ।  
+सर्वतः पाणिपादान्तः सर्वतो ऽक्षिशिरो-मुखः ।  
 सर्वतः श्रुतिमाल्ँलोके सर्वमावृत्य तिष्ठति ॥ १४ ॥  
 हृदयं सर्वभूतानां पर्वणाङ्‌गुष्ठमात्रकः ।  
 अथ ग्रसत्यनन्तो हि महात्मा विश्वमीश्वरः ॥ १५ ॥
@@ -336,7 +336,7 @@ The measure of their night also is the same. The Mind roveth over all things, O 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः समभवत् सर्वमक्षयाव्ययमव्रणम् ।  
+ततः समभवत् सर्वम् अक्षया व्ययम् अव्रणम् ।  
 भूतभव्यभविष्याणां स्रष्टारमनघं तथा ॥ १६ ॥
 </details>
 

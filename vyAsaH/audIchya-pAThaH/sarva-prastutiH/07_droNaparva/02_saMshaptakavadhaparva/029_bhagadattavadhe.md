@@ -100,7 +100,7 @@ _संजयने कहा—_ राजन्! भगदत्तसे य�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ कार्ष्णायसैर्बाणैः पूर्णकार्मुकनिःसृतैः ।  
+अथ कार्ष्णायसैर्बाणैः पूर्णकार्मुक-निःसृतैः ।  
 अविध्यद् देवकीपुत्रं हेमपुङ्खैः शिलाशितैः ॥ ४ ॥
 </details>
 
@@ -125,7 +125,7 @@ He pierced Devaki's son with many arrows made wholly of black iron, equipped wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्निस्पर्शसमास्तीक्ष्णा भगदत्तेन चोदिताः ।  
+अग्नि-स्पर्श-समास्तीक्ष्णा भगदत्तेन चोदिताः ।  
 निर्भिद्य देवकीपुत्रं क्षितिं जग्मुः सुवाससः ॥ ५ ॥
 </details>
 
@@ -181,7 +181,7 @@ Partha then cut off Bhagadatta's bow and slaying next the warrior that protected
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽर्करश्मिनिभांस्तीक्ष्णांस्तोमरान् वै चतुर्दश ।  
+सो ऽर्करश्मिनिभांस्तीक्ष्णांस्तोमरान् वै चतुर्दश ।  
 अप्रेषयत् सव्यसाची द्विधैकैकमथाच्छिनत् ॥ ७ ॥
 </details>
 
@@ -273,7 +273,7 @@ Arjuna, however, cut each of those lances into three fragments. Then Indra's son
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततश्छत्रं ध्वजं चैव छित्त्वा राज्ञोऽर्जुनः शरैः।  
-विव्याध दशभिस्तूर्णमुत्स्मयन् पर्वतेश्वरम् ॥ ११ ॥
+विव्याध दशभिस् तूर्णमुत्स्मयन् पर्वतेश्वरम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -292,7 +292,7 @@ Arjuna, however, cut each of those lances into three fragments. Then Indra's son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽतिविद्धोऽर्जुनशरैः सुपुङ्खैः कङ्कपत्रिभिः ।  
+सो ऽतिविद्धो ऽर्जुन-शरैः सुपुङ्खैः कङ्कपत्रिभिः ।  
 भगदत्तस्ततः क्रुद्धः पाण्डवस्य जनाधिपः ॥ १२ ॥
 </details>
 
@@ -385,7 +385,7 @@ Thus addressed by him, Bhagadatta became filled with rage, and taking up a brigh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य पार्थो धनुश्छित्त्वा तूणीरान् संनिकृत्य च।  
-त्वरमाणो द्विसप्तत्या सर्वमर्मस्वताडयत् ॥ १६ ॥
+त्वरमाणो द्विसप्तत्या सर्वम् अर्म-स्वताडयत् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ Thus addressed by him, Bhagadatta became filled with rage, and taking up a brigh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद्धस्ततोऽतिव्यथितो वैष्णवास्त्रमुदीरयन् ।  
+विद्धस् ततो ऽतिव्यथितो वैष्णवास्त्रम् उदीरयन् ।  
 अभिमन्त्र्याङ्कुशं क्रुद्धो व्यसृजत्‌ पाण्डवोरसि ॥ १७ ॥
 </details>
 
@@ -451,10 +451,10 @@ Partha then cutting off his bow and quivers, quickly struck him with two and sev
 
 वैजयन्त्यभवन्माला तदस्त्रं केशवोरसि ।  
 पद्मकोशविचित्राढ्या सर्वर्तुकुसुमोत्कटा ॥ १९ ॥  
-ज्वलनार्केन्दुवर्णाभा पावकोज्ज्वलपल्लवा ।  
+ज्वलनार्केन्दु-वर्णाभा पावकोज्ज्वलपल्लवा ।  
 तया पद्मपलाशिन्या वातकम्पितपत्रया ॥ २० ॥  
-शुशुभेऽभ्यधिकं शौरिरतसीपुष्पसंनिभः ।  
-(केशवः केशिमथनः शार्ङ्गधन्वारिमर्दनः ।  
+शुशुभेऽभ्यधिकं शौरिरतसी-पुष्प-संनिभः ।  
+(केशवः केशिमथनः शार्ङ्ग-धन्वारि-मर्दनः ।  
 संध्याभ्रैरिव संछन्नः प्रावृट्काले नगोत्तमः॥)
 </details>
 
@@ -585,7 +585,7 @@ Hearing these words of Arjuna, Vasudeva replied unto him, saying, 'Listen, O Par
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्मूर्तिरहं शश्वल्लोकत्राणार्थमुद्यतः ।  
+चतुर्मूर्तिरहं शश्वल्लोक-त्राणार्थम् उद्यतः ।  
 आत्मानं प्रविभज्येह लोकानां हितमादधे ॥ २६ ॥
 </details>
 
@@ -1048,7 +1048,7 @@ That arrow, splitting the elephant like the thunder splitting a mountain, penetr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गाण्डीवधन्वानमभ्यभाषत केशवः ।  
+ततो गाण्डीव-धन्वानमभ्यभाषत केशवः ।  
 अयं महत्तरः पार्थ पलितेन समावृतः ॥ ४४ ॥  
 वलीसंछन्ननयनः शूरः परमदुर्जयः ।  
 अक्ष्णोरुन्मीलनार्थाय बद्धपट्टो ह्यसौ नृपः ॥ ४५ ॥
@@ -1103,7 +1103,7 @@ Uttering a cry of distress, that huge elephant gave up the ghost.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमोमयं जगन्मेने भगदत्तः प्रतापवान्।  
-ततश्चन्द्रार्धबिम्बेन बाणेन नतपर्वणा ॥ ४७ ॥  
+ततश् चन्द्रार्ध-बिम्बेन बाणेन नतपर्वणा ॥ ४७ ॥  
 बिभेद हृदयं राज्ञो भगदत्तस्य पाण्डवः।
 </details>
 
@@ -1203,7 +1203,7 @@ And he himself, decked with golden garlands, fell down from his huge elephant ad
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निहत्य तं नरपतिमिन्द्रविक्रमं  
+निहत्य तं नरपतिमिन्द्र-विक्रमं  
 सखायमिन्द्रस्य तदैन्द्रिराहवे ।  
 ततोऽपरांस्तव जयकाङ्क्षिणो नरान्  
 बभञ्ज वायुर्बलवान् द्रुमानिव ॥ ५१ ॥

@@ -104,7 +104,7 @@ And it raged on so furiously that the combatants could not distinguish one anoth
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सुशर्मा त्रैगर्तः सह भ्रात्रा यवीयसा।  
-अभ्यद्रवन्मत्स्यराजं रथव्रातेन सर्वशः ॥ ४ ॥
+अभ्यद्रवन्मत्स्य-राजं रथव्रातेन सर्वशः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -183,9 +183,9 @@ And descending from their cars, those bulls among Kshatriyas, the (royal) brothe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव तेषां तु बलानि तानि  
-क्रुद्धान्यथान्योन्यमभिद्रवन्ति ।  
+क्रुद्धान् यथान्योन्यमभिद्रवन्ति ।  
 गदासिखड्‌गैश्च परश्वधैश्च  
-प्रासैश्च तीक्ष्णाग्रसुपीतधारैः ॥ ६ ॥
+प्रासैश्च तीक्ष्णाग्र–सुपीत-धारैः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ And the hostile hosts fiercely assailed each other with maces and swords and sci
 बलं तु मत्स्यस्य बलेन राजा  
 सर्वं त्रिगर्ताधिपतिः सुशर्मा ।  
 प्रमथ्य जित्वा च प्रसह्य मत्स्यं  
-विराटमोजस्विनमभ्यधावत् ॥ ७ ॥  
+विराटम् ओजस्विनम् अभ्यधावत् ॥ ७ ॥  
 तौ निहत्य पृथग् धुर्यावुभौ तौ पार्ष्णिसारथी।  
 विरथं मत्स्यराजानं जीवग्राहमगृह्णताम् ॥ ८ ॥
 </details>
@@ -283,7 +283,7 @@ And king Susarman, the lord of the Trigartas having by his energy oppressed and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् गृहीते विरथे विराटे बलवत्तरे।  
-प्राद्रवन्त भयान्मत्स्यास्त्रिगर्तैरर्दिता भृशम् ॥ १० ॥
+प्राद्रवन्त भयान् मत्स्यास् त्रि-गर्तैर् अर्दिता भृशम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -309,7 +309,7 @@ And king Susarman, the lord of the Trigartas having by his energy oppressed and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषु संत्रस्यमानेषु कुन्तीपुत्रो युधिष्ठिरः।  
-प्रत्यभाषन्महाबाहुं भीमसेनमरिंदमम् ॥ ११ ॥
+प्रत्यभाषन्-महाबाहुं भीमसेनमरिंदमम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -333,7 +333,7 @@ Thereat Bhimasena replied, 'I will liberate him, O king, at thy command.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्स्यराजः परामृष्टस्त्रिगर्तेन सुशर्मणा ।  
+मत्स्यराजः परामृष्टस् त्रि-गर्तेन सुशर्मणा ।  
 तं मोचय महाबाहो न गच्छेद् द्विषतां वशम् ॥ १२ ॥
 </details>
 
@@ -573,7 +573,7 @@ Fighting together, O child, liberate the king of the Matsyas!'
 
 एवमुक्तस्तु वेगेन भीमसेनो महाबलः ॥ २२ ॥  
 गृहीत्वा तु धनुः श्रेष्ठं जवेन सुमहाजवः।  
-व्यमुञ्चच्छरवर्षाणि सतोय इव तोयदः ॥ २३ ॥
+व्यमुञ्चच् छरवर्षाणि सतोय इव तोयदः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -866,7 +866,7 @@ And Nakula sent seven hundred (to their last account) by means of his shafts. An
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभ्यपतदत्युग्रः सुशर्माणमुदायुधः ॥ ३५ ॥  
+ततोऽभ्यपतदत्य्-उग्रः सुशर्माणमुदायुधः ॥ ३५ ॥  
 हत्वा तां महतीं सेनां त्रिगर्तानां महारथः।
 </details>
 
@@ -928,8 +928,8 @@ And having slain such numbers, that fierce and mighty warrior, Yudhishthira, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुशर्मापि सुसंरब्धस्त्वरमाणो युधिष्ठिरम् ॥ ३७ ॥  
-अविध्यन्नवभिर्बाणैश्चतुर्भिश्चतुरो हयान् ।
+सुशर्मापि सुसंरब्धस् त्वरमाणो युधिष्ठिरम् ॥ ३७ ॥  
+अविध्यन्नवभिर् बाणैश् चतुर्भिश्चतुरो हयान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -996,7 +996,7 @@ Then, O king, Kunti's son Bhima of quick movements, approaching Susarman crushed
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चक्ररक्षश्च शूरो वै मदिराक्षोऽतिविश्रुतः ॥ ४० ॥  
+चक्ररक्षश्च शूरो वै मदिराक्षो ऽतिविश्रुतः ॥ ४० ॥  
 समायाद् विरथं दृष्ट्‌वा त्रिगर्तं प्राहरत् तदा।
 </details>
 
@@ -1374,7 +1374,7 @@ But what can I do? The king is so lenient!'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभ्येत्य रणमध्यस्थमभ्यगच्छद् युधिष्ठिरम् ॥ ५६ ॥  
+अभ्येत्य रण-मध्य-स्थम् अभ्यगच्छद् युधिष्ठिरम् ॥ ५६ ॥  
 दर्शयामास भीमस्तु सुशर्माणं नराधिपम्।
 </details>
 

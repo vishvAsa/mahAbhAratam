@@ -258,7 +258,7 @@ And some (warriors) united together encountered others that were united together
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिनीताश्च शिक्षाभिस्तोत्रांकुशसमाहताः ।  
+अभिनीताश्च शिक्षाभिस्तोत्रांकुश-समाहताः ।  
 अप्रभिन्नाः प्रभिन्नानां सम्मुखाभिमुखा ययुः ॥ ९ ॥
 </details>
 
@@ -309,8 +309,8 @@ And many huge elephants, well-trained, and with juice trickling down from rent t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्यक् प्रणीता नागाश्च प्रभिन्नकरटामुखाः।  
-ऋष्टितोमरनाराचैर्निर्विद्धा वरवारणाः ॥ ११ ॥  
-प्रणेदुर्भिन्नमर्माणो निपेतुश्च गतासवः ।  
+ऋष्टितोमर-नाराचैर् निर्विद्धा वरवारणाः ॥ ११ ॥  
+प्रणेदुर् भिन्नमर्माणो निपेतुश्च गतासवः ।  
 प्राद्रवन्त दिशः केचिन्नदन्तो भैरवान् रवान् ॥ १२ ॥
 </details>
 
@@ -346,7 +346,7 @@ And some, uttering frightful cries, ran in all directions.
 ऋष्टिभिश्च धनुर्भिश्च विमलैश्च परश्वधैः ॥ १३ ॥  
 गदाभिर्मुसलैश्चैव भिन्दिपालैः सतोमरैः ।  
 आयसैः परिघैश्चैव निस्त्रिंशैर्विमलैः शितैः ॥ १४ ॥  
-प्रगृहीतैः सुसंरब्धा द्रवमाणास्ततस्ततः ।  
+प्रगृहीतैः सुसंरब्धा द्रवमाणास्ततस् ततः ।  
 व्यदृश्यन्त महाराज परस्परजिघांसवः ॥ १५ ॥
 </details>
 
@@ -385,7 +385,7 @@ The foot-soldiers that protected the elephants, endued with broad chests, and ca
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजमानाश्च निस्त्रिंशाः संसिक्ता नरशोणितैः।  
-प्रत्यदृश्यन्त शूराणामन्योन्यमभिधावताम् ॥ १६ ॥
+प्रत्यदृश्यन्त शूराणाम् अन्योन्यम् अभिधावताम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -415,7 +415,7 @@ And the sabres of brave combatants rushing against one another steeped in human 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवक्षिप्तावधूतानामसीनां वीरबाहुभिः ।  
+अवक्षिप्तावधूतानाम् असीनां वीरबाहुभिः ।  
 संजज्ञे तुमुलः शब्दः पततां परमर्मसु ॥ १७ ॥
 </details>
 
@@ -491,8 +491,8 @@ And hurled by them, long-bearded darts adorned with pure gold, fleet, and polish
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हयैरपि हयारोहाश्चामरापीडधारिभिः ।  
-हंसैरिव महावेगैरन्योन्यमभिविद्रुताः ॥ २० ॥
+हयैरपि हया-रोहाश् चामरापीड-धारिभिः ।  
+हंसैरिव महा-वेगैर् अन्योन्यम् अभिविद्रुताः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -607,7 +607,7 @@ And some elephants struck on their frontal globes and flanks, and mangled by mea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नवमेघप्रतीकाशाश्चाक्षिप्य तुरगान् गजाः ।  
+नवमेघ-प्रतीकाशाश्चाक्षिप्य तुरगान् गजाः ।  
 पादैरेव विमृद्‌नन्ति मत्ताः कनकभूषणाः ॥ २४ ॥
 </details>
 
@@ -713,7 +713,7 @@ Fleet arrows polished and sharp-pointed and resembling snakes fell upon the head
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुंस्त्वादतिमदत्वाच्च केचित् तत्र महागजाः।  
+पुंस्त्वाद् अतिमदत्वाच् च केचित् तत्र महागजाः।  
 साश्वारोहान् हयाञ्जघ्नुः करैः सचरणैस्तथा ॥ २८ ॥
 </details>
 
@@ -803,7 +803,7 @@ And polished javelins of terrible mien, and looking like large meteoric flashes,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्वीपिचर्मावनद्धैश्च व्याघ्रचर्मच्छदैरपि ॥ ३१ ॥  
+द्वीपिचर्मावनद्धैश् च व्याघ्र-चर्मच्छदैर् अपि ॥ ३१ ॥  
 विकोशैर्विमलैः खड्‌गैरभिजग्मुः परान् रणे।
 </details>
 
@@ -834,7 +834,7 @@ And polished javelins of terrible mien, and looking like large meteoric flashes,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभिप्लुतमभिक्रुद्धमेकपार्श्वावदारितम् ॥ ३२ ॥  
+अभिप्लुतमभिक्रुद्धम् एक-पार्श्वावदारितम् ॥ ३२ ॥  
 विदर्शयन्तः सम्पेतुः खड्‌गचर्मपरश्वधैः ।
 </details>
 
@@ -1096,7 +1096,7 @@ And there were brave Kshatriyas, who having injured one another, did not abandon
 
 तर्जयन्ति च संहृष्टास्तत्र तत्र परस्परम्।  
 आदश्य दशनैश्चापि क्रोधात् सरदनच्छदम् ॥ ४२ ॥  
-भ्रुकुटीकुटिलैर्वक्रैः प्रेक्षन्ति च परस्परम्।
+भ्रुकुटी-कुटिलैर् वक्रैः प्रेक्षन्ति च परस्परम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -155,7 +155,7 @@ This, however, I regard as a highly improper act--this act of staking Draupadi.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एषा ह्यनर्हती बाला पाण्डवान् प्राप्य कौरवैः।  
-त्वत्कृते क्लिश्यते क्षुद्रैर्नृशंसैरकृतात्मभिः ॥ ५ ॥
+त्वत्कृते क्लिश्यते क्षुद्रैर् नृशंसैर् अकृतात्मभिः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -221,7 +221,7 @@ Sahadeva, bring some fire."
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न पुरा भीमसेन त्वमीदृशीर्वदिता गिरः।  
-परैस्ते नाशितं नूनं नृशंसैर्धर्मगौरवम् ॥ ७ ॥
+परैस्ते नाशितं नूनं नृशंसैर् धर्म-गौरवम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -492,7 +492,7 @@ Let also those other kings assembled here from all directions answer according t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदिदं द्रौपदीवाक्यमुक्तवत्यसकृच्छुभा ।  
+यदिदं द्रौपदीवाक्यमुक्तवत्य-सकृच्छुभा ।  
 विमृश्य कस्य कः पक्षः पार्थिवा वदतोत्तरम् ॥ १६ ॥
 </details>
 
@@ -544,7 +544,7 @@ Ye kings, answer ye the question that hath been asked by this blessed daughter o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उक्त्वा सकृत्‌ तथा सर्वान् विकर्णः पृथिवीपतीन्।  
-पाणौ पाणिं विनिष्पिष्य निःश्वसन्निदमब्रवीत् ॥ १८ ॥
+पाणौ पाणिं विनिष्पिष्य निःश्वसन्न् इदम् अब्रवीत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -599,7 +599,7 @@ And at last the prince said--'Ye kings of the earth, ye Kauravas, whether ye ans
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चत्वार्याहुर्नरश्रेष्ठा व्यसनानि महीक्षिताम् ।  
+चत्वार्याहुर् नर-श्रेष्ठा व्यसनानि महीक्षिताम् ।  
 मृगयां पानमक्षांश्च ग्राम्ये चैवातिरक्तताम् ॥ २० ॥
 </details>
 
@@ -1039,7 +1039,7 @@ Draupadi had been mentioned (by Suvala) and approved of as a stake by the Pandav
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मन्यसे वा सभामेतामानीतामेकवाससम् ।  
+मन्यसे वा सभामेतामानीताम् एक-वाससम् ।  
 अधर्मेणेति तत्रापि शृणु मे वाक्यमुत्तमम् ॥ ३४ ॥
 </details>
 
@@ -1119,7 +1119,7 @@ To bring her, therefore, into this assembly attired though she be in one piece o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःशासन सुबालोऽयं विकर्णः प्राज्ञवादिकः।  
-पाण्डवानां च वासांसि द्रौपद्याश्चाप्युपाहर ॥ ३८ ॥
+पाण्डवानां च वासांसि द्रौपद्याश् चाप्युपाहर ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1485,7 +1485,7 @@ And while Yajnaseni was crying aloud to Krishna, also called Vishnu and Hari and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो हलहलाशब्दस्तत्रासीद् घोरदर्शनः ।  
+ततो हल-हला-शब्दस् तत्रासीद् घोरदर्शनः ।  
 तदद्भुततमं लोको वीक्ष्य सर्वे महीभृतः।  
 शशंसुर्द्रौपदीं तत्र कुत्सन्तो धृतराष्ट्रजम् ॥ ४९ ॥  
 शशाप तत्र भीमस्तु राजमध्ये बृहत्स्वनः।  
@@ -1560,9 +1560,9 @@ _भीमसेनने कहा—_ देश-देशान्तरके
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद्येतदेवमुक्त्वाहं न कुर्यां पृथिवीश्वराः।  
+यद्य् एतद् एवम् उक्त्वाहं न कुर्यां पृथिवीश्वराः।  
 पितामहानां पूर्वेषां नाहं गतिमवाप्नुयाम् ॥ ५२ ॥  
-अस्य पापस्य दुर्बुद्धेर्भारतापसदस्य च।  
+अस्य पापस्य दुर्बुद्धेर् भार-ताप-सदस्य च।  
 न पिबेयं बलाद् वक्षो भित्त्वा चेद् रुधिरं युधि॥५३॥
 </details>
 
@@ -1911,7 +1911,7 @@ He, on the other hand, who, knowing the rules of morality and having joined an a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 प्रह्लादस्य च संवादं मुनेराङ्गिरसस्य च ॥ ६५ ॥
 </details>
 
@@ -2074,7 +2074,7 @@ He had a son named Virochana. And Virochana, for the sake of obtaining a bride, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुधन्वना तथोक्तः सन् व्यथितोऽश्वत्थपर्णवत्।  
+सुधन्वना तथोक्तः सन् व्यथितो ऽश्वत्थ-पर्णवत्।  
 जगाम कश्यपं दैत्यः परिप्रष्टुं महौजसम् ॥ ७१ ॥  
 सुधन्वाके ऐसा कहनेपर प्रह्लाद व्यथित हो पीपलके पत्तेकी तरह काँपने लगे और इसके विषयमें कुछ पूछनेके लिये वे महातेजस्वी कश्यपजीके पास गये॥७१॥
 </details>

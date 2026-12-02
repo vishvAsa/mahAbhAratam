@@ -54,7 +54,7 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु द्रोणं समासाद्य व्यूहस्य प्रमुखे स्थितम्।  
-कृताञ्जलिरिदं वाक्यं कृष्णस्यानुमतेऽब्रवीत् ॥ २ ॥
+कृताञ्जलिरिदं वाक्यं कृष्णस्यानुमते ऽब्रवीत् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -229,7 +229,7 @@ Telling him this much, Drona, with a smile covered him with showers of sharp arr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽर्जुनः शरव्रातान् द्रोणस्यावार्य सायकैः।  
-द्रोणमभ्यद्रवद् बाणैर्घोररूपैर्महत्तरैः ॥ ९ ॥
+द्रोणमभ्यद्रवद् बाणैर् घोर-रूपैर् महत्तरैः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -278,8 +278,8 @@ Observant of Kshatriya duties, Arjuna then pierced Drona in that battle with nin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्येषूनिषुभिश्छित्त्वा द्रोणो विव्याध तावुभौ।  
-विषाग्निज्वलितप्रख्यैरिषुभिः कृष्णपाण्डवौ ॥ ११ ॥
+तस्येषून् इषुभिश् छित्त्वा द्रोणो विव्याध तावुभौ।  
+विषाग्नि-ज्वलित-प्रख्यैर् इषुभिः कृष्णपाण्डवौ ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -335,7 +335,7 @@ Cutting the shafts of Arjuna by his own shafts, Drona then pierced both Krishna 
 
 अर्जुनं च शरैर्वीरः स्मयमानोऽभ्यवाकिरत्।  
 एतस्मिन्नन्तरे पार्थः सज्यं कृत्वा महद् धनुः ॥ १४ ॥  
-विशेषयिष्यन्नाचार्यं सर्वास्त्रविदुषां वरः ।  
+विशेषयिष्यन्न् आचार्यं सर्वास्त्रविदुषां वरः ।  
 मुमोच षट्‌शतान् बाणान् गृहीत्वैकमिव द्रुतम् ॥ १५ ॥
 </details>
 
@@ -363,7 +363,7 @@ Meantime, stringing his large bow anew, Partha, that foremost of all persons con
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनः सप्तशतानन्यान् सहस्रं चानिवर्तिनः।  
-चिक्षेपायुतशश्चान्यांस्तेऽघ्नन् द्रोणस्य तां चमूम् ॥ १६ ॥
+चिक्षेपायुतशश् चान्यांस् तेऽघ्नन् द्रोणस्य तां चमूम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -427,8 +427,8 @@ And once more he shot seven hundred other arrows, and then a thousand arrows inc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चूर्णिताक्षिप्तदग्धानां वज्रानिलहुताशनैः ।  
-तुल्यरूपा गजाः पेतुर्गिर्यग्राम्बुदवेश्मनाम् ॥ १९ ॥
+चूर्णिताक्षिप्त-दग्धानां वज्रानिलहुताशनैः ।  
+तुल्यरूपा गजाः पेतुर् गिर्यग्राम्बुद-वेश्मनाम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -452,7 +452,7 @@ And once more he shot seven hundred other arrows, and then a thousand arrows inc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पेतुरश्वसहस्राणि प्रहतान्यर्जुनेषुभिः ।  
+पेतुरश्वसहस्राणि प्रहतान्य् अर्जुनेषुभिः ।  
 हंसा हिमवतः पृष्ठे वारिविप्रहता इव ॥ २० ॥
 </details>
 
@@ -485,8 +485,8 @@ Deeply pierced with those weapons by the mighty and accomplished Partha, acquain
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथाश्वद्विपपत्त्योघाः सलिलौघा इवाद्भुताः ।  
-युगान्तादित्यरश्म्याभैः पाण्डवास्त्रशरैर्हताः ॥ २१ ॥
+रथाश्वद्-विपपत्त्योघाः सलिलौघा इवाद्भुताः ।  
+युगान्तादित्य-रश्म्याभैः पाण्ड-वास्त्रशरैर्हताः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -516,7 +516,7 @@ Like the Sun, that rises at the end of the Yuga, drying up with his rays, vast q
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं पाण्डवादित्यशरांशुजालं  
+तं पाण्डवाद् इत्य-शरांशु-जालं  
 कुरुप्रवीरान् युधि निष्टपन्तम् ।  
 स द्रोणमेघः शरवृष्टिवेगैः  
 प्राच्छादयन्मेघ इवार्करश्मीन् ॥ २२ ॥
@@ -590,7 +590,7 @@ And then the preceptor struck Dhananjaya at the breast with a long shaft shot wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणस्तु पञ्चभिर्बाणैर्वासुदेवमताडयत् ।  
+द्रोणस्तु पञ्चभिर्बाणैर् वासुदेव-मताडयत् ।  
 अर्जुनं च त्रिसप्तत्या ध्वजं चास्य त्रिभिः शरैः ॥ २५ ॥
 </details>
 
@@ -643,7 +643,7 @@ Then, O king, the valorous Drona getting the better of his disciple, within the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रसक्तान् पततोऽद्राक्ष्म भारद्वाजस्य सायकान्।  
-मण्डलीकृतमेवास्य धनुश्चादृश्यताद्भुतम् ॥ २७ ॥
+मण्डलीकृतमेवास्य धनुश् चादृश्यताद्भुतम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ We then beheld the shafts of Bharadwaja's son falling in continuous lines, and h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेऽभ्ययुः समरे राजन् वासुदेवधनंजयौ।  
-द्रोणसृष्टाः सुबहवः कङ्कपत्रपरिच्छदाः ॥ २८ ॥
+द्रोणसृष्टाः सुबहवः कङ्क-पत्र-परिच्छदाः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -693,7 +693,7 @@ And those shafts, countless in number, and winged with the Kanka feathers, shot 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् दृष्ट्‌वा तादृशं युद्धं द्रोणपाण्डवयोस्तदा।  
-वासुदेवो महाबुद्धिः कार्यवत्तामचिन्तयत् ॥ २९ ॥
+वासुदेवो महाबुद्धिः कार्यवत्ताम् अचिन्तयत् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -719,7 +719,7 @@ And those shafts, countless in number, and winged with the Kanka feathers, shot 
 
 ततोऽब्रवीद् वासुदेवो धनंजयमिदं वचः।  
 पार्थ पार्थ महाबाहो न नः कालात्ययो भवेत् ॥ ३० ॥  
-द्रोणमुत्सृज्य गच्छामः कृत्यमेतन्महत्तरम् ।
+द्रोणमुत्सृज्य गच्छामः कृत्यम् एतन्महत्तरम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -849,7 +849,7 @@ _अर्जुन बोले—_ ब्रह्मन्! आप मेर�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं ब्रुवाणो बीभत्सुर्जयद्रथवधोत्सुकः ।  
+एवं ब्रुवाणो बीभत्सुर्जयद् रथवधोत्सुकः ।  
 त्वरायुक्तो महाबाहुस्त्वत्सैन्यं समुपाद्रवत् ॥ ३५ ॥
 </details>
 
@@ -1006,7 +1006,7 @@ The battle then that commenced was exceedingly fierce and made the hair stand on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जयद्रथवधप्रेप्सुमायान्तं पुरुषर्षभम् ।  
+जयद्-रथवध-प्रेप्सुमायान्तं पुरुषर्षभम् ।  
 न्यवारयन्त सहिताः क्रिया व्याधिमिवोत्थितम् ॥ ४४ ॥
 </details>
 

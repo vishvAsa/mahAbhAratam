@@ -274,7 +274,7 @@ Thereupon, with a loud laughter, the mighty-armed son of Pritha attached a stron
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽर्धचन्द्रमावृत्य तेन पार्थः समागमत्।  
+ततो ऽर्धचन्द्रमावृत्य तेन पार्थः समागमत्।  
 वारणेनेव मत्तेन मत्तो वारणयूथपः ॥ १० ॥
 </details>
 
@@ -349,8 +349,8 @@ And as those heroes endued with mighty energy fought on, the two mighty elephant
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ समाजघ्नतुर्वीरावन्योन्यं पुरुषर्षभौ ।  
-शरैराशीविषाकारैर्ज्वलद्भिरिव पन्नगैः ॥ १३ ॥
+तौ समा-जघ्नतुर्-वीरावन्योन्यं पुरुषर्षभौ ।  
+शरैर् आशी-विषाकारैर्ज्वलद्भिर् इव पन्नगैः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -531,7 +531,7 @@ And Pritha's son, casting his eyes towards the spot where that bow was twanged, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्सृज्य च महाबाहुर्द्रोणपुत्रं धनंजयः।  
+उत्सृज्य च महा-बाहुर् द्रोण-पुत्रं धनंजयः।  
 अभिदुद्राव सहसा कर्णमेव सपत्नजित् ॥ २० ॥
 </details>
 
@@ -562,7 +562,7 @@ And the mighty-armed Dhananjaya, that conqueror of foes, leaving Drona's son, al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमभिद्रुत्य कौन्तेयः क्रोधसंरक्तलोचनः ।  
+तमभिद्रुत्य कौन्तेयः क्रोध-संरक्त-लोचनः ।  
 कामयन् द्वैरथं तेन युद्धं वचनमब्रवीत् ॥ २१ ॥
 </details>
 

@@ -109,7 +109,7 @@ And the combatants of the Vrishni and Andhaka races burst into exclamations of O
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नातिदूरापयाते तु रथे रथवरप्रणुत्।  
-धनुर्गृहीत्वा यन्तारं लब्धसंज्ञोऽब्रवीदिदम् ॥ ४ ॥
+धनुर्गृहीत्वा यन्तारं लब्ध-संज्ञोऽब्रवीदिदम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -129,7 +129,7 @@ And the combatants of the Vrishni and Andhaka races burst into exclamations of O
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सौते किं ते व्यवसितं कस्माद् यासि पराङ्‌मुखः।  
-नैष वृष्णिप्रवीराणामाहवे धर्म उच्यते ॥ ५ ॥
+नैष वृष्णि-प्रवीराणाम् आहवे धर्म उच्यते ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -228,7 +228,7 @@ _सूतपुत्रने कहा—_ जनार्दनकुमा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आयुष्मंस्त्वं मया नित्यं रक्षितव्यस्त्वयाप्यहम्।  
+आयुष्मंस्त्वं मया नित्यं रक्षितव्यस् त्वयाप्य् अहम्।  
 रक्षितव्यो रथी नित्यमिति कृत्वापयाम्यहम् ॥ ९ ॥
 </details>
 
@@ -523,7 +523,7 @@ What also will the wives of the Vrishni heroes when they meet together, say of m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रद्युम्नोऽयमुपायाति भीतस्त्यक्त्वा महाहवम् ।  
+प्रद्युम्नो ऽयमुपायाति भीतस्त्यक्त्वा महाहवम् ।  
 धिगेनमिति वक्ष्यन्ति न तु वक्ष्यन्ति साध्विति ॥ २२ ॥
 </details>
 

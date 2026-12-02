@@ -48,8 +48,8 @@ _संजय कहते हैं—_ महाराज! द्रोणा�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो युधिष्ठिरो राजा धृष्टद्युम्नधनंजयौ।  
-अब्रवीत् सर्वतो यत्तैः कुम्भयोनिर्निवार्यताम् ॥ २ ॥
+ततो युधिष्ठिरो राजा धृष्टद्युम्नधनं-जयौ।  
+अब्रवीत् सर्वतो यत्तैः कुम्भयो निर्निवार्यताम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -105,7 +105,7 @@ Thus addressed those mighty car-warriors, viz., Arjuna and Prishata's son, along
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केकया भीमसेनश्च सौभद्रोऽथ घटोत्कचः।  
-युधिष्ठिरो यमौ मत्स्या द्रुपदस्यात्मजास्तथा ॥ ४ ॥  
+युधिष्ठिरो यमौ मत्स्या द्रुपदस्यात्मजास् तथा ॥ ४ ॥  
 द्रौपदेयाश्च संहृष्टा धृष्टकेतुः ससात्यकिः।  
 चेकितानश्च संक्रुद्धो युयुत्सुश्च महारथः ॥ ५ ॥  
 ये चान्ये पार्थिवा राजन् पाण्डवस्यानुयायिनः।  
@@ -148,7 +148,7 @@ And the Kekaya princes, and Bhimasena, and Subhadra's son and Ghatotkacha and Yu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संरक्ष्यमाणां तां दृष्ट्वा पाण्डवैर्वाहिनीं रणे।  
-व्यावृत्य चक्षुषी कोपाद् भारद्वाजोऽन्ववैक्षत ॥ ७ ॥
+व्यावृत्य चक्षुषी कोपाद् भारद्वाजो ऽन्ववैक्षत ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -173,7 +173,7 @@ Beholding then that host protected in that battle by those Pandava warriors, Bha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तीव्रं कोपमास्थाय रथे समरदुर्जयः।  
-व्यधमत् पाण्डवानीकमभ्राणीव सदागतिः ॥ ८ ॥
+व्यधमत् पाण्डवानीक-मभ्राणीव सदागतिः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -192,7 +192,7 @@ Beholding then that host protected in that battle by those Pandava warriors, Bha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथानश्वान् नरान् नागानभिधावन्नितस्ततः ।  
+रथानश्वान् नरान् नागानभिधावन्नितस् ततः ।  
 चचारोन्मत्तवद् द्रोणो वृद्धोऽपि तरुणो यथा ॥ ९ ॥
 </details>
 
@@ -288,7 +288,7 @@ His red steeds, fleet as the wind, and of excellent breed, covered with blood, O
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शूराणां हर्षजननो भीरूणां भयवर्धनः।  
-द्यावापृथिव्योर्विवरं पूरयामास सर्वतः ॥ १३ ॥
+द्यावापृथिव्योर् विवरं पूरयामास सर्वतः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -353,7 +353,7 @@ Beholding that hero of regulated vows, felling them like Yama himself inflamed w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्कृत्य च शिरांस्युग्रान् बाहूनपि सुभूषणान्।  
-कृत्वा शून्यान् रथोपस्थानुदक्रोशन्महारथान् ॥ १६ ॥
+कृत्वा शून्यान् रथोपस्थानुद-क्रोशन् महारथान् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -423,7 +423,7 @@ And in consequence of those joyous shouts of his, as also of the force of his sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथास्य धनुषो बाणा निश्चरन्तः सहस्रशः।  
-व्याप्य सर्वा दिशः पेतुर्नागाश्वरथपत्तिषु ॥ १९ ॥
+व्याप्य सर्वा दिशः पेतुर् नागाश्वरथपत्तिषु ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -447,8 +447,8 @@ And the shaft., of that hero, coursing in thousands from his bow, and enveloping
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं कार्मुकमहावेगमस्त्रज्वलितपावकम् ।  
-द्रोणमासादयांचक्रुः पञ्चालाः पाण्डवैः सह ॥ २० ॥
+तं कार्मुक-महा-वेगमस्त्र-ज्वलित-पावकम् ।  
+द्रोणम् आसादयांचक्रुः पञ्चालाः पाण्डवैः सह ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -544,7 +544,7 @@ The standard of his car was all that could be seen, moving like flashes of light
 
 स केकयानां प्रवरांश्च पञ्च  
 पञ्चालराजं च शरैः प्रमथ्य।  
-युधिष्ठिरानीकमदीनसत्त्वो  
+युधिष्ठिरानीकम् अदीन-सत्त्वो  
 द्रोणोऽभ्ययात्‌ कार्मुकबाणपाणिः ॥ २४ ॥
 </details>
 
@@ -651,7 +651,7 @@ Then Drona, desirous of the prosperity of thy sons, having thus crushed the divi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा योधसंघैश्च रथैश्च भूमिः  
-शरैर्विभिन्नैर्गजवाजिभिश्च ।  
+शरैर् विभिन्नैर् गज-वाजिभिश् च ।  
 प्रच्छाद्यमाना पतितैर्बभूव  
 समावृता द्यौरिव कालमेघैः ॥ २७ ॥
 </details>
@@ -679,8 +679,8 @@ That hero possessed of golden car, that grinder of hostile hosts, having achieve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शैनेयभीमार्जुनवाहिनीशं  
-सौभद्रपाञ्चालसकाशिराजम् ।  
+शैनेय-भीमार्जुन-वाहिनीशं  
+सौभद्र–पाञ्चालसकाशिराजम् ।  
 अन्यांश्च वीरान् समरे ममर्द  
 द्रोणः सुतानां तव भूतिकामः ॥ २८ ॥
 </details>

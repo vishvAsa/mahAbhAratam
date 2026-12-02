@@ -111,7 +111,7 @@ Those that are of sinful acts have to take birth as persons of very indigent cir
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतदिच्छाम्यहं श्रोतुं विस्तरेण महामते।  
-न हि मे तृप्तिरस्तीह शृण्वतोऽमृतमुत्तमम् ॥ ४ ॥
+न हि मे तृप्तिरस्तीह शृण्वतो ऽमृतम् उत्तमम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -195,7 +195,7 @@ _भीष्मजीने कहा—_ राजन्! कोई अधि�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियाणां प्रसङ्गेन दोषमृच्छत्यसंशयम् ।  
+इन्द्रियाणां प्रसङ्गेन दोषमृच्छत्य-संशयम् ।  
 संनियम्य तु तान्येव सिद्धिमाप्नोति मानवः ॥ ८ ॥
 </details>
 
@@ -351,7 +351,7 @@ Those that are not righteous should not be counted among men even as grains with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संकल्पेनाथ योगेन दुष्प्रापमकृतात्मभिः ।  
+संकल्पेनाथ योगेन दुष्प्रापम-कृतात्मभिः ।  
 वरयामास देवेशमास्थितस्तप उत्तमम् ॥ १५ ॥
 </details>
 
@@ -396,7 +396,7 @@ Those that are not righteous should not be counted among men even as grains with
 आदित्याश्चैव रुद्राश्च दिवाकरनिशाकरौ ।  
 वसवो मरुतश्चैव सागराः सरितस्तथा ॥ १८ ॥  
 अश्विनौ देवगन्धर्वास्तथा नारदपर्वतौ ।  
-विश्वावसुश्च गन्धर्वः सिद्धाश्चाप्सरसस्तथा ॥ १९ ॥
+विश्वावसुश्च गन्धर्वः सिद्धाश्चाप्सरसस् तथा ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -498,7 +498,7 @@ Indeed, the sins one does, sit when the doer sits, and run when he runs. The sin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मार्कण्डेयो हि भगवानेतदाख्यातवान् मम।  
+मार्कण्डेयो हि भगवान् एतद् आख्यातवान् मम।  
 स देवचरितानीह कथयामास मे सदा ॥ २४ ॥
 </details>
 

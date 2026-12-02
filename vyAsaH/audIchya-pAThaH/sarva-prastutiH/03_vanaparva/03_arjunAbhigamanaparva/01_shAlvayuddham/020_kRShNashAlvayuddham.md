@@ -65,7 +65,7 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपश्यं द्वारकां चाहं महाराज हतत्विषम्।  
-निःस्वाध्यायवषट्‌कारां निर्भूषणवरस्त्रियम् ॥ २ ॥
+निःस्वाध्यायवषट्‌कारां निर्भूषण-वरस् त्रियम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -90,7 +90,7 @@ On my arrival I found Dwaraka shorn of its splendour, and, O great monarch, ther
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनभिज्ञेयरूपाणि द्वारकोपवनानि च ।  
-दृष्ट्वा शङ्कोपपन्नोऽहमपृच्छं हृदिकात्मजम् ॥ ३ ॥
+दृष्ट्वा शङ्कोपपन्नो ऽहमपृच्छं हृदिकात्मजम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -119,7 +119,7 @@ And alarmed by the aspect, I asked the son of Hridika saying, 'Why is it that th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अस्वस्थनरनारीकमिदं वृष्णिकुलं भृशम् ।  
+अस्वस्थनर-नारीकम् इदं वृष्णिकुलं भृशम् ।  
 किमिदं नरशार्दूल श्रोतुमिच्छामि तत्त्वतः ॥ ४ ॥
 </details>
 
@@ -301,7 +301,7 @@ And O thou bull of the Bharata race, thus adequately encouraged by me, those her
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैः प्रहृष्टात्मभिर्वीरैराशीर्भिरभिनन्दितः ।  
+तैः प्रहृष्टात्मभिर् वीरैर् आशीर्भिरभिनन्दितः ।  
 वाचयित्वा द्विजश्रेष्ठान् प्रणम्य शिरसाभवम् ॥ १२ ॥  
 शैब्यसुग्रीवयुक्तेन रथेनानादयन् दिशः ।  
 प्रध्माय शङ्खप्रवरं पाञ्चजन्यमहं नृप ॥ १३ ॥  
@@ -474,7 +474,7 @@ And on seeing me from a distance, O Yudhishthira, that one of wicked soul himsel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य शार्ङ्गविनिर्मुक्तैर्बहुभिर्मर्मभेदिभिः ।  
+तस्य शार्ङ्ग-विनिर्मुक्तैर् बहुभिर् मर्म-भेदिभिः ।  
 पुंर नासाद्यत शरैस्ततो मां रोष आविशत् ॥ १९ ॥
 </details>
 
@@ -505,7 +505,7 @@ And on seeing me from a distance, O Yudhishthira, that one of wicked soul himsel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चापि पापप्रकृतिर्दैतेयापसदो नृप।  
+स चापि पाप-प्रकृतिर्दैतेयापसदो नृप।  
 मय्यवर्षत दुर्धर्षः शरधाराः सहस्रशः ॥ २० ॥
 </details>
 
@@ -592,7 +592,7 @@ Then the warriors following Salwa poured on me straight arrows by thousands.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते हयांश्च रथं चैव तदा दारुकमेव च।  
-छादयामासुरसुरास्तैर्बाणैर्मर्मभेदिभिः ॥ २३ ॥
+छादयाम् आसुर-सुरास्तैर् बाणैर् मर्म-भेदिभिः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -708,7 +708,7 @@ But as that car of costly metals was in the sky, full two miles off, it could no
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते प्रेक्षकाः सर्वे रङ्गवाद इव स्थिताः।  
-हर्षयामासुरुच्चैर्मां सिंहनादतलस्वनैः ॥ २७ ॥
+हर्षयामासुरुच्चैर् मां सिंहनादतलस्वनैः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -738,7 +738,7 @@ But as that car of costly metals was in the sky, full two miles off, it could no
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्कराग्रविनिर्मुक्ता दानवानां शरास्तथा ।  
+मत्-कराग्र-विनिर्मुक्ता दानवानां शरास्तथा ।  
 अङ्गेषु रुचिरापाङ्गा विविशुः शलभा इव ॥ २८ ॥
 </details>
 
@@ -826,12 +826,12 @@ And as they fell they were devoured by animals living in the waters of the ocean
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पतितास्तेऽपि भक्ष्यन्ते समुद्राम्भोनिवासिभिः ।  
-ततो गोक्षीरकुन्देन्दुमृणालरजतप्रभम् ॥ ३१ ॥  
+ततो गोक्षीर-कुन्देन्दु-मृणाल-रजत-प्रभम् ॥ ३१ ॥  
 जलजं पाञ्चजन्यं वै प्राणेनाहमपूरयम्।  
 तान् दृष्ट्वा पतितांस्तत्र शाल्वः सौभपतिस्ततः ॥ ३२ ॥  
 मायायुद्धेन महता योधयामास मां युधि।  
 ततो गदा हलाः प्रासाः शूलशक्तिपरश्वधाः ॥ ३३ ॥  
-असयः शक्तिकुलिशपाशर्ष्टिकनपाः शराः ।  
+असयः शक्ति-कुलि-शपाशर्ष्टिकनपाः शराः ।  
 पट्टिशाश्च भुशुण्ड्यश्च प्रपतन्त्यनिशं मयि ॥ ३४ ॥
 </details>
 

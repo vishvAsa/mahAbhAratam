@@ -374,7 +374,7 @@ Thereafter, [the below] Dharma-filled words reached the ears of all of them. Ind
 
 पुरा स्तिमितम् आकाशम्  
 अनन्तम् अचलोपमम् ।  
-नष्टचन्द्रार्कपवनं  
+नष्ट-चन्द्रार्क-पवनं  
 प्रसुप्तम् इव सम्बभौ ॥ ९ ॥
 </details>
 

@@ -162,7 +162,7 @@ O son of Kuru's race, I think, the word of friends ought to be listened to.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 यथा निर्बन्धतः प्राप्तो गालवेन पराजयः ॥ ७ ॥
 </details>
 
@@ -217,7 +217,7 @@ In ancient times, in order to test Viswamitra, who was then engaged in ascetic a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सप्तर्षीणामन्यतमं वेषमास्थाय भारत ।  
+सप्तर्षीणाम् अन्यतमं वेषमास्थाय भारत ।  
 बुभुक्षुः क्षुभितो राजन्नाश्रमं कौशिकस्य तु ॥ ९ ॥
 </details>
 
@@ -437,8 +437,8 @@ And having said that the holy one went away. And thereupon, the illustrious Visw
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षत्रभावादपगतो ब्राह्मणत्वमुपागतः ।  
-धर्मस्य वचनात् प्रीतो विश्वामित्रस्तदाभवत् ॥ १८ ॥
+क्षत्रभावादपगतो ब्राह्मणत्वम् उपागतः ।  
+धर्मस्य वचनात् प्रीतो विश्वामि–त्रस् तदाभवत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -589,7 +589,7 @@ Thus commanded by his preceptor, Galava, highly pleased, said in a sweet voice u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जानानस्तेन भगवाञ्जितः शुश्रूषणेन वै।  
-विश्वामित्रस्तमसकृद् गच्छ गच्छेत्यचोदयत् ॥ २४ ॥
+विश्वामि-त्रस्तम् असकृद् गच्छ गच्छेत्यचोदयत् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -639,7 +639,7 @@ And seeing this obstinacy on the part of ascetic Galava, Viswamitra felt a sligh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्बन्धतस्तु बहुशो गालवस्य तपस्विनः।  
-किंचिदागतसंरम्भो विश्वामित्रोऽब्रवीदिदम् ॥ २६ ॥
+किंचिदागतसंरम्भो विश्वामित्रोऽब्रवीद् इदम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

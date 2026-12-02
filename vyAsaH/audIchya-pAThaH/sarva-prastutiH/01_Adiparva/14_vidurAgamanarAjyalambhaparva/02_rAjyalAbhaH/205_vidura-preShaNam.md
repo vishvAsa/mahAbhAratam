@@ -212,8 +212,8 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र गत्वा स धर्मज्ञः सर्वशास्त्रविशारदः।  
-द्रुपदं न्यायतो राजन् संयुक्तमुपतस्थिवान् ॥ ९ ॥
+तत्र गत्वा स धर्मज्ञः सर्व-शास्त्र-विशारदः।  
+द्रुपदं न्यायतो राजन् संयुक्तम् उपतस्थिवान् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -243,7 +243,7 @@ Arrived at Drupada's abode, Vidura conversant with every rule of morality and de
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स चापि प्रतिजग्राह धर्मेण विदुरं ततः।  
-चक्रतुश्च यथान्यायं कुशलप्रश्नसंविदम् ॥ १० ॥
+चक्रतुश्च यथान्यायं कुशल-प्रश्न-संविदम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -486,7 +486,7 @@ And, O king of Panchalas, Dhritarashtra and all the Kurus, in consequence of thi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न तथा राज्यसम्प्राप्तिस्तेषां प्रीतिकरी मता।  
+न तथा राज्य-सम्प्राप्तिस् तेषां प्रीतिकरी मता।  
 यथा सम्बन्धकं प्राप्य यज्ञसेन त्वया सह ॥ २१ ॥
 </details>
 
@@ -582,7 +582,7 @@ And all the Kuru ladies and the citizens and our subjects are eagerly waiting to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भवान् पाण्डुपुत्राणामाज्ञापयतु मा चिरम्।  
+स भवान् पाण्डुपुत्राणाम् आज्ञापयतु मा चिरम्।  
 गमनं सहदाराणामेतदत्र मतं मम ॥ २५ ॥
 </details>
 

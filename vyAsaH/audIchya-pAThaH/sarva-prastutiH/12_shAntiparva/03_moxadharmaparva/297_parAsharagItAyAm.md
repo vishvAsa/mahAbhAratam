@@ -191,7 +191,7 @@ They, O king, that sprang from his thighs were the wealthy class called the Vais
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पापात् पापसमाचारान्निहीनाच्च नराधिप ।  
+पापात् पाप-समाचारान्निहीनाच् च नराधिप ।  
 पाप एव वधः प्रोक्तो नरकायेति निश्चयः ॥ ७ ॥
 </details>
 
@@ -355,7 +355,7 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिरास्नाय्वस्थिसंघातं बीभत्सामेध्यसंकुलम् ।  
+शिरा-स्नाय्व्-अस्थि-संघातं बीभत्सामेध्य-संकुलम् ।  
 भूतानामिन्द्रियाणां च गुणानां च समागमम् ॥ १४ ॥
 </details>
 
@@ -380,7 +380,7 @@ How could men devoted to penances attain, to the status of Brahmanas, though of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वगन्तं देहमित्याहुर्विद्वांसोऽध्यात्मचिन्तकाः ।  
+त्वगन्तं देहमित्याहुर्विद्वांसो ऽध्यात्म-चिन्तकाः ।  
 गुणैरपि परिक्षीणं शरीरं मर्त्यतां गतम् ॥ १५ ॥
 </details>
 
@@ -536,7 +536,7 @@ The names of those Gotras have been due to the penances of those that have found
 
 द्विपदानामपि तथा द्विजा वै परमाः स्मृताः।  
 द्विजानामपि राजेन्द्र प्रज्ञावन्तः परा मताः।  
-प्राज्ञानामात्मसम्बुद्धाः सम्बुद्धानाममानिनः ॥ २१ ॥
+प्राज्ञानाम् आत्म-सम्बुद्धाः सम्बुद्धानाममानिनः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -754,7 +754,7 @@ The Sudra never falls down (by doing forbidden acts); nor is he worthy of any of
 प्रबाधनार्थं श्रूतिधर्मयुक्तान्  
 वृद्धानुपास्य प्रभवेत यस्य ।  
 प्रयत्नसाध्यो हि स राजपुत्र  
-प्रज्ञाशरेणोन्मथितः परैति ॥ २९ ॥
+प्रज्ञा-शरेणोन्मथितः परैति ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -855,7 +855,7 @@ The course of duties flowing from the Vedas is not his. He is not interdicted, h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथं न विप्रणश्येम योनितोऽस्या इति प्रभो।  
-कुर्वन्ति धर्मं मनुजाः श्रुतिप्रामाण्यदर्शनात् ॥ ३३ ॥
+कुर्वन्ति धर्मं मनुजाः श्रुति-प्रामाण्य-दर्शनात् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -924,7 +924,7 @@ It behoveth thee to expound this to me.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सान्त्वेनान्नप्रदानेन प्रियवादेन चाप्युत ।  
+सान्त्वेनान्न-प्रदानेन प्रियवादेन चाप्युत ।  
 समदुःखसुखो भूत्वा स परत्र महीयते ॥ ३६ ॥
 </details>
 
@@ -946,7 +946,7 @@ It behoveth thee to expound this to me.'
 
 दानं त्यागः शोभना मूर्तिरद्‌भ्यो  
 भूतप्लाव्यं तपसा वै शरीरम्।  
-सरस्वतीनैमिषपुष्करेषु  
+सर-स्वतीनैमिष-पुष्करेषु  
 ये चाप्यन्ये पुण्यदेशाः पृथिव्याम् ॥ ३७ ॥
 </details>
 
@@ -1041,7 +1041,7 @@ Gradually ascending step by step, in the path of Yoga, they at last behold the s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मशास्त्राणि वेदाश्च षडङ्गानि नराधिप।  
-श्रेयसोऽर्थे विधीयन्ते नरस्याक्लिष्टकर्मणः ॥ ४० ॥
+श्रेयसोऽर्थे विधीयन्ते नरस्याक्लिष्ट-कर्मणः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

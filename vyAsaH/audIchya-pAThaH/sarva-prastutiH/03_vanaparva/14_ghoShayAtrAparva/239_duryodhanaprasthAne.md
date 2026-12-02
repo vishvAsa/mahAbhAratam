@@ -258,7 +258,7 @@ But we have heard that those tigers among men, the Pandavas, are now staying in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मराजो न संक्रुद्ध्येद् भीमसेनस्त्वमर्षणः।  
+धर्मराजो न संक्रुद्ध्येद् भीमसेनस्त्व् अमर्षणः।  
 यज्ञसेनस्य दुहिता तेज एव तु केवलम् ॥ ९ ॥
 </details>
 
@@ -294,7 +294,7 @@ King Yudhishthira will not suffer his wrath to be awakened, but Bhimasena is nat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यूयं चाप्यपराध्येयुर्दर्पमोहसमन्विताः ।  
+यूयं चाप्यपराध्येयुर् दर्प-मोह-समन्विताः ।  
 ततो विनिर्दहेयुस्ते तपसा हि समन्विताः ॥ १० ॥
 </details>
 
@@ -365,7 +365,7 @@ Nor, if from force of numbers, ye seek to injure them in any respect, that will 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उषितो हि महाबाहुरिन्द्रलोके धनंजयः।  
-दिव्यान्यस्त्राण्यवाप्याथ ततः प्रत्यागतो वनम् ॥ १३ ॥
+दिव्यान्यस्त्राण्य-वाप्याथ ततः प्रत्यागतो वनम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -449,7 +449,7 @@ Or, if in obedience to my words, ye behave carefully having repaired thither, ye
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवा सैनिकाः केचिदपकुर्युर्युधिष्ठिरम् ।  
+अथवा सैनिकाः केचिदपकुर्युर् युधिष्ठिरम् ।  
 तदबुद्धिकृतं कर्म दोषमुत्पादयेच्च वः ॥ १६ ॥
 </details>
 

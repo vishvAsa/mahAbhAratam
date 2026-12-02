@@ -23,8 +23,8 @@ title_full = "084 नाना प्रकारके तीर्थोंक
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गच्छेन्महाराज धर्मतीर्थमनुत्तमम् ।  
-यत्र धर्मो महाभागस्तप्तवानुत्तमं तपः ॥ १ ॥
+ततो गच्छेन्महाराज धर्मतीर्थम् अनुत्तमम् ।  
+यत्र धर्मो महाभागस् तप्त-वानुत्तमं तपः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -147,7 +147,7 @@ Then, O monarch, a man should repair to the Saugandhika-vana.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र ब्रह्मादयो देवा ऋषयश्च तपोधनाः।  
-सिद्धचारणगन्धर्वाः किंनराश्च महोरगाः ॥ ५ ॥
+सिद्ध-चारण-गन्धर्वाः किंनराश्च महोरगाः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -807,7 +807,7 @@ Bathing there at the Nagatirtha one obtaineth, O king, the merit of giving away 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो ललितकं गच्छेच्छान्तनोस्तीर्थमुत्तमम् ।  
+ततो ललितकं गच्छेच्छान्तनोस्तीर्थम् उत्तमम् ।  
 तत्र स्नात्वा नरो राजन् न दुर्गतिमवाप्नुयात् ॥ ३४ ॥
 </details>
 
@@ -1110,7 +1110,7 @@ Arriving at Darvisankramana, that tirtha which is worshipped of the three worlds
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिन्धोश्च प्रभवं गत्वा सिद्धगन्धर्वसेवितम्।  
+सिन्धोश्च प्रभवं गत्वा सिद्ध-गन्धर्व-सेवितम्।  
 तत्रोष्य रजनीः पञ्च विन्देद् बहुसुवर्णकम् ॥ ४६ ॥
 </details>
 
@@ -1238,7 +1238,7 @@ Proceeding next to Bhrigutunga a person acquireth the merit of the horse-sacrifi
 गत्वा वीरप्रमोक्षं च सर्वपापैः प्रमुच्यते।  
 कृत्तिकामघयोश्चैव तीर्थमासाद्य भारत ॥ ५१ ॥  
 अग्निष्टोमातिरात्राभ्यां फलमाप्नोति मानवः ।  
-तत्र संध्यां समासाद्य विद्यातीर्थमनुत्तमम् ॥ ५२ ॥  
+तत्र संध्यां समासाद्य विद्यातीर्थम् अनुत्तमम् ॥ ५२ ॥  
 उपस्पृश्य च वै विद्यां यत्र तत्रोपपद्यते।  
 महाश्रमे वसेद् रात्रिं सर्वपापप्रमोचने ॥ ५३ ॥  
 एककालं निराहारो लोकानावसते शुभान्।
@@ -1496,7 +1496,7 @@ Bathing there, with restrained senses and regulated fare, one obtains, O Bharata
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनात्यासप्तमं चैव कुलं भरतसत्तम।  
-यस्त्यजेन्नैमिषे प्राणानुपवासपरायणः ॥ ६३ ॥  
+यस्त्यजेन्नैमिषे प्राणानुपवास-परायणः ॥ ६३ ॥  
 स मोदेत् सर्वलोकेषु एवमाहुर्मनीषिणः।  
 नित्यं मेध्यं च पुण्यं च नैमिषं नृपसत्तम ॥ ६४ ॥
 </details>
@@ -1669,7 +1669,7 @@ Proceeding next to Vimalasoka, with subdued soul and observing the Brahmacharya 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गोप्रतारं ततो गच्छेत् सरय्वास्तीर्थमुत्तमम् ॥ ७० ॥  
+गोप्रतारं ततो गच्छेत् सरय्वास्तीर्थम् उत्तमम् ॥ ७० ॥  
 यत्र रामो गतः स्वर्गं सभृत्यबलवाहनः।  
 स च वीरो महाराज तस्य तीर्थस्य तेजसा ॥ ७१ ॥
 </details>
@@ -1798,7 +1798,7 @@ Bathing in that tirtha, O Bharata, one's soul, through Rama's grace, and by virt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गच्छेत राजेन्द्र भर्तृस्थानमनुत्तमम्।  
+ततो गच्छेत राजेन्द्र भर्तृ-स्थानम् अनुत्तमम्।  
 अश्वमेधस्य यज्ञस्य फलं प्राप्नोति मानवः ॥ ७६ ॥
 </details>
 
@@ -2425,8 +2425,8 @@ O king, one should repair then, with subdued soul, to Dharmaprishta. There, O fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मतङ्गस्याश्रमस्तत्र महर्षेर्भावितात्मनः ।  
-तं प्रविश्याश्रमं श्रीमच्छ्रमशोकविनाशनम् ॥ १०१ ॥  
+मतङ्गस्याश्रमस्-तत्र महर्षेर् भावितात्मनः ।  
+तं प्रविश्याश्रमं श्रीमच्छ्रमशोक-विनाशनम् ॥ १०१ ॥  
 गवामयनयज्ञस्य फलं प्राप्नोति मानवः।  
 धर्मं तत्राभिसंस्पृश्य वाजिमेधमवाप्नुयात् ॥ १०२ ॥
 </details>
@@ -2454,7 +2454,7 @@ There in that tirtha is the hermitage of the great Rishi Matanga of soul under c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गच्छेत राजेन्द्र ब्रह्मस्थानमनुत्तमम्।  
+ततो गच्छेत राजेन्द्र ब्रह्म-स्थानम् अनुत्तमम्।  
 तत्राभिगम्य राजेन्द्र ब्रह्माणं पुरुषर्षभ ॥ १०३ ॥  
 राजसूयाश्वमेधाभ्यां फलं विन्दति मानवः।
 </details>
@@ -2693,7 +2693,7 @@ Then should one repair to Vinasana that destroys every sin. By a sojourn thither
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गण्डकीं तु समासाद्य सर्वतीर्थजलोद्भवाम्।  
+गण्डकीं तु समासाद्य सर्व-तीर्थ-जलोद्भवाम्।  
 वाजपेयमवाप्नोति सूर्यलोकं च गच्छति ॥ ११३ ॥
 </details>
 
@@ -2936,7 +2936,7 @@ There in that tirtha, O bull of the Bharata race, it is well known that ten mill
 सदा संनिहितो यत्र विष्णुर्वसति भारत।  
 यत्र ब्रह्मादयो देवा ऋषयश्च तपोधनाः ॥ १२३ ॥  
 आदित्या वसवो रुद्रा जनार्दनमुपासते।  
-शालग्राम इति ख्यातो विष्णुरद्भुतकर्मकः ॥ १२४ ॥
+शालग्राम इति ख्यातो विष्णुर् अद्भुत-कर्मकः ॥ १२४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3121,7 +3121,7 @@ By this one obtaineth the merit of Rajasuya sacrifice.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गच्छेत राजेन्द्र चम्पकारण्यमुत्तमम्।  
+ततो गच्छेत राजेन्द्र चम्प-कारण्यम् उत्तमम्।  
 तत्रोष्य रजनीमेकां गोसहस्रफलं लभेत् ॥ १३३ ॥
 </details>
 
@@ -3178,8 +3178,8 @@ Arriving next at Jyeshthila, that tirtha of rare worth, and passing one night th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र विश्वेश्वरं दृष्ट्‌वा देव्या सह महाद्युतिम्।  
-मित्रावरुणयोर्लोकानाप्नोति पुरुषर्षभ ॥ १३५ ॥  
-त्रिरात्रोपोषितस्तत्र अग्निष्टोमफलं लभेत् ।
+मित्रावरुणयोर् लोकान् आप्नोति पुरुषर्षभ ॥ १३५ ॥  
+त्रिरात्रोपोषितस् तत्र अग्निष्टोमफलं लभेत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3210,8 +3210,8 @@ Beholding there (the image of) Visweswara of great splendour, with his consort t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कन्यासंवेद्यमासाद्य नियतो नियताशनः ॥ १३६ ॥  
-मनोः प्रजापतेर्लोकानाप्नोति पुरुषर्षभ ।  
+कन्या-संवेद्यम् आसाद्य नियतो नियताशनः ॥ १३६ ॥  
+मनोः प्रजापतेर् लोकान् आप्नोति पुरुषर्षभ ।  
 कन्यायां ये प्रयच्छन्ति दानमण्वपि भारत ॥ १३७ ॥  
 तदक्षय्यमिति प्राहुर्ऋषयः संशितव्रताः ।
 </details>
@@ -3289,7 +3289,7 @@ Arriving next at Nischira celebrated over the three worlds, one obtaineth the me
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्राभिषेकं कुर्वाणो वाजपेयमवाप्नुयात् ।  
-देवकूटं समासाद्य ब्रह्मर्षिगणसेवितम् ॥ १४१ ॥  
+देवकूटं समासाद्य ब्रह्मर्षिगण-सेवितम् ॥ १४१ ॥  
 अश्वमेधमवाप्नोति कुलं चैव समुद्धरेत्।
 </details>
 
@@ -3421,7 +3421,7 @@ Beholding next Kartikeya who dwelleth at Virasrama, a man certainly reapeth the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्निधारां समासाद्य त्रिषु लोकेषु विश्रुताम् ॥ १४६ ॥  
-तत्राभिषेकं कुर्वाणो ह्यग्निष्टोममवाप्नुयात् ।
+तत्राभिषेकं कुर्वाणो ह्यग्निष्टोमम् अवाप्नुयात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3476,7 +3476,7 @@ Proceeding then to Agnidhara celebrated over the three worlds, and beholding the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितामहसरो गत्वा शैलराजसमीपतः ।  
-तत्राभिषेकं कुर्वाणो ह्यग्निष्टोममवाप्नुयात् ॥ १४८ ॥
+तत्राभिषेकं कुर्वाणो ह्यग्निष्टोमम् अवाप्नुयात् ॥ १४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3525,7 +3525,7 @@ Falling from the Grandsire's tank, is that world-sanctifying (stream), celebrate
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्र स्नात्वा कृतार्थोऽस्मीत्यात्मानमवगच्छति ।  
+यत्र स्नात्वा कृतार्थो ऽस्मीत्य्-आत्मानम् अवगच्छति ।  
 षष्ठकालोपवासेन मुच्यते ब्रह्महत्यया ॥ १५० ॥
 </details>
 
@@ -3551,7 +3551,7 @@ Bathing there, one regardeth himself as having all his purposes fulfilled.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गच्छेत धर्मज्ञ तीर्थसेवनतत्परः।  
-शिखरं वै महादेव्या गौर्यास्त्रैलोक्यविश्रुतम् ॥ १५१ ॥
+शिखरं वै महादेव्या गौर्यास् त्रैलोक्य-विश्रुतम् ॥ १५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3576,7 +3576,7 @@ Fasting in that tirtha for three days, one is even cleansed from the sin of slay
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समारुह्य नरश्रेष्ठ स्तनकुण्डेषु संविशेत्।  
-स्तनकुण्डमुपस्पृश्य वाजपेयफलं लभेत् ॥ १५२ ॥
+स्तन-कुण्डम् उपस्पृश्य वाजपेयफलं लभेत् ॥ १५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3777,7 +3777,7 @@ Arriving next with speed to the river called Nanda a regenerate one becometh fre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋषभद्वीपमासाद्य मेध्यं क्रौञ्चनिषूदनम् ।  
-सरस्वत्यामुपस्पृश्य विमानस्थो विराजते ॥ १६० ॥
+सरस्वत्याम् उपस्पृश्य विमानस्थो विराजते ॥ १६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -295,7 +295,7 @@ Which amongst them are the senses and which the attributes? How may this be unde
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घ्रेयं घ्राणं शरीरं च भूमेरेते गुणास्त्रयः।  
-एतावानिन्द्रियग्रामैर्व्याख्यातः पाञ्चभौतिकः ॥ ११ ॥
+एतावानिन्द्रिय-ग्रामैर् व्याख्यातः पाञ्चभौतिकः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ When the Understanding is absent, where are the attributes?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणान् नेनीयते बुद्धिर्बुद्धिरेवेन्द्रियाण्यपि ।  
+गुणान् नेनीयते बुद्धिर् बुद्धिरेवेन्द्रियाण्यपि ।  
 मनःषष्ठानि सर्वाणि बुद्ध्यभावे कुतो गुणाः ॥ १६ ॥
 </details>
 
@@ -549,8 +549,8 @@ All such states in either the body or the mind, as are united with sorrow, shoul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् तु सम्मोहसंयुक्तमव्यक्तविषयं भवेत्।  
-अप्रतर्क्यमविज्ञेयं तमस्तदुपधार्यताम् ॥ २२ ॥
+यत् तु सम्मोह-संयुक्तम् अव्यक्त-विषयं भवेत्।  
+अप्रतर्क्यम् अविज्ञेयं तमस्तदुपधार्यताम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

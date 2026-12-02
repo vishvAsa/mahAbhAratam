@@ -232,7 +232,7 @@ Our duty now is to repair to his kingdom with these his offspring, and his wife.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा त्वदीर्घेण कालेन सम्प्राप्ता कुरुजाङ्गलम्।  
-वर्धमानपुरद्वारमाससाद यशस्विनी ॥ ९ ॥
+वर्धमान–पुर-द्वारमाससाद यशस्विनी ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -332,7 +332,7 @@ And it was soon after sunrise that they began to come out in numbers with their 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्त्रीसङ्घाः क्षत्रसङ्घाश्च यानसङ्घसमास्थिताः ।  
-ब्राह्मणैः सह निर्जग्मुर्ब्राह्मणानां च योषितः ॥ १३ ॥
+ब्राह्मणैः सह निर्जग्मुर् ब्राह्मणानां च योषितः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -357,7 +357,7 @@ Seated in all kinds of cars and conveyances by thousands, vast numbers of Kshatr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा विट्शूद्रसङ्घानां महान् व्यतिकरोऽभवत्।  
-न कश्चिदकरोदीर्ष्यामभवन् धर्मबुद्धयः ॥ १४ ॥
+न कश्चिद् अकरोदीर्ष्याम् अभवन् धर्मबुद्धयः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -558,9 +558,9 @@ Then Bhishma, setting that vast concourse perfectly still, duly worshipped, O ki
 कामभोगान् परित्यज्य शतशृङ्गमितो गतः ॥ २२ ॥  
 (स यथोक्तं तपस्तेपे तत्र मूलफलाशनः॥  
 पत्नीभ्यां सह धर्मात्मा कंचित् कालमतन्द्रितः।  
-तेन वृत्तसमाचारैस्तपसा च तपस्विनः।  
+तेन वृत्त-समाचारैस् तपसा च तपस्विनः।  
 तोषितास्तापसास्तत्र शतशृङ्गनिवासिनः ॥)  
-ब्रह्मचर्यव्रतस्थस्य तस्य दिव्येन हेतुना।  
+ब्रह्मचर्य-व्रतस्थस्य तस्य दिव्येन हेतुना।  
 साक्षाद् धर्मादयं पुत्रस्तत्र जातो युधिष्ठिरः ॥ २३ ॥
 </details>
 
@@ -692,7 +692,7 @@ Look here again at these tigers among men, mighty in the use of the bow, the twi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (नकुलः सहदेवश्च तावप्यमिततेजसौ ।  
-पाण्डवौ नरशार्दूलाविमावप्यपराजितौ ॥)  
+पाण्डवौ नर-शार्दूलाविमावप्यपराजितौ ॥)  
 चरता धर्मनित्येन वनवासं यशस्विना।  
 नष्टः पैतामहो वंशः पाण्डुना पुनरुद्‌धृतः ॥ २७ ॥
 </details>
@@ -825,7 +825,7 @@ Steadily adhering to the path of the virtuous and the wise, and leaving behind h
 (पृथां च शरणं प्राप्तां पाण्डवांश्च यशस्विनः।  
 यथावदनुगृह्णन्तु धर्मो ह्येष सनातनः॥)  
 इमे तयोः शरीरे द्वे पुत्राश्चेमे तयोर्वराः।  
-क्रियाभिरनुगृह्यन्तां सह मात्रा परंतपाः ॥ ३२ ॥
+क्रियाभिर् अनुगृह्यन्तां सह मात्रा परंतपाः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

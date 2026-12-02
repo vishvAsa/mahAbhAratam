@@ -213,8 +213,8 @@ The person in the observance of the Brahmacharya vow, who rises from bed after t
 रसानां विक्रयश्चापि तिर्यग्योनिवधस्तथा ॥ ११ ॥  
 आधानादीनि कर्माणि शक्तिमान्न करोति यः।  
 अप्रयच्छंश्च सर्वाणि नित्यदेयानि भारत ॥ १२ ॥  
-दक्षिणानामदानं च ब्राह्मणस्वाभिमर्शनम् ।  
-सर्वाण्येतान्यकार्याणि प्राहुर्धर्मविदो जनाः ॥ १३ ॥
+दक्षिणानामदानं च ब्राह्मण-स्वाभिमर्शनम् ।  
+सर्वाण्येतान्य-कार्याणि प्राहुर्धर्मविदो जनाः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -393,7 +393,7 @@ There is a mantra in the Vedas, O son of Kunti, that lays this down, I declare u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपेतं ब्राह्मणं वृत्ताद् यो हन्यादाततायिनम्।  
-न तेन ब्रह्महा स स्यान्मन्युस्तन्मन्युमृच्छति ॥ १९ ॥
+न तेन ब्रह्महा स स्यान् मन्युस् तन् मन्युम् ऋच्छति ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -417,7 +417,7 @@ There is a mantra in the Vedas, O son of Kunti, that lays this down, I declare u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राणात्यये तथाज्ञानादाचरन्मदिरामपि ।  
+प्राणात्यये तथाज्ञानाद् आचरन्मदिराम् अपि ।  
 आदेशितो धर्मपरैः पुनः संस्कारमर्हति ॥ २० ॥
 </details>
 
@@ -447,7 +447,7 @@ One who slays a Brahmana that has fallen away from his own duties and that advan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् ते सर्वमाख्यातं कौन्तेयाभक्ष्यभक्षणम्।  
+एतत् ते सर्वमाख्यातं कौन्तेयाभक्ष्य-भक्षणम्।  
 प्रायश्चित्तविधानेन सर्वमेतेन शुद्ध्यति ॥ २१ ॥
 </details>
 
@@ -672,7 +672,7 @@ Solicited by a woman, connection with her is not destructive of virtue. One shou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्रियास्तथापचारिण्या निष्कृतिः स्याददूषिका ।  
+स्त्रियास् तथा-पचारिण्या निष्कृतिः स्याददूषिका ।  
 अपि सा पूयते तेन न तु भर्ता प्रदुष्यति॥३०॥
 </details>
 

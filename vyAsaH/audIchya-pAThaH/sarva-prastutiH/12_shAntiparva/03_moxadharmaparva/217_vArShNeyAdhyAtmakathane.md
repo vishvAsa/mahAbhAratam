@@ -25,8 +25,8 @@ title_full = "217 सच्चिदानन्दघन परमात्म�
 
 न स वेद परं ब्रह्म यो न वेद चतुष्टयम्।  
 व्यक्ताव्यक्तं च यत् तत्त्वं सम्प्रोक्तं परमर्षिणा ॥ १ ॥  
-व्यक्तं मृत्युमुखं विद्यादव्यक्तममृतं पदम्।  
-प्रवृत्तिलक्षणं धर्ममृषिर्नारायणोऽब्रवीत् ॥ २ ॥  
+व्यक्तं मृत्युमुखं विद्याद् अव्यक्तम् अमृतं पदम्।  
+प्रवृत्तिलक्षणं धर्म-मृषिर् नारायणो ऽब्रवीत् ॥ २ ॥  
 तत्रैवावस्थितं सर्वं त्रैलोक्यं सचराचरम्।  
 निवृत्तिलक्षणं धर्ममव्यक्तं ब्रह्म शाश्वतम् ॥ ३ ॥
 </details>
@@ -68,7 +68,7 @@ _भीष्मजी कहते हैं—_ राजन्! जो मन
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवृत्तिलक्षणं धर्मं प्रजापतिरथाब्रवीत् ।  
-प्रवृत्तिः पुनरावृत्तिर्निवृत्तिः परमा गतिः ॥ ४ ॥
+प्रवृत्तिः पुनर्-आवृत्तिर् निवृत्तिः परमा गतिः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -117,7 +117,7 @@ Nivritti, on the other hand, implies the highest end. The ascetic who desires to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदेवमेतौ विज्ञेयावव्यक्तपुरुषावुभौ ।  
+तदेवमेतौ विज्ञेयावव्यक्त-पुरुषाव् उभौ ।  
 अव्यक्तपुरुषाभ्यां तु यत् स्यादन्यन्महत्तरम् ॥ ६ ॥  
 तं विशेषमवेक्षेत विशेषेण विचक्षणः।
 </details>
@@ -152,9 +152,9 @@ One desirous of accomplishing this, should know both the Unmanifest and Purusha 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनाद्यन्तावुभावेतावलिङ्गौ चाप्युभावपि ॥ ७ ॥  
+अनाद्यन्ताव् उभाव् एताव् अलिङ्गौ चाप्युभावपि ॥ ७ ॥  
 उभौ नित्यावविचलौ महद्भ्यश्च महत्तरौ।  
-सामान्यमेतदुभयोरेवं ह्यन्यद्विशेषणम् ॥ ८ ॥
+सामान्यम् एतद् उभयोर् एवं ह्यन्यद्विशेषणम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -209,8 +209,8 @@ Both are incapable of being known by their like. Both are eternal and indestruct
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकृतेश्च विकाराणां द्रष्टारमगुणान्वितम् ।  
-अग्राह्यौ पुरुषावेतावलिङ्गत्वादसंहतौ ॥ १० ॥
+प्रकृतेश्च विकाराणां द्रष्टारम् अगुणान्वितम् ।  
+अग्राह्यौ पुरुषावेतावलिङ्गत्वाद् असंहतौ ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -234,7 +234,7 @@ Purusha is the apprehender of all the transformations of Prakriti (but cannot be
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संयोगलक्षणोत्पत्तिः कर्मणा गृह्यते यथा।  
+संयोग-लक्षणोत्पत्तिः कर्मणा गृह्यते यथा।  
 करणैः कर्मनिर्वृत्तिः कर्ता यद् यद् विचेष्टते।  
 कीर्त्यते शब्दसंज्ञाभिः कोऽहमेषोऽप्यसाविति ॥ ११ ॥
 </details>
@@ -295,7 +295,7 @@ Whatever acts are destructive of Passion and Darkness constitute yoga in respect
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्माच्चतुष्टयं वेद्यमेतैर्हेतुभिरावृतम् ।  
+तस्माच्चतुष्टयं वेद्यम् एतैर् हेतुभिर् आवृतम् ।  
 यथासंज्ञो ह्ययं सम्यगन्तकाले न मुह्यति ॥ १३ ॥
 </details>
 
@@ -315,8 +315,8 @@ Whatever acts are destructive of Passion and Darkness constitute yoga in respect
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रियं दिव्यामभिप्रेप्सुर्वर्ष्मवान् मनसा शुचिः।  
-शारीरैर्नियमैरुग्रैश्चरेन्निष्कल्मषं तपः ॥ १४ ॥
+श्रियं दिव्याम् अभिप्रेप्सुर्वर्ष्मवान् मनसा शुचिः।  
+शारीरैर् नियमैरुग्रैश् चरेन्निष्कल्मषं तपः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -476,8 +476,8 @@ When his mind becomes unaffected by acts, he, in consequence of such renunciatio
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रजोवर्ज्योऽप्ययं देही देहवाञ्छब्दवच्चरेत् ।  
-कार्यैरव्याहतमतिर्वैराग्यात् प्रकृतौ स्थितः ॥ २१ ॥
+रजोवर्ज्योऽप्ययं देही देह-वाञ्छब्दवच् चरेत् ।  
+कार्यैर् अव्याहतमतिर् वैराग्यात् प्रकृतौ स्थितः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -522,7 +522,7 @@ The birth and death of creatures always depend upon the cause constituted by ori
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परप्रत्ययसर्गे तु नियतिर्नानुवर्तते ।  
-भावान्तप्रभवप्रज्ञा आसते ये विपर्ययम् ॥ २३ ॥
+भावान्त-प्रभव-प्रज्ञा आसते ये विपर्ययम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -546,7 +546,7 @@ When knowledge of Brahma arises, necessity no longer pursues the person.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृत्या देहान् धारयन्तो बुद्धिसंक्षिप्तचेतसः।  
+धृत्या देहान् धारयन्तो बुद्धि-संक्षिप्त-चेतसः।  
 स्थानेभ्यो ध्वंसमानाश्च सूक्ष्मत्वात् तदुपासते ॥ २४ ॥
 </details>
 
@@ -599,7 +599,7 @@ Some repeatedly realise the highest Divinity which has been described to be like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युक्तं धारणया सम्यक् सतः केचिदुपासते।  
-अभ्यस्यन्ति परं देवं विद्युत्संशब्दिताक्षरम् ॥ २६ ॥
+अभ्यस्यन्ति परं देवं विद्युत् संशब्दिताक्षरम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -649,7 +649,7 @@ All those high-souled persons attain to the highest end. With the eye of scriptu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सूक्ष्मं विशेषणं तेषामवेक्षेच्छास्त्रचक्षुषा ।  
+सूक्ष्मं विशेषणं तेषामवेक्षेच्छास्त्र-चक्षुषा ।  
 देहान्तं परमं विद्याद् विमुक्तमपरिग्रहम्।  
 अन्तरिक्षादन्यतरं धारणासक्तमानसम् ॥ २८ ॥
 </details>
@@ -682,7 +682,7 @@ The yogin who has transcended the necessity of depending on the body, who has ca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मर्त्यलोकाद् विमुच्यन्ते विद्यासंसक्तचेतसः ।  
+मर्त्यलोकाद् विमुच्यन्ते विद्या-संसक्त-चेतसः ।  
 ब्रह्मभूता विरजसस्ततो यान्ति परां गतिम् ॥ २९ ॥
 </details>
 
@@ -766,7 +766,7 @@ The yogin who has transcended the necessity of depending on the body, who has ca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भगवन्तमजं दिव्यं विष्णुमव्यक्तसंज्ञितम् ।  
+भगवन्तमजं दिव्यं विष्णुम् अव्यक्त-संज्ञितम् ।  
 भावेन यान्ति शुद्धा ये ज्ञानतृप्ता निराशिषः ॥ ३२ ॥
 </details>
 
@@ -792,7 +792,7 @@ Those persons of pure hearts who have imbibed contentment from knowledge, and wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञात्वाऽऽत्मस्थं हरिं चैव न निवर्तन्ति तेऽव्ययाः।  
-प्राप्य तत् परमं स्थानं मोदन्तेऽक्षरमव्ययम् ॥ ३३ ॥
+प्राप्य तत् परमं स्थानं मोदन्ते ऽक्षरम् अव्ययम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -836,8 +836,8 @@ Realising that Brahma dwells in their Souls, they become themselves immutable an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बिसतन्तुर्यथैवायमन्तःस्थः सर्वतो बिसे ।  
-तृष्णातन्तुरनाद्यन्तस्तथा देहगतः सदा ॥ ३५ ॥
+बिसतन्तुर्यथैवायम् अन्तः-स्थः सर्वतो बिसे ।  
+तृष्णात् अन्तुरनाद्य्-अन्तस् तथा देहगतः सदा ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -911,7 +911,7 @@ He who properly knows transformations of Prakriti, Prakriti herself and Purusha,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकाशं भगवानेतदृषिर्नातयणोऽमृतम् ।  
+प्रकाशं भगवान् एतद् ऋषिर्नातयणो ऽमृतम् ।  
 भूतानामनुकम्पार्थं जगाद जगतो गतिः ॥ ३८ ॥
 </details>
 
@@ -947,7 +947,7 @@ He who properly knows transformations of Prakriti, Prakriti herself and Purusha,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-* ‘पुराणान्तरमें बताया गया है कि इन्द्रियोंका आत्मभावसे चिन्तन करनेवाले योगी दस मन्वन्तरोंतक ब्रह्मलोकमें निवास करते हैं। यथा—'''‘दशमन्वन्तराणीह तिष्ठन्तीन्द्रियचिन्तकाः।’'''
+* ‘पुराणान्तरमें बताया गया है कि इन्द्रियोंका आत्मभावसे चिन्तन करनेवाले योगी दस मन्वन्तरोंतक ब्रह्मलोकमें निवास करते हैं। यथा—'''‘दशमन्वन्तराणीह तिष्ठन्तीन्द्रिय-चिन्तकाः।’'''
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

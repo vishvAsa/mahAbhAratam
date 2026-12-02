@@ -23,8 +23,8 @@ title_full = "265 राजा विचख्नुके द्वारा �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
-प्रजानामनुकम्पार्थं गीतं राज्ञा विचख्नुना ॥ १ ॥
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
+प्रजानाम् अनुकम्पार्थं गीतं राज्ञा विचख्नुना ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -105,8 +105,8 @@ And the monarch further said, 'Only those that are transgressors of defined limi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यवस्थितमर्यादैर्विमूढैर्नास्तिकैर्नरैः ।  
-संशयात्मभिरव्यक्तैर्हिंसा समनुवर्णिता ॥ ४ ॥
+अव्यवस्थित-मर्यादैर् विमूढैर् नास्तिकैर् नरैः ।  
+संशयात्मभिर् अव्यक्तैर् हिंसा समनुवर्णिता ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -252,7 +252,7 @@ The hankering after these arises from pride, error of judgment, and cupidity.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मानान्मोहाच्च लोभाच्च लौल्यमेतत्प्रकल्पितम् ।
+मानान्मोहाच्च लोभाच्च लौल्यम् एतत् प्रकल्पितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -317,7 +317,7 @@ His worship, it has been laid down, should be made with agreeable Payasa. (The l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्ञियाश्चैव ये वृक्षा वेदेषु परिकल्पिताः ॥ ११ ॥  
-यच्चापि किंचित्‌ कर्तव्यमन्यच्चोक्षैः सुसंस्कृतम्।  
+यच्चापि किंचित्‌ कर्तव्यम् अन्यच् चोक्षैः सुसंस्कृतम्।  
 महासत्त्वैः शुद्धभावैः सर्वं देवार्हमेव तत् ॥ १२ ॥
 </details>
 
@@ -351,7 +351,7 @@ His worship, it has been laid down, should be made with agreeable Payasa. (The l
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरीरमापदश्चापि विवदन्त्यविहिंसतः ।  
+शरीरमापदश्चापि विवदन्त्य-विहिंसतः ।  
 कथं यात्रा शरीरस्य निरारम्भस्य सेत्स्यते ॥ १३ ॥
 </details>
 
@@ -385,7 +385,7 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा शरीरं न ग्लायेन्नेयान्मृत्युवशं यथा।  
+यथा शरीरं न ग्लायेन् नेयान् मृत्यु-वशं यथा।  
 तथा कर्मसु वर्तेत समर्थो धर्ममाचरेत् ॥ १४ ॥
 </details>
 

@@ -103,7 +103,7 @@ Indeed, he ordered that slayer of foes and commander of force, that leader, stea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते शूराश्चित्रवर्माणस्तप्तकुण्डलधारिणः ।  
+ते शूराश् चित्र-वर्माणस् तप्त-कुण्डलधारिणः ।  
 आज्यावसिक्ता ज्वलिता धिष्ण्येष्विव हुताशनाः ॥ ४ ॥  
 अशोभन्त महेष्वासा ग्रहाः प्रज्वलिता इव।
 </details>
@@ -139,7 +139,7 @@ Indeed, those mighty bowmen looked resplendent like the planets in the firmament
 अथ सैन्यं यथायोगं पूजयित्वा नरर्षभः ॥ ५ ॥  
 दिदेश तान्यनीकानि प्रयाणाय महीपतिः।  
 तेषां युधिष्ठिरो राजा ससैन्यानां महात्मनाम् ॥ ६ ॥  
-व्यादिदेश सवाह्यानां भक्ष्यभोज्यमनुत्तमम् ।  
+व्यादिदेश सवाह्यानां भक्ष्य-भोज्यम् अनुत्तमम् ।  
 सगजाश्वमनुष्याणां ये च शिल्पोपजीविनः ॥ ७ ॥
 </details>
 
@@ -178,7 +178,7 @@ Then that bull among men king Yudhishthira, having duly honoured all his combata
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्युं बृहन्तं च द्रौपदेयांश्च सर्वशः।  
-धृष्टद्युम्नमुखानेतान् प्राहिणोत् पाण्डुनन्दनः ॥ ८ ॥
+धृष्टद्युम्न-मुखान् एतान् प्राहिणोत् पाण्डुनन्दनः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -592,8 +592,8 @@ And there also was that mighty bowman, Satyaki, the foremost car-warrior of the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षत्रदेवब्रह्मदेवौ रथस्थौ पुरुषर्षभौ ।  
-जघनं पालयन्तौ च पृष्ठतोऽनुप्रजग्मतुः ॥ २५ ॥
+क्षत्र देव ब्रह्मदेवौ रथस्थौ पुरुषर्षभौ ।  
+जघनं पालयन्तौ च पृष्ठतोऽनुप्रजग्-मतुः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -655,7 +655,7 @@ And taking all the invalids and women, and all that were emaciated and weak, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमन्वयात् सत्यधृतिः सौचित्तिर्युद्धदुर्मदः ।  
+तमन्वयात् सत्यधृतिः सौचित्तिर् युद्ध-दुर्मदः ।  
 श्रेणिमान् वसुदानश्च पुत्रः काश्यस्य वा विभुः ॥ २८ ॥  
 रथा विंशतिसाहस्रा ये तेषामनुयायिनः।  
 हयानां दश कोट्यश्च महतां किंकिणीकिनाम् ॥ २९ ॥  
@@ -751,7 +751,7 @@ Besides these, O Bharata, the elephants that Yudhishthira had in his seven Aksha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽन्ये शतशः पश्चात् सहस्रायुतशो नराः।  
-नर्दन्तः प्रययुस्तेषामनीकानि सहस्रशः ॥ ३४ ॥
+नर्दन्तः प्रययुस् तेषाम् अनीकानि सहस्रशः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

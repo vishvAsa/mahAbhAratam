@@ -175,7 +175,7 @@ And hearing those loud roars of his, O Bharata, the thighs and other limbs of th
 
 नर्दित्वा सुमहानादं निर्घातमिव राक्षसः ॥ ६ ॥  
 ज्वलितं शूलमुद्यम्य रूपं कृत्वा विभीषणम्।  
-नानारूपप्रहरणैर्वृतो राक्षसपुङ्गवैः ॥ ७ ॥  
+नाना-रूप-प्रहरणैर् वृतो राक्षसपुङ्गवैः ॥ ७ ॥  
 आजघान सुसंक्रुद्धः कालान्तकयमोपमः ।
 </details>
 
@@ -268,7 +268,7 @@ Beholding him advance in wrath and with a terrible countenance, and seeing also 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृष्ठतोऽनुययौ चैनं स्रवद्भिः पर्वतोपमैः ॥ १० ॥  
-कुञ्जरैर्दशसाहस्रैर्वङ्गानामधिपः स्वयम् ।
+कुञ्जरैर् दश-साहस्रैर्वङ्गानाम् अधिपः स्वयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -392,7 +392,7 @@ And that mighty warrior sped clouds of sharp shafts at the Rakshasas.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नदन्तो विविधान् नादान् मेघा इव सविद्युतः ॥ १४ ॥  
-शरशक्त्यृष्टिनाराचैर्निघ्नन्तो गजयोधिनः ।  
+शर-शक्त्य्-ऋष्टि-नाराचैर् निघ्नन्तो गजयोधिनः ।  
 भिन्दिपालैस्तथा शूलैर्मुद्‌गरैः सपरश्वधैः ॥ १५ ॥  
 पर्वताग्रैश्च वृक्षैश्च निजघ्नुस्ते महागजान्।
 </details>
@@ -456,7 +456,7 @@ And that great bowman slew many of their foremost warriors.
 
 तेषु प्रक्षीयमाणेषु भग्नेषु गजयोधिषु ॥ १७ ॥  
 दुर्योधनो महाराज राक्षसान् समुपाद्रवत्।  
-अमर्षवशमापन्नस्त्यक्त्वा जीवितमात्मनः ॥ १८ ॥
+अमर्ष-वशम् आपन्नस् त्यक्त्वा जीवितमात्मनः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -596,7 +596,7 @@ The sons of Pandu, O king, were vanquished by thee in that match at dice.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विस्फार्य महच्चापमिन्द्राशनिसमप्रभम् ॥ २३ ॥  
+स विस्फार्य महच्-चापम् इन्द्राशनिसमप्रभम् ॥ २३ ॥  
 अभिदुद्राव वेगेन दुर्योधनमरिंदमम् ।
 </details>
 
@@ -627,7 +627,7 @@ Drupada's daughter Krishna also, while ill and, therefore, clad in a single raim
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमापतन्तमुद्वीक्ष्य कालसृष्टमिवान्तकम् ॥ २४ ॥  
+तमापतन्तम् उद्वीक्ष्य कालसृष्टमिवान्तकम् ॥ २४ ॥  
 न विव्यथे महाराज पुत्रो दुर्योधनस्तव।
 </details>
 
@@ -661,7 +661,7 @@ Drupada's daughter Krishna also, while ill and, therefore, clad in a single raim
 सभामानीय दुर्बुद्धे बहुधा क्लेशिता त्वया।  
 तव च प्रियकामेन आश्रमस्था दुरात्मना ॥ २८ ॥  
 सैन्धवेन परामृष्टा परिभूय पितॄन् मम।  
-एतेषामपमानानामन्येषां च कुलाधम ॥ २९ ॥  
+एतेषाम् अपमानानाम् अन्येषां च कुलाधम ॥ २९ ॥  
 अन्तमद्य गमिष्यामि यदि नोत्सृजसे रणम्।
 </details>
 

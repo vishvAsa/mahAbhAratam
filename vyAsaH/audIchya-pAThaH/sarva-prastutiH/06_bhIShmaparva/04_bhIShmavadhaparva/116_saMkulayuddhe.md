@@ -113,7 +113,7 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 तामापतन्तीं सहसा घोररूपां विशाम्पते।  
 द्विधा चिच्छेद ते पुत्रः क्षुरप्रेण महारथः ॥ ४ ॥  
 तां शक्तिं पतितां दृष्ट्वा कार्ष्णिः परमकोपनः।  
-दुर्योधनं त्रिभिर्बाणैर्बाह्वोरुरसि चार्पयत् ॥ ५ ॥
+दुर्योधनं त्रिभिर् बाणैर् बाह्वोरुरसि चार्पयत् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -215,7 +215,7 @@ And the battle, O Bharata, that took place between those two heroes, viz., Subha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्यकिं रभसं युद्धे द्रौणिर्ब्राह्मणपुङ्गवः।  
+सात्यकिं रभसं युद्धे द्रौणिर् ब्राह्मण-पुङ्गवः।  
 आजघानोरसि क्रुद्धो नाराचेन परंतपः ॥ ९ ॥
 </details>
 
@@ -336,7 +336,7 @@ Then that great bowman Of the Satwata race, possessed of great fame, deeply pier
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पौरवं युद्धे धृष्टकेतुर्महारथः।  
-त्रिंशता निशितैर्बाणैर्विव्याधाशु महाभुजः ॥ १४ ॥
+त्रिंशता निशितैर् बाणैर् विव्याधाशु महाभुजः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -487,7 +487,7 @@ They wheeled in beautiful circles, advanced and retreated, and displayed other m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रगृह्य विमलौ राजंस्तावन्योन्यमभिद्रुतौ ।  
+प्रगृह्य विमलौ राजंस् ताव् अन्योन्यम् अभिद्रुतौ ।  
 वासितासंगमे यत्तौ सिंहाविव महावने ॥ २० ॥
 </details>
 
@@ -1033,7 +1033,7 @@ Indeed, elephants, huge as hills, slaughtered by Bhimasena in battle, fell down 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विराटं सैन्धवो राजा विद्ध्वा संनतपर्वभिः।  
-नवभिः सायकैस्तीक्ष्णैस्त्रिंशता पुनरार्पयत् ॥ ४२ ॥
+नवभिः सायकैस् तीक्ष्णैस् त्रिंशता पुनरार्पयत् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1058,7 +1058,7 @@ The king of Sindhus, having pierced Virata with nine straight arrows of keen poi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विराटश्च महाराज सैन्धवं वाहिनीपतिः।  
-त्रिंशद्भिर्निशितैर्बाणैराजघान स्तनान्तरे ॥ ४३ ॥
+त्रिंशद्भिर् निशितैर्बाणैराजघान स्तनान्तरे ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1082,7 +1082,7 @@ Virata, however, O king, that commander of a large division, struck Jayadratha i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रकार्मुकनिस्त्रिंशौ चित्रवर्मायुधध्वजौ ।  
+चित्र-कार्मुक-निस्त्रिंशौ चित्रवर्मायुधध्वजौ ।  
 रेजतुश्चित्ररूपौ तौ संग्रामे मत्स्यसैन्धवौ ॥ ४४ ॥
 </details>
 
@@ -1396,7 +1396,7 @@ Drona however, with fifty arrows checked that mace decked with gold as it course
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमापतन्तं सहसा महेन्द्रगजसंनिभम् ।  
+तमापतन्तं सहसा महेन्द्र-गज-संनिभम् ।  
 परं यत्नं समास्थाय बीभत्सुः प्रत्यपद्यत ॥ ५७ ॥
 </details>
 
@@ -1442,7 +1442,7 @@ King Bhagadatta, however, of great prowess then rushed at Arjuna, and checked hi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्जुनस्तु ततो नागमायान्तं रजतोपमैः।  
-विमलैरायसैस्तीक्ष्णैरविध्यत महारणे ॥ ५९ ॥
+विमलैर् आयसैस् तीक्ष्णैरविध्यत महारणे ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1527,7 +1527,7 @@ The son of Kunti, meanwhile, O king, urged Sikhandin, saying,--Proceed, proceed,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते तावकाः शूराः पाण्डवं रभसं युधि।  
-समभ्यधावन् क्रोशन्तस्तदद्भुतमिवाभवत् ॥ ६३ ॥
+समभ्यधावन् क्रोशन्तस् तद् अद्भुतम् इवाभवत् ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1596,7 +1596,7 @@ Sikhandin, however, without any anxiety, coming up at the grandsire of the Bhara
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथाग्न्यगारश्चापार्चिरसिशक्तिगदेन्धनः ।  
+रथाग्न्यगारश्चापार्चिरसि-शक्ति-गदेन्धनः ।  
 शरसंघमहाज्वालः क्षत्रियान् समरेऽदहत् ॥ ६६ ॥
 </details>
 
@@ -1622,7 +1622,7 @@ And the showers of arrows he shot were the blazing sparks of that fire with whic
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथाग्निः सुमहानिद्धः कक्षे चरति सानिलः।  
-तथा जज्वाल भीष्मोऽपि दिव्यान्यस्त्राण्युदीरयन् ॥ ६७ ॥
+तथा जज्वाल भीष्मोऽपि दिव्यान्यस्त्राण्य् उदीरयन् ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1787,7 +1787,7 @@ Indeed, shot from Bhishma's bow they never fell only touching the bodies of the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्मनुष्यान् रथान् राजन् सुयुक्ताञ्जवनैर्हयैः।  
+निर्मनुष्यान् रथान् राजन् सुयुक्ताञ् जवनैर् हयैः।  
 वातायमानानद्राक्षं ह्रियमाणान् विशाम्पते ॥ ७४ ॥
 </details>
 
@@ -1813,7 +1813,7 @@ We saw crowds of cars, O king, deprived of riders, but unto which were yoked fle
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चेदिकाशिकरूषाणां सहस्राणि चतुर्दश ।  
-महारथाः समाख्याताः कुलपुत्रास्तनुत्यजः ॥ ७५ ॥
+महारथाः समाख्याताः कुल-पुत्रास्तनुत्यजः ॥ ७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1839,7 +1839,7 @@ Full fourteen thousand great car-warriors of noble parentage, prepared to lay do
 
 अपरावर्तिनः शूराः सुवर्णविकृतध्वजाः ।  
 संग्रामे भीष्ममासाद्य सवाजिरथकुञ्जराः ॥ ७६ ॥  
-जग्मुस्ते परलोकाय व्यादितास्यमिवान्तकम् ।
+जग्मुस्ते परलोकाय व्यादितास्यम् इवान्तकम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

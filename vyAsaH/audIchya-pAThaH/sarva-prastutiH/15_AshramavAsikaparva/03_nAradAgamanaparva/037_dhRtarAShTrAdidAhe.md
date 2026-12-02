@@ -283,7 +283,7 @@ After thy return from Kurukshetra, O delighter of the Kurus, thy sire, O king, p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आतस्थे स तपस्तीव्रं पिता तव तपोधनः।  
-वीटां मुखे समाधाय वायुभक्षोऽभवन्मुनिः ॥ १२ ॥
+वीटां मुखे समाधाय वायु-भक्षो ऽभवन् मुनिः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -353,7 +353,7 @@ Gandhari subsisted on water alone, while Kunti took a little every sixth day. Th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्नींस्तु याजकास्तत्र जुहुवुर्विधिवत् प्रभो।  
-दृश्यतोऽदृश्यतश्चैव वने तस्मिन् नृपस्य वै ॥ १५ ॥
+दृश्यतो ऽदृश्यतश्चैव वने तस्मिन् नृपस्य वै ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -413,7 +413,7 @@ Gandhari subsisted on water alone, while Kunti took a little every sixth day. Th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कदाचिद् गङ्गायाः कच्छे स नृपसत्तमः।  
-गङ्गायामाप्लुतो धीमानाश्रमाभिमुखोऽभवत् ॥ १८ ॥
+गङ्गायामाप्लुतो धीमानाश्रमाभिमुखो ऽभवत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -483,7 +483,7 @@ It began to burn that forest all around.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समाविद्धे वने तस्मिन् प्राप्ते व्यसन उत्तमे।  
-निराहारतया राजन् मन्दप्राणविचेष्टितः ॥ २१ ॥  
+निराहारतया राजन् मन्द-प्राण-विचेष्टितः ॥ २१ ॥  
 असमर्थोऽपसरणे सुकृशे मातरौ च ते।
 </details>
 
@@ -509,7 +509,7 @@ When the herds of animals were being burnt all around, as also the snakes that i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः स नृपतिर्दृष्ट्वा वह्निमायान्तमन्तिकात् ॥ २२ ॥  
+ततः स नृपतिर्दृष्ट्वा वह्निमायान्त-मन्तिकात् ॥ २२ ॥  
 इदमाह ततः सूतं संजयं जयतां वरः।
 </details>
 
@@ -686,7 +686,7 @@ Beholding him in that attitude, Sanjaya walked round him. Endued with intelligen
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋषिपुत्रो मनीषी स राजा चक्रेऽस्य तद् वचः ॥ ३० ॥  
-सन्निरुध्येन्द्रियग्राममासीत् काष्ठोपमस्तदा ।
+सन्निरुध्येन्द्रिय-ग्रामम् आसीत् काष्ठोपमस्तदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -860,7 +860,7 @@ Many ascetics came to that retreat, having heard of the end of king Dhritarashtr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न शोचितव्यं राजेन्द्र स्वतः स पृथिवीपतिः ॥ ३८ ॥  
-प्राप्तवानग्निसंयोगं गान्धारी जननी च ते।
+प्राप्त-वानग्नि-संयोगं गान्धारी जननी च ते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -914,7 +914,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्तःपुराणां च तदा महानार्तस्वरोऽभवत् ॥ ४० ॥  
+अन्तःपुराणां च तदा महानार्तस्वरो ऽभवत् ॥ ४० ॥  
 पौराणां च महाराज श्रुत्वा राज्ञस्तदा गतिम्।
 </details>
 
@@ -1017,7 +1017,7 @@ Hearing that Pritha had met with such a fate, the ladies of the royal household 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन्नुपरते शब्दे मुहूर्तादिव भारत।  
-निगृह्य बाष्पं धैर्येण धर्मराजोऽब्रवीदिदम् ॥ ४५ ॥
+निगृह्य बाष्पं धैर्येण धर्मराजोऽब्रवीद् इदम् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

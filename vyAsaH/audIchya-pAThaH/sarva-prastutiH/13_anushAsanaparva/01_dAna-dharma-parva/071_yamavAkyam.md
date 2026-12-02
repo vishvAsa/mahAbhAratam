@@ -58,7 +58,7 @@ _युधिष्ठिरने पूछा—_ निष्पाप मह
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 ऋषेरुद्दालकेर्वाक्यं नाचिकेतस्य चोभयोः ॥ २ ॥
 </details>
 
@@ -83,7 +83,7 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋषिरुद्दालकिर्दीक्षामुपगम्य ततः सुतम् ।  
+ऋषिर् उद्दाल-किर्दीक्षाम् उपगम्य ततः सुतम् ।  
 त्वं मामुपचरस्वेति नाचिकेतमभाषत ॥ ३ ॥
 </details>
 
@@ -162,7 +162,7 @@ He, too, exclaiming, 'Alas, what have I done,' fell down on the earth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षुत्पिपासाश्रमाविष्टो मुनिरुद्दालकिस्तदा ।  
+क्षुत्-पिपासाश्रमाविष्टो मुनिरुद्दालकिस्तदा ।  
 यमं पश्येति तं पुत्रमशपत् स महातपाः ॥ ७ ॥
 </details>
 
@@ -252,7 +252,7 @@ Filled with grief, as he indulged in lamentations for his son, the rest or that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पित्र्येणाश्रुप्रपातेन नाचिकेतः कुरूद्वह ।  
+पित्र्येणाश्रु-प्रपातेन नाचिकेतः कुरूद्वह ।  
 प्रास्पन्दच्छयने कौश्ये वृष्ट्‌या सस्यमिवाप्लुतम् ॥ ११ ॥
 </details>
 
@@ -289,7 +289,7 @@ Then Nachiketa, O son of Kuru's race, drenched by the tears of his father, gave 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स पर्यपृच्छत् तं पुत्रं क्षीणं पर्यागतं पुनः।  
-दिव्यैर्गन्धैः समादिग्धं क्षीणस्वप्नमिवोत्थितम् ॥ १२ ॥
+दिव्यैर्गन्धैः समादिग्धं क्षीण-स्वप्नमिवोत्थितम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -394,9 +394,9 @@ What wish of thine cherished by thee in thy heart shall I grant thee?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दृष्ट्‌वैव मामभिमुखमापतन्तं  
+दृष्ट्‌वैव माम् अभिमुखम् आपतन्तं  
 देहीति स ह्यासनमादिदेश ।  
-वैवस्वतोऽर्घ्यादिभिरर्हणैश्च  
+वैवस्वतो ऽर्घ्यादिभिर् अर्हणैश् च  
 भवत्कृते पूजयामास मां सः ॥ १६ ॥
 </details>
 
@@ -429,7 +429,7 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्त्वहं तं शनकैरवोचं  
-वृतः सदस्यैरभिपूज्यमानः ।  
+वृतः सदस्यैर् अभिपूज्यमानः ।  
 प्राप्तोऽस्मि ते विषयं धर्मराज  
 लोकानर्हो यानहं तान् विधत्स्व ॥ १७ ॥
 </details>
@@ -454,7 +454,7 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 
 यमोऽब्रवीन्मां न मृतोऽसि सौम्य  
 यमं पश्येत्याह स त्वां तपस्वी।  
-पिता प्रदीप्ताग्निसमानतेजा  
+पिता प्रदीप्ताग्नि-समानतेजा  
 न तच्छक्यमनृतं विप्र कर्तुम् ॥ १८ ॥
 </details>
 
@@ -579,7 +579,7 @@ Thus addressed by him, I replied unto the king of the dead, saying, 'I have arri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चन्द्रमण्डलशुभ्राणि किङ्किणीजालवन्ति च ।  
+चन्द्र-मण्डल-शुभ्राणि किङ्किणीजालवन्ति च ।  
 अनेकशतभौमानि सान्तर्जलवनानि च ॥ २३ ॥  
 वैदूर्यार्कप्रकाशानि रूप्यरुक्ममयानि च ।  
 तरुणादित्यवर्णानि स्थावराणि चराणि च ॥ २४ ॥
@@ -811,7 +811,7 @@ Beholding all those objects, I addressed the ancient and puissant judge of the d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तिस्त्रो रात्र्यस्त्वद्भिरुपोष्य भूमौ  
+तिस्त्रो रात्र्यस्त्वद्भिर् उपोष्य भूमौ  
 तृप्ता गावस्तर्पितेभ्यः प्रदेयाः ।  
 वत्सैः प्रीताः सुप्रजाः सोपचारा-  
 स्त्र्यहं दत्त्वा गोरसैर्वर्तितव्यम् ॥ ३२ ॥
@@ -860,7 +860,7 @@ or those that have been purchased for a price, or those that have been acquired 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दत्त्वा धेनुं सुव्रतां कांस्यदोहां  
-कल्याणवत्सामपलायिनीं च ।  
+कल्याणवत् सामपलायिनीं च ।  
 यावन्ति रोमाणि भवन्ति तस्या-  
 स्तावद् वर्षाण्यश्नुते स्वर्गलोकम् ॥ ३३ ॥
 </details>
@@ -951,7 +951,7 @@ or those that have been purchased for a price, or those that have been acquired 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुत्वा वैवस्वतवचस्तमहं पुनरब्रुवम् ।  
+श्रुत्वा वैवस्वत-वचस्तम् अहं पुनरब्रुवम् ।  
 अभावे गोप्रदातॄणां कथं लोकान् हि गच्छति ॥ ३७ ॥
 </details>
 
@@ -1075,7 +1075,7 @@ I shall now tell thee what would certainly be agreeable to thee. I have now got 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेतानि मे तत्र धर्मराजो न्यदर्शयत्।  
-दृष्ट्‌वा च परमं हर्षमवापमहमच्युत ॥ ४२ ॥
+दृष्ट्‌वा च परमं हर्षमवापम् अहम् अच्युत ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1100,7 +1100,7 @@ Others will obtain it also.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवेदये चाहमिमं प्रियं ते  
-क्रतुर्महानल्पधनप्रचारः ।  
+क्रतुर् महानल्पधन-प्रचारः ।  
 प्राप्तो मया तात स मत्प्रसूतः  
 प्रपत्स्यते वेदविधिप्रवृत्तः ॥ ४३ ॥
 </details>
@@ -1217,7 +1217,7 @@ Fearing to practise austere penances, they made gifts according to the extent of
 
 एताः पुरा ह्यददन्नित्यमेव  
 शान्तात्मानो दानपथे निविष्टाः ।  
-तपांस्युग्राण्यप्रतिशङ्‌कमाना-  
+तपांस्युग्राण्य् अप्रतिशङ्‌कमाना-  
 स्ते वै दानं प्रददुश्चैव शक्त्या ॥ ४७ ॥
 </details>
 
@@ -1311,8 +1311,8 @@ By making a gift of cars and vehicles with kine yoked thereto, one acquires the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवव्रती स्याद् वृषभप्रदानै-  
-र्वेदावाप्तिर्गोयुगस्य प्रदाने ।  
-तीर्थावाप्तिर्गोप्रयुक्तप्रदाने  
+र्वेदावाप्तिर्गो-युगस्य प्रदाने ।  
+तीर्थावाप्तिर्गोप्रयुक्त-प्रदाने  
 पापोत्सर्गः कपिलायाः प्रदाने ॥ ५० ॥
 </details>
 

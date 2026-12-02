@@ -107,7 +107,7 @@ _भीष्मजीने कहा—_ राजन्! अब मैं ब
 
 ग्रामीयान् ग्रामदोषांश्च ग्रामिकः प्रतिभावयेत्।  
 तान् ब्रूयाद् दशपायासौ स तु विंशतिपाय वै ॥ ४ ॥  
-सोऽपि विंशत्यधिपतिर्वृत्तं जानपदे जने।  
+सोऽपि विंशत्यधिपतिर् वृत्तं जानपदे जने।  
 ग्रामाणां शतपालाय सर्वमेव निवेदयेत् ॥ ५ ॥
 </details>
 
@@ -142,7 +142,7 @@ The headman should ascertain the characteristics of every person in the village 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यानि ग्राम्याणि भोज्यानि ग्रामिकस्तान्युपाश्रियात्।  
+यानि ग्राम्याणि भोज्यानि ग्रामिकस् तान्य् उपाश्रियात्।  
 दशपस्तेन भर्तव्यस्तेनापि द्विगुणाधिपः ॥ ६ ॥
 </details>
 
@@ -499,7 +499,7 @@ No tax should be levied without ascertaining the outturn and the amount of labou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रद्विष्टस्य कुतः श्रेयो नाप्रियो लभते फलम्।  
-वत्सौपम्येन दोग्धव्यं राष्ट्रमक्षीणबुद्धिना ॥ २० ॥
+वत्सौपम्येन दोग्धव्यं राष्ट्रमक्षीण-बुद्धिना ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -609,7 +609,7 @@ Similarly, if the kingdom be drained much, the subjects fail to achieve any act 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पौरजानपदान् सर्वान् संश्रितोपश्रितांस्तथा ।  
+पौरजानपदान् सर्वान् संश्रितोपश्रितांस् तथा ।  
 यथाशक्त्यनुकम्पेत सर्वान् स्वल्पधनानपि ॥ २४ ॥
 </details>
 
@@ -787,7 +787,7 @@ On the other hand (if unopposed), they will even slay all your relatives beginni
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कलत्रमादितः कृत्वा सर्वं वो विनशेदिति।  
-अपि चेत् पुत्रदारार्थमर्थसंचय इष्यते ॥ ३१ ॥
+अपि चेत् पुत्र-दारार्थम् अर्थ-संचय इष्यते ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -857,7 +857,7 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति वाचा मधुरया श्लक्ष्णया सोपचारया।  
-स्वरश्मीनभ्यवसृजेद् योगमाधाय कालवित् ॥ ३४ ॥
+स्व-रश्मीन् अभ्यवसृजेद् योगमाधाय कालवित् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -901,7 +901,7 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपेक्षिता हि नश्येयुर्गोमिनोऽरण्यवासिनः ।  
+उपेक्षिता हि नश्येयुर् गोमिनो ऽरण्य-वासिनः ।  
 तस्मात् तेषु विशेषेण मृदुपूर्वं समाचरेत् ॥ ३६ ॥
 </details>
 

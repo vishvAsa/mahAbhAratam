@@ -169,7 +169,7 @@ Concealing his emotions he even did not cast his looks on them.
 वासांसि च शुभान्यस्मै प्रददू राजशासनात्।  
 तथागतं तु तं दृष्ट्वा भीमसेनो महाबलः ॥ ८ ॥  
 अर्जुनश्च यमौ चोभौ सर्वे ते प्राहसंस्तदा।  
-नामर्षयत् ततस्तेषामवहासममर्षणः ॥ ९ ॥
+नामर्षयत् ततस्तेषामवहासम् अमर्षणः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -198,7 +198,7 @@ And beholding the monarch once more draw up his clothes to cross a piece of dry 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकारं रक्षमाणस्तु न स तान् समुदैक्षत।  
-पुनर्वसनमुत्क्षिप्य प्रतरिष्यन्निव स्थलम् ॥ १० ॥
+पुनर् वसनम् उत्क्षिप्य प्रतरिष्यन्निव स्थलम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -313,7 +313,7 @@ And coming upon another door that was really open, the king thinking it as close
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं प्रलम्भान् विविधान् प्राप्य तत्र विशाम्पते।  
-पाण्डवेयाभ्यनुज्ञातस्ततो दुर्योधनो नृपः ॥ १४ ॥  
+पाण्डवेयाभ्यनुज्ञातस् ततो दुर्योधनो नृपः ॥ १४ ॥  
 अप्रहृष्टेन मनसा राजसूये महाक्रतौ।  
 प्रेक्ष्य तामद्भुतामृद्धिं जगाम गजसाह्वयम् ॥ १५ ॥
 </details>
@@ -354,7 +354,7 @@ And, O monarch, king Duryodhana beholding that vast wealth in the Rajasuya sacri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्डवश्रीप्रतप्तस्य ध्यायमानस्य गच्छतः ।  
+पाण्डवश्री-प्रतप्तस्य ध्यायमानस्य गच्छतः ।  
 दुर्योधनस्य नृपतेः पापा मतिरजायत ॥ १६ ॥
 </details>
 
@@ -416,7 +416,7 @@ And beholding the Pandavas happy and all the kings of the earth paying homage to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु गच्छन्ननेकाग्रः सभामेकोऽन्वचिन्तयत्।  
+स तु गच्छन्ननेकाग्रः सभाम् एकोऽन्वचिन्तयत्।  
 श्रियं च तामनुपमां धर्मराजस्य धीमतः ॥ १९ ॥
 </details>
 

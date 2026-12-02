@@ -85,7 +85,7 @@ I ant certainly a mean wretch! Great will be my sin for everlasting years! Indul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विनिन्दंस्तथाऽऽत्मानं पुनः पुनरुवाच ह।  
+स विनिन्दंस् तथाऽऽत्मानं पुनः पुनरुवाच ह।  
 अविश्वास्यः सुदुर्बुद्धिः सदा निकृतिनिश्चयः ॥ ३ ॥
 </details>
 
@@ -185,7 +185,7 @@ Capable of bearing hunger, thirst, and penances, reduced to emaciation, and cove
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अद्यप्रभृति देहं स्वं सर्वभोगैर्विवर्जितम् ॥ ६ ॥  
+अद्यप्रभृति देहं स्वं सर्व-भोगैर् विवर्जितम् ॥ ६ ॥  
 यथा स्वल्पं सरो ग्रीष्मे शोषयिष्याम्यहं तथा।
 </details>
 
@@ -206,7 +206,7 @@ Capable of bearing hunger, thirst, and penances, reduced to emaciation, and cove
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षुत्पिपासातपसहः कृशो धमनिसंततः ॥ ७ ॥  
-उपवासैर्बहुविधैश्चरिष्ये पारलौकिकम् ।
+उपवासैर् बहु-विधैश्चरिष्ये पारलौकिकम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -259,7 +259,7 @@ Alas, by giving up his body, the pigeon has shown the worship that should be pai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा विनिश्चित्य रौद्रकर्मा स लुब्धकः।  
-महाप्रस्थानमाश्रित्य प्रययौ संशितव्रतः ॥ १० ॥
+महा-प्रस्थानम् आश्रित्य प्रययौ संशितव्रतः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -78,7 +78,7 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकः स्वयम्भूर्भगवानाद्यो ब्रह्मा सनातनः।  
+एकः स्वयम्भूर् भगवानाद्यो ब्रह्मा सनातनः।  
 ब्रह्मणः सप्त वै पुत्रा महात्मानः स्वयम्भुवः ॥ ३ ॥
 </details>
 
@@ -166,7 +166,7 @@ These seven sons have been mentioned in the Puranas as seven Brahmanas. I shall 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्रिवंशसमुत्पन्नो ब्रह्मयोनिः सनातनः ।  
-प्राचीनबर्हिर्भगवांस्तस्मात् प्राचेतसो दश ॥ ६ ॥
+प्राचीन-बर्हिर् भगवांस्तस्मात् प्राचेतसो दश ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -350,7 +350,7 @@ The ancient Brahmanas bestowed an appellation on the creatures of the world, der
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते प्रजानां पतयः समुद्‌दिष्टा यशस्विनः।  
-अतः परं प्रवक्ष्यामि देवांस्त्रिभुवनेश्वरान् ॥ १४ ॥
+अतः परं प्रवक्ष्यामि देवांस्त्रि-भुवनेश्वरान् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ Bhaga, Ansa, Aryyaman, Mitra, Varna, Savitri, Dhatri, Vivaswat of great might, T
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नासत्यश्चैव दस्रश्च स्मृतौ द्वावश्विनावपि।  
-मार्तण्डस्यात्मजावेतावष्टमस्य महात्मनः ॥ १७ ॥
+मार्तण्डस्यात्मजावेतावष्टम् अस्य महात्मनः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -513,7 +513,7 @@ These were reckoned as gods at the time of the Prajapati Manu. These were at fir
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शीलयौवनतस्त्वन्यस्तथान्यः सिद्धसाध्ययोः ।  
+शीलयौवनतस्त्व् अन्यस्तथान्यः सिद्धसाध्ययोः ।  
 ऋभवो मरुतश्चैव देवानां चोदितो गणः ॥ २२ ॥
 </details>
 
@@ -681,7 +681,7 @@ These, and Kanwa son of Rishi Medhatithi, and Varhishada, and the well-known sev
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उन्मुचो विमुचश्चैव स्वस्त्यात्रेयश्च वीर्यवान् ॥ २८ ॥  
-प्रमुचश्चेध्मवाहश्च भगवांश्च दृढव्रतः ।  
+प्रमुचश्चेध्मवाहश् च भगवांश्च दृढव्रतः ।  
 मित्रावरुणयोः पुत्रस्तथागस्त्यः प्रतापवान् ॥ २९ ॥  
 एते ब्रह्मर्षयो नित्यमास्थिता दक्षिणां दिशम्।
 </details>
@@ -793,7 +793,7 @@ Thus have I told thee about the great Rishis of fiery energy that live in the di
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एते प्रतिदिशं सर्वे कीर्तितास्तिग्मतेजसः ॥ ३४ ॥  
+एते प्रतिदिशं सर्वे कीर्तितास् तिग्म-तेजसः ॥ ३४ ॥  
 साक्षिभूता महात्मानो भुवनानां प्रभावनाः।  
 एवमेते महात्मानः स्थिताः प्रत्येकशो दिशम् ॥ ३५ ॥
 </details>

@@ -23,7 +23,7 @@ title_full = "219 बृहस्पतिकी संततिका वर्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बृहस्पतेश्चान्द्रमसी भार्याऽऽसीद् या यशस्विनी।  
+बृहस्-पतेश् चान्द्रमसी भार्याऽऽसीद् या यशस्विनी।  
 अग्नीन् साजनयत्‌ पुण्यान्‌ षडेकां चापि पुत्रिकाम् ॥ १ ॥
 </details>
 
@@ -83,8 +83,8 @@ The fire in whose honour oblations of clarified butter are offered at the Paurna
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चातुर्मास्येषु यस्येष्टमश्वमेधेऽग्रजः प्रभुः ।  
-दीप्तो ज्वालैरनेकाभैरग्निरेकोऽथ वीर्यवान् ॥ ३ ॥
+चातुर्मास्येषु यस्येष्टम् अश्वमेधे ऽग्रजः प्रभुः ।  
+दीप्तो ज्वालैरनेकाभैर् अग्निरेको ऽथ वीर्यवान् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -230,7 +230,7 @@ The second son of Sanju is called Bharata in whose honour oblations of clarified
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भरतो भरतस्याग्नेः पावकस्तु प्रजापतेः।  
-महानत्यर्थमहितस्तथा भरतसत्तम ॥ ८ ॥
+महान् अत्यर्थ-महितस् तथा भरतसत्तम ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -612,7 +612,7 @@ And that terrible water-drinking sea fire called Vadava is the fifth son of Vrih
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वडवाग्निः पिबत्यम्भो योऽसौ परमदारुणः।  
-ऊर्ध्वभागूर्ध्वभाङ्नाम कविः प्राणाश्रितस्तु यः ॥ २० ॥
+ऊर्ध्वभागूर्ध्वभाङ्-नाम कविः प्राणाश्रितस्तु यः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -776,7 +776,7 @@ Assured of success he curbs his anger and is armed with a bow and seated on a ch
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उक्थो नाम महाभाग त्रिभिरुक्थैरभिष्टुतः।  
+उक्थो नाम महाभाग त्रिभिर् उक्थैर् अभिष्टुतः।  
 महावाचं त्वजनयत् समाश्वासं हि यं विदुः ॥ २५ ॥
 </details>
 

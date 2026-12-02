@@ -83,8 +83,8 @@ And both Puru and Yadu followed their sister to that sacred asylum.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नागयक्षमनुष्याणां गन्धर्वमृगपक्षिणाम् ।  
-शैलद्रुमवनौकानामासीत् तत्र समागमः ॥ ३ ॥
+नागयक्षमनुष्याणां गन्धर्व-मृग-पक्षिणाम् ।  
+शैल-द्रुमवनौकानाम् आसीत् तत्र समागमः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -108,8 +108,8 @@ And in that spot was assembled a vast concourse of Nagas and Yakshas and human b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानापुरुषदेश्यानामीश्वरैश्च समाकुलम् ।  
-ऋषिभिर्ब्रह्मकल्पैश्च समन्तादावृतं वनम् ॥ ४ ॥
+नानापुरुष-देश्यानाम् ईश्वरैश् च समाकुलम् ।  
+ऋषिभिर् ब्रह्म-कल्पैश् च समन्तादावृतं वनम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -183,7 +183,7 @@ Descending from her chariot and saluting all her friends, the daughter of Yayati
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपवासैश्च विविधैर्दीक्षाभिर्नियमैस्तथा ।  
+उपवासैश्च विविधैर् दीक्षाभिर् नियमैस् तथा ।  
 आत्मनो लघुतां कृत्वा बभूव मृगचारिणी ॥ ७ ॥
 </details>
 
@@ -209,7 +209,7 @@ Descending from her chariot and saluting all her friends, the daughter of Yayati
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैदूर्याङ्कुरकल्पानि मृदूनि हरितानि च।  
-चरन्तीश्लक्ष्णशष्पाणि तिक्तानि मधुराणि च ॥ ८ ॥  
+चरन्तीश्लक्ष्ण-शष्पाणि तिक्तानि मधुराणि च ॥ ८ ॥  
 स्रवन्तीनां च पुण्यानां सुरसानि शुचीनि च।  
 पिबन्ती वारिमुख्यानि शीतानि विमलानि च ॥ ९ ॥  
 वनेषु मृगवासेषु व्याघ्रविप्रोषितेषु च।  
@@ -263,7 +263,7 @@ Reducing her body by means of fasts of various kinds and religious rites and rig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ययातिरपि पूर्वेषां राज्ञां वृत्तमनुष्ठितः।  
-बहुवर्षसहस्रायुर्युयुजे कालधर्मणा ॥ १२ ॥
+बहु-वर्ष-सहस्रायुर् युयुजे कालधर्मणा ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -480,7 +480,7 @@ The dwellers of heaven, thus speaking of-that monarch, asked one another these q
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विमानपालाः शतशः स्वर्गद्वाराभिरक्षिणः ।  
+विमानपालाः शतशः स्वर्ग-द्वाराभिरक्षिणः ।  
 पृष्टा आसनपालाश्च न जानीमेत्यथाब्रुवन् ॥ २१ ॥
 </details>
 

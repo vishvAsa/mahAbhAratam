@@ -145,7 +145,7 @@ Hearing the blare of Panchajanya and the twang of the bow Gandiva, and seeing al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चण्डवातो यथा मेघः सविद्युत्स्तनयित्नुमान्।  
+चण्डवातो यथा मेघः सविद्युत् स्तनयित्नुमान्।  
 दिशः सम्प्लावयन् सर्वाः शरवर्षैः समन्ततः ॥ ७ ॥  
 समभ्यधावद् गाङ्गेयं भैरवास्त्रो धनंजयः।
 </details>
@@ -185,7 +185,7 @@ And the standard that we behold, O king, of the wielder of Gandiva bore the devi
 
 दिशं प्राचीं प्रतीचीं च न जानीमोऽस्त्रमोहिताः ॥ ८ ॥  
 कांदिग्भूताः श्रान्तपत्रा हताश्वा हतचेतसः।  
-अन्योन्यमभिसंश्लिष्य योधास्ते भरतर्षभ ॥ ९ ॥  
+अन्योन्यम् अभिसंश्लिष्य योधास्ते भरतर्षभ ॥ ९ ॥  
 भीष्ममेवाभ्यलीयन्त सह सर्वैस्तवात्मजैः ।  
 तेषामार्तायनमभूद् भीष्मः शान्तनवो रणे ॥ १० ॥
 </details>
@@ -227,7 +227,7 @@ And thy warriors, then, O bull of Bharata's race,--their animals tired, steeds s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समुत्पतन्ति वित्रस्ता रथेभ्यो रथिनस्तथा।  
-सादिनश्चाश्वपृष्ठेभ्यो भूमौ चापि पदातयः ॥ ११ ॥
+सादिनश् चाश्वपृष्ठेभ्यो भूमौ चापि पदातयः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -271,8 +271,8 @@ Struck with fear, car-warriors jumping down from their cars, cavalry soldiers ju
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ काम्बोजजैरश्वैर्महद्भिः शीघ्रगामिभिः ।  
-गोपानां बहुसाहस्रैर्बलैर्गोपायनैर्वृतः ॥ १३ ॥
+अथ काम्बोजजैर् अश्वैर् महद्भिः शीघ्रगामिभिः ।  
+गोपानां बहु-साहस्रैर् बलैर् गोपायनैर् वृतः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -297,8 +297,8 @@ Struck with fear, car-warriors jumping down from their cars, cavalry soldiers ju
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मद्रसौवीरगान्धारैस्त्रैगर्तैश्च विशाम्पते ।  
-सर्वकालिङ्गमुख्यैश्च कलिङ्गाधिपतिर्वृतः ॥ १४ ॥
+मद्र-सौवीर-गान्धारैस् त्रै-गर्तैश् च विशाम्पते ।  
+सर्व-कालिङ्ग-मुख्यैश् च कलिङ्गाधिपतिर्वृतः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -390,7 +390,7 @@ And with a large force consisting of elephants, steeds and cars, and armed with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (चेदिकाशिपदातैश्च रथैः पाञ्चालसृंजयैः ।  
-सहिताः पाण्डवाः सर्वे धृष्टद्युम्नपुरोगमाः॥  
+सहिताः पाण्डवाः सर्वे धृष्टद्युम्न-पुरोगमाः॥  
 तावकान् समरे जघ्नुर्धर्मपुत्रेण चोदिताः।)
 </details>
 
@@ -431,7 +431,7 @@ And with a large force consisting of elephants, steeds and cars, and armed with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तोमरप्रासनाराचगजाश्वरथयोधिनाम् ।  
+तोमर-प्रासनाराचगजाश्वरथ-योधिनाम् ।  
 बलेन महता भीष्मः समसज्जत् किरीटिना ॥ १९ ॥
 </details>
 
@@ -452,7 +452,7 @@ And with a large force consisting of elephants, steeds and cars, and armed with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आवन्त्यः काशिराजेन भीमसेनेन सैन्धवः।  
-अजातशत्रुर्मद्राणामृषभेण यशस्विना ॥ २० ॥  
+अजात-शत्रुर् मद्राणाम् ऋषभेण यशस्विना ॥ २० ॥  
 सहपुत्रः सहामात्यः शल्येन समसज्जत।
 </details>
 
@@ -602,7 +602,7 @@ And thus, all over the field, rushing bodies of horses, of elephants and cars, e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रमोहः सर्वसत्त्वानामतीव समपद्यत ।  
-रजसा चाभिभूतानामस्त्रजालैश्च तुद्यताम् ॥ २७ ॥
+रजसा चाभिभूतानाम् अस्त्र-जालैश् च तुद्यताम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -641,7 +641,7 @@ And thus, all over the field, rushing bodies of horses, of elephants and cars, e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकाशं चक्रुराकाशमुद्यतानि भुजोत्तमैः ।  
+प्रकाशं चक्रुर् आकाशम् उद्यतानि भुजोत्तमैः ।  
 नक्षत्रविमलाभानि शस्त्राणि भरतर्षभ ॥ २९ ॥
 </details>
 
@@ -708,7 +708,7 @@ And, O bull of Bharata's race, weapons hurled from excellent arms and possessed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भग्नचक्राक्षनीडाश्च निपातितमहाध्वजाः ।  
+भग्न-चक्राक्षनीडाश् च निपातितमहाध्वजाः ।  
 हताश्वाः पृथिवीं जग्मुस्तत्र तत्र महारथाः ॥ ३२ ॥
 </details>
 
@@ -728,7 +728,7 @@ And, O bull of Bharata's race, weapons hurled from excellent arms and possessed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिपेतुर्हयाश्चात्र केचिच्छस्त्रकृतव्रणाः ।  
+परिपेतुर्हयाश्चात्र केचिच्छस्त्र-कृत-व्रणाः ।  
 रथान् विपरिकर्षन्तो हतेषु रथयोधिषु ॥ ३३ ॥
 </details>
 
@@ -804,7 +804,7 @@ And the whole field was strewn with slain elephants, deprived of life by means o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गन्धहस्तिमदस्रावमाघ्राय बहवो रणे ।  
+गन्ध-हस्ति-मद-स्रावमाघ्राय बहवो रणे ।  
 संनिपाते बलौघानां वीतमाददिरे गजाः ॥ ३६ ॥
 </details>
 
@@ -834,7 +834,7 @@ And many elephants, in, the midst of large forces crushed, with the standards an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सतोमरैर्महामात्रैर्निपतद्भिर्गतासुभिः ।  
+सतो-मरैर् महामात्रैर्निपतद्भिर् गतासुभिः ।  
 बभूवायोधनं छन्नं नाराचाभिहतैर्गजैः ॥ ३७ ॥
 </details>
 
@@ -879,7 +879,7 @@ And many car-shafts, O king, were seen to be broken in that battle by huge eleph
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नागराजोपमैर्हस्तैर्नागैराक्षिप्य संयुगे ।  
+नागराजोपमैर् हस्तैर्नागैराक्षिप्य संयुगे ।  
 व्यदृश्यन्त महाराज सम्भग्ना रथकूबराः ॥ ३९ ॥
 </details>
 

@@ -23,7 +23,7 @@ title_full = "045 अभिमन्युके द्वारा सत्य
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आददानस्तु शूराणामायूंष्यभवदार्जुनिः ।  
+आददानस्तु शूराणामायूंष्यभवद्-आर्जुनिः ।  
 अन्तकः सर्वभूतानां प्राणान् काल इवागते ॥ १ ॥
 </details>
 
@@ -111,7 +111,7 @@ Penetrating into the Katirava host, O king, that destroyer of foremost Kshatriya
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यश्रवसि चाक्षिप्ते त्वरमाणा महारथाः।  
-प्रगृह्य विपुलं शस्त्रमभिमन्युमुपाद्रवन् ॥ ४ ॥
+प्रगृह्य विपुलं शस्त्रम् अभिमन्युमुपाद्रवन् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -136,7 +136,7 @@ Beholding Satyasrayas, seized by him, many mighty car-warriors, taking up divers
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं पूर्वमहं पूर्वमिति क्षत्रियपुङ्गवाः।  
-स्पर्धमानाः समाजग्मुर्जिघांसन्तोऽर्जुनात्मजम् ॥ ५ ॥
+स्पर्धमानाः समा-जग्मुर् जिघांसन्तो ऽर्जुनात् मजम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -160,8 +160,8 @@ Indeed, those bulls among Kshatriyas, from a spirit of rivalry, rushed at the so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षत्रियाणामनीकानि प्रद्रुतान्यभिधावताम् ।  
-जग्रास तिमिरासाद्य क्षुद्रमत्स्यानिवार्णवे ॥ ६ ॥
+क्षत्रियाणामनीकानि प्रद्रुतान्य् अभि-धावताम् ।  
+जग्रास तिमिरासाद्य क्षुद्र-मत्स्यानिवार्णवे ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -391,7 +391,7 @@ Beholding Rukmaratha, the honoured son of Salya, slain by the illustrious son of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शूरैः शिक्षाबलोपेतैस्तरुणैरत्यमर्षणैः ।  
+शूरैः शिक्षा-बलोपेतैस्तरुणैर् अत्य-मर्षणैः ।  
 दृष्ट्‌वैकं समरे शूरं सौभद्रमपराजितम् ॥ १७ ॥  
 छाद्यमानं शरव्रातैर्हृष्टो दुर्योधनोऽभवत् ।  
 वैवस्वतस्य भवनं गतं ह्येनममन्यत ॥ १८ ॥
@@ -420,7 +420,7 @@ Beholding the brave and invincible son of Subhadra singly encountered by all tho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णपुङ्खैरिषुभिर्नानालिङ्गैः सुतेजनैः ।  
+सुवर्ण-पुङ्खैर् इषुभिर् नाना-लिङ्गैः सुतेजनैः ।  
 अदृश्यमार्जुनिं चक्रुर्निमेषात् ते नृपात्मजाः ॥ १९ ॥
 </details>
 
@@ -478,7 +478,7 @@ Within the twinkling of an eye, those princes, by means of their shafts of golde
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स गाढविद्धः क्रुद्धश्च तोत्रैर्गज इवार्दितः।  
-गान्धर्वमस्त्रमायच्छद् रथमायां च भारत ॥ २१ ॥
+गान्धर्वम् अस्त्रमायच्छद् रथमायां च भारत ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -570,7 +570,7 @@ With that weapon, Abhimanyu now confounded his foes.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथचर्यास्त्रमायाभिर्मोहयित्वा परंतपः ।  
+रथ-चर्यास्त्र-मायाभिर् मोहयित्वा परंतपः ।  
 बिभेद शतधा राजन् शरीराणि महीक्षिताम् ॥ २४ ॥
 </details>
 
@@ -676,7 +676,7 @@ Their bows, and steeds and charioteers, and standards, and armies decked with An
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रुद्धाशीविषसंकाशान् सुकुमारान् सुखोचितान् ।  
+क्रुद्धाशी-विष-संकाशान् सुकुमारान् सुखोचितान् ।  
 एकेन निहतान् दृष्ट्वा भीतो दुर्योधनोऽभवत् ॥ २८ ॥
 </details>
 

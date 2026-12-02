@@ -23,7 +23,7 @@ title_full = "185 दुर्योधनका उपालम्भ और �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दुर्योधनो द्रोणमभिगम्याब्रवीदिदम् ।  
+ततो दुर्योधनो द्रोणम् अभिगम्याब्रवीद् इदम् ।  
 अमर्षवशमापन्नो जनयन् हर्षतेजसी ॥ १ ॥
 </details>
 
@@ -87,7 +87,7 @@ _दुर्योधन बोला—_ आचार्य! युद्ध�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत् तु मर्षितमस्माभिर्भवतः प्रियकाम्यया।  
+यत् तु मर्षितमस्माभिर् भवतः प्रियकाम्यया।  
 त एते परिविश्रान्ताः पाण्डवा बलवत्तराः ॥ ३ ॥
 </details>
 
@@ -172,7 +172,7 @@ Desirous of doing what is agreeable to thee, we showed them kindness by then let
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ससुरासुरगन्धर्वानिमाल्ँलोकान् द्विजोत्तम ।  
+ससुरासुर-गन्धर्वानिमाल्ँलोकान् द्विजोत्तम ।  
 सर्वास्त्रविद् भवान् हन्याद्‌ दिव्यैरस्त्रैर्न संशयः ॥ ७ ॥
 </details>
 
@@ -198,7 +198,7 @@ Desirous of doing what is agreeable to thee, we showed them kindness by then let
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भवान् मर्षयत्येतांस्त्वत्तो भीतान् विशेषतः।  
+स भवान् मर्षयत्य् एतांस्त्वत्तो भीतान् विशेषतः।  
 शिष्यत्वं वा पुरस्कृत्य मम वा मन्दभाग्यताम् ॥ ८ ॥
 </details>
 
@@ -585,7 +585,7 @@ Thousands of Danavas dwelling in Hiranyapura, that tiger among men vanquished.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तदाभिप्रशंसन्तमर्जुनं कुपितस्तदा ॥ २१ ॥  
+तं तदाभिप्रशंसन्त-मर्जुनं कुपितस्तदा ॥ २१ ॥  
 द्रोणं तव सुतो राजन् पुनरेवेदमब्रवीत्।
 </details>
 
@@ -776,7 +776,7 @@ Only they that are fools say such words as those thou hast said, O Bharata! Who 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वं तु सर्वाभिशङ्कित्वान्निष्ठुरः पापनिश्चयः ॥ २७ ॥  
+त्वं तु सर्वाभिशङ्कित्वान् निष्ठुरः पापनिश्चयः ॥ २७ ॥  
 श्रेयसस्त्वद्धिते युक्तांस्तत्तद् वक्तुमिहेच्छसि ।
 </details>
 
@@ -843,7 +843,7 @@ Thou art a well-born Kshatriya. Thou seekest battle. Why dost thou cause all the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वमस्य मूलं वैरस्य तस्मादासादयार्जुनम्।  
-एष ते मातुलः प्राज्ञः क्षत्रधर्ममनुव्रतः ॥ ३० ॥  
+एष ते मातुलः प्राज्ञः क्षत्र-धर्मम् अनुव्रतः ॥ ३० ॥  
 दुर्द्यूतदेवी गान्धारे प्रयात्वर्जुनमाहवे ।
 </details>
 
@@ -943,8 +943,8 @@ With Karna in thy company, thou hadst often joyfully boasted, from folly and emp
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनुतिष्ठ प्रतिज्ञां तां सत्यवाग् भव तैः सह।  
-एष ते पाण्डवः शत्रुरविशङ्कोऽग्रतः स्थितः ॥ ३५ ॥  
-क्षत्रधर्ममवेक्षस्व श्लाघ्यस्तव वधो जयात्।
+एष ते पाण्डवः शत्रुर् अविशङ्को ऽग्रतः स्थितः ॥ ३५ ॥  
+क्षत्र-धर्ममवेक्षस्व श्लाघ्यस्तव वधो जयात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -975,7 +975,7 @@ Observe the duties of a Kshatriya. Thy slaughter at the hands of Jaya would be w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दत्तं भुक्तमधीतं च प्राप्तमैश्वर्यमीप्सितम् ॥ ३६ ॥  
+दत्तं भुक्तमधीतं च प्राप्तम् ऐश्वर्यम् ईप्सितम् ॥ ३६ ॥  
 कृतकृत्योऽनृणश्चासि मा भैर्युध्यस्व पाण्डवम्।
 </details>
 

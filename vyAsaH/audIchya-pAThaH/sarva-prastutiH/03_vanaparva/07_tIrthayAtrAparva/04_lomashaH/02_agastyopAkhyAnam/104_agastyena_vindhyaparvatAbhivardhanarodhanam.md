@@ -127,7 +127,7 @@ And seeing this the mountain Vindhya spake to Surya saying, 'As thou every day g
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्ततः क्रोधात् प्रवृद्धः सहसाचलः।  
-सूर्याचन्द्रमसोर्मार्गं रोद्‌धुमिच्छन् परंतप ॥ ६ ॥
+सूर्या-चन्द्रमसोर्मार्गं रोद्‌धुमिच्छन् परंतप ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -153,7 +153,7 @@ Thus addressed, the sun replied to the great mountain, saying, 'I do not of my o
 
 ततो देवाः सहिताः सर्व एव  
 विन्ध्यं समागम्य महाद्रिराजम् ।  
-निवारयामासुरुपायतस्तं  
+निवारयामासुरुपायतस् तं  
 न च स्म तेषां वचनं चकार ॥ ७ ॥
 </details>
 
@@ -180,9 +180,9 @@ And all the assembled gods came to Vindhya, the mighty king of mountains, and tr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथाभिजग्मुर्मुनिमाश्रमस्थं  
+अथाभिजग्मुर् मुनि-माश्रमस्थं  
 तपस्विनं धर्मभृतां वरिष्ठम् ।  
-अगस्त्यमत्यद्भुतवीर्यवन्तं  
+अगस्त्यम् अत्यद्भुत-वीर्यवन्तं  
 तं चार्थमूचुः सहिताः सुरास्ते ॥ ८ ॥
 </details>
 
@@ -214,7 +214,7 @@ But he heeded not what they said. And then all the assembled gods went to the sa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सूर्याचन्द्रमसोर्मार्गं नक्षत्राणां गतिं तथा।  
+सूर्या-चन्द्रमसोर्मार्गं नक्षत्राणां गतिं तथा।  
 शैलराजो वृणोत्येष विन्ध्यः क्रोधवशानुगः ॥ ९ ॥  
 तं निवारयितुं शक्तो नान्यः कश्चिद् द्विजोत्तम।  
 ऋते त्वां हि महाभाग तस्मादेनं निवारय ॥ १० ॥
@@ -319,7 +319,7 @@ I wish to have a path given to me by thee, as, for some purpose, I shall have to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं स समयं कृत्वा विन्ध्येनामित्रकर्शन।  
+एवं स समयं कृत्वा विन्ध्येनामित्र-कर्शन।  
 अद्यापि दक्षिणाद्देशाद् वारुणिर्न निवर्तते ॥ १४ ॥
 </details>
 
@@ -501,8 +501,8 @@ Thus addressed by him, the deities then spake to the saint, saying, 'This deed w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनुष्योरगगन्धर्वयक्षकिंपुरुषास्तथा ।  
-अनुजग्मुर्महात्मानं द्रष्टुकामास्तदद्भुतम् ॥ २१ ॥
+मनुष्योर् अगगन्धर्व-यक्ष-किंपुरुषास् तथा ।  
+अनुजग्मुर्महात्मानं द्रष्टुकामास् तद् अद्भुतम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -522,7 +522,7 @@ Thus addressed by him, the deities then spake to the saint, saying, 'This deed w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभ्यगच्छन् सहिताः समुद्रं भीमनिःस्वनम्।  
-नृत्यन्तमिव चोर्मीभिर्वल्गन्तमिव वायुना ॥ २२ ॥
+नृत्यन्तमिव चोर्मीभिर्वल्गन्तम् इव वायुना ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

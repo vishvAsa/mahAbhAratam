@@ -27,7 +27,7 @@ title_full = "203 द्रोणाचार्यकी पाण्डवो�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मन्त्राय समुपानीतैर्धृतराष्ट्र हितैर्नृप ।  
+मन्त्राय समुपानीतैर् धृतराष्ट्र हितैर्नृप ।  
 धर्म्यमर्थ्यं यशस्यं च वाच्यमित्यनुशुश्रुम ॥ १ ॥
 </details>
 
@@ -369,7 +369,7 @@ This, O monarch of Bharata's race, is what I think should be thy behaviour towar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योजितावर्थमानाभ्यां सर्वकार्येष्वनन्तरौ ।  
+योजितावर्थमानाभ्यां सर्व-कार्येष्व् अनन्तरौ ।  
 न मन्त्रयेतां त्वच्छ्रेयः किमद्भुततरं ततः ॥ १३ ॥
 </details>
 
@@ -475,7 +475,7 @@ How can the wise approve that advice which is pronounced good by a person speaki
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृतप्रज्ञोऽकृतप्रज्ञो बालो वृद्धश्च मानवः।  
+कृत-प्रज्ञो ऽकृतप्रज्ञो बालो वृद्धश्च मानवः।  
 ससहायोऽसहायश्च सर्वं सर्वत्र विन्दति ॥ १६ ॥
 </details>
 
@@ -565,7 +565,7 @@ It hath been heard by us that there was, of old, a king by name Amvuvicha. Havin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यामात्यो महाकर्णिर्बभूवैकेश्वरस्तदा ।  
+तस्यामात्यो महा-कर्णिर्बभूवैकेश्वरस् तदा ।  
 स लब्धबलमात्मानं मन्यमानोऽवमन्यते ॥ १९ ॥
 </details>
 
@@ -625,7 +625,7 @@ All his affairs were in the hands of his minister. And his minister, named Mahak
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदादाय च लुब्धस्य लोभाल्लोभोऽप्यवर्धत।  
+तदादाय च लुब्धस्य लोभाल् लोभो-ऽप्यवर्धत।  
 तथा हि सर्वमादाय राज्यमस्य जिहीर्षति ॥ २१ ॥
 </details>
 

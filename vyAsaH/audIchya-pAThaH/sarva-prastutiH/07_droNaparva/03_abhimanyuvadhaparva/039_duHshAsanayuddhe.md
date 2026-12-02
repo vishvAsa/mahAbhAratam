@@ -109,7 +109,7 @@ _संजयने कहा—_ महाराज! मैं अत्यन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्युः कृतोत्साहः कृतोत्साहानरिंदमान् ।  
-रथस्थो रथिनः सर्वांस्तावकानभ्यवर्षयत् ॥ ४ ॥
+रथस्थो रथिनः सर्वांस् तावकान् अभ्यवर्षयत् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -213,7 +213,7 @@ Beholding that conduct of Subhadra's son of immeasurable energy, thy troops trem
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथाब्रवीन्महाप्राज्ञो भारद्वाजः प्रतापवान् ।  
-हर्षेणोत्फुल्लनयनः कृपमाभाष्य सत्वरम् ॥ ९ ॥  
+हर्षेणोत्फुल्ल-नयनः कृपमाभाष्य सत्वरम् ॥ ९ ॥  
 घट्टयन्निव मर्माणि पुत्रस्य तव भारत।  
 अभिमन्युं रणे दृष्ट्वा तदा रणविशारदम् ॥ १० ॥
 </details>
@@ -329,7 +329,7 @@ Hearing these words of Drona, so expressive of the gratification he felt, thy so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमूर्धाभिषिक्तानामाचार्यो ब्रह्मवित्तमः ।  
+सर्व-मूर्धाभिषिक्तानाम् आचार्यो ब्रह्मवित्तमः ।  
 अर्जुनस्य सुतं मूढं नायं हन्तुमिहेच्छति ॥ १६ ॥
 </details>
 
@@ -355,7 +355,7 @@ Hearing these words of Drona, so expressive of the gratification he felt, thy so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न ह्यस्य समरे युद्ध्येदन्तकोऽप्याततायिनः।  
+न ह्यस्य समरे युद्ध्ये दन्तको ऽप्याततायिनः।  
 किमङ्ग पुनरेवान्यो मर्त्यः सत्यं ब्रवीमि वः ॥ १७ ॥
 </details>
 
@@ -445,7 +445,7 @@ Crush him, therefore, without delay.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तास्तु ते राज्ञा सात्वतीपुत्रमभ्ययुः।  
+एवमुक्तास्तु ते राज्ञा सात्वती-पुत्रम् अभ्ययुः।  
 संरब्धास्ते जिघांसन्तो भारद्वाजस्य पश्यतः ॥ २० ॥
 </details>
 
@@ -631,7 +631,7 @@ And once more addressing the Kuru king loudly, Duhsasana said, 'Hearing that Sub
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमतिक्रुद्धमायान्तं तव पुत्रमरिंदमः ।  
+तम् अतिक्रुद्धमायान्तं तव पुत्रमरिंदमः ।  
 अभिमन्युः शरैस्तीक्ष्णैः षड्विंशत्या समार्पयत् ॥ २८ ॥
 </details>
 
@@ -706,10 +706,10 @@ Both of them masters in car-fight, they fought on describing beautiful circles w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ पणवमृदङ्गदुन्दुभीनां  
-क्रकचमहानकभेरिझर्झराणाम् ।  
+अथ पणवमृदङ्ग-दुन्दुभीनां  
+क्रकचमहानक-भेरि-झर्झराणाम् ।  
 निनदमतिभृशं नराः प्रचक्रु-  
-र्लवणजलोद्भवसिंहनादमिश्रम् ॥ ३१ ॥
+र्लवण-जलोद्भव-सिंहनाद् अमिश्रम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

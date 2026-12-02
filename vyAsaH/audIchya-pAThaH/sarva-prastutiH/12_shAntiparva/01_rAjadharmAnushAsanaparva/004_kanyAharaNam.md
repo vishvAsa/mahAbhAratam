@@ -232,7 +232,7 @@ Besides these, many others who dwelt in the countries of the South, and many pre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनाङ्गदिनः सर्वे शुद्धजाम्बूनदप्रभाः ।  
+काञ्चनाङ्गदिनः सर्वे शुद्ध-जाम्बूनद-प्रभाः ।  
 सर्वे भास्वरदेहाश्च व्याघ्रा इव बलोत्कटाः ॥ ९ ॥
 </details>
 
@@ -343,7 +343,7 @@ Duryodhana, however, of Kuru's race, could not tolerate that rejection of himsel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वीर्यमदमत्तत्वाद् भीष्मद्रोणावुपाश्रितः ।  
+स वीर्यमदमत्तत्वाद् भीष्म-द्रोणाव् उपाश्रितः ।  
 रथमारोप्य तां कन्यामाजहार नराधिपः ॥ १३ ॥
 </details>
 
@@ -363,7 +363,7 @@ Duryodhana, however, of Kuru's race, could not tolerate that rejection of himsel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमन्वगाद् रथी खड्‌गी बद्धगोधाङ्गुलित्रवान्।  
+तमन्वगाद् रथी खड्‌गी बद्ध-गोधाङ्गुलित्रवान्।  
 कर्णः शस्त्रभृतां श्रेष्ठः पृष्ठतः पुरुषर्षभ ॥ १४ ॥
 </details>
 
@@ -438,7 +438,7 @@ Filled with wrath, they pursued Karna and Duryodhana, showering their arrows upo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णस्तेषामापततामेकैकेन शरेण ह ।  
+कर्णस् तेषाम् आपतताम् एकैकेन शरेण ह ।  
 धनूंषि च शरव्रातान् पातयामास भूतले ॥ १७ ॥
 </details>
 
@@ -458,7 +458,7 @@ Filled with wrath, they pursued Karna and Duryodhana, showering their arrows upo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो विधनुषः कांश्चित्‌ कांश्चिदुद्यतकार्मुकान्।  
+ततो विधनुषः कांश्चित्‌ कांश्चिदुद्यत-कार्मुकान्।  
 कांश्चिच्चोद्वहतो बाणान् रथशक्तिगदास्तथा ॥ १८ ॥  
 लाघवाद् व्याकुलीकृत्य कर्णः प्रहरतां वरः।  
 हतसूतांश्च भूयिष्ठानवजिग्ये नराधिपान् ॥ १९ ॥

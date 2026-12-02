@@ -149,7 +149,7 @@ _राजाने कहा—_ द्विजश्रेष्ठ! दि�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमस्तु महाराज समयः क्रियतां तु मे।  
-गुर्वर्थमभिनिर्वर्त्य पुनरेष्यामि ते वशम् ॥ ६ ॥
+गुर्वर्थम् अभिनिर्वर्त्य पुनरेष्यामि ते वशम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -576,7 +576,7 @@ Thou shouldst, however, O sinless one, assure me that thou dost not say what is 
 
 इमे हि दिव्ये मणिकुण्डले मे  
 देवाश्च यक्षाश्च महर्षयश्च ।  
-तैस्तैरुपायैरपहर्तुकामा-  
+तैस्तैरुपायैर् अपहर्तुकामा-  
 श्छिद्रेषु नित्यं परितर्कयन्ति ॥ २२ ॥
 </details>
 
@@ -605,7 +605,7 @@ These celestial ear-rings of mine, made of costly gems, are such that the deitie
 
 निक्षिप्तमेतद् भुवि पन्नगास्तु  
 रत्नं समासाद्य परामृशेयुः ।  
-यक्षास्तथोच्छिष्टधृतं सुराश्च  
+यक्षास्तथोच्छिष्ट-धृतं सुराश्च  
 निद्रावशाद् वा परिधर्षयेयुः ॥ २३ ॥
 </details>
 
@@ -639,7 +639,7 @@ If placed at any time on the Earth, this costly article would then be stolen by 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 छिद्रेष्वेतेष्विमे नित्यं ह्रियेते द्विजसत्तम।  
-देवराक्षसनागानामप्रमत्तेन धार्यते ॥ २४ ॥
+देव-राक्षसनागानामप्रमत्तेन धार्यते ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -684,7 +684,7 @@ If placed at any time on the Earth, this costly article would then be stolen by 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते ह्यामुच्य भगवन् क्षुत्पिपासाभयं कुतः।  
-विषाग्निश्वापदेभ्यश्च भयं जातु न विद्यते ॥ २६ ॥
+विषाग्निश्वापदेभ्यश् च भयं जातु न विद्यते ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

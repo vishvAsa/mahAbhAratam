@@ -283,7 +283,7 @@ O, I am blest, by casting my eyes on this fair one, like Sree herself delighting
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चारुपद्मविशालाक्षीं मन्मथस्य रतीमिव ।  
-इष्टों समस्तलोकस्य पूर्णचन्द्रप्रभामिव ॥ १२ ॥
+इष्टों समस्तलोकस्य पूर्ण-चन्द्र-प्रभाम् इव ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -313,8 +313,8 @@ Resembling the full moon, of unchanging youth, of well-rounded breasts, illumini
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विदर्भसरसस्तस्माद् दैवदोषादिवोद्धताम् ।  
-मलपङ्कानुलिप्ताङ्गीं मृणालीमिव चोद्‌धृताम् ॥ १३ ॥  
+विदर्भ-सरसस् तस्माद् दैवदोषादिवोद्धताम् ।  
+मल-पङ्कानुलिप्ताङ्गीं मृणालीमिव चोद्‌धृताम् ॥ १३ ॥  
 पौर्णमासीमिव निशां राहुग्रस्तनिशाकराम् ।  
 पतिशोकाकुलां दीनां शुष्कस्रोतां नदीमिव ॥ १४ ॥
 </details>
@@ -350,8 +350,8 @@ Resembling the full moon, of unchanging youth, of well-rounded breasts, illumini
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विध्वस्तपर्णकमलां वित्रासितविहंगमाम् ।  
-हस्तिहस्तपरामृष्टां व्याकुलामिव पद्मिनीम् ॥ १५ ॥
+विध्वस्त-पर्णकमलां वित्रासितविहंगमाम् ।  
+हस्ति-हस्त-परामृष्टां व्याकुलामिव पद्मिनीम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -400,7 +400,7 @@ Resembling the full moon, of unchanging youth, of well-rounded breasts, illumini
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रूपौदार्यगुणोपेतां मण्डनार्हाममण्डिताम् ।  
+रूपौदार्यगुणोपेतां मण्डनार्हाम-मण्डिताम् ।  
 चन्द्रलेखामिव नवां व्योम्नि नीलाभ्रसंवृताम् ॥ १७ ॥
 </details>
 
@@ -421,7 +421,7 @@ Resembling the full moon, of unchanging youth, of well-rounded breasts, illumini
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कामभोगैः प्रियैर्हीनां हीनां बन्धुजनेन च।  
-देहं संधारयन्तीं हि भर्तृदर्शनकाङ्क्षया ॥ १८ ॥
+देहं संधारयन्तीं हि भर्तृ-दर्शन-काङ्क्षया ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -616,7 +616,7 @@ Equal to her in nature and age and extraction, Nala deserveth the daughter of Vi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहमाश्वासयाम्येनां पूर्णचन्द्रनिभाननाम् ।  
+अहमाश्वासयाम्येनां पूर्ण-चन्द्र-निभाननाम् ।  
 अदृष्टपूर्वां दुःखस्य दुःखार्तां ध्यानतत्पराम् ॥ २६ ॥
 </details>
 
@@ -644,7 +644,7 @@ Equal to her in nature and age and extraction, Nala deserveth the daughter of Vi
 एवं विमृश्य विविधैः कारणैर्लक्षणैश्च ताम्।  
 उपागम्य ततो भैमीं सुदेवो ब्राह्मणोऽब्रवीत् ॥ २७ ॥  
 अहं सुदेवो वैदर्भि भ्रातुस्ते दयितः सखा।  
-भीमस्य वचनाद् राज्ञस्त्वामन्वेष्टुमिहागतः ॥ २८ ॥
+भीमस्य वचनाद् राज्ञस् त्वामन्वेष्टुमिहागतः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

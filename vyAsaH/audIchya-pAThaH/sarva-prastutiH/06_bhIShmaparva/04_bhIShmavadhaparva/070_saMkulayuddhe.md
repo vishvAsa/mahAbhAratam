@@ -78,7 +78,7 @@ And the battle that then took place between the kings of the Kaurava and the Pan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मिन्नाकुलसंग्रामे वर्तमाने महाभये ।  
+तस्मिन्नाकुल-संग्रामे वर्तमाने महाभये ।  
 अभवत् तुमुलः शब्दः संस्पृशन् गगनं महत् ॥ ३ ॥
 </details>
 
@@ -103,7 +103,7 @@ And in that general engagement, so fierce and terrible, tremendous was the din t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नदद्भिश्च महानागैर्ह्रेषमाणैश्च वाजिभिः ।  
+नदद्भिश्च महान् आगैर् ह्रेषमाणैश् च वाजिभिः ।  
 भेरीशङ्खनिनादैश्च तुमुलं समपद्यत ॥ ४ ॥
 </details>
 
@@ -204,8 +204,8 @@ Indeed, O bull of Bharata's race, innumerable were the heads lying on the field 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विशिखोन्मथितैर्गात्रैर्बाहुभिश्च सकार्मुकैः ।  
-सहस्ताभरणैश्चान्यैरभवच्छादिता मही ॥ ८ ॥
+विशिखोन्मथितैर् गात्रैर् बाहुभिश् च सकार्मुकैः ।  
+सहस्ता-भरणैश्चान्यैरभवच्छादिता मही ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -224,7 +224,7 @@ Indeed, O bull of Bharata's race, innumerable were the heads lying on the field 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कवचोपहितैर्गात्रैर्हस्तैश्च समलंकृतैः ।  
+कवचोपहितैर् गात्रैर् हस्तैश् च समलंकृतैः ।  
 मुखैश्च चन्द्रसंकाशै रक्तान्तनयनैः शुभैः ॥ ९ ॥  
 गजवाजिमनुष्याणां सर्वगात्रैश्च भूपते ।  
 आसीत् सर्वा समास्तीर्णा मुहूर्तेन वसुंधरा ॥ १० ॥
@@ -253,8 +253,8 @@ And in a moment the whole field was strewn over with bodies cased in mail, with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रजोमेघैश्च तुमुलैः शस्त्रविद्युत्प्रकाशिभिः ।  
-आयुधानां च निर्घोषः स्तनयिन्तुसमोऽभवत् ॥ ११ ॥
+रजोमेघैश्च तुमुलैः शस्त्र-विद्युत् प्रकाशिभिः ।  
+आयुधानां च निर्घोषः स्तनयिन्तु-समो ऽभवत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -627,7 +627,7 @@ And others endued with great heroism and accomplished in fight, encountered one 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विरथा रथिनश्चात्र निस्त्रिंशवरधारिणः ।  
+विरथा रथिनश्चात्र निस्त्रिंश-वरधारिणः ।  
 अन्योन्यमभिधावन्तः परस्परवधैषिणः ॥ २७ ॥
 </details>
 
@@ -652,7 +652,7 @@ And other heroic warriors of thy army, engaged with the combatants of the Pandav
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो दुर्योधनो राजा कलिङ्गैर्बहुभिर्वृतः।  
+ततो दुर्योधनो राजा कलिङ्गैर् बहुभिर् वृतः।  
 पुरस्कृत्य रणे भीष्मं पाण्डवानभ्यवर्तत ॥ २८ ॥
 </details>
 

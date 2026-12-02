@@ -91,7 +91,7 @@ Do thou tell me the means by which the knowledge (of which thou speakest) may be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अरणीं ब्राह्मणीं विद्धि गुरुरस्योत्तरारणिः।  
-तपःश्रुतेऽभिमथ्नीतो ज्ञानाग्निर्जायते ततः ॥ ३ ॥
+तपः-श्रुते ऽभिमथ्नीतो ज्ञानाग्निर्जायते ततः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -200,7 +200,7 @@ _ब्राह्मणने कहा—_ देवि! क्षेत्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्यगुपायो दृष्टश्च भ्रमरैरिव लक्ष्यते।  
-कर्मबुद्धिरबुद्धित्वाज्ज्ञानलिङ्गैरिवाश्रितम् ॥ ६ ॥
+कर्म-बुद्धिरबुद्धित्वाज् ज्ञान-लिङ्गैर् इवाश्रितम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -254,7 +254,7 @@ That means consists of an understanding cleansed by action. Those whose understa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यावन्त इह शक्येरंस्तावन्तोंऽशान् प्रकल्पयेत्।  
+यावन्त इह शक्येर् अंस्तावन्तोंऽशान् प्रकल्पयेत्।  
 अव्यक्तान् व्यक्तरूपांश्च शतशोऽथ सहस्रशः ॥ ८ ॥
 </details>
 
@@ -284,7 +284,7 @@ It is not laid down that this should be done, of that this should not be done, i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वान्ननार्थयुक्तांश्च सर्वान् प्रत्यक्षहेतुकान् ।  
+सर्वान्ननार्थ-युक्तांश् च सर्वान् प्रत्यक्षहेतुकान् ।  
 यतः परं न विद्येत ततोऽभ्यासे भविष्यति ॥ ९ ॥
 </details>
 

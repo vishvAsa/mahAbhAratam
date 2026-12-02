@@ -23,8 +23,8 @@ title_full = "044 सब पदार्थोंके आदि-अन्त�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदादिमध्यपर्यन्तं ग्रहणोपायमेव च ।  
-नामलक्षणसंयुक्तं सर्वं वक्ष्यामि तत्त्वतः ॥ १ ॥
+यद् आदि-मध्य-पर्यन्तं ग्रहणोपायमेव च ।  
+नाम-लक्षण-संयुक्तं सर्वं वक्ष्यामि तत्त्वतः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -80,7 +80,7 @@ The constellations have Sravana for their first; the Seasons have that of dews (
 
 भूमिरादिस्तु गन्धानां रसानामाप एव च।  
 रूपाणां ज्योतिरादित्यः स्पर्शानां वायुरुच्यते ॥ ३ ॥  
-शब्दस्यादिस्तथाऽऽकाशमेष भूतकृतो गुणः ।
+शब्दस्यादिस् तथाऽऽकाशम् एष भूतकृतो गुणः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -107,7 +107,7 @@ The constellations have Sravana for their first; the Seasons have that of dews (
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः परं प्रवक्ष्यामि भूतानामादिमुत्तमम् ॥ ४ ॥  
-आदित्यो ज्योतिषामादिरग्निर्भूतादिरुच्यते ।  
+आदित्यो ज्योतिषामादिर् अग्निर् भूतादिरुच्यते ।  
 सावित्री सर्वविद्यानां देवतानां प्रजापतिः ॥ ५ ॥
 </details>
 
@@ -177,7 +177,7 @@ The syllable Om is the first of all the Vedas, and the life-wind Prana is the fi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गायत्री च्छन्दसामादिः प्रजानां सर्ग उच्यते।  
-गावश्चतुष्पदामादिर्मनुष्याणां द्विजातयः ॥ ७ ॥
+गावश्चतुष्-पदामादिर् मनुष्याणां द्विजातयः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -206,7 +206,7 @@ The Gayatri is the first of all metres; of all (sacrificial) animals the first i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्येनः पतत्रिणामादिर्यज्ञानां हुतमुत्तमम् ।  
+श्येनः पतत्रिणामादिर् यज्ञानां हुतमुत्तमम् ।  
 सरीसृपाणां सर्वेषां ज्येष्ठः सर्पो द्विजोत्तमाः ॥ ८ ॥
 </details>
 
@@ -232,7 +232,7 @@ The Gayatri is the first of all metres; of all (sacrificial) animals the first i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतमादिर्युगानां च सर्वेषां नात्र संशयः।  
-हिरण्यं सर्वरत्नानामोषधीनां यवास्तथा ॥ ९ ॥
+हिरण्यं सर्व-रत्नानामोषधीनां यवास्तथा ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

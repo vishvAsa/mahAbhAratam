@@ -472,7 +472,7 @@ Thou art the twilight, thou art the day, thou art Savitri, and thou art the moth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तुष्टिः पुष्टिर्धृतिर्दीप्तिश्चन्द्रादित्यविवर्धिनी ।  
+तुष्टिः पुष्टिर् धृतिर् दीप्तिश् चन्द्राद् इत्य-विवर्धिनी ।  
 भूतिर्भूतिमतां सङ्ख्ये वीक्ष्यसे सिद्धचारणैः ॥ १६ ॥
 </details>
 
@@ -652,7 +652,7 @@ Thou art incapable of being defeated by foes, even by the wielder of the thunder
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 य इदं पठते स्तोत्रं कल्य उत्थाय मानवः ॥ २१ ॥  
-यक्षरक्षःपिशाचेभ्यो न भयं विद्यते सदा।
+यक्ष-रक्षः-पिशाचेभ्यो न भयं विद्यते सदा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

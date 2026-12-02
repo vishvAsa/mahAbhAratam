@@ -117,7 +117,7 @@ And beholding the kine running wild towards the city of the Matsyas, the foremos
 गजो गजेनेव मया दुरात्मा  
 योद्धुं समाकाङ्क्षति सूतपुत्रः ।  
 तमेव मां प्रापय राजपुत्र  
-दुर्योधनापाश्रयजातदर्पम् ॥ ५ ॥
+दुर्योधनापाश्रय-जात-दर्पम् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -152,7 +152,7 @@ Strive thou well, for I would approach this crowd of Kuru lions. Like an elephan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तैर्हयैर्वातजवैर्बृहद्‌भिः  
+स तैर्हयैर् वात-जवैर् बृहद्‌भिः  
 पुत्रो विराटस्य सुवर्णकक्षैः ।  
 व्यध्वंसयत् तद् रथिनामनीकं  
 ततोऽवहत् पाण्डवमाजिमध्ये ॥ ६ ॥
@@ -187,8 +187,8 @@ Thus addressed, the son of Virata by means of those large steeds endued with the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं चित्रसेनो विशिखैर्विपाठैः  
-संग्रामजिच्छत्रुसहो जयश्च ।  
-प्रत्युद्ययुर्भारतमापतन्तं  
+संग्रामजिच्छत्रु-सहो जयश्च ।  
+प्रत्युद्ययुर् भारतम् आपतन्तं  
 महारथाः कर्णमभीप्समानाः ॥ ७ ॥
 </details>
 
@@ -337,7 +337,7 @@ Then cutting Vikarna's bow furnished with a tough string and horns overlaid with
 तं शात्रवाणां गणबाधितारं  
 कर्माणि कुर्वन्तममानुषाणि ।  
 शत्रुंतपः पार्थममृष्यमाणः  
-समार्दयच्छरवर्षेण पार्थम् ॥ ११ ॥
+समार्दयच् छरवर्षेण पार्थम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -495,12 +495,12 @@ And struck in battle by Partha, the son of Vasava, those well-dressed heroes amo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णकार्ष्णायसवर्मनद्धा  
+सुवर्ण-कार्ष्णायस-वर्मनद्धा  
 नागा यथा हैमवताः प्रवृद्धाः।  
 तथा स शत्रून् समरे विनिघ्नन्  
 गाण्डीवधन्वा पुरुषप्रवीरः ॥ १६ ॥  
 चचार संख्ये विदिशो दिशश्च  
-दहन्निवाग्निर्वनमातपान्ते ।
+दहन्निवाग्निर्वन-मातपान्ते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -575,7 +575,7 @@ And as the wind rangeth at will, scattering masses of clouds and fallen leaves i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शोणाश्ववाहस्य हयान् निहत्य  
-वैकर्तनभ्रातुरदीनसत्त्वः ।  
+वैकर्तन-भ्रातुर-दीन-सत्त्वः ।  
 एकेन संग्रामजितः शरेण  
 शिरो जहाराथ किरीटमाली ॥ १८ ॥
 </details>
@@ -760,7 +760,7 @@ And seeing that an encounter was imminent between them, the Kauravas, anxious to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स पाण्डवस्तूर्णमुदीर्णकोपः  
+स पाण्डवस्तूर्णम् उदीर्ण-कोपः  
 कृतागसं कर्णमुदीक्ष्य हर्षात् ।  
 क्षणेन साश्वं सरथं ससारथि-  
 मन्तर्दधे घोरशरौघवृष्ट्या ॥ २३ ॥
@@ -832,7 +832,7 @@ And the warriors of the Bharatas headed by Bhishma, with their horses, elephants
 स चापि तानर्जुनबाहुमुक्ता-  
 ञ्छराञ्छरौघैः प्रतिहत्य वीरः ।  
 तस्थौ महात्मा सधनुः सबाणः  
-सविस्फुलिङ्गोऽग्निरिवाशु कर्णः ॥ २५ ॥
+सविस्फुलिङ्गो ऽग्निरिवाशु कर्णः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -866,8 +866,8 @@ The illustrious and heroic Karna, however counteracting with numberless arrows o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्त्वभूद् वै तलतालशब्दः  
-सशङ्गभेरीपणवप्रणादः ।  
-प्रक्ष्वेडितज्यातलनिःस्वनं तं  
+सशङ्ग-भेरी-पणव-प्रणादः ।  
+प्रक्ष्वेडितज्यातल-निःस्वनं तं  
 वैकर्तनं पूजयतां कुरूणाम् ॥ २६ ॥
 </details>
 
@@ -905,9 +905,9 @@ And then there arose the sound of loud clapping of hands, with the blare of conc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उद्धूतलाङ्गूलमहापताक-  
-ध्वजोत्तमांसाकुलभीषणान्तम् ।  
-गाण्डीवनिर्ह्रादकृतप्रणादं  
+उद्धूत-लाङ्गूल-महा-पताक-  
+ध्वजोत्तमांसाकुल-भीषणान्तम् ।  
+गाण्डीव निर्ह्राद-कृत-प्रणादं  
 किरीटिनं प्रेक्ष्य ननाद कर्णः ॥ २७ ॥
 </details>
 
@@ -1009,7 +1009,7 @@ And Vikartana's son also poured upon Partha a heavy shower of arrows like a rain
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोः सुतीक्ष्णान् सृजतोः शरौघान्  
-महाशरौघास्त्रविवर्धने रणे ।  
+महाशरौघास्त्र-विवर्धने रणे ।  
 रथे विलग्नाविव चन्द्रसूर्यौ  
 घनान्तरेणानुददर्श लोकः ॥ ३० ॥
 </details>
@@ -1086,7 +1086,7 @@ And Vikartana's son also poured upon Partha a heavy shower of arrows like a rain
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरास्त्रवृष्ट्या निहतो महात्मा  
-प्रादुश्चकारातिमनुष्यकर्म ।  
+प्रादुश्चकारातिमनुष्य-कर्म ।  
 प्राच्छादयत् कर्णरथं पृषत्कै-  
 र्लोकानिमान् सूर्य इवांशुजालैः ॥ ३३ ॥
 </details>
@@ -1146,7 +1146,7 @@ And like a lion attacked by an elephant, Arjuna, taking some keen crescent-shape
 अथास्य बाहूरुशिरोललाटं  
 ग्रीवां वराङ्गानि परावमर्दी ।  
 शितैश्च बाणैर्युधि निर्बिभेद  
-गाण्डीवमुक्तैरशनिप्रकाशैः ॥ ३५ ॥
+गाण्डीवमुक्तैर् अशनिप्रकाशैः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -279,7 +279,7 @@ I see Karna careering fearlessly. Our foremost of car-warriors are flying away. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्डवानां हितं नित्यं हस्त्यश्वरथघातिनम्।  
+पाण्डवानां हितं नित्यं हस्त्य्-अश्वरथ-घातिनम्।  
 वैहायसगतं युद्धे प्रेषयेर्यमसादनम् ॥ ११ ॥
 </details>
 
@@ -349,8 +349,8 @@ I will either kill him, O slayer of Madhu, or let him slay me.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो मायाबलं दृष्ट्वा रक्षस्तूर्णमलम्बुषः।  
-घटोत्कचं शरव्रातैर्नानालिङ्गैः समार्पयत् ॥ १४ ॥
+ततो मायाबलं दृष्ट्वा रक्षस्-तूर्णम् अलम्बुषः।  
+घटोत्कचं शर-व्रातैर् नानालिङ्गैः समार्पयत् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -374,8 +374,8 @@ O Dhananjaya, there is none else capable of advancing against him in battle, sav
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद््ध्वा च बहुभिर्बाणैर्भैमसेनिं महाबलः।  
-व्यद्रावयच्छरव्रातैः पाण्डवानामनीकिनीम् ॥ १५ ॥
+विद््ध्वा च बहुभिर् बाणैर् भैमसेनिं महाबलः।  
+व्यद्रावयच् छरव्रातैः पाण्डवानामनीकिनीम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ O Dhananjaya, there is none else capable of advancing against him in battle, sav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलम्बुषस्ततः क्रुद्धो भैमसेनिं महामृधे।  
-आजघ्ने दशभिर्बाणैस्तोत्रैरिव महाद्विपम् ॥ १८ ॥
+आजघ्ने दशभिर्बाणैस् तोत्रैर् इव महाद्विपम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -455,7 +455,7 @@ O Dhananjaya, there is none else capable of advancing against him in battle, sav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तिलशस्तस्य संवाहं सूतं सर्वायुधानि च।  
-घटोत्कचः प्रचिच्छेद प्रणदंश्चातिदारुणम् ॥ १९ ॥
+घटोत्कचः प्रचिच्छेद प्रणदंश् चातिदारुणम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -556,7 +556,7 @@ With him are celestial weapons as also those used by Rakshasa.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुष्टिनाभ्याहतस्तेन प्रचचाल घटोत्कचः ।  
-क्षितिकम्पे यथा शैलः सवृक्षस्तृणगुल्मवान् ॥ २३ ॥
+क्षितिकम्पे यथा शैलः सवृक्ष-स्तृण-गुल्मवान् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -576,7 +576,7 @@ With him are celestial weapons as also those used by Rakshasa.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः स परिघाभेन द्विट्‌संघघ्नेन बाहुना।  
-जाटासुरिं भैमसेनिरवधीन्मुष्टिना भृशम् ॥ २४ ॥
+जाटासुरिं भैमसे निरवधीन्मुष्टिना भृशम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -596,7 +596,7 @@ With him are celestial weapons as also those used by Rakshasa.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं प्रमथ्य ततः क्रुद्धस्तूर्णं हैडिम्बिराक्षिपत्।  
-दोर्भ्यामिन्द्रध्वजाभाभ्यां निष्पिपेष च भूतले ॥ २५ ॥
+दोर्भ्याम् इन्द्र-ध्वजाभाभ्यां निष्पिपेष च भूतले ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -671,7 +671,7 @@ Then he of Dasarha's race, addressed Hidimva's son, that Rakshasa of blazing mou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोः समभवद् युद्धं गर्जतोरतिकाययोः।  
-घटोत्कचालम्बुषयोस्तुमुलं लोमहर्षणम् ॥ २८ ॥
+घटोत्क-चालम्बुषयोस् तुम् उलं लोमहर्षणम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -690,8 +690,8 @@ Then he of Dasarha's race, addressed Hidimva's son, that Rakshasa of blazing mou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विशेषयन्तावन्योन्यं मायाभिरतिमायिनौ ।  
-युयुधाते महावीर्याविन्द्रवैरोचनाविव ॥ २९ ॥
+विशेषयन्ताव् अन्योन्यं मायाभिरतिमायिनौ ।  
+युयुधाते महा-वीर्याविन्द्र-वैरोचना-विव ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -736,8 +736,8 @@ Behold, O son of Hidimva, the army of the Pandavas is being beaten by Karna on t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनः कुञ्जरशार्दूलौ पुनः स्वर्भानुभास्करौ।  
-एवं मायाशतसृजावन्योन्यवधकाङ्क्षिणौ ॥ ३१ ॥  
-भृशं चित्रमयुध्येतामलम्बुषघटोत्कचौ ।
+एवं माया-शत-सृजावन्योन्यवधकाङ्क्षिणौ ॥ ३१ ॥  
+भृशं चित्रम् अयुध्येताम् अलम्बुष-घटोत्कचौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -830,7 +830,7 @@ At night, Rakshasas, again, become endued with unlimited prowess, great might, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो घटोत्कचो राजन्नलम्बुषवधेप्सया ॥ ३४ ॥  
+ततो घटोत्कचो राजन्न् अलम्बुषवधेप्सया ॥ ३४ ॥  
 उत्पपात भृशं क्रुद्धः श्येनवन्निपपात च।
 </details>
 

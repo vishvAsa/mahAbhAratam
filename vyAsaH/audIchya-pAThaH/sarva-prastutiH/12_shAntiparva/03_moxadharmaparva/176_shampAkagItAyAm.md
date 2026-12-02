@@ -60,7 +60,7 @@ _युधिष्ठिरने पूछा—_ पितामह! धन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 शम्पाकेनेह मुक्तेन गीतं शान्तिगतेन च ॥ २ ॥
 </details>
 
@@ -90,7 +90,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अब्रवीन्मां पुरा कश्चिद् ब्राह्मणस्त्यागमाश्रितः।  
+अब्रवीन्मां पुरा कश्चिद् ब्राह्मणस् त्यागमाश्रितः।  
 क्लिश्यमानः कुदारेण कुचैलेन बुभुक्षया ॥ ३ ॥
 </details>
 
@@ -262,7 +262,7 @@ This foeless path is unattainable (by persons cherishing desire) and is easily a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अकिंचनस्य शुद्धस्य उपपन्नस्य सर्वतः।  
-अवेक्षमाणस्त्रील्लोँकान् न तुल्यमिह लक्षये ॥ ९ ॥
+अवेक्षमाणस् त्रील्लोँकान् न तुल्यमिह लक्षये ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -374,7 +374,7 @@ As regards, however, the poor man, who in consequence of the divestment of all w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं वै सदा कामचरमनुपस्तीर्णशायिनम्।  
+तं वै सदा काम-चरम् अनुपस्तीर्ण-शायिनम्।  
 बाहूपधानं शाम्यन्तं प्रशंसन्ति दिवौकसः ॥ १३ ॥
 </details>
 
@@ -531,7 +531,7 @@ I meet with success in whatever I undertake!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमतिक्रान्तमर्यादमाददानं ततस्ततः ।  
+तम् अतिक्रान्त-मर्यादमाददानं ततस्ततः ।  
 प्रतिषेधन्ति राजानो लुब्धा मृगमिवेषुभिः ॥ १९ ॥
 </details>
 
@@ -570,7 +570,7 @@ With heart deeply attached to worldly possessions, he wastes the wealth hoarded 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेतानि दुःखानि तानि तानीह मानवम्।  
-विविधान्युपपद्यन्ते गात्रसंस्पर्शजान्यपि ॥ २० ॥
+विविधान्युपपद्यन्ते गात्र-संस्पर्शजान्य् अपि ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -649,7 +649,7 @@ Such a man is then overwhelmed with many other afflictions of a similar kind tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्येतद्धास्तिनपुरे ब्राह्मणेनोपवर्णितम् ।  
+इत्येतद्धास्तिनपुरे ब्राह्मणेनोप-वर्णितम् ।  
 शम्पाकेन पुरा मह्यं तस्मात् त्यागः परो मतः ॥ २३ ॥
 </details>
 

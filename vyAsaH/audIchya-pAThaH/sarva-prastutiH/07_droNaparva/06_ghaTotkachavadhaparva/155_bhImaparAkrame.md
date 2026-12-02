@@ -108,7 +108,7 @@ When after the fall of the heroic Jayadratha and of Bhurisravas, that unvanquish
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-के च तं वरदं वीरमन्वयुर्द्विजसत्तमम्।  
+के च तं वरदं वीरमन्वयुर् द्विजसत्तमम्।  
 के चास्य पृष्ठतोऽगच्छन् वीराः शूरस्य युध्यतः ॥ ५ ॥
 </details>
 
@@ -162,7 +162,7 @@ Who were they that followed that boon-giving hero, that foremost of regenerated 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रविश्य स महेष्वासः पञ्चालानरिमर्दनः।  
-कथं नु पुरुषव्याघ्रः पञ्चत्वमुपजग्मिवान् ॥ ७ ॥
+कथं नु पुरुषव्याघ्रः पञ्चत्वम् उपजग्मिवान् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -272,8 +272,8 @@ While those combatants became cheerless and were being ground by the Pandavas, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रहृष्टांश्चाप्युदग्रांश्च संतुष्टांश्चैव पाण्डवान् ।  
-शंससीहाप्रहृष्टांश्च विभ्रष्टांश्चैव मामकान् ॥ ११ ॥
+प्रहृष्टांश् चाप्युदग्रांश् च संतुष्टांश्चैव पाण्डवान् ।  
+शंस-सीहा-प्रहृष्टांश् च विभ्रष्टांश्चैव मामकान् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -624,7 +624,7 @@ The Vrikodara, filled with rage, leaping from his own car to that of his foe, sl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं कर्णो भ्रातरश्चास्य नामृष्यन्त परंतप।  
-ते भीमसेनं नाराचैर्जघ्नुराशीविषोपमैः ॥ २५ ॥
+ते भीमसेनं नाराचैर् जघ्नुर् आशी-विषोपमैः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -807,7 +807,7 @@ Having achieved these mighty feats in battle, Bhima, of wonderful prowess, came 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् कृत्वा महत् कर्म रणेऽद्भुतपराक्रमः ॥ ३१ ॥  
+एतत् कृत्वा महत् कर्म रणे ऽद्भुतपराक्रमः ॥ ३१ ॥  
 पुनः स्वरथमास्थाय दुद्राव तव वाहिनीम्।
 </details>
 
@@ -1066,7 +1066,7 @@ Saying these words, O Bharata, all the kings fled away, deprived of their senses
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो बले भृशलुलिते निशामुखे  
-सुपूजितो नृपवृषभैर्वृकोदरः ।  
+सुपूजितो नृप-वृषभैर् वृकोदरः ।  
 महाबलः कमलविबुद्धलोचनो  
 युधिष्ठिरं नृपतिमपूजयद् बली ॥ ४३ ॥
 </details>
@@ -1131,7 +1131,7 @@ Then the twins (Nakula and Sahadeva), and Drupada and Virata, and the Kaikeyas, 
 ततः सुतास्ते वरुणात्मजोपमा  
 रुषान्विताः सह गुरुणा महात्मना।  
 वृकोदरं सरथपदातिकुञ्जरा  
-युयुत्सवो भृशमभिपर्यवारयन् ॥ ४५ ॥
+युयुत्सवो भृशम् अभिपर्यवारयन् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1163,7 +1163,7 @@ Then thy sons, all equal unto the sons of Varuna, filled with rage and accompani
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ततो यमौ द्रुपदसुताः ससैनिका  
-युधिष्ठिरद्रुपदविराटसात्वताः ।  
+युधिष्ठिर-द्रुपद-विराट-सात्वताः ।  
 घटोत्कचो जयविजयौ द्रुमो वृकः  
 ससृञ्जयास्तव तनयानवारयन् ॥)
 </details>
@@ -1188,7 +1188,7 @@ Then thy sons, all equal unto the sons of Varuna, filled with rage and accompani
 
 ततोऽभवत् तिमिरघनैरिवावृते  
 महाभये भयदमतीव दारुणम् ।  
-निशामुखे वृकबलगृध्रमोदनं  
+निशामुखे वृक-बल-गृध्रमोदनं  
 महात्मनां नृपवर युद्धमद्भुतम् ॥ ४६ ॥
 </details>
 

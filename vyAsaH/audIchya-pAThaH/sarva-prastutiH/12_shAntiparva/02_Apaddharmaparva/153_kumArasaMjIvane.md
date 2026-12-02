@@ -59,7 +59,7 @@ _युधिष्ठिरने पूछा—_ ‘पितामह! क�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु पार्थ यथावृत्तमितिहासं पुरातनम्।  
-गृध्रजम्बुकसंवादं यो वृत्तो नैमिषे पुरा ॥ २ ॥
+गृध्र-जम्बुक-संवादं यो वृत्तो नैमिषे पुरा ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -345,7 +345,7 @@ Such, indeed, is the fate of all creatures, In this world of mortals, every one 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गृध्रवचः श्रुत्वा प्राक्रोशन्तस्तदा नृप।  
-बान्धवास्तेऽभ्यगच्छन्त पुत्रमुत्सृज्य भूतले ॥ १५ ॥
+बान्धवास् तेऽभ्यगच्छन्त पुत्रमुत्सृज्य भूतले ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -369,7 +369,7 @@ Who shalt restore to life one that is dead and gone on the way ordained by the D
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विनिश्चित्याथ च तदा विक्रोशन्तस्ततस्ततः।  
+विनिश्चित्याथ च तदा विक्रोशन्तस्ततस्-ततः।  
 मृतमित्येव गच्छन्तो निराशास्तस्य दर्शने ॥ १६ ॥
 </details>
 
@@ -414,7 +414,7 @@ At this hour when men are about to close their daily toil, the Sun is retiring t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्वांक्षपक्षसवर्णस्तु बिलान्निःसृत्य जम्बुकः ।  
+ध्वांक्षपक्षस-वर्णस् तु बिलान्निःसृत्य जम्बुकः ।  
 गच्छमानान् स्म तानाह निर्घृणाः खलु मानुषाः ॥ १८ ॥
 </details>
 
@@ -525,7 +525,7 @@ Behold the affection that even birds and beasts bear towards their offspring. Th
 
 ते पश्यत सुतस्नेहो यादृशः पशुपक्षिणाम्।  
 न तेषां धारयित्वा तान् कश्चिदस्ति फलागमः ॥ २२ ॥  
-चतुष्पात्पक्षिकीटानां प्राणिनां स्नेहसङ्गिनाम् ।  
+चतुष्पात्पक्षि-कीटानां प्राणिनां स्नेहसङ्गिनाम् ।  
 परलोकगतिस्थानां मुनियज्ञक्रिया इव ॥ २३ ॥
 </details>
 
@@ -555,7 +555,7 @@ Behold the affection that even birds and beasts bear towards their offspring. Th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां पुत्राभिरामाणामिहलोके परत्र च।  
+तेषां पुत्राभिरामाणाम् इहलोके परत्र च।  
 न गुणो दृश्यते कश्चित् प्रजाः संधारयन्ति च ॥ २४ ॥
 </details>
 
@@ -810,7 +810,7 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चेन्द्रियपरित्यक्तं शुष्कं काष्ठत्वमागतम् ।  
+पञ्चेन्द्रिय-परित्यक्तं शुष्कं काष्ठत्वमागतम् ।  
 कस्माच्छोचथ तिष्ठन्तमात्मानं किं न शोचथ ॥ ३३ ॥
 </details>
 
@@ -1023,7 +1023,7 @@ Wise or ignorant, rich or poor, every one succumbs to Time, endued with acts, go
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इह त्यक्त्वा न तिष्ठन्ति बान्धवा बान्धवं प्रियम्।  
-स्नेहमुत्सृज्य गच्छन्ति बाष्पपूर्णाविलेक्षणाः ॥ ४२ ॥
+स्नेहमुत्सृज्य गच्छन्ति बाष्प-पूर्णाविलेक्षणाः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1160,7 +1160,7 @@ Witnessing their great affection I had shed tears myself.
 अहो पुत्रवियोगेन मृतशून्योपसेवनात् ।  
 क्रोशतां सुभृशं दुःखं विवत्सानां गवामिव ॥ ४८ ॥  
 अद्य शोकं विजानामि मानुषाणां महीतले।  
-स्नेहं हि कारणं कृत्वा ममाप्यश्रूण्यथापतन् ॥ ४९ ॥
+स्नेहं हि कारणं कृत्वा ममाप्य् अश्रूण्य् अथापतन् ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1336,7 +1336,7 @@ Thus addressed by me in words which are apparently cruel but which in reality ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनित्यानीह भाग्यानि चतुष्पात्पक्षिणामपि ।  
-जङ्‌गमानां नगानां वाप्यायुरग्रेऽवतिष्ठते ॥ ५६ ॥
+जङ्‌गमानां नगानां वाप्यायुर् अग्रे ऽवतिष्ठते ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1449,7 +1449,7 @@ Having heard these words of the vulture, the men resolved to leave the spot.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मोक्षधर्माश्रितैर्वाक्यैर्हेतुमद्भिः सुनिष्ठुरैः ।  
+मोक्ष-धर्माश्रितैर् वाक्यैर् हेतुम् अद्भिः सुनिष्ठुरैः ।  
 मयोक्ता गच्छत क्षिप्रं स्वं स्वमेव निवेशनम् ॥ ६२ ॥
 </details>
 
@@ -1476,7 +1476,7 @@ Just at that time the jackal, coming thither with quick steps, cast his eyes on 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रज्ञाविज्ञानयुक्तेन बुद्धिसंज्ञाप्रदायिना ।  
+प्रज्ञा-विज्ञान-युक्तेन बुद्धि-संज्ञा-प्रदायिना ।  
 वचनं श्राविता नूनं मानुषाः संनिवर्तत।  
 शोको द्विगुणतां याति दृष्ट्‌वा स्मृत्वा च चेष्टितम् ॥ ६३ ॥
 </details>
@@ -1691,7 +1691,7 @@ After the same manner, in your case also, some sage or deity may be willing to g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अश्रुपातपरिक्लिन्नः पाणिस्पर्शप्रपीडितः ।  
+अश्रुपातपरिक्लिन्नः पाणि-स्पर्श-प्रपीडितः ।  
 धर्मराजप्रयोगाच्च दीर्घनिद्रां प्रवेशितः ॥ ७१ ॥
 </details>
 
@@ -1781,7 +1781,7 @@ He will not get back his life at the bidding of the jackal. If a person once die
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मृतस्योत्सृष्टदेहस्य पुनर्देहो न विद्यते।  
+मृतस्योत्सृष्ट-देहस्य पुनर्देहो न विद्यते।  
 नैव मूर्तिप्रदानेन जम्बुकस्य शतैरपि ॥ ७५ ॥  
 शक्यं जीवयितुं ह्येष बालो वर्षशतैरपि।
 </details>
@@ -2087,7 +2087,7 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बह्वलीकमसत्यं चाप्यतिवादाप्रियंवदम् ।  
+बह्वलीकमसत्यं चाप्यतिवादाप्रियं-वदम् ।  
 इमं प्रेक्ष्य पुनर्भावं दुःखशोकविवर्धनम् ॥ ८५ ॥  
 न मे मानुषलोकोऽयं मुहूर्तमपि रोचते।
 </details>
@@ -2178,7 +2178,7 @@ Ye that are afflicted with grief on account of the death of this child will sure
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं सुखम् ॥ ८८ ॥  
-सुखदुःखावृते लोके नेहास्त्येकमनन्तरम् ।
+सुखदुःखावृते लोके नेहास्त्य्-एकम् अनन्तरम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2260,7 +2260,7 @@ Anticipating the probability of inconvenience and pain (if you remain here for t
 
 पुत्रशोकाभितप्तानां मृतानामद्य वः क्षमम्।  
 सुखसम्भावनं कृत्वा धारयित्वा सुखं स्वयम्।  
-त्यक्त्वा गमिष्यथ क्वाद्य समुत्सृज्याल्पबुद्धिवत् ॥ ९२ ॥
+त्यक्त्वा गमिष्यथ क्वाद्य समुत्सृज्याल्प-बुद्धिवत् ॥ ९२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2459,7 +2459,7 @@ The carnivorous denizens of this place, afflicted with hunger, are yelling in ra
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वे विकृतदेहाश्चाप्यस्मिन् देशे सुदारुणे।  
+सर्वे विकृत-देहाश् चाप्य् अस्मिन् देशे सुदारुणे।  
 युष्मान् प्रधर्षयिष्यन्ति विकृता मांसभोजिनः ॥ १०० ॥
 </details>
 
@@ -2636,7 +2636,7 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वकार्यबद्धकक्षौ तौ राजन् गृध्रोऽथ जम्बुकः।  
-क्षुत्पिपासापरिश्रान्तौ शास्त्रमालम्ब्य जल्पतः ॥ १०७ ॥
+क्षुत्-पिपासा-परिश्रान्तौ शास्त्रमालम्ब्य जल्पतः ॥ १०७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2660,8 +2660,8 @@ Both the vulture and the jackal felt the pangs of hunger and thus addressed the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्विज्ञानविदुषोर्द्वयोर्मृगपतत्रिणोः ।  
-वाक्यैरमृतकल्पैस्तैः प्रतिष्ठन्ति व्रजन्ति च ॥ १०८ ॥
+तयोर् विज्ञान-विदुषोर् द्वयोर् मृगपतत्रिणोः ।  
+वाक्यैर् अमृत-कल्पैस्तैः प्रतिष्ठन्ति व्रजन्ति च ॥ १०८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2711,9 +2711,9 @@ Both of them had girded up their loins for accomplishing their respective purpos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथा तयोर्विवदतोर्विज्ञानविदुषोर्द्वयोः ।  
+तथा तयोर् विवदतोर् विज्ञान-विदुषोर् द्वयोः ।  
 बान्धवानां स्थितानां चाप्युपातिष्ठत शङ्करः ॥ ११० ॥  
-देव्या प्रणोदितो देवः कारुण्यार्द्रीकृतेक्षणः।  
+देव्या प्रणोदितो देवः कारुण्यार्द्री-कृतेक्षणः।  
 ततस्तानाह मनुजान् वरदोऽस्मीति शङ्करः ॥ १११ ॥
 </details>
 
@@ -2883,7 +2883,7 @@ Ever employed in the good of all creatures, the illustrious wielder of Pinaka gr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्य दैवस्य संयोगं बान्धवानां च निश्चयम् ॥ ११७ ॥  
-कृपणानां तु रुदतां कृतमश्रुप्रमार्जनम्।  
+कृपणानां तु रुदतां कृतम् अश्रु-प्रमार्जनम्।  
 पश्य चाल्पेन कालेन निश्चयान्वेषणेन च ॥ ११८ ॥
 </details>
 
@@ -2971,7 +2971,7 @@ Indeed, through Sankara's grace, O chief of the Bharatas, those sorrowing kinsme
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एषा बुद्धिः समस्तानां चातुर्वर्ण्ये निदर्शिता ॥ १२१ ॥  
-धर्मार्थमोक्षसंयुक्तमितिहासमिमं शुभम् ।  
+धर्मार्थ-मोक्ष-संयुक्तमितिहासमिमं शुभम् ।  
 श्रुत्वा मनुष्यः सततमिहामुत्र च मोदते ॥ १२२ ॥
 </details>
 

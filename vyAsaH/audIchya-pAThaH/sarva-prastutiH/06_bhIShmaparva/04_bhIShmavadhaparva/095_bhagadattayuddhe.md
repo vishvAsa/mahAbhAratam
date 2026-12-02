@@ -26,7 +26,7 @@ title_full = "095 दुर्योधनके अनुरोध और भ�
 तस्मिन् महति संक्रन्दे राजा दुर्योधनस्तदा।  
 (पराजयं राक्षसेन नामृष्यत परंतपः।)  
 गाङ्गेयमुपसंगम्य विनयेनाभिवाद्य च ॥ १ ॥  
-तस्य सर्वं यथावृत्तमाख्यातुमुपचक्रमे ।  
+तस्य सर्वं यथा-वृत्तम् आख्यातुमुपचक्रमे ।  
 घटोत्कचस्य विजयमात्मनश्च पराजयम् ॥ २ ॥  
 कथयामास दुर्धर्षो विनिःश्वस्य पुनः पुनः।
 </details>
@@ -243,7 +243,7 @@ Hearing these words of the king, that foremost one among the Bharatas, viz., Bhi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मा रक्ष्यो रणे तात सर्वावस्थास्वरिंदम।  
+आत्मा रक्ष्यो रणे तात सर्वावस्थास्व् अरिंदम।  
 धर्मराजेन संग्रामस्त्वया कार्यः सदानघ ॥ ११ ॥
 </details>
 
@@ -554,9 +554,9 @@ Beholding him advance towards them like a mass of roaring clouds, many mighty ca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुप्रतीकेन तांश्चापि भगदत्तोऽप्युपाद्रवत् ॥ २४ ॥  
+सुप्रतीकेन तांश्चापि भगदत्तोऽप्य् उपाद्रवत् ॥ २४ ॥  
 ततः समभवद् युद्धं घोररूपं भयानकम्।  
-पाण्डूनां भगदत्तेन यमराष्ट्रविवर्धनम् ॥ २५ ॥
+पाण्डूनां भगदत्तेन यमराष्ट्र-विवर्धनम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -807,7 +807,7 @@ And he came, O sinless one, scattering thousands of arrows from the head of Supr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भीमं शरधाराभिस्ताडयामास पार्थिवः।  
+स भीमं शर-धाराभिस् ताडयामास पार्थिवः।  
 पर्वतं वारिधाराभिस्तपान्ते जलदो यथा ॥ ३५ ॥
 </details>
 
@@ -956,7 +956,7 @@ Those warriors were the (five) Kekaya princes, and Abhimanyu, and the (five) son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विद्धो बहुभिर्बाणैर्व्यरोचत महाद्विपः ॥ ४२ ॥  
+स विद्धो बहुभिर्बाणैर् व्यरोचत महाद्विपः ॥ ४२ ॥  
 संजातरुधिरोत्पीडो धातुचित्र इवाद्रिराट् ।
 </details>
 
@@ -1200,7 +1200,7 @@ Deeply pierced and exceedingly pained, that elephant, O chief of the Bharatas, i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् पराजिते नागे पाण्डवानां महारथाः ॥ ५० ॥  
-सिंहनादं विनद्योच्चैर्युद्धायैवावतस्थिरे ।
+सिंहनादं विनद्योच्चैर्युद्धायैवावत-स्थिरे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1263,7 +1263,7 @@ Placing Bhima at their head, they rushed at Bhagadatta scattering diverse kinds 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामापततां राजन् संक्रुद्धानाममर्षिणाम् ॥ ५२ ॥  
+तेषामापततां राजन् संक्रुद्धानाम् अमर्षिणाम् ॥ ५२ ॥  
 श्रुत्वा स निनदं घोरममर्षाद् गतसाध्वसः।  
 भगदत्तो महेष्वासः स्वनागं प्रत्यचोदयत् ॥ ५३ ॥
 </details>
@@ -1327,7 +1327,7 @@ That prince of elephants then, thus urged with the hook and the toe, soon assume
 
 रथसंघांस्तथा नागान् हयांश्च हयसादिभिः।  
 पादातांश्च सुसंक्रुद्धः शतशोऽथ सहस्रशः ॥ ५५ ॥  
-अमृद्‌नात् समरे नागः सम्प्रधावंस्ततस्ततः।
+अमृद्‌नात् समरे नागः सम्प्रधावंस्ततस् ततः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1696,7 +1696,7 @@ Hearing, however, those loud shouts of the rejoicing Pandavas, that great bowman
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विस्फार्य महच्चापमिन्द्राशनिसमप्रभम् ।  
+स विस्फार्य महच्-चापम् इन्द्राशनिसमप्रभम् ।  
 तर्जयामास वेगेन पाण्डवानां महारथान् ॥ ७० ॥
 </details>
 
@@ -1721,7 +1721,7 @@ Drawing his large bow whose effulgence resembled that of Indra's bolt, he roared
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विसृजन् विमलांस्तीक्ष्णान् नाराचाञ्ज्वलनप्रभान् ।  
+विसृजन् विमलांस्तीक्ष्णान् नाराचाञ्ज्वलन-प्रभान् ।  
 भीममेकेन विव्याध राक्षसं नवभिः शरैः ॥ ७१ ॥
 </details>
 
@@ -2060,7 +2060,7 @@ Then commenced a fierce battle between Bhagadatta, O sire, and the Panchalas, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनोऽपि समरे तावुभौ केशवार्जुनौ।  
-अश्रावयद् यथावृत्तमिरावद्वधमुत्तमम् ॥ ८६ ॥
+अश्रावयद् यथा-वृत्तम् इरावद्वधम् उत्तमम् ॥ ८६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -24,7 +24,7 @@ title_full = "125 द्रोणाचार्यके द्वारा ब
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपराह्णे महाराज संग्रामः सुमहानभूत्।  
-पर्जन्यसमनिर्घोषः पुनर्द्रोणस्य सोमकैः ॥ १ ॥
+पर्जन्य-समनिर्घोषः पुनर्द्रोणस्य सोमकैः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -151,7 +151,7 @@ Then that mighty car-warrior of the Kaikeyas, Vrihatkshatra, irresistible in bat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विमुञ्चन् विशिखांस्तीक्ष्णनाचार्यं भृशमार्दयत् ।  
+विमुञ्चन् विशिखांस् तीक्ष्णनाचार्यं भृशमार्दयत् ।  
 महामेघो यथा वर्षं विमुञ्चन् गन्धमादने ॥ ६ ॥
 </details>
 
@@ -203,7 +203,7 @@ Then that mighty car-warrior of the Kaikeyas, Vrihatkshatra, irresistible in bat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तांस्तु द्रोणविनिर्मुक्तान्‌ क्रुद्धाशीविषसंनिभान् ।  
+तांस्तु द्रोणविनिर्मुक्तान्‌ क्रुद्धाशी-विष-संनिभान् ।  
 एकैकं पञ्चभिर्बाणैर्युधि चिच्छेद हृष्टवत् ॥ ८ ॥
 </details>
 
@@ -309,7 +309,7 @@ Depriving the mighty car-warrior, Vrihatkshatra, of his coolness, Drona then, wi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कैकेयोऽस्त्रं समालोक्य मुक्तं द्रोणेन संयुगे।  
-ब्रह्मास्त्रेणैव राजेन्द्र ब्राह्ममस्त्रमशातयत् ॥ १३ ॥
+ब्रह्मास्त्रेणैव राजेन्द्र ब्राह्मम् अस्त्रम् अशातयत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -459,7 +459,7 @@ Then Drona, with a sharp razor-faced arrow winged with vulturine feathers, cut o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्याकुलीकृत्य तं द्रोणो बृहत्क्षत्रं महारथम्।  
-अश्वांश्चतुर्भिर्न्यवधीच्चतुरोऽस्य पतत्त्रिभिः ॥ २० ॥
+अश्वांश् चतुर्भिर्न्यवधीच्चतुरो ऽस्य पतत्त्रिभिः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -570,7 +570,7 @@ Then that powerful car-warrior, viz., the son of Sisupala, taking up another bow
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तद् वचनं श्रुत्वा सारथी रथिनां वरम्।  
-द्रोणाय प्रापयामास काम्बोजैर्जवनैर्हयैः ॥ २५ ॥
+द्रोणाय प्रापयामास काम्बोजैर् जव-नैर्हयैः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -589,7 +589,7 @@ Then that powerful car-warrior, viz., the son of Sisupala, taking up another bow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टकेतुश्च चेदीनामृषभोऽतिबलोदितः ।  
+धृष्टकेतुश्च चेदीनाम् ऋषभो ऽतिबलोदितः ।  
 वधायाभ्यद्रवद् द्रोणं पतङ्ग इव पावकम् ॥ २६ ॥
 </details>
 
@@ -729,7 +729,7 @@ The prince of the Chedis then, quickly jumping down from his car, took up a mace
 
 तामापतन्तीमालोक्य कालरात्रिमिवोद्यताम् ॥ ३२ ॥  
 अश्मसारमयीं गुर्वीं तपनीयविभूषिताम् ।  
-शरैरनेकसाहस्रैर्भारद्वाजोऽच्छिनच्छितैः ॥ ३३ ॥
+शरैर् अनेक-साहस्रैर् भारद्वाजो ऽच्छिनच्-छितैः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -757,7 +757,7 @@ The prince of the Chedis then, quickly jumping down from his car, took up a mace
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सा छिन्ना बहुभिर्बाणैर्भारद्वाजेन मारिष।  
+सा छिन्ना बहुभिर् बाणैर् भार-द्वाजेन मारिष।  
 गदा पपात कौरव्य नादयन्ती धरातलम् ॥ ३४ ॥
 </details>
 
@@ -1470,7 +1470,7 @@ A Kshatriya's duty is battle; a Brahmana's, the highest asceticism. A Brahmana e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणाग्निमस्त्रसंस्पर्शं प्रविष्टाः क्षत्रियर्षभाः ।  
+द्रोणाग्निमस्त्र-संस्पर्शं प्रविष्टाः क्षत्रियर्षभाः ।  
 बहवो दुस्तरं घोरं यत्रादह्यन्त भारत ॥ ६१ ॥
 </details>
 
@@ -1595,7 +1595,7 @@ Hearing these words of theirs, the mighty Kshatradharman, rightly observant of t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भिन्नहृदयो वाहान्न्यपतन्मेदिनीतले ।  
+स भिन्नहृदयो वाहान् न्य-पतन्मेदिनीतले ।  
 ततः सैन्यान्यकम्पन्त धृष्टद्युम्नसुते हते ॥ ६७ ॥
 </details>
 
@@ -1653,7 +1653,7 @@ Then the mighty Chekitana fell upon Drona, Piercing Drona with ten arrows, he on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमाचार्यस्त्रिभिर्बाणैर्बाह्वोरुरसि चार्पयत् ॥ ६९ ॥  
+तम् आचार्यस्त्रिभिर् बाणैर् बाह्वोरुरसि चार्पयत् ॥ ६९ ॥  
 ध्वजं सप्तभिरुन्मथ्य यन्तारमवधीत् त्रिभिः।
 </details>
 
@@ -1706,7 +1706,7 @@ Then the mighty Chekitana fell upon Drona, Piercing Drona with ten arrows, he on
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चेकितानरथं दृष्ट्वा हताश्वं हतसारथिम् ॥ ७१ ॥  
-तान्‌ समेतान् रणे शूरांश्चेदिपञ्चालसृञ्जयान्।  
+तान्‌ समेतान् रणे शूरांश् चेदि-पञ्चाल-सृञ्जयान्।  
 समन्ताद् द्रावयन् द्रोणो बह्वशोभत मारिष ॥ ७२ ॥
 </details>
 
@@ -1774,7 +1774,7 @@ Beholding the steeds of Chekitana pierced with the arrows of Bharadwaja's son, a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ द्रोणं महाराज विचरन्तमभीतवत्।  
-वज्रहस्तममन्यन्त शत्रवः शत्रुसूदनम् ॥ ७४ ॥
+वज्र-हस्तममन्यन्त शत्रवः शत्रुसूदनम् ॥ ७४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1798,7 +1798,7 @@ The venerable Drona, full five and eighty years of age, dark in hue and with whi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीन्महाबाहुर्द्रुपदो बुद्धिमान् नृप ।  
+ततोऽब्रवीन् महा-बाहुर् द्रु-पदो बुद्धिमान् नृप ।  
 लुब्धोऽयं क्षत्रियान् हन्ति व्याघ्रः क्षुद्रमृगानिव ॥ ७५ ॥
 </details>
 
@@ -1874,7 +1874,7 @@ The sinful Duryodhana of wicked soul will assuredly obtain the most miserable re
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा महाराज द्रुपदोऽक्षौहिणीपतिः ।  
+एवमुक्त्वा महाराज द्रुपदो ऽक्षौहिणीपतिः ।  
 पुरस्कृत्य रणे पार्थान् द्रोणमभ्यद्रवद् द्रुतम् ॥ ७८ ॥
 </details>
 

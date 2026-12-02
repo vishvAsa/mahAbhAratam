@@ -56,7 +56,7 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ चन्द्रप्रभां मुष्णन्नादित्यस्य पुरःसरः।  
-अरुणोऽभ्युदयांचक्रे ताम्रीकुर्वन्निवाम्बरम् ॥ २ ॥
+अरुणोऽभ्युदयांचक्रे ताम्री-कुर्वन्निवाम्बरम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -75,7 +75,7 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राच्यां दिशि सहस्रांशोररुणेनारुणीकृतम् ।  
+प्राच्यां दिशि सहस्रांशोर् अरुणेनारुणीकृतम् ।  
 तपनीयं यथा चक्रं भ्राजते रविमण्डलम् ॥ ३ ॥
 </details>
 
@@ -161,7 +161,7 @@ The Kuru army having been divided into two bodies, Drona, with Duryodhana before
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्वैधीकृतान् कुरून् दृष्ट्वा माधवोऽर्जुनमब्रवीत्।  
+द्वैधीकृतान् कुरून् दृष्ट्वा माधवो ऽर्जुनम् अब्रवीत्।  
 सपत्नान् सव्यतः कृत्वा अपसव्यमिमं कुरु ॥ ६ ॥
 </details>
 
@@ -293,7 +293,7 @@ _भीमसेन बोले—_ अर्जुन! अर्जुन! ब
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्यश्रीधर्मयशसां वीर्येणानृण्यमाप्नुहि ।  
+सत्यश्री-धर्म-यशसां वीर्येणानृण्यमाप्नुहि ।  
 भिन्ध्यनीकं युधां श्रेष्ठ अपसव्यमिमान् कुरु ॥ ११ ॥
 </details>
 
@@ -324,7 +324,7 @@ If at such a time thou dost not strive to win prosperity, thou shalt then act me
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स सव्यसाची भीमेन चोदितः केशवेन च।  
-कर्णद्रोणावतिक्रम्य समन्तात् पर्यवारयत् ॥ १२ ॥
+कर्ण-द्रोणावतिक्रम्य समन्तात् पर्यवारयत् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -382,7 +382,7 @@ Many foremost of Kshatriyas (among the Kurus), putting forth all their prowess, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ दुर्योधनः कर्णः शकुनिश्चापि सौबलः ॥ १४ ॥  
-अभ्यवर्षञ्छरव्रातैः कुन्तीपुत्रं धनंजयम् ।
+अभ्यवर्षञ्छर-व्रातैः कुन्तीपुत्रं धनंजयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -412,7 +412,7 @@ Then Duryodhana and Karna, and Sakuni, the son of Suvala, covered Kunti's son, D
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामस्त्राणि सर्वेषामुत्तमास्त्रविदां वरः ॥ १५ ॥  
+तेषामस्त्राणि सर्वेषामुत्तमास्त्र-विदां वरः ॥ १५ ॥  
 कदर्थीकृत्य राजेन्द्र शरवर्षैरवाकिरत् ।
 </details>
 
@@ -439,7 +439,7 @@ Then Duryodhana and Karna, and Sakuni, the son of Suvala, covered Kunti's son, D
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्त्रैरस्त्राणि संवार्य लघुहस्तो जितेन्द्रियः ॥ १६ ॥  
-सर्वानविध्यन्निशितैर्दशभिर्दशभिः शरैः ।
+सर्वान-विध्यन्निशितैर्दशभिर्दशभिः शरैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -642,7 +642,7 @@ Slain steeds with riders deprived of lives were seen to lie on slain elephants a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्त्वभ्यवसृत्यैव संग्रामादुत्तरां दिशम् ॥ २३ ॥  
+ततस्त्व् अभ्यवसृत्यैव संग्रामादुत्तरां दिशम् ॥ २३ ॥  
 अतिष्ठदाहवे द्रोणो विधूमोऽग्निरिव ज्वलन्।
 </details>
 
@@ -668,7 +668,7 @@ Slain steeds with riders deprived of lives were seen to lie on slain elephants a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमाजिशीर्षादेकान्तमपक्रान्तं निशम्य तु ॥ २४ ॥  
+तमाजिशीर्षाद् एकान्तमपक्रान्तं निशम्य तु ॥ २४ ॥  
 समकम्पन्त सैन्यानि पाण्डवानां विशाम्पते।
 </details>
 
@@ -782,7 +782,7 @@ While summoning the hostile army to battle, and looking like an elephant in rut,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्तैर्हस्ताग्रमपरे प्रत्यपिंषन् नराधिपाः ॥ २८ ॥  
+हस्तैर् हस्ताग्रमपरे प्रत्यपिंषन् नराधिपाः ॥ २८ ॥  
 अपरे दशनैरोष्ठानदशन् क्रोधमूर्च्छिताः ।
 </details>
 
@@ -813,7 +813,7 @@ Some among them became perfectly cheerless, and some, endued with energy, became
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याक्षिपन्नायुधान्यन्ये ममृदुश्चापरे भुजान् ॥ २९ ॥  
+व्याक्षिपन्नायुधान्य् अन्ये ममृदुश्चापरे भुजान् ॥ २९ ॥  
 अन्ये चान्वपतन् द्रोणं त्यक्तात्मानो महौजसः।
 </details>
 
@@ -999,7 +999,7 @@ Drona next vanquished in that battle the Chedis, the Kaikeyas, and the Srinjayas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तु द्रुपदः क्रोधाच्छरवर्षमवासृजत् ॥ ३५ ॥  
+ततस्तु द्रुपदः क्रोधाच् छरवर्षमवासृजत् ॥ ३५ ॥  
 द्रोणं प्रति महाराज विराटश्चैव संयुगे।
 </details>
 
@@ -1087,7 +1087,7 @@ Baffling that arrowy shower, Drona, that grinder of Kshatriyas, covered both Dru
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो द्रोणो महाराज क्रोधामर्षसमन्वितः ॥ ३८ ॥  
+ततो द्रोणो महाराज क्रोधामर्ष-समन्वितः ॥ ३८ ॥  
 भल्लाभ्यां भृशतीक्ष्णाभ्यां चिच्छेद धनुषी तयोः।
 </details>
 
@@ -1206,7 +1206,7 @@ Then Virata, filled with wrath, sped in that encounter ten lances and ten shafts
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो द्रोणः सुपीताभ्यां भल्लाभ्यामरिमर्दनः ॥ ४२ ॥  
+ततो द्रोणः सुपीताभ्यां भल्लाभ्याम् अरि-मर्दनः ॥ ४२ ॥  
 द्रुपदं च विराटं च प्रेषयामास मृत्यवे।
 </details>
 
@@ -1403,7 +1403,7 @@ Drona being thus protected in battle by those illustrious warriors, the Panchala
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्राक्रुध्यद् भीमसेनो धृष्टद्युम्नस्य मारिष ॥ ५० ॥  
-स एनं वाग्भिरुग्राभिस्ततक्ष पुरुषर्षभः।
+स एनं वाग्भिरुग्राभिस्त-तक्ष पुरुषर्षभः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1438,8 +1438,8 @@ Then Bhimasena, O sire, became highly angry with Dhrishtadyumna and, O bull amon
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रुपदस्य कुले जातः सर्वास्त्रेष्वस्त्रवित्तमः ॥ ५१ ॥  
-कः क्षत्रियो मन्यमानः प्रेक्षेतारिमवस्थितम्।
+द्रुपदस्य कुले जातः सर्वास्त्रेष्व् अस्त्र-वित्तमः ॥ ५१ ॥  
+कः क्षत्रियो मन्यमानः प्रेक्षेतारिम् अवस्थितम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1564,7 +1564,7 @@ Against Drona himself will I proceed.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा प्राविशत्‌ क्रुद्धो द्रोणानीकं वृकोदरः ॥ ५५ ॥  
-शरैः पूर्णायतोत्सृष्टैर्द्रावयंस्तव वाहिनीम् ।
+शरैः पूर्णायतोत्सृष्टैर् द्रावयंस्तव वाहिनीम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1621,7 +1621,7 @@ Having said these words, Vrikodara, filled with rage, penetrated into Drona's ar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैव नस्तादृशं युद्धं दृष्टपूर्वं न च श्रुतम् ॥ ५७ ॥  
-यथा सूर्योदये राजन् समुत्पिञ्जोऽभवन्महान्।
+यथा सूर्योदये राजन् समुत्पिञ्जो ऽभवन् महान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

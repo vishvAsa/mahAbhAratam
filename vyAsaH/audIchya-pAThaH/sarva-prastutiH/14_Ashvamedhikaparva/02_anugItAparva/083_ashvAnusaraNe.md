@@ -236,7 +236,7 @@ Bringing him under his sway the diadem-decked Arjuna, that foremost of men, proc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तमपि कौन्तेयः समरेष्वपराजितः ।  
-जिगाय युधि दुर्धर्षो यज्ञविघ्नार्थमागतम् ॥ ९ ॥
+जिगाय युधि दुर्धर्षो यज्ञ-विघ्नार्थम् आगतम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,7 +395,7 @@ King Ugrasena, however, soon went out and forbade those youths from doing what t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पुराद् विनिष्क्रम्य वृष्ण्यन्धकपतिस्तदा ॥ १५ ॥  
+ततः पुराद् विनिष्क्रम्य वृष्ण्य्-अन्धक-पतिस् तदा ॥ १५ ॥  
 सहितो वसुदेवेन मातुलेन किरीटिनः।  
 तौ समेत्य कुरुश्रेष्ठं विधिवत् प्रीतिपूर्वकम् ॥ १६ ॥  
 परया भारतश्रेष्ठं पूजया समवस्थितौ।  

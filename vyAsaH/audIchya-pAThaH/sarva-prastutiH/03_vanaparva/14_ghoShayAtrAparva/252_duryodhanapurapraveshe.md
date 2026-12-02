@@ -88,7 +88,7 @@ Why hast thou, then, undertaken to do such a rash act as the vow of starvation? 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नियच्छैनां मतिं राजन् धर्मार्थसुखनाशिनीम्।  
-यशःप्रतापवीर्यघ्नीं शत्रूणां हर्षवर्धनीम् ॥ ४ ॥
+यशः-प्रतापवीर्यघ्नीं शत्रूणां हर्षवर्धनीम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -187,7 +187,7 @@ O king, we have obtained thee, by ascetic austerities from Maheswara. The upper 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमीश्वरसंयुक्तस्तव देहो नृपोत्तम ।  
+एवम् ईश्वर-संयुक्तस् तव देहो नृपोत्तम ।  
 देव्या च राजशार्दूल दिव्यस्त्वं हि न मानुषः ॥ ८ ॥
 </details>
 
@@ -270,7 +270,7 @@ For aiding thee, many heroic Danavas have been born on the earth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मद्रोणकृपादींश्च प्रवेक्ष्यन्त्यपरेऽसुराः ।  
+भीष्म-द्रोण-कृपादींश्च प्रवेक्ष्यन्त्यपरे ऽसुराः ।  
 यैराविष्टा घृणां त्यक्त्वा योत्स्यन्ते तव वैरिभिः ॥ ११ ॥
 </details>
 
@@ -303,7 +303,7 @@ Other Asuras will also possess Bhishma and Drona and Kama and others. Possessed 
 नैव पुत्रान् न च भ्रातॄन् न पितॄन् च बान्धवान्।  
 नैव शिष्यान् न च ज्ञातीन् न बालात् स्थविरान् न च॥१२॥  
 युधि सम्प्रहरिष्यन्तो मोक्ष्यन्ति कुरुसत्तम।  
-निःस्नेहा दानवाविष्टाः समाक्रान्तेऽन्तरात्मनि ॥ १३ ॥
+निःस्नेहा दानवाविष्टाः समाक्रान्ते ऽन्तरात्मनि ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -369,7 +369,7 @@ Indeed, when the Danavas will enter their heart and possess them completely, fli
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याभाषमाणाश्चान्योन्यं न मे जीवन् विमोक्ष्यसे।  
+व्याभाषमाणाश् चान्योन्यं न मे जीवन् विमोक्ष्यसे।  
 सर्वे शस्त्रास्त्रमोक्षेण पौरुषे समवस्थिताः ॥ १५ ॥  
 श्लाघमानाः कुरुश्रेष्ठ करिष्यन्ति जनक्षयम्।
 </details>
@@ -435,7 +435,7 @@ And these illustrious sons of Pandu also, five in number, will fight with these.
 
 दैत्यरक्षोगणाश्चैव सम्भूताः क्षत्रयोनिषु ॥ १७ ॥  
 योत्स्यन्ति युधि विक्रम्य शत्रुभिस्तव पार्थिव।  
-गदाभिर्मुसलैः शूलैः शस्त्रैरुच्चावचैस्तथा ॥ १८ ॥  
+गदाभिर्मुसलैः शूलैः शस्त्रैर् उच्चावचैस् तथा ॥ १८ ॥  
 (प्रहरिष्यन्ति ते वीरास्तवारिषु महाबलाः।)
 </details>
 
@@ -471,7 +471,7 @@ And, endued with mighty strength and favoured by Fate, they will compass the des
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यच्च तेऽन्तर्गतं वीर भयमर्जुनसम्भवम्।  
-तत्रापि विहितोऽस्माभिर्वधोपायोऽर्जुनस्य वै ॥ १९ ॥
+तत्रापि विहितोऽस्माभिर्वधोपायो ऽर्जुनस्य वै ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -495,7 +495,7 @@ And, O hero, with respect to the fear that is in thy heart rising from Arjuna, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतस्य नरकस्यात्मा कर्णमूर्तिमुपाश्रितः ।  
+हतस्य नरकस्यात्मा कर्ण-मूर्तिमुपाश्रितः ।  
 तद् वैरं संस्मरन् वीर योत्स्यते केशवार्जुनौ ॥ २० ॥
 </details>
 
@@ -577,7 +577,7 @@ The soul of the slain Naraka hath assumed the form of Karna. Recollecting his fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादस्माभिरप्यत्र दैत्याः शतसहस्रशः ।  
+तस्माद् अस्माभिर् अप्य् अत्र दैत्याः शतसहस्रशः ।  
 नियुक्ता राक्षसाश्चैव ये ते संशप्तका इति ॥ २३ ॥  
 प्रख्यातास्तेऽर्जुनं वीरं हनिष्यन्ति च मा शुचः।  
 असपत्ना त्वया हीयं भोक्तव्या वसुधा नृप ॥ २४ ॥
@@ -606,7 +606,7 @@ The wielder of the thunder-bolt, knowing all this, and desirous of saving Arjuna
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मा विषादं गमस्तस्मान्नैतत्त्वय्युपपद्यते ।  
+मा विषादं गमस्तस्मान्नैतत्त्वय्य् उपपद्यते ।  
 विनष्टे त्वयि चास्माकं पक्षो हीयेत कौरव ॥ २५ ॥
 </details>
 
@@ -776,7 +776,7 @@ And, O Bharata, pacifying his mind by soft speech, they permitted him to depart,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णं संशप्तकांश्चैव पार्थस्यामित्रघातिनः ॥ ३२ ॥  
+कर्णं संशप्तकांश्चैव पार्थस्यामित्र-घातिनः ॥ ३२ ॥  
 अमन्यत वधे युक्तान् समर्थांश्च सुयोधनः।
 </details>
 
@@ -838,7 +838,7 @@ Thus, O bull of the Bharata race, the hope was strengthened of the wicked minded
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णोऽप्याविष्टचित्तात्मा नरकस्यान्तरात्मना ॥ ३४ ॥  
+कर्णोऽप्याविष्ट-चित्तात्मा नरकस्यान्तरात्मना ॥ ३४ ॥  
 अर्जुनस्य वधे क्रूरां करोति स्म तदा मतिम्।
 </details>
 
@@ -875,7 +875,7 @@ And Karna also, his soul and faculties possessed by the inmost soul of Naraka, h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संशप्तकाश्च ते वीरा राक्षसाविष्टचेतसः ॥ ३५ ॥  
-रजस्तमोभ्यामाक्रान्ताः फाल्गुनस्य वधैषिणः ।
+रजस्-तमोभ्यामाक्रान्ताः फाल्गुनस्य वधैषिणः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -905,7 +905,7 @@ And those heroes--the Samsaptakas also--having their sense possessed by the Raks
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मद्रोणकृपाद्याश्च दानवाक्रान्तचेतसः ॥ ३६ ॥  
+भीष्म-द्रोण-कृपाद्याश् च दानवाक्रान्तचेतसः ॥ ३६ ॥  
 न तथा पाण्डुपुत्राणां स्नेहवन्तो विशाम्पते।
 </details>
 
@@ -936,7 +936,7 @@ And, O king, others with Bhishma, Drona, and Kripa at their head, having their f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(कृत्ययाऽऽनाय्यकथितं यत्‌ तस्यां निशि दानवैः।)  
+(कृत्ययाऽऽनाय्य-कथितं यत्‌ तस्यां निशि दानवैः।)  
 न चाचचक्षे कस्मैचिदेतद् राजा सुयोधनः ॥ ३७ ॥
 </details>
 
@@ -1023,7 +1023,7 @@ Where is the good of the dead person; and, O Kauraveya, where is his victory? Th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न कालोऽद्य विषादस्य भयस्य मरणस्य वा।  
-परिष्वज्याब्रवीच्चैनं भुजाभ्यां स महाभुजः ॥ ४० ॥
+परिष्वज्याब्रवीच् चैनं भुजाभ्यां स महाभुजः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1067,7 +1067,7 @@ Having afflicted thy enemies by thy prowess, why dost thou wish for death?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवा ते भयं जातं दृष्ट्वार्जुनपराक्रमम्।  
+अथवा ते भयं जातं दृष्ट्वार्जुन-पराक्रमम्।  
 सत्यं ते प्रतिजानामि वधिष्यामि रणेऽर्जुनम् ॥ ४२ ॥
 </details>
 
@@ -1209,8 +1209,8 @@ And, O monarch, immensely swarming with white umbrellas, and pennons, and white 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जयाशीर्भिर्द्विजेन्द्रैः स स्तूयमानोऽधिराजवत् ॥ ४८ ॥  
-गृह्णन्नञ्जलिमालाश्च धार्तराष्ट्रो जनाधिपः ।  
+जयाशीर्भिर् द्विजेन्द्रैः स स्तूयमानोऽधिराजवत् ॥ ४८ ॥  
+गृह्णन्नञ्जलिमालाश् च धार्तराष्ट्रो जनाधिपः ।  
 सुयोधनो ययावग्रे श्रिया परमया ज्वलन् ॥ ४९ ॥
 </details>
 
@@ -1254,7 +1254,7 @@ And, O foremost of kings, eulogised like a monarch by the best of the Brahmanas 
 कर्णेन सार्धं राजेन्द्र सौबलेन च देविना।  
 दुःशासनादयश्चास्य भ्रातरः सर्व एव ते ॥ ५० ॥  
 भूरिश्रवाः सोमदत्तो महाराजश्च बाह्लिकः।  
-रथैर्नानाविधाकारैर्हयैर्गजवरैस्तथा ॥ ५१ ॥  
+रथैर् नाना-विधाकारैर् हयैर् गज-वरैस् तथा ॥ ५१ ॥  
 प्रयान्तं नृपसिंहं तमनुजग्मुः कुरूद्वहाः।  
 कालेनाल्पेन राजेन्द्र स्वपुरं विविशुस्तदा ॥ ५२ ॥
 </details>

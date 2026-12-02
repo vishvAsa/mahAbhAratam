@@ -197,7 +197,7 @@ That son of Kunti has to bear an exceedingly large share of unhappiness.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न ह्यस्य नृपते किंचित् संश्लिष्टमुपलक्षये।  
+न ह्यस्य नृपते किंचित् संश्लिष्टम् उपलक्षये।  
 ऋते पुरुषसिंहस्य पिण्डिकेऽस्याधिके यतः ॥ ८ ॥
 </details>
 
@@ -248,7 +248,7 @@ I do not see any censurable indication in his body.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तः पुरुषश्रेष्ठस्तदा कृष्णेन धीमता।  
-प्रोवाच वृष्णिशार्दूलमेवमेतदिति प्रभो ॥ १० ॥
+प्रोवाच वृष्णि-शार्दूलम् एवम् एतद् इति प्रभो ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -333,7 +333,7 @@ I really do not see anything else in consequence of which he could be made so un
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां कथयतामेव पुरुषोऽर्जुनसंकथाः ॥ १३ ॥  
+तेषां कथयतामेव पुरुषो ऽर्जुन-संकथाः ॥ १३ ॥  
 उपायाद् वचनाद् दूतो विजयस्य महात्मनः।
 </details>
 
@@ -395,7 +395,7 @@ Repairing to the presence of the Kuru king, the intelligent envoy bowed his head
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तच्छ्रुत्वा नृपतिस्तस्य हर्षबाष्पाकुलेक्षणः ॥ १५ ॥  
+तच्छ्रुत्वा नृपतिस्तस्य हर्ष-बाष्पा-कुलेक्षणः ॥ १५ ॥  
 प्रियाख्याननिमित्तं वै ददौ बहुधनं तदा।
 </details>
 
@@ -448,7 +448,7 @@ Repairing to the presence of the Kuru king, the intelligent envoy bowed his head
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो रेणुः समुद्‌भूतो विबभौ तस्य वाजिनः ॥ १७ ॥  
-अभितो वर्तमानस्य यथोच्चैःश्रवसस्तथा ।
+अभितो वर्तमानस्य यथोच्चैःश्रवसस् तथा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -510,7 +510,7 @@ And as Arjuna advanced he heard many gladdening words uttered by the citizens. '
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कोऽन्यो हि पृथिवीं कृत्स्नां जित्वा हि युधि पार्थिवान्॥१९॥  
-चारयित्वा हयश्रेष्ठमुपागच्छेदृतेऽर्जुनात् ।
+चारयित्वा हय-श्रेष्ठमुपागच्छेदृते ऽर्जुनात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

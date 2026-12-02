@@ -58,7 +58,7 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राज्ञस्ते वचनाद् राजन् पञ्चालाः सृञ्जयास्तथा।  
-द्रोणमेवाभ्यवर्तन्त नदन्तो भैरवान् रवान् ॥ ३ ॥
+द्रोणम् एवाभ्य-वर्तन्त नदन्तो भैरवान् रवान् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -82,7 +82,7 @@ At the command of the king, O monarch, the Panchalas and the Somakas rushed agai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तु ते प्रतिगर्जन्तः प्रत्युद्यातास्त्वमर्षिताः।  
+तं तु ते प्रतिगर्जन्तः प्रत्युद्यातास् त्वमर्षिताः।  
 यथाशक्ति यथोत्साहं यथासत्त्वं च संयुगे ॥ ४ ॥
 </details>
 
@@ -182,7 +182,7 @@ Karna, the son of Vikartana, O king, resisted that mighty car-warrior, viz., Pan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमसेनमथायान्तं व्यादितास्यमिवान्तकम् ।  
+भीमसेनमथायान्तं व्यादितास्यम् इवान्तकम् ।  
 स्वयं दुर्योधनो राजा प्रतीपं मृत्युमाव्रजत् ॥ ८ ॥
 </details>
 
@@ -257,7 +257,7 @@ Kripa, the son of Saradwat, O king, resisted Sikhandin in that battle, that fore
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिविन्ध्यमथायान्तं मयूरसदृशैर्हयैः ।  
+प्रतिविन्ध्यम् अथायान्तं मयूरसदृशैर्हयैः ।  
 दुःशासनो महाराज यत्तो यत्तमवारयत् ॥ ११ ॥
 </details>
 
@@ -503,7 +503,7 @@ At dead of night, O monarch, as the steeds rushed against each other with impetu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सादिनः सादिभिः सार्धं प्रासशक्त्यृष्टिपाणयः।  
+सादिनः सादिभिः सार्धं प्रास-शक्त्य्-ऋष्टि-पाणयः।  
 समागच्छन् महाराज विनदन्तः पृथक् पृथक् ॥ २१ ॥
 </details>
 
@@ -632,7 +632,7 @@ Of immeasurable soul, the son of Pandu, then placing his large bow on his car, s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथान्यद् धनुरादाय धर्मपुत्रो महारथः।  
-हार्दिक्यं दशभिर्बाणैर्बाह्वोरुरसि चार्पयत् ॥ २६ ॥
+हार्दिक्यं दशभिर्बाणैर् बाह्वोरुरसि चार्पयत् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -652,7 +652,7 @@ Of immeasurable soul, the son of Pandu, then placing his large bow on his car, s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 माधवस्तु रणे विद्धो धर्मपुत्रेण मारिष।  
-प्राकम्पत च रोषेण सप्तभिश्चार्दयच्छरैः ॥ २७ ॥
+प्राकम्पत च रोषेण सप्तभिश्चार्दयच्-छरैः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -839,7 +839,7 @@ Then brave Kritavarman, that great car-warrior among the Vrishnis, within less t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तु पाण्डवो ज्येष्ठः खड्‌गं चर्म समाददे।  
-तदस्य निशितैर्बाणैर्व्यधमन्माधवो रणे ॥ ३५ ॥
+तदस्य निशितैर् बाणैर् व्यधमन्माधवो रणे ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -915,7 +915,7 @@ He then covered the son of Dharma with a hundred arrows in that encounter.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शरशतेनाजौ धर्मपुत्रमवाकिरत् ।  
-कवचं चास्य संक्रुद्धः शरैस्तीक्ष्णैरदारयत् ॥ ३८ ॥
+कवचं चास्य संक्रुद्धः शरैस् तीक्ष्णैर् अदारयत् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -934,8 +934,8 @@ He then covered the son of Dharma with a hundred arrows in that encounter.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हार्दिक्यशरसंछन्नं कवचं तन्महाधनम् ।  
-व्यशीर्यत रणे राजंस्ताराजालमिवाम्बरात् ॥ ३९ ॥
+हार्दिक्य शर-संछन्नं कवचं तन्महाधनम् ।  
+व्यशीर्यत रणे राजंस् ताराजालमिवाम्बरात् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -159,7 +159,7 @@ Disregarding these shafts shot by Karna, Vrikodara pierced the son of Radha in t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुनश्च विशिखैस्तीक्ष्णैर्विद्ध्वा मर्मसु पञ्चभिः।  
+पुनश्च विशिखैस् तीक्ष्णैर्विद्ध्वा मर्मसु पञ्चभिः।  
 धनुश्चिच्छेद भल्लेन सूतपुत्रस्य मारिष ॥ ६ ॥
 </details>
 
@@ -376,7 +376,7 @@ All this seemed exceedingly wonderful.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो भीमो महाबाहुर्नवभिर्नतपर्वभिः ।  
+ततो भीमो महा-बाहुर्नवभिर् नत-पर्वभिः ।  
 प्रेषयामास संक्रुद्धः सूतपुत्रस्य मारिष ॥ १५ ॥
 </details>
 
@@ -426,7 +426,7 @@ Those keen shafts, piercing through Karna's coat of mail and right arm, entered 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स च्छाद्यमानो बाणौघैर्भीमसेनधनुश्च्युतैः ।  
+स च्छाद्यमानो बाणौघैर् भीम-सेन-धनुश्च्युतैः ।  
 पुनरेवाभवत् कर्णो भीमसेनात् पराङ्‌मुखः ॥ १७ ॥
 </details>
 
@@ -452,7 +452,7 @@ Shrouded with showers of shafts shot from Bhimasena's bow, Karna once more turne
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं पराङ्‌मुखमालोक्य पदातिं सूतनन्दनम्।  
-कौन्तेयशरसंछन्नं राजा दुर्योधनोऽब्रवीत् ॥ १८ ॥
+कौन्तेय-शर-संछन्नं राजा दुर्योधनोऽब्रवीत् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -515,8 +515,8 @@ Beholding the Suta's son turn back and flying away on foot, covered all over wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रोपचित्रश्चित्राक्षश्चारुचित्रः शरासनः ॥ २० ॥  
-चित्रायुधश्चित्रवर्मा समरे चित्रयोधिनः ।
+चित्रोपचित्रश् चित्राक्षश् चारु-चित्रः शरासनः ॥ २० ॥  
+चित्रायुधश् चित्र-वर्मा समरे चित्रयोधिनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -648,7 +648,7 @@ Piercing each other with whetted arrows, equipped with wings of gold, the two wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-षट्त्रिंशद्भिस्ततो भल्लैर्निशितैस्तिग्मतेजनैः ।  
+षट्त्रिंशद्भिस्ततो भल्लैर् निशितैस् तिग्म-तेजनैः ।  
 व्यधमत् कवचं क्रुद्धः सूतपुत्रस्य पाण्डवः ॥ २६ ॥
 </details>
 
@@ -704,7 +704,7 @@ The mighty-armed Suta's son also, O bull of Bharata's race, pierced the son of K
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रक्तचन्दनदिग्धाङ्गौ शरैः कृतमहाव्रणौ ।  
+रक्त-चन्दन-दिग्धाङ्गौ शरैः कृतमहाव्रणौ ।  
 शोणिताक्तौ व्यराजेतां चन्द्रसूर्याविवोदितौ ॥ २८ ॥
 </details>
 
@@ -731,7 +731,7 @@ The two warriors then, smeared with red sandal-paste with many a wound caused by
 
 तौ शोणितोक्षितैर्गात्रैः शरैश्छिन्नतनुच्छदौ ।  
 कर्णभीमौ व्यराजेतां निर्मुक्ताविव पन्नगौ ॥ २९ ॥  
-व्याघ्राविव नरव्याघ्रौ दंष्ट्राभिरितरेतरम् ।  
+व्याघ्राविव नरव्याघ्रौ दंष्ट्राभिर् इतरेतरम् ।  
 शरधारासृजौ वीरौ मेघाविव ववर्षतुः ॥ ३० ॥
 </details>
 
@@ -860,7 +860,7 @@ Indeed, those two lions among men then looked like a couple of mighty lions endu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स नेमिघोषस्तनितश्चापविद्युच्छराम्बुभिः ।  
+स नेमिघोषस् तनितश् चापविद्युच्छराम्बुभिः ।  
 भीमसेनमहामेघः कर्णपर्वतमावृणोत् ॥ ३६ ॥
 </details>
 

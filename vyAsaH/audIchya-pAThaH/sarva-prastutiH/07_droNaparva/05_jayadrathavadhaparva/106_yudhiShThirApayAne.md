@@ -100,7 +100,7 @@ _संजय कहते हैं—_ महाराज! उस दिन �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तु तुमुलस्तेषां संग्रामोऽवर्तताद्भुतः ।  
+ततस्तु तुमुलस्तेषां संग्रामो ऽवर्तताद्भुतः ।  
 पञ्चालानां कुरूणां च घोरो देवासुरोपमः ॥ ४ ॥
 </details>
 
@@ -177,7 +177,7 @@ Car-warriors stationed on their cars, causing the earth to shake under them, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमभ्ययाद् बृहत्क्षत्रः केकयानां महारथः।  
-प्रवपन् निशितान् बाणान् महेन्द्राशनिसंनिभान् ॥ ७ ॥
+प्रवपन् निशितान् बाणान् महेन्द्राश-निसंनिभान् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -201,7 +201,7 @@ Then that mighty car-warrior among the Kaikeyas, viz., Vrihatkshatra, incessantl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तु प्रत्युद्ययौ शीघ्रं क्षेमधूर्तिर्महायशाः।  
+तं तु प्रत्युद्ययौ शीघ्रं क्षेम-धूर्तिर् महा-यशाः।  
 विमुञ्चन् निशितान् बाणान् शतशोऽथ सहस्रशः ॥ ८ ॥
 </details>
 
@@ -221,7 +221,7 @@ Then that mighty car-warrior among the Kaikeyas, viz., Vrihatkshatra, incessantl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टकेतुश्च चेदीनामृषभोऽतिबलोदितः ।  
+धृष्टकेतुश्च चेदीनाम् ऋषभो ऽतिबलोदितः ।  
 त्वरितोऽभ्यद्रवद् द्रोणं महेन्द्र इव शम्बरम् ॥ ९ ॥
 </details>
 
@@ -252,8 +252,8 @@ Beholding this, that bull among the Chedis, viz., Dhrishtaketu, endued with grea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमापतन्तं सहसा व्यादितास्यमिवान्तकम् ।  
-वीरधन्वा महेष्वासस्त्वरमाणः समभ्ययात् ॥ १० ॥
+तमापतन्तं सहसा व्यादितास्यम् इवान्तकम् ।  
+वीरधन्वा महेष्वासस् त्वरमाणः समभ्ययात् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -358,7 +358,7 @@ That scorcher of foes, viz., Durmukha, covered the advancing Sahadeva with many 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्यकिं तु नरव्याघ्रं व्याघ्रदत्तस्त्ववारयत्।  
+सात्यकिं तु नरव्याघ्रं व्याघ्र-दत्तस्त्ववारयत्।  
 शरैः सुनिशितैस्तीक्ष्णैः कम्पयन् वै मुहुर्मुहुः ॥ १४ ॥
 </details>
 
@@ -409,7 +409,7 @@ The heroic Vyughradatta resisted that tiger among men, viz., Satyaki making him 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीमसेनं तदा क्रुद्धं भीमरूपो भयानकः।  
-प्रत्यवारयदायान्तमार्ष्यशृङ्गिर्महारथः ॥ १६ ॥
+प्रत्यवारय–दायान्तमार्ष्यशृङ्गिर् महारथः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -596,7 +596,7 @@ Enraged by the famous son of Kunti, Drona struck him in return, O chief of the B
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदृश्यं वीक्ष्य राजानं भारद्वाजस्य सायकैः।  
-सर्वभूतान्यमन्यन्त हतमेव युधिष्ठिरम् ॥ २४ ॥
+सर्वभूतान्य् अमन्यन्त हतमेव युधिष्ठिरम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -684,7 +684,7 @@ Having cut off those shafts, O king, Yudhishthira, with eyes red in wrath, took 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तान् सायकांस्तत्र द्रोणनुन्नान् सहस्रशः ॥ २७ ॥  
-चिच्छेद समरे वीरस्तदद्भुतमिवाभवत् ।
+चिच्छेद समरे वीरस्तद्-अद्भुतम् इवाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -709,7 +709,7 @@ Having cut off those shafts, O king, Yudhishthira, with eyes red in wrath, took 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छित्त्वा तु तान् शरान् राजन् क्रोधसंरक्तलोचनः ॥ २८ ॥  
+छित्त्वा तु तान् शरान् राजन् क्रोध-संरक्त-लोचनः ॥ २८ ॥  
 शक्तिं जग्राह समरे गिरीणामपि दारिणीम्।  
 स्वर्णदण्डां महाघोरामष्टघण्टां भयावहाम् ॥ २९ ॥
 </details>
@@ -765,7 +765,7 @@ And with that roar, O Bharata, the son of Pandu inspired all creatures with fear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शक्तिं समुद्यतां दृष्ट्वा धर्मराजेन संयुगे।  
-स्वस्ति द्रोणाय सहसा सर्वभूतान्यथाब्रुवन् ॥ ३१ ॥
+स्वस्ति द्रोणाय सहसा सर्व-भूतान्यथा-ब्रुवन् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -786,7 +786,7 @@ And with that roar, O Bharata, the son of Pandu inspired all creatures with fear
 
 सा राजभुजनिर्मुक्ता निर्मुक्तोरगसंनिभा ।  
 प्रज्वालयन्ती गगनं दिशः सप्रदिशस्तथा ॥ ३२ ॥  
-द्रोणान्तिकमनुप्राप्ता दीप्तास्या पन्नगी यथा।
+द्रोणान्तिकम् अनुप्राप्ता दीप्तास्या पन्नगी यथा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -813,7 +813,7 @@ And with that roar, O Bharata, the son of Pandu inspired all creatures with fear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तामापतन्तीं सहसा दृष्ट्वा द्रोणो विशाम्पते ॥ ३३ ॥  
-प्रादुश्चक्रे ततो ब्राह्ममस्त्रमस्त्रविदां वरः।
+प्रादुश्चक्रे ततो ब्राह्ममस्त्रम् अस्त्र-विदां वरः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -895,7 +895,7 @@ Beholding that dart upraised by king Yudhishthira the just, all creatures, as if
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद्ध्वा तं च रणे द्रोणं पञ्चभिर्नतपर्वभिः ॥ ३६ ॥  
+विद्ध्वा तं च रणे द्रोणं पञ्चभिर् नत-पर्वभिः ॥ ३६ ॥  
 क्षुरप्रेण सुतीक्ष्णेन चिच्छेदास्य महद् धनुः।
 </details>
 
@@ -1010,7 +1010,7 @@ Beholding that mace impetuously coursing towards him, Yudhishthira, O chastiser 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणो भृशं क्रुद्धो धर्मराजस्य मारिष ॥ ४० ॥  
-चतुर्भिर्निशितैस्तीक्ष्णैर्हयान् जघ्ने शरोत्तमैः ।
+चतुर्भिर्निशितैस् तीक्ष्णैर् हयान् जघ्ने शरोत्तमैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1035,7 +1035,7 @@ Beholding that mace impetuously coursing towards him, Yudhishthira, O chastiser 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चिच्छेदैकेन भल्लेन धनुश्चेन्द्रध्वजोपमम् ॥ ४१ ॥  
+चिच्छेदैकेन भल्लेन धनुश्चेन्द्र-ध्वजोपमम् ॥ ४१ ॥  
 केतुमेकेन चिच्छेद पाण्डवं चार्दयत् त्रिभिः।
 </details>
 
@@ -1123,7 +1123,7 @@ And with another shaft he cut off the standard of Yudhishthira, and with three h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुञ्चंश्चेषुगणांस्तीक्ष्णाल्लँघुहस्तो दृढव्रतः ॥ ४४ ॥  
+मुञ्चंश्चेषुगणांस्तीक्ष्णाल्लँघु-हस्तो दृढव्रतः ॥ ४४ ॥  
 अभिदुद्राव राजानं सिंहो मृगमिवोल्बणः।
 </details>
 

@@ -116,7 +116,7 @@ And although that highly blessed dame had made great endeavours to obtain a son,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दत्तरक्षाप्रतिसराम्  
+दत्तरक्षा-प्रतिसराम्  
 अन्वालम्भन-शोभनाम् ।  
 ऊर्मीतरङ्गैर् जाह्नव्याः  
 समानीताम् उपह्वरम् ॥ ४ ॥
@@ -229,7 +229,7 @@ This child that hath come to us must be of celestial birth.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स सूतो भार्यया सार्धं विम्मयोत्फुल्ललोचनः।  
+स सूतो भार्यया सार्धं विम्मयोत्फुल्ल-लोचनः।  
 अङ्कमारोप्य तं बालं भार्यां वचनमब्रवीत् ॥ ८ ॥
 </details>
 
@@ -256,7 +256,7 @@ This child that hath come to us must be of celestial birth.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदमत्यद्‌भुतं भीरु यतो जातोऽस्मि भाविनि।  
-दृष्टवान् देवगर्भोऽयं मन्येऽस्माकमुपागतः ॥ ९ ॥
+दृष्टवान् देवगर्भोऽयं मन्ये ऽस्माकमुपागतः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -370,7 +370,7 @@ And duly reared by her, that child endued with great prowess began to grow up.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वसुवर्मधरं दृष्ट्‌वा तं बालं हेमकुण्डलम्।  
-नामास्य वसुषेणेति ततश्चक्रुर्द्विजातयः ॥ १३ ॥
+नामास्य वसुषेणेति ततश्-चक्रुर् द्वि-जातयः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -469,8 +469,8 @@ And Pritha learnt through spies that her own son clad in celestial mail was grow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रोपसदनं चक्रे द्रोणस्येष्वस्त्रकर्मणि ।  
-सख्यं दुर्योधनेनैवमगमत् स च वीर्यवान् ॥ १७ ॥
+तत्रोपसदनं चक्रे द्रोणस्येष्व् अस्त्र-कर्मणि ।  
+सख्यं दुर्योधनेनैवम् अगमत् स च वीर्यवान् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

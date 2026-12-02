@@ -308,7 +308,7 @@ And the lands lying between the hill where the sun rises and the hill where he s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽश्वमेधशतैरिष्ट्वा राजसूयशतेन च ॥ १२ ॥  
+सो ऽश्वमेध-शतैर् इष्ट्वा राजसूयशतेन च ॥ १२ ॥  
 अददद्‌ रोहितान् मत्स्यान् ब्राह्मणेभ्यो विशाम्पते।  
 हैरण्यान् यो जनोत्सेधानायतान् शतयोजनम् ॥ १३ ॥
 </details>
@@ -348,7 +348,7 @@ Having performed a hundred Horse-sacrifices and a hundred Rajasuya sacrifices al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बहुप्रकारान् सुस्वादून् भक्ष्यभोज्यान्नपर्वतान् ।  
+बहुप्रकारान् सुस्वादून् भक्ष्य–भोज्यान्न-पर्वतान् ।  
 अतिरिक्तं ब्राह्मणेभ्यो भुञ्जानो हीयते जनः ॥ १४ ॥
 </details>
 
@@ -373,7 +373,7 @@ Having performed a hundred Horse-sacrifices and a hundred Rajasuya sacrifices al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भक्ष्यान्नपाननिचयाः शुशुभुस्त्वन्नपर्वताः ।  
+भक्ष्यान्नपान-निचयाः शुशुभुस्त्वन्न-पर्वताः ।  
 घृतह्रदाः सूपकूपाः दधिफेना गुडोदकाः ॥ १५ ॥  
 रुरुधुः पर्वतान् नद्यो मधुक्षीरवहाः शुभाः।
 </details>
@@ -401,9 +401,9 @@ Having performed a hundred Horse-sacrifices and a hundred Rajasuya sacrifices al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवासुरा नरा यक्षा गन्धर्वोरगपक्षिणः ॥ १६ ॥  
-विप्रास्तत्रागताश्चासन् वेदवेदाङ्गपारगाः ।  
-ब्राह्मणा ऋषयश्चापि नासंस्तत्राविपश्चितः ॥ १७ ॥
+देवासुरा नरा यक्षा गन्धर्वोरग-पक्षिणः ॥ १६ ॥  
+विप्रास्त-त्रागताश् चासन् वेदवेदाङ्गपारगाः ।  
+ब्राह्मणा ऋषयश्चापि नासंस् तत्राविपश्चितः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -462,9 +462,9 @@ Filling all the points of the compass with his fame, he repaired to the regions 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गतः पुण्यकृतां लोकान् व्याप्य स्वयशसा दिशः।  
-स चेन्ममार सृञ्जय चतुर्भद्रतरस्त्वया ॥ १९ ॥  
+स चेन्ममार सृञ्जय चतुर्-भद्रतरस् त्वया ॥ १९ ॥  
 पुत्रात् पुण्यतरस्तुभ्यं मा पुत्रमनुतप्यथाः।  
-अयज्वानमदाक्षिण्यमभि श्वैत्येत्युदाहरत् ॥ २० ॥
+अयज्वानम् अदाक्षिण्यम् अभि श्वैत्येत्युदाहरत् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

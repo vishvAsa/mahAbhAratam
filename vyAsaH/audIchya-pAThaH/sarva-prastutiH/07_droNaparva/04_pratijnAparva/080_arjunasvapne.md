@@ -24,7 +24,7 @@ title_full = "080 अर्जुनका स्वप्नमें भगव
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुन्तीपुत्रस्तु तं मन्त्रं स्मरन्नेव धनंजयः।  
-प्रतिज्ञामात्मनो रक्षन् मुमोहाचिन्त्यविक्रमः ॥ १ ॥
+प्रतिज्ञामात्मनो रक्षन् मुमोहा-चिन्त्य-विक्रमः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -308,7 +308,7 @@ Thus addressed by Vasudeva, the unvanquished Vibhatsu of great learning then sai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्प्रतिज्ञाविघातार्थं धार्तराष्ट्रैः किलाच्युत ।  
+मत्-प्रतिज्ञा-विघातार्थं धार्तराष्ट्रैः किलाच्युत ।  
 पृष्ठतः सैन्धवः कार्यः सर्वैर्गुप्तो महारथैः ॥ १२ ॥
 </details>
 
@@ -535,7 +535,7 @@ Hearing these words of Krishna, Dhananjaya, having touched water, sat on the ear
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रणिहितो ब्राह्मे मुहूर्ते शुभलक्षणे।  
-आत्मानमर्जुनोऽपश्यद् गगने सहकेशवम् ॥ २३ ॥
+आत्मानम् अर्जुनो ऽपश्यद् गगने सहकेशवम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -655,8 +655,8 @@ And then he beheld, in the pleasure-gardens of Kuvera the beautiful lake decked 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सदा पुष्पफलैर्वृक्षैरुपेतां स्फटिकोपलाम् ।  
-सिंहव्याघ्रसमाकीर्णां नानामृगसमाकुलाम् ॥ २८ ॥
+सदा पुष्प-फलैर् वृक्षैर् उपेतां स्फटिकोपलाम् ।  
+सिंह-व्याघ्र-समाकीर्णां नानामृगसमाकुलाम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -702,7 +702,7 @@ And they were inhabited by lions and tigers and abounded with animals of diverse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हेमरूप्यमयैः शृङ्गैर्नानौषधिविदीपितान् ।  
+हेमरूप्यमयैः शृङ्गैर् नानौषधि-विदीपितान् ।  
 तथा मन्दारवृक्षैश्च पुष्पितैरुपशोभितान् ॥ ३० ॥
 </details>
 
@@ -733,7 +733,7 @@ And many Mandara trees with their pretty loads of flowers, adorned them.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्निग्धाञ्जनचयाकारं सम्प्राप्तः कालपर्वतम् ।  
+स्निग्धाञ्जन-चयाकारं सम्प्राप्तः कालपर्वतम् ।  
 ब्रह्मतुङ्गं नदीश्चान्यास्तथा जनपदानपि ॥ ३१ ॥
 </details>
 
@@ -765,7 +765,7 @@ And then Arjuna reached the mountains called Kala that looked like a mound of an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तुङ्गं शतशृङ्गं च शर्यातिवनमेव च।  
-पुण्यमश्वशिरःस्थानं स्थानमाथर्वणस्य च ॥ ३२ ॥  
+पुण्यम् अश्व-शिरः-स्थानं स्थानमाथर्वणस्य च ॥ ३२ ॥  
 वृषदंशं च शैलेन्द्रं महामन्दरमेव च।  
 अप्सरोभिः समाकीर्णं किन्नरैश्चोपशोभितम् ॥ ३३ ॥
 </details>
@@ -800,7 +800,7 @@ And then he reached the summit called Brahmatunga, and then many rivers, and the
 
 तस्मिन् शैले व्रजन् पार्थः सकृष्णः समवैक्षत।  
 शुभैः प्रस्रवणैर्जुष्टां हेमधातुविभूषिताम् ॥ ३४ ॥  
-चन्द्ररश्मिप्रकाशाङ्गीं पृथिवीं पुरमालिनीम् ।
+चन्द्र-रश्मि-प्रकाशाङ्गीं पृथिवीं पुरमालिनीम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -831,7 +831,7 @@ And roaming on that mountain, Partha, with Krishna, beheld a spot of earth adorn
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समुद्रांश्चाद्भुताकारानपश्यद् बहुलाकरान् ॥ ३५ ॥  
+समुद्रांश्चाद्भुताकारान् अपश्यद् बहुलाकरान् ॥ ३५ ॥  
 वियद् द्यां पृथिवीं चैव तथा विष्णुपदं व्रजन्।  
 विस्मितः सह कृष्णेन क्षिप्तो बाण इवाभ्यगात् ॥ ३६ ॥
 </details>
@@ -871,7 +871,7 @@ And thus going through the sky and firmament and the earth, he reached the spot 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ग्रहनक्षत्रसोमानां सूर्याग्न्योश्च समत्विषम् ।  
+ग्रहन-क्षत्र-सोमानां सूर्याग्न्योश्च समत्विषम् ।  
 अपश्यत तदा पार्थो ज्वलन्तमिव पर्वतम् ॥ ३७ ॥
 </details>
 
@@ -972,7 +972,7 @@ And he was seated with Parvati and many creatures of brilliant forms (around him
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गीतवादित्रसंनादैर्हास्यलास्यसमन्वितम् ।  
+गीत-वादित्र-संनादैर् हास्य-लास्य-समन्वितम् ।  
 वल्गितास्फोटितोत्क्रुष्टैः पुण्यैर्गन्धैश्च सेवितम् ॥ ४१ ॥
 </details>
 
@@ -1004,7 +1004,7 @@ And he was seated with Parvati and many creatures of brilliant forms (around him
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्तूयमानं स्तवैर्दिव्यैर्ऋषिभिर्ब्रह्मवादिभिः ।  
-गोप्तारं सर्वभूतानामिष्वासधरमच्युतम् ॥ ४२ ॥
+गोप्तारं सर्व-भूतानाम् इष्वासधरम् अच्युतम् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1053,7 +1053,7 @@ Beholding him, Vasudeva of righteous soul, with Partha, touched the earth with h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लोकादिं विश्वकर्माणमजमीशानमव्ययम् ।  
+लोकादिं विश्व-कर्माणमजम् ईशानम् अव्ययम् ।  
 मनसः परमं योनिं खं वायुं ज्योतिषां निधिम् ॥ ४४ ॥  
 स्रष्टारं वारिधाराणां भुवश्च प्रकृतिं पराम्।  
 देवदानवयक्षाणां मानवानां च साधनम् ॥ ४५ ॥  
@@ -1113,7 +1113,7 @@ And Krishna adored, with speech, mind, understanding, and acts, that God who is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यं प्रपद्यन्ति विद्वांसः सूक्ष्माध्यात्मपदैषिणः।  
+यं प्रपद्यन्ति विद्वांसः सूक्ष्माध्यात्म-पदैषिणः।  
 तमजं कारणात्मानं जग्मतुः शरणं भवम् ॥ ४८ ॥
 </details>
 
@@ -1185,7 +1185,7 @@ I will accomplish it and do what would benefit you. I will grant everything ye m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वागतं वो नरश्रेष्ठावुत्तिष्ठेतां गतक्लमौ।  
+स्वागतं वो नर-श्रेष्ठावुत्तिष्ठेतां गतक्लमौ।  
 किं च वामीप्सितं वीरौ मनसः क्षिप्रमुच्यताम् ॥ ५१ ॥
 </details>
 
@@ -1370,7 +1370,7 @@ Let salutation be to the wielder of Pinaka, to one worthy of the offer of libati
 शूलिने दिव्य-चक्षुषे ॥ ५८ ॥  
 हन्त्रे गोप्त्रे त्रिनेत्राय  
 व्याधाय वसुरेतसे।  
-अचिन्त्यायाम्बिकाभर्त्रे  
+अचिन्त्यायाम्बिका-भर्त्रे  
 सर्व-देव-स्तुताय च ॥ ५९ ॥  
 वृष-ध्वजाय मुण्डाय  
 जटिने ब्रह्म-चारिणे।  

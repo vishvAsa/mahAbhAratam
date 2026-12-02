@@ -109,7 +109,7 @@ If a person, O Yudhishthira, that is paid or unpaid, comes to thee for telling t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 मुनिः कालकवृक्षीयः कौसल्यं यदुवाच ह ॥ ५ ॥
 </details>
 
@@ -346,7 +346,7 @@ Having ascertained all the affairs in respect of that kingdom, and having learnt
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेन विप्रकृताः सर्वे राजयुक्ताः कुरूद्वह।  
-तमस्यभिप्रसुप्तस्य निशि काकमवेधयन् ॥ १५ ॥
+तमस्य् अभिप्रसुप्तस्य निशि काकमवेधयन् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -376,7 +376,7 @@ Thus accused and injured by the sage, all the officers of the king, O thou of Ku
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वायसं तु विनिर्भिन्नं दृष्ट्वा बाणेन पञ्जरे।  
-पूर्वाह्णे ब्राह्मणो वाक्यं क्षेमदर्शिनमब्रवीत् ॥ १६ ॥
+पूर्वाह्णे ब्राह्मणो वाक्यं क्षेम-दर्शिनम् अब्रवीत् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -425,7 +425,7 @@ Beholding his crow pierced with a shaft within the cage, the regenerate Rishi, r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मित्रार्थमभिसंतप्तो भक्त्या सर्वात्मनाऽऽगतः ।
+मित्रार्थम् अभिसंतप्तो भक्त्या सर्वात्मनाऽऽगतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -444,7 +444,7 @@ Beholding his crow pierced with a shaft within the cage, the regenerate Rishi, r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं तवार्थो ह्रियते यो ब्रूयादक्षमान्वितः ॥ १८ ॥  
-सम्बुबोधयिषुर्मित्रं सदश्वमिव सारथिः ।  
+सम्बुबोधयिषुर् मित्रं सदश्वमिव सारथिः ।  
 अतिमन्युप्रसक्तो हि प्रसह्य हितकारणात् ॥ १९ ॥  
 तथाविधस्य सुहृदा क्षन्तव्यं स्वं विजानता।  
 ऐश्वर्यमिच्छता नित्यं पुरुषेण बुभूषता ॥ २० ॥
@@ -551,7 +551,7 @@ _मुनि बोले—_ महाराज! आपके कर्मच�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रागेवोक्तस्तु दोषोऽयमाचार्यैर्नृपसेविनाम् ।  
+प्रागेवोक्तस्तु दोषो ऽयमाचार्यैर् नृपसेविनाम् ।  
 अगतीकगतिर्ह्येषा पापा राजोपसेविनाम् ॥ २४ ॥
 </details>
 
@@ -667,7 +667,7 @@ Indeed, a servant who desires to win prosperity should never display heedlessnes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आशीविषमिव क्रुद्धं प्रभुं प्राणधनेश्वरम्।  
-यत्नेनोपचरेन्नित्यं नाहमस्मीति मानवः ॥ २९ ॥
+यत्नेनोप-चरेन् नित्यं नाहमस्मीति मानवः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -696,8 +696,8 @@ Carefully learning how to behave himself, one should sit in the presence of the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुर्व्याहृताच्छङ्कमानो दुष्कृताद् दुरधिष्ठितात् ।  
-दुरासिताद् दुर्व्रजितादिङ्गितादङ्गचेष्टितात् ॥ ३० ॥
+दुर्व्याहृताच् छङ्कमानो दुष्कृताद् दुरधिष्ठितात् ।  
+दुरासिताद् दुर्व्रजितादिङ्गिताद् अङ्ग-चेष्टितात् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -774,7 +774,7 @@ He should always fear to indulge in evil speeches before the king, or to sit che
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ददात्यस्मद्विधोऽमात्यो बुद्धिसाहाय्यमापदि ।  
+ददात्य्-अस्मद्-विधो ऽमात्यो बुद्धिसाहाय्यमापदि ।  
 वायसस्त्वेष मे राजन् ननु कार्याभिसंहितः ॥ ३३ ॥
 </details>
 
@@ -831,7 +831,7 @@ If the king becomes gratified, he can shower prosperity like god. If he becomes 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये त्वादानपरा एव वसन्ति भवतो गृहे।  
-अभूतिकामा भूतानां तादृशैर्मेऽभिसंहितम् ॥ ३५ ॥
+अभूतिकामा भूतानां तादृशैर् मे ऽभिसंहितम् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -860,7 +860,7 @@ This crow of mine, O king, has been slain for doing thy business. I cannot, howe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो वा भवद्विनाशेन राज्यमिच्छत्यनन्तरम्।  
+यो वा भवद्विनाशेन राज्यम् इच्छत्य् अनन्तरम्।  
 आन्तरैरभिसंधाय राजन् सिद्ध्यति नान्यथा ॥ ३६ ॥
 </details>
 
@@ -885,7 +885,7 @@ This crow of mine, O king, has been slain for doing thy business. I cannot, howe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामहं भयाद् राजन् गमिष्याम्यन्यमाश्रमम्।  
+तेषामहं भयाद् राजन् गमिष्याम्य् अन्यम् आश्रमम्।  
 तैर्हि मे संधितो बाणः काके निपतितः प्रभो ॥ ३७ ॥
 </details>
 
@@ -978,7 +978,7 @@ I have seen this, O king, with eyes whose vision has been improved by penances.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्थाण्वश्मकण्टकवतीं सिंहव्याघ्रसमाकुलाम् ।  
+स्थाण्व्-अश्म-कण्टकवतीं सिंह-व्याघ्र-समाकुलाम् ।  
 दुरासदां दुष्प्रसहां गुहां हैमवतीमिव ॥ ४० ॥
 </details>
 
@@ -1401,7 +1401,7 @@ But conspiring against thee, they are destroying thy prosperity.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवतोऽर्थकृदित्येवं मयि दोषो हि तैः कृतः।  
+भवतोऽर्थकृदित्य्-एवं मयि दोषो हि तैः कृतः।  
 विद्यते कारणं नान्यदिति मे नात्र संशयः ॥ ५६ ॥
 </details>
 
@@ -1701,7 +1701,7 @@ Thy sire regarded me lovingly as his friend.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उभे दृष्ट्वा दुःखसुखे राज्यं प्राप्य यदृच्छया।  
-राज्येनामात्यसंस्थेन कथं राजन् प्रमाद्यसि ॥ ६७ ॥
+राज्येनामात्य-संस्थेन कथं राजन् प्रमाद्यसि ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1790,7 +1790,7 @@ After this, the king of Kosala took a minister from the Kshatriya order, and app
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हितं तद्‌वचनं श्रुत्वा कौसल्योऽप्यजयन्महीम्।  
+हितं तद्‌वचनं श्रुत्वा कौसल्योऽप्यजयन् महीम्।  
 तथा च कृतवान् राजा यथोक्तं तेन भारत ॥ ७० ॥
 </details>
 

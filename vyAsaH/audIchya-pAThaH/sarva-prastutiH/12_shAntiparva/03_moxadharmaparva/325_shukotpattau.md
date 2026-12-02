@@ -113,7 +113,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तं ब्राह्म्या श्रिया युक्तं ब्रह्मतुल्यपराक्रमम्।  
+स तं ब्राह्म्या श्रिया युक्तं ब्रह्म-तुल्य-पराक्रमम्।  
 मेने पुत्रं यदा व्यासो मोक्षधर्मविशारदम् ॥ ५ ॥  
 उवाच गच्छेति तदा जनकं मिथिलेश्वरम्।  
 स ते वक्ष्यति मोक्षार्थं निखिलं मिथिलेश्वरः ॥ ६ ॥
@@ -171,7 +171,7 @@ While thus engaged, the illustrious Rishi, O king, beheld the Apsara Ghritachi, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उक्तश्च मानुषेण त्वं पथा गच्छेत्यविस्मितः।  
-न प्रभावेण गन्तव्यमन्तरिक्षचरेण वै ॥ ८ ॥
+न प्रभावेण गन्तव्यम् अन्तरिक्ष-चरेण वै ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -240,7 +240,7 @@ Summoning all his patience, the ascetic endeavoured to suppress that desire; wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स धर्मकुशलो राजा मोक्षशास्त्रविशारदः।  
+स धर्मकुशलो राजा मोक्ष-शास्त्र-विशारदः।  
 याज्यो मम स यद् ब्रूयात्‌ तत्‌ कार्यमविशङ्कया ॥ ११ ॥
 </details>
 
@@ -304,7 +304,7 @@ Summoning all his patience, the ascetic endeavoured to suppress that desire; wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स देशान्‌ विविधान् पश्यंश्चीनहूणनिषेवितान्।  
+स देशान्‌ विविधान् पश्यंश्चीन–हूण-निषेवितान्।  
 आर्यावर्तमिमं देशमाजगाम महामुनिः ॥ १५ ॥
 </details>
 
@@ -381,7 +381,7 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उद्यानानि च रम्याणि तथैवायतनानि च।  
-पुण्यानि चैव रत्नानि सोऽत्यक्रामदथाध्वगः ॥ १८ ॥
+पुण्यानि चैव रत्नानि सो ऽत्यक्रामदथाध्वगः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -452,7 +452,7 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्फीतांश्च शालियवसैर्हंससारससेवितान् ।  
+स्फीतांश्च शालियवसैर् हंस-सारस-सेवितान् ।  
 पद्मिनीभिश्च शतशः श्रीमतीभिरलङ्कृतान् ॥ २१ ॥
 </details>
 
@@ -492,7 +492,7 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हस्त्यश्वरथसंकीर्णं नरनारीसमाकुलम् ।  
+हस्त्य्-अश्वरथ-संकीर्णं नरनारीसमाकुलम् ।  
 पश्यन्नपश्यन्निव तत् समतिक्रामदच्युतः ॥ २३ ॥
 </details>
 
@@ -533,7 +533,7 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्या द्वारं समासाद्य निःशङ्कः प्रविवेश ह।  
-तत्रापि द्वारपालास्तमुग्रवाचा न्यषेधयन् ॥ २५ ॥
+तत्रापि द्वार-पालास्तमुग्रवाचा न्यषेधयन् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -559,7 +559,7 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव च शुकस्तत्र निर्मन्युः समतिष्ठत।  
-न चातपाध्वसंतप्तः क्षुत्पिपासाश्रमान्वितः ॥ २६ ॥
+न चातपाध्वसंतप्तः क्षुत्-पिपासा-श्रमान्वितः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -641,7 +641,7 @@ As in a sacrifice a blazing fire shed its effulgence all around when libations o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रासीनः शुकस्तात मोक्षमेवान्वचिन्तयत् ॥ २९ ॥  
+तत्रासीनः शुकस्तात मोक्षम् एवान्व-चिन्तयत् ॥ २९ ॥  
 छायायामातपे चैव समदर्शी महाद्युतिः।
 </details>
 
@@ -698,7 +698,7 @@ O king, coming to the breast of Meru, in her own embodied form, bathed Suka (aft
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रान्तःपुरसम्बद्धं महच्चैत्ररथोपमम् ॥ ३१ ॥  
+तत्रान्तः-पुर-सम्बद्धं महच्चैत्ररथोपमम् ॥ ३१ ॥  
 सुविभक्तजलाक्रीडं रम्यं पुष्पितपादपम् ।  
 शुकं प्रावेशयन्मन्त्री प्रमदावनमुत्तमम् ॥ ३२ ॥
 </details>
@@ -735,7 +735,7 @@ There fell from the welkin, O son of Kuru, an ascetic's stick and a dark deer-sk
 
 स तस्यासनमादिश्य निश्चक्राम ततः पुनः।  
 तं चारुवेषाः सुश्रोण्यस्तरुण्यः प्रियदर्शनाः ॥ ३३ ॥  
-सूक्ष्मरक्ताम्बरधरास्तप्तकाञ्चनभूषणाः ।  
+सूक्ष्मरक्ताम्बर-धरास् तप्त-काञ्चन-भूषणाः ।  
 संलापोल्लापकुशला नृत्यगीतविशारदाः ॥ ३४ ॥  
 स्मितपूर्वाभिभाषिण्यो रूपेणाप्सरसां समाः ।  
 कामोपचारकुशला भावज्ञाः सर्वकोविदाः ॥ ३५ ॥  
@@ -779,7 +779,7 @@ The Gandharvas sang repeatedly and the diverse tribes of Apsaras danced; and cel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाद्यादीनि प्रतिग्राह्य पूजया परयार्चयन् ॥ ३६ ॥  
-कालोपपन्नेन तदा स्वाद्वन्नेनाभ्यतर्पयन् ।
+कालोपपन्नेन तदा स्वाद्व्-अन्नेनाभ्यतर्पयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -893,7 +893,7 @@ The entire universe, mobile, and immobile, became, filled with joy.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मै शय्यासनं दिव्यं देवर्हं रत्नभूषितम् ॥ ४० ॥  
-स्पर्ध्यास्तरणसंकीर्णं ददुस्ताः परमस्त्रियः ।
+स्पर्ध्यास्तरण-संकीर्णं ददुस्ताः परमस्त्रियः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

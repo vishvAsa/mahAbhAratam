@@ -210,7 +210,7 @@ Or, perhaps, she hath conceived this magnificent scheme for my sake.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति निश्चित्य मनसा बाहुको दीनमानसः।  
-कृताञ्जलिरुवाचेदमृतुपर्णं जनाधिपम् ॥ ९ ॥  
+कृताञ्जलिर् उवाचेदम् ऋतुपर्णं जनाधिपम् ॥ ९ ॥  
 प्रतिजानामि ते वाक्यं गमिष्यामि नराधिप।  
 एकाह्ना पुरुषव्याघ्र विदर्भनगरीं नृप ॥ १० ॥
 </details>
@@ -293,7 +293,7 @@ And repeatedly urged by Rituparna to make haste, Vahuka after much scrutiny and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेजोबलसमायुक्तान् कुलशीलसमन्वितान् ।  
-वर्जिताल्ँलक्षणैर्हीनैः पृथुप्रोथान् महाहनून् ॥ १३ ॥
+वर्जिताल्ँलक्षणैर् हीनैः पृथुप्रोथान् महाहनून् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -536,7 +536,7 @@ And after the steeds had been yoked, the king without loss of time mounted upon 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो नरवरः श्रीमान् नलो राजा विशाम्पते।  
-सान्त्वयामास तानश्वांस्तेजोबलसमन्वितान् ॥ २१ ॥
+सान्त्वयामास तानश्वांस्तेजो-बल-समन्वितान् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -615,7 +615,7 @@ And beholding those steeds gifted with the speed of the wind thus drawing the ca
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथघोषं तु तं श्रुत्वा हयसंग्रहणं च तत्।  
-वार्ष्णेयश्चिन्तयामास बाहुकस्य हयज्ञताम् ॥ २५ ॥  
+वार्ष्णेयश्चिन्तयाम् आस बाहुकस्य हयज्ञताम् ॥ २५ ॥  
 किं नु स्यान्मातलिरयं देवराजस्य सारथिः।  
 तथा तल्लक्षणं वीरे बाहुके दृश्यते महत् ॥ २६ ॥
 </details>
@@ -724,7 +724,7 @@ Or, it may be that this Vahuka knoweth the science that Nala knoweth, for I perc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि चेदं वयस्तुल्यं बाहुकस्य नलस्य च।  
-नायं नलो महावीर्यस्तद्विद्यश्च भविष्यति ॥ ३० ॥
+नायं नलो महा-वीर्यस् तद् विद्यश् च भविष्यति ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

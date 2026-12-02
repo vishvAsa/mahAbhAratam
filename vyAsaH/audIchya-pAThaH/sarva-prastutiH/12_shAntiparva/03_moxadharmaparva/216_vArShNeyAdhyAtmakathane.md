@@ -49,7 +49,7 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वप्ने हि रजसा देही तमसा चाभिभूयते।  
-देहान्तरमिवापन्नश्चरत्युपगतस्पृहः ॥ २ ॥
+देहान्तरमिवापन्नश्चरत्य्-उपगत-स्पृहः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -73,7 +73,7 @@ In dreams, the embodied soul, affected by the attributes of Passion and Darkness
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञानाभ्यासाज्जागरणं जिज्ञासार्थमनन्तरम् ।  
+ज्ञानाभ्यासाज् जागरणं जिज्ञासार्थम् अनन्तरम् ।  
 विज्ञानाभिनिवेशात्तु स जागर्त्यनिशं सदा ॥ ३ ॥
 </details>
 
@@ -94,7 +94,7 @@ In dreams, the embodied soul, affected by the attributes of Passion and Darkness
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्राह को न्वयं भावः स्वप्ने विषयवानिव।  
-प्रलीनैरिन्द्रियैर्देही वर्तते देहवानिव ॥ ४ ॥
+प्रलीनैर् इन्द्रियैर् देही वर्तते देहवानिव ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -145,7 +145,7 @@ In consequence of application for the acquisition of knowledge and of continued 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियाणां श्रमात् स्वप्नमाहुः सर्वगतं बुधाः।  
-मनसस्त्वप्रलीनत्वात् तत् तदाहुर्निदर्शनम् ॥ ६ ॥
+मनसस्त्व-प्रलीनत्वात् तत् तदाहुर्निदर्शनम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -170,7 +170,7 @@ This is said by all to be their noted cause.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कार्ये व्यासक्तमनसः संकल्पो जाग्रतो ह्यपि।  
-यद्वन्मनोरथैश्वर्यं स्वप्ने तद्वन्मनोगतम् ॥ ७ ॥
+यद्वन् मनोरथैश्वर्यं स्वप्ने तद्वन्मनोगतम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -189,7 +189,7 @@ This is said by all to be their noted cause.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संस्काराणामसंख्यानां कामात्मा तदवाप्नुयात् ।  
+संस्काराणाम् असंख्यानां कामात्मा तदवाप्नुयात् ।  
 मनस्यन्तर्हितं सर्वं स वेदोत्तमपूरुषः ॥ ८ ॥
 </details>
 
@@ -252,7 +252,7 @@ A person with desire and attachment obtains those imaginings (in dreams) based u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तमुपसर्पन्ति गुणा राजसतामसाः ।  
-सात्त्विका वा यथायोगमानन्तर्यफलोदयम् ॥ १० ॥
+सात्त्विका वा यथा-योगम् आनन्तर्य-फलोदयम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -272,7 +272,7 @@ A person with desire and attachment obtains those imaginings (in dreams) based u
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पश्यन्त्यसम्बुद्ध्या वातपित्तकफोत्तरान् ।  
-रजस्तमोगतैर्भावैस्तदप्याहुर्दुरत्ययम् ॥ ११ ॥
+रजस्-तमो-गतैर् भावैस् तदप्याहुर्दुर्-अत्ययम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -296,7 +296,7 @@ Those images having wind, bile, and phlegm for their chief causes, which men app
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रसन्नैरिन्द्रियैर्यद् यत् संकल्पयति मानसम्।  
+प्रसन्नैर् इन्द्रियैर् यद् यत् संकल्पयति मानसम्।  
 तत् तत् स्वप्नेऽप्युपगते मनो हृष्यन्निरीक्षते ॥ १२ ॥
 </details>
 
@@ -350,8 +350,8 @@ This is due to the nature of the Soul. The Soul should be comprehended. All the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनस्यन्तर्हितं द्वारं देहमास्थाय मानुषम्।  
-यद् यत् सदसदव्यक्तं स्वपित्यस्मिन्निदर्शनम्।  
-सर्वभूतात्मभूतस्थं तमध्यात्मगुणं विदुः ॥ १४ ॥
+यद् यत् सदसदव्यक्तं स्वपित्य् अस्मिन् निदर्शनम्।  
+सर्व-भूतात्म-भूतस्थं तमध्यात्मगुणं विदुः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -397,7 +397,7 @@ Thus dwelling in pure Consciousness which is the soul of all things; it is regar
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं हि तपसा युक्तमर्कवत् तमसः परम्।  
-त्रैलोक्यप्रकृतिर्देही तमसोऽन्ते महेश्वरः ॥ १६ ॥
+त्रैलोक्य-प्रकृतिर् देही तमसोऽन्ते महेश्वरः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -427,8 +427,8 @@ That yogin who in consequence of desire covets any of the divine attributes (of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपो ह्यधिष्ठितं देवैस्तपोघ्नमसुरैस्तमः ।  
-एतद् देवासुरैर्गुप्तं तदाहुर्ज्ञानलक्षणम् ॥ १७ ॥
+तपो ह्यधिष्ठितं देवैस् तपो-घ्नम् असुरैस् तमः ।  
+एतद् देवासुरैर्गुप्तं तद् आहुर् ज्ञान-लक्षणम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -504,7 +504,7 @@ Brahma transcends all those attributes. It is pure Knowledge. It is Deathlessnes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हेतुमच्छक्यमाख्यातुमेतावज्ज्ञानचक्षुषा ।  
+हेतुमच्छक्यमाख्यातुमेतावज् ज्ञान-चक्षुषा ।  
 प्रत्याहारेण वा शक्यमक्षरं ब्रह्म वेदितुम् ॥ २० ॥
 </details>
 

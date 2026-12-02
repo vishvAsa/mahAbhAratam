@@ -25,7 +25,7 @@ title_full = "236 पाण्डवोंका समाचार सुनक
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं वने वर्तमाना नराग्र्याः  
-शीतोष्णवातातपकर्शिताङ्गाः ।  
+शीतोष्ण-वातातप-कर्शिताङ्गाः ।  
 सरस्तदासाद्य वनं च पुण्यं  
 ततः परं किमकुर्वन्त पार्थाः ॥ १ ॥
 </details>
@@ -166,7 +166,7 @@ Vaisampayana said, "After the sons of Pandu had arrived at that lake, they chose
 अथोपविष्टः प्रतिसत्कृतश्च  
 वृद्धेन राज्ञा कुरुसत्तमेन ।  
 प्रचोदितः संकथयाम्बभूव  
-धर्मानिलेन्द्रप्रभवान् यमौ च ॥ ५ ॥
+धर्मानिलेन्द्र-प्रभवान् यमौ च ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -221,7 +221,7 @@ And one day there came unto the Kaurava princes a certain Brahmana who was well 
 वने तथा पार्थिवपुत्रपौत्रान्  
 श्रुत्वा तथा दुःखनदीं प्रपन्नान् ॥ ७ ॥  
 प्रोवाच दैन्याभिहतान्तरात्मा  
-निःश्वासवातोपहतस्तदानीम् ।  
+निःश्वास-वातोपहतस् तदानीम् ।  
 वाचं कथंचित् स्थिरतामुपेत्य  
 तत् सर्वमात्मप्रभवं विचिन्त्य ॥ ८ ॥
 </details>
@@ -326,7 +326,7 @@ Alas, wakened formerly by Sutas and Magadhas and other singers with his praises,
 
 कथं नु वातातपकर्शिताङ्गो  
 वृकोदरः कोपपरिप्लुताङ्गः ।  
-शेते पृथिव्यामतथोचिताङ्गः  
+शेते पृथिव्याम् अतथोचिताङ्गः  
 कृष्णासमक्षं वसुधातलस्थः ॥ ११ ॥
 </details>
 
@@ -541,7 +541,7 @@ The cruel words that Dussasana spoke after Yudhishthira had been deceitfully def
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न पापकं ध्यास्यति धर्मपुत्रो  
-धनंजयश्चाप्यनुवर्त्स्यते तम् ।  
+धनं-जयश्चाप्यनुवर्त्स्यते तम् ।  
 अरण्यवासेन विवर्धते तु  
 भीमस्य कोपोऽग्निरिवानिलेन ॥ १८ ॥
 </details>
@@ -571,7 +571,7 @@ The son of Dharma never acteth sinfully; Dhananjaya also always obeyeth him; but
 
 स तेन कोपेन विदह्यमानः  
 करं करेणाभिनिपीड्य वीरः ।  
-विनिःश्वसत्युष्णमतीव घोरं  
+विनिःश्वस्-अत्युष्णम् अतीव घोरं  
 दहन्निवेमान् मम पुत्रपौत्रान् ॥ १९ ॥
 </details>
 
@@ -599,9 +599,9 @@ That hero, burning with rage such as that, squeezeth his hands and breatheth hot
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गाण्डीवधन्वा च वृकोदरश्च  
-संरम्भिणावन्तककालकल्पौ ।  
+संरम्भिणावन्तक-काल-कल्पौ ।  
 न शेषयेतां युधि शत्रुसेनां  
-शरान् किरन्तावशनिप्रकाशान् ॥ २० ॥
+शरान् किर्-अन्तावशनिप्रकाशान् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -701,7 +701,7 @@ A man having acted rightly or wrongly, expecteth the fruit of those acts. The fr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षेत्रे सुकृष्टे ह्युपिते च बीजे  
-देवे च वर्षत्यृतुकालयुक्तम् ।  
+देवे च वर्षत्यृतुकाल-युक्तम् ।  
 न स्यात् फलं तस्य कुतः प्रसिद्धि-  
 रन्यत्र दैवादिति चिन्तयामि ॥ २३ ॥
 </details>
@@ -743,7 +743,7 @@ If the soil is properly tilled, and the seed sown therein, and if the god (of ra
 कृतं मताक्षेण यथा न साधु  
 साधुप्रवृत्तेन च पाण्डवेन ।  
 मया च दुष्पुत्रवशानुगेन  
-तथा कुरूणामयमन्तकालः ॥ २४ ॥
+तथा कुरूणाम् अयम् अन्त-कालः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -780,7 +780,7 @@ This is what we often hear. Indeed, how could this saying be true unless, as I t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्रुवं प्रवास्यत्यसमीरितोऽपि  
+ध्रुवं प्रवास्यत्य-समीरितो ऽपि  
 ध्रुवं प्रजास्यत्युत गर्भिणी या।  
 ध्रुवं दिनादौ रजनीप्रणाश-  
 स्तथा क्षपादौ च दिनप्रणाशः ॥ २५ ॥
@@ -1005,7 +1005,7 @@ Behold what the energy of Arjuna is, who went into the abode of Indra from the w
 निशम्य तद् वचनं पार्थिवस्य  
 दुर्योधनं रहिते सौबलोऽथ ।  
 अबोधयत् कर्णमुपेत्य सर्वं  
-स चाप्यहृष्टोऽभवदल्पचेताः ॥ ३१ ॥
+स चाप्यहृष्टो ऽभवदल्पचेताः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

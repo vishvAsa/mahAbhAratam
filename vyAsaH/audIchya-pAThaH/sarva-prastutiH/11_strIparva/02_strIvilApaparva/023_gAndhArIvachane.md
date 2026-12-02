@@ -109,7 +109,7 @@ When he accepted the drivership of Karna’s car in battle, he sought to damp th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहो धिक्पश्य शल्यस्य पूर्णचन्द्रसुदर्शनम्।  
+अहो धिक्पश्य शल्यस्य पूर्ण-चन्द्र–सुदर्शनम्।  
 मुखं पद्मपलाशाक्षं काकैरादष्टमव्रणम् ॥ ४ ॥
 </details>
 
@@ -303,7 +303,7 @@ There, king Bhagadatta of great prowess, the ruler of a mountainous kingdom, the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य रुक्ममयी माला शिरस्येषा विराजते।  
-श्वापदैर्भक्ष्यमाणस्य शोभयन्तीव मूर्धजान् ॥ ११ ॥
+श्वापदैर् भक्ष्यमाणस्य शोभयन्तीव मूर्धजान् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -328,7 +328,7 @@ Though the body is being eaten away by beasts of prey, that garland still adorns
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतेन किल पार्थस्य युद्धमासीत् सुदारुणम्।  
-रोमहर्षणमत्युग्रं शक्रस्य त्वहिना यथा ॥ १२ ॥
+रोम-हर्षणम् अत्युग्रं शक्रस्य त्वहिना यथा ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -456,7 +456,7 @@ Behold the son of Shantanu, O Krishna, that warrior of solar effulgence, stretch
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष तप्त्वा रणे शत्रून् शस्त्रतापेन वीर्यवान्।  
-नरसूर्योऽस्तमभ्येति सूर्योऽस्तमिव केशव ॥ १६ ॥
+नर-सूर्यो ऽस्तमभ्येति सूर्योऽस्तमिव केशव ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -480,7 +480,7 @@ Having scorched his foes with the fire of his weapons in battle, that valiant wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरतल्पगतं भीष्ममूर्ध्वरेतसमच्युतम् ।  
+शरतल्पगतं भीष्मम् ऊर्ध्वरेत-समच्युतम् ।  
 शयानं वीरशयने पश्य शूरनिषेविते ॥ १७ ॥
 </details>
 
@@ -505,7 +505,7 @@ Behold that hero, O Krishna, who in knowledge of duty was equal to Devapi himsel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णिनालीकनाराचैरास्तीर्य शयनोत्तमम् ।  
+कर्णि-नालीक-नाराचैर् आस्तीर्य शयनोत्तमम् ।  
 आविश्य शेते भगवान् स्कन्दः शरवणं यथा ॥ १८ ॥
 </details>
 
@@ -771,7 +771,7 @@ Endued with mighty energy, Drona, O Madhava, was as conversant with the four kin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य प्रसादाद् वीभत्सुः पाण्डवः कर्म दुष्करम्।  
-चकार स हतः शेते नैनमस्त्राण्यपालयन् ॥ २८ ॥
+चकार स हतः शेते नैनम् अस्त्राण्य् अपालयन् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -859,7 +859,7 @@ The handle of the bow is yet in his grasp.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धनुर्मुष्टिरशीर्णश्च हस्तावापश्च माधव ।  
+धनुर्-मुष्टिर् अशीर्णश् च हस्तावापश्च माधव ।  
 द्रोणस्य निहतस्याजौ दृश्यते जीवतो यथा ॥ ३१ ॥
 </details>
 
@@ -969,7 +969,7 @@ Alas, she attendeth in sorrow upon her lifeless lord, that foremost of all wield
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बाणैर्भिन्नतनुत्राणं धृष्टद्युम्नेन केशव ।  
+बाणैर् भिन्नतनुत्राणं धृष्टद्युम्नेन केशव ।  
 उपास्ते वै मृधे द्रोणं जटिला ब्रह्मचारिणी ॥ ३६ ॥
 </details>
 
@@ -1036,9 +1036,9 @@ Many brahmacaris, with matted locks on their head, are attending upon the body o
 
 कुर्वन्ति च चितामेते जटिला ब्रह्मचारिणः।  
 धनुर्भिः शक्तिभिश्चैव रथनीडैश्च माधव ॥ ३९ ॥  
-शरैश्च विविधैरन्यैर्धक्ष्यते भूरितेजसम् ।  
+शरैश्च विविधैर् अन्यैर् धक्ष्यते भूरितेजसम् ।  
 इति द्रोणं समाधाय शंसन्ति च रुदन्ति च ॥ ४० ॥  
-सामभिस्त्रिभिरन्तस्थैरनुशंसन्ति चापरे ।
+सामभिस्त्रिभिर् अन्तस्थैरनुशंसन्ति चापरे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

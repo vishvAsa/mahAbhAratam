@@ -363,7 +363,7 @@ And all the citizens of Magadha became dumb with terror and many women were even
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शुष्कमांसास्थिमेदस्त्वग्‌भिन्नमस्तिष्कपिण्डकः ॥  
+शुष्क-मांसास्थिमेदस् त्वग्‌भिन्नमस्तिष्क-पिण्डकः ॥  
 शवभूतस्तदा राजन् पिण्डीकृत इवाबभौ।)
 </details>
 
@@ -384,7 +384,7 @@ And all the citizens of Magadha became dumb with terror and many women were even
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य निष्पिष्यमाणस्य पाण्डवस्य च गर्जतः।  
-अभवत् तुमुलो नादः सर्वप्राणिभयंकरः ॥ ८ ॥  
+अभवत् तुमुलो नादः सर्व-प्राणिभयंकरः ॥ ८ ॥  
 वित्रेसुर्मागधाः सर्वे स्त्रीणां गर्भाश्च सुस्रुवुः।  
 भीमसेनस्य नादेन जरासंधस्य चैव ह ॥ ९ ॥
 </details>
@@ -433,7 +433,7 @@ And hearing those roars, the people of Magadha thought that either the Himavat w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो राज्ञः कुलद्वारि प्रसुप्तमिव तं नृपम्।  
-रात्रौ गतासुमुत्सृज्य निश्चक्रमुररिंदमाः ॥ ११ ॥
+रात्रौ गतासुमुत्सृज्य निश्चक्र-मुररिंदमाः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -746,7 +746,7 @@ O Bharata, that car, whereunto were yoked celestial horses and which possessed t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असङ्गो देवविहितस्तस्मिन् रथवरे ध्वजः।  
-योजनाद् ददृशे श्रीमानिन्द्रायुधसमप्रभः ॥ २२ ॥
+योजनाद् ददृशे श्रीमानिन्द्रायुध-सम-प्रभः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -777,7 +777,7 @@ And upon that best of cars was a flag-staff without being visibly attached there
 
 चिन्तयामास कृष्णोऽथ गरुत्मन्तं स चाभ्ययात्।  
 क्षणे तस्मिन् स तेनासीच्चैत्यवृक्ष इवोत्थितः ॥ २३ ॥  
-व्यादितास्यैर्महानादैः सह भूतैर्ध्वजालयैः ।  
+व्यादितास्यैर् महान् आदैः सह भूतैर्ध्वजालयैः ।  
 तस्मिन् रथवरे तस्थौ गरुत्मान् पन्नगाशनः ॥ २४ ॥
 </details>
 
@@ -856,7 +856,7 @@ And thereupon that best of cars became still more dazzling with its splendour an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमास्थाय रथं दिव्यं पर्जन्यसमनिःस्वनम्।  
+तमास्थाय रथं दिव्यं पर्जन्य-समनिःस्वनम्।  
 निर्ययौ पुरुषव्याघ्रः पाण्डवाभ्यां सहाच्युतः ॥ २७ ॥
 </details>
 
@@ -906,7 +906,7 @@ The car upon which Krishna rode had been obtained by king Vasu from Vasava, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स निर्याय महाबाहुः पुण्डरीकेक्षणस्ततः।  
+स निर्याय महाबाहुः पुण्डरीकेक्षणस् ततः।  
 गिरिव्रजाद् बहिस्तस्थौ समदेशे महायशाः ॥ २९ ॥
 </details>
 
@@ -1109,7 +1109,7 @@ Thus addressed by the monarchs, the high-souled Hrishikesa gave them every assur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य धर्मप्रवृत्तस्य पार्थिवत्वं चिकीर्षतः।  
-सर्वैर्भवद्भिर्विज्ञाय साहाय्यं क्रियतामिति ॥ ३७ ॥
+सर्वैर्भवद्भिर् विज्ञाय साहाय्यं क्रियतामिति ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1476,7 +1476,7 @@ And the strong-armed and illustrious son of Jarasandha, thus installed on the th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विवेश राजा द्युतिमान् बार्हद्रथपुरं नृप।  
-अभिषिक्तो महाबाहुर्जारासंधिर्महात्मभिः ॥ ४४ ॥
+अभिषिक्तो महा-बाहुर्जारासंधिर् महात्मभिः ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1520,7 +1520,7 @@ And that bull amongst men, Krishna, accompanied by the sons of Pritha and graced
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रप्रस्थमुपागम्य पाण्डवाभ्यां सहाच्युतः ।  
+इन्द्र-प्रस्थम् उपागम्य पाण्डवाभ्यां सहाच्युतः ।  
 समेत्य धर्मराजानं प्रीयमाणोऽभ्यभाषत ॥ ४६ ॥
 </details>
 
@@ -1787,7 +1787,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिराभ्यनुज्ञातास्ते नृपा हृष्टमानसाः ।  
+युधिष्ठिराभ्यनुज्ञातास् ते नृपा हृष्टमानसाः ।  
 जग्मुः स्वदेशांस्त्वरिता यानैरुच्चावचैस्ततः ॥ ५२ ॥
 </details>
 
@@ -1812,7 +1812,7 @@ Commanded by Yudhishthira those kings with joyful hearts, set out for their resp
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं पुरुषशार्दूलो महाबुद्धिर्जनार्दनः ।  
+एवं पुरुषशार्दूलो महा-बुद्धिर् जनार्दनः ।  
 पाण्डवैर्घातयामास जरासंधमरिं तदा ॥ ५३ ॥
 </details>
 
@@ -1837,7 +1837,7 @@ Janardana of great intelligence, caused his foe Jarasandha to be slain through t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-घातयित्वा जरासंधं बुद्धिपूर्वमरिंदमः ।  
+घातयित्वा जरासंधं बुद्धि-पूर्वम् अरिंदमः ।  
 धर्मराजमनुज्ञाप्य पृथां कृष्णां च भारत ॥ ५४ ॥  
 सुभद्रां भीमसेनं च फाल्गुनं यमजौ तथा।  
 धौम्यमामन्त्रयित्वा च प्रययौ स्वां पुरीं प्रति ॥ ५५ ॥  
@@ -1871,7 +1871,7 @@ And, O Bharata, that chastiser of all foes having thus caused Jarasandha to be s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो युधिष्ठिरमुखाः पाण्डवा भरतर्षभ।  
-प्रदक्षिणमकुर्वन्त कृष्णमक्लिष्टकारिणम् ॥ ५७ ॥
+प्रदक्षिणम् अकुर्वन्त कृष्णम् अक्लिष्टकारिणम् ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1924,7 +1924,7 @@ And, O bull of the Bharata race, just as Krishna was on the point of setting out
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मिन्‌ काले तु यद् युक्तं धर्मकामार्थसंहितम्।  
+तस्मिन्‌ काले तु यद् युक्तं धर्म-कामार्थ-संहितम्।  
 तद् राजा धर्मतश्चक्रे प्रजापालनकीर्तनम् ॥ ६० ॥
 </details>
 

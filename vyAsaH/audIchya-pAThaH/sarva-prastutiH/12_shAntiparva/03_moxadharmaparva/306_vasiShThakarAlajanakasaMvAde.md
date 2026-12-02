@@ -23,7 +23,7 @@ title_full = "306 योग और सांख्यके स्वरूप�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानात्वैकत्वमित्युक्तं त्वयैतदृषिसत्तम ।  
+नानात्वैकत्वमित्य् उक्तं त्वयैतदृषिसत्तम ।  
 पश्याम्येतद्धि संदिग्धमेतयोर्वै निदर्शनम् ॥ १ ॥
 </details>
 
@@ -76,7 +76,7 @@ _जनकने पूछा—_ मुनिश्रेष्ठ! आपन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अक्षरक्षरयोरुक्तं त्वया यदपि कारणम्।  
-तदप्यस्थिरबुद्धित्वात् प्रणष्टमिव मेऽनघ ॥ ३ ॥
+तद् अप्य् अस्थिर-बुद्धित्वात् प्रणष्टमिव मेऽनघ ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -100,7 +100,7 @@ Without a male, a female can never conceive.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदेतच्छ्रोतुमिच्छामि नानात्वैकत्वदर्शनम् ।  
+तदेतच्छ्रोतुमिच्छामि नानात्वैकत्व-दर्शनम् ।  
 बुद्धं चाप्रतिबुद्धं च बुध्यमानं च तत्त्वतः ॥ ४ ॥
 </details>
 
@@ -227,7 +227,7 @@ In consequence of their union with each other, and each depending upon the attri
 
 इन्द्रियाणीन्द्रियार्थेभ्यो निवर्त्य मनसा शुचिः।  
 दशद्वादशभिर्वापि चतुर्विंशात् परं ततः ॥ १० ॥  
-संचोदनाभिर्मतिमानात्मानं चोदयेदथ ।  
+संचोदनाभिर् मतिमानात्मानं चोदयेदथ ।  
 तिष्ठन्तमजरं तं तु यत् तदुक्तं मनीषिभिः ॥ ११ ॥
 </details>
 
@@ -277,7 +277,7 @@ In consequence of their union with each other, and each depending upon the attri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विमुक्तः सर्वसङ्गेभ्यो लघ्वाहारो जितेन्द्रियः।  
-पूर्वरात्रेऽपररात्रे धारयीत मनोऽऽत्मनि ॥ १३ ॥
+पूर्व-रात्रे ऽपररात्रे धारयीत मनोऽऽत्मनि ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -296,7 +296,7 @@ In consequence of their union with each other, and each depending upon the attri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्थिरीकृत्येन्द्रियग्रामं मनसा मिथिलेश्वर ।  
+स्थिरीकृत्येन्द्रिय-ग्रामं मनसा मिथिलेश्वर ।  
 मनो बुद्ध्या स्थिरं कृत्वा पाषाण इव निश्चलः ॥ १४ ॥  
 स्थाणुवच्चाप्यकम्पः स्याद्‌ गिरिवच्चापि निश्चलः।  
 बुद्ध्या विधिविधानज्ञास्तदा युक्तं प्रचक्षते ॥ १५ ॥
@@ -371,7 +371,7 @@ Thou art not, O monarch, truly conversant with the real meaning of those texts. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्वाते हि यथा दीप्यन् दीपस्तद्वत् प्रकाशते।  
-निर्लिङ्गोऽविचलश्चोर्ध्वं न तिर्यग् गतिमाप्नुयात् ॥ १८ ॥
+निर्लिङ्गो ऽविचलश् चोर्ध्वं न तिर्यग् गतिमाप्नुयात् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -391,7 +391,7 @@ Thou art not, O monarch, truly conversant with the real meaning of those texts. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदा तमनुपश्येत यस्मिन् दृष्टे न कथ्यते।  
-हृदयस्थोऽन्तरात्मेति ज्ञेयो ज्ञस्तात मद्विधैः ॥ १९ ॥
+हृदयस्थो ऽन्तरात्मेति ज्ञेयो ज्ञस्तात मद्विधैः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -487,8 +487,8 @@ An ignorant person, going to expound the true meaning of treatises, incurs ridic
 
 बुद्धिद्रव्येण दृश्येत मनोदीपेन लोककृत्।  
 महतस्तमसस्तात पारे तिष्ठन्नतामसः ॥ २३ ॥  
-स तमोनुद इत्युक्तः सर्वज्ञैर्वेदपारगैः।  
-विमलो वितमस्कश्च निर्लिङ्गोऽलिङ्गसंज्ञितः ॥ २४ ॥  
+स तमोनुद इत्युक्तः सर्वज्ञैर् वेद-पारगैः।  
+विमलो वितमस्कश्च निर्लिङ्गो ऽलिङ्ग-संज्ञितः ॥ २४ ॥  
 योग एष हि योगानां किमन्यद् योगलक्षणम्।  
 एवं पश्यं प्रपश्यन्ति आत्मानमजरं परम् ॥ २५ ॥
 </details>
@@ -518,8 +518,8 @@ Even those possessed of a knowledge of the Soul have to incur ridicule on such o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योगदर्शनमेतावदुक्तं ते तत्त्वतो मया।  
-सांख्यज्ञानं प्रवक्ष्यामि परिसंख्यानदर्शनम् ॥ २६ ॥
+योग-दर्शनम् एतावद् उक्तं ते तत्त्वतो मया।  
+सांख्यज्ञानं प्रवक्ष्यामि परिसंख्यान-दर्शनम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -569,7 +569,7 @@ Skin, flesh, blood, fat, bile, marrow, and sinews, and these senses (of both kno
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहङ्कारस्तु महतस्तृतीयमिति नः श्रुतम्।  
-पञ्चभूतान्यहङ्कारादाहुः सांख्यात्मदर्शिनः ॥ २८ ॥
+पञ्च-भूतान्य् अहङ्काराद् आहुः सांख्यात्मदर्शिनः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -613,7 +613,7 @@ From body one obtains a body, as a seed is obtained from seed.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतावदेव तत्त्वानां सांख्यमाहुर्मनीषिणः ।  
+एतावदेव तत्त्वानां सांख्यम् आहुर्मनीषिणः ।  
 सांख्ये विधिविधानज्ञा नित्यं सांख्यपथे रताः ॥ ३० ॥
 </details>
 
@@ -681,7 +681,7 @@ When the Supreme Being is without senses, without seed, without matter, without 
 सर्गप्रलय एतावान् प्रकृतेर्नृपसत्तम ।  
 एकत्वं प्रलये चास्य बहुत्वं च यदासृजत् ॥ ३३ ॥  
 एवमेव च राजेन्द्र विज्ञेयं ज्ञानकोविदैः।  
-अधिष्ठातारमव्यक्तमस्याप्येतन्निदर्शनम् ॥ ३४ ॥
+अधिष्ठातारमव्यक्तमस्याप्येतन्-निदर्शनम् ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -709,7 +709,7 @@ As the seasons though unendued with forms, are nevertheless inferred from the ap
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकत्वं च बहुत्वं च प्रकृतेरर्थतत्त्ववान्।  
+एकत्वं च बहुत्वं च प्रकृतेर् अर्थ-तत्त्ववान्।  
 एकत्वं प्रलये चास्य बहुत्वं च प्रवर्तनात् ॥ ३५ ॥
 </details>
 
@@ -735,7 +735,7 @@ When the Jiva-soul conquers all attributes born of Prakriti and which it assumes
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहुधाऽऽत्मा प्रकुर्वीत प्रकृतिं प्रसवात्मिकाम्।  
-तच्च क्षेत्रं महानात्मा पञ्चविंशोऽधितिष्ठति ॥ ३६ ॥
+तच्च क्षेत्रं महानात्मा पञ्चविंशो ऽधितिष्ठति ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -806,7 +806,7 @@ Only the highest Rishis conversant with the Sankhya and the Yoga systems know th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यदेव च क्षेत्रं स्यादन्यः क्षेत्रज्ञ उच्यते।  
-क्षेत्रमव्यक्तमित्युक्तं ज्ञाता वै पञ्चविंशकः ॥ ३९ ॥
+क्षेत्रम् अव्यक्तम् इत्युक्तं ज्ञाता वै पञ्चविंशकः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -839,7 +839,7 @@ When one begins to study and understands properly the five and twenty topics of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यदेव च ज्ञानं स्यादन्यज्ज्ञेयं तदुच्यते।  
-ज्ञानमव्यक्तमित्युक्तं ज्ञेयो वै पञ्चविंशकः ॥ ४० ॥
+ज्ञानम् अव्यक्तम् इत्युक्तं ज्ञेयो वै पञ्चविंशकः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -880,7 +880,7 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सांख्यदर्शनमेतावत् परिसंख्यानुदर्शनम् ।  
+सांख्य-दर्शनम् एतावत् परिसंख्या-नुदर्शनम् ।  
 सांख्याः प्रकुर्वते चैव प्रकृतिं च प्रचक्षते ॥ ४२ ॥
 </details>
 
@@ -920,7 +920,7 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चविंशोऽप्रकृत्यात्मा बुध्यमान इति स्मृतः।  
+पञ्चविंशो ऽप्रकृत्य्-आत्मा बुध्यमान इति स्मृतः।  
 यदा तु बुध्यतेऽऽत्मानं तदा भवति केवलः ॥ ४४ ॥
 </details>
 
@@ -940,7 +940,7 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्यग्दर्शनमेतावद् भाषितं तव तत्त्वतः।  
+सम्यग्-दर्शनम् एतावद् भाषितं तव तत्त्वतः।  
 एवमेतद् विजानन्तः साम्यतां प्रति यान्त्युत ॥ ४५ ॥
 </details>
 
@@ -986,8 +986,8 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न त्वेवं वर्तमानानामावृत्तिर्विद्यते पुनः।  
-विद्यतेऽक्षरभावत्वादपरं परमव्ययम् ॥ ४७ ॥
+न त्वेवं वर्तमानानामावृत्तिर् विद्यते पुनः।  
+विद्यते ऽक्षर-भावत्वाद् अपरं परमव्ययम् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1052,7 +1052,7 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमव्यक्तमित्युक्तमसर्वः पञ्चविंशकः ।  
+सर्वम् अव्यक्तम् इत्युक्तम् असर्वः पञ्चविंशकः ।  
 य एनमभिजानन्ति न भयं तेषु विद्यते ॥ ५० ॥
 </details>
 

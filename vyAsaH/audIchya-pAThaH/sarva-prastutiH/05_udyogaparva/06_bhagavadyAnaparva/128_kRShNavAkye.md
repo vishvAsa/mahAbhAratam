@@ -23,7 +23,7 @@ title_full = "128 श्रीकृष्णका दुर्योधनक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रशम्य दाशार्हः क्रोधपर्याकुलेक्षणः।  
+ततः प्रशम्य दाशार्हः क्रोध-पर्याकुलेक्षणः।  
 दुर्योधनमिदं वाक्यमब्रवीत् कुरुसंसदि ॥ १ ॥
 </details>
 
@@ -280,8 +280,8 @@ All the Kauravas know what words were addressed in their assembly by Dussasana u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्यग्वृत्तेष्वलुब्धेषु सततं धर्मचारिषु ।  
-स्वेषु बन्धुषु कः साधुश्चरेदेवमसाम्प्रतम् ॥ ११ ॥
+सम्यग्-वृत्तेष्व् अलुब्धेषु सततं धर्मचारिषु ।  
+स्वेषु बन्धुषु कः साधुश् चरे देवम् असाम्प्रतम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -643,7 +643,7 @@ Bhishma, and Drona, and thy (own) father, O bull amongst men, will make over us 
 क्रुद्धः प्रातिष्ठतोत्थाय महानाग इव श्वसन् ॥ २५ ॥  
 विदुरं धृतराष्ट्रं च महाराजं च बाह्लिकम्।  
 कृपं च सोमदत्तं च भीष्मं द्रोणं जनार्दनम् ॥ २६ ॥  
-सर्वानेताननादृत्य दुर्मतिर्निरपत्रपः ।  
+सर्वानेताननादृत्य दुर्मतिर् निरपत्रपः ।  
 अशिष्टवदमर्यादो मानी मान्यावमानिता ॥ २७ ॥
 </details>
 
@@ -693,7 +693,7 @@ Bhishma, and Drona, and thy (own) father, O bull amongst men, will make over us 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सभायामुत्थितं क्रुद्धं प्रस्थितं भ्रातृभिः सह।  
-दुर्योधनमभिप्रेक्ष्य भीष्मः शान्तनवोऽब्रवीत् ॥ २९ ॥
+दुर्योधनम् अभिप्रेक्ष्य भीष्मः शान्तनवोऽब्रवीत् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -717,7 +717,7 @@ And seeing Duryodhana rise and leave the court in anger with his brothers, Santa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मार्थावभिसंत्यज्य संरम्भं योऽनुमन्यते ।  
+धर्म-ार्थाव् अभिसंत्यज्य संरम्भं योऽनुमन्यते ।  
 हसन्ति व्यसने तस्य दुर्हृदो नचिरादिव ॥ ३० ॥
 </details>
 
@@ -737,7 +737,7 @@ And seeing Duryodhana rise and leave the court in anger with his brothers, Santa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुरात्मा राजपुत्रोऽयं धार्तराष्ट्रोऽनुपायकृत् ।  
+दुरात्मा राजपुत्रोऽयं धार्तराष्ट्रो ऽनुपाय-कृत् ।  
 मिथ्याभिमानी राज्यस्य क्रोधलोभवशानुगः ॥ ३१ ॥
 </details>
 
@@ -832,7 +832,7 @@ Hearing these words of Bhishma, the lotus-eyed hero of Dasarha's race, possessed
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र कार्यमहं मन्ये कालप्राप्तमरिंदमाः।  
+तत्र कार्यमहं मन्ये काल-प्राप्तमरिंदमाः।  
 क्रियमाणे भवेच्छ्रेयस्तत् सर्वं शृणुतानघाः ॥ ३५ ॥
 </details>
 
@@ -938,7 +938,7 @@ Indeed, Kansa, the son of Ugrasena, abandoned by his relatives, was slain by me 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आहुकः पुनरस्माभिर्ज्ञातिभिश्चापि सत्कृतः ।  
+आहुकः पुनर् अस्माभिर् ज्ञातिभिश्चापि सत्कृतः ।  
 उग्रसेनः कृतो राजा भोजराजन्यवर्धनः ॥ ३९ ॥
 </details>
 
@@ -989,7 +989,7 @@ And all the Yadavas and Andhakas and the Vrishnis, abandoning a single person, v
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि चाप्यवदद् राजन् परमेष्ठी प्रजापतिः।  
-व्यूढे देवासुरे युद्धेऽभ्युद्यतेष्वायुधेषु च ॥ ४१ ॥  
+व्यूढे देवासुरे युद्धे ऽभ्युद्यतेष्वायुधेषु च ॥ ४१ ॥  
 द्वैधीभूतेषु लोकेषु विनश्यत्सु च भारत।  
 अब्रवीत् सृष्टिमान् देवो भगवाल्ँलोकभावनः ॥ ४२ ॥  
 पराभविष्यन्त्यसुरा दैतेया दानवैः सह।  

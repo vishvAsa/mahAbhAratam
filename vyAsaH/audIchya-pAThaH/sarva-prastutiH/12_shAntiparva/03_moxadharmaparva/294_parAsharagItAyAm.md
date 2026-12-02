@@ -147,7 +147,7 @@ Hence also, one should attach oneself to all good qualities but never to qualiti
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संसिद्धः पुरुषो लोके यदाचरति पापकम्।  
-मदेनाभिप्लुतमनास्तच्च न ग्राह्यमुच्यते ॥ ७ ॥
+मदेनाभिप्लुत-मनास्तच्च न ग्राह्यमुच्यते ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -172,7 +172,7 @@ The life of human beings in this world is fleeting and transitory.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रूयन्ते हि पुराणेषु प्रजा धिग्दण्डशासनाः।  
-दान्ता धर्मप्रधानाश्च न्यायधर्मानुवृत्तिकाः ॥ ८ ॥
+दान्ता धर्मप्रधानाश्च न्याय-धर्मानुवृत्तिकाः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -417,7 +417,7 @@ On the other hand, he incurs the sin of theft.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभिषिच्य राज्येन देवानां दिवि वासवम्।  
-सप्तर्षयश्चान्वयुञ्जन् नराणां दण्डधारणे ॥ १९ ॥
+सप्तर्षयश् चान्वयुञ्जन् नराणां दण्डधारणे ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -669,7 +669,7 @@ That gift is middling which the donor makes upon solicitation. That gift, howeve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मशीलो नरो विद्वानीहकोऽनीहकोऽपि वा।  
+धर्मशीलो नरो विद्वानीहको ऽनीहको ऽपि वा।  
 आत्मभूतः सदा लोके चरेद् भूतान्यहिंसया ॥ ३० ॥
 </details>
 

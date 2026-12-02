@@ -258,7 +258,7 @@ And, O foremost of Kurus, seeing those articles of his thus carried away, the Br
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अजातशत्रुमासीनं भ्रातृभिः सहितं वने।  
-आगम्य ब्राह्मणस्तूर्णं संतप्तश्चेदमब्रवीत् ॥ ११ ॥
+आगम्य ब्राह्मणस्तूर्णं संतप्तश् चेदम् अब्रवीत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -394,7 +394,7 @@ And the son of Kunti taking up his bow sallied out with his brothers. And puttin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णिनालीकनाराचानुत्सृजन्तो महारथाः ।  
+कर्णिनाली-कनाराचानुत्सृजन्तो महारथाः ।  
 नाविध्यन् पाण्डवास्तत्र पश्यन्तो मृगमन्तिकात् ॥ १७ ॥
 </details>
 
@@ -440,7 +440,7 @@ And descrying the deer at no great distance, those mighty warriors discharged at
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शीतलच्छायमागम्य न्यग्रोधं गहने वने।  
-क्षुत्पिपासापरीताङ्गाः पाण्डवाः समुपाविशन् ॥ १९ ॥
+क्षुत्पिपासा-परीताङ्गाः पाण्डवाः समुपाविशन् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

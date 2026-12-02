@@ -236,7 +236,7 @@ That bull among the Chedis, viz., Dhrishtaketu, endued with great strength, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समनुप्राप्तकृच्छ्रोऽहं मोहं परममागतः ।  
+समनुप्राप्त-कृच्छ्रो ऽहं मोहं परममागतः ।  
 भीष्मद्रोणौ हतौ श्रुत्वा नाहं जीवितुमुत्सहे ॥ ११ ॥
 </details>
 

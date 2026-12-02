@@ -87,8 +87,8 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्णं चाप्यकरोत् क्रुद्धो रुधिरोत्पीडवाहिनम्।  
-कर्णोऽपि विबभौ शूरः शरैश्छिन्नोऽसृगाप्लुतः ॥ ३ ॥  
-(संध्यानुगतपर्यन्तः शरदीव दिवाकरः ।)
+कर्णोऽपि विबभौ शूरः शरैश् छिन्नो ऽसृग्-आप्लुतः ॥ ३ ॥  
+(संध्यानुगत-पर्यन्तः शरदीव दिवाकरः ।)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -160,7 +160,7 @@ The son of Radha pierced Abhimanyu in return with as many shafts. Covered all ov
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथेतरान् महेष्वासान् दशभिर्दशभिः शरैः।  
-प्रत्यविध्यदसम्भ्रान्तस्तदद्भुतमिवाभवत् ॥ ६ ॥
+प्रत्यविध्यद-सम्भ्रान्तस् तद् अद्भुतम् इवाभवत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -185,7 +185,7 @@ That feat of his seemed highly wonderful.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मागधस्य तथा पुत्रं हत्वा षड्भिरजिह्मगैः।  
-साश्वं ससूतं तरुणमश्वकेतुमपातयत् ॥ ७ ॥
+साश्वं ससूतं तरुणम् अश्वकेतुमपातयत् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -235,7 +235,7 @@ Then slaying, with a sharp razor-headed arrow, the Bhoja prince of Martikavata, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य दौःशासनिर्विद्ध्वा चतुर्भिश्चतुरो हयान्।  
-सूतमेकेन विव्याध दशभिश्चार्जुनात्मजम् ॥ ९ ॥
+सूतमेकेन विव्याध दशभिश् चार्जुनात् मजम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -268,7 +268,7 @@ The son of Arjuna, then, piercing Duhsasana's son with ten fleet shafts, address
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दौःशासनिं कार्ष्णिर्विद्ध्वा सप्तभिराशुगैः।  
-संरम्भाद् रक्तनयनो वाक्यमुच्चैरथाब्रवीत् ॥ १० ॥
+संरम्भाद् रक्तनयनो वाक्यम् उच्चैर् अथाब्रवीत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -344,8 +344,8 @@ The son of Drona cut that arrow with three shafts of his own.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्यार्जुनिर्ध्वजं छित्त्वा शल्यं त्रिभिरताडयत्।  
-तं शल्यो नवभिर्बाणैर्गार्ध्रपत्रैरताडयत् ॥ १३ ॥  
-हृद्यसम्भ्रान्तवद् राजंस्तदद्भुतमिवाभवत् ।
+तं शल्यो नवभिर् बाणैर् गार्ध्र-पत्रैर् अताडयत् ॥ १३ ॥  
+हृद्यसम्भ्रान्तवद् राजंस् तद् अद्भुतम् इवाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -631,7 +631,7 @@ I do not see that in battle there is any difference between the wielder of Gandi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ कर्णः पुनर्द्रोणमाहार्जुनिशराहतः ॥ २४ ॥  
+अथ कर्णः पुनर् द्रोणमाहार्जुनिशराहतः ॥ २४ ॥  
 स्थातव्यमिति तिष्ठामि पीड्यमानोऽभिमन्युना ।
 </details>
 
@@ -775,7 +775,7 @@ With his bow in hand he is incapable of being vanquished by the very gods and th
 
 विरथं विधनुष्कं च कुरुष्वैनं यदीच्छसि।  
 तदाचार्यवचः श्रुत्वा कर्णो वैकर्तनस्त्वरन् ॥ ३१ ॥  
-अस्यतो लघुहस्तस्य पृषत्कैर्धनुराच्छिनत् ।  
+अस्यतो लघुहस्तस्य पृषत्कैर् धनुराच्छिनत् ।  
 अश्वानस्यावधीद् भोजो गौतमः पार्ष्णिसारथी ॥ ३२ ॥
 </details>
 
@@ -897,7 +897,7 @@ Displaying great strength and great activity, and describing the tracks called K
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मय्येव निपतत्येष सासिरित्यूर्ध्वदृष्टयः ॥ ३६ ॥  
+मय्येव निपतत्येष सासिर् इत्य् ऊर्ध्व-दृष्टयः ॥ ३६ ॥  
 विव्यधुस्तं महेष्वासं समरे छिद्रदर्शिनः।
 </details>
 
@@ -954,9 +954,9 @@ Then Drona of mighty energy, that conqueror of foes with a sharp arrow quickly c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राधेयो निशितैर्बाणैर्व्यधमच्चर्म चोत्तमम् ॥ ३८ ॥  
-व्यसिचर्मेषुपूर्णाङ्गः सोऽन्तरिक्षात्‌ पुनः क्षितिम्।  
-आस्थितश्चक्रमुद्यम्य द्रोणं क्रुद्धोऽभ्यधावत ॥ ३९ ॥
+राधेयो निशितैर् बाणैर्व्यधमच्चर्म चोत्तमम् ॥ ३८ ॥  
+व्यसि-चर्मेषु पूर्णाङ्गः सोऽन्तरिक्षात्‌ पुनः क्षितिम्।  
+आस्थितश् चक्रम् उद्यम्य द्रोणं क्रुद्धोऽभ्यधावत ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -989,8 +989,8 @@ Radha's son Karna, with sharp shafts, cut off his excellent shield. Deprived of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चक्ररेणूज्ज्वलशोभिताङ्गो  
-बभावतीवोज्ज्वलचक्रपाणिः ।  
+स चक्र-रेणूज्ज्वल-शोभिताङ्गो  
+बभावतीवोज्ज्वल-चक्र-पाणिः ।  
 रणेऽभिमन्युः क्षणमास रौद्रः  
 स वासुदेवानुकृतिं प्रकुर्वन् ॥ ४० ॥
 </details>
@@ -1018,8 +1018,8 @@ His body bright with the dust of car-wheels, and himself holding the car-wheel i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्रुतरुधिरकृतैकरागवस्त्रो  
-भ्रुकुटिपुटाकुटिलोऽतिसिंहनादः ।  
+स्रुत-रुधिरकृतैकरागवस्त्रो  
+भ्रु-कुटि-पुटाकुटिलो ऽतिसिंहनादः ।  
 प्रभुरमितबलो रणेऽभिमन्यु-  
 र्नृपवरमध्यगतो भृशं व्यराजत् ॥ ४१ ॥
 </details>

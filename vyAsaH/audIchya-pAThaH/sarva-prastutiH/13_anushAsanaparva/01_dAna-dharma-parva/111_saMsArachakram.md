@@ -239,7 +239,7 @@ Who is it that follows him thither?'
 
 भगवन् सर्वधर्मज्ञ सर्वशास्त्रविशारद ।  
 मर्त्यस्य कः सहायो वै पिता माता सुतो गुरुः॥९॥  
-ज्ञातिसम्बन्धिवर्गश्च मित्रवर्गस्तथैव च ।  
+ज्ञाति-सम्बन्धि-वर्गश् च मित्रवर्गस्तथैव च ।  
 मृतं शरीरमुत्सृज्य काष्ठलोष्टसमं जनाः ॥ १० ॥  
 गच्छन्त्यमुत्र लोकं वै क एनमनुगच्छति।
 </details>
@@ -314,7 +314,7 @@ _बृहस्पतिजीने कहा—_ राजन्! प्र�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असहायः पिता माता तथा भ्राता सुतो गुरुः ॥ १२ ॥  
-ज्ञातिसम्बन्धिवर्गश्च मित्रवर्गस्तथैव च ।
+ज्ञाति-सम्बन्धि-वर्गश् च मित्रवर्गस्तथैव च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -370,7 +370,7 @@ Only Righteousness follows the body that is thus abandoned by them all. Hence, i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैस्तच्छरीरमुत्सृष्टं धर्म एकोऽनुगच्छति ॥ १४ ॥  
+तैस् तच्छरीरम् उत्सृष्टं धर्म एकोऽनुगच्छति ॥ १४ ॥  
 तस्माद् धर्मः सहायश्च सेवितव्यः सदा नृभिः।
 </details>
 
@@ -427,7 +427,7 @@ One endued with righteousness would attain to that high end which is constituted
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मान्न्यायागतैरर्थैर्धर्मं सेवेत पण्डितः ॥ १६ ॥  
+तस्मान्न्यायागतैर् अर्थैर् धर्मं सेवेत पण्डितः ॥ १६ ॥  
 धर्म एको मनुष्याणां सहायः पारलौकिकः।
 </details>
 
@@ -485,7 +485,7 @@ Let by cupidity, or stupefaction, or compassion, or fear, one destitute of much 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मश्चार्थश्च कामश्च त्रितयं जीविते फलम् ॥ १८ ॥  
-एतत् त्रयमवाप्तव्यमधर्मपरिवर्जितम् ।
+एतत् त्रयम् अवाप्तव्यम् अधर्म-परिवर्जितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -899,7 +899,7 @@ _युधिष्ठिरने कहा—_ भगवन्! गर्भ �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आसन्नमात्रः पुरुषस्तैर्भूतैरभिभूयते ।  
+आसन्नमात्रः पुरुषस्तैर्भूतैर् अभिभूयते ।  
 विप्रयुक्तश्च तैर्भूतैः पुनर्यात्यपरां गतिम् ॥ ३२ ॥
 </details>
 
@@ -961,7 +961,7 @@ Endued with life, O king, the Jiva in this world, from the moment of his birth, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वगस्थिमांसमुत्सृज्य तैश्च भूतैर्विवर्जितः ।  
+त्वगस्थिमांसम् उत्सृज्य तैश्च भूतैर्विवर्जितः ।  
 जीवः स भगवन् क्वस्थः सुखदुःखे समश्नुते ॥ ३४ ॥
 </details>
 
@@ -1083,7 +1083,7 @@ _बृहस्पतिजीने कहा—_ भारत! जीव अ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथान्तरा तु धर्मस्याप्यधर्ममुपसेवते ।  
+अथान्तरा तु धर्मस्याप्यधर्मम् उपसेवते ।  
 सुखस्यानन्तरं दुःखं स जीवोऽप्यधिगच्छति ॥ ३९ ॥
 </details>
 
@@ -1174,7 +1174,7 @@ In those regions, O king, there are places that are fraught with every merit and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इह स्थानानि पुण्यानि देवतुल्यानि भूपते।  
-तिर्यग्योन्यतिरिक्तानि गतिमन्ति च सर्वशः ॥ ४३ ॥
+तिर्यग्-योन्यतिरिक्तानि गतिमन्ति च सर्वशः ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1199,7 +1199,7 @@ There are, again, places in those regions that are worse than those which are in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यमस्य भवने दिव्ये ब्रह्यलोकसमे गुणैः।  
-कर्मभिर्नियतैर्बद्धो जन्तुर्दुःखान्युपाश्नुते ॥ ४४ ॥
+कर्मभिर् नियतैर् बद्धो जन्तुर्दुःखान्य् उपाश्नुते ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1914,7 +1914,7 @@ Living as a dog for five years, he then regains his status of humanity. Having c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भ्रातुर्भार्यां तु पापात्मा यो धर्षयति मोहितः।  
-पुंस्कोकिलत्वमाप्नोति सोऽपि संवत्सरं नृप ॥ ७६ ॥
+पुंस्कोकिलत्वम् आप्नोति सोऽपि संवत्सरं नृप ॥ ७६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2329,7 +2329,7 @@ The man who becomes guilty of ingratitude O king, has to go to the regions of Ya
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो हतः कृतघ्नः स तत्रोग्रैर्भरतर्षभ।  
+ततो हतः कृतघ्नः स तत्रोग्रैर् भरतर्षभ।  
 संसारचक्रमासाद्य कृमियोनौ प्रजायते ॥ ९५ ॥
 </details>
 
@@ -2379,7 +2379,7 @@ O Bharata, He has then to enter the womb and die prematurely before birth. After
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो गर्भशतैर्जन्तुर्बहुभिः सम्प्रपद्यते ।  
+ततो गर्भ-शतैर्जन्तुर्बहुभिः सम्प्रपद्यते ।  
 संसारांश्च बहून् गत्वा ततस्तिर्यक्षु जायते ॥ ९७ ॥
 </details>
 
@@ -2400,7 +2400,7 @@ O Bharata, He has then to enter the womb and die prematurely before birth. After
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुःखमनुप्राप्य बहु वर्षगणानिह।  
-अपुनर्भवसंयुक्तस्ततः कूर्मः प्रजायते ॥ ९८ ॥
+अपुनर्भव-संयुक्तस् ततः कूर्मः प्रजायते ॥ ९८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2690,7 +2690,7 @@ By stealing a piece of red cloth one has to take birth as a bird of the Jivajiva
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्णकादींस्तथा गन्धांश्चोरयित्वेह मानवः ॥ १०८ ॥  
-छुच्छुन्दरित्वमाप्नोति राजल्लोँभपरायणः ।  
+छुच्छुन्दरित्वम् आप्नोति राजल्लोँभपरायणः ।  
 तत्र जीवति वर्षाणि ततो दश च पञ्च च॥१०९॥
 </details>
 
@@ -2797,7 +2797,7 @@ Upon the expiration of a year from the time of his birth as a deer, he has to yi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 खरो जीवति वर्षे द्वे ततः शस्त्रेण वध्यते।  
-स मृतो मृगयोनौ तु नित्योद्विग्नोऽभिजायते ॥ ११३ ॥
+स मृतो मृगयोनौ तु नित्योद्विग्नो ऽभिजायते ॥ ११३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2955,7 +2955,7 @@ For ten years he has to live in that form, and then he takes birth as a pard in 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धान्यं हृत्वा तु पुरुषो लोमशः सम्प्रजायते ॥ १२० ॥  
-तथा पिण्याकसम्मिश्रमशनं चोरयेन्नरः ।  
+तथा पिण्याक-सम्मिश्रमशनं चोरयेन्नरः ।  
 स जायते बभ्रुसमो दारुणो मूषिको नरः ॥ १२१ ॥  
 दशन् वै मानुषान्नित्यं पापात्मा स विशाम्पते।
 </details>
@@ -3053,7 +3053,7 @@ After that, O monarch, he has to take birth as a vile vermin. Living as a vermin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्स्ययोनिमनुप्राप्य मृतो जायति मानुषः।  
+मत्स्य-योनिमनुप्राप्य मृतो जायति मानुषः।  
 मानुषत्वमनुप्राप्य क्षीणायुरुपपद्यते ॥ १२५ ॥
 </details>
 

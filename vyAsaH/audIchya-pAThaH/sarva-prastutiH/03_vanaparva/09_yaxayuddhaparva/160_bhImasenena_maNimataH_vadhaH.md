@@ -470,7 +470,7 @@ And thereupon that mighty mountain began to tremble, and the gigantic trees, bre
 पञ्चवर्णानि पात्यन्ते पुष्पाणि भरतर्षभ ॥ २० ॥  
 प्रत्यक्षं सर्वभूतानां नदीमश्वरथां प्रति।  
 खाण्डवे सत्यसंधेन भ्रात्रा तव महात्मना ॥ २१ ॥  
-गन्धर्वोरगरक्षांसि वासवश्च निवारितः ।  
+गन्धर्वोरग-रक्षांसि वासवश्च निवारितः ।  
 हता मायाविनश्चोग्रा धनुः प्राप्तं च गाण्डिवम् ॥ २२ ॥
 </details>
 
@@ -823,8 +823,8 @@ And having arrived at a rugged path affording passage to one individual only, th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सकिन्नरमहानागमुनिगन्धर्वराक्षसान् ।  
-हर्षयन् पर्वतस्याग्रमारुह्य स महाबलः ॥ ३६ ॥
+सकिन्नरमहानागमुनि-गन्धर्वराक्षसान् ।  
+हर्षयन् पर्वतस्या-ग्रम् आरुह्य स महाबलः ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -876,7 +876,7 @@ And the abode was graced with dallying damsels dancing around, and also with pen
 प्राकारेण परिक्षिप्तं सौवर्णेन समन्ततः।  
 सर्वरत्नद्युतिमता सर्वोद्यानवता तथा ॥ ३८ ॥  
 शैलादभ्युच्छ्रयवता चयाट्टालकशोभिना ।  
-द्वारतोरणनिर्व्यूहध्वजसंवाहशोभिना ॥ ३९ ॥
+द्वार–तोरण–निर्व्यूह–ध्वज-संवाह-शोभिना ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -963,7 +963,7 @@ And with bent arms, supporting himself on the end of his bow, he stood beholding
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मोदयन् सर्वभूतानि गन्धमादनसम्भवः ।  
-सर्वगन्धवहस्तत्र मारुतः सुसुखो ववौ ॥ ४२ ॥
+सर्व-गन्ध-वहस्-तत्र मारुतः सुसुखो ववौ ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -987,9 +987,9 @@ And there were various beautiful and wonderful trees of diverse hues resounding 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रा विविधवर्णाभाश्चित्रमञ्जरिधारिणः ।  
+चित्रा विविध-वर्णाभाश् चित्रमञ्जरिधारिणः ।  
 अचिन्त्या विविधास्तत्र द्रुमाः परमशोभिनः ॥ ४३ ॥  
-रत्नजालपरिक्षिप्तं चित्रमाल्यविभूषितम् ।  
+रत्न-जाल-परिक्षिप्तं चित्रमाल्यविभूषितम् ।  
 राक्षसाधिपतेः स्थानं ददृशे भरतर्षभः ॥ ४४ ॥
 </details>
 
@@ -1051,7 +1051,7 @@ And renouncing all care of life the mighty-armed Bhimasena stood motionless like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रहृष्टरोमाणस्तं शब्दमभिदुद्रुवुः ।  
-यक्षराक्षसगन्धर्वाः पाण्डवस्य समीपतः ॥ ४७ ॥
+यक्ष-राक्षस-गन्धर्वाः पाण्डवस्य समीपतः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1075,7 +1075,7 @@ Thereat with their hairs standing erect, the Yakshas and Rakshasas began to rush
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गदापरिघनिस्त्रिंशशूलशक्तिपरश्वधाः ।  
+गदा-परिघनिस्–त्रिंश-शूल-शक्ति-परश्वधाः ।  
 प्रगृहीता व्यरोचन्त यक्षराक्षसबाहुभिः ॥ ४८ ॥
 </details>
 
@@ -1105,7 +1105,7 @@ And even as the Sun surrounds everything with his rays, that mighty-armed and st
 भल्लैर्भीमः प्रचिच्छेद भीमवेगतरैस्ततः ।  
 अन्तरिक्षगतानां च भूमिष्टानां च गर्जताम् ॥ ५० ॥  
 शरैर्विव्याध गात्राणि राक्षसानां महाबलः।  
-सा लोहितमहावृष्टिरभ्यवर्षन्महाबलम् ॥ ५१ ॥  
+सा लोहित-महा-वृष्टिरभ्यवर्षन्महा-बलम् ॥ ५१ ॥  
 गदापरिघपाणीनां रक्षसां कायसम्भवाः ।  
 कायेभ्यः प्रच्युता धारा राक्षसानां समन्ततः ॥ ५२ ॥
 </details>
@@ -1149,7 +1149,7 @@ And although menacing and uttering yells, the Rakshasas did not see Bhima embarr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमबाहुबलोत्सृष्टैरायुधैर्यक्षरक्षसाम् ।  
+भीम-बाहु-बलोत्सृष्टैर् आयुधैर् यक्ष-रक्षसाम् ।  
 विनिकृत्तानि दृश्यन्ते शरीराणि शिरांसि च ॥ ५३ ॥
 </details>
 
@@ -1190,7 +1190,7 @@ And although menacing and uttering yells, the Rakshasas did not see Bhima embarr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स रश्मिभिरिवादित्यः शरैररिनिघातिभिः ।  
-सर्वानार्च्छन्महाबाहुर्बलवान् सत्यविक्रमः ॥ ५५ ॥
+सर्वानार्च्छन्महा-बाहुर्-बलवान् सत्यविक्रमः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1236,7 +1236,7 @@ And although menacing and uttering yells, the Rakshasas did not see Bhima embarr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यक्षा विकृतसर्वाङ्गा भीमसेनभयार्दिताः ।  
-भीममार्तस्वरं चक्रुर्विप्रकीर्णमहायुधाः ॥ ५७ ॥
+भीममार्तस्वरं चक्रुर् विप्र-कीर्ण-महा-युधाः ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1260,7 +1260,7 @@ Thereupon, with their bodies mangled, the Yakshas afflicted by fear, Bhimasena b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्सृज्य ते गदाशूलानसिशक्तिपरश्वधान् ।  
+उत्सृज्य ते गदा शूलानसि-शक्ति-परश्वधान् ।  
 दक्षिणां दिशमाजग्मुस्त्रसिता दृढधन्वना ॥ ५८ ॥
 </details>
 
@@ -1291,8 +1291,8 @@ And terrified at the wielder of a strong bow, they fled towards the southern qua
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र शूलगदापाणिर्व्यूढोरस्को महाभुजः ।  
-सखा वैश्रवणस्यासीन्मणिमान्नाम राक्षसः ॥ ५९ ॥
+तत्र शूल-गदा-पाणिर् व्यूढोरस्को महाभुजः ।  
+सखा वैश्रवणस्यासीन् मणिमान् नाम राक्षसः ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1377,7 +1377,7 @@ And seeing them forsake the fight, he addressed them with a smile, 'Going to Vai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमाभाष्य तान् सर्वानभ्यवर्तत राक्षसः।  
-शक्तिशूलगदापाणिरभ्यधावत् स पाण्डवम् ॥ ६२ ॥
+शक्ति–शूल-गदा-पाणिर् अभ्यधावत् स पाण्डवम् ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1452,7 +1452,7 @@ And the mighty Maniman, on his part, in wrath taking and flourishing a tremendou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विद्युद्रूपां महाघोरामाकाशे महतीं गदाम्।  
-शरैर्बहुभिरभ्यार्च्छद् भीमसेनः शिलाशितैः ॥ ६५ ॥
+शरैर् बहुभिरभ्यार्च्छद् भीमसेनः शिलाशितैः ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1483,7 +1483,7 @@ Thereupon Bhimasena beset with innumerable shafts sharpened on stones, hurled th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्यहन्यन्त ते सर्वे गदामासाद्य सायकाः।  
-न वेगं धारयामासुर्गदावेगस्य वेगिताः ॥ ६६ ॥
+न वेगं धारयामासुर् गदा-वेगस्य वेगिताः ॥ ६६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1537,7 +1537,7 @@ But on reaching the mace those shafts were baffled; and although discharged with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शक्तिं महाघोरां रुक्मदण्डामयस्मयीम्।  
+ततः शक्तिं महाघोरां रुक्म-दण्डामयस्मयीम्।  
 तस्मिन्नेवान्तरे धीमान् प्रजहाराथ राक्षसः ॥ ६८ ॥
 </details>
 
@@ -1600,8 +1600,8 @@ On being severely wounded by that club, that bowman, Kunti's son, of immeasurabl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽतिविद्धो महेष्वासः शक्त्यामितपराक्रमः ।  
-गदां जग्राह कौन्तेयः क्रोधपर्याकुलेक्षणः ॥ ७० ॥  
+सोऽतिविद्धो महेष्वासः शक्त्यामित-पराक्रमः ।  
+गदां जग्राह कौन्तेयः क्रोध-पर्याकुलेक्षणः ॥ ७० ॥  
 रुक्मपट्टपिनद्धां तां शत्रूणां भयवर्धिनीम्।  
 प्रगृह्याथ नदन् भीमः शैक्यां सर्वायसीं गदाम् ॥ ७१ ॥  
 तरसा चाभिदुद्राव मणिमन्तं महाबलम्।
@@ -1706,9 +1706,9 @@ Thereat breaking the dart with the end of his mace, that mighty-armed one skille
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽन्तरिक्षमवप्लुत्य विधूय सहसा गदाम् ॥ ७४ ॥  
+सो ऽन्तरि-क्षम् अवप्लुत्य विधूय सहसा गदाम् ॥ ७४ ॥  
 प्रचिक्षेप महाबाहुर्विनद्य रणमूर्धनि ।  
-सेन्द्राशनिरिवेन्द्रेण विसृष्टा वातरंहसा ॥ ७५ ॥
+सेन्द्राश-निरिवेन्द्रेण विसृष्टा वातरंहसा ॥ ७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

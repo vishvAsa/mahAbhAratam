@@ -149,7 +149,7 @@ Unslain by any of these, the Pandavas are destroying my forces. Therefore, O Kar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निकृतः पाण्डवैः शूरैरवध्यैर्दैवतैरपि ।  
+निकृतः पाण्डवैः शूरैर् अवध्यैर् दैवतैर् अपि ।  
 सोऽहं संशयमापन्नः प्रहरिष्ये कथं रणे ॥ ६ ॥
 </details>
 
@@ -205,7 +205,7 @@ Unto the king who said so, O great monarch, the Suta's son answered, 'Do not gri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मा शोच भरतश्रेष्ठ करिष्येऽहं प्रियं तव ॥ ७ ॥  
-भीष्मः शान्तनवस्तूर्णमपयातु महारणात् ।
+भीष्मः शान्तनवस् तूर्णम् अपयातु महारणात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -690,7 +690,7 @@ The mighty chief of the Kurus, adored by all the Kauravas, thus proceeded, O kin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दक्षिणं दक्षिणः काले सम्भृत्य स्वभुजं तदा।  
-हस्तिहस्तोपमं शैक्षं सर्वशत्रुनिबर्हणम् ॥ २८ ॥  
+हस्तिहस्तोपमं शैक्षं सर्व-शत्रु-निबर्हणम् ॥ २८ ॥  
 प्रगृह्णन्नञ्जलीन् नॄणामुद्यतान् सर्वतो दिशः।  
 शुश्राव मधुरा वाचो नानादेशनिवासिनाम् ॥ २९ ॥
 </details>
@@ -724,7 +724,7 @@ Ever followed and surrounded, by his uterine brothers, he proceeded, often raisi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संस्तूयमानः सूतैश्च मागधैश्च महायशाः।  
-पूजयानश्च तान् सर्वान् सर्वलोकेश्वरेश्वरः ॥ ३० ॥  
+पूजयानश्च तान् सर्वान् सर्व-लोकेश्वरेश्वरः ॥ ३० ॥  
 (एवं स प्रययौ राजा सर्वसैन्यसमावृतः।)
 </details>
 
@@ -801,7 +801,7 @@ And many high-souled persons stood around him with lighted lamps of gold fed wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काञ्चनोष्णीषिणस्तत्र वेत्रझर्झरपाणयः ।  
+काञ्चनोष्णीषिणस् तत्र वेत्रझर्झरपाणयः ।  
 प्रोत्सारयन्तः शनकैस्तं जनं सर्वतो दिशम् ॥ ३३ ॥
 </details>
 
@@ -830,7 +830,7 @@ And many high-souled persons stood around him with lighted lamps of gold fed wit
 सम्प्राप्य तु ततो राजा भीष्मस्य सदनं शुभम्।  
 अवतीर्य हयाच्चापि भीष्मं प्राप्य जनेश्वरः ॥ ३४ ॥  
 अभिवाद्य ततो भीष्मं निषण्णः परमासने।  
-काञ्चने सर्वतोभद्रे स्पर्द्ध्यास्तरणसंवृते ॥ ३५ ॥
+काञ्चने सर्वतोभद्रे स्पर्द्ध्यास्तरण-संवृते ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -851,7 +851,7 @@ And many high-souled persons stood around him with lighted lamps of gold fed wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उवाच प्राञ्जलिर्भीष्मं बाष्पकण्ठोऽश्रुलोचनः ।  
+उवाच प्राञ्जलिर्भीष्मं बाष्प-कण्ठो ऽश्रुलोचनः ।  
 त्वां वयं हि समाश्रित्य संयुगे शत्रुसूदन ॥ ३६ ॥  
 उत्सहेम रणे जेतुं सेन्द्रानपि सुरासुरान्।  
 किमु पाण्डुसुतान्‌ वीरान् ससुहृद्‌गणबान्धवान् ॥ ३७ ॥  

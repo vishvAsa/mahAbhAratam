@@ -28,7 +28,7 @@ title_full = "315 अज्ञातवासके लिये अनुमत
 उपोपविष्टा विद्वांसः सहिताः संशितव्रताः।  
 ये तद्‌भक्ता वसन्ति स्म वनवासे तपस्विनः ॥ २ ॥  
 तानब्रुवन् महात्मानः स्थिताः प्राञ्जलयस्तदा।  
-अभ्यनुज्ञापयिष्यन्तस्तं निवासं धृतव्रताः ॥ ३ ॥
+अभ्यनुज्ञापयिष्यन्तस् तं निवासं धृतव्रताः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -120,9 +120,9 @@ Vaisampayana continued,--"Commanded by the Lord of justice to thus spend in disg
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् वसामो वयं छन्नास्तदनुज्ञातुमर्हथ।  
+तद् वसामो वयं छन्नास् तद् अनुज्ञातुम् अर्हथ।  
 सुयोधनश्च दुष्टात्मा कर्णश्च सहसौबलः ॥ ६ ॥  
-जानन्तो विषमं कुर्युरस्मास्वत्यन्तवैरिणः ।  
+जानन्तो विषमं कुर्युर् अस्मास्व् अत्यन्त-वैरिणः ।  
 युक्तचाराश्च युक्ताश्च पौरस्य स्वजनस्य च ॥ ७ ॥
 </details>
 
@@ -340,7 +340,7 @@ Indra for the purpose of overcoming his toes, dwelt in disguise in the asylum of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विष्णुनाश्वशिरः प्राप्य तथादित्यां निवत्स्यता।  
-गर्भे वधार्थं दैत्यानामज्ञातेनोषितं चिरम् ॥ १४ ॥
+गर्भे वधार्थं दैत्यानाम् अज्ञातेनोषितं चिरम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,7 +395,7 @@ Then how disguising himself in the form of a dwarf, he by his prowess deprived V
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हुताशनेन यच्चापः प्रविश्यच्छन्नमासता ।  
+हुताशनेन यच्चापः प्रविश्यच्छन्नम् आसता ।  
 विबुधानां कृतं कर्म तच्च सर्वं श्रुतं त्वया ॥ १६ ॥
 </details>
 
@@ -587,7 +587,7 @@ Thus cheered by these words of Dhaumya, the virtuous Yudhishthira, relying on hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथाब्रवीन्महाबाहुर्भीमसेनो महाबलः ।  
+अथाब्रवीन् महा-बाहुर् भीमसेनो महाबलः ।  
 राजानं बलिनां श्रेष्ठो गिरा सम्परिहर्षयन् ॥ २३ ॥
 </details>
 
@@ -690,7 +690,7 @@ And although fully able to destroy the foe, Nakula and Sahadeva of dreadful prow
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्ते भीमसेनेन ब्राह्मणाः परमाशिषा।  
-उक्त्वा चापृच्छ्य भरतान्यथास्वान्स्वान्ययुर्गृहान् ॥ २७ ॥
+उक्त्वा चापृच्छ्य भरतान्यथास्वान्स्वान्य् अयुर् गृहान् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -720,7 +720,7 @@ Never shall we swerve from that in which thou wilt engage us! Do thou tell us wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वे वेदविदो मुख्या यतयो मुनयस्तथा।  
-आसेदुस्ते यथान्यायं पुनर्दर्शनकाङ्क्षया ॥ २८ ॥
+आसेदुस्ते यथान्यायं पुनर् दर्शन-काङ्क्षया ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -776,7 +776,7 @@ And accompanied by Dhaumya, these heroes, the five learned Pandavas equipped in 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रोशमात्रमुपागम्य तस्माद् देशान्निमित्ततः ।  
-श्वोभूते मनुजव्याघ्राश्छन्नवासार्थमुद्यताः ॥ ३० ॥  
+श्वोभूते मनुज-व्याघ्राश्छन्न-वासार्थम् उद्यताः ॥ ३० ॥  
 पृथक्छास्त्रविदः सर्वे सर्वे मन्त्रविशारदाः।  
 संधिविग्रहकालज्ञा मन्त्राय समुपाविशन् ॥ ३१ ॥
 </details>

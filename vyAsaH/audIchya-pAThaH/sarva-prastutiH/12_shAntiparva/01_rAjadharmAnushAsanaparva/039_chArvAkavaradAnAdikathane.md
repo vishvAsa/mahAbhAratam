@@ -182,7 +182,7 @@ Sweet to the ear, that sacred sound was highly gratifying to the friends and wel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो देवाः समेताश्च ब्रह्माणमिदमब्रुवन्।  
+ततो देवाः समेताश्च ब्रह्माणम् इदम् अब्रुवन्।  
 वधाय रक्षसस्तस्य बलविप्रकृतास्तदा ॥ ७ ॥
 </details>
 
@@ -239,7 +239,7 @@ A little while after when the Brahmanas had become silent, a Rakshasa of the nam
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा दुर्योधनो नाम सखास्य भविता नृषु।  
-तस्य स्नेहावबद्धोऽसौ ब्राह्मणानवमंस्यते ॥ ९ ॥
+तस्य स्नेहावबद्धोऽसौ ब्राह्मणान् अवमंस्यते ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -263,7 +263,7 @@ He was a friend of Duryodhana and stood therein the garb of a religious mendican
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रैनं रुषिता विप्रा विप्रकारप्रधर्षिताः।  
+तत्रैनं रुषिता विप्रा विप्रकार-प्रधर्षिताः।  
 धक्ष्यन्ति वाग्बलाः पापं ततो नाशं गमिष्यति ॥ १० ॥
 </details>
 

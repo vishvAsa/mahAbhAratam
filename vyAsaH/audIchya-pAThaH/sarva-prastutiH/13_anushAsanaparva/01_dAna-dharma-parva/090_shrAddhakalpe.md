@@ -120,7 +120,7 @@ Hence, one should, approaching them, make gifts unto all Brahmanas (without any 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्राद्धे त्वथ महाराज परीक्षेद् ब्राह्मणान् बुधः।  
-कुलशीलवयोरूपैर्विद्ययाभिजनेन च ॥ ४ ॥
+कुलशीलवयो रूपैर् विद्ययाभिजनेन च ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -185,8 +185,8 @@ Amongst the Brahmanas there are some that pollute the line and some that sanctif
 श्वभिश्च यः परिक्रामेद् यः शुना दष्ट एव च।  
 परिवित्तिश्च यश्च स्याद् दुश्चर्मा गुरुतल्पगः ॥ १० ॥  
 कुशीलवो देवलको नक्षत्रैर्यश्च जीवति।  
-ईदृशैर्ब्राह्मणैर्भुक्तमपांक्तेयैर्युधिष्ठिर ॥ ११ ॥  
-रक्षांसि गच्छते हव्यमित्याहुर्ब्रह्मवादिनः ।
+ईदृशैर् ब्राह्मणैर् भुक्तमपांक्तेयैर्युधिष्ठिर ॥ ११ ॥  
+रक्षांसि गच्छते हव्यम् इत्याहुर्ब्रह्म-वादिनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -339,7 +339,7 @@ That man of little intelligence who makes gifts of such articles unto such men k
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञानपूर्वं तु ये तेभ्यः प्रयच्छन्त्यल्पबुद्धयः।  
+ज्ञानपूर्वं तु ये तेभ्यः प्रयच्छन्त्य् अल्प-बुद्धयः।  
 पुरीषं भुञ्जते तेषां पितरः प्रेत्य निश्चयः ॥ १६ ॥
 </details>
 
@@ -477,7 +477,7 @@ Whatever offerings made at Sraddhas are eaten by one with his head wrapped round
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्वानश्च पंक्तिदूषाश्च नावेक्षेरन् कथंचन।  
-तस्मात् परिसृते दद्यात् तिलांश्चान्ववकीरयेत् ॥ २१ ॥
+तस्मात् परिसृते दद्यात् तिलांश् चान्ववकीरयेत् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -605,7 +605,7 @@ Do thou find them out by examination. All those Brahmanas that are cleansed by k
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पांक्तेयांस्तु प्रवक्ष्यामि ज्ञेयास्ते पंक्तिपावनाः।  
-त्रिणाचिकेतः पञ्चाग्निस्त्रिसुपर्णः षडंगवित् ॥ २६ ॥
+त्रिणाचिकेतः पञ्चाग्निस् त्रि-सुपर्णः षडंगवित् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -634,7 +634,7 @@ He that is conversant with the three Nachiketas, he that has set up the five sac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मदेयानुसंतानश्छन्दोगो ज्येष्ठसामगः ।  
+ब्रह्मदेयानुसंतानश् छन्दोगो ज्येष्ठसामगः ।  
 मातापित्रोर्यश्च वश्यः श्रत्रियों दशपूरुषः ॥ २७ ॥
 </details>
 
@@ -717,7 +717,7 @@ He who reads the Atharva-siras, who is devoted to the observance of Brahmacharya
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ये च पुण्येषु तीर्थेषु अभिषेककृतश्रमाः।  
-मखेषु च समन्त्रेषु भवन्त्यवभृथप्लुताः ॥ ३० ॥  
+मखेषु च समन्त्रेषु भवन्त्य्-अवभृथ-प्लुताः ॥ ३० ॥  
 अक्रोधना ह्यचपलाः क्षान्ता दान्ता जितेन्द्रियाः।  
 सर्वभूतहिता ये च श्राद्धेष्वेतान् निमन्त्रयेत् ॥ ३१ ॥
 </details>
@@ -774,7 +774,7 @@ Anything given to these becomes inexhaustible. These indeed, are sanctifiers of 
 अधीत्य च यथान्यायं विधिवत् तस्य कारिणः।  
 उपपन्नो गुरुकुले सत्यवादी सहस्रशः ॥ ३५ ॥  
 अग्र्याः सर्वेषु वेदेषु सर्वप्रवचनेषु च।  
-यावदेते प्रपश्यन्ति पंक्त्यास्तावत्पुनन्त्युत ॥ ३६ ॥
+यावदेते प्रपश्यन्ति पंक्त्यास् तावत्पुनन्त्युत ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -849,7 +849,7 @@ They that are conversant with Bhashyas, they also that are devoted to grammatica
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनृत्विगनुपाध्यायः स चेदग्रासनं व्रजेत् ॥ ३८ ॥  
-ऋत्विग्भिरभ्यनुज्ञातः पंक्त्या हरति दुष्कृतम्।
+ऋत्विग्भिर् अभ्यनुज्ञातः पंक्त्या हरति दुष्कृतम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -884,7 +884,7 @@ And because they sanctify all who sit in the line, therefore are they called san
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ चेद् वेदवित् सर्वैः पंक्तिदोषैर्विवर्जितः ॥ ३९ ॥  
+अथ चेद् वेदवित् सर्वैः पंक्ति-दोषैर् विवर्जितः ॥ ३९ ॥  
 न च स्यात् पतितो राजन् पंक्तिपावन एव सः।
 </details>
 
@@ -921,7 +921,7 @@ Utterers of Brahma say that even a single person that happens to be the descenda
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात् सर्वप्रयत्नेन परीक्ष्यामन्त्रयेद् द्विजान् ॥ ४० ॥  
-स्वकर्मनिरतानन्यान् कुले जातान् बहुश्रुतान्।
+स्व-कर्म-निरतानन्यान् कुले जातान् बहुश्रुतान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1079,7 +1079,7 @@ As seed sown on a sterile soil does not sprout forth, or as one that has not sow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणो ह्यनधीयानस्तृणाग्निरिव शाम्यति ।  
+ब्राह्मणो ह्यनधीयानस्तृणाग्निर् इव शाम्यति ।  
 तस्मै श्राद्धं न दातव्यं न हि भस्मनि हूयते॥४५॥
 </details>
 

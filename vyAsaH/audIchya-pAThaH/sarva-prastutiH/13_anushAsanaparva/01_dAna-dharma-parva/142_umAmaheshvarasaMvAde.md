@@ -125,7 +125,7 @@ _भगवान् महेश्वरने कहा—_ देवि! (ग
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संसिद्धैर्नियमैः सद्भिर्वनवासमुपागतैः ।  
+संसिद्धैर्नियमैः सद्भिर् वन-वासम् उपागतैः ।  
 वानप्रस्थैरिदं कर्म कर्तव्यं शृणु यादृशम् ॥ ५ ॥
 </details>
 
@@ -221,7 +221,7 @@ Listen then to what the acts are that should be practised by righteous recluses 
 
 कल्योत्थानं च शौचं च सर्वदेवप्रणामनम्।  
 शकृदालेपनं काये त्यक्तदोषप्रमादता ॥  
-सायम्प्रातश्चाभिषेकं चाग्निहोत्रं यथाविधि ।  
+सायम्प्रातश् चाभिषेकं चाग्निहोत्रं यथाविधि ।  
 काले शौचं च कार्यं च जटावल्कलधारणम्॥  
 सततं वनचर्या च समित्कुसुमकारणात्।  
 नीवाराग्रयणं काले शाकमूलोपचायनम् ॥  
@@ -252,7 +252,7 @@ Listen then to what the acts are that should be practised by righteous recluses 
 अतिथीनामाभिमुख्यं तत्परत्वं च सर्वदा॥  
 पाद्यासनाभ्यां सम्पूज्य तथाहारनिमन्त्रणम् ।  
 अग्राम्यपचनं काले पितृदेवार्चनं तथा॥  
-पश्चादतिथिसत्कारस्तस्य धर्माः सनातनाः ।
+पश्चाद् अतिथि-सत्कारस् तस्य धर्माः सनातनाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -365,7 +365,7 @@ Performing ablutions thrice a day, worshipping the Pitris and the deities, pouri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योगचर्याकृतैः सिद्धैः कामक्रोधविवर्जितैः ।  
-वीरशय्यामुपासद्भिर्वीरस्थानोपसेविभिः ॥ ८ ॥
+वीर-शय्यामुपासद्भिर् वीर-स्थानोपसेविभिः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -395,7 +395,7 @@ Having gone through the practices of Yoga and become crowned with (ascetic) succ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युक्तैर्योगवहैः सद्भिर्ग्रीष्मे पञ्चतपैस्तथा ।  
-मण्डूकयोगनियतैर्यथान्यायं निषेविभिः ॥ ९ ॥
+मण्डूक-योग-नियतैर् यथा-न्यायं निषेविभिः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -449,8 +449,8 @@ Observant of the excellent ordinances relating to Yoga, sitting in summer in the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अब्भक्षैर्वायुभक्षैश्च शैवलोत्तरभोजनैः ।  
-अश्मकुट्टैस्तथा दान्तैः सम्प्रक्षालैस्तथापरैः ॥ ११ ॥
+अब्भक्षैर् वायु-भक्षैश् च शैवलोत्तरभोजनैः ।  
+अश्मकुट्टैस्तथा दान्तैः सम्प्रक्षालैस् तथापरैः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -474,7 +474,7 @@ Even thus do they pass their lives for the measure of time allotted to them, acc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चीरवल्कलसंवीतैर्मृगचर्मनिवासिभिः ।  
+चीर-वल्कल-संवीतैर् मृग-चर्म-निवासिभिः ।  
 कार्या यात्रा यथाकालं यथाधर्मं यथाविधि ॥ १२ ॥
 </details>
 
@@ -505,7 +505,7 @@ Indeed, these forest recluses entering into woods and forests live within them a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वननित्यैर्वनचरैर्वनस्थैर्वनगोचरैः ।  
+वन-नित्यैर् वन-चरैर् वनस्थैर्वन-गोचरैः ।  
 वनं गुरुमिवासाद्य वस्तव्यं वनजीविभिः ॥ १३ ॥
 </details>
 
@@ -579,7 +579,7 @@ A due observance of the rules about distribution (in respect of time) of the fiv
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विमुक्ता दारसंयोगैर्विमुक्ताः सर्वसंकरैः ।  
+विमुक्ता दार-संयोगैर् विमुक्ताः सर्वसंकरैः ।  
 विमुक्ताः सर्वपापैश्च चरन्ति मुनयो वने ॥ १६ ॥
 </details>
 
@@ -625,7 +625,7 @@ Do thou recite it to me.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मलोकं महापुण्यं सोमलोकं च शाश्वतम्।  
-गच्छन्ति मुनयः सिद्धाः सत्यधर्मव्यपाश्रयाः ॥ १८ ॥
+गच्छन्ति मुनयः सिद्धाः सत्य-धर्म-व्यपाश्रयाः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -832,7 +832,7 @@ Indeed, if those duties are observed, they that observe them, attain to the rewa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये च दम्पतिधर्माणः स्वदारनियतेन्द्रियाः।  
+ये च दम्पतिधर्माणः स्वदार-नियतेन्द्रियाः।  
 चरन्ति विधिवद् दृष्टं तदनुकालाभिगामिनः ॥ २५ ॥  
 तेषामृषिकृतो धर्मो धर्मिणामुपपद्यते ।  
 न कामकारात् कामोऽन्यः संसेव्यो धर्मदर्शिभिः ॥ २६ ॥
@@ -884,7 +884,7 @@ Indeed, if those duties are observed, they that observe them, attain to the rewa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वभूतानुकम्पी यः सर्वभूतार्जवव्रतः ।  
+सर्वभूतानुकम्पी यः सर्व-भूतार्जव-व्रतः ।  
 सर्वभूतात्मभूतश्च स वै धर्मेण युज्यते ॥ २८ ॥
 </details>
 
@@ -999,7 +999,7 @@ Verily, that person who shows compassion to all creatures, who adopts as a vow a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यपेततन्द्रिर्धर्मात्मा शक्त्या सत्पथमाश्रितः ।  
+व्यपेत-तन्द्रिर् धर्मात्मा शक्त्या सत्पथमाश्रितः ।  
 चारित्रपरमो बुद्धो ब्रह्मभूयाय कल्पते ॥ ३३ ॥
 </details>
 
@@ -1055,7 +1055,7 @@ _उमादेवी बोलीं—_ सबको मान देने�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मं यायावराणां त्वं शृणु भामिनि तत्परा॥  
-व्रतोपवासशुद्धाङ्गास्तीर्थस्नानपरायणाः ।
+व्रतोपवासशुद्धाङ्गास् तीर्थ-स्नान-परायणाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1124,9 +1124,9 @@ The man who is always devoted to sincerity of behaviour, succeeds in attaining t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र ते भोगसंयुक्ता दिव्यगन्धसमन्विताः॥  
+तत्र ते भोगसंयुक्ता दिव्य-गन्ध-समन्विताः॥  
 दिव्यभूषणसंयुक्ता विमानवरसंयुताः ।  
-विचरन्ति यथाकामं दिव्यस्त्रीगणसंयुताः ॥  
+विचरन्ति यथाकामं दिव्यस्त्री-गण-संयुताः ॥  
 एतत् ते कथितं देवि किं भूयः श्रोतुमिच्छसि॥
 </details>
 
@@ -1311,7 +1311,7 @@ _श्रीमहेश्वरने कहा—_ शुभेक्षण�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्मकुट्टास्तथान्ये च दन्तोलूखलिनस्तथा ।  
-शीर्णपर्णाशिनश्चान्ये उञ्छवृत्तास्तथा परे ॥  
+शीर्ण-पर्णाशिनश् चान्ये उञ्छवृत्तास्तथा परे ॥  
 कपोतवृत्तयश्चान्ये कापोतीं वृत्तिमास्थिताः ।  
 पशुप्रचारनिरताः फेनपाश्च तथा परे॥  
 मृगवन्मृगचर्यायां संचरन्ति तथा परे।
@@ -1361,7 +1361,7 @@ By what course of duties, O god, do those ascetics who are attached to their res
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संचरन्ति तपो घोरं व्याधिमृत्युविवर्जिताः॥  
+संचरन्ति तपो घोरं व्याधिमृत्यु-विवर्जिताः॥  
 स्ववशादेव ते मृत्युं भीषयन्ति च नित्यशः॥  
 इन्द्रलोके तथा तेषां निर्मिता भोगसंचयाः।  
 अमरैः समतां यान्ति देववद्भोगसंयुताः॥
@@ -1385,7 +1385,7 @@ By what course of duties, O god, do those ascetics who are attached to their res
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वराप्सरोभिः संयुक्ताश्चिरकालमनिन्दिते ।  
+वराप्सरोभिः संयुक्ताश् चिर-कालम् अनिन्दिते ।  
 एतत् ते कथितं देवि भूयः श्रीतुं किमिच्छसि॥
 </details>
 
@@ -1410,7 +1410,7 @@ By what course of duties, O god, do those ascetics who are attached to their res
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भगवन् श्रोतुमिच्छामि वालखिल्यांस्तपोधनान् ॥
+भगवन् श्रोतुमिच्छामि वालखिल्यांस्त-पोधनान् ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1730,7 +1730,7 @@ That man who subsists upon the moss he gathers and the fallen leaves of trees th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वायुभक्षोऽम्बुभक्षो वा फलमूलाशनोऽपि वा।  
-यक्षेष्वैश्वर्यमाधाय मोदतेऽप्सरसां गणैः ॥ ४२ ॥
+यक्षेष्व् ऐश्वर्यम् आधाय मोदतेऽप्सरसां गणैः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1774,7 +1774,7 @@ That man who subsists upon either air or water, or fruits and roots, attains in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आहारनियमं कुत्वा मुनिर्द्वादशवार्षिकम् ।  
+आहारनियमं कुत्वा मुनिर् द्वादश-वार्षिकम् ।  
 मरुं संसाध्य यत्नेन राजा भवति पार्थिवः ॥ ४४ ॥
 </details>
 

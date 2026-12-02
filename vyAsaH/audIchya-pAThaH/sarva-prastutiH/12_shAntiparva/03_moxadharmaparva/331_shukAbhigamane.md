@@ -49,7 +49,7 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वभावाद् यत्नमातिष्ठेद् यत्नवान् नावसीदति।  
-जरामरणरोगेभ्यः प्रियमात्मानमुद्धरेत् ॥ २ ॥
+जरामरणरोगेभ्यः प्रियम् आत्मानम् उद्धरेत् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -356,7 +356,7 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केषाञ्चित् पुत्रकामानामनुसंतानमिच्छताम् ।  
+केषाञ्चित् पुत्र-कामानाम् अनुसंतानम् इच्छताम् ।  
 सिद्धौ प्रयतमानानां न चाण्डमुपजायते ॥ १६ ॥
 </details>
 
@@ -376,7 +376,7 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गर्भाच्चोद्विजमानानां क्रुद्धादाशीविषादिव ।  
+गर्भाच् चोद्विजमानानां क्रुद्धादाशीविषादिव ।  
 आयुष्मान् जायते पुत्रः कथं प्रेत इवाभवत् ॥ १७ ॥
 </details>
 
@@ -492,7 +492,7 @@ Such persons have never to shed tears, (at anything that may happen). When any s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शीघ्रं परशरीराणि च्छिन्नबीजं शरीरिणम्।  
-प्राणिनं प्राणसंरोधे मांसश्लेष्मविवेष्टितम् ॥ २१ ॥
+प्राणिनं प्राणसंरोधे मांस-श्लेष्म-विवेष्टितम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -703,7 +703,7 @@ When such a man departs from this world, men of wisdom never indulge in any sorr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याधिभिर्मथ्यमानानां त्यजतां विपुलं धनम्।  
+व्याधिभिर् मथ्यमानानां त्यजतां विपुलं धनम्।  
 वेदनां नापकर्षन्ति यतमानाश्चिकित्सकाः ॥ ३० ॥
 </details>
 
@@ -898,7 +898,7 @@ All combinations are destined to end in dissolution.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐश्वर्यमदमत्तांश्च मत्तान् मद्यमदेन च।  
+ऐश्वर्यम् अदमत्तांश्च मत्तान् मद्यमदेन च।  
 अप्रमत्ताः शठान् शूरा विक्रान्ताः पर्युपासते ॥ ३९ ॥
 </details>
 
@@ -974,7 +974,7 @@ Union is sure to end in disunion anti life is certain to end in death.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वेषामृद्धिकामानामन्ये रथपुरःसराः ।  
+सर्वेषाम् ऋद्धि-कामानाम् अन्ये रथपुरःसराः ।  
 मनुष्याश्च गतस्त्रीकाः शतशो विविधस्त्रियः ॥ ४२ ॥
 </details>
 
@@ -1045,7 +1045,7 @@ Thirst is unquenchable. Contentment is the highest happiness.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् ते परमं गुह्यमाख्यातमृषिसत्तम।  
+एतत् ते परमं गुह्यम् आख्यात् अमृषि-सत्तम।  
 येन देवाः परित्यज्य मर्त्यलोकं दिवं गताः ॥ ४५ ॥
 </details>
 
@@ -1313,7 +1313,7 @@ One should seek to dispel sorrow by beginning one's operations with cheerfulness
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रविस्तु संतापयते लोकान् रश्मिभिरुल्बणैः।  
-सर्वतस्तेज आदत्ते नित्यमक्षयमण्डलः ॥ ५६ ॥
+सर्वतस्तेज आदत्ते नित्यम् अक्षयमण्डलः ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1338,7 +1338,7 @@ The rich and the poor alike find nothing in sound and touch and form and scent a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो मे रोचते गन्तुमादित्यं दीप्ततेजसम्।  
-अत्र वत्स्यामि दुर्धर्षो निःशङ्केनान्तरात्मना ॥ ५७ ॥
+अत्र वत्स्यामि दुर्धर्षो निःशङ्केना-न्तरात्मना ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1492,7 +1492,7 @@ That man who is pleased with his own Soul who is devoted to Yoga, who depends up
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निरपेक्षः शुको भूत्वा निःस्नेहो मुक्तसंशयः।  
-मोक्षमेवानुसंचिन्त्य गमनाय मनो दधे ॥ ६४ ॥
+मोक्षम् एवानुसंचिन्त्य गमनाय मनो दधे ॥ ६४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

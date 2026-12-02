@@ -318,7 +318,7 @@ And Satyaki, pierced by the Kuru king, looked exceedingly resplendent as blood c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सात्वतेन च बाणौघैर्निर्विद्धस्तनयस्तव ।  
+सात्वतेन च बाणौघैर् निर्विद्धस् तनयस् तव ।  
 शातकुम्भमयापीडो बभौ यूप इवोच्छ्रितः ॥ १३ ॥
 </details>
 
@@ -370,7 +370,7 @@ Then Madhava, O king, in that battle, cut off with razor-faced arrow, smiling th
 
 अथैनं छिन्नधन्वानं शरैर्बहुभिसचिनोत् ।  
 निर्भिन्नश्च शरैस्तेन द्विषता क्षिप्रकारिणा ॥ १५ ॥  
-नामृष्यत रणे राजा शत्रोर्विजयलक्षणम्।
+नामृष्यत रणे राजा शत्रोर् विजय-लक्षणम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -428,7 +428,7 @@ And then he pierced the bowless king with countless arrows.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽतिविद्धो बलवता तव पुत्रेण धन्विना ॥ १७ ॥  
-अमर्षवशमापन्नस्तव पुत्रमपीडयत् ।
+अमर्ष-वशम् आपन्न-स्तव पुत्रमपीडयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -546,7 +546,7 @@ And with a few arrows he also felled the king's standard adorned with a jewelled
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हत्वा तु चतुरो वाहांश्चतुर्भिर्निशितैः शरैः।  
+हत्वा तु चतुरो वाहांश् चतुर्भिर्निशितैः शरैः।  
 सारथिं पातयामास क्षुरप्रेण महायशाः ॥ २२ ॥
 </details>
 
@@ -707,7 +707,7 @@ Hearing that uproar, the mighty car-warrior Kritavarman quickly proceeded to tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमापतन्तं सम्प्रेक्ष्य व्यादितास्यमिवान्तकम् ॥ २८ ॥  
+तमापतन्तं सम्प्रेक्ष्य व्यादितास्यम् इवान्तकम् ॥ २८ ॥  
 युयुधानो महाराज यन्तारमिदमब्रवीत् ।
 </details>
 
@@ -827,7 +827,7 @@ Then those two tigers among men, both inflamed with rage, and both resembling fi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतवर्मा तु शैनेयं षड्विंशत्या समार्पयत् ॥ ३२ ॥  
-निशितैः सायकैस्तीक्ष्णैर्यन्तारं चास्य पञ्चभिः।
+निशितैः सायकैस् तीक्ष्णैर् यन्तारं चास्य पञ्चभिः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1123,7 +1123,7 @@ That lion-toothed hero of immeasurable prowess, that bull among men, afflicted b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहस्रबाहुसदृशमक्षोभ्यमिव सागरम् ।  
+सहस्र-बाहु-सदृश-मक्षोभ्यम् इव सागरम् ।  
 निवार्य कृतवर्माणं सात्यकिः प्रययौ ततः ॥ ४३ ॥
 </details>
 
@@ -1148,8 +1148,8 @@ Having thus resisted Kritavarman who resembled the thousand-armed Arjuna of old,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-खड्गशक्तिधनुःकीर्णां गजाश्वरथसंकुलाम् ।  
-प्रवर्तितोग्ररुधिरां शतशः क्षत्रियर्षभैः ॥ ४४ ॥  
+खड्ग-शक्ति-धनुःकीर्णां गजाश्वरथसंकुलाम् ।  
+प्रवर्तितो ग्र-रुधिरां शतशः क्षत्रियर्षभैः ॥ ४४ ॥  
 प्रेक्षतां सर्वसैन्यानां मध्येन शिनिपुङ्गवः।  
 अभ्यागाद्‌वाहिनीं हित्वा वृत्रहेवासुरीं चमूम् ॥ ४५ ॥
 </details>

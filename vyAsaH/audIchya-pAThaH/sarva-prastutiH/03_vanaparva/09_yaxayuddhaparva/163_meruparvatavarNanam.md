@@ -23,7 +23,7 @@ title_full = "163 धौम्यका युधिष्ठिरको मे
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सूर्योदये धौम्यः कृत्वाऽऽह्निकमरिंदम।  
+ततः सूर्योदये धौम्यः कृत्वाऽऽह्निकम् अरिंदम।  
 आर्ष्टिषेणेन सहितः पाण्डवानभ्यवर्तत ॥ १ ॥
 </details>
 
@@ -48,8 +48,8 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेऽभिवाद्यार्ष्टिषेणस्य पादौ धौम्यस्य चैव ह।  
-ततः प्राञ्जलयः सर्वे ब्राह्मणांस्तानपूजयन् ॥ २ ॥
+ते ऽभिवाद्यार्ष्टिषेणस्य पादौ धौम्यस्य चैव ह।  
+ततः प्राञ्जलयः सर्वे ब्राह्मणांस् तानपूजयन् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -145,7 +145,7 @@ O Pandava, Indra and Vaisravana preside over this point graced with woods and fo
 
 एतदाहुर्महेन्द्रस्य राज्ञो वैश्रवणस्य च।  
 ऋषयः सर्वधर्मज्ञाः सद्म तात मनीषिणः ॥ ६ ॥  
-अतश्चोद्यन्तमादित्यमुपतिष्ठन्ति वै प्रजाः ।  
+अतश् चोद्यन्तमादित्यमुपतिष्ठन्ति वै प्रजाः ।  
 ऋषयश्चापि धर्मज्ञाः सिद्धाः साध्याश्च देवताः ॥ ७ ॥
 </details>
 
@@ -197,7 +197,7 @@ And the twice-born ones, and the sages versed in the duties, and the Sidhas, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् संयमनं पुण्यमतीवाद्भुतदर्शनम् ।  
+एतत् संयमनं पुण्यम् अतीवाद्भुत-दर्शनम् ।  
 प्रेतराजस्य भवनमृद्ध्या परमया युतम् ॥ ९ ॥
 </details>
 
@@ -228,7 +228,7 @@ And that lord of all living beings, king Yama, conversant with duty, presideth o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यं प्राप्य सविता राजन् सत्येन प्रतितिष्ठति।  
-अस्तं पर्वतराजानमेतमाहुर्मनीषिणः ॥ १० ॥  
+अस्तं पर्वतराजानमेतमाहुर् मनीषिणः ॥ १० ॥  
 एतं पर्वतराजानं समुद्रं च महोदधिम्।  
 आवसन् वरुणो राजा भूतानि परिरक्षति ॥ ११ ॥
 </details>
@@ -387,7 +387,7 @@ And, O child, here it is that the seven celestial rishis with Vasishtha at their
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देशं विरजसं पश्य मेरोः शिखरमुत्तमम्।  
-यत्रात्मतृप्तैरध्यास्ते देवैः सह पितामहः ॥ १६ ॥
+यत्रात्म-तृप्तैर् अध्यास् ते देवैः सह पितामहः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -462,7 +462,7 @@ And next to the abode of Brahma is visible the region of him who is said to be t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राच्यां नारायणस्थानं मेरावतिविराजते ।  
-यत्र भूतेश्वरस्तात सर्वप्रकृतिरात्मभूः ॥ २० ॥  
+यत्र भूतेश्वरस्तात सर्व-प्रकृतिर् आत्म-भूः ॥ २० ॥  
 भासयन् सर्वभूतानि सुश्रियाभिविराजते ।  
 नात्र ब्रह्मर्षयस्तात कुत एव महर्षयः ॥ २१ ॥  
 प्राप्नुवन्ति गतिं ह्येतां यतीनां भावितात्मनाम्।  
@@ -535,7 +535,7 @@ And, O Pandu's son, (at that place) luminaries cannot shine by him; there that l
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परेण तपसा युक्ता भाविताः कर्मभिः शुभैः।  
-योगसिद्धा महात्मानस्तमोमोहविवर्जिताः ॥ २४ ॥  
+योगसिद्धा महात्मानस् तमो-मोह-विवर्जिताः ॥ २४ ॥  
 तत्र गत्वा पुनर्नेमं लोकमायान्ति भारत।  
 स्वयम्भुवं महात्मानं देवदेवं सनातनम् ॥ २५ ॥
 </details>
@@ -563,7 +563,7 @@ And, O Bharata, repairing thither, and attaining that universal Soul--the self-c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्थानमेतन्महाभाग ध्रुवमक्षयमव्ययम् ।  
+स्थानमेतन्महाभाग ध्रुव-मक्षयम् अव्ययम् ।  
 ईश्वरस्य सदा ह्येतत् प्रणमात्र युधिष्ठिर ॥ २६ ॥
 </details>
 
@@ -636,7 +636,7 @@ And, O son of the Kurus, the Sun and the Moon every day go round this Meru, cour
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतं ज्योतींषि सर्वाणि प्रकर्षन् भगवानपि।  
-कुरुते वितमस्कर्मा आदित्योऽभिप्रदक्षिणम् ॥ २९ ॥
+कुरुते वितमस्कर्मा आदित्यो ऽभिप्रदक्षिणम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -737,7 +737,7 @@ Then again nearing the Meru, the divine Sun (ever) intent on the good of all bei
 एवमेतं त्वतिक्रम्य महामेरुमतन्द्रितः ।  
 भावयन् सर्वभूतानि पुनर्गच्छति मन्दरम् ॥ ३३ ॥  
 तथा तमिस्रहा देवो मयूखैर्भावयञ्जगत्।  
-मार्गमेतदसम्बाधमादित्यः परिवर्तते ॥ ३४ ॥
+मार्गमेतदसम्बाधम् आदित्यः परिवर्तते ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -841,7 +841,7 @@ Thence, returning through unknown regions, that divine effulgent one causeth sho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमेष चरन् पार्थ कालचक्रमतन्द्रितः।  
+एवमेष चरन् पार्थ काल-चक्रम् अतन्द्रितः।  
 प्रकर्षन् सर्वभूतानि सविता परिवर्तते ॥ ४० ॥
 </details>
 

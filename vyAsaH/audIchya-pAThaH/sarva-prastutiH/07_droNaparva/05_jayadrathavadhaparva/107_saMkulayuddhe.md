@@ -23,7 +23,7 @@ title_full = "107 कौरव-सेनाके क्षेमधूर्त
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बृहत्क्षत्रमथायान्तं कैकेयं दृढविक्रमम् ।  
+बृहत्-क्षत्रमथायान्तं कैकेयं दृढविक्रमम् ।  
 क्षेमधूर्तिर्महाराज विव्याधोरसि मार्गणैः ॥ १ ॥
 </details>
 
@@ -237,7 +237,7 @@ Indeed, those two tigers among men fought with each other, like two leaders of e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ परस्परमासाद्य शरदंष्ट्रौ तरस्विनौ।  
-शरैरनेकसाहस्रैरन्योन्यमभिजघ्नतुः ॥ १० ॥
+शरैर् अनेक-साहस्रैर् अन्योन्यम् अभिजघ्नतुः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -307,7 +307,7 @@ Deserving to be witnessed, it became highly wonderful.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् युद्धमासीत् तुमुलं प्रेक्षणीयं विशाम्पते।  
-सिद्धचारणसंघानां विस्मयाद्भुतदर्शनम् ॥ १३ ॥
+सिद्धचारणसंघानां विस्मयाद्भुत-दर्शनम् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -413,7 +413,7 @@ Bending with his hands, O Bharata, that dart of fierce energy towards the car of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तया तु वीरघातिन्या शक्त्या त्वभिहतो भृशम्।  
-निर्भिन्नहृदयस्तूर्णं निपपात रथान्महीम् ॥ १७ ॥
+निर्भिन्न-हृदयस्तूर्णं निपपात रथान्महीम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -510,7 +510,7 @@ Upon the fall of that hero, that mighty car-warrior among the Trigartas, thy arm
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं रणे रभसं दृष्ट्वा सहदेवं महाबलम्।  
-दुर्मुखो नवभिर्बाणैस्ताडयामास भारत ॥ २१ ॥
+दुर्मुखो नवभिर्बाणैस् ताडयामास भारत ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -537,7 +537,7 @@ holding the mighty Durmukha fighting furiously, Sahadeva, then, O Bharata, once 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्मुखस्य तु भल्लेन छित्त्वा केतुं महाबलः।  
-जघान चतुरो वाहांश्चतुर्भिर्निशितैः शरैः ॥ २२ ॥
+जघान चतुरो वाहांश् चतुर्भिर्निशितैः शरैः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -744,7 +744,7 @@ Beholding that mighty car-warrior, viz., prince Niramitra slain, loud cries of O
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नकुलस्ते सुतं राजन् विकर्णं पृथुलोचनम्।  
-मुहूर्ताज्जितवाल्ँलोके तदद्भुतमिवाभवत् ॥ ३० ॥
+मुहूर्ताज् जितवाल्ँलोके तदद्भुतमिवाभवत् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -800,7 +800,7 @@ Vyaghradatta, by means of his straight shafts, made Satyaki invisible with his s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् निवार्य शरान् शूरः शैनेयः कृतहस्तवत्।  
-साश्वसूतध्वजं बाणैर्व्याघ्रदत्तमपातयत् ॥ ३२ ॥
+साश्वसूतध्वजं बाणैर् व्याघ्र-दत्तम् अपातयत् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -882,8 +882,8 @@ Scattering their shafts and lances by thousands, and sharp arrows and spears and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तांस्तु सर्वान् स बलवान् सात्यकिर्युद्धदुर्मदः ॥ ३५ ॥  
-नातिकृच्छ्राद्धसन्नेव विजिग्ये पुरुषर्षभः ।
+तांस्तु सर्वान् स बलवान् सात्यकिर्-युद्ध-दुर्मदः ॥ ३५ ॥  
+नातिकृच्छ्राद्ध-सन्नेव विजिग्ये पुरुषर्षभः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

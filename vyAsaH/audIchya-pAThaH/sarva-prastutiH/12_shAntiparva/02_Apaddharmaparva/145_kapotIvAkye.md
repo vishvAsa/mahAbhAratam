@@ -317,7 +317,7 @@ Thou hast progeny. O bird, casting off all kindness for thy own body, therefore,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मत्कृते मा च संतापं कुर्वीथास्त्वं विहङ्गम।  
-शरीरयात्राकृत्यर्थमन्यान् दारानुपैष्यसि ॥ १३ ॥
+शरीरयात्राकृत्य्-अर्थम् अन्यान् दारानुपैष्यसि ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

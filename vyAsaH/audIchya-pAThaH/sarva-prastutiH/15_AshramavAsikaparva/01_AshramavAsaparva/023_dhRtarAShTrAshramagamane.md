@@ -24,7 +24,7 @@ title_full = "023 सेनासहित पाण्डवोंकी या
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आज्ञापयामास ततः सेनां भरतसत्तमः।  
-अर्जुनप्रमुखैर्गुप्तां लोकपालोपमैर्नरैः ॥ १ ॥
+अर्जुन-प्रमुखैर् गुप्तां लोकपालोपमैर्नरैः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -74,7 +74,7 @@ Afflicted with deep grief, they failed to derive pleasure from anything.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 केचिद् यानैर्नरा जग्मुः केचिदश्वैर्महाजवैः।  
-काञ्चनैश्च रथैः केचिज्ज्वलितज्वलनोपमैः ॥ ३ ॥
+काञ्चनैश्च रथैः केचिज्ज्वलित-ज्वलनोपमैः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -201,8 +201,8 @@ When morning came, O monarch, the king set out, with a large train of women and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजैश्चाचलसंकाशैर्भीमकर्मा वृकोदरः ।  
-सज्जयन्त्रायुधोपेतैः प्रययौ पवनात्मजः ॥ ९ ॥
+गजैश् चाचल-संकाशैर् भीम-कर्मा वृकोदरः ।  
+सज्ज-यन्त्रायुधोपेतैः प्रययौ पवनात्मजः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -252,7 +252,7 @@ The twin sons of Madri proceeded on two fleet steeds, well cased in mail, well p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्जुनश्च महातेजा रथेनादित्यवर्चसा ।  
-वशी श्वेतैर्हयैर्युक्तैर्दिव्येनान्वगमन्नृपम् ॥ ११ ॥
+वशी श्वेतैर् हयैर् युक्तैर् दिव्येनान्वगमन्नृपम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -277,7 +277,7 @@ Arjuna of mighty energy, with senses under control, proceeded on an excellent ca
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रौपदीप्रमुखाश्चापि स्त्रीसंघाः शिबिकायुताः ।  
-स्त्र्यध्यक्षगुप्ताः प्रययुर्विसृजन्तोऽमितं वसु ॥ १२ ॥
+स्त्र्यध्यक्षगुप्ताः प्रययुर् विसृजन्तो ऽमितं वसु ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -301,7 +301,7 @@ The ladies of the royal household, headed by Draupadi, proceeded in closed litte
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समृद्धरथहस्त्यश्वं वेणुवीणानुनादितम् ।  
+समृद्ध-रथ-हस्त्यश्वं वेणुवीणानुनादितम् ।  
 शुशुभे पाण्डवं सैन्यं तत् तदा भरतर्षभ ॥ १३ ॥
 </details>
 

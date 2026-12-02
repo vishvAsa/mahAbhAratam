@@ -95,7 +95,7 @@ Casting his eyes around in wonder he saw Valakhilya Rishis hanging therefrom wit
 तपोरतान् लम्बमानान् ब्रह्मर्षीनभिवीक्ष्य सः ॥ ३ ॥  
 हन्यादेतान् सम्पतन्ती शाखेत्यथ विचिन्त्य सः।  
 नखैर्दृढतरं वीरः संगृह्य गजकच्छपौ ॥ ४ ॥  
-स तद्विनाशसंत्रासादभिपत्य खगाधिपः ।  
+स तद् विनाश-संत्रासादभिपत्य खगाधिपः ।  
 शाखामास्येन जग्राह तेषामेवान्ववेक्षया ॥ ५ ॥
 </details>
 
@@ -244,7 +244,7 @@ Desiring as he did to save the Valakhilyas, he saw not a spot whereon to sit. At
 ददर्श कश्यपं तत्र पितरं तपसि स्थितम्।  
 ददर्श तं पिता चापि दिव्यरूपं विहंगमम् ॥ १० ॥  
 तेजोवीर्यबलोपेतं मनोमारुतरंहसम् ।  
-शैलशृङ्गप्रतीकाशं ब्रह्मदण्डमिवोद्यतम् ॥ ११ ॥
+शैलशृङ्गप्रतीकाशं ब्रह्म-दण्डम् इवोद्यतम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -271,7 +271,7 @@ There he saw his father Kasyapa engaged in ascetic devotions.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अचिन्त्यमनभिध्येयं सर्वभूतभयंकरम् ।  
-महावीर्यधरं रौद्रं साक्षादग्निमिवोद्यतम् ॥ १२ ॥
+महावीर्यधरं रौद्रं साक्षाद्-अग्निम् इवोद्यतम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -482,7 +482,7 @@ _उग्रश्रवाजी कहते हैं—_ भगवान्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तेष्वपयातेषु पितरं विनतासुतः ।  
-शाखाव्याक्षिप्तवदनः पर्यपृच्छत कश्यपम् ॥ १९ ॥
+शाखा-व्याक्षिप्त-वदनः पर्यपृच्छत कश्यपम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -536,8 +536,8 @@ O illustrious one, indicate to me some region without human beings.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो निःपुरुषं शैलं हिमसंरुद्धकन्दरम्।  
-अगम्यं मनसाप्यन्यैस्तस्याचख्यौ स कश्यपः ॥ २१ ॥
+ततो निःपुरुषं शैलं हिम-संरुद्ध-कन्दरम्।  
+अगम्यं मनसाप्य् अन्यैस् तस्याचख्यौ स कश्यपः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -748,7 +748,7 @@ And going according to the directions of his father to that mountain almost in a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते हेमविकचा भूमौ युताः पर्वतधातुभिः।  
-व्यराजञ्छाखिनस्तत्र सूर्यांशुप्रतिरञ्जिताः ॥ २९ ॥
+व्यराजञ्छाखिनस् तत्र सूर्यांशु-प्रतिरञ्जिताः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -798,7 +798,7 @@ And going according to the directions of his father to that mountain almost in a
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावुभौ भक्षयित्वा तु स तार्क्ष्यः कूर्मकुञ्जरौ।  
-ततः पर्वतकूटाग्रादुत्पपात महाजवः ॥ ३१ ॥
+ततः पर्वत-कूटाग्रादुत्पपात महाजवः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -932,8 +932,8 @@ And even he who was the god of gods shed showers of blood.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रजांसि मुकुटान्येषामुत्थितानि व्यधर्षयन् ।  
-ततस्त्राससमुद्विग्नः सह देवैः शतक्रतुः।  
+रजांसि मुकुटान्य् एषाम् उत्थितानि व्यधर्षयन् ।  
+ततस् त्रास-समुद्विग्नः सह देवैः शतक्रतुः।  
 उत्पातान् दारुणान् पश्यन्नित्युवाच बृहस्पतिम् ॥ ३८ ॥
 </details>
 
@@ -1029,7 +1029,7 @@ _बृहस्पतिजीने कहा—_ देवराज इन्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समर्थो बलिनां श्रेष्ठो हर्तुं सोमं विहंगमः।  
-सर्वं सम्भावयाम्यस्मिन्नसाध्यमपि साधयेत् ॥ ४२ ॥
+सर्वं सम्भावयाम्य् अस्मिन्नसाध्यम् अपि साधयेत् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1232,7 +1232,7 @@ So ends the thirtieth section in the Astika Parva of the Adi Parva.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तैः शस्त्रैर्भानुमद्भिस्ते दिव्याभरणभूषिताः ।  
-भानुमन्तः सुरगणास्तस्थुर्विगतकल्मषाः ॥ ५० ॥
+भानुमन्तः सुर-गणास्तस्थुर्-विगत-कल्मषाः ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1251,10 +1251,10 @@ So ends the thirtieth section in the Astika Parva of the Adi Parva.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुपमबलवीर्यतेजसो  
+अनुपम-बल-वीर्य-तेजसो  
 धृतमनसः परिरक्षणेऽमृतस्य ।  
 असुरपुरविदारणाः सुरा  
-ज्वलनसमिद्धवपुःप्रकाशिनः ॥ ५१ ॥
+ज्वलन-समिद्ध-वपुः-प्रकाशिनः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1283,7 +1283,7 @@ So ends the thirtieth section in the Astika Parva of the Adi Parva.
 इति समरवरं सुराः स्थितास्ते  
 परिघसहस्रशतैः समाकुलम् ।  
 विगलितमिव चाम्बरान्तरं  
-तपनमरीचिविकाशितं बभासे ॥ ५२ ॥
+तपन-मरीचि-विकाशितं बभासे ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

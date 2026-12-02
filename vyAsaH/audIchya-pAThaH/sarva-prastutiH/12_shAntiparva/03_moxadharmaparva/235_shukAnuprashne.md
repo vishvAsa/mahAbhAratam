@@ -266,8 +266,8 @@ Indeed, having subdued both lust and wrath, and having washed away all his sins,
 
 ज्ञानागमेन कर्माणि कुर्वन् कर्मसु सिध्यति।  
 पञ्चेन्द्रियजलां घोरां लोभकूलां सुदुस्तराम् ॥ ११ ॥  
-मन्युपङ्कामनाधृष्यां नदीं तरति बुद्धिमान्।  
-कालमभ्युद्यतं पश्येन्नित्यमत्यन्तमोहनम् ॥ १२ ॥
+मन्य्-उपङ्कामना-धृष्यां नदीं तरति बुद्धिमान्।  
+कालमभ्युद्यतं पश्येन् नित्यम् अत्यन्त-मोहनम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -412,7 +412,7 @@ Persons possessed of wisdom and patience always succeed in crossing this awful r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संशयं स तु कामात्मा चलचित्तोऽल्पचेतनः।  
+संशयं स तु कामात्मा चल-चित्तो ऽल्पचेतनः।  
 अप्राज्ञो न तरत्येनं यो ह्यास्ते न स गच्छति॥२०॥
 </details>
 
@@ -457,7 +457,7 @@ That only the man of wisdom succeeds in crossing this stream and not he that is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादुन्मज्जनस्यार्थे प्रयतेत विचक्षणः ।  
+तस्माद् उन्मज्जनस्यार्थे प्रयतेत विचक्षणः ।  
 एतदुन्मज्जनं तस्य यदयं ब्राह्मणो भवेत् ॥ २२ ॥
 </details>
 
@@ -477,7 +477,7 @@ That only the man of wisdom succeeds in crossing this stream and not he that is 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवदातेषु संजातस्त्रिसंदेहस्त्रिकर्मकृत् ।  
+अवदातेषु संजातस् त्रि-संदेहस् त्रि-कर्म-कृत् ।  
 तस्मादुन्मज्जने तिष्ठेत् प्रज्ञया निस्तरेद् यथा ॥ २३ ॥
 </details>
 
@@ -530,7 +530,7 @@ Hence the man destitute of wisdom never succeeds in crossing that river. He also
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वर्तेत तेषु गृहवानक्रुद्ध्यन्ननसूयकः ।  
+वर्तेत तेषु गृह-वानक्रुद्ध्य्-अन्ननसूयकः ।  
 पञ्चभिः सततं यज्ञैर्विघसाशी यजेत च ॥ २५ ॥
 </details>
 
@@ -581,7 +581,7 @@ Such a man is sure to cross it aided by the raft of wisdom.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुतिविज्ञानतत्त्वज्ञः शिष्टाचारो विचक्षणः ।  
+श्रुति-विज्ञान-तत्त्व-ज्ञः शिष्टाचारो विचक्षणः ।  
 स्वधर्मेण क्रियावांश्च कर्मणा सोऽप्यसंकरः ॥ २७ ॥
 </details>
 
@@ -602,7 +602,7 @@ Such a man is sure to cross it aided by the raft of wisdom.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रियावान् श्रद्दधानो हि दान्तः प्राज्ञोऽनसूयकः।  
-धर्माधर्मविशेषज्ञः सर्वं तरति दुस्तरम् ॥ २८ ॥
+धर्माधर्म-विशेषज्ञः सर्वं तरति दुस्तरम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

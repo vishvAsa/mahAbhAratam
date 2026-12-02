@@ -23,7 +23,7 @@ title_full = "014 अश्वत्थामाके अस्त्रका 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इङ्गितेनैव दाशार्हस्तमभिप्रायमादितः ।  
+इङ्गितेनैव दाशार्हस्-तमभिप्रायमादितः ।  
 द्रौणेर्बुद्ध्वा महाबाहुरर्जुनं प्रत्यभाषत ॥ १ ॥
 </details>
 
@@ -79,7 +79,7 @@ Addressing Arjuna, he said, ‘O Arjuna, O son of Pandu, the time is come for th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भ्रातॄणामात्मनश्चैव परित्राणाय भारत ।  
-विसृजैतत् त्वमप्याजावस्त्रमस्त्रनिवारणम् ॥ ३ ॥
+विसृजैतत् त्वमप्याजा-वस्त्रमस्त्र-निवारणम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -131,7 +131,7 @@ Thus addressed by Keshava, Arjuna, that slayer of hostile heroes, quickly alight
 पूर्वमाचार्यपुत्राय ततोऽनन्तरमात्मने ।  
 भ्रातृभ्यश्चैव सर्वेभ्यः स्वस्तीत्युक्त्वा परंतपः ॥ ५ ॥  
 देवताभ्यो नमस्कृत्य गुरुभ्यश्चैव सर्वशः।  
-उत्ससर्ज शिवं ध्यायन्नस्त्रमस्त्रेण शाम्यताम् ॥ ६ ॥
+उत्ससर्ज शिवं ध्यायन्न् अस्त्रम् अस्त्रेण शाम्यताम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -301,7 +301,7 @@ Then the two great rishis, Narada, who is the soul of every creature, and the gr
 
 उभौ शमयितुं वीरौ भारद्वाजधनंजयौ ॥ १२ ॥  
 तौ मुनी सर्वधर्मज्ञौ सर्वभूतहितैषिणौ।  
-दीप्तयोरस्त्रयोर्मध्ये स्थितौ परमतेजसौ ॥ १३ ॥
+दीप्तयोर् अस्त्रयोर् मध्ये स्थितौ परमतेजसौ ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -334,7 +334,7 @@ The two rishis sought to pacify the two heroes Ashvatthama and Dhananjaya. Conve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदन्तरमथाधृष्यावुपगम्य यशस्विनौ ।  
+तद् अन्तर-मथाधृष्यावुपगम्य यशस्विनौ ।  
 आस्तामृषिवरौ तत्र ज्वलिताविव पावकौ ॥ १४ ॥
 </details>
 

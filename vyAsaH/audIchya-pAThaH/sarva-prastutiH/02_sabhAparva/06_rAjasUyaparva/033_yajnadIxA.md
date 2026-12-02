@@ -56,7 +56,7 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्भिर्भीमसेनाद्यैर्भ्रातृभिः सहितो नृपः ।  
+चतुर्भिर्भीम-सेनाद्यैर् भ्रातृभिः सहितो नृपः ।  
 अनुगृह्य प्रजाः सर्वाः सर्ववर्णानगोपयत्॥
 </details>
 
@@ -250,7 +250,7 @@ O king, during those days even robbers and cheats never spoke lies amongst thems
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवर्षं चातिवर्षं च व्याधिपावकमूर्च्छनम्।  
+अवर्षं चातिवर्षं च व्याधिपावक-मूर्च्छनम्।  
 सर्वमेतत् तदा नासीद् धर्मनित्ये युधिष्ठिरे ॥ ५ ॥
 </details>
 
@@ -322,7 +322,7 @@ And the son of Kunti, ascertaining the state of his treasury and the extent of h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्म्यैर्धनागमैस्तस्य ववृधे निचयो महान्।  
+धर्म्यैर्धनागमैस् तस्य ववृधे निचयो महान्।  
 कर्तुं यस्य न शक्येत क्षयो वर्षशतैरपि ॥ ७ ॥
 </details>
 
@@ -469,7 +469,7 @@ While they were thus talking, Hari (Krishna), that omniscient and ancient one, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राकारः सर्ववृष्णीनामापत्स्वभयदोऽरिहा ।  
+प्राकारः सर्व-वृष्णीनामापत्स्वभयदो ऽरिहा ।  
 बलाधिकारे निक्षिप्य सम्यगानकदुन्दुभिम् ॥ १२ ॥  
 उच्चावचमुपादाय धर्मराजाय माधवः ।  
 धनौघं पुरुषव्याघ्रो बलेन महताऽऽवृतः ॥ १३ ॥
@@ -529,7 +529,7 @@ Khandava, himself surrounded by a mighty host and filling the atmosphere with th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूर्णमापूरयंस्तेषां द्विषच्छोकावहोऽभवत् ।  
+पूर्णम् आपूरयंस्तेषां द्विषच्छोकावहो ऽभवत् ।  
 असूर्यमिव सूर्येण निवातमिव वायुना।  
 कृष्णेन समुपेतेन जहृषे भारतं पुरम् ॥ १५ ॥
 </details>
@@ -598,7 +598,7 @@ Approaching him joyfully and receiving him with due respect, Yudhishthira enquir
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वत्कृते पृथिवी सर्वा मद्वशे कृष्ण वर्तते।  
-धनं च बहु वार्ष्णेय त्वत्प्रसादादुपार्जितम् ॥ १८ ॥
+धनं च बहु वार्ष्णेय त्वत्-प्रसादाद् उपार्जितम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -869,7 +869,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्त्वाज्ञापयामास पाण्डवोऽरिनिबर्हणः ।  
+ततस्त्वाज्ञापयामास पाण्डवो ऽरिनिबर्हणः ।  
 सहदेवं युधां श्रेष्ठं मन्त्रिणश्चैव सर्वशः ॥ २७ ॥
 </details>
 
@@ -1072,7 +1072,7 @@ The son of Satyavati became himself the Brahma of that sacrifice. And that bull 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-याज्ञवल्क्यो बभूवाथ ब्रह्मिष्ठोऽध्वर्युसत्तमः ।  
+याज्ञवल्क्यो बभूवाथ ब्रह्मिष्ठो ऽध्वर्युसत्तमः ।  
 पैलो होता वसोः पुत्रो धौम्येन सहितोऽभवत् ॥ ३५ ॥
 </details>
 
@@ -1305,8 +1305,8 @@ Then, O Bharata, the Brahmanas at the proper time installed Yudhishthira the son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भ्रातृभिर्ज्ञातिभिश्चैव सुहृद्भिः सचिवैः सह।  
-क्षत्रियैश्च मनुष्येन्द्रैर्नानादेशसमागतैः ॥ ४५ ॥  
+भ्रातृभिर् ज्ञातिभिश्चैव सुहृद्भिः सचिवैः सह।  
+क्षत्रियैश्च मनुष्येन्द्रैर् नाना-देश-समागतैः ॥ ४५ ॥  
 अमात्यैश्च नरश्रेष्ठो धर्मो विग्रहवानिव।
 </details>
 
@@ -1338,7 +1338,7 @@ And after the ceremony of installation was over, that foremost of men, the virtu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आजग्मुर्ब्राह्मणास्तत्र विषयेभ्यस्ततस्ततः ॥ ४६ ॥  
+आजग्मुर् ब्राह्मणास् तत्र विषयेभ्यस् ततस् ततः ॥ ४६ ॥  
 सर्वविद्यासु निष्णाता वेदवेदाङ्गपारगाः ।
 </details>
 
@@ -1369,9 +1369,9 @@ Numerous Brahmanas, well-skilled in all branches of knowledge and versed in the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषामावसथांश्चक्रुर्धर्मराजस्य शासनात् ॥ ४७ ॥  
-बह्वन्नाच्छादनैर्युक्तान् सगणानां पृथक् पृथक्।  
-सर्वर्तुगुणसम्पन्नान् शिल्पिनोऽथ सहस्रशः ॥ ४८ ॥
+तेषामावसथांश्चक्रुर् धर्मराजस्य शासनात् ॥ ४७ ॥  
+बह्वन्नाच्छादनैर् युक्तान् सगणानां पृथक् पृथक्।  
+सर्वर्तु-गुण-सम्पन्नान् शिल्पिनोऽथ सहस्रशः ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

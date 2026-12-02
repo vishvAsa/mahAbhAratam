@@ -172,7 +172,7 @@ It is said that Virtue is sought for the protection of the body, and Wealth is f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्माच्छरीरसंगुप्तिर्धर्मार्थं चार्थ उच्यते ।  
+धर्माच्छरीर-संगुप्तिर् धर्मार्थं चार्थ उच्यते ।  
 कामो रतिफलश्चात्र सर्वे ते च रजस्वलाः ॥ ६ ॥
 </details>
 
@@ -202,7 +202,7 @@ Pleasure is only the gratification of the senses. All the three have, therefore,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संनिकृष्टांश्चरेदेतान् न चैतान् मनसा त्यजेत्।  
+संनिकृष्टांश् चरेदेतान् न चैतान् मनसा त्यजेत्।  
 विमुक्तस्तपसा सर्वान् धर्मादीन् कामनैष्ठिकान् ॥ ७ ॥
 </details>
 
@@ -258,7 +258,7 @@ One should not cast them off even mentally. If Virtue, Wealth, and Pleasure are 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थार्थमन्यद् भवति विपरीतमथापरम् ।  
-अनर्थार्थमवाप्यार्थमन्यत्राद्योपकारकम् ।  
+अनर्थार्थम् अवाप्यार्थम् अन्यत्राद्योपकारकम् ।  
 बुद्ध्याबुद्धिरिहार्थे न तदज्ञाननिकृष्टया ॥ ९ ॥
 </details>
 
@@ -314,8 +314,8 @@ The aim of the triple aggregate is towards emancipation. Would that man could ob
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
-कामन्दकस्य संवादमाङ्गरिष्ठस्य चोभयोः ॥ ११ ॥
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
+कामन्दकस्य संवादम् आङ्गरिष्ठस्य चोभयोः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -344,7 +344,7 @@ There is again a contrary opinion (for some say that Wealth is earned through ch
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कामन्दमृषिमासीनमभिवाद्य नराधिपः ।  
+कामन्दम् ऋषि-मासीनम् अभिवाद्य नराधिपः ।  
 आङ्गरिष्ठोऽथ पप्रच्छ कृत्वा समयपर्ययम् ॥ १२ ॥
 </details>
 
@@ -407,7 +407,7 @@ If again a man impelled by ignorance, does what is sinful in the belief that he 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्मं धर्म इति च योऽज्ञानादाचरेन्नरः।  
+अधर्मं धर्म इति च योऽज्ञानाद् आचरेन्नरः।  
 तं चापि प्रथितं लोके कथं राजा निवर्तयेत् ॥ १४ ॥
 </details>
 
@@ -438,7 +438,7 @@ If again a man impelled by ignorance, does what is sinful in the belief that he 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यो धर्मार्थौ परित्यज्य काममेवानुवर्तते।  
-स धर्मार्थपरित्यागात् प्रज्ञानाशमिहार्च्छति ॥ १५ ॥
+स धर्मार्थपरित्यागात् प्रज्ञा-नाशम् इहार्च्छति ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

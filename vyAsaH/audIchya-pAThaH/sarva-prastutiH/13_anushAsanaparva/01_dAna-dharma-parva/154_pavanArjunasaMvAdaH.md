@@ -303,7 +303,7 @@ Her sire Soma regarded Utathya to be the fittest of husbands for her. The famous
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत आहूय सोतथ्यं ददावत्रिर्यशस्विनीम्।  
+तत आहूय सोतथ्यं ददावत्रिर् यशस्विनीम्।  
 भार्यार्थे स च जग्राह विधिवद् भूरिदक्षिणः ॥ १२ ॥
 </details>
 
@@ -485,7 +485,7 @@ It was adorned with six hundred thousand lakes. There is no mansion that can be 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति श्रुत्वा वचस्तस्य सोऽथ तं वरुणोऽब्रवीत् ॥ २० ॥  
-ममैषा सुप्रिया भार्या नैनामुत्स्रष्टुमुत्सहे।
+ममैषा सुप्रिया भार्या नैनाम् उत्स्रष्टुम् उत्सहे।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -598,7 +598,7 @@ Hearing these words of Narada, Angiras became inflamed with wrath. Endued with w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पीयमाने तु सर्वस्मिंस्तोयेऽपि सलिलेश्वरः।  
-सुहृद्भिर्भिक्षमाणोऽपि नैवामुञ्चत तां तदा ॥ २४ ॥
+सुहृद्भिर्भिक्षमाणो ऽपि नैवामुञ्चत तां तदा ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

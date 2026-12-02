@@ -171,7 +171,7 @@ Then both the Pandava and the Kaurava troops broke, changed positions, and fled 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुमानेन संज्ञाभिर्नामगोत्रैश्च संयुगे ।  
+अनुमानेन संज्ञाभिर् नाम-गोत्रैश् च संयुगे ।  
 वर्तते च तथा युद्धं तत्र तत्र विशाम्पते ॥ ७ ॥
 </details>
 
@@ -252,7 +252,7 @@ And so the formidable array of the Pandava also, protected by Savyasachin, and w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सेनाग्रादपि निष्पत्य प्रायुध्यंस्तत्र मानवाः।  
-उभयोः सेनयो राजन् व्यतिषक्तरथद्विपाः ॥ १० ॥
+उभयोः सेनयो राजन् व्यतिषक्तरथद्-विपाः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -372,7 +372,7 @@ And large bodies of infantry, inspired with wrath towards one another, cheerfull
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्ये द्विरददन्ताग्रनिर्भिन्नहृदया रणे ।  
+अन्ये द्विरददन्ताग्र-निर्भिन्न-हृदया रणे ।  
 वेमुश्च रुधिरं वीरा निःश्वसन्तः समन्ततः ॥ १५ ॥
 </details>
 
@@ -393,7 +393,7 @@ And large bodies of infantry, inspired with wrath towards one another, cheerfull
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कश्चित् करिविषाणस्थो वीरो रणविशारदः।  
-प्रावेपच्छक्तिनिर्भिन्नो गजशिक्षास्त्रवेदिना ॥ १६ ॥
+प्रावेपच्छक्ति-निर्भिन्नो गजशिक्षास्त्रवेदिना ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -594,10 +594,10 @@ And drenched with human blood, the earthy dust disappeared.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्वजैस्तत्रापविद्धैश्च कार्मुकैस्तोमरैस्तथा ।  
+ध्वजैस् तत्राप विद्धैश् च कार्मुकैस्तोमरैस्तथा ।  
 प्रासैस्तथा गदाभिश्च परिघैः कम्पनैस्तथा ॥ २४ ॥  
 शक्तिभिः कवचैश्चित्रैः कणपैरङ्कुशैरपि ।  
-निस्त्रिंशैर्विमलैश्चापि स्वर्णपुङ्खैः शरैस्तथा ॥ २५ ॥  
+निस्त्रिंशैर् विमलैश् चापि स्वर्णपुङ्खैः शरैस्तथा ॥ २५ ॥  
 परिस्तोमैः कुथाभिश्च कम्बलैश्च महाधनैः।  
 भूर्भाति भरतश्रेष्ठ स्रग्दामैरिव चित्रिता ॥ २६ ॥
 </details>
@@ -735,7 +735,7 @@ And innumerable headless trunks rose up all around indicating, O Bharata, of the
 
 ततो भीष्मश्च द्रोणश्च सैन्धवश्च जयद्रथः।  
 पुरुमित्रो जयो भोजः शल्यश्चापि ससौबलः ॥ ३१ ॥  
-एते समरदुर्धर्षाः सिंहतुल्यपराक्रमाः ।  
+एते समरदुर्धर्षाः सिंह-तुल्य-पराक्रमाः ।  
 पाण्डवानामनीकानि बभञ्जुः स्म पुनः पुनः ॥ ३२ ॥
 </details>
 
@@ -880,7 +880,7 @@ Then thy son Duryodhana, supported by a thousand cars, rushed to battle with the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पाण्डवाः सर्वे महत्या सेनया सह।  
-द्रोणभीष्मौ रणे यत्तौ प्रत्युद्ययुररिंदमौ ॥ ३८ ॥
+द्रोणभीष्मौ रणे यत्तौ प्रत्युद्ययुर् अरिंदमौ ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

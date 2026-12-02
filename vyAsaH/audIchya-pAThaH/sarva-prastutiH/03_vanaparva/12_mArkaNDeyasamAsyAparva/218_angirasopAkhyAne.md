@@ -53,7 +53,7 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बृहत्कीर्तिर्बृहज्ज्योतिर्बृहद्ब्रह्मा बृहन्मनाः ।  
+बृहत्-कीर्तिर् बृहज्-ज्योतिर् बृहद् ब्रह्मा बृहन्मनाः ।  
 बृहन्मन्त्रो बृहद्भासस्तथा राजन् बृहस्पतिः ॥ २ ॥
 </details>
 
@@ -120,7 +120,7 @@ Bhanumati was his first-born daughter. She was the most beautiful of all his chi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूतानामेव सर्वेषां यस्यां रागस्तदाभवत्।  
-रागाद्रागेति यामाहुर्द्वितीयाङ्गिरसः सुता ॥ ४ ॥
+रागाद्रागेति यामाहुर् द्वितीयाङ्गिरसः सुता ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -149,7 +149,7 @@ Angiras's second daughter was called Raga. She was so named because she was the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यां कपर्दिसुतामाहुर्दृश्यादृश्येति देहिनः ।  
+यां कपर्दि-सुतामाहुर् दृश्यादृश्येति देहिनः ।  
 तनुत्वात् सा सिनीवाली तृतीयाङ्गिरसः सुता ॥ ५ ॥
 </details>
 
@@ -185,7 +185,7 @@ Siniwali was the third daughter of Angiras. Her body was of such slender make th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्यत्यर्चिष्मती भाभिर्हविर्भिश्च हविष्मती ।  
-षष्ठीमङ्गिरसः कन्यां पुण्यामाहुर्महिष्मतीम् ॥ ६ ॥
+षष्ठीमङ्गिरसः कन्यां पुण्यामाहुर्-महिष्मतीम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

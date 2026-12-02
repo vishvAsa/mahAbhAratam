@@ -80,7 +80,7 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वसिष्ठस्याश्रमे विप्रा भक्षितास्तैर्दुरात्मभिः ।  
+वसिष्ठस्याश्रमे विप्रा भक्षितास् तैर् दुरात्मभिः ।  
 अशीतिः शतमष्टौ च नव चान्ये तपस्विनः ॥ ३ ॥
 </details>
 
@@ -144,7 +144,7 @@ And, proceeding to the asylum of Chyavana that was inhabited by many Brahmachari
 
 एवं रात्रौ स्म कुर्वन्ति विविशुश्चार्णवं दिवा।  
 भरद्वाजाश्रमे चैव नियता ब्रह्मचारिणः ॥ ५ ॥  
-वाय्वाहाराम्बुभक्षाश्च विंशतिः संनिषूदिताः ।  
+वाय्व्-आहाराम्बु-भक्षाश् च विंशतिः संनिषूदिताः ।  
 एवं क्रमेण सर्वांस्तानाश्रमान् दानवास्तदा ॥ ६ ॥  
 निशायां परिबाधन्ते मत्ता भुजबलाश्रयात्।  
 कालोपसृष्टाः कालेया घ्नन्तो द्विजगणान् बहून् ॥ ७ ॥  
@@ -211,7 +211,7 @@ And they slew a full score of Brahmanas of subdued souls and leading a Brahmacha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षीणमांसैर्विरुधिरैर्विमज्जान्त्रैर्विसंधिभिः ।  
+क्षीणमांसैर् विरुधिरैर्विमज्जान्त्रैर् विसंधिभिः ।  
 आकीर्णैराबभौ भूमिः शङ्खानामिव राशिभिः ॥ १० ॥
 </details>
 
@@ -236,8 +236,8 @@ And they slew a full score of Brahmanas of subdued souls and leading a Brahmacha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कलशैर्विप्रविद्धैश्च स्रुवैर्भग्नैस्तथैव च ।  
-विकीर्णैरग्निहोत्रैश्च भूर्बभूव समावृता ॥ ११ ॥
+कलशैर् विप्र-विद्धैश् च स्रुवैर्भग्नैस्तथैव च ।  
+विकीर्णैर् अग्निहोत्रैश् च भूर्बभूव समावृता ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -272,7 +272,7 @@ And every morning people saw the dead bodies of Munis emaciated with frugal diet
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निःस्वाध्यायवषट्‌कारं नष्टयज्ञोत्सवक्रियम् ।  
+निःस्वाध्यायवषट्‌कारं नष्ट-यज्ञोत्सव-क्रियम् ।  
 जगदासीन्निरुत्साहं कालेयभयपीडितम् ॥ १२ ॥
 </details>
 
@@ -319,7 +319,7 @@ And here and there lay on the ground heaps of bones like masses of conch shells.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केचिद् गुहाः प्रविविशुर्निर्झरांश्चापरे तथा।  
+केचिद् गुहाः प्रविविशुर् निर्झरांश् चापरे तथा।  
 अपरे मरणोद्विग्ना भयात् प्राणान् समुत्सृजन् ॥ १४ ॥
 </details>
 
@@ -399,7 +399,7 @@ And the universe afflicted with the terror of the Kalakeyas, being destitute of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जगत्युपशमं याते नष्टयज्ञोत्सवक्रिये ।  
+जगत्युपशमं याते नष्ट-यज्ञोत्सवक्रिये ।  
 आजग्मुः परमामार्तिं त्रिदशा मनुजेश्वर ॥ १७ ॥
 </details>
 

@@ -344,8 +344,8 @@ Then Narada, after having accosted the Rishis with the Island-born for their fir
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिष्ट्या मुक्तस्तु संग्रामादस्माल्लोकभयंकरात् ।  
-क्षत्रधर्मरतश्चापि कच्चिन्मोदसि पाण्डव ॥ ११ ॥
+दिष्ट्या मुक्तस्तु संग्रामाद् अस्माल् लोक-भयंकरात् ।  
+क्षत्र-धर्म-रतश्चापि कच्चिन्मोदसि पाण्डव ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -548,7 +548,7 @@ This Draupadi, again, who is ever engaged in doing what is agreeable to us, bere
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदमन्यत् तु भगवन् यत् त्वां वक्ष्यामि नारद।  
-मन्त्रसंवरणेनास्मि कुन्त्या दुःखेन योजितः ॥ १८ ॥
+मन्त्र-संवरणेनास्मि कुन्त्या दुःखेन योजितः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -618,7 +618,7 @@ That hero who had the strength of ten thousand elephants, who in this world was 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तोयकर्मणि तं कुन्ती कथयामास सूर्यजम्।  
-पुत्रं सर्वगुणोपेतमवकीर्णं जले पुरा ॥ २२ ॥
+पुत्रं सर्व-गुणोपेतमवकीर्णं जले पुरा ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -647,7 +647,7 @@ Whilst we were offering oblations of water unto the dead, Kunti spoke of him as 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मञ्जूषायां समाधाय गङ्गास्रोतस्यमज्जयत् ।  
+मञ्जूषायां समाधाय गङ्गास्रोतस्य् अमज्जयत् ।  
 यं सूतपुत्रं लोकोऽयं राधेयं चाभ्यमन्यत ॥ २३ ॥  
 स ज्येष्ठपुत्रः कुन्त्या वै भ्रातास्माकं च मातृजः।
 </details>
@@ -1080,8 +1080,8 @@ Indeed, at Pritha's words I have come to know that Karna was the eldest born! Ha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णार्जुनसहायोऽहं जयेयमपि वासवम् ।  
-सभायां क्लिश्यमानस्य धार्तराष्ट्रैर्दुरात्मभिः ॥ ३९ ॥  
+कर्णार्जुन-सहायो ऽहं जयेयमपि वासवम् ।  
+सभायां क्लिश्यमानस्य धार्तराष्ट्रैर् दुरात्मभिः ॥ ३९ ॥  
 सहसोत्पतितः क्रोधः कर्णं दृष्ट्वा प्रशाम्यति।
 </details>
 
@@ -1149,7 +1149,7 @@ Even while listening to the harsh and bitter words of Karna himself on that occa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुन्त्या हि सदृशौ पादौ कर्णस्येति मतिर्मम।  
-सादृश्यहेतुमन्विच्छन् पृथायास्तस्य चैव ह ॥ ४२ ॥  
+सादृश्य-हेतुमन्विच्छन् पृथायास्तस्य चैव ह ॥ ४२ ॥  
 कारणं नाधिगच्छामि कथंचिदपि चिन्तयन्।
 </details>
 

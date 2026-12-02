@@ -111,7 +111,7 @@ The descendants of Pratipa and Santanu, with their fierce troops and their allie
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनो मदेनैष क्षेमं राष्ट्रादपोहति।  
-विषाणं गौरिव मदात् स्वयमारुजतेऽऽत्मनः ॥ ३ ॥
+विषाणं गौरिव मदात् स्वयम् आरुजते ऽऽत्मनः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,7 +312,7 @@ Listen, ye sons of Santanu, ye descendants of Pratipa, who are now in this assem
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदा मन्युं पाण्डवोऽजातशत्रु-  
-र्न संयच्छेदक्षमदाभिभूतः ।  
+र्न संयच् छेद-क्षमदाभिभूतः ।  
 वृकोदरः सव्यसाची यमौ च  
 कोऽत्र द्वीपः स्यात् तुमुले वस्तदानीम् ॥ ८ ॥
 </details>
@@ -347,7 +347,7 @@ When Ajatasatru, the son of Pandu, intoxicated with dice, giveth way to his wrat
 
 महाराज प्रभवस्त्वं धनानां  
 पुरा द्यूतान्मनसा यावदिच्छेः ।  
-बहुवित्तान् पाण्डवांश्चेज्जयस्त्वं  
+बहुवित्तान् पाण्डवांश् चेज् जयस् त्वं  
 किं ते तत् स्याद् वसु विन्देह पार्थान् ॥ ९ ॥
 </details>
 

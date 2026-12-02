@@ -24,7 +24,7 @@ title_full = "292 पराशरगीता-धर्मोपार्जि�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कः कस्य चोपकुरुते कश्च कस्मै प्रयच्छति।  
-प्राणी करोत्ययं कर्म सर्वमात्मार्थमात्मना ॥ १ ॥
+प्राणी करोत्ययं कर्म सर्वम् आत्मार्थम् आत्मना ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -121,7 +121,7 @@ All sinful acts that are committed unconsciously or in ignorance are destroyed b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न धर्मार्थी नृशंसेन कर्मणा धनमर्जयेत्।  
-शक्तितः सर्वकार्याणि कुर्यान्नर्द्धिमनुस्मरेत् ॥ ५ ॥
+शक्तितः सर्वकार्याणि कुर्यान्नर्द्धि-मनुस्मरेत् ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -166,7 +166,7 @@ A sinful act, however, that is committed knowingly, produces much sorrow.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रन्तिदेवेन लोकेष्टा सिद्धिः प्राप्ता महात्मना।  
-फलपत्रैरथो मूलैर्मुनीनर्चितवांश्च सः ॥ ७ ॥
+फलपत्रैरथो मूलैर् मुनीन् अर्चितवांश् च सः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -215,8 +215,8 @@ Through sin the very vision of the sinner becomes perverse, and he confounds his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवतातिथिभृत्येभ्यः पितृभ्यश्चात्मनस्तथा ।  
-ऋणवान् जायते मर्त्यस्तस्मादनृणतां व्रजेत् ॥ ९ ॥
+देवतातिथिभृत्येभ्यः पितृभ्यश्चात्मनस् तथा ।  
+ऋणवान् जायते मर्त्यस् तस्माद् अनृणतां व्रजेत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -313,7 +313,7 @@ As regards myself, my view is that whatever acts are done, be they righteous or 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विश्वामित्रस्य पुत्रत्वमृचीकतनयोऽगमत् ।  
+विश्वामित्रस्य पुत्रत्वमृचीकतनयो ऽगमत् ।  
 ऋग्भिः स्तुत्वा महाबाहो देवान् वै यज्ञभागिनः ॥ १३ ॥
 </details>
 
@@ -359,7 +359,7 @@ Whatever acts are done by the mind with full deliberation, produce, according to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असितो देवलश्चैव तथा नारदपर्वतौ।  
-कक्षीवान् जामदग्न्यश्च रामस्ताण्ड्यस्तथाऽऽत्मवान् ॥ १५ ॥  
+कक्षीवान् जामदग्न्यश्च रामस्-ताण्ड्यस् तथाऽऽत्मवान् ॥ १५ ॥  
 वसिष्ठो जमदग्निश्च विश्वामित्रोऽत्रिरेव च।  
 भरद्वाजो हरिश्मश्रुः कुण्डधारः श्रुतश्रवाः ॥ १६ ॥  
 एते महर्षयः स्तुत्वा विष्णुमृग्भिः समाहिताः।  
@@ -462,7 +462,7 @@ After the same manner, acts done without reflection with the aid of the understa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स चाप्यग्न्याहितो विप्रः क्रिया यस्य न हीयते।  
-श्रेयो ह्यनाहिताग्नित्वमग्निहोत्रं न निष्क्रियम् ॥ २१ ॥
+श्रेयो ह्यनाहिताग्नित्वम् अग्निहोत्रं न निष्क्रियम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

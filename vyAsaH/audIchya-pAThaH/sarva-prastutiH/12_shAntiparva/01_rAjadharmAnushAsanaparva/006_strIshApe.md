@@ -231,7 +231,7 @@ Succumbing to the influence of Time, he became resolved upon wreaking his enmity
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तो धर्मराजस्तु मात्रा बाष्पाकुलेक्षणः।  
-उवाच वाक्यं धर्मात्मा शोकव्याकुलितेन्द्रियः ॥ ९ ॥  
+उवाच वाक्यं धर्मात्मा शोक-व्याकुलितेन्द्रियः ॥ ९ ॥  
 भवत्या गूढमन्त्रत्वात् पीडितोऽस्मीत्युवाच ताम् ॥ १० ॥
 </details>
 
@@ -278,7 +278,7 @@ Thus addressed by his mother, king Yudhishthira, with tearful eyes and heart agi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स राजा पुत्रपौत्राणां सम्बन्धिसुहृदां तदा।  
-स्मरन्नुद्विग्नहृदयो बभूवोद्विग्नचेतनः ॥ १२ ॥
+स्मरन्नुद्विग्न-हृदयो बभूवोद्विग्नचेतनः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

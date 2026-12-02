@@ -133,7 +133,7 @@ There is no doubt in this. As long as Darkness and Goodness exist, so long does 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उद्रेकव्यतिरिक्तानां तेषामन्योन्यवर्तिनाम् ।  
+उद्रेकव्यतिरिक्तानां तेषामन्योन्य-वर्तिनाम् ।  
 वक्ष्यते तद् यथा न्यूनं व्यतिरिक्तं च सर्वशः ॥ ५ ॥
 </details>
 
@@ -215,7 +215,7 @@ They who abide in Passion remain in the middle. They who abide in Darkness, bein
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उद्रिक्तं च यदा सत्त्वमूर्ध्वस्रोतोगतं भवेत्।  
+उद्रिक्तं च यदा सत्त्वम् ऊर्ध्वस्रोतोगतं भवेत्।  
 अल्पं तत्र तमो ज्ञेयं रजश्चाल्पतरं तथा ॥ ८ ॥
 </details>
 
@@ -386,7 +386,7 @@ The Sun is Goodness developed, men of evil deeds represent Darkness; the heat wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राकाश्यं सत्त्वमादित्यः संतापो रजसो गुणः।  
-उपप्लवस्तु विज्ञेयस्तामसस्तस्य पर्वसु ॥ १५ ॥
+उपप्लवस्तु विज्ञेयस्तामसस् तस्य पर्वसु ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -529,7 +529,7 @@ The past, the Present. and the Future; Religion, Wealth. and Pleasure.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूतं भव्यं भविष्यं च धर्मोऽर्थः काम एव च।  
-प्राणापानावुदानश्चाप्येत एव त्रयो गुणाः ॥ २० ॥
+प्राणापानाव् उदानश् चाप्येत एव त्रयो गुणाः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -613,7 +613,7 @@ The three qualities act by turns in all things and in all circumstances. Verily,
 प्रकृतिर्विकारः प्रलयः प्रधानं प्रभवाप्ययौ ॥ २३ ॥  
 अनुद्रिक्तमनूनं वाप्यकम्पमचलं ध्रुवम् ।  
 सदसच्चैव तत् सर्वमव्यक्तं त्रिगुणा स्मृतम्।  
-ज्ञेयानि नामधेयानि नरैरध्यात्मचिन्तकैः ॥ २४ ॥
+ज्ञेयानि नामधेयानि नरैर् अध्यात्म-चिन्तकैः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

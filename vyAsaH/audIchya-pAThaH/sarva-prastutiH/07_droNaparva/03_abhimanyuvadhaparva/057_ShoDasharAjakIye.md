@@ -54,7 +54,7 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याश्वमेधे राजर्षेर्देशाद्देशात् समीयुषाम् ।  
-शिक्षाक्षरविधिज्ञानां नासीत् संख्या विपश्चिताम् ॥ २ ॥
+शिक्षाक्षर-विधि-ज्ञानां नासीत् संख्या विपश्चिताम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -103,7 +103,7 @@ These Brahmanas, purified by the Vedas, by knowledge, and by vows, and liberal a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नटनर्तकगन्धर्वैः पूर्णकैर्वर्धमानकैः ।  
+नट-नर्तक-गन्धर्वैः पूर्णकैर् वर्धमानकैः ।  
 नित्योद्योगैश्च क्रीडद्भिस्तत्र स्म परिहर्षिताः ॥ ४ ॥
 </details>
 
@@ -158,7 +158,7 @@ At each of his Sacrifices in due time he gave away as sacrificial presents ten t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धूर्युजाश्वगजारूढाः सगृहक्षेत्रगोशताः ।  
-शतं शतसहस्राणि स्वर्णमालिमहात्मनाम् ॥ ७ ॥  
+शतं शतसहस्राणि स्वर्णम् आलि-महात्मनाम् ॥ ७ ॥  
 गवां सहस्रानुचरान् दक्षिणामत्यकालयत् ।
 </details>
 
@@ -221,7 +221,7 @@ He also gave away, as sacrificial presents, a thousand times thousand maidens de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रत्नानां विविधानां च विविधांश्चान्नपर्वतान् ॥ ९ ॥  
+रत्नानां विविधानां च विविधांश् चान्नपर्वतान् ॥ ९ ॥  
 तस्मिन् संवितते यज्ञे दक्षिणामत्यकालयत्।
 </details>
 
@@ -301,9 +301,9 @@ That sacrificing king of the Angas successively performed, in the order of their
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृञ्जय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृञ्जय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरस्तुभ्यं मा पुत्रमनुतप्यथाः।  
-अयज्वानमदाक्षिण्यमभि श्वैत्येत्युदाहरत् ॥ १२ ॥
+अयज्वानम् अदाक्षिण्यम् अभि श्वैत्येत्युदाहरत् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -104,7 +104,7 @@ O monarch, the kings of the east, the south, the west, and the north, have all b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राच्याश्च दाक्षिणात्याश्च प्रतीच्योदीच्यवासिनः ।  
+प्राच्याश्च दाक्षिणात्याश्च प्रतीच्योदीच्य-वासिनः ।  
 कृताः करप्रदाः सर्वे राजानस्ते नराधिप ॥ ३ ॥
 </details>
 
@@ -393,7 +393,7 @@ Let us, therefore, O king, go and look at the sons of Pandu--them who are now di
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रूयते हि महाराज सरो द्वैतवनं प्रति।  
-वसन्तः पाण्डवाः सार्धं ब्राह्मणैर्वनवासिभिः ॥ १३ ॥
+वसन्तः पाण्डवाः सार्धं ब्राह्मणैर् वन-वासिभिः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -469,7 +469,7 @@ Thyself a sovereign and they divested of sovereignty, thyself in prosperity and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महाभिजनसम्पन्नं भद्रे महति संस्थितम्।  
-पाण्डवास्त्वाभिवीक्षन्तां ययातिमिव नाहुषम् ॥ १६ ॥
+पाण्ड-वास्त्वाभिवीक्षन्तां ययातिमिव नाहुषम् ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -530,7 +530,7 @@ Let the sons of Pandu behold thee like Yayati, the son of Nahusha, accompanied b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समस्थो विषमस्थान् हि दुर्हृदो योऽभिवीक्षते।  
-जगतीस्थानिवाद्रिस्थः किमतः परमं सुखम् ॥ १८ ॥
+जगती-स्थानिवाद्रि-स्थः किमतः परमं सुखम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -120,7 +120,7 @@ O Bharata, sink not, for thy own fault, into an ocean of calamity.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मा निमज्जीः स्वदोषेण महाप्सु त्वं हि भारत।  
-मा बालानामशिष्टानामभिमंस्था मतिं प्रभो ॥ ४ ॥
+मा बालानाम् अशिष्टानाम् अभिमंस्था मतिं प्रभो ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -262,7 +262,7 @@ But if any of the three preponderates, some remedy is enjoined (to restore the e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जटासुरात् परिक्लेशश्चित्रसेनेन चाहवः ।  
+जटासुरात् परिक्लेशश् चित्रसेनेन चाहवः ।  
 सैन्धवाच्च परिक्लेशो न तस्य स्मर्तुमिच्छसि ॥ १० ॥
 </details>
 
@@ -342,7 +342,7 @@ In this war there will be no need for any missiles, nor for friends, nor attenda
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मादभ्युपगन्तव्यं युद्धाय भरतर्षभ ।  
+तस्माद् अभ्युपगन्तव्यं युद्धाय भरतर्षभ ।  
 परमव्यक्तरूपस्य पारं युक्त्या स्वकर्मभिः ॥ १३ ॥
 </details>
 

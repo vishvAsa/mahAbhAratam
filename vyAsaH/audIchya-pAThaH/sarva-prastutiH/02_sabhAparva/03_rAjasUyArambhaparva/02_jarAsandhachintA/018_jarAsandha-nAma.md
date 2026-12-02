@@ -229,7 +229,7 @@ Thus worshipped in thy house, I daily think of doing thee some good in return.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा तु सा राजंस्तत्रैवान्तरधीयत।  
+एवमुक्त्वा तु सा राजंस् तत्रैवान्तरधीयत।  
 स संगृह्य कुमारं तं प्रविवेश गृहं नृपः ॥ ९ ॥
 </details>
 
@@ -315,7 +315,7 @@ And he said that because the child had been united by Jara, he should be called 
 
 सोऽवर्धत महातेजा मगधाधिपतेः सुतः।  
 प्रमाणबलसम्पन्नो हुताहुतिरिवानलः ।  
-मातापित्रोर्नन्दिकरः शुक्लपक्षे यथा शशी ॥ १२ ॥
+माता-पित्रोर् नन्दिकरः शुक्लपक्षे यथा शशी ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

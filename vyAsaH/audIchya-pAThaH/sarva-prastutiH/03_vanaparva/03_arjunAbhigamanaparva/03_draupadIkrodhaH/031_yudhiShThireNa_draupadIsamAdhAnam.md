@@ -36,7 +36,7 @@ title_full = "031 युधिष्ठिरद्वारा द्रौप�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वल्गु चित्रपदं श्लक्ष्णं याज्ञसेनि त्वया वचः।  
-उक्तं तच्छ्रुतमस्माभिर्नास्तिक्यं तु प्रभाषसे ॥ १ ॥
+उक्तं तच्छ्रुतमस्माभिर् नास्तिक्यं तु प्रभाषसे ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -202,7 +202,7 @@ O thou of fair hips, I act virtuously, not from the desire of reaping the fruits
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतिवादाद् वदाम्येष मा धर्ममभिशङ्किथाः।  
-धर्माभिशङ्की पुरुषस्तिर्यग्गतिपरायणः ॥ ७ ॥
+धर्माभिशङ्की पुरुषस्तिर्यग्-गति-परायणः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -269,7 +269,7 @@ The man of weak understanding who doubteth religion, virtue or the words of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेदाध्यायी धर्मपरः कुले जातो मनस्विनि।  
-स्थविरेषु स योक्तव्यो राजर्षिर्धर्मचारिभिः ॥ ९ ॥
+स्थविरेषु स योक्तव्यो राजर्षिर्धर्म-चारिभिः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -324,7 +324,7 @@ The sinful wretch, however, who doubteth religion and transgresseth the scriptur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्यक्षं हि त्वया दृष्ट ऋषिर्गच्छन् महातपाः।  
-मार्कण्डेयोऽप्रमेयात्मा धर्मेण चिरजीविता ॥ ११ ॥
+मार्कण्डेयो ऽप्रमेयात्मा धर्मेण चिरजीविता ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ Vyasa, and Vasistha and Maitreya, and Narada and Lomasa, and Suka, and other Ris
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते हि धर्ममेवादौ वर्णयन्ति सदानघे।  
-कर्तव्यममरप्रख्याः प्रत्यक्षागमबुद्धयः ॥ १४ ॥
+कर्तव्यम् अमर-प्रख्याः प्रत्यक्षागम-बुद्धयः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -496,7 +496,7 @@ It behoveth thee not, therefore, O amiable Queen, to either doubt or censure God
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मप्रमाण उन्नद्धः श्रेयसो ह्यवमन्यकः।  
-इन्द्रियप्रीतिसम्बद्धं यदिदं लोकसाक्षिकम् ।  
+इन्द्रिय-प्रीति-सम्बद्धं यदिदं लोकसाक्षिकम् ।  
 एतावन्मन्यते बालो मोहमन्यत्र गच्छति ॥ १७ ॥
 </details>
 
@@ -562,7 +562,7 @@ The fool regardeth only the external world capable of gratifying his senses, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रमाणाद्धि निवृत्तो हि वेदशास्त्रार्थनिन्दकः।  
+प्रमाणाद्धि निवृत्तो हि वेद-शास्त्रार्थ-निन्दकः।  
 कामलोभातिगो मूढो नरकं प्रतिपद्यते ॥ १९ ॥
 </details>
 
@@ -592,8 +592,8 @@ That miserable wretch is full of anxiety and acquireth not regions of bliss here
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्तु नित्यं कृतमतिर्धर्ममेवाभिपद्यते ।  
-अशङ्कमानः कल्याणि सोऽमुत्रानन्त्यमश्नुते ॥ २० ॥
+यस्तु नित्यं कृत-मतिर् धर्ममेवाभिपद्यते ।  
+अशङ्कमानः कल्याणि सो ऽमुत्रानन्त्यम् अश्नुते ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -740,7 +740,7 @@ It is certain, O handsome one, that with respect to him who regardeth not the wo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अफलो यदि धर्मः स्याच्चरितो धर्मचारिभिः।  
-अप्रतिष्ठे तमस्येतज्जगन्मज्जेदनिन्दिते ॥ २५ ॥
+अप्रतिष्ठे तमस्ये तज्जगन्मज्जेद-निन्दिते ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -797,8 +797,8 @@ It is certain, O handsome one, that with respect to him who regardeth not the wo
 तपश्च ब्रह्मचर्यं च यज्ञः स्वाध्याय एव च।  
 दानमार्जवमेतानि यदि स्युरफलानि वै ॥ २७ ॥  
 नाचरिष्यन् परे धर्मं परे परतरे च ये।  
-विप्रलम्भोऽयमत्यन्तं यदि स्युरफलाः क्रियाः ॥ २८ ॥  
-ऋषयश्चैव देवाश्च गन्धर्वासुरराक्षसाः ।  
+विप्रलम्भो ऽयमत्यन्तं यदि स्युरफलाः क्रियाः ॥ २८ ॥  
+ऋषयश्चैव देवाश्च गन्धर्वासुर् अराक्षसाः ।  
 ईश्वराः कस्य हेतोस्ते चरेयुर्धर्ममादृताः ॥ २९ ॥
 </details>
 
@@ -965,7 +965,7 @@ These, O thou of sweet smiles, are the best proofs (of the fruits of virtue)! Th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्मणां श्रुतपुण्यानां पापानां च फलोदयः।  
-प्रभवश्चात्ययश्चैव देवगुह्यानि भाविनि ॥ ३५ ॥
+प्रभवश् चात्ययश् चैव देवगुह्यानि भाविनि ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1034,7 +1034,7 @@ The gods keep up the mystery, for the illusion covering the conduct of the gods 
 
 रक्ष्याण्येतानि देवानां गूढमाया हि देवताः।  
 कृताशाश्च व्रताशाश्च तपसा दग्धकिल्बिषाः।  
-प्रसादैर्मानसैर्युक्ताः पश्यन्त्येतानि वै द्विजाः ॥ ३७ ॥
+प्रसादैर् मानसैर् युक्ताः पश्यन्त्येतानि वै द्विजाः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

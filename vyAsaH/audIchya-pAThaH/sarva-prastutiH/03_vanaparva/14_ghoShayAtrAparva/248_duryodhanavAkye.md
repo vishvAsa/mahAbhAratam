@@ -85,7 +85,7 @@ O thou of mighty arms, my brothers, indeed had for a long time, aided by me foug
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मायाधिकास्त्वयुध्यन्त यदा शूरा वियद्गताः।  
+मायाधिकास् त्वयुध्यन्त यदा शूरा वियद्गताः।  
 तदा नो न समं युद्धमभवत् खेचरैः सह ॥ ३ ॥
 </details>
 
@@ -111,7 +111,7 @@ Defeat then was ours and even captivity.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पराजयं च प्राप्ताः स्मो रणे बन्धनमेव च।  
-सभृत्यामात्यपुत्राश्च सदारबलवाहनाः ॥ ४ ॥
+सभृत्यामात्यपुत्राश् च सदारबलवाहनाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -137,7 +137,7 @@ And afflicted with sorrow, we along with our attendants and counsellors and chil
 
 उच्चैराकाशमार्गेण हृताःस्मस्तैः सुदुःखिताः ।  
 अथ नः सैनिकाः केचिदमात्याश्च महारथाः ॥ ५ ॥  
-उपगम्याब्रुवन् दीनाः पाण्डवाञ्छरणप्रदान् ।
+उपगम्याब्रुवन् दीनाः पाण्ड-वाञ्छरण-प्रदान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -169,7 +169,7 @@ It was then that some soldiers of ours and some brave officers repaired in grief
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एष दुर्योधनो राजा धार्तराष्ट्रः सहानुजः ॥ ६ ॥  
-सामात्यदारो ह्रियते गन्धर्वैर्दिवमाश्रितैः ।
+सामात्यदारो ह्रियते गन्धर्वैर् दिवम् आश्रितैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -257,7 +257,7 @@ Blest be ye. Liberate the king along with the women of the royal household! Suff
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथागम्य तमुद्देशं पाण्डवाः पुरुषर्षभाः ॥ ९ ॥  
-सान्त्वपूर्वमयाचन्त शक्ताः सन्तो महारथाः।
+सान्त्व-पूर्वमयाचन्त शक्ताः सन्तो महारथाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -376,7 +376,7 @@ Then we beheld a network of arrows spread all around by Dhananjaya, who was also
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समावृता दिशो दृष्ट्वा पाण्डवेन शितैः शरैः।  
-धनंजयसखाऽऽत्मानं दर्शयामास वै तदा ॥ १४ ॥
+धनं-जयसखाऽऽत्मानं दर्शयामास वै तदा ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

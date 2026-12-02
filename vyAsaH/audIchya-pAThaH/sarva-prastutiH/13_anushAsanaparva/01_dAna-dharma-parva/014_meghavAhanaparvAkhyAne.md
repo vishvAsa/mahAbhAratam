@@ -57,7 +57,7 @@ _युधिष्ठिरने कहा—_ गंगानन्दन! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बभ्रवे विश्वरूपाय महाभाग्यं च तत्त्वतः।  
-सुरासुरगुरौ देवे शंकरेऽव्यक्तयोनये ॥ २ ॥
+सुरासुरगुरौ देवे शंकरे ऽव्यक्तयोनये ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -99,10 +99,10 @@ _युधिष्ठिरने कहा—_ गंगानन्दन! �
 
 अशक्तोऽहं गुणान् वक्तुं महादेवस्य धीमतः।  
 यो हि सर्वगतो देवो न च सर्वत्र दृश्यते॥३॥  
-ब्रह्मविष्णुसुरेशानां स्रष्टा च प्रभुरेव च।  
+ब्रह्म-विष्णु-सुरेशानां स्रष्टा च प्रभुरेव च।  
 ब्रह्मादयः पिशाचान्ता यं हि देवा उपासते ॥ ४ ॥  
 प्रकृतीनां परत्वेन पुरुषस्य च यः परः।  
-चिन्त्यते यो योगविद्भिर्ऋषिभिस्तत्त्वदर्शिभिः ।  
+चिन्त्यते यो योग-विद्भिर्ऋषिभिस् तत्त्व-दर्शिभिः ।  
 अक्षरं परमं ब्रह्म असच्च सदसच्च यः ॥ ५ ॥  
 प्रकृतिं पुरुषं चैव क्षोभयित्वा स्वतेजसा।  
 ब्रह्माणमसृजत् तस्माद् देवदेवः प्रजापतिः ॥ ६ ॥  
@@ -319,7 +319,7 @@ For a full thousand years this Madhava underwent the austerest penances and at l
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐश्वर्यं यादृशं तस्य जगद्योनेर्महात्मनः।  
+ऐश्वर्यं यादृशं तस्य जगद्योनेर् महात्मनः।  
 तदयं दृष्टवान् साक्षात् पुत्रार्थे हरिरच्युतः ॥ १४ ॥
 </details>
 
@@ -409,7 +409,7 @@ In every new Yuga has Krishna (by such penances) gratified Mahadeva. In every Yu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा तदा भीष्मो वासुदेवं महायशाः।  
-भवमाहात्म्यसंयुक्तमिदमाह पितामहः ॥ १७ ॥
+भव-माहात्म्य-संयुक्तम् इदम् आह पितामहः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -482,7 +482,7 @@ _भीष्मजी बोले—_ देवासुरगुरो! व�
 
 नाम्नां सहस्रं देवस्य तण्डिना ब्रह्मयोनिना।  
 निवेदितं ब्रह्मलोके ब्रह्मणो यत् पुराभवत् ॥ १९ ॥  
-द्वैपायनप्रभृतयस्तथा चेमे तपोधनाः ।  
+द्वैपायन-प्रभृतयस् तथा चेमे तपोधनाः ।  
 ऋषयः सुव्रता दान्ताः शृण्वन्तु गदतस्तव ॥ २० ॥
 </details>
 
@@ -724,7 +724,7 @@ Hear ye, how in former days, I obtained a sight, so difficult to obtain, (of tha
 
 शम्बरे निहते पूर्वं रौक्मिणेयेन धीमता।  
 अतीते द्वादशे वर्षे जाम्बवत्यब्रवीद्धि माम् ॥ २८ ॥  
-प्रद्युम्नचारुदेष्णादीन् रुक्मिण्या वीक्ष्य पुत्रकान्।  
+प्रद्युम्न-चारु-देष्णादीन् रुक्मिण्या वीक्ष्य पुत्रकान्।  
 पुत्रार्थिनी मामुपेत्य वाक्यमाह युधिष्ठिर ॥ २९ ॥
 </details>
 
@@ -790,7 +790,7 @@ And O, let there be no delay on thy part in granting this prayer of mine.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि तेऽप्राप्यमस्तीह त्रिषु लोकेषु किंचन।  
-लोकान् सृजेस्त्वमपरानिच्छन् यदुकुलोद्वह ॥ ३१ ॥
+लोकान् सृजेस् त्वम् अपरान् इच्छन् यदुकुलोद्वह ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -900,7 +900,7 @@ O slayer of Madhu, do thou grant to me a son like unto those of great powers who
 
 सा च मामब्रवीद् गच्छ शिवाय विजयाय च।  
 ब्रह्मा शिवः काश्यपश्च नद्यो देवा मनोऽनुगाः ॥ ३६ ॥  
-क्षेत्रौषध्यो यज्ञवाहाश्छन्दांस्यृषिगणाध्वराः ।  
+क्षेत्रौषध्यो यज्ञ-वाहाश्छन्दांस्यृषि-गणाध्वराः ।  
 समुद्रा दक्षिणास्तोभा ऋक्षाणि पितरो ग्रहाः ॥ ३७ ॥  
 देवपत्न्यो देवकन्या देवमातर एव च।  
 मन्वन्तराणि गावश्च चन्द्रमाः सविता हरिः ॥ ३८ ॥  
@@ -950,7 +950,7 @@ Let Brahma and Siva and Kasyapa, the Rivers, those deities that preside over the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं कृतस्वस्त्ययनस्तयाहं  
+एवं कृत-स्वस्त्ययनस् तयाहं  
 ततोऽभ्यनुज्ञाय नरेन्द्रपुत्रीम् ।  
 पितुः समीपं नरसत्तमस्य  
 मातुश्च राज्ञश्च तथाऽऽहुकस्य ॥ ४१ ॥  
@@ -959,7 +959,7 @@ Let Brahma and Siva and Kasyapa, the Rivers, those deities that preside over the
 तानभ्यनुज्ञाय तदातिदुःखाद्  
 गदं तथैवातिबलं च रामम्।  
 अथोचतुः प्रीतियुतौ तदानीं  
-तपःसमृद्धिर्भवतोऽस्त्वविघ्नम् ॥ ४२ ॥
+तपः-समृद्धिर् भवतोऽस्त्वविघ्नम् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1088,14 +1088,14 @@ That delightful retreat was owned by the high-souled Upamanyu who was a descenda
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धवककुभकदम्बनारिकेलैः  
-कुरबककेतकजम्बुपाटलाभिः ।  
-वटवरुणकवत्सनाभबिल्वैः  
-सरलकपित्थप्रियालसालतालैः ॥ ४६ ॥  
-बदरीकुन्दपुन्नागैरशोकाम्रातिमुक्तकैः ।  
+धवक-कुभकदम्बनारिकेलैः  
+कुर-बककेतक-जम्बु–पाटलाभिः ।  
+वट-वरुणक-वत् सनाभबिल्वैः  
+सरल-कपित्थ-प्रियालसाल-तालैः ॥ ४६ ॥  
+बदरी-कुन्द-पुन्नागैर् अशोकाम्रातिमुक्तकैः ।  
 मधूकैः कोविदारैश्च चम्पकैः पनसैस्तथा ॥ ४७ ॥  
-वन्यैर्बहुविधैर्वृक्षैः फलपुष्पप्रदैर्युतम् ।  
-पुष्पगुल्मलताकीर्णं कदलीषण्डशोभितम् ॥ ४८ ॥
+वन्यैर् बहु-विधैर् वृक्षैः फल-पुष्प-प्रदैर् युतम् ।  
+पुष्प-गुल्मलता-कीर्णं कदलीषण्डशोभितम् ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1139,8 +1139,8 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नानाशकुनिसम्भोज्यैः फलैर्वृक्षैरलंकृतम् ।  
-यथास्थानविनिक्षिप्तैर्भूषितं भस्मराशिभिः ॥ ४९ ॥
+नानाशकुनिसम्भोज्यैः फलैर् वृक्षैर् अलंकृतम् ।  
+यथा-स्थान-विनिक्षिप्तैर् भूषितं भस्मराशिभिः ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1164,8 +1164,8 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रुरुवानरशार्दूलसिंहद्वीपिसमाकुलम् ।  
-कुरङ्गबर्हिणाकीर्णं मार्जारभुजगावृतम् ।  
+रुरु-वानरशार्दूल-सिंहद्वीपिसमाकुलम् ।  
+कुरङ्ग-बर्हिणाकीर्णं मार्जारभुजगावृतम् ।  
 पूगैश्च मृगजातीनां महिषर्क्षनिषेवितम् ॥ ५० ॥
 </details>
 
@@ -1187,8 +1187,8 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सकृत्प्रभिन्नैश्च गजैर्विभूषितं  
-प्रहृष्टनानाविधपक्षिसेवितम् ।  
-सुपुष्पितैरम्बुधरप्रकाशै-  
+प्रहृष्ट-नाना-विध-पक्षि-सेवितम् ।  
+सुपुष्पितैर् अम्बु-धरप्रकाशै-  
 र्महीरुहाणां च वनैर्विचित्रैः ॥ ५१ ॥
 </details>
 
@@ -1230,7 +1230,7 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धारानिनादैर्विहगप्रणादैः  
+धारानिनादैर् विहग-प्रणादैः  
 शुभैस्तथा बृंहितैः कुञ्जराणाम् ।  
 गीतैस्तथा किन्नराणामुदारैः  
 शुभैः स्वनैः सामगानां च वीर ॥ ५३ ॥
@@ -1255,7 +1255,7 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अचिन्त्यं मनसाप्यन्यैः सरोभिः समलंकृतम्।  
-विशालैश्चाग्निशरणैर्भूषितं कुसुमावृतैः ॥ ५४ ॥
+विशालैश्चाग्निशरणैर् भूषितं कुसुमावृतैः ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1282,7 +1282,7 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 विभूषितं पुण्यपवित्रतोयया  
 सदा च जुष्टं नृप जह्नुकन्यया।  
 विभूषितं धर्मभृतां वरिष्ठै-  
-र्महात्मभिर्वह्निसमानकल्पैः ॥ ५५ ॥
+र्महात्मभिर् वह्नि-समान-कल्पैः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1313,8 +1313,8 @@ And some there were that lived upon the fruits of the Ficus religiosa, and some 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वाय्वाहारैरम्बुपैर्जप्यनित्यैः  
-सम्प्रक्षालैर्योगिभिर्ध्याननित्यैः ।  
+वाय्व्-आहारैर् अम्बुपैर् जप्य-नित्यैः  
+सम्प्रक्षालैर् योगिभिर् ध्यान-नित्यैः ।  
 धूमप्राशैरूष्मपैः क्षीरपैश्च  
 संजुष्टं च ब्राह्मणेन्द्रैः समन्तात् ॥ ५६ ॥
 </details>
@@ -1373,7 +1373,7 @@ And some dressed themselves in rags and some in animal skins and some in barks o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्वत्थफलभक्षाश्च तथा ह्युदकशायिनः ।  
-चीरचर्माम्बरधरास्तथा वल्कलधारिणः ॥ ५८ ॥
+चीर-चर्माम्बर-धरास् तथा वल्कलधारिणः ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1457,7 +1457,7 @@ Verily, that asylum was honoured and adored by the deities and all high-souled b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रीडन्ति सर्पैर्नकुला मृगैर्व्याघ्राश्च मित्रवत्।  
-प्रभावाद् दीप्ततपसां सैनिकर्षान्महात्मनाम् ॥ ६१ ॥
+प्रभावाद् दीप्ततपसां सैनिकर्षान् महात्मनाम् ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1495,7 +1495,7 @@ The mongoose sported there with the snake, and the tiger with the deer, like fri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्राश्रमपदे श्रेष्ठे सर्वभूतमनोरमे ।  
-सेविते द्विजशार्दूलैर्वेदवेदाङ्गपारगैः ॥ ६२ ॥  
+सेविते द्विजशार्दूलैर्वेद-वेदाङ्ग-पारगैः ॥ ६२ ॥  
 नानानियमविख्यातैर्ऋषिभिः सुमहात्मभिः ।  
 प्रविशन्नेव चापश्यं जटाचीरधरं प्रभुम् ॥ ६३ ॥  
 तेजसा तपसा चैव दीप्यमानं यथानलम्।  
@@ -1708,7 +1708,7 @@ O Janarddana, it was here that the deities with all the Rishis, in days of yore,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हिरण्यकशिपुर्योऽभूद् दानवो मेरुकम्पनः ।  
+हिरण्यकशिपुर्यो ऽभूद् दानवो मेरुकम्पनः ।  
 तेन सर्वामरैश्वर्यं शर्वात् प्राप्तं समार्बुदम् ॥ ७३ ॥
 </details>
 
@@ -1802,7 +1802,7 @@ He who was the foremost of all his sons and who was celebrated by the name of Ma
 
 यत् तद् भगवता पूर्वं दत्तं चक्रं तवानघ।  
 जलान्तरचरं हत्वा दैत्यं च बलगर्वितम् ॥ ७६ ॥  
-उत्पादितं वृषाङ्केन दीप्तज्वलनसंनिभम् ।  
+उत्पादितं वृषाङ्केन दीप्त-ज्वलन-संनिभम् ।  
 दत्तं भगवता तुभ्यं दुर्धर्षं तेजसाद्भुतम् ॥ ७७ ॥
 </details>
 
@@ -1872,7 +1872,7 @@ In consequence of its blazing energy it was incapable of being gazed at by any p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ग्रहस्यातिबलस्याङ्गे वरदत्तस्य धीमतः ।  
+ग्रहस्याति-बलस्याङ्गे वरदत्तस्य धीमतः ।  
 न शस्त्राणि वहन्त्यङ्गे चक्रवज्रशतान्यपि ॥ ८० ॥
 </details>
 
@@ -1934,7 +1934,7 @@ Hundreds of Chakras like thine and thunderbolts like that of Sakra, could not in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तुष्टो विद्युत्प्रभस्यापि त्रिलोकेश्वरतां ददौ।  
-शतं वर्षसहस्राणां सर्वलोकेश्वरोऽभवत् ॥ ८२ ॥
+शतं वर्षसहस्राणां सर्व-लोकेश्वरो ऽभवत् ॥ ८२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1959,7 +1959,7 @@ Afflicted by the mighty Mandara, the deities fought hard against him and his ass
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ममैवानुचरो नित्यं भवितासीति चाब्रवीत्।  
-तथा पुत्रसहस्राणामयुतं च ददौ प्रभुः ॥ ८३ ॥
+तथा पुत्र-सहस्राणाम् अयुतं च ददौ प्रभुः ॥ ८३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1980,7 +1980,7 @@ Afflicted by the mighty Mandara, the deities fought hard against him and his ass
 
 कुशद्वीपं च स ददौ राज्येन भगवानजः।  
 तथा शतमुखो नाम धात्रा सृष्टो महासुरः ॥ ८४ ॥  
-येन वर्षशतं साग्रमात्ममांसैर्हुतोऽनलः ।
+येन वर्षशतं साग्रम् आत्म-मांसैर् हुतो ऽनलः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2267,7 +2267,7 @@ Through the wrath of Mahadeva on a former occasion, all the waters disappeared. 
 
 अत्रेर्भार्यापि भर्तारं संत्यज्य ब्रह्मवादिनी।  
 नाहं तस्य मुनेर्भूयो वशगा स्यां कथंचन ॥ ९५ ॥  
-इत्युक्त्वा सा महादेवमगच्छच्छरणं किल।
+इत्युक्त्वा सा महा-देवम् अगच्छच् छरणं किल।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2509,7 +2509,7 @@ There was a celebrated Rishi of the name of Savarni in the Krita age. Here, in t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमाह भगवान् रुद्रः साक्षात्‌ तुष्टोऽस्मि तेऽनघ।  
-ग्रन्थकृल्लोकविख्यातो भवितास्यजरामरः ॥ १०४ ॥
+ग्रन्थकृल्लोक-विख्यातो भवितास्यजरामरः ॥ १०४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2782,7 +2782,7 @@ I therefore, at once understood the origin of the substance that my mother offer
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहमब्रुवं बाल्याज्जननीमात्मनस्तथा ।  
+ततोऽहमब्रुवं बाल्याज्जननीमात्मनस् तथा ।  
 क्षीरोदनसमायुक्तं भोजनं हि प्रयच्छ मे ॥ ११५ ॥
 </details>
 
@@ -2891,7 +2891,7 @@ Impelled by childishness I then addressed mother, saying,--This O mother, that t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स च पिष्टरसस्तात न मे प्रीतिमुपावहत्।  
-ततोऽहमब्रुवं बाल्याज्जननीमात्मनस्तदा ॥ १२० ॥
+ततोऽहमब्रुवं बाल्याज्जननीमात्मनस् तदा ॥ १२० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2981,7 +2981,7 @@ Whence shall we who live by the banks of rivers that are the resort of the Valik
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पावनानां वनाशानां वनाश्रमनिवासिनाम् ॥ १२४ ॥  
-ग्राम्याहारनिवृत्तानामारण्यफलभोजिनाम् ।
+ग्राम्याहार-निवृत्तानाम् आरण्य-फल-भोजिनाम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3224,7 +3224,7 @@ _माताने कहा—_ जिन्होंने अपने म�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य रूपाण्यनेकानि प्रवदन्ति मनीषिणः।  
-स्थानानि च विचित्राणि प्रसादाश्चाप्यनेकशः ॥ १३५ ॥
+स्थानानि च विचित्राणि प्रसादाश् चाप्य् अनेकशः ॥ १३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3276,7 +3276,7 @@ Gently patting my body, O slayer of Madhu, my mother, adopting a tone of great h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हृदिस्थः सर्वभूतानां विश्वरूपो महेश्वरः।  
-भक्तानामनुकम्पार्थं दर्शनं च यथाश्रुतम् ॥ १३७ ॥  
+भक्तानाम् अनुकम्पार्थं दर्शनं च यथाश्रुतम् ॥ १३७ ॥  
 मुनीनां ब्रुवतां दिव्यमीशानचरितं शुभम्।
 </details>
 
@@ -3343,7 +3343,7 @@ Who is there that can understand in their details the acts, which are all excell
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मविष्णुसुरेन्द्राणां  
+ब्रह्म-विष्णु-सुरेन्द्राणां  
 रुद्रादित्याश्विनामपि ।  
 विश्वेषामपि देवानां  
 **वपुर् धारयते** भवः ॥ १४० ॥+++(5)+++
@@ -3436,7 +3436,7 @@ The rudra-stuti of  upamanyu's mother provides glimpses of the early pAshupata v
 
 कूर्मो मत्स्यस् तथा शड्खः  
 प्रवालाङ्कुर-भूषणः ॥ १४२ ॥  
-यक्षराक्षससर्पाणां  
+यक्ष-राक्षस-सर्पाणां  
 दैत्यदानवयोर् अपि ।  
 **वपुर् धारयते** देवो  
 भूयश्च विलवासिनाम् ॥ १४३ ॥
@@ -3624,8 +3624,8 @@ He sometimes assumes forms having three eyes and forms having many heads. And he
 
 ऋषिगन्धर्वरूपश्च  
 सिद्धचारणरूपधृक् ।  
-भस्मपाण्डुरगात्रश्च  
-चन्द्रार्धकृतभूषणः ॥ १५० ॥
+भस्म-पाण्डुर-गात्रश् च  
+चन्द्रार्ध-कृत-भूषणः ॥ १५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4075,7 +4075,7 @@ He has a hundred thousand eyes, he has one mouth, he has two mouths, he has thre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽहं तप आस्थाय तोषयामास शङ्करम्।  
-एकं वर्षसहस्रं तु वामाङ्गुष्ठाग्रविष्ठितः ॥ १६८ ॥
+एकं वर्षसहस्रं तु वामाङ्गुष्ठाग्र-विष्ठितः ॥ १६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4159,7 +4159,7 @@ In this way, I adored Mahadeva for a full thousand years of the celestials. Afte
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्ररूपं स कृत्वा तु सर्वैर्देवगणैर्वृतः।  
+शक्ररूपं स कृत्वा तु सर्वैर् देव-गणैर् वृतः।  
 सहस्राक्षस्तदा भूत्वा वज्रपाणिर्महायशाः ॥ १७२ ॥
 </details>
 
@@ -4222,7 +4222,7 @@ Indeed, riding on such an elephant, the illustrious chief of the deities seemed 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाण्डुरेणातपत्रेण ध्रियमाणेन मूर्धनि ।  
-सेव्यमानोऽप्सरोभिश्च दिव्यगन्धर्वनादितैः ॥ १७५ ॥
+सेव्यमानो ऽप्सरोभिश्च दिव्य-गन्धर्वनादितैः ॥ १७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4246,7 +4246,7 @@ And he was waited upon by many Apsaras, and many Gandharvas sang his praise. Add
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो मामाह देवेन्द्रस्तुष्टस्तेऽहं द्विजोत्तम।  
+ततो मामाह देवेन्द्र-स्तुष्टस्ते ऽहं द्विजोत्तम।  
 वरं वृणीष्व मत्तस्त्वं यत् ते मनसि वर्तते ॥ १७६ ॥  
 शक्रस्य तु वचः श्रुत्वा नाहं प्रीतमनाभवम्।  
 अब्रुवंश्च तदा हृष्टो देवराजमिदं वचः ॥ १७७ ॥
@@ -4327,8 +4327,8 @@ True, true it is, O Sakra, true are these words that I say unto thee. No other w
 
 पशुपतिवचनाद् भवामि सद्यः  
 कृमिरथवा तरुरप्यनेकशाखः ।  
-अपशुपतिवरप्रसादजा मे  
-त्रिभुवनराज्यविभूतिरप्यनिष्टा ॥ १८० ॥
+अपशु-पतिवर-प्रसाद-जा मे  
+त्रि-भुवन-राज्य-विभूतिर् अप्य् अनिष्टा ॥ १८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4355,7 +4355,7 @@ At the command of Pashupati, that Lord of all creatures, I am ready to become a 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जन्म श्वपाकमध्येऽपि  
-मेऽस्तु हरचरणवन्दनरतस्य ।  
+मेऽस्तु हर-चरण-वन्दन-रतस्य ।  
 मा वानीश्वरभक्तो  
 भवानि भवनेऽपि शक्रस्य ॥ १८१ ॥
 </details>
@@ -4419,9 +4419,9 @@ If a person be wanting in devotion to that Lord of the universe,--that Master of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलमन्याभिस्तेषां  
-कथाभिरप्यन्यधर्मयुक्ताभिः ।  
+कथाभिर् अप्य् अन्य–धर्म-युक्ताभिः ।  
 येषां न क्षणमपि रुचितो  
-हरचरणस्मरणविच्छेदः ॥ १८३ ॥
+हर-चरण-स्मरण-विच्छेदः ॥ १८३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4447,7 +4447,7 @@ What is the need of other discourses that are even fraught with other kinds of m
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरचरणनिरतमतिना  
+हर-चरण-निरत-मतिना  
 भवितव्यमनार्जवं युगं प्राप्य ।  
 संसारभयं न भवति  
 हरभक्तिरसायनं पीत्वा ॥ १८४ ॥
@@ -4505,8 +4505,8 @@ One that has not obtained the grace of Mahadeva can never succeed to devote ones
 न तु शक्र त्वया दत्तं त्रैलोक्यमपि कामये ॥ १८६ ॥  
 श्वापि महेश्वरवचनाद्  
 भवामि स हि नः परः कामः।  
-त्रिदशगणराज्यमपि खलु  
-नेच्छाम्यमहेश्वराज्ञप्तम् ॥ १८७ ॥
+त्रि-दश-गण-राज्यम् अपि खलु  
+नेच्छाम्य् अमहेश्वराज्ञप्तम् ॥ १८७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4566,9 +4566,9 @@ At the command of Mahadeva I shall cheerfully become a worm or an insect, but I 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यावच्छशाङ्कधवलामलबद्धमौलि-  
+यावच्छशाङ्कधवलामल-बद्ध-मौलि-  
 र्न प्रीयते पशुपतिर्भगवान् ममेशः।  
-तावज्जरामरणजन्मशताभिघातै-  
+तावज्जरामरण-जन्म-शताभिघातै-  
 र्दुःखानि देहविहितानि समुद्वहामि ॥ १८९ ॥
 </details>
 
@@ -4595,9 +4595,9 @@ I do not wish to have this dominion of the Heavens. I do not wish to have the so
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिवसकरशशाङ्कवह्निदीप्तं  
-त्रिभुवनसारमसारमाद्यमेकम् ।  
-अजरममरमप्रसाद्य रुद्रं  
+दिव-सकरशशाङ्कवह्नि-दीप्तं  
+त्रि-भुवन-सार-मसारम् आद्यम् एकम् ।  
+अजरमम् अरम् अप्रसाद्य रुद्रं  
 जगति पुमानिह को लभेत शान्तिम् ॥ १९० ॥
 </details>
 
@@ -4626,7 +4626,7 @@ But I want to become the slave of Hara.
 
 यदि नाम जन्म भूयो  
 भवति मदीयैः पुनर्दोषैः ।  
-तस्मिंस्तस्मिञ्जन्मनि  
+तस्मिंस् तस्मिञ् जन्मनि  
 भवे भवेन्मेऽक्षया भक्तिः ॥ १९१ ॥
 </details>
 
@@ -4683,7 +4683,7 @@ _इन्द्रने पूछा—_ ब्रह्मन्! कार�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सदसद् व्यक्तमव्यक्तं यमाहुर्ब्रह्मवादिनः ।  
+सदसद् व्यक्तमव्यक्तं यम् आहुर् ब्रह्म-वादिनः ।  
 नित्यमेकमनेकं च वरं तस्माद् वृणीमहे ॥ १९३ ॥
 </details>
 
@@ -4703,7 +4703,7 @@ _उपमन्युने कहा—_ देवराज! ब्रह्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनादिमध्यपर्यन्तं ज्ञानैश्वर्यमचिन्तितम् ।  
+अनादिमध्यपर्यन्तं ज्ञानैश्वर्यम् अचिन्तितम् ।  
 आत्मानं परमं यस्माद् वरं तस्माद् वृणीमहे ॥ १९४ ॥
 </details>
 
@@ -4728,7 +4728,7 @@ What person in the universe can obtain tranquillity, without gratifying Rudra th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐश्वर्यं सकलं यस्मादनुत्पादितमव्ययम् ।  
+ऐश्वर्यं सकलं यस्माद् अनुत्पादितम् अव्ययम् ।  
 अबीजाद् बीजसम्भूतं वरं तस्माद् वृणीमहे ॥ १९५ ॥
 </details>
 
@@ -4808,7 +4808,7 @@ I worship him, O Purandara, who is conversant with the creation of all elements 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हेतुवादैर्विनिर्मुक्तं सांख्ययोगार्थदं परम् ।  
+हेतु-वादैर् विनिर्मुक्तं सांख्ययोगार्थदं परम् ।  
 यमुपासन्ति तत्त्वज्ञा वरं तस्माद् वृणीमहे ॥ १९८ ॥
 </details>
 
@@ -4919,7 +4919,7 @@ I solicit boons from Him who it is that first created Brahma, that creator of al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मनो मतिरहंकारस्तन्मात्राणीन्द्रियाणि च ।  
+मनो मतिर् अहंकारस् तन्-मात्राणीन्द्रियाणि च ।  
 ब्रूहि चैषां भवेच्छक्र कोऽन्योऽस्ति परमं शिवात् ॥ २०२ ॥
 </details>
 
@@ -4979,7 +4979,7 @@ The wise say that the Grandsire Brahma is the creator of this universe.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भगवत्युत्तमैश्वर्यं ब्रह्मविष्णुपुरोगमम् ।  
+भगवत्य् उत्तमैश्वर्यं ब्रह्म-विष्णु-पुरोगमम् ।  
 विद्यते वै महादेवाद् ब्रूहि कः परमेश्वरात् ॥ २०४ ॥
 </details>
 
@@ -5009,7 +5009,7 @@ Brahma, however, acquired his high puissance and prosperity by adoring and grati
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दैत्यदानवमुख्यानामाधिपत्यारिमर्दनात् ।  
+दैत्य-दानव-मुख्यानाम् आधिपत्यारिमर्दनात् ।  
 कोऽन्यः शक्नोति देवेशाद् दितेः सम्पादितुं सुतान् ॥ २०५ ॥
 </details>
 
@@ -5067,7 +5067,7 @@ Tell us who is higher than the Supreme Lord?
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथोत्पत्तिविनाशे वा यज्ञस्य त्रिपुरस्य वा।  
-दैत्यदानवमुख्यानामाधिपत्यारिमर्दनः ॥ २०७ ॥
+दैत्य-दानव-मुख्यानाम् आधिपत्यारिमर्दनः ॥ २०७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5098,7 +5098,7 @@ Who else is there, except Mahadeva, in the matter of the creation of Sacrifice a
 
 किं चात्र बहुभिः सूक्तैर्हेतुवादैः पुरंदर।  
 सहस्रनयनं दृष्ट्वा त्वामेव सुरसत्तम ॥ २०८ ॥  
-पूजितं सिद्धगन्धर्वैर्देवैश्च ऋषिभिस्तथा ।  
+पूजितं सिद्ध-गन्धर्वैर् देवैश् च ऋषिभिस्तथा ।  
 देवदेवप्रसादेन तत् सर्वं कुशिकोत्तम ॥ २०९ ॥
 </details>
 
@@ -5130,7 +5130,7 @@ Who else except Mahadeva, the grinder of the foes, has offered lordship to the p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्तमुक्तकेशाय सर्वगस्येदमात्मकम् ।  
+अव्यक्तमुक्तकेशाय सर्वगस्येदम् आत्मकम् ।  
 चेतनाचेतनाद्येषु शक्र विद्धि महेश्वरात् ॥ २१० ॥
 </details>
 
@@ -5255,7 +5255,7 @@ In all hostile encounters of the deities, the Yakshas, the Uragas and the Raksha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्धकस्याथ शुक्रस्य दुन्दुभेर्महिषस्य च ॥ २१४ ॥  
-यक्षेन्द्रबलरक्षःसु निवातकवचेषु च ।  
+यक्षेन्द्र-बल-रक्षःसु निवातकवचेषु च ।  
 वरदानावघाताय ब्रूहि कोऽन्यो महेश्वरात् ॥ २१५ ॥
 </details>
 
@@ -5402,7 +5402,7 @@ Tell me, O Indra, what other Being possesses that high region of supreme felicit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कस्यैश्वर्यं समानं च भूतैः को वापि क्रीडते।  
-कस्य तुल्यबला देव गणाश्चैश्वर्यदर्पिताः ॥ २१९ ॥
+कस्य तुल्यबला देव गणाश् चैश्वर्य-दर्पिताः ॥ २१९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -5456,7 +5456,7 @@ Who else is there that is so praised for his dancing?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कस्मादोषधिसम्पत्तिः को वा धारयते वसु।  
+कस्माद् ओषधि-सम्पत्तिः को वा धारयते वसु।  
 प्रकामं क्रीडते को वा त्रैलोक्ये सचराचरे ॥ २२१ ॥
 </details>
 
@@ -5483,7 +5483,7 @@ Tell me, O deity, who else has associate that are possessed of strength like his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञानसिद्धिक्रियायोगैः सेव्यमानश्च योगिभिः ।  
+ज्ञान-सिद्धि-क्रिया-योगैः सेव्यमानश्च योगिभिः ।  
 ऋषिगन्धर्वसिद्धैश्च विहितं कारणं परम् ॥ २२२ ॥
 </details>
 
@@ -5513,7 +5513,7 @@ He is adored by Yogins, by Rishis, by the Gandharvas, and by the Siddhas, with t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्मयज्ञक्रियायोगैः सेव्यमानः सुरासुरैः ।  
+कर्म-यज्ञ-क्रिया-योगैः सेव्यमानः सुरासुरैः ।  
 नित्यं कर्मफलैर्हीनं तमहं कारणं वदे ॥ २२३ ॥
 </details>
 
@@ -5543,7 +5543,7 @@ He is adored by both the deities and the Asuras with the aid of sacrifices by ac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्थूलं सूक्ष्ममनौपम्यमग्राह्यं गुणगोचरम् ।  
+स्थूलं सूक्ष्मम् अनौपम्यमग्राह्यं गुणगोचरम् ।  
 गुणहीनं गुणाध्यक्षं परं माहेश्वरं पदम् ॥ २२४ ॥
 </details>
 
@@ -5577,7 +5577,7 @@ Verily, He is the cause of every thing. He is that which is mutable, He is the u
 
 विश्वेशं कारणगुरुं लोकालोकान्तकारणम् ।  
 भूताभूतभविष्यच्च जनकं सर्वकारणम् ॥ २२५ ॥  
-अक्षरक्षरमव्यक्तं विद्याविद्ये कृताकृते ।  
+अक्षर-क्षरम् अव्यक्तं विद्याविद्ये कृताकृते ।  
 धर्माधर्मौ यतः शक्र तमहं कारणं ब्रुवे ॥ २२६ ॥
 </details>
 
@@ -5687,8 +5687,8 @@ That god of gods, viz., Rudra, that cause of both creation and destruction, disp
 
 प्रत्यक्षं ननु ते सुरेश विदितं संयोगलिङ्गोद्भवं  
 त्रैलोक्यं सविकारनिर्गुण गणं ब्रह्मादिरेतोद्भवम्।  
-यद्ब्रह्मेन्द्रहुताशविष्णुसहिता देवाश्च दैत्येश्वरा  
-नान्यत् कामसहस्रकल्पितधियः शंसन्ति ईशात् परम्।  
+यद् ब्रह्मेन्द् रहुताश-विष्णु-सहिता देवाश्च दैत्येश्वरा  
+नान्यत् काम-सहस्र-कल्पित-धियः शंसन्ति ईशात् परम्।  
 तं देवं सचराचरस्य जगतो व्याख्यातवेद्योत्तमं  
 कामार्थी वरयामि संयतमना मोक्षाय सद्यः शिवम् ॥ २२९ ॥
 </details>
@@ -5833,11 +5833,11 @@ It is from Mahadeva that I wish to obtain boons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देव्याः कारणरूपभावजनिताः  
+देव्याः कारण-रूप-भाव-जनिताः  
 सर्वा भगाङ्काः स्त्रियो  
 लिंगेनापि हरस्य सर्वपुरुषाः  
 प्रत्यक्षचिह्नीकृताः ।  
-योऽन्यत्कारणमीश्वरात् प्रवदते  
+योऽन्यत्-कारणम् ईश्वरात् प्रवदते  
 देव्या च यन्नाङ्कितं  
 त्रैलोक्ये सचराचरे स तु पुमान्  
 बाह्यो भवेद् दुर्मतिः ॥ २३४ ॥
@@ -5899,9 +5899,9 @@ It is from Mahadeva that I wish to obtain boons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(दिवसकरशशाङ्कवह्निनेत्रं  
-त्रिभुवनसारमपारमीशमाद्यम् ।  
-अजरममरमप्रसाद्य रुद्रं  
+(दिव-सकर-शशाङ्कवह्नि-नेत्रं  
+त्रि-भुवन–सारमपारमीशमाद्यम् ।  
+अजरमम् अरम् अप्रसाद्य रुद्रं  
 जगति पुमानिह को लभेत शान्तिम्॥)
 </details>
 
@@ -5973,7 +5973,7 @@ I wish to have boons or curses from Mahadeva.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्त्वा तु देवेन्द्रं दुःखादाकुलितेन्द्रियः।  
+एवमुक्त्वा तु देवेन्द्रं दुःखाद् आकुलितेन्द्रियः।  
 न प्रसीदति मे देवः किमेतदिति चिन्तयन् ॥ २३८ ॥
 </details>
 
@@ -5999,7 +5999,7 @@ No other deity shall I ever acknowledge, nor would I have from any other deity t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथापश्यं क्षणेनैव तमेवैरावतं पुनः।  
-हंसकुन्देन्दुसदृशं मृणालरजतप्रभम् ॥ २३९ ॥  
+हंस-कुन्देन्दु-सदृशं मृणालरजतप्रभम् ॥ २३९ ॥  
 वृषरूपधरं साक्षात् क्षीरोदमिव सागरम्।  
 कृष्णपुच्छं महाकायं मधुपिङ्गललोचनम् ॥ २४० ॥
 </details>
@@ -6027,8 +6027,8 @@ Within the twinkling of an eye, however, I saw the celestial elephant I had behe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वज्रसारमयैः शृङ्गैर्निष्टप्तकनकप्रभैः ।  
-सुतीक्ष्णैर्मृदुरक्ताग्रैरुत्किरन्तमिवावनिम् ॥ २४१ ॥
+वज्रसारमयैः शृङ्गैर् निष्टप्त-कनक-प्रभैः ।  
+सुतीक्ष्णैर् मृदु-रक्ताग्रैरुत्किरन्तमिवावनिम् ॥ २४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6307,7 +6307,7 @@ I then behold the illustrious Sthanu or Maheswara seated on the back of his bull
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुक्लाम्बरधरं देवं शुक्लमाल्यानुलेपनम् ।  
-शुक्लध्वजमनाधृष्यं शुक्लयज्ञोपवीतिनम् ॥ २५१ ॥
+शुक्ल-ध्वजमनाधृष्यं शुक्लयज्ञोपवीतिनम् ॥ २५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6331,8 +6331,8 @@ I then behold the illustrious Sthanu or Maheswara seated on the back of his bull
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गायद्भिर्नृत्यमानैश्च वादयद्भिश्च सर्वशः ।  
-वृतं पार्श्वचरैर्दिव्यैरात्मतुल्यपराक्रमैः ॥ २५२ ॥
+गायद्भिर् नृत्यमानैश् च वादयद्भिश्च सर्वशः ।  
+वृतं पार्श्व-चरैर् दिव्यैर् आत्म-तुल्य-पराक्रमैः ॥ २५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6356,7 +6356,7 @@ And the great god was accompanied by Parvati of faultless features.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बालेन्दुमुकुटं पाण्डुं शरच्चन्द्रमिवोदितम् ।  
+बालेन्दुमुकुटं पाण्डुं शरच्-चन्द्रम् इवोदितम् ।  
 त्रिभिर्नेत्रैः कृतोद्योतं त्रिभिः सूर्यैरिवोदितैः ॥ २५३ ॥
 </details>
 
@@ -6381,8 +6381,8 @@ Indeed, I beheld the blue-throated and high-souled Sthanu, unattached to everyth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(सर्वविद्याधिपं देवं शरच्चन्द्रसमप्रभम् ।  
-नयनाह्लादसौभाग्यमपश्यं परमेश्वरम् ॥)
+(सर्वविद्याधिपं देवं शरच्-चन्द्र-सम-प्रभम् ।  
+नयनाह्लाद-सौभाग्यम् अपश्यं परमेश्वरम् ॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6492,8 +6492,8 @@ That bow is celebrated under the name of the Pinaka and is in reality a mighty s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सप्तशीर्षो महाकायस्तीक्ष्णदंष्ट्रो विषोल्बणः ।  
-ज्यावेष्टितमहाग्रीवः स्थितः पुरुषविग्रहः ॥ २५७ ॥
+सप्तशीर्षो महाकायस्तीक्ष्ण-दंष्ट्रो विषोल्बणः ।  
+ज्या-वेष्टित-महा-ग्रीवः स्थितः पुरुषविग्रहः ॥ २५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6563,7 +6563,7 @@ Verily, that shaft was the excellent Pasupata that mighty and terrible weapon, w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकपादं महादंष्ट्रं सहस्रशिरसोदरम् ।  
-सहस्रभुजजिह्वाक्षमुद्‌गिरन्तमिवानलम् ॥ २६० ॥
+सहस्र-भुज–जिह्वाक्षमुद्‌गिरन्तमिवानलम् ॥ २६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6587,7 +6587,7 @@ Of vast proportions, it seemed to constantly vomit sparks of fire. Possessed of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मान्नारायणाच्चैन्द्रादाग्नेयादपि वारुणात् ।  
+ब्राह्मान्नारायणाच्चैन्द्रादाग्नेयाद् अपि वारुणात् ।  
 यद् विशिष्टं महाबाहो सर्वशस्रविघातनम् ॥ २६१ ॥
 </details>
 
@@ -6646,7 +6646,7 @@ O sire, I saw that excellent, wonderful and incomparable weapon in the hand of M
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निर्दहेत च यत् कृत्स्नं त्रैलोक्यं सचराचरम्।  
-महेश्वरभुजोत्सृष्टं निमेषार्धान्न संशयः ॥ २६३ ॥
+महेश्वर-भुजोत्सृष्टं निमेषार्धान्न संशयः ॥ २६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -6665,7 +6665,7 @@ O sire, I saw that excellent, wonderful and incomparable weapon in the hand of M
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नावध्यो यस्य लोकेऽस्मिन् ब्रह्मविष्णुसुरेष्वपि।  
+नावध्यो यस्य लोकेऽस्मिन् ब्रह्म-विष्णु-सुरेष्व् अपि।  
 तदहं दृष्टवांस्तत्र आश्चर्यमिदमुत्तमम् ॥ २६४ ॥  
 गुह्यमस्त्रवरं नान्यत् तत्तुल्यमधिकं हि वा।
 </details>
@@ -6729,8 +6729,8 @@ The Sula has a very keen point. Exceedingly terrible, it is capable of causing e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यौवनाश्वो हतो येन मान्धाता सबलः पुरा।  
-चक्रवर्ती महातेजास्त्रिलोकविजयी नृपः ॥ २६७ ॥  
-महाबलो महावीर्यः शक्रतुल्यपराक्रमः ।  
+चक्रवर्ती महा-तेजास् त्रि-लोकविजयी नृपः ॥ २६७ ॥  
+महाबलो महावीर्यः शक्र-तुल्य-पराक्रमः ।  
 करस्थेनैव गोविन्द लवणस्येह रक्षसः ॥ २६८ ॥
 </details>
 
@@ -6752,7 +6752,7 @@ The Sula has a very keen point. Exceedingly terrible, it is capable of causing e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तच्छूलमतितीक्ष्णाग्रं सुभीमं लोमहर्षणम् ।  
+तच् छूलम् अतितीक्ष्णाग्रं सुभीमं लोमहर्षणम् ।  
 त्रिशिखां भ्रुकुटिं कृत्वा तर्जमानमिव स्थितम् ॥ २६९ ॥
 </details>
 
@@ -6778,7 +6778,7 @@ It is really indescribable. It looked like the universal Destroyer himself armed
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विधूमं सार्चिषं कृष्णं कालसूर्यमिवोदितम्।  
-सर्पहस्तमनिर्देश्यं पाशहस्तमिवान्तकम् ॥ २७० ॥  
+सर्प-हस्तम् अनिर्देश्यं पाशहस्तमिवान्तकम् ॥ २७० ॥  
 दृष्टवानस्मि गोविन्द तदस्त्रं रुद्रसंनिधौ।
 </details>
 
@@ -6810,7 +6810,7 @@ I saw this weapon, O Govinda, in the hand of Mahadeva.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परशुस्तीक्ष्णधारश्च दत्तो रामस्य यः पुरा ॥ २७१ ॥  
+परशुस्तीक्ष्ण-धारश् च दत्तो रामस्य यः पुरा ॥ २७१ ॥  
 महादेवेन तुष्टेन क्षत्रियाणां क्षयंकरः।  
 कार्तवीर्यो हतो येन चक्रवर्ती महामृधे ॥ २७२ ॥
 </details>
@@ -6870,7 +6870,7 @@ It was with that weapon that Jamadagni's son, O Govinda, was able to exterminate
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दीप्तधारः सुरौद्रास्यः सर्पकण्ठाग्रधिष्ठितः ।  
+दीप्तधारः सुरौद्रास्यः सर्प-कण्ठाग्र-धिष्ठितः ।  
 अभवच्छूलिनोऽभ्याशे दीप्तवह्निशतोपमः ॥ २७४ ॥
 </details>
 
@@ -7086,7 +7086,7 @@ The Grandsire Brahma uttering a Rathantara, praised Mahadeva. Narayana also, utt
 
 गृणन् ब्रह्म परं शक्रः शतरुद्रियमुत्तमम्।  
 ब्रह्मा नारायणश्चैव देवराजश्च कौशिकः ॥ २८४ ॥  
-अशोभन्त महात्मानस्त्रयस्त्रय इवाग्नयः ।
+अशोभन्त महात्मानस् त्रयस् त्रय इवाग्नयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7118,7 +7118,7 @@ Sakra also did the same with the aid of those foremost of Vedic Mantras, viz., t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां मध्यगतो देवो रराज भगवान् शिवः ॥ २८५ ॥  
-शरदभ्रविनिर्मुक्तः परिधिस्थ इवांशुमान् ।
+शरद-भ्रविनिर्मुक्तः परिधिस्थ इवांशुमान् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7328,7 +7328,7 @@ Salutations to thee that art clad in black, to thee that art of dark and curly h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नमोऽस्तूच्छ्रितच्छत्राय किरीटवरधारिणे ।  
+नमोऽस्तूच्छ्रितच्-छत्राय किरीटवरधारिणे ।  
 अर्धहारार्धकेयूर अर्धकुण्डलकर्णिने ॥ २९३ ॥
 </details>
 
@@ -7437,7 +7437,7 @@ Salutations to thee that hast half thy body smeared with sandal paste, to thee t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नमः सोमाय सौम्याय सौम्यवक्त्रधराय च।  
-सौम्यरूपाय मुख्याय सौम्यदंष्ट्राविभूषिणे ॥ २९७ ॥
+सौम्यरूपाय मुख्याय सौम्य-दंष्ट्रा-विभूषिणे ॥ २९७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7489,7 +7489,7 @@ Salutations to thee that ownest a bull for thy vehicle, to thee that proceedest 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नमो वृषभवाहाय गजेन्द्रगमनाय च।  
-दुर्गमाय नमस्तुभ्यमगम्यगमनाय च ॥ २९९ ॥
+दुर्गमाय नमस्तुभ्यम् अगम्य-गमनाय च ॥ २९९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -7589,7 +7589,7 @@ Salutations to thee that hast a fiery mouth and fiery eyes, to thee that hast ey
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मणिभूषितमूर्धाय नमश्चन्द्रार्धभूषिणे ।  
+मणिभूषितमूर्धाय नमश्-चन्द्रार्धभूषिणे ।  
 विचित्रमणिमूर्धाय कुसुमाष्टधराय च ॥ ३०३ ॥
 </details>
 
@@ -7654,7 +7654,7 @@ Salutations to thee that rangest through the firmament, to thee that lovest and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नमो दिग्वाससे नित्यमधिवाससुवाससे ।  
+नमो दिग्वाससे नित्यम् अधिवास–सुवाससे ।  
 नमो जगन्निवासाय प्रतिपत्तिसुखाय च ॥ ३०६ ॥
 </details>
 
@@ -7714,7 +7714,7 @@ Salutations to thee that hast the universe for thy home, to thee that hast both 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नमस्त्रिनेत्रनेत्राय सहस्रशतलोचने ।  
+नमस् त्रि-नेत्र-नेत्राय सहस्रशतलोचने ।  
 स्त्रीपुंसाय नपुंसाय नमः सांख्याय योगिने ॥ ३०८ ॥
 </details>
 
@@ -7943,7 +7943,7 @@ Salutations to thee that art Skanda, to thee that art Visakha, to thee that art 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईशानाय भवघ्नाय नमोऽस्त्वन्धकघातिने ।  
+ईशानाय भवघ्नाय नमोऽस्त्वन्धक-घातिने ।  
 नमो विश्वाय मायाय चिन्त्याचिन्त्याय वै नमः ॥ ३१६ ॥
 </details>
 
@@ -8028,7 +8028,7 @@ Thou art the Soul of the creatures, thou art He who is called Purusha in the San
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गृहस्थस्त्वमाश्रमिणामीश्वराणां महेश्वरः ।  
+गृहस्थस् त्वम् आश्रमिणाम् ईश्वराणां महेश्वरः ।  
 कुबेरः सर्वयक्षाणां क्रतूनां विष्णुरुच्यते ॥ ३१९ ॥
 </details>
 
@@ -8079,7 +8079,7 @@ Thou art Meru amongst mountains, thou art the Moon among all luminaries of the f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आरण्यानां पशूनां च सिंहस्त्वं परमेश्वरः।  
-ग्राम्याणां गोवृषश्चासि भवाल्ँलोकप्रपूजितः ॥ ३२१ ॥
+ग्राम्याणां गोवृषश्चासि भवाल्ँलोक-प्रपूजितः ॥ ३२१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8446,7 +8446,7 @@ Then, O sire, an auspicious shower of flowers fell upon my head, possessed of ce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्यध्वं त्रिदशाः सर्वे उपमन्योर्महात्मनः।  
-मयि भक्तिं परां नित्यमेकभावादवस्थिताम् ॥ ३३५ ॥
+मयि भक्तिं परां नित्यम् एक-भावाद् अवस्थिताम् ॥ ३३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -8525,7 +8525,7 @@ Then Mahadeva accompanied by his spouse, and having the bull for his sign, havin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तस्ततः शर्वः सुरैर्ब्रह्मादिभिस्तथा ।  
+एवमुक्तस्ततः शर्वः सुरैर् ब्रह्मादिभिस् तथा ।  
 आह मां भगवानीशः प्रहसन्निव शंकरः ॥ ३३८ ॥
 </details>
 
@@ -10186,7 +10186,7 @@ The Mountains, the Oceans, and the Points of the compass also did the same, the 
 
 विद्याधरा दानवाश्च गुह्यका राक्षसास्तथा।  
 सर्वाणि चैव भूतानि स्थावराणि चराणि च।  
-नमस्यन्ति महाराज वाङ्मनःकर्मभिर्विभुम् ॥ ४०२ ॥
+नमस्यन्ति महाराज वाङ्मनःकर्मभिर् विभुम् ॥ ४०२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -10213,7 +10213,7 @@ The Vidyadharas, the Danavas, the Guhyakas, the Rakshasas, and all created being
 
 पुरस्ताद् धिष्ठितः शर्वो ममासीत् त्रिदशेश्वरः।  
 पुरस्ताद् धिष्ठितं दृष्ट्वा ममेशानं च भारत ॥ ४०३ ॥  
-सप्रजापतिशक्रान्तं जगन्मामभ्युदैक्षत ।  
+स-प्रजापति-शक्रान्तं जगन्मामभ्युदैक्षत ।  
 ईक्षितुं च महादेवं न मे शक्तिरभूत् तदा ॥ ४०४ ॥
 </details>
 
@@ -10341,7 +10341,7 @@ _श्रीकृष्ण कहते हैं—_ सबके कार�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वं वै ब्रह्मा च रुद्रश्च  
-वरुणोऽग्निर्मनुर्भवः।  
+वरुणोऽग्निर् मनुर् भवः।  
 धाता त्वष्टा विधाता च  
 त्वं प्रभुः सर्वतोमुखः ॥ ४०८ ॥
 </details>
@@ -10442,7 +10442,7 @@ The Rishis say that thou art superior to the senses, the mind, the vital breaths
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेदाश्च यज्ञाः सोमश्च दक्षिणा पावको हविः।  
-यज्ञोपगं च यत् किंचिद् भगवांस्तदसंशयम् ॥ ४११ ॥
+यज्ञोपगं च यत् किंचिद् भगवांस् तद्-असंशयम् ॥ ४११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -10551,7 +10551,7 @@ Thou art all acts that creatures do, thou art the joy and sorrow that flow from 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्तः पावनोऽचिन्त्यः सहस्रांशुर्हिरण्मयः ।  
+अव्यक्तः पावनोऽचिन्त्यः सहस्रांशुर् हिरण्मयः ।  
 आदिर्गणानां सर्वेषां भवान् वै जीविताश्रयः ॥ ४१५ ॥
 </details>
 
@@ -10621,8 +10621,8 @@ The use of words like Mahat, Soul, Understanding, Brahman, Universe, Sambhu, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हृदयं सर्वभूतानां क्षेत्रज्ञस्त्वमृषिस्तुतः ।  
-सर्वतःपाणिपादस्त्वं सर्वतोऽक्षिशिरोमुखः ॥ ४१८ ॥
+हृदयं सर्वभूतानां क्षेत्रज्ञस्त्वम् ऋषि-स्तुतः ।  
+सर्वतः-पाणिपादस्त्वं सर्वतो ऽक्षिशिरो-मुखः ॥ ४१८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -10651,7 +10651,7 @@ Thou residest in the heart of all creatures, and thou art adored by the Rishis a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वतःश्रुतिमाल्ँलोके सर्वमावृत्य तिष्ठसि ।  
+सर्वतः-श्रुतिमाल्ँलोके सर्वमावृत्य तिष्ठसि ।  
 फलं त्वमसि तिग्मांशोर्निमेषादिषु कर्मसु ॥ ४१९ ॥
 </details>
 
@@ -10784,7 +10784,7 @@ They that know thee for one that is Immutable, or one that resides in all hearts
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदित्वा सप्त सूक्ष्माणि पडङ्गं त्वां च मूर्तितः।  
-प्रधानविधियोगस्थस्त्वामेव विशते बुधः ॥ ४२३ ॥
+प्रधान-विधि-योग-स्थस्त्वामेव विशते बुधः ॥ ४२३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

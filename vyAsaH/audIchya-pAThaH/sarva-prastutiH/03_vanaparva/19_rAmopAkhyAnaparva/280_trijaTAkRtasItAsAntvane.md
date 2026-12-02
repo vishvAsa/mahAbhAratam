@@ -79,7 +79,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विललाप स राजेन्द्रस्तत्र कान्तामनुस्मरन्।  
-कामबाणाभिसंतप्तः सौमित्रिस्तमथाब्रवीत् ॥ ३ ॥
+कामबाणाभिसंतप्तः सौमित्रिस् तम् अथाब्रवीत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -178,7 +178,7 @@ Thou hast obtained information of Ravana and of the princess of Videha! Liberate
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं बहुविधैर्वाक्यैर्लक्ष्मणेन स राघवः।  
+एवं बहु-विधैर् वाक्यैर् लक्ष्मणेन स राघवः।  
 उक्तः प्रकृतिमापेदे कार्ये चानन्तरोऽभवत् ॥ ७ ॥
 </details>
 
@@ -596,7 +596,7 @@ That foremost of bowmen, endued with great might, Rama the son of Dasaratha, who
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मैन्दश्च द्विविदश्चापि हनूमांश्चानिलात्मजः ।  
+मैन्दश्च द्विविदश्चापि हनूमांश् चानिलात्मजः ।  
 जाम्बवानृक्षराजश्च सुग्रीवसचिवाः स्थिताः ॥ २३ ॥
 </details>
 
@@ -730,7 +730,7 @@ What hath made thee wish for death so soon?' Thus addressed by Vali, Sugriva, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तः प्राह सुग्रीवो भ्रातरं हेतुमद् वचः।  
-प्राप्तकालममित्रघ्नो रामं सम्बोधयन्निव ॥ २८ ॥
+प्राप्त-कालम् अमित्रघ्नो रामं सम्बोधयन्निव ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -945,7 +945,7 @@ And Rama, recognising Sugriva by that sign, then drew his foremost of huge bows,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भिन्नहृदयो वाली वक्राच्छोणितमुद्वमन्।  
+स भिन्नहृदयो वाली वक्राच् छोणितम् उद्वमन्।  
 ददर्शावस्थितं रामं ततः सौमित्रिणा सह ॥ ३७ ॥
 </details>
 
@@ -1062,7 +1062,7 @@ And the intelligent Rama also dwelt on the beautiful breast of the Malyavat hill
 रावणोऽपि पुरीं गत्वा लङ्कां कामबलात्कृतः।  
 सीतां निवेशयामास भवने नन्दनोपमे ॥ ४१ ॥  
 अशोकवनिकाभ्याशे तापसाश्रमसंनिभे ।  
-भर्तृस्मरणतन्वङ्गी तापसीवेषधारिणी ॥ ४२ ॥
+भर्तृ-स्मरण-तन्वङ्गी तापसीवेषधारिणी ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1109,7 +1109,7 @@ And the intelligent Rama also dwelt on the beautiful breast of the Malyavat hill
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिदेश राक्षसीस्तत्र रक्षणे राक्षसाधिपः।  
-प्रासासिशूलपरशुमुद्‌गरालातधारिणीः ॥ ४४ ॥
+प्रासासि-शूल-परशुमुद्‌गरालातधारिणीः ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1133,7 +1133,7 @@ And the king of the Rakshasas appointed many Rakshasa women armed with bearded d
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्व्यक्षीं त्र्यक्षीं ललाटाक्षीं दीर्घजिह्वामजिह्विकाम्।  
+द्व्यक्षीं त्र्यक्षीं ललाटाक्षीं दीर्घ-जिह्वामजिह्विकाम्।  
 त्रिस्तनीमेकपादां च त्रिजटामेकलोचनाम् ॥ ४५ ॥
 </details>
 
@@ -1158,8 +1158,8 @@ And some had three matted braids on their heads, and some had only one eye.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एताश्चान्याश्च दीप्ताक्ष्यः करभोत्कटमूर्द्धजाः ।  
-परिवार्यासते सीतां दिवारात्रमतन्द्रिताः ॥ ४६ ॥
+एताश्चान्याश्च दीप्ताक्ष्यः कर-भोत्कट-मूर्द्ध-जाः ।  
+परिवार्यासते सीतां दिवारात्र-मतन्द्रिताः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1189,7 +1189,7 @@ And these, and others of blazing eyes and hair stiff as the camel's, stood besid
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तास्तु तामायतापाङ्गीं पिशाच्यो दारुणस्वराः।  
-तर्जयन्ति सदा रौद्राः परुषव्यञ्जनस्वराः ॥ ४७ ॥
+तर्जयन्ति सदा रौद्राः परुष-व्यञ्जन-स्वराः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1219,7 +1219,7 @@ And those Pisacha women of frightful voice and terrible aspect always addressed 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 खादाम पाटयामैनां तिलशः प्रविभज्य ताम्।  
-येयं भर्तारमस्माकमवमन्येह जीवति ॥ ४८ ॥
+येयं भर्तारम् अस्माकम् अवमन्येह जीवति ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1244,7 +1244,7 @@ And those Pisacha women of frightful voice and terrible aspect always addressed 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्येवं परिभर्त्सन्तीस्त्रास्यमाना पुनः पुनः।  
+इत्येवं परिभर्त्सन्तीस् त्रास्यमाना पुनः पुनः।  
 भर्तृशोकसमाविष्टा निःश्वस्येदमुवाच ताः ॥ ४९ ॥
 </details>
 
@@ -1416,7 +1416,7 @@ And hearing these words of hers, those Rakshasas with dissonant voice went to th
 मा च तेऽस्तु भयं भीरु रावणाल्लोकगर्हितात्।  
 नलकूबरशापेन रक्षिता ह्यसि नन्दिनि ॥ ५९ ॥  
 शप्तो ह्येष पुरा पापो वधूं रम्भां परामृशन्।  
-न शक्नोत्यवशां नारीमुपैतुमजितेन्द्रियः ॥ ६० ॥  
+न शक्नोत्यवशां नारीम् उपैतुम् अजितेन्द्रियः ॥ ६० ॥  
 क्षिप्रमेष्यति ते भर्ता सुग्रीवेणाभिरक्षितः।  
 सौमित्रिसहितो धीमांस्त्वां चेतो मोक्षयिष्यति ॥ ६१ ॥
 </details>
@@ -1618,7 +1618,7 @@ I have seen Kumbhakarna and others, perfectly naked and with crowns shaven, deck
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सचिवाश्चास्य चत्वारः शुक्लमाल्यानुलेपनाः ।  
-श्वेतपर्वतमारूढा मोक्ष्यन्तेऽस्मान्महाभयात् ॥ ६८ ॥
+श्वेतपर्वतमारूढा मोक्ष्यन्ते ऽस्मान्महाभयात् ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

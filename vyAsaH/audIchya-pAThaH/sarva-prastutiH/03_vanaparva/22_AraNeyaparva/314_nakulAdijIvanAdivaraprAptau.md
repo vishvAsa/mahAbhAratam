@@ -23,7 +23,7 @@ title_full = "314 यक्षका चारों भाइयोंको �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते यक्षवचनादुदतिष्ठन्त पाण्डवाः ।  
+ततस्ते यक्ष-वचनादुदतिष्ठन्त पाण्डवाः ।  
 क्षुत्पिपासे च सर्वेषां क्षणेन व्यपगच्छताम् ॥ १ ॥
 </details>
 
@@ -133,7 +133,7 @@ Each of these my brothers is capable of fighting as hundred thousand warriors, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुखं प्रतिप्रबुद्धानामिन्द्रियाण्युपलक्षये ।  
+सुखं प्रतिप्रबुद्धानामिन्द्रियाण्य्-उपलक्षये ।  
 स भवान् सुहृदोऽस्माकमथवा नः पिता भवान् ॥ ५ ॥
 </details>
 
@@ -199,7 +199,7 @@ _यक्षने कहा—_ प्रचण्ड पराक्रमी
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यशः सत्यं दमः शौचमार्जवं ह्रीरचापलम्।  
-दानं तपो ब्रह्मचर्यमित्येतास्तनवो मम ॥ ७ ॥
+दानं तपो ब्रह्म-चर्यम् इत्येतास् तनवो मम ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -228,7 +228,7 @@ Fame, truth, self-restraint, purity, candour, modesty, steadiness, charity, aust
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अहिंसा समता शान्तिरानृशंस्यममत्सरः ।  
+अहिंसा समता शान्तिरानृशंस्यम् अमत्सरः ।  
 द्वाराण्येतानि मे विद्धि प्रियो ह्यसि सदा मम ॥ ८ ॥
 </details>
 
@@ -304,7 +304,7 @@ Thou art always dear to me! By good luck thou art devoted to the five; and by go
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मोऽहमिति भद्रं ते जिज्ञासुस्त्वामिहागतः।  
+धर्मोऽहमिति भद्रं ते जिज्ञासुस् त्वाम् इहागतः।  
 आनृशंस्येन तुष्टोऽस्मि वरं दास्यामि तेऽनघ ॥ १० ॥
 </details>
 

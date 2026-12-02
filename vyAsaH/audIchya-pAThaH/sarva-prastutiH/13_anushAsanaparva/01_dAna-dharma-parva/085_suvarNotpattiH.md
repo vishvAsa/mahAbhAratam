@@ -428,7 +428,7 @@ Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall he
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जगत्पतिरनिर्देश्यः सर्वगः सर्वभावनः ।  
+जगत् पतिरनिर्देश्यः सर्वगः सर्वभावनः ।  
 हृच्छयः सर्वभूतानां ज्येष्ठो रुद्रादपि प्रभुः ॥ १७ ॥
 </details>
 
@@ -552,8 +552,8 @@ Having denounced this curse on the frog, he left the spot speedily for taking up
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नष्टमात्मनि संलीनं नाधिजग्मुर्हुताशनम् ।  
-ततः संजातसंत्रासानग्निदर्शनलालसान् ॥ २२ ॥  
-जलेचरः क्लान्तमनास्तेजसाग्नेः प्रदीपितः ।  
+ततः संजात-संत्रासानग्नि-दर्शनलालसान् ॥ २२ ॥  
+जलेचरः क्लान्त-मनास् तेज-साग्नेः प्रदीपितः ।  
 उवाच देवान् मण्डूको रसातलतलोत्थितः ॥ २३ ॥
 </details>
 
@@ -646,7 +646,7 @@ Do thou listen to me, O mighty-armed hero.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य दर्शनमिष्टं वो यदि देवा विभावसोः।  
-तत्रैवमधिगच्छध्वं कार्यं वो यदि वह्निना ॥ २६ ॥
+तत्रैवम् अधिगच्छध्वं कार्यं वो यदि वह्निना ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -825,7 +825,7 @@ _देवता बोले—_ मेढको! अग्निदेवक�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वा तांस्ततो देवाः पुनरेव महीमिमाम् ॥ ३३ ॥  
-परीयुर्ज्वलनस्यार्थे न चाविन्दन् हुताशनम्।
+परीयुर् ज्वलनस्यार्थे न चाविन्दन् हुताशनम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -850,8 +850,8 @@ _देवता बोले—_ मेढको! अग्निदेवक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ तान् द्विरदः कश्चित् सुरेन्द्रद्विरदोपमः ॥ ३४ ॥  
-अश्वत्थस्थोऽग्निरित्येवमाह देवान् भृगूद्वह ।
+अथ तान् द्विरदः कश्चित् सुरेन्द्रद्-विरदोपमः ॥ ३४ ॥  
+अश्वत्थस्थोऽग्निरित्य्-एवम् आह देवान् भृगूद्वह ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -907,7 +907,7 @@ Ye shall also be able to wander about at night-time when everything is enveloped
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्त्वा निःसृतोऽश्वत्थादग्निर्वारणसूचितः ।  
+इत्युक्त्वा निःसृतो ऽश्वत्थादग्निर् वारण-सूचितः ।  
 प्रविवेश शमीगर्भमथ वह्निः सुषुप्सया ॥ ३६ ॥
 </details>
 
@@ -965,7 +965,7 @@ Having said this unto the frogs, the deities once more went over every part of t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतीपया जिह्वयापि सर्वाहारं करिष्यथ।  
-वाचं चोच्चारयिष्यध्वमुच्चैरव्यञ्जिताक्षराम् ॥ ३८ ॥
+वाचं चोच्चारयिष्यध्वमुच्चैर् अव्यञ्जिताक्षराम् ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -989,8 +989,8 @@ _देवता बोले—_ हाथियो! तुम अपनी उ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्त्वा पुनरेवाग्निमनुसस्रुर्दिवौकसः ।  
-अश्वत्थान्निःसृतश्चाग्निः शमीगर्भमुपाविशत् ॥ ३९ ॥
+इत्युक्त्वा पुनरेवाग्निमनुसस्रुर् दिवौकसः ।  
+अश्वत्थान्निःसृतश् चाग्निः शमीगर्भमुपाविशत् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1123,9 +1123,9 @@ In consequence, indeed, of Agni having resided in them for some time, they becam
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्पादने तथोपायमभिजग्मुश्च मानवाः ।  
-आपो रसातले यास्तु संस्पृष्टाश्चित्रभानुना ॥ ४५ ॥  
-ताः पर्वतप्रस्रवणैरूष्मां मुञ्चन्ति भार्गव।  
+उत्पादने तथोपायमभिजग्मुश् च मानवाः ।  
+आपो रसातले यास्तु संस्पृष्टाश् चित्र-भानुना ॥ ४५ ॥  
+ताः पर्वत-प्रस्रवणैर् ऊष्मां मुञ्चन्ति भार्गव।  
 पावकेनाधिशयता संतप्तास्तस्य तेजसा ॥ ४६ ॥
 </details>
 
@@ -1300,7 +1300,7 @@ O sire, do thou rescue these deities, these Prajapatis, and these Rishis, O high
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपत्यं तेजसा युक्तं प्रवीरं जनय प्रभो।  
-यद् भयं नोऽसुरात् तस्मान्नाशयेद्धव्यवाहन ॥ ५३ ॥
+यद् भयं नोऽसुरात् तस्मान्नाशयेद्धव्य-वाहन ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1457,7 +1457,7 @@ Verily, in the womb of Ganga the seed of Agni began to grow even as Agni himself
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अबुद्धिपतितेनाथ नादेन विपुलेन सा।  
-वित्रस्तोद्भ्रान्तनयना गंगा विस्रुतलोचना ॥ ५९ ॥
+वित्रस्तोद्-भ्रान्त-नयना गंगा विस्रुतलोचना ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1645,7 +1645,7 @@ Thou wilt gain nothing by not holding this energy.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शक्ता ह्यसि महीं कृत्स्नां वोढुं धारयितुं तथा।  
-न हि ते किंचिदप्राप्यमन्यतो धारणादृते ॥ ६७ ॥
+न हि ते किंचिद् अप्राप्यम् अन्यतो धारणादृते ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1695,7 +1695,7 @@ That foremost of streams, though thus passed by the deity of fire as also by all
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समर्था धारणे चापि रुद्रतेजःप्रधर्षिता।  
+समर्था धारणे चापि रुद्र-तेजः-प्रधर्षिता।  
 नाशकत् तं तदा गर्भं संधारयितुमोजसा ॥ ६९ ॥
 </details>
 
@@ -1725,7 +1725,7 @@ Capable (somehow) of bearing that seed, yet oppressed by the energy of Rudra (fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सा समुत्सृज्य तं दुःखाद् दीप्तवैश्वानरप्रभम्।  
+सा समुत्सृज्य तं दुःखाद् दीप्त-वैश्वानर-प्रभम्।  
 दर्शयामास चाग्निस्तं तदा गंगां भृगूद्वह ॥ ७० ॥  
 पप्रच्छ सरितां श्रेष्ठां कच्चिद् गर्भः सुखोदयः।  
 कीदृग्वर्णोऽपि वा देवि कीदृग्रूपश्च दृश्यते।  
@@ -1797,7 +1797,7 @@ _गंगा बोलीं—_ देव! वह गर्भ क्या �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पद्मोत्पलविमिश्राणां ह्रदानामिव शीतलः ।  
+पद्मोत्पल-विमिश्राणां ह्रदानामिव शीतलः ।  
 गन्धोऽस्य स कदम्बानां तुल्यो वै तपतां वर ॥ ७३ ॥
 </details>
 
@@ -2067,7 +2067,7 @@ For this reason, that child of pre-eminent splendour came to be called Kartikeya
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं सुवर्णमुत्पन्नमपत्यं जातवेदसः ।  
+एवं सुवर्णम् उत्पन्नम् अपत्यं जातवेदसः ।  
 तत्र जाम्बूनदं श्रेष्ठं देवानामपि भूषणम् ॥ ८३ ॥
 </details>
 
@@ -2092,7 +2092,7 @@ Hence it is that gold came to be looked upon as the foremost of all things and t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रभृति चाप्येतज्जातरूपमुदाहृतम् ।  
+ततः प्रभृति चाप्येतज् जात-रूपम् उदाहृतम् ।  
 रत्नानामुत्तमं रत्नं भूषणानां तथैव च ॥ ८४ ॥
 </details>
 
@@ -2520,7 +2520,7 @@ In consequence of the seed having fallen on the dust, Pushan (Surya) took up tha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्कन्नमात्रं च तच्छुक्रं स्रुवेण परिगृह्य सः।  
-आज्यवन्मन्त्रतश्चापि सोऽजुहोद् भृगुनन्दन ॥ १०१ ॥
+आज्यवन् मन्त्रतश्चापि सोऽजुहोद् भृगुनन्दन ॥ १०१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2642,7 +2642,7 @@ From that element in it which represented the principle of Rajas, sprang all mob
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भृगित्येव भृगुः पूर्वमंगारेभ्योऽङ्गिराभवत् ॥ १०५ ॥  
+भृगित्येव भृगुः पूर्वमंगारेभ्यो ऽङ्गिराभवत् ॥ १०५ ॥  
 अंगारसंश्रयाच्चैव कविरित्यपरोऽभवत् ।  
 सह ज्वालाभिरुत्पन्नो भृगुस्तस्माद् भृगुः स्मृतः ॥ १०६ ॥
 </details>
@@ -2685,7 +2685,7 @@ One arose first from the flames of the fire (called Bhrig) and hence he came to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मरीचिभ्यो मरीचिस्तु मारीचः कश्यपो ह्यभूत्।  
-अंगारेभ्योऽङ्गितस्तात वालखिल्याः कुशोच्चयात् ॥ १०७ ॥
+अंगारेभ्यो ऽङ्गितस् तात वालखिल्याः कुशोच्चयात् ॥ १०७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2718,7 +2718,7 @@ From Marichi (afterwards) sprang Kasyapa. It has been already said that from the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्रैवात्रेति च विभो जातमत्रिं वदन्त्यपि।  
-तथा भस्मव्यपोहेभ्यो ब्रह्मर्षिगणसम्मताः ॥ १०८ ॥  
+तथा भस्मव्यपोहेभ्यो ब्रह्मर्षिगण-सम्मताः ॥ १०८ ॥  
 वैखानसाः समुत्पन्नास्तपः श्रुतगुणेप्सवः ।  
 अश्रुतोऽस्य समुत्पन्नावश्विनौ रूपसम्मतौ ॥ १०९ ॥
 </details>
@@ -2784,7 +2784,7 @@ At last, from his ears, sprang all the Prajapatis.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतस्मात् कारणादाहुरग्निः सर्वास्तु देवताः।  
-ऋषयः श्रुतसम्पन्ना वेदप्रामाण्यदर्शनात् ॥ १११ ॥
+ऋषयः श्रुतसम्पन्ना वेद-प्रामाण्य-दर्शनात् ॥ १११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2839,7 +2839,7 @@ The Rishis sprang from the pores of Agni's body. From his sweat sprang Chhandas,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रौद्रं लोहितमित्याहुर्लोहितात् कनकं स्मृतम्।  
+रौद्रं लोहितम् इत्याहुर् लोहितात् कनकं स्मृतम्।  
 तन्मैत्रमिति विज्ञेयं धूमाच्च वसवः स्मृताः ॥ ११३ ॥
 </details>
 
@@ -2896,7 +2896,7 @@ From his smoke sprang the Vasus. From his flames sprang the Rudras as also the (
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आदिकर्ता च लोकस्य तत्परं ब्रह्म तद् ध्रुवम्।  
-सर्वकामदमित्याहुस्तद्रहस्यमुवाच ह ॥ ११५ ॥
+सर्व-कामदमित्याहुस्तद्-रहस्यम् उवाच ह ॥ ११५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3007,7 +3007,7 @@ _अग्नि बोले—_ ये तीनों संतानें �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथाब्रवील्लोकगुरुर्ब्रह्मा लोकपितामहः ।  
+अथाब्रवील्लोक-गुरुर् ब्रह्मा लोकपितामहः ।  
 ममैव तान्यपत्यानि मम शुक्रं हुतं हि तत् ॥ ११९ ॥
 </details>
 
@@ -3083,7 +3083,7 @@ The principal cause of these births is the seed owned by me.' The deities then r
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वयं च भगवन् सर्वे जगच्च सचराचरम्।  
-तवैव प्रसवाः सर्वे तस्मादग्निर्विभावसुः ॥ १२२ ॥  
+तवैव प्रसवाः सर्वे तस्माद् अग्निर् विभावसुः ॥ १२२ ॥  
 वरुणश्चेश्वरो देवो लभतां काममीप्सितम्।
 </details>
 
@@ -3117,7 +3117,7 @@ O sire, let Agni of blazing flames, and the illustrious and puissant Mahadeva wh
 
 निसर्गाद् ब्रह्मणश्चापि वरुणो यादसाम्पतिः ॥ १२३ ॥  
 जग्राह वै भृगुं पूर्वमपत्यं सूर्यवर्चसम्।  
-ईश्वरोऽङ्गिरसं चाग्नेरपत्यार्थमकल्पयत् ॥ १२४ ॥
+ईश्वरोऽङ्गिरसं चाग्नेरपत्यार्थम् अकल्पयत् ॥ १२४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3185,7 +3185,7 @@ Conversant with the truth in respect of everything, the Grandsire then took Kavi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एते हि प्रस्रवाः सर्वे प्रजानां पतयस्त्रयः।  
-सर्वं संतानमेतेषामिदमित्युपधारय ॥ १२७ ॥
+सर्वं संतानमेतेषाम् इदम् इत्य् उपधारय ॥ १२७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3244,7 +3244,7 @@ Their names are Chyavana, Vajrasirsha, Suchi, Urva, Sukra, that giver of boons, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अष्टौ चांगिरसः पुत्रा वारुणास्तेऽप्युदाहृताः।  
+अष्टौ चांगिरसः पुत्रा वारुणास् तेऽप्युदाहृताः।  
 बृहस्पतिरुतथ्यश्च पयस्यः शान्तिरेव च ॥ १३० ॥  
 घोरो विरूपः संवर्तः सुधन्वा चाष्टमः स्मृतः।  
 एतेऽष्टौ वह्निजाः सर्वे ज्ञाननिष्ठा निरामयाः ॥ १३१ ॥
@@ -3275,7 +3275,7 @@ The sons of Kavi who was appropriated by Brahman himself are also known as Varun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मणस्तु कवेः पुत्रा वारुणास्तेऽप्युदाहृताः।  
+ब्रह्मणस्तु कवेः पुत्रा वारुणास् तेऽप्युदाहृताः।  
 अष्टौ प्रसवजैर्युक्ता गुणैर्ब्रह्मविदः शुभाः ॥ १३२ ॥
 </details>
 
@@ -3438,7 +3438,7 @@ After that the eater of sacrificial libations, viz., the deity of blazing flames
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मा पितामहः पूर्वं देवताभिः प्रसादितः।  
-इमे नः संतरिष्यन्ति प्रजाभिर्जगतीश्वराः ॥ १३८ ॥  
+इमे नः संतरिष्यन्ति प्रजाभिर् जगतीश्वराः ॥ १३८ ॥  
 सर्वे प्रजानां पतयः सर्वे चातितपस्विनः।  
 त्वत्प्रसादादिमं लोकं तारयिष्यन्ति साम्प्रतम् ॥ १३९ ॥
 </details>
@@ -3751,7 +3751,7 @@ It is well-known that gold is the offspring of Agni. When fire is not obtainable
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मादग्निपराः सर्वे देवता इति शुश्रुम।  
-ब्रह्मणो हि प्रभूतोऽग्निरग्नेरपि च काञ्चनम् ॥ १५१ ॥
+ब्रह्मणो हि प्रभूतो ऽग्निरग्नेर् अपि च काञ्चनम् ॥ १५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3836,7 +3836,7 @@ Verily, O Bhargava, he becomes installed as the king of kings in heaven.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आदित्योदयसम्प्राप्ते विधिमन्त्रपुरस्कृतम् ।  
+आदित्योदयसम्प्राप्ते विधि-मन्त्र-पुरस्-कृतम् ।  
 ददाति काञ्चनं यो वै दुःस्वप्नं प्रतिहन्ति सः ॥ १५४ ॥
 </details>
 
@@ -3882,7 +3882,7 @@ That person who, at sunrise, makes a gift of gold according to the ordinance and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ददाति पश्चिमां संध्यां यः सुवर्णं यतव्रतः।  
-ब्रह्मवाय्वग्निसोमानां सालोक्यमुपयाति सः ॥ १५६ ॥
+ब्रह्म-वाय्व्-अग्नि-सोमानां सालोक्यमुपयाति सः ॥ १५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3981,7 +3981,7 @@ Such a man attains to auspicious fame in regions of great felicity that belong t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यस्तु संजनयित्वाग्निमादित्योदयनं प्रति ।  
+यस्तु संजनयित्वाग्निम् आदित्योदयनं प्रति ।  
 दद्याद् वै व्रतमुद्दिश्य सर्वकामान् समश्नुते ॥ १६० ॥
 </details>
 
@@ -4012,7 +4012,7 @@ Verily, such a man attains to many other regions of happiness and becomes unequa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्निमित्येव तत् प्राहुः प्रदानं च सुखावहम्।  
-यथेष्टगुणसंवृत्तं प्रवर्तकमिति स्मृतम् ॥ १६१ ॥
+यथेष्ट-गुण-संवृत्तं प्रवर्तकमिति स्मृतम् ॥ १६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -4091,7 +4091,7 @@ After a long time Kartikeya grew up.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जघान तारकं चापि दैत्यमन्यांस्तथासुरान्।  
+जघान तारकं चापि दैत्यम् अन्यांस् तथासुरान्।  
 त्रिदशेन्द्राज्ञया ब्रह्मल्ँलोकानां हितकाम्यया ॥ १६४ ॥
 </details>
 

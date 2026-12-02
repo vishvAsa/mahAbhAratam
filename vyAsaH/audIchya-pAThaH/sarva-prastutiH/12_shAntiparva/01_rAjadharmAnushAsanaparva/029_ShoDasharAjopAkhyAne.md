@@ -119,7 +119,7 @@ Comfort him, O Madhava I Once more, O Janardana, all of us have fallen into grea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तस्तु गोविन्दो विजयेन महात्मना।  
-पर्यवर्तत राजानं पुण्डरीकेक्षणोऽच्युतः ॥ ४ ॥
+पर्यवर्तत राजानं पुण्डरीकेक्षणो ऽच्युतः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -174,7 +174,7 @@ Vaisampayana continued, "Thus addressed by the high-souled Arjuna, the lotus-eye
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्प्रगृह्य महाबाहुर्भुजं चन्दनभूषितम् ।  
-शैलस्तम्भोपमं शौरिरुवाचाभिविनोदयन् ॥ ६ ॥
+शैलस्तम्भोपमं शौरिर् उवाचाभिविनोदयन् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -393,7 +393,7 @@ Devoted to the duties of Kshatriyas, possessed of courage, perfectly conversant 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्रैवोदाहरन्तीममितिहासं पुरातनम् ॥ १३ ॥  
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ॥ १३ ॥  
 सृंजयं पुत्रशोकार्तं यथायं नारदोऽब्रवीत्।
 </details>
 
@@ -527,7 +527,7 @@ By listening to the charming and delightful history of those kings of ancient ti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रूरग्रहाभिशमनमायुर्वर्धनमुत्तमम् ॥ १७ ॥  
+क्रूर-ग्रहाभिशमनम् आयुर् वर्धनम् उत्तमम् ॥ १७ ॥  
 अग्रिमाणां क्षितिभुजामुपादानं मनोहरम् ।
 </details>
 
@@ -555,7 +555,7 @@ By listening to the charming and delightful history of those kings of ancient ti
 
 आविक्षितं मरुत्तं च मृतं सृञ्जय शुश्रुम ॥ १८ ॥  
 यस्य सेन्द्राः सवरुणा बृहस्पतिपुरोगमाः।  
-देवा विश्वसृजो राज्ञो यज्ञमीयुर्महात्मनः ॥ १९ ॥
+देवा विश्वसृजो राज्ञो यज्ञम् ईयुर् महात्मनः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -697,7 +697,7 @@ In the sacrifice of that king, the Viswedevas sat as courtiers, the Maruts acted
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मरुद्‌गणा मरुत्तस्य यत् सोममपिबंस्ततः।  
-देवान् मनुष्यान् गन्धर्वानत्यरिच्यन्त दक्षिणाः ॥ २३ ॥
+देवान् मनुष्यान् गन्धर्वान् अत्यरिच्यन्त दक्षिणाः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -726,7 +726,7 @@ The sacrificial presents the king made surpassed (in value) those ever made by t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ २४ ॥
 </details>
 
@@ -794,7 +794,7 @@ There was another king of the name of Suhotra the son of Atithi. We hear, O Srin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यनामा वसुमती यं प्राप्यासीज्जनाधिपम्।  
-हिरण्यमवहन् नद्यस्तस्मिञ्जनपदेश्वरे ॥ २६ ॥
+हिरण्यमवहन् नद्यस्तस्मिञ्जन-पदेश्वरे ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -850,7 +850,7 @@ The rivers, during the sway of that king, bore golden tortoises, crabs, alligato
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हिरण्यान् पातितान्‌ दृष्ट्वा मत्स्यान् मकरकच्छपान्।  
-सहस्रशोऽथ शतशस्ततोऽस्मयदथोऽतिथिः ॥ २८ ॥
+सहस्रशोऽथ शतशस्ततो ऽस्मयदथोऽतिथिः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -874,7 +874,7 @@ Beholding those golden fishes and sharks and tortoises in hundreds and thousands
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद्धिरण्यमपर्यन्तमावृतं कुरुजाङ्गले ।  
+तद् धिरण्यम् अपर्यन्तम् आवृतं कुरुजाङ्गले ।  
 ईजानो वितते यज्ञे ब्राह्मणेभ्यः समार्पयत् ॥ २९ ॥
 </details>
 
@@ -899,7 +899,7 @@ Collecting that vast wealth of gold that covered the earth, Suhotra performed a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ३० ॥  
 अदक्षिणमयज्वानं श्वैत्य संशाम्य मा शुचः।
 </details>
@@ -1040,7 +1040,7 @@ A hundred millions also of bulls, adorned with golden chains, with thousands of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अङ्गस्य यजमानस्य तदा विष्णुपदे गिरौ ॥ ३५ ॥  
-अमाद्यदिन्द्रः सोमेन दक्षिणाभिर्द्विजातयः ।
+अमाद्यदिन्द्रः सोमेन दक्षिणाभिर् द्वि-जातयः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1071,7 +1071,7 @@ While the king of Anga performed his sacrifice by the hill called Vishnupada, In
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य यज्ञेषु राजेन्द्र शतसंख्येषु वै पुरा ॥ ३६ ॥  
-देवान् मनुष्यान् गन्धर्वानत्यरिच्यन्त दक्षिणाः।
+देवान् मनुष्यान् गन्धर्वान् अत्यरिच्यन्त दक्षिणाः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1134,7 +1134,7 @@ No other man was born, or will ever be born, that gave or will give away so much
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया ॥ ३८ ॥  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया ॥ ३८ ॥  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः।
 </details>
 
@@ -1171,7 +1171,7 @@ When, O Srinjaya, this Vrihadratha even, who was thy superior in the four attrib
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिबिमौशीनरं चैव मृतं सृंजय शुश्रुम ॥ ३९ ॥  
-य इमां पृथिवीं सर्वां चर्मवत्समवेष्टयत्।
+य इमां पृथिवीं सर्वां चर्मवत् समवेष्टयत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1256,7 +1256,7 @@ Usinara's son Sivi gave away, in a sacrifice, all the kine and horses he had, bo
 
 न वोढारं धुरं तस्य कश्चिन्मेने प्रजापतिः ॥ ४२ ॥  
 न भूतं न भविष्यं च सर्वराजसु सृंजय।  
-अन्यत्रौशीनराच्छैब्याद् राजर्षेरिन्द्रविक्रमात् ॥ ४३ ॥
+अन्यत्रौशीनराच् छैब्याद् राजर्षेर् इन्द्र-विक्रमात् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1290,7 +1290,7 @@ The Creator himself thought that no one amongst the kings of the past or the fut
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदक्षिणमयज्वानं मा पुत्रमनुतप्यथाः ।  
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ४४ ॥
 </details>
 
@@ -1455,7 +1455,7 @@ Erecting numerous sacrificial altars, he gave away innumerable horses and untold
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ५० ॥
 </details>
 
@@ -1587,7 +1587,7 @@ Possessed of youth, of a dark complexion, with red eyes, he looked like the lead
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आसन् वर्षसहस्रिण्यस्तथा वर्षसहस्रकाः ।  
+आसन् वर्षसहस्रिण्यस् तथा वर्षसहस्रकाः ।  
 अरोगाः सर्वसिद्धार्था रामे राज्यं प्रशासति ॥ ५५ ॥
 </details>
 
@@ -1764,7 +1764,7 @@ Ascending upon the throne of Ayodhya, he ruled for ten thousand and ten hundred 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ६२ ॥
 </details>
 
@@ -1943,7 +1943,7 @@ Behind each elephant were a thousand steeds, and behind each steed a thousand ki
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूरिदक्षिणमिक्ष्वाकुं यजमानं भगीरथम् ।  
+भूरि-दक्षिण-मिक्ष्वाकुं यजमानं भगीरथम् ।  
 त्रिलोकपथगा गङ्गा दुहितृत्वमुपेयुषी ॥ ६९ ॥
 </details>
 
@@ -1968,7 +1968,7 @@ The triple-coursed Ganga had agreed to be the daughter of Bhagiratha of Ikshvaku
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ७० ॥
 </details>
 
@@ -2106,9 +2106,9 @@ Discharging the duties assigned to them, the gods having Sakra for their chief, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चषाले यस्य सौवर्णे तस्मिन् यूपे हिरण्मये।  
-ननृतुर्देवगन्धर्वाः षट् सहस्राणि सप्तधा ॥ ७५ ॥  
+न नृतुर् देव-गन्धर्वाः षट् सहस्राणि सप्तधा ॥ ७५ ॥  
 अवादयत् तत्र वीणां मध्ये विश्वावसुः स्वयम्।  
-सर्वभूतान्यमन्यन्त मम वादयतीत्ययम् ॥ ७६ ॥
+सर्वभूतान्य् अमन्यन्त मम वादयतीत्ययम् ॥ ७६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2202,7 +2202,7 @@ These three sounds never ceased in Dilipa's abode, viz., the voice of Vedic reci
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ८० ॥
 </details>
 
@@ -2265,7 +2265,7 @@ Yuvanaswa's son Mandhatri also, O Sanjaya, we have heard, fell a prey to death. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समृद्धो युवनाश्वस्य जठरे यो महात्मनः।  
-पूषदाज्योद्भवः श्रीमांस्त्रिलोकविजयी नृपः ॥ ८२ ॥
+पूषदाज्योद्भवः श्रीमांस् त्रि-लोकविजयी नृपः ॥ ८२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2320,7 +2320,7 @@ Then Indra approached him, saying, 'He shall obtain stick even from me!'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मामेव धास्यतीत्येवमिन्द्रोऽथाभ्युपपद्यत ।  
+मामेव धास्यतीत्येवम् इन्द्रोऽथाभ्युपपद्यत ।  
 मान्धातेति ततस्तस्य नाम चक्रे शतक्रतुः ॥ ८४ ॥
 </details>
 
@@ -2351,7 +2351,7 @@ From this circumstance, the chief of the deities came to call the child by the n
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तु पयसो धारां पुष्टिहेतोर्महात्मनः।  
+ततस्तु पयसो धारां पुष्टि-हेतोर् महात्मनः।  
 तस्यास्ये यौवनाश्वस्य पाणिरिन्द्रस्य चास्रवत् ॥ ८५ ॥
 </details>
 
@@ -2545,7 +2545,7 @@ Having performed Horse-sacrifices and a hundred Rajasuyas, he gave unto the Brah
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रनुतप्यथाः ॥ ९३ ॥
 </details>
 
@@ -2714,7 +2714,7 @@ At last discarding his other sons headed by Yadu and Drahyu, he installed (his y
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ९९ ॥
 </details>
 
@@ -2834,7 +2834,7 @@ Those hundreds upon hundreds and thousands upon thousands of kings (that had at 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शतं राजसहस्राणि शतं राजशतानि च।  
-सर्वेऽश्वमेधैरीजानास्तेऽन्वयुर्दक्षिणायनम् ॥ १०३ ॥
+सर्वे ऽश्वमेधैरीजानास्तेऽन्वयुर् दक्षिणायनम् ॥ १०३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2858,7 +2858,7 @@ Those hundreds upon hundreds and thousands upon thousands of kings (that had at 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ १०४ ॥
 </details>
 
@@ -2982,7 +2982,7 @@ With each steed were a hundred kine, and with each cow were a hundred sheep and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतद् धनमपर्यन्तमश्वमेधे महामखे ।  
+एतद् धनम् अपर्यन्तम् अश्वमेधे महामखे ।  
 शशबिन्दुर्महाराज ब्राह्मणेभ्यः समार्पयत् ॥ १०९ ॥
 </details>
 
@@ -3007,7 +3007,7 @@ This countless wealth, O monarch, Sasavindu gave away, in a Horse-sacrifice, unt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ११० ॥
 </details>
 
@@ -3239,7 +3239,7 @@ In his great Horse-sacrifice, king Gaya caused a golden ground to be made, measu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ ११९ ॥
 </details>
 
@@ -3340,7 +3340,7 @@ King Rantideva used to make gifts unto the Brahmanas in an extensive enclosure.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महानदी चर्मराशेरुत्क्लेदात् ससृजे यतः।  
-ततश्चर्मण्वतीत्येवं विख्याता सा महानदी ॥ १२३ ॥
+ततश् चर्मण्वतीत्येवं विख्याता सा महानदी ॥ १२३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3505,7 +3505,7 @@ but of flesh we have not as much today as on former occasions.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ १२९ ॥
 </details>
 
@@ -3537,7 +3537,7 @@ When he, O Srinjaya, who far surpassed thee in the four principal attributes and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सगरं च महात्मानं मृतं शुश्रुम सृंजय।  
-ऐक्ष्वाकं पुरुषव्याघ्रमतिमानुषविक्रमम् ॥ १३० ॥
+ऐक्ष्वाकं पुरुष-व्याघ्र-मतिमानुष-विक्रमम् ॥ १३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3619,7 +3619,7 @@ He gratified the gods by performing a thousand Horse-sacrifices.
 
 यः प्रादात् कनकस्तम्भं प्रासादं सर्वकाञ्चनम्।  
 पूर्णं पद्‌मदलाक्षीणां स्त्रीणां शयनसंकुलम् ॥ १३३ ॥  
-द्विजातिभ्योऽनुरूपेभ्यः कामांश्च विविधान् बहून्।  
+द्विजातिभ्यो ऽनुरूपेभ्यः कामांश्च विविधान् बहून्।  
 यस्यादेशेन तद् वित्तं व्यभजन्त द्विजातयः ॥ १३४ ॥
 </details>
 
@@ -3676,7 +3676,7 @@ Through anger that king caused the earth to be excavated whereupon she came to h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुतप्यथाः ॥ १३६ ॥
 </details>
 
@@ -3876,7 +3876,7 @@ The standard on his car moved freely everywhere (without being obstructed by any
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हैरण्यांस्त्रिनलोत्सेधान् पर्वतानेकविंशतिम् ।  
+हैरण्यांस् त्रिनलोत्सेधान् पर्वतानेकविंशतिम् ।  
 ब्राह्मणेभ्यो ददौ राजा योऽश्वमेधे महामखे ॥ १४३ ॥
 </details>
 
@@ -3901,7 +3901,7 @@ The standard on his car moved freely everywhere (without being obstructed by any
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
+स चेन्ममार सृंजय चतुर्-भद्रतरस् त्वया।  
 पुत्रात् पुण्यतरश्चैव मा पुत्रमनुप्यथाः ॥ १४४ ॥
 </details>
 

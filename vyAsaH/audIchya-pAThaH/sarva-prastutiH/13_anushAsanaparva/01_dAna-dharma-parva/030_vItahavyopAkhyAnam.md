@@ -298,7 +298,7 @@ In Kasi also, O monarch, there was a king who was the grandfather of Divodasa. T
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वीतहव्यदायादैरागत्य पुरुषर्षभ ।  
+स वीत-हव्य-दायादैर् आगत्य पुरुषर्षभ ।  
 गङ्गायमुनयोर्मध्ये संग्रामे विनिपातितः ॥ ११ ॥
 </details>
 
@@ -393,7 +393,7 @@ Having slain king Haryyaswa in this way, the sons of Haihaya, those great car-wa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमथाजौ विनिर्जित्य प्रतिजग्मुर्यथागतम् ।  
+तमथाजौ विनिर्जित्य प्रतिजग्मुर् यथागतम् ।  
 सौदेवस्त्वथ काशीशो दिवोदासोऽभ्यषिच्यत ॥ १५ ॥
 </details>
 
@@ -449,8 +449,8 @@ Realising the prowess of those high-souled princes, viz., the sons of Vitahavya,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विप्रक्षत्रियसम्बाधां वैश्यशूद्रसमाकुलाम् ।  
-नैकद्रव्योच्चयवतीं समृद्धविपणापणाम् ॥ १७ ॥
+विप्रक्ष-त्रियसम्बाधां वैश्यशूद्रसमाकुलाम् ।  
+नैक-द्रव्योच्चयवतीं समृद्धविपणापणाम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -555,7 +555,7 @@ The mighty king Divodasa endued with great splendour, issuing out of his capital
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु युद्धे महाराज दिनानां दशतीर्दश।  
-हतवाहनभूयिष्ठस्ततो दैन्यमुपागमत् ॥ २१ ॥  
+हत-वाहन-भूयिष्ठस्ततो दैन्यमुपागमत् ॥ २१ ॥  
 हतयोधस्ततो राजन् क्षीणकोशश्च भूमिपः।  
 दिवोदासः पुरीं त्यक्त्वा पलायनपरोऽभवत् ॥ २२ ॥
 </details>
@@ -844,7 +844,7 @@ Those princes of sinful deeds have slaughtered my whole race, leaving myself onl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः स कवची धन्वी स्तूयमानः सुरर्षिभिः।  
-वन्दिभिर्वन्द्यमानश्च बभौ सूर्य इवोदितः ॥ ३३ ॥
+वन्दिभिर् वन्द्यमानश् च बभौ सूर्य इवोदितः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -940,7 +940,7 @@ O son of Sudeva, let thy fears be dispelled.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तु वैतहव्यानां वधाय स महीपतिः।  
-पुत्रं प्रस्थापयामास प्रतर्दनमरिंदमम् ॥ ३७ ॥
+पुत्रं प्रस्थापयामास प्रतर्दनम् अरिंदमम् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -992,7 +992,7 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 
 वैतहव्यास्तु संश्रुत्य रथघोषं समुद्धतम्।  
 निर्ययुर्नगराकारै रथैः पररथारुजैः ॥ ३९ ॥  
-निष्क्रम्य ते नरव्याघ्रा दंशिताश्चित्रयोधिनः।  
+निष्क्रम्य ते नरव्याघ्रा दंशिताश् चित्र-योधिनः।  
 प्रतर्दनं समाजग्मुः शरवर्षैरुदायुधाः ॥ ४० ॥
 </details>
 
@@ -1127,7 +1127,7 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथानुपदमेवाशु तत्रागच्छत् प्रतर्दनः ।  
-स प्राप्य चाश्रमपदं दिवोदासात्मजोऽब्रवीत् ॥ ४६ ॥
+स प्राप्य चाश्रमपदं दिवोदासात् मजो ऽब्रवीत् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1182,7 +1182,7 @@ After this, the Rishi performed a sacrifice with the object of bestowing a son o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तं विदित्वा तु भृगुर्निश्चक्रामाश्रमात् तदा।  
+स तं विदित्वा तु भृगुर् निश्चक्रामाश्रमात् तदा।  
 पूजयामास च ततो विधिना नृपसत्तमम् ॥ ४८ ॥
 </details>
 
@@ -1618,7 +1618,7 @@ Santa had a son, viz., the Rishi Sravas. Sravas begot a son named Tama. Tama beg
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यात्मजश्च प्रमितिर्वेदवेदाङ्गपारगः ।  
+तस्यात्मजश्च प्रमितिर् वेद-वेदाङ्गपारगः ।  
 घृताच्यां तस्य पुत्रस्तु रुरुर्नामोदपद्यत ॥ ६४ ॥
 </details>
 

@@ -354,7 +354,7 @@ Born in the race of Drupada, thou shalt become a Maharatha. Quick in the use of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथोक्तमेव कल्याणि सर्वमेतद् भविष्यति।  
-भविष्यसि पुमान् पश्चात् कस्माच्चित्कालपर्ययात् ॥ १५ ॥
+भविष्यसि पुमान् पश्चात् कस्माच् चित्-काल-पर्ययात् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

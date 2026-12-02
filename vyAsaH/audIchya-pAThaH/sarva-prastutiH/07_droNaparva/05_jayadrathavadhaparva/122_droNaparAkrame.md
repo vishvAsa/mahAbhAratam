@@ -362,7 +362,7 @@ Fighting with a single warrior of the Satwata race, thy heart is inclined toward
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधि फाल्गुनबाणानां सूर्याग्निसमवर्चसाम् ॥ १५ ॥  
+युधि फाल्गुनबाणानां सूर्याग्नि-समवर्चसाम् ॥ १५ ॥  
 न तुल्याः सात्यकिशरा येषां भीतः पलायसे।
 </details>
 
@@ -452,7 +452,7 @@ Before the mighty-armed Bhima, penetrating into this vast host, seizes thy broth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यावत् फाल्गुननाराचा निर्मुक्तोरगसंनिभाः ॥ १८ ॥  
+यावत् फाल्गुननाराचा निर्मुक्तोर् अग-संनिभाः ॥ १८ ॥  
 नाविशन्ति शरीरं ते तावत् संशाम्य पाण्डवैः।
 </details>
 
@@ -705,7 +705,7 @@ Feigning not to have heard the words (of Bharadwaja's son), Duhsasana proceeded 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सैन्येन महता युक्तो म्लेच्छानामनिवर्तिनाम्।  
+सैन्येन महता युक्तो म्लेच्छानाम् अनिवर्तिनाम्।  
 आसाद्य च रणे यत्तो युयुधानमयोधयत् ॥ २९ ॥
 </details>
 
@@ -766,7 +766,7 @@ Feigning not to have heard the words (of Bharadwaja's son), Duhsasana proceeded 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणो महाराज नाम विश्राव्य संयुगे।  
-पाण्डुपाञ्चालमत्स्यानां प्रचक्रे कदनं महत् ॥ ३२ ॥
+पाण्डु-पाञ्चाल-मत्स्यानां प्रचक्रे कदनं महत् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -894,7 +894,7 @@ The shaft, O monarch, piercing through the prince of Panchala, quickly entered t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते शरैरग्निसंकाशैस्तोमरैश्च महाधनैः ।  
+ते शरैर् अग्नि-संकाशैस् तोमरैश् च महाधनैः ।  
 शस्त्रैश्च विविधै राजन् द्रोणमेकमवाकिरन् ॥ ३७ ॥
 </details>
 
@@ -1043,7 +1043,7 @@ Upon the fall of that great bowman, that prince endued with great might, the Pan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चित्रकेतुः सुधन्वा च चित्रवर्मा च भारत।  
-तथा चित्ररथश्चैव भ्रातृव्यसनकर्शिताः ॥ ४३ ॥  
+तथा चित्ररथश्चैव भ्रातृव्य-सन-कर्शिताः ॥ ४३ ॥  
 अभ्यद्रवन्त सहिता भारद्वाजं युयुत्सवः।  
 मुञ्चन्तः शरवर्षाणि तपान्ते जलदा इव ॥ ४४ ॥
 </details>
@@ -1120,7 +1120,7 @@ Then Chitraketu, and Sudhanwan, and Chitravarman, O Bharata, and Chitraratha als
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् विमूढान् रणे द्रोणः प्रहसन्निव भारत ॥ ४७ ॥  
-व्यश्वसूतरथांश्चक्रे कुमारान् कुपितो रणे।
+व्यश्व-सूत–रथांश् चक्रे कुमारान् कुपितो रणे।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1145,8 +1145,8 @@ Then Chitraketu, and Sudhanwan, and Chitravarman, O Bharata, and Chitraratha als
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथापरैः सुनिशितैर्भल्लैस्तेषां महायशाः ॥ ४८ ॥  
-पुष्पाणीव विचिन्वन् हि सोत्तमाङ्गान्यपातयत्।
+अथापरैः सुनिशितैर् भल्लैस् तेषां महायशाः ॥ ४८ ॥  
+पुष्पाणीव विचिन्वन् हि सोत्तमाङ्गान्य् अपातयत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1299,7 +1299,7 @@ Excited with wrath, he rushed, in that encounter, against Drona's car. Then, O k
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स च्छाद्यमानो बहुधा पार्षतेन महात्मना।  
-न विव्यथे ततो द्रोणः स्मयन्नेवान्वयुध्यत ॥ ५४ ॥
+न विव्यथे ततो द्रोणः स्मयन्न् एवान्वयुध्यत ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1419,7 +1419,7 @@ Deeply pierced by that mighty warrior, the illustrious son Of Bharadwaja sat dow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हर्तुमिच्छन् शिरः कायात् क्रोधसंरक्तलोचनः।  
+हर्तुमिच्छन् शिरः कायात् क्रोध-संरक्त-लोचनः।  
 प्रत्याश्वस्तस्ततो द्रोणो धनुर्गृह्य महारवम् ॥ ५९ ॥  
 आसन्नमागतं दृष्ट्वा धृष्टद्युम्नं जिघांसया।  
 शरैर्वैतस्तिकै राजन् विव्याधासन्नवेधिभिः ॥ ६० ॥
@@ -1460,7 +1460,7 @@ Then, that hero of great prowess, his impetuosity baffled, mounted upon his own 
 
 योधयामास समरे धृष्टद्युम्नं महारथम्।  
 ते हि वैतस्तिका नाम शरा आसन्नयोधिनः ॥ ६१ ॥  
-द्रोणस्य विहिता राजन् यैर्धृष्टद्युम्नमाक्षिणोत्।
+द्रोणस्य विहिता राजन् यैर् धृष्टद्युम्नम् आक्षिणोत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1533,7 +1533,7 @@ And Drona also, O monarch, began to pierce the son of Prishata with his arrows.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदद्भुतमभूद् युद्धं द्रोणपाञ्चालयोस्तदा ।  
-त्रैलोक्यकाङ्क्षिणोरासीच्छक्रप्रह्लादयोरिव ॥ ६५ ॥
+त्रैलोक्य-काङ्क्षिणोर् आसीच् छक्रप्रह्लादयोर् इव ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1733,7 +1733,7 @@ Then the steeds, O king, of the high-souled Dhrishtadyumna ran away and after th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विजित्य पाण्डुपञ्चालान् भारद्वाजः प्रतापवान्।  
-स्वं व्यूहं पुनरास्थाय स्थितोऽभवदरिंदमः।  
+स्वं व्यूहं पुनरास्थाय स्थितो ऽभवद्-अरिंदमः।  
 न चैनं पाण्डवा युद्धे जेतुमुत्सेहिरे प्रभो ॥ ७३ ॥
 </details>
 

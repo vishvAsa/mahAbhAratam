@@ -598,7 +598,7 @@ In doing what thou didst, thou didst not commit any sin.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एता हि मनुजव्याघ्र तीक्ष्णास्तीक्ष्णपराक्रमाः।  
+एता हि मनुजव्याघ्र तीक्ष्णास् तीक्ष्ण-पराक्रमाः।  
 नासामस्ति प्रियो नाम मैथुने सङ्गमेति यः ॥ २३ ॥
 </details>
 
@@ -698,7 +698,7 @@ They are the mothers of the universe (for they it is that cherish all creatures 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निहन्यादन्यथाकुर्वन् नरः कौरवनन्दन ।  
+निहन्याद् अन्यथाकुर्वन् नरः कौरवनन्दन ।  
 सर्वथा राजशार्दूल मुक्तिः सर्वत्र पूज्यते ॥ २६ ॥
 </details>
 

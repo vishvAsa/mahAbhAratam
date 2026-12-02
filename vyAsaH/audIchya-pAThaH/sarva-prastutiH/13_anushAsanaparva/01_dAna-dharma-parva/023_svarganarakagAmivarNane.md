@@ -61,8 +61,8 @@ _युधिष्ठिरने पूछा—_ पितामह! दे�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दैवं पौर्वाह्णिकं कुर्यादपराह्णे तु पैतृकम्।  
-मङ्गलाचारसम्पन्नः कृतशौचः प्रयत्नवान् ॥ २ ॥  
-मनुष्याणां तु मध्याह्ने प्रदद्यादुपपत्तिभिः।  
+मङ्गलाचार-सम्पन्नः कृतशौचः प्रयत्नवान् ॥ २ ॥  
+मनुष्याणां तु मध्याह्ने प्रदद्याद् उपपत्तिभिः।  
 कालहीनं तु यद् दानं तं भागं रक्षसां विदुः॥३॥
 </details>
 
@@ -225,7 +225,7 @@ Such stained food, if offered to the deities and Pitris is never accepted by the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मन्त्रहीनं क्रियाहीनं यच्छ्राद्धं परिविष्यते।  
-त्रिभिर्वर्णैर्नरश्रेष्ठ तं भागं रक्षसां विदुः ॥ ९ ॥
+त्रिभिर् वर्णैर् नर-श्रेष्ठ तं भागं रक्षसां विदुः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -532,7 +532,7 @@ That Brahmana who is paid for his services as preceptor, or who attends as pupil
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपरिज्ञातपूर्वाश्च गणपूर्वाश्च भारत ।  
-पुत्रिकापूर्वपुत्राश्च श्राद्धे नार्हन्ति केतनम् ॥ २० ॥
+पुत्रिकापूर्व-पुत्राश् च श्राद्धे नार्हन्ति केतनम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -564,7 +564,7 @@ That Brahmana who has been once induced to accept the gift of food in a Sraddha 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋणकर्ता च यो राजन् यश्च वार्धुषिको नरः।  
-प्राणिविक्रयवृत्तिश्च राजन् नार्हन्ति केतनम् ॥ २१ ॥
+प्राणि-विक्रय-वृत्तिश् च राजन् नार्हन्ति केतनम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -683,7 +683,7 @@ Persons who have been subjugated by their wives, or they who live by becoming th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षात्रधर्मिणमप्याजौ केतयेत् कुलजं द्विजम्।  
+क्षात्रधर्मिणम् अप्याजौ केतयेत् कुलजं द्विजम्।  
 न त्वेव वणिजं तात श्राद्धे च परिकल्पयेत् ॥ २५ ॥
 </details>
 
@@ -765,7 +765,7 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उदितास्तमितो यश्च तथैवास्तमितोदितः ।  
-अहिंस्रश्चाल्पदोषश्च स राजन् केतनक्षमः ॥ २८ ॥
+अहिंस्रश्चाल्पदोषश् च स राजन् केतनक्षमः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -864,7 +864,7 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्रह्मविक्रयनिर्दिष्टं स्त्रिया यच्चार्जितं धनम्।  
+ब्रह्म-विक्रय-निर्दिष्टं स्त्रिया यच्चार्जितं धनम्।  
 अदेयं पितृविप्रेभ्यो यच्च क्लैब्यादुपार्जितम् ॥ ३२ ॥
 </details>
 
@@ -951,7 +951,7 @@ That Brahmana who having earned wealth in the morning becomes poor in the aftern
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (मुहूर्तानां त्रयं पूर्वमह्नः प्रातरिति स्मृतम्।  
-जपध्यानादिभिस्तस्मिन् विप्रैः कार्यं शुभव्रतम्॥
+जप-ध्यानादिभिस् तस्मिन् विप्रैः कार्यं शुभव्रतम्॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -975,7 +975,7 @@ That Brahmana who is destitute of pride or sin, who is not given to dry disputat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सङ्गवाख्यं त्रिभागं तु मध्याह्नस्त्रिमुहूर्तकः।  
+सङ्गवाख्यं त्रिभागं तु मध्याह्नस् त्रि-मुहूर्तकः।  
 लौकिकं सङ्गवेऽर्थ्यं च स्नानादि ह्यथ मध्यमे॥
 </details>
 
@@ -1219,7 +1219,7 @@ A Kshatriya incurs four times and a Vaisya eight times the sin that a Brahmana i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दातुः प्रतिग्रहीतुश्च धर्माधर्माविमौ शृणु।  
-ब्राह्मणस्यानृतेऽधर्मः प्रोक्तः पातकसंज्ञितः ।  
+ब्राह्मणस्यानृते ऽधर्मः प्रोक्तः पातकसंज्ञितः ।  
 चतुर्गुणः क्षत्रियस्य वैश्यस्याष्टगुणः स्मृतः ॥ ४१ ॥
 </details>
 
@@ -1375,8 +1375,8 @@ He who lives upon wealth obtained under false pretences like that of sojourns to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवेदव्रतचारित्रास्त्रिभिर्वर्णैर्युधिष्ठिर ।  
-मन्त्रवत्परिविष्यन्ते त्स्याधर्मो गवानृतम् ॥ ४७ ॥
+अवेद-व्रतचारित्रास्त्रिभिर् वर्णैर् युधिष्ठिर ।  
+मन्त्रवत् परिविष्यन्ते त्स्याधर्मो गवानृतम् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1496,7 +1496,7 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जै�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद्भक्तास्तद्‌गृहा राजंस्तद्बलास्तदपाश्रयाः ।  
+तद्भक्तास्तद्‌गृहा राजंस् तद् बलास् तद् अपाश्रयाः ।  
 अर्थिनश्च भवन्त्यर्थे तेषु दत्तं महाफलम् ॥ ५१ ॥
 </details>
 
@@ -1608,7 +1608,7 @@ By making gifts unto those persons, O Yudhishthira, that having lost everything 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्रतिनो नियमस्थाश्च ये विप्राः श्रुतसम्मताः।  
-तत्समाप्त्यर्थमिच्छन्ति तेभ्यो दत्तं महाफलम् ॥ ५५ ॥
+तत्-समाप्त्य्-अर्थम् इच्छन्ति तेभ्यो दत्तं महाफलम् ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1766,7 +1766,7 @@ By making gifts unto such Brahmanas as live at a great distance from the practic
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपस्विनस्तपोनिष्ठास्तेषां भैक्षचराश्च ये ।  
+तपस्विनस् तपो-निष्ठास् तेषां भैक्षचराश्च ये ।  
 अर्थिनः किञ्चिदिच्छन्ति तेषु दत्तं महाफलम् ॥ ५८ ॥
 </details>
 
@@ -1853,7 +1853,7 @@ They, O Yudhishthira, that speak an untruth on occasions other than those when s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परदाराभिहर्तारः परदाराभिमर्शिनः ।  
-परदारप्रयोक्तारस्ते वै निरयगामिनः ॥ ६१ ॥
+परदार-प्रयोक्तारस् ते वै निरयगामिनः ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2064,7 +2064,7 @@ They who destroy the containers of such pieces of water as are used by cattle fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दूतसंव्यवहाराश्च निष्परीक्षाश्च मानवाः ।  
-प्राणिहिंसाप्रवृत्ताश्च ते वै निरयगामिनः ॥ ६९ ॥
+प्राणि-हिंसा-प्रवृत्ताश् च ते वै निरयगामिनः ॥ ६९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2118,8 +2118,8 @@ They who proclaim the faults of others, they who break down bridges or causeways
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पर्यश्नन्ति च ये दारानग्निभृत्यातिथींस्तथा।  
-उत्सन्नपितृदेवेज्यास्ते वै निरयगामिनः ॥ ७१ ॥
+पर्यश्नन्ति च ये दारानग्नि-भृत्यातिथींस्तथा।  
+उत्सन्न-पितृ-देवेज्यास् ते वै निरयगामिनः ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2173,7 +2173,7 @@ They who sell the Vedas, they who find fault with the Vedas, and they who reduce
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चातुराश्रम्यबाह्याश्च श्रुतिबाह्याश्च ये नराः।  
+चातुराश्रम्य-बाह्याश् च श्रुतिबाह्याश्च ये नराः।  
 विकर्मभिश्च जीवन्ति ते वै निरयगामिनः ॥ ७३ ॥
 </details>
 
@@ -2258,7 +2258,7 @@ They who live by selling hair, they who subsist by selling poisons, and they who
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शस्त्रविक्रयिकाश्चैव कर्तारश्च युधिष्ठिर ।  
+शस्त्र-विक्रयिकाश् चैव कर्तारश्च युधिष्ठिर ।  
 शल्यानां धनुषां चैव ते वै निरयगामिनः ॥ ७६ ॥
 </details>
 
@@ -2314,7 +2314,7 @@ They who abandon and cast off preceptors and servants and loyal followers withou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपाध्यायांश्च भृत्यांश्च भक्ताश्चं भरतर्षभ।  
-ये त्यजन्त्यविकारांस्त्रींस्ते वै निरयगामिनः ॥ ७८ ॥
+ये त्यजन्त्य् अविकारान्स् त्रींस् ते वै निरयगामिनः ॥ ७८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2370,7 +2370,7 @@ They who set bullocks to work before the animals attain to sufficient age, they 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अगोप्तारश्च राजानो बलिषड्भागतस्कराः ।  
-समर्थाश्चाप्यदातारस्ते वै निरयगामिनः ॥ ८० ॥
+समर्थाश्चाप्यदातारस् ते वै निरयगामिनः ॥ ८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2543,7 +2543,7 @@ Those men who themselves eat without giving portions of the food to children and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुश्रूषाभिस्तपोभिश्च विद्यामादाय भारत ।  
-ये प्रतिग्रहनिःस्नेहास्ते नराः स्वर्गगामिनः ॥ ८६ ॥
+ये प्रतिग्रह-निःस्नेहास् ते नराः स्वर्गगामिनः ॥ ८६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2599,7 +2599,7 @@ Listen now to me, O bull of Bharata's race, as I tell thee who those men are tha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षमावन्तश्च धीराश्च धर्मकार्येषु चोत्थिताः।  
-मङ्गलाचारसम्पन्नाः पुरुषाः स्वर्गगामिनः ॥ ८८ ॥
+मङ्गलाचार-सम्पन्नाः पुरुषाः स्वर्गगामिनः ॥ ८८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2705,8 +2705,8 @@ Those men that help in the establishment of retreats for ascetics, who become fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वहिंसानिवृत्ताश्च नराः सर्वसहाश्च ये।  
-सर्वल्याश्रयभूताश्च ते नराः स्वर्गगामिनः ॥ ९२ ॥
+सर्व-हिंसा-निवृत्ताश् च नराः सर्वसहाश्च ये।  
+सर्वल्याश्रय-भूताश् च ते नराः स्वर्गगामिनः ॥ ९२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2811,7 +2811,7 @@ Those men who make gifts of gold and of kine, O chief of Bharata's race, as also
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहस्रपरिवेष्टारस्तथैव च सहस्रदाः ।  
+सहस्र-परिवेष्टारस्तथैव च सहस्रदाः ।  
 त्रातारश्च सहस्राणां ते नराः स्वर्गगामिनः ॥ ९६ ॥
 </details>
 
@@ -2891,7 +2891,7 @@ Those men who make gifts of houses and fields and populated villages unto person
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विहारावसथोद्यानकूपारामसभाप्रपाः ।  
+विहारावसथोद्यान-कूपारामसभा-प्रपाः ।  
 वप्राणां चैव कर्तारस्ते नराः स्वर्गगामिनः ॥ ९९ ॥
 </details>
 

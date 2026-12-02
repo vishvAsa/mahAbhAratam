@@ -112,7 +112,7 @@ Before us, in our very sight, the valiant Abhimanyu is slaying all he aims at. R
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कृतज्ञा बलिनः सुहृदो जितकाशिनः।  
-त्रास्यमाना भयाद् वीरं परिवव्रुस्तवात्मजम् ॥ ४ ॥
+त्रास्यमाना भयाद् वीरं परिवव्रुस् तवात्मजम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -294,7 +294,7 @@ That feat of his seemed exceedingly wonderful.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते कोपितास्तेन शरैराशीविषोपमैः ।  
-परिवव्रुर्जिघांसन्तः सौभद्रमपराजितम् ॥ १२ ॥
+परिवव्रुर् जिघांसन्तः सौभद्रमपराजितम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -319,7 +319,7 @@ Provoked by him thus by means of those shafts of his that resembled snakes of vi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समुद्रमिव पर्यस्तं त्वदीयं तं बलार्णवम्।  
-दधारैकोऽऽर्जुनिर्बाणैर्वेलेव भरतर्षभ ॥ १३ ॥
+दधारैकोऽऽर्जुनिर्बाणैर् वेलेव भरतर्षभ ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -369,7 +369,7 @@ That sea of (Kaurava) troops, however, O bull of Bharata's race, the son of Arju
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंस्तु घोरे संग्रामे वर्तमाने भयंकरे।  
-दुःसहो नवभिर्बाणैरभिमन्युमविध्यत ॥ १५ ॥  
+दुःसहो नवभिर् बाणैर् अभिमन्युम् अविध्यत ॥ १५ ॥  
 दुःशासनो द्वादशभिः कृपः शारद्वतस्त्रिभिः।  
 द्रोणस्तु सप्तदशभिः शरैराशीविषोपमैः ॥ १६ ॥
 </details>
@@ -398,9 +398,9 @@ And among those heroes thus fighting with and striking one another, viz., Abhima
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विविंशतिस्तु सप्तत्या कृतवर्मा च सप्तभिः।  
-बृहद्बलस्तथाष्टाभिरश्वत्थामा च सप्तभिः ॥ १७ ॥  
-भूरिश्रवास्त्रिभिर्बाणैर्मद्रेशः षड्‌भिराशुगैः ।  
-द्वाभ्यां शराभ्यां शकुनिस्त्रिभिर्दुर्योधनो नृपः ॥ १८ ॥
+बृहद्-बलस् तथाष्टाभिरश्वत्थामा च सप्तभिः ॥ १७ ॥  
+भूरिश्रवास्त्रिभिर् बाणैर् मद्रेशः षड्‌भिराशुगैः ।  
+द्वाभ्यां शराभ्यां शकुनिस्त्रिभिर् दुर्योधनो नृपः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -426,7 +426,7 @@ And Vivinsati, pierced him with seventy shafts, and Kritavarman with seven. And 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु तान् प्रतिविव्याध त्रिभिस्त्रिभिरजिह्मगैः।  
+स तु तान् प्रतिविव्याध त्रिभिस्त्रिभिर् अजिह्मगैः।  
 नृत्यन्निव महाराज चापहस्तः प्रतापवान् ॥ १९ ॥
 </details>
 
@@ -446,8 +446,8 @@ And Vivinsati, pierced him with seventy shafts, and Kritavarman with seven. And 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभिमन्युः संक्रुद्धस्त्रास्यमानस्तवात्मजैः ।  
-विदर्शयन् वै सुमहच्छिक्षौरसकृतं बलम् ॥ २० ॥
+ततोऽभिमन्युः संक्रुद्धस् त्रास्य-मानस्तवात्मजैः ।  
+विदर्शयन् वै सुमहच्छिक्षौर-सकृतं बलम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -478,8 +478,8 @@ Then Abhimanyu, filled with rage in consequence of thy sons' endeavouring to fri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गरुडानिलरंहोभिर्यन्तुर्वाक्यकरैर्हयैः ।  
-दान्तैरश्मकदायादस्त्वरमाणो ह्यवारयत् ॥ २१ ॥  
+गरुडा-निलरंहोभिर्यन्तुर् वाक्य-करैर् हयैः ।  
+दान्तैर् अश्मक-दायादस्त्वरमाणो ह्यवारयत् ॥ २१ ॥  
 विव्याध दशभिर्बाणैस्तिष्ठ तिष्ठेति चाब्रवीत्।
 </details>
 
@@ -511,7 +511,7 @@ Borne by his well-broken steeds, endued with the speed of Garuda or the Wind, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्याभिमन्युर्दशभिर्हयान् सूतं ध्वजं शरैः ॥ २२ ॥  
+तस्याभिमन्युर् दशभिर्हयान् सूतं ध्वजं शरैः ॥ २२ ॥  
 बाहू धनुः शिरश्चोर्व्यां स्मयमानोऽभ्यपातयत्।
 </details>
 
@@ -571,7 +571,7 @@ Staying before him, the handsome son of Asmaka, endued with great might, pierced
 ततः कर्णः कृपो द्रोणो द्रौणिर्गान्धारराट्‌शलः ॥ २४ ॥  
 शल्यो भूरिश्रवाः क्राथः सोमदत्तो विविंशतिः।  
 वृषसेनः सुषेणश्च कुण्डभेदी प्रतर्दनः ॥ २५ ॥  
-वृन्दारको ललित्थश्च प्रबाहुर्दीर्घलोचनः ।  
+वृन्दारको ललित्थश्च प्रबाहुर् दीर्घलोचनः ।  
 दुर्योधनश्च संक्रुद्धः शरवर्षैरवाकिरन् ॥ २६ ॥
 </details>
 
@@ -609,7 +609,7 @@ Abhimanyu then, with ten shafts, cut off the former's steeds and charioteer and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽतिविद्धो महेष्वासैरभिमन्युरजिह्मगैः ।  
+सोऽतिविद्धो महेष्वासैर् अभिमन्युर् अजिह्मगैः ।  
 शरमादत्त कर्णाय वर्मकायावभेदिनम् ॥ २७ ॥
 </details>
 
@@ -682,8 +682,8 @@ Deeply pierced, Karna felt great pain and became perfectly helpless. Indeed, Kar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथान्यैर्निशितैर्बाणैः सुषेणं दीर्घलोचनम् ।  
-कुण्डभेदिं च संक्रुद्धस्त्रिभिस्त्रीनवधीद् बली ॥ ३० ॥
+तथान्यैर्निशितैर् बाणैः सुषेणं दीर्घलोचनम् ।  
+कुण्डभेदिं च संक्रुद्धस् त्रिभिस् त्रीन् अवधीद् बली ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -764,7 +764,7 @@ Covered all over with arrows, that son of Sakra's son, filled with rage, careere
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शल्यं च शरवर्षेण समीपस्थमवाकिरत्।  
-उदक्रोशन्महाबाहुस्तव सैन्यानि भीषयन् ॥ ३३ ॥
+उदक्रोशन्महा-बाहुस् तव सैन्यानि भीषयन् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -788,7 +788,7 @@ He then scattered over Salya, who happened to be near him thick showers of arrow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः स विद्धोऽस्त्रविदा मर्मभिद्भिरजिह्मगैः।  
+ततः स विद्धोऽस्त्रविदा मर्मभिद्भिर् अजिह्मगैः।  
 शल्यो राजन् रथोपस्थे निषसाद मुमोह च ॥ ३४ ॥
 </details>
 
@@ -869,10 +869,10 @@ Seeing that mighty-armed warrior, viz., Salya, thus covered with shafts of golde
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु रणयशसाभिपूज्यमानः  
-पितृसुरचारणसिद्धयक्षसंघैः ।  
+स तु रण-यश-साभिपूज्यमानः  
+पितृ-सुर-चारण-सिद्ध–यक्ष-संघैः ।  
 अवनितलगतैश्च भूतसङ्घै-  
-रतिविबभौ हुतभुग्यथाऽऽज्यसिक्तः ॥ ३७ ॥
+रतिविबभौ हुतभुग्-यथाऽऽज्य-सिक्तः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

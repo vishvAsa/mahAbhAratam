@@ -24,7 +24,7 @@ title_full = "017 युधिष्ठिरद्वारा भीमकी 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असंतोषः प्रमादश्च मदो रागोऽप्रशान्तता।  
-बलं मोहोऽभिमानश्चाप्युद्वेगश्चैव सर्वशः ॥ १ ॥  
+बलं मोहो ऽभिमानश्चाप्युद्वेगश्चैव सर्वशः ॥ १ ॥  
 एभिः पाप्मभिराविष्टो राज्यं त्वमभिकांक्षसे।  
 निरामिषो विनिर्मुक्तः प्रशान्तः सुसुखी भव ॥ २ ॥
 </details>
@@ -89,7 +89,7 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाह्ना पूरयितुं शक्यां न मासैर्भरतर्षभ।  
-अपूर्यां पूरयन्निच्छामायुषापि न शक्नुयात् ॥ ४ ॥
+अपूर्यां पूरयन्न् इच्छाम् आयुषापि न शक्नुयात् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -113,7 +113,7 @@ That peerless monarch who will govern this unbounded earth, will have but one st
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथेद्धः प्रज्वलत्यग्निरसमिद्धः प्रशाम्यति ।  
+यथेद्धः प्रज्वलत्यग्निर् असम् इद्धः प्रशाम्यति ।  
 अल्पाहारतया त्वग्निं शमयौदर्यमुत्थितम् ॥ ५ ॥
 </details>
 
@@ -143,7 +143,7 @@ One's desires, O bull of Bharata's race, are incapable of being filled in a day,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मोदरकृतेऽप्राज्ञः करोति विघसं बहु।  
+आत्मोदर-कृते ऽप्राज्ञः करोति विघसं बहु।  
 जयोदरं पृथिव्या ते श्रेयो निर्जितया जितम् ॥ ६ ॥
 </details>
 
@@ -174,7 +174,7 @@ One's desires, O bull of Bharata's race, are incapable of being filled in a day,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मानुषान् कामभोगांस्त्वमैश्वर्यं च प्रशंससि।  
+मानुषान् काम-भोगांस्त्वम् ऐश्वर्यं च प्रशंससि।  
 अभोगिनोऽबलाश्चैव यान्ति स्थानमनुत्तमम् ॥ ७ ॥
 </details>
 
@@ -237,7 +237,7 @@ Other animals destitute of strength and moved by covetousness live upon the tige
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकोदरकृते व्याघ्रः करोति विघसं बहु।  
-तमन्येऽप्युपजीवन्ति मन्दा लोभवशा मृगाः ॥ ९ ॥
+तम् अन्येऽप्युपजीवन्ति मन्दा लोभवशा मृगाः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -297,8 +297,8 @@ If kings, accepting earthly possessions, practise renunciation, they can never h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पत्राहारैरश्मकुट्टैर्दन्तोलूखलिकैस्तथा ।  
-अब्भक्षैर्वायुभक्षैश्च तैरयं नरको जितः ॥ ११ ॥
+पत्राहारैर् अश्मकुट्टैर् दन्तोलूखलिकैस् तथा ।  
+अब्भक्षैर् वायु-भक्षैश् च तैरयं नरको जितः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -543,7 +543,7 @@ If again the whole of Mithila were burnt and reduced to ashes, nothing of mine w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रज्ञाप्रासादमारुह्य अशोचन् शोचतो जनान्।  
+प्रज्ञा-प्रासादम् आरुह्य अशोचन् शोचतो जनान्।  
 जगतीस्थानिवाद्रिस्थो मन्दबुद्धीनवेक्षते ॥ २० ॥
 </details>
 
@@ -616,7 +616,7 @@ He who is acquainted with the words of persons that are learned, that are of cle
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्तु वाचं विजानाति बहुमानमियात् स वै।  
-ब्रह्मभावप्रपन्नानां वैद्यानां भावितात्मनाम् ॥ २२ ॥
+ब्रह्म-भाव-प्रपन्नानां वैद्यानां भावितात्मनाम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -645,7 +645,7 @@ When one seeth creatures of infinite diversity to be all one and the same and to
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा भूतपृथग्भावमेकस्थमनुपश्यति ।  
+यदा भूत-पृथग्-भावम् एकस्थमनुपश्यति ।  
 तत एव च विस्तारं ब्रह्म सम्पद्यते तदा ॥ २३ ॥
 </details>
 
@@ -675,7 +675,7 @@ Those who reach this high state of culture attain to that supreme and blissful e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते जनास्तां गतिं यान्ति नाविद्वांसोऽल्पचेतसः।  
+ते जनास्तां गतिं यान्ति नाविद्वांसो ऽल्पचेतसः।  
 नाबुद्धयो नातपसः सर्वं बुद्धौ प्रतिष्ठितम् ॥ २४ ॥
 </details>
 

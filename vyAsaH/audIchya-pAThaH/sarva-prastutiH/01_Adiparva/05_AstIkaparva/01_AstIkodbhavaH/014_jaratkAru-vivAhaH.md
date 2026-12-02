@@ -115,7 +115,7 @@ Thereupon Vasuki rose and offered his sister for the Rishi's acceptance.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सनाम्नीं चोद्यतां भार्यां गृह्णीयामिति तस्य हि।  
-मनो निविष्टमभवज्जरत्कारोर्महात्मनः ॥ ४ ॥
+मनो निविष्टमभवज्जरत्-कारोर् महात्मनः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

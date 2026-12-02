@@ -54,7 +54,7 @@ _संजयने कहा—_ महाराज! आप जैसा कह
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदं तु नाभिजानामि तव धीरस्य नित्यशः।  
-यत् पुत्रवशमागच्छेस्तत्त्वज्ञः सव्यसाचिनः ॥ २ ॥
+यत् पुत्र-वशमागच्छेस् तत्त्व-ज्ञः सव्यसाचिनः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -163,7 +163,7 @@ He that occupies the position of a father and a friend, if he is always watchful
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परुषाण्युच्यमानांश्च पुरा पार्थानुपेक्षसे ।  
+परुषाण्युच्यमानांश् च पुरा पार्थानुपेक्षसे ।  
 कृत्स्नं राज्यं जयन्तीति प्रपातं नानुपश्यसि ॥ ६ ॥
 </details>
 
@@ -189,7 +189,7 @@ When the harshest speeches were addressed to the sons of Pritha, thou didst not 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पित्र्यं राज्यं महाराज कुरवस्ते सजाङ्गलाः।  
-अथ वीरैर्जितामुर्वीमखिलां प्रत्यपद्यथाः ॥ ७ ॥
+अथ वीरैर् जितामुर्वीमखिलां प्रत्यपद्यथाः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -315,7 +315,7 @@ When Arjuna poureth a shower of keen arrows, the very oceans dry up, let alone b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्यतां फाल्गुनः श्रेष्ठो गाण्डीवं धनुषां बरम्।  
-केशवः सर्वभूतानामायुधानां सुदर्शनम् ॥ १२ ॥  
+केशवः सर्व-भूतानाम् आयुधानां सुदर्शनम् ॥ १२ ॥  
 वानरो रोचमानश्च केतुः केतुमतां वरः।
 </details>
 
@@ -519,7 +519,7 @@ The Matsyas, the Panchalas, the Salways and the Surasenas, all decline to pay th
 भक्त्या ह्यस्य विरुध्यन्ते तव पुत्रैः सदैव ते।  
 अनर्हानेव तु वधे धर्मयुक्तान् विकर्मणा ॥ १९ ॥  
 योऽक्लेशयत् पाण्डुपुत्रान् यो विद्वेष्ट्यधुनापि वै।  
-सर्वोपायैर्नियन्तव्यः सानुगः पापपूरुषः ॥ २० ॥  
+सर्वोपायैर् नियन्तव्यः सानुगः पापपूरुषः ॥ २० ॥  
 तव पुत्रो महाराज नानुशोचितुमर्हसि।  
 द्यूतकाले मया चोक्तं विदुरेण च धीमता ॥ २१ ॥
 </details>
@@ -550,7 +550,7 @@ Even this was said by myself as well as by the wise Vidura at the time of the ga
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदिदं ते विलपितं पाण्डवान् प्रति भारत।  
-अनीशेनेव राजेन्द्र सर्वमेतन्निरर्थकम् ॥ २२ ॥
+अनीशेनेव राजेन्द्र सर्वम् एतन्निरर्थकम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

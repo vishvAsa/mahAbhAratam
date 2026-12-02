@@ -390,7 +390,7 @@ Repeatedly adoring with truthful words that lord of the celestials, viz., Purand
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमोधां देहि मे शक्तिममित्रविनिबर्हिणीम्।  
+अमोधां देहि मे शक्तिम् अमित्रविनिबर्हिणीम्।  
 दास्यामि ते सहस्राक्ष कुण्डले वर्म चोत्तमम् ॥ १५ ॥
 </details>
 

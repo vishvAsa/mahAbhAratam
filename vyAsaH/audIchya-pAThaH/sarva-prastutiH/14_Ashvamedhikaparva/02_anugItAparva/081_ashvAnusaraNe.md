@@ -24,7 +24,7 @@ title_full = "081 उलूपीका अर्जुनके पूछने
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किमागमनकृत्यं ते कौरव्यकुलनन्दिनि ।  
-मणिपूरपतेर्मातुस्तथैव च रणाजिरे ॥ १ ॥
+मणि-पूर-पतेर् मातुस् तथैव च रणाजिरे ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -86,7 +86,7 @@ Dost thou entertain friendly motives towards this king, O daughter of a snake? O
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कच्चित् ते पृथुलश्रोणि नाप्रियं प्रियदर्शने।  
-अकार्षमहमज्ञानादयं वा बभ्रुवाहनः ॥ ३ ॥
+अकार्षम् अहम् अज्ञानाद् अयं वा बभ्रुवाहनः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -135,7 +135,7 @@ Has Chitrangada of faultless limbs, descended from the race of Chitravahana, don
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमुवाचोरगपतेर्दुहिता प्रहसन्निव ।  
+तमुवाचोरगपतेर् दुहिता प्रहसन्निव ।  
 न मे त्वमपराद्धोऽसि न हि मे बभ्रुवाहनः ॥ ५ ॥  
 न जनित्री तथास्येयं मम या प्रेष्यवत् स्थिता।  
 श्रूयतां यद् यथा चेदं मया सर्वं विचेष्टितम् ॥ ६ ॥
@@ -307,7 +307,7 @@ He was engaged with Sikhandin.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरा हि श्रुतमेतत् ते वसुभिः कथितं मया।  
-गङ्गायास्तीरमाश्रित्य हते शान्तनवे नृप ॥ १२ ॥
+गङ्गायास् तीरम् आश्रित्य हते शान्तनवे नृप ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -618,7 +618,7 @@ Come there, O king, with thy mother and thy counsellors and officers.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवमुक्तः पार्थेन स राजा बभ्रुवाहनः।  
-उवाच पितरं धीमानिदमस्राविलेक्षणः ॥ २५ ॥
+उवाच पितरं धीमान् इदमस्राविलेक्षणः ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -785,7 +785,7 @@ O thou of large eyes, till the termination of this my vow, I cannot enter thy ci
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तत्र विधिवत् तेन पूजितः पाकशासनिः।  
-भार्याभ्यामभ्यनुज्ञातः प्रायाद् भरतसत्तमः ॥ ३२ ॥
+भार्याभ्याम् अभ्यनुज्ञातः प्रायाद् भरतसत्तमः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

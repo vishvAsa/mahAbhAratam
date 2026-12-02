@@ -131,7 +131,7 @@ That form which is fierce and terrible is regarded as identical with Agni and Li
 आत्मनोऽर्धं तु तस्याग्निः सोमोऽर्धं पुनरुच्यते।  
 ब्रह्मचर्यं चरत्येका शिवा चास्य तनुस्तथा ॥ ५ ॥  
 यास्य घोरतमा मूर्तिर्जगत् संहरते तथा।  
-ईश्वरत्वान्महत्त्वाच्च महेश्वर इति स्मृतः ॥ ६ ॥
+ईश्वरत्वान् महत्त्वाच् च महेश्वर इति स्मृतः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -209,7 +209,7 @@ Since he is the foremost of all the deities, and since his dominion and acquisit
 
 धूम्ररूपं च यत्तस्य धूर्जटीत्यत उच्यते।  
 समेधयति यन्नित्यं सर्वान् वै सर्वकर्मभिः ॥ ९ ॥  
-मनुष्यान् शिवमन्विच्छंस्तस्मादेष शिवः स्मृतः।
+मनुष्यान् शिव-मन् विच्छंस्तस्माद् एष शिवः स्मृतः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -401,7 +401,7 @@ This act of worship is said to gratify him highly. If there is one who worship h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋषयश्चापि देवाश्च गन्धर्वाप्सरसस्तथा ।  
+ऋषयश्चापि देवाश्च गन्धर्वाप्सरसस् तथा ।  
 लिङ्गमेवार्चयन्ति स्म यत् तदूर्ध्वं समास्थितम् ॥ १७ ॥  
 पूज्यमाने ततस्तस्मिन् मोदते स महेश्वरः।  
 सुखं ददाति प्रीतात्मा भक्तानां भक्तवत्सलः ॥ १८ ॥
@@ -584,7 +584,7 @@ Verily, the Brahmanas and Rishis call him the eldest of all beings.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रथमो ह्येष देवानां मुखादग्निमजीजनत्।  
-ग्रहैर्बहुविधैः प्राणान् संरुद्धानुत्सृजत्यपि ॥ २५ ॥
+ग्रहैर्बहुविधैः प्राणान् संरुद्धानुत्सृजत्य् अपि ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -643,7 +643,7 @@ Long life, health and freedom from disease, affluence, wealth, diverse kinds of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्रादिषु च देवेषु तस्यैश्वर्यमिहोच्यते ॥ २७ ॥  
+शक्रादिषु च देवेषु तस्यैश्वर्यम् इहोच्यते ॥ २७ ॥  
 स एव व्यापृतो नित्यं त्रैलोक्यस्य शुभाशुभे।
 </details>
 

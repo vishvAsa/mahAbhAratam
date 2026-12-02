@@ -145,7 +145,7 @@ Yudhishthira accompanied by Draupadi, gave much wealth for the sake of Drona and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदित्याः सप्तधा त्वं तु पुराणो गर्भतां गतः।  
-पृश्निगर्भस्त्वमेवैकस्त्रियुगं त्वां वदन्त्यपि ॥ ६ ॥
+पृश्निगर्भस्त्वमेवैकस् त्रि-युगं त्वां वदन्त्यपि ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -199,7 +199,7 @@ For the sake of each of these, the king gratified thousands of Brahmanas with gi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वराहोऽग्निर्बृहद्भानुर्वृषभस्तार्क्ष्यलक्षणः ।  
+वराहोऽग्निर्बृहद्-भानुर् वृषभस् तार्क्ष्य-लक्षणः ।  
 अनीकसाहः पुरुषः शिपिविष्ट उरुक्रमः ॥ ८ ॥
 </details>
 
@@ -225,7 +225,7 @@ For the sake of each of these, the king gratified thousands of Brahmanas with gi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वरिष्ठ उग्रसेनानीः सत्यो वाजसनिर्गुहः।  
-अच्युतश्च्यावनोऽरीणां संस्कृतो विकृतिर्वृषः ॥ ९ ॥
+अच्युतश् च्यावनो ऽरीणां संस्कृतो विकृतिर्वृषः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -249,8 +249,8 @@ For the sake of each of these, the king gratified thousands of Brahmanas with gi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृष्णधर्मस्त्वमेवादिर्वृषदर्भो वृषाकपिः ।  
-सिन्धुर्विधर्मस्त्रिककुप् त्रिधामा त्रिदिवाच्युतः ॥ १० ॥
+कृष्ण-धर्मस्त्वमेवादिर् वृष-दर्भो वृषाकपिः ।  
+सिन्धुर् विधर्मस् त्रिक-कुप् त्रिधामा त्रिदिवाच्युतः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -311,7 +311,7 @@ The king performed the Sraddha rite for the good in the next world, of every one
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्विष्टकृद् भिषजावर्तः कपिलस्त्वं च वामनः।  
-यज्ञो ध्रुवः पतङ्गश्च यज्ञसेनस्त्वमुच्यसे ॥ १२ ॥
+यज्ञो ध्रुवः पतङ्गश्च यज्ञ-सेनस्त्वमुच्यसे ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -372,7 +372,7 @@ And the king also, for the good of the souls of all his friends, caused houses t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गभस्तिनेमिः श्रीपद्मः पुष्करः पुष्पधारणः।  
-ऋभुर्विभुः सर्वसूक्ष्मश्चारित्रं चैव पठ्यसे ॥ १४ ॥
+ऋभुर्विभुः सर्व-सूक्ष्मश् चारित्रं चैव पठ्यसे ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -525,7 +525,7 @@ There is no escape for them from such calamity. They have to enter into a thick 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्धकारं तमो घोरं प्रविशन्त्यल्पबुद्धयः।  
+अन्धकारं तमो घोरं प्रविशन्त्यल्प-बुद्धयः।  
 तत्र धर्मं प्रवक्ष्यामि येन दुर्गाणि संतरेत् ॥ २३ ॥
 </details>
 

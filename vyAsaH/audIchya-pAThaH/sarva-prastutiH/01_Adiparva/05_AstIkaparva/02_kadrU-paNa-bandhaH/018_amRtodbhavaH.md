@@ -27,9 +27,9 @@ title_full = "018 देवताओं और दैत्योंद्वा
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभ्रशिखराकारैर्गिरिशृङ्गैरलंकृतम् ।  
+ततो ऽभ्रशिखराकारैर् गिरि-शृङ्गैर् अलंकृतम् ।  
 मन्दरं पर्वतवरं लताजालसमाकुलम् ॥ १ ॥  
-नानाविहगसंघुष्टं नानादंष्ट्रिसमाकुलम् ।  
+नानाविहगसंघुष्टं नानादंष्ट्रि-समाकुलम् ।  
 किन्नरैरप्सरोभिश्च देवैरपि च सेवितम् ॥ २ ॥  
 एकादश सहस्राणि योजनानां समुच्छ्रितम्।  
 अधो भूमेः सहस्रेषु तावत्स्वेव प्रतिष्ठितम् ॥ ३ ॥  
@@ -279,7 +279,7 @@ And the lotus-eyed one (Vishnu) laid the hard task on the mighty Ananta, the pri
 
 मन्थानं मन्दरं कृत्वा तथा नेत्रं च वासुकिम्।  
 देवा मथितुमारब्धाः समुद्रं निधिमम्भसाम् ॥ १३ ॥  
-अमृतार्थे पुरा ब्रह्मंस्तथैवासुरदानवाः ।  
+अमृतार्थे पुरा ब्रह्मंस्तथैवासुर् अदानवाः ।  
 एकमन्तमुपाश्लिष्टा नागराज्ञो महासुराः ॥ १४ ॥  
 विबुधाः सहिताः सर्वे यतः पुच्छं ततः स्थिताः।
 </details>
@@ -388,7 +388,7 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते धूमसङ्घाः सम्भूता मेघसङ्घाः सविद्युतः।  
-अभ्यवर्षन् सुरगणान् श्रमसंतापकर्शितान् ॥ १७ ॥
+अभ्यवर्षन् सुरगणान् श्रम् असंतापकर्शितान् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -513,7 +513,7 @@ Diverse aquatic animals being crushed by the great mountain gave up the ghost in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंश्च भ्राम्यमाणेऽद्रौ संघृष्यन्तः परस्परम्।  
-न्यपतन् पतगोपेताः पर्वताग्रान्महाद्रुमाः ॥ २२ ॥
+न्यपतन् पतगोपेताः पर्वताग्रान् महाद्रुमाः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -543,7 +543,7 @@ And many denizens of the lower regions and the world of Varuna were killed.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां संघर्षजश्चाग्निरर्चिर्भिः प्रज्वलन् मुहुः।  
-विद्युद्भिरिव नीलाभ्रमावृणोन्मन्दरं गिरिम् ॥ २३ ॥
+विद्युद्भिरिव नीला-भ्रमावृणोन्मन्दरं गिरिम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -587,7 +587,7 @@ Large trees with birds on the whirling Mandara were torn up by the roots and fel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमग्निममरश्रेष्ठः प्रदहन्तमितस्ततः ।  
+तमग्निममर-श्रेष्ठः प्रदहन्तम् इतस् ततः ।  
 वारिणा मेघजेनेन्द्रः शमयामास सर्वशः ॥ २५ ॥
 </details>
 
@@ -843,7 +843,7 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः शतसहस्रांशुर्मथ्यमानात्तु सागरात् ।  
+ततः शत-सहस्रांशुर् मथ्यमानात् तु सागरात् ।  
 प्रसन्नात्मा समुत्पन्नः सोमः शीतांशुरुज्ज्वलः ॥ ३४ ॥
 </details>
 
@@ -878,7 +878,7 @@ Then Lakshmi, Soma and the Steed, fleet as the mind, all came before the gods on
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रीरनन्तरमुत्पन्ना घृतात् पाण्डुरवासिनी ।  
+श्रीर् अनन्तरम् उत्पन्ना घृतात् पाण्डुरवासिनी ।  
 सुरादेवी समुत्पन्ना तुरगः पाण्डुरस्तथा ॥ ३५ ॥
 </details>
 
@@ -936,7 +936,7 @@ Then arose the divine Dhanwantari himself with the white vessel of nectar in his
 (पारिजातश्च तत्रैव सुरभिश्च महामुने।  
 जज्ञाते तौ तदा ब्रह्मन् सर्वकामफलप्रदौ॥)  
 श्रीः सुरा चैव सोमश्च तुरगश्च मनोजवः।  
-यतो देवास्ततो जग्मुरादित्यपथमाश्रिताः ॥ ३७ ॥
+यतो देवास्ततो जग्मुर्-आदित्य-पथमाश्रिताः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1013,7 +1013,7 @@ And seeing him, the Asuras set up a loud cry, saying, 'It be ours.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वेतैर्दन्तैश्चतुर्भिस्तु महाकायस्ततः परम् ।  
+श्वेतैर् दन्तैश्चतुर्भिस्तु महाकायस्ततः परम् ।  
 ऐरावतो महानागोऽभवद् वज्रभृता धृतः ॥ ४० ॥
 </details>
 
@@ -1081,7 +1081,7 @@ But with the churning still going on, the poison Kalakuta appeared at last. Engu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्रैलोक्यं मोहितं यस्य गन्धमाघ्राय तद् विषम्।  
-प्राग्रसल्लोकरक्षार्थं ब्रह्मणो वचनाच्छिवः ॥ ४२ ॥
+प्राग्र-सल्लोक-रक्षार्थं ब्रह्मणो वचनाच्छिवः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1111,7 +1111,7 @@ And then Siva, being solicited by Brahman, swallowed that poison for the safety 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दधार भगवान् कण्ठे मन्त्रमूर्तिर्महेश्वरः।  
+दधार भगवान् कण्ठे मन्त्र-मूर्तिर् महेश्वरः।  
 तदाप्रभृति देवस्तु नीलकण्ठ इति श्रुतिः ॥ ४३ ॥
 </details>
 

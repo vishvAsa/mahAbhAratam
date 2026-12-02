@@ -74,7 +74,7 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्याः क्षेत्रविशेषाश्च तडागानां च बन्धनम्।  
-औदकानि च सर्वाणि प्रवक्ष्याम्यनुपूर्वशः ॥ ३ ॥
+औदकानि च सर्वाणि प्रवक्ष्याम्य्-अनुपूर्वशः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -320,7 +320,7 @@ The person in whose tank water occurs in the cold season acquires the merit of o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य वै शैशिरे काले तडागे सलिलं भवेत्।  
-तस्याग्निष्टोमयज्ञस्य फलमाहुर्मनीषिणः ॥ १३ ॥
+तस्याग्निष्टोम-यज्ञस्य फलमाहुर्मनीषिणः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -530,7 +530,7 @@ That man in whose well-made tank water occurs in the season of spring acquires t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्थावराणां च भूतानां जातयः षट् प्रकीर्तिताः।  
-वृक्षगुल्मलतावल्ल्यस्त्वक्सारास्तृणजातयः ॥ २३ ॥
+वृक्ष-गुल्मलतावल्ल्यस् त्वक्-सारास् तृण-जातयः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

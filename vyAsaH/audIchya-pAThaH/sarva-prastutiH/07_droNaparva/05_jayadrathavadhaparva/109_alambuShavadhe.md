@@ -79,7 +79,7 @@ The battle between those two lions among Rakshasas became terrible. Both of them
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलम्बुषो भृशं क्रुद्धो घटोत्कचमताडयत्।  
-तयोर्युद्धं समभवद् रक्षोग्रामणिमुख्ययोः ॥ ३ ॥  
+तयोर्युद्धं समभवद् रक्षोग्रामणि-मुख्ययोः ॥ ३ ॥  
 यादृगेव पुरा वृत्तं रामरावणयोः प्रभो।
 </details>
 
@@ -359,7 +359,7 @@ Hemming him, O sire, on all sides by means of numberless cars, they shrouded him
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तेषामस्त्रवेगं तं प्रतिहत्यास्त्रमायया ॥ १२ ॥  
+स तेषामस्त्रवेगं तं प्रतिहत्यास्त्र-मायया ॥ १२ ॥  
 तस्माद् रथव्रजान्मुक्तो वनदाहादिव द्विपः।
 </details>
 
@@ -385,7 +385,7 @@ Hemming him, O sire, on all sides by means of numberless cars, they shrouded him
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विस्फार्य धनुर्घोरमिन्द्राशनिसमस्वनम् ॥ १३ ॥  
+स विस्फार्य धनुर्-घोरम् इन्द्राशनि-समस्वनम् ॥ १३ ॥  
 मारुतिं पञ्चविंशत्या भैमसेनिं च पञ्चभिः।
 </details>
 
@@ -476,7 +476,7 @@ Then Bhimasena pierced him in return with nine shafts, and Sahadeva with five. A
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नकुलस्तु चतुःषष्ट्या द्रौपदेयास्त्रिभिस्त्रिभिः ।  
+नकुलस्तु चतुःषष्ट्या द्रौपदेयास् त्रिभिस् त्रिभिः ।  
 हैडिम्बो राक्षसं विद्‌ध्वा युद्धे पञ्चाशता शरैः ॥ १७ ॥  
 पुनर्विव्याध सप्तत्या ननाद च महाबलः।
 </details>
@@ -535,7 +535,7 @@ And Nakula pierced him with three shafts. The son of Hidimva having pierced him 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽतिविद्धो महेष्वासैः सर्वतस्तैर्महारथैः ॥ १९ ॥  
+सोऽतिविद्धो महेष्वासैः सर्वतस् तैर् महारथैः ॥ १९ ॥  
 प्रतिविव्याध तान् सर्वान् पञ्चभिः पञ्चभिः शरैः।
 </details>
 
@@ -688,7 +688,7 @@ Those shafts, perfectly straight, all entered the body of Ghatotkacha, like angr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स विध्यमानः समरे पाण्डवैर्जितकाशिभिः ॥ २४ ॥  
-मर्त्यधर्ममनुप्राप्तः कर्तव्यं नान्वपद्यत ।
+मर्त्य-धर्ममनुप्राप्तः कर्तव्यं नान्वपद्यत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -750,7 +750,7 @@ Thus struck in battle by the Pandavas, desirous of victory, Alamvusha mortal as 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेगं चक्रे महान्तं च राक्षसेन्द्ररथं प्रति ॥ २६ ॥  
-दग्धाद्रिकूटशृङ्गाभं भिन्नाञ्जनचयोपमम् ।
+दग्धाद्रि–कूट-शृङ्गाभं भिन्नाञ्जनचयोपमम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -853,7 +853,7 @@ Thus dragging him up with his arms, he began to whirl him repeatedly, and then c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बललाघवसम्पन्नः सम्पन्नो विक्रमेण च ॥ २९ ॥  
-भैमसेनी रणे क्रुद्धः सर्वसैन्यान्यभीषयत्।
+भैमसेनी रणे क्रुद्धः सर्व-सैन्यान्यभीषयत्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -883,7 +883,7 @@ Endued with strength and activity, possessed of great prowess, the son of Bhimas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स विस्फारितसर्वाङ्गश्चूर्णितास्थिर्विभीषणः ॥ ३० ॥  
+स विस्फारित–सर्वाङ्गश्चूर्णितास्थिर् विभीषणः ॥ ३० ॥  
 घटोत्कचेन वीरेण हतः शालकटङ्कटः।
 </details>
 
@@ -1031,9 +1031,9 @@ Having achieved that exceedingly difficult feat, Ghatotkacha, was much applauded
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (ततोऽभिगम्य राजानं धर्मपुत्रं युधिष्ठिरम्।  
-स्वकर्मावेदयन्मूर्ध्ना साञ्जलिर्निपपात ह ॥  
+स्व-कर्मावेदयन्मूर्ध्ना साञ्जलिर्निपपात ह ॥  
 मूर्ध्न्युपाघ्राय तं ज्येष्ठः परिष्वज्य च पाण्डवः।  
-प्रीतोऽस्मीत्यब्रवीद् राजन् हर्षादुत्फुल्ललोचनः ॥  
+प्रीतोऽस्मीत्यब्रवीद् राजन् हर्षाद् उत्फुल्ल-लोचनः ॥  
 घटोत्कचेन निष्पिष्टे मृते शालकटङ्कटे।  
 बभूवुर्मुदिताः सर्वे हते तस्मिन् निशाचरे॥)
 </details>
@@ -1090,9 +1090,9 @@ Hearing that noise the Kauravas uttered loud shouts in reply, filling the whole 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो निनादः सुमहान् समुत्थितः  
-सशङ्खनानाविधबाणघोषवान् ।  
+सशङ्ख-नाना-विध-बाणघोषवान् ।  
 निशम्य तं प्रत्यनदंस्तु पाण्डवा-  
-स्ततो ध्वनिर्भुवनमथास्पृशद् भृशम् ॥ ३७ ॥
+स्ततो ध्वनिर् भुवनम् अथास्पृशद् भृशम् ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

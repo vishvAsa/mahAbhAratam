@@ -178,8 +178,8 @@ _भीष्मजीने कहा—_ राजन्! कुरुनन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रूपमव्यंगतामायुर्बुद्धिं सत्त्वं बलं स्मृतिम्।  
-प्राप्तुकामैर्नरैर्हिंसा वर्जिता वै महात्मभिः ॥ ६ ॥
+रूपम् अव्यंगतामायुर्बुद्धिं सत्त्वं बलं स्मृतिम्।  
+प्राप्तुकामैर् नरैर् हिंसा वर्जिता वै महात्मभिः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -453,7 +453,7 @@ It is seen that even those men who are possessed of learning and who seek to ach
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुष्करं च रसज्ञाने मांसस्य परिवर्जनम्।  
-चर्तुं व्रतमिदं श्रेष्ठं सर्वप्राण्यभयप्रदम् ॥ १७ ॥
+चर्तुं व्रतमिदं श्रेष्ठं सर्व-प्राण्यभय-प्रदम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1000,7 +1000,7 @@ That wretch among men who slays living creatures for the sake of those who would
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हिरण्यदानैर्गोदानैर्भूमिदानैश्च सर्वशः ।  
+हिरण्य-दानैर् गोदानैर् भूमि-दानैश् च सर्वशः ।  
 मांसस्याभक्षणे धर्मो विशिष्ट इति नः श्रुतिः ॥ ४१ ॥
 </details>
 
@@ -1075,7 +1075,7 @@ That wretch among men who, following the path of religious rites and sacrifices 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इज्यायज्ञश्रुतिकृतैर्यो मार्गैरबुधोऽधमः ।  
+इज्या-यज्ञ–श्रुतिकृतैर्यो मार्गैरबुधोऽधमः ।  
 हन्याज्जन्तून् मांसगृध्नुः स वै नरकभाङ्नरः ॥ ४३ ॥
 </details>
 
@@ -1246,7 +1246,7 @@ It has been said that that religion which has acts for its indications has been 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-य इच्छेत् पुरुषोऽत्यन्तमात्मानं निरुपद्रवम्।  
+य इच्छेत् पुरुषो ऽत्यन्तमात्मानं निरुपद्रवम्।  
 स वर्जयेत मांसानि प्राणिनामिह सर्वशः ॥ ४८ ॥
 </details>
 
@@ -1486,7 +1486,7 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवा मासमेकं वै सर्वमांसान्यभक्षयन्।  
+अथवा मासमेकं वै सर्वमांसान्य-भक्षयन्।  
 अतीत्य सर्वदुःखानि सुखं जीवेन्निरामयः ॥ ५६ ॥
 </details>
 
@@ -1533,10 +1533,10 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मांसं तु कौमुदं पक्षं वर्जितं पार्थ राजभिः।  
-सर्वभूतात्मभूतस्थैर्विदितार्थपरावरैः ॥ ५८ ॥  
+सर्व-भूतात्म-भूतस्थैर्विदितार्थ-परावरैः ॥ ५८ ॥  
 नाभागेनाम्बरीषेण गयेन च महात्मना।  
 आयुनाथानरण्येन दिलीपरघुपूरुभिः ॥ ५९ ॥  
-कार्तवीर्यानिरुद्धाभ्यां नहुषेण यतातिना ।  
+कार्त-वीर्यानिरुद्धाभ्यां नहुषेण यतातिना ।  
 नृगेण विष्वगश्वेन तथैव शशबिन्दुना ॥ ६० ॥  
 युवनाश्वेन च तथा शिबिनौशीनरेण च।  
 मुचुकुन्देन मान्धात्रा हरिश्चन्द्रेण वा विभो ॥ ६१ ॥
@@ -1665,7 +1665,7 @@ These other kings also, viz., Syenachitra, O monarch, and Somaka and Vrika and R
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मलोके च तिष्ठन्ति ज्वलमानाः श्रियान्विताः।  
-उपास्यमाना गन्धर्वैः स्त्रीसहस्रसमन्विताः ॥ ६८ ॥
+उपास्यमाना गन्धर्वैः स्त्री-सहस्र-समन्विताः ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1684,7 +1684,7 @@ These other kings also, viz., Syenachitra, O monarch, and Somaka and Vrika and R
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदेतदुत्तमं धर्ममहिंसाधर्मलक्षणम् ।  
+तदेतदुत्तमं धर्ममहिंसा-धर्म-लक्षणम् ।  
 ये चरन्ति महात्मानो नाकपृष्ठे वसन्ति ते ॥ ६९ ॥
 </details>
 

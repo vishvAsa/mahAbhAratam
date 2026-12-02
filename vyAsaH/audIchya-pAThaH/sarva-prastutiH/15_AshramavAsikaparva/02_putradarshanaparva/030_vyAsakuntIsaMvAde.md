@@ -144,7 +144,7 @@ I did not give way to wrath although there was much in his behaviour quite capab
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धर्मस्य जननी भद्रे भवित्री त्वं शुभानने।  
-वशे स्थास्यन्ति ते देवा यांस्त्वमावाहयिष्यसि ॥ ६ ॥
+वशे स्थास्यन्ति ते देवा यांस् त्वम् आवाहयिष्यसि ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ Having said those words, the regenerate one vanished away from my sight. I becam
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्थिताऽहं बालभावेन तत्र दोषमबुद्‌ध्यती।  
-अथ देवः सहस्रांशुर्मत्समीपगतोभवत् ॥ ९ ॥
+अथ देवः सहस्रांशुर् मत्-समीप-गतो भवत् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -288,7 +288,7 @@ One day, sitting within my chamber I beheld the sun rising. Desiring to bring th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स मामुवाच तिग्मांशुर्वृथाऽऽह्वानं न मे क्षमम्।  
+स मामुवाच तिग्मांशुर् वृथाऽऽह्वानं न मे क्षमम्।  
 धक्ष्यामि त्वां च विप्रं च येन दत्तो वरस्तव॥१२॥
 </details>
 
@@ -316,7 +316,7 @@ Bowing unto him with my head, I asked him to leave me.
 तमहं रक्षती विप्रं शापादनपकारिणम्।  
 पुत्रो मे त्वत्समो देव भवेदिति ततोऽब्रवम् ॥ १३ ॥  
 ततो मां तेजसाऽऽविश्य मोहयित्वा च भानुमान्।  
-उवाच भविता पुत्रस्तवेत्यभ्यगमद् दिवम् ॥ १४ ॥
+उवाच भविता पुत्रस् तवेत्य् अभ्यगमद् दिवम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -387,7 +387,7 @@ Without doubt, through the grace of that god, I once more became a virgin, O reg
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स मया मूढया पुत्रो ज्ञायमानोऽप्युपेक्षितः।  
+स मया मूढया पुत्रो ज्ञायमानोऽप्य् उपेक्षितः।  
 तन्मां दहति विप्रर्षे यथा सुविदितं तव ॥ १७ ॥
 </details>
 

@@ -54,7 +54,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र शान्तनवो भीष्मो रथेऽस्माकं पितामहः।  
-काङ्क्षमाणो मया युद्धं तिष्ठत्यमरदर्शनः ॥ २ ॥
+काङ्क्षमाणो मया युद्धं तिष्ठत्य्-अमर-दर्शनः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -392,7 +392,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सेनाग्रमाशु भीष्मस्य प्रापयस्वैतदेव माम्।  
-आच्छेत्स्याम्यहमेतस्य धनुर्ज्यामपि चाहवे ॥ १७ ॥
+आच्छेत्स्याम्य् अहम् एतस्य धनुर्ज्यामपि चाहवे ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -461,7 +461,7 @@ Blessed be thou, thou art a prince and born in the illustrious line of Matsyas. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाणिपादशिरःपृष्ठबाहुशाखानिरन्तरम् ।  
+पाणि-पाद-शिरः-पृष्ठ-बाहु-शाखा-निरन्तरम् ।  
 वनं कुरूणां छेत्स्यामि शरैः संनतपर्वभिः ॥ २१ ॥
 </details>
 
@@ -693,7 +693,7 @@ Behold, now I defeat the multitudinous host of the Kurus like a tempest scatteri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानहं रथनीडेभ्यः शरैः संनतपर्वभिः।  
-यत्तान्‌ सर्वानतिबलान्‌ योत्स्यमानानवस्थितान् ।  
+यत्तान्‌ सर्वानतिबलान्‌ योत्स्य-मानानवस्थितान् ।  
 एकः संकालयिष्यामि वज्रपाणिरिवासुरान् ॥ ३० ॥
 </details>
 
@@ -715,7 +715,7 @@ Behold, now I defeat the multitudinous host of the Kurus like a tempest scatteri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रौद्रं रुद्रादहं ह्यस्त्रं वारुणं वरुणादपि।  
-अस्त्रमाग्नेयमग्नेश्च वायव्यं मातरिश्वनः ।  
+अस्त्रम् आग्नेयम् अग्नेश् च वायव्यं मातरिश्वनः ।  
 वज्रादीनि तथास्त्राणि शक्रादहमवाप्तवान् ॥ ३१ ॥
 </details>
 
@@ -804,7 +804,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमायान्तं महाबाहुं जिगीषन्तं रणे कुरून्।  
-अभ्यवारयदव्यग्रः क्रूरकर्माऽऽपगासुतः ॥ ३४ ॥
+अभ्यवारयदव्यग्रः क्रूर-कर्माऽऽपगासुतः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -962,7 +962,7 @@ Then the heroic Dussasana pierced the son of Virata with a crescent-shaped arrow
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं विकर्णः शरैस्तीक्ष्णैर्गृध्रपत्रैरजिह्मगैः ।  
+तं विकर्णः शरैस् तीक्ष्णैर् गृध्र-पत्रैर् अजिह्मगैः ।  
 विव्याध परवीरघ्नमर्जुनं धृतराष्ट्रजः ॥ ४१ ॥
 </details>
 
@@ -1008,7 +1008,7 @@ Then Vikarna, the son of Dhritarashtra, pierced Arjuna--that slayer of hostile h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पार्थमभिद्रुत्य दुःसहः सविविंशतिः।  
-अवाकिरच्छरैस्तीक्ष्णैः परीप्सुर्भ्रातरं रणे ॥ ४३ ॥
+अवाकिरच्छरैस् तीक्ष्णैः परीप्सुर्भ्रातरं रणे ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1033,7 +1033,7 @@ And at this, Dussaha, supported by Vivingsati, covered Arjuna with a cloud of sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावुभौ गार्ध्रपत्राभ्यां निशिताभ्यां धनंजयः।  
-विद्ध्‌वा युगपदव्यग्रस्तयोर्वाहानसूदयत् ॥ ४४ ॥
+विद्ध्‌वा युगपदव्यग्रस्तयोर् वाहान-सूदयत् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -149,7 +149,7 @@ Conch-shells and drums were blown and beaten by thousands. The delightful sound 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो युधिष्ठिरस्यापि राज्ञो मङ्गलसंहिताः।  
-उच्चेरुर्मधुरा वाचो गतिवादित्रनिःस्वनाः ॥ ६ ॥
+उच्चेरुर्मधुरा वाचो गति-वादित्र-निःस्वनाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -180,7 +180,7 @@ The spacious mansion of Krishna, in consequence thereof, seemed to laugh with mu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत उत्थाय दाशार्हः स्नातः प्राञ्जलिरच्युतः।  
-जप्त्वा गुह्यं महाबाहुरग्नीनाश्रित्य तस्थिवान् ॥ ७ ॥
+जप्त्वा गुह्यं महा-बाहुरग्नीनाश्रित्य तस्थिवान् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -23,8 +23,8 @@ title_full = "127 ऋषभका राजा सुमित्रको व�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तेषां समस्तानामृषीणामृषिसत्तमः ।  
-ऋषभो नाम विप्रर्षिर्विस्मयन्निदमब्रवीत् ॥ १ ॥
+ततस्तेषां समस्तानाम् ऋषीणाम् ऋषि-सत्तमः ।  
+ऋषभो नाम विप्रर्षिर्विस्मयन्निदम् अब्रवीत् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -212,7 +212,7 @@ His speech, O best of kings, and his movements were exceedingly feeble.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरीरमपि राजेन्द्र तस्य कानिष्ठिकासमम्।  
-ग्रीवा बाहू तथा पादौ केशाश्चाद्भुतदर्शनाः ॥ ८ ॥
+ग्रीवा बाहू तथा पादौ केशाश्चाद्भुत-दर्शनाः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -458,7 +458,7 @@ The child had been missing, and the sire, exceedingly cheerless, came there in c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतच्छ्रुत्वा तु भगवांस्तनुर्मुनिवरोत्तमः ।  
+एतच्छ्रुत्वा तु भगवांस् तनुर् मुनि-वरोत्तमः ।  
 अवाक्‌शिरा ध्यानपरो मुहूर्तमिव तस्थिवान् ॥ १८ ॥
 </details>
 
@@ -489,7 +489,7 @@ Filled with that hope (which is being constantly disappointed), I am verily on t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमनुध्यान्तमालक्ष्य राजा परमदुर्मनाः ।  
+तम् अनुध्यान्तमालक्ष्य राजा परमदुर्मनाः ।  
 उवाच वाक्यं दीनात्मा मन्दं मन्दमिवासकृत् ॥ १९ ॥
 </details>
 
@@ -550,8 +550,8 @@ Thy son contemptuously refused to gratify the ascetic. Thus treated by thy son, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महर्षिर्भगवांस्तेन पूर्वमासीद् विमानितः ।  
-बालिशां बुद्धिमास्थाय मन्दभाग्यतयाऽऽत्मनः ॥ २१ ॥
+महर्षिर् भगवांस्तेन पूर्वमासीद् विमानितः ।  
+बालिशां बुद्धिमास्थाय मन्द-भाग्यतयाऽऽत्मनः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

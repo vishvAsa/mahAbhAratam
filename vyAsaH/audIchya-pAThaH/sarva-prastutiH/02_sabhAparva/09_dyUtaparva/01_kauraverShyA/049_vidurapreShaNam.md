@@ -40,11 +40,11 @@ title_full = "049 धृतराष्ट्रके पूछनेपर द
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनुभूय तु राज्ञस्तं राजसूयं महाक्रतुम्।  
-युधिष्ठिरस्य नृपतेर्गान्धारीपुत्रसंयुतः ॥ १ ॥  
+युधिष्ठिरस्य नृपतेर् गान्धारी-पुत्र-संयुतः ॥ १ ॥  
 प्रियकृन्मतमाज्ञाय पूर्वं दुर्योधनस्य तत्।  
-प्रज्ञाचक्षुषमासीनं शकुनिः सौबलस्तदा ॥ २ ॥  
+प्रज्ञा-चक्षुषमासीनं शकुनिः सौबलस्तदा ॥ २ ॥  
 दुर्योधनवचः श्रुत्वा धृतराष्ट्रं जनाधिपम्।  
-उपगम्य महाप्राज्ञं शकुनिर्वाक्यमब्रवीत् ॥ ३ ॥
+उपगम्य महाप्राज्ञं शकुनिर्वाक्यम् अब्रवीत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -315,8 +315,8 @@ Thou wearest the best apparel and eatest the best food that is prepared with mea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निरुक्तं निगमं छन्दः सषडङ्गार्थशास्त्रवान्।  
-अधीतः कृतविद्यस्त्वमष्टव्याकरणैः कृपात् ॥
+निरुक्तं निगमं छन्दः सषडङ्गार्थ-शास्त्रवान्।  
+अधीतः कृत-विद्यस्त्वम् अष्ट-व्याकरणैः कृपात् ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -340,7 +340,7 @@ What it is, therefore, that hath made thee pale and emaciated?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हलायुधात्‌ कृपाद् द्रोणादस्त्रविद्यामधीतवान् ।  
+हलायुधात्‌ कृपाद् द्रोणादस्त्र-विद्याम् अधीतवान् ।  
 प्रभुस्त्वं भुञ्जसे पुत्र संस्तुतः सूतमागधैः॥  
 तस्य ते विदितप्रज्ञ शोकमूलमिदं कथम्।  
 लोकेऽस्मिञ्ज्येष्ठभागी त्वं तन्ममाचक्ष्व पुत्रक॥
@@ -515,7 +515,7 @@ Having beheld Yudhishthira's prosperity, whatever I enjoy brings me no gratifica
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सपत्नानृध्यतोऽऽत्मानं हीयमानं निशम्य च।  
+सपत्नान् ऋध्यतोऽऽत्मानं हीयमानं निशम्य च।  
 अदृश्यामपि कौन्तेयश्रियं पश्यन्निवोद्यताम् ॥ १६ ॥  
 तस्मादहं विवर्णश्च दीनश्च हरिणः कृशः।
 </details>
@@ -590,7 +590,7 @@ Yudhishthira supporteth eighty-eight thousand Snataka Brahmanas leading domestic
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दशान्यानि सहस्राणि नित्यं तत्रान्नमुत्तमम्।  
-भुञ्जते रुक्मपात्रीभिर्युधिष्ठिरनिवेशने ॥ १८ ॥
+भुञ्जते रुक्म-पात्रीभिर् युधिष्ठिरनिवेशने ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -841,7 +841,7 @@ Hundreds of Brahmanas supported by the grants that Yudhishthira hath given them 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथैव मधु शक्राय धारयन्त्यमरस्त्रियः।  
+यथैव मधु शक्राय धारयन्त्य् अमर-स्त्रियः।  
 तदस्मै कांस्यमाहार्षीद् वारुणं कलशोदधिः ॥ २६ ॥
 </details>
 
@@ -1042,7 +1042,7 @@ But, O Bharata, I continually heard conches blown there almost repeatedly. And h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पार्थिवैर्बहुभिः कीर्णमुपस्थानं दिदृक्षुभिः ।  
-अशोभत महाराज नक्षत्रैर्द्यौरिवामला ॥ ३३ ॥
+अशोभत महाराज नक्षत्रैर्द्यौर् इवामला ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1332,8 +1332,8 @@ Summoned to play or battle, he is sure to come forward, and I will defeat him re
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तः शकुनिना राजा दुर्योधनस्ततः।  
-धृतराष्ट्रमिदं वाक्यमपदान्तरमब्रवीत् ॥ ४१ ॥  
-अयमुत्सहते राजञ्छ्रियमाहर्तुमक्षवित् ।  
+धृतराष्ट्रमिदं वाक्यमपदान्तरम् अब्रवीत् ॥ ४१ ॥  
+अयमुत्सहते राजञ्छ्रियमाहर्तुम् अक्ष-वित् ।  
 द्यूतेन पाण्डुपुत्रस्य तदनुज्ञातुमर्हसि ॥ ४२ ॥
 </details>
 
@@ -1407,7 +1407,7 @@ _धृतराष्ट्र बोले—_ महाबुद्धिम�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स हि धर्मं पुरस्कृत्य दीर्घदर्शी परं हितम्।  
-उभयोः पक्षयोर्युक्तं वक्ष्यत्यर्थविनिश्चयम् ॥ ४४ ॥
+उभयोः पक्षयोर्युक्तं वक्ष्यत्य्-अर्थ-विनिश्चयम् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1437,7 +1437,7 @@ Having consulted with him, I will inform thee what my judgment is in respect of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निवर्तयिष्यति त्वासौ यदि क्षत्ता समेष्यति।  
-निवृत्ते त्वयि राजेन्द्र मरिष्येऽहमसंशयम् ॥ ४५ ॥
+निवृत्ते त्वयि राजेन्द्र मरिष्ये ऽहमसंशयम् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1523,7 +1523,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्थूणासहस्रैर्बृहतीं शतद्वारां सभां मम।  
+स्थूणा सहस्रैर् बृहतीं शतद्वारां सभां मम।  
 मनोरमां दर्शनीयामाशु कुर्वन्तु शिल्पिनः ॥ ४८ ॥
 </details>
 
@@ -1638,7 +1638,7 @@ And Vidura approaching his illustrious eldest brother and bowing down unto his f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच्छ्रुत्वा विदुरो धीमान् कलिद्वारमुपस्थितम्।  
-विनाशमुखमुत्पन्नं धृतराष्ट्रमुपाद्रवत् ॥ ५२ ॥
+विनाशमुखमुत्पन्नं धृतराष्ट्रम् उपाद्रवत् ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1807,7 +1807,7 @@ And, O son of the Bharata race, when I am near, and Drona and Bhishma and thou t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गच्छ त्वं रथमास्थाय हयैर्वातसमैर्जवे।  
-खाण्डवप्रस्थमद्यैव समानय युधिष्ठिरम् ॥ ५८ ॥
+खाण्डव-प्रस्थम् अद्यैव समानय युधिष्ठिरम् ॥ ५८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1857,7 +1857,7 @@ And, O Vidura, I tell that even this is my resolution. Tell me nothing. I regard
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तो विदुरो धीमान् नेदमस्तीति चिन्तयन्।  
-आपगेयं महाप्राज्ञमभ्यगच्छत् सुदुःखितः ॥ ६० ॥
+आपगेयं महा-प्राज्ञमभ्यगच्छत् सुदुःखितः ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -189,7 +189,7 @@ In that battle, O Bharata, Partha pierced Drona with three shafts. Drona, howeve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरवृष्ट्या पुनः पार्थश्छादयामास तं रणे।  
-स प्रजज्वाल रोषेण गहनेऽग्निरिवोर्जितः ॥ ७ ॥
+स प्रजज्वाल रोषेण गहने ऽग्निरिवोर्जितः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -239,7 +239,7 @@ Then, O king, Drona soon covered Arjuna in that combat with many straight shafts
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुर्योधनो राजा सुशर्माणमचोदयत्।  
-द्रोणस्य समरे राजन् पार्ष्णिग्रहणकारणात् ॥ ९ ॥
+द्रोणस्य समरे राजन् पार्ष्णिग्रहण-कारणात् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -361,7 +361,7 @@ And they shot showers on the car of Arjuna. Arjuna, however, received those arro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमानाः पार्थेन कालेनेव युगक्षये।  
-पार्थमेवाभ्यवर्तन्त मरणे कृतनिश्चयाः ॥ १४ ॥
+पार्थमेवाभ्य-वर्तन्त मरणे कृतनिश्चयाः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -413,7 +413,7 @@ And the lightness of hand that we then beheld of Vibhatsu was exceedingly wonder
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्राद्भुतमपश्याम बीभत्सोर्हस्तलाघवम् ॥ १६ ॥  
+तत्राद्भुतमपश्याम बीभत्सोर् हस्-तलाघवम् ॥ १६ ॥  
 विमुक्तां बहुभिर्योधैः शस्त्रवृष्टिं दुरासदाम्।  
 यदेको वारयामास मारुतोऽभ्रगणानिव ॥ १७ ॥
 </details>
@@ -639,7 +639,7 @@ And similarly Bhagadatta also, and the mighty Srutayush, surrounded Bhima on all
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूरिश्रवाः शलश्चैव सौबलश्च विशाम्पते ॥ २६ ॥  
-शरौघैर्विमलैस्तीक्ष्णैर्माद्रीपुत्राववारयन् ।
+शरौघैर् विमलैस् तीक्ष्णैर् माद्री-पुत्राववारयन् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -793,7 +793,7 @@ Beholding him mace in hand, those elephant-warriors in that battle carefully sur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजमध्यमनुप्राप्तः पाण्डवः स व्यराजत ॥ ३१ ॥  
+गज-मध्यम् अनुप्राप्तः पाण्डवः स व्यराजत ॥ ३१ ॥  
 मेघजालस्य महतो यथा मध्यगतो रविः।
 </details>
 
@@ -939,7 +939,7 @@ Wrenching out the tusks of others, with those very tusks he struck them on their
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शोणिताक्तां गदां बिभ्रन्मेदोमज्जाकृतच्छविः ।  
+शोणिताक्तां गदां बिभ्रन् मेदो-मज्जा-कृत-च्छविः ।  
 कृताभ्यङ्गः शोणितेन रुद्रवत् प्रत्यदृश्यत ॥ ३७ ॥
 </details>
 
@@ -989,7 +989,7 @@ Thus slaughtered by him, the few gigantic elephants that remained, ran away on a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रवद्भिस्तैर्महानागैः समन्ताद् भरतर्षभ ।  
+द्रवद्भिस्तैर्महान् आगैः समन्ताद् भरतर्षभ ।  
 दुर्योधनबलं सर्वं पुनरासीत् पराङ्‌मुखम् ॥ ३९ ॥
 </details>
 

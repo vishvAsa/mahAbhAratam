@@ -260,7 +260,7 @@ Let her rule over me and whatever is mine. O, let her grace my spacious and beau
 
 ततः सुदेष्णामनुमन्त्र्य कीचक-  
 स्ततः समभ्येत्य नराधिपात्मजाम् ।  
-उवाच कृष्णामभिसान्त्वयंस्तदा  
+उवाच कृष्णाम् अभिसान्त्वयंस्तदा  
 मृगेन्द्रकन्यामिव जम्बुको वने ॥ ११ ॥
 </details>
 
@@ -417,7 +417,7 @@ With its loveliness thy face shineth ever like the resplendent moon. O thou of f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतीवरूपिणी किं त्वमनङ्गाङ्गविहारिणी ।  
+अतीवरूपिणी किं त्वम् अनङ्गाङ्ग-विहारिणी ।  
 अतीव भ्राजसे सुभ्रु प्रभेवेन्दोरनुत्तमा ॥ १७ ॥
 </details>
 
@@ -443,7 +443,7 @@ With its loveliness thy face shineth ever like the resplendent moon. O thou of f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि चेक्षणपक्ष्माणां स्मितं ज्योत्स्नोपमं शुभम्।  
-दिव्यांशुरश्मिभिर्वृत्तं दिव्यकान्तिमनोरमम् ॥ १८ ॥  
+दिव्यांशुरश्मिभिर् वृत्तं दिव्यकान्तिमनोरमम् ॥ १८ ॥  
 निरीक्ष्य वक्त्रचन्द्रं ते लक्ष्म्यानुपमया युतम्।  
 कृत्स्ने जगति को नेह कामस्य वशगो भवेत् ॥ १९ ॥
 </details>
@@ -590,7 +590,7 @@ Who is there in the whole world that will not succumb to the influence of desire
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जज्वाल चाग्निमदनो दावाग्निरिव निर्दयः।  
-त्वत्सङ्गमाभिसंकल्पविवृद्धो मां दहत्ययम् ॥ २४ ॥
+त्वत्-सङ्गमाभिसंकल्प-विवृद्धो मां दहत्ययम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -642,11 +642,11 @@ Union with thee is a rain-charged cloud, and the surrender of thy person is the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मच्चित्तोन्मादनकरा मन्मथस्य शरोत्कराः ।  
-त्वत्संगमाशानिशितास्तीव्रा शशिनिभानने ।  
+त्वत्-संगमाशानिशितास् तीव्रा शशिनिभानने ।  
 मह्यं विदार्य हृदयमिदं निर्दयवेगिताः ॥ २६ ॥  
-प्रविष्टा ह्यसितापाङ्गि प्रचण्डाश्चण्डदारुणाः ।  
+प्रविष्टा ह्यसितापाङ्गि प्रचण्डाश् चण्ड-दारुणाः ।  
 अत्युन्मादसमारम्भाः प्रीत्युन्मादकरा मम ।  
-आत्मप्रदानसम्भोगैर्मामुद्धर्तुमिहार्हसि ॥ २७ ॥
+आत्म-प्रदान-सम्भोगैर् मामुद्धर्तुमिहार्हसि ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -935,7 +935,7 @@ Hearing these words of his, Draupadi replied, 'In desiring me, a female servant 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदक्षय्यं च धर्म्यं च स्वर्ग्यमाहुर्मनीषिणः।  
+तदक्षय्यं च धर्म्यं च स्वर्ग्यमाहुर् मनीषिणः।  
 स्वजातिदारजाः पुत्रा जायन्ते कुलपूजिताः॥
 </details>
 
@@ -1063,7 +1063,7 @@ Overcome by ignorance sinful men under the influence of desire come by either ex
 एवमुक्तस्तु सैरन्ध्र्या कीचकः काममोहितः।  
 जानन्नपि सुदुर्बुद्धिः परदाराभिमर्शने ॥ ३८ ॥  
 दोषान् बहुन् प्राणहरान् सर्वलोकविगर्हितान्।  
-प्रोवाचेदं सुदुर्बुद्धिर्द्रौपदीमजितेन्द्रियः ॥ ३९ ॥
+प्रोवाचेदं सुदुर्बुद्धिर् द्रौपदीमजितेन्द्रियः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1170,7 +1170,7 @@ There is no other man on earth who rivals me in beauty of person, in youth, in p
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृथिव्यां मत्समो नास्ति कश्चिदन्यः पुमानिह।  
-रूपयौवनसौभाग्यैर्भोगैश्चानुत्तमैः शुभैः ॥ ४३ ॥
+रूप-यौवन-सौभाग्यैर् भोगैश् चानुत्तमैः शुभैः ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1405,7 +1405,7 @@ Enraged they will slay thee.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्लभामभिमन्वानो मां वीरैरभिरक्षिताम् ।  
-पतिष्यस्यवशस्तूर्णं वृन्तात् तालफलं यथा॥
+पतिष्यस्य वशस्तूर्णं वृन्तात् तालफलं यथा॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1515,8 +1515,8 @@ Even if thou enterest into the interior of the earth, or soarest into the sky, o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सदेवगन्धर्वमहर्षिसंनिधौ  
-सनागलोकासुरराक्षसालये ॥  
+सदेव-गन्धर्वम् अहर्षिसंनिधौ  
+सना-गलोकासुर-राक्षसालये ॥  
 गूढस्थितां मामवमन्य चेतसा  
 न जीवितार्थी शरणं त्वमाप्स्यसि॥)
 </details>

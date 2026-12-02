@@ -262,7 +262,7 @@ Unto him desirous of listening with humility the son of Bhrigu narrated this sto
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मनिश्चयसंयुक्तां कामार्थसहितां कथाम् ।  
+धर्म-निश्चय-संयुक्तां कामार्थसहितां कथाम् ।  
 शृणुष्वावहितो राजन् गदतो मे महाभुज ॥ ९ ॥
 </details>
 
@@ -362,7 +362,7 @@ Indeed, a man of wicked conduct should be renounced from a distance by the wise,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नरः पापसमाचारस्त्यक्तव्यो दूरतो बुधैः।  
+नरः पाप-समाचारस्त्यक्तव्यो दूरतो बुधैः।  
 आत्मानं योऽभिसंधत्ते सोऽन्यस्य स्यात् कथं हितः ॥ १३ ॥
 </details>
 
@@ -515,7 +515,7 @@ In a moment dense clouds appeared on the sky, with flashes of lightning playing 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मेघसंकुलमाकाशं विद्युन्मण्डलमण्डितम् ।  
+मेघसंकुलमाकाशं विद्युन्-मण्डलमण्डितम् ।  
 संछन्नस्तु मुहूर्तेन नौसार्थैरिव सागरः ॥ १९ ॥  
 वारिधारासमूहेन सम्प्रविष्टः शतक्रतुः ।  
 क्षणेन पूरयामास सलिलेन वसुन्धराम् ॥ २० ॥
@@ -553,7 +553,7 @@ While yet the rain fell to torrents, the fowler lost his senses through fear.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो धाराकुले काले सम्भ्रमन् नष्टचेतनः।  
-शीतार्तस्तद् वनं सर्वमाकुलेनान्तरात्मना ॥ २१ ॥
+शीतार्तस्तद् वनं सर्वम् आकुलेनान्तरात्मना ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -704,7 +704,7 @@ He then beheld in the midst of that forest a lordly tree, blue as the clouds. It
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽपश्यत् तरुखण्डेषु मेघनीलवनस्पतिम् ॥ २७ ॥  
-सेव्यमानं विहङ्गौघैश्छायावासफलार्थिभिः ।  
+सेव्यमानं विहङ्गौघैश्छायावास-फलार्थिभिः ।  
 धात्रा परोपकाराय स साधुरिव निर्मितः ॥ २८ ॥
 </details>
 

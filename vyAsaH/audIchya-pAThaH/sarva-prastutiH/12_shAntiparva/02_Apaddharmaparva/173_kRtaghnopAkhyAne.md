@@ -402,7 +402,7 @@ Rajadharman, that prince of cranes, dismissing Gautama of sinful deeds, together
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथोचितं च स बको ययौ ब्रह्मसदस्तथा ॥ १५ ॥  
-ब्रह्मा चैनं महात्मानमातिथ्येनाभ्यपूजयत् ।
+ब्रह्मा चैनं महात्मानम् आतिथ्येनाभ्यपूजयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -593,7 +593,7 @@ He that is wise would honour his friend with his best attentions. An ungrateful,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मित्राद् भोगांश्च भुञ्जीत मित्रेणापत्सु मुच्यते।  
-सत्कारैरुत्तमैर्मित्रं पूजयेत विचक्षणः ॥ २३ ॥
+सत्-कारैर् उत्तमैर् मित्रं पूजयेत विचक्षणः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

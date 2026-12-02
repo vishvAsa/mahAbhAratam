@@ -283,7 +283,7 @@ Even Indra, or Yama, or Vaisravana, the lord of the waters, is not equal to the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यच्च किंचिदिह प्राणी चेष्टते शाल्मले भुवि।  
-सर्वत्र भगवान् वायुश्चेष्टाप्राणकरः प्रभुः ॥ ११ ॥
+सर्वत्र भगवान् वायुश् चेष्टा-प्राण-करः प्रभुः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -378,7 +378,7 @@ Indeed, thou indulgest only in unmeaning brag. Thy intelligence being confounded
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मम रोषः समुत्पन्नस्त्वय्येवं सम्प्रभाषति।  
+मम रोषः समुत्पन्नस्त्वय्य्-एवं सम्प्रभाषति।  
 ब्रवीम्येष स्वयं वायोस्तव दुर्भाषितं बहु ॥ १५ ॥
 </details>
 

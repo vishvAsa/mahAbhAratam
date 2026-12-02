@@ -62,7 +62,7 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तदाऽऽसनमादाय बहुरत्नविभूषितम् ।  
-स्पर्द्ध्यास्तरणसंस्तीर्णं सर्वतोभद्रमृद्धिमत् ॥ ३ ॥  
+स्पर्द्ध्यास्तरण-संस्तीर्णं सर्वतो भद्रम् ऋद्धिमत् ॥ ३ ॥  
 पुरोधसा संगृहीतं हस्तेनालभ्य पार्थिवः।  
 प्रददौ गुरुपुत्राय शुकाय परमार्चितम् ॥ ४ ॥
 </details>
@@ -187,7 +187,7 @@ Do not have recourse to thy Yoga-puissance for proceeding through the skies--At 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पित्राहमुक्तो भद्रं ते मोक्षधर्मार्थकोविदः।  
+पित्राहमुक्तो भद्रं ते मोक्ष-धर्मार्थ-कोविदः।  
 विदेहराजो याज्यो मे जनको नाम विश्रुतः ॥ १० ॥  
 तत्र गच्छस्व वै तूर्णं यदि ते हृदि संशयः।  
 प्रवृत्तौ वा निवृत्तौ वा स ते च्छेत्स्यति संशयम्॥११॥
@@ -211,7 +211,7 @@ _शुकदेवजीने कहा—_ राजन्! आपका क�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽहं पितुर्नियोगात् त्वामुपप्रष्टुमिहागतः ।  
+सोऽहं पितुर्नियोगात् त्वाम् उपप्रष्टुम् इहागतः ।  
 तन्मे धर्मभृतां श्रेष्ठ यथावद् वक्तुमर्हसि ॥ १२ ॥
 </details>
 
@@ -322,7 +322,7 @@ Thou shouldst live under his direction and in obedience to him. Even he will dis
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समावृत्तश्च गार्हस्थ्ये स्वदारनिरतो वसेत्।  
-अनसूयुर्यथान्यायमाहिताग्निस्तथैव च ॥ १७ ॥
+अनसूयुर् यथा-न्याय-माहिताग्निस् तथैव च ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -342,7 +342,7 @@ Thou shouldst live under his direction and in obedience to him. Even he will dis
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्पाद्य पुत्रपौत्रं तु वन्याश्रमपदे वसेत्।  
-तानेवाग्नीन् यथाशास्त्रमर्चयन्नतिथिप्रियः ॥ १८ ॥
+तानेवाग्नीन् यथा-शास्त्रमर्चयन्नतिथि-प्रियः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -366,7 +366,7 @@ In obedience to the commands of his sire and bearing them constantly in his mind
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स वनेऽग्नीन् यथान्यायमात्मन्यारोप्य धर्मवित्।  
+स वनेऽग्नीन् यथा-न्यायमात्मन्यारोप्य धर्मवित्।  
 निर्द्वन्द्वो वीतरागात्मा ब्रह्माश्रमपदे वसेत् ॥ १९ ॥
 </details>
 
@@ -497,7 +497,7 @@ There he beheld many populous villages, and many kinds of food and drink and via
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनुच्छेदाय लोकानामनुच्छेदाय कर्मणाम् ।  
-पूर्वैराचरितो धर्मश्चातुराश्रम्यसंकटः ॥ २४ ॥
+पूर्वैराचरितो धर्मश् चातुराश्रम्य-संकटः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -586,7 +586,7 @@ Passing through the Videha country teeming with well-to-do people, he arrived at
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजसांस्तामसांश्चैव नित्यं दोषान् विवर्जयेत्।  
+राजसांस् तामसांश्चैव नित्यं दोषान् विवर्जयेत्।  
 सात्त्विकं मार्गमास्थाय पश्येदात्मानमात्मना ॥ २८ ॥
 </details>
 
@@ -631,7 +631,7 @@ Bearing that burthen in his mind and ceaselessly dwelling upon it (viz., the des
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पक्षिवत् प्रवणादूर्ध्वममुत्रानन्त्यमश्नुते ।  
+पक्षिवत् प्रवणाद् ऊर्ध्वम् अमुत्रानन्त्यम् अश्नुते ।  
 विहाय देहान्निर्मुक्तो निर्द्वन्द्वः प्रशमं गतः ॥ ३० ॥
 </details>
 
@@ -657,7 +657,7 @@ Endued with tranquillity of mind, devoted to contemplation and Yoga, he entered 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र गाथाः पुरा गीताः शृणु राज्ञा ययातिना।  
-धार्यन्ते या द्विजैस्तात मोक्षशास्त्रविशारदैः ॥ ३१ ॥
+धार्यन्ते या द्विजैस्तात मोक्ष-शास्त्र-विशारदैः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -746,7 +746,7 @@ The porters forbade him with rough words.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संयोज्य मनसाऽऽत्मानमीर्ष्यामुत्सृज्य मोहनीम् ।  
+संयोज्य मनसाऽऽत्मानमीर्ष्याम् उत्सृज्य मोहनीम् ।  
 त्यक्त्वा कामं च मोहं च तदा ब्रह्मत्वमश्नुते ॥ ३५ ॥
 </details>
 
@@ -972,8 +972,8 @@ The pure-souled ascetic born in the fire-sticks, observant without scruples of a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यवसायेन शुद्धेन मद्विधैश्छिन्नसंशयः ।  
-विमुच्य हृदयग्रन्थीनासादयति तां गतिम् ॥ ४६ ॥
+व्यवसायेन शुद्धेन मद्-विधैश् छिन्न-संशयः ।  
+विमुच्य हृदय-ग्रन्थीनासादयति तां गतिम् ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -992,7 +992,7 @@ The pure-souled ascetic born in the fire-sticks, observant without scruples of a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवांश्चोत्पन्नविज्ञानः स्थिरबुद्धिरलोलुपः ।  
+भवांश् चोत्पन्न-विज्ञानः स्थिरबुद्धिरलोलुपः ।  
 व्यवसायादृते ब्रह्मन्नासादयति तत्परम् ॥ ४७ ॥
 </details>
 
@@ -1043,7 +1043,7 @@ Washing his feet and other limbs, Suka said his evening prayers, sat on that exc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न बन्धुष्वनुबन्धस्ते न भयेष्वस्ति ते भयम्।  
-पश्यामि त्वां महाभाग तुल्यलोष्टाश्मकाञ्चनम् ॥ ४९ ॥
+पश्यामि त्वां महाभाग तुल्य-लोष्टाश्मकाञ्चनम् ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

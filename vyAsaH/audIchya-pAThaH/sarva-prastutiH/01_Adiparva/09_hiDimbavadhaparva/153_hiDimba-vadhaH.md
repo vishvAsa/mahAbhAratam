@@ -520,7 +520,7 @@ Here do I stand to help thee, let me slay the Rakshasa, and let Nakula and Sahad
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उदासीनो निरीक्षस्व न कार्यः सम्भ्रमस्त्वया।  
-न जात्वयं पुनर्जीवेन्मद्बाह्वन्तरमागतः ॥ २० ॥
+न जात्वयं पुनर् जीवेन् मद्-बाह्वन्तरम् आगतः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -672,7 +672,7 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तस्याम्बुदाभस्य भीमो रोषात् तु रक्षसः।  
+ततस् तस्याम्बुदाभस्य भीमो रोषात् तु रक्षसः।  
 उत्क्षिप्याभ्रामयद् देहं तूर्णं शतगुणं तदा ॥ २५ ॥
 </details>
 
@@ -713,7 +713,7 @@ And filled with rage, he quickly raised high in the air the Rakshasa's body, blu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृथामांसैर्वृथापुष्टो वृथावृद्धो वृथामतिः ।  
-वृथामरणमर्हस्त्वं वृथाद्य न भविष्यसि ॥ २६ ॥
+वृथा-मरणम् अर्हस्त्वं वृथाद्य न भविष्यसि ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -822,7 +822,7 @@ _अर्जुन बोले—_ भैया! यदि तुम युद
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य तद् वचनं श्रुत्वा भीमसेनोऽत्यमर्षणः।  
+तस्य तद् वचनं श्रुत्वा भीमसेनो ऽत्यमर्षणः।  
 निष्पिष्यैनं बलाद् भूमौ पशुमारममारयत् ॥ ३० ॥
 </details>
 
@@ -868,7 +868,7 @@ Then the mighty Bhima, holding the body with his hands, bent it double, and brea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बाहुभ्यां योक्त्रयित्वा तं बलवान् पाण्डुनन्दनः।  
-मध्ये भङ्क्त्वा महाबाहुर्हर्षयामास पाण्डवान् ॥ ३२ ॥
+मध्ये भङ्क्त्वा महा-बाहुर् हर्षयाम् आस पाण्डवान् ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

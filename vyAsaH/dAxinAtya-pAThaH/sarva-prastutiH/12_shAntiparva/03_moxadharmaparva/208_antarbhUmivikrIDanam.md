@@ -332,7 +332,7 @@ unicode_script = "devanagari"
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथादितेयाः सन्त्रस्ता ब्रह्माणम् इदम् अब्रुवन् ।  
-कथं शक्ष्यामहे ब्रह्मन्दानवैरभिमर्दनम् ॥ १४ ॥
+कथं शक्ष्यामहे ब्रह्मन्दान-वैरभिमर्दनम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -442,7 +442,7 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वयम्भूस्तानुवाचेदं निसृष्टो ऽत्र विधिर् मया ॥ २० ॥
+स्वयम्भूस् तान् उवाचेदं निसृष्टो ऽत्र विधिर् मया ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

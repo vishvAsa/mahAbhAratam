@@ -148,7 +148,7 @@ Beholding the Kaurava coming to battle, Satyaki of mighty arms rushed towards hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते छाद्यमाना बाणौघैर्दुःशासनपुरोगमाः ।  
+ते छाद्यमाना बाणौघैर् दुःशासन-पुरोगमाः ।  
 प्राद्रवन् समरे भीतास्तव सैन्यस्य पश्यतः ॥ ६ ॥
 </details>
 
@@ -204,7 +204,7 @@ After they had fled away, O monarch, thy son Duhsasana, O king, remained fearles
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्भिर्वाजिनस्तस्य सारथिं च त्रिभिः शरैः।  
+चतुर्भिर्वाजिनस् तस्य सारथिं च त्रिभिः शरैः।  
 सात्यकिं च शतेनाजौ विद्ध्वा नादं मुमोच सः ॥ ८ ॥
 </details>
 
@@ -225,7 +225,7 @@ After they had fled away, O monarch, thy son Duhsasana, O king, remained fearles
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः क्रुद्धो महाराज माधवस्तस्य संयुगे।  
-रथं सूतं ध्वजं तं च चक्रेऽदृश्यमजिह्मगैः ॥ ९ ॥
+रथं सूतं ध्वजं तं च चक्रे ऽदृश्यमजिह्मगैः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -245,8 +245,8 @@ After they had fled away, O monarch, thy son Duhsasana, O king, remained fearles
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु दुःशासनं शूरं सायकैरावृणोद् भृशम्।  
-सशङ्कं समनुप्राप्तमूर्णनाभिरिवोर्णया ॥ १० ॥  
-त्वरन् समावृणोद् बाणैर्दुःशासनममित्रजित् ।
+सशङ्कं समनुप्राप्त-मूर्ण-नाभिर् इवोर्णया ॥ १० ॥  
+त्वरन् समावृणोद् बाणैर् दुःशासनम् अमित्रजित् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -278,7 +278,7 @@ Like a spider entangling a gnat within reach by means of its threads, that vanqu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा दुःशासनं राजा तथा शरशताचितम् ॥ ११ ॥  
-त्रिगर्तांश्चोदयामास युयुधानरथं प्रति ।
+त्रिगर्तांश् चोदयामास युयुधानरथं प्रति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -571,7 +571,7 @@ That mighty bowman then (Yuyudhana), pierced Duhsasana, in return, with five str
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु तं प्रतिविव्याध पञ्चभिर्निशितैः शरैः ॥ २२ ॥  
-रुक्मपुङ्खैर्महेष्वासो गार्ध्रपत्रैरजिह्मगैः ।
+रुक्म-पुङ्खैर् महेष्वासो गार्ध्र-पत्रैर् अजिह्मगैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -597,7 +597,7 @@ That mighty bowman then (Yuyudhana), pierced Duhsasana, in return, with five str
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सात्यकिं तु महाराज प्रहसन्निव भारत ॥ २३ ॥  
-दुःशासनस्त्रिभिर्विद्ध्वा पुनर्विव्याध पञ्चभिः ।
+दुःशासनस् त्रिभिर् विद्ध्वा पुनर्विव्याध पञ्चभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -752,7 +752,7 @@ Then, O ruler of men, then, thy son, taking up another bow, pierced Satyaki with
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सात्यकिस्तु रणे क्रुद्धो मोहयित्वा सुतं तव ॥ २८ ॥  
-शरैरग्निशिखाकारैराजघान स्तनान्तरे ।  
+शरैर् अग्नि-शिखाकारैराजघान स्तनान्तरे ।  
 त्रिभिरेव महाभागः शरैः संनतपर्वभिः।
 </details>
 
@@ -786,7 +786,7 @@ Then Satyaki excited with wrath, stupefying thy son in that battle, struck him i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वायसैस्तीक्ष्णवक्त्रैः पुनर्विव्याध चाष्टभिः ॥ २९ ॥  
+सर्वायसैस् तीक्ष्ण-वक्त्रैः पुनर्विव्याध चाष्टभिः ॥ २९ ॥  
 दुःशासनस्तु विंशत्या सात्यकिं प्रत्यविध्यत।
 </details>
 
@@ -855,7 +855,7 @@ With one broad-headed arrow he then cut off thy son's bow, and with five arrows 
 
 धनुरेकेन भल्लेन हस्तावापं च पञ्चभिः ॥ ३२ ॥  
 ध्वजं च रथशक्तिं च भल्लाभ्यां परमास्त्रवित्।  
-चिच्छेद विशिखैस्तीक्ष्णैस्तथोभौ पार्ष्णिसारथी ॥ ३३ ॥
+चिच्छेद विशिखैस् तीक्ष्णैस् तथोभौ पार्ष्णिसारथी ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -918,7 +918,7 @@ The latter, then, bowless and carless and steedless and driverless, was taken up
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमभिद्रुत्य शैनेयो मुहूर्तमिव भारत।  
-न जघान महाबाहुर्भीमसेनवचः स्मरन् ॥ ३५ ॥
+न जघान महा-बाहुर् भीम-सेन-वचः स्मरन् ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

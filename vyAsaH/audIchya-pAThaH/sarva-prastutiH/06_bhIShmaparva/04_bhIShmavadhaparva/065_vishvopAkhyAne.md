@@ -739,7 +739,7 @@ Duryodhana had asked the grandsire this very question. Beholding his brothers, a
 द्रोणश्च त्वं च शल्यश्च कृपो द्रोणिस्तथैव च।  
 कृतवर्मा च हार्दिक्यः काम्बोजश्च सुदक्षिणः ॥ ३१ ॥  
 भूरिश्रवा विकर्णश्च भगदत्तश्च वीर्यवान्।  
-महारथाः समाख्याताः कुलपुत्रास्तनुत्यजः ॥ ३२ ॥
+महारथाः समाख्याताः कुल-पुत्रास्तनुत्यजः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -927,7 +927,7 @@ Even all the warriors of the Pandava army (united together) cannot bear your pro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्च हेतुरवध्यत्वे तेषामक्लिष्टकर्मणाम् ।  
+यश्च हेतुरवध्यत्वे तेषामक्लिष्ट-कर्मणाम् ।  
 तं शृणुष्व महाबाहो मम कीर्तयतः प्रभो ॥ ३९ ॥
 </details>
 
@@ -953,7 +953,7 @@ There is not, was not, will not be, the being in all the worlds who would or wil
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नास्ति लोकेषु तद् भूतं भविता नो भविष्यति।  
-यो जयेत्‌ पाण्डवान्‌ सर्वान् पालिताञ्छार्ङ्गधन्वना ॥ ४० ॥  
+यो जयेत्‌ पाण्डवान्‌ सर्वान् पालिताञ्छार्ङ्ग-धन्वना ॥ ४० ॥  
 (ससुरासुरमर्त्येषु यो विद्यात् तत्त्वतो हरिम्।)
 </details>
 
@@ -1112,7 +1112,7 @@ Worshipping him duly, Brahma, the foremost of all conversant with Brahman, the C
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विश्वावसुर्विश्वमूर्तिर्विश्वेशो  
+विश्वावसुर् विश्व-मूर्तिर् विश्वेशो  
 विष्वक्सेनो विश्वकर्मा वशी च।  
 विश्वेश्वरो वासुदेवोऽसि तस्माद्  
 योगात्मानं दैवतं त्वामुपैमि ॥ ४७ ॥
@@ -1242,7 +1242,7 @@ O Lord of the Universe, O thou of mighty arms, victory to Thee that art always r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यक्ताव्यक्तामितस्थान नियतेन्द्रिय सत्क्रिय ।  
+व्यक्ताव्यक्तामित-स्थान नियतेन्द्रिय सत्क्रिय ।  
 असंख्येयात्मभावज्ञ जय गम्भीर कामद ॥ ५३ ॥
 </details>
 
@@ -1491,7 +1491,7 @@ O Lord of Yoga and Yogins, we do not know thy extent, thy measure, thy energy, t
 
 त्वद्भक्तिनिरता देव नियमैस्त्वां समाश्रिताः।  
 अर्चयामः सदा विष्णो परमेशं महेश्वरम् ॥ ६३ ॥  
-ऋषयो देवगन्धर्वा यक्षराक्षसपन्नगाः ।  
+ऋषयो देवगन्धर्वा यक्ष-राक्षस-पन्नगाः ।  
 पिशाचा मानुषाश्चैव मृगपक्षिसरीसृपाः ॥ ६४ ॥  
 एवमादि मया सृष्टं पृथिव्यां त्वत्प्रसादजम्।
 </details>
@@ -1583,7 +1583,7 @@ O thou having the lotus springing from thy navel, O thou of large expansive eyes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मसंस्थापनार्थाय दैत्यानां च वधाय च।  
+धर्म-संस्थापनार्थाय दैत्यानां च वधाय च।  
 जगतो धारणार्थाय विज्ञाप्यं कुरु मे विभो ॥ ६८ ॥
 </details>
 
@@ -1780,7 +1780,7 @@ The regenerate Rishis on Earth and the gods, O thou of infinite prowess, devoted
 
 स्थिताश्च सर्वे त्वयि भूतसंघाः  
 कृत्वाऽऽश्रयं त्वां वरदं सुबाहो।  
-अनादिमध्यान्तमपारयोगं  
+अनादि-मध्यान्तम् अपार-योगं  
 लोकस्य सेतुं प्रवदन्ति विप्राः ॥ ७५ ॥
 </details>
 

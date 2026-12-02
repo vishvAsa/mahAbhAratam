@@ -24,7 +24,7 @@ title_full = "066 राजधर्मके पालनसे चारों
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुता मे कथिताः पूर्वे चत्वारो मानवाश्रमाः।  
-व्याख्यानयित्वा व्याख्यानमेषामाचक्ष्व पृच्छतः ॥ १ ॥
+व्याख्यानयित्वा व्याख्यानम् एषामाचक्ष्व पृच्छतः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -121,7 +121,7 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वाण्येतानि कौन्तेय विद्यन्ते मनुजर्षभ।  
-साध्वाचारप्रवृत्तानां चातुराश्रम्यकारिणाम् ॥ ४ ॥  
+साध्वाचार-प्रवृत्तानां चातुराश्रम्यकारिणाम् ॥ ४ ॥  
 अकामद्वेषयुक्तस्य दण्डनीत्या युधिष्ठिर ।  
 समदर्शिनश्च भूतेषु भैक्ष्याश्रमपदं भवेत् ॥ ५ ॥
 </details>
@@ -157,7 +157,7 @@ A king who is not governed by lust and hate, who rules with the aid of the scien
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेत्ति ज्ञानविसर्गं च निग्रहानुग्रहं तथा।  
-यथोक्तवृत्तेर्धीरस्य क्षेमाश्रमपदं भवेत् ॥ ६ ॥
+यथोक्त-वृत्तेर् धीरस्य क्षेमाश्रमपदं भवेत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -216,7 +216,7 @@ That king who always worships those that are deserving of worship by giving them
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञातिसम्बन्धिमित्राणि व्यापन्नानि युधिष्ठिर ।  
+ज्ञाति-सम्बन्धि-मित्राणि व्यापन्नानि युधिष्ठिर ।  
 समभ्युद्धरमाणस्य दीक्षाश्रमपदं भवेत् ॥ ८ ॥
 </details>
 
@@ -351,7 +351,7 @@ In consequence of the protection of all creatures as also of the proper protecti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पालनात् सर्वभूतानां स्वराष्ट्रपरिपालनात् ।  
+पालनात् सर्वभूतानां स्व-राष्ट्र-परिपालनात् ।  
 दीक्षा बहुविधा राजन् सत्याश्रमपदं भवेत् ॥ १३ ॥
 </details>
 
@@ -376,7 +376,7 @@ In consequence of the protection of all creatures as also of the proper protecti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वेदाध्ययननित्यत्वं क्षमाथाचार्यपूजनम् ।  
+वेदाध्ययन-नित्यत्वं क्षमाथाचार्यपूजनम् ।  
 अथोपाध्यायशुश्रूषा ब्रह्माश्रमपदं भवेत् ॥ १४ ॥
 </details>
 
@@ -497,8 +497,8 @@ That king who engages in battle with the resolve of protecting his kingdom or me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वभूतेष्वनुक्रोशं कुर्वतस्तस्य भारत ।  
-आनृशंस्यप्रवृत्तस्य सर्वावस्थं पदं भवेत् ॥ १९ ॥
+सर्व-भूतेष्व् अनुक्रोशं कुर्वतस्तस्य भारत ।  
+आनृशंस्य प्रवृत्तस्य सर्वावस्थं पदं भवेत् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -602,7 +602,7 @@ That king who protects all creatures mobile and immobile, and honours them is th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्येष्ठानुज्येष्ठपत्नीनां भ्रातॄणां पुत्रनप्तृणाम् ।  
+ज्येष्ठानुज्येष्ठ-पत्नीनां भ्रातॄणां पुत्रनप्तृणाम् ।  
 निग्रहानुग्रहौ पार्थ गार्हस्थ्यमिति तत् तपः ॥ २३ ॥
 </details>
 
@@ -704,7 +704,7 @@ That king who duly adheres to the duties laid down by the Creator, obtains the b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्मिन्न नश्यन्ति गुणाः कौन्तेय पुरुषे सदा।  
-आश्रमस्थं तमप्याहुर्नरश्रेष्ठं युधिष्ठिर ॥ २७ ॥
+आश्रमस्थं तम् अप्य् आहुर्नर-श्रेष्ठं युधिष्ठिर ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -773,7 +773,7 @@ That king who duly honours the office or rank which deserves honour, the race or
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-काले विभूतिं भूतानामुपहारांस्तथैव च।  
+काले विभूतिं भूतानाम् उपहारांस् तथैव च।  
 अर्हयन् पुरुषव्याघ्र साधूनामाश्रमे वसेत् ॥ ३० ॥
 </details>
 
@@ -898,7 +898,7 @@ Those men also, O Yudhishthira. who assist kings (in protecting their subjects),
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वाश्रमपदेऽप्याहुर्गार्हस्थ्यं दीप्तनिर्णयम् ।  
+सर्वाश्रम-पदेऽप्याहुर् गार्हस्थ्यं दीप्तनिर्णयम् ।  
 पावनं पुरुषव्याघ्र यं धर्मं पर्युपास्महे ॥ ३५ ॥
 </details>
 
@@ -1107,7 +1107,7 @@ By exercising the duty of protection only, O Bharata, the king earns merit that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चातुराश्रम्यमैकाग्र्यं चातुर्वर्ण्यं च पाण्डव।  
+चातुराश्रम्यम् ऐकाग्र्यं चातुर्वर्ण्यं च पाण्डव।  
 धर्मं पुरुषशार्दूल प्राप्स्यसे पालने रतः ॥ ४३ ॥
 </details>
 

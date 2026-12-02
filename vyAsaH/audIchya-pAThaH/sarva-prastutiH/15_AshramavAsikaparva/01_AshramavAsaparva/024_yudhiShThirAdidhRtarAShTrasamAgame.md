@@ -24,7 +24,7 @@ title_full = "024 पाण्डवों तथा पुरवासियो
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते पाण्डवा दूरादवतीर्य पदातयः।  
-अभिजग्मुर्नरपतेराश्रमं विनयानताः ॥ १ ॥
+अभिजग्मुर् नर-पतेराश्रमं विनयानताः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -167,7 +167,7 @@ They answered, O monarch, telling him that he had gone to the Yamuna for his abl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्ते सत्वरा जग्मुः पितुर्दर्शनकाङ्क्षिणः।  
+ततस्ते सत्वरा जग्मुः पितुर्-दर्शन-काङ्क्षिणः।  
 सहदेवस्तु वेगेन प्राधावद् यत्र सा पृथा ॥ ८ ॥  
 सुस्वरं रुरुदे धीमान् मातुः पादावुपस्पृशन्।
 </details>
@@ -229,7 +229,7 @@ Raising her son up and embracing him with her arms, she informed Gandhari of Sah
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सा ह्यग्रे गच्छति तयोर्दम्पत्योर्हतपुत्रयोः।  
+सा ह्यग्रे गच्छति तयोर्दम्पत्योर्हत-पुत्रयोः।  
 कर्षन्ती तौ ततस्ते तां दृष्ट्वा संन्यपतन् भुवि ॥ १२ ॥
 </details>
 
@@ -359,7 +359,7 @@ Possessed of a complexion as darkish as that of the blue lotus, she who sits the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तैः परिवृतो मेने हर्षबाष्पाविलेक्षणः।  
+स तैः परिवृतो मेने हर्ष-बाष्पाविलेक्षणः।  
 राजाऽऽत्मानं गृहगतं पुरेव गजसाह्वये ॥ १८ ॥
 </details>
 
@@ -419,7 +419,7 @@ These ladies, the hair on whose heads shows not the parted line, and who are cla
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततश्चाश्रममागच्छत् सिद्धचारणसेवितम् ।  
+ततश् चाश्रमम् आगच्छत् सिद्धचारणसेवितम् ।  
 दिदृक्षुभिः समाकीर्णं नभस्तारागणैरिव ॥ २० ॥
 </details>
 

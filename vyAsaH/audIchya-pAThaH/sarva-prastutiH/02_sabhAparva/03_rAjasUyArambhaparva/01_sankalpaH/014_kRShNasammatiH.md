@@ -133,7 +133,7 @@ O lord of the earth, O bull of the Bharata race, thou knowest what form of rule 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐलस्येक्ष्वाकुवंशस्य प्रकृतिं परिचक्षते ।  
+ऐलस्येक्ष्वाकु-वंशस्य प्रकृतिं परिचक्षते ।  
 राजानः श्रेणिबद्धाश्च तथान्ये क्षत्रिया भुवि ॥ ४ ॥
 </details>
 
@@ -163,7 +163,7 @@ The numerous royal lines and other ordinary Kshatriyas all represent themselves 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐलवंश्याश्च ये राजंस्तथैवेक्ष्वाकवो नृपाः।  
+ऐलवंश्याश्च ये राजंस् तथैवेक्ष्वाकवो नृपाः।  
 तानि चैकशतं विद्धि कुलानि भरतर्षभ ॥ ५ ॥
 </details>
 
@@ -223,7 +223,7 @@ The numerous royal lines and other ordinary Kshatriyas all represent themselves 
 
 इदानीमेव वै राजन् जरासंधो महीपतिः ॥ ७ ॥  
 अभिभूय श्रियं तेषां कुलानामभिषेचितः।  
-स्थितो मूर्ध्नि नरेन्द्राणामोजसाऽऽक्रम्य सर्वशः ॥ ८ ॥
+स्थितो मूर्ध्नि नरेन्द्राणाम् ओजसाऽऽक्रम्य सर्वशः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -323,7 +323,7 @@ And Jarasandha, enjoying the sovereignty over the middle portion of the earth (M
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमेव च महाराज शिष्यवत् समुपस्थितः ॥ ११ ॥  
-वक्रः करूषाधिपतिर्मायायोधी महाबलः ।
+वक्रः करूषाधिपतिर् मायायोधी महाबलः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -534,8 +534,8 @@ He whom I did not formerly slay, that wicked wretch amongst the Chedis, who repr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चतुर्थभाग् महाराज भोज इन्द्रसखो बली।  
-विद्याबलाद् यो व्यजयत् सपाण्ड्यक्रथकैशिकान् ॥ २१ ॥  
-भ्राता यस्याकृतिः शूरो जामदग्न्यसमोऽभवत्।  
+विद्याबलाद् यो व्यजयत् सपाण्ड्य-क्रथ-कैशिकान् ॥ २१ ॥  
+भ्राता यस्याकृतिः शूरो जामदग्न्यसमो ऽभवत्।  
 स भक्तो मागधं राजा भीष्मकः परवीरहा ॥ २२ ॥
 </details>
 
@@ -768,7 +768,7 @@ They are called Asti and Prapti and are the sister of Sahadeva. Strengthened by 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भोजराजन्यवृद्धैश्च पीड्यमानैर्दुरात्मना ॥ ३२ ॥  
-ज्ञातित्राणमभीप्सद्भिरस्मत्सम्भावना कृता ।
+ज्ञातित्राणमभीप्सद्भिर् अस्मत्-सम्भावना कृता ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -861,7 +861,7 @@ Ourselves consisting of the eighteen younger branches of the Yadavas arrived at 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनारभन्तो निघ्नन्तो महास्त्रैः शत्रुघातिभिः।  
-न हन्यामो वयं तस्य त्रिभिर्वर्षशतैर्बलम् ॥ ३६ ॥
+न हन्यामो वयं तस्य त्रिभिर् वर्ष-शतैर् बलम् ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -897,7 +897,7 @@ He hath two friends that are like unto the immortals, and in point of strength t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य ह्यमरसंकाशौ बलेन बलिनां वरौ।  
-नामभ्यां हंसडिम्भकावशस्त्रनिधनावुभौ ॥ ३७ ॥
+नामभ्यां हंस-डिम्भ–कावशस्त्रनिधनावुभौ ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -972,7 +972,7 @@ O thou foremost of all intelligent men, this is not our opinion alone but all ot
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ हंस इति ख्यातः कश्चिदासीन्महान् नृपः।  
-रामेण स हतस्तत्र संग्रामेऽष्टादशावरे ॥ ४० ॥
+रामेण स हतस्तत्र संग्रामे ऽष्टादशावरे ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1366,7 +1366,7 @@ And, O tiger of the Kuru race, considering the inaccessibility of that first of 
 
 त्रियोजनायतं सद्म त्रिस्कन्धं योजनावधि ॥ ५४ ॥  
 योजनान्ते शतद्वारं वीरविक्रमतोरणम् ।  
-अष्टादशावरैर्नद्धं क्षत्रियैर्युद्धदुर्मदैः ॥ ५५ ॥
+अष्टादशावरैर्नद्धं क्षत्रियैर् युद्ध-दुर्मदैः ॥ ५५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1586,7 +1586,7 @@ These Maharathas, choosing the middle country, are now living amongst the Vrishn
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न तु शक्यं जरासंधे जीवमाने महाबले।  
-राजसूयस्त्वयावाप्तुमेषा राजन् मतिर्मम ॥ ६२ ॥
+राजसूयस्त्वयावाप्तुम् एषा राजन् मतिर्मम ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1631,7 +1631,7 @@ But this is my judgment, O king, that thou wilt not be able to celebrate the Raj
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स हि राजा जरासंधो यियक्षुर्वसुधाधिपैः।  
-महादेवं महात्मानमुमापतिमरिंदम ॥ ६४ ॥  
+महादेवं महात्मानमुमापतिम् अरिंदम ॥ ६४ ॥  
 आराध्य तपसोग्रेण निर्जितास्तेन पार्थिवाः।  
 प्रतिज्ञायाश्च पारं स गतः पार्थिवसत्तम ॥ ६५ ॥
 </details>
@@ -1766,7 +1766,7 @@ O son of the Kuru race, otherwise this undertaking of thine can never be complet
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(जरासंधवधोपायश्चिन्त्यतां भरतर्षभ ।  
+(जरा-संध-वधोपायश् चिन्त्यतां भरतर्षभ ।  
 तस्मिन् जिते जितं सर्वं सकलं पार्थिवं बलम्॥)
 </details>
 

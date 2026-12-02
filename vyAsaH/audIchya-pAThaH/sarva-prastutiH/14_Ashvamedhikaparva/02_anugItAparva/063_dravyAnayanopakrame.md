@@ -223,7 +223,7 @@ Remembering those words, ye gong of Pandu, I desire to obey them duly. By obeyin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तवाक्ये नृपतौ तदा कुरुकुलोद्वह ॥ १० ॥  
-भीमसेनो नृपश्रेष्ठं प्राञ्जलिर्वाक्यमब्रवीत् ।  
+भीमसेनो नृपश्रेष्ठं प्राञ्जलिर् वाक्यम् अब्रवीत् ।  
 रोचते मे महाबाहो यदिदं भाषितं त्वया ॥ ११ ॥  
 व्यासाख्यातस्य वित्तस्य समुपानयनं प्रति।
 </details>
@@ -327,7 +327,7 @@ We shall, therefore, bowing our heads unto the high-souled Girisa, and offering 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् वित्तं देवदेवेशं तस्यैवानुचरांश्च तान् ॥ १४ ॥  
-प्रसाद्यार्थमवाप्स्यामो नूनं वाग्बुद्धि कर्मभिः।
+प्रसाद्यार्थम् अवाप्स्यामो नूनं वाग्बुद्धि कर्मभिः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -427,7 +427,7 @@ Blessed be thou.
 तत्प्रसादाद् वयं राज्यं प्राप्ताः कौरवनन्दन॥  
 अभिमन्योर्वधे वृत्ते प्रतिज्ञाते धनंजये।  
 जयद्रथवधार्थाय स्वप्ने लोकगुरुं निशि॥  
-प्रसाद्य लब्धवानस्त्रमर्जुनः सहकेशवः ।
+प्रसाद्य लब्ध-वानस् त्र-मर्जुनः सहकेशवः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -475,7 +475,7 @@ Gratifying that god of gods, as also his companions and followers, in words, tho
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कस्तां सेनां महाराज मनसापि प्रधर्षयेत्॥  
-द्रोणकर्णमुखैर्युक्तां महेष्वासैः प्रहारिभिः ।  
+द्रोण-कर्णमुखैर् युक्तां महेष्वासैः प्रहारिभिः ।  
 ऋते देवान्महेष्वासाद् बहुरूपान्महेश्वरात् ॥
 </details>
 
@@ -552,7 +552,7 @@ Causing the Brahmanas to utter benedictions on them, and having duly worshipped 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृत्वा तु पाण्डवाः सर्वे रत्नाहरणनिश्चयम्।  
-सेनामाज्ञापयामासुर्नक्षत्रेऽहनि च ध्रुवे ॥ १८ ॥
+सेनाम् आज्ञापयामासुर् नक्षत्रेऽहनि च ध्रुवे ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -633,7 +633,7 @@ While they thus set out, the citizen, and many foremost of Brahmanas, with cheer
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रदक्षिणीकृत्य शिरोभिः प्रणिपत्य च।  
-ब्राह्मणानग्निसहितान् प्रययुः पाण्डुनन्दनाः ॥ २२ ॥
+ब्राह्मणानग्नि-सहितान् प्रययुः पाण्डुनन्दनाः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

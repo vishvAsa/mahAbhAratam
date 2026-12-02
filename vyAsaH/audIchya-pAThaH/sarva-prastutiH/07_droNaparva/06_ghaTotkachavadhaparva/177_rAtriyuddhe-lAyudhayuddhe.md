@@ -24,7 +24,7 @@ title_full = "177 भीमसेन और अलायुधका घोर �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमागतमभिप्रेक्ष्य भीमकर्माणमाहवे ।  
-हर्षमाहारयांचक्रुः कुरवः सर्व एव ते ॥ १ ॥
+हर्षम् आहारयांचक्रुः कुरवः सर्व एव ते ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -104,7 +104,7 @@ They all offered a respectful welcome to Alayudha, During the progress of that t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिंस्त्वमानुषे युद्धे वर्तमाने महाभये।  
-कर्णराक्षसयोर्नक्तं दारुणप्रतिदर्शने ॥ ४ ॥  
+कर्ण-राक्षसयोर् नक्तं दारुणप्रतिदर्शने ॥ ४ ॥  
 (न द्रौणिर्न कृपो द्रोणो न शल्यो न च माधवः।  
 एक एव तु तेनासीद् योद्धा कर्णो रणे वृषा॥)
 </details>
@@ -139,7 +139,7 @@ Meanwhile, thy soldiers, O king, though protected (by their leaders) all over th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपप्रैक्षन्त पञ्चालाः स्मयमानाः सराजकाः।  
-तथैव तावका राजन् वीक्षमाणास्ततस्ततः ॥ ५ ॥
+तथैव तावका राजन् वीक्षमाणास् ततस् ततः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -193,7 +193,7 @@ Thy troops, O king, became hopeless of Karna's life.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वमाविग्नमभवद्धाहाभूतमचेतनम् ।  
+सर्वम् आविग्नमभवद्धाहाभूतमचेतनम् ।  
 तव सैन्यं महाराज निराशं कर्णजीविते ॥ ७ ॥
 </details>
 
@@ -326,7 +326,7 @@ O crusher of foes, see that this wretch viz., Ghatotkacha, may not, relying on h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तः स राज्ञा तु राक्षसो भीमविक्रमः।  
-तथेत्युक्त्वा महाबाहुर्घटोत्कचमुपाद्रवत् ॥ १३ ॥
+तथेत्युक्त्वा महा-बाहुर्घटोत्कचमुपाद्रवत् ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -351,7 +351,7 @@ Thus addressed by the king, that Rakshasa of fierce prowess and mighty arms, say
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कर्णं समुत्सृज्य भैमसेनिरपि प्रभो।  
-प्रत्यमित्रमुपायान्तमर्दयामास मार्गणैः ॥ १४ ॥
+प्रत्यमित्रमुपायान्त-मर्दयाम् आस मार्गणैः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ Thus addressed by the king, that Rakshasa of fierce prowess and mighty arms, say
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोः समभवद् युद्धं क्रुद्धयो राक्षसेन्द्रयोः।  
-मत्तयोर्वासिताहेतोर्द्विपयोरिव कानने ॥ १५ ॥
+मत्तयोर् वासिता-हेतोर् द्विपयोर् इव कानने ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -418,7 +418,7 @@ Then Bhimasena's son, O lord, abandoning Karna, began to grind his advancing foe
 तमायान्तमनादृत्य दृष्ट्वा ग्रस्तं घटोत्कचम्।  
 अलायुधेन समरे सिंहेनेव गवां पतिम् ॥ १७ ॥  
 रथेनादित्यवपुषा भीमः प्रहरतां वरः।  
-किरन् शरौघान् प्रययावलायुधरथं प्रति ॥ १८ ॥
+किरन् शरौघान् प्रययावलायुध-रथं प्रति ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -452,7 +452,7 @@ Beholding Ghatotkacha engaged with Alayudha in battle and afflicted like the lea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमायान्तमभिप्रेक्ष्य स तदालायुधः प्रभो।  
+तमायान्तम् अभिप्रेक्ष्य स तदालायुधः प्रभो।  
 घटोत्कचं समुत्सृज्य भीमसेनं समाह्वयत् ॥ १९ ॥
 </details>
 
@@ -559,7 +559,7 @@ All the other Rakshasas also, of terrible forms and armed with diverse weapons s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स ताड्यमानो बहुभिर्भीमसेनो महाबलः।  
-पञ्चभिः पञ्चभिः सर्वांस्तानविध्यच्छितैः शरैः ॥ २३ ॥
+पञ्चभिः पञ्चभिः सर्वांस् तान-विध्यच्छितैः शरैः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -623,7 +623,7 @@ The mighty Rakshasa, beholding his followers frightened by Bhima, rushed impetuo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं भीमसेनः समरे तीक्ष्णाग्रैरक्षिणोच्छरैः।  
+तं भीमसेनः समरे तीक्ष्णाग्रैर् अक्षिणोच्छरैः।  
 अलायुधस्तु तानस्तान् भीमेन विशिखान् रणे ॥ २६ ॥  
 चिच्छेद कांश्चित् समरे त्वरया कांश्चिदग्रहीत्।
 </details>
@@ -714,7 +714,7 @@ Then Bhima of terrible prowess, looking steadily at that prince of the Rakshasas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स राक्षसेन्द्रं कौन्तेयः शरवर्षैरवाकिरत् ॥ २९ ॥  
-तानप्यस्याकरोन्मोघान् राक्षसो निशितैः शरैः।
+तान् अप्यस्याकरोन् मोघान् राक्षसो निशितैः शरैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1052,7 +1052,7 @@ Beholding that mighty and terrible feat of that prince of Rakshasas, Bhimasena f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तां भीमनिर्घोषामापतन्तीं महागदाम् ॥ ४१ ॥  
+ततस्तां भीम-निर्घोषामापतन्तीं महागदाम् ॥ ४१ ॥  
 गदया राक्षसो घोरो निजघान ननाद च।
 </details>
 
@@ -1110,7 +1110,7 @@ With the clash of their descending maces, the earth trembled violently.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तयोः समभवद् युद्धं तुमुलं नररक्षसोः ॥ ४३ ॥  
-गदानिपातसंह्रादैर्भुवं कम्पयतोर्भृशम् ।
+गदानिपात-संह्रादैर् भुवं कम्पयतोर्भृशम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1141,7 +1141,7 @@ Casting aside their maces, they once more encountered each other.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गदाविमुक्तौ तौ भूयः समासाद्येतरेतरम् ॥ ४४ ॥  
-मुष्टिभिर्वज्रसंह्रादैरन्योन्यमभिजघ्नतुः ।
+मुष्टिभिर् वज्र-संह्रादैर् अन्योन्यम् अभिजघ्नतुः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1171,7 +1171,7 @@ They struck each other with their clenched fists, failing with the sound of thun
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथचक्रैर्युगैरक्षैरधिष्ठानैरुपस्करैः ॥ ४५ ॥  
+रथ-चक्रैर् युगैर् अक्षैर् अधिष्ठानैर् उपस्करैः ॥ ४५ ॥  
 यथासन्नमुपादाय निजघ्नतुरमर्षणौ ।
 </details>
 

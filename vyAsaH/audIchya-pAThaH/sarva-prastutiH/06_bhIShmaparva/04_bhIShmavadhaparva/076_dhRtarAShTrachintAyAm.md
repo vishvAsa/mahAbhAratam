@@ -53,8 +53,8 @@ _धृतराष्ट्र बोले—_ संजय! इस प्र�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हृष्टमस्माकमत्यन्तमभिकामं च नः सदा।  
-प्रह्वमव्यसनोपेतं पुरस्ताद् दृष्टविक्रमम् ॥ २ ॥
+हृष्टम् अस्माकम् अत्यन्तमभिकामं च नः सदा।  
+प्रह्वम् अव्यसनोपेतं पुरस्ताद् दृष्टविक्रमम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -117,7 +117,7 @@ Sanjaya said, "Thou hast, O king, in consequence of thy own fault, been overtake
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्तसंनाहशस्त्रं च बहुशस्त्रपरिग्रहम् ।  
+आत्तसंनाहशस्त्रं च बहु-शस्त्र-परिग्रहम् ।  
 असियुद्धे नियुद्धे च गदायुद्धे च कोविदम् ॥ ४ ॥
 </details>
 
@@ -137,7 +137,7 @@ Sanjaya said, "Thou hast, O king, in consequence of thy own fault, been overtake
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रासर्ष्टितोमरेष्वाजौ परिघेष्वायसेषु च ।  
+प्रासर्ष्टि-तोमरेष्वाजौ परिघेष्वायसेषु च ।  
 भिन्दिपालेषु शक्तीषु मुसलेषु च सर्वशः ॥ ५ ॥  
 कम्पनेषु च चापेषु कणपेषु च सर्वशः।  
 क्षेपणीयेषु चित्रेषु मुष्टियुद्धेषु च क्षमम् ॥ ६ ॥
@@ -167,7 +167,7 @@ Then thousands of car-warriors armed with all weapons and fully prepared for bat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपरोक्षं च विद्यासु व्यायामे च कृतश्रमम्।  
-शस्त्रग्रहणविद्यासु सर्वासु परिनिष्ठितम् ॥ ७ ॥
+शस्त्र-ग्रहण-विद्यासु सर्वासु परिनिष्ठितम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -274,7 +274,7 @@ Visoka then, joining his hands, replied unto Dhrishtadyumna saying, 'The mighty 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समृद्धजनमार्यं च तुष्टसम्बन्धिबान्धवम् ।  
+समृद्धजनमार्यं च तुष्ट-सम्बन्धि-बान्धवम् ।  
 कृतोपकारभूयिष्ठं यशस्वि च मनस्वि च ॥ ११ ॥
 </details>
 
@@ -351,7 +351,7 @@ If I return today without Bhima, what will the Kshatriyas say of me? What will t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महोदधिमिवापूर्णमापगाभिः समन्ततः ।  
+महोदधिम् इवापूर्णम् आपगाभिः समन्ततः ।  
 अपक्षैः पक्षिसंकाशै रथैर्नागैश्च संवृतम् ॥ १४ ॥
 </details>
 
@@ -382,7 +382,7 @@ And car-warriors and horsemen and foot-soldiers and tuskers, while thus slaughte
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नानायोधजलं भीमं वाहनोर्मितरङ्गिणम् ।  
-क्षेपण्यसिगदाशक्तिशरप्राससमाकुलम् ॥ १५ ॥
+क्षेपण्यसिगदा-शक्ति-शर-प्रास-समाकुलम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -406,7 +406,7 @@ Then the mighty son of Prishata, beholding that foremost of all wielders of weap
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ध्वजभूषणसम्बाधं रत्नपट्टसुसंचितम् ।  
+ध्वजभूषणसम्बाधं रत्न–पट्ट-सुसंचितम् ।  
 परिधावद्भिरश्वैश्च वायुवेगविकम्पितम् ॥ १६ ॥  
 अपारमिव गर्जन्तं सागरप्रतिमं महत्।
 </details>
@@ -439,10 +439,10 @@ Hearing these words, the Dhartarashtras, thus urged on by the command of their e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणभीष्माभिसंगुप्तं गुप्तं च कृतवर्मणा ॥ १७ ॥  
+द्रोण-भीष्माभि-संगुप्तं गुप्तं च कृतवर्मणा ॥ १७ ॥  
 कृपदुःशासनाभ्यां च जयद्रथमुखैस्तथा ।  
-भगदत्तविकर्णाभ्यां द्रौणिसौबलबाह्लिकैः ॥ १८ ॥  
-गुप्तं प्रवीरैर्लोकैश्च सारवद्भिर्महात्मभिः ।  
+भगद्-अत्त-विकर्णाभ्यां द्रौणिसौबलबाह्लिकैः ॥ १८ ॥  
+गुप्तं प्रवीरैर्लोकैश्च सारवद्भिर् महात्मभिः ।  
 यदहन्यत संग्रामे दैवमत्र पुरातनम् ॥ १९ ॥
 </details>
 

@@ -112,7 +112,7 @@ _भीष्मजी कहते हैं—_ राजन्! तत्प�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सहकारान् प्रफुल्लांश्च केतकोद्दालकान् वरान्।  
-अशोकान् सहकुन्दांश्च फुल्लांश्चैवातिमुक्तकान् ॥ ५ ॥  
+अशोकान् सहकुन्दांश्च फुल्लांश् चैवातिमुक्तकान् ॥ ५ ॥  
 चम्पकांस्तिलकान् भव्यान् पनसान्‌ वञ्जुलानपि।  
 पुष्पितान् कर्णिकारांश्च तत्र तत्र ददर्श ह ॥ ६ ॥
 </details>
@@ -173,7 +173,7 @@ And the king beheld many Varanapushpas and the creepers called Ashtapadika all c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रम्यान् पद्मोत्यलधरान् सर्वर्तुकुसुमांस्तथा ।  
+रम्यान् पद्मोत्यलधरान् सर्वर्तु-कुसुमांस् तथा ।  
 विमानप्रतिमांश्चापि प्रासादान् शैलसंनिभान् ॥ ८ ॥
 </details>
 
@@ -229,7 +229,7 @@ And at some places, O Bharata, there were tanks and lakes full of cool water and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पर्यङ्कान् रत्नसौवर्णान् परार्घ्यास्तरणावृतान् ।  
+पर्यङ्कान् रत्नसौवर्णान् परार्घ्या-स्तरणावृतान् ।  
 भक्ष्यं भोज्यमनन्तं च तत्र तत्रोपकल्पितम् ॥ १० ॥
 </details>
 
@@ -263,7 +263,7 @@ And there were diverse kinds of excellent seats and costly beds, and bedsteads m
 वाणीवादान् शुकांश्चैव सारिकान् भृंगराजकान्।  
 कोकिलान् शतपत्रांश्च सकोयष्टिककुक्कुभान् ॥ ११ ॥  
 मयूरान् कुक्कुटांश्चापि दात्यूहान् जीवजीवकान्।  
-चकोरान् वानरान् हंसान् सारसांश्चक्रसाह्वयान् ॥ १२ ॥  
+चकोरान् वानरान् हंसान् सार-सांश्चक्र-साह्वयान् ॥ १२ ॥  
 समन्ततः प्रमुदितान् ददर्श सुमनोहरान्।
 </details>
 
@@ -302,7 +302,7 @@ And there were talking parrots and she-parrots and Bhringarajas and Kokilas and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्वचिदप्सरसां संघान् गन्धर्वाणां च पार्थिव ॥ १३ ॥  
-कान्ताभिरपरांस्तत्र परिष्वक्तान् ददर्श ह।  
+कान्ताभिर् अपरांस् तत्र परिष्वक्तान् ददर्श ह।  
 न ददर्श च तान् भूयो ददर्श च पुनर्नृपः॥१४॥
 </details>
 
@@ -380,7 +380,7 @@ The king sometimes beheld these sights and sometimes could not see them (for the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहो सह शरीरेण प्राप्तोऽस्मि परमां गतिम्।  
-उत्तरान् वा कुरून् पुण्यानथवाप्यमरावतीम् ॥ १७ ॥
+उत्तरान् वा कुरून् पुण्यानथ-वाप्यम् अरावतीम् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -606,7 +606,7 @@ By penances all that becomes attainable which one cherishes in one's imagination
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपसा हि सुतप्तेन शक्यो मोक्षस्तपोबलात्।  
-अहो प्रभावो ब्रह्मर्षेश्च्यवनस्य महात्मनः ॥ २८ ॥
+अहो प्रभावो ब्रह्मर्षेश् च्यवनस्य महात्मनः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -630,8 +630,8 @@ Behold, the puissance of the high-souled and celestial Rishi Chyavana derived fr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इच्छयैष तपोवीर्यादन्याल्ँलोकान् सृजेदपि ।  
-ब्राह्मणा एव जायेरन् पुण्यवाग्बुद्धिकर्मणः ॥ २९ ॥
+इच्छयैष तपो-वीर्याद् अन्याल्ँलोकान् सृजेदपि ।  
+ब्राह्मणा एव जायेरन् पुण्यवाग्-बुद्धि-कर्मणः ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -707,7 +707,7 @@ Who else than Chyavana could do all this? Sovereignty may be acquired with ease.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्प्रेक्ष्योवाच नृपतिं क्षिप्रमागम्यतामिति ।  
-इत्युक्तः सहभार्यस्तु सोऽभ्यगच्छन्महामुनिम् ॥ ३२ ॥  
+इत्युक्तः सहभार्यस्तु सोऽभ्यगच्छन्महा-मुनिम् ॥ ३२ ॥  
 शिरसा वन्दनीयं तमवन्दत च पार्थिवः।
 </details>
 

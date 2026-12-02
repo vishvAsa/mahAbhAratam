@@ -82,7 +82,7 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो दुर्योधनं हत्वा भीमसेनः प्रतापवान्।  
-पातितं कौरवेन्द्रं तमुपगम्येदमब्रवीत् ॥ ३ ॥
+पातितं कौरवेन्द्रं तम् उपगम्येदम् अब्रवीत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -222,7 +222,7 @@ Listen to them, O monarch!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नास्माकं निकृतिर्वह्निर्नाक्षद्यूतं न वञ्चना।  
+नास्माकं निकृतिर् वह्निर् नाक्षद्यूतं न वञ्चना।  
 स्वबाहुबलमाश्रित्य प्रबाधामो वयं रिपून् ॥ ८ ॥
 </details>
 
@@ -285,7 +285,7 @@ Having attained to the other shores of those fierce hostilities, Vrikodara once 
 
 रजस्वलां द्रौपदीमानयन् ये  
 ये चाप्यकुर्वन्त सदस्यवस्त्राम् ।  
-तान् पश्यध्वं पाण्डवैर्धार्तहराष्ट्रान्  
+तान् पश्यध्वं पाण्डवैर्धार्त-हराष्ट्रान्  
 रणे हतांस्तपसा याज्ञसेन्याः ॥ १० ॥
 </details>
 
@@ -406,7 +406,7 @@ He was the king of the Kurus.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तव पुत्रं तथा हत्वा कत्थमानं वृकोदरम्।  
-नृत्यमानं च बहुशो धर्मराजोऽब्रवीदिदम् ॥ १४ ॥
+नृत्यमानं च बहुशो धर्मराजोऽब्रवीद् इदम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -502,7 +502,7 @@ His kinsmen are slain. His friends and counsellors are gone.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हतबन्धुर्हतामात्यो भ्रष्टसैन्यो हतो मृधे।  
-सर्वाकारेण शोच्योऽयं नावहास्योऽयमीश्वरः ॥ १८ ॥
+सर्वाकारेण शोच्योऽयं नावहास्यो ऽयमीश्वरः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -557,7 +557,7 @@ He is ruined. His friends and kinsmen have been slain. His brothers have been ki
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धार्मिको भीमसेनोऽसावित्याहुस्त्वां पुरा जनाः।  
+धार्मिको भीमसेनोऽसाव् इत्याहुस् त्वां पुरा जनाः।  
 स कस्माद् भीमसेन त्वं राजानमधितिष्ठसि ॥ २० ॥
 </details>
 
@@ -702,7 +702,7 @@ Through thy own fault this great calamity has come upon thee, due to avarice and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तवापराधादस्माभिर्भ्रातरस्ते निपातिताः ।  
+तवापराधाद् अस्माभिर् भ्रातरस् ते निपातिताः ।  
 निहता ज्ञातयश्चापि दिष्टं मन्ये दुरत्ययम् ॥ २६ ॥
 </details>
 
@@ -735,7 +735,7 @@ In consequence of thy fault, thy brothers, mighty car-warriors all, and thy kins
 
 आत्मा न शोचनीयस्ते श्लाघ्यो मृत्युस्तवानघ।  
 वयमेवाधुना शोच्याः सर्वावस्थासु कौरव ॥ २७ ॥  
-कृपणं वर्तयिष्यामस्तैर्हीना बन्धुभिः प्रियैः।
+कृपणं वर्तयिष्यामस्तैर् हीना बन्धुभिः प्रियैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

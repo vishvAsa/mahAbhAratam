@@ -236,7 +236,7 @@ And the citizens also and the soldiers by thousands began to sport, as best plea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो गोपाः प्रगातारः कुशला नृत्यवादने।  
-धार्तराष्ट्रमुपातिष्ठन् कन्याश्चैव स्वलंकृताः ॥ ८ ॥
+धार्तराष्ट्रम् उपातिष्ठन् कन्याश्चैव स्वलंकृताः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -288,7 +288,7 @@ And the king surrounded by the ladies of the royal household began cheerfully to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते सहिताः सर्वे तरक्षून् महिषान् मृगान्।  
-गवयर्क्षवराहांश्च समन्तात् पर्यकालयन् ॥ १० ॥
+गवयर्क्षवराहांश् च समन्तात् पर्यकालयन् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -361,8 +361,8 @@ Drinking milk and enjoying, O Bharata, various other delicious articles and beho
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्तभ्रमरसंजुष्टं नीलकण्ठरवाकुलम् ।  
-सप्तच्छदसमाकीर्णं पुन्नागबकुलैर्युतम् ॥ १४ ॥
+मत्त-भ्रमर-संजुष्टं नीलकण्ठरवाकुलम् ।  
+सप्तच्छद-समाकीर्णं पुन्नागबकुलैर्युतम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -390,7 +390,7 @@ And the spot which the king reached swarmed with bees inebriate with floral hone
 यदृच्छया च तत्रस्थो धर्मपुत्रो युधिष्ठिरः ॥ १५ ॥  
 ईजे राजर्षियज्ञेन साद्यस्केन विशाम्पते।  
 दिव्येन विधिना चैव वन्येन कुरुसत्तम ॥ १६ ॥  
-(विद्वद्भिः सहितो धीमान् ब्राह्मणैर्वनवासिभिः।)  
+(विद्वद्भिः सहितो धीमान् ब्राह्मणैर् वन-वासिभिः।)  
 कृत्वा निवेशमभितः सरसस्तस्य कौरव।  
 द्रौपद्या सहितो धीमान् धर्मपत्न्या नराधिपः ॥ १७ ॥
 </details>
@@ -471,7 +471,7 @@ And, O monarch, having reached that spot, Duryodhana commanded his men by thousa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते तथेत्येव कौरव्यमुक्त्वा वचनकारिणः।  
-चिकीर्षन्तस्तदाऽऽक्रीडाञ्जग्मुर्द्वैतवनं सरः ॥ १९ ॥
+चिकीर्षन्तस्-तदाऽऽक्रीडाञ्जग्मुर् द्वैतवनं सरः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -601,7 +601,7 @@ For, O monarch, the king of the Gandharvas accompanied by his followers, had com
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तद् वचनं श्रुत्वा राज्ञः सेनाग्रयायिनः।  
-सरो द्वैतवनं गत्वा गन्धर्वानिदमब्रुवन् ॥ २५ ॥
+सरो द्वैतवनं गत्वा गन्धर्वान् इदमब्रुवन् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -687,7 +687,7 @@ Stand ye aside, therefore!' Thus addressed by them, O king, the Gandharvas laugh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेतयति वो राजा मन्दबुद्धिः सुयोधनः।  
-योऽस्मानाज्ञापयत्येवं वैश्यानिव दिवौकसः ॥ २८ ॥
+योऽस्मानाज्ञापयत्य् एवं वैश्यानिव दिवौकसः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -763,7 +763,7 @@ How else could he have thus commanded us that are dwellers of heaven, as if inde
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तास्तु गन्धर्वै राज्ञः सेनाग्रयायिनः।  
-सम्प्राद्रवन् यतो राजा धृतराष्ट्रसुतोऽभवत् ॥ ३१ ॥
+सम्प्राद्रवन् यतो राजा धृतराष्ट्र-सुतो ऽभवत् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

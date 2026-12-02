@@ -128,7 +128,7 @@ On the way he beheld some merchants that used to make voyages on the sea.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु सार्थपरिभ्रष्टस्तस्माद् देशात् तथा च्युतः।  
+स तु सार्थ-परिभ्रष्टस् तस्माद् देशात् तथा च्युतः।  
 एकाकी व्यचरत् तत्र वने किंपुरुषो यथा ॥ ५ ॥
 </details>
 
@@ -178,7 +178,7 @@ It was adorned with mango trees that put forth flowers and fruits throughout the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वर्तुकैराम्रवणैः पुष्पितैरुपशोभितम् ।  
+सर्वर्तुकैर् आम्र-वणैः पुष्पितैरुपशोभितम् ।  
 नन्दनोद्देशसदृशं यक्षकिन्नरसेवितम् ॥ ७ ॥
 </details>
 
@@ -206,7 +206,7 @@ It resembled the very woods of Nandana (in heaven) and was inhabited by Yakshas 
 शालैस्तालैस्तमालैश्च कालागुरुवनैस्तथा ।  
 चन्दनस्य च मुख्यस्य पादपैरुपशोभितम्।  
 गिरिप्रस्थेषु रम्येषु तेषु तेषु सुगन्धिषु ॥ ८ ॥  
-समन्ततो द्विजश्रेष्ठास्तत्राकूजन्त वै तदा।
+समन्ततो द्विजश्रेष्ठास् तत्राकूजन्त वै तदा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -304,7 +304,7 @@ On his way he beheld a very delightful and level spot of land covered with golde
 ततोऽपश्यत् सुरम्येषु सुवर्णसिकताचिते ॥ ११ ॥  
 देशे समे सुखे चित्रे स्वर्गोद्देशसमे नृप।  
 श्रिया जुष्टं महावृक्षं न्यग्रोधं च सुमण्डलम् ॥ १२ ॥  
-शाखाभिरनुरूपाभिर्भूयिष्ठं क्षत्रसंनिभम् ।  
+शाखाभिर् अनुरूपाभिर् भूयिष्ठं क्षत्रसंनिभम् ।  
 तस्य मूलं च संसिक्तं वरचन्दनवारिणा ॥ १३ ॥
 </details>
 
@@ -348,7 +348,7 @@ The spot underneath that magnificent tree was drenched with water perfumed with 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिव्यपुष्पान्वितं श्रीमत् पितामहसभोपमम् ।  
-तं दृष्ट्‌वा गौतमः प्रीतो मनःकान्तमनुत्तमम् ॥ १४ ॥
+तं दृष्ट्‌वा गौतमः प्रीतो मनःकान्तम् अनुत्तमम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -373,7 +373,7 @@ Endued with great beauty and abounding in delicious flowers all around, the spot
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मेध्यं सुरगृहप्रख्यं पुष्पितैः पादपैर्वृतम्।  
-तमासाद्य मुदा युक्तस्तस्याधस्तादुपाविशत् ॥ १५ ॥
+तमासाद्य मुदा युक्तस् तस्याधस्ताद् उपाविशत् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -425,7 +425,7 @@ Fanned by that perfumed breeze the Brahmana became refreshed, and in consequence
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु विप्रः प्रशान्तश्च स्पृष्टः पुण्येन वायुना।  
-सुखमासाद्य सुष्वाप भास्करश्चास्तमभ्ययात् ॥ १७ ॥
+सुखमासाद्य सुष्वाप भास्करश् चास्तम् अभ्ययात् ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -475,7 +475,7 @@ When the resplendent luminary entered his chambers in the west and the evening t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाडीजङ्घ इति ख्यातो दयितो ब्रह्मणः सखा।  
-बकराजो महाप्राज्ञः कश्यपस्यात्मसम्भवः ॥ १९ ॥
+बकराजो महाप्राज्ञः कश्यपस्यात्म-सम्भवः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -555,7 +555,7 @@ He was also known extensively on earth by the name of Rajadharman. Indeed, he su
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमागतं खगं दृष्ट्‌वा गौतमो विस्मितोऽभवत्।  
-क्षुत्पिपासापरिश्रान्तो हिंसार्थी चाभ्यवैक्षत ॥ २२ ॥
+क्षुत्पिपासा-परिश्रान्तो हिंसार्थी चाभ्यवैक्षत ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

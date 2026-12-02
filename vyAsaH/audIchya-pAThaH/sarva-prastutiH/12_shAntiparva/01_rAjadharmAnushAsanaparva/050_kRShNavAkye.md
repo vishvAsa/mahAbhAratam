@@ -196,7 +196,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्ते ददृशुर्भीष्मं शरप्रस्तरशायिनम् ।  
-स्वरश्मिजालसंवीतं सायंसूर्यसमप्रभम् ॥ ६ ॥
+स्व-रश्मिजाल-संवीतं सायंसूर्य-समप्रभम् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -238,7 +238,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 दूरादेव तमालोक्य कृष्णो राजा च धर्मजः।  
 चत्वारः पाण्डवाश्चैव ते च शारद्वतादयः ॥ ८ ॥  
 अवस्कन्द्याथ वाहेभ्यः संयम्य प्रचलं मनः।  
-एकीकृत्येन्द्रियग्राममुपतस्थुर्महामुनीन् ॥ ९ ॥
+एकीकृत्येन्द्रिय-ग्राममुपतस्थुर् महामुनीन् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -273,7 +273,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिवाद्य तु गोविन्दः सात्यकिस्ते च पार्थिवाः।  
-व्यासादीनृषिमुख्यांश्च गाङ्गेयमुपतस्थिरे ॥ १० ॥
+व्यासादीन् ऋषि-मुख्यांश् च गाङ्गेयमुपतस्थिरे ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -378,7 +378,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वरदानात् पितुः कामं छन्दमृत्युरसि प्रभो।  
-शान्तनोर्धर्मनित्यस्य न त्वेतन्मम कारणम् ॥ १५ ॥
+शान्तनोर् धर्म-नित्यस्य न त्वेतन्मम कारणम् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -403,7 +403,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुसूक्ष्मोऽपि तु देहे वै शल्यो जनयते रुजम्।  
-किं पुनः शरसंघातैश्चित्तस्य तव पार्थिव ॥ १६ ॥
+किं पुनः शर-संघातैश् चित्तस्य तव पार्थिव ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -493,7 +493,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वां हि राज्ये स्थितं स्फीते समग्राङ्गमरोगिणम्।  
-स्त्रीसहस्रैः परिवृतं पश्यामीवोर्ध्वरेतसम् ॥ २० ॥
+स्त्रीसहस्रैः परिवृतं पश्यामीवोर्ध्वरेत सम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -518,7 +518,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ऋते शान्तनवाद् भीष्मात् त्रिषु लोकेषु पार्थिव।  
-सत्यधर्मान्महावीर्याच्छूराद् धर्मैकतत्परात् ॥ २१ ॥  
+सत्य-धर्मान् महावीर्याच्छूराद् धर्मैकतत्परात् ॥ २१ ॥  
 मृत्युमावार्य तपसा शरसंस्तरशायिनः ।  
 निसर्गप्रभवं किंचिन्न च तातानुशुश्रुम ॥ २२ ॥
 </details>
@@ -689,7 +689,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किं पुनश्चात्मनो लोकानुत्तमानुत्तमैर्गुणैः ।  
+किं पुनश्चात्मनो लोकानुत्तमानुत्तमैर् गुणैः ।  
 तदस्य तप्यमानस्य ज्ञातीनां संक्षयेन वै ॥ ३० ॥  
 ज्येष्ठस्य पाण्डुपुत्रस्य शोकं भीष्म व्यपानुद।
 </details>
@@ -717,8 +717,8 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ये हि धर्माः समाख्याताश्चातुर्वर्ण्यस्य भारत ॥ ३१ ॥  
-चातुराश्रम्यसंयुक्ताः सर्वे ते विदितास्तव।  
+ये हि धर्माः समाख्याताश् चातुर्वर्ण्यस्य भारत ॥ ३१ ॥  
+चातुराश्रम्य-संयुक्ताः सर्वे ते विदितास्तव।  
 चातुर्विद्ये च ये प्रोक्ताश्चातुर्होत्रे च भारत ॥ ३२ ॥
 </details>
 
@@ -847,7 +847,7 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 स पाण्डवेयस्य मनःसमुत्थितं  
 नरेन्द्र शोकं व्यपकर्ष मेधया।  
-भवद्विधा ह्युत्तमबुद्धिविस्तरा  
+भवद्विधा ह्युत्तम् अबुद्धि-विस्तरा  
 विमुह्यमानस्य नरस्य शान्तये ॥ ३८ ॥
 </details>
 

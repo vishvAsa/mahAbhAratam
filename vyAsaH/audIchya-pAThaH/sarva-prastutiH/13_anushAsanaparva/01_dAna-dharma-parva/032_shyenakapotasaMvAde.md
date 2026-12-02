@@ -181,7 +181,7 @@ What hast thou done and where hast thou done it in consequence of which thou has
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नवनीलोत्पलापीडचारुवर्ण सुदर्शन ।  
+नवनीलोत्पलापीड-चारु-वर्ण सुदर्शन ।  
 दाडिमाशोकपुष्पाक्ष मा त्रसस्वाभयं तव ॥ ७ ॥
 </details>
 
@@ -211,8 +211,8 @@ Thy eyes are of the hue of the pomegranate or the Asoka flower. Do not fear. I b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मत्सकाशमनुप्राप्तं न त्वां कश्चित् समुत्सहेत्।  
-मनसा ग्रहणं कर्तुं रक्षाध्यक्षपुरस्कृतम् ॥ ८ ॥
+मत्-सकाशमनुप्राप्तं न त्वां कश्चित् समुत्सहेत्।  
+मनसा ग्रहणं कर्तुं रक्षाध्यक्ष-पुरस्-कृतम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -275,7 +275,7 @@ I shall for thy sake, give up today the very kingdom of the Kasi and, if need be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ममैतद् विहितं भक्ष्यं न राजंस्त्रातुमर्हसि।  
-अतिक्रान्तं च प्राप्तं च प्रयत्नाच्चोपपादितम् ॥ १० ॥
+अतिक्रान्तं च प्राप्तं च प्रयत्नाच् चोपपादितम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -364,7 +364,7 @@ I pursued him as my prey. Behold, his body is bruised and torn by me with my win
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मया ह्यनुसृतो ह्येष मत्पक्षनखविक्षतः।  
+मया ह्यनुसृतो ह्येष मत्-पक्ष-नख-विक्षतः।  
 किंचिदुच्छ्‌वासनिःश्वासं न राजन्‌ गोप्तुमर्हसि ॥ १३ ॥
 </details>
 
@@ -720,7 +720,7 @@ Meanwhile, in the inner apartments of the palace, the spouses of king, adorned w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तासां रुदितशब्देन मन्त्रिभृत्यजनस्य च ॥ २५ ॥  
-बभूव सुमहान् नादो मेघगम्भीरनिःस्वनः।
+बभूव सुमहान् नादो मेघ-गम्भीर-निःस्वनः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -842,7 +842,7 @@ When at last the king became a skeleton of bones, without any flesh, and covered
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सेन्द्रास्त्रयो लोकास्तं नरेन्द्रमुपस्थिताः।  
-भेर्यश्चाकाशगैस्तत्र वादिता देवदुन्दुभिः ॥ ३० ॥
+भेर्यश्चाकाशगैस् तत्र वादिता देवदुन्दुभिः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -867,7 +867,7 @@ At that time, the three worlds, with Indra at their head, came to that spot for 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमृतेनावसिक्तश्च वृषदर्भो नरेश्वरः ।  
-दिव्यैश्च सुसुखैर्माल्यैरभिवृष्टः पुनः पुनः ॥ ३१ ॥
+दिव्यैश्च सुसुखैर् माल्यैर् अभिवृष्टः पुनः पुनः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -897,7 +897,7 @@ King Vrishadarbha was bathed in a shower of nectar that was poured upon him. Gar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवगन्धर्वसंघातैरप्सरोभिश्च सर्वतः ।  
+देव-गन्धर्व-संघातैर् अप्सरोभिश्च सर्वतः ।  
 नृत्तश्चैवोपगीतश्च पितामह इव प्रभुः ॥ ३२ ॥
 </details>
 
@@ -977,7 +977,7 @@ Through the merit of his act, the royal sage Sivi proceeded to eternal Heaven.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शरणागतेषु चैवं त्वं कुरु सर्वं युधिष्ठिर ॥ ३४ ॥  
-भक्तानामनुरक्तानामाश्रितानां च रक्षिता ।  
+भक्तानाम् अनुरक्तानाम् आश्रितानां च रक्षिता ।  
 दयावान् सर्वभूतेषु परत्र सुखमेधते ॥ ३५ ॥
 </details>
 
@@ -1103,7 +1103,7 @@ Anybody who would protect in the same way a seeker for protection, would certain
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं वृत्तं हि राजर्षेर्वृषदर्भस्य कीर्तयन्।  
+इदं वृत्तं हि राजर्षेर्वृषद्-अर्भस्य कीर्तयन्।  
 पूतात्मा वै भवेत्‌ लोके शृणुयाद्‌ यश्च नित्यशः ॥ ३९ ॥
 </details>
 

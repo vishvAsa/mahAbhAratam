@@ -183,7 +183,7 @@ Indeed, the valiant Partha received hundreds of arrowy showers and maces and lan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्त्रवेगेन महता पार्थो बाहुबलेन च।  
-सर्वेषां पार्थिवेन्द्राणामग्रसत् तान् शरोत्तमान् ॥ ८ ॥
+सर्वेषां पार्थिवेन्द्राणाम् अग्र-सत् तान् शरोत्तमान् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -307,7 +307,7 @@ Then Hrishikesa, of eyes like lotus-petals, smiling with the coolest assurance, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपावर्तयदव्यग्रस्तानश्वान् पुष्करेक्षणः ।  
+उपावर्तयद् अव्यग्रस् तान् अश्वान् पुष्करेक्षणः ।  
 मिषतां सर्वसैन्यानां त्वदीयानां विशाम्पते ॥ १३ ॥
 </details>
 
@@ -522,7 +522,7 @@ And they said, 'Oh, fie, fie on us! Both Partha and Krishna have gone, in the ve
 
 सर्वक्षत्रस्य मिषतो रथेनैकेन दंशितौ।  
 बालः क्रीडनकेनेव कदर्थीकृत्य नो बलम् ॥ २१ ॥  
-क्रोशतां यतमानानामसंसक्तौ परंतपौ ।  
+क्रोशतां यत-मानानामसंसक्तौ परंतपौ ।  
 दर्शयित्वाऽऽत्मनो वीर्यं प्रयातौ सर्वराजसु ॥ २२ ॥
 </details>
 
@@ -661,7 +661,7 @@ And some lords of earth there, O king, amongst themselves, having seen that high
 
 इत्येवं क्षत्रियास्तत्र ब्रुवन्त्यन्ये च भारत ॥ २७ ॥  
 सिन्धुराजस्य यत् कृत्यं गतस्य यमसादनम्।  
-तत् करोतु वृथादृष्टिर्धार्तराष्ट्रोऽनुपायवित् ॥ २८ ॥
+तत् करोतु वृथादृष्टिर् धार्तराष्ट्रो ऽनुपाय-वित् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -822,7 +822,7 @@ The shafts shot before by the son of Kunti began to fall behind him, so swiftly 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो नृपतयः क्रुद्धाः परिवव्रुर्धनंजयम्।  
+ततो नृपतयः क्रुद्धाः परिवव्रुर्धनं-जयम्।  
 क्षत्रिया बहवश्चान्ये जयद्रथवधैषिणम् ॥ ३४ ॥
 </details>
 

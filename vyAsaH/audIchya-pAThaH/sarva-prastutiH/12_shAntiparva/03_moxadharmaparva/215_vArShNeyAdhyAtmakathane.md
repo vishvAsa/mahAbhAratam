@@ -23,7 +23,7 @@ title_full = "215 आसक्ति छोड़कर सनातन ब्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुरन्तेष्विन्द्रियार्थेषु सक्ताः सीदन्ति जन्तवः।  
+दुरन्तेष्व् इन्द्रियार्थेषु सक्ताः सीदन्ति जन्तवः।  
 ये त्वसक्ता महात्मानस्ते यान्ति परमां गतिम् ॥ १ ॥
 </details>
 
@@ -48,7 +48,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जन्ममृत्युजरादुःखैर्व्याधिभिर्मानसक्लमैः ।  
+जन्म-मृत्यु–जरादुःखैर् व्याधिभिर् मानसक्लमैः ।  
 दृष्ट्‌वैव संततं लोकं घटेन्मोक्षाय बुद्धिमान् ॥ २ ॥
 </details>
 
@@ -69,7 +69,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाङ्‌मनोभ्यां शरीरेण शुचिः स्यादनहंकृतः।  
-प्रशान्तो ज्ञानवान् भिक्षुर्निरपेक्षश्चरेत् सुखम् ॥ ३ ॥
+प्रशान्तो ज्ञानवान् भिक्षुर् निरपेक्षश्चरेत् सुखम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -229,8 +229,8 @@ That man who regards the practice of the virtues enumerated above as the highest
 
 विवक्षता च सद्वाक्यं धर्मं सूक्ष्ममवेक्षता।  
 सत्यां वाचमहिंस्रां च वदेदनपवादिनीम् ॥ १० ॥  
-कल्कापेतामपरुषामनृशंसामपैशुनाम् ।  
-ईदृगल्पं च वक्तव्यमविक्षिप्तेन चेतसा ॥ ११ ॥
+कल्कापेताम् अपरुषाम् अनृशंसाम् अपैशुनाम् ।  
+ईदृगल्पं च वक्तव्यम् अविक्षिप्तेन चेतसा ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -385,7 +385,7 @@ One should, therefore, practise self-restraint in body, speech, and mind. Ignora
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धृतिमानात्मवान् बुद्धिं निगृह्णीयादसंशयम् ।  
-मनो बुद्ध्या निगृह्णीयाद् विषयान्मनसाऽऽत्मनः ॥ १८ ॥
+मनो बुद्ध्या निगृह्णीयाद् विषयान् मनसाऽऽत्मनः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -444,7 +444,7 @@ One should, therefore, practise self-restraint in body, speech, and mind. Ignora
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथवा न प्रवर्तेत योगतन्त्रैरुपक्रमेत्।  
+अथवा न प्रवर्तेत योग-तन्त्रैर् उपक्रमेत्।  
 येन तन्त्रयतस्तन्त्रं वृत्तिः स्यात् तत् तदाचरेत् ॥ २१ ॥
 </details>
 
@@ -471,7 +471,7 @@ Upon the mind being thus brought under control and the senses being all subdued,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कणकुल्माषपिण्याकशाकयावकसक्तवः ।  
+कण-कुल्माष-पिण्याक-शाकयावक-सक्तवः ।  
 तथा मूलफलं भैक्ष्यं पर्यायेणोपयोजयेत् ॥ २२ ॥
 </details>
 
@@ -503,7 +503,7 @@ Reflecting upon the characteristics of time and place, one should according to o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आहारनियमं चैव देशे काले च सात्त्विकम्।  
-तत् परीक्ष्यानुवर्तेत तत्प्रवृत्त्यनुपूर्वकम् ॥ २३ ॥
+तत् परीक्ष्यानुवर्तेत तत्-प्रवृत्त्य्-अनुपूर्वकम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -554,8 +554,8 @@ The Knowledge, again, that follows the Understanding, is assailed by Ignorance. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञानाधिष्ठानमज्ञानं त्रील्ँलोकानधितिष्ठति ।  
-विज्ञानानुगतं ज्ञानमज्ञानेनापकृष्यते ॥ २५ ॥
+ज्ञानाधिष्ठानम् अज्ञानं त्रील्ँलोकान् अधितिष्ठति ।  
+विज्ञानानुगतं ज्ञानम् अज्ञानेनापकृष्यते ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -600,7 +600,7 @@ The Knowledge, again, that follows the Understanding, is assailed by Ignorance. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो वीतजरामृत्युर्ज्ञात्वा ब्रह्म सनातनम्।  
+ततो वीत-जरामृत्युर् ज्ञात्वा ब्रह्म सनातनम्।  
 अमृतं तदवाप्नोति यत् तदक्षरमव्ययम् ॥ २७ ॥
 </details>
 

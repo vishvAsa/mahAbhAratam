@@ -146,7 +146,7 @@ Having said this, O Gandhari's son.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽपश्यं जामदग्न्यं रथमध्ये व्यवस्थितम्।  
-सर्वायुधवरे श्रीमत्यद्भुतोपमदर्शने ॥ ६ ॥
+सर्वायुधवरे श्रीमत्यद्भुतोपम-दर्शने ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -241,7 +241,7 @@ Akritavrana, the dear friend of Bhargava, well-versed in the Vedas, did the duti
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आह्वयानः स मां युद्धे मनो हर्षयतीव मे।  
-पुनः पुनरभिक्रोशन्नभियाहीति भार्गवः ॥ १० ॥
+पुनः पुनर् अभिक्रोशन्न् अभियाहीति भार्गवः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -265,7 +265,7 @@ And he, of Bhrigu's race, repeatedly summoning me to battle, saying,--Come, come
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमादित्यमिवोद्यन्तमनाधृष्यं महाबलम् ।  
+तमादित्यमिवोद्यन्तमना-धृष्यं महाबलम् ।  
 क्षत्रियान्तकरं राममेकमेकः समासदम् ॥ ११ ॥
 </details>
 
@@ -498,7 +498,7 @@ And it lasted for many days. each of us, O king, having been desirous of vanquis
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चत्वारस्तेन मे वाहाः सूतश्चैव विशाम्पते।  
-प्रतिरुद्धास्तथैवाहं समरे दंशितः स्थितः ॥ २१ ॥
+प्रतिरुद्धास् तथैवाहं समरे दंशितः स्थितः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -735,7 +735,7 @@ Piercing through Rama's body and borne along by the wind, those arrows coursing 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षतजोक्षितसर्वाङ्गः क्षरन् स रुधिरं रणे।  
+क्षत-जोक्षित-सर्वाङ्गः क्षरन् स रुधिरं रणे।  
 बभौ रामस्तदा राजन् मेरुर्धातुमिवोत्सृजन् ॥ ३० ॥
 </details>
 
@@ -760,7 +760,7 @@ Covered all over with blood and with blood issuing out of his body.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हेमन्तान्तेऽशोक इव रक्तस्तबकमण्डितः ।  
+हेमन्तान्तेऽशोक इव रक्त-स्तबक-मण्डितः ।  
 बभौ रामस्तथा राजन् प्रफुल्ल इव किंशुकः ॥ ३१ ॥
 </details>
 
@@ -880,7 +880,7 @@ And afflicted with those hundred blazing shafts resembling either fire, or the s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहं कृपयाऽऽविष्टो विष्टभ्यात्मानमात्मना ।  
+ततोऽहं कृपयाऽऽविष्टो विष्टभ्यात्मानम् आत्मना ।  
 धिग्धिगित्यब्रुवं युद्धं क्षत्रधर्मं च भारत ॥ ३६ ॥
 </details>
 
@@ -913,7 +913,7 @@ Filled, O Bharata, with pity (at the sight), I stopped of my own accord and said
 
 असकृच्चाब्रुवं राजन् शोकवेगपरिप्लुतः ।  
 अहो बत कृतं पापं मेयदं क्षत्रधर्मणा ॥ ३७ ॥  
-गरुर्द्विजातिर्धर्मात्मा यदेवं पीडितः शरैः।
+गरुर् द्विजातिर्धर्मात्मा यदेवं पीडितः शरैः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

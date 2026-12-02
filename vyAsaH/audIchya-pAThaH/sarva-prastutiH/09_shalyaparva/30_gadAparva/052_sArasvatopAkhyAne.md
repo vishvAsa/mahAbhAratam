@@ -149,7 +149,7 @@ Beholding her, the celebrated ascetic Kuni-Garga became filled with joy. He aban
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुभ्रूः सा ह्यथ कल्याणी पुण्डरीकनिभेक्षणा ॥ ५ ॥  
-महता तपसोग्रेण कृत्वाऽऽश्रममनिन्दिता ।  
+महता तपसोग्रेण कृत्वाऽऽश्रमम् अनिन्दिता ।  
 उपवासैः पूजयन्ती पितॄन् देवांश्च सा पुरा ॥ ६ ॥
 </details>
 
@@ -218,7 +218,7 @@ Continuing to emaciate her body with austere penances, she devoted herself to th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सा तपसोग्रेण पीडयित्वाऽऽत्मनस्तनुम् ॥ ८ ॥  
+ततः सा तपसोग्रेण पीडयित्वाऽऽत्मनस्-तनुम् ॥ ८ ॥  
 पितृदेवार्चनरता बभूव विजने वने।
 </details>
 
@@ -303,7 +303,7 @@ Although engaged in such toil, O monarch, and although she emaciated herself by 
 
 मोक्तुकामां तु तां दृष्ट्वा शरीरं नारदोऽब्रवीत् ॥ ११ ॥  
 असंस्कृतायाः कन्यायाः कुतो लोकास्तवानघे।  
-एवं तु श्रुतमस्माभिर्देवलोके महाव्रते ॥ १२ ॥  
+एवं तु श्रुतमस्माभिर् देवलोके महाव्रते ॥ १२ ॥  
 तपः परमकं प्राप्तं न तु लोकास्त्वया जिताः।
 </details>
 
@@ -646,7 +646,7 @@ Even this is the account of her brahmacarya and her auspicious departure for hea
 तत्रस्थश्चापि शुश्राव हतं शल्यं हलायुधः ॥ २६ ॥  
 तत्रापि दत्त्वा दानानि द्विजातिभ्यः परंतपः।  
 शुश्राव शल्यं संग्रामे निहतं पाण्डवैस्तदा ॥ २७ ॥  
-समन्तपञ्चकद्वारात् ततो निष्क्रम्य माधवः।  
+समन्त-पञ्चक-द्वारात् ततो निष्क्रम्य माधवः।  
 पप्रच्छर्षिगणान् रामः कुरुक्षेत्रस्य यत् फलम् ॥ २८ ॥
 </details>
 
@@ -685,7 +685,7 @@ While there Baladeva heard of the slaughter of Shalya. Having made presents unto
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते पृष्टा यदुसिंहेन कुरुक्षेत्रफलं विभो।  
-समाचख्युर्महात्मानस्तस्मै सर्वं यथातथम् ॥ २९ ॥
+समाचख्युर् महात्मानस् तस्मै सर्वं यथातथम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

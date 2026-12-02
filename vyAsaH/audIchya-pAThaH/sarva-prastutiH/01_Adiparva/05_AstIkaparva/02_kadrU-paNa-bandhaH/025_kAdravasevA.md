@@ -160,7 +160,7 @@ And that ranger of the skies born of Vinata began to ascend towards the Sun.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स सूर्यमभितो याति वैनतेयो विहंगमः।  
-सूर्यरश्मिप्रतप्ताश्च मूर्च्छिताः पन्नगाभवन् ॥ ६ ॥
+सूर्य-रश्मि-प्रतप्ताश् च मूर्च्छिताः पन्नगाभवन् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -250,7 +250,7 @@ O thou of a thousand eyes, consort of Sachi!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वमेव परमं त्राणमस्माकममरोत्तम ।  
+त्वमेव परमं त्राणम् अस्माकम् अमरोत्तम ।  
 ईशो ह्यसि पयः स्रष्टुं त्वमनल्पं पुरन्दर ॥ ९ ॥
 </details>
 
@@ -275,8 +275,8 @@ By thy showers, be thou the protector of the snakes scorched by the Sun. O thou 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वमेव मेघस्त्वं वायुस्त्वमग्निर्विद्युतोऽम्बरे ।  
-त्वमभ्रगणविक्षेप्ता त्वामेवाहुर्महाघनम् ॥ १० ॥
+त्वमेव मेघस्त्वं वायुस्त्वमग्निर् विद्युतो ऽम्बरे ।  
+त्वम् अभ्र-गण-विक्षेप्ता त्वामेवाहुर्महाघनम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -414,7 +414,7 @@ Thou art kala, thou kashtha, and thou Truti.
 
 त्वमुत्तमा सगिरिवना वसुन्धरा  
 सभास्करं वितिमिरमम्बरं तथा ।  
-महोदधिः सतिमितिमिंगिलस्तथा  
+महोदधिः सतिमितिमिंगिलस् तथा  
 महोर्मिमान् बहुमकरो झषाकुलः ॥ १५ ॥
 </details>
 
@@ -476,8 +476,8 @@ Thou art the year, the seasons, the months, the nights, and the days. Thou art t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वं विप्रैः सततमिहेज्यसे फलार्थं  
-वेदाङ्गेष्वतुलबलौघ गीयसे च ।  
-त्वद्धेतोर्यजनपरायणा द्विजेन्द्रा  
+वेदाङ्गेष्व-तुल-बलौघ गीयसे च ।  
+त्वद्धेतोर्यजन-परायणा द्विजेन्द्रा  
 वेदाङ्गान्यभिगमयन्ति सर्वयत्नैः ॥ १७ ॥
 </details>
 

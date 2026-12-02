@@ -23,8 +23,8 @@ title_full = "036 ब्राह्मणकी प्रशंसाके व
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
-शक्रशम्बरसंवादं तन्निबोध युधिष्ठिर ॥ १ ॥
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
+शक्र-शम्बर-संवादं तन्निबोध युधिष्ठिर ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -161,7 +161,7 @@ Nor do I ever offend against the Brahmanas in any way. I always worship those Br
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते विश्रब्धाः प्रभाषन्ते सम्पृच्छन्ते च मां सदा।  
-प्रमत्तेष्वप्रमत्तोऽस्मि सदा सुप्तेषु जागृमि ॥ ६ ॥
+प्रमत्तेष्वप्रमत्तो ऽस्मि सदा सुप्तेषु जागृमि ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -185,7 +185,7 @@ I always worship their feet. Approaching me with confidence, they always address
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते मां शास्त्रपथे युक्तं ब्रह्मण्यमनसूयकम्।  
+ते मां शास्त्रपथे युक्तं ब्रह्मण्यम् अनसूयकम्।  
 समासिञ्चन्ति शास्तारः क्षौद्रं मध्विव मक्षिकाः ॥ ७ ॥
 </details>
 
@@ -216,7 +216,7 @@ If they happen to sleep, I always remain wakeful. Like bees drenching the cells 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यच्च भाषन्ति संतुष्टास्तच्च गृह्णामि मेधया।  
-समाधिमात्मनो नित्यमनुलोममचिन्तयम् ॥ ८ ॥
+समाधिमात्मनो नित्यम् अनुलोमम् अचिन्तयम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -279,7 +279,7 @@ Beholding the puissance of high-souled Brahmanas, my sire asked Chandramas the q
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत् पृथिव्याममृतमेतच्चक्षुरनुत्तमम् ।  
+एतत् पृथिव्याममृतमेतच्चक्षुर्-अनुत्तमम् ।  
 यद् ब्राह्मणमुखात् शास्त्रमिह श्रुत्वा प्रवर्तते ॥ १० ॥
 </details>
 
@@ -391,7 +391,7 @@ _चन्द्रमाने कहा—_ दानवराज! सम्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रणवं चाप्यधीयीत ब्राह्मीर्दुर्वसतीर्वसन् ।  
+प्रणवं चाप्यधीयीत ब्राह्मीर् दुर्वस-तीर्वसन् ।  
 निर्मन्युरपि निर्वाणो यदि स्यात् समदर्शनः ॥ १४ ॥
 </details>
 
@@ -570,7 +570,7 @@ My father, in consequence of this, began to worship and reverence the Brahmanas.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुत्वैतद् वचनं शक्रो दानवेन्द्रमुखाच्च्युतम्।  
+श्रुत्वैतद् वचनं शक्रो दान-वेन्द्र-मुखाच् च्युतम्।  
 द्विजान् सम्पूजयामास महेन्द्रत्वमवाप च ॥ १९ ॥
 </details>
 

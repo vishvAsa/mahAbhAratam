@@ -91,10 +91,10 @@ The monarch thereupon again fell down on the earth. His ministers and followers 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षितौ निपतितं काले शक्रध्वजमिवोच्छ्रितम्।  
+क्षितौ निपतितं काले शक्रध्वजम् इवोच्छ्रितम्।  
 तं हि दृष्ट्‌वा महेष्वासं निरस्तं पतितं भुवि ॥ ३ ॥  
 बभूव सोऽस्य सचिवः सम्प्रदीप्त इवाग्निना।  
-त्वरया चोपसंगम्य स्नेहादागतसम्भ्रमः ॥ ४ ॥
+त्वरया चोपसंगम्य स्नेहाद् आगत-सम्भ्रमः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -182,7 +182,7 @@ Old in wisdom as in age, old in achievements as in policy, the minister, after h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षुत्पिपासापरिश्रान्तं तर्कयामास वै नृपम्।  
+क्षुत्-पिपासा-परिश्रान्तं तर्कयामास वै नृपम्।  
 पतितं पातनं संख्ये शात्रवाणां महीतले ॥ ८ ॥
 </details>
 
@@ -207,7 +207,7 @@ The old man then sprinkled over the crownless head of the monarch water that was
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वारिणा च सुशीतेन शिरस्तस्याभ्यषेचयत्।  
+वारिणा च सुशीतेन शिरस् तस्याभ्यषेचयत्।  
 अस्फुटन्मुकुटं राज्ञः पुण्डरीकसुगन्धिना ॥ ९ ॥
 </details>
 
@@ -324,7 +324,7 @@ Having purified himself duly, the king sat upon that chief of mountains, and beg
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जगाम मनसा चैव वसिष्ठमृषिसत्तमम्।  
-पुरोहितममित्रघ्नस्तदा संवरणो नृपः ॥ १३ ॥
+पुरोहितम् अमित्रघ्नस्तदा संवरणो नृपः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -499,9 +499,9 @@ The Brahmana sage Vasishtha came there on the twelfth day: that great Rishi of s
 स्वयम्भुवे दीप्तसहस्रचक्षुषे  
 सुरोत्तमायामिततेजसे नमः ॥  
 नमः सवित्रे जगदेकचक्षुषे  
-जगत्प्रसूतिस्थितिनाशहेतवे ।  
+जगत्प्रसूति-स्थिति-नाश-हेतवे ।  
 त्रयीमयाय त्रिगुणात्मधारिणे  
-विरिञ्चिनारायणशङ्करात्मने ॥)
+विरिञ्चिनारायण-शङ्करात्मने ॥)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -655,7 +655,7 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स हि राजा बृहत्कीर्तिर्धर्मार्थविदुदारधीः।  
+स हि राजा बृहत्-कीर्तिर् धर्मार्थ-विदुदारधीः।  
 युक्तः संवरणो भर्ता दुहितुस्ते विहंगम ॥ २३ ॥
 </details>
 
@@ -942,7 +942,7 @@ And that mighty bowman, that foremost one in Kuru's race having his curiosity gr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वसिष्ठेनाभ्यनुज्ञातस्तस्मिन्नेव धराधरे ।  
+वसिष्ठेनाभ्यनुज्ञातस् तस्मिन्नेव धराधरे ।  
 सोऽकामयत राजर्षिर्विहर्तुं सह भार्यया ॥ ३४ ॥
 </details>
 
@@ -1068,7 +1068,7 @@ Afflicted at the loss of his sons, he did not, as though powerless, though reall
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तस्यामनावृष्ट्यां प्रवृत्तायामरिंदम ।  
+ततस् तस्याम् अनावृष्ट्यां प्रवृत्तायामरिंदम ।  
 प्रजाः क्षयमुपाजग्मुः सर्वाः सस्थाणुजङ्गमाः ॥ ३९ ॥
 </details>
 
@@ -1133,9 +1133,9 @@ Afflicted at the loss of his sons, he did not, as though powerless, though reall
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तस्मिन् पुरे राष्ट्रे त्यक्तदारपरिग्रहाः।  
+ततस्तस्मिन् पुरे राष्ट्रे त्यक्त-दार-परिग्रहाः।  
 परस्परममर्यादाः क्षुधार्ता जघ्निरे जनाः ॥ ४२ ॥  
-तत् क्षुधार्तैर्निरासहारैः शवभूतैस्तथा नरैः।  
+तत् क्षुधार्तैर् निरास-हारैः शवभूतैस्तथा नरैः।  
 अभवत् प्रेतराजस्य पुरं प्रेतैरिवावृतम् ॥ ४३ ॥
 </details>
 
@@ -1205,7 +1205,7 @@ And, O prince of Kuru's race, it was by obtaining Vasishtha, that best of Rishis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं च पार्थिवशार्दूलमानयामास तत् पुरम्।  
+तं च पार्थिव-शार्दूलमानयाम् आस तत् पुरम्।  
 तपत्या सहितं राजन् व्युषितं शाश्वतीः समाः।  
 ततः प्रवृष्टस्तत्रासीद् यथापूर्वं सुरारिहा ॥ ४५ ॥
 </details>

@@ -93,7 +93,7 @@ Alas, who would have thought that the son of Vichitraviryya would thus be burnt 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यं पुरा पर्यवीजन्त तालवृन्तैर्वरस्त्रियः।  
+यं पुरा पर्यवीजन्त ताल-वृन्तैर् वरस् त्रियः।  
 तं गृध्राः पर्यवीजन्त दावाग्निपरिकालितम् ॥ ४ ॥
 </details>
 

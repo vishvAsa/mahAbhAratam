@@ -82,7 +82,7 @@ _वसुदेवजीने पूछा—_ वृष्णिनन्द�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा तदभवद् युद्धं पाण्डवानां महात्मनाम्।  
-भीष्मकर्णकृपद्रोणशल्यादिभिरनुत्तमम् ॥ ३ ॥
+भीष्म-कर्ण-कृप–द्रोण-शल्यादिभिर् अनुत्तमम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -233,7 +233,7 @@ I shall however, mention only the foremost of them. Do thou listen, therefore, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मः सेनापतिरभूदेकादशचमूपतिः ।  
+भीष्मः सेनापतिरभूद् एकादश-चमू-पतिः ।  
 कौरव्यः कौरवेन्द्राणां देवानामिव वासवः ॥ ८ ॥
 </details>
 
@@ -395,7 +395,7 @@ Then Drona, that foremost of all persons conversant with arms, that greatest of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अक्षौहिणीभिः शिष्टाभिर्नवभिर्द्विजसत्तमः ।  
+अक्षौहिणीभिः शिष्टाभिर्नवभिर् द्विजसत्तमः ।  
 संवृतः समरश्लाघी गुप्तः कृपवृषादिभिः ॥ १४ ॥
 </details>
 
@@ -415,7 +415,7 @@ Then Drona, that foremost of all persons conversant with arms, that greatest of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नस्त्वभून्नेता पाण्डवानां महास्त्रवित् ।  
+धृष्टद्युम्नस्त्व-भून्नेता पाण्डवानां महास्त्रवित् ।  
 गुप्तो भीमेन मेधावी मित्रेण वरुणो यथा ॥ १५ ॥
 </details>
 
@@ -442,7 +442,7 @@ Dhrishtadyumna conversant with many mighty weapons, and possessed of great intel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स च सेनापरिवृतो द्रोणप्रेप्सुर्महामनाः।  
+स च सेनापरिवृतो द्रोण-प्रेप्सुर् महामनाः।  
 पितुर्निकारान् संस्मृत्य रणे कर्माकरोन्महत् ॥ १६ ॥
 </details>
 
@@ -593,7 +593,7 @@ The Suta's son Karna, though a fierce warrior, encountering Partha, came to his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हते कर्णे तु कौरव्या निरुत्साहा हतौजसः।  
-अक्षौहिणीभिस्तिसृभिर्मद्रेशं पर्यवारयन् ॥ २२ ॥
+अक्षौहिणीभिस्तिसृभिर् मद्रेशं पर्यवारयन् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -633,7 +633,7 @@ The Suta's son Karna, though a fierce warrior, encountering Partha, came to his 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवधीन्मद्रराजानं कुरुराजो युधिष्ठिरः ।  
-तस्मिंस्तदार्धदिवसे कृत्वा कर्म सुदुष्करम् ॥ २४ ॥
+तस्मिंस्तद्-आर्ध-दिवसे कृत्वा कर्म सुदुष्करम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -691,7 +691,7 @@ After the fall of Salya, the high-souled Sahadeva of immeasurable prowess slew S
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निहते शकुनौ राजा धार्तराष्ट्रः सुदुर्मनाः।  
-अपाक्रामद् गदापाणिर्हतभूयिष्ठसैनिकः ॥ २६ ॥
+अपाक्रामद् गदा पाणिर्हत-भूयिष्ठसैनिकः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -772,7 +772,7 @@ Then Bhimasena of great prowess, filled with wrath, pursued him and discovered h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विगाह्य सलिलं त्वाशु वाग्बाणैर्भृशविक्षतः।  
+विगाह्य सलिलं त्वाशु वाग्बाणैर् भृश-विक्षतः।  
 उत्थाय स गदापाणिर्युद्धाय समुपस्थितः ॥ २९ ॥
 </details>
 
@@ -864,8 +864,8 @@ With Kripa and the Bhoja prince Kritavarman, the son of Drona represents the uns
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सहैव कृपभोजाभ्यां द्रौणिर्युद्धादमुच्यत ।  
-युयुत्सुश्चापि कौरव्यो मुक्तःपाण्डवसंश्रयात् ॥ ३३ ॥
+सहैव कृपभोजाभ्यां द्रौणिर् युद्धादमुच्यत ।  
+युयुत्सुश्चापि कौरव्यो मुक्तः-पाण्डव-संश्रयात् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

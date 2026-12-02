@@ -104,7 +104,7 @@ The bodies of all (earthly) things, (after dissolution), first enter into water,
 स्पर्शं तनुर्वेद रसं च जिह्वा  
 घ्राणं च गन्धान् श्रवणौ च शब्दान्।  
 रूपाणि चक्षुर्न च तत्परं यद्  
-गृह्णन्त्यनध्यात्मविदो मनुष्याः ॥ ४ ॥
+गृह्णन्त्य् अनध्यात्म-विदो मनुष्याः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -227,7 +227,7 @@ That which pervades everything, which does everything (assuming the forms of liv
 यथा हि कश्चित् सुकृतैर्मनुष्यः  
 शुभाशुभं प्राप्नुतेऽथाविरोधात् ।  
 एवं शरीरेषु शुभाशुभेषु  
-स्वकर्मजैर्ज्ञानमिदं निबद्धम् ॥ ८ ॥
+स्व-कर्मजैर्ज्ञानम् इदं निबद्धम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -255,7 +255,7 @@ It is seen that a person, in consequence of the acts performed by him, obtains r
 
 यथा प्रदीप्तः पुरतः प्रदीपः  
 प्रकाशमन्यस्य करोति दीप्यन् ।  
-तथेह पञ्चेन्द्रियदीपवृक्षा  
+तथेह पञ्चेन्द्रिय-दीप-वृक्षा  
 ज्ञानप्रदीप्ताः परवन्त एव ॥ ९ ॥
 </details>
 
@@ -332,7 +332,7 @@ As a lighted lamp, while burning, discovers other objects before it, even so the
 
 यथा च कश्चित् परशुं गृहीत्वा  
 धूमं न पश्येज्ज्वलनं च काष्ठे।  
-तद्वच्छरीरोदरपाणिपादं  
+तद्वच् छरीरोदर-पाणिपादं  
 छित्त्वा न पश्यन्ति ततो यदन्यत् ॥ १२ ॥
 </details>
 
@@ -419,7 +419,7 @@ As the various ministers of a king, uniting together, give him counsel, even so 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उत्पत्तिवृद्धिव्ययसंनिपातै-  
+उत्पत्ति-वृद्धि-व्यय-संनिपातै-  
 र्न युज्यतेऽसौ परमः शरीरी।  
 अनेन लिङ्गेन तु लिङ्गमन्यद्  
 गच्छत्यदृष्टः फलसंनियोगात् ॥ १५ ॥

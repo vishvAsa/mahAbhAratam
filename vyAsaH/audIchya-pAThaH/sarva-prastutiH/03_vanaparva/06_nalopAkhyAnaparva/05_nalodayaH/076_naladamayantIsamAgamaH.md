@@ -127,7 +127,7 @@ Of what offence was I guilty in the eyes of that monarch since my early youth th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्ता तु वैदर्भ्या सा देवी भीममब्रवीत्।  
-दुहितुस्तमभिप्रायमन्वजानात् स पार्थिवः ॥ ५ ॥
+दुहितुस् तमभिप्रायमन्वजानात् स पार्थिवः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -393,7 +393,7 @@ Both were due to Kali.
 यत् त्वया धर्मकृच्छ्रे तु शापेनाभिहतः पुरा।  
 वनस्थया दुःखितया शोचन्त्या मां दिवानिशम् ॥ १८ ॥  
 स मच्छरीरे त्वच्छापाद् दह्यमानोऽवसत् कलिः।  
-त्वच्छापदग्धः सततं सोऽग्नावग्निरिवाहितः ॥ १९ ॥
+त्वच्छापदग्धः सततं सोऽग्नावग्निर् इवाहितः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -459,7 +459,7 @@ And, O foremost of virtuous women, lamenting for me day and night, and overcome 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कथं नु नारी भर्तारमनुरक्तमनुव्रतम्।  
+कथं नु नारी भर्तारम् अनुरक्तम् अनुव्रतम्।  
 उत्सृज्य वरयेदन्यं यथा त्वं भीरु कर्हिचित् ॥ २२ ॥
 </details>
 
@@ -506,7 +506,7 @@ But, O timid one, can any other woman, forsaking her loving and devoted husband,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वैरवृत्ता यथाकाममनुरूपमिवात्मनः ।  
+स्वैरवृत्ता यथा-कामम् अनुरूपम् इवात्मनः ।  
 श्रुत्वैव चैवं त्वरितो भाङ्गासुरिरुपस्थितः ॥ २४ ॥
 </details>
 
@@ -607,7 +607,7 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्त्वां ब्राह्मणो विद्वान् पर्णादो नाम पार्थिव।  
-अभ्यगच्छत् कोसलायामृतुपर्णनिवेशने ॥ २८ ॥
+अभ्यगच्छत् कोसलायामृतुपर्ण-निवेशने ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -757,7 +757,7 @@ O monarch, touching thy feet I can swear truly that I have not, even in thought,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चन्द्रमाः सर्वभूतानामन्तश्चरति साक्षिवत् ।  
+चन्द्रमाः सर्व-भूतानाम् अन्तश्चरति साक्षिवत् ।  
 स मुञ्चतु मम प्राणान् यदि पापं चराम्यहम् ॥ ३४ ॥
 </details>
 
@@ -814,7 +814,7 @@ Let the three gods that sustain the triple worlds in their entirety, declare tru
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तस्तथा वायुरन्तरिक्षादभाषत ।  
+एवमुक्तस्तथा वायुरन्तरिक्षाद् अभाषत ।  
 नैषा कृतवती पापं नल सत्यं ब्रवीमि ते ॥ ३६ ॥
 </details>
 
@@ -941,7 +941,7 @@ It is for thy sky that she hath devised this unrivalled scheme, for, except thee
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदद्भुतमयं दृष्ट्वा नलो राजाथ भारत।  
-दमयन्त्यां विशङ्कां तामुपाकर्षदरिंदमः ॥ ४१ ॥
+दमयन्त्यां विशङ्कां ताम् उपाकर्षद् अरिंदमः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -986,7 +986,7 @@ And after the Wind-god had said this, a floral shower fell there and the celesti
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वरूपिणं तु भर्तारं दृष्ट्वा भीमसुता तदा।  
-प्राक्रोशदुच्चैरालिङ्ग्य पुण्यश्लोकमनिन्दिता ॥ ४३ ॥
+प्राक्रोशदुच्चैराल् इङ्ग्य पुण्यश्लोकमनिन्दिता ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1111,7 +1111,7 @@ And burying her face in his bosom, the beauteous Damayanti of large eyes began t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽब्रवीन्महाराजः कृतशौचमहं नलम् ।  
+ततोऽब्रवीन् महाराजः कृतशौचमहं नलम् ।  
 दमयन्त्या सहोपेतं कल्ये द्रष्टा सुखोषितम् ॥ ४८ ॥
 </details>
 
@@ -1206,7 +1206,7 @@ And with hearts filled with joy, the princess of Vidarbha and Nala began to pass
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दमयन्त्यपि भर्तारमासाद्याप्यायिता भृशम् ।  
+दमयन्त्यपि भर्तारम् आसाद्याप्यायिता भृशम् ।  
 अर्धसंजातसस्येव तोयं प्राप्य वसुंधरा ॥ ५२ ॥
 </details>
 

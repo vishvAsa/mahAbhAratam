@@ -157,7 +157,7 @@ I desire to hear all this in detail, O thou of great intelligence. I am never sa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भावित्वाच्चैव भावस्य घृताच्या वपुषा हृतः।  
-यत्नान्नियच्छतस्तस्य मुनेरग्निचिकीर्षया ॥ ७ ॥  
+यत्नान्नियच्छतस् तस्य मुनेरग्निचिकीर्षया ॥ ७ ॥  
 अरण्यामेव सहसा तस्य शुक्रमवापतत्।
 </details>
 
@@ -434,7 +434,7 @@ There Mahadeva, called also by the name of Rudra, sat, decked with an excellent 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिव्यानि सर्वपुष्पाणि प्रववर्ष च मारुतः ॥ १७ ॥  
-जङ्गमाजङ्गमं चैव प्रहृष्टमभवज्जगत् ।
+जङ्गमाजङ्गमं चैव प्रहृष्टमभवज् जगत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -490,7 +490,7 @@ In those delightful and celestial woods populous with deities and heavenly Rishi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य देवेश्वरः शक्रो दिव्यमद्भुतदर्शनम् ॥ १९ ॥  
+तस्य देवेश्वरः शक्रो दिव्यम् अद्भुत-दर्शनम् ॥ १९ ॥  
 ददौ कमण्डलुं प्रीत्या देववासांसि वा विभो।
 </details>
 
@@ -517,7 +517,7 @@ In those delightful and celestial woods populous with deities and heavenly Rishi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हंसाश्च शतपत्राश्च सारसाश्च सहस्रशः ॥ २० ॥  
-प्रदक्षिणमवर्तन्त शुकाश्चाषाश्च भारत ।
+प्रदक्षिणम् अवर्तन्त शुकाश्चाषाश्च भारत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -693,7 +693,7 @@ Gratified with such penances and such devotion, O Bharata, of the Rishi, the gre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न त्वस्य रमते बुद्धिराश्रमेषु नराधिप।  
-त्रिषु गार्हस्थ्यमूलेषु मोक्षधर्मानुदर्शिनः ॥ २७ ॥
+त्रिषु गार्हस्थ्यमूलेषु मोक्ष-धर्मानुदर्शिनः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

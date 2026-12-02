@@ -251,8 +251,8 @@ Ganga also, unable to hold it, cast it on the beautiful breast of Himavat that i
 
 स तत्र ववृधे लोकानावृत्य ज्वलनात्मजः।  
 ददृशुर्ज्वलनाकारं तं गर्भमथ कृत्तिकाः ॥ १० ॥  
-शरस्तम्बे महात्मानमनलात्मजमीश्वरम् ।  
-ममायमिति ताः सर्वाः पुत्रार्थिन्योऽभिचुक्रुशुः ॥ ११ ॥
+शरस्तम्बे महात्मानमनलात्मजम् ईश्वरम् ।  
+ममायमिति ताः सर्वाः पुत्रार्थिन्यो ऽभिचुक्रुशुः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -380,7 +380,7 @@ With that growing child the whole Earth became beautiful, and it was for this re
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुमारः सुमहावीर्यः कार्तिकेय इति स्मृतः।  
-गाङ्गेयः पूर्वमभवन्महायोगबलान्वितः ॥ १६ ॥
+गाङ्गेयः पूर्वम् अभवन् महा-योग-बलान्वितः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -430,7 +430,7 @@ He became possessed of high ascetic powers. Endued with self-restraint and ascet
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तस्मिन् काञ्चने दिव्ये शरस्तम्बे श्रिया वृतः।  
-स्तूयमानः सदा शेते गन्धर्वैर्मुनिभिस्तथा ॥ १८ ॥
+स्तूयमानः सदा शेते गन्धर्वैर्मुनिभिस् तथा ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -461,7 +461,7 @@ Possessed of great beauty, the child lay on that excellent and golden clump of h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैतमन्वनृत्यन्त देवकन्याः सहस्रशः ।  
-दिव्यवादित्रनृत्यज्ञाः स्तुवन्त्यश्चारुदर्शनाः ॥ १९ ॥
+दिव्य-वादित्र-नृत्यज्ञाः स्तुवन्त्यश् चारु-दर्शनाः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -543,7 +543,7 @@ One day, the child, of great energy, saw that god of gods, the lord of Uma, seat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धनुर्वेदश्चतुष्पादः शस्त्रग्रामः ससंग्रहः ।  
+धनुर्-वेदश् चतुष्-पादः शस्त्रग्रामः ससंग्रहः ।  
 तत्रैनं समुपातिष्ठत् साक्षाद् वाणी च केवला ॥ २२ ॥
 </details>
 
@@ -608,10 +608,10 @@ Their faces were like those of tigers and lions and bears and cats and makaras. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याघ्रसिंहर्क्षवदना विडालमकराननाः ।  
+व्याघ्र-सिंहर्-क्षवदना विडालमकराननाः ।  
 वृषदंशमुखाश्चान्ये गजोष्ट्रवदनास्तथा ॥ २५ ॥  
 उलूकवदनाः केचिद् गृध्रगोमायुदर्शनाः ।  
-क्रौञ्चपारावतनिभैर्वदनै राङ्कवैरपि ॥ २६ ॥
+क्रौञ्च पारावतनिभैर्वदनै राङ्कवैरपि ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -650,7 +650,7 @@ And many amongst them had bodies like those of dogs and porcupines and iguanas a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वाविच्छल्यकगोधानामजैडकगवां तथा ।  
+श्वाविच्छल्यक-गोधानाम् अजैडक-गवां तथा ।  
 सदृशानि वपूंष्यन्ते तत्र तत्र व्यधारयन् ॥ २७ ॥
 </details>
 
@@ -676,7 +676,7 @@ And many amongst them had bodies like those of dogs and porcupines and iguanas a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केचिच्छैलाम्बुदप्रख्याश्चक्रोद्यतगदायुधाः ।  
+केचिच् छैलाम्बुद-प्रख्याश्चक्रोद्यत-गदा-युधाः ।  
 केचिदञ्जनपुञ्जाभाः केचिच्छ्‌वेताचलप्रभाः ॥ २८ ॥
 </details>
 
@@ -742,7 +742,7 @@ The seven Matris also were present there, O monarch, and the Sadhyas, the Viswed
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारदप्रमुखाश्चापि देवगन्धर्वसत्तमाः ॥ ३१ ॥  
+नारदप्रमुखाश्चापि देव-गन्धर्व-सत्तमाः ॥ ३१ ॥  
 देवर्षयश्च सिद्धाश्च बृहस्पतिपुरोगमाः ।  
 पितरो जगतः श्रेष्ठा देवानामपि देवताः ॥ ३२ ॥  
 तेऽपि तत्र समाजग्मुर्यामा धामाश्च सर्वशः।
@@ -810,8 +810,8 @@ Endued with great strength, the child possessed of great ascetic power, proceede
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमाव्रजन्तमालक्ष्य शिवस्यासीन्मनोगतम् ॥ ३४ ॥  
-युगपच्छैलपुत्र्याश्च गङ्गायाः पावकस्य च।  
+तमाव्रजन्तम् आलक्ष्य शिवस्यासीन्मनोगतम् ॥ ३४ ॥  
+युगपच् छैल-पुत्र्याश् च गङ्गायाः पावकस्य च।  
 कं नु पूर्वमयं बालो गौरवादभ्युपैष्यति ॥ ३५ ॥  
 अपि मामिति सर्वेषां तेषामासीन्मनोगतम्।
 </details>
@@ -878,7 +878,7 @@ Understanding that this was the expectation cherished by each of those four, he 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभवच्चतुर्मूर्तिः क्षणेन भगवान् प्रभुः ॥ ३७ ॥  
+ततो ऽभवच्-चतुर्-मूर्तिः क्षणेन भगवान् प्रभुः ॥ ३७ ॥  
 तस्य शाखो विशाखश्च नैगमेयश्च पृष्ठतः।
 </details>
 
@@ -975,7 +975,7 @@ The adorable Sakha, which is Kartikeya's Vayu form proceeded towards Agni. Naiga
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वे भासुरदेहास्ते चत्वारः समरूपिणः।  
-तान् समभ्ययुरव्यग्रास्तदद्भुतमिवाभवत् ॥ ४१ ॥
+तान् समभ्ययुर् अव्यग्रास् तद् अद्भुतम् इवाभवत् ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -995,7 +995,7 @@ The adorable Sakha, which is Kartikeya's Vayu form proceeded towards Agni. Naiga
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हाहाकारो महानासीद् देवदानवरक्षसाम् ।  
-तद् दृष्ट्वा महदाश्चर्यमद्भुतं लोमहर्षणम् ॥ ४२ ॥
+तद् दृष्ट्वा महद्-आश्चर्यमद्भुतं लोमहर्षणम् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1033,7 +1033,7 @@ The gods, the Danavas, and the Rakshasas, made a loud noise at sight of that exc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो रुद्रश्च देवी च पावकश्च पितामहम्।  
-गङ्गया सहिताः सर्वे प्रणिपेतुर्जगत्पतिम् ॥ ४३ ॥
+गङ्गया सहिताः सर्वे प्रणिपेतुर् जगत्-पतिम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1139,7 +1139,7 @@ At this, the adorable Grandsire of all the worlds, possessed of great intelligen
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऐश्वर्याणि च सर्वाणि देवगन्धर्वरक्षसाम्।  
+ऐश्वर्याणि च सर्वाणि देव-गन्धर्व-रक्षसाम्।  
 भूतयक्षविहङ्गानां पन्नगानां च सर्वशः ॥ ४७ ॥  
 पूर्वमेवादिदेशासौ निकायेषु महात्मनाम् ।  
 समर्थं च तमैश्वर्ये महामतिरमन्यत ॥ ४८ ॥
@@ -1250,7 +1250,7 @@ The spot they selected was the bank of the sacred and divine Sarasvati, that for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र तीरे सरस्वत्याः पुण्ये सर्वगुणान्विते।  
-निषेदुर्देवगन्धर्वाः सर्वे सम्पूर्णमानसाः ॥ ५३ ॥
+निषेदुर् देव-गन्धर्वाः सर्वे सम्पूर्णमानसाः ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

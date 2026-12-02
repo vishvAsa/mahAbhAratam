@@ -123,7 +123,7 @@ _संजय कहते हैं—_ राजन्! आपने अपन
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीमसेनः सुनिशितैर्बाणैर्भित्त्वा महाचमूम् ।  
+भीमसेनः सुनिशितैर् बाणैर् भित्त्वा महाचमूम् ।  
 आससाद ततो वीरः सर्वान् दुर्योधनानुजान् ॥ ६ ॥
 </details>
 
@@ -261,8 +261,8 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तेषां प्रवरान् योधान् हस्त्यश्वरथसादिनः।  
-जघान समरे शूरो धार्तराष्ट्रानचिन्तयन् ॥ १४ ॥
+स तेषां प्रवरान् योधान् हस्त्य्-अश्वरथ-सादिनः।  
+जघान समरे शूरो धार्तराष्ट्रान् अचिन्तयन् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -810,7 +810,7 @@ And as regards thy other sons, that descendant of Bharata smote them all in that
 समन्ततः पाण्डवं लोकवीरः ।  
 सैन्येन घोरेण सुसंहितेन  
 दृष्ट्‌वा बली पार्षतो भीमसेनम् ॥ ३७ ॥  
-अथोपगच्छच्छरविक्षताङ्गं  
+अथोपगच्छच् छरविक्षताङ्गं  
 पदातिनं क्रोधविषं वमन्तम् ।  
 आश्वासयन् पार्षतो भीमसेनं  
 गदाहस्तं कालमिवान्तकाले ॥ ३८ ॥
@@ -988,7 +988,7 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 क्रुद्धो भृशं तव पुत्रेषु राजन्  
 दैत्येषु यद्वत् समरे महेन्द्रः।  
 ततो व्यमुह्यन्त रणे नृवीराः  
-प्रमोहनास्त्राहतबुद्धिसत्त्वाः ॥ ४५ ॥
+प्रमोहनास्त्राहत-बुद्धि-सत्त्वाः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1120,7 +1120,7 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो द्रोणो महाराज त्वरितोऽभ्याययौ रणात्।  
-तत्रापश्यन्महेष्वासो भारद्वाजः प्रतापवान् ॥ ५१ ॥  
+तत्रापश्यन्-महेष्वासो भारद्वाजः प्रतापवान् ॥ ५१ ॥  
 धृष्टद्युम्नं च भीमं च विचरन्तौ महारणे।  
 मोहाविष्टांश्च ते पुत्रानपश्यत् स महारथः ॥ ५२ ॥
 </details>
@@ -1157,7 +1157,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रज्ञास्त्रमादाय मोहनास्त्रं व्यनाशयत्।  
-अथ प्रत्यागतप्राणास्तव पुत्रा महारथाः ॥ ५३ ॥
+अथ प्रत्यागत-प्राणास्तव पुत्रा महारथाः ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1186,7 +1186,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 ततो युधिष्ठिरः प्राह समाहूय स्वसैनिकान् ॥ ५४ ॥  
 गच्छन्तु पदवीं शक्त्या भीमपार्षतयोर्युधि।  
 सौभद्रप्रमुखा वीरा रथा द्वादश दंशिताः ॥ ५५ ॥  
-प्रवृत्तिमधिगच्छन्तु न हि शुद्ध्यति मे मनः।
+प्रवृत्तिम् अधि-गच्छन्तु न हि शुद्ध्यति मे मनः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1249,7 +1249,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 केकया द्रौपदेयाश्च धृष्टकेतुश्च वीर्यवान्।  
 अभिमन्युं पुरस्कृत्य महत्या सेनयावृताः ॥ ५८ ॥  
 ते कृत्वा समरव्यूहं सूचीमुखमरिंदमाः।  
-बिभिदुर्धार्तराष्ट्राणां तद् रथानीकमाहवे ॥ ५९ ॥
+बिभिदुर् धार्तराष्ट्राणां तद् रथानीकमाहवे ॥ ५९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1270,7 +1270,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् प्रयातान् महेष्वासानभिमन्युपुरोगमान् ।  
+तान् प्रयातान् महेष्व् आसानभिमन्युपुरोगमान् ।  
 भीमसेनभयाविष्टा धृष्टद्युम्नविमोहिता ॥ ६० ॥  
 न संवारयितुं शक्ता तव सेना जनाधिप।  
 मदमूर्च्छान्वितात्मा वै प्रमदेवाध्वनि स्थिता ॥ ६१ ॥
@@ -1314,7 +1314,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ च दृष्ट्‌वा महेष्वासावभिमन्युपुरोगमान्।  
+तौ च दृष्ट्‌वा महेष्व् आसावभिमन्युपुरोगमान्।  
 बभूवतुर्मुदा युक्तौ निघ्नन्तौ तव वाहिनीम् ॥ ६३ ॥
 </details>
 
@@ -1334,7 +1334,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(द्रोणमिष्वस्त्रकुशलं सर्वविद्यासु पारगम् ।)  
+(द्रोणम् इष्वस्त्र-कुशलं सर्वविद्यासु पारगम् ।)  
 दृष्ट्वा तु सहसाऽऽयान्तं पाञ्चाल्यो गुरुमात्मनः।  
 नाशंसत वधं वीरः पुत्राणां तव भारत ॥ ६४ ॥
 </details>
@@ -1363,7 +1363,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो रथं समारोप्य कैकेयस्य वृकोदरम्।  
-अभ्यधावत् सुसंक्रुद्धो द्रोणमिष्वस्त्रपारगम् ॥ ६५ ॥
+अभ्यधावत् सुसंक्रुद्धो द्रोणम् इष्वस्त्र-पारगम् ॥ ६५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1388,7 +1388,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्याभिपततस्तूर्णं भारद्वाजः प्रतापवान् ।  
+तस्याभिपततस् तूर्णं भारद्वाजः प्रतापवान् ।  
 क्रुद्धश्चिच्छेद बाणेन धनुः शत्रुनिबर्हणः ॥ ६६ ॥
 </details>
 
@@ -1409,7 +1409,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यांश्च शतशो बाणान् प्रेषयामास पार्षते।  
-दुर्योधनहितार्थाय भर्तृपिण्डमनुस्मरन् ॥ ६७ ॥
+दुर्योधनहितार्थाय भर्तृ-पिण्डम् अनु-स्मरन् ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1448,7 +1448,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य द्रोणः पुनश्चापं चिच्छेदामित्रकर्शनः।  
+तस्य द्रोणः पुनश्चापं चिच्-छेदामित्र-कर्शनः।  
 हयांश्च चतुरस्तूर्णं चतुर्भिः सायकोत्तमैः ॥ ६९ ॥  
 वैवस्वतक्षयं घोरं प्रेषयामास भारत।  
 सारथिं चास्य भल्लेन प्रेषयामास मृत्यवे ॥ ७० ॥
@@ -1473,7 +1473,7 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हताश्वात् स रथात् तूर्णमवप्लुत्य महारथः।  
-आरुरोह महाबाहुरभिमन्योर्महारथम् ॥ ७१ ॥
+आरुरोह महा-बाहुर् अभिमन्योर् महारथम् ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

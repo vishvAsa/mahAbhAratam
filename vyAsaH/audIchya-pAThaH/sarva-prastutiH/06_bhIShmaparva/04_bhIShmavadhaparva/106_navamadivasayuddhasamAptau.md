@@ -55,7 +55,7 @@ _संजय कहते हैं—_ महाराज! तब आपके
 
 भीमं द्वादशभिर्विद्‌ध्वा सात्यकिं नवभिः शरैः।  
 नकुलं च त्रिभिर्विद्‌ध्वा सहदेवं च सप्तभिः ॥ २ ॥  
-युधिष्ठिरं द्वादशभिर्बाह्वोरुरसि चार्पयत् ।
+युधिष्ठिरं द्वादशभिर् बाह्वोरुरसि चार्पयत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -129,7 +129,7 @@ And Dhrishtadyumna pierced him with seventy shafts, and Bhimasena with seven. An
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रोणस्तु सात्यकिं विद्‌ध्वा भीमसेनमविध्यत ॥ ५ ॥  
-एकैकं पञ्चभिर्बाणैर्यमदण्डोपमैः शितैः ।
+एकैकं पञ्चभिर्बाणैर् यम् अदण्डोपमैः शितैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -159,7 +159,7 @@ Drona (on the other hand), having pierced Satyaki, pierced Bhimasena next.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तौ च तं प्रत्यविध्येतां त्रिभिस्त्रिभिरजिह्मगैः ॥ ६ ॥  
+तौ च तं प्रत्यविध्येतां त्रिभिस्त्रिभिर् अजिह्मगैः ॥ ६ ॥  
 तोत्रैरिव महानागं द्रोणं ब्राह्मणपुङ्गवम्।
 </details>
 
@@ -190,7 +190,7 @@ And he pierced each of them with five sharp shafts, each of which resembled the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौवीराः कितवाः प्राच्याः प्रतीच्योदीच्यमालवाः ॥ ७ ॥  
+सौवीराः कितवाः प्राच्याः प्रतीच्योदीच्य-मालवाः ॥ ७ ॥  
 अभीषाहाः शूरसेनाः शिवयोऽथ वसातयः।  
 संग्रामे नाजहुर्भीष्मं वध्यमानाः शितैः शरैः ॥ ८ ॥
 </details>
@@ -226,7 +226,7 @@ The Sauviras, the Kitavas, the Easterners, the Westerners, the Northerners, the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैवान्ये महीपाला नानादेशसमागताः ।  
-पाण्डवानभ्यवर्तन्त विविधायुधपाणयः ॥ ९ ॥
+पाण्डवानभ्य-वर्तन्त विविधायुधपाणयः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -247,7 +247,7 @@ The Sauviras, the Kitavas, the Easterners, the Westerners, the Northerners, the 
 
 तथैव पाण्डवा राजन् परिवव्रुः पितामहम्।  
 स समन्तात् परिवृतो रथौघैरपराजितः ॥ १० ॥  
-गहनेऽग्निरिवोत्सृष्टः प्रजज्वाल दहन् परान्।
+गहने ऽग्निरिवोत्सृष्टः प्रजज्वाल दहन् परान्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -278,7 +278,7 @@ Surrounded on all sides, yet unvanquished by that large body of cars, Bhishma bl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथाग्न्यगारश्चापार्चिरसिशक्तिगदेन्धनः ॥ ११ ॥  
+रथाग्न्यगारश्चापार्चिरसि-शक्ति-गदेन्धनः ॥ ११ ॥  
 शरस्फुलिङ्गो भीष्माग्निर्ददाह क्षत्रियर्षभान् ।
 </details>
 
@@ -309,8 +309,8 @@ His car was his fire-chamber; his bow constituted the (flames of that fire); swo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुवर्णपुङ्खैरिषुभिर्गार्ध्रपक्षैः सुतेजनैः ॥ १२ ॥  
-कर्णिनालीकनाराचैश्छादयामास तद् बलम् ।  
+सुवर्णपुङ्खैरिषुभिर् गार्ध्र-पक्षैः सुतेजनैः ॥ १२ ॥  
+कर्णिनालीकनाराचैश्छादयाम् आस तद् बलम् ।  
 अपातयद् ध्वजांश्चैव रथिनश्च शितैः शरैः ॥ १३ ॥
 </details>
 
@@ -408,7 +408,7 @@ And he felled elephants and car-warriors also with his sharp shafts. And he made
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नासज्जन्त तनुत्रेषु भीष्मचापच्युताः शराः।  
-हतवीरान् रथात् राजन् संयुक्ताञ्जवनैर्हयैः ॥ १७ ॥  
+हतवीरान् रथात् राजन् संयुक्ताञ्जव-नैर्हयैः ॥ १७ ॥  
 अपश्याम महाराज ह्रियमाणान् रणाजिरे।
 </details>
 
@@ -441,9 +441,9 @@ And that mighty armed warrior, that foremost of all wielders of weapons, O king,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चेदिकाशिकरूषाणां सहस्राणि चतुर्दश ॥ १८ ॥  
-महारथाः समाख्याताः कुलपुत्रास्तनुत्यजः ।  
+महारथाः समाख्याताः कुल-पुत्रास्तनुत्यजः ।  
 अपरावर्तिनः सर्वे सुवर्णविकृतध्वजाः ॥ १९ ॥  
-संग्रामे भीष्ममासाद्य व्यादितास्यमिवान्तकम् ।  
+संग्रामे भीष्ममासाद्य व्यादितास्यम् इवान्तकम् ।  
 निमग्नाः परलोकाय सवाजिरथकुञ्जराः ॥ २० ॥
 </details>
 
@@ -509,7 +509,7 @@ The shafts of thy sire, O bull of Bharata's race, told on the foe.
 सवरूथै रथैर्भग्नै रथिभिश्च निपातितैः।  
 शरैः सुकवचैश्छिन्नैः पट्टिशैश्च विशाम्पते ॥ २२ ॥  
 गदाभिर्भिन्दिपालैश्च निशितैश्च शिलीमुखैः ।  
-अनुकर्षैरुपासङ्गश्चक्रैर्भग्नैश्च मारिष ॥ २३ ॥  
+अनुकर्षैर् उपासङ्गश् चक्रैर् भग्नैश् च मारिष ॥ २३ ॥  
 बाहुभिः कार्मुकैः खड्‌गैः शिरोभिश्च सकुण्डलैः।  
 तलत्रैरङ्‌गुलित्रैश्च ध्वजैश्च विनिपातितैः ॥ २४ ॥  
 चापैश्च बहुधा च्छिन्नैः समास्तीर्यत मेदिनी।
@@ -734,7 +734,7 @@ With its cars, elephants, and steeds overthrown, and with its standards laid low
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् गोकुलमिवोद्भ्रान्तमुद्भ्रान्तरथकूबरम् ॥ ३१ ॥  
+तद् गोकुलमिवोद्भ्रान्तमुद्भ्रान्तरथ-कूबरम् ॥ ३१ ॥  
 ददृशे पाण्डुपुत्रस्य सैन्यमार्तस्वरं तदा।
 </details>
 
@@ -832,7 +832,7 @@ Strike now, O tiger among men, or thou wilt be deprived of thy senses.
 भीष्मद्रोणमुखान् सर्वान् धार्तराष्ट्रस्य सैनिकान् ॥ ३५ ॥  
 सानुबन्धान् हनिष्यामि ये मां योत्स्यन्ति संगरे।  
 इति तत् कुरु कौन्तेय सत्यं वाक्यमरिंदम ॥ ३६ ॥  
-क्षत्रधर्ममनुस्मृत्य युध्यस्व विगतज्वरः ।
+क्षत्र-धर्मम् अनुस्मृत्य युध्यस्व विगतज्वरः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -870,7 +870,7 @@ Formerly, O hero, thou saidst, O Partha, in that conclave of kings in Virata's c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इत्युक्तो वासुदेवेन तिर्यग्दृष्टिरधोमुखः ॥ ३७ ॥  
+इत्युक्तो वासुदेवेन तिर्यग्-दृष्टि-रधो-मुखः ॥ ३७ ॥  
 अकाम इव बीभत्सुरिदं वचनमब्रवीत्।
 </details>
 
@@ -958,7 +958,7 @@ Which of these should I achieve? Urge the steeds, O Hrishikesa, I will do thy bi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स चाश्वान् रजतप्रख्यांश्चोदयामास माधवः ॥ ४० ॥  
+स चाश्वान् रजत-प्रख्यांश् चोदयामास माधवः ॥ ४० ॥  
 यतो भीष्मस्ततो राजन् दुष्प्रेक्ष्यो रश्मिवानिव।
 </details>
 
@@ -1077,7 +1077,7 @@ Then Bhishma that foremost one among the Kurus, repeatedly roared like a lion. A
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वासुदेवस्त्वसम्भ्रान्तो धैर्यमास्थाय सत्वरः ॥ ४४ ॥  
+वासुदे वस्त्व-सम्भ्रान्तो धैर्यमास्थाय सत्वरः ॥ ४४ ॥  
 चोदयामास तानश्वान्‌ विनुन्नान् भीष्मसायकैः।
 </details>
 
@@ -1160,7 +1160,7 @@ Within a trice that car of his with its steeds and charioteer, became entirely i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चकर्ष च ततो दोर्भ्यां धनुर्जलदनिःस्वनम् ॥ ४७ ॥  
+चकर्ष च ततो दोर्भ्यां धनुर्-जलदनिःस्वनम् ॥ ४७ ॥  
 अथास्य तदपि क्रुद्धश्चिच्छेद धनुरर्जुनः।
 </details>
 
@@ -1187,7 +1187,7 @@ Within a trice that car of his with its steeds and charioteer, became entirely i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तत् पूजयामास लाघवं शान्तनोः सुतः ॥ ४८ ॥  
-गाङ्गेयस्त्वब्रवीत् पार्थं धन्विश्रेष्ठमरिंदम ।
+गाङ्गेयस्त्वब्रवीत् पार्थं धन्-विश्रेष्ठमरिंदम ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1343,7 +1343,7 @@ Then Partha, taking up his celestial bow of twang loud as the roar of the clouds
 
 वासुदेवस्तु सम्प्रेक्ष्य पार्थस्य मृदुयुद्धताम्।  
 भीष्मं च शरवर्षाणि सृजन्तमनिशं युधि ॥ ५३ ॥  
-प्रतपन्तमिवादित्यं मध्यमासाद्य सेनयोः ।  
+प्रतपन्तम् इवादित्यं मध्यमासाद्य सेनयोः ।  
 वरान् वरान्‌ विनिघ्नन्तं पाण्डुपुत्रस्य सैनिकान् ॥ ५४ ॥  
 युगान्तमिव कुर्वाणं भीष्मं यौधिष्ठिरे बले।
 </details>
@@ -1563,7 +1563,7 @@ Beholding him of eyes like lotus petals (thus) rushing towards him in that battl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उवाच चैव गोविन्दमसम्भ्रान्तेन चेतसा।  
+उवाच चैव गोविन्दम् असम्भ्रान्तेन चेतसा।  
 एह्येहि पुण्डरीकाक्ष देवदेव नमोऽस्तु ते ॥ ६४ ॥
 </details>
 
@@ -1746,7 +1746,7 @@ That best of male beings, viz., Krishna, of eyes like lotus petals, seized by Pa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत एवमुवाचार्तः क्रोधपर्याकुलेक्षणम् ॥ ७० ॥  
+तत एवमुवाचार्तः क्रोध-पर्याकुलेक्षणम् ॥ ७० ॥  
 निःश्वसन्तं यथा नागमर्जुनः प्रणयात् सखा।  
 निवर्तस्व महाबाहो नानृतं कर्तुमर्हसि ॥ ७१ ॥
 </details>
@@ -1833,7 +1833,7 @@ I swear, O Kesava, by my weapons, by truth, and my good deeds, that, O slayer of
 
 अन्तं यथा गमिष्यामि शत्रूणां शत्रुसूदन।  
 अद्यैव पश्य दुर्धर्षं पात्यमानं महारथम् ॥ ७४ ॥  
-तारापतिमिवापूर्णमन्तकाले यदृच्छया ।
+तारापतिमिवापूर्णम् अन्त-काले यदृच्छया ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1929,7 +1929,7 @@ And then upon those two tigers among men, when stationed on their car, Bhishma t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राणानादत्त योधानां पिता देवव्रतस्तव ॥ ७७ ॥  
-गभस्तिभिरिवादित्यस्तेजांसि शिशिरात्यये ।
+गभस्तिभिर् इवादित्यस् तेजांसि शिशिरात्यये ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1994,7 +1994,7 @@ And the routed soldiers, helpless and heartless, slaughtered in hundreds and tho
 
 हतविद्रुतसैन्यास्तु निरुत्साहा विचेतसः ॥ ७९ ॥  
 निरीक्षितुं न शेकुस्ते भीष्ममप्रतिमं रणे।  
-मध्यंगतमिवादित्यं प्रतपन्तं स्वतेजसा ॥ ८० ॥
+मध्यं-गतम् इवादित्यं प्रतपन्तं स्वतेजसा ॥ ८० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2023,8 +2023,8 @@ And the routed soldiers, helpless and heartless, slaughtered in hundreds and tho
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमाना भीष्मेण शतशोऽथ सहस्रशः।  
-कुर्वाणं समरे कर्माण्यतिमानुषविक्रमम् ॥ ८१ ॥  
-वीक्षांचक्रुर्महाराज पाण्डवा भयपीडिताः ।
+कुर्वाणं समरे कर्माण्यतिमानुष-विक्रमम् ॥ ८१ ॥  
+वीक्षांचक्रुर् महा-राज पाण्डवा भयपीडिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

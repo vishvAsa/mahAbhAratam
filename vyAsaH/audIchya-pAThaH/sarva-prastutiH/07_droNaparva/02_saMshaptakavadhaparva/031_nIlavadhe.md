@@ -53,7 +53,7 @@ _धृतराष्ट्रने पूछा—_ संजय! पाण�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनीकानां प्रभग्नानामवस्थानमपश्यताम् ।  
+अनीकानां प्रभग्नानाम् अवस्थानम् अपश्यताम् ।  
 दुष्करं प्रतिसंधानं तन्ममाचक्ष्व संजय ॥ २ ॥
 </details>
 
@@ -363,7 +363,7 @@ That encounter of heroes of immeasurable energy, sporting in fierce battle makin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घूर्णतोऽपि बलौघस्य दिवं स्तब्ध्वेव निःस्वनः।  
-अजातशत्रोस्तत्सैन्यमाविवेश सुभैरवः ॥ १५ ॥
+अजात-शत्रोस् तत्-सैन्यम् आविवेश सुभैरवः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -453,7 +453,7 @@ The earth in that encounter, marked with great carnage and afflicted with the we
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो नीलोऽनलप्रख्यो ददाह कुरुवाहिनीम्।  
-शरस्फुलिङ्गश्चापार्चिर्दहन् कक्षमिवानलः ॥ १९ ॥
+शर-स्फुलिङ्गश् चापार्चिर् दहन् कक्षमिवानलः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -531,7 +531,7 @@ Then Drona, coming upon the Pandava divisions by thousands, and careering over t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं पद्मनिकराकारं पद्मपत्रनिभेक्षणम् ।  
+तं पद्मनिकराकारं पद्म-पत्र-निभेक्षणम् ।  
 व्याकोशपद्माभमुखो नीलो विव्याध सायकैः ॥ २२ ॥
 </details>
 
@@ -582,7 +582,7 @@ Fight with my unaided self, and filled with rage, strike me.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स प्लुतः स्यन्दनात्तस्मान्नीलश्चर्मवरासिभृत् ।  
+स प्लुतः स्यन्दनात्तस्मान्नीलश्चर्म-वरासिभृत् ।  
 द्रौणायनेः शिरः कायाद्धर्तुमैच्छत् पतत्रिवत् ॥ २४ ॥
 </details>
 
@@ -627,8 +627,8 @@ Thus addressed, Nila, the brightness of whose face resembled the splendour of a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्पूर्णचन्द्राभमुखः पद्मपत्रनिभेक्षणः ।  
-प्रांशुरुत्पलपत्राभो निहतो न्यपतद् भुवि ॥ २६ ॥
+सम्पूर्ण-चन्द्राभमुखः पद्म-पत्र-निभेक्षणः ।  
+प्रांशुर् उत्पलपत्राभो निहतो न्यपतद् भुवि ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -668,7 +668,7 @@ Thus addressed, Nila, the brightness of whose face resembled the splendour of a 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अचिन्तयंश्च ते सर्वे पाण्डवानां महारथाः।  
-कथं नो वासविस्त्रायाच्छत्रुभ्य इति मारिष ॥ २८ ॥
+कथं नो वास-विस्त्रायाच्छत्रुभ्य इति मारिष ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

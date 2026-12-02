@@ -132,8 +132,8 @@ Those sacred waters were called Agastya, and Saubhadra and Pauloma of great holi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विविक्तान्युपलक्ष्याथ तानि तीर्थानि पाण्डवः।  
-दृष्ट्‌वा च वर्ज्यमानानि मुनिभिर्धर्मबुद्धिभिः ॥ ५ ॥
+विविक्ताण्य् उपलक्ष्याथ तानि तीर्थानि पाण्डवः।  
+दृष्ट्‌वा च वर्ज्यमानानि मुनिभिर् धर्म-बुद्धिभिः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -157,7 +157,7 @@ Those sacred waters were called Agastya, and Saubhadra and Pauloma of great holi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तपस्विनस्ततोऽपृच्छत् प्राञ्जलिः कुरुनन्दनः ।  
+तपस्विनस् ततो ऽपृच्छत् प्राञ्जलिः कुरुनन्दनः ।  
 तीर्थानीमानि वर्ज्यन्ते किमर्थं ब्रह्मवादिभिः ॥ ६ ॥
 </details>
 
@@ -217,7 +217,7 @@ _तपस्वी बोले—_ कुरुनन्दन! उन ती�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां श्रुत्वा महाबाहुर्वार्यमाणस्तपोधनैः ।  
+तेषां श्रुत्वा महा-बाहुर्वार्यमाणस्त-पोधनैः ।  
 जगाम तानि तीर्थानि द्रष्टुं पुरुषसत्तमः ॥ ८ ॥
 </details>
 
@@ -242,7 +242,7 @@ _वैशम्पायनजी कहते हैं—_ उनकी ब�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः सौभद्रमासाद्य महर्षेस्तीर्थमुत्तमम् ।  
+ततः सौभद्रमासाद्य महर्षेस्तीर्थम् उत्तमम् ।  
 विगाह्य सहसा शूरः स्नानं चक्रे परंतपः ॥ ९ ॥
 </details>
 
@@ -267,7 +267,7 @@ Arrived at the excellent sacred water called Saubhadra after a great Rishi, the 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ तं पुरुषव्याघ्रमन्तर्जलचरो महान्।  
+अथ तं पुरुष-व्याघ्रम् अन्तर्-जल-चरो महान्।  
 जग्राह चरणे ग्राहः कुन्तीपुत्रं धनंजयम् ॥ १० ॥
 </details>
 
@@ -293,7 +293,7 @@ But the strong-armed Dhananjaya the son of Kunti, that foremost of all men endue
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तमादाय कौन्तेयो विस्फुरन्तं जलेचरम्।  
-उदतिष्ठन्महाबाहुर्बलेन बलिनां वरः ॥ ११ ॥
+उदतिष्ठन् महा-बाहुर्बलेन बलिनां वरः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -467,7 +467,7 @@ I have four other companions, all handsome and capable of going everywhere at wi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रूपवन्तमधीयानमेकमेकान्तचारिणम् ।  
+रूपवन्तमधीयानम् एकम् एकान्तचारिणम् ।  
 तस्यैव तपसा राजंस्तद् वनं तेजसाऽऽवृतम् ॥ १८ ॥
 </details>
 

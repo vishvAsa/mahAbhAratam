@@ -49,7 +49,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्निहोत्रनिकेतेषु वास्तुमध्येषु वेश्मसु ।  
-वृष्ण्यन्धकानखादन्त स्वप्ने गृध्रा भयानकाः ॥ २ ॥
+वृष्ण्य्-अन्धकानखादन्त स्वप्ने गृध्रा भयानकाः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -80,7 +80,7 @@ Vaishampayana said: "While the Vrishnis and the Andhakas were thus endeavouring 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलंकाराश्च छत्रं च ध्वजाश्च कवचानि च।  
-ह्रियमाणान्यदृश्यन्त रक्षोभिः सुभयानकैः ॥ ३ ॥
+ह्रियमाणान्य् अदृश्यन्त रक्षोभिः सुभयानकैः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -126,7 +126,7 @@ Sarikas chirped, sitting within the houses of the Vrishnis. The noise made by th
 
 युक्तं रथं दिव्यमादित्यवर्णं  
 हया हरन् पश्यतो दारुकस्य।  
-ते सागरस्योपरिष्टादवर्तन्  
+ते सागरस्योपरिष्टाद् अवर्तन्  
 मनोजवाश्चतुरो वाजिमुख्याः ॥ ५ ॥
 </details>
 
@@ -182,7 +182,7 @@ Only Rama and Janardana acted differently.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो जिगमिषन्तस्ते वृष्ण्यन्धकमहारथाः ।  
+ततो जिगमिषन्तस्ते वृष्ण्य्-अन्धक-महारथाः ।  
 सान्तःपुरास्तदा तीर्थयात्रामैच्छन् नरर्षभाः ॥ ७ ॥
 </details>
 
@@ -234,7 +234,7 @@ Wives deceived their husbands, and husbands deceived their wives. Fires, when ig
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सैनिकवर्गाश्च निर्ययुर्नगराद् बहिः।  
-यानैरश्वैर्गजैश्चैव श्रीमन्तस्तिग्मतेजसः ॥ ९ ॥
+यानैरश्वैर्गजैश्चैव श्रीमन्तस्तिग्म-तेजसः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -259,7 +259,7 @@ In cook rooms, upon food that was clean and well-boiled, were seen, when it was 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रभासे न्यवसन् यथोद्दिष्टं यथागृहम्।  
-प्रभूतभक्ष्यपेयास्ते सदारा यादवास्तदा ॥ १० ॥
+प्रभूत-भक्ष्यपेयास् ते सदारा यादवास्तदा ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -284,7 +284,7 @@ None amongst the Yadavas could, however, obtain a sight of the constellation of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निविष्टांस्तान् निशम्याथ समुद्रान्ते स योगवित्।  
-जगामामन्त्र्य तान् वीरानुद्धवोऽर्थविशारदः ॥ ११ ॥
+जगामामन्त्र्य तान् वीरानुद्धवो ऽर्थविशारदः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -339,7 +339,7 @@ When the Panchajanya was blown in their houses, asses of dissonant and awful voi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः कालपरीतास्ते वृष्ण्यन्धकमहारथाः ।  
+ततः कालपरीतास्ते वृष्ण्य्-अन्धक-महारथाः ।  
 अपश्यन्नुद्धवं यान्तं तेजसाऽऽवृत्य रोदसी ॥ १३ ॥
 </details>
 
@@ -399,7 +399,7 @@ Vaishampayana said: "At that time the Vrishni ladies dreamed every night that a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तूर्यशताकीर्णं नटनर्तकसंकुलम् ।  
+ततस् तूर्य-शताकीर्णं नटनर्तकसंकुलम् ।  
 अवर्तत महापानं प्रभासे तिग्मतेजसाम् ॥ १५ ॥
 </details>
 
@@ -450,7 +450,7 @@ In the very sight of Krishna, Rama began to drink, with Kritavarma, Yuyudhana an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः परिषदो मध्ये युयुधानो मदोत्कटः।  
-अब्रवीत् कृतवर्माणमवहास्यावमन्य च ॥ १७ ॥
+अब्रवीत् कृत-वर्माणमवहास्यावम् अन्य च ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -545,7 +545,7 @@ When Yuyudhana had said these words, Pradyumna, that foremost of car-warriors, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूरिश्रवाश्छिन्नबाहुर्युद्धे प्रायगतस्त्वया ।  
+भूरि-श्रवाश् छिन्न-बाहुर्-युद्धे प्रायगतस्त्वया ।  
 वधेन सुनृशंसेन कथं वीरेण पातितः ॥ २१ ॥
 </details>
 
@@ -651,8 +651,8 @@ Hearing the narrative, Satyabhama, giving way to wrath and tears, approached Kes
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत उत्थाय सक्रोधः सात्यकिर्वाक्यमब्रवीत्।  
-पञ्चानां द्रौपदेयानां धृष्टद्युम्नशिखण्डिनोः ॥ २५ ॥  
+तत उत्थाय सक्रोधः सात्य-किर्वाक्यम् अब्रवीत्।  
+पञ्चानां द्रौपदेयानां धृष्टद्युम्न-शिखण्डिनोः ॥ २५ ॥  
 एष गच्छामि पदवीं सत्येन च तथा शपे।  
 सौप्तिके ये च निहताः सुप्ता येन दुरात्मना ॥ २६ ॥  
 द्रोणपुत्रसहायेन पापेन कृतवर्मणा ।  
@@ -756,7 +756,7 @@ At that time, however, O monarch, the Bhojas and Andhakas, impelled by the perve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तान् दृष्ट्वा पततस्तूर्णमभिक्रुद्धान् जनार्दनः।  
+तान् दृष्ट्वा पततस् तूर्णम् अभिक्रुद्धान् जनार्दनः।  
 न चुक्रोध महातेजा जानन् कालस्य पर्ययम् ॥ ३१ ॥
 </details>
 
@@ -787,8 +787,8 @@ Janardana of mighty energy, knowing the character of the hour, stood unmoved wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते तु पानमदाविष्टाश्चोदिताः कालधर्मणा।  
-युयुधानमथाभ्यघ्नन्नुच्छिष्टैर्भाजनैस्तदा ॥ ३२ ॥
+ते तु पान-मदाविष्टाश् चोदिताः कालधर्मणा।  
+युयुधानमथाभ्यघ्नन्नुच्छिष्टैर् भाजनैस् तदा ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -813,7 +813,7 @@ Urged by fate and inebriated with drink, they began to strike Yuyudhana with the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हन्यमाने तु शैनेये क्रुद्धो रुक्मिणिनन्दनः।  
-तदनन्तरमागच्छन्मोक्षयिष्यन् शिनेः सुतम् ॥ ३३ ॥
+तद् अनन्तरम् आगच्छन्मोक्षयिष्यन् शिनेः सुतम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -922,7 +922,7 @@ The delighter of the Yadus, beholding his own son, and the son of Sini too, slai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽन्धकाश्च भोजाश्च शैनेया वृष्णयस्तथा ॥ ३७ ॥  
-जघ्नुरन्योन्यमाक्रन्दे मुसलैः कालचोदिताः ।
+जघ्नुर् अन्योन्यम् आक्रन्दे मुसलैः कालचोदिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1071,7 +1071,7 @@ Then the Andhakas and the Bhojas, the Saineyas and the Vrishnis, urged by Time, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नासीत् पलायने बुद्धिर्वध्यमानस्य कस्यचित्।  
-तत्रापश्यन्महाबाहुर्जानन् कालस्य पर्ययम् ॥ ४३ ॥  
+तत्रापश्यन् महा-बाहुर्जानन् कालस्य पर्ययम् ॥ ४३ ॥  
 मुसलं समवष्टभ्य तस्थौ स मधुसूदनः।
 </details>
 
@@ -1140,7 +1140,7 @@ Beholding that Samva was slain, as also Charudeshna and Pradyumna and Aniruddha,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गदं वीक्ष्य शयानं च भृशं कोपसमन्वितः ॥ ४५ ॥  
-स निःशेषं तदा चक्रे शार्ङ्गचक्रगदाधरः।
+स निःशेषं तदा चक्रे शार्ङ्ग-चक्र-गदाधरः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1171,7 +1171,7 @@ Beholding Gada lying dead on the ground, his wrath became enhanced. The wielder 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तन्निघ्नन्तं महातेजा बभ्रुः परपुरञ्जयः ॥ ४६ ॥  
-दारुकश्चैव दाशार्हमूचतुर्यन्निबोध तत् ।
+दारुकश्चैव दाशार्हमूचतुर्यन्-निबोध तत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -108,7 +108,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विदुरश्च महाप्राज्ञस्तथान्ये कुरुपुङ्गवाः ।  
-पौराश्च पुरुषव्याघ्रानन्वीयुः शोककर्शिताः ॥ ५ ॥  
+पौराश्च पुरुष-व्याघ्रानन्वीयुः शोककर्शिताः ॥ ५ ॥  
 तत्र केचिद् ब्रुवन्ति स्म ब्राह्मणा निर्भयास्तदा।  
 दीनान् दृष्ट्‌वा पाण्डुसुतानतीव भृशदुःखिताः ॥ ६ ॥
 </details>
@@ -217,7 +217,7 @@ When these will remain quiet, how shall the illustrious son of Madri do anything
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधर्म्यमिदमत्यन्तं कथं भीष्मोऽनुमन्यते ।  
+अधर्म्यम् इदम् अत्यन्तं कथं भीष्मोऽनुमन्यते ।  
 विवास्यमानानस्थाने नगरे योऽभिमन्यते ॥ १० ॥
 </details>
 
@@ -242,7 +242,7 @@ When these will remain quiet, how shall the illustrious son of Madri do anything
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पितेव हि नृपोऽस्माकमभूच्छांतनवः पुरा।  
+पितेव हि नृपो ऽस्माकमभूच्छांतनवः पुरा।  
 विचित्रवीर्यो राजर्षिः पाण्डुश्च कुरुनन्दनः ॥ ११ ॥
 </details>
 
@@ -385,7 +385,7 @@ We who do not sanction this exile shall all go, leaving this excellent town and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भवन्तः सुहृदोऽस्माकमस्मान् कृत्या प्रदक्षिणम्।  
-प्रतिनन्द्य तथाशीर्भिर्निवर्तध्वं यथा गृहम् ॥ १६ ॥  
+प्रतिनन्द्य तथाशीर्भिर् निवर्तध्वं यथा गृहम् ॥ १६ ॥  
 यदा तु कार्यमस्माकं भवद्भिरुपपत्स्यते।  
 तदा करिष्यथास्माकं प्रियाणि च हितानि च ॥ १७ ॥
 </details>
@@ -422,7 +422,7 @@ To carry out with unsuspicious hearts whatever he biddeth, is indeed, our duty. 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्तास्तदा पौराः कृत्वा चापि प्रदक्षिणम्।  
-आशीर्भिश्चाभिनन्द्यैताञ्जग्मुर्नगरमेव हि ॥ १८ ॥
+आशीर्भिश्चाभिनन्द्यैताञ्जग्मुर् नगरम् एव हि ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -772,7 +772,7 @@ He said unto me, 'The path of escape too shall not be unknown to thee,'--and fur
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षत्ता यदब्रवीद् वाक्यं जनमध्येऽब्रुवन्निव।  
+क्षत्ता यदब्रवीद् वाक्यं जन-मध्येऽब्रुवन्निव।  
 त्वया च स तथेत्युक्तो जानीमो न च तद् वयम्॥३०॥
 </details>
 

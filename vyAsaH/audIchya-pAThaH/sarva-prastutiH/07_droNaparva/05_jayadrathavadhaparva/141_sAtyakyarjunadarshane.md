@@ -26,7 +26,7 @@ title_full = "141 सात्यकिका अद्\u200cभुत परा
 तमुद्यतं महाबाहुं दुःशासनरथं प्रति।  
 त्वरितं त्वरणीयेषु धनंजयजयैषिणम् ॥ १ ॥  
 त्रिगर्तानां महेष्वासाः सुवर्णविकृतध्वजाः ।  
-सेनासमुद्रमाविष्टमनन्तं पर्यवारयन् ॥ २ ॥
+सेनास-मुद्रम् आविष्टम् अनन्तं पर्यवारयन् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -109,7 +109,7 @@ On that occasion we saw that the conduct of Sini's grandson in battle was extrem
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्प्राप्य भारतीमध्यं तलघोषसमाकुलम् ।  
-असिशक्तिगदापूर्णमप्लवं सलिलं यथा ॥ ५ ॥  
+असि शक्ति-गदापूर्णमप्लवं सलिलं यथा ॥ ५ ॥  
 तत्राद्भुतमपश्याम शैनेयचरितं रणे ।
 </details>
 
@@ -171,7 +171,7 @@ So great was the lightness (of his movements) that having seen him on the west, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् दृष्ट्वा चरितं तस्य सिंहविक्रान्तगामिनः।  
+तद् दृष्ट्वा चरितं तस्य सिंह-विक्रान्त-गामिनः।  
 त्रिगर्ताः संन्यवर्तन्त संतप्ताः स्वजनं प्रति ॥ ८ ॥
 </details>
 
@@ -221,8 +221,8 @@ Then the brave warriors of the Surasenas endeavoured to check Satyaki, striking 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तैर्व्यवाहरदार्यात्मा मुहूर्तादेव सात्यकिः ।  
-ततः कलिङ्गैर्युयुधे सोऽचिन्त्यबलविक्रमः ॥ १० ॥
+तैर् व्यवाहरद् आर्यात्मा मुहूर्तादेव सात्यकिः ।  
+ततः कलिङ्गैर्युयुधे सो ऽचिन्त्य–बल-विक्रमः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -247,7 +247,7 @@ The high-souled Satyaki struggled with them for a short space of time and then t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तां च सेनामतिक्रम्य कलिङ्गानां दुरत्ययाम्।  
-अथ पार्थं महाबाहुर्धनंजयमुपासदत् ॥ ११ ॥
+अथ पार्थं महा-बाहुर्धनं-जयमुपासदत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -291,7 +291,7 @@ Transgressing that division of the Kalingas which was incapable of being crossed
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमायान्तमभिप्रेक्ष्य केशवः पार्थमब्रवीत् ।  
+तमायान्तम् अभिप्रेक्ष्य केशवः पार्थमब्रवीत् ।  
 असावायाति शैनेयस्तव पार्थ पदानुगः ॥ १३ ॥
 </details>
 
@@ -482,7 +482,7 @@ Having on a single car fought in battle many mighty car-warriors with the precep
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य नास्ति समो योधः कौरवेषु कथंचन।  
-सोऽयमायाति कौन्तेय सात्यकिर्युद्धदुर्मदः ॥ २१ ॥
+सोऽयमायाति कौन्तेय सात्यकिर्-युद्ध-दुर्मदः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -719,7 +719,7 @@ I should know how the ling is and I should also protect Satyaki.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जयद्रथश्च हन्तव्यो लम्बते च दिवाकरः।  
-श्रान्तश्चैष महाबाहुरल्पप्राणश्च साम्प्रतम् ॥ ३१ ॥  
+श्रान्तश्चैष महा-बाहुर्-अल्प-प्राणश् च साम्प्रतम् ॥ ३१ ॥  
 परिश्रान्ता हयाश्चास्य हययन्ता च माधव।  
 न च भूरिश्रवाः श्रान्तः ससहायश्च केशव ॥ ३२ ॥
 </details>

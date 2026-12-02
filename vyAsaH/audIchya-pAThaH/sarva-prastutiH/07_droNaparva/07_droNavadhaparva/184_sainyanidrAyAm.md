@@ -82,7 +82,7 @@ In consequence, however of the slaughter of Ghatotkacha by the Suta's son that n
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दृष्ट्वा भीमेन महतीं वार्यमाणां चमूं तव।  
-धृष्टद्युम्नमुवाचेदं कुम्भयोनिं निवारय ॥ ३ ॥
+धृष्टद्युम्नम् उवाचेदं कुम्भयोनिं निवारय ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -466,7 +466,7 @@ All the Kshatriyas became cheerless. Thy troops, as also those of the toe, had n
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते तदापारयन्तश्च ह्रीमन्तश्च विशेषतः ॥ १७ ॥  
-स्वधर्ममनुपश्यन्तो न जहुः स्वामनीकिनीम्।
+स्व-धर्ममनुपश्यन्तो न जहुः स्वामनीकिनीम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -553,7 +553,7 @@ Some laid themselves down on the backs of elephants, some on cars, and some on h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वप्नायमानांस्त्वपरे परानतिविचेतसः ॥ २० ॥  
+स्वप्नायमानांस्त्व-परे परानतिविचेतसः ॥ २० ॥  
 आत्मानं समरे जघ्नुः स्वानेव च परानपि।  
 नानावाचो विमुञ्चन्तो निद्रान्धास्ते महारणे ॥ २१ ॥
 </details>
@@ -589,7 +589,7 @@ Blind with sleep, they became perfectly motionless, O king.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्माकं च महाराज परेभ्यो बहवो जनाः।  
-योद्धव्यमिति तिष्ठन्तो निद्रासंरक्तलोचनाः ॥ २२ ॥
+योद्धव्यमिति तिष्ठन्तो निद्रा-संरक्त-लोचनाः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -704,7 +704,7 @@ Indeed, here, on the field of battle close your eyes for a while.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो विनिद्रा विश्रान्ताश्चन्द्रमस्युदिते पुनः।  
+ततो विनिद्रा विश्रान्ताश् चन्द्रमस्युदिते पुनः।  
 संसाधयिष्यथान्योन्यं संग्रामं कुरुपाण्डवाः ॥ २८ ॥
 </details>
 
@@ -899,7 +899,7 @@ In thee, O mighty armed one, are righteousness and compassion for all creatures,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यच्चाश्वस्तास्तवेच्छामः शर्म पार्थ तदस्तु ते।  
+यच् चाश्वस्तास् तवेच्छामः शर्म पार्थ तदस्तु ते।  
 मनसश्च प्रियानर्थान् वीर क्षिप्रमवाप्नुहि ॥ ३६ ॥
 </details>
 
@@ -925,7 +925,7 @@ And since we have been comforted by thee, we wish thy good, O Partha! Let prospe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति ते तं नरव्याघ्रं प्रशंसन्तो महारथाः।  
-निद्रया समवाक्षिप्तास्तूष्णीमासन् विशाम्पते ॥ ३७ ॥
+निद्रया सम-वाक्षिप्तास् तूष्णीमासन् विशाम्पते ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -945,7 +945,7 @@ And since we have been comforted by thee, we wish thy good, O Partha! Let prospe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्वपृष्ठेषु चाप्यन्ये रथनीडेषु चापरे।  
-गजस्कन्धगताश्चान्ये शेरते चापरे क्षितौ ॥ ३८ ॥  
+गजस्-कन्ध-गताश् चान्ये शेरते चापरे क्षितौ ॥ ३८ ॥  
 सायुधाः सगदाश्चैव सखड्गाः सपरश्वधाः।  
 सप्रासकवचाश्चान्ये नराः सुप्ताः पृथक् पृथक् ॥ ३९ ॥
 </details>
@@ -973,8 +973,8 @@ Elephants, heavy with sleep, made the earth cool with the breath of their nostri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजास्ते पन्नगाभोगैर्हस्तैर्भूरेणुगुण्ठितैः ।  
-निद्रान्धा वसुधां चक्रुर्घ्राणनिःश्वासशीतलाम् ॥ ४० ॥
+गजास्ते पन्नगाभोगैर् हस्तैर्भूरेणु गुण्ठितैः ।  
+निद्रान्धा वसुधां चक्रुर् घ्राण-निःश्वास-शीतलाम् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1000,7 +1000,7 @@ Elephants, heavy with sleep, made the earth cool with the breath of their nostri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुप्ताः शुशुभिरे तत्र निःश्वसन्तो महीतले।  
-विकीर्णा गिरयो यद्वन्निःश्वसद्भिर्महोरगैः ॥ ४१ ॥
+विकीर्णा गिरयो यद्वन्निःश्वसद्भिर् महोर् अगैः ॥ ४१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1168,10 +1168,10 @@ Then the moon, that delighter of eye and lord of lilies, of hue white as the che
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दशशताक्षककुब्दरिनिःसृतः  
-किरणकेसरभासुरपिञ्जरः ।  
-तिमिरवारणयूथविदारणः  
-समुदियादुदयाचलकेसरी ॥ ४७ ॥
+दश-शताक्षककुब्दरि-निःसृतः  
+किरणकेसर-भासुर-पिञ्जरः ।  
+तिमिरवारण–यूथ-विदारणः  
+समुदियाद् उदया-चलकेसरी ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1197,9 +1197,9 @@ Indeed, like a lion of the Udaya hills, with rays constituting his manes of bril
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरवृषोत्तमगात्रसमद्युतिः  
-स्मरशरासनपूर्णसमप्रभः ।  
-नववधूस्मितचारुमनोहरः  
+हर-वृषोत्तम-गात्र-समद्युतिः  
+स्मर-शरासन-पूर्ण-समप्रभः ।  
+नववधूस्मित-चारु-मनोहरः  
 प्रविसृतः कुमुदाकरबान्धवः ॥ ४८ ॥
 </details>
 
@@ -1226,7 +1226,7 @@ That lover of all assemblage of lilies (in the world), bright as the body of Mah
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो मुहूर्ताद् भगवान् पुरस्ताच्छशलक्षणः।  
+ततो मुहूर्ताद् भगवान् पुरस्ताच् छशलक्षणः।  
 अरुणं दर्शयामास ग्रसन् ज्योतिःप्रभाः प्रभुः ॥ ४९ ॥
 </details>
 

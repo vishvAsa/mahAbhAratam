@@ -70,7 +70,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आश्रित्य धर्मराजानं सर्वलोकोऽवसत् सुखम्।  
-पुण्यलक्षणकर्माणं स्वदेहमिव देहिनः ॥ २ ॥
+पुण्य-लक्षण-कर्माणं स्वदेहमिव देहिनः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -402,7 +402,7 @@ The best of monarchs of the Bharata race, endued with great energy, passed his d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा तु मुदिताः सर्वे पाण्डवा विगतज्वराः।  
-अवसन् पृथिवीपालांस्तापयन्तः स्वतेजसा ॥ १३ ॥
+अवसन् पृथिवी-पालांस्तापयन्तः स्वतेजसा ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -491,7 +491,7 @@ O slayer of Madhu, sporting there in the company of friends, we will, O Janardan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुन्तीमातर्ममाप्येतद् रोचते यद् वयं जले।  
+कुन्ती-मातर्ममाप्येतद् रोचते यद् वयं जले।  
 सुहृज्जनवृताः पार्थ विहरेम यथासुखम् ॥ १६ ॥
 </details>
 
@@ -557,7 +557,7 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विहारदेशं सम्प्राप्य नानाद्रुममनुत्तमम् ।  
-गृहैरुच्चावचैर्युक्तं पुरन्दरपुरोपमम् ॥ १८ ॥  
+गृहैर् उच्चावचैर्युक्तं पुरन्दरपुरोपमम् ॥ १८ ॥  
 भक्ष्यैर्भोज्यैश्च पेयैश्च रसवद्भिर्महाधनैः ।  
 माल्यैश्च विविधैर्गन्धैर्युक्तं वार्ष्णेयपार्थयोः ॥ १९ ॥  
 विवेशान्तःपुरं तूर्णं रत्नैरुच्चावचैः शुभैः।  
@@ -617,8 +617,8 @@ Reaching a fine spot (on the banks of the Yamuna) suitable for purposes of pleas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्रियश्च विपुलश्रोण्यश्चारुपीनपयोधराः ।  
-मदस्खलितगामिन्यश्चिक्रीडुर्वामलोचनाः ॥ २१ ॥
+स्त्रियश्च विपुल-श्रोण्यश् चारु-पीनपयोधराः ।  
+मद-स्खलित-गामिन्यश् चिक्रीडुर्वामलोचनाः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -737,7 +737,7 @@ Draupadi and Subhadra, exhilarated with wine, began to give away unto the women 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रुरुधुश्चापरास्तत्र प्रजघ्नुश्च परस्परम् ।  
-मन्त्रयामासुरन्याश्च रहस्यानि परस्परम् ॥ २५ ॥
+मन्त्रयामासुर् अन्याश् च रहस्यानि परस्परम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -871,8 +871,8 @@ Those mansions and the woods, filled with the charming music of flutes and guita
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बृहच्छालप्रतीकाशः प्रतप्तकनकप्रभः ।  
-हरिपिङ्गोज्ज्वलश्मश्रुः प्रमाणायामतः समः ॥ ३१ ॥
+बृहच्छालप्रतीकाशः प्रतप्त-कनक-प्रभः ।  
+हरिपिङ्गोज्ज्वल-श्मश्रुः प्रमाणायामतः समः ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -901,7 +901,7 @@ Those mansions and the woods, filled with the charming music of flutes and guita
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तरुणादित्यसंकाशश्चीरवासा जटाधरः ।  
+तरुणादित्य-संकाशश्चीरवासा जटाधरः ।  
 पद्मपत्राननः पिङ्गस्तेजसा प्रज्वलन्निव ॥ ३२ ॥
 </details>
 

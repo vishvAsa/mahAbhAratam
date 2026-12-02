@@ -54,7 +54,7 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच्छ्रुत्वा पृथिवीपालाः सर्वे हृच्छयपीडिताः।  
-त्वरिताः समुपाजग्मुर्दमयन्तीमभीप्सवः ॥ २ ॥
+त्वरिताः समुपाजग्मुर् दमयन्तीमभीप्सवः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -116,7 +116,7 @@ And those lords of earth decked with fragrant garlands and polished ear-rings hu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रासनेषु विविधेष्वासीनाः पृथिवीक्षितः ।  
-सुरभिस्रग्धराः सर्वे प्रमृष्टमणिकुण्डलाः ॥ ४ ॥
+सुरभिस्रग्धराः सर्वे प्रमृष्ट-मणि-कुण्डलाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -136,7 +136,7 @@ And those lords of earth decked with fragrant garlands and polished ear-rings hu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तां राजसमितिं पुण्यां नागैर्भोगवतीमिव।  
-सम्पूर्णां पुरुषव्याघ्रैर्व्याघ्रैर्गिरिगुहामिव ॥ ५ ॥
+सम्पूर्णां पुरुष-व्याघ्रैर् व्याघ्रैर् गिरि-गुहाम् इव ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -161,7 +161,7 @@ And that sacred assembly of Kings, graced by those tigers among men, resembled t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र स्म पीना दृश्यन्ते बाहवः परिघोपमाः।  
-आकारवर्णसुश्लक्ष्णाः पञ्चशीर्षा इवोरगाः ॥ ६ ॥
+आकार-वर्ण-सुश्लक्ष्णाः पञ्चशीर्षा इवोरगाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -615,7 +615,7 @@ And thereupon she beheld the celestials unmoistened with perspiration, with wink
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छायाद्वितीयो म्लानस्रग्रजःस्वेदसमन्वितः ।  
+छायाद्वितीयो म्लान-स्रग्-रजः-स्वेद-समन्वितः ।  
 भूमिष्ठो नैषधश्चैव निमेषेण च सूचितः ॥ २५ ॥
 </details>
 
@@ -722,7 +722,7 @@ And the large-eyed damsel then bashfully caught the hem of his garment and place
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवैर्महर्षिभिस्तत्र साधु साध्विति भारत।  
+देवैर् महर्षिभिस् तत्र साधु साध्विति भारत।  
 विस्मितैरीरितः शब्दः प्रशंसद्भिर्नलं नृपम् ॥ २९ ॥
 </details>
 
@@ -914,7 +914,7 @@ And after the daughter of Bhima had chosen Naishadha as her husband, the Lokapal
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्निरात्मभवं प्रादाद् यत्र वाञ्छति नैषधः ॥ ३६ ॥  
-लोकानात्मप्रभांश्चैव ददौ तस्मै हुताशनः।
+लोकान् आत्म-प्रभांश्चैव ददौ तस्मै हुताशनः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -979,7 +979,7 @@ And Sakra, the lord of Sachi, bestowed on Nala the boon that he should be able t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपां पतिरपां भावं यत्र वाञ्छति नैषधः।  
-स्रजश्चोत्तमगन्धाढ्याः सर्वे च मिथुनं ददुः ॥ ३८ ॥
+स्रजश्चोत्तम-गन्धाढ्याः सर्वे च मिथुनं ददुः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1011,7 +1011,7 @@ And Sakra, the lord of Sachi, bestowed on Nala the boon that he should be able t
 
 वरानेवं प्रदायास्य देवास्ते त्रिदिवं गताः।  
 पार्थिवाश्चानुभूयास्य विवाहं विस्मयान्विताः ॥ ३९ ॥  
-दमयन्त्याश्च मुदिताः प्रतिजग्मुर्यथागतम् ।
+दमयन्त्याश्च मुदिताः प्रतिजग्मुर् यथागतम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1174,7 +1174,7 @@ And resembling the sun in glory, the king, full of gladness, began to rule his s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईजे चाप्यश्वमेधेन ययातिरिव नाहुषः ॥ ४४ ॥  
-अन्यैश्च बहुभिर्धीमान् क्रतुभिश्चाप्तदक्षिणैः ।
+अन्यैश्च बहुभिर्धीमान् क्रतुभिश् चाप्तदक्षिणैः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -162,7 +162,7 @@ Excited with wrath, Vrikodara, then, smiling the while, deeply pierced the Suta'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनरस्य त्वरन् भीमो नाराचान् दश भारत।  
-रणे प्रैषीन्महाबाहुर्निर्मुक्ताशीविषोपमान् ॥ ६ ॥
+रणे प्रैषीन् महा-बाहुर्निर्मुक्ताशी-विषोपमान् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -263,7 +263,7 @@ With those shafts sticking to his forehead, the Suta's son looked beautiful, as 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स मुहूर्तात् पुनः संज्ञां लेभे कर्णः परंतपः।  
-रुधिरोक्षितसर्वाङ्गः क्रोधमाहारयत् परम् ॥ १० ॥
+रुधि-रोक्षित-सर्वाङ्गः क्रोधमाहारयत् परम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ The son of Pandu, however, disregarding his foe and setting at nought his energy
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तलशब्दरवैश्चैव त्रासयेतां परस्परम् ।  
-शरजालैश्च विविधैस्त्रासयामासतुर्मृधे ॥ १६ ॥  
+शरजालैश्च विविधैस् त्रासयामासतुर्मृधे ॥ १६ ॥  
 अन्योन्यं समरे क्रुद्धो कृतप्रतिकृतैषिणौ।
 </details>
 
@@ -493,7 +493,7 @@ Casting off that broken bow, the Suta's son, that mighty car-warrior, took up an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदप्यथ निमेषार्धाच्चिच्छेदास्य वृकोदरः ॥ १९ ॥  
+तदप्यथ निमेषार्धाच् चिच्छेदास्य वृकोदरः ॥ १९ ॥  
 तृतीयं च चतुर्थं च पञ्चमं षष्ठमेव हि।  
 सप्तमं चाष्टमं चैव नवमं दशमं तथा ॥ २० ॥  
 एकादशं द्वादशं च त्रयोदशमथापि च।  
@@ -550,9 +550,9 @@ Casting off that broken bow, the Suta's son, that mighty car-warrior, took up an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निमेषार्धात् ततः कर्णो धनुर्हस्तो व्यतिष्ठत।  
-दृष्ट्वा स कुरुसौवीरसिन्धुवीरबलक्षयम् ॥ २३ ॥  
-सवर्मध्वजशस्त्रैश्च पतितैः संवृतां महीम्।  
-हस्त्यश्वरथदेहांश्च गतासून् प्रेक्ष्य सर्वशः ॥ २४ ॥  
+दृष्ट्वा स कुरु-सौवीर-सिन्धु-वीर-बल-क्षयम् ॥ २३ ॥  
+सवर्म-ध्वज-शस्त्रैश् च पतितैः संवृतां महीम्।  
+हस्त्य्-अश्वरथ-देहांश् च गतासून् प्रेक्ष्य सर्वशः ॥ २४ ॥  
 सूतपुत्रस्य संरम्भाद् दीप्तं वपुरजायत।
 </details>
 
@@ -615,7 +615,7 @@ Beholding that slaughter of the Kuru, the Sauvira, and the Sindhu heroes, and ma
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः क्रुद्धः शरानस्यन् सूतपुत्रो व्यरोचत ॥ २६ ॥  
-मध्यंदिनगतोऽर्चिष्मान् शरदीव दिवाकरः ।
+मध्यं-दिन-गतो ऽर्चिष्मान् शरदीव दिवाकरः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -703,7 +703,7 @@ Impelled by the force of his bow, those arrows urged by Karna, while coursing in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अग्निचक्रोपमं घोरं मण्डलीकृतमायुधम् ॥ २९ ॥  
-कर्णस्यासीन्महीपाल सव्यदक्षिणमस्यतः ।
+कर्णस्यासीन्महीपाल सव्य-दक्षिणम् अस्यतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -930,7 +930,7 @@ He stretched it so quickly that it seemed, like a second bow of Indra, incessant
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पर्वतं वारिधाराभिश्छादयन्निव तोयदः ॥ ३७ ॥  
+पर्वतं वारिधाराभिश् छादयन्न् इव तोयदः ॥ ३७ ॥  
 कर्णः प्राच्छादयत्‌ क्रुद्धो भीमं सायकवृष्टिभिः।
 </details>
 
@@ -1100,8 +1100,8 @@ Then those showers of (Karna's) arrows spread in the welkin, struck by Bhimasena
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कर्णस्य शरजालौघैर्भीमसेनस्य चोभयोः ।  
-अग्निस्फुलिङ्गसंस्पर्शैरञ्जोगतिभिराहवे ॥ ४४ ॥  
+कर्णस्य शरजालौघैर् भीम-सेनस्य चोभयोः ।  
+अग्नि-स्फुलिङ्ग-संस्पर्शैर् अञ्जोगतिभिर् आहवे ॥ ४४ ॥  
 तैस्तैः कनकपुङ्खानां द्यौरासीत् संवृता व्रजैः।
 </details>
 
@@ -1231,7 +1231,7 @@ Then, O sire, those arrowy showers shot by both of them, seemed to clash against
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्योन्यशरसंस्पर्शात् तयोर्मनुजसिंहयोः ॥ ४८ ॥  
+अन्योन्य-शर-संस्पर्शात् तयोर्मनुजसिंहयोः ॥ ४८ ॥  
 आकाशे भरतश्रेष्ठ पावकः समजायत।
 </details>
 
@@ -1298,7 +1298,7 @@ Then Karna, desirous of slaying Bhima, shot at him in rage many whetted arrows e
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तानन्तरिक्षे विशिखैस्त्रिधैकैकमशातयत् ॥ ५० ॥  
+तानन्तरिक्षे विशिखैस् त्रिधैकैक-मशातयत् ॥ ५० ॥  
 विशेषयन् सूतपुत्रं भीमस्तिष्ठेति चाब्रवीत्।
 </details>
 
@@ -1410,7 +1410,7 @@ And all the combatants, O king, ceased to fight, desirous of beholding the prowe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-देवर्षिसिद्धगन्धर्वाः साधु साध्वित्यपूजयन् ।  
+देवर्षिसिद्ध-गन्धर्वाः साधु साध्वित्यपूजयन् ।  
 मुमुचुः पुष्पवर्षं च विद्याधरगणास्तथा ॥ ५५ ॥
 </details>
 
@@ -1562,7 +1562,7 @@ Then the mighty-armed and heroic Bhima, excited with rage, shot at Adhiratha's s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनश्चासृजदुग्राणि शरवर्षाणि पाण्डवः ।  
-तस्य तान्याददे कर्णः सर्वाण्यस्त्राण्यभीतवत् ॥ ६१ ॥
+तस्य तान्याददे कर्णः सर्वाण्य् अस्त्राण्य् अभीत-वत् ॥ ६१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1586,7 +1586,7 @@ Radha's son, however, smiling, cut off that arrow, O king, of Pandu's son, howev
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युध्यमानस्य भीमस्य सूतपुत्रोऽस्त्रमायया ।  
+युध्यमानस्य भीमस्य सूत-पुत्रो ऽस्त्रमायया ।  
 तस्येषुधी धनुर्ज्यां च बाणैः संनतपर्वभिः ॥ ६२ ॥  
 रश्मीन् योक्त्राणि चाश्वानां क्रुद्धः कर्णोऽच्छिनन्मृधे।  
 तस्याश्वांश्च पुनर्हत्वा सूतं विव्याध पञ्चभिः ॥ ६३ ॥
@@ -1730,7 +1730,7 @@ The son of Pandu then once more shot showers of fierce shafts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स चर्मादत्त कौन्तेयो जातरूपपरिष्कृतम् ॥ ६८ ॥  
-खड्गं चान्यतरप्रेप्सुर्मृत्योरग्रे जयस्य वा।
+खड्गं चान्यतर-प्रेप्सुर् मृत्योर् अग्रे जयस्य वा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1763,7 +1763,7 @@ Excited with rage, the son of Radha then, whose splendour resembled that of the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदस्य तरसा क्रुद्धो व्यधमच्चर्म सुप्रभम् ॥ ६९ ॥  
-शरैर्बहुभिरत्युग्रैः प्रहसन्निव भारत ।
+शरैर् बहुभिर् अत्युग्रैः प्रहसन्निव भारत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1855,7 +1855,7 @@ That large sword, cutting off the stringed bow of the Suta's son, fell down on t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रहस्याधिरथिरन्यदादाय कार्मुकम् ॥ ७२ ॥  
+ततः प्रहस्याधिरथिर् अन्यद् आदाय कार्मुकम् ॥ ७२ ॥  
 शत्रुघ्नं समरे क्रुद्धो दृढज्यं वेगवत्तरम्।  
 व्यायच्छत्‌ स शरान् कर्णः कुन्तीपुत्रजिघांसया ॥ ७३ ॥  
 सहस्रशो महाराज रुक्मपुङ्खान् सुतेजनान्।
@@ -2101,7 +2101,7 @@ Karna, however, with his shafts, cut off that elephant held by Bhima. The son of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोरासीत् सम्प्रहारः क्रुद्धयोर्नरसिंहयोः ॥ ८१ ॥  
+तयोरासीत् सम्प्रहारः क्रुद्धयोर् नर-सिंहयोः ॥ ८१ ॥  
 अमृष्यमाणयोः संख्ये देवदानवयोरिव ।
 </details>
 
@@ -2177,7 +2177,7 @@ Karna, however, with his shafts, cut off that elephant held by Bhima. The son of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यवस्थानमथाकाङ्क्षन् धनंजयशरैर्हतम् ।  
+व्यवस्थानम् अथाकाङ्क्षन् धनंजयशरैर्हतम् ।  
 उद्यम्य कुञ्जरं पार्थस्तस्थौ परपुरंजयः ॥ ८५ ॥  
 महौषधिसमायुक्तं हनूमानिव पर्वतम् ।
 </details>
@@ -2296,7 +2296,7 @@ Bhima also, raising his fierce fists that were endued with the force of the thun
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमेवं व्याकुलं भीमं भूयो भूयः शितैः शरैः।  
-मूर्च्छयाभिपरीताङ्गमकरोत् सूतनन्दनः ॥ ९१ ॥
+मूर्च्छयाभिपरीताङ्ग-मकरोत् सूतनन्दनः ॥ ९१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2641,7 +2641,7 @@ And as he stood there in weakness, Karna once more touched him with the bow.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योद्धव्यं मारिषान्यत्र न योद्धव्यं च मादृशैः।  
-मादृशैर्युध्यमानानामेतच्चान्यच्च विद्यते ॥ १०४ ॥
+मादृशैर् युध्यमानानामेतच्चान्यच् च विद्यते ॥ १०४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2883,7 +2883,7 @@ Those arrows adorned with gold, shot by Partha's arms and issuing out of Gandiva
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भुजङ्गैरिवाविष्टैर्गाण्डीवप्रेषितैः शरैः ॥ ११३ ॥  
+स भुजङ्गैरिवाविष्टैर् गाण्डीव-प्रेषितैः शरैः ॥ ११३ ॥  
 भीमसेनादपासेधत् सूतपुत्रं धनंजयः ।
 </details>
 
@@ -2977,7 +2977,7 @@ Bhimasena also, O bull among men, mounting upon Satyaki's car, proceeded in that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः कर्णं समुद्दिश्य त्वरमाणो धनंजयः ॥ ११६ ॥  
-नाराचां क्रोधताम्राक्षः प्रैषीन्मृत्युमिवान्तकः ।
+नाराचां क्रोधताम्राक्षः प्रैषीन् मृत्युम् इवान्तकः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3100,8 +3100,8 @@ Then Arjuna, excited with wrath, pierced the son of Drona with four and sixty ar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु मत्तगजाकीर्णमनीकं रथसंकुलम् ॥ १२० ॥  
-तूर्णमभ्याविशद् द्रौणिर्धनंजयशरार्दितः ।
+स तु मत्त-गजाकीर्णमनीकं रथसंकुलम् ॥ १२० ॥  
+तूर्णमभ्याविशद् द्रौणिर्धनं-जय-शरार्दितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -3193,8 +3193,8 @@ Then, the mighty Dhananjaya followed from behind the son of Drona who had not re
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विदार्य देहान् नाराचैर्नरवारणवाजिनाम् ॥ १२३ ॥  
-कङ्कबर्हिणवासोभिर्बलं व्यधमदर्जुनः ।
+विदार्य देहान् नाराचैर् नर-वारण-वाजिनाम् ॥ १२३ ॥  
+कङ्क-बर्हिण-वासोभिर्बलं व्यधमदर्जुनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

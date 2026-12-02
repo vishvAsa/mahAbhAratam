@@ -52,7 +52,7 @@ _संजय कहते हैं—_ भारत! जब रात बी�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं द्रोणदुर्योधनबाह्लिकाश्च  
+तं द्रोण–दुर्योधन-बाह्लिकाश् च  
 तथैव दुर्मर्षणचित्रसेनौ ।  
 जयद्रथश्चातिबलो बलौघै-  
 र्नृपास्तथान्ये प्रययुः समन्तात् ॥ २ ॥
@@ -82,7 +82,7 @@ Sanjaya said,--"When the night passed away, O Bharata, the high-souled Bhishma, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तैर्महद्भिश्च महारथैश्च  
-तेजस्विभिर्वीर्यवद्भिश्च राजन् ।  
+तेजस्विभिर् वीर्यवद्भिश् च राजन् ।  
 रराज राजा स तु राजमुख्यै-  
 र्वृतः स देवैरिव वज्रपाणिः ॥ ३ ॥
 </details>
@@ -112,7 +112,7 @@ And surrounded by those great and mighty car-warriors endued with great prowess 
 
 तस्मिन्ननीकप्रमुखे विषक्ता  
 दोधूयमानाश्च महापताकाः ।  
-सुरक्तपीतासितपाण्डुराभा  
+सुरक्त-पीतासित–पाण्डुराभा  
 महागजस्कन्धगता विरेजुः ॥ ४ ॥
 </details>
 
@@ -140,8 +140,8 @@ And the magnificent standards on the backs of the elephants stationed in front o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा वाहिनी शान्तनवेन गुप्ता  
-महारथैर्वारणवाजिभिश्च ।  
-बभौ सविद्युत्स्तनयित्नुकल्पा  
+महारथैर् वारण-वाजिभिश् च ।  
+बभौ सविद्युत्स्तनयित्नु-कल्पा  
 जलागमे द्यौरिव जातमेघा ॥ ५ ॥
 </details>
 
@@ -199,8 +199,8 @@ Pervaded by diverse kinds of forces possessed of great strength, and having in i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं व्यालनानाविधगूढसारं  
-गजाश्वपादातरथौघपक्षम् ।  
+तं व्याल-नाना-विध-गूढ-सारं  
+गजाश्व-पादातरथौघपक्षम् ।  
 व्यूहं महामेघसमं महात्मा  
 ददर्श दूरात् कपिराजकेतुः ॥ ७ ॥
 </details>
@@ -300,7 +300,7 @@ And all the Kauravas with thy sons, beholding that ape-bannered (warrior) with h
 प्रकर्षता गुप्तमुदायुधेन  
 किरीटिना लोकमहारथेन ।  
 तं व्यूहराजं ददृशुस्त्वदीया-  
-श्चतुश्चतुर्व्यालसहस्रकर्णम् ॥ १० ॥
+श्चतुश्-चतुर्-व्याल-सहस्र-कर्णम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,7 +396,7 @@ Then (innumerable) bows of loud twang, stretched by heroic warriors with shaft f
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शङ्खस्वनास्तूर्यरथस्वनाश्च  
+शङ्ख-स्वनास्तूर्य-रथ-स्वनाश् च  
 सर्वेष्वनीकेषु ससिंहनादाः ।  
 ततः सबाणानि महास्वनानि  
 विस्फार्यमाणानि धनूंषि वीरैः ॥ १३ ॥
@@ -422,8 +422,8 @@ Then (innumerable) bows of loud twang, stretched by heroic warriors with shaft f
 
 क्षणेन भेरीपणवप्रणादा-  
 नन्तर्दधुः शङ्खमहास्वनाश्च ।  
-तच्छङ्खशब्दावृतमन्तरिक्ष-  
-मुद्धूतभीमाद्भुतरेणुजालम् ॥ १४ ॥
+तच्छङ्खशब्दावृतम् अन्तरिक्ष-  
+मुद्धूत-भीमाद्भुतरेणु जालम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -492,11 +492,11 @@ And beholding that canopy the brave warriors all rushed impetuously (to battle).
 
 गजो गजेनाभिहतः पपात  
 पदातिना चाभिहतः पदातिः ।  
-आवर्तमानान्यभिवर्तमानै-  
-र्घोरीकृतान्यद्भुतदर्शनानि ।  
+आवर्तमानान् यभिवर्तमानै-  
+र्घोरीकृतान् यद्भुतदर्शनानि ।  
 प्रासैश्च खड्‌गैश्च समाहतानि  
 सदश्ववृन्दानि सदश्ववृन्दैः ॥ १६ ॥  
-सुवर्णतारागणभूषितानि  
+सुवर्णतारागण-भूषितानि  
 सूर्यप्रभाभानि शरावराणि ।  
 विदार्यमाणानि परश्वधैश्च  
 प्रासैश्च खड्‌गैश्च निपेतुरुर्व्याम् ॥ १७ ॥
@@ -544,7 +544,7 @@ And all this seemed exceedingly wonderful.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजैर्विषाणैर्वरहस्तरुग्णाः  
+गजैर् विषाणैर् वर–हस्तरुग्णाः  
 केचित् ससूता रथिनः प्रपेतुः।  
 गजर्षभाश्चापि रथर्षभेण  
 निपातिता बाणहताः पृथिव्याम् ॥ १८ ॥
@@ -579,10 +579,10 @@ And excellent shields decked with golden stars and possessed of solar effulgence
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजौघवेगोद्धतसादितानां  
+गजौघ-वेगोद्धत-सादितानां  
 श्रुत्वा विषेदुः सहसा मनुष्याः।  
 आर्तस्वनं सादिपदातियूनां  
-विषाणगात्रावरताडितानाम् ॥ १९ ॥
+विषाण-गात्रावर-ताडितानाम् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -609,7 +609,7 @@ And excellent shields decked with golden stars and possessed of solar effulgence
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्भ्रान्तनागाश्वरथे मुहूर्ते  
+सम्भ्रान्त-नागाश्व-रथे मुहूर्ते  
 महाक्षये सादिपदातियूनाम् ।  
 महारथैः सम्परिवार्यमाणो  
 ददर्श भीष्मः कपिराजकेतुम् ॥ २० ॥
@@ -644,9 +644,9 @@ And excellent shields decked with golden stars and possessed of solar effulgence
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं पञ्चतालोच्छ्रिततालकेतुः  
-सदश्ववेगाद्भुतवीर्ययानः ।  
-महास्त्रबाणाशनिदीप्तिमन्तं  
+तं पञ्च-तालोच्छ्रित-ताल-केतुः  
+सदश्व-वेगाद्भुत-वीर्ययानः ।  
+महास्त्र-बाणाशनिदीप्तिमन्तं  
 किरीटिनं शान्तनवोऽभ्यधावत् ॥ २१ ॥
 </details>
 
@@ -717,7 +717,7 @@ And so against that son of Indra who was like unto Indra himself, rushed many (o
 ततो रथानां प्रमुखादुपेत्य  
 सर्वास्त्रवित् काञ्चनचित्रवर्मा ।  
 जवेन शूरोऽभिससार सर्वां-  
-स्तानर्जुनस्यात्मसुतोऽभिमन्युः ॥ २३ ॥
+स्तानर्जुनस्यात्म-सुतो ऽभिमन्युः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -751,7 +751,7 @@ Then the heroic Abhimanyu, the son of Arjuna, conversant with all weapons and ca
 
 तेषां महास्त्राणि महारथाना-  
 मसह्यकर्मा विनिहत्य कार्ष्णिः ।  
-बभौ महामन्त्रहुतार्चिमाली  
+बभौ महा-मन्त्र-हुतार्चिम् आली  
 सदोगतः सन् भगवानिवाग्निः ॥ २४ ॥
 </details>
 
@@ -819,7 +819,7 @@ Then Bhishma of mighty energy, creating in that battle a very river whose waters
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रहस्याद्भुतविक्रमेण  
+ततः प्रहस्याद्भुत-विक्रमेण  
 गाण्डीवमुक्तेन शिलाशितेन ।  
 विपाठजालेन महास्त्रजालं  
 विनाशयामास किरीटमाली ॥ २६ ॥
@@ -857,7 +857,7 @@ And that high-souled warrior having the prince of apes on his banner, of feats i
 तमुत्तमं सर्वधनुर्धराणा-  
 मसक्तकर्मा कपिराजकेतुः ।  
 भीष्मं महात्माभिववर्ष तूर्णं  
-शरौघजालैर्विमलैश्च भल्लैः ॥ २७ ॥
+शरौघ-जालैर् विमलैश् च भल्लैः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -49,7 +49,7 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परमं परमात्मानं देवमक्षयमव्ययम् ।  
-विष्णुमव्यक्तसंस्थानं विदुस्तं देवसत्तमम् ॥ २ ॥
+विष्णुम् अव्यक्त-संस्थानं विदुस्तं देवसत्तमम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -94,7 +94,7 @@ By obtaining purity, a person succeeds in arriving at the knowledge of the Supre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रोधात् काममवाप्याथ लोभमोहौ च मानवाः।  
-मानदर्पावहङ्कारमहङ्कारात् ततः क्रियाः ॥ ४ ॥
+मान-दर्पावहङ्कारमहङ्कारात् ततः क्रियाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -118,8 +118,8 @@ From desire spring cupidity and delusion and vanity and pride and selfishness. F
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्रियाभिः स्नेहसम्बन्धात्स्नेहाच्छोकमनन्तरम् ।  
-सुखदुःखक्रियारम्भाज्जन्माजन्मकृतक्षणाः ॥ ५ ॥
+क्रियाभिः स्नेह-सम्बन्धात्स्नेहाच्छोकम् अनन्तरम् ।  
+सुख-दुःख-क्रियारम्भाज्जन्माजन्म-कृत-क्षणाः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -163,8 +163,8 @@ In consequence of the obligation of birth, the liability is incurred of a reside
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तृष्णाभिभूतस्तैर्बद्धस्तानेवाभिपरिप्लवन् ।  
-संसारतन्त्रवाहिन्यस्तत्र बुद्ध्येत योषितः ॥ ७ ॥
+तृष्णाभिभूतस् तैर् बद्धस् तान् एवाभिपरिप्लवन् ।  
+संसार-तन्त्र-वाहिन्यस् तत्र बुद्ध्येत योषितः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -221,7 +221,7 @@ By their nature, women are Kshetra, and men are Kshetrajna in respect of attribu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृत्या ह्येता घोररूपा मोहयन्त्यविचक्षणान्।  
+कृत्या ह्येता घोररूपा मोहयन्त्य-विचक्षणान्।  
 रजस्यन्तर्हिता मूर्तिरिन्द्रियाणां सनातनी ॥ ९ ॥
 </details>
 
@@ -247,8 +247,8 @@ They are the eternal embodiment of the senses. In consequence of the keen desire
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात्‌ तदात्मकाद् रागाद् बीजाज्जायन्ति जन्तवः।  
-स्वदेहजानस्वसंज्ञान् यद्वदङ्गात् कृमींस्त्यजेत् ।  
-स्वसंज्ञानस्वकांस्तद्वत्‌ सुतसंज्ञान्‌ कृमींस्त्यजेत् ॥ १० ॥
+स्व-देहजानस्व-संज्ञान् यद्वदङ्गात् कृमींस्त्यजेत् ।  
+स्व-संज्ञान-स्वकांस् तद्वत्‌ सुतसंज्ञान्‌ कृमींस्त्यजेत् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -294,7 +294,7 @@ From the vital seed as from sweat (and other filth) creatures spring from the bo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रजस्तमसि पर्यस्तं सत्त्वं च रजसि स्थितम्।  
-ज्ञानाधिष्ठानमव्यक्तं बुद्ध्यहङ्कारलक्षणम् ॥ १२ ॥
+ज्ञानाधिष्ठानम् अव्यक्तं बुद्ध्य्-अहङ्कार-लक्षणम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -344,7 +344,7 @@ That, again, which is the seed of such knowledge is called the Jiva (or Chit-Sou
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रमत्ययं यथा स्वप्ने मनसा देहवानिव।  
-कर्मगर्भैर्गुणैर्देही गर्भे तदुपलभ्यते ॥ १४ ॥
+कर्म-गर्भैर् गुणैर् देही गर्भे तदुपलभ्यते ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -388,7 +388,7 @@ As in a dream the Soul sports as if invested with a body which, of course, is du
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शब्दरागाच्छ्रोत्रमस्य जायते भावितात्मनः ।  
+शब्द-रागाच् छ्रोत्रमस्य जायते भावितात्मनः ।  
 रूपरागात् तथा चक्षुर्घ्राणं गन्धचिकीर्षया ॥ १६ ॥
 </details>
 
@@ -413,7 +413,7 @@ Whatever senses while it is there, are awakened by past acts as the operating ca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्पर्शने त्वक् तथा वायुः प्राणापानव्यपाश्रयः।  
+स्पर्शने त्वक् तथा वायुः प्राणापान-व्यपाश्रयः।  
 व्यानोदानौ समानश्च पञ्चधा देहयापनम् ॥ १७ ॥
 </details>
 
@@ -441,7 +441,7 @@ He that is conversant with sorrow's end attains to Emancipation.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संजातैर्जायते गात्रैः कर्मजैर्वर्ष्मणा वृतः।  
-दुःखाद्यन्तैर्दुःखमध्यैर्नरः शारीरमानसैः ॥ १८ ॥
+दुःखाद्य्-अन्तैर् दुःख-मध्यैर् नरः शारीरमानसैः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -460,7 +460,7 @@ He that is conversant with sorrow's end attains to Emancipation.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दुःखं विद्यादुपादानादभिमानाच्च वर्धते ।  
+दुःखं विद्याद् उपादानाद् अभिमानाच् च वर्धते ।  
 त्यागात्‌ तेभ्यो निरोधः स्यान्निरोधज्ञो विमुच्यते ॥ १९ ॥
 </details>
 
@@ -486,7 +486,7 @@ Both the origin and the destruction of the senses rest in the attribute of Passi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इन्द्रियाणां रजस्येव प्रलयप्रभवावुभौ ।  
-परीक्ष्य संचरेद् विद्वान् यथावच्छास्त्रचक्षुषा ॥ २० ॥
+परीक्ष्य संचरेद् विद्वान् यथावच्छास्त्र-चक्षुषा ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -510,7 +510,7 @@ The man of wisdom should act with proper scrutiny with the aid of the eye consti
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ज्ञानेन्द्रियाणीन्द्रियार्थान्नोपसर्पन्त्यतर्षुलम् ।  
+ज्ञानेन्द्रियाणीन्द्रियार्थान्नोपसर्पन्त्य् अतर्षुलम् ।  
 हीनैश्च करणैर्देही न देहं पुनरर्हति ॥ २१ ॥
 </details>
 

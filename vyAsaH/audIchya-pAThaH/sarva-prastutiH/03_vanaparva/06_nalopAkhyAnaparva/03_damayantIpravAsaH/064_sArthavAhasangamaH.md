@@ -53,8 +53,8 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहद्वीपिरुरुव्याघ्रमहिषर्क्षगणैर्युतम् ।  
-नानापक्षिगणाकीर्णं म्लेच्छतस्करसेवितम् ॥ २ ॥
+सिंहद्वीपिरुरु-व्याघ्रमहिषर्क्ष-गणैर् युतम् ।  
+नानापक्षिगणाकीर्णं म्लेच्छतस्कर-सेवितम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -78,12 +78,12 @@ And it abounded with lions, and leopards, and Rurus and tigers, and buffaloes, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शालवेणुधवाश्वत्थतिन्दुकेङ्‌गुदकिंशुकैः ।  
-अर्जुनारिष्टसंछन्नं स्यन्दनैश्च सशाल्मलैः ॥ ३ ॥  
-जम्ब्वाम्रलोध्रखदिरसालवेत्रसमाकुलम् ।  
-पद्मकामलकप्लक्षकदम्बोदुम्बरावृतम् ॥ ४ ॥  
-बदरीबिल्वसंछन्नं न्यग्रोधैश्च समाकुलम् ।  
-प्रियालतालखर्जूरहरीतकबिभीतकैः ॥ ५ ॥
+शाल-वेणुधवाश्वत्थ-तिन्दुकेङ्‌गुदकिंशुकैः ।  
+अर्जुनारिष्ट-संछन्नं स्यन्दनैश्च सशाल्मलैः ॥ ३ ॥  
+जम्ब्वाम्रलोध्रख-दिरसाल-वेत्र-समाकुलम् ।  
+पद्म-कामलक-प्लक्षक-दम्बोदुम्बरावृतम् ॥ ४ ॥  
+बदरी-बिल्व-संछन्नं न्यग्रोधैश्च समाकुलम् ।  
+प्रियालताल–खर्जूरहरीतकबिभीतकैः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -122,7 +122,7 @@ And it contained Salas, and bamboos and Dhavas, and Aswatthas, and Tindukas and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नानाधातुशतैर्नद्धान् विविधानपि चाचलान् ।  
-निकुञ्जान् परिसंघुष्टान् दरीश्चाद्भुतदर्शनाः ॥ ६ ॥
+निकुञ्जान् परिसंघुष्टान् दरीश् चाद्भुत-दर्शनाः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -155,7 +155,7 @@ And the princess of Vidarbha saw many mountains containing ores of various kinds
 नदीः सरांसि वापीश्च विविधांश्च मृगद्विजान्।  
 सा बहून् भीमरूपांश्च पिशाचोरगराक्षसान् ॥ ७ ॥  
 पल्वलानि तडागानि गिरिकूटानि सर्वशः।  
-सरितो निर्झराश्चैव ददर्शाद्भुतदर्शनान् ॥ ८ ॥
+सरितो निर्झराश्चैव ददर्शाद्भुत-दर्शनान् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -270,7 +270,7 @@ And the royal daughter of Bhima, distressed only at her separation from her lord
 
 व्यूढोरस्क महाबाहो नैषधानां जनाधिप।  
 क्व नु राजन् गतोऽस्यद्य विसृज्य विजने वने ॥ १३ ॥  
-अश्वमेधादिभिर्वीर क्रतुभिर्भूरिदक्षिणैः ।  
+अश्वमेधादिभिर्वीर क्रतुभिर् भूरि-दक्षिणैः ।  
 कथमिष्ट्वा नरव्याघ्र मयि मिथ्या प्रवर्तसे ॥ १४ ॥
 </details>
 
@@ -493,7 +493,7 @@ O Nala!
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृशां दीनां विवर्णां च मलिनां वसुधाधिप।  
-वस्त्रार्धप्रावृतामेकां विलपन्तीमनाथवत् ॥ २३ ॥  
+वस्त्रार्ध-प्रावृतामेकां विलपन्तीमनाथवत् ॥ २३ ॥  
 यूथभ्रष्टामिवैकां मां हरिणीं पृथुलोचन।  
 न मानयसि मामार्य रुदन्तीमरिकर्शन ॥ २४ ॥
 </details>
@@ -667,8 +667,8 @@ O king of the earth, O respected one, O represser of foes, O thou of large eyes,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अरण्यराडयं श्रीमांश्चतुर्दंष्ट्रो महाहनुः ॥ ३१ ॥  
-शार्दूलोऽभिमुखोऽभ्येति व्रजाम्येनमशङ्किता ।  
-भवान् मृगाणामधिपस्त्वमस्मिन् कानने प्रभुः ॥ ३२ ॥
+शार्दूलो ऽभिमुखो ऽभ्येति व्रजाम्येनमशङ्किता ।  
+भवान् मृगाणाम् अधिपस्त्वम् अस्मिन् कानने प्रभुः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -794,8 +794,8 @@ Do thou, O king of beasts, comfort me (with news of Nala) if thou hast seen him.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इमं शिलोच्चयं पुण्यं शृङ्गैर्बहुभिरुच्छ्रितैः।  
-विराजद्भिरिवानेकैर्नैकवर्णैर्मनोरमैः ॥ ३७ ॥
+इमं शिलोच्चयं पुण्यं शृङ्गैर् बहुभिर् उच्छ्रितैः।  
+विराजद्भिरिवानेकैर् नैक-वर्णैर् मनो-रमैः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -846,8 +846,8 @@ Do thou, O king of beasts, comfort me (with news of Nala) if thou hast seen him.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहशार्दूलमातङ्गवराहर्क्षमृगायुतम् ।  
-पतत्त्रिभिर्बहुविधैः समन्तादनुनादितम् ॥ ३९ ॥
+सिंह-शार्दूलमातङ्ग-वराहर्क्ष-मृगायुतम् ।  
+पतत्त्रिभिर् बहु-विधैः समन्तादनुनादितम् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -872,8 +872,8 @@ Do thou, O king of beasts, comfort me (with news of Nala) if thou hast seen him.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किंशुकाशोकबकुलपुन्नागैरुपशोभितम् ।  
-कर्णिकारधवप्लक्षैः सुपुष्पैरुपशोभितम् ॥ ४० ॥
+किंशुकाशोक-बकुल-पुन्नागैर् उपशोभितम् ।  
+कर्णिकार–धवप्लक्षैः सुपुष्पैरुपशोभितम् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -942,7 +942,7 @@ O refuge (of the distressed)! O highly auspicious one! I bow to thee, O pillar o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रणमाम्यभिगम्याहं राजपुत्रीं निबोध माम्।  
+प्रणमाम्य् अभिगम्याहं राजपुत्रीं निबोध माम्।  
 राज्ञः स्नुषां राजभार्यां दमयन्तीति विश्रुताम् ॥ ४३ ॥
 </details>
 
@@ -974,7 +974,7 @@ Know me for a king's daughter, and a king's daughter-in-law, and king's consort,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा विदर्भाधिपतिः पिता मम महारथः।  
-भीमो नाम क्षितिपतिश्चातुर्वर्ण्यस्य रक्षिता ॥ ४४ ॥
+भीमो नाम क्षिति-पतिश् चातुर्वर्ण्यस्य रक्षिता ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -994,7 +994,7 @@ Know me for a king's daughter, and a king's daughter-in-law, and king's consort,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजसूयाश्वमेधानां क्रतूनां दक्षिणावताम् ।  
-आहर्ता पार्थिवश्रेष्ठः पृथुचार्वञ्चितेक्षणः ॥ ४५ ॥
+आहर्ता पार्थिवश्रेष्ठः पृथुचार्व्-अञ्चितेक्षणः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1019,7 +1019,7 @@ That best of kings celebrated the Rajasuya and Aswamedha sacrifices, with profus
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मण्यः साधुवृत्तश्च सत्यवागनसूयकः ।  
-शीलवान् वीर्यसम्पन्नः पृथुश्रीर्धर्मविच्छुचिः ॥ ४६ ॥
+शीलवान् वीर्यसम्पन्नः पृथु–श्रीर् धर्म-विच्छुचिः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1044,7 +1044,7 @@ That best of kings celebrated the Rajasuya and Aswamedha sacrifices, with profus
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्यग् गोप्ता विदर्भाणां निर्जितारिगणः प्रभुः।  
-तस्य मां विद्धि तनयां भगवंस्त्वामुपस्थिताम् ॥ ४७ ॥
+तस्य मां विद्धि तनयां भगवंस् त्वाम् उपस्थिताम् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1391,8 +1391,8 @@ O king, I am frightened. Do thou, O virtuous one, comfort me.'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वसिष्ठभृग्वत्रिसमैस्तापसैरुपशोभितम् ।  
-नियतैः संयताहारैर्दमशैचसमन्वितैः ॥ ६२ ॥
+वसिष्ठभृग्वत्रि-समैस् तापसैर् उपशोभितम् ।  
+नियतैः संयता-हारैर् दमशैचसमन्वितैः ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1422,8 +1422,8 @@ And saluting those ascetics grown old in practising austerities, she stood in an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अब्भक्षैर्वायुभक्षैश्च पत्राहारैस्तथैव च ।  
-जितेन्द्रियैर्महाभागैः स्वर्गमार्गदिदृक्षुभिः ॥ ६३ ॥
+अब्भक्षैर् वायु-भक्षैश् च पत्राहारैस्तथैव च ।  
+जितेन्द्रियैर् महाभागैः स्वर्ग-मार्गदिदृक्षुभिः ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1454,8 +1454,8 @@ And is it well with the beasts and birds of this asylum?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वल्कलाजिनसंवीतैर्मुनिभिः संयतेन्द्रियैः ।  
-तापसाध्युषितं रम्यं ददर्शाश्रममण्डलम् ॥ ६४ ॥
+वल्क-लाजिन-संवीतैर् मुनिभिः संयतेन्द्रियैः ।  
+तापसाध्युषितं रम्यं ददर्शाश्रम-मण्डलम् ॥ ६४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1757,7 +1757,7 @@ The wise ruler of the Nishadhas, Nala by name, of great celebrity, heroic, and e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गोप्ता निषधवंशस्य महातेजा महाबलः।  
-सत्यवान् धर्मवित् प्राज्ञः सत्यसंधोऽरिमर्दनः ॥ ७९ ॥  
+सत्यवान् धर्मवित् प्राज्ञः सत्य-संधो ऽरिमर्दनः ॥ ७९ ॥  
 ब्रह्मण्यो दैवतपरः श्रीमान् परपुरंजयः।  
 नलो नाम नृपश्रेष्ठो देवराजसमद्युतिः ॥ ८० ॥  
 मम भर्ता विशालाक्षः पूर्णेन्दुवदनोऽरिहा।  
@@ -1792,7 +1792,7 @@ The celebrator of great sacrifices, versed in the Vedas and their branches, the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सपत्नानां मृधे हन्ता रविसोमसमप्रभः।  
-स कैश्चिन्निकृतिप्रज्ञैरनार्यैरकृतात्मभिः ॥ ८२ ॥  
+स कैश्चिन्निकृति-प्रज्ञैरनार्यैरकृतात्मभिः ॥ ८२ ॥  
 आहूय पृथिवीपालः सत्यधर्मपरायणः ।  
 देवने कुशलैर्जिह्मैर्हृतं राज्यं वसूनि च ॥ ८३ ॥
 </details>
@@ -1821,7 +1821,7 @@ That king devoted to truth and religion was summoned to dice by certain deceitfu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य मामवगच्छध्वं भार्यां राजर्षभस्य वै।  
-दमयन्तीति विख्यातां भर्तुर्दर्शनलालसाम् ॥ ८४ ॥
+दमयन्तीति विख्यातां भर्तुर्-दर्शनलालसाम् ॥ ८४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2033,7 +2033,7 @@ O daughter of Bhima, thou wilt behold Nala, the lord of the Nishadhas, the slaye
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विमुक्तं सर्वपापेभ्यः सर्वरत्नसमन्वितम् ।  
+विमुक्तं सर्वपापेभ्यः सर्व-रत्न-समन्वितम् ।  
 तदेव नगरं श्रेष्ठं प्रशासतमरिंदमम् ॥ ९४ ॥  
 द्विषतां भयकर्तारं सुहृदां शोकनाशनम्।  
 पति द्रक्ष्यसि कल्याणि कल्याणाभिजनं नृपम् ॥ ९५ ॥
@@ -2076,7 +2076,7 @@ And O blessed lady, thou wilt behold the king--thy lord--freed from all sins and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमुक्त्वा नलस्येष्टां महिषीं पार्थिवात्मजाम्।  
-अन्तर्हितास्तापसास्ते साग्निहोत्राश्रमास्तथा ॥ ९६ ॥
+अन्तर्हितास्तापसास्ते साग्निहोत्राश्रमास् तथा ॥ ९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2112,7 +2112,7 @@ And O blessed lady, thou wilt behold the king--thy lord--freed from all sins and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा दृष्ट्वा महदाश्चर्यं विस्मिता ह्यभवत् तदा।  
-दमयन्त्यनवद्याङ्गी वीरसेननृपस्नुषा ॥ ९७ ॥
+दमयन्त्य् अनवद्याङ्गी वीरसेननृपस्नुषा ॥ ९७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2306,8 +2306,8 @@ Hast thou seen my beloved husband, the ruler of the Nishadhas, clad in half a pi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकवस्त्रार्धसंवीतं सुकुमारतनुत्वचम् ।  
-व्यसनेनार्दितं वीरमरण्यमिदमागतम् ॥ १०६ ॥
+एकवस्त्रार्ध-संवीतं सुकुमारतनुत्वचम् ।  
+व्यसनेनार्दितं वीरमरण्यम् इदम् आगतम् ॥ १०६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2388,10 +2388,10 @@ O Asoka, vindicate thy name, for Asoka meaneth destroyer of grief. And going rou
 
 सा ददर्श नगान् नैकान् नैकाश्च सरितस्तथा।  
 नैकांश्च पर्वतान् रम्यान् नैकांश्च मृगपक्षिणः ॥ १०९ ॥  
-कन्दरांश्च नितम्बांश्च नदीश्चाद्भुतदर्शनाः ।  
+कन्दरांश्च नितम्बांश्च नदीश् चाद्भुत-दर्शनाः ।  
 ददर्श तान् भीमसुता पतिमन्वेषती तदा ॥ ११० ॥  
 गत्वा प्रकृष्टमध्वानं दमयन्ती शुचिस्मिता।  
-ददर्शाथ महासार्थं हस्त्यश्वरथसंकुलम् ॥ १११ ॥  
+ददर्शाथ महासार्थं हस्त्य्-अश्वरथ-संकुलम् ॥ १११ ॥  
 उत्तरन्तं नदीं रम्यां प्रसन्नसलिलां शुभाम्।  
 सुशीततोयां विस्तीर्णां ह्रदिनीं वेतसैर्वृताम् ॥ ११२ ॥
 </details>
@@ -2423,8 +2423,8 @@ O Asoka, vindicate thy name, for Asoka meaneth destroyer of grief. And going rou
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रोद्‌घुष्टां क्रौञ्चकुररैश्चक्रवाकोपकूजिताम् ।  
-कूर्मग्राहझषाकीर्णां विपुलद्वीपशोभिताम् ॥ ११३ ॥
+प्रोद्‌घुष्टां क्रौञ्चकुररैश् चक्र-वाकोपकूजिताम् ।  
+कूर्म-ग्राहझषाकीर्णां विपुलद्वीपशोभिताम् ॥ ११३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2724,7 +2724,7 @@ The ruler of the Vidarbhas is my father, and my husband is the lord of the Nisha
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि जानीत नृपतिं क्षिप्रं शंसत मे प्रियम्।  
-नलं पुरुषशार्दूलममित्रगणसूदनम् ॥ १२६ ॥
+नलं पुरुष-शार्दूलममित्र-गण-सूदनम् ॥ १२६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2800,7 +2800,7 @@ O illustrious lady, I have not seen any man of the name of Nala.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कुञ्जरद्वीपिमहिषशार्दूलर्क्षमृगानपि ।  
+कुञ्जरद्वीपिमहिष-शार्दूलर्क्ष-मृगान् अपि ।  
 पश्याम्यस्मिन् वने कृत्स्ने ह्यमनुष्यनिषेविते ॥ १२९ ॥
 </details>
 
@@ -2851,7 +2851,7 @@ Except thee, I have not met with any man or woman here, so help us now Manibhadr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 साब्रवीद् वणिजः सर्वान् सार्थवाहं च तं ततः।  
-क्व नु यास्यति सार्थोऽयमेतदाख्यातुमर्हसि ॥ १३१ ॥
+क्व नु यास्यति सार्थो ऽयमेतद् आख्यातुम् अर्हसि ॥ १३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -288,7 +288,7 @@ That noise proceeded to the utmost verge of every point of the compass.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सोऽतित्वरः कृष्णो विवेशान्तःपुरं तदा।  
-युयुधानद्वितीयो वै व्यथितेन्द्रियमानसः ॥ ११ ॥
+युयुधानद्वितीयो वै व्यथितेन्द्रिय-मानसः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,7 +312,7 @@ Soon, however, (when it was known that the prince was bereft of life), that nois
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्त्वरितमायान्तीं ददर्श स्वां पितृष्वसाम्।  
+ततस् त्वरितमायान्तीं ददर्श स्वां पितृष्वसाम्।  
 क्रोशन्तीमभिधावेति वासुदेवं पुनः पुनः ॥ १२ ॥
 </details>
 
@@ -734,7 +734,7 @@ All of them, with eyes rendered muddy by tears, repeatedly exclaimed, saying, 'A
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्ते ततः कुन्तीं पर्यगृह्णाज्जनार्दनः।  
+एवमुक्ते ततः कुन्तीं पर्यगृह्णाज् जनार्दनः।  
 भूमौ निपतितां चैनां सान्त्वयामास भारत ॥ २९ ॥
 </details>
 

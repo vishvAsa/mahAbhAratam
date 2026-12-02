@@ -115,7 +115,7 @@ And, if I deserve thy favour, and if thou hast kindness for the Kurus, do thou e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयमायाति वै राजन् मैत्रेयो भगवानृषिः।  
-अन्विष्य पाण्डवान् भ्रातॄनिहैत्यस्मद्दिदृक्षया ॥ ४ ॥
+अन्विष्य पाण्डवान् भ्रातॄनिहैत्यस्मद्-दिदृक्षया ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -235,7 +235,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्घ्याद्याभिः क्रियाभिर्वै विश्रान्तं मुनिसत्तमम्।  
-प्रश्रयेणाब्रवीद् राजा धृतराष्ट्रोऽम्बिकासुतः ॥ ८ ॥
+प्रश्रयेणाब्रवीद् राजा धृतराष्ट्रो ऽम्बिकासुतः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -296,7 +296,7 @@ And king Dhritarashtra, the son of Amvika, in words of respect thus addressed th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समये स्थातुमिच्छन्ति कच्चिच्च भरतर्षभाः।  
-कच्चित्‌ कुरूणां सौभ्रात्रमव्युच्छिन्नं भविष्यति ॥ १० ॥
+कच्चित्‌ कुरूणां सौभ्रात्रम् अव्युच्छिन्नं भविष्यति ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -325,7 +325,7 @@ Do those bulls of the Kuru race intend to stay out their time? Will the brotherl
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तीर्थयात्रामनुक्रामन् प्राप्तोऽस्मि कुरुजाङ्गलान् ।  
+तीर्थ-यात्रामनुक्रामन् प्राप्तोऽस्मि कुरुजाङ्गलान् ।  
 यदृच्छया धर्मराजं दृष्टवान् काम्यके वने ॥ ११ ॥
 </details>
 
@@ -356,7 +356,7 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं जटाजिनसंवीतं तपोवननिवासिनम् ।  
-समाजग्मुर्महात्मानं द्रष्टुं मुनिगणाः प्रभो ॥ १२ ॥
+समा-जग्मुर् महात्मानं द्रष्टुं मुनिगणाः प्रभो ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -462,7 +462,7 @@ And, O exalted one, many Munis had come there to behold the high-souled Yudhisht
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मेढीभूतः स्वयं राजन् निग्रहे प्रग्रहे भवान्।  
-किमर्थमनयं घोरमुत्पद्यन्तमुपेक्षसे ॥ १६ ॥
+किमर्थमनयं घोरम् उत्पद्यन्तमुपेक्षसे ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -916,7 +916,7 @@ And then, with eyes red in anger, Maitreya, touching water, caused the evil-mind
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वदभिद्रोहसंयुक्तं युद्धमुत्पत्स्यते महत् ।  
+त्वद्-अभिद्रोह-संयुक्तं युद्धमुत्पत्स्यते महत् ।  
 तत्र भीमो गदाघातैस्तवोरुं भेत्स्यते बली ॥ ३४ ॥
 </details>
 

@@ -134,7 +134,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो भीष्मः शरानष्टौ ध्वजे पार्थस्य वीर्यवान्।  
-समार्पयन्महावेगाञ्छ्‌वसमानानिवोरगान् ॥ ६ ॥
+समार्पयन्महा-वेगाञ्छ्‌वसमानानिवोरगान् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -160,7 +160,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते ध्वजं पाण्डुपुत्रस्य समासाद्य पतत्त्रिणः।  
-ज्वलन्तं कपिमाजघ्नुर्ध्वजाग्रनिलयांश्च तान् ॥ ७ ॥
+ज्वलन्तं कपिमाजघ्नुर्ध्व–जाग्र-निलयांश् च तान् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -256,8 +256,8 @@ And with a spear-headed shaft shot from his bow stretched to the ear, he pierced
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैव पाण्डवो भीष्मे दिव्यमस्त्रमुदीरयन्।  
-प्रत्यगृह्णादमेयात्मा महामेघमिवाचलः ॥ ११ ॥
+तथैव पाण्डवो भीष्मे दिव्य-मस्त्रमुदीरयन्।  
+प्रत्यगृह्णाद् अमेयात्मा महामेघमिवाचलः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -329,10 +329,10 @@ And cut by that arrow, the warm life-blood gushed out profusely from the wound.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्निचक्रमिवाविद्धं सव्यदक्षिणमस्यतः ।  
+अग्निचक्रमिवाविद्धं सव्य-दक्षिणम् अस्यतः ।  
 गाण्डीवमभवद् राजन् पार्थस्य सृजतः शरान् ॥ १४ ॥  
 ततः संछादयामास भीष्मं शरशतैः शितैः।  
-पर्वतं वारिधाराभिश्छादयन्निव तोयदः ॥ १५ ॥
+पर्वतं वारिधाराभिश् छादयन्न् इव तोयदः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -577,7 +577,7 @@ And sorely afflicted by the shaft, that lord of the elephant species began to tr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं सर्वास्त्रविदुषोरस्त्रयुद्धमवर्तत ।  
+एवं सर्वास्त्र-विदुषोर् अस्त्र-युद्धम् अवर्तत ।  
 अस्त्रयुद्धे तु निर्वृत्ते शरयुद्धमवर्तत ॥ २६ ॥
 </details>
 
@@ -674,7 +674,7 @@ And having slain with that thunder-like arrow that elephant huge as a mighty hil
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोर्दिव्यास्त्रविदुषोरस्यतोर्निशिताञ्छरान् ।  
+तयोर् दिव्यास्त्र-विदुषोर् अस्यतोर्निशिताञ्छरान् ।  
 न विशेषस्तदा राजल्ँलक्ष्यते स्म महात्मनोः ॥ ३० ॥
 </details>
 
@@ -792,7 +792,7 @@ And when Duryodhana was fast running away in alarm, pierced by that arrow and vo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निष्पतन्तो रथात् तस्य धौता हैरण्यवाससः।  
-आकाशे समदृश्यन्त हंसानामिवपङ्क्तयः ॥ ३५ ॥
+आकाशे समदृश्यन्त हंसानाम् इवपङ्क्तयः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -862,7 +862,7 @@ Lo, I am an obedient servant of Yudhishthira, myself being the third son of Prit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पश्येमान् पार्थनिर्मुक्तान् संसक्तानिव गच्छतः।  
-चित्ररूपमिदं जिष्णोर्दिव्यमस्त्रमुदीर्यतः ॥ ३८ ॥
+चित्ररूपमिदं जिष्णोर् दिव्यम् अस्त्रम् उदीर्-यतः ॥ ३८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1044,7 +1044,7 @@ Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रहस्य बीभत्सुः पृथुधारेण कार्मुकम्।  
-चिच्छेद गार्ध्रपत्रेण भीष्मस्यादित्यतेजसः ॥ ४६ ॥
+चिच्छेद गार्ध्रपत्रेण भीष्मस्यादित्य-तेजसः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

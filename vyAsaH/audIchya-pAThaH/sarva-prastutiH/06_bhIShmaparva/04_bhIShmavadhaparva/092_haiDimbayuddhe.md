@@ -173,8 +173,8 @@ Blazing with light, effulgent as a large meteor, it flamed with radiance like th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समुद्यच्छन् महाबाहुर्जिघांसुस्तनयं तव ॥ ६ ॥  
-तामुद्यतामभिप्रेक्ष्य वङ्गानामधिपस्त्वरन् ।  
+समुद्यच्छन् महा-बाहुर्-जिघांसुस् तनयं तव ॥ ६ ॥  
+तामुद्यताम् अभिप्रेक्ष्य वङ्गानाम् अधिपस् त्वरन् ।  
 कुञ्जरं गिरिसंकाशं राक्षसं प्रत्यचोदयत् ॥ ७ ॥
 </details>
 
@@ -235,7 +235,7 @@ On the field of battle, with the mighty elephant of great speed, Bhagadatta plac
 
 रथं च वारयामास कुञ्जरेण सुतस्य ते।  
 मार्गमावारितं दृष्ट्‌वा राज्ञा वङ्गेन धीमता ॥ ९ ॥  
-घटोत्कचो महाराज क्रोधसंरक्तलोचनः ।
+घटोत्कचो महाराज क्रोध-संरक्त-लोचनः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ Filled with wrath and aiming a sharp arrow that resembled the Yuga fire in energ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमापतन्तं सम्प्रेक्ष्य बाणमिन्द्राशनिप्रभम् ।  
+तमापतन्तं सम्प्रेक्ष्य बाणम् इन्द्राशनि-प्रभम् ।  
 लाघवान्मोचयामास महात्मा वै घटोत्कचः ॥ १६ ॥
 </details>
 
@@ -429,7 +429,7 @@ Beholding that arrow, blazing as Indra's bolt, thus coursing towards him, the hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूयश्च विननादोग्रं क्रोधसंरक्तलोचनः ।  
+भूयश्च विननादोग्रं क्रोध-संरक्त-लोचनः ।  
 त्रासयामास सैन्यानि युगान्ते जलदो यथा ॥ १७ ॥
 </details>
 
@@ -736,7 +736,7 @@ And the lances, O monarch, hurled by heroic arms, while coursing through the wel
 
 ततः परमसंक्रुद्धो विस्फार्य सुमहद् धनुः।  
 राक्षसेन्द्रो महाबाहुर्विनदन् भैरवं रवम् ॥ ३२ ॥  
-आचार्यस्यार्धचन्द्रेण क्रुद्धश्चिच्छेद कार्मुकम् ।  
+आचार्यस्यार्ध-चन्द्रेण क्रुद्धश्चिच्छेद कार्मुकम् ।  
 सोमदत्तस्य भल्लेन ध्वजं चोन्मथ्य चानदत् ॥ ३३ ॥
 </details>
 
@@ -881,7 +881,7 @@ He then struck the chariot of Vivingsati and Aswatthaman.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंधुराज्ञोऽर्धचन्द्रेण वाराहं स्वर्णभूषितम् ।  
+सिंधुराज्ञो ऽर्धचन्द्रेण वाराहं स्वर्णभूषितम् ।  
 उन्ममाथ महाराज द्वितीयेनाच्छिनद् धनुः ॥ ३९ ॥
 </details>
 
@@ -907,7 +907,7 @@ These fell down on the front of their cars, relinquishing the reins of the steed
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चतुर्भिरथ नाराचैरावन्त्यस्य महात्मनः ।  
-जघान चतुरो वाहान् क्रोधसंरक्तलोचनः ॥ ४० ॥
+जघान चतुरो वाहान् क्रोध-संरक्त-लोचनः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -981,7 +981,7 @@ Filled with great wrath and seated on his car, the prince of the Rakshasas then 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चिक्षेप निशितांस्तीक्ष्णाञ्छरानाशीविषोपमान् ।  
+चिक्षेप निशितांस् तीक्ष्णाञ्छरानाशी-विषोपमान् ।  
 बिभिदुस्ते महाराज शल्यं युद्धविशारदम् ॥ ४३ ॥
 </details>
 

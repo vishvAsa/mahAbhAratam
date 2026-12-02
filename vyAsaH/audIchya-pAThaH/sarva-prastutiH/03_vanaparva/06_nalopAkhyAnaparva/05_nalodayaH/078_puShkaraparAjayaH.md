@@ -54,7 +54,7 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथेनैकेन शुभ्रेण दन्तिभिः परिषोडशैः।  
-पञ्चाशद्भिर्हयैश्चैव षट्‌शतैश्च पदातिभिः ॥ २ ॥
+पञ्चाशद्भिर् हयैश्चैव षट्‌शतैश्च पदातिभिः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -333,9 +333,9 @@ Hearing these words of that incoherent braggart, Nala in anger desired to cut of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुत्वा तु तस्य वा वाचो बह्वबद्धप्रलापिनः ॥ १६ ॥  
+श्रुत्वा तु तस्य वा वाचो बह्वबद्ध-प्रलापिनः ॥ १६ ॥  
 इयेष स शिरश्छेत्तुं खड्‌गेन कुपितो नलः।  
-स्मयंस्तु रोषताम्राक्षस्तमुवाच नलो नृपः ॥ १७ ॥
+स्मयंस्तु रोषताम्राक्षस्-तमुवाच नलो नृपः ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -405,7 +405,7 @@ Then the play commenced between Pushkara and Nala. And blessed be Nala who at a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-जित्वा च पुष्करं राजा प्रहसन्निदमब्रवीत्।  
+जित्वा च पुष्करं राजा प्रहसन्निदम् अब्रवीत्।  
 मम सर्वमिदं राज्यमव्यग्रं हतकण्टकम् ॥ २० ॥  
 वैदर्भी न त्वया शक्या राजापसद वीक्षितुम्।  
 तस्यास्त्वं सपरीवारो मूढ दासत्वमागतः ॥ २१ ॥
@@ -632,7 +632,7 @@ And Pushkara himself, thus comforted by the ruler of the Nishadhas saluted that 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रस्थाप्य पुष्करं राजा वित्तवन्तमनामयम्।  
-प्रविवेश पुरं श्रीमानत्यर्थमुपशोभिताम् ॥ ३१ ॥
+प्रविवेश पुरं श्रीमान् अत्यर्थम् उपशोभिताम् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -657,7 +657,7 @@ And entertained by the king, Pushkara dwelt there for a month and then went to h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रविश्य सान्त्वयामास पौरांश्च निषधाधिपः।  
-पौरा जानपदाश्चापि सम्प्रहृष्टतनूरुहाः ॥ ३२ ॥
+पौरा जानपदाश्चापि सम्प्रहृष्ट-तनूरुहाः ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

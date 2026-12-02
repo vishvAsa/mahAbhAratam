@@ -152,7 +152,7 @@ And fleecy clouds in a clear sky rained incessantly in the rear!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्यगूहुर्महानद्यः प्राङ्‌मुखाः सिन्धुसप्तमाः ।  
+प्रत्यगूहुर् महानद्यः प्राङ्‌मुखाः सिन्धुसप्तमाः ।  
 विपरीता दिशः सर्वा न प्राज्ञायत किंचन ॥ ६ ॥
 </details>
 
@@ -208,7 +208,7 @@ The seven large rivers including the Sindhu (Indus) though flowing eastwards the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमःसंवृतमप्यासीत् सर्वं जगदिदं तथा।  
+तमः-संवृतमप्यासीत् सर्वं जगदिदं तथा।  
 न दिशो नादिशो राजन् प्रज्ञायन्ते स्म रेणुना ॥ ८ ॥
 </details>
 
@@ -228,7 +228,7 @@ The seven large rivers including the Sindhu (Indus) though flowing eastwards the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रादुरासीन्महाञ्छब्दः खे शरीरमदृश्यत ।  
+प्रादुरासीन् महाञ्छब्दः खे शरीरमदृश्यत ।  
 सर्वेषु राजन् देशेषु तदद्भुतमिवाभवत् ॥ ९ ॥
 </details>
 
@@ -259,8 +259,8 @@ The seven large rivers including the Sindhu (Indus) though flowing eastwards the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रामथ्नाद्धास्तिनपुरं वातो दक्षिणपश्चिमः ।  
-आरुजन् गणशो वृक्षान् परुषोऽशनिनिःस्वनः ॥ १० ॥
+प्रामथ्नाद्धास्तिन-पुरं वातो दक्षिणपश्चिमः ।  
+आरुजन् गणशो वृक्षान् परुषो ऽशनिनिःस्वनः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -339,7 +339,7 @@ In those places, however, O Bharata, through which he of Vrishni's race passed, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संस्तुतो ब्राह्मणैर्गीर्भिस्तत्र तत्र सहस्रशः।  
+संस्तुतो ब्राह्मणैर् गीर्भिस् तत्र तत्र सहस्रशः।  
 अर्च्यते मधुपर्कैश्च वसुभिश्च वसुप्रदः ॥ १३ ॥
 </details>
 
@@ -387,7 +387,7 @@ At those places where he stayed, Brahmanas by thousands glorified that giver of 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स शालिभवनं रम्यं सर्वसस्यसमाचितम्।  
-सुखं परमधर्मिष्ठमभ्यगाद् भरतर्षभ ॥ १५ ॥
+सुखं परम् अधर्मिष्ठमभ्यगाद् भरतर्षभ ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -478,7 +478,7 @@ Always cheerful and of good hearts, well-protected by the Bharatas and therefore
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते तु सर्वे समायान्तमग्निमिद्धमिव प्रभुम्।  
+ते तु सर्वे समायान्तम् अग्निम् इद्धम् इव प्रभुम्।  
 अर्चयामासुरर्चार्हं देशातिथिमुपस्थितम् ॥ १९ ॥
 </details>
 
@@ -504,7 +504,7 @@ And beholding that illustrious one resembling a blazing fire arrived at the spot
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वृकस्थलं समासाद्य केशवः परवीरहा।  
-प्रकीर्णरश्मावादित्ये व्योम्नि वै लोहितायति ॥ २० ॥  
+प्रकीर्ण-रश्माव् आदित्ये व्योम्नि वै लोहितायति ॥ २० ॥  
 अवतीर्य रथात् तूर्णं कृत्वा शौचं यथाविधि।  
 रथमोचनमादिश्य संध्यामुपविवेश ह ॥ २१ ॥
 </details>
@@ -623,7 +623,7 @@ After this was done, the slayer of Madhu said, 'Here must we pass the night for 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेऽभिगम्य महात्मानं हृषीकेशमरिंदमम् ।  
-पूजां चक्रुर्यथान्यायमाशीर्मङ्गलसंयुताम् ॥ २६ ॥
+पूजां च क्रुर्यथा-न्यायम् आशीर् मङ्गल-संयुताम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

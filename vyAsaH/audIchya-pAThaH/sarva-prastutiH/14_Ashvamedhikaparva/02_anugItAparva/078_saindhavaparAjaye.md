@@ -245,7 +245,7 @@ Having arrived at this conclusion, Phalguna, that foremost of men, then said unt
 
 ततोऽन्यथा कृच्छ्रगता भविष्यथ मयार्दिताः।  
 एवमुक्त्वा तु तान् वीरान् युयुधे कुरुपुङ्गवः ॥ १२ ॥  
-अर्जुनोऽतीव संक्रुद्धः संक्रुद्धैर्विजिगीषुभिः ।
+अर्जुनोऽतीव संक्रुद्धः संक्रुद्धैर् विजिगीषुभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -309,7 +309,7 @@ The Saindhavas then, O king, shot hundreds and thousands of straight arrows at t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरानापततः क्रूरानाशीविषविषोपमान् ॥ १४ ॥  
+शरानापततः क्रूरानाशी-विष-विषोपमान् ॥ १४ ॥  
 चिच्छेद निशितैर्बाणैरन्तरा स धनंजयः।
 </details>
 
@@ -403,7 +403,7 @@ The Saindhava Kshatriyas, recollecting that it was Dhananjaya who had slain thei
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां किरीटी संकल्पं मोघं चक्रे महाबलः ॥ १७ ॥  
-सर्वांस्तानन्तराच्छित्त्वा तदा चुक्रोश पाण्डवः।
+सर्वांस् तानन्तराच् छित्त्वा तदा चुक्रोश पाण्डवः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -555,7 +555,7 @@ many moved not, all of them, however, uttered such aloud noise (of wrath and gri
 तांस्तु सर्वान् परिग्लानान् विदित्वा धृतराष्ट्रजा ॥ २२ ॥  
 दुःशला बालमादाय नप्तारं प्रययौ तदा।  
 सुरथस्य सुतं वीरं रथेनाथागमत् तदा ॥ २३ ॥  
-शान्त्यर्थं सर्वयोधानामभ्यगच्छत पाण्डवम् ।
+शान्त्यर्थं सर्व-योधानाम् अभ्यगच्छत पाण्डवम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -825,7 +825,7 @@ Seeing him prostrate on the Earth, O lord, I took his infant son with me and hav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्त्वाऽऽर्तस्वरं सा तु मुमोच धृतराष्ट्रजा।  
-दीना दीनं स्थितं पार्थमब्रवीच्चाप्यधोमुखम् ॥ ३३ ॥
+दीना दीनं स्थितं पार्थमब्रवीच्चाप्यधो-मुखम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1091,7 +1091,7 @@ Forgetting his disreputable and cruel grandfather, who offended against thee so 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्कृते बान्धवाः सर्वे मया नीता यमक्षयम्।  
-इत्युक्त्वा बहु सान्त्वादिप्रसादमकरोज्जयः ॥ ४३ ॥  
+इत्युक्त्वा बहु सान्त्वादि-प्रसादमकरोज्जयः ॥ ४३ ॥  
 परिष्वज्य च तां प्रीतो विससर्ज गृहान् प्रति ॥ ४४ ॥
 </details>
 
@@ -1220,7 +1220,7 @@ The steed, at its will, wandered through various realms one after another, enhan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्रमेण स हयस्त्वेवं विचरन् पुरुषर्षभ।  
-मणिपूरपतेर्देशमुपायात् सहपाण्डवः ॥ ४९ ॥
+मणिपूर-पतेर् देशमुपायात् सहपाण्डवः ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

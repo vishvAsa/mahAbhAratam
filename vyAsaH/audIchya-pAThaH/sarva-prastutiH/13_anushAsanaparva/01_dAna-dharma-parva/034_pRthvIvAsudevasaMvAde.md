@@ -53,7 +53,7 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एते भोगैरलङ्कारैरन्यैश्चैव किमिच्छकैः ।  
+एते भोगैर् अलङ्कारैरन्यैश्चैव किमिच्छकैः ।  
 सदा पूज्या नमस्कारै रक्ष्याश्च पितृवन्नृपैः ॥ २ ॥  
 ततो राष्ट्रस्य शान्तिर्हि भूतानामिव वासवात्।
 </details>
@@ -303,7 +303,7 @@ The Brahmana is acquainted with that from which this universe has sprung and unt
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-येन येनैव हविषा ब्राह्मणांस्तर्पयेन्नरः ॥ १० ॥  
+येन येनैव हविषा ब्राह्मणांस् तर्पयेन्नरः ॥ १० ॥  
 तेन तेनैव प्रीयन्ते पितरो देवतास्तथा।
 </details>
 
@@ -450,7 +450,7 @@ The energy and might of those Kshatriyas who scorch everything with their energy
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भृगवस्तालजंघांश्च नीपानाङ्गिरसोऽजयन् ।  
+भृगवस्-ताल-जंघांश्च नीपानाङ्गिरसोऽजयन् ।  
 भरद्वाजो वैहतव्यानैलांश्च भरतर्षभ ॥ १७ ॥
 </details>
 
@@ -475,7 +475,7 @@ The Bhrigus conquered the Talajanghas. The son of Angiras conquered the Nipas. B
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चित्रायुधांश्चाप्यजयन्नेते कृष्णाजिनध्वजाः ।  
+चित्रायुधांश् चाप्यजयन्न् एते कृष्णाजिनध्वजाः ।  
 प्रक्षिप्याथ च कुम्भान् वै पारगामिनमारभेत् ॥ १८ ॥
 </details>
 
@@ -536,7 +536,7 @@ Bestowing the Earth upon the Brahmanas and illuminating both the worlds by the s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 संवादं वासुदेवस्य पृथ्व्याश्च भरतर्षभ ॥ २० ॥
 </details>
 

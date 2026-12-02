@@ -43,8 +43,8 @@ title_full = "002 धनके दोष, अतिथि-सत्कारक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रभातायां तु शर्वर्यां तेषामक्लिष्टकर्मणाम्।  
-वनं यियासतां विप्रास्तस्थुर्भिक्षाभुजोऽग्रतः ॥ १ ॥
+प्रभातायां तु शर्वर्यां तेषामक्लिष्ट-कर्मणाम्।  
+वनं यियासतां विप्रास्तस्थुर्भिक्षा-भुजो ऽग्रतः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -209,9 +209,9 @@ _ब्राह्मणोंने कहा—_ राजन्! आपक�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ममापि परमा भक्तिर्ब्राह्मणेषु सदा द्विजाः।  
-सहायविपरिभ्रंशस्त्वयं सादयतीव माम् ॥ ७ ॥  
+सहाय-विपरिभ्रंशस् त्व् अयं सादयतीव माम् ॥ ७ ॥  
 आहरेयुरिमे येऽपि फलमूलमधूनि च।  
-त इमे शोकजैर्दुःखैर्भ्रातरो मे विमोहिताः ॥ ८ ॥
+त इमे शोकजैर् दुःखैर् भ्रातरो मे विमोहिताः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -332,7 +332,7 @@ _ब्राह्मण बोले—_ पृथ्वीनाथ! आप�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमेतन्न संदेहो रमेऽहं सततं द्विजैः।  
-न्यूनभावात् तु पश्यामि प्रत्यादेशमिवात्मनः ॥ १२ ॥
+न्यूनभावात् तु पश्यामि प्रत्यादेशम् इवात्मनः ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -501,8 +501,8 @@ Surely, sensible men like thee never suffer themselves to be deluded by acts tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अष्टाङ्गां बुद्धिमाहुर्यां सर्वाश्रेयोऽभिघातिनीम् ।  
-श्रुतिस्मृतिसमायुक्तां राजन् सा त्वय्यवस्थिता ॥ १८ ॥
+अष्टाङ्गां बुद्धिमाहुर्यां सर्वाश्रेयो ऽभिघातिनीम् ।  
+श्रुति-स्मृति-समायुक्तां राजन् सा त्वय्यवस्थिता ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -537,7 +537,7 @@ O king, in thee dwelleth that understanding furnished with the eight attributes 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थकृच्छ्रेषु दुर्गेषु व्यापत्सु स्वजनस्य च।  
-शारीरमानसैर्दुःखैर्न सीदन्ति भवद्विधाः ॥ १९ ॥
+शारीर-मानसैर् दुःखैर् न सीदन्ति भवद्विधाः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -608,7 +608,7 @@ Listen, I shall tell the slokas which were chanted of old by the illustrious Jan
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनोदेहसमुत्थाभ्यां दुःखाभ्यामर्दितं जगत् ।  
-तयोर्व्याससमासाभ्यां शमोपायमिमं शृणु ॥ २१ ॥
+तयोर् व्यास-समासाभ्यां शमोपायमिमं शृणु ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -632,7 +632,7 @@ Listen, I shall tell the slokas which were chanted of old by the illustrious Jan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्याधेरनिष्टसंस्पर्शाच्छ्रमादिष्टविवर्जनात् ।  
+व्याधेर् अनिष्ट-संस्पर्शाच् छ्रमादिष्ट-विवर्जनात् ।  
 दुःखं चतुर्भिः शारीरं कारणैः सम्प्रवर्तते ॥ २२ ॥
 </details>
 
@@ -728,7 +728,7 @@ For this reason, sensible physicians first seek to allay the mental sufferings o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मानसेन हि दुःखेन शरीरमुपतप्यते।  
-अयःपिण्डेन तप्तेन कुम्भसंस्थमिवोदकम् ॥ २५ ॥
+अयःपिण्डेन तप्तेन कुम्भ-संस्थमिवोदकम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -752,7 +752,7 @@ For this reason, sensible physicians first seek to allay the mental sufferings o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मानसं शमयेत् तस्माज्ज्ञानेनाग्निमिवाम्बुना ।  
+मानसं शमयेत् तस्माज् ज्ञानेनाग्निमिवाम्बुना ।  
 प्रशान्ते मानसे ह्यस्य शारीरमुपशाम्यति ॥ २६ ॥
 </details>
 
@@ -783,7 +783,7 @@ It seemeth that affection is the root of all mental sorrow. It is affection that
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनसो दुःखमूलं तु स्नेह इत्युपलभ्यते।  
-स्नेहात् तु सज्जते जन्तुर्दुःखयोगमुपैति च ॥ २७ ॥
+स्नेहात् तु सज्जते जन्तुर् दुःख-योगम् उपैति च ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -947,7 +947,7 @@ It hath neither beginning nor end.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानान्वितेषु युक्तेषु शास्त्रज्ञेषु कृतात्मसु।  
-न तेषु सज्जते स्नेहः पद्मपत्रेष्विवोदकम् ॥ ३३ ॥
+न तेषु सज्जते स्नेहः पद्म-पत्रेष्व् इवोदकम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1328,7 +1328,7 @@ Contentment is the highest happiness; therefore, it is, that the wise regard con
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्यजेत संचयांस्तस्मात्तज्जान् क्लेशान् सहेत च।  
+त्यजेत संचयांस् तस्मात् तज्जान् क्लेशान् सहेत च।  
 न हि संचयवान् कश्चिद् दृश्यते निरुपद्रवः।  
 अतश्च धार्मिकैः पुंभिरनीहार्थः प्रशस्यते ॥ ४८ ॥
 </details>
@@ -1434,7 +1434,7 @@ And, O Yudhishthira, it behoveth thee not to covet anything! And if thou wouldst
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नार्थोपभोगलिप्सार्थमियमर्थेप्सुता मम ।  
+नार्थोपभोग-लिप्सार्थम् इयम् अर्थे प्सुता मम ।  
 भरणार्थं तु विप्राणां ब्रह्मन् काङ्क्षे न लोभतः ॥ ५१ ॥
 </details>
 
@@ -1582,7 +1582,7 @@ All creatures are seen to divide the food (they procure) amongst those that depe
 
 चक्षुर्दद्यान्मनो दद्याद् वाचं दद्यात्‌ सुभाषिताम्।  
 उत्थाय चासनं दद्यादेष धर्मः सनातनः।  
-प्रत्युत्थायाभिगमनं कुर्यान्न्यायेन चार्चनम् ॥ ५६ ॥
+प्रत्युत्थायाभि-गमनं कुर्यान्न्यायेन चार्चनम् ॥ ५६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1612,7 +1612,7 @@ So should a person leading a domestic life give a share of his food to Yatis and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अग्निहोत्रमनड्‌वांश्च ज्ञातयोऽतिथिबान्धवाः ।  
+अग्निहोत्रमनड्‌वांश्च ज्ञातयो ऽतिथिबान्धवाः ।  
 पुत्रा दाराश्च भृत्याश्च निर्दहेयुरपूजिताः ॥ ५७ ॥
 </details>
 
@@ -1757,8 +1757,8 @@ Feeding a guest is equivalent to a sacrifice, and the pleasant looks the host ca
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यो दद्यादपरिक्लिष्टमन्नमध्वनि वर्तते ।  
-श्रान्तायादृष्टपूर्वाय तस्य पुण्यफलं महत् ॥ ६२ ॥
+यो दद्यादपरिक्लिष्टम् अन्नम् अध्वनि वर्तते ।  
+श्रान्तायाद् ऋष्ट-पूर्वाय तस्य पुण्यफलं महत् ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1837,7 +1837,7 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिश्नोदरकृतेऽप्राज्ञः करोति विघसं बहु।  
+शिश्नोदर-कृते ऽप्राज्ञः करोति विघसं बहु।  
 मोहरागवशाक्रान्त इन्द्रियार्थवशानुगः ॥ ६५ ॥
 </details>
 
@@ -1883,7 +1883,7 @@ He who giveth without stint food to a fatigued wayfarer never seen before, obtai
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ह्रियते बुध्यमानोऽपि नरो हारिभिरिन्द्रियैः।  
-विमूढसंज्ञो दुष्टाश्वैरुद्भ्रान्तैरिव सारथिः ॥ ६६ ॥
+विमूढसंज्ञो दुष्टाश्वैरुद्भ्रान्तैर् इव सारथिः ॥ ६६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1997,7 +1997,7 @@ When any of the six senses findeth its particular object, the desire springeth u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो विहारैराहारैर्मोहितश्च यथेप्सया ।  
+ततो विहारैर् आहारैर् मोहितश् च यथेप्सया ।  
 महामोहे सुखे मग्नो नात्मानमवबुध्यते ॥ ७० ॥
 </details>
 
@@ -2028,7 +2028,7 @@ And thus when one's heart proceedeth to enjoy the objects of any particular sens
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं पतति संसारे तासु तास्विह योनिषु।  
-अविद्याकर्मतृष्णाभिर्भ्राम्यमाणोऽथ चक्रवत् ॥ ७१ ॥
+अविद्या-कर्मतृष्णाभिर् भ्राम्यमाणो ऽथ चक्रवत् ॥ ७१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2222,10 +2222,10 @@ And like unto a wheel that is incessantly rolling, every creature, from ignoranc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्यक्संकल्पसंबन्धात्‌ सम्यक् चेन्द्रियनिग्रहात् ।  
-सम्यग्व्रतविशेषाच्च सम्यक् च गुरुसेवनात् ॥ ७८ ॥  
+सम्यक्-संकल्प-संबन्धात्‌ सम्यक् चेन्द्रियनिग्रहात् ।  
+सम्यग्-व्रत-विशेषाच् च सम्यक् च गुरुसेवनात् ॥ ७८ ॥  
 सम्यगाहारयोगाच्च सम्यक् चाध्ययनागमात् ।  
-सम्यक्कर्मोपसंन्यासात्‌ सम्यक् चित्तनिरोधनात् ॥ ७९ ॥
+सम्यक्-कर्मोपसंन्यासात्‌ सम्यक् चित्तनिरोधनात् ॥ ७९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

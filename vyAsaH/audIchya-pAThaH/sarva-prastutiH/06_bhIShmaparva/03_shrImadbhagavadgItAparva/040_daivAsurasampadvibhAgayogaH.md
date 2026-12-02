@@ -29,7 +29,7 @@ title_full = "040 (श्रीमद्भगवद्\u200cगीताया�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।
+अभयं सत्त्व-संशुद्धिर् ज्ञान–योग-व्यवस्थितिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -312,8 +312,8 @@ God-like possessions are deemed to be for deliverance; the demoniac for bondage.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः ।  
-प्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः ॥ ९ ॥
+एतां दृष्टिमवष्टभ्य नष्टात्मानो ऽल्पबुद्धयः ।  
+प्रभवन्त्य् उग्र-कर्माणः क्षयाय जगतोऽहिताः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -340,7 +340,7 @@ God-like possessions are deemed to be for deliverance; the demoniac for bondage.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।  
-मोहाद् गृहीत्वासद्‌ग्राहान् प्रवर्तन्तेऽशुचिव्रताः ॥ १० ॥
+मोहाद् गृहीत्वासद्‌ग्राहान् प्रवर्तन्ते ऽशुचिव्रताः ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -371,7 +371,7 @@ The god-like have been described at length.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः ।  
+चिन्तामपरिमेयां च प्रलयान्ताम् उपाश्रिताः ।  
 कामोपभोगपरमा एतावदिति निश्चिताः ॥ ११ ॥
 </details>
 
@@ -402,7 +402,7 @@ Hear now, from me, O son of Pritha, about the demoniac. Persons of demoniac natu
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आशापाशशतैर्बद्धाः कामक्रोधपरायणाः ।  
-ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान् ॥ १२ ॥
+ईहन्ते कामभोगार्थमन्यायेनार्थ-सञ्चयान् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -619,7 +619,7 @@ _मामात्मपरदेहेषु प्रद्विषन्त
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानहं द्विषतः क्रूरान् संसारेषु नराधमान्।  
-क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ॥ १९ ॥
+क्षिपाम्यजस्रमशुभान् आसुरीष्वेव योनिषु ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -705,7 +705,7 @@ Coming into demoniac wombs, deluded birth after birth, they, O son of Kunti, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः ।  
+एतैर्विमुक्तः कौन्तेय तमो-द्वारैस्त्रिभिर् नरः ।  
 आचरत्यात्मनः श्रेयस्ततो याति परां गतिम् ॥ २२ ॥
 </details>
 
@@ -776,7 +776,7 @@ It behoveth thee to do work here, having ascertained what hath been declared by 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।  
+तस्माच्छास्त्रं प्रमाणं ते कार्याकार्य-व्यवस्थितौ।  
 ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ॥ २४ ॥
 </details>
 

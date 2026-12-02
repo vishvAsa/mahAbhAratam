@@ -158,7 +158,7 @@ What will the righteous-souled king Yudhishthira the just say? What will Bhimase
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्युः प्रियः कृष्ण भ्रातॄणां नात्र संशयः।  
-ते श्रुत्वा किं नु वक्ष्यन्ति द्रोणपुत्रास्त्रनिर्जिताः ॥ ७ ॥
+ते श्रुत्वा किं नु वक्ष्यन्ति द्रोण-पुत्रास् त्र-निर्जिताः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

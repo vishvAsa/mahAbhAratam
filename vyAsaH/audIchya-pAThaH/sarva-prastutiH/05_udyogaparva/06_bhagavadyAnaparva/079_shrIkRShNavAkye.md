@@ -327,7 +327,7 @@ Suyodhana will never make peace by giving up the kingdom, without, O Partha, und
 न तु मन्ये स तद् वाच्यो यद् युधिष्ठिरशासनम्।  
 उक्तं प्रयोजनं यत् तु धर्मराजेन भारत ॥ १० ॥  
 तथा पापस्तु तत् सर्वं न करिष्यति कौरवः।  
-तस्मिंश्चाक्रियमाणेऽसौ लोके वध्यो भविष्यति ॥ ११ ॥
+तस्मिंश्चाक्रियमाणे ऽसौ लोके वध्यो भविष्यति ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -433,7 +433,7 @@ Many a time, O Partha, he strove to withdraw me from thee, but I never reckoned 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संजानंस्तस्य चात्मानं मम चैव परं मतम्।  
-अजानन्निव मां कस्मादर्जुनाद्याभिशङ्कसे ॥ १६ ॥
+अजानन्निव मां कस्माद् अर्जुनाद्याभिशङ्कसे ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -523,7 +523,7 @@ Do not, however, O Partha, expect peace to be possible with the foe.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथं गोहरणे ह्युक्तो नैतच्छर्म तथा हितम्।  
-याच्यमानो हि भीष्मेण संवत्सरगतेऽध्वनि ॥ १९ ॥
+याच्यमानो हि भीष्मेण संवत्सर-गते ऽध्वनि ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

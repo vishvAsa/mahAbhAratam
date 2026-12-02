@@ -108,8 +108,8 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहव्याघ्रगजर्क्षौघैरतिघोरं महास्वनैः ।  
-पिशितादैरतिभयैर्महोग्राकृतिभिस्तथा ॥ ४ ॥  
+सिंह-व्याघ्र–गजर्क्षौघैर् अतिघोरं महास्वनैः ।  
+पिशितादैर् अतिभयैर् महोग्राकृतिभिस् तथा ॥ ४ ॥  
 समन्तात् सम्परिक्षिप्तं यत् स्म दृष्ट्वा त्रसेद् यमः।
 </details>
 
@@ -146,7 +146,7 @@ It abounded on every side with lions and other animals looking like elephants, a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदस्य दृष्ट्वा हृदयमुद्वेगमगमत् परम् ॥ ५ ॥  
+तदस्य दृष्ट्वा हृदयम् उद्वेगम् अगमत् परम् ॥ ५ ॥  
 अभ्युच्छयश्च रोम्णां वै विक्रियाश्च परंतप।
 </details>
 
@@ -177,7 +177,7 @@ Entering it, he began to run hither and thither, casting his eyes on every point
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तद् वनं व्यनुसरन् सम्प्रधावन्नितस्ततः ॥ ६ ॥  
+स तद् वनं व्यनुसरन् सम्प्रधावन्न् इतस्ततः ॥ ६ ॥  
 वीक्षमाणो दिशः सर्वाः शरणं क्व भवेदिति।
 </details>
 
@@ -265,8 +265,8 @@ Wishing to avoid those terrible creatures, he ran in fright. He could not succee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पञ्चशीर्षधरैर्नागैः शैलैरिव समुन्नतैः ॥ ९ ॥  
-नभःस्पृशैर्महावृक्षैः परिक्षिप्तं महावनम् ।
+पञ्च-शीर्ष-धरैर् नागैः शैलैरिव समुन्नतैः ॥ ९ ॥  
+नभः-स्पृशैर् महा-वृक्षैः परिक्षिप्तं महावनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -297,7 +297,7 @@ That large forest was also encompassed by many five-headed snakes of dreadful fo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वनमध्ये च तत्राभूदुदपानः समावृतः ॥ १० ॥  
-वल्लीभिस्तृणछन्नाभिर्दृढाभिरभिसंवृतः ।
+वल्लीभिस् तृण-छन्नाभिर् दृढाभिर् अभिसंवृतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -396,7 +396,7 @@ He also saw a gigantic elephant near its mouth. That elephant, dark in complexio
 
 अथ तत्रापि चान्योऽस्य भूयो जात उपद्रवः ॥ १३ ॥  
 कूपमध्ये महानागमपश्यत महाबलम् ।  
-कूपवीनाहवेलायामपश्यत महागजम् ॥ १४ ॥  
+कूपवीनाह-वेलायाम् अपश्यत महागजम् ॥ १४ ॥  
 षड्वक्त्रं कृष्णशुक्लं च द्विषट्‌कपदचारिणम्।
 </details>
 

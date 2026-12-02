@@ -23,8 +23,8 @@ title_full = "073 विराट-भीष्म, अश्वत्थाम�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विराटोऽथ त्रिभिर्बाणैर्भीष्ममार्च्छन्महारथम् ।  
-विव्याध तुरगांश्चास्य त्रिभिर्बाणैर्महारथः ॥ १ ॥
+विराटोऽथ त्रिभिर् बाणैर् भीष्ममार्च्छन्महारथम् ।  
+विव्याध तुरगांश्चास्य त्रिभिर् बाणैर् महारथः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -54,7 +54,7 @@ _संजय कहते हैं—_ राजन्! महारथी र
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं प्रत्यविध्यद् दशभिर्भीष्मः शान्तनवः शरैः।  
-रुक्मपुङ्खैर्महेष्वासः कृतहस्तो महाबलः ॥ २ ॥
+रुक्म-पुङ्खैर् महेष्वासः कृतहस्तो महाबलः ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -78,7 +78,7 @@ And that great car-warrior pierced his (antagonist's) steeds also with three sha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रौणिर्गाण्डीवधन्वानं भीमधन्वा महारथः ।  
+द्रौणिर् गाण्डीव-धन्वानं भीमधन्वा महारथः ।  
 अविध्यदिषुभिः षड्भिर्दृढहस्तः स्तनान्तरे ॥ ३ ॥
 </details>
 
@@ -191,7 +191,7 @@ Then, with eyes red in wrath, Phalguni, with Krishna, breathing long and hot bre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य ते कवचं भित्त्वा पपुः शोणितमाहवे।  
-न विव्यथे च निर्भिन्नो द्रौणिर्गाण्डीवधन्वना ॥ १० ॥
+न विव्यथे च निर्भिन्नो द्रौणिर् गाण्डीव-धन्वना ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -210,7 +210,7 @@ Then, with eyes red in wrath, Phalguni, with Krishna, breathing long and hot bre
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैव च शरान् द्रौणिः प्रविमुञ्चन्नविह्वलः।  
+तथैव च शरान् द्रौणिः प्रविमुञ्चन्न् अविह्वलः।  
 तस्थौ स समरे राजंस्त्रातुमिच्छन् महाव्रतम् ॥ ११ ॥
 </details>
 
@@ -236,7 +236,7 @@ Firmly grasping the bow with his left hand, that grinder of foes, viz., the wiel
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य तत् सुमहत् कर्म शशंसुः कुरुसत्तमाः।  
-यत् कृष्णाभ्यां समेताभ्यामभ्यापतत संयुगे ॥ १२ ॥
+यत् कृष्णाभ्यां समेताभ्याम् अभ्यापतत संयुगे ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -285,7 +285,7 @@ Indeed, Aswatthaman daily battled fearlessly amid the forces, having obtained fr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स हि नित्यमनीकेषु युध्यतेऽभयमास्थितः।  
+स हि नित्यमनीकेषु युध्यते ऽभयमास्थितः।  
 अस्त्रग्रामं ससंहारं द्रोणात् प्राप्य सुदुर्लभम् ॥ १३ ॥
 </details>
 
@@ -391,7 +391,7 @@ Duryodhana then pierced that great bowman Bhima with ten shafts winged with vult
 
 भीमसेनः सुसंक्रुद्धः परासुकरणं दृढम्।  
 चित्रं कार्मुकमादत्त शरांश्च निशितान् दश ॥ १८ ॥  
-आकर्णप्रहितैस्तीक्ष्णैर्वेगवद्भिरजिह्मगैः ।  
+आकर्ण-प्रहितैस् तीक्ष्णैर् वेगवद्भिर् अजिह्मगैः ।  
 अविध्यत् तूर्णमव्यग्रः कुरुराजं महोरसि ॥ १९ ॥
 </details>
 
@@ -859,7 +859,7 @@ Then Kripa, taking Lakshmana up on his own car, bore him away from the conflict,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः समाकुले तस्मिन् वर्तमाने महाभये।  
-अभ्यद्रवञ्जिघांसन्तः परस्परवधैषिणः ॥ ३९ ॥
+अभ्य द्रवञ्जिघांसन्तः परस्परवधैषिणः ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -908,7 +908,7 @@ And the mighty bowmen of thy army and the great car-warriors of the Pandava host
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुक्तकेशा विकवचा विरथाश्छिन्नकार्मुकाः ।  
+मुक्तकेशा विकवचा विरथाश् छिन्न-कार्मुकाः ।  
 बाहुभिः समयुध्यन्त सृंजयाः कुरुभिः सह ॥ ४१ ॥
 </details>
 
@@ -934,7 +934,7 @@ With hair dishevelled, divested of their coats of mail, deprived of their cars, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो भीष्मो महाबाहुः पाण्डवानां महात्मनाम्।  
-सेनां जघान संक्रुद्धो दिव्यैरस्त्रैर्महाबलः ॥ ४२ ॥
+सेनां जघान संक्रुद्धो दिव्यैर् अस्त्रैर् महा-बलः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -958,7 +958,7 @@ Then the mighty-armed Bhishma, endued with great strength, and excited with wrat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हतैरश्वैर्गजैस्तत्र नरैरश्वैश्च पातितैः ।  
+हतैरश्वैर्गजैस् तत्र नरैरश्वैश्च पातितैः ।  
 रथिभिः सादिभिश्चैव समास्तीर्यत मेदिनी ॥ ४३ ॥
 </details>
 

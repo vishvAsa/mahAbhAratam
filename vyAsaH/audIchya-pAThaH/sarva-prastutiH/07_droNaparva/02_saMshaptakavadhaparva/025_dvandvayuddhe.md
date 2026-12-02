@@ -24,7 +24,7 @@ title_full = "025 कौरव-पाण्डव-सैनिकोंके �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 महद् भैरवमासीन्नः संनिवृत्तेषु पाण्डुषु।  
-दृष्ट्वा द्रोणं छाद्यमानं तैर्भास्करमिवाम्बुदैः ॥ १ ॥
+दृष्ट्वा द्रोणं छाद्यमानं तैर् भास्करम् इवाम्बुदैः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -258,7 +258,7 @@ Brave steeds with beautiful heads, (white) as the stalks of reeds, and a splendo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सैन्धवः क्षत्रवर्माणमायान्तं निशितैः शरैः।  
+सैन्धवः क्षत्र-वर्माणमायान्तं निशितैः शरैः।  
 उग्रधन्वा महेष्वासं यत्तो द्रोणादवारयत् ॥ १० ॥
 </details>
 
@@ -284,7 +284,7 @@ Light brown steeds with backs of the hue of the mouse, and with necks proudly dr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षत्रवर्मा सिन्धुपतेश्छित्त्वा केतनकार्मुके ।  
-नाराचैर्दशभिः क्रुद्धः सर्वमर्मस्वताडयत् ॥ ११ ॥
+नाराचैर्दशभिः क्रुद्धः सर्वम् अर्म-स्वताडयत् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -410,7 +410,7 @@ Beautiful and tall steeds of variegated hue and gigantic bodies, exceedingly doc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं धर्मराजो बहुभिर्मर्मभिद्भिरवाकिरत् ।  
+तं धर्मराजो बहुभिर् मर्म-भिद्भिर् अवाकिरत् ।  
 मद्रेशस्तं चतुःषष्ट्या शरैर्विद्‌ध्वानदद् भृशम् ॥ १६ ॥
 </details>
 
@@ -506,7 +506,7 @@ We heard the names and lineage, O king, of brave warriors rushing towards Drona 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् युद्धमभवद् घोरं वृद्धयोः सहसेनयोः।  
-यथा महायूथपयोर्द्विपयोः सम्प्रभिन्नयोः ॥ १९ ॥
+यथा महा-यूथपयोर्द्विपयोः सम्प्रभिन्नयोः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -562,7 +562,7 @@ Vinda and Anuvinda of Avanti, with their troops encountered Virata, the ruler of
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदुत्पिञ्जलकं युद्धमासीद् देवासुरोपमम् ।  
-मत्स्यानां केकयैः सार्धमभीताश्वरथद्विपम् ॥ २१ ॥
+मत्स्यानां केकयैः सार्धम् अभीताश्वरथ-द्विपम् ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -633,7 +633,7 @@ Bhutakarman, otherwise called Sabhapati, kept away from Drona. Nakula's son Sata
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो नकुलदायादस्त्रिभिर्भल्लैः सुसंशितैः ।  
+ततो नकुल-दायादस्त्रिभिर् भल्लैः सुसंशितैः ।  
 चक्रे विबाहुशिरसं भूतकर्माणमाहवे ॥ २३ ॥
 </details>
 
@@ -689,7 +689,7 @@ Vivinsati resisted the heroic Sutasoma of great prowess, as the latter advanced 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सुतसोमस्तु संक्रुद्धः स्वपितृव्यमजिह्मगैः ।  
+सुतसोमस्तु संक्रुद्धः स्व-पितृ-व्यमजिह्मगैः ।  
 विविंशतिं शरैर्भित्त्वा नाभ्यवर्तत दंशितः ॥ २५ ॥
 </details>
 
@@ -721,7 +721,7 @@ Sutasoma, however, excited with wrath, pierced his uncle Vivinsati with straight
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ भीमरथः शाल्वमाशुगैरायसैः शितैः।  
-षड्भिः साश्वनियन्तारमनयद् यमसादनम् ॥ २६ ॥
+षड्भिः साश्वनियन्तारम् अनयद् यमसादनम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -756,7 +756,7 @@ Bhimaratha, (brother of Duryodhana), with six sharp shafts of great swiftness an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुतकर्माणमायान्तं मयूरसदृशैर्हयैः ।  
+श्रुत-कर्माणमायान्तं मयूरसदृशैर्हयैः ।  
 चैत्रसेनिर्महाराज तव पौत्रं न्यवारयत् ॥ २७ ॥
 </details>
 
@@ -788,7 +788,7 @@ Chitrasena's son, O king, opposed thy (grand) son Srutakarman as the latter came
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ पौत्रौ तव दुर्धर्षौ परस्परवधैषिणौ।  
-पितॄणामर्थसिद्ध्यर्थं चक्रतुर्युद्धमुत्तमम् ॥ २८ ॥
+पितॄणाम् अर्थ-सिद्ध्य्-अर्थं चक्रतुर्-युद्धम् उत्तमम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -870,7 +870,7 @@ Beholding Prativindhya staying at the van of that dreadful battle, Drona's son (
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रवपन्निव बीजानि बीजकाले नरर्षभ।  
-द्रौणायनिर्द्रौपदेयं शरवर्षैरवाकिरत् ॥ ३१ ॥
+द्रौणाय-निर्द्रौपदेयं शरवर्षैरवाकिरत् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1055,7 +1055,7 @@ Yajnasena's son then covered the former with showers of arrows. The mighty son V
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अङ्गदोऽभिमुखं वीरमुत्तमौजसमाहवे ।  
+अङ्गदोऽभिमुखं वीरम् उत्तमौजसमाहवे ।  
 द्रोणायाभिमुखं यान्तं शरौघेण न्यवारयत् ॥ ३८ ॥
 </details>
 
@@ -1080,7 +1080,7 @@ Angada resisted with showers of arrows the heroic Uttamaujas in that battle as t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स सम्प्रहारस्तुमुलस्तयोः पुरुषसिंहयोः ।  
+स सम्प्रहार-स्तुमुलस्तयोः पुरुषसिंहयोः ।  
 सैनिकानां च सर्वेषां तयोश्च प्रीतिवर्धनः ॥ ३९ ॥
 </details>
 
@@ -1227,7 +1227,7 @@ Scorched with the arrowy showers of Karna, those five brothers covered Karna wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुत्रास्ते दुर्जयश्चैव जयश्च विजयश्च ह।  
-नीलकाश्यजयत्सेनांस्त्रयस्त्रीन् प्रत्यवारयन् ॥ ४५ ॥
+नील-काश्यजयत्सेनांस्त्रयस्त्रीन् प्रत्यवारयन् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1251,8 +1251,8 @@ Thy sons, Durjaya, Jaya, and Vijaya, resisted Nila, and the ruler of the Kasis, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद् युद्धमभवद् घोरमीक्षितृप्रीतिवर्धनम् ।  
-सिंहव्याघ्रतरक्षूणां यथर्क्षमहिषर्षभैः ॥ ४६ ॥
+तद् युद्धमभवद् घोरम् ईक्षितृ-प्रीति-वर्धनम् ।  
+सिंह-व्याघ्रतर-क्षूणां यथर्क्ष-महिषर्षभैः ॥ ४६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1277,7 +1277,7 @@ And the combat between those warriors deepened and gladdened the hearts of the s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षेमधूर्तिबृहन्तौ तु भ्रातरौ सात्वतं युधि।  
-द्रोणायाभिुमुखं यान्तं शरैस्तीक्ष्णैस्ततक्षतुः ॥ ४७ ॥
+द्रोणायाभिुमुखं यान्तं शरैस्तीक्ष्णैस्तत-क्षतुः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1307,7 +1307,7 @@ The brothers Kshemadhurti and Vrihanta mangled Satyaki of the Satwata race with 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोस्तस्य च तद् युद्धमत्यद्भुतमिवाभवत्।  
+तयोस्तस्य च तद् युद्धम् अत्यद्भुतम् इवाभवत्।  
 सिंहस्य द्विपमुख्याभ्यां प्रभिन्नाभ्यां यथा वने ॥ ४८ ॥
 </details>
 
@@ -1363,7 +1363,7 @@ The king of the Chedis, excited with wrath, and shooting many warriors, kept awa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽम्बष्ठोऽस्थिभेदिन्या निरभिद्यच्छलाकया ।  
+ततो ऽम्बष्ठोऽस्थि-भेदिन्या निरभिद्यच्छलाकया ।  
 स त्यक्त्वा सशरं चापं रथाद् भूमिमुपागमत् ॥ ५० ॥
 </details>
 
@@ -1430,7 +1430,7 @@ The noble Kripa, son of Saradwata, with many small arrows resisted Vardhakshemi 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युध्यन्तौ कृपवार्ष्णेयौ येऽपश्यंश्चित्रयोधिनौ ।  
+युध्यन्तौ कृपवार्ष्णेयौ येऽपश्यंश्चित्र-योधिनौ ।  
 ते युद्धासक्तमनसो नान्यां बुबुधिरे क्रियाम् ॥ ५२ ॥
 </details>
 
@@ -1456,7 +1456,7 @@ The noble Kripa, son of Saradwata, with many small arrows resisted Vardhakshemi 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौमदत्तिस्तु राजानं मणिमन्तमतन्द्रितम् ।  
+सौमदत्तिस्तु राजानं मणिमन्तम् अतन्द्रितम् ।  
 पर्यवारयदायान्तं यशो द्रोणस्य वर्धयन् ॥ ५३ ॥
 </details>
 
@@ -1483,7 +1483,7 @@ The son of Somadatta then, bearing the device of the sacrificial stake on his st
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स सैमदत्तेस्त्वरितश्चित्रेष्वसनकेतने ।  
+स सैमदत्तेस्त्वरितश्-चित्रेष्व् असन-केतने ।  
 पुनः पताकां सूतं च छत्रं चापातयद् रथात् ॥ ५४ ॥
 </details>
 
@@ -1554,7 +1554,7 @@ Re-ascending then upon his own car, and taking up another bow, and guiding his s
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पाण्ड्‌यमिन्द्रमिवायान्तमसुरान् प्रति दुर्जयम् ।  
+पाण्ड्‌यम् इन्द्रमिवायान्त-मसुरान् प्रति दुर्जयम् ।  
 समर्थः सायकौघैन वृषसेनो न्यवारयत् ॥ ५७ ॥
 </details>
 
@@ -1585,12 +1585,12 @@ Vrishasena (the son of Karna), competent for the feat, resisted with showers of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गदापरिघनिस्त्रिंशपट्टिशायोघनोपलैः ।  
-कडङ्गरैर्भुशुण्डीभिः प्रासैस्तोमरसायकैः ॥ ५८ ॥  
-मुसलैर्मुद्‌गरैश्चक्रैर्भिन्दिपालपरश्वधैः ।  
-पांसुवाताग्निसलिलैर्भस्मलोष्ठतृणद्रुमैः ॥ ५९ ॥  
+गदा परिघनिस्-त्रिंश–पट्टिशायोघनोपलैः ।  
+कडङ्गरैर् भुशुण्डीभिः प्रासैस्तोमरसायकैः ॥ ५८ ॥  
+मुसलैर्मुद्‌गरैश् चक्रैर् भिन्दिपाल–परश्वधैः ।  
+पांसु-वाताग्नि-सलिलैर् भस्म-लोष्ठ-तृण-द्रुमैः ॥ ५९ ॥  
 आतुदन् प्ररुजन् भञ्जन् निघ्नन् विद्रावयन् क्षिपन्।  
-सेनां विभीषयन्नायाद् द्रौणप्रेप्सुर्घटोत्कचः ॥ ६० ॥
+सेनां विभीषयन्नायाद् द्रौण-प्रेप्सुर्घटोत्कचः ॥ ६० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1635,7 +1635,7 @@ With maces and spiked bludgeons, and swords and axes and stones, short clubs and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं तु नानाप्रहरणैर्नानायुद्धविशेषणैः ।  
+तं तु नाना-प्रहरणैर् नाना-युद्ध-विशेषणैः ।  
 राक्षसं राक्षसः क्रुद्धः समाजघ्ने ह्यलम्बुषः ॥ ६१ ॥
 </details>
 
@@ -1666,7 +1666,7 @@ The Rakshasa Alambusha, however, excited with rage, encountered him with diverse
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोस्तदभवद् युद्धं रक्षोग्रामणिमुख्ययोः ।  
+तयोस्तदभवद् युद्धं रक्षोग्रामणि-मुख्ययोः ।  
 तादृग् यादृक् पुरावृत्तं शम्बरामरराजयोः ॥ ६२ ॥
 </details>
 
@@ -1687,7 +1687,7 @@ The Rakshasa Alambusha, however, excited with rage, encountered him with diverse
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (भारद्वाजस्तु सेनान्यं धृष्टद्युम्नं महारथम्।  
-तमेव राजन्नायान्तमतिक्रम्य परान् रिपून्॥  
+तमेव राजन्नायान्त-मतिक्रम्य परान् रिपून्॥  
 महता शरजालेन किरन्तं शत्रुवाहिनीम्।  
 अवारयन्महाराज सामात्यं सपदानुगम् ॥
 </details>
@@ -1717,7 +1717,7 @@ Indeed, such a battle was never seen or heard of before as that which then took 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथान्ये पार्थिवा राजन् बहुत्वान्नातिकीर्तिताः।  
+अथान्ये पार्थिवा राजन् बहुत्वान् नाति-कीर्तिताः।  
 समसज्जन्त सर्वे ते यथायोगं यथाबलम्॥
 </details>
 

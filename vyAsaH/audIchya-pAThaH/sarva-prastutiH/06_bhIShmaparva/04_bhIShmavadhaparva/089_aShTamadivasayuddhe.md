@@ -155,7 +155,7 @@ The wicked Duryodhana did not comprehend (our) words before, though admonished b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इदं तत् समनुप्राप्तं क्षत्तुर्वचनमुत्तमम्।  
+इदं तत् समनुप्राप्तं क्षत्तुर्-वचनम् उत्तमम्।  
 न बुद्धवानसि विभो प्रोच्यमानं हितं तदा ॥ ९ ॥
 </details>
 
@@ -273,7 +273,7 @@ Sanjaya said, "Those excellent words of Vidura, uttered for thy good, but which 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः सर्वाणि सैन्यानि धर्मपुत्रस्य शासनात्।  
-संरब्धान्यभ्यवर्तन्त भीष्ममेव जिघांसया ॥ १५ ॥
+संरब्धान्यभ्य वर्तन्त भीष्ममेव जिघांसया ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -398,7 +398,7 @@ And Arjuna, and the sons of Draupadi, and Chekitana of great prowess, proceeded 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिमन्युस्तथा शूरो हैडिम्बश्च महारथः।  
-भीमसेनश्च संक्रुद्धस्तेऽभ्यधावन्त कौरवान् ॥ २० ॥
+भीमसेनश्च संक्रुद्धस् तेऽभ्यधावन्त कौरवान् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -593,7 +593,7 @@ And so the mighty Bhimasena, excited with wrath, and like unto a second Yama, ca
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स संग्रामो महाराज घोररूपोऽभवन्महान्।  
-कुरूणां पाण्डवानां च यमराष्ट्रविवर्धनः ॥ २८ ॥
+कुरूणां पाण्डवानां च यमराष्ट्र-विवर्धनः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -662,7 +662,7 @@ Then in that battle Bhima excited with wrath, fell with great impetuosity upon t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-छिन्नहस्ता महानागाश्छिन्नगात्राश्च मारिष ।  
+छिन्नहस्ता महान् आगाश् छिन्न-गात्राश् च मारिष ।  
 क्रौञ्चवद् व्यनदन् भीताः पृथिवीमधिशेरते ॥ ३१ ॥
 </details>
 
@@ -688,7 +688,7 @@ Huge elephants, their trunks cut off and limbs mangled, screaming like cranes, b
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नकुलः सहदेवश्च हयानीकमभिद्रुतौ ।  
-ते हयाः काञ्चनापीडा रुक्मभाण्डपरिच्छदाः ॥ ३२ ॥  
+ते हयाः काञ्चनापीडा रुक्म-भाण्ड-परिच्छदाः ॥ ३२ ॥  
 वध्यमाना व्यदृश्यन्त शतशोऽथ सहस्रशः।
 </details>
 
@@ -780,7 +780,7 @@ At the same time, O Bharata, she looked fiercely resplendent, O monarch, with a 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रथैर्भग्नैर्ध्वजैश्छिन्नैर्निकृत्तैश्च महायुधैः ।  
+रथैर् भग्नैर् ध्वजैश् छिन्नैर् निकृत्तैश् च महायुधैः ।  
 चामरैर्व्यजनैश्चैव छत्रैश्च सुमहाप्रभैः ॥ ३६ ॥  
 हारैर्निष्कैः सकेयूरैः शिरोभिश्च सकुण्डलैः।  
 उष्णीषैरपविद्धैश्च पताकाभिश्च सर्वशः ॥ ३७ ॥  

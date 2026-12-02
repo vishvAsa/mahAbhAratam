@@ -102,7 +102,7 @@ _जनमेजयने कहा—_ भगवन्! आपने धृत�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतदिच्छाम्यहं श्रोतुमतिमानुषकर्मणाम् ।  
+एतदिच्छाम्यहं श्रोतुम् अतिमानुष-कर्मणाम् ।  
 तेषामाजननं सर्वं वैशम्पायन कीर्तय ॥ ४ ॥
 </details>
 
@@ -483,7 +483,7 @@ _मृगने कहा—_ मनुष्य अपने शत्रु�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रमत्तमप्रमत्तं वा विवृत्तं घ्नन्ति चौजसा।  
-उपायैर्विविधैस्तीक्ष्णैः कस्मान्मृग विगर्हसे ॥ १७ ॥
+उपायैर् विविधैस् तीक्ष्णैः कस्मान्मृग विगर्हसे ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -606,7 +606,7 @@ But that effort of mine hath been rendered futile by thee.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पौरवाणां महाराज तेषामक्लिष्टकर्मणाम् ।  
+पौरवाणां महाराज तेषामक्लिष्ट-कर्मणाम् ।  
 वंशे जातस्य कौरव्य नानुरूपमिदं तव ॥ २१ ॥
 </details>
 
@@ -656,8 +656,8 @@ O Bharata, this act must be regarded as extremely cruel, deserving of universal 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्रीभोगानां विशेषज्ञः शास्त्रधर्मार्थतत्त्ववित् ।  
-नार्हस्त्वं सुरसंकाश कर्तुमस्वर्ग्यमीदृशम् ॥ २३ ॥
+स्त्रीभोगानां विशेषज्ञः शास्त्र-धर्मार्थ-तत्त्व-वित् ।  
+नार्हस्त्वं सुरसंकाश कर्तुम् अस्वर्ग्यमीदृशम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -682,7 +682,7 @@ Thou art acquainted with the pleasures of sexual intercourse. Thou art acquainte
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 त्वया नृशंसकर्तारः पापाचाराश्च मानवाः।  
-निग्राह्याः पार्थिवश्रेष्ठ त्रिवर्गपरिवर्जिताः ॥ २४ ॥
+निग्राह्याः पार्थिवश्रेष्ठ त्रिवर्ग-परिवर्जिताः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -740,7 +740,7 @@ O best of kings, thy duty is to chastise all who act cruelly, who are engaged in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्वयोर्नृशंसकर्तारमवशं काममोहितम् ।  
+द्वयोर् नृशंस-कर्तारम् अवशं काममोहितम् ।  
 जीवितान्तकरो भाव एवमेवागमिष्यति ॥ २७ ॥
 </details>
 
@@ -771,7 +771,7 @@ As thou hast been cruel unto a couple of opposite sexes, death shall certainly o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहं हि किंदमो नाम तपसा भावितो मुनिः।  
-व्यपत्रपन्मनुष्याणां मृग्यां मैथुनमाचरम् ॥ २८ ॥  
+व्यपत्रपन् मनुष्याणां मृग्यां मैथुनमाचरम् ॥ २८ ॥  
 मृगो भूत्वा मृगैः सार्धं चरामि गहने वने।  
 न तु ते ब्रह्महत्येयं भविष्यत्यविजानतः ॥ २९ ॥
 </details>
@@ -820,7 +820,7 @@ I am a Muni of the name of Kindama, possessed of ascetic merit. I was engaged in
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रियया सह संवासं प्राप्य कामविमोहितः।  
-त्वमप्यस्यामवस्थायां प्रेतलोकं गमिष्यसि ॥ ३१ ॥
+त्वम् अप्य् अस्याम् अवस्थायां प्रेतलोकं गमिष्यसि ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

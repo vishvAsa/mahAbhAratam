@@ -214,7 +214,7 @@ Vaisampayana continued,--"King Yudhisthira the just, hearing these words of Dhan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वद्बाहुबलमाश्रित्य राजसूयमवाप्स्यति ॥  
+त्वद्-बाहु-बलम् आश्रित्य राजसूयमवाप्स्यति ॥  
 सुनयाद् वासुदेवस्य भीमार्जुनबलेन च।  
 यमयोश्चैव वीर्येण सर्वं प्राप्स्यति धर्मराट्॥
 </details>
@@ -337,7 +337,7 @@ _पाण्डव बोले—_ मुनिश्रेष्ठ! आप �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 धनंजयवचः श्रुत्वा धर्मराजो युधिष्ठिरः।  
-स्निग्धगम्भीरनादिन्या तं गिरा प्रत्यभाषत ॥ ५ ॥
+स्निग्ध-गम्भीरनादिन्या तं गिरा प्रत्यभाषत ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -440,7 +440,7 @@ And Arjuna, the son of the chastiser of Paka then brought under subjugation that
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दिशं धनपतेरिष्टामजयत् पाकशासनिः ॥ ९ ॥  
+दिशं धन-पतेरिष्टाम् अजयत् पाकशासनिः ॥ ९ ॥  
 भीमसेनस्तथा प्राचीं सहदेवस्तु दक्षिणाम्।  
 प्रतीचीं नकुलो राजन् दिशं व्यजयतास्त्रवित् ॥ १० ॥
 </details>
@@ -475,7 +475,7 @@ And Bhimasena overcome by force the East and Sahadeva the South, and Nakula, O k
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-खाण्डवप्रस्थमध्यस्थो धर्मराजो युधिष्ठिरः ।  
+खाण्डव-प्रस्थ-मध्यस्थो धर्मराजो युधिष्ठिरः ।  
 आसीत् परमया लक्ष्म्या सुहृद्‌गणवृतः प्रभुः ॥ ११ ॥
 </details>
 

@@ -23,7 +23,7 @@ title_full = "003 विश्वामित्रको ब्राह्म�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मण्यं यदि दुष्प्राप्यं त्रिभिर्वर्णैर्नराधिप।  
+ब्राह्मण्यं यदि दुष्प्राप्यं त्रिभिर् वर्णैर् नराधिप।  
 कथं प्राप्तं महाराज क्षत्रियेण महात्मना ॥ १ ॥  
 विश्वामित्रेण धर्मात्मन् ब्राह्मणत्वं नरर्षभ।  
 श्रोतुमिच्छामि तत्त्वेन तन्मे ब्रूहि पितामह ॥ २ ॥
@@ -90,8 +90,8 @@ I desire to know this, O sire. Therefore, do thou truly relate this matter to me
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यातुधानाश्च बहवो राक्षसास्तिग्मतेजसः ।  
-मन्युनाऽऽविष्टदेहेन सृष्टाः कालान्तकोपमाः ॥ ४ ॥
+यातुधानाश्च बहवो राक्षसास् तिग्म-तेजसः ।  
+मन्युनाऽऽविष्ट-देहेन सृष्टाः कालान्तकोपमाः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -115,8 +115,8 @@ While under the influence of anger, he created numerous evil spirits and Rakshas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-महान् कुशिकवंशश्च ब्रह्मर्षिशतसंकुलः ।  
-स्थापितो नरलोकेऽस्मिन् विद्वद्ब्राह्मणसंस्तुतः ॥ ५ ॥
+महान् कुशिकवंशश्च ब्रह्मर्षिशत-संकुलः ।  
+स्थापितो नरलोकेऽस्मिन् विद्वद्-ब्राह्मण-संस्तुतः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -170,8 +170,8 @@ Sunasepha of austere penances, the son of Richika, having been sought to be slai
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरिश्चन्द्रक्रतौ देवांस्तोषयित्वाऽऽत्मतेजसा ।  
-पुत्रतामनुसम्प्राप्तो विश्वामित्रस्य धीमतः ॥ ७ ॥
+हरिश्चन्द्रक्रतौ देवांस् तोषयित्वाऽऽत्म-तेजसा ।  
+पुत्रताम् अनु-सम्प्राप्तो विश्वामित्रस्य धीमतः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -343,7 +343,7 @@ This sacred and auspicious stream was frequented by the gods and regenerate Rish
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वाग्भिश्च भगवान् येन देवसेनाग्रगः प्रभुः।  
-स्तुतः प्रीतमनाश्चासीच्छापाच्चैनममुञ्चत ॥ १४ ॥
+स्तुतः प्रीत-मनाश्चासीच्छापाच्चैनममुञ्चत ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

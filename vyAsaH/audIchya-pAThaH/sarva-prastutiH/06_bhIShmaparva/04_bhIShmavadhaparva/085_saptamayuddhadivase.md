@@ -84,7 +84,7 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 निपेतुराजौ रुधिरप्रदिग्धा-  
 स्ते ताडिताः शक्रसुतेन राजन्।  
 विभिन्नगात्राः पतितोत्तमाङ्गा  
-गतासवश्छिन्नतनुत्रकायाः ॥ ३ ॥
+गता-सवश्छिन्नतनुत्रकायाः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -146,7 +146,7 @@ And afflicted by the arrows of Partha, many of them, falling down on the earth, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां रथानामथ पृष्ठगोपा  
-द्वात्रिंशदन्येऽभ्यपतन्त पार्थम् ।  
+द्वात्रिंशद् अन्येऽभ्यपतन्त पार्थम् ।  
 तथैव ते तं परिवार्य पार्थं  
 विकृष्य चापानि महारवाणि ॥ ५ ॥  
 अवीवृषन् बाणमहौघवृष्ट्या  
@@ -302,7 +302,7 @@ Then the Pandava warrior headed by Sikhandin, beholding those combatants advanci
 पार्थोऽपि तानापततः समीक्ष्य  
 त्रिगर्तराज्ञा सहितान् नृवीरान् ॥ १० ॥  
 विध्वंसयित्वा समरे धनुष्मान्  
-गाण्डीवमुक्तैर्निशितैः पृषत्कैः ।  
+गाण्डीवमुक्तैर् निशितैः पृषत्कैः ।  
 भीष्मं यियासुर्युधि संददर्श  
 दुर्योधनं सैन्धवादींश्च राज्ञः ॥ ११ ॥
 </details>
@@ -340,7 +340,7 @@ Partha also beholding those brave men advanced towards him with the ruler of the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संवारयिष्णूनभिवारयित्वा  
+संवारयिष्णून् अभिवारयित्वा  
 मुहूर्तमायोध्य बलेन वीरः ।  
 उत्सृज्य राजानमनन्तवीर्यो  
 जयद्रथादींश्च नृपान् महौजाः ॥ १२ ॥  
@@ -474,7 +474,7 @@ Conversant with all modes of warfare the high-souled son of Ganga and Santanu, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथैत्य राजा युधि सत्यसंधो  
-जयद्रथोऽत्युग्रबलो मनस्वी ।  
+जयद्-रथो ऽत्युग्र-बलो मनस्वी ।  
 चिच्छेद चापानि महारथानां  
 प्रसह्य तेषां धनुषा वरेण ॥ १६ ॥
 </details>
@@ -533,7 +533,7 @@ And the illustrious Duryodhana also with excited wrath and having wrath for his 
 
 कृपेण शल्येन शलेन चैव  
 तथा विभो चित्रसेनेन चाजौ।  
-विद्धाः शरैस्तेऽतिविवृद्धकोपै-  
+विद्धाः शरैस् ते ऽतिविवृद्धकोपै-  
 र्देवा यथा दैत्यगणैः समेतैः ॥ १८ ॥
 </details>
 
@@ -593,7 +593,7 @@ King Yudhishthira then, beholding Sikhandin flying away, having had his weapon c
 
 उक्त्वा तथा त्वं पितुरग्रतो मा-  
 महं हनिष्यामि महाव्रतं तम्।  
-भीष्मं शरौघैर्विमलार्कवर्णैः  
+भीष्मं शरौघैर् विमलार्क-वर्णैः  
 सत्यं वदामीति कृता प्रतिज्ञा ॥ २० ॥  
 त्वया च नैनां सफलां करोषि  
 देवव्रतं यन्न निहंसि युद्धे।  
@@ -630,7 +630,7 @@ That oath of thine thou dost not fulfil inasmuch as thou dost not slay Devavrata
 
 प्रेक्षस्व भीष्मं युधि भीमवेगं  
 सर्वांस्तपन्तं मम सैन्यसंघान् ।  
-शरौघजालैरतितिग्मवेगैः  
+शरौघ-जालैर् अतितिग्म-वेगैः  
 कालं यथा कालकृतं क्षणेन ॥ २२ ॥
 </details>
 
@@ -805,9 +805,9 @@ Celebrated over the whole world, why O hero, art thou afraid today of Bhishma. '
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स चापि दृष्ट्‌वा समुदीर्यमाण-  
-मस्त्रं युगान्ताग्निसमप्रकाशम् ।  
+मस्त्रं युगान्ताग्नि-सम-प्रकाशम् ।  
 न सम्मुमोह द्रुपदस्य पुत्रो  
-राजन् महेन्द्रप्रतिमप्रभावः ॥ २८ ॥
+राजन् महेन्द्र-प्रतिम-प्रभावः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -938,7 +938,7 @@ Thereupon casting aside his bow and arrows upon beholding Yudhishthira overwhelm
 
 तमापतन्तं सहसा जवेन  
 जयद्रथः सगदं भीमसेनम् ॥ ३२ ॥  
-विव्याध घोरैर्यमदण्डकल्पैः  
+विव्याध घोरैर् यम-दण्ड-कल्पैः  
 शितैःशरैः पञ्चशतैः समन्तात् ।
 </details>
 
@@ -1006,8 +1006,8 @@ Disregarding those arrows, the impetuous Vrikodara, with heart filled with rage,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभिवीक्ष्याप्रतिमप्रभाव-  
-स्तवात्मजस्त्वरमाणो रथेन ॥ ३४ ॥  
+ततो ऽभिवीक्ष्याप्रतिम् अप्रभाव-  
+स् तवात्मजस् त्वरमाणो रथेन ॥ ३४ ॥  
 अभ्याययौ भीमसेनं निहन्तुं  
 समुद्यतास्त्रः सुरराजकल्पः ।
 </details>

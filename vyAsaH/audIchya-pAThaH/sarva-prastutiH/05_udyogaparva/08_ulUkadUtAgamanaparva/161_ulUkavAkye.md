@@ -24,7 +24,7 @@ title_full = "161 पाण्डवोंके शिविरमें पह
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सेनानिवेशं सम्प्राप्तः कैतव्यः पाण्डवस्य ह।  
-समागतः पाण्डवेयैर्युधिष्ठिरमभाषत ॥ १ ॥
+समागतः पाण्डवेयैर्युधिष्ठिरम् अभाषत ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -94,7 +94,7 @@ It behoveth thee not, therefore, to be angry with me if I repeat those words onl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उलूक न भयं तेऽस्ति ब्रूहि त्वं विगतज्वरः।  
-यन्मतं धार्तराष्ट्रस्य लुब्धस्यादीर्घदर्शिनः ॥ ३ ॥
+यन्मतं धार्तराष्ट्रस्य लुब्धस्यादीर्घ-दर्शिनः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -279,7 +279,7 @@ Let him, if able, drink the blood of Dussasana! Thy weapons have been properly w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लोहाभिसारो निर्वृत्तः कुरुक्षेत्रमकर्दमम् ।  
+लोहाभिसारो निर्वृत्तः कुरु-क्षेत्रम् अकर्दमम् ।  
 समः पन्था भृतास्तेऽश्वाः श्वो युध्यस्व सकेशवः ॥ ११ ॥
 </details>
 
@@ -378,7 +378,7 @@ Without having vanquished in battle the Suta's son (Karna) who is invincible, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्राह्मे धनुषि चाचार्यं वेदयोरन्तगं द्वयोः।  
-युधि धुर्यमविक्षोभ्यमनीकचरमच्युतम् ॥ १५ ॥  
+युधि धुर्यमविक्षोभ्यम् अनीक-चरम् अच्युतम् ॥ १५ ॥  
 द्रोणं महाद्युतिं पार्थ जेतुमिच्छसि तन्मृषा।  
 न हि शुश्रुम वातेन मेरुमुन्मथितं गिरिम् ॥ १६ ॥
 </details>
@@ -431,7 +431,7 @@ But the wind will bear away Sumeru, heaven itself will fall down on the earth, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-को ह्यस्ति जीविताकाङ्क्षी प्राप्येममरिमर्दनम्।  
+को ह्यस्ति जीविताकाङ्क्षी प्राप्येमम् अरिमर्दनम्।  
 गजो वाजी रथो वापि पुनः स्वस्ति गृहान् व्रजेत्॥१८॥
 </details>
 
@@ -474,11 +474,11 @@ But the wind will bear away Sumeru, heaven itself will fall down on the earth, t
 किं दर्दुरः कूपशयो यथेमां  
 न बुध्यसे राजचमूं समेताम्।  
 दुराधर्षां देवचमूप्रकाशां  
-गुप्तां नरेन्द्रैस्त्रिदशैरिव द्याम् ॥ २० ॥  
+गुप्तां नरेन्द्रैस्त्रि-दशैर् इव द्याम् ॥ २० ॥  
 प्राच्यैः प्रतीच्यैरथ दाक्षिणात्यै-  
 रुदीच्यकाम्बोजशकैः खशैश्च ।  
 शाल्वैः समत्स्यैः कुरुमुख्यदेश्यै-  
-र्म्लेच्छैः पुलिन्दैर्द्रविडान्ध्रकाञ्च्यैः ॥ २१ ॥
+र्म्लेच्छैः पुलिन्दैर् द्रविडान्ध्र-काञ्च्यैः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -733,7 +733,7 @@ Your deliverance then came neither from Bhimasena armed with mace, nor from you 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सा वो दास्ये समापन्नान् मोक्षयामास पार्षती।  
-अमानुष्यं समापन्नान् दासकर्मण्यवस्थितान् ॥ ३१ ॥
+अमानुष्यं समापन्नान् दास-कर्मण्यवस्थितान् ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -953,8 +953,8 @@ As regards my army, it is a veritable ocean with Saradwat's son as its large fis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भीष्मवेगमपर्यन्तं द्रोणग्राहदुरासदम् ।  
-कर्णशल्यझषावर्तं काम्बोजवडवामुखम् ॥ ४० ॥
+भीष्म-वेगमपर्यन्तं द्रोणग्राहदुरासदम् ।  
+कर्ण-शल्य-झषावर्तं काम्बोजवडवामुखम् ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -979,7 +979,7 @@ When having plunged into this swelling ocean with its inexhaustible waves of wea
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुःशासनौघं शलशल्यमत्स्यं  
-सुषेणचित्रायुधनागनक्रम् ।  
+सुषेण-चित्रायुध-नागनक्रम् ।  
 जयद्रथाद्रिं पुरुमित्रगाधं  
 दुर्मर्षणोदं शकुनिप्रपातम् ॥ ४१ ॥
 </details>
@@ -1002,7 +1002,7 @@ When having plunged into this swelling ocean with its inexhaustible waves of wea
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शस्त्रौघमक्षय्यमतिप्रवृद्धं  
+शस्त्रौघम् अक्षय्यम् अतिप्रवृद्धं  
 यदावगाह्य श्रमनष्टचेताः ।  
 भविष्यसि त्वं हतसर्वबान्धव-  
 स्तदा मनस्ते परितापमेष्यति ॥ ४२ ॥

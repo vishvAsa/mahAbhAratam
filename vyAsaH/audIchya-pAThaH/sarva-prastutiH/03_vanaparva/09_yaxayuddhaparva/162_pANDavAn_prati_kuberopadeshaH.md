@@ -24,7 +24,7 @@ title_full = "162 कुबेरका युधिष्ठिर आदिक
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 युधिष्ठिर धृतिर्दाक्ष्यं देशकालपराक्रमाः ।  
-लोकतन्त्रविधानानामेष पञ्चविधो विधिः ॥ १ ॥
+लोक-तन्त्र-विधानानाम् एष पञ्चविधो विधिः ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -115,7 +115,7 @@ And, O foremost of the Kshatriyas, a Kshatriya that is endued with patience and 
 
 य एवं वर्तते पार्थ पुरुषः सर्वकर्मसु।  
 स लोके लभते वीर यशः प्रेत्य च सद्गतिम्॥४॥  
-देशकालान्तरप्रेप्सुः कृत्वा शक्रः पराक्रमम्।  
+देश-कालान्तर-प्रेप्सुः कृत्वा शक्रः पराक्रमम्।  
 सम्प्राप्तस्त्रिदिवे राज्यं वृत्रहा वसुभिः सह ॥ ५ ॥
 </details>
 
@@ -197,7 +197,7 @@ He that from anger cannot see his fall and he that being naturally wicked and ev
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वृथाऽऽचारसमारम्भः प्रेत्य चेह विनश्यति।  
+वृथाऽऽचार-समारम्भः प्रेत्य चेह विनश्यति।  
 साहसे वर्तमानानां निकृतीनां दुरात्मनाम् ॥ ८ ॥
 </details>
 
@@ -227,8 +227,8 @@ The exertions of that stupid person become fruitless, who is not conversant with
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सर्वसामर्थ्यलिप्सूनां पापो भवति निश्चयः।  
-अधर्मज्ञोऽवलिप्तश्च बालबुद्धिरमर्षणः ॥ ९ ॥  
+सर्व-सामर्थ्य-लिप्सूनां पापो भवति निश्चयः।  
+अधर्मज्ञो ऽवलिप्तश् च बालबुद्धिरमर्षणः ॥ ९ ॥  
 निर्भयो भीमसेनोऽयं तं शाधि पुरुषर्षभ।
 </details>
 
@@ -338,7 +338,7 @@ O lord of men, deputed by me, all the Gandharvas residing at Alaka, as also thos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-साहसादनुसम्प्राप्तः प्रतिबुध्यः वृकोदरः ।  
+साहसाद् अनुसम्प्राप्तः प्रतिबुध्यः वृकोदरः ।  
 वार्यतां साध्वयं राजंस्त्वया धर्मभृतां वर ॥ १३ ॥
 </details>
 
@@ -421,8 +421,8 @@ And, ye foremost of men, my servants will always procure for you various meats a
 
 यथा जिष्णुर्महेन्द्रस्य यथा वायोर्वृकोदरः।  
 धर्मस्य त्वं यथा तात योगोत्पन्नो निजः सुतः ॥ १६ ॥  
-आत्मज्ञावात्मसम्पन्नौ यमौ चोभौ यथाश्विनोः।  
-रक्ष्यास्तद्वन्ममापीह यूयं सर्वे युधिष्ठिर ॥ १७ ॥
+आत्म-ज्ञावात्म-सम्पन्नौ यमौ चोभौ यथाश्विनोः।  
+रक्ष्यास् तद्वन्ममापीह यूयं सर्वे युधिष्ठिर ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -461,7 +461,7 @@ And, O son, Yudhishthira, even as by reason of your being the progeny of spiritu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्थतत्त्वविधानज्ञः सर्वधर्मविधानवित् ।  
+अर्थ-तत्त्व-विधानज्ञः सर्वधर्मविधानवित् ।  
 भीमसेनादवरजः फाल्गुनः कुशली दिवि ॥ १८ ॥
 </details>
 
@@ -638,7 +638,7 @@ And, O Partha, in heaven he that with justice had brought under his subjection a
 पितॄन् देवानृषीन् विप्रान् पूजयित्वा महातपाः।  
 सप्त मुख्यान् महामेधानाहरद् यमुनां प्रति ॥ २५ ॥  
 अधिराजः स राजंस्त्वां शान्तनुः प्रपितामहः।  
-स्वर्गजिच्छक्रलोकस्थः कुशलं परिपृच्छति ॥ २६ ॥
+स्वर्गजिच्छक्र-लोक-स्थः कुशलं परिपृच्छति ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -802,7 +802,7 @@ Gudakesa, after having acquired mastery over weapons, will come back soon. Bidde
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुत्तमकर्माणमनुशिष्य युधिष्ठिरम् ।  
+एवम् उत्तम् अकर्माणम् अनुशिष्य युधिष्ठिरम् ।  
 श्वेतं गिरिवरश्रेष्ठं प्रययौ गुह्यकाधिपः ॥ ३२ ॥
 </details>
 
@@ -838,7 +838,7 @@ Gudakesa, after having acquired mastery over weapons, will come back soon. Bidde
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं परिस्तोमसंकीर्णैर्नानारत्नविभूषितैः ।  
+तं परिस्तोम-संकीर्णैर् नाना-रत्न-विभूषितैः ।  
 यानैरनुययुर्यक्षा राक्षसाश्च सहस्रशः ॥ ३३ ॥
 </details>
 
@@ -869,7 +869,7 @@ And thousands upon thousands of Yakshas, and Rakshasas followed him in vehicles 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पक्षिणामिव निर्घोषः कुबेरसदनं प्रति।  
-बभूव परमाश्वानामैरावतपथे यथा ॥ ३४ ॥
+बभूव परमाश्वानाम् ऐरावत-पथे यथा ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -960,7 +960,7 @@ And the chargers of the lord of treasures speedily coursed through the sky as if
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां हि शापकालः स कृतोऽगस्त्येन धीमता।  
-समरे निहतास्तस्माच्छापस्यान्तोऽभवत् तदा ॥ ३७ ॥  
+समरे निहतास् तस्माच् छापस्यान्तो ऽभवत् तदा ॥ ३७ ॥  
 पाण्डवाश्च महात्मानस्तेषु वेश्मसु तां क्षपाम्।  
 सुखमूषुर्गतोद्वेगाः पूजिताः सर्वराक्षसैः ॥ ३८ ॥
 </details>

@@ -54,7 +54,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुतं ते पुरुषव्याघ्र कुन्त्याः कृष्णस्य संनिधौ।  
-वाक्यमर्थवदत्युग्रमुक्तं धर्म्यमनुत्तमम् ॥ २ ॥
+वाक्यम् अर्थवद् अत्य्-उग्रमुक्तं धर्म्यमनुत्तमम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -349,7 +349,7 @@ Yudhishthira is thy elder brother, virtuous in behaviour, affectionate towards t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सिंहस्कन्धोरुबाहुस्त्वां वृत्तायतमहाभुजः ।  
+सिंहस्-कन्धोरु-बाहुस्त्वां वृत्तायतमहाभुजः ।  
 परिष्वजतु बाहुभ्यां भीमः प्रहरतां वरः ॥ १५ ॥
 </details>
 
@@ -446,7 +446,7 @@ Then let those tigers among men, the twin Aswins, unrivalled on earth for beauty
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मुञ्चन्त्वानन्दजाश्रूणि दाशार्हप्रमुखा नृपाः ।  
+मुञ्चन्त्व् आनन्दजाश्रूणि दाशार्हप्रमुखा नृपाः ।  
 संगच्छ भ्रातृभिः सार्धं मानं संत्यज्य पार्थिव ॥ १८ ॥
 </details>
 

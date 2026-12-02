@@ -160,7 +160,7 @@ And Vibhishana, having achieved success in another part of the field, soon arriv
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विशल्यौ चापि सुग्रीवः क्षणेनैतौ चकार ह।  
-विशल्यया महौषध्या दिव्यमन्त्रप्रयुक्तया ॥ ६ ॥
+विशल्यया महौषध्या दिव्य-मन्त्र-प्रयुक्तया ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -215,7 +215,7 @@ And the arrow having been extracted from their bodies, those mighty warriors in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो विभीषणः पार्थ राममिक्ष्वाकुनन्दनम्।  
+ततो विभीषणः पार्थ रामम् इक्ष्वाकुनन्दनम्।  
 उवाच विज्वरं दृष्ट्वा कृताञ्जलिरिदं वचः ॥ ८ ॥
 </details>
 
@@ -303,7 +303,7 @@ O great king, this water is a present to thee from Kuvera, so that all creatures
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनेन मृष्टनयनो भूतान्यन्तर्हितान्युत ।  
+अनेन मृष्टनयनो भूतान्य् अन्तर्हितान्युत ।  
 भवान् द्रक्ष्यति यस्मै च प्रदास्यति नरः स तु॥११॥
 </details>
 
@@ -379,7 +379,7 @@ And Sugriva and Jambuvan, and Hanuman and Angada, and Mainda and Dwivida, and Ni
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा समभवच्चापि यदुवाच विभीषणः।  
-क्षणेनातीन्द्रियाण्येषां चक्षूंष्यासन् युधिष्ठिर ॥ १४ ॥
+क्षणेनातीन्द्रियाण्य् एषां चक्षूंष्यासन् युधिष्ठिर ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -446,7 +446,7 @@ And thereupon it exactly happened as Vibhishana had said, for, O Yudhishthira, s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमापतन्तं संक्रुद्धं पुनरेव युयुत्सया।  
-अभिदुद्राव सौमित्रिर्विभीषणमते स्थितः ॥ १६ ॥
+अभिदुद्राव सौमित्रिर् विभीषण-मते स्थितः ॥ १६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -532,7 +532,7 @@ Listen now, O Yudhishthira, as I tell thee how the heroic son of Sumitra then to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविध्यदिन्द्रजित् तीक्ष्णैः सौमित्रिं मर्मभेदिभिः।  
-सौमित्रिश्चानलस्पर्शैरविध्यद् रावणिं शरैः ॥ १९ ॥
+सौमित्रिश् चानल-स्पर्शैर् अविध्यद् रावणिं शरैः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -562,7 +562,7 @@ With one of these, he severed from Indrajit's body that arm of his enemy which h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सौमित्रिशरसंस्पर्शाद् रावणिः क्रोधमूर्च्छितः ।  
+सौमित्रि-शर-संस्पर्शाद् रावणिः क्रोधमूर्च्छितः ।  
 असृजल्लक्ष्मणायाष्टौ शरानाशीविषोपमान् ॥ २० ॥
 </details>
 
@@ -658,8 +658,8 @@ With the third that was bright and possessed of the keenest edge, he cut off his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विनिकृत्तभुजस्कन्धं कबन्धं भीमदर्शनम् ।  
-तं हत्वा सूतमप्यस्त्रैर्जघान बलिनां वरः ॥ २४ ॥
+विनिकृत्त–भुजस्कन्धं कबन्धं भीमदर्शनम् ।  
+तं हत्वा सूतमप्यस्त्रैर् जघान बलिनां वरः ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -817,7 +817,7 @@ Then Avindhya beholding that sinful purpose of the wicked wretch, appeased his f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि ते विक्रमे तुल्यः साक्षादपि शतक्रतुः।  
-असकृद्धि त्वया सेन्द्रास्त्रासितास्त्रिदशा युधि ॥ ३१ ॥
+असकृद्धि त्वया सेन्द्रास्त्रासितास् त्रि-दशा युधि ॥ ३१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -841,7 +841,7 @@ That wise Rakshasa said, 'Placed as thou art on the blazing throne of an empire,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं बहुविधैर्वाक्यैरविन्ध्यो रावणं तदा।  
+एवं बहु-विधैर् वाक्यैरविन्ध्यो रावणं तदा।  
 क्रुद्धं संशमयामास जगृहे च स तद्वचः ॥ ३२ ॥
 </details>
 

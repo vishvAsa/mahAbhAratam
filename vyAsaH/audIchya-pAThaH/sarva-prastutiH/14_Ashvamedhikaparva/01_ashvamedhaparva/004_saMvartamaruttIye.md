@@ -98,7 +98,7 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रसन्धेरभवत् पुत्रः क्षुप इत्यभिविश्रुतः।  
-क्षुपस्य पुत्र इक्ष्वाकुर्महीपालोऽभवत् प्रभुः ॥ ३ ॥
+क्षुपस्य पुत्र इक्ष्-वाकुर् मही-पालो ऽभवत् प्रभुः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -123,7 +123,7 @@ Prasandhi had a son named Kshupa, Kshupa's son was that lord (of men), king Iksh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य पुत्रशतं राजन्नासीत् परमधार्मिकम्।  
-तांस्तु सर्वान् महीपालानिक्ष्वाकुरकरोत् प्रभुः ॥ ४ ॥
+तांस्तु सर्वान् मही-पालानिक्ष्वाकुर् अकरोत् प्रभुः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -433,7 +433,7 @@ And from this circumstance O king, he hath been celebrated as Karandhama.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य कारन्धमः पुत्रस्त्रेतायुगमुखेऽभवत् ।  
+तस्य कारन्धमः पुत्रस् त्रेता-युग-मुखे ऽभवत् ।  
 इन्द्रादनवरः श्रीमान् देवैरपि सुदुर्जयः ॥ १७ ॥
 </details>
 
@@ -483,7 +483,7 @@ At that time all the kings were under his control; and alike by virtue of his we
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अविक्षिन्नाम धर्मात्मा शौर्येणेन्द्रसमोऽभवत् ।  
+अविक्षिन्नाम धर्मात्मा शौर्येणेन्द्र-समो ऽभवत् ।  
 यज्ञशीलो धर्मरतिर्धृतिमान् संयतेन्द्रियः ॥ १९ ॥
 </details>
 
@@ -514,7 +514,7 @@ In short, the righteous king Avikshit by name, became like unto Indra himself in
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेजसाऽऽदित्यसदृशः क्षमया पृथिवीसमः ।  
+तेजसाऽऽदित्य-सदृशः क्षमया पृथिवीसमः ।  
 बृहस्पतिसमो बुद्ध्या हिमवानिव सुस्थिरः ॥ २० ॥
 </details>
 

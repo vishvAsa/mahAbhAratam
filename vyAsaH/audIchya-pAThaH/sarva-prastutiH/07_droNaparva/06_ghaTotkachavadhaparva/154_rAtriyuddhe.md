@@ -102,7 +102,7 @@ Who protected the right wheel of the preceptor's car in that dreadful battle? Wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मन्ये तानस्पृशच्छीतमतिवेलमनार्तवम् ।  
+मन्ये तान-स्पृशच्छीतमतिवेल-मनार्तवम् ।  
 मन्ये ते समवेपन्त गावो वै शिशिरे यथा ॥ ५ ॥
 </details>
 
@@ -122,7 +122,7 @@ Who protected the right wheel of the preceptor's car in that dreadful battle? Wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्प्राविशन्महेष्वासः पञ्चालानपराजितः ।  
+यत् प्राविशन्महेष्वासः पञ्चालानपराजितः ।  
 नृत्यन् स रथमार्गेषु सर्वशस्त्रभृतां वरः ॥ ६ ॥
 </details>
 
@@ -335,7 +335,7 @@ And the sons of Draupadi, and the Rakshasa Ghatotkacha, accompanied by their for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रभद्रकाश्च पञ्चालाः षट्सहस्राः प्रहारिणः ॥ १३ ॥  
-द्रोणमेवाभ्यवर्तन्त पुरस्कृत्य शिखण्डिनम् ।
+द्रोणम् एवाभ्य-वर्तन्त पुरस्कृत्य शिखण्डिनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -433,7 +433,7 @@ And during that hour of darkness, O king, many were the warriors that laid down 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 योधानामशिवा रौद्रा राजन्नन्तकगामिनी ॥ १६ ॥  
-कुञ्जराश्वमनुष्याणां प्राणान्तकरणी तदा ।
+कुञ्जराश्व-मनुष्याणां प्राणान्तकरणी तदा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -676,7 +676,7 @@ The welkin was covered with the dust raised by the combatants. Blood of man and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मृदङ्गानकनिर्ह्रादैर्झर्झरैः पटहैस्तथा ॥ २५ ॥  
+मृद्-अङ्गानक-निर्ह्रादैर् झर्झरैः पटहैस्तथा ॥ २५ ॥  
 फेत्कारैर्ह्रेषितैः शब्दैः सर्वमेवाकुलं बभौ।
 </details>
 
@@ -803,7 +803,7 @@ The Bharata host then, adorned with gems and gold (and abounding with darts and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गोमायुबलसंघुष्टा शक्तिध्वजसमाकुला ॥ २९ ॥  
-वारणाभिरुता घोरा क्ष्वेडितोत्क्रुष्टनादिता ।
+वारणाभिरुता घोरा क्ष्वेडितोत्क्रुष्ट-नादिता ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -833,8 +833,8 @@ Those sounds, mingling together, produced a loud uproar, making the hair stand o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्राभवन्महाशब्दस्तुमुलो लोमहर्षणः ॥ ३० ॥  
-समावृण्वन् दिशः सर्वा महेन्द्राशनिनिःस्वनः।
+तत्राभवन्-महा-शब्दस्तुमुलो लोमहर्षणः ॥ ३० ॥  
+समावृण्वन् दिशः सर्वा महेन्द्राशनि-निःस्वनः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -921,7 +921,7 @@ At dead of night, the Bharata host seemed illuminated with the Angadas, the ear-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋष्टिशक्तिगदाबाणमुसलप्रासपट्टिशाः ॥ ३३ ॥  
+ऋष्टि-शक्ति-गदाबाणमुसलप्रास-पट्टिशाः ॥ ३३ ॥  
 सम्पतन्तो व्यदृश्यन्त भ्राजमाना इवाग्नयः।
 </details>
 
@@ -953,8 +953,8 @@ Swords and darts and maces and scimitars and clubs and lances and axes, as they 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनपुरोवातां रथनागबलाहकाम् ॥ ३४ ॥  
-वादित्रघोषस्तनितां चापविद्युद्ध्वजैर्वृताम् ।  
-द्रोणपाण्डवपर्जन्यां खड्‌गशक्तिगदाशनिम् ॥ ३५ ॥  
+वादित्रघोषस्तनितां चापविद्युद्ध्वजैर् वृताम् ।  
+द्रोण-पाण्डव-पर्जन्यां खड्‌गशक्तिगदाशनिम् ॥ ३५ ॥  
 शरधारास्त्रपवनां भृशं शीतोष्णसंकुलाम् ।  
 घोरां विस्मापनीमुग्रां जीवितच्छिदमप्लवाम् ॥ ३६ ॥  
 तां प्राविशन्नतिभयां सेनां युद्धचिकीर्षवः।

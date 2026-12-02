@@ -86,7 +86,7 @@ Phalguna repeatedly embraced the Vrishni hero, and as long as he was within the 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृच्छ्रेणैव तु तां पार्थो गोविन्दे विनिवेशिताम्।  
-संजहार ततो दृष्टिं कृष्णश्चाप्यपराजितः ॥ ३ ॥
+संजहार ततो दृष्टिं कृष्णश् चाप्यपराजितः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -176,7 +176,7 @@ The unvanquished Krishna also (did the same). The indications that were manifest
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स प्रयातो महाबाहुः समेषु मरुधन्वसु।  
-ददर्शाथ मुनिश्रेष्ठमुत्तङ्कममितौजसम् ॥ ७ ॥
+ददर्शाथ मुनि-श्रेष्ठम् उत्तङ्कम् अमितौजसम् ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -227,7 +227,7 @@ Vasudeva then enquired after his welfare.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स पृष्टः कुशलं तेन सम्पूज्य मधुसूदनम्।  
-उत्तङ्को ब्राह्मणश्रेष्ठस्ततः पप्रच्छ माधवम् ॥ ९ ॥
+उत्तङ्को ब्राह्मण-श्रेष्ठस्ततः पप्रच्छ माधवम् ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -514,7 +514,7 @@ When Krishna had said these words, Utanka, filled with wrath, and with eyes expa
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्माच्छक्तेन ते कृष्ण न त्राताः कुरुपुङ्गवाः।  
-सम्बन्धिनः प्रियास्तस्माच्छप्स्येऽहं त्वामसंशयम् ॥ २० ॥
+सम्बन्धिनः प्रियास् तस्माच् छप्स्येऽहं त्वामसंशयम् ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -534,7 +534,7 @@ _उत्तंक बोले—_ श्रीकृष्ण! कौरव �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च ते प्रसभं यस्मात् ते निगृह्य निवारिताः।  
-तस्मान्मन्युपरीतस्त्वां शप्स्यामि मधुसूदन ॥ २१ ॥
+तस्मान् मन्युपरीतस्त्वां शप्स्यामि मधुसूदन ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -671,7 +671,7 @@ O foremost of ascetics, I do not wish to see the destruction of all thy penances
 
 तपस्ते सुमहद्दीप्तं गुरवश्चापि तोषिताः ॥ २५ ॥  
 कौमारं ब्रह्मचर्यं ते जानामि द्विजसत्तम।  
-दुःखार्जितस्य तपसस्तस्मान्नेच्छामि ते व्ययम् ॥ २६ ॥
+दुःखार्जितस्य तपसस् तस्मान्नेच्छामि ते व्ययम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

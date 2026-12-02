@@ -101,7 +101,7 @@ When the Sudra is unable to obtain his living by service of the three other orde
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं तस्य प्रवृत्तस्य नित्यमेवानुपश्यतः।  
-रागद्वेषौ विवर्धेते ह्यनित्यत्वमपश्यतः ॥ ४ ॥
+रागद्वेषौ विवर्धेते ह्यनित्यत्वम् अपश्यतः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -196,7 +196,7 @@ When one that has become successful in life behaves sinfully in consequence of o
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स जानन्नपि चाकार्यमर्थार्थं सेवते नरः।  
-बालस्नेहपरीतात्मा तत्क्षयाच्चानुतप्यते ॥ ८ ॥
+बालस्नेहपरीतात्मा तत्-क्षयाच्चानुतप्यते ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -215,7 +215,7 @@ When one that has become successful in life behaves sinfully in consequence of o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो मानेन सम्पन्नो रक्षन्नात्मपराजयम्।  
+ततो मानेन सम्पन्नो रक्षन्नात्म-पराजयम्।  
 करोति येन भोगी स्यामिति तस्माद् विनश्यति ॥ ९ ॥
 </details>
 
@@ -275,7 +275,7 @@ When one that has become successful in life behaves sinfully in consequence of o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्वेदादात्मसम्बोधः सम्बोधाच्छास्त्रदर्शनम् ।  
+निर्वेदाद् आत्म-सम्बोधः सम्बोधाच् छास्त्र-दर्शनम् ।  
 शास्त्रार्थदर्शनाद् राजंस्तप एवानुपश्यति ॥ १२ ॥
 </details>
 
@@ -327,7 +327,7 @@ It is heard in the Puranas that formerly mankind were self-restrained; that they
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपः सर्वगतं तात हीनस्यापि विधीयते।  
-जितेन्द्रियस्य दान्तस्य स्वर्गमार्गप्रवर्तकम् ॥ १४ ॥
+जितेन्द्रियस्य दान्तस्य स्वर्गमार्ग-प्रवर्तकम् ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -380,7 +380,7 @@ When men became such, the punishment of only crying fie on offenders failed to b
 
 आदित्या वसवो रुद्रास्तथैवाग्न्यश्विमारुताः ।  
 विश्वेदेवास्तथा साध्याः पितरोऽथ मरुद्‌गणाः ॥ १६ ॥  
-यक्षराक्षसगन्धर्वाः सिद्धाश्चान्ये दिवौकसः ।  
+यक्ष-राक्षस-गन्धर्वाः सिद्धाश्चान्ये दिवौकसः ।  
 संसिद्धास्तपसा तात ये चान्ये स्वर्गवासिनः ॥ १७ ॥
 </details>
 
@@ -564,7 +564,7 @@ Those human beings that are exceedingly foolish adhere to those wicked acts, est
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-असंतोषोऽसुखायेति लोभादिन्द्रियसम्भ्रमः ।  
+असंतोषोऽसुखायेति लोभाद् इन्द्रिय-सम्भ्रमः ।  
 ततोऽस्य नश्यति प्रज्ञा विद्येवाभ्यासवर्जिता ॥ २५ ॥
 </details>
 
@@ -801,7 +801,7 @@ Thousands and thousands of existences are continually revolving (in respect of e
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अप्रयत्नागताः सेव्या गृहस्थैर्विषयाः सदा।  
-प्रयत्नेनोपगम्यश्च स्वधर्म इति मे मतिः ॥ ३५ ॥
+प्रयत्नेनोपगम्यश् च स्वधर्म इति मे मतिः ॥ ३५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -826,7 +826,7 @@ For this reason, be thou attached to good qualities of every kind, but never to 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मानिनां कुलजातानां नित्यं शास्त्रार्थचक्षुषाम्।  
-क्रियाधर्मविमुक्तानामशक्त्या संवृतात्मनाम् ॥ ३६ ॥  
+क्रिया-धर्म-विमुक्तानाम् अशक्त्या संवृतात्मनाम् ॥ ३६ ॥  
 क्रियमाणं यदा कर्म नाशं गच्छति मानुषम्।  
 तेषां नान्यदृते लोके तपसः कर्म विद्यते ॥ ३७ ॥
 </details>

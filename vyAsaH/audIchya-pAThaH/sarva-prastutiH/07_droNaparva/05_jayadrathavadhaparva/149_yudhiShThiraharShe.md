@@ -70,7 +70,7 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 स त्वेवमुक्तः कृष्णेन हृष्टः परपुरंजयः।  
 ततो युधिष्ठिरो राजा रथादाप्लुत्य भारत ॥ ३ ॥  
-पर्यष्वजत् तदा कृष्णावानन्दाश्रुपरिप्लुतः ।
+पर्यष्वजत् तदा कृष्णावानन्दाश्रु-परि प्लुतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -325,7 +325,7 @@ Be it the conquest of the world, or be it the conquest of the three worlds, ever
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वत्प्रसादसमुत्थेन विक्रमेणारिसूदन ।  
+त्वत्-प्रसाद-समुत्थेन विक्रमेणारिसूदन ।  
 सुरेशत्वं गतः शक्रो हत्वा दैत्यान् सहस्रशः ॥ १५ ॥
 </details>
 
@@ -350,7 +350,7 @@ They can have no sin, nor can they meet with defeat in battle with whom thou, O 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वत्प्रसादाद्धृषीकेश जगत् स्थावरजङ्गमम् ।  
+त्वत्-प्रसादाद् धृषीकेश जगत् स्थावरजङ्गमम् ।  
 स्ववर्त्मनि स्थितं वीर जपहोमेषु वर्तते ॥ १६ ॥
 </details>
 
@@ -382,7 +382,7 @@ It is through thy grace, O Hrishikesa, that Sakra hath become the chief of the c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकार्णवमिदं पूर्वं सर्वमासीत् तमोमयम्।  
-त्वत्प्रसादान्महाबाहो जगत् प्राप्तं नरोत्तम ॥ १७ ॥
+त्वत्-प्रसादान् महा-बाहो जगत् प्राप्तं नरोत्तम ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -512,7 +512,7 @@ Thou art Supreme, the Ancient one, the Divine-Being, and that which is the Highe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गायन्ति चतुरो वेदा यश्च वेदेषु गीयते।  
-तं प्रपद्य महात्मानं भूतिमश्नाम्यनुत्तमाम् ॥ २२ ॥
+तं प्रपद्य महात्मानं भूतिम् अश्नाम्य् अनुत्तमाम् ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -631,7 +631,7 @@ He, again, that is a friend of Dhananjaya or is engaged in Dhananjaya's good, ob
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मार्कण्डेयः पुराणर्षिश्चरितज्ञस्तवानघ ।  
+मार्कण्डेयः पुराणर्षिश्चरित-ज्ञस्तवानघ ।  
 माहात्म्यमनुभावं च पुरा कीर्तितवान् मुनिः ॥ २६ ॥
 </details>
 
@@ -652,7 +652,7 @@ He, again, that is a friend of Dhananjaya or is engaged in Dhananjaya's good, ob
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असितो देवलश्चैव नारदश्च महातपाः।  
-पितामहश्च मे व्यासस्त्वामाहुर्विधिमुत्तमम् ॥ २७ ॥
+पितामहश्च मे व्यासस्त्वामाहुर्-विधिम् उत्तमम् ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -705,7 +705,7 @@ He, again, that is a friend of Dhananjaya or is engaged in Dhananjaya's good, ob
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनादिनिधनं देवं विश्वस्येशं जगत्पते।  
-धातारमजमव्यक्तमाहुर्वेदविदो जनाः ॥ ३० ॥  
+धातारमजमव्यक्तमाहुर् वेद-विदो जनाः ॥ ३० ॥  
 भूतात्मानं महात्मानमनन्तं विश्वतोमुखम् ।
 </details>
 
@@ -820,7 +820,7 @@ He, again, that is a friend of Dhananjaya or is engaged in Dhananjaya's good, ob
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयं च पुरुषव्याघ्र त्वदनुध्यानसंवृतः।  
+अयं च पुरुषव्याघ्र त्वद्-अनुध्यान-संवृतः।  
 हत्वा योधसहस्राणि न्यहन् जिष्णुर्जयद्रथम् ॥ ३७ ॥
 </details>
 
@@ -1226,7 +1226,7 @@ Then Bhima, O king, and the mighty car-warrior Satyaki, both mangled with shafts
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिष्ट्या पश्यामि वां शूरौ विमुक्तौ सैन्यसागरात् ॥ ५४ ॥  
-द्रोणग्राहदुराधर्षाद्धार्दिक्यमकरालयात् ।
+द्रोण-ग्राहदुराधर्षाद्धार्दिक्यम-करालयात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

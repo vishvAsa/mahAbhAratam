@@ -196,7 +196,7 @@ And then the ape-bannered Vibhatsu, the son of Kunti, called also Swetavahana, w
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-(शशाङ्करूपं बीभत्सुः प्राध्यापयदरिंदमः ।  
+(शशाङ्करूपं बीभत्सुः प्राध्यापयद् अरिंदमः ।  
 शङ्खशब्दोऽस्य सोऽत्यर्थं श्रूयते कालमेघवत्॥  
 तस्य शंखस्य शब्देन धनुषो निस्वनेन च।  
 वानरस्य च नादेन रथनेमिस्वनेन च॥  
@@ -761,7 +761,7 @@ Lo, it hath escaped unstruck. All this portends a heavy calamity. The bristles a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भवतां रोमकूपाणि प्रहृष्टान्युपलक्षये ।  
+भवतां रोमकूपाणि प्रहृष्टान्य् उपलक्षये ।  
 ध्रुवं विनाशो युद्धेन क्षत्रियाणां प्रदृश्यते ॥ २९ ॥
 </details>
 

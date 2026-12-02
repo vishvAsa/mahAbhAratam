@@ -53,7 +53,7 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्नातापवृत्तैस्तुरगैर्लब्धतोयैरविह्वलैः ।  
+स्नातापवृत्तैस् तुरगैर्लब्ध-तोयैर् अविह्वलैः ।  
 प्रभाते चोदिते सूर्ये ततो युद्धमवर्तत ॥ २ ॥
 </details>
 
@@ -129,7 +129,7 @@ And beholding me coming quickly to the encounter attired in a coat of mail and s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभिवाद्य तथैवाहं रथमारुह्य भारत।  
-युयुत्सुर्जामदग्न्यस्य प्रमुखे वीतभीः स्थितः ॥ ५ ॥
+युयुत्सुर् जामदग्न्यस्य प्रमुखे वीतभीः स्थितः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -301,7 +301,7 @@ At that time, I hurled at Rama the weapon named Vayavya which Rama neutralised, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहमस्त्रमाग्नेयमनुमन्त्र्य प्रयुक्तवान् ।  
+ततो ऽहमस्त्रमाग्नेयमनुमन्त्र्य प्रयुक्तवान् ।  
 वारुणेनैव तद् रामो वारयामास मे विभुः ॥ १२ ॥
 </details>
 
@@ -327,7 +327,7 @@ Then I applied, with proper mantras, the weapon called Agneya but the lord Rama 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवमस्त्राणि दिव्यानि रामस्याहमवारयम् ।  
-रामश्च मम तेजस्वी दिव्यास्त्रविदरिंदमः ॥ १३ ॥
+रामश्च मम तेजस्वी दिव्यास्त्र-विदरिंदमः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -404,7 +404,7 @@ At this, O best of the Bharatas, I swooned on my best of cars. And beholding me,
 ग्लायन्तं भरतश्रेष्ठ रामबाणप्रपीडितम् ।  
 ततो मामपयातं वै भृशं विद्धमचेतसम् ॥ १६ ॥  
 रामस्यानुचरा हृष्टाः सर्वे दृष्ट्वा विचुक्रुशुः।  
-अकृतव्रणप्रभृतयः काशिकन्या च भारत ॥ १७ ॥
+अकृत-व्रण–प्रभृतयः काशिकन्या च भारत ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -813,7 +813,7 @@ Then those arrows shot by myself and Rama covering the welkin all around, stayed
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ते शराः स्वसमुत्थेन प्रदीप्ताश्चित्रभानुना ॥ ३४ ॥  
+ते शराः स्वसमुत्थेन प्रदीप्ताश् चित्र-भानुना ॥ ३४ ॥  
 भूमौ सर्वे तदा राजन् भस्मभूताः प्रपेदिरे।
 </details>
 

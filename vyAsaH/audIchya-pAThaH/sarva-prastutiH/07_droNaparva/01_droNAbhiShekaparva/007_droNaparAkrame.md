@@ -24,7 +24,7 @@ title_full = "007 द्रोणाचार्यका सेनापति�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेदं षडङ्गं वेदाहमर्थविद्यां च मानवीम्।  
-त्रैय्यम्बकमथेष्वस्त्रं शस्त्राणि विविधानि च ॥ १ ॥
+त्रैय्यम्बकमथेष्व् अस्त्रं शस्त्राणि विविधानि च ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -128,7 +128,7 @@ I will not, however, O king, be able to slay the son of Prishata.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स एवमभ्यनुज्ञातश्चक्रे सेनापतिं ततः।  
+स एवम् अभ्यनुज्ञातश् चक्रे सेनापतिं ततः।  
 द्रोणं तव सुतो राजन् विधिदृष्टेन कर्मणा ॥ ५ ॥
 </details>
 
@@ -201,8 +201,8 @@ I will fight with the Pandavas, and slay the Somakas. As regards the Pandavas, t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः पुण्याहघोषेण स्वस्तिवादस्वनेन च।  
-संस्तवैर्गीतशब्दैश्च सूतमागधवन्दिनाम् ॥ ८ ॥  
-जयशब्दैर्द्विजाग्र्याणां सुभगानर्तितैस्तथा ।  
+संस्तवैर् गीत-शब्दैश् च सूतमागधवन्दिनाम् ॥ ८ ॥  
+जय-शब्दैर् द्विजाग्र्याणां सुभगानर्तितैस्तथा ।  
 सत्कृत्य विधिना द्रोणं मेनिरे पाण्डवाञ्जितान् ॥ ९ ॥
 </details>
 
@@ -382,7 +382,7 @@ And the Kamvojas headed by Sudakshina, and the Sakas, and the Yavanas, with stee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मद्रास्त्रिगर्ताः साम्बष्ठाः प्रतीच्योदीच्यमालवाः ।  
+मद्रास्त्रिगर्ताः साम्बष्ठाः प्रतीच्योदीच्य-मालवाः ।  
 शिबयः शूरसेनाश्च शूद्राश्च मलदैः सह ॥ १५ ॥  
 सौवीराः कितवाः प्राच्या दाक्षिणात्याश्च सर्वशः।  
 तवात्मजं पुरस्कृत्य सूतपुत्रस्य पृष्ठतः ॥ १६ ॥  
@@ -572,7 +572,7 @@ Indeed, Karna is quite competent to vanquish in battle the very gods with Vasava
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मेण तु रणे पार्थाः पालिता बाहुशालिना ॥ २२ ॥  
-तांस्तु कर्णः शरैस्तीक्ष्णैर्नाशयिष्यति संयुगे।
+तांस्तु कर्णः शरैस् तीक्ष्णैर् नाशयिष्यति संयुगे।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -657,8 +657,8 @@ Karna, however, will slay them in the fight with his keen shafts.' Speaking unto
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-व्यूहप्रमुखतस्तेषां तस्थतुः पुरुषर्षभौ ।  
-वानरध्वजमुच्छ्रित्य विष्वक्सेनधनंजयौ ॥ २६ ॥
+व्यूह-प्रमुखतस् तेषां तस्थतुः पुरुषर्षभौ ।  
+वानर-ध्वजम् उच्छ्रित्य विष्वक्सेनधनंजयौ ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -880,7 +880,7 @@ Bharadwaja's son, proceeded to battle with great speed, the earth seemed to trem
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततस्तुमुलमाकाशमावृणोत् सदिवाकरम् ॥ ३४ ॥  
+ततस् तुम् उलमाकाशमावृणोत् सदिवाकरम् ॥ ३४ ॥  
 वातोद्धूतं रजस्तीव्रं कौशेयनिकरोपमम् ।  
 ववर्ष द्यौरनभ्रापि मांसास्थिरुधिराण्युत ॥ ३५ ॥
 </details>
@@ -994,7 +994,7 @@ And vultures and hawks and cranes and Kankas, and crows in thousands, began cont
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिवेषो महांश्चापि सविद्युत्स्तनयित्नुमान् ॥ ३९ ॥  
+परिवेषो महांश्चापि सविद्युत् स्तनयित्नुमान् ॥ ३९ ॥  
 भास्करस्याभवद् राजन् प्रयाते वाहिनीपतौ।
 </details>
 
@@ -1223,7 +1223,7 @@ Invoking into existence many celestial weapons in that battle, Drona, within a v
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमाना द्रोणेन वासवेनेव दानवाः ॥ ४७ ॥  
-पञ्चालाः समकम्पन्त धृष्टद्युम्नपुरोगमाः ।
+पञ्चालाः समकम्पन्त धृष्टद्युम्न-पुरोगमाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1399,7 +1399,7 @@ He then shot at Prishata's son a thick shower of arrows, like Maghavat excited w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा पर्यचरद् द्रोणः पाण्डवानां बले बली।  
-अलातचक्रवद् राजंस्तदद्भुतमिवाभवत् ॥ ५३ ॥
+अलातचक्रवद् राजंस् तद् अद्भुतम् इवाभवत् ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

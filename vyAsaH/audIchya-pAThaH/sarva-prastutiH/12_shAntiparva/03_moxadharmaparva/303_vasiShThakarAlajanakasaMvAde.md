@@ -23,7 +23,7 @@ title_full = "303 प्रकृति संसर्गके कारण �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमप्रतिबुद्धत्वादबुद्धमनुवर्तते ।  
+एवम् अप्रतिबुद्धत्वादबुद्धम् अनुवर्तते ।  
 देहाद् देहसहस्राणि तथा समभिपद्यते ॥ १ ॥
 </details>
 
@@ -106,7 +106,7 @@ O slayer of foes, I ask thee the distinction that exists, O thou of mighty arms,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कोशकारो यथाऽऽत्मानं कीटः समवरुन्धति।  
-सूत्रतन्तुगुणैर्नित्यं तथायमगुणो गुणौः ॥ ४ ॥
+सूत्र-तन्तु-गुणैर् नित्यं तथायमगुणो गुणौः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -157,7 +157,7 @@ When thou shalt leave us, from whom shall we hear of all that is beneficial for 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जलोदरे तृषारोगे ज्वरगण्डे विषूचके।  
-श्वित्रकुष्ठेऽग्निदग्धे च सिध्मापस्मारयोरपि ॥ ६ ॥
+श्वित्र-कुष्ठेऽग्निदग्धे च सिध्मापस्मारयोरपि ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -184,7 +184,7 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यानि चान्यानि द्वन्द्वानि प्राकृतानि शरीरिषु।  
-उत्पद्यन्ते विचित्राणि तान्येषोऽप्यभिमन्यते ॥ ७ ॥
+उत्पद्यन्ते विचित्राणि तान्येषो ऽप्यभिमन्यते ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -229,8 +229,8 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 इष्टकाप्रस्तरे चैव कण्टकप्रस्तरे तथा ॥ १० ॥  
 भस्मप्रस्तरशायी च भूमिशय्या तलेषु च।  
 वीरस्थानाम्बुपङ्के च शयनं फलकेषु च ॥ ११ ॥  
-विविधासु च शय्यासु फलगृद्ध्यान्वितस्तथा।  
-मुञ्जमेखलनग्नत्वं क्षौमकृष्णाजिनानि च ॥ १२ ॥
+विविधासु च शय्यासु फलगृद्ध्यान्वितस् तथा।  
+मुञ्जमेखल-नग्नत्वं क्षौमकृष्णाजिनानि च ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -267,7 +267,7 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शाणीवालपरीधानो व्याघ्रचर्मपरिच्छदः ।  
+शाणीवालपरीधानो व्याघ्र-चर्म-परिच्छदः ।  
 सिंहचर्मपरीधानः पट्टवासास्तथैव च ॥ १३ ॥
 </details>
 
@@ -307,7 +307,7 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वस्त्राणि चान्यानि बहून्यभिमन्यत्यबुद्धिमान् ।  
+वस्त्राणि चान्यानि बहून्यभिमन्यत्य-बुद्धिमान् ।  
 भोजनानि विचित्राणि रत्नानि विविधानि च ॥ १५ ॥
 </details>
 
@@ -327,7 +327,7 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एकरात्रान्तराशित्वमेककालिकभोजनम् ।  
+एकरात्रान्तराशित्वम् एक-कालिक-भोजनम् ।  
 चतुर्थाष्टमकालश्च षष्ठकालिक एव च ॥ १६ ॥
 </details>
 
@@ -386,7 +386,7 @@ Highly proficient in that department of knowledge which is concerned with the So
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मासोपवासी मूलाशी फलाहारस्तथैव च।  
-वायुभक्षोऽम्बुपिण्याकदधिगोमयभोजनः ॥ १८ ॥
+वायु-भक्षो ऽम्बुपिण्या-कदधिगोमय-भोजनः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -456,7 +456,7 @@ When Brahman himself is destroyed.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चान्द्रायणानि विधिवल्लिङ्गानि विविधानि च।  
-चातुराश्रम्यपन्थानमाश्रयत्यपथानपि ॥ २१ ॥
+चातुराश्रम्य-पन्थानम् आश्रयत्य् अपथान् अपि ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -613,8 +613,8 @@ This fourth creation comprises Wind and Light and Space and Water and Earth, wit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रकृत्याऽऽत्मानमेवात्मा एवं प्रविभजत्युत ।  
-स्वधाकारवषट्‌कारौ स्वाहाकारनमस्क्रियाः ॥ २८ ॥
+प्रकृत्याऽऽत्मानम् एवात्मा एवं प्रविभजत्युत ।  
+स्वधाकारवषट्‌कारौ स्वाहा-कार-नमस्-क्रियाः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -686,8 +686,8 @@ These constitute the four and twenty topics that exist in the forms of all livin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रकृतिः कुरुते देवी भवं प्रलयमेव च।  
-दिवसान्ते गुणानेतानभ्येत्यैकोऽवतिष्ठते ॥ ३१ ॥  
-रश्मिजालमिवादित्यस्तत् तत्काले नियच्छति ।
+दिवसान्ते गुणान् एतान् अभ्येत्यैकोऽवतिष्ठते ॥ ३१ ॥  
+रश्मि-जालमिवादित्यस्तत् तत्काले नियच्छति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -739,7 +739,7 @@ These constitute the four and twenty topics that exist in the forms of all livin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमेतां विकुर्वाणः सर्गप्रलयधर्मिणीम् ॥ ३३ ॥  
+एवमेतां विकुर्वाणः सर्ग-प्रलय-धर्मिणीम् ॥ ३३ ॥  
 क्रियां कियापथे रक्तस्त्रिगुणां त्रिगुणाधिपः।  
 क्रियां क्रियापथोपेतस्तथा तदिति मन्यते ॥ ३४ ॥
 </details>
@@ -796,7 +796,7 @@ By understanding these properly, Brahmanas possessed of insight into the truth h
 
 एवं द्वन्द्वान्यथैतानि समावर्तन्ति नित्यशः।  
 ममैवैतानि जायन्ते धावन्ते तानि मामिति ॥ ३६ ॥  
-निस्तर्तव्यान्यथैतानि सर्वाणीति नराधिप ।  
+निस्तर्तव्यान्य् अथैतानि सर्वाणीति नराधिप ।  
 मन्यतेऽयं ह्यबुद्धत्वात् तथैव सुकृतान्यपि ॥ ३७ ॥  
 भोक्तव्यानि मयैतानि देवलोकगतेन वै।  
 इहैव चैनं भोक्ष्यामि शुभाशुभफलोदयम् ॥ ३८ ॥
@@ -900,7 +900,7 @@ I have now told thee, O monarch, all that thou hadst asked me.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मनुष्यत्वाच्च निरयं पर्यायेणोपगच्छति ।  
-य एवं वेत्ति नित्यं वै निरात्माऽऽत्मगुणैर्वृतः ॥ ४२ ॥  
+य एवं वेत्ति नित्यं वै निरात्माऽऽत्मगुणैर् वृतः ॥ ४२ ॥  
 तेन देवमनुष्येषु निरये चोपपद्यते।
 </details>
 
@@ -1016,7 +1016,7 @@ It is that Unmanifest (Prakriti), which, when endued with body (in consequence o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तिर्यग्योनिमनुष्यत्वं देवलोके तथैव च।  
+तिर्यग्-योनि-मनुष्यत्वं देवलोके तथैव च।  
 त्रीणि स्थानानि चैतानि जानीयात् प्रकृतानि ह ॥ ४६ ॥
 </details>
 
@@ -1041,7 +1041,7 @@ As regards eternal Chetana (the Indestructible), although he is without attribut
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलिङ्गां प्रकृतिं त्वाहुर्लिङ्गैरनुमिमीमहे ।  
+अलिङ्गां प्रकृतिं त्वाहुर्लिङ्गैर् अनुमिमीमहे ।  
 तथैव पौरुषं लिङ्गमनुमानाद्धि मन्यते ॥ ४७ ॥
 </details>
 
@@ -1062,7 +1062,7 @@ As regards eternal Chetana (the Indestructible), although he is without attribut
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स लिङ्गान्तरमासाद्य प्राकृतं लिङ्गमव्रणः।  
-व्रणद्वाराण्यधिष्ठाय कर्मण्यात्मनि मन्यते ॥ ४८ ॥
+व्रणद्वाराण्य् अधिष्ठाय कर्मण्यात्मनि मन्यते ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1087,7 +1087,7 @@ As regards eternal Chetana (the Indestructible), although he is without attribut
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रोत्रादीनि तु सर्वाणि पञ्चकर्मेन्द्रियाण्यथ।  
+श्रोत्रादीनि तु सर्वाणि पञ्च-कर्मेन्द्रियाण्यथ।  
 वागादीनि प्रवर्तन्ते गुणेष्विह गुणौः सह ॥ ४९ ॥
 </details>
 
@@ -1145,7 +1145,7 @@ Under the influence of Tamas, he attains to diverse kinds of conditions that are
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अलिङ्गो लिङ्गमात्मानमकालः कालमात्मनः ।  
-असत्त्वं सत्त्वमात्मानमतत्त्वं तत्त्वमात्मनः ॥ ५१ ॥
+असत्त्वं सत्त्वम् आत्मानम् अतत्त्वं तत्त्वमात्मनः ॥ ५१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1169,8 +1169,8 @@ Under the influence of Rajas and Sattwa, he attains similarly to conditions that
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमृत्युर्मृत्युमात्मानमचरश्चरमात्मनः ।  
-अक्षेत्रः क्षेत्रमात्मानमसर्गः सर्गमात्मनः ॥ ५२ ॥
+अमृत्युर् मृत्युम् आत्मानम् अचरश्चरमात्मनः ।  
+अक्षेत्रः क्षेत्रम् आत्मानम् असर्गः सर्गमात्मनः ॥ ५२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1194,9 +1194,9 @@ By adhering to sin continuously one sinks into the intermediate order of beings.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतपास्तप आत्मानमगतिर्गतिमात्मनः ।  
+अतपास्तप आत्मानमगतिर्गतिम् आत्मनः ।  
 अभवो भवमात्मानमभयो भयमात्मनः ॥ ५३ ॥  
-अक्षरः क्षरमात्मानमबुद्धिस्त्वभिमन्यते ॥ ५४ ॥
+अक्षरः क्षरम् आत्मानम् अबुद्धिस्त्वभिमन्यते ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

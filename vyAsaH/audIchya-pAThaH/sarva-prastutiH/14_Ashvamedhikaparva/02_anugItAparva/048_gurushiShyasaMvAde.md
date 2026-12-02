@@ -25,7 +25,7 @@ title_full = "048 आत्मा और परमात्माके स्�
 
 केचिद् ब्रह्ममयं वृक्षं केचिद् ब्रह्मवनं महत्।  
 केचित्तु ब्रह्म चाव्यक्तं केचित् परमनामयम्।  
-मन्यन्ते सर्वमप्येतदव्यक्तप्रभवाव्ययम् ॥ १ ॥
+मन्यन्ते सर्वम् अप्य् एतदव्यक्त-प्रभवा-व्ययम् ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -91,8 +91,8 @@ Some regard it as transcendant and freed from every distress. They think that al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निमेषमात्रमपि चेत् संयम्यात्मानमात्मनि ।  
-गच्छत्यात्मप्रसादेन विदुषां प्राप्तिमव्ययाम् ॥ ३ ॥
+निमेषमात्रमपि चेत् संयम्य् आत्मानम् आत्मनि ।  
+गच्छत्य् आत्म-प्रसादेन विदुषां प्राप्तिमव्ययाम् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -147,7 +147,7 @@ Restraining the self in the self, even for the space of a wink, one goes, throug
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं पूर्वं प्रसन्नात्मा लभते यद् यदिच्छति।  
-अव्यक्तात् सत्त्वमुद्रिक्तममृतत्वाय कल्पते ॥ ५ ॥  
+अव्यक्तात् सत्त्व-मुद्रिक्तम् अमृतत्वाय कल्पते ॥ ५ ॥  
 सत्त्वात् परतरं नान्यत् प्रशंसन्तीह तद्विदः।
 </details>
 
@@ -277,7 +277,7 @@ Ye best of regenerate ones, it is impossible to attain to Purusha by any other m
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आहुरेके च विद्वांसो ये ज्ञानपरिनिष्ठिताः।  
-क्षेत्रज्ञसत्त्वयोरैक्यमित्येतन्नोपपद्यते ॥ ९ ॥
+क्षेत्रज्ञ-सत्त्वयोर् ऐक्यमित्य् एतन्नोपपद्यते ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -306,7 +306,7 @@ Unity and diversity are likewise laid down. That is the doctrine of the learned.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पृथग्भूतं ततः सत्त्वमित्येतदविचारितम् ।  
+पृथग्भूतं ततः सत्त्वमित्य् एतदविचारितम् ।  
 पृथग्भावश्च विज्ञेयः सहजश्चापि तत्त्वतः ॥ १० ॥
 </details>
 
@@ -336,7 +336,7 @@ In the Gnat and Udumbara both unity and diversity are seen.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथैवैकत्वनानात्वमिष्यते विदुषां नयः ।  
+तथैवैकत्व-नानात्वम् इष्यते विदुषां नयः ।  
 मशकोदुम्बरे चैक्यं पृथक्त्वमपि दृश्यते ॥ ११ ॥
 </details>
 
@@ -373,7 +373,7 @@ As a fish in water is different from it, such is the relation of the two (viz., 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मत्स्यो यथान्यः स्यादप्सु सम्प्रयोगस्तथा तयोः।  
-सम्बन्धस्तोयबिन्दूनां पर्णे कोकनदस्य च ॥ १२ ॥
+सम्बन्धस् तोय-बिन्दूनां पर्णे कोकनदस्य च ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -403,7 +403,7 @@ As a fish in water is different from it, such is the relation of the two (viz., 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तवन्तस्ते विप्रास्तदा लोकपितामहम् ।  
-पुनः संशयमापन्नाः पप्रच्छुर्मुनिसत्तमाः ॥ १३ ॥
+पुनः संशयमापन्नाः पप्रच्छुर् मुनि-सत्तमाः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

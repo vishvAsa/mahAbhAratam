@@ -186,7 +186,7 @@ O virtuous one, listen to this Pauranic narrative that hath been, O thou of larg
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 व्युषिताश्व इति ख्यातो बभूव किल पार्थिवः।  
-पुरा परमधर्मिष्ठः पूरोर्वंशविवर्धनः ॥ ७ ॥
+पुरा परमधर्मिष्ठः पूरोर् वंश-विवर्धनः ॥ ७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -235,7 +235,7 @@ Of virtuous soul and mighty arms, on one occasion, while he was performing a sac
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमाद्यदिन्द्रः सोमेन दक्षिणाभिर्द्विजातयः ।  
+अमाद्यदिन्द्रः सोमेन दक्षिणाभिर् द्वि-जातयः ।  
 व्युषिताश्वस्य राजर्षेस्ततो यज्ञे महात्मनः ॥ ९ ॥  
 देवा ब्रह्मर्षयश्चैव चक्रुः कर्म स्वयं तदा।  
 व्युषिताश्वस्ततो राजन्नति मर्त्यान् व्यरोचत ॥ १० ॥
@@ -311,7 +311,7 @@ And the powerful Vyushitaswa, who was endued with the strength of ten elephants 
 व्युषिताश्वे यशोवृद्धे मनुष्येन्द्रे कुरूत्तम।  
 व्युषिताश्वः समुद्रान्तां विजित्येमां वसुंधराम् ॥ १४ ॥  
 अपालयत् सर्ववर्णान् पिता पुत्रानिवौरसान्।  
-यजमानो महायज्ञैर्ब्राह्मणेभ्यो धनं ददौ ॥ १५ ॥
+यजमानो महा-यज्ञैर् ब्राह्मणेभ्यो धनं ददौ ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -524,7 +524,7 @@ O bull of the Kshatriya order, death is a blessing to women without husbands.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृष्ठतोऽनुगमिष्यामि समेषु विषमेषु च।  
-त्वामहं नरशार्दूल गच्छन्तमनिवर्तितुम् ॥ २४ ॥
+त्वामहं नरशार्दूल गच्छन्तम् अनिवर्तितुम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -604,7 +604,7 @@ O tiger among men, I shall follow thee over the even and uneven ground. Thou has
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभाग्यया मया नूनं वियुक्ताः सहचारिणः।  
-तेन मे विप्रयोगोऽयमुपपन्नस्त्वया सह ॥ २७ ॥
+तेन मे विप्रयोगोऽयमुपपन्नस् त्वया सह ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -661,7 +661,7 @@ O thou of eyes like lotus-petals, without thee, from this day, mental agonies wi
 
 संयुक्ता विप्रयुक्ताश्च पूर्वदेहे कृता मया।  
 तदिदं कर्मभिः पापैः पूर्वदेहेषु संचितम् ॥ २९ ॥  
-दुःखं मामनुसम्प्राप्तं राजंस्त्वद्विप्रयोगजम् ।  
+दुःखं मामनुसम्प्राप्तं राजंस् त्वद्-विप्रयोग-जम् ।  
 अद्यप्रभृत्यहं राजन् कुशसंस्तरशायिनी ।  
 भविष्याम्यसुखाविष्टा त्वद्दर्शनपरायणा ॥ ३० ॥
 </details>
@@ -855,7 +855,7 @@ Thus addressed by the incorporeal voice, the chaste Bhadra did, as she was direc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा त्वमपि मय्येवं मनसा भरतर्षभ।  
-शक्तो जनयितुं पुत्रांस्तपोयोगबलान्वितः ॥ ३७ ॥
+शक्तो जनयितुं पुत्रांस् तपो-योग-बलान्वितः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -49,7 +49,7 @@ _नारदजीने कहा—_ उत्तम व्रतका प�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वनं प्रविशतानेन वायुभक्षेण धीमता।  
-अग्नयः कारयित्वेष्टिमुत्सृष्टा इति नः श्रुतम् ॥ २ ॥
+अग्नयः कारयित्वेष्टिम् उत्सृष्टा इति नः श्रुतम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -143,7 +143,7 @@ United with that (sacred) fire of his own, O chief of the Bharatas, the king, as
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमावेदयामासुर्मुनयस्ते ममानघ ।  
+एवम् आवेदयामासुर् मुनयस् ते ममानघ ।  
 ये ते भागीरथीतीरे मया दृष्टा युधिष्ठिर ॥ ६ ॥
 </details>
 
@@ -426,7 +426,7 @@ Referring to Dhritarashtra, Yudhishthira made many gifts of gold and silver, of 
 यो यदिच्छति यावच्च तावत् स लभते नरः।  
 शयनं भोजनं यानं मणिरत्नमथो धनम् ॥ १९ ॥  
 यानमाच्छादनं भोगान् दासीश्च समलंकृताः।  
-ददौ राजा समुद्दिश्य तयोर्मात्रोर्महीपतिः ॥ २० ॥
+ददौ राजा समुद्दिश्य तयोर्मात्रोर्मही-पतिः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -502,7 +502,7 @@ Having thus made many kinds of gifts in profusion, that lord of Earth then enter
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समाश्वास्य तु राजानं धर्मात्मानं युधिष्ठिरम्।  
-नारदोऽप्यगमद् राजन् परमर्षिर्यथेप्सितम् ॥ २४ ॥
+नारदोऽप्यगमद् राजन् परम् अर्षिर्यथेप्सितम् ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -529,7 +529,7 @@ Having duly honoured those remains with garlands and scents of diverse kinds and
 एवं वर्षाण्यतीतानि धृतराष्ट्रस्य धीमतः।  
 वनवासे तथा त्रीणि नगरे दश पञ्च च ॥ २५ ॥  
 हतपुत्रस्य संग्रामे दानानि ददतः सदा।  
-ज्ञातिसम्बन्धिमित्राणां भ्रातॄणां स्वजनस्य च ॥ २६ ॥
+ज्ञाति-सम्बन्धि-मित्राणां भ्रातॄणां स्वजनस्य च ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -555,7 +555,7 @@ Even thus did king Dhritarashtra make his exit from this world after having pass
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-युधिष्ठिरस्तु नृपतिर्नातिप्रीतमनास्तदा ।  
+युधिष्ठिरस्तु नृपतिर्नातिप्रीतमनास् तदा ।  
 धारयामास तद् राज्यं निहतज्ञातिबान्धवः ॥ २७ ॥
 </details>
 

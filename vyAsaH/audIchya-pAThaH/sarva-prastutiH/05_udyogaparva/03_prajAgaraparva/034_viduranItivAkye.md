@@ -343,7 +343,7 @@ Do not, O Bharata, set the heart upon means of success that are unjust and impro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न राज्यं प्राप्तमित्येव वर्तितव्यमसाम्प्रतम्।  
+न राज्यं प्राप्तमित्येव वर्तितव्यम् असाम्प्रतम्।  
 श्रियं ह्यविनयो हन्ति जरा रूपमिवोत्तमम् ॥ १२ ॥
 </details>
 
@@ -368,7 +368,7 @@ Do not, O Bharata, set the heart upon means of success that are unjust and impro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भक्ष्योत्तमप्रतिच्छन्नं मत्स्यो बडिशमायसम् ।  
+भक्ष्योत्तम-प्रतिच्छन्नं मत्स्यो बडिशमायसम् ।  
 लोभाभिपाती ग्रसते नानुबन्धमवेक्षते ॥ १३ ॥
 </details>
 
@@ -901,7 +901,7 @@ He who wisheth to control his counsellors before controlling his own self, or to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गन्धेन गावः पश्यन्ति वेदैः पश्यन्ति ब्राह्मणाः।  
-चारैः पश्यन्ति राजानश्चक्षुर्भ्यामितरे जनाः ॥ ३४ ॥
+चारैः पश्यन्ति राजानश् चक्षुर्भ्यामितरे जनाः ॥ ३४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1157,7 +1157,7 @@ One's body, O king, is one's car; the soul within is the driver; and the senses 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद्यामदो धनमदस्तृतीयोऽभिजनो मदः ।  
+विद्यामदो धनम् अदस्तृतीयो ऽभिजनो मदः ।  
 मदा एतेऽवलिप्तानामेत एव सतां दमाः ॥ ४४ ॥
 </details>
 
@@ -1183,7 +1183,7 @@ One's body, O king, is one's car; the soul within is the driver; and the senses 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असन्तोऽभ्यर्थिताः सद्भिः क्वचित्कार्ये कदाचन।  
-मन्यन्ते सन्तमात्मानमसन्तमपि विश्रुतम् ॥ ४५ ॥
+मन्यन्ते सन्तम् आत्मानम् असन्तम् अपि विश्रुतम् ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1334,7 +1334,7 @@ One should seek to know one's self by means of one's own self, controlling one's
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सम्पन्नतरमेवान्नं दरिद्रा भुञ्जते सदा।  
+सम्पन्नतरम् एवान्नं दरिद्रा भुञ्जते सदा।  
 क्षुत् स्वादुतां जनयति सा चाढ्येषु सुदुर्लभा ॥ ५० ॥
 </details>
 
@@ -1384,7 +1384,7 @@ That man, who hath conquered self by means of self, hath his self for a friend, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अवृत्तिर्भयमन्त्यानां मध्यानां मरणाद् भयम्।  
+अवृत्तिर् भयम् अन्त्यानां मध्यानां मरणाद् भयम्।  
 उत्तमानां तु मर्त्यानामवमानात् परं भयम् ॥ ५२ ॥
 </details>
 
@@ -1434,7 +1434,7 @@ That man, who hath conquered self by means of self, hath his self for a friend, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इन्द्रियैरिन्द्रियार्थेषु वर्तमानैरनिग्रहैः ।  
+इन्द्रियैर् इन्द्रियार्थेषु वर्तमानैरनिग्रहैः ।  
 तैरयं ताप्यते लोको नक्षत्राणि ग्रहैरिव ॥ ५४ ॥
 </details>
 
@@ -1522,7 +1522,7 @@ Desire and anger, O king, break through wisdom, just as a large fish breaks thro
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मानमेव प्रथमं द्वेष्यरूपेण यो जयेत्।  
-ततोऽमात्यानमित्रांश्च न मोघं विजिगीषते ॥ ५७ ॥
+ततो ऽमात्यानमित्रांश्च न मोघं विजिगीषते ॥ ५७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1676,8 +1676,8 @@ He that, from ignorance, faileth to control his five greedy foes, having five di
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मार्थौ यः परित्यज्य स्यादिन्द्रियवशानुगः।  
-श्रीप्राणधनदारेभ्यः क्षिप्रं स परिहीयते ॥ ६२ ॥
+धर्मार्थौ यः परित्यज्य स्याद् इन्द्रिय-वशानुगः।  
+श्री-प्राणधन-दारेभ्यः क्षिप्रं स परिहीयते ॥ ६२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1708,8 +1708,8 @@ Self-knowledge and steadiness, patience and devotion to virtue, competence to ke
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अर्थानामीश्वरो यः स्यादिन्द्रियाणामनीश्वरः ।  
-इन्द्रियाणामनैश्वर्यादैश्वर्याद् भ्रश्यते हि सः ॥ ६३ ॥
+अर्थानामीश्वरो यः स्याद् इन्द्रियाणाम् अनीश्वरः ।  
+इन्द्रियाणाम् अनैश्वर्याद् ऐश्वर्याद् भ्रश्यते हि सः ॥ ६३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1734,7 +1734,7 @@ Self-knowledge and steadiness, patience and devotion to virtue, competence to ke
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मनाऽऽत्मानमन्विच्छेन्मनोबुद्धीन्द्रियैर्यतैः ।  
+आत्मनाऽऽत्मानमन्विच्छेन्मनो-बुद्धीन्द्रियैर् यतैः ।  
 आत्मा ह्येवात्मनो बन्धुरात्मैव रिपुरात्मनः ॥ ६४ ॥
 </details>
 
@@ -1764,7 +1764,7 @@ Fools seek to injure the wise by false reproaches and evil speeches, The consequ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बन्धुरात्माऽऽत्मनस्तस्य येनैवात्माऽऽत्मना जितः ।  
+बन्धुरात्माऽऽत्मनस् तस्य येनैवात्माऽऽत्मना जितः ।  
 स एव नियतो बन्धुः स एवानियतो रिपुः ॥ ६५ ॥
 </details>
 
@@ -1845,7 +1845,7 @@ Fools seek to injure the wise by false reproaches and evil speeches, The consequ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यः पञ्चाभ्यन्तराञ्छत्रूनविजित्य मनोमयान् ।  
+यः पञ्चाभ्यन्तराञ्छत्रून-विजित्य मनोमयान् ।  
 जिगीषति रिपूनन्यान् रिपवोऽभिभवन्ति तम् ॥ ६८ ॥
 </details>
 
@@ -1991,7 +1991,7 @@ Well-spoken speech is productive of many beneficial results; and ill-spoken spee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आत्मज्ञानमसंरम्भस्तितिक्षा धर्मनित्यता ।  
+आत्म-ज्ञानमसंरम्भस् तितिक्षा धर्मनित्यता ।  
 वाक् चैव गुप्ता दानं च नैतान्यन्त्येषु भारत ॥ ७३ ॥
 </details>
 
@@ -2103,7 +2103,7 @@ He, to whom the gods ordain defeat, hath his senses taken away, and it is for th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभ्यावहति कल्याणं विविधं वाक् सुभाषिता।  
-सैव दुर्भाषिता राजन्ननर्थायोपपद्यते ॥ ७७ ॥
+सैव दुर्भाषिता राजन्न् अनर्थायोपपद्यते ॥ ७७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2282,7 +2282,7 @@ Thou dost not clearly see it, O bull of the Bharata race, that clouded intellect
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-राजा लक्षणसम्पन्नस्त्रैलोक्यस्यापि यो भवेत्।  
+राजा लक्षण-सम्पन्नस् त्रै-लोक्यस्यापि यो भवेत्।  
 शिष्यस्ते शासिता सोऽस्तु धृतराष्ट्र युधिष्ठिरः ॥ ८४ ॥
 </details>
 

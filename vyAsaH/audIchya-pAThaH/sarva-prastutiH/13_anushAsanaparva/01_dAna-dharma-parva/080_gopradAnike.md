@@ -358,7 +358,7 @@ Bending my head unto her with reverence, I adore the cow who is the mother of bo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणवचनसमुच्चयैकदेशो  
+गुण-वचन-समुच्चयैक-देशो  
 नृवर मयैष गवां प्रकीर्तितस्ते।  
 न च परमिह दानमस्ति गोभ्यो  
 भवति न चापि परायणं तथान्यत् ॥ १६ ॥

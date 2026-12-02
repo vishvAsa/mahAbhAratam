@@ -62,7 +62,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारदप्रमुखास्तस्यामन्तर्वेद्यां महात्मनः ।  
+नारद-प्रमुखास् तस्याम् अन्तर् वेद्यां महात्मनः ।  
 समासीनाः शुशुभिरे सह राजर्षिभिस्तदा ॥ २ ॥  
 समेता ब्रह्मभवने देवा देवर्षयस्तथा।  
 कर्मान्तरमुपासन्तो जजल्पुरमितौजसः ॥ ३ ॥  
@@ -150,7 +150,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्र मेधाविनः केचिदर्थमन्यैरुदीरितम् ।  
+तत्र मेधाविनः केचिद् अर्थमन्यैर् उदीरितम् ।  
 विचिक्षिपुर्यथा श्येना नभोगतमिवामिषम् ॥ ६ ॥
 </details>
 
@@ -205,8 +205,8 @@ Some amongst the disputants, by well-chosen arguments made the weaker position a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सा वेदिर्वेदसम्पन्नैर्देवद्विजमहर्षिभिः ।  
-आबभासे समाकीर्णा नक्षत्रैर्द्यौरिवायता ॥ ८ ॥
+सा वेदिर् वेद-सम्पन्नैर्देवद्-विजमहर्षिभिः ।  
+आबभासे समाकीर्णा नक्षत्रैर् द्यौर् इवायता ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -281,7 +281,7 @@ O monarch, there was then no Sudra near that platform of Yudhisthira's mansion, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ चिन्तां समापेदे स मुनिर्मनुजाधिप।  
-नारदस्तु तदा पश्यन् सर्वक्षत्रसमागमम् ॥ ११ ॥
+नारदस्तु तदा पश्यन् सर्व-क्षत्र-समागमम् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -391,7 +391,7 @@ He knew that that creator himself of every object one, that exalted of all gods-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संदिदेश पुरायोऽसौ विबुधान् भूतकृत् स्वयम्।  
-अन्योन्यमभिनिघ्नन्तः पुनर्लोकानवाप्स्यथ ॥ १५ ॥
+अन्योन्यम् अभिनिघ्नन्तः पुनर्लोकानवाप्स्यथ ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -435,7 +435,7 @@ He knew that that creator himself of every object one, that exalted of all gods-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-क्षितावन्धकवृष्णीनां वंशे वंशभृतां वरः।  
+क्षितावन्धक-वृष्णीनां वंशे वंशभृतां वरः।  
 परया शुशुभे लक्ष्म्या नक्षत्राणामिवोडुराट् ॥ १७ ॥
 </details>
 
@@ -461,7 +461,7 @@ And Narada knew that the exalted and holy Narayana, also called Sambhu the lord 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यस्य बाहुबलं सेन्द्राः सुराः सर्व उपासते।  
-सोऽयं मानुषवन्नाम हरिरास्तेऽरिमर्दनः ॥ १८ ॥
+सोऽयं मानुषवन्नाम हरिरास्ते ऽरिमर्दनः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -521,7 +521,7 @@ Oh, the Self-Create will himself take away (from the earth) this vast concourse 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येतां नारदश्चिन्तां चिन्तयामास सर्ववित्।  
-हरिं नारायणं ध्यात्वा यज्ञैरीज्यन्तमीश्वरम् ॥ २० ॥  
+हरिं नारायणं ध्यात्वा यज्ञैरीज्यन्तम् ईश्वरम् ॥ २० ॥  
 तस्मिन् धर्मविदां श्रेष्ठो धर्मराजस्य धीमतः।  
 महाध्वरे महाबुद्धिस्तस्थौ स बहुमानतः ॥ २१ ॥
 </details>
@@ -622,7 +622,7 @@ Listen, O Yudhishthira, the preceptor, the sacrificial priest, the relative, the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतानर्घ्यानभिगतानाहुः संवत्सरोषितान् ।  
+एतानर्घ्यानभिगतान् आहुः संवत्सरोषितान् ।  
 त इमे कालपूगस्य महतोऽस्मानुपागताः ॥ २४ ॥
 </details>
 
@@ -647,7 +647,7 @@ The wise have said that when any of these dwell with one for full one year he de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एषामेकैकशो राजन्नर्घ्यमानीयतामिति ।  
+एषामेकैकशो राजन्नर्घ्यमानीयताम् इति ।  
 अथ चैषां वरिष्ठाय समर्थायोपनीयताम् ॥ २५ ॥
 </details>
 
@@ -798,7 +798,7 @@ _भीष्मने कहा—_ कुन्तीनन्दन! ये �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मै भीष्माभ्यनुज्ञातः सहदेवः प्रतापवान्।  
-उपजह्रेऽथ विधिवद् वार्ष्णेयायार्घ्यमुत्तमम् ॥ ३० ॥
+उपजह्रेऽथ विधिवद् वार्ष्णेयायार्घ्यम् उत्तमम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

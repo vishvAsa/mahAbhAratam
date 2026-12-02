@@ -74,7 +74,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा कृतास्त्रविक्रान्ताः सहस्रशतयोधिनः ।  
-द्रुपदस्यात्मजाश्चैव द्रोणपुत्रेण पातिताः ॥ ३ ॥
+द्रुपदस्यात्मजाश् चैव द्रोणपुत्रेण पातिताः ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -153,7 +153,7 @@ What act was done by the preceptor's son, O bull among men, in consequence of wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नूनं स देवदेवानामीश्वरेश्वरमव्ययम् ।  
+नूनं स देवदेवानामीश्वरेश्वरम् अव्ययम् ।  
 जगाम शरणं द्रौणिरेकस्तेनावधीद् बहून् ॥ ६ ॥
 </details>
 
@@ -265,7 +265,7 @@ He, O Bharata, is the beginning, the middle, and the end of all creatures.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं सिसृक्षुर्भूतानि ददर्श प्रथमं विभुः।  
-पितामहोऽब्रवीच्चैनं भूतानि सृज मा चिरम् ॥ १० ॥
+पितामहोऽब्रवीच् चैनं भूतानि सृज मा चिरम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -289,7 +289,7 @@ He, O Bharata, is the beginning, the middle, and the end of all creatures.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हरिकेशस्तथेत्युक्त्वा भूतानां दोषदर्शिवान् ।  
+हरि-केशस्तथेत्युक्त्वा भूतानां दोषदर्शिवान् ।  
 दीर्घकालं तपस्तेपे मग्नोऽम्भसि महातपाः ॥ ११ ॥
 </details>
 
@@ -340,7 +340,7 @@ This entire universe acts and moves through his energy.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽब्रवीत् पितरं दृष्ट्वा गिरिशं सुप्तमम्भसि।  
-यदि मे नाग्रजोऽस्त्यन्यस्ततः स्रक्ष्याम्यहं प्रजाः ॥ १३ ॥
+यदि मे नाग्रजोऽस्त्य् अन्यस् ततः स्रक्ष्याम्यहं प्रजाः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -515,7 +515,7 @@ After the creatures had multiplied and the Grandsire had become well pleased, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूतग्रामे विवृद्धे तु तुष्टे लोकगुरावपि।  
-उदतिष्ठज्जलाज्ज्येष्ठः प्रजाश्चेमा ददर्श सः ॥ २० ॥
+उदतिष्ठज्-जलाज्ज्येष्ठः प्रजाश्चेमा ददर्श सः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -609,7 +609,7 @@ The unfading Brahma, soothing him by soft words, said unto him, "O Sharva, what 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सोऽब्रवीज्जातसंरम्भस्तथा लोकगुरुर्गुरुम् ।  
+सोऽब्रवीज्जात-संरम्भस् तथा लोकगुरुर्गुरुम् ।  
 प्रजाः सृष्टाः परेणेमाः किं करिष्याम्यनेन वै ॥ २४ ॥
 </details>
 

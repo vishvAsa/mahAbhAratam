@@ -277,7 +277,7 @@ Then he of Dasaratha's race, rising from his seat, took up the sanctified conch,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कृताकृतपरिज्ञाने तथाऽऽयव्ययचिन्तने ।  
+कृताकृतपरिज्ञाने तथाऽऽयव्यय-चिन्तने ।  
 संजयं योजयामास वृद्धं सर्वगुणैर्युतम् ॥ ११ ॥
 </details>
 
@@ -430,7 +430,7 @@ Thus adored by those pious men, king Yudhishthira the just, with his friends, be
 विदुरं संजयं चैव युयुत्सुं च महामतिम्।  
 अब्रवीत् परवीरघ्नो धर्मात्मा धर्मवत्सलः ॥ १७ ॥  
 उत्थायोत्थाय तत् कार्यमस्य राज्ञः पितुर्मम।  
-सर्वं भवद्भिः कर्तव्यमप्रमत्तैर्यथायथम् ॥ १८ ॥
+सर्वं भवद्भिः कर्तव्यमप्रमत्तैर् यथायथम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

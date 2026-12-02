@@ -335,7 +335,7 @@ And the slender-waisted Draupadi of every feature perfectly faultless, and whose
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्ञसेनस्य च सुतां  
-स्वयंवरकृतक्षणाम्।  
+स्वयं-वर-कृत-क्षणाम्।  
 गच्छामो वै वयं द्रष्टुं  
 तं च दिव्यं महोत्सवम्॥११॥
 </details>

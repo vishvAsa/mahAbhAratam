@@ -244,7 +244,7 @@ A Brahmana, a Kshatriya, or a Vaisya, so engaging, is doomed, although devoted t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 करोति कर्म यद् वैश्यस्तद् गत्वा ह्युपजीवति।  
-कृषिगोरक्ष्यवाणिज्यमकुत्सा वैश्यकर्मणि ॥ ९ ॥
+कृषि–गोरक्ष्य-वाणि-ज्यमकुत्सा वैश्यकर्मणि ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

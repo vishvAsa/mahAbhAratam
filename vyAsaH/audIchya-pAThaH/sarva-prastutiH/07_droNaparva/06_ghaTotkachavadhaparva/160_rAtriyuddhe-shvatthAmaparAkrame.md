@@ -315,7 +315,7 @@ So also, are we both dear unto them.
 
 योत्स्येऽहं शत्रुभिः सार्धं जेष्यामि च वरान् वरान्।  
 पञ्चालैः सह योत्स्यामि सोमकैः केकयैस्तथा ॥ १२ ॥  
-पाण्डवेयैश्च संग्रामे त्वत्प्रियार्थमरिंदम ।
+पाण्डवेयैश्च संग्रामे त्वत्-प्रियार्थम् अरिंदम ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -502,7 +502,7 @@ The Pandava army is incapable of being vanquished as long as the sons of Pandu a
 
 ततोऽब्रवीत्‌ सकैकेयान् पञ्चालान् गौतमीसुतः।  
 प्रहरध्वमितः सर्वे मम गात्रे महारथाः ॥ १९ ॥  
-स्थिरीभूताश्च युद्‌ध्यध्वं दर्शयन्तोऽस्त्रलाघवम् ।
+स्थिरीभूताश्च युद्‌ध्यध्वं दर्शयन्तो ऽस्त्रलाघवम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -535,7 +535,7 @@ I think, O king, thou art wicked, of sinful soul, and an embodiment of sin. Mean
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तास्तु ते सर्वे शस्त्रवृष्टीरपातयन् ॥ २० ॥  
+एवमुक्तास्तु ते सर्वे शस्त्र-वृष्टीरपातयन् ॥ २० ॥  
 दौणिं प्रति महाराज जलं जलधरा इव।
 </details>
 
@@ -834,7 +834,7 @@ Deeply pierced and swelling with rage, like a trodden snake, the proud and fearl
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्रौणिरेवमथाभाष्य पार्षतं परवीरहा ॥ ३२ ॥  
-छादयामास बाणौघैः समन्ताल्लघुहस्तवत् ।
+छादयामास बाणौघैः समन्ताल्लघु-हस्तवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1139,7 +1139,7 @@ Both engaged in a gambling match in which the stake was life itself, those heroe
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रौणिपार्षतयोर्युद्धं घोररूपं भयानकम् ।  
+द्रौणि-पार्षतयोर् युद्धं घोररूपं भयानकम् ।  
 दृष्ट्वा सम्पूजयामासुः सिद्धचारणवातिकाः ॥ ४५ ॥
 </details>
 
@@ -1230,7 +1230,7 @@ Filling the welkin and all the points of the compass with clouds of shafts, and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तौ प्रबुद्धौ रणे दृष्ट्वा वने वन्यौ गजाविव।  
-उभयोः सेनयोर्हर्षस्तुमुलः समपद्यत ॥ ४९ ॥
+उभयोः सेनयोर् हर्ष-स्तुमुलः समपद्यत ॥ ४९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1255,7 +1255,7 @@ As if dancing in that battle, with their bows drawn to circles, resolutely aspir
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सिंहनादरवाश्चासन्‌ दध्मुः शङ्खांश्च सैनिकाः।  
-वादित्राण्यभ्यवाद्यन्त शतशोऽथ सहस्रशः ॥ ५० ॥
+वादित्राण्यभ्यवाद्य्-अन्त शतशोऽथ सहस्रशः ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1401,7 +1401,7 @@ Beholding those feats of Drona's son, resembling those of Vasava himself in batt
 
 शतेन च शतं हत्वा पञ्चालानां महारथः ॥ ५५ ॥  
 त्रिभिश्च निशितैर्बाणैर्हत्वा त्रीन् वै महारथान्।  
-द्रौणिर्द्रुपदपुत्रस्य फाल्गुनस्य च पश्यतः ॥ ५६ ॥  
+द्रौणिर् द्रु-पद-पुत्रस्य फाल्गुनस्य च पश्यतः ॥ ५६ ॥  
 नाशयामास पञ्चालान् भूयिष्ठं ये व्यवस्थिताः।
 </details>
 
@@ -1437,7 +1437,7 @@ Slaying a hundred Panchalas with a hundred arrows, and three foremost of men wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते वध्यमानाः पञ्चालाः समरे सह सृञ्जयैः ॥ ५७ ॥  
-अगच्छन् द्रौणिमुस्तृज्य विप्रकीर्णरथध्वजाः ।
+अगच्छन् द्रौणिमुस्तृज्य विप्रकीर्णरथ-ध्वजाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

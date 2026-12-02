@@ -437,7 +437,7 @@ And Duryodhana, and Vikarna, and Dussasana, and Vivinsati and Durmarshana, and D
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तान् भीमसेनः संक्रुद्धो धृष्टद्युम्नश्च पार्षतः।  
-द्रौपदेयाऽभिमन्युश्च माद्रीपुत्रौ च पाण्डवौ ॥ १८ ॥  
+द्रौपदेयाऽभिमन्युश् च माद्रीपुत्रौ च पाण्डवौ ॥ १८ ॥  
 धार्तराष्ट्रान् दश रथान् दशैव प्रत्यवारयन्।  
 नानारूपाणि शस्त्राणि विसृजन्तो विशाम्पते ॥ १९ ॥
 </details>
@@ -517,7 +517,7 @@ And they approached and encountered one another in battle desirous of slaying on
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शस्त्राण्यनेकरूपाणि विसृजन्तो महारथाः ।  
-अन्योन्यमभिनर्दन्तः सम्प्रहारं प्रचक्रिरे ॥ २२ ॥
+अन्योन्यम् अभिनर्दन्तः सम्प्रहारं प्रचक्रिरे ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -537,7 +537,7 @@ And they approached and encountered one another in battle desirous of slaying on
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते तदा जातसंरम्भाः सर्वेऽन्योन्यं जिघांसवः।  
-अन्योन्यमभिमर्दन्तः स्पर्धमानाः परस्परम् ॥ २३ ॥
+अन्योन्यम् अभिमर्दन्तः स्पर्धमानाः परस्परम् ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -582,7 +582,7 @@ And jealous of one another, O king, those kinsfolk united together, encountered 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनस्तु संक्रुद्धो धृष्टद्युम्नं महारणे।  
-विव्याध निशितैर्बाणैश्चतुर्भिः समरे द्रुतम् ॥ २५ ॥
+विव्याध निशितैर् बाणैश् चतुर्भिः समरे द्रुतम् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -607,8 +607,8 @@ And wonderful to say, Duryodhana, excited with rage, pierced Dhrishtadyumna in t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्मर्षणश्च विंशत्या चित्रसेनश्च पञ्चभिः।  
-दुर्मुखो नवभिर्बाणैर्दुःसहश्चापि सप्तभिः ॥ २६ ॥  
-विविंशतिः पञ्चभिश्च त्रिभिर्दुःशासनस्तथा ।  
+दुर्मुखो नवभिर् बाणैर् दुः-सहश्चापि सप्तभिः ॥ २६ ॥  
+विविंशतिः पञ्चभिश्च त्रिभिर् दुःशासनस्तथा ।  
 तान् प्रत्यविध्यद् राजेन्द्र पार्षतः शत्रुतापनः ॥ २७ ॥  
 एकैकं पञ्चविंशत्या दर्शयन् पाणिलाघवम्।
 </details>
@@ -677,7 +677,7 @@ And Abhimanyu, O Bharata, pierced Satyavrata and Purumitra each with ten shafts.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 माद्रीपुत्रौ तु समरे मातुलं मातृनन्दनौ ॥ २९ ॥  
-अविध्येतां शरैस्तीक्ष्णैस्तदद्भुतमिवाभवत् ।
+अविध्येतां शरैस्तीक्ष्णैस्तद्-अद्भुतम् इवाभवत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -708,7 +708,7 @@ Then the son of Madri, those delighters of their mother, covered their uncle wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शल्यो महाराज स्वस्रीयौ रथिनां वरौ ॥ ३० ॥  
-शरैर्बहुभिरानर्च्छत् कृतप्रतिकृतैषिणौ ।  
+शरैर् बहुभिर् आनर्च्छत् कृतप्रतिकृतैषिणौ ।  
 छाद्यमानौ ततस्तौ तु माद्रीपुत्रौ न चेलतुः ॥ ३१ ॥
 </details>
 
@@ -964,7 +964,7 @@ Then the sons of Draupadi, and that mighty car-warrior, the son of Subhadra, and
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 क्षुरैः क्षुरप्रैर्भल्लैश्च पीतैश्चाञ्जलिकैः शितैः।  
-व्यहरन्नुत्तमाङ्गानि पाण्डवा गजयोधिनाम् ॥ ४२ ॥
+व्यहरन्न् उत्तमाङ्गानि पाण्डवा गजयोधिनाम् ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1034,7 +1034,7 @@ And the headless trunk of elephant-riders on the necks of the beasts they rode, 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धृष्टद्युम्नहतानन्यानपश्याम महागजान् ।  
+धृष्टद्युम्नहतानन्यान-पश्याम महागजान् ।  
 पततः पात्यमानांश्च पार्षतेन महात्मना ॥ ४५ ॥
 </details>
 
@@ -1175,7 +1175,7 @@ And Bhimasena, the son of Pandu, having penetrated that elephant division, began
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भग्नदन्तान् भग्नकरान् भग्नसक्थांश्च वारणान्।  
-भग्नपृष्ठत्रिकानन्यान् निहतान् पर्वतोपमान् ॥ ५१ ॥  
+भग्न-पृष्ठ-त्रिकानन्यान् निहतान् पर्वतोपमान् ॥ ५१ ॥  
 नदतः सीदतश्चान्यान् विमुखान् समरे गतान्।  
 विद्रुतान् भयसंविग्नांस्तथा विशकृतोऽपरान् ॥ ५२ ॥
 </details>
@@ -1401,7 +1401,7 @@ Indeed, O Bharata, putting forth his strength on all sides, mace in arms, we beh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यमदण्डोपमां गुर्वीमिन्द्राशनिसमस्वनाम् ।  
+यमदण्डोपमां गुर्वीमिन्द्राशनि-समस्वनाम् ।  
 अपश्याम महाराज रौद्रां विशसनीं गदाम् ॥ ६१ ॥
 </details>
 

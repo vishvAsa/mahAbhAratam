@@ -84,7 +84,7 @@ And from Sasada was descended Kakutstha of great energy. And Kakutshta had a son
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विष्वगश्वः पृथोः पुत्रस्तस्मादद्रिश्च जज्ञिवान्।  
-अद्रेश्च युवनाश्वस्तु श्रावस्तस्यात्मजोऽभवत् ॥ ३ ॥
+अद्रेश्च युवनाश्वस्तु श्रावस्तस्यात्मजो ऽभवत् ॥ ३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -135,7 +135,7 @@ And Anenas had a son named Prithu and Prithu had a son named Viswagaswa and from
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बृहदश्वस्य दायादः कुवलाश्व इति स्मृतः।  
-कुवलाश्वस्य पुत्राणां सहस्राण्येकविंशतिः ॥ ५ ॥
+कुवलाश्वस्य पुत्राणां सहस्राण्येक-विंशतिः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -206,8 +206,8 @@ And having thus made over the royal dignity to his son, that slayer of foes--kin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुत्रसंक्रामितश्रीस्तु बृहदश्वो महीपतिः ।  
-जगाम तपसे धीमांस्तपोवनममित्रहा ॥ ८ ॥
+पुत्र-संक्रामित-श्रीस् तु बृहदश्वो महीपतिः ।  
+जगाम तपसे धीमांस् तपोवनम् अमित्रहा ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -379,7 +379,7 @@ The merit, great king, that was acquired in days of old by great royal sages by 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रक्षितव्याः प्रजा राज्ञा तास्त्वं रक्षितुमर्हसि।  
-निरुद्विग्नस्तपश्चर्तुं न हि शक्नोमि पार्थिव ॥ १५ ॥
+निरुद्विग्नस् तपश् चर्तुं न हि शक्नोमि पार्थिव ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -727,7 +727,7 @@ Bearing that invincible Vaishnava energy in thyself, slay thou, O great king, th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न हि धुन्धुर्महातेजास्तेजसाल्पेन शक्यते।  
+न हि धुन्धुर् महा-तेजास् तेजसाल्पेन शक्यते।  
 निर्दग्धुं पृथिवीपाल स हि वर्षशतैरपि ॥ ३१ ॥
 </details>
 

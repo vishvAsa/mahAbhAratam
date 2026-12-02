@@ -240,7 +240,7 @@ People are seen to cast off their very parents and their uterine brothers when t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वयम्भूरसृजच्चाग्रे धातारं लोकसत्कृतम् ।  
+स्वयम्-भूरसृजच्चाग्रे धातारं लोकसत्कृतम् ।  
 धातासृजत् पुत्रमेकं लोकानां धारणे रतम् ॥ १० ॥
 </details>
 
@@ -260,9 +260,9 @@ People are seen to cast off their very parents and their uterine brothers when t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमर्चयित्वा वैश्यस्तु कुर्यादत्यर्थमृद्धिमत् ।  
+तमर्चयित्वा वैश्यस्तु कुर्याद् अत्यर्थमृद्धिमत् ।  
 रक्षितव्यं तु राजन्यैरुपयोज्यं द्विजातिभिः ॥ ११ ॥  
-अजिह्मैरशठक्रोधैर्हव्यकव्यप्रयोक्तृभिः ।  
+अजिह्मैरशठ-क्रोधैर् हव्यकव्य-प्रयोक्तृभिः ।  
 शूद्रैर्निर्मार्जनं कार्यमेवं धर्मो न नश्यति ॥ १२ ॥
 </details>
 
@@ -347,7 +347,7 @@ Then, again, Asita and Devala, and Narada and Parvata, and Karkshivat, and Jamad
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्राणसंतापनिर्दिष्टाः काकिण्योऽपि महाफलाः ।  
+प्राण-संतापनिर्दिष्टाः काकिण्योऽपि महाफलाः ।  
 न्यायेनोपार्जिता दत्ताः किमुतान्याः सहस्रशः ॥ १६ ॥
 </details>
 

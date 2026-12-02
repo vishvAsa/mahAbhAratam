@@ -371,7 +371,7 @@ And then, O king at the gate of the kitchen, the princess of Panchala saw Bhimas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तं विस्मयन्ती शनकैः संज्ञाभिरिदमब्रवीत्।  
+तं विस्मयन्ती शनकैः संज्ञाभिर् इदम् अब्रवीत्।  
 गन्धर्वराजाय नमो येनास्मि परिमोचिता ॥ १५ ॥
 </details>
 
@@ -618,7 +618,7 @@ Thou hast no grief to bear that Sairindhri hath to bear! It is for this, that th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बृहन्नलापि कल्याणि दुःखमाप्नोत्यनुत्तमम् ।  
+बृहन्नलापि कल्याणि दुःखम् आप्नोत्य् अनुत्तमम् ।  
 तिर्यग्योनिगता बाले न चैनामवबुध्यसे ॥ २३ ॥
 </details>
 
@@ -774,7 +774,7 @@ And when she came before the queen, Virata's wife addressed her at the command o
 
 राजा बिभेति ते भद्रे गन्धर्वेभ्यः पराभवात्।  
 त्वं चापि तरुणी सुभ्रु रूपेणाप्रतिमा भुवि।  
-पुंसामिष्टश्च विषयो गन्धर्वाश्चातिकोपनाः ॥ २८ ॥
+पुंसामिष्टश्च विषयो गन्धर्वाश् चातिकोपनाः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

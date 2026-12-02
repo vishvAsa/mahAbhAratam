@@ -67,7 +67,7 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शरांश्चाशीविषाकारानूर्ध्वगांस्तिग्मतेजसः ।  
+शरांश्चाशीविषाकारान् ऊर्ध्वगांस् तिग्म-तेजसः ।  
 प्रैषयं शाल्वराजाय शार्ङ्गमुक्तान् सुवाससः ॥ २ ॥
 </details>
 
@@ -195,7 +195,7 @@ In that fierce battle.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हतास्ते दानवाः सर्वे यैः स शब्द उदीरितः।  
-शरैरादित्यसंकाशैर्ज्वलितैः शब्दसाधनैः ॥ ६ ॥
+शरैरादित्य-संकाशैर् ज्वलितैः शब्दसाधनैः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -449,7 +449,7 @@ And beholding me in that plight, O king, the heaven, the firmament, and the eart
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्विषतां च प्रहर्षोऽभूदार्तिश्चाद्विषतामपि ।  
+द्विषतां च प्रहर्षो ऽभूदार्तिश्चाद्विषताम् अपि ।  
 एवं विजितवान् वीर पश्चादश्रौषमच्युत ॥ १६ ॥
 </details>
 
@@ -479,7 +479,7 @@ And O thou who never waverest, I heard of this after I had defeated the foe!
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽहमिन्द्रदयितं सर्वपाषाणभेदनम् ।  
+ततो ऽहमिन्द्र-दयितं सर्वपाषाणभेदनम् ।  
 वज्रमुद्यम्य तान् सर्वान् पर्वतान् समशातयम् ॥ १७ ॥
 </details>
 
@@ -509,7 +509,7 @@ And then wielding the thunderbolt, that favourite (weapon) of Indra, capable of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पर्वतभारार्त्ता मन्दप्राणविचेष्टिताः ।  
+ततः पर्वतभारार्त्ता मन्द-प्राण-विचेष्टिताः ।  
 हया मम महाराज वेपमाना इवाभवन् ॥ १८ ॥
 </details>
 
@@ -571,7 +571,7 @@ But my steeds, afflicted with the weight of the stones and almost on the point o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः पर्वतभारार्त्तान् मन्दप्राणविचेष्टितान् ।  
+ततः पर्वतभारार्त्तान् मन्द-प्राण-विचेष्टितान् ।  
 हयान् संदृश्य मां सूतः प्राह तात्कालिकं वचः ॥ २० ॥
 </details>
 
@@ -725,7 +725,7 @@ Even a weak enemy who is under the feet of a man endued with strength, should no
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दारुकं चाब्रुवं वीर मुहूर्तं स्थीयतामिति।  
-ततोऽप्रतिहतं दिव्यमभेद्यमतिवीर्यवत् ॥ २८ ॥  
+ततोऽप्रतिहतं दिव्यम् अभेद्यम् अतिवीर्य-वत् ॥ २८ ॥  
 आग्नेयमस्त्रं दयितं सर्वसाहं महाप्रभम्।  
 योजयं तत्र धनुषा दानवान्तकरं रणे ॥ २९ ॥
 </details>
@@ -824,7 +824,7 @@ I launched with the might of my arms and in wrath with mantras, the great powerf
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रूपं सुदर्शनस्यासीदाकाशे पततस्तदा ।  
+रूपं सुदर्शनस्यासीद् आकाशे पततस्तदा ।  
 द्वितीयस्येव सूर्यस्य युगान्ते प्रपतिष्यतः ॥ ३३ ॥
 </details>
 
@@ -905,7 +905,7 @@ And cut in twain by the energy of the Sudarsana it fell like the city of Tripura
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मिन् निपतिते सौभे चक्रमागात् करं मम।  
-पुनश्चादाय वेगेन शाल्वायेत्यहमब्रुवम् ॥ ३६ ॥
+पुनश्चादाय वेगेन शाल्वायेत्य् अहम् अब्रुवम् ॥ ३६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -954,7 +954,7 @@ The discus then cleft Salwa in twain who in that fierce conflict was at the poin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मिन् विनिहते वीरे दानवास्त्रस्तचेतसः।  
+तस्मिन् विनिहते वीरे दान-वास्त्रस्त-चेतसः।  
 हाहाभूता दिशो जग्मुरर्दिता मम सायकैः ॥ ३८ ॥
 </details>
 
@@ -1005,8 +1005,8 @@ And after that brave warrior was slain, the disheartened Danava women fled in al
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तन्मेरुशिखराकारं विध्वस्ताट्टालगोपुरम् ।  
-दह्यमानमभिप्रेक्ष्य स्त्रियस्ताः सम्प्रदुद्रुवुः ॥ ४० ॥
+तन्मेरुशिखराकारं विध्वस्ताट्टाल-गोपुरम् ।  
+दह्यमानम् अभिप्रेक्ष्य स्त्रियस्ताः सम्प्रदुद्रुवुः ॥ ४० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1152,7 +1152,7 @@ And the mighty-armed hero reverentially saluted Yudhishthira the just, and the k
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परिष्वक्तश्चार्जुनेन यमाभ्यां चाभिवादितः ।  
+परिष्वक्तश् चार्जुनेन यमाभ्यां चाभिवादितः ।  
 सम्मानितश्च धौम्येन द्रौपद्या चार्चितोऽश्रुभिः ॥ ४६ ॥
 </details>
 
@@ -1288,7 +1288,7 @@ And the king of Chedi, Dhrishtaketu also, taking his sister with him set out for
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-केकयाश्चाप्यनुज्ञाताः कौन्तेयेनामितौजसा ।  
+केकयाश् चाप्यनुज्ञाताः कौन्तेयेनामितौजसा ।  
 आमन्त्र्य पाण्डवान् सर्वान् प्रययुस्तेऽपि भारत ॥ ५१ ॥
 </details>
 

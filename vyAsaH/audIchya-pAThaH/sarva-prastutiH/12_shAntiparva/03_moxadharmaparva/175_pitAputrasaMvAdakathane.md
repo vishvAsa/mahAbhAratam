@@ -53,7 +53,7 @@ _राजा युधिष्ठिरने पूछा—_ पिताम
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 पितुः पुत्रेण संवादं तं निबोध युधिष्ठिर ॥ २ ॥
 </details>
 
@@ -108,7 +108,7 @@ O Partha, who was devoted to the study of the Vedas, got a very intelligent son 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽब्रवीत् पितरं पुत्रः स्वाध्यायकरणे रतम्।  
-मोक्षधर्मार्थकुशलो लोकतत्त्वविचक्षणः ॥ ४ ॥
+मोक्षधर्मार्थकुशलो लोक-तत्त्व-विचक्षणः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -358,7 +358,7 @@ When each succeeding night, passing away lessens the allotted period of one's ex
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रात्र्यां रात्र्यां व्यतीतायामायुरल्पतरं यदा।  
+रात्र्यां रात्र्यां व्यतीतायाम् आयुर् अल्पतरं यदा।  
 गाधोदके मत्स्य इव सुखं विन्देत कस्तदा ॥ ११ ॥
 </details>
 
@@ -427,7 +427,7 @@ Death snatches away a person when he is engaged in plucking flowers and when his
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शष्पाणीव विचिन्वन्तमन्यत्रगतमानसम् ।  
+शष्पाणीव विचिन्वन्तम् अन्यत्र-गत-मानसम् ।  
 वृकीवोरणमासाद्य मृत्युरादाय गच्छति ॥ १३ ॥
 </details>
 
@@ -562,7 +562,7 @@ Death does not wait to see whether the acts of its victim have all been accompli
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मोहेन हि समाविष्टः पुत्रदारार्थमुद्यतः।  
+मोहेन हि समाविष्टः पुत्र-दारार्थम् उद्यतः।  
 कृत्वा कार्यमकार्यं वा पुष्टिमेषां प्रयच्छति ॥ १७ ॥
 </details>
 
@@ -678,7 +678,7 @@ Achieving virtuous or vicious acts, one brings them up and aggrandises them.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कृतानां फलमप्राप्तं कर्मणां कर्मसंज्ञितम्।  
-क्षेत्रापणगृहासक्तं मृत्युरादाय गच्छति ॥ २१ ॥
+क्षेत्रापण-गृहासक्तं मृत्युरादाय गच्छति ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -924,7 +924,7 @@ He who never injures living creatures by thought, word, or deed, is never injure
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमृतं चैव मृत्युश्च द्वयं देहे प्रतिष्ठितम्।  
-मृत्युमापद्यते मोहात् सत्येनापद्यतेऽमृतम् ॥ ३० ॥
+मृत्युमापद्यते मोहात् सत्येनापद्यते ऽमृतम् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1128,7 +1128,7 @@ That person whose words, thoughts, penances, renunciation, and yoga meditation, 
 
 नैतादृशं ब्राह्मणस्यास्ति वित्तं  
 यथैकता समता सत्यता च।  
-शीलं स्थितिर्दण्डनिधानमार्जवं  
+शीलं स्थितिर् दण्ड-निधानम् आर्जवं  
 ततस्ततश्चोपरमः क्रियाभ्यः ॥ ३७ ॥
 </details>
 

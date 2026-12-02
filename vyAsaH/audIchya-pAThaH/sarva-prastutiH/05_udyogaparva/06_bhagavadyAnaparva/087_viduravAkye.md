@@ -208,7 +208,7 @@ Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मायैषा सत्यमेवैतच्छद्मैतद् भूरिदक्षिण ।  
+मायैषा सत्यम् एवैतच् छद्मैतद् भूरिदक्षिण ।  
 जानामि त्वन्मतं राजन् गूढं बाह्येन कर्मणा ॥ ८ ॥
 </details>
 
@@ -340,7 +340,7 @@ I know magnanimity of Krishna; I know firm devotion of Arjuna towards him, I kno
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यत् कुम्भादपां पूर्णादन्यत् पादावसेचनात्।  
-अन्यत् कुशलसम्प्रश्नान्नैषिष्यति जनार्दनः ॥ १३ ॥
+अन्यत् कुशल-सम्प्रश्नान्नैषिष्यति जनार्दनः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

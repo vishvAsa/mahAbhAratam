@@ -201,7 +201,7 @@ The particular offerings called Vali should also be presented to the household d
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं धूपप्रदानं च दीपदानं च साधवः।  
-प्रयच्छन्ति नमस्कारैर्युक्तमात्मगुणावहम् ॥ ८ ॥
+प्रयच्छन्ति नमस्-कारैर् युक्तम् आत्म-गुणावहम् ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -333,7 +333,7 @@ The chief of the deities, in consequence of his abstention from observing the or
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽस्य यज्ञविषयो रक्षोभिः पर्यबध्यत।  
-अथागस्त्यमृषिश्रेष्ठं वाहनायाजुहाव ह ॥ १४ ॥  
+अथागस्त्य-मृषिश्रेष्ठं वाहनायाजुहाव ह ॥ १४ ॥  
 द्रुतं सरस्वतीकूलात् स्मयन्निव महाबलः।  
 ततो भृगुर्महातेजा मैत्रावरुणिमब्रवीत् ॥ १५ ॥
 </details>
@@ -656,7 +656,7 @@ Agastya also, filled with compassion, joined Nahusha in pacifying Bhrigu for bri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 राजा युधिष्ठिरो नाम भविष्यति कुलोद्वहः।  
-स त्वां मोक्षयिता शापादित्युक्त्वान्तरधीयत ॥ ३० ॥
+स त्वां मोक्षयिता शापादित्य् उक्त्वान्तरधीयत ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -784,7 +784,7 @@ Agastya also, of mighty energy, having thus accomplished the business of the tru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च शक्यं विना राज्ञा सुरा वर्तयितुं क्वचित्॥३५॥  
-तस्मादयं पुनः शक्रो देवराज्येऽभिषिच्यताम्।
+तस्मादयं पुनः शक्रो देव-राज्ये ऽभिषिच्यताम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -928,7 +928,7 @@ In consequence, however, of the merits he had acquired through acts of the kind 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूर्णचन्द्रप्रतीकाशा दीपदाश्च भवन्त्युत ॥ ४० ॥  
+पूर्ण-चन्द्र-प्रतीकाशा दीपदाश्च भवन्त्युत ॥ ४० ॥  
 यावदक्षिनिमेषाणि ज्वलन्ते तावतीः समाः।  
 रूपवान् बलवांश्चापि नरो भवति दीपदः ॥ ४१ ॥
 </details>

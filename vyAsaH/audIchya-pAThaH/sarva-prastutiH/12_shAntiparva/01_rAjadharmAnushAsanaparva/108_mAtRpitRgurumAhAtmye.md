@@ -179,7 +179,7 @@ They are the three Vedas. They are the three sacred fires.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पिता वै गार्हपत्योऽग्निर्माताग्निर्दक्षिणः स्मृतः।  
+पिता वै गार्हपत्यो ऽग्निर्माताग्निर् दक्षिणः स्मृतः।  
 गुरुराहवनीयस्तु साग्नित्रेता गरीयसी ॥ ७ ॥
 </details>
 
@@ -204,7 +204,7 @@ The father is said to be the Garhapatya fire; the mother, the Dakshina fire, and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिष्वप्रमाद्यन्नेतेषु त्रींल्लोकांश्च विजेष्यसि ।  
+त्रिष्वप्रमाद्य्-अन्नेतेषु त्रींल्लोकांश्च विजेष्यसि ।  
 पितृवृत्त्या त्विमं लोकं मातृवृत्त्या तथा परम् ॥ ८ ॥  
 ब्रह्मलोकं गुरोर्वृत्त्या नियमेन तरिष्यसि।
 </details>
@@ -452,7 +452,7 @@ One Acharya is superior to ten Brahmanas learned in the Vedas. One Upadhyaya is 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुरुर्गरीयान् पितृतो मातृतश्चेति मे मतिः ॥ १८ ॥  
-उभौ हि मातापितरौ जन्मन्येवोपयुज्यतः।
+उभौ हि मातापितरौ जन्मन्य् एवोपयुज्यतः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -557,7 +557,7 @@ Indeed, such reverend persons, by enjoying impunity, do not stain the king.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्चावृणोत्यवितथेन कर्मणा  
+यश्चावृणोत्य् अवितथेन कर्मणा  
 ऋतं ब्रुवन्ननृतं सम्प्रयच्छन् ।  
 तं वै मन्येत पितरं मातरं च  
 तस्मै न द्रुह्येत् कृतमस्य जानन् ॥ २२ ॥
@@ -625,7 +625,7 @@ The gods and the Rishis do not withhold their favours from such persons as striv
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात् पूजयितव्याश्च संविभज्याश्च यत्नतः।  
-गुरवोऽर्चयितव्याश्च पुराणं धर्ममिच्छता ॥ २४ ॥
+गुरवो ऽर्चयितव्याश् च पुराणं धर्ममिच्छता ॥ २४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -856,10 +856,10 @@ There is no sinner in the world like unto him. We have never heard that these fo
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतत्सर्वमनिर्देशेनैवमुक्तं  
+एतत् सर्वमनिर्देशेनैवम् उक्तं  
 यत् कर्तव्यं पुरुषेणेह लोके।  
 एतच्छ्रेयो नान्यदस्माद् विशिष्टं  
-सर्वान् धर्माननुसृत्यैतदुक्तम् ॥ ३३ ॥
+सर्वान् धर्मान् अनुसृत्यैतद् उक्तम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -57,8 +57,8 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सचक्रं क्षुरपर्यन्तमपश्यदमृतान्तिके ।  
-परिभ्रमन्तमनिशं तीक्ष्णधारमयस्मयम् ॥ २ ॥
+सचक्रं क्षुरपर्यन्तमपश्यद् अमृतान्तिके ।  
+परिभ्रमन्तमनिशं तीक्ष्ण-धारमय-स्मयम् ॥ २ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -219,7 +219,7 @@ And unseen by them he attacked them from all sides.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयोरङ्गे समाक्रम्य वैनतेयोऽन्तरिक्षगः ।  
+तयोरङ्गे समाक्रम्य वैनतेयो ऽन्तरिक्षगः ।  
 आच्छिनत् तरसा मध्ये सोममभ्यद्रवत् ततः ॥ ९ ॥  
 समुत्पाट्यामृतं तत्र वैनतेयस्ततो बली।  
 उत्पपात जवेनैव यन्त्रमुन्मथ्य वीर्यवान् ॥ १० ॥
@@ -283,7 +283,7 @@ And the son of Vinata, that ranger of the skies, attacking their bodies, mangled
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विष्णुना च तदाकाशे वैनतेयः समेयिवान्।  
-तस्य नारायणस्तुष्टस्तेनालौल्येन कर्मणा ॥ १२ ॥
+तस्य नारायणस् तुष्टस् तेनालौल्येन कर्मणा ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -308,7 +308,7 @@ And the son of Vinata, that ranger of the skies, attacking their bodies, mangled
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमुवाचाव्ययो देवो वरदोऽस्मीति खेचरम्।  
-स वव्रे तव तिष्ठेयमुपरीत्यन्तरिक्षगः ॥ १३ ॥
+स वव्रे तव तिष्ठेयम् उपरीत्य्-अन्तरिक्षगः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -474,7 +474,7 @@ Garuda, receiving those two boons, told Vishnu, 'I also shall grant thee a boon;
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमुवाचेन्द्रमाक्रन्दे गरुडः पततां वरः ॥ १९ ॥  
+तमुवाचेन्द्रमा-क्रन्दे गरुडः पततां वरः ॥ १९ ॥  
 प्रहसञ्श्लक्ष्णया वाचा तथा वज्रसमाहतः।  
 ऋषेर्मानं करिष्यामि वज्रं यस्यास्थिसम्भवम् ॥ २० ॥  
 वज्रस्य च करिष्यामि तवैव च शतक्रतो।  
@@ -558,7 +558,7 @@ I shall also respect the Vajra, and thee also of a thousand sacrifices. I cast t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदुत्सृष्टमभिप्रेक्ष्य तस्य पर्णमनुत्तमम् ।  
+तद् उत्सृष्टम् अभिप्रेक्ष्य तस्य पर्णमनुत्तमम् ।  
 हृष्टानि सर्वभूतानि नाम चक्रुर्गरुत्मतः ॥ २३ ॥
 </details>
 

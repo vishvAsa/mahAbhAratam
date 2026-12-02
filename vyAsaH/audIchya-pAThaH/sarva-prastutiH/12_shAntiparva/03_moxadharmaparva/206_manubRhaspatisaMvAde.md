@@ -104,8 +104,8 @@ The good deeds an individual performs in a particular body produce rewards that 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यथा ह्येकरसा भूमिरोषध्यर्थानुसारिणी ।  
-तथा कर्मानुगा बुद्धिरन्तरात्मानुदर्शिनी ॥ ५ ॥
+यथा ह्येकरसा भूमिर् ओषध्यर्थानुसारिणी ।  
+तथा कर्मानुगा बुद्धिर् अन्तरात्मानुदर्शिनी ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -271,7 +271,7 @@ They that are devoid of wisdom, and whose understandings are devoted to worldly 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनादित्वादमध्यत्वादनन्तत्वाच्च सोऽव्ययः ।  
+अनादित्वादमध्यत्वाद् अनन्तत्वाच् च सोऽव्ययः ।  
 अत्येति सर्वदुःखानि दुःखं ह्यन्तवदुच्यते ॥ १३ ॥
 </details>
 
@@ -317,7 +317,7 @@ In consequence of his being without beginning, middle, and end, he is Unchangeab
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुणेष्वेते प्रकाशन्ते निर्गुणत्वात् ततः परम्।  
-निवृत्तिलक्षणो धर्मस्तथाऽऽनन्त्याय कल्पते ॥ १५ ॥
+निवृत्तिलक्षणो धर्मस् तथाऽऽनन्त्याय कल्पते ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -520,7 +520,7 @@ The mind is seizable by the mind, the eye by eye.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गुणैर्यस्त्ववरैर्युक्तः कथं विद्यात्‌ परान्‌ गुणान्।  
+गुणैर् यस्त्ववरैर् युक्तः कथं विद्यात्‌ परान्‌ गुणान्।  
 अनुमानाद्धि गन्तव्यं गुणैरवयवैः परम् ॥ २३ ॥
 </details>
 
@@ -561,7 +561,7 @@ The mind is seizable by the mind, the eye by eye.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानेन निर्मलीकृत्य बुद्धिं बुद्ध्या मनस्तथा।  
-मनसा चेन्द्रियग्राममक्षरं प्रतिपद्यते ॥ २५ ॥
+मनसा चेन्द्रिय-ग्रामम् अक्षरं प्रतिपद्यते ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -649,7 +649,7 @@ When dissolution (of the body) comes, it once more becomes manifest. The Soul is
 अव्यक्तात्मा पुरुषो व्यक्तकर्मा  
 सोऽव्यक्तत्वं गच्छति ह्यन्तकाले ।  
 तैरेवायं चेन्द्रियैर्वर्धमानै-  
-र्ग्लायद्भिर्वाऽऽवर्ततेऽकामरूपः ॥ २८ ॥
+र्ग्लायद्भिर्वाऽऽवर्तते ऽकामरूपः ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -729,7 +729,7 @@ No man sees the end of the earth but knows this, viz., that the earth's end Will
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दिवाकरो गुणमुपलभ्य निर्गुणो  
-यथा भवेदपगतरश्मिमण्डलः ।  
+यथा भवेदपगतरश्मि-मण्डलः ।  
 तथा ह्यसौ मुनिरिह निर्विशेषवान्  
 स निर्गुणं प्रविशति ब्रह्म चाव्ययम् ॥ ३१ ॥
 </details>
@@ -758,9 +758,9 @@ Man, agitated here (by attachments), is surely led to his last refuge like the w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनागतं सुकृतवतां परां गतिं  
-स्वयम्भुवं प्रभवनिधानमव्ययम् ।  
+स्वयम्भुवं प्रभव-निधानम् अव्ययम् ।  
 सनातनं यदमृतमव्ययं ध्रुवं  
-निचाय्य तत् परममृतत्वमश्नुते ॥ ३२ ॥
+निचाय्य तत् परम् अमृतत्वम् अश्नुते ॥ ३२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

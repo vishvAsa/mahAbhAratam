@@ -205,7 +205,7 @@ Though deprived of life, the colour of his face is still exceedingly bright, lik
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुत्रशोकाभितप्तेन प्रतिज्ञां चाभिरक्षता ।  
-पाकशासनिना संख्ये वार्धक्षत्रिर्निपातितः ॥ ७ ॥  
+पाकशासनिना संख्ये वार्धक्षत्रिर् निपातितः ॥ ७ ॥  
 एकादश चमूर्भित्त्वा रक्ष्यमाणं महात्मना।  
 सत्यं चिकीर्षता पश्य हतमेनं जयद्रथम् ॥ ८ ॥
 </details>
@@ -263,7 +263,7 @@ Behold that Jayadratha, who was protected by the illustrious Drona, slain by Par
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संरक्ष्यमाणं भार्याभिरनुरक्ताभिरच्युत ।  
+संरक्ष्यमाणं भार्याभिर् अनुरक्ताभिर् अच्युत ।  
 भीषयन्त्यो विकर्षन्ति गहनं निम्नमन्तिकात् ॥ १० ॥
 </details>
 
@@ -289,7 +289,7 @@ Though sought to be protected by his devoted wives, see, O Acyuta, carnivorous c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमेताः पर्युपासन्ते रक्ष्यमाणं महाभुजम्।  
-सिन्धुसौवीरभर्तारं काम्बोजयवनस्त्रियः ॥ ११ ॥
+सिन्धुसौवीरभर्तारं काम्बोजयवनस् त्रियः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -450,7 +450,7 @@ Alas, alas, behold, my daughter Duhshala, having cast off her grief and fears, i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं मत्तमिव मातङ्गं वीरं परमदुर्जयम्।  
-परिवार्य रुदन्त्येताः स्त्रियश्चन्द्रोपमाननाः ॥ १८ ॥
+परिवार्य रुदन्त्येताः स्त्रियश् चन्द्रोपमाननाः ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

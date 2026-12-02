@@ -282,7 +282,7 @@ King Duryodhana then, understanding their wishes, ordered delightful sites to be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततो देशेषु देशेषु रमणीयेषु भागशः।  
-सर्वरत्नसमाकीर्णाः सभाश्चक्रुरनेकशः ॥ १३ ॥
+सर्व-रत्न-समाकीर्णाः सभाश्चक्रुरनेकशः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -57,7 +57,7 @@ _कण्व मुनि कहते हैं—_ कुरुनन्द�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सूतोऽयं मातलिर्नाम शक्रस्य दयितः सुहृत्।  
-शुचिः शीलगुणोपेतस्तेजस्वी वीर्यवान् बली ॥ १ ॥
+शुचिः शील-गुणोपेतस् तेजस्वी वीर्यवान् बली ॥ १ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -186,7 +186,7 @@ Truthful and possessed of every accomplishment, she is known by the name of Guna
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्यास्य यत्नाच्चरतस्त्रैलोक्यममरद्युते ।  
+तस्यास्य यत्नाच्चरतस् त्रैलोक्यम् अमरद्युते ।  
 सुमुखो भवतः पौत्रो रोचते दुहितुः पतिः ॥ ६ ॥
 </details>
 
@@ -287,7 +287,7 @@ Let Gunakesi, therefore be accepted by thee for thy grandson, like Sachi for Vas
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पितृहीनमपि ह्येनं गुणतो वरयामहे।  
-बहुमानाच्च भवतस्तथैवैरावतस्य च ॥ १० ॥  
+बहुमानाच्च भवतस् तथैवैरावतस्य च ॥ १० ॥  
 सुमुखस्य गुणैश्चैव शीलशौचदमादिभिः ।
 </details>
 
@@ -481,7 +481,7 @@ O thou of great effulgence, the author of this youth, viz., my son, hath been de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मातलिस्त्वब्रवीदेनं बुद्धिरत्र कृता मया।  
+मातलिस् त्व् अब्रवीद् एनं बुद्धिरत्र कृता मया।  
 जामातृभावेन वृतः सुमुखस्तव पुत्रजः ॥ १८ ॥
 </details>
 
@@ -531,7 +531,7 @@ Surely, it will happen as he hath said, for we know with whom we have to deal.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शेषेणैवास्य कार्येण प्रज्ञास्याम्यहमायुषः ।  
+शेषेणैवास्य कार्येण प्रज्ञास्याम्य् अहम् आयुषः ।  
 सुपर्णस्य विघाते च प्रयतिष्यामि सत्तम ॥ २० ॥
 </details>
 
@@ -596,7 +596,7 @@ At these words, therefore, of Suparna we have become cheerless!'
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संगत्या तत्र भगवान् विष्णुरासीच्चतुर्भुजः।  
+संगत्या तत्र भगवान् विष्णुर् आसीच् चतुर्-भुजः।  
 ततस्तत् सर्वमाचख्यौ नारदो मातलिं प्रति ॥ २३ ॥
 </details>
 
@@ -733,7 +733,7 @@ _भगवान् विष्णु बोले—_ प्रभो! तु�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रादाच्छक्रस्ततस्तस्मै पन्नगायायुरुत्तमम् ।  
+प्रादाच् छक्रस् ततस् तस्मै पन्नगायायुरुत्तमम् ।  
 न त्वेनममृतप्राशं चकार बलवृत्रहा ॥ २८ ॥
 </details>
 
@@ -783,7 +783,7 @@ Sumukha, having obtained that boon, became Sumukha (in reality) for his face was
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नारदस्त्वार्यकश्चैव कृतकार्यौ मुदा युतौ।  
+नारदस् त्वार्यकश् चैव कृतकार्यौ मुदा युतौ।  
 अभिजग्मतुरभ्यर्च्य देवराजं महाद्युतिम् ॥ ३० ॥
 </details>
 

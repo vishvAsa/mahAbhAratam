@@ -134,7 +134,7 @@ And Bhimasena, armed with a mace entirely of Saikya iron and embossed with gold,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदन्तरमथावृत्य कोटिकास्योऽभ्यहारयत् ।  
+तदन्तरमथावृत्य कोटिकास्यो ऽभ्यहारयत् ।  
 महता रथवंशेन परिवार्य वृकोदरम् ॥ ५ ॥
 </details>
 
@@ -164,7 +164,7 @@ But Kotikakhya, speedily surrounding Vrikodara with an array of mighty chariotee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्तितोमरनाराचैर्वीरबाहुप्रचोदितैः ।  
+शक्तितो-मर-नाराचैर् वीर-बाहु-प्रचोदितैः ।  
 कीर्यमाणोऽपि बहुभिर्न स्म भीमोऽभ्यकम्पत ॥ ६ ॥
 </details>
 
@@ -372,7 +372,7 @@ But Kunti's son, king Yudhishthira the just, seeing the foe approach so near, an
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स भिन्नहृदयो वीरो वक्त्राच्छोणितमुद्वमन्।  
+स भिन्नहृदयो वीरो वक्त्राच् छोणितमुद्वमन्।  
 पपाताभिमुखः पार्थं छिन्नमूल इव द्रुमः ॥ १४ ॥
 </details>
 
@@ -502,7 +502,7 @@ Suratha, the king of Trigartas, well-versed in elephant-charges, approaching the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नकुलस्त्वपभीस्तस्माद् रथाच्चर्मासिपाणिमान् ।  
+नकुलस्त्व् अपभीस् तस्माद् रथाच्चर्मासिपाणिमान् ।  
 उद्भ्रान्तं स्थानमास्थाय तस्थौ गिरिरिवाचलः ॥ १९ ॥
 </details>
 
@@ -534,7 +534,7 @@ But Nakula, little daunted at this, leaped out of his chariot, and securing a po
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सुरथस्तं गजवरं वधाय नकुलस्य तु।  
-प्रेषयामास सक्रोधमत्युच्छ्रितकरं ततः ॥ २० ॥
+प्रेषयामास स-क्रोधम् अत्य्-उच्छ्रित-करं ततः ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -720,7 +720,7 @@ That prince did not even perceive that his driver was killed by his strong-armed
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वादशानां तु सर्वेषां सौवीराणां धनंजयः।  
-चकर्त निशितैर्भल्लैर्धनूंषि च शिरांसि च ॥ २७ ॥
+चकर्त निशितैर् भल्लैर्धनूंषि च शिरांसि च ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -744,7 +744,7 @@ And seeing that prince without a driver turn his back, that foremost of smiters,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिबीनिक्ष्वाकुमुख्यांश्च त्रिगर्तान् सैन्धवानपि ।  
+शिबीनिक्ष्वाकु-मुख्यांश् च त्रिगर्तान् सैन्धवानपि ।  
 जघानातिरथः संख्ये बाणगोचरमागतान् ॥ २८ ॥
 </details>
 
@@ -814,7 +814,7 @@ And heads without trunks, and trunks without heads, lay covering the entire fiel
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्वगृध्रकङ्ककाकोलभासगोमायुवायसाः ।  
+श्व-गृध्रकङ्कका-कोल-भास-गोमायुवायसाः ।  
 अतृप्यंस्तत्र वीराणां हतानां मांसशोणितैः ॥ ३१ ॥
 </details>
 
@@ -871,7 +871,7 @@ And when Jayadratha, the king of Sindhu, saw that his warriors were slain, he be
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तस्मिन् संकुले सैन्ये द्रौपदीमवतार्य ताम्।  
-प्राणप्रेप्सुरुपाधावद् वनं येन नराधमः ॥ ३३ ॥
+प्राण-प्रेप्सुरुपाधावद् वनं येन नराधमः ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1051,7 +1051,7 @@ Why art thou bent upon this unprofitable business?'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्युक्तो भीमसेनस्तु गुडाकेशेन धीमता।  
-युधिष्ठिरमभिप्रेक्ष्य वाग्मी वचनमब्रवीत् ॥ ३९ ॥
+युधिष्ठिरम् अभिप्रेक्ष्य वाग्मी वचनमब्रवीत् ॥ ३९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1146,7 +1146,7 @@ That foolish king of Sindhu I shall not let alone as long as he lives, even if h
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हन्तव्यो महाबाहो दुरात्मापि स सैन्धवः।  
-दुःशलामभिसंस्मृत्य गान्धारीं च यशस्विनीम् ॥ ४३ ॥
+दुःशलाम् अभि-संस्मृत्य गान्धारीं च यशस्विनीम् ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1280,8 +1280,8 @@ And the king taking Krishna with him returned home, accompanied by his spiritual
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स प्रविश्याश्रमपदमपविद्धबृसीमठम् ।  
-मार्कण्डेयादिभिर्विप्रैरनुकीर्णं ददर्श ह ॥ ४८ ॥
+स प्रविश्याश्रमपदम् अपविद्ध-बृसीमठम् ।  
+मार्कण्डेयादिभिर् विप्रैर् अनुकीर्णं ददर्श ह ॥ ४८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1316,7 +1316,7 @@ And on entering the hermitage, he found it was laid over with seats for the asce
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रौपदीमनुशोचद्भिर्ब्राह्मणैस्तैः समाहितैः ।  
+द्रौपदीमनुशोचद्भिर् ब्राह्मणैस्तैः समाहितैः ।  
 समियाय महाप्राज्ञः सभार्यो भ्रातृमध्यगः ॥ ४९ ॥
 </details>
 
@@ -1428,9 +1428,9 @@ And the excellent princess Krishna entered the hermitage with the two brothers.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदमत्यद्‌भुतं चात्र चकार पुरुषोऽर्जुनः।  
-क्रोशमात्रगतानश्वान् सैन्धवस्य जघान यत् ॥ ५३ ॥  
-स हि दिव्यास्त्रसम्पन्नः कृच्छ्रकालेऽप्यसम्भ्रमः।  
-अकरोद् दुष्करं कर्म शरैरस्त्रानुमन्त्रितैः ॥ ५४ ॥
+क्रोश-मात्र-गतानश्वान् सैन्धवस्य जघान यत् ॥ ५३ ॥  
+स हि दिव्यास्त्रसम्पन्नः कृच्छ्र-काले ऽप्य् असम्भ्रमः।  
+अकरोद् दुष्करं कर्म शरैर् अस्त्रानुमन्त्रितैः ॥ ५४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -23,7 +23,7 @@ title_full = "178 जनककी उक्ति तथा राजा नह�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
+अत्राप्युदाहरन्तीमम् इतिहासं पुरातनम् ।  
 गीतं विदेहराजेन जनकेन प्रशाम्यता ॥ १ ॥
 </details>
 
@@ -114,7 +114,7 @@ In the connection is also cited the speech of Vodhya uttered in respect of this 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बोध्यं शान्तमृषिं राजा नाहुषः पर्यपृच्छत।  
-निर्वेदाच्छान्तिमापन्नं शास्त्रप्रज्ञानतर्पितम् ॥ ४ ॥
+निर्वेदाच् छान्तिम् आपन्नं शास्त्र-प्रज्ञानतर्पितम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -350,7 +350,7 @@ The snake, taking up his residence in another creature's abode, lives in felicit
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-इषुकारो नरः कश्चिदिषावासक्तमानसः ।  
+इषुकारो नरः कश्चिदिषावासक्त-मानसः ।  
 समीपेनापि गच्छन्तं राजानं नावबुद्धवान् ॥ १२ ॥
 </details>
 

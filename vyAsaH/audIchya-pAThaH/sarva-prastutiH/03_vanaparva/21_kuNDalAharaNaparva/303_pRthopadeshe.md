@@ -94,7 +94,7 @@ _वैशम्पायनजीने कहा—_ राजन्! सू�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुन्तिभोजं पुरा राजन् ब्राह्मणः पर्युपस्थितः।  
-तिग्मतेजा महाप्रांशुः श्मश्रुदण्डजटाधरः ॥ ४ ॥
+तिग्मतेजा महाप्रांशुः श्मश्रु-दण्ड-जटाधरः ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -118,8 +118,8 @@ Janamejaya said, "What was that secret which was not revealed to Karna by the de
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दर्शनीयोऽनवद्याङ्गस्तेजसा प्रज्वलन्निव ।  
-मधुपिङ्गो मधुरवाक् तपःस्वाध्यायभूषणः ॥ ५ ॥
+दर्शनीयो ऽनवद्याङ्गस्तेजसा प्रज्वलन्निव ।  
+मधुपिङ्गो मधुरवाक् तपः-स्वाध्याय-भूषणः ॥ ५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -343,7 +343,7 @@ It, therefore, behoveth thee to act in such a manner that my words may not be un
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्वयि वत्से पराश्वस्य ब्राह्मणस्याभिराधनम्।  
+त्वयि वत्से पराश्वस्य ब्राह्मणस्याभि-राधनम्।  
 तन्मे वाक्यममिथ्या त्वं कर्तुमर्हसि कर्हिचित् ॥ १४ ॥
 </details>
 
@@ -374,7 +374,7 @@ Do thou give him with alacrity whatever this reverend Brahmana possessed of asce
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अयं तपस्वी भगवान् स्वाध्यायनियतो द्विजः।  
-यद् यद् ब्रूयान्महातेजास्तत्तद् देयममत्सरात् ॥ १५ ॥
+यद् यद् ब्रूयान् महा-तेजास् तत् तद् देयममत्सरात् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -444,7 +444,7 @@ It was for their disregard of Brahmanas that were deserving of honour that the m
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सोऽयं वत्से महाभार आहितस्त्वयि साम्प्रतम्।  
-त्वं सदा नियता कुर्या ब्राह्मणस्याभिराधनम् ॥ १८ ॥
+त्वं सदा नियता कुर्या ब्राह्मणस्याभि-राधनम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -510,7 +510,7 @@ And, O thou of faultless limbs, in the city of the interior of my palace, on acc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्यतुष्टो जनोऽस्तीह पुरे चान्तःपुरे च ते।  
-सम्यग्वृत्त्यानवद्याङ्गि तव भृत्यजनेष्वपि ॥ २१ ॥
+सम्यग्-वृत्त्यानवद्याङ्गि तव भृत्यजनेष्वपि ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

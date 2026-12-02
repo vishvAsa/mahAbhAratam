@@ -94,7 +94,7 @@ And Satyaki, and Chekitana, and Dhrishtadyumna. the son of Prishata, and Kuntibh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-समीपे वर्तमानांस्तान् भारद्वाजोऽतिवीर्यवान् ।  
+समीपे वर्तमानांस्तान् भारद्वाजो ऽतिवीर्यवान् ।  
 असम्भ्रान्तः शरौघेण महता समवारयत् ॥ ७ ॥
 </details>
 
@@ -174,7 +174,7 @@ And Satyaki, and Chekitana, and Dhrishtadyumna. the son of Prishata, and Kuntibh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमायान्तमभिक्रुद्धं द्रोणं दृष्ट्वा युधिष्ठिरः।  
+तम् आयान्तम् अभिक्रुद्धं द्रोणं दृष्ट्वा युधिष्ठिरः।  
 बहुधा चिन्तयामास द्रोणस्य प्रतिवारणम् ॥ ११ ॥
 </details>
 
@@ -231,7 +231,7 @@ At last, regarding Drona incapable of being resisted by any one else, Yudhishthi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वासुदेवादनवरं फाल्गुनाच्चामितौजसम् ।  
-अब्रवीत् परवीरघ्नमभिमन्युमिदं वचः ॥ १३ ॥
+अब्रवीत् पर-वीरघ्नमभिमन्युम् इदं वचः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -366,8 +366,8 @@ O mighty-armed one, no fifth person can be found (to achieve that teat).
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-द्रोणस्य दृढमत्युग्रमनीकप्रवरं युधि ।  
-पितॄणां जयमाकाङ्क्षन्नवगाहेऽविलम्बितम् ॥ १८ ॥
+द्रोणस्य दृढमत्युग्रम् अनीक-प्रवरं युधि ।  
+पितॄणां जयमाकाङ्क्षन्नवगाहे ऽविलम्बितम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -684,8 +684,8 @@ _युधिष्ठिरने कहा—_ सुभद्रानन्�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रक्षितं पुरुषव्याघ्रैर्महेष्वासैर्महाबलैः ।  
-साध्यरुद्रमरुत्तुल्यैर्वस्वग्न्यादित्यविक्रमैः ॥ ३० ॥
+रक्षितं पुरुष-व्याघ्रैर् महेष्वासैर् महा-बलैः ।  
+साध्य-रुद्र-मरुत्तुल्यैर्वस्वग्न्य्-आदित्य-विक्रमैः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

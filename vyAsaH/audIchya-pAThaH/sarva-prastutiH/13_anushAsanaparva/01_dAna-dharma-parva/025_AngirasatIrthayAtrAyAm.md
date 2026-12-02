@@ -250,7 +250,7 @@ The very many rivers that flowing through Kasmira, fall into the great river cal
 
 पुष्करं च प्रभासं च नैमिषं सागरोदकम्।  
 देविकामिन्द्रमार्गं च स्वर्णबिन्दुं विगाह्य च ॥ ९ ॥  
-विबोध्यते विमानस्थः सोऽप्सतेभिरभिष्टुतः ।
+विबोध्यते विमानस्थः सो ऽप्सतेभिरभिष्टुतः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -378,7 +378,7 @@ Bathing in Gangadwara and Kusavarta and Vilwaka in the Nita mountains, as also i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपां ह्रद उपस्पृश्य वाजिमेधफलं लभेत्।  
-ब्रह्मचारी जितक्रोधः सत्यसंधस्त्वहिंसकः ॥ १४ ॥
+ब्रह्मचारी जितक्रोधः सत्य-संधस् त्वहिंसकः ॥ १४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -821,7 +821,7 @@ By repairing to the retreat that is known by the name of Samya and residing ther
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्यामायास्त्वाश्रमं गत्वा उषित्वा चाभिषिच्य च।  
-एकपक्षं निराहारस्त्वन्तर्धानफलं लभेत् ॥ ३० ॥
+एकपक्षं निराहारस्त्व् अन्तर्धान-फलं लभेत् ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -853,7 +853,7 @@ By repairing to the retreat that is known by the name of Samya and residing ther
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-कौशिकीं तु समासाद्य वायुभक्षस्त्वलोलुपः।  
+कौशिकीं तु समासाद्य वायु-भक्षस्त्वलोलुपः।  
 एकविंशतिरात्रेण स्वर्गमारोहते नरः ॥ ३१ ॥
 </details>
 
@@ -1189,7 +1189,7 @@ Bathing in Visala in Karavirapura and offering oblations of water unto one's Pit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुनरावर्तनन्दां च महानन्दां च सेव्य वै।  
-नन्दने सेव्यते दान्तस्त्वप्सरोभिरहिंसकः ॥ ४५ ॥
+नन्दने सेव्यते दान्तस्त्व् अप्सरोभिरहिंसकः ॥ ४५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1293,7 +1293,7 @@ Bathing in the tirtha called Maha-hrada with a purified heart and after observin
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विन्ध्ये संताप्य चात्मानं सत्यसंधस्त्वहिंसकः।  
+विन्ध्ये संताप्य चात्मानं सत्य-संधस् त्वहिंसकः।  
 विनयात्तप आस्थाय मासेनैकेन सिध्यति ॥ ४९ ॥
 </details>
 
