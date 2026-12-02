@@ -39,3 +39,13 @@ Troubled by the wants of the body he acts under pressure to keep himself alive. 
 He forgets everything. He is negligent and indolent. He is just in a stage higher than lifeless matter.He who is under the grip of heedlessness (Pramada) is not able to discriminate between the eternal and the noneternal. This is an enemy of illumination; the effect of Sattva. He who is overpowered by laziness (Alasya) is not able to exert.
 This is an enemy of Pravritti; the effect of Rajas. Sleep (Nidra) is LayaVritti; (a state of absorption into ignorance) which is dependent on Tamas. This is the enemy of the works done by Sattva and Rajas.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But know Tamas to be born of ignorance and deluding all embodied beings; it binds fast, O descendant of Bharata, through inadvertence, laziness and sleep.
+</details>
+
+<details><summary>Telang</summary>
+
+Darkness (you must) know to be born of ignorance, it deludes all embodied (selfs). And that, O descendant of Bharata! binds down (the self) with heedlessness, indolence, and sleep.
+</details>

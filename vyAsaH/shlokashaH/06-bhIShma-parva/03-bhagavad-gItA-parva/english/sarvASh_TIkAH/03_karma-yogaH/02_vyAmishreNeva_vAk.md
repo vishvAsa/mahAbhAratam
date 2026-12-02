@@ -36,3 +36,13 @@ understanding; मोहयसि (Thou) confusest; इव as it were; मे my
 (the good or the highest); अहम् I; आप्नुयाम् may attain.Commentary Arjuna says to Lord Krishna; Tecah me one of the two; knowledge or action; by which I may attain to the highest good or bliss or Moksha.
 (Cf.V.I).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By (these) apparently conflicting words You seem to confuse my understanding; tell (me) definitely that one thing by which I can attain final beatitude.
+</details>
+
+<details><summary>Telang</summary>
+
+You seem, indeed, to confuse my mind by equivocal words. Therefore, declare one thing determinately, by which I may attain the highest good.
+</details>

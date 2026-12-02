@@ -23,3 +23,8 @@ title = "01 श्री भगवानुवाच"
 प्रधानस्यैवोपलक्षणत्वोपपत्तेर्नोपवासादीति भावेन सप्रमाणकमाह -- **तप**
 इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Absence of fear, serenity of mind, steadfast pursuit of knowledge, charity, restraint of the senses, sacrificing, the study of Vedas, austerity, uprightness;
+</details>

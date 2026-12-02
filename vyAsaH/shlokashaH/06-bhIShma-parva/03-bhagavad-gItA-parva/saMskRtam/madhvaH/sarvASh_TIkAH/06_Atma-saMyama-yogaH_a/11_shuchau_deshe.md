@@ -16,3 +16,8 @@ title = "11 शुचौ देशे"
 सामान्यशब्दोऽपि प्रकरणाद्विशेषेऽवतिष्ठते इत्यर्थः। आत्मशब्दस्यात्र
 विवक्षितमर्थमाह **आत्मानमि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In some hallowed spot having for himself adopted a firm seat which is neither too high nor too low, with cloth, deer-skin and Darbha-grass spread one over the other.
+</details>

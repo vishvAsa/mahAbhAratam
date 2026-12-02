@@ -15,3 +15,8 @@ title = "35 श्रेयान्स्वधर्मो विगुणः"
 स्मारितं द्वितीयमाक्षेपमाशङ्क्य परिहरतीत्यर्थः। यद्यपि कर्म कर्तव्यं
 तथापि उग्रमवर्जनीयरागद्वेषं न कुर्यामिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+More meritorious is one's own duty, be it defective, than the duty of another that is well discharged; better to die doing one's own duty; the duty of another brings fear.
+</details>

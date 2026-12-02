@@ -16,3 +16,8 @@ title = "22 यदृच्छालाभसन्तुष्टो"
 इति जिज्ञासायामिति शेषः। व्याख्यानव्याख्येयत्वेन न पुनरुक्तिदोष
 इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is satisfied with what he gets by chance, who is beyond the pairs of opposites and free from envy; being equal in success and failure, he is not bound though he may perform.
+</details>

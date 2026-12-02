@@ -35,3 +35,13 @@ desire; ते Thy; रूपम् form; ऐश्वरम् sovereign; प�
 that of Vishnu as possessed of infinite knowledge; sovereignty; power;
 strength; prowess and splendour.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+What You say about Yourself, O great Lord, is just so; O best of persons, I desire to see Your Divine form.
+</details>
+
+<details><summary>Telang</summary>
+
+O highest lord! what you have said about yourself is so. I wish, O best of beings! to see your divine form.
+</details>

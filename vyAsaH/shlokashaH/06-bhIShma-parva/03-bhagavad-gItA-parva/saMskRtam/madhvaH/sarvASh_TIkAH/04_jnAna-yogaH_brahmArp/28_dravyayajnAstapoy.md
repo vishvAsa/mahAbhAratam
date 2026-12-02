@@ -20,3 +20,8 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 तपोयज्ञत्वं किं न स्यात् इत्यत आह **तदर्पण एवे**ति। अनेनैव प्रकारेण
 यज्ञत्वसम्पादनं नान्यथेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Yet others are who perform sacrifice with substances, the sacrifice of austerity, the sacrifice of meditation, the sacrifice of studying the Vedas and of acquiring knowledge; all who make great efforts possess self-control and fulfil difficult vows.
+</details>

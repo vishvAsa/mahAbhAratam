@@ -37,3 +37,13 @@ among the senses I am the mind; and I am intelligence among living beings.
 viz.; ear; skin; eye; tongue and nose and the five KarmaIndriyas or organs of action; viz.; speech; hands; feet; genitals and anus. The mind is regarded as the eleventh sense. As the senses cannot function without the help of the mind; the mind is regarded as the chief among the senses.Chetana Intelligence is that state of intellect which is manifest in the aggregate of the body and the senses.That which illumines all;
 from the intellect down to the grossest object; is called Chetana.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Vedas I am the Sāma Veda, of the gods I am Indra, of the senses I am the mind, and in beings I am consciousness.
+</details>
+
+<details><summary>Telang</summary>
+
+Among the Vedas, I am the Sâma-veda. I am Indra among the gods. And I am mind among the senses. I am consciousness in (living) beings.
+</details>

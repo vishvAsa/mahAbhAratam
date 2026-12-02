@@ -37,3 +37,8 @@ disrespected; असि (Thou) art; विहारशय्यासनभो�
 while sitting or at meals; एकः (when) one; अथवा or; अपि even; अच्युत O Krishna; तत् so; समक्षम् in company; तत् that; क्षामये implore to forgive; त्वाम् Thee; अहम् I; अप्रमेयम् immeasurable.Commentary Arjuna;
 beholding the Cosmic Form of Lord Krishna; seeks forgiveness for his past familiar conduct. He says; I have been stupid. I have treated Thee with familiarity; not knowing Thy greatness. I have taken Thee as my friend on account of misconception. I have behaved badly with Thee. Thou art the origin of this universe and yet I have joked with Thee. I have taken undue liberties with Thee. Kindly forgive me; O Lord.Tat All those offences.Achyuta He who is unchanging.In company In the presence of others.Aprameyam Immeasurable. He Who has unthinkable glory and splendour.
 </details>
+
+<details><summary>Telang</summary>
+
+'O friend!'--thinking you to be (my) friend, and not knowing your greatness (as shown in) this (universal form), or through friendliness, or incautiously; and whatever disrespect I have shown you for purposes of merriment, on (occasions of) play, sleep, dinner, or sitting (together), whether alone or in the presence (of friends),--for all that, O undegraded one! I ask pardon of you who are indefinable.
+</details>

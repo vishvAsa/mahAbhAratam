@@ -25,3 +25,8 @@ is other than this Imperishable' (15.16 - 17). But in the teaching in Aksara-vid
 (Mun. U., 1.5) the entity that is designated by the term Aksara is
 Supreme Brahman Himself; for He is the source of all beings, etc. Greater is the difficulty of those whose minds are attached to the unmanifest. The path of the unmanifest is a psychosis of the mind with the unmanifest as its object. It is accomplished with difficulty by embodied beings, who have misconceived the body as the self. For, embodied beings mistake the body for the self. The superiority of those who adore the Supreme Being is now stated clearly:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Restraining well the group of senses, equal-minded everywhere, and well-disposed towards all beings, also reach Me.
+</details>

@@ -38,3 +38,13 @@ senses; mind; etc.; are formed. The man who is deluded by egoism identifies the 
 He; therefore; thinks through ignorance; I am the doer. In reality the Gunas of Nature perform all actions.
 (Cf.III.29V.9IX.9;10XIII.21;24;30;32XVIII.13;14).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Actions are done in all cases by the Gunas of Prakriti. He whose mind is deluded through egoism thinks, 'I am the doer'.
+</details>
+
+<details><summary>Telang</summary>
+
+He whose mind is deluded by egoism thinks himself the doer of the actions, which, in every way, are done by the qualities of nature.
+</details>

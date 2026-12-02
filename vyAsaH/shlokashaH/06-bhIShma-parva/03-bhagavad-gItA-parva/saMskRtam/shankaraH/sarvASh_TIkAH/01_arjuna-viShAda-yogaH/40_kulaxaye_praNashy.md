@@ -56,3 +56,19 @@ starts from 2.10.
 
 [[२५]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+On the extinction of a family, the immemorial dharmas of that family disappear. When the dharmas disappear, impiety (adharma) overtakes the whole family. footnote{Of the destroyed (according to some); of the destroyer (according to some others).}
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कुलक्षय इत्यादि पञ्चभिः । अत्र कुलपदेन कुलसंबन्धिनः पुरुषा लक्ष्यन्ते । कुलक्षये कुलधर्मप्रवर्तकपुरुषक्षये सति सनातना वंशपारम्पर्येणागताः कुलधर्माः कुलानुरूपेण जात्यनुरूपेण च कर्तव्या आचारविशेषाः प्रणश्यन्ति प्रवर्तकाभावात्प्रकर्षेण नश्यन्ति । धर्मे कुलाचारे जात्याचारे च नष्टे स्वरूपेणादर्शनं गते सति कृत्स्नं कुलमधर्मस्त्वनाचारोऽप्यभिभवति । शिक्षकाभावादभितः कुले त्वनाचार एवाभिवर्धते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कुलक्षय इति । पारंपर्यक्रमेणागतत्वात्सनातना अग्निहोत्रादयः कुलधर्माः कुलक्षये सति प्रणश्यन्ति । धर्मे नष्टे सति कृत्स्नं कुलमपि अधर्मो ऽभिभवति उत, व्याप्नोति खल्वित्यर्थः ।  
+कुलस्याधर्मभूयिष्ठत्वे को दोष इति तत्राह—
+</details>

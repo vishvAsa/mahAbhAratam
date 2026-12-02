@@ -31,3 +31,8 @@ title = "06 कर्मेन्द्रियाणि संयम्य"
 पृथगुक्तत्वात् सामान्यशब्दोऽपि विशेषो व्यवस्थापितः। न चात्र तथाविधं
 किञ्चिदस्तीति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who controlling the organs of action remains thinking in the mind of the objects of sense,—he is entirely in a delusion and is called a hypocrite.
+</details>

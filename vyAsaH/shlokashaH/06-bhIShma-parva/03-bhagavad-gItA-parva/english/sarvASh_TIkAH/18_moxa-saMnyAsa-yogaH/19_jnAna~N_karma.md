@@ -35,3 +35,13 @@ of three kinds; एव only; गुणभेदतः according to the distincti
 प्रोच्यते are declared; गुणसंख्याने in the science of Gunas (Sankhya philosophy); यथावत् duly; श्रृणु hear; तानि them; अपि also.Commentary The three alities overpower the whole of creation with their special nature and bring it entirely under their control. The nature of action;
 the actor and his knowledge are threefold according to the Gunas that is predominant. If all the three are Sattvic; then the action will not bind the man.Karta The doer of the actions.The science of the Gunas here referred to is Kapilas system of philosophy. Though the Sankhya system is opposed to Vedanta with reference to the Supreme Truth; viz.; the oneness or nonduality of Brahman; yet it is an authority on the science of the Gunas.I shall describe knowledge; action and actor; as also their various distinctions caused by different Gunas; scientifically and rationally. Hear My teachings; O Arjuna; with rapt attention. You will be immensely benefited.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowledge, action and agent are declared in the science of the Gunas to be of three kinds only, according to the distinction of the Gunas; of them also hear duly.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowledge and action and agent are declared in the enumeration of qualities (to be) of three classes only, according to the difference of qualities. Hear about these also as they really are.
+</details>

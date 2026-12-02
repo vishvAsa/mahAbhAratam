@@ -35,3 +35,13 @@ therefore; अस्मि (I) am; लोके in the world; वेदे in th
 प्रथितः declared; पुरुषोत्तमः the Highest Purusha.Commentary Purushottama is a wellknown name of the Lord. The name is ite appropriate as He is the supreme Purusha.Kshara The perishable -- the tree of Samsara.Akshara The imperishable -- the seed of the tree of Samsara.Because I excel the perishable (the tree of illusory Samsara)
 and am more excellent also than the imperishable (the seed of the tree of the illusory Samsara) and because I am thus superior to the perishable and the imperishable; I am proclaimed in the world and in the Vedas as the highest Purusha. Devotees know Me as such. Poets also describe Me as such.I am beyond all limitations. There is no trace of dualism in Me. Therefore; I am called by all and by the scriptures the highest Purusha.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Since I am beyond the perishable and even excel the imperishable, therefore I am well known in this world and in the Vedas as the supreme Being (Purushottama).
+</details>
+
+<details><summary>Telang</summary>
+
+And since I transcend the destructible, and since I am higher also than the indestructible, therefore am I celebrated in the world and in the Vedas as the best of beings.
+</details>

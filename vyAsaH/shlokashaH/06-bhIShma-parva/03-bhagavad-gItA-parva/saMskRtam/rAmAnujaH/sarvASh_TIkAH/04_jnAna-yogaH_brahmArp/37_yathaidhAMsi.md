@@ -16,3 +16,8 @@ title = "37 यथैधांसि"
 
 4.37 The fire of knowledge concerning the real nature of the self reduces to ashes the collection of endless Karmas accumulated from beginningless times, just as a well-kindled fire reduces to ashes a bundle of firewood.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Like the kindled fire, Arjuna!, consuming a heap of sticks, the fire of wisdom reduces all action to ashes’, In the manner that fire, well-kindled, burns up a faggot of sticks, the fire of wisdom relating to true ātma-nature reduces all the long-accumulated mass of sin, attaching itself to jīvātma, into ashes.
+</details>

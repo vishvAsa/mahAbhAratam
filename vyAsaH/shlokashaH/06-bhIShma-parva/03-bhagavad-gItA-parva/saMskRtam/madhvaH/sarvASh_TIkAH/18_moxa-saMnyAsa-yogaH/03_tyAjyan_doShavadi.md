@@ -23,3 +23,8 @@ title = "03 त्याज्यन् दोषवदित्येके"
 किन्त्वापापप्रतीतिमपेक्ष्य सन्देहबीजत्वेन विप्रतिपत्तिरियमुद्भावितेति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Some of the wise say that the action (Karma) as entailing evil, ought to be given up; and others say that sacrifice, charity (gift), austerity and Karma ought not to be omitted.
+</details>

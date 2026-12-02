@@ -156,3 +156,8 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 ग्राह्यम्;तदीयोऽहं इत्युक्तत्वात्। एवशब्दस्त्वैक्यस्य व्यवच्छेदार्थः।
 एतेनक्षेत्रज्ञं चापि मां विद्धि \[13।3\] इत्यादेरपव्याख्यानमपास्तं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who knows this Purusha and Prakriti together with their characteristics, in whatever state he may be,—he is not born again.
+</details>

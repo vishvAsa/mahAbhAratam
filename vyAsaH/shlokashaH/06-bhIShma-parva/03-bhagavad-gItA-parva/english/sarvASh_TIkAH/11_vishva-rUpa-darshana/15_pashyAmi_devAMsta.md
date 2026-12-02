@@ -38,3 +38,14 @@ divine.Commentary Arjuna describes his own experience of the Cosmic Form in this
 the fourfaced; the Lord of all creatures; is seated in the centre of the earthlotus on the Meru which forms the thalamus as it were of the earthlotus.Sages; such as Vasishtha. Serpents; such as Vasuki.Moreover
 --
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: In Your body, O Lord, I see the gods, as also all the hosts of various beings, Brahmā, the ruler seated on his lotus-seat, all the heavenly sages and serpents.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+O god! I see within your body the gods, as also all the groups of various beings; and the lord Brahman seated on (his) lotus seat, and all the sages and celestial snakes.
+</details>

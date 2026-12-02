@@ -50,3 +50,8 @@ title = "14 अन्नाद्भवन्ति भूतानि"
 तत्राह **यज्ञ** इति। इतरक्रिया यज्ञाङ्गभूता। अपूर्वाङ्गीकारे रूढित्यागेन
 लक्षणाश्रयणं स्यात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+A. From food proceed the beings; from Parjanya issues food; from Yagna (sacrifice) comes forth Parjanya; and Yagna is the product of duties.
+</details>

@@ -27,3 +27,8 @@ title = "09 न च"
 \[भ.नी.श.92\] इत्यादि तन्निरासाय श्रुत्युपपत्ती प्राह -- **न कर्मणे**ति।
 नियामयति नियच्छति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And those acts do not bind Me down, O Dhananjaya,—Me who sit as if indifferent, unattached to those acts.
+</details>

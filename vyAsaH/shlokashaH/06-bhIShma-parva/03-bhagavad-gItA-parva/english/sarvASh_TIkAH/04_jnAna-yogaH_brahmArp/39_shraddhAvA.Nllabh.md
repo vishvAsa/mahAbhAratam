@@ -37,3 +37,13 @@ knowledge; लब्ध्वा having obtained; पराम् supreme; श�
 who constantly serves his Guru and hears his teachings; who has subdued the senses surely gets the knowledge and ickly attains the supreme peace or salvation (Moksha). All the above three alifications are indispensable for an aspirant if he wants to attain to the supreme peace of the Eternal ickly. One alifiaction alone will not suffice.
 (Cf.X.10;11)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man of faith, zeal, and self-control attains knowledge; having attained knowledge, he immediately attains supreme Peace.
+</details>
+
+<details><summary>Telang</summary>
+
+He who has faith, whose senses are restrained, and who is assiduous, obtains knowledge. Obtaining knowledge, he acquires, without delay, the highest tranquillity.
+</details>

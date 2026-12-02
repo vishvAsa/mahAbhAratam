@@ -34,3 +34,13 @@ nor are they affected when it is dissolved.
 My; साधर्म्यम् unity; आगताः have attained to; सर्गे at the time of creation; अपि also; न not; उपजायन्ते are born; प्रलये at the time of dissolution; न not; व्यथन्ति are (they) disturbed; च and.Commentary Having resorted to this knowledge they (the sages) are assimilated into My own nature. They have attained to My Being. They have become identical with Me. They live in Me with no thought of thou or I. They go beyond birth and death. There is no birth for them when creation begins and there is no death for them at the time of dissolution. Having reached Me they attain eternity; immortality and perfection. Having become identical with Me through the attainment of the knowledge of the Self by practising the necessary means; they are neither born at the time of creation nor are they disited at the time of dissolution.
 Knowledge of the Self is eulogised by the Lord in this verse.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By resorting to this knowledge they, having attained to My nature, are not reborn even at the time of creation nor are they distressed at the time of dissolution.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who, resorting to this knowledge, reach assimilation with my essence, are not born at the creation, and are not afflicted at the destruction (of the universe).
+</details>

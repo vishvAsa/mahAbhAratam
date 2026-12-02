@@ -31,3 +31,8 @@ title = "18 कर्मण्यकर्म यः"
 गौणं व्याख्याति **सर्वे**ति। सर्वस्याश्वमेधादेः। कृत्स्नकर्मणां फलस्य
 ज्ञानस्य मोक्षस्य प्राप्तप्रायत्वादित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In activity he who sees the absence of activity and in the absence of activity he who sees activity—amongst men he is full of wisdom, he has achieved the Yoga and has performed all the duties.
+</details>

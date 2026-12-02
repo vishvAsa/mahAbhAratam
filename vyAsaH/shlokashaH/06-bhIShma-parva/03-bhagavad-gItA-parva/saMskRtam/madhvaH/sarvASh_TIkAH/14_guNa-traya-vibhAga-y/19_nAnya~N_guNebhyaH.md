@@ -18,3 +18,8 @@ title = "19 नान्यङ् गुणेभ्यः"
 कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति
 वाक्यशेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When the seer (Jiva) clearly perceives that nothing else than the Trigunas is the modifying cause and also that (i.e., Myself) which is the cause higher than the Trigunas, he attains to the state of being in Me.
+</details>

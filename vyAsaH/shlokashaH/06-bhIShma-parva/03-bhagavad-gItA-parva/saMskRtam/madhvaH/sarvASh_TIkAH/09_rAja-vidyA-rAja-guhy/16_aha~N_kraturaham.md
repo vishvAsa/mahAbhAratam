@@ -17,3 +17,8 @@ title = "16 अहङ् क्रतुरहम्"
 इत्यादेरिव द्रष्टव्यम्। क्रतवः इति क्रतुयज्ञशब्दयोरर्थभेदमाह।
 सामान्यविशेषभावेन भेद इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I, the Kratu ; I, the Yagna ; Swadha am I ; I am the herb ; I, the sacred text ; I, also the butter ; I am the fire ; I, the offering.
+</details>

@@ -60,3 +60,8 @@ title = "32 श्री भगवानुवाच"
 प्रत्यनीकेष्विति बहुवचनं कथं इत्यत आह -- **अक्षौहिणीति**। भेदेन
 बहुत्वेन।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: I am Kâla, the destroyer of the world, perfect and all-pervading; to destroy these people I have come here; except thee all these will cease to be, viz., the warriors who are arrayed in the opposing armies.
+</details>

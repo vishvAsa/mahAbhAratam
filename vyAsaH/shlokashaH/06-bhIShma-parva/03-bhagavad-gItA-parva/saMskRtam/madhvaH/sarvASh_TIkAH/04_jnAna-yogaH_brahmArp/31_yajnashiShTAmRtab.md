@@ -22,3 +22,8 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 इति पृथक् यज्ञो ज्ञातव्यः। इदमेवास्तु व्याख्यानं श्रौतत्वात्किं
 पूर्वेणेत्यत आह **अन्यदपी**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who eat of the Amrita remains of what has been offered (to the gods) in sacrifice, reach the eternal Brahman. But, for the non-sacrificer this world does not exist, Oh the best of the Kurus, much less the other.
+</details>

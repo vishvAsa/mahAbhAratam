@@ -77,3 +77,8 @@ in the condition of effect when It has the form of gods etc. As It cannot posses
 (Tai. U., 2.7.1) and 'Verily, this (brahman) was then undifferntiated.
 It became differentiated by names and forms' (Br. U., 1.4.7). The self's conditions as effect and cause have arisen on account of veiling by Avidya or ignorant in the form of Karma. It is not an expression of Its real nature. So, the terms 'being' and 'non-being' do not signify the nature of the self, If it is argued that, in the passage 'In the beginning, verily, this (Brahman) was non-existence' (Tai. U., 2.7.1), it is the Supreme Brahman in the state of cause that is described - even then it can be pointed out that the Supreme Brahman in causal condition has, for His body, the conscient and non-conscient entities in a subtle state, incapable of being differentiated by names and forms. Such a description is therefore valid. On the same principle the nature of Ksetra (body) and Ksetrajna (individual self) in the state of cause can also be indicated by the term 'non-being'. But this condition of the individual self has arisen due to Karma and such descriptions as 'being' and 'non-being' are applicable to the self only in the state of bondage. Its pure form cannot be signified by the terms 'being' and 'non-being'.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Everywhere hands and feet, that (kshetrajña, is); eyes, heads and faces everywhere, and all-hearing; abides in the world encompassing all.’
+</details>

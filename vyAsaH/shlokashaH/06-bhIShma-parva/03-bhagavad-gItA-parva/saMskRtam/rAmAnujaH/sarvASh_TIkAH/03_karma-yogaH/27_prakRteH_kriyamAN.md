@@ -102,3 +102,8 @@ title = "27 प्रकृतेः क्रियमाणानि"
 (Ahankara), that one who is ignorant of the real nature of the self,
 thinks, 'I am the doer' with regard to the activities that are really being done by the Gunas of Prakrti.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+All kinds of activities are born of the guṇāsfootnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} of matter. Whoso is deluded with the egoistic notion (ahaṅkāra),footnote{Means pride, or intumescence of selfness, egoism or egotism. Ahaṅkāra, here means the deluded notion that what is not-self (body) is self (ātma).} thinks, ‘I am the doer.’
+</details>

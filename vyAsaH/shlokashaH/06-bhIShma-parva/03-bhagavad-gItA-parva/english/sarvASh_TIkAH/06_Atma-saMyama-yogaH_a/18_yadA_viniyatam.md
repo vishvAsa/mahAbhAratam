@@ -34,3 +34,13 @@ title = "18 यदा विनियतम्"
 उच्यते is said; तदा then.Commentary Perfectly controlled mind The mind with onepointedness.When all desires for the objects of pleasure seen or unseen die; the mind becomes very peaceful and rests steadily in the Supreme Self within. As the Yogi is perfectly harmonised; as he has attained to oneness with the Self and as he has become identical with Brahman; sense phenomena and bodily affections do not disturb him. He is conscious of his immortal; imperishable and invincible nature.Yukta means united (with the Self) or harmonised or balanced. Without union with the Self neither harmony nor balance nor Samadhi is possible.
 (Cf.V.23VI.8)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When the mind, well-controlled, remains fixed in the Self alone, and one is free from craving for all enjoyments, then one is said to have attained Yoga.
+</details>
+
+<details><summary>Telang</summary>
+
+When (a man's) mind well restrained becomes steady upon the self alone, then he being indifferent to all objects of desire, is said to be devoted.
+</details>

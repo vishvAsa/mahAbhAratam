@@ -34,3 +34,17 @@ according to battalions; and all you generals about Bheeshma.
 according to division; अवस्थिताः being stationed; भीष्मम् Bhishma; एव
 alone; अभिरक्षन्तु protect; भवन्तः ye; सर्वे all; एव even; हि indeed.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"(Therefore) do you all, keeping to your respective stations, at all approaches to the army, protect Bhishma alone on all sides.
+</details>
+
+<details><summary>Telang</summary>
+
+And therefore do ye all, occupying respectively the positions assigned to you, protect Bhîshma only.' [^telang_1_p3_n1] [^telang_1_p3_n2]
+
+[^telang_1_p3_n1]: The original word means, according to Srîdhara, 'the ways of entrance into a Vyûha or phalanx.'
+
+[^telang_1_p3_n2]: Who, as generalissimo, remained in the centre of the army.
+</details>

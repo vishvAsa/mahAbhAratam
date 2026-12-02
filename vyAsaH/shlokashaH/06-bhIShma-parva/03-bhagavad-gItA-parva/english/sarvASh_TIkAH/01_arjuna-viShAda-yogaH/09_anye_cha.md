@@ -35,3 +35,8 @@ who possess various kinds of weapons and missiles, (and) all of whom are skilled
 armed with various weapons and missiles; सर्वे all; युद्धविशारदाः
 wellskilled in battle.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"And many other heroes as well are there, determined to give up their lives for my sake, wielding various (kinds of) weapons for attack, all dexterous in battle.
+</details>

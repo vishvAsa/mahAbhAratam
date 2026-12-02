@@ -36,3 +36,13 @@ not the wise. If any man knows one, he enjoys the fruit of both.
 सम्यक् truly; उभयोः of both; विन्दते obtains; फलम् fruit.Commentary Children the ignorant people who have no knowledge of the Self; and who have only a theoretical knowledge of the scriptures.Children or ignorant people only say that knowledge and the performance of action are different and produce distinct and opposite results. But the wise who have the knowledge of the Self say that they produce the same result only; viz.; Moksha or liberation. He who is duly established in,one; he who truly lives in one; Sankhya or Yoga; obtains the fruits of both.
 Therefore there is no diversity in the result or the fruit. This is the gist of this verse. (Cf.VI.2)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The ignorant say that knowledge and (selfless) action are different, (but) not the wise; practising thoroughly even one, a person attains to the fruit of both.
+</details>
+
+<details><summary>Telang</summary>
+
+Children--not wise men--talk of sankhya and yoga as distinct. One who pursues either well obtains the fruit of both.
+</details>

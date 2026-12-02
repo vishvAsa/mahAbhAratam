@@ -35,3 +35,13 @@ Of generals, I am Skanda. Of reservoirs of water, I am the ocean.
 among generals; अहम् I; स्कन्दः Skanda; सरसाम् among lakes; अस्मि (I)
 am; सागरः the ocean.Commentary Brihaspati is the chif priest of the gods. He is the househld priest of Indra.Skanda is Kartikeya or Lord Subramanya. He is the general of the hosts of the gods.Of things holding water -- natural reservoirs or lakes -- I am the ocean.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know that I am Brihaspati, the foremost among priests, O Pārtha; of army leaders I am Skanda, of natural reservoirs I am the ocean.
+</details>
+
+<details><summary>Telang</summary>
+
+And know me, O Arguna! to be Brihaspati, the chief among domestic priests. I am Skanda among generals. I am the ocean among reservoirs of water.
+</details>

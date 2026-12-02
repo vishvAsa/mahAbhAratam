@@ -41,3 +41,13 @@ Sanatkumara and Sanatsujata); as well as the four Manus of the past ages known a
 men; the present inhabitants of this world; are the sons of Manu. The Manus are the mindborn sons of God. These creatures which consist of the moving and the unmoving beings are born of the seven great sages and the four Manus. The great sages were original teaches of BrahmaVidya or the ancient wisdom of the Upanishads. The Manus were the rulers of men. They framed the code or rules of conduct or the laws of Dharma for the guidance and uplift of humanity.The seven great sages represent the seven planes also. In the macrocosm; Mahat or cosmic Buddhi; Ahamkara or the cosmic egoism and the five Tanmatras or the five rootelements of which the five great elements; viz.; earth; water; fire; air and ether are the gross forms; represent the seven great sages. This gross universe with the moving and the unmoving beings and the subtle inner world have come out of the above seven principles. In mythology or the Puranic terminology these seven principles have been symbolised and give human names. Bhrigu; Marichi; Atri; Pulastya; Pulaha; Kratu and Vasishtha are the seven great sages.In the microcosm; Manas (mind);
 Buddhi (intellect); Chitta (subconsciousness) and Ahamkara (egoism) have been symbolised as the four Manus and given human names. The first group forms the base of the macrocosm. The second group forms the base of the microcosm (individuals). These two groups constitute this vast universe of sentient life.Madbhava with their being in Me; of My nature.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The seven great sages, the earlier four, and also the Manus, were born of My mind endowed with My essence—whose progeny are these in the world.
+</details>
+
+<details><summary>Telang</summary>
+
+The seven great sages, and likewise the four ancient Manus, whose descendants are (all) these people in the world, were all born from my mind, (partaking) of my powers.
+</details>

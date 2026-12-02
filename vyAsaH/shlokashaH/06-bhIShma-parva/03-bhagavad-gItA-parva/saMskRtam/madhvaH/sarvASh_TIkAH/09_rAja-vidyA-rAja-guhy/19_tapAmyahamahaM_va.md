@@ -17,3 +17,8 @@ title = "19 तपाम्यहमहं वर्षम्"
 कारणमप्यव्यक्तरूपत्वादेव असच्छब्दितम्। कार्यकारणयोः सदसच्छब्दप्रयोगं च
 दर्शयति -- **असच्चे**ति। तस्मात्सदसतोर्विश्वस्माद्ब्रह्म परम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I give heat (from the sun); (from within the clouds) I hold back and send forth rain; (abiding in the organs of sense and supporting life) I am Amrita or immortality; and also death (as destroying beings); I am Sat as well as Asat, O Arjuna.
+</details>

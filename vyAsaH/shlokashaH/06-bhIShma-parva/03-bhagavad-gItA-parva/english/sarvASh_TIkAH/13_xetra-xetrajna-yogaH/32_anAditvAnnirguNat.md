@@ -41,3 +41,13 @@ indivisible; devoid of parts; without action; beginningless and unattached and c
 there cannot be Vijatiyabheda in Brahman. Brahman is indivisible;
 partless; without alities; without form and without any limbs. Therefore there cannot be Svagatabheda in Brahman.Brahman or the Supreme Self is beginningless. It is without a cause. It is selfexistent. It is without parts. It is without alities. Therefore Brahman is imperishable. As It is unattached; It is neither the doer nor the enjoyer. If Brahman also is the doer and enjoyer. It is no longer Brahman. It is in no way better than ourselves. This cannot be. Agency and enjoyment are attributed to the ego on account of ignorance. It is Nature that acts. (Cf.V.14XV.9)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Just as the all-pervading ether, being subtle, is not contaminated, so is the Self located in every body not contaminated.
+</details>
+
+<details><summary>Telang</summary>
+
+This inexhaustible supreme self, being without beginning and without qualities, does not act, and is not tainted, O son of Kuntî! though stationed in the body.
+</details>

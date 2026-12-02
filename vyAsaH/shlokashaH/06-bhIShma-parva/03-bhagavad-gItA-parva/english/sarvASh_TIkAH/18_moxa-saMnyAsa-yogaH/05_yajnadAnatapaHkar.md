@@ -35,3 +35,13 @@ title = "05 यज्ञदानतपःकर्म न"
 पावनानि purifiers; मनीषिणाम् of the wise.Commentary Acts of sacrifice;
 gift and austerity purify the hearts of those who have no desire for rewards. These actions are considered obligatory and ought to be performed. Actions that are skilfully performed lose their power to bind the soul and free it from earthly bondage.Now; O Arjuna; I will explain to thee that skilful way by which actions can destroye their own effect.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Work in the form of sacrifice, gift and austerity should not be relinquished, but should indeed be performed; (for) sacrifice, gift and austerity are sanctifying to the wise.
+</details>
+
+<details><summary>Telang</summary>
+
+The actions of sacrifice, gift, and penance should not be abandoned; they must needs be performed; for sacrifices, gifts, and penances are means of sanctification to the wise.
+</details>

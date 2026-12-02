@@ -43,3 +43,13 @@ Atmata akasa atmatasteja atmata apah
   
 Atmata avirbhavatirobhavavatmatonnam.From the Self is life from the Self is desire from the Self is love from the Self is ether from the Self is light from the Self are the waters from the Self is appearance and disappearance from the Self is food.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This supreme Self, being without a beginning and devoid of attributes, is immutable. Though residing in the body, O son of Kunti, It neither acts nor is It attached.
+</details>
+
+<details><summary>Telang</summary>
+
+When a man sees all the variety of entities as existing in one, and (all as) emanating from that, then he becomes (one with) the Brahman.
+</details>

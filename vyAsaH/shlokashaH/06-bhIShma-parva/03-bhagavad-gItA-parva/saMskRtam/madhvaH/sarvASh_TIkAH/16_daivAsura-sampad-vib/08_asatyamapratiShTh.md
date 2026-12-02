@@ -35,3 +35,8 @@ title = "08 असत्यमप्रतिष्ठन् ते"
 परस्परसम्भवस्योक्तत्वात् तद्वचनं कथमासुरं इति। ईश्वराक्षेपे तात्पर्यमिति
 चेत्; न पुनरुक्तिप्रसङ्गात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"The universe is unreal, unsupported (without any basis)," they say, "without a God, is not produced by things mutually related as cause and effect. What then? It is quite another thing (It is neither real nor unreal). It is caused by Kama (i.e., Avidya or Nescience, the cause of Kama)."
+</details>

@@ -48,3 +48,13 @@ Is this the Para Brahman (Supreme Being) or any special god Is it of the same fo
 they lose their vitality) how can the man of onepointedness and of steadfast mind know the LordO Lord Madhusudana Thou art allmerciful.
 Thou hast killed Madhu and removed the miseries of the people. Even so Thou canst remove my difficulties and doubts very easily. This is nothing for Thee; the omniscient Lord. (This is the reason why Arjuna addresses the Lord by the name Madhusudana.)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Who and how is the Adhiyajna in this body, O slayer of Madhu (Sri Krishna)? And how are You known at the time of death by the self-restrained?
+</details>
+
+<details><summary>Telang</summary>
+
+And who is the Adhiyagña, and how in this body, O destroyer of Madhu? And how, too, are you to be known at the time of departure (from this world) by those who restrain their selfs?
+</details>

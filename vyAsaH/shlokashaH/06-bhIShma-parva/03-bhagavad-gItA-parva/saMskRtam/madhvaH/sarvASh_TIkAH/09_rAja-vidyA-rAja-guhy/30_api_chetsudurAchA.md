@@ -13,3 +13,8 @@ title = "30 अपि चेत्सुदुराचारो"
 ॥9.30॥ अपि चेत् इत्यादिना भक्तेः प्रशंसा क्रियते। तत्र विष्णुभक्तेः
 सुदुराचारेणैकत्र समावेशप्रतीतौ यथावद्व्याचष्टे -- **न भवत्येवे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even if he be highly unrighteous in conduct, but worships Me without turning to another, he should be considered righteous only; for he has conclusively known the truth.
+</details>

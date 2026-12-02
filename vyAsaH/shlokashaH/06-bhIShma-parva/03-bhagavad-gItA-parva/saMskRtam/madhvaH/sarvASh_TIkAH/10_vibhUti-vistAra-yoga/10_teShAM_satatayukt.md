@@ -13,3 +13,8 @@ title = "10 तेषां सततयुक्तानाम्"
 तत्किमर्थं पुनरुच्यते इत्यतस्तात्पर्यान्तरमाह -- **सन्ति** **चे**ति।
 उक्तफले विश्वासजननार्थमिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+On them who are constantly endeavouring and are worshipping with delight. I bestow that means, viz., knowledge by which they come unto Me.
+</details>

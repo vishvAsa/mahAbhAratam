@@ -33,3 +33,8 @@ title = "13 चातुर्वर्ण्यम् मया"
 परव्याख्यां प्रत्याख्याति **साधितं चे**ति। एतत्क्रियायाः सत्यत्वं
 पुरस्तात् द्वितीये।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The four castes have been created by Me, based upon the divisions of the qualities and functions. Know Me the unchanging Author of that four-fold caste, and the one who is without a maker, (who is no actor.)
+</details>

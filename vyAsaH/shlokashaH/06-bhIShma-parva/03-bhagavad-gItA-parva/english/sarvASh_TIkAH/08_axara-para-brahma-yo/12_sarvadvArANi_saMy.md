@@ -31,3 +31,8 @@ having placed; आत्मनः of the self; प्राणम् breath; आ
 (in); योगधारणाम् practice of concentration.Commentary The gates are the senses of knowledge. Closing the gates means control of all senses by the practice of Pratyahara or withdrawal of the consciousness from them.
 Even if the senses are controlled; the mind will be dwelling on the sensual objects. Therefore the mind is confined or fixed in the lotus of the heart and thery all the thoughts or mental modifications are also controlled. The whole lifreath is now taken up and fixed at the crown of the head (Brahmarandhra or the hole of Brahman).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Controlling all the inlets (organs), confining the mind to the heart, fixing the life-breath in the head, betaking himself to absorption in Yoga, repeating the monosyllable Om, which is Brahman, and thinking of Me, he who departs leaving the body, attains the highest Goal.
+</details>

@@ -39,3 +39,13 @@ none has He favoured. He is the enemy of none. He is the partial lover of none. 
 nearer than his hands and feet.I am like fire. Just as fire removes cold from those who draw near it but does not remove the cold from those who keep away from it; even so I bestow My grace on My devotees; but not owing to any sort of attachment on My part. Just as the light of the sun; though pervading everywhere; is reflected only in a clean mirror but not in a pot; so also I; the Supreme Lord; present everywhere;
 manifest Myself only in those persons from whose minds all kinds of impurities (which have accumulated there on account of ignorance) have been removed by their devotion.The sun has neither attachment for the mirror nor hatred for the pot. The Kalpavriksha has neither hatred nor love for people. It bestows the desired objects only on those who go near it. (Cf.VII.17XII.14and20)Now hear the glory of devotion to Me.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the same to all beings; there is no one hateful or dear to Me; but they who worship Me with devotion, are in Me, and I am also in them.
+</details>
+
+<details><summary>Telang</summary>
+
+I am alike to all beings; to me none is hateful, none dear. But those who worship me with devotion (dwell) in me, and I too in them.
+</details>

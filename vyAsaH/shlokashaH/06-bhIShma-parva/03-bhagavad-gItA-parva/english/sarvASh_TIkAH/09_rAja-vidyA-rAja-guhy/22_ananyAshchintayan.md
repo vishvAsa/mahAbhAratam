@@ -41,3 +41,13 @@ the Lord takes the whole burden of securing gain (Yoga) and safety
 (Kshema) for them upto Himself.Nityayuktah Those who constantly meditate on the Lord with intense devotion and onepointed mind.
 (Cf.VIII.14XVIII.66)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those persons, who think of nothing else and worship Me through meditation—the accession to and the maintenance of the welfare of such ever devout persons I look after.
+</details>
+
+<details><summary>Telang</summary>
+
+To those men who worship me, meditating on me and on no one else, and who are constantly devoted, I give new gifts and preserve what is acquired by them.
+</details>

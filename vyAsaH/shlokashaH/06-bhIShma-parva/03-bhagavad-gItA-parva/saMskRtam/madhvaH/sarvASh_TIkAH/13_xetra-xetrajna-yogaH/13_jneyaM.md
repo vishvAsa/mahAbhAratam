@@ -34,3 +34,8 @@ title = "13 ज्ञेयं"
 शब्देनाभिमतार्थप्रतिपादनसम्भवे बहुयत्नाश्रयणस्य
 दोषत्वेनोक्तत्वात्। यद्विकारि इत्यत्र गौरवाभावात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Everywhere it has hand and foot; everywhere it has the eye, head, and face; everywhere it has the ear; it remains encompassing all in the world.
+</details>

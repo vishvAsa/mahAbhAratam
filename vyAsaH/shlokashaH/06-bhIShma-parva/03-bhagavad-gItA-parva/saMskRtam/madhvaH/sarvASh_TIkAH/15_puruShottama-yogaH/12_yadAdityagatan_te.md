@@ -15,3 +15,8 @@ title = "12 यदादित्यगतन् तेजो"
 यत्सर्वान्तर्यामिस्वरूपं विज्ञानमुक्तं; यच्चोर्ध्वशब्देन सर्वोत्तमत्वं
 तदध्यायशेषेण प्रपञ्चयतीत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What Tejas (lustre) in the sun illuminates the whole world, and what in the moon and what in fire, that Tejas know thou to be Mine.
+</details>

@@ -22,3 +22,8 @@ title = "17 उत्तमः पुरुषस्त्वन्यः"
 संसारबन्धः सोऽस्यास्तीति जालःअर्श आदिभ्योऽच् \[अष्टा.5।2।127\] इति।
 तद्रहितश्चाजालः,अभिमानाभावात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But the Most Exalted Person is different (from both these) who is spoken of as the Paramatman (the Supreme Atman); who, entering into the three worlds supports, bears them up, and is the imperishable Ruler of rulers.
+</details>

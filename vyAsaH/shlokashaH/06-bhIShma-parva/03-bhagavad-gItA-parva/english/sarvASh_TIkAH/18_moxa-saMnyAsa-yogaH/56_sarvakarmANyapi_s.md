@@ -40,3 +40,13 @@ so My devotee; becoming united with Me; is unaffected by these prohibited action
 with his whole self centred in Me attains the eternal abode of Vishnu;
 by the grace of the Lord.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even performing all works always, taking refuge in Me, he attains through My grace the eternal and immutable state.
+</details>
+
+<details><summary>Telang</summary>
+
+Even performing all actions, always depending on me, he, through my favour, obtains the imperishable and eternal seat. Dedicating in thought all actions to me, be constantly given up to me, (placing) your thoughts on me, through recourse to mental abstraction.
+</details>

@@ -44,3 +44,13 @@ none returns; and which the sun; moon; stars; lightning and fire do not illumine
   
 (Cf.VIII.21)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The sun does not illumine it, nor the moon nor the fire; That is My supreme state reaching which they do not return.
+</details>
+
+<details><summary>Telang</summary>
+
+The sun does not light it, nor the moon, nor fire. That is my highest abode, going to which none returns.
+</details>

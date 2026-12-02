@@ -38,3 +38,15 @@ about to begin; शस्त्रसंपाते discharge of weapons; ध�
 having taken up; पाण्डवः the son of Pandu; हृषीकेशम् to Hrishikesha; तदा
 then; वाक्यम् word; इदम् this; आह said; महीपते O Lord of the earth.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then the monkey-bannered son of Pāndu, (Arjuna) when he saw the sons of Dhritarāshtra (thus) arrayed, and when missiles were about to be discharged, raised his bow, O king, and said to Hrishikesha (Sri Krishna) the following words:
+
+Arjuna said: / O Achyuta, (Sri Krishna) keep my chariot between the two armies while I see those who are arrayed, seeking battle, and know with whom I shall have to fight in this preparation for combat.
+</details>
+
+<details><summary>Telang</summary>
+
+Then seeing (the people of) Dhritarâshtra's party regularly marshalled, the son of Pându, whose standard is the ape, raised his bow, after the discharge of missiles had commenced, and O king of the earth! spake these words to Hrishîkesa: 'O undegraded one! station my chariot between the two armies, while I observe those, who stand here desirous to engage in battle, and with whom, in the labours of this struggle, I must do battle.
+</details>

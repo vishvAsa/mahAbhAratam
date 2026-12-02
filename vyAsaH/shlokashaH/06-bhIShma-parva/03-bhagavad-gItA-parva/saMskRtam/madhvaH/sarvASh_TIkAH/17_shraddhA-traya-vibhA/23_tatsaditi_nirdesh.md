@@ -50,3 +50,8 @@ title = "23 तत्सदिति निर्देशो"
 तस्मात्स्वतन्त्रेण वक्त्रा भाव्यम्। न चैवं पौरुषेयत्वापत्तिः;
 अनादिसिद्धेनैव शब्दार्थसम्बन्धेन तस्य नियोक्तृत्वाभ्युपगमादिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+AUM, TAT, SAT,—thus triple is the name of Brahman known to be; by Him were created of old Brâhmaṇâs and Vedâs and Sacrifices.
+</details>

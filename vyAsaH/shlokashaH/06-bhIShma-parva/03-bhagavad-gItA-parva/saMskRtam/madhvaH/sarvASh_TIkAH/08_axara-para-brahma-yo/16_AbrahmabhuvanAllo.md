@@ -23,3 +23,10 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 मामुपेत्यावस्थितस्य पुनर्जन्म न विद्यत इति। अन्यथा मामुपेत्य
 पुनर्जन्मेत्युक्तत्वात् उत्तरार्धवैयर्थ्यं च।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The worlds beginning with the world of Brahma return again and again, O Arjuna; but having reached Me, he has no birth again.
+
+The worlds from the world of Brahma are for returning, O Arjuna; but there is no birth, O Kunti's son, (for him) who has come to Me.
+</details>

@@ -36,3 +36,13 @@ particulars; मया by Me.Commentary It is impossible for anyone to describe 
 There is no limit to His powers or glories. What could be expressed of Him is nothing when compared to His infinte glories.Parantapa Scorcher of foes -- he who burns the internal enemies; lust; anger; greed;
 deluion; etc.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O tormentor of foes, there is no end to My divine glories; these details of My glories I have only stated in brief.
+</details>
+
+<details><summary>Telang</summary>
+
+O terror of your foes! there is no end to my divine emanations.
+</details>

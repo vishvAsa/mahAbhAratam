@@ -34,3 +34,13 @@ title = "16 एवम् प्रवर्तितम्"
 rejoicing in the senses; मोघम् in vain; पार्थ O Partha; सः he; जीवति
 lives.Commentary This is the wheel of action set in motion by the Creator on the basis of the Veda and sacrifice.He who does not follow the wheel by studying the Vedas and performing the sacrifices prescribed therein but who indulges only in sensual pleasures lives in vain. He is wasting his life. He is leading a worthless life indeed.One who does not live in accordance with this law and who is selfish commits sin. He violates the law of the Creator and that is the worst sin.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who does not follow here this cycle thus set revolving, who leads a sinful life and delights in the senses, in vain, O Pārtha (Arjuna), does he live.
+</details>
+
+<details><summary>Telang</summary>
+
+He who in this world does not turn round the wheel revolving thus, is of sinful life, indulging his senses, and, O son of Prithâ! he lives in vain.
+</details>

@@ -34,3 +34,14 @@ title = "05 श्री भगवानुवाच"
 thy; च and; अर्जुन O Arjuna; तानि them; अहम् I; वेद know; सर्वाणि all; न
 not; त्वम् thou; वेत्थ knowest; परन्तप O Parantapa.Commentary You have no intuitional knowledge. The eye of wisdom has not been opened in you on account of your past actions. So your power of vision is limited and therefore you do not know your previous births. But I know them because I am omniscient.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : Many lives have I passed through as also yourself; I know them all, but you do not know them, O scorcher of foes.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+I have passed through many births, O Arguna I and you also. I know them all, but you, O terror of (your) foes! do not know them.
+</details>

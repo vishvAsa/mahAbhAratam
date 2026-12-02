@@ -39,3 +39,8 @@ phalepsuna The Rajasic or passionate man expects pleasures as fruits of action. 
 If such be the case; the Rajasic and Tamasic workers are much more egoistic. In worldly parlance we speak of a learned Pundit This Pundit is a very modest; unassuming; and egoless Brahmana.Now listen; O Arjuna;
 to the characteristics of action that is of darkness.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But an action that is done by a person seeking desire or possessed of conceit, and that with much trouble, is declared to be Rājasika.
+</details>

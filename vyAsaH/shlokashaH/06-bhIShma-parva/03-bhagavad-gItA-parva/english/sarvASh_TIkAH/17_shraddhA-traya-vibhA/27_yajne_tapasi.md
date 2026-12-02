@@ -38,3 +38,13 @@ action; च and; एव also; तदर्थीयम् in connection with the
 feeling and devotion; you will attain perfection and success in the action.Even the imperfect and nonSattvic acts of sacrifice; austerity and gift will be turned into perfect and Sattvic ones.These Sacrifice;
 austerity and gift.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Steadiness in sacrifice, austerity and gift is also called 'Sat'; as also work even done indirectly for the sake of the Lord is verily called 'Sat'.
+</details>
+
+<details><summary>Telang</summary>
+
+penances, and gifts, is called 'Sat;' and (all) action, too, of which that is the object, is also called 'Sat.'
+</details>

@@ -37,3 +37,85 @@ or by one foot. One part of Myself constitutes all beings.All beings form His fo
   
 ,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But of what avail is it to you to know all these details; I exist pervading this entire universe by a portion of Myself.
+</details>
+
+<details><summary>Telang</summary>
+
+I stand supporting all this by (but) a single portion (of myself). [^telang_10_p3_n1] [^telang_10_p3_n2] [^telang_10_p3_n3] [^telang_10_p3_n4] [^telang_10_p3_n5] [^telang_10_p3_n6] [^telang_10_p3_n7] [^telang_10_p3_n8] [^telang_10_p3_n9] [^telang_10_p3_n10] [^telang_10_p3_n11] [^telang_10_p3_n12] [^telang_10_p3_n13] [^telang_10_p3_n14] [^telang_10_p3_n15] [^telang_10_p3_n16] [^telang_10_p3_n17] [^telang_10_p3_n18] [^telang_10_p3_n19] [^telang_10_p3_n20] [^telang_10_p3_n21] [^telang_10_p3_n22] [^telang_10_p3_n23] [^telang_10_p3_n24] [^telang_10_p3_n25] [^telang_10_p3_n26] [^telang_10_p3_n27] [^telang_10_p3_n28] [^telang_10_p3_n29] [^telang_10_p3_n30] [^telang_10_p3_n31] [^telang_10_p3_n32] [^telang_10_p3_n33] [^telang_10_p3_n34] [^telang_10_p3_n35] [^telang_10_p3_n36]
+
+[^telang_10_p3_n1]: P. 129 infra.
+
+[^telang_10_p3_n2]: 'Âditya is used in the Veda chiefly as a general epithet for a number of solar deities.' Max Müller, Hibbert Lectures, p. 264.
+
+[^telang_10_p3_n3]: The storm-gods, as Max Müller calls them.
+
+[^telang_10_p3_n4]: Cf. Sutta Nipâta, p. 121.
+
+[^telang_10_p3_n5]: As being, probably, full of music.
+
+[^telang_10_p3_n6]: Cf. Khândogya, p. 121, where Sankara says, 'Mind is the chief of man's inner activities.'
+
+[^telang_10_p3_n7]: Now the third member of our Trinity.
+
+[^telang_10_p3_n8]: Kubera.
+
+[^telang_10_p3_n9]: The Golden Mount.
+
+[^telang_10_p3_n10]: Cf. Sutta Nipâta, p. 121.
+
+[^telang_10_p3_n11]: Vide p. 79 supra.
+
+[^telang_10_p3_n12]: Gapa is the silent meditation. Madhusûdana says it is superior owing to its not involving the slaughter of any animal, &c.
+
+[^telang_10_p3_n13]: The fig tree. It is the symbol of 'life' in chapter XV infra.
+
+[^telang_10_p3_n14]: Those who even from birth are possessed of piety, knowledge, indifference to the world, and superhuman power. Cf. Svetâsvatara-upanishad, p. 357.
+
+[^telang_10_p3_n15]: This is Indra's horse, brought out at the churning of the ocean. Airâvata is Indra's elephant.
+
+[^telang_10_p3_n16]: Cf. Sutta Nipâta, p. 121.
+
+[^telang_10_p3_n17]: I. e. not the merely carnal passion. Cf. p. 74 supra.
+
+[^telang_10_p3_n18]: Nâgas are without poison, says Srîdhara. Varuna is the sea-god.
+
+[^telang_10_p3_n19]: Yama is death, and Pralhâda the virtuous demon for whom Vishnu became incarnate as the man-lion. As to manes, see Goldstücker's Remains, I, 133.
+
+[^telang_10_p3_n20]: 'Counts the number of men's sins,' Râmânuga; Srîdhara says this refers to 'time, with its divisions into years, months,' &c.; while a little further on it means 'time eternal.'
+
+[^telang_10_p3_n21]: I. e. the Garuda or eagle, who is the vehicle of Vishnu in Hindu mythology.
+
+[^telang_10_p3_n22]: 'Those who have the capacity of motion,' says Râmânuga.
+
+[^telang_10_p3_n23]: The hero of the Hindu epos, Râmâyana, translated into verse by Mr. R. T. H. Griffith.
+
+[^telang_10_p3_n24]: The dolphin.
+
+[^telang_10_p3_n25]: The Ganges.
+
+[^telang_10_p3_n26]: That letter is supposed to comprehend all language. Cf. Aitareya-âranyaka, p. 346, and. another text there cited by Mâdhava in his commentary (p. 348).
+
+[^telang_10_p3_n27]: This is said to be the best, because all its members are co-ordinate with one another, not one depending on another.
+
+[^telang_10_p3_n28]: I. e. the deities of fame, &c.
+
+[^telang_10_p3_n29]: See, as to this, Muir, Sanskrit Texts, vol. i, p. 16. Sankara says this hymn relates to final emancipation.
+
+[^telang_10_p3_n30]: Cf. Khândogya-upanishad, p. 181, where Sankara says, 'Gâyatrî is the chief metre, because it is the means to a knowledge of the Brahman.' It is the metre of the celebrated verse 'Om Tatsavitur,' &c.
+
+[^telang_10_p3_n31]: Cf. Khândogya-upanishad, p. 126. Mârgasîrsha is November-December. Madhusûdana says this is the best month, as being neither too hot nor too cold; but see Schlegel's Bhagavadgîtâ, ed. Lassen, p. 276.
+
+[^telang_10_p3_n32]: One of Krishna's ancestors.
+
+[^telang_10_p3_n33]: The compiler of the Vedas.
+
+[^telang_10_p3_n34]: The preceptor of the Daityas or demons. A work on politics is ascribed to him.
+
+[^telang_10_p3_n35]: Making peace, bribing, &c.
+
+[^telang_10_p3_n36]: Cf. Purusha-sûkta (Muir, Sanskrit Texts, vol. i, p, 9).
+</details>

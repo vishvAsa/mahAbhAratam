@@ -36,3 +36,8 @@ renouncing; मत्पराः regarding Me as the supreme goal; अनन्
 singleminded; एव even; योगेन with the Yoga; माम् Me; ध्यायन्तः
 meditating; उपासते worship.Commentary Ananya Yoga Unswerving Yoga exclusive; having no other objects of worship or support save the Lord Samadhi.Even in Bhakti Yoga one should not abandon actions. He must perform actions but he will have to dedicate the merits or the fruits to the Lord. (Cf.IX.27)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those, however, who renouncing all actions in Me, and being attached to Me, worship Me with unswerving devotion through meditation—these people, who have fixed their mind on Me, I quickly redeem from this ocean of transmigratory existence beset with death.
+</details>

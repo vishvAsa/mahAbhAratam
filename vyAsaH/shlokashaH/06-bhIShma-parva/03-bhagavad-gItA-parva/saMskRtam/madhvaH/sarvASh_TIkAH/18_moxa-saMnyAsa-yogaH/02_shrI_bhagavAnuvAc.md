@@ -26,3 +26,8 @@ title = "02 श्री भगवानुवाच"
 काम्यानां स्वरूपपरित्याग एव नित्यनैमित्तिकफलस्यान्तःकरणशुद्धेः
 सर्वापेक्षितत्वेन तत्त्यागो न युक्तः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The wise understand sanyasa to be giving up Kamya Karma ; men of insight declare Tyâga to be the renouncing of the fruits of all Karma.
+</details>

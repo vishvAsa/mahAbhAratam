@@ -34,3 +34,13 @@ through these it deludes the embodied by veiling his wisdom.
 its; अधिष्ठानम् seat; उच्यते is called; एतैः by these; विमोहयति deludes;
 एषः this; ज्ञानम् wisdom; आवृत्य having enveloped; देहिनम् the embodied.Commentary If the abode of the enemy is known it is ite easy to kill him. So Lord Krishna like a wise army general points out to Arjuna the abode of desire so that he may be able to attack it and kill it ite readily.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The senses, the mind, and the intellect are said to be its seat; covering knowledge by these, it deludes the embodied being.
+</details>
+
+<details><summary>Telang</summary>
+
+The senses, the mind, and the understanding are said to be its seat; with these it deludes the embodied (self) after enveloping knowledge.
+</details>

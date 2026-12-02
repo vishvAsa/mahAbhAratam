@@ -11,3 +11,11 @@ title = "51 दृष्ट्वेदम् मानुषम्"
 
 11.51 Drstva etc. At the end of the act of withdrawing all, the Brahman assumes the highly tranil stage of the tattva. Hence at the stage of withdrawl, gentleness is in the Bhagavat.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं प्रत्यागतप्रकृतिरर्जुन उवाच -
+
+दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन ।  
+इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः ॥ ५६ ॥
+</details>

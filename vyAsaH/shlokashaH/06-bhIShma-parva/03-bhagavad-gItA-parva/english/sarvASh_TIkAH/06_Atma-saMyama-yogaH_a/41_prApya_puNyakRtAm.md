@@ -36,3 +36,13 @@ worlds; उषित्वा having dwelt; शाश्वतीः everlasting
 of the pure; श्रीमताम् of the wealty; गेहे in the house; योगभ्रष्टः one fallen from Yoga; अभिजायते is born.Commentary Yogabhrashta one who has fallen from Yoga; i.e.; one who was not able to attain perfection in Yoga; or one who climbed a certain height on the ladder of Yoga but fell down on account of lack of dispassion or slackness in the practice (by becoming a victim to Maya or his turbulent senses).The righteous Those who tread the path of truth; who do virtuous actions such as charity;
 Yajna; rituals; worship of the Lord; and who act in accordance with the prescribed rules of the scriptures.Everlasting years means only a considerably long period but not absolutely everlasting.The pure those who lead a pure; moral life those who have a pure heart (free from jealousy; hatred; pride; greed; etc.). (Cf.IX.20;21)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Having attained the worlds of the righteous and lived there for many, many years, one who has fallen from Yoga is born again in the house of the pure and prosperous.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is fallen from devotion attains the worlds of those who perform meritorious acts, dwells (there) for many a year, and is afterwards born into a family of holy and illustrious men.
+</details>

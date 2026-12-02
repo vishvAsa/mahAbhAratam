@@ -29,3 +29,13 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 is.Commentary Those devotees who practise Daharopasana (a kind of meditation on the mystic space in the heart) and other devotees who reach Brahmaloka through the path of the gods (Devayana) and attain gradual liberation (KramaMukti) will not return again to this world. But those who reach Brahmaloka through the practice of the Panchagni Vidya
 (a ritual) will enjoy life in Brahmaloka and come back to this world.All the worlds are subjected to return because they are limited or conditioned by time.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All the worlds, O Arjuna, including the world of Brahmā are subject to recurrence, but after attaining Me there is no rebirth, O son of Kunti.
+</details>
+
+<details><summary>Telang</summary>
+
+All worlds, O Arguna! up to the world of Brahman, are (destined) to return. But, O son of Kuntî! after attaining to me, there is no birth again.
+</details>

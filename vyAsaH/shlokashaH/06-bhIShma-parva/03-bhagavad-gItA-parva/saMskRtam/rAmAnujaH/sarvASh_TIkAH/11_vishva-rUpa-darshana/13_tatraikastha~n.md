@@ -21,3 +21,8 @@ title = "13 तत्रैकस्थञ्"
 with a single fraction of Myself sustaining this whole universe'
 (10.42).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.
+</details>

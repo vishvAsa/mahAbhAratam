@@ -124,3 +124,8 @@ title = "09 पुण्यो गन्धः"
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And in Earth I am the pure fragrance; and in Fire I am the heat; in all beings I am the life; and in the austere I am the austerity.
+</details>

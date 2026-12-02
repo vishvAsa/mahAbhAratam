@@ -277,3 +277,8 @@ and ending with
 > Having realised the state of Brahman, tranquil, he neither grieves nor craves.  
 > Regarding all beings alike, he attains supreme devotion to Me' (18.53-54).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'If, even to do this—with a view to My union—thou art unable, then, mind-controlling, resign all action's fruit.'
+</details>

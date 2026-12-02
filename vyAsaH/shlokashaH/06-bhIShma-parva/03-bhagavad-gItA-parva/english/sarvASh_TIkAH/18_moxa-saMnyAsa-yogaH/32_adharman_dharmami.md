@@ -34,3 +34,13 @@ title = "32 अधर्मन् धर्ममिति"
 perverted; च and; बुद्धिः intellect; सा that; पार्थ O Partha; तामसी
 Tamasic (dark).Commentary That intellect which regards righteous acts as evil; and considers right things to be false; which treats everything in a contrary sense and looks upon virtues as if they were vices and takes everything that the scriptures declare to be good as being entirely wrong; is Tamasic. It views all things in a perverted light.Thus; O Arjuna; I have explained to thee the three aspects of the intellect. Now listen to the explanation of the characteristics of the three aspects of firmness.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That understanding which, enveloped in ignorance, regards unrighteousness as righteousness and all things in an inverted way, is Tāmasika, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+That intelligence, O son of Prithâ! is dark, which shrouded by darkness, understands impiety (to be) piety, and all things incorrectly.
+</details>

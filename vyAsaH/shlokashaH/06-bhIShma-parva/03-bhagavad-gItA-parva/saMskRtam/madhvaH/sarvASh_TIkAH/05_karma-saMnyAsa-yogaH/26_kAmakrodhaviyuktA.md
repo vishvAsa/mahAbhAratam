@@ -14,3 +14,8 @@ title = "26 कामक्रोधवियुक्तानां"
 ज्ञानिलक्षणं भवत्येव। सौलभ्यवाचि किमप्यत्र न प्रतीयत इत्यतस्तदुपादाय
 व्याचष्टे **अभित** इति सर्वदेशकालेष्वित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For those who are free from love and hate, who are striving for it and have restrained the mind and have known the Atman, the bodiless Brahman is everywhere.
+</details>

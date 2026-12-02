@@ -16,3 +16,8 @@ title = "14 प्रशान्तात्मा"
 
 6.13 - 6.14 Keeping the trunk, head and neck erect and motionless; well seated in order to be steady; looking not in any direction but gazing at the tip of the nose; serene, i.e., holding the mind extremely peaceful; fearless; firm in the vow of celibacy; holding the mind in check; and fixing his thoughts on Me - he should sit in Yoga, i.e., remain concentrated and intent on Me, i.e., he should concentrating on Me only.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+With mind in perfect tranquillity, fearless, keeping the vow of brahmacharya,footnote{Vide, note 2, p: on 202, the meaning of Brahmacharya.} restraining the mind and making the thoughts to dwell on Me, let one, collected, sit meditating on Me.'
+</details>

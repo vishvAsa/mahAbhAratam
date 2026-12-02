@@ -43,3 +43,14 @@ title = "20 द्यावापृथिव्योरिदमन्तर�
 तन्निरूप्यैतद्भयाद्बिभ्यतो भयचिह्नवतस्तस्मिन्नेव विश्वरूपे मनसो
 गतत्वात्तन्न्यस्तचक्षुर्मुखांश्च दृष्टवत् दृष्टवन्त इवेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This space between heaven and earth is filled by Thee with one form; and all these directions (are filled with other forms of Thine), seeing this wonderful, awful form of Thine, O Mahâtman, the three worlds are deeply troubled (cast in fear).
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+द्यावापृथिव्योरन्तरमेकेनैव रूपेण व्याप्तम् . " नान्तं न मध्यम् " इत्युक्तत्वात् पुनः " इति गुणानन्त्यापेक्षया . " त्वया  
+ततं विश्वमन्तरूप " इति कालपेक्षया . स्वयमन्तं विद्यमानमपि न पश्यतीत्याशंक्य " त्वया ततं विश्वमनन्तम् " इत्याह . अन्यत् तात्पर्यज्ञापनायाभ्यासरूपम् . " सर्वं समाप्नोषि ततोऽसि सर्वः " इति सर्वं खल्वदं ब्रह्म इत्यादिषु सर्वशब्दव्याख्यानरूपम् .. १९ ..
+</details>

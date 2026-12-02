@@ -26,3 +26,8 @@ title = "30 मयि सर्वाणि"
 सन्तीति ज्ञानम्। तच्चमयि सर्वाणि कर्माणि सन्न्यस्य इत्यनेन गतार्थमतो
 द्वयोर्भेदमाह **सन्न्यासस्त्वि**ति। उभयत्रेतिशब्दात्परं ज्ञानमिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With mind devoted to the highest Atman, loosed from desires and from the false notion of self and having securely placed all the actions in Me, do thou fight free from anxiety.
+</details>

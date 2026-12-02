@@ -18,3 +18,8 @@ title = "30 अपरे नियताहाराः"
 (Panca-Maha-Yajna), as alluded to in 'Creating men along with the sacrifices' (3.10). Because of this only, their sins are done away with.
 Those who are engaged in Karma Yoga by sustaining their bodies only by the ambrosia of sacrificial remains will go to the eternal Brahman. 'Go to Brahman' here means realise the self which has Brahman for Its soul.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All these are yajña-knowers, the yajña effacing their sins.'
+</details>

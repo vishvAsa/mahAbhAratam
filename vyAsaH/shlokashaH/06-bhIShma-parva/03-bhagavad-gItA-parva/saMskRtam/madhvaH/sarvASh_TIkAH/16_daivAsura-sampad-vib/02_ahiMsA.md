@@ -22,3 +22,8 @@ title = "02 अहिंसा"
 अलोलुप्त्वाचापलत्वयोर्भेदं क्रमेण सप्रमाणकं दर्शयति -- **लौल्यमि**ति।
 लोलुप्त्वपर्यायोऽयमिति अतएवमुक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Harmlessness, truthfulness, absence of anger (forbearance), generosity, devoutness, not being a tale-bearer, compassion to living beings, being unagitated by sensuous objects, abence of revengeful spirit (mildness), modesty, absence of fickle-mindedness.
+</details>

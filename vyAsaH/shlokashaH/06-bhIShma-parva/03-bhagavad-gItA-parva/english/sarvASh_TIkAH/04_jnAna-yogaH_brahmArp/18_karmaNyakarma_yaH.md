@@ -37,3 +37,13 @@ no matter what work or how much of it is done; action is no action at all. This 
 But if he has the idea of agency or doership; or if he thinks that he is the doer; he is every doing action; though he is sitting ietly. This is action in inaction. The restless mind will ever be doing actions even though one sits ietly. Actions of the mind are real actions. Nor can anyone even for one moment remain really actionless; for helplessly is everyone driven to action by the alities of Nature. (Chapter III.5)Inaction also induces the feeling of egoism. The inactive man says; I sit ietly I do nothing. Inaction; like action; is wrongly attributed to the Self.He is the performer of all actions who knows this truth. He has attained the end of all actions; i.e.; freedom or knowledge or perfection.When a steamer moves; the trees on the shore which are motionless; appear to move in the opposite direction to a man who is in the steamer. Moving objects that are very far away appear to be stationary or motionless. Even so in the case of the Self inaction is mistaken for action and,action for inaction.The Self is actionless
 (Akarta or nondoer; Nishkriya or without work). The body and the senses perform action. The actions of the body and the senses are falsely and wrongly attributed by the ignorant to the actionless Self. Therefore the ignorant man thinks; I act. He thinks that the Self is the doer or the agent of the action. This is a mistake. This is ignorance.Just as motion does not really belong to the trees on the shore which appear to move in the opposite direction to a man on board the ship; so also action does not really pertain to the Self.This ignorance which is the cause of birth and death vanishes when you attain Selfrealisaion.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who sees inaction in action and action in inaction is wise amongst men; he is poised and a performer of all actions.
+</details>
+
+<details><summary>Telang</summary>
+
+The truth regarding action is abstruse. He is wise among men, he is possessed of devotion, and performs all actions, who sees inaction in action, and action in inaction.
+</details>

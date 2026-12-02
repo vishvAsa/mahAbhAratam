@@ -11,3 +11,21 @@ title = "55 मत्कर्मकृन्मत्परमो"
 
 11.54-55 Bhaktya etc. Mat-karma etc. Those, whose devotion, charming by the absence of any other object in it, bursts forth-to the field of realisation of those persons descends the Vasudea - tattva, the Absolute being, without any effort (on their part) just on account of their appreciation of the advice given earlier as 'Having the realisation that Vasudeva is all, one takes refuge in Me. etc.'
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः ।  
+निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव ॥ ६० ॥
+
+य एवंगुणविशिष्टोऽन्योऽपि कश्चिदभियुक्तः स मामेति  
+मदभेदलक्षणां सिद्धिमधिगच्छति । कीदृशः । मत्कर्मकृत्  
+शास्त्रचोदितानि तानि तानि वर्णाश्रमक्रमागतानि कर्माणि करोति, किंतु  
+मदर्थं यथोपपत्त्या मत्प्राप्तये, नतु फलान्तरसिद्धये । अत एव  
+मत्परमः अहमेव उपादेयतया प्रकृष्टो यस्य । ततश्च  
+मद्व्यतिरिक्तसमस्तहेयोपादेयवस्तुविरक्तचित्तत्वात् मद्भक्तः ममैव  
+भक्तः, सर्वासु अवस्थासु मयि एव समर्पितान्तः करणः । तथा स हि  
+सर्व भूतेषु चराचरेषु भावेषु सङ्गवर्जितः निःसङ्गः रागरहितो  
+निर्वैरः द्वेषवर्जितः । यो हि अतत्त्वतया रागद्वेषविषयत्वेन  
+सर्वसंसारिभिः परिगृहीतेषु वस्तुषु निरतिशयानन्दनिर्भरं  
+मत्स्वरूपमेव सततमनुभवति, स मामेव एति
+</details>

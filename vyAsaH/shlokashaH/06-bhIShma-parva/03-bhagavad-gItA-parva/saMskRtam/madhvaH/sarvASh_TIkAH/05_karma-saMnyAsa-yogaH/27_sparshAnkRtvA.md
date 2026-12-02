@@ -26,3 +26,8 @@ title = "27 स्पर्शान्कृत्वा"
 प्राणायामे ततश्च समौ निर्विकारौ निश्चलावित्यर्थः। इतरत्समीकरणं
 कुम्भकार्थमेवेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having made the external contacts purely external and fixed the sight only between the brows and having balanced Prana and Apana that are passing through the nostrils,
+</details>

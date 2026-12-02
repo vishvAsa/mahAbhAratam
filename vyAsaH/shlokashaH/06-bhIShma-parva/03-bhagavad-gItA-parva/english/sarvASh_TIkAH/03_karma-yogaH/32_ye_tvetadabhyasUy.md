@@ -35,3 +35,13 @@ knowledge and to be lost and brainless.
 3.32 ये those who; तु but; एतत् this; अभ्यसूयन्तः carping at; न not;
 अनुतिष्ठन्ति practise; मे My; मतम् teaching; सर्वज्ञानविमूढान् deluded of all knowledge; तान् them; विद्धि know; नष्टान् ruined; अचेतसः devoid of discrimination.Commentary The pigheaded people who are obstinate; who find fault with the teachings of the Lord and who do not practise them are certainly doomed to destruction. They are incorrigible and senseless persons indeed.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But those who carp at this teaching of Mine and do not practise it—know such fools, bereft of all knowledge, to be doomed.
+</details>
+
+<details><summary>Telang</summary>
+
+But those who carp at my opinion and do not act upon it, know them to be devoid of discrimination, deluded as regards all knowledge, and ruined.
+</details>

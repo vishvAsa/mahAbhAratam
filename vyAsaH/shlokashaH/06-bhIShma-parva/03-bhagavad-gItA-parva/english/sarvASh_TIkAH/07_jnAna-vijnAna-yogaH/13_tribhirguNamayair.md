@@ -37,3 +37,13 @@ immutable.Commentary Persons of this world are deluded by the three alities of N
 viz.; existence; birth; growth; modification; decay and death.
 (Cf.VII.25)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All this world, deluded by these three states composed of the Gunas, does not know Me, who am beyond these and immutable.
+</details>
+
+<details><summary>Telang</summary>
+
+The whole universe deluded by these three states of mind, developed from the qualities, does not know me, who am beyond them and inexhaustible; for this delusion of mine, developed from the qualities, is divine and difficult to transcend.
+</details>

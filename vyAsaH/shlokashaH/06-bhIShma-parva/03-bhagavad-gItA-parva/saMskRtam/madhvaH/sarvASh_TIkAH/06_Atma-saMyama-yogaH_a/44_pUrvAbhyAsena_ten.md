@@ -23,3 +23,8 @@ title = "44 पूर्वाभ्यासेन तेनैव"
 शब्दब्रह्मशब्देन वैदिकविधिनिषेधावत्रोच्येते। तदतिवर्तनं
 परंब्रह्मप्राप्तस्यैवेत्यत एवमुक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By the same practice of the former life, in spite of himself, he is indeed drawn (towards it); he may be merely seeking to know of Yoga; even he passes beyond Sabda-Brahma.
+</details>

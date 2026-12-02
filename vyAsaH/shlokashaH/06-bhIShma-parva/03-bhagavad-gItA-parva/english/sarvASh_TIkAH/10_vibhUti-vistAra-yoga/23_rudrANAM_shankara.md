@@ -43,3 +43,13 @@ The ten vital airs (Pranas and the UpaPranas; which are five each) and the mind 
 Bhuvanadhisvara; Aherbhujya; Pinaki; Aparajita; Kapali; Sthanu and Bhaga. Among these Rudras; Sankara is regarded as the chief.Vasus are earth; water; fire; air; ether; sun; moon and stars. They are so called because they comprehend the whole universe within them. They have been symbolised in the Puranas as follows Apah; Dhruva; Soma; Dhara; Anila;
 Anala; Pratyusa and Prabhasa. Of these Anala or Pavaka (fire) is the chief.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Rudras I am Sankara, of the Yakshas and Rakshasas I am the Kubera, of the Vasus I am Fire, and among mountains I am Meru.
+</details>
+
+<details><summary>Telang</summary>
+
+And I am Sankara among the Rudras, the lord of wealth among Yakshas and Rakshases. And I am fire among the Vasus, and Meru among the high-topped (mountains).
+</details>

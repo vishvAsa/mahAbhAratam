@@ -38,3 +38,13 @@ Therefore; he is a man of perverted intelligence. His intellect works or moves i
 The technie of Buddhi Yoga taught in the Gita enables one effectively to prevent this.He does not perceive or cognise the Truth though he has eyes. Though he sees; he sees the external; gross; illusory;
 everchanging; perishable objects only. He does not behold the one immortal; unchanging; allblissful essence; which is the basis or substratum of everything. He is like the man with jaundiced eyes; who sees all objects tinged with yellow colur; or like the man suffering from diplopia who beholds many moons; or like the man who thinks that the moon moves when the clouds move; or like the man who; seated in a train; imagines that the trees are moving when it is the train that is really moving. (Cf.V.15XIII.30)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Such being the case, he who owing to his unrefined understanding looks upon the Absolute Self as the agent, is foolish, and does not see.
+</details>
+
+<details><summary>Telang</summary>
+
+That being so, the undiscerning man, who being of an unrefined understanding, sees the agent in the immaculate self, sees not (rightly).
+</details>

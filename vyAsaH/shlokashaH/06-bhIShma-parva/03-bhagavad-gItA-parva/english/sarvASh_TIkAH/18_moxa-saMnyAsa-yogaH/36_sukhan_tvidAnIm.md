@@ -34,3 +34,13 @@ that in which a man rejoices by long practice and in which he comes to the end o
 श्रृणु hear; मे of Me; भरतर्षभ O lord of the Bharatas; अभ्यासात् from practice; रमते rejoices; यत्र in which; दुःखान्तम् the end of pain; च
 and; निगच्छति (he) attains to.Commentary A little of this pleasure experienced by the Self must result in the cessation of pain. This pleasure is threefold in its nature and I will describe its aspects in turn; O Arjuna. (Cf.VI.20;30).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Now hear from Me, O Prince among the Bharatas, of the threefold happiness: The happiness which one relishes through practice, in which one comes to the end of all pain, and which is like poison at first, but like nectar at the end, is declared to be Sāttvika, born of the serenity of the understanding that concerns itself with the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+Now, O chief of the descendants of Bharata! bear from me about the three sorts of happiness.
+</details>

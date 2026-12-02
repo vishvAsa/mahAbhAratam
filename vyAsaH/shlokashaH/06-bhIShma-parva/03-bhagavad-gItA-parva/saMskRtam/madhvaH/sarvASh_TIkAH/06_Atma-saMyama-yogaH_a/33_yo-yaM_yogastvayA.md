@@ -15,3 +15,8 @@ title = "33 योऽयं योगस्त्वया"
 चञ्चलत्वादित्यस्यान्यो धर्मी न प्रतीयतेऽतो योग एव सम्बध्यते। तथा च
 साध्याविशिष्टतेत्यत आह **मनस** इति। एतच्चोत्तरवाक्यादवगम्यत इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: This Yoga with this notion of equality which has been described by Thee, O Madhusudana,—of this I cannot see the permanency, it being changeable (restless.)
+</details>

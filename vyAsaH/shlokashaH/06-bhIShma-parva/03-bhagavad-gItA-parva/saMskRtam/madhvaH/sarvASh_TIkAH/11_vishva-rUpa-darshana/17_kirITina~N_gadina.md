@@ -15,3 +15,8 @@ title = "17 किरीटिनङ् गदिनम्"
 स्वयमेवोक्तत्वादित्याह -- **अनलेति**। इत्युक्ते जातां द्युतेर्मित
 त्वशङ्काम्। एतच्च सविशेषणविशेषत्वात् द्युत्या सम्बध्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With diadem, mace and discus, mass of splendour, shining everywhere, Thee I behold—Thee dazzling the sight, radiant on all sides like the blazing fire and sun, (yet) unmeasurable.
+</details>

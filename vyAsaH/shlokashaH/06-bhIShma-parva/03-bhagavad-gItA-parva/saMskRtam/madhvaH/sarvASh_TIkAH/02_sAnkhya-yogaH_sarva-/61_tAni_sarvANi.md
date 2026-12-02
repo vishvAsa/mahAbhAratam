@@ -34,3 +34,8 @@ title = "61 तानि सर्वाणि"
 महायाससाध्येन्द्रियजयफलं अतएवायासभीरुर्जनो न तत्साधयति न तु
 ज्ञानस्योक्तलक्षणत्वाभावादिति श्लोकत्रयतात्पर्यार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having restrained them all, he should sit in contemplation that I only am his Supreme Lord; wisdom becomes firmly established of him who has surely the senses under his control.
+</details>

@@ -16,3 +16,8 @@ title = "49 मा ते"
 
 11.49 Whatever fear and whatever perlexity have been caused to you by seeing My terrible form, may it cease now. I shall show you the benign form to which you were accustomed before. Behold now that form of Mine.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Be not alarmed, be not much perplexed, beholding this My terrible form of Form. Rid of dread and glad of heart, perceive thou again My former Form.'
+</details>

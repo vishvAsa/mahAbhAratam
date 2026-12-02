@@ -24,3 +24,8 @@ title = "01 श्री भगवानुवाच"
 'branches below' ending with denizens like men, animals, beasts, worms,
 insects, birds and immovables. It is 'immutable' since it cannot be felled, being of the form of a continual flow. It can be felled only at the dawn of perfect knowledge which causes detachment. They say that the leaves of this Asvattha tree constitute the Vedas. 'The Vedas are said to be the leaves', since this tree of Samsara increases by actions prompted by worldly desires as taught in certain Srutis as, 'He who desires prosperity should sacrifice a white animal to Vayu' (Taitt. Sam., 2.1.1) and 'The desirer of offspring shall offer to Indra and Agni a sacrifice with eleven cups of rice-cakes' (Ibid., 2.2.1). Indeed the tree flourishes with the help of leaves. He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set forth the means of felling this tree of Samsara. He who understands this is called the knower of the Vedas, since knowledge of the nature of the tree to be cut off is helpful to the knowledge concerning the means of felling the tree. This tree spreads downward with men etc., who are the products of their Karma, as branches. It again spreads above into Gandharvas, Yaksas, gods, etc. They are nourished by the Gunas of Sattva etc. They have tender shoots augmented by sense-objects. How does this happen; Sri Krsna explains:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With root above and branches below, they speak of an Aṣvattha Treefootnote{For yogic interpretation of this Symbol consult Uttara-Gīta : ch : II-15, 17. Also see Simon Magus, p: 78.} indestructible, of which the leaves are the Vedas. Whoso knows this knows the Vedas.'
+</details>

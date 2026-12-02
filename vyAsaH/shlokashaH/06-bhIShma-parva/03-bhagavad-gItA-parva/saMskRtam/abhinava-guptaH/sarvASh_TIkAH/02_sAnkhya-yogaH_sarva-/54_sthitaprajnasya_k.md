@@ -13,3 +13,24 @@ title = "54 स्थितप्रज्ञस्य का"
 - above II, 55\]' it has been \[virtually\] stated there that the
 appellation sthita-prajna (man-of-stabilized-intellect) is a nomenclature signifying man-of-Yoga who is fixed in concentration. Now, what is the connotation of it, i.e., what is the basis for the usage of this nomenclature ; For, \[connotation is that\] basing on which a particular meaning is connoted by words. Does the appellation sthita-prajna of the man-of-Yoga speak of him through its traditional (or conventional) force of the word or through its force of etymology ; This is the first estion. Of course, regarding the traditional force of the word there is no doubt at all. \[For, it has no such force in it\]. Yet, the present estion is to make the etymological meaning-though it is already available-clear by explaining the basis for definition of special nature. The expression sthira-dhih has for its imports both the expression \[itself\] and its meaning 'the fixed-minded'. Of them, does the expression sthira-dhih denote that meaning alone which is indicated by the force of its components; or else does it denote the ascetic also ; This is the second estion. Again, where would that firm-minded man-of-Yoga abide i.e., what would he practise; or what would his firmness depend on ; This is the third \[estion\]. And what world he achieve by practising ; This is the fourth \[estion\]. These four estions are decided one by one by the Bhagavat \[in the seel\].
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अर्जुन उवाच
+
+स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव ।  
+स्थितधीः किं प्रभाषेत किमासीत व्रजेच्च किम् ॥ ५६ ॥
+
+हे भगवन् केशव ! कर्मसु किल कौशलं योग उक्तः,  
+निश्चलप्रज्ञता च स्थितप्रज्ञता । तदेवंविधस्य अस्य स्थितप्रज्ञस्य  
+का भाषा कथमसौ भाषते, किमस्य व्याख्यानं ? विरुद्धमिव अस्य  
+चेष्टितं यतो वाङ्मनःकायैस्त्रिभिर्व्यापारणं कर्म उच्यते  
+तास्तिस्रोऽपि चेष्टा न अस्य उपपद्यन्ते । किम् असौ प्रभाषेत !  
+भाषणक्रियां च अनुतिष्ठेत्, नहि अस्य एकतत्त्वनिश्चलप्रज्ञत्वात्  
+भाषणं वचनकर्म उपपद्यते । किमसौ व्रजेत् गमनक्रियोपलक्षितं  
+कायव्यापारमाचरेत्, सोऽपि अस्य पूर्ववत् न उपपद्यते । किमासीत  
+वाङ्मनसप्रचारपरिहारेण आन्तर्यैव वृत्त्या तिष्ठेत्, सापि अस्य  
+कर्मकौशललक्षणे योगे वर्तमानस्य उभयकर्मवृत्त्यात्मिका न  
+उपपद्यते- इति स्वरूपानवधारणात् का अस्य भाषेति उक्तम् । एतच्च  
+प्रश्नत्रयमविवक्षितकर्मकक्रियामात्रविषयं वेदितव्यम् ॥ ५६ ॥
+</details>

@@ -117,3 +117,8 @@ The object of this long polemical passage is to refute the Advaitic interpretati
 and its substratum (Prakari). The relation between the body and soul of an ordinary being is, however, separable at death. But it is inseparable in the case of Isvara and this Jiva-cum-Prakrti body. In this sense Isvara is the Field-knower (Ksetrajna) of the Field (Ksetra) constituted of all individual entities conscient and inconscient, just as in each individual personality the Jiva and the body are the field-knower and the field respectively. \[Being in co-ordinate predication
 (Samanadhikaranya), Brahman is an inseparable but mutually distinct complex of Prakrti, Jiva and Isvara. The cosmic mode of body constituted of Prakrti and Purusa is at intervals in alternate states of latency and patency (Pralaya and Srsti or dissolution and manifestation). As the soul of a complex whole, He can be denoed by any of the terms entering into it - Isvara, Prakrti or Jiva. Brahan is sometimes mentioned in the Srutis as Asat when everything is in latency in Pralaya, and as Sat when all entities are in manifestations (Srsti). All these expressions denote Him only. He is described in some texts as attributeless. It means only that He is without any undesriable evil alities. He is on the other hand endowed with countless auspicious attributes. All these contentions are supported by numerous Vedic passages, which are oted in the commentary.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Listen from Me briefly, what that Kshetra is, its purpose, its mutations, its origin, its nature; and what he (Kshetrajña) is, and his powers.
+</details>

@@ -34,3 +34,13 @@ as if smiling, O Bharata, spoke these words.
 as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये
 in the middle; विषीदन्तम् despondent; इदम् this; वचः word.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O descendant of (King) Bharata (Dhritarāshtra), to him who was sorrowing between the two armies, Hrishikesha spoke these words, as if smiling.
+</details>
+
+<details><summary>Telang</summary>
+
+To him thus desponding between the two armies, O descendant of Bharata! Hrishîkesa spoke these words with a slight smile.
+</details>

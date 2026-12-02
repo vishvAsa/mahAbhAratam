@@ -124,3 +124,8 @@ title = "10 बीजम् माम्"
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Pārtha, know Me, the Eternal, as the seed of all beings; I am the Buddhi of all those that are endowed with Buddhi, I am the brilliance of all the brilliant.
+</details>

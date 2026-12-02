@@ -35,3 +35,13 @@ give; ते (to) thee; चक्षुः the eye; पश्य behold; मे 
 ऐश्वरम् lordly.Commentary No fleshly eyes can behold Me in My Cosmic Form. One can see It through the divine eye or the eye of intuition. It should not be confused with seeing through the eye or the mind. It is an inner experience.Lord Krishna says to Arjuna I give thee the divine eye;
 by which you will be able to behold My sovereign form. By it see My marvellous power of Yoga.Anena With this the fleshly eye or the physical eye; the earthly eye. (Cf.VII.25IX.5X.7)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But you will not be able to see Me just with these eyes of yours ; I am giving unto you the celestial eye, behold My divine miracle.
+</details>
+
+<details><summary>Telang</summary>
+
+But you will not be able to see me with merely, this eye of yours. I give you an eye divine. (Now) see my divine power.
+</details>

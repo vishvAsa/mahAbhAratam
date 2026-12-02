@@ -15,3 +15,8 @@ title = "28 अयुक्तः प्राकृतः"
 -- **परे**ति। दीर्घकालकृतं चिरातीतकालकृतम्। अनुचितं वचनायोग्यं;
 परोपद्रवहेतुत्वात्। दोषान्मात्सर्यादेः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is not engaged (in divine duties), who is without any training (in pious duties), who is haughty, treacherous, capable of base deeds, and indolent, who is despondent and given to insinuating the long past faults in others,—he is called Tâmasa actor.
+</details>

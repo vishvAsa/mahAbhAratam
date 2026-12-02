@@ -69,3 +69,8 @@ title = "16 नासतो विद्यते"
 'For the dead, or for the living' (2.11). Again this poin is made clear immediately (by the words), 'Know that to be indestructible ৷৷.' (2.17)
 and 'These bodies ৷৷. are said to have an end' (2.18). How the imperishableness of the self is to be understood, Sri Krsna now teaches:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+To the non-constant (asat=matter) fixity is not; to the constant (sat=spirit) non-fixity is not. To Truth-Seers are known, the essential natures of both.footnote{Rāmānuja' tells us that this verse has no allusion to the Satkārya-vāda of the Sāṅkhyās (vide, Sāṅkhya Sūtra I-78). Yogī Pārthasārathi writes:—'What is here taught is, not the inconvertibility of nothing into a thing, but the inconvertibility of one kind of thing or category (viz., the ever mutable matter) into another kind of thing or category (viz., the ever immutable soul)?—Nāgapūr. 15-11-87. 'What is not cannot come to be, / (And) what is, cannot cease to be.' is a possible meaning, which though stating a true doctrine entitled 'the Satkārya-vāda', is here rejected as irrelevant to the context, and the following interpretation is therefore preferred:— 'No matter can soul-nature take, / 'No soul can matter's nature take.' Another more liberal rendering is: 'To the Non-real, existence is not, / 'Non-existence is not to the Real. Yogi Pārthasārathi Aiyaṅgār.}
+</details>

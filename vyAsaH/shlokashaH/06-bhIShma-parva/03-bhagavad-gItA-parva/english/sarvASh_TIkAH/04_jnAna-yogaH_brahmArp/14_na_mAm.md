@@ -35,3 +35,13 @@ title = "14 न माम्"
 who; अभिजानाति knows; कर्मभिः by actions; न not; सः he; बध्यते is bound.Commentary As I have neither egoism nor desire for fruits; I am not bound by actions. Wordly people think they are the agents and they perfrom actions. They also expect fruits for their actions. So they take birth again and again. If one works without attachment; without egoism;
 without expectation of fruits; he too will not be bound by actions. He will be freed from birth and death. (Cf.IX.9).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Actions do not touch Me, nor have I any desire for their fruit—he who knows Me thus, is not bound by actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Actions defile me not. I have no attachment to the fruit of actions. He who knows me thus is not tied down by actions.
+</details>

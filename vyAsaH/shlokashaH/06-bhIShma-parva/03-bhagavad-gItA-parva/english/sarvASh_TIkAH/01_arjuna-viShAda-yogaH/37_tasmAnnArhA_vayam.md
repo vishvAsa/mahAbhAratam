@@ -35,3 +35,13 @@ the sons of Dhritarashtra; for, my Lord, how can we be happy of we kill our kins
 to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed;
 सुखिनः happy; स्याम may (we) be; माधव O Madhava.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore we ought not to kill these sons of Dhritarāshtra, our kinsmen; how can we indeed be happy, O Mādhava (Sri Krishna), by killing our own people?
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore it is not proper for us to kill our own kinsmen, the sons of Dhritarâshtra. For how, O Mâdhava! shall we be happy after killing our own relatives?
+</details>

@@ -12,3 +12,9 @@ title = "27 जातस्य हि"
 
 2.27 Jatasya etc. Destruction comes after birth, and after the destruction comes birth. Thus, this series of birth-and-death is like a circle. Hence to what extent is this to be lamented for ; Furthermore-
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च ।  
+तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ॥ २८ ॥
+</details>

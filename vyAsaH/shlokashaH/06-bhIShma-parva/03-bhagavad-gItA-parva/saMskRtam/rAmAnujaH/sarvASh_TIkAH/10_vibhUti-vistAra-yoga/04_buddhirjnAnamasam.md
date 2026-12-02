@@ -24,3 +24,8 @@ is freedom from the delusion of perceiving as silver the mother-of-pearl etc., w
 'Infamy' is notoriety of possessing bad alities. The workings of the mind which are in accordance with fame and infamy must be understood here, because it is the subject-matter of the context. Austerity and beneficence are to be understood in the same way. All these mental faculties - these functioning of the mind - resulting either in activity or inactivity, are from Me alone, i.e., are dependent on My volition.
 Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of all beings, have their activity dependent on My Will.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Decision, Knowledge, Disillusion, Forgiveness, Veracity, Government, Restraint; Happines, and Affliction; Geniality and Non-geniality, Dread and Non-dread;'
+</details>

@@ -34,3 +34,8 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 ज्ञानान्तरङ्गमिति विद्वांस एव मन्यन्त इत्यत आह **ये त्वि**ति। बाला
 अविवेकिनः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sankhya and Yoga are, the young say, separate (from each other), but not the wise; he who properly observes (or follows) even one obtains the fruit of both.
+</details>

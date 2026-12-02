@@ -33,3 +33,8 @@ are merely particular states of an existent entity. Now thread etc., do really e
 (finally) powder. Here, what is called annihilation is the attainment of a succeeding stage by an entity which existed previously in a preceding stage. And this annihilation itself is called birth in that stage. Thus,
 the seence called birth and annihilation being inevitable for an evolving entity, it is not worthy of you to grieve. Now Sri Krsna says that not even the slightest grief arising from seeing an entity passing from a previous existing stage to an opposite stage, is justifiable in regard to human beings etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'To what is born death is certain; and birth is as certain to what dies. Hence, a matter which cannot be averted, thou shouldst not deplore.'
+</details>

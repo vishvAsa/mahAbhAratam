@@ -33,3 +33,13 @@ title = "33 यथा सर्वगतम्"
 अवस्थितः seated; देहे in the body; तथा so; आत्मा the Self; न not;
 उपलिप्यते is tainted.Commentary Ether pervades everything. All are immersed in it. There is no point whereunto ether does not penetrate and pervade and yet it is not tainted by anything. Even so the Self pervades the whole body and the whole world. Being subtler than the body the Self is never tainted by it or anything else. It is unattached and actionless. It has no parts or limbs. So virtuous and vicious actions cannot contaminate the Self. It is ever pure and stainless.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even as the one sun illumines the whole world, even so, O descendant of Bharata, does the embodied soul illumine all bodies.
+</details>
+
+<details><summary>Telang</summary>
+
+As by (reason of its) subtlety the all-pervading space is not tainted, so the self stationed in every body is not tainted.
+</details>

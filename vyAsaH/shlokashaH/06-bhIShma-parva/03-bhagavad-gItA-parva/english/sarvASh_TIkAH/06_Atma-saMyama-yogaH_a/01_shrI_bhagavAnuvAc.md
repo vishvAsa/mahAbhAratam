@@ -39,3 +39,13 @@ bounden; कर्म duty; करोति performs; यः who; सः he; स
 etc.; performed without the expectation of their fruits purify the mind and become the means to Dhyana Yoga or the Yoga of Meditation.Karyam Karma bounden duty.Niragnih without fire. He who has renounced the daily rituals like Agnihotra; which are performed with the help of fire.Akriya without action. He who has renounced austerities and other meritorious acts like building resthouses; charitable dispensaries; digging wells;
 feeding the poor; etc.Sannyasi he who has renounced the fruits of his actions.Yogi he who has a steady mind. These two terms are applied to him in a secondary sense only. They are not used to denote that he is in reality a Sannyasi and a Yogi.The Sannyasi performs neither Agnihotra nor other ceremonies. But simply to omit these without genuine renunciation will not make one a real Sannyasi. (Cf.V.3)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : He who does the prescribed work without caring for its fruit, is a Sannyāsi as also a Yogi, and not he who is without the (sacred) fire and without action.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: He who, regardless of the fruit of actions, performs the actions which ought to be performed, is the devotee and renouncer; not he who discards the (sacred) fires, nor he who performs no acts.
+</details>

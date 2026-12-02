@@ -36,3 +36,13 @@ and.Commentary From Sattva When Sattva becomes predominant. Sattva awakesn knowl
 Greed is born of Rajas. Rajas creates insatiable desire. Rajas makes one blind to the interests and the feelings of others. A Rajasic man treats others as tools to be utilised for his own selfadvancement or selfaggrandisement.Tamas produces shortsightedness; torpor and ignorance. A Tamasic man does not think a bit of the future conseences.
 He completely identifies himself with the body and begins to fight with people if they injure his body or speak ill of him. He is ready to do any sinful act in retaliation. He has no sense of proportion and no sense of balance or poise.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From Sattva results knowledge, from Rajas only greed, and from Tamas nothing but inadvertence, delusion and ignorance.
+</details>
+
+<details><summary>Telang</summary>
+
+From goodness is produced knowledge, from passion avarice, and from darkness heedlessness and delusion and ignorance also.
+</details>

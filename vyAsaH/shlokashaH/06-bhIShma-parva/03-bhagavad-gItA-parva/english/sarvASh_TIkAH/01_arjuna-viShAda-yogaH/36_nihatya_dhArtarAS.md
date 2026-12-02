@@ -38,3 +38,13 @@ sin; एव only; आश्रयेत् would take hold; अस्मान�
 Commentary Janardana means one who is worshipped by all for prosperity and salvation -- Krishna.He who sets fire to the house of another; who gives poision; who runs with sword to kill; who has plundered wealth and lands; and who has taken hold of the wife of somody else is an atatayi.
 Duryodhana had done all these evil actions.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+What joy will be ours, O Janārdana (Sri Krishna), by slaying these sons of Dhritarāshtra? Sin alone will overtake us if we kill these aggressors.
+</details>
+
+<details><summary>Telang</summary>
+
+What joy shall be ours, O Ganârdana! after killing Dhritarâshtra's sons? Killing these felons we shall only incur sin.
+</details>

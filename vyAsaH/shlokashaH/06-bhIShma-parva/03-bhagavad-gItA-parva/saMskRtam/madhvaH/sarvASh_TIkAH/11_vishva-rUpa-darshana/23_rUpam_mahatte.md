@@ -11,3 +11,8 @@ title = "23 रूपम् महत्ते"
 
 ॥11.23॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thighs and feet, of many breasts, terrific with fearful teeth, the worlds are terror-struck, as also am I.
+</details>

@@ -36,3 +36,8 @@ this; प्राप्स्ये (I) shall obtain; मनोरथम् des
 wealth.Commentary I will be able to acire all that the world possesses.
 Then I will be the lord of all wealth. No one will be eal to me on the surface of this earth.In future Next year this wealth also shall be mine. I will be known to the world as a man of immense wealth. People will address me as my lord.These demons (who think like this) become selfconceited on account of their wealth. Their heads are swollen with pride. They regard everyone else as worthless as straw. Pride of wealth destroyes their power of discrimination. They strive for happiness but they never obtain it. They are entangled in the meshes of Maya. They are wedded to sin and misry here and hereafter.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"This has been gained to-day by me; this desire I shall obtain; this wealth is mine, and this other too will be mine.
+</details>

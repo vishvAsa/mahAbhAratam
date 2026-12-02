@@ -34,3 +34,13 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 पाण्डव O Pandava.Commentary Sampat Endowment; wealthy state; nature;
 virtue.Moksha Liberation from the bondage of Samsara; release from the round of birth and death. The,divine nature leads to salvation the demoniacl nature; to bondage.As Arjuna was already griefstricken and dejected; Lord Krishna assures him not to feel alarmed at this description of the Asuric alities which bring grief and delusion; as he was born with Sattvic tendencies; leading towards salvation. Arjuna; on hearing the words of Lord Krishna; might have thought within himself; Do I possess divine nature or demoniacal nature The Lord; in order to remove Arjunas doubt; said; Grieve not; O Arjuna; thou art born with divine alities. Thou art fortunate. Thou mayest attain to the happiness of Selfrealisation.Do not think; O Arjuna; that by engaging yourself in battle and killing people you will become an Asura. Grieve not on this score. You will establish the kingdom of righteousness by fighting this righteous battle.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Divine wealth is deemed to lead to Liberation and the demoniac to bondage. Grieve not, O son of Pāṇḍu, you are born for divine wealth.
+</details>
+
+<details><summary>Telang</summary>
+
+Godlike endowments are deemed to be (means) for final emancipation, demoniac for bondage. Grieve not, O descendant of Bharata! you are born to godlike endowments.
+</details>

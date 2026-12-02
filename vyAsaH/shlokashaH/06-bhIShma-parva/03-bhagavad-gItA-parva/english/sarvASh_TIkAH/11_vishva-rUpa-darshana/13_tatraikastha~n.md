@@ -36,3 +36,13 @@ the whole; प्रविभक्तम् divided; अनेकधा in many
 देवदेवस्य of the God of gods; शरीरे in the body; पाण्डवः son of Pandu;
 तदा then.Commentary Tatra There -- in the Cosmic Form.Anekadha Many groups -- gods; manes; men and other species of beings.Arjuna beheld all forms as the forms of the Lord; all heads as His heads; all eyes as His eyes; all hands as His hands; all feet as His feet; every part of every body as the limb of the Lords divine form. Wherever he looked he beheld nothing but the Lord. He got mystic divine knowledge.Sanjaya has given a truly graphic description of the Cosmic Form. Yet; it would be futile to grasp it with the finite mind. It is a transcendental vision; beyond the reach of the mind and senses. It has to be realised in Samadhi.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then the son of Pāṇḍu saw the entire universe with its manifold divisions united there, in the body of the God of gods.
+</details>
+
+<details><summary>Telang</summary>
+
+There the son of Pându then observed in the body of the god of gods the whole universe (all) in one, and divided into numerous (divisions).
+</details>

@@ -28,3 +28,8 @@ title = "41 व्यवसायात्मिका"
 कदाचिद्विप्रतिपत्तिः यतस्तवैकत्र निष्ठाभावः अप्रामाणिकेषु विद्यमानाऽपि
 विप्रतिपत्तिः किं करिष्यति इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The teaching which forms the true conclusion is here but one, O delight of the Kurus; (whereas) the teachings of those who have not come to the true conclusion are many-branched and endless.
+</details>

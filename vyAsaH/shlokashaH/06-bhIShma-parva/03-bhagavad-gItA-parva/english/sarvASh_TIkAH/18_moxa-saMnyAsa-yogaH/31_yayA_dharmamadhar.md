@@ -35,3 +35,13 @@ and; अयथावत् wrongly; प्रजानाति understands; ब
 righteousness; virtue; law are very poor translations of the word. That which elevates you and takes you to the goal; i.e.; Brahman or the Self;
 is Dharma. That which hurls you down into the dark abyss of ignorance is Adharma. What is ordained in the scriptures is Dharma what is prohibited by them is Adharma. A Rajasic intellect is not able to distinguish between right and wrong or to understand the difference between righteous and unrighteous actions.Ayathavat Wrongly Contrary to what is determined by all authorities or men of wisdom or to the highest knowledge.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That understanding by which one knows incorrectly righteousness and unrighteousness, and what ought to be done and what ought not to be done, is Rājasika, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+That intelligence, O son of Prithâ! is passionate, by which one imperfectly understands piety and impiety, what ought to be done and also what ought not to be done.
+</details>

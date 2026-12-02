@@ -11,3 +11,8 @@ title = "47 योगिनामपि सर्वेषाम्"
 
 ॥6.47॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even of all the Yogis he is considered by Me to be the foremost Yogi, who worships Me with faith, with his mind and heart centred in Me.
+</details>

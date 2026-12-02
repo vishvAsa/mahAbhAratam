@@ -34,3 +34,8 @@ title = "42 यामिमाम् पुष्पिताम्"
 अतएव प्राय इत्याह **देवा** वेदाभिमानिनः। तत्प्रकारसूचनार्थं मां विधत्त
 इत्याद्युदाहृतम्। वदन्ति वेदाः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who from want of insight, rejoice in the letter of the Vedas, saying: "There is nothing else"; those who have set their heart on desires or pleasures and think Svarga to be the highest goal; those who declare that this Word (Vedas) which offers (promises) birth, action and its fruits, and prescribes ceremonies of too many details, which promises to bear the flower (of limited fruits)—this Word tends to enjoyment and wealth; those whose minds are drawn away by that (Word) and who cling to pleasure and wealth—of those men is denied the knowledge of true conclusions (necessary) for settling the mind and heart in the Lord.
+</details>

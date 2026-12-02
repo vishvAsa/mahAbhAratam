@@ -11,3 +11,8 @@ title = "28 अव्यक्तादीनि भूतानि"
 
 ॥2.28॥ स्पष्टनं न जन्ममरणस्वरूपनिरूपणेन।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Bodies (of beings) have their origin in the Unmanifest, have a manifest middle (state) and indeed have their end, O Bharata; in the Unmanifest; What is there to be grieved at?
+</details>

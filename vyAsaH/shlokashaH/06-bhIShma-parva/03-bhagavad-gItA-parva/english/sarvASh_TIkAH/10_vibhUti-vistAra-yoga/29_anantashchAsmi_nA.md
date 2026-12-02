@@ -36,3 +36,13 @@ Aryaman among the Manes I am; I am Yama among the governors.
 10.29 अनन्तः Ananta; च and; अस्मि (I) am; नागानाम् among Nagas; वरुणः
 Varuna; यादसाम् among watergods; अहम् I; पितॄणाम् among the Pitris or ancestors; अर्यमा Aryaman; च and; अस्मि (I) am; यमः Yama; संयमताम् among governors; अहम् I.Commentary Ananta is the king of hooded serpents or cobras. He is firecoloured.Varuna is the king of the watergods.Waterdeities The gods connected with waters.Aryaman is the king of the manes.I am Yama; the witness of the acts of all living beings; who keeps account of the good and bad actions of the people.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Among non-poisonous snakes I am Ananta, of acquatic beings I am Varuṇa, of the manes I am Aryaman, of regulators I am Yama.
+</details>
+
+<details><summary>Telang</summary>
+
+Among Nâga snakes I am Ananta; I am Varuna among aquatic beings. And I am Aryaman among the manes, and Yama among rulers.
+</details>

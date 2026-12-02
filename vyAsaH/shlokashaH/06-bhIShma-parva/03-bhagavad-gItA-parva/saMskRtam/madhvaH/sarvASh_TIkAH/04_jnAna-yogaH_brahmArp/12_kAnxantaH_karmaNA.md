@@ -20,3 +20,8 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 ही**ति भगवत एव। अत्र हीति सूचितं प्रमाणमाह **तस्मादि**ति। धनसनयो
 धनलाभवन्तः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who desire the realisation (of the fruit) of their works are here worshipping the gods. For, in the world of men the accomplishment (arising) from action is sooner realised.
+</details>

@@ -36,3 +36,13 @@ For, nobody who has not given up expectations can be a yogi.
 असंन्यस्तसङ्कल्पः one who has not renounced thoughts; योगी Yogi; भवति
 becomes; कश्चन anyone.Commentary Sankalpa is the working of the imagining faculty of the mind that makes plans for the future and guesses the results of plans so formed. No one can become a Karma Yogi who plans and schemes and expects fruits for his actions. No devotee of action who has not renounced the thought of the fruits of his actions can become a Yogi of steady mind. The thought of the fruits will certainly make the mind unsteady.Lord Krishna eulogises Karma Yoga here because it is the means or an external aid (Bahiranga Sadhana) to Dhyana Yoga. Karma Yoga is a steppingstone to Dhyana Yoga. It leads to the Yoga of Meditation in due course. In order to encourage the practice of Karna Yoga it is stated here that Karma Yoga is Sannyasa. (Cf.V.4)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know that which is extolled as Sannyāsa, to be Yoga, O Pāṇḍava (Arjuna). Verily, no one becomes a Yogi without renouncing desire for the fruit of action.
+</details>
+
+<details><summary>Telang</summary>
+
+Know, O son of Pându! that what is called renunciation is devotion; for nobody becomes a devotee who has not renounced (all) fancies.
+</details>

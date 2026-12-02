@@ -156,3 +156,8 @@ title = "47 कर्मण्येवाधिकारस्ते मा"
 विचारस्योपलक्षकः सत्यम् तथापि तत्पूर्वको विचारो लक्ष्यते अन्यथा
 सम्बन्धाभावात् लोकसिद्धन्यायात् लोकसिद्धव्याप्तिकानुमानात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Only in respect of action there is eligibility in thee, never in respect of its fruits; (so) do not make the fruit a motive for thy action, nor let there be on thy part any attachment to inaction.
+</details>

@@ -35,3 +35,13 @@ title = "10 अपर्याप्तन् तदस्माकम्"
   
 Commentary The verse is differently interpreted by different commentators. Sridhara Swami takes the word aparyaptam to mean insufficient. Ananda Giri takes it to mean unlimited.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"That army of ours, protected by Bhishma, is insufficient; but this army of theirs, protected by Bhima, is sufficient.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus our army which is protected by Bhîshma is unlimited; while this army of theirs which is protected by Bhîma is very limited.
+</details>

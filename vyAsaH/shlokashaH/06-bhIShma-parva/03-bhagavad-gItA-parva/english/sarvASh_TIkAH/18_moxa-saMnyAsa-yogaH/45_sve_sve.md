@@ -36,3 +36,13 @@ Devoted to one's own action, how one attains success that you must hear from Me.
 श्रृणु hear.Commentary This is the division of labour for which each caste is fitted according to its own nature. The duty prescribed is your sole support; and the highest service you can render to the Supreme is to carry it out wholeheartedly; without expectation of fruits; with the attitutde of dedication to the Lord. This will surely lead you to the Supreme. All the impurities of the mind will be washed away by the performance of ones own duty and you will be fit for Selfknowledge.Sve sve karmani Each devoted to his own duty in accordance with his nature
 (Guna) or caste. It is impossible to attain Moksha by works alone but works purify the heart and prepare the aspirant for receiving the divine light.The attitude of worshipfulness is prescribed for work
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Devoted to his own duty, a man attains perfection. Listen how one engaged in one's own duty attains perfection.
+</details>
+
+<details><summary>Telang</summary>
+
+(Every) man intent on his own respective duties obtains perfection. Listen, now, how one intent on one's own duty obtains perfection.
+</details>

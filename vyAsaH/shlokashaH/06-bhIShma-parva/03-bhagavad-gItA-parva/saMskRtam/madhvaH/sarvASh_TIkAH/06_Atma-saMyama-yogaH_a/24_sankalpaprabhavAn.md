@@ -15,3 +15,8 @@ title = "24 सङ्कल्पप्रभवान्कामांस्�
 कथमुच्यते मनसैवेन्द्रियग्राममिति तत्राह **मनसैवे**ति। स्वरूपकथनमेतदिति
 भावः। इति ज्ञापयितुमिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having completely abandoned all the enjoyments that have their origin in sankalpa, and by the mind alone having restrained the group of the senses on all sides,
+</details>

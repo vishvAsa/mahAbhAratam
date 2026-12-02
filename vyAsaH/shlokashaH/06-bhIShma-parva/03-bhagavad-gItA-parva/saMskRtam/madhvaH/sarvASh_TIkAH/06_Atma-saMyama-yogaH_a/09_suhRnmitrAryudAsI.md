@@ -77,3 +77,8 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 प्रतीयते अत आह **प्रत्युपकारे**ति। निरपेक्षयाऽनपेक्षया अवासितमप्रियं तत
 उपक्रियमाणात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He excels whose judgment is even-handed with regard to the good-hearted, the friend, the foe, the indifferent, the middling, the hated and the related; even to the righteous and the wicked.
+</details>

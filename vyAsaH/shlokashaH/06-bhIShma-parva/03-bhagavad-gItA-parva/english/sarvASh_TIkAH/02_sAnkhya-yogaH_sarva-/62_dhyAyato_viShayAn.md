@@ -34,3 +34,13 @@ anger; अभिजायते arises.Commentary When a man thinks of the beaut
 If anybody puts any obstruction in his way of obtaining the objects he hates him; fights with him and develops hostility towards hi.
 (Cf.II.64).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For a person thinking of the sense-objects there grows an attachment for them; from attachment arises desire, from desire results anger, from anger results delusion, from delusion results confusion of memory, from confusion of memory results destruction of intelligence and from destruction of intelligence he perishes.
+</details>
+
+<details><summary>Telang</summary>
+
+The man who ponders over objects of sense forms an attachment to them; from (that) attachment is produced desire; and from desire anger is produced; from anger results want of discrimination; from want of discrimination, confusion of the memory; from confusion of the memory, loss of reason; and in consequence of loss of reason. he is utterly ruined.
+</details>

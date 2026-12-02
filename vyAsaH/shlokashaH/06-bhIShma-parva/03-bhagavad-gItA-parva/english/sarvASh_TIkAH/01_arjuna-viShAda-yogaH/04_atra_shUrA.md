@@ -35,3 +35,15 @@ Yoyudhana (Satyaki), Virata and Drupada, of the great car (mighty warriors).
 eal to Bhima and Arjuna; युधि in battle; युयुधानः Yuyudhana; विराटः
 Virata; च and; द्रुपदः Drupada; च and; महारथः of the great car.Commentary Technically; maharatha means a warrior who is proficient in the science of war and who is able to fight alone with ten thousand archers.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This gloss called Subodhini, a mere intelligent reading of which elucidates the meaning of the Gītā, should always be meditated upon by the wise.
+
+"Here are mighty-bowed heros, equals of Bhīma and Arjuna in battle—Yuyudhāna (Sātyaki), and Virāṭa and Drupada, the mighty warrior.
+</details>
+
+<details><summary>Telang</summary>
+
+In it are heroes (bearing) large bows, the equals of Bhîma and Arguna in battle--(namely), Yuyudhâna, Virâta, and Drupada, the master of a great car, and Dhrishtaketu, Kekitâna, and the valiant king of Kâsî, Purugit and Kuntibhoga, and that eminent man Saibya; the heroic Yudhâmanyu, the valiant Uttamaugas, the son of Subhadrâ, and the sons of Draupadî--all masters of great cars.
+</details>

@@ -11,3 +11,9 @@ title = "10 अनेकवक्त्रनयनमनेकाद्भु�
 
 11.10 Sri Abhinavagupta did not comment upon this sloka.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अनेकवक्त्रनयनमनेकाद्भुतदर्शनम् ।  
+अनेकदिव्याभरणं दिव्यानेकोद्यतायुधम् ॥ १० ॥
+</details>

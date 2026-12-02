@@ -18,3 +18,10 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 'great sacrifices' etc., will not be able to achieve human ends which are associated with the material world and are called by the names of virtue, wealth and worldly satisfactions. How then can the man's supreme end called release (Moksa), which is other than these, be attained; As Moksa, man's supreme end, has been mentioned, other objectives different from it, are named 'this world.' That is, indeed, the material world.
 \[Perhaps the idea is that all types of sacrificers should perform the Panca-Maha-Yajnas, and take the remnants of it as their daily food. Only in this way can we give some meaning to 'ambrosial food' connected with the performance of all the various kinds of sacrifice mentioned in the above verses.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+30½. 'The eaters of the nectar-like remnants of yajña-offered food repair to the eternal Brahm.'
+
+'To the non-sacrificer, this world is not; whence the other (world), O Kuru-best!?'
+</details>

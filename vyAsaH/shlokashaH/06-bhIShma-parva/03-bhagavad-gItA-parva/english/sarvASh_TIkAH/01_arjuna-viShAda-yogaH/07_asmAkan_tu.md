@@ -34,3 +34,19 @@ those who are the commanders of my army. I shall name them to refresh your memor
 those; निबोध know (thou); द्विजोत्तम (O) best among the twicorn ones;
 नायकाः the leaders; मम my; सैन्यस्य of the army; संज्ञार्थम् for information; तान् them; ब्रवीमि speak; ते to thee.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Know also, O best amongst the twice-born (Brāhmaṇas), those who are distinguished amongst us, the leaders of my army. I shall name them for your information.
+</details>
+
+<details><summary>Telang</summary>
+
+And now, O best of Brâhmanas! [^telang_1_p2_n1] [^telang_1_p2_n2]
+
+[^telang_1_p2_n1]: Several of these modes of array are described in Manu VII, 187, like a staff, like a wain, like a boar, &c. That of the Pândavas, here referred to, appears to have been like the thunderbolt, as to which see Manu VII, 191.
+
+[^telang_1_p2_n2]: This is a literal rendering; the technical meaning is 'a warrior proficient in military science, who can fight single-handed a thousand archers.'
+
+learn who are most distinguished among us, and are leaders of my army. I will name them to you, in order that you may know them well.
+</details>

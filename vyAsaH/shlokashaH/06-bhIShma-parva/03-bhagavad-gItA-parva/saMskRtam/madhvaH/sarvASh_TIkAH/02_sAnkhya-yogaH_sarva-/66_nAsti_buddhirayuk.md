@@ -29,3 +29,8 @@ title = "66 नास्ति बुद्धिरयुक्तस्य"
 संसारिभिरलभ्यं परमं सुखं चेति ज्ञापयितुं प्रसङ्गादुक्तम्। एतदेवावेक्ष्य
 भाष्यकृता ब्रह्मादिपदादित्याद्युक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Contemplation is not possible for him who does not restrain the mind; for him who does not contemplate, direct perception does not arise, for him who has not gained the perception, release is impossible. Without release, whence is happiness?
+</details>

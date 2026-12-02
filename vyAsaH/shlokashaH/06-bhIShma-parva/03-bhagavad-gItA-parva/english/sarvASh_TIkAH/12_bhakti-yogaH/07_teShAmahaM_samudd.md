@@ -34,3 +34,8 @@ before long, a redeemer from the ocean of the death-cycle, O son of Prtha !
 out of the ocean of the mortal Samsara; भवामि (I) become; नचिरात् ere long; पार्थ O Arjuna; मयि in Me; आवेशितचेतसाम् of those whose minds are set.Commentary Mortal Samsara The round of birth and death. The devotee who does total; unconditional; and ungrudging selfsurrender to the Lord;
 who places himself completely at the mercy of the Lord; and who fixes of actions by offering them to the Lord and who thus destroys any power in the actions to bear fruit; and who has abandoned even the idea of liberation; is soon lifted by the Lord from the mortal plane to the abode of Immortality.I redeem such persons who have become Macchitta i.e.; mind united with Me; from the ocean of the mortal world or worldly life; without delay. (Cf.X.10.11XII.6and7)
 </details>
+
+<details><summary>Telang</summary>
+
+As to those, however, O son of Prithâ! who, dedicating all their actions to me, and (holding) me as their highest (goal), worship me, meditating on me with a devotion towards none besides me, and whose minds are fixed on me, I, Without delay, come forward as their deliverer from the ocean of this world of death.
+</details>

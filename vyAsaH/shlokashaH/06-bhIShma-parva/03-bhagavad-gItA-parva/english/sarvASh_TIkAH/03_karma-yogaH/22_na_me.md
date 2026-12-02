@@ -35,3 +35,15 @@ title = "22 न मे"
 अनवाप्तम् unattained; अवाप्तव्यम् to be attained; वर्ते am; एव also; च
 and; कर्मणि in action.Commentary I am the Lord of the universe and therefore I have no personal grounds to engage. Myself in action. I have nothing to achieve as I have all divine wealth; as the wealth of the universe is Mine; and yet I engage Myself in action.Why do you not follow My example Why do you not endeavour to prevent the masses from following the wrong path by setting an example yourself If you set an example; people will follow you as you are a leader with noble alities.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I have no duty to perform, O Pārtha,footnote{Son of Pṛthā or Kuntī, i.e., Arjuna.} (Arjuna) nor is there anything in the three worlds unattained which is to be attained, still I am engaged in action.
+</details>
+
+<details><summary>Telang</summary>
+
+There is nothing, O son of Prithâ!
+
+for me to do in (all) the three worlds, nothing to acquire which has not been acquired. Still I do engage in action.
+</details>

@@ -11,3 +11,8 @@ title = "30 साधिभूताधिदैवम् माम्"
 
 ॥7.30॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who know Me together with Adhibhuta and Adhidaiva, and with Adhiyagna and also at the time of departing,—those are the persons devoting their mind (to contemplation).
+</details>

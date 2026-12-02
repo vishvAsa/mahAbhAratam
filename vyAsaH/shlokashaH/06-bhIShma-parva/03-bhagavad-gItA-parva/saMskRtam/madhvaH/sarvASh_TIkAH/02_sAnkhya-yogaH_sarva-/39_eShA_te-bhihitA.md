@@ -62,3 +62,8 @@ title = "39 एषा तेऽभिहिता"
 वाङ्मात्रमुक्तं किन्तु तव बोधो यथोत्पद्यते
 तथेत्यप्रसिद्धपदोपादानप्रयोजनमित्युक्तं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This knowledge in respect of Sankhya has been imparted to thee; and in respect of Yoga, too, listen to this (what follows), imbued with which knowledge, O Partha, thou shalt cast away the bonds of Karma.
+</details>

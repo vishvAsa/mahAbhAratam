@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.20॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Then having seen the sons of Dhritarashtra standing in battle order, the throwing of missiles, having almost commenced, Arjuna the son of Pandu whose emblem is an ape took up his bow.
+</details>

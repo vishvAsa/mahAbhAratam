@@ -18,3 +18,8 @@ title = "01 किन् तद्ब्रह्म"
 
 8.1 8.2 Arjuna said What are that brahman, Adhyatma and Karma which have been mentioned as what should be known by those who aspire for release from old age and death while they take refuge with the Lord; What are Adhibuta and Adhidaiva, which should be known by the aspirants for wealth; Who is Adhiyajna that is to be known by the three groups as their dying hour. In what manner are You to be known by these three groups who are self-controlled;
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O Purushottama!footnote{insight, for enlightenment. These can be grouped as Class B [nearly corresponding to jijñāsu]. Lastly there are the prayers that ask for nothing, that consist in contemplation and adoration of the Divine Perfection, in intense aspiration for union with God--the ecstasy of the mystic, the meditation of the sage, the soaring rapture of the saint. These we will call class C [corresponding to jñānī]. Vide notes 2, 3, 4 of P: 243; and 1 of P: 244.}, What is Tad-Brahma? What is Adhyātma? What is Karma? What again is that which was called Adhibhūta; and what is Adhidaiva?
+</details>

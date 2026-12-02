@@ -25,3 +25,8 @@ title = "39 वायुर्यमोऽग्निर्वरुणः"
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thou art Vayu and Yama, Agni, Varuna, Sasanka, Prajapati; and Thou art the grandsire. Bow to Thee a thousand times again and again; again and again I bow to Thee.
+</details>

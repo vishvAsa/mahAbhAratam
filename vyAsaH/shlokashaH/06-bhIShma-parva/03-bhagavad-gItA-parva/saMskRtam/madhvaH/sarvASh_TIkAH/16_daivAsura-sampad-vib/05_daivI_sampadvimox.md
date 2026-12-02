@@ -22,3 +22,8 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 इत्येतद्विहायेदं व्याख्यातम्। अर्जुनस्य
 देवत्वप्रसिद्धेरेतत्साहचर्यात्तत्राऽप्येतदर्थत्वोपपत्तेः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+It is seen that the divine nature is for Moksha and Asura nature is for bondage; grieve not, O Pandava; thou art born with the divine nature.
+</details>

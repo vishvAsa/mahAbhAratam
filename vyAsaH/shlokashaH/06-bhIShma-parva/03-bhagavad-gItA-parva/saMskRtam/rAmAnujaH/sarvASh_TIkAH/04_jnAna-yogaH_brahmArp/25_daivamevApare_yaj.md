@@ -24,3 +24,12 @@ title = "25 दैवमेवापरे यज्ञम्"
 'sacrifice' is used in the sense of the oblation, the ladle etc., reired for performing a sacrifice and therefore they are said to constitute
 'sacrificing.' These are of the nature of Brahman. 'Offer by means of sacrifice' indicates the ladle and other implements for the accomplishment of sacrifice.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+24½. 'Some Yogīs devoutly observe the Daiva-yajña only.
+
+'Others pour into Brahma-fire, yajña with yajña'.footnote{Cp: 'Yajñēna yajñam ayajanta Devāḥ.' (Tait: Up°. Purusha-sūkta).} Here, with yajña refers to the apparatus, food etc., used in the (Vedic) Sacrifices.
+
+'By Brahma-apparatus, the Brahma-oblation' &c (iv-
+</details>

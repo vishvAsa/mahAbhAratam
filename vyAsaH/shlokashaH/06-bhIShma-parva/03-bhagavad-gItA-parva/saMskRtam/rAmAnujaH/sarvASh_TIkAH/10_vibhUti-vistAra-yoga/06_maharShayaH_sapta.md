@@ -16,3 +16,8 @@ title = "06 महर्षयः सप्त"
 
 10.6 'The seven great Rsis of yore', namely, those seven great Rsis like Bhrgu etc., were from the mind of Brahma in the cycle of the past Manu to perpetuate the creation permanently; and the four Manas called the sons of Savarna existed for the work of eternal sustentation. All creatures in the world are their progeny. So they are the generators of this progeny as also their sustainers till the time of Pralaya. These Bhrgu etc., and the Manus, derive their mental condition from Me. Their disposition is My disposition - they subsist on My disposition. The meaning is they follow My will.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In the past, the Maharshis Seven,footnote{Sub: Up⁰. I. 'Sa mānasān sapta-putrān asṛijat,} and the Manus Four, were the mind-born those from whom sprang all this progeny in the world.'
+</details>

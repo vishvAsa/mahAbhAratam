@@ -23,3 +23,8 @@ title = "07 प्रवृत्तिञ् च"
 (Daksha Sm., 2.23). Likewise, 'truth' is not found among them, viz.,
 that truthful speech, which is conducive to the welfare of beings and which is in accordance with one's actual knowledge, does not characterise them. Moreover:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The Non-divine know not (the ways of) 'activity' or of 'passivity;' 'Neither cleanliness, nor holy conduct, nor truth is found in them.'
+</details>

@@ -40,3 +40,13 @@ perfection; अवाप्स्यसि thou shalt attain.Commentary Even if 
 (Padasevana); (5) offering flowers in worship (Archana); (6) doing prostrations to the Lord (Vandana); (7) becoming His servant (Dasya);
 (8) friendship with Him (Sakhya); and (9) doing total selfsurrender to the Lord (Atmanivedana). (Cf.III.19XI.55)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If you are unable even to practise, then be soley devoted to rites for Me ; even by doing rites for My sake, you will attain perfection.
+</details>
+
+<details><summary>Telang</summary>
+
+Even performing actions for (propitiating) me, you will attain perfection.
+</details>

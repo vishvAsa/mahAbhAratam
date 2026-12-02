@@ -23,3 +23,8 @@ title = "07 तेषामहं समुद्धर्ता"
 अत्र श्रुत्यादिसम्मतिं चाह -- **उक्तं चे**ति। तेषामार्तादीनां मध्ये गतिः
 साधनादिसम्पादकः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of them that have thoroughly given their mind to Me, I ere long become, O Partha, the protector from the ocean of life and death (birth and death).
+</details>

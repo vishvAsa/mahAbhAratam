@@ -37,3 +37,13 @@ from the performance of sacrifices properly; from the practice of austerities --
 (primeval); and is the first or ancient.Idam Viditva Having known this.
 Having known properly the answers given by the Lord to the seven estions put by Arjuna at the beginning of this chapter.(This chapter is known by the name Abhyasa Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the eighth discourse entitledThe Yoga of the Imperishable Brahman. ,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever good result is declared regarding the Vedas, sacrifices, asceticism and gifts—all that the Yogi who knows the above transcends and attains the primeval supreme Abode.
+</details>
+
+<details><summary>Telang</summary>
+
+A devotee knowing all this, obtains all the holy fruit which is prescribed for (study of) the Vedas, for sacrifices, and also for penances and gifts, and he attains to the highest and primeval seat.
+</details>

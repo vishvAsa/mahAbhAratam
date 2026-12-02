@@ -38,3 +38,19 @@ forbearance; truthfulness; purity; etc. They control the senses and steady the m
 truthfulness and purity in thought; word and deed. They worship Me with great faith and devotion as the inner Self hidden in their heart. As a neophyte cannot see God face to face; he will have to worship his Guru
 (spiritual preceptor) firt and regard him as God or Brahman Himself.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Always praising Me, striving with austere vows, and bowing down to Me with devotion, always steadfast, they worship Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Constantly glorifying me, and exerting themselves, firm in their vows, and saluting me with reverence, [^telang_9_p2_n1] [^telang_9_p2_n2]
+
+[^telang_9_p2_n1]: For a knowledge of the supreme, or for the means of such knowledge.
+
+[^telang_9_p2_n2]: Vows = veracity, harmlessness, &c.
+
+they worship me, being always devoted.
+</details>

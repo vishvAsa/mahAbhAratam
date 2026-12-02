@@ -35,3 +35,13 @@ I am your pupil; please teach me, who am taking refuge in You.
 ब्रूहि say; तत् that; मे for me; शिष्यः disciple; ते Thy; अहम् I; शाधि
 teach; माम् me; त्वाम् to Thee; प्रपन्नम् taken refuge.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With my natural traits overcome by (a sense of) helplessness and sin, and my mind perplexed regarding (my) duty, I ask You—tell me that which is definitely good for me. I am Your disciple; teach me who have taken refuge in You.
+</details>
+
+<details><summary>Telang</summary>
+
+With a heart contaminated by the taint of helplessness, with a mind confounded about my duty, I ask you. Tell me what is assuredly good for me. I am your disciple; instruct me, who have thrown myself on your (indulgence).
+</details>

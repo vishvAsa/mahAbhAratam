@@ -18,3 +18,8 @@ title = "20 गुणानेतानतीत्य"
 कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति
 वाक्यशेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The dweller of the body having overcome these three qualities that have displayed themselves in this body becomes free from birth and death, old age and misery, and attains to Amrita (the immortal, i.e., the Para Brahman.)
+</details>

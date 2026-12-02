@@ -45,3 +45,8 @@ title = "45 त्रैगुण्यविषया वेदा"
 स्यात्। नचैवं प्रत्युत तदनुगुण एवेति भावः। धर्मशब्दोऽत्र
 निवृत्तिधर्मपरः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Vedas seem to speak of what pertains to the three qualities; get thyself, O Arjuna, free from the effect of the three qualities; stand aloof from the pairs of opposites; always take thy stand on the Eternally Excellent; be free from the cares of gain and security; (and) ever have the Lord with thee.
+</details>

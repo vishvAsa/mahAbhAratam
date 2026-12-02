@@ -44,3 +44,8 @@ title = "11 ये यथा"
 विश्वकर्मैवमुच्यत इत्यत आह **भगवानेवे**ति। तत्र चेति सम्बन्धः। अनेन
 भगवतः सर्वयज्ञादिभोक्तृत्वे बाधकं परिहृतम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+As they resort to Me, so do I serve them; Oh, Partha, men are all following the path of Mine.
+</details>

@@ -70,3 +70,19 @@ sattvikam, born of sattva.
 
 [[८३४]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This threefold austerity, practised by devoutfootnote{Balanced in mind: unaffected in success and failure—A.} men with utmost faith, desiring no fruit, they call Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रद्धयेति । युक्तैरेकाग्रचित्तैः परमेश्वरभक्तियुक्तैरत एवाफलाकाङ्क्षिभिर्नरैः परया श्रद्धया तप्तं तत्रिप्रकारकं तपः सात्त्विकं सत्त्वगुणसंभावितातिश्रद्धया निष्पादितत्वात्सात्त्विकमिति परिचक्षते । कथयन्तीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रद्धयेति । अफलाकाङ्क्षिभिः फलाकाङ्क्षारहितैः फलसङ्गतो नरकं भवतीति ये मन्यन्ते तैः सत्त्वप्रकृतिभिः नरैः परया श्रद्धया युक्तैः यत्तपः कायिकवाचिकमानसभेदेन त्रिविधं तप्तं तत्तपः सत्त्वनिर्वृत्तत्वात् सात्त्विकमिति परिचक्षते शिष्टाः कथयन्तीत्यर्थः ।  
+सात्त्विकतपोलक्षणमुक्त्वा राजसतपोलक्षणमाह—
+</details>

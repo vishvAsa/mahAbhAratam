@@ -37,3 +37,13 @@ enter; नाशाय to destruction; समृद्धवेगाः with ic
 only; नाशाय to destruction; विशन्ति enter; लोकाः creatures; तव Thy; अपि
 also; वक्त्राणि mouths; समृद्धवेगाः with ickened speed.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As moths enter a blazing fire with great speed only to be destroyed, even so are these people also entering into Your mouths with great speed just to be destroyed.
+</details>
+
+<details><summary>Telang</summary>
+
+As butterflies, with increased velocity, enter a blazing fire to their destruction, so too do these people enter your mouths with increased velocity (only) to their destruction.
+</details>

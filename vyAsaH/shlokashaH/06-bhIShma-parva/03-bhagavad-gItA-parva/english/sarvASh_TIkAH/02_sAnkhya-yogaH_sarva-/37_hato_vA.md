@@ -35,3 +35,13 @@ resolution made in favour of \[fighting\] the battle.
 जित्वा having conered; वा or; भोक्ष्यसे (thou) wilt enjoy; महीम् the earth; तस्मात् therefore; उत्तिष्ठ stand up; कौन्तेय O son of Kunti;
 युद्धाय for fight; कृतनिश्चयः resolved.Commentary In either case you will be benefited. Therefore; stand up with the firm resolution I will coner the enemy or die.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Either, killed (in battle), you will attain heaven, or, being victorious, you will enjoy the earth. Therefore arise, O son of Kunti, resolved to fight.
+</details>
+
+<details><summary>Telang</summary>
+
+Killed, you will obtain heaven; victorious, you will enjoy the earth. Therefore arise, O son of Kuntî! resolved to (engage in) battle.
+</details>

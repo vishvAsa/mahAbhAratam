@@ -37,3 +37,13 @@ hast seen; माम् Me; यथा as.Commentary This Cosmic Form which thou 
 (penances); nor by charity; nor by sacrifices of various kinds.Arjuna was indeed very fortunate in seeing the Cosmic Form.How can the Lord be seen Listen The heart must be overflowing with true devotion to Him.
 (Cf.XI.48)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Neither by the Vedas, nor by austerities, nor by gifts, nor by sacrifices, am I visible in this form, as you have seen Me.
+</details>
+
+<details><summary>Telang</summary>
+
+I cannot be seen, as you have seen me, by (means of) the Vedas, not by penance, not by gift, nor yet by sacrifice.
+</details>

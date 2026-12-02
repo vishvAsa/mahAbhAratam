@@ -33,3 +33,23 @@ title = "46 किरीटिनङ् गदिनम्"
 अहम् I; तथैव as before; तेनैव that same; रूपेण of form; चतुर्भुजेन (by)
 fourarmed; सहस्रबाहो O thousandarmed; भव be; विश्वमूर्ते O Universal Form.Commentary Arjuna says O Lord in the Cosmic Form I do not know where to turn and to whom to address myself. I am frightened. I am longing to see Thee with conch; discus; mace and lotus. Withdraw Thy Cosmic Form. Assume that same fourarmed form as before.Spiritual aspirants are ofen impatient to have the highest spiritual experiences immediately they begin their Sadhana. This is wrong. They will not be able to withstand the great power that will,surge into them. Be patientO thousandarmed refers to the Cosmic Form.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I like to see You as before diademed, bearing a mace and disc in Your hands; assume that very form with four arms, O thousand-armed one, O You of universal form.
+</details>
+
+<details><summary>Telang</summary>
+
+I wish to see you bearing the coronet and the mace, with the discus in hand, just the same (as before). O you of thousand arms! O you of all forms! assume that same four-handed form. [^telang_11_p7_n1] [^telang_11_p7_n2] [^telang_11_p7_n3] [^telang_11_p7_n4] [^telang_11_p7_n5]
+
+[^telang_11_p7_n1]: The commentators interpret this to mean the perceptible, the unperceived, and the higher principle. Cf. p. 84 supra, and also pp. 103, 113 infra and notes there.
+
+[^telang_11_p7_n2]: See p. 94 supra. Here the commentators say the words mean 'that in which the universe is placed at deluge-time.'
+
+[^telang_11_p7_n3]: Professor Tiele mentions great-grandfather as a name for the Creator among Kaffirs (History of Religion, p. 18). Cf. p. 83 supra.
+
+[^telang_11_p7_n4]: I. e. of whom it is impossible to ascertain whether he is such or such. Cf. p. 94 supra.
+
+[^telang_11_p7_n5]: This is the ordinary form of Krishna.
+</details>

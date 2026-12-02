@@ -773,3 +773,8 @@ _क्षमं_ मम सहानेन,
 'Completely relinishing all Dharmas, seek Me alone for refuge.'
 Expiatory rites can be taken here as what is meant by Dharma, Completely forsake these rites (Dharmas) appropriate for the removal of numerous and varied sins piled up from beginningless time and obstructing the starting of Bhakti Yoga. The expiatory rites consist of practices like Krcchra, Candrayana, Kusmanda, Vaisvanara, Vratapati, Pavitresti, Trvrit, Agnistoma etc., which are of manifold varieties, and which are difficult to perform on account of the brevity of life. So in order to succeed in commencing Bhakti Yoga, seek Me alone for refuge. I am supremely compassionate, the refuge of all without considering the differences of character among them, and am an ocean of tenderness for those dependent on Me. I will release you from all evil, the nature of which has been explained as incompatible with the commencement of Bhakti Yoga. Grieve not. \[Both these interpretations of this famous verse are said to teach only Bhakti Yoga and not Prapatti. But the estion will rise in one's mind - why should it not be so taken;\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Renouncing all Dharmas, hold Me as thy Sole Refuge. I will deliver thee from all sins. Grieve not.'footnote{Cp: Matt: IX-2. 'Son, be of good cheer, thy sins be forgiven thee' This verse is known as the Charama-śloka, or the quintessence of Bhagavad-Gīta-teaching. This verse constitutes one of the Three Rahasyas or Mysteries of the Viṣishṭādvaitis, and voluminous Commentaries have been written thereon. Rāmānuja gives here the ordinary interpretation mean-}
+</details>

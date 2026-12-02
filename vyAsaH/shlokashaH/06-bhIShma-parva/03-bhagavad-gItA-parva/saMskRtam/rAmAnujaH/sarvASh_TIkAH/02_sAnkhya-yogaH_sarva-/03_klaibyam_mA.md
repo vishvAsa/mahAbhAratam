@@ -16,3 +16,8 @@ title = "03 क्लैब्यम् मा"
 
 2.1 - 2.3 Sanjaya said - Lord said When Arjuna thus sat, the Lord, opposing his action, said: 'What is the reason for your misplaced grief; Arise for battle, abandoning this grief, which has arisen in a critical situation, which can come only in men of wrong understanding, which is an obstacle for reaching heaven, which does not confer fame on you, which is very mean, and which is caused by faint-heartedness.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Get thou not unnerved, Pārthafootnote{i.e., Arjuna (See note 1, p-15).}!; it doth not become thee. Weakness of heart is undignified. Hence, Parantapa!footnote{Epithetic for Arjuna, signifying 'the foe-harasser.'}, shake it off and rouse thyself up.
+</details>

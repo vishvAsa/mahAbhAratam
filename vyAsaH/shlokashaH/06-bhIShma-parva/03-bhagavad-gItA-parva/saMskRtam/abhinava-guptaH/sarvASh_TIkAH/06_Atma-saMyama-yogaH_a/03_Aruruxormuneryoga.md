@@ -11,3 +11,15 @@ title = "03 आरुरुक्षोर्मुनेर्योगङ्"
 
 6.3 Aruruksoh etc for a sage : For a man of wisdom. Action : that which requires to be performed. Cause (1st) : a means to attain. Quietude : to remain uninterrupted at the stage \[already\] achieved. Here Cause (2nd) is an indicator.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते ।  
+योगारूढस्य तस्यैव शमः कारणमुच्यते ॥ ३ ॥
+
+मुनेः झगिति प्राप्तमात्रज्ञानत्वात् मनननिष्ठस्य  
+अनुष्ठातुर्यथोक्तं योगमारुरुक्षोः आरोढुकामस्य तत्र निर्विप्लवां  
+प्रतिष्ठां लिप्समानस्य कर्म वर्णाश्रमक्रमागता सा सा क्रिया  
+कारणं योगारोहहेतुः । तस्यैव तथाविधस्यैव कारणभूतं कर्म  
+अजहत एव
+</details>

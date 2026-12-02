@@ -33,3 +33,13 @@ title = "19 अनादिमध्यान्तमनन्तवीर्�
 infinite in power; अनन्तबाहुम् of endless arms; शशिसूर्यनेत्रम् Thy eyes as the sun and the moon; पश्यामि (I) see; त्वाम् Thee;
 दीप्तहुताशवक्त्रम् Thy mouth as the burning fire; स्वतेजसा with Thy radiance; विश्वम् the universe; इदम् this; तपन्तम् heating.Commentary Anantabahu Having endless arms. This denotes that the multiplicity of His limbs are endless.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I see You as one with no beginning, middle, or end, of infinite prowess, with infinite arms, with the sun and moon for Your eyes and the blazing fire in Your mouths, scorching this universe with Your radiance.
+</details>
+
+<details><summary>Telang</summary>
+
+I see you void of beginning, middle, end--of infinite power, of unnumbered arms, having the sun and moon for eyes, having a mouth like a blazing fire, and heating the universe with your radiance.
+</details>

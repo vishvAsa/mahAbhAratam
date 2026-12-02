@@ -16,3 +16,10 @@ title = "13 गामाविश्य च"
 
 15.13 Entering the earth I uphold all beings by My strength, namely, by My irresistible power, Likewise, becoming the Soma consisting of the juice of the nectar, I nourish all herbs.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+12½. 'Interpenetrating the earth, do I, by My vigour, support creatures (thereon).'
+
+'And becoming the juicy moon, I do nourish all the plants.'
+</details>

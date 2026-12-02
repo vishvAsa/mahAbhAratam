@@ -64,3 +64,13 @@ His lifetime of 311;040;000;000;000The world is absorbed in the Avyakta or the U
 (involution of the world). Just as the tree remains in a latent state in the seed; so also this whole universe remains in a latent state in a seedform in the Mulaprakriti during Pralaya. This is the night of Brahma. This is the cosmic night. Again the world is projected at the beginning of the Mahakalpa (evolution). There comes the cosmic dawn or cosmic day. This eternal rhythm of cosmic day and night (evolution and involution) is kept up in the macrocosm.Nothing that comes under this everrevolving wheel of cosmic day and night lasts for ever. That is the reason why the seers of the Upanishads; the sages of yore; lived in the transcendental Supreme being; the imperishable Self; the indestructible Purusha; the supreme goal of life; the highest end of man; which is beyond the cosmic day and night. Just as the seeds that are fried can hardly germinate; so also those who have attained to the imperishable Brahman; the Absolute; the Eternal; cannot return to this world of sorrow; pain and misery. They know neither day nor night. They are one with Existence Absolute.The manifested and the unmanifested dwell in Brahman. Brahman is beyond the manifested and the unmanifested. When the world and the body are destroyed Brahman is not destroyed. The waves come out and subside; but the ocean remains unaffected. So also the worlds come and subside; but Brahman the source of everything; the source of Mulaprakriti; ever remains unaffected. Just as ornaments come out of gold and then go back to gold when they are melted; so also all the worlds come out of Brahman and go back to Brahman. Gold is in no way affected by the various forms such as earning; bracelets; anklets; etc.;
 that have been made of it. Even so Brahman is not in the least affected by the projection and destruction (dissolution) of the worlds and the bodies of beings. It remains always as It is.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who know Brahmā's day that lasts for a thousand Yugas and his night that lasts for a thousand Yugas, are knowers of day and night.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who know a day of Brahman to end after one thousand ages, and the night to terminate after one thousand ages, are the persons who know day and night.
+</details>

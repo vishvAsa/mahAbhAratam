@@ -38,3 +38,8 @@ infinite; and it has faces in all directions.
 and thing respectively) is Anantam. He is Brahman. This philosophical concept is explained below.The pot is here. This is spacelimitatio. The pot is now here. This is timelimitation. The pot is not a cloth. This is thing(material) limitation. There is saffron in Kashmir only. This is limitation of space and thing. You can have apples only in September.
 This is limitation of time and thing. But Brahman is everywhere; as It is allpervading. It exists in the past; the present and the future. It dwells in all parts. Hence It is beyond these three limitations. It is therefore endless.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Wearing celestial garlands and apparel, anointed with heavenly perfumes, full of wonders, resplendent, infinite and having faces on every side.
+</details>

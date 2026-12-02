@@ -101,3 +101,8 @@ of limitless power!' Since this is so,
 
 प्रतिमीयत इति। सदृशीक्रियत इत्यर्थः। प्रतिमा उपमेत्यर्थः। उपमानमिति यावत्। एवमप्रतिमप्रभावत्वादेव ईश्वरस्य निरतिशयत्वं, सर्वातिशयत्वं च॥४३॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou art the Father of this world, moving and unmoving. Thou art to be adored by this (world), Thou the Greatest Guru; (for) Thy equal exists not; whence another, superior to Thee, in the three worlds, O Being of unequalled greatness?
+</details>

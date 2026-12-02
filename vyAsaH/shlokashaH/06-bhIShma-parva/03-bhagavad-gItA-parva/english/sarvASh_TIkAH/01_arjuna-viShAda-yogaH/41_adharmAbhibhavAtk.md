@@ -35,3 +35,8 @@ when they lose their purity, adulteration of the stock follows.
 स्त्रीषु in women; दुष्टासु (being) corrupt; वार्ष्णेय O Varshneya;
 जायते arises; वर्णसङ्करः casteadmixture.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When unrighteousness prevails, O Krishna, the women of the family become corrupt, and when the women are corrupt, O descendant of the Vrishnis (Krishna), there arises a mixture of castes.
+</details>

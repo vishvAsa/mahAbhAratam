@@ -99,3 +99,8 @@ title = "04 अधिभूतङ् क्षरो"
 अत्यभिमानविषयत्वाभावात्। महाभूताधिकारगं महाभूतम्। कार्यकारणग्रहणहेतुः।
 तदन्तिकात्तत्तादात्म्यात् देवानामुपकारकृत्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+A. Next Adhibhuta, &c., are explained, / Adhibhuta is the decaying product; and Adhidaivata is Purusha (the soul). In this body of the embodied ones it is I who am Adhiyagna, O the best of living beings.
+</details>

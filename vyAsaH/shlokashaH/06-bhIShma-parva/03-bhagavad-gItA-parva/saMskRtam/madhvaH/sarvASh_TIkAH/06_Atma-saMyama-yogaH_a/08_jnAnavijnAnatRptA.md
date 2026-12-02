@@ -56,3 +56,8 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 सामानाधिकरण्यं इत्यत आह** एवम्भूत **इति। धातुसम्बन्धे प्रत्ययाः इति
 ह्युक्तम्।**
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Under cold or heat, pleasure or pain, honour or dishonour, he who is satisfied with the aid of knowledge and wisdom, who, having subdued the senses, unperturbed like the sky, regarding equal a lump of earth, stone and gold, practises Yoga—he is said to have attained Yoga.
+</details>

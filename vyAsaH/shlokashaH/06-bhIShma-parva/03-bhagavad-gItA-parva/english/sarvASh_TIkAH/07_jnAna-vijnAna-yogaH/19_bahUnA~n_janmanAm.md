@@ -37,3 +37,13 @@ is very hard to find.
 the wise; माम् to Me; प्रपद्यते approaches; वासुदेवः Vaasudeva; सर्वम्
 all; इति thus; सः he; महात्मा the great soul; सुदुर्लभः (is) very hard to find.Commentary Vaasudeva is a name of Lord Krishna as He is the son of Vasudeva. He is the allpervading Brahman.The aspirant gradually evolves through Yogic practices; selfless service; devotion and constant meditation in many births and ultimately attains the inner Self. He realises that all is Vaasudeva. It is very difficult to find such a great soul; who has attained to perfection. No one is eal to him. That is the reason why the Lord has said; One in a thousand perchance strives for perfection even among those successful strivers; only one perchance knows Me in essence. (Cf.VII.3.)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+At the end of innumerable births, the man of realization takes refuge in Me, knowing that all this is Vāsudeva. Such a saint is exceedingly rare.
+</details>
+
+<details><summary>Telang</summary>
+
+At the end of many lives, the man possessed of knowledge approaches me, (believing) that Vâsudeva is everything. Such a high-souled man is very hard to find.
+</details>

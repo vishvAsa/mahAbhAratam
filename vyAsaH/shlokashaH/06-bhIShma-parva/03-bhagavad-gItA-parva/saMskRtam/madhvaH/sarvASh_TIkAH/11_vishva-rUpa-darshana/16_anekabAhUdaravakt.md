@@ -121,3 +121,8 @@ title = "16 अनेकबाहूदरवक्त्रनेत्रम�
 रूपं स्वरूपमस्येति प्रतीतिं सप्रमाणकं निवायरति -- **विश्वरूप इति**।
 एतच्चाभ्यासरूपमिति मन्तव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I behold Thee with countless arms, breasts, faces and eyes, I see Thee everywhere to be of infinite forms; neither the end nor the middle nor the beginning do I see, of Thee, O the Lord of all, of perfect form.
+</details>

@@ -15,3 +15,8 @@ title = "28 येषान् त्वन्तगतम्"
 यान्ति चेत् लुप्तो मुक्तिमार्ग इत्याशङ्क्याऽत्र द्वन्द्वमोहरहिताश्च
 केचित्सन्तीत्याहेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those men of righteous deeds whose sin is reduced to nothing, become freed from the delusion of the pairs of opposites and, being steadfast in vows, worship Me.
+</details>

@@ -18,3 +18,8 @@ title = "68 तस्माद्यस्य महाबाहो"
 युक्तिमत एव श्रवणमननाभ्यां तत्त्वज्ञानं तत्त्वज्ञानवत
 एवापरोक्षज्ञानसाधनं ध्यानं नान्यथा तस्मादित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, O Mighty armed, of whom the senses are all withdrawn from their objects, of him wisdom becomes steadfast.
+</details>

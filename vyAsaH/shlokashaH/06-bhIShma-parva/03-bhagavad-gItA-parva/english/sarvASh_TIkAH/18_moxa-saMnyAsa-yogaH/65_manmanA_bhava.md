@@ -37,3 +37,13 @@ promise; प्रियः dear; असि (thou) art; मे of Me.Commentary 
 through constant practice. Offer all thy actions to Me. Let thy tongue utter My name. Let thy hands work for Me. Let thy feet move for Me. Let all thy actions be for Me. Give up hatred towards any living creature.
 Bow down to Me. Then thou wilt attain Me.The Lord gives Arjuna His definite word of promise or solemn declaration. Having received My grace thou wilt gain complete knowledge of Me and that in itself will indeed lead to thy absorption into My Being.O Arjuna; looking up to Me alone as thy aim and the sole refuge; thou shalt assuredly come to,Me.Have faith in the words of the Lord and make a solemn promise. Take the Lord as your sole refuge. You will attain final emancipation.The secret of devotion is to take the Lord as your sole refuge. In the next verse the Lord proceeds to speak of the gist of selfsurrender. (Cf.IX.34XII.8)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fix your mind on Me, be devoted to Me, worship Me, and bow down to Me; then you shall come to Me. Truly do I promise to you, for you are dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+On me (place) your mind, become my devotee, sacrifice to me, reverence me, you will certainly come to me. I declare to you truly, you are dear to me.
+</details>

@@ -30,3 +30,8 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 पूर्वंज्ञानयोगेन साङ्ख्यानां 3।3 इति यत्याश्रमकर्मणः पृथगुक्तत्वात्
 सामान्यशब्दोऽपि विशेषो व्यवस्थापितः। न चात्र तथाविधं किञ्चिदस्तीति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But he excels, O Arjuna, who having controlled the senses by the mind begins without any attachment to tread the path of action with the organs of action.
+</details>

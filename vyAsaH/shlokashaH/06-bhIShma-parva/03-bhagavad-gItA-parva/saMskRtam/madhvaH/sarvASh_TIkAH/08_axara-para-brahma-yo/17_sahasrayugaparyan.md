@@ -33,3 +33,8 @@ title = "17 सहस्रयुगपर्यन्तमहर्यद्�
 इति। न ह्यवान्तरप्रलये सर्वेषामाकाशादीनां भूतानां नाशः नापि विरिञ्चस्य
 पञ्चभूतनाशेऽपि अविनाशित्वमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The people who know the day of Brahman to be a thousand ages in extent and the night (also) a thousand ages in extent—they are the knowers of day and night.
+</details>

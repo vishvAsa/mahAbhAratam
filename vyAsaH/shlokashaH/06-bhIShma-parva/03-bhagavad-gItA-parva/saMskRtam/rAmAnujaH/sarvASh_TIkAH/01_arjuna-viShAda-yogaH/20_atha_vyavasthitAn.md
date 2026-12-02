@@ -16,3 +16,8 @@ title = "20 अथ व्यवस्थितान्"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+"Then did Pāṇḍavafootnote{Descendant of Pāṇḍu (= Arjuna).}-the Kapidhvaja,footnote{Lit., "the monkey-bannered," Arjuna's war-standard bearing a monkey's figure thereon.}-seeing the hosts of Dhṛitarāshtra drawn up, and seeing the shower of arrows falling fast, raising his bow,
+</details>

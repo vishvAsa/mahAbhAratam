@@ -38,3 +38,13 @@ senseobjects; विमूढात्मा of deluded understanding; मिथ
 Pani from the Vayu Tanmatra (air); Padam from the Agni Tanmatra (fire);
 Upastha from the Apas Tanmatra (water); and Guda from the Prithivi Tanmatra (earth). That man who; restraining the organs of action; sits revolving in his mind thoughts regarding the objects of the senses is a man of sinful conduct. He is selfdeluded. He is a veritable hypocrite.The organs of action must be controlled. The thoughts should also be controlled. The mind should be firmly fixed on the Lord. Only then will you become a true Yogi. Only then will you attain to Selfrealisation.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That fool, who (outwardly) controlling the organs of action keeps dwelling on sense-objects with the mind, is called a hypocrite.
+</details>
+
+<details><summary>Telang</summary>
+
+The deluded man who, restraining the organs of action, continues to think in his mind about objects of sense, is called a hypocrite.
+</details>

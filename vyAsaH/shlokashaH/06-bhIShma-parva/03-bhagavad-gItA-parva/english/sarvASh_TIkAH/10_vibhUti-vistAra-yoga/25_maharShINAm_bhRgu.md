@@ -38,3 +38,13 @@ among sacrifices; जपयज्ञः the sacrifice of silent repetition; अ�
 am; स्थावराणाम् among immovable things; हिमालयः Himalayas.Commentary Manu has said Whatever else the Brahmana may or may not do; he attains salvation by Japa (silent repetition of a Mantra) alone.Bhrigu is one of the mindborn of the Creator.Himalaya The highest mountain range in the world.Japayajna There is neither injury nor loss in this Yajna.
 Therefore; it is regarded as the best of all Yajnas.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the great sages I am Bhrigu, of words I am the monosyllable (Om), of sacrifices I am the Japa sacrifice, of immovables I am the Himālayas.
+</details>
+
+<details><summary>Telang</summary>
+
+I am Bhrigu among the great sages. I am the single syllable (Om) among words.
+</details>

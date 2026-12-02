@@ -19,3 +19,8 @@ title = "15 सर्वस्य चाहम्"
 द्वितीयेन कलधातोर्ज्ञानाद्यर्थतया
 प्रसिद्धत्वान्निगदव्याख्यानमेतदित्याचष्टे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+- And I am seated in the heart of every being; from Me proceed memory, perception and misapprehension; what is by all the Vėdas made known is I alone; He who has made known the conclusions of the Vedas is Myself; I alone possess the full knowledge of what the Vedas import.
+</details>

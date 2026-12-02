@@ -11,3 +11,8 @@ title = "06 तत्र सत्त्वम्"
 
 ॥14.6॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of these, Satva, being pure, enlightening, and the absence of disease, binds (the soul) with the attachment to happiness and with the attachment to wisdom, O sinless one.
+</details>

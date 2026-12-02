@@ -35,3 +35,13 @@ unavoidable.
 certain; जन्म birth; मृतस्य of the dead; च and; तस्मात् therefore;
 अपरिहार्ये inevritable; अर्थे in matter; न not; त्वम् thou; शोचितुम् to grieve; अर्हसि (thou) oughtest.Commentary Birth is sure to happen to that which is dead death is sure to happen to what which is born. Birth and death are certainly unavoidable. Therefore; you should not grieve over an inevitable matter.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For to one who is born, death is certain, and to one who dies, rebirth is certain. Therefore over this inevitable fact you ought not to grieve.
+</details>
+
+<details><summary>Telang</summary>
+
+For to one that is born, death is certain; and to one that dies, birth is certain. Therefore about (this) unavoidable thing, you ought not to grieve.
+</details>

@@ -35,3 +35,13 @@ should be known, also (that) of forbidden (or unlawful) action, and of inaction;
 अकर्मणः of inaction; च and; बोद्धव्यम् should be known; गहना deep;
 कर्मणः of action; गतिः the path.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There is (something) to know about prescribed action and about action that is prohibited, as also about inaction; the way of action is mysterious.
+</details>
+
+<details><summary>Telang</summary>
+
+One must possess knowledge about action; one must also possess knowledge about prohibited action; and again one must possess knowledge about inaction.
+</details>

@@ -35,3 +35,13 @@ performed their acts. Act thou also, as did our fathers of old.
 पूर्वैः by ancients; अपि also; मुमुक्षुभिः seekers after freedom; कुरु
 perform; कर्म action; एव even; तस्मात् therefore; त्वम् thou; पूर्वैः by ancients;,पूर्वतरम् in the olden time; कृतम् done.Commentary Knowing thus that the Self can have no desire for the fruits of actions and cannot be tainted by them; and knowing that no one can be tainted if he works without egoism; attachment and expectation of fruits; do thou perform your duty.If your heart is impure; perform actions for its purification. If you have attained AtmaJnana or the knowledge of the Self; work for the wellbeing of the world. The ancients such as Janaka and others performed actions in the days of yore. So do thou also perform action.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus knowing, even the ancient seekers of Liberation performed work of yore. Therefore perform work alone done by the ancients.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowing this, the men of old who wished for final emancipation, performed action. Therefore do you, too, perform action as was done by men of old in olden times.
+</details>

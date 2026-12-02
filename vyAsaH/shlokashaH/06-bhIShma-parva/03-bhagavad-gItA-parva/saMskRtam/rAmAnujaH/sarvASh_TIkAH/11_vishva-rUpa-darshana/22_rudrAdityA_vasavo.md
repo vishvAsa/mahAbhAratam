@@ -16,3 +16,8 @@ title = "22 रुद्रादित्या वसवो"
 
 11.22 Usmapa means manes, because the Sruti declares: 'Verily the manes receive the hot portions of the offerings' (Tai. Br., 1.3.10). All these, struck with amazement, behold You.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘In astonishment, look on Thee all the Rudras, the Ādityas, Vasus, and those Sādhyas, the Viṣvas, and the Aṣvins, Maruts and Ushmapas, the hosts of Gandharvas, Yakshas, Asuras and Siddhas.’
+</details>

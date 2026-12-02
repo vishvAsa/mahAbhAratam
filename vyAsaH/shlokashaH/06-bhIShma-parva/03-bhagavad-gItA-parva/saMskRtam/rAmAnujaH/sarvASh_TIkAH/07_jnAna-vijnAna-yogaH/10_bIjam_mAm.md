@@ -16,3 +16,8 @@ title = "10 बीजम् माम्"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The primeval Seed of all beings, Pārtha! footnote{Name of Arjuna.} know Me (to be). The wisdom of the wise, I am; and the lustre of the illustrious. (I am).'
+</details>

@@ -72,3 +72,19 @@ Moreover,
 
 [[५३४]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And all these sons of Dhṛitarâshṭra, with hosts of princes, Bhîshma, Droṇa and that son (Karṇa) of a charioteer, with the warrior chiefs of ours, enter hurrying into Thy mouth, terrible with tusks and fearful to behold. Some are found sticking in the gaps betwixt the teeth with their heads crushed to powder.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अमी चेति चतुर्भिः । चकारस्य सर्वपदेन संबन्धः । अमी पुरोदृश्यमाना धृतराष्ट्रस्य पुत्रा दुर्योधनादयः सर्वे चावनिपालसङ्घैः सहैव त्वा त्वां विशन्ति । विशधातोश्त्रापि संबन्धः । भीष्मो द्रोणस्तथासौ सूतपुत्रः कर्णश्चास्मदीयैरपि योधमुख्यैः द्रुपदधृष्टद्युम्नादिभिः सह ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अमी इति । अवनिं पालयन्तीत्यवनिपालाः जयद्रथादयः, तेषां संघैः सहामी च धृतराष्ट्रस्य पुत्रा दुर्योधनादयः सर्वे, तथा भीष्मो द्रोणश्च सूतपुत्रः कर्णश्च शिखण्डिधृष्टद्युम्नप्रभृतिभिः अस्मदीयैः सहैव तव वक्त्राणि विशन्तीत्युत्तरेणान्वयः ।  
+भगवद्रूपस्य पश्यद्भयंकरत्वे हेत्वन्तरमाह—
+</details>

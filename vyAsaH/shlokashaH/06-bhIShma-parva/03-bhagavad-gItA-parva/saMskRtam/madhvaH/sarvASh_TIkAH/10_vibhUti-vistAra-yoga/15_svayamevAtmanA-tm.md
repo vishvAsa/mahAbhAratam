@@ -23,3 +23,8 @@ title = "15 स्वयमेवात्मनाऽत्मानं"
 विभुः। सोऽकामयत इति विविधभवने श्रुत्यन्तरम्। विप्रसम्भ्यो ड्वसंज्ञायाम्
 \[अष्टा.3।2।180\] इति च स्मृतिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thou Thyself knowest Thyself by Thine own power, O Purushottama, maker of all beings, the ruler of all beings, God of gods, Lord of the world!
+</details>

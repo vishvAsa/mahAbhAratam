@@ -23,3 +23,8 @@ title = "30 यो माम्"
 तथात्वाभावात्न प्रणश्यामि इत्यादिरूढोपचारश्चायम्। अतो न
 प्रयोजनान्वेषणमिति। अत्र पुराणसम्मतिमाह **उक्तं चे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who sees Me everywhere and sees everything in Me, to him I am not lost, nor is he lost to Me. I do not disappear from his view nor does he disappear from Mine.
+</details>

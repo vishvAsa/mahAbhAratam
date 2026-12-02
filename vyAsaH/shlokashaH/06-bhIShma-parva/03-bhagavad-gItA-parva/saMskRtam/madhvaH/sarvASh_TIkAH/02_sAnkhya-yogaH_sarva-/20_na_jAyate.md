@@ -40,3 +40,10 @@ title = "20 न जायते"
 उपाधिभूतदेहनाशाद्दर्पणनाशात्प्रतिबिम्बनाशवदात्मनाशः स्यादित्याशङ्काऽत्र
 पूर्वाभिप्रायेण परिह्रियत इति भावेनाह **तथापी**ति पुराणत्वेऽपि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Neither is he born nor doth he die; and having been once in existence, he is not to be produced again; he is unborn and indestructible, is eternally of the same character; he is a wanderer through bodies; he is not slain, when the body is slain.
+
+This highest Person is neither produced nor destroyed; having been (for ever in existence) He at times becomes manifest; but He is never born (with a corporeal body). This soul, too, is unborn and indestructible and is eternally of the same character, being the wanderer through bodies; but he is not destroyed even when the body is destroyed.
+</details>

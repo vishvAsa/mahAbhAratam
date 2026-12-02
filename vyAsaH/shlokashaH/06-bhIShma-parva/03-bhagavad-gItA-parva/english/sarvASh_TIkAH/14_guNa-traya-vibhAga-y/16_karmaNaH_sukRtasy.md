@@ -34,3 +34,13 @@ Sattvic; निर्मलम् pure; फलम् the fruit; रजसः of 
 the fruit; दुःखम् pain; अज्ञानम् ignorance; तमसः of inertia; फलम् the fruit.Commentary Good action Sattvic action. The fruit of good action is both happiness and,knowledge.They The wise.Rajas means Rajasic action as this verse deals with action. The fruit of Rajasic action is bitter.
 Rajasic action brings pain; disappointment and dissatisfaction. Rajasic activity leads to greed. When the Rajasic man tries to gratify his original desires; new desires crop up. This opens the door to greed.Tamas Tamasic action; unrighteous deeds or sin (Adharma). There is no knowledge within and no foresight.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The result of virtuous actions is said to be Sāttvika and pure, the result of Rajas is pain, while ignorance is the result of Tamas.
+</details>
+
+<details><summary>Telang</summary>
+
+The fruit of meritorious action is said to be good, untainted; while the fruit of passion is misery; and the fruit of darkness ignorance.
+</details>

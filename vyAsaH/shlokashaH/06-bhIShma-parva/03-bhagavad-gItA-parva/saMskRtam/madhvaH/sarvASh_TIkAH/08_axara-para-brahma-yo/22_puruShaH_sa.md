@@ -14,3 +14,8 @@ title = "22 पुरुषः स"
 -- **परमे**ति। अन्यैः साधनैः सहोक्तत्वेन तत्साम्यशङ्कायां साधनेषु भक्तेः
 परमत्वमनेनाह। तच्च पुनर्वचनेनैव द्योत्यमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Supreme Person, O Partha, in whom all beings abide, by whom all this is pervaded, is to be reached only by devotion of exceptional intensity.
+</details>

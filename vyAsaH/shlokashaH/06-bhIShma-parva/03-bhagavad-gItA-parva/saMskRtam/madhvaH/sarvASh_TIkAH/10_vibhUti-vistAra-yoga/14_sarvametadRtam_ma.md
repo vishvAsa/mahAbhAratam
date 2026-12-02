@@ -23,3 +23,8 @@ title = "14 सर्वमेतदृतम् मन्ये"
 विभुः। सोऽकामयत इति विविधभवने श्रुत्यन्तरम्। विप्रसम्भ्यो ड्वसंज्ञायाम्
 \[अष्टा.3।2।180\] इति च स्मृतिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+O. Kesava, all this I believe to be true that Thou tellest me; indeed, neither the gods nor the Danavas know They glorious power, O blessed Lord.
+</details>

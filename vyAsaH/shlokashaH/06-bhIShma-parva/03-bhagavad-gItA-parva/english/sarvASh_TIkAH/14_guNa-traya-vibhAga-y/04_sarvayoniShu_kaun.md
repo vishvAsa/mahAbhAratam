@@ -36,3 +36,13 @@ father.Commentary I am the father The Primordial Nature is the mother.
 The whole manifested world is the child Nature has produced in its association with me. Therefore I am called the father of this world.Wombs Such as the gods; the manes; men; cattle; beasts; birds;
 etc.Forms Bodies consisting of parts; limbs; organs; etc.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever forms, O son of Kunti, are born in different wombs, of them the great Nature is the womb, and I am the seed-giving father.
+</details>
+
+<details><summary>Telang</summary>
+
+Of the bodies, O son of Kuntî! which are born from all wombs, the (main) womb is the great Brahman, and I (am) the father, the giver of the seed.
+</details>

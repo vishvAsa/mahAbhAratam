@@ -38,3 +38,13 @@ But it is not so in the case of Karma Yoga because every action causes immediate
 The farmer may till the land; plough and sow the seed but he may not get a crop if there is no rain. This is not so in Karma Yoga. There is no uncertainty at all. Further; there is no chance of any harm coming out of it. In the case of medical treatment great harm will result from the doctors injudicious treatment if he uses a wrong medicine. But it is not so in the case of Karma Yoga. Anything done; however little it may be;
 in this path of Yoga; the Yoga of action; saves one from great fear of being caught in the wheel of birth and death. Lord Krishna here extols Karma Yoga in order to create interest in Arjuna in this Yoga.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In this there is no waste of any undertaking nor chance of incurring sin : even the least bit of this religion saves one from great danger.
+</details>
+
+<details><summary>Telang</summary>
+
+and even a little of this (form of) piety protects one from great danger.
+</details>

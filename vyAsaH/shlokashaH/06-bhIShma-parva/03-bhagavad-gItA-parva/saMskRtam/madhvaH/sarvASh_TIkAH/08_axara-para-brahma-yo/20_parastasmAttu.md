@@ -18,3 +18,8 @@ title = "20 परस्तस्मात्तु"
 भगवति नीयते। किन्तु वाचकस्य तस्येत्याह -- **अव्यक्तमि**ति। कथं तर्हि
 भगवता व्यक्तस्य स्वस्थानत्वमुच्यते इत्यत आह -- **धामे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But the Supreme, the Unmanifest, is a thing entirely different from the manifested, and He is eternal—He who does not perish when all the beings do perish.
+</details>

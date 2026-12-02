@@ -72,3 +72,8 @@ title = "06 अजोऽपि सन्नव्ययात्मा"
 सम्भवेन शाब्दो व्याघातः अस्य तु व्याप्त्येति ज्ञापनाय क्रममुल्लङ्घ्य
 व्याख्यातम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Unborn and of undecaying essence and the Supreme Ruler of beings as I am, I stand on My Prakriti and by My own will and wisdom I appear (in the world.)
+</details>

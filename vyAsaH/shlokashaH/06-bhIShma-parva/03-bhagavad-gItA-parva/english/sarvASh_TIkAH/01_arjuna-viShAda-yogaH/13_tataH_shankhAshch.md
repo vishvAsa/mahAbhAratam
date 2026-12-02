@@ -37,3 +37,13 @@ and cow-horns were sounded; that sound was tumultuous.
 अभ्यहन्यन्त blared forth; सः that; शब्दः sound; तुमुलः tremendous; अभवत्
 was.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then, all of a sudden, conchs, kettle-drums, trumpets, drums, and horns blared forth; that sound was tumultuous.
+</details>
+
+<details><summary>Telang</summary>
+
+And then all at once, conchs, and kettledrums, and tabors, and trumpets were played upon; and there was a tumultuous din.
+</details>

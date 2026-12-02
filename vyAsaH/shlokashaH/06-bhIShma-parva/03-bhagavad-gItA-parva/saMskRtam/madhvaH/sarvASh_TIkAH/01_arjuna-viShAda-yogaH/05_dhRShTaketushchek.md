@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.5॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“Dhristaketu, Chekitana, the prince of Kasi, Purujit, Kuntibhoja, Saibya, (who are all) men of prowess and foremost among men;
+</details>

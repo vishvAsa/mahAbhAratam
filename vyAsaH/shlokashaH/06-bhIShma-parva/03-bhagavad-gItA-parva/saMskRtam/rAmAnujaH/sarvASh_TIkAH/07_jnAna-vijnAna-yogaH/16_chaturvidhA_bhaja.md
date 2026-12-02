@@ -25,3 +25,8 @@ title = "16 चतुर्विधा भजन्ते"
 (subsidiary or liege) of the Lord, as taught in the text beginning with,
 'But know that which is other than this (lower nature) to be the higher Prakrti' (7.5). Without stopping with the knowledge of the self as different from the Prakrti, he desires to attain the Lord. He thinks that the Lord alone is the highest aim to reach.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Four classes of men, of good deeds, O Arjuna, Lion of the Bharata-race!, worship Me: (1) the fortune-wrecked, (3) the soul-seeker, (2) the fortune-seeker, and (4) the God-seeker.'footnote{Vide, Ṣāṇḍilya-Sūtra 72: 'Gauṇaṁ traividhyam.' Also Read Vish: Pur:, III-8-6: "Bhaumaṁ manorathaṁ svargaṁ, svargi-vandyañcha yat padam, prāpnotyārādhite Vishṇau Nirvāṇaṁ api ch-ottamaṁ."}
+</details>

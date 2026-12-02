@@ -26,3 +26,8 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 **देवास्त्वि**ति। सात्त्विका देवाः देवपर्यायवाच्याः प्रोक्ताः।
 राजसास्तामसाश्च दैत्याः दैत्यपर्यायवाच्याः प्रोक्ता इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The indiscriminate souls belittling all the divine beings in the body as well as Myself seated (as the Ruler) within the body,—such people, do thou know to be of Asura persuasion.
+</details>

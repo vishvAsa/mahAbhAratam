@@ -37,3 +37,13 @@ infinite in prowess; त्वम् Thou; सर्वम् all; समाप�
 wherefore; असि (Thou) art; सर्वः all.Commentary The words I prostrate myself before Thee; behind Thee and on every side indicate the allpervading nature of the Lord. How can the allpervading Self have front and back Finite objects only have front and back sides Arjuna imagined that there were front and back sides to the Lord and so prostrated himself in his extreme faith and devotion.O All Nothing exists without Thee. As the Self is allpervading; He is called the All.
 There is nothing except the Self.On every side; as Thou art present everywhere or in all arters.One may be powerful but may not possess the courage to kill the enemies or he may be endowed with a mild form of courge but the Lord is infinite in courage and infinite in power.Pervadest by Thy One Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O All, salutations to You in front and from behind, salutations to You all round; You are of infinite prowess, of immeasurable valour; You pervade everything, and so You are everything.
+</details>
+
+<details><summary>Telang</summary>
+
+In front and from behind obeisance to thee! Obeisance be to thee from all sides, O you who are all! You are of infinite power, of unmeasured glory; you pervade all, and therefore you are all!
+</details>

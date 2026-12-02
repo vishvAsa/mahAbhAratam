@@ -22,3 +22,8 @@ title = "09 अथ चित्तम्"
 (Abhyasa Yoga)'. By the repeated practice of remembrance full of immense love, concentrate your mind on Me the ocean of manifold attributes innate to Me like, beauty, affability, friendliness, affection,
 compassion, sweetness, majesty, magnanimity, heroism, valour, might, omniscience, freedom from wants, unfailing resolves, sovereignty over all, being the cause of all etc., and being antagonistic to all that is evil. All these attributes are of unlimited excellence in the Supreme Person.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'If, to firmly plant in me the mind, thou art unable, then by means of practice, seek, Dhanañjaya! to reach Me.'
+</details>

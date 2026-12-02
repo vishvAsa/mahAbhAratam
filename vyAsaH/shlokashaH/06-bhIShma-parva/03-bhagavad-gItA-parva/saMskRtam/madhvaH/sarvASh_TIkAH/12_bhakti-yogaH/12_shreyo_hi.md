@@ -91,3 +91,8 @@ title = "12 श्रेयो हि"
 केवलत्यागस्तुतिर्युक्ता। ध्यानस्य ध्यानान्तराधिक्ये तत्साहाय्यस्य
 हेतुत्वेनोक्तत्वादित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Better indeed is wisdom than constant practice; Dhyana (contemplation) surpasses knowledge; than Dhyana, the renunciation of the fruit of action; than renunciation, (the direct realisation); then Peace.
+</details>

@@ -35,3 +35,13 @@ title = "30 गाण्डीवं स्रंसते"
 शक्नोमि (I) am able; अवस्थातुम्; to stand; भ्रमति इव seems whirling; च
 and; मे my; मनः mind.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am not able to stand, my mind is reeling, as it were, and I see, O Keshava (Sri Krishna), adverse omens.
+</details>
+
+<details><summary>Telang</summary>
+
+I am unable, too, to stand up; my mind whirls round, as it were; O Kesava!
+</details>

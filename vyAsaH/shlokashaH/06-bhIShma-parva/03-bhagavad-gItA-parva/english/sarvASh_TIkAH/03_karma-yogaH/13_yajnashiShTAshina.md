@@ -37,3 +37,13 @@ the fireplace; (4) the place where the waterpot is kept; and (5) the broom. Thes
   
 (twicorn or the people belonging to the first three castes in Hindu society; especially the Brahmin) ought to perform1. DevaYajna Offering sacrifices to the gods which will satisfy them;2. BrahmaYajna or RishiYajna Teaching and reciting the scriptures which will satisfy Brahman and the Rishis;3. PitriYajna Offering libations of water to ones ancestors which will satisfy the manes;4. NriYajna The feeding of the hungry and the guests; and;5. BhutaYajna The feeding of the subhuman species; such as animals; birds; etc.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"The good who partake of the remnants of a sacrifice are freed from all sins; but those sinful persons who cook for their own sake, partake of sin."
+</details>
+
+<details><summary>Telang</summary>
+
+The good, who eat the leavings of a sacrifice, are released from all sins. But the unrighteous ones, who prepare food for themselves only, incur sin.
+</details>

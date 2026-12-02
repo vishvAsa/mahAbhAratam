@@ -14,3 +14,8 @@ title = "32 आत्मौपम्येन सर्वत्र"
 गोनवयादिवद्भवति सम्यग्दर्शनमित्याकाङ्क्षायामेकत्वमास्थित इति स्वयमेव
 व्याख्यातम्। इदानीं तु भगवदनुवर्तिविषयतयाऽपि व्याचष्ट इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who, as it is to bimself, sees it, pleasure or pain, equal to every one, O Arjuna, he the Yogi is considered the most exalted.
+</details>

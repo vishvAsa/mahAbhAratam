@@ -26,3 +26,8 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 **प्रसाद** इति। अत्र विवक्षितेति शेषः। स्वतोऽपि प्रयत्नं विनाऽपि
 विषयागतिर्विषयान्प्रत्यप्रवृत्तिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Serenity rising, the extinction of all his miseries comes about; for, the perception of him who is of a serene mind soon becomes steadied.
+</details>

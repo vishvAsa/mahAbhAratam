@@ -23,3 +23,8 @@ title = "49 दूरेण ह्यवरम्"
 **अत** इति। ज्ञाने स्थितिं तदुपाययोगानुष्ठानलक्षणाम्। फलहेतूनां
 कृपणत्ववर्णनमनुपयुक्तमित्यत आह **फल**मिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Far, far inferior, indeed is Karma to knowledge as a means, O Dhananjaya; take thou refuge in knowledge; pitiable are they who have a motive for their action.
+</details>

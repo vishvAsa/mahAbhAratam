@@ -35,3 +35,13 @@ and liberated, thou shalt come unto Me.
 shalt be freed; कर्मबन्धनैः from the bonds of actions;
 संन्यासयोगयुक्तात्मा with the mind steadfast in the Yoga of renunciation; विमुक्तः liberated; माम् to Me; उपैष्यसि (thou) shalt come.Commentary Evam Thus -- when you thus offer everything to Me.Renunciation of the fruits of all works is Sannyasa. He who is eipped with the mind steadfast in the Yog of renunciation is Sannyasayogayuktatma. The act of offering everything unto the Lord,constitutes the Yoga of renunciation. It is also Yoga as it is an action. With the mind endowed with renunciation and Yoga thou shalt be freed from good and evil results while yet living and thou shalt come unto Me when this body falls.An objector says; Then the Lord has love and hatred as He confers His grace on His devotees only and not on others.The answer is; Not so. The Lord is impartial and is beyond love and hatred. His grace flows towards all. But the devotee recieves it freely as he has opened his heart to the reception of His grace.This is explained in the next verse.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus you will be rid of the bonds of action resulting in good and evil; being free and with your mind endowed with the Yoga of renunciation, you will attain Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus will you be released from the bonds of action, the fruits of which are agreeable or disagreeable. And with your self possessed of (this) devotion, (this) renunciation, you will be released (from the bonds of action) and will come to me.
+</details>

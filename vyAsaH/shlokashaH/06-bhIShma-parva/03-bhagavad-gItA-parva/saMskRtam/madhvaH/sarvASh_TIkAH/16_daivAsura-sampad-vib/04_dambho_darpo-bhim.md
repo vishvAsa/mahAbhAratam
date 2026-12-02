@@ -11,3 +11,8 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 
 ॥16.4॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Hypocrisy, foolhardiness (arrogance), violation of law, wrath, and also harshness, and unwisdom are the qualities of him who is born, O Partha, with the Asura nature.
+</details>

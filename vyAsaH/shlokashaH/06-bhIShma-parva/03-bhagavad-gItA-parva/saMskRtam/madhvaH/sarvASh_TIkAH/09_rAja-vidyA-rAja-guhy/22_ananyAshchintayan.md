@@ -24,3 +24,8 @@ title = "22 अनन्याश्चिन्तयन्तो माम्"
 सर्वतः सर्वस्मिन्देशे। शरीरेन्द्रियमनोभिर्वा युक्तानां भगवति
 सेवोद्युक्तानाम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those men who devoutly worship Me, thinking of no other—of those who are ever devoted to Me I (bear) look after the Yoga and Kshema.
+</details>

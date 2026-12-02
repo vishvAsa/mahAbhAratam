@@ -35,3 +35,13 @@ all beings; च and; आत्मनि in the Self;,ईक्षते sees; �
 (JnanaChakshus or DivyaChakshus) oneness or unity of the Self everywhere. This is a sublime and magnanimous vision indeed. He feels;
 All indeed is Brahman. He beholds that all beings are one with Brahman and that the Self and Brahman are identical.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man whose mind is absorbed through Yoga and who sees the same (Brahman) everywhere, sees the Self in all beings and all beings in the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+He who has devoted his self to abstraction, by devotion, looking alike on everything, sees the self abiding in all beings, and all beings in the self.
+</details>

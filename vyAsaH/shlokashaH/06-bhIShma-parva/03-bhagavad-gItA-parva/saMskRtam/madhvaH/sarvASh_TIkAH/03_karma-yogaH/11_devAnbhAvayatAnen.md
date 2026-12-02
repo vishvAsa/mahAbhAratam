@@ -13,3 +13,8 @@ title = "11 देवान्भावयतानेन ते"
 **अत्रे**ति। वर्णाश्रमोचितस्य कर्मणः सर्वथा कर्तव्यत्वे स्तुतिर्निन्दा
 परकृतिः पुराकल्पोऽर्थवादः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“By this (means) do ye propitiate the gods; may those gods propitiate you; thus propitiating one another, ye shall reap the highest good.”
+</details>

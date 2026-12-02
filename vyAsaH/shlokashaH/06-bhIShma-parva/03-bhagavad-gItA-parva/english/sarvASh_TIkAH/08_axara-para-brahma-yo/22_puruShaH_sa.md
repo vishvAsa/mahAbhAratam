@@ -31,3 +31,13 @@ title = "22 पुरुषः स"
 pot; rests within its cause; the clay; so also all beings and the worlds rest within their cause; the Purusha. Therefore the whole world is pervaded by the Purusha.Sri Sankara explains exclusive devotion as Jnana or knowledge of the Self.Purusha is so called because everything is filled by It (derived from the Sanskrit root pur which means to fill) or because It rests in the body of all (derived from the Sanskrit root pur). None is higher than It and so It is the Supreme Person.
 (Cf.IX.4XI.38XV.6and7)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That supreme Being, O Pārtha, in whom are all beings and by whom all this is pervaded, is attainable by one-pointed devotion.
+</details>
+
+<details><summary>Telang</summary>
+
+That supreme Being, O son of Prithâ! he in whom all these entities dwell, and by whom all this is permeated, is to be attained to by reverence not (directed) to another.
+</details>

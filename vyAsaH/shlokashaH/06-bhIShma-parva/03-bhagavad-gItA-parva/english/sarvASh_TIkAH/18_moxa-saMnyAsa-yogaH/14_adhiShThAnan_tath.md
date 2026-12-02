@@ -35,3 +35,13 @@ different; चेष्टाः functions; दैवम् the presiding deity;
 happiness; misery; knowledge and the like. The individual soul experiences through the body the pleasure and pain that arise through contact with matter. Egoism is the agent or the doer or the enjoyer.
 Nature does actions but through delusion the individual soul takes to himself the credit of their execution and; therefore; he is called the agent.Karta The enjoyer putting on the nature or properties of the limiting adjuncts with which he comes into contact.Karanam prithagvidham Various organs such as the organ of hearing; by which the individual soul hears the sound; etc. organs of knowledge and action and the mind.Daivam The presiding deity such as the Sun and the other gods by whose help the eye and the other organs perform their respective functions destiny.Cheshta Play of energy in the organs or the senses during the action.Absence of any of these factors will make action impossible.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The seat of action and likewise the agent, the various senses, the different and manifold efforts—the presiding divinity being the fifth of these.
+</details>
+
+<details><summary>Telang</summary>
+
+The substratum, the agent likewise, the various sorts of organs, and the various and distinct movements, and with these the deities, too, as the fifth.
+</details>

@@ -28,3 +28,8 @@ title = "17 कर्मणो ह्यपि"
 किमर्थमुच्यते इत्यत आह **न चे**ति। ज्ञातुं स्वभावेनेति शेषः। एतच्च
 श्रोतुरधिकादरणननार्थमिति ज्ञेयम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In fact, Akarma and Vikarma should be known as distinct from Karma; Karma and Akarma from Vikarma; and Karma and Vikarma from Akarma; difficult is the understanding of Karma.
+</details>

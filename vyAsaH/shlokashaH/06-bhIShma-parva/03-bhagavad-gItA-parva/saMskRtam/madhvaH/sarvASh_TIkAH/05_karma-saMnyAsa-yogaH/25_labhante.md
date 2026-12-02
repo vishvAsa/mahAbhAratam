@@ -32,3 +32,8 @@ title = "25 लभन्ते"
 क्षीणकल्मषत्वायतात्मत्वछिन्नद्वैधत्वानां हेतुहेतुमद्भावे प्रमाणमाह
 **तच्चे**ति। व्यस्ते एवैते पदे इत्याह **छिन्ने**ति नियतमनस इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Cutting away from doubt and misapprehension, with the mind extended and controlled and bent upon (seeking) the good of all beings, the wise who are absolved of sins perceive Brahman, the bodiless.
+</details>

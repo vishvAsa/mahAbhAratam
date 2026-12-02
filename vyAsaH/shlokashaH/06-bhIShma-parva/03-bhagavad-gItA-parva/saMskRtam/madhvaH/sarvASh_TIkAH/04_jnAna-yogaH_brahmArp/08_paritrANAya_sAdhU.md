@@ -22,3 +22,8 @@ title = "08 परित्राणाय साधूनाम्"
 भवतीत्यत उक्तम् **स्वभावेन चे**ति। अत्रैव प्रमाणान्याह **तथा ही**ति।
 अयमेष इयमिच्छा। अत्र प्रवृत्तिषु विरुद्धेषुं लोकविपरीतेच्छुम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For the protection of the righteous, for the destruction of the evil-doers and for the purpose of firmly establishing Dharma I appear in every yuga (age).
+</details>

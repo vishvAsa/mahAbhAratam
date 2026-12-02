@@ -33,3 +33,8 @@ title = "17 काश्यश्च परमेष्वासः"
 Dhrishtadyumna; विराटः Virata; च and; सात्यकिः Satyaki; च and; अपराजितः
 unconered.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Mighty-bowed king of Kāshi, the mighty warrior Shikhandi, Dhrishtadyumna, Virāta, the unconquered Sāyaki, Drupada, the sons of Draupadi, and Subhadrā's son of powerful arms, (all), O Lord of the earth, blew their respective conchs on all sides.
+</details>

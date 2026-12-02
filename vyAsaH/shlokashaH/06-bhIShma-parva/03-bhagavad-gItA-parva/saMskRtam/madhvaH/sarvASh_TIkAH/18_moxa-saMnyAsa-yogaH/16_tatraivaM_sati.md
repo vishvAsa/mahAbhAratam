@@ -17,3 +17,8 @@ title = "16 तत्रैवं सति"
 निन्दोपपादनार्थेति भावः। केवलशब्दस्य निष्क्रियार्थत्वं कुतः इत्यत आह --
 **एनमि**ति। तत्रैवायास्यश्रुतावेवोक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That being so, he who, having received no training for his Buddhi, only sees himself to be the actor,—he of perverted intelligence does not see the truth.
+</details>

@@ -16,3 +16,8 @@ title = "09 पुण्यो गन्धः"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And, the odour of the earth, and the glow of the fire, I am. The life in all beings, and the austerityfootnote{Meditation combined with mortification of the flesh.} of the austere (tapasvi) I am.'
+</details>

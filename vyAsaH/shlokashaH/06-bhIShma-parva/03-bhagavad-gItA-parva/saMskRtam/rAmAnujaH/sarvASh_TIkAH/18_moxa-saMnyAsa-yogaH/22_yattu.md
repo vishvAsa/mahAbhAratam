@@ -18,3 +18,8 @@ title = "22 यत्तु"
 'insignificant', because the worship of ghosts and evil spirits yields poor results - for such reasons knowledge of this kind is declared to be
 Tamasika. After having thus classified the threefold division of knowledge relating to work according to Gunas in respect of a person who is alified for work, Sri Krsna explains the triple division of the acts that ought to be done, according to Gunas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But that (Knowledge) is called Tāmasa, which clings to one act as if it were all, without reason, without grasping the reality, and narrow.'
+</details>

@@ -40,3 +40,13 @@ patience and perseverance.It is said in Manu Smritiसत्यं ब्रू�
 प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः।। One should speak what is true one should speak what is pleasant. One should not speak what is true if it is not pleasant nor what is pleasant if it is false. This is the ancient Dharma.Excitement Pain to living beings.Speech; to be an austerity; must form an invariable combination of all the four attributes mentioned in this verse; viz.; nonexciting or nonpainful;
 truthful; pleasant and beneficial if it is wanting in one or the other of these attributes; it cannot form the austerity of speech. Speech may be pleasant but it it is lacking in the other three attributes; it will no longer be an austerity of speech.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Speech that causes no worry and is also truthful, agreeable and beneficial, as also study of the Vedas, are said to be verbal austerity.
+</details>
+
+<details><summary>Telang</summary>
+
+The speech which causes no sorrow, which is true, agreeable, and beneficial, and the study of the Vedas, (this) is called the penance vocal.
+</details>

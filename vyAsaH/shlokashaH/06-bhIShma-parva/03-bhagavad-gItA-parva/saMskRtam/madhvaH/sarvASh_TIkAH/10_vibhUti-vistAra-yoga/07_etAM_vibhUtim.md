@@ -11,3 +11,8 @@ title = "07 एतां विभूतिम्"
 
 ॥10.7॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This Vibhuti and Yoga of Mine, he who truly understandeth becomes endowed with unperturbed contemplation; of this there is no doubt.
+</details>

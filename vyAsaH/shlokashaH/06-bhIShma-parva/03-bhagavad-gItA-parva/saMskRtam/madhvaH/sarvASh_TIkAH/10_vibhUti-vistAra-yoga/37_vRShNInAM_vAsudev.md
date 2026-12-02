@@ -30,3 +30,8 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 इत्यर्थः; स व्यासः। कुतः वीति हेतोः। कोऽर्थः तमपोऽर्थो हि विशब्दः उत्तरत
 उपरिष्टात् यच्च किञ्चिदिति भगवतः सर्वगतत्वे प्रमाणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the Vrishnis I am Vasudeva; of the Pandavas, Dhananjaya; of the sages too I am Vyasa; of the learned, Usana the learned;
+</details>

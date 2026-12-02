@@ -14,3 +14,8 @@ title = "62 तमेव शरणम्"
 तन्निराकर्तुमाह -- **परोक्षे**ति।
 निश्चितार्थत्वाभिप्रायेणान्यथासिद्धमिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+To him alone (do thou) resort as thy refuge in every way; through His grace thou shalt attain supreme devotion to Him and the eternal place.
+</details>

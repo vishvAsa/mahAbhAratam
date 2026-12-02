@@ -35,3 +35,13 @@ This Yoga, by long lapse of time, has been lost here, O Parantapa
 this; राजर्षयः the royal sages; विदुः knew; सः this; कालेन by lapse of time; इह here; महता by long; योगः Yoga; नष्टः destroyed; परन्तप O Parantapa.Commentary The royal sages Men who were kings and at the same time sages also; learnt this Yoga.Arjuna could burn or harass his foes;
 like the sun; by the heat of his valour and power. Hence the name Parantapa.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This (Yoga), thus traditionally handed down, the royal sages knew. Through the great lapse of time this Yoga is lost in this world, O scorcher of foes.
+</details>
+
+<details><summary>Telang</summary>
+
+Coming thus by steps, it became known to royal sages. But, O terror of (your) foes! that devotion was lost to the world by long (lapse of) time.
+</details>

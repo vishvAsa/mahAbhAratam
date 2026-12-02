@@ -11,3 +11,16 @@ title = "37 यथैधांसि"
 
 4.36-37 Api cet etc. Yatha etc. The idea is this : One should exert is such a way so that the fire of knowledge remains well fuelled with the knot of firmness of conviction born of practice.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यथैधांसि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन ।  
+ज्ञानाग्निः सर्वकर्माणि भस्मसात् कुरुते तथा ॥ ३७ ॥
+
+यथा काष्ठानि दीप्ततरोऽनलो भूतिमात्रशेषाणि करोति, तथा  
+तेनैव प्रकारेण सर्वाणि निःशेषाणि कर्माणि पुनः  
+फलदानसामर्थ्यक्षपणात् ज्ञानं निर्दहति । अनेन स्वधर्मत्वेन  
+अवस्थितानां परमघोराणामपि सर्वेषां कर्मणां  
+नैष्पल्यापादनसमर्थं ज्ञानमेतदिति उक्तम्, नतु शास्त्रविहितानाम् ।  
+यथोक्तं प्राक्
+</details>

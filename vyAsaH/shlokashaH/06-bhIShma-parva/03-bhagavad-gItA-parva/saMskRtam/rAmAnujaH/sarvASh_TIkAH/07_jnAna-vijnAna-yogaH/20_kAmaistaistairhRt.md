@@ -26,3 +26,8 @@ title = "20 कामैस्तैस्तैर्हृतज्ञान�
 (subtle impressions) born of their Karmas and constituted of Gunas. In order to fulfil these various kinds of desires they take refuge in,
 i.e., seek and worship, other divinities who are regarded as different from Me, such as Indra and others, observing various disciplines, i.e., practising rituals which are specially meant to propitiate only these divinities.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Deprived of knowledge by various desires, and impelled by nature,footnote{These are tendencies, or natural instincts derived from habits cultivated in prior lives. These old reminiscences influence man.} men take to worship other divinities (devatās), imposing on themselves appropriate obligations therefor.'footnote{Obligations are the course of conduct one will have to adopt in order to propitiate, and ingratiate oneself into the graces of any of the lowers gods of his choice.}
+</details>

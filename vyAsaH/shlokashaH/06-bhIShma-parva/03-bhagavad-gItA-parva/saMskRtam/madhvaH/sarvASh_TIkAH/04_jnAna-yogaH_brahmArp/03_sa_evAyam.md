@@ -29,3 +29,8 @@ title = "03 स एवायम्"
 इत्येवोक्तमिह **त्वयं धर्म** इति। लोकेऽस्मिन्द्विविधा 3।3
 इत्यत्रोक्तस्यकर्मणैव इत्युदाहरणमुक्तमिति तत्रापि न दोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That very Yoga of ancient times is now taught to thee by Me; for thou art My devotee and My friend; indeed, this is the supreme secret.
+</details>

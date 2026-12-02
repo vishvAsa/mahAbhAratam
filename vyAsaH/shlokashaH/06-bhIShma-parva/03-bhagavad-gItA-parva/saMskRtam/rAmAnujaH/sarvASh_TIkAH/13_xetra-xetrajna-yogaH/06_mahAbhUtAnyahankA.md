@@ -22,3 +22,8 @@ taste and smell. Desire, hatred, pleasure and pain, being the transformation of 
 'In the experience of pleasure and pain, the self is said to be the cause' (13.20). The combination of elements serves as the support
 (Adhrti) of the intelligent self. As such, the word Adhrti means substratum. The combination of material elements has arisen as the substratum for the self to experience pleasure and pain, and for aciring worldly experiences and the final release. The combination of elements is formed by substances commencing from the Prakrti and ending with the earth; it is the basis of senses which are endowed with the modifications of the nature of desire, hatred, pleasure and pain. These form a Sanghata or an association of elements. It serves as the basis of the experience of pleasure and pain by the individual self. This is what is said of the Ksetra. This Ksetra has been explained briefly with its modifications and effects. Now certain alities, the effects of the Ksetra, worthy of being acired as being the means for securing the knowledge of the self, are enumerated.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Longing and aversion; joy and affliction, constitute Kshetra with its mutations. This is (thus) briefly described—this aggregate, this basis for the soul.'footnote{Cp: Bh: Gī: VII-4.}
+</details>

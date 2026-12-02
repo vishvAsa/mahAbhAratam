@@ -14,3 +14,8 @@ title = "13 महात्मानस्तु माम्"
 **नेतर** इति। सत्यमेतत् तथापि देवानां स्वरूपकथनार्थमेतत्। तच्च
 द्वेषाभावोपपादनार्थमिति भावः। **देवा**नित्युत्तमजीवोपलक्षणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But the Mahatmás, Partha, having divine nature know Me the cause of beings, and the undecaying, worship Me with the mind that is not given to other things.
+</details>

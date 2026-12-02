@@ -16,3 +16,8 @@ title = "20 न प्रहृष्येत्प्रियम्"
 प्रपञ्चयतीत्युक्तम्। सन्न्यासस्यादौ ग्रहणेनन प्रहृष्येत् इति
 सन्न्यासप्रपञ्चनमिति सूचितम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With settled thought, free from delusion, knowing Brahman and standing on Brahman, one should not be filled with exultation on coming by what is favourable, nor become agitated on coming by what is unfavourable.
+</details>

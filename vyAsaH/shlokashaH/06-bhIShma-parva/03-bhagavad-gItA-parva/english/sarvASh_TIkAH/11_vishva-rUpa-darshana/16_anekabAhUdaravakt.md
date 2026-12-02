@@ -35,3 +35,13 @@ stomachs, mouths and eyes: neither the end nor the middle nor also the beginning
 पुनः,again; तव Thy; आदिम् origin; पश्यामि (I) see; विश्वेश्वर O Lord of the universe; विश्वरूप O Cosmic Form.Commentary A thing that is limited by space and time has a begining; a middle and an end; but the Lord is omnipresent and eternal. He exists in the three periods of time -- past;
 present and future; but is not limited by time and space. Therefore He has neither a beginning nor middle nor end.Arjuna could have this divine vision only with the help of the divine eye bestowed upon him by the Lord. He who has supreme devotion to the Lord and on whom the Lord showers His grace can enjoy this wondrous vision.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I see You with many hands, bellies, mouths and eyes, possessing infinite forms on every side; O Lord of the universe, O You of universal form, I see, however, neither Your end, nor middle nor Your beginning.
+</details>
+
+<details><summary>Telang</summary>
+
+I see you, who are of countless forms, possessed of many arms, stomachs, mouths, and eyes on all sides. And, O lord of the universe! O you of all forms! I do not see your end or middle or beginning.
+</details>

@@ -25,3 +25,8 @@ title = "67 इन्द्रियाणां हि"
 **उत्पन्नस्यापी**ति। चित्तनिरोधरहितश्रवणमनने अपि न ध्यानोपयोगिनौ
 तत्त्वनिश्चयवेदार्थनियमौ कुरुत इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That the mind is made to follow the wandering senses sends his understanding adrift, even as the wind does the vessel upon the waters.
+</details>

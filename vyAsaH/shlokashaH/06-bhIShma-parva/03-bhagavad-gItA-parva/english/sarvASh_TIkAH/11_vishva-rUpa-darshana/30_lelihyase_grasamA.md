@@ -36,3 +36,13 @@ flaming; तेजोभिः with radiance; आपूर्य filling; जग
 the whole; भासः rays; तव Thy; उग्राः fierce; प्रतपन्ति are burning;
 विष्णो O VishnuCommentary Vishnu means allpervading; Vyapanasila.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You are licking all these people on all sides while devouring them with Your flaming mouths; filling the entire world with its radiance, Your fierce glow is scorching it, O Vishnu.
+</details>
+
+<details><summary>Telang</summary>
+
+Swallowing all these people, you are licking them over and over again from all sides, with your blazing mouths. Your fierce splendours, O Vishnu! filling the whole universe with (their) effulgence, are heating it.
+</details>

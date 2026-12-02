@@ -28,3 +28,17 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 
 14.6-8 Tatra etc. upto Bharata. The Sattva is dirtless. \[Source of craving-attachment\] : that from which the attachment of craving springs up. Negligence : wasting the human birth which is difficult to get, but got by means of hundreds of merits accumulated for a very long period, and which is the sole means for attaining emancipation. That has been also said- 'Not even a single moment of life is gained by (spending\] all the gems. \[Hence\], he, who wastes it, is a man of negligence and is the lowest of men'. Laziness : i.e., in doing good deeds. Sleep : being poor totally i.e. a contemptible course.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तमस्त्वज्ञानजं विद्धिं मोहनं सर्वदेहिनाम् ।  
+प्रमादालस्यनिद्राभिस्तन्निबध्नाति भारत ॥ ८ ॥
+
+तमोलक्षणं पुनर्गुणम् अज्ञानजं  
+प्रकाशस्वभावसत्त्वगुणप्रविविक्तत्वात् ज्ञानाभावप्रभवं,  
+ततश्च सर्वशरीरिणां मोहनं ज्ञेयविषयाप्रतिपत्तिजननं जानीहि ।  
+तत् तथाविधं तमः प्रमादेन उपायोपेयविवेकनिरपेक्षत्वेन, तथा  
+आलस्येन प्रवृत्त्यात्मकरजोविविक्तरूपत्वात् कार्येषु अनुद्योगेन, तथा  
+निद्रया मोहनरूपेण सर्वेन्द्रियशक्तिविरामेण देहिनं निबध्नाति  
+नियच्छति, इति गुणत्रयस्य स्वरूपं बन्धप्रकारश्च प्रतिपादितः ॥ ८ ॥
+</details>

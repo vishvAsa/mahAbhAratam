@@ -14,3 +14,8 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 तुल्यत्ववाचिनः शब्दस्यार्थ इत्यर्थः। प्रायः सर्वानित्याद्युक्तरीत्येति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is the same when honoured or disregarded, the same whether friends or foes are acting, and who has given up all undertakings,—he is called Gunatita, i.e., one that has overcome the influence of the three gunas.
+</details>

@@ -37,3 +37,13 @@ between the leg and the man is also Samavaya Sambandha. Such relationship does n
 because Brahman is ExistenceKnowledgeBliss Absolute and allfull and perfect whereas the elements are insentient; finite and painful. How can they with ite contrary alities have Tadatmya Sambandha with BrahmanTherefore it can be admitted that the elemtns have only got Kalpita Sambandha (superimposition) with Brahman. That object which is superimposed on the substratum or support exists in name only. It does not exist in reality. Brahman is the support or the substratum for this world of names and forms. World here includes all beings and their three kinds of bodies (physical; mental and causal). Therefore; the elements or the beings in this world are not really rooted in Brahman. They do not really dwell in Brahman. It is all in name only.Vayu also means Sutratman or Hiranyagarbha. Bhuta also means the individual consciousness. Just as the ether in the pot is not distinct from the universal ether before the origin and after the destruction of the pot and even when the pot exists; and it is of the nature of the universal soul is of the nature of Brahman during the three periods of time; past;
 present and future.Just as all efects exist in a state of nondifference in their material cause before they appear; during their period of existence and after their destruction; so also the individual souls are not different from Brahman before the origin of the various limiting adjuncts like mind; intellect; etc.;,during the period of their existence and after their destruction.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As the vast wind blowing everywhere ever abides in space, know, even so do all beings abide in Me.
+</details>
+
+<details><summary>Telang</summary>
+
+As the great and ubiquitous atmosphere always remains in space, know that similarly all entities live in me.
+</details>

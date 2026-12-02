@@ -36,3 +36,13 @@ according to the final decision of philosophy, must concur before an action can 
 verse 46 To the Brahman who has known the Self al the Vedas are of so much use as is a reservoir of water in a place where there is a flood everywhere. Again; in verse 33 of chapter IV; it is said All actions in their entirety; O Arjuna; culminate in knowledge. Vedanta; therefore;
 which imparts knowledge of the Self; is the end of action. A liberated sage who has attained the knowledge of the Self in accordance with the instructions laid down in the Vedanta becomes a Kritakritya (one who has done everything and has nothing more to do).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Learn from Me, O mighty-armed one, these five causes for the accomplishment of all work, as declared in the wisdom which is the end of all action.
+</details>
+
+<details><summary>Telang</summary>
+
+Learn from me, O you of mighty arms! these five causes of the completion of all actions, declared in the Sânkhya system.
+</details>

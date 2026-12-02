@@ -34,3 +34,13 @@ the more I lose myself in joy.
 केशवार्जुनयोः between Kesava and Arjuna; पुण्यम् holy; हृष्यामि (I)
 rejoice; च and; मुहुः again; मुहुः again.Commentary Rajan King Dhritarashtra to whom the Gita is narrated by Sanjaya.Punyam Holy because the mere hearing of the dialogue destroys a multitude of sins and makes the hearer pious and Godfearing and turns his mind towards God.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O king, recalling often this wonderful and sacred dialogue between Keshava and Arjuna, I rejoice again and again.
+</details>
+
+<details><summary>Telang</summary>
+
+O king! remembering and (again) remembering this wonderful and holy dialogue of Kesava and Arguna, I rejoice over and over again.
+</details>

@@ -44,3 +44,8 @@ title = "06 एतद्योनीनि भूतानि"
 महिमातिशयलाभायैवं व्याख्यातम्। एतेनयस्मान्मम प्रकृती योनी सर्वभूतानां
 ततोऽहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा शां. इति व्याख्यानमपहसितं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Understand that all beings are of these sources. I am equally the origination and dissolution, the source and the end, of the whole world.
+</details>

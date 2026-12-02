@@ -25,3 +25,8 @@ title = "70 आपूर्यमाणमचलप्रतिष्ठं"
 इत्यस्यार्थमाह **स** इति। ज्ञानिप्रशंसार्थमेतत्। एतद्दृष्ट्वा
 केचिज्ज्ञानिन एव मुक्तिरित्यनेनाहेत्याहुः तदसत् गतार्थत्वात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He attains to heaven, into whom all desires flow even as waters (rivers) flow into the ocean which is being constantly filled but remains in the same unchanged condition, — not he who desires pleasures (the objects of sense).
+</details>

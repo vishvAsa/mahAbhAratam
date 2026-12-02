@@ -33,3 +33,8 @@ title = "04 तत्क्षेत्रं यच्च"
 इति वक्तुं प्रतिज्ञारूपम्। स च यः इति वचनं प्रवर्तकस्य स्वरूपमात्रं
 वक्तुं प्रतिज्ञारूपमित्यर्थभेद इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By Rishis it is sung in many ways; by the different Vedas also separately and thoroughly proved to be true; by the words of Brahma Sutras full of reasoning.
+</details>

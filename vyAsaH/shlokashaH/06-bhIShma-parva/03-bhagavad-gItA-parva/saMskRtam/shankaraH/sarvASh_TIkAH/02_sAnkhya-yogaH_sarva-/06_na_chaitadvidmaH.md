@@ -88,3 +88,14 @@ starts from 2.10.
 
 [[३०]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And we know not whichfootnote{Which of the two—living upon alms without slaying others, or fighting the enemy which is our duty.—(A)} is the better alternative for us; nor do we know whether we shall conquer them or they will conquer us. Even the sons of Dhritarâshtra, after killing whom we do not wish to live, stand arrayed against us.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न चेति । हिंसाशून्यत्वाद् भैक्षम्, स्वधर्मत्वायुद्धम् ; भैक्षयुद्धयोः कतर् अन्यतरत् नो ऽस्माकं गरीयः श्रेयस्करमिति न विद्मो न विजानीम इत्यर्थः । परधर्मापेक्षया स्वधर्मः श्रेयानिति तत्राह—यद्द्वेति । उभयोः जयादिस्थितेः संदिग्धत्वात् किमुभयेषां तत्साम्यम् । यद्वा परपक्षान् वयं जयेम जेष्यामः, यदि वा धार्तराष्ट्राः नो ऽस्मान् जयेयुः जेष्यन्ति । यद्यप्यस्माकमेव त्वत्प्रभावतो जयो भवतु नाम ; तथा ऽपि न स फलवान् , यस्मात् यान् बन्धून् हत्वा नैव जिजीविषामः जीवितुं नेच्छामः, प्रमुखे अस्मत्पुरोभागे ते धार्तराष्ट्राः खलु अवस्थिताः । तस्मात् युद्धात् क्षत्रियगर्हितमपि भैक्षमेव श्रेयःसाधनमित्यर्थः ।  
+एवं विदितसंसारदोषस्य मुमुक्षोरेव ब्रह्मात्मैक्योपदेशग्रहणाधिकारं व्यक्तीकुर्वन्नर्जुनो भगवन्तमाचार्यत्वेन वृण्वन् निःश्रेयससाधनमुपदिशेति प्रार्थयते—
+</details>

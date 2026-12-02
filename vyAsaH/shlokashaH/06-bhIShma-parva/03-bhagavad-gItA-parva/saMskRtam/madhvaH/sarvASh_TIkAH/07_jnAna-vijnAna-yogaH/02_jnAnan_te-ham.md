@@ -15,3 +15,8 @@ title = "02 ज्ञानन् तेऽहम्"
 विज्ञानपदार्थमाह **विज्ञानमि**ति। अस्यैव वक्ष्यमाणत्वादपरस्य तदभावादिति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This Gnana with Vignana I shall describe to thee leaving nothing to remain; having known which there remains nothing else here to be again known.
+</details>

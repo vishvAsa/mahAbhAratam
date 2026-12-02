@@ -11,3 +11,8 @@ title = "51 दृष्ट्वेदम् मानुषम्"
 
 ॥11.51॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Seeing this gentle, human form of Thine, O Janardana, I have now recovered my nature and feel comforted.
+</details>

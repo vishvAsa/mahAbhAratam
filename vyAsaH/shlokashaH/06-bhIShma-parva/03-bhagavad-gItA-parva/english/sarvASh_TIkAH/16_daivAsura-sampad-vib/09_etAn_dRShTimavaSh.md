@@ -35,3 +35,13 @@ of fierce deeds; क्षयाय for the destruction; जगतः of the wor
 enemies.Commentary They rob others. They acire wealth by destroying others. They boast of their evil actions.Nashtatmanah Ruined souls They have lost all chances of attaining Selfrealisation or going to the higher world.Alpabuddhayah They have a small intellect as they identify themselves with their little bodies full of impurities; as they have no conception of the Supreme Beign; and as their intellects are concerned with the little sensual pleasures only (eating; drinking;
 etc.).Ugrakarmanah Of fierce deeds They always injure others. They murder for aciring wealth. They do any heinous crime to get money and women. They bring great confusion and destroy the peace and harmony of the world.Enemies of the world World here means people who live in the world.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Holding this view, these ruined souls of small intellects and of fierce deeds, are born for the destruction of the world as its enemies.
+</details>
+
+<details><summary>Telang</summary>
+
+Holding this view, (these) enemies of the world, of ruined selfs, of little knowledge, and of ferocious actions, are born for the destruction (of the world).
+</details>

@@ -60,3 +60,20 @@ mind; and gatah, restored; prakrtim, to my own nature.
 
 [[५४९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Arjuna said: Having seen this Thy gentle human form, O Janârdana, now I have grown serene, and returned to my nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दृष्ट्वेति । सौम्यं शान्तं तवेदं रूपं दृष्ट्वेदानीं विकृतिं भयकम्पादिलक्षणां त्यक्त्वा प्रकृतिं स्वभावं गतोऽस्मि । सचेताः स्वस्थचित्तः संवृत्तो जातोऽस्मीत्यर्थः ।  
+प्रशान्तमर्जुनं दृष्ट्वा प्रह्लादयितुं श्रीभगवानुवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दृष्ट्वेति । हे जनार्दन ! तवेदं मत्सखत्वेन प्रसिद्धं सौम्यं मानुषं रूपं दृष्ट्वा ऽहं सचेताः प्रसन्नचित्तो भूत्वेदानीं संवृत्तः संजातस्मृतिः सन् प्रकृतिं स्वस्थचित्ततां गतो ऽस्मि ।  
+सर्वजनोपासनाहं स्वकं विश्वरूपं स्तुवन् श्रीभगवानुवाच—
+</details>

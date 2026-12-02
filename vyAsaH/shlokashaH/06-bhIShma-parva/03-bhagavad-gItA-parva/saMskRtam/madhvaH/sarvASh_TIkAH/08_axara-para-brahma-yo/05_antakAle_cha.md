@@ -20,3 +20,8 @@ title = "05 अन्तकाले च"
 तद्भावायोगात्। तदपि कुतः इत्यत आह -- **तच्चे**ति। क्षेत्रज्ञः परमात्मा
 गतिरिति समर्थितः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And he who remembering Me alone at the closing hour departs from the body,—he attains to the state of being in Me; of this there is no doubt.
+</details>

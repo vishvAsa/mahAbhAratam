@@ -14,3 +14,8 @@ title = "27 ब्रह्मणो हि"
 तदुपादानायोगादिति भावेनाह -- **ब्रह्मण** इति। मायेति प्रकृता
 महालक्ष्मीः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I am indeed the support of Brahman (Maha-Lakshmi), the intelligent Prakriti and the undecaying immortalised souls after release, of the eternal Dharma and of the most exalted state of bliss.
+</details>

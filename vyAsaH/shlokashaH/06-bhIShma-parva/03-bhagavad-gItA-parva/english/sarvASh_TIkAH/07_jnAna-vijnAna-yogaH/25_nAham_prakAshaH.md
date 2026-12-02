@@ -36,3 +36,13 @@ I am not visible to those who are deluded by the three Gunas and the pairs of op
 Therefore; they are not able to know the Lord Who is unborn and immutable.This YogaMaya is under the perfect control of the Lord. Isvara is the wielder of Maya. Therefore it cannot obscure His own knowledge;
 just as the illusion created by the juggler cannot obstruct his,own knowledge or deceive him. The illusion which binds the worldly people cannot in the least affect the Lord Who has kep Maya under his perfect subjugation. (Cf.VII.13IX.5X.7XI.8)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am not manifest to all, being veiled by My mysterious power (Yoga-māyā). This ignorant world does not know Me, the unborn and immutable.
+</details>
+
+<details><summary>Telang</summary>
+
+Surrounded by the delusion of my mystic power, I am not manifest to all. This deluded world knows not me unborn and inexhaustible.
+</details>

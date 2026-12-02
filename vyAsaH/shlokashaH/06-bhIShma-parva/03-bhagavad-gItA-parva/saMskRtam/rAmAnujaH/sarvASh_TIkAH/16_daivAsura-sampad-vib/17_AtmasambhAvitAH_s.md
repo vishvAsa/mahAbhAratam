@@ -19,3 +19,8 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 'possessed of the intoxication of wealth and pride,' viz., they are intoxicated by wealth and pride of wealth, learning and descent. They perform sacrifices in name only,' viz., they perform sacrifices for the fame of it, the purpose being gaining fame as the performers of sacrifice. These are performed for ostentation acutated with the motive of becoming famous as the performers of sacrifices and not in accordance with the proper rulesof the Sastras, viz., without regard to any
 ;ndment. Sri Krsna says that they perform sacrifices in the following manner:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Self-adulated, self-sufficient, and inflated with wealth and pride, are they. They perform name-sacrifices for show, with no rule conforming.'
+</details>

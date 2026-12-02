@@ -39,3 +39,8 @@ U., 5.10.1). It is taught in the Vidya (meditation) of Five Fires:
 (Tat-kratu-nyaya), the entity self, separated from the inanimate matter,
 should be constantly meditated upon as having its sole joy in absolute subservience to the Supreme Brahman who is Its self. The self's nature of finding only joy consists in absolute subservience to the Surpeme Person. This is proved from the Srutis like 'He who dwells within the self ৷৷. whose body is the self' (Sa. Bra., 14.6.5.5.30).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Supreme is that Spirit (purusha), Pārtha! Who is attainable but by unswerving love; in Whom are all beings, by Whom is all this pervaded.'footnote{This is Īṣvara or the Third Postulate, vide Bh: Gī: VII-6.}
+</details>

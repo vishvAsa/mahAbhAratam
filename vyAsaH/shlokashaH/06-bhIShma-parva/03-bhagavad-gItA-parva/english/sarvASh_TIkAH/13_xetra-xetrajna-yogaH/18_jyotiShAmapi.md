@@ -39,3 +39,13 @@ fire and lightning. It is selfluminous; The sun does not shine there;
 nor do the moon and the stars; nor do these lightnings shine and much less this fire. When It shines; everything shines after It all these shine by Its Light. (Kathopanishad 5.15 also Svetasvataropanishad 6.14)Knowledge Such as humility. (Cf.XIII.7to11)The knowable As described in verses 12 to 7.The goal of knowledge; i.e.; capable of being understood by wisdom.These three are installed in the heart
 (Buddhi) of every living being. Though the light of the sun shines in all objects; yet the suns light shines more brilliantly in all bright and clean objects such as a mirror. Even so; though Brahman is present in all objects; the intellect shines with special effulgence received from Brahman. (Cf.X.20XIII.3XVIII.61)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus the Kshetra, knowledge and the Knowable have been stated in brief. Knowing this, My devotee becomes fit to attain My being.
+</details>
+
+<details><summary>Telang</summary>
+
+It is the radiance even of the radiant (bodies); it is said (to be) beyond darkness. It is knowledge, the object of knowledge, that which is to be attained to by knowledge, and placed in the heart of all.
+</details>

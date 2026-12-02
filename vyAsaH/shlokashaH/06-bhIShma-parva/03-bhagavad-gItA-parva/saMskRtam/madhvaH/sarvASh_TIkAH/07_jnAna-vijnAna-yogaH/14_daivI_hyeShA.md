@@ -57,3 +57,8 @@ title = "14 दैवी ह्येषा"
 मत्प्रतिमात्वेन। चैत्यं चित्स्थम्। स्वगतिं स्वज्ञानम्। व्यनङ्क्षि
 व्यञ्जयसि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Indeed, this divine (i.e.,) My Maya is of the qualities is hard to get over; (but) those who resort to Me alone get over this Maya.
+</details>

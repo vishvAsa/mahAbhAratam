@@ -24,3 +24,8 @@ title = "02 श्री भगवानुवाच"
 (i.e., among those striving for realisation) - them who worship Me focusing their minds upon Me as one exceedingly dear to them, who are endowed with supreme faith, and who are ever 'integrated' with Me,
 namely ever desirous of constant union with Me. Those who thus worship Me, focusing their minds on Me as their supreme goal, attain Me soon and easily. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Those who worship Me with minds fixed on Me, with intense faith imbued, and ever longing for communion, are those whom I count as My best-devoted.'
+</details>

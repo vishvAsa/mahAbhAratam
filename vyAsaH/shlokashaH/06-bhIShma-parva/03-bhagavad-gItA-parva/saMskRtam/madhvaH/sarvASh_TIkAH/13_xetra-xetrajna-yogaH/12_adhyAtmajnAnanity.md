@@ -13,3 +13,8 @@ title = "12 अध्यात्मज्ञाननित्यत्वन�
 ज्ञानसाधनेषूच्यते इत्यत आह -- **तत्त्वे**ति। शास्त्रदर्शनं
 तात्पर्यालोचनम्। अत्र शास्त्रस्येत्यध्याहृत्य व्याख्यानमिति ज्ञातव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What I shall declare as the thing to be known, having known which one attains Moksha (immortality), is the perfect Brahman, destitute of all that has a beginning; it is called neither Sat nor Asat.
+</details>

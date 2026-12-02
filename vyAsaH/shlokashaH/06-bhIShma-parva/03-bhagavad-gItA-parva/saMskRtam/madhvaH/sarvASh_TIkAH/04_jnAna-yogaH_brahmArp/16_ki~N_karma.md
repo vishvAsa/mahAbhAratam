@@ -18,3 +18,8 @@ title = "16 किङ् कर्म"
 वक्तव्यंकर्मणः इति कथम् अनुष्ठेयत्वात्। अकर्मादिकं हेयतया ज्ञेयम्। अत
 एवतत्ते कर्म प्रवक्ष्यामि इत्याह। तत्राप्यकर्मादेरुपलक्षणात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+'What is Karma? What is Akarma?' With regard to these, even the wise are bewildered. Of that Karma I will tell thee; having understood which thou shalt be liberated from what is inauspicious.
+</details>

@@ -25,3 +25,8 @@ title = "16 मनःप्रसादः सौम्यत्वम्"
 तदसत्; आत्मविनिग्रह इति पुनरुक्तिदोषात्। कथञ्चित् तत्परिहारेऽपि
 मुख्यार्थसम्भवे लक्षणाश्रयणस्यैव दोषत्वात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Serenity of mind, gentleness, thoughtfulness, confining the mind to Atman (i.e., confining the mind to Paramatman's contemplation), purity in thought,—these constitute what is called mental Tapas.
+</details>

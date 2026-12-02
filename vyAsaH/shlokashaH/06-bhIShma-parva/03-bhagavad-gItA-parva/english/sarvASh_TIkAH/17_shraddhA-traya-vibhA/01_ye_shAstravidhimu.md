@@ -38,3 +38,14 @@ Facilities for learning are not always available.There are conflicting statement
 An ordinary man; though ignorant of or unable to follow this teaching;
 does charity; performs rituals; worships the Lord with faith; tries to follow the footsteps of sages and saints just as a child copies letters that have been written out for him as a model; or as a blind man makes hiw way by the aid of another who possesses sight. What faith is his How should the state of such a man be described -- Sattvic; Rajasic or Tamasic What is the fate of the believers who have no knowledge of the scriptures
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Those who setting aside the ordinances of the Scriptures perform sacrifices with faith (Shraddhā)—what is their status, O Krishna? Is it Sattva, or Rajas, or Tamas?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+What is the state of those, O Krishna! who worship with faith, (but) abandoning scripture ordinances--goodness, passion, or darkness?
+</details>

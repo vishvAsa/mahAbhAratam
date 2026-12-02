@@ -38,3 +38,13 @@ They are freed from egoism and the bondage of Karma. They attain Selfrealisation
 culminate in wisdom (IV.33). He who does the actions with the spirit of sacrifice becomes Brahman eventually.Tat is symbolic of the presentation of all the fruits of all such activities to Brahman. If you utter Tat;
 it is tantamount to saying; They are nt mine. What has been begun with Om is given away to Brahman with the utterance of Tat.The use of Sat is described in the following verse.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Uttering 'Tat', the various acts of sacrifice, austerity and charity are performed by the seekers of Liberation without aiming at their fruit.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who desire final emancipation perform the various acts of sacrifice and penance, and the various acts of gift, without expectation of fruit, after (saying) 'Tad.'
+</details>

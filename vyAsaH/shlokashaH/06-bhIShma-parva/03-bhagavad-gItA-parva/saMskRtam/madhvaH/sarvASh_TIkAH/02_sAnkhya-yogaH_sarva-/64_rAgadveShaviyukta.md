@@ -34,3 +34,8 @@ title = "64 रागद्वेषवियुक्तैस्तु"
 नामात्मधर्म इति प्रतीयते तन्निवृत्त्यर्थमाह **प्रसाद**मिति।
 प्रसन्नचेतस इति वक्ष्यमाणत्वादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But he who with the senses free of Like and Dislike and obedient to self (him) experiences their objects, finds an obedient mind and attains serenity (of mind).
+</details>

@@ -33,3 +33,13 @@ title = "16 किङ् कर्म"
 wise; अपि also; अत्र in this; मोहिताः (are) deluded; तत् that; ते to thee; कर्म action; प्रवक्ष्यामि (I) shall teach; यत् which; ज्ञात्वा
 having known; मोक्ष्यसे (thou) shalt be liberated; अशुभात् from evil.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even the wise are deluded as to what is action and what is inaction. I shall expound to you that action knowing which you will be free from all ills.
+</details>
+
+<details><summary>Telang</summary>
+
+Even sages are confused as to what is action, what inaction. Therefore I will speak to you about action, and learning that, you will be freed from (this world of) evil.
+</details>

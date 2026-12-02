@@ -28,3 +28,8 @@ title = "21 आदित्यानामहं"
 वयतेर्वष्टेश्च पूर्ववद्रूपम्। क्रमणात् त्रिविक्रमरूपेण पादविक्षेपात्।
 पूर्ववद्वयतेर्गत्यर्थात्कर्तरि प्रत्ययः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the (twelve) Adityas I am Vishnu; of luminaries I am the radiant Sun; I am Marîchi of the Maruts (forty-nine); among the stars I am the Moon;
+</details>

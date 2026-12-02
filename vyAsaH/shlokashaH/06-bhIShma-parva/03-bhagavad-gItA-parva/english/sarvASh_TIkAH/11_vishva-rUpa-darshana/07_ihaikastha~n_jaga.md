@@ -35,3 +35,13 @@ whole; पश्य behold; अद्य now; सचराचरम् with the 
 मम My; देहे in body; गुडाकेश O Gudakesa; यत् whatever; च and; अन्यत्
 other; द्रष्टुम् to see; इच्छसि (thou) desirest.Commentary Anyat Other whatever else. Your success or defeat in the war; about which you,have entertained a doubt. (Cf.II.6)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+See this day the entire universe with movable and immovable objects united here in this My body, O Guḍākesha (Arjuna), and anything else that you like to see.
+</details>
+
+<details><summary>Telang</summary>
+
+Within my body, O Gudâkesa! see to-day the whole universe, including (everything) movable and immovable, (all) in one, and whatever else you wish to see.
+</details>

@@ -35,3 +35,13 @@ title = "07 सर्वभूतानि कौन्तेय"
 अहम् I.Commentary Prakriti The inferior one or the lower Nature composed of the three alities; Sattva; Rajas and Tamas.Just as the grass grows from the earth and dries up in the earth; just as the ripples and waves rise from the ocean and disappear in the ocean itself; just as the dreams proceed from the mind and melt away in the mind itself when the dreamer comes back to the waking state; so also the beings which arise from Nature merge into it during dissolution or Pralaya.Pralaya is the period of dissolution. MahaUtpatti is the time of creation.
 (Cf.VIII.18;19)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+At the end of a cycle all beings, O son of Kunti, attain My Prakriti; at the beginning of the (next) cycle I again send them forth.
+</details>
+
+<details><summary>Telang</summary>
+
+At the expiration of a Kalpa, O son of Kuntî! all entities enter my nature; and at the beginning of a Kalpa, I again bring them forth.
+</details>

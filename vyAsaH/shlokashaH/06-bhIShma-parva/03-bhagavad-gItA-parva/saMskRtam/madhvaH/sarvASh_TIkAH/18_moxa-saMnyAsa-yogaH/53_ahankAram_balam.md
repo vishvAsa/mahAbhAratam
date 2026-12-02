@@ -15,3 +15,8 @@ title = "53 अहङ्कारम् बलम्"
 **ब्रह्मणी**ति। इयमपि न मुक्तिर्ब्रह्मभूत इति
 पुनर्भक्त्यादिलाभश्रवणादिति भावेनाऽऽह -- **सर्वदे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having eschewed the notion that he is the doer, he is strong, having given up arrogance, desire, anger, covetousness, becoming selfless and tranquil—he is fit to be in Brahman.
+</details>

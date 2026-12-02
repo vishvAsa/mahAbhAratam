@@ -12,3 +12,16 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 14.21 Kaih etc. But, if he has a body then how could he have transcended the Strands ; He lives certainly in one way or other with some mental modification, which is necessarily one a among the three Strands, With this intention Arjuna raises the estion. Now \[by way of giving\] answer
 -
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ गुणातीतस्वरूपं विशेषतो जिज्ञासुरर्जुन उवाच -
+
+कैर्लिङ्गैस्त्रीन् गुणानेतानतीतो भवति प्रभो ।  
+किमाचारः कथं चैतांस्त्रीन् गुणानतीवर्तते ॥ २१ ॥
+
+कैर्लिङ्गैः अभिव्यञ्जकैर्लक्षणैः एतान् उक्तरूपान् गुणानतीतो  
+भवति तेभ्यो विमुक्तः संपद्यते । यश्च गुणातीतः, स किमाचारः किं  
+तस्य चेष्ठितमित्यर्थः । केन च प्रकारेण एतानतिवर्तते व्यतिक्रामति  
+गुणातीतत्वप्राप्तिहेतुः को विधिरिति ॥ २१ ॥
+</details>

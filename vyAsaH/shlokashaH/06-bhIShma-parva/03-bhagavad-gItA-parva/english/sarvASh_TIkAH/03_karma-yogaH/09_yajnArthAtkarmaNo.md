@@ -34,3 +34,13 @@ free from attachment.
 otherwise; लोकः the world; अयम् this; कर्मबन्धनः bound by action;
 तदर्थम् for that sake; कर्म action; कौन्तेय O Kaunteya; मुक्तसंगः free from attachment; समाचार perform.Commentary Yajna means sacrifice or religious rite or any unselfish action done with a pure motive. It means also Isvara. The Taittiriya Samhita (of the Veda) says Yajna verily is Vishnu (174). If anyone does actions for the sake of the Lord; he is not bound. His heart is purified by performing actions for the sake of the Lord. Where this spirit of unselfishness does not govern the action; it will bind one to Samsara however good or glorious it may be. (Cf.II.48).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This world is bound by action other than that done for sacrifice: (therefore) perform actions for the sake of that, O son of Kunti (Arjuna), free from attachment.
+</details>
+
+<details><summary>Telang</summary>
+
+This world is fettered by all action other than action for the purpose of the sacrifice. Therefore, O son of Kuntî! do you, casting off attachment, perform action for that purpose.
+</details>

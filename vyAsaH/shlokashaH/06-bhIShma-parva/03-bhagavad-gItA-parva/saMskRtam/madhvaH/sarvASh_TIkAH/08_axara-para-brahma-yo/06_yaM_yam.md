@@ -54,3 +54,8 @@ title = "06 यं यम्"
 इत्येवरूपादभिधानादित्यर्थः। वासितत्वं संस्कृतत्वम्। तस्मिन्
 भावस्तद्भावस्तेन भावित इति मनोधर्मेणात्मोपचर्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Remembering whatever being at the end he casts off body he goes to that, that alone, O Kunti's son, being prepared by the constant setting of the mind upon that (thing).
+</details>

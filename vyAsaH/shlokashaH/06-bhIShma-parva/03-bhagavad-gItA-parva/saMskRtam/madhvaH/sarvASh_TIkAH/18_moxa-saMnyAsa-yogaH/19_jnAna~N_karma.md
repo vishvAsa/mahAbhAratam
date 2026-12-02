@@ -15,3 +15,8 @@ title = "19 ज्ञानङ् कर्म"
 गुणसङ्ख्यानशब्देन कापिलं शास्त्रमुच्यत इति भावेनाऽऽह -- **गुणे**ति। तच्च
 वैदिकमभिप्रेतम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Knowledge, action and actor are severally threefold only from the difference of Satva and other qualities. This is said in the Gunasankhyana; hear of them also as they are.
+</details>

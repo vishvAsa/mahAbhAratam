@@ -23,3 +23,8 @@ title = "27 उच्चैःश्रवसमश्वानां"
 चैवमागामि च जगज्ज्ञानैर्बिभर्ति जानातीति यावत्। कथं कपिलः इत्यत उक्तं --
 **सुखादि**ति। यच्छब्दद्वयस्य तमित्यनेनान्वयः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Know Me to be Uchaisravas the nectar-born, of all horses; to be Iráwata of lordly elephants; and to be the Lord of men (monarch) among men;
+</details>

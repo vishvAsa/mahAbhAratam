@@ -35,3 +35,13 @@ the seniormost among the Kurus, roared highly a lion-roar and blew his conchshel
 oldest of the Kurus; पितामहः grandfather; सिंहनादम् lions roar; विनद्य
 having sounded; उच्चैः loudly; शङ्खम् conch; दध्मौ blew; प्रतापवान् the glorious.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Gladdening his (Duryodhana's) heart, the powerful eldest of the Kurus, the grandsire, thundered forth a lion's roar, and blew his conch.
+</details>
+
+<details><summary>Telang</summary>
+
+Then his powerful grandsire, Bhîshma, the oldest of the Kauravas, roaring aloud like a lion, blew his conch, (thereby) affording delight to Duryodhana.
+</details>

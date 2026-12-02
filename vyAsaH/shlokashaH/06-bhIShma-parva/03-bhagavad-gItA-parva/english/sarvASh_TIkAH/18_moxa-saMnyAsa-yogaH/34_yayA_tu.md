@@ -36,3 +36,8 @@ pleasure and wealth, and conseently desiring the fruits \[of action\]-that conte
 धृतिः firmness; सा that; पार्थ O Arjuna; राजसी Rajasic
 (passionate).Commentary The man of Rajasic firmness imagines that he will achieve the threefold aim of life and clings to it passionately. He is desirous of getting the rewards of his actions. He endeavours to attain Dharma; wealth and pleasure. The firmness of such a person is Rajasic or passionate.Now listen; O Arjuna; to the third kind of firmness -- the Tamasic type.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But the tenacity by which one holds fast to duty, pleasure and wealth, desiring their fruit because of attachment, is Rajasika, O Pārtha.
+</details>

@@ -42,3 +42,8 @@ It confers force on egoism and stimultates,aspirations. Every tendency has its o
 It is this mind that has brought Brahman to the condition of the individual soul. It is the storehouse of error; cravings; doubt;
 delusion and ignorance. It is an everrevolving wheel that generates thoughts. It is a miraculous thoughtproducing machine. It creates at one moment. It destroys at the next moment.
 </details>
+
+<details><summary>Telang</summary>
+
+The great elements, egoism, the understanding, the unperceived also, the ten senses, and the one, and the five objects of sense, desire, aversion, pleasure, pain, body, consciousness, courage, thus in brief has been declared the Kshetra with changes.
+</details>

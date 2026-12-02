@@ -18,3 +18,8 @@ title = "10 वीतरागभयक्रोधा मन्मया"
 (Tai. A., 3.13.1). 'Dhiras' means the foremost among the wise. The
 meaning is the wise know the manner of His birth thus. It is not that I protect only those who resort to Me in incarnations in the shapes of gods, men etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Weaned are they from desire, dread and passion; full of Me, are they; entirely reliant on Me, are they; manyfootnote{A distinct declaration of the plurality of souls.} are they, who, purified by wisdom-meditation (jñāna-tapas), have come to My state (mad-bhāva).’
+</details>

@@ -14,3 +14,8 @@ title = "11 न हि"
 सर्वकर्मपरित्यागलक्षणस्त्यागार्थस्त्यागशब्दार्थः।
 पूर्वपक्षबीजनिरासार्थमिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For it is not possible for the dweller of the body to abandon all action completely; but he who renounces the fruit of action is called really the relinquisher.
+</details>

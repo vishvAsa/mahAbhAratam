@@ -37,3 +37,13 @@ the duties are distributed according to the alities born of their own nature.
 they can attain Selfrealisation or knowledge of the Self. Passion
 (Rajas) slightly mingled with Tamas causes the growth of the merchant caste (the Vaisya). Rajas mixed with Tamas is the cause of the appearance of the Sudra.The one human race has been divided into four castes based upon the three alities. The duties are allotted to each according to the alities born of Nature.Nature (Svabhava) is Isvaras Prakriti (Maya) constituted of the three alities -- Sattva; Rajas and Tamas.The Brahmanas nature is Sattva. So he is serene. The nature of the Kshatriya is Rajas and Sattva. Sattva in his case is subordinate to Rajas. Rajas predominates. Therefore he possesses lordliness. The nature of the Vaisya is Rajas and Tamas. Tamas is subordinate to Rajas. So he does various sorts of activities or business to earn money. The nature of the Sudra is Tamas; with subordinate Rajas. He is dull.Karma is action arising from and fashioned by past thoughts and desires. The Gunas cannot manifest themselves without a cause. Nature is the tendency; Samskara or Vasana in living beings. This is acired by them in the past births. This manifests itself in the present birth and produces its effects. This nature is the source of the Gunas. Every man or woman is born with his or her own Svabhava (nature). The Gunas operate according to the respective natural tendencies of man which impel him to perform his own duties as their natural effects. The duties are allottted to the four classes or castes in accordance with the Gunas of individuals. (Cf.IV.13)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The duties of the Brāhmanas, Kshatriyas and Vaishyas, as also of the Sudras, are clearly divided, O scorcher of foes, according to the dispositions born of their own nature.
+</details>
+
+<details><summary>Telang</summary>
+
+The duties of Brâhmanas, Kshatriyas, and Vaisyas, and of Sûdras, too, O terror of your foes! are distinguished according to the qualities born of nature.
+</details>

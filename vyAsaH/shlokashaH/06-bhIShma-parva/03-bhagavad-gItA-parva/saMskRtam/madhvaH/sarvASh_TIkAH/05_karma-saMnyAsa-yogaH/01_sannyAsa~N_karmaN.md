@@ -41,3 +41,14 @@ title = "01 सन्न्यासङ् कर्मणाम्"
 अतस्तत्यक्त्वा सन्न्यास एव कर्तव्ये किं वैगुण्यमङ्गीकृत्यापि विधीयते
 युद्धमित्याशयशेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Thou speakest, O Krishna, now of the Sanyasa of actions and now again of Yoga. Whichever is better of these two, that one please conclusively tell me.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+हरिः ॐ.. योगसंन्यासयोर्लक्षणं स्पष्टयत्यनेनाध्यायेन . "योगसंन्यस्तकर्माणं" इत्यादौ न्यासशब्दः सर्वकर्मत्यागविषय  
+इत्याशंक्य योगसंन्यासयोर्भिन्नपुन्निष्ठत्वाभिप्रायेण पृच्छति-संन्यासमिति .. १ ..
+</details>

@@ -35,3 +35,13 @@ And among animals I am the loin, and among birds I am Garuda.
 and; मृगेन्द्रः lion; अहम् I; वैनतेयः son of Vinata (Garuda); च and;
 पक्षिणाम् among birds.Commentary Prahlada; though he was the son of a demon (Hiranyakasipu); was a great devotee of the Lord.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of demons I am Prahlāda, of reckoners I am time, among beasts I am the lion, and among birds I am Garuda.
+</details>
+
+<details><summary>Telang</summary>
+
+Among demons, too, I am Pralhâda. I am the king of death (Kâla, time) among those that count. Among beasts I am the lord of beasts, and the son of Vinatâ among birds.
+</details>

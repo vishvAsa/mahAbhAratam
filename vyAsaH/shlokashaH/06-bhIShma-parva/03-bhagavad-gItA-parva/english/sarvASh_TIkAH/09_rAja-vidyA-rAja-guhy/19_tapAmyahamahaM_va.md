@@ -37,3 +37,13 @@ viz.; the gross (Sthula); the subtle (Sukshma) and the causal (Karana).
 Mahakarana (the great causeless cause) is Para Brahman. The gross and the subtle states are the effects of Karana. What you see outside is the physical body. This physical body is moved by the astral (the subtle)
 body made up of the mind; liferoce and the senses. The causal body is the seedbody. From this seedbody have sprung the subtle and the gross bodies. Take the case of an orange. The outer skin is its physical body the inner pulp or essence is the subtle body the innermost causal body which gives rise to the pulp and the outer skin is the seed. This is only a gross illustration. The orange has got another kind of subtle and causal bodies. The worldlyminded man beholds the physical body only and takes this as the Truth. For him; the astral and the causal bodies are unreal.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I give heat, I restrain and let loose the rain, I am immortality, I am death, I am manifest and unmanifest also, O Arjuna.
+</details>
+
+<details><summary>Telang</summary>
+
+I cause heat and I send forth and stop showers. I am immortality and also death; and I, O Arguna! am that which is and that which is not.
+</details>

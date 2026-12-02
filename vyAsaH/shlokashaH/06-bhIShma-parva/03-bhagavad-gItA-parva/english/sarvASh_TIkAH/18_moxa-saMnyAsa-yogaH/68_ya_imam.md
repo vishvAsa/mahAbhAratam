@@ -34,3 +34,13 @@ cultivating an utmost devotion towards Me, and not entertaining any doubt, shall
 supreme; कृत्वा having done; माम् to Me; एव even; एष्यति shall come;
 असंशयः doubtless.Commentary This supreme secret The teachings of the Gita as taught above in the form of a dialogue between Lord Krishna and Arjuna. Why is it called a supreme secret Because it helps one to attain immortality or freedom from the whell of birth and death.He alone; who has devotion; is alified to receive the teachings of the Gita.Teach with the faith that he is thus doing service to the Lord; the Supreme Teacher.Doubtless may also mean freedom from doubts.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who will impart this profound secret to My devotees, has supreme devotion to Me, and being free from doubt comes to Me alone.
+</details>
+
+<details><summary>Telang</summary>
+
+He who, with the highest devotion to me, will proclaim this supreme mystery among my devotees, will come to me, freed from (all) doubt.
+</details>

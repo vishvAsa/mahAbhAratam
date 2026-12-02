@@ -35,3 +35,13 @@ completely restraining; समन्ततः from all sides.Commentary Without 
 Therefore destroy the Sankalpa first. If the imagination is annihilated first then the desires will die by themselves. Mark here All the senses must be controlled from all sides by the mind. Even if one sense is turbulent in one direction it will distract the mind often and often.
 The senses will be absorbed in the mind by the constant practice of abstraction (Pratyahara). Then the mind will not think of the objects of sensepleasure and will become perfectly calm.That mind which is endowed with a strong discrimination and dispassion will be able to control the whole ground (or group) of the senses from their objects in all directions. Therefore cultivate strong Viveka or discrimination between the Real and the unreal and also Vairagya or total dispassion for sensual pleasures. (Cf.II.62)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Having completely renounced all desires born of fancy, controlling well the senses from all sides by the mind alone, (Yoga should be practised).
+</details>
+
+<details><summary>Telang</summary>
+
+Abandoning, without exception, all desires, which are produced from fancies, and restraining the whole group of the senses on all sides by the mind only, one should by slow steps become quiescent, with a firm resolve coupled with courage; and fixing his mind upon the self, should think of nothing.
+</details>

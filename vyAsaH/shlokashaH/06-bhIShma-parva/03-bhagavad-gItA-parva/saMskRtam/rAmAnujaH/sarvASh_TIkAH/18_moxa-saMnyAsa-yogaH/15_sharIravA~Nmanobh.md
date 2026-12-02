@@ -28,3 +28,8 @@ Self as established in the aphorism: 'But from the Supreme, because the scriptur
 (severally) also is responsible for it. In the same way each individual
 is answerable to Nature's law in the form of positive and negative ;ndments.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Whatsoever act man doth by the body, speech and mind,—right or the reverse,—these five are its causes.’
+</details>

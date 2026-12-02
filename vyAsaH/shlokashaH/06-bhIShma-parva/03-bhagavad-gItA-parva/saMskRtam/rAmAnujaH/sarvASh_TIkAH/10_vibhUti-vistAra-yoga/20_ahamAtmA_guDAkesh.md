@@ -25,3 +25,8 @@ immortal Self (Br. U., 3.7.15); and 'He who, dwelling in the self is within the 
 'grammatical co-ordination.' It is a context in which a number of words,
 usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I am the Soul, Guḍākeṣa!footnote{Lit: the Conqueror of Sleep (guḍāka = sleep).} enthroned in the hearts of all beings. I am the Beginning, the Middle as well as the End of all creatures.'
+</details>

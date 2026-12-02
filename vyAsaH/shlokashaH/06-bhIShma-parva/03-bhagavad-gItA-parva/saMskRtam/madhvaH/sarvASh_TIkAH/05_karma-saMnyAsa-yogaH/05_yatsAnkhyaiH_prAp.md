@@ -27,3 +27,10 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 च योगस्य ज्ञानसाधनत्वं सिद्धमित्यर्थः। अत्रयोगिभिः इति वदता योगशब्दो
 धर्मिणामुपलक्षकोऽयं आद्यजन्तो वेति सूचितम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What goal is reached by those that have obtained wisdom is attained to even by those that follow Yoga. He (indeed) sees (the truth) who sees the courses of Sankhya and Yoga to be one.
+
+Because the place to be reached by the Sankhyas is gained by those that follow Yoga; therefore Sankhya and Yoga are (to be united in) one; he who perceives (this) perceives (the truth).
+</details>

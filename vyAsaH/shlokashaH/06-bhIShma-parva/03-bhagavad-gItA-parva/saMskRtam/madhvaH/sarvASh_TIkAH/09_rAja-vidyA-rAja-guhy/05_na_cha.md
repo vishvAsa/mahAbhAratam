@@ -25,3 +25,8 @@ title = "05 न च"
 **भूते**ति। स्यादिदं व्याख्यानं यदि भगवद्देहस्येदं भवेत्। तदेव कुतः
 इत्यत आह -- **महाविभूते**रिति। माहात्म्यमेव शरीरं यस्यासौ तथोक्तः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Moreover, the beings are not resting on Me; note My Lordly power; My Self the Creator of beings is the bearer of beings, but does not rest on the beings.
+</details>

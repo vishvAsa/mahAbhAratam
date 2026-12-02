@@ -11,3 +11,8 @@ title = "15 रजसि प्रलयम्"
 
 ॥14.15॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Going to dissolution when Rajas prevails, he is born among those attached to action; and dissolved during the increase of Tamas, he is born among the classes of deluded beings.
+</details>

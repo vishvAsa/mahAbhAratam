@@ -55,3 +55,8 @@ title = "24 योऽन्तःसुखोऽन्तरारामस्�
 भूतत्वं यस्य कारणं तद्वानेवंलक्षणक इत्येवं सङ्गतिसूचनार्थोऽयमनुवाद इति
 भावः। एवं चअधिगच्छति इत्यस्य जानातीत्यर्थो ज्ञातव्यः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who has happiness (is happy) within, who has delight (is rejoiced) within, and who has the Light only within,—he, the Yogi, having taken his stand on Brahman goes to Brahman that has no body.
+</details>

@@ -40,3 +40,8 @@ title = "39 आवृतञ् ज्ञानमेतेन"
 जीवस्य गर्भस्योल्ब इति सर्वत्र गूढोपमाएतेनेदं इत्युक्तस्य विवरणं
 द्वितीयश्लोक इति व्याख्यानमपाकृतं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even the knowledge of the learned man is completely obscured by this constant enemy in the form of Desire, O Kunti's son, who is hard to gratify and is never satisfied.
+</details>

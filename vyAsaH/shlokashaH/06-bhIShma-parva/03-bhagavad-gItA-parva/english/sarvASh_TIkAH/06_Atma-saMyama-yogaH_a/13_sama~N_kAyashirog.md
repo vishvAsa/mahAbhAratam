@@ -41,3 +41,13 @@ There may be distraction of the mind also. Do not strain the eyes.
 Practise gently. When you practise concentration at the tip of the nose you will experience DivyaGandha (various aromas). When you concentrate your gaze at the Ajna Chakra you will experience DivyaJyotis (perception of supraphenomenal lights). This is an experience to give you encouragement; push you up in the spiritual path and convince you of the existence of transcendental or supraphysical things. Do not stop your Sadhana. Yogins and those Bhaktas who meditate on Lord Siva concentrate on the Ajna Chakra with the Bhrumadhya Drishti. You can select whichever Drishti suits you best.Though the gaze is directed towards the tip of the nose when the eyes are halfclosed and the eyalls are steady the mind should be fixed only on the self. Therefore you will have to gaze; as it were; at the tip of the nose. In chapter VI; verse 25; the Lord says Having made the mind abide in the Self; let him not think of anything.
 Gazing at the tip of the nose will soon bring about concentration of the mind.Whichever be the point selected; visualise your own tutelary deity there and feel His Living Presence.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Holding the trunk, head and neck erect and steady, becoming firm, fixing the gaze on the tip of his nose and not looking around, tranquil in mind, fearless, practising continence, controlling the mind, intent on Me, he should sit absorbed having Me as the supreme goal.
+</details>
+
+<details><summary>Telang</summary>
+
+Holding his body, head, and neck even and unmoved, (remaining) steady, looking at the tip of his own nose, and not looking about in (all) directions, with a tranquil self, devoid of fear, and adhering to the rules of Brahmakârins, he should restrain his mind, and (concentrate it) on me, and sit down engaged in devotion, regarding me as his final goal.
+</details>

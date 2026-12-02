@@ -49,3 +49,8 @@ title = "14 अधिष्ठानन् तथा"
 देह इत्युपलक्षणम्। हेतुः कारणम्। कर्म हेत्विति क्वचित्पाठः; तत्र छान्दसो
 लिङ्गव्यत्ययः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The place, the actor, the various instruments, the different and distinct kinds of activity and the Daiva is here the fifth.
+</details>

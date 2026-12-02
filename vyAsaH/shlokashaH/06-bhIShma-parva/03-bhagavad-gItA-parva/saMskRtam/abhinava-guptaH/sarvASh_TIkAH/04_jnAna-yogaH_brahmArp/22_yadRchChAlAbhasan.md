@@ -11,3 +11,9 @@ title = "22 यदृच्छालाभसन्तुष्टो"
 
 4.22 Yadrccha-etc. He does not get bound even when he acts : Here nibadhyate 'gets bound' is a usage of transitive verb with its object functioning as the subject. \[Hence\] the meaning is : The Self binds Itself by undertaking the dirt of mental impressions for fruits \[of action\]. Otherwise \[the usage would amount to attribute\] freedom of actions to the insentient in binding \[the Self\] - a proposition which is not a very happy one.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदृच्छालाभसंतुष्टो द्वन्द्वातीतो विमत्सरः ।  
+समः सिद्धावसिद्धौ च कृत्वापि न निबद्ध्यते ॥ २२ ॥
+</details>

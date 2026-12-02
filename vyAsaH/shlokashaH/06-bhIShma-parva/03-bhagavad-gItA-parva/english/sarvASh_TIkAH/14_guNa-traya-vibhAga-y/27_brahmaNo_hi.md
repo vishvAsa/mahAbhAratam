@@ -40,3 +40,27 @@ with the eye of intuition; that the innermost Self is the very Supreme Self; thr
 I; the Absolute Brahman; transcending the attributes or alities; the unconditioned Absolute; am the abode of the Saguna (conditioned) Brahman Who is immortal and imperishable. I am also the abode of the eternal Dharma of Jnananishtha (establishment in the highest wisdom) and the abode of the unending bliss born of that unswerving devotion.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal;
 the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the fourteenth discourse entitledThe Yoga of the Division of the Three Gunas.,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For I am the embodiment of Brahman, of immutable immortality, of the eternal religion and of absolute bliss.
+</details>
+
+<details><summary>Telang</summary>
+
+For I am the embodiment of the Brahman, of indefeasible immortality, of eternal piety, and of unbroken happiness. [^telang_14_p3_n1] [^telang_14_p3_n2] [^telang_14_p3_n3] [^telang_14_p3_n4] [^telang_14_p3_n5] [^telang_14_p3_n6] [^telang_14_p3_n7]
+
+[^telang_14_p3_n1]: I. e. who does not feel troubled, for instance, thinking now I am actuated by a motive of passion or darkness, and so forth.
+
+[^telang_14_p3_n2]: So as to lose all discrimination.
+
+[^telang_14_p3_n3]: I. e. from his determination to pursue truth, by worldly pleasures or pains.
+
+[^telang_14_p3_n4]: Cf. p. 55 supra.
+
+[^telang_14_p3_n5]: Intent on the self only.
+
+[^telang_14_p3_n6]: For the whole passage, cf. p. 101 supra.
+
+[^telang_14_p3_n7]: Nîlakantha interprets this to mean 'the ultimate object of the Vedas.' I here Krishna. Srîdhara suggests this parallel, as light embodied is the sun, so is the Brahman embodied identical with Vâsudeva.
+</details>

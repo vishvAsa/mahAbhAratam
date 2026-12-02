@@ -11,3 +11,8 @@ title = "26 मुक्तसङ्गोऽनहंवादी"
 
 ॥18.26॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Freed from attachment and from egotism, full of fortitude and enterprise, unperturbed in success or failure, the actor is called Sâtvika.
+</details>

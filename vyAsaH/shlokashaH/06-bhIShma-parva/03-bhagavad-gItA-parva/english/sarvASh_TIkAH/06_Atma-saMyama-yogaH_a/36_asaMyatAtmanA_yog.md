@@ -38,3 +38,15 @@ but the self-controlled and striving one can attain to it by the
 hard to attain; इति thus; मे My; मतिः opinion; वश्यात्मना by the selfcontrolled one; तु but; यतता by the striving one; शक्यः possible;
 अवाप्तुम् to obtain; उपायतः by (proper) means.Commentary Uncontrolled self he who has not controlled the senses and the mind by the constant practice of dispassion and meditation. Selfcontrolled he who has controlled the mind by the constant practice of dispassion and meditation. He can attain Selfrealisation by the right means and constant endeavour.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For one whose mind is not controlled, I consider Yoga is hard to attain; but it is attainable by one whose mind is under control and who strives through (the prescribed) means.
+</details>
+
+<details><summary>Telang</summary>
+
+It is my belief, that devotion is hard to obtain for one who does not restrain his self. But by one who is self-restrained and assiduous, it can be obtained through (proper) expedients. [^telang_6_p3_n1]
+
+[^telang_6_p3_n1]: Cf. Dhammapada, stanza 33 seq.
+</details>

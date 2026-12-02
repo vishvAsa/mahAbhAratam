@@ -36,3 +36,13 @@ blood.
 desirous of wealth; तु indeed; गुरून् Gurus; इह here; एव also; भुञ्जीय
 enjoy; भोगान् enjoyments; रुधिरप्रदिग्धान् stained with blood.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Without killing the noble-minded elders, even to live on alms in the world would be much better. But by killing these elders, I shall be enjoying even here pleasures like wealth and fulfilment of desires, drenched with (their) blood.
+</details>
+
+<details><summary>Telang</summary>
+
+Not killing (my) preceptors--(men) of great glory--it is better to live even on alms in this world. But killing them, though they are avaricious of worldly goods, I should only enjoy blood-tainted enjoyments.
+</details>

@@ -24,3 +24,8 @@ title = "21 वेदाविनाशिनन् नित्यम्"
 अविनाशिनं दोषयोगरहितमिति कुतो लभ्यमित्यत आह **दोषे**ति।
 अनेकार्थत्वाद्धातूनामिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who knows this (person) to be incapable of being lost, destroyed, to be unborn and unmodified,—how can he, such a person, think of himself as killing or causing another to kill or to be killed.
+</details>

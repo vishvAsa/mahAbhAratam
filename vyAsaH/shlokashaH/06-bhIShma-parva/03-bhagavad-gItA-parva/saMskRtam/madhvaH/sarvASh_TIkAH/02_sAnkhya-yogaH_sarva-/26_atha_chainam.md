@@ -22,3 +22,8 @@ title = "26 अथ चैनम्"
 व्याख्यानं निरस्तं भवति। ध्रुवं जन्म मृतस्य च 2।27
 इत्युत्तरवाक्यविरोधात्अव्यक्तादीनि 2।28 इत्यनेनापि विरोधात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Or if thou thinkest of him as ever born or as ever dead, even then, O mighty armed, it is not fit that thou grievest.
+</details>

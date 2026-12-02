@@ -36,3 +36,17 @@ he; कौन्तेयः Kaunteya; सर्वान् all; बन्ध�
 standing (arrayed); कृपया by pity; परया deep; आविष्टः filled; विषीदन्
 sorrowfully; इदम् this; अब्रवीत् said.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Seeing all these kinsmen gathered together, the son of Kunti, overcome with great compassion, spoke thus in grief.
+</details>
+
+<details><summary>Telang</summary>
+
+And seeing all those kinsmen standing (there), the son of Kuntî was overcome by excessive pity, and spake thus despondingly. [^telang_1_p6_n1] [^telang_1_p6_n2]
+
+[^telang_1_p6_n1]: Generally interpreted 'lord of sleep,' i. e. not indolent. Nîlakantha also suggests, that it may mean 'of thick hair.'
+
+[^telang_1_p6_n2]: The son of Dushyanta and Sakuntalâ, after whom India is called 'Bhâratavarsha,' and from whom both Pândavas and Kauravas were descended.
+</details>

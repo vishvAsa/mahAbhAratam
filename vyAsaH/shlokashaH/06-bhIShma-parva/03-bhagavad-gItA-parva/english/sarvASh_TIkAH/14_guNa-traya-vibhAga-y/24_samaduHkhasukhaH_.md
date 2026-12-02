@@ -36,3 +36,14 @@ to whom a piece of clay or stone or gold are the same, who neither likes nor dis
 His mind is not perturbed by anything pleasant or unpleasant. He is the same towards agreeable and disagreeable things. Praise and censure cannot affect him. He stands adamant. He abides in his own essential state as ExistenceKnowledgeBliss Absolute. He is ever calm and serene.
 (Cf.V.18)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Alike in pleasure and pain, Self-abiding, regarding a clod of earth, a stone and gold as of equal worth, the same towards agreeable and disagreeable objects, calm, and the same to praise and blame bestowed on him;
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+He is said to have transcended the qualities, O son of Pându! who is not averse to light and activity and delusion (when they) prevail, and who does not desire (them when they) cease; who sitting like one unconcerned is never perturbed by the qualities; who remains steady and moves not, (thinking) merely that the qualities exist; who is self-contained; to whom pain and pleasure are alike; to whom a sod and a stone and gold are alike; to whom what is agreeable and what is disagreeable are alike; who has discernment; to whom censure and praise of himself are alike; who is alike in honour and dishonour; who is alike towards the sides of friends and foes; and who abandons all action.
+</details>

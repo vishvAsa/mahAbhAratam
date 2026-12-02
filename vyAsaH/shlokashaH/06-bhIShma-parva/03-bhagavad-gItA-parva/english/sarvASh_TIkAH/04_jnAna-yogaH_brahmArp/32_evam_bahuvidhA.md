@@ -35,3 +35,13 @@ at the mouth or face of Brahman). Know them all as born of action and thus knowi
 having known; विमोक्ष्यसे thou shalt be liberated.Commentary The word Brahmanah has also been interpreted to mean In the Vedas.Various kinds of sacrifices are spread out at the mouth of Brahman; i.e.; they are known from the Vedas. Know that they are born of action; because the Self is beyond action. If you realise that these actions do not concern me; they are not my actin; and I am actionless; you will surely be liberated from the bondage of Samsara by this right knowledge.
 (Cf.IX.27XIII.15)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus various sacrifices are prescribed by the Vedas. Know all these to be born of action; knowing thus you will be free.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus sacrifices of various sorts are laid down in the Vedas. Know them all to be produced from action, and knowing this you will be released (from the fetters of this world).
+</details>

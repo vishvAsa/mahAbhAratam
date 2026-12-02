@@ -38,3 +38,13 @@ who have taken refuge in Me; who know Me as the knowledge of elements in the phy
 They continue to keep up the consciousness of Me even at the time of their departure from this world. Those who worship Me along with these three know Me even at the time of death. (Cf.VIII.25)(This chapter is known by the names Vijnana Yoga and Jnana Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the Science of the Eternal;
 the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the seventh discourse entitledThe Yoga of Wisdom and Realisation. ,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who know Me together with what concerns beings, the gods and sacrifices—fix their mind (on Me) and know Me even at the time of death.
+</details>
+
+<details><summary>Telang</summary>
+
+And those who know me with the Adhibhûta, the Adhidaiva, and the Adhiyagña, having minds devoted to abstraction, know me at the time of departure (from this world).
+</details>

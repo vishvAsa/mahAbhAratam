@@ -29,3 +29,8 @@ uttering; माम् Me; अनुस्मरन् remembering; यः who; 
 त्यजन् leaving; देहम् the body; सः he; याति attains; परमाम् supreme;
 गतिम् goal.Commentary Having controlled the thoughts the Yogi ascends by the Sushumna; the Nadi (subtle psychic nervechannel) which passes upwards from the heart. He fixes his whole Prana or lifreath in the crown of the head in the Brahmarandhra or the hole of Brahman. He utters the sacred monosyllable Om; meditates on Me and leaves the body.
 </details>
+
+<details><summary>Telang</summary>
+
+He who leaves the body and departs (from this world), stopping up all passages, and confining the mind within the heart, placing the life-breath in the head, and adhering to uninterrupted meditation, repeating the single syllable 'Om,' (signifying) the eternal Brahman, and meditating on me, he reaches the highest goal.
+</details>

@@ -34,3 +34,13 @@ many; वदिष्यन्ति will say; तव thy; अहिताः en
 तव thy; सामर्थ्यम् power; ततः than this; दुःखतरम् more painful; नु
 indeed; किम् what.Commentary There is really no pain more unbearable and tormenting that that of slander thus incurred.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And your enemies will be saying many unmentionable things, decrying your prowess. What can be more painful than that?
+</details>
+
+<details><summary>Telang</summary>
+
+Your enemies, too, decrying your power, will speak much about you that should not be spoken. And what, indeed, more lamentable than that?
+</details>

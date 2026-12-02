@@ -36,3 +36,13 @@ unattached to those acts.
 Further I have not go the egoistic feeling of agency I do this. I know that the Self is actionless. Therefore the actions involved in creation and dissolution do not bind Me.As in the case of Isvara so in the case of others also the absence of the egoistic feeling of agency and the absense of attachment to the fruits of action is the cause of freedom
 (from Dharma and Adharma; virtue and evil) The ignorant man who works with egoism and who expects rewards for his action is bound by his own actions like the silkworm in the cocoon.Just as the neutral referee or umpire in a cricket or football match is not affected by the victory or defeat of the parties; so also the Lord is not affected by the creation and destruction of this world as He remains unconcerned or indifferent and as He is a silent and changeless witness. (Cf.IV.14)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+These acts (of creation, etc.) do not bind Me, O Arjuna, who remain unattached to them like one indifferent.
+</details>
+
+<details><summary>Telang</summary>
+
+But, O Arguna! these actions do not fetter me, who remain like one unconcerned, and who am unattached to those actions.
+</details>

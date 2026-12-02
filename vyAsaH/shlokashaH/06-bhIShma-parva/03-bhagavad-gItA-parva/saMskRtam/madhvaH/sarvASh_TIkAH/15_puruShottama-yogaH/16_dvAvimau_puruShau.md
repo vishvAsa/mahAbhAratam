@@ -22,3 +22,8 @@ title = "16 द्वाविमौ पुरुषौ"
 संसारबन्धः सोऽस्यास्तीति जालःअर्श आदिभ्योऽच् \[अष्टा.5।2।127\] इति।
 तद्रहितश्चाजालः अभिमानाभावात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+These are the only two Purushas in the world the Kshara (perishable) and the Akshara (the imperishable.) The Kshara comprises all beings and the Akshara is declared to be that which remains unchanging like the sky.
+</details>

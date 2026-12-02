@@ -35,3 +35,13 @@ etc.; to the gods and which causes the genesis and support of beings is called K
 (Bhutas) live and develop on account of rice and other foodstuffs.
 Therefore Yajnas are the cause of the genesis and support of all beings.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The highest imperishable principle is Brahman, Its existence as the embodied soul is called Adhyātma, and the offering (into the sacrificial fire) which causes the origin and development of beings is called action.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: The Brahman is the supreme, the indestructible. Its manifestation (as an individual self) is called the Adhyâtma. The offering (of an oblation to any divinity), which is the cause of the production and development of all things, is named action. The Adhibhûta is all perishable things.
+</details>

@@ -37,3 +37,13 @@ freed; यः who; सः he; च and; मे to Me; प्रियः dear.Com
 etc.Amarsha Anger. Some say that it is a mixture of jealousy and anger.Udvega Anxiety; worry; sorrow; discomfiture.The knower of Brahman or the devotee of the Lord never injures any creature in thought; word and deed. He gives security of life to all creatures. Therefore; no creature is afraid of him. The sage feels that the world is his body;
 his own Self. How can he be afraid of the world then He never hurts others and is not hurt by the words or deeds of others.The mental modifications of joy; envy; fear and anxiety leave the sage or devotee of their own accord; just as the beasts and birds leave the forest when it is on fire.Such a sage or devotee is dear to Me. How can I describe him
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From whom the world gets no trouble, and who gets no trouble from the world, who is free from elation, jealousy, fear and anxiety—he is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+He through whom the world is not agitated, and who is not agitated by the world, who is free from joy and anger and fear and agitation, he too is dear to me.
+</details>

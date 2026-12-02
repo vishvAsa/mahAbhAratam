@@ -69,3 +69,19 @@ starts from 2.10.
 
 यद्यपीति। यद्यपि विचार्यमाणे लोभोपहतचेतसः एते कुलक्षयकृतं दोषं, मित्रद्रोहे पातकं च न पश्यन्ति॥३८॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Though these, whose intelligence is stricken by greed, perceive no evil in the extinction of families and no sin in treachery to friends, yet, O Janârdana, should not we, who clearly see evil in the extinction of a family, learn to refrain from this sinful deed ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यद्यपीति । एते दुर्योधनादयो लोभोपहतचेतसः स्थितद्रव्यत्यागासहिष्णुत्वं लोभस्तेन हतं ग्रस्तं चेतो येषां ते लोभोपहतचेतसः सन्तः कुलक्षयकरणेन प्राप्तं कुलक्षयकृतं दोषं, मित्रद्रोहे विश्वासघातं तज्जन्यं पातकं च यद्यपि न पश्यन्ति न विचारयन्ति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यद्यपीति । हे जनार्दन ! राज्यलोभेन उपहतं कबलितं चेतो येषां ते लोभोपहतचेतसः एते धार्तराष्ट्राः कुलक्षयकृतं कुलक्षयकरणेन कृतं दोषं मित्रद्रोहे संभवत्पातकं च यद्यपि न पश्यन्ति तथा ऽपि कुलक्षयकृतं दोषं प्रपश्यद्भिरस्माभिः अस्मात्पापान्निवर्तितुं कथं न ज्ञेयम् । अतस्तत्प्रवृत्तिनिरसनाय तत्कृतं दोषशब्दितं पापं ज्ञातव्यमेवेत्यर्थः ॥ ३८, ३९ ॥  
+तं दोषमेव व्यक्तीकरोति—
+</details>

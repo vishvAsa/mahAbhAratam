@@ -31,3 +31,36 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 
 12.11 Atha etc. In case due to ignorance, you do not know the method, enjoined in the scriptures and hence you are not able to perform actions for the Lord, then renounce (dedicate) all that to Me, through offering your own self \[to Me\]. This is the intention \[here\]. Holding the same intention, I have myself declared in the Laghuprakriya as : 'Whatever action I have done, whether it is incomplete or superfluous, not properly understood, bereft of a proper order of precedence, devoid of \[good\] care, and full of slip of intellect; O Lord of All ! Please, with mercy forgive all these of me, the afflicted and foolish devotee of Yours; for you are compassionate; With this prayer-Yoga, I offer myself to You \[so that\] I do not become a receptacle of miseries again unnecessarily.' the same idea may be observed in the scriptural texts of the Siddhanta \[system\] - that have the Supreme Lord as their subject matter - while they speak of offering oneself \[to the Lord\].
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २७१) अथैतदप्यशक्तोऽसि कर्तुं मद्योगमास्थितः ।  
+सर्वकर्मफलत्यागं ततः कुरु यतात्मवान् ॥ ११ ॥
+
+अथेति प्रकारोपन्यासार्थम् । यदि यथाप्रतिपादितेन प्रकारेण  
+यथोक्तस्वरूपे मयिचित्तं मनोबुद्धिवृत्त्यात्मकमन्तःकरणं  
+स्थिरं सर्वासु अवस्थासु अविचलावधानतया दृढम् आवेशयितुं  
+समर्पयितुं मत्स्वरूपाभेदेन भावयितुं न शक्नोषि न प्रभवसि  
+ततोऽभ्यासयोगेन कर्मयोगांशतया  
+षष्ठाध्यायसंसूचितसंविधाअनेन  
+तत्तद्योगशास्त्रप्रणीतेतिकर्त्तव्यताविशिष्टेन वा  
+चित्तवृत्तिनिरोधप्रयत्नात्मकाभ्यासप्रधानेन समाधिना मां  
+यथोक्तस्वरूपम् आप्तुम् अभेदेन प्रतिपत्तुं इच्छ अभिवाञ्छस्व  
+मत्स्वरूपप्राप्त्यभिसन्ध्यपरित्यागेन अभ्यासयोगमपि  
+कर्मयोगयोग्यताहेतुभूतमनुतिष्ठेत्यर्थः । एवं विधेऽपि अभ्यासे  
+अभ्यासयोगे असमर्थः अशक्तः सन् मत्कर्मपरमः मदर्थं  
+कर्माणि, मत्कर्माणि तान्येव परमाणि अभीष्टसाधनतया  
+प्रकृष्टानि यस्य स तथाविधः भव कर्मयोगाङ्गतया अभ्युपगतस्य  
+ईश्वरप्रणिधानाख्यस्य क्रियायोगस्य अनुष्ठानमाचर इत्यर्थः ।  
+ततोऽपि हि मत्स्वरूपावाप्तिलक्षणसमाधिफलसिद्धिर्भवति । अत एव आह  
+मदर्थमपि कर्माणि कुर्वन् सिद्धिमवाप्स्यसि इति । अथैतदपि यथोक्तं  
+कर्तुं निष्पादयितुं अशक्तोऽसि असमर्थस्त्वं भवसि, तदा मद्योगं  
+मद्विषयं समाधिम् आस्थितः फलत्वेन समाश्रितः सन्  
+सर्वकर्मफलत्यागं सर्वेषां पूर्वोक्तानां  
+कर्मणामनुष्ठीयमानानां यत् फलं  
+तत्तल्लोकान्तरोपभोग्यनानाभोगात्मकसिद्धिरूपं तस्य  
+त्यागमनभिसन्धिना संन्यासं यतात्मवान् सर्वस्मात् विषयात्  
+निगृहीतान्तःकरणेन युक्तः सन् कुरु निष्पादय मयि मनः समाधाय  
+शास्त्रविहितानि सर्वाणि कर्माणि यथोक्तज्ञानप्रसाधनोपायतया  
+फलान्तराभिसन्धानं विना अनुतिष्ठेत्यर्थः ॥ ९-११ ॥
+</details>

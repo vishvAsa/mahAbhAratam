@@ -22,3 +22,8 @@ title = "20 ये तु"
 श्रच्छब्दस्योपसङ्ख्यानमित्युपसर्गत्वेनोपसङ्ख्यायमानस्याप्यस्य
 सत्त्ववाचित्वमविरुद्धम्; उपसर्गत्वस्य कार्यविशेषार्थत्वात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Now those Bhaktas (devotees) who with faith earnestly adopt this course leading to Dharma and immortality as stated above, I being their supreme object, those devotees are most beloved of Me.
+</details>

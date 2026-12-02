@@ -21,3 +21,8 @@ title = "37 यत्तदग्रे विषमिव"
 'Atama-buddhi.' When all objects are withdrawn from that Buddhi it becomes serene (Prasanna). The joy born of the experience of the self in its distinct nature, when all objects are withdrawn from the Buddhi,
 becomes 'like elixir'. That joy is said to be Sattvika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is called Sātvika-Happiness, which at first as venom is, but nectar in the end;—springing from ātma-knowing serenity.'
+</details>

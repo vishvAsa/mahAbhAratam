@@ -36,3 +36,13 @@ Therefore devote yourself to (Karma-) yoga. Yoga is skilfulness in action.
 skill.Commentary Work performed with motive towards fruits only can bind a man. It will bring the fruits and the performer of the action will have to take birth again in this mortal world to enjoy them. If work is performed with evennes of mind (the Yoga of wisdom; i.e.; united to pure Buddhi; intelligence or reason) with the mind resting in the Lord; it will not bind him it will not bring any fruit it is no work at all.
 Actions which are of a binding nature lose that nature when performed with eanimity of mind; or poised reason. The Yogi of poised reason attributes all actions to the Divine Actor within (Isvara or God).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Endowed with this wisdom, one gets rid of both good and evil (even) here; therefore take to Yoga; Yoga is the skill in work.
+</details>
+
+<details><summary>Telang</summary>
+
+He who has obtained devotion in this world casts off both merit and sin. Therefore apply yourself to devotion; devotion in (all) actions is wisdom.
+</details>

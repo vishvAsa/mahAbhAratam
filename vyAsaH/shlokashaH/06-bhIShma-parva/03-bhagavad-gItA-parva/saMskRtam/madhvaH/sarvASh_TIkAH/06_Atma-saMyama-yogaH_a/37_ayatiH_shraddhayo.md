@@ -11,3 +11,8 @@ title = "37 अयतिः श्रद्धयोपेतो"
 
 ॥6.37 6.39॥ अचतुर्थाश्रमीति प्रतीतिनिरासायाह **अयतिरि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said : He who does not exert himself, (but) has faith, and who, the mind having been disturbed from Yoga, fails of the Yoga-accomplishment,—what way does he go, O Krishna.
+</details>

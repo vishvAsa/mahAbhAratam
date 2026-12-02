@@ -16,3 +16,8 @@ title = "50 इत्यर्जुनं"
 आह -- **अन्यथे**ति। प्रमाणप्रतीत्येत्यर्थः। कानि तानि प्रमाणानि इत्यत आह
 -- **प्रमाणानी**ति। द्वितीयान्ते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said; Vasudeva being thus spoken to by Arjuna, again showed him His own form; and the perfect Lord again becoming one of gentle form consoled the terrified one (Arjuna).
+</details>

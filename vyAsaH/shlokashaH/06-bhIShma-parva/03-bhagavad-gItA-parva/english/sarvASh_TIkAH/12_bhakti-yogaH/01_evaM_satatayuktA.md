@@ -40,3 +40,14 @@ Ultimately he is led to the supreme worship of the allpervading Brahman
 transcending all limiting adjuncts. The unmanifested Brahman is beyond all limitations. That which is visible to the senses is called Vyakta or manifest.The hearts of the devotees are wholly fixed on Thee. They worship Thee with all their heart and soul.There are others who worship the unmanifested Brahman which is beyond time; space and causation;
 which is attributeless; which is eternal and indefinable; which is beyond the reach of speech and mind. These are the wise sages.Of these two; the devotees and the men of knowledge -- who are the better knowers of Yoga (Cf.XI.55)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Between those devotees who worship You being thus ever devoted, and those who worship the Imperishable, the Unmanifest, who are better versed in Yoga?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+Of the worshippers, who thus, constantly devoted, meditate on you, and those who (meditate) on the unperceived and indestructible, which best know devotion?
+</details>

@@ -20,3 +20,8 @@ title = "20 त्यक्त्वा कर्मफलासङ्गम्"
 **नित्ये**ति। इति हेतोरहमपि तथाविधः किन्त्वविद्यया तथा न प्रतीयत इति
 जानन्नित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who having eschewed attachment to action and its fruit is ever contented and seeks no (other) refuge, he, though ever engaged in action, (he) is verily doing nothing.
+</details>

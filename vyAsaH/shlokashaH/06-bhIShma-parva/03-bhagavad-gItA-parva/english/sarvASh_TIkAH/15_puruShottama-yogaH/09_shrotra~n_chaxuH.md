@@ -36,3 +36,13 @@ even; च and; अधिष्ठाय presiding over; मनः the mind; च 
 indicates that we shall have to include the five organs of action; and also the fourfold inner instrument (mind; intellect; subconscious mind and egoism). In the Katha Upanishad it is said आत्मेन्द्रियमनोयुक्तं
 भोक्तेत्याहुर्मनीषिणः।। The Self; the senses and the mind united; the wise call the enjoyer.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Presiding over the ears, the eyes, the organs of touch, taste and smell, and also the mind, he enjoys the sense-objects.
+</details>
+
+<details><summary>Telang</summary>
+
+And presiding over the senses of hearing and seeing, and touch, and taste, and smell, and the mind, he enjoys sensuous objects.
+</details>

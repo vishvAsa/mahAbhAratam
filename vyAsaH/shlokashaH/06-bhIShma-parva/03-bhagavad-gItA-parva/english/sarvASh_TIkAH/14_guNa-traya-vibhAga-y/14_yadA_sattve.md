@@ -36,3 +36,13 @@ then he attains to the spotless worlds of the knowers of the Highest.
 then; उत्तमविदाम् of the knowers of the Highest; लोकान् to the worlds;
 अमलान् of the spotless; प्रतिपद्यते (he) attains.Commentary Lokan Amalan Sptless worlds Brahmaloka and the like where Rajas and Tamas never predominate.The Highest Deities such as Hiranyagarbha.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If the embodied self meets with death when Sattva is predominant, then it attains the pure spheres of the worshippers of the highest deities.
+</details>
+
+<details><summary>Telang</summary>
+
+When an embodied (self) encounters death, while goodness is developed, then he reaches the untainted worlds of those who know the highest.
+</details>

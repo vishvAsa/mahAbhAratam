@@ -32,3 +32,14 @@ title = "04 कथम् भीष्ममहम्"
 2.4 कथम् how; भीष्मम् Bhishma; अहम् I; संख्ये in battle; द्रोणम् Drona;
 च and; मधुसूदन O Madhusudana; इषुभिः with arrows; प्रतियोत्स्यामि shall fight; पूजार्हौ worthy to be worshipped; अरिसूदन O destroyer of enemies.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said : How, O Madhusudana, shall I in battle fight with arrows against Bhishma and Drona, who are worthy of respect, O slayer of enemies ?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+How, O destroyer of Madhu! shall I encounter with arrows in the battle Bhîshma and Drona--both, O destroyer of enemies! entitled to reverence?
+</details>

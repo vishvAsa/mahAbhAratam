@@ -36,3 +36,13 @@ Yogi; नियतमानसः one with the controlled mind; शान्त�
 निर्वाणपरमाम् that which culminates in Nirvana (Moksha); मत्संस्थाम्
 abiding in Me; अधिगच्छति attains.Commentary Thus in the manner prescribed in the previous verse.The Supreme Self is an embodiment of peace. It is an ocean of peace. When one attains to the supreme peace of the Eternal; by controlling the modifications of the mind and keeping it always balanced; he attains to liberation or perfection.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus constantly concentrating the mind, the Yogi, with his mind controlled, attains the peace culminating in final Beatitude in the form of abiding in me.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus constantly devoting his self to abstraction, a devotee whose mind is restrained, attains that tranquillity which culminates in final emancipation, and assimilation with me.
+</details>

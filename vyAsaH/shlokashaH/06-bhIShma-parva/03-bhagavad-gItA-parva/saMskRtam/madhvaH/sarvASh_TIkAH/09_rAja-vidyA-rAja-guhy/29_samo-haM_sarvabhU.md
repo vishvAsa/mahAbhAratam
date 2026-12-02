@@ -32,3 +32,15 @@ title = "29 समोऽहं सर्वभूतेषु"
 भजनाभावेऽपि तद्वशत्वस्वाभाव्यादित्यत आह **तदि**ति। यद्यपीति शेषः। अत्र
 दृष्टान्तं प्रमाणं चाह -- **उद्धवादिवदि**ति। अबुद्धिपूर्वं यो वशः सः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Equal am I in all beings; for Me none is hateful, none beloved; but they who worship Me with devotion—they are in Me and in them also am I.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" नास्य भक्तोऽपि यो द्वेष्यो न चाभक्तोऽपि यः प्रियः .  
+किन्तु भक्त्य नुसारेण फलदोऽतः समो हरिः .. "  
+इति पाद्मे . प्रीत्या मयि ते .. २९-३१ ..
+</details>

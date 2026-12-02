@@ -35,3 +35,41 @@ residing in the heart; ज्ञानासिना by the sword of knowledge;
 आत्तिष्ठ take refuge; उत्तिष्ठ arise; भारत O Bharata.Commentary Doubt causes a great deal of mental torment. It is most sinful. It is born of ignorance. Kill it ruthlessly with the knowledge of the Self. Now stand up and fight; O Arjuna.(This chapter is known by the names Jnana Yoga;
 Abhyasa Yoga and jnanakarmasannyasa Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the fourth discourse entitledThe Yoga of the Division of Wisdom. ,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, O descendant of Bharata, destroying this doubt born of ignorance of the Self and seated in the heart, with the sword of knowledge, take to Yoga and arise.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, O descendant of Bharata! destroy, with the sword of knowledge, these misgivings of yours which fill your mind, and which are produced from ignorance. Engage in devotion. Arise! [^telang_4_p4_n1] [^telang_4_p4_n2] [^telang_4_p4_n3] [^telang_4_p4_n4] [^telang_4_p4_n5] [^telang_4_p4_n6] [^telang_4_p4_n7] [^telang_4_p4_n8] [^telang_4_p4_n9] [^telang_4_p4_n10] [^telang_4_p4_n11] [^telang_4_p4_n12] [^telang_4_p4_n13] [^telang_4_p4_n14]
+
+[^telang_4_p4_n1]: This thorough identification with the Brahman explains why the action is 'destroyed' and does not 'fetter' the doer.
+
+[^telang_4_p4_n2]: I. e. all acts, religious and other, offered up to the Brahman in the mode above stated.
+
+[^telang_4_p4_n3]: Practise 'yoga' and other like exercises.
+
+[^telang_4_p4_n4]: Remaining unattached to sensuous enjoyments.
+
+[^telang_4_p4_n5]: Stopping the bodily operations mentioned, and engaging in contemplation.
+
+[^telang_4_p4_n6]: This is called Brahmayagña, Âsvalâyana Grihya-sûtra III, 1, 3.
+
+[^telang_4_p4_n7]: Maitrî-upanishad, p. 129.
+
+[^telang_4_p4_n8]: Supra, p. 53.
+
+[^telang_4_p4_n9]: Operations of mind, senses, &c.; cf. supra, p. 54.
+
+[^telang_4_p4_n10]: I. e. knowledge.
+
+[^telang_4_p4_n11]: Addressed to men of knowledge. Cf. Mundakopanishad, p. 282.
+
+[^telang_4_p4_n12]: The essential unity of the supreme and individual soul and the whole universe. Cf. Îsopanishad, pp. 13, 14.
+
+[^telang_4_p4_n13]: Supra, p. 60.
+
+[^telang_4_p4_n14]: Sutta Nipâta, p. 48.
+</details>

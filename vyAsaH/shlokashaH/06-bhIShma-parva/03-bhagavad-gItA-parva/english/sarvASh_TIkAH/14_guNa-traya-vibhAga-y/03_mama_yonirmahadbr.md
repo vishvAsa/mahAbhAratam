@@ -45,3 +45,13 @@ earth; water; fire; air; ether; mind; intellect and egoism. The first fruit of t
 Svedaja and Udbhijja. The Jarayuja is born of the placenta (viviparous).
 Human beings; cows; elephants; horses; etc.; belong to this class. In this variety the five senses of knowledge exist. The Andaja is born of eggs (oviparous). In this variety the elements of wind and ether predominate. Lice come under the category of Svedaja they are born of sweat. In this variety fire and water predominate. Trees that are born of seeds are classified under the head Udbhijja in this variety earth and water predominate. (Cf.VII.6IX.17XV.7)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The great Nature is My womb; in that I place the germ, and from that, O descendant of Bharata, is the origin of all beings.
+</details>
+
+<details><summary>Telang</summary>
+
+The great Brahman is a womb for me, in which I cast the seed. From that, O descendant of Bharata! is the birth of all things.
+</details>

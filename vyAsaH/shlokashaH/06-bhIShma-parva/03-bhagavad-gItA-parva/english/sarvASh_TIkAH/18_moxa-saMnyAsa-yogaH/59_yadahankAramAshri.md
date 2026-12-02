@@ -35,3 +35,13 @@ your own natural condition will incite you \[to fight\].
 एषः this; व्यवसायः resolve; ते thy; प्रकृतिः nature; त्वाम् thee;
 नियोक्ष्यति will compel.Commentary This strong determination of thy mind will be rendered utterly futile by thy inner nature thy nature will constrain thee thy nature as a warrior will compel thee to fight. It is a mere illusion to say that thou art Arjuna; that these are thy relatives and that to kill them will be a sin.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That, indulging in self-conceit, you think, 'I will not fight'—vain is this resolve of yours. Your nature will compel you (to fight),
+</details>
+
+<details><summary>Telang</summary>
+
+If entertaining egotism, you think that you may not fight, vain, indeed, is that resolution of yours. Nature will constrain you.
+</details>

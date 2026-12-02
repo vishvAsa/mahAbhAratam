@@ -43,3 +43,13 @@ This world is Asat. This body is Asat.The words Sat and Asat mean here the manif
 The word Akshara is applied in the Gita sometimes to the Unmanifest
 (Nature) and sometimes to the Supreme Being.Ananta is He Who is free from the three kinds of limitations (of time; space and thing) which have already been explained.Arjuna again praises the Lord thus
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And why should they not, O noble soul, salute You the original Agent, who are greater than even Brahmā? O infinite being, O ruler of the gods, O abode of the world, You are the imperishable, the manifest and the unmanifest, and that which is beyond both.
+</details>
+
+<details><summary>Telang</summary>
+
+And why, O high-souled one! should they not bow down to you (who are) greater than Brahman, and first cause? O infinite lord of gods! O you pervading the universe! you are the indestructible, that which is, that which is not, and what is beyond them.
+</details>

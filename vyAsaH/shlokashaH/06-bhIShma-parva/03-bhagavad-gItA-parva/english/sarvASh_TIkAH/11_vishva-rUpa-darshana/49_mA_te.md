@@ -34,3 +34,15 @@ My; इदम् this; व्यपेतभीः with (thy) fear dispelled; �
 form; इदम् this; प्रपश्य behold.Commentary Former form is the form with four hands with conch; discus; club or mace and lotus.The Lord was Arjuna in a state of terror. Therefore; He withdrew the Cosmic Form and assumed His usual gentle form. He consoled Arjuna and spoke sweet;
 loving words.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Be not agitated, or deluded, seeing this terrible form of Mine; free from fear, and with cheerful mind, see again that very form of Mine.
+</details>
+
+<details><summary>Telang</summary>
+
+Be not alarmed, be not perplexed, at seeing this form of mine, fearful like this. Free from fear and with delighted heart, see now again that same form of mine. [^telang_11_p8_n1]
+
+[^telang_11_p8_n1]: This is the original construction. One suspects that sacrifices and study of the Vedas are meant. Cf. the speech of Krishna on the next page.
+</details>

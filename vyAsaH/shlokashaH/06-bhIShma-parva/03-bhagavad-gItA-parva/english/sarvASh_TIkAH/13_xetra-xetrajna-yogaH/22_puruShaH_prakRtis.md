@@ -39,3 +39,13 @@ pain and delusion is the chief cause of its birth. If you add the word Samsara t
 Avidya and Kama are the cause of Samsara.Jnana (wisdom) and Vairagya
 (dispassion) will destroy ignorance and desire. (Cf.XIV.5XV.7)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The supreme Purusha in this body is called the Onlooker, the Permitter, the Nourisher, the Protector, the great Lord, and also the supreme Self.
+</details>
+
+<details><summary>Telang</summary>
+
+And the cause of its birth in good or evil wombs is the connexion with the qualities.
+</details>

@@ -11,3 +11,8 @@ title = "25 अनुबन्धङ् क्षयम्"
 
 ॥18.25॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That is called Tâmasa action which is begun through delusion without considering the consequence, the consequent loss, trouble to others, and ability on the part of self.
+</details>

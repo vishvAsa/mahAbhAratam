@@ -37,3 +37,10 @@ title = "46 यावानर्थ उदपाने"
 चाल्पास्थिरकर्मनिन्दया महानन्तफलज्ञानसाधने योगे प्रेरणं युक्तमेवेति
 भावः। अपव्याख्यानं तूक्तवक्ष्यमाणन्यायनिरस्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What purpose is realised in a wide expanse of water on all sides, that purpose (to that extent) is (realised) in a well ; (in the same manner), what purpose is realised through all the Vedas, that purpose to that extent is realised by the learned man who sees Brahman.
+
+What purpose has to be realised in the most exalted Lord of Lords who actuates everything and who stands on the overwhelming expanse of waters, that purpose is realised by the votary of Brahman that has a clear insight into all the Vedas.
+</details>

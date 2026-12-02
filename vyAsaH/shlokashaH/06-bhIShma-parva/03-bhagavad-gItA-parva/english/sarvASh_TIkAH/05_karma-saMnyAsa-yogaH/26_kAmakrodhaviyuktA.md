@@ -35,3 +35,13 @@ title = "26 कामक्रोधवियुक्तानां"
 (meditation); who are established in Brahman or who are steadily devoted to the knowledge of the Self attain liberation or Moksha instantaneously
 (Kaivalya Moksha). Karma Yoga leads to Moksha step by step (Krama Mukti). First comes purification of the mind; then knowledge; then renunciation of all actions and eventually Moksha.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sages who are free from passion and anger, who have controlled their mind, and who have realized the Self, attain absorption in Brahman here and hereafter.
+</details>
+
+<details><summary>Telang</summary>
+
+To the ascetics, who are free from desire and wrath, and whose minds are restrained, and who have knowledge of the self, the Brahmic bliss is on both sides (of death).
+</details>

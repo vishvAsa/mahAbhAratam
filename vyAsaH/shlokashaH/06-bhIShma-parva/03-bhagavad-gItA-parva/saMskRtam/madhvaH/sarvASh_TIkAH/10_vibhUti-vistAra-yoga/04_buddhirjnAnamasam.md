@@ -21,3 +21,8 @@ title = "04 बुद्धिर्ज्ञानमसम्मोहः"
 विनयः; शमो बाह्यान्तःकरणसंयम इत्यपरः; तदप्यसदिति भावेनाह -- **दम** इति।
 कुत इत्यत आह --,**शम** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Buddhi (the inner sense, mind or discrimination,) perception, absence of wish to do what is prohibited (or absence of misapprehension), forbearance and forgiveness, truthfulness, restraint of the senses, reposing the mind on the Lord (devotion), pleasure and pain, origination, existence (sustenance), fear and also fearlessness ;
+</details>

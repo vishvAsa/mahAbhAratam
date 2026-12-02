@@ -38,3 +38,13 @@ heavenworld; विशालम् vast; क्षीणे at the exhaustion of
 of the three Vedas; अनुप्रपन्नाः abiding by; गतागतम् the state of goind and returning; कामकामाः desiring desires; लभन्ते attain.Commentary When the accumulated merit (the cause of heavenly pleasures) is exhausted;
 they descend to this world. They come and go. They have no independence.The Dharma of the three Mere Vedic ritual; enjoined by the three Vedas. KamaKamah The people whose minds are filled with Vasanas or worldly tendencies.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Having enjoyed the extensive heavenly sphere, when their virtue is exhausted, they enter the mortal world. Thus those who take refuge in the religion of the Vedas, desirous of enjoyments, go and come.
+</details>
+
+<details><summary>Telang</summary>
+
+And having enjoyed that great heavenly world, they enter the mortal world when (their) merit is exhausted. Thus those who wish for objects of desire, and resort to the ordinances of the three (Vedas), obtain (as the fruit) going and coming.
+</details>

@@ -36,3 +36,15 @@ then indeed thou shalt be lost.
 if; त्वम् thou; अहङ्कारात् from egoism; न not; श्रोष्यसि (thou) wilt hear; विनङ्क्ष्यसि (thou) shalt perish.Commentary When thy mind; O Arjuna; through onepointed devoion is fixed on Me; thou shalt by My grace cross over all difficulties and obstacles. But shouldst thou not take My teaching to heart and through pride disregard it; thou shalt be ruined.Difficulties Obstacles; snares; pitfalls; temptations on the spiritual path and various sorts of other difficulties of Samsara;
 diseases; etc.Egosim The idea that thou art a learned man. Thou shouldst not think I am independent. I know everything. I am a wise man. Why should I take the advice of another
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fixing your mind on Me, you will overcome all difficulties through My grace. But if from self-conceit you do not listen to Me, you will perish.
+</details>
+
+<details><summary>Telang</summary>
+
+(Placing) your thoughts on me, you will cross over all difficulties by my favour.
+
+But if you will not listen through egotism, you will be ruined.
+</details>

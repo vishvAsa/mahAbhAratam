@@ -41,3 +41,13 @@ You will have to break the ties gradually. Stay for a week or a month in seclusi
 to practise rigorous Japa and meditation and to develop your willpower.Those who have fixed up their sons in life and who have retired from service; and who have discharged their duties as householders can remain in seclusion for four or five years and practise intense meditation and Tapas (penance) for selfpurification and Selfrealisation. This is like entering a university for higher studies or postgraduate course of study. When the Tapas is over; and when they have attained to Selfknowledge; they should come out and share their knowledge of the Self with others through lectures; conversations;
 discourses or hearttoheart talks according to their capacity and disposition.How can sensecontrol be tested in a lonely forest where there are no temptations The Yogic student living in a cave should test himself after he has sufficiently advanced; by coming into the society of people. But he should not test himself every now and then like the man who removed the young plant daily after watering it to see whether it had struck deep root or not.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Yogi, with his mind and self (body) subjugated, free from desire, destitute, and living alone in solitude, should constantly concentrate his mind.
+</details>
+
+<details><summary>Telang</summary>
+
+A devotee should constantly devote his self to abstraction, remaining in a secret place, alone, with his mind and self restrained, without expectations, and without belongings.
+</details>

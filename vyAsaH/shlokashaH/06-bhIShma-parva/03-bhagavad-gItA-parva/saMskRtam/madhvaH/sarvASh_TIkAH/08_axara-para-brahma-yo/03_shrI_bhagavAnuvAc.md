@@ -60,3 +60,8 @@ title = "03 श्री भगवानुवाच"
 न तु कुलालादिसम्बन्धीत्यर्थः। ननु,विसर्गशब्दस्त्यागार्थस्तत्कथमेवं
 व्याख्यानं इत्यत आह -- **विशेषेणे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Brahman is the Supreme Akshara; Svabhava is called Adhyatma; what is called Karma is the grand work of creation which brings forth the souls and the material things.
+</details>

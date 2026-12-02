@@ -19,3 +19,8 @@ title = "40 इन्द्रियाणि मनो"
 प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः
 कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The senses, the mind and Thought are said to be his abode; by means of these, obstructing knowledge, he deludes the dweller in the body.
+</details>

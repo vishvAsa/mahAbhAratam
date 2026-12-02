@@ -20,3 +20,8 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 कथमित्यत आगमेनैव दर्शयति -- **शुक्लमिवे**ति। इवशब्दोऽप्यर्थः।
 प्रकारान्तरेण व्याख्याति -- **दैवमेवे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And worshipping by Gnanayagna some others also meditate on Me of the omnipresent form as one, as different, in various ways.
+</details>

@@ -31,3 +31,8 @@ title = "18 गतिर्भर्ता प्रभुः"
 पश्चात्तत्र निधीयन्त इत्यर्थः। तत्कुतः इत्यत आह -- **तथा ही**ति।
 विश्वकर्मणीश्वरे शुभ्रचक्षुः शुद्धदृष्टिरहम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(I am the goal, the Lord, master, witness, abode, refuge, well-wisher, origin, dissolution, foundation, treasure-house, seed, the unmodified.
+</details>

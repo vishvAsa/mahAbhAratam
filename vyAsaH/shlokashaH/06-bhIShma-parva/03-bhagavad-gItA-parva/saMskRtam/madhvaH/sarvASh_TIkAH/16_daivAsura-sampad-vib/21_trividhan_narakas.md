@@ -11,3 +11,8 @@ title = "21 त्रिविधन् नरकस्येदम्"
 
 ॥16.21॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Triple is this gate to hell, ruinous to the soul, viz., desire, wrath and covetousness; therefore this triple gate is to be avoided.
+</details>

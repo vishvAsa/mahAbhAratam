@@ -16,3 +16,8 @@ title = "27 यावत्सञ्जायते"
 साम्यग्रहणम्; तच्च प्रकृतिपुरुषधर्मकथनं यादृगिति प्रतिज्ञातेऽन्तर्भवति
 ईश्वरधर्मकथनं च यत्प्रभाव इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He sees (the truth) who sees the Supreme Ruler standing in all beings to be the same, and sees Him within the perishing to be unperishing.
+</details>

@@ -40,3 +40,8 @@ title = "02 न मे"
 प्रजापतिर्भगवानद्धा वेदेत्यर्थः। न तत्प्रभावमित्यत्राद्धेति द्रष्टव्यम्।
 अत एव व्युत्क्रमः। प्रमाणं प्रमा। अन्यस्त्वर्थो भगवतो जन्माभावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Neither the multitudes of the gods nor the great Rishis, know My glory or birth or creation; for I am the first (cause) of the gods, of the great Rishis, of all.
+</details>

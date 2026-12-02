@@ -11,3 +11,8 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 
 ॥14.10॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Satva remains overpowering Rajas and Tamas, O Bharata; Rajas also overpowering Satva and Tamas; likewise Tamas overpowering Satva and Rajas.
+</details>

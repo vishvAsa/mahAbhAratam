@@ -50,3 +50,13 @@ The illusion of difference is due to the limiting adjunct or principle
 viz.; the five organs of knowledge; the five organs of action; the five vital airs (Prana; Apana; Vyana; Samana and Udana); the mind; intellect;
 Chitta (the subconscious or the unconscious mind); and egoism. We will have to conclude that the words the five senses and the mind point to the collection of the remaining thirteen principles also.Amsa This does not mean here a particle or portion which has been cut out. It is like the Amsar of the ether in the pot the ether is not cut out but still remains the whole ether. (Cf.XIV.3)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, a part of Myself, having become this eternal embodied soul, draws to this world of beings the senses with the mind and the sixth, which rest in Nature (Prakriti).
+</details>
+
+<details><summary>Telang</summary>
+
+An eternal portion of me it is, which, becoming an individual soul in the mortal world, draws (to itself) the senses with the mind as the sixth.
+</details>

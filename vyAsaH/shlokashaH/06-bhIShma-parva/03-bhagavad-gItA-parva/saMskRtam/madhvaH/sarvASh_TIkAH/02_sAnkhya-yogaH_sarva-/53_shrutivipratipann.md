@@ -30,3 +30,8 @@ title = "53 श्रुतिविप्रतिपन्ना ते"
 प्राप्तफलः। योगशब्देन तत्फलमुपलक्ष्यत इति भावः।
 श्लोकद्वयेप्येतदवस्थाप्राप्तिर्योगानुष्ठानावधिरिति तात्पर्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When thy reason at conflict with Srutis shall stand unshaken (and) when in deep meditation it shall be unperturbed, then shalt thou attain unto Yoga.
+</details>

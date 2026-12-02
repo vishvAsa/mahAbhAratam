@@ -36,3 +36,8 @@ verses 4 and 5.In the previous discourse a description of the devotee who is dea
 (enjoyment) and Apavarga (liberation).The Gita is divided into three sections illustrative of the three words of the Mahavakya or Great Sentence of the Sama Veda -- TatTvamAsi (That thou art). In accordance with this view the first six chapters deal with the path of action or Karma Yoga and the nature of the thou (TvamPada). The next six chapters explain the path of devotion or Bhakti Yoga and the nature of That
 (TatPada). The last six chapters treat of the path of knowledge or Jnana Yoga and the nature of the middle term art (AsiPada) which establishes the identity of the individual and the Supreme Soul (Jiva Brahma Aikyam).Arjuna now wishes to know in detail the difference between Prakriti and Purusha (Matter and Spirit). He desires to have a discriminative knowledge of the difference between them.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This body, O son of Kunti, is called the Kshetra, and that which is conscious of it is called Kshetrajna (embodied self) by those who have knowledge thereof.
+</details>

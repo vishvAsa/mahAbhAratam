@@ -37,3 +37,8 @@ title = "01 प्रकृतिम् पुरुषम्"
 
 13.1 No commentary.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'This, the body, Kaunteya! is designated as Kshetra,footnote{Kshetra = matter, body, habitat, field, place or that which is enjoyed. = Capacity, the container.} and he who knows it, as the Kshetrajña ;footnote{Kshetrajñā is the soul, the knower, the conscious dweller or he who enjoys the field (Kshetra) = Informer, the contained.} so say the savants versed (in spiritual lore.)
+</details>

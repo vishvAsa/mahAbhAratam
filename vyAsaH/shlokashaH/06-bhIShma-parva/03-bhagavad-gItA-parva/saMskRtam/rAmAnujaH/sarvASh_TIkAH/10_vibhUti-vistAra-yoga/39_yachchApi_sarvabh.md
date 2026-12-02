@@ -18,3 +18,8 @@ title = "39 यच्चापि सर्वभूतानाम्"
 'Nothing that moves or does not move exists without Me', it is taught that the Lord exists as the Self, as said in the beginning: 'I am the Self, seated in the hearts of all beings' (10.20). The purport is that the entire host of beings in every state, is united with Me, their Self.
 By this He makes it clear that He, being the Self of all things, is the ground for His being denoted by everything in co-ordinate predication.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And what the seed of all things is, Arjuna! that itself I am.footnote{Cp. Bh: Gī: XIV-4 and Bhāg: XI-16.} Mutable or immutable, nothing exists that, without Me, can exist.'footnote{Cp. Bh: Gī: VII-6½.}
+</details>

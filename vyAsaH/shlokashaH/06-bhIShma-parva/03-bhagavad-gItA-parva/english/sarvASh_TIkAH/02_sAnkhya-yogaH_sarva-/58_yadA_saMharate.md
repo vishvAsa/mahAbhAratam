@@ -35,3 +35,13 @@ wisdom प्रतिष्ठिता is steadied.Commentary Withdrawal of th
 He is not disturbed by tumultuous sounds and noises of any description.
 Even on the battlefield he can rest in his centre; the Self; by withdrawing his senses. He who practises Pratyahara is dead to the world. He will not be affected by the outside vibrations. At any time by mere willing he can bring his senses under his perfect control. They are his obedient servants or instruments.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And when he completely withdraws his senses from the sense-objects, even as a tortoise its limbs, (then) his wisdom is steady.
+</details>
+
+<details><summary>Telang</summary>
+
+A man's mind is steady, when he withdraws his senses from (all) objects of sense, as the tortoise (withdraws) its limbs from all sides.
+</details>

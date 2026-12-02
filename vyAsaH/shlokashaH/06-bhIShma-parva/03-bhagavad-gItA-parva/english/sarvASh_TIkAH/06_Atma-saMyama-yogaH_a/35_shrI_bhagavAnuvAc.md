@@ -36,3 +36,13 @@ ideal; goal or object of meditation) is Abhyasa or practice. The same idea or th
 and makes it steady and onepointed.Vairagya is dispassion or indifference to senseobjects in this world or in the other; here or hereafter; seen or unseen; heard or unheard; achieved through constantly looking into the evil in them (DoshaDrishti). You will have to train the mind by constant reflection on the immortal; allblissful Self. You must make the mind realise the transitory nature of the wordly enjoyments.
 You must suggest to the mind to look for its enjoyment not in the perishable and changing external objects but in the immortal; changeless Self within. Gradually the mind will be withdrawn from the external objects.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Undoubtedly, O mighty-armed one (Arjuna), the mind is restless and hard to control; yet by practice and dispassion, O son of Kunti, it is controlled.
+</details>
+
+<details><summary>Telang</summary>
+
+Still, O son of Kuntî! it may be restrained by constant practice and by indifference (to worldly objects).
+</details>

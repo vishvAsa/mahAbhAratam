@@ -34,3 +34,13 @@ title = "69 न च"
 not; च and; मे of Me; तस्मात् than he; अन्यः another; प्रियतरः dearer;
 भुवि on the earth.Commentary He who hands down this Gita to My devotees does immense service to Me. He is very dear to Me. There is none in the present generation who des dearer service to Me; nor shall there be in future also in this world.Bhuvi On earth in this world.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There is none among men who does dearer service to Me than he, nor will there be any; and there is none on earth dearer to Me than he.
+</details>
+
+<details><summary>Telang</summary>
+
+No one amongst men is superior to him in doing what is dear to me. And there will never be another on earth dearer to me than he.
+</details>

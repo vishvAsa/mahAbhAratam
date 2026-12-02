@@ -35,3 +35,17 @@ prosperity; विजयः victory; भूतिः happiness; ध्रुव�
 मतिः conviction; मम my.Commentary This verse is called the Ekasloki Gita; i.e.; Bhagavad Gita in one verse. Repetition of even this one verse bestows the benefits of reading the whole of the scripture.Wherever On that side on which.Yogesvarah The Lord of Yoga.
 Krishna is called the Lord of Yogas as the seed of all Yogas comes forth from Him.Dhanurdharah The wielder of the bow called the Gandiva. There On the side of the Pandavas.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the eighteenth discourse entitledThe Yoga of Liberation by Renunciation.OM SHANTIH SHANTIH SHANTIH ,,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Where there is Sri Krishna, the Lord of Yoga, and where there is Pārtha, the wielder of the bow, there are sure fortune, victory, prosperity and statesmanship. Such is my conviction.
+</details>
+
+<details><summary>Telang</summary>
+
+Wherever (is) Krishna, the lord of the possessors of mystic power, wherever (is the (great) archer, the son of Prithâ, there in my opinion (are) fortune, victory, prosperity, and eternal justice. [^telang_18_p4_n1] [^telang_18_p4_n2]
+
+[^telang_18_p4_n1]: The work is so called, as it refers to devotion.
+
+[^telang_18_p4_n2]: Prosperity is the greater development of fortune.
+</details>

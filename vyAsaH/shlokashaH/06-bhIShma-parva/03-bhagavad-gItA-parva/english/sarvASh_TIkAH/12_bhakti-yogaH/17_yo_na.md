@@ -35,3 +35,13 @@ renouncing good and evil, and who is full of devotion, is dear to Me.
 प्रियः dear.Commentary What is described in verse 13 is dealt with at length in this.He does not rejoice when he attains the desirable objects. He does not hate when he gets the undesirable objects. He does not grieve when he parts with his beloved objects. He does not desire the unattained.Subhasubhaparityagi Here is a further description of Sarvarambhaparityagi of verse 16. He who has renounced good and evil actions which produce pleasure and pain is a devotee of the Lord.Such a devotee or knower of Brahman; who is My own Self; is dear to Me.
 (Cf.VII.17IX.29)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who neither rejoices nor dislikes nor grieves nor desires, who renounces good and evil, and who is devoted, is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is full of devotion to me, who feels no joy and no aversion, who does not grieve and does not desire, who abandons (both what is) agreeable and (what is) disagreeable, he is dear to me.
+</details>

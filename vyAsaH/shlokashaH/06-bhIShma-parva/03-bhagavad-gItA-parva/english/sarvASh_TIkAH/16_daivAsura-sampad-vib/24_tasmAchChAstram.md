@@ -37,3 +37,55 @@ the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the six
   
 The Divine and the Demoniacal. ,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+So let the Scriptures be your authority in ascertaining what ought to be done and what ought not to be done. Having known what has been prescribed by the Scriptures, you should act in this matter.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore in discriminating between w hat should be done and what should not be done, your authority (must. be) scripture. And knowing what is declared by the ordinances of scripture, you should perform action in this world. [^telang_16_p1_n1] [^telang_16_p1_n2] [^telang_16_p1_n3] [^telang_16_p1_n4] [^telang_16_p1_n5] [^telang_16_p1_n6] [^telang_16_p1_n7] [^telang_16_p1_n8] [^telang_16_p1_n9] [^telang_16_p1_n10] [^telang_16_p1_n11] [^telang_16_p1_n12] [^telang_16_p1_n13] [^telang_16_p1_n14] [^telang_16_p1_n15] [^telang_16_p1_n16] [^telang_16_p1_n17] [^telang_16_p1_n18] [^telang_16_p1_n19] [^telang_16_p1_n20] [^telang_16_p1_n21]
+
+[^telang_16_p1_n1]: Cf. Sutta Nipâta, p. 49.
+
+[^telang_16_p1_n2]: Cf. Sutta Nipâta, p. 49.
+
+[^telang_16_p1_n3]: Cf. Sutta Nipâta, p. 49.
+
+[^telang_16_p1_n4]: See next chapter.
+
+[^telang_16_p1_n5]: Sutta Nipâta, pp. 15, 101.
+
+[^telang_16_p1_n6]: Ostentatiousness = making a show of piety; pride = scil. of wealth and learning; vanity = esteeming oneself too highly; harshness =mercilessness.
+
+[^telang_16_p1_n7]: Cf. Khândogya-upanishad, p. 585, and Müller's Hibbert Lectures, p. 322.
+
+[^telang_16_p1_n8]: Scil, to birth and death in this world.
+
+[^telang_16_p1_n9]: What should be done for the attainment of real good, and what should not be done as productive of mischief. See too p. 125.
+
+[^telang_16_p1_n10]: I. e. contains nothing that is entitled to belief, as the Vedas, &c.
+
+[^telang_16_p1_n11]: No principle based on virtue and vice in the government of the world.
+
+[^telang_16_p1_n12]: They do not believe in any unseen cause, out say the lust of mankind is the cause of the universe.
+
+[^telang_16_p1_n13]: I. e. who have none of the means of reaching the next world.
+
+[^telang_16_p1_n14]: Such as that by propitiating a certain divinity by a certain rite they may obtain treasure and so forth.
+
+[^telang_16_p1_n15]: Till their last moments, thinking of making new acquisitions and preserving old ones.
+
+[^telang_16_p1_n16]: Blessed with children, &c. Srîdhara takes it to mean, I one who has done all he need do,' and Râmânuga 'sufficient in himself.'
+
+[^telang_16_p1_n17]: I. e. get higher renown for sacrifices than others.
+
+[^telang_16_p1_n18]: That is, because of indulgence in vanity, &c. Vanity = believing oneself to have virtues which one has not; arrogance = proud disdain of others.
+
+[^telang_16_p1_n19]: There is trouble to oneself in sacrifices and to the animals killed for them.
+
+[^telang_16_p1_n20]: I. e. of God.
+
+[^telang_16_p1_n21]: The commentators render the original here by 'the paths of life and death,' or 'path to hell.'
+</details>

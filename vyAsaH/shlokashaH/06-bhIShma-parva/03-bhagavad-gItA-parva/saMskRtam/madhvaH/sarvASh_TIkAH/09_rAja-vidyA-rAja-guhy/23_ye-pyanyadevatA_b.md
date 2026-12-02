@@ -15,3 +15,8 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 भाव्यम्। तदभावश्चेत्तर्हिअहं क्रतुः \[9।16\] इत्युक्तं सर्वत्र भगवतो
 भोक्तृत्वमप्यसत्यमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Also those who are the votaries of the other gods and worship them with faith—even they, O Kaunteya, worship Me alone, though not as the Sastra requires.
+</details>

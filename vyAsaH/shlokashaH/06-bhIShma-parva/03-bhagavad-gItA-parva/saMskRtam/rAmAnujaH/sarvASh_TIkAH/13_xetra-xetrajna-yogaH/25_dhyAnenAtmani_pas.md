@@ -19,3 +19,8 @@ title = "25 ध्यानेनात्मनि पश्यन्ति"
 with mind rendered fit for Yoga, by Sankhya Yoga, namely, Jnana Yoga,
 (3) Still others, (a) unalified to practise Jnana Yoga, and (b alified but preferring an easier method, and (c) also distinguished persons like Janaka - all these perceive the self after being alified for Yoga by Karma Yoga which contains within itself knowledge (Jnana).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But others who, knowing not thus, (merely) contemplate after hearing from others, do verily (also) overcross death; also those of (simple-) faith in hearing (what is told them.')
+</details>

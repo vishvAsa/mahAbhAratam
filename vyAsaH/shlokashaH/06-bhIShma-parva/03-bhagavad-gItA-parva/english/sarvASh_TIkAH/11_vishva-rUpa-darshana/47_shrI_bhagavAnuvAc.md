@@ -37,3 +37,14 @@ this; रूपम् form; परम् supreme; दर्शितम् has b
 अनन्तम् endless; आद्यम् primeval; यत् which; मे of Me; त्वत् from thee;
 अन्येन by another; न not; दृष्टपूर्वम् seen before.Commentary Lord Krishna eulogises the Cosmic Form because Arjuna should be regarded to have achieved all his ends by seeing this Cosmic Form.It is also an inducement to all spiritual aspirants to strive to attain this sublime vision. What they should do is explained by the Lord in verse 53 to 55.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : Being pleased, I have shown you, O Arjuna, through My Yoga power, this supreme form of Mine, resplendent, universal, infinite and primeval, which has not been seen before by any one else than you.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+O Arguna! being pleased (with you), I have by my own mystic power shown you this supreme form, full of glory, universal, infinite, primeval, and which has not been seen before by any one else but you, O you hero among the Kauravas!
+</details>

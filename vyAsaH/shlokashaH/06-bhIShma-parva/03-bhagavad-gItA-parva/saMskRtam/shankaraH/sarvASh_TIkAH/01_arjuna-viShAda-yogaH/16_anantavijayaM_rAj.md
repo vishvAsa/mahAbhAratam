@@ -72,3 +72,13 @@ starts from 2.10.
 
 **अनन्तेति**। **राजा जन-रञ्जकः कुन्ती-पुत्रः** श्लाघ्य-मातृ-वंशो युधिष्ठिरो ऽनन्त-विजयं दध्मौ। नकुलः सहदेवश् च द्वौ क्रमेण सुघोषं मणि-पुष्पकं च दध्मतुः ॥१६॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Prince Yudhishthira, the son of Kuntî, blew the Anantavijaya, while Nakula and Sahadeva blew the Sughosha and the Manipushpaka.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनन्तविजयमिति । राजा युधि स्थिरत्वाद्युधिष्ठिरो धर्मपुत्रः अनन्तविजयं अनन्तो नाशरहितो विजयो यस्मात्तमनन्तविजयं नाम शङ्खं दध्मौ । सुघोषमणिपुष्पकनामानौ शङ्खौ नकुलः सहदेवश्च दध्मतुरिति शेषः ।
+</details>

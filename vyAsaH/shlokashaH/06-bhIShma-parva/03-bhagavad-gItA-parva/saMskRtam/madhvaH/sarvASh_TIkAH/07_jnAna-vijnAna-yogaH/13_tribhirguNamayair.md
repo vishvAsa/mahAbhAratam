@@ -49,3 +49,8 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 प्रमिते तदर्थोऽयं श्रमः सफलः स्यात्। तदेव कुतः इत्यत आह
 **गुणेभ्यश्चे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+All this world deluded by these things consisting of qualities, three (in number) does not well perceive Me to be different from these (and to be) undecaying.
+</details>

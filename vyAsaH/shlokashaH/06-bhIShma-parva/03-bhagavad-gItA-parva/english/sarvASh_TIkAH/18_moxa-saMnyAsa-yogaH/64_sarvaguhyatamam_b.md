@@ -36,3 +36,13 @@ My; परमम् supreme; वचः word; इष्टः beloved; असि 
 हितम् what is good.Commentary Now listen once more with rapt attention to My words. Thou art very dear to Me. Thou art a sincere aspirant.
 Therefore I am telling thee this most mysterious truth. Hear from Me this mystery of all mysteries. I shall tell it to you again to make a deep impression on your mind; although it has been declared more than once. I do not hope to get any reward from thee. Thou art My most beloved friend and disciple. Therefore I will speak what is good for thee; the means of attaining Selfrealisation. This is the supreme good or the highest of all kinds of good for thee.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Hear again My supreme word, the most secret of all. Because you are dearly beloved of Me, therefore I shall tell you what is good for you.
+</details>
+
+<details><summary>Telang</summary>
+
+Once more, listen to my excellent words-most mysterious of all. Strongly I like you, therefore I will declare what is for your welfare.
+</details>

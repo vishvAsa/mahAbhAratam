@@ -16,3 +16,8 @@ title = "21 निराशीर्यतचित्तात्मा"
 
 4.21 'Free from desire' means having no attachment to the fruits of actions. 'His intellect and mind controlled' means one whose intellect and mind are under control. 'Giving up all possessions' means one who, on account of his having the self as his primary objective, is devoid of the sense of ownership in relation to Prakrti and its derivatives. One who is thus engaged in bodily work alone as long as he lives, does not incur any sin, i.e., does not get engrossed in Samsara. He gets the vision of the self by Karma Yoga of this kind itself, and need not resort to any exlusive practice of Jnana Yoga in between liberation and the practice of Karma Yoga of the alone description.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Bereft of expectancy, restraining the anxiety (chitta)footnote{Buddhi, ahaṅkāra and chitta are the vṛittis or functions of the mind. Buddhi is adhyavasāya (or determination), ahaṅkāra is abhimāna (attachment or longing), and chitta is chintā (anxiety or anxious thought). If mind is thought, then buddhi, ahaṅkāra, and chitta, are respectively, the determinative, the longing, and the anxious, thoughts, which are certain classes into which thought in general is divided. Buddhi and ahaṅkāra of mind are not to be confused with the buddhi-tatva and ahaṅkāra-tatva of primordial matter. Read also p: 10, of Vivekānanda's Vedānta (1897.)} of mind, and forsaking all possessions (parigraha), whoso does work as if it were a mere bodily function, incurs no evil.'
+</details>

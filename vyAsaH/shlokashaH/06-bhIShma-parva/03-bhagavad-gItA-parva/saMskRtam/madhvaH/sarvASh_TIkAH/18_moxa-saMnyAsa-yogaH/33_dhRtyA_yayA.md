@@ -11,3 +11,8 @@ title = "33 धृत्या यया"
 
 ॥18.33॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined to Yoga, he sustains the operations of the mind, of Prâna (Breath) and of the organs.
+</details>

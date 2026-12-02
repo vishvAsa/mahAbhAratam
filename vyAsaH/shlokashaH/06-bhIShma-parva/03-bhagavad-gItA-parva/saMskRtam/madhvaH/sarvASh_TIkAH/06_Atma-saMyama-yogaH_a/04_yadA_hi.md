@@ -17,3 +17,14 @@ title = "04 यदा हि"
 प्रमाणमाह **उक्तंचे**ति। परमात्मानं दृष्ट्वा त्वाप्यत इति शेषः। मुख्य एव
 चाननुषङ्गोऽत्र विवक्षित इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just when he feels no attachment either for the objects of sense or for actions, and completely renounces all wish and thought, then he is called one that has ascended Yoga.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+कथं नानुषज्जते . सर्वसङ्‌कल्पसंन्यासी . " मयि सर्वाणि कर्माणि " इत्युक्तत्वात् .  
+" मदधीनमिदं ज्ञात्वा मत्संन्यासीति चोच्यते . " इति च .. ४ ..
+</details>

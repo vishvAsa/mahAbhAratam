@@ -36,3 +36,13 @@ but; आत्मा Self; एव very; मे My; मतम् opinion; आस�
 अनुत्तमाम्,the supreme; गतिम् goal.Commentary Are not the other three kinds of devotees dear to the Lord They are. They are all noble souls.
 But the wise man is exceedingly dear because he has a steady mind he has fixed his mind on Brahman. He does not want any worldly object; but only the Supreme Being. He seeks Brahman alone as the supreme goal. He practises Ahamgraha Upasana (meditation on the Self as the all). He tries to realise that he is identical with the Supreme Self. Therefore I regard a wise man as My very Self. (Cf.II.49)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All of these are indeed noble, but the man of realization I regard as My very Self; for with his mind fixed (on Me), he has taken refuge in Me alone as the highest goal.
+</details>
+
+<details><summary>Telang</summary>
+
+All these are noble. But the man possessed of knowledge is deemed by me to be my own self. For he with (his) self devoted to abstraction, has taken to me as the goal than which there is nothing higher.
+</details>

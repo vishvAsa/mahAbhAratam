@@ -47,3 +47,8 @@ title = "47 कर्मण्येवाधिकारस्ते मा"
 
 Likewise, it is necessary to contemplate yourself as not being the cause of even appeasing hunger and such other bodily necessities. Later on it will be said that both of these, agency of action and desire for fruits, should be considered as belonging to Gunas, or in the alternative to Me who am the Lord of all. Thinking thus, do work. With regard to inaction, i.e., abstaining from performance of duties, as when you said, 'I will not fight,' let there be no attachment to such inaction in you. The meaning is let your interest be only in the discharge of such obligatory duties like this war in the manner described above.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘But to work, hast thou the right, not to the fruits thereof. Become not the cause of works’ fruit, nor have interest in desisting from work.’
+</details>

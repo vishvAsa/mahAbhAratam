@@ -116,3 +116,8 @@ return;' This is being answered:
 
 तस्मादशरीर एवेश्वरः, न तु विशिष्टः। जीवश्चाविद्यया सशरीरोऽपि विद्यया शरीरबन्धान्निर्मुक्त ईश्वरभावमशरीरत्वं मोक्षमापद्यते, न पुनरावर्तत इति स्थितम्॥१५॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having attained to Me, they do not again attain birth, which is the seat of pain and is not eternal, they having reached highest perfection.
+</details>

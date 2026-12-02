@@ -39,3 +39,13 @@ state;,आसुरीम् demoniacal.Commentary Dambha Hypocrisy. To pretend 
 Pride of learning; wealth; high connection; etc. An arrogant man cannot endure to see his fellowmen happy. He is more and more enraged at the fortune of his fellowmen in the matter of learning; happiness and prosperity.Parushyam (in speech) To speak of the blind as having lotuslike eyes; of the ugly as beautiful; of a man of low birth as one of high birth and so on; usually with an ulterior; selfish or evil motive.Ajnanam Ignorance; misconception of ones duties. An ignorant man is blind as to what should be done and what should not be done. There is absence of discrimination. Just as a child will put anything it gets in its hands into its mouth; whether it is clean or dirty; so also is the condition of the ignorant man who is not able to discriminate between the Real and the unreal; the good and the evil; virtue and vice. He is on the path of destruction. He does not know the road that leads to Moskha or liberation. He is drowned in the ocean of this worldly existence.These are the six demonical alities. These evil alities constitute the satanic or demonical wealth. They are obstacles on the path of liberation.By addressing Arjuna as Partha; Lord Krishna implies that Arjuna has no demonical alities in him as he is born in a noble family and is the son of Pritha.People of Asuric nature have no faith.
 They dispute every doctrine. They deny the existence of God. They deny the cycle of the worldprocess; the Vedas and the laws of ethics. Sensual indulgence is their goal. They rob people and take away their neighbours wives. They kill people ruthlessly. They do not believe in reincarnation and in the other world. They have no idea of right conduct; purity and selfrestraint.Asuras are those persons who have waged war and who still wage war with the gods in heaven. Those who are endowed with Asuric tendencies or evil alities are Asuras or demons. They exist in abundance in this iron age. Kamsa was an Asura. Hiranyakasipu was an Asura.Even a man of university alitifactions and titles is a veritable Asura if he is endowed with evil tendencies or Asubha Vasanas.Esoterically; the war between the Asuras and the gods is the internal fight that is ever going on between the pure and the impure tendencies in man; between Sattva and RajasTamas.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Ostentation, arrogance, self-conceit, anger, rudeness, and ignorance belong, O Pārtha, to one who is born for demoniac wealth.
+</details>
+
+<details><summary>Telang</summary>
+
+Ostentatiousness, pride, vanity, anger, and also harshness and ignorance (are) his, O son of Prithâ! who is born to demoniac endowments.
+</details>

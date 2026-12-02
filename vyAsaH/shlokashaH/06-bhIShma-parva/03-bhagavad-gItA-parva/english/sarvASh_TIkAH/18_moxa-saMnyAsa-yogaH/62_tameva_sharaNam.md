@@ -36,3 +36,13 @@ the eternal abode.
 शाश्वतम् eternal.Commentary Do total and perfect surrender to the Lord.
 Do not keep any secret desires for silent gratification. Desire and egoism are the two chief obstacles that stand in the way of selfsurrender. Kill them ruthlessly.Run to the Lord for shelter with all thy being for freeing thyself from the troubles; afflictions and sorrows of Samsara. Take the Lord as the sole refuge. Then by His grace; thou shalt obtain supreme peace and attain to the supreme; eternal Abode.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Take refuge in Him alone with all your heart, O descendent of Bharata (Arjuna); by His grace you shall attain supreme peace and the eternal abode.
+</details>
+
+<details><summary>Telang</summary>
+
+With him, O descendant of Bharata! seek shelter in every way; by his favour you will obtain the highest tranquillity, the eternal seat.
+</details>

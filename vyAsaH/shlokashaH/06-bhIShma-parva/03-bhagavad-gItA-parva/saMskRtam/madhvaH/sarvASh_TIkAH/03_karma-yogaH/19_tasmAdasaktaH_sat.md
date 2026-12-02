@@ -16,3 +16,8 @@ title = "19 तस्मादसक्तः सततम्"
 परिचोदनायामसम्प्रज्ञातसमाधिस्थविलोपप्रतिबन्दीं मोचयितुं तस्य
 वैलक्षण्यमुक्त्वा तत्फलमिदमुच्यत इति नासङ्गतिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+be done; for the person who free of attachments fulfils his duty reaches the Supreme.
+</details>

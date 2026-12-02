@@ -18,3 +18,8 @@ title = "31 पवनः पवतामस्मि"
 **आनन्देति**। आद्येऽर्थे विग्रहं दर्शयति -- **रश्चे**ति।
 रश्चासावमश्चेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And I am Pavana (the purifier) of purifiers; I am Râma among those that bear weapons; and of fishes I am Makara; of streams I am Jânhavi (Ganga);
+</details>

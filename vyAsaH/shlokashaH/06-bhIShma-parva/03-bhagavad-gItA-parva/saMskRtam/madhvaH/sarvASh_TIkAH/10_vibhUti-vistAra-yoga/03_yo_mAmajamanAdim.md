@@ -16,3 +16,8 @@ title = "03 यो मामजमनादिम्"
 मेवम् तज्ज्ञापकविभक्त्याद्यभावात्। गत्यन्तराभावे हि गमनिकैषा। चेष्ट
 कत्वं प्रागनुक्तं कथमनूद्यते इति चेत्; न प्रभावे सर्वस्यान्तर्भावात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who knoweth Me to be the Unborn, the Mover, and the Cause, and the great Lord of the world,—he is the one among mortals that is not deluded, and the one liberated from all sins.
+</details>

@@ -33,3 +33,13 @@ title = "68 तस्माद्यस्य महाबाहो"
 restrained; सर्वशः completely; इन्द्रियाणि the senses; इन्द्रियार्थेभ्यः
 from the senseobjects; तस्य his; प्रज्ञा knowledge; प्रतिष्ठिता is steady.Commentary When the senses are completely controlled; the mind cannot wander wildly in the sensual grooves. It becomes steady like the lamp in a windless place. The Yogi is now established in the Self and his knowledge is steady. (Cf.III.7).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, O mighty-armed one, he whose senses are well controlled from their objects has steady wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, O you of mighty arms! his mind is steady whose senses are restrained on all sides from objects of sense.
+</details>

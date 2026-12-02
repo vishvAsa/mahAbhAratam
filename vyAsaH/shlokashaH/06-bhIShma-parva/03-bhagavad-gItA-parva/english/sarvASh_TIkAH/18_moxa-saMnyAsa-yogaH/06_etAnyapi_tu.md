@@ -38,3 +38,13 @@ Then He said with all the force of His authority that acts of sacrifice;
 charity and austerity should not be given up as they are purifiers of the wise. Even these actions should be performed; etc.; is only the conclusion of what the Lord has stated in verse 4.The word Api (even)
 implies that the acts of sacrifice; charity and austerity should be done by an aspirant although they bind one who has attachment to the actions and a desire for their reward.Just as the seeds of trees can be rendered barren by being scorched; so the aspirant burns the fruitbearing tendency of Karma through the abandonment of the desire for the reward.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But even these activities should be performed giving up attachment and fruit—this is My decided and best view.
+</details>
+
+<details><summary>Telang</summary>
+
+But even these actions, O son of Prithâ! should be performed, abandoning attachment and fruit; such is my excellent and decided opinion.
+</details>

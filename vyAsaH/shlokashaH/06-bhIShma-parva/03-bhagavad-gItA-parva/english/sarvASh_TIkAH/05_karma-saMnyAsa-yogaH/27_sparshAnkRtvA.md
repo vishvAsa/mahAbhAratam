@@ -38,3 +38,8 @@ whose chief aim is emancipation; and from whom desire, fear and wrath have depar
 Rhythmical breathing is described here. You will have to make the breath rhythmical. The mind becomes steady when the breath becomes rhythmical.
 When the breath becomes rhythmical there is perfect harmony in the mind and the whole system. (Cf.VI.10;14VIII.10)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Shutting out external sense-objects, fixing the gaze between the eyebrows, controlling the outgoing and incoming breaths that move through the nostrils, with the senses, mind and intellect restrained, and free from desire, fear and anger, the sage who has Liberation as his highest goal is indeed ever free.
+</details>

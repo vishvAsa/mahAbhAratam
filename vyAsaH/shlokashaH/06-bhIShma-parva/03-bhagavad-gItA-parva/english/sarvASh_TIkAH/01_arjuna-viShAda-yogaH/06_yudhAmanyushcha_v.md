@@ -35,3 +35,8 @@ Uttamaujas; च and; वीर्यवान् the brave; सौभद्र�
 द्रौपदेयाः the sons of Draupadi; च and; सर्वे all; एव even; महारथाः
 great carwarriors.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Yudhāmanyu the powerful, Uttamaujas the valient, the son of Subhadrā, and the sons of Draupadi—all mighty warriors (Mahārathāh).
+</details>

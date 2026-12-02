@@ -35,3 +35,13 @@ Some sacrifice the inward breath in the outward breath. Similarly others sacrifi
 रुद्ध्वा restraining; प्राणायामपरायणाः solely absorbed in the restraint of breath.Commentary Some Yogis practise Puraka (inhalation); some Yogis practise Rechaka (exhalation);,and some Yogis practise Kumbhaka
 (retention of breath).The five subPranas and the other Pranas are merged in the chief Prana (MukhyaPrana) by the practice of Pranayama. When the Prana is controlled; the mind also stops its wanderings and becomes steady the senses are also thinned out and merged in the Prana. It is through the vibration of Prana that the activities of the mind and the senses are kept up. If the Prana is controlled; the mind; the intellect and the senses cease to function.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+(Still) others, devoted to the control of the vital force (Prānāyāma), offer as a sacrifice the outgoing breath (Prāna) in the incoming (Apāna), as also the incoming breath in the outgoing, after restraining the activity of the incoming and the outgoing breath. Others again, who regulate their food, offer as a sacrifice the functions of the senses in the senses.
+</details>
+
+<details><summary>Telang</summary>
+
+Some offer up the upward life-breath into the downward life-breath, and the downward life-breath into the upper life-breath, and stopping up the motions of the upward and downward life-breaths, devote themselves to the restraint of the life-breaths.
+</details>

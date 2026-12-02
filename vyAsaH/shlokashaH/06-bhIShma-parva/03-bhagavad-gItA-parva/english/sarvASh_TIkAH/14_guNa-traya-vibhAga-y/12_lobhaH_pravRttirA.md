@@ -36,3 +36,13 @@ these; जायन्ते arise; विवृद्धे having become predo
 is the most active man in the whole world whereas the man who runs here and there and who is always very busy does nothing at all. This may be paradoxical to you. Very few can comprehend the truth of this statement.
 Sattva is intense activity. A wheel that revolves very rapidly appears to be at rest. So is Sattva. So is a Sattvic man.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Greed, activity, undertaking of works, restlessness, desire—these prevail, O best of the Bharatas, when Rajas predominates.
+</details>
+
+<details><summary>Telang</summary>
+
+Avarice, activity, performance of actions, want of tranquillity, desire, these are produced, O chief of the descendants of Bharata! when passion is developed.
+</details>

@@ -34,3 +34,13 @@ practising the Yoga in the Self.
 इङ्गते flicker; सा that; उपमा simile; स्मृता is thought; योगिनः of the Yogi; यतचित्तस्य of one with controlled mind; युञ्जतः of the practising;
 योगम् the Yoga; आत्मनः of the Self.Commentary This is a beautiful simile. Yogins ote this simile very often when they talk of concentration or steadiness or onepointedness of the mind. A steady mind will serve as a powerful searchlight to find out the hidden spiritual treasures of the Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even as a lamp placed in a place free from any breeze does not flicker—this is the simile for a Yogi of controlled mind, practising concentration on the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+As a light standing in a windless (place) flickers not, that is declared to be the parallel for a devotee, whose mind is restrained, and who devotes his self to abstraction.
+</details>

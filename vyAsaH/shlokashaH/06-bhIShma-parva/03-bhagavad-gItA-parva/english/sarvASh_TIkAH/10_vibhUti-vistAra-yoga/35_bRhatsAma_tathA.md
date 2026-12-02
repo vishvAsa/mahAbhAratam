@@ -35,3 +35,13 @@ Gayatri. Of the months I am Marga-sirsa, and of the seasons, spring.
 Gayatri; छन्दसाम् among metres; अहम् I; मासानाम् among months;
 मार्गशीर्षः Margasirsha; अहम् I; ऋतूनाम् among seasons; कुसुमाकरः the flowery season (spring).Commentary Brihatsaman is the chief of the hymns of the SamaVeda. Brihat means big.Margasirsha From the middle of December to the middle of January. This has a temperate climate. In olden days it was usual to start with this month in counting the months of the year. The first place was given to this month.Kusumakara The beautiful flowery season; the spring.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Vedic lyrics also I am the Brihat Sāma, of metres I am the Gāyatri, of months I am the Agrahāyana, of seasons I am the spring.
+</details>
+
+<details><summary>Telang</summary>
+
+Likewise among Sâman hymns, I am the Brihat-sâman, and I the Gâyatrî among metres. I am Mârgasîrsha among the months, the spring among the seasons; of cheats, I am the game of dice; I am the glory of the glorious, I am victory, I am industry, I am the goodness of the good.
+</details>

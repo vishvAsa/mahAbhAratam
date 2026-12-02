@@ -35,3 +35,13 @@ statesmanship; अस्मि (I) am; जिगीषताम् among thoese 
 मौनम् silence; च and; एव also; अस्मि (I) am; गुह्यानाम् among secrets;
 ज्ञानम् the knowledge; ज्ञानवताम् among the knowers; अहम् I.Commentary Niti Diplomacy; polity.Maunam The silence produced by constant meditation on Brahman or the Self.Jnanam Knowledge of the Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of punishers I am the rod, of those desirous of victory I am policy, of secrets also I am silence, I am the knowledge of the wise.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the rod of those that restrain, and the policy of those that desire victory. I am silence respecting secrets. I am the knowledge of those that have knowledge And, O Arguna!
+</details>

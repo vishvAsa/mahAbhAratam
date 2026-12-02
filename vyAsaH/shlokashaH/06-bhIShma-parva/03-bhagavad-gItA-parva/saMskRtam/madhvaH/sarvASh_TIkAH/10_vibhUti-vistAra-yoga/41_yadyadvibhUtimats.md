@@ -45,3 +45,13 @@ title = "41 यद्यद्विभूतिमत्सत्त्वं"
 भावेनाह -- **न ही**ति। क्रियेति प्रकृतापेक्षयोक्तम्। ननु सन्निधेरपि
 योग्यता बलवतीति चेत्; सत्यम् सन्निधिमनतिक्रम्य योग्यान्वयस्तूक्तः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatever existence or being is excellent of its kind, splendid, of deep-rooted life, understand that to have come into existence with a spark of Mine.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+मम तेजोंऽशेन संयुक्तं भवति .. ४१ ..
+</details>

@@ -34,3 +34,10 @@ title = "28 कृपया परयाऽऽविष्टो"
 (the dark one; He who attracts); युयुत्सुम् eager to fight; समुपस्थितम्
 arrayed.No Commentary.
 </details>
+
+<details><summary>Telang</summary>
+
+[^telang_1_p6_n3]
+
+[^telang_1_p6_n3]: The words in this list include all standing in similar relationships to those directly signified.
+</details>

@@ -36,3 +36,13 @@ he into whom all objects of desire enter-he attains peace; not he who longs for 
 शान्तिम् peace; आप्नोति attains; न not; कामकामी desirer of desires.Commentary Just as the ocean filled with waters from all sides remains unmoved; so also the sage who is resting in his own Svarupa or the Self is not a bit affected though desires of all sorts enter from all sides. The sage attains peace or liberation but not he who longs for objects of sensual enjoyment and entertains various desires.
 (Cf.XVIII.53;54).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He attains peace into whom all sense-objects enter, even as rivers enter an ocean which is unaffected though being ever filled, and not one who is desirous of enjoyments.
+</details>
+
+<details><summary>Telang</summary>
+
+He into whom all objects of desire enter, as waters enter the ocean, which, (though) replenished, (still) keeps its position unmoved,-he only obtains tranquillity; not he who desires (those) objects of desire.
+</details>

@@ -36,3 +36,13 @@ go to the eternal Brahman. This world is not for the man who does not perform sa
 लोकः world; अस्ति is; अयज्ञस्य of the nonsacrificer; कुतः how; अन्यः
 other; कुरुसत्तम O best of the Kurus.Commentary They go to the eternal Brahman in course of time after attaining the knowledge of the Self through purification of the mind by performing the above sacrifices. He who does not perform any of these is not fit even for this miserable world. How then can he hope to get a better world than this (Cf.III.13)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Eating of the ambrosial food after the sacrifice, they attain the eternal Brahman. (Even) this world is not for the non-sacrificing, much less the other, O best of the Kurus (Arjuna).
+</details>
+
+<details><summary>Telang</summary>
+
+Those who eat the nectar-like leavings of the sacrifice repair to the eternal Brahman. This world is not for those who perform no sacrifice, whence (then) the other, O best of the Kauravas!
+</details>

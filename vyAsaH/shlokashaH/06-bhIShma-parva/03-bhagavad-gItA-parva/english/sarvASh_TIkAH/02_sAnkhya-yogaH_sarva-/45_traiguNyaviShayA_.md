@@ -40,3 +40,13 @@ you must be free from the three Strands, free from the pairs \[of opposites\]; b
 (darkness or inertia). The pairs of opposites are heat and cold;
 pleasure and pain; gain and loss; victory and defeat; honour and dishonour; praise and censure. He who is anxious about new acuqisitions or about the preservation of his old possessions cannot have peace of mind. He is ever restless. He cannot concentrate or meditate on the Self. He cannot practise virtue. Therefore; Lord Krishna advises Arjuna that he should be free from the thought of acisition and preservation of things. (Cf.IX.20;21).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Vedas deal with subjects coming under the three Gunas; O Arjuna, be above the three Gunas, free from the dualities, always established in goodness (Sattva), regardless of acquisition or preservation, and self-possessed.
+</details>
+
+<details><summary>Telang</summary>
+
+The Vedas (merely) relate to the effects of the three qualities; do you, O Arguna! rise above those effects of the three qualities, and be free from the pairs of opposites, always preserve courage, be free from anxiety for new acquisitions or protection of old acquisitions, and be self-controlled.
+</details>

@@ -41,3 +41,13 @@ This process or cycle continues eternally. Even so man takes a body;
 does actions; develops tendencies; dies and puts,on a new body in accordance with the nature or tendencies. This continues till he gets knowledge of the Self by transcending the three Gunas; when ignorance;
 the root cause of birth and death; is destroyed.Faith is born of the individual nature; i.e.; the Samskaras or the latent impressions of virtuous and vicious actions which were performed in the past births and which manifested themselves at the time of death. In the subconscious mind or the Chitta there is a reservoir of past impressions which are revived through the operation of memory.Sattvic Faith in the worship of gods; which is an effect of Sattva.Rajasic Faith in the worship of the Yakshas and Rakshasas; which is an effect of Rajas.Tamasic Faith in the worship of the disembodied spirits and ghosts; which is an effect of Tamas.Faith is the main support of life. It is not mere intellectual belief or blind acceptance of pet dogmas or doctrines. You must understand clearly its characteristics; just as you recognise a tree from the fruits; the mind of a man from his speech; and the actions of previous birth from worldly pleasures and pains.Svabhavaja Inherent in their nature born of past Samskaras.Tam Of it; referring to the threefold faith.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Threefold is that natural faith of embodied beings—Sātvika, Rājasika or Tāmasika. Hear about it.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: Faith is of three kinds in embodied (beings), it is produced from dispositions. It is of the quality of goodness, of the quality of passion, and of the quality of darkness. Hear about it.
+</details>

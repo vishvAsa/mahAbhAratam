@@ -34,3 +34,13 @@ multicoloured, with yawning mouths and large resplendent eyes, my inner being tr
 प्रव्यथितान्तरात्मा terrified at heart; धृतिम् courage; न not; विन्दामि
 (I) find; शमम् peace; च and; विष्णो O Vishnu.Commentary Dhriti also means patience and strength. Sama also means control.The vision of the Cosmic Form has frightened Arjuna considerably.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Vishnu, seeing You touching the sky, blazing, of many hues, with gaping mouths and large fiery eyes, I am frightened at heart, and I feel neither fortitude nor peace.
+</details>
+
+<details><summary>Telang</summary>
+
+Seeing you, O Vishnu! touching the skies, radiant, possessed of many hues, with a gaping mouth, and with large blazing eyes, I am much alarmed in my inmost self, and feel no courage, no tranquillity.
+</details>

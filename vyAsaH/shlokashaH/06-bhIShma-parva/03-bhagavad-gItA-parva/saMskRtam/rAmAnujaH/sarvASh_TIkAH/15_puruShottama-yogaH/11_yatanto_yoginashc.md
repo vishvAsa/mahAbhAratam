@@ -21,3 +21,8 @@ title = "11 यतन्तो योगिनश्चैनम्"
 Its light of knowledge illuminates even the luminaries such as the sun, moon and fire which help the senses to see by removing the darkness that prevents the contact of the senses with their objects as described (in the verses): 'That supreme light ৷৷. is Mine' (15.6) and 'An everlasting part of Myself having become the (bound) self in the world of life'
 (15.7). Now, He declares that even the lights of the sun and other luminaries, which form particular developments of Prakrti, are Vibhutis of the Lord:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And the persisting Yogis perceive him who in body dwells; but if they be of mind unrefined and impotent, they perceive him not in spite of their effort.'
+</details>

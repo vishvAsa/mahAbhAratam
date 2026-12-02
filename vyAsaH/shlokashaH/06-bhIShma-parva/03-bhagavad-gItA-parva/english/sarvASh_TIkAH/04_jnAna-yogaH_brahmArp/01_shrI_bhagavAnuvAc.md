@@ -35,3 +35,14 @@ he told it to Manu; Manu proclaimed it to Ikshvaku.
 अहम् I; अव्ययम् imperishable; विवस्वान् Vivasvan; मनवे to Manu; प्राह
 taught; मनुः Manu; इक्ष्वाकवे to Ikshvaku; अब्रवीत् taught.Commentary Vivasvan means the sun. Ikshvaku was the son of Manu. Ikshvaku was the reputed ancestor of the solar dynasty of Kshatriyas.This Yoga is said to be imperishable because the result or fruit; i.e.; Moksha; that can be attained through it is imperishable.If the rulers of dominions possess a knowledge of the Yoga taught by Me in the preceding two discourses; they can protect the Brahmanas and rule their kingdom with justice. So I taught this Yoga to the Sungod in the beginning of evolution.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: This eternal Yoga I taught to Vivaswat, Vivaswat taught it to Manu and Manu taught it to Ikshvāku.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+This everlasting (system of) devotion I declared to the sun, the sun declared it to Manu, and Manu communicated it to Ikshvâku.
+</details>

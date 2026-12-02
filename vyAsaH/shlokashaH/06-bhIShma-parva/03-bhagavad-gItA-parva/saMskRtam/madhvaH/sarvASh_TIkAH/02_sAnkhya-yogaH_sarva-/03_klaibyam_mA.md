@@ -13,3 +13,8 @@ starts from 2.11.
 ॥2.3॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+To despondency do not give thyself up, O Partha; it does not become in thee. Shake off the paltry faint-heartedness; and stand up, O slayer of enemies.
+</details>

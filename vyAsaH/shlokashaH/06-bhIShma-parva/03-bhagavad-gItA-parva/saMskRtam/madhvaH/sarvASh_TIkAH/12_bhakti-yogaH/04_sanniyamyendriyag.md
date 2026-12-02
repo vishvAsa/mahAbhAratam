@@ -59,3 +59,8 @@ title = "04 सन्नियम्येन्द्रियग्राम�
 विश्वगा। एतानि चोक्तविशेषणानि तदुपासनस्य
 मोक्षसाधनत्वाङ्गीकारसमर्थनार्थानीति ज्ञेयम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+They who restraining all the senses with equally correct understanding of all things (worship such Avyakta), bent upon doing good to all beings (taking delight in what is beneficial to all beings), they surely come unto Me only.
+</details>

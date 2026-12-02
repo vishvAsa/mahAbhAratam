@@ -41,3 +41,13 @@ The science of the Absolute is the most splendid of all sciences. It is the scie
 Further; the knowledge of the Absolute can very easily be attained. One may think that this knowledge will perish soon as it is easily obtained;
 when its effect is exhausted. It is not so. It is imperishable. It is everlasting. It shines for ever by its own Selfeffulgence. He who has tasted this nectar even once becomes immortal. Therefore the knowledge of the Absolute is certainly worth aciring. You will have to strive very hard to attain it anyhow in this birth; as it is very difficult to get a human birth. Strive hard every moment; for life is uncertain and the prize (final liberation) is great.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This is royal knowledge, the royal secret, supremely holy, directly experienced, righteous, easy to practise and imperishable.
+</details>
+
+<details><summary>Telang</summary>
+
+It is the best means of sanctification. It is imperishable, not opposed to the sacred law. It is to be apprehended directly, and is easy to practise.
+</details>

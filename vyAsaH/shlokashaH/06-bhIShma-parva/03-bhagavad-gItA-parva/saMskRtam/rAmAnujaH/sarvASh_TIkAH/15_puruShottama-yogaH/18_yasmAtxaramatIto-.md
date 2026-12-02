@@ -22,3 +22,8 @@ title = "18 यस्मात्क्षरमतीतोऽहमक्ष�
 (Cha. U., 8.12.3). In the Smrti we have texts like 'I will approach Him
 (Sri Krsna), the Supreme Person who is the incarnation of a portion of Visnu, who is without beginning, middle or end' (V. P., 5.17.33).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Since I do surpass the Kshara and even do excel the Akshara, I am reputed as Purushottama both in the Smṛitis and the Vedas.'
+</details>

@@ -36,3 +36,13 @@ he, too, liberated, shall attain to the happy worlds of those of righteous deeds
 liberated; शुभान् happy; लोकान् worlds; प्राप्नुयात् shall attain;
 पुण्यकर्मणाम् of those of righteous deeds.Commentary Liberated from sin.Punyakarmanam Of those who have done Agnihotra and such other sacrifices.He too Much more so who understands the teachings of the Gita; lives in its spirit and who practises the most valuable spiritual instructions contained in it.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+A person who merely hears (the Gita) with devotion and without cavilling shall be freed and attain the blessed spheres attained by men of righteous deeds.
+</details>
+
+<details><summary>Telang</summary>
+
+And the man, also, who with faith and without carping will listen (to this), will be freed (from sin), and attain to the holy regions of those who perform pious acts.
+</details>

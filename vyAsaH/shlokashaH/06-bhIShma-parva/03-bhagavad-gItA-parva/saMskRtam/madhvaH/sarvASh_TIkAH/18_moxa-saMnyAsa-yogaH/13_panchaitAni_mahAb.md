@@ -21,3 +21,8 @@ title = "13 पञ्चैतानि महाबाहो"
 ज्ञानार्थः सिद्धान्तो ज्ञानसिद्धान्तः सिद्धान्त इति शास्त्रं लक्ष्यते;
 कापिलतन्त्रस्य निन्दितत्वात् उपनिषत्स्वपि कर्मत्यागाप्रतिपादनात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+These five causes, O Mighty-armed, do thou learn of Me, which are declared in the Sankhya Sastra for the accomplishment of all actions.
+</details>

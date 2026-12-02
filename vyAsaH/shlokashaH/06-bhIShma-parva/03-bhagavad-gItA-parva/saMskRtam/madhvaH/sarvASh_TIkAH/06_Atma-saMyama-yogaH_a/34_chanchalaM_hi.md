@@ -13,3 +13,8 @@ title = "34 चञ्चलं हि"
 ॥6.34॥ अत्रागमं चाह **उक्तं चे**ति। एतेनअसंशयं 6।35 इति परिहारवाक्यमपि
 व्याख्यातम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Restless indeed is the mind, O Krishna; it is rebellious, strong, and unshaken (incorrigible); I think its control is very difficult as of the wind.
+</details>

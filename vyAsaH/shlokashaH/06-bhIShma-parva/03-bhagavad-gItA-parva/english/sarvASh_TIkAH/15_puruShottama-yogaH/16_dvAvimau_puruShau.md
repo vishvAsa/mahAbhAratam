@@ -40,3 +40,13 @@ Therefore; it is said to be imperishable in the sense that it is not destroyed i
 The,illusion vanishes and everything is realised as the one Cosmic Consciousness. Only the illusory perception of matter is destroyed.Purushottama or the highest Purusha is distinct from these two
 -- the perishable and the imperishable. He is not affected by the evils of the two vehicles or limiting adjuncts of the perishable and the imperishable. He is eternal; pure; intelligent and free by nature.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There are two beings (Purushas) in this world—perishable and imperishable; the perishable one is all these creatures, and the immutable is called the imperishable.
+</details>
+
+<details><summary>Telang</summary>
+
+There are these two beings in the world, the destructible and the indestructible. The destructible (includes) all things. The unconcerned one is (what is) called the indestructible.
+</details>

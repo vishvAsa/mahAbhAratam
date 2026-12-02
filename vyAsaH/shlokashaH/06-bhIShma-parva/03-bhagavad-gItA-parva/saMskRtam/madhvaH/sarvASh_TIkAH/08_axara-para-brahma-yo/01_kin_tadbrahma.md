@@ -17,3 +17,8 @@ title = "01 किन् तद्ब्रह्म"
 तेनानन्तर्यलक्षणाऽपि सङ्गतिः सिद्धा तत्प्रसङ्गेनैव
 मरणकालकर्तव्याद्युपदेशात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: What is that Brahman, what is the Adhyatma, what is Karma, O Purushottama? And what is declared to be the Adhibhuta and what is spoken of as Adhidaiva?
+</details>

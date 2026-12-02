@@ -36,3 +36,13 @@ fullgrown; लोकान् the worlds; समाहर्तुम् to dest
 engaged; ऋते without; अपि also; त्वाम् thee; न not; भविष्यन्ति shall live; सर्वे all; ये these; अवस्थिताः arrayed; प्रत्यनीकेषु in hostile armies; योधाः warriors.Commentary Even without thee Even if thou; O Arjuna; wouldst not fight; these warriors are doomed to die under My dispensation. I am the alldestroying Time. I have already slain them.
 You have seen them dying. Therefore thy instrumentality is not of much importance.Such being the case; therefore; stand up and obtain fame.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : I am the terrible Time, the destroyer of people, and am here proceeding to destroy them; even without you, all these warriors in every division shall cease to be.
+</details>
+
+<details><summary>Telang</summary>
+
+Even without you, the warriors standing in the adverse hosts, shall all cease to be.
+</details>

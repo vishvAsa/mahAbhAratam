@@ -20,3 +20,8 @@ title = "53 नाहं वेदैर्न"
 'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U.,
 3.2.3).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Not by Vedas, not by austere penances, not by gifts, not by sacrifices, am I to be so easily seen as Thou hast seen.'
+</details>

@@ -16,3 +16,8 @@ title = "12 अभिसन्धाय तु"
 
 17.12 That sacrifice, performed to gain fruits, full of ostentation and with fame as its aim, know that sacrifice to be characterised by Rajas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But that Yajña, know, Bharata-Chief! is Rājasa, which with an aim for fruit and for display—, one performs.'
+</details>

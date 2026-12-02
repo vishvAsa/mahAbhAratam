@@ -34,3 +34,14 @@ For, there would be no end to My details.
 दिव्याः divine; हि indeed; आत्मविभूतयः My glories; प्राधान्यतः in their prominence; कुरुश्रेष्ठ O best of the Kurus; न not; अस्ति is; अन्तः end;
 विस्तरस्य of detail; मे of Me.Commentary Now I will tell you of My most prominent divine glories. My glories are illimitable it is not possible to describe all of them.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All right, I shall tell you about My principal divine glories, O best of the Kurus (Arjuna); for there is no end to the details of My glories.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+Well then, O best of Kauravas! I will state to you my own divine emanations; but (only) the chief (ones), for there is no end to the extent of my (emanations).
+</details>

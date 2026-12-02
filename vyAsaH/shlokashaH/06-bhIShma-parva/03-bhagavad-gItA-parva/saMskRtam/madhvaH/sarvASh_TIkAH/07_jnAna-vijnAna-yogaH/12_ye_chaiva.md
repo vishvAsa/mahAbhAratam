@@ -124,3 +124,8 @@ title = "12 ये चैव"
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And whatever are the products of Satva and whatever, the products of Rajas and of Tamas, know them all to be from Me; know that they are in Me; but not I in them.
+</details>

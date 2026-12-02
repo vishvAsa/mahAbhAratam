@@ -38,3 +38,13 @@ shalt do; अवशः helpless; अपि also; तत् that.Commentary Thou 
 O Arjuna; with martial alities; prowess; valour; skill; etc. Thou art;
 therefore; bound by these innate alities. Thou wilt be forced to fight by thy own nature. Nature will constrain thee to fight; much against thy will.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O son of Kunti, what you out of delusion do not wish to do, you shall do in spite of yourself, fettered by your own duty born of your nature.
+</details>
+
+<details><summary>Telang</summary>
+
+That, O son of Kuntî! which through delusion you do not wish to do, you will do involuntarily, tied down by your own duty, flowing from your nature.
+</details>

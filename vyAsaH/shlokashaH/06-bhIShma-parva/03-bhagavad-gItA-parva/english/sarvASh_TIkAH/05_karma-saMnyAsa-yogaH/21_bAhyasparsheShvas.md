@@ -36,3 +36,13 @@ happiness; सः he; ब्रह्मयोगयुक्तात्मा 
 enjoys.Commentary When the mind is not attached to external objects of the senses; when one is deeply engaged in the contemplation of Brahman;
 he finds undecaying bliss in the Self within. If you want to enjoy the imperishable happiness of the Self within; you will have to withdraw the senses from their respective objects and plunge yourself in deep meditation on the Self within. This is the gist of this verse.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He whose mind is unattached to the external objects of the senses attains to the bliss that is in the self; he with his mind identified with Brahman through absorption in It, enjoys undecaying bliss.
+</details>
+
+<details><summary>Telang</summary>
+
+One whose self is not attached to external objects, obtains the happiness that is in (one's) self; and by means of concentration of mind, joining one's self (with the Brahman), one obtains indestructible happiness.
+</details>

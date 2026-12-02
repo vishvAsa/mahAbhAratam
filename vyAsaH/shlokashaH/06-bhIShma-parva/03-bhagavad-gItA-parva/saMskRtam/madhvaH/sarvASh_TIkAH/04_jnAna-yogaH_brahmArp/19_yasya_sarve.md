@@ -16,3 +16,8 @@ title = "19 यस्य सर्वे"
 व्याख्यानमसदिति भावेनाह **उक्ते**ति। परमेश्वरस्यैव कर्तृत्वं ज्ञात्वा
 स्वस्य स्वातन्त्र्येण कर्माभावज्ञानमेव ज्ञानाग्निदग्धकर्मत्वमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Him whose activities are all begun without desire and without a definite purpose, him who has his Karma burnt up by the fire of knowledge, the wise declare him a Sage.
+</details>

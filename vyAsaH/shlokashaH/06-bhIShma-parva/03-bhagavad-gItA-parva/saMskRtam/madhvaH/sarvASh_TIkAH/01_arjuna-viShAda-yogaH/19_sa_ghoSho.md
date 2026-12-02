@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.19॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding through earth and sky.
+</details>

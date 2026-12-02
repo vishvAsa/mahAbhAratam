@@ -20,3 +20,8 @@ title = "17 सहस्रयुगपर्यन्तमहर्यद्�
 
 8.17 These men who know the order of the day and night as established by My will in regard to all beings, beginning with man and ending with Brahma - they understand that what forms Brahma's day is a unit comprising in it a thousand periods of four Yugas (Catur-yugas) and anight is a unit of eal duration.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Those men know what the Day and the Night of Brahmā is, who know that the Day spans one thousand Yugas, and the Night, one thousand Yugas.'¹
+</details>

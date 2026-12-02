@@ -17,3 +17,8 @@ title = "18 विस्तरेणात्मनो योगम्"
 गमयति। **स ह्यासीदि**ति। भूतः। अनादितः सत्तावानित्यर्थः। स नासीन्न स
 जन्मवान्सोऽर्दयतीति जनार्दनः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thy power and glory, O Janardana, repeatedly tell me in detail; for, to me hearing Thy Amrita-like (speech) there is no satiety.
+</details>

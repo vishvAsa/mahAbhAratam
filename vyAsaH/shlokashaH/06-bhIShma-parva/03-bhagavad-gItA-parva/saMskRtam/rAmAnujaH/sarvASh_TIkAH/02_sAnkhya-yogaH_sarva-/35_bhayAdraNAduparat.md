@@ -17,3 +17,8 @@ title = "35 भयाद्रणादुपरतम्"
 
 2.35 Great warriors like Karna, Duryodhana, etc., hitherto held you in high esteem as a heroic enemy. Now by refraining from battle when it has begun, you will appear to them as despicable and easily defeatable. These great warriors will think of you as withdrawing from battle out of fear. Because turning away from battle does not happen in the case of brave enemies through affection etc., for relatives. It can happen only through fear of enemies. Moreover
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The Great-carredfootnote{The Great-carred, thy equals,} will think thee retired from the battle-field from fear. Having been before honored by them, thou shalt then be slighted.’
+</details>

@@ -34,3 +34,14 @@ Hrsikesa, being told so by Gudakesa (Arjuna), placed the excellent chariot betwe
 1.24 एवम् thus; उक्तः addressed; हृषीकेशः Hrishikesha; गुडाकेशेन by Gudakesha (the coneror of sleep; Arjuna); भारत O Bharata (descendant of king Bharata; Dhritarashtra); सेनयोः of the armies; उभयोः of both; मध्ये
 in the middle; स्थापयित्वा having stationed; रथोत्तमम् best of chariots.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said : O descendant of Bharata, (Dhritarāshtra) thus spoken to by Gudākesha (Arjuna), Hrishikesha (Sri Krishna), placing that excellent chariot between the two armies, in front of Bhishma, Drona, and all the kings, said, “ See, O son of Prithā (Arjuna), these assembled Kurus.”
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Thus addressed by Gudâkesa, O descendant of Bharata! Hrishîkesa stationed that excellent chariot between the two armies, in front of Bhîshma and Drona and of all the kings of the earth, and said O son of Prithâ! look at these assembled Kauravas.'
+</details>

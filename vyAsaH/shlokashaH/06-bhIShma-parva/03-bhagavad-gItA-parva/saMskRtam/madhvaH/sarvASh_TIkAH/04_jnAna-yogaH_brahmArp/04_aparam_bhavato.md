@@ -18,3 +18,8 @@ title = "04 अपरम् भवतो"
 पूज्यपूजकत्वादिना भगवताऽङ्गीकृतं भेदं प्रमाणेन ज्ञातुमेवं
 पृच्छतीत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Later was Thy birth; earlier the birth of Vivasvân; how should I then understand this that Thou didst teach (it) to him in the beginning (in times past.).
+</details>

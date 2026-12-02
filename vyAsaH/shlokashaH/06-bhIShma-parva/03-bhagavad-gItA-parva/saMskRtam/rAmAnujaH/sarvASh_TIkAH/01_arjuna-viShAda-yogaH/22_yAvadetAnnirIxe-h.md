@@ -16,3 +16,8 @@ title = "22 यावदेतान्निरीक्षेऽहं"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That I may see who those are that stand prepared to fight; between whom and me is the contest to be when battle begins?,
+</details>

@@ -18,3 +18,8 @@ title = "20 त्रैविद्या माम्"
 भगवतो भोक्तृत्वेऽपि मद्भजनं भागवतैरनुष्ठितम्; देवतेति पित्राद्युपलक्षणम्
 त्रैविद्याद्यनुष्ठिताद्वरमुत्कृष्टफलम्। इत्यादिना श्लोकत्रयेण।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Traividyas who drink the juice of Soma and are thereby purified from sin, having performed sacrifices, pray to Me for the goal of Svarga; having ascended the happy abode of the Ruler of the gods, they enjoy the celestial pleasures in the celestial region.
+</details>

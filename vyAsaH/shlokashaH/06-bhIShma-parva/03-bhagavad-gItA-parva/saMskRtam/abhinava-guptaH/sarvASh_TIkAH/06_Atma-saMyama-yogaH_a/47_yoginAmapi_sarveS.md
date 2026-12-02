@@ -11,3 +11,21 @@ title = "47 योगिनामपि सर्वेषाम्"
 
 6.47 Yoginam etc. He, who establishes Me in his internal organ; who is totally addicted to devotion and faith and who serves i.e., internally experiences Me alone, and not anything else, following the method of tradition, learnt by rendering service to the revered teachers-he alone among all the Yogins, is the best master of the Yoga i.e., one who is fully absorbed in the Supreme Lord. Thus the superiority of the Yoga with Godly knowledge over all \[other means\] has been explained.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+केचन योगिनो दर्शनभेदात् सम्भवन्ति, तेषामपि अयमेवंविधो  
+योगी प्रकृष्टतम इति प्रतिपादयन्नध्यायमुपसंहरति -
+
+योगिनामपि सर्वेषां मद्गतेनान्तरात्मना ।  
+श्रद्धावान् भजते यो मां स मे युक्ततमो मतः ॥ ४९ ॥
+
+समस्तानां योगिनां मध्ये स योगी युक्ततमः अतिशयेन  
+युक्तः समाहितो मम मतः, कोऽसौ यः श्रद्धावान्  
+सर्वसिद्धिभूतया श्रद्धया युक्तः सन् मद्गतेन अन्तरात्मना, यथा  
+प्रतिपादितज्ञानगत्या मां परमात्मानमीश्वरमेकं तत्त्वं  
+परमोपेयतया गतेन प्रपन्नेन अन्तरात्मना अन्तःकरणेन भजते  
+वाङ्मनःकायव्यापारान् मत्परानेव कुर्वन् मद्भक्तो भवति,  
+यथोक्तज्ञानविधिना यथोक्तमत्स्वरूपावगमपूर्वं मामेव य  
+उपास्ते, स एव समाहिततम इति ॥ ४९ ॥
+</details>

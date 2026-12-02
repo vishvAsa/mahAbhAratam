@@ -84,3 +84,10 @@ title = "18 ज्ञानञ् ज्ञेयम्"
 सतीच्छोत्पत्तिरित्यादिकं अनुभवसिद्धम्। ईश्वरप्रसादात् इत्यादिकं
 तुयथानियुक्तोऽस्मि इत्याद्युदाहृतागमसिद्धम्। पृथक् पुनः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Knowledge, what should be known, and the knower, are the threefold injunction regarding Karma; the instrument, the doing, the doer, thus threefold is Karma in brief.
+
+The latter half reduces the fivefold cause to three : The instruments, the action and the actor. Thus threefold is action in brief (i.e., three are the cause or source of action.)
+</details>

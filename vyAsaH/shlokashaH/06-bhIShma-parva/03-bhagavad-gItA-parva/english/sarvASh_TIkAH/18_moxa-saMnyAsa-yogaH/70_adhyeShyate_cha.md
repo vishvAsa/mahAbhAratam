@@ -37,3 +37,13 @@ he shall thereby worship Me at the altar of Wisdom.
 thus; मे My; मतिः conviction. Commentary There are four kinds of sacrifice -- Vidhi; Japa; Upamsu and Manasa. Vidhi is ritual. Japa is recitation of a Mantra. Upamsu is Japa done in a whisper. Of the four kinds; JnanaYajna or the wisdomsacrifice comes under Manasa and is;
 therefore; the highest. The Gita is eulogised as a JnanaYajna. He who studies this scripture with faith and devotion will attain the fruit that is eal to that of performing JnanaYajna or meditation on a deity and the like.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And he who will study this sacred dialogue between us, will be sacrificing to Me through the knowledge-sacrifice; this is My opinion.
+</details>
+
+<details><summary>Telang</summary>
+
+And he who will study this holy dialogue of ours, will, such is my opinion, have offered to me the sacrifice of knowledge.
+</details>

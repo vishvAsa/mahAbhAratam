@@ -18,3 +18,8 @@ title = "09 श्रोत्रञ् चक्षुः"
 गुणमेवेत्यर्थः। एतद्भुञ्जानस्य विशेषणमिति केचित् तान्प्रत्याह -- **न ह
 वा** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Lord having taken His stand in the ear, in the eye, in the touch, in the taste, in the smell, and also in the mind, enjoys the objects of the senses.
+</details>

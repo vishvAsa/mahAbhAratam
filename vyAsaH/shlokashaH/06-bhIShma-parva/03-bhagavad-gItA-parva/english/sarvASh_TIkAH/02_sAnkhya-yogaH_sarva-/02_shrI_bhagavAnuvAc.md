@@ -34,3 +34,14 @@ this dejection which is unworthy of you, disgraceful, and which will close the g
 (unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful;
 अर्जुन O Arjuna.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Whence, O Arjuna, has this weakness, not entertained by honourable men (Aryans), nor conducive to (the attainment of) heaven, and leading to ill-fame, come on you at this crisis?
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+How (comes it that) this delusion, O Arguna! which is discarded by the good, which excludes from heaven, and occasions infamy, has overtaken you in this (place of) peril? Be not effeminate, O son of Prithâ! it is not worthy of you.
+</details>

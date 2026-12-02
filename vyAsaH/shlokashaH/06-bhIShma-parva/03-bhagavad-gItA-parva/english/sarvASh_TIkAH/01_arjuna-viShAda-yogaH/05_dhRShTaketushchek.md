@@ -35,3 +35,8 @@ Kuntibhoja, Shaibya - a master over many;
 च and; वीर्यवान् valiant; पुरुजित् Purujit; कुन्तिभोजः Kuntibhoja; च
 and; शैब्यः son of Sibi; च and; नरपुङ्गवः the best of men.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Dhrishtaketu, Chekitāna, the valient king of Kāshi, Purujit, Kuntibhoja and that prince amongst men, the king of the Shibis.
+</details>

@@ -35,3 +35,13 @@ All this is strung on Me like pearls on a string.
 is strung; सूत्रे on a string; मणिगणाः clusters of gems; इव
 like.Commentary There is no other cause of the universe but Me. I alone am the the cause of the universe. This illustration of gems and thread illustrates only the idea that all beings and the whole world are threaded on the Lord. The thread is not the cause of the gems. As Brahman is all in all there is nothing whatever higher than It.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Higher than Myself there is nothing else, O Dhananjaya (Arjuna). In Me all this is strung like gems in a string.
+</details>
+
+<details><summary>Telang</summary>
+
+There is nothing else, O Dhanañgaya! higher than myself; all this is woven upon me, like numbers of pearls upon a thread.
+</details>

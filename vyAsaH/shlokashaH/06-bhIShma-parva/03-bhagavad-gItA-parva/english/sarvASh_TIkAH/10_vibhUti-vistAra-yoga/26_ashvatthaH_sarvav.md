@@ -37,3 +37,13 @@ among Divine Rishis; च and; नारदः Narada; गन्धर्वा�
 (knowledge of the Self); Vairagya (dispassion) and Aisvarya
 (lordship).Muni is one who does Manana or reflection one who meditates.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of all trees I am the Ashvattha (peepul tree), of divine sages I am Nārada, of Gandharvas I am Chitraratha, and amongst perfect souls I am the saint Kapila.
+</details>
+
+<details><summary>Telang</summary>
+
+Among sacrifices I am the Gapa sacrifice; the Himâlaya among the firmly-fixed (mountains); the Asvattha among all trees, and Nârada among divine sages; Kitraratha among the heavenly choristers, the sage Kapila among the Siddhas.
+</details>

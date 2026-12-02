@@ -41,3 +41,13 @@ Every day scientists bring out new inventions; new forms of sensual pleasures fo
 Even an abstemious man of simple habits of India becomes a changed man when he lives in America or Europe for some time. He yields to the temptations. Such is the power of Maya. Such is the influence of temptation. Such is the strength of the senses. That man who is endowed with strong discrimination; sustained dispassion; good selfanalytic power; and burning yearning for liberation; can resist temptations and he aloen can be really happy. He alone can attain the highest goal of life; the final beatitude or the sublime vision of the Infinite.Those who drink the Soma juice are purified from sin.Sacrifices Such as the Agnistoma; Jyotistoma. They worship Me as the Vasus and other deities
 (Rudras and Adityas) by sacrifices such as the Agnistoma.Indra is the Lord of the gods. He is called Satakratu because he had performed a hundred sacrifices. The divine pleasures are the supernatural pleasures of the heaven.DivyaBhoga An enjoyment that is beyond the reach of man or an enjoyment that can be had only by the celestial body of the gods or an enjoyment given by the gods in the heaven. The term Bhoga indicates sensual pleasures. Though the heavenly pleasuresare of a very subtle nature; yet,they are sensual pleasures only. (Cf.II.45)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The knowers of the Vedas, purified from sins by drinking the Soma juice and worshipping Me with sacrifices, pray for access to heaven; they having attained the meritorious sphere of Indra, experience in heaven celestial enjoyments of the gods.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who know the three (branches of) knowledge, who drink the Soma juice, whose sins are washed away, offer sacrifices and pray to me for a passage into heaven; and reaching the holy world of the lord of gods, they enjoy in the celestial regions the celestial pleasures of the gods.
+</details>

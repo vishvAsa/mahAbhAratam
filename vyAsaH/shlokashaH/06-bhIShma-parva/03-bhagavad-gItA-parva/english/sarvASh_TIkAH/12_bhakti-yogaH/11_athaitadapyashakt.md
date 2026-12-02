@@ -37,3 +37,13 @@ selfcontrolled.Commentary This is the easiest path. If thou art unable to perfor
 too; to be difficult; the performance of actions for the sake of the Lord alone has been taught in verse 10 and those who cannot do even this are asked to abandon the fruits of all actions.Madyogam My Yoga.
 Surrendering all actions and their fruits to Me is My Yoga.Yatatmavan The man of discrimination who has controlled all the senses; who has withdrawn the senses from sound; touch; form; taste and smell.Now the Lord eulogises the renunciation of the fruits of all actions in order to encourage the aspirants to practise the Yoga of renunciation of the fruits of actions.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If, however, you are unable to do even this, then taking refuge in Me and being self-controlled, renounce the fruit of all actions.
+</details>
+
+<details><summary>Telang</summary>
+
+If you are unable to do even this, then resort to devotion to me, and, with self-restraint, abandon all fruit of action.
+</details>

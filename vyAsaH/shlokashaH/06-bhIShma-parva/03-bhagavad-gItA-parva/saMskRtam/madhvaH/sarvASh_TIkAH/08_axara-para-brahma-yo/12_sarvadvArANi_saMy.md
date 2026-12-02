@@ -25,3 +25,8 @@ title = "12 सर्वद्वाराणि संयम्य"
 **यत्रे**ति। आदौ हृदि निरुध्येत्यध्याहारो दोषः।
 मरणवेलायामखण्डस्मृतिर्वक्तव्या तत्कथं धारणोच्यते इत्यत आह -- **योगे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having closed all the gates and restrained the mind in Hrid and fixed his life-breath in the head, and having got to perfect concentration
+</details>

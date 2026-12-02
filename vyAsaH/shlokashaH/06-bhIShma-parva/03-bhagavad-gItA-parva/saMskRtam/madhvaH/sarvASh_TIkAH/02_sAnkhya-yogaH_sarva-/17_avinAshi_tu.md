@@ -32,3 +32,10 @@ title = "17 अविनाशि तु"
 **अव्ययमि**ति। विधानमेवेदं कैमुत्येन शापादिना विनाशस्याभावं
 साधयितुमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(b) Just as there is not the (antecedent or the subsequent) non-existence of the Cause (Prakriti), so also there is not the (two-fold) non-existence of Brahman, and the truth of both these (handed down by the wise) is in the observation of those who directly perceive the Truth.
+
+Absolutely indestructible is that by itself, know thou, by which all this is pervaded; no one can work the destruction of this which is irreducible.
+</details>

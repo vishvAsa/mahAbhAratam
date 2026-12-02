@@ -11,3 +11,8 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 
 ॥17.18॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What Tapas is practised for the sake of gaining respect, honour and attention, or for ostentation, that is here called Râjasa leading to fall and decay.
+</details>

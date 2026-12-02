@@ -37,3 +37,8 @@ the very same persons stand arrayed to fight, giving up their life and wealth.
 राज्येन by kindom; गोविन्द O Govinda; किम् what; भोगैः by pleasures;
 जीवितेन life; वा or.No Commentary.
 </details>
+
+<details><summary>Telang</summary>
+
+I do not wish for victory, O Krishna! nor sovereignty, nor pleasures: what is sovereignty to us, O Govinda! what enjoyments, and even life?
+</details>

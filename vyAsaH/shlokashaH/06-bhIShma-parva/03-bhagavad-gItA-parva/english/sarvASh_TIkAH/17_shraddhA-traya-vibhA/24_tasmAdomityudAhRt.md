@@ -36,3 +36,13 @@ gift and austerity as enjoined in the scriptures, always begun by the students o
 begin; विधानोक्ताः as enjoined in the scriptures; सततम् always;
 ब्रह्मवादिनाम् of the students of Brahman. Commentary Those who are knowers of the scriptures have a vivid impression of Om in their minds by means of meditation and then they will utter the Pranava with the proper attitude and feeling. Then meditating on Om and uttering it; they perform the sacrifices. Just as a hillstick is very useful in climbing a hill; just as a boat is very useful in crossing a river; so also Om is very useful and important at the commencement of an action or sacrifice.It is not desirable to renounce actions or sacrifices to attain union with the Lord. What is wanted is total and perfect surrender of all actions to God. Sacrifice; charity and austerity are not hindrances to the attainment of Selfrealisation on the contrary the attainment of liberation is rendered easy by their performance without any selfish desires or egoism.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore the acts of sacrifice, gift and austerity enjoined by the ordinance, on the part of the followers of the Vedas, by uttering the word 'Om', are always begun well.
+</details>
+
+<details><summary>Telang</summary>
+
+Hence, the performance by those who study the Brahman, of sacrifices, gifts, and penances, prescribed by the ordinances (of scripture), always commence after saying 'Om.'
+</details>

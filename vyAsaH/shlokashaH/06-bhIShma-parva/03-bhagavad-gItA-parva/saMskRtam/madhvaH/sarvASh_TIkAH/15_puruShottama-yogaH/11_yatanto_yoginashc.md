@@ -14,3 +14,14 @@ title = "11 यतन्तो योगिनश्चैनम्"
 **अकृते**ति। आत्मा बुद्धिः; अकृतत्वं चाशुद्धत्वम्। केशान् करोतीत्यादौ
 शोधनेऽपि करोतेः प्रयोगादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Yogins, striving for it, see Him standing within their self; those striving, those whose mind is not made (pure), wanting discrimination, do not see Him.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+भूङ्क्ते हिरः शुभान् भोगानिन्द्रियेषु व्यवस्थितः .  
+पूर्णानन्दोऽपि भगवान् क्रीडया भूङ्क्त एव तु .. ९-१२ ..
+</details>

@@ -18,3 +18,8 @@ title = "11 शुचौ देशे"
 'established a firm seat,' a seat made of wood or similar material,
 which is neither too high nor too low; which is covered with cloth, deer-skin and Kusa grass in the reverse order; seated on it in a way which promotes the serenity of mind; having the mind concentrated on Yoga; and holding the activities of the mind and senses in check in all ways - he should practise 'Yoga', i.e., practise the vision of the self for 'the purification of the self,' i.e., to end his bondage.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In a pure place, let him prepare a firm seat, neither too high nor too low, made of kuṣafootnote{'Poa cynosuroides', a grass which plays a great part in all Brāhmaṇa-rites,}-grass, deerskin, and a sheet, (one over the other).'
+</details>

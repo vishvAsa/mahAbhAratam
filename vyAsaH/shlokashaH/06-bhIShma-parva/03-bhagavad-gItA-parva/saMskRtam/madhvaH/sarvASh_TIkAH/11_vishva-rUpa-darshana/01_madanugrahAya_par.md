@@ -17,3 +17,8 @@ title = "01 मदनुग्रहाय परमम्"
 अनेनैकादशेनाध्यायेनोच्यते। स्वरूपग्रहणेन विश्वरूपस्य मायादिना तदैव
 निर्माय विसृष्टत्वं निवारयति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said : What word, out of compassion for me, the supreme secret called the Adhyatma, has been spoken by Thee, by that my present delusion is gone.
+</details>

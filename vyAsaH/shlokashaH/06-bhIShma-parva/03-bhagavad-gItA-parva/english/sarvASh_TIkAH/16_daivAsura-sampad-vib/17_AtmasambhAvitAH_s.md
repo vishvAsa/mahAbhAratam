@@ -38,3 +38,13 @@ They have a very high opinion of their own greatness. They esteem themselves as 
 intoxicated as they are with the wine of wealth. They pretend to perform Yajnas.They do not care for an altar; a sacrifical bower or a receptacle for the fire; or any of the proper materials to be used in the sacrifices. They do not pay any attention to the prescribed rules. They do sacrifices in order to increase their own fame. They will not hear even the mentioning of the name of God or Brahmana. How can God or a Brahmana attend their sacrifices They perform sacrifices without paying attention to the several parts of them and the obligations enjoined in the scriptural ordinances such as the recitation of the Mantras; worship of the gods; giving of the fees; etc. They will not do the sacrifices with reverence and faith. They want that all the people should say that they are Somayajis (performers of the Soma sacrifice). They will not attain the fruits of the sacrifice. There is no idea of service in them.
 They perform sacrifice to deceive the world; but not out of sincerity and faith.Mana Pride consists in supposing oneself worthy of a high honour (on account of ones wealth or learning; etc.).Mada On account of intoxication of wealth the wealthy man treats the Guru and other persons who are worthy of being honoured; with contempt. Wealth and learning turn their heads. This is Mada.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Self-esteemed, arrogant, filled with vanity and haughtiness due to wealth, they ostentatiously perform sacrifices in name, disregarding prescribed methods.
+</details>
+
+<details><summary>Telang</summary>
+
+Honoured (only) by themselves, void of humility, and full of the pride and frenzy of wealth, these calumniators (of the virtuous) perform sacrifices, which are sacrifices only in name, with ostentatiousness and against prescribed rules; indulging (their) vanity, brute force, arrogance, lust, and anger; and hating me in their own bodies and in those of others.
+</details>

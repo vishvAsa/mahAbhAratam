@@ -14,3 +14,8 @@ title = "19 इहैव तैर्जितः"
 तत्कथमिहैवेति तद्देह एव मुक्तिरुक्तेत्यत आह **तदेवे**ति।
 स्तुतावधिकोक्तिः सम्भवतीति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even here creation is conquered by them whose mind is set on (this) equality; for Brahman destitute of defects is the equal; thus they stand on Brahman.
+</details>

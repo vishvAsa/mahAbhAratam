@@ -74,3 +74,19 @@ human beings, and others; ekastham, united in the one (Consmic form).
 
 [[५२८]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There, in the body of the God of Gods, the son of Pâṇḍu then beheld the whole world established in one, and separated into many groups.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत्रेति । यदा यस्मिन् क्षणे दिव्यं चक्षुर्दत्तं तदैव पाण्डवो देव-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत्रेति । पाण्डवो ऽर्जुनस्तदा विश्वरूपदर्शनसमये देवदेवस्य विश्वरूपधरस्य भगवतः शरीरे तत्र शरीरैकदेशे तिष्ठतीत्येकस्थमनेकधा देवर्षिमनुष्यादिभेदतः प्रविभक्तं चेतनाचेतनात्मकं कृत्स्नं जगदपश्यत् सम्यगनुभूतवानित्यर्थः ।  
+तदपरोक्षानन्तरं किं कृतवानित्यपेक्षायामाह—
+</details>

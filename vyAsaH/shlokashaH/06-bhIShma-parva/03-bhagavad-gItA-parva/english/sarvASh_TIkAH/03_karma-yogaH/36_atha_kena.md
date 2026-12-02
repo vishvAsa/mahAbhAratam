@@ -34,3 +34,16 @@ impelled by what does this man commit sin even against his wish, being constrain
 चरति does; पूरुषः man; अनिच्छन् not wishing; अपि even; वार्ष्णेय O Varshneya; बलात् by force; इव as it were; नियोजितः
 constrained.Commentary Varshneya is one born in the family of the Vrishnis; a name of Krishna.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Prompted by what, does a man commit sin, even though unwilling, O Vārshneya (Sri Krishna), being constrained, as it were, by force?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+But by whom, O descendant of Vrishni! is man impelled, even though unwilling, and, as it were, constrained by force, to commit sin?
+
+The Deity said:
+</details>

@@ -38,3 +38,13 @@ Therefore man cannot gratify them in one birth. At the time of death the whole s
   
 birth. This desire will become very promenent in his next birth.You yourself are the author of your own destiny. You yourself are responsible for your thoughts; character; feelings; actions and experiences. You planted certain worldly desires and Samskaras in your subconscious mind; and allowed them to germinate and grow. If you had planted spiritual aspiration; the desire for liberation and spiritual Samskaras; you would reap the fruit of immortality and eternal bliss. As you sow so shall you reap.He who practises constant and profound meditation on the Self of his own tutelary deity throughout his life will be able to meet death with an unruffled mind. He alone would go to the Supreme; thinking of It at the time of his departure from this world; too. You should have exclusive devotion to God. Your whole mind must be absorbed in Him. You should not allow any outside worldly impressions; wherein there is an iota of selfish desire; to sink into your subconscious mind. Then you can think of the Lord exclusively at the time of death and enter His very Being.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thinking of whatever object at the time of death a person leaves the body, he attains, O son of Kunti, that very object, being constantly absorbed in its thought.
+</details>
+
+<details><summary>Telang</summary>
+
+Also whichever form (of deity) he remembers when he finally leaves this body, to that he goes, O son of Kuntî! having been used to ponder on it.
+</details>

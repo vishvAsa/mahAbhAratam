@@ -31,3 +31,8 @@ title = "32 एवम् बहुविधा"
 व्यर्थमित्यत आह **एवमि**ति। कर्मजान्विद्धि इत्यनेन कथमर्जुनस्य
 शङ्कापरिहारः इत्यत आह **युद्धमि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thus, of many kinds are the sacrifices, in detail all offered to Brahman (lit. spread out in the face of Brahman); know them all as resulting from action; having thus understood, thou seekest release.
+</details>

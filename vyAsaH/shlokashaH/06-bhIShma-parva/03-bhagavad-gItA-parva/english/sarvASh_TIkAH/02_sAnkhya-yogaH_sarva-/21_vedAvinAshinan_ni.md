@@ -37,3 +37,13 @@ Always-the-Same, how should he kill or cause to be killed;
 this (Self); अजम् unborn; अव्ययम् inexhaustible; कथम् how; सः he (that);
 पुरुषः man; पार्थ O Partha (son of Pritha); कम् whom; घातयति causes to be slain; हन्ति kills; कम् whom.Commentary The enlightened sage who knows the immutable and indestructible Self through direct cognition or spiritual Anubhava (experience) cannot do the act of slaying. He cannot cause another to slay also.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whom, O Partha, can that person who knows this (self) to be imperishable, constant, birthless and immutable, slay or cause to be slain, and how?
+</details>
+
+<details><summary>Telang</summary>
+
+O son of Prithâ! how can that man who knows it thus to be indestructible, everlasting, unborn, and inexhaustible, how and whom can he kill, whom can he cause to be killed?
+</details>

@@ -20,3 +20,8 @@ title = "16 नात्यश्नतस्तु योगोऽस्ति"
 कीदृशं इत्यत आह **यावते**ति। आदिपदेनेन्द्रियोत्सेकालस्यादेः सङ्ग्रहः।
 उपायेन साहित्यं नाम तदविरोधित्वम्। तच्चैवम्भूतमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+However, there is no Yoga (possible) for him who eats too much or abstains altogether from food or who sleeps much or who long keeps awake, O Arjuna.
+</details>

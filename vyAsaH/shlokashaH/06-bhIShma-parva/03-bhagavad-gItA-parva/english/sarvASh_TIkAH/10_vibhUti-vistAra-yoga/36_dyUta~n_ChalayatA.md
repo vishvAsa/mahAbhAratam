@@ -35,3 +35,8 @@ I am Victory; I am Effort; and I am the Purity of the pure.
 (I) am; व्यवसायः determination; अस्मि (I) am; सत्त्वम् the goodness;
 सत्त्ववताम् of the good; अहम् I.Commentary Of the methods of defrauding others I am gambling such as diceplay. Gambling is My manifestation. I am the power of the powerful. I am the victoyr of the victorious. I am the effort of those who make that effort.I am Sattva which assumes the forms of Dharma (virtue); Jnana (knowledge); Vairagya (dispassion); and Aisvarya (wealth or lordship) in Sattvic persons.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of those who deceive I am gambling, I am the prowess of the powerful, I am victory, I am effort, and I am the goodness of the good.
+</details>

@@ -28,3 +28,10 @@ title = "24 अव्यक्तं व्यक्तिमापन्नम�
 एव परम्। कुतोऽयमर्थः समाख्यानादित्याह **तथे**ति। यद्यप्ययमर्थःत्रिभिः
 7।13 इत्यत्रोक्तस्तथापि प्रसङ्गात् पुनरुक्त इत्यदोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Me, the unmanifest, the senseless regard as one that has become manifest, not perceiving My entirely different nature, unchanged and unsurpassed.
+
+Those who think Me, the unmanifest Lord, to be one with the manifest and finite soul, those are the people who being of poor understanding are incapable of perceiving My supreme nature; they are fit to fall into the hell of darkness.
+</details>

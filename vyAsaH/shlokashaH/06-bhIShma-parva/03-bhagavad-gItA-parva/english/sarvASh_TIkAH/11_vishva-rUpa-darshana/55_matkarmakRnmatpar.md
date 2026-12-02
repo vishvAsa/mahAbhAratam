@@ -36,3 +36,13 @@ who is devoted to Me, who is free from attachment, who bears enmity towards no c
 (duties) for the sake of the Lord; who consecrates all his actions to Him; who serves the Lord with his heart and soul; who regards the Lord as his supreme goal; who lives for Him alone; who works for Him alone;
 who sees the Lord in everything; who sees the whole world as the Cosmic Form of the Lord and therefore cherishes no feeling of hatred or enmity towards any creature even when great injury has been done by others to him; who has no attachment or love to wealth; children; wife; friends and relatives; and who seeks nothing else but the Lord; realises Him and enters into His Being. He becomes one with Him.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the eleventh discourse entitledThe Yoga of the Vision of the Cosmic Form.,
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who works for Me, has Me for the supreme goal, is devoted to Me, and non-attached, and bears no hatred towards any creature, he attains to Me, O Pāṇḍava.
+</details>
+
+<details><summary>Telang</summary>
+
+He who performs acts for (propitiating) me, to whom I am the highest (object), who is my devotee, who is free from attachment, and who has no enmity towards any being, he, O son of Pându! comes to me.
+</details>

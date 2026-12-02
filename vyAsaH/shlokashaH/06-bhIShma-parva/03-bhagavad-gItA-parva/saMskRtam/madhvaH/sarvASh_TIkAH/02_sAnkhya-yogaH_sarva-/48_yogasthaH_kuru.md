@@ -27,3 +27,8 @@ title = "48 योगस्थः कुरु"
 व्याख्यातः। मन्दास्तु पृथगेवैते विशेषणे कल्पयिष्यन्तीति तदनुजिघृक्षया
 इदमुदितमिति भावः। स एव यत्समत्वमिति शेषः। योगैकदेशे योगशब्दः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Taking thy stand on Yoga do the duties, O Dhananjaya, renouncing attachment, being alike in success and failure; (this) state of being alike is called Yoga.
+</details>

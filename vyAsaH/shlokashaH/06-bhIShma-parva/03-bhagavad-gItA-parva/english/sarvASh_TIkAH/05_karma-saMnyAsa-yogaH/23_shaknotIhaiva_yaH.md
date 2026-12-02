@@ -37,3 +37,13 @@ to withstand; प्राक् before; शरीरविमोक्षणा
 perspiration; biting of the lips and trembling of the body. In this verse you will clearly understand that he who has controlled desire and anger is the most happy man in this world; nor he who has immense wealth; a beautiful wife and beautiful children. Therefore you must try your level best to eradicate desire and anger; the dreadful enemies of eternal bliss.Kama (desire) is longing for a pleasant and agreeable object which gives pleasure and which is seen; heard of; or remembered.
 Anger is aversion towards an unpleasant and disagreeable object which gives pain and which is seen; heard or; or remembered.A Yogi controls the impulse born of desire and anger; destroyes the currents of likes and dislikes,and attains to eanimity of the mind; by resting in the innermost Self; and so he is very happy.(Cf.VI.18)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is able to withstand the urge arising from passion and anger in this very life, before the fall of the body, is poised and a happy man.footnote{The second construction given by the commentary is adopted in this version of the text.}
+</details>
+
+<details><summary>Telang</summary>
+
+He who even in this world, before his release from the body, is able to bear the agitations produced from desire and wrath, is a devoted man, he is a happy man.
+</details>

@@ -41,3 +41,13 @@ forgiveness.Commentary I am also the allsnatching death that destroys everything
 the best of the feminine alities. People who have attained slight fame think that they have achieved great success in life and that they have become very big or great men. I am speech which adorns the throne of justice. I am memory which recalls objects and pleasures of the past.The power of the mind which enables one to hold the teachings of the scriptures is Medha. Firmness or Dhriti is the power to keep the body and the senses steady even amidst various kinds of sufferings. The power to keep oneself unattached even while doing actions is Dhriti. It also means courage. Kshama also means endurance.Fame; prosperity; memory;
 intelligence and firmness are the daughters of Daksha. They had been given in marriage to Dhrama and so they are all called Dharmapatnis.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the all-destroying death, the prosperity of potentially prosperous beings, amongst women I am fame, prosperity, speech, memory, intelligence, fortitude and forgiveness.
+</details>
+
+<details><summary>Telang</summary>
+
+I am death who seizes all, and the source of what is to be. And among females, fame, fortune, speech, memory, intellect, courage. forgiveness.
+</details>

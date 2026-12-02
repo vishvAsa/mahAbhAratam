@@ -198,3 +198,8 @@ title = "65 मन्मना भव"
 'For I am inexpressibly dear to the man of knowledge and dear is he to
 Me' (7.17). He in whom there is surpassing love for Me, I hold him also as surpassingly dear to Me. Conseently, not being able to bear separation from him, I myself will enable him to attain Me. It is this truth alone that has been solemnly declared to you in the expression that 'you shall come to Me alone.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Be thou of My thought, be My lover, My worshipper; do thou prostrate to Me. To Myself thou wilt come. In troth I promise (this) unto thee; (for) thou art sweet unto Me.'footnote{Cp: Kṛishṇa giving this assurance to Draupadi: 'Dyauḥ patet, pṛithivi siryet, himavan ṣakati bhavet ṣushyet toyanidhiḥ Krishne! na me mogham vacho Chavet.'}
+</details>

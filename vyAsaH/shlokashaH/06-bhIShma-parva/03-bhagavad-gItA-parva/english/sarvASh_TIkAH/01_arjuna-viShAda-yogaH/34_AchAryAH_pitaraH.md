@@ -39,3 +39,13 @@ fathers-in-law, grandsons, brothers-in-law and other relatives,-
 fathersinlaw; पौत्राः grandsons; श्यालाः brothersinlaw; सम्बन्धिनः
 relatives; तथा as well as.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Preceptors, fathers, sons, as also grandsires; maternal uncles, fathers-in-law, grandsons, brothers-in-law, and other kinsmen as well.
+</details>
+
+<details><summary>Telang</summary>
+
+Even those, for whose sake we desire sovereignty, enjoyments, and pleasures, are standing here for battle, abandoning life and wealth-preceptors, fathers, sons as well as grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law, as also (other) relatives.
+</details>

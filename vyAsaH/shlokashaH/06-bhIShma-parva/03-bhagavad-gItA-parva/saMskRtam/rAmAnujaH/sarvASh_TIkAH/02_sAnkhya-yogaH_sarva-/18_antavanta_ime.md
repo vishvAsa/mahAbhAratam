@@ -39,3 +39,8 @@ Because it is not measurable. Neither can It be conceived as the object of knowl
 (elements). Because in the perception 'I am the knower' throughout the body, only something other than the body is understood as possessing an invariable form as the knower. Further, this knower cannot be dismembered and seen in different places as is the case with the body.
 Therefore the self is eternal, for (1) It is not a complex being of a single form; (2) It is the knowing subject; and (3) It pervades all. On the contrary, the body is perishable, because (1) it is complex; (2) it serves the purpose of experiencing the fruits of Karma by the embodied self; (3) it has a plurality of parts and (4) it can be pervaded. Therefore, as the body is by nature perishable and the self by nature is eternal, both are not objects fit for grief. Hence, bearing with courage the inevitable strike of weapons, sharp or hard, liable to be received by you and others, begin the action called war without being attached to the fruits but for the sake of attaining immortality.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+These bodies are declared terminable with respect to the eternal, indestructible and undemonstrable (ātmās) indwelling the bodies. Therefore do thou, Bhārata! fight.
+</details>

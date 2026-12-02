@@ -38,3 +38,13 @@ and Bala (might). He who possesses these six attributes and who has a perfect kn
 it generates Rajas and urges the man to work in order to possess the object. Therefore; know that this desire is mans foe on this earth.
 (Cf.XVI.21).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: This is desire, this is anger, born of the constituent (of Prakriti called) Rajas—of inordinate appetite and most sinful. Know it to be an enemy here.
+</details>
+
+<details><summary>Telang</summary>
+
+It is desire, it is wrath, born from the quality of passion; it is very ravenous, very sinful. Know that that is the foe in this world.
+</details>

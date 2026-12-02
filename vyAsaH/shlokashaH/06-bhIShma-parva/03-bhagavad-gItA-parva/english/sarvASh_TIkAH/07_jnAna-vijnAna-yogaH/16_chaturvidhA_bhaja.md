@@ -36,3 +36,13 @@ and; भरतर्षभ O lord of the Bharatas.Commentary The distressed is h
 wife; children; position; name and fame. Sugriva; Vibhishana; Upamanyu and Dhruva were all devotees of this type.The wise are the men of knowledge who have attained to Selfillumination. Sukadeva was a JnaniBhakta.Kamsa; Sishupala and Ravana thought of the Lord constantly on account of fear and hatred (VairaBhakti). Hence they are also regarded as devotees.Be devoted to God; whatever be your motive.
 Devotion will purify the motive in due course.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Four kinds of people who have done virtuous deeds worship Me, O Arjuna—the distressed person, the aspirant after knowledge, the seeker of wealth and the man of knowledge, O best of Bharatas.
+</details>
+
+<details><summary>Telang</summary>
+
+But, O Arguna! doers of good (acts) of four classes worship me: one who is distressed, one who is seeking after knowledge, one who wants wealth, and one, O chief of the descendants of Bharata! who is possessed of knowledge.
+</details>

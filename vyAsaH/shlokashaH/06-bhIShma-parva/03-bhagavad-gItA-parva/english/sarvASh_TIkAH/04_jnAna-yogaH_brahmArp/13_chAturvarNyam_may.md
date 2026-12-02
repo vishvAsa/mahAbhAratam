@@ -39,3 +39,13 @@ splendour; firmness; dexterity; generosity and the nature of a ruler. In a Vaish
 Really Maya does everything. Maya is the real author. Society can exist in a flourishing state if the four castes do their duties properly.
 Otherwise there will be chaos; rupture and fighting. (Cf.XVIII.41).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The four castes were created by Me according, to differences in aptitudes and actions (of men). Though the author of them, know Me the immutable as non-agent.
+</details>
+
+<details><summary>Telang</summary>
+
+The fourfold division of castes was created by me according to the apportionment of qualities and duties. But though I am its author, know me to be inexhaustible, and not the author.
+</details>

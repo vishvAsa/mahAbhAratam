@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.10॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Such (as it is), insufficient seems the strength (army) carefully looked after by Bhishma; but sufficient does this army of theirs appear, which is ably led by Bhima.
+</details>

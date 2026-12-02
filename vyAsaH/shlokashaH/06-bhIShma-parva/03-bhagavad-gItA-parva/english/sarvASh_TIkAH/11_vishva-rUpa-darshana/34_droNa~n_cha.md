@@ -39,3 +39,15 @@ fight and thou shalt coner thy enemies in battle.
 inadvertently; makes it fall on the ground he too dies at once. Karna;
 the son of the Sungod; had obtained an unerring missile from Indra.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Kill Drona, Bhishma, Jayadratha, Karna as also other great warriors, already killed by Me; be not distressed. Fight, you will conquer your enemies in battle.
+</details>
+
+<details><summary>Telang</summary>
+
+Drona, and Bhîshma, and Gayadratha, and Karna, and likewise other valiant warriors also, whom I have killed, do you kill. Be not alarmed. Do fight. And in the battle you will conquer your foes. [^telang_11_p5_n1]
+
+[^telang_11_p5_n1]: Arguna, as he could shoot with his left hand as well as the right.--Srîdhara.
+</details>

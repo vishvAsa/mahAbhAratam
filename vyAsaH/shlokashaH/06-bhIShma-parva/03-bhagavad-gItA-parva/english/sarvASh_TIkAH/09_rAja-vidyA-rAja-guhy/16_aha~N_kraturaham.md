@@ -36,3 +36,13 @@ and I am the Act of offering.
 आज्यम् ghee or clarified butter; अहम् I; अग्निः the fire; अहम् I; हुतम्
 the offering.Commentary Kratu is a kind of Vedic sacrifice.Yajna is the worship enjoined in the Smriti or the holy books laying down lay and the code of conduct.I am the Mantra; the chant with which the oblation is offered to the manes or ancestors; and the shining ones (the Devatas or gods). Hutam also means the act of offering. Aushadham All plants including rice and barley or medicine that can cure diseases. (Cf.IV.24)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am Kratu, I am Yajna, I am the oblation to the Manes, I am the product of annuals, I am the Mantra, I alone am the clarified butter, I am the (sacrificial) fire and the offering in the fire.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the Kratu, I am the Yagña, I am the Svadhâ, I the product of the herbs. I am the sacred verse. I too am the sacrificial butter, and I the fire, I the offering.
+</details>

@@ -34,3 +34,13 @@ title = "26 अथ चैनम्"
 त्वम् thou; महाबाहो mightyarmed; न not; एवम् thus; शोचितुम् to grieve;
 अर्हसि (thou) oughtest.Commentary Lord Krishna here; for the sake of argument; takes up the popular supposition. Granting that the Self is again and again born whenever a body comes into being; and again and again dies whenever the body dies; O mightyarmed (O Arjuna of great valour and strength); thou shouldst not grieve thus; because birth is inevitable to want is dead and death is inevitable to what is born. This is the inexorable or unrelenting Law of Nature.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If, however, you think that it (self) is perpetually born and perpetually dies, even then, O mighty-armed one, you ought not to grieve for it.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore knowing it to be such, you ought not to grieve, But even if you think that it is constantly born, and constantly dies, still, O you of mighty arms! you ought not to grieve thus.
+</details>

@@ -218,3 +218,8 @@ title = "72 एषा ब्राह्मी"
 त्वपलापेऽतिप्रसङ्ग इत्यर्थः। अत्रैव प्रमाणमाह **कृष्णे**ति। विमोहसि
 विमोहयसि। श्लोकार्थमुपसंहरति **तस्मा**दिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This is the state in relation to Brahman, O Partha; having attained to this he is not bewildered. Having continued in this state to the very last moment, he goes to Brahman that has no (perishable) body.
+</details>

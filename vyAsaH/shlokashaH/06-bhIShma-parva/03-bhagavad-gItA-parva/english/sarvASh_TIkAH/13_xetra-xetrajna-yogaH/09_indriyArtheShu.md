@@ -39,3 +39,8 @@ Birth is misery. Death is misery. Old age is misery. Sickness is misery.
 Birth; death; etc.; are all miseries; because they produce misery or pain.By such reflection and perception of the evil in these arises indifference to the pleasures of the body and the sensual pleasures.
 Then the mind turns within towards the innermost Self to attain knowledge of the Self. As the perception of the evil of pain in birth helps to obtain knowledge of the Self; it is spoken of as knowledge.
 </details>
+
+<details><summary>Telang</summary>
+
+Absence of vanity, absence of ostentatiousness, absence of hurtfulness, forgiveness, straightforwardness, devotion to a preceptor, purity, steadiness, self-restraint, indifference towards objects of sense, and also absence of egoism; perception of the misery and evil of birth, death, old age, and disease; absence of attachment, absence of self-identifying regard for son, wife, home, and so forth; and constant equability on the approach of (both what is) agreeable and (what is) disagreeable; unswerving devotion to me, without meditation on any one else; resorting to clean places, distaste for assemblages of men, constancy in knowledge of the relation of the individual self to the supreme, perception of the object of knowledge of the truth, this is called knowledge; that is ignorance which is opposed to this.
+</details>

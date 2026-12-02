@@ -28,3 +28,8 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 अक्षरोपासकानधिकृत्यैतदुच्यते इत्यसत्। सन्निहितसम्बन्धे सति
 व्यवहितसम्बन्धप्रहणायोगात्योमद्भक्तः स मे प्रियः इत्यादिवचनाच्च।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who wants nothing, is pure, capable, indifferent, untroubled, renouncing every undertaking becomes My devotee,—he is beloved of Me.
+</details>

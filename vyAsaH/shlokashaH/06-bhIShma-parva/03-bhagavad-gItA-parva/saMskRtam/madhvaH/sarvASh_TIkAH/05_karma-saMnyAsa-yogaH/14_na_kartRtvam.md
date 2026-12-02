@@ -17,3 +17,8 @@ title = "14 न कर्तृत्वम्"
 जीवविषयत्वे प्रभुरित्येतदसम्भवीत्यत आह **प्रभुर्ही**ति। अनेन
 विभुरित्युपपादितप्रायम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The powerful one does not confer on the world the agentship; nor does actions, nor causes the coming by of the fruits of action; but the self-existent goes on.
+</details>

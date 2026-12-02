@@ -14,3 +14,8 @@ title = "42 यच्चावहासार्थमसत्कृतोऽ�
 कारयितृत्वद्योतकः। अन्तर्णीतण्यर्थात्करोतेर्डः। अथापि
 एवमसत्कारानर्होऽप्यसत्कृतोऽसि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And what irreverence Thou hast been shown for the sake of fun, at play, in bed and seat, or at meals, supreme as Thou art, O Achyuta, all that I directly pray to Thee, the immeasurable, to pardon in me.
+</details>

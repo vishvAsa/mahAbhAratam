@@ -35,3 +35,8 @@ all; पृथिवीपते O Lord of the earth; सौभद्रः the 
 (Abhimanyu); च and महाबाहुः the mightyarmed; शङ्खान् conches; दध्मुः
 blew; पृथक् पृथक् separately.Commentary This blowing of conches announced the commencement of the battle.
 </details>
+
+<details><summary>Telang</summary>
+
+And the king of Kâsî, too, who has an excellent bow, and Sikhandin, the master of a great car, and Dhrishtadyumna, Virâta, and the unconquered Sâtyaki, and Drupada, and the sons of Draupadî, and the son of Subhadrâ, of mighty arms, blew conchs severally from all sides, O king of the earth!
+</details>

@@ -36,3 +36,13 @@ not; विजानीतः know; न not; अयम् this; हन्ति 
 It is neither the agent nor the object of the act of slaying. He who thinks I slay or I am slain with the body or the Ahamkara (ego); he does not really comprehend the true nature of the Self. The Self is indestructible. It exists in the three periods of time. It is Sat
 (Existence). When the body is destroyed; the Self is not destroyed. The body has to undergo change in any case. It is inevitable. But the Self is not at all affected by it. Verses 19; 20; 21; 23 and 24 speak of the immortality of the Self or Atman. (Cf.XVIII.17)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who thinks it (self) to be a slayer and he who thinks it is slain, both are ignorant (of the truth); it (self) neither slays nor is slain.
+</details>
+
+<details><summary>Telang</summary>
+
+He who thinks it to be the killer and he who thinks it to be killed, both know nothing. It kills not, is not killed.
+</details>

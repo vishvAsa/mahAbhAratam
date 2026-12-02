@@ -33,3 +33,13 @@ title = "24 योऽन्तःसुखोऽन्तरारामस्�
 एव even; यः who; सः that; योगी Yogi; ब्रह्मनिर्वाणम् absolute freedom or Moksha; ब्रह्मभूतः becoming Brahman; अधिगच्छति attains.Commentary Within meansin the Self. He attains Brahmanirvanam or liberation while living.
 He becomes a Jivanmukta.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He whose happinesss is within, whose rejoicing is within and whose light is within, that Yogi, established in Brahman, attains mergence in Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+The devotee whose happiness is within (himself), whose recreation is within (himself), and whose light (of knowledge) also is within (himself), becoming (one with) the Brahman, obtain the Brahmic bliss.
+</details>

@@ -49,3 +49,8 @@ title = "15 शरीरवाङ्मनोभिर्यत्कर्म"
 देह इत्युपलक्षणम्। हेतुः कारणम्। कर्म हेत्विति क्वचित्पाठः; तत्र छान्दसो
 लिङ्गव्यत्ययः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatever action the man begins to do with the body, speech and mind, be it righteous or the contrary, of that these five are the cause.
+</details>

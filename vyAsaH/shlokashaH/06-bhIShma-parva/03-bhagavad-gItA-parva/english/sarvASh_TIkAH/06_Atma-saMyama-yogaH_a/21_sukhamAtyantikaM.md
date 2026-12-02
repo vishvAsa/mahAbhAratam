@@ -36,3 +36,8 @@ transcending the senses; वेत्ति knows; यत्र where; न not; 
 even; अयम् this; स्थितः established; चलति moves; तत्त्वतः from the Reality.Commentary The Infinite Bliss of the Self (which is beyond the reach of the senses) can be grasped (realised) by the pure intellect independently of the senses. During deep meditation the senses cease to function; as they are involved into their cause; the mind. The intellect is rendered pure by the practice of Yama (selfrestriant) and Niyama
 (observances and disciplinary practices) and constant meditation.
 </details>
+
+<details><summary>Telang</summary>
+
+That (mental condition), in which the mind restrained by practice of abstraction, ceases to work; in which too, one seeing the self by the self, is pleased in the self; in which one experiences that infinite happiness which transcends the senses, and which can be grasped by the understanding only; and adhering to which, one never swerves from the truth; acquiring which, one thinks no other acquisition higher than it; and adhering to which, one is not shaken off even by great misery; that should be understood to be called devotion in which there is a severance of all connexion with pain.
+</details>

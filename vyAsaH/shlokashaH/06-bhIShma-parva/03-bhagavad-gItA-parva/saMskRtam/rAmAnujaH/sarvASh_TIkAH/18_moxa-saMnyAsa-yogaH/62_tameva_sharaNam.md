@@ -25,3 +25,8 @@ is inevitable for you who are ignorant and actuated by His Maya, but then you wi
 'He who is in the Supreme Heaven and presides over this' (Rg. S.,
 8.7.17.7); 'Now that light which shines above this Supreme Heaven' (Cha. U., 3.13.7); and 'He reaches the end of the journey, the Highest abode of Visnu' (Ka. U., 3.9).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘With all the soul, Bhārata! seek Him as (thy) Refuge. By his Grace shalt thou attain to supreme peace, and eternal state.’
+</details>

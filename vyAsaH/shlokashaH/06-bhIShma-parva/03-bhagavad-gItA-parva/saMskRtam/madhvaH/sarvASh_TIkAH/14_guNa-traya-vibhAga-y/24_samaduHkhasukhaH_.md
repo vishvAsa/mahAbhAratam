@@ -14,3 +14,8 @@ title = "24 समदुःखसुखः स्वस्थः"
 तुल्यत्ववाचिनः शब्दस्यार्थ इत्यर्थः। प्रायः सर्वानित्याद्युक्तरीत्येति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He is one to whom pleasure and pain are the same, who is unchanged, to whom a lump of earth, a piece of stone and gold are all alike, the unloved is equivalent to the loved, to whom praise of self is equivalent to censure, and who is a Dhira (full of courage).
+</details>

@@ -13,3 +13,8 @@ title = "36 अपि चेदसि"
 प्रतिपाद्यमाह **करणे**ति। येनेति करणतया निर्दिष्टमित्यर्थः। श्रेयान्।
 4।33 इत्याद्यपेक्षया पुनरिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even if thou be the worst sinner of all sinners thou shalt cross over all sin by the raft of wisdom alone.
+</details>

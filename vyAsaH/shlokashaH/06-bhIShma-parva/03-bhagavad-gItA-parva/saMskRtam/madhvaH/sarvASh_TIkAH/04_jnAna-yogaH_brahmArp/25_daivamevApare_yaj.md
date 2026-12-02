@@ -37,3 +37,8 @@ title = "25 दैवमेवापरे यज्ञम्"
 एवं तर्ह्यग्रतो जातं तं पुरुषं यज्ञं भगवन्तं प्रति बर्हिषि
 प्रौक्षन्नित्यर्थः स्यात्। स च निर्मूल इत्यत आह **उक्तं** चेति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Some that have obtained self-control perform the contemplation itself of the Deity as Yagna (sacrifice); some others make offerings to Yagna into the fire of Brahman by means of Yagna (sacrifice).
+</details>

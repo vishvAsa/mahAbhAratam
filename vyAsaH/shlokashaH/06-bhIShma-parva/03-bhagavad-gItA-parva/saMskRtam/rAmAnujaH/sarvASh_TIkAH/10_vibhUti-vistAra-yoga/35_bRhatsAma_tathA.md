@@ -16,3 +16,8 @@ title = "35 बृहत्साम तथा"
 
 10.35 Of Saman hymns, I am the Brhatsaman. Of meters, I am the Gayatri. Of seasons, I am the season of flowers (spring).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Similarly, of Sāma-chants, I am the Bṛihat-Sāma; of poetic metres, I am Gāyatrī; of months, I am Mārgaśīrsha;footnote{November-December, called the Agrahāyaṇa, or the month with which the year commenced at one time.} of seasons, I am the Flowery.footnote{April-May (Vasanta).}
+</details>

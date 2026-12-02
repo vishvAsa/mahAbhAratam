@@ -17,3 +17,8 @@ title = "23 यत्र काले"
 व्याख्यानं इत्यत आह -- **काल** इति। कुतः इत्यत आह -- **अग्न्यादेरि**ति।
 अग्निर्ज्योतिर्धूमानाम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That time wherein the Yogis going forth do not return and that wherein they, going forth, surely return,—that time I shall tell thee, O the foremost of the Bharatas.
+</details>

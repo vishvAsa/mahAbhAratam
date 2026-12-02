@@ -37,3 +37,13 @@ body; प्रसादये crave forgiveness; त्वाम् Thee; अ�
 अर्हसि (Thou) shouldst; देव O God; सोढुम् to bear.Commentary O Lord;
 take me to Thy bosom as a mother does her child. Forgive me for all tht I have hitherto spoken or done. Forgive my faults. Please overlook my past mistakes. I have done this through ignorance. Now I have come to Thee in submission. I beg Your pardon now.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore prostrating the body and bowing down to You, I entreat You, the adorable Lord, to be gracious; just as a father forgives his son, a friend his friend, and a lover his (beloved one) to please her, even so You should forgive me, O Lord.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore I bow and prostrate myself, and would propitiate you, the praiseworthy lord. Be pleased, O god! to pardon (my guilt) as a father (that of his) son, a friend (that of his) friend, or a husband (that of his) beloved.
+</details>

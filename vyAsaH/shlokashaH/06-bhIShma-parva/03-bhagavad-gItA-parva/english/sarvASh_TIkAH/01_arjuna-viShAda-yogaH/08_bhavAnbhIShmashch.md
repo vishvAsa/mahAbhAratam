@@ -34,3 +34,13 @@ Asvatthaman, and Vikarna, and Somadatta's son, the valourous;
 1.8 भवान् yourself; भीष्मः Bhishma; च and; कर्णः Karna; च and; कृपः
 Kripa; च and; समितिञ्जयः victorious in war; अश्वत्थामा Asvatthama; the son of Dronacharya; विकर्णः Vikarna; च and; सौमदत्तिः the son of Somadatta; तथा thus; एव even; च and.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Yourself, Bhishma, Karna and Kripa, the winner of battles; Asvatthāma, Vikarna and also the son of Somadatta.
+</details>
+
+<details><summary>Telang</summary>
+
+Yourself, and Bhîshma, and Karna, and Kripa the victor of (many) battles; Asvatthâman, and Vikarna, and also the son of Somadatta, and many other brave men, who have given up their lives for me, who fight with various weapons, (and are) all dexterous in battle.
+</details>

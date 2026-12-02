@@ -30,3 +30,8 @@ title = "29 आश्चर्यवत्पश्यति"
 व्याख्यातः। स्वधर्मं 2।3138 इत्यादयः श्लोका अतिरोहितार्थत्वान्न
 व्याख्याताः। एवमुत्तरत्रापि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Some one perceives Him as a wonder; likewise some one speaks of Him as a wonder; and some one hears of Him as a wonder; yet having heard, one may not know Him at all.
+</details>

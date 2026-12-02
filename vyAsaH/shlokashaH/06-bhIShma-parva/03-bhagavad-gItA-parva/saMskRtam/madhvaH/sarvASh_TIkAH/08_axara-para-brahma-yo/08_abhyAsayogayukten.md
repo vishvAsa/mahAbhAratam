@@ -25,3 +25,8 @@ title = "08 अभ्यासयोगयुक्तेन चेतसा"
 भवतीति कश्चित् (शं.) अत आह -- **दिव्यमि**ति। औणादिको यक्प्रत्ययः।
 परममिति विशेषणादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With the mind furnished with the course of constant practice and not straying to any other thing, thinking upon the most exalted divine Person,—he goeth to Him.
+</details>

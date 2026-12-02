@@ -40,3 +40,13 @@ So give up the efforts for securing happiness and comfort for this body.
 If you do not aim at Selfrealisation even after attaining a human birth;
 you live in vain you are wasting your life and you are a slayer of the Self. You will again and again be caught in the wheel of birth and death.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Not to mention virtuous Brāhmanas and devoted royal sages. Having attained this ephemeral joyless body, worship Me.
+</details>
+
+<details><summary>Telang</summary>
+
+What then (need be said of) holy Brâhmanas and royal saints who are (my) devotees? Coming to this transient unhappy world, worship me.
+</details>

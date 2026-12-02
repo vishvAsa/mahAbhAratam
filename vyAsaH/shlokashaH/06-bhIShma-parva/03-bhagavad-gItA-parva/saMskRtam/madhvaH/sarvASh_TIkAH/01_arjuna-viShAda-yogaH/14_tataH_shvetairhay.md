@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.14॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Then seated in their great chariot yoked to white horses, Mâdhava and the Pândava (Arjuna) blew their divine conches.
+</details>

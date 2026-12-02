@@ -17,3 +17,8 @@ title = "02 अधियज्ञः कथम्"
 तेनानन्तर्यलक्षणाऽपि सङ्गतिः सिद्धा तत्प्रसङ्गेनैव
 मरणकालकर्तव्याद्युपदेशात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Who is Adhiyagna in this body and how, O Madhusudana? And how at the hour of departing art Thou known by those that have controlled the mind?
+</details>

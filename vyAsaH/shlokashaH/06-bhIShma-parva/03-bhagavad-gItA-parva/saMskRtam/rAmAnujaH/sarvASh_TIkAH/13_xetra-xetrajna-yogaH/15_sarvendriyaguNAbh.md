@@ -29,3 +29,8 @@ title = "15 सर्वेन्द्रियगुणाभासं"
 'detached', namely, It is free, by nature, from attachment to the bodies of gods etc. 'Yet supporting all,' yet capable of supporting all bodies,
 such as of gods etc., as declared in the Sruti. 'It is one, is threefold ৷৷.' (Cha. U., 7.26.2). It is devoid of Gunas, i.e., by nature It is devoid of Sattva etc., and yet It is the experiencer of the Gunas' - It has the capability to experience Sattva etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Without and within the elements; unmoving and moving; being subtle, incomprehensible; it (soul) stands far and yet near.'footnote{Laotze; ‘After calling it Distant, I say it comes back to me’ p: 249. Max Muller’s Intro: to Science of Religion.}
+</details>

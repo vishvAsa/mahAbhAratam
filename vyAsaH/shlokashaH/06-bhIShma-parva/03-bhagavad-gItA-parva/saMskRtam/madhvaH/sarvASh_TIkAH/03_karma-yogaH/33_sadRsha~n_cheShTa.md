@@ -15,3 +15,8 @@ title = "33 सदृशञ् चेष्टते"
 स्वस्या इति प्रातिस्विकत्वमुच्यते इत्यत आह **प्रकृति**रिति तत्कार्यौ
 रागद्वेषौ उपलक्ष्येते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even the man of knowledge behaves in conformity with his own nature; beings go (back) to their own nature; and what shall the restraint (of mind) avail?
+</details>

@@ -43,3 +43,19 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 इत्यर्धं व्याचष्टे **तस्ये**ति। तस्याजितमनस्कस्य बन्धुरेवेत्येवार्थः।
 शत्रुवत्प्रसिद्धशत्रुरिव शत्रुत्वेऽपकारित्वे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The mind is truly the friend of that soul by whom, (by means of reason), the mind is conquered; but in the case of him who has not subdued the mind the same mind is like any other enemy on the side of the enemy.
+
+The Lord is truly the friend of that soul by whom by means of self through devotion the Lord is won; but surely the Lord alone is like unto an enemy on the side of the enemy to him who has not won the Lord by means of devotion.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" द्धरेतैव संसारात् जीवात्मानं परात्मना .  
+विष्णुर्बन्धुः सतां नित्यं परत्मा ह्यसतामरिः ..  
+तत्प्रसादजया भक्त्या जितो यस्य वशे त्विव .  
+वर्तते तस्य मित्रं स तदन्यस्य च शत्रुवत् .. " इति च .  
+परमात्मा समाहित इति वाक्यशेषात्१ .. ५ .. ६ ..
+</details>

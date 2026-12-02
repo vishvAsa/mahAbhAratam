@@ -11,3 +11,10 @@ title = "08 मय्येव मन"
 
 ॥12.8॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+On Me alone fix thy mind, in Me let your reason abide; thereafter, no doubt, thou shalt live in Me alone.
+
+i.e., attain to the state of perfect blissfulness unassailed by misery.
+</details>

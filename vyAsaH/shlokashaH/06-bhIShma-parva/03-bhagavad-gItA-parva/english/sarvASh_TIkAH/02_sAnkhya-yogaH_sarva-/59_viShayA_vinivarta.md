@@ -34,3 +34,13 @@ abstinent; देहिनः of the man; रसवर्जम् leaving the l
 (taste); अपि even; अस्य of his; परम् the Supreme; दृष्ट्वा having seen;
 निवर्तते turns away.Commentary Knowledge of the Self alone can destroy in toto the subtle Vasanas (latent tendencies) and all the subtle desires; all subtle attachments and even the longing for objects. By practising severe austerities; by abandoning the sensual objects; the objects of the senses may turn away from the ascetic but the relish or taste or longing for the objects will still remain.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From an abstemious embodied being (man) sense-objects fall off, but not the relish (for them); but even this relish of the man of steady wisdom ceases when that supreme Being is realized.
+</details>
+
+<details><summary>Telang</summary>
+
+Objects of sense draw back from a person who is abstinent; not so the taste (for those objects). But even the taste departs from him, when he has seen the Supreme.
+</details>

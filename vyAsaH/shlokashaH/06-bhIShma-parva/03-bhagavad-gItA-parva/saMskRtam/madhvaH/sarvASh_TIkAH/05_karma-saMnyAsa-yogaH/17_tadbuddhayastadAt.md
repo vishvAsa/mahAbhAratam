@@ -16,3 +16,8 @@ title = "17 तद्बुद्धयस्तदात्मानस्त�
 सत्यम् परोक्षज्ञानमपरोक्षज्ञानसाधनम् किन्तु व्यवहितम्। न हि
 श्रवणमननानन्तरमेवापरोक्षज्ञानमुत्पद्यते। इदं त्वव्यवहितसाधनमाहेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those whose thought is on Him, to whom He is the Lord, who stand firm in Him, and for whom He is the highest goal—those absolved of all sins by force of wisdom attain to the state of Non-return.
+</details>

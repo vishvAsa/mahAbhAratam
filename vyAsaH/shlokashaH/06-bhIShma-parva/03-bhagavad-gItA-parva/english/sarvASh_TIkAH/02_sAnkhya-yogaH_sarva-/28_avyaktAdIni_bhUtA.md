@@ -37,3 +37,13 @@ what; परिदेवना grief.Commentary The physical body is a combinati
 (delusion). Just as planks unite and separate in a river; just as pilgrims unite and separate in a public inn; so also fathers; mothers;
 sons and brothers unite and separate in this world. This world is a very big public inn. People unite and separate.There is no pot in the beginning and in the end. Even if you see the pot in the middle; you should think and feel that it is illusory and does not really exist. So also there is no body in the beginning and in the end. That which does not exist in the beginning and in the end must be illusory in the middle also. You must think and feel that the body does not really exist in the middle as well.He who thus understands the nature of the body and all human relationships based on it; will not grieve.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Beings, O descendant of Bharata, have the Unmanifest as their beginning, are manifest in the middle, and have their dissolution in the Unmanifest itself; so why lament for them?
+</details>
+
+<details><summary>Telang</summary>
+
+The source of things, O descendant of Bharata! is unperceived; their middle state is perceived; and their end again is unperceived. What (occasion is there for any) lamentation regarding them?
+</details>

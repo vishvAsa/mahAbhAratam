@@ -36,3 +36,8 @@ hari (Krishna), showed to Arjuna His supreme form as the Lord.
 पार्थाय to Arjuna; परमम् Supreme; रूपम् form; ऐश्वरम्
 Sovereign.Commentary King This verse is addressed by Sanjaya to Dhritarashtra.Supreme Form The Cosmic Form.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said: O king, having spoken thus, Hari, the great lord of Yoga, next showed to Pārtha the supreme divine form.
+</details>

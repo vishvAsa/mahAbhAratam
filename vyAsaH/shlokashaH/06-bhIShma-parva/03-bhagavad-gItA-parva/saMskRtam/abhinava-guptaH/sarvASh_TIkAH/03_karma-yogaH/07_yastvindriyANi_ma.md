@@ -11,3 +11,9 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 
 3.7 Yas tu etc. When actions are being performed \[by him\], there is no loss of his knowledge. For, when the mind does not function, he does his work like a machine-man. Therefore -
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।  
+कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ७ ॥
+</details>

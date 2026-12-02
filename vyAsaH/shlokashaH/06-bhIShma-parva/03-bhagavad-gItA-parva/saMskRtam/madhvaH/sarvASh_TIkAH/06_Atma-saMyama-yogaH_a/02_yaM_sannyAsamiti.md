@@ -21,3 +21,8 @@ title = "02 यं सन्न्यासमिति"
 कामाद्युपलक्षणत्वाद्योगशब्दस्य
 ज्ञानोपायरूपमुख्ययोगार्थत्वान्नानुपपत्तिरिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What they call Sanyasa, know that, O Pandava, to be Yoga; for no one that has not eschewed wish becomes a Yogin
+</details>

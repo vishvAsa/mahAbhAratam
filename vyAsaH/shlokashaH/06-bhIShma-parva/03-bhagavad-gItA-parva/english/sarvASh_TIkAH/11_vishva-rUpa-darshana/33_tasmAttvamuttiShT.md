@@ -36,3 +36,13 @@ obtain; जित्वा having conered; शत्रून् enemies; भु
 the kingdom; समृद्धम् the unrivalled; मया by Me; एव even; एते these;
 निहताः have been slain; पूर्वम् before; एव even; निमित्तमात्रम् a mere instrument; भव be; सव्यसाचिन् O ambidexterous one.Commentary Be thou merely an apparent or nominal cause. I have already killed them in advance. I have destroyed them long ago.Fame People will think that Bhishma; Drona and the other great warriors whom even the gods cannot kill have been defeated by you and so you will obtain great fame. Such fame is due to virtuous Karma only.Satrun Enemies such as Duryodhana.Savyasachi Arjuna who could shoot arrows even with the left hand.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore arise and attain fame, and conquering your enemies, enjoy a flourishing kingdom. By Me alone have these been killed already, O Savyasāchin (Arjuna), you be merely an instrument.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, be up, obtain glory, and vanquishing (your) foes, enjoy a prosperous kingdom. All these have been already killed by me. Be only the instrument, O Savyasâkin!
+</details>

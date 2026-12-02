@@ -35,3 +35,19 @@ worships; यः who; माम् Me; सः he; मे to Me; युक्त�
 Aditya; etc.The inner self merged in Me The mind absorbed in Me;
 (Cf.VI.32);(This chapter is known by the names Atmasamyama Yoga and Adhyatma Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the sixth discourse entitledThe Yoga of Meditation.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of all Yogis even, he who, possessed of faith, worships Me with his mind absorbed in Me, is in My opinion the greatest.
+</details>
+
+<details><summary>Telang</summary>
+
+And even among all devotees, he who, being full of faith, worships me, with his inmost self intent on me, is esteemed by me to be the most devoted. [^telang_6_p5_n1] [^telang_6_p5_n2] [^telang_6_p5_n3]
+
+[^telang_6_p5_n1]: Kings or emperors,' says Madhusûdana.
+
+[^telang_6_p5_n2]: I. e. final emancipation.
+
+[^telang_6_p5_n3]: 'As Arguna himself,' says Madhusûdana, 'receives instruction in knowledge, though he comes to the battle-field without any such object; hence it was said before, "nothing is here abortive."' See p. 47.
+</details>

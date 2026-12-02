@@ -24,3 +24,10 @@ title = "02 अधश्चोर्ध्वम्"
 
 15.2 The 'secondary roots' of this tree having the main roots in the world of Brahman and its crest in men ramify below in the world of men. They bind them according to their Karma. The meaning is that the effects of acts causing bondag become roots in the world of men. For, the effect of actions done in the human state brings about the further condition of men, beasts etc., down below, and of divinities etc., up above.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+1½. 'Below as well as above, do its branches spread nourished by the Guṇasfootnote{Or qualities or properties of matter, Satvam &c., (note 1, p: 67.)}; its sprouts (are) the sense objects.'
+
+'Below, in the world of men, do stretch its karma-bound rootlets'.
+</details>

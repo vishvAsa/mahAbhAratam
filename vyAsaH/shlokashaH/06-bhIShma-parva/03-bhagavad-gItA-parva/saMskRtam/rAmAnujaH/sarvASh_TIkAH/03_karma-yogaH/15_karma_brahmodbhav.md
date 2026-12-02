@@ -37,3 +37,8 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 'Brahman' teaches that activity is produced by the physical body which is of the nature of the modification of Prakrti. The 'Brahman' arises from the imperishable self. Here the term, 'imperishable', indicates the individual self. The physical body, which is inhabited by the self who is satisfied by food and drink, is fit for action; hence the physical body which constitutes the instrument of activity is said to be from the imperishable. Therefore the 'all-pervading Brahman' means here the bodies of all persons of diverse kinds which are the products of Prakrti which comprises all material entities, and is hence all-pervading. They,
 the bodies, are established in sacrifice. The meanig is that the bodies have roots in sacrifice.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Know that body (brahma) gives forth action ; from akshara (the Imperishable=ātmā) comes body. Hence the all-obtaining body is necessary for Yajña.'
+</details>

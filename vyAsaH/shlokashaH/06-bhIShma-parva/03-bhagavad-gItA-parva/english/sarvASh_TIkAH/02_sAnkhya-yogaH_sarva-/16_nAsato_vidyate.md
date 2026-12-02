@@ -37,3 +37,13 @@ Through his Jnanachakshus or the eye of intuition; he directly cognises the Self
 AstiBhatiPriya or Satchidananda or ExistenceKnowledgeBliss Absolute.
 Hence he is a Tattvadarshi or a knower of the Truth or the Essence.What is changing must be unreal. What is constant or permanent must be real.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The unreal has no existence, and the real has no non-existence; the conclusion about both these has been seen by the knowers of Truth.
+</details>
+
+<details><summary>Telang</summary>
+
+There is no existence for that which is unreal; there is no non-existence for that which is real. And the (correct) conclusion about both is perceived by those who perceive the truth.
+</details>

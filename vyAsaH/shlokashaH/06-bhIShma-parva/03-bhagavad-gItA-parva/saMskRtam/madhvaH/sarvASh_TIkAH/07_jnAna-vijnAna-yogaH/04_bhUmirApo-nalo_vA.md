@@ -18,3 +18,8 @@ title = "04 भूमिरापोऽनलो वायुः"
 अहङ्कारेऽहङ्कारशब्दार्थेऽन्तर्भावः। कार्यवाचिनाऽहङ्कारशब्देन कारणस्य
 महतोऽप्युलक्षणमेव न त्वभाव इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Earth, Water, Fire, Air, Ether, the Mind, Thought, and Ahankara, these indeed are the eight forms into which this, My Prakriti, is divided.
+</details>

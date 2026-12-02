@@ -11,3 +11,8 @@ title = "07 प्रवृत्तिञ् च"
 
 ॥16.7॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Asura people know neither what to follow nor what to abstain from; there is in them no purity, no conduct, no truth.
+</details>

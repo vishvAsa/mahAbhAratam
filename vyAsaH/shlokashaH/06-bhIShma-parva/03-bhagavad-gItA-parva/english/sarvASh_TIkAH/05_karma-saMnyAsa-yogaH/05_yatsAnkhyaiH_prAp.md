@@ -36,3 +36,13 @@ sees.Commentary Those who have renounced the world and are treading the path of 
 and Nididhyasana (constant and profound meditation) they attain to Moksha or Kaivalya directly. Karma Yogis who do selfless service; who perform their duties without expectation of the fruits and who dedicate their actions as offerings unto the Lord also reach the same state as is attained by Sankhyas indirectly through the purification of their heart and renunciation and the conseent dawn of the knowledge of the Self.
 That man who sees that Sankhya and Yoga are one; as leading to the same result; sees rightly. (Cf.XIII.24;25V.2)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That status which is attained by men of knowledge is also attained by men of (selfless) action; he sees (truly) who sees the way of knowledge and that of (selfless) action as one.
+</details>
+
+<details><summary>Telang</summary>
+
+The seat which the sânkhyas obtain is reached by the yogas also. He sees (truly), who sees the sânkhya and yoga as one.
+</details>

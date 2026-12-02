@@ -14,3 +14,8 @@ title = "07 सर्वभूतानि कौन्तेय"
 **ज्ञाने**ति। प्रलयादीति तत्कारणत्वम्;प्रकृतिं स्वामवष्टभ्य \[9।8\],इति
 वचनात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+During dissolution, all beings, O Kaunteya, go into Prakriti who is Mine; at the beginning of Kalpa I again bring them out in various forms.
+</details>

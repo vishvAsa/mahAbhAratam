@@ -40,3 +40,13 @@ latent tendencies; and renunciation of the fruits of all actions;
 through the practice of dispassion; control of the mind and the senses;
 etc. (Cf.VII.14)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Its form as such is not experienced here, nor its end nor its beginning nor its continuity. Having severed this deep-rooted Ashvattha tree with the strong weapon of non-attachment, one should next seek that goal reaching which they do not return, saying, "I seek refuge in that primordial Purusha from whom this eternal process has sprung."
+</details>
+
+<details><summary>Telang</summary>
+
+Its form is not thus known here, nor (its) end, nor beginning, nor support.
+</details>

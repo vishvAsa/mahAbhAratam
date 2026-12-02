@@ -11,3 +11,23 @@ title = "37 श्री भगवानुवाच"
 
 3.37 Kama esah etc. A total absence of difference among these two (desire and wrath) is indicated by the word esah 'this' twice uttered. These desire and wrath are ever interrelated and remain in an inseparable mutual co-existence. Hence \[the Lord\] well describes them only as identical. This is a swallower i.e., a devouer of the morsel of festival i.e., the happiness. The wrath alone is a bestower of sins as it is the cause of great sins. This is man of intelligence should view to be an enemy.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अत्र उत्तरं भगवानुवाच
+
+काम एष क्रोध एष रजोगुणसमुद्भवः ।  
+महाशनो महापाप्मा विद्धयेनमिह वैरिणम् ॥ ३७ ॥
+
+येन प्रयुक्तोऽयमुक्तस्वरूपानाद्यविद्यादिक्लेशपाशपरवशः  
+पुरुषः *?पमाचरति, स एष कामः  
+परिणामविरसक्षणिकसुखलवसा*?नभूतविषयोन्मुखः संकल्पः,  
+एष एव चेतनाचेतनरूपप्रतिपक्ष*?तिहन्यमानत्वात् क्रोधः  
+तदुपघातप्रवृत्तिहेतुर्द्वेषः सम्पद्यते । तो?ऽयमिच्छाद्वेषात्मको  
+दोषो रजोगुणसमुद्भवः रजोगुणात्  
+विषयसुखाभिलाषात्मकरागद्वेषहेतोः प्रकृतिधर्मात् समुद्भवति,  
+अत एव महाशनः उत्तरोत्तरविवर्धमानगर्वत्वात्  
+महदपर्यवसितमशनं विषयहरणलक्षणोऽभ्यवहारो यस्य स  
+तथा; ततश्च सर्वस्य तस्य भोगस्य दुःखैकविपाकत्वात् महापाप्मा  
+गुरुतरपाकमयो दुर्गतिहेतुत्वात् । तदेवंविधम् इह संसारे वैरिणं
+</details>

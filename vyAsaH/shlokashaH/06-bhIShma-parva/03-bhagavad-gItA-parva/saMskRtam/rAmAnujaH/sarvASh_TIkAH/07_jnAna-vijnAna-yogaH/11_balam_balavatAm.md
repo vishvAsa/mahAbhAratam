@@ -16,3 +16,8 @@ title = "11 बलम् बलवताम्"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+And, of the strong, I am the strength, divorced from lust and love. And desire, unconflicting with virtue (dharma), I am, O Chief of Bhāratas!'
+</details>

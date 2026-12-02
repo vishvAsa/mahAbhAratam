@@ -65,3 +65,8 @@ title = "18 अन्तवन्त इमे"
 प्रकृतेऽपि। स्व आत्मा रूपं यस्याः सा स्वरूपा। चिद्रूपत्वात् स्वरूपत्वं
 स्वरूपत्वान्नित्यत्वम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Destructible are these bodies of the eternal (souls) who are dwellers in body, who are indestructible and (like unto the) immeasurable; therefore do thou fight, Bhārata.
+</details>

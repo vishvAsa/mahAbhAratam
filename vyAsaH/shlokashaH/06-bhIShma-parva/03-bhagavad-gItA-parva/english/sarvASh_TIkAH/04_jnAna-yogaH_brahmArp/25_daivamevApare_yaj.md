@@ -37,3 +37,13 @@ offer as sacrifice.Commentary Some Yogis who are devoted to Karma Yoga perform s
 (Aparoksha Anubhuti) that the individual soul is identical with Brahman.
 This is the highest Yajna. Those who are established in Brahman; those who have realised their oneness with the Supreme Soul or Paramatma perform this kind of sacrifice. This is superior to all other sacrifices.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sacrifices to the gods alone other (Karma-) Yogins resort to. (Still) others offer the sacrifice by way of a sacrifice in the fire of Brahman alone.
+</details>
+
+<details><summary>Telang</summary>
+
+Some devotees perform the sacrifice to the gods, some offer up the sacrifice by the sacrifice itself in the fire of Brahman.
+</details>

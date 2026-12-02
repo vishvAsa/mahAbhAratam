@@ -59,3 +59,8 @@ title = "54 स्थितप्रज्ञस्य का"
 प्रकाशन्ते। न च प्रश्नाकरणे तदुपनिबन्धनं सम्भवतीति भावः।
 एतेनमोहादिस्त्वभिभवादेः इत्येतत्प्रपञ्चितं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Of him whose wisdom is mature and who is in meditation, what is the description, O Kesava? He whose perception has become steadfast, what should he talk about, what should he sit at, what should he go to?
+</details>

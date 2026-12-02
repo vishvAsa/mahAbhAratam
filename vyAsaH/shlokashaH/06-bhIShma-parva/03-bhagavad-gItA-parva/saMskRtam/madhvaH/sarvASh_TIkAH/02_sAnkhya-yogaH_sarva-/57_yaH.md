@@ -13,3 +13,8 @@ title = "57 यः"
 ॥2.57॥ वीतरागभयक्रोधः 2।56 इत्युक्तत्वान्न द्वेष्टीति पुनरुक्तिरित्यत
 आह  **सर्वत्रे**ति। सकारणकद्वेषवर्जितत्वमत्रोच्यत इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is on every side without strong attachments, neither rejoices at nor abhors whatever may hap, auspicious or inauspicious; (good or bad), of such a one wisdom becomes established (steadfast).
+</details>

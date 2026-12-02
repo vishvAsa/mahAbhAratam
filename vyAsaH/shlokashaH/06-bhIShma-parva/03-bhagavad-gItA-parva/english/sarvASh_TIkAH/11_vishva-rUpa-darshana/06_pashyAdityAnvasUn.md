@@ -33,3 +33,13 @@ title = "06 पश्यादित्यान्वसून्रुद्�
 many; अदृष्टपूर्वाणि never seen before; पश्य see; आश्चर्याणि wonders;
 भारत O Bharata.Commentary Adityas; Vasus; Rudras and Maruts have already been described in the previous chapter.Not these alone Behold also many other wonders never seen before by you or anybody else in this world.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+See the Ādityas, the Vasus, the Rudras, the two Asvins and the Maruts ; see many wonderful (forms) never seen before, O descendant of Bharata.
+</details>
+
+<details><summary>Telang</summary>
+
+See the Âdityas, Vasus, Rudras, the two Asvins, and Maruts likewise. And O descendant of Bharata! see wonders, in numbers, unseen before.
+</details>

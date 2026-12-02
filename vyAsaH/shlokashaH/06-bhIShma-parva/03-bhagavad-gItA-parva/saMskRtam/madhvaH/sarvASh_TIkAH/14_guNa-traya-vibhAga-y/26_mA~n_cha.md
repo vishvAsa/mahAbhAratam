@@ -23,3 +23,8 @@ title = "26 माञ् च"
 सुबन्तमात्रस्योपपदस्यानुवृत्तेः। वत्यर्थस्य च वृत्तावन्तर्भावात्।
 मयूरव्यंसकादिवत्। वत्यर्थश्च प्रियत्वमिति तदुक्तमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who worships Me also by means of unswerving devotion overcomes these Gunas and becomes fit to attain to the state of Brahman, (or to attain the state of being in Brahman).
+</details>

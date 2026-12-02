@@ -39,3 +39,13 @@ centred (in the Self); मन्येत should think; तत्त्ववि
 smelling; अश्नन् eating; गच्छन् going; स्वपन् sleeping; श्वसन्
 breathing.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man of selfless action, who knows the Truth, thinks, 'I am not doing anything,' even while seeing, hearing, touching, smelling, eating, going, sleeping, breathing, speaking, excreting, grasping, and opening and closing of the eyelids, believing that the senses rest in the sense-objects.
+</details>
+
+<details><summary>Telang</summary>
+
+The man of devotion, who knows the truth, thinks he does nothing at all, when he sees, hears, touches, smells, eats, move-b, sleeps, breathes, talks, throws out, takes, opens or closes the eyelids; he holds that the senses deal with the objects of the senses.
+</details>

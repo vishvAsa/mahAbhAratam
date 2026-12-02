@@ -37,3 +37,13 @@ dullwitted); कृत्स्नवित् man of perfect knowledge; न not
 should unsettle.Commentary The ignorant people do action with the expectation of fruits. The wise people who have the knowledge of the Self should not distract the faith or conviction or belief of such ignorant persons. If they unsettle their minds they will give up actions and become victims of inertia. They will lead an idle life. They should be encouraged by the wise to do actions of the Sakama type (actions for the sake of their fruits) in the beginning. The wise ones should turn the minds of the ignorant by giving them gradual instructions on Karma Yoga (Yoga of selfless; desireless action) and its benefits; viz.;
 purification of the heart that leads to the attainment of Selfrealisation.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Being deluded by the constituents of Prakriti (Nature), people get attached to the senses and their functions. He who knows everything should not unsettle these people who are dull-witted and imperfect in knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+But those who are deluded by the qualities of nature form attachments to the actions of the qualities. A man of perfect knowledge should not shake these men of imperfect knowledge (in their convictions).
+</details>

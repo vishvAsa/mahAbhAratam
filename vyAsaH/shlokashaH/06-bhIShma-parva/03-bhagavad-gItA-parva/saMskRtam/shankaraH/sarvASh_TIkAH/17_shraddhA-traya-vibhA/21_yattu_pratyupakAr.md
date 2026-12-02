@@ -58,3 +58,14 @@ considered to be; rajasam, born of rajas.
 
 यत्त्विति। यत्तु प्रत्युपकारार्थं दीयते, यत्पुनः फलमुद्दिश्य वा दीयते, यच्च परिक्लिष्टं यथा तथा दीयते, तद्दानं राजसमुदाहृतम्। अदृष्टं स्वर्गादिरूपम्॥२१॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And that gift which is given with a view to a return of the good, or looking for the fruit, or reluctantly, that gift is held to be Râjasic.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत्त्विति । अयं तु समये मां प्रत्युपकरिष्यतीति प्रत्युपकारार्थं पुनरस्य दानस्येदमहामुत्रसुखप्रापकं भवेदिति फलमुद्दिश्य वा परिक्लिष्टं दुःखान्वितं यद्दीयते तद्दानं राजसमुदाहृतम् ।  
+तामसं दानं व्यनक्ति—
+</details>

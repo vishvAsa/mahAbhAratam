@@ -37,3 +37,13 @@ Brahmanas; तेन by that; वेदाः Vedas; च and; यज्ञाः
 With Om or Om Tat Sat all acts of sacrifice; study of sacred scriptures;
 spiritual discipline and meditation are commenced. If the doer of sacrifices remembers either of these Mantras all obstacles that stand in the way of success of the sacrifices are removed.Om Tat Sat has been declared to be the triple designation of Brahman in the Vedanta by the knowers of Brahman. The power of creation that lies in the Creator emanates from this Mantra. When He meditated inwardly on the meaning of this Mantra and repeated the threefold word; He acired the power to create. Then He created the Brahmanas; gave them the Vedas to be their guide and directed them to perform sacrifices and other rites.Puraa Of old At the beginning of creation by the Prajapati.Brahman here means the Veda.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+'Om Tat Sat'—this is considered to be the threefold designation of Brahman. By that were fashioned, of old, the Brāhmaṇas, the Vedas and sacrifices.
+</details>
+
+<details><summary>Telang</summary>
+
+Om, Tad, and Sat, this is said (to be) the threefold designation of the Brahman. By that, the Brâhmanas and the Vedas and sacrifices were created in olden times.
+</details>

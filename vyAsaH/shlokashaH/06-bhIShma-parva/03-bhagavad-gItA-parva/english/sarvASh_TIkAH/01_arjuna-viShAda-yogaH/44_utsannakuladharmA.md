@@ -32,3 +32,13 @@ title = "44 उत्सन्नकुलधर्माणाम्"
 1.44 उत्सन्नकुलधर्माणाम् whose family religious practices are destroyed;
 मनुष्याणाम् of the men; जनार्दन O Janardana; नरके in hell; अनियतं for unknown period; वासः dwelling; भवति is; इति thus; अनुशुश्रुम we have heard.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Persons whose family traditions are destroyed, O Janārdana, are doomed to live perpetually in hell; thus have we heard.
+</details>
+
+<details><summary>Telang</summary>
+
+And O Ganârdana! we have heard that men whose family-rites are subverted, must necessarily live in hell.
+</details>

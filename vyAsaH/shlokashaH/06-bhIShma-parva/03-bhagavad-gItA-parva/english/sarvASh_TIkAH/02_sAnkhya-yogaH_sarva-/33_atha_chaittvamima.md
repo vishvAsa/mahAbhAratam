@@ -35,3 +35,13 @@ then, forsaking your own duty and fame, you will incur sin.
 अवाप्स्यसि shall incur.Commentary The Lord reminds Arjuna of the fame he had already earned and which he would now lose if he refused to fight.
 Arjuna had acired great fame by fighting with Lord Siva. Arjuna proceeded on a pilgrimage to the Himalayas. He fought with Siva Who appeared in the guise of a mountaineer (Kirata) and got from Him the Pasupatastra; a celestial weapon.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If, however, you do not fight this righteous battle, then failing in your duty and losing your reputation, you will incur sin.
+</details>
+
+<details><summary>Telang</summary>
+
+But if you will not fight this righteous battle, then you will have abandoned your own duty and your fame, and you will incur sin.
+</details>

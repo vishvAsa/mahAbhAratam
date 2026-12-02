@@ -13,3 +13,8 @@ title = "27 यत्करोषि यदश्नासि"
 पूर्वमेवोक्तत्वाद्व्यर्थमुत्तरमित्यत आह -- **अत** इति। सामान्यमुक्त्वा
 विशेषे निगमनमेतदिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatsoever thou dost, whatsoever thou eatest, whatsoever thou offerest into the fire, whatsoever thou givest, whatsoever thou practisest as austerity, O Kunti's son, that do thou resign to Me.
+</details>

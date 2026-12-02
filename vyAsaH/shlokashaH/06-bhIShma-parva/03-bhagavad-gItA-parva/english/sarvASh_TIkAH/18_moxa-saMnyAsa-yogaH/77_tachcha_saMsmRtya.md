@@ -33,3 +33,13 @@ title = "77 तच्च संस्मृत्य"
 rejoice; च and; पुनः again; पुनः again.Commentary Form The Cosmic Form.
 (Cf.XI)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And as I repeatedly recall that most wonderful form of Hari, great is my wonder, O king, and I rejoice again and again.
+</details>
+
+<details><summary>Telang</summary>
+
+And remembering and (again) remembering that excessively wonderful form of Hari also, great is my amazement, O king! and I rejoice over and over again.
+</details>

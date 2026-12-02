@@ -18,3 +18,8 @@ title = "27 नैते सृती"
 चानुष्ठायेत्याकारस्थाने क्वचिदीकारो लेखकदोषेण पतितः।
 मूलपुस्तकेष्वदर्शनात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Partha, no yogi knowing these courses becomes bewildered ; therefore, at all times be thou constant in Yoga, O Arjuna.
+</details>

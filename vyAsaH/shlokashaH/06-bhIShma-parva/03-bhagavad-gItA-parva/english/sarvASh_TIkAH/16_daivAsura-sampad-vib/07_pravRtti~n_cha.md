@@ -38,3 +38,13 @@ also; च and; आचारः (right) conduct; न not; सत्यम् trut
 unjust and impure. They do not know what actions they should do in order to attain the goal of life or end of human existence; nor from what actions they should refrain to ward off,evil.Those who are endowed with demoniacal alities are sunk in the mire of ignorance. They are totally ignorant of what is prescribed or what is prohibited action. They have not the least idea of what purity or cleanliness is. Their actions are crooked. They know neither right Pravritti nor right Nivritti. They have no idea of virtue or vice or of scriptural injunctions or prohibitions.
 They will never speak loving words. They are hypocrites and liars.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Persons of a demoniac nature do not know what to do and what to refrain from; they have neither purity nor good conduct nor truth.
+</details>
+
+<details><summary>Telang</summary>
+
+Demoniac persons know not action or inaction, neither purity nor yet (correct) conduct nor veracity are in them.
+</details>

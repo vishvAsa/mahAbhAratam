@@ -20,3 +20,8 @@ title = "29 सर्वभूतस्थमात्मानं"
 पुराणसमाख्यानादित्याह **तच्चे**ति। सर्वत्र समदर्शनः इत्यस्योक्तार्थतां
 गीतासम्मत्योपपादयति **सममि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He whose mind is given to contemplation, who equally perceives the Lord in everything, sees the Lord abiding in all beings and all beings abiding in the Lord.
+</details>

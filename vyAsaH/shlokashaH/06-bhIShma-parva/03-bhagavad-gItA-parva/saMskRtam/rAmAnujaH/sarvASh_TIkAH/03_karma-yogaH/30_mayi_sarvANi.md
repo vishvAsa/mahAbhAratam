@@ -228,3 +228,8 @@ title = "30 मयि सर्वाणि"
 'Him who is the supreme and great Lord of lords, Him the Supreme
 Divinity of divinities' (Sve. U., 6.7), 'The Lord of the Universe' (Tai. Na., 11.3), 'The Supreme Ruler of rulers' (Sve. U., 6.6-7). Isvaratva is the same as Sesitva, which means controllership. Sri Krsna declares that this alone is the essential meaning of the Upanisads:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘With mind, ātmā-absorbed, rest all works in Me. Rid of desire and ‘my-ness’, and of (mental) fever, fight.,
+</details>

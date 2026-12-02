@@ -36,3 +36,13 @@ success; यजन्ते sacrifice; इह in this world; देवताः 
 ickly; हि because; मानुषे in the human; लोके (in the) world; सिद्धिः
 success; भवति is attained; कर्मजा born of action.Commentary It is very difficult to attain to the knowledge of the Self or Selfrealisation. It demans perfect renunciation. The aspirnat should possess the four means and many other virtues; and practise constant and intense meditaion. But worldly success can be attained ickly and easily.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+People seeking the fruit of actions worship the gods in this world; for in this world of men the fruit of action comes quickly.
+</details>
+
+<details><summary>Telang</summary>
+
+Desiring the success of actions, men in this world worship the divinities, for in this world of mortals, the success produced by action is soon obtained.
+</details>

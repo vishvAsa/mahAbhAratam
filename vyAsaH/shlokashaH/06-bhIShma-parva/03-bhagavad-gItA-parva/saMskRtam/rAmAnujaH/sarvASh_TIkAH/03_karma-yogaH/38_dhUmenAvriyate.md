@@ -16,3 +16,8 @@ title = "38 धूमेनाव्रियते"
 
 3.38 As a fire is enveloped by smoke, as a mirror by dust and as an embryo by the membrance, so are the embodied beings covered by this desire. Sri Krsna teaches the mode of this envelopement:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Like the fire enveloped by smoke, the mirror by stain, and the embryo by the amnion, so is this (world) wrapped in it (lust).'
+</details>

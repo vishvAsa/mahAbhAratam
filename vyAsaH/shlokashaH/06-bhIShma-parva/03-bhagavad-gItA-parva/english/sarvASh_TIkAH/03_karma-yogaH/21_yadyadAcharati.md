@@ -34,3 +34,13 @@ only; इतरः the other; जनः people; सः he (that great man); य�
 प्रमाणम् standard (authority; demonstration); कुरुते does; लोकः the world (people); तत् that; अनुवर्तते follows.Commentary Man is a social animal. He is an imitating animal too. He takes his ideas of right and wrong from those whom he regards as his moral superior. Whatever a great man follows; the same is considered as an authority by his followers.
 They try to follow him. They endeavour to walk in his footsteps.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever a great man does others also copy; that which he accepts as authority, people only follow.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever a great man does, that other men also do. And people follow whatever he receives as authority.
+</details>

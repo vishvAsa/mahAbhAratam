@@ -24,3 +24,8 @@ title = "03 तेजः क्षमा"
 'Fortitude' is the sense of determination to do one's own duty even under conditions of great danger. 'Purity' is fitness of the body and the mind as prescribd in the scriptures for the performance of sacred deeds. 'Freedom from hatred' is non-interference with others, viz.,
 absence of interference in the actions of others according to their wish. 'Over-pride' (Atimanita) is having unbridled self-esteem; freedom from misplaced pride is meant here. These are the virtues that are found in one who is born for the 'divine destiny.' The destiny associated with the divinities is divine. The divinities are those who are devoted to carry out the ;ndments of the Lord. It is their destiny. It is obedience to the ;ndments of the Lord. The meaning is that these are endowments in those who are born with a tendency or disposition towards them and seek to attain their fulfilment.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Lustre, forgiveness, fortitude, cleanliness, non-interference, absence of self-esteem ;—(these), Bhārata! become his who is born of the Divine kind ;
+</details>

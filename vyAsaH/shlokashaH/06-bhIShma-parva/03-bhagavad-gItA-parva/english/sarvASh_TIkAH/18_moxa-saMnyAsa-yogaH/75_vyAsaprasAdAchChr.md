@@ -34,3 +34,13 @@ title = "75 व्यासप्रसादाच्छ्रुतवान�
 from the Lord of Yoga; कृष्णात् from Krishna; साक्षात् directly; कथयतः
 declaring; स्वयम् Himself.Commentary Through the grace of Vyasa By obtaining the divine eye from him.Yoga This dialogue between Krishna and Arjuna; I have heard it direct from Him. This dialogue is called Yoga because it treats of Yoga and it leads to the attainment of union with the Lord.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Through the grace of Vyāsa I have heard this supreme and secret Yoga direct from Sri Krishna, the Lord of Yoga, as He declared it Himself.
+</details>
+
+<details><summary>Telang</summary>
+
+By the favour of Vyâsa, I heard this highest mystery, (this) devotion, from Krishna himself, the lord of the possessors of mystic power, who proclaimed it in person.
+</details>

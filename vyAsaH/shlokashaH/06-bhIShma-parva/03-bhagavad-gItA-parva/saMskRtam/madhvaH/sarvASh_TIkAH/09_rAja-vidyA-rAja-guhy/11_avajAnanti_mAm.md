@@ -48,3 +48,8 @@ title = "11 अवजानन्ति माम्"
 ब्रह्मेति मोक्षधर्मवाक्यं प्रमाणं पुरोहितादिदेवनिकायास्त्वदधीना
 इत्यर्थः। ब्रह्मेति द्विरुक्तिरादरार्था।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The deluded souls neglect Me as having assumed human form, not knowing My true nature, Supreme eternal, great and perfect.
+</details>

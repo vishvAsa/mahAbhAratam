@@ -42,3 +42,13 @@ Entering is knowing or beoming That. Entering is the attainment of Selfknowledge
 Knowing and entering are synonymous terms. It is very difficult to understand or comprehend transcendental spiritual matters. The teachers use various terms or expressions; analogies; similes; parables; stories;
 etc. to make the aspirant grasp the matter clearly and lucidly. Words are imperfect and languages are defective. They cannot fully express the inner spiritual experiences. The teacher somehow or other expresses to the students or aspirants these spiritual ideas. The aspirant himself will have to realise the Self. That is beyond the reach of words of expressions or analogies of similes. How can there be similes for that nondual Brahman These words are a sort of help or prop for the aspirants to lean upon in the beginning to understand spiritual matters. When he realises the Self; these words are of no value to him. He himself becomes an embodiment of knowledge.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By devotion he knows Me truly, how much and what I am. Then, having known Me truly, he forthwith enters into Me.
+</details>
+
+<details><summary>Telang</summary>
+
+By (that) devotion he truly understands who I am and how great. And then understanding me truly, he forthwith enters into my (essence).
+</details>

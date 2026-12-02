@@ -39,3 +39,8 @@ stand here in battle, having renounced life and wealth.
 these; अवस्थिताः stand; युद्धे in battle; प्राणान् life; त्यक्त्वा
 having abandoned; धनानि wealth; च and.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+They for whose sake we desire sovereignty, enjoyments and pleasures, are gathered here for battle, giving up (their) lives and wealth.
+</details>

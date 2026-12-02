@@ -38,3 +38,13 @@ whatever; उक्तम् said; हे कृष्ण O Krishna; हे य�
 this; मया by me; प्रमादात् from carelessness; प्रणयेन due to love; वा
 or; अपि even.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever I, not knowing the greatness and this form of Yours, may have said to You importunately, out of ignorance or affection, addressing You as, O Krishna, O Yādava, O friend, regarding You as my friend, and in whatever way you may have been slighted out of fun at sport, in bed, on the seat, or in eating, either alone or in company—all that, O Achyuta, I entreat You, the incomprehensible one, to forgive.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever I have said contemptuously,--for instance, 'O Krishna!' 'O Yâdava!'
+</details>

@@ -34,3 +34,14 @@ title = "33 योऽयं योगस्त्वया"
 not; पश्यामि see; चञ्चलत्वात् from restlessness; स्थितिम् continuance;
 स्थिराम् steady.Commentary As the mind is restless; impetuous and unsteady I find it difficult to practise this Yoga of eanimity declared by Thee. O my Lord; I cannot have steady concentration of the mind; as it wanders here and there in the twinkling of an eye.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: For this Yoga that you have described as equanimity, O slayer of Madhu (Sri Krishna), I do not see any permanence, owing to restlessness (of the mind).
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+I cannot see, O destroyer of Madhu! (how) the sustained existence (is to be secured) of this devotion by means of equanimity which you have declared-in consequence of fickleness.
+</details>

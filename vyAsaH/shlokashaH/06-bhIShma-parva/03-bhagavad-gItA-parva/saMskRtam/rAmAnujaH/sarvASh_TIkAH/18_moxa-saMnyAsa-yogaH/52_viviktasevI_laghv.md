@@ -21,3 +21,8 @@ title = "52 विविक्तसेवी लघ्वाशी"
 (tendencies) which nourish (egoism), and the resulting pride, desire,
 wrath and possessiveness. 'With no feeling of mine' means free from the notion that what does not belong to oneself belongs to oneself; 'Who is tranil' means, who finds sole happiness in experiencing the self. One who has become like this and performs the Yoga of meditation becomes worthy for the state of Brahman. The meaning is that, freed from all bonds, he experiences the self as It really is.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With solitude selected; on light diet living; in speech, body and will governed; to Dhyāna-Yoga ever devoted, to dispassion wedded.;
+</details>

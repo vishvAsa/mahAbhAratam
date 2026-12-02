@@ -36,3 +36,13 @@ the unmoving; चरम् the moving; एव also; च and; सूक्ष्�
 It is near to the wise man or the illumined because It is his very Self.
 It is very far to the ignorant man who is drowned in worldliness or sensual pleasures. It is not attainable by the ignorant or unenlightened even in millions of years.Near and far away This expression is found in the Isavasya Upanishad (5) and the Mundaka Upanishad (3.17).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is undivided in beings and yet remains as if divided; that Knowable is the sustainer of beings as also the destroyer and creator.
+</details>
+
+<details><summary>Telang</summary>
+
+It is within all things and without them; it is movable and also immovable; it is unknowable through (its) subtlety; it stands afar and near.
+</details>

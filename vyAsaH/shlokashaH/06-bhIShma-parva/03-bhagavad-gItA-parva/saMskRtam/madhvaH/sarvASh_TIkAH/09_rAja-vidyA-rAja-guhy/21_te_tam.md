@@ -18,3 +18,8 @@ title = "21 ते तम्"
 भगवतो भोक्तृत्वेऽपि मद्भजनं भागवतैरनुष्ठितम्; देवतेति पित्राद्युपलक्षणम्
 त्रैविद्याद्यनुष्ठिताद्वरमुत्कृष्टफलम्। इत्यादिना श्लोकत्रयेण।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having enjoyed that vast region of Svarga, their merit getting diminished, they enter (come back to) the mortal world, again thus striking into the same path of the duties of the three Vedas, desiring enjoyments they attain (to the reward of going and coming back.)
+</details>

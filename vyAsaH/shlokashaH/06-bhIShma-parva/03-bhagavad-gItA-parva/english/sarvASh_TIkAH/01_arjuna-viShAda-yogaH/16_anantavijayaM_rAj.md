@@ -35,3 +35,21 @@ Nakula and Sahadeva blew the Sughosha and the Manipushpaka.
 कुन्तीपुत्रः son of Kunti; युधिष्ठिरः Yudhishthira; नकुलः Nakula; सहदेवः
 Sahadeva; च and; सुघोषमणिपुष्पकौ (the conches named) Sughosha and Manipushpaka.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+King Yudhishthira, the son of Kunti, blew the Anantavijaya and Nakula and Sahadeva, the Sughosha and Manipushpaka respectively.
+</details>
+
+<details><summary>Telang</summary>
+
+King Yudhishthira, the son of Kuntî, blew the Anantavigaya, and Nakula and Sahadeva (respectively) [^telang_1_p4_n1] [^telang_1_p4_n2] [^telang_1_p4_n3]
+
+[^telang_1_p4_n1]: Literally, according to the commentators, 'lord of the senses of perception.'
+
+[^telang_1_p4_n2]: Schlegel renders the names of these conchs by Gigantea, Theodotes, Arundinea, Triumphatrix, Dulcisona, and Gemmiflorea respectively.
+
+[^telang_1_p4_n3]: So called, par excellence, apparently.
+
+the Sughosha and Manipushpaka.
+</details>

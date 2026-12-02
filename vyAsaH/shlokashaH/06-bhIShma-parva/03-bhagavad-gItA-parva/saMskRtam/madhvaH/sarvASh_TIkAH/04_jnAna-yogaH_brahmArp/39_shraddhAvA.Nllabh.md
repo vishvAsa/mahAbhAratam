@@ -14,3 +14,8 @@ title = "39 श्रद्धावाल्ँ लभते ज्ञानम
 ज्ञानस्य साधनमन्तरङ्गं श्रद्धादिकम्। विरोध्यज्ञानादिकं ज्ञानस्य फलं
 परमशान्त्यादिकम्। विरोधिनः फलं विनाशादिकमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is full of faith and is devoted to Me alone and has mastery over his senses, obtains wisdom, and ere long thereafter attains Moksha (supreme bliss.)
+</details>

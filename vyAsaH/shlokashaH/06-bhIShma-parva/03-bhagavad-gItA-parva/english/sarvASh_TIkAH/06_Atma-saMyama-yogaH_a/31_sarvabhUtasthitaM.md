@@ -35,3 +35,13 @@ worships; एकत्वम् unity; आस्थितः established; सर
 वर्तमानः remaining; अपि also; सः that; योगी Yogi; मयि in Me; वर्तते
 abides.Commentary He who has dissolved all duality in the underlying unity; who is thus established in unity; who worships Me; i.e.; who has realised Me as the Self of all; dwells always in Me; whatever his mode of living may be. He is ever liberated.Sadana lived in God though he was a butcher because his mind was ever fixed at the lotus feet of the Lord.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who worships Me residing in all beings in a spirit of unity, becomes a Yogi and, whatever his mode of life, lives in Me.
+</details>
+
+<details><summary>Telang</summary>
+
+The devotee who worships me abiding in all beings, holding that all is one, lives in me, however he may be living.
+</details>

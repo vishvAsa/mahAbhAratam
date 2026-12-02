@@ -31,3 +31,13 @@ gets deluded. Therefore, O Arjuna, be practising Yoga connected with all times.
 अर्जुन O Arjuna.Commentary Knowing the nature of the two paths and the conseences they lead to; a Yogi never loses his discrimination. The Yogi who knows that the path of the gods or the path of light leads to Moksha
 (gradual liberation); and the path of darkness to Samsara or the world or region of birth and death; is no longer deluded. Knowledge of these two paths serves as a compass or a beaconlight to guide the Yogis steps at every moment. He strives to stick to the path of light.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowing these paths, O Pārtha, no Yogi is deluded; therefore at all times, O Arjuna, be endowed with Yoga.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowing these two paths, O son of Prithâ! no devotee is deluded. Therefore at all times be possessed of devotion, O Arguna!
+</details>

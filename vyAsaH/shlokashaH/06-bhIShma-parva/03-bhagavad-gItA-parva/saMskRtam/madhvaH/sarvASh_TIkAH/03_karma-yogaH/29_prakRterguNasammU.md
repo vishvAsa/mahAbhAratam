@@ -32,3 +32,8 @@ title = "29 प्रकृतेर्गुणसम्मूढाः"
 भावः। तदात्मकानामिन्द्रियादीनामुपलक्षणे सति वृथा प्रयासः।
 अनयैवानुपपत्त्याऽनेकार्थग्रहणोपपत्तेः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those deluded by the qualities of Prakriti and mistaken with regard to them become strongly attached to the qualities and their own activities; he who has perfect understanding should not unsettle those dull beings of little understanding.
+</details>

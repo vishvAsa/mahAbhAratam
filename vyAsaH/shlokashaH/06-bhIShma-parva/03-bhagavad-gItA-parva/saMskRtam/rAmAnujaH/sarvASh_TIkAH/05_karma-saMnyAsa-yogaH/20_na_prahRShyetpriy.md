@@ -18,3 +18,8 @@ title = "20 न प्रहृष्येत्प्रियम्"
 'Undeluded,' i.e., one must be free from the delusion of identity of the steadfast self with the transient body. And how can this be; He who knows Brahman and abides in Brahman, i.e., by becoming a knower of Brahman by instruction by the teachers - such a person abides steadily,
 engaged in the practices towards winning Brahman. What is said is this: From the instructions received from the sages who know the truth, one should learn what has to be learnt about the self. Endeavouring to actualise the same, one does not consider the body as the sefl and remains fixed in the joyous experience of the vision of the steadfast self. Let him not rejoice and grieve when he experiences pleasant and unpleasant things, as such experiences result from the Prakrti and are transient.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He shall not exult, attaining the 'agreeable,' nor grieve, encountering the 'disagreeable'. The steady-willed, undeluded, brahma-knower, remains in brahma itself.'
+</details>

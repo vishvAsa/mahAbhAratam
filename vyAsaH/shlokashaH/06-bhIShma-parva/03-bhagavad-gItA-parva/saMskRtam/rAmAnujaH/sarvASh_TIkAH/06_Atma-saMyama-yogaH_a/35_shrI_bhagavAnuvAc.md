@@ -16,3 +16,8 @@ title = "35 श्री भगवानुवाच"
 
 6.35 The Lord said No doubt, the mind is hard to subdue on account of its fickle nature. However, it can be subdued with difficulty by cultivating favourable attitude in the direction of the self by repeated contemplation of Its being a mind of auspicious attributes (these being eternality, self-luminosity, bliss, freedom from Karma, purity etc.), and by the absence of hankering produced by seeing the host of evil alities in objects other than the self hankered for.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Doubtless, O mighty armed! the roving mind is difficult to subdue; but by industryfootnote{Abhyāsa = Exercise or effort or exertion or the Practice of Meditation as laid down in verses 10 ff.} and dispassionfootnote{Vairāgya = freedom from passions, contempt for life, dispassion, unworldliness, asceticism, non-attachment.}, Kaunteya! it is governable.'footnote{Cp. Pātanjala Yoga-Sūtra I-12. 'Abhyāsa vairāgyābhyām tan-nirodhaḥ' also Cp. Bh. Gīta. VIII-8 and XII-9. Vide also Annie Besant's 'Path of Discipleship,' pp: 50-53.}
+</details>

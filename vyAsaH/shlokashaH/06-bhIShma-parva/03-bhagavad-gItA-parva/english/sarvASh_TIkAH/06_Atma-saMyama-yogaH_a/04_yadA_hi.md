@@ -42,3 +42,13 @@ And whatever he wills; that he does.
 Mahabharata; Santi Parva; 177.25Indeed desire is born of thought
 (Sankalpa); and of thought; Yajnas are born. -- Manu Smriti; II.2
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When one habitually renounces all desires and is no more attached either to sense-objects or to actions, then one is said to have attained to Yoga.
+</details>
+
+<details><summary>Telang</summary>
+
+When one does not attach oneself to objects of sense, nor to action, renouncing all fancies, then is one said to have risen to devotion.
+</details>

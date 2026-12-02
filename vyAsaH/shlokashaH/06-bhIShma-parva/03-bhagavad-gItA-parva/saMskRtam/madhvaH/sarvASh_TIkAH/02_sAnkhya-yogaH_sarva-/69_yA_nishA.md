@@ -34,3 +34,8 @@ title = "69 या निशा"
 तल्लाभ इत्याशयेनेति ब्रूमः अन्यथाप्रभाषेत
 इत्यादेरुत्तरमाहेत्यत्रैवावेक्ष्यत् किं तत्र स्थानप्रदर्शनादिना इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In respect of that which is the night of all beings the man of self-restraint keeps awake; in respect of which the beings are awake, that is the night of the contemplating sage who sees (the Lord).
+</details>

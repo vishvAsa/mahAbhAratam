@@ -47,3 +47,13 @@ title = "23 नैनञ् छिन्दन्ति"
 तथेत्यर्थः। इत्यत एवं शङ्कितत्वात्। विशिष्यन्त इति विशेषाः।
 विशिष्टनिमित्तानि विनाशस्य।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Weapons do not cut him, fire does not burn him, waters do not wet him, wind does not dry him (—him who is the dweller in the body).
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+कारणतोऽपि नेश्वरस्यान्यथात्वमित्याह .. नैनं छिन्दन्तीति .. २३ ..
+</details>

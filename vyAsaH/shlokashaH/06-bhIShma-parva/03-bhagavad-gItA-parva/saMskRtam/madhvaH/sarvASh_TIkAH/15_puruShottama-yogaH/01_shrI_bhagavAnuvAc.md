@@ -46,3 +46,8 @@ title = "01 श्री भगवानुवाच"
 अन्वयव्यतिरेकाभ्यामित्याह -- **न ही**ति। किन्तु जात एवेत्यन्वयोऽपि
 वाच्यः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: That which the wise call the indestructible Aswattha, whose roots are the High and the branches are the Low, whose leaves are the Vedas,—he who knows that, understands the Vedas.
+</details>

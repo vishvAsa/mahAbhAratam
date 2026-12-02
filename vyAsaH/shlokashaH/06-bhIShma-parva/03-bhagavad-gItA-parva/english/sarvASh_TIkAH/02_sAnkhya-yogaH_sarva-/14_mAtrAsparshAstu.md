@@ -39,3 +39,13 @@ pleasure and pain come and go. Therefore; they are impermanent in nature. The ob
 viz.; skin; ear; eye; nose; etc.; and the sensations are carried by the nerves to the mind which has its seat in the brain. It is the mind that feels pleasure and pain. One should try to bear patiently heat and cold;
 pleasure and pain and develop a balanced state of mind. (Cf.V.22)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O son of Kunti, sense-contacts (with objects) result in heat and cold, pleasure and pain. They are subject to coming and going and are transient; (therefore), O descendant of Bharata (Arjuna), (just) endure them.
+</details>
+
+<details><summary>Telang</summary>
+
+Bear them, O descendant of Bharata!
+</details>

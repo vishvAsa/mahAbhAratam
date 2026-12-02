@@ -27,3 +27,8 @@ title = "56 दुःखेष्वनुद्विग्नमनाः"
 शोभनत्वभ्रान्तिःरसो रागो रक्तिः इत्येतैः काम उच्यते तथा शोभनाध्यास
 उच्यते इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He whose mind is unagitated amid pains, who is destitute of longing for pleasures, of passion and fear and anger,—he is called a sage of steadfast wisdom.
+</details>

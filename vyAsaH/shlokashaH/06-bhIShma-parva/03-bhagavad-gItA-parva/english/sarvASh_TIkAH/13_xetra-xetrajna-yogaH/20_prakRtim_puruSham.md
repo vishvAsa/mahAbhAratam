@@ -39,3 +39,13 @@ grief; fear; anger; pleasure and pain. Who taught it The impressions of the virt
 (nonfruition of actions performed) and Akritabhyagama (causeless effect)
 will creep in. Pleasure and pain which are the fruits of virtuous and vicious actions done previously will pass away without being experienced. This is the defect of Kritanasa. So also; one will have to enjoy pleasure and pain; the fruits of good and bad actions which were not done by him previously. This is the defect of Akritabhyagama. In order to get rid of these two defects we will have to accept that the individual soul is beginningless. The scriptures,also emphatically declare that the soul is beginningless.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With respect to the production of the effect (body) and the causes (the senses), Prakriti is said to be the cause, while with respect to the experience of happiness and misery, the Purusha is said to be the cause.
+</details>
+
+<details><summary>Telang</summary>
+
+Know nature and spirit both (to be) without beginning, and know all developments and qualities (to be) produced from nature. Nature is said to be the origin of the capacity of working (residing) in the body and the senses; and spirit is said (to be) the origin of the capacity of enjoying pleasures and pains. For spirit with nature joined, enjoys the qualities born of nature.
+</details>

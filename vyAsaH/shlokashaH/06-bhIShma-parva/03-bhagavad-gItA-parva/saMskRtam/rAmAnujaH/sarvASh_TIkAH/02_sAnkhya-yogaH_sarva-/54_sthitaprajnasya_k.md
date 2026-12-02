@@ -19,3 +19,8 @@ title = "54 स्थितप्रज्ञस्य का"
 
 2.54 Arjuna said What is the speech of a man of firm wisdom who is abiding with the mind controlled; What words can describe his state; What is his nature; This is the meaning of 'How does a man of firm wisdom speak etc.;' His specific conduct is now described as his nature can be inferred therefrom.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What is the nature, Keṣava!, of the mind-fixt man's concentrated consciousness? What doth the will-concentrated talk? How doth he sit? How doth he move?.'
+</details>

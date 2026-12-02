@@ -16,3 +16,8 @@ title = "76 राजन्संस्मृत्य संस्मृत्�
 
 18.76 Remembering this auspicious and wondrous dialogue between Sri Krsna and Arjuna, directly heard by me, I rejoice again and again.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+More and more do I joy, King! the oftener and oftener I recollect this Marvellous and Holy Colloquy between Keśava and Arjuna.
+</details>

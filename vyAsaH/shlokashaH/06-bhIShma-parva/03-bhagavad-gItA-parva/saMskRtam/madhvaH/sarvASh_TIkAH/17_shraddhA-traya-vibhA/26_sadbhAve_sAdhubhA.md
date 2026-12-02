@@ -31,3 +31,8 @@ title = "26 सद्भावे साधुभावे"
 लब्धम्। सद्भावः इत्यनेन सच्छब्दो ब्रह्मणि व्याख्यातः। तेन
 ब्रह्मज्ञानपूर्वकमिति लभ्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This term Sat is used in the sense of, 'existence' and in that of 'being of good-nature'; the word Sat is also used in the sense of 'auspicious and praiseworthy act,' O Partha.
+</details>

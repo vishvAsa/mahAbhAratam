@@ -36,3 +36,13 @@ thus; एतत् this; तपः austerity; मानसम् mental; उच�
 the control of thought this is the result of the control of thought so far as it concerns speech; silence of the mind; ability to remain calm even amidst disturbing factors from without. Mauna is the condition of the Muni (sage); i.e.; practice of meditation with onepointedness of mind.Atmavinigrahah Selfcontrol A general control of the mind.
 Asamprajnata Samadhi wherein all the modifications of the mind are controlled. The mind cannot run after the senses and the senses cannot run after their objects. In Mauna there is control of thought so far as it concerns speech.Bhavasamsuddhih Purity of nature Honesty of purpose freedom from cunningness in dealing with other people the pure state of the mind wherein there is absence of lust; anger; greed; etc.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Serenity of mind, kindliness, silence, self-control and purity of heart, are said to be mental austerity.
+</details>
+
+<details><summary>Telang</summary>
+
+Calmness of mind, mildness, taciturnity, self-restraint, and purity of heart, this is called the penance mental.
+</details>

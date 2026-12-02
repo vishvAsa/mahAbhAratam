@@ -34,3 +34,8 @@ title = "01 श्री भगवानुवाच"
 इत्यतो वाह**चतुर्थाश्रमिणोऽपी**त्यादि। न भवत्येवेति युक्तमिति शेषः।
 अनग्नित्वादिप्रवादश्च बाह्याग्न्याद्यभावनिबन्धन इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: He is both Yogin and Sanyasin who not resorting to the fruit of action does what should be done, but not he who is without fire and without action.
+</details>

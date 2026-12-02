@@ -20,3 +20,8 @@ title = "45 प्रयत्नाद्यतमानस्तु योग�
 योगे सम्पूर्णे संसिद्धेर्विलम्बे कारणाभावादिति भावः। व्याख्यातार्थे
 पुराणसम्मतिमाह **आह चे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But endeavouring with great effort he becomes the Yogi destitute of all evil and becomes accomplished through many lives; thereupon he reaches the highest goal.
+</details>

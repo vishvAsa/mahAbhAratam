@@ -20,3 +20,8 @@ title = "23 तं विद्याद्"
 **निश्चयेने**ति। अयोगव्यवच्छेदे निश्चयशब्द इत्यर्थः। कुत्रायोगो
 व्यवच्छिद्यत इत्यत उक्तं **बुभूषुणे**ति मुमुक्षुणेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That state know thou to be what is called Yoga, whence results redemption from coming into misery; such Yoga is surely to be practised by one with a mind that has felt disgust (for finite objects).
+</details>

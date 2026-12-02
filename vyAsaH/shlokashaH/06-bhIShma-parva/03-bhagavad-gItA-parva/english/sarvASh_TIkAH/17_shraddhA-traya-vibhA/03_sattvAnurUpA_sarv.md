@@ -38,3 +38,13 @@ His faith will indicate his Nishtha (state of being; conviction). The faith of e
 is full of faith.The man consists of his faith that which his faith is;
 he is verily that. This theory is only a repetition of the theory propounded in chapter VII; verses 20 and 23; and in chapter IX; verse 25.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The faith of each person is according to his stuff, O descendant of Bharata. A man is made up of his faith: he verily is what his faith is.
+</details>
+
+<details><summary>Telang</summary>
+
+The faith of all, O descendant of Bharata! is conformable to the heart. A being here is full of faith, and whatever is a man's faith, that is a man himself.
+</details>

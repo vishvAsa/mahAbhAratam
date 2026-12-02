@@ -33,3 +33,8 @@ title = "15 यं हि"
 दुःखे च प्राप्ते सति तत्कार्ययोरुत्सेकविषादयोः स्तम्भकेन
 प्रयत्नेनेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+O Bull among men, whomsoever these (contacts) indeed do not agitate, that Purusha, who unperturbed regards equally pleasure and pain, becomes fit for immortality.
+</details>

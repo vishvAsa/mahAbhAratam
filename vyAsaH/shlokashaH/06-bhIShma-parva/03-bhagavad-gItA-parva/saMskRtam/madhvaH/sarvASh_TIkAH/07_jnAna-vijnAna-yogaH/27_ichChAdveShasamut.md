@@ -29,3 +29,8 @@ title = "27 इच्छाद्वेषसमुत्थेन"
 इत्यत आह **पूर्वं त्वि**ति। सर्गात्पूर्वं त्विच्छादिना विना
 ज्ञानमस्त्येव भगवदिच्छाद्यधीनमत एतदवान्तरं कारणमिति सिद्धमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By means of the delusion with regard to the pairs of opposites rising out of love and hate, O Bharata, all beings attain perverse knowledge from the time of creation, O slayer of foes.
+</details>

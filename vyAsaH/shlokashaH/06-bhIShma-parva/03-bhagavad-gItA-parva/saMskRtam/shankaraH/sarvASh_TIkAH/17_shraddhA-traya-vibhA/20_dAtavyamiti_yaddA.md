@@ -86,3 +86,21 @@ versed in the Vedas together with their six branches, and such others.
 
 [[८३५]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That gift which is given—knowing it to be a duty to give—to one who does no service, in place and in time, and to a worthy person, that gift is held Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दातव्यमिति त्रिभिः । स्पष्टोऽर्थः ।
+
+यदति । परिक्लिष्टं लोभातिशयेनान्तःकरणक्लेशसंयुक्तं यत्तद्दानं राजसम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दातव्यमिति । अनुपकारिणे प्रत्युपकारासमर्थाय निरपेक्षं यथा भवति तथा दातव्यमिति यद्दानं दीयते कुरुक्षेत्रादिपुण्यदेशे संक्रान्तिग्रहणादिपुण्यकाले च सषडङ्गवेदपारगब्रह्मविदादौ पात्रे च तद्दानं सात्त्विकं स्मृतम् ।  
+राजसं दानमाह—
+</details>

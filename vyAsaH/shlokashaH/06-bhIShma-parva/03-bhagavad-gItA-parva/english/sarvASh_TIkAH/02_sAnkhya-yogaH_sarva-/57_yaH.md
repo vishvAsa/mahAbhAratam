@@ -36,3 +36,13 @@ that; तत् that; प्राप्य having obtained; शुभाशु�
 अभिनन्दति rejoices; न not; द्वेष्टि hates; तस्य of him; प्रज्ञा wisdom;
 प्रतिष्ठिता is fixed.Commentary The sage possesses poised understanding or evenness of mind. He does not rejoice in pleasure nor is he averse to pain that may befall him. He is ite indifferent as he is rooted in the Self. He has no attachment even for his life or body as he identifies himself with Brahman or the Supreme Self. He will not praise anybody when the latter does any good to him nor censure anyone when one does him any harm. This is the answer given by the Lord to Arjunas ery How does a sage of steady wisdom talk
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is free from affection everywhere, and who getting whatever good or evil neither welcomes nor hates them, has steady wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+His mind is steady, who, being without attachments anywhere, feels no exultation and no aversion on encountering the various agreeable and disagreeable (things of this world).
+</details>

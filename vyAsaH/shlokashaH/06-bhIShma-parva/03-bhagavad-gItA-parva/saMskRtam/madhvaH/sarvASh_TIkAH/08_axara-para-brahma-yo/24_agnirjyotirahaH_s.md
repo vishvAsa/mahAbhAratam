@@ -31,3 +31,8 @@ title = "24 अग्निर्ज्योतिरहः शुक्लः"
 प्राधान्यादेरविवक्षितत्वात् साह्नेत्युक्तम्। सपूर्णिमासपूर्णिमेनसुपां
 सुलुक् \[अष्टा.7।1।39\] इत्यादेः। विषुशब्दस्योवङ्यणादेशविकल्पछान्दसः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Agni (fire), Jyotis (light), daytime, the bright fortnight, the six months, the northern path—on this (path) going forth the men who know Brahman attain to Brahman.
+</details>

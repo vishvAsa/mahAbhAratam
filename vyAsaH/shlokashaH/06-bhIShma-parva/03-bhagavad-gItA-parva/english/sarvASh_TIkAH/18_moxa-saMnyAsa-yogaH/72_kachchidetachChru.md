@@ -36,3 +36,16 @@ whether; अज्ञानसंमोहः the delusion of ignorance; प्�
 (Moksha). If the student has not grasped the subject he will have to explain it in some other way with similes; analogies and illustrations.
 That is the reason why Lord Krishna asks Arjuna Has the delusion of thy ignorance been destroyedThis What I have told thee.Have you heard it; O Arjuna; with onepointed mind Have you grasped My teachingDelusion of ignorance The absence of discrimination which is caused by ignorance and which is natural. The destruction of delusion is the aim of all this endeavour on your part to hear the scripture and the exertion on My part as the teacher.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Have you listened to it, O Partha, with undivided attention? Has your delusion due to ignorance been destroyed, O Dhananjaya?
+</details>
+
+<details><summary>Telang</summary>
+
+Have you listened to this, O son of Prithâ! with a mind (fixed) on (this) one point only? Has your delusion (caused) by ignorance been destroyed, O Dhanañgaya?
+
+Arguna said:
+Destroyed is my delusion; by your favour, O undegraded one! I (now) recollect myself.
+</details>

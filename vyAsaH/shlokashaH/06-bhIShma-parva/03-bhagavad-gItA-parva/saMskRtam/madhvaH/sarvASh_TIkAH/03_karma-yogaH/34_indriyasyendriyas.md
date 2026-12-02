@@ -19,3 +19,8 @@ title = "34 इन्द्रियस्येन्द्रियस्य�
 निग्रहादित्याद्याशयवांस्तथापीत्याद्याहेति योजना। अत्रागमसम्मतिमाह
 **तथाही**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With reference to the object of every sense, Like and Dislike necessarily rise up; one should not come under the power of both these; for they are his obstructors.
+</details>

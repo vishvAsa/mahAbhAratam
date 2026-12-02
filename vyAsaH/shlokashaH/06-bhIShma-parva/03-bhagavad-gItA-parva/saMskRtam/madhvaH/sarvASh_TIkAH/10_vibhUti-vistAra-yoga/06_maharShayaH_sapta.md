@@ -68,3 +68,8 @@ title = "06 महर्षयः सप्त"
 व्याख्येयत्वात्; तर्हि कथं न व्याहतिः इत्यत आह -- **ये त** इति। मत्त एव
 ब्रह्मान्तर्यामिणः। ब्रह्मा तु द्वारमात्रमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The seven great Rishis of the preceding Manvantara, and the four Manus born of the mind, are born of Me, as also are these who in the world are their children.
+</details>

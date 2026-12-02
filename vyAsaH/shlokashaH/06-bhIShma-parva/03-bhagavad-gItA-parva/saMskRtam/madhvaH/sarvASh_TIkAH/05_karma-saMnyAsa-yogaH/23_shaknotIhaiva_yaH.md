@@ -23,3 +23,8 @@ title = "23 शक्नोतीहैव यः"
 इति सूचितम्। शरीरविमोक्षणपर्यन्तं न सकृदिति कश्चित्। तदसत् तथा
 सत्याशरीरविमोक्षणादिति स्यात्। इहैवेति च व्यर्थम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who, while here alone, is, before leaving the body, able to bear up against the perturbation that arises from love or hate,—he has Yoga, he is the happy man.
+</details>

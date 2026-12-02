@@ -35,3 +35,13 @@ title = "21 यो यो"
 make; अहम् I.Commentary Tanu or body is used here in the sense of a Devata (god).The Lord; the indweller of all beings; makes the faith of that devotee who worships the lesser divinities; which is born of the Samskaras of his previous birth; steady and unswerving.
 (Cf.IV.11IX.22and23)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever form a particular devotee wishes to worship with faith—concerning that alone I make his faith unflinching.
+</details>
+
+<details><summary>Telang</summary>
+
+Whichever form (of deity) any worshipper wishes to worship with faith, to that form I render his faith steady. Possessed Of that faith, he seeks to propitiate (the deity in) that (form), and obtains from it those beneficial things which he desires, (though they are) really given by me.
+</details>

@@ -35,3 +35,13 @@ Dhritarashtra's party, making both the heaven and the earth resound.
 हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and;
 एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That great tumult, making the heaven and earth resound, rent the hearts of Dhritarāshtra's sons.
+</details>
+
+<details><summary>Telang</summary>
+
+That tumultuous din rent the hearts of all (the people) of Dhritarâshtra's (party), causing reverberations throughout heaven and earth.
+</details>

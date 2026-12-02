@@ -11,3 +11,11 @@ title = "05 श्री भगवानुवाच"
 
 11.5 Sri Abhinavagupta did not comment upon this sloka.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इत्थमभ्यर्थितः प्रसादाभिमुखो भगवानुवाच -
+
+पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः ।  
+नानाविधानि दिव्यानि नानावर्णाकृतीनि च ॥ ५ ॥
+</details>

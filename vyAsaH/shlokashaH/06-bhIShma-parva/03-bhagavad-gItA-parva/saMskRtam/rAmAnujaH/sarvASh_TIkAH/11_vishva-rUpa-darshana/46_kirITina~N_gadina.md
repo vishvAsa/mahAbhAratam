@@ -16,3 +16,8 @@ title = "46 किरीटिनङ् गदिनम्"
 
 11.46 I wish to see You thus, as before, with a crown, and with a mace and discus in hand. Hence assume again that four-armed shape, shown to me before, O thousand-armed one of Universal Form! Assume that shape in place of what You have now revealed with thousand arms and a cosmic body. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Fain would I see Thee in that four-armed Form, O many-Armed! Be Thou, O Kosmic Form! That, with crown and club and discus in the hand.'
+</details>

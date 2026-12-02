@@ -39,3 +39,13 @@ indivisible; selfluminous; immortal Brahman.The word Sat is used when you wish t
 Govindans son never exists.The word Sat which is only applied to Brahman is used also for Mr. Govindans son who is unreal or relatively real.
 Brahman alone is absolutely good and absolutely auspicious. But the,word Sat that can properly be applied to Brahman alone is applied to an act which is not auspicious or which is only relatively auspicious. The use of Sat renders the imperfectly performed actions perfect.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+'Sat' is used to denote existence and goodness; so also, O Pārtha, the word 'Sat' is used for any auspicious act.
+</details>
+
+<details><summary>Telang</summary>
+
+'Sat' is employed to express existence and goodness; and likewise, O son of Prithâ! the word 'Sat' is used to express an auspicious act. Constancy in (making) sacrifices.
+</details>

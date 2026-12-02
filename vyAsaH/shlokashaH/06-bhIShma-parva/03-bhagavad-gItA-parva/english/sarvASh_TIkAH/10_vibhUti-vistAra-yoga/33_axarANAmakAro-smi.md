@@ -36,3 +36,13 @@ facing on all sides.
 verily; अक्षयः the inexhaustible or everlasting; कालः time; धाता the dispenser; अहम् I; विश्वतोमुखः the Allfaced (or having faces in all directions).Commentary Among the alphabets I am the letter A. Among the various kinds of compounds used in Sanskrit language I am the Dvandva
 (union of the two); the copulative.Time here refers to the moment; the ultimate element of time or to Paramesvara; the Supreme Lord Who is the time of even time; since He is beyond time.As the Supreme Being is allpervading it is said that He has faces in all directions.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of letters I am the letter A and of compounds I am the Dvandva ; I Myself am eternal time, I am the universal dispenser.
+</details>
+
+<details><summary>Telang</summary>
+
+Among letters I am the letter A, and among the group of compounds the copulative compound. I myself am time inexhaustible, and I the creator whose faces are in all directions.
+</details>

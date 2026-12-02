@@ -16,3 +16,8 @@ title = "35 श्री भगवानुवाच"
 अनेनात्र शुभेच्छादिकमप्युलक्षितमिति सूचितम्। मुक्तिबीजत्वान्मनोनियमनस्य
 मुक्तिरित्युक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said : Doubtless, O mighty-armed, the mind is fickle and very difficult to restrain; but, O Kaunteya, it is restrained by force of habit and by eschewing passions or attachment.
+</details>

@@ -30,3 +30,8 @@ title = "32 ये त्वेतदभ्यसूयन्तो"
 द्वितीयमपि प्रकारमतिदेशेन निराचष्टे **अत एवे**ति। अपरोक्षेशदृष्टिस्तु
 मुक्तौ किञ्चिन्न मार्गते इत्युक्तत्वादेवेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But those who find fault with this teaching of Mine and neglect it, know those to be devoid of discrimination, entirely deluded as to all knowledge and (altogether) lost.
+</details>

@@ -37,3 +37,13 @@ the self alone would abide in enmity like an enemy.
 Just as an external enemy does harm to him; so also his own (lower) self
 (mind) does harm to him. The lower mind injures him severely. The highest Self or Atman is the primary Self. Mind also is self. This is the secondary self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+To him who has conquered the self (body and senses) by his self, the self is his friend; for the uncontrolled man, however, the self alone is adverse like an enemy.
+</details>
+
+<details><summary>Telang</summary>
+
+To him who has subjugated his self by his self, his self is a friend; but to him who has not restrained his self, his own self behaves inimically, like an enemy.
+</details>

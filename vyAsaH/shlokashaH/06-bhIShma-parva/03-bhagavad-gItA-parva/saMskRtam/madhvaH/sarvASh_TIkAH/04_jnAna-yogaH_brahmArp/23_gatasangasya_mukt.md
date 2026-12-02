@@ -19,3 +19,8 @@ title = "23 गतसङ्गस्य मुक्तस्य"
 व्याख्यातं भवति। ज्ञानस्य विषयसापेक्षत्वात्तं प्रदर्शयन् व्याचष्टे
 **ज्ञाने**ति आत्मज्ञानस्याप्युपलक्षणमेतत्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of him who loosed from attachment and become released with mind steadied by wisdom, does duties towards Yagna, of him all action melts away.
+</details>

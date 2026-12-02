@@ -33,3 +33,13 @@ title = "10 बीजम् माम्"
 O Partha; सनातनम् eternal; बुद्धिः intelligence; बुद्धिमताम् of the intelligent; अस्मि am (I); तेजः splendour; तेजस्विनाम् of the splendid;
 अहम् I.Commentary Seed means cause.Tejas also means heroism or bravery.Had Arjuna asked; Who is the seed for Thee; the Lord would have replied; There is no seed for Me. There is no cause for Me. I am the source of everything. I am the causeless Cause. I am the primeval Being.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know me, O Pārtha, to be the eternal seed of all beings. I am the intelligence of the intelligent and the prowess of the powerful.
+</details>
+
+<details><summary>Telang</summary>
+
+Know me, O son of Prithâ! to be the eternal seed of all beings; I am the discernment of the discerning ones, and I the glory of the glorious.
+</details>

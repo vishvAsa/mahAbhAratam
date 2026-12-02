@@ -20,3 +20,8 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 तदुक्तेरित्यर्थः। सन्न्यासयोगौ मिलितावेव फलसाधनमिति
 नियमोक्तेरुपचारत्वमपि सम्भवति लोकवत्। तन्निवृत्त्यर्थमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who having renounced attachment and placed his actions in Brahman does them—he is not affected (touched) by evil, just as the lotus-leaf by water.
+</details>

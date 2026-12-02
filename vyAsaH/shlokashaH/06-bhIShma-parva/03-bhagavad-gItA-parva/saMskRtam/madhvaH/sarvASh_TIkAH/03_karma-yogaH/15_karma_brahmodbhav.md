@@ -154,3 +154,8 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 परामर्शविषयाप्रतीतेस्तं दर्शयन्वाक्यं व्याख्याति। यत इति।
 प्रतिष्ठितमित्युच्यत इति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Know thou that Karma has its source in Brahman; Brahman has its source in Letters (Akshara); [and letters issue from beings]; the all-pervading Brahman is ever established in Yagna (sacrifice).
+</details>

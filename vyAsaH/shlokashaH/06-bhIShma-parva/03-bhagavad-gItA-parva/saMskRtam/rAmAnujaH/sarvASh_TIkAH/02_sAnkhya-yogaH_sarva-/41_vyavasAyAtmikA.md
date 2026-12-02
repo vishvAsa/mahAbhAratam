@@ -39,3 +39,8 @@ title = "41 व्यवसायात्मिका"
 (Kamya-karmas) also should be performed according to one's own capacity,
 after abandoning all desire for fruits and with the conviction that they also, when performed in that way, form the means for attainment of release. They should be looked upon as eal to obligatory and occasional rites suited to one's own station and stage in life. Sri Krsna condemns those who perform acts for the attainment of objects of desire:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O Kuru-nandana!,footnote{Arjuna, = Scion of the Kuru dynasty.} there is but one certain conviction of mind in this (to the cultured). But to the unsettled (or uncultured) the minds are many-branched and endless.'
+</details>

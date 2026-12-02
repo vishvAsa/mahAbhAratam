@@ -38,3 +38,13 @@ us; जयेयुः they should coner; यान् whom; एव even; हत
 not; जिजीविषामः we wish to live; ते those; अवस्थिताः (are) standing;
 प्रमुखे in face; धार्तराष्ट्राः sons of Dhritarashtra.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And we do not know which would be the better course for us—whether we should conquer them or they should conquer us. Those very persons, killing whom we should not desire to live, viz., the sons of Dhritarāshtra, are gathered in front.
+</details>
+
+<details><summary>Telang</summary>
+
+Nor do we know which of the two is better for us-whether that we should vanquish them, or that they should vanquish us. Even those, whom having killed, we do not wish to live--even those sons of Dhritarâshtra stand (arrayed) against us.
+</details>

@@ -34,3 +34,8 @@ words that are suggestive of the Brahman (i.e. in the Upanisads) and are full of
 have explained this in various ways.The word Brahma Sutras refers to the Vedanta Sutras written by Vyasa or Badarayanacharya in order to reconcile the mutually contradictory passages in the Upanishads. A study of the Brahma Sutras is very necessary in order to comprehend the esoteric significance of the Upanishads. The Braham Sutras are also known by the name Sariraka Sutras because fifteen Sutras in the third Pada of the second chapter deal with the Sarira or Kshetra (body).The true nature of the field and its knower has also been taught in the Brahma Sutras which deal with Brahman such as Atmanyevopasita (only as the Self; let a man meditate on It.) (Brihadaranyaka Upanishad;
 I.4.7).They are full of reasoning; convincing and decisive. There is no doubt in the words or passages that treat of Brahman.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The (five) great elements, egoism (Ahankāra), the intellect, and the unmanifest, the ten sense-organs and the one (mind) and the five objects of the senses; desire, aversion, happiness, misery, the body, intelligence and patience—thus the Kshetra has been described in brief together with its modifications.
+</details>

@@ -35,3 +35,13 @@ free from hope and egoism, and from (mental) fever, do thou fight.
 निर्ममः free from egoism; भूत्वा having become युध्यस्व fight (thou);
 विगतज्वरः free from (mental) fever.Commentary Surrender all the actions to Me with the thought; I perform all actions for the sake of the Lord.Fever means grief; sorrow. (Cf.V.10XVIII.66).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Renouncing all actions in Me, with your mind resting on the Self, and giving up hope and idea of ownership, fight, being free from fever.
+</details>
+
+<details><summary>Telang</summary>
+
+Dedicating all actions to me with a mind knowing the relation of the supreme and individual self, engage in battle without desire, without (any feeling that this or that is) mine, and without any mental trouble.
+</details>

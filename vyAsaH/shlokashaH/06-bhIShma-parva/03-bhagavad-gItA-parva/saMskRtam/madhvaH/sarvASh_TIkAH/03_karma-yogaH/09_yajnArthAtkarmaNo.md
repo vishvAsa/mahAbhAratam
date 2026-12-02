@@ -40,3 +40,8 @@ title = "09 यज्ञार्थात्कर्मणोऽन्यत�
 धर्मिपरित्यागाद्धर्ममात्रपरित्यागस्य ज्यायस्त्वात्। अतो न कर्मस्वरूपं
 त्याज्यमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In relation to action other than what is intended for Yagna, this world is bound by Karma; (therefore), O Kunti's son, do thou free from attachment perform Karma for that purpose.
+</details>

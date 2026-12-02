@@ -22,3 +22,8 @@ title = "30 अपरे नियताहाराः"
 इति पृथक् यज्ञो ज्ञातव्यः। इदमेवास्तु व्याख्यानं श्रौतत्वात्किं
 पूर्वेणेत्यत आह **अन्यदपी**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Others having regulated their food sacrifice the senses into the senses. All these without exception have known Yagna, have their sins reduced by Yagna.
+</details>

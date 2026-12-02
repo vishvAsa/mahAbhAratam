@@ -36,3 +36,13 @@ actions through Yoga; who has cut off his doubts by the sword of knowledge; and 
 आत्मवन्तम् possessing the self; न not; कर्माणि actions; निबध्नन्ति bind;
 धनञ्जय O Dhananjaya.Commentary Sri Madhusudana Sarasvati explains Atmavantam as always watchful.He who has attained to Selfrealisation renounces all actions by means of Yoga or the knowledge of Brahman. As he is established in the knowledge of the identity of the individual soul with the,Supreme Soul; all his doubts are cut asunder. Actions do not bind him as they are burnt in the fire of wisdom and as he is always watchful over himself. (Cf.II.48III.9IV.20)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+(But) he who has renounced (the fruit of) actions through Yoga, whose doubts have been destroyed by knowledge, and who is self-possessed, O Dhananjaya (Arjuna), is not bound by actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Actions, O Dhanañgaya! do not fetter one who is self-possessed, who has renounced action by devotion, and who has destroyed misgivings by knowledge.
+</details>

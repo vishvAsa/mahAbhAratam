@@ -34,3 +34,13 @@ title = "56 दुःखेष्वनुद्विग्नमनाः"
 flood; etc.); and Adhibhautika (arising from scorpions; cobras; tigers;
 etc.). When he is placed in an affluent condition he does not long for sensual pleasures. (Cf.IV.10).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is unperturbed in misery and free from desires amidst pleasures, who is devoid of all attachment, fear and anger—that sage is said to be of steady wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+He whose heart is not agitated in the midst of calamities, who has no longing for pleasures, and from whom (the feelings of) affection, fear, and wrath have departed, is called a sage of steady mind.
+</details>

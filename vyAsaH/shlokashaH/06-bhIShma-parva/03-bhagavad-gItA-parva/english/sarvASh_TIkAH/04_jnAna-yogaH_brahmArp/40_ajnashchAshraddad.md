@@ -36,3 +36,13 @@ there is neither this world nor the other, nor happiness for the doubting.
 this; लोकः world; अस्ति is; न not; परः the next; न not; सुखम् happiness;
 संशयात्मनः for the doubting self.Commentary The ignorant one who has no knowledge of the Self. The man without faith one who has no faith in his own self; in the scriptures and the teachings of his Guru.A man of doubting mind is the most sinful of all. His condition is very deplorable. He is full of doubts as regards the next world. He does not rejoice in this world also; as he is very suspicious. He has no happiness.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is ignorant, wanting in faith, and of a doubting mind is ruined; for the doubting man there is neither this nor the other world, nor happiness.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is ignorant and devoid of faith, and whose self is full of misgivings, is ruined. Not this world, not the next, nor happiness, is for him whose self is full of misgivings.
+</details>

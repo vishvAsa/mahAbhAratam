@@ -18,3 +18,8 @@ title = "21 अव्यक्तोऽक्षर"
 भगवति नीयते। किन्तु वाचकस्य तस्येत्याह -- **अव्यक्तमि**ति। कथं तर्हि
 भगवता व्यक्तस्य स्वस्थानत्वमुच्यते इत्यत आह -- **धामे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Unmanifest is (therefore) called the Akshara (the Imperishable). They declare it the highest goal; (for), those who reach it return not. That is My Supreme essence (nature).
+</details>

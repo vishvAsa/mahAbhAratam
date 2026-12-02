@@ -46,3 +46,8 @@ title = "02 राजविद्या राजगुह्यम्"
 इति। इदमग्रे अस्याग्रे। अत्र पुण्यं धर्मः किं न स्यात् इति
 शङ्कानिरासार्थं सोऽध्यायदिति वाक्यशेषोदाहरणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Kingly knowledge, kingly secret, hallowed and excellent, this by which the Ruler of the senses is known, which goes unfailingly to the supporter, which is very easy to achieve and is undecaying, (I shall tell thee).
+</details>

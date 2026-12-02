@@ -20,3 +20,8 @@ title = "19 इति क्षेत्रम्"
 साधनानामत्युपयोगः; न तु तावान् लौकिकस्य प्रेरकत्वस्यानुभवारोह इति
 ज्ञापयितुं ज्ञानसाधनानन्तरमेव प्रभाव उक्तः। तत्प्रसङ्गेन चेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Prakriti and Purusha, know both these to be destitute of beginning. Know thou the modifications and qualities to be born of Prakriti.
+</details>

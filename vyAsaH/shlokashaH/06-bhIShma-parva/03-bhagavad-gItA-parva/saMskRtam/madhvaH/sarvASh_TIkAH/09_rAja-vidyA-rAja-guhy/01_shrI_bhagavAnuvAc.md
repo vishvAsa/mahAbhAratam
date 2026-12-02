@@ -13,3 +13,8 @@ title = "01 श्री भगवानुवाच"
 शेषः। पदार्थज्ञानपूर्वकं वाक्यार्थज्ञानमिति सप्तमोक्तपदार्थानष्टमे
 व्याख्याय नवमे तद्वाक्यार्थं स्पष्टीकरोतीत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: This, verily the profoundest secret, Gnana with Vignana, I shall declare to thee, the uncarping; which, having known, thou shalt be freed from evil.
+</details>

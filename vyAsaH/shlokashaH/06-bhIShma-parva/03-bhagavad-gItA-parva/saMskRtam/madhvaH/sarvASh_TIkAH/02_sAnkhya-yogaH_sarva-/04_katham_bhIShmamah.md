@@ -13,3 +13,8 @@ starts from 2.11.
 ॥2.4॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said :—O Madhusudana, how in battle shall I attack the venerable Bhishma and Drona with arrows, O slayer of foes?
+</details>

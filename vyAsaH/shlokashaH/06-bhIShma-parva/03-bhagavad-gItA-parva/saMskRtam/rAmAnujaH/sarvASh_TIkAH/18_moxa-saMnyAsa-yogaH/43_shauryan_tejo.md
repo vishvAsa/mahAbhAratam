@@ -19,3 +19,8 @@ title = "43 शौर्यन् तेजो"
 'Steadiness' is the capacity to complete a work that has been started despite obstacles. 'Adroitness' is the ability in executing all works.
 'Apalayana' is not fleeing in a battle though one is convinced of one's death. 'Generosity' is parting with one's own possessions to others even to its entirety. 'Lordliness' is the capacity to govern all others. This is the duty of a Ksatriya born of his inherent nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Bravery, fire, constancy, adroitness, and not retreating in battle, benevolence, and the nature to rule;—these are duties native to the Kshatriya.’
+</details>

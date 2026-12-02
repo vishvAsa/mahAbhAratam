@@ -22,3 +22,8 @@ title = "06 ये तु"
 अत्र श्रुत्यादिसम्मतिं चाह -- **उक्तं चे**ति। तेषामार्तादीनां मध्ये गतिः
 साधनादिसम्पादकः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But they who reposing all their actions in Me, seeing Me the Supreme, worship Me contemplating, their contemplation not at all turned to another;
+</details>

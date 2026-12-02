@@ -34,3 +34,13 @@ being performed; सर्वशः all; यः who; पश्यति sees; �
 the Self; अकर्तारम् actionless; सः he; पश्यति sees.Commentary Nature is responsible for all activities. The Self is beyond all action. It is the silent witness only. He who experiences thus is the real seer or sage.He who knows that all actions proceeding from the five organs of knowledge;
 the five organs of action; the mind and the intellect are prompted by Nature and that the Self is actionless; really sees. He alone sees. He who identifies himself with the body; the mind and the senses and foolishly thinks that the Self is the actor is an ignorant man. He sees only with the physical eyes. He has no inner eye of intuition. The sky remains motionless but the clouds move across the sky. Even so the Self is actionless but Nature does everythin. The Self is destitute of any limiting adjunct. Just as there is no variety in ether; so also there is no variety in the Self. It is one homogeneous essence. It is free from any kind of characteristics. (Cf.III.27XIV.19XVIII.16)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When one sees the diversity of beings as abiding in the one (Prakriti) and their emanation from that one alone, then one becomes Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+He sees (truly), who sees (all) actions (to be) in every way done by nature alone, and likewise the self (to be) not the doer.
+</details>

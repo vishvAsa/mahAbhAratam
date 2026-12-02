@@ -38,3 +38,13 @@ not; दानवाः demons.Commentary Bhagavan is He; in whom ever exist the
 (dispassion); Aisvarya (lordship); Dharma (virtue); Sri (wealth) and Bala (omnipotence). Also; He Who knows the origin; dissolution and the future of all beings and Who is omniscient; is called Bhagavan.Vyakti Origin.Danavah Demons or the Titans.Arjuna addresses the Lord as Keshava
 (Lord of all) because the Lord knows what is going on in his mind; as He is omniscient. As the Lord is the source of the gods; the demons and others; they cannot comprehend His manifestation or origin. (Cf.IV.6)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All this and what (else) You say unto me, O Keshava, I regard as true; O Lord, verily, neither the gods nor the demons know Your manifestations.
+</details>
+
+<details><summary>Telang</summary>
+
+And so, too, you tell me yourself, O Kesava! I believe all this that you tell me (to be) true; for, O lord! neither the gods nor demons understand your manifestation.
+</details>

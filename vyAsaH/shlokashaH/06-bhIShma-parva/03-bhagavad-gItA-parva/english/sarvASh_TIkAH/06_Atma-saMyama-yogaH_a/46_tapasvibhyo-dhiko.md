@@ -37,3 +37,13 @@ than the wise; अपि even; मतः thought; अधिकः superior; क�
 योगी a Yogi; भव be; अर्जुन O Arjuna.Commentary Tapasvi One who observes the austerities of speech; mind and body prescribed in chapter XVII. 14;
 15 and 16.Jnani One who has a knowledge of the scriptures (an indirect knowledge or theoretical knowledge of the Self).Karmi He who performs the Vedic rituals.To all these the Yogi is superior; for he has the direct knowledge of the Self through intuition or direct cognition through Nirvikalpa Samadhi. (Cf.V.2XII.12XIII.24)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Yogi is regarded as greater than ascetics, greater than even men of knowledge and greater also than those devoted to work; therefore be a Yogi, O Arjuna.
+</details>
+
+<details><summary>Telang</summary>
+
+The devotee is esteemed higher than the performers of penances, higher even than the men of knowledge, and the devotee is higher than the men of action; therefore, O Arguna! become a devotee.
+</details>

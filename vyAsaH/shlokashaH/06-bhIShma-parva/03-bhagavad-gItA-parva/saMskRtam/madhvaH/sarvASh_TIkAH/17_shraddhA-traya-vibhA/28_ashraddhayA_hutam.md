@@ -17,3 +17,8 @@ title = "28 अश्रद्धया हुतम्"
 यज्ञादिषु सन्निधेरवगततद्रूपत्वात् तत्प्रतिमात्वात् तस्योक्तप्रकारेण
 यज्ञादीनामनुष्ठातुः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatsoever is offered into the fire, given in charity, or practised as austerity, or performed, (though strictly in accordance with the rules of Sastra), but without faith (in the Lord), it is called Asat, O Partha; it is in vain (in the world hereafter); and it is in vain even here.
+</details>

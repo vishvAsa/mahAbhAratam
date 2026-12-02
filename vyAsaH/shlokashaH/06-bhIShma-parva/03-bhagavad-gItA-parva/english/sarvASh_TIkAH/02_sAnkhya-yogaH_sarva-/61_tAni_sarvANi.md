@@ -35,3 +35,13 @@ his wisdom is steady whose senses are under control.
 आसीत should sit; मत्परः intent on Me; वशे under control; हि indeed; यस्य
 whose; इन्द्रियाणि senses; तस्य his; प्रज्ञा wisdom; प्रतिष्ठिता is settled.Commentary He should control the senses and sit focussed on Me as the Supreme; with a calm mind. The wisdom of the Yogi who thus seated has brought all his senses under subjugation is doubtless ite steady. He is established in the Self. Sri Sankaracharya explains Asita Matparah as He should sit contemplating I am no other than He. (Cf.II.64).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Controlling all these (senses), the self-controlled one should sit meditating on Me. Verily, his wisdom is steady, whose senses are under control.
+</details>
+
+<details><summary>Telang</summary>
+
+Restraining them all, a man should remain engaged in devotion, making me his only resort. For his mind is steady whose senses are under his control.
+</details>

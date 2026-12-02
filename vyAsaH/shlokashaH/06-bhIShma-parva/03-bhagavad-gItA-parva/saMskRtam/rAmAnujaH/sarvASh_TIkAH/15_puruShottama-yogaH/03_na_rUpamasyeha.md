@@ -43,3 +43,10 @@ title = "03 न रूपमस्येह"
 'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih').
 This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past. The tendencies of ancient persons seeking liberation are also ancient. The purport is this: The ancient liberation-seekers, taking refuge in Me alone, were released from bondage. \[This can be taken to mean that Prapatti or taking refuge in the Lord had originated in the Bhakti tradition of the Sri-Vaisnavites from ancient sages i.e., from the Alvars who preceded Ramanuja by several centuries. It is not a creation of Ramanuja\].
 </details>
+
+<details><summary>Govindacharya</summary>
+
+2½. 'Neither its shape as such, nor its end, nor beginning nor source, is here understood'.
+
+3½. 'Having by the mighty weapon of non-attachment, hewn down this firm-rooted Aṣvattha; / Then is that state to be sought after, reaching which they return not again.'
+</details>

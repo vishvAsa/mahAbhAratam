@@ -16,3 +16,8 @@ title = "10 योगी युञ्जीत"
 सामान्यशब्दोऽपि प्रकरणाद्विशेषेऽवतिष्ठते इत्यर्थः। आत्मशब्दस्यात्र
 विवक्षितमर्थमाह **आत्मानमि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The yogin betaking himself to a secluded place, remaining single and having controlled the mind and body, eschewed desires, and refused the charity of others, should incessantly fix the mind (on the Lord).
+</details>

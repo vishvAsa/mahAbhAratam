@@ -20,3 +20,8 @@ practice of Yoga, i.e., make himself engaged in the vision of the self. He must 
 'desire', i.e., he should not depend on anything except the self and be
 without the 'sense of possession,' without the idea of mineness with regard to anything other than the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Let the (karma)-yogī, alone and in secret,—checking the thoughts of the mind,—rid of desires and belongings,—constantly practise ātma-concentration.'footnote{Cp. Bh: Gi: XIII-10.}
+</details>

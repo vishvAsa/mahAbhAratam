@@ -18,3 +18,8 @@ title = "04 तत्क्षेत्रं यच्च"
 'like', namely, what things depend on it; what its 'modifications' are,
 namely, what its transformations are; what the 'purpose' is for which it has been originated; 'what it is,' namely, what its true nature is; 'who it is,' namely, who the individual self is and what Its nature is like; what Its 'powers', are, namely, what powers It possesses. All this, briefly learn from Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What by Rishis is variously sung, and distinctly by various (Veda-) Chants ; also by Brahma-sūtra passages, full of reasoning and certitude.'
+</details>

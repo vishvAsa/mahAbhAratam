@@ -35,3 +35,13 @@ not; प्रसिद्ध्येत् would be possible; अकर्म�
   
 nonperformance of the bounden duties causes demerit. The performance of the obligatory duties is not a means for the attainment of a specific result. The performance does not cause any merit.Living itself involves several natural and unavoidable actions which have to be performed by all. It is ignorance to say; I can live doing nothing.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Perform the prescribed duties; for action is superior to inaction; moreover, if you are inactive, even the maintenance of your body will be impossible.
+</details>
+
+<details><summary>Telang</summary>
+
+Do you perform prescribed action, for action is better than inaction, and the support of your body, too, cannot be accomplished with inaction.
+</details>

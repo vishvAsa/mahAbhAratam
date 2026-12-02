@@ -22,3 +22,8 @@ title = "07 योगयुक्तो विशुद्धात्मा"
 इत्युक्तस्यानुवादः। स्वसमीपंइत्यादिद्वितीयात्मशब्दस्यार्थः। एवं जानन्नत्र
 विवक्षितः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who joined to Yoga, being of pure nature has completely subdued the mind and restrained the senses and finds that He who is the Lord of all beings is his own Lord—he is not affected though he be doing (Karma).
+</details>

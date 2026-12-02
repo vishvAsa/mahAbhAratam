@@ -36,3 +36,13 @@ What are Thy various manifestations through which I am to mediate on Thee;
 Thee; सदा always; परिचिन्तयन् meditating; केषु केषु in what and what; च
 and; भावेषु aspects; चिन्त्यः to be thought of; असि (Thou) art; भगवन् O blessed Lord; मया by me.Commentary Arjuna says O Lord; how may I know Thee by constant meditation In what aspects art Thou to be thought of by me Even when I think of external objects I can meditate on Thee in Thy particular manifestations in them if I have a detailed knowledge of Thy glories. Therefore deign to tell me; without reserve; of Thy own glories. Then only can I behold oneness everywhere.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In what ways always thinking of You, O Yogin, can I know You? In which particular objects are You to be meditated upon by me?
+</details>
+
+<details><summary>Telang</summary>
+
+How shall I know you, O you of mystic power! always meditating on you? And in what various entities, O lord! should I meditate on you?
+</details>

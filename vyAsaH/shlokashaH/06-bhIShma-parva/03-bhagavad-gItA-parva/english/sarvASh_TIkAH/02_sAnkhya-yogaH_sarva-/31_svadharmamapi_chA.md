@@ -35,3 +35,13 @@ for a Ksatriya there exists no duty superior to fighting a righteous war.
 हि indeed; युद्धात् than war; श्रेयः higher; अन्यत् other; क्षत्रियस्य
 of a Kshatriya; न not; विद्यते is.Commentary Lord Krishna now gives to Arjuna wordly reasons for fighting. Up to this time; He talked to Arjuna on the immortality of the Self and gave him philosophical reasons. Now He says to Arjuna; O Arjuna Fighting is a Kshatriyas own duty. You ought not to swerve from that duty. To a Kshatriyta (one born in the warrior or ruling class) nothing is more welcome than a righteous war. A warrior should fight.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And considering your duty also you ought not to falter, because there is no greater good-fortune for a Kshatriya than a righteous battle.
+</details>
+
+<details><summary>Telang</summary>
+
+Having regard to your own duty also, you ought not to falter, for there is nothing better for a Kshatriya than a righteous battle.
+</details>

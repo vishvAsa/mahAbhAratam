@@ -35,3 +35,13 @@ Even for the sake of enlightening the world, it is thy duty to act;
 आस्थिताः attained; जनकादयः Janaka and others; लोकसंग्रहम् protection of the masses; एवापि only; संपश्यन् having in view; कर्तुम् to perform;
 अर्हसि thou shouldst.Commentary Samsiddhi is Moksha (perfection or liberation). Janaka; (Asvapati) and others had perfect knowledge of the Self; and yet they performed actions in order to set an example to the masses. They worked for the guidance of men.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By action alone Janaka and others realized perfection. Even considering the incentive to people you should perform action.
+</details>
+
+<details><summary>Telang</summary>
+
+By action alone, did Ganaka and the rest work for perfection. And having regard also to the keeping of people (to their duties) you should perform action.
+</details>

@@ -39,3 +39,13 @@ Sanchita and Agami) affect me Does this Samsara whose nature is the feelings I d
 he feels that he is a Kritakritya; one who has accomplished all actions.This does not mean that he will do wrong actions. As his will is one with the cosmic will; whatever action he performs will be in accordance with the scriptures. He will never deviate even a fraction of an inch from the rules of the scriptures. The Lord alone works through his mind and senses as he has no individual will.RagaDvesha (likes and dislikes) are the motives that induce a worldly man to actions. As they are absent in a sage or a Medhavi; he can renounce the fruits of all actions and actions as well.As the ocean remains calm amidst stormy waves; even so a Sattvic man remains calm amidst adverse or stormy conditions of life. He recognises that the happenings of life are inevitable. He acts in a variety of ways but is not disturbed as he has a balanced and disciplined mind.There must be no hatred for unpleasant or disagreeable action that brings physical suffering; danger or unlucky results or untoward conseences; when it is the work that should be done.
 You will have to accept such work also with a willing heart and work with hear and soul. You must have a profound and comprehensive understanding of its need and meaning also. Arjuna failed to understand in the beginning the deep significance and need of the work given by the Lord. He brought in his own foolish philosophy. He failed to do his bounden duty because; due to ignorance; he thought it was an unpleasant or disagreeable action to kill people but in the end when his eyes were opened by the valuable teachings of the Lord; he understood the need and the meaning of the work although it appeared to him as disagreeable and unpleasant in the beginning; and said My illusion is destroyed. I have gained knowledge through Thy grace; O Krishna. I am firm; my doubts are gone. I will act according to Thy instructions.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The relinquisher endued with Sattva and a steady understanding, having his doubts resolved, neither hates disagreeable work nor is attached to agreeable work.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is possessed of abandonment, being full of goodness, and talented, and having, his doubts destroyed, is not averse from unpleasant actions, is not attached to pleasant (ones).
+</details>

@@ -43,3 +43,8 @@ and are included under the term cause.The functions of the body; senses;
 lifeforce; mind and intellect are superimposed on the pure Self. So the ignorant man says I am black I am fat I am hungry I am angry I am deaf I am blind I am the son of so and so; I know; I am the doer; I am the enjoyer; etc.The intellect is very subtle. It is in close contact with the most subtle Self. The Consciousness of the Self is reflected in the intellect (Chidabhasa) and so the intellect which has the semblance of,the Consciousness feels I am pure consciousness or Chaitanya. I experience pleasure and pain. The attributes of the pure Self are superimposed on the intellect. There is mutual superimposition between the intellect and the Self; Nature and Spirit. This is the cause of Samsara.Purusha; Jiva; Kshetrajna and Bhokta are all synonymous terms.
 Purusha here referred to is not the Supreme Self. He is the conditioned soul; the soul subject to transmigration who experiences pleasure and pain. The Self or the Absolute is ever free from Samsara and is unchanging.Prakriti and Purusha are the cause of Samsara. Nature generates the body; lifeforce; mind; intellect and the senses. The soul experiences pleasure and pain. Samsara is the experience of pleasure and pain. The soul is the Samsarin. He is the experiencer of pleasure and pain. (Cf.XV.9)**
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For the Purusha residing in Prakriti experiences the Gunas born of Prakriti. The cause of its birth from good and evil sources is its attachment to the Gunas (senses).
+</details>

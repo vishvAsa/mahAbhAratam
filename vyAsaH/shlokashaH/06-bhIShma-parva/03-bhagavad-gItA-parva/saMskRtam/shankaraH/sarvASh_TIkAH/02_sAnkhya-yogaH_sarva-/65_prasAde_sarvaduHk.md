@@ -100,3 +100,8 @@ hatred. That same serenity is being eulogized:
 
 ननु आत्मस्वरूपेणैव निश्चला भवतीत्यस्य अर्थानुपपत्तिः, अन्तःकरणात्मिकाया बुद्धेः, ‘अहं ब्रह्म’ इति बुद्धिवृत्तेर्वा सच्चिदानन्दलक्षणात्मस्वरूपा\[पत्वा\]योगादिति चेत्? उच्यते— सच्चिदानन्दलक्षणात्मतादात्म्याध्यासादन्तःकरणस्यात्मस्वरूप\[त्व\]- लाभ इति। यथा निरन्तरविष्णुमूर्तिध्यानवशान्मनसस्तद्रूपत्वलाभः। बुद्धिवृत्तेस्तु आत्मस्वरूपविषयत्वेन नैश्चल्यं विवक्षितमित्यदोषः ॥६५॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+In peace there is an end of all his miseries ; for, the reason of the tranquil-minded soon becomes steady.
+</details>

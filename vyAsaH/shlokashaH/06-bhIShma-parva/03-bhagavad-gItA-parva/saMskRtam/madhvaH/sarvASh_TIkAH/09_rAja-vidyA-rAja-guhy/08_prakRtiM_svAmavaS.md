@@ -37,3 +37,8 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 **त्वमेवेति**। एतत्सर्जने एतस्य लोकस्य सृष्ट्याम्। अन्यस्मिन्नपि पालनादौ
 सर्वकर्मणि। तस्मान्मायावशत्वादेवावशम्; एतदेतं स्रक्ष्यसि सृजसि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Making use of My own Prakriti, I again and again bring out the whole of this multitude of beings which are under the power of Prakriti.
+</details>

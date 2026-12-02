@@ -30,3 +30,8 @@ title = "31 ये मे"
 द्वितीयमपि प्रकारमतिदेशेन निराचष्टे **अत एवे**ति। अपरोक्षेशदृष्टिस्तु
 मुक्तौ किञ्चिन्न मार्गते इत्युक्तत्वादेवेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those sensible men who, full of faith, seeing no fault in it, constantly follow this teaching of mine, they too obtain release by means of actions.
+</details>

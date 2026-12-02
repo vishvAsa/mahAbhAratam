@@ -36,3 +36,13 @@ rightly proceeds to other new ones.
 bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति
 enters; नवानि new; देही the embodied (one).No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Just as a person gives up worn out clothes and puts on other new ones, even so does the embodied self give up decrepit bodies and enter other new ones.
+</details>
+
+<details><summary>Telang</summary>
+
+As a man, casting off old clothes, puts on others and new ones, so the embodied (self) casting off old bodies, goes to others and new ones.
+</details>

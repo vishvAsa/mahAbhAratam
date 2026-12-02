@@ -38,3 +38,13 @@ attachment to senseobjects ceases. When he realises he is the constant;
 indestructible; eternal Self and that change is simply a ality of the body; then he becomes fearless. When he becomes desireless; when he is free from selfishness; when he beholds the Self only everywhere; how can anger arise in himHe who takes refuge in Brahman or the Absolute becomes firmly devoted to Him. He becomes,absorbed in Him (Brahmalina or Brahmanishtha). Jnanatapas is the fire of wisdom. Just as fire burns cotton; so also this Jnanatapas burns all the latent tendencies
 (Vasanas); cravings (Trishnas); mental impressions (Samskaras); sins and all actions; and purifies the aspirants. (Cf.II.56IV.19to37).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Free from attachment, fear and anger, with their minds intent on Me, taking refuge in Me, purified by knowledge and penance, many have attained My Being.
+</details>
+
+<details><summary>Telang</summary>
+
+Many from whom affection, fear, and wrath have departed, who are full of me, who depend on me, and who are purified by the penance of knowledge, have come into my essence.
+</details>

@@ -36,3 +36,13 @@ and wind dries It not.
 wet; आपः waters; न not; शोषयति dries; मारुतः wind.Commentary The Self is indivisible. It has no parts. It is extremely subtle. It is infinite.
 Therefore; sword cannot cut It fire cannot burn It water cannot wet It wind cannot dry It.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Weapons do not cut it, fire does not burn it, water also does not moisten it, and wind does not dry it.
+</details>
+
+<details><summary>Telang</summary>
+
+Weapons do not divide it (into pieces); fire does not burn it, waters do not moisten it; the wind does not dry it up.
+</details>

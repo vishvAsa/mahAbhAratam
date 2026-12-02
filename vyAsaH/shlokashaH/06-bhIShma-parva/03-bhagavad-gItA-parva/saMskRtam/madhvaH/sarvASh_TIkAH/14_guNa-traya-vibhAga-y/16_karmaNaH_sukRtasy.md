@@ -20,3 +20,17 @@ title = "16 कर्मणः सुकृतस्याहुः"
 तिष्ठन्ति राजसाः ৷৷. अधो गच्छिन्ति तामसाः। \[14।18\] इत्याद्ययुक्तं
 स्यादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+They declare that the fruit of the good deed is of the Satva nature and spotless; but the fruit of Rajas is misery and the fruit of Tamas is the absence of knowledge.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+रजसस्तु फलं दुःखमित्यत्र दुःखमिति दुःखमिश्रं सुखम् .  
+"दुःखं दुरिति संप्रोक्तं खं नाम सुखमुच्यते", इति शब्दनिर्णये .  
+"कर्मणो राजसस्योक्तं दुःखमिश्रं सुखं फलम् .  
+अज्ञानजं तामसस्य नित्यदुःखं फलं विदुः .."  
+इति स्कान्दे .. २०-२१ ..
+</details>

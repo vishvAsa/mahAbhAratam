@@ -18,3 +18,8 @@ title = "14 मात्रास्पर्शास्तु"
 
 2.14 As sound, touch, form, taste and smell with their bases, are the effects of subtle elements (Tanmatras), they are called Matras. The contact with these through the ear and other senses gives rise to feelings of pleasure and pain, in the form of heat and cold, softness and hardness. The words 'cold and heat' illustrate other sensations too. Endure these with courage till you have discharged your duties as prescribed by the scriptures. The brave must endure them patiently, as they 'come and go'. They are transient. When the Karmas, which cause bondage, are destroyed, this 'coming and going' will end. The Lord now explains the purpose of this endurance:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+The sense-contacts, Kaunteya!footnote{Son of Kuntī = Arjuna.} produce pleasures and pains through 'cold-heat'footnote{The sense-contacts with external phenomena is sensations which are the sense-with-mind-contacts, 'cold-heat' &c., and then follow the reactions, pleasures and pains.} experiences. They come and go, and are inconstant. Take them coolly, Bhārata!footnote{Descendent of Bharata = Arjuna (see Geneol: Tree at end of Lec: I).}
+</details>

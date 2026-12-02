@@ -42,3 +42,13 @@ inner harmony; perfect serenity and tranillity. There is clarity or clear vision
 The senses will not run towards external objects.The senses are the avenues of senseknowledge. They are the gateways of perception for the Self. When light shines in all the gates of the body; such as the eyes;
 the ears; etc. (in other words when there is the manifestation of the BuddhiVritti of the Antahkarana); then knowledge arises. You can understand by the mark of knowledge that Sattva is predominant. You can also know that Sattva is increasing by the mark of happiness. Just as the aspirant knows that Sattva is predominant in him by the marks of knowledge and happiness; so also he knows by the mark of knowledge that Rajas and Tamas are gradually decreasing.The ears shun whatever is improper to be heard. The eyes abandon what they should not look at. The tongue avoids to speak anything that is not right to speak of. The mind is not attracted by the sensual objects. Purity thus increases gradually by Japa; meditation; and selfrestraint. If there is increase of Sattva or harmony; there is also increase of knowledge. Sattva is the only sure means for the attainment of the knowledge of the Self. It lays the foundation of knowledge.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When through all the sense-openings in this body the light of knowledge radiates, then indeed one should know that Sattva predominates.
+</details>
+
+<details><summary>Telang</summary>
+
+When in this body at all portals light (that is to say) knowledge prevails, then should one know goodness to be developed.
+</details>

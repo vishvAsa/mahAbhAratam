@@ -22,3 +22,8 @@ title = "15 एवञ् ज्ञात्वा"
 कर्मणः क्षणिकत्वात्कथं तदेव कर्तव्यं इत्यतो वेदमुक्तम्। पूर्वमिव भवतीति
 पूर्वभावि अत एव कर्मेत्यनुवादः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With such knowledge, duty was performed even by the ancients who sought after Moksha. Therefore do thou perform Karma which was observed by the ancients and which is still more ancient.
+</details>

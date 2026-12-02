@@ -49,3 +49,8 @@ title = "59 विषया विनिवर्तन्ते"
 निराहारत्वब्रह्मसाक्षात्काराभ्यां भवतीत्येवमिन्द्रियजयस्य
 महाप्रयत्नसाध्यत्वमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The objects of sense, not the longing for them, turn away from the person who abstains from food; even that longing in him clears off, having seen the Supreme.
+</details>

@@ -34,3 +34,13 @@ read varteya instead of varteyam.-Tr.\] vigilantly in action, men will follow My
 जातु ever; कर्मणि in action; अतन्द्रितः unwearied; मम My; वर्त्म path;
 अनुवर्तन्ते follow; मनुष्याः men; पार्थ O Partha; सर्वशः in every way.Commentary If I remain inactive; people also will imitate Me and keep iet. They will all become Tamasic and pass into a state of inertia.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If ever I cease to be vigilantly engaged in action, O Pārtha, (then) people (would) follow My footsteps in everyway.
+</details>
+
+<details><summary>Telang</summary>
+
+For should I at any time not engage without sloth in action, men would follow in my path from all sides, O son of Prithâ!
+</details>

@@ -34,3 +34,13 @@ title = "17 युक्ताहारविहारस्य"
 Therefore he was not able to attain to success in Yoga. Too much of austerity is not necessary for Selfrealisation. This is condemned by the Lord in chapter XVII; verses 5 and 6. Austerity should not mean selftorture. Then it becomes diabolical. The Buddi Yoga of Krishna is a wise approach to austerity. Some aspirants take asceticism as the goal it is only the means but not the end. The nervous system is extremely,sensitive. It responds even to very slight changes and causes distraction of the mind. It is; therefore; very necessary that you should lead a very regulated and disciplined life and should be moderate in food; sleep and recreation. Take measured food. Sleep and wake up at the prescribed time. Sleeo at 9 or 10 p.m. and get up at 3 or 4 a.m.
 Only then will you attain to success in Yoga which will kill all sorts or pains and sorrows of this life.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is moderate in food and movements, in his engagement in actions, and in sleep and wakefulness, attains to Yoga which destroys misery.
+</details>
+
+<details><summary>Telang</summary>
+
+That devotion which destroys (all) misery is his, who takes due food and exercise, who toils duly in all works, and who sleeps and awakes (in) due (time).
+</details>

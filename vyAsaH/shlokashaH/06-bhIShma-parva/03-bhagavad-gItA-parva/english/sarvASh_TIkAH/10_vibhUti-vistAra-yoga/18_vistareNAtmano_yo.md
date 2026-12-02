@@ -40,3 +40,19 @@ and sovereignty (Aisvarya) and the various things to be meditated upon.
 Tell me again though You have described earlier in the seventh and the ninth chapters succinctly for there is no satiety in hearing Thy ambrosial speech or nectarlike conversation. However much of it I hear;
 I am not satisfied surely it is nectar of immortality for me.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Janārdana, tell me once more in detail about Your powers and glories; for I am not satiated by listening to Your nectar-like words.
+</details>
+
+<details><summary>Telang</summary>
+
+Again, O Ganârdana! do you yourself declare your powers and emanations; because hearing this nectar, I (still) feel no satiety. [^telang_10_p2_n1] [^telang_10_p2_n2] [^telang_10_p2_n3]
+
+[^telang_10_p2_n1]: Ânandagiri calls Asita father of Devala. See also Davids' Buddhism, p. 185; Müller's Anc. Sansk. Lit., p. 463.
+
+[^telang_10_p2_n2]: Scil. in human form for the good of the gods and the destruction of demons.
+
+[^telang_10_p2_n3]: To know you fully being impossible, what special manifestation of you should we resort to for our meditations?
+</details>

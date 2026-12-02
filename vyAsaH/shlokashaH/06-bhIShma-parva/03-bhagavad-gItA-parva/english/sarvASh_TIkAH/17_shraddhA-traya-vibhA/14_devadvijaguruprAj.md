@@ -40,3 +40,13 @@ The mind also will be thinned out. Suppressed sexdesire will attack you again an
 (Cf.III.41)The theory or doctrine that the mind should be controlled first is ite correct. This practice is intended for the firstclass type of spiritual aspirants. The middling type of students should control the senses first. The senses always have an outgoing tendency. The mind operates through the senses. Control of the one goes hand in hand with control of the other. Control of the senses is also control of the mind;
 because the mind is a bundle of senses only there is no mind without the senses.Just as an enemy can be easily conered if you have a twopronged attack; so also the mind can be controlled easily if you attack it on two fronts simultaneously -- an external attack on the senses and an internal attack on the mind itself by the eradication of the desires.To say; Control the mind first; you can control the senses (which is one point of view) or Control the senses first; you can control the mind easily (which is another point of view) is simply arguing in a vicious circle like Which came first -- the tree or the seed or You will get the knowledge of the Self if you control all desires -- and you can control all the desires only if you have knowledge of the Self.You need not worry yourself over this seeming paradox. Try to do either of the practices; viz.; control of the mind or control of the senses; according to your liking; capacity; taste and temperament. You can yourself find out by actual practice which is better. As you advance in your practice your doubtwill gradually disapperar and you will enjoy supreme peace and joy.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Worship of the gods, the twice-born, the preceptor and the wise, purity, straightforwardness, continence and non-injury, are said to be physical austerity.
+</details>
+
+<details><summary>Telang</summary>
+
+Paying reverence to gods, Brâhmanas, preceptors, and men of knowledge; purity, straightforwardness, life as Brahmakârin, and harmlessness, (this) is called the penance bodily.
+</details>

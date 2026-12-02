@@ -12,3 +12,8 @@ title = "13 गामाविश्य च"
 
 ॥15.13 -- 15.14॥ धेनोरावेशो न भूतधारणे कारणमित्यत आह -- **गामि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having entered into the earth I support all beings by My own power, and having become Soma, the embodiment of Amrita Rasa, I nourish all plants.
+</details>

@@ -11,3 +11,16 @@ title = "55 श्री भगवानुवाच"
 
 2.55 Prajahati etc. \[The expression 'a man-of-stabilized-intellect' denotes\] a man whose intellect has stabilized, i.e., has grown roots. Growing roots is growing roots permanently on the Self. For, if that is achieved, the agitation in the form of desire born of the distraction by sense-objects comes to an end. Therefore, the nomenclature 'a man-of-stabilized-intellect' applied to a man-of-Yoga, has an etymological sense and it is appropriate in this way. In this manner one estion has been answered.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ५१) इत्यादौ बुद्धिमच्छब्देन उक्तस्य स्थितप्रज्ञस्य  
+स्वरूपमुक्तप्रायमपि दुरधिगमत्वात् सम्यगनवधारितम्, इदानीं  
+केनापि अंशेन विशेष्य पुनरुच्यमानमवधारयेति अर्जुनं  
+बोधयितुं
+
+भगवानुवाच
+
+प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् ।  
+आत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ॥ ५७ ॥
+</details>

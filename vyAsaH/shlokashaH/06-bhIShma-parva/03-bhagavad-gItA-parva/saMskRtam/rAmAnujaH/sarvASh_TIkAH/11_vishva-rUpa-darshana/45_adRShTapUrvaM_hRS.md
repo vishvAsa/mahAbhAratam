@@ -16,3 +16,8 @@ title = "45 अदृष्टपूर्वं हृषितोऽस्म�
 
 11.45 Seeing Your form, never seen before, extremely marvellous and awe-inspiring, I am delighted, transported with love. But my mind is also troubled with awe. Hence reveal to me only Your most gracious form. Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O gracious Lord of all the gods headed by Brahma, and the foundation of the entire universe!
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Sighting what never before was sighted, I am glad (in heart), but troubled in mind. Thy other Form, show Me, Lord!; O Lord of lords! have mercy, O world's Asylum!.'
+</details>

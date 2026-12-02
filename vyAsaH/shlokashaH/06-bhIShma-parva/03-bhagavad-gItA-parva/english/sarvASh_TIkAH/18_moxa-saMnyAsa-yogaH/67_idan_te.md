@@ -34,3 +34,13 @@ title = "67 इदन् ते"
 अभ्यसूयति cavils at.Commentary This The scripture which has been taught to you.Service To the Guru.The scripture can be taught to him who does not speak ill of the Lord; who is a man of austerities; who is devoted;
 who is thirsting to hear and who renders service to his Guru.One who cavils at Me He who disregards Me taking Me for an ordinary man; who does not like to be told that I am the Lord.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Never should this be declared by you to one who is devoid of austerities, or who is not a devotee, nor to one who does not wish to hear it, nor one who cavils at Me.
+</details>
+
+<details><summary>Telang</summary>
+
+This you should never declare to one who performs no penance, who is not a devotee, nor to one who does not wait on (some preceptor), nor yet to one who calumniates me.
+</details>

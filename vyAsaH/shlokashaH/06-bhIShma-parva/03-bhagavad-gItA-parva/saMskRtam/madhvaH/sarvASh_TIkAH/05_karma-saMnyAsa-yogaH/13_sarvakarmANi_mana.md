@@ -15,3 +15,8 @@ title = "13 सर्वकर्माणि मनसा"
 कारयितृत्वाभिमानत्यागोऽपीति स्पष्टनम्। स्वरूपेण कर्मत्याग एवोच्यत
 इत्येतन्निराचष्टे **मनसे**ति। अन्यथा तद्व्यर्थं स्यादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having renounced by the mind all the actions, the dweller in the body who has control over the senses remains happy in the city of nine gates, neither doing nor causing (any body else) to do.
+</details>

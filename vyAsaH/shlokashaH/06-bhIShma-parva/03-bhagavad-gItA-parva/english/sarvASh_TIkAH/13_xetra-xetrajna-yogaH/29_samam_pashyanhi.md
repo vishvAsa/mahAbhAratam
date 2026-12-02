@@ -36,3 +36,13 @@ he does not injure the self by the self (mind) and therefore reaches the highest
 He destroys this body and takes another body and so on. But he who beholds the one Self in all beings does not destroy the Self by the self. Therefore he attains the Supreme Goal; i.e.; he attains release from the round of birth and death. Knowledge of the Self leads to liberation or salvation. Knowledge of the Absolute annihilates the ignorance in toto. If the ignorance is destroyed and false knowledge is also destroyed; all evils are simultaneously destroyed.Those who have realised that unity of the Self in all these diverse forms are never caught in the meshes of birth and death. They attain the state of Turiya
 (the fourth state beyond waking; dreaming and deep sleep) where form and sound do not exist.The self is everybodys friend and also his enemy as well. The idea first expressed in chapter VI; verses 5 and 6 is repeated here. (Cf.XVIII.20)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who sees that actions are in every way performed only by Prakriti, and likewise (sees) the Self as the non-doer, (alone) sees (in truth).
+</details>
+
+<details><summary>Telang</summary>
+
+For he who sees the lord abiding everywhere alike, does not destroy himself by himself, and then reaches the highest goal.
+</details>

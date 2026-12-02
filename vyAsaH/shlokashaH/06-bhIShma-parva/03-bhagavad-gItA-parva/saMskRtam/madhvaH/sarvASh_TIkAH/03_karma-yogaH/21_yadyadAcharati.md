@@ -16,3 +16,8 @@ title = "21 यद्यदाचरति"
 यद्वैकमेवेदं पदं यत्प्रमाणकं लौकिकं वैदिकं वा कर्म कुरुत
 इत्यनेनाभिप्रायेण तात्पर्यमाह **यदुक्ते**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatsoever a great man does, that other men also do; whatsoever he respects as authority, that the world follows, (whatsoever he makes the authority for his conduct, that the world also follows).
+</details>

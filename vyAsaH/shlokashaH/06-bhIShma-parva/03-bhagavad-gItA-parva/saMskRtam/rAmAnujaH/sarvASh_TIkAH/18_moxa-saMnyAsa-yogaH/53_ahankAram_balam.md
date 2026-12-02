@@ -23,3 +23,8 @@ the self, as well as neutralising the power of forcible Vasnas
 (tendencies) which nourish (egoism), and the resulting pride, desire,
 wrath and possessiveness. 'With no feeling of mine' means free from the notion that what does not belong to oneself belongs to oneself; 'Who is tranil' means, who finds sole happiness in experiencing the self. One who has become like this and performs the Yoga of meditation becomes worthy for the state of Brahman. The meaning is that, freed from all bonds, he experiences the self as It really is.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With ahaṅkāra, power, pride, lust, wrath and covetousness given up; from 'my-ness' freed;—the man of peace is fitted for the state of Brahm.'
+</details>

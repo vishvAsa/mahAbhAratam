@@ -16,3 +16,8 @@ title = "04 कथम् भीष्ममहम्"
 
 2.4 - 2.5 Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krsna, said as follows: 'How can I slay Bhisma, Drona and others worthy or reverence; After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them; For, it will be mixed with their blood.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Madhusūdana!footnote{See note 4, p. 18.} How can I, with darts, fight against Bhīshmafootnote{& 4. Both are preceptors of Pāṇḍavas and Kauravas. Bhīshma is the son of Śāntanu (See Geneal: Tree at end of Lec: I) and is a Kshatriya. He is called Bhīshma or "the Dreadful" because of his vow in abdicating the kingdom of his father in favor of a step-mother's sons. He is one of the leading characters of the Mahābhārata, a model of faithfulness and loyalty. In the great war he became the generalissimo of the Kaurava army. He was mortally wounded by Arjuna on the 10th day. Droṇa is a Brāhmaṇa by birth, the son of Rishi Bharadvāja. After his leaving the court of Pāñchāla in disgust, he was entrusted by Bhīshma with the education of the five Pāṇḍus and the hundred young Kuru princes. He assumed command of the Kuru army after Bhīshma's disablement.} and Droṇa?footnote{That is, Bhīshma and Droṇa.} O Striker of foes! are they not (on the other hand) fit to worship?
+</details>

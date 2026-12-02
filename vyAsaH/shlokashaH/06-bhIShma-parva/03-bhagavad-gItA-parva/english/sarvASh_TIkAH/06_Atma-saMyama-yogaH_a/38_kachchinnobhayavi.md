@@ -37,3 +37,13 @@ supportless; महाबाहो O mightyarmed; विमूढः deluded; �
 पथि in the path.Commentary Both the path of Karma or the path of ritualistic activity in accordance with the Karma Kanda of the Vedas on the one hand and the path of Yoga on the other.Path of Brahman the path by which Brahman can be reached or the way that leads to Brahman.The Yoga taught by the Lord here demands onepointed devotion to its practice. The aspirant turns away from the world and spurns heaven; too.
 Some people held that if he failed to attain the goal; he would have lost everything for nothing. Hence the estion.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Does he not, O mighty-armed one, fallen from both and without any support perish like a detached cloud, being deluded in the path of Brahman?
+</details>
+
+<details><summary>Telang</summary>
+
+Does he, fallen from both (paths), go to ruin like a broken cloud, being, O you of mighty arms! without support, and deluded on the path (leading) to the Brahman?
+</details>

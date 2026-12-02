@@ -55,3 +55,14 @@ title = "03 मम योनिर्महद्ब्रह्म"
 मत्स्यपुराणे। अर्थक्रमेणमम योनिर्महद्ब्रह्म इत्यत्र व्युत्क्रमेण
 व्याख्यानम्। मत्स्यपुराणोदाहरणप्रसङ्गादत्रोपपादनमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+My consort is Mahat-Brahma (the intelligent Prakriti). In that I place the germ. Thence comes the birth of all beings, O Bharata.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"योगिर्भार्या तथा स्थानं योनिः कारणमेव च ."  
+इति शब्दनिर्णये . अत्र योनिर्भार्या . "तस्मिन् गर्भं दधाम्यहम्" इति वाक्यशेषात् .. ३-१५ ..
+</details>

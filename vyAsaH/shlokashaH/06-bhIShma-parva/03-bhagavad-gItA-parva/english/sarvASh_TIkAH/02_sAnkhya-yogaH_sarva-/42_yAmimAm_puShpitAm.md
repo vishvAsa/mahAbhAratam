@@ -37,3 +37,13 @@ They say that there is nothing else beyond the sensual enjoyments in Svarga (hea
 Karma Kanda (the section dealing with action) and Jnana Kanda (the section dealing with knowledge). The Karma Kanda comprises the Brahmanas and the Samhitas. This is the authority for the Purvamimamsa school founded by Jaimini. The followers of this school deal with rituals and prescribe many of them for attaining enjoyments and power here and happiness in heaven. They regard this as the ultimate object of human existence. Ordinary people are attracted by their panegyrics. The Jnana Kanda comprises the Aranyakas and the Upanishads which deal with the nature of Brahman or the Supreme Self.Life in heaven is also transitory.
 After the fruits of the good actions are exhausted; one has to come back to this earthplane. Liberatio or Moksha can only be attained by knowledge of the Self but not by performing a thousand and one sacrifices.Lord Krishna assigns a comparatively inferior position to the doctrine of the Mimamsakas of performing Vedic sacrifices for obtaining heaven; power and lordship in this world as they cannot give us final liberation.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The dull-witted, whose minds are full of desire, who regard heaven as their highest goal, who are enamoured of the panegyric statements in the Vedas and assert that there is nothing else (higher than this), speak familiar flowery words about numerous kinds of rites (prescribed by the Vedas) producing birth, actions, and their results, as the means to enjoyment and power. Those who are attached to enjoyment and power, and whose minds are carried away by these (flowery words) do not attain one-pointed determination leading to concentration on the Lord.
+</details>
+
+<details><summary>Telang</summary>
+
+The state of mind consisting in firm understanding regarding steady contemplation does not belong to those, O son of Prithâ! who are strongly attached to (worldly) pleasures and power, and whose minds are drawn away by that flowery talk which is full of (ordinances of) specific acts for the attainment of (those) pleasures and (that) power, and which promises birth as the fruit of acts --(that flowery talk) which those unwise ones utter, who are enamoured of Vedic words, who say there is nothing else, who are full of desires, and whose goal is heaven.
+</details>

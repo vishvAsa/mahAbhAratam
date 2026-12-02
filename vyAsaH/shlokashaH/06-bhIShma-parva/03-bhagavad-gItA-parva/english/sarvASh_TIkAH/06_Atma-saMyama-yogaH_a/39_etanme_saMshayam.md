@@ -33,3 +33,17 @@ title = "39 एतन्मे संशयम्"
 another; संशयस्य of doubt; अस्य of this; छेत्ता dispeller; न not; हि
 verily; उपपद्यते is fit.Commentary There can be no better teacher than Thee for Thou art the omniscient Lord. Thou alone canst dispel this doubt. A Rishi (seer); a Deva (god); or a Muni (sage) will not be able to destroy this doubt.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This doubt of mine, O Krishna, You should dispel in its entirety, for there is none else but You who can remove this doubt.
+</details>
+
+<details><summary>Telang</summary>
+
+Be pleased, O Krishna! to entirely destroy this doubt of mine, for none else than you can destroy this doubt. [^telang_6_p4_n1] [^telang_6_p4_n2]
+
+[^telang_6_p4_n1]: Cf. p. 73 infra.
+
+[^telang_6_p4_n2]: The path to heaven, and that to final emancipation.
+</details>

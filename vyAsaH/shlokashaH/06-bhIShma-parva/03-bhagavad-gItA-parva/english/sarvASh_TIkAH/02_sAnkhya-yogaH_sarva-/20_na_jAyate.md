@@ -39,3 +39,15 @@ this; पुराणः ancient; न not; हन्यते is killed; हन�
 शरीरे in body.Commentary This Self (Atman) is destitute of the six types of transformation or BhavaVikaras such as birth; existence; growth;
 transformation; decline and death. As It is indivisible (Akhanda). It does not diminish in size. It neither grows nor does It decline. It is ever the same. Birth and death are for the physical body only. Birth and death cannot touch the immortal; allpervading Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+*20. It (self) is not born and it does not die at any time. And it does not again come into existence by being born. It (self) is birthless, constant, eternal and ancient; it is not slain when the body is slain.
+</details>
+
+<details><summary>Telang</summary>
+
+It is not born, nor does it ever die, nor, having existed, does it exist no more.
+
+Unborn, everlasting, unchangeable, and primeval, it is not killed when the body is killed.
+</details>

@@ -37,3 +37,13 @@ Meditate on the Self or on the Lord Hari with four hands; or on Lord Krishna; Ra
 Take only 3 or 4 articles of food. Take one meal only. Sleep on the floor. Observe celibacy and the vow of silence. Do not come out of the room. Speak little if you do not observe perfect silence. Do the Anushthana on the banks of the Ganga or any sacred river. Try to do one or several Purascharanas of your Ishta Mantra. If there are five letters
 (syllables in English) in the Mantra; 500;000 repetitions of the Mantra will constitute one Purascharana.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Resorting to a sequestered place, eating little, controlled in speech, body and mind, always devoted to the Yoga of contemplation. cultivating dispassion.
+</details>
+
+<details><summary>Telang</summary>
+
+A man possessed of a pure understanding, controlling his self by courage, discarding sound and other objects of sense, casting off affection and aversion; who frequents clean places, who eats little, whose speech, body, and mind are restrained, who is always intent on meditation and mental abstraction, and has recourse to unconcern, who abandoning egoism, stubbornness, arrogance, desire, anger, and (all) belongings, has no (thought that this or that is) mine, and who is tranquil, becomes fit for assimilation with the Brahman.
+</details>

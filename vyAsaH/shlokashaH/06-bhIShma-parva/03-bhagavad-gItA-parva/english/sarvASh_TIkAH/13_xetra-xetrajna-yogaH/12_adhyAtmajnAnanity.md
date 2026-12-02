@@ -39,3 +39,8 @@ ignorance; यत् which; अतः from it; अन्यथा opposed.Commen
 lust; anger; greed; pride; hypocrisy; attachment; cunningness;
 diplomacy; injuring others; is ignorance. These evil traits which are the products of ignorance bind a man to Samsara. If you wish to attain the knowledge of the Self you will have to eradicate these evil traits which stand as stumbling blocks on the path of salvation. If you cultivate the opposite virtues; the evil traits will die by themselves just as the plants which are deprived of water in a garden die by themselves. It is difficult to eradicate the evil traits by fighting against them.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I shall tell you that which has to be known, knowing which one attains immortality; it is the beginningless, supreme Brahman, which is said to be neither being nor non-being.
+</details>

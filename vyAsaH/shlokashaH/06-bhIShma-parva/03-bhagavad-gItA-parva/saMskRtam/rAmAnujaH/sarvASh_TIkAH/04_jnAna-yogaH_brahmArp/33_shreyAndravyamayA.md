@@ -18,3 +18,8 @@ title = "33 श्रेयान्द्रव्यमयाद्यज्�
 
 4.33 Karma Yoga has two aspects - knowledge and material ingredients. Of these two, the component of knowledge is superior to the component of material ingredients. Knowledge is the culmination of all actions and of everything else, accessories and other things helpful. This knowledge alone, which is to be obtained by all means, is practised as comprehended in Karma Yoga. And this knowledge being regularly practised, reaches gradually what is ultimately attainable i.e., the vision of the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The wisdom-element, Parantapafootnote{'Harasser of foes,' a nom de guerre of Arjuna.}! is superior in the yajñas, requiring a profusion of material.footnote{Dravya means any material required for an act, and therefore includes money.} complete act, Pārtha!footnote{Arjuna (see note 1, p 15).} ultimately ends in wisdom.'footnote{A confusion will arise here in the mind of the student, as to why karma was all the while extolled, and now jñāna is extolled. Are they separate, or the one in the other? These doubts will be cleared up in an Introduction.}
+</details>

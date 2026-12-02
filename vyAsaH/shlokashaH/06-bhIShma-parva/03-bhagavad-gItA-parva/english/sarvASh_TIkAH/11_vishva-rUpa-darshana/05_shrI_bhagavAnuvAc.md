@@ -38,3 +38,14 @@ All beings and entities are there. The fat and the lean; the short and the tall;
 the noisy and the silent; those that are awake; those that are asleep;
 the beautiful and the ugly; and all grades of beings with their distinctive marks are all there. The blueness of the sky; the yellowness of the silk; the redness of the twilight; the blackness of the coal; the whiteness of the snow; and the greenness of the leaves will be seen by you. You will also behold the objects of various shapes.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: See My various divine forms, O Pārtha, of diverse hues and shapes, by the hundreds and thousands.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+In hundreds and in thousands see my forms, O son of Prithâ! various, divine, and of various colours and shapes.
+</details>

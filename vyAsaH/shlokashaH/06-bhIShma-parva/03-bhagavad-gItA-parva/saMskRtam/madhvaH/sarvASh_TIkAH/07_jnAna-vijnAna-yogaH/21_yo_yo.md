@@ -21,3 +21,8 @@ title = "21 यो यो"
 अनन्तफलत्वं मूलरूपभक्तानामस्तु अवतारतनुभक्तानामन्तवत्फलाङ्गीकारे को
 विरोधः इत्यत आह **अवतार इति**। कुत्र चावतारे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whoever being devoted wishes with perfect faith to worship a particular form, of such a one I maintain the same faith unshaken.
+</details>

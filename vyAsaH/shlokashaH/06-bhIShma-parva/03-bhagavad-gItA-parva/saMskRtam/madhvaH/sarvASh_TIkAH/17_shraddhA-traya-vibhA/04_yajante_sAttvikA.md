@@ -14,3 +14,10 @@ title = "04 यजन्ते सात्त्विका"
 श्रद्धास्वरूपम्। प्रतिज्ञातं श्रद्धात्रैविध्यमेवोच्यते अतो नासङ्गतिरिति
 भावः। एतेन सात्त्विका इत्यादेः सात्त्विकश्रद्धा इत्यादिरर्थ उक्तो भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sâtvika people sacrifice to the gods (Devas) ; Rajasas to Yakshas and Rakshasas ; the others, Tamasa people, to demons and ghosts.
+
+state of being Bhutas, the spirits that are the attendants of god Śiva.
+</details>

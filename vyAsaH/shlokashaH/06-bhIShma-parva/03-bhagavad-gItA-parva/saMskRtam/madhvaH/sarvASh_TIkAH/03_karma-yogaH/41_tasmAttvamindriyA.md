@@ -19,3 +19,8 @@ title = "41 तस्मात्त्वमिन्द्रियाण्�
 प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः
 कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, O Best of the Bharatas, having first restrained the senses, do thou slay him out, the evil thing; for, he is destructive of both knowledge and wisdom.
+</details>

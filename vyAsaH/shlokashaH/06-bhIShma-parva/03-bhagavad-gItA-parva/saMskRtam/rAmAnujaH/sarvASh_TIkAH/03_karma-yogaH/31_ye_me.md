@@ -22,3 +22,8 @@ title = "31 ये मे"
 ('even they from Karmas'), these men are divided into three groups. The
 meaning is that those who, even if they do not act upon the meaning but still believe in this meaning of the Sastras and do not cavil at it, will be cleansed of their evil by their faith and freedom from fault-finding. For, if they have faith they will, before long, take to the practice of this very meaning of the Sastras and be freed. Sri Krsna now speaks of the evil that will befall those who do not practice this instruction of the Upanisads, i.e., those who are faithless and who cavil at it.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso, men, will follow this eternal behest of Mine, filled with faith or (at least) void of ill-will, shall be released from all deeds.
+</details>

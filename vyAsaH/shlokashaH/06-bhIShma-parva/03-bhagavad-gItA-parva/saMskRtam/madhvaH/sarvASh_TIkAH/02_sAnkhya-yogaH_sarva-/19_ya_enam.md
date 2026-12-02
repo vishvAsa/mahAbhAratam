@@ -37,3 +37,10 @@ title = "19 य एनम्"
 पृथगुपाध्यभावाच्च। जीवस्येश्वराधीनक्रियत्वे श्रुतिं चाह
 **ध्यायती**वेति। ईश्वरो जीवं ध्यायतीत्यर्थः। इवशब्दोऽल्पार्थे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Know that to be the imperishable by which all this is pervaded, &c.
+
+He who thinks this (person) to be the slayer and he who thinks this (person) to be slain—those two do not perceive (the truth); (for) this (person) does not slay; nor is he slain
+</details>

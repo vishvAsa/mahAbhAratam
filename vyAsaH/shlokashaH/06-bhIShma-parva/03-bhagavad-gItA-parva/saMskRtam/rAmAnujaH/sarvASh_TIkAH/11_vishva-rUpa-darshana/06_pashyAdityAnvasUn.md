@@ -16,3 +16,8 @@ title = "06 पश्यादित्यान्वसून्रुद्�
 
 11.6 Behold in My single form (i.e., the many forms in the one form revealed to Arjuna), the twelve Adityas, eight Vasus, eleven Rudras, the two Asvins and forty-nine Maruts. This is just illustrative. Behold all those things directly perceived in this world and those described in the Sastras, and also many marvels, not seen before in all the worlds and in all the Sastras.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Behold the Ādityas, the Vasus, the Rudras, the Aṣvins, and the Maruts. Behold wonders, Bhārata!, many, and never before seen.footnote{‘The Sun, the moon, the stars the seas, the hills and the plains. ‘Are not these, O Soul, the vision of Him Who reigns? Tennyson.}
+</details>

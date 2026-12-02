@@ -37,3 +37,13 @@ etc.)Harshasokanvitah Joy on the attainment of what is desirable;
 pleasant or agreeable sorrow on the attainment of what is not desirable;
 pleasant or agreeable; and on having to part with what is desirable. He will be elated with joy when he attains success he will be overcoming by grief when he fails in his undertaking.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+An agent who is interested, desirous of the fruit of action, greedy, malevolent, unclean and subject to elation and dejection, is declared to be Rājasika.
+</details>
+
+<details><summary>Telang</summary>
+
+That agent is called passionate, who is full of affections, who wishes for the fruit of actions, who is covetous, cruel, and impure, and feels joy and sorrow.
+</details>

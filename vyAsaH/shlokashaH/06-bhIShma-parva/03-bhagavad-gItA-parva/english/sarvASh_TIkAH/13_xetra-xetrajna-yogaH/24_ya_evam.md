@@ -43,3 +43,13 @@ Therefore it is proper to say that the liberated sage is not born again.
 He will not take another body when the body through which he attained knowledge perishes. As ignorance; the cause of this body; is destroyed by the knowledge of the Self; birth; the effect of ignorance; is also destroyed. As one takes birth through virtuous and vicious actions; a sage will not take birth as his virtuous and visiouc actions (the whole Sanchita or accumulated Karmas of his previous births) are destroyed by the knowledge of the Self. The Karmas done by him after he has attained Selfrealisation cannot touch him at all as he has neither egoism
 (agency) nor desires. (Cf.XIII.32)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Some see the Self in the Self by the self through meditation, others by (the path of) knowledge, some others by Yoga and (still) others by the path of action.
+</details>
+
+<details><summary>Telang</summary>
+
+He who thus knows nature and spirit, together with the qualities, is not born again, however living.
+</details>

@@ -13,3 +13,8 @@ title = "25 अव्यक्तोऽयमचिन्त्योऽयम�
 तत्कथमुच्यतेऽव्यक्तोऽयमचिन्त्योऽयमिति तत्राऽऽह **अतएवे**ति।
 अचिन्त्यशक्तित्वादेव। यथोक्तं अतोऽनन्ते न तथाहि लिङ्गम् इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He is unmanifest; He is incomprehensible; He is not changeable; He is (so) described (by the Srutis). Therefore, it is not fit that having known this (soul) to be such, thou shouldst grieve.
+</details>

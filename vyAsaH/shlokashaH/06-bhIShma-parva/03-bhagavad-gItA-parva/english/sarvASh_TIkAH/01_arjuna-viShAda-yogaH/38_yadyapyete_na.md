@@ -32,3 +32,8 @@ title = "38 यद्यप्येते न"
 1.38 यद्यपि though; एते these; न not; पश्यन्ति see; लोभोपहतचेतसः with intelligence overpowered by greed; कुलक्षयकृतम् in the destruction of families; दोषम् evil; मित्रद्रोहे in hostility to friends; च and; पातकम्
 sin.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Although these, with their minds overcome by greed, see no evil in destroying the family or sin in hostility to friends, why should we, O Janārdana, who see the evil resulting from destruction of the family, not learn to desist from this sin ?
+</details>

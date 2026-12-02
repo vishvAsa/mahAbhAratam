@@ -22,3 +22,8 @@ title = "08 अमानित्वमदम्भित्वमहिंस�
 -- **आत्मे**ति। आर्जवं ज्ञानसाधनं यथा स्यात्तथा व्याचष्टे --
 **आर्जवमि**ति। एतच्च सन्मार्ग इति ज्ञातव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Absence of attachment to the objects of sense, absence of pride, constant perception of the misery and evil of birth, death, old age and disease.
+</details>

@@ -11,3 +11,8 @@ title = "36 द्यूतञ् छलयतामस्मि"
 
 ॥10.36॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am I; determination I am; the strength of the strong I am;
+</details>

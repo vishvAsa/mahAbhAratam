@@ -147,3 +147,8 @@ title = "01 एवं सततयुक्ता"
 उत्तरापव्याख्याननिराकरणं तु तात्पर्यनिर्णय इत्युक्तमेव व्याख्यानमिति
 स्थितम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Those that are always engaged in contemplation,—the devotees who thus with faith worship Thee such, (of these and of) those who devoutly worship the imperishable Avyakta, which are the best that have known Yoga?
+</details>

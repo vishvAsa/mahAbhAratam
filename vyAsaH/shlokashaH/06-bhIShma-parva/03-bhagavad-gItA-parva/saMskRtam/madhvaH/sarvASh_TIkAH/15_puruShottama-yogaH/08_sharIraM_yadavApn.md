@@ -49,3 +49,14 @@ title = "08 शरीरं यदवाप्नोति"
 विषयभोगोऽस्योच्यते; न चेश्वरस्यासावस्ति; किन्तु जीवस्यैव
 तत्कथमिदमीश्वरविषयं इत्यत आह -- **भोग** इति। पुरस्तात् सप्तमे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When the Lord comes into the body (of the Jiva) Jiva then impelled by Him carries the organs with (himself), and when He departs from it (taking Jiva with Him), He goes then taking these, even as the wind does, carrying the fragrant particles from their abode.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+शब्दादीन् प्रत्यथ यदा जीवमादाय यात्यतः .  
+गृहीत्वैतानि संयाति वायुर्गन्धानिवाऽशयात् .. ८ ..
+</details>

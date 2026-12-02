@@ -35,3 +35,8 @@ and then one should think of nothing else, having fixed the mind upon the self.
 placed in the Self; मनः the mind; कृत्वा having made; न not; किञ्चित्
 anything; अपि even; चिन्तयेत् let him think.Commentary The practitioner of Yoga should attain tranillity gradually or by degrees; by,means of the intellect controlled by steadiness. The peace of the Eternal will fill the heart gradually with thrill and bliss through the constant and protracted practice of steady conentration. He should make the mind constantly abide in the Self within through ceaseless practice. If anyone constantly thinks of the immortal Self within; the mind will cease to think of the objects of sensepleasure. The mental energy should be directed along the spiritual channel by Atmachintana or constant contemplation on the Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+One should withdraw by degrees, establishing the mind in the Self by the intellect regulated by concentration, and should not think of anything else.
+</details>

@@ -53,3 +53,8 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 षष्ठीभ्रान्तिनिरासाय सकाशादित्युक्तम्। बुद्धिरात्मज्ञानम्। ज्यायसी
 प्रशस्ततरा।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: If, in Thy judgment, knowledge is superior to action, O Janardana, why dost Thou, O Kesava (still) urge me on (1) to action, (2) to this terrible action?
+</details>

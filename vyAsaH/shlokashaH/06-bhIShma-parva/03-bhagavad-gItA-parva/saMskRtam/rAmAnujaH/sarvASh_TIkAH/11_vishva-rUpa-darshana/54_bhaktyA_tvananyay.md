@@ -20,3 +20,8 @@ title = "54 भक्त्या त्वनन्यया"
 'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U.,
 3.2.3).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+By Bhakti alone, Arjuna!—exclusive—am I possible to be thus—in essence—seen and known and penetrable, Parantapa!.
+</details>

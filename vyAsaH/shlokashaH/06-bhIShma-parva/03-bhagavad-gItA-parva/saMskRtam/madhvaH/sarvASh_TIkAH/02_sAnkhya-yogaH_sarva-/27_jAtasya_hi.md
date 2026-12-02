@@ -13,3 +13,10 @@ title = "27 जातस्य हि"
 **कुत** इति। शङ्कामनूद्य तथापि न शोचितुमर्हसीत्युक्तम् तत्र को
 हेतुरित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For, certain is death for the born, and certain is birth for the dead, therefore in matters inevitable thou shouldst not grieve.
+
+Further, if thou knowest that he is invariably born and he is invariably dead, &c.
+</details>

@@ -21,3 +21,8 @@ title = "05 न हि"
 कर्मशब्दस्तावदसङ्कुचितार्थः परेणाप्यङ्गीकर्तुमशक्य इति प्रतिपादयितुं
 कर्माणि सर्वात्मना त्यक्तुं नैव शक्यानीत्यनेनाहेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Indeed, no body can ever remain for a moment without doing some work; for by every one under the power of the Lord, by the qualities of Prakriti some work is caused to be done.
+</details>

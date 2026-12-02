@@ -36,3 +36,12 @@ title = "06 सन्न्यासस्तु महाबाहो"
 तत्कथमेवमुच्यते इत्यत आह **मुनिरि**ति। मुनिशब्दस्य
 कामवर्जनलक्षणसन्न्यासवचनत्वं कुतः इत्यत आह **तच्चे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Children talk that Sankhya and Yoga are separate; but not the wise; he who properly follows even one realises the fruit of both.
+
+Further, Sanyasa, O Mighty-armed, is hard to realise in the absence of Yoga; the sage united to Yoga ere long reaches Brahman.
+
+Whereas Sanyasa is hard to realise except in the form of Yoga; the sage united to Yoga ere long reaches Brahman.
+</details>

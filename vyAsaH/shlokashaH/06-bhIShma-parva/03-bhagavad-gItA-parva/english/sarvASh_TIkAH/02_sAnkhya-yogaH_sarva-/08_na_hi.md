@@ -37,3 +37,19 @@ that; शोकम् grief; उच्छोषणम् drying up; इन्द
 prosperous; राज्यम् dominion; सुराणाम् over the gods; अपि even; च and;
 आधिपत्यम् lordship.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I do not indeed see that which would remove this grief of mine that is utterly drying up my senses, even if I were to attain in this world a kingdom without rivals and prosperous, and even lordship over the gods.
+</details>
+
+<details><summary>Telang</summary>
+
+For I do not perceive what is to dispel that grief which will dry up my organs after I shall have obtained a prosperous kingdom on earth without a foe, or even the sovereignty of the gods. [^telang_2_p3_n1] [^telang_2_p3_n2] [^telang_2_p3_n3]
+
+[^telang_2_p3_n1]: The commentators say that 'heart' here signifies the dispositions which are stated in chapter XVIII infra, p. 126. The feeling. of 'helplessness' is incompatible with what is there stated as the proper disposition for a Kshatriya.
+
+[^telang_2_p3_n2]: I. e. by the heat of vexation; the meaning is, 'which will cause constant vexation of spirit.'
+
+[^telang_2_p3_n3]: I. e. if the means employed are the sinful acts referred to.
+</details>

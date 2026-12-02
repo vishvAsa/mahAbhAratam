@@ -72,3 +72,20 @@ stated the three kinds of austerity:
 
 [[८३१]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They declare that worship to be Tâmasic which is contrary to the ordinances, in which no food is distributed, which is devoid of mantras and gifts, and which is devoid of faith.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+विधिहीनमिति । स्पष्टोऽर्थः ।  
+शारीरादिभेदेन तपसस्त्रैविध्यमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+विधिहीनमिति । चोदनास्पर्शानर्हत्वात् विधिहीनम्, ब्राह्मणादिभ्यो यस्मिन्यज्ञे ऽन्नमसृष्टमदत्तं सो ऽयमसृष्टान्नस्तम्, मन्त्रैर्हीनम्, तत्र हेतुरदक्षिणम् उक्तिमात्रदक्षिणं पश्चाद्दास्याम इति, अत एव श्रद्धाविरहितं च यज्ञं तामसमिति शिष्टाः परिचक्षते कथयन्ति । ऐहिकामुष्मिकफलवैरल्यात् राजसतामसयज्ञौ सात्त्विकैः त्याज्यावित्यर्थः ।  
+अथेदानीं शारीरादिभेदेन तपसस्त्रैविध्यमुच्यते—देवेति त्रिभिः ।
+</details>

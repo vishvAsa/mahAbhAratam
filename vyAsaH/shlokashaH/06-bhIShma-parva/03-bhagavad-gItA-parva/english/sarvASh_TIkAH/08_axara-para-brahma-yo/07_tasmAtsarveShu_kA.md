@@ -31,3 +31,13 @@ shalt come to; असंशयम् doubtless.Commentary The whole mental machi
 VarnashramaDharmas (the duties pertaining to the various castes and orders of life) and NityaNaimittika Karmas are the Upalakshanas (factors suggested or alluded to).The ChittaVritti which is of the form of the object meditated upon is the Bhavana. (ChittaVrittis is mental modification). The Bhavana is for those who practise Saguna Upasana.
 Bhavana at the time of separtion of the body is not necessary for a sage or a Jnani who has attained to the knowledge of the Self or Selfrealisation. (Cf.IX.34XII.8;11)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, remember Me at all times and fight; with your mind and intellect devoted to Me, shall attain Me alone—there is no doubt about this.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, at all times remember me, and engage in battle. Fixing your mind and understanding on me, you will come to me, there is no doubt.
+</details>

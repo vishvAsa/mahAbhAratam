@@ -37,3 +37,13 @@ that; पार्थ O Arjuna; सात्त्विकी Sattvic (pure).Co
 they cannot run towards external sensual objects; they cannot do any mischief; they cannot move in ways which are opposed to the scriptures;
 they will be absorbed into their respective causes and their outgoing tendencies will be totally checked.This firmness is not repression or suppression; but an intelligent sublimation and inner transformation.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That tenacity, unswerving through Yoga, by which one controls the functions of the mind, the breaths (Prāṇas) and the senses, is Sāttvika, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+That courage, O son of Prithâ! is good courage, which is unswerving, and by which one controls the operations of the mind, breath, and senses, through abstraction.
+</details>

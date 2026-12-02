@@ -13,3 +13,9 @@ title = "17 तद्बुद्धयस्तदात्मानस्त�
 
 5.17 Because it is only the inherent nature that exerts thus, therefore \[the Lord\] says that the men, who have destroyed their illusion would remain as follows -
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः ।  
+गच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धौतकल्मषाः ॥ १७ ॥
+</details>

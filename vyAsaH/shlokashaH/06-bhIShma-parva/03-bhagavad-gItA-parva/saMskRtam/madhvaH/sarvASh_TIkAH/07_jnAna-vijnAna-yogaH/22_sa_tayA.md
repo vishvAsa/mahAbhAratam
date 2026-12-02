@@ -21,3 +21,8 @@ title = "22 स तया"
 अनन्तफलत्वं मूलरूपभक्तानामस्तु अवतारतनुभक्तानामन्तवत्फलाङ्गीकारे को
 विरोधः इत्यत आह **अवतार इति**। कुत्र चावतारे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Endowed with such faith he follows the worship of That; and thence he obtains those desires which are ordained only by Me.
+</details>

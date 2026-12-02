@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.28॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"At seeing these my kinsmen, O Krishna, that stand up eager to fight, my limbs fail and my mouth is parched, my body quivers and my hair stands on end; gandiva slips from my hand and my skin burns all over.
+</details>

@@ -37,3 +37,8 @@ title = "16 चतुर्विधा भजन्ते"
 गौणविग्रहत्वज्ञानस्य कारणमुक्तम्। अत्र तु स्वदोषादेव न मां प्रपद्यन्ते।
 न तु मत्प्रपत्तेर्मायातरणोपायत्वाभावादित्यतो महान्भेदः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of four classes are the righteous people that worship Me, O Arjuna ; the afflicted, the seeker after knowledge, the seeker after wealth and the wise man, O the foremost of the Bharata race.
+</details>

@@ -38,3 +38,13 @@ from the sense-organs different is the mind; from the mind too the intellect is 
 When the mind is in a state of doubt; the intellect comes to its resuce.
 The Self; the Witness; is superior even to the intellect; as the intellect borrows its light from the Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The senses are said to be superior (to their objects); superior to the senses is the mind; but superior to the mind is the intellect; while that which is superior to the intellect is the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+It has been said, Great are the senses, greater than the senses is the mind, greater than the mind is the understanding. What is greater than the understanding is that.
+</details>

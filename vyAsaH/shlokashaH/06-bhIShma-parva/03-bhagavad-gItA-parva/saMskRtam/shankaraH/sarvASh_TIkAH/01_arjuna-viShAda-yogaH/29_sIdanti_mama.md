@@ -51,3 +51,18 @@ starts from 2.10.
 
 (पूर्वतने व्याख्यातम्।)
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Seeing these kinsmen, O Krishna, arrayed and desirous to fight, my limbs droop down, and my mouth is dried up. A tremor comes on my body and my hairs stand on end,
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सीदन्तीति । हन्तुं मम गात्राणि करचरणादयः सीदन्ति शिथिलायन्ते । मुखं च परिशुष्यति शुष्कीभवति । शरीरे वेपथुः कम्पो रोमहर्षो भयसंतापाभ्यां रोमोद्गमश्च जायते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वेपथुरिति । शरीरे मे वेपथुः अकस्मात् कम्पश्च, रोम्णां पुलकितत्वं रोमहर्षः रोमाञ्चश्च जायते । किं तेनेति तत्राह—गाण्डीवमिति । गाण्डीवनामकं धनुरपि स्वहस्तात्स्रंसते च्यवत इत्यर्थः । किं च त्वक् चैव त्वगिन्द्रियमपि स्वजनवधप्रयुक्तेन शोकवह्निना परितः समन्ताद् दह्यते संतप्यत इत्यर्थः ॥ -२९, २९- ॥
+</details>

@@ -39,3 +39,8 @@ title = "03 न रूपमस्येह"
 मिथ्याज्ञानत्वात् श्रुतिसंवादाच्चैवमेवेत्याह -- **तच्चे**ति। तं वै
 प्रपद्ये यं वै प्रपद्ये इति तच्छुतावेव अतस्तं छेदकमेव।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Here the nature of this (the world-tree) is not perceived as it is, nor is that perceived which is the end and the beginning, nor what has entered into it; this Aswattha which has struck very strong roots, having cut it with the strong weapon of (knowledge) and the absence of attachment;
+</details>

@@ -32,3 +32,13 @@ All this is the work of Nature.
 
 5.14 न not; कर्तृत्वम् agency; न not; कर्माणि actions; लोकस्य for this world; सृजति creates; प्रभुः the Lord; न not; कर्मफलसंयोगम् union with the fruits of actions; स्वभावः nature; तु but; प्रवर्तते leads to action.Commentary The Lord does not create agency or doership. He does not press anyone to do actions. He never tells anyone; Do this or do that. He does not bring about the union with the fruit of actions. It is Prakritit or Nature that does everything. (Cf.III.33)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Lord creates for this world neither agency nor actions nor the union with the fruit of actions; but nature acts.
+</details>
+
+<details><summary>Telang</summary>
+
+The Lord is not the cause of actions, or of the capacity of performing actions amongst men, or of the connexion of action and fruit. But nature only works.
+</details>

@@ -16,3 +16,15 @@ title = "33 श्रेयान्द्रव्यमयाद्यज्�
 सम्पूर्णता सफलता सा च ज्ञाने सतीति सन्निधानाज्ज्ञानलक्षणेनैव फलेनेति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Better than the sacrifice of substances is the sacrifice of wisdom, O Parantapa ; every act, be it the smallest, O Partha, finds its accomplishment in wisdom.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+सर्वं कर्म आखिलम् आ समन्तादल्पं ज्ञाने परिसमाप्यते . ज्ञाने जाते पूर्यते .  
+"समाप्तविद्यान् धनुषि श्रेष्ठान् यान् सप्त मन्यसे ."  
+इतिवत् समाप्तिशब्दोऽत्र पूर्तिवाची . "ज्ञानासिनाऽत्मनः . छित्वैनं संशयं योगमातिष्ठ .." इति पुनर्योगकथनात् .. ३३ ..
+</details>

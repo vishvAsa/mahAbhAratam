@@ -37,3 +37,13 @@ for it is full of sin, and is the destroyer of knowledge and of wisdom.
 ज्ञानविज्ञाननाशनम् the destroyer of knowledge and realisation
 (wisdom).Commentary Jnana is knowledge obtained through the study of scriptures. This is indirect knowledge or Paroksha Jnana. Vijnana is direct knowledge or personal experience or Anubhava through Selfrealisation or Aparoksha Jnana. Control the senses first and then kill desire.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, controlling the senses at the very outset, O best of the Bharatas (Arjuna), kill this sinful thing which destroys realization and knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, O chief of the descendants of Bharata! first restrain your senses, then cast off this sinful thing which destroys knowledge and experience.
+</details>

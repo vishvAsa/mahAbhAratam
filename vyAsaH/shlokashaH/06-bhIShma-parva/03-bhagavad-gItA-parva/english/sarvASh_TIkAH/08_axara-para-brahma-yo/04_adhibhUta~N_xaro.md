@@ -30,3 +30,13 @@ here; देहे in the body; देहभृताम् of the embodied; व
   
 Vishnu. Lord Vishnu identifies Himself with all sacrificial acts. Yajna is verily Vishnu; says the Taittiriya Samhita of the Veda. Lord Krishna says; I am the presiding deity in all acts of sacrifice in the body. All sacrifices are done by the body and so it may be said that they rest in the body.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Perishable entities are called Adhibhuta, the cosmic Being is called Adhidaiva, and I Myself am called the Adhiyajna in this body, O best of embodied beings.
+</details>
+
+<details><summary>Telang</summary>
+
+The Adhidaivata is the (primal) being. And the Adhiyagña, O best of embodied (beings)! is I myself in this body.
+</details>

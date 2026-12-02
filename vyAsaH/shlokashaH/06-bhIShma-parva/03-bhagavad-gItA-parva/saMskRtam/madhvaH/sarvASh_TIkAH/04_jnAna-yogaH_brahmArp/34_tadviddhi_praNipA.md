@@ -15,3 +15,8 @@ title = "34 तद्विद्धि प्रणिपातेन"
 अभिभवात् ज्ञानस्य। अर्जुनस्य ज्ञानित्वे सिद्धे भवेदेतत्। तत्रैव किं
 प्रमाणं इत्यत आह **मा त्वि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, by supplication, by service, by respectful inquiry, the wise that see the truth will impart thee knowledge, do thou learn that from them.
+</details>

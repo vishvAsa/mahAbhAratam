@@ -12,3 +12,8 @@ title = "58 यदा संहरते"
 
 ॥2.58॥**यदा संहरत** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Further, when again, he can, without effort, even as a tortoise does its limbs, withdraw all his senses from their objects, his wisdom is securely established.
+</details>

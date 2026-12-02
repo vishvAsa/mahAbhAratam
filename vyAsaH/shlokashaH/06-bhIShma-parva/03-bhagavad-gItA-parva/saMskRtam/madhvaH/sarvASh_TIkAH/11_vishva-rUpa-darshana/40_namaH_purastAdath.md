@@ -25,3 +25,8 @@ title = "40 नमः पुरस्तादथ"
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou art infinite force and immeasurable prowess; because Thou prevadest everything, therefore Thou art All.
+</details>

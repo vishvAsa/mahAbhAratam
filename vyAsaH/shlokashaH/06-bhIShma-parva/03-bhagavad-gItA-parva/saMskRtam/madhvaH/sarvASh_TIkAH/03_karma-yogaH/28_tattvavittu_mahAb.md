@@ -26,3 +26,8 @@ title = "28 तत्त्ववित्तु महाबाहो"
 विवक्षितो ग्रन्थान्तरादवगन्तव्यः। गुणा गुणेष्विति पदद्वयस्य
 विवक्षितमर्थमाह **गुणा** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whereas he, O mighty-armed, who sees the truth, of the divisions of qualities and functions, understands that qualities are in qualities and, therefore, (he) forms no attachment.
+</details>

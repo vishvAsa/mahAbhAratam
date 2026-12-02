@@ -44,3 +44,8 @@ title = "02 अधश्चोर्ध्वम्"
 इत्यनेनाश्वत्थशब्दार्थकथनम्। तत्किं क्षणिकः न स्थीयते प्रवाहव्ययो
 नास्तीत्यर्थः। तस्योपपादनम् -- **न ही**ति। द्विरुक्तिस्तात्पर्यार्था।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Downwards and upwards are spread its branches which are grown stout by the Gunas, of which the objects are the tender fruits; of which (tree) the roots are well spread below too,—roots which in the world of men follow Karma.
+</details>

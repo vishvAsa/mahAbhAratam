@@ -13,3 +13,8 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 इत्यत आह -- **त्याग**मिति। उपपादितमेतत्त्यागाच्छान्तिः \[12।12\]
 इत्यत्र।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The undesirable, desired and mixed—thus threefold is the fruit hereafter of Karma for those that do not relinquish its fruit; but there is nothing anywhere for those who renounce.
+</details>

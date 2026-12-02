@@ -17,3 +17,8 @@ title = "18 विद्याविनयसम्पन्ने"
 अपरोक्षज्ञानसाधनता च प्रकरणगम्येत्यत आशयवानित्युक्तम्। पण्डितशब्दस्तु
 परोक्षज्ञानवचनः पाण्डित्यमागमज्ञानमिति वचनात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In the Brahmin who possesses complete knowledge and great humility, in the cow, in the elephant, in the dog, and in the out-caste, the learned are seers of the Equal.
+</details>

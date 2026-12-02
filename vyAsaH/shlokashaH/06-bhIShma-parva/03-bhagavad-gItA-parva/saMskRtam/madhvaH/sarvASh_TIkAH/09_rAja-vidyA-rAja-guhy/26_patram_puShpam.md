@@ -20,3 +20,8 @@ title = "26 पत्रम् पुष्पम्"
 नियमोऽत्राभिप्रेत इत्यत आह -- **भक्त्यैवे**ति। कुतः इत्यत आह --
 **भक्ते**ति। स्वार्थः स्वार्थसाधनोपायः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who offers to Me with devotion a leaf, a flower, a fruit, water, that devout offering of him whose mind is restrained, I accept.
+</details>

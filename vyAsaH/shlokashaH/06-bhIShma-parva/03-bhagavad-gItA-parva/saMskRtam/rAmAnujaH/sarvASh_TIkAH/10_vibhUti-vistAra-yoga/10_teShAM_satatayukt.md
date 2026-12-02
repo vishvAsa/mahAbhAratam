@@ -16,3 +16,8 @@ title = "10 तेषां सततयुक्तानाम्"
 
 10.10 To those 'ceaselessly united with Me,' namely, those who desire ceaseless union with Me, and who are worshipping Me, I grant with love, that same 'Buddhi-yoga' or devotional attitude of a mature state. By that they come to Me. Likewise:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Them, ever athirst for union, I, in love, endow with that illuminated understanding by which they may pass to Me.'footnote{Vide Śrī Bhāshya, P: 562 (Telugu Edition).}
+</details>

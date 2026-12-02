@@ -57,3 +57,8 @@ title = "04 ततः पदम्"
 'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih').
 This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past. The tendencies of ancient persons seeking liberation are also ancient. The purport is this: The ancient liberation-seekers, taking refuge in Me alone, were released from bondage. \[This can be taken to mean that Prapatti or taking refuge in the Lord had originated in the Bhakti tradition of the Sri-Vaisnavites from ancient sages i.e., from the Alvars who preceded Ramanuja by several centuries. It is not a creation of Ramanuja\].
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Let Him the Primal Purusha alone be sought as the Refuge—He from Whom is the old will with derived.'
+</details>

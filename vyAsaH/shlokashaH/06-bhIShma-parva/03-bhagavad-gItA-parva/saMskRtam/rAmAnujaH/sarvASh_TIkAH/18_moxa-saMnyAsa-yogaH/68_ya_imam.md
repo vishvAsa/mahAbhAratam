@@ -16,3 +16,8 @@ title = "68 य इमम्"
 
 18.68 Whose expounds or elucidates this supreme mystery to My devotees, he, aciring supreme devotion towards Me, will reach Me only. There is no doubt about this.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Whoso will proclaim this Great Secret among My lovers, will love Me deeply and doubtless reach Myself.’
+</details>

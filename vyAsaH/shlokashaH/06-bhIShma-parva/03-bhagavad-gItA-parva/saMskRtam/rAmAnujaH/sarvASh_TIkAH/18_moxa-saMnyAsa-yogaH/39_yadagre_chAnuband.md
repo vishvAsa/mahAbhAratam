@@ -20,3 +20,8 @@ title = "39 यदग्रे चानुबन्धे"
 'Sloth' is indolence in sensory operations. When sensory activities are slow, dimness of knowledge results. 'Error' is heedlessness regarding what ought to be done. From this also occurs the dimness of knowledge.
 Thus, these two also cause delusion. Such pleasure is declared to be Tamasika. Therefore what is meant is this: subduing Rajas and Tamas, the Sattva alone should be allowed to develop by the aspirant for relase.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is said to be Tāmasa-Happiness, which enthrals ātma, both in the beginning and the end; and which springs from sleep, sloth and listlessness.'
+</details>

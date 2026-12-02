@@ -27,3 +27,8 @@ title = "04 ततः पदम्"
 प्रपद्य इत्येवं परिमार्गितव्यमिति सम्बन्धस्त्वयुक्तः; अस्य
 परिमार्गणत्वाभावात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thereafter That should be investigated into, where, having gone, the souls do not come back again. And that first Purusha alone one should resort to, from whom the stream of Samsara has expanded (flowed) of old.
+</details>

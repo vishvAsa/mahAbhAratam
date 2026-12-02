@@ -11,3 +11,8 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 
 ॥10.11॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Only out of mercy, I standing in their heart, destroy the darkness of Nescience by the refulgent light of wisdom.
+</details>

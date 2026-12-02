@@ -35,3 +35,13 @@ austerity; तत् that; त्रिविधम् threefold; नरैः b
 desiring no fruit; युक्तैः steadfast; सात्त्विकम् Sattvic; परिचक्षते
 (they) declare.Commentary Trividham Threefold -- physical; vocal and mental.Yuktaih Steadfast Balanced in mind; unaffected in success and failure.Sraddhaya With faith With belief in the existence of God; in the words of the preceptor; in the teachings of the scriptures and in ones own Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This threefold austerity practised with great faith by men who desire no fruit and are steadfast, is said to be Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+This threefold penance, practised with perfect faith, by men who do not wish for the fruit, and who are possessed of devotion is called good.
+</details>

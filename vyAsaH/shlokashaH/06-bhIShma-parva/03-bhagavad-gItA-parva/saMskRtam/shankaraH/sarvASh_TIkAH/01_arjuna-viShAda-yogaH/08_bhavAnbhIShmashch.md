@@ -74,3 +74,19 @@ starts from 2.10.
 
 [^५_१८]: ५. “सर्व-विशेषणं वा” इत्य्-अपि पाठः।
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"Thyself and Bhîshma, and Karṇa, and also Kripa, the victor in war, Asvatthâman and Vikarṇa, and also Jayadratha, the son of Somadatta;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भवानिति । भवान्, भीष्मः, कर्णः, कृपः कृपाचार्यः, समितिं वीराणामपि युद्धक्रियां जयतीति समितिंजयो युद्धे दुर्जयोऽश्वत्थामा, विकर्णश्च, सौमदत्तिः सोमदत्तस्यापत्यं भूरिश्रवाः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भवान्द्रोण इत्यारभ्य सौमदत्त्यन्ताः प्रख्यातपराक्रमा इत्यर्थः ।  
+स्वसेनायाः परिशिष्टसंख्यानं निरस्यति- अन्ये चेति ।
+</details>

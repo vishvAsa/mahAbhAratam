@@ -30,3 +30,13 @@ That is My highest abode (place or state).
 which; प्राप्य having reached; न not; निवर्तन्ते return; तत् that; धाम
 abode (place or state); परमम् highest; मम My.Commentary Para Brahman is called the Unmanifested because It cannot be perceived by the senses. It is called the Imperishable also. It is allpervading; allpermeating and interpenetrating. Para Brahman is the highest Goal. There is nothing higher than It. This is the true nondual state free from all sorts of limiting adjuncts. The attainment of Brahmaloka (the region of the Creator) etc.; is inferior to this. Only by realising the Self is one liberated from Samsara. (Cf.XII.3;XV.6)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That Unmanifest which is called the Imperishable is said to be the supreme Goal, attaining which they return not; that is My supreme abode (state).
+</details>
+
+<details><summary>Telang</summary>
+
+It is called the unperceived, the indestructible; they call it the highest goal. Attaining to it, none returns. That is my supreme abode.
+</details>

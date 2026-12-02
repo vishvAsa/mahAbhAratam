@@ -16,3 +16,8 @@ title = "42 यच्चावहासार्थमसत्कृतोऽ�
 
 11.41 - 11.42 Infinite power, boundless valour, being the Inner Self of everything, being the creator etc., these constitute Your majesty. Being ignorant of this, and considering You only as a friend, and out of conseent love, or negligence born of life-long familiarity, whatever has been said rudely, without showing courtesy, such as 'O Krsna, O Yadava, O Comrade'; and whatever disrespect has been shown to You in jest, while playing or resting, while sitting or eating, while alone or in the sight of others - for all these I beseech forgiveness of You who are in incomprehensible.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What slight, Achyuta!footnote{The 101st, 320th, and 557th name of God Sahasra-nāma-Bhāshya. 'Yasmān na chyuta-pūrvo2 ham Achyutas tena karmaṇā.'} in jest, might Thou have met (from me) at play or at rest, sitting or at meals, alone or in company, I implore Thy pardon, (for the same) O Boundless.'
+</details>

@@ -33,3 +33,13 @@ title = "35 एतान्न हन्तुमिच्छामि"
 even if they kill me; मधुसूदन O Madhusudana (the slayer of Madhu; a demon); अपि even; त्रैलोक्यराज्यस्य dominion over the three worlds;
 हेतोः for the sake of; किम् how; नु then; महीकृते for the sake of the earth.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I do not like to kill them, O Madhusudana (Sri Krishna), even if they should kill us, no, not even for the sovereignty of the three worlds, much less for that of this earth.
+</details>
+
+<details><summary>Telang</summary>
+
+These I do not wish to kill, though they kill (me), O destroyer of Madhu! even for the sake of sovereignty over the three worlds, how much less then for this earth (alone)?
+</details>

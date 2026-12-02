@@ -38,3 +38,8 @@ title = "42 अथवा बहुनैतेन"
 इत्यत आह -- **प्राधान्यं चे**ति। यो मां इति विशिष्टफलकथनात्।
 न्यायसिद्धोऽप्यर्थो वाक्यसम्मत्या दृढो भवतीत्येतदुक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Or of what advantage is it to thee to know this detail, O Arjuna; but by a single ray I remain pervading all this world.
+</details>

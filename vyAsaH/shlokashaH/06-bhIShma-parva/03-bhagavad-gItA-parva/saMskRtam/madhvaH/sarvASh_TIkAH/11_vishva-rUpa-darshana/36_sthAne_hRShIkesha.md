@@ -39,3 +39,8 @@ title = "36 स्थाने हृषीकेश"
 उत्पद्यन्ते उदयं गच्छन्ति सूर्यकृतैश्च। अत्रापि
 पूर्ववद्बोधनादेर्हेतुहेतुमद्भावो ज्ञातव्यः। ईशानत्वादावप्युक्तो हेतुः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said. It is just, O Hrishikésa, that with Thy great glory the world is delighted and becomes devoted (to Thee); the evil spirits being afraid run in all directions and the throngs of Siddhas are all worshipping Thee.
+</details>

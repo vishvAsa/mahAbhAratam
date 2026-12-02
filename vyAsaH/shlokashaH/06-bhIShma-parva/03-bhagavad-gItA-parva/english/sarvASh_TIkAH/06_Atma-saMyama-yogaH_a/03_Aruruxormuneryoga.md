@@ -37,3 +37,13 @@ the cause; उच्यते is said.Commentary For a man who cannot practise m
 Action purifies his mind and makes the mind fit for the practice of steady meditation. Action leads to steady concentration and meditation.For the sage who is enthroned in Yoga; Sama or renunciation of actions is said to be the means.The more perfectly he abstains from actions; the more steady his mind is; and the more peaceful,he is; the more easily and thoroughly does his mind get fixed in the Self. For a Brahmana there is no wealth like unto the knowledge of oneness and homogeneity (of the Self in all beings); truthfulness; good character;
 steadiness; harmlessness; straightforwardness and renunciation of all actions. (Mahabharata; Santi Parva; 175.38)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For the sage who desires to attain to Yoga, action is said to be the means ; and for him alone, when he has attained to Yoga, inaction is said to be the means.
+</details>
+
+<details><summary>Telang</summary>
+
+To the sage who wishes to rise to devotion, action is said to be a means, and to him, when he has risen to devotion, tranquillity is said to be a means.
+</details>

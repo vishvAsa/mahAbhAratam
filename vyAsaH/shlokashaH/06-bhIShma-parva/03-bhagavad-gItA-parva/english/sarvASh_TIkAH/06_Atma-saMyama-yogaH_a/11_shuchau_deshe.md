@@ -34,3 +34,13 @@ title = "11 शुचौ देशे"
 Over this spread a tigerskin or deerskin over this spread a white cloth.Sit on a naturally clean spot; such as the bank of a river. Or;
 make the place clean; wherever you want to practise meditation.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In a clean spot fixing his seat firm, neither too high nor too low, made of the Kusha grass, skin and cloth one on top of the other—sitting on that, with the activities of the mind and the senses controlled, concentrating his mind, he should practise Yoga for the purification of the mind.
+</details>
+
+<details><summary>Telang</summary>
+
+Fixing his seat firmly in a clean place, not too high nor too low, and covered over with a sheet of cloth, a deerskin, and (blades of) Kusa (grass),--and there seated on (that) seat, fixing his mind exclusively on one point, with the workings of the mind and senses restrained, he should practice devotion for purity of self.
+</details>

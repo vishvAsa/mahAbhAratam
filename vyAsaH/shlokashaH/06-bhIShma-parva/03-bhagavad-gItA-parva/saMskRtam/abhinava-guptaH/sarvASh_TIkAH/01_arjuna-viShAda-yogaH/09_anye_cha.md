@@ -11,3 +11,9 @@ title = "09 अन्ये च"
 
 1.2 1.9 Why this exhaustive counting; The reality of things is this:
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नानाशस्त्रप्रहरणा नानायुद्धविशारदाः ।  
+अपर्याप्तं त्विदमेतेषां बलं भीष्माभिरक्षितम् ॥ १० ॥
+</details>

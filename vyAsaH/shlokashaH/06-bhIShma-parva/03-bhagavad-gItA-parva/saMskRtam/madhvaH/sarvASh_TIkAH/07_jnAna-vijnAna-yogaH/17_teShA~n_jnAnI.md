@@ -16,3 +16,8 @@ title = "17 तेषाञ् ज्ञानी"
 बहुव्रीहिर्न सिद्ध्यतीति चेत् न आगमसिद्धत्वाच्चेत्याह **तच्चे**ति।
 यस्येत्युपस्कर्तव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of these, the wise man is ever united unto Me and devoted to one only and he is the feremost; for I am the most beloved of the wise man and he is beloved of Me.
+</details>

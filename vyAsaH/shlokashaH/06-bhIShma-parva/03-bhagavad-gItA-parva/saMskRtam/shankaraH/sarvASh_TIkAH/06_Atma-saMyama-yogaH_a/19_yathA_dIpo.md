@@ -120,3 +120,8 @@ then-
 
 [[३३३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+'As a lamp in a sheltered spot does not flicker,'—this has been thought as the simile of a Yogin of subdued thought, practising Yoga in the Self.
+</details>

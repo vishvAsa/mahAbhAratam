@@ -37,3 +37,8 @@ title = "10 प्रयाणकाले मनसाऽचलेन"
 वासिताः। एतन्मुक्तिलक्षणं फलम्। तेजो नारायणाख्यम्। ईरः समीरः। ध्रुवं
 ब्रह्माप्यते तैः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And at the moment of departure, with the firm mind and devotion, having made Prana enter the middle of the brows, whoever contemplates Him reaches the most exalted divine Person.
+</details>

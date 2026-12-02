@@ -43,3 +43,8 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 इत्याद्यापद्येत तच्चानुपपन्नमित्याह -- **न ही**ति। कुतो न इत्यात आह --
 **वेद** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: But what is the position or course, O Krishna, for those who without attending to the Sastraic rules, worship with faith alone, is it Satva, Rajas, or Tamas?
+</details>

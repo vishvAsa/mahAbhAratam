@@ -16,3 +16,8 @@ title = "40 नान्तोऽस्ति मम"
 
 10.40 There is no limit to the divine and auspicious manifestations of My will to rule. But it has been described to some extent by Me in brief by means of a few illustrations.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'There is no end, Parantapa! of My Glories, Divine. As for this account of My Glories, I have but given (thee) a summary.footnote{Vide Bh: Gī: VII-8-9.}
+</details>

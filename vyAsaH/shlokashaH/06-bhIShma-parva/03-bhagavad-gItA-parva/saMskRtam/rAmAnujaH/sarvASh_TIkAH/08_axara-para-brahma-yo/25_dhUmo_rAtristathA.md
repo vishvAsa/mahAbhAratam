@@ -17,3 +17,8 @@ title = "25 धूमो रात्रिस्तथा"
 8.25 This denotes the world of the manes etc., described by the term
 'starting with smoke.' Here the term Yogin connotes one associated with good actions.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Smoke, night and similarly the dark fortnight, and the six months of the south (solstitial) declination ;—there, attaining to Lunar light, the yogī returns.'footnote{This is called the Dhūm-ādi Mārga or Pitṛi-yāna.}
+</details>

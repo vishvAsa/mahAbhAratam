@@ -20,3 +20,8 @@ title = "29 समम् पश्यन्हि"
 'himself', namely, by his mind. Therefore, as a result of seeing the sameness of the nature of the self in every place as a knower, he attains the 'highest goal.' What is to be reached is called 'goal'. He attains the supreme, namely, the self in its pure form. On the contrary,
 if he should view the self as dissimilar in every place, i.e., identifies It with the bodies, then he 'injure the self, namely, hurls It into the middle of the ocean of Samsara.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He seeth, who so seeth that by matter alone are all acts enactedfootnote{Cp. Bh: Gī. III-27-28; Cp: with Tyndall's Fragments of Science, p: 495 (Longmans, 1896). "The principle of every change resides in matter........, in nature the agent works within, being the most active and mobile part of the material itself."}; seeth that likewise ātma is not actor.'
+</details>

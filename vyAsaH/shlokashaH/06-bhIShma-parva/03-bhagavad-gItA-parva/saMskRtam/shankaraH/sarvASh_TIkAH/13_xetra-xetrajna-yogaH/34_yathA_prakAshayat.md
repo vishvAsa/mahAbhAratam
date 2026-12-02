@@ -85,3 +85,8 @@ meant for summarizing the idea of the whole of this chapter:
 
 [[७३२]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They who by the eye of wisdom perceive the distinction between Kshetra and Kshetrajña, and the dissolution of the Cause of beings,—they go to the Supreme.
+</details>

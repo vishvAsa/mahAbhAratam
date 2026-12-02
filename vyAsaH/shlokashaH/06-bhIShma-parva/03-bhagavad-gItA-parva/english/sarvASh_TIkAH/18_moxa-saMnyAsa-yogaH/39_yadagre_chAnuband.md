@@ -36,3 +36,13 @@ indolence and heedleness-that is stated to be of the Tamas (Strand).
 तत् that; तामसम् Tamasic; उदाहृतम् is declared.Commentary Anubandhe In the conseence after the termination. The pleasure that is begotten by evil habits like drinking liors and eating worthless things is delusive of the self. The man becomes oblivious of the path he ought to tread.
 Such pleasure is verily of the nature of darkness.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That happiness which is self-delusive both at the beginning and at the end, and which arises from sleep, lassitude and inadvertence, is said to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+That happiness is described as dark, which arises from sleep, laziness, heedlessness, which deludes the self, both at first and in its consequences.
+</details>

@@ -124,3 +124,8 @@ title = "08 रसोऽहमप्सु कौन्तेय"
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In water I am the essence, O Kunti's son; in the sun and moon I am the lustre; in all the Vedas I am the sacred syllable; in Ether I am the sound and in men I am manliness.
+</details>

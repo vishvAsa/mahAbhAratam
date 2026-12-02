@@ -37,3 +37,13 @@ Brahma; अक्षरसमुद्भवम् arisen from the Imperishable;
 प्रतिष्ठितम् (is) established.Commentary Brahma may mean Veda. Just as the breath comes out of a man; so also the Veda is the breath of the Imperishable or the Omniscient. The Veda ever rests in the sacrifice;
 i.e.; it deals chiefly with sacrifices and the ways of their performance. (Cf.IV.24 to 32).Karma Action; Brahmodbhavam arisen from the injunctions of the Vedas.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+footnote{This translation of the verse is according to the alternative meaning given by the commentary. This is adopted here as this is more consistent in that the word 'Brahman' throughout the verse is translated as 'Veda', while in the first meaning the word 'Brahman' occuring in the first half of the verse is rendered as 'Veda', and as 'Imperishable Brahman' in the second half of the verse.} Know that action originates from Brahman (the Veda), and Brahman originates from the Imperishable. Therefore the all-pervading Brahman (Veda) eternally rests in the sacrifice.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore the all-comprehending Vedas are always concerned with sacrifices.
+</details>

@@ -40,3 +40,13 @@ despair; मदम् conceit; एव indeed; च and; न not; विमुञ�
 Tamasic (dark).Commentary The man who is an embodiment of darkness is made up of every possible kind of evil. He is very indolent and sinful.
 He is inordinately addicted to sleep. He considers these to be only proper. He experiences sorrow on account of his evil actions. As he is very much attached to the body he entertains great fear. He is ever discontented at heart. He is lustful and selfconceited. He does not know how to behave. He is rude and insolent. He indulges much in sensual pleasures.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The tenacity by which a stupid person does not give up sleep, fear, grief, depression and pride, is Tamasika, O Partha.
+</details>
+
+<details><summary>Telang</summary>
+
+But, O Arguna! that courage is passionate, by which one adheres to piety, lust, and wealth, and through attachment wishes, O son of Prithâ! for the fruit, That courage is dark, O son of Prithâ! by which an undiscerning man does not give up sleep, fear, sorrow, despondency, and folly.
+</details>

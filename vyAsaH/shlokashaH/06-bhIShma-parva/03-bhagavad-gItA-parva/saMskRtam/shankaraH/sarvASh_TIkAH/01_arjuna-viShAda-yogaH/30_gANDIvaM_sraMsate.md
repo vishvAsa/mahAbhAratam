@@ -58,3 +58,13 @@ starts from 2.10.
 
 गाण्डीवमिति। मे हस्ताद् गाण्डीवं स्रंसते भ्रश्यति। मे त्वक् च परिदह्यत एव। अहमवस्थातुं न शक्नोमि। मे मनः भ्रमतीव॥३०॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Gâṇḍîva slips from my hand, and my skin is intensely burning. I am also unable to stand and my mind is whirling round, as it were.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+गाण्डीवमिति । हस्ताद्गाण्डीवं धनुः स्रंसते गलति । त्वकर्म च परितापेन दह्यते । मे मनोऽपि च भ्रमति परवशं गच्छति । अतएव रथे स्थातुं च न शक्नोमि ।
+</details>

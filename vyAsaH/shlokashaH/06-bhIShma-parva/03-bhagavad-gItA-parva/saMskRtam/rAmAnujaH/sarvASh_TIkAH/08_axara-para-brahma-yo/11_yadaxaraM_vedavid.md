@@ -18,3 +18,8 @@ title = "11 यदक्षरं वेदविदो"
 
 8.11 I shall show you briefly that goal which the knowers of the Veda call 'the imperishable,' i.e., as endowed with attributes like non-grossness etc., - that imperishable which 'the ascetics freed from passion enter'; that imperishable 'desiring to attain which men practise continence'. What is attained by the mind as its goal is called 'pada'. I shall tell you briefly My essential nature which is beyond all description and which is explained in the whole of Vedanta and which is to be meditated upon. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That Way will I now briefly declare to thee, which the Veda-wise declare as that of Aksharafootnote{‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,} (imperishable); which, the desire-weaned Yatis enter; which to tread, aspirants lead the life of Brahma-charya.footnote{Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight}
+</details>

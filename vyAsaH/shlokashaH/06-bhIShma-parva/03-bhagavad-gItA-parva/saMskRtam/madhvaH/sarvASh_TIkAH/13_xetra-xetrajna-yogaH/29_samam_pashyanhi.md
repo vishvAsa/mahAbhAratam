@@ -11,3 +11,8 @@ title = "29 समम् पश्यन्हि"
 
 ॥13.29॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And he sees who sees that all actions performed are begun and done by the Lord Himself and also that Paramâtma (the Lord) is without a maker.
+</details>

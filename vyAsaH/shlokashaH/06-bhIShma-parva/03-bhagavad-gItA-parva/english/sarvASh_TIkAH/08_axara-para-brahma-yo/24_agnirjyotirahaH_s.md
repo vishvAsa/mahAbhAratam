@@ -32,3 +32,13 @@ from the waxing half of the moon to the six months when the sun goes to the nort
 He comes to the sun.From the moon to the lightning there a person that is not human leads him to Brahman.Time is here used in the sense of the path or the stage on the path. Fire and light are the deities who preside over time. Daytime is the deity who presides over the day. The bright fortnight is the deity presiding over it. The six months of the northern solstice are the deity who presides over the northern path.This is the path of illumination that leads to liberation.The lifreaths of the liberated sages who have attained knowledge of the Self do not depart. They are absorbed in Brahman. The Jivanmuktas who attain KaivalyaMoksha or immediate,salvation or liberation have no place to go to or return from. They become one with the allpervading Brahman.Each step may mean a plane or a state of consciousness or the degree of purity or illumination. The more the purity the more the divine light.
 There are bright objects throughout the course of the path. There is illumination or knowledge when one passes along this path. Hence it is called the path of light.After Bhishma was mortally wounded; he lay on the bed of arrows till the onset of the northern solstice and then departed from here to the Abode of the Lord.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fire, the flame, the day, the bright half of the month and the six months of the sun's northern course—departing by this path the knowers of Brahman attain Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+The fire, the flame, the day, the bright fortnight, the six months of the northern solstice, departing (from the world) in these, those who know the Brahman go to the Brahman.
+</details>

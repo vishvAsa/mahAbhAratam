@@ -35,3 +35,13 @@ indeed, a robber.'
 दत्तान् give; अप्रदाय without offering; एभ्यः to them; यः who; भुङ्क्ते
 enjoys; स्तेनः thief; एव verily; सः he.Commentary When the gods are pleased with you sacrifices; they will bestow on you all the desired objects such as children; cattle; property; etc. He who enjoys what has been given to him by the gods; i.e.; he who gratifies the cravings of his own body and the senses without offering anything to the gods in return is a veritable thief. He is really a dacoit of the property of the gods.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Being entertained by sacrifices the gods will surely bestow on you the desired enjoyments. He who enjoys what is given by them without offering it to them, is indeed a thief.
+</details>
+
+<details><summary>Telang</summary>
+
+For pleased with the sacrifices, the gods will give you the enjoyments you desire. And he who enjoys himself without giving them what they have given, is, indeed, a thief.'
+</details>

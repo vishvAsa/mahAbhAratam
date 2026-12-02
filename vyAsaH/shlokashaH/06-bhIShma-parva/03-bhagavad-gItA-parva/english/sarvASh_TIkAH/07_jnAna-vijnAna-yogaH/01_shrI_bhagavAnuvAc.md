@@ -37,3 +37,13 @@ hear.Commentary He who wishes to attain some result or reward performs the ritua
 omniscience; omnipresence; infinite love; beauty; grace; strength;
 mercy; inexhaustible wealth; ineffable splendour; pristine glory and purity.The servant of a king; though he constantly serves the king; has not got his mind fixed on him. The mind is ever fixed on his wife and children. Unlike the servant; fix your mind on Me; (the allpervading One); and take refuge in Me alone. Practise control of the mind in accordance with the instructions given in chapter VI. Then you will know Me and My infinite attributes in full.If you sing the glory and the attributes of the Lord; you will develop love for Him and then your mind will be fixed on Him. Intense love for the Lord is real devotion. You must get full knowledge of the Self without any doubt.He who has taken refuge in the Lord; and he who is trying to fix or has fixed his mind on the Lord cannot bear the separation from the Lord even for a second.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Listen how, with the mind intent on Me, taking refuge in Me, and practising Yoga, O Pārtha (Arjuna), you will know Me in full, free from doubt.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: O son of Prithâ! now hear how you can without doubt know me fully, fixing your mind on me, and resting in me, and practising devotion.
+</details>

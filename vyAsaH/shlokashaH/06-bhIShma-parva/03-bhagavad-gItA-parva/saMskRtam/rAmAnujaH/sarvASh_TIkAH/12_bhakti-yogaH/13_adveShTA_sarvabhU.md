@@ -25,3 +25,8 @@ pleasure and pain) due to the inevitable contact of sense-objects. He is
 'self-restrained', namely, he controls the activities of his mind. He is
 of 'firm conviction' regarding the meanings taught in the science of the self. His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicated to Me in the form 'Bhagavan Vasudeva alone is propitiated by disinterested activities, and when duly propitiated, He wil bring about for me the direct vision of the self.' Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso is non-hater of any being, benign and clement, exempt from selfishness and self-love, unaffected by pain and pleasure, patient;
+</details>

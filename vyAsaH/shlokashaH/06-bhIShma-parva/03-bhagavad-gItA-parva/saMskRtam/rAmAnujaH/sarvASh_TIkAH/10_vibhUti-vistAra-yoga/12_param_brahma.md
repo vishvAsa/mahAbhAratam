@@ -30,3 +30,10 @@ Those who know the Vedas and those who know the self declare the great-minded Kr
 (Ma. Bha. Sabha., 38.23). And you yourself say so in the passage beginning with 'Earth, water, fire, ether, mind, intellect and Ahankara
 - this Prakrti, which is divided eightfold, is Mine' (7.4) and ending with 'I am the origin of all; from Me proceed everything' (10.8).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+11½. 'Thou art the Supreme-Great, the Supernal Light, the Superbly Holy (Paramam-Pavitram).'
+
+‘The Spirit (Purusha), the Constant, the Divine the First Lord, the Birthless, the Omnipresent.’
+</details>

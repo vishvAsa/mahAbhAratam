@@ -36,3 +36,8 @@ title = "05 अपरेयमितस्त्वन्याम्"
 जडेत्यवरत्वोपपादनम्। श्रीः परा इत्यस्योपपादनमियं धार्यते तयेत्यादि।
 अनन्ता देशतः गुणतश्च। परा मुख्या। अनादिनिधना नत्वव्यक्तवद्विक्रियावती।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This is the inferior [Prakriti]. But as other than this, know My Prakriti who is the higher and, O Mighty-armed, remains the life [of all], by whom this world is sustained.
+</details>

@@ -37,3 +37,13 @@ so; तव Thy; अमी these; नरलोकवीराः heroes in the wo
 enter; वक्त्राणि mouths; अभिविज्वलन्ति flaming.Commentary Ami These warriors such as Bhishma. Arjuna is now seeing all these warriors,whom he did not wish to kill; rushing to death. His delusion has vanished. He thinks now This battle cannot be avoided. It has the sanction of the Supreme Lord. Why should I worry about the inevitable The Lord has already destroyed these warriors. I am only an instrument in His hands.
 No sin can touch me even if I kill them. This is a just cause also.Why and how do they enter Arjuna says --
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As many currents of water from rivers flow towards the sea alone, even so do those heroes in the world of men enter Your mouths, flaming all round.
+</details>
+
+<details><summary>Telang</summary>
+
+As the many rapid currents of a river's waters run towards the sea alone, so do these heroes of the human world enter your mouths blazing all round.
+</details>

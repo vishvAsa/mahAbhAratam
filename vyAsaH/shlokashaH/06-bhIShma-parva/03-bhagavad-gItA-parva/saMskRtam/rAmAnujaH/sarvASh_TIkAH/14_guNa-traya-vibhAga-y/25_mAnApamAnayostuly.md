@@ -18,3 +18,8 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 'intelligent,' namely, proficient in discrimination between the Prakrti and the self; who, therefore, regards blame and praise as alike, namely,
 who treats with eality praise and blame looking upon good and evil alities as born of identification with bodies such as those of men etc., and as such unconnected with his real self; who is the 'same in honour and dishonour' because these are feelings based on the misconception that the body is the self, and as a conseence of such discrimination between the body and the self, 'looks alike on friend and foe,' because he understands that ther is no connection between them and himself; and who has thus abandoned all entrprises in which embodied beings are involved - he who is like this, is said to have risen above the Gunas. Now Sri Krsna states the main method (technie) for transcending such Gunas:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Equal-minded for honour or ignominy; the same towards friends and foes; retired from all effort;—such an one is called the surmounter of the qualities.'
+</details>

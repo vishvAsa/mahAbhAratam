@@ -18,3 +18,8 @@ title = "26 सद्भावे साधुभावे"
 (Sadhubhava). Similarly, in relation to any praiseworthy worldly act,
 viz., auspicious undertaking by someone, the word Sat is applied to express, 'This is a good act.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘In the sense of existence and of goodness, the word SAT is used. SAT is likewise used, Pārtha! in relation to auspicious events.’
+</details>

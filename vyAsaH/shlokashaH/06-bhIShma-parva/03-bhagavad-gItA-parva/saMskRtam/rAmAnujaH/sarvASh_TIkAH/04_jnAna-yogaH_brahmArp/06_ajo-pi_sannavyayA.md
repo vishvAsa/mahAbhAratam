@@ -83,3 +83,8 @@ people: 'By Maya, He knows the good and bad of his creatures.' Hence by My own k
 
 \[All this elaboration is meant to refute the doctrine of mere apparency of incarnations as taught by the Advaitins. Ramanuja, as stated in his Introduction to the Bhasya, upholds the absolute reality of incarnations.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Birthless, and of nature Imperishable, and Lord of all beings, yet do I establish Myself in my own Prakṛiti (matter), and will (māyā) Myself to be born.'
+</details>

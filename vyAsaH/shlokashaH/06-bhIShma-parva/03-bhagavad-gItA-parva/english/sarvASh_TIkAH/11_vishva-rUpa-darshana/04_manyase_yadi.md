@@ -37,3 +37,15 @@ then; मे me; त्वम् Thou; दर्शय show; आत्मान�
 imperishable.Commentary Arjuna is very keen and eager to see the Cosmic Form of the Lord. He prays to Him to grant him the vision. This supreme vision can be obtained only through His grace.Yogesvara also means the Lord of Yoga. A Yogi is one who is endowed with the eight psychic powers
 (Siddhis). The Lord of the Yogins is Yogesvara. And; Yoga is identity of the individual soul with the Absolute. He who is able to bestow this realisation of identity on the deserving spiritual aspirant is Yogesvara.He Who is able to create; preserve; destroy; veil and graciously release is the Lord. (These five actions; Panchakriyas; are known respectively as Srishti; Sthiti; Samhara; Tirodhana and Anugraha.)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Lord, if You think that (form of Yours) can be seen by me, then, O Lord of Yogis, show me Your eternal Self.
+</details>
+
+<details><summary>Telang</summary>
+
+If, O lord! you think that it is possible for me to look upon it, then, O lord of the possessors of mystic power! show your inexhaustible form to me. [^telang_11_p1_n1]
+
+[^telang_11_p1_n1]: Madhusûdana takes power to mean capacity of becoming small or great, of obtaining what is wanted, &c.; the so-called eight Bhûtis.
+</details>

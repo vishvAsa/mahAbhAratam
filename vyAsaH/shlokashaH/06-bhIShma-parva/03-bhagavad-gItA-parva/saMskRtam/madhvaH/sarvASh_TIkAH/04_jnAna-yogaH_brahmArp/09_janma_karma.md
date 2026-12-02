@@ -32,3 +32,8 @@ title = "09 जन्म कर्म"
 अन्यत्रापिएको भावस्तत्त्वतो येन दृष्टः सर्वे भावास्तत्त्वतस्तेन दृष्टाः
 इति। सर्वत्र सार्वज्ञं यथाशक्ति विवक्षितमित्यवधेयम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who thus truly understands the divine birth and action of Mine, does not on casting away this body again come into birth; he comes to Me, Arjuna.
+</details>

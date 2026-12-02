@@ -28,3 +28,8 @@ title = "12 दिवि सूर्यसहस्रस्य"
 सकलश्रुतिस्मृतीतिहासपुराणविरोधात्। द्वितीये त्वपरिमितस्य परिमाणोक्त्या
 किञ्चिदपि प्रयोजनं न सिध्यति। कुतो महत् इत्याह -- **न चेति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+If the splendour of a thousand suns were to blaze out at once in the sky, that might resemble the glory of Him who is of the universe form.
+</details>

@@ -18,3 +18,8 @@ title = "08 रसोऽहमप्सु कौन्तेय"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The sapidity in water, Kaunteya! footnote{Matronymic for Arjuna.} I am; I am the light of the moon and the sun; (I), the Praṇavafootnote{The mystic symbol of Divinity and the technical name of AUM, consisting of three and a half instants; tymologically, pra= excessively, and ṇau= to laud; that by which God is belauded and meditated on.} in all the Vedas, (I); the sound in space; (I), the masculinity in men.'
+</details>

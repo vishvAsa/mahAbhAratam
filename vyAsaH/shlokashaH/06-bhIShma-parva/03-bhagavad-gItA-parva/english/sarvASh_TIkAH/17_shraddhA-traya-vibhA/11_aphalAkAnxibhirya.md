@@ -39,3 +39,13 @@ without the least taint of desire for reward; with the mind fixed on the sacrifi
 He performs them with the firm belief that they ought to be done. He does them with the firm resolve that sacrifice is a duty.Yajna here is not limited to the ceremonial sacrifice. It is used in a broad sense.
 Any unselfish action done without attachment; without agency or egoism and without expectation of reward; as an offering unto the Lord; is a Yajna or sacrifice.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That sacrifice which is performed according to scriptural injunctions by men desiring no fruit and with their mind fixed on it for its own sake is Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+That sacrifice is good which, being prescribed in (scripture) ordinances, is performed by persons not wishing for the fruit (of it), and after determining (in their) mind that the sacrifice must needs be performed.
+</details>

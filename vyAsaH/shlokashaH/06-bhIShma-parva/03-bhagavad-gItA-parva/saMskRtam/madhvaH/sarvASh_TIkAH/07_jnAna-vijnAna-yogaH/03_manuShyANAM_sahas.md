@@ -13,3 +13,8 @@ title = "03 मनुष्याणां सहस्रेषु"
 **दौर्लभ्यमि**ति। श्रोतुरादरजननार्थमिति शेषः। ज्ञानस्य दौर्लभ्ये
 विज्ञानस्य तत्सुतराम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Among thousands of men, there is (but) some one who strives for knowledge; even among those that strive for it [there is but one who becomes accomplished of knowledge]; even among those who are accomplished of knowledge, there is but one who knows Me as I am.
+</details>

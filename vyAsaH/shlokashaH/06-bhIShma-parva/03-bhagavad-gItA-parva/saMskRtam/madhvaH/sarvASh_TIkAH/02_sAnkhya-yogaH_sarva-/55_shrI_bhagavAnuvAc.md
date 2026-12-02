@@ -91,3 +91,8 @@ title = "55 श्री भगवानुवाच"
 परमात्मपरिग्रहे सम्भवति नान्यथेत्यर्थः। कुतः इत्यत आह **विषया**निति।
 ततः किम् इत्यत आह **अत** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said:—When a man eschews, O Partha, all the desires in the heart, and, being confirmed in the Lord, finds satisfaction by the Lord, then is he called one of steady wisdom.
+</details>

@@ -33,3 +33,13 @@ title = "41 यद्यद्विभूतिमत्सत्त्वं"
 prosperous; ऊर्जितम् powerful; एव also; वा or; तत् तत् that; एव only;
 अवगच्छ know; त्वम् thou; मम My; तेजोंऽशसंभवम् a manifestation of a part of My splendour.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever thing is glorious, excellent or pre-eminent, verily, know that is born of a portion of My splendour.
+</details>
+
+<details><summary>Telang</summary>
+
+Here I have declared the extent of (those) emanations only in part. Whatever thing (there is) of power, or glorious, or splendid, know all that to be produced from portions of my energy. Or rather, O Arguna! what have you to do, knowing all this at large?
+</details>

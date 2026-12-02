@@ -38,3 +38,13 @@ illusion; दुरत्यया difficult to cross over; माम् to Me; 
 of Isvara. It is the material cause of this universe. It is inherent in the Lord. It is constituted of the three alities; viz.; Sattva; Rajas and Tamas. Those who completely devote themselves to the Lord alone after renouncing all formal religion (Dharma) cross over this illusion which deludes all beings. They attain liberation or Moksha.Isvara is the Lord of Maya (illusion). He has perfect control over it. Avidya is the Upadhi (limiting adjunct) of the Jiva (individual soul). The Jiva is a slave of this ignorance. Ignorance is the veil that has screened the Jiva from Satchidananda Brahman or the ExistenceKnowledgeBliss Absolute.
 When the veil is removed by the dawn of knowledge of the Self the Jiva loses his characteras a Jiva or an individual soul and becomes identical with Brahman. (Cf.XV.3and4)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This divine illusion of Mine, constituted of the Gunas, is indeed hard to surmount; those who take refuge in Me alone, get over this illusion.
+</details>
+
+<details><summary>Telang</summary>
+
+Those cross beyond this delusion who resort to me alone.
+</details>

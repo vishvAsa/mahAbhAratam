@@ -37,3 +37,13 @@ logic; प्रवदताम् among controversialists; अहम् I.Comme
 I am the beginning; the middle and the end of the whole movable and immovable creation. Here the whole creation in general is referred to.As the knowledge of the Self leads to the attainment of the final beatitude of life or salvation; it is the chief among all branches of knowledge.Pravadatam By the word controversialists; we should here understand the various kinds of people using various kinds of argumentation in logic such as Vada; Jalpa and Vitanda. Yada is a way of arguing by which one gets at the truth of a certain estion. The aspirants who are free from RagaDvesha and jealousy raise amongst themselves estions and answers and enter into discussions on philosophical problems in order to ascertain and understand the nature of the Truth. They do not argue in order to gain victory over one another. This is Vada. Jalpa is wrangling in which one asserts his own opinion and refutes that of his opponent. Vitanda is idle carping at the arguments of ones opponents. No attempt is made to establish the other side of the estion. In Jalpa and Vitanda one tries to defeat another.
 There is desire for victory.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of creations I am the beginning, the end, as also the middle, O Arjuna; of sciences I am metaphysics, and I am the constructive reasoning of the controversialists.
+</details>
+
+<details><summary>Telang</summary>
+
+Of created things I am the beginning and the end and the middle also, O Arguna! Among sciences, I am the science of the Adhyâtma, and I am the argument of controversialists.
+</details>

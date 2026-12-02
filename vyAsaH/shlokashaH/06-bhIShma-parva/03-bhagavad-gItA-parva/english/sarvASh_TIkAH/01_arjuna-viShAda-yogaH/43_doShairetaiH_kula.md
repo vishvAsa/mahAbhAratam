@@ -34,3 +34,13 @@ ancient class traditions and family purity alike perish.
 उत्साद्यन्ते are destroyed; जातिधर्माः religious rites of the caste;
 कुलधर्माः family religious rites; च and; शाश्वताः eternal.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From these sins of the destroyers of the family that lead to a mixture of castes, the long-standing traditions of the caste, the family, etc., are destroyed.
+</details>
+
+<details><summary>Telang</summary>
+
+By these transgressions of the destroyers of families, which occasion interminglings of castes, the eternal rites of castes and rites, of families are subverted.
+</details>

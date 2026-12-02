@@ -40,3 +40,13 @@ fathers; अथ also; पितामहान्
 grandfathers; आचार्यान् teachers; मातुलान् maternal uncles; भ्रातॄन्
 brothers; पुत्रान् sons; पौत्रान् grandsons; सखीन् friends; तथा too.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There, situated in both the armies, Pārtha (Arjuna) saw fathers, as also grandsires, preceptors, maternal uncles, brothers, sons, grandsons, associates, fathers-in-law, and well-wishers.
+</details>
+
+<details><summary>Telang</summary>
+
+There the son of Prithâ saw in both armies, fathers and grandfathers, preceptors, maternal uncles, brothers, sons, grandsons, companions, fathers-in-law, as well as friends.
+</details>

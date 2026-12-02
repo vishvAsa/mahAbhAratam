@@ -30,3 +30,8 @@ title = "31 सर्वभूतस्थितं यो"
 प्रमाणमाह **आह चेति**। कियन्महदिति शेषः। कर्मणः प्रारब्धस्य बाहुल्यात्
 प्राबल्यात्। लोके प्रवृत्तिकर्मणो बाहुल्येन चित्तविक्षेपादिति वा।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who turned to one thing worships Me present in all beings, he, the Yogi in whatever way he be, is (still) in Me.
+</details>

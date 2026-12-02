@@ -37,3 +37,14 @@ despondency, Madhusudana told this \[following\] sentence.
 विषीदन्तम् despondent; इदम् this; वाक्यम् speech; उवाच spoke; मघुसूदनः
 Madhusudana.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said: To him thus overcome with pity and grieving, with eyes filled with tears and agitated, Madhusudana spoke these words:
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+To him, who was thus overcome with pity, and dejected, and whose eyes were full of tears and turbid, the destroyer of Madhu spoke these words.
+</details>

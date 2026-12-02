@@ -15,3 +15,8 @@ title = "18 अहङ्कारम् बलम्"
 न कारयिता यदि स्यात्तर्हीदानीमकुर्वाणं मामपि कारयतु; कुर्वाणं च
 निवारयतु; इत्यर्थः। सदाधो नित्यनरकम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Allied to pride, strength (power), insolence, lust and wrath, these evil-minded beings hate Me (seated) in the bodies of others as well as in their own.
+</details>

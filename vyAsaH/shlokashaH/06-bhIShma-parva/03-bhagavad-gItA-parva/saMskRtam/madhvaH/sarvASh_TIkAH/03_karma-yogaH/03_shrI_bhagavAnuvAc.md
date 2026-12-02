@@ -55,3 +55,8 @@ title = "03 श्री भगवानुवाच"
 गृहस्थकर्माधिकारो यस्मिन्स तथोक्तः। प्रियव्रतो हि यत्याश्रमं
 स्वीचिकीर्षुराधिकारिकत्वयुक्त्या हिरण्यगर्भेण निवारित इत्यनेनोच्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: In this world the attainment of eternal nature is of two-fold description, as I before said, O sinless one, by means of knowledge for the Sankhyas, by means of action for the yogis.
+</details>

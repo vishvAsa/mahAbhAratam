@@ -99,3 +99,8 @@ even after knowing that no water exists there!
 
 नैवेति। तत्त्वविद् युक्तःसन् पश्यन् , शृण्वन् , स्पृशन् , जिघ्रन् , अश्नन् , गच्छन् , स्वपन् , श्वसन् , प्रलपन् , विसृजन् , गृह्णन् , उन्मिषन् , निमिषन्नपि इन्द्रियाणि इन्द्रियार्थेषु वर्तन्त इति धारयन् सन् ‘अहं किञ्चिन्न करोम्येव’ इति मन्येत इति श्लोकद्वयान्वयः। दर्शनं चक्षुरिन्द्रियकर्म, न त्वात्मनः। श्रवणं श्रोत्रेन्द्रियकर्म, स्पर्शनं त्वगिन्द्रियस्य कर्म, घ्राणं घ्राणेन्द्रियस्य कर्म, अशनं वक्त्रस्य, गमनं पादस्य, स्वपनमन्तःकरणस्य, अन्तःकरणोपरमस्यैव स्वापत्वात् , श्वसनं प्राणवायोः, प्रलपनं वागिन्द्रियस्य, विसर्जनं पायोः, ग्रहणं हस्तयोः, उन्मेषनिमेषौ पक्ष्मणोः`-`इति विवेकः॥८॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+‘I do nothing at all’; thus should the truth-knower think, steadfast,—though seeing, hearing, touching, smelling, eating, going, sleeping, breathing, speaking, letting go, seizing, opening and closing the eyes,—remembering that the senses move among sense-objects,
+</details>

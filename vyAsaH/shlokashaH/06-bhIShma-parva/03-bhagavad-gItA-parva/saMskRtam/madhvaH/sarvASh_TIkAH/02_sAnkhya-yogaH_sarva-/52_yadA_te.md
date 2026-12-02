@@ -101,3 +101,8 @@ title = "52 यदा ते"
 असच्छास्त्रादिव्युदासाय सङ्कोचः कार्य एवेत्याह **महद्भि**रिति।
 अयोग्यतयैव तन्निरासः प्रकरणाद्वेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When thy mind shall get over the evil of misapprehension, then shalt thou attain to the full benefit of what has been heard and should be heard.
+</details>

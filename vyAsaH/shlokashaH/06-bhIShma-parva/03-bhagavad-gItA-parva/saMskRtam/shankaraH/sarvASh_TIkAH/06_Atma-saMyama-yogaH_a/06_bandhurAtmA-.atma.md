@@ -107,3 +107,14 @@ under control, they oppose this concentration.\]
 
 [[३२३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+To him who has conquered himself by himself, his own self is the friend of himself, but, to him who has not (conquered) himself, his own self stands in the place of an enemy like the (external) foe.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बन्धुरिति । तस्यात्मनः कार्यकारणसंघातानुग्राहकमनसः स्वव्यापारपराङ्मुख आत्मा ऽन्तःकरणमेव बन्धुः । बन्धुत्वमेव स्फोरयति-—येनेति । येनात्मना प्रत्यग्भावारूढेनान्तःकरणेनात्मैव कार्यकारणानुग्राहकमन एव जितः अतद्व्यापृतितो व्यावृत्य स्वभावे नियोजितः स्ववशीकृत इत्यर्थः । अनात्मनस्त्ववशीकृतमनसस्तु विषयाकारपरिणतान्तःकरणरूप आत्मैव प्रसिद्धशत्रुवत् शत्रुभावे वर्तेत वर्तते । वशीकृतमनसो निर्विक्षेपत्वेन समाधिसंभवात् तद्विपर्ययस्य तदसंभवाच्च बन्धुत्वादिकं संभवतीत्यर्थः ।  
+कथं पुनः संयतान्तःकरणस्य बन्धुरात्मेति उच्यते—
+</details>

@@ -11,3 +11,8 @@ title = "26 शुक्लकृष्णे गती"
 
 ॥8.26॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+These indeed are the bright and dark paths of the world declared eternal ; by the first he attains to the non-returning state; by the other he comes back again.
+</details>

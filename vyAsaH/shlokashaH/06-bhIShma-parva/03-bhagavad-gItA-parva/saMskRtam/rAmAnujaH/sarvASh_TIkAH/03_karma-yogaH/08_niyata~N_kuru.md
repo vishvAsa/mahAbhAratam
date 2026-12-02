@@ -291,3 +291,8 @@ Performing 'great sacrifices' with the help of honestly earned wealth, the body 
 'My-ness' etc., and will therefore be disturbing to the senses, and that
 such a person devoted often to works will be in bondage through subtle impressions of his acts, Sri Krsna says:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Action is inherent. Do it (then). Action verily is superior to non-action (a-karma). Without action, thou shalt not be able even to sustain bodily existence.'
+</details>

@@ -35,3 +35,8 @@ title = "12 न त्वेवाहम्"
 जीवानां परस्परमीश्वराच्च भेदे प्रतिपादितेऽपि बहुवचनं शरीरापेक्षया न
 त्वात्मापेक्षयेति वदतो शं.चा. भविष्यत्युत्तरम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Nor at any time verily I was not, nor thou, nor these princes of men; nor verily shall we all ever cease to be hereafter.
+</details>

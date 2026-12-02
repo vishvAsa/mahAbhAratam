@@ -18,3 +18,8 @@ title = "34 मृत्युः"
 
 10.34 I am also death which snatches away the life of all. Of those that shall be born I am that called birth. Of women (i.e., of goddesses who are the powers of the Lord) I am prosperity (Sri); I am fame (Kirti); I am speech (Vak); I am memory (Smrti); I am intelligence (Medha); I am endurance (Dhrti); and I am forgiveness (Ksama).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And the all-capturing Death, I am; and the Origin of all to come; of feminine (virtues) I am fame,footnote{In Saṁskṛit, all these terms are of feminine gender.} prosperityfootnote{In Saṁskṛit, all these terms are of feminine gender.} and speech,footnote{In Saṁskṛit, all these terms are of feminine gender.} memoryfootnote{In Saṁskṛit, all these terms are of feminine gender.} and intellect,footnote{In Saṁskṛit, all these terms are of feminine gender.} couragefootnote{In Saṁskṛit, all these terms are of feminine gender.} and forbearance.footnote{In Saṁskṛit, all these terms are of feminine gender.}
+</details>

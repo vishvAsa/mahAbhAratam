@@ -26,3 +26,8 @@ title = "21 बाह्यस्पर्शेष्वसक्तात्�
 सन्न्यासमात्रेण तिरोभावोपेतं त्वल्पत्वादफलमेवेत्युक्तमेव 5।6।
 व्याख्यानान्तरे तु बहूनां पदानां वैयर्थ्यमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What blessedness he feels in his self whose mind is not entangled in the external contacts, he enjoys that blessedness as imperishable when his mind is given to the Yoga (meditation) on Brahman.
+</details>

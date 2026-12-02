@@ -40,3 +40,13 @@ Man feels a desire for particular foods according to his Guna or temperament.The
 The body is a mould prepared by the mind for its activities. There is an intimate connection between the body and the mind. The nature and condition of the body has a vital effect upon the mind and activities.
 Therefore the materials or foods that build the body and the mind should be pure; wholesome; nutritious; substantial and bland.Everything in this world is threefold. The food is either Sattvic; Rajasic or Tamasic according to its,character and effect upon the body and the mind. You can find out the nature or temperament of a man from the nature of the food he takes. You can find out your own nature; whether you are Sattvic; Rajasic or Tamasic; from your predilection to particular food and then abandon the Rajasic and the Tamasic foodstuffs and take to the Sattvic diet.Why is there also a triple division in sacrifice; austerity and charity Because this threefold division is according to the nature of the Gunas. You can find out and abandon the Rajasic and the Tamasic ones and take recourse exclusively to the Sattvic ones.The practice of Krichhra and Chandrayana Vratas that produce emaciation of the body and the senses is austerity. Tapas means meditation also. It produces Brahmatejas or divine splendour and glow on the face.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The food also liked by each is threefold, as also sacrifice, austerity and gift. Listen about these distinctions among them.
+</details>
+
+<details><summary>Telang</summary>
+
+The food also, which is liked by all, and likewise the sacrifice, the penance, and gifts, are of three kinds. Listen to the distinctions regarding them as follows.
+</details>

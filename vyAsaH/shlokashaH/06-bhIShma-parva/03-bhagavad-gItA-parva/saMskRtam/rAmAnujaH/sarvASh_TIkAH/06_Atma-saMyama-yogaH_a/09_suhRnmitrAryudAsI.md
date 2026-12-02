@@ -20,3 +20,8 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 'The good' are those devoted to virtue. 'The sinful' are those given to sin. Because of the self being the only end of Yoga, and because of there being no gain and no opposition from well-wishers, friends, etc.,
 he who could regard them all with an eal eye as selves, excels in respect of fitness for the practice of Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He is specially distinguished, who looks with equal eye on friends or comrades, foes or strangers, neutrals, born-enemies or kinsmen, on the virtuous or the vile.'footnote{Bhāgavata, IV-20-13: 'Samas samānottama-madhyamādhamaḥ.'}
+</details>

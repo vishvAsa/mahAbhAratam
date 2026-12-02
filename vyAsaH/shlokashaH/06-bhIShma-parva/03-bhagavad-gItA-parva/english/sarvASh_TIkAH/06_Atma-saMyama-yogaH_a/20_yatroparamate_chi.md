@@ -36,3 +36,8 @@ where the man abides within his Self and is satisfied there, its functions restr
 restrained; योगसेवया by the practice of Yoga; यत्र where; च and; एव
 only; आत्मना by the Self; आत्मानम् the Self; पश्यन् seeing; आत्मनि in the Self; तुष्यति is satisfied.Commentary The verses 20; 21; 22 and 23 must be taken together.When the mind is completely withdrawn from the objects of the senses; supreme peace reigns within the heart. When the mind becomes ite steady by constant and protracted practice of concentration the Yogi beholds the Supreme Self by the mind which is rendered pure and onepointed and attains to supreme satisfaction in the Self within.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That state in which the mind controlled by the practice of concentration gets settled; in which seeing the Self by the (purified) mind one is satisfied with the Self; in which one realizes some absolute, transcendent bliss which is experienced through the intellect; established in which one does not waver from the Truth; attaining which one thinks of no other acquisition as greater than that; and established in which, one is not perturbed even by great pain—that, one should know, is designated as Yoga, untouched by all contact with pain. That Yoga should be practised with conviction and without depression of spirits.
+</details>

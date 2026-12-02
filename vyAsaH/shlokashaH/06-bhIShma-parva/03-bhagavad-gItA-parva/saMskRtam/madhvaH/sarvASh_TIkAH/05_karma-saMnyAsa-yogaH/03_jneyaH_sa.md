@@ -23,3 +23,13 @@ title = "03 ज्ञेयः स"
 **ज्ञेय** इतीति। ज्ञेयः स्मर्तव्य इत्यनेनोक्तमित्यर्थः। योगस्य तु
 निश्श्रेयसकरत्वमुत्तरवाक्य एव सेत्स्यति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He is to be understood to be always a sanyâsin who neither hates nor loves; indeed he who is free from the pairs of opposites, O Mighty-armed, is easily released from bondage.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+द्वेषादिवर्जनमेव संन्यासशब्दार्थो१ न यत्याश्रमोऽत्राभिप्रेत इत्याह-ज्ञेय इति . न च "काम्यानां कर्मणां न्यासं" इत्यनेन विरोधः . तेनापि सहितस्य न्यासत्वात् . न च त्यागस्य पृथग्वचनाद्विरोधः . कुरुपाण्‍डववत्१ न्यासावान्तरभेदत्वात्त्यागस्य .. ३ ..
+</details>

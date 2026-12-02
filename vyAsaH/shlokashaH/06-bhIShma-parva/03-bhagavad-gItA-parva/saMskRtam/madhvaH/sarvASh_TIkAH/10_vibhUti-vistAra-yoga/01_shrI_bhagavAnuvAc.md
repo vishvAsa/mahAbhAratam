@@ -23,3 +23,8 @@ title = "01 श्री भगवानुवाच"
 उक्तः; इदानीं भगवद्वचनश्रवणनिमित्तात्सन्तोषप्राप्तिः
 श्रोतृत्वसम्पत्प्रतिपादनायोच्यत इति न विरोध इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said : Once more, O mighty-armed, listen to My excellent word; which, desiring thy good, I shall tell thee who art delighted (with My words.)
+</details>

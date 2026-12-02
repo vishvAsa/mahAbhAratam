@@ -26,3 +26,8 @@ title = "28 यतेन्द्रियमनोबुद्धिर्म�
 प्राणायामे ततश्च समौ निर्विकारौ निश्चलावित्यर्थः। इतरत्समीकरणं
 कुम्भकार्थमेवेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The contemplatist who intent upon release has controlled his mind and reason and the other senses and who is always free from desire, fear and anger, is certainly the released one.
+</details>

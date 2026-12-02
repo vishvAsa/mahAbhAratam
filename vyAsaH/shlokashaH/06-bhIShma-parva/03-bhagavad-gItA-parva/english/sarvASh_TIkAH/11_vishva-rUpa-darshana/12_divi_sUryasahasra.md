@@ -35,3 +35,13 @@ title = "12 दिवि सूर्यसहस्रस्य"
 सदृशी like; सा that; स्यात् would be; भासः splendour; तस्य of that;
 महात्मनः of the mighty Being (great soul).Commentary Divi here means in the Antariksha or the sky.Mahatma here refers to the great Soul or the mighty Being; the Cosmic Form.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If the effulgence of a thousand suns were to appear in the skies simultaneously, it might compare somewhat with the splendour of the great form.
+</details>
+
+<details><summary>Telang</summary>
+
+If in the heavens, the lustre of a thousand suns burst forth all at once, that would be like the lustre of that mighty one.
+</details>

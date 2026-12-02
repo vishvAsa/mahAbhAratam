@@ -34,3 +34,13 @@ and peace is not for one who does not concentrate; wherefrom could happiness com
 2.66 न not; अस्ति is; बुद्धिः knowledge (of the Self); अयुक्तस्य of the unsteady; न not; च and; अयुक्तस्य of the unsteady; भावना meditation; न
 not; च and; अभावयतः of the unmeditated; शान्तिः peace; अशान्तस्य of the peaceless; कुतः whence; सुखम् happiness.Commentary The man who cannot fix his mind in meditation cannot have knowledge of the Self. The unsteady man cannot practise meditation. He cannot have even intense devotion to Selfknowledge nor can he have burning longing for liberation or Moksha. He who does not practise meditation cannot possess peace of mind. How can the man who has no peace of mind enjoy happinessDesire or Trishna (thirsting for senseobjects) is the enemy of peace. There cannot be an iota or tinge of happiness for a man who is thirsting for sensual objects. The mind will be ever restless; and will be hankering for the objects. Only when this thirsting dies; does man enjoy peace. Only then can he meditate and rest in the Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For the uncontrolled person there is no knowledge, nor is there meditation for him; and for the unmeditative person there is no peace, and for one bereft of peace how can there be happiness?
+</details>
+
+<details><summary>Telang</summary>
+
+He who is not self-restrained has no steadiness of mind; nor has he who is not self-restrained perseverance in the pursuit of self-knowledge; there is no tranquillity for him who does not persevere in the pursuit of self-knowledge; and whence can there be happiness for one who is not tranquil?
+</details>

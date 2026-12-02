@@ -33,3 +33,8 @@ title = "62 ध्यायतो विषयान्पुंसः"
 तत्परिजिहीर्षायां विषयध्यानपरम्परया तत्कारणमिति ज्ञानेन
 तदकारणात्तयोरनुत्पादो भवतीति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In him who muses on the objects of sense an attachment to them is formed; from the attachment arises desire; from desire arises anger;
+</details>

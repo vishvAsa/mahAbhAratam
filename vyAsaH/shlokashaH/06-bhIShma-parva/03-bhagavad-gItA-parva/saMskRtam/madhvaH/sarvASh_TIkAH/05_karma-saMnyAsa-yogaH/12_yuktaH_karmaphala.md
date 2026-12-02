@@ -18,3 +18,8 @@ title = "12 युक्तः कर्मफलम्"
 योगसन्न्यासवतस्तदुभयाभाववतश्च मुक्तिसंसारविस्तारलक्षणं फलमाहेत्यर्थः।
 युक्तशब्दस्य सहिताद्यर्थनिवारणायार्थमाह **युक्त** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who abandoning the fruit of action follows Yoga obtains the natural peace. He who destitute of Yoga is by force of desire attached to the result is bound down.
+</details>

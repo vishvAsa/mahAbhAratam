@@ -16,3 +16,8 @@ title = "31 यया धर्ममधर्मम्"
 **अन्यथे**ति। राजस्याः इति षष्ठ्यन्तमनुवर्तते। तामस्याः इति पञ्चमी;
 भेदाभावाद्भेदाभावप्रसङ्गात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That Buddhi is Rajasa by which he does not necessarily perceive as they are, what is righteous and what is unrighteous, what is fit to be done and what is not fit to be done.
+</details>

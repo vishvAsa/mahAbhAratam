@@ -34,3 +34,13 @@ that is which the Self is unimportant.
 decline; भवति is; भारत O Bharata; अभ्युत्थानम् rise; अधर्मस्य of unrighteousness; तदा then; आत्मानम् Myself; सृजामि manifest; अहम्
 I.Commentary Dharma is that which sustains and holds together. There is no proper eivalen for this term in the English language. That which helps a man to attain to Moksha or salvation is Dharma. That which makes a man irreligious or unrighteous is Adharma. That which elevates a man and helps him reach the goal of life and attain knowledge is Dharma that which drags him and hurls him down in the abyss of worldliness and ignorance is Adharma.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whenever, O descendant of Bharata, righteousness declines and unrighteousness prevails, I manifest Myself.
+</details>
+
+<details><summary>Telang</summary>
+
+Whensoever, O descendant of Bharata! piety languishes, and impiety is in the ascendant, I create myself.
+</details>

@@ -33,3 +33,13 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 अस्य of him; उपजायते arises (or happens); प्रसन्नचेतसः of the tranilminded; हि because; आशु soon; बुद्धिः intellect (or reason);
 पर्यवतिष्ठते becomes steady.Commentary When the mental peace is attained; there is no hankering after senseobjects. The Yogi has perfect mastery over his reason. The intellect abides in the Self. It is ite steady. The miseries of the body and the mind come to an end.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When this serenity is attained there results the destruction of all his misery. Verily, the wisdom of the serene-minded one gets steady soon.
+</details>
+
+<details><summary>Telang</summary>
+
+When there is tranquillity, all his miseries are destroyed, for the mind of him whose heart is tranquil soon becomes steady.
+</details>

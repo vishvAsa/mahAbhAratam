@@ -16,3 +16,8 @@ title = "21 हृषीकेशन् तदा"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:—'O Lord of Earth! Achyutafootnote{Do. see note 3, p. 2.}! do Thou place my chariot between the two armies,
+</details>

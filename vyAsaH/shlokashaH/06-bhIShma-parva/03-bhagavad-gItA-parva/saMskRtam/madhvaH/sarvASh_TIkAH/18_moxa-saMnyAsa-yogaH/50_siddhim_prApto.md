@@ -17,3 +17,8 @@ title = "50 सिद्धिम् प्राप्तो"
 ज्ञानस्य च ब्रह्मप्राप्तावनपेक्षत्वादिति भावेन निष्ठेत्येतद्व्याचष्टे --
 **ये**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Siddhi which is the perfection of wisdom—having attained it, how he reaches Brahman, O Kaunteya, do thou know from Me, but briefly.
+</details>

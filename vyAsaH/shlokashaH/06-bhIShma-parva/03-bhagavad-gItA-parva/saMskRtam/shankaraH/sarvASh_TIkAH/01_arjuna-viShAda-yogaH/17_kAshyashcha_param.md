@@ -64,3 +64,13 @@ starts from 2.10.
 
 [[२०]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The king of Kâsî, an excellent archer, Sikhandin, the master of a great car, Dhrishtadyumna and Virâta, and the unconquered Sâtyaki;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच काश्य इति । परमो महानिष्वासो यस्य स काश्यः काशीपतिश्च ऽशिखण्डं श्मश्रुशून्यताऽ इत्यभिधानात्तदस्यास्तीति शिखण्डी पाञ्चालः महारथो धृष्टद्युम्नः धृष्टं परधर्षकं द्युम्नं बलं यस्य स धृष्टद्युम्नः सेनापतिः विराटश्च न पराजितो रिपुभिरपराजितः सत्यकस्यापत्यं पुमान्सात्यकिः १७
+</details>

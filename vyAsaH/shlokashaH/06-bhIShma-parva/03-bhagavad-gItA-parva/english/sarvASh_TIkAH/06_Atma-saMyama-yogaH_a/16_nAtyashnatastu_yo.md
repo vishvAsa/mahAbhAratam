@@ -35,3 +35,13 @@ nor surely for one who keeps awake.
 one who is awake; न not; एव even; च and; अर्जुन O Arjuna.Commentary In this verse the Lord prescribes the diet for the students of Yoga. You must observe moderation in eating and sleeping. If you eat too much you will feel drowsy; and sleep will overpower you. You will get indigestion; flatulence; diseases of the bowels and the liver. If you eat too little you will get weakness and you will not be able to sit for a long time in meditation. You should eat neither more nor less than what is actually necessary for maintaining the body in a healthy and strong state.It may mean also that success in Yoga is not possible for him who eats more than the antity prescribed in the text books on Yoga.
 They prescribe Half the stomach must be filled with food a arter with water and the remaining fourth must be empty for the free movement of air. This is the Mitahara or moderate diest for a student of Yoga.If you sleep too much you will become lethargic. The mind will be dull and the body will be heavy. You cannot meditate. If you sleep too little you will experience drowsiness. You will sleep during meditation. Keep the golden medium. You will have rapid progress in Yoga.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Yoga is not attained by one who eats too much or who eats nothing at all, nor by him who sleeps too much or who keeps awake (too much), O Arjuna.
+</details>
+
+<details><summary>Telang</summary>
+
+Devotion is not his, O Arguna! who eats too much, nor his who cats not at all; not his who is addicted to too much sleep, nor his who is (ever) awake.
+</details>

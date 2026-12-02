@@ -40,3 +40,13 @@ It can be realised only through direct experience or spiritual intuition. Atman 
 Knowledge can only dawn in a mind which is free from all forms of jealousy which causes great distraction of the mind and produces intense heartburning. Matsarya (malicious envy); Irshya (jealous of others prosperity or happiness) and Asuya (envious or indignant over the merits of another) are all varieties of jealousy. If you superimpose evil alities on a virtuous man who really does not possess these alities on a virtuous man who really does not possess these alities and speak ill of him; this is jealousy (Asuya). To behold evil or to look at a person with the faultfinding evil eye; and to see evil in him who is free from any kind of fault and who is virtuous is Asyua. Jealousy is only pettymindedness. This is a modification of ignorance. It can be eradicated by eniry of the nature of the Self and cultivating its opposite alities; viz.; nobility; broad and universal tolerance;
 magnanimity and largeheartedness.To thee who does not carp or cavil This implies that Arjuna was endowed with all the virtues of a disciple such as straightforwardness; selfcontrol; restraint of the senses; serenity of mind; discrmination; dispassion; etc. This is the Upalakshana (the truth alluded to where only a part is stated) and Asuya is the Upalakshaka (the hint which alludes to the Upalakshana).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : To you who are not cavilling, I shall teach this most secret knowledge in particular, coupled with realization, knowing which you will be freed from evil.
+</details>
+
+<details><summary>Telang</summary>
+
+Now I will speak to you, who are not given to carping, of that most mysterious knowledge, accompanied by experience, by knowing which you will be released from evil. It is the chief among the sciences, the chief among the mysteries.
+</details>

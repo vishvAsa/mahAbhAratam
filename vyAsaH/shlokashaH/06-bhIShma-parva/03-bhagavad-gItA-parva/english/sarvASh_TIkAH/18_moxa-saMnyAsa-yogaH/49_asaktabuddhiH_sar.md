@@ -40,3 +40,13 @@ One may perform actions for the solidarity of the world and yet he will not be b
 city; neither acting nor causing others to act. (Cf.V.13)Now the Lord teaches in the next verse how a man who; having attained perfection as described above in verse 46; by doing his duty in the service of the Lord can attain perfect freedom from action. He gets discrimination;
 practises constant meditation and rests in the knowledge of the immutable Self.,(Cf.III.4and19)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He whose understanding is unattached everywhere, whose mind is conquered, who is bereft of desires, attains by renunciation that supreme state of freedom from action.
+</details>
+
+<details><summary>Telang</summary>
+
+One who is self-restrained, whose understanding is unattached everywhere, from whom affections have departed, obtains the supreme perfection of freedom from action by renunciation.
+</details>

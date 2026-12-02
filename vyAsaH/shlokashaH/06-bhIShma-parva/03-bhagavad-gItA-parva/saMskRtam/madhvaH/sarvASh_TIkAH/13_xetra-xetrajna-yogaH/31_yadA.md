@@ -13,3 +13,8 @@ title = "31 यदा"
 भावेनाह -- **एकस्थमि**ति। तत एव च विस्तारं इत्यस्य स्वस्मादेव विश्वस्य
 विस्तारमिति व्याख्यानमसदिति भावेनाह -- **तत एवे**ति। ,विस्तारमुत्पत्तिम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma is changeless; though present in the body, O Kaunteya, He neither does, nor becomes attached to the consequences.
+</details>

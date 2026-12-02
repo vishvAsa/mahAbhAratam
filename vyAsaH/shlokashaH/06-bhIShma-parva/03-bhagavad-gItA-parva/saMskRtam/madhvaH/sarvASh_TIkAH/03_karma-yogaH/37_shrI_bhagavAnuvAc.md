@@ -35,3 +35,8 @@ title = "37 श्री भगवानुवाच"
 महच्छब्दात्परतः पापशब्दोऽध्याहार्यः। वधादिकर्तृत्वाभावात्कथं वैरित्वं
 इत्यत आह सर्वेति सर्वः सम्पूर्णः पुरुषार्थो मोक्षः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said: It is Desire, it is anger, sprung of the quality of Rajas. He is the great consumer, the great evil-doer. Know him here to be the enemy.
+</details>

@@ -18,3 +18,8 @@ title = "14 सततङ् कीर्तयन्तो"
 'striving for My sake and bowing to Me in reverence.' Remembering My names connotative of My special attributes, they cry out My names -
 Narayana, Krsna, Vasudeva etc., with horripilations in every part of their bodies and with their voices tremulous and indistinct because of joy. They engage in activities for my sake, such as performing worship, and doing actions helpful to worship, lik building temples and cultivating temple gardens. They prostrate themselves on the earth like a stick, indifferent to dust, mud and the gravel, with all the eight members of their beings - the Manas, Buddhi, Ahankara, the two feet, two hands, and the head, which are bowed down under the influence of Bhakti. Aspiring for eternal communion with Me, desiring eternal union with Me, they worship Me, resolved to attain the state of servitude to Me for their entire being.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By ever chanting hymns of Me, in firm resolve engaged in My services, falling prostrate before Me in rapt love, the hopers of eternal union with Me, meditate on Me.'
+</details>

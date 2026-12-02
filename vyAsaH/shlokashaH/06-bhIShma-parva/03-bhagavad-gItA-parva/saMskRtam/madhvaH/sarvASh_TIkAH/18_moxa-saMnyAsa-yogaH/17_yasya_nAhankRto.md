@@ -16,3 +16,8 @@ title = "17 यस्य नाहङ्कृतो"
 दृश्यते तत्कथमेतत् इत्यत आह -- **यस्त्वि**ति। इयं च कल्पना
 वक्तुराप्तत्वादिना युज्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He whose heart is not filled with pride, or whose mind (Buddhi) is unattached, even slaying all these people, he neither slays nor is bound (by the consequence).
+</details>

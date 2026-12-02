@@ -37,3 +37,13 @@ even; च and.Commentary O Gudakesa I am the soul (Pratyagatma) which exists in 
 the middle or stay; and the end of all created beings. I am the birth;
 the life and the death of all beings. Meditate on Me as the innermost Self.Gudakesa means either coneror of sleep or thickhaired.He who is able to meditate on the Self with Abheda Bhavana (attitude of nonduality); is a alified aspirant (Adhikari) of the first class. He who is not able to meditate on the Self should think of the Lord in those things which are mentioned below. This type of meditation is for the aspirants of the middle class.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am, O Guḍākesha, the Self residing in the minds of all creatures ; I am the beginning, the middle and also the end of beings.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the self, O Gudâkesa! seated in the hearts of all beings. I am the beginning and the middle and the end also of all beings.
+</details>

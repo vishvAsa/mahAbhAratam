@@ -25,3 +25,8 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 योजनावशादिदमेकं वाक्यं तथाप्यर्थद्वयवशाद्द्वे वेदितव्ये। योगश्चकर्मजं
 फलं त्यक्त्वा इत्यनेन समग्रो लक्षित इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who gain knowledge (by) renouncing the fruit of Karma, surely become wise and released from the bonds of birth, and attain to the goal beyond misery.
+</details>

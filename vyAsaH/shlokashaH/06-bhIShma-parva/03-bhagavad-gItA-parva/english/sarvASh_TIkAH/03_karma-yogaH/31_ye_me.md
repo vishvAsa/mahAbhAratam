@@ -34,3 +34,13 @@ title = "31 ये मे"
 not cavilling; मुच्यन्ते are freed; ते they; अपि also; कर्मभिः from actions.Commentary Sraddha is a mental attitude. It means faith. It is faith in ones own Self; in the scriptures and in the teachings of the spiritual preceptor. It is compund of the higher emotion of faith;
 reverence and humility.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those men who ever practise this teaching of Mine with faith and without cavilling, are also freed from actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Even those men who always act on this opinion of mine, full of faith, and without carping, are released from all actions.
+</details>

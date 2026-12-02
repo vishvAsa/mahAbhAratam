@@ -17,3 +17,8 @@ title = "10 अनेकवक्त्रनयनमनेकाद्भु�
 साकारस्यैवानन्तपूजास्थानेषु स्वरूपेणैव युगपत्सन्निधाने किं वक्तव्यं
 महायोगेश्वरत्वं इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The form with many mouths and eyes, in which many marvels are seen, with many divine ornaments, with many up-raised divine weapons (10), wearing divine wreaths and vestments, anointed with divine pigments, the embodiment of all marvels, brilliant, boundless, with face turned everywhere:
+</details>

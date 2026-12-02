@@ -35,3 +35,8 @@ the fruition, of Vedic injunctions like 'Let sacrifice be made to Indra' and 'Le
 'From that faith he gets the objects of his desire, granted in reality by Me alone' (7.21 - 22); and also 'I am the enjoyer and the only Lord of all sacrifices' (9.24). I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is that he who speaks of the meaning of the Vedas as otherwise than this import, is not the knower of the Vedas.
 Therefore, listen from Me alone the meaning or the essene of the Vedas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Verily am I enshrined in the hearts of all; from Me is memory, wisdom, and deprivation. And I, by all the Vedas, am to be known; I the Maker of the ends of the Vedas; and I too am the Veda-knower.'
+</details>

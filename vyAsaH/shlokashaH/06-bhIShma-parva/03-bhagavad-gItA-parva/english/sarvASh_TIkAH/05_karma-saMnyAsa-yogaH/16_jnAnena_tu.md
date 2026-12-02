@@ -36,3 +36,13 @@ whose; नाशितम् is destroyed; आत्मनः of the Self; त�
 like the sun; ज्ञानम् knowledge; प्रकाशयति reveals; तत्परम् that Highest.Commentary When ignorance; the root cause of human sufferings;
 is annihilated by the knowledge of the Self; this knowledge illuminates the Supreme Brahman or that highest immortal Being; just as the sun illumines all the objects of this gross; physical universe.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But those whose ignorance has been destroyed by the knowledge of the Self—their knowledge, like the sun, manifests that highest Being.
+</details>
+
+<details><summary>Telang</summary>
+
+But to those who have destroyed that ignorance by knowledge of the self, (such) knowledge, like the sun, shows forth that supreme (principle).
+</details>

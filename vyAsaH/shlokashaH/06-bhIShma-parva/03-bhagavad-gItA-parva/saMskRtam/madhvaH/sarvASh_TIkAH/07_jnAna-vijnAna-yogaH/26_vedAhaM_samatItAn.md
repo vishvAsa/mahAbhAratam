@@ -17,3 +17,8 @@ title = "26 वेदाहं समतीतानि"
 ब्रह्मादिर्ज्ञास्यतीति शङ्कानिरासार्थमेतदुक्तम्। कश्चनेति विशेषणादिति
 भावः। तर्हिज्ञानी च भरतर्षभ 7।16 इत्यादिविरोध इत्यत उक्तम् **स्वे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I know, O Arjuna, the beings that are past and present as well as those of the future; but nobody knows Me.
+</details>

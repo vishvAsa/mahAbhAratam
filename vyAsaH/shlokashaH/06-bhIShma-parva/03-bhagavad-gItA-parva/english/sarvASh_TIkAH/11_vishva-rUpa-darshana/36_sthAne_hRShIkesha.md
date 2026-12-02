@@ -34,3 +34,14 @@ and; रक्षांसि the demons; भीतानि in fear; दिश�
 fly; सर्वे all; नमस्यन्ति bow (to Thee); च and; सिद्धसङ्घाः the hosts of the perfected ones.Commentary Praise description of the glory of the Lord. The Lord is the object worthy of adortion; love and delight;
 because He is the Self and friend of all beings.The Lord is the object of adoration; love and delight for the following reason also. He is the primal cause even of Brahma; the Creator of the universe.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: It is mete, O Hrishikesha (Krishna), that by Your glorification the world gets delighted and attracted (towards You), the demons, getting frightened, run in all directions, and all the hosts of perfected beings bow down to You.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+It is quite proper, O Hrishîkesa! that the universe is delighted and charmed by your renown, that the demons run away affrighted in all directions, and that all the assemblages of Siddhas bow down,(to you).
+</details>

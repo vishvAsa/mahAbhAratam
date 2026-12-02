@@ -17,3 +17,8 @@ title = "09 एवमुक्त्वा ततो"
 साकारस्यैवानन्तपूजास्थानेषु स्वरूपेणैव युगपत्सन्निधाने किं वक्तव्यं
 महायोगेश्वरत्वं इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said: Having thus spoken, O monarch, Hari, the Lord of great yogas, then showed to Partha His supreme form as Lord.
+</details>

@@ -33,3 +33,13 @@ title = "14 असौ मया"
 the enjoyer; सिद्धः perfect; अहम् I; भोगी the enjoyer; सिद्धः perfect;
 अहम् I; बलवान् powerful; सुखी happy.Commentary I will be the lord of all I survey. I will kill everyone who will not serve me. In fact I am the lord of all creation. I will be successful in all my undertakings. I have got plenty of landed property; cattle and immense wealth. I have got plenty of children and grandchildren. Even Indra is not eal to me. I am not an ordinary man. I am very powerful; strong; healthy and happy in every respect.In this verse there is a description of the vain imaginations of the people of demoniacal nature.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"That enemy has been slain by me, and others too I will slay. I am the Lord, I am full of enjoyments, I am successful, powerful and happy.
+</details>
+
+<details><summary>Telang</summary>
+
+'This have I obtained to-day; this wish I will obtain; this wealth is mine; and this also shall be mine; this foe I have killed; others too I will destroy; I am lord, I am the enjoyer, I am perfect, strong, happy; I have wealth; I am of noble birth; who else is like me?
+</details>

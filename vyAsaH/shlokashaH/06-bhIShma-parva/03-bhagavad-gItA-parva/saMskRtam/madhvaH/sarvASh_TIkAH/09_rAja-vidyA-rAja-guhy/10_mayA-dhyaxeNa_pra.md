@@ -25,3 +25,8 @@ title = "10 मयाऽध्यक्षेण प्रकृतिः"
 प्रसूता सृष्टावभिमुखीभूता प्रसूती प्रसूतिः तोयेन कर्मणा व्यससर्ज
 विससर्ज। बहुलग्रहणात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By Me directly supervising, Prakriti is made to produce (produces) the moving and unmoving; because of this, O Kaunteya, the world variously comes round and round.
+</details>

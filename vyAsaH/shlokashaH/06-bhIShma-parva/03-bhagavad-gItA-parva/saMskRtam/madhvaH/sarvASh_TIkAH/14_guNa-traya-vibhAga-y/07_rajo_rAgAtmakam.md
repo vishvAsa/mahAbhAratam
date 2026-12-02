@@ -15,3 +15,8 @@ title = "07 रजो रागात्मकम्"
 इत्युक्तविरोधात् समुद्भवशब्देनाविर्भावो विवक्षित इति चेत् तथापि
 गुणकार्यकथनप्रकरणविरोधात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Rajas, know thou, to be in the form of Râga or passion and the source of desire and attachment; O Kaunteya, it binds the dweller of the body with the attachment to action.
+</details>

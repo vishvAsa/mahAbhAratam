@@ -34,3 +34,24 @@ have mercy; विज्ञातुम् to know; इच्छामि (I) wi
 the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy;
 प्रवृत्तिम् doing.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Tell me who You are, of ferocious form; salutations to You; O great God, be pleased. I like to know You, the primeval Being; for I do not comprehend Your inclination.
+</details>
+
+<details><summary>Telang</summary>
+
+Tell me who you are in this fierce form. Salutations be to thee, O chief of the gods! Be gracious. I wish to know you, the primeval, one, for I do not understand your actions. [^telang_11_p4_n1] [^telang_11_p4_n2] [^telang_11_p4_n3] [^telang_11_p4_n4]
+
+[^telang_11_p4_n1]: The words are the same as at p. 97 infra, where see the note.
+
+[^telang_11_p4_n2]: Seeing signs of some great cataclysm, they say, 'May it be well with the universe,' and then proceed to pray to you.
+
+[^telang_11_p4_n3]: I. e. Karna, who was really the eldest brother of the Pândavas, but having been immediately on birth abandoned by Kuntî, was brought up by a charioteer. Karna was told of his, true origin by Bhîshma on his deathbed, and advised to join the Pândavas, but he declined.
+
+[^telang_11_p4_n4]: By reason of the ruggedness and distortion of face.
+
+The Deity said:
+I am death, the destroyer of the worlds, fully developed, and I am now active about the overthrow of the worlds.
+</details>

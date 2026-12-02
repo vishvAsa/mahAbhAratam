@@ -26,3 +26,8 @@ title = "78 यत्र योगेश्वरः"
 अक्षोभ्यतीर्थगुरुणा शुकवच्छिक्षितस्य मे। वचोभिरमृतप्रायैः प्रीयन्तां
 सततं बुधाः॥3॥
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Where Krïshna, the Master of Yogas, is, where Partha bearing the bow stands, there, it is my conclusion, certain are Sri, Victory, Bhûti and Nîtî.
+</details>

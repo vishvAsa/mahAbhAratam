@@ -18,3 +18,10 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That I may cast my look on those who are going to fight,—come here, as they are, to please the evil-minded Duryodhana.'
+
+"O Bhāratafootnote{The descendant of Bharata.} (i. e. Dhṛitarāshtra)! Guḍākeṣafootnote{A name of Arjuna. Lit., "Curl-haired or Sleepless."} thus addressing, Hṛishīkeṣa planted the splendid chariot between the two armies,
+</details>

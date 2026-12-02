@@ -35,3 +35,13 @@ O Arjuna, works for the good of the self. Hence he reaches the supreme state.
 practises; आत्मनः for him; श्रेयः what is good; ततः and then; याति goes to; पराम् the Supreme; गतिम् Goal.Commentary When these gates to hell are abandoned; the path to salvation is made clear for the aspirant. He gets the company of sages; which leads to liberation. He gets spiritual instructions and practises them. He hears the scriptures; reflects;
 meditates and attains Selfrealisation.Tamodvara Gate to darkness leading to hell which is full of pain and delusion.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man who has got rid of these three gates to darkness, O son of Kunti, practises what is good for himself, and thus goes to the supreme Goal.
+</details>
+
+<details><summary>Telang</summary>
+
+Released from these three ways to darkness, O son of Kuntî! a man works out his own welfare, and then proceeds to the highest goal.
+</details>

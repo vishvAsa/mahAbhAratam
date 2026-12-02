@@ -38,3 +38,13 @@ immovable; अयम् this; सनातनः ancient.Commentary The Self is 
 It is beyond the reach of speech and mind. It is very difficult to understand this subtle Self. So Lord Krishna explains the nature of the immortal Self in a variety of ways with various illustrations and examples; so that It can be grasped by the people.Sword cannot cut this Self. It is eternal. Because It is eternal; It is allpervading. Because It is allpervading; It is stable like a stature. Because It is stable;
 It is immovable. It is everlasting. Therefore; It is not produced out of any cause. It is not new. It is ancient.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This (self) is indeed incapable of being cut, incombustible, incapable of being moistened and of being dried; it is eternal, all pervading, stable, immovable, and primordial.
+</details>
+
+<details><summary>Telang</summary>
+
+It is not divisible; it is not combustible; it is not to be moistened; it is not to be dried up. It is everlasting, all-pervading, stable, firm, and eternal.
+</details>

@@ -34,3 +34,13 @@ without longing, without a sense of possession and without egotism-he attains pe
 चरति moves about; निःस्पृहः free from longing; निर्ममः devoid of mineness; निरहंकारः without egoism; सः he; शान्तिम् to peace; अधिगच्छति
 attains.Commentary That man who lives destitute of longing; abandoning all desires; without the senses of I and mine; who is satisfied with the bare necessities of life; who does not care even for those bare necessities of life; who has no attachment even for the bare necessities of life; attains Moksha or eternal peace. (Cf.II.55).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That person who is giving up all sense-objects goes about unattached, devoid of the idea of ownership and free from egoism—he attains peace.
+</details>
+
+<details><summary>Telang</summary>
+
+The man who, casting off all desires, lives free from attachments, who is free from egoism, and from (the feeling that this or that is) mine, obtains tranquillity.
+</details>

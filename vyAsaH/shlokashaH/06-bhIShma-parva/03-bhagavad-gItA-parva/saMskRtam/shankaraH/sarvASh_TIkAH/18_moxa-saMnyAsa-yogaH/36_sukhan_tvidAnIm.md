@@ -79,3 +79,19 @@ duhkhantam, the cessation of sorrow-.
 
 [[८९२]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And now hear from Me, O lord of the Bharatas, of the threefold pleasure, in which one delights by practice and surely comes to the end of painfootnote{The second half of this verse is construed by other commentators, such as Srîdhara and Madhusûdana, with the next verse. Though the bhâshya does not make it clear how it should be construed, I have, following Anandagiri, made the whole verse appear to be a description of the threefold pleasure—Tr.}.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सुखं त्विति । स्पष्टार्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सुखमिति । हे भरतर्षभ ! यत्र यस्मिन् सुखविशेषे अभ्यासादतिपरिचयात्पुमान् रमते न तु सहसा विषयसुख इव रतिमनुभवति, यद्रमणतो दुःखस्यान्तमवसानं नितरां गच्छति मे मम वचनात् इदानीं तु त्रिविधं सुखं शृणु । श्रुत्वा रजस्तमःसुखं निराकृत्य शुद्धसत्त्वसुखाभ्यासे मनः कुर्वित्यर्थः ।  
+तत्र सत्त्वसुखमाह—
+</details>

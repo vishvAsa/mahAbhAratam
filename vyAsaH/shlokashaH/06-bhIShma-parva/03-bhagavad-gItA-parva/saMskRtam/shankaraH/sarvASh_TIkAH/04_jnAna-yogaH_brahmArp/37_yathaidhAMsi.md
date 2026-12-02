@@ -164,3 +164,8 @@ is so, therefore,
 
 यथा चापाल्लक्ष्यं प्रति निर्गतः शरः न मध्ये निवर्तते, किन्तु लक्ष्यं प्राप्यैव निर्व्यापारो भवति, तद्वत् प्रारब्धं कर्म यावद्देहपातं न नश्यति। यथा च तूणस्थाः शराः, धनुषि संयोजिता वा, अप्रयुक्ताः लक्ष्यप्राप्तिं विना निवारयितुं शक्यन्ते, तद्वत् सञ्चितानि भोगप्रदानं विना ज्ञानेन नाश्यन्त इति बोध्यम्॥३७॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+As kindled fire reduces fuel to ashes, O Arjuna, so does wisdom-fire reduce all actions to ashes.
+</details>

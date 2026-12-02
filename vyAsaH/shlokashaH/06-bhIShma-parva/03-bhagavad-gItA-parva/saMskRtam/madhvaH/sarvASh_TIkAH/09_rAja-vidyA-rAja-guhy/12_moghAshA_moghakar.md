@@ -108,3 +108,8 @@ title = "12 मोघाशा मोघकर्माणो"
 इत्याशङ्कानिवृत्त्यर्थमिति शेषः। अन्येषामविद्यमानं मौढ्यमेव तेषां कुतः
 इत्याशङ्कानिरासार्थमिति वा। अत्र कारणमिति मूलकारणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+They are of empty hopes; of empty deeds; of empty knowledge; of perverse understanding; and they have come to be of the deceitful nature of Rakshasas and Asuras.
+</details>

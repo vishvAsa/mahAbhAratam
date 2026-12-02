@@ -37,3 +37,13 @@ consisting of service; कर्म action; शूद्रस्य of the Sudr
 स्वभावजम् born of nature.Commentary When a man performs his duties rightly according to his caste and order of life his heart is purified and he goes to heaven. Apastambha Dharma Sutra declares; Men of severla,castes and orders; each devoted to his respective duties; reap the fruits of their actions after death; and then by the residual Karma attain to births in superior Dharma; span of life; learning; conduct;
 wealth; happiness and intelligence (2;2;2;3). There is a vivid description in the Puranas also of the different results and worlds which men of the four castes and orders obtain by discharging their respective duties.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Agriculture, cattle-rearing and trade are the duties of a Vaishya born of his nature; and work of the nature of service is the duty of a Sudra born of his nature.
+</details>
+
+<details><summary>Telang</summary>
+
+Agriculture, tending cattle, trade, (this) is the natural duty of Vaisyas, And the natural duty of Sûdras, too, consists in service.
+</details>

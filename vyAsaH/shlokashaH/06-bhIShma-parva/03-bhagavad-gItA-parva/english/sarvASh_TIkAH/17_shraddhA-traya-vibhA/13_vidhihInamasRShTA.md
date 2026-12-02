@@ -35,3 +35,13 @@ Vedic hymns, where no food and \[sacrifical\] fee are distributed, and which is 
 which is devoid of gifts; श्रद्धाविरहितम् which is devoid of faith;
 यज्ञम् sacrifice; तामसम् Tamasic; परिचक्षते (they) declare.Commentary A sacrifice performed by a Tamasic man is never guided by any consideration for the prescribed rites or incantation. You will find every irregularity in this sacrifice. No food is distributed. No fees which are prescribed in the scriptures are given to the priests. The Mantras are not changed properly. The hymns recited are defective in utterance and accent. Sometimes there is no recitation at all. There is no faith. A man who performs such a sacrifice does not get any merit.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The sacrifice which is contrary to ordinance, in which no food is distributed, which is devoid of Mantras, gifts to the priests and faith, is said to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+They call that sacrifice dark, which is against the ordinances (of scripture), in which no food is dealt out (to Brâhmanas, &c.), which is devoid of Mantras, devoid of Dakshinâ presents, and which is without faith.
+</details>

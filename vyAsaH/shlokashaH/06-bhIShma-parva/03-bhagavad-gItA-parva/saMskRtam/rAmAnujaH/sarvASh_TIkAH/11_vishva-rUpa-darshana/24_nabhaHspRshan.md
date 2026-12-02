@@ -21,3 +21,8 @@ title = "24 नभःस्पृशन्"
 (11.20). 'Beholding Your form shining, multicoloured, and with yawning mouths and large and resplendent eyes, my inner being trembles in fear.
 I am unable to find support, namely, I am unable to find support for the body. I am unable to get peace of mind and of the senses. O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in magnitude, extremely wonderful and terrible, I find my limbs ivering and my senses agitated.' Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O Vishṇu! footnote{The 259th and 663rd name of God = He who pervades all.} my very inner self quakes at seeing Thee reaching the firmament, effulgent, of numerous colors, wide-opened mouths, and large shining eyes; and neither courage nor peace can I command.'
+</details>

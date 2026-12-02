@@ -40,3 +40,13 @@ The bulls work unceasingly day and night through the field of the objects of the
 with the help of the ox called time; She -- Primordial Nature --
 thrashes out the corn. If the individual soul does evil actions; it sows the seeds of sin; manures with evil; reaps a crop of sin; and undergoes the pains of Samsara; viz.; birth; decay; old age; sickness; and the three kinds of afflictions. If it does virtuous actions it sows the good seeds of virtue and reaps a crop of happiness.Lord Krishna now speaks very highly in the following verse of the true nature of the field and the knower of the field in order to create interest in the hearer.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It has been sung differently by the sages (Rishis) and variously in different Vedic hymns, as also in passages indicative and descriptive of Brahman, furnished with reasons and decisive.
+</details>
+
+<details><summary>Telang</summary>
+
+Now hear from me in brief what that Kshetra (is), what (it is) like, what changes (it undergoes), and whence (it comes), and what is he, and what his powers, (all which) is sung in various ways by sages in numerous hymns, distinctly, and in well-settled texts full of argument, giving indications or full instruction about the Brahman.
+</details>

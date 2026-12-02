@@ -20,3 +20,8 @@ title = "16 ज्ञानेन तु"
 प्रकाशयति इति व्याचक्षतेतदसदिति भावेनाह **प्रथमे**ति। तृतीयान्तपदोक्तम्
 द्वितीयमपरोक्षमिति शेषः। अन्यथा द्विर्ज्ञानग्रहणं व्यर्थं स्यादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+However to them of whom that Nescience is destroyed by the knowledge of Ātman the (Lord)—to them alone wisdom like the sun shows that Supreme (Thing).
+</details>

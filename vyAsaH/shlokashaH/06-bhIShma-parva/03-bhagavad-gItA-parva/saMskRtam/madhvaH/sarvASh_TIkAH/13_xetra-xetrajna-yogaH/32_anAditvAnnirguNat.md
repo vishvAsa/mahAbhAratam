@@ -24,3 +24,8 @@ title = "32 अनादित्वान्निर्गुणत्वा�
 व्याख्येयमिति शेषः। यद्यप्यव्ययत्वमप्यत्र साध्यं तथापि तल्लोकतो ज्ञातुं
 शक्यत इति लोपाभावमात्रं; यथा सर्वगतिमित्युपपद्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as Akasa present everywhere does not become affected by reason of its subtle nature, so also Atma (Paramatma) is unassailed though in every kind of body.
+</details>

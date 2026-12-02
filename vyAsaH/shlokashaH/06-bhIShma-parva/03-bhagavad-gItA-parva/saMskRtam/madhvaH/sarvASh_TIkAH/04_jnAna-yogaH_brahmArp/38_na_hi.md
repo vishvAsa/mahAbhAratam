@@ -14,3 +14,13 @@ title = "38 न हि"
 ज्ञानस्य साधनमन्तरङ्गं श्रद्धादिकम्। विरोध्यज्ञानादिकं ज्ञानस्य फलं
 परमशान्त्यादिकम्। विरोधिनः फलं विनाशादिकमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In the world, there is verily no purifier like wisdom; and that (wisdom), he who is accomplished as to means attains in Atman in the long run.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"ज्ञानं तेऽहं सविज्ञानम्" इति वक्ष्यमाणत्वात् स्वयमेवोपदेक्ष्यति .. ३४ ..
+</details>

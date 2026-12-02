@@ -36,3 +36,13 @@ And some one else, indeed, does not realize It even after hearing about It.
 श्रृणोति hears; श्रुत्वा having heard; अपि even; एनम् this; वेद knows; न
 not; च and; एव also; कश्चित् any one.Commentary The verse may also be interpreted in this manner. He that sees; hears and speaks of the Self is a wonderful man. Such a man is very rare. He is one among many thousands. Thus the Self is very hard to understand.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+One sees this (self) as a wonder, so also another talks of this as a wonder, still another hears of this as a wonder, and some other, again, does not know this even after hearing etc., about it.
+</details>
+
+<details><summary>Telang</summary>
+
+One looks upon it as a wonder; another similarly speaks of it as a wonder; another too hears of it as a wonder; and even after having heard of it, no one does really know it.
+</details>

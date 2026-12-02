@@ -34,3 +34,13 @@ rain comes by sacrifice, and sacrifice is the noblest form of action.
 from rain; अन्नसम्भवः production of food; यज्ञात् from sacrifice; भवति
 arises; पर्जन्यः rain; यज्ञः sacrifice; कर्मसमुद्भवः born of action.Commentary Here Yajna means Apurva or the subtle principle or the unseen form which a sacrifice assumes between the time of its performance and the time when its fruits manifest themselves.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Beings are born from food, food is produced from rain, rain comes from a sacrifice, and a sacrifice results from action.
+</details>
+
+<details><summary>Telang</summary>
+
+From food are born (all) creatures; from rain is the production of food; rain is produced by sacrifices; sacrifices are the result of action; know that action has its source in the Vedas; the Vedas come from the Indestructible.
+</details>

@@ -34,3 +34,13 @@ title = "18 विद्याविनयसम्पन्ने"
 समदर्शिनः eal seeing.Commentary The liberated sage or Jivanmukta or a Brahmana has eal vision as he beholds the Self only everywhere. This magnificent vision of a Jnani is beyond description. Atman or Brahman is not at all affected by the Upadhis or limiting adjuncts as He is extremely subtle; pure; formless and attributeless. The suns reflection falls on the river Ganga; on the ocean or on a dirty stream. The sun is not at all affected in any way. This makes no difference to the sun. So is the case with the Supreme Self. The Upadhis (limiting adjuncts)
 cannot affect Him. Just as the ether is not affected by the limiting adjuncts; viz.; a pot; the walls of a room; cloud; etc.; so also the Self is not affected by the Upadhis.The Brahmana is Sattvic. The cow is Rajasic. The elephant; the dog and the outcaste are Tamasic. The sge sees in all of them the one homogeneous immortal Self Who is not affected by the three Gunas and their tendencies. (Cf.VI.8;32XIV.24)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The wise look with equal eye on a Brāhmana endowed with learning and humility, a cow, an elephant, a dog and an outcaste.
+</details>
+
+<details><summary>Telang</summary>
+
+The wise look upon a Brâhmana possessed of learning and humility, on a cow, an elephant, a dog, and a Svapâka, as alike.
+</details>

@@ -29,3 +29,8 @@ title = "02 एवम् परम्पराप्राप्तमिमम�
 इत्येवोक्तमिह **त्वयं धर्म** इति। लोकेऽस्मिन्द्विविधा 3।3
 इत्यत्रोक्तस्यकर्मणैव इत्युदाहरणमुक्तमिति तत्रापि न दोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thus handed on down the line, this the kings and sages (the royal sages, Nimi and others, or the forefathers of Ikshvaku, &c.,) knew; long ages rolling away, it was lost to the world, O Parantapa.
+</details>

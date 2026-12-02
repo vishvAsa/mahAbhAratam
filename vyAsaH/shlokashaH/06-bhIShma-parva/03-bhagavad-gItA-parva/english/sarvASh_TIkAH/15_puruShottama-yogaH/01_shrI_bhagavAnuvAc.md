@@ -47,3 +47,14 @@ Then comes sound which stimulates the ears to hear sweet music. Then comes touch
 the animal kingdom and the human kingdom are all branches of this tree of Samsara. Man does good and evil actions with the help of the body and takes births to experience the fruits thereof. The human body is the water for this tree of Samsara.The body itself is the peepul tree. The root is the cerrospinal nervous system (brain). The various nerves are the branches that ramify downwards to the various organs distributed over the body.Avyaya Eternal; because this tree rests on an unbroken seires of births without beginning and end it is thus eternal. It can be cut down by the sword of knowledge of Brahman. Just as the leaves of a tree protect it; so also the Vedas protect this tree of Samsara;
 treating of virtue and vice; with their causes and fruits.He who knows this tree of Samsara and its roots as described above is a knower of the Vedas. He is a knower of the teachings of the Vedas. Not even an iota remains to be known beyond this tree of Samsara and its root. He who knows it is omniscient. The Lord has eulogised the knowledge of the tree of Samsara and its root in order to encourage aspirants to acire this knowledge.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : They speak of the immutable Ashvattha tree with its root above and branches below, whose leaves are the Vedas; he who knows it is a knower of the Vedas.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+They say the inexhaustible Asvattha has (its) roots above, (its) branches below; the Khandas are its leaves. He who knows it knows the Vedas.
+</details>

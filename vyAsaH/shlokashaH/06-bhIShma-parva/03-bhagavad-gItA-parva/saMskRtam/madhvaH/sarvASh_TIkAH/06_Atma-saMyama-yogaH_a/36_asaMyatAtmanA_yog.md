@@ -18,3 +18,8 @@ title = "36 असंयतात्मना योगो"
 अनेनात्र शुभेच्छादिकमप्युलक्षितमिति सूचितम्। मुक्तिबीजत्वान्मनोनियमनस्य
 मुक्तिरित्युक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That the Yoga is very difficult to be accomplished by him who has not restrained the mind, is My conclusion, but that it is possible to accomplish for him who with the restraint of the mind endeavours (after it) by this means.
+</details>

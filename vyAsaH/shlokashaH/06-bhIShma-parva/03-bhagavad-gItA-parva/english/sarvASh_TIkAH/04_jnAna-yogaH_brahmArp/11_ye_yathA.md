@@ -34,3 +34,13 @@ O son of Prtha, all sorts of men follow the path of Mine.
 them; तथा so; एव even; भजामि reward; अहम् I; मम My; वर्त्म path;
 अनुवर्तन्ते follow; मनुष्याः men; पार्थ O Partha; सर्वशः in all ways.Commentary I reward men by bestowing on them the objects they desire in accordance with their ways and the motives with which they seek Me. If anyone worships Me with selfish motives I grant him the objects he desires. If he worships Me unselfishly for attaining knowledge of the Self; I grant him Moksha or final liberation. I am not at all partial to anyone. (Cf.VII.21andIX.23).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By whatsoever way men worship Me, even so do I accept them; for, in all ways, O Pārtha, men walk in My path.
+</details>
+
+<details><summary>Telang</summary>
+
+I serve men in the way in which they approach me. In every way, O son of Prithâ! men follow in my path.
+</details>

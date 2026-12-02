@@ -81,3 +81,14 @@ You'-thus expressing his own experience,
 
 तत इति। ततः स धनञ्जयः विस्मयाविष्टो हृष्टरोमा चाभवत्। भूत्वेति वा शेषः। शिरसा देवं प्रणम्य कृताञ्जलिपुटःसन् इदमभाषत॥१४॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then he, Dhanañjaya, filled with amazement, with his hair standing on end, bowed down with his head, and, with joined palms, thus addressed the God.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत इति । धनंजयः ततो विश्वरूपदर्शनानन्तरं विस्मयेनाश्चर्येणाविष्टो व्याप्तो भूत्वा हृष्टानि पुलकितानि रोमाणि यस्य सो ऽयं हृष्टरोमा सन् देवं देदीप्यमानं विष्णुं प्रणम्य भक्तिश्रद्धाऽतिशयेन कृताञ्जलिः संपुटीकृतहस्तो भूत्वा ऽभाषत उक्तवान् ।  
+भगवदनुग्रहात्तद्विश्वरूपं यथा दृष्टं तथा स्वानुभवमाविष्कुर्वन् अर्जुन उवाच—पश्यामीति सप्तभिः ।
+</details>

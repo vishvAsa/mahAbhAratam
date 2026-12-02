@@ -98,3 +98,13 @@ title = "01 किन् तद्ब्रह्म"
 
 हे पुरुषोत्तम! यद् आत्मभक्ता विदुरित्युक्तम् , तद् ब्रह्म किम्? \[अध्यात्मं किम्?\] तत् कर्म किम्? अधिभूतं किं प्रोक्तं शास्त्रज्ञैः? अधिदैवं च किमुच्यते? (अधिभूतं किम्? अधिदैवं च किमित्यर्थः।) किं किं वस्तु ब्रह्माध्यात्मादिशब्दैरुच्यत इत्यर्थः॥१॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What is that Brahman ? What about the Individual Self (Adhyâtma) ? What is action (Karma), O Purushottama ? And what is declared to be the physical region (Adhibhûta) ? And what is the divine region (Adhidaiva) said to be ? And how and who is Adhiyajña (the Entity concerned with Sacrifice) here in this body, O Madhusûdana, and how at the time of death art Thou to be known by the self-controlled ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किं तदिति । परावरयोरुभयोरपि ब्रह्मशब्दार्थत्वादत्र विवक्षितं परं वा किमपरं वा ब्रह्म तदुच्यतां । आत्मानं देहमधितिष्ठतीत्यध्यात्मत्वं प्राणेन्द्रियादीनां प्रतीचश्च संभवति । तस्मात् किमध्यात्मं प्राणो वा श्रोत्रादिर्वा उत आत्मा वा । कर्मणोऽपि श्रौतं स्मार्तं लौकिकं चेति त्रैविध्यात्कर्मशब्देन किं विवक्षितम् । भूतानां कार्यकारणभेदेन पृथिव्यादिभेदेन चानेकत्वसंभवादधिभूतमिति किं प्रोक्तम् । किंचाधिदैवमित्यग्न्यादयो देवाः सर्वे वा उतैकदेशो वा तत्संबन्धि यत्किंचित्क्रियान्तरं वा किमुच्यते ।
+</details>

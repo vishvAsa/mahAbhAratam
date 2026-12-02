@@ -16,3 +16,8 @@ title = "09 एवमुक्त्वा ततो"
 
 11.9 Sanjaya said Having thus spoken, Sri Krsna, who is the great Lord of Yoga, namely, the Lord of supremely wonderful attributes - Sri Krsna who is Narayana, the Supreme Brahman now incarnated as the son of Arjuna's maternal uncle and seated as a charioteer in his chariot - showed Arjuna, the son of Pritha His paternal aunt, that Lordly form uniely His own, which is the ground of the entire universe, which is manifold and wonderful, and which rules over everything. And that form was like this:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+So saying then, O king! Hari,footnote{Hari=The 361st and 656th name of Vishṇu=He who removes obstacles or sins. Also vide Mahā: bhā Śānti-parva III-43-39.} the Great Lord of yoga, disclosed to Pārtha, His Supreme Sovereign spectacle.
+</details>

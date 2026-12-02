@@ -36,3 +36,13 @@ come to; मन्यन्ते think; माम् Me; अबुद्धय�
 अनुत्तमम् most excellent.Commentary The ignorant take Lord Krishna as a common mortal. They think that He has taken a body like ordinary human beings from the unmanifested state on account of the force of Karma of the previous birth. They have no knowledge of His higher; imperishable and selfluminous nature as the Highest Self. They think that He has just now come into manifestation; though He is selfexistent; eternal;
 beginningless; endless; birthless; deathless; changeless; infinite and unmanifest.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Not knowing My immutable, unsurpassed, supreme nature, the ignorant regard Me, the unmanifest, as coming into being.
+</details>
+
+<details><summary>Telang</summary>
+
+The undiscerning ones, not knowing my transcendent and inexhaustible essence, than which there is nothing higher, think me, who am unperceived, to have become perceptible.
+</details>

@@ -16,3 +16,8 @@ title = "48 न वेदयज्ञाध्ययनैर्न"
 
 11.48 In this form, which represents My real nature, I cannot be realised by such means as study of the Vedas, sacrifices etc., by anyone who is bereft of exclusive Bhakti towards Me or by any one other than yourself who has complete devotion towards Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Not by Vedas, not by Yajñas, not by Veda-study, not by gifts, not by works, not even by hard austerities, am I, in this kind of Form, seeable by any in this world, save thyself, O Kuru-Hero!
+</details>

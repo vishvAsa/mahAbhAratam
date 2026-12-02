@@ -33,3 +33,8 @@ title = "39 कथन् न"
 from sin; अस्मात् this; निवर्तितुम् to turn away; कुलक्षयकृतम् in the destruction of families; दोषम् evil; प्रपश्यद्भिः clearly seeing;
 जनार्दन O Janardana.Commentary Ignorance of law is no excuse but wanton sinful conduct is a grave crime; unworthy of us; who are wiser.
 </details>
+
+<details><summary>Telang</summary>
+
+Although having their consciences corrupted by avarice, they do not see the evils flowing from the extinction of a family, and the sin in treachery to friends, still, O Ganârdana! should not we, who do see the evils flowing from the extinction of a family, learn to refrain from that sin?
+</details>

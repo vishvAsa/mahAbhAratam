@@ -73,3 +73,13 @@ starts from 2.10.
 
 **धृष्टकेतुर् इति**। अत्र वीर्यवान् इति, नरपुङ्गव इति च विशेषणे। अवशिष्टानि विशेष्याणीति विवेकः ॥५॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"Dhrishtaketu, Chekitâna, and the valiant king of Kâsî, Purujit and Kunti-Bhoja and that eminent man Saibya ;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+धृष्टकेतुरिति । धृष्टः परभयंकरः केतुर्यस्येति धृष्टकेतू राजविशेषः । चिकितानस्यापत्यं चेकितानो वीर्यवान् राजविशेषः । युद्धे पुरून्बहूञ्जयतीति पुरुजित् कुन्तिभोजः कुन्तीपिता । शिबेर्गोत्रापत्यं शैव्यो राजविशेषः स एव नरपुंगवः ।
+</details>

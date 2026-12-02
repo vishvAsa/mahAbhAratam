@@ -37,3 +37,13 @@ placed.Commentary Avyaktamurti is Para Brahman or the Supreme Unmanifested Being
 so also Para Brahman contains everything and yet is not touched by them.
 Even Mulaprakriti; the source or womb of this world; is supported by Brahman. Brahman has no support or root. It rests in Its own pristine glory. (Cf.VII.12;24VIII.22)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All this is pervaded by Me of unmanifest form; all beings are in me, but I am not in them.
+</details>
+
+<details><summary>Telang</summary>
+
+This whole universe is pervaded by me in an unperceived form. All entities live in me, but I do not live in them.
+</details>

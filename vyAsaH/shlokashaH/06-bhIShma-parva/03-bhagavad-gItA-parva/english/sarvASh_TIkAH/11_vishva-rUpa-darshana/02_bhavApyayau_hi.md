@@ -35,3 +35,13 @@ inexhaustible greatness.
 from Thee; कमलपत्राक्ष O lotuseyed; माहात्म्यम् greatness; अपि also; च
 and; अव्ययम् inexhaustible.Commentary Kamalapatraksha Lotuseyed or having eyes like lotuspetals. Kamalapatra also means knowledge of the Self. He who can be obtained by knowledge of the Self is Kamalapatraksha.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, about the origin and dissolution of beings I have heard from You in detail, as also, O lotus-eyed one, about Your inexhaustible greatness.
+</details>
+
+<details><summary>Telang</summary>
+
+O you whose eyes are like lotus leaves! I have heard from you at large about the production and dissolution of things, and also about your inexhaustible greatness.
+</details>

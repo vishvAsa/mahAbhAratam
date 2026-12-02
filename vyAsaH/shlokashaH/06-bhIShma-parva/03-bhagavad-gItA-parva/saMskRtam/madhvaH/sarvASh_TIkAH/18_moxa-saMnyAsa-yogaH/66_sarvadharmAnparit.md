@@ -16,3 +16,8 @@ title = "66 सर्वधर्मान्परित्यज्य"
 शेषः। अशाब्दोऽऽयमर्थ इति चेत्; न धर्मशब्दस्य स्वकार्यफलोपलक्षणत्वात्।
 एवमेव भगवता व्याख्यातत्वाच्चेत्याह -- **यस्त्वि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having abandoned all (other) duties, go to Me alone, thy refuge; I shall liberate thee from all sins, do thou grieve not.
+</details>

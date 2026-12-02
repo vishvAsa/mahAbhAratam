@@ -11,3 +11,8 @@ title = "38 विषयेन्द्रियसंयोगाद्यत�
 
 ॥18.38॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That which from the contact of the senses with their objects is as nectar, but in the end (in its ultimate effect) is like poison, that pleasure is known to be Râjasa.
+</details>

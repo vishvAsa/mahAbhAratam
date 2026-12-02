@@ -36,3 +36,13 @@ the dispenser of the fruits of actions; पितामहः grandfather; व�
 Rik; साम Sama; यजुः Yajus; एव also; च and.Commentary Dhata Supporter or sustainer by dispenser of the fruits of actions.Isvara or the Saguna Brahman is the father. MulaPrakriti or the primordial Nature is the mother. The pure Satchidananda Para Brahman (ExistenceKnowledgeBliss Absolute) is the grandfather.Vedyam The one thing to be known. This is the Supreme Being.Pavitram Purifier. I am of the form of a bath in the holy river Ganga and the Gayatri Japa which purify the aspirants externally and internally.Cha and. This includes the AtharvanaVeda also.
 (Cf.XIV.3)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the father of this world, the mother, the dispenser, the grandsire, that which is to be known, the purifier, the Om and also the Vedas—Rich, Sāman and Yajus.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the father of this universe, the mother, the creator, the grandsire, the thing to be known, the means of sanctification, the syllable Om, the Rik, Sâman, and Yagus also; the goal, the sustainer, the lord, the supervisor, the residence, the asylum, the friend, the source, and that in which it merges, the support, the receptacle, and the inexhaustible seed.
+</details>

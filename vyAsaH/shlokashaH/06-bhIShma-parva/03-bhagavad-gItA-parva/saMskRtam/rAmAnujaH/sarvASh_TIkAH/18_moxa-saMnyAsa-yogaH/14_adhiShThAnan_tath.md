@@ -122,3 +122,8 @@ Self as established in the aphorism: 'But from the Supreme, because the scriptur
 (severally) also is responsible for it. In the same way each individual
 is answerable to Nature's law in the form of positive and negative ;ndments.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The Seat and the Actor, and the various Instruments, and their several Functions of various sorts and then Divinity as well, the fifth.’
+</details>

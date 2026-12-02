@@ -38,3 +38,13 @@ enveloped; गर्भः embryo; तथा so; तेन by it; इदम् t
 enveloped.Commentary This means the universe. This also means knowledge.
 That means desire.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As fire is enveloped by smoke, as a mirror is covered by dust, as a foetus is enveloped by the amnion, even so is this covered by it.
+</details>
+
+<details><summary>Telang</summary>
+
+As fire is enveloped by smoke, a mirror by dust, the fœtus by the womb, so is this enveloped by desire.
+</details>

@@ -32,3 +32,10 @@ title = "22 श्री भगवानुवाच"
 पुरुषं गच्छेन्निष्क्रियः पञ्चविंशकः॥ इति सूक्ष्मसत्त्वप्रकरणात्।
 मोक्षार्थनिश्चितः,मोक्षलक्षणे पुरुषार्थे निश्चितः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said : He does not hate light, activity and delusion, O Pandava, which have proceeded from them, nor does he desire those that have been lost.
+
+He does not envy the virtues in another person nor does he covet the delusion and other evils in another. That is to say, he does not wish that another should lose what is good in him and suffer evil.
+</details>

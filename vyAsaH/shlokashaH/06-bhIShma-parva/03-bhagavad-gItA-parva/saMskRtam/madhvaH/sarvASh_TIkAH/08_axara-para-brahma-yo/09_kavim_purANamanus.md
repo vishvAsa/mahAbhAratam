@@ -32,3 +32,8 @@ title = "09 कविम् पुराणमनुशासितार"
 आदित्यादिसाधारणं इत्यतो द्वेधा सप्रमाणकं व्याचष्टे -- **तमस** इति।
 स्थितमिति शेषोक्तिः। अप्राकृतविग्रहमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(The most exalted Person) who is omniscient, destitute of beginning, the Ruler, more minute than the minute, who supports and nourishes everything, whose form or nature cannot be fully comprehended, who is brilliant like the sun and beyond darkness (Tamas)—Him whosoever contemplates,
+</details>

@@ -38,3 +38,13 @@ grieve.Commentary This is the answer given by the Lord to the estion put by Arju
 Serve Him in all forms. Think of Him only. Meditate on Him alone. See Him in all forms. Think of Him only. Meditate on Him alone. See Him everywhere. Worship Him in your heart. Consecrate your life; all actions; feelings and thoughts to the Lord. You will rest in Him. You will attain union with Him. You will attain immortal supreme peace and eternal bliss. This is the view of another school of thought.Sri Sankara very strongly refutes the idea that knowledge in conjunction with Karma
 (action) produces or leads to liberation. He says that Karma and knowledge may not go together in the same man; that karma helps the man to get purification of the heart; and that right knowledge of the Self alone will give him absolute freedom from Samsara. He says that work and knowledge are like darkness and light; that action is possible only in this universe of illusory phenomena which is the projection of ignorance and knowledge dispels this ignorance. (Cf.III.30IX.22)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Giving up all duties, take refuge in Me alone. I will liberate you from all sins, do not grieve.
+</details>
+
+<details><summary>Telang</summary>
+
+Forsaking all duties, come to me as (your) sole refuge. I will release you from all sins. Be not grieved.
+</details>

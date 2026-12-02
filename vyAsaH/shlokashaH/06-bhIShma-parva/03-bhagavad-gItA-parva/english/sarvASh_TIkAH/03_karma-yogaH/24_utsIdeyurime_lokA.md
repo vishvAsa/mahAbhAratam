@@ -35,3 +35,13 @@ would do; कर्म action; चेत् if; अहम् I; सङ्कर�
   
 these; प्रजाः beings.Commentary If I did not engage in action; people would also be inactive. They would not do their duties according to the Varnasrama Dharma (code of morals governing their own order and stage of life). Hence confusion of castes would arise. I would have to destroy these beings.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If I cease doing work, these worlds would be ruined, and I should be causing an admixture of castes and destroying these beings.
+</details>
+
+<details><summary>Telang</summary>
+
+If I did not perform actions, these worlds would be destroyed, I should be the cause of caste interminglings; and I should be ruining these people.
+</details>

@@ -108,3 +108,8 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 सप्रमाणकमाह -- **सुव्रतानामि**ति। बुद्ध्येत्युक्तप्रकारेणोपासीना य इति
 शेषः। एतत्प्रयोजनं गीतायां न सूचितमिति न तत्रैवोक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Very, very great are the pains to be undergone by those whose mind is devoted to Avyakta, for the way through (the worship of) Avyakta is hard (to travel) for the embodied.
+</details>

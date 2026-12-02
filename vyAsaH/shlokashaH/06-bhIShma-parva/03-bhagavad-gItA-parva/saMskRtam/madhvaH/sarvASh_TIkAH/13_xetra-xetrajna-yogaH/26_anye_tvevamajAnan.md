@@ -28,3 +28,8 @@ title = "26 अन्ये त्वेवमजानन्तः"
 साक्षादशक्तानामपिं तत्तदुपायज्ञानादिप्रदर्शनार्थमवस्थाभेदमाश्रित्यान्य
 इत्याद्युक्तमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatever being, moving or unmoving, is born, know thou, O Chief of Bharatas, it is from the combination of Kshetra and Kshetragna, (the intelligent Prakriti and the Supreme Lord).
+</details>

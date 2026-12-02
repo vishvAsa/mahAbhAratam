@@ -40,3 +40,13 @@ Yogis and sages have such beautiful arms.These three Gunas are present in all hu
 Rajas is passion or activity. Tamas is inertia or darkness.Analyse all phenomena in terms of these three. Know their characteristics. Stand as a witness of these alities. Do not identify yourself with them. Separate yourself from them. Become a Gunatita. You will attain Supreme Peace;
 immortality and eternal bliss. (Cf.XIII.22)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sattva, Rajas and Tamas—these Gunas, O mighty-armed one, that are born of Nature (Prakriti), bind fast the immutable, embodied being in this body.
+</details>
+
+<details><summary>Telang</summary>
+
+Goodness, passion, darkness, these qualities born from nature, O you of mighty arms! bind down the inexhaustible soul in the body.
+</details>

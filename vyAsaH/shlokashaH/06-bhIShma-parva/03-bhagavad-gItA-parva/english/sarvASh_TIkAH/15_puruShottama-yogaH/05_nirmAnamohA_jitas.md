@@ -36,3 +36,13 @@ the undeluded go to that imperishable status.
 known as pleasure and pain; गच्छन्ति reach; अमूढाः the undeluded; पदम्
 goal; अव्ययम् eternal; तत् That.Commentary Wherever there is pride there is stiff egoism. Absence of discrimination between the Real and the unreal is Moha. Perversion is Moha. Infatuation is Moha. Those who are free from likes and dislikes even when they attain pleasant or unpleasant objects have triumphed over the,evil of attachment. Kartritva Abhimana or the idea I am the doer is Sanga. Likes and dislikes are the Doshas or the evils. Heat and cold; pleasure and pain; honour and dishonour; censure and praise; etc.; are the pairs of opposites. Only those who have destroyed ignorance and who have attained the knowledge of the Self reach the eternal goal.Adhyatmanityah Ever engaged in the contemplation of the nature of Brahman or the Supreme Being.Vinivrittakamah All the desires vanish in toto without leaving any trace or taint behind. They who have reached this stage become Yatis or Sannyasins. In the fire of wisdom all desires are burnt. As the birds fly away from a tree which has caught fire; so do desires go away from him.Tat That (the goal) described above.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Free from pride and delusion, overcoming the evil of attachment, ever devoted to spiritual pursuits, rid of desires and the dual throng named pleasure and pain, the wise go to that immutable goal.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who are free from pride and delusion, who have overcome the evils of attachment, who are constant in (contemplating) the relation of the supreme and individual self, from whom desire has departed, who are free from the pairs (of opposites) called pleasure and pain, go undeluded to that imperishable seat.
+</details>

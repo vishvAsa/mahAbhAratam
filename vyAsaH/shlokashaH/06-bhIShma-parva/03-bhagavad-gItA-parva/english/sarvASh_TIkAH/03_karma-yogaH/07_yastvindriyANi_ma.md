@@ -36,3 +36,13 @@ controlling; आरभते commences; अर्जुन O Arjuna; कर्�
 (Cf.II.64;68IV.21).The five organs of knowledge are the eyes; the ears;
 the nose; the skin and the sense of taste (tongue).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But he, O Arjuna, who controlling the organs by the mind, performs Karma-Yoga with the organs of action, being unattached—he excels.
+</details>
+
+<details><summary>Telang</summary>
+
+But he, O Arguna! who restraining his senses by his mind. and being free from attachments, engages in devotion (in the shape) of action, with the organs of action, is far superior.
+</details>

@@ -110,3 +110,8 @@ title = "22 न मे"
 
 3.22 For Me, who is the Lord of all, who has all desires fulfilled, who is omniscient, whose will is always true, and who, at My own will, remains in the three worlds in the forms of gods, men and such other beings, there is nothing whatever to achieve. Therefore though there is for Me nothing 'unacired', i.e., nothing yet to be acired by work, I go on working for the protection of the world.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In all the three worlds,footnote{The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."} Pārtha!footnote{See note 1, p. 15.} naught is there (binding) for Me to do; naught is there not gained or to gain. Yet I am in work.'
+</details>

@@ -34,3 +34,13 @@ All these are knowers of sacrifice, whose sins are destroyed by sacrifice.
 lifreaths; प्राणेषु in the lifreaths; जुह्वति sacrifice; सर्वे all; अपि
 also; एते these; यज्ञविदः knowers of sacrifice; यज्ञक्षपितकल्मषाः whose sins are destroyed by sacrifice.Commentary Niyataharah means persons of regulated or limited food. They take moderate food. By rigid dieting they control the passions and appetites by weakening the functions of the organs of action.Yogis pour the lifreaths as sacrifice in the controlled lifreath. The former becomes merged in the latter.Performance of the above sacrifice leads to the purification of the mind and destruction of sins.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All these indeed are knowers of the sacrifices, purified of their sins through sacrifices.
+</details>
+
+<details><summary>Telang</summary>
+
+Others, who (take) limited food, offer up the life-breaths into the life-breaths. All of these, conversant with the sacrifice, have their sins destroyed by the sacrifice.
+</details>

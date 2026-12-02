@@ -16,3 +16,8 @@ title = "11 सर्वद्वारेषु"
 
 14.11 When the light of knowledge shines revealing the truth of things emerging through all the gateways of knowledge such as the eyes etc., in the body, one should know that Sattva is prevailing.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When intelligence is seen to shine through all the avenues of this body, then it is to be known that Satvam is regnant'.
+</details>

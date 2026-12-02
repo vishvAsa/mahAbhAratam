@@ -37,3 +37,43 @@ they, the devotees, are exceedingly dear to Me.
 यथोक्तम् as declared (above); पर्युपासते follow; श्रद्दधानाः endowed with faith; मत्परमाः regarding Me as their Supreme; भक्ताः devotees; ते
 they; अतीव exceedingly; मे to Me; प्रियाः dear.Commentary The Blessed Lord has in this verse given a description of His excellent devotee.Amrita Dharma Amrita is the lifegiving nectar. Dharma is righteousness or wisdom. Dharma is that which leads to immortality when practised. The real devotees regard Me as their final or supreme refuge.Above Beginning with verse 13.A great truth that should not go unnoticed is that the devotee; the man of wisdom and the Yogi have all the same fundamental characteristics.Priyo hi Jnaninotyartham (I am exceedingly dear to the wise man) (VII.12) has thus been explained at length and concluded here thus; Te ativa me priyah (they are exceedinlgy dear to Me).He who follows this immortal Dharma as described above becomes exceedingly dear to the Lord. Therefore; every aspirant who thirsts for salvation; and who longs to attain the Supreme Abode of the Lord should follow this immortal Dharma with zeal and intense faith.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the twelfth discourse entitledThe Yoga of Devotion.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those devotees who practise this nectar-like religion just taught with faith, and with Me as their supreme goal, are extremely dear to Me.
+
+who practise, follow, this religion just taught—nectar-like, because it leads to immortality—with faith, and with Me as their supreme goal, are extremely dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+But those devotees who, imbued with faith, and (regarding) me as their highest (goal), resort to this holy (means for attaining) immortality, as stated, they are extremely dear to me. [^telang_12_p2_n1] [^telang_12_p2_n2] [^telang_12_p2_n3] [^telang_12_p2_n4] [^telang_12_p2_n5] [^telang_12_p2_n6] [^telang_12_p2_n7] [^telang_12_p2_n8] [^telang_12_p2_n9] [^telang_12_p2_n10] [^telang_12_p2_n11] [^telang_12_p2_n12] [^telang_12_p2_n13] [^telang_12_p2_n14]
+
+[^telang_12_p2_n1]: Passively looking on what occurs on earth; immovable = changeless; constant = eternal.
+
+[^telang_12_p2_n2]: Viz. the indestructible.
+
+[^telang_12_p2_n3]: I. e. assimilated with me, as expressed before.
+
+[^telang_12_p2_n4]: Literally, 'wish.'
+
+[^telang_12_p2_n5]: Cf. p. 78 supra.
+
+[^telang_12_p2_n6]: Performing actions, but dedicating them to me.
+
+[^telang_12_p2_n7]: Fixing the mind with effort on the object of contemplation. Cf. Maitrî-upanishad, p. 130.
+
+[^telang_12_p2_n8]: No disturbance results from him to other men, or from other men to him. Cf. Sutta Nipâta, p. 56.
+
+[^telang_12_p2_n9]: Indifferent to worldly objects.
+
+[^telang_12_p2_n10]: Ready to do work as it arises.
+
+[^telang_12_p2_n11]: Not feeling afflicted by other people's doing an injury to him.
+
+[^telang_12_p2_n12]: 'For fruit' must be understood here.
+
+[^telang_12_p2_n13]: I. e. governs his tongue properly. Cf. Sutta Nipâta, p. 55, and Dhammapada, stanza 96.
+
+[^telang_12_p2_n14]: Cf. Sutta Nipâta, pp. 94, 101, 122; Âpastamba, Dharma-sûtra, p. 86 (p. 152 in this series); and Dhammapada, stanzas 40-91 (where the identical word is used).
+</details>

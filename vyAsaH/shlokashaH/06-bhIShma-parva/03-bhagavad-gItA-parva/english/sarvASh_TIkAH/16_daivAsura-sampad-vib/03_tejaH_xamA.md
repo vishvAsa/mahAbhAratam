@@ -43,3 +43,8 @@ absence of desire to injure others.Atimanita is great pride. A proud man thinks 
 Kshama and Dhriti are the special alities or Dharmas of the Kshatriyas
 (warrior class). These are the Sattvic alities of Kshatriyas. Saucham and Adroha are the special Dharmas of the Vaisyas. They are the Sattvic alities of the Vaisyas (merchant class). Absence of pride is the special Dharma of the Sudras (servant class). It is a Sattvic ality that belongs to the Sudras.The divine wealth or Daivi Sampat consists of twentysix attributes. This is a rare gift from the Lord. This is an inexhaustible wealth which cannot be taken away by dacoits. This helps the aspirant attain the imperishable and immacultate Brahmic seat. It is the shortcut to the realm of eternal bliss or Moksha.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Boldness, forgiveness, fortitude, purity, absence of hatred, absence of conceit, —these belong to one born for divine wealth, O descendant of Bharata.
+</details>

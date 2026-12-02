@@ -37,3 +37,9 @@ and having declared 'I will not fight', Gudakesa (Arjuna), became silent
 Arjuna (the coneror of sleep); परन्तप destroyer of foes; न योत्स्ये I will not fight; इति thus; गोविन्दम् to Govinda; उक्त्वा having said;
 तूष्णीम् silent; बभूव ह became.No commentary.
 </details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Having spoken thus to Hrishîkesa, O terror of (your) foes! Gudâkesa said to Govinda, 'I shall not engage in battle;' and verily remained silent.
+</details>

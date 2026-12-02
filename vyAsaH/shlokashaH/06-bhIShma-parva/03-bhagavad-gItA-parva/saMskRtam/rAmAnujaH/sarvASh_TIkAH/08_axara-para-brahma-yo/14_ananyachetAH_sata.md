@@ -22,3 +22,8 @@ title = "14 अनन्यचेताः सततम्"
 (Mun. U., 3.2.3 and Ka. U., 2.22). And Sri Krsna Himself will teach: "To those, ceaselessly united, who worship Me, I bestow that discernment by which they come to Me. Out of mercy for them, I, abiding in their heart,
 dispel the darkness born of ignorance, by the brilliant lamp of knowledge" (10.10;11). In the remaining part of this chapter, He teaches that the Jnanis and the aspirants after Kaivalya do not deturn, and that the seekers after power and prosperity return.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso, with undivided mind, and constantly, ever ponders on Myself, to such a Yogī, Pārtha! ambitious of eternal union (with Me,) I am easyfootnote{Sulabhaḥ=I am easy, or I am easily accessible. This is the 823rd name of god. The easy accessibility is further proved by verse IX-26: 'Patram phushpam phalam toyam &c.'}
+</details>

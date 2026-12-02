@@ -39,3 +39,14 @@ Commentary Dharmakshetra -- that place which protects Dharma is Dharmakshetra. B
   
 Sanjaya is one who has conered likes and dislikes and who is impartial.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Dhritarāshtra said : Gathered on the holy plain of Kurukshetra, O Sanjaya, what did my sons and the sons of Pāndu, eager to fight, do ?
+</details>
+
+<details><summary>Telang</summary>
+
+Dhritarâshtra said:
+What did my (people) and the Pândavas do, O Sañgaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?
+</details>

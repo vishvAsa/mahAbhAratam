@@ -32,3 +32,13 @@ returns.\*
 returns; पुनः again.Commentary The bright path is the path to the gods taken by the devotees. The dark path is of the manes taken by those who perform sacrifices or charitable acts with the expectation of rewards.
 These two paths are not open to the whole world. The bright path is open to the devotees and the dark one to those who are devoted to the rituals. These paths are as eternal as the Samsara.World here means devotees or people devoted to ritual.Pitriloka or Chandraloka is Svarga or heaven.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+These two paths of the world, the bright and the dark, are codsidered to be eternal; by one, one returns not, and by the other, one returns.
+</details>
+
+<details><summary>Telang</summary>
+
+These two paths, bright and dark, are deemed to be eternal in this world. By the one, (a man) goes never to return, by the other he comes back.
+</details>

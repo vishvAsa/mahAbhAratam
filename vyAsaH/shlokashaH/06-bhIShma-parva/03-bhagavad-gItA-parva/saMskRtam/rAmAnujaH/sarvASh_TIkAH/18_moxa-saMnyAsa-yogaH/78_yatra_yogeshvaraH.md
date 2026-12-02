@@ -18,3 +18,10 @@ title = "78 यत्र योगेश्वरः"
 
 18.78 Wherever there is Sri Krsna, the son of Vasudeva, the 'Yogesvara' who is the ruler of the various manifestations of Nature pertaining to all intelligent and non-intelligent entities that have high and low forms, and on whose volition depend the differences in the essential natures, existences and the activities of all things other than Himself, and wherever there is Arjuna, the archer, who is his paternal aunt's son and who took sole refuge at His feet - in such places there always will be present fortune, victory, wealth and sound morality. Such is my firm conviction.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(In short), I trow that where there dwells Yoga's Lord, Kṛishṇa, (and) where the bow-bearer Pārtha, there shall eternally dwell Fortune and Victory, Power and Virtue.
+
+(Where these Personages dwell, or read, heard or spoken of, together,footnote{Esoterically, these personages are Nārāyaṇa and Nara, dwelling together as Teacher and Pupil in eternal companionship. Doubtless connected with Nerens and Nerieds (vide G. P. Tiele's Outlines of Ancient Religions, P. 148).}) there do ever (or permanently) dwell Fortune (śrīḥ), Victory (vijaya), Power (or Prosperity, bhūti) and Virtue (or Law or Righteousness, nīti).
+</details>

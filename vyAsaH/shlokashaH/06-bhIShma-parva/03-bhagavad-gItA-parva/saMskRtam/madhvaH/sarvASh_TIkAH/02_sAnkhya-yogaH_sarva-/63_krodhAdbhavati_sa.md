@@ -34,3 +34,8 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 तत्परिजिहीर्षायां विषयध्यानपरम्परया तत्कारणमिति ज्ञानेन
 तदकारणात्तयोरनुत्पादो भवतीति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+From anger results the wrong wish; from (this) wrong wish, forgetfulness (of Law); from (this) forgetfulness, loss of judgment; from the loss of judgment he perishes.
+</details>

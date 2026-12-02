@@ -16,3 +16,8 @@ title = "22 वासांसि जीर्णानि"
 पूर्वोक्ताद्विलक्षणमिति शेषः। दृष्टान्तमित्युपलक्षणं दार्ष्टान्तिकस्यापि
 कथितत्वात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as a person having cast off the worn out clothes gets other and fresh ones, so also the dweller of the body casts off the worn out bodies and goes on to other and fresh ones.
+</details>

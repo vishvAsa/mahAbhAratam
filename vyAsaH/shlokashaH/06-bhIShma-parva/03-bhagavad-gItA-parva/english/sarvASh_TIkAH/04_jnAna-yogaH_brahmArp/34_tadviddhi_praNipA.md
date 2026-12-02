@@ -36,3 +36,13 @@ by estion; सेवया by service; उपदेक्ष्यन्ति w
 He who has knowledge of the scriptures and who is also established in Brahman will be able to instruct thee in that knowledge and help thee in the attainment of Selfrealisation. Mere prostrations alone will not do.
 They may be tinged with hypocrisy. You must have perfect faith in your Guru and his teaching. You must serve him wholeheartedly with great devotion. Now hypocrisy is not possible.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Acquire that through prostration, inquiry and service. The wise who are knowers of the Truth will instruct you in wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+That you should learn by salutation, question, and service. The men of knowledge who perceive the truth will teach knowledge to you.
+</details>

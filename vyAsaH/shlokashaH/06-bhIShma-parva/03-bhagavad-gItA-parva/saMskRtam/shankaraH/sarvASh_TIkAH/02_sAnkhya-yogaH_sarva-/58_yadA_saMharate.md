@@ -92,3 +92,8 @@ withdrawn is being stated:
 
 [[१२६]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When he completely withdraws the senses from sense-objects, as the tortoise (withdraws) its limbs from all sides, his knowledge is steady.
+</details>

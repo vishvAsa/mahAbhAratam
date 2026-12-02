@@ -34,3 +34,17 @@ wishing to please in battle the evil-minded Duryodhana (the son of Dhritarashtra
 ये who; एते those; अत्र here (in this Kurukshetra); समागताः assembled;
 धार्तराष्ट्रस्य of the son of Dhritarashtra; दुर्बुद्धेः of the evilminded; युद्धे in battle; प्रियचिकीर्षवः wishing to please.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+(And while) I see those who are gathered here ready for fight, desirous of pleasing in battle the evil-minded son of Dhritarāshtra.
+</details>
+
+<details><summary>Telang</summary>
+
+I will observe those who are assembled here and who are about to engage in battle, wishing to do service in battle to the evil-minded son of Dhritarâshtra.' [^telang_1_p5_n1] [^telang_1_p5_n2]
+
+[^telang_1_p5_n1]: I. e. to join in the fight.
+
+[^telang_1_p5_n2]: In the original, several derivatives from the root yudh, meaning 'to fight,' occur with the same frequency as 'battle' here.
+</details>

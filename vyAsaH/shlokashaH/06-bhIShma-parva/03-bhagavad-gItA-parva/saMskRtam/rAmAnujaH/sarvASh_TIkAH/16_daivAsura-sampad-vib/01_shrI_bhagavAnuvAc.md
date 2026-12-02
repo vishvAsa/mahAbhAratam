@@ -40,3 +40,8 @@ title = "01 श्री भगवानुवाच"
 'study of the Vedas' is devotion to the Vedic study with the conviction that all the teachings of the Vedas deal with the Lord, with His glorious nature and with the mode of worshipping Him. 'Austerity' is the practice of penances like Krchra, Candrayana, vow on the twelfth day of the lunar fortnight, etc., which foster capability for performing acts pleasing to the Lord. 'Uprightness' consists of the oneness of thought,
 word and deed in one's dealings with others.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Fearlessness, purity of heart, settlement in Jñāna-yoga, charity, self-restraint and sacrifices, sacred study, penance, uprightness;
+</details>

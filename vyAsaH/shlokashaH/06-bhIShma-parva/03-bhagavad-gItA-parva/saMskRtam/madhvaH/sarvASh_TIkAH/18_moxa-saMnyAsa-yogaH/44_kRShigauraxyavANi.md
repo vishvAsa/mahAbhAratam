@@ -11,3 +11,8 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 ॥18.44॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Ploughing, the tending of kine, and trade are the Vaisya duty by nature; of Sudra also the duty by nature consists in service.
+</details>

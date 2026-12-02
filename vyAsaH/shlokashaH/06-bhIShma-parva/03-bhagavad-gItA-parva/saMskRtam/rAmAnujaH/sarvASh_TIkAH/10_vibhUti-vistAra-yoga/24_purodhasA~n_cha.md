@@ -16,3 +16,8 @@ title = "24 पुरोधसाञ् च"
 
 10.24 I am that Bhraspati who is paramount among family priests. Of generals, I am Skanda. Of reservoirs of waters, O am the ocean.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Know Me, Pārtha! to be Bṛihaspati,footnote{The household priest of Indra.} the chief of the domestic priests; of the army-commanders, I am Skandafootnote{The 2nd son of Śiva also called Kumārasvāmi, or Subrahmaṇya. (Vide, Bhag: Vish: p. 1515).}; of water-reservoirs, I am the Ocean.'
+</details>

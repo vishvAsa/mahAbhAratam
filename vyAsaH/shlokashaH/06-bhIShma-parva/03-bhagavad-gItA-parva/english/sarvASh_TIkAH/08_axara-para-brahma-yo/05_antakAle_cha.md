@@ -26,3 +26,13 @@ title = "05 अन्तकाले च"
 
 8.5 No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who at the time of death remembers Me alone and passes out, leaving the body, attains My being—there is no doubt about this.
+</details>
+
+<details><summary>Telang</summary>
+
+And he who leaves this body and departs (from this world) remembering me in (his) last moments, comes into my essence. There is no doubt of that.
+</details>

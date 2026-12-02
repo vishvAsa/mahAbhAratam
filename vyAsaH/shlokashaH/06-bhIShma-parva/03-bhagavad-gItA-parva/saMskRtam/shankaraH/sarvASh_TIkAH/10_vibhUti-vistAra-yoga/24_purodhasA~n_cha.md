@@ -58,3 +58,19 @@ reservoirs); I am sagarah, the sea.
 
 [[५०८]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And of the household priests of kings, O son of Prithâ, know Me the chief one, Brihaspati; of generals I am Skanda, of lakes I am the Ocean.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पुरोधसामिति । सरांसि पुण्यतीर्थानि तेषां मध्ये सागरोऽहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पुरोधसामिति । पुरोधसां मध्ये बृहस्पतेर्मुख्यत्वात् तं मां मद्धिभूतित्वेन वा विद्धीत्याह—बृहस्पतिमिति । प्रज्ञाबाहुल्यात् । सेनानीनां देवसेनापतिरहमित्याह—स्कन्द इति । अकुण्ठितपराक्रमत्वात् । सरसां देवखातानां समुद्रो ऽस्मीत्याह—सागर इति ।  
+भृग्वेकाक्षरजपयज्ञहिमाद्रयो ऽपि मद्धिभूतित्वेन सेव्या इत्याचष्टे—
+</details>

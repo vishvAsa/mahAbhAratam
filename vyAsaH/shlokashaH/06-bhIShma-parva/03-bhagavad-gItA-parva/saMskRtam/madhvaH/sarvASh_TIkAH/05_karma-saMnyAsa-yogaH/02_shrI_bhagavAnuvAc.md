@@ -43,3 +43,15 @@ title = "02 श्री भगवानुवाच"
 कर्मेत्याश्रमान्तरम्। यदुक्तंनायं इत्यादि तदुपसंहरति **अत** इति। अत्र
 परिहारवाक्ये।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said: Renunciation and Performance of duties both yield Heaven; but of these two, Performance of duties excels Renunciation in respect of duties.
+
+formance is of course the better part of it, to which the aforesaid Renunciation is helpful.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+एकपुंयोग्यावेतौ, तयोर्मध्ये१ योग एव विशिष्ट इति परिहाराभिप्रायः . उभौ समुच्चितौ . "संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः" इइति वक्ष्यमाणत्वात् .. २ ..
+</details>

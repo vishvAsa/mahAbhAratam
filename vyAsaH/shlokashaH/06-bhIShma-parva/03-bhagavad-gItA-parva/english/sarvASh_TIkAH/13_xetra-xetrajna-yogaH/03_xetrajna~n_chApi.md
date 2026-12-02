@@ -47,3 +47,15 @@ and not in the Self.Ignorance born of Tamas acts as a veil and prevents man from
 Any disease of the eye cannot in any way effect the sun (the dity presiding over the eye). The breaking of the pot will not in any way affect the ether or space in the pot. The water of the mirage cannot render the earth moist. Even so ignorance and its effecs cannot in the least affect the pure; subtle; attributeless; formless; limbless;
 partless and selfluminous Kshetrajna or the Self. Ignorance does not touch the Self. (Cf.X.20XIII.32XVIII.61)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+What that Kshetra is, what it is like, what its modifications are, whence it arises, and what its forms are; and also what the other entity (the Kshetrajna) is, and what its powers are—hear that from Me in brief.
+
+what powers it is endowed with—hear all that from Me in brief.
+</details>
+
+<details><summary>Telang</summary>
+
+And know me also, O descendant of Bharata! to be the Kshetragña in all Kshetras. The knowledge of Kshetra and Kshetragña is deemed by me (to be real) knowledge.
+</details>

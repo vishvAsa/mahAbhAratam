@@ -11,3 +11,11 @@ title = "22 श्री भगवानुवाच"
 
 14.22 Prakasam etc. Of course the illumination etc., do exist in all as their respective attributive marks. Yet, the men of Yoga do not rejoices in these illumination etc. Nor do they have any hatred \[for them\]. On the other hand, contemplating 'These exist as attributes merely of the body; and they are not capable of disturbing me.', these persons transcend the Strands. Hence \[the Bhagavat\] says -
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रश्नत्रयनिर्णयार्थमुत्तरं भगवानुवाच -
+
+प्रकाशं च प्रव्.व्र्त्तिं च मोहमेव च पाण्डव ।  
+न द्वेष्टि संप्रवृत्तानि न निवृत्तानि काङ्क्षति ॥ २२ ॥
+</details>

@@ -302,3 +302,8 @@ title = "50 बुद्धियुक्तो जहातीह"
 इति योगो व्याख्यातःयोगः कर्मसु कौशलम् इति पुनर्व्याख्यायते इत्यतः
 स्तुतिरियं योगस्य क्रियत इति भावेनाह **तद्धी**ति। तद्योग इति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With knowledge (of God) he casts off here both good and evil (deeds); therefore exert thyself for the Yoga (means of knowledge); (for) the Yoga is the most efficacious in midst of duties.
+</details>

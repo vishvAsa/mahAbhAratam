@@ -39,3 +39,13 @@ From his own point of view and; in truth; he is not an agent at all. He really d
 Nature does or the three alities of Nature do everything.He is not affected by heat and cold; pleasure and pain; success and failure; as he always has a balanced state of mind. He is not attached even to the things which are necessary for the bare maintenance of his body. He experiences neither pleasure nor pain; whether or not he obtains food and the other things which are reired for the maintenance of his body.
 The reason is that he is resting in his essential nature as ExistenceKnowledgeBliss Absolute (SatchidanandaSvarupa) he is swimming in the ocean of bliss. So he does not care for his body and its needs.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Contented with what chance brings, transcending the pair of opposites, free from jealousy, and unperturbed in success and failure, he is not bound even though performing actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Satisfied with earnings coming spontaneously, rising above the pairs of opposites, free from all animosity, and equable on success or ill-success, he is not fettered down, even though he performs (actions).
+</details>

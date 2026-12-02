@@ -14,3 +14,8 @@ title = "11 कायेन मनसा"
 तात्पर्यान्न पुनरुक्तिरिति भावः। आचारकथनमपि नियमसमर्थनार्थमिति
 ज्ञातव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By means of the body, mind and reason, by the pure senses, Yogis too do perform duties free from attachment for the purification of the Atman (mind).
+</details>

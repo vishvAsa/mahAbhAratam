@@ -38,3 +38,13 @@ together with the chief warriors of ours too;
 with; अस्मदीयैः with (those) of ours; अपि also; योधमुख्यैः (with)
 warrior chiefs.Commentary Karna; though he was the son of Kunti; the mother of the Pandavas; was brought up by a charioteer and hence came to be regarded as his son.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All those sons of Dhritarāshtra along with hosts of kings, Bhishma, Drona, as also that charioteer's son (Karna) together with the principal warriors on our side, are entering in a rush into Your terrible jaws fearful with teeth; some are seen sticking in the interstices of the teeth with their heads smashed.
+</details>
+
+<details><summary>Telang</summary>
+
+And all these sons of Dhritarâshtra, together with all the bands of kings, and Bhîshma and Drona, and this charioteer's son likewise, together with our principal warriors also, are rapidly entering your mouths, fearful and horrific by (reason of your) jaws.
+</details>

@@ -37,3 +37,13 @@ Satyakama the son of Sibi estioned Pippalada; O Bhagavan; if some one among men 
   
 idol (Pratika). It serves persons of dull and middling intellects as a means for realising the Supreme Self.Chant Om three times at the commencement of your meditation you will find concentration of mind easier.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That imperishable Principle which the knowers of the Vedas describe, into which aspirants bereft of all desires enter, desiring which one lives the abstinent life of a student—that goal I shall tell you in brief.
+</details>
+
+<details><summary>Telang</summary>
+
+I will tell you briefly about the seat, which those who know the Vedas declare to be indestructible; which entered by ascetics from whom all desires have departed; and wishing for which, people pursue the mode of life of Brahmakârins.
+</details>

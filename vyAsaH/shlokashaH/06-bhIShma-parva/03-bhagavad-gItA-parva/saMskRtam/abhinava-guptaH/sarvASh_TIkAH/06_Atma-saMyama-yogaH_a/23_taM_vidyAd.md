@@ -23,3 +23,43 @@ title = "23 तं विद्याद्"
 
 6.20-23 Yatra etc. upto anirvinna-cetasa. Where the mind well restrained remains iet : i.e., on its own accord. Where he realises the limitless Bliss : Becuase the dirts created by the sense-objects are absent. Any other gain : the gain obtained through the close contacts with wealth. wives, childeren etc. The idea is : With regard to other objects, the notion of their being sources of pleasure disappears; and it is the nature of the thing in estion. Not shaken much : not shaken to a great extent; \[hence\] there is yet \[a little\] shaking in him, purely due to \[former\] mental impression; and it lasts only for a moment due to his compassion \[towards all creatures\], and not due to the wrong notions like 'Alas ! I am undone ! What is to done by me.' and so on. That, due to which the cessation of contact with misery results-that must be yoked i.e., practised (concentrated upon) by all means, with determination i.e., with faith, born of the belief \[in the Self\]. Of undepressed mind. i.e., because the goal has been reached. Or of depressed mind : i.e., depressed that the birth-and-death-cycle is very firm and is full of misery. The means for abandoning desire is to abandon intention. This (the Lord) says :
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १४६) तं विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम् ।  
+स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥ २४ ॥
+
+तं योगसंज्ञितं समाध्याख्यमर्थं विद्यात् जानीयात् ।  
+कं तम् । यत्र यस्मिन् निरुद्धं निवृत्तबहिष्प्रचारतया नियमितं यत्  
+चित्तं योगसेवया योगस्य समाधेः प्राप्यस्य अन्यस्य सेवया  
+सेवनादाश्रयणादुपलब्धपरमोपेयत्वात् तत्रैव विश्रान्तं सत्  
+योगान्तरविषयं प्रयत्नमुत्सृजति, तस्यैव योगस्य निरुत्तरत्वात् । अत एव  
+तस्यामवस्थायां योगी यत्र आत्मनैवात्मानं पश्यन्  
+स्वसंवेदनेन स्वरूपमनुभवन् आत्मनि स्वभावे एव  
+अधिकरणभूते तुष्यति परां प्रीतिं प्रतिपद्यते, तं योगं विद्यादिति  
+सम्बन्धः । तदानीं हि निवृत्तसकलबाह्योपरागं  
+चित्तमात्मसमापन्नं सत् शुद्धसंवेदनलक्षणतद्धर्मत्वेन  
+अवतिष्ठते । तथा यत्र आत्यन्तिकम् अनन्तं  
+निरुपमस्वरूपानुभवचमत्कारमयं सुखं सहज  
+आनन्दोऽभिव्यज्यते । कीदृशं सुखम् । अतीन्द्रियं श्रोत्रादीनि  
+बाह्येन्द्रियाणि अतीतमतिक्रान्तम्, अत एव बुद्धिग्राह्यं बुद्ध्या  
+तात्कालिक्या बोधलक्षणया, आत्मनः स्वशक्त्यैव ग्राह्यं संवेद्यम्  
+अयं योगी वेत्ति जानाति, तं योगं विद्यात् । तथा यत्र स्थितः यस्मिन्  
+लब्धविश्रान्तिरयं योगी तत्त्वतः परमात्मरूपात् परमार्थात् न  
+च्यवते न वियुज्यते । तथा यं योगमासाद्य ततोऽधिकं  
+तस्मादुत्कृष्टम् अपरम् अन्यं लाभम् इष्टप्राप्तिं योगी न मन्यते न  
+बुद्ध्यते । अत एव प्रागुक्तं यत्र स्थितस्तत्त्वतो न च्यवत इति । अत एव  
+यस्मिन् स्थितः संरूढो निवृत्तेतरव्यापृतिः सन् योगी गुरुणापि  
+प्रबलेनापि केनचिन् मानसेन शारीरेण वा दुःखेन न विचाल्यते न ततो  
+व्युत्थाप्यते, तं योगसंज्ञितमर्थं विद्यात् । कीदृशम् ।  
+दुःखसंयोगवियोगं दुःखं विषयेषु इन्द्रियप्रवृत्तिजनितो
+
+प्. १४७) राजसः क्लेशः, तेन संयोगः संसारिदशायां सम्बन्धः,  
+तस्मात् वियोगो विरहस्तं, हेयवस्तुप्रार्थनाजन्मना दुःखेन  
+सम्बन्धाभाव एव वियोग इत्यर्थः । स एवंलक्षणो योगः परः  
+समाधिर्नरुत्तरानन्दलाभलक्षणमहाबलहेतुः निश्चयेन  
+निःसन्देहत्वेन अनिर्विण्णचेतसा अनुद्विग्नमनसा योक्तव्यः  
+समाधातव्यः । अलब्धभूमिकस्य हि योगिनः प्रथमं सन्देहः,  
+आरुरुक्षतश्च अभ्यासदशायां क्लेशः सम्भाव्यते इति निश्चयेन  
+अनिर्विण्णचेतसा स योक्तव्य इति उक्तम् ॥ २१-२४ ॥
+</details>

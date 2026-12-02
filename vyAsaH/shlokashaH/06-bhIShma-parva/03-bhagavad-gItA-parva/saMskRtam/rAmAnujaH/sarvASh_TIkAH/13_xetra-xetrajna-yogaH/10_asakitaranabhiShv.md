@@ -18,3 +18,8 @@ title = "10 असक्तिरनभिष्वङ्गः"
 
 13.10 'Non-attachment' means freedom from attachment to things other than the self. 'Absecne of clinging' to son, wife, home and the like means absence of excessive affection for these beyond the limits allowed by the Sastras. 'Constant even-mindedness' to all desirable and undesriable events means the state of freedom from joy and grief with regard to occurrences springing from desire.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Exclusive love to Me in Unerring devotion; resort to sequestered spots; tastelessness for men's society'.footnote{Cp. Bh: Gī: XIV-26, VI-10, XVIII-52.}
+</details>

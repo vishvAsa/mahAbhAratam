@@ -16,3 +16,8 @@ title = "28 यथा नदीनाम्"
 
 11.28 - 11.29 These innumerable kings rush to their destruction in Your flaming mouths, even as many torrents of rivers flow towards the ocean and moths rush into a blazing fire.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Like unto the waters of rivers flowing rapidly seaward, so do these heroes of the human world pour into Thy blazing mouths.'
+</details>

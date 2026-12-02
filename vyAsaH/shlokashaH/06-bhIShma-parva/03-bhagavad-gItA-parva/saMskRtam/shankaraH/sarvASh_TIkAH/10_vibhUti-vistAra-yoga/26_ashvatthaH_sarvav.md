@@ -60,3 +60,19 @@ virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
 
 [[५०९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of all trees (I am) the Asvattha, and Nârada of divine Rishis, Chitraratha of Gandharvas, the Sage Kapila of the Saints (Siddhas).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अश्वत्थ इत्यादिद्वयोः स्पष्टोऽर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अश्वत्थ इति । सर्ववृक्षाणां वनस्पतीनां मध्ये वृक्षराजो ऽस्मीत्याह — अश्वत्थ इति । त्रिमूर्तिप्रतीकत्वात् । ये देवा मन्त्रदर्शनत ऋषित्वं प्राप्ताः तेषां देवर्षीणां नारदो ऽस्मीत्याह — नारद इति । भागवतप्रधानत्वात् । गन्धर्वाणां मध्ये तत्प्रवरो ऽस्मीत्याह — चित्ररथ इति । गायकोत्तमत्वात् । जातमात्रेणावगतपरमार्थतत्त्वानां राजा ऽस्मीत्याह— कपिलो मुनिरिति ।  
+उच्चैःश्रवऐरा सेर्मोन्तनराधिपा मद्भूतित्वेन सेव्या इत्याह —
+</details>

@@ -36,3 +36,13 @@ Bound to nothing, It yet sustains everything. Unaffected by the Qualities, It st
 Other than Him there is no seer; no hearer; no thinker. He is the Self;
 the Inner Ruler; the Immortal. (Brihadaranyaka Upanishad III.7.23) He is free from the,alities of Nature and yet He is the enjoyer of the alities.All the senses The five organs of knowledge and the five organs of action; the inner senses; mind and intellect come under the term all the senses. The organs of action and those of knowledge perform their functions in conjunction with the mind and the intellect. They cannot function independently. Therefore; the mind and the intellect are included in the term all the senses.Brahman is transcendental and unmanifest; but It manifests Itself through the limiting adjuncts of the extrnal and the internal senses. As It is destitute of the senses It is unattached and yet It supports all. It is the support or substratum of everything. It is destitute of the alities of Nature and yet It is the enjoyer of those alities. Brahman is really mysterious.This verse is taken from the Svetasvataropanishad 3.17.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is without and within all beings, It is moving and unmoving, being subtle, It is incomprehensible, It is far, yet near.
+</details>
+
+<details><summary>Telang</summary>
+
+Possessed of the qualities of all the senses, (but) devoid of all senses, unattached, it supports all, is devoid of qualities, and the enjoyer of qualities.
+</details>

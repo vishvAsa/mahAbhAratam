@@ -34,3 +34,13 @@ title = "29 बुद्धेर्भेदन् धृतेश्चैव"
 even; गुणतः according to alities; त्रिविधम् threefold; श्रृणु hear;
 प्रोच्यमानम् as I declare; अशेषेण fully; पृथक्त्वेन distinctly; धनञ्जय O Dhananjaya.Commentary Dhananjaya The coneror of wealth Arjuna is so called because he acired much material and spiritual wealth during his tours of conest (Digvijaya) to the four arters of the earth.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Listen now to the threefold variety, according to the Guṇas, of the understanding and tenacity, as I declare them exhaustively and severally, O Dhananjaya.
+</details>
+
+<details><summary>Telang</summary>
+
+Now hear, O Dhanañgaya! the threefold division of intelligence and courage, according to qualities, which I am about to declare exhaustively and distinctly. That intelligence, O son of Prithâ!
+</details>

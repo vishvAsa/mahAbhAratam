@@ -86,3 +86,19 @@ would be in the same gender.
 
 [[५४४]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever was rashly said by me from carelessness or love, addressing Thee as "O Krishna, O Yâdava, O friend," looking on Thee merely as a friend, ignorant of this Thy greatness,—in whatever way I may have insulted Thee for fun while at play, on bed, in an assembly, or at meals, when alone, O Achyuta, or in company—that I implore Thee, Immeasureable, to forgive.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सखेति द्वाभ्याम् । तवाऽपरिमिततेजोबलवीर्यसमग्रैश्वर्यसंपन्नस्य सर्वोत्तमस्य सृष्ट्यादिकर्तुः परमेश्वरस्य इदं परिदृश्यमानं महिमानं विश्वात्मकं स्वरूपमजानताऽज्ञातवता मया ममायं सखा स्निग्ध इति मातुलेय इति च मत्वा हे कृष्ण हे यादव हे सखेति प्रमादाद्वा प्रणयेन स्नेहेन वांपि प्रसभं हठादुच्चावचं वचनं यद्यदुक्तं तत्सर्वं क्षामये क्षम्यतामिति प्रार्थय इत्युत्तरेण संवन्धः । अत्र हे सखेति संधिराष्र्षः । महिमानं तवेदमिति प्रचुरः पाठः । तवेममिति पाठान्तरमप्यस्ति । तवेदं महिमानमितीदंपदस्य महिमानमित्यस्य च कन्येयं कुलभूषणमितिवल्लिङ्गव्यत्ययेन सामानाधिकरण्यम् । इदंशब्दस्य पुंलिङ्गत्वेन विचारः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सखेति । सखा समानवयस्कः त्वमसीति मत्वा प्रसभं हठात् तवेदं विश्वरूपं महिमानमकुण्ठितक्रियाज्ञानेच्छाशक्तिवैभवं चाजानता ऽज्ञानिना मूढेन मया प्रमादात् विक्षिप्तचेतोनिमित्तात् प्रणयेन स्नेहपरवशतो विस्रम्भेणापि वा हे कृष्ण हे यादव हे सखेति यदुक्तं तत्क्षामय इत्युत्तरेणान्वयः ।  
+विहारादौ यन्मयोक्तं तदपि सोढव्यमित्याह—
+</details>

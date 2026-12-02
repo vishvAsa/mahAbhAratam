@@ -19,3 +19,8 @@ title = "17 युक्ताहारविहारस्य"
 कीदृशं इत्यत आह **यावते**ति। आदिपदेनेन्द्रियोत्सेकालस्यादेः सङ्ग्रहः।
 उपायेन साहित्यं नाम तदविरोधित्वम्। तच्चैवम्भूतमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of him whose food and exercise are of due measure, whose labour in matters of duty is regulated, whose sleep and wakefulness are also regulated, of him the Yoga becomes capable of killing out misery.
+</details>

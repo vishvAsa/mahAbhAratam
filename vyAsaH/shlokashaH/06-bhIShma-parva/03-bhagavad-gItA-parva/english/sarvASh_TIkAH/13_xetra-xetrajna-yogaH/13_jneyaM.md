@@ -37,3 +37,13 @@ because Brahman does not belong to any class or genus like a Brahmana;
 cow or horse. It has no ality like whiteness; blackness; etc. It has no relation or connection with anything else; because It is one without a second. It is no object of any sense. It is beyond the reach of the mind and the senses. It is actionless. It is the great transcendental and unmanifested Absolute. It is always the witnessing subject in all objects.The Vedas emphatically declare that Brahman is without attributes; activity; attachment or parts.In chapter IX. 19 it was stated that He is the being and also the nonbeing. It is now stated that He is neither being nor nonbeing. This would seem to the readers to be a contradiction in terms but it is not so. Though the manifest
 (perishable) and the unmanifest (imperishable) universe are both forms of Brahman; He is beyond both these. (Cf.VII.2XV.16;17and18)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With hands and feet everywhere, with eyes, heads and faces everywhere, with ears everywhere, It rests pervading everything in this world.
+</details>
+
+<details><summary>Telang</summary>
+
+I will declare that which is the object of knowledge, knowing which, one reaches immortality; the highest Brahman, having no beginning nor end, which cannot be said to be existent or non-existent.
+</details>

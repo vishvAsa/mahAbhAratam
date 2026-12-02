@@ -36,3 +36,13 @@ O God; have mercy, O God of gods, O Abode of the universe.
 देव O God; रूपम् form; प्रसीद have mercy; देवेश O Lord of the gods;
 जगन्निवास O Aboe of the universe.Commentary For an ordinary man the Cosmic Form (Vision) is overwhelming and terrifying but for a Yogi it is encouraging; strengthening and soulelevating.Arjuna says The Cosmic Form was never before seen by me. Show me only that form which Thou wearest as my friend.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Lord, seeing what has never been seen before I am overjoyed, but my mind is extremely agitated through fear; show me that very (old) form; O God of gods, O abode of the universe, be gracious.
+</details>
+
+<details><summary>Telang</summary>
+
+I am delighted at seeing what I had never seen before, and my heart is also alarmed by fear. Show me that same form, O god! Be gracious, O lord of gods! O you pervading the universe!
+</details>

@@ -15,3 +15,8 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 **दुष्पूरो ही**ति। विशेषणमेव किं न स्यात्। कामस्य
 दुष्पूरत्वाव्यभिचारादिति भावेनाऽऽह -- **पाताल इवे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Giving themselves over (addicted to) the insatiable desire, possessed with vanity, conceit and pride, having imbibed wrong ideas through delusion, they proceed with impious undertakings (to seek paltry pleasures.)
+</details>

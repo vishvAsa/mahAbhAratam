@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.6॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Yudhamanyu the victorious, Uttamaujas, the undaunted, Subhadra's son (Abhimanyu) and the sons of Draupadi, every one of them being a Maharatha.
+</details>

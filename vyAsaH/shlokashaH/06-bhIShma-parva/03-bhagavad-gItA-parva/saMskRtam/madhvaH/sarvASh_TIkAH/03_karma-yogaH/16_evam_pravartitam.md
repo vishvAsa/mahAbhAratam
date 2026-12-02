@@ -16,3 +16,8 @@ title = "16 एवम् प्रवर्तितम्"
 आयुषोऽघत्वाभावात् कथमघायुः इत्यत आह **पापे**ति।
 तादर्थ्यात्ताच्छब्द्यमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who does not contribute to the working of the wheel that has been thus set in motion,—he is sinful of life, he rejoices in the senses, O Partha, he lives in vain.
+</details>

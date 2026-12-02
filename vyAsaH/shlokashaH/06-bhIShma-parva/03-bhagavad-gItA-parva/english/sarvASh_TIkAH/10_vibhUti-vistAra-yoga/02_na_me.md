@@ -34,3 +34,13 @@ for in every way I am the source of all the gods and the great sages.
 
 10.2 Commentary Prabhavam Origin. It may also mean great lordly power.Maharshis great sages like Bhrigu.As I am the source of all these gods; sages and living beings; it is very difficult for them to know Me.Sarvasah In every way -- not only am I the source of all the gods and the sages but also their efficient cause; their inner ruler and the dispenser or ordainer and the guide of their intellect; etc.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Neither the gods nor the great sages know My birth; for I am the cause of the gods and the great sages in all respects.
+</details>
+
+<details><summary>Telang</summary>
+
+Not the multitudes of gods, nor the great sages know my source; for I am in every way the origin of the gods and great sages.
+</details>

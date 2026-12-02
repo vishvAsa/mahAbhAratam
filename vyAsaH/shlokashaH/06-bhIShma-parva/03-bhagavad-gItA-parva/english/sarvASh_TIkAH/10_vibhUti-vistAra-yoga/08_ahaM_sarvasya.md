@@ -38,3 +38,13 @@ They are steadfast in Yoga. They are endowed with unshakable Yoga. They are enth
 destruction (Nasa); action (Kriya); fruit (Phala) and enjoyment (Bhoga).
 Understanding thus; the wise adore the Supreme Being and engage themselves in profound meditation on the Absolute. (Cf.IX.10)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the source of all, everything is produced out of Me, knowing thus the wise worship Me with devotion.
+</details>
+
+<details><summary>Telang</summary>
+
+The wise, full of love, worship me, believing that I am the origin of all, and that all moves on through me.
+</details>

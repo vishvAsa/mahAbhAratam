@@ -25,3 +25,8 @@ title = "13 ओमित्येकाक्षरम् ब्रह्म"
 **यत्रे**ति। आदौ हृदि निरुध्येत्यध्याहारो दोषः।
 मरणवेलायामखण्डस्मृतिर्वक्तव्या तत्कथं धारणोच्यते इत्यत आह -- **योगे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who uttering the name of Brahman, the Monosyllable Aum, thinking upon Brahman, departs from the body,—he attains to the highest goal.
+</details>

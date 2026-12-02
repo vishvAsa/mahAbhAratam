@@ -18,3 +18,8 @@ title = "07 मत्तः परतरम्"
 प्रतीतेरित्यतो योजयति **मत्त** इति। अन्यथा तरपोऽन्यशब्दस्य च
 वैयर्थ्यादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Than Me there is nothing else higher, O Dhananjayà; and on Me all this stands even as series of beads do on a string (thread).
+</details>

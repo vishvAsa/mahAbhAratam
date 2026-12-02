@@ -19,3 +19,8 @@ title = "15 मामुपेत्य पुनर्जन्म"
 तत्र स्वयम्प्राप्तानां जन्माभावे हेतुरयमुच्यते। न तु भगवत्प्राप्तेरन्या
 परमसंसिद्धिप्राप्तिरित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Mahatmas that have achieved the highest accomplishment, having (once) reached Me do not again obtain birth, the abode of misery, the impermanent state.
+</details>

@@ -35,3 +35,13 @@ title = "27 उच्चैःश्रवसमश्वानां"
 माम् Me; अमृतोद्भवम् born of nectar;,ऐरावतम् Airavata; गजेन्द्राणाम्
 among lordly elephants; नराणाम् among men; च and; नराधिपम् the king.Commentary Nectar was obtained by the gods by churning the ocean of milk. Ucchaisravas is the name of the royal horse which was born in that ocean of milk when it was churned for the nectar.Airavatam The offspring of Iravati; the elephant of Indra born at the time when the ocean of milk was churned.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of horses know Me to be Uchchaiḥshravas born of (the churning for) nectar, of lordly elephants Airāvata, and amongst men the king.
+</details>
+
+<details><summary>Telang</summary>
+
+Among horses know me to be Ukkaissravas, brought forth by (the labours for) the nectar; and Airâvata among the great elephants, and the ruler. of men among men.
+</details>

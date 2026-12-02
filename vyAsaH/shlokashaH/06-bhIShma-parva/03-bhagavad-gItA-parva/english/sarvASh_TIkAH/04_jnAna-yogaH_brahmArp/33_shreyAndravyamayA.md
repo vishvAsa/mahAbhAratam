@@ -34,3 +34,13 @@ O Arjuna, the climax of action is always Realisation.
 all; कर्म action; अखिलम् in its entirely; पार्थ O Partha; ज्ञाने in knowledge; परिसमाप्यते is culminated.Commentary Sacrifices with material objects cause material effects and bring the sacrificer to this world for the enjoyment of the fruits; while wisdomsacrifice leads to Moksha.
 Therefore wisdomsacrifice is superior to the sacrifice performed with material objects. Just as rivers join the ocean; so do all actions join knowledge; i.e.; they culminate in knowledge. All actions purify the heart and lead to the dawn of knowledge of the Self.All actions that are performed as offerings unto the Lord with their fruits are contained in the knowledge of Brahman. (Cf.IX.15X.25XVIII.70)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The sacrifice through knowledge is superior to sacrifices performed with materials, O scorcher of foes; all actions in their entirety, O Pārtha, are comprised in knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+The sacrifice of knowledge, O terror of (your) foes! is superior to the sacrifice of wealth, for action, O son of Prithâ! is wholly and entirely comprehended in knowledge.
+</details>

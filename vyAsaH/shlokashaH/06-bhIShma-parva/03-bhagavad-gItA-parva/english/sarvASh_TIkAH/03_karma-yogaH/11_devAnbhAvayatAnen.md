@@ -35,3 +35,13 @@ thus nourishing one another, ye shall attain to the highest good.
 देवाः gods; भावयन्तु may nourish; वः you; परस्परम् one another; भावयन्तः
 nourishing; श्रेयः good; परम् the highest; अवाप्स्यथ shall attain.Commentary Deva literally means the shining one. By this sacrifice you nourish the gods such as Indra. The gods shall nourish you with rain; etc. the highest good is the attainment of the knowledge of the Self which frees one from the round of births and deaths. The highest good may mean the attainment of heaven also. The fruit depends upon the motive of the aspirant.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+“By this entertain the gods and let the gods entertain you; entertaining each other you will both attain supreme good.
+</details>
+
+<details><summary>Telang</summary>
+
+Please the gods with this, and may those gods please you. Pleasing each other, you will attain the highest good.
+</details>

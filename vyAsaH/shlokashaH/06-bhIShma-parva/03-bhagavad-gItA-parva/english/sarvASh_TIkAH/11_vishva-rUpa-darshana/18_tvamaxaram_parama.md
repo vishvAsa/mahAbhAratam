@@ -39,3 +39,13 @@ ancient; त्वम् Thou; पुरुषः Purusha; मतः thought; �
 (reflection) and Nididhyasana (meditation).Avyayah means inexhaustible;
 unchanging; undying.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You are the imperishable, the Supreme, the thing to be known, You are the supreme resting place of this universe, You are undecaying and the preserver of the eternal religion; I regard You as the primeval Being.
+</details>
+
+<details><summary>Telang</summary>
+
+You are indestructible, the supreme one to be known. You are the highest support of this universe. You are the inexhaustible protector of everlasting piety. I believe you to be the eternal being.
+</details>

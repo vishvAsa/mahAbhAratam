@@ -11,3 +11,8 @@ title = "39 एतन्मे संशयम्"
 
 ॥6.37 6.39॥ अचतुर्थाश्रमीति प्रतीतिनिरासायाह **अयतिरि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This my doubt, O Krishna, Thou wilt be pleased to completely dispel; for there is none else than Thyself that can dispel this doubt.
+</details>

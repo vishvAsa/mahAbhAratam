@@ -32,3 +32,8 @@ title = "04 निश्चयं श्रृणु"
 --,अज्ञान्कर्मण्यधिकारिणोऽधिकृत्य एतत्प्रकरणं प्रवृत्तं; न
 परमहंसपरिव्राजकानिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The conclusion, listen from Me, as to that Tyàga, O Best of the Bharatas, indeed the Tyàga, O Tiger among men, is declared to be threefold.
+</details>

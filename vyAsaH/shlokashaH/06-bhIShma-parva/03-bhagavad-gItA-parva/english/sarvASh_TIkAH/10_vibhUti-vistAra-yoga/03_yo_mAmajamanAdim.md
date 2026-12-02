@@ -36,3 +36,13 @@ Through the removal of ignorance the delusion which is of the form of mutual sup
 He is freed from all sins done consciously or unconsciously in the three periods of time.The ignorant man removes his sins through the performance of expiatory acts (Prayaschitta) and enjoyment of the results. But he is not completely freed from all sins because he continues to do sinful actions through the force of evil Samskaras or impressions because he has not eradicated ignorance; the root cause of all sins; and its effect; egoism and superimposition or the feeling of I in the physical body. As he dies; swayed by the forces of evil Samskaras; he engages himself in doing sinful actions in the next birth.
 But the sage of Selfrealisation is completely liberated from,all sins because ignorance; the root cause of all sins; and its effect; viz.; the mistaken notion that the body is the Self on account of mutual superimposition between the Self and the notSelf; is eradicated in toto along with the Samskaras and all the sins. The Samskaras are burnt completely like roasted seeds. Just as burnt seeds cannot germinate; so also the burnt Samskaras cannot generate further actions or future births.For the following reason also; I am the great Lord of the worlds.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who knows Me, the birthless and beginningless Lord of creatures, is undeluded among men and is freed from all sins.
+</details>
+
+<details><summary>Telang</summary>
+
+Of (all) mortals, he who knows me to be unborn, without beginning, the great lord of the world, being free from delusion, is released from all sins.
+</details>

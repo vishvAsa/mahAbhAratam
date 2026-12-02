@@ -34,3 +34,13 @@ world; इमम् this; रविः sun; क्षेत्रम् the fiel
 भारत O descendant of Bharata (Arjuna).Commentary The Supreme Self is one. It illumines the whole matter from the Unmanifested down to the blade of grass or a lump of clay; from the great elements down to firmness or fortitude. (Cf. verses 5 and 6.) Just as the sun is one;
 just as the sun illumines the whole world; just as the sun is not tainted; so also the Self is One in all bodies; It illumines all the bodies and It is not contaminated.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who thus perceive with the eye of knowledge the difference between the Kshetra and the Kshetrajna, as also (the means of) freedom from the cause of beings (Nature)—attain the Supreme.
+</details>
+
+<details><summary>Telang</summary>
+
+As the sun singly lights up all this world, so the Kshetragña, O descendant of Bharata! lights up the whole Kshetra.
+</details>

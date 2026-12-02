@@ -27,3 +27,8 @@ title = "31 आख्याहि मे"
 तद्धर्मांश्चाक्षरत्वादीन् ज्ञात्वा तदन्यधर्मज्ञानार्थमेव प्रश्न
 इत्येवमुक्तमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Pray, tell me: Who art Thou of terrible form? Bow to Thee, have mercy, the foremost Deity; Thee the first of all I wish to understand well, for I do not understand Thy course.
+</details>

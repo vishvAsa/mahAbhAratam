@@ -16,3 +16,8 @@ title = "39 यच्चापि सर्वभूतानाम्"
 भागा अवतारा यस्यासावनन्तभागः। अनन्तान्पदार्थान् गतः अनन्तगः। अनन्तः
 कालाद्यपरिच्छिन्नः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And whatever is the seed (cause) of all beings that too I am, O Arjuna; naught there is that could be without Me—the moving or unmoving thing.
+</details>

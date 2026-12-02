@@ -35,3 +35,8 @@ immortal; wise; the Self of all. These fools take Me for an ordinary mortal and 
 lifeforce and the senses and yet there are some miserable fools; who say that I do not exist. There is thus not a place anywhere where I am not;
 and yet these people are not able to see Me. Look at the misfortune of these people. Pitiable is their lot (Cf.IV.6VII.24)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The ignorant deride Me who have taken a human form, not knowing My higher nature as the great Lord of beings.
+</details>

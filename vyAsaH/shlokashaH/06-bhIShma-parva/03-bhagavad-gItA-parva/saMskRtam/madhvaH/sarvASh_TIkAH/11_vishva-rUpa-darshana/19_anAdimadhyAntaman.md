@@ -21,3 +21,8 @@ title = "19 अनादिमध्यान्तमनन्तवीर्�
 गीतायां तु नेत्राश्रयत्वादि; तथाऽन्यत्रदंष्ट्राऽर्यमेन्दू इति; तत्कुतो न
 विरोधः इत्यत आह -- **बह्विति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thee destitute of beginning, middle or end, of infinite force, of infinite hands, with the sun and moon for Thine eyes, whose mouth is the blazing fire, who burnest this universe with Thine own splendour—Thee I behold.
+</details>

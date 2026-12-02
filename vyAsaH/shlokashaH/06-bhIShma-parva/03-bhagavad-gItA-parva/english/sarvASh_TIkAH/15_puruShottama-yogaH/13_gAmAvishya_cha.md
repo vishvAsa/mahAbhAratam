@@ -40,3 +40,13 @@ It permeates the earth to support the world. This energy is destitute of passion
 and make them savoury. I feed the vegetable kingdom with My vital juice
 (Ojas) which pervades the soil and generates sweet juice or sap in herbs; plants and trees. The watery or savoury moon nourishes all herbs and plants by infusing sap or savours into them.Moreover --
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Entering the earth with My energy, I support the beings; and I nourish all the herbs, becoming the watery moon.
+</details>
+
+<details><summary>Telang</summary>
+
+Entering the earth, I by my power support all things; and becoming the juicy moon, I nourish all herbs.
+</details>

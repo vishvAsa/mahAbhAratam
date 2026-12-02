@@ -36,3 +36,8 @@ title = "14 न माम्"
 कालक्षणेभ्योऽप्यतिशयेनानन्तस्तथाऽनन्ताः कुत इति होवाच इति
 श्रुत्यन्तरमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Actions do not cling to Me. I have no longing for the fruits of actions; he who thoroughly thus understands Me is not bound by actions.
+</details>

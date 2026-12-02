@@ -37,3 +37,13 @@ and; परम् higher; वेत्ति knows; मद्भावम् My 
 (liberation); i.e.; becomes identical with Me. He becomes a Gunatita;
 i.e.; one who has transcended the three Gunas.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When the seer beholds no (active) agent other then Gunas, and knows that which is beyond the Gunas, he attains My being.
+</details>
+
+<details><summary>Telang</summary>
+
+When a right-seeing person sees none but the qualities (to be) the doers (of all action), and knows what is above the qualities, he enters into my essence.
+</details>

@@ -33,3 +33,13 @@ out of greed for the joy of kingdom, we are striving to slay our own kinsfolk !
 1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः
 prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Alas, what a heinous sin we are resolved to commit, in that we are ready to kill our kinsmen, out of greed for the joys of sovereignty.
+</details>
+
+<details><summary>Telang</summary>
+
+Alas! we are engaged in committing a heinous sin, seeing that we are making efforts for killing our own kinsmen out of greed of the pleasures of sovereignty.
+</details>

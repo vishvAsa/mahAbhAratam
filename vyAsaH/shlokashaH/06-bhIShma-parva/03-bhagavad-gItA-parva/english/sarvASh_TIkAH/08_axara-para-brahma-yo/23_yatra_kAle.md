@@ -30,3 +30,13 @@ title = "23 यत्र काले"
 आवृत्तिम् return; च and; एव even; योगिनः Yogis; प्रयाताः departing;
 यान्ति go to; तम् that; कालम् time; वक्ष्यामि (I) will tell; भरतर्षभ O chief of Bharatas.Commentary I shall declare to you; O Prince of the Bharatas; the time at which if the Yogis leave their body they will not be born again and also when if they die they will be born again.To return means to be born again.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The time at which departing (from hence) the Yogis attain non-return or return—that time, O best of Bharatas, I shall tell you.
+</details>
+
+<details><summary>Telang</summary>
+
+I will state the times, O descendant of Bharata! at which devotees departing (from this world) go, never to return, or to return.
+</details>

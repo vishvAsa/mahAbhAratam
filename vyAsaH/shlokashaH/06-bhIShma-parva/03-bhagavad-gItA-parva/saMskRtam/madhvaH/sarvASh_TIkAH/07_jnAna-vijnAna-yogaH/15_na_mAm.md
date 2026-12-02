@@ -37,3 +37,8 @@ title = "15 न माम्"
 गौणविग्रहत्वज्ञानस्य कारणमुक्तम्। अत्र तु स्वदोषादेव न मां प्रपद्यन्ते।
 न तु मत्प्रपत्तेर्मायातरणोपायत्वाभावादित्यतो महान्भेदः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The worst of men, unrighteous and undiscerning, deluded by Maya and having attained to the nature of Asuras do not resort to Me.
+</details>

@@ -11,3 +11,8 @@ title = "34 यया तु"
 
 ॥18.34॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That Dhriti by which he holds up the thoughts of Dharma, Kama and Artha, and with great attachment wishes for the fruits, that Dhriti, O Partha, is of the Râjasa character.
+</details>

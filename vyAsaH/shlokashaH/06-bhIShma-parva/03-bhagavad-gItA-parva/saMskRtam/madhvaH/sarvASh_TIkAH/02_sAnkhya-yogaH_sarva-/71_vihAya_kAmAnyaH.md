@@ -21,3 +21,8 @@ title = "71 विहाय कामान्यः"
 इत्यनेनैवान्वयसमाप्तिं वदता ज्ञानिन एव मुक्तिरित्येषोऽर्थो नात्र
 प्रतिपाद्यत इति दर्शितम् स्त्रीव्यावृत्त्यभावश्च।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who, loosed from prohibited wishes, from the fancy of being the (absolute) master and the (absolute) agent, experiences all the objects (of desire) without any attachment,—he is the man, he attains to perfect bliss.
+</details>

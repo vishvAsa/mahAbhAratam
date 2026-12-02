@@ -108,3 +108,8 @@ title = "14 मात्रास्पर्शास्तु"
 परामर्शो युक्तः तत्कथं शीतोष्णादीनित्युक्तम् मैवम्। शीतोष्णहेतूनां
 मात्रास्पर्शानामेव तच्छब्देनोपलक्षणात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The contacts, indeed, of the objects, O Kunti's son, (do they alone) become the cause of hot and cold (sensations), pleasure and pain? They come and go, they are impermanent; O Bharata, render them ineffectual.
+</details>

@@ -36,3 +36,13 @@ was; न not; त्वम् thou; न not; इमे these; जनाधिप
 The Soul exists in the three periods of time (past; present and future).
 Man continues to exist even after the death of the physical body. There is life beyond.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is not indeed that I did not exist at any time, nor you, nor these kings; nor that we all shall not exist hereafter.
+</details>
+
+<details><summary>Telang</summary>
+
+Never did I not exist, nor you, nor these rulers of men; nor will any one of us ever hereafter cease to be.
+</details>

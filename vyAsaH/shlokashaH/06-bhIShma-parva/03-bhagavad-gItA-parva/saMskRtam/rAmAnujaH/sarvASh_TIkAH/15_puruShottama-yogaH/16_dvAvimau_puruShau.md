@@ -21,3 +21,8 @@ title = "16 द्वाविमौ पुरुषौ"
 It has no specific connection with particular transformations of non-conscient matter like the bodies of Brahma etc. Here also the designation of the term in singular (as expressing a generic class) denoting the totality of liberated selves, is used on account of the single condition of dissociation from non-conscient matter. It does not mean that before this, in time without beginning, there existed but a single liberated self. So it is stated: 'Purified by the austerity of knowledge, many have attained My state' (4.10); and 'They are not born at the time of creation, nor do they suffer at the time of dissolution'
 (14.2).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Twofold are the souls in the world, the Kshara and the Akshara; the Kshara is the sum of all (bound) beings, Akshara is the Constant.'
+</details>

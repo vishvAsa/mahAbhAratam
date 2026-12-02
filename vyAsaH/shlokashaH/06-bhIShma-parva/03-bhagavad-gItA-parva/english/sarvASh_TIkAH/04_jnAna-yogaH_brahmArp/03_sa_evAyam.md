@@ -34,3 +34,17 @@ title = "03 स एवायम्"
 Yoga; प्रोक्तः has been taught; पुरातनः ancient; भक्तः devotee; असि thou art; मे My; सखा friend; च and; इति thus; रहस्यम् secret; हि for; एतत्
 this; उत्तमम् best.Commentary This Yoga contains profound and subtle teachings. Hence it is the supreme secret which is revealed by the Lord.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That very ancient Yoga has been taught by Me to you this day, since you are My devotee and friend; for this is a supreme secret.
+</details>
+
+<details><summary>Telang</summary>
+
+That same primeval devotion I have declared to you to-day, seeing. that you are my devotee and friend, for it is the highest mystery. [^telang_4_p1_n1] [^telang_4_p1_n2]
+
+[^telang_4_p1_n1]: Because its fruit is imperishable, viz. final emancipation.
+
+[^telang_4_p1_n2]: In the Khândogya-upanishad, Manu is the channel of communication for some doctrine taught by Pragâpati, which Manu teaches the 'people,' interpreted by Sankara to mean Ikshvâku, &c. (p. 178; see too p. 625).
+</details>

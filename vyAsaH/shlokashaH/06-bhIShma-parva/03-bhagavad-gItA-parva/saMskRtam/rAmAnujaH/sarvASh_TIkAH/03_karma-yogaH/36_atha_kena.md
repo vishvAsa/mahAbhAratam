@@ -16,3 +16,8 @@ title = "36 अथ केन"
 
 3.36 Arjuna said Impelled by what does a man practising Jnana Yoga commit sin in the form of experiencing the objects of the senses, as if constrained by force, even against his own will not to experience the objects of the senses.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What is it then, Vārshṇeyafootnote{A patronymic of Kṛishṇa (vide Genealog: Tree at end of Lec: I.).}! prompted by which one wallows in sin? as if forced into it against his will?'.
+</details>

@@ -45,3 +45,8 @@ title = "42 इन्द्रियाणि"
 इत्यस्य जीवात्मानं परमात्मनैकीकृत्येतिव्याख्यानं
 शब्दबाह्यमित्याशयवानात्मशब्दद्वयं व्याख्याति **आत्मानमि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+It is said that the senses are greater than the body; greater than the senses is the mind; greater even than the mind is Buddhi; that which is far greater than Buddhi is He.
+</details>

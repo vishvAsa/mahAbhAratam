@@ -18,3 +18,8 @@ title = "56 सर्वकर्माण्यपि सदा"
 'Pada' means that which is attained. The meaning is that he attains Me.
 \[The idea is that the performance of even those ritualistic actions enjoined for those having the fulfilment of certain desires in view, even these actions, if done without any such desire but only as the worship of the Supreme Person - the have the same effect as the performance of the enjoined daily and occasional rituals to which no effect except the purification of the self is offered by the Sastras.\] Since it is so, therefore:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Doing all works, at all times, with trust reposed in Me, one, through My Grace, wins the eternal infinite State.'
+</details>

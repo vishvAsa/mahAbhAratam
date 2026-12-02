@@ -38,3 +38,13 @@ whatever; यत् whatever; तपस्यसि thou practisest as austerity
 Gradually he ascends the spiritual path step by step. His greedy nature is slowly dissolved now. He always gives. He is not eager to take. His whole life with all its actions; thoughts and feelings; is dedicated to the service of the Lord eventually. He lives for the Lord only. He works for the Lord only. There is not a bit of egoism now. His whole nature is transformed into divinity. When actions are dedicated to the Lord; there is no rirth for you. This is the simplest method of Yoga. Do not waste your time any longer. Take it up from today.All actions; all results and all rewards will go to the Lord. There is no separte living for the individual. Just as the river joins the sea abandoning its own name and form so also the individual soul joins the Supreme Soul giving up his own name and form; his own egoistic desires and egoism. The individual will has become one with the cosmic will.Whatever thou doest of thy own sweet will; whatever thou offerest in sacrifice as enjoined in the scriptures; whatever thou givest -- such things as gold; rice; ghee;
 clothes; etc.; to the Brahmins and others -- whatever austerity such as the ChandrayanaVrata (to destroy sin); control of the senses; etc.; thou doest; do thou all these as an offering unto Me. (Cf.V.32XII.6and8)Now listen to what you will gain by doing thus.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever you do, or eat, or sacrifice, or give, whatever austerity you perform, that, O son of Kuntī, offer unto Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever you do, O son of Kuntî! whatever you eat, whatever sacrifice you make, whatever you give, whatever penance you perform, do that as offered to me.
+</details>

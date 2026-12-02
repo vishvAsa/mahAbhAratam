@@ -11,3 +11,8 @@ title = "41 प्राप्य पुण्यकृताम्"
 
 ॥6.41॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who has fallen from Yoga attains to the worlds of righteousness and having for long years dwelt therein is again born in the house of such as are pious and wealthy.
+</details>

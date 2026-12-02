@@ -35,3 +35,13 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 तथा so; असक्तः unattached; चिकीर्षुः wishing; लोकसंग्रहम् the welfare of the world.Commentary The ignorant man works in expectation of fruits. He says; I will do such and such work and will get such and such fruit. But the wise man who knows the Self; serves not for his own end. He should so act that the world; following his example; would attain peace;
 harmony; purity of heart; divine light and knowledge. A wise man is one who knows the Self. (Cf.II.64III.19XVIII.49).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As the ignorant perform action being attached to it, even so, O descendant of Bharata (Arjuna), should the wise perform action unattached, desiring the welfare of the world.
+</details>
+
+<details><summary>Telang</summary>
+
+As the ignorant act, O descendant of Bharata! with attachment to action, so should a wise man act without attachment, wishing to keep the people (to their duties).
+</details>

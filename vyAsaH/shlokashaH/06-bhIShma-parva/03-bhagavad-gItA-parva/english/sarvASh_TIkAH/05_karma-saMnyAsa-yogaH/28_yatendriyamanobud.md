@@ -35,3 +35,10 @@ controlled; मुनिः the sage; मोक्षपरायणः having l
 for ever; मुक्तः free; एव verily; सः he.Commentary If one is free from desire; fear and anger he enjoys perfect peace of mind. When the senses;
 the mind and the intellect are subjugated; the sage does constant contemplation and,attains for ever to the absolute freedom or Moksha.The mind becomes restless when the modifications of deisre; fear and anger arise in it. When one becomes desireless; the mind moves towards the Self spontaneously liberation or Moksha becomes his highest goal.Muni is one who does Manana or reflection and contemplation.
 </details>
+
+<details><summary>Telang</summary>
+
+The sage who excludes (from his mind)
+
+external objects, (concentrates) the visual power between the brows, and making the upward and downward life-breaths even, confines their movements within the nose, who restrains senses, mind, and understanding, whose highest goal is final emancipation, from whom desire, fear, and wrath have departed, is, indeed, for ever released (from birth and death).
+</details>

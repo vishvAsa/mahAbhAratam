@@ -16,3 +16,8 @@ title = "29 अपाने जुह्वति"
 इति। परायणाः इत्यतः परंप्राणापानगती रुद्धा इति द्रष्टव्यम्। अभिप्रायमाह
 **कुम्भकस्था एवे**ति। एवशब्देनापव्याख्यानं व्यावर्तयति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Some others again who are devoted to controlling the breath, having checked the courses of Prana and Apana, make Prana enter into Apana and Apana into Prana.
+</details>

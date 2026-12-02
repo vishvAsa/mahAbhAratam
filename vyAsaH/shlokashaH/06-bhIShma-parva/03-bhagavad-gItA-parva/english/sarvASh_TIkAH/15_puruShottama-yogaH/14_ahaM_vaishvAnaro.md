@@ -38,3 +38,13 @@ title = "14 अहं वैश्वानरो"
 Water is Apyannam (watery food) for birds like the Chataka. (3) Fire is Tejasannam (hot food) for certain creatures. (4) Air is Vayvannam (air as food) for serpents.अयमग्निर्वैश्वानरो योऽयमन्तः पुरुषः येनेदमन्नं
 पच्यते।। This fire which is within man and by which the food is digested is Vaisvanara. (Brihadaranyaka Upanishad 5.9.1)He who thinks or meditates and feels that the Vaisvanara fire is the eater; that the food eaten by the fire is the Soma (moon) and that the two together form AgniSoma is not contaminated by the impurities in the food. He who meditates before he takes his food that the whole world which is in the form of eater and eaten is made up of Agni and Soma; is not tainted by the evil arising from eating bad food.Repeat this verse daily before you take your food. You will be free from all taints of impurity in food.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Residing in the bodies of beings as the digestive fire (Vaishvānara), and united with Prāna and Apāna (breaths), I digest the four kinds of food.
+</details>
+
+<details><summary>Telang</summary>
+
+I becoming the fire, and dwelling in the bodies of (all) creatures, and united with the upward and downward life-breaths, cause digestion of the fourfold food.
+</details>

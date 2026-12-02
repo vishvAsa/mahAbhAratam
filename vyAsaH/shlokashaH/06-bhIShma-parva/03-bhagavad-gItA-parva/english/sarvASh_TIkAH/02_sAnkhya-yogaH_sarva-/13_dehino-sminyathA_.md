@@ -37,3 +37,13 @@ youth and old age, so also does it pass into another body; the firm man does not
 देहान्तरप्राप्तिः the attaining of another body; धीरः the firm; तत्र
 thereat; न not; मुह्यति grieves.Commentary -- Just as there is no interruption in the passing of childhood into youth and youth into old age in this body; so also there is no interruption by death in the continuity of the ego. The Self is not dead at the termination of the stage; viz.; childhood. It is certainly not born again at the beginning of the second stage; viz.; youth. Just as the Self passes unchanged from childhood to youth and from yourth to old age; so also the Self passes unchanged from one body into,another. Therefore; the wise man is not at all distressed about it.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even as the embodied self attains in this body childhood, youth, and old age, so does it attain another body; the wise man does not get deluded at this.
+</details>
+
+<details><summary>Telang</summary>
+
+As, in this body, infancy and youth and old age (come) to the embodied (self), so does the acquisition of another body; a sensible man is not deceived about that The contacts of the senses, O son of Kuntî! which produce cold and heat, pleasure and pain, are not permanent, they are ever coming and going.
+</details>

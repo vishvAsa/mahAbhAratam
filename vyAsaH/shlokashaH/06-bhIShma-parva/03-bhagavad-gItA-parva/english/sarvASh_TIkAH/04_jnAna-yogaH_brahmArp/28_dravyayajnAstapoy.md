@@ -35,3 +35,13 @@ through austerity, through yoga, and through study and knowledge; others are asc
 (the canons of conduct); Asana (posture); Pranayama (restraint of breath); Pratyahara (withdrawal of the senses); Dharana (concentration);
 Dhyana (meditation) and Samadhi (superconscious state); and offer this Yoga as a sacrifice some study the scriptures and offer it as sacrifice.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There are others who sacrifice through gifts, others (again) who sacrifice through penance, and still others who sacrifice through Yoga; while there are others, aspirants of austere vows, who sacrifice through knowledge from scriptural studies.
+</details>
+
+<details><summary>Telang</summary>
+
+Others perform the sacrifice of wealth, the sacrifice of penance, the sacrifice of concentration of mind, the sacrifice of Vedic study, and of knowledge, and others are ascetics of rigid vows.
+</details>

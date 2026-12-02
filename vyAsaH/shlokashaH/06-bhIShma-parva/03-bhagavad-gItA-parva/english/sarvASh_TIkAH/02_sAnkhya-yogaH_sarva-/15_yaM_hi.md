@@ -37,3 +37,13 @@ man; पुरुषर्षभ chief among men; समदुःखसुखम
 etc.)Titiksha or the power of endurance develops the willpower. Calm endurance in pleasure and pain; and heat and cold is one of the alifications of an aspirant on the path of Jnana Yoga. It is one of the Shatsampat or sixfold virtues. It is a condition of right knowledge.
 Titiksha by itself cannot give you Moksha or liberation; but still; when coupled with discrimination and dispassion; it becomes a means to the attainment of Immortality or knowledge of the Self. (Cf.XVII.53)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O best of men, that wise person whom these do not afflict, who is equanimous in pleasure and pain, is fit for immortality.
+</details>
+
+<details><summary>Telang</summary>
+
+For, O chief of men! that sensible man whom they (pain and pleasure being alike to him) afflict not, he merits immortality.
+</details>

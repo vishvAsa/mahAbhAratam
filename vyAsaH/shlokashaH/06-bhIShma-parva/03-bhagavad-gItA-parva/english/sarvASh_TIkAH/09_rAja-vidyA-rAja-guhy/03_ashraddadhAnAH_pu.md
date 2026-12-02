@@ -36,3 +36,13 @@ wrought with death.
 accordig to righteousness; very easy to perform; and imperishable. It was the strong faith of Lord Buddha that induced him to have that iron determination which he expressed in these words; I will not budge an inch from my seat till I get illumination. Faith goes hand in hand with fiery determination.The Lord has eulogies the knowledge of the Self in the first two verses by the positive method (Vidhi Mukhastuti). He has extolled it in the third verse by the negative method (Nishedha Mukhastuti). The benefits of obtaining knowledge of the Self are described in the first and the second verses. This is Vidhi Mukhastuti.
 The disastrous effects that result from not obtaining the knowledge of the Self are described in the third verse. This is Nishedha Mukhastuti.The greedy; lustful and sinful persons who are the followers of the philosophy of the flesh; who lead the life of the demons; who worship the body taking it to be the Self; and who have no faith in the knowledge of the Self; do not reach Me. They do not even possess an iota of devotion which is also one of the paths that lead men to Me. They remain in the path of the world of death which leads to hell and the lower births of animals; worms; etc.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Persons wanting in faith in this teaching, O scorcher of foes, return to the path of this mortal world without attaining Me.
+</details>
+
+<details><summary>Telang</summary>
+
+O terror of your foes! those men who have no faith in this holy doctrine, return to the path of this mortal world, without attaining to me.
+</details>

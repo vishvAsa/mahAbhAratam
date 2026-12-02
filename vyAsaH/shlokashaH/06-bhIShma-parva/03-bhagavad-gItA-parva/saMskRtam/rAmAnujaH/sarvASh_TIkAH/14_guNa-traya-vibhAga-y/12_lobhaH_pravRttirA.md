@@ -19,3 +19,8 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 'Undertaking of works' is engagement in works which yield fruits.
 'Unrest' is absence of rest of sense-activities. 'Longing' is the desire for sense objects. These predominate when Rajas has increased. The meaning is that whenever greed etc., prevail, then one should know that Rajas has very much increased.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When Rajas, Bharata-chief! is uppermost, then are bred parsimony, unrest, engaging in works, disquiet and craving.'
+</details>

@@ -37,3 +37,13 @@ The liberated ones (Jivanmuktas) are rare. Real Sadhakas are also rare.
 The,knowledge of the Self bestows incalculable fruits on man; viz.;
 immortality; eternal bliss; perennial joy and everlasting peace. It is very difficult to attain to this knowledge of the Self. But a good and earnest spiritual aspirant (Sadhaka) who is endowed with a strong determination and iron resolve; and who is eipped with the four means to salvation can easily obtain the knowledge of the Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Among thousands of men one perchance struggles for perfection; even amongst those that struggle (one perchance becomes perfect), and even amongst those that are perfect, one perchance knows Me in reality.
+</details>
+
+<details><summary>Telang</summary>
+
+Among thousands of men, only some work for perfection; and even of those who have reached perfection, and who are assiduous, only some know me truly.
+</details>

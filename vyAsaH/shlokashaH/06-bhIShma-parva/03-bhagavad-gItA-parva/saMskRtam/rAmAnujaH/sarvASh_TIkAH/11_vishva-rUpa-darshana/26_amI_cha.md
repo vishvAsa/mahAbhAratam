@@ -27,3 +27,8 @@ title = "26 अमी च"
 
 11.26 11.27 All these sons of Dhrtarastra like Duryodhana and others like Bhisma, Drona, and Suta's son Karna together with the hosts of monarchs on their side and also the leading warriors on our side, are hastening to their destruction; they enter Your fearful mouths with terrible fangs; some, caught between the teeth are seen with their heads crushed to powder.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All these scions of Dhṛitarāshtra, along with the bands who rule earth, Bhīshma and Droṇa and the yon Driver's son Karṇa, as well our warrior-chiefs,
+</details>

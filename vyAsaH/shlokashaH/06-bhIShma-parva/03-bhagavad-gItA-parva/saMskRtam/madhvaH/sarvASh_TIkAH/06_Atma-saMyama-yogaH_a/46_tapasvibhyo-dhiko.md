@@ -25,3 +25,8 @@ title = "46 तपस्विभ्योऽधिको योगी"
 इत्येतद्योगज्ञानविषयमेव न तद्ब्रह्मज्ञानविषयमित्येतत्पुराणवाक्येन
 स्थापयति **अज्ञात्वे**ति। योगमिति शेषः। साधनाधिकं साधनेष्वधिकम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Yogi is superior to those that practise austerities; he is decidedly superior to even the learned. The Yogi is superior even to those that perform Karma (duties); therefore be thou Yogi; O Arjuna.
+</details>

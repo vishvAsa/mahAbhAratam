@@ -16,3 +16,8 @@ title = "02 श्री भगवानुवाच"
 तद्विशेषणत्वेनोक्तां श्रद्धां सात्त्विकत्वादिना विभज्य तदाश्रयेण तेषां
 स्वरूपमाहेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Of three kinds is Sraddha; it arises from the nature of the dwellers of body and is divided into Sâtviki, Râjasi and Tâmasi; do thou listen to it.
+</details>

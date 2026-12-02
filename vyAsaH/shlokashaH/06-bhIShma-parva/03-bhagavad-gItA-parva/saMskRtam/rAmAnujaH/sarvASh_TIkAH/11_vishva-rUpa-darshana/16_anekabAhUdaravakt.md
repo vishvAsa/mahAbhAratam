@@ -16,3 +16,8 @@ title = "16 अनेकबाहूदरवक्त्रनेत्रम�
 
 11.16 I behold Your infinite form on all sides with many arms, stomachs, mouths and eyes. O Lord of the universe, namely, the controller of the universe, O Universal Form having the universe as Your body! As You are infinite, therefore, I see no end, no middle and no beginning for You.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I see Thee on every side countless-armed—(countless-) breasted, (countless-) faced and (countless-) eyed, and of Form limitless. Yea! Kosmic King! Yea! Kosmic Figure! I see not the end or the middle, or even a beginning for Thee'.
+</details>

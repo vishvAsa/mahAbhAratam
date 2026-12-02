@@ -11,3 +11,8 @@ title = "35 बृहत्साम तथा"
 
 ॥10.35॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the Sama hymns also, Brihat saman; Gayatri, of metres am I; of months I am Margasirsha; of seasons, that of flowers (Kusumakara);
+</details>

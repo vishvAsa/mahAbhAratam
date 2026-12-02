@@ -23,3 +23,8 @@ he will not get again the mortal coil. Reaching this state even during the last 
 'war' (here an ordained duty) is a means for attaining the nature of Sankhya or the self. Arjuna was under the delusion that the body is itself the self, and dominated by that delusion, had retreated from battle. He was therefore taught the knowledge called 'Sankhya' or the understanding of the self, and Yoga or what is called the path of practical work without attachment. These together have as their objective the attainment of steady wisdom (Sthitaprajnata) This has been explained in the following verse by Sri Yamunacarya: Sankhya and Yoga,
 which comprehend within their scope the understanding of the eternal self and the practical way of disinterested action respectively, were imparted in order to remove Arjuna's delusion. Through them the state of firm wisdom can be reached.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+This is the Brāhmī-state, Pārtha!footnote{See note 1. p. 15.} 'attaining which one will not be deluded. Remaining in it (state), even in old age, he will attain to Brahm-bliss.'
+</details>

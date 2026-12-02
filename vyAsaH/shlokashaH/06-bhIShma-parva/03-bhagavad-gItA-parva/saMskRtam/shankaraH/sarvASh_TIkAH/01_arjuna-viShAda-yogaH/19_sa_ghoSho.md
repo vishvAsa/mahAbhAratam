@@ -61,3 +61,14 @@ starts from 2.10.
 
 [^२_२१]: ‘बिभेदैव’ इति एवकारस्य भिन्नक्रमेण योजना प्रदर्शिता।
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That tumultuous sound rent the hearts of (the people) of Dhritarâshtra's party, making both heaven and earth resound.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स इति । स शङ्खसमूहघोषः नभश्चान्तरिक्षं च पृथिवीं मर्त्यलोकमपि व्यनुनादयन् प्रतिध्वनिना पूरयन्सन् धार्तराष्ट्राणां हृदयानि व्यदारयत् व्यभिनदित्यर्थः ।  
+तदानीमर्जुनो भगवन्तं प्रति किंचिद्विज्ञापनं कृतवानित्याह— अथेति सार्धेन श्लोकेन ।
+</details>

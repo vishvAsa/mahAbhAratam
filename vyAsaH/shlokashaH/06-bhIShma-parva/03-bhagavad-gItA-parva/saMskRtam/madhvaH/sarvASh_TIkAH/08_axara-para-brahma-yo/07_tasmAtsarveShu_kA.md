@@ -54,3 +54,8 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 इत्येवरूपादभिधानादित्यर्थः। वासितत्वं संस्कृतत्वम्। तस्मिन्
 भावस्तद्भावस्तेन भावित इति मनोधर्मेणात्मोपचर्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, at all times remember Me and fight; having set thy mind and heart upon Me, thou shalt only come to Me; and there is no doubt.
+</details>

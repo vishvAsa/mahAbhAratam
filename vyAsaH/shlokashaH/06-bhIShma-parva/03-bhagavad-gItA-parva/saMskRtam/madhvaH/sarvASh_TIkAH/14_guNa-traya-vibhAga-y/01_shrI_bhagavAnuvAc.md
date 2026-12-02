@@ -19,3 +19,8 @@ title = "01 श्री भगवानुवाच"
 किञ्चित् \[13।27\] इत्युक्तविवरणपूर्वकंकारणं गुणसङ्गोऽस्य \[13।22\]
 इत्युक्तं गुणसम्बन्धं प्रपञ्च्य तदत्ययसाधनमनेनाध्यायेनोच्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Once more I shall tell thee of the foremost knowledge of all kinds of knowledge; having known which all the contemplatists (wise men) have attained the highest good from hence (Samsara).
+</details>

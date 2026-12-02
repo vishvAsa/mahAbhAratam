@@ -35,3 +35,13 @@ brave Bheema his renowned shell, Poundra.
 blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः
 (having the belly of a wolf) Bhima.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Hrishikesha (Krishna) blew the (conch) Pānchajanya, Dhananjaya (Arjuna) the Devadatta, and Vrikodara (Bhima) of terrible deeds blew the great conch Paundra.
+</details>
+
+<details><summary>Telang</summary>
+
+Hrishîkesa blew the Pâñkaganya, and Dhanañgaya the Devadatta, and Bhîma, (the doer) of fearful deeds, blew the great conch Paundra.
+</details>

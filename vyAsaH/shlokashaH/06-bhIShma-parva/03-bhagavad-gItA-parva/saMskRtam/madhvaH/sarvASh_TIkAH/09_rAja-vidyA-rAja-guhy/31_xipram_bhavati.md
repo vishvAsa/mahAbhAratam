@@ -54,3 +54,8 @@ title = "31 क्षिप्रम् भवति"
 **ज्ञाने**ति। कुत एतत् इत्यत आह -- **तथा ही**ति।
 भक्तिज्ञानयोरविनाभूतत्वाच्च तदभावे तदभावसिद्धिरित्याह -- **भक्तिरि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Soon he comes to be of righteous mind and surely attains to eternal Peace (Moksha). O Kunti's son, do thou well understand that My Bhakta (devotee) never perishes.
+</details>

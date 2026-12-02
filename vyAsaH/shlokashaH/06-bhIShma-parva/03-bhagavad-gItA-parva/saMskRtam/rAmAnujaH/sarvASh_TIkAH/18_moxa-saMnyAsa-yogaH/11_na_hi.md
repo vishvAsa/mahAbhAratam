@@ -21,3 +21,8 @@ title = "11 न हि"
 'Agnihotra, the full moon and new moon sacrifices, Jyotistoma etc., and also the five great sacrifices are enjoined by the Sastras only for the attainment of their results like heaven. They are not purposeless. Even
 the injunction with regard to obligatory and occasional ceremonies is enjoined because they yield results, as implied in the following passage: "For householders, Prajapatya ceremony" (V.P., 1.6.37). Therefore, as the performance of actions has to be understood as a means for attaining their respective results, the accruing of agreeable and disagreeable results is inevitable, even though they are performed without any desire for fruits, just as a seed sown must grow into a tree and bear fruit. Hence, actions ought not to be performed by an aspirant for release, because the results are incompatible with release. Sri Krsna answers such objections:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Verily, for on vested in a body, to desert work wholesale, is not feasible; but he is called the Renouncer who resigns the fruit of work.'footnote{The gist of all these verses is contained in XVIII-66 which with Commentary should be studied.}
+</details>

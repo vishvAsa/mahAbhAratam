@@ -35,3 +35,13 @@ rajas to action, while tamas, covering up knowledge, leads to inadvertence also.
 shrouding; तु verily; तमः inertia; प्रमादे to heedlessness; सञ्जयति
 attaches; उत but.Commentary Just as a dark cloud enshrouds the sun; so also Tamas envelops knowledge or the light of the Self. Tamas creates an attachment for heedlessness; that is; ignorance or forgetfulness of duty or the nonperformance of necessary (obligatory) duties.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sattva binds (one) to happiness, Rajas, O descendant of Bharata, (binds one) to work, while Tamas by covering knowledge binds (one) to inadvertence, etc.
+</details>
+
+<details><summary>Telang</summary>
+
+Goodness unites (the self) with pleasure; passion, O descendant of Bharata! with action; and darkness with heedlessness, after shrouding up knowledge.
+</details>

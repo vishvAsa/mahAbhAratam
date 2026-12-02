@@ -33,3 +33,39 @@ title = "25 यान्ति देवव्रता"
 पितॄन् to the Pitris or ancestors; यान्ति go; पितृव्रताः worshippers of the Pitris; भूतानि to the Bhutas; यान्ति go; भूतेज्याः the worshippers of the Bhutas; यान्ति go; मद्याजिनः My worshippers; अपि also; माम् to Me.Commentary The worshippers of the manes such as the Agnisvattas who perform Sraaddha and other rites in devotion to their ancestors go to the manes. Those who worship the gods with devotion and vows go to them.Bhutas are elemental beings lower than the gods but higher than human beigns they are the Vinayakas; the hosts of Matris; the four Bhaginis and the like.Those who devote themselves to the gods attain the form of those gods at death. Similar is the fate of those who worship the manes (their own ancestors) or the Bhutas. The fruit of the worship is in accordance with the knowledge; faith; offering and nature of worship of the devotee.Though the exertion is the same; people do not worship Me on account of their ignorance. Conseently they get very little reward.My devotees obtain endless fruit. They do not come back to this mortal world. It is also easy for them to worship Me. How
 (Cf.VII.23)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The worshippers of the gods go to the gods, the worshippers of the manes go to the manes, the worshippers of the spirits go to the spirits, and My worshippers too come to me.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who make vows to the gods go to the gods; [^telang_9_p3_n1] [^telang_9_p3_n2] [^telang_9_p3_n3] [^telang_9_p3_n4] [^telang_9_p3_n5] [^telang_9_p3_n6] [^telang_9_p3_n7] [^telang_9_p3_n8] [^telang_9_p3_n9] [^telang_9_p3_n10] [^telang_9_p3_n11] [^telang_9_p3_n12]
+
+[^telang_9_p3_n1]: Sacrifice of knowledge, viz. the knowledge that Vâsudeva is all; as one = believing that all is one; as distinct = believing that sun, moon, &c. are different manifestations of 'me.'
+
+[^telang_9_p3_n2]: Kratu is a Vedic sacrifice; Yagña, a sacrifice laid down in Smritis. Svadhâ = offering to the manes; 'product of the herbs' = food prepared from vegetables, or medicine.
+
+[^telang_9_p3_n3]: Cf. p. 61 supra.
+
+[^telang_9_p3_n4]: P. 9 supra.
+
+[^telang_9_p3_n5]: I. e. the seat of enjoyment; receptacle = where things are preserved for future use, say the commentators.
+
+[^telang_9_p3_n6]: The gross and the subtle elements, or causes and effects.
+
+[^telang_9_p3_n7]: Cf. Mundakopanishad, p. 279; and Khândogya, p. 344.
+
+[^telang_9_p3_n8]: Cf. Dhammapada, stanza 23. I. e. attainment to the Brahman and not returning from it.--Râmânuga.
+
+[^telang_9_p3_n9]: Because in form they worship other divinities.
+
+[^telang_9_p3_n10]: Giver of the fruit. As to enjoyer, cf. p. 67 supra.
+
+[^telang_9_p3_n11]: I. e. return to the mortal world.
+
+[^telang_9_p3_n12]: I. e. some regulation as to mode of worship. Cf. also p. 76 supra.
+
+those who make vows to the manes go to the manes, those who worship the Bhûtas go to the Bhûtas; and those likewise who worship me go to me.
+</details>

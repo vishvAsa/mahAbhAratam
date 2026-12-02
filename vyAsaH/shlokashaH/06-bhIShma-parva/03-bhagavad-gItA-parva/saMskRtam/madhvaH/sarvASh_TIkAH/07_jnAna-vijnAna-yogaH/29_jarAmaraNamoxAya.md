@@ -42,3 +42,8 @@ title = "29 जरामरणमोक्षाय"
 विना ज्ञानस्यान्योपायाभावः प्रमितः स्यात्। स एव कुतः इत्यत आह **यमि**ति।
 भक्तमेव च वृणुत इति च प्रसिद्धम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who resort to Me and endeavour after release from old age and death,—they know that Brahman, all the Adhyatma and all Karmas.
+</details>

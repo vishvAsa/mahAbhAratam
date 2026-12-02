@@ -36,3 +36,13 @@ peace; ऋच्छति attains.Commentary I am the Lord of all sacrifices and
 On knowing Me; they attain peace and liberation or Moksha (deliverance from the round of birth and death and all worldly miseries and sorrows).
 (Cf.V.15IX.24)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the fifth discourse entitledThe Yoga of Renunciation of Action.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowing Me, the enjoyer of all sacrifices and asceticism, the great Lord of all the worlds and the well-Wisher of all beings, one attains peace.
+</details>
+
+<details><summary>Telang</summary>
+
+He knowing me to be the enjoyer of all sacrifices and penances, the great Lord of all worlds, and the friend of all beings, attains tranquillity.
+</details>

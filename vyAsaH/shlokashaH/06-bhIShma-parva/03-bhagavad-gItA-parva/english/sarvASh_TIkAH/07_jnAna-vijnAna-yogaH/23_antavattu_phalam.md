@@ -38,3 +38,13 @@ perishable and temporary.Yajnas (Vedic rituals); Homas (rituals in which oblatio
 Liberation from the wheel of transmigration alone will give everlasting bliss and eternal peace.Those who worship Indra and others are Sattvic devotees those who worship Yakshas and Rakshasas (demoniacal beings) are Rajasic devotees and those who worship the Bhutas and Pretas (discarnate spirits) are Tamasic devotees.The knowledge of those who worship the small deities is partial and incomplete. It cannot lead to liberation.
 (Cf.IX.25)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But that fruit of these men of little understanding has an end; the worshippers of gods go to the gods, (but) My devotees come to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+But the fruit thus (obtained) by them, who have little judgment, is perishable. Those who worship the divinities go to the divinities, and my worshippers, too, go to me.
+</details>

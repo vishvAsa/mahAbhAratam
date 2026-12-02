@@ -39,3 +39,13 @@ colour; taste and smell. The roots; the Karmic tendencies from the past lives; g
 the planets; the manes and the sages have also come out of this wonderful tree. Above them are the branches of the worlds of Indra and the gods. Still higher are those of the sages and the men of austerities and penance. Still higher is the Satyaloka where Hiranyagarbha dwells.From man down to the immovable objects below and from him up to the realm of the Creator above; whatever regions are attained in accordance with the nature of knowledge or action; they are the ramifying branches of the tree of Samsara. They are nurtured and fattened by the three Gunas which form their material base.The senseobjects such as sound; touch; colour; taste and smell represent the buds that sprout from the branches of the physical bodies which are the products of actions.The highest root of this wondeful tree is Brahman.
 The secondary roots are the latent impressions (Samskaras) of likes and dislikes; which spread in this world of men and impel them to perform virtuus and vicious actions and bind them fast to actions.Now listen to the way by which this tree can be cut off. Only he who thus cuts his bondage to this tree of Samsara can be happy even in this world. He has the highest wisdom because he stands as a spectator of this tree and knows it as it is; without being tied to it.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Its branches, nurtured by the Gunas, spread below and above, its shoots are the sense-objects, and its rootlings are stretched below, producing actions in the world of men.
+</details>
+
+<details><summary>Telang</summary>
+
+Upwards and downwards extend its branches, which are enlarged by the qualities, and the sprouts of which are sensuous objects. And downwards to this human world are continued its roots which lead on to action.
+</details>

@@ -18,3 +18,8 @@ title = "11 यदक्षरं वेदविदो"
 विष्णोरित्यत आह -- **प्राप्यत** इति। कर्मण्यकारप्रत्ययः। पदं स्वरूपमिति
 प्रयोगप्रदर्शनम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The goal which is absolutely indestructible, those versed in the Vedas declare, which the ascetics free from passions enter, desiring which they practise Bramacharya, that goal I shall briefly describe to thee.
+</details>

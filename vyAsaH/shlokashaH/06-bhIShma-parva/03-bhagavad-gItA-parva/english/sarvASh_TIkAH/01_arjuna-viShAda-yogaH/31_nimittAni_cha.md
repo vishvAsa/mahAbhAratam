@@ -34,3 +34,13 @@ title = "31 निमित्तानि च"
   
 Commentary Kesava means he who has fine or luxuriant hair.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And I see no good from killing kinsmen in battle. I do not desire victory, O Krishna, nor sovereignty, nor pleasures; of what use is sovereignty to us, O Govinda (Sri Krishna), or enjoyments, or life itself?
+</details>
+
+<details><summary>Telang</summary>
+
+I see adverse omens; and I do not perceive any good (to accrue) after killing (my) kinsmen in the battle.
+</details>

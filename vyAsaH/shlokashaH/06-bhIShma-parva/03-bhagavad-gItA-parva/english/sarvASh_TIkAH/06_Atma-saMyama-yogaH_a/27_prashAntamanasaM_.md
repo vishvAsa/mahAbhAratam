@@ -36,3 +36,13 @@ whose passion is ieted, who has become Brahman and who is free from sin.
 Yogi; सुखम् bliss; उत्तमम् supreme; उपैति comes; शान्तरजसम् one whose passion is ieted; ब्रह्मभूतम् one who has become Brahman; अकल्मषम् one who is free from sin.Commentary In this verse and in the next also the Lord describes the benefits of Yoga.Supreme (eternal; unalloyed and uninterrupted) bliss comes to the Yogi whose mind is perfectly serene;
 who has calmed his passionate nature; who has destroyed all sorts of attachments; who has attained knowledge of the Self and thus become a Jivanmukta or one who is liberated while living; who feels that all is Brahman only; and who is taintless; i.e.; who is not affected by Dharma or Adharma (good or evil).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+To this Yogin whose activity (Rajas) has subsided, who is of a tranquil mind, sinless and identified with Brahman, comes supreme bliss.
+</details>
+
+<details><summary>Telang</summary>
+
+The highest happiness comes to such a devotee, whose mind is fully tranquil, in whom the quality of passion has been suppressed, who is free from sin, and who is become (one with) the Brahman.
+</details>

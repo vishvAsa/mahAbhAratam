@@ -11,3 +11,8 @@ title = "11 सर्वद्वारेषु"
 
 ॥14.11॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When in this body there arises light in all the gates,—the light of knowledge, too,—then he should know that Satva has greatly increased.
+</details>

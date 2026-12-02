@@ -29,3 +29,8 @@ title = "01 श्री भगवानुवाच"
 इत्येवोक्तमिह **त्वयं धर्म** इति। लोकेऽस्मिन्द्विविधा 3।3
 इत्यत्रोक्तस्यकर्मणैव इत्युदाहरणमुक्तमिति तत्रापि न दोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This undecaying Yoga I taught to Vivasvan, Vivasvan taught it to Manu and Manu told it to Ikshvaku.
+</details>

@@ -21,3 +21,8 @@ title = "04 मया ततमिदम्"
 कृत्स्नाध्यायप्रतिपाद्योक्तिरियम्। विशेषणवैयर्थ्यमाशङ्क्याह --
 **तर्ही**ति। सर्वव्यापी चेदित्यर्थः। न दृश्यते सर्वत्रेति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+All this world is pervaded by Me of unmanifest person; all beings stand on Me; I do not stand on them.
+</details>

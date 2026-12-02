@@ -27,3 +27,8 @@ title = "36 अथ केन"
 **तयोरि**ति। अत्रापि यो बलवांस्तं प्रति महान्तं प्रयत्नं करिष्यामीति
 भावेन प्रश्नो युक्त एवेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Then (by the by), impelled by whom does the person commit sin, unwilling though he be, O Varshneya, as if he were constrained by force (without)?
+</details>

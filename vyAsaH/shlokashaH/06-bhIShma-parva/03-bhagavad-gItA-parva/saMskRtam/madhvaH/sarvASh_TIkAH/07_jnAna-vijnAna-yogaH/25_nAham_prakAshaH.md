@@ -21,3 +21,8 @@ title = "25 नाहम् प्रकाशः"
 तद्व्याख्यानं कृतम्। इदं तात्पर्यं श्लोके न प्रतीयत इत्यत आह
 **मयैवे**ति। उक्तार्थस्थापनाय पुराणसम्मतिमाह **तथे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Concealed by my supreme power and Maya I am not apparent to all; this bewildered world does not perceive Me to be the unborn and unchanged.
+</details>

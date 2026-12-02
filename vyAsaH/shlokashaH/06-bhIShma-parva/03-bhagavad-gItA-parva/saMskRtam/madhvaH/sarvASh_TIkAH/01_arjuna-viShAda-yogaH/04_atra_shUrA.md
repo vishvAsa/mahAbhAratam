@@ -13,3 +13,8 @@ starts from 2.11.
 ॥1.4॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“Here (in the army) are heroes and great bowmen who are equal in battle to Bhima and Arjuna, (to wit), Yuyudhana, Virata, Drupada, (all) of the great car, (i.e., great warriors);
+</details>

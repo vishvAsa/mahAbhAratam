@@ -16,3 +16,8 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Of steeds, know, I am Ucchaiṣravas, the nectar-bornfootnote{Amṛita = the Milky Ocean. The horse Ucchaiṣravas was born at the time of its churning.}; of elephant monarchs, Airāvata; of men, the king,—their ruler.
+</details>

@@ -35,3 +35,13 @@ functions of the breath (vital energy); च and; अपरे other;
 आत्मसंयमयोगाग्नौ in the fire of the Yoga of selfrestraitn; जुह्वति
 sacrifice; ज्ञानदीपिते kindled by knowledge.Commentary Just as a lamp is kindled by oil; so also the fire of the Yoga of selfcontrol is kindled by knowledge. When the Yogi concentrates or fixes his mind on Brahman or the Self; the senses and the breath cease to function. The senses and the breath are absorbed into their cause.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Others offer the functions of all the organs and Prāṇas in the fire of the Yoga of self-control lighted by knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+Some again offer up all the operations of the senses and the operations of the life-breaths into the fire of devotion by self-restraint, kindled by knowledge.
+</details>

@@ -38,3 +38,13 @@ bringing forth beings.Commentary Brahman or the Self no connection with any obje
 It supports all beings It is the efficient or instrumental cause It brings forth all beings but It does not dwell in them; because It is unconnected with any object. This is a great mystery. Just as the dreamer has no connection with the dream object; just as ether or air has no connection with the vessel; so also Brahman has no connection with the objects or the body. The connection between the Self and the physical body is illusory.The Adhishthana or support (Brahman) for the illusory object (Kalpitam) superimposed on,Brahman has no connection whatsoever with the alities or the defects of the objects that are superimposed on the Absolute. The snake is superimposed on a rope. The rope is the support (Adhishthana) for the illusory snake (Kalpitam).
 This is an example of superimposition or Adhyasa. (Cf.VII.25X.7.XI.8)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Nor are the beings in Me, behold My divine mystery; (though) the sustainer and the protector of beings, yet, My Self is not in these beings.
+</details>
+
+<details><summary>Telang</summary>
+
+Nor yet do all entities live in me. See my divine power. Supporting all entities and producing all entities, my self lives not in (those) entities.
+</details>

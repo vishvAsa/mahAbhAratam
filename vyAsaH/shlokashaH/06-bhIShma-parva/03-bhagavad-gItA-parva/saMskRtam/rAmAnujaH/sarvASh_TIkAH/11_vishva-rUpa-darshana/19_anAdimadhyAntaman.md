@@ -18,3 +18,8 @@ title = "19 अनादिमध्यान्तमनन्तवीर्�
 'The Raksasas flee on all sides in fear, and all the hosts of Siddhas bow down to You' (11.36). Your mouth is emitting fire, namely, the fire appropriate for destroying all things, as the Fire of Time consumes the world at the time of dissolution. With Your own radiance You are warming the universe. By radiance (Tejas) is meant the poweer to vanish others.
 I behold You warming (or governing) the universe with Your own radiance. The meaning is this: 'I directly realise You' as taught before as the Creator of all, as the supporter of everything, as the sovereign over everything, as the destroyer of everything, as the ocean of knowledge and other infinite attributes, as without beginning, middle and end, and as possessing a divine body of this nature. How, in one divine body, can there be many stomachs etc.; This is possible in the following way: From a hip of infinite extent, stomachs etc., as described, branc off upwards. The divine feet etc., branch off downwards. So there is no contradiction in attributing a pair of eyes for each face. 'On perceiving You to be thus, the gods etc., and myself, have become frightened - says Arjuna in the following words:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘I see Thee, beginningless, middle-less and endless; of infinite energy; and of countless arms; having eyes like the moon and the sun; the mouth with burning fire; and Thy glorious light warming up the Kosmos.’
+</details>

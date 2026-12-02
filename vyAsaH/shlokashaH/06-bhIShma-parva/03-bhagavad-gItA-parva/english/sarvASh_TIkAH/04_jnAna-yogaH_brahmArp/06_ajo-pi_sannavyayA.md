@@ -36,3 +36,13 @@ Nature; स्वाम् My own; अधिष्ठाय governing; संभ
 आत्ममायया by My own Maya.Commentary Man is bound by Karma. So he takes birth. He is under the clutches of Nature. He,is deluded by the three alities of Nature whereas the Lord has Maya under His perfect control.
 He rules over Nature; and so He is not under the thraldom of the alities o Nature. He appears to be born and embodied through His own Maya or illusory power; but is not so in reality. His embodiment is ; as a matter of fact; apparent; It cannot affect in the least His true divine nature. (Cf.IX.8).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Though I am birthless, immutable and the Lord of creatures, yet resorting to My Prakriti, I come into being through My own inscrutable power (Māyā).
+</details>
+
+<details><summary>Telang</summary>
+
+Even though I am unborn and inexhaustible in (my) essence, even though I am lord of all beings, still I take up the control of my own nature, and am born by means of my delusive power.
+</details>

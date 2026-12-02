@@ -18,3 +18,8 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 'Self-conceit' is the estimation of oneself in a measure not warranted by one's education and birth. 'Wrath' is the sense of antagonism causing injury to others. 'Rudeness' is the nature of causing grief to Sadhus.
 'Ignorance' is incapacity to discriminate between hight and low forms of conduct and principles, and also between what ought to be done and what ought not to be. These are the alities that are found in one born for a demoniac destiny. Asuras are those who rel against the ;ndments of the Lord.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Ostentation, pride, and conceit, ire as also hauteur; and ignorance,—(these), Pārtha! become his who is born of the Non-divine kind.'
+</details>

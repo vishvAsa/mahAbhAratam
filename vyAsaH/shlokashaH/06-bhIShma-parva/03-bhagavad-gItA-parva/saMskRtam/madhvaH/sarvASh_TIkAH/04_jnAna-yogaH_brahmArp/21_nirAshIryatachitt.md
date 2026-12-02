@@ -22,3 +22,8 @@ title = "21 निराशीर्यतचित्तात्मा"
 श्लोके अन्यथा तदभिप्रायस्य वर्णितत्वादिति भावेनाह **नैवे**ति। गौण्या
 वृत्त्यैतदभिप्रायकथनमवधेयम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who has controlled the mind and heart becomes freed from desire and divested of all surroundings; by doing what is barely physical (bodily) work he acquires no sin.
+</details>

@@ -35,3 +35,13 @@ am; रामः Rama; शस्त्रभृताम् among wielders of we
 I; झषाणाम् among fishes; मकरः Makara (shark); च and; अस्मि (I) am;
 स्रोतसाम् among streams; अस्मि (I) am; जाह्नवी the Ganga.Commentary The holy river Ganga (spelt Ganges in English) was swallowed by Jahnu when she was being brought down by Bhagiratha from heaven. Hence the name Jahnavi for Ganga.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the wind among those who move fast, of wielders of weapons I am Rāma, among fish I am the Makara, of rivers I am the Gaṅgā.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the wind among those that blow. I am Râma among those that wield weapons. Among fishes I am Makara, and among streams the Gâhnavî.
+</details>

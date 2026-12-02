@@ -11,3 +11,9 @@ title = "09 यज्ञार्थात्कर्मणोऽन्यत�
 
 3.9 Yajnarthat etc. Binding are the actions which are different from the one that is Yajnartha, i.e., the one that is to be performed necessarily. The action, that is to be performed necessarily, does not yield any fruit, if it is performed with no attachment for the fruit.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः ।  
+तदर्थं कर्म कौन्तेय मुक्तसंगः समाचर ॥ ९ ॥
+</details>

@@ -37,3 +37,13 @@ magnificent; स्यन्दने in the chariot; स्थितौ seated;
 पाण्डवः Pandava; the son of Pandu; च and; एव also; दिव्यौ divine; शङ्खौ
 conches; प्रदध्मतुः blew.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then, seated in a great chariot to which white horses were yoked, Mādhava (Sri Krishna) and Pāṇḍava (Arjuna) blew their celestial conchs.
+</details>
+
+<details><summary>Telang</summary>
+
+Then, too, Mâdhava and the son of Pându (Arguna), seated in a grand chariot to which white steeds were yoked, blew their heavenly conchs.
+</details>

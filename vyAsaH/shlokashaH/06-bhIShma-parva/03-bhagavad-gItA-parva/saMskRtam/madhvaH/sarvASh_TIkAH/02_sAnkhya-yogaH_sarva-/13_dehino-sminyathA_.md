@@ -223,3 +223,8 @@ title = "13 देहिनोऽस्मिन्यथा देहे"
 त्ववस्थावतोऽपीत्येतदनुपयुक्तं वैषम्यं निष्कप्रदानेन पटग्रहणदर्शनादिति
 भावनोक्तं **धीर** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as childhood, youth (and) old age (befall) the dweller of the body while in the same body, so also change of body befalls (him); the wise one therefore does not become perplexed thereat.
+</details>

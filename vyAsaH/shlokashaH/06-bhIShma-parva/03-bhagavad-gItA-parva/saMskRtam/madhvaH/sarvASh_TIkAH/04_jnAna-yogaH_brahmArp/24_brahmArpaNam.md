@@ -24,3 +24,10 @@ title = "24 ब्रह्मार्पणम्"
 समाधिर्यस्यासौ तथोक्त इति व्याख्यानं प्रक्रमविरुद्धमिति भावेनान्यथा
 व्याख्याति **समाधिने**ति। समाधिरपि ब्रह्मेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(a) He who knows that Brahman is the means, Brahman is the offering, Brahman is the fire, Brahman is the act of offering, Brahman the sacrifice together with meditation, by him alone Brahman is to be reached.
+
+(b) He who knows that the act of offering is in Brahman, the material Brahman, the fire is for Brahman, the act of offering is by Brahman, Karma together with meditation is intended for Brahman—by him alone Brahman is to be reached.
+</details>

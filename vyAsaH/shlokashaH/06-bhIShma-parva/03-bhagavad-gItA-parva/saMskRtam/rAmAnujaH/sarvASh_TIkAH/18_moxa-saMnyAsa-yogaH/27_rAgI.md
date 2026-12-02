@@ -18,3 +18,8 @@ title = "27 रागी"
 'greedy' is he who does not spend the wealth reired for the act; the
 'harmful' is one, who while acting, hurts others; the 'impure', is one who lacks the purity reired for the act; who is moved by 'delight and grief' in war etc., is one who is elated or depressed by success or failure in victory (or the opposite) - a doer who fulfils these conditions is declared to be Rajasika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Rājasa-Actor who is ambitious, fruit-seeking, niggardly, hurtful, impure, and enslaved by joy and grief.'
+</details>

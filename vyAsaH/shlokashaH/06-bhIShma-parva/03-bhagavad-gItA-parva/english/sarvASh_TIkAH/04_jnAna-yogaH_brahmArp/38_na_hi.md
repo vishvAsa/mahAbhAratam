@@ -37,3 +37,13 @@ perfected in Yoga; कालेन in time; आत्मनि in the Self; व�
 finds.Commentary There exists no purifier eal to knowledge of the Self.
 He who has attained perfection by the constant practice of Karma Yoga and Dhyana Yoga (the Yoga of meditation) will; after a time; find the knowledge of the Self in himself.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There is indeed nothing so purifying here as knowledge. One perfected in Yoga attains that automatically in himself in time.
+</details>
+
+<details><summary>Telang</summary>
+
+For there is in this world no means of sanctification like knowledge, and that one perfected by devotion finds within one's self in time.
+</details>

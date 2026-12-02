@@ -20,3 +20,8 @@ title = "34 द्रोणञ् च"
 तत्पितुर्जयद्रथपितुः। शक्तिरस्ति कर्णस्येति शेषः। कर्णो विशेषेणोक्त इति
 वर्तते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Drona and Bhishma and Jayadratha and Karna and so also the other warrior chiefs, slay these already slain by Me; let there be no trouble (in thy heart); fight, thou shalt conquer the foes in battle.
+</details>

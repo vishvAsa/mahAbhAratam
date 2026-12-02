@@ -38,3 +38,13 @@ possible; अहम् I; नृलोके in the world of men; द्रष�
 One should know the meaning of these; also.Dana Charity such as a Tula Purusha (gift of gold eal in weight of a man) Kanyadana (gift of ones daughther in marriage); gift of a cow; rice; etc.Kriya Rituals such as Agnihotra.Tapas Such as the Chandrayana Vrata. (This is a kind of Vrata or observance. The daily consumption of food is reduced by one mouthful every day for the dark half of the month beginning with the fullmoon.
 Then the food is increased by one mouthful every day during the bright fortnight during the increase of the moon. This Vrata (observance) is a great purifier of the mind. It destroys sins.)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Neither by a study of the Vedas and sacrifices, nor by charity, nor by ceremonies, nor by austere penances, can I be seen in this form, in the world of mortals, by any other person than you, O great hero among the Kurus.
+</details>
+
+<details><summary>Telang</summary>
+
+I cannot be seen in this form by any one but you, (even) by (the help of) the study of the Vedas, or of sacrifices, nor by gifts, nor by actions, nor by fierce penances.
+</details>

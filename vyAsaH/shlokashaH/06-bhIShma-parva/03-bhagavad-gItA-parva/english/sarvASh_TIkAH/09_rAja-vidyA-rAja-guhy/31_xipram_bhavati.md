@@ -35,3 +35,13 @@ eternal; शान्तिम् peace; निगच्छति attains to; �
 प्रतिजानीहि proclaim for certain; न not; मे My; भक्तः Bhakta; प्रणश्यति
 perishes.Commentary Listen; this is the truth; O Arjuna you may proclaim that My devotee who has sincere devotion to Me; who has offered his inner soul to Me never perishes.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He soon becomes righteous-minded and attains eternal peace; O son of Kuntī, proclaim (to the world) that My devotee never perishes.
+</details>
+
+<details><summary>Telang</summary>
+
+He soon becomes devout of heart, and obtains lasting tranquillity. (You may) affirm, O son of Kuntî! that my devotee is never ruined.
+</details>

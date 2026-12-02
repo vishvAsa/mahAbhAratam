@@ -54,3 +54,8 @@ title = "18 नैव तस्य"
 (पुनश्च) मुक्तावानन्दह्रास इति श्रीनिवासतीर्थः। उपलक्षणमिति
 कृष्णाचार्यटिप्पणी। तथा विहितकरणे नानन्दवृद्धिरपीति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For him there is no purpose to gain by performance, nor anything (to fear) from omission; nor is there in the midst of all beings any one that serves any purpose of his.
+</details>

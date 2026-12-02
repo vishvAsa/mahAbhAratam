@@ -39,3 +39,8 @@ having reached which the aspirants do not return to this Samsara or the world of
 (ignorance); just as the ether in the pot appears to be limited though it is one with the,universal ether -- is the essence of all worldly experiences.Just as the ether in the pot becomes identical with the universal ether when the limiting adjunct (pot) is broken; so also the individual soul becomes identical with the Supreme Being when the limiting adjunct (ignorance) is destroyed through the knowledge of the Self or Selfrealisation born of meditation on the right significance of the great sentences of the Upanishads; viz.; TatTvamAsi (That thou art)
 or AhamBrahmaAsmi (I am the Supreme Being). Then he realises that Brahman is the essence of all and tht He is the basis of all experiences.In order to make Arjuna understand this; the Lord gives a brief summary of His manifestations in the following four verses. A description is given here of the allpervasiveness of the Self.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Yogis who strive see him seated in themselves, but those who are not self-controlled, being thoughtless, do not see him in spite of striving.
+</details>

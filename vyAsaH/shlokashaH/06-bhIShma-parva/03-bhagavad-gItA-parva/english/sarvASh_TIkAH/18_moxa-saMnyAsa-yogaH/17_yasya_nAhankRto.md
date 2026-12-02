@@ -50,3 +50,13 @@ so also what is ascribed to the Self by ignorance cannot really belong to It. Th
 (see verse 12 above) do not accrue to them. Those worldlyminded persons who work with egoism and expectation of fruits are tainted by the works.
 They are forced to experience the fruits of their actions and to take birth again and again. (Cf.II.19V.7)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is free from the notion of 'I' (egoism), and whose understanding is not trammelled, though he kills these beings does not really kill, nor is he bound.
+</details>
+
+<details><summary>Telang</summary>
+
+He who has no feeling of egoism, and whose mind is not tainted, even though he kills (all) these people, kills not, is not fettered, (by the action).
+</details>

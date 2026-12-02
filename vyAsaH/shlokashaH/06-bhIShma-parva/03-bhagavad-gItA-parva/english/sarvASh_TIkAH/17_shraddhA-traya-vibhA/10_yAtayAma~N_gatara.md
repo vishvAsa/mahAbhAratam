@@ -38,3 +38,13 @@ is the food liked by the Tamasic.
 unripe or overcooked. They do not relish it; till it begins to rot and ferment. They take prohibited foods and drinks. They take liors;
 fermented toddy; etc. They are horrible people with devilish tendencies.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The food that is pretty cold worthless, putrid, stale partly eaten and impure is liked by the Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+And the food which is cold, tasteless, stinking, stale, impure, and even leavings, are liked by the dark.
+</details>

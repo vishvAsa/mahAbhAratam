@@ -39,3 +39,13 @@ speech; hands; feet; genitals and anus.Jnanam Any knowledge knowledge in general
 putting on the nature of the limiting adjuncts; a creature of ignorance.This triad forms the threefold impulse to all action; to action in general. The performance of an action in order to get a thing or to avoid an object is possible only when there is the conjunction of the three; viz.; knowledge; knowable and knower.Karanam The organ That by which something is done. The actions done by the five causes of action; viz.; the body; etc.; which are grouped under the three classes according to their respective seats; viz.; mind; speech and body; are all due to the interplay of the organ; etc.Karta The agent or the doer he who sets the organs in motion or action and puts on the nature of the limiting adjunct or vehicle in which he acts. All actions inhere in these three (the organ; the doer and the action itself) and they are;
 therefore; said to form the basis or the threefold constituents of action.As action; the various factors of action and the fruits are all made up of the Gunas; the Lord describes them in the following verses.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowledge, the knowable and the knower form the threefold impulse to action. The instrument, the object and the agent form the threefold basis of action.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowledge, the object of knowledge, the knower--threefold is the prompting to action. The instrument, the action, the agent, thus in brief is action threefold.
+</details>

@@ -33,3 +33,8 @@ title = "19 भूतग्रामः स"
 इति। न ह्यवान्तरप्रलये सर्वेषामाकाशादीनां भूतानां नाशः नापि विरिञ्चस्य
 पञ्चभूतनाशेऽपि अविनाशित्वमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The same multitude of beings, (as we observe), is born again and again, and at the coming of night, under the power of the Lord, goes to dissolution, O Partha; and it is again originated at the coming of day.
+</details>

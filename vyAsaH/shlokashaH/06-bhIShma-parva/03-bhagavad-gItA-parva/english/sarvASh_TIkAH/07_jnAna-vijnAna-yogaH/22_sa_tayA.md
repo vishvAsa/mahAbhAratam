@@ -38,3 +38,8 @@ Unwise or undiscriminating people only take recourse to the means of getting the
 Pitiable indeed is their lot They have,no power of eniry (VicharaSakti)
 or right understanding. They get hold of pieces of glass instead of attaining the jewel of the Self; of incalculabe value.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Endowed with that faith, he worships that deity, and from him gets his desires, which are indeed granted by Me alone.
+</details>

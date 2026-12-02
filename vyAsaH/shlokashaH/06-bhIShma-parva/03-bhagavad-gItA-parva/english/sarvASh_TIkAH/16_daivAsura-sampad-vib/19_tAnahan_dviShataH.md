@@ -36,3 +36,13 @@ the vilest of human beings, verily into the demoniacla classes.
 in wombs.Commentary Now listen to the manner in which I deal with all these demoniacal persons who injure people and who take delight in killing people and animals and who hate Me; the indweller of all bodies.
 I deprive them of their human state and reduce them to a lower condition as subhuman creatures. I hurl them into the wombs of the most cruel beings such as tigers; lions; scorpions; snakes and the like. For ever only means till they purify their hearts. There is no such thing as eternal damnation.Tan Those The enemies of those who tread the path of righteousness and the haters of virtuous persons.Naradhaman Worst among men because they are guilty of the wors evil deeds and they take delight in injuring virtuous persns and in killing persons and animals ruthlessly.Asurishu yonishu Wombs of Asuras Wombs of the most cruel beings such as tigers; lions and the like.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+These cruel haters, the most degraded of men, I hurl perpetually among demoniacal species in the transmigratory worlds.
+</details>
+
+<details><summary>Telang</summary>
+
+These enemies, ferocious, meanest of men, and unholy, I continually hurl down, to these worlds, only into demoniac wombs.
+</details>

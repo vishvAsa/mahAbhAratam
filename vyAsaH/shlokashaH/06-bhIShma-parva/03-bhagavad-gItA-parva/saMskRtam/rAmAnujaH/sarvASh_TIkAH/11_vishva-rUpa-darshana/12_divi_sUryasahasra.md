@@ -16,3 +16,8 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 11.12 This is for illustrating that His splendour is infinite. The meaning is that it is of the nature of inexhaustible radiance.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Were a thousand suns to all at once burst forth in the heavens, then might the Majestic Soul's radiance be compared to that brilliance.
+</details>

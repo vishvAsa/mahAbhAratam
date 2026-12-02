@@ -35,3 +35,8 @@ and because even for a Jnana Yogin the performance of minimum activity is necess
 
 For these reasons, Karma Yoga is better as a means for the vision of the Atman.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Here, neither Work nor No-work serves him any purpose. For, naught is there in creation he hath to depend on.’
+</details>

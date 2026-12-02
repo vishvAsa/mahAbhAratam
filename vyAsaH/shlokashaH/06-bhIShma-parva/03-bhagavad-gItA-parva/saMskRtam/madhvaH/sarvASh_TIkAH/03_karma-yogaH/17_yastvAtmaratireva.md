@@ -114,3 +114,8 @@ title = "17 यस्त्वात्मरतिरेव"
 आत्मशब्दस्याप्यन्यथाव्याख्यां निराकरोति **परमात्मे**ति। चशब्दोऽवधारणे। न
 स्वात्मरतिरित्यर्थः। तस्यैव इत्यवधारणादिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whereas, for him who, perfect in wisdom (immersed in meditation), may be rejoiced in Atman alone and be contented with Atman ; and, (fixed) in Atman alone, be full of supreme bliss,—for him there is nothing to do.
+</details>

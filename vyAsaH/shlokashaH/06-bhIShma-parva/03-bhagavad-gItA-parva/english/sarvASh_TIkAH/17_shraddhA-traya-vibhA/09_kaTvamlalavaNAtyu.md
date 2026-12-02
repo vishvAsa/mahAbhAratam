@@ -40,3 +40,13 @@ pungent condiments; meat; fish; eggs; sweets; potato; fried bread; curd;
 brinjal; carrots; blackgram; onions; garlic; lemon; Masur; tea; coffee;
 betels; tobacco are Rajasic artciles of food.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The foods that are very bitter, sour, saltish, hot, pungent, dry and burning are liked by the Rājasika and are productive of pain, grief and disease.
+</details>
+
+<details><summary>Telang</summary>
+
+The kinds of food which are bitter, acid, saltish, too hot, sharp, rough, and. burning, and which cause pain. grief, and disease, are desired by the passionate.
+</details>

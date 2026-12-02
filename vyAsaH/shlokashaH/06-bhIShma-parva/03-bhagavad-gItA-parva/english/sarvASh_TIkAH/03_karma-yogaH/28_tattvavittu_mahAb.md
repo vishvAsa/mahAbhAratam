@@ -35,3 +35,13 @@ realises : 'The Strands are at their \[respective\] purposes' And hence he is no
 सज्जते is attached.Commentary He who knows the truth that the Self is entirely distinct from the three Gunas and actions does not become attached to the actions. He who knows the truth about the classification of the Gunas and their respective functions understands that the alities as senseorgans move amidst the alities as senseobjects. Therefore he is not attached to the actions. He knows; I am Akarta -- I am not the doer.
 (Cf.XIV.23).
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But he who knows, O mighty-armed one, the truth as to the differentiation of the senses (Gunas) and their functions (from the Self)—he knowing that the Gunas or senses, rest in the Gunas or sense-objects, is not attached.
+</details>
+
+<details><summary>Telang</summary>
+
+But he, O you of mighty arms! who knows the truth about the difference from qualities and the difference from actions, forms no attachments, believing that qualities deal with qualities.
+</details>

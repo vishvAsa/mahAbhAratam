@@ -28,3 +28,8 @@ title = "25 ध्यानेनात्मनि पश्यन्ति"
 साक्षादशक्तानामपिं तत्तदुपायज्ञानादिप्रदर्शनार्थमवस्थाभेदमाश्रित्यान्य
 इत्याद्युक्तमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But the rest (men) who cannot thus know, hear (learn) from others and contemplate, and even those devoted to learning and the knowledge by study surely cross over death (Samsâra.)
+</details>

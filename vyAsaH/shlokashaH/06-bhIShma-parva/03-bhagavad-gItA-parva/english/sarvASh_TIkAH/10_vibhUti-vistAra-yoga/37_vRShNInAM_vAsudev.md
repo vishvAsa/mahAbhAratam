@@ -35,3 +35,13 @@ among the sages I am Vyasa; among the Poets I am Usanas, the poet.
 पाण्डवानाम् among the Pandavas; धनञ्जयः Dhananjaya; मुनीनाम् among the sages; अपि also; अहम् I; व्यासः Vyasa; कवीनाम् among poets; उशनाः
 Usanas; कविः the poet.Commentary Vrishnis are Yadavas or the descendants of Yadu. I am the foremost among them.Usanas is Sukracharya; the preceptor of the demons.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Vrishnis I am Vāsudeva, of the Pāṇḍavas I am Dhananjaya (Arjuna), of sages I am Vyāsa, of seers I am the seer Ushanas.
+</details>
+
+<details><summary>Telang</summary>
+
+I am Vâsudeva among the descendants of Vrishni, and Arguna among the Pândavas. Among sages also, I am Vyâsa; and among the discerning ones, I am the discerning Usanas.
+</details>

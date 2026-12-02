@@ -18,3 +18,8 @@ title = "12 तत्रैकाग्रम् मनः"
 'established a firm seat,' a seat made of wood or similar material,
 which is neither too high nor too low; which is covered with cloth, deer-skin and Kusa grass in the reverse order; seated on it in a way which promotes the serenity of mind; having the mind concentrated on Yoga; and holding the activities of the mind and senses in check in all ways - he should practise 'Yoga', i.e., practise the vision of the self for 'the purification of the self,' i.e., to end his bondage.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'There into the seat, let one enter and let the mind be made one-pointed, restraining all activities of the mind and the senses, and let concentration be practised, for ātma-purification.
+</details>

@@ -36,3 +36,13 @@ title = "21 अमी हि"
 महर्षिसिद्धसङ्घाः bands of great Rishis and Siddhas; स्तुवन्ति paise;
 त्वाम् Thee; स्तुतिभिः with hymns; पुष्कलाभिः complete.Commentary Pushkalabhih means complete or wellworded praises or praises full of deep meanings.Great sages like Narada and perfected ones like Kapila praise Thee with inspiring hymns.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, these hosts of gods are entering into You, some being frightened are praising You with joined palms, while the bands of great sages and perfected souls, uttering the word 'peace', are praising You with numerous hymns.
+</details>
+
+<details><summary>Telang</summary>
+
+For here these groups of gods are entering into you. Some being afraid are praying with joined hands, and the groups of great sages and Siddhas are saying 'Welfare!' and praising you with abundant (hymns) of praise.
+</details>

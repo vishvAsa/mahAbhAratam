@@ -40,3 +40,13 @@ women; वैश्याः Vaisyas; तथा also; शूद्राः Sudr
 Devotion is everything. The Gopis attained Me through their devotion.
 Kamsa and Ravana attained Me through fear. Sisupala reached Me through hatred. Narada; Dhruva; Akrura; Suka; Sanatkumara and others attined Me through their devotion. Nandan; a man of low caste but a great devotee of Lord Siva; had direct vision of the Lord in Chidambaram in South India. Raidas; a cobbler; was a great devotee. In the spiritual life or in the Adhyatmic sphere all the external distinctions of caste; colour and creed disappear altogether. Shabari; though a Bhilni (a tribe) by birth; was a great devotee of Lord Rama.Hindu scriptures are full of such instances. Hinduism does not restrict salvation to any one group or section of humanity. All can attain God if they have devotion.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even they who are of sinful birth, women, Vaishyas, as also Sudras, taking refuge in Me, verily attain the highest goal.
+</details>
+
+<details><summary>Telang</summary>
+
+For, O son of Prithâ! even those who are of sinful birth, women, Vaisyas; and Sûdras likewise, resorting to me, attain the supreme goal.
+</details>

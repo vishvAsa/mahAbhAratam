@@ -36,3 +36,13 @@ title = "42 सङ्करो नरकायैव"
 कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि
 verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The mixture of castes in the family only leads its destroyers to hell; their ancestors fall (from heaven), for they are deprived of the offerings of funeral cakes and drink.
+</details>
+
+<details><summary>Telang</summary>
+
+In consequence of the predominance of impiety, O Krishna! the women of the family become corrupt; and the women becoming corrupt, O descendant of Vrishni! intermingling of castes results; that intermingling necessarily leads the family and the destroyers of the family to hell; for when the ceremonies of (offering) the balls of food and water (to them) fail, their ancestors fall down (to hell).
+</details>

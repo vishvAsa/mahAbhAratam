@@ -11,3 +11,8 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 
 ॥6.27॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Supreme bliss verily comes to this Yogi who is of perfectly tranquil mind, in whom Rajas is calmed, who firmly stands in Brahman and is free from all evil.
+</details>

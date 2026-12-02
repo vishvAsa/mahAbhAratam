@@ -37,3 +37,13 @@ alone; अतः ऊर्ध्वम् hereafter; न not; संशयः do
 Give up entirely all thoughts of sensual objects. Fix in Me thy intellect also -- the faculty which resolves and determines.What will be the result then Thou shalt undoubtedly live in Me as Myself. O Arjuna;
 of this there is no doubt whatsoever.The Yoga of meditation is described in this verse. (Cf.VIII.7X.9XI.34XVIII.65)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fix your mind on Me alone, let your intellect rest in Me, you will live in Me alone hereafter; there is no doubt (about it).
+</details>
+
+<details><summary>Telang</summary>
+
+Place your mind on me only; fix your understanding on me. In me you will dwell hereafter, (there is) no doubt.
+</details>

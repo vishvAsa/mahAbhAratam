@@ -33,3 +33,8 @@ title = "01 श्री भगवानुवाच"
 ज्ञातुम्स्वयमेवात्मनाऽऽत्मानं वेत्थ त्वं 10।15 इति वक्ष्यमाणत्वादिति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: With the mind wholly clinging to Me, O Partha, practising Yoga and dependent upon Me, listen thou to that by which thou shalt know Me entirely and without doubt.
+</details>

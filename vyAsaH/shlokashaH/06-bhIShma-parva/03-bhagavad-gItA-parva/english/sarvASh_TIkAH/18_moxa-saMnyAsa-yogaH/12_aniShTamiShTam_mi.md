@@ -38,3 +38,13 @@ they are rorn into the human kingodm. These distinctions of good; evil and mixed
 after death he is not born again. The actions that are performed without any desire for the reward can bring no bondage to the man at any time.He who has surrendered the fruits of all his works to the Lord is free from the bondage of Karma. Some kind of action is inevitable and natural to all beings; but the man of renunciation abandons the fruits of actions.Phalam Fruit This is caused by the operation of various external factors. This is brought forth by Avidya (ignornace). It is like jugglery and very delusive. The term Phala denotes something that ickly passes away; something not real; not solid.Karma Action Virtue and vice.Anishtam Disagreeable or evil; such as hell; the animal kingdom;
 etc.Ishtam Wished or agreeable or good.Misram Good and evil mixed together the human birth.Only the unenlightened who have not renounced the fruits of actions reap these three sorts of fruits. The real Sannyasins who belong to the highest order of Sannyasa (Paramahamsa Parivrajakas) who are ever engaged in meditation on the pure; immortal Self; who are solely devoted to Selfknowledge; and who rest in their own essential nature as ExistenceKnowledgeBliss Absolute do not reap any fruits as the fire of Selfknowledge has burnt ignorance and its effects which are the seeds of Samsara.Only a liberated sage who has attained knowledge of the Self and who has no identification with the body can totally relinish all actions. He knows that the Self is beyond all actions and that action is attributed to the Self by ignorance. The ignorant man who identifies himself with the body cannot abandon actions. He thinks that he is the agent or the doer of all actions and expects to attain the fruits of his actions and so he is born again and again in this world to reap the fruits of these actions.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The threefold fruit of action—disagreeable, agreeable and mixed—accrues to non-relinquishers after death, but never to relinquishers.
+</details>
+
+<details><summary>Telang</summary>
+
+The threefold fruit of action, agreeable, disagreeable, and mixed, accrues after death to those who are not possessed of abandonment, but never to renouncers.
+</details>

@@ -34,3 +34,8 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 विभूतिभिः by glories; लोकान् worlds; इमान् these; त्वम् Thou; व्याप्य
 having pervaded; तिष्ठसि existest.No Commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, You alone can fully tell about Your divine glories, through which pervading all these worlds You exist.
+</details>

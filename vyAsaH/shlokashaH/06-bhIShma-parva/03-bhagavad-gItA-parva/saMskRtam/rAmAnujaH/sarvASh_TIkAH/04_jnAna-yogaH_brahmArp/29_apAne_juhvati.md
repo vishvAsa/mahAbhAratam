@@ -18,3 +18,8 @@ title = "29 अपाने जुह्वति"
 (Panca-Maha-Yajna), as alluded to in 'Creating men along with the sacrifices' (3.10). Because of this only, their sins are done away with.
 Those who are engaged in Karma Yoga by sustaining their bodies only by the ambrosia of sacrificial remains will go to the eternal Brahman. 'Go to Brahman' here means realise the self which has Brahman for Its soul.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+29½. 'Others, the practicers of prāṇāyāma,footnote{The controlling and regulation of breath. See Yoga Sūtra I-34, and Haṭha-yoga-pradīpika and other works on Yoga. Prāṇa is not mere breath, but life-breath, or vital energy having intimate relation with mind, nerve-force and all forces which direct organic processes. It is called by various names, animal magnetism, aura, odic force etc).} observing food-restrictions, sacrifice prāṇa in apāna, apāna in prāṇa, and restraining both the currents, prāṇa and apāna, sacrifice prāṇa in prāṇa.'
+</details>

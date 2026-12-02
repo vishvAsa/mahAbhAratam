@@ -38,3 +38,13 @@ the Lord says in this verse that the knowable has hands and feet everywhere; etc
 (the knower of the field) is not affected by the superimposed world;
 body; senses; mind and the lifeforce. There is only one common consciousness is eternal; selfluminous and allpervading. That common consciousness is Para Brahman.The body; mind; senses and the lifeforce are by nature insentient. But they are moved by Brahman to action. They act on account of the mere presence of Brahman or the knower of the field. (The limiting adjuncts are illusory.) Hence they put on the semblance of consciousness; just as the iron piece puts on the semblance of a magnet when it is in the presence of a magnet.The whole world is superimposed on Brahman like the snake on the rope. This is called Adhyaropa. It is sublated by the method (Yukti) of Apavada (negation or denial).This verse is taken from the Svetasvataropanishad 3.16.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is manifest in the functions of the various sense-organs, yet bereft of all sense-organs, unattached, yet sustaining everything, without attributes, yet the protector of the qualities.
+</details>
+
+<details><summary>Telang</summary>
+
+It has hands and feet on all sides, it has eyes, heads, and faces on all sides, it has ears on all sides, it stands pervading everything in the world.
+</details>

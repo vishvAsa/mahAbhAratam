@@ -31,3 +31,8 @@ title = "11 देवान्भावयतानेन ते"
 'For I am the only enjoyer and the only Lord of Sacrifices' (9.24).
 Worshipped by sacrifices, may these gods, who have Me as their Self, nourish you with food, drink etc., which are reired also for their worship. Thus, supporting each other, may you attain the highest good called Moksa (release).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By this (yajña), serve the devas;footnote{The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'} let the devasfootnote{The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'} serve you. Reciprocating services (thus), you will attain the highest good.'
+</details>

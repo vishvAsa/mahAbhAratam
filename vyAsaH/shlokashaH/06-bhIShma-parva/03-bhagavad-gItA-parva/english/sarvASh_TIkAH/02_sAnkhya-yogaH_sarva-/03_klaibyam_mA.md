@@ -36,3 +36,13 @@ Shirking off the petty weakness of heart, arise, O scorcher of the foes
 हृदयदौर्बल्यम् weakness of the heart; त्यक्त्वा having abandoned;
 उत्तिष्ठ stand up; परन्तप O scorcher of the foes.No commentary.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Yield not to unmanliness, O Pārtha, it is not worthy of you; shaking off this mean faint-heartedness, arise, O scorcher of foes.
+</details>
+
+<details><summary>Telang</summary>
+
+Cast off this base weakness of heart, and arise, O terror of (your) foes!
+</details>

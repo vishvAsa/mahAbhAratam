@@ -21,3 +21,8 @@ title = "15 पश्यामि देवांस्तव"
 
 11.15 Arjuna said O Lord! I behold in Your body all gods and all classes of living beings as also Brahma, the four-faced ruler of the cosmic egg. So too Siva (Isa) who is seated in the lotus-seated Brahma, meaning that Siva abides by the directions of Brahma. So also all the seers of whom the divine seers are the foremost; and lustrous snakes like Vasuki, Taksaka etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I see, Lord! all the Gods in Thy Frame, and likewise all the diverse hosts of beings; Brahmā, and Īśa who is seated in Brahmā; all the Rishis and all the shining races of serpents'.
+</details>

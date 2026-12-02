@@ -38,3 +38,16 @@ having spoken; स्वकम् His own; रूपम् form; दर्शय
 आश्वासयामास consoled; च and; भीतम् who was terrified; एनम् him; भूत्वा
 having become; पुनः again; सौम्यवपुः of gentle form; महात्मा the greatsouled One.Commentary His own form His form as the son of Vasudeva.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said :
+
+Speaking thus to Arjuna, Vāsudeva (Krishna) again showed His own form; the great soul again cheered up the frightened (Arjuna), assuming His benign body.
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Having thus spoken to Arguna, Vâsudeva again showed his own form, and the high-souled one becoming again of a mild form, comforted him who had been affrighted.
+</details>

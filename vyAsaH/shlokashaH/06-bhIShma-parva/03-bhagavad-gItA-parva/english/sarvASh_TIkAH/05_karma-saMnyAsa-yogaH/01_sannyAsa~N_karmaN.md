@@ -36,3 +36,16 @@ again; योगम् Yoga; च and; शंससि (Thou) praisest; यत्
 better; एतयोः of these two; एकम् one; तत् that; मे to me; ब्रूहि tell;
 सुनिश्चितम् conclusively.Commentary Thou teachest renunciation of actions and also their performance. This has confused me. Tell decisively now which is better. It is not possible for a man to resort to both of them at the same time. Yoga here means Karma Yoga. (Cf.III.2)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: O Krishna, You teach renunciation of actions and again action; tell (me) decisively that one of the two which is good for me.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+O Krishna! you praise renunciation of actions and also the pursuit (of them). Tell me determinately which one of these two is superior.
+
+The Deity said: Renunciation and pursuit of action are both instruments of happiness. But of the two, pursuit of action is superior to renunciation of action.
+</details>

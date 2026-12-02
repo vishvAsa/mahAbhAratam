@@ -13,3 +13,8 @@ title = "30 प्रकृत्यैव च"
 स आत्मानमकर्तारं पश्यतीति कश्चिदन्वयमाह; तदसत् तथाशब्दवैयर्थ्यापत्तेरिति
 भावेनान्यथाऽऽह -- **आत्मानं चे**ति। स पश्यति परमेश्वरम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When he properly perceives the separateness of souls from each other and from Hari, and the soul’s abiding in the One (i.e., in Hari alone) and from Him alone the expansion,—he then attains to Brahman.
+</details>

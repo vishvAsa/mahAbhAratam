@@ -37,3 +37,13 @@ and; रमन्ति (they) are delighted; च and.Commentary The characteris
 According to another interpretation; all his senses (which function because of the Prana); such as the eye are absorbed in Him. He takes immense delight in talking about Him; about His supreme wisdom; power;
 might and other attributes. He has completely dedicated himself to the Lord.He feels intense satisfaction and is delighted as if he is in the company of his Beloved (God). The Purana says; The sum total of the sensual pleasures of this world and also all the great pleasures of the divine regions (heavens) are not worth a sixteenth part of that bliss which proceeds from the eradication of desires and cravings. (Cf.XII.8)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With their mind and senses directed to Me, explaining Me to each other, and talking of Me—they are always pleased and happy.
+</details>
+
+<details><summary>Telang</summary>
+
+(Placing their) minds on me, offering (their) lives to me, instructing each other, and speaking about me, they are always contented and happy.
+</details>

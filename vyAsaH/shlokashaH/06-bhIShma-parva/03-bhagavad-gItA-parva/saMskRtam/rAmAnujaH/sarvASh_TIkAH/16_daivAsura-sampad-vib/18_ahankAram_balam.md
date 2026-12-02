@@ -18,3 +18,8 @@ title = "18 अहङ्कारम् बलम्"
 'Because I am so, everything is fulfilled by my mere desire.' 'Wrath consits in conceiving, 'I shall slay those who cause evil to me.' Thus,
 depending on themselves, they evince malice towards Me, the Supreme Person abiding in their own bodies as well as in the bodies of others; and they hate Me. They endeavour to invent fallacious arguments against My existence, and being unable to tolerate Me, they perform all acts like sacrifices etc., depending only on their egoism.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Espoused to self-hood, strength, consequence, lust and wrath, do they in malice antagonize Me in their own and others' bodies'
+</details>

@@ -46,3 +46,8 @@ title = "16 नासतो विद्यते"
 **अन्त** इति। निर्णयोऽनादिनित्यत्वावधारणम्। अपव्याख्यानं त्वन्यत्र
 निराकृतम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(a) From unrighteousness results no happiness (good), (just as) from righteousness results nothing miserable (bad) ; of both these (facts) the conclusion (truth) as handed down is actually observed by those who have seen the Truth.
+</details>

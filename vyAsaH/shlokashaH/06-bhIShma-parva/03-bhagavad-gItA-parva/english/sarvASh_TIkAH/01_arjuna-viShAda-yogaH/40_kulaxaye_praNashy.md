@@ -39,3 +39,13 @@ spirituality; नष्टे being destroyed; कुलम् कृत्स�
   
 Commentary Dharma -- the duties and ceremonies practised by the family in accordance with the injunctions of the scriptures.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With the destruction of the family the time-honoured family traditions are lost; and when the traditions are lost, unrighteousness overtakes the whole family.
+</details>
+
+<details><summary>Telang</summary>
+
+On the extinction of a family, the eternal rites of families are destroyed. Those rites being destroyed, impiety predominates over the whole family.
+</details>

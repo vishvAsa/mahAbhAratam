@@ -19,3 +19,16 @@ title = "08 आयुःसत्त्वबलारोग्यसुखप�
 निर्वृत्तपाकाश्चिरकालं देहे गुणप्रदा इत्यर्थः। असम्भवपरिहाराय तानुदाहरति
 **तथा ही**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The foods which promote vitality, good-nature (purity of mind), strength, health, happiness, and pleasure,—foods which are delicious, soft, substantial, and agreeable, are dear to Sâtvikâs.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+स्थराः स्थिरगुणाः घृतादयः . कट्वादीनामप्यारोग्यरसाद्यर्थत्वेन सात्त्विकत्वमेव . रस्यादीनामपि राजसत्त्वमनारोग्यादिहेतुत्वे . "दुःख शोकामयप्रदाः" इत्युक्तेः . सत्त्वं साधुभावः . भवति हि सोऽपि शुच्यन्नात् .  
+"हृद्यं पश्चान्मनोहारि प्रियं तत्कालसौख्यदम् .  
+सुखं तु दीर्घसुखदं रस्यमभ्याससौख्यदम् .."  
+इति शब्दनिर्णये .. ८ ..
+</details>

@@ -36,3 +36,17 @@ Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \
 with (his) head; देवम् the God; कृताञ्जलिः with joined palms; अभाषत
 spoke.Commentary Tatah Then; having seen the Cosmic Form.Arjuna joined his palms in order to do prostration to the Cosmic Form. The great hero had attained true humility which the bowed head and joined palms represented; and which is the essential ingredient of devotion.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then Dhananjaya, filled with wonder and his hairs standing on end, bowing his head before the Lord said with joined palms.
+</details>
+
+<details><summary>Telang</summary>
+
+Then Dhanañgaya filled with amazement, and with hair standing on end, bowed his head before the god, and spoke with joined hands. [^telang_11_p3_n1] [^telang_11_p3_n2]
+
+[^telang_11_p3_n1]: Cf. p. 90 supra. Sankara explains it as meaning 'pervading everything.' The expression occurs in the Nrisimha-tâpinî-upanishad, p. 50, where it is said, 'as, without organs, it sees, hears, goes, takes from all sides and pervades everything, therefore it has faces on all sides.'
+
+[^telang_11_p3_n2]: Gods, manes, men, and so forth.
+</details>

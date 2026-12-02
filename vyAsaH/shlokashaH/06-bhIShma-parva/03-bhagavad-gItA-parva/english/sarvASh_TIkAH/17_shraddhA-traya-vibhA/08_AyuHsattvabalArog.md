@@ -45,3 +45,13 @@ oleaginous; स्थिराः substantial; हृद्याः agreeable; 
 almonds; green Dal; barley; Parwal; Torai; Karela; plantains; etc.; are Sattvic. Abandon fish; meat; liors; eggs; etc.; ruthlessly if you want to increase Sattva and attain Selfrealisation. The mind is formed of the subtle portion of the food. जैसा अन्न वैसा मन As is the food so is the mind says a Hindi proverb. If you take Sattvic food; the mind also will be Sattvic. The seven elements (Dhatus) of the body (Chyle; blood;
 flesh; fat; bone; marrow and semen) are formed out of food.Ideas or concepts are generated in the mind corresponding to these seven elements. As is the constitution of these elements; so is the constitution of the mind. Just as water is rendered hot when the pot that contains it is placed over the fire; so also the nature and constitution of the mind is according to the nature and constitution of the food or the seven elements.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The foods that augment life, energy, strength, health, happiness and joy, and which are savoury, oleaginous, nourishing and agreeable, are liked by the Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+The kinds of food which increase life, energy, strength, health, comfort, and relish, which are savoury, oleaginous, full of nutrition, and agreeable, are liked by the good.
+</details>

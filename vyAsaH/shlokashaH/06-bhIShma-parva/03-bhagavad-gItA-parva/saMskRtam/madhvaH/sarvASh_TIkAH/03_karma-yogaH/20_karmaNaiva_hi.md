@@ -72,3 +72,16 @@ title = "20 कर्मणैव हि"
 सङ्ग्रहः। पूर्ववदर्थः। अज्ञानां सम्यग्ज्ञानायोग्यानाम्। उपसंहरति **अत**
 इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Only with the performance of duties also, Janaka and others, it is well-known, attained to the wished-for end; besides, properly looking at the least to the guidance of the world, it is fit that thou dost thy duty.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"सहैव कर्मणा सिद्धिमास्थिता जनकादयः .  
+ज्ञाननिष्ठा अपि ततः कार्यं वर्णाश्रमोचितम् .." इति च .  
+"अज्ञानां ज्ञानदं कर्म ज्ञानिनां लोकसङ्ग्रहात् .  
+अद्धैव तुष्टिदं मह्यं सा मुक्तानन्दपूर्तिदा .. २० .. २१ ..
+</details>

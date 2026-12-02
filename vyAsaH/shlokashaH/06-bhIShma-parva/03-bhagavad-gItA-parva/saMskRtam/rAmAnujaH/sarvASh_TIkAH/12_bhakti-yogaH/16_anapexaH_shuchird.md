@@ -18,3 +18,8 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 'indifferent', i.e., not interested in matters other than those enjoined by the Sastras; who is free from 'agony', i.e., of pain caused by heat,
 cold, contact with coarse things etc., which are inevitably associated with the performance of rites prescribed by the Sastras; who renounces all 'undertakings,' i.e., who renounces all undertakings except those demanded by the Sastras - the devotee who is like this is dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Desireless, pure, proficient, unconcerned, unafflicted, surceasing from all undertakings,—that Bhakta is dear to Me.’
+</details>

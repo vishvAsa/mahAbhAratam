@@ -11,3 +11,8 @@ title = "22 अदेशकाले"
 
 ॥17.22॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What is given at an improper place and time to unworthy recipients, without courtesy and in utter disregard—that gift is declared Tâmasa.
+</details>

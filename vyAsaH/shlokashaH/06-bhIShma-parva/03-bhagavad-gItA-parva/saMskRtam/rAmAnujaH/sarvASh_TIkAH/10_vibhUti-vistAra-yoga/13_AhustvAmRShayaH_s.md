@@ -32,3 +32,8 @@ Those who know the Vedas and those who know the self declare the great-minded Kr
 (Ma. Bha. Sabha., 38.23). And you yourself say so in the passage beginning with 'Earth, water, fire, ether, mind, intellect and Ahankara
 - this Prakrti, which is divided eightfold, is Mine' (7.4) and ending with 'I am the origin of all; from Me proceed everything' (10.8).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+So do declare Thee, all the Rishis, and Devarshi Nārada, Asita, Devala, Vyāsa (etc). Thyself hast (so) declared to Me.’
+</details>

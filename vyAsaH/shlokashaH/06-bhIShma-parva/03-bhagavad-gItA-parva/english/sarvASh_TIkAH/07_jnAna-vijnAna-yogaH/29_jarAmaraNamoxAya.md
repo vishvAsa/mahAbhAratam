@@ -36,3 +36,13 @@ and all about actions. \[They know Brahman as being all the individual entities 
 Brahman; तत् that; विदुः know; कृत्स्नम् the whole; अध्यात्मम् knowledge of the Self; कर्म action; च and; अखिलम् whole.Commentary They attain to the full knowledge of the Self or perfect knowledge of Brahman. They attain to the Bhuma or the Highest or the Unconditioned. All their doubts are totally destroyed. They fully realise now; All is Vaasudeva.
 All indeed is Brahman. There is no such thing as diversity.They are not rorn here and have thus conered old age and death. They are liberated here and now.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who strive for freedom from decay and death, taking refuge in Me, know that Brahman, all about the embodied self and action in its entirety.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who, resting on me, work for release from old age and death, know the Brahman, the whole Adhyâtma, and all action.
+</details>

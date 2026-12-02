@@ -36,3 +36,13 @@ deluded; जन्मनि जन्मनि in birth after birth; माम�
 These people get Nikrishtatama Yonis (the lowest wombs).They do not reach Me as their minds are filled with impurities; as they do not tread the path of righteousness in accordance with the injunctions of the scriptures. The diabolical nature is inimical to spiritual progress.
 Therefore; you will have to annihilate the evil tendencies by cultivating divine alities and the practice of regular meditation. Then and only then will you attain liberation.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Obtaining demoniac bodies, and deluded birth after birth, far from attaining Me, O son of Kunti, they fall into still lower conditions.
+</details>
+
+<details><summary>Telang</summary>
+
+Coming into demoniac wombs, deluded in every birth, they go down to the vilest state, O son of Kuntî! without ever coming to me.
+</details>

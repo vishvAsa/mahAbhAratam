@@ -20,3 +20,10 @@ title = "40 नमः पुरस्तादथ"
 
 11.40 You, of infinite prowess and measureless heroic action, pervade all beings as their very Self and therefore, are, in reality all of them. Terms, naming all other entities, are truly naming You; for they, both sentient as well as non-sentient, constitute Your body, and as such are just Your modes. Therefore You alone, having them all as Your modes, are signified by all terms standing for them. In the texts, 'O by You of infinite form, is the cosmos pervaded' (11.38) and 'You pervade all, and hence are all' (11.40), it is clearly stated that the pervasion as the Self is the only rationale for speaking of them as one with You, in the sense of co-ordinate predication as in the text, 'You are the imperishable and also being and non-being' (11.37) and 'You are Vayu, Yama and Agni' (11.39).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+39-39½. 'Homage, homage to Thee! a thousand times again and again homage, homage to Thee; homage before, and homage behind to Thee; homage to Thee, O All,footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.} from every side'.
+
+'O Infinite Energy! of infinite prowess art Thou. Thou dost interpenetrate all things. So art Thou the All'.footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.}
+</details>

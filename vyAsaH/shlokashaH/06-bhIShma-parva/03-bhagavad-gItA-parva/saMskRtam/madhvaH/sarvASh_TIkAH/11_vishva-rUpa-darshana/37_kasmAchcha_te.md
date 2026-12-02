@@ -25,3 +25,8 @@ title = "37 कस्माच्च ते"
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And why should they not bow to Thee, O perfect Lord—Thee, the most exalted, the first Maker even of Brahma; Infinite, God of gods, the abiding place of the world; Thou art the Akshara (imperishable) which is far higher than the world of Sat and Asat.
+</details>

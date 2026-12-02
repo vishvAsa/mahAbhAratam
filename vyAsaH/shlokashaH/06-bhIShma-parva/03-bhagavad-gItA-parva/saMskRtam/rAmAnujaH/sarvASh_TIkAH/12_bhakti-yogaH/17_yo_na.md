@@ -21,3 +21,8 @@ title = "17 यो न"
 'grieved' by common sorrows which cause grief among men, as the loss of wife, son, fortune etc.; who 'does not desire' anything like wife, son,
 fortune etc.; not already acired by him; who 'renounces good and evil,' i.e., who renounces both merit and demerit because, like demert, merit also causes bondage, there being no difference between them in this respect - he who is like this and devoted to Me is dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Who exults not, hates not, grieves not, craves not, the renouncer of good and evil, that Bhakta is dear to Me.'
+</details>

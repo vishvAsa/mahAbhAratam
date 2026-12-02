@@ -35,3 +35,13 @@ mind; निर्दोषम् spotless; हि indeed; समम् eal; ब
 therefore; ब्रह्मणि in Brahman; ते they; स्थिताः are established.Commentary When the mind gets rooted in eanimity or evenness or eality; when it is always in a balanced state; one coners birth and death. Bondage is annihilated and freedom is attained by him. When the mind is in a perfectly balanced state he overcomes Brahman Himself;
 i.e.; realises Brahman.Brahman is ever pure and attributeless and so He is not affected even though He dwells in an outcaste; dog; etc. So He is spotless. He is homogeneous and one; as He dwells eally in all beings.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even here is the relative existence conquered by them whose mind rests in equality; for Brahman is even and faultless, therefore are they established in Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+Even here, those have conquered the material world, whose mind rests in equability; since Brahman is free from defects and equable, therefore they rest in Brahman.
+</details>

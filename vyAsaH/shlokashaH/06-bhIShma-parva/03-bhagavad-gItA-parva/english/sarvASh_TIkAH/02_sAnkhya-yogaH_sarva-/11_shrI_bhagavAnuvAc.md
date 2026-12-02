@@ -36,3 +36,15 @@ grieve not; पण्डिताः the wise.Commentary -- The philosophy of th
 They will not grieve for the living or for the dead because they know well that the Self is immortal and that It is unborn. They also know that there is no such a thing as death; that it is a separation of the astral body from the physical; that death is nothing more than a disintegration of matter and that the five elements of which the body is composed return to their source. Arjuna had forgotten the eternal nature of the Soul and the changing nature of the body. Because of his ignorance; he began to act as if the temporary relations with kinsmen;
 teachers; etc.; were permanent. He forgot that his relations with this world in his present life were the results of past actions. These; when exhausted; end all relationship and new ones ones crop up when one takes on another body.The result of past actions is known as karm and that portion of the karma which gave rise to the present incarnation is known as prarabdha karma.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said:
+
+You have been sorrowing for those who should not be grieved for, and (yet) you are talking learned words. The learned grieve neither for the dead nor for the living.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: You have grieved for those who deserve no grief, and you talk words of wisdom. Learned men grieve not for the living nor the dead.
+</details>

@@ -37,3 +37,13 @@ greed; तस्मात् therefore; एतत् this; त्रयम् th
 devotion and knowledge. When these evil modifications of the mind arise in it; man loses his balance or poise and discrimination and commits various evil actions.Lust; anger and greed denote selfblindness and ignorance; for there are no Vasanas; wants; anger; or greed in Brahman or the pure immortal Self.Narakasya dvaram The gate to hell The gate leading to hell. The self is destroyed by merely entering at the gate;
 i.e.; it is not fit to do any right exertion to attain the goal of life.As this gate causes selfdestruction; let everyone renounce these three. (Cf.III.47)In the next verse the man who has abandoned these three evils is highyl eulogised.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There are three types of gates to hell destructive of the self—lust, anger and greed; therefore these three should be shunned.
+</details>
+
+<details><summary>Telang</summary>
+
+Threefold is this way, to hell,-- ruinous to the self,--lust, anger, and likewise avarice; therefore one should abandon this triad.
+</details>

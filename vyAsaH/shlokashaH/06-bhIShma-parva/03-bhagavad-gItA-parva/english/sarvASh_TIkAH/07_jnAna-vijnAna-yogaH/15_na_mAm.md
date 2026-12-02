@@ -37,3 +37,13 @@ deprived of knowledge; आसुरम् belonging to demons; भावम् n
 आश्रिताः having taken to.Commentary These three kinds of people have no discrimination between right and wrong; the Real and the unreal. They commit murder; robbery; theft and other kinds of atrocious actions. They speak untruth and injure others in a variety of ways. Those who follow the ways of the demons take the body as the Self like Vivochana and worship it with flowers; scents; unguents; nice clothes and palatable foods of various sorts. They are deluded souls. They try to nourish their body and do various sorts of evil actions to attain this end.
 Therefore they do not worship Me. Ignorance is the root cause of all these evils. (Cf.XVI.16and20)
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Wretches among men, the wicked and the ignorant do not take refuge in Me, being deprived of discrimination by Māyā, and betaking themselves to demoniac attitude.
+</details>
+
+<details><summary>Telang</summary>
+
+Wicked men, doers of evil (acts), who are deluded, who are deprived of their knowledge by (this) delusion, and who incline to the demoniac state of mind, do not resort to me.
+</details>

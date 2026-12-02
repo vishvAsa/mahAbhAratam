@@ -11,3 +11,8 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 
 ॥17.15॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Words that give no cause for agitation to another, harmless, truthful, pleasant and beneficial, the constant study of the Vedas, constitute what is called the Tapas in speech.
+</details>

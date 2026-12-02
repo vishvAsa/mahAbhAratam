@@ -23,3 +23,8 @@ title = "38 धूमेनाव्रियते"
 सङ्कुचितो व्यापाराक्षम इति यावत्। उल्बो गर्भवेष्टनम्। कामेनावृतो जीवो
 नेश्वरादिज्ञाने क्षम इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+As flame is surrounded by smoke, as a mirror is covered with dust, as an embryo is wrapped in amnion, so this is enveloped by it (desire).
+</details>

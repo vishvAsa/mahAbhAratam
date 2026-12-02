@@ -15,3 +15,9 @@ title = "09 अथ चित्तम्"
 
 12.9 Atha etc. to cause the mind \[to enter into the Lord\] is hard to achieve without the descent of the Lord's Grace with greater force, and without the favour of the revered preceptors, pleased \[by services etc.\] for a considerable period of time. Hence, practice \[is prescribed\].
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथावेशयितुं चित्तं न शक्नोषि मयि स्थिरम् ।  
+अभ्यासयोगेन ततो मामिच्छाप्तुं धनञ्जय ॥ ९ ॥
+</details>

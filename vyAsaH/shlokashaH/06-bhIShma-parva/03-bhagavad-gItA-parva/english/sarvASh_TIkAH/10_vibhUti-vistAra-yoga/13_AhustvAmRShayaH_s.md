@@ -41,3 +41,9 @@ all-manifesting First-God. You too say so to me.
 व्यासः Vyasa; स्वयम् Thyself; च and; एव even; ब्रवीषि (Thou) sayest; मे
 to me.Commentary Rishi is a holy sage of disciplined mind and senses.Devarshi A divine sage more highly evolved than a Rishi.
 </details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+You are the supreme Brahman, the supreme goal, the holiest of the holy. All sages, as well as the divine sage Nârada, Asita, Devala, and Vyâsa, call you the eternal being, divine, the first god, the unborn, the all-pervading.
+</details>

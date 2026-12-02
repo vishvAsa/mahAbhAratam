@@ -16,3 +16,8 @@ title = "11 कायेन मनसा"
 
 5.11 Renouncing attachment to heaven etc., the Yogins perform actions accomplishable by the body, the mind and the intellect for the purification of themselves, i.e., for annulling the bonds of his previous Karma which have afected the self and which involve the self in Samsara.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Unattached,—for sake of self-purification—, do the yogīs act,—by their body,—by the manasfootnote{See notes 2 and 3, p. 159.},—by the buddhi,footnote{See notes 2 and 3, p. 159.}—and even by the mere senses.
+</details>

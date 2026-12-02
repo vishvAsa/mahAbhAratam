@@ -18,3 +18,8 @@ title = "23 उदासीनवदासीनो गुणैर्यो"
 'The Gunas function in their effects like illumination etc., and so
 'rests unshaken,' i.e, does not act in accordance with the effects of the Gunas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Sitting unconcerned, whoso is by qualities not ruffled, whoso calmly reflects: "the qualities revolve," is not disturbed.'
+</details>

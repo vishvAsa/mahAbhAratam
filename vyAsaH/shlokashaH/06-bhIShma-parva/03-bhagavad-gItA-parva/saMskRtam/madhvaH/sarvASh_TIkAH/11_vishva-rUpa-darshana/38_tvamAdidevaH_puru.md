@@ -25,3 +25,8 @@ title = "38 त्वमादिदेवः पुरुषः"
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thou art the first of the gods, the ancient person; Thou art the highest support of this universe. Thou art the perfect Knower, what ought to be known, the highest effulgence. By Thee is pervaded the universe, O one of unlimited essence.
+</details>

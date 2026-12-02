@@ -35,3 +35,13 @@ or with the hope of recompense,or grudgingly - that may truly be said to be the 
 Rajasic; स्मृतम् is held to be.Commentary Charity or gift that is given in the hope that it will be returned in the future and praised in public or that the gift will bring some unseen reward or heavenly pleasure is passionate. If a man makes a gift to a Brahmana or a Sannyasin with the hope that all his sins will be washed away; this is also a Rajasic gift.
 If a man is grieved at heart after making the gift this is also a gift of passionate nature.
 </details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That gift, however, which is given with a view to receiving in return, or loooking for its fruit, or grudgingly, is said to be Rājasika.
+</details>
+
+<details><summary>Telang</summary>
+
+But that gift which is given with much difficulty, for a return of services, or even with an expectation of fruit, is said to be passionate.
+</details>

@@ -19,3 +19,8 @@ title = "02 श्री भगवानुवाच"
 पिण्डीकरणे मिश्रत्वादप्रतिपत्तिरेवेत्यत उक्तम् -- **विविच्ये**ति।
 प्रकरणशुद्ध्येत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And know Me alone as Kshetragna in all Kshetras, O Bharata, the knowledge of Kshetra and Kshetragna is concluded to be the knowledge of Me.
+</details>

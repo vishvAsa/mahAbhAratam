@@ -19,3 +19,8 @@ title = "15 सर्वेन्द्रियगुणाभासं"
 निर्गुणमचरमित्याद्युक्तमित्यत आह -- **इन्द्रिये**ति। आदिशब्दात्परं
 शब्देत्यध्याहार्यम्। पुरस्तात् द्वितीये।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+It is inside and outside all beings; it is unmoving as well as moving; being very subtle it is incomprehensible; it remains far and near.
+</details>

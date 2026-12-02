@@ -13,3 +13,8 @@ title = "49 असक्तबुद्धिः सर्वत्र"
 इति वाक्यशेषविरोधादिति भावेनान्यथा व्याचष्टे -- **नैष्कर्म्ये**ति।
 नैष्कर्म्यार्था सिद्धिर्नैष्कर्म्यसिद्धिः। सा च योगस्येत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With his Buddhi unattached everywhere, with his mind conquered and desires expelled, by means of sanyasa, he attains the highest siddhi necessary for Moksha.
+</details>

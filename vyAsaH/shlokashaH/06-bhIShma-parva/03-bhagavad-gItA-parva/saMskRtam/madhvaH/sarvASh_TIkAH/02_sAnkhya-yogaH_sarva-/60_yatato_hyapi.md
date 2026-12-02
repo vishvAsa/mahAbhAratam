@@ -25,3 +25,8 @@ title = "60 यततो ह्यपि"
 क्षोभणशीलानि न तेन विजितानीति भावः। पुरुषस्य इत्यनेनोभयत्रास्यान्वयं
 दर्शयति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Exert though he may, O Kunti's son, be he the learned, the turbulent senses of the person, indeed, carry his mind away.
+</details>

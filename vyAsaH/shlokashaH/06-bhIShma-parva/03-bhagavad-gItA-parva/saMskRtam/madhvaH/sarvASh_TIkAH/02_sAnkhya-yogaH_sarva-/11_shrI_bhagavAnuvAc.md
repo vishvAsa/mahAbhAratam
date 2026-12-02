@@ -45,3 +45,8 @@ title = "11 श्री भगवानुवाच"
 ते प्रज्ञावादाः अतो न भाषणीया इति। तथा चाशोच्याः कुतोऽवगन्तव्याः इति
 प्रश्नो वा आक्षेपो वा युज्यत एव।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said:—Thou hast grieved for those that should not be grieved for and yet speakest words of wisdom; the wise grieve not for the dead and (as) for the living.
+</details>
