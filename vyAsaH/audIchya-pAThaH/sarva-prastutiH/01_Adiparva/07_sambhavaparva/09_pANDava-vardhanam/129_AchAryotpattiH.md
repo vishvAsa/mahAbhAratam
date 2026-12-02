@@ -104,7 +104,7 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 4–5)</summary>
 
 (Sambhava Parva continued)
 </details>
@@ -148,6 +148,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–7)</summary>
+
+"Janamejaya said, 'O Brahmana, it behoveth thee to relate to me everything about the birth of Kripa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +211,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+How did he spring from a clump of heath?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामेकवसनां दृष्ट्‌वा गौतमोऽप्सरसं वने।  
@@ -245,6 +255,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 10–13)</summary>
+
+Whence also did he obtain his weapons?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,9 +336,9 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 14–17)</summary>
 
-"Vaisampayana said, 'Desirous of giving his grandsons a superior education, Bhishma was on the look-out for a teacher endued with energy and well-skilled in the science of arms.
+"Vaisampayana said, 'O king, the great sage Gautama had a son named Saradwat. This Saradwat was born with arrows (in hand). O oppressor of foes, the son of Gautama exhibited great aptitude for the study of the science of weapons, but none for the other sciences. Saradwat acquired all his weapons by those austerities by which Brahmanas in student life acquire the knowledge of Vedas. Gautama (the son of Gotama) by his aptitude for the science of weapons and by his austerities made Indra himself greatly afraid of him. Then, O thou of Kuru's race, the chief of the gods summoned a celestial damsel named Janapadi and sent her unto Gautama, saying, 'Do thy best to disturb the austerities of Gautama.' Repairing unto the charming asylum of Saradwat, the damsel began to tempt the ascetic equipped with bow and arrows. Beholding that Apsara, of figure unrivalled on earth for beauty, alone in those woods and clad in a single piece of cloth, Saradwat's eyes expanded with delight.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,11 +539,9 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 24–31)</summary>
 
-Deciding, O chief of the Bharatas, that none who was not possessed of great intelligence, none who was not illustrious or a perfect master of the science of arms, none who was not of godlike might, should be the instructor of the Kuru (princes), the son of Ganga, O tiger among men, placed the Pandavas and the Kauravas under the tuition of Bharadwaja's son, the intelligent Drona skilled in all the Vedas. Pleased with the reception given him by the great Bhishma, that foremost of all men skilled in arms, viz., illustrious Drona of world-wide fame, accepted the princes as his pupils. And Drona taught them the science of arms in all its branches. And, O monarch, both the Kauravas and the Pandavas endued with immeasurable strength, in a short time became proficient in the use of all kinds of arms.'
-
-"Janamejaya asked, 'O Brahmana, how was Drona born?
+At the sight of the damsel, his bow and arrows slipped from his hand and his frame shook all over with emotion; but possessed of ascetic fortitude and strength of soul, the sage mustered sufficient patience to bear up against the temptation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,11 +614,6 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-How and whence did he acquire his arms?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिजग्राह तान् सर्वान् शिष्यत्वेन महायशाः।  
@@ -651,11 +659,6 @@ How and whence did he acquire his arms?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-How and why came he unto the Kurus? Whose son also was he endued with such energy?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं समभवद् द्रोणः कथं चास्त्राण्यवाप्तवान्।  
@@ -683,7 +686,7 @@ _जनमेजयने पूछा—_ ब्रह्मन्! द्र�
 
 <details><summary>Ganguli</summary>
 
-Again, how was his son Aswatthaman, the foremost of all skilled in arms born? I wish to hear all this! Please recite them in detail.'
+The suddenness, however, of his mental agitation, caused an unconscious emission of his vital fluid.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -717,9 +720,9 @@ Again, how was his son Aswatthaman, the foremost of all skilled in arms born? I 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 33–47)</summary>
 
-"Vaisampayana said, 'There dwelt at the source of the Ganga, a great sage named Bharadwaja, ceaselessly observing the most rigid vows. One day, of old, intending to celebrate the Agnihotra sacrifice he went along with many great Rishis to the Ganga to perform his ablutions. Arrived at the bank of the stream, he saw Ghritachi herself, that Apsara endued with youth and beauty, who had gone there a little before. With an expression of pride in her countenance, mixed with a voluptuous languor of attitude, the damsel rose from the water after her ablutions were over. And as she was gently treading on the bank, her attire which was loose became disordered. Seeing her attire disordered, the sage was smitten with burning desire. The next moment his vital fluid came out, in consequence of the violence of his emotion. The Rishi immediately held it in a vessel called a drona. Then, O king, Drona sprang from the fluid thus preserved in that vessel by the wise Bharadwaja.
+Leaving his bow and arrows and deer-skin behind, he went away, flying from the Apsara.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -801,11 +804,6 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And the child thus born studied all the Vedas and their branches.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवद् द्रोणः कलशे तस्य धीमतः।  
@@ -830,11 +828,6 @@ And the child thus born studied all the Vedas and their branches.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Before now Bharadwaja of great prowess and the foremost of those possessing a knowledge of arms, had communicated to the illustrious Agnivesa, a knowledge of the weapon called Agneya. O foremost one of Bharata's race, the Rishi (Agnivesa) sprung from fire now communicated the knowledge of that great weapon to Drona the son of his preceptor.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,11 +865,6 @@ Before now Bharadwaja of great prowess and the foremost of those possessing a kn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"There was a king named Prishata who was a great friend of Bharadwaja.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेस्तु जातः स मुनिस्ततो भरतसत्तम।  
@@ -896,11 +884,6 @@ Before now Bharadwaja of great prowess and the foremost of those possessing a kn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-About this time Prishata had a son born unto him, named Drupada. And that bull among Kshatriyas, viz., Drupada, the son of Prishata, used every day to come to the hermitage of Bharadwaja to play with Drona and study in his company. O monarch, when Prishata was dead, this Drupada of mighty arms became the king of the northern Panchalas. About this time the illustrious Bharadwaja also ascended to heaven.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -947,11 +930,6 @@ About this time Prishata had a son born unto him, named Drupada. And that bull a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Drona continuing to reside in his father's hermitage devoted himself to ascetic austerities.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1001,11 +979,6 @@ Drona continuing to reside in his father's hermitage devoted himself to ascetic 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Having become well-versed in the Vedas and their branches and having burnt also all his sins by asceticism, the celebrated Drona, obedient to the injunctions of his father and moved by the desire of offspring married Kripi, the daughter of Saradwat.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवेदाङ्गविद्वान् स तपसा दग्धकिल्बिषः।  
@@ -1033,11 +1006,6 @@ Having become well-versed in the Vedas and their branches and having burnt also 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And this woman, ever engaged in virtuous acts and the Agnihotra, and the austerest of penances, obtained a son named Aswatthaman. And as soon as Aswatthaman was born, he neighed like the (celestial) steed Ucchaihsravas. Hearing that cry, an invisible being in the skies said, 'The voice of this child hath, like the neighing of a horse, been audible all around. The child shall, therefore, be known by the name of Aswatthaman, (the horse-voiced).
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलभद् गौतमी पुत्रमश्वत्थामानमेव च।  
@@ -1062,7 +1030,7 @@ And this woman, ever engaged in virtuous acts and the Agnihotra, and the austere
 
 <details><summary>Ganguli</summary>
 
-The son of Bharadwaja (Drona) was exceedingly glad at having obtained that child. Continuing to reside in that hermitage he devoted himself to the study of the science of arms.
+His vital fluid, however, having fallen upon a clump of heath, was divided into two parts, whence sprang two children that were twins.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1099,9 +1067,9 @@ The son of Bharadwaja (Drona) was exceedingly glad at having obtained that child
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 50–52)</summary>
 
-"O king, it was about this time that Drona heard that the illustrious Brahmana Jamadagnya, that slayer of foes, that foremost one among all wielders of weapons, versed in all kinds of knowledge, had expressed a desire of giving away all his wealth to Brahmanas.
+"And it happened that a soldier in attendance upon king Santanu while the monarch was out a-hunting in the woods, came upon the twins. And seeing the bow and arrows and deer-skin on the ground, he thought they might be the offspring of some Brahmana proficient in the science of arms. Deciding thus, he took up the children along with the bow and arrows, and showed what he had to the king. Beholding them the king was moved with pity, and saying, 'Let these become my children,' brought them to his palace. Then that first of men, Santanu, the son of Pratipa having brought Gautama's twins into his house, performed in respect of them the usual rites of religion.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1126,11 +1094,6 @@ The son of Bharadwaja (Drona) was exceedingly glad at having obtained that child
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Having heard of Rama's knowledge of arms and of his celestial weapons also, Drona set his heart upon them as also upon the knowledge of morality that Rama possessed.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रामस्य धनुर्वेदं दिव्यान्यस्त्राणि चैव ह।  
@@ -1153,7 +1116,7 @@ Having heard of Rama's knowledge of arms and of his celestial weapons also, Dron
 
 <details><summary>Ganguli</summary>
 
-Then Drona of mighty arms, endued with high ascetic virtues, accompanied by disciples who were all devoted to vows ascetic austerities, set out for the Mahendra mountains.
+And he began to bring them up and called them Kripa and Kripi, in allusion to the fact that he brought them up from motives of pity (Kripa). The son of Gotama having left his former asylum, continued his study of the science of arms in right earnest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1182,9 +1145,9 @@ Then Drona of mighty arms, endued with high ascetic virtues, accompanied by disc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 54–57)</summary>
 
-Arrived at Mahendra, the son of Bharadwaja possessed of high ascetic merit, beheld the son of Bhrigu, the exterminator of all foes, endued with great patience and with mind under complete control.
+By his spiritual insight he learnt that his son and daughter were in the palace of Santanu.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1213,11 +1176,6 @@ Arrived at Mahendra, the son of Bharadwaja possessed of high ascetic merit, behe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then, approaching with his disciples that scion of the Bhrigu race Drona, giving him his name, told him of his birth in the line of Angiras. And touching the ground with his head, he worshipped Rama's feet.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणो वृतः शिष्यैरुपगम्य भृगूद्वहम्।  
@@ -1240,11 +1198,6 @@ Then, approaching with his disciples that scion of the Bhrigu race Drona, giving
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And beholding the illustrious son of Jamadagni intent upon retiring into the woods after having given away all his wealth, Drona said, 'Know me to have sprung from Bharadwaja, but not in any woman's womb! I am a Brahmana of high birth, Drona by name, come to thee with the desire of obtaining thy wealth.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1278,7 +1231,7 @@ And beholding the illustrious son of Jamadagni intent upon retiring into the woo
 
 <details><summary>Ganguli</summary>
 
-"On hearing him, that illustrious grinder of the Kshatriya race replied, Thou art welcome, O best of regenerate ones! Tell me what thou desirest.
+He thereupon went to the monarch and represented everything about his lineage.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1308,9 +1261,9 @@ And beholding the illustrious son of Jamadagni intent upon retiring into the woo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 59–63)</summary>
 
-Thus addressed by Rama, the son of Bharadwaja replied unto that foremost of all smiters, desirous of giving away the whole of his wealth, 'O thou of multifarious vows, I am a candidate for thy eternal wealth,' 'O thou of ascetic wealth, returned Rama, 'My gold and whatever other wealth I had, have all been given away unto Brahmanas!
+He then taught Kripa the four branches of the science of arms, and various other branches of knowledge, including all their mysteries and recondite details.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1341,11 +1294,6 @@ Thus addressed by Rama, the son of Bharadwaja replied unto that foremost of all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-This earth also, to the verge of the sea, decked with towns and cities, as with a garland of flowers, I have given unto Kasyapa.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1397,9 +1345,7 @@ _परशुरामजी बोले—_ तपोधन! मेरे प�
 
 <details><summary>Ganguli</summary>
 
-I have now my body only and my various valuable weapons left. I am prepared to give either my body or my weapons. Say, which thou wouldst have! I would give it thee! Say quickly!'
-
-"Drona answered, O son of Bhrigu, it behoveth thee to give me all thy weapons together with the mysteries of hurling and recalling them.'
+In a short time Kripa became an eminent professor of the science (of arms).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1427,6 +1373,11 @@ I have now my body only and my various valuable weapons left. I am prepared to g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 65–67)</summary>
+
+And the hundred sons of Dhritarashtra, and the Pandavas along with the Yadavas, and the Vrishnis, and many other princes from various lands, began to receive lessons from him in that science.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणि मे समग्राणि ससंहाराणि भार्गव।  
@@ -1447,11 +1398,6 @@ _द्रोणने कहा—_ भृगुनन्दन! आप मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"Saying, 'So be it,' the son of Bhrigu gave all his weapons unto Drona,--indeed, the whole science of arms with its rules and mysteries.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा ततस्तस्मै प्रादादस्त्राणि भार्गवः।  
@@ -1471,11 +1417,6 @@ _द्रोणने कहा—_ भृगुनन्दन! आप मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Accepting them all, and thinking himself amply rewarded that best of Brahmanas then, glad at heart, set out, for (the city of) his friend Drupada.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

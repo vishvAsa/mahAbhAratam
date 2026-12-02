@@ -76,9 +76,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'Then Kunti spoke unto Bhimasena and Arjuna and the twins regarding the journey to Panchala. They all said, 'So be it.' Then, O king, Kunti with her sons saluted the Brahmana (in whose house they had dwelt) and set out for the delightful town of the illustrious Drupada.'
-
-"Vaisampayana said, 'While the illustrious Pandavas were living disguised in the abode of the Brahmana, Vyasa, the son of Satyavati, once went to see them. Those chastisers of foes, beholding him coming rose up and stepped onward to receive him.
+"Vaisampayana said, 'Hearing these words of the Brahmana, the sons of Kunti seemed to be, as it were, pierced with darts. Indeed, all those mighty heroes lost their peace of mind. Then the truthful Kunti, beholding all her sons listless and inattentive, addressed Yudhishthira and said, 'We have now lived many nights in the abode of this Brahmana.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,11 +113,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Saluting him reverentially and worshipping him also the Pandavas stood in silence with joined hands. Thus worshipped by them the sage became gratified. He asked them to be seated, and cheerfully addressing them said, 'Ye slayers of foes, are ye living in the path of virtue and according to the scriptures?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिररात्रोषिताः स्मेह ब्राह्मणस्य निवेशने।  
@@ -144,7 +137,7 @@ _कुन्ती बोली—_ बेटा! हमलोग यहाँ 
 
 <details><summary>Ganguli</summary>
 
-Do ye worship the Brahmanas? Ye are not, I hope, backward in paying homage unto those that deserve your homage?' The illustrious Rishi, after this, spoke many words of virtuous import, and after discoursing upon many topics of great interest, he said, 'An illustrious Rishi, living in a certain hermitage, had a daughter of tender waist, fair lips, and fine eye-brows, and possessing every accomplishment.
+We have passed our time pleasantly in this town, living on the alms obtained from many honest and illustrious persons. O oppressor of foes, as we have now seen often and often all the agreeable woods and gardens that are in this part of the country, seeing them again would no longer give any pleasure.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +161,11 @@ Do ye worship the Brahmanas? Ye are not, I hope, backward in paying homage unto 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O heroic scion of Kuru's race, alms also are not now obtainable here as easily as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,7 +191,7 @@ Do ye worship the Brahmanas? Ye are not, I hope, backward in paying homage unto 
 
 <details><summary>Ganguli</summary>
 
-As a consequence of her own acts (in a past life) the fair maid became very unfortunate. Though chaste and beautiful, the damsel obtained not a husband.
+If thou wishest it would be well for us now to go to Panchala; we have not seen that country, it will, no doubt, O hero, prove delightful to us.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,7 +218,7 @@ As a consequence of her own acts (in a past life) the fair maid became very unfo
 
 <details><summary>Ganguli</summary>
 
-With a sorrowful heart she thereupon began to practise ascetic penances with the object of obtaining a husband. She soon gratified by her severe asceticism the god Sankara (Mahadeva), who became propitious unto her and said unto that illustrious damsel, 'Ask thou the boon thou desirest! Blest be thou!
+O crusher of foes, it hath been heard by us that alms are obtainable in the country of the Panchala, and that Yajnasena, the king thereof, is devoted to Brahmanas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,7 +278,7 @@ With a sorrowful heart she thereupon began to practise ascetic penances with the
 
 <details><summary>Ganguli</summary>
 
-I am Sankara prepared to give thee what thou wilt ask.' Desirous of benefiting herself, the maid repeatedly said unto the supreme lord, 'O give me, a husband endued with every accomplishment.' Then Isana (Mahadeva), that foremost of all speakers, replied unto her, saying, 'O blessed one, thou shall have five husbands from among the Bharata princes.' Thus told, the maiden said unto the god who had given her that boon, 'O lord, I desire to have only one husband through thy grace.' The god then addressed her again and said these excellent words, 'Thou hast, O girl, said full five times, 'Give me (a) husband.'
+I am of opinion that it is not good to live long in one place.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,7 +310,7 @@ _युधिष्ठिरने कहा—_ माँ! आप जिस क
 
 <details><summary>Ganguli</summary>
 
-Thou shalt, therefore, in another life have five husbands!'
+Therefore, O son, if thou likest, it is good for us to go there.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,9 +337,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-Ye princes of Bharata's line, that damsel of celestial beauty hath been born in the line of Drupada. The faultless Krishna of Prishata's line hath been appointed to be the wife of you all. Ye mighty ones, go therefore, to the capital of the Panchalas and dwell ye there. There is no doubt that having obtained her as wife ye shall be very happy.'
-
-"Vaisampayana continued, 'Having said so unto the Pandavas, the illustrious and blessed grandsire then bade them farewell. The great ascetic then left them and went to the place whence he had come.'"
+"Hearing these words, Yudhishthira said, 'It is our duty to obey thy command, which, besides, must be for our good, I do not, however, know whether my younger brothers are willing to go.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

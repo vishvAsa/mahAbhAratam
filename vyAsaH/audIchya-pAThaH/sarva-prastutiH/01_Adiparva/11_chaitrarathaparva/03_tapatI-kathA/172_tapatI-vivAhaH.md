@@ -35,9 +35,11 @@ title_full = "172 वसिष्ठजीकी सहायतासे रा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–2)</summary>
+<details><summary>Ganguli</summary>
 
-The monarch who was burning with the flame of desire then addressed that black-eyed damsel in accents, weak with emotion, and said, 'Blest be thou O excellent woman of black eyes!
+(Chaitraratha Parva continued)
+
+"The Gandharva continued, 'Saying this, Tapati of faultless features, ascended the skies.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +66,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The monarch thereupon again fell down on the earth. His ministers and followers searching for him throughout the forest at length came upon him lying on that solitary spot, and beholding that excellent king, that mighty bowman, thus lying forsaken on the ground like a rainbow dropped from the firmament, his minister-in-chief became like one burnt by a flame of fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,7 +101,7 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 
 <details><summary>Ganguli</summary>
 
-As I am burning with desire and paying thee court, O, accept me!
+Advancing hastily with affection and respect, the minister raised that best of monarchs lying prostrate on the ground and deprived of his senses by desire.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,11 +135,6 @@ As I am burning with desire and paying thee court, O, accept me!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 5–8)</summary>
-
-My life is ebbing away. O thou of large eyes, for thy sake it is, O thou of the splendour of the filaments of the lotus, that Kama is incessantly piercing me with his keen shafts without stopping for a moment!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं समुत्थापयामास नृपतिं काममोहितम्।  
@@ -154,6 +156,11 @@ My life is ebbing away. O thou of large eyes, for thy sake it is, O thou of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Old in wisdom as in age, old in achievements as in policy, the minister, after having raised the prostrate monarch, became easy (in mind). Addressing the king in sweet words that were also for his good, he said, 'Blest be thou, O sinless one! Fear not, O tiger among kings!' The minister thought that the monarch, that great feller of hostile ranks in battle, had been lying on the ground overcome with hunger, thirst, and fatigue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +188,11 @@ My life is ebbing away. O thou of large eyes, for thy sake it is, O thou of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The old man then sprinkled over the crownless head of the monarch water that was cold and rendered fragrant with lotus-petals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुत्पिपासापरिश्रान्तं तर्कयामास वै नृपम्।  
@@ -200,11 +212,6 @@ My life is ebbing away. O thou of large eyes, for thy sake it is, O thou of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 9–10)</summary>
-
-O amiable and cheerful girl, I have been bitten by Kama who is even like a venomous viper. O thou of swelling and large hips, have mercy on me!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +244,11 @@ O amiable and cheerful girl, I have been bitten by Kama who is even like a venom
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slowly regaining his consciousness, the mighty monarch sent away all his attendants with the exception of his minister only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रत्यागतप्राणस्तद् बलं बलवान् नृपः।  
@@ -262,9 +274,9 @@ O amiable and cheerful girl, I have been bitten by Kama who is even like a venom
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 11–12)</summary>
+<details><summary>Ganguli</summary>
 
-O thou of handsome and faultless features, O thou of face like unto the lotus-petal or the moon, O thou of voice sweet as that of singing Kinnaras, my life now depends on thee!
+After those attendants had retired at his command, the king sat upon the mountain-breast.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +304,11 @@ O thou of handsome and faultless features, O thou of face like unto the lotus-pe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having purified himself duly, the king sat upon that chief of mountains, and began, with joined palms and upturned face, to worship Surya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् गिरिवरे शुचिर्भूत्वा कृताञ्जलिः।  
@@ -314,7 +331,7 @@ O thou of handsome and faultless features, O thou of face like unto the lotus-pe
 
 <details><summary>Ganguli</summary>
 
-Without thee, O timid one, I am unable to live!
+King Samvarana, that smiter of all foes, thought also of his chief priest Vasishtha, that best of Rishis.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,9 +360,9 @@ Without thee, O timid one, I am unable to live!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 14–15)</summary>
+<details><summary>Ganguli</summary>
 
-O thou of eyes like lotus-petals, Kama is piercing me incessantly!
+The king continued to sit there day and night without intermission.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +389,11 @@ O thou of eyes like lotus-petals, Kama is piercing me incessantly!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana sage Vasishtha came there on the twelfth day: that great Rishi of soul under perfect command knew at once by his ascetic power that the monarch had lost his senses in consequence of Tapati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,11 +425,6 @@ O thou of eyes like lotus-petals, Kama is piercing me incessantly!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 16–17)</summary>
-
-O large-eyed girl, be merciful unto me!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,11 +471,6 @@ O large-eyed girl, be merciful unto me!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-It becometh thee not, O black-eyed maid, to cast me off; O handsome girl, it behoveth thee to relieve me from such affliction by giving me thy love!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रांशुं ततो विप्रः कृताञ्जलिरुपस्थितः।  
@@ -496,7 +508,7 @@ It becometh thee not, O black-eyed maid, to cast me off; O handsome girl, it beh
 
 <details><summary>Ganguli</summary>
 
-At first sight thou hast attracted my heart. My mind wandereth! Beholding thee I like not to cast my eyes on any other woman! Be merciful! I am thy obedient slave--thy adorer! O, accept me! O beautiful lady, O large-eyed girl at the sight of thee, the god of desire hath entered my heart, and is piercing me with his shafts! O thou of lotus-eyes, the flame of desire burneth within me! O, extinguish that flame with the water of thy love poured on it!
+And that virtuous and best of Munis, as soon as he knew this, desirous of benefiting the monarch who was ever observant of vows, addressed him and gave him every assurance. The illustrious Rishi, in the very sight of that monarch, ascended upward to interview Surya, himself possessed of the splendour of that luminary. The Brahmana then approached with joined hands the god of a thousand rays and introduced himself cheerfully unto him, saying, 'I am Vasishtha.' Then Vivaswat of great energy said unto that best of Rishis, 'Welcome art thou, O great Rishi!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +561,11 @@ _फिर वसिष्ठजी बोले—_ जो अजन्मा, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me what is in thy mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिच्छसि महाभाग मत्तः प्रवदतां वर।  
@@ -589,6 +606,11 @@ _फिर वसिष्ठजी बोले—_ जो अजन्मा, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of great good fortune, whatever thou demandest of me, O foremost of eloquent men, I will confer on thee, however difficult it may be for me!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स तेनर्षिर्वसिष्ठः प्रत्यभाषत।  
@@ -613,6 +635,11 @@ _फिर वसिष्ठजी बोले—_ जो अजन्मा, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Surya, the Rishi of great ascetic merit, bowing unto the god of light, replied, saying, 'O Vibhavasu, this thy daughter, Tapati, the younger sister of Savitri, I ask of thee for Samvarana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +691,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That monarch is of mighty achievements, conversant with virtue, and of high soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा तेन ददानीत्येव निश्चितः।  
@@ -689,6 +721,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O firmament-ranger, Samvarana will make a worthy husband for thy daughter.' Thus addressed by the Rishi Vibhakara, resolved upon bestowing his daughter upon Samvarana, saluted the Rishi, and replied unto him, saying, 'Oh, Samvarana is the best of monarchs, thou art the best of Rishis, Tapati is the best of women.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +763,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What should we do, therefore, but bestow her on Samvarana?' With these words, the god Tapana, made over his daughter, Tapati, of every feature perfectly faultless, unto the illustrious Vasishtha to bestow her upon Samvarana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वानवद्याङ्गीं तपतीं तपनः स्वयम्।  
@@ -747,6 +789,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the great Rishi then accepted the girl, Tapati, and taking leave of Surya, came back to the spot, where that bull amongst the Kurus, of celestial achievements, was. King Samvarana, possessed by love and with his heart fixed on Tapati, beholding that celestial maiden of sweet smiles led by Vasishtha, became exceedingly glad. And Tapati of fair eyebrows came down from the firmament like lightning from the clouds, dazzling the ten points of the heavens. And the illustrious Rishi Vasishtha of pure soul approached the monarch after the latter's twelve nights' vow was over.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,7 +895,7 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 <details><summary>Ganguli</summary>
 
-O beautiful lady, by becoming mine, pacify thou the irrepressible god of desire that hath appeared here armed with his deadly bow and arrows and that is piercing me incessantly with those keen shafts of his!
+It was thus that king Samvarana obtained a wife after having worshipped with like the full moon.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -876,11 +923,9 @@ O beautiful lady, by becoming mine, pacify thou the irrepressible god of desire 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 33–34)</summary>
+<details><summary>Ganguli</summary>
 
-O thou of the fairest complexion, wed me according to the Gandharva form, for, O thou of tapering hips, of all forms of marriage the Gandharva hath been said to be the best.'
-
-"The Gandharva continued, 'Hearing those words of the monarch, Tapati made answer, 'O king, I am not the mistress of my own self!
+And that mighty bowman, that foremost one in Kuru's race having his curiosity greatly excited by what he heard of Vasishtha's ascetic power, asked the Gandharva, saying, 'I desire to hear of the Rishi whom thou hast mentioned as Vasishtha. O, tell me in full about him! O chief of the Gandharvas, tell me who this illustrious Rishi was that was the priest of our forefathers.' The Gandharva replied, 'Vasishtha is Brahma's spiritual (lit, mind-born) son and Arundhati's husband.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +948,11 @@ O thou of the fairest complexion, wed me according to the Gandharva form, for, O
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ever difficult of being conquered by the very immortals, Desire and Wrath, conquered by Vasishtha's ascetic penances, used to shampoo his feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसिष्ठेनाभ्यनुज्ञातस्तस्मिन्नेव धराधरे ।  
@@ -923,9 +973,9 @@ O thou of the fairest complexion, wed me according to the Gandharva form, for, O
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 35–36)</summary>
+<details><summary>Ganguli</summary>
 
-Be it known that I am a maiden under the control of my father.
+Though his wrath was excited by Viswamitra's offence, that high-souled Rishi did not yet exterminate Kusikas (the tribe whose king Viswamitra was).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -948,6 +998,11 @@ Be it known that I am a maiden under the control of my father.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted at the loss of his sons, he did not, as though powerless, though really otherwise, do any dreadful act destructive of Viswamitra, Like the ocean transgressing not its continents, Vasishtha transgressed not (the laws of) Yama by bringing back his children from the domains of the king of the dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृपतिं त्वभ्यनुज्ञाप्य वसिष्ठोऽथापचक्रमे ।  
@@ -967,11 +1022,6 @@ Be it known that I am a maiden under the control of my father.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-If thou really entertainest an affection for me, demand me of my father. Thou sayest, O king, that thy heart hath been robbed by me. But thou also hast, at first sight, robbed me of my heart; I am not the mistress of my body, and therefore, O best of kings, I do not approach thee; women are never independent.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,11 +1048,6 @@ If thou really entertainest an affection for me, demand me of my father. Thou sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 38–40)</summary>
-
-What girl is there in the three worlds that would not desire thee for her husband, as thou art kind unto all thy dependents and as thou art born in a pure race?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1074,11 +1119,6 @@ What girl is there in the three worlds that would not desire thee for her husban
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 41–47)</summary>
-
-Therefore, when the opportunity comes, ask my father Aditya for my hand with worship, ascetic penances, and vows.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विभ्रान्तमनसो जनाः क्षुद्भयपीडिताः।  
@@ -1100,6 +1140,11 @@ Therefore, when the opportunity comes, ask my father Aditya for my hand with wor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was by obtaining that illustrious one who had conquered his own self that Ikshvaku and other great monarchs acquired the whole earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1140,6 +1185,11 @@ Therefore, when the opportunity comes, ask my father Aditya for my hand with wor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O prince of Kuru's race, it was by obtaining Vasishtha, that best of Rishis as their priest, that those monarchs performed many grand sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1235,7 +1285,7 @@ Therefore, when the opportunity comes, ask my father Aditya for my hand with wor
 
 <details><summary>Ganguli</summary>
 
-If my father bestoweth me upon thee, then, O king, I shall ever be thy obedient wife.
+And, O best of the Pandavas, that regenerate Rishi assisted these monarchs in the performance of their sacrifices like Vrihaspati assisting the immortals. Therefore, look ye for some accomplished and desirable Brahmana conversant with the Vedas and in whose heart virtue prevails, to appoint as your priest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1263,9 +1313,9 @@ If my father bestoweth me upon thee, then, O king, I shall ever be thy obedient 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 49–65)</summary>
+<details><summary>Ganguli</summary>
 
-My name is Tapati and I am the younger sister of Savitri, and the daughter, O bull amongst Kshatriyas of Savitri, of (Sun) the illuminator of the universe.'"
+A Kshatriya of good lineage, desirous of extending his dominions by conquering the earth, should, O Partha, first appoint a priest. He who is desirous of conquering the earth should have a Brahmana before him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1287,6 +1337,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Arjuna, let some accomplished and learned Brahmana, who has his senses under complete control and who is conversant with religion, profit and pleasure, be your priest.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

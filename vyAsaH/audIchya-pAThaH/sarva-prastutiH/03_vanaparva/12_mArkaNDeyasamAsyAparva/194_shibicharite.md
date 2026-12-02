@@ -30,7 +30,7 @@ title_full = "194 क्षत्रिय राजाओंका महत्
 
 <details><summary>Ganguli</summary>
 
-Markandeya continued, "Listen now to another story.
+Vaisampayana said, "Then the sons of Pandu again addressed Markandeya saying, 'Thou hast told us of greatness of Brahmanas. We desire now to hear of the greatness of the royal Kshatriyas!" Thus addressed by them, the great Rishi Markandeya spoke, 'Listen now to the greatness of the royal Kshatriyas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,7 +58,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-One day as king Yayati, the son of Nahusha, was sitting on his throne, surrounded by the citizens, there came unto him a Brahmana desirous of soliciting wealth for his preceptor, and approaching the king, the Brahmana said, 'O king, I beg of thee wealth for my preceptor according to my covenant.' And the king said, 'O Holy One, tell me what thy covenant is.' And thereupon the Brahmana said, 'O king, in this world when men are asked for alms, they entertain contempt for him that asketh it. I therefore, ask thee, O king, with what feelings thou wilt give me what I ask and upon which I have set my heart.' And the king replied saying, 'Having given away a thing, I never boast of it. I never also listen to solicitations for things that cannot be given. I listen, however, to prayers for things that can be given and giving them away I always become happy. I will give thee a thousand kine. The Brahmana that asks me for a gift is always dear to me. I am never angry with the person that begs of me and I am never sorry for having given away a thing!' And the Brahmana then obtained from the king a thousand kine and went away."
+A certain king of the name of Suhotra belonging to the Kuru race went on a visit to the great Rishis. And as he was returning from that visit, he beheld king Sivi the son of Usinara, seated on his car, and as each came before the other, each saluted the other as best befitted his age and each regarding himself as the equal of the other in respect of qualities, refused to give the way to the other. And at this juncture Narada appeared there, and beholding what had happened, the celestial Rishi asked, 'Why is it that ye both stand here blocking each other's way?' And thus questioned both of them spoke to Narada saying, 'O holy one, do not speak so. The sages of old have declared that the way should be given to one who is superior or to him that is abler. We, however, that stand blocking each other's way are equal to each other in every respect. Judged properly there is no superiority amongst us.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +78,11 @@ One day as king Yayati, the son of Nahusha, was sitting on his throne, surrounde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by them, Narada recited three slokas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +139,11 @@ One day as king Yayati, the son of Nahusha, was sitting on his throne, surrounde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(They are these), 'O thou of the Kuru race, he that is wicked behaveth wickedly even unto him that is humble; he also that is humble behaveth with humility and honestly unto him that is wicked! He that is honest behaveth honestly even towards the dishonest. Why should he not behave honestly towards him that is honest? He that is honest regardeth the service that is done to him, as if it were a hundred times greater than it is. Is this not current amongst the gods themselves? Certainly it is the royal son of Usinara who is possessed of goodness that is greater than thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं शतगुणं कुर्या-  
@@ -185,6 +195,11 @@ One day as king Yayati, the son of Nahusha, was sitting on his throne, surrounde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should conquer the mean by charity; the untruthful by truth, the man of wicked deeds by forgiveness; and the dishonest by honesty. Both of you are large-hearted. Let one amongst you stand aside, according to the indication of the above slokas.' And having said so Narada became silent, and hearing what Narada had said the king of the Kuru race walking round Sivi, and praising his numerous achievements, gave him the way and went on in his course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुभावेव भवन्तावुदारौ व इदानीं भवद्भ्यामन्य-तमः सोऽपसर्पतु एतद् वै निदर्शनमित्युक्त्वा तूष्णीं नारदो बभूव। एतच्छ्रुत्वा तु कौरव्यः शिबिं प्रदक्षिणं कृत्वा पन्थानं दत्त्वा बहुकर्मभिः प्रशस्य प्रययौ॥७॥
@@ -208,6 +223,11 @@ One day as king Yayati, the son of Nahusha, was sitting on his throne, surrounde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was even thus that Narada had described the high blessedness of the royal Kshatriyas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

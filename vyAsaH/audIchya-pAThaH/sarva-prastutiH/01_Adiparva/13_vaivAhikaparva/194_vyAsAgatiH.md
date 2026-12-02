@@ -110,7 +110,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-O tell us truly, for we have great doubts!
+O tell us truly, for we have great doubts! Shall we not be glad when our doubts have been removed?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +132,11 @@ O tell us truly, for we have great doubts!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O chastiser of enemies, have the fates been propitious unto us? Tell us the truth willingly! Truth becometh monarchs better than sacrifices and dedications of tanks. Therefore, tell us not what is untrue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,7 +167,7 @@ O tell us truly, for we have great doubts!
 
 <details><summary>Ganguli</summary>
 
-Shall we not be glad when our doubts have been removed? O chastiser of enemies, have the fates been propitious unto us? Tell us the truth willingly! Truth becometh monarchs better than sacrifices and dedications of tanks. Therefore, tell us not what is untrue. O thou of the beauty of a celestial, O chastiser of foes, hearing thy reply I shall make arrangements for my daughter's wedding according to the order to which ye belong.'
+O thou of the beauty of a celestial, O chastiser of foes, hearing thy reply I shall make arrangements for my daughter's wedding according to the order to which ye belong.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,7 +411,7 @@ I have told thee the whole truth.'
 
 "Then Kunti and Krishna and Bhima and Arjuna and the twins, commanded by the king, to reside there, treated by Yajnasena with due respect. Then king Drupada with his sons, assured by all that had happened, approaching Yudhishthira, said, 'O thou of mighty arms, let the Kuru prince Arjuna take with due rites, the hand of my daughter on this auspicious day, and let him, therefore, perform the usual initiatory rites of marriage.'
 
-"Vaisampayana continued, 'Hearing these words of Drupada, the virtuous king Yudhishthira replied, saying, 'O great king, I also shall have to marry.' Hearing him, Drupada said, 'If it pleaseth thee, take thou the hand of my daughter thyself with due rites. Or, give Krishna in marriage unto whomsoever of thy brothers thou likest.' Yudhishthira said, 'Thy daughter, O king, shall be the common wife of us all! Even thus it hath been ordered, O monarch, by our mother.
+"Vaisampayana continued, 'Hearing these words of Drupada, the virtuous king Yudhishthira replied, saying, 'O great king, I also shall have to marry.' Hearing him, Drupada said, 'If it pleaseth thee, take thou the hand of my daughter thyself with due rites. Or, give Krishna in marriage unto whomsoever of thy brothers thou likest.' Yudhishthira said, 'Thy daughter, O king, shall be the common wife of us all!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,11 +446,6 @@ I have told thee the whole truth.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I am unmarried still, and Bhima also is so amongst the sons of Pandu.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती च कृष्णा च भीमसेनार्जुनावपि।  
@@ -470,7 +470,7 @@ I am unmarried still, and Bhima also is so amongst the sons of Pandu.
 
 <details><summary>Ganguli</summary>
 
-This thy jewel of a daughter hath been won by Arjuna.
+Even thus it hath been ordered, O monarch, by our mother. I am unmarried still, and Bhima also is so amongst the sons of Pandu. This thy jewel of a daughter hath been won by Arjuna.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +528,11 @@ _वैशम्पायनजी कहते हैं—_ तब धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, O king, is the rule with us; to ever enjoy equally a jewel that we may obtain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् वा विधिवत् पाणिं गृह्णातु दुहितुर्मम।  
@@ -572,6 +577,11 @@ _युधिष्ठिरने कहा—_ राजन्! द्रौ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of monarchs, that rule of conduct we cannot now abandon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +633,11 @@ _युधिष्ठिरने कहा—_ राजन्! द्रौ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna, therefore, shall become the wedded wife of us all. Let her take our hands, one after another before the fire.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां धर्मतः कृष्णा महिषी नो भविष्यति।  
@@ -653,6 +668,11 @@ _युधिष्ठिरने कहा—_ राजन्! द्रौ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Drupada answered, 'O scion of Kuru's race, it hath been directed that one man may have many wives. But it hath never been heard that one woman may have many husbands!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्य बह्व्यो विहिता महिष्यः कुरुनन्दन।  
@@ -680,6 +700,11 @@ _द्रुपद बोले—_ ‘कुरुनन्दन! एक र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Kunti, as thou art pure and acquainted with the rules of morality, it behoveth thee not to commit an act that is sinful and opposed both to usage and the Vedas. Why, O prince, hath thy understanding become so?' Yudhishthira said in reply, 'O monarch, morality is subtle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकवेदविरुद्धं त्वं नाधर्मं धर्मविच्छुचिः।  
@@ -704,6 +729,11 @@ _द्रुपद बोले—_ ‘कुरुनन्दन! एक र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We do not know its course. Let us follow the way trodden by the illustrious ones of former ages. My tongue never uttered an untruth. My heart also never turneth to what is sinful. My mother commandeth so; and my heart also approveth of it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,11 +760,6 @@ _युधिष्ठिरने कहा—_ महाराज! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-This, O king, is the rule with us; to ever enjoy equally a jewel that we may obtain.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे वागनृतं प्राह नाधर्मे धीयते मतिः।  
@@ -754,6 +779,11 @@ This, O king, is the rule with us; to ever enjoy equally a jewel that we may obt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O king, that is quite conformable to virtue. Act according to it, without any scruples. Entertain no fear, O king, about this matter.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,7 +812,7 @@ This, O king, is the rule with us; to ever enjoy equally a jewel that we may obt
 
 <details><summary>Ganguli</summary>
 
-O best of monarchs, that rule of conduct we cannot now abandon.
+"Drupada said, 'O son of Kunti thy mother, and my son Dhrishtadyumna and thyself, settle amongst yourselves as to what should be done. Tell me the result of your deliberations and tomorrow I will do what is proper.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -819,7 +849,7 @@ _द्रुपद बोले—_ कुन्तीनन्दन! तु�
 
 <details><summary>Ganguli</summary>
 
-Krishna, therefore, shall become the wedded wife of us all.
+"Vaisampayana continued, 'After this, O Bharata, Yudhishthira, Kunti and Dhrishtadyumna discoursed upon this matter. Just at that time, however, the island-born (Vyasa), O monarch, came there in course of his wanderings.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

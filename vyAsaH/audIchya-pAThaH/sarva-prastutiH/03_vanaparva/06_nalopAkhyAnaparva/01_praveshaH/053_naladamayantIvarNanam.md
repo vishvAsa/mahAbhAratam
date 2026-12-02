@@ -29,6 +29,11 @@ title_full = "053 नल-दमयन्तीके गुणोंका व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihadaswa said, "There was a king named Nala, the son of Virasena. And he was strong, and handsome, and well-versed in (the knowledge of) horses, and possessed of every desirable accomplishment. And he was at the head of all the kings, even like the lord of the celestials. And exalted over all, he resembled the sun in glory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीद् राजा नलो नाम वीरसेनसुतो बली।  
@@ -56,6 +61,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was the king of the Nishadhas, intent on the welfare of the Brahmanas, versed in the Vedas, and possessed of heroism.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिष्ठन्मनुजेन्द्राणां मूर्ध्नि देवपतिर्यथा ।  
@@ -80,7 +90,7 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>Ganguli</summary>
 
-And defeating me a second time, they have sent me to distressful exile in this great forest, clad in deer skins.
+And he was truth-telling, fond of dice, and the master of a mighty army. And he was the beloved of men and women, and of great soul and subdued passions. And he was the protector (of all), and the foremost of bowmen, and like unto Manu himself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +112,11 @@ And defeating me a second time, they have sent me to distressful exile in this g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And like him, there was among the Vidarbhas (a king named) Bhima, of terrible prowess, heroic and well-disposed towards his subjects and possessed of every virtue. (But withal) he was childless. And with a fixed mind, he tried his utmost for obtaining issue. And.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,7 +146,7 @@ And defeating me a second time, they have sent me to distressful exile in this g
 
 <details><summary>Ganguli</summary>
 
-At present I am leading a distressful life in the woods in grief of heart.
+O Bharata there came unto him (once) a Brahmarshi named Damana.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +170,11 @@ At present I am leading a distressful life in the woods in grief of heart.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king of kings, desirous of having offspring, Bhima, versed in morality, with his queen gratified that illustrious Rishi by a respectful reception. And Damana, well-pleased, granted unto the king and his consort a boon in the form of a jewel of a daughter, and three sons possessed of lofty souls and great fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,7 +200,9 @@ At present I am leading a distressful life in the woods in grief of heart.
 
 <details><summary>Ganguli</summary>
 
-Those harsh and cruel speeches they addressed me on the occasion of that gambling match, and the words of my afflicted friends relating to the match at dice and other subjects, are all stored up in my remembrance.
+(And they were called respectively) Damayanti, and Dama and Danta, and illustrious Damana.
+
+And the three sons were possessed of every accomplishment and terrible mien and fierce prowess.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -203,6 +225,11 @@ Those harsh and cruel speeches they addressed me on the occasion of that gamblin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the slender-waisted Damayanti, in beauty and brightness, in good name and grace and luck, became celebrated all over the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ती तु रूपेण तेजसा यशसा श्रिया।  
@@ -222,11 +249,6 @@ Those harsh and cruel speeches they addressed me on the occasion of that gamblin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Recollecting them I pass the whole night in (sleepless) anxiety.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +275,11 @@ Recollecting them I pass the whole night in (sleepless) anxiety.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on her attaining to age, hundreds of hand-maids, and female slaves, decked in ornaments, waited upon her like Sachi herself. And Bhima's daughter of faultless features, decked in every ornament, shone in the midst of her hand-maids, like the luminous lightning of the clouds. And the large-eyed damsel was possessed of great beauty like that of Sree herself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,7 +308,7 @@ Recollecting them I pass the whole night in (sleepless) anxiety.
 
 <details><summary>Ganguli</summary>
 
-Deprived also (of the company) of the illustrious wielder of the Gandiva, on whom depend the lives of us all, I am almost deprived of life.
+And neither among celestials, nor among Yakshas, nor among men was anybody possessed of such beauty, seen or heard of before.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +330,11 @@ Deprived also (of the company) of the illustrious wielder of the Gandiva, on who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the beautiful maiden filled with gladness the hearts of even the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,7 +358,7 @@ Deprived also (of the company) of the illustrious wielder of the Gandiva, on who
 
 <details><summary>Ganguli</summary>
 
-Oh, when shall I see the sweet-speeched and large-hearted Vibhatsu so full of kindness and activity, return to us, having obtained all weapons?
+And that tiger among men, Nala also had not his peer in the (three) worlds: for in beauty he was like Kandarpa himself in his embodied form.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,7 +388,7 @@ Oh, when shall I see the sweet-speeched and large-hearted Vibhatsu so full of ki
 
 <details><summary>Ganguli</summary>
 
-Is there a king on this earth who is more unfortunate than myself?
+And moved by admiration, the heralds again and again celebrated the praises of Nala before Damayanti and those of Damayanti before the ruler of the Nishadhas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +415,11 @@ Is there a king on this earth who is more unfortunate than myself?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And repeatedly hearing of each other's virtues they conceived an attachment towards each other not begot of sight, and that attachment, O son of Kunti began to grow in strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,7 +448,7 @@ Is there a king on this earth who is more unfortunate than myself?
 
 <details><summary>Ganguli</summary>
 
-Hast thou ever seen or heard of any such before?
+And then Nala was unable to control the love that was in his bosom.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +470,13 @@ Hast thou ever seen or heard of any such before?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he began to pass much of his time in solitude in the gardens adjoining the inner apartment (of his palace).
+
+And there he saw a number of swans furnished with golden wings, wandering in those woods. And from among them he caught one with his hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,7 +505,7 @@ Hast thou ever seen or heard of any such before?
 
 <details><summary>Ganguli</summary>
 
-To my thinking, there is no man more wretched than I am.'
+And thereupon the sky-ranging one said unto Nala. 'Deserve I not to be slain by thee. O king. I will do something that is agreeable to thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +533,11 @@ To my thinking, there is no man more wretched than I am.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king of the Nishadhas. I will speak of thee before Damayanti in such a way that she will not ever desire to have any other person (for her lord).' Thus addressed, the king liberated that swan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्तीसकाशे त्वां कथयिष्यामि नैषध।  
@@ -511,7 +560,7 @@ To my thinking, there is no man more wretched than I am.'
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa said, 'O great king, O son of Pandu, thou sayest, 'There is no person more miserable than I am' O sinless monarch, if thou wilt listen, I will relate unto thee the history of a king more wretched than thyself?
+And those swans then rose on their wings and went to the country of the Vidarbhas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +582,11 @@ To my thinking, there is no man more wretched than I am.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on arriving at the city of the Vidarbhas the birds alighted before Damayanti, who beheld them all. And Damayanti in the midst of her maids, beholding those birds of extraordinary appearance was filled with delight, and strove without loss of time to catch those coursers of the skies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +612,11 @@ To my thinking, there is no man more wretched than I am.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the swans at this, before that bevy of beauties, fled in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +658,11 @@ To my thinking, there is no man more wretched than I am.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those maidens there pursued the birds, each (running) after one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ती तु यं हंसं समुपाधावदन्तिके।  
@@ -621,7 +685,7 @@ To my thinking, there is no man more wretched than I am.'
 
 <details><summary>Ganguli</summary>
 
-Vaisampayana continued, "And thereupon the king said unto the ascetic, 'O illustrious one, tell me, I desire to hear the history of the king who had fallen into such a condition.'
+And the swan after which Damayanti ran, having led her to a secluded spot, addressed her in human speech, saying, O Damayanti, there is a king amongst the Nishadhas named Nala. He is equal unto the Aswins in beauty, not having his peer among men.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,6 +712,13 @@ Vaisampayana continued, "And thereupon the king said unto the ascetic, 'O illust
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, in comeliness, he is like Kandarpa himself in his embodied form. O fair-complexioned one, O thou of slender waist, if thou becomest his wife, thy existence and this thy beauty may be of purpose.
+
+We have, indeed, beheld celestials and Gandharvas, and Nagas, and Rakshasas, and men, but never saw we before any one like Nala. Thou also art a jewel among thy sex, as Nala is the prime among men. The union of the best with the best is happy.' Thus addressed by the swan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,9 +759,7 @@ Vaisampayana continued, "And thereupon the king said unto the ascetic, 'O illust
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa said, 'O king, O thou that never fallest off, listen attentively with thy brothers, I will narrate the history of a prince more miserable than thyself. There was a celebrated king among the Nishadhas, named Virasena. He had a son named Nala, versed in (the knowledge of) virtue and wealth. It hath been heard by us that, that king was deceitfully defeated by Pushkara, and afflicted with calamity, he dwelt in the woods with his spouse. And, O king, while he was living in the forest, he had neither slaves nor cars, neither brother nor friends with him. But thou art surrounded by thy heroic brothers like unto the celestials, and also by foremost regenerate ones like unto Brahma himself. Therefore, it behoveth thee not to grieve.'
-
-"Yudhishthira said, 'I am anxious to hear in detail, O thou foremost of eloquent men, the history of the illustrious Nala. It behoveth thee therefore to relate it unto me.'
+Damayanti, O monarch, replied unto him there, saying, 'Do thou speak thus unto Nala also, 'Saying So be it, to the daughter of Vidarbha, the oviparous one, O king, returned to the country of the Nishadhas, and related everything unto Nala."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

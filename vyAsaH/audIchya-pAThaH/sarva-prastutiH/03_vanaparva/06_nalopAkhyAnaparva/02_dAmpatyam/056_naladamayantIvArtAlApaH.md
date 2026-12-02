@@ -31,7 +31,7 @@ title_full = "056 नलका दमयन्तीसे वार्ताल
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa continued, 'O Bharata, Nala pledged his word to the celestials saying, 'I will do it.' And then approaching these, he asked with folded hands. 'Who are ye? And who also is he that desireth me to be his messenger? And what, further, shall I have to do for you?
+"Vrihadaswa said, 'Damayanti, having bowed down unto the gods, thus addressed Nala with a smile, 'O king, love me with proper regard, and command me what I shall do for thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,11 +58,6 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O tell me truly!'--When the king of the Nishadhas spoke thus, Maghavat replied, saying, 'Know us as the immortals come hither for Damayanti's sake.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +90,11 @@ O tell me truly!'--When the king of the Nishadhas spoke thus, Maghavat replied, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Myself and what else of wealth is mine are thine. Grant me, O exalted one, thy love in full trust. O king, the language of the swans in burning me. It is for thy sake, O hero, that I have caused the kings to meet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसानां वचनं यत् तु तन्मां दहति पार्थिव।  
@@ -122,7 +122,7 @@ O tell me truly!'--When the king of the Nishadhas spoke thus, Maghavat replied, 
 
 <details><summary>Ganguli</summary>
 
-I am Indra, this one is Agni, this the lord of waters, and this, O king, is even Yama the destroyer of the bodies of men. Do thou inform Damayanti of our arrival, saying, 'The guardians of the world, (consisting of) the great Indra and the others, are coming to the assembly, desirous of beholding (the Swayamvara). The gods, Sakra and Agni and Varuna and Yama, desire to obtain thee. Do thou, therefore, choose one of them for thy lord.'
+O giver of proper honour, if thou forsake me who adore thee, for thy sake will I resort to poison, or fire, or water or the rope.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,7 +147,7 @@ I am Indra, this one is Agni, this the lord of waters, and this, O king, is even
 
 <details><summary>Ganguli</summary>
 
-Thus addressed by Sakra, Nala said with joined hands, 'I have come here with the self same object.
+Thus addressed by the daughter of the king of the Vidarbhas, Nala answered her saying, 'With the Lokapalas present, choosest thou a man?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,7 +198,7 @@ Thus addressed by Sakra, Nala said with joined hands, 'I have come here with the
 
 <details><summary>Ganguli</summary>
 
-It behoveth thee not to send me (on this errand).
+Do thou turn thy heart to those high-souled lords, the creators of the worlds, unto the dust of whose feet I am not equal. Displeasing the gods, a mortal cometh by death. Save me, O thou of faultless limbs!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,7 +223,7 @@ It behoveth thee not to send me (on this errand).
 
 <details><summary>Ganguli</summary>
 
-How can a person who is himself under the influence of love bring himself to speak thus unto a lady on behalf of others?
+Choose thou the all-excelling celestials. By accepting the gods, do thou enjoy spotless robes, and celestial garlands of variegated hues, and excellent ornaments.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,9 +254,7 @@ How can a person who is himself under the influence of love bring himself to spe
 
 <details><summary>Ganguli</summary>
 
-Therefore, spare me, ye gods' The gods, however, said, 'O ruler of the Nishadhas, having promised first, saying, 'I will! why wilt thou not act accordingly now? O ruler of the Nishadhas, tell us this without delay.'
-
-"Vrihadaswa continued, 'Thus addressed by those celestials, the ruler of Nishadhas spake again, saying, 'Those mansions are well-guarded.
+What woman would not choose as her lord Hutasana--the chief of the celestials, who compassing the earth swalloweth it?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,7 +279,7 @@ Therefore, spare me, ye gods' The gods, however, said, 'O ruler of the Nishadhas
 
 <details><summary>Ganguli</summary>
 
-How can I hope to enter them?'
+What woman would not choose him as her lord the dread of whose mace induceth all creatures to tread the path of virtue?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,7 +304,7 @@ How can I hope to enter them?'
 
 <details><summary>Ganguli</summary>
 
-Indra replied, 'Thou shalt be able to enter.'
+And what woman would not choose as her lord the virtuous and high-souled Mahendra, the lord of the celestials, the chastiser of Daityas and Danavas?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +327,11 @@ Indra replied, 'Thou shalt be able to enter.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if thou couldst choose in thy heart Varuna amongst the Lokapalas, do so unhesitatingly. O accept this friendly advice.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियतामविशङ्केन मनसा यदि मन्यसे।  
@@ -349,6 +352,11 @@ Indra replied, 'Thou shalt be able to enter.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by Naishadha, Damayanti, with eyes bathed in tears of grief spake thus unto Nala, 'O lord of the earth, bowing to all the gods, I choose thee for my lord. Truly do I tell thee this.' The king, who had come as the messenger of the gods, replied unto the trembling Damayanti standing with folded hands, 'O amiable one, do as thou pleasest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैषधेनैवमुक्ता सा दमयन्ती वचोऽब्रवीत्।  
@@ -368,11 +376,6 @@ Indra replied, 'Thou shalt be able to enter.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And, saying, So be it.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +402,11 @@ And, saying, So be it.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having given my pledge, O blessed one, unto the gods in especial, how can I, having come on other's mission, dare seek my own interest?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +448,11 @@ And, saying, So be it.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If seeking my own interest consists with virtue, I will seek it, and do thou also, O beauteous one, act accordingly.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धर्मो यदि स्वार्थो ममापि भविता ततः।  
@@ -464,7 +477,7 @@ And, saying, So be it.'
 
 <details><summary>Ganguli</summary>
 
-Nala thereupon went to the palace of Damayanti. And having arrived there, he beheld the daughter of the king of Vidarbha surrounded by her hand-maids, blazing in beauty and excelling in symmetry of form, of limbs exceedingly delicate, of slender waist and fair eyes. And she seemed to rebuke the light of the moon by her own splendour. And as he gazed on that lady of sweet smiles. Nala's love increased, but desirous of keeping his truth, he suppressed his passion. And at the sight of Naishadha, overpowered by his effulgence, those first of women sprang up from their seats in amazement. And filled with wonder (at his sight), they praised Nala in gladness of heart.
+Then Damayanti of luminous smiles slowly spake unto king Nala, in words choked with tears, 'O lord of men I see a blameless way, by which no sin whatever will attach unto thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +510,11 @@ Nala thereupon went to the palace of Damayanti. And having arrived there, he beh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, do thou, O foremost of men, come to the Swayamvara in company with all the gods headed by Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं चैव हि नरश्रेष्ठ देवाश्चेन्द्रपुरोगमाः।  
@@ -519,7 +537,7 @@ Nala thereupon went to the palace of Damayanti. And having arrived there, he beh
 
 <details><summary>Ganguli</summary>
 
-And without saying anything, they mentally paid him homage, 'Oh, what comeliness!
+There, O Monarch, in the presence of the Lokapalas I will, O tiger among men, choose thee--at which no blame will be thine.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +559,11 @@ And without saying anything, they mentally paid him homage, 'Oh, what comeliness
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, O monarch, by the daughter of Vidarbha, king Nala returned to where the gods were staying together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,7 +587,7 @@ And without saying anything, they mentally paid him homage, 'Oh, what comeliness
 
 <details><summary>Ganguli</summary>
 
-Oh, what gentleness belongeth to this high-souled one! Who is he?
+And beholding him approach those great gods, the Lokapalas, eagerly asked him about all that had happened saying, 'Hast thou, O king, seen Damayanti of sweet smiles? What hath she said unto us all? O sinless monarch, tell us everything.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +609,11 @@ Oh, what gentleness belongeth to this high-souled one! Who is he?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nala answered, 'Commanded by you I entered Damayanti's palace furnished with lofty portals guarded by veteran warders bearing wands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,11 +639,6 @@ Oh, what gentleness belongeth to this high-souled one! Who is he?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Is he some god or Yaksha or Gandharva?' And those foremost of women, confounded by Nala's splendour and bashfulness would not accost him at all in speech. And Damayanti although herself struck with amazement, smilingly addressed the warlike Nala who also gently smiled at her, saying, 'What art thou, O thou of faultless features, that hast come here awakening my love? O sinless one, O hero of celestial form, I am anxious to know who thou art that hast come hither. And why hast thou come hither?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,7 +674,7 @@ _नलने कहा—_ देवताओ! आपकी आज्ञा प
 
 <details><summary>Ganguli</summary>
 
-And how is it that thou hast not been discovered by any one, considering that my apartments are well-guarded and the king's mandates are stern.' Thus addressed by the daughter of the king of the Vidarbhas, Nala replied, 'O beauteous lady, know that my name is Nala. I come here as the messenger of the gods. The celestials, Sakra, Agni, Varuna and Yama, desire to have thee. O beautiful lady, do thou choose one of them for thy lord. It is through their power that I have entered here unperceived, and it is for this reason that none saw me on my way or obstructed my entrance.
+And as I entered, no one perceived me, by virtue of your power, except the princess.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -694,6 +717,11 @@ And how is it that thou hast not been discovered by any one, considering that my
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I saw her hand-maids, and they also saw me. And, O exalted celestials, seeing me, they were filled with wonder. And as I spake unto her of you, the fair-faced maiden, her will fixed on me, O ye best of the gods, chose me (for her spouse).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्ण्यमानेषु च मया भवत्सु रुचिरानना।  
@@ -714,6 +742,11 @@ And how is it that thou hast not been discovered by any one, considering that my
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the maiden said, 'Let the gods, O tiger among men, come with thee to the Swayamvara, I will in their presence, choose thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीच्चैव मां बाला आयान्तु सहिताः सुराः।  
@@ -733,11 +766,6 @@ And how is it that thou hast not been discovered by any one, considering that my
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O gentle one, I have been sent by the foremost of the celestials even for this object.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,7 +789,7 @@ O gentle one, I have been sent by the foremost of the celestials even for this o
 
 <details><summary>Ganguli</summary>
 
-Hearing this, O fortunate one, do what thou pleasest.'"
+At this, O thou of mighty arms, no blame will attach to thee.' 'This is all, ye gods, that took place, as I have said. Finally, everything rests with you, ye foremost of celestials.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

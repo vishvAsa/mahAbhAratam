@@ -327,7 +327,11 @@ O, instruct me, I seek thy aid. I do not see (that) which would dispel that grie
 
 <details><summary>Ganguli</summary>
 
-Sanjaya said,--Having said this unto Hrishikesa, that chastiser of foes-Gudakesa--(once more) addressed Govinda, saying,--'I will not fight,'--and then remained silent.
+Sanjaya said,--Having said this unto Hrishikesa, that chastiser of foes-Gudakesa--(once more) addressed Govinda, saying,--'I will not fight,'--and then remained silent. Unto him overcome by despondency, Hrishikesa, in the midst of the two armies, said. [^g6_6_26_4_n1]
+
+[^g6_6_26_4_n1]: The Bengal texts have Parantapa with a Visarga, thus implying that it refers to Gudakesa. The Bombay edition prints it without the Visarga, implying that it is in the vocative case, referring to Dhritarashtra, the listener.
+
+"The Holy One said,--'Thou mournest those that deserve not to be mourned. Thou speakest also the words of the (so-called) wise.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,13 +366,6 @@ _संजय बोले—_ हे राजन्! निद्राको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Unto him overcome by despondency, Hrishikesa, in the midst of the two armies, said. [^g6_6_26_4_n1]
-
-[^g6_6_26_4_n1]: The Bengal texts have Parantapa with a Visarga, thus implying that it refers to Gudakesa. The Bombay edition prints it without the Visarga, implying that it is in the vocative case, referring to Dhritarashtra, the listener.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच हृषीकेशः प्रहसन्निव भारत।  
@@ -400,6 +397,11 @@ Unto him overcome by despondency, Hrishikesa, in the midst of the two armies, sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those, however, that are (really) wise, grieve neither for the dead nor for the living. It is not that, I or you or those rulers of men never were, or that all of us shall not hereafter be. Of an Embodied being, as childhood, youth, and, decrepitude are in this body, so (also) is the acquisition of another body. The man, who is wise, is never deluded in this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।  
@@ -425,6 +427,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The contacts of the senses with their (respective) objects producing (sensations of) heat and cold, pleasure and pain, are not permanent, having (as they do) a beginning and an end. Do thou.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,7 +460,7 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 
 <details><summary>Ganguli</summary>
 
-"The Holy One said,--'Thou mournest those that deserve not to be mourned.
+O Bharata, endure them.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,7 +515,7 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 
 <details><summary>Ganguli</summary>
 
-Thou speakest also the words of the (so-called) wise.
+For the man whom these afflict not, O bull among men, who is the same in pain and pleasure and who is firm in mind, is fit for emancipation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,11 +543,6 @@ Thou speakest also the words of the (so-called) wise.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Those, however, that are (really) wise, grieve neither for the dead nor for the living. It is not that, I or you or those rulers of men never were, or that all of us shall not hereafter be. Of an Embodied being, as childhood, youth, and, decrepitude are in this body, so (also) is the acquisition of another body. The man, who is wise, is never deluded in this.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,7 +573,7 @@ Those, however, that are (really) wise, grieve neither for the dead nor for the 
 
 <details><summary>Ganguli</summary>
 
-The contacts of the senses with their (respective) objects producing (sensations of) heat and cold, pleasure and pain, are not permanent, having (as they do) a beginning and an end. Do thou.
+There is no (objective) existence of anything that is distinct from the soul; nor non-existence of anything possessing the virtues of the soul. This conclusion in respect of both these hath been arrived at by those that know the truths (of things). Know that [the soul] to be immortal by which all this [universe] is pervaded. No one can compass the destruction of that which is imperishable. It hath been said that those bodies of the Embodied (soul) which is eternal, indestructible and infinite, have an end.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,7 +603,7 @@ _अन्तवन्त इमे देहा नित्यस्योक�
 
 <details><summary>Ganguli</summary>
 
-O Bharata, endure them.
+Do thou, therefore, fight, O Bharata.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,7 +661,7 @@ _अन्तवन्त इमे देहा नित्यस्योक�
 
 <details><summary>Ganguli</summary>
 
-For the man whom these afflict not, O bull among men, who is the same in pain and pleasure and who is firm in mind, is fit for emancipation.
+He who thinks it (the soul) to be the slayer and he who thinks it to be the slain, both of them know nothing; for it neither slays nor is slain.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,11 +693,6 @@ For the man whom these afflict not, O bull among men, who is the same in pain an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-There is no (objective) existence of anything that is distinct from the soul; nor non-existence of anything possessing the virtues of the soul.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाविनाशिनं नित्यं य एनमजमव्ययम्।  
@@ -726,7 +723,7 @@ There is no (objective) existence of anything that is distinct from the soul; no
 
 <details><summary>Ganguli</summary>
 
-This conclusion in respect of both these hath been arrived at by those that know the truths (of things).
+It is never born, nor doth it ever die; nor, having existed, will it exist no more.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -758,6 +755,11 @@ This conclusion in respect of both these hath been arrived at by those that know
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unborn, unchangeable, eternal, and ancient, it is not slain upon the body being perished. That man who knoweth it to be indestructible, unchangeable, without decay, how and whom can he slay or cause to be slain? As a man, casting off robes that are worn out, putteth on others that are new, so the Embodied (soul), casting off bodies that are worn out, entereth other bodies that are new. Weapons cleave it not, fire consumeth it not; the waters do not drench it, nor doth the wind waste it. It is incapable of being cut, burnt, drenched, or dried up. It is unchangeable, all-pervading, stable, firm, and eternal. It is said to be imperceivable, inconceivable and unchangeable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +811,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, knowing it to be such, it behoveth thee not to mourn (for it).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते_ २_ ।_  
@@ -837,7 +844,7 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 
 <details><summary>Ganguli</summary>
 
-Know that [the soul] to be immortal by which all this [universe] is pervaded.
+Then again even if thou regardest it as constantly born and constantly dead, it behoveth thee not yet, O mighty-armed one, to mourn (for it) thus. For, of one that is born, death is certain; and of one that is dead, birth is certain. Therefore. it behoveth thee not to mourn in a matter that is unavoidable.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -867,7 +874,7 @@ Know that [the soul] to be immortal by which all this [universe] is pervaded.
 
 <details><summary>Ganguli</summary>
 
-No one can compass the destruction of that which is imperishable.
+All beings (before birth) were unmanifest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -898,6 +905,13 @@ No one can compass the destruction of that which is imperishable.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only during an interval (between birth and death), O Bharata, are they manifest; and then again, when death comes, they become (once more) unmanifest.
+
+What grief then is there in this? One looks upon it as a marvel; another speaks of it as a marvel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत।  
@@ -925,6 +939,11 @@ No one can compass the destruction of that which is imperishable.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yet even after having heard of it, no one apprehends it truly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,11 +980,7 @@ No one can compass the destruction of that which is imperishable.
 
 <details><summary>Ganguli</summary>
 
-It hath been said that those bodies of the Embodied (soul) which is eternal, indestructible and infinite, have an end. Do thou, therefore, fight, O Bharata.
-
-He who thinks it (the soul) to be the slayer and he who thinks it to be the slain, both of them know nothing; for it neither slays nor is slain. It is never born, nor doth it ever die; nor, having existed, will it exist no more. Unborn, unchangeable, eternal, and ancient, it is not slain upon the body being perished. That man who knoweth it to be indestructible, unchangeable, without decay, how and whom can he slay or cause to be slain? As a man, casting off robes that are worn out, putteth on others that are new, so the Embodied (soul), casting off bodies that are worn out, entereth other bodies that are new. Weapons cleave it not, fire consumeth it not; the waters do not drench it, nor doth the wind waste it. It is incapable of being cut, burnt, drenched, or dried up. It is unchangeable, all-pervading, stable, firm, and eternal. It is said to be imperceivable, inconceivable and unchangeable. Therefore, knowing it to be such, it behoveth thee not to mourn (for it). Then again even if thou regardest it as constantly born and constantly dead, it behoveth thee not yet, O mighty-armed one, to mourn (for it) thus. For, of one that is born, death is certain; and of one that is dead, birth is certain. Therefore. it behoveth thee not to mourn in a matter that is unavoidable. All beings (before birth) were unmanifest. Only during an interval (between birth and death), O Bharata, are they manifest; and then again, when death comes, they become (once more) unmanifest.
-
-What grief then is there in this? One looks upon it as a marvel; another speaks of it as a marvel. Yet even after having heard of it, no one apprehends it truly. The Embodied (soul), O Bharata, is ever indestructible in everyone's body. Therefore, it behoveth thee not to grieve for all (those) creatures.
+The Embodied (soul), O Bharata, is ever indestructible in everyone's body. Therefore, it behoveth thee not to grieve for all (those) creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1115,6 +1130,11 @@ Therefore, arise, O son of Kunti, resolved for battle.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Regarding pleasure and pain, gain and loss, victory and defeat, as equal, do battle for battle's sake and sin will not be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयाद् रणादुपरतं मंस्यन्ते त्वां महारथाः।  
@@ -1190,11 +1210,6 @@ Therefore, arise, O son of Kunti, resolved for battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Regarding pleasure and pain, gain and loss, victory and defeat, as equal, do battle for battle's sake and sin will not be thine.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1366,7 +1381,7 @@ Possessed of that knowledge, thou, O Partha, wilt cast off the bonds of action.
 
 In this (the Yoga system) there is no waste of even the first attempt. There are no impediments. Even a little of this (form of) piety delivers from great fear. Here in this path, O son of Kuru, there is only one state of mind, consisting in firm devotion (to one object, viz., securing emancipation). The minds of those, however, that are not firmly devoted (to this), are many-branched (un-settled) and attached to endless pursuits. That flowery talk which, they that are ignorant, they that delight in the words of the Vedas, they, O Partha, that say that there is nothing else, they whose minds are attached to worldly pleasures, they that regard (a) heaven (of pleasures and enjoyments) as the highest object of acquisition,--utter and promises birth as the fruit of action and concerns itself with multifarious rites of specific characters for the attainment of pleasures and power,--delude their hearts and the minds of these men who are attached to pleasures and power cannot be directed to contemplation (of the divine being) regarding it as the sole means of emancipation. The Vedas are concerned with three qualities, (viz., religion, profit, and pleasure).
 
-Be thou, O Arjuna, free from them, unaffected by pairs of contraries (such as pleasure and pain, heat and cold, etc.), ever adhering to patience without anxiety for new acquisitions or protection of those already acquired, and self-possessed, whatever objects are served by a tank or well, may all be served by a vast sheet of water extending all around; so whatever objects may be served by all the Vedas, may all be had by a Brahmana having knowledge (of self or Brahma). Thy concern is with work only, but not with the fruit (of work).
+Be thou, O Arjuna, free from them, unaffected by pairs of contraries (such as pleasure and pain, heat and cold, etc.), ever adhering to patience without anxiety for new acquisitions or protection of those already acquired, and self-possessed, whatever objects are served by a tank or well, may all be served by a vast sheet of water extending all around; so whatever objects may be served by all the Vedas, may all be had by a Brahmana having knowledge (of self or Brahma).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1426,7 +1441,7 @@ Be thou, O Arjuna, free from them, unaffected by pairs of contraries (such as pl
 
 <details><summary>Ganguli</summary>
 
-Let not the fruit be thy motive for work; nor let thy inclination be for inaction.
+Thy concern is with work only, but not with the fruit (of work). Let not the fruit be thy motive for work; nor let thy inclination be for inaction.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1462,7 +1477,7 @@ Let not the fruit be thy motive for work; nor let thy inclination be for inactio
 
 <details><summary>Ganguli</summary>
 
-Staying in devotion, apply thyself to work, casting off attachment (to it), O Dhananjaya, and being the same in success or unsuccess. This equanimity is called Yoga (devotion).
+Staying in devotion, apply thyself to work, casting off attachment (to it), O Dhananjaya, and being the same in success or unsuccess.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1495,7 +1510,7 @@ _दूरेण ह्यवरं कर्म बुद्धियोगा�
 
 <details><summary>Ganguli</summary>
 
-Work (with desire of fruit) is far inferior to devotion, O Dhananjaya.
+This equanimity is called Yoga (devotion). Work (with desire of fruit) is far inferior to devotion, O Dhananjaya.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1550,6 +1565,11 @@ _जन्मबन्धविनिर्मुक्ताः पदं ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seek thou the protection of devotion. They that work for the sake of fruit are miserable. He also that hath devotion throws off, even in this world, both good actions and bad actions. Therefore, apply thyself to devotion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मजं बुद्धियुक्ता हि फलं त्यक्त्वा मनीषिणः।  
@@ -1575,6 +1595,11 @@ _जन्मबन्धविनिर्मुक्ताः पदं ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devotion is only cleverness in action. The wise, possessed of devotion, cast off the fruit born of action, and freed from the obligation of (repeated) birth, attain to that region where there is no unhappiness. When thy mind shall have crossed the maze of delusion, then shalt thou attain to an indifference as regards the hearable and the heard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1602,6 +1627,11 @@ _श्रुतिविप्रतिपन्ना_ ६_ ते यदा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thy mind, distracted (now) by what thou hast heard (about the means of acquiring the diverse objects of life), will be firmly and immovably fixed on contemplation, then wilt thou attain to devotion.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1633,6 +1663,11 @@ _श्रुतिविप्रतिपन्ना_ ६_ ते यदा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said,--What, O Kesava, are the indications of one whose mind is fixed on contemplation?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1700,6 +1735,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How should one of steady mind speak, how sit, how move?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।  
@@ -1755,11 +1795,6 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Seek thou the protection of devotion.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।  
@@ -1785,6 +1820,11 @@ Seek thou the protection of devotion.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'When one casts off all the desires of his heart and is pleased within (his) self with self, then is one said to be of steady mind. He whose mind is not agitated amid calamities, whose craving for pleasure is gone, who is freed from attachment (to worldly objects), fear and wrath, is said to be a Muni of steady mind. His is steadiness of mind who is without affection everywhere, and who feeleth no exultation and no aversion on obtaining diverse objects that are agreeable and disagreeable. When one withdraws his senses from the objects of (those) senses as the tortoise its limbs from all sides, even his is steadiness of mind. Objects of senses fall back from an abstinent person, but not so the passion (for those objects). Even the passion recedes from one who has beheld the Supreme (being). The agitating senses, O son of Kunti, forcibly draw away the mind of even a wise man striving hard to keep himself aloof from them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1816,7 +1856,7 @@ Seek thou the protection of devotion.
 
 <details><summary>Ganguli</summary>
 
-They that work for the sake of fruit are miserable.
+Restraining them all, one should stay in contemplation, making me his sole refuge. For his is steadiness of mind whose senses are under control. Thinking of the objects of sense, a person's attachment is begotten towards them. From attachment springeth wrath; from wrath ariseth want of discrimination; from want of discrimination, loss of memory; from loss of memory, loss of understanding; and from loss of understanding (he) is utterly ruined. But the self-restrained man, enjoying objects (of sense) with senses freed from attachment and aversion under his own control, attaineth to peace (of mind). On peace (of mind) being attained, the annihilation of all his miseries taketh place, since the mind of him whose heart is peaceful soon becometh steady. He who is not self-restrained hath no contemplation (of self). He who hath no contemplation hath no peace (of mind).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1872,7 +1912,7 @@ They that work for the sake of fruit are miserable.
 
 <details><summary>Ganguli</summary>
 
-He also that hath devotion throws off, even in this world, both good actions and bad actions.
+Whence can there be happiness for him who hath no peace (of mind)?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1928,7 +1968,7 @@ He also that hath devotion throws off, even in this world, both good actions and
 
 <details><summary>Ganguli</summary>
 
-Therefore, apply thyself to devotion.
+For the heart that follows in the wake of the sense moving (among their objects) destroys his understanding like the wind destroying a boat in the waters.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1992,7 +2032,7 @@ Therefore, apply thyself to devotion.
 
 <details><summary>Ganguli</summary>
 
-Devotion is only cleverness in action.
+Therefore, O thou of mighty arms, his is steadiness of mind whose senses are restrained on all sides from the objects of sense.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2051,7 +2091,7 @@ Devotion is only cleverness in action.
 
 <details><summary>Ganguli</summary>
 
-The wise, possessed of devotion, cast off the fruit born of action, and freed from the obligation of (repeated) birth, attain to that region where there is no unhappiness.
+The restrained man is awake when it is night for all creatures; and when other creatures are awake that is night to a discerning Muni.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2114,7 +2154,7 @@ The wise, possessed of devotion, cast off the fruit born of action, and freed fr
 
 <details><summary>Ganguli</summary>
 
-When thy mind shall have crossed the maze of delusion, then shalt thou attain to an indifference as regards the hearable and the heard.
+He into whom all objects of desire enter, even as the waters enter the ocean which (though) constantly replenished still maintains its water-mark unchanged--(he) obtains peace (of mind) and not one that longeth for objects of desire.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2146,6 +2186,11 @@ When thy mind shall have crossed the maze of delusion, then shalt thou attain to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who moveth about, giving up all objects of desire, who is free from craving (for enjoyments) and who hath no affection and no pride, attaineth to peace (of mind).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2183,7 +2228,17 @@ When thy mind shall have crossed the maze of delusion, then shalt thou attain to
 
 <details><summary>Ganguli</summary>
 
-When thy mind, distracted (now) by what thou hast heard (about the means of acquiring the diverse objects of life), will be firmly and immovably fixed on contemplation, then wilt thou attain to devotion.'
+This, O Partha, is the divine state. Attaining to it, one is never deluded. Abiding in it one obtains, on death, absorption into the Supreme Self.' [^g6_6_26_7_n1] [^g6_6_26_7_n2] [^g6_6_26_7_n3] [^g6_6_26_7_n4] [^g6_6_26_7_n5]
+
+[^g6_6_26_7_n1]: One may abstain, either from choice or inability to procure them, from the objects of enjoyment. Until, however, the very desire to enjoy is suppressed, one cannot be said to have attained to steadiness of mind. Of Aristotle's saying that he is a voluptuary who pines at his own abstinence, and the Christian doctrine of sin being in the wish, mere abstinence from the act constitutes no merit.
+
+[^g6_6_26_7_n2]: The particle 'he' in the second line is explained by both Sankara and Anandagiri as equivalent to Yasmat. The meaning becomes certainly clearer by taking the word in this sense. The 'he', however, may also be taken as implying the sense of "indeed."
+
+[^g6_6_26_7_n3]: Buddhi in the first line is explained by Sreedhara as Aintavishayak buddhi. Bhavanta Sreedhara explains, is Dhyanam; and Sankara as Atmajnanabhinivesas. K. T. Telang renders Bhavana as perseverance. I do not think this is correct.
+
+[^g6_6_26_7_n4]: Sankara, Anandagiri, and Nilakantha explain this sloka thus. Sreedhara explains it otherwise. The latter supposes the pronouns yat and tat to mean a particular sense among the Charatam indriyanam. If Sreedhara's interpretation be correct, the meaning would be--"That (one sense) amongst the senses moving (among their objects) which the mind follows, (that one sense) tosseth the mind's (or the man's) understanding about like the wind tossing a (drunken boatman's) boat on the waters." The parenthetical words are introduced by Sreedhara himself. It may not be out of place to mention here that so far as Bengal, Mithila and Benares are concerned, the authority of Sreedhara is regarded as supreme.
+
+[^g6_6_26_7_n5]: The vulgar, being spiritually dark, are engaged in worldly pursuits. The sage in spiritual light is dead to the latter.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

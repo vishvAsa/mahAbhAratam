@@ -31,6 +31,11 @@ title_full = "095 कौरवसभामें श्रीकृष्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'And after all the kings had been seated and perfect silence had ensued, Krishna possessing fine teeth and having a voice deep as that of the drum, began to speak. And Madhava although he addressed Dhritarashtra, spoke in a voice deep as the roll of clouds in the rainy season, making the whole assembly hear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेष्वासीनेषु सर्वेषु तूष्णीम्भूतेषु राजसु।  
@@ -66,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'In order that, O Bharata, peace may be established between the Kurus and the Pandavas without a slaughter of the heroes, I have come hither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +129,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides this, O king, I have no other beneficial words to utter, O chastiser of foes, everything that should be learnt in this world is already known to thee. This thy race, O king, owing to its learning and behaviour, and owing also to its being adorned with every accomplishment, is most distinguished among all royal dynasties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं ह्यद्य कुलं श्रेष्ठं सर्वराजसु पार्थिव।  
@@ -138,6 +153,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Joy in the happiness of others, grief at sight of other people's misery, desire to alleviate distress, abstention from injury, sincerity, forgiveness, and truth,--these, O Bharata, prevail amongst the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +192,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thy race, therefore, O king, is so noble, it would be a pity if anything improper were done by any one belonging to it, and greater pity still if it were done by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नेवंविधे राजन् कुले महति तिष्ठति।  
@@ -197,6 +222,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O chief of the Kurus, thou art the first of those that should restrain the Kurus if they behave deceitfully towards strangers or those numbering with themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि धारयिता श्रेष्ठः कुरूणां कुरुसत्तम।  
@@ -221,6 +251,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, O thou of Kuru's race, that those wicked sons of thine, headed by Duryodhana, abandoning both virtue and profit, disregarding morality, and deprived of their senses by avarice, are now acting most unrighteously towards, O bull of men, their foremost of kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +303,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That terrible danger (which threatens all) hath its origin in the conduct of the Kurus. If thou becomest indifferent to it, it will then produce a universal slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयमापन्महाघोरा कुरुष्वेव समुत्थिता ।  
@@ -292,6 +332,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, O Bharata, thou art willing, thou mayest be able to allay that danger even yet, for, O bull of Bharata's race, peace, I think, is not difficult of acquisition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +388,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The establishment of peace, O king, depends on thee and myself, O monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +519,13 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Set right thy sons, O thou of Kuru's race, and I will set the Pandavas right. Whatever be thy command, O king, it behoveth thy sons with their followers to obey it. If again they live in obedience to thee, that would be the very best they could do. If thou strivest for peace by restraining thy sons, it will be to thy profit, O king, as also to the benefit of the Pandavas. Having reflected carefully, act thou thyself, O king. Let those sons of Bharata (the Pandavas), be, O ruler of men, thy allies. Supported by the Pandavas, O king, seek thou both religion and profit. By every exertion in thy power, thou canst not have, O king, such allies as they who are such. Protected by the illustrious sons of Pandu, Indra himself at the head of the celestials will not be able to vanquish thee.
+
+How would it be possible then for mere earthly kings to withstand thy prowess? If with Bhishma, and Drona, and Kripa, and Karna, and Vivingsati, and Aswatthaman, Vikarna, and Somadatta, and Vahlika and the chief of the Sindhus, and the ruler of the Kalingas, and Sudakshina, the king of the Kamvojas, there were Yudhishthira, and Bhimasena and Savyasachin, and the twins, and if Satyaki of mighty energy, and Yuyutsu, that mighty car warrior, are stationed, who is there, O bull of Bharata's race, of such misdirected intelligence that would fight these? If, O slayer of foes, thou hast both the Kurus and the Pandavas at thy back, the sovereignty of the whole world and invincibility before all foes will be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र भीष्मश्च द्रोणश्च कृपः कर्णो विविंशतिः।  
@@ -512,6 +569,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the rulers of the earth, O monarch, that are either equal to thee or superior, will then seek alliance with thee. Protected on all sides by sons, grandsons, fathers, brothers, and friends, thou wilt then be able to live in exceeding happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +620,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Keeping these before thee and treating them with kindness as in days of yore, thou, O monarch, wilt enjoy the sovereignty of the whole earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतानेव पुरोधाय सत्कृत्य च यथा पुरा।  
@@ -583,6 +650,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With these as thy supporters and with the sons of Pandu also, thou wilt, O Bharata, be able to conquer all thy foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैर्हि सहितः सर्वैः पाण्डवैः स्वैश्च भारत।  
@@ -602,6 +674,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is thy best advantage. If, O chastiser of foes, thou art united with thy sons and kinsmen and counsellors, thou wilt' enjoy sovereignty of the whole earth won for thee by them. In battle, O great king, nothing but wholesale destruction is visible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +700,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, in the destruction of both the parties, what merit dost thou see?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयुगे वै महाराज दृश्यते सुमहान् क्षयः।  
@@ -642,6 +724,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the Pandavas are slaughtered in battle, or if thy own mighty sons fall, tell me, O bull of Bharata's race, what happiness wilt thou enjoy?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +770,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are brave and skilled in weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पश्येम कुरून् सर्वान् पाण्डवांश्चैव संयुगे।  
@@ -723,6 +815,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are desirous of battle, the Pandavas as also thy sons. Oh, save them from the terrible danger that threatens them. After the battle thou wilt not behold all the Kurus or all the Pandavas, Car-warriors slain by car-warriors, thou wilt behold the heroes of both parties reduced in numbers and strength. All the rulers of the earth, O best of kings, have been assembled together. Inflamed with wrath, they will certainly exterminate the population of the earth. Save, O king, the world. Let not the population of the earth be exterminated. O son of Kuru's race, if thou regainest thy natural disposition, the earth may continue to be peopled as now.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्राहि राजन्निमं लोकं न नश्येयुरिमाः प्रजाः।  
@@ -747,6 +844,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Save, O king, these monarchs, who are all of pure descent, endued with modesty and liberality and piety, and connected with on another in bonds of relationship or alliance, from the terrible danger that threatens them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +890,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abandoning wrath and enmity, O chastiser of foes, let these kings, embracing one another in peace, eating and drinking with one another, dressed in excellent robes and decked with garlands, and doing courtesies to one another, return to their respective homes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवाससः स्रग्विणश्च सत्कृता भरतर्षभ।  
@@ -807,6 +914,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the affection thou hadst for the Pandavas be revived in thy bosom, and let it, O bull of Bharata's race, lead to the establishment of peace. Deprived of their father while they were infants, they were brought up by thee. Cherish them now as becomes thee, O bull of Bharata's race, as if they were thy own sons. It is thy duty to protect them. And especially it is so when they are distressed. O bull of Bharata's race, let not thy virtue and profit be both lost. Saluting and propitiating thee, the Pandavas have said unto thee, 'At thy command we have, with our followers, suffered great misery. For these twelve years have we lived in the woods, and for the thirteenth year have we lived incognito in an uninhabited part of the world. We broke not our pledge, firmly believing that our father also would abide by his. That we violated not our word is well-known to the Brahman as who were with us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +945,13 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as we, O bull of the Bharata race, have abided by our promise, also do thou abide by thine. Long have we suffered the greatest misery, but let us now have our share of the kingdom. Fully conversant as thou art with virtue and profit, it behoveth thee to rescue us. Knowing that our obedience is due to thee, we have quietly undergone much misery. Behave thou then unto us like a father or brother. A preceptor should behave as a preceptor towards his disciples, and as disciples we are willing to behave as such towards thee, our preceptor.
+
+Act thou, therefore, towards us as a preceptor should. If we go wrong, it is the duty of our father to set us right. Therefore, set us on the way and tread thou also the excellent path of righteousness.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाला विहीनाः पित्रा ते त्वयैव परिवर्धिताः।  
@@ -852,6 +971,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those sons of thine, O bull of the Bharata race, have also said unto these kings assembled in the court these words, 'If the members of an assembly are conversant with morality, nothing improper should be permitted by them to happen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -873,6 +997,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where, in the presence of the virtuous members of an assembly, righteousness is sought to be overpowered by unrighteousness, and truth by the untruth, it is those members themselves that are vanquished and slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुस्त्वां पाण्डवा राजन्नभिवाद्य प्रसाद्य च।  
@@ -893,6 +1022,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When righteousness, pierced by unrighteousness, seeketh the protection of an assembly, if the arrow is not extracted, it is the members themselves that are pierced by that arrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशेमानि वर्षाणि वने निर्व्युषितानि नः।  
@@ -912,6 +1046,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, in that case, righteousness slayeth the members of that assembly, like a river eating away the roots of the trees on its bank.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1077,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Judge now, O bull of the Bharata race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् नः समये तिष्ठ स्थितानां भरतर्षभ।  
@@ -958,6 +1102,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pandavas, with their eyes turned towards righteousness and reflecting on everything, are maintaining a calm attitude, and what they have said is consistent with truth and virtue and justice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,6 +1165,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O ruler of men, what canst thou say unto them, but that thou art willing to give them back their kingdom?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1255,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let these rulers of earth that are sitting here say (what the answer should be)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्धो धर्मो ह्यधर्मेण सभां यत्र प्रपद्यते ॥ ४९ ॥  
@@ -1162,6 +1321,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If it appears to thee that what I have said after reflecting well on virtue to be true, save all these Kshatriyas, O bull of the Bharata race, from the meshes of death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्यं किमन्यद् वक्तुं ते दानादन्यज्जनेश्वर।  
@@ -1184,6 +1348,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Effect peace, O chief of Bharata's race, and yield not to anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1212,6 +1381,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Giving unto the Pandavas their just share of the paternal kingdom, enjoy thou then, with thy sons, O chastiser of foes, happiness and luxury, thy wishes being all crowned with success. Know that Yudhishthira always treadeth the path that is trod by the righteous. Thou knowest also, O king, what the behaviour of Yudhishthira is towards thee and thy sons. Although thou hadst sought to burn him to death and hadst exiled him from human habitation, yet he came back and once more repose confidence in thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1248,6 +1422,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Again, didst thou with thy sons, banish him to Indraprastha? While there, he brought all the kings of the earth to subjection and yet looked up to thy face, O king, without seeking to disregard thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रस्थं त्वयैवासौ सपुत्रेण विवासितः।  
@@ -1275,6 +1454,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although he behaved in this way, yet Suvala's son, desirous of robbing him of his dominions and wealth and possessions, applied the very efficacious means of dice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैवं वर्तमानस्य सौबलेन जिहीर्षता ॥ ५८ ॥  
@@ -1300,6 +1484,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reduced to that condition and even beholding Krishna dragged into the assembly, Yudhishthira of immeasurable soul, did not yet swerve from the duties of a Kshatriya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1333,6 +1522,13 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards myself, I desire, O Bharata, thy good as also theirs.
+
+For the sake of virtue, of profit, of happiness, make peace, O king, and do not allow the Earth's population to be slaughtered, regarding evil as good and good as evil. Restrain thy sons, O monarch, who have from covetousness proceeded too far. As regards the sons of Pritha, they are equally ready to wait upon thee in dutiful service or to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तु तव तेषां च श्रेय इच्छामि भारत॥६०॥  
@@ -1363,6 +1559,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That which, O chastiser of foes, seems to thee to be for thy good, do thou adopt!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभेऽतिप्रसृतान् पुत्रान् निगृह्णीष्व विशाम्पते।  
@@ -1388,6 +1589,11 @@ _श्रीभगवान् बोले—_ भरतनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'All the rulers of earth there present highly applauded these words of Kesava within their hearts, but none of them ventured to say anything in the presence of Duryodhana.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

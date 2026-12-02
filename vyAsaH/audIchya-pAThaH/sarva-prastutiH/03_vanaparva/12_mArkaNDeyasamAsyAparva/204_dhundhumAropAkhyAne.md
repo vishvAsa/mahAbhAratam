@@ -29,7 +29,7 @@ title_full = "204 धुन्धुकी तपस्या और वरप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–2)</summary>
+<details><summary>Ganguli</summary>
 
 "Markandeya said, 'The illustrious Dhundhu, O king, was the son of Madhu and Kaitabha, and possessed of great energy and prowess, he underwent ascetic penances of great austerity and he stood erect on one leg and reduced his body to a mass of only veins and arteries, and Brahma, gratified with him, gave him a boon.
 </details>
@@ -79,7 +79,7 @@ _मार्कण्डेयजी कहते हैं—_ महारा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 3–5)</summary>
+<details><summary>Ganguli</summary>
 
 And the boon he had asked of the lord Prajapati was in these words, 'Let no one among the gods, the Danavas, the Rakshas, the Snakes, the Gandharvas and the Rakshasas be capable of slaying me. Even this is the boon that I ask of thee.' And the Grandsire replied unto him saying, 'Let it be as thou wishest. Go thy way.' And thus addressed by the Grandsire, the Danava placed the feet of the Deity on his head and having thus touched with reverence the Deity's feet he went away and possessed of mighty energy and prowess.
 </details>
@@ -171,7 +171,7 @@ Dhundhu, having obtained the boon hastily approached Vishnu remembering the deat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–9)</summary>
+<details><summary>Ganguli</summary>
 
 And at last O bull of the Bharata race, that wicked souled Asura arriving at a sea of sands known by the name of Ujjalaka, began to distress to the utmost of his might the asylum of Utanka.
 </details>
@@ -235,7 +235,7 @@ And at last O bull of the Bharata race, that wicked souled Asura arriving at a s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 10–13)</summary>
+<details><summary>Ganguli</summary>
 
 And endued with fierce energy, Dhundhu, the son of Madhu and Kaitabha, lay in his subterranean cave underneath the sands in the observance of fierce ascetic and severe austerities with the object of destroying the triple world, and while the Asura lay breathing near the asylum of Utanka that Rishi possessed of the splendour of fire, king Kualaswa with his troops, accompanied by the Brahmana Utanka, as also by all his sons set out for that region, O bull of the Bharata race! And after that grinder of foes, the royal Kuvalaswa, had set out, accompanied by his twenty-one thousand sons all of whom were exceedingly powerful, the illustrious Lord Vishnu filled him with his own energy at the command of Utanka and impelled by the desire of benefiting the triple world and while that invincible hero was proceeding on his way and loud voice was heard in the sky repeating the words, 'This fortunate and unslayable one will become the destroyer of Dhundhu to-day.'
 </details>
@@ -295,6 +295,11 @@ And endued with fierce energy, Dhundhu, the son of Madhu and Kaitabha, lay in hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the gods began to shower upon him celestial flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाविशत् ततो विष्णुर्भगवांस्तेजसा प्रभुः।  
@@ -314,11 +319,6 @@ And endued with fierce energy, Dhundhu, the son of Madhu and Kaitabha, lay in hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 14–15)</summary>
-
-And the gods began to shower upon him celestial flowers.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +340,11 @@ And the gods began to shower upon him celestial flowers.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the celestial kettle drums began to sound their music although none played upon them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यैश्च पुष्पैस्तं देवाः समन्तात् पर्यवारयन्।  
@@ -359,11 +364,6 @@ And the gods began to shower upon him celestial flowers.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And the celestial kettle drums began to sound their music although none played upon them.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,7 +410,7 @@ And during the march of that wise one, cool breezes began to blow and the chief 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 18–20)</summary>
+<details><summary>Ganguli</summary>
 
 The gods and Gandharvas and great Rishis urged by curiosity, came there to behold the encounter between Dhundhu and Kuvalaswa and, O thou of the Kuru race, filled by Narayana with his own energy, king Kuvalaswa, aided by his sons, soon surrounded that sea of sands and the king ordered that wilderness to be excavated and after the king's sons had excavated that sea of sands for seven days, they could see the mighty Asura Dhundhu.
 </details>
@@ -489,7 +489,7 @@ The gods and Gandharvas and great Rishis urged by curiosity, came there to behol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–22)</summary>
+<details><summary>Ganguli</summary>
 
 And, O bull of the Bharata race, the huge body of that Asura lay within those sands, effulgent in its own energy like the Sun himself.
 </details>
@@ -549,7 +549,7 @@ And, O bull of the Bharata race, the huge body of that Asura lay within those sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 23–26)</summary>
+<details><summary>Ganguli</summary>
 
 And Dhundhu, O king, was lying covering the western region of the desert and surrounded on all sides by the sons of Kuvalaswa, the Danava was assaulted with sharp-pointed shafts and maces and heavy and short clubs and axes and clubs, with iron spikes and darts and bright and keen-edged swords, and thus assaulted, the mighty Danava rose from his recumbent posture in wrath.
 </details>
@@ -641,7 +641,7 @@ And enraged, the Asura began to swallow those various weapons that were hurled a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 28–30)</summary>
+<details><summary>Ganguli</summary>
 
 And, O thou best of the Bharatas, when all those sons of king Kuvalaswa were consumed by the fire emitted by the Asura in wrath, the monarch, possessed as he was of mighty energy, then approached the Danava who, like unto a second Kumbhakarna of mighty energy, had come to the encounter after waking from his slumbers.
 </details>
@@ -744,9 +744,7 @@ From the body of the king, O monarch, then began to flow a mighty and copious st
 
 <details><summary>Ganguli</summary>
 
-And, O great king, the royal Kuvalaswa, filled with Yoga force, having extinguished those flames by the water that issued from his body, consumed that Daitya of wicked prowess with the celebrated weapon called Brahma for relieving the triple world of its fears, and the royal sage Kuvalaswa, having consumed that great Asura, that foe of the celestials and slayer of all enemies, by means of that weapon became like unto a second chief of the triple world and the high-souled king Kuvalaswa having slain the the Asura Dhundhu, became from that time known by the name of Dhundhumara and from that time he came to be regarded as invincible in battle, and the gods and the great Rishis who had come to witness that encounter were so far gratified with him that they addressed him saying, 'Ask thou a boon of us!' And thus solicited by the gods, the king bowed to them and filled with joy, the king said unto them, with joined hands these words, 'Let me be always able to give wealth unto superior Brahmanas!
-
-Let me be invincible as regards all foes! Let there be friendship between myself and Vishnu! Let me have no ill-feeling towards any creature!
+And, O great king, the royal Kuvalaswa, filled with Yoga force, having extinguished those flames by the water that issued from his body, consumed that Daitya of wicked prowess with the celebrated weapon called Brahma for relieving the triple world of its fears, and the royal sage Kuvalaswa, having consumed that great Asura, that foe of the celestials and slayer of all enemies, by means of that weapon became like unto a second chief of the triple world and the high-souled king Kuvalaswa having slain the the Asura Dhundhu, became from that time known by the name of Dhundhumara and from that time he came to be regarded as invincible in battle, and the gods and the great Rishis who had come to witness that encounter were so far gratified with him that they addressed him saying, 'Ask thou a boon of us!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -776,11 +774,6 @@ Let me be invincible as regards all foes! Let there be friendship between myself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 34–36)</summary>
-
-Let my heart always turn to virtue!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतैश्च त्रिदशैः सर्वैर्महर्षिसहितैस्तदा ॥ ३४ ॥  
@@ -809,6 +802,13 @@ Let my heart always turn to virtue!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus solicited by the gods, the king bowed to them and filled with joy, the king said unto them, with joined hands these words, 'Let me be always able to give wealth unto superior Brahmanas!
+
+Let me be invincible as regards all foes! Let there be friendship between myself and Vishnu! Let me have no ill-feeling towards any creature! Let my heart always turn to virtue!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,7 +943,7 @@ And, O Yudhishthira, after the slaughter of all his sons, king Kuvalaswa had sti
 
 "It was thus, O best of king, that that great Daitya of the name Dhundhu, the son of Madhu and Kaitabha was slain by Kuvalaswa and it was for this also that king came to be called by the name of Dhundhumara. And indeed, the name he assumed was no empty one but was literally true.
 
-"I have now told thee all that thou hadst asked me, viz., all about that person in consequence of whose act the story of Dhundhu's death hath become famous. He that listeneth to this holy history connected with the glory of Vishnu, becometh virtuous and obtaineth children.
+"I have now told thee all that thou hadst asked me, viz., all about that person in consequence of whose act the story of Dhundhu's death hath become famous. He that listeneth to this holy history connected with the glory of Vishnu, becometh virtuous and obtaineth children. By listening to this story on particular lunations, one becometh blessed with long life and great good fortune.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1004,6 +1004,11 @@ And, O Yudhishthira, after the slaughter of all his sons, king Kuvalaswa had sti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And freed from every anxiety one ceaseth to have any fear of diseases."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

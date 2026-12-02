@@ -37,7 +37,7 @@ title_full = "027 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>Ganguli</summary>
 
-"Arjuna said,--What, O Kesava, are the indications of one whose mind is fixed on contemplation?
+"Arjuna said,--'If devotion, O Janardana, is regarded by thee as superior to work, why then, O Kesava, dost thou engage me in such dreadful work?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +64,11 @@ _अर्जुन बोले—_ हे जनार्दन! यदि आ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By equivocal words thou seemest to confound my understanding. Therefore, tell (me) one thing definitely by which I may attain to what is good.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +103,11 @@ _अर्जुन बोले—_ हे जनार्दन! यदि आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'It hath already been said by me, O sinless one, that here are, in this world, two kinds of devotion; that of the Sankhyas through knowledge and that of the yogins through work.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकेऽस्मिन् द्विविधा निष्ठा पुरा प्रोक्ता मयानघ।  
@@ -126,6 +136,11 @@ _श्रीभगवान् बोले—_ हे निष्पाप! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A man doth not acquire freedom from work from (only) the non-performance of work. Nor doth he acquire final emancipation from only renunciation (of work). No one can abide even for a moment without doing work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +203,11 @@ _कर्मेन्द्रियाणि_ ३_ संयम्य य आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man of deluded soul who, curbing the organs of sense, liveth mentally cherishing the objects of sense, is said to be a dissembler.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियार्थान् विमूढात्मा मिथ्याचारः स उच्यते ॥ ६ ॥
@@ -216,6 +236,11 @@ _कर्मेन्द्रियाणि_ ३_ संयम्य य आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He however, O Arjuna, who restraining (his) senses by his mind, engageth in devotion (in the form) of work with the organs of work, and is free from attachment, is distinguished (above all). (Therefore), do thou always apply yourself to work, for action is better than inaction. Even the support of thy body cannot be accomplished without work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +314,11 @@ _कर्मेन्द्रियैः कर्मयोगमसक्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This world is fettered by all work other than that which is (performed) for Sacrifice. (Therefore), O son of Kunti, perform work for the sake of that, freed from attachment. In olden times, the Lord of Creation, creating men and sacrifice together, said,--flourish by means of this (Sacrifice).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञार्थात् कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः।  
@@ -342,6 +372,11 @@ _कर्मेन्द्रियैः कर्मयोगमसक्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this (Sacrifice) be to you (all) the dispenser of all objects cherished by you. Rear the gods with this, and let the gods (in return) rear you. Thus fulfilling the mutual interest you will obtain that which is beneficial (to you).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवान् भावयतानेन ते देवा भावयन्तु वः।  
@@ -368,6 +403,11 @@ _कर्मेन्द्रियैः कर्मयोगमसक्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Propitiated with sacrifices the gods will bestow on you the pleasures you desire. He who enjoyeth (himself) without giving them what they have given, is assuredly a thief. The good who eat the remnant of sacrifices are freed from all sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +475,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those unrighteous ones incur sin who dress food for their own sake.--From food are all creatures; and sacrifice is the outcome of work. Know that work proceeds from the Vedas; Vedas have proceeded from Him who hath no decay. Therefore, the all-pervading Supreme Being is installed in sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नाद् भवन्ति भूतानि पर्जन्यादन्नसम्भवः।  
@@ -466,7 +511,7 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 
 <details><summary>Ganguli</summary>
 
-How should one of steady mind speak, how sit, how move?"
+He who conformeth not to this wheel that is thus revolving, that man of sinful life delighting (the indulgence of) his senses, liveth in vain, O Partha.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +568,11 @@ How should one of steady mind speak, how sit, how move?"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man, however, that is attached to self only, that is contented with self, and that is pleased in his self,--hath no work (to do). He hath no concern whatever with action nor with any omission here. Nor, amongst all creatures, is there any upon whom his interest dependeth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन।  
@@ -549,6 +599,11 @@ How should one of steady mind speak, how sit, how move?"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, always do work that should be done, without attachment. The man who performeth work without attachment, attaineth to the Supreme.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादसक्तः सततं कार्यं कर्म समाचर।  
@@ -573,6 +628,11 @@ How should one of steady mind speak, how sit, how move?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By work alone, Janaka and others, attained the accomplishment of their objects. Having regard also to the observance by men of their duties, it behoveth thee to work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +690,11 @@ How should one of steady mind speak, how sit, how move?"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever a great man doth, is also done by vulgar people.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किंचन।  
@@ -654,6 +719,13 @@ How should one of steady mind speak, how sit, how move?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ordinary men follow the ideal set by them (the great).
+
+There is nothing whatever for me, O Partha, to do in the three worlds, (since I have) nothing for me which hath not been acquired; still I engage in action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +760,11 @@ How should one of steady mind speak, how sit, how move?"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Because if at any time I do not, without sloth, engage in action, men would follow my path, O Partha, on all sides. The worlds would perish if I did not perform work, and I should cause intermixture of castes and ruin these people.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम्।  
@@ -714,6 +791,11 @@ How should one of steady mind speak, how sit, how move?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the ignorant work, O Bharata, having attachment to the performer, so should a wise man work without being attached, desiring to make men observant of their duties. A wise man should not cause confusion of understanding amongst ignorant persons, who have attachment to work itself; (on the other hand) he should (himself) acting with devotion engage them to all (kinds of) work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,7 +853,7 @@ How should one of steady mind speak, how sit, how move?"
 
 <details><summary>Ganguli</summary>
 
-"The Holy One said,--'When one casts off all the desires of his heart and is pleased within (his) self with self, then is one said to be of steady mind.
+All works are, in every way, done by the qualities of nature. He, whose mind is deluded by egoism, however, regards himself as the actor. But he, O mighty-armed one, who knoweth the distinction (of self) from qualities and work, is not attached to work, considering that it is his senses alone (and not his self) that engage in their objects.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -830,7 +912,7 @@ How should one of steady mind speak, how sit, how move?"
 
 <details><summary>Ganguli</summary>
 
-He whose mind is not agitated amid calamities, whose craving for pleasure is gone, who is freed from attachment (to worldly objects), fear and wrath, is said to be a Muni of steady mind. His is steadiness of mind who is without affection everywhere, and who feeleth no exultation and no aversion on obtaining diverse objects that are agreeable and disagreeable.
+Those who are deluded by the qualities of nature, become attached to the works done by the qualities. A person of perfect knowledge should not bewilder those men of imperfect knowledge.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -890,6 +972,13 @@ He whose mind is not agitated amid calamities, whose craving for pleasure is gon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Devoting all work to me, with (thy) mind directed to self, engage in battle, without desire, without affection and with thy (heart's) weakness dispelled.
+
+Those men who always follow this opinion of mine with faith and without cavil attain to final emancipation even by work.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।  
@@ -916,11 +1005,6 @@ He whose mind is not agitated amid calamities, whose craving for pleasure is gon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-When one withdraws his senses from the objects of (those) senses as the tortoise its limbs from all sides, even his is steadiness of mind.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,7 +1033,11 @@ When one withdraws his senses from the objects of (those) senses as the tortoise
 
 <details><summary>Ganguli</summary>
 
-Objects of senses fall back from an abstinent person, but not so the passion (for those objects).
+But they who cavil at and do not follow this opinion of mine, know, that, bereft of all knowledge and without discrimination, they are ruined. Even a wise man acts according to his own nature. All living beings follow (their own) nature. What then would restraint avail? The senses have, as regards the objects of the senses, either affection or aversion fixed. One should not submit to these, for they are obstacles in one's way. One's own duty, even if imperfectly performed, is better than being done by other even if well performed. Death in (performance of) one's own duty is preferable. (The adoption of) the duty of another carries fear (with it).
+
+"Arjuna said, 'Impelled by whom, O son of the Vrishni race, doth a man commit sin, even though unwilling and as if constrained by force'?
+
+"The Holy One said,--'It is desire, it is wrath, born of the attribute of passion; it is all devouring, it is very sinful. Know this to be the foe in this world. As fire is enveloped by smoke, a mirror by dust, the foetus by the womb, so is this enveloped by desire. Knowledge, O son of Kunti, is enveloped by this constant foe of the wise in the form of desire which is insatiable and like a fire. The senses, the mind and the understanding are said to be its abode.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1006,11 +1094,6 @@ Objects of senses fall back from an abstinent person, but not so the passion (fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Even the passion recedes from one who has beheld the Supreme (being).
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।  
@@ -1041,7 +1124,7 @@ Even the passion recedes from one who has beheld the Supreme (being).
 
 <details><summary>Ganguli</summary>
 
-The agitating senses, O son of Kunti, forcibly draw away the mind of even a wise man striving hard to keep himself aloof from them. Restraining them all, one should stay in contemplation, making me his sole refuge.
+With these it deludeth the embodied self, enveloping (his) knowledge.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1079,6 +1162,11 @@ The agitating senses, O son of Kunti, forcibly draw away the mind of even a wise
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, restraining (thy) senses first, O bull of Bharata's race, cast off this wicked thing, for it destroyeth knowledge derived from instruction and meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः।  
@@ -1109,11 +1197,6 @@ _अर्जुन बोले—_ हे कृष्ण! तो फिर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-For his is steadiness of mind whose senses are under control.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम एष क्रोध एष रजोगुणसमुद्भवः।  
@@ -1141,11 +1224,6 @@ _श्रीभगवान् बोले—_ रजोगुणसे उत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thinking of the objects of sense, a person's attachment is begotten towards them. From attachment springeth wrath; from wrath ariseth want of discrimination; from want of discrimination, loss of memory; from loss of memory, loss of understanding; and from loss of understanding (he) is utterly ruined.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,7 +1254,7 @@ Thinking of the objects of sense, a person's attachment is begotten towards them
 
 <details><summary>Ganguli</summary>
 
-But the self-restrained man, enjoying objects (of sense) with senses freed from attachment and aversion under his own control, attaineth to peace (of mind). On peace (of mind) being attained, the annihilation of all his miseries taketh place, since the mind of him whose heart is peaceful soon becometh steady. He who is not self-restrained hath no contemplation (of self). He who hath no contemplation hath no peace (of mind). Whence can there be happiness for him who hath no peace (of mind)? For the heart that follows in the wake of the sense moving (among their objects) destroys his understanding like the wind destroying a boat in the waters. Therefore, O thou of mighty arms, his is steadiness of mind whose senses are restrained on all sides from the objects of sense. The restrained man is awake when it is night for all creatures; and when other creatures are awake that is night to a discerning Muni.
+It hath been said that the senses are superior (to the body which is inert). Superior to the senses is the mind. Superior to the mind is the knowledge. But which is superior to knowledge is He.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1208,7 +1286,13 @@ But the self-restrained man, enjoying objects (of sense) with senses freed from 
 
 <details><summary>Ganguli</summary>
 
-He into whom all objects of desire enter, even as the waters enter the ocean which (though) constantly replenished still maintains its water-mark unchanged--(he) obtains peace (of mind) and not one that longeth for objects of desire. That man who moveth about, giving up all objects of desire, who is free from craving (for enjoyments) and who hath no affection and no pride, attaineth to peace (of mind).
+Thus knowing that which is superior to knowledge and restraining (thy) self by self, slay, O mighty-armed one, the enemy in the shape of desire which is difficult to conquer.'" [^g6_6_27_4_n1] [^g6_6_27_4_n2] [^g6_6_27_4_n3]
+
+[^g6_6_27_4_n1]: Desire, if not gratified, results in wrath. Thus say the commentators.
+
+[^g6_6_27_4_n2]: Prajahi is explained by both Sankara and Sreedhara as parityaja (cast off).
+
+[^g6_6_27_4_n3]: He is the Supreme Soul or Being.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1265,21 +1349,6 @@ He into whom all objects of desire enter, even as the waters enter the ocean whi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-This, O Partha, is the divine state. Attaining to it, one is never deluded. Abiding in it one obtains, on death, absorption into the Supreme Self.' [^g6_6_26_7_n1] [^g6_6_26_7_n2] [^g6_6_26_7_n3] [^g6_6_26_7_n4] [^g6_6_26_7_n5]
-
-[^g6_6_26_7_n1]: One may abstain, either from choice or inability to procure them, from the objects of enjoyment. Until, however, the very desire to enjoy is suppressed, one cannot be said to have attained to steadiness of mind. Of Aristotle's saying that he is a voluptuary who pines at his own abstinence, and the Christian doctrine of sin being in the wish, mere abstinence from the act constitutes no merit.
-
-[^g6_6_26_7_n2]: The particle 'he' in the second line is explained by both Sankara and Anandagiri as equivalent to Yasmat. The meaning becomes certainly clearer by taking the word in this sense. The 'he', however, may also be taken as implying the sense of "indeed."
-
-[^g6_6_26_7_n3]: Buddhi in the first line is explained by Sreedhara as Aintavishayak buddhi. Bhavanta Sreedhara explains, is Dhyanam; and Sankara as Atmajnanabhinivesas. K. T. Telang renders Bhavana as perseverance. I do not think this is correct.
-
-[^g6_6_26_7_n4]: Sankara, Anandagiri, and Nilakantha explain this sloka thus. Sreedhara explains it otherwise. The latter supposes the pronouns yat and tat to mean a particular sense among the Charatam indriyanam. If Sreedhara's interpretation be correct, the meaning would be--"That (one sense) amongst the senses moving (among their objects) which the mind follows, (that one sense) tosseth the mind's (or the man's) understanding about like the wind tossing a (drunken boatman's) boat on the waters." The parenthetical words are introduced by Sreedhara himself. It may not be out of place to mention here that so far as Bengal, Mithila and Benares are concerned, the authority of Sreedhara is regarded as supreme.
-
-[^g6_6_26_7_n5]: The vulgar, being spiritually dark, are engaged in worldly pursuits. The sage in spiritual light is dead to the latter.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

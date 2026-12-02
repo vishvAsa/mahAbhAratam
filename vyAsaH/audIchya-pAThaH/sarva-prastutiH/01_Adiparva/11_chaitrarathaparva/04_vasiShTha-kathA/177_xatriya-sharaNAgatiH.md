@@ -89,7 +89,7 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>Ganguli</summary>
 
-"Vasishtha continued, 'The Brahmana lady, thus addressed by them, said, 'Ye children, I have not robbed you of your eye-sight, nor am I angry with you. This child, however, of the Bhrigu race hath certainly been angry with you. There is little doubt, ye children, that ye have been robbed of your sight by that illustrious child whose wrath hath been kindled at the remembrance of the slaughter of his race. Ye children, while ye were destroying even the embryos of the Bhrigu race, this child was held by me in my thigh for a hundred years!
+"The Gandharva continued, 'Then, O Partha, Adrisyanti, who had been residing in Vasishtha's asylum, brought forth (when the time came) a son who was the perpetuator of Saktri's race and who was a second Saktri in everything. O foremost of Bharatas, that best of Munis, the illustrious Vasishtha himself performed the usual after-birth ceremonies of his grandson. And, because the Rishi Vasishtha had resolved on self-destruction but had abstained therefrom as soon as he knew of the existence of that child, that child, when born, was called Parasara (the vivifier of the dead). The virtuous Parasara, from the day of his birth, knew Vasishtha for his father and behaved towards the Muni as such.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,9 +144,7 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>Ganguli</summary>
 
-And in order that the prosperity of Bhrigu's race might be restored, the entire Vedas with their branches came unto this one even while he was in the womb. It is plain that this scion of the Bhrigu race, enraged at the slaughter of his fathers, desireth to slay you! It is by his celestial energy that your eyes have been scorched. Therefore, ye children, pray ye unto this my excellent child born of my thigh. Propitiated by your homage he may restore your eye-sight.'
-
-"Vasishtha continued, 'Hearing those words of the Brahmana lady, all these princes addressed the thigh-born child, saying, 'Be propitious!'
+One day, O son of Kunti, the child addressed Vasishtha, that first of Brahmana sages, as father, in the presence of his mother Adrisyanti.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +172,11 @@ And in order that the prosperity of Bhrigu's race might be restored, the entire 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Adrisyanti, hearing the very intelligible sound father sweetly uttered by her son, addressed him with tearful eyes and said, 'O child, do not address this thy grandfather as father?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,7 +207,7 @@ And in order that the prosperity of Bhrigu's race might be restored, the entire 
 
 <details><summary>Ganguli</summary>
 
-And the child became propitious unto them. And that best of Brahmana Rishis, in consequence of his having been born after tearing open his mother's thigh, came to be known throughout the three worlds by the name of Aurva (thigh-born).
+Thy father, O son, has been devoured by a Rakshasa in a different forest. O innocent one, he is not thy father whom thou regardest so.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,7 +237,7 @@ And the child became propitious unto them. And that best of Brahmana Rishis, in 
 
 <details><summary>Ganguli</summary>
 
-And those princes regaining their eye-sight went away.
+The revered one is the father of that celebrated father of thine.' Thus addressed by his mother that best of Rishis of truthful speech, gave way to sorrow, but soon fired up and resolved to destroy the whole creation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,7 +283,7 @@ And those princes regaining their eye-sight went away.
 
 <details><summary>Ganguli</summary>
 
-But the Muni Aurva of the Bhrigu race resolved upon overcoming the whole world. And the high-souled Rishi set his heart, O child, upon the destruction of every creature in the world.
+Then that illustrious and great ascetic Vasishtha, that foremost of all persons conversant with Brahma, that son of Mitravaruna, that Rishi acquainted with positive truth, addressed his grandson who had set his heart upon the destruction of the world. Hear, O Arjuna, the arguments by which Vasishtha succeeded in driving out that resolution from his grandson's mind.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +329,11 @@ But the Muni Aurva of the Bhrigu race resolved upon overcoming the whole world. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Then Vasishtha said, 'There was a celebrated king of the name of Kritavirya. That bull among the kings of the earth was the disciple of the Veda-knowing Bhrigus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,11 +384,6 @@ _वसिष्ठजीने (पराशरसे) कहा—_ वत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And that scion of the Bhrigu race, for paying homage (as he regarded) unto his slaughtered ancestors, devoted himself to the austerest of penances with the object of destroying the whole world.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददुः केचिद् द्विजातिभ्यो ज्ञात्वा क्षत्रियतो भयम्।  
@@ -408,6 +411,11 @@ And that scion of the Bhrigu race, for paying homage (as he regarded) unto his s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king, O child, after performing the Soma sacrifice, gratified the Brahmanas with great presents of rice and wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,9 +481,7 @@ And that scion of the Bhrigu race, for paying homage (as he regarded) unto his s
 
 <details><summary>Ganguli</summary>
 
-And desirous of gratifying his ancestors, the Rishi afflicted by his severe asceticism the three worlds with the celestials, the Asuras and human beings. The Pitris, then, learning what the child of their race was about, all came from their own region unto the Rishi and addressing him said:
-
-'Aurva, O son, fierce thou hast been in thy asceticism. Thy power hath been witnessed by us. Be propitious unto the three worlds. O, control thy wrath. O child, it was not from incapacity that the Bhrigus of souls under complete control were, all of them, indifferent to their own destruction at the hands of the murderous Kshatriyas. O child, when we grew weary of the long periods of life alloted to us, it was then that we desired our own destruction through the instrumentality of the Kshatriyas.
+After that monarch had ascended to heaven, an occasion came when his descendants were in want of wealth. And knowing that the Bhrigus were rich, those princes went unto those best of Brahmanas, in the guise of beggars. Some amongst the Bhrigus, to protect their wealth, buried it under earth; and some from fear of the Kshatriyas, began to give away their wealth unto (other) Brahmanas; while some amongst them duly gave unto the Kshatriyas whatever they wanted. It happened, however, that some Kshatriyas, in digging as they pleased at the house of particular Bhargava, came upon a large treasure. And the treasure was seen by all those bulls among Kshatriyas who had been there. Enraged at what they regarded as the deceitful behaviour of the Bhrigus, the Kshatriyas insulted the Brahmanas, though the latter asked for mercy. And those mighty bowmen began to slaughter the Bhrigus with their sharp arrows. And the Kshatriyas wandered over the earth, slaughtering even the embryos that were in the wombs of the women of the Bhrigu race. And while the Bhrigu race was thus being exterminated, the women of that tribe fled from fear to the inaccessible mountains of Himavat. And one amongst these women, of tapering thighs, desiring to perpetuate her husband's race, held in one of her thighs an embryo endued with great energy. A certain Brahmana woman, however, who came to know this fact, went from fear unto the Kshatriyas and reported the matter unto them.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,7 +556,7 @@ And desirous of gratifying his ancestors, the Rishi afflicted by his severe asce
 
 <details><summary>Ganguli</summary>
 
-The wealth that the Bhrigus had placed in their house underground had been placed only with the object of enraging the Kshatriyas and picking a quarrel with them. O thou best of Brahmanas, as we were desirous of heaven, of what use could wealth be to us? The treasurer of heaven (Kuvera) had kept a large treasure for us. When we found that death could not, by any means, overtake us all, it was then, O child, that we regarded this as the best means (of compassing our desire).
+And the Kshatriyas then went to destroy that embryo. Arrived at the place, they beheld the would-be mother blazing with inborn energy, and the child that was in her thigh came out tearing up the thigh and dazzling the eyes of those Kshatriyas like the midday sun. Thus deprived of their eyes, the Kshatriyas began to wander over those inaccessible mountains.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +578,11 @@ The wealth that the Bhrigus had placed in their house underground had been place
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And distressed at the loss of sight, the princes were afflicted with woe, and desirous of regaining the use of their eyes they resolved to seek the protection of that faultless woman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,7 +608,7 @@ The wealth that the Bhrigus had placed in their house underground had been place
 
 <details><summary>Ganguli</summary>
 
-They who commit suicide never attain to regions that are blessed. Reflecting upon this, we abstained from self-destruction. That which, therefore thou desirest to do is not agreeable to us. Restrain thy mind, therefore, from the sinful act of destroying the whole world. O child, destroy not the Kshatriyas nor the seven worlds.
+Then those Kshatriyas, afflicted with sorrow, and from loss of sight like unto a fire that hath gone out, addressed with anxious hearts that illustrious lady, saying, 'By thy grace. O lady, we wish to be restored to sight.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -629,7 +640,7 @@ They who commit suicide never attain to regions that are blessed. Reflecting upo
 
 <details><summary>Ganguli</summary>
 
-O, kill this wrath of thine that staineth thy ascetic energy.'"
+We shall then return to our homes all together and abstain for ever from our sinful practice. O handsome one, it behoveth thee with thy child to show us mercy. It behoveth thee to favour these kings by granting them their eye-sight.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

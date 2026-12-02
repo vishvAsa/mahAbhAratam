@@ -31,7 +31,7 @@ title_full = "019 युधिष्ठिर और दुर्योधनक
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Then Yuyudhana, the great hero of the Satwata race, came to Yudhishthira with a large army of foot, and horses and cars and elephants. And his soldiers of great valour come from various lands, bore various weapons of war, and heroic in look they beautified the Pandava army. And that army looked splendid by reason of battleaxes, and missiles and spears, and lances, and mallets, and clubs, and staves, and cords, and stainless swords, and daggers, and arrows of various kinds, all of the best temper. And the army, beautified by those weapons, and resembling in colour the cloudy sky, assumed an appearance like to amass of clouds with lightning-flashes in its midst. And the army counted an Akshauhini of troops. And when absorbed in the troops of Yudhishthira it entirely disappeared, as doth a small river when it enters the sea.
+"Vaisampayana said, 'Then Yuyudhana, the great hero of the Satwata race, came to Yudhishthira with a large army of foot, and horses and cars and elephants.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And his soldiers of great valour come from various lands, bore various weapons of war, and heroic in look they beautified the Pandava army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that army looked splendid by reason of battleaxes, and missiles and spears, and lances, and mallets, and clubs, and staves, and cords, and stainless swords, and daggers, and arrows of various kinds, all of the best temper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मेघप्रकाशस्य सौवर्णैः शोभितस्य च।  
@@ -132,6 +142,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the army, beautified by those weapons, and resembling in colour the cloudy sky, assumed an appearance like to amass of clouds with lightning-flashes in its midst. And the army counted an Akshauhini of troops. And when absorbed in the troops of Yudhishthira it entirely disappeared, as doth a small river when it enters the sea.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,11 +629,7 @@ And similarly came king Nila, the resident of the city of the Mahishmati, with m
 
 <details><summary>Ganguli</summary>
 
-And the two kings of Avanti, accompanied by a mighty force, brought to Duryodhana, each a separate Akshauhini of troops. And those tigers among men, the five royal brothers, the princes of Kekaya, hastened to Duryodhana with an Akshauhini of troops, and gladdened his heart. And from the illustrious king, of other quarters there came, O best of Bharata's race, three large divisions of troops. And thus Duryodhana had a force which numbered eleven Akshauhinis all eager to fight with the sons of Kunti, and bristling with banners of various forms. And, O descendant of Bharata, there was no space in the city of Hastinapura even for the principal leaders of Duryodhana's army.
-
-And for this reason the land of the five rivers, and the whole of the region called Kurujangala, and the forest of Rohitaka which was uniformly wild, and Ahichatra and Kalakuta, and the banks of the Ganga, and Varana, and Vatadhana, and the hill tracts on the border of the Yamuna--the whole of this extensive tract--full of abundant corn and wealth, was entirely overspread with the army of the Kauravas. And that army, so arranged, was beheld by the priest who had been sent by the king of the Panchalas to the Kurus.'"
-
-"Vaisampayana said, 'Then Drupada's priest, having approached the Kaurava chief, was honoured by Dhritarashtra as also by Bhishma and Vidura. And having first told the news of the welfare of the Pandavas, he enquired about the welfare of the Kauravas. And he spoke the following words in the midst of all the leaders of Duryodhana's army, 'The eternal duties of kings are known to you all. But though known, I shall yet recite them as an introduction to what I am going to say. Both Dhritarashtra and Pandu are known to be sons of the same father. There is no doubt that the share of each to the paternal wealth should be equal. The sons of Dhritarashtra obtained the paternal wealth. Why did not the sons of Pandu at all receive their paternal portion? Ye are aware how formerly the sons of Pandu did not receive their paternal property which was all usurped by Dhritarashtra's sons. The latter endeavoured in various ways to remove the sons of Pandu from their path by employment even of murderous contrivances; but as their destined terms of life had not wholly run out, the sons of Pandu could not be sent to the abode of Yama. Then again, when those high-souled princes had carved out a kingdom by their own strength, the mean-minded sons of Dhritarashtra, aided by Suvala's son, robbed them of it by deceit. This Dhritarashtra gave his sanction even to that act as hath been usual with him. And for thirteen years they were then sent to sojourn in the great wilderness. In the council-hall, they had also been subjected to indignities of various kinds, along with their wife, valiant though they were. And great also were the sufferings that they had to endure in the woods. Those virtuous princes had also to endure unspeakable woes in the city of Virata,--such as are endured only by vicious men when their souls transmigrate into the forms of inferior beings, Ye best of Kuru's race, overlooking all these injuries of yore they desire nothing but a peaceful settlement with the Kurus! Remembering their behaviour, and that of Duryodhana also, the latter's friends should entreat him to consent to peace! The heroic sons of Pandu are not eager for war with the Kurus. They desire to get back their own share without involving the world in ruin. If Dhritarashtra's son assigns a reason in favour of war, that can never be a proper reason. The sons of Pandu are more powerful.
+And the two kings of Avanti, accompanied by a mighty force, brought to Duryodhana, each a separate Akshauhini of troops. And those tigers among men, the five royal brothers, the princes of Kekaya, hastened to Duryodhana with an Akshauhini of troops, and gladdened his heart.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -678,6 +689,11 @@ And for this reason the land of the five rivers, and the whole of the region cal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from the illustrious king, of other quarters there came, O best of Bharata's race, three large divisions of troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ततस्तु सर्वेषां भूमिपानां महात्मनाम् ॥ २६ ॥  
@@ -704,6 +720,11 @@ And for this reason the land of the five rivers, and the whole of the region cal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus Duryodhana had a force which numbered eleven Akshauhinis all eager to fight with the sons of Kunti, and bristling with banners of various forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेकादशावृत्ताः सेना दुर्योधनस्य ताः ॥ २७ ॥  
@@ -729,6 +750,11 @@ And for this reason the land of the five rivers, and the whole of the region cal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O descendant of Bharata, there was no space in the city of Hastinapura even for the principal leaders of Duryodhana's army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,7 +787,7 @@ And for this reason the land of the five rivers, and the whole of the region cal
 
 <details><summary>Ganguli</summary>
 
-Seven Akshauhinis of troops have been collected on behalf of Yudhishthira, all eager to fight with the Kurus, and they are now awaiting his word of command. Others there are tigers among men, equal in might to a thousand Akshauhinis, such as Satyaki and Bhimasena, and the twin brothers of mighty strength. It is true that these eleven divisions of troops are arrayed on one side, but these are balanced on the other by the mighty-armed Dhananjaya of manifold form. And as Kiritin exceeds in strength even all these troops together, so also doth Vasudeva's son of great effulgence and powerful intellect.
+And for this reason the land of the five rivers, and the whole of the region called Kurujangala, and the forest of Rohitaka which was uniformly wild, and Ahichatra and Kalakuta, and the banks of the Ganga, and Varana, and Vatadhana, and the hill tracts on the border of the Yamuna--the whole of this extensive tract--full of abundant corn and wealth, was entirely overspread with the army of the Kauravas. And that army, so arranged, was beheld by the priest who had been sent by the king of the Panchalas to the Kurus.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -802,11 +828,6 @@ Seven Akshauhinis of troops have been collected on behalf of Yudhishthira, all e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Who is there that would fight, in view of the magnitude of the opposing force, the valour of Arjuna, and the wisdom of Krishna? Therefore, I ask you to give back what should be given, as dictated by morality and compact. Do not let the opportunity pass!'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

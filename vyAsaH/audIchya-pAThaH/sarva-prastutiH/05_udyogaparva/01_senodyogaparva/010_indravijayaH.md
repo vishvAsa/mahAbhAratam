@@ -31,7 +31,7 @@ title_full = "010 इन्द्रसहित देवताओंका भ
 
 <details><summary>Ganguli</summary>
 
-"Salya said, 'Then all the Rishis and the superior gods said, "Let the handsome Nahusha be crowned as king of the gods. He is powerful and renowned, and devoted to virtue ever more.' And they all went and said to him, 'O lord of the earth, be thou our king.' And Nahusha intent on his welfare, spoke to those gods and saints accompanied by the progenitors (of mankind), 'I am feeble; I am not capable of protecting you; it is a powerful person who should be your king; it is Indra who hath always been possessed of strength.'
+"Indra said, This whole indestructible universe, O gods, hath been pervaded by Vritra. There is nothing that can be equal to the task of opposing him. I was capable of yore, but now I am incapable.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +59,11 @@ _इन्द्र बोले—_ देवताओ! वृत्रास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What good betide you, can I do? I believe him to be unapproachable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थो ह्यभवं पूर्वमसमर्थोऽस्मि साम्प्रतम्।  
@@ -78,6 +83,13 @@ _इन्द्र बोले—_ देवताओ! वृत्रास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Powerful and magnanimous, possessing immeasurable strength in fight, he would be able to swallow up all the three worlds with the gods, the Asuras, and the men. Therefore, hear ye dwellers of heaven, this is my resolution. Proceeding to the abode of Vishnu, in company with that high-souled Being must we consult, and ascertain the means of slaying this ruthless wretch.'
+
+"Salya continued, 'Indra having thus spoken, the gods with that host of Rishis repaired to the mighty god Vishnu to place themselves under the-protection of that protector of all. And afflicted with the dread of Vritra, they said unto the Supreme Lord of the deities. Thou hadst in former times covered the three worlds with three steps. Thou hadst procured the ambrosial food, O Vishnu, and destroyed the Asuras in battle. Thou didst bind the great Asura Vali and hadst raised Indra to the throne of heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,11 +149,6 @@ _इन्द्र बोले—_ देवताओ! वृत्रास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And all the gods, led by the saints, spoke again to him, 'Aided by the virtue of our austerities, rule thou the kingdom of heaven.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते मघवता देवाः सर्षिगणास्तदा।  
@@ -168,11 +175,6 @@ _शल्य बोले—_ राजन्! इन्द्रके ऐस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-There is no doubt that we have all our respective fears.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +216,11 @@ There is no doubt that we have all our respective fears.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the lord of the gods, and this entire universe is pervaded by thee. Thou art the God, the mighty Deity, saluted by all persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं प्रभुः सर्वदेवानां त्वया सर्वमिदं ततम्।  
@@ -236,7 +243,7 @@ There is no doubt that we have all our respective fears.
 
 <details><summary>Ganguli</summary>
 
-Be crowned, O lord of monarchs, as the king of heaven.
+Be thou the refuge of all the celestials together with Indra, O best of gods. The whole universe, O slayer of Asuras, hath been pervaded by Vritra. And Vishnu said, 'I am no doubt bound to do what is for your good.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +271,11 @@ Be crowned, O lord of monarchs, as the king of heaven.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, therefore, tell you of a contrivance whereby he may be annihilated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं करणीयं मे भवतां हितमुत्तमम्।  
@@ -286,7 +298,7 @@ _भगवान् विष्णु बोले—_ देवताओ! म�
 
 <details><summary>Ganguli</summary>
 
-Whatever being may stand within thy sight, whether he be a god, an Asura, a Yaksha, a saint, a Pitri, or a Gandharva, thou shalt absorb his power and (thereby) wax strong. Always placing virtue before (all other things), be thou the ruler of the worlds. Protect also the Brahmarsis (Brahmana saints) and the gods in heaven.' Then, O lord of monarchs, Nahusha was crowned king in heaven. And placing virtue before (everything else), he became the ruler of all the worlds. And though always of a virtuous disposition, yet when he obtained that precious boon and the kingdom of heaven, Nahusha assumed a sensual turn of mind. And when Nahusha became the king of the gods, he surrounded himself with celestial nymphs, and with damsels of celestial birth, and took to enjoyments of various kinds, in the Nandana groves, on mount Kailasa, on the crest of Himavat, on Mandara. the White hill Sahya, Mahendra and Malaya, as, also upon seas and rivers. And he listened to various divine narratives that captivated both the ear and the heart, and to the play of musical instruments of different sorts, and to sweet vocal strains. And Viswavasu and Narada and bevies of celestial nymphs and bands of Gandharvas and the six seasons in living shapes, attended upon the king of the gods.
+Do ye with the Rishis and the Gandharvas repair to the place where Vritra that bearer of a universal form is and adopt towards him a conciliatory policy. You will thus succeed in overthrowing him. By virtue of my power, victory, ye gods, will be won by Indra, for, remaining invisible, I shall enter into his thunderbolt, that best of weapons. O foremost of gods, depart ye with the Rishis and the Gandharvas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,7 +390,9 @@ _शल्य कहते हैं—_ राजन्! भगवान् व
 
 <details><summary>Ganguli</summary>
 
-And fragrant breezes, refreshingly cool, blew round him.
+Let there be no delay in effecting a peace between Indra and Vritra.'
+
+"Salya continued, 'When he had thus spoken, the Rishis and the celestials placed Indra at their head, and uniting together, went away. Approaching Indra they behold Vritra glowing and resplendent as if scorching the ten points, and swallowing all the three worlds, and resembling the sun or the moon. And then the Rishis, came up to Vritra and spoke to him in conciliatory terms, saying, 'O thou unconquerable being, the whole of this universe hath been pervaded by thy energy. Thou art not able however to overpower Indra, O best of mighty beings.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +437,11 @@ And fragrant breezes, refreshingly cool, blew round him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A long period hath now elapsed since you began to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च शक्नोषि निर्जेतुं वासवं बलिनां वर।  
@@ -449,6 +468,11 @@ And fragrant breezes, refreshingly cool, blew round him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All beings, with the gods and the Asuras and men, are suffering from the effects of the fight. Let there be eternal friendship between thee and Indra. Thou shalt be happy and shall dwell eternally in Indra's regions.' And the mighty Vritra having heard the words of the saints, bowed his head unto them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीड्यन्ते च प्रजाः सर्वाः सदेवासुरमानुषाः।  
@@ -473,6 +497,11 @@ And fragrant breezes, refreshingly cool, blew round him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Asura (thus) spoke, 'What you, O highly-gifted beings, and also all these Gandharvas are saying, I have heard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +570,11 @@ _ऋषि बोले—_ एक बार साधु पुरुषों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye stainless beings, hear also what I have got to say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृढं सतां संगतं चापि नित्यं  
@@ -565,7 +599,9 @@ _ऋषि बोले—_ एक बार साधु पुरुषों�
 
 <details><summary>Ganguli</summary>
 
-And while that wretch was thus enjoying himself, on one occasion the goddess who was the favourite queen of Indra came in his sight. And that vicious soul, having looked at her, said to the courtiers, 'Why doth not this goddess, the queen of Indra, attend upon me? I am the monarch of the gods, and also the ruler of the worlds. Let Sachi make haste and visit me at my house.' Saddened at hearing this, the goddess said to Vrihaspati, 'Protect me, O Brahmana, from this Nahusha. I come to you as my refuge. You always say, O Brahmana, that I have got on my person all the auspicious marks, being the favourite of the divine king; that I am chaste, devoted to my lord, and destined never to become a widow. All this about me you have said before. Let your words be made true. O possessor of great powers, O lord, you never spoke words that were vain. Therefore, O best of Brahmanas, this that you have said ought to be true.' Then Vrihaspati said to the queen of Indra who was beside herself through fear, 'What thou hast been told by me will come to be true, be sure, O goddess. Thou shalt see Indra, the lord of the gods, who will soon come back here. I tell thee truly, thou hast no fear from Nahusha; I shall soon unite thee with Indra.' Now Nahusha came to hear that Indra's queen had taken refuge with Vrihaspati, the son of Angiras.
+How can there be peace between us two, Indra and myself? How can there be friendship, ye gods, between two hostile powers?' The Rishis said, 'Friendship among righteous persons happens at a single meeting. It is a desirable object. Thereafter will happen what is fated to be. The opportunity of forming friendship with a righteous person should not be sacrificed. Therefore, the friendship of the righteous should be sought. The friendship of the righteous is (like) excellent wealth, for he that is wise would give advice when it is needed. The friendship of a good person is of great use; therefore, a wise person should not desire to kill a righteous one. Indra is honoured by the righteous, and is the refuge of magnanimous persons, being veracious and unblamable, and knows what virtue is, and is possessed of a refined judgment. Let there be eternal friendship between thee and Indra, as described above. In this way, have faith (in him); let not thy heart be differently inclined.'
+
+"Salya said, 'Hearing these words of the great Rishis, the illustrious Asura spoke to them, 'No doubt, the Rishis, endued with supernatural powers, are to be respected by me. Let what I am going to say, ye gods, be performed in its entirety; then I shall do everything that (these) best of Brahmanas have said to me. Ye lords of the Brahmana race, ordain so that Indra himself or the gods do not kill me by what is dry, or wet; by stone, or by wood; by a weapon fit for close fight, or by a missile; in the day time, or at night. On those terms eternal peace with Indra would be acceptable to me,--Very good! was what the Rishis told him, O best of Bharata race.' Thus peace having been concluded, Vritra was very much pleased. And Indra also became pleased though constantly occupied with the thought of killing Vritra.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,11 +648,6 @@ And while that wretch was thus enjoying himself, on one occasion the goddess who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And at this, the king became highly enraged.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +719,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the chief of the deities passed his time in search of a loophole, uneasy (in mind).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव ऋषयस्तमूचुर्भरतर्षभ ।  
@@ -728,6 +764,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on a certain day when it was evening and the hour awful, Indra caught sight of the mighty Asura on the coast of the sea. And he bethought himself of the boon that was granted to the illustrious Asura, saying, 'This is the awful evening time; it is neither day, nor night; and this Vritra, my enemy, who hath stripped me of my all, must undoubtedly be killed by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छिद्रान्वेषी समुद्विग्नः सदा वसति देवराट्।  
@@ -752,6 +793,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It I do not kill Vritra, this great and mighty Asura of gigantic frame, even by deceit, it will not go well with me.' And as Indra thought of all this, bearing Vishnu in mind he beheld at that instant in the sea a mass of froth as large as a hill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संध्याकाल उपावृत्ते मुहूर्ते चातिदारुणे।  
@@ -775,6 +821,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'This is neither dry, nor wet, nor is it a weapon; let me hurl it at Vritra. Without doubt, he will die immediately.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +873,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he threw at Vritra that mass of froth blended with the thunderbolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सवज्रमथ फेनं तं क्षिप्रं वृत्रे निसृष्टवान्।  
@@ -841,6 +897,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vishnu, having entered within that froth, put an end to the life of Vritra. And when Vritra was killed, the cardinal points were free from gloom; and there also blew a pleasant breeze; and all beings were much pleased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +923,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the deities with the Gandharvas and Yakshas and Rakshasas, with the great snakes and saints, glorified the mighty Indra with various laudatory hymns. And saluted by all beings, Indra spoke words of encouragement to all. And his heart was glad as also that of everyone of the gods for having killed the foe. And knowing the nature of virtue, he worshipped Vishnu, the most praiseworthy of all objects in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवाः सगन्धर्वा यक्षरक्षोमहोरगाः।  
@@ -881,6 +947,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now when the mighty Vritra, terrible to the gods, was killed, Indra became overpowered by falsehood, and he became exceedingly sad; and he was also overpowered by the sin of Brahmanicide on account of having killed the three-headed son of Twashtri. And he betook himself to the confines of the worlds, and became bereft of his senses and consciousness. And overpowered by his own sins, he could not be recognised. And he lay concealed in water, just like a writhing snake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1019,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the lord of celestials, oppressed with the dread of Brahmanicide, had vanished from sight, the earth looked as if a havoc had passed over it. And it became treeless, and its woods withered; and the course of rivers was interrupted; and the reservoirs lost all their water; and there was distress among animals on account of cessation of rains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिच्छन्नोऽवसच्चाप्सु चेष्टमान इवोरगः ।  
@@ -970,6 +1046,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the deities and all the great Rishis were in exceeding fear; and the world had no king, and was overtaken by disasters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्षोभश्चापि सत्त्वानामनावृष्टिकृतोऽभवत् ।  
@@ -991,6 +1072,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the deities and the divine saints in heaven, separated from the chief of the gods, became terrified, and wondered who was to be their king. And nobody had any inclination to act as the king of the gods.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -90,9 +90,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 3–18)</summary>
+<details><summary>Ganguli</summary>
 
 (Chaitraratha Parva continued)
+
+"The Gandharva continued, 'When that maiden disappeared, that feller of hostile ranks deprived of his senses by Kama (concupiscence) himself fell down on the earth. And as the monarch fell down, that maiden of sweet smiles and prominent and round hips appeared again before him, and smiling sweetly, said unto that perpetuator of Kuru's race these honeyed words, 'Rise, rise, O chastiser of foes! Blest be thou; it behoveth thee not, O tiger among kings, to lose thy reason, a celebrated man as thou art in the world.' Addressed in these honeyed words, the king opened his eyes and saw before him that selfsame girl of swelling hips. The monarch who was burning with the flame of desire then addressed that black-eyed damsel in accents, weak with emotion, and said, 'Blest be thou O excellent woman of black eyes! As I am burning with desire and paying thee court, O, accept me! My life is ebbing away. O thou of large eyes, for thy sake it is, O thou of the splendour of the filaments of the lotus, that Kama is incessantly piercing me with his keen shafts without stopping for a moment!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +158,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O amiable and cheerful girl, I have been bitten by Kama who is even like a venomous viper. O thou of swelling and large hips, have mercy on me! O thou of handsome and faultless features, O thou of face like unto the lotus-petal or the moon, O thou of voice sweet as that of singing Kinnaras, my life now depends on thee! Without thee, O timid one, I am unable to live!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा त्वं पीनायतश्रोणि मामाप्नुहि वरानने।  
@@ -181,6 +188,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of eyes like lotus-petals, Kama is piercing me incessantly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +234,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O large-eyed girl, be merciful unto me! It becometh thee not, O black-eyed maid, to cast me off; O handsome girl, it behoveth thee to relieve me from such affliction by giving me thy love! At first sight thou hast attracted my heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्तं मामसितापाङ्गि न परित्यक्तुमर्हसि।  
@@ -247,6 +264,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My mind wandereth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +300,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding thee I like not to cast my eyes on any other woman! Be merciful! I am thy obedient slave--thy adorer! O, accept me! O beautiful lady, O large-eyed girl at the sight of thee, the god of desire hath entered my heart, and is piercing me with his shafts! O thou of lotus-eyes, the flame of desire burneth within me! O, extinguish that flame with the water of thy love poured on it! O beautiful lady, by becoming mine, pacify thou the irrepressible god of desire that hath appeared here armed with his deadly bow and arrows and that is piercing me incessantly with those keen shafts of his!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,7 +346,9 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 
 <details><summary>Ganguli</summary>
 
-"The Gandharva continued, 'When that maiden disappeared, that feller of hostile ranks deprived of his senses by Kama (concupiscence) himself fell down on the earth.
+O thou of the fairest complexion, wed me according to the Gandharva form, for, O thou of tapering hips, of all forms of marriage the Gandharva hath been said to be the best.'
+
+"The Gandharva continued, 'Hearing those words of the monarch, Tapati made answer, 'O king, I am not the mistress of my own self!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,11 +381,6 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 20–21)</summary>
-
-And as the monarch fell down, that maiden of sweet smiles and prominent and round hips appeared again before him, and smiling sweetly, said unto that perpetuator of Kuru's race these honeyed words, 'Rise, rise, O chastiser of foes!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,11 +433,6 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 22–24)</summary>
-
-Blest be thou; it behoveth thee not, O tiger among kings, to lose thy reason, a celebrated man as thou art in the world.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,9 +489,9 @@ Blest be thou; it behoveth thee not, O tiger among kings, to lose thy reason, a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 25–26)</summary>
+<details><summary>Ganguli</summary>
 
-Addressed in these honeyed words, the king opened his eyes and saw before him that selfsame girl of swelling hips.
+Be it known that I am a maiden under the control of my father. If thou really entertainest an affection for me, demand me of my father. Thou sayest, O king, that thy heart hath been robbed by me. But thou also hast, at first sight, robbed me of my heart; I am not the mistress of my body, and therefore, O best of kings, I do not approach thee; women are never independent. What girl is there in the three worlds that would not desire thee for her husband, as thou art kind unto all thy dependents and as thou art born in a pure race? Therefore, when the opportunity comes, ask my father Aditya for my hand with worship, ascetic penances, and vows. If my father bestoweth me upon thee, then, O king, I shall ever be thy obedient wife.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +513,11 @@ Addressed in these honeyed words, the king opened his eyes and saw before him th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My name is Tapati and I am the younger sister of Savitri, and the daughter, O bull amongst Kshatriyas of Savitri, of (Sun) the illuminator of the universe.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

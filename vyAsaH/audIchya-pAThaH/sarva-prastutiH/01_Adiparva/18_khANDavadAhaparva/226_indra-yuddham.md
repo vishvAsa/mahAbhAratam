@@ -66,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खाण्डवं च वनं सर्वं पाण्डवो बहुभिः शरैः।  
@@ -85,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Then Vibhatsu, the son of Pandu, invoking his excellent weapons, prevented that shower of rain by Indra, by means of a shower of his own weapons. And Arjuna of immeasurable soul soon covered the forest of Khandava with innumerable arrows like the moon covering the atmosphere with a thick fog. When the sky above that forest was thus covered with the arrows of Arjuna no living creature could then escape from below.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,11 +466,6 @@ Then the eater of clarified butter (Agni), glad because none could baffle him, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then those birds and snakes, deprived of life, fell into the burning element below.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखशीतानिलवहं प्रकृतिस्थार्कमण्डलम् ।  
@@ -561,6 +566,11 @@ Then those birds and snakes, deprived of life, fell into the burning element bel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those birds and snakes, deprived of life, fell into the burning element below.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,7 +847,7 @@ Yama, O king, took up the death-dealing mace, and Kuvera his spiked club, and Va
 
 <details><summary>Ganguli</summary>
 
-And Skanda (Kartikeya) took up his long lance and stood motionless like the mountain of Meru. The Aswins stood there with resplendent plants in their hands.
+And Skanda (Kartikeya) took up his long lance and stood motionless like the mountain of Meru.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -862,7 +872,7 @@ And Skanda (Kartikeya) took up his long lance and stood motionless like the moun
 
 <details><summary>Ganguli</summary>
 
-Dhatri stood, bow in hand, and Jaya with a thick club. Tvashtri of great strength took up in wrath, a huge mountain and Surya stood with a bright dart, and Mrityu with a battle-axe.
+The Aswins stood there with resplendent plants in their hands. Dhatri stood, bow in hand, and Jaya with a thick club. Tvashtri of great strength took up in wrath, a huge mountain and Surya stood with a bright dart, and Mrityu with a battle-axe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -952,7 +962,7 @@ Aryaman stalked about with a terrible bludgeon furnished with sharp spikes, and 
 
 <details><summary>Ganguli</summary>
 
-And Rudras and the Vasus, the mighty Maruts and the Viswedevas and the Sadhyas, all resplendent with their own energy,--these and many other celestials, armed with various weapons rushed against those exalted of men, Krishna and Partha, for smiting them down. Then were seen in that great conflict wonderful portents all around robbing every creature of his sense, and resembling those that appeared at the time of the universal dissolution.
+And Rudras and the Vasus, the mighty Maruts and the Viswedevas and the Sadhyas, all resplendent with their own energy,--these and many other celestials, armed with various weapons rushed against those exalted of men, Krishna and Partha, for smiting them down.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -986,11 +996,6 @@ And Rudras and the Vasus, the mighty Maruts and the Viswedevas and the Sadhyas, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-But Arjuna and Krishna, fearless and invincible in battle, beholding Sakra and the other celestials prepared for fight, calmly waited, bows in hands.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1032,11 @@ But Arjuna and Krishna, fearless and invincible in battle, beholding Sakra and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then were seen in that great conflict wonderful portents all around robbing every creature of his sense, and resembling those that appeared at the time of the universal dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगच्छतस्ततो देवानुभौ युद्धविशारदौ ॥ ४१ ॥  
@@ -1055,7 +1065,7 @@ But Arjuna and Krishna, fearless and invincible in battle, beholding Sakra and t
 
 <details><summary>Ganguli</summary>
 
-Skilled in battle, those heroes in wrath assailed the advancing host of celestials with their own thunderlike arrows.
+But Arjuna and Krishna, fearless and invincible in battle, beholding Sakra and the other celestials prepared for fight, calmly waited, bows in hands. Skilled in battle, those heroes in wrath assailed the advancing host of celestials with their own thunderlike arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

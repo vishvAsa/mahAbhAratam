@@ -37,6 +37,11 @@ title_full = "069 द्रौपदीका चेतावनीयुक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Draupadi said,--'Wait a little, thou worst of men, thou wicked-minded Dussasana. I have an act to perform--a high duty that hath not been performed by me yet. Dragged forcibly by this wretch's strong arms, I was deprived of my senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरस्तात् करणीयं मे न कृतं कार्यमुत्तरम्।  
@@ -67,6 +72,11 @@ _द्रौपदी बोली—_ हाय! मेरा जो कार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I salute these reverend seniors in this assembly of the Kurus. That I could not do this before cannot be my fault.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादं करोम्येषां कुरूणां कुरुसंसदि।  
@@ -92,9 +102,9 @@ _द्रौपदी बोली—_ हाय! मेरा जो कार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 3–6)</summary>
+<details><summary>Ganguli</summary>
 
-Vaisampayana said,--"The kings present in that assembly, from tear of Duryodhana, uttered not a word, good or ill, although they beheld Draupadi crying piteously in affliction like a female osprey, and repeatedly appealing to them.
+Vaisampayana said,--"Dragged with greater force than before, the afflicted and helpless Draupadi, undeserving of such treatment, falling down upon the ground, thus wept in that assembly of the Kurus,--
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"'Alas, only once before, on the occasion of the Swayamvara, I was beheld by the assembled kings in the amphitheatre, and never even once beheld afterwards. I am to-day brought before this assembly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +195,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She whom even the winds and the sun had seen never before in her palace is to-day before this assembly and exposed to the gaze of the crowd.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां न मृष्यन्ति वातेन स्पृश्यमानां गृहे पुरा।  
@@ -200,9 +220,9 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–8)</summary>
+<details><summary>Ganguli</summary>
 
-And the son of Dhritarashtra beholding those kings and sons and grand sons of kings all remaining silent, smiled a little, and addressing the daughter of the king of Panchala, said,--O Yajnaseni, the question thou hast put dependeth on thy husbands--on Bhima of mighty strength, on Arjuna, on Nakula, on Sahadeva. Let them answer thy question. O Panchali, let them for thy sake declare in the midst of these respectable men that Yudhishthira is not their lord, let them thereby make king Yudhishthira the just a liar.
+Alas, she whom the sons of Pandu could not, while in her palace, suffer to be touched even by the wind, is to-day suffered by the Pandavas to be seized and dragged by this wretch. Alas, these Kauravas also suffer their daughter-in-law, so unworthy of such treatment, to be thus afflicted before them. It seemeth that the times are out of joint. What can be more distressing to me, than that though high-born and chaste, I should yet be compelled to enter this public court? Where is that virtue for which these kings were noted? It hath been heard that the kings of ancient days never brought their wedded wives into the public court. Alas, that eternal usage hath disappeared from among the Kauravas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,11 +270,6 @@ And the son of Dhritarashtra beholding those kings and sons and grand sons of ki
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 9–10)</summary>
-
-Thou shalt then be freed from the condition of slavery. Let the illustrious son of Dharma, always adhering to virtue, who is even like Indra, himself declare whether he is not thy lord.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म्यां स्त्रियं सभां पूर्वे न नयन्तीति नः श्रुतम्।  
@@ -281,6 +296,11 @@ Thou shalt then be freed from the condition of slavery. Let the illustrious son 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Else, how is it that the chaste wife of the Pandavas, the sister of Prishata's son, the friend of Vasudeva, is brought before this assembly?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,7 +334,7 @@ Thou shalt then be freed from the condition of slavery. Let the illustrious son 
 
 <details><summary>Ganguli</summary>
 
-At his words, accept thou the Pandavas or ourselves without delay.
+Ye Kauravas, I am the wedded wife of king Yudhishthira the just, hailing from the same dynasty to which the King belonged. Tell me now if I am a serving-maid or otherwise. I will cheerfully accept your answer.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,11 +356,6 @@ At his words, accept thou the Pandavas or ourselves without delay.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 12–13)</summary>
-
-Indeed, all the Kauravas present in this assembly are floating in the ocean of thy distress.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +383,11 @@ Indeed, all the Kauravas present in this assembly are floating in the ocean of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This mean wretch, this destroyer of the name of the Kurus, is afflicting me hard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितां वाप्यजितां वापि मन्यध्वं मां यथा नृपाः।  
@@ -393,11 +413,6 @@ Indeed, all the Kauravas present in this assembly are floating in the ocean of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Endued with magnanimity, they are unable to answer thy question, looking at thy unfortunate husbands.'"
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानस्मि कल्याणि धर्मस्य परमा गतिः।  
@@ -417,11 +432,6 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 15–17)</summary>
-
-Vaisampayana continued,--"Hearing these words of the Kuru king, all who were present in the assembly loudly applauded them.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +488,11 @@ Vaisampayana continued,--"Hearing these words of the Kuru king, all who were pre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye Kauravas, I cannot bear it any longer. Ye kings, I desire ye to answer whether ye regard me as won or unwon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनमन्तः कुलस्यायं भविता नचिरादिव।  
@@ -505,7 +520,7 @@ Vaisampayana continued,--"Hearing these words of the Kuru king, all who were pre
 
 <details><summary>Ganguli</summary>
 
-And shouting approvingly, they made signs unto one another by motions of their eyes and lips. And amongst some that were there, sounds of distress such as 'O! and 'Alas!" were heard.
+I will accept your verdict whatever it be.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,7 +561,7 @@ And shouting approvingly, they made signs unto one another by motions of their e
 
 <details><summary>Ganguli</summary>
 
-And at these words of Duryodhana, so delightful (to his partisans), the Kauravas present in that assembly became exceedingly glad.
+"Hearing these words, Bhishma answered, I have already said, O blessed one that the course of morality is subtle. Even the illustrious wise in this world fail to understand it always. What in this world a strong man calls morality is regarded as such by others, however otherwise it may really be; but what a weak man calls morality is scarcely regarded as such even if it be the highest morality. From the importance of the issue involved, from its intricacy and subtlety, I am unable to answer with certitude the question thou hast asked. However, it is certain that as all the Kurus have become the slaves of covetousness and folly, the destruction of this our race will happen on no distant date. O blessed one, the family into which thou hast been admitted as a daughter-in-law, is such that those who are born in it, however much they might be afflicted by calamities, never deviate from the paths of virtue and morality. O Princess of Panchala, this conduct of thine also, viz. that though sunk in distress, thou still easiest thy eyes on virtue and morality, is assuredly worthy of thee. These persons, Drona and others, of mature years and conversant with morality, sit heads downwards like men that are dead, with bodies from which life hath departed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,7 +594,7 @@ And at these words of Duryodhana, so delightful (to his partisans), the Kauravas
 
 <details><summary>Ganguli</summary>
 
-And the kings, with faces turned sideways, looked upon Yudhishthira conversant with the rules of morality, curious to hear what he would say.
+It seemeth to me, however, that Yudhishthira is an authority on this question. It behoveth him to declare whether thou art won or not won."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

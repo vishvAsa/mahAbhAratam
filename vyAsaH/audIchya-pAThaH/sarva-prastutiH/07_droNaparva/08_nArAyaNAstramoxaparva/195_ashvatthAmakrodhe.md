@@ -128,7 +128,7 @@ _संजय कहते हैं—_ नरश्रेष्ठ! पाप�
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'When the weapon called Narayana was invoked, violent winds began to blow with showers of rain, and peals of thunder were heard although the sky was cloudless. The earth trembled, and the seas swelled up in agitation.
+"Sanjaya said..
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,7 +191,7 @@ _संजय कहते हैं—_ नरश्रेष्ठ! पाप�
 
 <details><summary>Ganguli</summary>
 
-The rivers began to run in a contrary course.
+'Hearing of the slaughter of his sire by Dhrishtadyumna, of sinful deeds, Drona's son was filled with grief and rage, O bull among men. Filled with rage, O king, his body seems to blaze forth like that of the Destroyer while engaged in slaughtering creatures at the end of Yuga. Repeatedly wiping his tearful eyes, and breathing hot sighs in rage, he said unto Duryodhana, I have now learnt how my sire has been slain by those low wretches after he laid aside his weapons, and how also has a sinful act been perpetrated by Yudhishthira disguised in the grab of virtue! I have now heard of that unrighteous and exceedingly cruel act of Dharma's son. Indeed, to those engaged in battle, either of the two things must happen, viz., victory or defeat. Death in battle is always to be applauded. That death, in battle, of a person engaged in fight, which takes place under circumstances of righteousness, is not deserving of grief, as has been observed by the sages. Without doubt, my sire has gone to the region of heroes. He having met with such a death, I should not grieve for him. The humiliation, however, of a seizure of his locks, that he sustained in the very sight of all the troops, while he was righteously engaged in battle, is tearing the very core of my heart. Myself alive, my sire's locks were seized, why should sonless people then entertain a desire of offspring?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,7 +248,7 @@ The rivers began to run in a contrary course.
 
 <details><summary>Ganguli</summary>
 
-The summits of mountains, O Bharata, began to split.
+People perpetrate unrighteous acts or humiliate others, moved by lust or wrath or folly or hatred or levity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,9 +282,7 @@ The summits of mountains, O Bharata, began to split.
 
 <details><summary>Ganguli</summary>
 
-Diverse animals began to pass by the left side of the Pandavas. Darkness set in, the sun became obscure. Diverse kinds of carnivorous creatures began to alight on the field in joy. The gods, the Danavas, and the Gandharvas, O monarch, all became inspired with fear. Beholding that tremendous agitation (in nature), all began to ask one another loudly about its cause. Indeed, seeing that fierce and terrible weapon invoked by Drona's son, all the kings, inspired with fear, felt great pain.' [^g7_7_197_1_n1]
-
-[^g7_7_197_1_n1]: Literally, "the animals kept the Pandavas to their right."
+The cruel and wicked-souled son of Prishata hath perpetrated this exceedingly sinful act in total disregard of me Dhrishtadyumna, therefore, shall surely suffer the dreadful consequence of that act, as also the false-speeched son of Pandu, that has acted so wrongly.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,7 +330,7 @@ Diverse animals began to pass by the left side of the Pandavas. Darkness set in,
 
 <details><summary>Ganguli</summary>
 
-"Dhritarashtra said, 'Tell me, O Sanjaya, what counsel was adopted by the Pandavas for the protection of Dhrishtadyumna when they saw the Kauravas once more advance to battle, rallied by Drona's son who was scorched by grief and unable to brook the slaughter of his sire?'
+Today, the earth shall certainly drink the blood of that king Yudhishthira the just, who caused the preceptor, by an act of deceit to lay aside his weapons.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +366,11 @@ Diverse animals began to pass by the left side of the Pandavas. Darkness set in,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I swear by truth, O Kauraveya, as also by my religious acts, that I shall never bear the burden of life if I fail to exterminate the Panchalas. By every means I contend with the Panchalas in dreadful strife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शपे सत्येन कौरव्य इष्टापूर्तेन चैव ह ॥ १४ ॥  
@@ -397,6 +400,11 @@ Diverse animals began to pass by the left side of the Pandavas. Darkness set in,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall certainly slay in battle Dhrishtadyumna, that perpetrator of unrighteous deeds. Mild or violent, let the means be what they will, I shall effect the destruction of all the Panchalas before peace becomes mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नं च समरे हन्ताहं पापकारिणम्।  
@@ -420,7 +428,7 @@ Diverse animals began to pass by the left side of the Pandavas. Darkness set in,
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya continued, 'Having behold before the Dhartarashtras fly away, Yudhishthira, seeing them once more prepared for furious battle, addressed Arjuna, saying, 'After the preceptor Drona had been slain in battle by Dhrishtadyumna, like the mighty Asura, Vritra, by the wielder of the thunderbolt, (the Kurus), O Dhananjaya, becoming cheerless, gave up all hopes of victory. Desirous of saving themselves, all of them fled away from battle. Some kings fled, riding on cars borne along irregular course without Parshni drivers, and divested of standards and banners and umbrellas, and with their Kuvaras and boxes broken, and all their equipments displaced. Others, struck with panic and deprived of their senses, themselves striking the steeds of their cars with their feet, fled precipitately. Others, riding on cars with broken yokes and wheels and Akshas, fled afflicted with fear. Others on horseback were carried away, their bodies half displaced from their saddles. Others, dislodged from their seats, and pinned by shafts to the necks of elephants, were quickly carried away by those animals. Others wore trodden to death all around by elephants, afflicted and mangled with arrows. Others, deprived of weapons and divested of armour, fell from their vehicles and animal down upon the earth. Others were cut by car-wheels, or crushed by steeds and elephants. Others loudly calling after their sires and sons, fled away in fear, without recognising one another, deprived of all energy by grief. Some, placing their sons and sires and friends and brothers (on vehicles) and taking off their armour, were seen washing them with water. After the slaughter of Drona, (the Kuru) army, fallen into such a plight, fled away precipitously. By whom then hath it been rallied? Tell me, if thou knowest. The sound of neighing steeds and trumpeting elephants, mingled with the clatter of car-wheels, is heard loud. These sounds, so fierce, occuring in the Kuru ocean, are repeatedly swelling up and causing my troops to tremble. This terrific uproar, making the hair stand on end, that is now heard, would, it seems, swallow the three worlds with Indra at their head. I think this terrible uproar is uttered by the wielder of the thunderbolt himself.
+O Kaurava! O tiger among men, persons desire children so that obtaining them they may be rescued from great fears both here and hereafter. My sire, however, fell unto that plight, like a friendless creature, although myself am alive, his disciple and son, resembling a mountain (in might).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,11 +458,6 @@ Diverse animals began to pass by the left side of the Pandavas. Darkness set in,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-It is evident that upon the fall of Drona, Vasava himself is approaching (against us) for the sake of the Kauravas.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पित्रा तु मम सावस्था प्राप्ता निर्बन्धुना यथा ॥ १८ ॥  
@@ -480,6 +483,11 @@ It is evident that upon the fall of Drona, Vasava himself is approaching (agains
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on my celestial weapons. Fie on my arms. Fie on my prowess. Since Drona, although he had a son in me, had his locks seized!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,7 +517,7 @@ It is evident that upon the fall of Drona, Vasava himself is approaching (agains
 
 <details><summary>Ganguli</summary>
 
-Our hairs have stood on their ends, our foremost of car-warriors are all afflicted with anxiety.
+I shall, therefore, O chief of the Bharatas, now achieve that by which I may be freed from the debt I owe to my sire, now gone to the other world. He that is good never indulges in self-praise.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,7 +548,7 @@ Our hairs have stood on their ends, our foremost of car-warriors are all afflict
 
 <details><summary>Ganguli</summary>
 
-O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that mighty car-warrior, like the lord of the celestials himself, that rallying this terrible and swelling host, is causing it to return?'
+Unable, however, to brook the slaughter of my sire, I speak of my prowess.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +577,11 @@ O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that might
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the Pandavas, with Janardana among them, behold my energy today, while I grind all their troops, achieving what is done (by the destroyer himself) at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य पश्यन्तु मे वीर्यं पाण्डवाः सजनार्दनाः ॥ २२ ॥  
@@ -594,6 +607,11 @@ O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that might
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither the gods, nor the Gandharvas, nor the Asuras, the Uragas, and the Rakshasas, nor all the foremost of men, shall today be able to vanquish me on my car in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,7 +642,7 @@ O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that might
 
 <details><summary>Ganguli</summary>
 
-"Arjuna said, 'He, relying upon whose energy the Kauravas, having addressed themselves to the accomplishment of fierce feats, are blowing their conchs and staying with patience, he about whom thou hast thy doubts. O king, as to who he may be that is roaring so loud, having rallied the Dhartarashtras after the fall of the disarmed preceptor, he, who is endued with modesty, possessed of mighty arms, has the tread of an infuriated elephant, owns a face like that of a tiger, always achieves fierce feats, and dispels the fears of the Kurus, he upon whose birth Drona gave away a thousand kine unto Brahmanas of high worth, he O king, that is roaring so loud, is Aswatthaman.
+There is none in the world equal to me or Arjuna in knowledge of weapons.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +679,11 @@ O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that might
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Entering into the midst of the troops, like the sun himself in the midst of his blazing rays, I shall today use my celestial weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृशमिष्वसनादद्य मत्प्रयुक्ता महाहवे ।  
@@ -683,7 +706,7 @@ O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that might
 
 <details><summary>Ganguli</summary>
 
-As soon as he was born, that hero neighed like Indra's steed and caused the three worlds to tremble at that sound.
+Today, applied by me, innumerable shafts, sped from my bow in dreadful battle, displaying their terrible energy, I shall grind the Pandavas. Today, all the points of the compass, O king will be seen by the warriors of our army shrouded with my winged arrows of keen points, as if with torrents of rain.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -708,7 +731,7 @@ As soon as he was born, that hero neighed like Indra's steed and caused the thre
 
 <details><summary>Ganguli</summary>
 
-Hearing that sound, an invisible being, O lord, (speaking audibly) bestowed upon him the name of Aswatthaman (the horse-voiced).
+Scattering showers of shafts on all sides with a loud noise, I shall overthrow my foes, like a tempest felling trees.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +761,11 @@ Hearing that sound, an invisible being, O lord, (speaking audibly) bestowed upon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither Vibhatsu, nor Janardana, nor Bhimasena, nor Nakula, nor Sahadeva, nor king Yudhishthira, nor Prishata's wicked-souled son (Dhrishtadyumna), nor Sikhandin, nor Satyaki, O Kauravya, knoweth that weapon which I have, along with the mantras, for hurting and withdrawing it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -778,7 +806,7 @@ Hearing that sound, an invisible being, O lord, (speaking audibly) bestowed upon
 
 <details><summary>Ganguli</summary>
 
-That hero, O son of Pandu, is roaring today.
+Formerly on one occasion, Narayana, assuming the from of a Brahmana, came to my father. Bowing unto him, my father presented his offerings unto him in due form. Taking them himself, the divine Lord offered to give him a boon. My father then solicited that supreme weapon called Narayana. The divine Lord, the foremost of all gods, addressing my sire, said, No man shall ever become thy equal in battle. This weapon, however, O Brahmana, should never be used in haste. It never comes back without effecting the destruction of the foe. I know none whom it may not slay, O lord! Indeed, It would slay even the unslayable. Therefore, it should not be used (without the greatest deliberation). This mighty weapon, O scorcher of foes, should never be hurled upon persons that abandon their cars or weapons in battle, or upon those that seek for quarter or those that wield themselves up.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -812,7 +840,7 @@ That hero, O son of Pandu, is roaring today.
 
 <details><summary>Ganguli</summary>
 
-Prishata's son, by an exceedingly cruel act, assailed Drona and took his life as if the latter was without a preceptor.
+He who seeketh to afflict in battle the unslayable with it, is himself exceedingly afflicted by it! '--My sire thus received that weapon.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -836,11 +864,6 @@ Prishata's son, by an exceedingly cruel act, assailed Drona and took his life as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Yonder stayeth the preceptor of that Drona.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,11 +892,6 @@ Yonder stayeth the preceptor of that Drona.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Since of the prince of the Panchalas seized my preceptor by the hair, Aswatthaman, confident of his own prowess, will never forgive him. Thou, O monarch, hath told thy preceptor a falsehood for the sake of kingdom! Although thou art acquainted with the dictates of righteousness, thou hast yet perpetrated a very sinful act.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,11 +932,6 @@ Since of the prince of the Panchalas seized my preceptor by the hair, Aswatthama
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thy ill fame, in consequence of the slaughter of Drona, will be eternal in the three worlds with their mobile and immobile creatures, like Rama's in consequence of the slaughter of Bali!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तज्जग्राह पिता मह्यमब्रवीच्चैव स प्रभुः।  
@@ -944,7 +957,9 @@ Thy ill fame, in consequence of the slaughter of Drona, will be eternal in the t
 
 <details><summary>Ganguli</summary>
 
-About thyself, Drona had thought, 'The son of Pandu is possessed of every virtue; he is, besides, my disciple.
+Then Lord Narayana, addressing myself also, said, 'With the aid of this weapon, thou too shalt pour diverse showers of celestial weapons in battle and blaze with energy in consequence of it.
+
+Having said these words, the divine Lord ascended to heaven. Even this is the history of the Narayana weapon which has been obtained by my sire's son. With that I will rout and slay the Pandavas, the Panchalas, the Matsyas, and the Kaikeyas, in battle, like Sachi's lord routing and slaying the Asuras.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -979,6 +994,11 @@ About thyself, Drona had thought, 'The son of Pandu is possessed of every virtue
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My shafts, O Bharata, will fall upon the contending foes, in those particular forms which I shall wish them to assume.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथाहमिच्छेयं तथा भूत्वा शरा मम ॥ ४१ ॥  
@@ -1005,6 +1025,11 @@ About thyself, Drona had thought, 'The son of Pandu is possessed of every virtue
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Staying in battle, I will pour showers of weapons as I desire. I will rout and slay all the foremost of car warriors with sky-ranging arrows of iron-points. Without doubt, I will shower innumerable battle-axes upon the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,9 +1062,7 @@ About thyself, Drona had thought, 'The son of Pandu is possessed of every virtue
 
 <details><summary>Ganguli</summary>
 
-He will never speak an untruth to me.' Thinking so, he gave credence to what thou hadst said. Although in speaking of Aswatthaman's death thou hadst added the world elephant, yet thy answer to the preceptor was, after all, an untruth in the garb of truth. Thus told by thee, the puissant Drona laid aside his weapons and, as thou sawest, became indifferent (to everything), exceedingly agitated, and almost deprived of his senses. It was even a disciple who, abandoning all morality, thus slew his own preceptor, full of affection for his son, while, indeed, that preceptor was filled with grief and unwilling to fight. Having caused him, who had laid his weapons to be unrighteously slain, protect the son of Prishata if thou canst, with all thy counsellors. All of us, uniting together, shall not be able to protect Prishata's son today, who will be assailed by the preceptor's son in wrath and grief. That superhuman being who is in that habit of displaying his friendship for all creatures, that hero, hearing of the seizure of his sire's locks, will certainly consume us all in battle today.
-
-Although I cried repeatedly at the top of my voice for saving the preceptor's life, yet, disregarding my cries and abandoning mortality, a disciple took the life of that preceptor. All of us have passed the greater part of our lives. The days that remain to us are limited. This exceedingly unrighteous act that we have perpetrated has stained that remnant. In consequence of the affection he bore to us, he was a sire unto us. According to the dictates of the scriptures also, he was a sire unto us. Yet he, that preceptor of ours, has been slain by us for the sake of short-lived sovereignty. Dhritarashtra, O king, had given unto Bhishma and Drona the whole earth, and what was still more valuable, all his children. Though honoured by our foe thus, and though he had obtained such wealth from him, the preceptor still loved us as his own children.
+With the mighty Narayana weapon, a scorcher of foes that I am, I will destroy the Pandavas, causing an immense carnage amongst them.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1061,6 +1084,11 @@ Although I cried repeatedly at the top of my voice for saving the preceptor's li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That wretch amongst the Panchalas, (viz., Dhrishtadyumna), who is an injurer of friends and Brahmanas and of his own preceptor, who is a deceitful wretch of the most reprehensible conduct, shall never escape from me today with life.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1093,11 +1121,6 @@ Although I cried repeatedly at the top of my voice for saving the preceptor's li
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Of unfading energy and prowess, the preceptor has been slain, only because, induced by thy words he had laid aside his weapons.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा द्रोणपुत्रस्य पर्यवर्तत वाहिनी।  
@@ -1121,9 +1144,9 @@ Of unfading energy and prowess, the preceptor has been slain, only because, indu
 
 <details><summary>Ganguli</summary>
 
-While engaged in fight he was incapable of being slain by Indra himself. The preceptor was venerable in years and always devoted to our welfare. Yet unrighteous that we are, and stained with a levity of behaviour, we scrupled not to injure him. Alas, exceedingly cruel and very heinous has been the sin that we have committed, for, moved by the desire of enjoying the pleasures of sovereignty, we have slain that Drona.
+Hearing these words of Drona's son, the (Kuru) army rallied. Then many foremost of men blew their gigantic conchs. And filled with delight, they beat their drums and dindimas by thousands. The earth resounded with loud noises, afflicted with the hoofs of steeds and the wheels of cars. That loud uproar made the earth, and the firmament also echo with it.
 
-My preceptor had all along been under the impression that in consequence of my love for him, I could, (for his sake) abandon all,--sire, brother, children, wife and life itself. And yet moved by the desire of sovereignty, I interfered not when he was about to be slain.
+Hearing that uproar, deep as the roll of the clouds, the Pandavas, those foremost of car-warriors, uniting together, took counsel of one another.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1181,7 +1204,7 @@ My preceptor had all along been under the impression that in consequence of my l
 
 <details><summary>Ganguli</summary>
 
-For this fault, O king, I have, O lord, already sunk into hell, overcome with shame. Having, for the sake of kingdom, caused the slaughter of one who was a Brahmana, who was venerable in years, who was my preceptor, who had laid aside his weapons, and who was then devoted, like a great ascetic, to Yoga, death has become preferable to me to life!'
+Meanwhile, Drona's son, having said those words, O Bharata, touched water and invoked the celestial weapon called the Narayana.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

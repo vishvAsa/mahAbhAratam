@@ -400,7 +400,7 @@ Endued with manliness, we are yet overwhelmed with calamities, in consequence of
 
 <details><summary>Ganguli</summary>
 
-O mighty monarch, it behoveth thee to keep in view the duties of the Kshatriya.
+O mighty monarch, it behoveth thee to keep in view the duties of the Kshatriya. O great king, it is not the duty of a Khsatriya to live in the woods.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,7 +431,7 @@ O mighty monarch, it behoveth thee to keep in view the duties of the Kshatriya.
 
 <details><summary>Ganguli</summary>
 
-O great king, it is not the duty of a Khsatriya to live in the woods. The wise are of the opinion that to rule is the foremost duty of a Kshatriya. O king, thou art conversant with Kshatriya morality. Do not, therefore, deviate from the path of duty.
+The wise are of the opinion that to rule is the foremost duty of a Kshatriya. O king, thou art conversant with Kshatriya morality. Do not, therefore, deviate from the path of duty.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,7 +714,7 @@ O thou of unfading glory, if the Vedas are an authority with thee, regard thou t
 
 <details><summary>Ganguli</summary>
 
-O represser of foes, this is the time to slay Duryodhana with his adherents.
+O represser of foes, this is the time to slay Duryodhana with his adherents. Else, O king, he will beforehand bring the whole earth obedient to his will. O foremost of monarchs, all this is the result of thy addiction to gambling. We are on the verge of destruction already, in consequence of thy promise of living one year undiscovered.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,7 +772,7 @@ O represser of foes, this is the time to slay Duryodhana with his adherents.
 
 <details><summary>Ganguli</summary>
 
-Else, O king, he will beforehand bring the whole earth obedient to his will.
+I do not find the country where, if we live, the wicked-minded Suyodhana may not be able to trace us by his spies. And finding us out, that wretch will again deceitfully send us into such exile in the woods.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -819,7 +819,9 @@ Else, O king, he will beforehand bring the whole earth obedient to his will.
 
 <details><summary>Ganguli</summary>
 
-O foremost of monarchs, all this is the result of thy addiction to gambling.
+Or if that sinful one beholdeth us emerge, after the expiry of the pledged period of non-discovery, he will again invite thee, O great king, to dice, and the play will once more begin. Summoned once more, thou wilt again efface thyself at dice.
+
+Thou art not skilled at dice, and when summoned at play, thou wilt be deprived of thy senses.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -847,6 +849,11 @@ O foremost of monarchs, all this is the result of thy addiction to gambling.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O mighty monarch thou wilt have to lead a life in the woods again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथाक्षेषु कुशलो निश्चितो गतचेतनः।  
@@ -869,7 +876,7 @@ O foremost of monarchs, all this is the result of thy addiction to gambling.
 
 <details><summary>Ganguli</summary>
 
-We are on the verge of destruction already, in consequence of thy promise of living one year undiscovered.
+If, O mighty king, it behoveth thee not to make us wretched for life, observe thou fully the ordinance of the Vedas, (which inculcateth that) verily the deceitful ought to be slain by deceit.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -896,9 +903,7 @@ We are on the verge of destruction already, in consequence of thy promise of liv
 
 <details><summary>Ganguli</summary>
 
-I do not find the country where, if we live, the wicked-minded Suyodhana may not be able to trace us by his spies. And finding us out, that wretch will again deceitfully send us into such exile in the woods. Or if that sinful one beholdeth us emerge, after the expiry of the pledged period of non-discovery, he will again invite thee, O great king, to dice, and the play will once more begin. Summoned once more, thou wilt again efface thyself at dice.
-
-Thou art not skilled at dice, and when summoned at play, thou wilt be deprived of thy senses. Therefore, O mighty monarch thou wilt have to lead a life in the woods again.
+If I but have thy command I would go (to Hastinapura) and, even as fire falling upon a heap of grass consumeth it, would slay Duryodhana, putting forth my utmost might.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,7 +940,7 @@ Thou art not skilled at dice, and when summoned at play, thou wilt be deprived o
 
 <details><summary>Ganguli</summary>
 
-If, O mighty king, it behoveth thee not to make us wretched for life, observe thou fully the ordinance of the Vedas, (which inculcateth that) verily the deceitful ought to be slain by deceit.
+It behoveth thee, therefore, to grant me the permission.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -959,8 +964,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Ganguli</summary>
-
-If I but have thy command I would go (to Hastinapura) and, even as fire falling upon a heap of grass consumeth it, would slay Duryodhana, putting forth my utmost might. It behoveth thee, therefore, to grant me the permission.'"
 
 Vaisampayana continued, "Thus addressed by Bhima, king Yudhishthira the just, smelt the crown of that son of Pandu, and pacifying him said, 'O mighty-armed one, without doubt, thou wilt, assisted by the wielder of the Gandiva, slay Suyodhana at the expiry of the thirteenth year.
 </details>
@@ -1090,6 +1093,13 @@ And beholding that virtuous ascetic before him, the righteous king worshipped hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the ascetic was seated and refreshed, the mighty-armed Yudhishthira sat by him, and looking up at the former, addressed him thus in exceedingly piteous accents:
+
+'O holy one, summoned by cunning gamblers skilled at dice, I have been deprived of wealth and kingdom through gambling. I am not an adept at dice, and am unacquainted with deceit. Sinful men, by unfair means, vanquished me at play. They even brought into the public assembly my wife dearer unto me than life itself. And defeating me a second time, they have sent me to distressful exile in this great forest, clad in deer skins. At present I am leading a distressful life in the woods in grief of heart. Those harsh and cruel speeches they addressed me on the occasion of that gambling match, and the words of my afflicted friends relating to the match at dice and other subjects, are all stored up in my remembrance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्वस्तं चैनमासीनमुपासीनो युधिष्ठिरः ।  
@@ -1141,6 +1151,11 @@ And beholding that virtuous ascetic before him, the righteous king worshipped hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recollecting them I pass the whole night in (sleepless) anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनक्षज्ञस्य हि सतो निकृत्या पापनिश्चयैः।  
@@ -1183,6 +1198,11 @@ And beholding that virtuous ascetic before him, the righteous king worshipped hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived also (of the company) of the illustrious wielder of the Gandiva, on whom depend the lives of us all, I am almost deprived of life. Oh, when shall I see the sweet-speeched and large-hearted Vibhatsu so full of kindness and activity, return to us, having obtained all weapons?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं वने दुर्वसतीर्वसन् परमदुःखितः।  
@@ -1204,6 +1224,11 @@ And beholding that virtuous ascetic before him, the righteous king worshipped hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is there a king on this earth who is more unfortunate than myself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1248,7 +1273,7 @@ And beholding that virtuous ascetic before him, the righteous king worshipped hi
 
 <details><summary>Ganguli</summary>
 
-And when the ascetic was seated and refreshed, the mighty-armed Yudhishthira sat by him, and looking up at the former, addressed him thus in exceedingly piteous accents:
+Hast thou ever seen or heard of any such before? To my thinking, there is no man more wretched than I am.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1283,6 +1308,13 @@ And when the ascetic was seated and refreshed, the mighty-armed Yudhishthira sat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'O great king, O son of Pandu, thou sayest, 'There is no person more miserable than I am' O sinless monarch, if thou wilt listen, I will relate unto thee the history of a king more wretched than thyself?
+
+Vaisampayana continued, "And thereupon the king said unto the ascetic, 'O illustrious one, tell me, I desire to hear the history of the king who had fallen into such a condition.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1327,6 +1359,11 @@ _बृहदश्व बोले—_ महाराज पाण्डुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'O king, O thou that never fallest off, listen attentively with thy brothers, I will narrate the history of a prince more miserable than thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनमब्रवीद् राजा ब्रवीतु भगवानिति।  
@@ -1351,11 +1388,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-'O holy one, summoned by cunning gamblers skilled at dice, I have been deprived of wealth and kingdom through gambling.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1384,6 +1416,11 @@ _बृहदश्वने कहा—_ राजन्! अपने धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was a celebrated king among the Nishadhas, named Virasena. He had a son named Nala, versed in (the knowledge of) virtue and wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषधेषु महीपालो वीरसेन इति श्रुतः।  
@@ -1406,7 +1443,7 @@ _बृहदश्वने कहा—_ राजन्! अपने धर�
 
 <details><summary>Ganguli</summary>
 
-I am not an adept at dice, and am unacquainted with deceit.
+It hath been heard by us that, that king was deceitfully defeated by Pushkara, and afflicted with calamity, he dwelt in the woods with his spouse. And, O king, while he was living in the forest, he had neither slaves nor cars, neither brother nor friends with him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1467,7 +1504,7 @@ I am not an adept at dice, and am unacquainted with deceit.
 
 <details><summary>Ganguli</summary>
 
-Sinful men, by unfair means, vanquished me at play.
+But thou art surrounded by thy heroic brothers like unto the celestials, and also by foremost regenerate ones like unto Brahma himself. Therefore, it behoveth thee not to grieve.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1497,7 +1534,7 @@ Sinful men, by unfair means, vanquished me at play.
 
 <details><summary>Ganguli</summary>
 
-They even brought into the public assembly my wife dearer unto me than life itself.
+"Yudhishthira said, 'I am anxious to hear in detail, O thou foremost of eloquent men, the history of the illustrious Nala. It behoveth thee therefore to relate it unto me.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

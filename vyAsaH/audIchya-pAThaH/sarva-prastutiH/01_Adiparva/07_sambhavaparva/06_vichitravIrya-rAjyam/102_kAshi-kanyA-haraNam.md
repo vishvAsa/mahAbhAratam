@@ -688,7 +688,7 @@ Ye monarchs, I stand here resolved to fight!' Kuru prince, endued with great ene
 
 <details><summary>Ganguli</summary>
 
-And Salya of mighty arms, moved by wrath addressed Bhishma and said, 'Stay, Stay.' Then Bhishma, that tiger among men, that grinder of hostile armies, provoked by these words, flamed up in wrath like a blazing fire. Bow in hand, and brow furrowed into wrinkles, he stayed on his car, in obedience to Kshatriya usage having checked its course in expectation of the enemy.
+And Salya of mighty arms, moved by wrath addressed Bhishma and said, 'Stay, Stay.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,11 +774,6 @@ And Salya of mighty arms, moved by wrath addressed Bhishma and said, 'Stay, Stay
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-All the monarchs seeing him stop, stood there to become spectators of the coming encounter between him and Salya. The two then began to exhibit their prowess (upon each other) like roaring bulls of great strength at the sight of a cow in rut. Then that foremost of men, king Salya covered Bhishma, the son of Santanu with hundreds and thousands of swift-winged shafts. And those monarchs seeing Salya thus covering Bhishma at the outset with innumerable shafts, wondered much and uttered shouts of applause. Beholding his lightness of hand in combat, the crowd of regal spectators became very glad and applauded Salya greatly.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मं शान्तनवं शरैः शतसहस्रशः।  
@@ -804,6 +799,11 @@ All the monarchs seeing him stop, stood there to become spectators of the coming
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhishma, that tiger among men, that grinder of hostile armies, provoked by these words, flamed up in wrath like a blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,7 +859,7 @@ All the monarchs seeing him stop, stood there to become spectators of the coming
 
 <details><summary>Ganguli</summary>
 
-That subjugator of hostile towns, Bhishma, then, on hearing those shouts of the Kshatriyas, became very angry and said, 'Stay, Stay'. In wrath, he commanded his charioteer, saying, 'Lead thou my car to where Salya is, so that I may slay him instantly as Garuda slays a serpent.'
+Bow in hand, and brow furrowed into wrinkles, he stayed on his car, in obedience to Kshatriya usage having checked its course in expectation of the enemy. All the monarchs seeing him stop, stood there to become spectators of the coming encounter between him and Salya. The two then began to exhibit their prowess (upon each other) like roaring bulls of great strength at the sight of a cow in rut. Then that foremost of men, king Salya covered Bhishma, the son of Santanu with hundreds and thousands of swift-winged shafts. And those monarchs seeing Salya thus covering Bhishma at the outset with innumerable shafts, wondered much and uttered shouts of applause. Beholding his lightness of hand in combat, the crowd of regal spectators became very glad and applauded Salya greatly. That subjugator of hostile towns, Bhishma, then, on hearing those shouts of the Kshatriyas, became very angry and said, 'Stay, Stay'. In wrath, he commanded his charioteer, saying, 'Lead thou my car to where Salya is, so that I may slay him instantly as Garuda slays a serpent.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1133,11 +1133,7 @@ And Bhishma of mighty arms, impelled by the desire of benefiting his brother, ha
 
 <details><summary>Ganguli</summary>
 
-Conversant with the dictates of virtue, the son of Santanu, having achieved such an extraordinary feat according to (kingly) custom, then began to make preparations for his brother's wedding. And when everything about the wedding had been settled by Bhishma in consultation with Satyavati, the eldest daughter of the king of Kasi, with a soft smile, told him these words, 'At heart I had chosen the king of Saubha for my husband. He had, in his heart, accepted me for his wife. This was also approved by my father. At the self-choice ceremony also I would have chosen him as my lord. Thou art conversant with all the dictates of virtue, knowing all this, do as thou likest.' Thus addressed by that maiden in the presence of the Brahmanas, the heroic Bhishma began to reflect as to what should be done. As he was conversant with the rules of virtue, he consulted with the Brahmanas who had mastered the Vedas, and permitted Amba, the eldest daughter of the ruler of Kasi to do as she liked. But he bestowed with due rites the two other daughters, Ambika and Ambalika on his younger brother Vichitravirya. And though Vichitravirya was virtuous and abstemious, yet, proud of youth and beauty, he soon became lustful after his marriage. And both Ambika and Ambalika were of tall stature, and of the complexion of molten gold. And their heads were covered with black curly hair, and their finger-nails were high and red; their hips were fat and round, and their breasts full and deep. And endued with every auspicious mark, the amiable young ladies considered themselves to be wedded to a husband who was every way worthy of themselves, and extremely loved and respected Vichitravirya. And Vichitravirya also, endued with the prowess of the celestials and the beauty of the twin Aswins, could steal the heart of any beautiful woman. And the prince passed seven years uninterruptedly in the company of his wives. He was attacked while yet in the prime of youth, with phthisis. Friends and relatives in consultation with one another tried to effect a cure. But in spite of all efforts, the Kuru prince died, setting like the evening sun. The virtuous Bhishma then became plunged into anxiety and grief, and in consultation with Satyavati caused the obsequial rites of the deceased to be performed by learned priests and the several of the Kuru race.'"
-
-(Sambhava Parva continued)
-
-"Vaisampayana said, 'The unfortunate Satyavati then became plunged in grief on account of her son. And after performing with her daughters-in-law the funeral rites of the deceased, consoled, as best she could, her weeping daughters-in-law and Bhishma, that foremost of all wielders of weapons. And turning her eyes to religion, and to the paternal and maternal lines (of the Kurus), she addressed Bhishma and said 'The funeral cake, the achievements, and the perpetuation of the line of the virtuous and celebrated Santanu of Kuru's race, all now depend on thee.
+Conversant with the dictates of virtue, the son of Santanu, having achieved such an extraordinary feat according to (kingly) custom, then began to make preparations for his brother's wedding. And when everything about the wedding had been settled by Bhishma in consultation with Satyavati, the eldest daughter of the king of Kasi, with a soft smile, told him these words, 'At heart I had chosen the king of Saubha for my husband.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1188,6 +1184,11 @@ Conversant with the dictates of virtue, the son of Santanu, having achieved such
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He had, in his heart, accepted me for his wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1242,7 +1243,7 @@ Conversant with the dictates of virtue, the son of Santanu, having achieved such
 
 <details><summary>Ganguli</summary>
 
-As the attainment of heaven is inseparable from good deeds, as long life is inseparable from truth and faith, so is virtue inseparable from thee. O virtuous one, thou art well-acquainted, in detail and in the abstract, with the dictates of virtue, with various Srutis, and with all the branches of the Vedas; know very well that thou art equal unto Sukra and Angiras as regards firmness in virtue, knowledge of the particular customs of families, and readiness of inventions under difficulties. Therefore, O foremost of virtuous men, relying on thee greatly, I shall appoint thee in a certain matter. Hearing me, it behoveth thee to do my bidding. O bull among men, my son and thy brother, endued with energy and dear unto thee, hath gone childless to heaven while still a boy. These wives of thy brother, the amiable daughters of the ruler of Kasi, possessing beauty and youth, have become desirous of children.
+This was also approved by my father. At the self-choice ceremony also I would have chosen him as my lord.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1273,7 +1274,7 @@ As the attainment of heaven is inseparable from good deeds, as long life is inse
 
 <details><summary>Ganguli</summary>
 
-Therefore, O thou of mighty arms, at my command, raise offspring on them for the perpetuation of our line. It behoveth thee to guard virtue against loss. Install thyself on the throne and rule the kingdom of the Bharatas. Wed thou duly a wife.
+Thou art conversant with all the dictates of virtue, knowing all this, do as thou likest.' Thus addressed by that maiden in the presence of the Brahmanas, the heroic Bhishma began to reflect as to what should be done. As he was conversant with the rules of virtue, he consulted with the Brahmanas who had mastered the Vedas, and permitted Amba, the eldest daughter of the ruler of Kasi to do as she liked. But he bestowed with due rites the two other daughters, Ambika and Ambalika on his younger brother Vichitravirya. And though Vichitravirya was virtuous and abstemious, yet, proud of youth and beauty, he soon became lustful after his marriage.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1318,7 +1319,7 @@ Therefore, O thou of mighty arms, at my command, raise offspring on them for the
 
 <details><summary>Ganguli</summary>
 
-Plunge not thy ancestors into hell.'
+And both Ambika and Ambalika were of tall stature, and of the complexion of molten gold.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1345,11 +1346,6 @@ Plunge not thy ancestors into hell.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Vaisampayana continued, 'Thus addressed by his mother and friends and relatives, that oppressor of foes, the virtuous Bhishma, gave this reply conformable to the dictates of virtue, 'O mother, what thou sayest is certainly sanctioned by virtue.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1384,7 +1380,7 @@ Plunge not thy ancestors into hell.'
 
 <details><summary>Ganguli</summary>
 
-But thou knowest what my vow is in the matter of begetting children.
+And their heads were covered with black curly hair, and their finger-nails were high and red; their hips were fat and round, and their breasts full and deep.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1413,6 +1409,11 @@ But thou knowest what my vow is in the matter of begetting children.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And endued with every auspicious mark, the amiable young ladies considered themselves to be wedded to a husband who was every way worthy of themselves, and extremely loved and respected Vichitravirya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यां सह समाः सप्त विहरन् पृथिवीपतिः।  
@@ -1432,11 +1433,6 @@ But thou knowest what my vow is in the matter of begetting children.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thou knowest also all that transpired in connection with thy dower.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1462,7 +1458,7 @@ Thou knowest also all that transpired in connection with thy dower.
 
 <details><summary>Ganguli</summary>
 
-O Satyavati, I repeat the pledge I once gave, viz., I would renounce three worlds, the empire of heaven, anything that may be greater than that, but truth I would never renounce. The earth may renounce its scent, water may renounce its moisture, light may renounce its attribute of exhibiting forms, air may renounce its attribute of touch, the sun may renounce his glory, fire, its heat, the moon, his cooling rays, space, its capacity of generating sound, the slayer of Vritra, his prowess, the god of justice, his impartiality; but I cannot renounce truth.' Thus addressed by her son endued with wealth of energy, Satyavati said unto Bhishma, 'O thou whose prowess is truth, I know of thy firmness in truth. Thou canst, if so minded, create, by the help of thy energy, three worlds other than those that exist. I know what thy vow was on my account. But considering this emergency, bear thou the burden of the duty that one oweth to his ancestors. O punisher of foes, act in such a way that the lineal link may not be broken and our friends and relatives may not grieve.' Thus urged by the miserable and weeping Satyavati speaking such words inconsistent with virtue from grief at the loss of her son, Bhishma addressed her again and said, 'O Queen, turn not thy eyes away from virtue. O, destroy us not. Breach of truth by a Kshatriya is never applauded in our treatises on religion. I shall soon tell thee, O Queen, what the established Kshatriya usage is to which recourse may be had to prevent Santanu's line becoming extinct on earth. Hearing me, reflect on what should be done in consultation with learned priests and those that are acquainted with practices allowable in times of emergency and distress, forgetting not at the same time what the ordinary course of social conduct is.'"
+And Vichitravirya also, endued with the prowess of the celestials and the beauty of the twin Aswins, could steal the heart of any beautiful woman. And the prince passed seven years uninterruptedly in the company of his wives. He was attacked while yet in the prime of youth, with phthisis. Friends and relatives in consultation with one another tried to effect a cure. But in spite of all efforts, the Kuru prince died, setting like the evening sun. The virtuous Bhishma then became plunged into anxiety and grief, and in consultation with Satyavati caused the obsequial rites of the deceased to be performed by learned priests and the several of the Kuru race.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

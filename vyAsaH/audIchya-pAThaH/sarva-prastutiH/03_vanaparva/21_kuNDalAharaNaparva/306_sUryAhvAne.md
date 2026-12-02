@@ -31,7 +31,7 @@ title_full = "306 कुन्तीके द्वारा सूर्यद
 
 <details><summary>Ganguli</summary>
 
-Vaisampayana said, "Although that noble girl addressed him in various sweet words, yet she was unable to dissuade that deity of a thousand rays. And when she failed to dissuade the dispeller of darkness, at last from fear of a curse, she reflected, O king, for a long time!--'How may my innocent father, and that Brahmana also, escape the angry Surya's curse for my sake?
+Vaisampayana said, "When that foremost of Brahmanas had gone away on some other errand, the maiden began to ponder over the virtue of those mantras.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,9 +63,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-Although energy and asceticism are capable of destroying sins, yet even honest persons, if they be of unripe age, should not foolishly court them. By foolishly acting in that way I have today been placed in a frightful situation. Indeed, I have been placed entirely within the grasp of this deity. Ye how can I do what is sinful by taking it on myself to surrender my person to him?'
-
-Vaisampayana continued, afflicted with fear of a curse, and thinking much within herself, an utter stupefaction of the senses came upon her. And she was so confounded that she could not settle what to do. Afraid, on the one hand, O king, of the reproach of friends if she obeyed the deity, and, on the other, of his curse if she disobeyed him, the damsel at last, O foremost of kings, said these words unto that god, in accents tremulous with bashfulness, 'O god, as my father and mother and friends are still living, this violation of duty on my part should not take place. If; O god, I commit this unlawful act with thee, the reputation of this race shall be sacrificed in this world on my account. If thou, however, O thou foremost of those that impart heat, deem this to be a meritorious act, I shall then fulfil thy desire even though my relatives may not have bestowed me on thee! May I remain chaste after having surrendered my person to thee! Surely, the virtue, the reputation, the fame, and the life of every creature are established in thee!' Hearing these words of hers, Surya replied, 'O thou of sweet smiles, neither thy father, nor thy mother, nor any other superior of thine, is competent to give thee away! May good betide thee, O beauteous damsel! Do thou listen to my words!
+And she said to herself, 'Of what nature are those mantras that have been bestowed on me by that high-souled one? I shall without delay test their power'. And as she was thinking in this way, she suddenly perceived indications of the approach of her season. And her season having arrived, while she was yet unmarried, she blushed in shame.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,11 +85,6 @@ Vaisampayana continued, afflicted with fear of a curse, and thinking much within
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-It is because a virgin desireth the company of every one, that she hath received the appellation of Kanya, from the root kama meaning to desire.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +110,11 @@ It is because a virgin desireth the company of every one, that she hath received
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it came to pass that as she was seated in her chamber on a rich bed, she beheld the solar orb rising in the east. And both the mind and the eyes of that maiden of excellent waist became rivetted fast upon the solar orb. And she gazed and gazed on that orb without being satiated with the beauty of the morning Sun. And she suddenly became gifted with celestial sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +156,11 @@ It is because a virgin desireth the company of every one, that she hath received
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then she beheld that god of divine form accoutred in mail and adorned with ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या दृष्टिरभूद् दिव्या सापश्यद् दिव्यदर्शनम्।  
@@ -178,6 +181,11 @@ It is because a virgin desireth the company of every one, that she hath received
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at sight of the god, O lord of men, she became curious as to the (potency of the) mantras. And thereupon that maiden resolved to invoke him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः कौतूहलं त्वासीन्मन्त्रं प्रति नराधिप।  
@@ -197,6 +205,11 @@ It is because a virgin desireth the company of every one, that she hath received
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having recourse to Pranayama, she invoked the Maker of day. And thus invoked by her, O king, the Maker of day speedily presented himself. And he was of a yellowish hue like honey, and was possessed of mighty arms, and his neck was marked with lines like those of a conchshell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +236,11 @@ It is because a virgin desireth the company of every one, that she hath received
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And furnished with armlets, and decked with a diadem, he came smiling, and illumining all the directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुपिङ्गो महाबाहुः कम्बुग्रीवो हसन्निव।  
@@ -243,6 +261,11 @@ It is because a virgin desireth the company of every one, that she hath received
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was by Yoga power that he divided himself in twain, one of which continued to give heat, and the other appeared before Kunti. And he addressed Kunti in words that were exceedingly sweet, saying, 'O gentle maiden, over-powered by the mantras, I come hither obedient to thee. Subject as I am to thy power, what shall I do, O queen? Tell me, for I shall do whatever thou mayst command? Hearing these words of the deity, Kunti said, 'O worshipful one, go thou back to the place thou hast come from!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगात् कृत्वा द्विधाऽऽत्मानमाजगाम तताप च।  
@@ -262,6 +285,11 @@ It is because a virgin desireth the company of every one, that she hath received
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I invoked thee from curiosity alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,7 +348,7 @@ _कुन्ती बोली—_ भगवन्! आप जहाँसे 
 
 <details><summary>Ganguli</summary>
 
-Therefore, O thou of excellent hips and the fairest complexion, a virgin is, by nature, free in this world. Thou shalt not, O lady, by any means, be guilty of any sin by complying with my request. And how can I, who am desirous of the welfare of all creatures, commit an unrighteous act? That all men and women should be bound by no restraints, is the law of nature.
+Pardon me, O worshipful one!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,9 +378,7 @@ _सूर्यने कहा—_ तनुमध्यमे! जैसा �
 
 <details><summary>Ganguli</summary>
 
-The opposite condition is the perversion of the natural state. Thou shalt remain a virgin after having gratified me. And thy son shall also be mighty-armed and illustrious.' Thereupon Kunti said, 'If, O dispeller of darkness, I obtain a son from thee, may he be furnished with a coat of mail and ear-rings, and may he be mighty-armed and endued with great strength!' Hearing these words of hers, Surya answered, 'O gentle maiden, thy son shall be mighty-armed and decked with ear-rings and a celestial coat of mail. And both his ear-rings and coat of mail will be made of Amrita, and his coat will also be invulnerable.' Kunti then said, 'If the excellent mail and ear-rings of the son thou wilt beget on me, be, indeed, made of Amrita, then, O god, O worshipful deity, let thy purpose be fulfilled! May he be powerful, strong, energetic, and handsome, even like thee, and may he also be endued with virtue!' Surya then said, 'O princess, O excellent damsel, these ear-rings had been given to me by Aditi. O timid lady, I will bestow them, as also this excellent mail, on thy son!' Kunti then said, 'Very well, O worshipful one! If my son, O lord of light, become so, I will, as thou sayest, gratify thee!'"
-
-Vaisampayana continued, "Hearing these words of hers Surya said, 'So be it!'
+Surya then said, 'O damsel of slender waist, I will, even as thou hast said, return to the place I have come from! Having called a celestial, it is not, however, proper to send him away in vain. Thy intention, O blessed one, it is to have from Surya a son furnished with a coat of mail and ear-rings, and who in point of prowess would be beyond compare in this world! Do thou, therefore, O damsel of elephantine gait, surrender thy person to me! Thou shall then have, O lady, a son after thy wish! O gentle girl, O thou of sweet smiles, I will go back after having known thee! If thou do not gratify me to-day by obeying my word, I shall in anger curse thee, thy father and that Brahmana also.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,7 +453,7 @@ Vaisampayana continued, "Hearing these words of hers Surya said, 'So be it!'
 
 <details><summary>Ganguli</summary>
 
-And that ranger of the skies, that enemy of Swarbhanu, with soul absorbed in Yoga, entered into Kunti, and touched her on the navel.
+For thy fault, I will surely consume them all, and I shall inflict condign punishment on that foolish father of thine that knoweth not this transgression of thine and on that Brahmana who hath bestowed the mantras on thee without knowing thy disposition and character!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +484,11 @@ And that ranger of the skies, that enemy of Swarbhanu, with soul absorbed in Yog
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yonder are all the celestials in heaven, with Purandara at their head, who are looking at me with derisive smiles at my being deceived by thee, O lady! Look at those celestials, for thou art now possessed of celestial sight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +533,11 @@ And that ranger of the skies, that enemy of Swarbhanu, with soul absorbed in Yog
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before this I have endued thee with celestial vision, in consequence of which thou couldst see me!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपश्यत् त्रिदशान् राजपुत्री  
@@ -535,9 +571,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-At this, that damsel, on account of Surya's energy, became stupefied. And that reverend lady then fell down on her bed, deprived of her senses. Surya then addressed her, saying, 'I will now depart, O thou of graceful hips! Thou shalt bring forth a son who will become the foremost of all wielders of weapons. At the same time thou shalt remain a virgin.'"
-
-Vaisampayana continued, "Then, O foremost of kings, as the highly effulgent Surya was about to depart, that girl bashfully said unto him, 'So be it!' And it was thus that the daughter of king Kuntibhoja, importuned by Surya, had after soliciting a son from him, fallen down stupefied on that excellent bed, like a broken creeper. And it was thus that deity of fierce rays, stupefying her, entered into her by virtue of Yoga power, and placed his own self within her womb. The deity, however, did not sully her by deflowering her in the flesh. And after Surya had gone away, that girl regained her consciousness."
+Vaisampayana continued, "Thereupon the princess beheld the celestials standing in the firmament, each in his proper sphere, even as she saw before her that highly resplendent deity furnished with rays, viz., Surya himself. And beholding them all, the girl became frightened and her face was suffused with blushes of shame. And then she addressed Surya, saying, 'O lord of rays, go thou back to thy own region. On account of my maidenhood, this outrage of thine is fraught with woe to me! It is only one's father, mother, and other superiors, that are capable of giving away their daughter's body.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +603,11 @@ Vaisampayana continued, "Then, O foremost of kings, as the highly effulgent Sury
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Virtue I shall never sacrifice, seeing that in this world the keeping of their persons inviolate is deemed as the highest duty of women, and is held in high regard!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता माता गुरवश्चैव येऽन्ये  
@@ -590,6 +629,11 @@ Vaisampayana continued, "Then, O foremost of kings, as the highly effulgent Sury
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou possessed of wealth of splendour, it is only to test the power of my mantras that I have, from mere childishness, summoned thee. Considering that this hath been done by a girl of tender years, it behoveth thee, O lord, to forgive her!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +668,11 @@ Vaisampayana continued, "Then, O foremost of kings, as the highly effulgent Sury
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Surya said, 'It is because I consider thee a girl that, O Kunti, I am speaking to thee so mildly. To one that is not so I would not concede this. Do thou, O Kunti, surrender thyself! Thou shalt surely attain happiness thereby.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालेति कृत्वानुनयं तवाहं  
@@ -647,6 +696,11 @@ _सूर्यदेवने कहा—_ कुन्तिभोजकु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Since, O timid maiden, thou hast invoked me with mantras, it is not proper for me to go away without any purpose being attained, for, if I do so I shall then. O thou of faultless limbs, be the object of laughter in the world, and, O beauteous damsel, a bye-word with all the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,6 +731,13 @@ _सूर्यदेवने कहा—_ कुन्तिभोजकु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, yield to me! By that thou shalt obtain a son even like myself, and thou shalt also be much praised in all the world.'" [^g3_3_304_2_n1]
+
+[^g3_3_304_2_n1]: In the original., Vimanam, i. e., a car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

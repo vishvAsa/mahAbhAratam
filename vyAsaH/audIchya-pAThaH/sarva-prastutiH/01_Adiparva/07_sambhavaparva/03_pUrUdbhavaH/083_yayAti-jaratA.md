@@ -38,9 +38,9 @@ title_full = "083 देवयानी और शर्मिष्ठाका
 
 (Sambhava Parva continued)
 
-"Vaisampayana said, 'Yayati, then, overcome with decrepitude, returned to his capital and summoning his eldest son Yadu who was also the most accomplished, addressed him thus, 'Dear child, from the curse of Kavya called also Usanas, decrepitude and wrinkles and whiteness of hair have come over me. But I have not been gratified yet with the enjoyment of youth. Do thou, O Yadu, take this my weakness along with my decrepitude. I shall enjoy with thy youth. And when a full thousand years will have elapsed, returning to thee thy youth, I shall take back my weakness with this decrepitude!'
+"Vaisampayana said, 'When Devayani of sweet smiles heard of the birth of this child, she became jealous, and O Bharata, Sarmishtha became an object of her unpleasant reflections. And Devayani, repairing to her, addressed her thus, 'O thou of fair eye-brows, what sin is this thou hast committed by yielding to the influence of lust?' Sarmishtha replied, 'A certain Rishi of virtuous soul and fully conversant with the Vedas came to me. Capable of granting boons he was solicited by me to grant my wishes that were based on considerations of virtue. O thou of sweet smiles, I would not seek the sinful fulfilment of my desires. I tell thee truly that this child of mine is by that Rishi!' Devayani answered, 'It is all right if that be the case, O timid one! But if the lineage, name, and family of that Brahmana be known to thee, I should like to hear them.' Sarmishtha replied, 'O thou of sweet smiles, in asceticism and energy, that Rishi is resplendent like the Sun himself. Beholding him, I had not, any need to make these enquiries--' Devayani then said, 'If this is true, if indeed, thou hast obtained thy child from such a superior Brahmana, then, O Sarmishtha, I have no cause of anger.'
 
-"Yadu replied, 'There are innumerable inconveniences in decrepitude, in respect of drinking and eating. Therefore, O king, I shall not take thy decrepitude.
+"Vaisampayana continued, 'Having thus talked and laughed with each other, they separated, Devayani returning to the palace with the knowledge imparted to her by Sarmishtha.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,7 +265,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-This is, indeed, my determination.
+And, O king, Yayati also begot on Devayani two sons called Yadu and Turvasu, who were like Indra and Vishnu.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,7 +290,7 @@ This is, indeed, my determination.
 
 <details><summary>Ganguli</summary>
 
-White hair on the head, cheerlessness and relaxation of the nerves, wrinkles all over the body, deformities, weakness of the limbs, emaciation, incapacity to work, defeat at the hands of friends and companions--these are the consequences of decrepitude.
+And Sarmishtha, the daughter of Vrishaparvan, became through the royal sage the mother of three sons in all, named Drahyu, Anu, and Puru.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +312,13 @@ White hair on the head, cheerlessness and relaxation of the nerves, wrinkles all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And, O king, it so came to pass that one day Devayani of sweet smiles, accompanied by Yayati, went into a solitary part of the woods, (in the king's extensive park). And there she saw three children of celestial beauty playing with perfect trustfulness. And Devayani asked in surprise, 'Whose children are they, O king, who are so handsome and so like unto the children of the celestials? In splendour and beauty they are like thee, I should think.'
+
+"Vaisampayana continued, 'And Devayani without waiting for a reply from the king, asked the children themselves, 'Ye children, what is your lineage?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +364,11 @@ White hair on the head, cheerlessness and relaxation of the nerves, wrinkles all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is your father?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +418,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Answer me truly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नामधेयं वंशो वः पुत्रकाः कश्च वः पिता।  
@@ -443,7 +460,9 @@ _देवयानीने पूछा—_ बच्चो! तुम्ह�
 
 <details><summary>Ganguli</summary>
 
-Therefore, O king, I desire not to take it.
+I desire to know all.' Those children then pointed at the king (with their forefingers) and spoke of Sarmishtha as their mother.
+
+"And having so said, the children approached the king to clasp his knees. But the king dared not caress them in the presence of Devayani. The boys then left the place, and made towards their mother, weeping in grief. And the king, at this conduct of the boys, became very much abashed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,7 +504,7 @@ Therefore, O king, I desire not to take it.
 
 <details><summary>Ganguli</summary>
 
-O king, thou hast many sons some of whom are dearer to thee.
+But Devayani, marking the affection of the children for the king learnt the secret and addressing Sarmishtha, said, 'How hast thou dared to do me an injury, being, as thou art, dependent on me?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,11 +558,6 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thou art acquainted with the precepts of virtue.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु तेषां बालानां प्रणयं पार्थिवं प्रति।  
@@ -580,11 +594,9 @@ Thou art acquainted with the precepts of virtue.
 
 <details><summary>Ganguli</summary>
 
-Ask some other son of thine to take thy decrepitude.
+Dost thou not fear to have recourse once more to that Asura custom of thine?'
 
-"Yayati replied, 'Thou art sprung from my heart, O son, but thou givest me not thy youth. Therefore, thy children shall never be kings.' And he continued, addressing another son of his, 'O Turvasu, take thou this weakness of mine along with my decrepitude. With thy youth, O son, I like to enjoy the pleasure of life. After the lapse of a full thousand years I shall give back to thee thy youth, and take back from thee my weakness and decrepitude.'
-
-"Turvasu replied, 'I do not like decrepitude, O father, it takes away all appetites and enjoyments, strength and beauty of person, intellect, and even life.' Yayati said to him, 'Thou art sprung from my heart, O son! But thou givest me not thy youth! Therefore, O Turvasu, thy race shall be extinct.
+"Sarmishtha said, 'O thou of sweet smiles, all that I told thee of a Rishi is perfectly true. I have acted rightly and according to the precepts of virtue, and therefore, do I not fear thee. When thou hadst chosen the king for thy husband, I, too, chose him as mine. O beautiful one, a friend's husband is, according to usage, one's own husband as well. Thou art the daughter of a Brahmana and, therefore, deservest my worship and regard.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,11 +634,6 @@ _देवयानी बोली—_ भामिनि! तुम तो क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Wretch, thou shall be the king of those whose practices and precepts are impure, amongst whom men of inferior blood procreate children upon women of blue blood, who live on meat, who are mean, who hesitate not to appropriate the wives of their superiors, whose practices are those of birds and beasts, who are sinful, and non-Aryan.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुक्तमृषिरित्येव तत् सत्यं चारुहासिनि।  
@@ -650,6 +657,11 @@ _शर्मिष्ठा बोली—_ मनोहर मुसकान
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But dost thou not know that this royal sage is held by me in greater esteem still?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +700,11 @@ _शर्मिष्ठा बोली—_ मनोहर मुसकान
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Devayani then, hearing those words of hers, exclaimed, O king, thus, 'Thou hast wronged me, O monarch! I shall not live here any longer.' And saying this, she quickly rose, with tearful eyes, to go to her father. And the king was grieved to see her thus, and alarmed greatly, followed in her foot-steps, endeavouring to appease her wrath. But Devayani, with eyes red with anger, would not desist.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +766,11 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Speaking not a word to the king, with eyes bathed in tears, she soon reached the side of her father Usanas, the son of Kavi. And beholding her father, she stood before him, after due salutations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविब्रुवन्ती किंचित् सा राजानं साश्रुलोचना।  
@@ -768,6 +790,13 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yayati also, immediately after, saluted and worshipped Bhargava.'
+
+"And Devayani said, 'O father, virtue hath been vanquished by vice. The low have risen, and the high have fallen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +829,11 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have been offended again by Sarmishtha, the daughter of Vrishaparvan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मेण जितो धर्मः प्रवृत्तमधरोत्तरम्।  
@@ -827,7 +861,7 @@ _देवयानीने कहा—_ पिताजी! अधर्म�
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Yayati, having thus cursed his son Turvasu, then, addressed Sarmishtha's son Drahyu thus, 'O Drahyu, take thou for a thousand years my decrepitude destructive of complexion and personal beauty and give me thy youth.
+Three sons have been begotten upon her by this king Yayati. But, O father, being luckless I have got only two sons! O son of Bhrigu, this king is renowned for his knowledge of the precepts of religion.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -855,6 +889,11 @@ _देवयानीने कहा—_ पिताजी! अधर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O Kavya, I tell thee that he hath deviated from the path of rectitude.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञ इति विख्यात एष राजा भृगूद्वह।  
@@ -879,6 +918,11 @@ _देवयानीने कहा—_ पिताजी! अधर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sukra, hearing all this, said, 'O monarch, since thou hast made vice thy beloved pursuit, though fully acquainted with the precepts of religion, invincible decrepitude shall paralyse thee!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +958,11 @@ _शुक्राचार्यने कहा—_ महाराज! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati answered, 'Adorable one, I was solicited by the daughter of the Danava king to fructify her season. I did it from a sense of virtue and not from other motives. That male person, who being solicited by a woman in her season doth not grant her wishes, is called, O Brahmana, by those conversant with the Vedas, a slayer of the embryo.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुं वै याचमानाया भगवन् नान्यचेतसा।  
@@ -948,7 +997,7 @@ _ययाति बोले—_ भगवन्! दानवराजकी �
 
 <details><summary>Ganguli</summary>
 
-When a thousand years have passed away, I shall return thee thy youth and take back my own weakness, and decrepitude.'
+He who, solicited in secret by a woman full of desire and in season, goeth not in unto her, loseth virtue and is called by the learned a killer of the embryo, O son of Bhrigu, for these reasons, and anxious to avoid sin, I went into Sarmishtha.' Sukra then replied, 'Thou art dependent on me. Thou shouldst have awaited my command.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -990,6 +1039,11 @@ When a thousand years have passed away, I shall return thee thy youth and take b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having acted falsely in the matter of thy duty, O son of Nahusha, thou hast been guilty of the sin of theft.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्वहं प्रत्यवेक्ष्यस्ते मदधीनोऽसि पार्थिव।  
@@ -1022,7 +1076,7 @@ _शुक्राचार्यने कहा—_ राजन्! तु�
 
 <details><summary>Ganguli</summary>
 
-To this Drahyu replied, 'O king, one that is decrepit can never enjoy elephants and cars and horses and women.
+"Vaisampayana continued, 'Yayati, the son of Nahusha, thus cursed by the angry Usanas, was then divested of his youth and immediately overcome by decrepitude. And Yayati said, 'O son of Bhrigu, I have not yet been satiated with youth or with Devayani. Therefore, O Brahmana, be graceful unto me so that decrepitude might not touch me.' Sukra then answered, 'I never speak an untruth. Even now, O king, art thou attacked by decrepitude. But if thou likest, thou art competent to transfer this thy decrepitude to another.' Yayati said, 'O Brahmana, let it be commanded by thee that that son of mine who giveth me his youth shall enjoy my kingdom, and shall achieve both virtue and fame.' Sukra replied, 'O son of Nahusha, thinking of me thou mayst transfer this thy decrepitude to whomsoever thou likest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1077,7 +1131,7 @@ _ययाति बोले—_ भृगुश्रेष्ठ! मैं �
 
 <details><summary>Ganguli</summary>
 
-Even his voice becometh hoarse.
+That son who shall give thee his youth shall become thy successor to the throne.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1141,7 +1195,7 @@ _ययाति बोले—_ ब्रह्मन्! मेरा जो 
 
 <details><summary>Ganguli</summary>
 
-Therefore, I do not desire (to take) thy decrepitude.'
+He shall also have long life, wide fame, and numerous progeny!'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

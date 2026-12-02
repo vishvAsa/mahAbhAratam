@@ -180,11 +180,6 @@ O king, at this place eighty thousand fleet Gandharvas, and four times as many K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-In these regions their power is very great. And in speed they are even as the wind.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामृद्धिरतीवात्र गतौ वायुसमाश्च ते।  
@@ -207,7 +202,7 @@ In these regions their power is very great. And in speed they are even as the wi
 
 <details><summary>Ganguli</summary>
 
-They can, without doubt, displace even the lord of the celestials from his seat.
+In these regions their power is very great. And in speed they are even as the wind. They can, without doubt, displace even the lord of the celestials from his seat.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,13 +503,7 @@ _युधिष्ठिर बोले—_ बन्धुओ! आज मह�
 
 <details><summary>Ganguli</summary>
 
-O daughter of the mountain (Himalaya), this king is about to enter into these mountainous regions. Do thou, therefore, confer protection upon him.'
-
-"Having thus addressed the river, Lomasa bade Yudhishthira, saying, 'Be thou careful.'"
-
-"Yudhishthira said, This confusion of Lomasa is unprecedented. Therefore, protect ye Krishna, and be not careless. Lomasa knows this place to be certainly difficult of access. Therefore, do ye practise here the utmost cleanliness."
-
-"Vaisampayana said, "He next addressed his brother Bhima of vast prowess, saying, 'O Bhimasena, do thou protect Krishna carefully. Whether Arjuna be near or away, Krishna in times of danger ever seeketh protection from thee alone.'"
+O daughter of the mountain (Himalaya), this king is about to enter into these mountainous regions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,11 +529,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Then the high-souled monarch approached the twins, Nakula and Sahadeva, and after smelling their heads, and rubbing their persons, with tears said unto them, 'Do not fear. Proceed, however, with caution."'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

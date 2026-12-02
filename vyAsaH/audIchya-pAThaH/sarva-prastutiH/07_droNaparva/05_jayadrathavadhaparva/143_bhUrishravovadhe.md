@@ -29,6 +29,11 @@ title_full = "143 भूरिश्रवाका अर्जुनको उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'That arm (of Bhurisravas) decked with Angada and the sword in its grasp (thus cut off), fell down on the earth to the great grief of all living creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बाहुर्न्यपतद् भूमौ सखड्‌गः सशुभाङ्गदः।  
@@ -74,9 +79,9 @@ _संजय कहते हैं—_ राजन्! भूरिश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 3–4)</summary>
+<details><summary>Ganguli</summary>
 
-"Sanjaya continued, 'Set free by Somadatta's son, the grandson of Sini, rising up, drew his sword and desired to cut off the head of the high-souled Bhurisravas. Indeed, Satyaki desired to slay the sinless Bhurisravas, the eldest brother of Sala, that giver of plenty in sacrifices who was staying with his, senses withdrawn from battle, who had already been almost slain by the son of Pandu, who was sitting with his arm lopped off and who resembled on that account a trunkless elephant. All the warriors loudly censured him (for his intention). But deprived of reason, and forbidden by Krishna and the high-souled Partha, Bhima, and the two protectors of the two wheels (of Arjuna's car, viz., Yudhamanyu and Uttamaujas), and Aswatthaman, and Kripa and Karna, and Vrishasena, and the ruler of the Sindhus also, and while the soldiers were yet uttering shouts of disapproval, Satyaki stew Bhurisravas while in the observance of his vow. Indeed, Satyaki, with his sword, cut off the head of the Kuru warrior who had been deprived of his arm by Partha and who was then sitting in Praya for freeing his soul from the body. The warriors did not applaud Satyaki for that act of his in slaying that perpetuator of Kuru's race who had before been almost slain by Partha.
+Indeed, that arm, which was to have cut off Satyaki's head itself, cut off by the unseen Arjuna, quickly dropped down on the earth, like a snake of five heads. The Kuru warrior, beholding himself incapacitated by Partha abandoned his hold on Satyaki and wrathfully reproved the son of Pandu.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,9 +156,9 @@ _भूरिश्रवा बोले—_ कुन्तीकुमार!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 5–8)</summary>
+<details><summary>Ganguli</summary>
 
-The Siddhas, the Charanas, and the men there present, as also the gods, beholding the Sakra-like Bhurisravas slain in that battle, through sitting in the observance of that Praya vow, began to applaud him, amazed at the acts, accomplished by him.
+"Bhurisravas said, 'Thou hast, O son of Kunti, done a cruel and heartless deed, since without being engaged with me, thou hast, unseen by me, cut off my arm. Shalt thou not have to say unto Yudhishthira, the royal son of Dharma, even this, viz., 'Bhurisravas, while otherwise engaged, was slain by me in battle?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +180,11 @@ The Siddhas, the Charanas, and the men there present, as also the gods, beholdin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wert thou taught this use of weapons by the high-souled Indra or by Rudra, O Partha, or by Drona, or by Kripa? Thou art, in this world, better acquainted with the rules about the use of weapons than all others. Why then hast thou cut off in battle the arm of a warrior who was not engaged with thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +226,11 @@ The Siddhas, the Charanas, and the men there present, as also the gods, beholdin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The righteous never strike him that is heedless, or him that is terrified, or him that is made carless, or him that beggeth for life or protection, of him that hath fallen into distress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न प्रमत्ताय भीताय विरथाय प्रयाचते।  
@@ -236,9 +251,9 @@ The Siddhas, the Charanas, and the men there present, as also the gods, beholdin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 9–10)</summary>
+<details><summary>Ganguli</summary>
 
-Thy soldiers also argued the matter, 'It is no fault of the Vrishni hero.
+Why, then, O Partha, hast thou perpetrated such an extremely unworthy deed that is sinful, that is worthy only of a low wretch, and that is practised by only a wicked bloke!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +276,11 @@ Thy soldiers also argued the matter, 'It is no fault of the Vrishni hero.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A respectable person, O Dhananjaya, can easily accomplish a deed that is respectable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्येण सुकरं त्वाहुरार्यकर्म धनंजय।  
@@ -280,11 +300,6 @@ Thy soldiers also argued the matter, 'It is no fault of the Vrishni hero.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-That which was pre-ordained has happened.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,9 +326,9 @@ That which was pre-ordained has happened.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–14)</summary>
+<details><summary>Ganguli</summary>
 
-Therefore, we should not give way to wrath.
+A deed, however, that is disrespectable becomes difficult of accomplishment by a person that is respectable.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +371,11 @@ Therefore, we should not give way to wrath.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man quickly catches the behaviour of those with whom and amongst whom he moves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि नाम प्रमत्ताय परेण सह युध्यते।  
@@ -384,7 +404,9 @@ Therefore, we should not give way to wrath.
 
 <details><summary>Ganguli</summary>
 
-Anger is the cause of men's sorrow.
+This is seen in thee, O Partha! Being of royal lineage and born, especially, in Kuru's race, how hast thou fallen off from the duties of a Kshatriya, although thou wert of good behaviour and observant of excellent vows.
+
+This mean act that thou hast perpetrated for the sake of the Vrishni warrior, is without doubt, conformable to Vâsudeva's counsels. Such an act does not suit one like thee. Who else, unless he were a friend of Krishna's, would inflict such a wrong upon lone that is heedlessly engaged with another in battle? The Vrishnis and the Andhakas are bad Kshatriyas, ever engaged in sinful deeds, and are, by nature, addicted to disreputable behaviour. Why, O Partha, hast thou taken them as model?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,9 +430,7 @@ Anger is the cause of men's sorrow.
 
 <details><summary>Ganguli</summary>
 
-It was ordained that Bhurisravas would be slain by the Vrishni hero. There is no use of judging of its propriety or otherwise. The Creator had ordained Satyaki to be the cause of Bhurisrava's death in battle.'
-
-"Satyaki said, 'Ye sinful Kauravas, wearing the outward garment of righteousness, ye tell me, in words of virtue, that Bhurisravas should not be slain. Where, however, did this righteousness of yours go when ye slew in battle that child, viz., the son of Subhadra, while destitute of arms? I had in a certain fit of haughtiness vowed that he who would, throwing me down alive in battle, strike me with his foot in rage, he would be slain by me even though that foe should adopt the vow of asceticism. Struggling in the encounter, with my arms and eyes hale and sound, ye had yet regarded me as dead. This was an act of folly on our part. Ye bulls among the Kurus, the slaughter of Bhurisravas, accomplished by me, hath been very proper! Partha, however, by cutting off this one's arm with sword in grasp for fulfilling, from his affection for me, his own vow (about protecting all on his side), hath simply robbed me of glory. That which is ordained must happen. It is destiny that works. Bhurisravas hath been slain in press of battle.
+Thus addressed in battle, Partha replied unto Bhurisravas, saying, 'It is evident that with the decrepitude of the body one's intellect also becomes decrepit, since, O lord, all those senseless words have been uttered by thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +465,11 @@ It was ordained that Bhurisravas would be slain by the Vrishni hero. There is no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although thou knowest Hrishikesa and myself well, how is it that thou rebukest us thus? Knowing as I do the rules of battle and conversant as I am with the meaning of all the scriptures, I would never do an act that is sinful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यक्तं हि जीर्यमाणोऽपि बुद्धिं जरयते नरः ॥ १६ ॥  
@@ -472,6 +497,11 @@ _अर्जुन बोले—_ प्रभो! यह स्पष्ट 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this well, thou rebukest me yet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संग्रामाणां हि धर्मज्ञः सर्वशास्त्रार्थपारगः।  
@@ -492,6 +522,11 @@ _अर्जुन बोले—_ प्रभो! यह स्पष्ट 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kshatriyas fight with their foes, surrounded by their own followers, their brothers, sires, sons, relatives, kinsmen, companions, and friends. These also fight, relying on the (strength of) arms of those they follow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +557,13 @@ _अर्जुन बोले—_ प्रभो! यह स्पष्ट 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why, then, should I not protect Satyaki, my disciple and dear kinsman, who is fighting for our sake in this battle, regardless of life itself, that is so difficult of being laid down. Invincible in fight, Satyaki, O king, is my right arm in battle.
+
+One should not protect one's own self only, when one goes to battle, he, O king, who is engaged in the business of another should be protected (by that other).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +596,11 @@ _अर्जुन बोले—_ प्रभो! यह स्पष्ट 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such men being protected, the king is protected in press of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चात्मा रक्षितव्यो वै राजन् रणगतेन हि।  
@@ -576,9 +623,9 @@ _अर्जुन बोले—_ प्रभो! यह स्पष्ट 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 23–28)</summary>
+<details><summary>Ganguli</summary>
 
-What sin have I perpetrated?
+If I had calmly beheld Satyaki on the point of being slain in great battle (and had not interfered for saying him), sin would, then, owing to Satyaki's death, have been mine, for such negligence! Why then dost thou become angry with me for my having protected Satyaki?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +649,11 @@ What sin have I perpetrated?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou rebukest me, O king, saying, 'Though engaged with another, I have yet been maimed by thee.' In that matter, I answer, I judged wrongly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +679,11 @@ What sin have I perpetrated?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometimes shaking my armour; sometimes riding on my car, sometimes drawing the bow-string, I was fighting with my enemies in the midst of a host resembling the vast deep, teeming with cars and elephants and abounding with steeds and foot-soldiers and echoing with fierce leonine shouts. Amongst friends and foes engaged with one another, how could it be possible that the Satwata warrior was engaged with only one person in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कवचं धुन्वतस्तुभ्यं रथं चारोहतः स्वयम्।  
@@ -651,11 +708,6 @@ What sin have I perpetrated?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 29–39)</summary>
-
-In days of yore, Valmiki sang this verse on earth, viz., 'Thou sayest, O ape, that women should not be slain.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुभिः सह संगम्य निर्जित्य च महारथान्।  
@@ -675,6 +727,11 @@ In days of yore, Valmiki sang this verse on earth, viz., 'Thou sayest, O ape, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having fought with many and vanquished many mighty car-warriors, Satyaki had been tired. He himself, afflicted with weapons, had become cheerless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +753,13 @@ In days of yore, Valmiki sang this verse on earth, viz., 'Thou sayest, O ape, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having, under such circumstances, vanquished the mighty car-warrior, Satyaki, and brought him under thy control, thou soughtest to display thy superiority. Thou. hadst desired to cut off, with thy sword, the head of Satyaki in battle.
+
+I could not possibly behold with indifference Satyaki reduced to that strait.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिच्छसि शिरश्चास्य असिना हन्तुमाहवे।  
@@ -715,6 +779,11 @@ In days of yore, Valmiki sang this verse on earth, viz., 'Thou sayest, O ape, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst rather rebuke thy own self, since thou didst not take care of thyself (when seeking to injure another). Indeed, O hero, how wouldst thou have behaved towards one who is thy dependant?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +810,11 @@ In days of yore, Valmiki sang this verse on earth, viz., 'Thou sayest, O ape, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Thus addressed (by Arjuna), the mighty-armed and illustrious Bhurisravas, bearing the device of the sacrificial stake on his banner, abandoning Yuyudhana, desired to die according to the vow of Praya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो महाबाहुर्यूपकेतुर्महायशाः ।  
@@ -765,6 +839,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Distinguished by many righteous deeds, he spread with his left hand a bed of arrows, and desirous of proceeding to the region of Brahman, committed his senses to the care of the deities presiding over them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +875,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thinking of (the mantras in) the great Upanishad, Bhurisravas, betaking himself to Yoga, ceased to speak.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +946,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all the persons in the entire army began to speak ill of Krishna and Dhananjaya and applauded Bhurisravas, that bull among men. Though censured, the two Krishnas, however, spoke not a word disagreeable (to the dying hero). The stake-bannered Bhurisravas also, though thus applauded, felt no joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथावादिनो राजन् पुत्रांस्तव धनंजयः।  
@@ -881,6 +970,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Pandu's son Dhanajaya, called also Phalguna, incapable of bearing thy sons speaking in that strain, as also of putting up with their words and the words of Bhurisravas, O Bharata, in grief and without an angry heart, and as if for reminding them all, said these words, 'All the kings are acquainted with my great vow, viz., that no one shall succeed in slaying anybody that belongs to our side, as long as the latter is within the range of my shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,11 +996,6 @@ _संजय कहते हैं—_ राजन्! अर्जुनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 40–54)</summary>
-
-In all ages, however, men should always, with resolute care, accomplish that which gives pain to enemies.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम सर्वेऽपि राजानो जानन्त्येव महाव्रतम्।  
@@ -926,6 +1015,11 @@ In all ages, however, men should always, with resolute care, accomplish that whi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Remembering this, O stake-bannered one, it behoveth thee not to censure me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1066,11 @@ In all ages, however, men should always, with resolute care, accomplish that whi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without knowing rules of morality, it is not proper for one to censure others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1039,6 +1138,11 @@ In all ages, however, men should always, with resolute care, accomplish that whi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That I have cut off thy arm while thou, well-armed in battle, wert on the point of slaying (the unarmed) Satyaki, is not all contrary to morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिश्च वशं नीतः कौरवेण महात्मना।  
@@ -1088,6 +1192,11 @@ _संजय कहते हैं—_ राजन्! फिर बहुत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But what righteous man is there, O sire, that would applaud the slaughter of Abhimanyu, a mere child, without arms, deprived of car, and his armour fallen off?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1263,11 @@ _अर्जुनने कहा—_ उस क्षत्रिय-धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by Partha, Bhurisravas touched the ground with his left arm the right one (that had been lopped off). The stake-bannered Bhurisravas, O king of dazzling effulgence, having heard those words of Partha, remained silent, with his head hanging down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् पार्थस्य तु वचस्ततः श्रुत्वा महाद्युतिः।  
@@ -1179,6 +1293,11 @@ _अर्जुनने कहा—_ उस क्षत्रिय-धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna said, 'O eldest brother of Sala, equal to what I bear to king Yudhishthira the Just, or Bhima, that foremost of all mighty persons, or Nakula, or Sahadeva, is the love I bear to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या प्रीतिर्धर्मराजे मे भीमे च बलिनां वरे।  
@@ -1198,6 +1317,13 @@ _उस समय अर्जुनने कहा—_ शलके बड़�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Commanded by me as also by the illustrious Krishna, repair thou to the region of the righteous, even where Sivi, the son of Usinara, is.' [^g7_7_142_3_n1]
+
+[^g7_7_142_3_n1]: Generally, to die, abstaining from all food. It is a method of freeing the soul from the body by Yoga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1358,11 @@ _उस समय अर्जुनने कहा—_ शलके बड़�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vâsudeva also said, 'Thou hast constantly performed sacrifices and Agnihotras. Go thou then, without delay, into those pure, regions of mine that incessantly blaze forth with splendour and that are desired by the foremost of deities with Brahma as their head, and becoming equal to myself, be thou borne on the back to Garuda.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये लोका मम विमलाः सकृद् विभाता  
@@ -1264,6 +1395,11 @@ _भगवान् श्रीकृष्ण बोले—_ निरन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Set free by Somadatta's son, the grandson of Sini, rising up, drew his sword and desired to cut off the head of the high-souled Bhurisravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितः स तु शैनेयो विमुक्तः सौमदत्तिना।  
@@ -1284,6 +1420,11 @@ _संजय कहते हैं—_ राजन्! सोमदत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Satyaki desired to slay the sinless Bhurisravas, the eldest brother of Sala, that giver of plenty in sacrifices who was staying with his, senses withdrawn from battle, who had already been almost slain by the son of Pandu, who was sitting with his arm lopped off and who resembled on that account a trunkless elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1375,7 +1516,7 @@ _संजय कहते हैं—_ राजन्! सोमदत्त�
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya continued, After Satyaki had said these words, none amongst the Pandavas and the Kauravas, O king, said anything.
+All the warriors loudly censured him (for his intention). But deprived of reason, and forbidden by Krishna and the high-souled Partha, Bhima, and the two protectors of the two wheels (of Arjuna's car, viz., Yudhamanyu and Uttamaujas), and Aswatthaman, and Kripa and Karna, and Vrishasena, and the ruler of the Sindhus also, and while the soldiers were yet uttering shouts of disapproval, Satyaki stew Bhurisravas while in the observance of his vow. Indeed, Satyaki, with his sword, cut off the head of the Kuru warrior who had been deprived of his arm by Partha and who was then sitting in Praya for freeing his soul from the body. The warriors did not applaud Satyaki for that act of his in slaying that perpetuator of Kuru's race who had before been almost slain by Partha.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1405,9 +1546,13 @@ _संजय कहते हैं—_ राजन्! सोमदत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 56–72)</summary>
+<details><summary>Ganguli</summary>
 
-On the other hand, they mentally applauded Bhurisravas. No one there applauded the slaughter of Somadatta's illustrious son who resembled an ascetic living in the woods, or one sanctified with mantras in a great sacrifice, and who had given away thousands of gold coins. The head of that hero, graced with beautiful blue locks and eyes, red as those of pigeons, looked like the head of a horse cut off in a Horse-sacrifice and placed on the sacrificial altar. Sanctified by his prowess and the death he obtained at the edge of the weapon, the boon-giving Bhurisravas, worthy of every boon, casting off his body in great battle, repaired to regions on high, filling the welkin with his high virtues.'" [^g7_7_142_7_n1]
+The Siddhas, the Charanas, and the men there present, as also the gods, beholding the Sakra-like Bhurisravas slain in that battle, through sitting in the observance of that Praya vow, began to applaud him, amazed at the acts, accomplished by him. Thy soldiers also argued the matter, 'It is no fault of the Vrishni hero. That which was pre-ordained has happened. Therefore, we should not give way to wrath. Anger is the cause of men's sorrow. It was ordained that Bhurisravas would be slain by the Vrishni hero. There is no use of judging of its propriety or otherwise. The Creator had ordained Satyaki to be the cause of Bhurisrava's death in battle.'
+
+"Satyaki said, 'Ye sinful Kauravas, wearing the outward garment of righteousness, ye tell me, in words of virtue, that Bhurisravas should not be slain. Where, however, did this righteousness of yours go when ye slew in battle that child, viz., the son of Subhadra, while destitute of arms? I had in a certain fit of haughtiness vowed that he who would, throwing me down alive in battle, strike me with his foot in rage, he would be slain by me even though that foe should adopt the vow of asceticism. Struggling in the encounter, with my arms and eyes hale and sound, ye had yet regarded me as dead. This was an act of folly on our part. Ye bulls among the Kurus, the slaughter of Bhurisravas, accomplished by me, hath been very proper! Partha, however, by cutting off this one's arm with sword in grasp for fulfilling, from his affection for me, his own vow (about protecting all on his side), hath simply robbed me of glory. That which is ordained must happen. It is destiny that works. Bhurisravas hath been slain in press of battle. What sin have I perpetrated? In days of yore, Valmiki sang this verse on earth, viz., 'Thou sayest, O ape, that women should not be slain. In all ages, however, men should always, with resolute care, accomplish that which gives pain to enemies.'
+
+"Sanjaya continued, After Satyaki had said these words, none amongst the Pandavas and the Kauravas, O king, said anything. On the other hand, they mentally applauded Bhurisravas. No one there applauded the slaughter of Somadatta's illustrious son who resembled an ascetic living in the woods, or one sanctified with mantras in a great sacrifice, and who had given away thousands of gold coins. The head of that hero, graced with beautiful blue locks and eyes, red as those of pigeons, looked like the head of a horse cut off in a Horse-sacrifice and placed on the sacrificial altar. Sanctified by his prowess and the death he obtained at the edge of the weapon, the boon-giving Bhurisravas, worthy of every boon, casting off his body in great battle, repaired to regions on high, filling the welkin with his high virtues.'" [^g7_7_142_7_n1]
 
 [^g7_7_142_7_n1]: Literally, 'near the place assigned for the sacrificial butter.'
 </details>

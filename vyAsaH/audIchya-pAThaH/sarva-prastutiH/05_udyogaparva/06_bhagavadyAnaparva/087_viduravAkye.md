@@ -29,6 +29,11 @@ title_full = "087 विदुरका धृतराष्ट्रको श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidura said, 'O monarch, O best of men, thou art respected by three worlds. Thou, O Bharata, art loved and regarded by every body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् बहुमतश्चासि त्रैलोक्यस्यापि सत्तमः।  
@@ -54,6 +59,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Venerable in year as thou art, what thou wilt say at this age cap never be against the dictates of the scriptures or the conclusions of well-directed reason, for thy mind is ever calm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वमेवंगते ब्रूयाः पश्चिमे वयसि स्थितः।  
@@ -74,6 +84,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy subjects, O king, are well-assured that, like characters on stone, light in the sun, and billows in the ocean, virtue resideth in thee permanently.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लेखा शशिनि भाः सूर्ये महोर्मिरिव सागरे।  
@@ -93,6 +108,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch, every one is honoured and made happy in consequence of thy numerous virtues. Strive, therefore, with thy friends and kinsmen to retain those virtues of thine. Oh, adopt sincerity of behaviour. Do not from folly, cause a wholesale destruction of thy sons, grandsons, friends, kinsmen, and all that are dear to thee. It is much, O king, that thou wishes to give unto Kesava as thy guest. Know, however, that Kesava deserves all this and much more, aye, the whole earth itself. I truly swear by my own soul that thou dost not wish to give all this unto Krishna either from motives of virtue or for the object of doing what is agreeable to him. O giver of great wealth, all this betrays only deception, falsehood, and insincerity. By the external acts, O king, I know thy secret purpose. The five Pandavas, O king, desire only five villages.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +164,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, however, dost not wish to give them even that. Thou art, therefore, unwilling to make peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वमिच्छसि कृष्णाय राजन्नतिथये बहु।  
@@ -163,6 +188,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of thy wealth; in foot, by this means, thou seekest to separate Kesava from the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +290,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tell thee, however, that thou art unable, by wealth, or attention, or worship, to separate Krishna from Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च वित्तेन शक्योऽसौ नोद्यमेन न गर्हया।  
@@ -279,6 +314,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know magnanimity of Krishna; I know firm devotion of Arjuna towards him, I know that Dhananjaya, who is Kesava's life, is incapable of being given up by the latter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,11 +347,7 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 
 <details><summary>Ganguli</summary>
 
-"Duryodhana said, 'All that Vidura hath said about Krishna, hath indeed, been truly said; for Janardana is greatly devoted to the Pandavas and can never be separated from them. All the diverse kinds of wealth, O foremost of kings, that are proposed to be bestowed upon Janardana ought never to be bestowed upon him. Kesava is, of course, not unworthy of our worship, but both time and place are against it, for he (Krishna), O king, on receiving our worship, will very likely think that we are worshipping him out of fear. This is my certain conviction, O king, that an intelligent Kshatriya must not do that which may bring disgrace upon him. It is well-known to me that the large-eyed Krishna deserveth the most reverential worship of the three worlds. It is quite out of place, therefore, O illustrious king, to give him anything now, for war having been decided upon, it should never be put off by hospitality.'
-
-"Vaisampayana. continued, 'Hearing these words of his, the Grandsire of the Kurus spoke these words unto the royal son of Vichitravirya, 'Worshipped or not worshipped, Janardana never becometh angry. None, however, can treat him with disrespect, for Kesava is not contemptible. Whatever, O mighty one, he purposeth to do is incapable of being frustrated by anybody by every means in his power. Do without hesitation what Krishna of mighty arms sayeth and bring about peace with the Pandavas through Vasudeva as the means. Truly Janardana, possessed of virtuous soul, will say what is consistent with religion and profit. It behoveth thee, therefore, with all thy friends, to tell him what only is agreeable to him.'
-
-"Duryodhana said, 'O Grandsire, I can, by no means, live by sharing this swelling prosperity of mine with the Pandavas. Listen, this, indeed, is a great resolution which I have formed. I will imprison Janardana who is the refuge of the Pandavas. He will come here tomorrow morning; and when he is confined, the Vrishnis and the Pandavas, aye, the whole earth, will submit to me. What may be the means for accomplishing it, so that Janardana may not guess our purpose, and so that no danger also may overtake us, it behoveth thee to say.'
+Save only a vessel of water, save only the washing of his feet, save only the (usual) enquiries after the welfare (of those he will see), Janardana will not accept any other hospitality or set his eyes on any other thing.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,7 +383,7 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'Hearing these fearful words of his son about imprisoning Krishna, Dhritarashtra, with all his counsellors, was very much pained and became deeply afflicted.
+Offer him, however, O king, that hospitality which is the most agreeable to that illustrious one deserving of every respect, for there is no respect that may not be offered to Janardana.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +410,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Give unto Kesava, O king, that object in expectation of which, from desire of benefiting both parties, he cometh to the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,7 +443,7 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 
 <details><summary>Ganguli</summary>
 
-King Dhritarashtra then spoke those words unto Duryodhana, 'O ruler of men, never say this again, this is not immemorial custom. Hrishikesa cometh here as an ambassador. He is, besides, related to and is dear to us. He hath done us no wrong; how then doth he deserves imprisonment?'
+Kesava desires peace to be established between thee and Duryodhana on one side and the Pandavas on the other. Follow his counsels, O, monarch. Thou art their father, O king, and the Pandavas are thy sons.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,9 +468,7 @@ King Dhritarashtra then spoke those words unto Duryodhana, 'O ruler of men, neve
 
 <details><summary>Ganguli</summary>
 
-"Bhishma said, 'This wicked son of thine, O Dhritarashtra, hath his hour come. He chooseth evil, not good, though entreated by his well-' wishers. Thou also followest in the wake of this wicked wretch of sinful surroundings, who treadeth a thorny path setting at naught the words of his well-wisher. This exceedingly wicked son of thine with all his counsellors coming in contact with Krishna of unstained acts, will be destroyed in a moment. I dare not listen to the words of this sinful and wicked wretch that hath abandoned all virtue.'
-
-'Having said this, that aged chief of the Bharata race, Bhishma of unbaffled prowess, inflamed with rage rose and left that place.'"
+Thou art old, and they are children to thee in years, behave as father towards them, that are disposed to pay thee filial regard."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

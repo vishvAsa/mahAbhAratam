@@ -71,7 +71,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Then Vibhatsu, the son of Pandu, invoking his excellent weapons, prevented that shower of rain by Indra, by means of a shower of his own weapons.
+"Vaisampayana said, 'Then those foremost of car-warriors (Krishna and Arjuna), riding in their cars and placing themselves on opposite sides of that forest, began a great slaughter, on all sides, of the creatures dwelling in Khandava. At whatever point any of the creatures residing in Khandava could be seen attempting to escape, thither rushed those mighty heroes (to prevent its flight).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed those two excellent cars seemed to be but one, and the two warriors also therein but one individual.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,7 +203,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And Arjuna of immeasurable soul soon covered the forest of Khandava with innumerable arrows like the moon covering the atmosphere with a thick fog.
+And while the forest was burning, hundreds and thousands of living creatures, uttering frightful yells, began to run about in all directions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +246,11 @@ And Arjuna of immeasurable soul soon covered the forest of Khandava with innumer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some had particular limbs burnt, some were scorched with excessive heat, and some came out, and some ran about from fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलाशयेषु तप्तेषु क्वाथ्यमानेषु वह्निना।  
@@ -266,6 +276,11 @@ And Arjuna of immeasurable soul soon covered the forest of Khandava with innumer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some clasping their children and some their parents and brothers, died calmly without, from excess of affection, being able to abandon these that were dear to them. And many there were who biting their nether lips rose upwards and soon fell whirling into the blazing element below. And some were seen to roll on the ground with wings, eyes, and feet scorched and burnt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +338,11 @@ And Arjuna of immeasurable soul soon covered the forest of Khandava with innumer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These creatures were all seen to perish there almost soon enough.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शराचितसर्वाङ्गा निनदन्तो महारवान्।  
@@ -370,7 +390,7 @@ And Arjuna of immeasurable soul soon covered the forest of Khandava with innumer
 
 <details><summary>Ganguli</summary>
 
-When the sky above that forest was thus covered with the arrows of Arjuna no living creature could then escape from below.
+The tanks and ponds within that forest, heated by the fire around, began to boil; the fishes and the tortoises in them were all seen to perish. During that great slaughter of living creatures in that forest, the burning bodies of various animals looked as if fire itself had assumed many forms. The birds that took wings to escape from that conflagration were pierced by Arjuna with his shafts, and cut into pieces, they fell down into the burning element below. Pierced all over with Arjuna's shafts, the birds dropped down into the burning forest, uttering loud cries. The denizens of the forest, struck with those shafts, began to roar and yell. The clamour they raised was like unto the frightful uproar heard during the churning of the ocean (in days of yore). The mighty flames of the blazing fire reaching the firmament, caused great anxiety to the celestials themselves.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +413,11 @@ When the sky above that forest was thus covered with the arrows of Arjuna no liv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the illustrious dwellers in heaven went in a body unto him of a hundred sacrifices and thousand eyes, viz., their chief, that grinder of Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +445,11 @@ When the sky above that forest was thus covered with the arrows of Arjuna no liv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching Indra, the celestial said, 'Why, O lord of immortals, doth Agni burn these creatures below? Hath the time come for the destruction of the world?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं न्विमे मानवाः सर्वे दह्यन्ते चित्रभानुना।  
@@ -445,6 +475,11 @@ _देवता बोले—_ अमरेश्वर! अग्निद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of the gods, and himself beholding what Agni was doing, the slayer of Vritra set out for the protection of the forest of Khandava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वृत्रहा तेभ्यः स्वयमेवान्ववेक्ष्य च।  
@@ -465,6 +500,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vasava, the chief of the celestials soon covering the sky with masses of clouds of every kind began to shower upon the burning forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महता रथवृन्देन नानारूपेण वासवः।  
@@ -484,6 +524,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those masses of clouds by hundreds and thousands, commanded by Indra began to pour rain upon Khandava in showers thick as the flag-staffs of battle-cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +554,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the showers were all dried up in the sky itself by the heat of the fire and could not, therefore, reach the fire at all! Then the slayer of Namuchi, getting angry with Agni, collected huge masses of clouds and caused them to yield a heavy downpour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +605,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then with the flames contending with those heavy showers, and with masses of clouds overhead, that forest, filled with smoke and flashes of lightning, became terrible to behold.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

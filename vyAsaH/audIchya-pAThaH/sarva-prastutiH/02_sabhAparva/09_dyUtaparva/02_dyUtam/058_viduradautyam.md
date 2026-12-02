@@ -45,6 +45,11 @@ title_full = "058 विदुर और युधिष्ठिरकी ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"Vidura then, thus commanded against his will by king Dhritarashtra, set out, with the help of horses of high mettle and endued with great speed and strength, and quiet and patient, for the abode of the wise sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रायाद् विदुरोऽश्वैरुदारै-  
@@ -103,7 +108,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And coming to the palace which was even like unto the mansion of Kuvera himself, the virtuous Vidura approached Yudhishthira, the son of Dharma. Then the illustrious Ajamida devoted to truth and having no enemy on earth, reverentially saluted Vidura, and asked him about Dhritarashtra and his sons. And Yudhishthira said, "O Kshatta, thy mind seemeth to be cheerless. Dost thou come here in happiness and peace? The sons of Dhritarashtra, I hope, are obedient to their old father. The people also, I hope, are obedient to Dhritarashtra's rule.'
+Possessed of great intelligence, Vidura proceeded by the way leading to the capital of the Pandavas. And having arrived at the city of king Yudhishthira, he entered it and proceeded towards the palace, worshipped by numberless Brahmanas. And coming to the palace which was even like unto the mansion of Kuvera himself, the virtuous Vidura approached Yudhishthira, the son of Dharma. Then the illustrious Ajamida devoted to truth and having no enemy on earth, reverentially saluted Vidura, and asked him about Dhritarashtra and his sons. And Yudhishthira said, "O Kshatta, thy mind seemeth to be cheerless. Dost thou come here in happiness and peace? The sons of Dhritarashtra, I hope, are obedient to their old father. The people also, I hope, are obedient to Dhritarashtra's rule.'
 
 "Vidura said,--'The illustrious king, with his sons, is well and happy, and surrounded by his relatives he reigneth even like Indra himself. The king is happy with his sons who are all obedient to him and hath no grief. The illustrious monarch is bent on his own aggrandisement. The king of the Kurus hath commanded me to enquire after thy peace and prosperity, and to ask thee to repair to Hastinapore with thy brothers and to say, after beholding king Dhritarashtra's newly erected palace, whether that one is equal to thy own.
 </details>
@@ -717,11 +722,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-If, however, he challengeth me, I will never refuse.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (संदिदेश ततः प्रेष्यान् नागाह्वयगतिं प्रति।  
@@ -790,6 +790,11 @@ If, however, he challengeth me, I will never refuse.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, he challengeth me, I will never refuse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

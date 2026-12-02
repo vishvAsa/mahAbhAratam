@@ -49,7 +49,7 @@ title_full = "127 पाण्डवों तथा धृतराष्ट्
 
 (Sambhava Parva continued)
 
-"Vaisampayana said, 'Meanwhile the Kauravas and the Pandavas, after having thus sported there, set out, without Bhima, for Hastinapura, some on horses, some on elephants, while others preferred cars and other conveyances. And on their way they said to one another, 'Perhaps, Bhima hath gone before us.'
+"Vaisampayana said, 'Then Bhishma and Kunti with their friends celebrated the Sraddha of the deceased monarch, and offered the Pinda.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,7 +79,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>Ganguli</summary>
 
-And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city with his brothers in joy.
+And they feasted the Kauravas and thousands of Brahmanas unto whom they also gave gems and lands.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +102,11 @@ And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the citizens returned to Hastinapura with the sons of Pandu, now that they had been cleansed from the impurity incident to the demise of their father. All then fell to weeping for the departed king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतशौचांस्ततस्तांस्तु पाण्डवान् भरतर्षभान् ।  
@@ -121,6 +126,11 @@ And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seemed as if they had lost one of their own kin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +152,11 @@ And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"When the Sraddha had been celebrated in the manner mentioned above, the venerable Vyasa, seeing all the subjects sunk in grief, said one day to his mother Satyavati, 'Mother, our days of happiness have gone by and days of calamity have succeeded. Sin beginneth to increase day by day. The world hath got old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धावसाने तु तदा दृष्ट्वा तं दुःखितं जनम्।  
@@ -161,11 +176,6 @@ And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"The virtuous Yudhishthira, himself unacquainted with vice and wickedness, regarded others to be as honest as himself.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +202,11 @@ And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The empire of the Kauravas will no longer endure because of wrong and oppression.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुमायासमाकीर्णो नानादोषसमाकुलः ।  
@@ -211,6 +226,11 @@ And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go thou then into the forest, and devote thyself to contemplation through Yoga. Henceforth society will be filled with deceit and wrong. Good work will cease.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,7 +259,7 @@ And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city 
 
 <details><summary>Ganguli</summary>
 
-The eldest son of Pritha, filled with fraternal love, going unto his mother, said, after making obeisance to her, 'O mother, hath Bhima come? O good mother, I don't find him here. Where may he have gone? We long sought for him everywhere in the gardens and the beautiful woods; but found him nowhere. At length, we thought that the heroic Bhima preceded us all.
+Do not witness the annihilation of thy race, in thy old age.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,7 +284,7 @@ The eldest son of Pritha, filled with fraternal love, going unto his mother, sai
 
 <details><summary>Ganguli</summary>
 
-O illustrious dame, we came hither in great anxiety. Arrived here, where hath he gone?
+"Acquiescing in the words of Vyasa, Satyavati entered the inner apartments and addressed her daughter-in-law, saying, 'O Ambika, I hear that in consequence of the deeds of your grandsons, this Bharata dynasty and its subjects will perish.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +306,11 @@ O illustrious dame, we came hither in great anxiety. Arrived here, where hath he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou permit, I would go to the forest with Kausalya, so grieved at the loss of her son.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,7 +340,7 @@ O illustrious dame, we came hither in great anxiety. Arrived here, where hath he
 
 <details><summary>Ganguli</summary>
 
-Have you sent him anywhere? O tell me, I am full of doubts respecting the mighty Bhima. He had been asleep and hath not come. I conclude he is no more.'
+O king, saying this the queen, taking the permission of Bhishma also, went to the forest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,7 +390,7 @@ Have you sent him anywhere? O tell me, I am full of doubts respecting the mighty
 
 <details><summary>Ganguli</summary>
 
-"Hearing these words of the highly intelligent Yudhishthira, Kunti shrieked, in alarm, and said, 'Dear son, I have not seen Bhima. He did not come to me.
+And arriving there with her two daughters-in-law, she became engaged in profound contemplation, and in good time leaving her body ascended to heaven.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,7 +415,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>Ganguli</summary>
 
-O, return in haste, and with your brothers search for him.'
+"Vaisampayana continued, 'Then the sons of king Pandu, having gone through all the purifying rites prescribed in the Vedas, began to grow up in princely style in the home of their father. Whenever they were engaged in play with the sons of Dhritarashtra, their superiority of strength became marked.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,7 +440,7 @@ O, return in haste, and with your brothers search for him.'
 
 <details><summary>Ganguli</summary>
 
-"Having said this in affliction to her eldest son, she summoned Vidura, and said, 'O illustrious Kshattri, Bhimasena is missing!
+In speed, in striking the objects aimed at, in consuming articles of food, and scattering dust, Bhimasena beat all the sons of Dhritarashtra.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,7 +513,7 @@ O, return in haste, and with your brothers search for him.'
 
 <details><summary>Ganguli</summary>
 
-Where has he gone?
+The son of the Wind-god pulled them by the hair and made them fight with one another, laughing all the while.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,11 +562,6 @@ Where has he gone?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The other brothers have all come back from the gardens, only Bhima of mighty arms does not come home!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहारवेगाभिहता द्रुमा व्याघूर्णितास्ततः ।  
@@ -561,6 +581,11 @@ The other brothers have all come back from the gardens, only Bhima of mighty arm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vrikodara easily defeated those hundred and one children of great energy as if they were one instead of being a hundred and one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +637,11 @@ The other brothers have all come back from the gardens, only Bhima of mighty arm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The second Pandava used to seize them by the hair, and throwing them down, to drag them along the earth. By this, some had their knees broken, some their heads, and some their shoulders. That youth, sometimes holding ten of them, drowned them in water, till they were nearly dead. When the sons of Dhritarashtra got up to the boughs of a tree for plucking fruits, Bhima used to shake that tree, by striking it with his foot, so that down came the fruits and the fruitpluckers at the same time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बलमतिख्यातं धार्तराष्ट्रः प्रतापवान्।  
@@ -631,6 +661,11 @@ The other brothers have all come back from the gardens, only Bhima of mighty arm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In fact, those princes were no match for Bhima in pugilistic encounters, in speed, or in skill.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +718,11 @@ The other brothers have all come back from the gardens, only Bhima of mighty arm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima used to make a display of his strength by thus tormenting them in childishness but not from malice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणवान् विक्रमी चैव शौर्येण महतान्वितः।  
@@ -713,9 +753,9 @@ The other brothers have all come back from the gardens, only Bhima of mighty arm
 
 <details><summary>Ganguli</summary>
 
-Duryodhana likes him not. The Kaurava is crooked and malicious and low-minded and imprudent. He coveteth the throne openly. I am afraid he may have in a fit of anger slain my darling. This afflicts me sorely, indeed, it burns my heart.'
+"Seeing these wonderful exhibitions of the might of Bhima, the powerful Duryodhana, the eldest son of Dhritarashtra, began to conceive hostility towards him. And the wicked and unrighteous Duryodhana, through ignorance and ambition, prepared himself for an act of sin. He thought, 'There is no other individual who can compare with Bhima, the second son of Pandu, in point of prowess. I shall have to destroy him by artifice. Singly, Bhima dares a century of us to the combat. Therefore, when he shall sleep in the garden, I shall throw him into the current of the Ganga. Afterwards, confining his eldest brother Yudhishthira and his younger brother Arjuna, I shall reign sole king without molestation.' Determined thus, the wicked Duryodhana was ever on the watch to find out an opportunity for injuring Bhima. And, O Bharata, at length at a beautiful place called Pramanakoti on the banks of the Ganga, he built a palace decorated with hangings of broad-cloth and other rich stuffs. And he built this palace for sporting in the water there, and filled it with all kinds of entertaining things and choice viands. Gay flags waved on the top of this mansion. The name of the house was 'the water-sport house.' Skilful cooks prepared various kinds of viands. When all was ready, the officers gave intimation to Duryodhana. Then the evil-minded prince said unto the Pandavas, 'Let us all go to the banks of the Ganga graced with trees and crowned with flowers and sport there in the water.' And upon Yudhishthira agreeing to this, the sons of Dhritarashtra, taking the Pandavas with them, mounted country-born elephants of great size and cars resembling towns, and left the metropolis.
 
-"Vidura replied, 'Blessed dame, say not so! Protect thy other sons with care. If the wicked Duryodhana be accused, he may slay thy remaining sons. The great sage hath said that all thy sons will be long-lived.
+"On arriving at the place, the princes dismissed their attendants, and surveying the beauty of the gardens and the groves, entered the palace, like lions entering their mountain caves. On entering they saw that the architects had handsomely plastered the walls and the ceilings and that painters had painted them beautifully. The windows looked very graceful, and the artificial fountains were splendid. Here and there were tanks of pellucid water in which bloomed forests of lotuses. The banks were decked with various flowers whose fragrance filled the atmosphere. The Kauravas and the Pandavas sat down and began to enjoy the things provided for them. They became engaged in play and began to exchange morsels of food with one another.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -767,11 +807,6 @@ Duryodhana likes him not. The Kaurava is crooked and malicious and low-minded an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Therefore, Bhima will surely return and gladden thy heart.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामैः सुपूर्णानि पताकोच्छ्रायवन्ति च।  
@@ -791,11 +826,6 @@ Therefore, Bhima will surely return and gladden thy heart.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Vaisampayana continued, 'The wise Vidura, having said this unto Kunti, returned to his abode, while Kunti, in great anxiety, continued to stay at home with her children.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,7 +895,7 @@ Therefore, Bhima will surely return and gladden thy heart.'
 
 <details><summary>Ganguli</summary>
 
-"Meanwhile, Bhimasena awoke from that slumber on the eighth day, and felt strong beyond measure in consequence of the nectar he had taken having been all digested.
+Meanwhile the wicked Duryodhana had mixed a powerful poison with a quantity of food, with the object of making away with Bhima.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -887,6 +917,11 @@ Therefore, Bhima will surely return and gladden thy heart.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That wicked youth who had nectar in his tongue and a razor in his heart, rose at length, and in a friendly way fed Bhima largely with that poisoned food, and thinking himself lucky in having compassed his end, was exceedingly glad at heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,9 +949,7 @@ Therefore, Bhima will surely return and gladden thy heart.'
 
 <details><summary>Ganguli</summary>
 
-Seeing him awake, the Nagas began to console and cheer him, saying, 'O thou of mighty arms, the strength-giving liquor thou hast drunk will give thee the might of ten thousand elephants! No one now will be able to vanquish thee in fight. O bull of Kuru's race, do thou bath in this holy and auspicious water and return home. Thy brothers are disconsolate because of thee.'
-
-"Then Bhima purified himself with a bath in those waters, and decked in white robes and flowery garlands of the same hue, ate of the paramanna (rice and sugar pudding) offered to him by the Nagas. Then that oppressor of all foes, decked in celestial ornaments, received the adorations and blessings of the snakes, and saluting them in return, rose from the nether region. Bearing up the lotus-eyed Pandava from under the waters, the Nagas placed him in the selfsame gardens wherein he had been sporting, and vanished in his very sight.
+Then the sons of Dhritarashtra and Pandu together became cheerfully engaged in sporting in the water. Their sport having been finished, they dressed themselves in white habiliments, and decked themselves with various ornaments. Fatigued with play, they felt inclined in the evening to rest in the pleasurehouse belonging to the garden. Having made the other youths take exercise in the waters, the powerful second Pandava was excessively fatigued. So that on rising from the water, he lay down on the ground.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1033,11 +1066,6 @@ Seeing him awake, the Nagas began to console and cheer him, saying, 'O thou of m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"The mighty Bhimasena, arrived on the surface of the earth, ran with speed to his mother. And bowing down unto her and his eldest brother, and smelling the heads of his younger brothers, that oppressor of all foes was himself embraced by his mother and every one of those bulls among men. Affectionate unto one another, they all repeatedly exclaimed, 'What is our joy today, O what joy!'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोद्यानवरे तस्मिंस्तथा क्रीडागताश्च ते।  
@@ -1076,13 +1104,6 @@ Seeing him awake, the Nagas began to console and cheer him, saying, 'O thou of m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-'Then Bhima, endued with great strength and prowess, related to his brothers everything about the villainy of Duryodhana, and the lucky and unlucky incidents that had befallen him in the world of the Serpents. Thereupon Yudhishthira said, 'Do thou observe silence on this. Do not speak of this to any one. From this day, protect ye all one another with care.' Thus cautioned by the righteous Yudhishthira, they all, with Yudhishthira himself, became very vigilant from that day. And lest negligence might occur on the part of the sons of Kunti, Vidura continually offered them sage advice.
-
-"Some time after, Duryodhana again mixed in the food of Bhima a poison that was fresh, virulent, and very deadly.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1123,11 +1144,6 @@ Seeing him awake, the Nagas began to console and cheer him, saying, 'O thou of m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-But Yuyutsu (Dhritarashtra's son by a Vaisya wife), moved by his friendship for the Pandavas, informed them of this.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सहिताः सर्वे जलक्रीडामकुर्वत।  
@@ -1149,11 +1165,6 @@ But Yuyutsu (Dhritarashtra's son by a Vaisya wife), moved by his friendship for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Vrikodara, however, swallowed it without any hesitation, and digested it completely.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1210,7 +1221,7 @@ Vrikodara, however, swallowed it without any hesitation, and digested it complet
 
 <details><summary>Ganguli</summary>
 
-And, though virulent the poison produced no effects on Bhima.
+He was weary and under the influence of the poison.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1241,7 +1252,7 @@ And, though virulent the poison produced no effects on Bhima.
 
 <details><summary>Ganguli</summary>
 
-"When that terrible poison intended for the destruction of Bhima failed of its effect, Duryodhana.
+And the cool air served to spread the poison over all his frame, so that he lost his senses at once. Seeing this Duryodhana bound him with chords of shrubs, and threw him into the water.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1265,6 +1276,11 @@ And, though virulent the poison produced no effects on Bhima.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The insensible son of Pandu sank down till he reached the Naga kingdom. Nagas, furnished with fangs containing virulent venom, bit him by thousands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1323,6 +1339,11 @@ And, though virulent the poison produced no effects on Bhima.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The vegetable poison, mingled in the blood of the son of the Wind god, was neutralised by the snake-poison. The serpents had bitten all over his frame, except his chest, the skin of which was so tough that their fangs could not penetrate it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दंष्ट्राश्च दंष्ट्रिणां तेषां मर्मस्वपि निपातिताः।  
@@ -1349,6 +1370,11 @@ And, though virulent the poison produced no effects on Bhima.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On regaining consciousness, the son of Kunti burst his bands and began to press the snakes down under the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रबुद्धः कौन्तेयः सर्वं संछिद्य बन्धनम्।  
@@ -1374,6 +1400,11 @@ And, though virulent the poison produced no effects on Bhima.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A remnant fled for life, and going to their king Vasuki, represented, 'O king of snakes, a man drowned under the water, bound in chords of shrubs; probably he had drunk poison. For when he fell amongst us, he was insensible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1429,7 +1460,7 @@ And, though virulent the poison produced no effects on Bhima.
 
 <details><summary>Ganguli</summary>
 
-Karna and Sakuni, without giving up their wicked design had recourse to numerous other contrivances for accomplishing the death of the Pandavas.
+But when we began to bite him, he regained his senses, and bursting his fetters, commenced laying at us. May it please Your Majesty to enquire who is.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1466,9 +1497,9 @@ Karna and Sakuni, without giving up their wicked design had recourse to numerous
 
 <details><summary>Ganguli</summary>
 
-And though every one of these contrivances was fully known to the Pandavas, yet in accordance with the advice of Vidura they suppressed their indignation.
+"Then Vasuki, in accordance with the prayer of the inferior Nagas, went to the place and saw Bhimasena. Of the serpents, there was one, named Aryaka. He was the grandfather of the father of Kunti. The lord of serpents saw his relative and embraced him. Then, Vasuki, learning all, was pleased with Bhima, and said to Aryaka with satisfaction, 'How are we to please him? Let him have money and gems in profusion."
 
-"Meanwhile, the king (Dhritarashtra), beholding the Kuru princes passing their time in idleness and growing naughty, appointed Gautama as their preceptor and sent them unto him for instruction.
+"On hearing the words of Vasuki, Aryaka said, 'O king of serpents, when Your Majesty is pleased with him, no need of wealth for him!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1537,7 +1568,9 @@ And though every one of these contrivances was fully known to the Pandavas, yet 
 
 <details><summary>Ganguli</summary>
 
-Born among a clump of heath, Gautama was well-skilled in the Vedas and it was under him (also called Kripa) that the Kuru princes began to learn the use of arms.'"
+Permit him to drink of rasakunda (nectar-vessels) and thus acquire immeasurable strength. There is the strength of a thousand elephants in each one of those vessels. Let this prince drink as much as he can.'
+
+"The king of serpents gave his consent. And the serpents thereupon began auspicious rites.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1631,6 +1664,11 @@ Born among a clump of heath, Gautama was well-skilled in the Vedas and it was un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then purifying himself carefully, Bhimasena facing the east began to drink nectar. At one breath, he quaffed off the contents of a whole vessel, and in this manner drained off eight successive jars, till he was full. At length, the serpents prepared an excellent bed for him, on which he lay down at ease.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

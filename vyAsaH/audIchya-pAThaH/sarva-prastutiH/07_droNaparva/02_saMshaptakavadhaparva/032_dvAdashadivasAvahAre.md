@@ -29,6 +29,11 @@ title_full = "032 कौरव-पाण्डव-सेनाओंका घ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Vrikodara, however, could not brook that slaughter of his army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिघातं तु सैन्यस्य नामृष्यत वृकोदरः।  
@@ -56,7 +61,7 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>Ganguli</summary>
 
-The wheels of cars were broken; banners were torn; umbrellas fell down on the earth.
+He struck Valhika with sixty and Karna with ten arrows. Drona then, desirous of slaying Bhima, quickly struck the latter, in his very vitals, many straight and whetted shafts of keen edge.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +84,11 @@ The wheels of cars were broken; banners were torn; umbrellas fell down on the ea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous again of allowing no time, he once more struck him with, six and twenty shafts whose touch resembled that of fire and which were all like snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनन्तर्यमभिप्रेप्सुः षड्विंशत्या समार्पयत् ।  
@@ -99,6 +109,11 @@ The wheels of cars were broken; banners were torn; umbrellas fell down on the ea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Karna pierced him with a dozen shafts, and Aswatthaman with seven, and king Duryodhana also with six. The mighty Bhimasena, in return, pierced them all. He struck Drona with fifty shafts, and Karna with ten.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्‌भिर्दुर्योधनो राजा तत एनमथाकिरत्।  
@@ -118,6 +133,11 @@ The wheels of cars were broken; banners were torn; umbrellas fell down on the ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And piercing Duryodhana with a dozen shafts, and Drona with eight, he engaged in that battle uttering a loud shout.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +160,11 @@ The wheels of cars were broken; banners were torn; umbrellas fell down on the ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that encounter in which the warriors fought reckless of their lives and in which death was easy of attainment, Ajatasattru despatched many warriors, urging them to rescue Bhima.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ The wheels of cars were broken; banners were torn; umbrellas fell down on the ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those heroes of immeasurable energy, viz., the two son of Madri and Pandu, and others headed by Yuyudhana, quickly proceeded to Bhimasena's side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,11 +236,6 @@ The wheels of cars were broken; banners were torn; umbrellas fell down on the ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Dragging broken yokes, steeds ran away.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,9 +311,11 @@ Dragging broken yokes, steeds ran away.
 
 <details><summary>Ganguli</summary>
 
-Arms with swords in grasp, and heads decked with ear-rings fell down. Cars, dragged by mighty elephants, thrown down on the ground, were reduced to fragments. Steeds with riders fell down, severely wounded by elephants. That fierce battle went on, without anybody showing any regard for any one. 'Oh father!--Oh son!--Where art thou, friend?--Wait!--Where dost thou go!--Strike!--Bring! Slay this one!'--these and diverse other cries, with loud laughs and shouts, and roars were uttered and heard there. The blood of human beings and steeds and elephants, mingled together. The earthy dust disappeared. The hearts of all timid persons became cheerless. Here a hero getting his car-wheel entangled with the car-wheel of another hero, and the distance being too near to admit of the use of other weapons, smashed that other's head by means of his mace. Brave combatants, desirous of safety where there was no safety, dragged one another by the hair, and fought fiercely with fists, and teeth and nails.
+And those bulls among men, filled with rage and uniting together, advanced to battle, desirous of breaking the army of Drona that was protected by many foremost of bowmen. Indeed, those great car-warriors of mighty energy, viz., Bhima and others, fell furiously upon Drona's host.
 
-Here was a hero whose upraised arm with sword in grasp was cut off, There another's arm was lopped off with bow, or arrow or hook in grasp.
+Drona, however, that foremost of car-warriors, received without any anxiety, all those mighty car-warriors, of great strength,--those heroes accomplished in battle. Disregarding their kingdoms and casting off all fear of death, the warriors of thy army proceeded against the Pandavas. Horsemen encountered horsemen, and car-warriors encountered car-warriors. The battle proceeded, darts against darts, swords against swords, axes against axes. A fierce encounter with swords took place, producing a terrible carnage. And in consequence of the collision of elephants against elephants the battle became furious. Some fell down from the backs of elephants, and some from the backs of steeds, with heads downwards. And others, O sire, fell down from cars, pierced with arrows. In that fierce press, as some one fell down deprived of armour, an elephant might be seen attacking him in the chest and crushing his head. Elsewhere might be seen elephants crushing numbers of men fallen down on the field. And many elephants, piercing the earth with their tusks (as they fell down), were seen to tear therewith large bodies of men. Many elephants, again, with arrows sticking to their trunks, wandered over the field, tearing and crushing men by hundreds. And some elephants were seen pressing down into the earth fallen warriors and steeds and elephants cased in armour of black iron, as if these were only thick reeds.
+
+Many kings, graced with modesty, their hour having come, laid themselves down (for the last sleep) on painful beds, overlaid with vultures' feathers. Advancing to battle on his car, sire slew son; and son also, through madness all losing regard, approached-sire in battle. The wheels of cars were broken; banners were torn; umbrellas fell down on the earth. Dragging broken yokes, steeds ran away.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +345,11 @@ Here was a hero whose upraised arm with sword in grasp was cut off, There anothe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arms with swords in grasp, and heads decked with ear-rings fell down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरांश्चापरेऽमृद्नन् वारणाः पतितान् नरान् ॥ १५ ॥  
@@ -343,11 +375,6 @@ Here was a hero whose upraised arm with sword in grasp was cut off, There anothe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Here one loudly called upon another.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +407,11 @@ Here one loudly called upon another.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cars, dragged by mighty elephants, thrown down on the ground, were reduced to fragments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्ष्णायसतनुत्राणान् नराश्वरथकुञ्जरान् ॥ १७ ॥  
@@ -405,11 +437,6 @@ Here one loudly called upon another.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-There another turned his back on the field.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +469,11 @@ There another turned his back on the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Steeds with riders fell down, severely wounded by elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्ति स्मात्र पिता पुत्रं रथेनाभ्येत्य संयुगे ॥ १९ ॥  
@@ -467,6 +499,11 @@ There another turned his back on the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That fierce battle went on, without anybody showing any regard for any one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +557,11 @@ There another turned his back on the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Oh father!--Oh son!--Where art thou, friend?--Wait!--Where dost thou go!--Strike!--Bring!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,7 +622,7 @@ There another turned his back on the field.
 
 <details><summary>Ganguli</summary>
 
-Here one severed another's head from his trunk, getting him within reach.
+Slay this one!'--these and diverse other cries, with loud laughs and shouts, and roars were uttered and heard there. The blood of human beings and steeds and elephants, mingled together.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -614,6 +656,11 @@ Here one severed another's head from his trunk, getting him within reach.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The earthy dust disappeared.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रेण चक्रमासाद्य वीरो वीरस्य संयुगे ॥ २६ ॥  
@@ -642,7 +689,7 @@ Here one severed another's head from his trunk, getting him within reach.
 
 <details><summary>Ganguli</summary>
 
-There another rushed with loud shouts Upon an enemy.
+The hearts of all timid persons became cheerless.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,11 +760,6 @@ There another rushed with loud shouts Upon an enemy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Here one was filled with fear at another's roar.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यः प्राप्तस्य चान्यस्य शिरः कायादपाहरत्।  
@@ -744,6 +786,13 @@ Here one was filled with fear at another's roar.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here a hero getting his car-wheel entangled with the car-wheel of another hero, and the distance being too near to admit of the use of other weapons, smashed that other's head by means of his mace. Brave combatants, desirous of safety where there was no safety, dragged one another by the hair, and fought fiercely with fists, and teeth and nails.
+
+Here was a hero whose upraised arm with sword in grasp was cut off, There another's arm was lopped off with bow, or arrow or hook in grasp. Here one loudly called upon another. There another turned his back on the field. Here one severed another's head from his trunk, getting him within reach. There another rushed with loud shouts Upon an enemy. Here one was filled with fear at another's roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,7 +1047,7 @@ Obeying his behest, the mighty-armed Pandavas, smiting (the Katirava army) proce
 
 <details><summary>Ganguli</summary>
 
-Then Drona, excited with great rage, shot hundreds of shafts, and caused a great carnage amongst the Chedis, the Panchalas, and the Pandavas. The twang of his bowstring and the slaps of his palms, were, O sire, heard on all sides.
+Then Drona, excited with great rage, shot hundreds of shafts, and caused a great carnage amongst the Chedis, the Panchalas, and the Pandavas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,7 +1109,7 @@ Then Drona, excited with great rage, shot hundreds of shafts, and caused a great
 
 <details><summary>Ganguli</summary>
 
-And they resembled the roar of thunder and struck fear into the hearts of all.
+The twang of his bowstring and the slaps of his palms, were, O sire, heard on all sides. And they resembled the roar of thunder and struck fear into the hearts of all.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1215,7 +1264,7 @@ Having dried up the Samsaptaka ocean by means of weapons that constituted his ra
 
 <details><summary>Ganguli</summary>
 
-Indeed, Arjuna scorched all the Kurus by the heat of his weapons, like the fire that appears at the end of the Yuga, burning down all creatures. Struck by him with thousands of shafts, elephant warriors and horsemen and car-warriors fell down on the earth, with dishevelled hair, and exceedingly afflicted with those arrowy showers, some uttered cries of distress.
+Indeed, Arjuna scorched all the Kurus by the heat of his weapons, like the fire that appears at the end of the Yuga, burning down all creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1246,7 +1295,7 @@ Indeed, Arjuna scorched all the Kurus by the heat of his weapons, like the fire 
 
 <details><summary>Ganguli</summary>
 
-Others set up loud shouts.
+Struck by him with thousands of shafts, elephant warriors and horsemen and car-warriors fell down on the earth, with dishevelled hair, and exceedingly afflicted with those arrowy showers, some uttered cries of distress. Others set up loud shouts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2047,7 +2096,7 @@ Even thus went on that fierce battle for the destruction of bowmen belonging to 
 
 <details><summary>Ganguli</summary>
 
-All the combatants fought, reckless of their very lives. Infantry and cars and steeds and elephants were engaged with cars and infantry. Car-warriors were engaged with elephants and foot-soldiers and steeds, and cars and foot-soldiers were engaged with cars and elephants. And steeds were seen engaged with steeds, and elephants with elephants, and foot-soldiers with foot-soldiers. Even thus did that battle, marked by great confusion, take place, enhancing the delight of cannibals and carnivorous creatures, between those high-souled men facing one another fearlessly. Indeed, it largely swelled the population of Yama's kingdom. Large numbers of elephants and cars and foot-soldiers and steeds were destroyed by men, cars, steeds and elephants. And elephants were slain by elephants, and car-warriors with weapons upraised by car-warriors, and steeds by steeds, and large bodies of foot-soldiers. And elephants were slain by cars, and large steeds by large elephants and men by steeds; and steeds by foremost of car-warriors.
+All the combatants fought, reckless of their very lives. Infantry and cars and steeds and elephants were engaged with cars and infantry. Car-warriors were engaged with elephants and foot-soldiers and steeds, and cars and foot-soldiers were engaged with cars and elephants. And steeds were seen engaged with steeds, and elephants with elephants, and foot-soldiers with foot-soldiers. Even thus did that battle, marked by great confusion, take place, enhancing the delight of cannibals and carnivorous creatures, between those high-souled men facing one another fearlessly. Indeed, it largely swelled the population of Yama's kingdom. Large numbers of elephants and cars and foot-soldiers and steeds were destroyed by men, cars, steeds and elephants.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2081,11 +2130,6 @@ All the combatants fought, reckless of their very lives. Infantry and cars and s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-With tongues lolling out, and teeth and eyes pressed out of their places, with coats of mail and ornaments crushed into dust, the slaughtered creatures fell down on the field.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वैरश्वा गजैर्नागा रथिनो रथिभिः सह ॥ ७४ ॥  
@@ -2111,6 +2155,11 @@ With tongues lolling out, and teeth and eyes pressed out of their places, with c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And elephants were slain by elephants, and car-warriors with weapons upraised by car-warriors, and steeds by steeds, and large bodies of foot-soldiers. And elephants were slain by cars, and large steeds by large elephants and men by steeds; and steeds by foremost of car-warriors. With tongues lolling out, and teeth and eyes pressed out of their places, with coats of mail and ornaments crushed into dust, the slaughtered creatures fell down on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2146,11 +2195,6 @@ With tongues lolling out, and teeth and eyes pressed out of their places, with c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Others, again, of terrible mien were struck and thrown down on the earth by others armed with diverse and excellent weapons and sunk into the earth by the tread of steeds and elephants, and tortured and mangled by heavy cars and car wheels.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हता नररथवाजिकुञ्जरै-  
@@ -2177,7 +2221,7 @@ Others, again, of terrible mien were struck and thrown down on the earth by othe
 
 <details><summary>Ganguli</summary>
 
-And during the progress of that fierce carnage so delightful to beasts of prey and carnivorous birds and cannibals, mighty combatants, filled with wrath, and slaughtering one another careered over the field putting forth all their energy.
+Others, again, of terrible mien were struck and thrown down on the earth by others armed with diverse and excellent weapons and sunk into the earth by the tread of steeds and elephants, and tortured and mangled by heavy cars and car wheels.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2209,6 +2253,11 @@ And during the progress of that fierce carnage so delightful to beasts of prey a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And during the progress of that fierce carnage so delightful to beasts of prey and carnivorous birds and cannibals, mighty combatants, filled with wrath, and slaughtering one another careered over the field putting forth all their energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

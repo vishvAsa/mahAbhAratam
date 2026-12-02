@@ -206,7 +206,7 @@ Of unfading glory, He created from his mouth Speech and the Vedas.
 
 <details><summary>Ganguli</summary>
 
-It was thus that he created first the Worlds and also the gods along with the diverse classes of Rishis.
+It was thus that he created first the Worlds and also the gods along with the diverse classes of Rishis. And he created decay and death also of all creatures, as well as birth and growth. He is Righteousness and of righteous soul. He is the giver of boons and the giver of all (our) wishes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,7 +251,7 @@ It was thus that he created first the Worlds and also the gods along with the di
 
 <details><summary>Ganguli</summary>
 
-And he created decay and death also of all creatures, as well as birth and growth.
+He is the Actor and Action, and He is himself the Divine Master. He first made the Past, the Present, and the Future; He is the Creator of the Universe. He is of illustrious soul; He is the Master possessed of unfading glory.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,7 +276,7 @@ And he created decay and death also of all creatures, as well as birth and growt
 
 <details><summary>Ganguli</summary>
 
-He is Righteousness and of righteous soul. He is the giver of boons and the giver of all (our) wishes. He is the Actor and Action, and He is himself the Divine Master. He first made the Past, the Present, and the Future; He is the Creator of the Universe. He is of illustrious soul; He is the Master possessed of unfading glory. He created Sankarshana, the First-born of all creatures.
+He created Sankarshana, the First-born of all creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,7 +390,7 @@ Sprung from the secretions of his ear, the great Asura known by the name of Madh
 
 <details><summary>Ganguli</summary>
 
-And O sire, in consequence of Madhu's slaughter, the gods, the Danavas, and human beings, and Rishis, call Janardana the slayer of Madhu.
+And O sire, in consequence of Madhu's slaughter, the gods, the Danavas, and human beings, and Rishis, call Janardana the slayer of Madhu. He is the great Boar. He is the great Lion, and He is the Three-stepped Lord. He is the Mother and the Father of all living creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,7 +415,7 @@ And O sire, in consequence of Madhu's slaughter, the gods, the Danavas, and huma
 
 <details><summary>Ganguli</summary>
 
-He is the great Boar. He is the great Lion, and He is the Three-stepped Lord. He is the Mother and the Father of all living creatures. There never was, nor will be, any superior to Him of eyes like lotus-petals.
+There never was, nor will be, any superior to Him of eyes like lotus-petals.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,7 +474,7 @@ From His mouth He created the Brahmanas: and from His two arms the Kshatriyas, a
 
 <details><summary>Ganguli</summary>
 
-One waiting dutifully on Him, observant of vows with ascetic austerities on days of the full-moon and the new-moon, is sure to obtain the Divine Kesava, that refuge of all embodied creatures that essence of Brahma and of Yoga. Kesava is the higher Energy, the Grandsire of all the worlds.
+One waiting dutifully on Him, observant of vows with ascetic austerities on days of the full-moon and the new-moon, is sure to obtain the Divine Kesava, that refuge of all embodied creatures that essence of Brahma and of Yoga.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,7 +510,7 @@ One waiting dutifully on Him, observant of vows with ascetic austerities on days
 
 <details><summary>Ganguli</summary>
 
-Him, O king, the sages call Hrishikesa (the lord of the senses).
+Kesava is the higher Energy, the Grandsire of all the worlds. Him, O king, the sages call Hrishikesa (the lord of the senses).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

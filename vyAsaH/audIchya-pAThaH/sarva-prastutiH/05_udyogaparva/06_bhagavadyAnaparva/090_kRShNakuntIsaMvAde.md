@@ -29,6 +29,11 @@ title_full = "090 श्रीकृष्णका कुन्तीके स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Janardana, the chastiser of foes, after his meeting with Vidura, went then in the afternoon to his paternal aunt, Pritha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपगम्य विदुरमपराह्णे जनार्दनः ।  
@@ -73,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Krishna whose countenance beamed with the effulgence of the radiant sun arrived at her abode, she encircled his neck with her arms and began to pour forth her lamentations remembering her sons. And at the sight, after a long time, of Govinda of Vrishni's race, the companion of those mighty children of hers, the tears of Pritha flowed fast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,11 +171,6 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-From their infancy, O Kesava, the Pandavas were aroused from their beds by the music of conchs and drums and flutes.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहार्षुश्च वनं यान्तः समूलं हृदयं मम।  
@@ -186,6 +191,11 @@ From their infancy, O Kesava, the Pandavas were aroused from their beds by the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Krishna, that foremost of warriors, had taken his seat having first received the rites of hospitality, Pritha, with a woe-begone face and voice choked with tears addressed him, saying.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +223,13 @@ From their infancy, O Kesava, the Pandavas were aroused from their beds by the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They, who, from their earliest years have always waited with reverence on their superiors; they, who, in friendship are attached to one another; they, who, deprived deceitfully of their kingdom had gone to seclusion, however worthy of living in the midst of friends and attendants,--they, who have subjugated both wrath and joy, are devoted to Brahman's, and truthful in speech,--those children of mine, who, abandoning kingdom and enjoyments and leaving my miserable self behind, had gone to the woods, plucking the very roots of my heart,--those illustrious sons of Pandu, O Kesava, who have suffered woe however undeserving of it,--how, alas, did they live in the deep forest abounding with lions and tigers and elephants?
+
+Deprived in their infancy of their father, they were all tenderly brought up by me. How, also, did they live in the mighty forest, without seeing both their parents? From their infancy, O Kesava, the Pandavas were aroused from their beds by the music of conchs and drums and flutes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,7 +640,7 @@ He that is delicate and youthful in years, he that is brave and handsome in pers
 
 <details><summary>Ganguli</summary>
 
-More than all my sons, O Janardana, is the daughter of Drupada dear to me. High-born and possessed of great beauty, she is endued with every accomplishment.
+More than all my sons, O Janardana, is the daughter of Drupada dear to me.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,7 +665,7 @@ More than all my sons, O Janardana, is the daughter of Drupada dear to me. High-
 
 <details><summary>Ganguli</summary>
 
-Truthful in speech, she chose the company of her lords, giving up that of her sons, Indeed, leaving her dear children behind, she followeth the sons of Pandu.
+High-born and possessed of great beauty, she is endued with every accomplishment. Truthful in speech, she chose the company of her lords, giving up that of her sons, Indeed, leaving her dear children behind, she followeth the sons of Pandu.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -852,7 +869,7 @@ Never before had a heavier grief been mine than what pierced my heart when that 
 
 <details><summary>Ganguli</summary>
 
-It is known that amongst those that were present, king Vahlika, Kripa, Somadatta, were pierced with grief at this sight, but of all present in that assembly, it was Vidura whom I worship. Neither by learning, nor by wealth doth one become worthy of homage.
+It is known that amongst those that were present, king Vahlika, Kripa, Somadatta, were pierced with grief at this sight, but of all present in that assembly, it was Vidura whom I worship.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -897,7 +914,7 @@ It is known that amongst those that were present, king Vahlika, Kripa, Somadatta
 
 <details><summary>Ganguli</summary>
 
-It is by disposition alone that one becomes respectable, O Krishna, endued with great intelligence and profound wisdom, the character of the illustrious Vidura, like unto an ornament (that he wears) adorns the whole world.'
+Neither by learning, nor by wealth doth one become worthy of homage. It is by disposition alone that one becomes respectable, O Krishna, endued with great intelligence and profound wisdom, the character of the illustrious Vidura, like unto an ornament (that he wears) adorns the whole world.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -950,11 +967,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And she said, 'Can gambling and the slaughter of deer, which, O chastiser of foes, occupied all wicked kings of old, be a pleasant occupation for the Pandavas?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वैराचरितं यत् तत् कुराजभिररिंदम।  
@@ -979,6 +991,11 @@ And she said, 'Can gambling and the slaughter of deer, which, O chastiser of foe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she said, 'Can gambling and the slaughter of deer, which, O chastiser of foes, occupied all wicked kings of old, be a pleasant occupation for the Pandavas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1133,7 +1150,7 @@ I never made any distinction between Dhritarashtra's sons and mine (so far as ma
 
 <details><summary>Ganguli</summary>
 
-In the matter of my present sorrows, however, I blame neither myself nor Suyodhana, but my father alone. Like a wealthy man giving away a sum of money in gift, my father gave me away to Kuntibhoja. While a child playing with a ball in my hands, thy grandfather, O Kesava, gave me away to his friend, the illustrious Kuntibhoja.
+In the matter of my present sorrows, however, I blame neither myself nor Suyodhana, but my father alone.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1169,7 +1186,7 @@ In the matter of my present sorrows, however, I blame neither myself nor Suyodha
 
 <details><summary>Ganguli</summary>
 
-Abandoned, O chastiser of foes, by my own father, and my father-in law, and afflicted with insufferable woes, what use, O Madhava, is there in my being alive?
+Like a wealthy man giving away a sum of money in gift, my father gave me away to Kuntibhoja.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1239,7 +1256,7 @@ Abandoned, O chastiser of foes, by my own father, and my father-in law, and affl
 
 <details><summary>Ganguli</summary>
 
-On the night of Savyasachin's birth, in the lying-in-room, an invisible voice told me, 'This son of thine will conquer the whole world, and his fame will reach the very heavens. Slaying the Kurus in a great battle and recovering the kingdom, thy son Dhanajaya will, with his brothers, perform three grand sacrifices.' I do not doubt the truth of that announcement. I bow unto Dharma that upholds the creation.
+While a child playing with a ball in my hands, thy grandfather, O Kesava, gave me away to his friend, the illustrious Kuntibhoja. Abandoned, O chastiser of foes, by my own father, and my father-in law, and afflicted with insufferable woes, what use, O Madhava, is there in my being alive? On the night of Savyasachin's birth, in the lying-in-room, an invisible voice told me, 'This son of thine will conquer the whole world, and his fame will reach the very heavens. Slaying the Kurus in a great battle and recovering the kingdom, thy son Dhanajaya will, with his brothers, perform three grand sacrifices.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1296,7 +1313,7 @@ On the night of Savyasachin's birth, in the lying-in-room, an invisible voice to
 
 <details><summary>Ganguli</summary>
 
-If Dharma be not a myth, then, O Krishna, thou wilt surely achieve all that the invisible voice said.
+I do not doubt the truth of that announcement. I bow unto Dharma that upholds the creation. If Dharma be not a myth, then, O Krishna, thou wilt surely achieve all that the invisible voice said.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1724,7 +1741,7 @@ That was a great insult offered unto them, viz., that their wife Krishna, having
 
 <details><summary>Ganguli</summary>
 
-I am sure he will reap the fruit of that behaviour, for Vrikodara, provoked by a foe, knoweth no peace. Indeed, once provoked, Bhima forgets it not for a long while, even until that grinder of foes exterminates the enemy and his allies.
+I am sure he will reap the fruit of that behaviour, for Vrikodara, provoked by a foe, knoweth no peace.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1758,7 +1775,7 @@ I am sure he will reap the fruit of that behaviour, for Vrikodara, provoked by a
 
 <details><summary>Ganguli</summary>
 
-The loss of kingdom did not grieve me; the defeat at dice did not grieve me.
+Indeed, once provoked, Bhima forgets it not for a long while, even until that grinder of foes exterminates the enemy and his allies. The loss of kingdom did not grieve me; the defeat at dice did not grieve me.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

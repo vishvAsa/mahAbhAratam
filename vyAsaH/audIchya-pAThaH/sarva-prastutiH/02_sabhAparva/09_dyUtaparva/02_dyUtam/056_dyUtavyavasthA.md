@@ -696,11 +696,7 @@ And soon after they cheerfully represented unto the king that the palace had bee
 
 <details><summary>Ganguli</summary>
 
-Then king Dhritarashtra, possessed of learning, summoning Vidura the chief of his ministers, said:--'Repairing, (to Khandavaprastha), bring prince Yudhishthira here without loss of time. Let him come hither with his brothers, and behold his handsome assembly house of mine, furnished with countless jewels and gems, and costly beds and carpets, and let a friendly match at dice commence here.'"
-
-Vaisampayana said,--"King Dhritarashtra, ascertaining the inclinations of his son and knowing that Fate is inevitable, did what I have said. Vidura, however, that foremost of intelligent men, approved not his brother's words and spoke thus, 'I approve not, O king, of this command of thine. Do not act so. I fear, this will bring about the destruction of our race. When thy sons lose their unity, dissension will certainly ensue amongst them. This I apprehend, O king, from this match at dice.'
-
-"Dhritarashtra said,--'If Fate be not hostile, this quarrel will not certainly grieve me. The whole universe moveth at the will of its Creator, under the controlling influence of Fate. It is not free. Therefore, O Vidura, going unto king Yudhishthira at my command, bring thou soon that invincible son of Kunti.'"
+Then king Dhritarashtra, possessed of learning, summoning Vidura the chief of his ministers, said:--'Repairing, (to Khandavaprastha), bring prince Yudhishthira here without loss of time.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -726,6 +722,11 @@ Vaisampayana said,--"King Dhritarashtra, ascertaining the inclinations of his so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him come hither with his brothers, and behold his handsome assembly house of mine, furnished with countless jewels and gems, and costly beds and carpets, and let a friendly match at dice commence here.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

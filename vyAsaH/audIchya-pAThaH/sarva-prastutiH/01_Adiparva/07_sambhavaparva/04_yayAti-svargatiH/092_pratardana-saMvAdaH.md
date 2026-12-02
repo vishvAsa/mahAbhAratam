@@ -33,6 +33,11 @@ title_full = "092 अष्टक-ययाति-संवाद और यय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कतरस्त्वनयोः पूर्वं देवानामेति सात्मताम्।  
@@ -63,11 +68,6 @@ _अष्टकने पूछा—_ राजन्! सूर्य और 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 2–3)</summary>
-
-And though he might never seek to surround himself with those objects that are procurable in an inhabited place, he might yet obtain them all by virtue of his ascetic power.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिकेतो गृहस्थेषु कामवृत्तेषु संयतः।  
@@ -97,6 +97,13 @@ _ययाति बोले—_ कामवृत्तिवाले गृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ashtaka asked, 'Who amongst these, O king, both exerting constantly like the Sun and the Moon, first attaineth to communion with Brahma, the ascetic or the man of knowledge?'
+
+"Yayati answered, 'The wise, with the help of the Vedas and of Knowledge, having ascertained the visible universe to be illusory, instantly realises the Supreme Spirit as the sole existent independent essence. While they that devote themselves to Yoga meditation take time to acquire the same knowledge, for it is by practice alone that these latter divest themselves of the consciousness of quality. Hence the wise attain to salvation first. Then again if the person devoted to Yoga find not sufficient time in one life to attain success, being led astray by the attractions of the world, in his next life he is benefited by the progress already achieved, for he devoteth himself regretfully to the pursuit of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,9 +143,9 @@ _ययाति बोले—_ कामवृत्तिवाले गृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 4–5)</summary>
+<details><summary>Ganguli</summary>
 
-He may truly be said to dwell in the woods having an inhabited place near to himself.
+But the man of knowledge ever beholdeth the indestructible unity, and, is, therefore, though steeped in worldly enjoyments, never affected by them at heart.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +185,11 @@ He may truly be said to dwell in the woods having an inhabited place near to him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, there is nothing to impede his salvation. He, however, who faileth to attain to knowledge, should yet devote himself to piety as dependent on action (sacrifices &c.). But he that devoteth himself to such piety, moved thereto by desire of salvation, can never achieve success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,9 +231,13 @@ He may truly be said to dwell in the woods having an inhabited place near to him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 6–7)</summary>
+<details><summary>Ganguli</summary>
 
-Again a wise man withdrawn from all earthly objects, might live in a hamlet leading the life of a hermit.
+His sacrifices bear no fruit and partake of the nature of cruelty. Piety which is dependent on action that proceedeth not from the desire of fruit, is, in case of such men Yoga itself.'
+
+"Ashtaka said, 'O king, thou lookest like a young man; thou art handsome and decked with a celestial garland. Thy splendour is great! Whence dost thou come and where dost thou go? Whose messenger art thou? Art thou going down into the Earth?'
+
+"Yayati said, 'Fallen from heaven upon the loss of all my religious merits, I am doomed to enter the Earth-hell.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,7 +324,7 @@ _ययातिने कहा—_ मैं अपने पुण्यक�
 
 <details><summary>Ganguli</summary>
 
-He may never exhibit the pride of family, birth or learning.
+Indeed, I shall go there after I have finished my discourse with you. Even now the regents of the points of the universe command me to hasten thither.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,11 +367,6 @@ He may never exhibit the pride of family, birth or learning.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Clad in the scantiest robes, he may yet regard himself as attired in the richest vestments.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छामि त्वां मा प्रपत प्रपातं  
@@ -392,9 +403,7 @@ _अष्टक बोले—_ महाराज! मेरा विश्�
 
 <details><summary>Ganguli</summary>
 
-He may rest content with food just enough for the support of life. Such a person, though dwelling in an inhabited place, liveth yet in the woods.
-
-"The person again, who, with passions under complete control, adopteth the vow of silence, refraining from action and entertaining no desire, achieveth success.
+And, O king, I have obtained it as a boon from Indra that though fall I must upon the earth, yet I should fall amidst the wise and the virtuous. Ye are all wise and virtuous that are assembled here.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,7 +437,7 @@ _ययातिने कहा—_ नरेन्द्रसिंह! इ�
 
 <details><summary>Ganguli</summary>
 
-Why shouldst thou not, indeed, reverence the man who liveth on clean food, who refraineth from ever injuring others, whose heart is ever pure, who stands in the splendour of ascetic attributes, who is free from the leaden weight of desire, who abstaineth from injury even when sanctioned by religion?
+"Ashtaka said, 'Thou art acquainted with everything. I ask thee, O king, are there any regions for myself to enjoy in heaven or in the firmament? If there be, then, thou shalt not fall, though falling.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,9 +474,13 @@ _अष्टक बोले—_ राजेन्द्र! स्वर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–16)</summary>
+<details><summary>Ganguli</summary>
 
-Emaciated by austerities and reduced in flesh, marrow and blood, such a one conquereth not only this but the highest world.
+"Yayati answered, 'O king, there are as many regions for thee to enjoy in heaven even as the number of kine and horses on Earth with the animals in the wilderness and on the hills.'
+
+"Ashtaka said, 'If there are worlds for me to enjoy, as fruits of my religious merits, in heaven, O king, I give them all unto thee. Therefore, though falling, thou shalt not fall. O, take thou soon all those, wherever they be, in heaven or in the firmament. Let thy sorrow cease.'
+
+"Yayati answered, 'O best of kings, a Brahma-knowing Brahmana alone can take in gift, but not one like ourselves.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +511,11 @@ _ययातिने कहा—_ नृपश्रेष्ठ! ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, I myself have given away to Brahmanas as one should. Let no man who, is not a Brahmana and let not the wife of a learned Brahmana ever live in infamy by accepting gifts. While on earth, I ever desired to perform virtuous acts. Having never done so before, how shall I now accept a gift?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +561,15 @@ _ययातिने कहा—_ नृपश्रेष्ठ! ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Pratardana who was amongst them asked, 'O thou of the handsomest form, I am Pratardana by name. I ask thee if there are any worlds for me to enjoy as fruits of my religious merits, in heaven or the firmament? Answer me, thou art acquainted with everything.'
+
+"Yayati said, 'O king, numberless worlds, full of felicity, effulgent like the solar disc, and where woe can never dwell, await thee. If thou dwellest in each but for seven days, they would not yet be exhausted.'
+
+"Pratardana said, 'These then I give unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +640,11 @@ _ययातिने कहा—_ नरेन्द्र! आपके त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, though falling, thou must not fall. Let the worlds that are mine be thine, whether they be in the firmament or heaven. O, soon take them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्ते ददानि मा प्रपत प्रपातं  
@@ -647,11 +679,6 @@ _प्रतर्दन बोले—_ महाराज! वे सभी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–18)</summary>
-
-And when the Muni sits in yoga meditation, becoming indifferent to happiness and misery, honour and insult, he then leaveth the world and enjoyeth communion with Brahma.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तुल्यतेजाः सुकृतं कामयेत  
@@ -680,6 +707,11 @@ _ययातिने कहा—_ राजन्! कोई भी राज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let thy woes cease.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,7 +753,7 @@ _ययातिने कहा—_ राजन्! कोई भी राज
 
 <details><summary>Ganguli</summary>
 
-When the Muni taketh food like wine and other animals, i. e., without providing for it beforehand and without any relish (like a sleeping infant feeding on the mother's lap), then like the all-pervading spirit he becometh identified with the whole universe and attaineth to salvation.'"
+"Yayati answered, 'O monarch, no king of equal energy should ever desire to receive as gift the religious merits of another king acquired by Yoga austerities. And no king who is afflicted with calamity through the fates should, if wise, act in a censurable way. A king keeping his eye fixed for ever on virtue should walk along the path of virtue like myself and, knowing what his duties are, should not act so meanly as thou directest. When others desirous of acquiring religious merits do not accept gifts, how can I do what they themselves do not? On the conclusion of this speech, that best of kings, Yayati, was then addressed by Vasumat in the following words.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

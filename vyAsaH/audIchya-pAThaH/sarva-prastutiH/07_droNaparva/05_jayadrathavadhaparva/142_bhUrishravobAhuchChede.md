@@ -29,11 +29,9 @@ title_full = "142 भूरिश्रवा और सात्यकिका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–6)</summary>
+<details><summary>Ganguli</summary>
 
-"Sanjaya said, 'That arm (of Bhurisravas) decked with Angada and the sword in its grasp (thus cut off), fell down on the earth to the great grief of all living creatures. Indeed, that arm, which was to have cut off Satyaki's head itself, cut off by the unseen Arjuna, quickly dropped down on the earth, like a snake of five heads. The Kuru warrior, beholding himself incapacitated by Partha abandoned his hold on Satyaki and wrathfully reproved the son of Pandu.'
-
-"Bhurisravas said, 'Thou hast, O son of Kunti, done a cruel and heartless deed, since without being engaged with me, thou hast, unseen by me, cut off my arm. Shalt thou not have to say unto Yudhishthira, the royal son of Dharma, even this, viz., 'Bhurisravas, while otherwise engaged, was slain by me in battle?'
+"Sanjaya said, 'Beholding Satwata, invincible in battle coming (towards Arjuna), Bhurisravas, in rage, O king, suddenly advanced towards him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +61,11 @@ _संजय कहते हैं—_ राजन्! रणदुर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He of Kuru's race, then, O king, addressing that bull of Sini's race, said, 'By luck it, is thou that hast today come within the range of my vision. Today in this; battle, I obtain the wish I had always cherished. If thou dost not flee away from battle, thou wilt not escape me with life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीन्महाराज कौरव्यः शिनिपुङ्गवम् ।  
@@ -90,6 +93,11 @@ _संजय कहते हैं—_ राजन्! रणदुर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slaying thee today in fight, thou that art ever proud of thy heroism, I will, O thou of Dasarha's race, gladden the Kuru king Suyodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य त्वां समरे हत्वा नित्यं शूराभिमानिनम्।  
@@ -109,6 +117,11 @@ _संजय कहते हैं—_ राजन्! रणदुर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those heroes, viz., Kesava and Arjuna, will today together behold thee lying on the field of battle, scorched with my arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +143,11 @@ _संजय कहते हैं—_ राजन्! रणदुर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that thou hast been slain by me, the royal son of Dharma, who caused thee to penetrate into this host, will today be covered with shame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य धर्मसुतो राजा श्रुत्वा त्वां निहतं मया।  
@@ -150,9 +168,9 @@ _संजय कहते हैं—_ राजन्! रणदुर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–8)</summary>
+<details><summary>Ganguli</summary>
 
-Wert thou taught this use of weapons by the high-souled Indra or by Rudra, O Partha, or by Drona, or by Kripa? Thou art, in this world, better acquainted with the rules about the use of weapons than all others. Why then hast thou cut off in battle the arm of a warrior who was not engaged with thee? The righteous never strike him that is heedless, or him that is terrified, or him that is made carless, or him that beggeth for life or protection, of him that hath fallen into distress. Why, then, O Partha, hast thou perpetrated such an extremely unworthy deed that is sinful, that is worthy only of a low wretch, and that is practised by only a wicked bloke! A respectable person, O Dhananjaya, can easily accomplish a deed that is respectable.
+Pritha's son, Dhananjaya, will today behold my prowess when he sees thee slain and lying on the earth, covered with gore.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +199,11 @@ Wert thou taught this use of weapons by the high-souled Indra or by Rudra, O Par
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This encounter with thee hath always been desired by me, like the encounter of Sakra with Vali in the battle between the gods and the Asuras in days of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिराभिलषितो ह्येष त्वया सह समागमः।  
@@ -203,7 +226,7 @@ Wert thou taught this use of weapons by the high-souled Indra or by Rudra, O Par
 
 <details><summary>Ganguli</summary>
 
-A deed, however, that is disrespectable becomes difficult of accomplishment by a person that is respectable.
+Today I will give thee dreadful battle, O Satwata! Thou shalt thence truly understand (the measure of) my energy, might, and manliness.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,7 +251,7 @@ A deed, however, that is disrespectable becomes difficult of accomplishment by a
 
 <details><summary>Ganguli</summary>
 
-A man quickly catches the behaviour of those with whom and amongst whom he moves.
+Slain by me in battle, thou shalt today proceed to the abode of Yama, like Ravana's son (Indrajit) slain by Lakshmana, the younger brother of Rama.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,9 +276,7 @@ A man quickly catches the behaviour of those with whom and amongst whom he moves
 
 <details><summary>Ganguli</summary>
 
-This is seen in thee, O Partha! Being of royal lineage and born, especially, in Kuru's race, how hast thou fallen off from the duties of a Kshatriya, although thou wert of good behaviour and observant of excellent vows.
-
-This mean act that thou hast perpetrated for the sake of the Vrishni warrior, is without doubt, conformable to Vâsudeva's counsels. Such an act does not suit one like thee. Who else, unless he were a friend of Krishna's, would inflict such a wrong upon lone that is heedlessly engaged with another in battle? The Vrishnis and the Andhakas are bad Kshatriyas, ever engaged in sinful deeds, and are, by nature, addicted to disreputable behaviour. Why, O Partha, hast thou taken them as model? Thus addressed in battle, Partha replied unto Bhurisravas, saying, 'It is evident that with the decrepitude of the body one's intellect also becomes decrepit, since, O lord, all those senseless words have been uttered by thee.
+Today, Krishna and Partha and king Yudhishthira the Just, O thou of Madhu's race, witnessing thy slaughter will, without doubt, be overcome with despondency and will give up battle. Causing thy death today, O Madhava, with keen shafts, I will gladden the wives of all those that have been slain by thee in battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,9 +299,9 @@ This mean act that thou hast perpetrated for the sake of the Vrishni warrior, is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–19)</summary>
+<details><summary>Ganguli</summary>
 
-Although thou knowest Hrishikesa and myself well, how is it that thou rebukest us thus? Knowing as I do the rules of battle and conversant as I am with the meaning of all the scriptures, I would never do an act that is sinful. Knowing this well, thou rebukest me yet. The Kshatriyas fight with their foes, surrounded by their own followers, their brothers, sires, sons, relatives, kinsmen, companions, and friends.
+Having come within the scope of my vision, thou shalt not escape, like a small deer from within the range of a lion's vision.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +344,11 @@ Although thou knowest Hrishikesa and myself well, how is it that thou rebukest u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, Yuyudhana, O king, answered him with a laugh, saying, 'O thou of Kuru's race, I am never inspired with fear in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुधानस्तु तं राजन् प्रत्युवाच हसन्निव।  
@@ -343,6 +369,11 @@ Although thou knowest Hrishikesa and myself well, how is it that thou rebukest u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt not succeed in terrifying me with thy words only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं भीषयितुं शक्यो वाङ्‌मात्रेण तु केवलम्।  
@@ -362,6 +393,11 @@ Although thou knowest Hrishikesa and myself well, how is it that thou rebukest u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He will slay me in battle who will succeed in disarming me. He that will slay me in battle will slay (foes) for all time to come. What is the use of such idle and long-winded boast in words? Accomplish in deed what thou sayest. Thy words seem to be as fruitless as the roar of autumnal clouds. Hearing, O hero, these roars of thine, I cannot restrain my laughter. Let that encounter, O thou of Kuru's race, which has been desired by thee so long, take place today. My heart, O sire, inspired as it is with the desire of an encounter with thee, cannot brook any delay. Before slaying thee, I shall not abstain from the fight, O wretch.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +444,11 @@ Although thou knowest Hrishikesa and myself well, how is it that thou rebukest u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rebuking each other in such words, those two bulls among men, both excited with great wrath, struck each other in battle, each being desirous of taking the other's life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,7 +505,7 @@ Although thou knowest Hrishikesa and myself well, how is it that thou rebukest u
 
 <details><summary>Ganguli</summary>
 
-These also fight, relying on the (strength of) arms of those they follow.
+Those great bowmen both endued with great might, encountered each other in battle, each challenging the other, like two wrathful elephants in rut for the sake of a she-elephant in her season.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -493,9 +534,9 @@ These also fight, relying on the (strength of) arms of those they follow.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–22)</summary>
+<details><summary>Ganguli</summary>
 
-Why, then, should I not protect Satyaki, my disciple and dear kinsman, who is fighting for our sake in this battle, regardless of life itself, that is so difficult of being laid down.
+And those two chastisers of foes, viz., Bhurisravas and Satyaki, poured upon each other dense showers of arrows like two masses of clouds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +565,11 @@ Why, then, should I not protect Satyaki, my disciple and dear kinsman, who is fi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Somadatta's son, having shrouded the grandson of Sini with swift coursing shafts, once more pierced the latter, O chief of the Bharatas, with many keen shafts, from desire of slaying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तिस्तु शैनेयं प्रच्छाद्येषुभिराशुगैः ॥ २२ ॥  
@@ -550,11 +596,9 @@ Why, then, should I not protect Satyaki, my disciple and dear kinsman, who is fi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 23–28)</summary>
+<details><summary>Ganguli</summary>
 
-Invincible in fight, Satyaki, O king, is my right arm in battle.
-
-One should not protect one's own self only, when one goes to battle, he, O king, who is engaged in the business of another should be protected (by that other).
+Having pierced Satyaki with ten shafts, Somadatta's son sped many other keen shafts at that bull amongst the Sinis, from a desire of compassing his destruction.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -583,6 +627,11 @@ One should not protect one's own self only, when one goes to battle, he, O king,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Satyaki, however, O lord, cut off, with the power of his weapons, all those keen shafts of Bhurisravas, O king, in the welkin, before, in fact, any of them could reach him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानस्य विशिखांस्तीक्ष्णानन्तरिक्षे विशाम्पते ॥ २४ ॥  
@@ -608,6 +657,11 @@ One should not protect one's own self only, when one goes to battle, he, O king,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those two heroes, those two warriors that enhanced the fame of the Kurus and the Vrishnis respectively, both of noble lineage, thus poured upon each other their arrowy showers. Like two tigers fighting with their claws or two huge elephants with their tusks they mangled each other with shafts and darts, such as car-warriors may use.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +715,11 @@ One should not protect one's own self only, when one goes to battle, he, O king,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mangling each other's limbs, and with blood issuing out of their wounds, those two warriors engaged in a gambling match in which their lives were at the stake, checked and confounded each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्भिन्दन्तौ हि गात्राणि विक्षरन्तौ च शोणितम् ॥ २७ ॥  
@@ -686,6 +745,11 @@ One should not protect one's own self only, when one goes to battle, he, O king,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those heroes of excellent feats, those enhancers of the fame of the Kurus and the Vrishnis, thus fought with each other, like two leaders of elephantine herds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,7 +779,7 @@ One should not protect one's own self only, when one goes to battle, he, O king,
 
 <details><summary>Ganguli</summary>
 
-Such men being protected, the king is protected in press of battle.
+Indeed, those warriors, both coveting the highest region, both cherishing the desire of very soon attaining the region of Brahman, thus roared at each other.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -744,9 +808,9 @@ Such men being protected, the king is protected in press of battle.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 30–43)</summary>
+<details><summary>Ganguli</summary>
 
-If I had calmly beheld Satyaki on the point of being slain in great battle (and had not interfered for saying him), sin would, then, owing to Satyaki's death, have been mine, for such negligence! Why then dost thou become angry with me for my having protected Satyaki?
+Indeed, Satyaki and Somadatta's son continued to cover each other with their arrowy showers in the sight of the Dhartarashtras filled with joy.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -775,6 +839,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the people there witnessed that encounter between those two foremost of warriors who were fighting like two leaders of elephantine herds for the sake of a she-elephant in her season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रैक्षन्त जनास्तौ तु युध्यमानौ युधाम्पती ॥ ३१ ॥  
@@ -800,6 +869,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then each slaying the other's steeds and cutting off the other's bow, those car-less combatants encountered each other with swords in a dreadful fight. Taking up two beautiful and large and bright shields made of bull's hide, and two naked swords, they careered on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +901,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stalking in circles and in diverse other kinds of courses duly, those grinders of foes excited with rage, frequently struck each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्षभे चर्मणी चित्रे प्रगृह्य विपुले शुभे ॥ ३३ ॥  
@@ -853,6 +932,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Armed with swords, clad in bright armour, decked with cuirass and Angadas, those two famous warriors showed diverse kinds of motion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +996,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They wheeled about on high and made side-thrusts, and ran about, and rushed forward and rushed upwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ छिद्रैषिणौ वीरावुभौ चित्रं ववल्गतुः ॥ ३७ ॥  
@@ -965,6 +1054,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those chastisers of foes began to strike each other with their swords.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढोरस्कौ दीर्घभुजौ नियुद्धकुशलावुभौ ।  
@@ -1010,6 +1104,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And each of them looked eagerly for the dereliction of the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्नृवरयो राजन् समरे युध्यमानयोः।  
@@ -1034,9 +1133,11 @@ If I had calmly beheld Satyaki on the point of being slain in great battle (and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 44–48)</summary>
+<details><summary>Ganguli</summary>
 
-Thou rebukest me, O king, saying, 'Though engaged with another, I have yet been maimed by thee.' In that matter, I answer, I judged wrongly. Sometimes shaking my armour; sometimes riding on my car, sometimes drawing the bow-string, I was fighting with my enemies in the midst of a host resembling the vast deep, teeming with cars and elephants and abounding with steeds and foot-soldiers and echoing with fierce leonine shouts. Amongst friends and foes engaged with one another, how could it be possible that the Satwata warrior was engaged with only one person in battle?
+And both of those heroes leapt beautifully and both showed their skill in that battle, began also to make skilful passes at each other, and having struck each other, O king, those heroes took rest for a moment in the sight of all the troops. Having with their swords cut in pieces each other's beautiful shield, O king, decked with a hundred moons, those tigers among men, engaged themselves in a wrestling encounter. Both having broad chests, both having long arms, both well-skilled in wrestling, they encountered each other with their arms of iron that resembled spiked maces. And they struck each other with their arms, and seized each other's arms, and each seized with his arms the other's neck. And the skill they had acquired by exercise, contributed to the joy of all the warriors that stood as spectators of the encounter. And as those heroes fought with each other, O king, in that battle, loud and terrible were the sounds produced by them, resembling the fall of the thunder upon the mountain breast.
+
+Like two elephants encountering each other with the end of their tusks, or like two bulls with their horns, those two illustrious and foremost warriors of the Kuru and the Satwata races, fought with each other, sometimes binding each other with their arms, sometimes striking each other with their heads, sometimes intertwining each other's legs, sometimes slapping their armpits, sometimes pinching each other with their nails, sometimes clasping each other tightly, sometimes twining their legs round each other's loins, sometimes rolling on the ground, sometimes advancing, sometimes receding, sometimes rising up, and sometimes leaping up.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1086,6 +1187,11 @@ Thou rebukest me, O king, saying, 'Though engaged with another, I have yet been 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, those two and thirty kinds of separate manoeuvres that characterise encounters of that kind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वात्रिंशत्करणानि स्युर्यानि युद्धानि भारत।  
@@ -1107,6 +1213,11 @@ Thou rebukest me, O king, saying, 'Though engaged with another, I have yet been 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When Satwata's weapons were exhausted during his engagement with Bhurisravas, Vâsudeva said unto Arjuna, 'Behold that foremost of all bowmen, viz., Satyaki, engaged in battle, deprived of car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1133,9 +1244,7 @@ Thou rebukest me, O king, saying, 'Though engaged with another, I have yet been 
 
 <details><summary>Ganguli</summary>
 
-Having fought with many and vanquished many mighty car-warriors, Satyaki had been tired. He himself, afflicted with weapons, had become cheerless. Having, under such circumstances, vanquished the mighty car-warrior, Satyaki, and brought him under thy control, thou soughtest to display thy superiority. Thou. hadst desired to cut off, with thy sword, the head of Satyaki in battle.
-
-I could not possibly behold with indifference Satyaki reduced to that strait. Thou shouldst rather rebuke thy own self, since thou didst not take care of thyself (when seeking to injure another). Indeed, O hero, how wouldst thou have behaved towards one who is thy dependant?'
+He hath entered the Bharata host, having pierced through it, following in thy wake, O son of Pandu!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1165,6 +1274,11 @@ I could not possibly behold with indifference Satyaki reduced to that strait. Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He hath fought with all the Bharata warriors of great energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (धार्तराष्ट्राश्च ये मुख्या ये च मुख्या महारथाः।  
@@ -1184,11 +1298,6 @@ I could not possibly behold with indifference Satyaki reduced to that strait. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Sanjaya continued, 'Thus addressed (by Arjuna), the mighty-armed and illustrious Bhurisravas, bearing the device of the sacrificial stake on his banner, abandoning Yuyudhana, desired to die according to the vow of Praya. Distinguished by many righteous deeds, he spread with his left hand a bed of arrows, and desirous of proceeding to the region of Brahman, committed his senses to the care of the deities presiding over them.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1215,9 +1324,9 @@ I could not possibly behold with indifference Satyaki reduced to that strait. Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 51–55)</summary>
+<details><summary>Ganguli</summary>
 
-Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thinking of (the mantras in) the great Upanishad, Bhurisravas, betaking himself to Yoga, ceased to speak.
+The giver of large sacrificial presents, viz., Bhurisravas, hath encountered that foremost of warriors while tired with fatigue. Desirous of battle, Bhurisravas is about to encounter. Then that warrior invincible in battle, viz., Bhurisravas, excited with wrath, vigorously struck Satyaki, O king, like an infuriated elephant striking an infuriated compeer.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1251,6 +1360,11 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two foremost of warriors, both upon their cars, and both excited with wrath, fought on, king, Kesava, and Arjuna witnessing their encounter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्थयोर्द्वयोर्युद्धे क्रुद्धयोर्योधमुख्ययोः ।  
@@ -1271,6 +1385,11 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed Krishna, addressing Arjuna, said, 'Behold, that tiger among the Vrishnis and the Andhakas has succumbed to Somadatta's son. Having achieved the most difficult feats, exhausted with exertion, he hath been deprived of his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कृष्णो महाबाहुरर्जुनं प्रत्यभाषत।  
@@ -1290,6 +1409,11 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Arjuna, protect Satyaki, thy heroic disciple. See that foremost of men may not, for thy sake, O tiger among men, succumb to Bhurisravas, devoted to sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1317,6 +1441,11 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O puissant one, speedily do what is needed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वशं यज्ञशीलस्य गच्छेदेष वरोऽर्जुन।  
@@ -1340,7 +1469,7 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 
 <details><summary>Ganguli</summary>
 
-Then all the persons in the entire army began to speak ill of Krishna and Dhananjaya and applauded Bhurisravas, that bull among men.
+Dhananjaya, with a cheerful heart addressing Vâsudeva, said, 'Behold, that bull amongst the Rurus and that foremost one among the Vrishnis are sporting with each other, like a huge elephant mad with rage sporting with a mighty lion in the forest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1376,9 +1505,9 @@ Then all the persons in the entire army began to speak ill of Krishna and Dhanan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 57–59)</summary>
+<details><summary>Ganguli</summary>
 
-Though censured, the two Krishnas, however, spoke not a word disagreeable (to the dying hero).
+While Dhananjaya the son of Pandu was thus speaking, loud cries of oh and alas arose among the troops, O bull of Bharata's race, since the mighty-armed Bhurisravas, exerting vigorously struck Satyaki and brought him down upon the ground.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1411,6 +1540,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And like a lion dragging an elephant, that foremost one of Kuru's race, viz., Bhurisravas, that giver of profuse presents at sacrifices, dragging that foremost one amongst the Satwatas, looked resplendent in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सिंह इव मातङ्गं विकर्षन् भूरिदक्षिणः।  
@@ -1430,11 +1564,6 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 60–61)</summary>
-
-The stake-bannered Bhurisravas also, though thus applauded, felt no joy.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1482,11 +1611,6 @@ The stake-bannered Bhurisravas also, though thus applauded, felt no joy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 62–63)</summary>
-
-Then Pandu's son Dhanajaya, called also Phalguna, incapable of bearing thy sons speaking in that strain, as also of putting up with their words and the words of Bhurisravas, O Bharata, in grief and without an angry heart, and as if for reminding them all, said these words, 'All the kings are acquainted with my great vow, viz., that no one shall succeed in slaying anybody that belongs to our side, as long as the latter is within the range of my shafts.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चक्रं तु कौलालो दण्डविद्धं तु भारत।  
@@ -1532,11 +1656,6 @@ Then Pandu's son Dhanajaya, called also Phalguna, incapable of bearing thy sons 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Remembering this, O stake-bannered one, it behoveth thee not to censure me. Without knowing rules of morality, it is not proper for one to censure others.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य वृष्ण्यन्धकव्याघ्रं सौमदत्तिवशं गतम्।  
@@ -1557,9 +1676,9 @@ Remembering this, O stake-bannered one, it behoveth thee not to censure me. With
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 65–68)</summary>
+<details><summary>Ganguli</summary>
 
-That I have cut off thy arm while thou, well-armed in battle, wert on the point of slaying (the unarmed) Satyaki, is not all contrary to morality. But what righteous man is there, O sire, that would applaud the slaughter of Abhimanyu, a mere child, without arms, deprived of car, and his armour fallen off?' Thus addressed by Partha, Bhurisravas touched the ground with his left arm the right one (that had been lopped off). The stake-bannered Bhurisravas, O king of dazzling effulgence, having heard those words of Partha, remained silent, with his head hanging down.
+Then Bhurisravas in that encounter, drawing his sword from the scabbard, seized Satyaki by the hair of his head and struck him at the chest with his feet. Bhurisravas then was about to cut off from Satyaki's trunk his head decked with ear-rings. For sometime, the Satwata hero rapidly whirled his head with the arm of Bhurisravas that held it by the hair, like a potter's wheel whirled round with the staff. Beholding Satwata thus dragged in battle by Bhurisravas. Vâsudeva once more, O king, addressed Arjuna and said, 'Behold, that tiger among the Vrishnis and the Andhakas, that disciple of thine, O mighty-armed one, not inferior to thee in bowmanship, hath succumbed to Somadatta's son. O Partha, since Bhurisravas is thus prevailing over the Vrishni hero, Satyaki, of prowess incapable of being baffled, the very name of the latter is about to be falsified.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1581,6 +1700,11 @@ That I have cut off thy arm while thou, well-armed in battle, wert on the point 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Vâsudeva the mighty-armed son of Pandu, mentally worshipped Bhurisravas in that battle, saying, 'I am glad that, Bhurisravas, that enhancer of the fame of the Kurus, is dragging Satyaki in battle, as if in sport.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1622,6 +1746,11 @@ That I have cut off thy arm while thou, well-armed in battle, wert on the point 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without slaying Satyaki that foremost one among the heroes of the Vrishni race, the Kuru warrior is only dragging him like a mighty lion in the forest dragging a huge elephant.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवरं वृष्णिवीराणां यन्न हन्याद्धि सात्यकिम्।  
@@ -1649,7 +1778,7 @@ That I have cut off thy arm while thou, well-armed in battle, wert on the point 
 
 <details><summary>Ganguli</summary>
 
-Then Arjuna said, 'O eldest brother of Sala, equal to what I bear to king Yudhishthira the Just, or Bhima, that foremost of all mighty persons, or Nakula, or Sahadeva, is the love I bear to thee.
+Mentally applauding the Kuru warrior thus, O king, the mighty-armed Arjuna, the son of Pritha, replied unto Vasudeva, saying, 'My eyes having rested upon of the Sindhus, I could not, O Madhava, see Satyaki.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1674,9 +1803,7 @@ Then Arjuna said, 'O eldest brother of Sala, equal to what I bear to king Yudhis
 
 <details><summary>Ganguli</summary>
 
-Commanded by me as also by the illustrious Krishna, repair thou to the region of the righteous, even where Sivi, the son of Usinara, is.' [^g7_7_142_3_n1]
-
-[^g7_7_142_3_n1]: Generally, to die, abstaining from all food. It is a method of freeing the soul from the body by Yoga.
+I shall, however, for the sake of that Yadava warrior, achieve a most difficult feat.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1701,7 +1828,7 @@ Commanded by me as also by the illustrious Krishna, repair thou to the region of
 
 <details><summary>Ganguli</summary>
 
-"Vâsudeva also said, 'Thou hast constantly performed sacrifices and Agnihotras. Go thou then, without delay, into those pure, regions of mine that incessantly blaze forth with splendour and that are desired by the foremost of deities with Brahma as their head, and becoming equal to myself, be thou borne on the back to Garuda.'
+Having said these words, in obedience to Vâsudeva, the son of Pandu, fixed on Gandiva a sharp razor-headed arrow.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1723,6 +1850,13 @@ Commanded by me as also by the illustrious Krishna, repair thou to the region of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That arrow, shot by Partha's hand and resembling a meteor flashing down from the firmament, cut off the Kuru warrior's arm with the sword in the grasp and decked with Angada.'" [^g7_7_141_2_n1]
+
+[^g7_7_141_2_n1]: do not render 55 literally. Satyaki is called 'Satyavikrama,' i.e., of true prowess' or 'of prowess incapable of being baffled.' If he sustains a defeat today at Bhurisrava's hand, that title of his will be falsified. This is all that Krishna means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

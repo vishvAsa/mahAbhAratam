@@ -32,7 +32,7 @@ title_full = "011 देवताओं तथा ऋषियोंके अ�
 
 <details><summary>Ganguli</summary>
 
-"Salya said, 'Seeing Nahusha enraged, the gods led by the saints spoke unto him, 'Who was now their king of awful mien?
+"Salya said, 'Then all the Rishis and the superior gods said, "Let the handsome Nahusha be crowned as king of the gods. He is powerful and renowned, and devoted to virtue ever more.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,7 +105,7 @@ _शल्य कहते हैं—_ युधिष्ठिर! इस प
 
 <details><summary>Ganguli</summary>
 
-O king of gods, quit thy wrath.
+And they all went and said to him, 'O lord of the earth, be thou our king.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +136,11 @@ O king of gods, quit thy wrath.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Nahusha intent on his welfare, spoke to those gods and saints accompanied by the progenitors (of mankind), 'I am feeble; I am not capable of protecting you; it is a powerful person who should be your king; it is Indra who hath always been possessed of strength.' And all the gods, led by the saints, spoke again to him, 'Aided by the virtue of our austerities, rule thou the kingdom of heaven. There is no doubt that we have all our respective fears. Be crowned, O lord of monarchs, as the king of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रुवन् पुनः सर्वे देवा ऋषिपुरोगमाः।  
@@ -159,6 +164,11 @@ O king of gods, quit thy wrath.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever being may stand within thy sight, whether he be a god, an Asura, a Yaksha, a saint, a Pitri, or a Gandharva, thou shalt absorb his power and (thereby) wax strong. Always placing virtue before (all other things), be thou the ruler of the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +200,11 @@ O king of gods, quit thy wrath.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protect also the Brahmarsis (Brahmana saints) and the gods in heaven.' Then, O lord of monarchs, Nahusha was crowned king in heaven. And placing virtue before (everything else), he became the ruler of all the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षींश्चापि देवांश्च गोपायस्व त्रिविष्टपे।  
@@ -216,6 +231,11 @@ O king of gods, quit thy wrath.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And though always of a virtuous disposition, yet when he obtained that precious boon and the kingdom of heaven, Nahusha assumed a sensual turn of mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +268,11 @@ O king of gods, quit thy wrath.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Nahusha became the king of the gods, he surrounded himself with celestial nymphs, and with damsels of celestial birth, and took to enjoyments of various kinds, in the Nandana groves, on mount Kailasa, on the crest of Himavat, on Mandara. the White hill Sahya, Mahendra and Malaya, as, also upon seas and rivers. And he listened to various divine narratives that captivated both the ear and the heart, and to the play of musical instruments of different sorts, and to sweet vocal strains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,7 +313,7 @@ O king of gods, quit thy wrath.
 
 <details><summary>Ganguli</summary>
 
-When thou art in wrath, O lord, the Universe, with its Asuras and Gandharvas, its Kinnaras, and great snakes, quaketh. Quit this wrath, thou righteous being. Persons like thee do not put themselves out. That goddess is another person's wife. Be pacified, O lord of gods! Turn back thy inclination from the sin of outraging another's wife. Thou art the king of gods, prosperity to thee! Protect thy subjects in all righteousness?' So addressed, he heeded not the saying rendered senseless by lust. And the king spoke to the gods, in allusion to Indra, 'Ahalya of spotless fame, the wife of a saint, was outraged by Indra while her husband was alive. Why did ye not prevent him? Many were the deeds of inhumanity, of unrighteousness, of deceit, committed by Indra in former times. Why did ye not prevent him?
+And Viswavasu and Narada and bevies of celestial nymphs and bands of Gandharvas and the six seasons in living shapes, attended upon the king of the gods.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,7 +339,7 @@ When thou art in wrath, O lord, the Universe, with its Asuras and Gandharvas, it
 
 <details><summary>Ganguli</summary>
 
-Let the goddess do my pleasure; that would be her permanent good. And so the same will ever more rebound to your safety, ye gods!'
+And fragrant breezes, refreshingly cool, blew round him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,7 +373,7 @@ Let the goddess do my pleasure; that would be her permanent good. And so the sam
 
 <details><summary>Ganguli</summary>
 
-"The gods said, 'We shall bring to thee the queen of Indra even as thou hast laid the command, 'O lord of heaven!
+And while that wretch was thus enjoying himself, on one occasion the goddess who was the favourite queen of Indra came in his sight. And that vicious soul, having looked at her, said to the courtiers, 'Why doth not this goddess, the queen of Indra, attend upon me? I am the monarch of the gods, and also the ruler of the worlds. Let Sachi make haste and visit me at my house.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,7 +411,7 @@ Let the goddess do my pleasure; that would be her permanent good. And so the sam
 
 <details><summary>Ganguli</summary>
 
-Quit this wrath, thou valiant soul!
+Saddened at hearing this, the goddess said to Vrihaspati, 'Protect me, O Brahmana, from this Nahusha. I come to you as my refuge. You always say, O Brahmana, that I have got on my person all the auspicious marks, being the favourite of the divine king; that I am chaste, devoted to my lord, and destined never to become a widow.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,7 +450,7 @@ Quit this wrath, thou valiant soul!
 
 <details><summary>Ganguli</summary>
 
-Be pacified, O lord of gods!'
+All this about me you have said before. Let your words be made true. O possessor of great powers, O lord, you never spoke words that were vain. Therefore, O best of Brahmanas, this that you have said ought to be true.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,13 +485,7 @@ Be pacified, O lord of gods!'
 
 <details><summary>Ganguli</summary>
 
-"Salya continued, 'Thus having spoken to him, the gods with the saint went to inform Vrihaspati and the queen of Indra of the said news. And they said, 'We know, O foremost of Brahmanas, that the queen of Indra hath betaken herself to thy house, for protection, and that thou hast promised her protection, O best of divine saints! But we, the gods and Gandharvas and saints, beseech thee, O thou of great lustre, to give up the queen of Indra to Nahusha. Nahusha, the king of gods, of great effulgence, is superior to Indra. Let her, that lady of choice figure and complexion, choose him as her lord!' Thus addressed, the goddess gave vent to tears; and sobbing audibly, she mourned in piteous accents. And she spoke to Vrihaspati, 'O best of divine saints, I do not desire Nahusha to be my lord. I have betaken myself to thy protection, O Brahmana! Deliver me from this great peril!'
-
-"Vrihaspati said, 'My resolution is this, I shall not abandon one that hath sought my protection. O thou of unblamable life, I shall not abandon thee, virtuous as thou art and of a truthful disposition! I do not desire to do an improper act, specially as I am a Brahmana knowing what righteousness is, having a regard for truth, and aware also of the precepts of virtue. I shall never do it. Go your ways, ye best of gods. Hear what hath formerly been sung by Brahma with regard to the matter at hand. He that delivereth up to a foe of a person terrified and asking for protection obtaineth no protection when he himself is in need of it. His seed doth not grow at seed-time and rain doth not come to him in the season of rains. He that delivereth up to a foe a person terrified and asking for protection never succeedeth in anything that he undertaketh; senseless as he is, he droppeth paralysed from heaven; the god refuse offerings made by him. His progeny die an untimely death and his forefathers always quarrel (among themselves). The gods with Indra and their head dart the thunderbolt at him. Know it to be so, I shall not deliver up this Sachi here, the queen of Indra, famous in the world as his favourite consort. O ye best of gods, what may be for both her good and mine I ask you to do. Sachi I shall never deliver up!'
-
-"Salya continued, 'Then the gods and the Gandharvas said these words to the preceptor of the gods, 'O Vrihaspati, deliberate upon something that may be conformable to sound policy!' Vrihaspati said, 'Let this goddess of auspicious looks ask for time from Nahusha in order to make up her mind to his proposal. This will be for the good of Indra's queen, and of us as well. Time, ye gods, may give rise to many impediments. Time will send time onward. Nahusha is proud and powerful by virtue of the boon granted to him!'
-
-"Salya continued, 'Vrihaspati having spoken so, the gods, delighted then said, 'Well hast thou said, O Brahmana. This is for the good of all the gods. It is no doubt so. Only, let this goddess be propitiated.' Then the assembled gods led by Agni, with a view to the welfare of all the worlds, spoke to Indra's queen in a quiet way. And the gods said, 'Thou art supporting the whole universe of things mobile and immobile. Thou art chaste and true: go thou to Nahusha. That vicious being, lustful after thee, will shortly fall: and Indra, O goddess, will get the sovereignty of the gods!' Ascertaining this to be the result of that deliberation, Indra's queen, for attaining her end, went bashfully to Nahusha of awful mien.
+Then Vrihaspati said to the queen of Indra who was beside herself through fear, 'What thou hast been told by me will come to be true, be sure, O goddess. Thou shalt see Indra, the lord of the gods, who will soon come back here. I tell thee truly, thou hast no fear from Nahusha; I shall soon unite thee with Indra.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -509,7 +528,7 @@ Be pacified, O lord of gods!'
 
 <details><summary>Ganguli</summary>
 
-The vicious Nahusha also, rendered senseless by lust, saw how youthful and lovely she was, and became highly pleased.'
+Now Nahusha came to hear that Indra's queen had taken refuge with Vrihaspati, the son of Angiras. And at this, the king became highly enraged.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

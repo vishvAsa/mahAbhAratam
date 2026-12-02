@@ -39,7 +39,7 @@ title_full = "077 देवयानीका कचसे पाणिग्र
 
 (Sambhava Parva continued)
 
-"Vaisampayana said, 'The dwellers in heaven became exceedingly glad in welcoming Kacha who had mastered the wonderful science. And, O bull of Bharata's race, the celestials then learnt that science from Kacha and considered their object already achieved.
+"Vaisampayana said, 'After the expiry of the period of his vow, Kacha, having obtained his preceptor's leave, was about to return to the abode of the celestials, when Devayani, addressing him, said, 'O grandson of the Rishi Angiras, in conduct and birth, in learning, asceticism and humility, thou shinest most brightly.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जब कचक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the celebrated Rishi Angiras is honoured and regarded by my father, so is thy father regarded and worshipped by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिर्यथाङ्गिरा मान्यः पितुर्मम महायशाः।  
@@ -97,7 +102,7 @@ _वैशम्पायनजी कहते हैं—_ जब कचक�
 
 <details><summary>Ganguli</summary>
 
-And assembling together, they spoke unto him of a hundred sacrifices, saying, 'The time hath come for showing prowess.
+O thou of ascetic wealth, knowing this, listen to what I say. Recollect my conduct towards thee during the period of thy vow (Brahmacharya). Thy vow hath now been over. It behoveth thee to fix thy affections on me.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,7 +127,9 @@ And assembling together, they spoke unto him of a hundred sacrifices, saying, 'T
 
 <details><summary>Ganguli</summary>
 
-Slay thy foes, O Purandara!'
+O accept my hand duly with ordained mantras.'
+
+"Kacha replied, 'Thou art to me an object of regard and worship even as thy father!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,7 +159,7 @@ Slay thy foes, O Purandara!'
 
 <details><summary>Ganguli</summary>
 
-And thus addressed, Maghavat, then accompanied by the celestials, set out, saying, 'So be it.' But on his way he saw a number of damsels. These maidens were sporting in a lake in the gardens of the Gandharva Chitraratha. Changing himself into wind, he soon mixed up the garments of those maidens which they had laid on the bank. A little while after, the maidens, getting up from the water, approached their garments that had, indeed, got mixed up with one another.
+O thou of faultless features, thou art, indeed, even an object of greater reverence!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +181,11 @@ _कचने कहा—_ निर्दोष अंगोंवाली �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art dearer than life to the high-souled Bhargava, O amiable one! As the daughter of my preceptor, thou art ever worthy of my worship!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,13 +209,7 @@ _कचने कहा—_ निर्दोष अंगोंवाली �
 
 <details><summary>Ganguli</summary>
 
-And it so happened that from the intermingled heap, the garments of Devayani were appropriated by Sarmishtha, the daughter of Vrishaparvan, from ignorance that it was not hers. And, O king, thereupon, between them, Devayani and Sarmishtha, then ensued a dispute. And Devayani said, 'O daughter of the Asura (chief), why dost thou take my attire, being, as thou art, my disciple? As thou art destitute of good behaviour, nothing good can happen to thee!' Sarmishtha, however, quickly replied, 'Thy father occupying a lower seat, always adoreth with downcast looks, like a hired chanter of praises, my father, whether he sitteth at his ease or reclineth at full length! Thou art the daughter of one that chanteth the praises of others, of one that accepteth alms. I am the daughter of one who is adored, of one who bestoweth alms instead of ever accepting them! Beggar-woman as thou art, thou art free to strike thy breast, to use ill words, to vow enmity to me, to give way to thy wrath. Acceptress of alms, thou weepest tears of anger in vain! If so minded, I can harm thee, but thou canst not. Thou desirest to quarrel. But know thou that I do not reckon thee as my equal!'
-
-"Vaisampayana continued, 'Hearing these words, Devayani became exceedingly angry and began to pull at her clothes. Sarmishtha thereupon threw her into a well and went home. Indeed, the wicked Sarmishtha believing that Devayani was dead, bent her steps home-wards in a wrathful mood.
-
-"After Sarmishtha had left, Yayati the son of Nahusha soon came to that spot. The king had been out a-hunting. The couple of horses harnessed to his car and the other single horse with him were all fatigued. And the king himself was thirsty. And the son of Nahusha saw a well that was by. And he saw that it was dry. But in looking down into it, he saw a maiden who in splendour was like a blazing fire. And beholding her within it, the blessed king addressed that girl of the complexion of the celestials, soothing her with sweet words. And he said, 'Who art thou, O fair one, of nails bright as burnished copper, and with ear-rings decked with celestial gems? Thou seemest to be greatly perturbed. Why dost thou weep in affliction? How, indeed, hast thou fallen into this well covered with creepers and long grass? And, O slender-waisted girl, answer me truly whose daughter thou art.
-
-"Devayani then replied, 'I am the daughter of Sukra who brings back into life the Asuras slain by the gods. He doth not know what hath befallen me. This is my right hand, O king, with nails bright as burnished copper.
+As my preceptor Sukra, thy father, is ever deserving of my regards, so art thou, O Devayani! Therefore, it behoveth thee not to say so.' Hearing this, Devayani replied, 'Thou, too, art the son of my father's preceptor's son. Therefore, O best of Brahmanas, thou art deserving of my regards and worship.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +238,13 @@ And it so happened that from the intermingled heap, the garments of Devayani wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kacha, when thou wert slain so many times by the Asuras, recollect today the affection I showed for thee. Remembering my friendship and affection for thee, and, indeed, my devoted regard also, O virtuous one, it behoveth thee not to abandon me without any fault. I am truly devoted to thee.'
+
+"Hearing all this, Kacha said, 'O thou of virtuous vows, do not urge me into such a sinful course.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,7 +280,7 @@ _देवयानी बोली—_ द्विजोत्तम! आप �
 
 <details><summary>Ganguli</summary>
 
-Thou art well-born; I ask thee, to take and raise me up!
+O thou of fair eye-brows, be gracious unto me. Beautiful one, thou art to me an object of greater regard than my preceptor.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +312,11 @@ Thou art well-born; I ask thee, to take and raise me up!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Full of virtuous resolves, O large-eyed one, of face as handsome, as moon, the place where thou hadst resided, viz., the body of Kavya, hath also been my abode. Thou art truly my sister. Amiable one, happily have we passed the days that we have been together. There is perfect good understanding between us. I ask thy leave to return to my abode. Therefore, bless me so that my journey may be safe. I must be remembered by thee, when thou recallest me in connection with topics of conversation, as one that hath not transgressed virtue. Always attend upon my preceptor with readiness and singleness of heart.' To all this, Devaniya answered, 'Solicited, by me, if, indeed, thou truly refusest to make me thy wife, then, O Kacha, this thy knowledge shall not bear fruit.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनियोज्ये नियोगे मां नियुनङ्‌क्षि शुभव्रते।  
@@ -323,11 +341,6 @@ _कचने कहा—_ उत्तम व्रतका आचरण क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I know thou art of good behaviour, of great prowess, and of wide fame!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +373,11 @@ I know thou art of good behaviour, of great prowess, and of wide fame!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing this, Kacha said, 'I have refused thy request only because thou art the daughter of my preceptor, and not because thou hast any fault.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मां धर्मकामार्थे प्रत्याख्यास्यसि याचितः।  
@@ -384,11 +402,6 @@ _देवयानी बोली—_ कच! मैंने धर्मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-It behoveth thee, therefore, to raise me from this well.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,15 +437,7 @@ _कचने कहा—_ देवयानी! गुरुपुत्र�
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'King Yayati, learning that she was a Brahmana's daughter, raised her from that well by catching hold of her right hand. And the monarch promptly raising her from the pit and squinting to her tapering thighs, sweetly and courteously returned to his capital.
-
-"When the son of Nahusha had gone away, Devayani of faultless features, afflicted with grief, then spoke unto her maid, Ghurnika by name, who met her then. And she said, 'O Ghurnika, go thou quickly and speak to my father without loss of time of everything as it hath happened. I shall not now enter the city of Vrishaparvan.'
-
-"Vaisampayana continued, 'Ghurnika, thus commanded, repaired quickly to the mansion, of the Asura chief, where she saw Kavya and spoke unto him with her perception dimmed by anger. And she said, 'I tell thee, O great Brahmana, that Devayani hath been ill-used, O fortunate one, in the forest by Sarmishtha, the daughter of Vrishaparvan.' And Kavya, hearing that his daughter had been ill-used by Sarmishtha speedily went out with a heavy heart, seeking her in the woods. And when he found her in the woods, he clasped her with affection and spoke unto her with voice choked with grief, 'O daughter, the weal or woe that befalleth people is always due to their own faults. Thou hast therefore some fault, I ween, which hath been expiated thus.' Hearing this Devayani replied, 'Be it a penalty or not, listen to me with attention. O, hear that all Sarmishtha, the daughter of Vrishaparvan, hath said unto me. Really hath she said that thou art only the hired chanter of the praises of the Asura king! Even thus hath she--that Sarmishtha, Vrishaparvan's daughter,--spoken to me, with reddened eyes, these piercing and cruel words, 'Thou art the daughter of one that ever chanteth for hire the praises of others, of one that asketh for charities, of one that accepteth alms; whereas I am the daughter of one that receiveth adorations, of one that giveth, of one that never accepteth anything as gift!' These have been the words repeatedly spoken unto me by the proud Sarmishtha, the daughter of Vrishaparvan, with eyes red with anger. If, O father, I am really the daughter of a hired chanter of praises, of one that accepteth gifts, I must offer my adorations in the hope of obtaining her grace! Oh, of this I have already told her!'
-
-"Sukra replied, 'Thou art, O Devayani, no daughter of a hired adorer, of one that asketh for alms and accepteth gifts. Thou art the daughter of one that adores none, but of one that is adored by all! Vrishaparvan himself knoweth it, and Indra, and king Yayati too. That inconceivable Brahma, that unopposable Godhead, is my strength! The self-create, himself, gratified by me, hath said that I am for aye the lord of that which is in all things on Earth or in Heaven! I tell thee truly that it is I who pour rain for the good of creatures and who nourish the annual plants that sustain all living things!'
-
-"Vaisampayana continued, 'It was by such sweet words of excellent import that the father endeavoured to pacify his daughter afflicted with woe and oppressed by anger.'"
+Nor hath my preceptor in this respect issued any command. Curse me if it please thee. I have told thee what the behaviour should be of a Rishi. I do not deserve thy curse, O Devayani.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +467,11 @@ _कचने कहा—_ देवयानी! गुरुपुत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But yet thou hast cursed me! Thou hast acted under the influence of passion and not from a sense of duty. Therefore, thy desire will not be fulfilled. No Rishi's son shall ever accept thy hand in marriage. Thou hast said that my knowledge shall not bear fruit. Let it be so. But in respect of him it shall bear fruit to whom I may impart it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलिष्यति न ते विद्या यत् त्वं मामात्थ तत् तथा।  
@@ -487,6 +497,11 @@ _कचने कहा—_ देवयानी! गुरुपुत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'That first of Brahmanas, Kacha, having said so unto Devayani speedily wended his way unto the abode of the chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा द्विजश्रेष्ठो देवयानीं कचस्तदा।  
@@ -506,6 +521,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him arrived, the celestials with Indra ahead, having first worshipped him, spoke unto him as follows, 'Thou hast indeed, performed an act of great benefit for us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +556,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wonderful hath been thy achievement! Thy fame shall never die! Thou shall be a sharer with us in sacrificial offerings.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

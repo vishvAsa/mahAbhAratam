@@ -193,7 +193,7 @@ Partha will achieve a great task with Gandiva, and Vasudeva also with the discus
 
 Hearing these words, Varuna replied unto Pavaka, saying, 'Well, I am giving them.' He then gave that wonderful jewel of a bow that was endued with great energy. That bow was the enhancer of fame and achievements, and was incapable of being injured by any weapon. It was the chief of all weapons, and the grinder of them all. And it was the smiter of hostile armies and was alone equal to a hundred thousand bows. It was the multiplier of kingdoms, and was variegated with excellent colours. It was well-adorned, and beautiful to behold, and without a mark of weakness or injury anywhere. And it was always worshipped both by the celestials and the Gandharvas.
 
-Varuna also gave two inexhaustible quivers, and he also gave a car furnished with celestial weapons and whose banner bore a large ape. Yoked unto that car were steeds white as silver of the fleecy clouds, and born in the region of the Gandharvas, and decked with golden harness, and resembling in fleetness the wind or the mind. And it was equipped with implement of war, and was incapable of being vanquished by the celestials or the Asuras. Its splendour was great and the sounds of its wheels was tremendous. It delighted the heart of every creature that looked at it.
+Varuna also gave two inexhaustible quivers, and he also gave a car furnished with celestial weapons and whose banner bore a large ape. Yoked unto that car were steeds white as silver of the fleecy clouds, and born in the region of the Gandharvas, and decked with golden harness, and resembling in fleetness the wind or the mind.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,7 +241,7 @@ Varuna also gave two inexhaustible quivers, and he also gave a car furnished wit
 
 <details><summary>Ganguli</summary>
 
-It had been made by Viswakarman, the architect of the universe and one of the lords of creation, after severe ascetic meditation.
+And it was equipped with implement of war, and was incapable of being vanquished by the celestials or the Asuras. Its splendour was great and the sounds of its wheels was tremendous. It delighted the heart of every creature that looked at it. It had been made by Viswakarman, the architect of the universe and one of the lords of creation, after severe ascetic meditation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,7 +298,7 @@ Its splendour, like that of the sun, was so great that no one could gaze at it.
 
 <details><summary>Ganguli</summary>
 
-It was the very car from which the lord Soma had vanquished the Danavas. Resplendent with beauty, it looked like an evening cloud reflecting the effulgence of the setting sun. It was furnished with an excellent flag-staff of golden colour and great beauty. And there sat upon that flag-staff a celestial ape of form fierce like that of a lion or a tiger.
+It was the very car from which the lord Soma had vanquished the Danavas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,7 +369,7 @@ It was the very car from which the lord Soma had vanquished the Danavas. Resplen
 
 <details><summary>Ganguli</summary>
 
-Stationed on high, the ape seemed bent upon burning everything it beheld.
+Resplendent with beauty, it looked like an evening cloud reflecting the effulgence of the setting sun. It was furnished with an excellent flag-staff of golden colour and great beauty. And there sat upon that flag-staff a celestial ape of form fierce like that of a lion or a tiger. Stationed on high, the ape seemed bent upon burning everything it beheld.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,9 +698,7 @@ Then Arjuna and Achyuta, filled with joy said unto Pavaka, 'O exalted one, furni
 
 <details><summary>Ganguli</summary>
 
-Therefore, O lord, blaze thou forth as thou likest, surrounding this large forest on every side. We are quite able to help thee.'
-
-"Vaisampayana continued, 'Thus addressed both by Dasarha and Arjuna, the illustrious god then put forth his most energetic form, and prepared to consume the forest.
+Therefore, O lord, blaze thou forth as thou likest, surrounding this large forest on every side.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -746,11 +744,7 @@ _अर्जुन बोले—_ अग्निदेव! सबकी इ�
 
 <details><summary>Ganguli</summary>
 
-Surrounding it on all sides with his seven flames, he began to consume the forest of Khandava, exhibiting his all-consuming form like that at the end of the Yuga (cycle). And, O bull of Bharata's race, surrounding that forest and catching it from all sides with a roar like that of the clouds, Agni made every creature within it tremble. And, O Bharata, that burning forest then looked resplendent like the king of mountains, Meru, blazing with the rays of the sun fallen thereupon.'"
-
-(Khandava-daha Parva continued)
-
-"Vaisampayana said, 'Then those foremost of car-warriors (Krishna and Arjuna), riding in their cars and placing themselves on opposite sides of that forest, began a great slaughter, on all sides, of the creatures dwelling in Khandava. At whatever point any of the creatures residing in Khandava could be seen attempting to escape, thither rushed those mighty heroes (to prevent its flight). Indeed those two excellent cars seemed to be but one, and the two warriors also therein but one individual. And while the forest was burning, hundreds and thousands of living creatures, uttering frightful yells, began to run about in all directions. Some had particular limbs burnt, some were scorched with excessive heat, and some came out, and some ran about from fear. And some clasping their children and some their parents and brothers, died calmly without, from excess of affection, being able to abandon these that were dear to them. And many there were who biting their nether lips rose upwards and soon fell whirling into the blazing element below. And some were seen to roll on the ground with wings, eyes, and feet scorched and burnt. These creatures were all seen to perish there almost soon enough. The tanks and ponds within that forest, heated by the fire around, began to boil; the fishes and the tortoises in them were all seen to perish. During that great slaughter of living creatures in that forest, the burning bodies of various animals looked as if fire itself had assumed many forms.
+We are quite able to help thee.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,7 +774,7 @@ Surrounding it on all sides with his seven flames, he began to consume the fores
 
 <details><summary>Ganguli</summary>
 
-The birds that took wings to escape from that conflagration were pierced by Arjuna with his shafts, and cut into pieces, they fell down into the burning element below. Pierced all over with Arjuna's shafts, the birds dropped down into the burning forest, uttering loud cries. The denizens of the forest, struck with those shafts, began to roar and yell. The clamour they raised was like unto the frightful uproar heard during the churning of the ocean (in days of yore). The mighty flames of the blazing fire reaching the firmament, caused great anxiety to the celestials themselves. Then all the illustrious dwellers in heaven went in a body unto him of a hundred sacrifices and thousand eyes, viz., their chief, that grinder of Asuras. Approaching Indra, the celestial said, 'Why, O lord of immortals, doth Agni burn these creatures below? Hath the time come for the destruction of the world?'
+"Vaisampayana continued, 'Thus addressed both by Dasarha and Arjuna, the illustrious god then put forth his most energetic form, and prepared to consume the forest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -812,7 +806,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'Hearing these words of the gods, and himself beholding what Agni was doing, the slayer of Vritra set out for the protection of the forest of Khandava.
+Surrounding it on all sides with his seven flames, he began to consume the forest of Khandava, exhibiting his all-consuming form like that at the end of the Yuga (cycle).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -842,7 +836,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And Vasava, the chief of the celestials soon covering the sky with masses of clouds of every kind began to shower upon the burning forest.
+And, O bull of Bharata's race, surrounding that forest and catching it from all sides with a roar like that of the clouds, Agni made every creature within it tremble.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -874,7 +868,7 @@ And Vasava, the chief of the celestials soon covering the sky with masses of clo
 
 <details><summary>Ganguli</summary>
 
-Those masses of clouds by hundreds and thousands, commanded by Indra began to pour rain upon Khandava in showers thick as the flag-staffs of battle-cars. But the showers were all dried up in the sky itself by the heat of the fire and could not, therefore, reach the fire at all! Then the slayer of Namuchi, getting angry with Agni, collected huge masses of clouds and caused them to yield a heavy downpour. Then with the flames contending with those heavy showers, and with masses of clouds overhead, that forest, filled with smoke and flashes of lightning, became terrible to behold.'"
+And, O Bharata, that burning forest then looked resplendent like the king of mountains, Meru, blazing with the rays of the sun fallen thereupon.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

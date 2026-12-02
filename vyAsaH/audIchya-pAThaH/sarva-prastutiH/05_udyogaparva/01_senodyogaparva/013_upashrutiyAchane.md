@@ -32,7 +32,7 @@ title_full = "013 नहुषका इन्द्राणीको कुछ
 
 <details><summary>Ganguli</summary>
 
-"Salya said, 'Then the goddess of Divination stood near that chaste and beautiful lady. And having beheld that goddess, youthful and lovely, standing before her, Indra's queen, glad at heart, paid respects to them and said, 'I desire to know who thou art, O thou of lovely face.'
+"Salya said, 'Now then Nahusha, the king of the gods, looked at her and said, 'O thou of sweet smiles, I am the Indra of all the three worlds. O thou of beautiful thighs and fair complexion, accept me as thy lord!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +71,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! उस स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That chaste goddess, thus addressed by Nahusha, was terrified and quaked like a plantain-stalk at a breezy spot. She bowed her head to Brahma, and joining her hands spoke to Nahusha, the king of the gods, of awful mien, said, 'O lord of the deities, I desire to obtain time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता तु सा देवी नहुषेण पतिव्रता ॥ २ ॥  
@@ -108,7 +113,7 @@ _शल्य कहते हैं—_ युधिष्ठिर! उस स
 
 <details><summary>Ganguli</summary>
 
-And Divination said, 'I am Divination, O goddess, come near thee. Since thou art truthful, therefore, O high-minded lady, do I appear in thy sight. Since thou art devoted to thy lord, employed in controlling thyself, and engaged in the practice of religious rites, I shall show thee the god Indra, the slayer of Vritra.
+It is not known what hath become of Indra, or where he is. Having enquired into the truth regarding him, if, O lord, I obtain no news of him, then I shall visit thee; this tell I thee for truth.' Thus addressed by Indra's queen, Nahusha was pleased.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +163,11 @@ _नहुष बोले—_ सुन्दरी! तुम मुझसे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Nahusha said, 'Let it be so, O lady of lovely hips, even as thou art telling me. Thou wilt come, after having ascertained the news. I hope thou wilt remember thy plighted truth.' Dismissed by Nahusha, she of auspicious looks stepped out; and that famous lady went to the abode of Vrihaspati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषेण विसृष्टा च निश्चक्राम ततः शुभा।  
@@ -177,6 +187,11 @@ _नहुष बोले—_ सुन्दरी! तुम मुझसे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O best of kings, the gods with Agni at their head, when they heard her words, deliberated, intent upon what would promote the interests of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +232,11 @@ _नहुष बोले—_ सुन्दरी! तुम मुझसे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they then joined the powerful Vishnu, the God of gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,7 +297,7 @@ _नहुष बोले—_ सुन्दरी! तुम मुझसे 
 
 <details><summary>Ganguli</summary>
 
-Quickly come after me, so may good betide thee! Thou shalt see that best of gods.' Then Divination proceeded and the divine queen of Indra went after her. And she crossed the heavenly groves, and many mountains; and then having crossed the Himavat mountains, she came to its northern side. And having reached the sea, extending over many yojanas, she came upon a large island covered with various trees and plants. And there she saw a beautiful lake, of heavenly appearance, covered with birds, eight hundred miles in length, and as many in breadth. And upon it, O descendant of Bharata, were full-blown lotuses of heavenly appearance, of five colours, hummed round by bees, and counting by thousands. And in the middle of that lake, there was a large and beautiful assemblage of lotuses having in its midst a large white lotus standing on a lofty stalk. And penetrating into the lotus-stalk, along with Sachi, she saw Indra there who had entered into its fibres. And seeing her lord lying there in a minute form, Sachi also assumed a minute form, so did the goddess of divination too. And Indra's queen began to glorify him by reciting his celebrated deeds of yore.
+And skilled in making speeches, the uneasy gods spoke the following words to him, 'Indra, the lord of all the gods, hath been overpowered by the sin of Brahmanicide. Thou, O lord of the gods, art the first-born, the ruler of the universe, and our refuge. Thou hadst assumed the form of Vishnu for the protection of all beings. When Vritra was killed through thy energy, Indra was overwhelmed by the sin of Brahmanicide. O best of all the gods, prescribe the means of setting him free.' Having heard these words of the gods, Vishnu said, 'Let Indra. offer sacrifice to me. Even I shall purify the holder of the thunderbolt. The chastiser of Paka, having performed the holy horse-sacrifice, will fearlessly regain his dignity as lord of the gods. And the wicked-minded Nahusha will be led to destruction by his evil deeds. For a certain period, ye gods, ye must be patient, being vigilant at the same time.' Having heard these words of Vishnu, words that were true, and pleasant like ambrosia to their ears, the gods, with their preceptor, and with the Rishis proceeded to that spot where Indra was uneasy with fear. And there, O king, was performed a great horse-sacrifice, capable of removing the sin of Brahmanicide, for the purification of the high-minded and great Indra. And the lord of the gods,--O Yudhishthira, divided the sin of Brahmanicide among trees and rivers and mountains and the earth and women. And having distributed it thus among those beings and parted with it, Indra was free from fever. And rid of his sin, he came to himself. And at that place, the slayer of the Asura Vala, quaked when he looked at Nahusha, before whom all animated beings felt cowed, and who was unapproachable by virtue of the boon the Rishis had granted to him. And the divine husband of Sachi vanished from sight once again. And invisible to all beings, he wandered biding his time. And Indra having disappeared, Sachi fell into grief.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,11 +363,6 @@ Quickly come after me, so may good betide thee! Thou shalt see that best of gods
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And thus glorified, the divine Purandara spoke to Sachi, 'For what purpose hast thou come? How also have I been found out?' Then the goddess spoke of the acts of Nahusha. And she said, 'O performer of a hundred sacrifices, having obtained the sovereignty of the three worlds, powerful and haughty and of a vicious soul, he hath commanded me to visit him, and the cruel wretch hath even assigned me a definite time. If thou wilt not protect me, O lord, he will bring me under his power. For this reason, O Indra, have I come to thee in alarm.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +469,11 @@ And thus glorified, the divine Purandara spoke to Sachi, 'For what purpose hast 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And exceedingly miserable, she bewailed, 'Alas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणष्टे तु ततः शक्रे शची शोकसमन्विता।  
@@ -474,6 +494,11 @@ And thus glorified, the divine Purandara spoke to Sachi, 'For what purpose hast 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Indra, if ever I have made a gift, or made offering to the gods, or have propitiated my spiritual guides, if there is any truth in me, then I pray that my chastity may remain inviolate. I bow myself to this goddess Night,--holy, pure, running her course during this the northern journey of the sun, let my desire be fulfilled.' Saying this, she, in a purified condition of body and soul, worshipped the goddess Night. And in the name of her chastity and truth she had recourse to divination.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि दत्तं यदि हुतं गुरवस्तोषिता यदि।  
@@ -493,11 +518,6 @@ And thus glorified, the divine Purandara spoke to Sachi, 'For what purpose hast 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O thou of powerful arms, slay the terrible Nahusha of vicious soul.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,7 +543,11 @@ O thou of powerful arms, slay the terrible Nahusha of vicious soul.
 
 <details><summary>Ganguli</summary>
 
-Discover thyself, O slayer of Daityas and Danavas. O lord, assume thy own strength and rule the celestial kingdom.'"
+And she asked, 'Show me the place where the king of the gods is. Let truth be verified by truth.' And it was thus that she addressed the goddess of Divination.' [^g5_5_13_1_n1] [^g5_5_13_1_n2]
+
+[^g5_5_13_1_n1]: i.e., passage of the sun from the winter to the summer solstice.
+
+[^g5_5_13_1_n2]: Divination was practised by reference to the stars in the night.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -37,6 +37,8 @@ title_full = "122 युधिष्ठिर, भीम और अर्जु�
 
 <details><summary>Ganguli</summary>
 
+(Sambhava Parva continued)
+
 "Vaisampayana said, 'O Janamejaya, when Gandhari's conception had been a full year old, it was then that Kunti summoned the eternal god of justice to obtain offspring from him.
 </details>
 
@@ -401,7 +403,7 @@ The god of wind thereupon begat upon her the child afterwards known as Bhima of 
 
 <details><summary>Ganguli</summary>
 
-And upon the birth of that child endued with extraordinary strength, an incorporeal voice, O Bharata, as before, said, 'This child shall be the foremost of all endued with strength.' I must tell you, O Bharata, of another wonderful event that occurred alter the birth of Vrikodara (Bhima). While he fell from the lap of his mother upon the mountain breast, the violence of the fall broke into fragments the stone upon which he fell without his infant body being injured in the least. And he fell from his mother's lap because Kunti, frightened by a tiger, had risen up suddenly, unconscious of the child that lay asleep on her lap. And as she had risen, the infant, of body hard as the thunderbolt, falling down upon the mountain breast, broke into a hundred fragments the rocky mass upon which he fell. And beholding this, Pandu wondered much. And it so happened that that very day on which Vrikodara was born, was also, O best of Bharatas, the birthday of Duryodhana who afterwards became the ruler of the whole earth.'
+And upon the birth of that child endued with extraordinary strength, an incorporeal voice, O Bharata, as before, said, 'This child shall be the foremost of all endued with strength.' I must tell you, O Bharata, of another wonderful event that occurred alter the birth of Vrikodara (Bhima). While he fell from the lap of his mother upon the mountain breast, the violence of the fall broke into fragments the stone upon which he fell without his infant body being injured in the least. And he fell from his mother's lap because Kunti, frightened by a tiger, had risen up suddenly, unconscious of the child that lay asleep on her lap. And as she had risen, the infant, of body hard as the thunderbolt, falling down upon the mountain breast, broke into a hundred fragments the rocky mass upon which he fell.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,11 +453,6 @@ And upon the birth of that child endued with extraordinary strength, an incorpor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"After the birth of Vrikodara, Pandu again began to think, 'How am I to obtain a very superior son who shall achieve world-wide fame? Every, thing in the world dependeth on destiny and exertion.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्वबुध्यत संसुप्तमुत्सङ्गे स्वे वृकोदरम्।  
@@ -483,7 +480,7 @@ And upon the birth of that child endued with extraordinary strength, an incorpor
 
 <details><summary>Ganguli</summary>
 
-But destiny can never be successful except by timely exertion.
+And beholding this, Pandu wondered much.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,11 +514,7 @@ But destiny can never be successful except by timely exertion.
 
 <details><summary>Ganguli</summary>
 
-We have heard it said that Indra is the chief of the gods. Indeed, he is endued with immeasurable might and energy and prowess and glory. Gratifying him with my asceticism, I shall obtain from him a son of great strength. Indeed, the son he giveth me must be superior to all and capable of vanquishing in battle all men and creatures other than men. I shall, therefore, practise the severest austerities, with heart, deed and speech.'
-
-"After this, the Kuru king Pandu, taking counsel with the great Rishis commanded Kunti to observe an auspicious vow for one full year, while he himself commenced, O Bharata, to stand upon one leg from morning to evening, and practise other severe austerities with mind rapt in meditation, for gratifying the lord of the celestials.
-
-"It was after a long time that Indra (gratified with such devotion) approached Pandu and, addressing him, said, 'I shall give thee, O king, a son who will be celebrated all over the three worlds and who will promote the welfare of Brahmanas, kine and all honest men. The son I shall give thee will be the smiter of the wicked and the delight of friends and relatives. Foremost of all men, he will be an irresistible slayer of all foes.' Thus addressed by Vasava (the king of the celestials), the virtuous king of the Kuru race, well-recollecting those words, said unto Kunti, 'O fortunate one, thy vow hath become successful.
+And it so happened that that very day on which Vrikodara was born, was also, O best of Bharatas, the birthday of Duryodhana who afterwards became the ruler of the whole earth.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +546,11 @@ We have heard it said that Indra is the chief of the gods. Indeed, he is endued 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After the birth of Vrikodara, Pandu again began to think, 'How am I to obtain a very superior son who shall achieve world-wide fame?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाते वृकोदरे पाण्डुरिदं भूयोऽन्वचिन्तयत्।  
@@ -575,7 +573,7 @@ We have heard it said that Indra is the chief of the gods. Indeed, he is endued 
 
 <details><summary>Ganguli</summary>
 
-The lord of the celestials hath been gratified, and is willing to give thee a son such as thou desirest, of superhuman achievements and great fame.
+Every, thing in the world dependeth on destiny and exertion. But destiny can never be successful except by timely exertion.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +599,11 @@ The lord of the celestials hath been gratified, and is willing to give thee a so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have heard it said that Indra is the chief of the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,11 +639,6 @@ The lord of the celestials hath been gratified, and is willing to give thee a so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He will be the oppressor of all enemies and possessed of great wisdom.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाण्डुर्महाराजो मन्त्रयित्वा महर्षिभिः।  
@@ -663,6 +661,11 @@ He will be the oppressor of all enemies and possessed of great wisdom.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, he is endued with immeasurable might and energy and prowess and glory. Gratifying him with my asceticism, I shall obtain from him a son of great strength. Indeed, the son he giveth me must be superior to all and capable of vanquishing in battle all men and creatures other than men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,11 +713,6 @@ He will be the oppressor of all enemies and possessed of great wisdom.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Endued with a great soul, in splendour equal unto the Sun, invincible in battles, and of great achievements, he will also be extremely handsome.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रं तव प्रदास्यामि त्रिषु लोकेषु विश्रुतम् ॥ २८ ॥
@@ -741,6 +739,11 @@ _इन्द्रने कहा—_ राजन्! मैं तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall, therefore, practise the severest austerities, with heart, deed and speech.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,7 +779,9 @@ _इन्द्रने कहा—_ राजन्! मैं तुम्�
 
 <details><summary>Ganguli</summary>
 
-O thou of fair hips and sweet smiles, the lord of the celestials hath become gracious to thee.
+"After this, the Kuru king Pandu, taking counsel with the great Rishis commanded Kunti to observe an auspicious vow for one full year, while he himself commenced, O Bharata, to stand upon one leg from morning to evening, and practise other severe austerities with mind rapt in meditation, for gratifying the lord of the celestials.
+
+"It was after a long time that Indra (gratified with such devotion) approached Pandu and, addressing him, said, 'I shall give thee, O king, a son who will be celebrated all over the three worlds and who will promote the welfare of Brahmanas, kine and all honest men. The son I shall give thee will be the smiter of the wicked and the delight of friends and relatives. Foremost of all men, he will be an irresistible slayer of all foes.' Thus addressed by Vasava (the king of the celestials), the virtuous king of the Kuru race, well-recollecting those words, said unto Kunti, 'O fortunate one, thy vow hath become successful. The lord of the celestials hath been gratified, and is willing to give thee a son such as thou desirest, of superhuman achievements and great fame. He will be the oppressor of all enemies and possessed of great wisdom. Endued with a great soul, in splendour equal unto the Sun, invincible in battles, and of great achievements, he will also be extremely handsome. O thou of fair hips and sweet smiles, the lord of the celestials hath become gracious to thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

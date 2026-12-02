@@ -39,9 +39,9 @@ title_full = "030 दुःखसे मोहित द्रौपदीका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–3)</summary>
+<details><summary>Ganguli</summary>
 
-"Draupadi said, 'I bow down unto Dhatri and Vidhatri who have thus clouded thy sense!
+"Draupadi said, 'I bow down unto Dhatri and Vidhatri who have thus clouded thy sense! Regarding the burden (thou art to bear) thou thinkest differently from the ways of thy fathers and grand-fathers!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +77,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Influenced by acts men are placed in different situations of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,7 +122,7 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>Ganguli</summary>
 
-Regarding the burden (thou art to bear) thou thinkest differently from the ways of thy fathers and grand-fathers! Influenced by acts men are placed in different situations of life.
+Acts, therefore, produce consequences that are inevitable; emancipation is desired from mere folly. It seemeth that man can never attain prosperity in this world by virtue, gentleness, forgiveness, straight-forwardness and fear of censure!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,9 +150,9 @@ Regarding the burden (thou art to bear) thou thinkest differently from the ways 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 5–6)</summary>
+<details><summary>Ganguli</summary>
 
-Acts, therefore, produce consequences that are inevitable; emancipation is desired from mere folly. It seemeth that man can never attain prosperity in this world by virtue, gentleness, forgiveness, straight-forwardness and fear of censure! If this were not so, O Bharata, this insufferable calamity would never have overtaken thee who art so undeserving of it, and these thy brothers of great energy! Neither in those days of prosperity nor in these days of thy adversity, thou, O Bharata, hath ever known anything so dear to thee as virtue, which thou hast even regarded as dearer to thee than life?
+If this were not so, O Bharata, this insufferable calamity would never have overtaken thee who art so undeserving of it, and these thy brothers of great energy! Neither in those days of prosperity nor in these days of thy adversity, thou, O Bharata, hath ever known anything so dear to thee as virtue, which thou hast even regarded as dearer to thee than life?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +180,11 @@ Acts, therefore, produce consequences that are inevitable; emancipation is desir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That thy kingdom is for virtue alone, that thy life also is for virtue alone, is known to Brahmanas and thy superiors and even the celestials!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थमेव ते राज्यं धर्मार्थं जीवितं च ते।  
@@ -201,9 +211,9 @@ Acts, therefore, produce consequences that are inevitable; emancipation is desir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–8)</summary>
+<details><summary>Ganguli</summary>
 
-That thy kingdom is for virtue alone, that thy life also is for virtue alone, is known to Brahmanas and thy superiors and even the celestials! I think thou canst abandon Bhimasena and Arjuna and these twin sons of Madri along with myself but thou canst not abandon virtue!
+I think thou canst abandon Bhimasena and Arjuna and these twin sons of Madri along with myself but thou canst not abandon virtue!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,9 +256,9 @@ That thy kingdom is for virtue alone, that thy life also is for virtue alone, is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 9–10)</summary>
+<details><summary>Ganguli</summary>
 
-I have heard that the king protecteth virtue; and virtue, protected by him, protecteth him (in return)!
+I have heard that the king protecteth virtue; and virtue, protected by him, protecteth him (in return)! I see, however, that virtue protecteth thee not! Like the shadow pursuing a man, thy heart, O tiger among men, with singleness of purpose, ever seeketh virtue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +280,13 @@ I have heard that the king protecteth virtue; and virtue, protected by him, prot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast never disregarded thy equals, and inferiors and superiors.
+
+Obtaining even the entire world, thy pride never increased!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,9 +326,7 @@ I have heard that the king protecteth virtue; and virtue, protected by him, prot
 
 <details><summary>Ganguli</summary>
 
-I see, however, that virtue protecteth thee not! Like the shadow pursuing a man, thy heart, O tiger among men, with singleness of purpose, ever seeketh virtue. Thou hast never disregarded thy equals, and inferiors and superiors.
-
-Obtaining even the entire world, thy pride never increased! O son of Pritha, thou ever worshippest Brahmanas, and gods, and the Pitris, with Swadhas, and other forms of worship! O son of Pritha, thou hast ever gratified the Brahmanas by fulfilling every wish of theirs!
+O son of Pritha, thou ever worshippest Brahmanas, and gods, and the Pitris, with Swadhas, and other forms of worship! O son of Pritha, thou hast ever gratified the Brahmanas by fulfilling every wish of theirs!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,7 +418,7 @@ In the Viswadeva sacrifice, that is, for thy peace, performed in thy house, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 15–16)</summary>
+<details><summary>Ganguli</summary>
 
 Ishtis Pashubandhas, sacrifices for obtaining fruition of desire, the religions rites of (ordinary) domesticity, Paka sacrifices, and sacrifices of other kinds, are ever performed in thy house.
 </details>
@@ -433,6 +448,11 @@ Ishtis Pashubandhas, sacrifices for obtaining fruition of desire, the religions 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even in this great forest, so solitary and haunted by robbers, living in exile, divested of thy kingdom, thy virtue hath sustained no diminution!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नपि महारण्ये विजने दस्युसेविते।  
@@ -459,9 +479,9 @@ Ishtis Pashubandhas, sacrifices for obtaining fruition of desire, the religions 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–19)</summary>
+<details><summary>Ganguli</summary>
 
-Even in this great forest, so solitary and haunted by robbers, living in exile, divested of thy kingdom, thy virtue hath sustained no diminution! The Aswamedha, the Rajasuya, the Pundarika, and Gosava, these grand sacrifices requiring large gifts have all been performed by thee!
+The Aswamedha, the Rajasuya, the Pundarika, and Gosava, these grand sacrifices requiring large gifts have all been performed by thee!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -514,6 +534,11 @@ Even in this great forest, so solitary and haunted by robbers, living in exile, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, impelled by a perverse sense during that dire hour of a losing match at dice, thou didst yet stake and loss thy kingdom, thy wealth, thy weapons, thy brothers, and myself!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋजोर्मृदोर्वदान्यस्य ह्रीमतः सत्यवादिनः ।  
@@ -538,11 +563,6 @@ Even in this great forest, so solitary and haunted by robbers, living in exile, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O monarch, impelled by a perverse sense during that dire hour of a losing match at dice, thou didst yet stake and loss thy kingdom, thy wealth, thy weapons, thy brothers, and myself!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,7 +624,7 @@ Simple, gentle, liberal, modest, truthful, how, O king could thy mind be attract
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 22–24)</summary>
+<details><summary>Ganguli</summary>
 
 I am almost deprived of my sense, O king, and my heart is overwhelmed with grief, beholding this thy distress, and this thy calamity!
 </details>
@@ -670,6 +690,11 @@ I am almost deprived of my sense, O king, and my heart is overwhelmed with grief
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+An old history is cited as an illustration for the truth that men are subjects to the will of God and never to their own wishes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाश इव भूतानि व्याप्य सर्वाणि भारत।  
@@ -694,11 +719,6 @@ I am almost deprived of my sense, O king, and my heart is overwhelmed with grief
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-An old history is cited as an illustration for the truth that men are subjects to the will of God and never to their own wishes!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,9 +752,9 @@ An old history is cited as an illustration for the truth that men are subjects t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 26–28)</summary>
+<details><summary>Ganguli</summary>
 
-The Supreme Lord and Ordainer of all ordaineth everything in respect of the weal and woe, the happiness and misery, of all creatures, even prior to their births guided by the acts of each, which are even like a seed (destined to sprout forth into the tree of life).
+The Supreme Lord and Ordainer of all ordaineth everything in respect of the weal and woe, the happiness and misery, of all creatures, even prior to their births guided by the acts of each, which are even like a seed (destined to sprout forth into the tree of life). O hero amongst men, as a wooden doll is made to move its limbs by the wire-puller, so are creatures made to work by the Lord of all.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,7 +813,7 @@ The Supreme Lord and Ordainer of all ordaineth everything in respect of the weal
 
 <details><summary>Ganguli</summary>
 
-O hero amongst men, as a wooden doll is made to move its limbs by the wire-puller, so are creatures made to work by the Lord of all. O Bharata, like space that covereth every object, God, pervading every creature, ordaineth its weal or woe. Like a bird tied with a string, every creature is dependent on God. Every one is subject to God and none else. No one can be his own ordainer. Like a pearl on its string, or a bull held fast by the cord passing through its nose, or a tree fallen from the bank into the middle of the stream, every creature followeth the command of the Creator, because imbued with His Spirit and because established in Him. And man himself, dependent on the Universal Soul, cannot pass a moment independently. Enveloped in darkness, creatures are not masters of their own weal or woe. They go to heaven or hell urged by God Himself.
+O Bharata, like space that covereth every object, God, pervading every creature, ordaineth its weal or woe. Like a bird tied with a string, every creature is dependent on God. Every one is subject to God and none else. No one can be his own ordainer. Like a pearl on its string, or a bull held fast by the cord passing through its nose, or a tree fallen from the bank into the middle of the stream, every creature followeth the command of the Creator, because imbued with His Spirit and because established in Him. And man himself, dependent on the Universal Soul, cannot pass a moment independently. Enveloped in darkness, creatures are not masters of their own weal or woe. They go to heaven or hell urged by God Himself.
 
 Like light straws dependent on strong winds, all creatures, O Bharatas, are dependent on God! And God himself, pervading all creatures and engaged in acts right and wrong, moveth in the universe, though none can say This is God! This body with its physical attributes is only the means by which God--the Supreme Lord of all maketh (every creature) to reap fruits that are good or bad. Behold the power of illusion that hath been spread by God, who confounding with his illusion, maketh creatures slay their fellows!
 </details>
@@ -878,7 +898,7 @@ They appear to them in a different light, even like the rays of the Sun (which t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 32–33)</summary>
+<details><summary>Ganguli</summary>
 
 Ordinary men behold the things of the earth otherwise.
 </details>
@@ -1053,7 +1073,7 @@ And the Supreme Lord, according to his pleasure, sporteth with His creatures, cr
 
 <details><summary>Ganguli</summary>
 
-O king, it doth seem to me that God behaveth towards his creatures like a father or mother unto them. Like a vicious person, He seemeth to bear himself towards them in anger!
+O king, it doth seem to me that God behaveth towards his creatures like a father or mother unto them.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1087,6 +1107,8 @@ O king, it doth seem to me that God behaveth towards his creatures like a father
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Ganguli</summary>
+
+Like a vicious person, He seemeth to bear himself towards them in anger!
 
 Beholding superior and well-behaved and modest persons persecuted, while the sinful are happy, I am sorely troubled.
 </details>
@@ -1147,7 +1169,7 @@ Beholding this thy distress and the prosperity of Suyodhana, I do not speak high
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 41–42)</summary>
+<details><summary>Ganguli</summary>
 
 O sir, what fruits doth the Great Ordainer reap by granting prosperity to Dhritarashtra's son who transgresseth the ordinances, who is crooked and covetous, and who injureth virtue and religion!
 </details>
@@ -1211,7 +1233,7 @@ O sir, what fruits doth the Great Ordainer reap by granting prosperity to Dhrita
 
 <details><summary>Ganguli</summary>
 
-If the act done pursueth the doer and none else, then certainly it is God himself who is stained with the sin of every act.
+If the act done pursueth the doer and none else, then certainly it is God himself who is stained with the sin of every act. If however, the sin of an act done doth not attach to the doer, then (individual) might (and not God) is the true cause of acts, and I grieve for those that have no might!'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

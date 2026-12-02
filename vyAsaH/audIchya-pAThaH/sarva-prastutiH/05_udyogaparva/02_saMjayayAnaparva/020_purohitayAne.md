@@ -32,7 +32,7 @@ title_full = "020 द्रुपदके पुरोहितका कौर
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Having heard his words, Bhishma, senior in wisdom, and endued with great effulgence, paid honours to him, and then spoke words suitable to the occasion.
+"Vaisampayana said, 'Then Drupada's priest, having approached the Kaurava chief, was honoured by Dhritarashtra as also by Bhishma and Vidura.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having first told the news of the welfare of the Pandavas, he enquired about the welfare of the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं कौशल्यमुक्त्वाऽऽदौ पृष्ट्वा चैवमनामयम्।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he spoke the following words in the midst of all the leaders of Duryodhana's army, 'The eternal duties of kings are known to you all. But though known, I shall yet recite them as an introduction to what I am going to say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +116,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both Dhritarashtra and Pandu are known to be sons of the same father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,11 +209,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And he said, 'How fortunate that they are all well, with Krishna! How fortunate that they have procured aid, and that they are inclined to a virtuous course! How fortunate that those scions of Kuru's race desire peace with their cousins!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदप्यनुमतं कर्म यथायुक्तमनेन वै।  
@@ -221,11 +231,6 @@ And he said, 'How fortunate that they are all well, with Krishna! How fortunate 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-There is no doubt that what thou hast said is true.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सभायां क्लेशितैर्वीरैः सहभार्यैस्तथा भृशम्।  
@@ -245,6 +250,11 @@ There is no doubt that what thou hast said is true.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no doubt that the share of each to the paternal wealth should be equal. The sons of Dhritarashtra obtained the paternal wealth. Why did not the sons of Pandu at all receive their paternal portion? Ye are aware how formerly the sons of Pandu did not receive their paternal property which was all usurped by Dhritarashtra's sons. The latter endeavoured in various ways to remove the sons of Pandu from their path by employment even of murderous contrivances; but as their destined terms of life had not wholly run out, the sons of Pandu could not be sent to the abode of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,11 +280,6 @@ There is no doubt that what thou hast said is true.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thy words, however, are exceedingly sharp,--the reason, I suppose, being that thou art a Brahmana.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,11 +309,7 @@ Thy words, however, are exceedingly sharp,--the reason, I suppose, being that th
 
 <details><summary>Ganguli</summary>
 
-No doubt, the sons of Pandu were much harassed both here and in woods. No doubt, by law they are entitled to get all the property of their father. Arjuna, the son of Pritha, is strong trained in weapons, and is a great car-warrior. Who, in sooth, can withstand in battle Dhananjaya the son of Pandu. Even the wielder himself of the thunderbolt cannot,--other bowmen are hardly worth mention. My belief is that he is a match for all the three worlds!' And while Bhishma was thus speaking, Karna wrathfully and insolently interrupted his words, and looking at Duryodhana said, 'There is no creature in the world, O Brahmana, who is not informed of all these facts. What is the good of repeating them again and again? On behalf of Duryodhana, Sakuni formerly won in game of dice. Yudhishthira, the son of Pandu went to the woods according to a stipulation. He is now paying no regard to that stipulation, but confident of aid from the Matsyas and Panchalas, he wisheth to get back his ancestral throne. O learned man, Duryodhana would not yield even a single foot of land if thou appealest to his fears, but if justice requires, he would give up the whole earth even to a foe. If they wish to get back their ancestral throne, they should pass the specified period of time in the forest as had been stipulated. Afterwards let them live as the dependants of Duryodhana, safe and sound. From dull-headedness, however, let them not turn their mind towards an absolutely unrighteous course. If, nevertheless, abandoning the path of virtue, they desire war, then when they encounter in battle these praise-worthy Kurus, they will remember these my words.'
-
-"Bhishma said, 'What is the use of thy talking, O Radha's son? Thou shouldst remember that occasion when Pritha's son, single-handed, over-powered in battle six car-warriors. If we do not act as this Brahmana hath said, to be sure, we shall be all slain by him in battle!"
-
-"Vaisampayana continued, 'Then Dhritarashtra pacified Bhishma with words of entreaty, rebuked the son of Radha, and spoke the following words, What Bhishma, Santanu's son, hath said is salutary for us, as also for the Pandavas, and likewise for the whole universe. I shall, however, after deliberation, send Sanjaya to the sons of Pandu. So thou needst not wait. Go thou to the son of Pandu this very day.'
+Then again, when those high-souled princes had carved out a kingdom by their own strength, the mean-minded sons of Dhritarashtra, aided by Suvala's son, robbed them of it by deceit. This Dhritarashtra gave his sanction even to that act as hath been usual with him. And for thirteen years they were then sent to sojourn in the great wilderness. In the council-hall, they had also been subjected to indignities of various kinds, along with their wife, valiant though they were. And great also were the sufferings that they had to endure in the woods. Those virtuous princes had also to endure unspeakable woes in the city of Virata,--such as are endured only by vicious men when their souls transmigrate into the forms of inferior beings, Ye best of Kuru's race, overlooking all these injuries of yore they desire nothing but a peaceful settlement with the Kurus! Remembering their behaviour, and that of Duryodhana also, the latter's friends should entreat him to consent to peace! The heroic sons of Pandu are not eager for war with the Kurus. They desire to get back their own share without involving the world in ruin. If Dhritarashtra's son assigns a reason in favour of war, that can never be a proper reason. The sons of Pandu are more powerful.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +372,11 @@ No doubt, the sons of Pandu were much harassed both here and in woods. No doubt,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seven Akshauhinis of troops have been collected on behalf of Yudhishthira, all eager to fight with the Kurus, and they are now awaiting his word of command.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यश्च सप्तैव धर्मपुत्रस्य संगताः।  
@@ -393,7 +399,7 @@ No doubt, the sons of Pandu were much harassed both here and in woods. No doubt,
 
 <details><summary>Ganguli</summary>
 
-The Kaurava chief then honoured Drupada's priest and sent him back to the Pandavas.
+Others there are tigers among men, equal in might to a thousand Akshauhinis, such as Satyaki and Bhimasena, and the twin brothers of mighty strength.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,7 +424,7 @@ The Kaurava chief then honoured Drupada's priest and sent him back to the Pandav
 
 <details><summary>Ganguli</summary>
 
-And summoning Sanjaya to the council-hall, he addressed him in the following words."
+It is true that these eleven divisions of troops are arrayed on one side, but these are balanced on the other by the mighty-armed Dhananjaya of manifold form.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +448,11 @@ And summoning Sanjaya to the council-hall, he addressed him in the following wor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Kiritin exceeds in strength even all these troops together, so also doth Vasudeva's son of great effulgence and powerful intellect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +493,11 @@ And summoning Sanjaya to the council-hall, he addressed him in the following wor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there that would fight, in view of the magnitude of the opposing force, the valour of Arjuna, and the wisdom of Krishna? Therefore, I ask you to give back what should be given, as dictated by morality and compact. Do not let the opportunity pass!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,13 +29,6 @@ title_full = "134 विदुलाका अपने पुत्रको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Therefore, O son, display thy prowess, or obtain that end which is inevitable. Why, Indeed, dost thou live, disregarding the duties of thy order? All thy religious rites, O eunuch, and all thy achievements are gone. The every root of all thy enjoyments is cut off. What for then dost thou live?
-
-If fall and sink one must, he should seize the foe by the hips (and thus fall with the foe). Even if one's roots are cut off, he should not yet give way to despair. Horse of high mettle put forth all their prowess for dragging or bearing heavy weights. Remembering their behaviour, muster, all thy strength and sense of honour.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैतस्यामवस्थायां पौरुषं हातुमिच्छसि ।  
@@ -63,7 +56,7 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>Ganguli</summary>
 
-Know also in what thy manliness consists. Exert thyself in raising that race which hath sunk, in consequence of thee. He that hath not achieved a great feat forming the subject of men's conversation, only increaseth the number of population. He is neither man nor woman. He whose fame is not founded in respect of charity, asceticism, truth, learning and acquisition of wealth, is only his mother's excreta. On the other hand, he that surpasseth others in learning, asceticism, wealth, prowess, and deeds, is (truly) a man.
+"Vidula said, 'If, having fallen into such a plight, thou wishest to give up manliness, thou shalt then have, in no time, to tread the path that is trod by those that are low and wretched. That Kshatriya, who, from desire of life, displayeth not his energy according to the best of his might and prowess, is regarded as a thief.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,7 +81,7 @@ Know also in what thy manliness consists. Exert thyself in raising that race whi
 
 <details><summary>Ganguli</summary>
 
-It behoveth thee not to adopt the idle, wretched, infamous, and miserable profession of mendicancy that is worthy only of a coward.
+Alas, like medicine to a dying man, these words that are fraught with grave import, and are proper and reasonable, do not make any impression on thee!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,7 +112,7 @@ It behoveth thee not to adopt the idle, wretched, infamous, and miserable profes
 
 <details><summary>Ganguli</summary>
 
-Friends never derive any happiness on obtaining that weak person for a friend, at whose sight foes are delighted, who is despised by men, who is without seats and robes, who is gratified with small acquisitions, who is destitute, and who hath no courage, and is low.
+It is true, the king of the Sindhus hath many followers. They are, however, all discounted.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +160,11 @@ Friends never derive any happiness on obtaining that weak person for a friend, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From weakness, and ignorance of proper means, they are waiting for the distress of their master (without being able to effect a deliverance for themselves by their own exertions).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैः कृत्वा सह संघातं गिरिदुर्गालयं चर।  
@@ -211,6 +209,11 @@ Friends never derive any happiness on obtaining that weak person for a friend, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards others (his open enemies), they will come to thee with their auxiliaries if they behold thee put forth thy prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,7 +262,7 @@ Friends never derive any happiness on obtaining that weak person for a friend, a
 
 <details><summary>Ganguli</summary>
 
-Alas, exiled from our kingdom, driven from home, deprived of all means of enjoyment and pleasure, and destitute, of resources, we shall have to perish from want of the very means of life!
+Uniting with them, seek refuge now in mountain fastness, waiting for that season when calamity will overtake the foe, as it must, for he is not free from disease and death.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,7 +292,9 @@ Alas, exiled from our kingdom, driven from home, deprived of all means of enjoym
 
 <details><summary>Ganguli</summary>
 
-Misbehaving in the midst of those that are good, and the destroyer of thy race and family, by bringing thee forth, O Sanjaya, I have brought forth Kali himself in the shape of a son.
+By name thou art Sanjaya (the victorious). I do not, however, behold any such indication in thee. Be true to thy name. Be my son. Oh, do not make thy name untrue. Beholding thee while a child, a Brahmana of great foresight and wisdom, said, 'This one falling into great distress will again win greatness.' Remembering his words, I hope for thy victory. It is for that, O son, I tell thee so, and shall tell thee again and again.
+
+That man who pursueth the fruition of his objects according to the ways of policy and for the success of whose objects other people strive cordially, is always sure to win success. Whether what I have is gained or lost, I will not desist, with such a resolve, O Sanjaya, O learned one, engage in war, without withdrawing thyself from it.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,11 +353,6 @@ Misbehaving in the midst of those that are good, and the destroyer of thy race a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Oh, let no woman bring forth such a son (as thou) that art without wrath, without exertion, without energy, and that art the joy of foes. Do not smoulder. Blaze thou up, effectively displaying thy prowess. Slay thy foes.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिपुत्रवधादेतत् परमं दुःखमब्रवीत् ।  
@@ -400,7 +400,7 @@ Oh, let no woman bring forth such a son (as thou) that art without wrath, withou
 
 <details><summary>Ganguli</summary>
 
-For but a moment, for ever so small a space of time, blaze thou up on the heads of thy enemies.
+Samvara hath said, 'There is no more miserable state than that in which one is anxious for his food from day to day.' A state such as his hath beer said to be more unhappy than the death of one's husband and sons. That which hath been called poverty is only a form of death. As regards myself, born in a high race, I have been transplanted from one take into another. Possessed of every auspicious thing, and worshipped by my husband, my power extended over all. Staying in the midst of friends, our friends formerly beheld me decked in costly garlands and ornaments, with body well-washed, attired in excellent robes, and myself always cheerful.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +423,11 @@ For but a moment, for ever so small a space of time, blaze thou up on the heads 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When thou wilt behold both me and thy wife weakened (from want of food), thou wilt then, O Sanjaya, scarcely desire to live. Of what use will life be to thee when thou wilt behold all our servants engaged in attending on us, our preceptors and our ordinary and extraordinary priests, leaving us from want of sustenance?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा मां चैव भार्यां च द्रष्टासि भृशदुर्बलाम्।  
@@ -442,11 +447,6 @@ For but a moment, for ever so small a space of time, blaze thou up on the heads 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-He is a man who cherisheth wrath and forgiveth not.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +473,13 @@ He is a man who cherisheth wrath and forgiveth not.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, I do not now see in thee those laudable and famous achievements in which thou wert formerly engaged, what peace can my heart know?
+
+If I have to say--Nay--to a Brahmana, my heart will burst, for neither I nor my husband ever said--Nay--to a Brahmana before. We were the refuge of others, without ourselves having ever taken refuge with others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि कृत्यं न पश्यामि तवाद्याहं यथा पुरा।  
@@ -498,11 +505,6 @@ He is a man who cherisheth wrath and forgiveth not.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He, on the other hand, who is forgiving and without wrath, is neither a man nor woman.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेति चेद् ब्राह्मणं ब्रूयां दीर्येत हृदयं मम।  
@@ -525,7 +527,7 @@ He, on the other hand, who is forgiving and without wrath, is neither a man nor 
 
 <details><summary>Ganguli</summary>
 
-Contentment and softness of heart and these two, viz., want of exertion and fear, are destructive of prosperity. He that is without exertion never winneth what is great.
+Having been such, if I have to support life by depending on another, I will surely cast off my life. Be thou our means of crossing the ocean that is difficult to cross. In the absence of boats, be thou our boat. Make for us a place where place there is none. Revive us that are dead. Thou art competent to encounter all foes if thou dost not cherish the desire of life.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,11 +561,6 @@ Contentment and softness of heart and these two, viz., want of exertion and fear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Therefore, O son, free thyself, by thy own exertions, from these faults that lead to defeat and downfall.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपारे भव नः पारमप्लवे भव नः प्लवः।  
@@ -584,6 +581,11 @@ Therefore, O son, free thyself, by thy own exertions, from these faults that lea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, thou art for adopting this mode of life that is fit only for a eunuch, then with troubled soul and depressed heart it would be better for thee to sacrifice thy life. A brave man winneth fame by slaying even a single foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,7 +622,7 @@ Therefore, O son, free thyself, by thy own exertions, from these faults that lea
 
 <details><summary>Ganguli</summary>
 
-Steel thy heart and seek to recover thy own.
+By slaying Vritra, Indra became the great Indra and acquired the sovereignty of all the gods and the cup for drinking Soma, and the lordship of all the worlds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,11 +663,6 @@ Steel thy heart and seek to recover thy own.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-A man is called Purusha because he is competent to trouble his foe (param).
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाम विश्राव्य वै संख्ये शत्रूनाहूय दंशितान्।  
@@ -698,7 +695,7 @@ A man is called Purusha because he is competent to trouble his foe (param).
 
 <details><summary>Ganguli</summary>
 
-He, therefore, who liveth like a woman is misnamed Purusha (man). A brave king of mighty strength, and who moveth like a lion, may go the way of all creatures.
+Proclaiming his name in battle, challenging his foes accoutred in steel, and grinding or slaying the foremost warriors of hostile ranks, when a hero winneth far-extending fame in fair fight, his enemies then are pained and bow down unto him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,11 +748,6 @@ He, therefore, who liveth like a woman is misnamed Purusha (man). A brave king o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The subjects, however, that reside in his dominions do not yet become unhappy.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गद्वारोपमं राज्यमथवाप्यमृतोपमम् ।  
@@ -787,6 +779,13 @@ The subjects, however, that reside in his dominions do not yet become unhappy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are cowards become helpless and contribute by their own conduct to bestow every object of desire on those that are skilled and brave and that fight reckless of their lives.
+
+Whether kingdoms be overtaken by mighty ruin, or whether life itself be endangered, they that are noble never desist till they exterminate the foes within their reach. Sovereignty is either the door of heaven or Amrita. Regarding it as one of these, and bearing it in mind that is now shut against thee, fall thou like a burning brand in the midst of thy foes. O king, slay thy foes in battle. Observe the duties of thy order. Let me not behold thee cheerless, O enhancer of the fears of thy foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहि शत्रून् रणे राजन् स्वधर्ममनुपालय।  
@@ -814,7 +813,7 @@ The subjects, however, that reside in his dominions do not yet become unhappy.
 
 <details><summary>Ganguli</summary>
 
-That king, who, disregarding his own happiness and pleasures, seeketh the prosperity of his kingdom, succeedeth soon in gladdening his counsellors and friends.'
+Let me not in dejection behold thee standing in misery, surrounded by our sorrowing selves and rejoicing foes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -843,6 +842,11 @@ That king, who, disregarding his own happiness and pleasures, seeketh the prospe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rejoice, O son, and make thyself happy in the possession of wealth in the company of the daughters of the Sauviras and do not, in weakness of heart, be ruled over by the daughters of the Saindhavas. If a young man like thee, who is possessed of beauty of person, learning and high birth, and world-wide fame, acteth in such unbecoming a way, like a vicious bull in the matter of bearing its burthen, then that, I think, would be equal to death itself. What peace can my heart know if I behold thee uttering laudatory speeches in honour of others or walking (submissively) behind them? Oh, never was one born in this race that walked behind another. O son, it behoveth thee not to live as a dependant on another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृष्य सौवीरकन्याभिः श्लाघस्वार्थैर्यथा पुरा।  
@@ -868,11 +872,6 @@ That king, who, disregarding his own happiness and pleasures, seeketh the prospe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Hearing these words, the son said, 'If thou dost not behold me, of what use would the whole earth be to thee, of what use thy ornaments, of what use all the means of pleasure and even life itself?'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,11 +936,6 @@ That king, who, disregarding his own happiness and pleasures, seeketh the prospe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The mother said, 'Let those regions be obtained by our foes which belong to those that are low.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मिन् जातु कुले जातो गच्छेद् योऽन्यस्य पृष्ठतः ॥ ३५ ॥  
@@ -968,11 +962,6 @@ The mother said, 'Let those regions be obtained by our foes which belong to thos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Let those again that are friends go to those regions which are obtainable by persons whose souls are held in respect. Do not adopt the course of life that is followed by those wretched persons, who, destitute of strength, and without servants and attendants (to do their bidding) live upon the food supplied by others. Like the creatures of the earth that depend on the clouds, or the gods depending on Indra, let the Brahmanas and thy friends all depend on thee for their sustenance.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1009,6 +998,13 @@ Let those again that are friends go to those regions which are obtainable by per
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know what the eternal essence of Kshatriya virtues is as spoken of by the old and the older ones and by those coming late and later still.
+
+Eternal and unswerving, it hath been ordained by the Creator himself. He that hath, in this world, been born as a Kshatriya in any high race and hath acquired a knowledge of the duties of that order, will never from fear or the sake of sustenance, bow down to any body on earth. One should stand erect with courage and not bow down, for exertion is manliness. One should rather break in the joints than yield in this world here to any body. A high-souled Kshatriya should always roam like an infuriated elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,7 +1058,7 @@ Let those again that are friends go to those regions which are obtainable by per
 
 <details><summary>Ganguli</summary>
 
-His life, O Sanjaya, is not vain on whom all creatures depend for their sustenance, like birds repairing to a tree abounding with ripe fruits. The life of that brave man is, indeed, praiseworthy, through whose prowess friends derive happiness, like the gods deriving happiness through the prowess of Sakra.
+He should, O Sanjaya, bow down unto Brahmanas only, for the sake of virtue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1098,7 +1094,7 @@ His life, O Sanjaya, is not vain on whom all creatures depend for their sustenan
 
 <details><summary>Ganguli</summary>
 
-That man who liveth in greatness depending on the prowess of his own arms, succeedeth in winning fame in this world and blessed state in the next!'"
+He should rule over all other orders, destroying all evil-doers. Possessed of allies, or destitute of them, he should be so as long as he liveth.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

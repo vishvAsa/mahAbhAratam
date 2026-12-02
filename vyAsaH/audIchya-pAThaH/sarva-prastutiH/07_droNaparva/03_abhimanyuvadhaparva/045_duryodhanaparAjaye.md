@@ -31,7 +31,7 @@ title_full = "045 अभिमन्युके द्वारा सत्य
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'When the ruler of the Sindhus checked the Pandavas, desirous of success, the battle that took place then between thy troops and the enemy became awful. The invincible son of Arjuna, of sure aim and mighty energy, having penetrated in the (Kaurava) array agitated it like a Makara agitating the ocean. Against that chastiser of foes then, viz., the son of Subhadra, who was thus agitating the hostile host with his arrowy showers, the principal warriors of the Kaurava army rushed, each according to his rank and precedence. The clash between them of immeasurable energy, scattering their arrowy showers with great force, on the one side and Abhimanyu alone on the other, became awful. The son, of Arjuna, encompassed on all sides by those enemies with crowds of cars, slew the charioteer of Vrishasena and also cut off his bow.
+"Sanjaya said, 'Engaged in taking the lives of brave warriors, Arjuna's son then resembled the Destroyer himself, when the latter takes the lives of all creatures on the arrival of the Universal Dissolution.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,7 +68,7 @@ _संजय कहते हैं—_ राजन्! मृत्युक�
 
 <details><summary>Ganguli</summary>
 
-And the mighty Abhimanyu then pierced Vrishasena's steeds with his straight shafts, upon which those coursers, with the speed of the wind, bore Vrishasena away from the battle. Utilizing that opportunity, Abhimanyu's charioteer freed his car from that press by taking it away to another part of the field. Those numerous car-warriors then, (beholding this feat) were filled with joy and exclaimed, 'Excellent! Excellent!' Seeing the lion-like Abhimanyu angrily slaying the foe with his shafts and advancing from a distance.
+Possessed of prowess resembling that of Sakra himself, the mighty son of Sakra's son, viz., Abhimanyu, agitating the Katirava army looked exceedingly resplendent.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -93,13 +93,7 @@ And the mighty Abhimanyu then pierced Vrishasena's steeds with his straight shaf
 
 <details><summary>Ganguli</summary>
 
-Vasatiya, proceeding towards him quickly fell upon him with great force. The latter pierced Abhimanyu with sixty shafts of golden wings and addressing him, said, 'As long as I am alive, thou shalt not escape with life.' Cased though he was in an iron coat of mail, the son of Subhadra pierced him in the chest with a far-reaching shaft. Thereupon Vasatiya fell down on the earth, deprived of life. Beholding Vasatiya slain, many bulls among Kshatriyas became filled with wrath, and surrounded thy grandson, O king, from a desire of slaying him. They approached him, stretching their countless bows of diverse kinds, and the battle then that took place between the son of Subhadra and his foes was exceedingly fierce. Then the son of Phalguni, filled with wrath, cut off their arrows and bows, and diverse limbs of their bodies, and their heads decked with ear-rings and floral garlands. And arms were seen lopped off, that were adorned with various ornaments of gold, and that Still held scimitars and spiked maces and battle-axes and the fingers of which were still cased in leathern gloves. [And the earth became strewn] with floral wreaths and ornaments and cloths, with fallen standards, with coats of mail and shields and golden chains and diadems and umbrellas and yak-tails; with Upashkaras and Adhishthanas, and Dandakas, and Vandhuras with crushed Akshas, broken wheels, and yokes, numbering thousands, with Anukarashas, and banners, and charioteers, and steeds; as also with broken cars, and elephants, and steeds. The field of battle, strewn with slain Kshatriyas endued (while living) with great heroism,--rulers of diverse realms, inspired with desire of victory,--presented a fearful sight. When Abhimanyu angrily careered over the field of battle in all directions, his very form became invisible. Only his coat of mail, decked with gold, his ornaments, and bow and shafts, could be seen. Indeed, while he slew the hostile warriors by means of his shafts, staying in their midst like the sun himself in his blazing effulgence, none could gaze at him with his eyes.'" [^g7_7_42_1_n1] [^g7_7_42_1_n2]
-
-[^g7_7_42_1_n1]: These words occur in 17 lower down.
-
-[^g7_7_42_1_n2]: 'These are limbs of cars.
-
-"Sanjaya said, 'Engaged in taking the lives of brave warriors, Arjuna's son then resembled the Destroyer himself, when the latter takes the lives of all creatures on the arrival of the Universal Dissolution. Possessed of prowess resembling that of Sakra himself, the mighty son of Sakra's son, viz., Abhimanyu, agitating the Katirava army looked exceedingly resplendent. Penetrating into the Katirava host, O king, that destroyer of foremost Kshatriyas resembling Yama himself, seized Satvasravas, like an infuriated tiger seizing a deer.
+Penetrating into the Katirava host, O king, that destroyer of foremost Kshatriyas resembling Yama himself, seized Satvasravas, like an infuriated tiger seizing a deer.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,7 +143,7 @@ Beholding Satyasrayas, seized by him, many mighty car-warriors, taking up divers
 
 <details><summary>Ganguli</summary>
 
-Indeed, those bulls among Kshatriyas, from a spirit of rivalry, rushed at the son of Arjuna from desire of slaying him, all exclaiming, 'I shall go first, I shall go first!' As a whale in the sea obtaining a shoal of small fish seizes them with the greatest ease, even so did Abhimanyu receive that whole division of the rushing Kshatriyas.
+Indeed, those bulls among Kshatriyas, from a spirit of rivalry, rushed at the son of Arjuna from desire of slaying him, all exclaiming, 'I shall go first, I shall go first!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,7 +168,7 @@ Indeed, those bulls among Kshatriyas, from a spirit of rivalry, rushed at the so
 
 <details><summary>Ganguli</summary>
 
-Like rivers that never go back when they approach the sea, none amongst those unretreating Kshatriyas turned back when they approached Abhimanyu.
+As a whale in the sea obtaining a shoal of small fish seizes them with the greatest ease, even so did Abhimanyu receive that whole division of the rushing Kshatriyas. Like rivers that never go back when they approach the sea, none amongst those unretreating Kshatriyas turned back when they approached Abhimanyu.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +217,11 @@ Like rivers that never go back when they approach the sea, none amongst those un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That army then reeled like a boat tossed on the ocean when overtaken by a mighty tempest, (with its crew) afflicted with panic caused by the violence of the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाग्राहगृहीतेव वातवेगभयार्दिता ।  
@@ -242,6 +241,11 @@ Like rivers that never go back when they approach the sea, none amongst those un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty Rukmaratha, son of the ruler of the Madras, for assuring the frightened troops, fearlessly said, 'Ye heroes, ye need not fear!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,11 +267,6 @@ Like rivers that never go back when they approach the sea, none amongst those un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-That army then reeled like a boat tossed on the ocean when overtaken by a mighty tempest, (with its crew) afflicted with panic caused by the violence of the wind.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलं त्रासेन वः शूरा नैष कश्चिन्मयि स्थिते।  
@@ -287,11 +286,6 @@ That army then reeled like a boat tossed on the ocean when overtaken by a mighty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Then the mighty Rukmaratha, son of the ruler of the Madras, for assuring the frightened troops, fearlessly said, 'Ye heroes, ye need not fear!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +545,11 @@ Practising ascetic penances, Arjuna had obtained that weapon from the Gandharva 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With that weapon, Abhimanyu now confounded his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकधा शतधा राजन् दृश्यते स्म सहस्रधा।  
@@ -579,7 +578,7 @@ Practising ascetic penances, Arjuna had obtained that weapon from the Gandharva 
 
 <details><summary>Ganguli</summary>
 
-With that weapon, Abhimanyu now confounded his foes.
+Quickly displaying his weapons, he careered in that battle like a circle of fire, and was, O king, seen sometimes as a single individual, sometimes as a hundred, and sometimes as a thousand ones. Confounding his foes by the skill with which his car was guided and by the illusion caused by his weapons, he cut in a hundred pieces, O monarch, the bodies of the kings (opposed to him).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,7 +603,7 @@ With that weapon, Abhimanyu now confounded his foes.
 
 <details><summary>Ganguli</summary>
 
-Quickly displaying his weapons, he careered in that battle like a circle of fire, and was, O king, seen sometimes as a single individual, sometimes as a hundred, and sometimes as a thousand ones. Confounding his foes by the skill with which his car was guided and by the illusion caused by his weapons, he cut in a hundred pieces, O monarch, the bodies of the kings (opposed to him). By means of his sharp shafts the lives of living creatures were despatched. These, O king attained to the other world while their bodies fell down on the earth.
+By means of his sharp shafts the lives of living creatures were despatched. These, O king attained to the other world while their bodies fell down on the earth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +710,8 @@ Those hundred princes were slain and felled by Subhadra's son like a tope of fiv
 <details><summary>Ganguli</summary>
 
 Beholding those youthful princes brought up in every luxury, and resembling angry snakes of virulent poison, all slain by the single-handed Abhimanyu, Duryodhana was filled with fear.
+
+Seeing (his) car-warriors and elephants and steeds and foot-soldiers crushed, the Kuru king quickly proceeded in wrath against Abhimanyu.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,7 +736,7 @@ Beholding those youthful princes brought up in every luxury, and resembling angr
 
 <details><summary>Ganguli</summary>
 
-Seeing (his) car-warriors and elephants and steeds and foot-soldiers crushed, the Kuru king quickly proceeded in wrath against Abhimanyu. Continued for only a short space of time, the unfinished battle between them became exceedingly fierce. Thy son then, afflicted with Abhimanyu's arrows, was obliged to turn back from the fight.'
+Continued for only a short space of time, the unfinished battle between them became exceedingly fierce. Thy son then, afflicted with Abhimanyu's arrows, was obliged to turn back from the fight.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

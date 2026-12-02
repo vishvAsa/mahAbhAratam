@@ -31,7 +31,7 @@ title_full = "126 भीष्म और द्रोणका दुर्य�
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Hearing, O bull of Bharata's race, these words of Kesava, Bhishma, the son of Santanu, then said unto vindictive Duryodhana, Krishna hath spoken to thee, desirous of bringing about peace between kinsmen.
+"Vaisampayana said, 'Hearing these words of Dhritarashtra, both Bhishma and Drona who sympathised with the old king, again addressed disobedient Duryodhana and said, 'As yet the two Krishnas are not accoutred in mail, as yet Gandiva resteth inactive, as yet Dhaumya doth not consume the enemy's strength by pouring libations on the war-fire, as yet that mighty bowman Yudhishthira, having modesty for his ornament, doth not cast angry glances on thy troops, so let hostility cease.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +61,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As yet that mighty bowman, Bhimasena, the son of Pritha, is not seen stationed in the midst of his division, so let hostility cease. As yet Bhimasena, doth not, mace in band, stalk on the field of battle, grinding (hostile) divisions, so let peace be made with the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत्‌ कृष्णावसंनद्धौ यावत् तिष्ठति गाण्डिवम्।  
@@ -89,11 +94,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O sire, follow those counsels, and do not yield to the influence of wrath.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +136,11 @@ O sire, follow those counsels, and do not yield to the influence of wrath.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As yet Bhima doth not, with his hero-slaying mace, make the heads of warriors fighting from the backs of elephants roll on the field of battle, like the palmyra-fruits in the season of their ripening, so let hostility cease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्न शातयत्याजौ शिरांसि गजयोधिनाम्।  
@@ -164,6 +169,11 @@ O sire, follow those counsels, and do not yield to the influence of wrath.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As yet Nakula, and Sahadeva, Dhrishtadyumna of Prishata's race, and Virata, and Sikhandin, and Sisupal's son, accoutred in mail and all well-versed in arms, do not penetrate thy ranks, like huge crocodiles penetrating the deep, and pour their arrowy showers, so let hostility cease.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +205,11 @@ O sire, follow those counsels, and do not yield to the influence of wrath.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As yet fierce-winged shafts do not fall upon the delicate bodies of the assembled kings, so let hostility cease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्न सुकुमारेषु शरीरेषु महीक्षिताम् ॥ ९ ॥  
@@ -225,7 +240,7 @@ O sire, follow those counsels, and do not yield to the influence of wrath.
 
 <details><summary>Ganguli</summary>
 
-If thou dost not act, O sire, according to the words of the high-souled Kesava, neither prosperity, nor happiness nor what is for thy good, wilt thou ever have. The mighty-armed Kesava, O sire, hath said unto thee what is consistent with virtue and profit. Accept thou that object, and do not, O king, exterminate the population of the earth. This resplendent prosperity of the Bharatas amongst all the kings of the earth, thou wilt, during the very life of Dhritarashtra, destroy through thy wickedness, and thou wilt also, through this arrogant disposition of thine, deprive thyself with all thy counsellors, sons, brothers, and kinsmen, of life, if, O thou foremost of Bharata's race, thou transgressest the words of Kesava, thy father, and of wise Vidura,--words that are consistent with truth and fraught with benefit to thyself. Be not the exterminator of thy race, be not a wicked man, let not thy heart be sinful, do not tread the path of unrighteousness. Do not sink thy father and mother into an ocean of grief.' After Bhishma had concluded, Drona also said these words unto Duryodhana, who, filled with wrath, was then breathing heavily, 'O sire, the words that Kesava hath spoken unto thee are fraught with virtue and profit, Santanu's son Bhishma also hath said the same. Accept those words, O monarch. Both of them are wise, endued with great intelligence, with souls under control, desirous of doing what is for thy good, and possessed of great learning. They have said what is beneficial. Accept their words, O king, O thou possessed of great wisdom, act according to what both Krishna and Bhishma have said. O chastiser of foes, do not, from delusion of understanding, disregard Madhava. They that are always encouraging thee, are unable to give thee victory. During the time of battle they will throw the burthen of hostility on other's necks. Do not slaughter the Earth's population. Do not slay thy sons and brothers.
+As yet fierce weapons made of iron and steel, shot unerringly by mighty bowmen well-skilled in arms, endued with lightness of hand and capable of hitting howsoever long distance, do not penetrate the breasts of warriors, smeared with sandal and other fragrant unguents, and adorned with golden garlands and gems, so let hostility cease.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +279,11 @@ If thou dost not act, O sire, according to the words of the high-souled Kesava, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let that elephant among kings, Yudhishthira the Just, receive thee with an embrace while thou salutest him bending thy head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादयमानं त्वां शिरसा राजकुञ्जरः।  
@@ -286,9 +306,7 @@ If thou dost not act, O sire, according to the words of the high-souled Kesava, 
 
 <details><summary>Ganguli</summary>
 
-Know that host is invincible in the midst of which are Vasudeva and Arjuna. If, O Bharata, thou dost not accept the truthful words of thy friends, Krishna and Bhishma, then, O sire, thou wilt surely have to repent. Arjuna is even greater than what Jamadagni's son hath described him to be. As regards Krishna, the son of Devaki, he is incapable of being resisted by even the gods. O bull of Bharata's race, what use is there in telling thee what is really conducive to thy happiness and good? Everything hath now been said unto thee. Do what thou wishest. I do not wish to say anything more unto thee, O foremost of Bharata's race.'
-
-"Vaisampayana continued, 'After Drona had ceased, Vidura also, otherwise called Kshattri, casting his eyes on Duryodhana, said unto that vindictive son of Dhritarashtra, 'O Duryodhana, O bull of Bharata's race, I do not grieve for thee. I grieve, however, for this old couple, viz., Gandhari and thy father. Having thee, of wicked soul for their protector (of whom they will shortly be deprived), they will have to wander with anybody to look after them, and deprived also of friends and counsellors, like a pair of birds shorn of their wings.
+O bull of Bharata's race, let that king, distinguished for the liberality of his sacrificial presents, place on thy shoulder that right arm of his, the palm of which beareth the marks of the banner and the hook.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +328,11 @@ Know that host is invincible in the midst of which are Vasudeva and Arjuna. If, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him, with hands begemmed and red, adorned with fingers, pat thy back while thou art seated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,7 +367,7 @@ Know that host is invincible in the midst of which are Vasudeva and Arjuna. If, 
 
 <details><summary>Ganguli</summary>
 
-Having begotten such a wicked son who is the exterminator of his race, alas, these two will have to wander over the earth in sorrow, subsisting on alms.' After this, king Dhritarashtra, addressing Duryodhana, seated in the midst of his brothers and surrounded by all the kings, said, 'Listen, O Duryodhana, to what the high-souled Sauri hath said. Accept those words which are eternal, highly beneficial and conducive to what is for thy highest good. With the aid of this Krishna of faultless deeds, we amongst all the kings, are sure to have all our cherished objects. Firmly united by Kesava, be reconciled, O sire, with Yudhishthira. Seek thou this great good of the Bharatas like unto an august ceremony of propitiation.
+Let the mighty-armed Vrikodara, with shoulder broad as those of the sala tree, embrace thee, O bull of Bharata's race, and gently converse with thee for peace.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +395,11 @@ Having begotten such a wicked son who is the exterminator of his race, alas, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, saluted with reverence by those three, viz., Arjuna and the Twins, smell thou their heads and converse with them affectionately.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन यमाभ्यां च त्रिभिस्तैरभिवादितः।  
@@ -394,7 +422,7 @@ Having begotten such a wicked son who is the exterminator of his race, alas, the
 
 <details><summary>Ganguli</summary>
 
-Through Vasudeva's agency, bind thyself closely with the Pandavas.
+And beholding the united with thy heroic brothers--the sons of Pandu--let all these monarchs shed tears of joy. Let the tidings of this cordial union be proclaimed in the cities of all the kings.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,7 +447,7 @@ Through Vasudeva's agency, bind thyself closely with the Pandavas.
 
 <details><summary>Ganguli</summary>
 
-I think, the time for that is come. Do not let the opportunity pass away. If, however, thou disregardest Kesava, who from a desire of achieving what is for good, is soliciting thee to make peace, then victory will never be thine.'"
+Let the Earth be ruled by thee with feelings of brotherly affection (in thy bosom), and let thy heart be freed from the fever (of jealousy and wrath).'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

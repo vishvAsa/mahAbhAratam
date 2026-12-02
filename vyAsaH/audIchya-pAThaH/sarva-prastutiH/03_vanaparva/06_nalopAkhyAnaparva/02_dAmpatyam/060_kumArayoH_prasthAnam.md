@@ -31,6 +31,11 @@ title_full = "060 दुःखित दमयन्तीका वार्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihadaswa said. "Bhima's daughter, the cool-headed Damayanti, seeing the righteous king maddened and deprived of his senses at dice, was filled, O king, with alarm and grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ती ततो दृष्ट्वा पुण्यश्लोकं नराधिपम्।  
@@ -58,6 +63,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she thought the affair to be a serious one with the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा शङ्कमाना तत् पापं चिकीर्षन्ती च तत्प्रियम्।  
@@ -78,6 +88,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And apprehensive of the calamity that threatened Nala, yet seeking his welfare and at last understanding that her lord had lost everything, she said unto her nurse and maid-servant Vrihatsena of high fame, intent upon her good, dexterous in all duties, faithful and sweet-speeched, these words, 'O Vrihatsena, go thou and summon the councillors in the name of Nala, and tell them also what of wealth and other things hath been lost and what remaineth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहत्सेनामतियशां तां धात्रीं परिचारिकाम्।  
@@ -97,6 +112,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The councillors then, hearing of Nala's summons, said, 'This is fortunate for us' and approached the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the subjects in a body had (thus) come a second time, the daughter of Bhima informed Nala of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मन्त्रिणः सर्वे विज्ञाय नलशासनम्।  
@@ -143,6 +168,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the king regarded her not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,7 +205,7 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa said, 'Having made this compact with Dwapara, Kali came to the place where the king of the Nishadhas was. And always watching for a hole, he continued to dwell in the country of the Nishadhas for a long time. And it was in the twelfth year that Kali saw a hole. For one day after answering the call of nature, Naishadha touching water said his twilight prayers, without having previously washed his feet. And it was through this (omission) that Kali entered his person. And having possessed Nala, he appeared before Pushkara, and addressed him, saying, 'Come and play at dice with Nala. Through my assistance thou wilt surely win at the play. And defeating king Nala and acquiring his kingdom, do thou rule the Nishadhas.'
+Finding her husband disregarding her words, Damayanti, filled with shame, returned to her apartments.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +238,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing that the dice were uniformly unfavourable to the virtuous Nala, and that he had lost everything, she again spake unto her nurse, saying, 'O Vrihatsena, go thou again in Nala's name to bring hither, O blessed one, the charioteer, Varshneya. The matter at hand is very serious.' And Vrihatsena, hearing those words of Damayanti caused Varshneya to be summoned by trusty servants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +294,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the blameless daughter of Bhima, acquainted with conduct suitable to time and place, addressing soft words said according to the occasion, 'Thou knowest how the king hath always behaved towards thee. He is now in difficulty, and it behoveth thee to assist him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा हि नृपतिः पुष्करेणैव जीयते।  
@@ -281,7 +321,7 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>Ganguli</summary>
 
-Thus exhorted by Kali, Pushkara went to Nala. And Dwapara also approached Pushkara, becoming the principal die called Vrisha. And appearing before the warlike Nala, that slayer of hostile heroes, Pushkara, repeatedly said, 'Let us play together with dice.' Thus challenged in the presence of Damayanti, the lofty-minded king could not long decline it. And he accordingly fixed the time for the play. And possessed by Kali, Nala began to lose, in the game, his stakes in gold, and silver, and cars with the teams thereof, and robes. And maddened at dice, no one amongst his friends could succeed in dissuading that represser of foes from the play that went on. And thereupon, O Bharata, the citizens in a body, with the chief councillors, came thither to behold the distressed monarch and make him desist. And the charioteer coming to Damayanti spake to her of this, saying, 'O lady, the citizens and officers of the state wait at the gate.
+The more the king loseth to Pushkara, the greater becometh his ardour for the play. And as the dice fall obedient to Pushkara, it is seen that they are adverse to Nala in the matter of the play. And absorbed in the play, he heedeth not the words of his friends and relatives, nor even those of mine.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,7 +354,7 @@ Thus exhorted by Kali, Pushkara went to Nala. And Dwapara also approached Pushka
 
 <details><summary>Ganguli</summary>
 
-Do thou inform the king of the Nishadhas that the citizens have come here, unable to bear the calamity that hath befallen their king conversant with virtue and wealth.' Thereupon Bhima's daughter, overwhelmed with grief and almost deprived of reason by it, spake unto Nala in choked accents, 'O king, the citizens with the councillors of state, urged by loyalty, stay at the gate desirous of beholding thee.
+I do not think, however, that in this the high-souled Naishadha is to blame, in as much as the king regarded not my words, being absorbed in play.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,7 +381,7 @@ Do thou inform the king of the Nishadhas that the citizens have come here, unabl
 
 <details><summary>Ganguli</summary>
 
-It behoveth thee to grant them an interview.'
+O Charioteer, I seek thy protection. Do my behest. My mind misgiveth me. The king may come to grief.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +414,11 @@ It behoveth thee to grant them an interview.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yoking Nala's favourite horses endued with the fleetness of the mind, do thou take these twins (my son and daughter) on the car and hie thou to Kundina.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,7 +458,7 @@ It behoveth thee to grant them an interview.'
 
 <details><summary>Ganguli</summary>
 
-But the king, possessed by Kali, uttered not a word in reply unto his queen of graceful glances, uttering thus her lamentations.
+Leaving the children there with my kindred as also the car and the horses, either stay thou there, or go to any other place as it listeth thee.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +480,11 @@ But the king, possessed by Kali, uttered not a word in reply unto his queen of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Varshneya, the charioteer of Nala, then reported in detail these words of Damayanti unto the chief officers of the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +510,11 @@ But the king, possessed by Kali, uttered not a word in reply unto his queen of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having settled (the matter) in consultation with them, and obtaining their assent, O mighty monarch, the charioteer started for Vidarbha, taking the children on that car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,7 +550,7 @@ But the king, possessed by Kali, uttered not a word in reply unto his queen of g
 
 <details><summary>Ganguli</summary>
 
-And at this, those councillors of state as also the citizens, afflicted with grief and shame, returned to their homes, saying, 'He liveth not.' And, O Yudhishthira, it was thus that Nala and Pushkara gambled together for many months, the virtuous Nala being always worsted.'"
+And leaving there the boy Indrasena and the girl Indrasena, as also that best of cars and those steeds, the charioteer, with a sad heart grieving for Nala, bade farewell unto Bhima. And wandering for some time, he arrived at the city of Ayodhya.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +579,11 @@ And at this, those councillors of state as also the citizens, afflicted with gri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there he appeared with a sorrowful heart before king Rituparna, and entered the service of that monarch as charioteer."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

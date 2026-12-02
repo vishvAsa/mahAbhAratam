@@ -39,6 +39,13 @@ title_full = "078 देवयानी और शर्मिष्ठाका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'The dwellers in heaven became exceedingly glad in welcoming Kacha who had mastered the wonderful science. And, O bull of Bharata's race, the celestials then learnt that science from Kacha and considered their object already achieved. And assembling together, they spoke unto him of a hundred sacrifices, saying, 'The time hath come for showing prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतविद्ये कचे प्राप्ते हृष्टरूपा दिवौकसः।  
@@ -64,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slay thy foes, O Purandara!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एव समागम्य शतक्रतुमथाब्रुवन्।  
@@ -83,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus addressed, Maghavat, then accompanied by the celestials, set out, saying, 'So be it.' But on his way he saw a number of damsels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,7 +128,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-(Sambhava Parva continued)
+These maidens were sporting in a lake in the gardens of the Gandharva Chitraratha. Changing himself into wind, he soon mixed up the garments of those maidens which they had laid on the bank. A little while after, the maidens, getting up from the water, approached their garments that had, indeed, got mixed up with one another.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,7 +160,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-"Sukra continued, 'Know, then, O Devayani, that he that mindeth not the evil speeches of others, conquereth everything! The wise say that he is a true charioteer who without slackening holdeth tightly the reins of his horses. He, therefore, is the true man that subdueth, without indulging in his rising wrath.
+And it so happened that from the intermingled heap, the garments of Devayani were appropriated by Sarmishtha, the daughter of Vrishaparvan, from ignorance that it was not hers.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,9 +193,9 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–8)</summary>
+<details><summary>Ganguli</summary>
 
-Know thou, O Devayani, that by him is everything conquered, who calmly subdueth his rising anger.
+And, O king, thereupon, between them, Devayani and Sarmishtha, then ensued a dispute. And Devayani said, 'O daughter of the Asura (chief), why dost thou take my attire, being, as thou art, my disciple?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,9 +263,9 @@ _देवयानी बोली—_ अरी दानवकी बेट�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 9–10)</summary>
+<details><summary>Ganguli</summary>
 
-He is regarded as a man who by having recourse to forgiveness, shaketh off his rising anger like a snake casting off its slough He that suppresseth his anger, he that regardeth not the evil speeches of others, he that becometh not angry, though there be cause, certainly acquireth the four objects for which we live (viz., virtue, profit, desire, and salvation) Between him that performeth without fatigue sacrifices every month for a hundred years, and him that never feeleth angry at anything, he that feeleth not wrath is certainly the higher. Boys and girls, unable to distinguish between right and wrong, quarrel with each other. The wise never imitate them.'
+As thou art destitute of good behaviour, nothing good can happen to thee!' Sarmishtha, however, quickly replied, 'Thy father occupying a lower seat, always adoreth with downcast looks, like a hired chanter of praises, my father, whether he sitteth at his ease or reclineth at full length! Thou art the daughter of one that chanteth the praises of others, of one that accepteth alms. I am the daughter of one who is adored, of one who bestoweth alms instead of ever accepting them! Beggar-woman as thou art, thou art free to strike thy breast, to use ill words, to vow enmity to me, to give way to thy wrath. Acceptress of alms, thou weepest tears of anger in vain!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +297,11 @@ _शर्मिष्ठाने कहा—_ अरी! मेरे पि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If so minded, I can harm thee, but thou canst not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,9 +363,11 @@ _शर्मिष्ठाने कहा—_ अरी! मेरे पि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–19)</summary>
+<details><summary>Ganguli</summary>
 
-Devayani, on hearing this speech of her father, said, 'O father, I know, also what the difference is between anger and forgiveness as regards the power of each.
+Thou desirest to quarrel. But know thou that I do not reckon thee as my equal!'
+
+"Vaisampayana continued, 'Hearing these words, Devayani became exceedingly angry and began to pull at her clothes. Sarmishtha thereupon threw her into a well and went home. Indeed, the wicked Sarmishtha believing that Devayani was dead, bent her steps home-wards in a wrathful mood.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"After Sarmishtha had left, Yayati the son of Nahusha soon came to that spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +462,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king had been out a-hunting. The couple of horses harnessed to his car and the other single horse with him were all fatigued. And the king himself was thirsty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श राजा तां तत्र कन्यामग्निशिखामिव।  
@@ -478,6 +512,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Nahusha saw a well that was by. And he saw that it was dry. But in looking down into it, he saw a maiden who in splendour was like a blazing fire. And beholding her within it, the blessed king addressed that girl of the complexion of the celestials, soothing her with sweet words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +582,11 @@ _देवयानी बोली—_ जो देवताओंद्वा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he said, 'Who art thou, O fair one, of nails bright as burnished copper, and with ear-rings decked with celestial gems?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (पृच्छसे मां कस्त्वमसि रूपवीर्यबलान्वितः।  
@@ -592,7 +636,7 @@ _ययातिने कहा—_ भद्रे! मैं राजा न
 
 <details><summary>Ganguli</summary>
 
-But when a disciple behaveth disrespectfully, he should never be forgiven by the preceptor if the latter is really desirous of benefiting the former.
+Thou seemest to be greatly perturbed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -638,11 +682,6 @@ But when a disciple behaveth disrespectfully, he should never be forgiven by the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Therefore, I do not desire to live any longer in a country where evil behaviour is at a premium.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou weep in affliction?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मद्वचनादद्य मां नेच्छसि नराधिप।  
@@ -723,9 +767,13 @@ _देवयानी बोली—_ नरेश्वर! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 24–34)</summary>
+<details><summary>Ganguli</summary>
 
-The wise man desirous of good, should not dwell among those sinfully inclined men who always speak ill of good behaviour and high birth. But there should one live,--indeed, that hath been said to be the best of dwelling places,--where good behaviour and purity of birth are known and respected.
+How, indeed, hast thou fallen into this well covered with creepers and long grass? And, O slender-waisted girl, answer me truly whose daughter thou art.
+
+"Devayani then replied, 'I am the daughter of Sukra who brings back into life the Asuras slain by the gods. He doth not know what hath befallen me. This is my right hand, O king, with nails bright as burnished copper. Thou art well-born; I ask thee, to take and raise me up! I know thou art of good behaviour, of great prowess, and of wide fame! It behoveth thee, therefore, to raise me from this well.'
+
+"Vaisampayana continued, 'King Yayati, learning that she was a Brahmana's daughter, raised her from that well by catching hold of her right hand.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +813,11 @@ The wise man desirous of good, should not dwell among those sinfully inclined me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the monarch promptly raising her from the pit and squinting to her tapering thighs, sweetly and courteously returned to his capital.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +889,15 @@ _देवयानीने कहा—_ घूर्णिके! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When the son of Nahusha had gone away, Devayani of faultless features, afflicted with grief, then spoke unto her maid, Ghurnika by name, who met her then. And she said, 'O Ghurnika, go thou quickly and speak to my father without loss of time of everything as it hath happened. I shall not now enter the city of Vrishaparvan.'
+
+"Vaisampayana continued, 'Ghurnika, thus commanded, repaired quickly to the mansion, of the Asura chief, where she saw Kavya and spoke unto him with her perception dimmed by anger. And she said, 'I tell thee, O great Brahmana, that Devayani hath been ill-used, O fortunate one, in the forest by Sarmishtha, the daughter of Vrishaparvan.' And Kavya, hearing that his daughter had been ill-used by Sarmishtha speedily went out with a heavy heart, seeking her in the woods. And when he found her in the woods, he clasped her with affection and spoke unto her with voice choked with grief, 'O daughter, the weal or woe that befalleth people is always due to their own faults. Thou hast therefore some fault, I ween, which hath been expiated thus.' Hearing this Devayani replied, 'Be it a penalty or not, listen to me with attention. O, hear that all Sarmishtha, the daughter of Vrishaparvan, hath said unto me. Really hath she said that thou art only the hired chanter of the praises of the Asura king! Even thus hath she--that Sarmishtha, Vrishaparvan's daughter,--spoken to me, with reddened eyes, these piercing and cruel words, 'Thou art the daughter of one that ever chanteth for hire the praises of others, of one that asketh for charities, of one that accepteth alms; whereas I am the daughter of one that receiveth adorations, of one that giveth, of one that never accepteth anything as gift!' These have been the words repeatedly spoken unto me by the proud Sarmishtha, the daughter of Vrishaparvan, with eyes red with anger. If, O father, I am really the daughter of a hired chanter of praises, of one that accepteth gifts, I must offer my adorations in the hope of obtaining her grace! Oh, of this I have already told her!'
+
+"Sukra replied, 'Thou art, O Devayani, no daughter of a hired adorer, of one that asketh for alms and accepteth gifts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +989,11 @@ _देवयानी बोली—_ पिताजी! मुझे अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the daughter of one that adores none, but of one that is adored by all!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शर्मिष्ठया यदुक्तास्मि दुहित्रा वृषपर्वणः।  
@@ -946,6 +1013,11 @@ _देवयानी बोली—_ पिताजी! मुझे अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrishaparvan himself knoweth it, and Indra, and king Yayati too.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,9 +1064,9 @@ _देवयानी बोली—_ पिताजी! मुझे अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 35–37)</summary>
+<details><summary>Ganguli</summary>
 
-The cruel words uttered by Vrishaparvan's daughter burn my heart even as men, desirous of kindling a fire, burn the dry fuel.
+That inconceivable Brahma, that unopposable Godhead, is my strength!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1022,6 +1094,11 @@ The cruel words uttered by Vrishaparvan's daughter burn my heart even as men, de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The self-create, himself, gratified by me, hath said that I am for aye the lord of that which is in all things on Earth or in Heaven! I tell thee truly that it is I who pour rain for the good of creatures and who nourish the annual plants that sustain all living things!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यहं स्तुवतस्तात दुहिता प्रतिगृह्णतः।  
@@ -1046,6 +1123,11 @@ The cruel words uttered by Vrishaparvan's daughter burn my heart even as men, de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'It was by such sweet words of excellent import that the father endeavoured to pacify his daughter afflicted with woe and oppressed by anger.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,11 +1173,6 @@ _शुक्राचार्यने कहा—_ देवयानी! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 38–39)</summary>
-
-I do not think anything more miserable for a man in the three worlds than to adore one's enemies blessed with good fortune, himself possessing none.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,11 +1231,6 @@ I do not think anything more miserable for a man in the three worlds than to ado
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 40–41)</summary>
-
-It hath been indeed said by the learned that for such a man even death would be better.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -37,6 +37,11 @@ title_full = "180 पुलस्त्य आदि महर्षियों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स विप्रर्षिर्वसिष्ठेन महात्मना।  
@@ -87,11 +92,6 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And the son of Saktri, like the Sun just emerging from the clouds, illuminated the whole firmament by that stainless sacrifice of his into which large were the libations poured of clarified butter.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृद्धांश्च बालांश्च राक्षसान् स महामुनिः।  
@@ -111,11 +111,6 @@ And the son of Saktri, like the Sun just emerging from the clouds, illuminated t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 4–7)</summary>
-
-Then Vasishtha and the other Rishis regarded that Muni blazing with his own energy as if he were the second Sun.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +162,11 @@ Then Vasishtha and the other Rishis regarded that Muni blazing with his own ener
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Saktri, like the Sun just emerging from the clouds, illuminated the whole firmament by that stainless sacrifice of his into which large were the libations poured of clarified butter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन यज्ञेन शुभ्रेण हूयमानेन शक्तिजः।  
@@ -191,6 +191,11 @@ Then Vasishtha and the other Rishis regarded that Muni blazing with his own ener
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vasishtha and the other Rishis regarded that Muni blazing with his own energy as if he were the second Sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,7 +277,7 @@ And there also came, O thou slayer of all foes, Pulastya and Pulaha, and Kratu t
 
 And, O thou bull of the Bharata race, Pulastya then, seeing that many Rakshasas had already been slain, told these words unto Parasara that oppressor of all enemies:
 
-'There is no obstruction, I hope, to this sacrifice of thine, O child! Takest thou any pleasure, O child, in this slaughter of even all those innocent Rakshasas that know nothing of thy father's death. It behoveth thee not to destroy any creatures thus. This, O child, is not the occupation of a Brahmana devoted to asceticism. Peace is the highest virtue. Therefore, O Parasara, establish thou peace. How hast thou, O Parasara, being so superior, engaged thyself in such a sinful practice?
+'There is no obstruction, I hope, to this sacrifice of thine, O child!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,9 +300,9 @@ And, O thou bull of the Bharata race, Pulastya then, seeing that many Rakshasas 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 11–12)</summary>
+<details><summary>Ganguli</summary>
 
-It behoveth not thee to transgress against Saktri himself who was well-acquainted with all rules of morality.
+Takest thou any pleasure, O child, in this slaughter of even all those innocent Rakshasas that know nothing of thy father's death.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +330,11 @@ It behoveth not thee to transgress against Saktri himself who was well-acquainte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to destroy any creatures thus. This, O child, is not the occupation of a Brahmana devoted to asceticism. Peace is the highest virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजोच्छेदमिमं मह्यं न हि कर्तुं त्वमर्हसि।  
@@ -351,9 +361,9 @@ It behoveth not thee to transgress against Saktri himself who was well-acquainte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 13–14)</summary>
+<details><summary>Ganguli</summary>
 
-It behoveth not thee to extirpate any creatures.
+Therefore, O Parasara, establish thou peace. How hast thou, O Parasara, being so superior, engaged thyself in such a sinful practice?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +390,11 @@ It behoveth not thee to extirpate any creatures.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth not thee to transgress against Saktri himself who was well-acquainted with all rules of morality. It behoveth not thee to extirpate any creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,7 +615,7 @@ _गन्धर्व कहता है—_ अर्जुन! पुलस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 22–23)</summary>
+<details><summary>Ganguli</summary>
 
 And the Rishi cast the fire that he had ignited for the purpose of the Rakshasas' sacrifice into the deep woods on the north of the Himavat. And that fire may be seen to this day consuming Rakshasas and trees and stones in all seasons.'"
 </details>

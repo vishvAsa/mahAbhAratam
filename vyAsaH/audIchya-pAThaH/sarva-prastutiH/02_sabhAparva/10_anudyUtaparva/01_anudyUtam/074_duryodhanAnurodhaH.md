@@ -52,6 +52,11 @@ title_full = "074 दुर्योधनका धृतराष्ट्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said,--"How did the sons of Dhritarashtra feel, when they came to know that the Pandavas had, with Dhritarashtra's leave, left Hastinapore with all their wealth and jewels?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातांस्तान् विदित्वा सरत्नधनसंचयान् ।  
@@ -86,7 +91,7 @@ _जनमेजयने पूछा—_ ब्रह्मन्! जब क�
 
 <details><summary>Ganguli (vv. 2–4)</summary>
 
-Vaisampayana said,--"O king, learning that the Pandavas had been commanded by the wise Dhritarashtra to return to their capital, Dussasana went without loss of time unto his brother. And, O bull of the Bharata race, having arrived before Duryodhana with his counsellor, the prince, afflicted with grief, began to say,--'Ye mighty warriors, that which we had won after so much trouble, the old man (our father) hath thrown away. Know ye that he hath made over the whole of that wealth to the foes.
+Vaisampayana said,--"O king, learning that the Pandavas had been commanded by the wise Dhritarashtra to return to their capital, Dussasana went without loss of time unto his brother. And, O bull of the Bharata race, having arrived before Duryodhana with his counsellor, the prince, afflicted with grief, began to say,--'Ye mighty warriors, that which we had won after so much trouble, the old man (our father) hath thrown away.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,9 +164,9 @@ _दुःशासनने कहा—_ महारथियो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 5–20)</summary>
+<details><summary>Ganguli (vv. 5–14)</summary>
 
-At these words, Duryodhana and Karna and Sakuni, the son of Suvala, all of whom were guided by vanity, united together, and desirous of counteracting the sons of Pandu, approaching in haste saw privately the wise king Dhritarashtra--the son of Vichitravirya and spake unto him these pleasing and artful words. Duryodhana said,--
+Know ye that he hath made over the whole of that wealth to the foes. At these words, Duryodhana and Karna and Sakuni, the son of Suvala, all of whom were guided by vanity, united together, and desirous of counteracting the sons of Pandu, approaching in haste saw privately the wise king Dhritarashtra--the son of Vichitravirya and spake unto him these pleasing and artful words. Duryodhana said,--
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,11 +246,6 @@ _दुर्योधन बोला—_ पिताजी! संसार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–22)</summary>
-
-'Hast thou not heard, O king, what the learned Vrihaspati the preceptor of the celestials, said in course of counselling Sakra about mortals and politics?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा पार्थिवान् सर्वान् क्रुद्धान् पार्थो महाबलः॥  
@@ -293,11 +293,6 @@ _दुर्योधन बोला—_ पिताजी! संसार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 23–26)</summary>
-
-Even these, O slayer of foes, were the words of Vrihaspati, 'Those enemies that always do wrong by stratagem or force, should be slain by every means.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,11 +383,6 @@ Even these, O slayer of foes, were the words of Vrihaspati, 'Those enemies that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-If, therefore, with the wealth of the Pandavas, we gratify the kings of the earth and then fight with the sons of Pandu, what reverses can overtake us?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः श्रुत्वा महेन्द्रस्तं मेघांस्तान् संदिदेश ह।  
@@ -412,11 +402,6 @@ If, therefore, with the wealth of the Pandavas, we gratify the kings of the eart
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-When one hath placed on the neck and back of venomous snakes full of wrath for encompassing his destruction, is it possible for him to take them off? Equipped with weapon and seated on their cars, the angry sons of Pandu like wrathful and venomous snakes will assuredly annihilate us, O father. Even now Arjuna proceedeth, encased in mail and furnished with his couple of quivers, frequently taking up the Gandiva and breathing hard and casting angry glances around.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,7 +426,7 @@ When one hath placed on the neck and back of venomous snakes full of wrath for e
 
 <details><summary>Ganguli</summary>
 
-It hath (also) been heard by us that Vrikodara, hastily ordering his car to be made ready and riding on it, is proceeding along, frequently whirling his heavy mace. Nakula also is going along, with the sword in his grasp and the semi-circular shield in his hand. And Sahadeva and the king (Yudhishthira) have made signs clearly testifying to their intentions.
+'Hast thou not heard, O king, what the learned Vrihaspati the preceptor of the celestials, said in course of counselling Sakra about mortals and politics?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,9 +453,9 @@ It hath (also) been heard by us that Vrikodara, hastily ordering his car to be m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 30–37)</summary>
+<details><summary>Ganguli (vv. 16–19)</summary>
 
-Having ascended their cars that are full of all kinds of arms, they are whipping their horses (for going to Khandava soon) and assembling their forces.
+Even these, O slayer of foes, were the words of Vrihaspati, 'Those enemies that always do wrong by stratagem or force, should be slain by every means.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +547,11 @@ Having ascended their cars that are full of all kinds of arms, they are whipping
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 20–30)</summary>
+
+If, therefore, with the wealth of the Pandavas, we gratify the kings of the earth and then fight with the sons of Pandu, what reverses can overtake us? When one hath placed on the neck and back of venomous snakes full of wrath for encompassing his destruction, is it possible for him to take them off? Equipped with weapon and seated on their cars, the angry sons of Pandu like wrathful and venomous snakes will assuredly annihilate us, O father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवगणाः सर्वे बीभत्सुं सपुरंदराः।  
@@ -641,11 +631,6 @@ Having ascended their cars that are full of all kinds of arms, they are whipping
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 38–41)</summary>
-
-Persecuted thus by us they are incapable of forgiving us those injuries.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,11 +721,6 @@ Persecuted thus by us they are incapable of forgiving us those injuries.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 42–48)</summary>
-
-Who is there among them that will forgive that insult to Draupadi?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपादाय तु पाणिभ्यामङ्गदं नाम पर्वतम्।  
@@ -808,6 +788,11 @@ Who is there among them that will forgive that insult to Draupadi?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 31–32)</summary>
+
+Even now Arjuna proceedeth, encased in mail and furnished with his couple of quivers, frequently taking up the Gandiva and breathing hard and casting angry glances around. It hath (also) been heard by us that Vrikodara, hastily ordering his car to be made ready and riding on it, is proceeding along, frequently whirling his heavy mace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थः शरैर्हत्वा यक्षराक्षसपन्नगान्।  
@@ -863,6 +848,11 @@ Who is there among them that will forgive that insult to Draupadi?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 33–34)</summary>
+
+Nakula also is going along, with the sword in his grasp and the semi-circular shield in his hand. And Sahadeva and the king (Yudhishthira) have made signs clearly testifying to their intentions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयोऽपि शृणु राजेन्द्र पार्थो गत्वोत्तरां दिशम्।  
@@ -911,9 +901,9 @@ Who is there among them that will forgive that insult to Draupadi?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 49–53)</summary>
+<details><summary>Ganguli (vv. 35–36)</summary>
 
-Blest be thou.
+Having ascended their cars that are full of all kinds of arms, they are whipping their horses (for going to Khandava soon) and assembling their forces.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -961,6 +951,11 @@ Blest be thou.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 37–38)</summary>
+
+Persecuted thus by us they are incapable of forgiving us those injuries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहे गृहे च पश्यामि तात पार्थमहं सदा।  
@@ -1003,6 +998,11 @@ Blest be thou.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there among them that will forgive that insult to Draupadi? Blest be thou.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकारादीनि नामानि अर्जुनत्रस्तचेतसः ।  
@@ -1025,9 +1025,9 @@ Blest be thou.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 54–57)</summary>
+<details><summary>Ganguli (vv. 40–41)</summary>
 
-We will again gamble with the son of Pandu for sending them to exile. O bull among men, we are competent to bring them thus under our sway. Dressed in skins, either we or they defeated at dice, shall repair to the woods for twelve years. The thirteenth year shall have to be spent in some inhabited country unrecognised; and, if recognised, an exile for another twelve years shall be the consequence. Either we or they shall live so. Let the play begin, casting the dice, let the sons of Pandu once more play.
+We will again gamble with the son of Pandu for sending them to exile.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1082,6 +1082,11 @@ We will again gamble with the son of Pandu for sending them to exile. O bull amo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull among men, we are competent to bring them thus under our sway.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1142,11 +1147,6 @@ _दुर्योधन बोला—_ कुरुश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O bull of the Bharata race, O king, even this is our highest duty.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1252,6 +1252,11 @@ _दुर्योधन बोला—_ राजन्! देवगुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+Dressed in skins, either we or they defeated at dice, shall repair to the woods for twelve years. The thirteenth year shall have to be spent in some inhabited country unrecognised; and, if recognised, an exile for another twelve years shall be the consequence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं पाण्डवधनैः सर्वान् सम्पूज्य पार्थिवान्।  
@@ -1302,6 +1307,11 @@ _दुर्योधन बोला—_ राजन्! देवगुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–13)</summary>
+
+Either we or they shall live so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1360,6 +1370,11 @@ _दुर्योधन बोला—_ राजन्! देवगुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the play begin, casting the dice, let the sons of Pandu once more play.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः खड्‌गमादाय चर्म चाप्यर्धचन्द्रवत्।  
@@ -1390,6 +1405,11 @@ _दुर्योधन बोला—_ राजन्! देवगुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–20)</summary>
+
+O bull of the Bharata race, O king, even this is our highest duty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,11 @@ title_full = "057 विदुर और धृतराष्ट्रकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"King Dhritarashtra, ascertaining the inclinations of his son and knowing that Fate is inevitable, did what I have said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मतमाज्ञाय पुत्रस्य धृतराष्ट्रो नराधिपः।  
@@ -55,7 +60,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-Vaisampayana said,--"Vidura then, thus commanded against his will by king Dhritarashtra, set out, with the help of horses of high mettle and endued with great speed and strength, and quiet and patient, for the abode of the wise sons of Pandu. Possessed of great intelligence, Vidura proceeded by the way leading to the capital of the Pandavas.
+Vidura, however, that foremost of intelligent men, approved not his brother's words and spoke thus, 'I approve not, O king, of this command of thine. Do not act so.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +89,11 @@ Vaisampayana said,--"Vidura then, thus commanded against his will by king Dhrita
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I fear, this will bring about the destruction of our race. When thy sons lose their unity, dissension will certainly ensue amongst them. This I apprehend, O king, from this match at dice.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +136,11 @@ _विदुर बोले—_ महराज! मैं आपके इस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'If Fate be not hostile, this quarrel will not certainly grieve me. The whole universe moveth at the will of its Creator, under the controlling influence of Fate. It is not free.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेह क्षत्तः कलहस्तप्स्यते मां  
@@ -155,7 +170,7 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 
 <details><summary>Ganguli</summary>
 
-And having arrived at the city of king Yudhishthira, he entered it and proceeded towards the palace, worshipped by numberless Brahmanas.
+Therefore, O Vidura, going unto king Yudhishthira at my command, bring thou soon that invincible son of Kunti.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

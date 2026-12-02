@@ -31,6 +31,11 @@ title_full = "055 अभिमन्यु और अर्जुनका प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "When the forenoon of that day had passed away, O Bharata, and when the destruction of cars, elephants, steeds, foot-soldiers and horse-soldiers, proceeded on, the prince of Panchala engaged himself in battle with these three mighty car-warriors, viz., Drona's son, Salya, and the high-souled Kripa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतपूर्वाह्णभूयिष्ठे तस्मिन्नहनि भारत ।  
@@ -58,6 +63,11 @@ _संजय कहते हैं—_ भारत! उस दूसरे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty heir of Panchala's king with many sharp shafts, slew the steeds of Drona's son that were celebrated over all the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स लोकविदितानश्वान् निजघान महाबलः।  
@@ -78,6 +88,11 @@ _संजय कहते हैं—_ भारत! उस दूसरे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived then of his animals, Drona's son quickly getting up on Salya's car, showered his shafts on the hair of the Panchala king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शल्यरथं तूर्णमास्थाय हतवाहनः।  
@@ -97,6 +112,11 @@ _संजय कहते हैं—_ भारत! उस दूसरे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Dhrishtadyumna engaged in battle with Drona's son, the son of Subhadra, O Bharata, quickly came up scattering his sharp arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _संजय कहते हैं—_ भारत! उस दूसरे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, he pierced Salya with five and twenty, and Kripa with nine arrows, and Aswatthaman with eight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शल्यं पञ्चविंशत्या कृपं च नवभिः शरैः।  
@@ -143,6 +168,11 @@ _संजय कहते हैं—_ भारत! उस दूसरे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona's son, however, quickly pierced Arjuna's son with many winged arrows, and Salya pierced him with twelve, and Kripa with three sharp arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,7 +202,7 @@ _संजय कहते हैं—_ भारत! उस दूसरे �
 
 <details><summary>Ganguli</summary>
 
-Having said this, the long-armed grandson of Sini, that chastiser of foes, quickly getting upon his car, embraced the son of Pandu.
+Thy grandson Lakshmana then, beholding Subhadra's son engaged in battle, rushed at him, excited with rage. And the battle commenced between them.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +225,11 @@ Having said this, the long-armed grandson of Sini, that chastiser of foes, quick
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Duryodhana, excited with rage, pierced Subhadra's son with sharp shafts in that combat. And that (feat), O king, seemed highly wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दौर्योधनिः सुसंक्रुद्धः सौभद्रं परवीरहा।  
@@ -214,6 +249,11 @@ Having said this, the long-armed grandson of Sini, that chastiser of foes, quick
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The light-handed Abhimanyu then, O bull of Bharata's race, excited with rage, quickly pierced his cousin with five hundred arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +281,11 @@ Having said this, the long-armed grandson of Sini, that chastiser of foes, quick
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Lakshmana also, with his shafts, then cut off his (cousin's) bow-staff at the middle, at which, O monarch, all the people sent forth a loud shout.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्ष्मणोऽपि पुनस्तस्य धनुश्चिच्छेद पत्रिणा।  
@@ -263,7 +308,7 @@ Having said this, the long-armed grandson of Sini, that chastiser of foes, quick
 
 <details><summary>Ganguli</summary>
 
-And then that mighty car-warrior, coming back to his own car, began to slay thy troops excited with rage and strengthening (the hands of) Bhima.
+Then that slayer of hostile heroes, the son of Subhadra, leaving aside that broken bow, took up another that was beautiful and tougher.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +331,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thereupon those two bulls among men, thus engaged in combat and desirous of counteracting each other's feats, pierced each other with sharp shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तत्र समरे युक्तौ कृतप्रतिकृतैषिणौ।  
@@ -305,6 +355,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Duryodhana then, O monarch, beholding his mighty son thus afflicted by thy grandson (Abhimanyu), proceeded to that spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +381,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when thy son turned (towards that spot), all the kings surrounded the son of Arjuna on every side with crowds of cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनिवृत्ते तव सुते सर्व एव जनाधिपाः।  
@@ -345,6 +405,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Incapable of being defeated in battle and equal in prowess unto Krishna himself, that hero, O king, thus surrounded by those heroes, was not agitated in the least.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +437,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya, beholding Subhadra's son engaged in battle, rushed to that spot, excited with wrath, desirous of rescuing his own son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रमथ संसकं दृष्ट्‌वा तत्र धनंजयः।  
@@ -397,6 +467,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon the kings (on the Kuru side), headed by Bhishma and Drona and with cars, elephants and steeds, rushed impetuously at Savyasachin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +542,13 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then a thick earthly dust, suddenly raised by foot-soldiers and steeds and cars and cavalry troopers, covering the sky appeared on the view. And those thousands of elephants and hundreds of kings, when they came within reach of Arjuna's arrows, were all unable to make any further advance. And all creatures there set up loud wails, and the points of the compass became dark.
+
+And then the transgression of the Kurus assumed a fierce and dreadful aspect as regards its consequences. Neither the welkin, nor the cardinal points of the compass nor the earth, nor the sun, could be distinguished, O best of men, in consequence of the arrows shot by Kiritin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूणां चानयस्तीव्रः समदृश्यत दारुणः ॥ २१ ॥  
@@ -496,6 +578,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many were the elephants there deprived of the standards (on their backs), and many car-warriors also, deprived of their steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सादिता रथनागाश्च हताश्वा रथिनो रणे।  
@@ -515,6 +602,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some leaders of car divisions were seen wandering, having abandoned their cars. And other car-warriors, deprived of their cars, were seen to wander hither and thither, weapon in hand and their arms graced with Angadas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +634,13 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And riders of steeds abandoning their steeds and of elephants abandoning their elephants from fear of Arjuna, O king, fled away in all directions. And kings were seen felled or falling from cars and elephants and steeds in consequence of Arjuna's shafts. And Arjuna, assuming a fierce countenance, cut off with his terrible shafts, the upraised arms of warriors, mace in grasp, and arms bearing swords, O king, or darts, or quivers, or shafts, or bows, or hooks, or standards, all over the field.
+
+And spiked maces broken in fragments, and mallets, O sire, and bearded darts, and short arrows, and swords also, in that battle, and sharp-edged battle-axes, and lances, O Bharata, and shields broken into pieces, and coats of mail also, O king, and standards, and weapons of all kinds thrown away and umbrellas furnished with golden staves, and iron hooks also, O Bharata, and goads and whips, and traces also, O sire, were seen strewn over the field of battle in heaps. There was no man in thy army, O sire, who could advance against the heroic Arjuna in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयारोहा हयांस्त्यक्त्वा गजारोहाश्च दन्तिनः।  
@@ -561,6 +660,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whoever, O king, advanced against Pritha's son in battle, pierced by sharp shafts was despatched to the other world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +687,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When all these combatants of thine broke had fled away, Arjuna and Vasudeva blew their excellent conches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +720,11 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy sire Devavrata then, beholding the (Kuru) host routed, smilingly addressed the heroic son of Bharadwaja in the battle and said, "This mighty and heroic son of Pandu, viz., Dhananjaya, accompanied by Krishna, is dealing with (our) troops as he alone is competent to deal with them. He is incapable of being vanquished in battle today by any means, judging by his form that we see now so like unto that of the Destroyer himself at the end of the Yuga. This vast host again (of ours) is incapable of being rallied.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,6 +791,13 @@ And then that mighty car-warrior, coming back to his own car, began to slay thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, looking at one another, our troops are flying away. Yon Sun, robbing in every way the vision of the whole world, is about to reach that best of mountains called Asta.
+
+For this, O bull among men, I think that the hour is come for the withdrawal (of the army). The warriors, who have all been tired and struck with panic, will never fight. Having said this unto Drona that best of preceptors, Bhishma, that mighty car-warrior, caused thy army to be withdrawn. And then when the sun set, the withdrawal of both thy army and theirs took place, O sire, and twilight set in."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

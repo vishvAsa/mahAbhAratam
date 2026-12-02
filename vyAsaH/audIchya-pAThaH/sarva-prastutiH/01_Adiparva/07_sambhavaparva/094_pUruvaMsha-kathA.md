@@ -155,7 +155,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! त�
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Then Bhishma and Kunti with their friends celebrated the Sraddha of the deceased monarch, and offered the Pinda.
+"Janamejaya said, 'O adorable one, I desire to hear the histories of those kings who were descended from Puru. O tell me of each as he was possessed of prowess and achievements. I have, indeed, heard that in Puru's line there was not a single one who was wanting in good behaviour and prowess, or who was without sons. O thou of ascetic wealth, I desire to hear the histories in detail of those famous monarchs endued with learning and all accomplishments.'
+
+"Vaisampayana said, 'Asked by thee, I shall tell thee all about the heroic-kings in Puru's line, all equal unto Indra in prowess, possessing great affluence and commanding the respect of all for their accomplishments.
+
+"Puru had by his wife Paushti three sons, Pravira, Iswara, and Raudraswa, all of whom were mighty car-warriors. Amongst them, Pravira was the perpetuator of the dynasty.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,9 +184,7 @@ _वैशम्पायनजीने कहा—_ जनमेजय! त�
 
 <details><summary>Ganguli</summary>
 
-And they feasted the Kauravas and thousands of Brahmanas unto whom they also gave gems and lands. Then the citizens returned to Hastinapura with the sons of Pandu, now that they had been cleansed from the impurity incident to the demise of their father. All then fell to weeping for the departed king. It seemed as if they had lost one of their own kin.
-
-"When the Sraddha had been celebrated in the manner mentioned above, the venerable Vyasa, seeing all the subjects sunk in grief, said one day to his mother Satyavati, 'Mother, our days of happiness have gone by and days of calamity have succeeded. Sin beginneth to increase day by day. The world hath got old. The empire of the Kauravas will no longer endure because of wrong and oppression. Go thou then into the forest, and devote thyself to contemplation through Yoga. Henceforth society will be filled with deceit and wrong. Good work will cease.
+Pravira had by his wife Suraseni a son named Manasyu. And the latter of eyes like lotus-petals had his sway over the whole Earth bounded by the four seas. And Manasyu had for his wife Sauviri.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +212,11 @@ And they feasted the Kauravas and thousands of Brahmanas unto whom they also gav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he begat upon her three sons called Sakta, Sahana, and Vagmi. And they were heroes in battle and mighty car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तः संहननो वाग्मी सौवीरीतनयास्त्रयः।  
@@ -234,7 +241,7 @@ And they feasted the Kauravas and thousands of Brahmanas unto whom they also gav
 
 <details><summary>Ganguli</summary>
 
-Do not witness the annihilation of thy race, in thy old age.'
+The intelligent and virtuous Kaudraswa begat upon the Apsara Misrakesi ten sons who were all great bowmen. And they all grew up into heroes, performing numerous sacrifices in honour of the gods. And they all had sons, were learned in all branches of knowledge and ever devoted to virtue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,7 +278,7 @@ Do not witness the annihilation of thy race, in thy old age.'
 
 <details><summary>Ganguli</summary>
 
-"Acquiescing in the words of Vyasa, Satyavati entered the inner apartments and addressed her daughter-in-law, saying, 'O Ambika, I hear that in consequence of the deeds of your grandsons, this Bharata dynasty and its subjects will perish. If thou permit, I would go to the forest with Kausalya, so grieved at the loss of her son.' O king, saying this the queen, taking the permission of Bhishma also, went to the forest. And arriving there with her two daughters-in-law, she became engaged in profound contemplation, and in good time leaving her body ascended to heaven.'
+They are Richeyu, and Kaksreyu and Vrikeyu of great prowess; Sthandileyu, and Vaneyu, and Jaleyu of great fame; Tejeyu of great strength and intelligence; and Satyeyu of the prowess of Indra; Dharmeyu, and Sannateyu the tenth of the prowess of the celestials.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +313,11 @@ Do not witness the annihilation of thy race, in thy old age.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst them all, Richeyu became the sole monarch of the whole earth and was known by the name of Anadhrishti. And in prowess he was like unto Vasava amongst the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाधृष्टिरभूत् तेषां विद्वान् भुवि तथैकराट्।  
@@ -328,7 +340,7 @@ Do not witness the annihilation of thy race, in thy old age.'
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'Then the sons of king Pandu, having gone through all the purifying rites prescribed in the Vedas, began to grow up in princely style in the home of their father.
+And Anadhristi had a son of the name of Matinara who became a famous and virtuous king and performed the Rajasuya and the horse-sacrifice.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,7 +365,9 @@ Do not witness the annihilation of thy race, in thy old age.'
 
 <details><summary>Ganguli</summary>
 
-Whenever they were engaged in play with the sons of Dhritarashtra, their superiority of strength became marked. In speed, in striking the objects aimed at, in consuming articles of food, and scattering dust, Bhimasena beat all the sons of Dhritarashtra. The son of the Wind-god pulled them by the hair and made them fight with one another, laughing all the while.
+And Matinara had four sons of immeasurable prowess, viz., Tansu, Mahan, Atiratha, and Druhyu of immeasurable glory.
+
+(Amongst them, Tansu of great prowess became the perpetrator of Puru's line).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,7 +392,7 @@ Whenever they were engaged in play with the sons of Dhritarashtra, their superio
 
 <details><summary>Ganguli</summary>
 
-And Vrikodara easily defeated those hundred and one children of great energy as if they were one instead of being a hundred and one.
+And he subjugated the whole earth and acquired great fame and splendour.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +415,11 @@ And Vrikodara easily defeated those hundred and one children of great energy as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Tansu begat a son of great prowess named Ilina. And he became the foremost of all conquerors and brought the whole world under his subjection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईलिनं तु सुतं तंसुर्जनयामास वीर्यवान्।  
@@ -421,6 +440,11 @@ And Vrikodara easily defeated those hundred and one children of great energy as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ilina begat upon his wife Rathantara five sons with Dushmanta at their head, all equal in might unto the five elements.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथन्तर्यां सुतान् पञ्च पञ्चभूतोपमांस्ततः।  
@@ -440,6 +464,11 @@ And Vrikodara easily defeated those hundred and one children of great energy as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They were Dushmanta, Sura, Bhima, Pravasu, and Vasu. And, O Janamejaya, the eldest of them, Dushmanta, became king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,7 +492,7 @@ And Vrikodara easily defeated those hundred and one children of great energy as 
 
 <details><summary>Ganguli</summary>
 
-The second Pandava used to seize them by the hair, and throwing them down, to drag them along the earth. By this, some had their knees broken, some their heads, and some their shoulders.
+And Dushmanta had by his wife Sakuntala an intelligent son named Bharata who became king. And Bharata gave his name to the race of which he was the founder. And it is from him that the fame of that dynasty hath spread so wide. And Bharata begat upon his three wives nine sons in all. But none of them were like their father and so Bharata was not at all pleased with them. Their mothers, therefore, became angry and slew them all.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,7 +523,7 @@ The second Pandava used to seize them by the hair, and throwing them down, to dr
 
 <details><summary>Ganguli</summary>
 
-That youth, sometimes holding ten of them, drowned them in water, till they were nearly dead.
+The procreation of children by Bharata, therefore, became vain.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,13 +545,6 @@ That youth, sometimes holding ten of them, drowned them in water, till they were
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-When the sons of Dhritarashtra got up to the boughs of a tree for plucking fruits, Bhima used to shake that tree, by striking it with his foot, so that down came the fruits and the fruitpluckers at the same time. In fact, those princes were no match for Bhima in pugilistic encounters, in speed, or in skill. Bhima used to make a display of his strength by thus tormenting them in childishness but not from malice.
-
-"Seeing these wonderful exhibitions of the might of Bhima, the powerful Duryodhana, the eldest son of Dhritarashtra, began to conceive hostility towards him.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +577,11 @@ When the sons of Dhritarashtra got up to the boughs of a tree for plucking fruit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The monarch then performed a great sacrifice and through the grace of Bharadwaja obtained a son named Bhumanyu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महद्भिः क्रतुभिरीजानो भरतस्तदा।  
@@ -577,7 +604,7 @@ When the sons of Dhritarashtra got up to the boughs of a tree for plucking fruit
 
 <details><summary>Ganguli</summary>
 
-And the wicked and unrighteous Duryodhana, through ignorance and ambition, prepared himself for an act of sin. He thought, 'There is no other individual who can compare with Bhima, the second son of Pandu, in point of prowess. I shall have to destroy him by artifice. Singly, Bhima dares a century of us to the combat. Therefore, when he shall sleep in the garden, I shall throw him into the current of the Ganga. Afterwards, confining his eldest brother Yudhishthira and his younger brother Arjuna, I shall reign sole king without molestation.' Determined thus, the wicked Duryodhana was ever on the watch to find out an opportunity for injuring Bhima. And, O Bharata, at length at a beautiful place called Pramanakoti on the banks of the Ganga, he built a palace decorated with hangings of broad-cloth and other rich stuffs. And he built this palace for sporting in the water there, and filled it with all kinds of entertaining things and choice viands. Gay flags waved on the top of this mansion. The name of the house was 'the water-sport house.' Skilful cooks prepared various kinds of viands. When all was ready, the officers gave intimation to Duryodhana.
+And then Bharata, the great descendant of Puru, regarding himself as really possessing a son, installed, O foremost one of Bharata's race, that son as his heir-apparent.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +628,11 @@ And the wicked and unrighteous Duryodhana, through ignorance and ambition, prepa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhumanyu begat upon his wife, Pushkarini six sons named Suhotra, Suhotri, Suhavih, Sujeya, Diviratha and Kichika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +667,11 @@ And the wicked and unrighteous Duryodhana, through ignorance and ambition, prepa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eldest of them all, Suhotra, obtained the throne and performed many Rajasuyas and horse-sacrifices. And Suhotra brought under his sway the whole earth surrounded by her belt of seas and full of elephants, kine and horses, and all her wealth of gems of gold. And the earth afflicted with the weight of numberless human beings and elephants, horses, and cats, was, as it were, about to sink. And during the virtuous reign of Suhotra the surface of the whole earth was dotted all over with hundreds and thousands, of sacrificial stakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +732,11 @@ And the wicked and unrighteous Duryodhana, through ignorance and ambition, prepa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the lord of the earth, Suhotra, begat, upon his wife Aikshaki three sons, viz., Ajamidha, Sumidha, and Purumidha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐक्ष्वाकी जनयामास सुहोत्रात् पृथिवीपतेः।  
@@ -723,9 +765,7 @@ And the wicked and unrighteous Duryodhana, through ignorance and ambition, prepa
 
 <details><summary>Ganguli</summary>
 
-Then the evil-minded prince said unto the Pandavas, 'Let us all go to the banks of the Ganga graced with trees and crowned with flowers and sport there in the water.' And upon Yudhishthira agreeing to this, the sons of Dhritarashtra, taking the Pandavas with them, mounted country-born elephants of great size and cars resembling towns, and left the metropolis.
-
-"On arriving at the place, the princes dismissed their attendants, and surveying the beauty of the gardens and the groves, entered the palace, like lions entering their mountain caves. On entering they saw that the architects had handsomely plastered the walls and the ceilings and that painters had painted them beautifully.
+The eldest of them, Ajamidha, was the perpetuator of the royal line.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +787,11 @@ Then the evil-minded prince said unto the Pandavas, 'Let us all go to the banks 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he begat six sons,--Riksha was born of the womb of Dhumini, Dushmanta and Parameshthin, of Nili, and Jahnu, Jala and Rupina were born in that of Kesini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,7 +815,7 @@ Then the evil-minded prince said unto the Pandavas, 'Let us all go to the banks 
 
 <details><summary>Ganguli</summary>
 
-The windows looked very graceful, and the artificial fountains were splendid.
+All the tribes of the Panchalas are descended from Dushmanta and Parameshthin. And the Kushikas are the sons of Jahnu of immeasurable prowess.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -792,6 +837,11 @@ The windows looked very graceful, and the artificial fountains were splendid.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Riksha who was older than both Jala and Rupina became king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,7 +870,7 @@ The windows looked very graceful, and the artificial fountains were splendid.
 
 <details><summary>Ganguli</summary>
 
-Here and there were tanks of pellucid water in which bloomed forests of lotuses.
+And Riksha begat Samvarana, the perpetuator of the royal line. And, O king, it hath been heard by us that while Samvarana, the son of Riksha, was ruling the earth, there happened a great loss of people from famine, pestilence, drought, and disease.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,7 +922,9 @@ Here and there were tanks of pellucid water in which bloomed forests of lotuses.
 
 <details><summary>Ganguli</summary>
 
-The banks were decked with various flowers whose fragrance filled the atmosphere. The Kauravas and the Pandavas sat down and began to enjoy the things provided for them. They became engaged in play and began to exchange morsels of food with one another.
+And the Bharata princes were beaten by the troops of enemies.
+
+And the Panchalas setting out to invade the whole earth with their four kinds of troops soon brought the whole earth under their sway. And with their ten Akshauhinis the king of the Panchalas defeated the Bharata prince.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -910,11 +962,6 @@ The banks were decked with various flowers whose fragrance filled the atmosphere
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Meanwhile the wicked Duryodhana had mixed a powerful poison with a quantity of food, with the object of making away with Bhima. That wicked youth who had nectar in his tongue and a razor in his heart, rose at length, and in a friendly way fed Bhima largely with that poisoned food, and thinking himself lucky in having compassed his end, was exceedingly glad at heart. Then the sons of Dhritarashtra and Pandu together became cheerfully engaged in sporting in the water.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सदारः सामात्यः सपुत्रः ससुहृज्जनः।  
@@ -939,11 +986,6 @@ Meanwhile the wicked Duryodhana had mixed a powerful poison with a quantity of f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Their sport having been finished, they dressed themselves in white habiliments, and decked themselves with various ornaments. Fatigued with play, they felt inclined in the evening to rest in the pleasurehouse belonging to the garden. Having made the other youths take exercise in the waters, the powerful second Pandava was excessively fatigued. So that on rising from the water, he lay down on the ground. He was weary and under the influence of the poison. And the cool air served to spread the poison over all his frame, so that he lost his senses at once. Seeing this Duryodhana bound him with chords of shrubs, and threw him into the water.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1013,11 @@ Their sport having been finished, they dressed themselves in white habiliments, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Samvarana then with his wife and ministers, sons and relatives, fled in fear, and took shelter in the forest on the banks of the Sindhu extending to the foot of the mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रावसन् बहून् कालान् भारता दुर्गमाश्रिताः।  
@@ -997,7 +1044,9 @@ Their sport having been finished, they dressed themselves in white habiliments, 
 
 <details><summary>Ganguli</summary>
 
-The insensible son of Pandu sank down till he reached the Naga kingdom. Nagas, furnished with fangs containing virulent venom, bit him by thousands.
+There the Bharatas lived for a full thousand years, within their fort. And after they had lived there a thousand years, one day the illustrious Rishi Vasishtha approached the exiled Bharatas, who, on going out, saluted the Rishi and worshipped him by the offer of Arghya. And entertaining him with reverence, they represented everything unto that illustrious Rishi. And after he was seated on his seat, the king himself approached the Rishi and addressed him, saying, 'Be thou our priest, O illustrious one! We will endeavour to regain our kingdom.' And Vasishtha answered the Bharatas by saying, 'Om' (the sign of consent). It hath been heard by us that Vasishtha then installed the Bharata prince in the sovereignty of all the Kshatriyas on earth, making by virtue of his Mantras this descendant of Puru the veritable horns of the wild bull or the tusks of the wild elephants. And the king retook the capital that had been taken away from him and once more made all monarchs pay tribute to him.
+
+The powerful Samvarana, thus installed once more in the actual sovereignty of the whole earth, performed many sacrifices at which the presents to the Brahmanas were great.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1065,6 +1114,11 @@ The insensible son of Pandu sank down till he reached the Naga kingdom. Nagas, f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Samvarana begat upon his wife, Tapati, the daughter of Surya, a son named Kuru. This Kuru was exceedingly virtuous, and therefore, he was installed on the throne by his people.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्बलिभृतश्चैव चक्रे सर्वमहीक्षितः ।  
@@ -1094,6 +1148,11 @@ The insensible son of Pandu sank down till he reached the Naga kingdom. Nagas, f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is after his name that the field called Kuru-jangala has become so famous in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजत्वे तं प्रजाः सर्वा धर्मज्ञ इति वव्रिरे।  
@@ -1118,9 +1177,7 @@ The insensible son of Pandu sank down till he reached the Naga kingdom. Nagas, f
 
 <details><summary>Ganguli</summary>
 
-The vegetable poison, mingled in the blood of the son of the Wind god, was neutralised by the snake-poison. The serpents had bitten all over his frame, except his chest, the skin of which was so tough that their fangs could not penetrate it.
-
-"On regaining consciousness, the son of Kunti burst his bands and began to press the snakes down under the ground. A remnant fled for life, and going to their king Vasuki, represented, 'O king of snakes, a man drowned under the water, bound in chords of shrubs; probably he had drunk poison. For when he fell amongst us, he was insensible. But when we began to bite him, he regained his senses, and bursting his fetters, commenced laying at us.
+Devoted to asceticism, he made that field (Kurukshetra) sacred by practising asceticism there. And it has been heard by us that Kuru's highly intelligent wife, Vahini, brought forth five sons, viz., Avikshit, Bhavishyanta, Chaitraratha, Muni and the celebrated Janamejaya.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1158,7 +1215,7 @@ The vegetable poison, mingled in the blood of the son of the Wind god, was neutr
 
 <details><summary>Ganguli</summary>
 
-May it please Your Majesty to enquire who is.'
+And Avikshit begat Parikshit the powerful, Savalaswa, Adhiraja, Viraja, Salmali of great physical strength, Uchaihsravas, Bhangakara and Jitari the eighth. In the race of these were born, as the fruit of their pious acts seven mighty car-warriors with Janamejaya at their head. And unto Parikshit were born sons who were all acquainted with (the secrets of) religion and profit.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1197,9 +1254,7 @@ May it please Your Majesty to enquire who is.'
 
 <details><summary>Ganguli</summary>
 
-"Then Vasuki, in accordance with the prayer of the inferior Nagas, went to the place and saw Bhimasena. Of the serpents, there was one, named Aryaka. He was the grandfather of the father of Kunti. The lord of serpents saw his relative and embraced him. Then, Vasuki, learning all, was pleased with Bhima, and said to Aryaka with satisfaction, 'How are we to please him? Let him have money and gems in profusion."
-
-"On hearing the words of Vasuki, Aryaka said, 'O king of serpents, when Your Majesty is pleased with him, no need of wealth for him! Permit him to drink of rasakunda (nectar-vessels) and thus acquire immeasurable strength.
+And they were named Kakshasena and Ugrasena, and Chitrasena endued with great energy, and Indrasena and Sushena and Bhimasena. And the sons of Janamejaya were all endued with great strength and became celebrated all over the world. And they were Dhritarashtra who was the eldest, and Pandu and Valhika, and Nishadha endued with great energy, and then the mighty Jamvunada, and then Kundodara and Padati and then Vasati the eighth. And they were all proficient in morality and profit and were kind to all creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1244,6 +1299,11 @@ May it please Your Majesty to enquire who is.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among them Dhritarashtra became king. And Dhritarashtra had eight sons, viz., Kundika, Hasti, Vitarka, Kratha the fifth, Havihsravas, Indrabha, and Bhumanyu the invincible, and Dhritarashtra had many grandsons, of whom three only were famous. They were, O king, Pratipa, Dharmanetra, Sunetra. Among these three, Pratipa became unrivalled on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रोऽथ राजाऽऽसीत् तस्य पुत्रोऽथ कुण्डिकः।  
@@ -1287,9 +1347,7 @@ May it please Your Majesty to enquire who is.'
 
 <details><summary>Ganguli</summary>
 
-There is the strength of a thousand elephants in each one of those vessels. Let this prince drink as much as he can.'
-
-"The king of serpents gave his consent. And the serpents thereupon began auspicious rites.
+And, O bull in Bharata's race, Pratipa begat three sons, viz., Devapi, Santanu, and the mighty car-warrior Valhika. The eldest Devapi adopted the ascetic course of life, impelled thereto by the desire of benefiting his brothers. And the kingdom was obtained by Santanu and the mighty car-warrior Valhika.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1322,6 +1380,11 @@ There is the strength of a thousand elephants in each one of those vessels. Let 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"O monarch, besides, there were born in the race of Bharata numberless other excellent monarchs endued with great energy and like unto the celestial Rishis themselves in virtue and ascetic power. And so also in the race of Manu were born many mighty car-warriors like unto the celestials themselves, who by their number swelled the Aila dynasty into gigantic proportions.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतस्यान्वये जाताः सत्त्ववन्तो नराधिपाः।  
@@ -1347,11 +1410,6 @@ There is the strength of a thousand elephants in each one of those vessels. Let 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Then purifying himself carefully, Bhimasena facing the east began to drink nectar. At one breath, he quaffed off the contents of a whole vessel, and in this manner drained off eight successive jars, till he was full. At length, the serpents prepared an excellent bed for him, on which he lay down at ease.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

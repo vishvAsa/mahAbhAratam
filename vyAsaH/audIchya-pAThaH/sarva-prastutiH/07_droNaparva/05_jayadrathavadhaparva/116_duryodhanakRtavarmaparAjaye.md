@@ -31,7 +31,7 @@ title_full = "116 सात्यकिका पराक्रम तथा �
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'While the (Kuru) host was shaken by the grandson of Sini in these places (through which he proceeded), the son of Bharadwaja covered him with a dense shower of arrows. The encounter that then took place between Drona and Satwata in the very sight of all the troops was extremely fierce, like that between Vali and Vasava (in days of old). Then Drona pierced the grandson of Sini on the forehead with three beautiful arrows made entirely of iron and resembling' snakes of virulent poison. Thus pierced on the forehead with those straight shafts, Yuyudhana, O king, looked beautiful like a mountain with three summits. The son of Bharadwaja always on the alert for an opportunity, then sped in that battle many other arrows of Satyaki which resembled the roar of Indra's thunder. Then he of Dasarha's race, acquainted with the highest weapons, cut off all those arrows shot from Drona's bow, with two beautifully winged arrows of his. Beholding that lightness of hand (in Satyaki), Drona, O king, smiling the while, suddenly pierced that bull among the Sinis with thirty arrows. Surpassing by his own lightness the lightness of Yuyudhana, Drona, once more, pierced the latter with fifty arrows and then with a hundred. Indeed, those mangling arrows, O king, issued from Drona's car, like vigorous snakes in wrath issuing through an ant-hill. Similarly, blood-drinking arrows shot by Yuyudhana in hundreds and thousands covered the car of Drona.
+"Sanjaya said, 'Shooting clouds of arrows, all those warriors, accomplished in smiting, carefully, O monarch, encountered Yuyudhana. Drona struck him with seven and seventy shafts of great keenness.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +59,11 @@ _संजय कहते हैं—_ महाराज! वे प्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Durmarshana struck him with a dozen, Duhsasana, struck him with ten shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं द्रोणः सप्तसप्तत्या जघान निशितैः शरेः।  
@@ -85,6 +90,11 @@ _संजय कहते हैं—_ महाराज! वे प्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vikarna also pierced him on the left side as also on the centre of the chest with thirty keen shafts equipped with Kanka feathers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्णश्चापि निशितैस्त्रिंशद्भिः कङ्कपत्रिभिः ।  
@@ -105,6 +115,11 @@ _संजय कहते हैं—_ महाराज! वे प्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Durmukha struck him with ten shafts, and Duhsasana with eight, Chitrasena, O sire, pierced him with a couple of shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्मुखो दशभिर्बाणैस्तथा दुःशासनोऽष्टभिः ।  
@@ -124,6 +139,11 @@ _संजय कहते हैं—_ महाराज! वे प्रह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Duryodhana, O king, and many other heroes, afflicted that mighty car-warrior with dense showers of shafts in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,7 +167,7 @@ _संजय कहते हैं—_ महाराज! वे प्रह
 
 <details><summary>Ganguli</summary>
 
-We did not mark any difference, however, between the lightness of hand displayed by that foremost of regenerate ones and that displayed by him of the Satwata race. Indeed, in this respect, both those bulls among men were equal.
+Though checked on all sides by those mighty car-warriors, viz., thy sons, Yuyudhana of Vrishni's race pierced each of them separately with his straight shafts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,7 +194,7 @@ We did not mark any difference, however, between the lightness of hand displayed
 
 <details><summary>Ganguli</summary>
 
-Then Satyaki, inflamed with wrath, struck Drona with nine straight arrows. And he struck Drona's standard also with many sharp shafts. And in the sight of Bharadwaja's son, he pierced the latter's driver also with a hundred arrows. Beholding the lightness of hand displayed by Yuyudhana, the mighty car-warrior Drona piercing Yuyudhana's driver with seventy shafts, and each of his (four) steeds with three, cut off with a single arrow the standard that stood on Madhava's car. With another broad-headed arrow, equipped with feathers and with wings of gold, he cut off in that battle the bow of that illustrious hero of Madhu's race. Thereupon, the mighty car-warrior Satyaki, excited with wrath, laid aside that, taking up a huge mace, hurled it at the son of Bharadwaja. Drona, however, with many arrows of diverse forms, resisted that mace, made of iron and twined round with strings, as it coursed impetuously towards him. Then Satyaki, of prowess incapable of being baffled, took up another bow and pierced the heroic son of Bharadwaja with many arrows whetted on stone.
+Indeed, he pierced the son of Bharadwaja with three shafts, and Duhsasana with nine, and Vikarna with five and twenty, and Chitrasena with seven, and Durmarshana with a dozen, and Vivinsati with eight, and Satyavrata with nine, and Vijaya with ten shafts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +219,11 @@ Then Satyaki, inflamed with wrath, struck Drona with nine straight arrows. And h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having pierced Rukmangada also that mighty car-warrior, viz., Satyaki, shaking his bow, speedily proceeded against thy son (Duryodhana).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रुक्माङ्गदं चापं विधुन्वानो महारथः।  
@@ -221,7 +246,7 @@ Then Satyaki, inflamed with wrath, struck Drona with nine straight arrows. And h
 
 <details><summary>Ganguli</summary>
 
-Piercing Drona thereby in that battle, Yuyudhana uttered a leonine shout.
+And Yuyudhana, in the sight of all men, deeply pierced with his arrows the king, that greatest of car-warriors in the whole world. Then commenced a battle between those two.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +269,11 @@ Piercing Drona thereby in that battle, Yuyudhana uttered a leonine shout.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both shooting keen arrows and both aiming countless shafts, each of those mighty car-warriors made the other invisible in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुञ्चन्तौ शरांस्तीक्ष्णान् संदधानौ च सायकान्।  
@@ -263,6 +293,11 @@ Piercing Drona thereby in that battle, Yuyudhana uttered a leonine shout.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Satyaki, pierced by the Kuru king, looked exceedingly resplendent as blood copiously ran adown his body, like a sandal tree shedding its juicy secretions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,7 +326,7 @@ Piercing Drona thereby in that battle, Yuyudhana uttered a leonine shout.
 
 <details><summary>Ganguli</summary>
 
-Drona, however, that foremost of all wielders of weapons, was unable to brook that roar.
+Thy son also pierced by Satwata with clouds of shafts, looked beautiful like a stake set up (at a sacrifice) decked all over with gold.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,7 +351,7 @@ Drona, however, that foremost of all wielders of weapons, was unable to brook th
 
 <details><summary>Ganguli</summary>
 
-Taking up a dart made of iron and equipped with golden staff Drona sped it quickly at the car of Madhava.
+Then Madhava, O king, in that battle, cut off with razor-faced arrow, smiling the while, the bow of the Kuru king.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,7 +404,7 @@ Taking up a dart made of iron and equipped with golden staff Drona sped it quick
 
 <details><summary>Ganguli</summary>
 
-That dart, however, fatal as Death, without touching the grandson of Sini, pierced through the latter's car and entered the earth with a fierce noise.
+And then he pierced the bowless king with countless arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,7 +435,7 @@ That dart, however, fatal as Death, without touching the grandson of Sini, pierc
 
 <details><summary>Ganguli</summary>
 
-The grandson of Sini then, O king, pierced Drona with many winged arrows.
+Pierced with arrows by that foe of great activity, the king could not brook this indication of the enemy's success.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,7 +466,7 @@ The grandson of Sini then, O king, pierced Drona with many winged arrows.
 
 <details><summary>Ganguli</summary>
 
-Indeed, striking him on the right arm, Satyaki, O bull of Bharata's race, afflicted him greatly.
+Duryodhana then, taking up another formidable bow, the back of whose staff was decked with gold, speedily pierced Satyaki with a hundred arrows. Deeply pierced by thy mighty son armed with the bow, Yuyudhana became inflamed with wrath and began to afflict thy son. Beholding the king thus afflicted, thy sons, those mighty car-warriors, shrouded Satyaki with dense showers of arrows, shot with great force.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +495,13 @@ Indeed, striking him on the right arm, Satyaki, O bull of Bharata's race, afflic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whilst being thus shrouded by those mighty car-warriors, viz., thy multitude of sons, Yuyudhana pierced each of them with five arrows, and once more with seven. And soon he pierced Duryodhana with eight swift arrows and, smiling the while, cut off the latter's bow that frightened all foes.
+
+And with a few arrows he also felled the king's standard adorned with a jewelled elephant. And slaying then the four steeds of Duryodhana with four arrows, the illustrious Satyaki felled the king's charioteer with a razor-faced shaft. Meanwhile, Yuyudhana, filled with joy, pierced the mighty car-warrior, viz., the Kuru king, with many arrows capable of penetrating into the very vitals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +593,11 @@ Indeed, striking him on the right arm, Satyaki, O bull of Bharata's race, afflic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, thy son Duryodhana, while being thus struck in that battle with those excellent arrows of Sini's grandson, suddenly fled away. And the king, quickly mounted the car of Chitrasena, armed with the bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वध्यमानः समरे शैनेयस्य शरोत्तमैः।  
@@ -577,6 +624,11 @@ Indeed, striking him on the right arm, Satyaki, O bull of Bharata's race, afflic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the king thus attacked by Satyaki in battle, and reduced to the position of Soma in the firmament while seized by Rahu, cries of woe arose from every section of the Kuru host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,7 +658,7 @@ Indeed, striking him on the right arm, Satyaki, O bull of Bharata's race, afflic
 
 <details><summary>Ganguli</summary>
 
-Drona also, in that battle, O king, cut off the huge bow of Madhava with a crescent-shaped arrow and smote the latter's driver with a dart.
+Hearing that uproar, the mighty car-warrior Kritavarman quickly proceeded to that spot where the puissant Madhava. was battling. And Kritavarman proceeded, shaking his bow, and urging his steeds, and urging his charioteer with the words, 'Go with speed, Go with speed!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,7 +715,7 @@ Drona also, in that battle, O king, cut off the huge bow of Madhava with a cresc
 
 <details><summary>Ganguli</summary>
 
-Struck with that dart, Yuyudhana's driver swooned away and for a while lay motionless on the terrace of the car. Then, O Monarch, Satyaki, acting as his own driver, achieved a superhuman feat, inasmuch as he continued to fight with Drona and hold the reins himself. Then the mighty car-warrior Yuyudhana struck that Brahmana with a hundred arrows in that battle, and rejoiced exceedingly, O monarch, at the feat he had achieved.
+Beholding Kritavarman rushing towards him like the Destroyer himself with wide-open mouth, Yuyudhana, O king, addressed his driver, saying, 'That Kritavarman, armed with arrows, is rushing in his car towards me with speed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +743,11 @@ Struck with that dart, Yuyudhana's driver swooned away and for a while lay motio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, with his steeds urged to their greatest speed, and on his car duly equipped, Satyaki came upon the ruler of the Bhojas, the foremost of all bowmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +801,11 @@ Struck with that dart, Yuyudhana's driver swooned away and for a while lay motio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those two tigers among men, both inflamed with rage, and both resembling fire encountered each other like two tigers endued with great activity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमसंक्रुद्धौ ज्वलिताविव पावकौ ॥ ३१ ॥  
@@ -769,6 +831,11 @@ Struck with that dart, Yuyudhana's driver swooned away and for a while lay motio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kritavarman pierced Sini's grandson with six and twenty whetted arrows of keen points, and the latter's driver with five arrows. And skilled in battle, the son of Hridika pierced, with four mighty shafts, the four excellent and well-broken steeds of Satyaki that were of the Sindhu breed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +915,11 @@ Struck with that dart, Yuyudhana's driver swooned away and for a while lay motio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Owning a standard decked with gold, and adorned with golden mail, Kritavarman, shaking his formidable bow, whose staff was decked with gold, thus checked, Yuyudhana with shafts equipped with golden wings. Then the grandson of Sini, desirous of seeing Dhananjaya, sped with great activity eight arrows at Kritavarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽशीतिं शिनेः पौत्रः सायकान् कृतवर्मणे ॥ ३५ ॥  
@@ -873,6 +945,11 @@ Struck with that dart, Yuyudhana's driver swooned away and for a while lay motio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That scorcher of foes, then, deeply pierced by that mighty foe,--that invincible warrior,--began to tremble like a hill during an earthquake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,9 +979,7 @@ Struck with that dart, Yuyudhana's driver swooned away and for a while lay motio
 
 <details><summary>Ganguli</summary>
 
-Then Drona, O Bharata, sped at Satyaki five arrows. Those fierce arrows, piercing Satyaki's armour, drank his blood in that battle. Thus pierced with those frightful arrows, Satyaki became inflamed with wrath. In return, that hero shot many shafts at him of the golden car. Then felling on the earth with a single shaft, the driver of Drona, he caused next, with his arrows, those driverless steeds of his antagonist to fly away. Thereupon that car was dragged to a distance.
-
-Indeed, the bright chariot of Drona, O king, began to trace a thousand circles in the field of battle like a sun in motion. Then all the kings and princes (of the Kaurava host) made a loud uproar, exclaiming, 'Run, Rush, Seize the steeds of Drona.'
+After this, Satyaki, of prowess incapable of being baffled, speedily pierced Kritavarman's four steeds with three and sixty keen arrows, and his driver also with seven.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,7 +1010,7 @@ Indeed, the bright chariot of Drona, O king, began to trace a thousand circles i
 
 <details><summary>Ganguli</summary>
 
-Quickly abandoning Satyaki in that battle, O monarch, all those mighty car-warriors rushed to the place where Drona was. Beholding those car-warriors run away afflicted with the arrows of Satyaki, thy troops once more broke down and became exceedingly cheerless. Meanwhile, Drona, once more proceeding to the gate of the array, took up his station there, borne away (from Satyaki's presence) by those steeds, fleet as the wind, that had been, afflicted with the shafts of the Vrishni hero.
+Indeed, Satyaki, then aiming another arrow of golden wings, that emitted blazing flames and resembled an angry snake, or the rod of the Destroyer himself, pierced Kritavarman.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -964,6 +1039,11 @@ Quickly abandoning Satyaki in that battle, O monarch, all those mighty car-warri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That terrible arrow, penetrating through his antagonist's effulgent armour decked with gold, entered the earth, dyed with blood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -996,7 +1076,7 @@ Quickly abandoning Satyaki in that battle, O monarch, all those mighty car-warri
 
 <details><summary>Ganguli</summary>
 
-The valiant son of Bharadwaja, beholding the array broken (in his absence) by the Pandavas and the Panchalas, made no endeavour to follow the grandson of Sini, but employed himself in protecting his (broken) array. Checking the Pandavas and the Panchalas then, the Drona fire, blazing up in wrath stayed there, consuming everything, like the sun that rises at the end of the Yuga.'"
+Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritavarman throwing aside his bow with arrow, fell upon his car.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1018,6 +1098,11 @@ The valiant son of Bharadwaja, beholding the array broken (in his absence) by th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That lion-toothed hero of immeasurable prowess, that bull among men, afflicted by Satyaki with his arrows, fell on his knees upon the terrace of his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1044,6 +1129,11 @@ The valiant son of Bharadwaja, beholding the array broken (in his absence) by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having thus resisted Kritavarman who resembled the thousand-armed Arjuna of old, or Ocean himself of immeasurable might, Satyaki proceeded onwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रबाहुसदृशमक्षोभ्यमिव सागरम् ।  
@@ -1065,6 +1155,11 @@ The valiant son of Bharadwaja, beholding the array broken (in his absence) by th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Passing through Kritavarman's division bristling with swords and darts and bows, and abounding in elephants and steeds and cars, and out of the ground rendered awful in consequence of the blood shed by foremost Kshatriyas numbering by hundreds, that bull among the Sinis proceeded onwards in the very sight of all the troops, like the slayer of Vritra through the Asura array.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1095,6 +1190,11 @@ The valiant son of Bharadwaja, beholding the array broken (in his absence) by th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, the mighty son of Hridika, taking up another huge bow, stayed where he was, resisting Pandavas in battle.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

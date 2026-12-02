@@ -60,6 +60,11 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having vanquished Drona and other warriors of thy army, headed by the son of Haridika, that foremost of men, viz., that bull amongst the Sinis, O foremost one of the Kurus, laughing said unto his charioteer, 'Our foes, O Suta, had already been consumed by Kesava and Phalguna. In vanquishing them (again), we have only been the (ostensible) means. Already slain by that bull among men, viz., the son of the celestial chief, we have but slain the dead.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमित्तमात्रं वयमद्य सूत  
@@ -83,6 +88,11 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying these words unto his charioteer, that bull amongst the Sinis, that foremost of bowmen, that slayer of hostile heroes, that mighty warrior, scattering with great force his arrows all around in that dreadful battle, proceeded like a hawk in search of prey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +148,11 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kuru warriors, although they attacked him from all sides, succeeded not in resisting that foremost of car-warriors, resembling the sun himself of a thousand rays, that foremost of men, who, having pierced the Kaurava ranks, was proceeding, borne by those excellent steeds of his that were white as the moon or a conch. Indeed, O Bharata, none amongst those that fought on thy side could resist Yuyudhana of irresistible prowess, of might incapable of impairment, of valour equal to that Of him of a thousand eyes, and looking like the autumnal sun in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असह्यविक्रान्तमदीनसत्त्वं  
@@ -170,7 +185,7 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'Then that bull of Vrishni's race, viz., the high-souled Satyaki of great intelligence, having slain Sudarsana, once more addressed his driver, saying, Having forded through the almost unfordable ocean of Drona's division, teeming with cars and steeds and elephants, whose waves are constituted by arrows and darts, fishes by swords and scimitars and alligators by maces, which roar with the whiz of shafts and the clash of diverse weapons,--an ocean that is fierce and destructive of life, and resounds with the noise of diverse musical instruments, whose touch is unpleasant and unbearable to warriors of victory, and whose margin is infested with fierce cannibals represented by the force of Jalasandha.--I think, the portion of the array that remains may easily be forded like a poor stream of shallow water.
+Then that foremost of kings, viz., Sudarsana, conversant with all modes of warfare, clad in golden coat of mail, armed with bow and arrows and filled with rage, advanced against the rushing Satyaki and endeavoured to check his course. Then the encounter that took place between them was fierce in the extreme. And both thy warriors and the Somakas, O king highly applauded the encounter as between Vritra and Vasava.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,7 +238,7 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 
 <details><summary>Ganguli</summary>
 
-Urge thou the steeds, therefore, without fear.
+Sudarsana endeavoured to pierce that foremost one of the Satwata's in that battle with hundreds of keen shafts before they could reach him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +265,11 @@ Urge thou the steeds, therefore, without fear.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, Sudarsana, stationed on his foremost of cars, cut off, by means of his own excellent shafts in two or three fragments all the shafts that Satyaki, resembling Indra himself, sped at him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शक्रप्रतिमोऽपि सात्यकिः  
@@ -273,6 +293,11 @@ Urge thou the steeds, therefore, without fear.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fierce energy, as if to consume (his foe), wrathfully shot beautiful arrows winged with gold. And once more he pierced his enemy with three beautiful arrows resembling fire itself and equipped with wings of gold, shot from his bow-string drawn to the ear. Those piercing through Satyaki's armour, penetrated into the latter's body. Similarly, that (prince, viz., Sudarsana), aiming four other blazing arrows, smote therewith the four steeds of Satyaki that were white as silver in hue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +383,11 @@ Urge thou the steeds, therefore, without fear.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus afflicted by him the grandson of Sini, endued with great activity and possessed of prowess equal to that of Indra himself speedily slew with his keen shafts the steeds of Sudarsana and uttered a loud roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु तेनाभिहतस्तरस्वी  
@@ -392,6 +422,11 @@ Urge thou the steeds, therefore, without fear.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then cutting off with a broad-headed arrow endued with the force of Sakra's thunder, the head of Sudarsana's driver, the foremost one amongst the Sinis. with a razor-faced arrow resembling the Yuga-fire, cut off from Sudarsana's trunk his head graced with ear-rings, resembling the moon at full, and decked with an exceedingly radiant face, like the wielder of the thunder, O king, in days of old, forcibly cutting off the head of the mighty Vala in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्य सूतस्य शिरो निकृत्य  
@@ -420,6 +455,11 @@ Urge thou the steeds, therefore, without fear.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That high-souled bull among the Yadus then, endued with great activity thus slaying that grandson of a prince, became filled with delight and shone resplendent, O monarch, like the chief of the celestials himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य तं पार्थिवपुत्रपौत्रं  
@@ -443,6 +483,11 @@ Urge thou the steeds, therefore, without fear.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yuyudhana, then, that hero among men, proceeded along the track by which Arjuna had passed before him, checking (as he went) by means of clouds of shafts, all thy troops, and riding on that same car of his, O king, unto which were yoked those excellent steeds and filling everybody with amazement.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +518,11 @@ Urge thou the steeds, therefore, without fear.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the foremost of warriors there, assembled together, applauded that foremost of amazing feats achieved by him, for he consumed all foes that came within reach of his arrows, like a conflagration consuming everything in its way.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

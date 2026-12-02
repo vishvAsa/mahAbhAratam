@@ -63,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--The mighty Bhishma ceased, having said this. Sahadeva then answered (Sisupala) in words of grave import, saying,--'If amongst ye there be any king that cannot bear to see Kesava of dark hue, the slayer of Kesi, the possessor of immeasurable energy, worshipped by me, this my foot is placed on the heads of all mighty ones (like him). When I say this, let that one give me an adequate reply.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवं केशिहन्तारमप्रमेयपराक्रमम् ।  
@@ -98,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let those kings that possess intelligence approve the worship of Krishna who is the preceptor, the father, the guru, and deserveth the Arghya and the worship (already offered unto him).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"When Sahadeva thus showed his foot, no one among those intelligent and wise and proud and mighty monarchs said anything. And a shower of flowers fell on Sahadeva's head, and an incorporeal voice said--'Excellent, excellent.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपतत् पुष्पवृष्टिः सहदेवस्य मूर्धनि ॥ ६ ॥  
@@ -180,7 +195,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-(Sisupala-badha Parva)
+Then Narada clad in black deer-skin, speaking of both the future and the past, that dispeller of all doubts, fully acquainted with all the worlds, said in the midst of innumerable creatures, these words of the clearest import,--'Those men that will not worship the lotus-eyed Krishna should be regarded as dead though moving, and should never be talked to on any occasion.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,11 +226,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Vaisampayana said,--Beholding that vast assembly of kings agitated with wrath, even like the terrific sea agitated by the winds that blow at the time of the universal dissolution, Yudhishthira addressing the aged Bhishma, that chief of intelligent men and the grandsire of the Kurus, even like Puruhita (Indra) that slayer of foes, of abundant energy addressing Vrihaspati, said,--'This vast ocean of kings, hath been agitated by wrath.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,9 +265,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-Tell me, O Grandsire, what I should do in view of this. O Grandsire, now what I should do that my sacrifice may not be obstructed and my subjects may not be injured.'
-
-"When king Yudhishthira the just, conversant with morality, said this, Bhishma the grandsire of the Kurus, spoke these words in reply,--'Fear not, O tiger of the Kurus. Can the dog slay the lion? I have before this found out a way that is both beneficial and comfortable to practise. As dogs in a pack approaching the lion that is asleep bark together, so are all these lords of earth. Indeed, O child, like dogs before the lion, these (monarchs) are barking in rage before the sleeping lion of the Vrishni race.
+"Vaisampayana continued,--Then that god among men, Sahadeva cognisant of the distinction between a Brahmana and a Kshatriya, having worshipped those that deserved worship, completed that ceremony.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But upon Krishna having received the first worship, Sunitha (Sisupala) that mower of foes--with eyes red as copper from anger, addressed those rulers of men and said,--'When I am here to head ye all, what are ye thinking of now?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नभ्यर्चिते कृष्णे सुनीथः शत्रुकर्षणः।  
@@ -306,11 +319,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Achyuta now is like a lion that is asleep.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,7 +350,7 @@ Achyuta now is like a lion that is asleep.
 
 <details><summary>Ganguli</summary>
 
-Until he waketh up, this chief of the Chedis--this lion among men--maketh these monarchs look like lions. O child, O thou foremost of all monarchs, this Sisupala possessed of little intelligence is desirous of taking along with him all these kings, through the agency of him who is the soul of the universe, to the regions of Yama. Assuredly, O Bharata Vishnu hath been desirous of taking back unto himself the energy that existeth in this Sisupala. O Chief of all intelligent men, O son of Kunti, the intelligence of this wicked-minded king of the Chedis, as also of all these monarchs, hath become perverse. Indeed, the intelligence of all those whom this tiger among men desireth to take unto himself, becometh perverse even like that of this king of the Chedis.
+Arrayed let us stand in battle against the assembled Vrishnis and the Pandavas?' And the bull of the Chedis, having thus stirred the kings up, began to consult with them how to obstruct the completion of the sacrifice. All the invited monarchs who had come to the sacrifice, with Sunitha as their chief, looked angry and their faces became pale.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -382,7 +390,7 @@ Until he waketh up, this chief of the Chedis--this lion among men--maketh these 
 
 <details><summary>Ganguli</summary>
 
-O Yudhishthira, Madhava is the progenitor as also the destroyer of all created beings of the four species, (oviparous, etc.,) existing in the three worlds.'"
+They all said, 'We must so act that the final sacrificial rite performed by Yudhishthira and the worship of Krishna may not be regarded as having been acquiesced in by us.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +412,11 @@ O Yudhishthira, Madhava is the progenitor as also the destroyer of all created b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And impelled by a belief in their power and great assurance, the kings, deprived of reason through anger, began to say this. And being moved by self-confidence and smarting under the insult offered unto them, the monarchs repeatedly exclaimed thus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,11 +443,6 @@ O Yudhishthira, Madhava is the progenitor as also the destroyer of all created b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"Vaisampayana continued--Then the ruler of Chedis, having heard these words of Bhishma, addressed the latter, O Bharata, in words that were stern and rough."
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृद्भिर्वार्यमाणानां तेषां हि वपुराबभौ।  
@@ -454,6 +462,11 @@ O Yudhishthira, Madhava is the progenitor as also the destroyer of all created b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though their friends sought to appease them, their faces glowed with anger like those of roaring lions driven away from their preys. Krishna then understood that the vast sea of monarchs with its countless waves of troops was preparing for a terrific rush."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

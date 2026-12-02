@@ -29,6 +29,11 @@ title_full = "189 शिखण्डीका विवाह तथा उस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Drupada, O chastiser of foes, bestowed great attention on everything in connection with that daughter of his, teaching her writing and painting and all the arts. And in arrows and weapons that child became a disciple of Drona. And the child's mother, of superior complexion, then urged the king (her husband) to find, O monarch, a wife for her, as if she were a son. Then Prishata, beholding that daughter of his to have attained the full development of youth and assured of her sex began to consult with his queen. And Drupada said, 'This daughter of mine that so enhanceth my woe, hath attained her youth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चकार यत्नं द्रुपदः सुतायाः सर्वकर्मसु।  
@@ -126,6 +131,11 @@ _द्रुपद बोले—_ देवि! मेरी यह कन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Concealed, however, she hath hitherto been by me at the words of the trident-bearing deity!' The queen replied, 'That, O great king, can never be untrue! Why, indeed, would the Lord of the three worlds say that would not occur? If it pleases thee, O king, I will speak, and listen to my words, and, O son of Prishata's race, having listened to me, follow thy own inclination!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तन्मिथ्या महाराज भविष्यति कथंचन।  
@@ -168,6 +178,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the wedding of this child with a wife be caused to be performed carefully. The words of that god will be true. This is my certain belief!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ निश्चयं कृत्वा तस्मिन् कार्येऽथ दम्पती।  
@@ -196,6 +211,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that royal couple, having settled their resolution of that affair, chose the daughter of the king of the Dasarnakas as their son's wife. After this, the royal Drupada, that lion among kings, having enquired about the purity of descent, of all the rulers of the earth, selected the daughter of the king of Dasarnakas for wife to Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा द्रुपदो राजसिंहः  
@@ -223,6 +243,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, who was called the king of the Dasarnakas was named Hiranyavarman; and he gave away his daughter to Sikhandin. And Hiranyavarman, the king of the Dasarnakas, was a powerful monarch, incapable of being easily vanquished. Incapable of being resisted, that high-souled monarch possessed a large army. And sometimes after the wedding, the daughter of Hiranyavarman, O best of monarchs, attained her youth while the daughter of Drupada also had attained hers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +291,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sikhandin, after marriage, came back to Kampilya. And the former soon came to know that the latter was a woman like herself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृते विवाहे तु तदा सा कन्या राजसत्तम।  
@@ -288,6 +318,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the daughter of Hiranyavarman, having ascertained that Sikhandin was really a woman, bashfully represented unto her nurses and companions everything about the so-called son of the king of the Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +356,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O tiger among kings, those nurses of the Dasarnakas country were filled with great grief and sent emissaries unto their king. And those emissaries represented unto the king of the Dasarnakas everything about the imposture that had taken place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ता राजशार्दूल धात्र्यो दाशार्णिकास्तदा।  
@@ -352,6 +392,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, thereupon, the king of the Dasarnakas was filled with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +443,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O bull of the Bharata race, Hiranyavarman, hearing the news after the expiry of a few days was much afflicted with wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कतिपयाहस्य तच्छ्रुत्वा भरतर्षभ।  
@@ -418,6 +468,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Dasarnakas then, filled with fierce wrath, sent a messenger to Drupada's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दाशार्णको राजा तीव्रकोपसमन्वितः।  
@@ -437,6 +492,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the messenger of king Hiranyavarman, having alone approached Drupada, took him aside and said unto him in private, 'The king of the Dasarnakas, O monarch, deceived by thee and enraged, O sinless one, at the insult thou hast offered him, hath said these words unto thee,--Thou hast humiliated me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +555,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt it was not wisely done by thee! Thou hadst, from folly, solicited my daughter for thy daughter! O wicked one, reap now the consequence of that act of deception' I will now slay thee with all thy relatives and advisers! Wait a little!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

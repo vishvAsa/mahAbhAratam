@@ -29,6 +29,11 @@ title_full = "197 भीमसेनके वीरोचित उद्\u200c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Hearing these words of Arjuna, the mighty car-warriors present there said not a single word, O monarch, agreeable or disagreeable, unto Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य वचः श्रुत्वा नोचुस्तत्र महारथाः।  
@@ -53,6 +58,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed Bhimasena, filled with wrath, O bull of Bharata's race, reproaching Kunti's son, Arjuna, said these words, 'Thou preachest truths of morality like an anchorite living in the woods or a Brahmana of rigid vows and senses under complete control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,7 +112,7 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>Ganguli</summary>
 
-Wedded as thou art to duties of a Kshatriya, thou hast quietly borne these. Remembering all those acts of unrighteousness, I came here with thee for avenging myself of them. (When, however, I see that thou art so indifferent, why), I myself will slay those low wretches that despoiled us of our kingdom. Thou hadst formerly said these words, viz., Addressing ourselves to battle, we will exert to the utmost extent of our abilities. Today, however, thou reproachest us.
+A person is called a Kshatriya because he rescues others from wounds and injuries. Being such, he must save himself from wounds and injuries. Showing forgiveness towards the three that are good (viz., the gods, the Brahmanas, and preceptor), a Kshatriya, by doing his duties, soon wins the earth as also piety and fame and prosperity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,7 +137,7 @@ Wedded as thou art to duties of a Kshatriya, thou hast quietly borne these. Reme
 
 <details><summary>Ganguli</summary>
 
-Thou now seekest, virtue.
+Thou, O perpetuator of thy race, art endued with every attribute of a Kshatriya. It does not, therefore, look well for thee to speak like an ignorant wight.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +160,11 @@ Thou now seekest, virtue.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Kunti, thy prowess is like that of Sakra himself, the lord of Sachi. Thou dost not transgress the bounds of morality like the ocean that never transgresses its continents. Who is there that would not worship thee, seeing that thou seekest virtue, having abandoned the wrath cherished by thee for thirteen years?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराक्रमस्ते कौन्तेय शक्रस्येव शचीपतेः।  
@@ -169,11 +184,6 @@ Thou now seekest, virtue.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Those words, therefore, that thou saidst formerly were untrue.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +211,11 @@ Those words, therefore, that thou saidst formerly were untrue.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, O sire, thy heart today followeth in the wake of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या तात मनस्तेऽद्य स्वधर्ममनुवर्तते।  
@@ -225,7 +240,9 @@ Those words, therefore, that thou saidst formerly were untrue.
 
 <details><summary>Ganguli</summary>
 
-We are already afflicted with fear.
+O thou of unfading glory, by good luck, thy understanding inclineth towards compassion.
+
+Though, however, thou art inclined to adopt the path of virtue, thy kingdom was snatched from thee most unrighteously. Dragging the wife Draupadi to the assembly, thy foes insulted her. Clad in barks of trees and skins of animals, all of us were exiled to the woods, and though we were undeserving of that plight, our foes nevertheless compelled us to endure it for thirteen years.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +275,11 @@ We are already afflicted with fear.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinless one, thou hast forgiven all these circumstances, every one of which demands the exhibition of wrath. Wedded as thou art to duties of a Kshatriya, thou hast quietly borne these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान्यमर्षस्थानानि मर्षितानि मयानघ ।  
@@ -277,11 +299,6 @@ We are already afflicted with fear.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thou cuttest, however, the very core of our hearts with these thy words, O crusher of foes, like one pouring acid upon the sores of wounded men.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +320,11 @@ Thou cuttest, however, the very core of our hearts with these thy words, O crush
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remembering all those acts of unrighteousness, I came here with thee for avenging myself of them. (When, however, I see that thou art so indifferent, why), I myself will slay those low wretches that despoiled us of our kingdom. Thou hadst formerly said these words, viz., Addressing ourselves to battle, we will exert to the utmost extent of our abilities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया हि कथितं पूर्वं युद्धायाभ्यागता वयम्।  
@@ -322,11 +344,6 @@ Thou cuttest, however, the very core of our hearts with these thy words, O crush
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Afflicted with thy wordy darts, my heart is breaking.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +371,11 @@ Afflicted with thy wordy darts, my heart is breaking.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today, however, thou reproachest us. Thou now seekest, virtue. Those words, therefore, that thou saidst formerly were untrue. We are already afflicted with fear. Thou cuttest, however, the very core of our hearts with these thy words, O crusher of foes, like one pouring acid upon the sores of wounded men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वपन् व्रणे क्षारमिव क्षतानां शत्रुकर्शन।  
@@ -376,7 +398,7 @@ Afflicted with thy wordy darts, my heart is breaking.
 
 <details><summary>Ganguli</summary>
 
-Thou art virtuous, but thou dost not know in what righteousness truly consists, since thou applaudest neither thyself nor us, though all of us are worthy of applause.
+Afflicted with thy wordy darts, my heart is breaking. Thou art virtuous, but thou dost not know in what righteousness truly consists, since thou applaudest neither thyself nor us, though all of us are worthy of applause.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,7 +429,7 @@ Thou art virtuous, but thou dost not know in what righteousness truly consists, 
 
 <details><summary>Ganguli</summary>
 
-When Kesava himself is here, praisest thou the son of Drona, a warrior that does not come up to even a sixteenth part of thyself, O Dhanajaya, confessing thy own faults, why dost thou not feel shame? I can rend asunder this earth in rage, or split the very mountains in whirling that terrible and heavy mace of mine, decked with gold.
+When Kesava himself is here, praisest thou the son of Drona, a warrior that does not come up to even a sixteenth part of thyself, O Dhanajaya, confessing thy own faults, why dost thou not feel shame?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,7 +456,7 @@ When Kesava himself is here, praisest thou the son of Drona, a warrior that does
 
 <details><summary>Ganguli</summary>
 
-Like the tempest, I can break down gigantic trees looking like hills.
+I can rend asunder this earth in rage, or split the very mountains in whirling that terrible and heavy mace of mine, decked with gold. Like the tempest, I can break down gigantic trees looking like hills.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -469,7 +491,7 @@ Like the tempest, I can break down gigantic trees looking like hills.
 
 <details><summary>Ganguli</summary>
 
-I can, with my arrows, rout the united celestials with Indra at their head, together with all the Rakshasas, O Partha, and the Asuras, the Uragas and human beings. Knowing me, thy brother, to be such, O bull among men, it behoveth thee not, O thou of immeasurable prowess, to entertain any fear about Drona's son. Or, O Vibhatsu, stand thou here, with all these bulls amongst men.
+I can, with my arrows, rout the united celestials with Indra at their head, together with all the Rakshasas, O Partha, and the Asuras, the Uragas and human beings. Knowing me, thy brother, to be such, O bull among men, it behoveth thee not, O thou of immeasurable prowess, to entertain any fear about Drona's son.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -514,7 +536,7 @@ I can, with my arrows, rout the united celestials with Indra at their head, toge
 
 <details><summary>Ganguli</summary>
 
-Alone and unsupported, I shall, armed with my mace, vanquish this one in great battle.'
+Or, O Vibhatsu, stand thou here, with all these bulls amongst men. Alone and unsupported, I shall, armed with my mace, vanquish this one in great battle.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,7 +597,7 @@ After Bhima had ended, the son of the Panchala king, addressing Partha, said the
 
 To which of these six was that Drona devoted who has been stain by me? Fallen off from the duties of his own order and practising those of the Kshatriya order, that achiever of wicked deeds used to stay us by means of superhuman weapons.
 
-Professing himself to be a Brahmana, he was in the habit of using irresistible illusion. By an illusion itself hath he been slain today. O Partha, what is there that is improper in this? Drona having been thus punished by me, if his son, from rage, uttereth loud roars, what do you lose by that? I do not think it at all wonderful that Drona's son, urging the Kauravas to battle, will cause them to be slain, unable to protect them himself. Thou art acquainted with morality.
+Professing himself to be a Brahmana, he was in the habit of using irresistible illusion. By an illusion itself hath he been slain today. O Partha, what is there that is improper in this? Drona having been thus punished by me, if his son, from rage, uttereth loud roars, what do you lose by that?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -630,7 +652,7 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>Ganguli</summary>
 
-Why then dost thou say that I am a slayer of my preceptor?
+I do not think it at all wonderful that Drona's son, urging the Kauravas to battle, will cause them to be slain, unable to protect them himself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -675,7 +697,7 @@ Why then dost thou say that I am a slayer of my preceptor?
 
 <details><summary>Ganguli</summary>
 
-It was for this that I was born as a son to the king of the Panchalas, having sprung from the (sacrificial) fire.
+Thou art acquainted with morality. Why then dost thou say that I am a slayer of my preceptor? It was for this that I was born as a son to the king of the Panchalas, having sprung from the (sacrificial) fire.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,7 +722,7 @@ It was for this that I was born as a son to the king of the Panchalas, having sp
 
 <details><summary>Ganguli</summary>
 
-How, O Dhananjaya, you call him a Brahmana or Kshatriya, with whom, while engaged in battle, all acts, proper and improper, were the same? O foremost of men, why should not he be slain, by any means in our power, who, deprived of his senses in wrath, used to slay with the Brahma weapons even those that were unacquainted with weapons?
+How, O Dhananjaya, you call him a Brahmana or Kshatriya, with whom, while engaged in battle, all acts, proper and improper, were the same?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,7 +747,7 @@ How, O Dhananjaya, you call him a Brahmana or Kshatriya, with whom, while engage
 
 <details><summary>Ganguli</summary>
 
-He that is unrighteous is said by those that are righteous to be equal to poison.
+O foremost of men, why should not he be slain, by any means in our power, who, deprived of his senses in wrath, used to slay with the Brahma weapons even those that were unacquainted with weapons? He that is unrighteous is said by those that are righteous to be equal to poison.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,7 +778,7 @@ He that is unrighteous is said by those that are righteous to be equal to poison
 
 <details><summary>Ganguli</summary>
 
-Knowing this, O thou that art well versed with the truths of morality, why dost thou, O Arjuna, reproach me? That cruel car-warrior was seized and slain by me. I have done nothing that is worthy of reproach.
+Knowing this, O thou that art well versed with the truths of morality, why dost thou, O Arjuna, reproach me?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -778,11 +800,6 @@ Knowing this, O thou that art well versed with the truths of morality, why dost 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Why then, O Vibhatsu, dost thou not congratulate me?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,9 +823,7 @@ Why then, O Vibhatsu, dost thou not congratulate me?
 
 <details><summary>Ganguli</summary>
 
-O Partha, I have cut off that terrible head, like unto the blazing sun or virulent poison or the all-destroying Yuga fire, of Drona.
-
-Why then dost thou not applaud an act that is worthy of applause? He had slain in battle only my kinsmen and not those of any one else.
+That cruel car-warrior was seized and slain by me. I have done nothing that is worthy of reproach. Why then, O Vibhatsu, dost thou not congratulate me? O Partha, I have cut off that terrible head, like unto the blazing sun or virulent poison or the all-destroying Yuga fire, of Drona.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -839,7 +854,7 @@ Why then dost thou not applaud an act that is worthy of applause? He had slain i
 
 <details><summary>Ganguli</summary>
 
-I say that having only cut off his head, the fever of my heart hath not abated.
+Why then dost thou not applaud an act that is worthy of applause? He had slain in battle only my kinsmen and not those of any one else. I say that having only cut off his head, the fever of my heart hath not abated.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -920,7 +935,7 @@ It hath been heard, O Arjuna, that one incurreth sin by not slaying his foes. Ev
 
 <details><summary>Ganguli</summary>
 
-He hath been righteously slain by me in battle, O son of Pandu, even as thou hast slain the brave Bhagadatta, thy friend. Having slain thy grandsire in battle, thou regardest that act to be righteous.
+He hath been righteously slain by me in battle, O son of Pandu, even as thou hast slain the brave Bhagadatta, thy friend.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -945,7 +960,7 @@ He hath been righteously slain by me in battle, O son of Pandu, even as thou has
 
 <details><summary>Ganguli</summary>
 
-Why then shouldst thou regard it unrighteous in me for my having slain my wretched foe?
+Having slain thy grandsire in battle, thou regardest that act to be righteous. Why then shouldst thou regard it unrighteous in me for my having slain my wretched foe?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -39,11 +39,7 @@ Yudhishthira said,--'I bid farewell unto all the Bharatas, unto my old grand-sir
 
 Vaisampayana continued,--"Overcome with shame none of those that were present there, could tell Yudhishthira anything. Within their hearts, however, they prayed for the welfare of that intelligent prince.
 
-Vidura then said,--The reverend Pritha is a princess by birth. It behoveth her not to go into the woods. Delicate and old and ever known to happiness the blessed one will live, respected by me, in my abode. Known this, ye sons of Pandu. And let safety be always yours.'
-
-Vaisampayana continued,--'The Pandavas thereupon said,--O sinless one, let it be as thou sayest. Thou art our uncle, and, therefore like as our father. We also are all obedient to thee. Thou art, O learned one, our most respected superior. We should always obey what thou choosest to command. And, O high-souled one, order thou whatever else there is that remaineth to be done.
-
-"Vidura replied,--'O Yudhishthira, O bull of the Bharata race, know this to be my opinion, that one that is vanquished by sinful means need not be pained by such defeat. Thou knowest every rule of morality; Dhananjaya is ever victorious in battle; Bhimasena is the slayer of foes; Nakula is the gatherer of wealth; Sahadeva hath administrative talents, Dhaumya is the foremost of all conversant with the vedas; and the well-behaved Draupadi is conversant with virtue and economy. Ye are attached to one another and feel delight at one another's sight and enemies can not separate you from one another, and ye are contented. Therefore, who is there that will not envy ye? O Bharata, this patient abstraction from the possession of the world will be of great benefit to thee.
+Vidura then said,--The reverend Pritha is a princess by birth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,11 +78,6 @@ _युधिष्ठिर बोले—_ मैं भरतवंशके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-No foe, even if he were equal to sakra himself, will be able to stand it.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च किंचिदथोचुस्तं ह्रिया सन्ना युधिष्ठिरम्।  
@@ -121,7 +112,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>Ganguli</summary>
 
-Formerly thou wert instructed on the mountains of Himavat by Meru Savarni; in the town of Varanavata by Krishna Dwaipayana; on the cliff of Bhrigu by Rama; and on the banks of the Dhrishadwati by Sambhu himself. Thou hast also listened to the instruction of the great Rishi Asita on the hills of Anjana; and thou becamest a disciple of Bhrigu on the banks of the Kalmashi. Narada and this thy priest Dhaumya will now become thy instructors. In the matter of the next world, abandon not these excellent lessons thou hast obtained from the Rishis.
+It behoveth her not to go into the woods.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,7 +149,7 @@ _विदुर बोले—_ कुन्तीकुमारो! रा�
 
 <details><summary>Ganguli</summary>
 
-O son of Pandu. thou surpassest in intelligence even Pururavas, the son of Ila; in strength, all other monarchs, and in virtue, even the Rishis.
+Delicate and old and ever known to happiness the blessed one will live, respected by me, in my abode. Known this, ye sons of Pandu. And let safety be always yours.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +171,11 @@ _पाण्डवोंने कहा—_ बहुत अच्छा, ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--'The Pandavas thereupon said,--O sinless one, let it be as thou sayest. Thou art our uncle, and, therefore like as our father. We also are all obedient to thee. Thou art, O learned one, our most respected superior. We should always obey what thou choosest to command.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,9 +204,9 @@ _पाण्डवोंने कहा—_ बहुत अच्छा, ऐ�
 
 <details><summary>Ganguli</summary>
 
-Therefore, resolve thou earnestly to win victory, which belongeth to Indra; to control thy wrath, which belongeth to Yama; to give in charity, which belongeth to Kuvera; and to control all passions, which belongeth to Varuna. And, O Bharata, obtain thou the power of gladdening from the moon, the power of sustaining all from water; forbearance from the earth; energy from the entire solar disc; strength from the winds, and affluence from the other elements. Welfare and immunity from ailment be thine; I hope to see thee return. And, O Yudhishthira, act properly and duly in all seasons,--in those of distress--in those of difficulty,--indeed, in respect of everything, O son of Kunti, with our leave go hence. O Bharata, blessing be thine. No one can say that ye have done anything sinful before. We hope to see thee, therefore, return in safety and crowned with success."
+And, O high-souled one, order thou whatever else there is that remaineth to be done.
 
-Vaisampayana continued,--"Thus addressed by Vidura, Yudhishthira the son of Pandu, of prowess incapable of being baffled, saying, 'So be it,' bowing low unto Bhishma and Drona, went away."
+"Vidura replied,--'O Yudhishthira, O bull of the Bharata race, know this to be my opinion, that one that is vanquished by sinful means need not be pained by such defeat.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +234,11 @@ _विदुर बोले—_ भरतकुलभूषण युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou knowest every rule of morality; Dhananjaya is ever victorious in battle; Bhimasena is the slayer of foes; Nakula is the gatherer of wealth; Sahadeva hath administrative talents, Dhaumya is the foremost of all conversant with the vedas; and the well-behaved Draupadi is conversant with virtue and economy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वै धर्मं विजानीषे युद्धे जेता धनंजयः।  
@@ -257,13 +258,6 @@ _विदुर बोले—_ भरतकुलभूषण युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Vaisampayana said,--'Then when Draupadi was about to set out she went unto the illustrious Pritha and solicited her leave. And she also asked leave of the other ladies of the household who had all been plunged into grief. And saluting and embracing every one of them as each deserved, she desired to go away. Then there arose within the inner apartments of the Pandavas a loud wail of woe. And Kunti, terribly afflicted upon beholding Draupadi on the eve of her journey, uttered these words in a voice choked with grief,--
-
-'O child, grieve not that this great calamity hath overtaken thee.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,11 +279,6 @@ Vaisampayana said,--'Then when Draupadi was about to set out she went unto the i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thou art well conversant with the duties of the female sex, and thy behaviour and conduct also are as they should be.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यस्य प्रियाः सर्वे तथैव प्रियदर्शनाः।  
@@ -309,6 +298,11 @@ Thou art well conversant with the duties of the female sex, and thy behaviour an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye are attached to one another and feel delight at one another's sight and enemies can not separate you from one another, and ye are contented. Therefore, who is there that will not envy ye? O Bharata, this patient abstraction from the possession of the world will be of great benefit to thee. No foe, even if he were equal to sakra himself, will be able to stand it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,7 +333,7 @@ Thou art well conversant with the duties of the female sex, and thy behaviour an
 
 <details><summary>Ganguli</summary>
 
-It behoveth me not, O thou of sweet smiles, to instruct thee as to thy duties towards thy lords.
+Formerly thou wert instructed on the mountains of Himavat by Meru Savarni; in the town of Varanavata by Krishna Dwaipayana; on the cliff of Bhrigu by Rama; and on the banks of the Dhrishadwati by Sambhu himself. Thou hast also listened to the instruction of the great Rishi Asita on the hills of Anjana; and thou becamest a disciple of Bhrigu on the banks of the Kalmashi.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,7 +368,7 @@ It behoveth me not, O thou of sweet smiles, to instruct thee as to thy duties to
 
 <details><summary>Ganguli</summary>
 
-Thou art chaste and accomplished, and thy qualities have adorned the race of thy birth as also the race into which thou hast been admitted by marriage.
+Narada and this thy priest Dhaumya will now become thy instructors. In the matter of the next world, abandon not these excellent lessons thou hast obtained from the Rishis.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,11 +393,7 @@ Thou art chaste and accomplished, and thy qualities have adorned the race of thy
 
 <details><summary>Ganguli</summary>
 
-Fortunate are the Kauravas that they have not been burnt by thy wrath. O child, safely go thou blest by my prayers. Good women never suffer their hearts to the unstung at what is inevitable. Protected by virtue that is superior to everything, soon shalt thou obtain good fortune. While living in the woods, keep thy eye on my child Sahadeva. See that his heart sinketh not under this great calamity.'
-
-"Saying 'So be it!' the princess Draupadi bathed in tears, and clad in one piece of cloth, stained with blood, and with hair dishevelled left her mother-in-law. And as she went away weeping and wailing Pritha herself in grief followed her. She had not gone far when she saw her sons shorn of their ornaments and robes, their bodies clad in deerskins, and their heads down with shame. And she beheld them surrounded by rejoicing foes' and pitied by friends. Endued with excess of parental affection, Kunti approached her sons in that state, and embracing them all, and in accents choked by woe, She said these words,--
-
-"Ye are virtuous and good-mannered, and adorned with all excellent qualities and respectful behaviour. Ye are all high-minded, and engaged in the service of your superiors. And ye are also devoted to the gods and the performance of sacrifices.
+O son of Pandu. thou surpassest in intelligence even Pururavas, the son of Ila; in strength, all other monarchs, and in virtue, even the Rishis.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,7 +448,7 @@ Fortunate are the Kauravas that they have not been burnt by thy wrath. O child, 
 
 <details><summary>Ganguli</summary>
 
-Why, then, hath this calamity overtaken you. Whence is this reverse of fortune? I do not see by whose wickedness this sin hath overtaken you. Alas I have brought you forth. All this must be due to my ill fortune. It is for this that ye have been overtaken by this calamity, though ye all are endued with excellent virtues. In energy and prowess and strength and firmness and might, ye are not wanting. How shall ye now, losing your wealth and possessions, live poor in the pathless woods? If I had known before that ye were destined to live in the woods, I would not have on Pandit's death come from the mountains of Satasringa to Hastinapore. Fortunate was your father, as I now regard, for he truly reaped the fruit of his asceticism, and he was gifted with foresight, as he entertained the wish of ascending heaven, without having to feel any pain on account of his sons. Fortunate also was the virtuous Madri, as I regard her today, who had, it seems, a fore-knowledge of what would happen and who on that account, obtained the high path of emancipation and every blessing therewith. All, Madri looked upon me as her stay, and her mind and her affections were ever fixed on me. Oh, fie on my desire of life, owing to which suffer all this woe. Ye children, ye are all excellent and dear unto me. I have obtained you alter much suffering. I cannot leave you. Even I will go with you. Alas, O Krishna, (Draupadi), why dost thou leave me so? Everything endued with life is sure to perish. Hath Dhata (Brahma) himself forgotten to ordain my death? Perhaps, it is so, and, therefore, life doth not quit me. O Krishna, O thou who dwellest in Dwaraka, O younger brother of Sankarshana, where art thou? Why dost thou not deliver me and these best of men also from such woe? They say that thou who art without beginning and without end deliverest those that think of thee.
+Therefore, resolve thou earnestly to win victory, which belongeth to Indra; to control thy wrath, which belongeth to Yama; to give in charity, which belongeth to Kuvera; and to control all passions, which belongeth to Varuna.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,11 +482,6 @@ Why, then, hath this calamity overtaken you. Whence is this reverse of fortune? 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Why doth this saying become untrue. These my sons are ever attached to virtue and nobility and good fame and prowess. They deserve not to suffer affliction. Oh, show them mercy. Alas, when there are such elders amongst our race as Bhishma and Drona and Kripa, all conversant with morality and the science of worldly concerns, how could such calamity at all come?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमेः क्षमा च तेजश्च समग्रं सूर्यमण्डलात्।  
@@ -521,7 +506,7 @@ Why doth this saying become untrue. These my sons are ever attached to virtue an
 
 <details><summary>Ganguli</summary>
 
-O Pandu, O king, where art thou? Why sufferest thou quietly thy good children to be thus sent into exile, defeated at dice? O Sahadeva, desist from going. Thou art my dearest child, dearer, O son of Madri, than my body itself. Forsake me not. It behoveth thee to have some kindness for me. Bound by the ties of virtue, let these thy brothers go. But then, earn thou that virtue which springeth from waiting upon me.'"
+And, O Bharata, obtain thou the power of gladdening from the moon, the power of sustaining all from water; forbearance from the earth; energy from the entire solar disc; strength from the winds, and affluence from the other elements. Welfare and immunity from ailment be thine; I hope to see thee return. And, O Yudhishthira, act properly and duly in all seasons,--in those of distress--in those of difficulty,--indeed, in respect of everything, O son of Kunti, with our leave go hence. O Bharata, blessing be thine.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,9 +533,7 @@ O Pandu, O king, where art thou? Why sufferest thou quietly thy good children to
 
 <details><summary>Ganguli</summary>
 
-Vaisampayana continued,--"The Pandavas then consoled their weeping mother and with hearts plunged in grief set out for the woods. And Vidura himself also much afflicted, consoling the distressed Kunti with reasons, and led her slowly to his house. And the ladies of Dhritarashtra's house, hearing everything as it happened, viz., the exile (of the Pandavas) and the dragging of Krishna into the assembly where the princes had gambled, loudly wept censuring the Kauravas. And the ladies of the royal household also sat silent for a long time, covering their lotus-like faces with their fair hands. And king Dhritarashtra also thinking of the dangers that threatened his sons, became a prey to anxiety and could not enjoy peace of mind. And anxiously meditating on everything, and with mind deprived of its equanimity through grief, he sent a messenger unto Vidura, saying, 'Let Kshatta come to me without a moment's delay.'
-
-"At this summons, Vidura quickly came to Dhritarashtra's palace. And as soon as he came, the monarch asked him with great anxiety how the Pandavas had left Hastinapore."
+No one can say that ye have done anything sinful before. We hope to see thee, therefore, return in safety and crowned with success."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -583,6 +566,11 @@ Vaisampayana continued,--"The Pandavas then consoled their weeping mother and wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Thus addressed by Vidura, Yudhishthira the son of Pandu, of prowess incapable of being baffled, saying, 'So be it,' bowing low unto Bhishma and Drona, went away."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

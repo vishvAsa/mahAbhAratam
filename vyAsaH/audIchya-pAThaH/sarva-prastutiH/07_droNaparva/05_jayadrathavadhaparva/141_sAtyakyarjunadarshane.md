@@ -91,7 +91,7 @@ _संजय कहते हैं—_ राजन्! महाबाहु 
 
 <details><summary>Ganguli</summary>
 
-On that occasion we saw that the conduct of Sini's grandson in battle was extremely wonderful. So great was the lightness (of his movements) that having seen him on the west, we immediately saw him in the east.
+On that occasion we saw that the conduct of Sini's grandson in battle was extremely wonderful.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,11 +114,6 @@ On that occasion we saw that the conduct of Sini's grandson in battle was extrem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-North, south, east, west, and in the other subsidiary directions, that hero seemed to career dancingly, as if he constituted a hundred warriors in his single self.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +142,11 @@ North, south, east, west, and in the other subsidiary directions, that hero seem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So great was the lightness (of his movements) that having seen him on the west, we immediately saw him in the east.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,7 +179,7 @@ North, south, east, west, and in the other subsidiary directions, that hero seem
 
 <details><summary>Ganguli</summary>
 
-Beholding that conduct of Satyaki, endued with the sportive tread of the lion, the Trigarta warriors, unable to bear his prowess fled away towards (the division of) their own (countrymen).
+North, south, east, west, and in the other subsidiary directions, that hero seemed to career dancingly, as if he constituted a hundred warriors in his single self. Beholding that conduct of Satyaki, endued with the sportive tread of the lion, the Trigarta warriors, unable to bear his prowess fled away towards (the division of) their own (countrymen).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,7 +299,7 @@ Transgressing that division of the Kalingas which was incapable of being crossed
 
 <details><summary>Ganguli</summary>
 
-Beholding him approach, Kesava, addressing Partha, said, 'Yonder cometh the grandson of Sini, O Partha, following in thy wake. O thou of prowess incapable of being baffled, he is thy disciple and friend.
+Beholding him approach, Kesava, addressing Partha, said, 'Yonder cometh the grandson of Sini, O Partha, following in thy wake.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,11 +321,6 @@ Beholding him approach, Kesava, addressing Partha, said, 'Yonder cometh the gran
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-That bull among men, regarding all the warriors as straw, hath vanquished them.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,7 +344,7 @@ That bull among men, regarding all the warriors as straw, hath vanquished them.
 
 <details><summary>Ganguli</summary>
 
-Inflicting terrible injuries upon the Kaurava warriors, Satyaki, who is dear to thee as life, cometh towards thee, O Kiritin!
+O thou of prowess incapable of being baffled, he is thy disciple and friend. That bull among men, regarding all the warriors as straw, hath vanquished them. Inflicting terrible injuries upon the Kaurava warriors, Satyaki, who is dear to thee as life, cometh towards thee, O Kiritin!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -609,7 +604,7 @@ Having caused a river of blood for its mire, and regarding the Kauravas as straw
 
 <details><summary>Ganguli</summary>
 
-The son of Kunti, without being cheerful, said these words unto Kesava, 'The arrival of Satyaki, O mighty-armed one, is scarcely agreeable to me. I do not, O Kesava, know how king Yudhishthira the Just is. Now that he is separated from Satwata, I doubt whether he is alive; O mighty-armed one, this Satyaki should have protected the king. Why then, O Krishna, hath this one, leaving Yudhishthira followed in my wake? The king, therefore, hath been abandoned to Drona.
+The son of Kunti, without being cheerful, said these words unto Kesava, 'The arrival of Satyaki, O mighty-armed one, is scarcely agreeable to me. I do not, O Kesava, know how king Yudhishthira the Just is. Now that he is separated from Satwata, I doubt whether he is alive; O mighty-armed one, this Satyaki should have protected the king.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,7 +649,7 @@ The son of Kunti, without being cheerful, said these words unto Kesava, 'The arr
 
 <details><summary>Ganguli</summary>
 
-The ruler of the Sindhus hath not yet been slain.
+Why then, O Krishna, hath this one, leaving Yudhishthira followed in my wake? The king, therefore, hath been abandoned to Drona. The ruler of the Sindhus hath not yet been slain.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -801,21 +796,7 @@ Will success be Satyaki's in this encounter? Having crossed the very ocean, will
 
 <details><summary>Ganguli</summary>
 
-Encountering that foremost one amongst the Kurus, viz., the high-souled Bhurisravas, skilled in weapons, will Satyaki have good fortune? I regard this, O Kesava, to have been an error of judgment on the part of king Yudhishthira the Just. Casting of all fear of the preceptor, he hath despatched Satyaki (from away his side). Like a sky-ranging hawk after a peace of meat, Drona always endeavoureth after the seizure of king Yudhishthira the Just. Will the king be free from all danger?'
-
-"Sanjaya said, 'Beholding Satwata, invincible in battle coming (towards Arjuna), Bhurisravas, in rage, O king, suddenly advanced towards him. He of Kuru's race, then, O king, addressing that bull of Sini's race, said, 'By luck it, is thou that hast today come within the range of my vision. Today in this; battle, I obtain the wish I had always cherished. If thou dost not flee away from battle, thou wilt not escape me with life. Slaying thee today in fight, thou that art ever proud of thy heroism, I will, O thou of Dasarha's race, gladden the Kuru king Suyodhana. Those heroes, viz., Kesava and Arjuna, will today together behold thee lying on the field of battle, scorched with my arrows. Hearing that thou hast been slain by me, the royal son of Dharma, who caused thee to penetrate into this host, will today be covered with shame. Pritha's son, Dhananjaya, will today behold my prowess when he sees thee slain and lying on the earth, covered with gore. This encounter with thee hath always been desired by me, like the encounter of Sakra with Vali in the battle between the gods and the Asuras in days of old. Today I will give thee dreadful battle, O Satwata! Thou shalt thence truly understand (the measure of) my energy, might, and manliness. Slain by me in battle, thou shalt today proceed to the abode of Yama, like Ravana's son (Indrajit) slain by Lakshmana, the younger brother of Rama.
-
-Today, Krishna and Partha and king Yudhishthira the Just, O thou of Madhu's race, witnessing thy slaughter will, without doubt, be overcome with despondency and will give up battle. Causing thy death today, O Madhava, with keen shafts, I will gladden the wives of all those that have been slain by thee in battle. Having come within the scope of my vision, thou shalt not escape, like a small deer from within the range of a lion's vision.' Hearing these words of his, Yuyudhana, O king, answered him with a laugh, saying, 'O thou of Kuru's race, I am never inspired with fear in battle. Thou shalt not succeed in terrifying me with thy words only. He will slay me in battle who will succeed in disarming me. He that will slay me in battle will slay (foes) for all time to come. What is the use of such idle and long-winded boast in words? Accomplish in deed what thou sayest. Thy words seem to be as fruitless as the roar of autumnal clouds. Hearing, O hero, these roars of thine, I cannot restrain my laughter. Let that encounter, O thou of Kuru's race, which has been desired by thee so long, take place today. My heart, O sire, inspired as it is with the desire of an encounter with thee, cannot brook any delay. Before slaying thee, I shall not abstain from the fight, O wretch.' Rebuking each other in such words, those two bulls among men, both excited with great wrath, struck each other in battle, each being desirous of taking the other's life.
-
-Those great bowmen both endued with great might, encountered each other in battle, each challenging the other, like two wrathful elephants in rut for the sake of a she-elephant in her season. And those two chastisers of foes, viz., Bhurisravas and Satyaki, poured upon each other dense showers of arrows like two masses of clouds. Then Somadatta's son, having shrouded the grandson of Sini with swift coursing shafts, once more pierced the latter, O chief of the Bharatas, with many keen shafts, from desire of slaying him. Having pierced Satyaki with ten shafts, Somadatta's son sped many other keen shafts at that bull amongst the Sinis, from a desire of compassing his destruction. Satyaki, however, O lord, cut off, with the power of his weapons, all those keen shafts of Bhurisravas, O king, in the welkin, before, in fact, any of them could reach him. Those two heroes, those two warriors that enhanced the fame of the Kurus and the Vrishnis respectively, both of noble lineage, thus poured upon each other their arrowy showers. Like two tigers fighting with their claws or two huge elephants with their tusks they mangled each other with shafts and darts, such as car-warriors may use. Mangling each other's limbs, and with blood issuing out of their wounds, those two warriors engaged in a gambling match in which their lives were at the stake, checked and confounded each other.
-
-Those heroes of excellent feats, those enhancers of the fame of the Kurus and the Vrishnis, thus fought with each other, like two leaders of elephantine herds. Indeed, those warriors, both coveting the highest region, both cherishing the desire of very soon attaining the region of Brahman, thus roared at each other. Indeed, Satyaki and Somadatta's son continued to cover each other with their arrowy showers in the sight of the Dhartarashtras filled with joy. And the people there witnessed that encounter between those two foremost of warriors who were fighting like two leaders of elephantine herds for the sake of a she-elephant in her season. Then each slaying the other's steeds and cutting off the other's bow, those car-less combatants encountered each other with swords in a dreadful fight. Taking up two beautiful and large and bright shields made of bull's hide, and two naked swords, they careered on the field. Stalking in circles and in diverse other kinds of courses duly, those grinders of foes excited with rage, frequently struck each other. Armed with swords, clad in bright armour, decked with cuirass and Angadas, those two famous warriors showed diverse kinds of motion. They wheeled about on high and made side-thrusts, and ran about, and rushed forward and rushed upwards. And those chastisers of foes began to strike each other with their swords. And each of them looked eagerly for the dereliction of the other.
-
-And both of those heroes leapt beautifully and both showed their skill in that battle, began also to make skilful passes at each other, and having struck each other, O king, those heroes took rest for a moment in the sight of all the troops. Having with their swords cut in pieces each other's beautiful shield, O king, decked with a hundred moons, those tigers among men, engaged themselves in a wrestling encounter. Both having broad chests, both having long arms, both well-skilled in wrestling, they encountered each other with their arms of iron that resembled spiked maces. And they struck each other with their arms, and seized each other's arms, and each seized with his arms the other's neck. And the skill they had acquired by exercise, contributed to the joy of all the warriors that stood as spectators of the encounter. And as those heroes fought with each other, O king, in that battle, loud and terrible were the sounds produced by them, resembling the fall of the thunder upon the mountain breast.
-
-Like two elephants encountering each other with the end of their tusks, or like two bulls with their horns, those two illustrious and foremost warriors of the Kuru and the Satwata races, fought with each other, sometimes binding each other with their arms, sometimes striking each other with their heads, sometimes intertwining each other's legs, sometimes slapping their armpits, sometimes pinching each other with their nails, sometimes clasping each other tightly, sometimes twining their legs round each other's loins, sometimes rolling on the ground, sometimes advancing, sometimes receding, sometimes rising up, and sometimes leaping up. Indeed, those two and thirty kinds of separate manoeuvres that characterise encounters of that kind.
-
-"When Satwata's weapons were exhausted during his engagement with Bhurisravas, Vâsudeva said unto Arjuna, 'Behold that foremost of all bowmen, viz., Satyaki, engaged in battle, deprived of car. He hath entered the Bharata host, having pierced through it, following in thy wake, O son of Pandu! He hath fought with all the Bharata warriors of great energy. The giver of large sacrificial presents, viz., Bhurisravas, hath encountered that foremost of warriors while tired with fatigue. Desirous of battle, Bhurisravas is about to encounter. Then that warrior invincible in battle, viz., Bhurisravas, excited with wrath, vigorously struck Satyaki, O king, like an infuriated elephant striking an infuriated compeer. Those two foremost of warriors, both upon their cars, and both excited with wrath, fought on, king, Kesava, and Arjuna witnessing their encounter. Then the mighty-armed Krishna, addressing Arjuna, said, 'Behold, that tiger among the Vrishnis and the Andhakas has succumbed to Somadatta's son. Having achieved the most difficult feats, exhausted with exertion, he hath been deprived of his car. O Arjuna, protect Satyaki, thy heroic disciple. See that foremost of men may not, for thy sake, O tiger among men, succumb to Bhurisravas, devoted to sacrifices. O puissant one, speedily do what is needed.' Dhananjaya, with a cheerful heart addressing Vâsudeva, said, 'Behold, that bull amongst the Rurus and that foremost one among the Vrishnis are sporting with each other, like a huge elephant mad with rage sporting with a mighty lion in the forest. While Dhananjaya the son of Pandu was thus speaking, loud cries of oh and alas arose among the troops, O bull of Bharata's race, since the mighty-armed Bhurisravas, exerting vigorously struck Satyaki and brought him down upon the ground. And like a lion dragging an elephant, that foremost one of Kuru's race, viz., Bhurisravas, that giver of profuse presents at sacrifices, dragging that foremost one amongst the Satwatas, looked resplendent in that battle. Then Bhurisravas in that encounter, drawing his sword from the scabbard, seized Satyaki by the hair of his head and struck him at the chest with his feet. Bhurisravas then was about to cut off from Satyaki's trunk his head decked with ear-rings. For sometime, the Satwata hero rapidly whirled his head with the arm of Bhurisravas that held it by the hair, like a potter's wheel whirled round with the staff. Beholding Satwata thus dragged in battle by Bhurisravas. Vâsudeva once more, O king, addressed Arjuna and said, 'Behold, that tiger among the Vrishnis and the Andhakas, that disciple of thine, O mighty-armed one, not inferior to thee in bowmanship, hath succumbed to Somadatta's son. O Partha, since Bhurisravas is thus prevailing over the Vrishni hero, Satyaki, of prowess incapable of being baffled, the very name of the latter is about to be falsified. Thus addressed by Vâsudeva the mighty-armed son of Pandu, mentally worshipped Bhurisravas in that battle, saying, 'I am glad that, Bhurisravas, that enhancer of the fame of the Kurus, is dragging Satyaki in battle, as if in sport.
+Encountering that foremost one amongst the Kurus, viz., the high-souled Bhurisravas, skilled in weapons, will Satyaki have good fortune?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -846,7 +827,7 @@ Like two elephants encountering each other with the end of their tusks, or like 
 
 <details><summary>Ganguli</summary>
 
-Without slaying Satyaki that foremost one among the heroes of the Vrishni race, the Kuru warrior is only dragging him like a mighty lion in the forest dragging a huge elephant.' Mentally applauding the Kuru warrior thus, O king, the mighty-armed Arjuna, the son of Pritha, replied unto Vasudeva, saying, 'My eyes having rested upon of the Sindhus, I could not, O Madhava, see Satyaki. I shall, however, for the sake of that Yadava warrior, achieve a most difficult feat.' Having said these words, in obedience to Vâsudeva, the son of Pandu, fixed on Gandiva a sharp razor-headed arrow.
+I regard this, O Kesava, to have been an error of judgment on the part of king Yudhishthira the Just. Casting of all fear of the preceptor, he hath despatched Satyaki (from away his side).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -877,9 +858,7 @@ Without slaying Satyaki that foremost one among the heroes of the Vrishni race, 
 
 <details><summary>Ganguli</summary>
 
-That arrow, shot by Partha's hand and resembling a meteor flashing down from the firmament, cut off the Kuru warrior's arm with the sword in the grasp and decked with Angada.'" [^g7_7_141_2_n1]
-
-[^g7_7_141_2_n1]: do not render 55 literally. Satyaki is called 'Satyavikrama,' i.e., of true prowess' or 'of prowess incapable of being baffled.' If he sustains a defeat today at Bhurisrava's hand, that title of his will be falsified. This is all that Krishna means.
+Like a sky-ranging hawk after a peace of meat, Drona always endeavoureth after the seizure of king Yudhishthira the Just. Will the king be free from all danger?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

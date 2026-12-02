@@ -144,9 +144,9 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 5–6)</summary>
+<details><summary>Ganguli</summary>
 
-"Jarasandha said,--'I do not recollect if I ever acted injuriously towards ye! Even upon a careful mental scrutiny I fail to see the injury I did unto ye. When I have never done ye an injury, why, ye Brahmanas do ye regard me, who am innocent, as your foe?
+"Jarasandha said,--'I do not recollect if I ever acted injuriously towards ye! Even upon a careful mental scrutiny I fail to see the injury I did unto ye. When I have never done ye an injury, why, ye Brahmanas do ye regard me, who am innocent, as your foe? O, answer me truly, for this, indeed, is the rule followed by the honest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,7 +206,7 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 
 <details><summary>Ganguli</summary>
 
-O, answer me truly, for this, indeed, is the rule followed by the honest. The mind is pained at the injury to one's pleasure and morality.
+The mind is pained at the injury to one's pleasure and morality.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,7 +358,7 @@ Why dost thou, therefore, seek to perform a sacrifice unto god Sankara by slaugh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–23)</summary>
+<details><summary>Ganguli</summary>
 
 Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 </details>
@@ -399,6 +399,11 @@ Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One always obtaineth the fruits of whatever acts one performeth under whatever circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यां यस्यामवस्थायां यद् यत् कर्म करोति यः।  
@@ -418,6 +423,11 @@ Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, desirous as we are of helping all distressed people, we have, for the prosperity of our race, come hither to slay thee, the slaughterer of our relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +504,11 @@ Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou thinkest that there is no man among the Kshatriyas (equal to thee). This, O king, is a great error of judgment on thy part. What Kshatriya is there, O king, who endued with greatness of soul and recollecting the dignity of his own parentage, would not ascend to eternal heaven that hath not its like anywhere, falling in open fight? Know O bull among men, that Kshatriyas engage themselves in battle, as persons installed in sacrifices, with heaven in view, and vanquish the whole world!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं ह्येव समास्थाय रणयज्ञेषु दीक्षिताः।  
@@ -518,6 +533,11 @@ Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Study of the Vedas, great fame, ascetic penances, and death in battle, are all acts that lead to heaven. The attainment of heaven by the three other acts may be uncertain, but death in battle hath that for its certain consequence. Death in battle is the sure cause of triumph like Indra's. It is graced by numerous merits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +574,11 @@ Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this reason that he of a hundred sacrifices (Indra) hath become what he is, and by vanquishing the Asuras he ruleth the universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +677,11 @@ Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hostility with whom else than thee is so sure of leading to heaven, proud as thou art of the excessive strength of thy vast Magadha host? Don't disregard others, O king. Valour dwelleth in every man. O king of men, there are many men whose valour may be equal or superior to thine. As long as these are not known, so long only art thou noted for thy valour. Thy prowess, O king, can be borne by us. It is, therefore, that I say so. O king of Magadha, cast off thy superiority and pride in the presence of those that are thy equals. Go not, O king, with thy children and ministers and army, into the regions of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहि त्वं सदृशेष्वेव मानं दर्पं च मागध।  
@@ -674,7 +704,7 @@ Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
 
 <details><summary>Ganguli</summary>
 
-One always obtaineth the fruits of whatever acts one performeth under whatever circumstances.
+Damvodhava, Kartavirya, Uttara, and Vrihadratha, were kings that met with destruction, along with all their forces, for having disregarded their superiors. Desirous of liberating the captive monarchs from thee, know that we are certainly not Brahmanas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,9 +733,9 @@ One always obtaineth the fruits of whatever acts one performeth under whatever c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 25–27)</summary>
+<details><summary>Ganguli</summary>
 
-Therefore, desirous as we are of helping all distressed people, we have, for the prosperity of our race, come hither to slay thee, the slaughterer of our relatives.
+I am Hrishesha otherwise called Sauri, and these two heroes among men are the sons of Pandu.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +763,11 @@ Therefore, desirous as we are of helping all distressed people, we have, for the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king of Magadha, we challenge thee. Fight standing before us. Either set free all the monarchs, or go thou to the abode of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +800,11 @@ Therefore, desirous as we are of helping all distressed people, we have, for the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Jarasandha said,--'I never make a captive of a king without first vanquishing him. Who hath been kept here that hath not been defeated in war?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाजितान् वै नरपतीनहमादद्मि कांश्चन।  
@@ -795,9 +835,9 @@ _जरासंधने कहा—_ श्रीकृष्ण! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 28–32)</summary>
+<details><summary>Ganguli</summary>
 
-Thou thinkest that there is no man among the Kshatriyas (equal to thee). This, O king, is a great error of judgment on thy part. What Kshatriya is there, O king, who endued with greatness of soul and recollecting the dignity of his own parentage, would not ascend to eternal heaven that hath not its like anywhere, falling in open fight? Know O bull among men, that Kshatriyas engage themselves in battle, as persons installed in sacrifices, with heaven in view, and vanquish the whole world!
+This, O Krishna, it hath been said, is the duty that should be followed by the Kshatriyas, viz., to bring others under sway by the exhibition of prowess and then to treat them as slaves. Having gathered these monarchs with the intention of offering them as sacrifices unto the god, how shall I, O Krishna, from fear liberate them to-day, when I recollect also the duty I have recited of a Kshatriya?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -851,6 +891,11 @@ Thou thinkest that there is no man among the Kshatriyas (equal to thee). This, O
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With troops against troops arrayed in order of battle, or alone against one, or against two, or against three, at the same time or separately, I am ready to fight.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्यं सैन्येन व्यूढेन एक एकेन वा पुनः।  
@@ -887,6 +932,11 @@ Thou thinkest that there is no man among the Kshatriyas (equal to thee). This, O
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"Having spoken thus, and desiring to fight with those heroes of terrible achievements, king Jarasandha ordered (his son) Sahadeva to be installed on the throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा जरासंधः सहदेवाभिषेचनम् ।  
@@ -914,6 +964,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O bull of the Bharata race, the king, on the eve of battle, thought of his two generals Kausika and Chitrasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु सेनापतिं राजा सस्मार भरतर्षभ।  
@@ -934,9 +989,9 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 33–44)</summary>
+<details><summary>Ganguli</summary>
 
-Study of the Vedas, great fame, ascetic penances, and death in battle, are all acts that lead to heaven.
+These two, O king, were formerly called by everybody in the world of men by the respectful appellations of Hansa and Dimvaka.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1027,11 @@ Study of the Vedas, great fame, ascetic penances, and death in battle, are all a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, that tiger among men, the lord Sauri ever devoted to truth, the slayer of Madhu, the younger brother of Haladhara, the foremost of all persons having their senses under complete control, keeping in view the command of Brahma and remembering that the ruler of Magadha was destined to be slain in battle by Bhima and not by the descendant of Madhu (Yadavas), desired not to slay himself king Jarasandha, that foremost of all men endued with strength, that hero possessed of the prowess of a tiger, that warrior of terrible valour."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1269,11 +1329,6 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 45–46)</summary>
-
-The attainment of heaven by the three other acts may be uncertain, but death in battle hath that for its certain consequence.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवतीर्य ततो राजा खड्‌गमुद्‌धृत्य निर्मलम्।  
@@ -1313,11 +1368,6 @@ The attainment of heaven by the three other acts may be uncertain, but death in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 47–48)</summary>
-
-Death in battle is the sure cause of triumph like Indra's.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1359,11 +1409,6 @@ Death in battle is the sure cause of triumph like Indra's.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-It is graced by numerous merits.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यास्त्वमष्टमं गर्भं जातमात्रं महीपते।  
@@ -1385,11 +1430,6 @@ It is graced by numerous merits.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 50–52)</summary>
-
-It is for this reason that he of a hundred sacrifices (Indra) hath become what he is, and by vanquishing the Asuras he ruleth the universe.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1462,11 +1502,6 @@ It is for this reason that he of a hundred sacrifices (Indra) hath become what h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 53–57)</summary>
-
-Hostility with whom else than thee is so sure of leading to heaven, proud as thou art of the excessive strength of thy vast Magadha host?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1574,11 +1609,6 @@ Hostility with whom else than thee is so sure of leading to heaven, proud as tho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 58–59)</summary>
-
-Don't disregard others, O king. Valour dwelleth in every man. O king of men, there are many men whose valour may be equal or superior to thine. As long as these are not known, so long only art thou noted for thy valour. Thy prowess, O king, can be borne by us.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते क्लिश्यमानास्तु पुण्डरीकाक्षमच्युतम् ।  
@@ -1623,11 +1653,6 @@ Don't disregard others, O king. Valour dwelleth in every man. O king of men, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 60–61)</summary>
-
-It is, therefore, that I say so.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः श्रुत्वा जरासंधो माधवेन हतं युधि।  
@@ -1669,11 +1694,6 @@ It is, therefore, that I say so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O king of Magadha, cast off thy superiority and pride in the presence of those that are thy equals.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रसेनं च वृष्णींश्च महाबलसमन्वितः।  
@@ -1697,11 +1717,6 @@ O king of Magadha, cast off thy superiority and pride in the presence of those t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Go not, O king, with thy children and ministers and army, into the regions of Yama. Damvodhava, Kartavirya, Uttara, and Vrihadratha, were kings that met with destruction, along with all their forces, for having disregarded their superiors. Desirous of liberating the captive monarchs from thee, know that we are certainly not Brahmanas.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

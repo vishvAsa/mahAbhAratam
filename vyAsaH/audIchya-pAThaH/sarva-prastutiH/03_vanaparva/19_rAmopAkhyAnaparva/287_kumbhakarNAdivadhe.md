@@ -29,9 +29,9 @@ title_full = "287 कुम्भकर्ण, वज्रवेग और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–2)</summary>
+<details><summary>Ganguli</summary>
 
-"Markandeya said, "Then Kumbhakarna set out from the city, accompanied by his followers. And soon he beheld the victorious monkey troops encamped before him.
+"Markandeya said, "Then Kumbhakarna set out from the city, accompanied by his followers. And soon he beheld the victorious monkey troops encamped before him. And passing them by with the object of seeking out Rama, he beheld the son of Sumitra standing at his post, bow in hand.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,7 +81,7 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>Ganguli</summary>
 
-And passing them by with the object of seeking out Rama, he beheld the son of Sumitra standing at his post, bow in hand. Then the monkey warriors, speedily advancing towards him, surrounded him on all sides.
+Then the monkey warriors, speedily advancing towards him, surrounded him on all sides.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,7 +107,7 @@ And passing them by with the object of seeking out Rama, he beheld the son of Su
 
 <details><summary>Ganguli</summary>
 
-And then they commenced to strike him with numberless large trees.
+And then they commenced to strike him with numberless large trees. And many amongst them fearlessly began to tear his body with their nails.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,7 +139,7 @@ And then they commenced to strike him with numberless large trees.
 
 <details><summary>Ganguli</summary>
 
-And many amongst them fearlessly began to tear his body with their nails. And those monkeys began to fight with him in various ways approved by the laws of warfare.
+And those monkeys began to fight with him in various ways approved by the laws of warfare.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,9 +168,9 @@ And many amongst them fearlessly began to tear his body with their nails. And th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 6–10)</summary>
+<details><summary>Ganguli</summary>
 
-And they soon overwhelmed that chief of the Rakshasas with a shower of terrible weapons of various kinds. And attacked by them thus, Kumbhakarna only laughed at them and began to eat them up.
+And they soon overwhelmed that chief of the Rakshasas with a shower of terrible weapons of various kinds. And attacked by them thus, Kumbhakarna only laughed at them and began to eat them up. And he devoured those foremost of monkeys known by the name of Chala, and Chandachala, and Vajravahu. And beholding that fearful act of the Rakshasa, other monkeys were frightened and set forth a loud wail of fear.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +277,11 @@ And they soon overwhelmed that chief of the Rakshasas with a shower of terrible 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing the screams of those monkey-leaders, Sugriva boldly advanced towards Kumbhakarna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विनद्य सहसा शालस्पर्शविबोधितः ॥ १० ॥  
@@ -303,13 +308,11 @@ And they soon overwhelmed that chief of the Rakshasas with a shower of terrible 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 11–21)</summary>
+<details><summary>Ganguli</summary>
 
-And he devoured those foremost of monkeys known by the name of Chala, and Chandachala, and Vajravahu. And beholding that fearful act of the Rakshasa, other monkeys were frightened and set forth a loud wail of fear. And hearing the screams of those monkey-leaders, Sugriva boldly advanced towards Kumbhakarna. And that high-souled king of the monkeys swiftly approaching the Rakshasa, violently struck him on the head with the trunk of a Sala tree. And though the high-souled Sugriva always prompt in action broke that Sala tree on the head of Kumbhakarna, he failed to make any impression on that Rakshasa.
+And that high-souled king of the monkeys swiftly approaching the Rakshasa, violently struck him on the head with the trunk of a Sala tree. And though the high-souled Sugriva always prompt in action broke that Sala tree on the head of Kumbhakarna, he failed to make any impression on that Rakshasa.
 
 And then, as if roused from his torpor by that blow, Kumbhakarna stretching forth his arms seized Sugriva by main force. And beholding Sugriva dragged away by the Rakshasa, the heroic son of Sumitra, that delighter of his friends, rushed towards Kumbhakarna. And that slayer of hostile heroes, Lakshmana, advancing towards Kumbhakarna, discharged at him an impetuous and mighty arrow furnished with golden wings. And that arrow, cutting through his coat of mail and penetrating into his body, passed through it outright and struck into the earth, stained with the Rakshasa's blood. Kumbhakarna then, having his breast thus bored through, released the king of monkeys. And taking up a huge mass of stone as his weapon, the mighty warrior Kumbhakarna then rushed towards the son of Sumitra, aiming it at him. And as the Rakshasa rushed towards him, Lakshmana cut off his upraised arms by means of a couple of keen-edged shafts furnished with heads resembling razors. But as soon as the two arms of the Rakshasa were thus cut off, double that number of arms soon appeared on his person. Sumitra's son, however, displaying his skill in weapon, soon by means of similar arrows cut off those arms also, each of which had seized a mass of stone. At this, that Rakshasa assumed a form enormously huge and furnished with numerous heads and legs and arms. Then the son of Sumitra rived, with a Brahma weapon, that warrior looking like an assemblage of hill.
-
-And rent by means of that celestial weapon, that Rakshasa fell on the field of battle like a huge tree with spreading branches suddenly consumed by heaven's thunderbolt. And beholding Kumbhakarna endued with great activity and resembling the Asura Vritra himself, deprived of life and prostrated on the field of battle, the Rakshasa warriors fled in fear. And beholding the Rakshasa warriors running away from the field of battle, the younger brother of Dushana, rallying them, rushed in great wrath upon the son of Sumitra.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +521,11 @@ And rent by means of that celestial weapon, that Rakshasa fell on the field of b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And rent by means of that celestial weapon, that Rakshasa fell on the field of battle like a huge tree with spreading branches suddenly consumed by heaven's thunderbolt. And beholding Kumbhakarna endued with great activity and resembling the Asura Vritra himself, deprived of life and prostrated on the field of battle, the Rakshasa warriors fled in fear. And beholding the Rakshasa warriors running away from the field of battle, the younger brother of Dushana, rallying them, rushed in great wrath upon the son of Sumitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्‌वा वृत्रसंकाशं कुम्भकर्णं तरस्विनम्।  
@@ -589,7 +597,7 @@ Sumitra's son, however, with a loud roar, received with his winged shafts both t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 23–25)</summary>
+<details><summary>Ganguli</summary>
 
 The battle then, O son of Pritha, that took place between those two younger brothers of Dushana on the one hand and the intelligent Lakshmana on the other, was exceedingly furious and made the bristles of the spectators stand on end.
 </details>
@@ -663,6 +671,8 @@ The battle then, O son of Pritha, that took place between those two younger brot
 <details><summary>Ganguli</summary>
 
 And Lakshmana overwhelmed the two Rakshasas with a perfect shower of arrows. And those two Rakshasa heroes, on the other hand, both of them excited with fury, covered Lakshmana with an arrowy hail. And that terrible encounter between Vajravega and Promathin and the mighty-armed Lakshmana lasted for a short while. And Hanumana, the son of Pavana, taking up a mountain peak, rushed towards one of the brothers, and with that weapon took the life of the Rakshasa Vajravega.
+
+And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin, that other younger brother of Dushana. The deadly struggle, however, between the soldiers of Rama and Ravana, rushing against one another, instead of coming to an end even after this, raged on as before. And hundreds of Rakshasas were slain by the denizens of the forest, while many of the latter were slain by the former. The loss, however, in killed, of the Rakshasas was far greater than that of the monkeys.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,11 +694,6 @@ And Lakshmana overwhelmed the two Rakshasas with a perfect shower of arrows. And
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 27–28)</summary>
-
-And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin, that other younger brother of Dushana.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,11 +734,6 @@ And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The deadly struggle, however, between the soldiers of Rama and Ravana, rushing against one another, instead of coming to an end even after this, raged on as before.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

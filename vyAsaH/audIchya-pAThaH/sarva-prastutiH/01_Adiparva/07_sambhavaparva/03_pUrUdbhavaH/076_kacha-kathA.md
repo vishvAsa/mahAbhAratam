@@ -721,11 +721,6 @@ And when five hundred years had thus passed of Kacha's vow, the Danavas came to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"Sukra hearing this said, I will revive him by saying, 'Let this one come.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा दृष्ट्वा रहिता गाश्च कचेनाभ्यागता वनात्।  
@@ -758,7 +753,7 @@ And when five hundred years had thus passed of Kacha's vow, the Danavas came to 
 
 <details><summary>Ganguli</summary>
 
-Then having recourse to the science of reviving the dead, Sukra summoned Kacha.
+"Sukra hearing this said, I will revive him by saying, 'Let this one come.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -790,7 +785,7 @@ _देवयानी बोली—_ प्रभो! आपने अग्�
 
 <details><summary>Ganguli</summary>
 
-And summoned by his preceptor, Kacha appeared before him in the gladness of heart tearing by virtue of his preceptor's science the bodies of the wolves (that had devoured him).
+Then having recourse to the science of reviving the dead, Sukra summoned Kacha.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -817,6 +812,11 @@ And summoned by his preceptor, Kacha appeared before him in the gladness of hear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And summoned by his preceptor, Kacha appeared before him in the gladness of heart tearing by virtue of his preceptor's science the bodies of the wolves (that had devoured him).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1201,11 +1201,7 @@ Then slaying him for the third time and burning him and reducing him to ashes, t
 
 "Vaisampayana continued, 'The great Rishi Kavya, then, afflicted by what Devayani said, cried in anger, 'Certainly, the Asuras seek to injure me, for they slay my disciple that stayeth with me. These followers of Rudra desire to divest me of my character as a Brahmana by making me participate in their crime. Truly, this crime hath a terrible end. The crime of slaying a Brahmana would even burn Indra himself.' Having said this, the Brahmana Sukra, urged by Devayani, began to summon Kacha who had entered the jaws of Death. But Kacha, summoned with the aid of science, and afraid of the consequence to his preceptor, feebly replied from within the stomach of his preceptor, saying, 'Be graceful unto me, O lord! I am Kacha that worshippeth thee. Behave unto me as to thy own dearly-loved son.'
 
-"Vaisampayana continued, 'Sukra then said, 'By what path, O Brahmana, hast thou entered my stomach, where thou stayest now? Leaving the Asuras this very moment, I shall go over to the gods." Kacha replied, 'By thy grace, memory hath not failed me. Indeed, I do recollect everything as it hath happened. My ascetic virtues have not been destroyed. It is, therefore, that I am able to bear this almost insufferable pain. O Kavya, slain by the Asuras and burnt and reduced to powder, I have been given to thee with thy wine. When thou art present, O Brahmana, the art of the Asuras will never be able to vanquish, the science of the Brahmana.'
-
-"Hearing this, Sukra said, 'O daughter, what good can I do to thee? It is with my death that Kacha can get his life back. O Devayani, Kacha is even within me. There is no other way of his coming out except by ripping open my stomach.' Devayani replied, 'Both evils shall, like fire, burn me! The death of Kacha and thy own death are to me the same! The death of Kacha would deprive me of life. If thou also diest, I shall not be able to bear my life.' Then Sukra said, 'O son of Vrihaspati, thou art, indeed, one already crowned with success, because Devayani regards thee so well. Accept the science that I will today impart to thee, if, indeed, thou be not Indra in the form of Kacha. None can come out of my stomach with life. A Brahmana, however, must not be slain, therefore, accept thou the science I impart to thee. Start thou into life as my son. And possessed of the knowledge received from me, and revived by me, take care that, on coming out of my body, thou dost act gracefully.'
-
-"Vaisampayana continued, 'Receiving the science imparted to him by his preceptor the handsome Kacha, ripped open his stomach, came out like the moon at evening on the fifteenth day of the bright fort-night.
+"Vaisampayana continued, 'Sukra then said, 'By what path, O Brahmana, hast thou entered my stomach, where thou stayest now? Leaving the Asuras this very moment, I shall go over to the gods." Kacha replied, 'By thy grace, memory hath not failed me. Indeed, I do recollect everything as it hath happened. My ascetic virtues have not been destroyed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1287,7 +1283,7 @@ _देवयानी बोली—_ पिताजी! अत्यन्�
 
 <details><summary>Ganguli</summary>
 
-And beholding the remains of his preceptor lying like a heap of penances, Kacha revived him, aided by the science he had learned. Worshipping him with regard, Kacha said unto his preceptor, 'Him who poureth the nectar of knowledge into one's ears, even as thou hast done into those of myself who was void of knowledge, him do I regard both as my father and mother. And remembering the immense service done by him, who is there so ungrateful as to injure him? They that, having acquired knowledge, injure their preceptor who is always an object of worship, who is the giver of knowledge, who is the most precious of all precious objects on Earth, come to be hated on Earth and finally go to the regions of the sinful.'
+It is, therefore, that I am able to bear this almost insufferable pain.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1321,7 +1317,7 @@ And beholding the remains of his preceptor lying like a heap of penances, Kacha 
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'The learned Sukra, having been deceived while under the influence of wine, and remembering the total loss of consciousness that is one of the terrible consequences of drink, and beholding too before him the handsome Kacha whom he had, in a state of unconsciousness, drunk with his wine, then thought of effecting a reform in the manners of Brahmanas. The high-souled Usanas rising up from the ground in anger, then spoke as follows: "The wretched Brahmana who from this day, unable to resist the temptation, will drink wine shall be regarded as having lost his virtue, shall be reckoned to have committed the sin of slaying a Brahmana, shall be hated both in this and the other worlds.
+O Kavya, slain by the Asuras and burnt and reduced to powder, I have been given to thee with thy wine.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1359,11 +1355,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I set this limit to the conduct and dignity of Brahmanas everywhere. Let the honest, let Brahmanas, let those with regard for their superiors, let the gods, let the three worlds, listen!'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1511,6 +1502,13 @@ _कचने कहा—_ गुरुदेव! आपके प्रसा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When thou art present, O Brahmana, the art of the Asuras will never be able to vanquish, the science of the Brahmana.'
+
+"Hearing this, Sukra said, 'O daughter, what good can I do to thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरैः सुरायां भवतोऽस्मि दत्तो  
@@ -1552,13 +1550,7 @@ _कचने कहा—_ गुरुदेव! आपके प्रसा�
 
 <details><summary>Ganguli</summary>
 
-Having said these words that high-souled one, that ascetic of ascetics, then summoning the Danavas who had been deprived by fate of the good sense, told them these words, Ye foolish Danavas, know ye that Kacha hath obtained his wishes. He will henceforth dwell with me. Having obtained the valuable knowledge of reviving the dead, that Brahmana hath, indeed, become in prowess even as Brahman himself!'
-
-"Vaisampayana continued, 'Bhargava having said so much cut short his speech. The Danavas were surprised and went away to their homes. Kacha, too, having stayed with his preceptor for a full thousand years, then prepared to return to the abode of the celestials, after having obtained his preceptor's permission.'"
-
-(Sambhava Parva continued)
-
-"Vaisampayana said, 'After the expiry of the period of his vow, Kacha, having obtained his preceptor's leave, was about to return to the abode of the celestials, when Devayani, addressing him, said, 'O grandson of the Rishi Angiras, in conduct and birth, in learning, asceticism and humility, thou shinest most brightly.
+It is with my death that Kacha can get his life back. O Devayani, Kacha is even within me. There is no other way of his coming out except by ripping open my stomach.' Devayani replied, 'Both evils shall, like fire, burn me! The death of Kacha and thy own death are to me the same! The death of Kacha would deprive me of life.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1599,7 +1591,7 @@ _शुक्राचार्य बोले—_ बेटी देवया
 
 <details><summary>Ganguli</summary>
 
-As the celebrated Rishi Angiras is honoured and regarded by my father, so is thy father regarded and worshipped by me. O thou of ascetic wealth, knowing this, listen to what I say.
+If thou also diest, I shall not be able to bear my life.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1645,9 +1637,9 @@ _देवयानीने कहा—_ पिताजी! कचका न�
 
 <details><summary>Ganguli</summary>
 
-Recollect my conduct towards thee during the period of thy vow (Brahmacharya). Thy vow hath now been over. It behoveth thee to fix thy affections on me. O accept my hand duly with ordained mantras.'
+Then Sukra said, 'O son of Vrihaspati, thou art, indeed, one already crowned with success, because Devayani regards thee so well. Accept the science that I will today impart to thee, if, indeed, thou be not Indra in the form of Kacha. None can come out of my stomach with life. A Brahmana, however, must not be slain, therefore, accept thou the science I impart to thee. Start thou into life as my son. And possessed of the knowledge received from me, and revived by me, take care that, on coming out of my body, thou dost act gracefully.'
 
-"Kacha replied, 'Thou art to me an object of regard and worship even as thy father! O thou of faultless features, thou art, indeed, even an object of greater reverence! Thou art dearer than life to the high-souled Bhargava, O amiable one! As the daughter of my preceptor, thou art ever worthy of my worship! As my preceptor Sukra, thy father, is ever deserving of my regards, so art thou, O Devayani! Therefore, it behoveth thee not to say so.' Hearing this, Devayani replied, 'Thou, too, art the son of my father's preceptor's son.
+"Vaisampayana continued, 'Receiving the science imparted to him by his preceptor the handsome Kacha, ripped open his stomach, came out like the moon at evening on the fifteenth day of the bright fort-night. And beholding the remains of his preceptor lying like a heap of penances, Kacha revived him, aided by the science he had learned. Worshipping him with regard, Kacha said unto his preceptor, 'Him who poureth the nectar of knowledge into one's ears, even as thou hast done into those of myself who was void of knowledge, him do I regard both as my father and mother.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1757,7 +1749,7 @@ _शुक्राचार्य बोले—_ बृहस्पतिक�
 
 <details><summary>Ganguli</summary>
 
-Therefore, O best of Brahmanas, thou art deserving of my regards and worship.
+And remembering the immense service done by him, who is there so ungrateful as to injure him? They that, having acquired knowledge, injure their preceptor who is always an object of worship, who is the giver of knowledge, who is the most precious of all precious objects on Earth, come to be hated on Earth and finally go to the regions of the sinful.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1793,6 +1785,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The learned Sukra, having been deceived while under the influence of wine, and remembering the total loss of consciousness that is one of the terrible consequences of drink, and beholding too before him the handsome Kacha whom he had, in a state of unconsciousness, drunk with his wine, then thought of effecting a reform in the manners of Brahmanas. The high-souled Usanas rising up from the ground in anger, then spoke as follows: "The wretched Brahmana who from this day, unable to resist the temptation, will drink wine shall be regarded as having lost his virtue, shall be reckoned to have committed the sin of slaying a Brahmana, shall be hated both in this and the other worlds. I set this limit to the conduct and dignity of Brahmanas everywhere.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1912,13 +1909,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O Kacha, when thou wert slain so many times by the Asuras, recollect today the affection I showed for thee. Remembering my friendship and affection for thee, and, indeed, my devoted regard also, O virtuous one, it behoveth thee not to abandon me without any fault. I am truly devoted to thee.'
-
-"Hearing all this, Kacha said, 'O thou of virtuous vows, do not urge me into such a sinful course. O thou of fair eye-brows, be gracious unto me. Beautiful one, thou art to me an object of greater regard than my preceptor. Full of virtuous resolves, O large-eyed one, of face as handsome, as moon, the place where thou hadst resided, viz., the body of Kavya, hath also been my abode. Thou art truly my sister.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरापानाद् वञ्चनां प्राप्य विद्वान्  
@@ -1961,6 +1951,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the honest, let Brahmanas, let those with regard for their superiors, let the gods, let the three worlds, listen!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ब्राह्मणोऽद्यप्रभृतीह कश्चि-  
@@ -1984,11 +1979,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Amiable one, happily have we passed the days that we have been together.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2018,11 +2008,6 @@ Amiable one, happily have we passed the days that we have been together.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-There is perfect good understanding between us. I ask thy leave to return to my abode. Therefore, bless me so that my journey may be safe. I must be remembered by thee, when thou recallest me in connection with topics of conversation, as one that hath not transgressed virtue. Always attend upon my preceptor with readiness and singleness of heart.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2054,11 +2039,9 @@ There is perfect good understanding between us. I ask thy leave to return to my 
 
 <details><summary>Ganguli</summary>
 
-To all this, Devaniya answered, 'Solicited, by me, if, indeed, thou truly refusest to make me thy wife, then, O Kacha, this thy knowledge shall not bear fruit.'
+Having said these words that high-souled one, that ascetic of ascetics, then summoning the Danavas who had been deprived by fate of the good sense, told them these words, Ye foolish Danavas, know ye that Kacha hath obtained his wishes. He will henceforth dwell with me. Having obtained the valuable knowledge of reviving the dead, that Brahmana hath, indeed, become in prowess even as Brahman himself!'
 
-"Hearing this, Kacha said, 'I have refused thy request only because thou art the daughter of my preceptor, and not because thou hast any fault. Nor hath my preceptor in this respect issued any command. Curse me if it please thee. I have told thee what the behaviour should be of a Rishi. I do not deserve thy curse, O Devayani. But yet thou hast cursed me! Thou hast acted under the influence of passion and not from a sense of duty. Therefore, thy desire will not be fulfilled. No Rishi's son shall ever accept thy hand in marriage. Thou hast said that my knowledge shall not bear fruit. Let it be so. But in respect of him it shall bear fruit to whom I may impart it.'
-
-"Vaisampayana continued, 'That first of Brahmanas, Kacha, having said so unto Devayani speedily wended his way unto the abode of the chief of the celestials.
+"Vaisampayana continued, 'Bhargava having said so much cut short his speech. The Danavas were surprised and went away to their homes. Kacha, too, having stayed with his preceptor for a full thousand years, then prepared to return to the abode of the celestials, after having obtained his preceptor's permission.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2104,11 +2087,6 @@ To all this, Devaniya answered, 'Solicited, by me, if, indeed, thou truly refuse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Beholding him arrived, the celestials with Indra ahead, having first worshipped him, spoke unto him as follows, 'Thou hast indeed, performed an act of great benefit for us. Wonderful hath been thy achievement! Thy fame shall never die! Thou shall be a sharer with us in sacrificial offerings.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

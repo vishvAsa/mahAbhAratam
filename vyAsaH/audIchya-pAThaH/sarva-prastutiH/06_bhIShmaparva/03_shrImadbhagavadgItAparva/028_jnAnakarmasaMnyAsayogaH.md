@@ -35,6 +35,11 @@ _इमं विवस्वते योगं_ १_ प्रोक्तव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'This imperishable (system of) devotion I declared to Vivaswat: Vivaswat declared it to Manu; and Manu communicated it to Ikshaku. Descending thus from generation, the Royal sages came to know it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _इमं विवस्वते योगं_ १_ प्रोक्तवानहमव्ययम्।_  
@@ -87,6 +92,11 @@ _श्रीभगवान् बोले—_ मैंने इस अव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O chastiser of foes, by (lapse of a) long time that devotion became lost to the world. Even the same (system of) devotion hath today been declared by me to thee, for thou art my devotee and friend, (and) this is a great mystery.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवायं मया तेऽद्य योगः प्रोक्तः पुरातनः।  
@@ -118,6 +128,11 @@ _श्रीभगवान् बोले—_ मैंने इस अव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said,--'Thy birth is posterior; Vivaswat's birth is prior. How shall I understand then that thou hadst first declared (it)?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,11 +166,7 @@ _अर्जुन बोले—_ आपका जन्म तो अर्�
 
 <details><summary>Ganguli</summary>
 
-"Arjuna said,--'If devotion, O Janardana, is regarded by thee as superior to work, why then, O Kesava, dost thou engage me in such dreadful work? By equivocal words thou seemest to confound my understanding. Therefore, tell (me) one thing definitely by which I may attain to what is good.'
-
-"The Holy One said,--'It hath already been said by me, O sinless one, that here are, in this world, two kinds of devotion; that of the Sankhyas through knowledge and that of the yogins through work. A man doth not acquire freedom from work from (only) the non-performance of work. Nor doth he acquire final emancipation from only renunciation (of work). No one can abide even for a moment without doing work. That man of deluded soul who, curbing the organs of sense, liveth mentally cherishing the objects of sense, is said to be a dissembler. He however, O Arjuna, who restraining (his) senses by his mind, engageth in devotion (in the form) of work with the organs of work, and is free from attachment, is distinguished (above all). (Therefore), do thou always apply yourself to work, for action is better than inaction. Even the support of thy body cannot be accomplished without work. This world is fettered by all work other than that which is (performed) for Sacrifice. (Therefore), O son of Kunti, perform work for the sake of that, freed from attachment. In olden times, the Lord of Creation, creating men and sacrifice together, said,--flourish by means of this (Sacrifice). Let this (Sacrifice) be to you (all) the dispenser of all objects cherished by you. Rear the gods with this, and let the gods (in return) rear you. Thus fulfilling the mutual interest you will obtain that which is beneficial (to you).
-
-Propitiated with sacrifices the gods will bestow on you the pleasures you desire. He who enjoyeth (himself) without giving them what they have given, is assuredly a thief. The good who eat the remnant of sacrifices are freed from all sins. Those unrighteous ones incur sin who dress food for their own sake.--From food are all creatures; and sacrifice is the outcome of work. Know that work proceeds from the Vedas; Vedas have proceeded from Him who hath no decay.
+"The Holy One said,--'Many births of mine have passed away, O Arjuna, as also of thine. These all I know, but thou dost not, O chastiser of foes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +197,11 @@ _प्रकृतिं स्वामधिष्ठाय सम्भव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though (I am) unborn and of essence that knoweth no deterioration, though (I am) the lord of all creatures, still, relying on my own (material) nature I take birth by my own (powers) of illusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजोऽपि सन्नव्ययात्मा भूतानामीश्वरोऽपि सन्।  
@@ -213,6 +229,11 @@ _प्रकृतिं स्वामधिष्ठाय सम्भव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whenever, O Bharata, loss of piety and the rise of impiety occurreth, on those occasions do I create myself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,7 +264,7 @@ _परित्राणाय साधूनां_ २_ विनाशा�
 
 <details><summary>Ganguli</summary>
 
-Therefore, the all-pervading Supreme Being is installed in sacrifice. He who conformeth not to this wheel that is thus revolving, that man of sinful life delighting (the indulgence of) his senses, liveth in vain, O Partha. The man, however, that is attached to self only, that is contented with self, and that is pleased in his self,--hath no work (to do). He hath no concern whatever with action nor with any omission here. Nor, amongst all creatures, is there any upon whom his interest dependeth. Therefore, always do work that should be done, without attachment. The man who performeth work without attachment, attaineth to the Supreme.
+For the protection of the righteous and for the destruction of the evil doers, for the sake of establishing Piety, I am born age after age.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,7 +298,7 @@ _परित्राणाय साधूनां_ २_ विनाशा�
 
 <details><summary>Ganguli</summary>
 
-By work alone, Janaka and others, attained the accomplishment of their objects. Having regard also to the observance by men of their duties, it behoveth thee to work.
+He who truly knoweth my divine birth and work to be such, casting off (his body) is not born again; (on the other hand) he cometh to me, O Arjuna. Many who have been freed from attachment, fear, wrath, who were full of me, and who relied on me, have, cleansed by knowledge and asceticism, attained to my essence.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +330,11 @@ _वीतरागभयक्रोधा मन्मया_ १_ माम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In whatsoever manner men come to me, in the selfsame manner do I accept them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _वीतरागभयक्रोधा मन्मया_ १_ मामुपाश्रिताः_ २_ ।_  
@@ -338,9 +364,7 @@ _वीतरागभयक्रोधा मन्मया_ १_ माम�
 
 <details><summary>Ganguli</summary>
 
-Whatever a great man doth, is also done by vulgar people. Ordinary men follow the ideal set by them (the great).
-
-There is nothing whatever for me, O Partha, to do in the three worlds, (since I have) nothing for me which hath not been acquired; still I engage in action. Because if at any time I do not, without sloth, engage in action, men would follow my path, O Partha, on all sides. The worlds would perish if I did not perform work, and I should cause intermixture of castes and ruin these people. As the ignorant work, O Bharata, having attachment to the performer, so should a wise man work without being attached, desiring to make men observant of their duties.
+It is my way, O Partha, that men follow on all sides. Those in this world who are desirous of the success of action worship the gods, for in this world of men success resulting from action is soon attained. The quadruple division of castes was created by me according to the distinction of qualities and duties.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,7 +399,7 @@ There is nothing whatever for me, O Partha, to do in the three worlds, (since I 
 
 <details><summary>Ganguli</summary>
 
-A wise man should not cause confusion of understanding amongst ignorant persons, who have attachment to work itself; (on the other hand) he should (himself) acting with devotion engage them to all (kinds of) work.
+Though I am the author thereof, (yet) know me to be not their author and undecaying. Actions do not touch me. I have no longing for the fruits of actions. He that knoweth me thus is not impeded by actions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,13 +426,6 @@ A wise man should not cause confusion of understanding amongst ignorant persons,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-All works are, in every way, done by the qualities of nature. He, whose mind is deluded by egoism, however, regards himself as the actor. But he, O mighty-armed one, who knoweth the distinction (of self) from qualities and work, is not attached to work, considering that it is his senses alone (and not his self) that engage in their objects. Those who are deluded by the qualities of nature, become attached to the works done by the qualities. A person of perfect knowledge should not bewilder those men of imperfect knowledge. Devoting all work to me, with (thy) mind directed to self, engage in battle, without desire, without affection and with thy (heart's) weakness dispelled.
-
-Those men who always follow this opinion of mine with faith and without cavil attain to final emancipation even by work. But they who cavil at and do not follow this opinion of mine, know, that, bereft of all knowledge and without discrimination, they are ruined. Even a wise man acts according to his own nature. All living beings follow (their own) nature.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +458,11 @@ Those men who always follow this opinion of mine with faith and without cavil at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this, even men of old who were desirous of emancipation performed work. Therefore, do thou also perform work as was done by ancients of the remote past. What is action and what is inaction,--even the learned are perplexed at this. Therefore, I will tell thee about action (so that) knowing it thou mayst be freed from evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मां कर्माणि लिम्पन्ति न मे कर्मफले स्पृहा।  
@@ -467,11 +489,6 @@ Those men who always follow this opinion of mine with faith and without cavil at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-What then would restraint avail?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,9 +519,7 @@ What then would restraint avail?
 
 <details><summary>Ganguli</summary>
 
-The senses have, as regards the objects of the senses, either affection or aversion fixed. One should not submit to these, for they are obstacles in one's way. One's own duty, even if imperfectly performed, is better than being done by other even if well performed. Death in (performance of) one's own duty is preferable. (The adoption of) the duty of another carries fear (with it).
-
-"Arjuna said, 'Impelled by whom, O son of the Vrishni race, doth a man commit sin, even though unwilling and as if constrained by force'?
+One should have knowledge of action, and one should have knowledge of forbidden actions: one should also know of inaction. The course of action is incomprehensible.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,7 +581,7 @@ The senses have, as regards the objects of the senses, either affection or avers
 
 <details><summary>Ganguli</summary>
 
-"The Holy One said,--'It is desire, it is wrath, born of the attribute of passion; it is all devouring, it is very sinful. Know this to be the foe in this world. As fire is enveloped by smoke, a mirror by dust, the foetus by the womb, so is this enveloped by desire. Knowledge, O son of Kunti, is enveloped by this constant foe of the wise in the form of desire which is insatiable and like a fire.
+He, who sees inaction in action and action in inaction, is wise among men; he is possessed of devotion; and he is a doer of all actions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -630,7 +645,7 @@ _कर्मण्यभिप्रवृत्तोऽपि_ ४_ नैव
 
 <details><summary>Ganguli</summary>
 
-The senses, the mind and the understanding are said to be its abode.
+The learned call him wise whose efforts are all free from desire (of fruit) and (consequent) will, and whose actions have all been consumed by the fire of knowledge.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +675,11 @@ _निराशीर्यतचित्तात्मा त्यक्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whoever, resigning all attachment to the fruit of action, is ever contented and is dependent on none, doth nought, indeed, although engaged in action. He who, without desire, with mind and the senses under control, and casting off all concerns, performeth action only for the preservation of the body, incurreth no sin. He who is contented with what is earned without exertion, who hath risen superior to the pairs of opposites, who is without jealousy, who is equable in success and failure, is not fettered (by action) even though he works. All his actions perish who acts for the sake of sacrifice, who is without affections, who is free (from attachments), and whose mind is fixed upon knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _निराशीर्यतचित्तात्मा त्यक्तसर्वपरिग्रहः_ ६_ ।_  
@@ -686,11 +706,6 @@ _यदृच्छालाभसंतुष्टो_ २_ द्वन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-With these it deludeth the embodied self, enveloping (his) knowledge.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,19 +738,7 @@ _यदृच्छालाभसंतुष्टो_ २_ द्वन्द
 
 <details><summary>Ganguli</summary>
 
-Therefore, restraining (thy) senses first, O bull of Bharata's race, cast off this wicked thing, for it destroyeth knowledge derived from instruction and meditation. It hath been said that the senses are superior (to the body which is inert). Superior to the senses is the mind. Superior to the mind is the knowledge. But which is superior to knowledge is He. Thus knowing that which is superior to knowledge and restraining (thy) self by self, slay, O mighty-armed one, the enemy in the shape of desire which is difficult to conquer.'" [^g6_6_27_4_n1] [^g6_6_27_4_n2] [^g6_6_27_4_n3]
-
-[^g6_6_27_4_n1]: Desire, if not gratified, results in wrath. Thus say the commentators.
-
-[^g6_6_27_4_n2]: Prajahi is explained by both Sankara and Sreedhara as parityaja (cast off).
-
-[^g6_6_27_4_n3]: He is the Supreme Soul or Being.
-
-"The Holy One said,--'This imperishable (system of) devotion I declared to Vivaswat: Vivaswat declared it to Manu; and Manu communicated it to Ikshaku. Descending thus from generation, the Royal sages came to know it. But, O chastiser of foes, by (lapse of a) long time that devotion became lost to the world. Even the same (system of) devotion hath today been declared by me to thee, for thou art my devotee and friend, (and) this is a great mystery.'
-
-"Arjuna said,--'Thy birth is posterior; Vivaswat's birth is prior. How shall I understand then that thou hadst first declared (it)?'
-
-"The Holy One said,--'Many births of mine have passed away, O Arjuna, as also of thine. These all I know, but thou dost not, O chastiser of foes. Though (I am) unborn and of essence that knoweth no deterioration, though (I am) the lord of all creatures, still, relying on my own (material) nature I take birth by my own (powers) of illusion. Whenever, O Bharata, loss of piety and the rise of impiety occurreth, on those occasions do I create myself.
+Brahma is the vessel (with which the libation is poured); Brahma is the libation (that is offered); Brahma is the fire on which by Brahma is poured (the libation); Brahma is the goal to which he proceedeth by fixing his mind on Brahma itself which is the action. Some devotees perform sacrifice to the gods.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -768,6 +771,11 @@ Therefore, restraining (thy) senses first, O bull of Bharata's race, cast off th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, by means of sacrifice, offer up sacrifices to the fire of Brahma. Others offer up (as sacrificial libation) the senses of which hearing is the first to the fire of restraint. Others (again) offer up (as libations) the objects of sense of which sound is the first to the fire of the senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्।  
@@ -794,11 +802,6 @@ Therefore, restraining (thy) senses first, O bull of Bharata's race, cast off th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-For the protection of the righteous and for the destruction of the evil doers, for the sake of establishing Piety, I am born age after age.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +832,11 @@ For the protection of the righteous and for the destruction of the evil doers, f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others (again) offer up all the functions of the senses and the functions of the vital winds to the fire of devotion by self-restraint kindled by knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रादीनीन्द्रियाण्यन्ये संयमाग्निषु जुह्वति ।  
@@ -857,11 +865,6 @@ For the protection of the righteous and for the destruction of the evil doers, f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-He who truly knoweth my divine birth and work to be such, casting off (his body) is not born again; (on the other hand) he cometh to me, O Arjuna.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -892,7 +895,7 @@ He who truly knoweth my divine birth and work to be such, casting off (his body)
 
 <details><summary>Ganguli</summary>
 
-Many who have been freed from attachment, fear, wrath, who were full of me, and who relied on me, have, cleansed by knowledge and asceticism, attained to my essence.
+Others again perform the sacrifice of wealth, the sacrifice of ascetic austerities, the sacrifice of meditation, the sacrifice of (Vedic) study, the sacrifice of knowledge, and others are ascetics of rigid vows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -952,6 +955,13 @@ Many who have been freed from attachment, fear, wrath, who were full of me, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some offer up the upward vital wind (Prana) to the downward vital wind (apana); and others, the downward vital wind to the upward vital wind; some, arresting the course of (both) the upward and the downward vital winds, are devoted to the restraint of the vital winds. Others of restricted rations, offer the vital winds to the vital winds. Even all these who are conversant with sacrifice, whose sins have been consumed by sacrifice, and who eat the remnants of sacrifice which are amrita, attain to the eternal Brahma.
+
+(Even) this world is not for him who doth not perform sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपाने जुह्वति प्राणं प्राणेऽपानं तथापरे।  
@@ -992,7 +1002,7 @@ Many who have been freed from attachment, fear, wrath, who were full of me, and 
 
 <details><summary>Ganguli</summary>
 
-In whatsoever manner men come to me, in the selfsame manner do I accept them.
+Whence then the other, O best of Kuru's race?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1055,9 +1065,7 @@ In whatsoever manner men come to me, in the selfsame manner do I accept them.
 
 <details><summary>Ganguli</summary>
 
-It is my way, O Partha, that men follow on all sides. Those in this world who are desirous of the success of action worship the gods, for in this world of men success resulting from action is soon attained. The quadruple division of castes was created by me according to the distinction of qualities and duties. Though I am the author thereof, (yet) know me to be not their author and undecaying. Actions do not touch me. I have no longing for the fruits of actions. He that knoweth me thus is not impeded by actions.
-
-Knowing this, even men of old who were desirous of emancipation performed work. Therefore, do thou also perform work as was done by ancients of the remote past. What is action and what is inaction,--even the learned are perplexed at this. Therefore, I will tell thee about action (so that) knowing it thou mayst be freed from evil. One should have knowledge of action, and one should have knowledge of forbidden actions: one should also know of inaction. The course of action is incomprehensible. He, who sees inaction in action and action in inaction, is wise among men; he is possessed of devotion; and he is a doer of all actions. The learned call him wise whose efforts are all free from desire (of fruit) and (consequent) will, and whose actions have all been consumed by the fire of knowledge.
+Thus diverse are the sacrifices occurring in the Vedas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1091,7 +1099,7 @@ _तद् विद्धि प्रणिपातेन परिप्र�
 
 <details><summary>Ganguli</summary>
 
-Whoever, resigning all attachment to the fruit of action, is ever contented and is dependent on none, doth nought, indeed, although engaged in action.
+Know that all of them result from action, and knowing this thou wilt be emancipated. The sacrifice of knowledge, O chastiser of foes, is superior to every sacrifice involving (the attainment of) fruits of action, for all action, O Partha, is wholly comprehended in knowledge. Learn that (Knowledge) by prostration, enquiry, and service.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1125,13 +1133,6 @@ _तद् विद्धि प्रणिपातेन परिप्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He who, without desire, with mind and the senses under control, and casting off all concerns, performeth action only for the preservation of the body, incurreth no sin. He who is contented with what is earned without exertion, who hath risen superior to the pairs of opposites, who is without jealousy, who is equable in success and failure, is not fettered (by action) even though he works. All his actions perish who acts for the sake of sacrifice, who is without affections, who is free (from attachments), and whose mind is fixed upon knowledge.
-
-Brahma is the vessel (with which the libation is poured); Brahma is the libation (that is offered); Brahma is the fire on which by Brahma is poured (the libation); Brahma is the goal to which he proceedeth by fixing his mind on Brahma itself which is the action. Some devotees perform sacrifice to the gods. Others, by means of sacrifice, offer up sacrifices to the fire of Brahma. Others offer up (as sacrificial libation) the senses of which hearing is the first to the fire of restraint. Others (again) offer up (as libations) the objects of sense of which sound is the first to the fire of the senses. Others (again) offer up all the functions of the senses and the functions of the vital winds to the fire of devotion by self-restraint kindled by knowledge. Others again perform the sacrifice of wealth, the sacrifice of ascetic austerities, the sacrifice of meditation, the sacrifice of (Vedic) study, the sacrifice of knowledge, and others are ascetics of rigid vows. Some offer up the upward vital wind (Prana) to the downward vital wind (apana); and others, the downward vital wind to the upward vital wind; some, arresting the course of (both) the upward and the downward vital winds, are devoted to the restraint of the vital winds. Others of restricted rations, offer the vital winds to the vital winds.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव।  
@@ -1163,9 +1164,7 @@ Brahma is the vessel (with which the libation is poured); Brahma is the libation
 
 <details><summary>Ganguli</summary>
 
-Even all these who are conversant with sacrifice, whose sins have been consumed by sacrifice, and who eat the remnants of sacrifice which are amrita, attain to the eternal Brahma.
-
-(Even) this world is not for him who doth not perform sacrifice.
+They who are possessed of knowledge and can see the truth, will teach thee that knowledge, knowing which, O son of Pandu, thou wilt not again come by such delusion, and by which thou wilt see the endless creatures (of the universe) in thyself (first) and then in me. Even if thou be the greatest sinner among all that are sinful, thou shalt yet cross over all transgressions by the raft of knowledge.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1197,7 +1196,7 @@ Even all these who are conversant with sacrifice, whose sins have been consumed 
 
 <details><summary>Ganguli</summary>
 
-Whence then the other, O best of Kuru's race? Thus diverse are the sacrifices occurring in the Vedas. Know that all of them result from action, and knowing this thou wilt be emancipated. The sacrifice of knowledge, O chastiser of foes, is superior to every sacrifice involving (the attainment of) fruits of action, for all action, O Partha, is wholly comprehended in knowledge. Learn that (Knowledge) by prostration, enquiry, and service. They who are possessed of knowledge and can see the truth, will teach thee that knowledge, knowing which, O son of Pandu, thou wilt not again come by such delusion, and by which thou wilt see the endless creatures (of the universe) in thyself (first) and then in me. Even if thou be the greatest sinner among all that are sinful, thou shalt yet cross over all transgressions by the raft of knowledge. As a blazing fire, O Arjuna, reduceth fuel to ashes, so doth the fire of knowledge reduce all actions to ashes. For there is nothing here that is so cleansing as knowledge. One who hath attained to success by devotion finds it without effort within his own self in time.
+As a blazing fire, O Arjuna, reduceth fuel to ashes, so doth the fire of knowledge reduce all actions to ashes. For there is nothing here that is so cleansing as knowledge. One who hath attained to success by devotion finds it without effort within his own self in time.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

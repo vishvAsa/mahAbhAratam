@@ -66,9 +66,7 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 
 (Chaitraratha Parva continued)
 
-"The Gandharva said, 'Vasishtha after this, continued the narration saying, 'Hearing these words of the Pitris, Aurva, O child, replied unto them to this effect:
-
-'Ye Pitris, the vow I have made from anger for the destruction of all the worlds, must not go in vain. I cannot consent to be one whose anger and vows are futile. Like fire consuming dry woods, this rage of mine will certainly consume me if I do not accomplish my vow.
+"Vasishtha continued, 'The Brahmana lady, thus addressed by them, said, 'Ye children, I have not robbed you of your eye-sight, nor am I angry with you. This child, however, of the Bhrigu race hath certainly been angry with you.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +94,11 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is little doubt, ye children, that ye have been robbed of your sight by that illustrious child whose wrath hath been kindled at the remembrance of the slaughter of his race. Ye children, while ye were destroying even the embryos of the Bhrigu race, this child was held by me in my thigh for a hundred years!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भानपि यदा यूयं भृगूणां घ्नत पुत्रकाः।  
@@ -118,7 +121,7 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 
 <details><summary>Ganguli</summary>
 
-The man that represseth his wrath that hath been excited by (adequate) cause, becometh incapable of duly compassing the three ends of life (viz., religion, profit and pleasure). The wrath that kings desirous of subjugating the whole earth exhibit, is not without its uses. It serveth to restrain the wicked and to protect the honest. While lying unborn within my mother's thigh, I heard the doleful cries of my mother and other women of the Bhrigu race who were then being exterminated by the Kshatriyas. Ye Pitris, when those wretches of Kshatriyas began to exterminate the Bhrigus together with unborn children of their race, it was then that wrath filled my soul.
+And in order that the prosperity of Bhrigu's race might be restored, the entire Vedas with their branches came unto this one even while he was in the womb.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,7 +166,7 @@ The man that represseth his wrath that hath been excited by (adequate) cause, be
 
 <details><summary>Ganguli</summary>
 
-My mother and the other women of our race, each in an advanced state of pregnancy, and my father, while terribly alarmed, found not in all the worlds a single protector.
+It is plain that this scion of the Bhrigu race, enraged at the slaughter of his fathers, desireth to slay you! It is by his celestial energy that your eyes have been scorched. Therefore, ye children, pray ye unto this my excellent child born of my thigh. Propitiated by your homage he may restore your eye-sight.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,7 +227,7 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 
 <details><summary>Ganguli</summary>
 
-Then when the Bhrigu women found not a single protector, my mother held me in one of her thighs.
+"Vasishtha continued, 'Hearing those words of the Brahmana lady, all these princes addressed the thigh-born child, saying, 'Be propitious!' And the child became propitious unto them. And that best of Brahmana Rishis, in consequence of his having been born after tearing open his mother's thigh, came to be known throughout the three worlds by the name of Aurva (thigh-born).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,7 +283,7 @@ Then when the Bhrigu women found not a single protector, my mother held me in on
 
 <details><summary>Ganguli</summary>
 
-If there be a punisher of crimes in the worlds no one in all the worlds would dare commit a crime; if he findeth not a punisher, the number of sinners becometh large.
+And those princes regaining their eye-sight went away. But the Muni Aurva of the Bhrigu race resolved upon overcoming the whole world. And the high-souled Rishi set his heart, O child, upon the destruction of every creature in the world. And that scion of the Bhrigu race, for paying homage (as he regarded) unto his slaughtered ancestors, devoted himself to the austerest of penances with the object of destroying the whole world.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,11 +316,6 @@ If there be a punisher of crimes in the worlds no one in all the worlds would da
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The man who having the power to prevent or punish sin doth not do so knowing that a sin hath been committed, is himself defiled by that sin.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छन्नपचितिं कर्तुं भृगूणां भृगुनन्दनः।  
@@ -346,7 +344,7 @@ The man who having the power to prevent or punish sin doth not do so knowing tha
 
 <details><summary>Ganguli</summary>
 
-When kings and others, capable of protecting my fathers, protect them not, postponing that duty preferring the pleasures of life, I have just cause to be enraged with them. I am the lord of the creation, capable of punishing its iniquity. I am incapable of obeying your command.
+And desirous of gratifying his ancestors, the Rishi afflicted by his severe asceticism the three worlds with the celestials, the Asuras and human beings.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,11 +372,6 @@ When kings and others, capable of protecting my fathers, protect them not, postp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Capable of punishing this crime, if I abstain from so doing, men will once more have to undergo a similar persecution. The fire of my wrath too that is ready to consume the worlds, if repressed, will certainly consume by its own energy my own self.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,7 +405,9 @@ Capable of punishing this crime, if I abstain from so doing, men will once more 
 
 <details><summary>Ganguli</summary>
 
-Ye masters, I know that ye ever seek the good of the worlds: direct me, therefore, as to what may benefit both myself and the worlds.'
+The Pitris, then, learning what the child of their race was about, all came from their own region unto the Rishi and addressing him said:
+
+'Aurva, O son, fierce thou hast been in thy asceticism. Thy power hath been witnessed by us. Be propitious unto the three worlds. O, control thy wrath.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +429,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, it was not from incapacity that the Bhrigus of souls under complete control were, all of them, indifferent to their own destruction at the hands of the murderous Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,11 +459,6 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Vasishtha continued, 'The Pitris replied saying, O, throw this fire that is born of thy wrath and that desireth to consume the worlds, into the waters. That will do thee good. The worlds, indeed, are all dependent on water (as their elementary cause).
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,7 +492,7 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 
 <details><summary>Ganguli</summary>
 
-Every juicy substance containeth water, indeed the whole universe is made of water.
+O child, when we grew weary of the long periods of life alloted to us, it was then that we desired our own destruction through the instrumentality of the Kshatriyas. The wealth that the Bhrigus had placed in their house underground had been placed only with the object of enraging the Kshatriyas and picking a quarrel with them. O thou best of Brahmanas, as we were desirous of heaven, of what use could wealth be to us?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +525,11 @@ Every juicy substance containeth water, indeed the whole universe is made of wat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The treasurer of heaven (Kuvera) had kept a large treasure for us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,9 +581,7 @@ Every juicy substance containeth water, indeed the whole universe is made of wat
 
 <details><summary>Ganguli</summary>
 
-Therefore, O thou best of Brahmanas, cast thou this fire of thy wrath into the waters. If, therefore, thou desirest it, O Brahmana, let this fire born of thy wrath abide in the great ocean, consuming the waters thereof, for it hath been said that the worlds are made of water. In this way, O thou sinless one, thy word will be rendered true, and the worlds with the gods will not be destroyed.'
-
-"Vasishtha continued, 'Then, O child, Aurva cast the fire of his wrath into the abode of Varuna. And that fire which consumeth the waters of the great ocean, became like unto a large horse's head which persons conversant with the Vedas call by the name of Vadavamukha. And emitting itself from that mouth it consumeth the waters of the mighty ocean. Blest be thou! It behoveth not thee, therefore, to destroy the worlds.
+When we found that death could not, by any means, overtake us all, it was then, O child, that we regarded this as the best means (of compassing our desire). They who commit suicide never attain to regions that are blessed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,7 +623,7 @@ Therefore, O thou best of Brahmanas, cast thou this fire of thy wrath into the w
 
 <details><summary>Ganguli</summary>
 
-O thou Parasara, who art acquainted with the higher regions, thou foremost of wise men!'"
+Reflecting upon this, we abstained from self-destruction. That which, therefore thou desirest to do is not agreeable to us. Restrain thy mind, therefore, from the sinful act of destroying the whole world.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -647,6 +645,11 @@ O thou Parasara, who art acquainted with the higher regions, thou foremost of wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, destroy not the Kshatriyas nor the seven worlds. O, kill this wrath of thine that staineth thy ascetic energy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

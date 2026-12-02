@@ -745,6 +745,11 @@ One day the king heard that the high-souled Chanda-kausika, the son of Kakshivat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king went unto that Muni accompanied by his two wives, and worshipping him with jewels and valuable presents gratified him highly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स उवाच मुनिं राजा भगवन् नास्ति मे सुतः।  
@@ -785,6 +790,11 @@ One day the king heard that the high-souled Chanda-kausika, the son of Kakshivat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That best of Rishis truthful in speech and firmly attached to truth, then told the king,--O king of kings, I have been pleased with thee. O thou of excellent vows, solicit thou a boon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाप्रजस्य मुने कीर्तिः स्वर्गश्चैवाक्षयो भवेत्।  
@@ -806,6 +816,11 @@ One day the king heard that the high-souled Chanda-kausika, the son of Kakshivat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Vrihadratha then, with his wives, bending low unto that Rishi, spoke these words choked with tears in consequence of his despair of obtaining a child.--'O holy one forsaking my kingdom I am about to go into the woods to practise ascetic penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +887,11 @@ _राजाने कहा—_ भगवन्! मैं तो अब र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am very unfortunate for I have no son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा मुनिर्ध्यानमगमत् क्षुभितेन्द्रियः ।  
@@ -932,7 +952,9 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>Ganguli</summary>
 
-The king went unto that Muni accompanied by his two wives, and worshipping him with jewels and valuable presents gratified him highly.
+What shall I do, therefore, with my kingdom or with a boon?'
+
+Krishna continued,--"Hearing these words (of the king), the Muni controlling his outer senses entered into meditation, sitting in the shade of that very mango tree where he was. And there fell upon the lap of the seated Muni a mango that was juicy and untouched by the beak of a parrot or any other bird. That best of Munis, taking up the fruit and mentally pronouncing certain mantras over it, gave it unto the king as the means of his obtaining an incomparable offspring.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -954,6 +976,11 @@ The king went unto that Muni accompanied by his two wives, and worshipping him w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the great Muni, possessed also of extraordinary wisdom, addressing the monarch, said,--"Return, O king, thy wish is fulfilled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,7 +1004,7 @@ The king went unto that Muni accompanied by his two wives, and worshipping him w
 
 <details><summary>Ganguli</summary>
 
-That best of Rishis truthful in speech and firmly attached to truth, then told the king,--O king of kings, I have been pleased with thee.
+Desist, O king, from going (into the woods)".--Hearing these words of the Muni and worshipping his feet, the monarch possessed of great wisdom, returned to his own abode. And recollecting his former promise (unto them) the king gave, O bull of the Bharata race, unto his two wives that one fruit.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -999,6 +1026,11 @@ That best of Rishis truthful in speech and firmly attached to truth, then told t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His beautiful queens, dividing that single fruit into two parts, ate it up. In consequence of the certainty of the realisation of the Muni's words and his truthfulness, both of them conceived, as an effect of their having eaten that fruit. And the king beholding them in that state became filled with great joy. Then, O wise monarch, some time after, when the time came, each of the queens brought forth a fragmentary body. And each fragment had one eye, one arm, one leg, half a stomach, half a face, and half an anus. Beholding the fragmentary bodies, both the mothers trembled much. The helpless sisters then anxiously consulted each other, and sorrowfully abandoned those fragments endued with life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1025,11 +1057,6 @@ That best of Rishis truthful in speech and firmly attached to truth, then told t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O thou of excellent vows, solicit thou a boon.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टौ वरान् प्रयच्छामि तव पुत्रस्य पार्थिव।  
@@ -1051,11 +1078,6 @@ O thou of excellent vows, solicit thou a boon.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-King Vrihadratha then, with his wives, bending low unto that Rishi, spoke these words choked with tears in consequence of his despair of obtaining a child.--'O holy one forsaking my kingdom I am about to go into the woods to practise ascetic penances.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियातिथेयतां चैव दीनानामन्ववेक्षणम् ।  
@@ -1076,11 +1098,6 @@ King Vrihadratha then, with his wives, bending low unto that Rishi, spoke these 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I am very unfortunate for I have no son. What shall I do, therefore, with my kingdom or with a boon?'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1131,7 +1148,7 @@ I am very unfortunate for I have no son. What shall I do, therefore, with my kin
 
 <details><summary>Ganguli</summary>
 
-Krishna continued,--"Hearing these words (of the king), the Muni controlling his outer senses entered into meditation, sitting in the shade of that very mango tree where he was.
+The two midwives (that waited upon the queens) then carefully wrapping up the still-born (?) fragments went out of the inner apartments (of the palace) by the back door and throwing away the bodies, returned in haste.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1192,11 +1209,6 @@ Krishna continued,--"Hearing these words (of the king), the Muni controlling his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And there fell upon the lap of the seated Muni a mango that was juicy and untouched by the beak of a parrot or any other bird.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाक्षिबाहुचरणे अर्धोदरमुखस्फिचे ।  
@@ -1221,11 +1233,6 @@ And there fell upon the lap of the seated Muni a mango that was juicy and untouc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-That best of Munis, taking up the fruit and mentally pronouncing certain mantras over it, gave it unto the king as the means of his obtaining an incomparable offspring.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,6 +1295,11 @@ That best of Munis, taking up the fruit and mentally pronouncing certain mantras
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A little while after, O tiger among men, a Rakshasa woman of the name of Jara living upon flesh and blood, took up the fragments that lay on a crossing. And impelled by force of fate, the female cannibal united the fragments for facility of carrying them away. And, O bull among men, as soon as the fragments were united they formed a sturdy child of one body (endued with life). Then, O king, the female cannibal, with eyes expanded in wonder, found herself unable to carry away that child having a body as hard and strong as the thunder-bolt. That infant then closing his fists red as copper and inserting them into its mouth, began to roar terribly as rain-charged clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चतुष्पथनिक्षिप्ते जरा नामाथ राक्षसी।  
@@ -1307,6 +1319,11 @@ That best of Munis, taking up the fruit and mentally pronouncing certain mantras
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alarmed at the sound, the inmates of the palace, O tiger among men, suddenly came out with the king, O slayer of all foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1333,11 +1350,6 @@ That best of Munis, taking up the fruit and mentally pronouncing certain mantras
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And the great Muni, possessed also of extraordinary wisdom, addressing the monarch, said,--"Return, O king, thy wish is fulfilled. Desist, O king, from going (into the woods)".--Hearing these words of the Muni and worshipping his feet, the monarch possessed of great wisdom, returned to his own abode.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समानीतमात्रे तु शकले पुरुषर्षभ।  
@@ -1363,6 +1375,11 @@ And the great Muni, possessed also of extraordinary wisdom, addressing the monar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The helpless and disappointed and sad queens also, with breasts full of milk, also came out suddenly to recover their child. The female cannibal beholding the queens in that condition and the king too so desirous of an offspring, and the child was possessed of such strength thought within herself--I live within dominions of the king who is so desirous of an offspring. It behoveth not me, therefore, to kill the infant child of such an illustrious and virtuous monarch. The Rakshasa woman then, holding the child in her arms like the clouds enveloping the sun, and assuming a human form, told the king these words,--O Vrihadratha, this is thy child.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा राक्षसी राजन् विस्मयोत्फुल्ललोचना।  
@@ -1382,11 +1399,6 @@ And the great Muni, possessed also of extraordinary wisdom, addressing the monar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And recollecting his former promise (unto them) the king gave, O bull of the Bharata race, unto his two wives that one fruit. His beautiful queens, dividing that single fruit into two parts, ate it up. In consequence of the certainty of the realisation of the Muni's words and his truthfulness, both of them conceived, as an effect of their having eaten that fruit. And the king beholding them in that state became filled with great joy. Then, O wise monarch, some time after, when the time came, each of the queens brought forth a fragmentary body. And each fragment had one eye, one arm, one leg, half a stomach, half a face, and half an anus.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1410,7 +1422,7 @@ And recollecting his former promise (unto them) the king gave, O bull of the Bha
 
 <details><summary>Ganguli</summary>
 
-Beholding the fragmentary bodies, both the mothers trembled much. The helpless sisters then anxiously consulted each other, and sorrowfully abandoned those fragments endued with life.
+Given to thee by me, O, take it. It hath been born of both thy wives by virtue of the command of the great Brahmana.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1435,7 +1447,7 @@ Beholding the fragmentary bodies, both the mothers trembled much. The helpless s
 
 <details><summary>Ganguli</summary>
 
-The two midwives (that waited upon the queens) then carefully wrapping up the still-born (?) fragments went out of the inner apartments (of the palace) by the back door and throwing away the bodies, returned in haste.
+Cast away by the midwives, it hath been protected by me!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1459,11 +1471,6 @@ The two midwives (that waited upon the queens) then carefully wrapping up the st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-A little while after, O tiger among men, a Rakshasa woman of the name of Jara living upon flesh and blood, took up the fragments that lay on a crossing. And impelled by force of fate, the female cannibal united the fragments for facility of carrying them away. And, O bull among men, as soon as the fragments were united they formed a sturdy child of one body (endued with life). Then, O king, the female cannibal, with eyes expanded in wonder, found herself unable to carry away that child having a body as hard and strong as the thunder-bolt.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1555,7 +1562,7 @@ _राक्षसीने कहा—_ बृहद्रथ! यह तु�
 
 <details><summary>Ganguli</summary>
 
-That infant then closing his fists red as copper and inserting them into its mouth, began to roar terribly as rain-charged clouds.
+"Krishna continued,--O thou foremost of the Bharata race, the handsome daughters of the king of Kasi, having obtained the child, soon drenched it with their lacteal streams.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1584,11 +1591,6 @@ _श्रीकृष्ण कहते हैं—_ भरतकुलभू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Alarmed at the sound, the inmates of the palace, O tiger among men, suddenly came out with the king, O slayer of all foes.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1619,6 +1621,11 @@ Alarmed at the sound, the inmates of the palace, O tiger among men, suddenly cam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king ascertaining everything, was filled with joy, and addressing that female cannibal disguised as a human being possessing the complexion of gold, asked,--O thou of the complexion of the filament of the lotus, who art thou that givest me this child? O auspicious one, thou seemest to me as a goddess roaming at thy pleasure!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -37,13 +37,6 @@ title_full = "131 द्रोणाचार्यद्वारा राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-(Sambhava Parva continued)
-
-"Vaisampayana said, 'Thus worshipped by Bhishma, Drona, that first of men, endued with great energy, took up his quarters in the abode of the Kurus and continued to live there, receiving their adorations.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्पूजितो द्रोणो भीष्मेण द्विपदां वरः।  
@@ -70,11 +63,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-After he had rested a while, Bhishma, taking with him his grandsons, the Kaurava princes, gave them unto him as pupils, making at the same time many valuable presents. And the mighty one (Bhishma) also joyfully gave unto the son of Bharadwaja a house that was tidy and neat and well-filled with paddy and every kind of wealth.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,13 +91,6 @@ After he had rested a while, Bhishma, taking with him his grandsons, the Kaurava
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz., the sons of Pandu and Dhritarashtra, as his pupils. And having accepted them all as his pupils, one day Drona called them apart and making them touch his feet, said to them with a swelling heart, 'I have in my heart a particular purpose. Promise me truly, ye sinless ones, that when ye have become skilled in arms, ye will accomplish it.'
-
-"Vaisampayana continued, 'Hearing these words, the Kuru princes remained silent.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ताञ्शिष्यान् महेष्वासः प्रतिजग्राह कौरवान्।  
@@ -129,6 +110,11 @@ And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +146,13 @@ And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Arrived at Hastinapura, that best of Brahmanas, the son of Bharadwaja, continued to live privately in the house of Gautama (Kripa). His mighty son (Aswatthaman) at intervals of Kripa's teaching, used to give the sons of Kunti lessons in the use of arms. But as yet none knew of Aswatthaman's prowess.
+
+"Drona had thus lived privately for some time in the house of Kripa when one day the heroic princes, all in a company, came out of Hastinapura. And coming out of the city, they began to play with a ball and roam about in gladness of heart. And it so happened that the ball with which they had been playing fell into a well. And thereupon the princes strove their best to recover it from the well. But all the efforts the princes made to recover it proved futile. They then began to eye one another bashfully, and not knowing how to recover it, their anxiety became great. Just at this time they beheld a Brahmana near enough unto them, of darkish hue, decrepit and lean, sanctified by the performance of the Agnihotra and who had finished his daily rites of worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यं मे काङ्क्षितं किंचिद्‌धृदि सम्परिवर्तते।  
@@ -187,7 +180,7 @@ _द्रोण बोले—_ निष्पाप राजकुमार
 
 <details><summary>Ganguli</summary>
 
-But Arjuna, O king, vowed to accomplish it whatever it was. Drona then cheerfully clasped Arjuna to his bosom and took the scent of his head repeatedly, shedding tears of joy all the while.
+And beholding that illustrious Brahmana, the princes who had despaired of success surrounded him immediately.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,7 +225,7 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>Ganguli</summary>
 
-Then Drona endued with great prowess taught the sons of Pandu (the use of) many weapons both celestial and human.
+Drona (for that Brahmana was no other), seeing the princes unsuccessful, and conscious of his own skill, smiled a little, and addressing them said, 'Shame on your Kshatriya might, and shame also on your skill in arms!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,7 +250,7 @@ Then Drona endued with great prowess taught the sons of Pandu (the use of) many 
 
 <details><summary>Ganguli</summary>
 
-And, O bull of the Bharata race, many other princes also flocked to that best of Brahmanas for instruction in arms.
+You have been born in the race of Bharata! How is it that ye cannot recover the ball (from the bottom of this well)? If ye promise me a dinner today, I will, with these blades of grass, bring up not only the ball ye have lost but this ring also that I now throw down!' Thus saying, Drona that oppressor of foes, taking off his ring, threw it down into the dry well. Then Yudhishthira, the son of Kunti, addressing Drona, said, 'O Brahmana (thou askest for a trifle)! Do thou, with Kripa's permission, obtain of us that which would last thee for life!' Thus addressed, Drona with smiles replied unto the Bharata princes, saying, 'This handful of long grass I would invest, by my mantras, with the virtue of weapons. Behold these blades possess virtues that other weapons, have not!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,7 +275,7 @@ And, O bull of the Bharata race, many other princes also flocked to that best of
 
 <details><summary>Ganguli</summary>
 
-The Vrishnis and the Andhakas, and princes from various lands, and the (adopted) son of Radha of the Suta caste, (Karna), all became pupils of Drona.
+I will, with one of these blades, pierce the ball, and then pierce that blade with another, and that another with a third, and thus shall I, by a chain, bring up the ball.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,7 +300,7 @@ The Vrishnis and the Andhakas, and princes from various lands, and the (adopted)
 
 <details><summary>Ganguli</summary>
 
-But of them all, the Suta child Karna, from jealousy, frequently defied Arjuna, and supported by Duryodhana, used to disregard the Pandavas.
+"Vaisampayana continued, 'Then Drona did exactly what he had said. And the princes were all amazed and their eyes expanded with delight.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,7 +328,11 @@ But of them all, the Suta child Karna, from jealousy, frequently defied Arjuna, 
 
 <details><summary>Ganguli</summary>
 
-Arjuna, however, from devotion to the science of arms, always stayed by the side of his preceptor, and in skill, strength of arms, and perseverance, excelled all (his class-fellows). Indeed, although the instruction the preceptor gave, was the same in the case of all, yet in lightness and skill Arjuna became the foremost of all his fellow-pupils.
+And regarding what they had witnessed to be very extraordinary, they said, O learned Brahmana, do thou bring up the ring also without loss of time.'
+
+"Then the illustrious Drona, taking a bow with an arrow, pierced the ring with that arrow and brought it up at once. And taking the ring thus brought up from the well still pierced with his arrow, he coolly gave it to the astonished princes. Then the latter, seeing the ring thus recovered, said, 'We bow to thee, O Brahmana! None else owneth such skill. We long to know who thou art and whose son. What also can we do for thee?'
+
+"Thus addressed, Drona replied unto the princes, saying, 'Do ye repair unto Bhishma and describe to him my likeness and skill. The mighty one will recognize me.' The princes then saying, 'So be it,' repaired unto Bhishma and telling him of the purport of that Brahmana's speech, related everything about his (extraordinary) feat. Hearing everything from the princes, Bhishma at once understood that the Brahmana was none else than Drona, and thinking that he would make the best preceptor for the princes, went in person unto him and welcoming him respectfully, brought him over to the place.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,9 +375,7 @@ Arjuna, however, from devotion to the science of arms, always stayed by the side
 
 <details><summary>Ganguli</summary>
 
-And Drona was convinced that none of his pupils would (at any time) be able to be equal to that son of Indra.
-
-"Thus Drona continued giving lessons to the princes in the science of weapons.
+Then Bhishma, that foremost of all wielders of arms, adroitly asked him the cause of his arrival at Hastinapura.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,7 +408,7 @@ And Drona was convinced that none of his pupils would (at any time) be able to b
 
 <details><summary>Ganguli</summary>
 
-And while he gave unto every one of his pupils a narrow-mouthed vessel (for fetching water) in order that much time may be spent in filling them, he gave unto his own son Aswatthaman a broad-mouthed vessel, so that, filling it quickly, he might return soon enough. And in the intervals so gained, Drona used to instruct his own son in several superior methods (of using weapons).
+Asked by him, Drona represented everything as it had happened, saying, 'O sir, in times past I went to the great Rishi Agnivesa for obtaining from him his weapons, desirous also of learning the science of arms.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -459,7 +454,7 @@ And while he gave unto every one of his pupils a narrow-mouthed vessel (for fetc
 
 <details><summary>Ganguli</summary>
 
-Jishnu (Arjuna) came to know of this, and thereupon filling his narrow-mouthed vessel with water by means of the Varuna weapon he used to come unto his preceptor at the same time with his preceptor's son. And accordingly the intelligent son of Pritha, that foremost of all men possessing a knowledge of weapons, had no inferiority to his preceptor's son in respect of excellence. Arjuna's devotion to the service of his preceptor as also to arms was very great and he soon became the favourite of his preceptor. And Drona, beholding his pupil's devotion to arms, summoned the cook, and told him in secret, 'Never give Arjuna his food in the dark, nor tell him that I have told thee this.' A few days after, however, when Arjuna was taking his food, a wind arose, and thereupon the lamp that had been burning went out. But Arjuna, endued with energy, continued eating in the dark, his hand, from habit, going to his mouth.
+Devoted to the service of my preceptor, I lived with him for many years in the humble guise of a Brahmacharin, with matted locks on my head.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +501,11 @@ Jishnu (Arjuna) came to know of this, and thereupon filling his narrow-mouthed v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time, actuated by the same motives, the prince of Panchala, the mighty Yajnasena, also lived in the same asylum. He became my friend, always seeking my welfare. I liked him much. Indeed, we lived together for many, many years. O thou of Kuru's race, from our earliest years we had studied together and, indeed, he was my friend from boyhood, always speaking and doing what was agreeable to me. For gratifying me, O Bhishma, he used to tell me, 'O Drona, I am the favourite child of my illustrious father. When the king installeth me as monarch of the Panchalas, the kingdom shall be thine. O friend, this, indeed, is my solemn promise. My dominion, wealth and happiness, shall all be dependent on thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,11 +607,6 @@ Jishnu (Arjuna) came to know of this, and thereupon filling his narrow-mouthed v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-His attention being thus called to the force of habit, the strong-armed son of Pandu set his heart upon practising with his bow in the night.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदभ्यासकृतं मत्वा रात्रावपि स पाण्डवः।  
@@ -636,11 +631,6 @@ His attention being thus called to the force of habit, the strong-armed son of P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And, O Bharata, Drona, hearing the twang of his bowstring in the night, came to him, and clasping him, said, 'Truly do I tell thee that I shall do that unto thee by which there shall not be an archer equal to thee in this world.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +662,11 @@ And, O Bharata, Drona, hearing the twang of his bowstring in the night, came to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last the time came for his departure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयतिष्ये तथा कर्तुं यथा नान्यो धनुर्धरः।  
@@ -697,11 +692,6 @@ _द्रोणने कहा—_ अर्जुन! मैं ऐसा क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"Vaisampayana continued, 'Thereafter Drona began to teach Arjuna the art of fighting on horse-back, on the back of elephants, on car, and on the ground. And the mighty Drona also instructed Arjuna in fighting with the mace, the sword, the lance, the spear, and the dart. And he also instructed him in using many weapons and fighting with many men at the same time.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणोऽर्जुनं भूयो हयेषु च गजेषु च।  
@@ -721,11 +711,6 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And hearing reports of his skill, kings and princes, desirous of learning the science of arms, flocked to Drona by thousands.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,15 +757,6 @@ And hearing reports of his skill, kings and princes, desirous of learning the sc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Amongst those that came there, O monarch, was a prince named Ekalavya, who was the son of Hiranyadhanus, king of the Nishadas (the lowest of the mixed orders). Drona, however, cognisant of all rules of morality, accepted not the prince as his pupil in archery, seeing that he was a Nishada who might (in time) excel all his high-born pupils. But, O oppressor of all enemies, the Nishada prince, touching Drona's feet with bent head, wended his way into the forest, and there he made a clay-image of Drona, and began to worship it respectfully, as if it was his real preceptor, and practised weapons before it with the most rigid regularity. In consequence of his exceptional reverence for his preceptor and his devotion to his purpose, all the three processes of fixing arrows on the bowstring, aiming, and letting off became very easy for him.
-
-"And one day, O grinder of foes, the Kuru and the Pandava princes, with Drona's leave, set out in their cars on a hunting excursion. A servant, O king, followed the party at leisure, with the usual implements and a dog. Having come to the woods, they wandered about, intent on the purpose they had in view. Meanwhile, the dog also, in wandering alone in the woods, came upon the Nishada prince (Ekalavya). And beholding the Nishada of dark hue, of body besmeared with filth, dressed in black and bearing matted locks on head, the dog began to bark aloud.
-
-"Thereupon the Nishada prince, desirous of exhibiting his lightness of hand, sent seven arrows into its mouth (before it could shut it).
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निषादराजस्य हिरण्यधनुषः सुतः।  
@@ -800,11 +776,6 @@ Amongst those that came there, O monarch, was a prince named Ekalavya, who was t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The dog, thus pierced with seven arrows, came back to the Pandavas.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -835,7 +806,7 @@ The dog, thus pierced with seven arrows, came back to the Pandavas.
 
 <details><summary>Ganguli</summary>
 
-Those heroes, who beheld that sight, were filled with wonder, and, ashamed of their own skill, began to praise the lightness of hand and precision of aim by auricular precision (exhibited by the unknown archer). And they thereupon began to seek in those woods for the unknown dweller therein that had shown such skill.
+Having finished his studies, he bent his steps towards his country.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,11 +843,6 @@ Those heroes, who beheld that sight, were filled with wonder, and, ashamed of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And, O king, the Pandavas soon found out the object of their search ceaselessly discharging arrows from the bow.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परया श्रद्धयोपेतो योगेन परमेण च।  
@@ -901,6 +867,17 @@ And, O king, the Pandavas soon found out the object of their search ceaselessly 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I offered him my regards at the time, and, indeed, I remembered his words ever afterwards.
+
+"Some time after, in obedience to the injunctions of my father and tempted also by the desire of offspring, I married Kripi of short hair, who gifted with great intelligence, had observed many rigid vows, and was ever engaged in the Agnihotra and other sacrifices and rigid austerities. Gautami, in time, gave birth to a son named Aswatthaman of great prowess and equal in splendour unto the Sun himself. Indeed, I was pleased on having obtained Aswatthaman as much as my father had been on obtaining me.
+
+"And it so happened that one day the child Aswatthaman observing some rich men's sons drink milk, began to cry. At this I was so beside myself that I lost all knowledge of the point of the compass. Instead of asking him who had only a few kine (so that if he gave me one, he would no longer be able to perform his sacrifices and thus sustain a loss of virtue), I was desirous of obtaining a cow from one who had many, and for that I wandered from country to country. But my wanderings proved unsuccessful, for I failed to obtain a milch cow. After I had come back unsuccessful, some of my son's playmates gave him water mixed with powdered rice. Drinking this, the poor boy, was deceived into the belief that he had taken milk, and began to dance in joy, saying, 'O, I have taken milk. I have taken milk!' Beholding him dance with joy amid these playmates smiling at his simplicity, I was exceedingly touched. Hearing also the derisive speeches of busy-bodies who said, 'Fie upon the indigent Drona, who strives not to earn wealth, whose son drinking water mixed with powdered rice mistaketh it for milk and danceth with joy, saying, 'I have taken milk,--I have taken milk!'--I was quite beside myself. Reproaching myself much, I at last resolved that even if I should have to live cast off and censured by Brahmanas, I would not yet, from desire of wealth, be anybody's servant, which is ever hateful. Thus resolved, O Bhishma, I went, for former friendship, unto the king of the Somakas, taking with me my dear child and wife. Hearing that he had been installed in the sovereignty (of the Somakas), I regarded myself as blessed beyond compare. Joyfully I went unto that dear friend of mine seated on the throne, remembering my former friendship with him and also his own words to me. And, O illustrious one, approaching Drupada, I said, 'O tiger among men, know me for thy friend!'--Saying this, I approached him confidently as a friend should. But Drupada, laughing in derision cast me off as if I were a vulgar fellow. Addressing me he said, 'Thy intelligence scarcely seemeth to be of a high order inasmuch as approaching me suddenly, thou sayest thou art my friend! Time that impaireth everything, impaireth friendship also. My former friendship with thee was for a particular purpose. One of impure birth can never be a friend of one who is of pure birth. One who is not a car-warrior can never be a friend of one who is such. Friendship can only subsist between persons that are of equal rank, but not between those that are unequally situated. Friendship never subsisteth for ever in my heart. Time impaireth friendships, as also anger destroyeth them. Do thou not stick, therefore, to that worn-off friendship between us. Think not of it any longer. The friendship I had with thee, O best of Brahmanas, was for a special purpose. There cannot be friendship between a poor man and a rich man, between an unlettered hind and a man of letters, between a coward and a hero. Why dost thou, therefore, desire, the revival of our former friendship? O thou of simple understanding, great kings can never have friendship with such indigent and luckless wight as thou? One who is not a king can never have a king for his friend. I do not remember ever having promised thee my kingdom. But, O Brahmana, I can now give thee food and shelter for one night.'--Thus addressed by him, I left his presence quickly with my wife, vowing to do that which I will certainly do soon enough. Thus insulted by Drupada, O Bhishma, I have been filled with wrath, I have come to the Kurus, desirous of obtaining intelligent and docile pupils. I come to Hastinapura to gratify thy wishes. O, tell me what I am to do.'
+
+"Vaisampayana continued, 'Thus addressed by the son of Bharadwaja, Bhishma said unto him, 'String thy bow, O Brahmana, and make the Kuru princes accomplished in arms. Worshipped by the Kurus, enjoy with a glad heart to thy fill every comfort in their abode. Thou art the absolute lord, O Brahmana, of what ever wealth the Kurus have and of their sovereignty and kingdom! The Kurus are thine (from this day).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +930,11 @@ And, O king, the Pandavas soon found out the object of their search ceaselessly 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Think that as already accomplished which may be in thy heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां विचरतां तत्र तत्तत्कर्मचिकीर्षया।  
@@ -975,7 +957,7 @@ And, O king, the Pandavas soon found out the object of their search ceaselessly 
 
 <details><summary>Ganguli</summary>
 
-And beholding that man of grim visage, who was totally a stranger to them, they asked, 'Who art thou and whose son?'
+Thou art, O Brahmana, obtained by us as the fruit of our great good luck.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1034,6 +1016,11 @@ And beholding that man of grim visage, who was totally a stranger to them, they 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the favour thou hast conferred upon me by thy arrival is great.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु श्वा शरपूर्णास्यः पाण्डवानाजगाम ह।  
@@ -1053,6 +1040,13 @@ And beholding that man of grim visage, who was totally a stranger to them, they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Thus worshipped by Bhishma, Drona, that first of men, endued with great energy, took up his quarters in the abode of the Kurus and continued to live there, receiving their adorations. After he had rested a while, Bhishma, taking with him his grandsons, the Kaurava princes, gave them unto him as pupils, making at the same time many valuable presents. And the mighty one (Bhishma) also joyfully gave unto the son of Bharadwaja a house that was tidy and neat and well-filled with paddy and every kind of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1073,11 @@ And beholding that man of grim visage, who was totally a stranger to them, they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz., the sons of Pandu and Dhritarashtra, as his pupils.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1131,11 +1130,6 @@ And beholding that man of grim visage, who was totally a stranger to them, they 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thus questioned, the man replied, 'Ye heroes, I am the son of Hiranyadhanus, king of the Nishadas.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषादाधिपतेर्वीरा हिरण्यधनुषः सुतम् ।  
@@ -1170,7 +1164,7 @@ _एकलव्यने कहा—_ वीरो! आपलोग मुझ�
 
 <details><summary>Ganguli</summary>
 
-Know me also for a pupil of Drona, labouring for the mastery of the art of arms.'
+And having accepted them all as his pupils, one day Drona called them apart and making them touch his feet, said to them with a swelling heart, 'I have in my heart a particular purpose. Promise me truly, ye sinless ones, that when ye have become skilled in arms, ye will accomplish it.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1195,7 +1189,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'The Pandavas then, having made themselves acquainted with everything connected with him, returned (to the city), and going unto Drona, told him of that wonderful feat of archery which they had witnessed in the woods. Arjuna, in particular, thinking all the while, O king, Ekalavya, saw Drona in private and relying upon his preceptor's affection for him, said, 'Thou hadst lovingly told me, clasping me, to thy bosom, that no pupil of thine should be equal to me.
+"Vaisampayana continued, 'Hearing these words, the Kuru princes remained silent. But Arjuna, O king, vowed to accomplish it whatever it was. Drona then cheerfully clasped Arjuna to his bosom and took the scent of his head repeatedly, shedding tears of joy all the while. Then Drona endued with great prowess taught the sons of Pandu (the use of) many weapons both celestial and human. And, O bull of the Bharata race, many other princes also flocked to that best of Brahmanas for instruction in arms. The Vrishnis and the Andhakas, and princes from various lands, and the (adopted) son of Radha of the Suta caste, (Karna), all became pupils of Drona. But of them all, the Suta child Karna, from jealousy, frequently defied Arjuna, and supported by Duryodhana, used to disregard the Pandavas. Arjuna, however, from devotion to the science of arms, always stayed by the side of his preceptor, and in skill, strength of arms, and perseverance, excelled all (his class-fellows). Indeed, although the instruction the preceptor gave, was the same in the case of all, yet in lightness and skill Arjuna became the foremost of all his fellow-pupils. And Drona was convinced that none of his pupils would (at any time) be able to be equal to that son of Indra.
+
+"Thus Drona continued giving lessons to the princes in the science of weapons. And while he gave unto every one of his pupils a narrow-mouthed vessel (for fetching water) in order that much time may be spent in filling them, he gave unto his own son Aswatthaman a broad-mouthed vessel, so that, filling it quickly, he might return soon enough. And in the intervals so gained, Drona used to instruct his own son in several superior methods (of using weapons). Jishnu (Arjuna) came to know of this, and thereupon filling his narrow-mouthed vessel with water by means of the Varuna weapon he used to come unto his preceptor at the same time with his preceptor's son. And accordingly the intelligent son of Pritha, that foremost of all men possessing a knowledge of weapons, had no inferiority to his preceptor's son in respect of excellence. Arjuna's devotion to the service of his preceptor as also to arms was very great and he soon became the favourite of his preceptor. And Drona, beholding his pupil's devotion to arms, summoned the cook, and told him in secret, 'Never give Arjuna his food in the dark, nor tell him that I have told thee this.' A few days after, however, when Arjuna was taking his food, a wind arose, and thereupon the lamp that had been burning went out. But Arjuna, endued with energy, continued eating in the dark, his hand, from habit, going to his mouth. His attention being thus called to the force of habit, the strong-armed son of Pandu set his heart upon practising with his bow in the night. And, O Bharata, Drona, hearing the twang of his bowstring in the night, came to him, and clasping him, said, 'Truly do I tell thee that I shall do that unto thee by which there shall not be an archer equal to thee in this world.'
+
+"Vaisampayana continued, 'Thereafter Drona began to teach Arjuna the art of fighting on horse-back, on the back of elephants, on car, and on the ground. And the mighty Drona also instructed Arjuna in fighting with the mace, the sword, the lance, the spear, and the dart.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1252,9 +1250,7 @@ _अर्जुनने कहा—_ आचार्य! उस दिन त
 
 <details><summary>Ganguli</summary>
 
-Why then is there a pupil of thine, the mighty son of the Nishada king, superior to me?"
-
-'Vaisampayana continued, 'On hearing these words, Drona reflected for a moment, and resolving upon the course of action he should follow, took Arjuna with him and went unto the Nishada prince.
+And he also instructed him in using many weapons and fighting with many men at the same time.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1282,6 +1278,11 @@ Why then is there a pupil of thine, the mighty son of the Nishada king, superior
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing reports of his skill, kings and princes, desirous of learning the science of arms, flocked to Drona by thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव तं द्रोणश्चिन्तयित्वा विनिश्चयम्।  
@@ -1304,7 +1305,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And he beheld Ekalavya with body besmeared with filth, matted locks (on head), clad in rags, bearing a bow in hand and ceaselessly shooting arrows therefrom.
+Amongst those that came there, O monarch, was a prince named Ekalavya, who was the son of Hiranyadhanus, king of the Nishadas (the lowest of the mixed orders). Drona, however, cognisant of all rules of morality, accepted not the prince as his pupil in archery, seeing that he was a Nishada who might (in time) excel all his high-born pupils. But, O oppressor of all enemies, the Nishada prince, touching Drona's feet with bent head, wended his way into the forest, and there he made a clay-image of Drona, and began to worship it respectfully, as if it was his real preceptor, and practised weapons before it with the most rigid regularity. In consequence of his exceptional reverence for his preceptor and his devotion to his purpose, all the three processes of fixing arrows on the bowstring, aiming, and letting off became very easy for him.
+
+"And one day, O grinder of foes, the Kuru and the Pandava princes, with Drona's leave, set out in their cars on a hunting excursion. A servant, O king, followed the party at leisure, with the usual implements and a dog. Having come to the woods, they wandered about, intent on the purpose they had in view. Meanwhile, the dog also, in wandering alone in the woods, came upon the Nishada prince (Ekalavya). And beholding the Nishada of dark hue, of body besmeared with filth, dressed in black and bearing matted locks on head, the dog began to bark aloud.
+
+"Thereupon the Nishada prince, desirous of exhibiting his lightness of hand, sent seven arrows into its mouth (before it could shut it). The dog, thus pierced with seven arrows, came back to the Pandavas. Those heroes, who beheld that sight, were filled with wonder, and, ashamed of their own skill, began to praise the lightness of hand and precision of aim by auricular precision (exhibited by the unknown archer). And they thereupon began to seek in those woods for the unknown dweller therein that had shown such skill. And, O king, the Pandavas soon found out the object of their search ceaselessly discharging arrows from the bow. And beholding that man of grim visage, who was totally a stranger to them, they asked, 'Who art thou and whose son?' Thus questioned, the man replied, 'Ye heroes, I am the son of Hiranyadhanus, king of the Nishadas. Know me also for a pupil of Drona, labouring for the mastery of the art of arms.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1335,7 +1340,7 @@ And he beheld Ekalavya with body besmeared with filth, matted locks (on head), c
 
 <details><summary>Ganguli</summary>
 
-And when Ekalavya saw Drona approaching towards him, he went a few steps forward, and touched his feet and prostrated himself on the ground.
+"Vaisampayana continued, 'The Pandavas then, having made themselves acquainted with everything connected with him, returned (to the city), and going unto Drona, told him of that wonderful feat of archery which they had witnessed in the woods. Arjuna, in particular, thinking all the while, O king, Ekalavya, saw Drona in private and relying upon his preceptor's affection for him, said, 'Thou hadst lovingly told me, clasping me, to thy bosom, that no pupil of thine should be equal to me.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1360,7 +1365,9 @@ And when Ekalavya saw Drona approaching towards him, he went a few steps forward
 
 <details><summary>Ganguli</summary>
 
-And the son of the Nishada king worshipping Drona, duly represented himself as his pupil, and clasping his hands in reverence stood before him (awaiting his commands).
+Why then is there a pupil of thine, the mighty son of the Nishada king, superior to me?"
+
+'Vaisampayana continued, 'On hearing these words, Drona reflected for a moment, and resolving upon the course of action he should follow, took Arjuna with him and went unto the Nishada prince.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1386,7 +1393,7 @@ And the son of the Nishada king worshipping Drona, duly represented himself as h
 
 <details><summary>Ganguli</summary>
 
-Then Drona, O king, addressed Ekalavya, saying, 'If, O hero, thou art really my pupil, give me then my fees.'
+And he beheld Ekalavya with body besmeared with filth, matted locks (on head), clad in rags, bearing a bow in hand and ceaselessly shooting arrows therefrom.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1488,7 +1495,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-On hearing these words, Ekalavya was very much gratified, and said in reply, 'O illustrious preceptor, what shall I give? Command me; for there is nothing, O foremost of all persons conversant with the Vedas, that I may not give unto my preceptor.' Drona answered, 'O Ekalavya, if thou art really intent on making me a gift, I should like then to have the thumb of thy right hand.'
+And when Ekalavya saw Drona approaching towards him, he went a few steps forward, and touched his feet and prostrated himself on the ground. And the son of the Nishada king worshipping Drona, duly represented himself as his pupil, and clasping his hands in reverence stood before him (awaiting his commands). Then Drona, O king, addressed Ekalavya, saying, 'If, O hero, thou art really my pupil, give me then my fees.' On hearing these words, Ekalavya was very much gratified, and said in reply, 'O illustrious preceptor, what shall I give? Command me; for there is nothing, O foremost of all persons conversant with the Vedas, that I may not give unto my preceptor.' Drona answered, 'O Ekalavya, if thou art really intent on making me a gift, I should like then to have the thumb of thy right hand.'
 
 "Vaisampayana continued, 'Hearing these cruel words of Drona, who had asked of him his thumb as tuition-fee, Ekalavya, ever devoted to truth and desirous also of keeping his promise, with a cheerful face and an unafflicted heart cut off without ado his thumb, and gave it unto Drona. After this, when the Nishada prince began once more to shoot with the help of his remaining fingers, he found, O king, that he had lost his former lightness of hand.
 </details>

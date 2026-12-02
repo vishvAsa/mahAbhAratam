@@ -29,6 +29,11 @@ title_full = "080 भीष्मद्वारा दुर्योधनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Then those heroes, O king, who cherished feelings of hostility towards one another, retired to their tents, their persons covered with blood. Having rested for a while agreeably to rule, and praising one another (for the feats of the day), they were again seen clad in mail, desirous of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शूरा महाराज परस्परकृतागसः।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thy son, O king, overwhelmed with anxiety and covered with blood trickling down (from his wounds), asked the grandsire, saying. 'Our troops are fierce and terrible and carry innumerable standards. They are, again, arrayed properly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तव सुतो राजंश्चिन्तयाभिपरिप्लुतः ।  
@@ -98,7 +108,7 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 
 <details><summary>Ganguli</summary>
 
-Cherishing feelings of hostility towards one another, the terrible battle in which they took part lasted for a short space of time about sunset, increasing the population of Yama's kingdom.
+Yet the brave and mighty car-warriors of the Pandavas, having penetrated (into our array) and afflicted and slaughtered (our troops), escaped unhurt. Confounding us all, they have won great fame in battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,7 +137,7 @@ Cherishing feelings of hostility towards one another, the terrible battle in whi
 
 <details><summary>Ganguli</summary>
 
-And car-warriors and horsemen by thousands were strewn over the field.
+Bhima again, having penetrated into our Makara array which was strong as the thunder-bolt, afflicted me with his terrible shafts each resembling the rod of Death. Beholding him excited with wrath, O king, I was deprived of my senses. Even now I cannot regain my peace of mind.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,7 +166,7 @@ And car-warriors and horsemen by thousands were strewn over the field.
 
 <details><summary>Ganguli</summary>
 
-And Bhishma the son of Santanu excited with wrath, began to slaughter the troops of the high-souled Pandavas with his straight shafts.
+Through thy grace, O thou that art firm in truth, I desire to obtain victory and slay the sons of Pandu.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +198,11 @@ And Bhishma the son of Santanu excited with wrath, began to slaughter the troops
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, the high-souled son of Ganga, that foremost of all wielders of weapons, endued with great mental energy, understanding that Duryodhana was possessed by grief replied unto him, laughing the while though cheerless, saying, 'Penetrating into (their) army with the utmost exertions and with my whole soul, O prince, I wish to give thee victory and joy. For thy sake I do not at all dissemble. They that have become the allies of the Pandavas in this battle are fierce and numerous. Mighty car-warriors of great renown, they are exceedingly brave and accomplished in arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +252,11 @@ And Bhishma the son of Santanu excited with wrath, began to slaughter the troops
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Incapable of being fatigued, they vomit forth their wrath. Cherishing feelings of animosity towards thee, and swelling with prowess, they are not capable of being defeated easily.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते तु रौद्रा बहवो महारथा  
@@ -263,7 +283,7 @@ And Bhishma the son of Santanu excited with wrath, began to slaughter the troops
 
 <details><summary>Ganguli</summary>
 
-And with his arrows he began to despatch the combatants of the Panchalas to the domains of Yama.
+I will, however, O king, contend against those heroes with my whole soul and throwing away my very life. For thy sake, in battle, O thou of great glory, my life itself shall today be recklessly exposed. For thy sake I would consume all the worlds with the celestials and the Daityas, let alone thy foes here.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,7 +312,7 @@ And with his arrows he began to despatch the combatants of the Panchalas to the 
 
 <details><summary>Ganguli</summary>
 
-And the grandsire, having thus broken the ranks of the Pandavas at last withdrew his troops and retired, O king, to his encampment.
+I will, O king, fight with those Pandavas, and do all that is agreeable to thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +339,11 @@ And the grandsire, having thus broken the ranks of the Pandavas at last withdrew
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Duryodhana became inspired with great confidence and his heart was filled with delight. And cheerfully he ordered all the troops, and all the kings, (in his army) saying, Advance. And at that command, O king, his army consisting of cars, steeds, foot-soldiers, and elephants, began to advance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् पाण्डवान् योधयिष्यामि राजन्  
@@ -342,6 +367,11 @@ And the grandsire, having thus broken the ranks of the Pandavas at last withdrew
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that large force. O king, armed with diverse kinds of weapons, was exceedingly cheerful. And that army of thine, O monarch, consisting of elephants, steeds, and foot-soldiers, on the field of battle, looked exceedingly beautiful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,7 +399,7 @@ And the grandsire, having thus broken the ranks of the Pandavas at last withdrew
 
 <details><summary>Ganguli</summary>
 
-And king Yudhishthira also, beholding both Dhrishtadyumna and Vrikodara, smelt their heads, and filled with joy, retired to his tents."
+And huge tuskers, stationed in large bodies, and skilfully urged, looked resplendent on the field all around.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +429,11 @@ And king Yudhishthira also, beholding both Dhrishtadyumna and Vrikodara, smelt t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many royal combatants accomplished in diverse weapons were seen in the midst of thy troops. And the dust, red as the morning sun, raised by those cars and foot-soldiers and elephants and steeds in large bodies as they were duly moved over the field, looked beautiful, shrouding the rays of the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +471,11 @@ And king Yudhishthira also, beholding both Dhrishtadyumna and Vrikodara, smelt t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the many-coloured banners stationed on cars and elephants, waving in the air and moving along the welkin, looked beautiful like flashes of lightning amid the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारङ्गाः समरे तत्र राजन्  
@@ -465,6 +505,17 @@ And king Yudhishthira also, beholding both Dhrishtadyumna and Vrikodara, smelt t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And loud and fierce was the uproar made by the twang of the bows stretched by the kings, resembling the roar of the ocean while churned in the Krita age by the gods and the great Asuras. And that army of thy sons, looking so proud, consisting of (combatants of) diverse hues and shapes, shouting so fiercely, and capable of slaying hostile warriors, then looked like those masses of clouds that appear at the end of the Yuga. '" [^g6_6_81_1_n1] [^g6_6_81_1_n2] [^g6_6_81_1_n3]
+
+[^g6_6_81_1_n1]: The Bombay reading, which I adopt, is visravat in the beginning of the 2nd line. The Bengal reading is visramvat, meaning "from motives of affectionate enquiry". It may also mean "from confidence," though not in this connection.
+
+[^g6_6_81_1_n2]: The last word of 4 is read differently in the Bengal texts viz., Rathanghas, instead of, as in the Bombay edition, Maharathas.
+
+[^g6_6_81_1_n3]: Vimana the nominative singular of Vamanas refers to Gangasutas. The Burdwan Pundits wrongly translate it "with mind unmoved." I am not aware of any other reading.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,7 +31,7 @@ title_full = "075 श्रीकृष्णका अर्जुनको क
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'After Partha had vowed the death of the ruler of the Sindhus, the mighty-armed Vasudeva addressed Dhananjaya and said,--With the consent of thy brothers (alone, but without consulting me), thou hast sworn, saying--I will slay the ruler of the Sindhus! This hath been an act of great rashness (on thy part)! Without consulting me, thou hast taken up a great weight (upon thy shoulders)!
+"Sanjaya said, 'After Partha had vowed the death of the ruler of the Sindhus, the mighty-armed Vasudeva addressed Dhananjaya and said,--With the consent of thy brothers (alone, but without consulting me), thou hast sworn, saying--I will slay the ruler of the Sindhus! This hath been an act of great rashness (on thy part)!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,7 +92,7 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>Ganguli</summary>
 
-Alas, how shall we escape the ridicule of all men?
+Without consulting me, thou hast taken up a great weight (upon thy shoulders)! Alas, how shall we escape the ridicule of all men?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,11 +317,6 @@ Then all the counsellors of Suyodhana became heartless and frightened like littl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He hath, in the midst of his army, vowed to stay me!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मन्त्रकाले सम्मन्त्र्य सर्वां नैःश्रेयसीं क्रियाम्।  
@@ -347,6 +342,11 @@ He hath, in the midst of his army, vowed to stay me!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He hath, in the midst of his army, vowed to stay me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,9 +712,7 @@ Karna and Bhurisravas, and Drona's son, and the invincible Vrishasena, and Kripa
 
 Drona will form an array half of which will be a Sakata and half a lotus. In the middle of the leaves of that lotus will be a needle-mouthed array.
 
-Jayadratha, that ruler of the Sindhus, difficult of being conquered in battle, will take his stand, by it, protected by heroes! In (the use of) the bow, in weapons, in prowess, in strength, and also in lineage, those six car-warriors, O Partha are without doubt, exceedingly difficult of being borne. Without first vanquishing those six car-warriors, access to Jayadratha will not to be had. Think, O Arjuna, of the prowess of each of those six, O tiger among men, when united together, they are not capable of being easily vanquished! We should, therefore, once again, take counsel with well-wishing counsellors, conversant with policy, for our benefit and for the success of our object!'"
-
-"Arjuna said, 'These six car-warriors of the Dhritarashtra army whom thou regardest to be so strong their (united) energy, I think is not equal to even half of mine! Thou shalt see, O slayer of Madhu, the weapons of all these cut off and baffled by me when I go against them for slaying Jayadratha! In the very sight of Drona and all his men, I will fell the head of the ruler of the Sindhus, on the earth, beholding which they will indulge in lamentations. If the Siddhas, the Rudras, the Vasus, with the Aswins, the Maruts with Indra: (at their head) the Viswadevas with other gods, the Pitris, the Gandharvas, Garuda, the Ocean, the mountains, the firmament, Heaven, Earth, the point of the compass (cardinal and subsidiary), and the regents of those points, all the creatures that are domestic and all that are wild, in fact if all the mobile and the immobile beings together, become the protectors of the ruler of the Sindhus, yet, O slayer of Madhu, shalt thou behold Jayadratha slain by me tomorrow in battle with my arrows! O Krishna, I swear by Truth, I touch my weapons (and swear by them), that I shall, O Kesava, at the very outset, encounter that Drona, that mighty bowman, who hath become the protector of that sinful wretch Jayadratha! Suyodhana thinks that this game (of battle) resteth on Drona! Therefore, piercing through the very van commanded by Drona himself, I shall get at Jayadratha! Thou shalt tomorrow behold the mightiest of bowmen riven by me in battle by means of my shafts endued with fierce energy, like summits of a hill riven by the thunder, Blood shall flow (in torrents) from the breasts of fallen men and elephants and steeds, split open by whetted shafts failing fast upon them! The shafts shot from Gandiva, fleet as the mind or the wind, will deprive thousands of men and elephants and steeds of life! Men will behold in tomorrow's battle those weapons which I have obtained from Yama and Kaurva and Varuna and Indra and Rudra! Thou shalt behold in tomorrow's battle the weapons of all those who come to protect the ruler of the Sindhus, baffled by me with my Brahma weapon! Thou shalt in tomorrow's battle, O Kesava, behold the earth strewn by me with the heads of kings cut off by the force, of my shafts! (Tomorrow) I shall gratify all cannibals, rout the foe, gladden my friends, and crush the ruler of the Sindhus! A great offender, one who hath not acted like a relative, born in a sinful country, the ruler of the Sindhu, slain by me, will sadden his own. Thou shalt behold that ruler of the Sindhus, of sinful behaviour, and brought up in every luxury, pierced by me with my shafts! On the morrow, O Krishana, I shall do that which shall make Suyodhana think that there is no other bowman in the world who is equal to me! My Gandiva is a celestial bow! I myself am the warrior. O bull among men! Thou, O Hrishikesa, art the charioteer! What is that I will not be able to vanquish? Through thy grace, O holy one, what is there unattainable by me in battle? Knowing my prowess to be incapable of being resisted, why, O Hrishikesa, dost thou, yet rebuke me? As Lakshmi is ever present in Soma, as water is ever present in the Ocean, know this, O Janarddana, that even so is my vow ever accomplished! Do not think lightly of my weapons! Do not think lightly of my tough bow! Do not think lightly of the might of my arms!
+Jayadratha, that ruler of the Sindhus, difficult of being conquered in battle, will take his stand, by it, protected by heroes!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -752,7 +750,7 @@ Jayadratha, that ruler of the Sindhus, difficult of being conquered in battle, w
 
 <details><summary>Ganguli</summary>
 
-Do not think lightly of Dhananjaya! I shall go to battle in such a way that I shall truly win and not lose! When I have vowed it, know that Jayadratha hath already been slain in battle!
+In (the use of) the bow, in weapons, in prowess, in strength, and also in lineage, those six car-warriors, O Partha are without doubt, exceedingly difficult of being borne. Without first vanquishing those six car-warriors, access to Jayadratha will not to be had.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -784,13 +782,6 @@ Do not think lightly of Dhananjaya! I shall go to battle in such a way that I sh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Verily, in the Brahmana is truth; verily, in the righteous is humility; verily, in sacrifice is prosperity; verily, in Narayana is victory!
-
-"Sanjaya continued,--'Having said these words unto Hrishikesa, the son of Vasudeva, having himself said so unto his own self, Arjuna in a deep voice, once more addressed lord Kesava, saying--Thou shouldst O Krishna, so act that my car may be well equipt as soon as this night dawns, since grave is the task that is at hand!'"
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेकैकशो वीर्यं षण्णां त्वमनुचिन्तय।  
@@ -810,6 +801,11 @@ Verily, in the Brahmana is truth; verily, in the righteous is humility; verily, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Think, O Arjuna, of the prowess of each of those six, O tiger among men, when united together, they are not capable of being easily vanquished! We should, therefore, once again, take counsel with well-wishing counsellors, conversant with policy, for our benefit and for the success of our object!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

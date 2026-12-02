@@ -31,7 +31,7 @@ title_full = "167 कर्णके द्वारा सहदेवकी �
 
 <details><summary>Ganguli (vv. 1–5)</summary>
 
-"Sanjaya said, 'The ruler of the Madras shrouded on all sides, with clouds of shafts, Virata with his troops, who was proceeding quickly for getting at Drona. The battle that took place between those two great bowmen resembled, O king, that between Vala and Vasava in days of yore.
+'Sanjaya said, 'Karna, the son of Vikartana, O king, resisted the mighty car-warrior Sahadeva in that battle, who advanced from desire of getting at Drona.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,9 +139,9 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 6–13)</summary>
+<details><summary>Ganguli (vv. 6–14)</summary>
 
-The ruler of the Madras, O monarch, with great activity, struck Virata, that commander of a large division, with a hundred straight shafts. King Virata, in return, pierced the ruler of the Madras with nine keen arrows, and once more with three and seventy, and once again with a hundred. The ruler of the Madras, then, slaying the four steeds yoked unto Virata's car, cut down with a couple of shafts, the latter's umbrella and standard.
+Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warrior with nine straight arrows. Karna then pierced Sahadeva in return with a hundred straight shafts, and displaying great lightness in hand, cut off the latter's stringed bow. Then the valiant son of Madri, taking up another bow, pierced Karna with twenty arrows. This feat of his seemed exceedingly wonderful. Then Karna, slaying Sahadeva's steeds with many straight shafts, speedily despatched the latter's driver with a broad-headed shaft, to Yama's abode. This carless Sahadeva then took up a sword and a shield. Even those weapons were cut off by Karna smiling the while. Then the mighty Sahadeva, in that encounter, sped towards the car of Vikartana's son, a heavy and terrible mace decked with gold. Karna, then with his shafts, quickly cut off that mace which hurled by Sahadeva, coursed towards him impetuously, and caused it to fall down on the earth. Beholding his mace cut off, Sahadeva quickly hurled a dart at Karna. That dart also was cut off by Karna. The son of Madri, then, quickly jumping down from his excellent car, and blazing with wrath upon beholding Karna stationed before him, took up a car-wheel and hurled it at the son of Adhiratha. The Suta's son, however, with many thousands of arrows, cut off that wheel coursing towards him like the uplifted wheel of Death. When that wheel had been cut off, Sahadeva, O sire, aiming at Karna, hurled at him the shafts of his car, the traces of his steeds, the yokes of his cars, the limbs of elephants and steeds and dead human bodies. Karna cut off all these with his shafts. Seeing himself deprived of all weapons, Madri's son, Sahadeva, struck by Karna with many shafts, left the battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,11 +316,6 @@ The ruler of the Madras, O monarch, with great activity, struck Virata, that com
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 14–28)</summary>
-
-Quickly jumping down from that steedless car, the king stood, drawing his bow and shooting keen shafts.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निरायुधमात्मानं ज्ञात्वा माद्रवतीसुतः ॥ १४ ॥  
@@ -346,6 +341,11 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pursuing him for a while, the son of Radha, O bull of Bharata's race, smilingly addressed Sahadeva and said these cruel words, 'Do not, O hero, fight in battle with those that are superior to thee. Fight with thy equals, O son of Madri!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +373,11 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not mistrust my words.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा युध्यस्व रणेऽधीर विशिष्टै रथिभिः सह ॥ १६ ॥  
@@ -399,6 +404,11 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then touching him with the horn of his bow, he once more said, 'Yonder, Arjuna is fighting resolutely with the Kurus in battle. Go there, O son of Madri, or return home if thou likest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +439,11 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said those words, Karna, that foremost of car-warriors, smilingly proceeded on his car against the troops of the king of the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु तं कर्णो रथेन रथिनां वरः।  
@@ -449,6 +464,11 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The slayer of foes, that mighty car-warrior, devoted to truth, slew not the son of Madri although he had got the opportunity, recollecting the words of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधं प्राप्तं तु माद्रेयं नावधीत् समरेऽरिहा।  
@@ -468,6 +488,11 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sahadeva, then, heartless and afflicted with arrows, and pierced with the wordy darts of Karna, no longer cherished any love for life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +519,13 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–50)</summary>
+
+That mighty car-warrior then quickly ascended the car of Janamejaya, the illustrious prince of the Panchalas.'" [^g7_7_166_1_n1]
+
+[^g7_7_166_1_n1]: Vaikartana may also mean one who has peeled off his skin of natural armour. To preserve dramatic propriety, the Hindu commentators explain it in this sense when it occurs in any such passage, for the real origin of Karna, viz., his procreation by the deity of the sun, became known after his death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,11 +673,6 @@ Quickly jumping down from that steedless car, the king stood, drawing his bow an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Beholding his brother deprived of his steeds, Satanika quickly approached him on his car in the very sight of all the troops.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतानीकस्ततो दृष्ट्वा भ्रातरं हतवाहनम्।  
@@ -665,11 +692,6 @@ Beholding his brother deprived of his steeds, Satanika quickly approached him on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 30–31)</summary>
-
-The ruler of the Madras, however, piercing the advancing Satanika with many shafts, despatched him to the abode of Yama. Upon the fall of the heroic Satanika, Virata, that commander of a large division, ascended the fallen hero's car, decked with standard and garlands. opening his eyes wide, and with prowess doubled by wrath, Virata quickly covered the car of the ruler of the Madras with winged arrows.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,11 +733,6 @@ The ruler of the Madras, however, piercing the advancing Satanika with many shaf
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The ruler of the Madras then, excited with rage, deeply pierced Virata, that commander of a large division, in the chest, with a hundred straight shafts.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विस्फार्य नयने क्रोधाद् द्विगुणविक्रमः।  
@@ -741,11 +758,6 @@ The ruler of the Madras then, excited with rage, deeply pierced Virata, that com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 33–34)</summary>
-
-Deeply pierced by the mighty ruler of the Madras, that great car-warrior, viz., Virata, sat down on the terrace of his car and swooned away. His driver, then, beholding him mangled with shafts in that encounter, bore him away.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,11 +800,6 @@ Deeply pierced by the mighty ruler of the Madras, that great car-warrior, viz., 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then that vast force, O Bharata, fled away on that night, oppressed by hundreds of arrows of Salya, that ornament of battle.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारथिस्तमपोवाह समरे शरविक्षतम् ।  
@@ -820,11 +827,6 @@ Then that vast force, O Bharata, fled away on that night, oppressed by hundreds 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Beholding the troops flying away, Vasudeva and Dhananjaya quickly advanced to that spot, O monarch, where Salya was stationed.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा विद्रुतां सेनां वासुदेवधनंजयौ ॥ ३६ ॥  
@@ -850,11 +852,6 @@ Beholding the troops flying away, Vasudeva and Dhananjaya quickly advanced to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 37–41)</summary>
-
-Then that prince of the Rakshasas, viz., Alamvusha, O king, riding upon a foremost car, harnessed with eight steeds, having terrible-looking Pisachas of equine faces yoked unto it, furnished with blood-red banners, decked with floral garlands made of black iron, covered with bear-skins, and possessing a tall standard over which perched a terrible, fierce-looking, and incessantly shrieking vulture, of spotted wings and wide-open eyes, proceeded against those advancing heroes. That Rakshasa, O king, looked beautiful like a loose heap of antimony, and he withstood the advancing Arjuna, like Meru withstanding a tempest, scattering showers of arrows, O monarch, upon Arjuna's head. The battle then that commenced between the Rakshasa and that human warrior, was exceedingly fierce.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -967,11 +964,6 @@ Then that prince of the Rakshasas, viz., Alamvusha, O king, riding upon a foremo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And it filled all the spectators there, O Bharata, with wonder. And it conduced to the joy also of vultures and crows, of ravens and owls and Kanakas and jackals.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतितीव्रं महद् युद्धं नरराक्षसयोस्तदा ॥ ४२ ॥  
@@ -1001,11 +993,6 @@ And it filled all the spectators there, O Bharata, with wonder. And it conduced 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Arjuna struck Alamvusha with six shafts and then cut off his standard with ten sharp arrows.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्जुनः शतेनैव पत्रिणां समताडयत्।  
@@ -1031,11 +1018,6 @@ Arjuna struck Alamvusha with six shafts and then cut off his standard with ten s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 45–46)</summary>
-
-With a few other arrows, he cut off his driver, and with some others his Trivenu, and with one more, his bow, and with four others his four steeds. Alamvusha strung another bow, but that also Arjuna cut off in two fragments.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1077,11 +1059,6 @@ With a few other arrows, he cut off his driver, and with some others his Trivenu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then, O bull of Bharata's race, Partha pierced that prince of the Rakshasas with four keen arrows. Thus pierced, the Rakshasas fled away in fear.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं निशितैर्बाणैश्चतुर्भिर्भरतर्षभ ।  
@@ -1102,11 +1079,6 @@ Then, O bull of Bharata's race, Partha pierced that prince of the Rakshasas with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Having vanquished him, Arjuna quickly proceeded towards the spot where Drona was, shooting as he went, many shafts, O king, at men, elephants, and steeds.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विजित्यार्जुनस्तूर्णं द्रोणान्तिकमुपाययौ ।  
@@ -1126,11 +1098,6 @@ Having vanquished him, Arjuna quickly proceeded towards the spot where Drona was
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Slaughtered O monarch, by the illustrious son of Pandu, the combatants fell down on the ground, like trees laid low by a tempest.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1157,13 +1124,6 @@ Slaughtered O monarch, by the illustrious son of Pandu, the combatants fell down
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thus treated by the illustrious son of Pandu, all of them fled like a frightened herd of deer.'" [^g7_7_167_1_n1]
-
-[^g7_7_167_1_n1]: 'The second line of 9 is read differently in the Calcutta edition. I adopt the Bombay reading.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

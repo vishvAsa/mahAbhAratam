@@ -41,9 +41,7 @@ title_full = "128 भीमसेनके न आनेसे कुन्त�
 
 (Sambhava Parva continued)
 
-"Janamejaya said, 'O Brahmana, it behoveth thee to relate to me everything about the birth of Kripa. How did he spring from a clump of heath? Whence also did he obtain his weapons?'
-
-"Vaisampayana said, 'O king, the great sage Gautama had a son named Saradwat. This Saradwat was born with arrows (in hand).
+"Vaisampayana said, 'Meanwhile the Kauravas and the Pandavas, after having thus sported there, set out, without Bhima, for Hastinapura, some on horses, some on elephants, while others preferred cars and other conveyances. And on their way they said to one another, 'Perhaps, Bhima hath gone before us.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city with his brothers in joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथैर्गजैस्तथा चाश्वैर्यानैश्चान्यैरनेकशः ।  
@@ -104,7 +107,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-O oppressor of foes, the son of Gautama exhibited great aptitude for the study of the science of weapons, but none for the other sciences. Saradwat acquired all his weapons by those austerities by which Brahmanas in student life acquire the knowledge of Vedas.
+"The virtuous Yudhishthira, himself unacquainted with vice and wickedness, regarded others to be as honest as himself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +162,11 @@ O oppressor of foes, the son of Gautama exhibited great aptitude for the study o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eldest son of Pritha, filled with fraternal love, going unto his mother, said, after making obeisance to her, 'O mother, hath Bhima come? O good mother, I don't find him here. Where may he have gone? We long sought for him everywhere in the gardens and the beautiful woods; but found him nowhere.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व गतो भविता मातर्नेह पश्यामि तं शुभे।  
@@ -201,6 +209,11 @@ O oppressor of foes, the son of Gautama exhibited great aptitude for the study o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At length, we thought that the heroic Bhima preceded us all. O illustrious dame, we came hither in great anxiety. Arrived here, where hath he gone? Have you sent him anywhere? O tell me, I am full of doubts respecting the mighty Bhima. He had been asleep and hath not come. I conclude he is no more.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयस्व महाबाहुं भीमसेनं यशस्विनि।  
@@ -230,7 +243,7 @@ O oppressor of foes, the son of Gautama exhibited great aptitude for the study o
 
 <details><summary>Ganguli</summary>
 
-Gautama (the son of Gotama) by his aptitude for the science of weapons and by his austerities made Indra himself greatly afraid of him.
+"Hearing these words of the highly intelligent Yudhishthira, Kunti shrieked, in alarm, and said, 'Dear son, I have not seen Bhima. He did not come to me. O, return in haste, and with your brothers search for him.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,7 +278,7 @@ Gautama (the son of Gotama) by his aptitude for the science of weapons and by hi
 
 <details><summary>Ganguli</summary>
 
-Then, O thou of Kuru's race, the chief of the gods summoned a celestial damsel named Janapadi and sent her unto Gautama, saying, 'Do thy best to disturb the austerities of Gautama.'
+"Having said this in affliction to her eldest son, she summoned Vidura, and said, 'O illustrious Kshattri, Bhimasena is missing!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,7 +313,7 @@ Then, O thou of Kuru's race, the chief of the gods summoned a celestial damsel n
 
 <details><summary>Ganguli</summary>
 
-Repairing unto the charming asylum of Saradwat, the damsel began to tempt the ascetic equipped with bow and arrows.
+Where has he gone? The other brothers have all come back from the gardens, only Bhima of mighty arms does not come home!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +335,11 @@ Repairing unto the charming asylum of Saradwat, the damsel began to tempt the as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana likes him not. The Kaurava is crooked and malicious and low-minded and imprudent. He coveteth the throne openly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +366,11 @@ Repairing unto the charming asylum of Saradwat, the damsel began to tempt the as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am afraid he may have in a fit of anger slain my darling.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहन्यादपि तं वीरं जातमन्युः सुयोधनः।  
@@ -372,11 +395,6 @@ Repairing unto the charming asylum of Saradwat, the damsel began to tempt the as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Beholding that Apsara, of figure unrivalled on earth for beauty, alone in those woods and clad in a single piece of cloth, Saradwat's eyes expanded with delight. At the sight of the damsel, his bow and arrows slipped from his hand and his frame shook all over with emotion; but possessed of ascetic fortitude and strength of soul, the sage mustered sufficient patience to bear up against the temptation. The suddenness, however, of his mental agitation, caused an unconscious emission of his vital fluid. Leaving his bow and arrows and deer-skin behind, he went away, flying from the Apsara.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +421,11 @@ _विदुरजीने कहा—_ कल्याणी! ऐसी ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This afflicts me sorely, indeed, it burns my heart.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घायुषस्तव सुता यथोवाच महामुनिः।  
@@ -428,6 +451,13 @@ _विदुरजीने कहा—_ कल्याणी! ऐसी ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidura replied, 'Blessed dame, say not so! Protect thy other sons with care. If the wicked Duryodhana be accused, he may slay thy remaining sons. The great sage hath said that all thy sons will be long-lived. Therefore, Bhima will surely return and gladden thy heart.'
+
+"Vaisampayana continued, 'The wise Vidura, having said this unto Kunti, returned to his abode, while Kunti, in great anxiety, continued to stay at home with her children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ययौ विद्वान् विदुरः स्वं निवेशनम्।  
@@ -447,11 +477,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-His vital fluid, however, having fallen upon a clump of heath, was divided into two parts, whence sprang two children that were twins.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,7 +500,7 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 
 <details><summary>Ganguli</summary>
 
-"And it happened that a soldier in attendance upon king Santanu while the monarch was out a-hunting in the woods, came upon the twins. And seeing the bow and arrows and deer-skin on the ground, he thought they might be the offspring of some Brahmana proficient in the science of arms. Deciding thus, he took up the children along with the bow and arrows, and showed what he had to the king. Beholding them the king was moved with pity, and saying, 'Let these become my children,' brought them to his palace. Then that first of men, Santanu, the son of Pratipa having brought Gautama's twins into his house, performed in respect of them the usual rites of religion. And he began to bring them up and called them Kripa and Kripi, in allusion to the fact that he brought them up from motives of pity (Kripa). The son of Gotama having left his former asylum, continued his study of the science of arms in right earnest. By his spiritual insight he learnt that his son and daughter were in the palace of Santanu.
+"Meanwhile, Bhimasena awoke from that slumber on the eighth day, and felt strong beyond measure in consequence of the nectar he had taken having been all digested.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +523,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing him awake, the Nagas began to console and cheer him, saying, 'O thou of mighty arms, the strength-giving liquor thou hast drunk will give thee the might of ten thousand elephants! No one now will be able to vanquish thee in fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते पीतो महाबाहो रसोऽयं वीर्यसम्भृतः।  
@@ -517,6 +547,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of Kuru's race, do thou bath in this holy and auspicious water and return home. Thy brothers are disconsolate because of thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +579,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then Bhima purified himself with a bath in those waters, and decked in white robes and flowery garlands of the same hue, ate of the paramanna (rice and sugar pudding) offered to him by the Nagas. Then that oppressor of all foes, decked in celestial ornaments, received the adorations and blessings of the snakes, and saluting them in return, rose from the nether region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +631,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bearing up the lotus-eyed Pandava from under the waters, the Nagas placed him in the selfsame gardens wherein he had been sporting, and vanished in his very sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजितो भुजगैर्वीर आशीर्भिश्चाभिनन्दितः ।  
@@ -624,6 +669,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The mighty Bhimasena, arrived on the surface of the earth, ran with speed to his mother. And bowing down unto her and his eldest brother, and smelling the heads of his younger brothers, that oppressor of all foes was himself embraced by his mother and every one of those bulls among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +715,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Affectionate unto one another, they all repeatedly exclaimed, 'What is our joy today, O what joy!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैश्चापि सम्परिष्वक्तः सह मात्रा नरर्षभैः।  
@@ -684,6 +739,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Then Bhima, endued with great strength and prowess, related to his brothers everything about the villainy of Duryodhana, and the lucky and unlucky incidents that had befallen him in the world of the Serpents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,6 +790,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Yudhishthira said, 'Do thou observe silence on this. Do not speak of this to any one. From this day, protect ye all one another with care.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा भीममाह वचोऽर्थवत्।  
@@ -750,6 +815,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus cautioned by the righteous Yudhishthira, they all, with Yudhishthira himself, became very vigilant from that day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाबाहुर्धर्मराजो युधिष्ठिरः ।  
@@ -769,6 +839,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And lest negligence might occur on the part of the sons of Kunti, Vidura continually offered them sage advice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,11 +911,6 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He thereupon went to the monarch and represented everything about his lineage. He then taught Kripa the four branches of the science of arms, and various other branches of knowledge, including all their mysteries and recondite details.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकारं न ह्यजनयत् सुतीक्ष्णमपि तद् विषम्।  
@@ -866,6 +936,13 @@ He thereupon went to the monarch and represented everything about his lineage. H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Some time after, Duryodhana again mixed in the food of Bhima a poison that was fresh, virulent, and very deadly. But Yuyutsu (Dhritarashtra's son by a Vaisya wife), moved by his friendship for the Pandavas, informed them of this. Vrikodara, however, swallowed it without any hesitation, and digested it completely. And, though virulent the poison produced no effects on Bhima.
+
+"When that terrible poison intended for the destruction of Bhima failed of its effect, Duryodhana. Karna and Sakuni, without giving up their wicked design had recourse to numerous other contrivances for accomplishing the death of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,7 +971,7 @@ He thereupon went to the monarch and represented everything about his lineage. H
 
 <details><summary>Ganguli</summary>
 
-In a short time Kripa became an eminent professor of the science (of arms).
+And though every one of these contrivances was fully known to the Pandavas, yet in accordance with the advice of Vidura they suppressed their indignation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -921,7 +998,7 @@ In a short time Kripa became an eminent professor of the science (of arms).
 
 <details><summary>Ganguli</summary>
 
-And the hundred sons of Dhritarashtra, and the Pandavas along with the Yadavas, and the Vrishnis, and many other princes from various lands, began to receive lessons from him in that science.'"
+"Meanwhile, the king (Dhritarashtra), beholding the Kuru princes passing their time in idleness and growing naughty, appointed Gautama as their preceptor and sent them unto him for instruction. Born among a clump of heath, Gautama was well-skilled in the Vedas and it was under him (also called Kripa) that the Kuru princes began to learn the use of arms.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

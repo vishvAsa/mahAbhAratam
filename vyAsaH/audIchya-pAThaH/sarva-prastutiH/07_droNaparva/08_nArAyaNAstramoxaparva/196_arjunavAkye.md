@@ -29,6 +29,11 @@ title_full = "196 कौरव-सेनाका सिंहनाद सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When the weapon called Narayana was invoked, violent winds began to blow with showers of rain, and peals of thunder were heard although the sky was cloudless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादुर्भूते ततस्तस्मिन्नस्त्रे नारायणे प्रभो।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ प्रभो! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The earth trembled, and the seas swelled up in agitation. The rivers began to run in a contrary course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चचाल पृथिवी चापि चुक्षुभे च महोदधिः।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ प्रभो! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The summits of mountains, O Bharata, began to split.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _संजय कहते हैं—_ प्रभो! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Diverse animals began to pass by the left side of the Pandavas. Darkness set in, the sun became obscure. Diverse kinds of carnivorous creatures began to alight on the field in joy. The gods, the Danavas, and the Gandharvas, O monarch, all became inspired with fear. Beholding that tremendous agitation (in nature), all began to ask one another loudly about its cause.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवगन्धर्वास्त्रस्तास्त्वासन् विशाम्पते ।  
@@ -138,6 +158,13 @@ _संजय कहते हैं—_ प्रभो! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, seeing that fierce and terrible weapon invoked by Drona's son, all the kings, inspired with fear, felt great pain.' [^g7_7_197_1_n1]
+
+[^g7_7_197_1_n1]: Literally, "the animals kept the Pandavas to their right."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,7 +195,7 @@ _संजय कहते हैं—_ प्रभो! तदनन्तर 
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'Hearing these words of Arjuna, the mighty car-warriors present there said not a single word, O monarch, agreeable or disagreeable, unto Dhananjaya.
+"Dhritarashtra said, 'Tell me, O Sanjaya, what counsel was adopted by the Pandavas for the protection of Dhrishtadyumna when they saw the Kauravas once more advance to battle, rallied by Drona's son who was scorched by grief and unable to brook the slaughter of his sire?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,7 +232,7 @@ _धृतराष्ट्रने पूछा—_ संजय! अपन�
 
 <details><summary>Ganguli</summary>
 
-Then the mighty-armed Bhimasena, filled with wrath, O bull of Bharata's race, reproaching Kunti's son, Arjuna, said these words, 'Thou preachest truths of morality like an anchorite living in the woods or a Brahmana of rigid vows and senses under complete control.
+"Sanjaya continued, 'Having behold before the Dhartarashtras fly away, Yudhishthira, seeing them once more prepared for furious battle, addressed Arjuna, saying, 'After the preceptor Drona had been slain in battle by Dhrishtadyumna, like the mighty Asura, Vritra, by the wielder of the thunderbolt, (the Kurus), O Dhananjaya, becoming cheerless, gave up all hopes of victory.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +262,11 @@ _संजयने कहा—_ राजन्! राजा युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of saving themselves, all of them fled away from battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्ये निहते द्रोणे धृष्टद्युम्नेन संयुगे।  
@@ -261,7 +293,7 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 
 <details><summary>Ganguli</summary>
 
-A person is called a Kshatriya because he rescues others from wounds and injuries. Being such, he must save himself from wounds and injuries. Showing forgiveness towards the three that are good (viz., the gods, the Brahmanas, and preceptor), a Kshatriya, by doing his duties, soon wins the earth as also piety and fame and prosperity. Thou, O perpetuator of thy race, art endued with every attribute of a Kshatriya. It does not, therefore, look well for thee to speak like an ignorant wight.
+Some kings fled, riding on cars borne along irregular course without Parshni drivers, and divested of standards and banners and umbrellas, and with their Kuvaras and boxes broken, and all their equipments displaced. Others, struck with panic and deprived of their senses, themselves striking the steeds of their cars with their feet, fled precipitately. Others, riding on cars with broken yokes and wheels and Akshas, fled afflicted with fear.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,11 +323,6 @@ A person is called a Kshatriya because he rescues others from wounds and injurie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O son of Kunti, thy prowess is like that of Sakra himself, the lord of Sachi.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,7 +360,7 @@ O son of Kunti, thy prowess is like that of Sakra himself, the lord of Sachi.
 
 <details><summary>Ganguli</summary>
 
-Thou dost not transgress the bounds of morality like the ocean that never transgresses its continents.
+Others on horseback were carried away, their bodies half displaced from their saddles. Others, dislodged from their seats, and pinned by shafts to the necks of elephants, were quickly carried away by those animals. Others wore trodden to death all around by elephants, afflicted and mangled with arrows. Others, deprived of weapons and divested of armour, fell from their vehicles and animal down upon the earth. Others were cut by car-wheels, or crushed by steeds and elephants. Others loudly calling after their sires and sons, fled away in fear, without recognising one another, deprived of all energy by grief.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,7 +444,7 @@ Thou dost not transgress the bounds of morality like the ocean that never transg
 
 <details><summary>Ganguli</summary>
 
-Who is there that would not worship thee, seeing that thou seekest virtue, having abandoned the wrath cherished by thee for thirteen years? By good luck, O sire, thy heart today followeth in the wake of virtue.
+Some, placing their sons and sires and friends and brothers (on vehicles) and taking off their armour, were seen washing them with water. After the slaughter of Drona, (the Kuru) army, fallen into such a plight, fled away precipitously. By whom then hath it been rallied? Tell me, if thou knowest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,11 +473,6 @@ Who is there that would not worship thee, seeing that thou seekest virtue, havin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O thou of unfading glory, by good luck, thy understanding inclineth towards compassion.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवस्थां तादृशीं प्राप्य हते द्रोणे द्रुतं बलम् ॥ १९ ॥  
@@ -476,6 +498,11 @@ O thou of unfading glory, by good luck, thy understanding inclineth towards comp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sound of neighing steeds and trumpeting elephants, mingled with the clatter of car-wheels, is heard loud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,7 +532,7 @@ O thou of unfading glory, by good luck, thy understanding inclineth towards comp
 
 <details><summary>Ganguli</summary>
 
-Though, however, thou art inclined to adopt the path of virtue, thy kingdom was snatched from thee most unrighteously.
+These sounds, so fierce, occuring in the Kuru ocean, are repeatedly swelling up and causing my troops to tremble.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +560,11 @@ Though, however, thou art inclined to adopt the path of virtue, thy kingdom was 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This terrific uproar, making the hair stand on end, that is now heard, would, it seems, swallow the three worlds with Indra at their head. I think this terrible uproar is uttered by the wielder of the thunderbolt himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,7 +594,7 @@ Though, however, thou art inclined to adopt the path of virtue, thy kingdom was 
 
 <details><summary>Ganguli</summary>
 
-Dragging the wife Draupadi to the assembly, thy foes insulted her.
+It is evident that upon the fall of Drona, Vasava himself is approaching (against us) for the sake of the Kauravas. Our hairs have stood on their ends, our foremost of car-warriors are all afflicted with anxiety.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +622,11 @@ Dragging the wife Draupadi to the assembly, thy foes insulted her.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that mighty car-warrior, like the lord of the celestials himself, that rallying this terrible and swelling host, is causing it to return?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +690,11 @@ Dragging the wife Draupadi to the assembly, thy foes insulted her.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'He, relying upon whose energy the Kauravas, having addressed themselves to the accomplishment of fierce feats, are blowing their conchs and staying with patience, he about whom thou hast thy doubts. O king, as to who he may be that is roaring so loud, having rallied the Dhartarashtras after the fall of the disarmed preceptor, he, who is endued with modesty, possessed of mighty arms, has the tread of an infuriated elephant, owns a face like that of a tiger, always achieves fierce feats, and dispels the fears of the Kurus, he upon whose birth Drona gave away a thousand kine unto Brahmanas of high worth, he O king, that is roaring so loud, is Aswatthaman. As soon as he was born, that hero neighed like Indra's steed and caused the three worlds to tremble at that sound.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +765,13 @@ _अर्जुनने कहा—_ राजन्! जिसके वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing that sound, an invisible being, O lord, (speaking audibly) bestowed upon him the name of Aswatthaman (the horse-voiced). That hero, O son of Pandu, is roaring today. Prishata's son, by an exceedingly cruel act, assailed Drona and took his life as if the latter was without a preceptor. Yonder stayeth the preceptor of that Drona. Since of the prince of the Panchalas seized my preceptor by the hair, Aswatthaman, confident of his own prowess, will never forgive him. Thou, O monarch, hath told thy preceptor a falsehood for the sake of kingdom! Although thou art acquainted with the dictates of righteousness, thou hast yet perpetrated a very sinful act.
+
+Thy ill fame, in consequence of the slaughter of Drona, will be eternal in the three worlds with their mobile and immobile creatures, like Rama's in consequence of the slaughter of Bali! About thyself, Drona had thought, 'The son of Pandu is possessed of every virtue; he is, besides, my disciple.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -834,7 +883,7 @@ _अर्जुनने कहा—_ राजन्! जिसके वि�
 
 <details><summary>Ganguli</summary>
 
-Clad in barks of trees and skins of animals, all of us were exiled to the woods, and though we were undeserving of that plight, our foes nevertheless compelled us to endure it for thirteen years.
+He will never speak an untruth to me.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,6 +937,11 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking so, he gave credence to what thou hadst said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -946,6 +1000,11 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although in speaking of Aswatthaman's death thou hadst added the world elephant, yet thy answer to the preceptor was, after all, an untruth in the garb of truth. Thus told by thee, the puissant Drona laid aside his weapons and, as thou sawest, became indifferent (to everything), exceedingly agitated, and almost deprived of his senses. It was even a disciple who, abandoning all morality, thus slew his own preceptor, full of affection for his son, while, indeed, that preceptor was filled with grief and unwilling to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु शोकसमाविष्टो विमुखः पुत्रवत्सलः ॥ ३९ ॥  
@@ -972,6 +1031,11 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having caused him, who had laid his weapons to be unrighteously slain, protect the son of Prishata if thou canst, with all thy counsellors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1066,13 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of us, uniting together, shall not be able to protect Prishata's son today, who will be assailed by the preceptor's son in wrath and grief. That superhuman being who is in that habit of displaying his friendship for all creatures, that hero, hearing of the seizure of his sire's locks, will certainly consume us all in battle today.
+
+Although I cried repeatedly at the top of my voice for saving the preceptor's life, yet, disregarding my cries and abandoning mortality, a disciple took the life of that preceptor. All of us have passed the greater part of our lives. The days that remain to us are limited. This exceedingly unrighteous act that we have perpetrated has stained that remnant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1044,6 +1115,11 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the affection he bore to us, he was a sire unto us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा गतं वयो भूयः शिष्टमल्पतरं च नः।  
@@ -1063,6 +1139,11 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+According to the dictates of the scriptures also, he was a sire unto us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1115,6 +1196,11 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yet he, that preceptor of ours, has been slain by us for the sake of short-lived sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्य तादृशीं वृत्तिं सत्कृतः सततं परैः।  
@@ -1134,6 +1220,11 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra, O king, had given unto Bhishma and Drona the whole earth, and what was still more valuable, all his children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1181,6 +1272,13 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though honoured by our foe thus, and though he had obtained such wealth from him, the preceptor still loved us as his own children. Of unfading energy and prowess, the preceptor has been slain, only because, induced by thy words he had laid aside his weapons. While engaged in fight he was incapable of being slain by Indra himself. The preceptor was venerable in years and always devoted to our welfare. Yet unrighteous that we are, and stained with a levity of behaviour, we scrupled not to injure him. Alas, exceedingly cruel and very heinous has been the sin that we have committed, for, moved by the desire of enjoying the pleasures of sovereignty, we have slain that Drona.
+
+My preceptor had all along been under the impression that in consequence of my love for him, I could, (for his sake) abandon all,--sire, brother, children, wife and life itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बत महत् पापं कृतं कर्म सुदारुणम्।  
@@ -1200,11 +1298,6 @@ Clad in barks of trees and skins of animals, all of us were exiled to the woods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O sinless one, thou hast forgiven all these circumstances, every one of which demands the exhibition of wrath.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1231,6 +1324,11 @@ O sinless one, thou hast forgiven all these circumstances, every one of which de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And yet moved by the desire of sovereignty, I interfered not when he was about to be slain. For this fault, O king, I have, O lord, already sunk into hell, overcome with shame. Having, for the sake of kingdom, caused the slaughter of one who was a Brahmana, who was venerable in years, who was my preceptor, who had laid aside his weapons, and who was then devoted, like a great ascetic, to Yoga, death has become preferable to me to life!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

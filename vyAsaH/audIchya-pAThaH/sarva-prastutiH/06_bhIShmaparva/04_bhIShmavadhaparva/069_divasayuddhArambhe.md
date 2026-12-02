@@ -31,7 +31,7 @@ title_full = "069 कौरवोंद्वारा मकरव्यूह 
 
 <details><summary>Ganguli</summary>
 
-"Bhishma said, 'Hear from me, O king, this hymn that was uttered by Brahman himself. This hymn was in days of old communicated by regenerate Rishis and the gods (to men) on Earth-Narada described thee as the Master and the Lord of the god of gods and all the Sadhyas and the celestials, and as one acquainted with the nature of the Creator of the worlds. Markandeya spoke of thee as the Past, the Present, and the Future, and the sacrifice of sacrifices, and the austerity of austerities.
+Sanjaya said, "After the night had passed away and the sun had risen, the two armies, O king, approached each other for battle. Beholding each other, each rushed in united ranks towards the other excited with rage and desirous of vanquishing the other.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +61,11 @@ _संजय कहते हैं—_ महाराज! वह रात �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in consequence of thy evil policy, O king, the Pandavas and the Dhartarashtras thus rushed, cased in mail and forming battle-array, for striking each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यधावन्त संक्रुद्धाः परस्परजिगीषवः ।  
@@ -85,7 +90,7 @@ _संजय कहते हैं—_ महाराज! वह रात �
 
 <details><summary>Ganguli</summary>
 
-The illustrious Bhrigu said of thee that thou art the God of the gods, that thine is the ancient form of Vishnu.
+And the array that Bhishma protected from all sides, O king, was of the shape of a Makara. And so the Pandavas also, O king, protected the array they had formed (of their troops).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,7 +121,7 @@ The illustrious Bhrigu said of thee that thou art the God of the gods, that thin
 
 <details><summary>Ganguli</summary>
 
-Dwaipayana said of thee that thou art Vasudeva of the Vasus, the establisher of Sakra, and the God of gods and all creatures. In days of old on the occasion of procreating creatures, the sages spoke of thee as Daksha, the Father of creation. Angiras said that thou art the creator of all beings. Devala said of thee that the unmanifest all is thy body, and the manifest is in thy mind, and that the gods are all the result of thy breath. With thy heads is pervaded the heavens, and thy two arms support the Earth. In thy stomach are three worlds and thou art the Eternal Being.
+Then thy sire Devavrata, O great king, that foremost of car-warriors, proceeded in advance, supported by a large division of cars.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,7 +158,7 @@ Dwaipayana said of thee that thou art Vasudeva of the Vasus, the establisher of 
 
 <details><summary>Ganguli</summary>
 
-Even thus do men exalted by asceticism know thee. Thou art the Sat of Sat, with Rishis gratified with sight of Self.
+And others, viz., car-warriors, infantry, elephants, and cavalry, all followed him, each stationed in the place allotted.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,13 +185,7 @@ Even thus do men exalted by asceticism know thee. Thou art the Sat of Sat, with 
 
 <details><summary>Ganguli</summary>
 
-With royal sages of liberal minds, never retreating from battle and having morality for their highest end, thou, O slayer of Madhu, art, the sole refuse. Even thus is that illustrious and Supreme Being, viz., Hari, adored and worshipped by Sanatkumar and other ascetics endued with Yoga. The truth about Kesava, O sire, is now narrated to thee, both in brief and detail. Turn thy heart in love to Kesava.'" [^g6_6_68_1_n1] [^g6_6_68_1_n2]
-
-[^g6_6_68_1_n1]: Word of command.
-
-[^g6_6_68_1_n2]: i.e., really existent among all things.
-
-Sanjaya continued, "Hearing this sacred story, thy son, O great king, began to regard highly both Kesava and these mighty car-warriors, viz., the sons of Pandu. Then, O monarch, Bhishma the son of Santanu once more addressed thy son, saying, 'Thou hast now heard truly, O king, about the glory of the high-souled Kesava and of Nara about which thou hadst asked me.
+And beholding them prepared for battle, the illustrious sons of Pandu arrayed their troops in that invincible and prince of arrays called the Syena. And in the beak of that array shone Bhimasena of great strength. And in its two eyes were the invincible Sikhandin and Dhrishtadyumna of Prishata's race.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,7 +220,7 @@ Sanjaya continued, "Hearing this sacred story, thy son, O great king, began to r
 
 <details><summary>Ganguli</summary>
 
-Thou hast also heard about the object for which both Nara and Narayana have taken their births among men.
+And in the head was the heroic Satyaki of prowess incapable of being baffled. And in its neck was Arjuna shaking his Gandiva.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +243,11 @@ Thou hast also heard about the object for which both Nara and Narayana have take
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in its left wing was the high-souled and blessed Drupada with his son and supported by an akshauhini of all forces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्या समं तत्र वामपक्षोऽभवत् तदा।  
@@ -263,6 +267,13 @@ Thou hast also heard about the object for which both Nara and Narayana have take
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king of the Kekayas, owning an akshauhini, formed the right wing (of that array).
+
+And in its back were the sons of Draupadi, and Subhadra's son of great prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,7 +297,7 @@ Thou hast also heard about the object for which both Nara and Narayana have take
 
 <details><summary>Ganguli</summary>
 
-Thou hast also been told the reason why those heroes are invincible and have never been vanquished in battle, and why also, O king, the sons of Pandu are incapable of being slain in battle, by anybody.
+And in its tail was the heroic king Yudhishthira himself, of excellent prowess, supported by his twin brothers. Then in the battle (that ensued).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,7 +322,7 @@ Thou hast also been told the reason why those heroes are invincible and have nev
 
 <details><summary>Ganguli</summary>
 
-Krishna beareth great love for the illustrious sons of Pandu. It is for this, O king of kings, that I say, 'Let peace be made with the Pandavas.'
+Bhima, penetrating the Makara array (of the Kauravas) through its mouth, and approaching Bhishma, covered him with his shafts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,7 +353,7 @@ Krishna beareth great love for the illustrious sons of Pandu. It is for this, O 
 
 <details><summary>Ganguli</summary>
 
-Restraining thy passions enjoy thou the Earth with thy mighty brothers (around thee). By disregarding the divine Nara and Narayana, thou shalt certainly be destroyed. Having said these words, thy sire, became silent, O monarch, and dismissing the king, entered his tent. And the king also came back to his (own) tent, having worshipped the illustrious grandsire. And then, O bull of Bharata's race, he laid himself down on his white bed for passing the night in sleep."
+Then in that great battle, Bhishma possessed of great prowess shot his mighty weapons, confounding the combatants of the Pandavas disposed in battle-array.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,7 +378,7 @@ Restraining thy passions enjoy thou the Earth with thy mighty brothers (around t
 
 <details><summary>Ganguli</summary>
 
-Sanjaya said, "After the night had passed away and the sun had risen, the two armies, O king, approached each other for battle. Beholding each other, each rushed in united ranks towards the other excited with rage and desirous of vanquishing the other.
+And when the combatants (of the Pandava army) were thus confounded, Dhananjaya, speedily proceeding, pierced Bhishma at the van of battle with a thousand arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,7 +409,7 @@ Sanjaya said, "After the night had passed away and the sun had risen, the two ar
 
 <details><summary>Ganguli</summary>
 
-And in consequence of thy evil policy, O king, the Pandavas and the Dhartarashtras thus rushed, cased in mail and forming battle-array, for striking each other. And the array that Bhishma protected from all sides, O king, was of the shape of a Makara. And so the Pandavas also, O king, protected the array they had formed (of their troops).
+And counteracting, in that conflict, the weapons shot by Bhishma, Arjuna stood ready for the combat, supported by his own division filled with cheerfulness.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,7 +436,7 @@ And in consequence of thy evil policy, O king, the Pandavas and the Dhartarashtr
 
 <details><summary>Ganguli</summary>
 
-Then thy sire Devavrata, O great king, that foremost of car-warriors, proceeded in advance, supported by a large division of cars. And others, viz., car-warriors, infantry, elephants, and cavalry, all followed him, each stationed in the place allotted.
+Then king Duryodhana, that foremost of mighty men, that great car-warrior, beholding that terrible carnage of his troops and remembering the slaughter of his brothers (on the previous day), came quickly towards Bharadwaja's son, and addressing him, said, 'O preceptor, O sinless one, thou art ever my well-wisher,--Relying on thee as also on the grandsire Bhishma, ourselves, hope to vanquish without doubt the very gods in battle, let alone the sons of Pandu that are destitute of energy and prowess.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,11 +511,6 @@ Then thy sire Devavrata, O great king, that foremost of car-warriors, proceeded 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And beholding them prepared for battle, the illustrious sons of Pandu arrayed their troops in that invincible and prince of arrays called the Syena.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालिशस्त्वं न जानीषे पाण्डवानां पराक्रमम्।  
@@ -530,6 +536,11 @@ _द्रोणाचार्यने कहा—_ तुम नादान
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed be thou, act in such away that the Pandavas may be slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,9 +570,7 @@ _संजय कहते हैं—_ राजन्! आपके पुत
 
 <details><summary>Ganguli</summary>
 
-And in the beak of that array shone Bhimasena of great strength. And in its two eyes were the invincible Sikhandin and Dhrishtadyumna of Prishata's race. And in the head was the heroic Satyaki of prowess incapable of being baffled. And in its neck was Arjuna shaking his Gandiva. And in its left wing was the high-souled and blessed Drupada with his son and supported by an akshauhini of all forces. And the king of the Kekayas, owning an akshauhini, formed the right wing (of that array).
-
-And in its back were the sons of Draupadi, and Subhadra's son of great prowess. And in its tail was the heroic king Yudhishthira himself, of excellent prowess, supported by his twin brothers. Then in the battle (that ensued). Bhima, penetrating the Makara array (of the Kauravas) through its mouth, and approaching Bhishma, covered him with his shafts. Then in that great battle, Bhishma possessed of great prowess shot his mighty weapons, confounding the combatants of the Pandavas disposed in battle-array.
+Thus addressed in battle by thy son, Drona penetrated into the Pandava array in the very sight of Satyaki.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -583,11 +592,6 @@ And in its back were the sons of Draupadi, and Subhadra's son of great prowess. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And when the combatants (of the Pandava army) were thus confounded, Dhananjaya, speedily proceeding, pierced Bhishma at the van of battle with a thousand arrows. And counteracting, in that conflict, the weapons shot by Bhishma, Arjuna stood ready for the combat, supported by his own division filled with cheerfulness.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,9 +615,7 @@ And when the combatants (of the Pandava army) were thus confounded, Dhananjaya, 
 
 <details><summary>Ganguli</summary>
 
-Then king Duryodhana, that foremost of mighty men, that great car-warrior, beholding that terrible carnage of his troops and remembering the slaughter of his brothers (on the previous day), came quickly towards Bharadwaja's son, and addressing him, said, 'O preceptor, O sinless one, thou art ever my well-wisher,--Relying on thee as also on the grandsire Bhishma, ourselves, hope to vanquish without doubt the very gods in battle, let alone the sons of Pandu that are destitute of energy and prowess. Blessed be thou, act in such away that the Pandavas may be slain.
-
-Thus addressed in battle by thy son, Drona penetrated into the Pandava array in the very sight of Satyaki. Then O Bharata, Satyaki checked the son of Bharadwaja, (and thereupon) ensued a battle that was fierce in its incidents and awful to behold. Then Bharadwaja's son excited with rage and endued with great prowess, as if smiling the while, pierced the grandson of Sini with ten shafts at his shoulder-joint. And Bhimasena also, excited with rage, pierced Bharadwaja's son (with many shafts), desirous of protecting Satyaki, O king, from Drona that foremost of all warriors.
+Then O Bharata, Satyaki checked the son of Bharadwaja, (and thereupon) ensued a battle that was fierce in its incidents and awful to behold. Then Bharadwaja's son excited with rage and endued with great prowess, as if smiling the while, pierced the grandson of Sini with ten shafts at his shoulder-joint. And Bhimasena also, excited with rage, pierced Bharadwaja's son (with many shafts), desirous of protecting Satyaki, O king, from Drona that foremost of all warriors.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

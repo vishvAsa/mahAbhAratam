@@ -31,9 +31,11 @@ title_full = "115 भीष्मके आदेशसे युधिष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–26)</summary>
+<details><summary>Ganguli</summary>
 
-Sanjaya said, "Abhimanyu, O king, displaying his prowess for the sake of Bhishma, fought with thy son who was supported by a large force.
+Dhritarashtra said, "How, O Sanjaya, did Santanu's son Bhishma of mighty energy fight on the tenth day of battle, with the Pandavas and the Srinjayas? How also did the Kurus resist the Pandavas in battle? Describe to me the great battle fought by Bhishma, that ornament of battle."
+
+Sanjaya said, "I will presently describe to thee, O Bharata, how the Kauravas fought with the Pandavas, and how that battle took place.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +130,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Day after day many mighty car-warriors of thy army, excited with wrath, were despatched to the other world by the diadem-decked (Arjuna) with his great weapons. The ever-victorious Kuru warrior Bhishma also, agreeably to his vow, always caused a great carnage among the Partha army. O chastiser of foes, beholding Bhishma, fighting at the head of the Kurus, and Arjuna also fighting at the head of the Panchalas, we could not say truly on which side the victory would declare itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुभिः सहितं भीष्मं युध्यमानं परंतप।  
@@ -148,6 +155,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the tenth day of battle, when Bhishma and Arjuna encountered each other, awful was the carnage that took place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशमेऽहनि तस्मिंस्तु भीष्मार्जुनसमागमे ।  
@@ -167,6 +179,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On that day, O scorcher of foes, Santanu's son, Bhishma, conversant with high and mighty weapons, repeatedly slew thousands upon thousands of warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +252,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many, O Bharata, whose names and families were not known, but who, endued with great bravery, were unretreating from battle, were on that day slain by Bhishma. Scorching the Pandava army for ten days, Bhishma of virtuous soul, gave up all desire of protecting his life. Wishing his own slaughter presently at the head of his troops,--No more shall I slay large numbers of foremost of warriors.--thought thy mighty-armed sire Devavrata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स क्षिप्रं वधमन्विच्छन्नात्मनोऽभिमुखो रणे।  
@@ -257,6 +279,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing Yudhishthira near him, O king, he addressed him, saying, 'O Yudhishthira, O thou of great wisdom, O thou that art acquainted with every branch of learning, listen to these righteous and heaven-leading words, O sire, that I say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर महाप्राज्ञ सर्वशास्त्रविशारद ।  
@@ -276,6 +303,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, I no longer desire to protect, O sire, this body of mine. I have passed much time in slaying large numbers of men in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +333,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou wishest to do what is agreeable to me, strive to slay me, placing Partha with the Panchalas and the Srinjayas at thy van'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +380,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ascertaining this to be his intention, king Yudhishthira of true sight proceeded to battle with the Srinjayas (for his support). Then Dhrishtadyumna, O king, and Pandu's son Yudhishthira, having heard those words of Bhishma urged their array on. And Yudhishthira said, 'Advance! Fight! Vanquish Bhishma in battle. Ye all will be protected by that conqueror of foes, viz., Jishnu of unbaffled aim. And this great bowman, this generalissimo (of our forces), viz., the son of Prishata, as also Bhima, will assuredly protect you. Ye Srinjayas, entertain no fear today of Bhishma in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +436,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, we will vanquish Bhishma today, placing Sikhandin in our van'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा वो भीष्माद् भयं किञ्चिदस्त्वद्य युधि सृंजयाः।  
@@ -415,6 +462,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having, on the tenth day of battle, made such a vow, the Pandavas, resolved to (conquer or) go to heaven, advanced, blinded by rage, with Sikhandin and Dhananjaya the son of Pandu to the fore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +495,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they made the most vigorous efforts for the overthrow of Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तव सुतादिष्टा नानाजनपदेश्वराः ।  
@@ -462,6 +519,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then diverse kings, of great might, urged by thy son, and accompanied by Drona and his son and a large force, and the mighty Dussasana at the head of all his uterine brothers, proceeded towards Bhishma staying in the midst of that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +545,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those brave warriors of thy army, placing Bhishma of high vows in their van, battled with the Parthas headed by Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तावकाः शूराः पुरस्कृत्य महाव्रतम्।  
@@ -502,6 +569,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Supported by the Chedis and the Panchalas, the ape-bannered Arjuna, placing Sikhandin ahead, proceeded towards Bhishma, the son of Santanu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,9 +595,9 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 27–42)</summary>
+<details><summary>Ganguli</summary>
 
-Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune straight arrows, and once more with three. Then in that battle, Arjuna's son, inflamed with wrath, hurled at Duryodhana's car a terrible dart resembling the rod of Death himself.
+And the grandson of Sini battled with Drona's son, and Dhrishtaketu with the descendant of Puru, and Yudhamanyu with thy son Duryodhana at the head of his followers.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +620,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Virata, at the head of his forces, encountered Jayadratha supported by his own troops. And Vardhakshatra's heir, O chastiser of foes, encountered thy son Chitrasena armed with excellent bow and arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटस्तु सहानीकः सहसेनं जयद्रथम्।  
@@ -567,6 +644,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yudhishthira proceeded against the mighty bowman Salya at the head of his troops. And Bhimasena, well-protected, proceeded against the elephant-division (of the Kaurava army).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -588,6 +670,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhrishtadyumna, the prince of Panchala, excited with fury and accompanied by his brothers, proceeded against Drona, that foremost of all wielders of weapons, invincible, and irresistible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रधृष्यमनावार्यं सर्वशस्त्रभृतां वरम् ।  
@@ -607,6 +694,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That chastiser of foes, viz., prince Vrihadvala, bearing on his standard the device of the lion, proceeded against Subhadra's son whose standard bore the device of the Karnikara flower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -634,6 +726,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy sons, accompanied by many kings, proceeded against Sikhandin and Dhananjaya the son of Pritha, from desire of slaughtering both of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनं च पुत्रास्ते पाण्डवं च धनंजयम्।  
@@ -653,6 +750,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the combatants of both armies rushed against each other with awful prowess, the earth shook (under their tread).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +776,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Santanu's son in battle, the divisions of thy army and of the foe, O Bharata, became mingled with one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्यनीकान्यनीकेषु समसज्जन्त भारत ।  
@@ -693,6 +800,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tremendous was the din, O Bharata, that arose there of those warriors burning with rage and rushing against each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +852,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was heard on all sides, O king. With the blare of conchs and the leonine shouts of the soldiers, the uproar became awful. The splendour, equal to that of either the Sun or the Moon, of bracelets and diadems of all the heroic kings, became dimmed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा च सर्वनरेन्द्राणां चन्द्रार्कसदृशी प्रभा।  
@@ -779,6 +896,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the dust that rose looked like a cloud, the flash of bright weapons constituting its lightning. And the twang of bows, the whiz of arrows, the blare of conchs, the loud beat of drums, and the rattle of cars, of both the armies, constituted the fierce roar of those clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +948,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the welkin, over the field of battle, in consequence of the bearded darts, the javelins, the swords and showers of arrows of both armies, was darkened. And car-warriors, and horsemen felled horsemen, in that dreadful battle. And elephants killed elephants, and foot-soldiers slew foot-soldiers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं रथिनः पेतुर्वाजिनश्च महाहवे।  
@@ -845,6 +972,11 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the battle that took place there for Bhishma's sake, between the Kurus and the Pandavas, O tiger among men, was fierce in the extreme, like that between two hawks for a piece of flesh. Engaged in battle, that encounter between those combatants desirous of slaughtering and vanquishing one another, was extremely dreadful."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,11 +1003,6 @@ Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thy son, however, that mighty car-warrior, O king, with a broad-headed arrow of great sharpness, cut off in twain that dart of terrible force coursing towards him with great speed.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

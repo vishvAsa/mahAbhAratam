@@ -29,6 +29,11 @@ title_full = "191 द्रुपदपत्नीका उत्तर, द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said. 'Then, O mighty-armed king, Sikhandin's mother represented unto her lord the truth about her daughter, Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शिखण्डिनो माता यथातत्त्वं नराधिप।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she said, 'Childless, O great king, as I was, from fear of my co-wives, when Sikhandini, my daughter, was born, I represented unto you that it was a son!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपुत्रया मया राजन् सपत्नीनां भयादिदम्।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For thy love of me, thou also hadst corroborated it, and, O bull among kings, thou hadst performed all the rites prescribed for a son in respect of this daughter of mine!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou then didst marry her, O king, to the daughter of the king of the Dasarnakas. I also approved of this act, remembering the words of the (great) god!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,7 +140,7 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>Ganguli</summary>
 
-"Bhishma said, 'Thus addressed, O king, by that messenger, king Drupada, like a thief caught (in the act), could not speak. He exerted himself greatly, by sending sweet-speeched emissaries with his own instruction to them, saying,--This is not so,--in order to pacify his brother. King Hiranyavarman, however, ascertaining once again, that the child of the king of the Panchalas was really a daughter, issued out of his city without losing any time. He then sent messages unto all his powerful friends about that deception practised on his daughter, of which he had heard from her nurses. Then, that best of kings, having mustered a large army, resolved, O Bharata, to march against Drupada.
+Indeed, I did not prevent it, remembering the words of Siva,--Born a daughter, she will become a son!' Hearing all this, Drupada, otherwise called Yajnasena, informed all his counsellors of these facts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,7 +169,7 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>Ganguli</summary>
 
-Then, O monarch, king Hiranyavarman held a consultation with his ministers about the ruler of the Panchalas.
+And, O monarch, the king then took counsel with ministers for the proper protection of his subjects (from the would-be invader). Although he had himself deceived the king of the Dasarnakas, yet giving it out that the alliance he had made was proper, he began to settle his plans with undivided attention.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +204,11 @@ Then, O monarch, king Hiranyavarman held a consultation with his ministers about
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Drupada's city was, O Bharata, naturally well-protected.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,7 +252,7 @@ Then, O monarch, king Hiranyavarman held a consultation with his ministers about
 
 <details><summary>Ganguli</summary>
 
-And it was settled among those high-souled kings that if, O monarch, Sikhandin was really a daughter, they should bind the ruler of the Panchalas and drag him from his city, and installing another king over the Panchalas they should slay Drupada with Sikhandin.
+Yet at the advent of danger, O monarch, they began to protect it all the more carefully and fortify it (with defensive works).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +280,11 @@ And it was settled among those high-souled kings that if, O monarch, Sikhandin w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king, however, with his queen, was greatly afflicted, thinking of how a war might not take place with his brother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,7 +315,9 @@ And it was settled among those high-souled kings that if, O monarch, Sikhandin w
 
 <details><summary>Ganguli</summary>
 
-Taking that to be the fixed resolution (of all whom he had summoned) king Hiranyavarman once more sent an envoy to the descendant of Prishata, saying 'I will slay thee, be calm.'
+Reflecting on this, he began to pay his adorations to the gods.
+
+His respected wife, beholding him relying on the god and paying his adorations to them, than addressed him, O king, and said, 'Homage to the gods is productive of benefits! It is, therefore, approved by the righteous. What shall I say, again, of those that are sunk in an ocean of distress? Therefore, pay homage to those that are thy superiors and let all the gods also be worshipped, making large presents the while (unto the Brahmanas)! Let oblations be poured on the fire for pacifying the ruler of the Dasarnakas. O lord, think of the means by which, without a war, thou mayst be able to pacify thy brother! Through the grace of the gods all this will happen. For the preservation of this city, O thou of large eyes, thou hast taken counsel with thy ministers. Do all, O king, that those counsels seem to indicate, for reliance on the gods, when supported by human exertion, always, O king, leadeth to success, If these two do not go hand-in-hand, success becometh unattainable.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +422,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, with all thy advisers, make such arrangements in thy city as are proper, and pay homage, O monarch, as thou pleasest, to the gods.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् विधाय नगरे विधानं सचिवैः सह।  
@@ -411,6 +448,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While husband and wife were conversing with each other thus, both filled with grief, their helpless daughter, Sikhandini, was filled with shame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +476,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She then reflected, saying, 'It is for me that these two are plunged into grief!' Thinking so, she resolved upon putting an end to her own life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सा निश्चयं कृत्वा भृशं शोकपरायणा।  
@@ -454,6 +501,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having formed this determination, she left home, filled with heavy sorrow, and went into a dense and solitary forest that was the haunt, O king, of a very formidable Yaksha called Sthunakarna. From fear of that Yaksha men never went into that forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षेणर्द्धिमता राजन् स्थूणाकर्णेन पालितम्।  
@@ -473,6 +525,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And within it stood a mansion with high walls and a gateway, plastered over with powdered earth, and rich with smoke bearing the fragrance of fried paddy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,7 +564,7 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 
 <details><summary>Ganguli</summary>
 
-"Bhishma continued, 'King Drupada was not naturally courageous. In consequence, again, of that offence of his, he became filled with fear. Sending his envoys again to the ruler of the Dasarnakas, king Drupada, afflicted with grief, approached his wife and took counsel with her. And possessed with great fright and with heart afflicted with grief, the king of the Panchalas said unto his favourite wife, the mother of Sikhandin, these words, 'My powerful brother, king Hiranyavarman, having mustered a large force, is coming towards me in anger. Fools that we both are, what are we now to do in respect of this our daughter? Thy son, Sikhandin, hath been suspected to be a daughter. Under this suspicion, Hiranyavarman with his allies and followed by his army wisheth to slay me thinking that he hath been received by me! O thou of beautiful hips, tell us now what is true or false in this, O beautiful lady! O blessed lady, hearing from thee first, I will settle how to act. I am very much endangered and this child, Sikhandin, also is equally so.
+Entering that mansion, Sikhandini, the daughter of Drupada, O king, began to reduce herself by foregoing all food for many days.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +586,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, the Yaksha named Sthuna, who was endued with kindness, showed himself unto her. And he enquired of her, saying, 'For what object is this endeavour of thine? I will accomplish it, tell me without delay!' Thus asked, the maiden answered him, repeatedly saying, 'Thou art unable to accomplish it!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,7 +614,7 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 
 <details><summary>Ganguli</summary>
 
-Indeed, O queen, O lady of the fairest complexion, thou too art threatened with danger! For the relief of all, tell me who asketh thee what the truth is! O thou of beautiful hips and sweet smiles, hearing what thou hast to say I shall act suitably.
+The Guhyaka, however, rejoined, without a moment's delay, saying, 'Accomplish it I will!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,7 +639,7 @@ Indeed, O queen, O lady of the fairest complexion, thou too art threatened with 
 
 <details><summary>Ganguli</summary>
 
-Although I have been deceived by thee as to the duties I owe towards a son, yet, O beautiful lady, from kindness I will act towards you both in a suitable manner.
+I am a follower of the Lord of treasures, I can, O princess, grant boons! I will grant thee even that which cannot be given! Tell me what thou hast to say!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,7 +664,7 @@ Although I have been deceived by thee as to the duties I owe towards a son, yet,
 
 <details><summary>Ganguli</summary>
 
-Therefore, do not fear, nor let this daughter of thine fear anything.
+Thus assured, Sikhandini represented in detail everything that had happened, unto that chief of Yakshas called Sthunakarna.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,7 +694,7 @@ Therefore, do not fear, nor let this daughter of thine fear anything.
 
 <details><summary>Ganguli</summary>
 
-Indeed, I have deceived the king of the Dasarnakas.
+And she said, 'My father, O Yaksha, will soon meet with destruction. The ruler of the Dasarnakas marcheth against him in rage. That king eased in golden mail is endued with great might and great courage.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,7 +726,7 @@ _शिखण्डिनी बोली—_ यक्ष! मेरे पु�
 
 <details><summary>Ganguli</summary>
 
-Tell me, O highly blessed lady, how may I act towards him so that all may yet turn up well!'
+Therefore, O Yaksha, save me, my mother, and my father!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,7 +753,7 @@ Tell me, O highly blessed lady, how may I act towards him so that all may yet tu
 
 <details><summary>Ganguli</summary>
 
-Indeed, although the king knew everything, yet he addressed his wife in the presence of others in this way, to proclaim his own innocence before others. His queen then answered him in the following words.'"
+Indeed, thou hast already pledged thyself to relieve my distress! Through thy grace, O Yaksha, I would become a perfect man! As long as that king may not depart from my city, so long, O great Yaksha, show me grace, O Guhyaka!'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

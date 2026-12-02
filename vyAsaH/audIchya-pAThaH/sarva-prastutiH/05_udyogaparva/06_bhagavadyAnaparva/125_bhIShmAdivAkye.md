@@ -29,6 +29,11 @@ title_full = "125 भीष्म, द्रोण, विदुर और ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing, O bull of Bharata's race, these words of Kesava, Bhishma, the son of Santanu, then said unto vindictive Duryodhana, Krishna hath spoken to thee, desirous of bringing about peace between kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शान्तनवो भीष्मो दुर्योधनममर्षणम्।  
@@ -126,11 +131,6 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Giving to the sons of Pritha half the kingdom, win thou great prosperity.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वलितां त्वमिमां लक्ष्मीं भारतीं सर्वराजसु।  
@@ -153,7 +153,7 @@ Giving to the sons of Pritha half the kingdom, win thou great prosperity.
 
 <details><summary>Ganguli</summary>
 
-Making peace with the Pandavas and acting according to the counsels of thy friends, and rejoicing with them, thou art sure to obtain what is for thy good for ever and ever.'"
+O sire, follow those counsels, and do not yield to the influence of wrath.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -177,6 +177,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou dost not act, O sire, according to the words of the high-souled Kesava, neither prosperity, nor happiness nor what is for thy good, wilt thou ever have. The mighty-armed Kesava, O sire, hath said unto thee what is consistent with virtue and profit. Accept thou that object, and do not, O king, exterminate the population of the earth. This resplendent prosperity of the Bharatas amongst all the kings of the earth, thou wilt, during the very life of Dhritarashtra, destroy through thy wickedness, and thou wilt also, through this arrogant disposition of thine, deprive thyself with all thy counsellors, sons, brothers, and kinsmen, of life, if, O thou foremost of Bharata's race, thou transgressest the words of Kesava, thy father, and of wise Vidura,--words that are consistent with truth and fraught with benefit to thyself. Be not the exterminator of thy race, be not a wicked man, let not thy heart be sinful, do not tread the path of unrighteousness. Do not sink thy father and mother into an ocean of grief.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +218,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Bhishma had concluded, Drona also said these words unto Duryodhana, who, filled with wrath, was then breathing heavily, 'O sire, the words that Kesava hath spoken unto thee are fraught with virtue and profit, Santanu's son Bhishma also hath said the same.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ द्रोणोऽब्रवीत् तत्र दुर्योधनमिदं वचः।  
@@ -238,6 +248,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accept those words, O monarch. Both of them are wise, endued with great intelligence, with souls under control, desirous of doing what is for thy good, and possessed of great learning. They have said what is beneficial. Accept their words, O king, O thou possessed of great wisdom, act according to what both Krishna and Bhishma have said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +295,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O chastiser of foes, do not, from delusion of understanding, disregard Madhava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुतिष्ठ महाप्राज्ञ कृष्णभीष्मौ यदूचतुः।  
@@ -306,6 +326,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are always encouraging thee, are unable to give thee victory. During the time of battle they will throw the burthen of hostility on other's necks. Do not slaughter the Earth's population. Do not slay thy sons and brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +363,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that host is invincible in the midst of which are Vasudeva and Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा जीघनः प्रजाः सर्वाः पुत्रान् भ्रातॄंस्तथैव च।  
@@ -363,6 +393,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Bharata, thou dost not accept the truthful words of thy friends, Krishna and Bhishma, then, O sire, thou wilt surely have to repent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चैव मतं सत्यं सुहृदोः कृष्णभीष्मयोः।  
@@ -385,6 +420,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna is even greater than what Jamadagni's son hath described him to be. As regards Krishna, the son of Devaki, he is incapable of being resisted by even the gods. O bull of Bharata's race, what use is there in telling thee what is really conducive to thy happiness and good? Everything hath now been said unto thee. Do what thou wishest. I do not wish to say anything more unto thee, O foremost of Bharata's race.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +459,11 @@ Making peace with the Pandavas and acting according to the counsels of thy frien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'After Drona had ceased, Vidura also, otherwise called Kshattri, casting his eyes on Duryodhana, said unto that vindictive son of Dhritarashtra, 'O Duryodhana, O bull of Bharata's race, I do not grieve for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्‌ वाक्यान्तरे वाक्यं क्षत्तापि विदुरोऽब्रवीत्।  
@@ -438,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I grieve, however, for this old couple, viz., Gandhari and thy father. Having thee, of wicked soul for their protector (of whom they will shortly be deprived), they will have to wander with anybody to look after them, and deprived also of friends and counsellors, like a pair of birds shorn of their wings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +514,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having begotten such a wicked son who is the exterminator of his race, alas, these two will have to wander over the earth in sorrow, subsisting on alms.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +572,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this, king Dhritarashtra, addressing Duryodhana, seated in the midst of his brothers and surrounded by all the kings, said, 'Listen, O Duryodhana, to what the high-souled Sauri hath said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनं राजा धृतराष्ट्रोऽभ्यभाषत।  
@@ -557,6 +617,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accept those words which are eternal, highly beneficial and conducive to what is for thy highest good. With the aid of this Krishna of faultless deeds, we amongst all the kings, are sure to have all our cherished objects.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन हि सहायेन कृष्णेनाक्लिष्टकर्मणा।  
@@ -576,6 +641,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Firmly united by Kesava, be reconciled, O sire, with Yudhishthira. Seek thou this great good of the Bharatas like unto an august ceremony of propitiation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +672,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through Vasudeva's agency, bind thyself closely with the Pandavas. I think, the time for that is come. Do not let the opportunity pass away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवेन तीर्थेन तात गच्छस्व संशमम्।  
@@ -626,6 +701,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, thou disregardest Kesava, who from a desire of achieving what is for good, is soliciting thee to make peace, then victory will never be thine.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

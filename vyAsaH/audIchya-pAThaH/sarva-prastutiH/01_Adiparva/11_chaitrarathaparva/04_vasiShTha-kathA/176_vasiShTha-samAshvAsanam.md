@@ -70,7 +70,7 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 (Chaitraratha Parva continued)
 
-"The Gandharva continued, 'Beholding his asylum bereft of his children, the Muni afflicted with great grief left it again. And in course of his wandering he saw, O Partha, a river swollen with the waters of the rainy season, sweeping away numberless trees and plants that had grown on its margin. Beholding this, O thou of Kuru's race, the distressed Muni thinking that he would certainly be drowned if he fell into the waters of that river, he tied himself strongly with several cords and flung himself, under the influence of grief, into the current of that mighty stream.
+"The Gandharva continued, 'Beholding his asylum bereft of his children, the Muni afflicted with great grief left it again. And in course of his wandering he saw, O Partha, a river swollen with the waters of the rainy season, sweeping away numberless trees and plants that had grown on its margin.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,7 +115,7 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>Ganguli</summary>
 
-But, O slayer of foes, that stream soon cut those cords and cast the Rishi ashore. And the Rishi rose from the bank, freed from the cords with which he had tied himself.
+Beholding this, O thou of Kuru's race, the distressed Muni thinking that he would certainly be drowned if he fell into the waters of that river, he tied himself strongly with several cords and flung himself, under the influence of grief, into the current of that mighty stream. But, O slayer of foes, that stream soon cut those cords and cast the Rishi ashore. And the Rishi rose from the bank, freed from the cords with which he had tied himself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,7 +688,7 @@ This is king Kalmashapada endued with great energy and celebrated on earth. That
 
 <details><summary>Ganguli</summary>
 
-"The Gandharva continued, 'Beholding him advancing, the illustrious Rishi Vasishtha, endued with great energy, restrained him, O Bharata, by uttering the sound Hum. Sprinkling him again with water sanctified with incantations the Rishi freed the monarch from that terrible curse.
+"The Gandharva continued, 'Beholding him advancing, the illustrious Rishi Vasishtha, endued with great energy, restrained him, O Bharata, by uttering the sound Hum.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,7 +738,7 @@ _गन्धर्व कहता है—_ भारत! उस राक्
 
 <details><summary>Ganguli</summary>
 
-For twelve years the monarch had been overwhelmed by the energy of Vasishtha's son like Surya seized by the planet (Rahu) during the season of an eclipse.
+Sprinkling him again with water sanctified with incantations the Rishi freed the monarch from that terrible curse. For twelve years the monarch had been overwhelmed by the energy of Vasishtha's son like Surya seized by the planet (Rahu) during the season of an eclipse.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -799,7 +799,7 @@ Freed from the Rakshasa the monarch illumined that large forest by his splendour
 
 <details><summary>Ganguli</summary>
 
-Vasishtha replied, saying, 'My desire hath already been accomplished. Return now to thy kingdom and rule thy subjects. And, O chief of men, never insult Brahmanas any more.'
+Vasishtha replied, saying, 'My desire hath already been accomplished.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,11 +821,6 @@ Vasishtha replied, saying, 'My desire hath already been accomplished. Return now
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The monarch replied, 'O illustrious one, I shall never more insult superior Brahmanas.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +846,11 @@ The monarch replied, 'O illustrious one, I shall never more insult superior Brah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Return now to thy kingdom and rule thy subjects. And, O chief of men, never insult Brahmanas any more.' The monarch replied, 'O illustrious one, I shall never more insult superior Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,7 +1002,7 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 
 <details><summary>Ganguli</summary>
 
-After some time, O prince of men, Vasishtha, accompanied by the monarch, went to the latter's capital known all over the earth by the name of Ayodhya. The citizens in great joy came out to receive the sinless and illustrious one, like the dwellers in heaven coming out to receive their chief. The monarch, accompanied by Vasishtha, re-entered his auspicious capital after a long time. The citizens of Ayodhya beheld their king accompanied by his priest, as if he were the rising sun. The monarch who was superior to everyone in beauty filled by his splendour the whole town of Ayodhya, like the autumnal moon filling by his splendour the whole firmament. And the excellent city itself, in consequence of its streets having been watered and swept, and of the rows of banners and pendants beautifying it all around, gladdened the monarch's heart. And, O prince of Kuru's race, the city filled as it was with joyous and healthy souls, in consequence of his presence, looked gay like Amaravati with the presence of the chief of the celestials. After the royal sage had entered his capital, the queen, at the king's command, approached Vasishtha. The great Rishi, making a covenant with her, united himself with her according to the high ordinance. And after a little while, when the queen conceived, that best of Rishis, receiving the reverential salutations of the king, went back to his asylum. The queen bore the embryo in her womb for a long time. When she saw that she did not bring forth anything, she tore open her womb by a piece of stone. It was then that at the twelfth year (of the conception) was born Asmaka, that bull amongst men, that royal sage who founded (the city of) Paudanya.'"
+After some time, O prince of men, Vasishtha, accompanied by the monarch, went to the latter's capital known all over the earth by the name of Ayodhya.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1027,7 +1027,7 @@ After some time, O prince of men, Vasishtha, accompanied by the monarch, went to
 
 <details><summary>Ganguli</summary>
 
-(Chaitraratha Parva continued)
+The citizens in great joy came out to receive the sinless and illustrious one, like the dwellers in heaven coming out to receive their chief.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1054,9 +1054,7 @@ After some time, O prince of men, Vasishtha, accompanied by the monarch, went to
 
 <details><summary>Ganguli</summary>
 
-"The Gandharva continued, 'Then, O Partha, Adrisyanti, who had been residing in Vasishtha's asylum, brought forth (when the time came) a son who was the perpetuator of Saktri's race and who was a second Saktri in everything. O foremost of Bharatas, that best of Munis, the illustrious Vasishtha himself performed the usual after-birth ceremonies of his grandson. And, because the Rishi Vasishtha had resolved on self-destruction but had abstained therefrom as soon as he knew of the existence of that child, that child, when born, was called Parasara (the vivifier of the dead). The virtuous Parasara, from the day of his birth, knew Vasishtha for his father and behaved towards the Muni as such. One day, O son of Kunti, the child addressed Vasishtha, that first of Brahmana sages, as father, in the presence of his mother Adrisyanti. Adrisyanti, hearing the very intelligible sound father sweetly uttered by her son, addressed him with tearful eyes and said, 'O child, do not address this thy grandfather as father? Thy father, O son, has been devoured by a Rakshasa in a different forest. O innocent one, he is not thy father whom thou regardest so. The revered one is the father of that celebrated father of thine.' Thus addressed by his mother that best of Rishis of truthful speech, gave way to sorrow, but soon fired up and resolved to destroy the whole creation. Then that illustrious and great ascetic Vasishtha, that foremost of all persons conversant with Brahma, that son of Mitravaruna, that Rishi acquainted with positive truth, addressed his grandson who had set his heart upon the destruction of the world. Hear, O Arjuna, the arguments by which Vasishtha succeeded in driving out that resolution from his grandson's mind.'
-
-"The Gandharva continued, 'Then Vasishtha said, 'There was a celebrated king of the name of Kritavirya. That bull among the kings of the earth was the disciple of the Veda-knowing Bhrigus.
+The monarch, accompanied by Vasishtha, re-entered his auspicious capital after a long time. The citizens of Ayodhya beheld their king accompanied by his priest, as if he were the rising sun.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1080,6 +1078,11 @@ After some time, O prince of men, Vasishtha, accompanied by the monarch, went to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The monarch who was superior to everyone in beauty filled by his splendour the whole town of Ayodhya, like the autumnal moon filling by his splendour the whole firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1106,11 +1109,6 @@ After some time, O prince of men, Vasishtha, accompanied by the monarch, went to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-That king, O child, after performing the Soma sacrifice, gratified the Brahmanas with great presents of rice and wealth.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1145,7 +1143,7 @@ That king, O child, after performing the Soma sacrifice, gratified the Brahmanas
 
 <details><summary>Ganguli</summary>
 
-After that monarch had ascended to heaven, an occasion came when his descendants were in want of wealth.
+And the excellent city itself, in consequence of its streets having been watered and swept, and of the rows of banners and pendants beautifying it all around, gladdened the monarch's heart. And, O prince of Kuru's race, the city filled as it was with joyous and healthy souls, in consequence of his presence, looked gay like Amaravati with the presence of the chief of the celestials.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1168,6 +1166,11 @@ After that monarch had ascended to heaven, an occasion came when his descendants
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the royal sage had entered his capital, the queen, at the king's command, approached Vasishtha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रविष्टे राजर्षौ तस्मिंस्तत् पुरमुत्तमम्।  
@@ -1187,6 +1190,11 @@ After that monarch had ascended to heaven, an occasion came when his descendants
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great Rishi, making a covenant with her, united himself with her according to the high ordinance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,11 +1227,6 @@ After that monarch had ascended to heaven, an occasion came when his descendants
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And knowing that the Bhrigus were rich, those princes went unto those best of Brahmanas, in the guise of beggars. Some amongst the Bhrigus, to protect their wealth, buried it under earth; and some from fear of the Kshatriyas, began to give away their wealth unto (other) Brahmanas; while some amongst them duly gave unto the Kshatriyas whatever they wanted. It happened, however, that some Kshatriyas, in digging as they pleased at the house of particular Bhargava, came upon a large treasure. And the treasure was seen by all those bulls among Kshatriyas who had been there. Enraged at what they regarded as the deceitful behaviour of the Bhrigus, the Kshatriyas insulted the Brahmanas, though the latter asked for mercy. And those mighty bowmen began to slaughter the Bhrigus with their sharp arrows. And the Kshatriyas wandered over the earth, slaughtering even the embryos that were in the wombs of the women of the Bhrigu race. And while the Bhrigu race was thus being exterminated, the women of that tribe fled from fear to the inaccessible mountains of Himavat. And one amongst these women, of tapering thighs, desiring to perpetuate her husband's race, held in one of her thighs an embryo endued with great energy. A certain Brahmana woman, however, who came to know this fact, went from fear unto the Kshatriyas and reported the matter unto them. And the Kshatriyas then went to destroy that embryo. Arrived at the place, they beheld the would-be mother blazing with inborn energy, and the child that was in her thigh came out tearing up the thigh and dazzling the eyes of those Kshatriyas like the midday sun. Thus deprived of their eyes, the Kshatriyas began to wander over those inaccessible mountains. And distressed at the loss of sight, the princes were afflicted with woe, and desirous of regaining the use of their eyes they resolved to seek the protection of that faultless woman.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्यां समुत्पन्ने गर्भे स मुनिसत्तमः।  
@@ -1243,6 +1246,11 @@ And knowing that the Bhrigus were rich, those princes went unto those best of Br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after a little while, when the queen conceived, that best of Rishis, receiving the reverential salutations of the king, went back to his asylum. The queen bore the embryo in her womb for a long time. When she saw that she did not bring forth anything, she tore open her womb by a piece of stone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1266,7 +1274,7 @@ And knowing that the Bhrigus were rich, those princes went unto those best of Br
 
 <details><summary>Ganguli</summary>
 
-Then those Kshatriyas, afflicted with sorrow, and from loss of sight like unto a fire that hath gone out, addressed with anxious hearts that illustrious lady, saying, 'By thy grace. O lady, we wish to be restored to sight. We shall then return to our homes all together and abstain for ever from our sinful practice. O handsome one, it behoveth thee with thy child to show us mercy. It behoveth thee to favour these kings by granting them their eye-sight.'"
+It was then that at the twelfth year (of the conception) was born Asmaka, that bull amongst men, that royal sage who founded (the city of) Paudanya.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

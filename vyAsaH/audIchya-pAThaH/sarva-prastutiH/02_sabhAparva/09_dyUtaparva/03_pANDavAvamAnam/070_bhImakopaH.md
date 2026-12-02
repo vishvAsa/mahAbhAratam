@@ -41,6 +41,11 @@ title_full = "070 दुर्योधनके छल-कपटयुक्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"The kings present in that assembly, from tear of Duryodhana, uttered not a word, good or ill, although they beheld Draupadi crying piteously in affliction like a female osprey, and repeatedly appealing to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु दृष्ट्वा बहु तत्र देवीं  
@@ -101,7 +106,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And every one present in that assembly became curious to hear what Arjuna, the son of Pandu never defeated in battle, and what Bhimasena, and what the twins also would say.
+And the son of Dhritarashtra beholding those kings and sons and grand sons of kings all remaining silent, smiled a little, and addressing the daughter of the king of Panchala, said,--O Yajnaseni, the question thou hast put dependeth on thy husbands--on Bhima of mighty strength, on Arjuna, on Nakula, on Sahadeva.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,11 +140,6 @@ _दुर्योधन बोला—_ द्रौपदी! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 4–5)</summary>
-
-And when that busy hum of many voices became still, Bhimasena, waving his strong and well-formed arms smeared with sandalpaste spake these words,--'If this high-souled king Yudhishthira the just, who is our eldest brother, had not been our lord, we would never have forgiven the Kuru race (for all this).
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीश्वरं विब्रुवन्त्वार्यमध्ये  
@@ -169,6 +169,11 @@ And when that busy hum of many voices became still, Bhimasena, waving his strong
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let them answer thy question. O Panchali, let them for thy sake declare in the midst of these respectable men that Yudhishthira is not their lord, let them thereby make king Yudhishthira the just a liar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे स्थितो धर्मसुतो महात्मा  
@@ -192,11 +197,6 @@ And when that busy hum of many voices became still, Bhimasena, waving his strong
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-He is the lord of all our religious and ascetic merits, the lord of even our lives. If he regardeth himself as won, we too have all been won.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,7 +235,7 @@ He is the lord of all our religious and ascetic merits, the lord of even our liv
 
 <details><summary>Ganguli</summary>
 
-If this were not so, who is there amongst creatures touching the earth with their feet and mortal, that would escape from me with his life after having touched those locks of the princess of Panchala? Behold these mighty, well-formed arms of mine, even like maces of iron.
+Thou shalt then be freed from the condition of slavery. Let the illustrious son of Dharma, always adhering to virtue, who is even like Indra, himself declare whether he is not thy lord.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,9 +267,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 8–15)</summary>
+<details><summary>Ganguli</summary>
 
-Having once come within them, even he of a hundred sacrifices is incapable of effecting an escape.
+At his words, accept thou the Pandavas or ourselves without delay. Indeed, all the Kauravas present in this assembly are floating in the ocean of thy distress. Endued with magnanimity, they are unable to answer thy question, looking at thy unfortunate husbands.'"
+
+Vaisampayana continued,--"Hearing these words of the Kuru king, all who were present in the assembly loudly applauded them. And shouting approvingly, they made signs unto one another by motions of their eyes and lips. And amongst some that were there, sounds of distress such as 'O! and 'Alas!" were heard. And at these words of Duryodhana, so delightful (to his partisans), the Kauravas present in that assembly became exceedingly glad.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +302,11 @@ Having once come within them, even he of a hundred sacrifices is incapable of ef
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the kings, with faces turned sideways, looked upon Yudhishthira conversant with the rules of morality, curious to hear what he would say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरं च ते सर्वे समुदैक्षन्त पार्थिवाः।  
@@ -325,6 +332,11 @@ Having once come within them, even he of a hundred sacrifices is incapable of ef
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And every one present in that assembly became curious to hear what Arjuna, the son of Pandu never defeated in battle, and what Bhimasena, and what the twins also would say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु वक्ष्यति बीभत्सुरजितो युधि पाण्डवः।  
@@ -344,6 +356,11 @@ Having once come within them, even he of a hundred sacrifices is incapable of ef
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when that busy hum of many voices became still, Bhimasena, waving his strong and well-formed arms smeared with sandalpaste spake these words,--'If this high-souled king Yudhishthira the just, who is our eldest brother, had not been our lord, we would never have forgiven the Kuru race (for all this). He is the lord of all our religious and ascetic merits, the lord of even our lives. If he regardeth himself as won, we too have all been won. If this were not so, who is there amongst creatures touching the earth with their feet and mortal, that would escape from me with his life after having touched those locks of the princess of Panchala?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +415,11 @@ _भीमसेनने कहा—_ यदि ये महामना ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold these mighty, well-formed arms of mine, even like maces of iron. Having once come within them, even he of a hundred sacrifices is incapable of effecting an escape.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

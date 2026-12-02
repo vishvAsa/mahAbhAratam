@@ -36,6 +36,8 @@ title_full = "196 व्यासजीका द्रुपदको पाण
 <details><summary>Ganguli</summary>
 
 (Vaivahika Parva continued)
+
+"Vaisampayana said, 'Vyasa continued, 'In days of yore, the celestials had once commenced a grand sacrifice in the forest of Naimisha. At that sacrifice, O king, Yama, the son of Vivaswat, became the slayer of the devoted animals.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +66,11 @@ _व्यासजीने कहा—_ पांचालनरेश! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yama, thus employed in that sacrifice, did not (during that period), O king, kill a single human being. Death being suspended in the world, the number of human beings increased very greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,7 +107,7 @@ _व्यासजीने कहा—_ पांचालनरेश! प�
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Then all the Pandavas and the illustrious king of the Panchalas and all others there present stood up and saluted with reverence the illustrious Rishi Krishna (Dwaipayana). The high-souled Rishi, saluting them in return and enquiring after their welfare, sat down on a carpet of gold. And commanded by Krishna (Dwaipayana) of immeasurable energy, those foremost of men all sat down on costly seats.
+Then Soma and Sakra and Varuna and Kuvera, the Sadhyas, the Rudras, the Vasus, the twin Aswins,--these and other celestials went unto Prajapati, the Creator of the universe. Struck with fear for the increase of the human population of the world they addressed the Master of creation and said, 'Alarmed, O lord, at the increase of human beings on earth, we come to thee for relief. Indeed, we crave thy protection.' Hearing those words the Grandsire said, 'Ye have little cause to be frightened at this increase of human beings. Ye all are immortal. It behoveth you not to take fright at human beings.' The celestials replied, 'The mortals have all become immortal. There is no distinction now between us and them. Vexed at the disappearance of all distinction, we have come to thee in order that thou mayest distinguish us from them.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,13 +154,6 @@ _व्यासजीने कहा—_ पांचालनरेश! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-A little after, O monarch, the son of Prishata in sweet accents asked the illustrious Rishi about the wedding of his daughter. And he said, 'How, O illustrious one, can one woman become the wife of many men without being defiled by sin? O, tell me truly all about this.' Hearing these words Vyasa replied, 'This practice, O king, being opposed to usage and the Vedas, hath become obsolete. I desire, however, to hear what the opinion of each of you is upon this matter.'
-
-"Hearing these words of the Rishi, Drupada spoke first, saying, 'The practice is sinful in my opinion, being opposed to both usage and the Vedas. O best of Brahmanas, nowhere have I seen many men having one wife. The illustrious ones also of former ages never had such a usage amongst them.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं वो भयं मानुषेभ्यो यूयं सर्वे यदामराः।  
@@ -178,13 +178,6 @@ _ब्रह्माजीने कहा—_ तुम्हें मनु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The wise should never commit a sin. I, therefore, can never make up mind to act in this way. This practice always appeareth to me to be of doubtful morality.
-
-"After Drupada had ceased, Dhrishtadyumna spoke, saying 'O bull amongst Brahmanas, O thou of ascetic wealth, how can, O Brahmana, the elder brother, if he is of a good disposition, approach the wife of his younger brother? The ways of morality are ever subtle, and, therefore, we know them not. We cannot, therefore, say what is conformable to morality and what not.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +209,13 @@ _देवता बोले—_ जो मरणशील थे, वे अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Creator then said, 'The son of Vivaswat is even now engaged in the grand sacrifice. It is for this that men are not dying. But when Yama's work in connection with the sacrifice terminates, men will again begin to die as before. Strengthened by your respective energies, Yama will, when that time comes, sweep away by thousands the inhabitants on earth who will scarcely have then any energy left in them.'
+
+"Vyasa continued, 'Hearing these words of the first-born deity, the celestials returned to the spot where the grand sacrifice was being performed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,9 +280,7 @@ _भगवान् ब्रह्माजीने कहा—_ सूर्
 
 <details><summary>Ganguli</summary>
 
-We cannot do such a deed, therefore, with a safe conscience. Indeed, O Brahmana, I cannot say, 'Let Draupadi become the common wife of five brothers.'
-
-"Yudhishthira then spoke, saying, 'My tongue never uttereth an untruth and my heart never inclineth to what is sinful. When my heart approveth of it, it can never be sinful. I have heard in the Purana that a lady of name Jatila, the foremost of all virtuous women belonging to the race of Gotama had married seven Rishis. So also an ascetic's daughter, born of a tree, had in former times united herself in marriage with ten brothers all bearing the same name of Prachetas and who were all of souls exalted by asceticism.
+And the mighty one sitting by the side of the Bhagirathi saw a (golden) lotus being carried along by the current. And beholding that (golden) lotus, they wondered much. And amongst them, that foremost of celestials, viz., Indra, desirous of ascertaining whence it came, proceeded up along the course of the Bhagirathi.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +306,13 @@ _व्यासजी कहते हैं—_ राजन्! तब वे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And reaching that spot whence the goddess Ganga issues perennially, Indra beheld a woman possessing the splendour of fire. The woman who had come there to take water was washing herself in the stream, weeping all the while. The tear-drops she shed, falling on the stream, were being transformed into golden lotuses. The wielder of the thunderbolt, beholding that wonderful sight, approached the woman and asked her, 'Who art thou, amiable lady? Why dost thou weep? I desire to know the truth. O, tell me everything.'
+
+"Vyasa continued, 'The woman thereupon answered, 'O Sakra, thou mayest know who I am and why, unfortunate that I am, I weep, if only, O chief of the celestials, thou comest with me as I lead the way. Thou shall then see what it is I weep for." Hearing these words of the lady, Indra followed her as she led the way. And soon he saw, not far off from where he was, a handsome youth with a young lady seated on a throne placed on one of the peaks of Himavat and playing at dice. Beholding that youth, the thief of the celestials said, 'Know, intelligent youth, that this universe is under my sway.' Seeing, however, that the person addressed was so engrossed in dice that he took no notice of what he said, Indra was possessed by anger and repeated, 'I am the lord of the universe. The youth who was none else than the god Mahadeva (the god of the gods), seeing Indra filled with wrath, only smiled, having cast a glance at him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,13 +343,6 @@ _व्यासजी कहते हैं—_ राजन्! तब वे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O foremost of all that are acquainted with the rules of morality, it is said that obedience to superior is ever meritorious. Amongst all superiors, it is well-known that the mother is the foremost. Even she hath commanded us to enjoy Draupadi as we do anything obtained as alms. It is for this, O best of Brahmanas, that I regard the (proposed) act as virtuous.'
-
-"Kunti then said, 'The act is even so as the virtuous Yudhishthira hath said. I greatly fear, O Brahmana, lest my speech should become untrue.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तत्र योषा रुदती जलार्थिनी  
@@ -373,13 +371,6 @@ O foremost of all that are acquainted with the rules of morality, it is said tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-How shall I be saved from untruth?'
-
-"When they had all finished speaking, Vyasa said, 'O amiable one, how shall thou be saved from the consequence of untruth? Even this is eternal virtue!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,13 +406,6 @@ How shall I be saved from untruth?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I will not, O king of the Panchalas, discourse on this before you all. But thou alone shalt listen to me when I disclose how this practice hath been established and why it is to be regarded as old and eternal. There is no doubt that what Yudhishthira hath said is quite conformable to virtue.'
-
-"Vaisampayana continued, 'Then the illustrious Vyasa--the master Dwaipayana--rose, and taking hold of Drupada's hand led him to a private apartment. The Pandavas and Kunti and Dhrishtadyumna of Prishata's race sat there, waiting for the return of Vyasa and Drupada.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वेत्स्यसे मामिह यास्मि शक्र  
@@ -450,15 +434,6 @@ _युवती बोली—_ देवराज इन्द्र! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Meanwhile, Dwaipayana began his discourse with illustrious monarch for explaining how the practice of polyandry could not be regarded as sinful.'"
-
-(Vaivahika Parva continued)
-
-"Vaisampayana said, 'Vyasa continued, 'In days of yore, the celestials had once commenced a grand sacrifice in the forest of Naimisha.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +470,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that glance, however, the chief of the celestials was at once paralysed and stood there like a stake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,7 +513,7 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 <details><summary>Ganguli</summary>
 
-At that sacrifice, O king, Yama, the son of Vivaswat, became the slayer of the devoted animals. Yama, thus employed in that sacrifice, did not (during that period), O king, kill a single human being. Death being suspended in the world, the number of human beings increased very greatly. Then Soma and Sakra and Varuna and Kuvera, the Sadhyas, the Rudras, the Vasus, the twin Aswins,--these and other celestials went unto Prajapati, the Creator of the universe.
+When the game at dice was over, Isana addressing the weeping woman said, 'Bring Sakra hither, for I shall soon so deal with him that pride may not again enter his heart.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,7 +592,7 @@ At that sacrifice, O king, Yama, the son of Vivaswat, became the slayer of the d
 
 <details><summary>Ganguli</summary>
 
-Struck with fear for the increase of the human population of the world they addressed the Master of creation and said, 'Alarmed, O lord, at the increase of human beings on earth, we come to thee for relief. Indeed, we crave thy protection.' Hearing those words the Grandsire said, 'Ye have little cause to be frightened at this increase of human beings. Ye all are immortal. It behoveth you not to take fright at human beings.' The celestials replied, 'The mortals have all become immortal.
+As soon as Sakra was touched by that woman, the chief of the celestials with limbs paralysed by that touch, fell down on the earth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -641,7 +621,7 @@ Struck with fear for the increase of the human population of the world they addr
 
 <details><summary>Ganguli</summary>
 
-There is no distinction now between us and them.
+The illustrious Isana of fierce energy then said unto him, 'Act not, O Sakra, ever again in this way. Remove this huge stone, for thy strength and energy are immeasurable, and enter the hole (it will disclose) where await some others possessing the splendour of the sun and who are all like unto thee.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,9 +664,7 @@ There is no distinction now between us and them.
 
 <details><summary>Ganguli</summary>
 
-Vexed at the disappearance of all distinction, we have come to thee in order that thou mayest distinguish us from them.' The Creator then said, 'The son of Vivaswat is even now engaged in the grand sacrifice. It is for this that men are not dying. But when Yama's work in connection with the sacrifice terminates, men will again begin to die as before. Strengthened by your respective energies, Yama will, when that time comes, sweep away by thousands the inhabitants on earth who will scarcely have then any energy left in them.'
-
-"Vyasa continued, 'Hearing these words of the first-born deity, the celestials returned to the spot where the grand sacrifice was being performed. And the mighty one sitting by the side of the Bhagirathi saw a (golden) lotus being carried along by the current. And beholding that (golden) lotus, they wondered much. And amongst them, that foremost of celestials, viz., Indra, desirous of ascertaining whence it came, proceeded up along the course of the Bhagirathi.
+Indra, then, on removing that stone, beheld a cave in the breast of that king of mountains, within which were four others resembling himself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +690,11 @@ Vexed at the disappearance of all distinction, we have come to thee in order tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding their plight, Sakra became seized with grief and exclaimed, 'Shall I be even like these?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,7 +727,7 @@ Vexed at the disappearance of all distinction, we have come to thee in order tha
 
 <details><summary>Ganguli</summary>
 
-And reaching that spot whence the goddess Ganga issues perennially, Indra beheld a woman possessing the splendour of fire.
+Then the god Girisha, looking full at Indra with expanded eyes, said in anger, 'O thou of a hundred sacrifices, enter this cave without loss of time, for thou hast from folly insulted me.' Thus addressed by the lord Isana, the chief of the celestials, in consequence of that terrible imprecation, was deeply pained, and with limbs weakened by fear trembled like the wind-shaken leaf of a Himalayan fig.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -817,6 +800,11 @@ And reaching that spot whence the goddess Ganga issues perennially, Indra beheld
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And cursed unexpectedly by the god owning a bull for his vehicle, Indra, with joined hands and shaking from head to foot, addressed that fierce god of multi-form manifestations, saving, 'Thou art, O Bhava, the over-looker of the infinite Universe!' Hearing these words the god of fiery energy smiled and said, 'Those that are of disposition like thine never obtain my grace. These others (within the cave) had at one time been like thee. Enter thou this cave, therefore, and lie there for some time. The fate of you all shall certainly be the same.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीदुग्रवर्चाः प्रहस्य  
@@ -858,7 +846,7 @@ And reaching that spot whence the goddess Ganga issues perennially, Indra beheld
 
 <details><summary>Ganguli</summary>
 
-The woman who had come there to take water was washing herself in the stream, weeping all the while.
+All of you shall have to take your birth in the world of men, where, having achieved many difficult feats and slaying a large number of men, ye shall again by the merits of your respective deeds, regain the valued region of Indra. Ye shall accomplish all I have said and much more besides, of other kinds of work.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,9 +891,7 @@ The woman who had come there to take water was washing herself in the stream, we
 
 <details><summary>Ganguli</summary>
 
-The tear-drops she shed, falling on the stream, were being transformed into golden lotuses. The wielder of the thunderbolt, beholding that wonderful sight, approached the woman and asked her, 'Who art thou, amiable lady? Why dost thou weep? I desire to know the truth. O, tell me everything.'
-
-"Vyasa continued, 'The woman thereupon answered, 'O Sakra, thou mayest know who I am and why, unfortunate that I am, I weep, if only, O chief of the celestials, thou comest with me as I lead the way.
+Then those Indras, of their shorn glory said, 'We shall go from our celestial regions even unto the region of men where salvation is ordained to be difficult of acquisition.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -942,7 +928,7 @@ The tear-drops she shed, falling on the stream, were being transformed into gold
 
 <details><summary>Ganguli</summary>
 
-Thou shall then see what it is I weep for."
+But let the gods Dharma, Vayu, Maghavat, and the twin Aswins beget us upon our would-be mother.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -996,7 +982,7 @@ _पहलेके चारों इन्द्र बोले—_ भग�
 
 <details><summary>Ganguli</summary>
 
-Hearing these words of the lady, Indra followed her as she led the way. And soon he saw, not far off from where he was, a handsome youth with a young lady seated on a throne placed on one of the peaks of Himavat and playing at dice. Beholding that youth, the thief of the celestials said, 'Know, intelligent youth, that this universe is under my sway.' Seeing, however, that the person addressed was so engrossed in dice that he took no notice of what he said, Indra was possessed by anger and repeated, 'I am the lord of the universe. The youth who was none else than the god Mahadeva (the god of the gods), seeing Indra filled with wrath, only smiled, having cast a glance at him. At that glance, however, the chief of the celestials was at once paralysed and stood there like a stake. When the game at dice was over, Isana addressing the weeping woman said, 'Bring Sakra hither, for I shall soon so deal with him that pride may not again enter his heart.' As soon as Sakra was touched by that woman, the chief of the celestials with limbs paralysed by that touch, fell down on the earth. The illustrious Isana of fierce energy then said unto him, 'Act not, O Sakra, ever again in this way. Remove this huge stone, for thy strength and energy are immeasurable, and enter the hole (it will disclose) where await some others possessing the splendour of the sun and who are all like unto thee.' Indra, then, on removing that stone, beheld a cave in the breast of that king of mountains, within which were four others resembling himself. Beholding their plight, Sakra became seized with grief and exclaimed, 'Shall I be even like these?' Then the god Girisha, looking full at Indra with expanded eyes, said in anger, 'O thou of a hundred sacrifices, enter this cave without loss of time, for thou hast from folly insulted me.' Thus addressed by the lord Isana, the chief of the celestials, in consequence of that terrible imprecation, was deeply pained, and with limbs weakened by fear trembled like the wind-shaken leaf of a Himalayan fig. And cursed unexpectedly by the god owning a bull for his vehicle, Indra, with joined hands and shaking from head to foot, addressed that fierce god of multi-form manifestations, saving, 'Thou art, O Bhava, the over-looker of the infinite Universe!' Hearing these words the god of fiery energy smiled and said, 'Those that are of disposition like thine never obtain my grace. These others (within the cave) had at one time been like thee. Enter thou this cave, therefore, and lie there for some time. The fate of you all shall certainly be the same. All of you shall have to take your birth in the world of men, where, having achieved many difficult feats and slaying a large number of men, ye shall again by the merits of your respective deeds, regain the valued region of Indra. Ye shall accomplish all I have said and much more besides, of other kinds of work.' Then those Indras, of their shorn glory said, 'We shall go from our celestial regions even unto the region of men where salvation is ordained to be difficult of acquisition. But let the gods Dharma, Vayu, Maghavat, and the twin Aswins beget us upon our would-be mother. Fighting with men by means of both celestial and human weapons, we shall again come back into the region of Indra.'
+Fighting with men by means of both celestial and human weapons, we shall again come back into the region of Indra.'
 
 "Vyasa continued, 'Hearing these words of the former Indras, the wielder of the thunderbolt once more addressed that foremost of gods, saying, 'Instead of going myself, I shall, with a portion of my energy, create from myself a person for the accomplishment of the task (thou assignest) to form the fifth among these!' Vishwabhuk, Bhutadhaman, Sivi of great energy, Santi the fourth, and Tejaswin, these it is said were the five Indras of old. And the illustrious god of the formidable bow, from his kindness, granted unto the five Indras the desire they cherished.
 </details>
@@ -1571,7 +1557,7 @@ The Rishi then cheerfully continued, 'In a certain hermitage there was an illust
 
 <details><summary>Ganguli</summary>
 
-The maiden gratified, by severe ascetic penances, the god Sankara (Mahadeva).
+The maiden gratified, by severe ascetic penances, the god Sankara (Mahadeva). The lord Sankara, gratified at her penances, told her himself. 'Ask thou the boon thou desirest' Thus addressed, the maiden repeatedly said unto the boon-giving Supreme Lord, 'I desire to obtain a husband possessed of every accomplishment.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1596,7 +1582,7 @@ The maiden gratified, by severe ascetic penances, the god Sankara (Mahadeva).
 
 <details><summary>Ganguli</summary>
 
-The lord Sankara, gratified at her penances, told her himself. 'Ask thou the boon thou desirest' Thus addressed, the maiden repeatedly said unto the boon-giving Supreme Lord, 'I desire to obtain a husband possessed of every accomplishment. Sankara, the chief of the gods, gratified with her, gave her the boon she asked, saying, 'Thou shall have, amiable maiden, five husbands.' The maiden, who had succeeded in gratifying the god, said again, 'O Sankara, I desire to have from thee only one husband possessed of every virtue?'
+Sankara, the chief of the gods, gratified with her, gave her the boon she asked, saying, 'Thou shall have, amiable maiden, five husbands.' The maiden, who had succeeded in gratifying the god, said again, 'O Sankara, I desire to have from thee only one husband possessed of every virtue?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1620,6 +1606,11 @@ The lord Sankara, gratified at her penances, told her himself. 'Ask thou the boo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The god of gods, well-pleased with her, spake again, saying, 'Thou hast, O maiden, addressed me five full times, repeating, 'Give me a husband.' Therefore, O amiable one, it shall even be as thou hast asked. Blessed be thou. All this, however, will happen in a future life of thine!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1645,9 +1636,7 @@ The lord Sankara, gratified at her penances, told her himself. 'Ask thou the boo
 
 <details><summary>Ganguli</summary>
 
-The god of gods, well-pleased with her, spake again, saying, 'Thou hast, O maiden, addressed me five full times, repeating, 'Give me a husband.' Therefore, O amiable one, it shall even be as thou hast asked. Blessed be thou. All this, however, will happen in a future life of thine!'
-
-"Vyasa continued, 'O Drupada, this thy daughter of celestial beauty is that maiden.
+"Vyasa continued, 'O Drupada, this thy daughter of celestial beauty is that maiden. Indeed, the faultless Krishna sprung from Prishata's race hath been pre-ordained to become the common wife of five husbands.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1672,7 +1661,7 @@ The god of gods, well-pleased with her, spake again, saying, 'Thou hast, O maide
 
 <details><summary>Ganguli</summary>
 
-Indeed, the faultless Krishna sprung from Prishata's race hath been pre-ordained to become the common wife of five husbands. The celestial Sri, having undergone severe ascetic penances, hath, for the sake of the Pandavas, had her birth as thy daughter, in the course of thy grand sacrifice. That handsome goddess, waited upon by all the celestials, as a consequence of her own acts becomes the (common) wife of five husbands. It is for this that the self-create had created her.
+The celestial Sri, having undergone severe ascetic penances, hath, for the sake of the Pandavas, had her birth as thy daughter, in the course of thy grand sacrifice. That handsome goddess, waited upon by all the celestials, as a consequence of her own acts becomes the (common) wife of five husbands. It is for this that the self-create had created her.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

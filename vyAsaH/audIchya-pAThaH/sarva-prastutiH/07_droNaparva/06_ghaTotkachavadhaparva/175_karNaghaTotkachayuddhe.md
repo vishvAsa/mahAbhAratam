@@ -31,7 +31,15 @@ title_full = "175 घटोत्कच और उसके रथ आदिक�
 
 <details><summary>Ganguli</summary>
 
-"Dhritarashtra said, 'How, indeed, did that battle take place when at dead of night Vikartana's son, Karna, and the Rakshasa Ghatotkacha encountered each other?
+"Sanjaya said, 'Beholding the mighty-armed Ghatotkacha, O king, proceeding towards the car of Suta's son, Karna for slaughtering him in battle, thy son Duryodhana addressing Duhsasana, said these words, 'The Rakshasa, seeing the prowess of Karna in battle, is speedily advancing against him. Resist that mighty car-warrior. Surrounded by a mighty force proceed to that spot where the mighty Karna, the son of Vikartana, is contending with the Rakshasa in battle. O giver of honours, surrounded by troops and exerting thyself vigorously, protect Karna in battle. Let not the terrible Rakshasa slay Karna in consequence of our carelessness. Meanwhile, O king, Jatasura's mighty son, that foremost of smiters, approaching Duryodhana, said unto him, 'O Duryodhana, commanded by thee, I desire to slay, with their followers, thy foes of celebrity, viz., the Pandavas, those warriors incapable of being easily defeated in battle. My father was mighty Jatasura, that foremost of Rakshasa. Formerly, having performed some Rakshasa slaying incantations, the despicable sons of Pritha slew him. I desire to worship my dead sire by offering him the blood of his foes, and their flesh, O monarch! it behoveth thee to grant me permission.' The king, thus addressed, became exceedingly delighted and said unto him repeatedly, 'Aided by Drona and Karna and others, I am quite competent to vanquish my foes.
+
+Commanded, however, by me, O Rakshasa, go thou to battle and slay Ghatotkacha in the fight--that Rakshasa of fierce deeds, born of man, ever devoted to the welfare of the Pandavas, and always slaying our elephants and steeds and car-warriors in battle, himself all the while staying in the welkin, O, despatch him to Yama's abode.' Saying, 'so be it,' and summoning Ghatotkacha to the fight, Jatasura's son shrouded the son of Bhimasena with diverse kinds of weapons. The son of Hidimva, however, alone and unsupported began, to grind Alamvusha and Karna and the vast Kuru host, like the tempest crushing a mass of clouds. Seeing then the power of (Ghatotkacha's) illusion, the Rakshasa Alamvusha covered Ghatotkacha with showers of diverse kinds of arrows. Having pierced Bhimasena's son with many shafts, Alamvusha, without losing any time, began to afflict the Pandava host with his arrows. Thus afflicted by him, O Bharata, the Pandava troops, at dead of night, broke and fled away like clouds dispersed by a tempest. Similarly, thy host also, mingled with the shafts of Ghatotkacha, fled away at dead of night, O king, in thousands, throwing down their torches. Alamvusha then, excited with great wrath, struck Bhimasena's son in that dreadful battle with many shafts, like a driver striking an elephant. Then Ghatotkacha cut off into minute fragments the car, the driver, and all the weapons of his foe and laughed frightfully.
+
+Then, like the clouds pouring torrents of rain on the mountains of Meru, Ghatotkacha poured showers of arrows on Karna, Alamvusha and all the Kurus. Afflicted by the Rakshasa, the Kuru host became exceedingly agitated. The four kinds of forces, of which thy army consisted, began to press and crush one another. Then Jatasura's son, carless and driverless, wrathfully struck Ghatotkacha, in that battle, with his fists. Thus struck, Ghatotkacha trembled like a mountain with its trees and creepers and grass at the time of an earthquake. Then Bhimasena's son, mad with rage, raising his own foe-slaying arm that resembled a spiked mace, dealt a severe blow on Jatasura's son. Crushing him then in rage, Hidimva's son quickly threw him down, and seizing him with his two arms he began to press him with great force upon the earth. Then Jatasura's son freeing himself from Ghatotkacha, rose up and assailed Ghatotkacha with great impetuosity. Alamvusha also, dragging and throwing down the Rakshasa Ghatotkacha, in that battle, began to crush him in rage on the surface of the earth. The battle then that took place between those two roaring and gigantic warriors, viz., Ghatotkacha and Alamvusha, became exceedingly fierce and made the hair stand on end. Endeavouring to prevail over each other by means of their powers of illusion, those two proud warriors, endued with great energy, fought with each other like Indra and Virochana's son.
+
+Becoming fire and ocean, and, once more, Garuda and Takshaka, and once again, a cloud and a tempest, and then thunder and a large mountain, and once again, an elephant and then Rahu and the sun, they thus displayed a hundred different kinds of illusion, solicitous of destroying each other. Indeed, Alamvusha and Ghatotkacha fought most wonderfully, striking each other with spiked clubs and maces and lances and mallets and axes and short clubs and mountain-cliffs. Riding on horseback or on elephants, on foot or on car, those foremost of Rakshasas, both endued with large powers of illusion, fought with each other in battle. Then Ghatotkacha, O king, desiring to slay Alamvusha, roared aloft in rage and then alighted with great quickness like a hawk. Seizing then that gigantic prince of Rakshasas, viz., Alamvusha, who thus struggled with him, he pressed him down on the earth, like Vishnu slaying (the Asura) Maya in battle. Taking a scimitar of wonderful appearance, Ghatotkacha, of immeasurable prowess, then cut off from his trunk, O king, his fierce and mighty foe's terrible head that was still uttering awful roars. Seizing that blood-dyed head by the hair, Ghatotkacha quickly proceeded towards Duryodhana's car. Approaching (the Kuru king), the mighty-armed Rakshasa, smiling the while, threw upon Duryodhana's car that head with frightful face and hair.
+
+Uttering then a fierce roar, deep as that of the clouds in the season of rains, he addressed Duryodhana, O king, and said, 'This thy ally is now slain, he, that is, whose prowess thou hadst beheld!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,11 +67,6 @@ _धृतराष्ट्रने पूछा—_ संजय! आधी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-What aspect did that fierce Rakshasa then present? What kind of car did he ride, and what was the nature of his steeds and what of his weapons? What was the size of his steeds, of the standard of his car, and of his bow? What was the kind of armour he wore, and what head-gear had he on?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशं चाभवद् रूपं तस्य घोरस्य रक्षसः।  
@@ -87,9 +90,7 @@ What aspect did that fierce Rakshasa then present? What kind of car did he ride,
 
 <details><summary>Ganguli</summary>
 
-Asked by me, describe all this, for thou art skilled in narration, O Sanjaya!'
-
-"Sanjaya said, 'Of blood-red eyes, Ghatotkacha was of gigantic form.
+Thou shalt see the slaughter of Karna again, and then thy own.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,11 +168,6 @@ _संजयने कहा—_ राजन्! घटोत्कचका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-His face was of the hue of copper. His belly was low and sunken. The bristles on his body all pointed upwards. His head was green. His ears were like arrows. His cheek-bones were high. His mouth was large, extending from ear to ear. His teeth were keen, and four of these were high and pointed. His tongue and lips were very long and of a coppery hue.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदीर्घताम्रजिह्वोष्ठो लम्बभ्रूः स्थूलनासिकः ।  
@@ -223,11 +219,6 @@ His face was of the hue of copper. His belly was low and sunken. The bristles on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-His brows were long-extending. His nose was thick. His body was blue, and neck red. Tall as a hill, he was terrible to behold. Of gigantic frame, gigantic arms, and gigantic head, he was endued with great might. Ugly and of hard limbs, the hair on his head was tied upwards in a frightful shape. His hips were large and his navel was deep. Of gigantic frame, the circumference of his body, however, was not great. The ornaments on his arms were proportionate.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थूलस्फिग्गूढनाभिश्च शिथिलोपचयो महान् ।  
@@ -253,11 +244,6 @@ His brows were long-extending. His nose was thick. His body was blue, and neck r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Possessed of great powers of illusion, he was decked also in Angadas. He wore a cuirass on his breast like a circle of fire on the breast of a mountain. On his head was a bright and beautiful diadem made of gold, with every part proportionate and beautiful, and looking like an arch. His ear-rings were bright as the morning sun, and his garlands were made of gold and exceedingly bright. He had on his body a gigantic armour of brass of great effulgence.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,9 +274,7 @@ Possessed of great powers of illusion, he was decked also in Angadas. He wore a 
 
 <details><summary>Ganguli</summary>
 
-His car was decked with a hundred tinkling bells, and on his standard waved numerous blood-red banners.
-
-Of prodigious proportions, and of the measure of a nalwa, that car was covered with bear-skins. Equipped with all kinds of mighty weapons, it possessed a tall standard and was adorned with garlands, having eight wheels, and its clatter resembled the roar of the clouds.
+One that is observant of these three, viz., morality, profit and pleasure, should never see with empty hands a king, a Brahmana, or a woman.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +303,11 @@ Of prodigious proportions, and of the measure of a nalwa, that car was covered w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Live cheerfully till that time when I slay Karna.' Having said these words, he then, O king, proceeded towards Karna, shooting hundreds of keen arrows upon the head of Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंकिणीशतनिर्घोषं रक्तध्वजपताकिनम् ॥ ११ ॥  
@@ -344,11 +333,6 @@ Of prodigious proportions, and of the measure of a nalwa, that car was covered w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-His steeds were like infuriated elephants, and possessed of red eyes; of terrible aspect, they were variegated in hue, and endued with great speed and might.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,11 +365,6 @@ His steeds were like infuriated elephants, and possessed of red eyes; of terribl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Above all fatigue, and adorned with long manes and neighing repeatedly, they bore that hero to battle.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तमातङ्गसंकाशा लोहिताक्षा विभीषणाः ॥ १३ ॥  
@@ -414,7 +393,7 @@ Above all fatigue, and adorned with long manes and neighing repeatedly, they bor
 
 <details><summary>Ganguli</summary>
 
-A Rakshasa of terrible eyes, fiery mouth, and blazing ear-rings, acted as his driver, holding the reins, bright as the rays of the sun, of his steeds in battle.
+The battle then that took place between that human warrior and that Rakshasa, was fierce and terrible, O king, and exceedingly wonderful.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,7 +430,7 @@ A Rakshasa of terrible eyes, fiery mouth, and blazing ear-rings, acted as his dr
 
 <details><summary>Ganguli</summary>
 
-With that driver he came to battle like Surya with his driver Aruna.
+"Dhritarashtra said, 'How, indeed, did that battle take place when at dead of night Vikartana's son, Karna, and the Rakshasa Ghatotkacha encountered each other? What aspect did that fierce Rakshasa then present? What kind of car did he ride, and what was the nature of his steeds and what of his weapons?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -486,7 +465,7 @@ With that driver he came to battle like Surya with his driver Aruna.
 
 <details><summary>Ganguli</summary>
 
-Looking like a high mountain encircled with a mighty cloud, a very tall standard, that touched the heavens, was set up on his car.
+What was the size of his steeds, of the standard of his car, and of his bow?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +532,11 @@ Looking like a high mountain encircled with a mighty cloud, a very tall standard
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What was the kind of armour he wore, and what head-gear had he on?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य विक्षिपतश्चापं रथे विष्टभ्य तिष्ठतः ॥ २० ॥  
@@ -581,7 +565,7 @@ Looking like a high mountain encircled with a mighty cloud, a very tall standard
 
 <details><summary>Ganguli</summary>
 
-A carnivorous and awful vulture of blood-red body perched on it.
+Asked by me, describe all this, for thou art skilled in narration, O Sanjaya!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,13 +645,6 @@ A carnivorous and awful vulture of blood-red body perched on it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-He came, forcibly drawing his bow whose twang resembled the thunder of Indra, and whose string was very hard, and which measured a dozen cubits in length and one cubit in breadth. Filling all the points of the compass with shafts of the measure of the Aksha of a car, the Rakshasa rushed against Karna on that night that was so destructive of heroes. Staying proudly on his car, as he stretched his bow, the twang that was heard resembled that sound of the roaring thunder.
-
-Frightened by him, O Bharata, all thy troops trembled like the surging waves of the ocean. Beholding that frightful Rakshasa of horrible eyes advancing against him, Radha's son, as if smiling, withstood him speedily. And Karna proceeded against the smiling Rakshasa, smiting him in return from a near point, like an elephant against an elephant or the leader of a bovine herd against the leader of another herd. The collision that took place between them, i.e., Karna and the Rakshasa, O king, became terrible and resembled that between Indra and Samvara.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,11 +781,6 @@ Frightened by him, O Bharata, all thy troops trembled like the surging waves of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Each taking a formidable bow of loud twang, struck and covered the other with powerful shafts.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तु विक्षतसर्वाङ्गौ रुधिरौघपरिप्लुतौ ॥ २९ ॥  
@@ -835,11 +807,6 @@ Each taking a formidable bow of loud twang, struck and covered the other with po
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-With straight shafts sped from bows drawn to their fullest stretch, they mangled each other, piercing their coats of mail made of brass.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ शराग्रविनुन्नाङ्गौ निर्भिन्दन्तौ परस्परम् ॥ ३० ॥  
@@ -865,11 +832,6 @@ With straight shafts sped from bows drawn to their fullest stretch, they mangled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-With darts of the measure of Akshas, and shafts also they continued to mangle each other, like a couple of tigers or of mighty elephants with their teeth or tusks.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -930,7 +892,7 @@ With darts of the measure of Akshas, and shafts also they continued to mangle ea
 
 <details><summary>Ganguli</summary>
 
-Piercing each other's body, aiming shafts at each other, scorching each other with clouds of arrows, they became incapable of being gazed at. With limbs pierced and mangled with shafts, and bathed in streams of blood, they looked like two hills of chalk with rivulets running down their breasts.
+"Sanjaya said, 'Of blood-red eyes, Ghatotkacha was of gigantic form. His face was of the hue of copper. His belly was low and sunken. The bristles on his body all pointed upwards. His head was green. His ears were like arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,11 +920,6 @@ Piercing each other's body, aiming shafts at each other, scorching each other wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Those two mighty car-warriors, both struggling vigorously, both with limbs pierced with keen-pointed shafts, and each mangling the other, failed, however to make each other tremble For a long time, that nocturnal combat between Karna and the Rakshasas in which both seemed to sport, making life itself the stake, continued equally. Aiming keen shafts and shooting them to the utmost measure of his might, the twang of Ghatotkacha's bow inspired both friends and foes with fear. At that time, O king, Karna could not prevail over Ghatotkacha. Seeing this, that foremost of all persons acquainted with weapons, invoked into existence celestial weapons. Beholding a celestial weapon aimed at him by Karna, Ghatotkacha, that foremost of Rakshasas invoked into existence his Rakshasa illusion.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,7 +949,7 @@ Those two mighty car-warriors, both struggling vigorously, both with limbs pierc
 
 <details><summary>Ganguli</summary>
 
-He was seen surrounded by a large force of terrible-looking Rakshasas, armed with lances, large rocks and hills and clubs.
+His cheek-bones were high. His mouth was large, extending from ear to ear. His teeth were keen, and four of these were high and pointed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1049,7 +1006,7 @@ He was seen surrounded by a large force of terrible-looking Rakshasas, armed wit
 
 <details><summary>Ganguli</summary>
 
-Beholding Ghatotkacha advancing with a mighty weapon uplifted (in his hands) like unto the Destroyer himself of all creatures armed with his fierce and fatal club, all the kings there were struck with fear. Terrified at the leonine roars uttered by Ghatotkacha, the elephants passed urine all the combatants trembled with fear.
+His tongue and lips were very long and of a coppery hue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1077,11 +1034,6 @@ Beholding Ghatotkacha advancing with a mighty weapon uplifted (in his hands) lik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Then there fell on all sides a thick rain of rocks and stones poured incessantly by the Rakshasas, who had, in consequence of midnight, became inspired with greater strength.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,7 +1063,7 @@ Then there fell on all sides a thick rain of rocks and stones poured incessantly
 
 <details><summary>Ganguli</summary>
 
-Iron wheels and Bhusundis, and darts, and lances and spears and Sataghnis and axes also began to fall incessantly. Beholding that fierce and terrible battle, all the kings, as also thy sons and the combatants, fled away in fear.
+His brows were long-extending.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1139,11 +1091,6 @@ Iron wheels and Bhusundis, and darts, and lances and spears and Sataghnis and ax
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Only one amongst them, viz., Karna, proud of the power of his weapons, and feeling a noble pride, trembled not.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1173,7 +1120,7 @@ Only one amongst them, viz., Karna, proud of the power of his weapons, and feeli
 
 <details><summary>Ganguli</summary>
 
-Indeed, with his shafts he destroyed that illusion invoked into existence by Ghatotkacha.
+His nose was thick.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1201,11 +1148,6 @@ Indeed, with his shafts he destroyed that illusion invoked into existence by Gha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Beholding his illusion dispelled, Ghatotkacha, filled with rage began to shoot deadly shafts from desire of slaying the Suta's son.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1235,7 +1177,7 @@ Beholding his illusion dispelled, Ghatotkacha, filled with rage began to shoot d
 
 <details><summary>Ganguli</summary>
 
-Those shafts, bathed in blood, piercing through Karna's body in that dreadful battle, entered the earth like angry snakes.
+His body was blue, and neck red.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1263,11 +1205,6 @@ Those shafts, bathed in blood, piercing through Karna's body in that dreadful ba
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Then the valiant son of the Suta, filled with rage and possessed of great lightness of hands, prevailing over Ghatotkacha, pierced the latter with ten shafts. Then Ghatotkacha, thus pierced by the Suta's son in his vital parts and feeling great pain, took up a celestial wheel having a thousand radii.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1297,7 +1234,7 @@ Then the valiant son of the Suta, filled with rage and possessed of great lightn
 
 <details><summary>Ganguli</summary>
 
-The edge of that wheel was sharp as a razor.
+Tall as a hill, he was terrible to behold.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1328,7 +1265,7 @@ The edge of that wheel was sharp as a razor.
 
 <details><summary>Ganguli</summary>
 
-Possessed of the splendour of the morning sun, and decked with jewels and gems, Bhimasena's son hurled that wheel at the son of Adhiratha, desirous of making an end of the latter.
+Of gigantic frame, gigantic arms, and gigantic head, he was endued with great might. Ugly and of hard limbs, the hair on his head was tied upwards in a frightful shape. His hips were large and his navel was deep. Of gigantic frame, the circumference of his body, however, was not great.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1356,11 +1293,6 @@ Possessed of the splendour of the morning sun, and decked with jewels and gems, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-That wheel, however, of great power and hurled also with great might, was cut off into pieces by Karna with his shafts, and fell down, baffled of its object, like the hopes and purposes of an unfortunate man.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1390,7 +1322,7 @@ That wheel, however, of great power and hurled also with great might, was cut of
 
 <details><summary>Ganguli</summary>
 
-Filled with rage upon beholding his wheel baffled, Ghatotkacha covered Karna with showers of shafts, like Rahu covering the sun.
+The ornaments on his arms were proportionate.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1419,11 +1351,6 @@ Filled with rage upon beholding his wheel baffled, Ghatotkacha covered Karna wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The Suta's son, however, endued with the prowess of Rudra or of Indra's younger brother or of Indra, fearlessly shrouded Ghatotkacha's car in a moment with winged arrows.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतपुत्रस्त्वसम्भ्रान्तो रुद्रोपेन्द्रेन्द्रविक्रमः ॥ ४९ ॥  
@@ -1449,6 +1376,11 @@ The Suta's son, however, endued with the prowess of Rudra or of Indra's younger 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great powers of illusion, he was decked also in Angadas. He wore a cuirass on his breast like a circle of fire on the breast of a mountain. On his head was a bright and beautiful diadem made of gold, with every part proportionate and beautiful, and looking like an arch. His ear-rings were bright as the morning sun, and his garlands were made of gold and exceedingly bright.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1476,6 +1408,11 @@ The Suta's son, however, endued with the prowess of Rudra or of Indra's younger 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had on his body a gigantic armour of brass of great effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षमुत्पत्य कालमेघ इवोन्नदन् ॥ ५१ ॥  
@@ -1501,6 +1438,13 @@ The Suta's son, however, endued with the prowess of Rudra or of Indra's younger 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His car was decked with a hundred tinkling bells, and on his standard waved numerous blood-red banners.
+
+Of prodigious proportions, and of the measure of a nalwa, that car was covered with bear-skins. Equipped with all kinds of mighty weapons, it possessed a tall standard and was adorned with garlands, having eight wheels, and its clatter resembled the roar of the clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1580,11 +1524,6 @@ The Suta's son, however, endued with the prowess of Rudra or of Indra's younger 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then Ghatotkacha, whirling a gold-decked mace, hurled it at Karna.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हयान्न रथं तस्य न ध्वजं न घटोत्कचम्॥५५॥  
@@ -1636,11 +1575,6 @@ Then Ghatotkacha, whirling a gold-decked mace, hurled it at Karna.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Karna, however, with his shafts, cutting it off, caused it to fall down.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1720,6 +1654,11 @@ Karna, however, with his shafts, cutting it off, caused it to fall down.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His steeds were like infuriated elephants, and possessed of red eyes; of terrible aspect, they were variegated in hue, and endued with great speed and might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्चापि महाकायः संछिन्नः शतधा रणे ॥ ६० ॥  
@@ -1772,6 +1711,11 @@ Karna, however, with his shafts, cutting it off, caused it to fall down.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Above all fatigue, and adorned with long manes and neighing repeatedly, they bore that hero to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्चापि महाकायः शतशीर्षः शतोदरः ॥ ६२ ॥  
@@ -1800,7 +1744,7 @@ Karna, however, with his shafts, cutting it off, caused it to fall down.
 
 <details><summary>Ganguli</summary>
 
-Then soaring into the sky and roaring deep like a mass of clouds, the gigantic Rakshasa poured from the welkin a perfect shower of trees.
+A Rakshasa of terrible eyes, fiery mouth, and blazing ear-rings, acted as his driver, holding the reins, bright as the rays of the sun, of his steeds in battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1828,6 +1772,11 @@ Then soaring into the sky and roaring deep like a mass of clouds, the gigantic R
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With that driver he came to battle like Surya with his driver Aruna. Looking like a high mountain encircled with a mighty cloud, a very tall standard, that touched the heavens, was set up on his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1886,6 +1835,11 @@ Then soaring into the sky and roaring deep like a mass of clouds, the gigantic R
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A carnivorous and awful vulture of blood-red body perched on it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राह वाक्यमसम्भ्रान्तः सूतपुत्रं विशाम्पते।  
@@ -1916,7 +1870,7 @@ Then soaring into the sky and roaring deep like a mass of clouds, the gigantic R
 
 <details><summary>Ganguli</summary>
 
-Then Karna pierced with his shafts Bhima's son in the sky, that Rakshasa acquainted with illusions, like the sun piercing with his rays a mass of clouds.
+He came, forcibly drawing his bow whose twang resembled the thunder of Indra, and whose string was very hard, and which measured a dozen cubits in length and one cubit in breadth. Filling all the points of the compass with shafts of the measure of the Aksha of a car, the Rakshasa rushed against Karna on that night that was so destructive of heroes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1948,11 +1902,6 @@ Then Karna pierced with his shafts Bhima's son in the sky, that Rakshasa acquain
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Slaying then all the steeds of Ghatotkacha, and cutting also his car into a hundred pieces, Karna began to pour upon him his arrows like a cloud pouring torrents of rain.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाक्षमात्रैरिषुभिरभ्यवर्षद् घटोत्कचः ।  
@@ -1979,11 +1928,6 @@ Slaying then all the steeds of Ghatotkacha, and cutting also his car into a hund
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-On Ghatotkacha's body there was not even two finger's breadth of space that was not pierced with Karna's shafts.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2069,6 +2013,11 @@ On Ghatotkacha's body there was not even two finger's breadth of space that was 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Staying proudly on his car, as he stretched his bow, the twang that was heard resembled that sound of the roaring thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सोऽस्त्रेण शैलेन्द्रो विक्षिप्तो वै व्यनश्यत।  
@@ -2148,6 +2097,11 @@ On Ghatotkacha's body there was not even two finger's breadth of space that was 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Frightened by him, O Bharata, all thy troops trembled like the surging waves of the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्य समरे भैमसेनिर्महाबलः ॥ ७८ ॥  
@@ -2177,7 +2131,13 @@ On Ghatotkacha's body there was not even two finger's breadth of space that was 
 
 <details><summary>Ganguli</summary>
 
-Soon the Rakshasa seemed to be like a porcupine with quills erect on his body. So completely was he shrouded with shafts that we could not in that battle, any longer see either the steeds or the car or the standard of Ghatotkacha or Ghatotkacha himself. Destroying then by his own weapon, the celestial weapon of Karna, Ghatotkacha, endued with the power of illusion, began to fight with the Suta's son, aided by his powers of illusion.
+Beholding that frightful Rakshasa of horrible eyes advancing against him, Radha's son, as if smiling, withstood him speedily. And Karna proceeded against the smiling Rakshasa, smiting him in return from a near point, like an elephant against an elephant or the leader of a bovine herd against the leader of another herd. The collision that took place between them, i.e., Karna and the Rakshasa, O king, became terrible and resembled that between Indra and Samvara. Each taking a formidable bow of loud twang, struck and covered the other with powerful shafts. With straight shafts sped from bows drawn to their fullest stretch, they mangled each other, piercing their coats of mail made of brass. With darts of the measure of Akshas, and shafts also they continued to mangle each other, like a couple of tigers or of mighty elephants with their teeth or tusks. Piercing each other's body, aiming shafts at each other, scorching each other with clouds of arrows, they became incapable of being gazed at. With limbs pierced and mangled with shafts, and bathed in streams of blood, they looked like two hills of chalk with rivulets running down their breasts.
+
+Those two mighty car-warriors, both struggling vigorously, both with limbs pierced with keen-pointed shafts, and each mangling the other, failed, however to make each other tremble For a long time, that nocturnal combat between Karna and the Rakshasas in which both seemed to sport, making life itself the stake, continued equally. Aiming keen shafts and shooting them to the utmost measure of his might, the twang of Ghatotkacha's bow inspired both friends and foes with fear. At that time, O king, Karna could not prevail over Ghatotkacha. Seeing this, that foremost of all persons acquainted with weapons, invoked into existence celestial weapons. Beholding a celestial weapon aimed at him by Karna, Ghatotkacha, that foremost of Rakshasas invoked into existence his Rakshasa illusion. He was seen surrounded by a large force of terrible-looking Rakshasas, armed with lances, large rocks and hills and clubs. Beholding Ghatotkacha advancing with a mighty weapon uplifted (in his hands) like unto the Destroyer himself of all creatures armed with his fierce and fatal club, all the kings there were struck with fear. Terrified at the leonine roars uttered by Ghatotkacha, the elephants passed urine all the combatants trembled with fear. Then there fell on all sides a thick rain of rocks and stones poured incessantly by the Rakshasas, who had, in consequence of midnight, became inspired with greater strength.
+
+Iron wheels and Bhusundis, and darts, and lances and spears and Sataghnis and axes also began to fall incessantly. Beholding that fierce and terrible battle, all the kings, as also thy sons and the combatants, fled away in fear. Only one amongst them, viz., Karna, proud of the power of his weapons, and feeling a noble pride, trembled not. Indeed, with his shafts he destroyed that illusion invoked into existence by Ghatotkacha. Beholding his illusion dispelled, Ghatotkacha, filled with rage began to shoot deadly shafts from desire of slaying the Suta's son. Those shafts, bathed in blood, piercing through Karna's body in that dreadful battle, entered the earth like angry snakes. Then the valiant son of the Suta, filled with rage and possessed of great lightness of hands, prevailing over Ghatotkacha, pierced the latter with ten shafts. Then Ghatotkacha, thus pierced by the Suta's son in his vital parts and feeling great pain, took up a celestial wheel having a thousand radii. The edge of that wheel was sharp as a razor. Possessed of the splendour of the morning sun, and decked with jewels and gems, Bhimasena's son hurled that wheel at the son of Adhiratha, desirous of making an end of the latter. That wheel, however, of great power and hurled also with great might, was cut off into pieces by Karna with his shafts, and fell down, baffled of its object, like the hopes and purposes of an unfortunate man.
+
+Filled with rage upon beholding his wheel baffled, Ghatotkacha covered Karna with showers of shafts, like Rahu covering the sun. The Suta's son, however, endued with the prowess of Rudra or of Indra's younger brother or of Indra, fearlessly shrouded Ghatotkacha's car in a moment with winged arrows. Then Ghatotkacha, whirling a gold-decked mace, hurled it at Karna. Karna, however, with his shafts, cutting it off, caused it to fall down. Then soaring into the sky and roaring deep like a mass of clouds, the gigantic Rakshasa poured from the welkin a perfect shower of trees. Then Karna pierced with his shafts Bhima's son in the sky, that Rakshasa acquainted with illusions, like the sun piercing with his rays a mass of clouds. Slaying then all the steeds of Ghatotkacha, and cutting also his car into a hundred pieces, Karna began to pour upon him his arrows like a cloud pouring torrents of rain. On Ghatotkacha's body there was not even two finger's breadth of space that was not pierced with Karna's shafts. Soon the Rakshasa seemed to be like a porcupine with quills erect on his body. So completely was he shrouded with shafts that we could not in that battle, any longer see either the steeds or the car or the standard of Ghatotkacha or Ghatotkacha himself. Destroying then by his own weapon, the celestial weapon of Karna, Ghatotkacha, endued with the power of illusion, began to fight with the Suta's son, aided by his powers of illusion.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2238,9 +2198,7 @@ Indeed, he began to fight with Karna, aided by his illusion and displaying the g
 
 The valiant Rakshasa, assuming many fierce and grim heads, began to devour the celestial weapons of the Suta's son. Soon again, the gigantic Rakshasa, with a hundred wounds on his body seemed to lie cheerlessly, as if dead, on the field. The Kaurava bulls then, regarding Ghatotkacha deed, uttered loud shouts (of joy). Soon, however, he was seen on all sides, careering in new forms. Once more, he was seen to assume a prodigious form, with a hundred heads and a hundred stomachs, and looking like the Mainaka mountain. Once again, becoming small about the measure of the thumb, he moved about transversely or soared aloft like the swelling surges of the sea. Tearing through the earth and rising on the surface, he dived again into the waters. Once seen here, he was next seen at a different place. Descending then from the welkin, he was seen standing, clad in mail, on a car decked with gold, having wandered through earth and sky and all the points of the compass, aided by his powers of illusion.
 
-Approaching then the vicinity of Karna's car, Ghatotkacha, with his ear-rings waving, fearlessly addressed the Suta's son, O monarch, and said, 'Wait a little, O Suta's son. Whither shalt thou go with life, avoiding me. I shall today, on the field of battle, quell thy desire of fight.' Having said those words, that Rakshasas, of cruel prowess and eyes red like copper in wrath, soared aloft into the sky and laughed aloud. Like a lion smiting a prince of elephants, he began to strike Karna, pouring upon him a shower of shafts, each of the measure the Aksha, of a car. Indeed, he poured that arrowy shower upon Karna, that bull among car-warriors, like a cloud pouring torrents of rain on a mountain, Karna destroyed that shower of arrows from a distance. Beholding his illusion destroyed by Karna, O bull of Bharata's race, Ghatotkacha once more created an illusion and made himself invisible. He became a high mountain with many summits and abounding with tall trees. And from that mountain incessantly issued streams of lances and spears and swords and clubs. Seeing that mountain, which resembled a mighty mass of antimony, with its streams of fierce weapons, on the welkin, Karna was not at all agitated. Smiling the while, Karna invoked into existence a celestial weapon. Cut off with that weapon, that huge mountain was destroyed. Then he fierce Ghatotkacha, becoming a blue cloud with a rainbow, in the welkin, began to pour upon the Suta's son a shower of stones.
-
-Vikartana's son, Karna, who was called also Vrisha, that foremost of all persons acquainted with weapons, aiming a Vayavya weapon, destroyed that dart-cloud. Then covering all the points of the compass with innumerable shafts, he destroyed a weapon that had been aimed at him by Ghatotkacha. The mighty son of Bhimasena then laughing loudly in that battle, once more invoked into existence an all-powerful illusion against the mighty car-warrior Karna. Once more beholding that foremost of warriors, viz., Ghatotkacha, fearlessly approaching him, surrounded by a large number of Rakshasas that resembled lions and tigers and infuriated elephants in prowess, some riding on elephants, some on cars, and some on horseback, all armed with diverse weapons and clad in diverse kinds of mail and diverse kinds of ornaments; in fact, beholding Ghatotkacha surrounded by those fierce Rakshasas like Vasava by the Maruts, the mighty bowman Karna began to battle with him fiercely.
+Approaching then the vicinity of Karna's car, Ghatotkacha, with his ear-rings waving, fearlessly addressed the Suta's son, O monarch, and said, 'Wait a little, O Suta's son. Whither shalt thou go with life, avoiding me. I shall today, on the field of battle, quell thy desire of fight.' Having said those words, that Rakshasas, of cruel prowess and eyes red like copper in wrath, soared aloft into the sky and laughed aloud. Like a lion smiting a prince of elephants, he began to strike Karna, pouring upon him a shower of shafts, each of the measure the Aksha, of a car.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2262,11 +2220,6 @@ Vikartana's son, Karna, who was called also Vrisha, that foremost of all persons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Then Ghatotkacha piercing Karna with five shafts, uttered a terrible roar frightening all the kings.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2290,7 +2243,9 @@ Then Ghatotkacha piercing Karna with five shafts, uttered a terrible roar fright
 
 <details><summary>Ganguli</summary>
 
-Once more shooting an Anjalika weapon, Ghatotkacha quickly cut off the bow of Karna's hand along with the arrowy shower the latter had shot.
+Indeed, he poured that arrowy shower upon Karna, that bull among car-warriors, like a cloud pouring torrents of rain on a mountain, Karna destroyed that shower of arrows from a distance. Beholding his illusion destroyed by Karna, O bull of Bharata's race, Ghatotkacha once more created an illusion and made himself invisible. He became a high mountain with many summits and abounding with tall trees. And from that mountain incessantly issued streams of lances and spears and swords and clubs. Seeing that mountain, which resembled a mighty mass of antimony, with its streams of fierce weapons, on the welkin, Karna was not at all agitated. Smiling the while, Karna invoked into existence a celestial weapon. Cut off with that weapon, that huge mountain was destroyed. Then he fierce Ghatotkacha, becoming a blue cloud with a rainbow, in the welkin, began to pour upon the Suta's son a shower of stones.
+
+Vikartana's son, Karna, who was called also Vrisha, that foremost of all persons acquainted with weapons, aiming a Vayavya weapon, destroyed that dart-cloud. Then covering all the points of the compass with innumerable shafts, he destroyed a weapon that had been aimed at him by Ghatotkacha. The mighty son of Bhimasena then laughing loudly in that battle, once more invoked into existence an all-powerful illusion against the mighty car-warrior Karna. Once more beholding that foremost of warriors, viz., Ghatotkacha, fearlessly approaching him, surrounded by a large number of Rakshasas that resembled lions and tigers and infuriated elephants in prowess, some riding on elephants, some on cars, and some on horseback, all armed with diverse weapons and clad in diverse kinds of mail and diverse kinds of ornaments; in fact, beholding Ghatotkacha surrounded by those fierce Rakshasas like Vasava by the Maruts, the mighty bowman Karna began to battle with him fiercely. Then Ghatotkacha piercing Karna with five shafts, uttered a terrible roar frightening all the kings. Once more shooting an Anjalika weapon, Ghatotkacha quickly cut off the bow of Karna's hand along with the arrowy shower the latter had shot.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2344,11 +2299,6 @@ Karna then taking out another bow that was strong and capable of bearing a great
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then Karna shot some foe-slaying shafts of golden wings at those sky-ranging Rakshasas.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णो महाराज प्रेषयामास सायकान्।  
@@ -2371,7 +2321,7 @@ Then Karna shot some foe-slaying shafts of golden wings at those sky-ranging Rak
 
 <details><summary>Ganguli</summary>
 
-Afflicted with those shafts, the large foes of broad chested Rakshasas looked agitated like a herd of wild elephants afflicted by a lion.
+Then Karna shot some foe-slaying shafts of golden wings at those sky-ranging Rakshasas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2393,6 +2343,11 @@ Afflicted with those shafts, the large foes of broad chested Rakshasas looked ag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted with those shafts, the large foes of broad chested Rakshasas looked agitated like a herd of wild elephants afflicted by a lion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2688,11 +2643,6 @@ The Suta's sort, that scorcher of foes, then began to shoot his shafts.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Indeed, O giver of honours, there is none else amongst all living creatures who can accomplish what Karna accomplished in that frightful battle.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्यं कर्तुमन्येन सर्वभूतेषु मानद।  
@@ -2712,6 +2662,11 @@ Indeed, O giver of honours, there is none else amongst all living creatures who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O giver of honours, there is none else amongst all living creatures who can accomplish what Karna accomplished in that frightful battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

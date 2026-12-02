@@ -44,8 +44,6 @@ title_full = "174 वसिष्ठजीके अद्भुत क्षम
 <details><summary>Ganguli</summary>
 
 (Chaitraratha Parva continued)
-
-"Vaisampayana continued, 'Hearing this, Arjuna said, 'O Gandharva, whence arose the hostility between Viswamitra and Vasishtha both of whom dwelt in a celestial hermitage? O, tell us all about it.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,11 +76,6 @@ _अर्जुनने पूछा—_ गन्धर्वराज! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"The Gandharva replied, 'O Partha, the story of Vasishtha is regarded as a Purana (legend) in all the three worlds. Listen to me as I recite it fully.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वासिष्ठमाख्यानं पुराणं परिचक्षते।  
@@ -105,7 +98,7 @@ _गन्धर्वने कहा—_ पार्थ! वसिष्ठ�
 
 <details><summary>Ganguli</summary>
 
-There was, in Kanyakuvja, O bull of Bharata's race, a great king of worldwide fame named Gadhi, the son of Kusika.
+"Vaisampayana said, 'That bull among the Bharatas, Arjuna, hearing these words of the Gandharva, was inspired with feelings of devotion and stood shes (???--JBH), killing deer and wild boars.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,7 +123,7 @@ There was, in Kanyakuvja, O bull of Bharata's race, a great king of worldwide fa
 
 <details><summary>Ganguli</summary>
 
-The virtuous Gadhi had a son named Viswamitra, that grinder of foes, possessing a large army and many animals and vehicles.
+Once on a time, while out in quest of deer, the king became weak with exertion and thirst.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,7 +152,7 @@ The virtuous Gadhi had a son named Viswamitra, that grinder of foes, possessing 
 
 <details><summary>Ganguli</summary>
 
-And Viswamitra, accompanied by his ministers, used to roam in quest of deer through the deep woods and over picturesque marascetic penances the propitious lord Vivaswat, by the help of Vasishtha's (ascetic power). And Samvarana, that bull among men with due rites took Tapati's hand on that mountain-breast which was resorted to by the celestials and the Gandharvas. The royal sage, with the permission of Vasishtha, desired to sport with his wife on that mountain. And the king caused Vasishtha, to be proclaimed his regent in his capital and kingdom, in the woods and gardens. And bidding farewell unto the monarch, Vasishtha left him and went away. Samvarana, who sported on that mountain like a celestial, sported with his wife in the woods and the under-woods on that mountain for twelve full years.
+The monarch arrived in that state at the asylum of Vasishtha, and the blessed and illustrious Rishi beholding him arrive, reverenced with his homage that best of men, king Viswamitra.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,7 +190,7 @@ And Viswamitra, accompanied by his ministers, used to roam in quest of deer thro
 
 <details><summary>Ganguli</summary>
 
-And, O best of the Bharatas, the god of a thousand eyes poured no rain for twelve years on the capital and on the kingdom of that monarch.
+And O Bharata, the Rishi saluted the monarch by offering him water to wash his face and feet with, and Arghya, and wild fruits, and clarified butter. For the illustrious Rishi had a cow yielding anything that was desired of her.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,7 +220,7 @@ And, O best of the Bharatas, the god of a thousand eyes poured no rain for twelv
 
 <details><summary>Ganguli</summary>
 
-Then, O chastiser of enemies, when that season of drought broke out, the people of that kingdom, as also the trees and lower animals began to die fast.
+When she was addressed, saying, 'O give',--she always yielded the article that was sought.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +252,11 @@ Then, O chastiser of enemies, when that season of drought broke out, the people 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she yielded various fruits and corn, wild or grown in gardens and fields, and milk, and many excellent nutritive viands full of six different kinds of juice (taste?) and like unto nectar itself, and various other kinds of enjoyable things, O Arjuna, of ambrosial taste for drinking and eating, and for licking and sucking, and also many precious gems and robes of various kinds. With these desirable objects in profusion the monarch was worshipped. And the king with his minister and troops became highly pleased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,7 +291,7 @@ Then, O chastiser of enemies, when that season of drought broke out, the people 
 
 <details><summary>Ganguli</summary>
 
-And during the continuance of that dreadful drought, not even a drop of dew fell from the skies and no corn grew.
+And the monarch wondered much, beholding that cow with six elevated limbs and the beautiful flanks and hips, and five limbs that were broad, and eyes prominent like those of the frog and beautiful in size, and high udders, and faultless make, and straight and uplifted ears, and handsome horns, and well-developed head and neck.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,11 +323,6 @@ And during the continuance of that dreadful drought, not even a drop of dew fell
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And the inhabitants in despair, and afflicted with the fear of hunger, left their homes and fled away in all directions.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मण्डूकनेत्रां स्वाकारां पीनोधसमनिन्दिताम् ।  
@@ -359,6 +352,11 @@ And the inhabitants in despair, and afflicted with the fear of hunger, left thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And, O prince, the son of Gadhi, gratified with everything and applauding the cow named Nandini, addressed the Rishi, saying, 'O Brahmana, O great Muni, give me thy Naridini in exchange for ten thousand kine, or my kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +388,11 @@ And the inhabitants in despair, and afflicted with the fear of hunger, left thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Enjoy thou my kingdom (giving me thy cow).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,7 +428,7 @@ And the inhabitants in despair, and afflicted with the fear of hunger, left thei
 
 <details><summary>Ganguli</summary>
 
-And the famished people of the capital and the country began to abandon their wives and children and grew reckless of one another. The people being afflicted with hunger, without a morsel of food and reduced to skeletons, the capital looked very much like the city of the king of the dead, full of only ghostly beings. On beholding the capital reduced to such a state, the illustrious and virtuous and best of Rishis, Vasishtha was resolved upon applying a remedy and brought back unto the city that tiger among kings, Samvarana, along with his wife, after the latter had passed so long a period in solitude and seclusion. After the king had entered his capital, things became as before, for, when that tiger among kings came back to his own, the god of a thousand eyes, the slayer of Asuras, poured rain in abundance and caused corn to grow. Revivified by the foremost of virtuous souls the capital and the country became animated with extreme joy.
+"Hearing these words of Viswamitra, Vasishtha said, 'O sinless one, this cow hath been kept by me for the sake of the gods, guests, and the Pitris, as also for my sacrifices. I cannot give Nandini in exchange for even thy kingdom.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +525,13 @@ _विश्वामित्रजी बोले—_ मैं क्षत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Viswamitra replied, 'I am a Kshatriya, but thou art a Brahmana devoted to asceticism and study. Is there any energy in Brahmanas who are peaceful and who have their souls under perfect command? When thou givest me not what I desire in exchange even for ten thousand cows, I will not abandon the practice of my order; I will take thy cow even by force!'
+
+"Vasishtha said, 'Thou art a Kshatriya endued with might of arms. Thou art a powerful monarch. O, do in haste what thou desirest; and stop not to consider its propriety.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलस्थश्चासि राजा च बाहुवीर्यश्च क्षत्रियः ॥ २० ॥  
@@ -557,9 +567,7 @@ _वसिष्ठजीने कहा—_ तुम सेनाके स�
 
 <details><summary>Ganguli</summary>
 
-The monarch, with his wife, Tapati, once more performed sacrifices for twelve years, like the lord Indra (god of rain) performing sacrifices with his wife, Sachi.'
-
-"The Gandharva continued, 'This, O Partha, is the history of Tapati of old, the daughter of Vivaswat. It is for her that thou art (called) Tapatya. King Samvarana begot upon Tapati a son named Kuru, who was the foremost of ascetics. Born in the race of Kuru, thou art, O Arjuna, to be called Tapatya.'"
+"The Gandharva continued, 'Thus addressed by Vasishtha, Viswamitra, O Partha, then forcibly seized Nandini, that cow (white) like the swan or the moon, and attempted to take her away, afflicting her with stripes and persecuting her otherwise.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -598,6 +606,11 @@ _गन्धर्व कहता है—_ अर्जुन! वसिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The innocent Nandini then began, O Partha, to low piteously, and approaching the illustrious Vasishtha stood before him with uplifted face.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हम्भायमाना कल्याणी वसिष्ठस्याथ नन्दिनी।  
@@ -630,6 +643,11 @@ _गन्धर्व कहता है—_ अर्जुन! वसिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though persecuted very cruelly, she refused to leave the Rishi's asylum.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,21 +686,9 @@ _वसिष्ठजी बोले—_ भद्रे! तुम बार-
 
 <details><summary>Ganguli</summary>
 
-(Chaitraratha Parva continued)
-
-"Vaisampayana said, 'That bull among the Bharatas, Arjuna, hearing these words of the Gandharva, was inspired with feelings of devotion and stood shes (???--JBH), killing deer and wild boars. Once on a time, while out in quest of deer, the king became weak with exertion and thirst. The monarch arrived in that state at the asylum of Vasishtha, and the blessed and illustrious Rishi beholding him arrive, reverenced with his homage that best of men, king Viswamitra. And O Bharata, the Rishi saluted the monarch by offering him water to wash his face and feet with, and Arghya, and wild fruits, and clarified butter. For the illustrious Rishi had a cow yielding anything that was desired of her. When she was addressed, saying, 'O give',--she always yielded the article that was sought. And she yielded various fruits and corn, wild or grown in gardens and fields, and milk, and many excellent nutritive viands full of six different kinds of juice (taste?) and like unto nectar itself, and various other kinds of enjoyable things, O Arjuna, of ambrosial taste for drinking and eating, and for licking and sucking, and also many precious gems and robes of various kinds. With these desirable objects in profusion the monarch was worshipped. And the king with his minister and troops became highly pleased. And the monarch wondered much, beholding that cow with six elevated limbs and the beautiful flanks and hips, and five limbs that were broad, and eyes prominent like those of the frog and beautiful in size, and high udders, and faultless make, and straight and uplifted ears, and handsome horns, and well-developed head and neck.
-
-"And, O prince, the son of Gadhi, gratified with everything and applauding the cow named Nandini, addressed the Rishi, saying, 'O Brahmana, O great Muni, give me thy Naridini in exchange for ten thousand kine, or my kingdom. Enjoy thou my kingdom (giving me thy cow).'
-
-"Hearing these words of Viswamitra, Vasishtha said, 'O sinless one, this cow hath been kept by me for the sake of the gods, guests, and the Pitris, as also for my sacrifices. I cannot give Nandini in exchange for even thy kingdom.' Viswamitra replied, 'I am a Kshatriya, but thou art a Brahmana devoted to asceticism and study. Is there any energy in Brahmanas who are peaceful and who have their souls under perfect command? When thou givest me not what I desire in exchange even for ten thousand cows, I will not abandon the practice of my order; I will take thy cow even by force!'
-
-"Vasishtha said, 'Thou art a Kshatriya endued with might of arms. Thou art a powerful monarch. O, do in haste what thou desirest; and stop not to consider its propriety.'
-
-"The Gandharva continued, 'Thus addressed by Vasishtha, Viswamitra, O Partha, then forcibly seized Nandini, that cow (white) like the swan or the moon, and attempted to take her away, afflicting her with stripes and persecuting her otherwise. The innocent Nandini then began, O Partha, to low piteously, and approaching the illustrious Vasishtha stood before him with uplifted face. Though persecuted very cruelly, she refused to leave the Rishi's asylum.'
-
 "Beholding her in that plight, Vasishtha said, 'O amiable one, thou art lowing repeatedly and I am hearing thy cries. But, O Nandini, even Viswamitra is taking thee away by force, what can I do in this matter, as I am a forgiving Brahmana?'
 
-"The Gandharva continued, 'Then, O bull in Bharata's race, Nandini, alarmed at the sight of Viswamitra's troops and terrified by Viswamitra himself, approached the Rishi still closer, and said, 'O illustrious one, why art thou so indifferent to my poor self afflicted with the stripes of the cruel troops of Viswamitra and crying so piteously as if I were masterless?' Hearing these words of the crying and persecuted Nandini, the great Rishi lost not his patience nor turned from his vow of forgiveness. He replied, 'The Kshatriya's might lies in physical strength, the Brahmana's in forgiveness. Because I cannot give up forgiveness, go thou, O Nandini, if thou choosest.' Nandini answered, 'Castest thou me away, O illustrious one, that thou sayest so?
+"The Gandharva continued, 'Then, O bull in Bharata's race, Nandini, alarmed at the sight of Viswamitra's troops and terrified by Viswamitra himself, approached the Rishi still closer, and said, 'O illustrious one, why art thou so indifferent to my poor self afflicted with the stripes of the cruel troops of Viswamitra and crying so piteously as if I were masterless?' Hearing these words of the crying and persecuted Nandini, the great Rishi lost not his patience nor turned from his vow of forgiveness. He replied, 'The Kshatriya's might lies in physical strength, the Brahmana's in forgiveness. Because I cannot give up forgiveness, go thou, O Nandini, if thou choosest.' Nandini answered, 'Castest thou me away, O illustrious one, that thou sayest so? If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.' Vasishtha said, 'O blessed one, I do not cast thee off!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +785,11 @@ _गन्धर्व कहता है—_ अर्जुन! नन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stay if thou canst!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां बलं तेजो ब्राह्मणानां क्षमा बलम्।  
@@ -829,6 +840,11 @@ _नन्दिनीने कहा—_ भगवन्! क्या आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, yonder is thy calf, tied with a stout cord, and even now being weakened by it!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वां त्यजामि कल्याणि स्थीयतां यदि शक्यते।  
@@ -861,6 +877,11 @@ _वसिष्ठजी बोले—_ कल्याणि! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Then the cow of Vasishtha, hearing the word stay, raised her head and neck upward, and became terrible to behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थीयतामिति तच्छ्रुत्वा वसिष्ठस्य पयस्विनी।  
@@ -890,7 +911,7 @@ _गन्धर्व कहता है—_ अर्जुन! ‘यही�
 
 <details><summary>Ganguli</summary>
 
-If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.'
+With eyes red with rage and lowing repeatedly, she then attacked Viswamitra's troops on all sides.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +934,11 @@ If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with their stripes and running hither and thither with those red eyes of hers, her wrath increased. Blazing with rage, she soon became terrible to behold like unto the sun in his midday glory. And from her tail she began to rain showers of burning coals all around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कशाग्रदण्डाभिहता काल्यमाना ततस्ततः ।  
@@ -934,6 +960,11 @@ If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some moments after, from her tail she brought forth an army of Palhavas, and from her udders, an army of Dravidas and Sakas; and from her womb, an army of Yavanas, and from her dung, an army of Savaras; and from her urine, an army of Kanchis; and from her sides, an army of Savaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -996,6 +1027,11 @@ If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from the froth of her mouth came out hosts of Paundras and Kiratas, Yavanas and Sinhalas, and the barbarous tribes of Khasas and Chivukas and Pulindas and Chinas and Hunas with Keralas, and numerous other Mlechchhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिबुकांश्च पुलिन्दांश्च चीनान् हूणान् सकेरलान्।  
@@ -1017,6 +1053,11 @@ If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that vast army of Mlechchhas in various uniforms, and armed with various weapons, as soon as it sprang into life, deploying in the very sight of Viswamitra, attacked that monarch's soldiers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1040,6 +1081,11 @@ If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so numerous was that Mlechchha host that each particular soldier of Viswamitra was attacked by a band of six or seven of their enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रवर्षेण महता वध्यमानं बलं तदा।  
@@ -1062,7 +1108,7 @@ If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.'
 
 <details><summary>Ganguli</summary>
 
-Vasishtha said, 'O blessed one, I do not cast thee off!
+Assailed with a mighty shower of weapons, Viswamitra's troops broke and fled, panic-stricken, in all directions, before his very eyes. But, O bull in Bharata's race, the troops of Vasishtha, though excited with wrath, took not the life of any of Viswamitra's troops.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1125,13 +1171,6 @@ Vasishtha said, 'O blessed one, I do not cast thee off!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Stay if thou canst! O, yonder is thy calf, tied with a stout cord, and even now being weakened by it!'
-
-"The Gandharva continued, 'Then the cow of Vasishtha, hearing the word stay, raised her head and neck upward, and became terrible to behold. With eyes red with rage and lowing repeatedly, she then attacked Viswamitra's troops on all sides. Afflicted with their stripes and running hither and thither with those red eyes of hers, her wrath increased. Blazing with rage, she soon became terrible to behold like unto the sun in his midday glory. And from her tail she began to rain showers of burning coals all around. And some moments after, from her tail she brought forth an army of Palhavas, and from her udders, an army of Dravidas and Sakas; and from her womb, an army of Yavanas, and from her dung, an army of Savaras; and from her urine, an army of Kanchis; and from her sides, an army of Savaras. And from the froth of her mouth came out hosts of Paundras and Kiratas, Yavanas and Sinhalas, and the barbarous tribes of Khasas and Chivukas and Pulindas and Chinas and Hunas with Keralas, and numerous other Mlechchhas. And that vast army of Mlechchhas in various uniforms, and armed with various weapons, as soon as it sprang into life, deploying in the very sight of Viswamitra, attacked that monarch's soldiers. And so numerous was that Mlechchha host that each particular soldier of Viswamitra was attacked by a band of six or seven of their enemies. Assailed with a mighty shower of weapons, Viswamitra's troops broke and fled, panic-stricken, in all directions, before his very eyes. But, O bull in Bharata's race, the troops of Vasishtha, though excited with wrath, took not the life of any of Viswamitra's troops.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

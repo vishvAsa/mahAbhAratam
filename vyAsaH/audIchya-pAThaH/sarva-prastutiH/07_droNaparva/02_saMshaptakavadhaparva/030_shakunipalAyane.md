@@ -418,11 +418,7 @@ Sakuni also, conversant with a hundred different kinds of illusions, seeing his 
 
 <details><summary>Ganguli</summary>
 
-Then clubs, and iron balls, and rocks and Sataghnis and darts, and maces, and spiked bludgeons, and scimitars, and lances, mallets, axes, and Kampanas, and swords, and nails, and short clubs, and battle-axes, and razors, and arrows with sharp broad heads, and Nalikas, and calf-tooth headed shafts, and arrows having bony heads and discs and snake-headed shafts, and spears, and diverse other kinds of weapons, fell upon Arjuna from all sides. And asses, and camels, and buffaloes, and tigers, and lions, and deer, and leopards, and bears, and wolves and vultures, and monkeys, and various reptiles, and diverse cannibals, and swarms of crows, all hungry, and excited with rage, ran towards Arjuna. Then Dhananjaya, the son of Kunti, that hero conversant with celestial weapons, shooting clouds of arrows, assailed them all. And assailed by that hero with those excellent and strong shafts, they uttered loud cries and fell down deprived of life. Then a thick darkness appeared and covered Arjuna's car, and from within that gloom harsh voices rebuked Arjuna. The latter, however, by means of the weapons called Jyotishka, dispelled that thick and awful darkness.
-
-When that darkness was dispelled frightful waves of water appeared. For drying up those waters, Arjuna applied the weapon called Aditya. And in consequence of that weapon, the waters were almost dried up. These diverse illusions, repeatedly created by Sauvala, Arjuna destroyed speedily by means of the force of his weapons, laughing the while. Upon all his illusions being destroyed, afflicted with Arjuna's shafts and unmanned by fear, Sakuni fled away, aided by his fleet, steeds, like a vulgar wretch. Then Arjuna, acquainted with all weapons, showing his enemies the exceeding lightness of his hands, showered upon the Kaurava host clouds of arrows. That host of thy son, thus slaughtered by Partha, became divided into two streams like the current of Ganga when impeded by a mountain. And one of those streams, O bull among men, proceeded towards Drona, and the other with loud cries, proceeded towards Duryodhana. Then a thick dust arose and covered all the troops. We could not then see Arjuna. Only the twang of Gandivas was heard by us from off the field. Indeed, the twang of Gandiva was heard, rising above the blare of conchs and the beat of drums and the noise of other instruments. Then on the southern part of the field took place a fierce battle between many foremost warriors on the one side and Arjuna on the other. I, however, followed Drona. The various divisions of Yudhishthira's force smote the foe on every part of the field.
-
-The diverse divisions of thy son, O Bharata, Arjuna smote, even as the wind in the summer season destroys masses of clouds in the welkin. Indeed, as Arjuna came, scattering clouds of arrows, like Vasava pouring thick showers of rain, there was none in thy army who could resist that great fierce bowman, that tiger among men. Struck by Partha, thy warriors were in great pain. They fled away, and in flying killed many among their own number.
+Then clubs, and iron balls, and rocks and Sataghnis and darts, and maces, and spiked bludgeons, and scimitars, and lances, mallets, axes, and Kampanas, and swords, and nails, and short clubs, and battle-axes, and razors, and arrows with sharp broad heads, and Nalikas, and calf-tooth headed shafts, and arrows having bony heads and discs and snake-headed shafts, and spears, and diverse other kinds of weapons, fell upon Arjuna from all sides.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,7 +456,7 @@ The diverse divisions of thy son, O Bharata, Arjuna smote, even as the wind in t
 
 <details><summary>Ganguli</summary>
 
-The arrows shot by Arjuna, winged Kanka feathers and capable of penetrating into every body, fell covering all sides, like flights of locusts. Piercing steeds and car-warriors and elephants and foot-soldiers, O sire, like snakes through ant-hills, those shafts entered the earth. Arjuna never shot arrows, at any elephant, steed or man.
+And asses, and camels, and buffaloes, and tigers, and lions, and deer, and leopards, and bears, and wolves and vultures, and monkeys, and various reptiles, and diverse cannibals, and swarms of crows, all hungry, and excited with rage, ran towards Arjuna.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,11 +488,7 @@ The arrows shot by Arjuna, winged Kanka feathers and capable of penetrating into
 
 <details><summary>Ganguli</summary>
 
-Struck with only one arrow, each of these, severely afflicted, fell down deprived of life. With slain men and elephant and shaft-struck steeds lying all about, and echoing with yells of dogs and jackals, the field of battle presented a variegated and awful sight. Pained with arrows, sire forsook son, and friend forsook friend and son forsook sire. Indeed, every one was intent upon protecting his own self. Struck with Partha's shafts, many warriors abandoned the very animals that bore them.'"
-
-"Dhritarashtra said, 'When those divisions (of mine), O Sanjaya, were broken and routed, and all of you retreated quickly from the field, what became the state of your minds? The rallying of ranks when broken and flying away without beholding a spot whereon to stand, is always exceedingly difficult. Tell me all about it, O Sanjaya!'
-
-"Sanjaya said, [Although thy troops were broken], yet, O monarch, many foremost of heroes in the world, inspired by the desire of doing good to thy son and of maintaining their own reputation, followed Drona.
+Then Dhananjaya, the son of Kunti, that hero conversant with celestial weapons, shooting clouds of arrows, assailed them all.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +511,11 @@ Struck with only one arrow, each of these, severely afflicted, fell down deprive
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And assailed by that hero with those excellent and strong shafts, they uttered loud cries and fell down deprived of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हन्यमानाः शूरेण प्रवरैः सायकैर्दृढैः।  
@@ -538,6 +535,11 @@ Struck with only one arrow, each of these, severely afflicted, fell down deprive
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then a thick darkness appeared and covered Arjuna's car, and from within that gloom harsh voices rebuked Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +567,13 @@ Struck with only one arrow, each of these, severely afflicted, fell down deprive
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The latter, however, by means of the weapons called Jyotishka, dispelled that thick and awful darkness.
+
+When that darkness was dispelled frightful waves of water appeared.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तमो भैरवं घोरं भयकर्तृ महाहवे।  
@@ -585,6 +594,11 @@ Struck with only one arrow, each of these, severely afflicted, fell down deprive
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For drying up those waters, Arjuna applied the weapon called Aditya. And in consequence of that weapon, the waters were almost dried up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,7 +629,7 @@ Struck with only one arrow, each of these, severely afflicted, fell down deprive
 
 <details><summary>Ganguli</summary>
 
-In that dreadful pass, they fearlessly followed their commander, achieving meritorious feats against the Pandava troops with weapons upraised, and Yudhishthira within accessible distance.
+These diverse illusions, repeatedly created by Sauvala, Arjuna destroyed speedily by means of the force of his weapons, laughing the while.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +657,11 @@ In that dreadful pass, they fearlessly followed their commander, achieving merit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon all his illusions being destroyed, afflicted with Arjuna's shafts and unmanned by fear, Sakuni fled away, aided by his fleet, steeds, like a vulgar wretch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,7 +691,7 @@ In that dreadful pass, they fearlessly followed their commander, achieving merit
 
 <details><summary>Ganguli</summary>
 
-Taking advantage of an error of Bhimasena of great energy and of heroic Satyaki and Dhrishtadyumna, O monarch, the Kuru leaders fell upon the Pandava Army.
+Then Arjuna, acquainted with all weapons, showing his enemies the exceeding lightness of his hands, showered upon the Kaurava host clouds of arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,6 +719,11 @@ Taking advantage of an error of Bhimasena of great energy and of heroic Satyaki 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That host of thy son, thus slaughtered by Partha, became divided into two streams like the current of Ganga when impeded by a mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,7 +753,7 @@ Taking advantage of an error of Bhimasena of great energy and of heroic Satyaki 
 
 <details><summary>Ganguli</summary>
 
-The Panchalas urged their troops, saying, 'Drona, Drona!'
+And one of those streams, O bull among men, proceeded towards Drona, and the other with loud cries, proceeded towards Duryodhana.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -757,11 +781,6 @@ The Panchalas urged their troops, saying, 'Drona, Drona!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thy sons, however, urged all the Kurus, saying, 'Let not Drona be slain. Let not Drona be slain!' One side saying, 'Slay Drona', 'Slay Drona,' and the other saying, 'Let not Drona be slain, 'Let not Drona be slain,' the Kurus and the Pandavas seemed to gamble, making Drona their stake.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,7 +815,7 @@ Thy sons, however, urged all the Kurus, saying, 'Let not Drona be slain. Let not
 
 <details><summary>Ganguli</summary>
 
-Dhrishtadyumna, the prince of the Panchalas, proceeded to the side of all those Panchala car-warriors whom Drona sought to crush.
+Then a thick dust arose and covered all the troops.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -824,6 +843,11 @@ Dhrishtadyumna, the prince of the Panchalas, proceeded to the side of all those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We could not then see Arjuna. Only the twang of Gandivas was heard by us from off the field. Indeed, the twang of Gandiva was heard, rising above the blare of conchs and the beat of drums and the noise of other instruments. Then on the southern part of the field took place a fierce battle between many foremost warriors on the one side and Arjuna on the other. I, however, followed Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,7 +878,9 @@ Dhrishtadyumna, the prince of the Panchalas, proceeded to the side of all those 
 
 <details><summary>Ganguli</summary>
 
-Thus no rule was observed as to the antagonist one night select for battling with him. The strife became dreadful.
+The various divisions of Yudhishthira's force smote the foe on every part of the field.
+
+The diverse divisions of thy son, O Bharata, Arjuna smote, even as the wind in the summer season destroys masses of clouds in the welkin.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,7 +914,7 @@ Thus no rule was observed as to the antagonist one night select for battling wit
 
 <details><summary>Ganguli</summary>
 
-Heroes encountered heroes, uttering loud shouts Their foes could not make the Pandavas tremble. On the other hand, recollecting all their woes, the latter made the ranks of their enemies tremble. Though possessed of modesty, yet excited with rage and vindictiveness, and urged by energy and might, they approached that dreadful battle, reckless of their very lives for slaying Drona. That encounter of heroes of immeasurable energy, sporting in fierce battle making life itself the stake, resembled the collision of iron against adamant. The oldest men even could not recollect whether they had seen or heard of a battle as fierce as that which took place on this occasion. The earth in that encounter, marked with great carnage and afflicted with the weight of that vast host, began to tremble. The awful noise made by the Kuru army agitated and tossed by the foe, paralysing the very welkin, penetrated into the midst of even the Pandava host. Then Drona, coming upon the Pandava divisions by thousands, and careering over the field, broke them by means of his whetted shafts. When these were being thus crushed by Drona of wonderful achievements, Dhrishtadyumna, the generalissimo of the Pandava host, filled with rage himself checked Drona.
+Indeed, as Arjuna came, scattering clouds of arrows, like Vasava pouring thick showers of rain, there was none in thy army who could resist that great fierce bowman, that tiger among men.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -917,6 +943,11 @@ Heroes encountered heroes, uttering loud shouts Their foes could not make the Pa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck by Partha, thy warriors were in great pain. They fled away, and in flying killed many among their own number.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हन्यमानाः पार्थेन त्वदीया व्यथिता भृशम्।  
@@ -939,7 +970,7 @@ Heroes encountered heroes, uttering loud shouts Their foes could not make the Pa
 
 <details><summary>Ganguli</summary>
 
-The encounter that we beheld between Drona and the prince of the Panchalas was highly wonderful.
+The arrows shot by Arjuna, winged Kanka feathers and capable of penetrating into every body, fell covering all sides, like flights of locusts. Piercing steeds and car-warriors and elephants and foot-soldiers, O sire, like snakes through ant-hills, those shafts entered the earth. Arjuna never shot arrows, at any elephant, steed or man.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -962,6 +993,11 @@ The encounter that we beheld between Drona and the prince of the Panchalas was h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck with only one arrow, each of these, severely afflicted, fell down deprived of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुरगं रथिनं नागं पदातिमपि मारिष।  
@@ -981,6 +1017,11 @@ The encounter that we beheld between Drona and the prince of the Panchalas was h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With slain men and elephant and shaft-struck steeds lying all about, and echoing with yells of dogs and jackals, the field of battle presented a variegated and awful sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,13 +1047,7 @@ The encounter that we beheld between Drona and the prince of the Panchalas was h
 
 <details><summary>Ganguli</summary>
 
-It is my firm conviction that it has no parallel. [^g7_7_29_2_n1] [^g7_7_29_2_n2]
-
-[^g7_7_29_2_n1]: The Bengal reading Samprapte is vicious. The Bombay reading Sambhrante is evidently correct.
-
-[^g7_7_29_2_n2]: I render 5 a little freely, and expand it slightly to make the sense clear.
-
-"Then Nila, resembling a veritable fire, his arrows constituting its sparks and his bow its flame, began to consume the Kuru ranks, like a conflagration consuming heaps of dry grass. The valiant son of Drona, who from before had been desirous of an encounter with him, smilingly addressed Nila as the latter came consuming the troops, and said unto him these polite words, 'O Nila, what dost thou gain by consuming so many common soldiers with thy arrowy flames? Fight with my unaided self, and filled with rage, strike me.' Thus addressed, Nila, the brightness of whose face resembled the splendour of a full-blown lotus, pierced Aswatthaman, whose body resembled an assemblage of lotuses and whose eyes were like lotus-petals with his shafts. Deeply and suddenly pierced by Nila, Drona's son with three broad-headed arrows, cut off his antagonist's bow and standard and umbrella. Quickly jumping down from his car, Nila, then, with a shield and an excellent sword, desired to sever from Aswatthaman's trunk his head like a bird (bearing away its prey in its talons). Drona's son, however, O sinless one, by means of a bearded arrow, cut off, from his antagonist's trunk, his head graced with a beautiful nose and decked with excellent ear-rings, and which rested on elevated shoulders.
+Pained with arrows, sire forsook son, and friend forsook friend and son forsook sire. Indeed, every one was intent upon protecting his own self.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1046,9 +1081,7 @@ It is my firm conviction that it has no parallel. [^g7_7_29_2_n1] [^g7_7_29_2_n2
 
 <details><summary>Ganguli</summary>
 
-That hero, then, the brightness of whose face resembled the splendour of the full moon and whose eyes were like lotus-petals, whose stature was tall, and complexion like that of the lotus, thus slain, fell down on the earth. The Pandava host then, filled with great grief, began to tremble, when the Preceptor's son thus slew Nila of blazing energy. The great car-warriors of the Pandavas, O sire, all thought, 'Alas, how would Indra's son (Arjuna) be able to rescue us from the foe, when that mighty warrior is engaged on the southern part of the field in slaughtering the remnant of the Samsaptakas and the Narayana force?'" [^g7_7_29_3_n1]
-
-[^g7_7_29_3_n1]: The Bengal reading Purvabhilashi is better than Purvabhilbhashi. Between Nila and Aswatthaman existed a rivalry since some time.
+Struck with Partha's shafts, many warriors abandoned the very animals that bore them.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

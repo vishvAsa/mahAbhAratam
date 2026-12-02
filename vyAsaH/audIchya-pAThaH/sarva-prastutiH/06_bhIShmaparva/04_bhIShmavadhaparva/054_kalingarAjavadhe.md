@@ -3032,6 +3032,11 @@ With the might and prowess of thy arms, by thee alone, hath been crushed the ver
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, the long-armed grandson of Sini, that chastiser of foes, quickly getting upon his car, embraced the son of Pandu. And then that mighty car-warrior, coming back to his own car, began to slay thy troops excited with rage and strengthening (the hands of) Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वरथमास्थाय पुनरेव महारथः।  

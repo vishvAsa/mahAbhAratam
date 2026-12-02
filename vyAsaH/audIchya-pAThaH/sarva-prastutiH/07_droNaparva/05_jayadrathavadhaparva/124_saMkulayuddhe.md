@@ -54,11 +54,6 @@ _धृतराष्ट्रने पूछा—_ संजय! क्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Of prowess incapable of being baffled, and endued with might equal to that of Sakra himself, alone he achieved feats in battle like the great Indra amidst the Danavas!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको हि समरे कर्म कृतवान् सत्यविक्रमः।  
@@ -78,11 +73,6 @@ Of prowess incapable of being baffled, and endued with might equal to that of Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Or, perhaps, the track by which Satyaki proceeded was empty?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,11 +120,6 @@ Or, perhaps, the track by which Satyaki proceeded was empty?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Alas, possessed of true prowess, alone he hath crushed numberless warriors!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रद्धेयमचिन्त्यं च कर्म तस्य महात्मनः।  
@@ -154,11 +139,6 @@ Alas, possessed of true prowess, alone he hath crushed numberless warriors!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Tell me, O Sanjaya, how the grandson of Sini, alone as he was, passed through that vast force struggling with him in battle?'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,11 +165,6 @@ Tell me, O Sanjaya, how the grandson of Sini, alone as he was, passed through th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Sanjaya said, 'O king, the fierce exertions and the uproar made by thy host which abounded with cars and elephants and steeds and foot-soldiers, resembled what is seen at the end of the yuga.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,11 +211,6 @@ _संजयने कहा—_ राजन्! रथ, हाथी, घो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O giver of honours, when thy assembled host was (daily) mustered, it seemed to me that another assemblage like that of thy army had never been on earth.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूतेषु समूहेषु तव सैन्यस्य मानद।  
@@ -260,11 +230,6 @@ O giver of honours, when thy assembled host was (daily) mustered, it seemed to m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The gods and the Charanas, who came there said, 'This muster will be the last of its kind on earth.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,11 +251,6 @@ The gods and the Charanas, who came there said, 'This muster will be the last of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Indeed, O king, never had such an array been formed before as that which was formed by Drona on the day of Jayadratha's slaughter. The uproar made by those vast bodies of soldiers rushing at one another in battle resembled that of the ocean itself lashed into fury by the tempest.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च वै तादृशो व्यूह आसीत्‌ कश्चिद् विशाम्पते।  
@@ -310,11 +270,6 @@ Indeed, O king, never had such an array been formed before as that which was for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-In that host of thine, as also in that of the Pandavas, there were hundreds and thousands of kings, O best of men.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,11 +316,6 @@ In that host of thine, as also in that of the Pandavas, there were hundreds and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The noise made by those angry heroes of fierce deeds while engaged in battle was tremendous and made the hair-stand on end.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,11 +377,6 @@ The noise made by those angry heroes of fierce deeds while engaged in battle was
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then Bhimasena and Dhrishtadyumna, O sire, and Nakula and Sahadeva and king Yudhishthira the Just, loudly shouted, 'Come, Strike, Rush!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाक्रन्दद् भीमसेनो धृष्टद्युम्नश्च मारिष।  
@@ -452,11 +397,6 @@ Then Bhimasena and Dhrishtadyumna, O sire, and Nakula and Sahadeva and king Yudh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The brave Madhava and Arjuna have entered the hostile army!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगच्छत प्रहरत द्रुतं विपरिधावत।  
@@ -476,11 +416,6 @@ The brave Madhava and Arjuna have entered the hostile army!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Do that quickly by which they may easily go to where Jayadratha's car is.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,11 +464,6 @@ Do that quickly by which they may easily go to where Jayadratha's car is.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Saying this, they urged their soldiers.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,11 +543,6 @@ Saying this, they urged their soldiers.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And they continued, 'If Satyaki and Arjuna be slain, Kurus will have achieved their objects, and ourselves shall be defeated. All of you, therefore, uniting together, quickly agitate this ocean-like army (of the foe) like impetuous winds agitating the deep.' The warriors, O king, thus urged by Bhimasena and the prince of the Panchalas, smothered the Kauravas, becoming reckless of their very lives. Endued with great energy, all of them, desiring death in battle, at the point or the edge of weapons in expectation of heaven, showed not the least regard for their lives in fighting for their friends. Similarly, thy warriors, O king, desirous of great renown, and nobly resolved upon battle, stood on the field, determined to fight. In that fierce and terrible battle, Satyaki having vanquished all the combatants proceeded towards Arjuna.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् सुतुमुले युद्धे वर्तमाने भयावहे ॥ २२ ॥  
@@ -669,11 +594,6 @@ And they continued, 'If Satyaki and Arjuna be slain, Kurus will have achieved th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The rays of the sun being reflected from the bright armour of the warriors, the combatants were obliged to withdraw their eyes from those.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,13 +652,6 @@ The rays of the sun being reflected from the bright armour of the warriors, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Duryodhana also, O king, penetrated the mighty host of the high-souled Pandavas vigorously struggling in battle. The encounter that took place between him on the one side and them on the other, was exceedingly fierce, and great was the carnage that occurred there on the occasion.'
-
-"Dhritarashtra said, 'When the Pandava host was thus proceeding to battle, Duryodhana, in penetrating it, must have been placed in great distress. I hope, he did not turn his back upon the field, O Suta! That encounter between one and the many in dreadful battle, the one, again, being a king, seems to me to have been very unequal. Besides, Duryodhana hath been brought up in great luxury, in wealth and possessions, he is a king of men.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा यातेषु सैन्येषु तथा कृच्छ्रगतः स्वयम् ॥ २६ ॥  
@@ -792,11 +705,6 @@ _धृतराष्ट्रने पूछा—_ सूत! जब इस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Alone encountering many, I hope he did not turn back from fight.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽत्यन्तसुखसंवृद्धो लक्ष्म्या लोकस्य चेश्वरः ॥ २८ ॥  
@@ -833,11 +741,6 @@ Alone encountering many, I hope he did not turn back from fight.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"Sanjaya said, 'Listen to me, O king, as I describe, O Bharata, that wonderful battle fought by thy son, that encounter between one and the many.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् संग्राममाश्चर्यं तव पुत्रस्य भारत ॥ २९ ॥  
@@ -865,11 +768,6 @@ _संजयने कहा—_ भरतवंशी नरेश! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Indeed, the Pandava army was agitated by Duryodhana in that battle, like an assemblage of lotus-stalks in a lake by an elephant.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनेन समरे पृतना पाण्डवी रणे ॥ ३० ॥  
@@ -895,11 +793,6 @@ Indeed, the Pandava army was agitated by Duryodhana in that battle, like an asse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Seeing then that army thus smitten by thy son, O king, the Panchalas headed by Bhimasena rushed at them.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,11 +820,6 @@ Seeing then that army thus smitten by thy son, O king, the Panchalas headed by B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then Duryodhana pierced Bhimasena with ten arrows and each of the twins with three and king Yudhishthira with seven.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भीमसेनं दशभिः शरैर्विव्याध पाण्डवम् ॥ ३२ ॥  
@@ -958,11 +846,6 @@ Then Duryodhana pierced Bhimasena with ten arrows and each of the twins with thr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And he pierced Virata and Drupada with six arrows, and Sikhandin with a hundred. And piercing Dhrishtadyumna with twenty arrows, he struck each of the five sons of Draupadi with three arrows.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटद्रुपदौ षड्भिः शतेन च शिखण्डिनम् ॥ ३३ ॥  
@@ -988,11 +871,6 @@ And he pierced Virata and Drupada with six arrows, and Sikhandin with a hundred.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-With his fierce shafts he cut off hundreds of other combatants in that battle, including elephants and car-warriors, like the Destroyer himself in wrath exterminating creatures. In consequence of his skill cultured by practice and of the power of his weapons, he seemed, as he was engaged in striking down his foes, to bend his bow incessantly drawn to a circle whether when aiming or letting off his shafts.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,11 +924,6 @@ With his fierce shafts he cut off hundreds of other combatants in that battle, i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Indeed, that formidable bow of his, the back of whose staff was decked with gold, was seen by people to be drawn into a perpetual circle as he was employed in slaying his enemies.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तान् निघ्नतः शत्रून् हेमपृष्ठं महद् धनुः ॥ ३६ ॥  
@@ -1076,11 +949,6 @@ Indeed, that formidable bow of his, the back of whose staff was decked with gold
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Then king Yudhishthira, with a couple of broad-headed shafts, cut off the bow of thy son, O thou of Kuru's race, as the latter struggled in fight. And Yudhishthira also pierced him deeply with ten excellent and foremost of shafts.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,11 +976,6 @@ Then king Yudhishthira, with a couple of broad-headed shafts, cut off the bow of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Those arrows, however, touching the armour of Duryodhana, quickly broke into pieces.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विव्याध चैनं दशभिः सम्यगस्तैः शरोत्तमैः ॥ ३८ ॥  
@@ -1138,11 +1001,6 @@ Those arrows, however, touching the armour of Duryodhana, quickly broke into pie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Then the Parthas, filled with delight surrounded Yudhishthira, like the celestials and great Rishis in days of old surrounding Sakra on the occasion of the slaughter of Vritra. Thy valiant son then, taking up another bow, addressed king Yudhishthira, the son of Pandu, saying, 'Wait, Wait,' and rushed against him.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1222,11 +1080,6 @@ Then the Parthas, filled with delight surrounded Yudhishthira, like the celestia
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Beholding thy son thus advancing in great battle, the Panchalas, cheerfully and with hopes of victory, advanced to receive him. Then Drona, desirous of rescuing the (Kuru) king, received the rushing Panchalas, like a mountain receiving masses of rain-charged clouds driven by tempest. The battle then, O king, that took place there was exceedingly fierce, making the hair stand on end, between the Pandavas, O thou of mighty arms, and thy warriors.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् द्रोणः प्रतिजग्राह परीप्सन्‌ युधि पाण्डवम् ॥ ४२ ॥  
@@ -1253,11 +1106,6 @@ Beholding thy son thus advancing in great battle, the Panchalas, cheerfully and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Dreadful was the carnage of all creatures that then took place, resembling the sport of Rudra himself (at the end of the Yuga).
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,11 +1136,6 @@ Dreadful was the carnage of all creatures that then took place, resembling the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then there arose a loud uproar at the place where Dhananjaya was. And that uproar, O lord, making the hair stand on end, rose above all other sounds.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्दो महानासीत् पुनर्येन धनंजयः।  
@@ -1312,11 +1155,6 @@ Then there arose a loud uproar at the place where Dhananjaya was. And that uproa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thus, O mighty-armed one, progressed the battle between Arjuna and thy bowmen. Thus progressed the battle between Satyaki and thy men in the midst of thy army. And thus continued the fight between Drona and his enemies at the gate of the array. Thus, indeed, O lord of the earth, continued that carnage on the earth, when Arjuna and Drona and the mighty car-warrior Satyaki were all excited with wrath.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

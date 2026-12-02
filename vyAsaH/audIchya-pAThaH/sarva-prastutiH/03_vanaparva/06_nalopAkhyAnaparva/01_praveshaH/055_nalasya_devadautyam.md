@@ -33,7 +33,7 @@ title_full = "055 नलका दूत बनकर राजमहलमे�
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa said, 'O Bharata, hearing those words of the swan, Damayanti thenceforth lost all peace of mind on account of Nala. And heaving frequent sighs she was filled with anxiety, and became melancholy and pale-faced and lean. And with her heart possessed by the god of love, she soon lost colour, and with her upturned gaze and modes of abstraction, looked like one demented. And she lost all inclination for beds and seats and object of enjoyment. And she ceased to lie down by day or night, always weeping with exclamation of Oh! and Alas! And beholding her uneasy and fallen into that condition, her hand-maids represented, O king, the matter of her illness unto the ruler of Vidarbha by indirect hints.
+"Vrihadaswa continued, 'O Bharata, Nala pledged his word to the celestials saying, 'I will do it.' And then approaching these, he asked with folded hands. 'Who are ye? And who also is he that desireth me to be his messenger? And what, further, shall I have to do for you?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,9 +65,7 @@ _बृहदश्व मुनि कहते हैं—_ भारत! द
 
 <details><summary>Ganguli</summary>
 
-And king Bhima, hearing of this from the handmaids of Damayanti, regarded the affair of his daughter to be serious. And he asked himself, 'Why is it that my daughter seemeth to be so ill now?' And the king, reflecting by himself that his daughter had attained to puberty, concluded that Damayanti's Swayamvara should take place. And the monarch, O exalted one, (invited) all the rulers of the earth, saying, Ye heroes, know that Damayanti's Swayamvara is at hand, And all the kings, hearing of Damayanti's Swayamvara, came unto Bhima, agreeable to his message, filling the earth with the clatter of their cars, the roar of their elephants, and the neighing of their horses, and accompanied with their fine-looking battalions decked in ornaments and graceful garlands. And the mighty-armed Bhima paid due reverence unto those illustrious monarchs. And duly honoured by him they took up their quarters there.'
-
-"And at the juncture, those foremost of celestial Rishis possessed of great splendour, of great wisdom and great vows--namely, Narada and Parvata--having arrived in course of their wandering at the regions of Indra entered the mansion of the lord of the immortals, receiving proper worship. And Maghavat having worshipped them reverentially, inquired after their undisturbed peace and welfare as regards all respects. And Narada said, 'O lord, O divine one, peace attendeth us in every respect. And, O Maghavat, peace attendeth also O exalted one, the kings of the whole world.'
+O tell me truly!'--When the king of the Nishadhas spoke thus, Maghavat replied, saying, 'Know us as the immortals come hither for Damayanti's sake.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -98,6 +96,11 @@ And king Bhima, hearing of this from the handmaids of Damayanti, regarded the af
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am Indra, this one is Agni, this the lord of waters, and this, O king, is even Yama the destroyer of the bodies of men. Do thou inform Damayanti of our arrival, saying, 'The guardians of the world, (consisting of) the great Indra and the others, are coming to the assembly, desirous of beholding (the Swayamvara).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमिन्द्रोऽयमग्निश्च तथैवायमपां पतिः ।  
@@ -122,7 +125,7 @@ And king Bhima, hearing of this from the handmaids of Damayanti, regarded the af
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa continued.
+The gods, Sakra and Agni and Varuna and Yama, desire to obtain thee. Do thou, therefore, choose one of them for thy lord.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,7 +150,9 @@ And king Bhima, hearing of this from the handmaids of Damayanti, regarded the af
 
 <details><summary>Ganguli</summary>
 
-'Hearing the words of Narada the slaver of Vala and Vritra said, 'Those righteous rulers of the earth who fight renouncing all desire of life, and who meet death when their time is come by means of weapons, without flying from the field,--theirs is this region, everlasting unto them and granting all desires, even as it is to me.
+Thus addressed by Sakra, Nala said with joined hands, 'I have come here with the self same object. It behoveth thee not to send me (on this errand). How can a person who is himself under the influence of love bring himself to speak thus unto a lady on behalf of others? Therefore, spare me, ye gods' The gods, however, said, 'O ruler of the Nishadhas, having promised first, saying, 'I will! why wilt thou not act accordingly now? O ruler of the Nishadhas, tell us this without delay.'
+
+"Vrihadaswa continued, 'Thus addressed by those celestials, the ruler of Nishadhas spake again, saying, 'Those mansions are well-guarded. How can I hope to enter them?' Indra replied, 'Thou shalt be able to enter.' And, saying, So be it.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,11 +179,6 @@ And king Bhima, hearing of this from the handmaids of Damayanti, regarded the af
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Where be those Kshatriya heroes?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,11 +236,6 @@ _देवताओंने कहा—_ निषधनरेश! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I do not see those kings approach (now) Where are my favourite guests?'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स देवैस्तैर्नैषधः पुनरब्रवीत्।  
@@ -263,7 +258,7 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>Ganguli</summary>
 
-Thus addressed by Sakra, Narada replied, 'Listen, O Mahavat, why seest not thou the kings (now)? The ruler of the Vidarbhas hath a daughter--the celebrated Damayanti. In beauty she transcendeth all the women of the earth. Her Swayamvara, O Sakra, will take place shortly.
+Nala thereupon went to the palace of Damayanti.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +306,11 @@ Thus addressed by Sakra, Narada replied, 'Listen, O Mahavat, why seest not thou 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having arrived there, he beheld the daughter of the king of Vidarbha surrounded by her hand-maids, blazing in beauty and excelling in symmetry of form, of limbs exceedingly delicate, of slender waist and fair eyes. And she seemed to rebuke the light of the moon by her own splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीवसुकुमाराङ्गीं तनुमध्यां सुलोचनाम् ।  
@@ -353,7 +353,7 @@ Thus addressed by Sakra, Narada replied, 'Listen, O Mahavat, why seest not thou 
 
 <details><summary>Ganguli</summary>
 
-Thither are going all the kings and Princes from all directions.
+And as he gazed on that lady of sweet smiles.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +381,11 @@ Thither are going all the kings and Princes from all directions.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nala's love increased, but desirous of keeping his truth, he suppressed his passion. And at the sight of Naishadha, overpowered by his effulgence, those first of women sprang up from their seats in amazement. And filled with wonder (at his sight), they praised Nala in gladness of heart. And without saying anything, they mentally paid him homage, 'Oh, what comeliness! Oh, what gentleness belongeth to this high-souled one! Who is he?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशशंसुश्च सुप्रीता नलं ता विस्मयान्विताः।  
@@ -403,7 +408,7 @@ Thither are going all the kings and Princes from all directions.
 
 <details><summary>Ganguli</summary>
 
-And all the lords of the earth desire to have that pearl of the earth,--desire to have her eagerly, O slaver of Vala and Vritra.'
+Is he some god or Yaksha or Gandharva?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,7 +459,7 @@ And all the lords of the earth desire to have that pearl of the earth,--desire t
 
 <details><summary>Ganguli</summary>
 
-And while they were talking thus, those foremost of the immortals, the Lokapalas with Agni among them, appeared before the lord of the celestials.
+And those foremost of women, confounded by Nala's splendour and bashfulness would not accost him at all in speech. And Damayanti although herself struck with amazement, smilingly addressed the warlike Nala who also gently smiled at her, saying, 'What art thou, O thou of faultless features, that hast come here awakening my love? O sinless one, O hero of celestial form, I am anxious to know who thou art that hast come hither. And why hast thou come hither? And how is it that thou hast not been discovered by any one, considering that my apartments are well-guarded and the king's mandates are stern.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,7 +487,7 @@ And while they were talking thus, those foremost of the immortals, the Lokapalas
 
 <details><summary>Ganguli</summary>
 
-And all of them heard the words of Narada fraught with grave import.
+Thus addressed by the daughter of the king of the Vidarbhas, Nala replied, 'O beauteous lady, know that my name is Nala. I come here as the messenger of the gods.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,7 +529,7 @@ And all of them heard the words of Narada fraught with grave import.
 
 <details><summary>Ganguli</summary>
 
-And as soon as they heard them, they exclaimed in rapture, We also will go there. And, O mighty monarch, accompanied by their attendants and mounted on their (respective) vehicles, they set out for the country of Vidarbhas, whither (had gone) all the kings. And, O son of Kunti, the high-souled king Nala also hearing of that concourse of kings, set out with a cheerful heart, full of Damayanti's love. And (it came to pass) that the gods saw Nala on the way treading on the earth. And his form owing to its beauty was like that of the god of love himself. And beholding him resplendent as the sun, the Lokapalas were filled with astonishment at his wealth of beauty, and abandoned their intention. And, O king, leaving their cars in the sky the dwellers of heaven alighted from the welkin and spake unto the ruler of the Nishadhas, saying, 'O foremost of monarchs ruling the Nishadhas, O Nala, thou art devoted to truth.
+The celestials, Sakra, Agni, Varuna and Yama, desire to have thee. O beautiful lady, do thou choose one of them for thy lord.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,7 +584,7 @@ _नलने कहा—_ कल्याणि! तुम मुझे नल
 
 <details><summary>Ganguli</summary>
 
-Do thou help us. O best of men, be thou our messenger.'"
+It is through their power that I have entered here unperceived, and it is for this reason that none saw me on my way or obstructed my entrance. O gentle one, I have been sent by the foremost of the celestials even for this object. Hearing this, O fortunate one, do what thou pleasest.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

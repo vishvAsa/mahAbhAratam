@@ -31,7 +31,7 @@ title_full = "059 नलमें कलियुगका प्रवेश �
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa said, 'When the blazing guardians of the worlds were returning after the daughter of Bhima had chosen Naishadha, on their way they met Dwapara with Kali approaching towards them. And seeing Kali, Sakra the slayer of Vala and Vritra, said, 'O Kali, say whither thou art going with Dwapara.'
+"Vrihadaswa said, 'Having made this compact with Dwapara, Kali came to the place where the king of the Nishadhas was.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +59,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And always watching for a hole, he continued to dwell in the country of the Nishadhas for a long time. And it was in the twelfth year that Kali saw a hole. For one day after answering the call of nature, Naishadha touching water said his twilight prayers, without having previously washed his feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नित्यमन्तरप्रेप्सुर्निषधेष्ववसच्चिरम् ।  
@@ -84,6 +89,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was through this (omission) that Kali entered his person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा मूत्रमुपस्पृश्य संध्यामन्वास्त नैषधः।  
@@ -108,6 +118,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having possessed Nala, he appeared before Pushkara, and addressed him, saying, 'Come and play at dice with Nala. Through my assistance thou wilt surely win at the play.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +159,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And defeating king Nala and acquiring his kingdom, do thou rule the Nishadhas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षद्यूते नलं जेता भवान् हि सहितो मया।  
@@ -163,6 +183,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus exhorted by Kali, Pushkara went to Nala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +219,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dwapara also approached Pushkara, becoming the principal die called Vrisha. And appearing before the warlike Nala, that slayer of hostile heroes, Pushkara, repeatedly said, 'Let us play together with dice.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,7 +279,7 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>Ganguli</summary>
 
-And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I obtain her (for my wife), as my heart is fixed upon that damsel.'
+Thus challenged in the presence of Damayanti, the lofty-minded king could not long decline it. And he accordingly fixed the time for the play. And possessed by Kali, Nala began to lose, in the game, his stakes in gold, and silver, and cars with the teams thereof, and robes. And maddened at dice, no one amongst his friends could succeed in dissuading that represser of foes from the play that went on.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,7 +319,7 @@ And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I 
 
 <details><summary>Ganguli</summary>
 
-Hearing this, Indra said with a smile, 'That Swayamvara is already ended.
+And thereupon, O Bharata, the citizens in a body, with the chief councillors, came thither to behold the distressed monarch and make him desist.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +342,11 @@ Hearing this, Indra said with a smile, 'That Swayamvara is already ended.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the charioteer coming to Damayanti spake to her of this, saying, 'O lady, the citizens and officers of the state wait at the gate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सूत उपागम्य दमयन्त्यै न्यवेदयत्।  
@@ -332,6 +367,11 @@ Hearing this, Indra said with a smile, 'That Swayamvara is already ended.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou inform the king of the Nishadhas that the citizens have come here, unable to bear the calamity that hath befallen their king conversant with virtue and wealth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेद्यतां नैषधाय सर्वाः प्रकृतयः स्थिताः।  
@@ -351,6 +391,11 @@ Hearing this, Indra said with a smile, 'That Swayamvara is already ended.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Bhima's daughter, overwhelmed with grief and almost deprived of reason by it, spake unto Nala in choked accents, 'O king, the citizens with the councillors of state, urged by loyalty, stay at the gate desirous of beholding thee. It behoveth thee to grant them an interview.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,7 +432,7 @@ Hearing this, Indra said with a smile, 'That Swayamvara is already ended.
 
 <details><summary>Ganguli</summary>
 
-In our sight she hath chosen Nala for her husband.' Thus answered by Sakra, Kali, that vilest of the celestials, filled with wrath, addressing all those gods spake, 'Since in the presence of the celestials she hath chosen a mortal for her lord, it is meet that she should undergo a heavy doom.' Upon hearing these words of Kali, the celestials answered, 'It is with our sanction that Damayanti hath chosen Nala. What damsel is there that would not choose king Nala endued with every virtue? Well-versed in all duties, always conducting himself with rectitude, he hath studied the four Vedas together with the Puranas that are regarded as the fifth. Leading a life of harmlessness unto all creatures, he is truth-telling and firm in his vows, and in his house the gods are ever gratified by sacrifices held according to the ordinance. In that tiger among men--that king resembling a Lokapala, is truth, and forbearance, and knowledge, and asceticism, and purity and self-control, and perfect tranquillity of soul. O Kali, the fool that wisheth to curse Nala bearing such a character, curseth himself, and destroyeth himself by his own act. And, O Kali, he that seeketh to curse Nala crowned with such virtues, sinketh into the wide bottomless pit of hell rife with torments.' Having said this to Kali and Dwapara, the gods went to heaven. And when the gods had gone away, Kali said unto Dwapara, 'I am ill able, O Dwapara, to suppress my anger. I shall possess Nala, deprive him of his kingdom, and he shall no more sport with Bhima's daughter. Entering the dice, it behoveth thee to help me.'"
+But the king, possessed by Kali, uttered not a word in reply unto his queen of graceful glances, uttering thus her lamentations. And at this, those councillors of state as also the citizens, afflicted with grief and shame, returned to their homes, saying, 'He liveth not.' And, O Yudhishthira, it was thus that Nala and Pushkara gambled together for many months, the virtuous Nala being always worsted.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

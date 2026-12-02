@@ -45,9 +45,9 @@ title_full = "080 वनगमनके समय पाण्डवोंकी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–2)</summary>
+<details><summary>Ganguli</summary>
 
-Vaisampayana said,--"defeated at dice, after the Pandavas had gone to the woods, Dhritarashtra, O king, was overcome with anxiety.
+Vaisampayana said,--"As soon as Vidura endued with great foresight came unto him king Dhritarashtra, the son of Amvika, timidly asked his brother,--'How doth Yudhishthira, the son of Dharma, proceed along? And how Arjuna?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And how the twin sons of Madri?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं गच्छति कौन्तेयो धर्मपुत्रो युधिष्ठिरः।  
@@ -107,9 +112,9 @@ _धृतराष्ट्र बोले—_ विदुर! कुन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 3–10)</summary>
+<details><summary>Ganguli</summary>
 
-And while he was seated restless with anxiety and sighing in grief, Sanjaya approaching him said, 'O lord of the earth having now obtained the whole earth with all its wealth and sent away the sons of Pandu into exile, why is it, O king, that thou grievest so?"
+And how, O Kshatta, doth Dhaumya proceed along? And how the illustrious Draupadi? I desire to hear everything, O Kshatta; describe to me all their acts.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +147,11 @@ And while he was seated restless with anxiety and sighing in grief, Sanjaya appr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidura replied,--'Yudhishthira, the son of Kunti, hath gone away covering his face with his cloth. And Bhima, O king, hath gone away looking at his own mighty arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वस्त्रेण संवृत्य मुखं कुन्तीपुत्रो युधिष्ठिरः।  
@@ -162,6 +172,11 @@ _विदुर बोले—_ कुन्तीनन्दन युधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Jishnu (Arjuna) hath gone away, following the king spreading sand-grains around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिकता वपन् सव्यसाची राजानमनुगच्छति।  
@@ -181,6 +196,11 @@ _विदुर बोले—_ कुन्तीनन्दन युधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sahadeva, the son of Madri, hath gone away besmearing his face, and Nakula, the handsomest of men, O king, hath gone away, staining himself with dust and his heart in great affliction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +248,11 @@ _विदुर बोले—_ कुन्तीनन्दन युधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the large-eyed and beautiful Krishna hath gone away, covering her face with her dishevelled hair following in the wake of the king, weeping and in tears. And O monarch, Dhaumya goeth along the road, with kusa grass in hand, and uttering the aweful mantras of Sama Veda that relate to Yama.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धौम्यौ रौद्राणि सामानि याम्यानि च विशाम्पते।  
@@ -263,6 +288,13 @@ _विदुर बोले—_ कुन्तीनन्दन युधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra asked,--"Tell me, O Vidura, why is it that the Pandavas are leaving Hastinapore in such varied guise."
+
+"Vidura replied,--'Though persecuted by thy sons and robbed of his kingdom and wealth the mind of the wise king Yudhishthira the just hath not yet deviated from the path of virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,7 +353,7 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 
 <details><summary>Ganguli</summary>
 
-Dhritarashtra said,--'What have they not to grieve for who will have to encounter in battle those bulls among warriors--the sons of Pandu--fighting on great cars and aided by allies?'
+King Yudhishthira is always kind, O Bharata, to thy children. Though deprived (of his kingdom and possessions) by foul means, filled with wrath as he is, he doth not open eyes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -349,9 +381,9 @@ Dhritarashtra said,--'What have they not to grieve for who will have to encounte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–13)</summary>
+<details><summary>Ganguli</summary>
 
-"Sanjaya said,--"O king, all this great hostility is inevitable on account of thy mistaken action, and this will assuredly bring about the wholesale destruction of the whole world.
+'I should not burn the people by looking at them with angry eyes,'--thinking so, the royal son of Pandu goeth covering his face.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +405,11 @@ Dhritarashtra said,--'What have they not to grieve for who will have to encounte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me as I tell thee, O bull of the Bharata race, why Bhima goeth so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,9 +438,9 @@ Dhritarashtra said,--'What have they not to grieve for who will have to encounte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 14–16)</summary>
+<details><summary>Ganguli</summary>
 
-Forbidden by Bhishma, by Drona, and by Vidura, thy wicked-minded and shameless son Duryodhana sent his Suta messenger commanding him to bring into court the beloved and virtuous wife of the Pandavas.
+'There is none equal to me in strength of arms,' thinking so Bhima goeth repeatedly stretching forth his mighty arms. And, O king, proud of the strength of his arms, Vrikodara goeth, exhibiting them and desiring to do unto his enemies deeds worthy of those arms.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +471,11 @@ Forbidden by Bhishma, by Drona, and by Vidura, thy wicked-minded and shameless s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna the son of Kunti, capable of using both his arms (in wielding the Gandiva) followeth the footsteps of Yudhishthira, scattering sand-grains emblematical of the arrows he would shower in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,9 +518,9 @@ Forbidden by Bhishma, by Drona, and by Vidura, thy wicked-minded and shameless s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–18)</summary>
+<details><summary>Ganguli</summary>
 
-The gods first deprive that man of his reason unto whom they send defeat and disgrace.
+O Bharata, he indicateth that as the sand-grains are scattered by him with ease, so will he rain arrows with perfect ease on the foe (in time of battle). And Sahadeva goeth besmearing his lace, thinking 'None may recognise me in this day of trouble.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +542,11 @@ The gods first deprive that man of his reason unto whom they send defeat and dis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O exalted one, Nakula goeth staining himself with dust thinking, 'Lest otherwise I steal the hearts of the ladies that may look at me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,11 +573,6 @@ The gods first deprive that man of his reason unto whom they send defeat and dis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 19–21)</summary>
-
-It is for this that such a person seeth things in a strange light.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,9 +638,9 @@ It is for this that such a person seeth things in a strange light.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 22–23)</summary>
+<details><summary>Ganguli</summary>
 
-When destruction is at hand, evil appeareth as good unto the understanding polluted by sin, and the man adhereth to it firmly.
+And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled, and weeping, signifying--'The wives of those for whom I have been reduced to such a plight, shall on the fourteenth year hence be deprived of husbands, sons and relatives and dear ones and smeared all over with blood, with hair dishevelled and all in their feminine seasons enter Hastinapore having offered oblations of water (unto the manes of those they will have lost).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,11 +708,6 @@ When destruction is at hand, evil appeareth as good unto the understanding pollu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-That which is improper appeareth as proper, and that which is proper appeareth as improper unto the man about to be overwhelmed by destruction, and evil and impropriety are what he liketh.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा हा गच्छन्ति नो नाथाः समवेक्षध्वमीदृशम्।  
@@ -705,11 +742,6 @@ That which is improper appeareth as proper, and that which is proper appeareth a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The time that bringeth on destruction doth not come with upraised club and smash one's head.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाकारलिङ्गैस्ते व्यवसायं मनोगतम् ।  
@@ -737,11 +769,6 @@ The time that bringeth on destruction doth not come with upraised club and smash
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-On the other hand the peculiarity of such a time is that it maketh a man behold evil in good and good in evil.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तेषु नराग्र्येषु निर्यत्सु गजसाह्वयात्।  
@@ -768,11 +795,6 @@ On the other hand the peculiarity of such a time is that it maketh a man behold 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 30–33)</summary>
-
-The wretches have brought on themselves this terrible, wholesale, and horrible destruction by dragging the helpless princess of Panchala into the court.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +826,11 @@ The wretches have brought on themselves this terrible, wholesale, and horrible d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O Bharata, the learned Dhaumya with passions under full control, holding the kusa grass in his hand and pointing the same towards the south-west, walketh before, singing the mantras of the Sama Veda that relate to Yama. And, O monarch, that learned Brahamana goeth, also signifying, 'When the Bharatas shall be slain in battle, the priests of the Kurus will thus sing the Soma mantras (for the benefit of the deceased).' And the citizens, afflicted with great grief, are repeatedly crying out, 'Alas, alas, behold our masters are going away! O fie on the Kuru elders that have acted like foolish children in thus banishing heirs of Pandu from covetousness alone. Alas, separated from the son of Pandu we all shall become masterless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते महोत्पाताः प्रादुरासन् दुरासदाः।  
@@ -831,6 +858,11 @@ The wretches have brought on themselves this terrible, wholesale, and horrible d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What love can we bear to the wicked and avaricious Kurus?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवदतोरेव तयोस्तत्र विशाम्पते।  
@@ -852,11 +884,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Who else than Duryodhana--that false player of dice could bring into the assembly, with insults, the daughter of Drupada, endued with beauty and intelligence, and conversant with every rule of morality and duty, and sprung not from any woman's womb but from the sacred fire?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +910,11 @@ Who else than Duryodhana--that false player of dice could bring into the assembl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus O king, have the sons of Kunti, endued with great energy of mind, gone away,--indicating, by manner and signs, the resolutions that are in their hearts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -959,11 +991,6 @@ _विदुर बोले—_ महाराज! ब्राह्मण, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 32–33)</summary>
-
-The handsome Krishna, then in her season, attired in one piece of stained cloth when brought into the court cast her eyes upon the Pandavas.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा हा गच्छन्ति नो नाथाः समवेक्षध्वमीदृशम्।  
@@ -983,6 +1010,11 @@ The handsome Krishna, then in her season, attired in one piece of stained cloth 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as those foremost of men had gone away from Hastinapore, flashes of lightning appeared in the sky though without clouds and the earth itself began to tremble. And Rahu came to devour the Sun, although it was not the day of conjunction And meteors began to fall, keeping the city to their right. And jackals and vultures and ravens and other carnivorous beasts and birds began to shriek and cry aloud from the temples of the gods and the tops of sacred trees and walls and house-tops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1005,9 +1037,9 @@ The handsome Krishna, then in her season, attired in one piece of stained cloth 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 34–36)</summary>
+<details><summary>Ganguli</summary>
 
-She beheld them, however, robbed of their wealth, of their kingdom, of even their attire, of their beauty, of every enjoyment, and plunged into a state of bondage.
+And these extraordinary calamitous portents, O king, were seen and heard, indicating the destruction of the Bharatas as the consequence of thy evil counsels."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1081,11 +1113,6 @@ She beheld them, however, robbed of their wealth, of their kingdom, of even thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 37–42)</summary>
-
-Bound by the tie of virtue, they were then unable to exert their prowess.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1202,6 +1229,11 @@ _विदुरजी कहते हैं—_ राजन्! इस प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"And, O monarch, while king Dhritarashtra and the wise Vidura were thus talking with each other, there appeared in that assembly of the Kauravas and before the eyes of all, the best of the celestial Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्य वचः श्रुत्वा नागरस्य गिरं च वै।  
@@ -1224,9 +1256,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And before all the assembled kings Duryodhana and Karna spake cruel and harsh words unto the distressed and enraged Krishna undeserving of such treatment. O monarch, all this appeareth to me as foreboding fearful consequences.'
-
-Dhritarashtra said,--'O Sanjaya, the glances of the distressed daughter of Drupada might consume the whole earth. Can it be possible that even a single son of mine will live?
+And appealing before them all, he uttered these terrible words, On the fourteenth year hence, the Kauravas, in consequence of Duryodhana's fault, will all be destroyed by the might of Bhima and Arjuna'. And having said this, that best of celestial Rishis, adorned with surpassing Vedic grace, passing through the skies, disappeared from the scene. Then Duryodhana and Karna and Sakuni, the son of Suvala regarding Drona as their sole refuge, offered the kingdom to him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1256,7 +1286,7 @@ Dhritarashtra said,--'O Sanjaya, the glances of the distressed daughter of Drupa
 
 <details><summary>Ganguli</summary>
 
-The wives of the Bharatas, uniting with Gandhari upon beholding virtuous Krishna, the wedded wife of the Pandavas, endued with beauty and youth, dragged into the court, set up frightful wail. Even now, along with all my subjects, they weep every day. Enraged at the ill treatment of Draupadi, the Brahmanas in a body did not perform that evening their Agnihotra ceremony. The winds blew mightily as they did at the time of the universal dissolution.
+Drona then, addressing the envious and wrathful Duryodhana and Dussasana and Karna and all the Bharata, said, 'The Brahamanas have said that the Pandavas being of celestial origin are incapable of being slain.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1281,9 +1311,9 @@ The wives of the Bharatas, uniting with Gandhari upon beholding virtuous Krishna
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 38–44)</summary>
+<details><summary>Ganguli</summary>
 
-There was a terrible thunder-storm also.
+The sons of Dhritarashtra, however, having, with all the kings, heartily and with reverence sought my protection, I shall look after them to the best of my power. Destiny is supreme, I cannot abandon them. The sons of Pandu, defeated at dice, are going into exile in pursuance of their promise.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1321,6 +1351,11 @@ There was a terrible thunder-storm also.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They will live in the woods for twelve years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मतः पाण्डुपुत्रा वै वनं गच्छन्ति निर्जिताः।  
@@ -1340,6 +1375,11 @@ There was a terrible thunder-storm also.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Practising the Brahmacharyya mode of life for this period, they will return in anger and to our great grief take the amplest vengeance on their foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1361,6 +1401,11 @@ There was a terrible thunder-storm also.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I had formerly deprived Drupada of his kingdom in a friendly dispute. Robbed of his kingdom by me, O Bharata, the king performed a sacrifice for obtaining a son (that should slay me). Aided by the ascetic power of Yaja and Upayaja, Drupada obtained from the (sacrificial) fire a son named Dhrishtadyumna and a daughter, viz., the faultless Krishna, both risen from the sacrificial platform.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया च भ्रंशितो राजन् द्रुपदः सखिविग्रहे।  
@@ -1380,6 +1425,11 @@ There was a terrible thunder-storm also.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Dhrishtadyumna is the brother-in-law of the sons of Pandu by marriage, and dear unto them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1429,7 +1479,7 @@ There was a terrible thunder-storm also.
 
 <details><summary>Ganguli</summary>
 
-Meteors fell from the sky, and Rahu by swallowing the Sun unseasonably alarmed the people terribly.
+It is for him, therefore that I have much fear.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1466,7 +1516,7 @@ Meteors fell from the sky, and Rahu by swallowing the Sun unseasonably alarmed t
 
 <details><summary>Ganguli</summary>
 
-Our war-chariots were suddenly ablaze, and all their flagstaffs fell down foreboding evil unto the Bharatas.
+Of celestial origin and resplendent as the fire, he was born with bow, arrows, and encased in mail. I am a being that is mortal. Therefore it is for him that I have great fear. That slayer of all foes, the son of Parshatta, hath taken the side of the Pandavas. I shall have to lose my life, if he and I ever encounter each other in battle. What grief can be greater to me in this world than this, ye Kauravas that Dhrishtadyumna is the destined slayer of Drona--this belief is general. That he hath been born for slaying me hath been heard by me and is widely known also in the world. For thy sake, O Duryodhana, that terrible season of destruction is almost come. Do without loss of time, what may be beneficial unto thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1522,6 +1572,11 @@ Our war-chariots were suddenly ablaze, and all their flagstaffs fell down forebo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Think not that everything hath been accomplished by sending the Pandavas into exile.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1580,6 +1635,11 @@ Our war-chariots were suddenly ablaze, and all their flagstaffs fell down forebo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This thy happiness will last for but a moment, even as in winter the shadow of the top of the palm tree resteth (for a short time) at its base.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्य वचनं श्रुत्वा धृतराष्ट्रोऽब्रवीदिदम् ॥ ५१ ॥
@@ -1610,6 +1670,13 @@ Our war-chariots were suddenly ablaze, and all their flagstaffs fell down forebo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Perform various kinds of sacrifices, and enjoy, and give O Bharata, everything thou likest. On the fourteenth year hence, a great calamity will overwhelm thee.'"
+
+Vaisampayana continued,--"Hearing these words of Drona, Dhritarashtra said,--'O Kshatta, the preceptor hath uttered what is true. Go thou and bring back the Pandavas. If they do not come back, let them go treated with respect and affection. Let those my sons go with weapons, and cars, and infantry, and enjoying every other good thing.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

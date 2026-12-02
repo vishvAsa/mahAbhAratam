@@ -955,7 +955,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 29–50)</summary>
+<details><summary>Ganguli (vv. 29–98)</summary>
 
 Thou knowest him not so well as this one of the Kuru race.'"
 </details>
@@ -1416,11 +1416,6 @@ _भीष्म बोले—_ राजा युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 51–58)</summary>
-
-"Bhishma also, after this, said,--He that approveth not the worship offered unto Krishna, the oldest one in the universe, deserveth neither soft words nor conciliation.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्त्वा युगसहस्रं स प्रादुर्भवति कार्यवान्।  
@@ -1587,11 +1582,6 @@ _भीष्म बोले—_ राजा युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 59–64)</summary>
-
-The chief of warriors of the Kshatriya rare who having overcome a Kshatriya in battle and brought him under his power, setteth him free, becometh the guru (preceptor or master) of the vanquished one.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ पुराथ दिवं सर्वां प्राप्तौ राजन् महासुरौ।  
@@ -1734,11 +1724,6 @@ The chief of warriors of the Kshatriya rare who having overcome a Kshatriya in b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 65–84)</summary>
-
-I do not behold in this assembly of kings even one ruler of men who hath not been vanquished in battle by the energy of this son of the Satwata race.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2180,11 +2165,6 @@ _भीष्मजी कहते हैं—_ कुरुनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-This one (meaning Krishna) here, of undefiled glory, deserveth to be worshipped not by ourselves alone, but being of mighty arms, he deserveth to be worshipped by the three worlds also.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वयम्भूर्भगवान् स्वयमागम्य भूपते।  
@@ -2209,11 +2189,6 @@ This one (meaning Krishna) here, of undefiled glory, deserveth to be worshipped 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Innumerable warriors among Kshatriyas have been vanquished in battle by Krishna.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यैर्वसुभिः साध्यैः मरुद्भिर्दैवतैः सह।  
@@ -2237,11 +2212,6 @@ Innumerable warriors among Kshatriyas have been vanquished in battle by Krishna.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 87–113)</summary>
-
-The whole universe without limit is established in him of the Vrishni race.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2512,6 +2482,11 @@ _देवता बोले—_ भगवन्! इस वरके प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 99–172)</summary>
+
+"Bhishma also, after this, said,--He that approveth not the worship offered unto Krishna, the oldest one in the universe, deserveth neither soft words nor conciliation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2858,11 +2833,6 @@ _ब्रह्माजी बोले—_ देवताओ! सुनो, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 114–115)</summary>
-
-Therefore do we worship Krishna amongst the best and the oldest, and not others.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि स तु युष्माकं व्यसने परमा गतिः॥  
@@ -2914,11 +2884,6 @@ Therefore do we worship Krishna amongst the best and the oldest, and not others.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 116–117)</summary>
-
-It behoveth thee not to say so.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहवचः श्रुत्वा सर्वे ते भरतर्षभ।  
@@ -2966,11 +2931,6 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 118–121)</summary>
-
-Let thy understanding be never so.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3070,11 +3030,6 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 122–150)</summary>
-
-I have, O king, waited upon many persons that are old in knowledge.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3727,13 +3682,6 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 151–162)</summary>
-
-I have heard from all those wise men, while talking; of the numerous much-regarded attributes of the accomplished Sauri. I have also heard many times all the acts recited by people that Krishna of great intelligence hath performed since his birth.
-
-And, O king of Chedi, we do not from caprice, or keeping in view our relationship or the benefits he may confer on us, worship Janarddana who is worshipped by the good on earth and who is the source of the happiness of every creature.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहार मेदिनीं सर्वां हत्वा दानवपुङ्गवान्।  
@@ -4020,11 +3968,6 @@ And, O king of Chedi, we do not from caprice, or keeping in view our relationshi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 163–167)</summary>
-
-We have offered unto him the first worship because of his fame, his heroism, his success.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीमखिलां जित्वा द्वीपांश्चापि समुद्रिणः।  
@@ -4141,11 +4084,6 @@ We have offered unto him the first worship because of his fame, his heroism, his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-There is none here of even tender years whom we have not taken into consideration.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स स्मारण्ये मनुष्याणां राजा क्षेत्राणि रक्षति।  
@@ -4167,11 +4105,6 @@ There is none here of even tender years whom we have not taken into consideratio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 169–172)</summary>
-
-Passing over many persons that are foremost for their virtues, we have regarded Hari as deserving of the first worship.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4272,9 +4205,9 @@ Passing over many persons that are foremost for their virtues, we have regarded 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 173–175)</summary>
+<details><summary>Ganguli</summary>
 
-Amongst the Brahmanas one that is superior in knowledge, amongst the Kshatriyas one that is superior in strength, amongst the Vaisyas one that is superior in possessions and wealth, and amongst the Sudras one that is superior in years, deserveth to be worshipped. In the matter of the worship offered unto Govinda, there are two reason, viz., knowledge of the Vedas and their branches, and also excess of strength. Who else is there in the world of men save Kesava that is so distinguished? Indeed, liberality, cleverness, knowledge of the Vedas, bravery, modesty, achievements, excellent intelligence, humility, beauty, firmness, contentment and prosperity--all dwell for ever in Achyuta.
+The chief of warriors of the Kshatriya rare who having overcome a Kshatriya in battle and brought him under his power, setteth him free, becometh the guru (preceptor or master) of the vanquished one.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4305,6 +4238,11 @@ Amongst the Brahmanas one that is superior in knowledge, amongst the Kshatriyas 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 174–175)</summary>
+
+I do not behold in this assembly of kings even one ruler of men who hath not been vanquished in battle by the energy of this son of the Satwata race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4352,9 +4290,9 @@ Amongst the Brahmanas one that is superior in knowledge, amongst the Kshatriyas 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 176–189)</summary>
+<details><summary>Ganguli</summary>
 
-Therefore, ye kings; it behoveth ye to approve of the worship that hath been offered unto Krishna who is of great accomplishments, who as the preceptor, the father, the guru, is worthy of the Arghya and deserving of (everybody's) worship.
+This one (meaning Krishna) here, of undefiled glory, deserveth to be worshipped not by ourselves alone, but being of mighty arms, he deserveth to be worshipped by the three worlds also.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4380,6 +4318,11 @@ Therefore, ye kings; it behoveth ye to approve of the worship that hath been off
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 177–192)</summary>
+
+Innumerable warriors among Kshatriyas have been vanquished in battle by Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4712,11 +4655,6 @@ Therefore, ye kings; it behoveth ye to approve of the worship that hath been off
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 190–192)</summary>
-
-Hrishikesa is the sacrificial priest, the guru, worthy of being solicited to accept one's daughter in marriage, the Snataka, the king, the friend: therefore hath Achyuta been worshipped by us.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वोचितत्वात् सा लक्ष्मीर्भर्तारमनुगच्छति ।  
@@ -4792,9 +4730,9 @@ Hrishikesa is the sacrificial priest, the guru, worthy of being solicited to acc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 193–243)</summary>
+<details><summary>Ganguli (vv. 193–194)</summary>
 
-Krishna is the origin of the universe and that in which the universe is to dissolve. Indeed, this universe of mobile and immobile creatures hath sprung into existence from Krishna only.
+The whole universe without limit is established in him of the Vrishni race.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4840,6 +4778,11 @@ Krishna is the origin of the universe and that in which the universe is to disso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 195–196)</summary>
+
+Therefore do we worship Krishna amongst the best and the oldest, and not others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4892,6 +4835,11 @@ Krishna is the origin of the universe and that in which the universe is to disso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 197–198)</summary>
+
+It behoveth thee not to say so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरुह्य पुष्पकं रामः सीतामादाय पाण्डव।  
@@ -4936,6 +4884,11 @@ Krishna is the origin of the universe and that in which the universe is to disso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 199–210)</summary>
+
+Let thy understanding be never so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5220,6 +5173,11 @@ Krishna is the origin of the universe and that in which the universe is to disso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 211–212)</summary>
+
+I have, O king, waited upon many persons that are old in knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेव इति ख्यातो लोकानां हितकृत् सदा।  
@@ -5259,6 +5217,11 @@ Krishna is the origin of the universe and that in which the universe is to disso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 213–215)</summary>
+
+I have heard from all those wise men, while talking; of the numerous much-regarded attributes of the accomplished Sauri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5344,6 +5307,11 @@ Krishna is the origin of the universe and that in which the universe is to disso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 216–217)</summary>
+
+I have also heard many times all the acts recited by people that Krishna of great intelligence hath performed since his birth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तोऽथ कौन्तेयस्ततः पौरवनन्दनः ।  
@@ -5388,6 +5356,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 218–252)</summary>
+
+And, O king of Chedi, we do not from caprice, or keeping in view our relationship or the benefits he may confer on us, worship Janarddana who is worshipped by the good on earth and who is the source of the happiness of every creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5939,11 +5912,6 @@ _भीष्मजी कहते हैं—_ ऐसा कहकर स्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 244–252)</summary>
-
-He is the unmanifest primal cause (Avyakta Prakriti), the creator, the eternal, and beyond the ken of all creatures.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीलपीताम्बरधरौ पतिश्वेतानुलेपनौ ।  
@@ -6147,9 +6115,9 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 253–255)</summary>
+<details><summary>Ganguli (vv. 253–286)</summary>
 
-Therefore doth he of unfading glory deserve highest worship.
+We have offered unto him the first worship because of his fame, his heroism, his success.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6221,11 +6189,6 @@ Therefore doth he of unfading glory deserve highest worship.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 256–292)</summary>
-
-The intellect, the seat of sensibility, the five elements, air, heat, water, ether, earth, and the four species of beings (oviparous, viviparous, born of filthy damp and vegetal) are all established in Krishna. The sun, the moon, the constellations, the planets, all the principal directions, the intermediate directions, are all established in Krishna.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6865,6 +6828,11 @@ _सान्दीपनिजी बोले—_ मेरा पुत्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 287–316)</summary>
+
+There is none here of even tender years whom we have not taken into consideration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ताय गुरवे तत्र प्रतिशुश्राव दुष्करम्॥  
@@ -6988,11 +6956,6 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 293–326)</summary>
-
-As the Agnihotra is the foremost among all Vedic sacrifices, as the Gayatri is the foremost among metres, as the king is the foremost among men, as the ocean is the foremost among all rivers, as the moon is the foremost among all constellations, as the sun is the foremost among all luminous bodies, as the Meru is the foremost among all mountains, as Garuda is the foremost among all birds, so as long as the upward, downward, and sideway course of the universe lasteth, Kesava is the foremost in all the worlds including the regions of the celestials.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7495,6 +7458,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 317–343)</summary>
+
+Passing over many persons that are foremost for their virtues, we have regarded Hari as deserving of the first worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वष्टुर्दुहितरं भौमः कशेरुमगमत् तदा।  
@@ -7708,11 +7676,6 @@ _भीष्मजी कहते हैं—_ भारत! इस प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 327–350)</summary>
-
-This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and everywhere speaketh of Krishna thus.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8070,6 +8033,11 @@ _इन्द्रने कहा—_ भैया कृष्ण! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst the Brahmanas one that is superior in knowledge, amongst the Kshatriyas one that is superior in strength, amongst the Vaisyas one that is superior in possessions and wealth, and amongst the Sudras one that is superior in years, deserveth to be worshipped.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महाबाहुः प्रीयमाणो जनार्दनः।  
@@ -8092,6 +8060,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 345–373)</summary>
+
+In the matter of the worship offered unto Govinda, there are two reason, viz., knowledge of the Vedas and their branches, and also excess of strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8220,11 +8193,6 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-This ruler of Chedi will never see virtue in that light in which one that is desirous of acquiring high merit will see it.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राग्ज्योतिषं नाम दीप्यमानमिव श्रिया॥  
@@ -8244,11 +8212,6 @@ This ruler of Chedi will never see virtue in that light in which one that is des
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 352–358)</summary>
-
-Who is there among the old and the young or among these illustrious lords of earth that doth not regard Krishna as deserving of worship or that doth not worship Krishna?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8398,11 +8361,6 @@ Who is there among the old and the young or among these illustrious lords of ear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 359–370)</summary>
-
-If Sisupala regardeth this worship as undeserved, it behoveth him to do what is proper in this matter.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8684,11 +8642,6 @@ _इन्द्र बोले—_ जनार्दन! ये जो ना
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 371–373)</summary>
-
-"Vaisampayana said,--The mighty Bhishma ceased, having said this.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवगन्धर्वरत्नानि दैतेयासुरजानि च ।  
@@ -8751,9 +8704,9 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 374–375)</summary>
+<details><summary>Ganguli</summary>
 
-Sahadeva then answered (Sisupala) in words of grave import, saying,--'If amongst ye there be any king that cannot bear to see Kesava of dark hue, the slayer of Kesi, the possessor of immeasurable energy, worshipped by me, this my foot is placed on the heads of all mighty ones (like him).
+Who else is there in the world of men save Kesava that is so distinguished?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8776,6 +8729,11 @@ Sahadeva then answered (Sisupala) in words of grave import, saying,--'If amongst
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 375–401)</summary>
+
+Indeed, liberality, cleverness, knowledge of the Vedas, bravery, modesty, achievements, excellent intelligence, humility, beauty, firmness, contentment and prosperity--all dwell for ever in Achyuta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वैडूर्यवर्णानि ददर्श मधुसूदनः।  
@@ -8795,11 +8753,6 @@ Sahadeva then answered (Sisupala) in words of grave import, saying,--'If amongst
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-When I say this, let that one give me an adequate reply.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8822,11 +8775,6 @@ When I say this, let that one give me an adequate reply.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 377–393)</summary>
-
-And let those kings that possess intelligence approve the worship of Krishna who is the preceptor, the father, the guru, and deserveth the Arghya and the worship (already offered unto him).'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -9206,11 +9154,6 @@ _श्रीभगवान् बोले—_ विशाल नेत्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 394–425)</summary>
-
-"When Sahadeva thus showed his foot, no one among those intelligent and wise and proud and mighty monarchs said anything.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि सर्वाणि रत्नानि गमयित्वाथ किङ्करैः।  
@@ -9391,6 +9334,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 402–408)</summary>
+
+Therefore, ye kings; it behoveth ye to approve of the worship that hath been offered unto Krishna who is of great accomplishments, who as the preceptor, the father, the guru, is worthy of the Arghya and deserving of (everybody's) worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदितेः कुण्डले दिव्ये ददावथ तदा विभुः॥  
@@ -9541,6 +9489,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 409–411)</summary>
+
+Hrishikesa is the sacrificial priest, the guru, worthy of being solicited to accept one's daughter in marriage, the Snataka, the king, the friend: therefore hath Achyuta been worshipped by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिपत्य महाबाहुर्दीर्घमध्वानमच्युतः ।  
@@ -9615,6 +9568,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 412–443)</summary>
+
+Krishna is the origin of the universe and that in which the universe is to dissolve. Indeed, this universe of mobile and immobile creatures hath sprung into existence from Krishna only.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -9905,11 +9863,6 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 426–440)</summary>
-
-And a shower of flowers fell on Sahadeva's head, and an incorporeal voice said--'Excellent, excellent.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -10217,13 +10170,6 @@ And a shower of flowers fell on Sahadeva's head, and an incorporeal voice said--
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 441–461)</summary>
-
-Then Narada clad in black deer-skin, speaking of both the future and the past, that dispeller of all doubts, fully acquainted with all the worlds, said in the midst of innumerable creatures, these words of the clearest import,--'Those men that will not worship the lotus-eyed Krishna should be regarded as dead though moving, and should never be talked to on any occasion.'"
-
-"Vaisampayana continued,--Then that god among men, Sahadeva cognisant of the distinction between a Brahmana and a Kshatriya, having worshipped those that deserved worship, completed that ceremony.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साक्षाद् भगवतो वेश्म विहितं विश्वकर्मणा॥  
@@ -10289,6 +10235,11 @@ Then Narada clad in black deer-skin, speaking of both the future and the past, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 444–462)</summary>
+
+He is the unmanifest primal cause (Avyakta Prakriti), the creator, the eternal, and beyond the ken of all creatures. Therefore doth he of unfading glory deserve highest worship.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -10676,11 +10627,6 @@ Then Narada clad in black deer-skin, speaking of both the future and the past, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-But upon Krishna having received the first worship, Sunitha (Sisupala) that mower of foes--with eyes red as copper from anger, addressed those rulers of men and said,--'When I am here to head ye all, what are ye thinking of now?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्तपीतारुणप्रख्याः सितपुष्पाश्च पादपाः ।  
@@ -10719,9 +10665,9 @@ But upon Krishna having received the first worship, Sunitha (Sisupala) that mowe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 463–502)</summary>
+<details><summary>Ganguli (vv. 463–508)</summary>
 
-Arrayed let us stand in battle against the assembled Vrishnis and the Pandavas?'
+The intellect, the seat of sensibility, the five elements, air, heat, water, ether, earth, and the four species of beings (oviparous, viviparous, born of filthy damp and vegetal) are all established in Krishna. The sun, the moon, the constellations, the planets, all the principal directions, the intermediate directions, are all established in Krishna.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -11571,11 +11517,6 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 503–508)</summary>
-
-And the bull of the Chedis, having thus stirred the kings up, began to consult with them how to obstruct the completion of the sacrifice.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैमयन्त्रमहाकक्ष्यं हिरण्मयविषाणिनम् ।  
@@ -11702,9 +11643,9 @@ And the bull of the Chedis, having thus stirred the kings up, began to consult w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 509–532)</summary>
+<details><summary>Ganguli (vv. 509–561)</summary>
 
-All the invited monarchs who had come to the sacrifice, with Sunitha as their chief, looked angry and their faces became pale.
+As the Agnihotra is the foremost among all Vedic sacrifices, as the Gayatri is the foremost among metres, as the king is the foremost among men, as the ocean is the foremost among all rivers, as the moon is the foremost among all constellations, as the sun is the foremost among all luminous bodies, as the Meru is the foremost among all mountains, as Garuda is the foremost among all birds, so as long as the upward, downward, and sideway course of the universe lasteth, Kesava is the foremost in all the worlds including the regions of the celestials.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -12217,11 +12158,6 @@ _भीष्मजी कहते हैं—_ महाराज युध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 533–536)</summary>
-
-They all said, 'We must so act that the final sacrificial rite performed by Yudhishthira and the worship of Krishna may not be regarded as having been acquiesced in by us.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ बाणो महातेजास्तदा तत्र युधिष्ठिर॥  
@@ -12317,11 +12253,6 @@ _नारदजीने कहा—_ महाबाहु श्रीकृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 537–539)</summary>
-
-And impelled by a belief in their power and great assurance, the kings, deprived of reason through anger, began to say this. And being moved by self-confidence and smarting under the insult offered unto them, the monarchs repeatedly exclaimed thus.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा सुरर्षिर्वै बाणस्याथ पुरं ययौ॥  
@@ -12384,11 +12315,6 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Though their friends sought to appease them, their faces glowed with anger like those of roaring lions driven away from their preys.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेमप्रासादसम्बाधां मुक्तामणिविचित्रताम् ॥  
@@ -12409,11 +12335,6 @@ Though their friends sought to appease them, their faces glowed with anger like 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Krishna then understood that the vast sea of monarchs with its countless waves of troops was preparing for a terrific rush."
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -12865,6 +12786,11 @@ Krishna then understood that the vast sea of monarchs with its countless waves o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and everywhere speaketh of Krishna thus. This ruler of Chedi will never see virtue in that light in which one that is desirous of acquiring high merit will see it. Who is there among the old and the young or among these illustrious lords of earth that doth not regard Krishna as deserving of worship or that doth not worship Krishna? If Sisupala regardeth this worship as undeserved, it behoveth him to do what is proper in this matter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

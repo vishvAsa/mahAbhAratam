@@ -31,7 +31,7 @@ title_full = "190 हिरण्यवर्माके आक्रमणक�
 
 <details><summary>Ganguli</summary>
 
-"Bhishma said, 'Drupada, O chastiser of foes, bestowed great attention on everything in connection with that daughter of his, teaching her writing and painting and all the arts.
+"Bhishma said, 'Thus addressed, O king, by that messenger, king Drupada, like a thief caught (in the act), could not speak.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +59,11 @@ _भीष्मजी कहते हैं—_ राजन्! दूतक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He exerted himself greatly, by sending sweet-speeched emissaries with his own instruction to them, saying,--This is not so,--in order to pacify his brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यत्नमकरोत् तीव्रं सम्बन्धिन्यनुमानने।  
@@ -81,7 +86,7 @@ _भीष्मजी कहते हैं—_ राजन्! दूतक�
 
 <details><summary>Ganguli</summary>
 
-And in arrows and weapons that child became a disciple of Drona. And the child's mother, of superior complexion, then urged the king (her husband) to find, O monarch, a wife for her, as if she were a son.
+King Hiranyavarman, however, ascertaining once again, that the child of the king of the Panchalas was really a daughter, issued out of his city without losing any time.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +114,11 @@ And in arrows and weapons that child became a disciple of Drona. And the child's
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then sent messages unto all his powerful friends about that deception practised on his daughter, of which he had heard from her nurses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामास मित्राणाममितौजसाम् ।  
@@ -131,7 +141,7 @@ And in arrows and weapons that child became a disciple of Drona. And the child's
 
 <details><summary>Ganguli</summary>
 
-Then Prishata, beholding that daughter of his to have attained the full development of youth and assured of her sex began to consult with his queen. And Drupada said, 'This daughter of mine that so enhanceth my woe, hath attained her youth. Concealed, however, she hath hitherto been by me at the words of the trident-bearing deity!' The queen replied, 'That, O great king, can never be untrue! Why, indeed, would the Lord of the three worlds say that would not occur? If it pleases thee, O king, I will speak, and listen to my words, and, O son of Prishata's race, having listened to me, follow thy own inclination!
+Then, that best of kings, having mustered a large army, resolved, O Bharata, to march against Drupada.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +169,11 @@ Then Prishata, beholding that daughter of his to have attained the full developm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O monarch, king Hiranyavarman held a consultation with his ministers about the ruler of the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्मन्त्रयामास मन्त्रिभिः स महीपतिः।  
@@ -181,11 +196,6 @@ Then Prishata, beholding that daughter of his to have attained the full developm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Let the wedding of this child with a wife be caused to be performed carefully. The words of that god will be true.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,7 +253,7 @@ Let the wedding of this child with a wife be caused to be performed carefully. T
 
 <details><summary>Ganguli</summary>
 
-This is my certain belief!'
+And it was settled among those high-souled kings that if, O monarch, Sikhandin was really a daughter, they should bind the ruler of the Panchalas and drag him from his city, and installing another king over the Panchalas they should slay Drupada with Sikhandin.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,7 +285,9 @@ _भीष्म कहते हैं—_ राजा द्रुपद उ�
 
 <details><summary>Ganguli</summary>
 
-Then that royal couple, having settled their resolution of that affair, chose the daughter of the king of the Dasarnakas as their son's wife. After this, the royal Drupada, that lion among kings, having enquired about the purity of descent, of all the rulers of the earth, selected the daughter of the king of Dasarnakas for wife to Sikhandin. He, who was called the king of the Dasarnakas was named Hiranyavarman; and he gave away his daughter to Sikhandin. And Hiranyavarman, the king of the Dasarnakas, was a powerful monarch, incapable of being easily vanquished. Incapable of being resisted, that high-souled monarch possessed a large army. And sometimes after the wedding, the daughter of Hiranyavarman, O best of monarchs, attained her youth while the daughter of Drupada also had attained hers. And Sikhandin, after marriage, came back to Kampilya. And the former soon came to know that the latter was a woman like herself. And the daughter of Hiranyavarman, having ascertained that Sikhandin was really a woman, bashfully represented unto her nurses and companions everything about the so-called son of the king of the Panchalas. Then, O tiger among kings, those nurses of the Dasarnakas country were filled with great grief and sent emissaries unto their king. And those emissaries represented unto the king of the Dasarnakas everything about the imposture that had taken place. And, thereupon, the king of the Dasarnakas was filled with wrath. Indeed, O bull of the Bharata race, Hiranyavarman, hearing the news after the expiry of a few days was much afflicted with wrath. The ruler of the Dasarnakas then, filled with fierce wrath, sent a messenger to Drupada's abode. And the messenger of king Hiranyavarman, having alone approached Drupada, took him aside and said unto him in private, 'The king of the Dasarnakas, O monarch, deceived by thee and enraged, O sinless one, at the insult thou hast offered him, hath said these words unto thee,--Thou hast humiliated me!
+Taking that to be the fixed resolution (of all whom he had summoned) king Hiranyavarman once more sent an envoy to the descendant of Prishata, saying 'I will slay thee, be calm.'
+
+"Bhishma continued, 'King Drupada was not naturally courageous. In consequence, again, of that offence of his, he became filled with fear. Sending his envoys again to the ruler of the Dasarnakas, king Drupada, afflicted with grief, approached his wife and took counsel with her.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +336,11 @@ Then that royal couple, having settled their resolution of that affair, chose th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And possessed with great fright and with heart afflicted with grief, the king of the Panchalas said unto his favourite wife, the mother of Sikhandin, these words, 'My powerful brother, king Hiranyavarman, having mustered a large force, is coming towards me in anger. Fools that we both are, what are we now to do in respect of this our daughter? Thy son, Sikhandin, hath been suspected to be a daughter. Under this suspicion, Hiranyavarman with his allies and followed by his army wisheth to slay me thinking that he hath been received by me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभियास्यति मां कोपात् सम्बन्धी सुमहाबलः।  
@@ -366,6 +383,11 @@ Then that royal couple, having settled their resolution of that affair, chose th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of beautiful hips, tell us now what is true or false in this, O beautiful lady! O blessed lady, hearing from thee first, I will settle how to act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति संचिन्त्य यत्नेन समित्रः सबलानुगः।  
@@ -390,7 +412,7 @@ Then that royal couple, having settled their resolution of that affair, chose th
 
 <details><summary>Ganguli</summary>
 
-Without doubt it was not wisely done by thee!
+I am very much endangered and this child, Sikhandin, also is equally so. Indeed, O queen, O lady of the fairest complexion, thou too art threatened with danger! For the relief of all, tell me who asketh thee what the truth is! O thou of beautiful hips and sweet smiles, hearing what thou hast to say I shall act suitably. Although I have been deceived by thee as to the duties I owe towards a son, yet, O beautiful lady, from kindness I will act towards you both in a suitable manner.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,7 +457,7 @@ Without doubt it was not wisely done by thee!
 
 <details><summary>Ganguli</summary>
 
-Thou hadst, from folly, solicited my daughter for thy daughter!
+Therefore, do not fear, nor let this daughter of thine fear anything.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +484,11 @@ Thou hadst, from folly, solicited my daughter for thy daughter!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, I have deceived the king of the Dasarnakas. Tell me, O highly blessed lady, how may I act towards him so that all may yet turn up well!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,7 +517,7 @@ Thou hadst, from folly, solicited my daughter for thy daughter!
 
 <details><summary>Ganguli</summary>
 
-O wicked one, reap now the consequence of that act of deception' I will now slay thee with all thy relatives and advisers! Wait a little!'"
+Indeed, although the king knew everything, yet he addressed his wife in the presence of others in this way, to proclaim his own innocence before others. His queen then answered him in the following words.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

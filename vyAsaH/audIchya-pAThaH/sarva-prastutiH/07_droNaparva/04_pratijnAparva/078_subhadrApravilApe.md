@@ -29,9 +29,9 @@ title_full = "078 सुभद्राका विलाप और श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–3)</summary>
+<details><summary>Ganguli</summary>
 
-Wretched as I am, it is evident that I shall have to go to Yama's abode.
+"Sanjaya said, 'Hearing these words of the high-souled Kesava, Subhadra, afflicted with grief on account of the death of her son, began to indulge in these piteous lamentations: 'Oh, son of my wretched self, O thou that wast in prowess equal to thy father, O child, how couldst thou perish, going to battle!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +85,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, how doth that face of thine which resembleth the blue lotus and is graced with beautiful teeth and excellent eyes, now seem, now that, O child, it is covered with battle's dust! Without doubt, thee so brave and unreturning, thee fallen on the field, with beautiful head and neck and arms, with broad chest, low belly, thy limbs decked with ornaments, thee that art endued with beautiful eyes, thee that art mangled with weapon wounds, thee all creatures are, without doubt, beholding as the rising moon!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमिन्दीवरश्यामं सुदंष्ट्रं चारुलोचनम् ।  
@@ -107,9 +112,9 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 4–11)</summary>
+<details><summary>Ganguli</summary>
 
-When again shall I cast my eyes on that face of thine, adorned, with large eyes and beautiful locks that smooth face without pimples, from which sweet words and exquisite fragrance constantly issued?
+Alas, thou whose bed used to be overlaid with the whitest and costliest sheets, alas, deserving as thou art of every luxury, how dost thou sleep today on the bare earth, thy body pierced with arrows?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +158,11 @@ When again shall I cast my eyes on that face of thine, adorned, with large eyes 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That hero of mighty arms who used of old to be waited upon by the foremost of beautiful women, alas, how can he, fallen on the field of battle, pass his time now in the company of jackals!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +216,11 @@ When again shall I cast my eyes on that face of thine, adorned, with large eyes 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who of old was praised with hymns by singers and bards and panegyrists, alas, he is today greeted by fierce and yelling cannibals and beasts of prey.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवेषु च नाथेषु वृष्णिवीरेषु वा विभो।  
@@ -226,6 +241,13 @@ When again shall I cast my eyes on that face of thine, adorned, with large eyes 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O lord, and all the Panchalas, for thy protectors?
+
+Oh son, O sinless one, I am not yet gratified with looking at thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतृप्तदर्शना पुत्र दर्शनस्य तवानघ।  
@@ -245,6 +267,11 @@ When again shall I cast my eyes on that face of thine, adorned, with large eyes 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wretched as I am, it is evident that I shall have to go to Yama's abode. When again shall I cast my eyes on that face of thine, adorned, with large eyes and beautiful locks that smooth face without pimples, from which sweet words and exquisite fragrance constantly issued?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,7 +393,7 @@ Thou wast the sister's son of Vasudeva, the son of the wielder of Gandiva, and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 16–41)</summary>
+<details><summary>Ganguli</summary>
 
 Oh, every thing human is as transitory as a bubble of water.
 </details>
@@ -509,11 +536,9 @@ Without, doubt, the conduct of the Destroyer cannot be understood even by the wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–23)</summary>
+<details><summary>Ganguli</summary>
 
 O son, let that end be thine which is theirs that perform sacrifices and theirs that are Brahmanas of purified soul, and theirs that have practised Brahmacharya, and theirs that have bathed in sacred waters, and theirs that are grateful and charitable and devoted to the service of their preceptors, and theirs that have made sacrificial presents in profusion. That end which is theirs that are brave and unretreating while engaged in battle, or theirs that have fallen in battle, having slain their foes, let that end be thine. That auspicious end which is theirs that have given away a thousand kine, or theirs that have given away in sacrifices, or theirs that give away houses and mansions agreeable to the recipients, that end which is theirs that give away gems and jewels to deserving Brahmanas, or theirs that are punishers of crime, O, let that end be thine. That end which is attained by Munis of rigid vows by Brahmacharya, or that which is attained by those women that adhere to but one husband, O son, let that end be thine.
-
-That eternal end which is attained by kings by means of good behaviour, or by those persons that have cleansed themselves by leading, one after another, all the four modes of life, and through due observance of their duties, that end which is theirs that are compassionate to the poor and the distressed, or theirs that equitably divide sweets amongst themselves and their dependants, or theirs that are never addicted to deceit and wickedness, O son, let that end be thine!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,9 +583,9 @@ That eternal end which is attained by kings by means of good behaviour, or by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 24–25)</summary>
+<details><summary>Ganguli</summary>
 
-That end which is theirs that are observant of vows, or theirs that are virtuous, or theirs that are devoted to the service of preceptors, or theirs that have never sent away a guest unentertained, O son, let that end be thine. That end which is theirs that succeed in distress and the most difficult straits in preserving the equanimity of their souls, however much scorched they might be by the fire of grief, O son, let that end be thine. O son, let that end be thine which is theirs that are always devoted to the service of their fathers and mothers, or theirs that are devoted to their own wives only.
+That eternal end which is attained by kings by means of good behaviour, or by those persons that have cleansed themselves by leading, one after another, all the four modes of life, and through due observance of their duties, that end which is theirs that are compassionate to the poor and the distressed, or theirs that equitably divide sweets amongst themselves and their dependants, or theirs that are never addicted to deceit and wickedness, O son, let that end be thine! That end which is theirs that are observant of vows, or theirs that are virtuous, or theirs that are devoted to the service of preceptors, or theirs that have never sent away a guest unentertained, O son, let that end be thine.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,7 +640,7 @@ That end which is theirs that are observant of vows, or theirs that are virtuous
 
 <details><summary>Ganguli</summary>
 
-O son, let that end be thine which is attained by those wise men who, restraining themselves from the wives of others, seek the companionship of only their own wives in season.
+That end which is theirs that succeed in distress and the most difficult straits in preserving the equanimity of their souls, however much scorched they might be by the fire of grief, O son, let that end be thine. O son, let that end be thine which is theirs that are always devoted to the service of their fathers and mothers, or theirs that are devoted to their own wives only. O son, let that end be thine which is attained by those wise men who, restraining themselves from the wives of others, seek the companionship of only their own wives in season.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -645,7 +670,7 @@ O son, let that end be thine which is attained by those wise men who, restrainin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 27–29)</summary>
+<details><summary>Ganguli</summary>
 
 O son, let that end be thine which is theirs that look upon all creatures with an eye of peace, or theirs that never give pain to others, or theirs that always forgive.
 </details>
@@ -717,7 +742,7 @@ O son, let that end be thine which is theirs that abstain from honey, meat, wine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 31–32)</summary>
+<details><summary>Ganguli</summary>
 
 "And while cheerless Subhadra, afflicted with grief, was indulging in such lamentations, the princess of Panchala (Draupadi), accompanied by Virata's daughter (Uttara), came to her.
 </details>
@@ -762,7 +787,7 @@ O son, let that end be thine which is theirs that abstain from honey, meat, wine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 33–34)</summary>
+<details><summary>Ganguli</summary>
 
 All of them, in great grief, wept copiously and indulged in heart-rending lamentations.
 </details>
@@ -838,9 +863,9 @@ And like persons reft of reason by sorrow, they fainted away and fell down on th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 36–39)</summary>
+<details><summary>Ganguli</summary>
 
-And the lotus-eyed one said, 'Grieve not, O Subhadra! O Panchali, console Uttara!
+And the lotus-eyed one said, 'Grieve not, O Subhadra!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,9 +938,9 @@ And the lotus-eyed one said, 'Grieve not, O Subhadra! O Panchali, console Uttara
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 40–41)</summary>
+<details><summary>Ganguli</summary>
 
-Abhimanyu, that bull among Kshatriyas, hath obtained the most laudable goal. O thou of beautiful face, let all the other men yet alive in our race obtain that goal which Abhimanyu of great fame hath obtained.
+O Panchali, console Uttara! Abhimanyu, that bull among Kshatriyas, hath obtained the most laudable goal. O thou of beautiful face, let all the other men yet alive in our race obtain that goal which Abhimanyu of great fame hath obtained.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -90,9 +90,9 @@ Listen to me as I describe in detail how he fought with the Pandavas. Large stee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 3–4)</summary>
+<details><summary>Ganguli</summary>
 
-His standard bearing the device of a large boar in silver, looked exceedingly beautiful.
+His standard bearing the device of a large boar in silver, looked exceedingly beautiful. With his white umbrella and banners, and the yak-tails with which he was fanned--which are regal indications--he shone like the Moon himself in the firmament.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,7 +137,7 @@ His standard bearing the device of a large boar in silver, looked exceedingly be
 
 <details><summary>Ganguli</summary>
 
-With his white umbrella and banners, and the yak-tails with which he was fanned--which are regal indications--he shone like the Moon himself in the firmament. His car-fence made of iron was decked with pearls and diamonds and gems and gold. And it looked resplendent like the firmament bespangled with luminous bodies.
+His car-fence made of iron was decked with pearls and diamonds and gems and gold. And it looked resplendent like the firmament bespangled with luminous bodies.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,7 +202,7 @@ Drawing his large bow and scattering countless shafts, he once more filled up th
 
 <details><summary>Ganguli</summary>
 
-And he pierced Satyaki with three arrows, and Vrikodara with eight; and having pierced Dhrishtadyumna. with sixty arrows, he pierced Drupada with five sharp ones, and Sikhandin with ten. Piercing then the Kaikeyas with five and twenty arrows, Jayadratha pierced each of the five sons of Draupadi with three arrows. And piercing Yudhishthira then with seventy arrows, the ruler of the Sindhus pierced the other heroes of the Pandava army with thick showers of shafts. And that feat of his seemed exceedingly wonderful. Then, O monarch, the valiant son of Dharma, aiming Jayadratha's bow, cut it off with a polished and well-tempered shaft, smiling the while. Within the twinkling, however, of the eye, the ruler of the Sindhus took up another bow and piercing Pratha (Yudhishthira) with ten arrows struck each of the others with three shafts. Marking that lightness of hands showed by Jayadratha, Bhima then with three broad-headed shafts, quickly felled on the earth his bow, standard and umbrella. The mighty Jayadratha then, taking up another bow, strung it and felled Bhima's standard and bow and steeds. O sire! His bow cut off, Bhimasena then jumping down from that excellent car whose steeds had been slain, mounted on the car of Satyaki, like a lion jumping to the top of a mountain.
+And he pierced Satyaki with three arrows, and Vrikodara with eight; and having pierced Dhrishtadyumna. with sixty arrows, he pierced Drupada with five sharp ones, and Sikhandin with ten. Piercing then the Kaikeyas with five and twenty arrows, Jayadratha pierced each of the five sons of Draupadi with three arrows. And piercing Yudhishthira then with seventy arrows, the ruler of the Sindhus pierced the other heroes of the Pandava army with thick showers of shafts. And that feat of his seemed exceedingly wonderful. Then, O monarch, the valiant son of Dharma, aiming Jayadratha's bow, cut it off with a polished and well-tempered shaft, smiling the while. Within the twinkling, however, of the eye, the ruler of the Sindhus took up another bow and piercing Pratha (Yudhishthira) with ten arrows struck each of the others with three shafts. Marking that lightness of hands showed by Jayadratha, Bhima then with three broad-headed shafts, quickly felled on the earth his bow, standard and umbrella. The mighty Jayadratha then, taking up another bow, strung it and felled Bhima's standard and bow and steeds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,11 +228,6 @@ And he pierced Satyaki with three arrows, and Vrikodara with eight; and having p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 10–11)</summary>
-
-Seeing this, thy troops were filled with joy.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,11 +274,6 @@ Seeing this, thy troops were filled with joy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–13)</summary>
-
-And they loudly shouted, 'Excellent!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्‌ तस्य लाघवं ज्ञात्वा भीमो भल्लैस्त्रिभिस्त्रिभिः।  
@@ -309,6 +299,11 @@ And they loudly shouted, 'Excellent!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sire!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,7 +333,7 @@ And they loudly shouted, 'Excellent!
 
 <details><summary>Ganguli</summary>
 
-Excellent!'
+His bow cut off, Bhimasena then jumping down from that excellent car whose steeds had been slain, mounted on the car of Satyaki, like a lion jumping to the top of a mountain.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,9 +356,9 @@ Excellent!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 15–16)</summary>
+<details><summary>Ganguli</summary>
 
-And they repeatedly applauded that feat of the ruler of the Sindhus.
+Seeing this, thy troops were filled with joy. And they loudly shouted, 'Excellent! Excellent!' And they repeatedly applauded that feat of the ruler of the Sindhus.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,7 +457,7 @@ Indeed, those heroes, viz., the Matsyas, the Panchalas, the Kaikeyas, and the Pa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 19–21)</summary>
+<details><summary>Ganguli</summary>
 
 Everyone amongst thy enemies who endeavoured to pierce the array that had been formed by Drona, was checked by the ruler of the Sindhus in consequence of the boon he had got (from Mahadeva).'"
 </details>

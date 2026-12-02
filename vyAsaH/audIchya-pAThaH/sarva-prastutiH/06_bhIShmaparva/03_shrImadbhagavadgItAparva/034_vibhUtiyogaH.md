@@ -35,6 +35,11 @@ _यत्तेऽहं प्रीयमाणाय_ ६_ वक्ष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'Once more still, O mighty-armed one, listen to my supernal words which, from desire of (thy) good, I say unto thee that wouldst be pleased (therewith).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव महाबाहो शृणु मे परमं वचः।  
@@ -67,23 +72,6 @@ _न मे विदुः सुरगणाः_ २_ प्रभवं न �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I destroy the darkness born of ignorance, by the brilliant lamp of knowledge, (myself) dwelling in their souls.' [^g6_6_34_1_n1] [^g6_6_34_1_n2] [^g6_6_34_1_n3] [^g6_6_34_1_n4] [^g6_6_34_1_n5] [^g6_6_34_1_n6]
-
-[^g6_6_34_1_n1]: Telang renders Paramam 'excellent'; Mr. John Davies, 'all important'. The meaning is referring to the 'Supreme Soul'.
-
-[^g6_6_34_1_n2]: Both Sankara and Sreedhara explain Sarvassas as "in every way". i.e., as creator, as guide, &c.
-
-[^g6_6_34_1_n3]: Prajas offspring, including, as Sankara says, both mobile, and immobile, therefore, not mankind alone.
-
-[^g6_6_34_1_n4]: Bhava-samanwitas is explained by Sreedhara as "full of love", which K. T. Telang accepts. Sankara explains it as "endued with penetration into the knowledge of the Supreme object."
-
-[^g6_6_34_1_n5]: Tityam, ever, is connected with what follows and not what precedes. Thus Sreedhara. Mr. Davies connects it with Kathayantas.
-
-[^g6_6_34_1_n6]: K. T. Telang renders buddhi-yogam as knowledge; Mr. Davies, as mental devotion and Sankara, "devotion by special insight."
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _न मे विदुः सुरगणाः_ २_ प्रभवं न महर्षयः_ ३_।_  
@@ -110,6 +98,11 @@ _न मे विदुः सुरगणाः_ २_ प्रभवं न �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hosts of gods know not my origin, nor the great Rishis, since I am, in every way, the source of the gods and the great Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,7 +139,7 @@ _अहिंसा_ १_ समता_ २_ तुष्टिस्तपो_ 
 
 <details><summary>Ganguli</summary>
 
-"Arjuna said, 'Thou art the Supreme Brahma, the Supreme Abode, the Holiest of the Holy, the eternal Male Being Divine, the First of gods Unborn, the Lord.
+He that knoweth me as the Supreme Lord of the worlds, without birth and beginning, (he), undeluded among mortals, is free from all sins.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +210,11 @@ _सोऽविकम्पेन योगेन_ २_ युज्यते �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Intelligence, knowledge, the absence of delusion, forgiveness, truth, self-restraint, and tranquillity, pleasure, pain, birth, death, fear, and also security, abstention from harm, evenness of mind, contentment, ascetic austerities, gift, fame, infamy, these several attributes of creatures arise from me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः।  
@@ -248,6 +246,11 @@ _सोऽविकम्पेन योगेन_ २_ युज्यते �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Seven great Rishis, the four Maharishis before (them), and the Manus, partaking of my nature, were born from my mind, of whom in this world are these offsprings. He that knoweth truly this pre-eminence and mystic power of mine, becometh possessed of unswerving devotion. Of this (there is) no doubt. I am the origin of all things, from me all things proceed. Thinking thus, the wise, endued with my nature, worship me. Their hearts on me, their lives devoted to me, instructing one another, and gloryfying me they are ever contented and happy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +317,11 @@ _मच्चित्ता_ [३] _मद्‌गतप्राणा_ [४_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto them always devoted, and worshipping (me) with love, I give that devotion in the form of knowledge by which they come to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्।  
@@ -342,6 +350,11 @@ _नाशयाम्यात्मभावस्थो ज्ञानदी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of them, for compassion's sake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,7 +393,21 @@ _आहुस्त्वामृषयः_ ५_ सर्वे देवर�
 
 <details><summary>Ganguli</summary>
 
-All the Rishis proclaim thee thus, and also the celestial Rishi Narada; and Asita, Devala, (and) Vyasa; thyself also tellest me (so).
+I destroy the darkness born of ignorance, by the brilliant lamp of knowledge, (myself) dwelling in their souls.' [^g6_6_34_1_n1] [^g6_6_34_1_n2] [^g6_6_34_1_n3] [^g6_6_34_1_n4] [^g6_6_34_1_n5] [^g6_6_34_1_n6]
+
+[^g6_6_34_1_n1]: Telang renders Paramam 'excellent'; Mr. John Davies, 'all important'. The meaning is referring to the 'Supreme Soul'.
+
+[^g6_6_34_1_n2]: Both Sankara and Sreedhara explain Sarvassas as "in every way". i.e., as creator, as guide, &c.
+
+[^g6_6_34_1_n3]: Prajas offspring, including, as Sankara says, both mobile, and immobile, therefore, not mankind alone.
+
+[^g6_6_34_1_n4]: Bhava-samanwitas is explained by Sreedhara as "full of love", which K. T. Telang accepts. Sankara explains it as "endued with penetration into the knowledge of the Supreme object."
+
+[^g6_6_34_1_n5]: Tityam, ever, is connected with what follows and not what precedes. Thus Sreedhara. Mr. Davies connects it with Kathayantas.
+
+[^g6_6_34_1_n6]: K. T. Telang renders buddhi-yogam as knowledge; Mr. Davies, as mental devotion and Sankara, "devotion by special insight."
+
+"Arjuna said, 'Thou art the Supreme Brahma, the Supreme Abode, the Holiest of the Holy, the eternal Male Being Divine, the First of gods Unborn, the Lord. All the Rishis proclaim thee thus, and also the celestial Rishi Narada; and Asita, Devala, (and) Vyasa; thyself also tellest me (so).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,7 +449,7 @@ _अर्जुन बोले—_ आप परम ब्रह्म, पर
 
 <details><summary>Ganguli</summary>
 
-All this that thou tellest me, O Kesava, I regard as true since, O Holy One, neither the gods nor the Danavas understand thy manifestation. Thou only knowest thyself by thyself.
+All this that thou tellest me, O Kesava, I regard as true since, O Holy One, neither the gods nor the Danavas understand thy manifestation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,11 +487,6 @@ All this that thou tellest me, O Kesava, I regard as true since, O Holy One, nei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O Best of Male Beings.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमेवात्मनाऽऽत्मानं वेत्थ त्वं पुरुषोत्तम।  
@@ -494,7 +516,7 @@ O Best of Male Beings.
 
 <details><summary>Ganguli</summary>
 
-O Creator of all things; O Lord of all things, O God of gods, O Lord of the Universe, it behoveth thee to declare without any reservation, those divine perfections of thine by which perfections pervading these worlds thou abidest.
+Thou only knowest thyself by thyself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,7 +546,7 @@ O Creator of all things; O Lord of all things, O God of gods, O Lord of the Univ
 
 <details><summary>Ganguli</summary>
 
-How shall I, ever meditating, know thee, O thou of mystic powers, in what particular states mayst thou, O Holy One, be meditated upon by me?
+O Best of Male Beings.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,7 +580,7 @@ How shall I, ever meditating, know thee, O thou of mystic powers, in what partic
 
 <details><summary>Ganguli</summary>
 
-Do thou again, O Janardana, copiously declare thy mystic powers and (thy) perfections, for I am never satiated with hearing thy nectar-like words." [^g6_6_34_2_n1]
+O Creator of all things; O Lord of all things, O God of gods, O Lord of the Universe, it behoveth thee to declare without any reservation, those divine perfections of thine by which perfections pervading these worlds thou abidest. How shall I, ever meditating, know thee, O thou of mystic powers, in what particular states mayst thou, O Holy One, be meditated upon by me? Do thou again, O Janardana, copiously declare thy mystic powers and (thy) perfections, for I am never satiated with hearing thy nectar-like words." [^g6_6_34_2_n1]
 
 [^g6_6_34_2_n1]: To know thee fully is impossible. In what particular forms or manifestations, therefore, shall I think of thee? The word Bhava in the second line is rendered "entities" by K. T. Telang, and "form of being" by Mr. Davies.
 </details>
@@ -1046,7 +1068,7 @@ Of created things I am the beginning and the end and also the middle, O Arjuna. 
 
 <details><summary>Ganguli</summary>
 
-Among all letters I am the letter A, and (the compound called) Dwanda among all compounds. I am also Time Eternal, and I am the Ordainer with face turned on every side. I am Death that seizeth all, and the source of all, that is to be.
+Among all letters I am the letter A, and (the compound called) Dwanda among all compounds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,11 +1100,6 @@ Among all letters I am the letter A, and (the compound called) Dwanda among all 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Among females, I am Fame, Fortune, Speech, Memory, Intelligence, Constancy, Forgiveness.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युः सर्वहरश्चाहमुद्भवश्च भविष्यताम् ।  
@@ -1112,7 +1129,7 @@ Among females, I am Fame, Fortune, Speech, Memory, Intelligence, Constancy, Forg
 
 <details><summary>Ganguli</summary>
 
-Of the Sama hymns, I am the Vrihat-sama and Gayatri among metres. Of the months, I am Margasirsha, of the seasons (I am) that which is productive of flowers.
+I am also Time Eternal, and I am the Ordainer with face turned on every side. I am Death that seizeth all, and the source of all, that is to be. Among females, I am Fame, Fortune, Speech, Memory, Intelligence, Constancy, Forgiveness. Of the Sama hymns, I am the Vrihat-sama and Gayatri among metres. Of the months, I am Margasirsha, of the seasons (I am) that which is productive of flowers.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

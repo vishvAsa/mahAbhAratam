@@ -184,7 +184,7 @@ _इन्द्रियाणिद शैकं च पञ्च चेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 6–24)</summary>
+<details><summary>Ganguli</summary>
 
 The great elements, egoism, intellect, the unmanifest (viz., Prakriti), also the ten senses, the one (manas), the five objects of sense, desire, aversion, pleasure, pain, body consciousness, courage,--all this in brief hath been declared to be Kshetra in its modified form.
 </details>
@@ -505,11 +505,6 @@ _सर्वतःश्रुतिमल्लोके सर्वमाव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-whose hands and feet are on all sides, whose eyes, heads and faces are on all sides, who dwells pervading everything in the world, who is possessed of all the qualities of the senses (though) devoid of the senses, without attachment (yet) sustaining all things, without attributes (yet) enjoying (a) all attributes, without and within all creatures, immobile and mobile, not knowable because of (his) subtlety, remote yet near, undistributed in all beings, (yet) remaining as if distributed, who is the sustainer of (all) beings, the absorber and the creator (of all); who is the light of all luminous bodies, who is said to be beyond all darkness; who is knowledge, the Object of knowledge, the End of knowledge and seated in the hearts of all.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहिरन्तश्च भूतानामचरं चरमेव च।
@@ -546,6 +541,11 @@ _सूक्ष्मत्वात्तदविज्ञेयं दूर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+whose hands and feet are on all sides, whose eyes, heads and faces are on all sides, who dwells pervading everything in the world, who is possessed of all the qualities of the senses (though) devoid of the senses, without attachment (yet) sustaining all things, without attributes (yet) enjoying (a) all attributes, without and within all creatures, immobile and mobile, not knowable because of (his) subtlety, remote yet near, undistributed in all beings, (yet) remaining as if distributed, who is the sustainer of (all) beings, the absorber and the creator (of all); who is the light of all luminous bodies, who is said to be beyond all darkness; who is knowledge, the Object of knowledge, the End of knowledge and seated in the hearts of all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,7 +597,7 @@ _ज्ञानं ज्ञेयं_ ४_ ज्ञानगम्यं ह�
 
 <details><summary>Ganguli</summary>
 
-Thus Kshetra, and Knowledge, and the Object of Knowledge, have been declared (to thee) in brief. My devotee, knowing (all) this, becomes one in spirit with me. Know that Nature and Spirit are both without beginning (and) know (also) that all modifications and all qualities spring from Nature. Nature is said to be the source of the capacity of enjoying pleasures and pains. For Spirit, dwelling in nature enjoyeth the qualities born of Nature. The cause of its births in good or evil wombs is (its) connection with the qualities.
+Thus Kshetra, and Knowledge, and the Object of Knowledge, have been declared (to thee) in brief.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,11 +628,6 @@ Thus Kshetra, and Knowledge, and the Object of Knowledge, have been declared (to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The Supreme Purusha in this body is said to be surveyor, approver, supporter, enjoyer, the mighty lord, and also the Supreme Soul.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +671,11 @@ _विकारांश्च गुणांश्चैव_ १_ विद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My devotee, knowing (all) this, becomes one in spirit with me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यकरणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।  
@@ -700,11 +700,6 @@ _विकारांश्च गुणांश्चैव_ १_ विद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 21–23)</summary>
-
-He who thus knows Spirit, and Nature, with the qualities, in whatever state he may be, is never born again.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +731,11 @@ He who thus knows Spirit, and Nature, with the qualities, in whatever state he m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that Nature and Spirit are both without beginning (and) know (also) that all modifications and all qualities spring from Nature. Nature is said to be the source of the capacity of enjoying pleasures and pains. For Spirit, dwelling in nature enjoyeth the qualities born of Nature. The cause of its births in good or evil wombs is (its) connection with the qualities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपद्रष्टानुमन्ता च भर्ता भोक्ता महेश्वरः।  
@@ -762,6 +762,13 @@ He who thus knows Spirit, and Nature, with the qualities, in whatever state he m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Supreme Purusha in this body is said to be surveyor, approver, supporter, enjoyer, the mighty lord, and also the Supreme Soul.
+
+He who thus knows Spirit, and Nature, with the qualities, in whatever state he may be, is never born again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,9 +862,9 @@ _तेऽपि चातितरन्त्येव_ ५_ मृत्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 26–27)</summary>
+<details><summary>Ganguli</summary>
 
-Whatever entity, immobile or mobile, cometh into existence, know that, O bull of Bharata's race, to be from the connection of Kshetra and Kshetrajna (matter and spirit). He seeth the Supreme Lord dwelling alike in all beings, the Imperishable in the Perishable. For seeing the Lord dwelling alike everywhere, one doth not destroy himself by himself, and then reacheth the highest goal.
+Whatever entity, immobile or mobile, cometh into existence, know that, O bull of Bharata's race, to be from the connection of Kshetra and Kshetrajna (matter and spirit).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -907,9 +914,9 @@ Whatever entity, immobile or mobile, cometh into existence, know that, O bull of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 28–29)</summary>
+<details><summary>Ganguli</summary>
 
-He seeth (truly) who seeth all actions to be wrought by nature alone in every way and the self likewise to be not the doer.
+He seeth the Supreme Lord dwelling alike in all beings, the Imperishable in the Perishable.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -967,9 +974,9 @@ He seeth (truly) who seeth all actions to be wrought by nature alone in every wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 30–31)</summary>
+<details><summary>Ganguli</summary>
 
-When one seeth the diversity of entities as existing in one, and the issue (everything) from that (One), then is one said to attain to Brahma. This inexhaustible Supreme Self, O son of Kunti, being without beginning and without attributes, doth not act, nor is stained even when stationed in the body.
+For seeing the Lord dwelling alike everywhere, one doth not destroy himself by himself, and then reacheth the highest goal.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1041,7 +1048,7 @@ _अनादित्वान्निर्गुणत्वात् पर
 
 <details><summary>Ganguli</summary>
 
-As space, which is ubiquitous, is never, in consequence of its subtlety tainted, so the soul, stationed in every body, is never tainted.
+He seeth (truly) who seeth all actions to be wrought by nature alone in every way and the self likewise to be not the doer. When one seeth the diversity of entities as existing in one, and the issue (everything) from that (One), then is one said to attain to Brahma. This inexhaustible Supreme Self, O son of Kunti, being without beginning and without attributes, doth not act, nor is stained even when stationed in the body. As space, which is ubiquitous, is never, in consequence of its subtlety tainted, so the soul, stationed in every body, is never tainted.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1105,7 +1112,7 @@ As the single Sun lights up the entire world, so the Spirit, O Bharata, lights u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 34–46)</summary>
+<details><summary>Ganguli</summary>
 
 They that, by the eye of knowledge, know the distinction between matter and spirit, and the deliverance from the nature of all entities, attain to the Supreme.
 </details>

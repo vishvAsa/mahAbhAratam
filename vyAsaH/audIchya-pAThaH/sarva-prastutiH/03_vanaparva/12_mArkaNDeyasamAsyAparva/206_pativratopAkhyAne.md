@@ -29,11 +29,6 @@ title_full = "206 कौशिक ब्राह्मण और पतिव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–6)</summary>
-
-Vaisampayana said, "O thou foremost of the Bharata race, king Yudhisthira then asked the illustrious Markandeya a difficult question about morality, saying, 'I desire to hear, O holy one, about the high and excellent virtue of women.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चिद् द्विजातिप्रवरो वेदाध्यायी तपोधनः।  
@@ -58,6 +53,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'There was, O Bharata, a virtuous ascetic of the name of Kausika and endued with wealth of asceticism and devoted to the study of the Vedas, he was a very superior Brahmana and that best of Brahmanas studied all the Vedas with the Angas and the Upanishadas and one day he was reciting the Vedas at the foot of a tree and at that time there sat on the top of that tree a female crane and that she-crane happened at that time to befoul the Brahmana's body and beholding that crane the Brahmana became very angry and thought of doing her an injury and as the Brahmana cast his angry glances upon the crane and thought also of doing her an injury, she fell down on the ground and beholding the crane thus fallen from the tree and insensible in death, the Brahmana was much moved by pity and the regenerate one began to lament for the dead crane saying, 'Alas, I have done a bad deed, urged by anger and malice!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +134,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Having repeated these words many times, that learned Brahmana entered a village for procuring alms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलाकां पतितां दृष्ट्वा गतसत्त्वामचेतनाम् ॥ ५ ॥  
@@ -170,9 +175,9 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–9)</summary>
+<details><summary>Ganguli</summary>
 
-I desire to hear from thee, O Brahmana, discourse about the subtle truths of morality. O regenerate Rishi, O best of men, the Sun, the Moon, the Wind, the Earth, the Fire, the father, the mother, the preceptor--these and other objects ordained by the gods, appear to us as Deities embodied! All these that are reverend ones are worthy of our best regard. So also is the woman who adoreth one lord.
+And, O bull of the Bharata race, in course of his eleemosynary round among the houses of persons of good lineage, the Brahmana entered one such house that he knew from before. And as he entered the house, he said, 'Give'. And he was answered by a female with the word, 'Stay'.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +202,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while the housewife was engaged, O king, in cleaning the vessel from which alms are given, her husband, O thou best of the Bharatas, suddenly entered the house, very much afflicted with hunger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,7 +238,7 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 
 <details><summary>Ganguli</summary>
 
-The worship that chaste wives offer unto their husbands appeareth to me to be fraught with great difficulty.
+The chaste housewife beheld her husband and disregarding the Brahmana, gave her lord water to wash his feet and face and also a seat and after that the black-eyed lady, placing before her lord savoury food and drink, humbly stood beside him desirous of attending to all his wants.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,7 +272,7 @@ The worship that chaste wives offer unto their husbands appeareth to me to be fr
 
 <details><summary>Ganguli</summary>
 
-O adorable one, it behoveth thee to discourse to us of the high and excellent virtue of chaste wives--of wives who restraining all their senses and keeping their hearts under complete control regard their husbands as veritable gods.
+And, O Yudhishthira, that obedient wife used every day to eat the orts of her husband's plate and, always conducting herself in obedience to the wishes of the lord, that lady ever regarded her husband, and all her heart's affections inclined towards her lord.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,11 +295,6 @@ O adorable one, it behoveth thee to discourse to us of the high and excellent vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O holy and adorable one, all this appears to me to be exceedingly difficult of accomplishment.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवतं च पतिं मेने भर्तुश्चित्तानुसारिणी।  
@@ -309,11 +314,6 @@ O holy and adorable one, all this appears to me to be exceedingly difficult of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 14–16)</summary>
-
-O regenerate one, the worship that sons offer to their mothers and fathers and that wives offer to their husbands, both seem to me to be highly difficult.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +342,13 @@ O regenerate one, the worship that sons offer to their mothers and fathers and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of various and holy behaviour and skilful in all domestic duties and attentive to all her relatives, she always did what was agreeable and beneficial to her husband and she also, with rapt senses attended to the worship of the gods and the wants of guests and servants and her mother-in-law and father-in-law.
+
+"And while the lady of handsome eyes was still engaged in waiting upon her lord, she beheld that Brahmana waiting for alms and beholding him, she remembered that she had asked him to wait. And remembering all this, she felt abashed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तुश्चापि हितं यत् तत् सततं सानुवर्तते।  
@@ -369,6 +376,13 @@ O regenerate one, the worship that sons offer to their mothers and fathers and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then that chaste woman possessed of great fame, took something for alms and went out, O thou foremost of the Bharatas, for giving it unto that Brahmana. And when she came before him, the Brahmana said, 'O best of women, O blessed one, I am surprised at thy conduct! Having requested me to wait saying, 'Stay' thou didst not dismiss me!'
+
+"Markandeya continued, 'O lord of men beholding that Brahmana filled with wrath and blazing with his energy, that chaste woman began to conciliate him and said, 'O learned one, it behoveth thee to forgive me. My husband is my supreme god. He came hungry and tired and was being served and waited upon by me.' Hearing this, the Brahmana said, 'With thee Brahmanas are not worthy of superior regard. Exaltest thou thy husband above them?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ब्राह्मणं तदा दृष्ट्वा संस्थितं भैक्ष्यकाङ्क्षिणम्।  
@@ -394,11 +408,6 @@ O regenerate one, the worship that sons offer to their mothers and fathers and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 17–18)</summary>
-
-I do not behold anything that is more difficult than the severe virtue of chaste women.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +441,11 @@ I do not behold anything that is more difficult than the severe virtue of chaste
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leading a domestic life, dost thou disregard Brahmanas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं भवति त्वं मां तिष्ठेत्युक्त्वा वराङ्गने।  
@@ -457,9 +471,9 @@ _उसे देखकर ब्राह्मणने कहा—_ सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 19–20)</summary>
+<details><summary>Ganguli</summary>
 
-O Brahmana, the duties that women of good behaviour discharge with care and the conduct that is pursued by good sons towards their fathers and mothers appear to me to be most difficult of performance.
+Indra himself boweth down unto them, what shall I say of men on earth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,9 +532,9 @@ _स्त्री बोली—_ विद्वत्! क्षमा क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–22)</summary>
+<details><summary>Ganguli</summary>
 
-Those women that are each devoted to but one lord, they that always speak the truth, they that undergo a period of gestation for full ten months--there is nothing, O Brahmana, that is more difficult than that is done by these.
+Proud woman, dost thou not know it, hast thou never heard it, that the Brahmanas are like fire and may consume the entire earth?' At these words of that Brahmana the woman answered, 'I am no she-crane, O regenerate Rishi! O thou that art endued with the wealth of asceticism, cast off this anger of thine. Engaged as thou are, what canst thou do to me with these angry glances of thine?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,9 +591,9 @@ _तब ब्राह्मण बोला—_ क्या ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 23–25)</summary>
+<details><summary>Ganguli</summary>
 
-O worshipful one, women bring forth their offspring with great hazard to themselves and great pain and rear their children, O bull among Brahmanas, with great affection!
+I do not disregard Brahmanas. Endued with great energy of soul, they are like unto the gods themselves. But, O sinless one, this fault of mine it behoveth thee to forgive.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +626,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know the energy and high dignity of Brahmanas that are possessed of wisdom. The waters of the ocean have been made brackish and undrinkable by the wrath of the Brahmanas. I know also the energy of Munis of souls under complete control and endued with blazing ascetic merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराधमिमं विप्र क्षन्तुमर्हसि मेऽनघ।  
@@ -633,9 +652,9 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 26–30)</summary>
+<details><summary>Ganguli</summary>
 
-Those persons also who being always engaged in acts of cruelty and there by incurring general hatred, succeed yet in doing their duties accomplish what, in my opinion, is exceedingly difficult.
+The fire of their wrath to this day hath not been extinguished in the forest of Dandaka.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,6 +683,11 @@ Those persons also who being always engaged in acts of cruelty and there by incu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was for his having disregarded the Brahmanas that the great Asura--the wicked and evil-minded Vatapi was digested when he came in contact with Agastya. It hath been heard by us that the powers and merits of high-souled Brahmanas are great. But, O Brahmana, as regenerate ones of high souls are great in wrath, so are they equally great in forgiveness. Therefore, O sinless one, it behoveth thee to forgive me in the matter of this my offence. O Brahmana, my heart inclineth to that merit which springeth from the service of my husband, for I regard my husband as the highest among all the gods. O best of Brahmanas, I practise that virtue which consists in serving my husband whom I regard as the highest Deity. Behold, O regenerate one, the merit that attaches to the service of one's husband!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +721,11 @@ Those persons also who being always engaged in acts of cruelty and there by incu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know that thou hast burnt a she-crane with thy wrath!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुप्रभावाः श्रूयन्ते ब्राह्मणानां महात्मनाम् ॥ २८ ॥  
@@ -726,6 +755,11 @@ Those persons also who being always engaged in acts of cruelty and there by incu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O best of regenerate ones, the anger that a person cherishes is the greatest of foes which that person hath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिशुश्रूषया धर्मो यः स मे रोचते द्विज।  
@@ -745,11 +779,6 @@ Those persons also who being always engaged in acts of cruelty and there by incu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O regenerate one, tell me the truths of the duties of the Kshatriya order. It is difficult, O twice-born one, for those high-souled ones to acquire virtue who by the duties of their order are obliged to do what is cruel.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,9 +805,9 @@ O regenerate one, tell me the truths of the duties of the Kshatriya order. It is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 32–33)</summary>
+<details><summary>Ganguli</summary>
 
-O holy one, thou art capable of answering all questions; I desire to hear thee discourse on all this.
+The gods know him for a Brahmana who hath cast off anger and passion. The gods know him for a Brahmana who always speaketh the truth here, who always gratifieth his preceptor, and who, though injured himself, never returneth the injury. The gods know him for a Brahmana who hath his senses under control, who is virtuous and pure and devoted to the study of the Vedas, and who hath mastery over anger and lust.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -806,6 +835,11 @@ O holy one, thou art capable of answering all questions; I desire to hear thee d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods know him for a Brahmana who, cognisant of morals and endued with mental energy, is catholic in religion and looketh upon all equal unto himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,11 +873,6 @@ O holy one, thou art capable of answering all questions; I desire to hear thee d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O thou foremost of Bhrigu's race, I desire to listen to all this, waiting respectfully on thee, O thou of excellent vows!'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितेन्द्रियो धर्मपरः स्वाध्यायनिरतः शुचिः ॥ ३४ ॥  
@@ -870,9 +899,9 @@ O thou foremost of Bhrigu's race, I desire to listen to all this, waiting respec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 35–36)</summary>
+<details><summary>Ganguli</summary>
 
-"Markandeya said, 'O thou foremost of the Bharata race, I will discourse to thee on all this truly, however difficult of answer thy question may be. Listen to me, therefore, as I speak unto thee. Some regard the mother as superior and some the father. The mother, however, that bringeth forth and some the father.
+The gods know him for a Brahmana who studieth himself and teacheth others, who performeth sacrifices himself and officiateth at the sacrifices of others, and who giveth away to the best of his means.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -929,7 +958,7 @@ O thou foremost of Bhrigu's race, I desire to listen to all this, waiting respec
 
 <details><summary>Ganguli</summary>
 
-The mother, however, that bringeth forth and reareth up offspring what is more difficult.
+The gods know that bull among the regenerate ones for a Brahmana who, endued with liberality of soul, practiseth the Brahmacharya vow and is devoted to study,--in fact who is vigilantly devoted to the study of the Vedas. Whatever conduceth to the happiness of the Brahmanas is always recited before these.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,11 +986,6 @@ The mother, however, that bringeth forth and reareth up offspring what is more d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Fathers also, by ascetic penances by worship of the gods, by adorations addressed to them, by bearing cold and heat, by incantations and other means desire to have children. And having by these painful expedients obtained children that are so difficult of acquisition, they then, O hero, are always anxious about the future of their sons and, O Bharata, both the father and the mother desire to see in their sons fame and achievements and prosperity and offspring and virtue.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -991,7 +1015,7 @@ Fathers also, by ascetic penances by worship of the gods, by adorations addresse
 
 <details><summary>Ganguli</summary>
 
-That son is virtuous who realises these hopes of his parents.
+Ever taking pleasure in truth, the hearts of such men never find joy in untruth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1021,9 +1045,9 @@ That son is virtuous who realises these hopes of his parents.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 40–42)</summary>
+<details><summary>Ganguli</summary>
 
-And, O great king, that son with whom the father and the mother are gratified, achieveth eternal fame and eternal virtue both here and thereafter.
+O thou best of regenerate ones, it hath been said that the study of the Vedas, tranquillity of soul, simplicity of behaviour, and repression of the senses, constitute the eternal duties of the Brahmana. Those cognisant with virtue and morals have said that truth and honesty are the highest virtue. Virtue that is eternal is difficult of being understood. But whatever it is, it is based on truth. The ancients have declared that virtue dependeth on sruti. But, O foremost of regenerate ones, virtue as exposed in sruti appears to be of various kinds. It is, therefore, too subtle of comprehension. Thou, O holy one, art cognisant of virtue, pure, and devoted to the study of the Vedas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,6 +1084,11 @@ And, O great king, that son with whom the father and the mother are gratified, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, however, O holy one, that thou dost not know what virtue in reality is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुधा दृश्यते धर्मः सूक्ष्म एव द्विजोत्तम।  
@@ -1087,9 +1116,9 @@ And, O great king, that son with whom the father and the mother are gratified, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 43–45)</summary>
+<details><summary>Ganguli</summary>
 
-As regards women again, neither sacrifice nor sraddhas, nor fasts are of any efficacy.
+Repairing to the city of Mithila, enquire thou of a virtuous fowler there, if indeed, O regenerate one, thou art not really acquainted with what constitutes the highest virtue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1119,6 +1148,11 @@ As regards women again, neither sacrifice nor sraddhas, nor fasts are of any eff
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There liveth in Mithila a fowler who is truthful and devoted to the service of his parents and who hath senses under complete control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1151,7 +1185,7 @@ As regards women again, neither sacrifice nor sraddhas, nor fasts are of any eff
 
 <details><summary>Ganguli</summary>
 
-By serving their husbands only they can win heaven.
+Even he will discourse to thee on virtue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,9 +1221,13 @@ By serving their husbands only they can win heaven.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 47–48)</summary>
+<details><summary>Ganguli</summary>
 
-O king, O Yudhishthira, remembering this alone, listen thou with attention to the duties of chaste women."
+Blessed be thou, O best of regenerate ones, if thou likest, repair thither. O faultless one, it behoveth thee to forgive me, if what I have said be unpalatable, for they that are desirous of acquiring virtue are incapable of injuring women!'
+
+"At these words of the chaste woman, the Brahmana replied, saying, 'I am gratified with thee. Blessed be thou; my anger hath subsided, O beautiful one! The reproofs uttered by thee will be of the highest advantage to me. Blessed be thou, I shall now go and accomplish what is so conducive, O handsome one, to my benefit!'
+
+"Markandeya continued, 'Dismissed by her, Kausika, that best of regenerate ones, left her house, and, reproaching himself, returned to his own abode.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

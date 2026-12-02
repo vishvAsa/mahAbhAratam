@@ -33,9 +33,7 @@ title_full = "063 दमयन्तीका विलाप तथा अज�
 
 <details><summary>Ganguli</summary>
 
-"Nala said, 'Surely, thy father's kingdom is as my own. But thither I will not, by any means, repair in this extremity. Once I appeared there in glory, increasing thy joy. How can I go there now in misery, augmenting thy grief?'
-
-"Vrihadaswa continued, 'Saying this again and again unto Damayanti, king Nala, wrapped in half a garment, comforted his blessed wife. And both attired in one cloth and wearied with hunger and thirst, in course of their wanderings, at last they came to a sheltered shed for travellers. And arrived at this place, the king of the Nishadhas sat down on the bare earth with the princes of Vidarbha. And wearing the same piece of cloth (with Damayanti), and dirty, and haggard, and stained with dust, he fell asleep with Damayanti on the ground in weariness. And suddenly plunged in distress, the innocent and delicate Damayanti with every mark of good fortune, fell into a profound slumber.
+Vrihadaswa said, "O king, after Nala had gone away, the beauteous Damayanti, now refreshed, timorously awoke in that lonely forest. And O mighty monarch, not finding her lord Naishadha, afflicted with grief and pain, she shrieked aloud in fright, saying, 'O lord? O mighty monarch! O husband, dost thou desert me? Oh, I am lost and undone, frightened in this desolate place. O illustrious prince, thou art truthful in speech, and conversant with morality.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +82,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How hast thou then, having pledged thy word, deserted me asleep in the woods?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,7 +146,7 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>Ganguli</summary>
 
-And, O monarch, while she slept, Nala, with heart and mind distraught, could not slumber calmly as before.
+Oh, why hast thou deserted thy accomplished wife, even devoted to thee, particularly one that hath not wronged thee, though wronged thou hast been by others? O king of men, it behoveth thee to act faithfull, according to those words thou hadst spoken unto me before in the presence of the guardians of the worlds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,7 +197,7 @@ And, O monarch, while she slept, Nala, with heart and mind distraught, could not
 
 <details><summary>Ganguli</summary>
 
-And reflecting on the loss of his kingdom, the desertion of his friends, and his distress in the woods, he thought with himself, 'What availeth my acting thus?
+O bull among men, that thy wife liveth even a moment after thy desertion of her, is only because mortals are decreed to die at the appointed time. O bull among men, enough of this joke! O irrepressible one, I am terribly frightened. O lord, show thyself. I see thee! I see thee, o king!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +226,11 @@ And reflecting on the loss of his kingdom, the desertion of his friends, and his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art seen, O Naishadha, Hiding thyself behind those shrubs, why dost thou not reply unto me? It is cruel of thee, O great king, that seeing me in this plight and so lamenting, thou dost not, O king, approach and comfort me. I grieve not for myself, nor for anything else. I only grieve to think how thou wilt pass thy days alone, O king. In the evening oppressed with hunger and thirst and fatigue, underneath the trees, how wilt it take with thee when thou seest me not?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृश्यसे दृश्यसे राजन्नेष दृष्टोऽसि नैषध।  
@@ -245,7 +253,7 @@ And reflecting on the loss of his kingdom, the desertion of his friends, and his
 
 <details><summary>Ganguli</summary>
 
-And what if I act not thus?
+And then Damayanti, afflicted with anguish and burning with grief, began to rush hither and thither, weeping in woe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,7 +309,7 @@ And what if I act not thus?
 
 <details><summary>Ganguli</summary>
 
-Is death the better for me now? Or should I desert my wife? She is truly devoted to me and suffereth this distress for my sake.
+And now the helpless princess sprang up, and now she sank down in stupor; and now she shrank in terror, and now she wept and wailed aloud.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,11 +331,6 @@ Is death the better for me now? Or should I desert my wife? She is truly devoted
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Separated from me, she may perchance wander to her relatives.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,11 +377,6 @@ Separated from me, she may perchance wander to her relatives.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Devoted as she is to me, if she stayeth with me, distress will surely be hers; while it is doubtful, if I desert her.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव शोकसंतप्ता मुहुर्निःश्वस्य विह्वला।  
@@ -398,6 +396,11 @@ Devoted as she is to me, if she stayeth with me, distress will surely be hers; w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhima's daughter devoted to her husband, burning in anguish and sighing ever more, and faint and weeping exclaimed, 'That being through whose imprecation the afflicted Naishadha suffereth this woe, shall bear grief that is greater than ours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,7 +429,9 @@ Devoted as she is to me, if she stayeth with me, distress will surely be hers; w
 
 <details><summary>Ganguli</summary>
 
-On the other hand, it is not unlikely that she may even have happiness some time.'
+May that wicked being who hath brought Nala of sinless heart this, lead a more miserable life bearing greater ills.'
+
+"Thus lamenting, the crowned consort of the illustrious (king) began to seek her lord in those woods, inhabited by beasts of prey. And the daughter of Bhima, wailing bitterly, wandered hither and thither like a maniac, exclaiming, 'Alas! Alas! Oh king!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +462,11 @@ On the other hand, it is not unlikely that she may even have happiness some time
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as she was wailing loudly like a female osprey, and grieving and indulging in piteous lamentations unceasingly, she came near a gigantic serpent. And that huge and hungry serpent thereupon suddenly seized Bhima's daughter, who had come near and was moving about within its range. And folded within serpent's coils and filled with grief, she still wept, not for herself but for Naishadha. And she said 'O lord, why dost thou not rush towards me, now that I am seized, without anybody to protect me, by this serpent in these desert wilds?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तु विलपन्ती सा राज्ञो भार्या महात्मनः।  
@@ -480,11 +490,6 @@ On the other hand, it is not unlikely that she may even have happiness some time
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Reflecting upon this repeatedly, and thinking of it again and again, he concluded, O monarch, that the desertion of Damayanti was the best course for him. And he also thought, 'Of high fame and auspicious fortune, and devoted to me, her husband, she is incapable of being injured by any one on the way on account of her energy.' Thus his mind that was influenced by the wicked Kali, dwelling upon Damayanti, was made up for deserting her. And then thinking of his own want of clothing, and of her being clad in a single garment, he intended to cut off for himself one half of Damayanti's attire. And he thought, 'How shall I divide this garment, so that my beloved one may not perceive?' And thinking of this, the royal Nala began to walk up and down that shed.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +527,11 @@ Reflecting upon this repeatedly, and thinking of it again and again, he conclude
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Naishadha, how will it fare with thee when thou rememberest me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +573,11 @@ Reflecting upon this repeatedly, and thinking of it again and again, he conclude
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O lord, why hast thou gone away, deserting me today in the forest? Free from thy course, when thou wilt have regained thy mind and senses and wealth, how will it be with thee when thou thinkest of me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं भविष्यसि पुनर्मामनुस्मृत्य नैषध।  
@@ -589,6 +604,11 @@ Reflecting upon this repeatedly, and thinking of it again and again, he conclude
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Naishadha, O sinless one, who will soothe thee when thou art weary, and hungry, and fainting, O tiger among kings?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापान्मुक्तः पुनर्लब्ध्वा बुद्धिं चेतो धनानि च।  
@@ -609,6 +629,11 @@ Reflecting upon this repeatedly, and thinking of it again and again, he conclude
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while she was wailing thus, a certain huntsman ranging the deep woods, hearing her lamentations, swiftly came to the spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,11 +658,6 @@ Reflecting upon this repeatedly, and thinking of it again and again, he conclude
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And, O Bharata, pacing thus to and fro, he found a handsome sword lying near the shed, unsheathed.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,7 +690,7 @@ And, O Bharata, pacing thus to and fro, he found a handsome sword lying near the
 
 <details><summary>Ganguli</summary>
 
-And that repressor of foes, having, with that sword cut off one half of the cloth, and throwing the instrument away, left the daughter of Vidharbha insensible in her sleep and went away.
+And beholding the large-eyed one in the coils of the serpent, he rushed towards it and cut off its head with his sharp weapon.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,7 +721,7 @@ And that repressor of foes, having, with that sword cut off one half of the clot
 
 <details><summary>Ganguli</summary>
 
-But his heart failing him, the king of the Nishadhas returned to the shed, and seeing Damayanti (again), burst into tears. And he said, 'Alas! that beloved one of mine whom neither the god of wind nor the sun had seen before, even she sleepeth to-day on the bare earth, like one forlorn.
+And having struck the reptile dead, the huntsman set Damayanti free. And having sprinkled her body with water and fed and comforted her. O Bharata, he addressed her saying, 'O thou with eyes like those of a young gazelle, who art thou? And why also hast thou come into the woods? And, O beauteous one, how hast thou fallen into this extreme misery' And thus accosted, O monarch, by that man, Damayanti, O Bharata, related unto him all that had happened.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,7 +748,7 @@ But his heart failing him, the king of the Nishadhas returned to the shed, and s
 
 <details><summary>Ganguli</summary>
 
-Clad in this severed piece of cloth, and lying like one distracted, how will the beauteous one of luminous smiles behave when she awaketh? How will the beautiful daughter of Bhima, devoted to her lord, all alone and separated from me, wander through these deep woods inhabited by beasts and serpents?
+And beholding that beautiful woman clad in half a garment, with deep bosom and round hips, and limbs delicate and faultless, and face resembling the full moon, and eyes graced with curved eye-lashes, and speech sweet as honey, the hunter became inflamed with desire.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -758,6 +778,11 @@ Clad in this severed piece of cloth, and lying like one distracted, how will the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And afflicted by the god of love, the huntsman began to soothe her in winning voice and soft words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामेवं श्लक्ष्णया वाचा लुब्धको मृदुपूर्वया।  
@@ -780,7 +805,7 @@ Clad in this severed piece of cloth, and lying like one distracted, how will the
 
 <details><summary>Ganguli</summary>
 
-O blessed one, may the Adityas and the Vasus, and the twin Aswins together with the Marutas protect thee, thy virtue being thy best guard.'
+And as soon as the chaste and beauteous Damayanti, beholding him understood his intentions, she was filled with fierce wrath and seemed to blaze up in anger.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +833,11 @@ O blessed one, may the Adityas and the Vasus, and the twin Aswins together with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the wicked-minded wretch, burning with desire became wroth, attempted to employ force upon her, who was unconquerable as a flame of blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु पापमतिः क्षुद्रः प्रधर्षयितुमातुरः।  
@@ -830,7 +860,7 @@ O blessed one, may the Adityas and the Vasus, and the twin Aswins together with 
 
 <details><summary>Ganguli</summary>
 
-And addressing thus his dear wife peerless on earth in beauty, Nala strove to go, reft of reason by Kali.
+And Damayanti already distressed upon being deprived of husband and kingdom, in that hour of grief beyond utterance, cursed him in anger, saying, 'I have never even thought of any other person than Naishadha, therefore let this mean-minded wrath subsisting on chase, fall down lifeless.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,7 +915,7 @@ And addressing thus his dear wife peerless on earth in beauty, Nala strove to go
 
 <details><summary>Ganguli</summary>
 
-Departing and still departing, king Nala returned again and again to that shed, dragged away by Kali but drawn back by love. And it seemed as though the heart of the wretched king was rent in twain, and like a swing, he kept going out from cabin and coming back into it. At length after lamenting long and piteously, Nala stupefied and bereft of sense by Kali went away, forsaking that sleeping wife of his. Reft of reason through Kali's touch, and thinking of his conduct, the king departed in sorrow, leaving his, wife alone in that solitary forest.'"
+And as soon as she said this, the hunter fell down lifeless upon the ground, like a tree consumed by fire." 131
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

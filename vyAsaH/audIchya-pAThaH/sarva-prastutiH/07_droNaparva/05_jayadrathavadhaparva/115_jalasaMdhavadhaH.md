@@ -229,11 +229,6 @@ Having, O monarch, forded the ocean constituted by Drona's division, and filled 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Beholding, however, that army of thine that abounded with cars, steeds, elephants and foot-soldiers, Satyaki once more told his charioteer, 'That large division which thou seest on left of Drona's host, and which looks dark as the clouds, consists of the elephants (of the foe).
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं विरथं कृत्वा सात्यकिः सत्यविक्रमः।  
@@ -253,6 +248,11 @@ Beholding, however, that army of thine that abounded with cars, steeds, elephant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding, however, that army of thine that abounded with cars, steeds, elephants and foot-soldiers, Satyaki once more told his charioteer, 'That large division which thou seest on left of Drona's host, and which looks dark as the clouds, consists of the elephants (of the foe).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1070,11 +1070,7 @@ And then, O Bharata, smiling the while, the heroic ruler of the Magadhas pierced
 
 The valiant and mighty-armed Satyaki, however, though pierced with many shafts by Jalasandha, trembled not in the least. All this seemed exceedingly wonderful. Then mighty Yuyudhana without any fear, thought of the shafts (he should use).
 
-Taking up another bow, addressed Jalasandha, saying, 'Wait, Wait!' Saying this much, the grandson of Sini deeply pierced Jalasandha on his broad breast with sixty arrows, smiling the while. And with another razor-faced arrow of great sharpness he cut off Jalasandha's bow at the handle, and with three more shafts he pierced Jalasandha himself. Then Jalasandha, casting aside that bow of his with an arrow fixed thereon, hurled a lance, O sire, at Satyaki. That terrible lance, passing through the left arm of Madhava in fierce battle, entered the earth, like a hissing snake of gigantic proportion. And his left arm had thus been pierced. Satyaki, of prowess incapable of being baffled, struck Jalasandha with thirty keen shafts. Then mighty Jalasandha taking up his scimitar and large shield made of bull's hide and decked with a hundred moons whirled the former for a while and hurled it at Satwata. Cutting off the bow of Sini's grandson, that scimitar fell down on the earth, and looked resplendent like a circle of fire, as it lay on the earth. Then Yuyudhana took up another bow capable of piercing everybody, large as a Sala-offshoot, and of twang resembling the roar of Indra's thunder, and filled with rage, stretched in and then pierced Jalasandha with a single shaft. And then Satyaki, that foremost one of Madhu's race, smiling the while, cut off, with a pair of razor-faced arrows, the two arms, decked with ornaments, of Jalasandha.
-
-Thereupon, those two arms, looking like a couple of spiked maces, fell down from that foremost of elephants, like a couple of five-headed snakes falling down from a Mountain. And then, with a third razor-headed arrow, Satyaki cut off his antagonist's large head endued with beautiful teeth and adorned with a pair of beautiful ear-rings. The headless and armless trunk, of fearful aspect, dyed Jalasandha's elephant with blood. Having slain Jalasandha, in battle, Satwata quickly felled the wooden structure, O king, from that elephant's back. Bathed in blood, the elephant of Jalasandha bore that costly seat, hanging down from his back. And afflicted with the arrows of Satwata, the huge beast crushed friendly ranks as it ran wildly, uttering fierce cries of pain. Then, O sire, wails of woe arose among thy troops, at the sight of Jalasandha slain by that bull among the Vrishnis. Thy warriors then, turning their faces, fled away in all directions. Indeed, despairing of success over the foe, they set their hearts on flight. Mean. while, O king, Drona, that foremost of all wielders of bows, approached the mighty car-warrior Yuyudhana, borne by his swift coursers. Many bulls among the Kurus, beholding Sini's grandson swelling (with rage-and pride), rushed at him with fury, accompanied by Drona. Then commenced a battle, O king, between the Kurus and Drona (on one side) and Yuyudhana (on the other), that resembled the awful battle of old between the gods and the Asuras.'"
-
-"Sanjaya said, 'Shooting clouds of arrows, all those warriors, accomplished in smiting, carefully, O monarch, encountered Yuyudhana. Drona struck him with seven and seventy shafts of great keenness. And Durmarshana struck him with a dozen, Duhsasana, struck him with ten shafts. And Vikarna also pierced him on the left side as also on the centre of the chest with thirty keen shafts equipped with Kanka feathers. And Durmukha struck him with ten shafts, and Duhsasana with eight, Chitrasena, O sire, pierced him with a couple of shafts.
+Taking up another bow, addressed Jalasandha, saying, 'Wait, Wait!' Saying this much, the grandson of Sini deeply pierced Jalasandha on his broad breast with sixty arrows, smiling the while. And with another razor-faced arrow of great sharpness he cut off Jalasandha's bow at the handle, and with three more shafts he pierced Jalasandha himself. Then Jalasandha, casting aside that bow of his with an arrow fixed thereon, hurled a lance, O sire, at Satyaki.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1102,6 +1098,11 @@ Thereupon, those two arms, looking like a couple of spiked maces, fell down from
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That terrible lance, passing through the left arm of Madhava in fierce battle, entered the earth, like a hissing snake of gigantic proportion. And his left arm had thus been pierced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1131,9 +1132,7 @@ Thereupon, those two arms, looking like a couple of spiked maces, fell down from
 
 <details><summary>Ganguli</summary>
 
-And Duryodhana, O king, and many other heroes, afflicted that mighty car-warrior with dense showers of shafts in that battle. Though checked on all sides by those mighty car-warriors, viz., thy sons, Yuyudhana of Vrishni's race pierced each of them separately with his straight shafts. Indeed, he pierced the son of Bharadwaja with three shafts, and Duhsasana with nine, and Vikarna with five and twenty, and Chitrasena with seven, and Durmarshana with a dozen, and Vivinsati with eight, and Satyavrata with nine, and Vijaya with ten shafts. And having pierced Rukmangada also that mighty car-warrior, viz., Satyaki, shaking his bow, speedily proceeded against thy son (Duryodhana). And Yuyudhana, in the sight of all men, deeply pierced with his arrows the king, that greatest of car-warriors in the whole world. Then commenced a battle between those two.
-
-Both shooting keen arrows and both aiming countless shafts, each of those mighty car-warriors made the other invisible in that battle. And Satyaki, pierced by the Kuru king, looked exceedingly resplendent as blood copiously ran adown his body, like a sandal tree shedding its juicy secretions.
+Satyaki, of prowess incapable of being baffled, struck Jalasandha with thirty keen shafts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1165,7 +1164,7 @@ Both shooting keen arrows and both aiming countless shafts, each of those mighty
 
 <details><summary>Ganguli</summary>
 
-Thy son also pierced by Satwata with clouds of shafts, looked beautiful like a stake set up (at a sacrifice) decked all over with gold.
+Then mighty Jalasandha taking up his scimitar and large shield made of bull's hide and decked with a hundred moons whirled the former for a while and hurled it at Satwata.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1202,6 +1201,11 @@ Thy son also pierced by Satwata with clouds of shafts, looked beautiful like a s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cutting off the bow of Sini's grandson, that scimitar fell down on the earth, and looked resplendent like a circle of fire, as it lay on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैनेयस्य धनुश्छित्त्वा स खड्‌गो न्यपतन्महीम्।  
@@ -1228,6 +1232,11 @@ Thy son also pierced by Satwata with clouds of shafts, looked beautiful like a s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Yuyudhana took up another bow capable of piercing everybody, large as a Sala-offshoot, and of twang resembling the roar of Indra's thunder, and filled with rage, stretched in and then pierced Jalasandha with a single shaft.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1258,13 +1267,9 @@ Thy son also pierced by Satwata with clouds of shafts, looked beautiful like a s
 
 <details><summary>Ganguli</summary>
 
-Then Madhava, O king, in that battle, cut off with razor-faced arrow, smiling the while, the bow of the Kuru king. And then he pierced the bowless king with countless arrows. Pierced with arrows by that foe of great activity, the king could not brook this indication of the enemy's success. Duryodhana then, taking up another formidable bow, the back of whose staff was decked with gold, speedily pierced Satyaki with a hundred arrows. Deeply pierced by thy mighty son armed with the bow, Yuyudhana became inflamed with wrath and began to afflict thy son. Beholding the king thus afflicted, thy sons, those mighty car-warriors, shrouded Satyaki with dense showers of arrows, shot with great force. Whilst being thus shrouded by those mighty car-warriors, viz., thy multitude of sons, Yuyudhana pierced each of them with five arrows, and once more with seven. And soon he pierced Duryodhana with eight swift arrows and, smiling the while, cut off the latter's bow that frightened all foes.
+And then Satyaki, that foremost one of Madhu's race, smiling the while, cut off, with a pair of razor-faced arrows, the two arms, decked with ornaments, of Jalasandha.
 
-And with a few arrows he also felled the king's standard adorned with a jewelled elephant. And slaying then the four steeds of Duryodhana with four arrows, the illustrious Satyaki felled the king's charioteer with a razor-faced shaft. Meanwhile, Yuyudhana, filled with joy, pierced the mighty car-warrior, viz., the Kuru king, with many arrows capable of penetrating into the very vitals. Then, O king, thy son Duryodhana, while being thus struck in that battle with those excellent arrows of Sini's grandson, suddenly fled away. And the king, quickly mounted the car of Chitrasena, armed with the bow. Beholding the king thus attacked by Satyaki in battle, and reduced to the position of Soma in the firmament while seized by Rahu, cries of woe arose from every section of the Kuru host. Hearing that uproar, the mighty car-warrior Kritavarman quickly proceeded to that spot where the puissant Madhava. was battling. And Kritavarman proceeded, shaking his bow, and urging his steeds, and urging his charioteer with the words, 'Go with speed, Go with speed!' Beholding Kritavarman rushing towards him like the Destroyer himself with wide-open mouth, Yuyudhana, O king, addressed his driver, saying, 'That Kritavarman, armed with arrows, is rushing in his car towards me with speed. Then, with his steeds urged to their greatest speed, and on his car duly equipped, Satyaki came upon the ruler of the Bhojas, the foremost of all bowmen.
-
-Then those two tigers among men, both inflamed with rage, and both resembling fire encountered each other like two tigers endued with great activity. Kritavarman pierced Sini's grandson with six and twenty whetted arrows of keen points, and the latter's driver with five arrows. And skilled in battle, the son of Hridika pierced, with four mighty shafts, the four excellent and well-broken steeds of Satyaki that were of the Sindhu breed. Owning a standard decked with gold, and adorned with golden mail, Kritavarman, shaking his formidable bow, whose staff was decked with gold, thus checked, Yuyudhana with shafts equipped with golden wings. Then the grandson of Sini, desirous of seeing Dhananjaya, sped with great activity eight arrows at Kritavarman. That scorcher of foes, then, deeply pierced by that mighty foe,--that invincible warrior,--began to tremble like a hill during an earthquake. After this, Satyaki, of prowess incapable of being baffled, speedily pierced Kritavarman's four steeds with three and sixty keen arrows, and his driver also with seven. Indeed, Satyaki, then aiming another arrow of golden wings, that emitted blazing flames and resembled an angry snake, or the rod of the Destroyer himself, pierced Kritavarman. That terrible arrow, penetrating through his antagonist's effulgent armour decked with gold, entered the earth, dyed with blood.
-
-Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritavarman throwing aside his bow with arrow, fell upon his car. That lion-toothed hero of immeasurable prowess, that bull among men, afflicted by Satyaki with his arrows, fell on his knees upon the terrace of his car. Having thus resisted Kritavarman who resembled the thousand-armed Arjuna of old, or Ocean himself of immeasurable might, Satyaki proceeded onwards. Passing through Kritavarman's division bristling with swords and darts and bows, and abounding in elephants and steeds and cars, and out of the ground rendered awful in consequence of the blood shed by foremost Kshatriyas numbering by hundreds, that bull among the Sinis proceeded onwards in the very sight of all the troops, like the slayer of Vritra through the Asura array. Meanwhile, the mighty son of Hridika, taking up another huge bow, stayed where he was, resisting Pandavas in battle.'"
+Thereupon, those two arms, looking like a couple of spiked maces, fell down from that foremost of elephants, like a couple of five-headed snakes falling down from a Mountain. And then, with a third razor-headed arrow, Satyaki cut off his antagonist's large head endued with beautiful teeth and adorned with a pair of beautiful ear-rings.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1350,6 +1355,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The headless and armless trunk, of fearful aspect, dyed Jalasandha's elephant with blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्पातितशिरोबाहुकबन्धं भीमदर्शनम् ॥ ५३ ॥  
@@ -1375,6 +1385,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slain Jalasandha, in battle, Satwata quickly felled the wooden structure, O king, from that elephant's back.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1402,6 +1417,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathed in blood, the elephant of Jalasandha bore that costly seat, hanging down from his back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुधिरेणावसिक्ताङ्गो जलसंधस्य कुञ्जरः ॥ ५५ ॥  
@@ -1427,6 +1447,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And afflicted with the arrows of Satwata, the huge beast crushed friendly ranks as it ran wildly, uttering fierce cries of pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1454,6 +1479,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O sire, wails of woe arose among thy troops, at the sight of Jalasandha slain by that bull among the Vrishnis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकारो महानासीत् तव सैन्यस्य मारिष ॥ ५७ ॥  
@@ -1480,6 +1510,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy warriors then, turning their faces, fled away in all directions. Indeed, despairing of success over the foe, they set their hearts on flight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुखाश्चाभ्यधावन्त तव योधाः समन्ततः ॥ ५८ ॥  
@@ -1505,6 +1540,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mean. while, O king, Drona, that foremost of all wielders of bows, approached the mighty car-warrior Yuyudhana, borne by his swift coursers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1557,6 +1597,11 @@ Afflicted with the shafts of Satwata, and bathed in blood in that battle, Kritav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many bulls among the Kurus, beholding Sini's grandson swelling (with rage-and pride), rushed at him with fury, accompanied by Drona. Then commenced a battle, O king, between the Kurus and Drona (on one side) and Yuyudhana (on the other), that resembled the awful battle of old between the gods and the Asuras.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

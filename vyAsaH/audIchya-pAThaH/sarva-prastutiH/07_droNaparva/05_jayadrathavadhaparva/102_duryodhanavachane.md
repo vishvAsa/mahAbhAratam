@@ -31,13 +31,7 @@ title_full = "102 श्रीकृष्णका अर्जुनकी प
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya continued, 'Thus addressed, Partha replied unto Kesava saying--'So be it. Even this should be done by me. Disregarding everything else, proceed thither where Duryodhana is. Putting forth my prowess in battle, I will cut off the head of that wretch who hath for such a long period enjoyed our kingdom without a thorn on his side. Shall I not succeed, O Kesava, in avenging myself of the insult, in the shape of dragging her by the hair, offered unto Draupadi, undeserving as she was of that wrong.' Thus conversing with each other, the two Krishnas filled with joy, urged those excellent white steeds of theirs, desirous of getting at king Duryodhana. As regards thy son, O bull of Bharata's race, having approached the presence of Partha and Krishna, he entertained no fear, although, O sire, every circumstance was calculated to inspire fear. And the Kshatriyas there, on thy side, highly applauded him then, for he proceeded to face Arjuna and Hrishikesa for resisting them. Indeed, beholding the king in battle, a loud shout was heard there, O monarch, uttered by the entire Kuru army. What that terrible and awful shout arose there, thy son, pressing his foe hard, opposed his progress. Held in check by thy son armed with bow, the son of Kunti became filled with rage, and that chastiser of foes, Duryodhana, also became highly enraged with Partha. Beholding both Duryodhana and Dhananjaya enraged with each other, all the Kshatriyas, of fierce forms, began to look at them from all sides. Seeing Partha and Vasudeva both filled with rage, thy son, O sire, desirous of battle, smilingly challenged them, then he of Dasarha's race became filled with joy, and Dhananjaya also, the son of Pandu, became cheerful. Uttering loud roars, they both blew their foremost of conchs. Seeing them thus cheerful, all the Kauravas became hopeless of thy son's life. Indeed, all the Kauravas, and many even amongst the enemy, became possessed with grief, and regarded thy son as a libation already poured into the mouth of the (sacred) fire. Thy warriors, seeing Krishna and the Pandava so cheerful I loudly exclaimed, afflicted with fear, 'The king is slain.' 'The king is slain.' Hearing that loud uproar of the warriors, Duryodhana said, 'Let your fears be dispelled. I will despatch the two Krishnas unto the region of death.' Having told all his warriors these words, king Duryodhana. then, expectant of success, addressed Partha angrily and said these words: 'If, O Partha, thou art begotten by Pandu apply upon me, without loss of time, all the weapons, celestial and earthly, that Kesava also hath of either, upon me. I wish to see thy manliness. They speak of many feats achieved by thee out of our view. Show me those feats that have won the applause of many endued with great heroism!'"
-
-"Dhritarashtra said, 'After the ruler of the Sindhus had been slain in battle by Savyasachin and after the fall of Bhurisravas, what became the state of your mind? After Drona also had been thus addressed by Duryodhana in the midst of the Kurus, what did the preceptor say unto him then? Tell me all this, O Sanjaya!'
-
-"Sanjaya said, 'Loud wails arose among thy coops, O Bharata, after the slaughter of Bhurisravas and the ruler of the Sindhus. All of them disregarded the counsels of thy son, those counsels in consequence of which leaders of men, by hundreds, were slain, As regards Drona, hearing those words of thy son, he became filled with grief. Reflecting for a short while, O monarch, he said these words in great affliction.
-
-"Drona said, O Duryodhana, why dost thou pierce me thus with wordy shafts?
+"Vasudeva said, 'Behold, O Dhananjaya, this Suyodhana who hath transgressed us! I regard this as highly wonderful. There is no car-warrior equal to him. His arrows are far-reaching. He is a great bowman. Accomplished as he is in weapons, it is exceedingly difficult to vanquish him in battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +59,11 @@ _श्रीकृष्ण बोले—_ धनंजय! सबको ल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty son of Dhritarashtra strikes hard, and is conversant with all modes of warfare. Brought up in great luxury, he is much regarded by even the foremost of car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दूरपाती महेष्वासः कृतास्त्रो युद्धदुर्मदः।  
@@ -84,6 +83,11 @@ _श्रीकृष्ण बोले—_ धनंजय! सबको ल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is well-accomplished, and, O Partha, he always hates the Pandavas. For these reasons, O sinless one, I think, thou shouldst now fight with him. Upon him resteth, as upon a stake at dice, victory or the reverse. Upon him, O Partha, vomit that poison of thy wrath which thou hast cherished so long. This mighty car-warrior is the root of all the wrongs on the Pandavas. He is now within reach of thy shafts. Look after thy success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,7 +111,7 @@ _श्रीकृष्ण बोले—_ धनंजय! सबको ल�
 
 <details><summary>Ganguli</summary>
 
-I told thee before that Arjuna is incapable of defeat in battle.
+Why hath king Duryodhana, desirous as he is of kingdom, come to battle with thee?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,7 +156,7 @@ I told thee before that Arjuna is incapable of defeat in battle.
 
 <details><summary>Ganguli</summary>
 
-Protected by the diadem-decked Arjuna, Sikhandin slew Bhishma.
+By good luck, it is that he is now arrived within reach of thy arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,7 +186,7 @@ Protected by the diadem-decked Arjuna, Sikhandin slew Bhishma.
 
 <details><summary>Ganguli</summary>
 
-By that feat, O thou of Kuru's race, the prowess of Arjuna in battle hath been well-tested. Beholding Bhisma who was incapable of being defeated by the gods and the Danavas, actually slain in battle, even then I knew that this Bharata host is doomed. Upon the fall of him whom of all persons in the three worlds, we had regarded to be the very foremost of heroes, who else is there upon whom we are to rely? Those dice, O sire, with which Sakuni formerly played in the Kuru assembly, were not dice but keen arrows capable of slaying foes. Even those arrows, O sire, sped by Jaya, are now slaying us. Though Vidura characterised them to be such, thou didst not yet understand them to be so.
+Do that, O Dhananjaya, by which he may be deprived on his very life. Reft of his senses through pride of affluence, he hath never felt any distress.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,7 +217,7 @@ By that feat, O thou of Kuru's race, the prowess of Arjuna in battle hath been w
 
 <details><summary>Ganguli</summary>
 
-Those words, again, that the wise and high-souled Vidura, with tears in his eyes had then said unto thee, those auspicious words recommending peace, thou didst not then hear. That calamity which foretold hath now come.
+O bull among men, he doth not know also thy prowess in battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,7 +242,7 @@ Those words, again, that the wise and high-souled Vidura, with tears in his eyes
 
 <details><summary>Ganguli</summary>
 
-That frightful carnage, O Duryodhana, hath now come as the result of that disobedience by thee of Vidura's words. That man of foolish understanding who, disregarding the salutary words of trusted friends, followeth his own opinion, soon falls into a pitiable plight.
+Indeed, the three worlds with the celestials, the Asuras, and human beings, cannot venture to vanquish thee in battle. What need be said, therefore, of single Duryodhana? By good luck it is, O Partha, that he hath approached the vicinity of thy car.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,7 +267,11 @@ That frightful carnage, O Duryodhana, hath now come as the result of that disobe
 
 <details><summary>Ganguli</summary>
 
-O son of Gandhari, this great evil, viz., that dragging in our very sight to the Kuru assembly of Krishna who never deserved such treatment, who hath been born in a noble race, and who practiseth every virtue. Know that all this is but little, for in the next world dire consequences yet will be thine. Vanquishing the Pandavas at dice by deceit, thou hadst sent them, into the woods, attired in deer-skins. What other Brahmana, except myself, in this world, would seek to injure those princes that are ever engaged in the practice of virtue and that are to me even as my own sons" With the approval of Dhritarashtra, in the midst of the Kuru assembly, thou hadst, with Sakuni as thy help-mate, provoked the ire of the Pandavas. United with Duhsasana, Karna then fanned that wrath.
+O mighty-armed one, slay him as Purandara slew Vritra. O sinless one, this Duryodhana hath endeavoured to bring evil on you. By deceit he cheated king Yudhishthira at dice. O giver of honours, sinless though you all are, this prince of sinful soul has always done various evil acts towards him. Nobly resolved upon battle, O Partha, slay without any scruple this wicked wight, who is ever wrathful and ever cruel, and who is the very embodiment of avarice. Remembering the deprivation of your kingdom by deceit, your exile into the woods, and the wrongs of Krishna, put forth thy prowess, O son of Pandu! By good luck, it is that he stayeth within the range of the shafts. By good luck, it is that staying before thee he endeavours to resist thy purpose. By good luck, it is that he knows today that he will have to fight with thee in the battle. By good luck, it is that all your purposes, even those that are not presently entertained by you, will be crowned with fruition. Therefore, Partha, slay this wretch of his race, viz., the son of Dhritarashtra, in battle, as Indra had in days of yore, slain the Asura Jambha in the battle between the celestials and the Asuras. If he is slain by thee, thou canst then pierce through this masterless host. Cut the very root of these wicked-souled wretches. Let the avabhritha of this hostility be now accomplished.' [^g7_7_101_1_n1]
+
+[^g7_7_101_1_n1]: Avabhritha is the final bath undergone, on completion of as sacrifice by the person performing the sacrifice. The slaughter of Duryodhana would according to Krishna, be the avabhritha of the sacrifice of battle.
+
+"Sanjaya continued, 'Thus addressed, Partha replied unto Kesava saying--'So be it.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +313,11 @@ O son of Gandhari, this great evil, viz., that dragging in our very sight to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this should be done by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,11 +450,6 @@ O son of Gandhari, this great evil, viz., that dragging in our very sight to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Disregarding the words of Vidura, thou hast repeatedly fanned it thyself.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् हते त्वया सैन्यमनाथं भिद्यतामिदम्।  
@@ -537,6 +545,17 @@ _संजय कहते हैं—_ राजन्! तब कुन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Disregarding everything else, proceed thither where Duryodhana is. Putting forth my prowess in battle, I will cut off the head of that wretch who hath for such a long period enjoyed our kingdom without a thorn on his side. Shall I not succeed, O Kesava, in avenging myself of the insult, in the shape of dragging her by the hair, offered unto Draupadi, undeserving as she was of that wrong.' Thus conversing with each other, the two Krishnas filled with joy, urged those excellent white steeds of theirs, desirous of getting at king Duryodhana. As regards thy son, O bull of Bharata's race, having approached the presence of Partha and Krishna, he entertained no fear, although, O sire, every circumstance was calculated to inspire fear. And the Kshatriyas there, on thy side, highly applauded him then, for he proceeded to face Arjuna and Hrishikesa for resisting them. Indeed, beholding the king in battle, a loud shout was heard there, O monarch, uttered by the entire Kuru army. What that terrible and awful shout arose there, thy son, pressing his foe hard, opposed his progress. Held in check by thy son armed with bow, the son of Kunti became filled with rage, and that chastiser of foes, Duryodhana, also became highly enraged with Partha. Beholding both Duryodhana and Dhananjaya enraged with each other, all the Kshatriyas, of fierce forms, began to look at them from all sides. Seeing Partha and Vasudeva both filled with rage, thy son, O sire, desirous of battle, smilingly challenged them, then he of Dasarha's race became filled with joy, and Dhananjaya also, the son of Pandu, became cheerful. Uttering loud roars, they both blew their foremost of conchs. Seeing them thus cheerful, all the Kauravas became hopeless of thy son's life. Indeed, all the Kauravas, and many even amongst the enemy, became possessed with grief, and regarded thy son as a libation already poured into the mouth of the (sacred) fire. Thy warriors, seeing Krishna and the Pandava so cheerful I loudly exclaimed, afflicted with fear, 'The king is slain.' 'The king is slain.' Hearing that loud uproar of the warriors, Duryodhana said, 'Let your fears be dispelled. I will despatch the two Krishnas unto the region of death.' Having told all his warriors these words, king Duryodhana. then, expectant of success, addressed Partha angrily and said these words: 'If, O Partha, thou art begotten by Pandu apply upon me, without loss of time, all the weapons, celestial and earthly, that Kesava also hath of either, upon me. I wish to see thy manliness. They speak of many feats achieved by thee out of our view. Show me those feats that have won the applause of many endued with great heroism!'"
+
+"Dhritarashtra said, 'After the ruler of the Sindhus had been slain in battle by Savyasachin and after the fall of Bhurisravas, what became the state of your mind? After Drona also had been thus addressed by Duryodhana in the midst of the Kurus, what did the preceptor say unto him then? Tell me all this, O Sanjaya!'
+
+"Sanjaya said, 'Loud wails arose among thy coops, O Bharata, after the slaughter of Bhurisravas and the ruler of the Sindhus. All of them disregarded the counsels of thy son, those counsels in consequence of which leaders of men, by hundreds, were slain, As regards Drona, hearing those words of thy son, he became filled with grief. Reflecting for a short while, O monarch, he said these words in great affliction.
+
+"Drona said, O Duryodhana, why dost thou pierce me thus with wordy shafts?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अप्यहं तानि दुःखानि पूर्ववृत्तानि माधव।  
@@ -599,7 +618,7 @@ _संजय कहते हैं—_ राजन्! तब कुन्त
 
 <details><summary>Ganguli</summary>
 
-With resolute care, all of you had surrounded Arjuna, resolved to stand by the ruler of the Sindhus. Why then have all of you been vanquished and why also has Jayadratha been slain? Why, when thou art alive, and Karna, and Kripa, and Salya, and Aswatthaman, O Kauravya, hath the ruler of the Sindhus been slain? For rescuing the ruler of the Sindhus, the kings (on thy side) had put forth all their fierce energy. Why, then, hath Jayadratha been slain in their midst? Relying upon me, king Jayadratha had expected his rescue from the hands of Arjuna.
+I told thee before that Arjuna is incapable of defeat in battle. Protected by the diadem-decked Arjuna, Sikhandin slew Bhishma. By that feat, O thou of Kuru's race, the prowess of Arjuna in battle hath been well-tested. Beholding Bhisma who was incapable of being defeated by the gods and the Danavas, actually slain in battle, even then I knew that this Bharata host is doomed. Upon the fall of him whom of all persons in the three worlds, we had regarded to be the very foremost of heroes, who else is there upon whom we are to rely? Those dice, O sire, with which Sakuni formerly played in the Kuru assembly, were not dice but keen arrows capable of slaying foes. Even those arrows, O sire, sped by Jaya, are now slaying us. Though Vidura characterised them to be such, thou didst not yet understand them to be so.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +641,11 @@ With resolute care, all of you had surrounded Arjuna, resolved to stand by the r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those words, again, that the wise and high-souled Vidura, with tears in his eyes had then said unto thee, those auspicious words recommending peace, thou didst not then hear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वस्य सैन्यस्य तावकस्य विशाम्पते।  
@@ -641,13 +665,6 @@ With resolute care, all of you had surrounded Arjuna, resolved to stand by the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-He, however, obtained not the rescue he had expected.
-
-I do not also see my safety for my own self. Until I succeed in slaying the Panchalas with Sikhandin, I feel like one sinking in the Dhristadyumna-mire. Having failed, O Bharata, in rescuing the ruler of the Sindhus, why dost thou pierce me thus with thy wordy shafts, seeing that I too am burning with grief? Thou seest not any longer on the field the gold standards of Bhishma of sure aim, that warrior who was never tired in battle. How, then, canst thou hope for success?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,7 +694,7 @@ I do not also see my safety for my own self. Until I succeed in slaying the Panc
 
 <details><summary>Ganguli</summary>
 
-When the ruler of the Sindhus and Bhurisravas also have been slain in the very midst of so many mighty car-warriors, what do you think, will the end be?
+That calamity which foretold hath now come.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -699,6 +716,13 @@ When the ruler of the Sindhus and Bhurisravas also have been slain in the very m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That frightful carnage, O Duryodhana, hath now come as the result of that disobedience by thee of Vidura's words. That man of foolish understanding who, disregarding the salutary words of trusted friends, followeth his own opinion, soon falls into a pitiable plight.
+
+O son of Gandhari, this great evil, viz., that dragging in our very sight to the Kuru assembly of Krishna who never deserved such treatment, who hath been born in a noble race, and who practiseth every virtue. Know that all this is but little, for in the next world dire consequences yet will be thine. Vanquishing the Pandavas at dice by deceit, thou hadst sent them, into the woods, attired in deer-skins. What other Brahmana, except myself, in this world, would seek to injure those princes that are ever engaged in the practice of virtue and that are to me even as my own sons" With the approval of Dhritarashtra, in the midst of the Kuru assembly, thou hadst, with Sakuni as thy help-mate, provoked the ire of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,7 +752,7 @@ When the ruler of the Sindhus and Bhurisravas also have been slain in the very m
 
 <details><summary>Ganguli</summary>
 
-Kripa, difficult of being vanquished, is still alive, O king!
+United with Duhsasana, Karna then fanned that wrath. Disregarding the words of Vidura, thou hast repeatedly fanned it thyself. With resolute care, all of you had surrounded Arjuna, resolved to stand by the ruler of the Sindhus.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,7 +777,9 @@ Kripa, difficult of being vanquished, is still alive, O king!
 
 <details><summary>Ganguli</summary>
 
-That he hath not followed in the track of Jayadratha, I applaud him highly for this! When I saw Bhishma himself, that achiever of the most difficult feats (in battle), that warrior who was incapable of being slain in battle by the gods with Vasava at their head, slain in thy sight, O Kaurava, as also of thy younger brother Duhsasana, I thought then, O king, that the Earth hath abandoned thee. Yonder the troops of the Pandavas and the Srinjayas, united together, are now rushing against me.
+Why then have all of you been vanquished and why also has Jayadratha been slain? Why, when thou art alive, and Karna, and Kripa, and Salya, and Aswatthaman, O Kauravya, hath the ruler of the Sindhus been slain? For rescuing the ruler of the Sindhus, the kings (on thy side) had put forth all their fierce energy. Why, then, hath Jayadratha been slain in their midst? Relying upon me, king Jayadratha had expected his rescue from the hands of Arjuna. He, however, obtained not the rescue he had expected.
+
+I do not also see my safety for my own self. Until I succeed in slaying the Panchalas with Sikhandin, I feel like one sinking in the Dhristadyumna-mire. Having failed, O Bharata, in rescuing the ruler of the Sindhus, why dost thou pierce me thus with thy wordy shafts, seeing that I too am burning with grief? Thou seest not any longer on the field the gold standards of Bhishma of sure aim, that warrior who was never tired in battle. How, then, canst thou hope for success? When the ruler of the Sindhus and Bhurisravas also have been slain in the very midst of so many mighty car-warriors, what do you think, will the end be? Kripa, difficult of being vanquished, is still alive, O king! That he hath not followed in the track of Jayadratha, I applaud him highly for this! When I saw Bhishma himself, that achiever of the most difficult feats (in battle), that warrior who was incapable of being slain in battle by the gods with Vasava at their head, slain in thy sight, O Kaurava, as also of thy younger brother Duhsasana, I thought then, O king, that the Earth hath abandoned thee. Yonder the troops of the Pandavas and the Srinjayas, united together, are now rushing against me.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -776,11 +802,6 @@ That he hath not followed in the track of Jayadratha, I applaud him highly for t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-For achieving thy good in battle, O son of Dhritarashtra, I will not without slaying all the Panchalas, put off my armour. O king, go and tell my son Aswatthaman who is present in battle that even at the risk of his life he should not let the Somakas alone.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ हृष्टरूपौ सम्प्रेक्ष्य कौरवेयास्तु सर्वशः।  
@@ -800,11 +821,6 @@ For achieving thy good in battle, O son of Dhritarashtra, I will not without sla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thou shouldst also tell him, 'Observe all the instructions thou hast received from thy father.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,7 +844,7 @@ Thou shouldst also tell him, 'Observe all the instructions thou hast received fr
 
 <details><summary>Ganguli</summary>
 
-Be firm in acts of humility, in self-restraint, in truth and righteousness. Observant of religion, profit, and pleasure, without neglecting religion and profit, thou shouldst always accomplish those acts in which religion predominates.
+For achieving thy good in battle, O son of Dhritarashtra, I will not without slaying all the Panchalas, put off my armour.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -853,7 +869,9 @@ Be firm in acts of humility, in self-restraint, in truth and righteousness. Obse
 
 <details><summary>Ganguli</summary>
 
-The Brahmanas should always be gratified with presents. All of them deserve thy worship. Thou shouldst never do anything that is injurious to them. They are like flames of fire. As regards myself, I will penetrate the hostile host, O slayer of foes, for doing great battle, pierced as I am by thee with thy wordy shafts. If thou canst, O Duryodhana, go and protect those troops.
+O king, go and tell my son Aswatthaman who is present in battle that even at the risk of his life he should not let the Somakas alone.
+
+Thou shouldst also tell him, 'Observe all the instructions thou hast received from thy father. Be firm in acts of humility, in self-restraint, in truth and righteousness. Observant of religion, profit, and pleasure, without neglecting religion and profit, thou shouldst always accomplish those acts in which religion predominates. The Brahmanas should always be gratified with presents. All of them deserve thy worship. Thou shouldst never do anything that is injurious to them. They are like flames of fire. As regards myself, I will penetrate the hostile host, O slayer of foes, for doing great battle, pierced as I am by thee with thy wordy shafts. If thou canst, O Duryodhana, go and protect those troops.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

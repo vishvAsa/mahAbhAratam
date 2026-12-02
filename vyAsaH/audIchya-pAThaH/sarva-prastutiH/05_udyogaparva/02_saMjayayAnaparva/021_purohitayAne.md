@@ -29,6 +29,11 @@ title_full = "021 भीष्मके द्वारा द्रुपदक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having heard his words, Bhishma, senior in wisdom, and endued with great effulgence, paid honours to him, and then spoke words suitable to the occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा प्रज्ञावृद्धो महाद्युतिः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he said, 'How fortunate that they are all well, with Krishna! How fortunate that they have procured aid, and that they are inclined to a virtuous course!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या कुशलिनः सर्वे सह दामोदरेण ते।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How fortunate that those scions of Kuru's race desire peace with their cousins! There is no doubt that what thou hast said is true. Thy words, however, are exceedingly sharp,--the reason, I suppose, being that thou art a Brahmana. No doubt, the sons of Pandu were much harassed both here and in woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No doubt, by law they are entitled to get all the property of their father. Arjuna, the son of Pritha, is strong trained in weapons, and is a great car-warrior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं क्लेशितास्ते वने चेह च पाण्डवाः।  
@@ -133,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who, in sooth, can withstand in battle Dhananjaya the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even the wielder himself of the thunderbolt cannot,--other bowmen are hardly worth mention. My belief is that he is a match for all the three worlds!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि वज्रधरः साक्षात् किमुतान्ये धनुर्भृतः।  
@@ -179,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Bhishma was thus speaking, Karna wrathfully and insolently interrupted his words, and looking at Duryodhana said, 'There is no creature in the world, O Brahmana, who is not informed of all these facts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What is the good of repeating them again and again?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +276,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On behalf of Duryodhana, Sakuni formerly won in game of dice. Yudhishthira, the son of Pandu went to the woods according to a stipulation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनार्थे शकुनिर्द्यूते निर्जितवान् पुरा।  
@@ -255,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is now paying no regard to that stipulation, but confident of aid from the Matsyas and Panchalas, he wisheth to get back his ancestral throne.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +337,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O learned man, Duryodhana would not yield even a single foot of land if thou appealest to his fears, but if justice requires, he would give up the whole earth even to a foe. If they wish to get back their ancestral throne, they should pass the specified period of time in the forest as had been stipulated. Afterwards let them live as the dependants of Duryodhana, safe and sound. From dull-headedness, however, let them not turn their mind towards an absolutely unrighteous course. If, nevertheless, abandoning the path of virtue, they desire war, then when they encounter in battle these praise-worthy Kurus, they will remember these my words.'
+
+"Bhishma said, 'What is the use of thy talking, O Radha's son?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो भयाद् विद्वन् न दद्यात् पादमन्ततः।  
@@ -311,6 +368,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst remember that occasion when Pritha's son, single-handed, over-powered in battle six car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +460,11 @@ _भीष्मजी बोले—_ राधानन्दन! तू ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If we do not act as this Brahmana hath said, to be sure, we shall be all slain by him in battle!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुशो जीयमानस्य कर्म दृष्टं तदैव ते।  
@@ -423,6 +490,11 @@ _भीष्मजी बोले—_ राधानन्दन! तू ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Dhritarashtra pacified Bhishma with words of entreaty, rebuked the son of Radha, and spoke the following words, What Bhishma, Santanu's son, hath said is salutary for us, as also for the Pandavas, and likewise for the whole universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, however, after deliberation, send Sanjaya to the sons of Pandu. So thou needst not wait. Go thou to the son of Pandu this very day.' The Kaurava chief then honoured Drupada's priest and sent him back to the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयित्वा तु पार्थेभ्यः प्रेषयिष्यामि संजयम्।  
@@ -483,6 +560,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And summoning Sanjaya to the council-hall, he addressed him in the following words."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

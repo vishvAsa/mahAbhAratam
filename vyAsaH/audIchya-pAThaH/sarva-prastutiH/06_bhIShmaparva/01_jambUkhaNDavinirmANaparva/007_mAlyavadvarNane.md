@@ -122,7 +122,7 @@ The trees there bear sweet fruits, and are always covered with fruits and flower
 
 <details><summary>Ganguli</summary>
 
-All the flowers (there) are fragrant, and the fruits of excellent taste. Some of the trees, again, O king, yield fruits according to (the) will (of the plucker). There are again some other trees, O king, that are called milk-yielding. These always yield milk and the six different kinds of food of the taste of Amrita itself. Those trees also yield cloths and in their fruits are ornaments (for the use of man). The entire land abounds with fine golden sands. A portion of the region there, extremely delightful, is seen to be possessed of the radiance of the ruby or diamond, or of the lapis lazuli or other jewels and gems. All the seasons there are agreeable and nowhere does the land become miry, O king. The tanks are charming, delicious, and full of crystal water. The men born there have dropped from the world of the celestials. All are of pure birth and all are extremely handsome in appearance.
+All the flowers (there) are fragrant, and the fruits of excellent taste. Some of the trees, again, O king, yield fruits according to (the) will (of the plucker).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -177,6 +177,11 @@ All the flowers (there) are fragrant, and the fruits of excellent taste. Some of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There are again some other trees, O king, that are called milk-yielding.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलोकच्युताः सर्वे जायन्ते तत्र मानवाः।  
@@ -204,7 +209,7 @@ All the flowers (there) are fragrant, and the fruits of excellent taste. Some of
 
 <details><summary>Ganguli</summary>
 
-There twins (of opposite sexes) are born and the women resemble Apsaras in beauty. They drink the milk, sweet as Amrita, of those milk-yielding trees (already mentioned).
+These always yield milk and the six different kinds of food of the taste of Amrita itself. Those trees also yield cloths and in their fruits are ornaments (for the use of man). The entire land abounds with fine golden sands. A portion of the region there, extremely delightful, is seen to be possessed of the radiance of the ruby or diamond, or of the lapis lazuli or other jewels and gems. All the seasons there are agreeable and nowhere does the land become miry, O king. The tanks are charming, delicious, and full of crystal water. The men born there have dropped from the world of the celestials. All are of pure birth and all are extremely handsome in appearance. There twins (of opposite sexes) are born and the women resemble Apsaras in beauty.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,11 +231,6 @@ There twins (of opposite sexes) are born and the women resemble Apsaras in beaut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And the twins born there (of opposite sexes) grow up equally.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,7 +254,7 @@ And the twins born there (of opposite sexes) grow up equally.
 
 <details><summary>Ganguli</summary>
 
-Both possessed of equal beauty, both endued with similar virtues, and both equally dressed, both grow up in love, O monarch, like a couple of chakrabakas. The people of that country are free from illness and are always cheerful. Ten thousand and ten hundred years they live, O king, and never abandon one another. A class of birds called Bharunda, furnished with sharp beaks and possessed of great strength, take them up when dead and throw them into mountain caves.
+They drink the milk, sweet as Amrita, of those milk-yielding trees (already mentioned). And the twins born there (of opposite sexes) grow up equally. Both possessed of equal beauty, both endued with similar virtues, and both equally dressed, both grow up in love, O monarch, like a couple of chakrabakas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,7 +315,7 @@ Both possessed of equal beauty, both endued with similar virtues, and both equal
 
 <details><summary>Ganguli</summary>
 
-I have now described to thee, O king, the Northern Kurus briefly. [^g6_6_7_2_n1] [^g6_6_7_2_n2]
+The people of that country are free from illness and are always cheerful. Ten thousand and ten hundred years they live, O king, and never abandon one another. A class of birds called Bharunda, furnished with sharp beaks and possessed of great strength, take them up when dead and throw them into mountain caves. I have now described to thee, O king, the Northern Kurus briefly. [^g6_6_7_2_n1] [^g6_6_7_2_n2]
 
 [^g6_6_7_2_n1]: This sloka beginning with mani and ending with prabham is omitted in the Bombay text, I don't think rightly. If anything that seems to be a repetition is to be omitted.
 
@@ -369,7 +369,7 @@ I have now described to thee, O king, the Northern Kurus briefly. [^g6_6_7_2_n1]
 
 <details><summary>Ganguli</summary>
 
-Of all the regions there, the foremost, O king, is called Bhadraswa, where there is a large forest of Bhadra-salas, as also a huge tree called Kalamra. This Kalamra, O king, is always graced with fruits and flowers.
+Of all the regions there, the foremost, O king, is called Bhadraswa, where there is a large forest of Bhadra-salas, as also a huge tree called Kalamra.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,7 +399,7 @@ Of all the regions there, the foremost, O king, is called Bhadraswa, where there
 
 <details><summary>Ganguli</summary>
 
-That tree again is a Yojana in height and is adored by Siddhas and the Charanas. The men there are all of a white complexion, endued with great energy, and possessed of great strength. The women are of the complexion of lilies, very beautiful, and agreeable to sight. Possessed of radiance of the moon, and white as the moon, their faces are as the full-moon.
+This Kalamra, O king, is always graced with fruits and flowers. That tree again is a Yojana in height and is adored by Siddhas and the Charanas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -444,7 +444,7 @@ That tree again is a Yojana in height and is adored by Siddhas and the Charanas.
 
 <details><summary>Ganguli</summary>
 
-Their bodies again are as cool as the rays of the moon and they are all accomplished in singing and dancing.
+The men there are all of a white complexion, endued with great energy, and possessed of great strength. The women are of the complexion of lilies, very beautiful, and agreeable to sight. Possessed of radiance of the moon, and white as the moon, their faces are as the full-moon. Their bodies again are as cool as the rays of the moon and they are all accomplished in singing and dancing.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,7 +550,7 @@ Adored by the Siddhas and Charanas, that sacred tree granteth every wish. After 
 
 <details><summary>Ganguli</summary>
 
-O bull of Bharata race, a thousand and a hundred Yojanas is the height of that prince of trees, which touches the very heavens, O king of men. Two thousand and five hundred cubits measure the circumference of a fruit of that tree which bursts when ripe.
+O bull of Bharata race, a thousand and a hundred Yojanas is the height of that prince of trees, which touches the very heavens, O king of men.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -613,7 +613,7 @@ O bull of Bharata race, a thousand and a hundred Yojanas is the height of that p
 
 <details><summary>Ganguli</summary>
 
-In falling upon the earth these fruits make a loud noise, and then pour out, O king, a silvery juice on the ground.
+Two thousand and five hundred cubits measure the circumference of a fruit of that tree which bursts when ripe. In falling upon the earth these fruits make a loud noise, and then pour out, O king, a silvery juice on the ground.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,19 +688,7 @@ Decrepitude never weakens them.
 
 <details><summary>Ganguli</summary>
 
-And there a species of gold called Jamvunada and used for celestial ornaments, very brilliant and like the complexion of Indragopoka insects, is produced. The men born there are of the complexion of the morning sun. [^g6_6_7_3_n1] [^g6_6_7_3_n2]
-
-[^g6_6_7_3_n1]: In sloka 13, the Bengal texts read Bhayanakas for mahavalas. In 15 Mudhabhishekas for Purvabhishekas; is substituted in the Bombay text. In 1 again the Bombay text reads Subhas for drumas.
-
-[^g6_6_7_3_n2]: The Bengal texts have Chandrabhasa for Chandraprabha. The difference is not material.
-
-"'On the summit of Malyavat is always seen, O bull of Bharata's race, the fire called Samvataka which blazeth forth at the end of the Yuga for the destruction of the universe. On Malyavat's summit towards the east are many small mountains and Malyavat, O king, measures eleven thousand Yojanas. The men born there are of the complexion of gold. And they are all fallen from the region of Brahman and are utterers of Brahma. They undergo the severest of ascetic austerities, and their vital seed is drawn up. For the protection of creatures they all enter the sun. Numbering sixty-six thousand, they proceed in advance of Aruna, surrounding the sun. Heated with the sun's rays for sixty-six thousand years, they then enter the lunar disc.'" [^g6_6_7_4_n1]
-
-[^g6_6_7_4_n1]: Both the Burdwan and the Bombay editions read Panchashat (five and six). The Bengal texts generally have panchasat (fifty).
-
-"Dhritarashtra said,--'Tell me truly, O Sanjaya, the names of all the Varshas, and of all the mountains, and also of all those that dwell on those mountains.
-
-"Sanjaya said,--'On the south of Sweta and the north of Nishadha, is the Varsha, called Romanaka. The men that are born there are all of white complexion, of good parentage, and handsome features. And the men born there are also all without enemies.
+And there a species of gold called Jamvunada and used for celestial ornaments, very brilliant and like the complexion of Indragopoka insects, is produced.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,7 +713,11 @@ And there a species of gold called Jamvunada and used for celestial ornaments, v
 
 <details><summary>Ganguli</summary>
 
-And they live, O king, for eleven thousand and five hundred years, being ever of cheerful hearts.
+The men born there are of the complexion of the morning sun. [^g6_6_7_3_n1] [^g6_6_7_3_n2]
+
+[^g6_6_7_3_n1]: In sloka 13, the Bengal texts read Bhayanakas for mahavalas. In 15 Mudhabhishekas for Purvabhishekas; is substituted in the Bombay text. In 1 again the Bombay text reads Subhas for drumas.
+
+[^g6_6_7_3_n2]: The Bengal texts have Chandrabhasa for Chandraprabha. The difference is not material.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,7 +748,7 @@ And they live, O king, for eleven thousand and five hundred years, being ever of
 
 <details><summary>Ganguli</summary>
 
-On the south of Nishadha is the Varsha called Hiranmaya where is the river called Hiranwati. There, O king, liveth that foremost of birds named Garuda. And the people there, O monarch, are all followers of the Yakshas, wealthy, and of handsome features. And, O king, the men there are endued with great strength and have: cheerful hearts. And they live for twelve thousand and five hundred years., O king, which is the measure of their lives. The mountains of Sringavat, O ruler of men, have three beautiful summits. One of these is made of jewels and gems, another is very wonderful, being made of all kinds of gems and adorned with palatial mansions. There the self-luminous lady named Sandili always liveth. On the north of Sringavat and up to the margin of the sea, O king, the Varsha called Airavat. And because this jewelled mountain is there, therefore is this Varsha superior to all. The sun giveth no heat there and men are not subject to decay. And the moon there, with the stars, becoming the only source of light, covereth (the firmament). Possessing the radiance and complexion of the lotus, and endued with eyes that resemble lotus-petals, the men born there have the fragrance of the lotus. With winkless eyes, and agreeable scent (emanating from their bodies), they go without food and have their senses under control. They are all fallen from the region of the celestials, and are all, O king, without sin of any kind. And they live, O monarch, for thirteen thousand years, that being. O best of the Bharatas, the measure of their lives. And so on the north of the milky ocean, the Lord Hari of unlimited puissance dwelleth on his car made of gold. That vehicle is endued with eight wheels, with numerous supernatural creatures stationed on it, and having the speed of the mind. And its complexion is that of fire, and it is endued with mighty energy and adorned with Jamvunada gold. He is the Lord of all creatures, and is possessed, O bull of Bharata's race, of every kind of prosperity.
+"'On the summit of Malyavat is always seen, O bull of Bharata's race, the fire called Samvataka which blazeth forth at the end of the Yuga for the destruction of the universe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -792,11 +784,7 @@ On the south of Nishadha is the Varsha called Hiranmaya where is the river calle
 
 <details><summary>Ganguli</summary>
 
-In him the universe merges (when dissolution comes), and from him it again emanates (when the creative desire seizes him). He is the actor, and it is He that makes all others act. He, O monarch, is earth, water, space, air, and fire. He is Sacrifice's self unto all creatures, and fire is His mouth." [^g6_6_8_2_n1]
-
-[^g6_6_8_2_n1]: The Bombay edition reads Tasmat-sritigamatas param. The Bengal texts read Yasmat-sringamatas param. The Bengal reading is better. The Asiatic Society's edition contains a misprint. The meaning is, "Because Sringa (jewelled mountain of that name), therefore superior." I have rendered it somewhat freely.
-
-Vaisampayana continued,--"The high-souled king Dhritarashtra, thus addressed by Sanjaya, became, O monarch, absorbed in meditation about his sons. Endued with great energy, he then, having reflected, said these words: 'Without doubt, O Suta's son, it is Time that destroyeth the universe. And it is Time that again createth everything. Nothing here is eternal. It is Nara and Narayana, endued with omniscience, that destroyeth all creatures.
+On Malyavat's summit towards the east are many small mountains and Malyavat, O king, measures eleven thousand Yojanas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -827,9 +815,7 @@ Vaisampayana continued,--"The high-souled king Dhritarashtra, thus addressed by 
 
 <details><summary>Ganguli</summary>
 
-The gods speak of him as Vaikuntha (of immeasurable puissance), while men call him Vishnu (one that pervadeth the Universe)!'" [^g6_6_8_3_n1]
-
-[^g6_6_8_3_n1]: They are but portions of the same Supreme Being.
+The men born there are of the complexion of gold. And they are all fallen from the region of Brahman and are utterers of Brahma. They undergo the severest of ascetic austerities, and their vital seed is drawn up.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -890,6 +876,13 @@ The gods speak of him as Vaikuntha (of immeasurable puissance), while men call h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the protection of creatures they all enter the sun. Numbering sixty-six thousand, they proceed in advance of Aruna, surrounding the sun. Heated with the sun's rays for sixty-six thousand years, they then enter the lunar disc.'" [^g6_6_7_4_n1]
+
+[^g6_6_7_4_n1]: Both the Burdwan and the Bombay editions read Panchashat (five and six). The Bengal texts generally have panchasat (fifty).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

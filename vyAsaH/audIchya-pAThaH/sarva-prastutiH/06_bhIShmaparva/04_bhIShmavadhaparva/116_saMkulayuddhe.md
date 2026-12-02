@@ -29,6 +29,11 @@ title_full = "116 कौरव-पाण्डव महारथियोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Abhimanyu, O king, displaying his prowess for the sake of Bhishma, fought with thy son who was supported by a large force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युर्महाराज तव पुत्रमयोधयत् ।  
@@ -82,7 +87,7 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>Ganguli</summary>
 
-Beholding that dart of his drop down on the earth, Arjuna's wrathful son pierced Duryodhana with three shafts in his arms and chest.
+Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune straight arrows, and once more with three. Then in that battle, Arjuna's son, inflamed with wrath, hurled at Duryodhana's car a terrible dart resembling the rod of Death himself. Thy son, however, that mighty car-warrior, O king, with a broad-headed arrow of great sharpness, cut off in twain that dart of terrible force coursing towards him with great speed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,9 +118,9 @@ Beholding that dart of his drop down on the earth, Arjuna's wrathful son pierced
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 4–7)</summary>
+<details><summary>Ganguli</summary>
 
-And once more, O Chief of the Bharatas, that mighty car-warrior of Bharata's race struck the Kuru king with ten fierce shafts in the centre of his chest.
+Beholding that dart of his drop down on the earth, Arjuna's wrathful son pierced Duryodhana with three shafts in his arms and chest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +164,11 @@ And once more, O Chief of the Bharatas, that mighty car-warrior of Bharata's rac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And once more, O Chief of the Bharatas, that mighty car-warrior of Bharata's race struck the Kuru king with ten fierce shafts in the centre of his chest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,7 +296,7 @@ Aswatthaman then, in that battle, struck Satyaki (in return) with nine shafts, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–13)</summary>
+<details><summary>Ganguli</summary>
 
 Then that great bowman Of the Satwata race, possessed of great fame, deeply pierced by Drona's son, pierced the latter (in return) with arrows.
 </details>
@@ -331,9 +341,9 @@ Then that great bowman Of the Satwata race, possessed of great fame, deeply pier
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 14–15)</summary>
+<details><summary>Ganguli</summary>
 
-The mighty car-warrior Paurava, covering Dhrishtaketu in that battle with his shafts, mangled that great bowman exceedingly. The mighty car-warrior Dhrishtaketu, endued with great strength, quickly pierced the former with thirty arrows. Then the mighty car-warrior Paurava cut off Dhrishtaketu's bow, and uttering a loud shout, pierced him with whetted shafts. Dhrishtaketu then taking up another bow, pierced Paurava, O king, with three and seventy shafts of great sharpness. Those two great bowmen and mighty car-warriors, both of gigantic stature, pierced each other with showers of arrows. Each succeeded in cutting off the other's bow, and each slew the other's steeds. And both of them, thus deprived of their cars, then encountered each other in a battle with swords. And each took up a beautiful shield made of bull's hide and docked with a hundred moons and graced with a hundred stars.
+The mighty car-warrior Paurava, covering Dhrishtaketu in that battle with his shafts, mangled that great bowman exceedingly. The mighty car-warrior Dhrishtaketu, endued with great strength, quickly pierced the former with thirty arrows. Then the mighty car-warrior Paurava cut off Dhrishtaketu's bow, and uttering a loud shout, pierced him with whetted shafts. Dhrishtaketu then taking up another bow, pierced Paurava, O king, with three and seventy shafts of great sharpness.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,7 +394,7 @@ The mighty car-warrior Paurava, covering Dhrishtaketu in that battle with his sh
 
 <details><summary>Ganguli</summary>
 
-And each of them also took up a polished sword of brilliant lustre.
+Those two great bowmen and mighty car-warriors, both of gigantic stature, pierced each other with showers of arrows. Each succeeded in cutting off the other's bow, and each slew the other's steeds. And both of them, thus deprived of their cars, then encountered each other in a battle with swords. And each took up a beautiful shield made of bull's hide and docked with a hundred moons and graced with a hundred stars. And each of them also took up a polished sword of brilliant lustre.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,7 +417,7 @@ And each of them also took up a polished sword of brilliant lustre.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–18)</summary>
+<details><summary>Ganguli</summary>
 
 And thus equipt, they rushed, O king at each other, like two lions in the deep forest, both seeking the companionship of the same lioness in her season.
 </details>
@@ -458,7 +468,7 @@ And thus equipt, they rushed, O king at each other, like two lions in the deep f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 19–21)</summary>
+<details><summary>Ganguli</summary>
 
 They wheeled in beautiful circles, advanced and retreated, and displayed other movements, seeking to strike each other.
 </details>
@@ -648,7 +658,7 @@ And as regards Dhrishtaketu, the valiant and heroic Sahadeva, the son of Madri, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 27–29)</summary>
+<details><summary>Ganguli</summary>
 
 "Chitrasena, having pierced Susarman with many arrows made wholly of iron, once more pierced him with sixty arrows and once more with nine. Susarman, however, excited with wrath in battle, pierced thy son, O king, with hundreds of arrows. Chitrasena then, O monarch, excited with rage, pierced his adversary with thirty straight shafts. Susarman, however, pierced Chitrasena again in return. [^g6_6_117_2_n1]
 
@@ -918,7 +928,7 @@ Verily, O scorcher of foes, the battle, for Bhishma's sake, that took place betw
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 37–39)</summary>
+<details><summary>Ganguli</summary>
 
 "Bhimasena, fighting against the elephant-division, looked highly resplendent like Sakra armed with the thunder after splitting large mountains.
 </details>
@@ -1008,11 +1018,6 @@ Indeed, elephants, huge as hills, slaughtered by Bhimasena in battle, fell down 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The king of Sindhus, having pierced Virata with nine straight arrows of keen points, once more struck him with thirty.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्रेश्वरश्च समरे धर्मपुत्रं महारथम्।  
@@ -1033,9 +1038,9 @@ The king of Sindhus, having pierced Virata with nine straight arrows of keen poi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 42–43)</summary>
+<details><summary>Ganguli</summary>
 
-Virata, however, O king, that commander of a large division, struck Jayadratha in the centre of his chest with thirty shafts of keen points.
+The king of Sindhus, having pierced Virata with nine straight arrows of keen points, once more struck him with thirty.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1057,6 +1062,11 @@ Virata, however, O king, that commander of a large division, struck Jayadratha i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Virata, however, O king, that commander of a large division, struck Jayadratha in the centre of his chest with thirty shafts of keen points.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1141,7 +1151,7 @@ The ruler of the Matsyas and the ruler of the Sindhus, both armed with beautiful
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 46–47)</summary>
+<details><summary>Ganguli</summary>
 
 Then Drona, O king, having cut off the large bow of Prishata's son, pierced him deeply with fifty arrows. Then that slayer of hostile heroes, viz., the son of Prishata, taking up another bow, sped at Drona who was contending with him, many arrows. The mighty car-warrior Drona however, cut off all those arrows, striking them with his own.
 </details>
@@ -1186,7 +1196,7 @@ Then Drona, O king, having cut off the large bow of Prishata's son, pierced him 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 48–51)</summary>
+<details><summary>Ganguli</summary>
 
 And then Drona sped at Drupada's son five fierce shafts.
 </details>
@@ -1302,7 +1312,7 @@ Then that slayer of hostile heroes, viz., the son of Prishata, excited with rage
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 53–54)</summary>
+<details><summary>Ganguli</summary>
 
 Drona however, with fifty arrows checked that mace decked with gold as it coursed impetuously towards him. Thereupon that mace, cut into fragments, O king, by those shafts shot from Drona's bow, fell down on the earth. Then that scorcher of foes, viz., the son of Prishata, beholding his mace baffled, hurled at Drona an excellent dart made wholly of iron. Drona, however, O Bharata, cut that dart with nine shafts in that battle and then afflicted that great bowman, viz., the son of Prishata. Thus took place, O king, that fierce and awful battle between Drona and the son of Prishata, for the sake of Bhishma.
 </details>
@@ -1347,7 +1357,7 @@ Drona however, with fifty arrows checked that mace decked with gold as it course
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 55–57)</summary>
+<details><summary>Ganguli</summary>
 
 "Arjuna, getting at the son of Ganga, afflicted him with many arrows of keen points, and rushed at him like an infuriate elephant in the forest upon another.
 </details>
@@ -1412,7 +1422,7 @@ Drona however, with fifty arrows checked that mace decked with gold as it course
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 58–60)</summary>
+<details><summary>Ganguli</summary>
 
 King Bhagadatta, however, of great prowess then rushed at Arjuna, and checked his course in battle with showers of arrows. Arjuna then, in that dreadful battle, pierced Bhagadatta's elephant coming towards him, with many polished arrows of iron, that were all bright as silver and furnished with keen points.
 </details>
@@ -1477,7 +1487,7 @@ King Bhagadatta, however, of great prowess then rushed at Arjuna, and checked hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 61–63)</summary>
+<details><summary>Ganguli</summary>
 
 The son of Kunti, meanwhile, O king, urged Sikhandin, saying,--Proceed, proceed, towards Bhishma, and slay him!--Then, O elder brother of Pandu, the ruler of Pragjyotishas, abandoning that son of Pandu, quickly proceeded, O king, against the car of Drupada.
 </details>
@@ -1642,7 +1652,7 @@ As a raging conflagration with constant supply of fuel, wandereth amid masses of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 68–70)</summary>
+<details><summary>Ganguli</summary>
 
 And the Kuru hero slew the Somakas that followed Partha in that battle.
 </details>
@@ -1738,7 +1748,7 @@ Indeed that mighty car-warrior checked also the other forces of Arjuna, by means
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 72–73)</summary>
+<details><summary>Ganguli</summary>
 
 Indeed, shot from Bhishma's bow they never fell only touching the bodies of the foe (but pierced them through in every case).
 </details>
@@ -1834,7 +1844,7 @@ Full fourteen thousand great car-warriors of noble parentage, prepared to lay do
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 76–80)</summary>
+<details><summary>Ganguli</summary>
 
 Indeed, no car-warrior ventured to approach Bhishma in battle, except the heroic Arjuna having white steeds (yoked unto his car) and owning Krishna for his charioteer, and Sikhandin, the prince of Panchala, of immeasurable energy."
 </details>

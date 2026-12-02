@@ -29,6 +29,11 @@ title_full = "205 पतिव्रता स्त्री तथा पि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "O thou foremost of the Bharata race, king Yudhisthira then asked the illustrious Markandeya a difficult question about morality, saying, 'I desire to hear, O holy one, about the high and excellent virtue of women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा मार्कण्डेयं महाद्युतिम्।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to hear from thee, O Brahmana, discourse about the subtle truths of morality. O regenerate Rishi, O best of men, the Sun, the Moon, the Wind, the Earth, the Fire, the father, the mother, the preceptor--these and other objects ordained by the gods, appear to us as Deities embodied!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +116,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these that are reverend ones are worthy of our best regard. So also is the woman who adoreth one lord. The worship that chaste wives offer unto their husbands appeareth to me to be fraught with great difficulty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मान्या हि गुरवः सर्वे एकपत्न्यस्तथा स्त्रियः।  
@@ -133,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O adorable one, it behoveth thee to discourse to us of the high and excellent virtue of chaste wives--of wives who restraining all their senses and keeping their hearts under complete control regard their husbands as veritable gods. O holy and adorable one, all this appears to me to be exceedingly difficult of accomplishment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O regenerate one, the worship that sons offer to their mothers and fathers and that wives offer to their husbands, both seem to me to be highly difficult. I do not behold anything that is more difficult than the severe virtue of chaste women. O Brahmana, the duties that women of good behaviour discharge with care and the conduct that is pursued by good sons towards their fathers and mothers appear to me to be most difficult of performance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those women that are each devoted to but one lord, they that always speak the truth, they that undergo a period of gestation for full ten months--there is nothing, O Brahmana, that is more difficult than that is done by these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयं परमं प्राप्य वेदनामतुलामपि ॥ ११ ॥  
@@ -268,6 +298,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O worshipful one, women bring forth their offspring with great hazard to themselves and great pain and rear their children, O bull among Brahmanas, with great affection! Those persons also who being always engaged in acts of cruelty and there by incurring general hatred, succeed yet in doing their duties accomplish what, in my opinion, is exceedingly difficult.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याश्च क्रूरेषु सत्त्वेषु वर्तमाना जुगुप्सिताः।  
@@ -294,6 +329,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O regenerate one, tell me the truths of the duties of the Kshatriya order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रधर्मसमाचारतत्त्वं व्याख्याहि मे द्विज।  
@@ -319,6 +359,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is difficult, O twice-born one, for those high-souled ones to acquire virtue who by the duties of their order are obliged to do what is cruel. O holy one, thou art capable of answering all questions; I desire to hear thee discourse on all this. O thou foremost of Bhrigu's race, I desire to listen to all this, waiting respectfully on thee, O thou of excellent vows!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'O thou foremost of the Bharata race, I will discourse to thee on all this truly, however difficult of answer thy question may be.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,9 +441,9 @@ _मार्कण्डेयजी बोले—_ भरतश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 18–19)</summary>
+<details><summary>Ganguli</summary>
 
-By listening to this story on particular lunations, one becometh blessed with long life and great good fortune.
+Listen to me, therefore, as I speak unto thee. Some regard the mother as superior and some the father. The mother, however, that bringeth forth and some the father.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +472,11 @@ By listening to this story on particular lunations, one becometh blessed with lo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mother, however, that bringeth forth and reareth up offspring what is more difficult.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृष्छ्रेण महता पुत्रं प्राप्य सुदुर्लभम्।  
@@ -448,9 +503,9 @@ By listening to this story on particular lunations, one becometh blessed with lo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 20–24)</summary>
+<details><summary>Ganguli</summary>
 
-And freed from every anxiety one ceaseth to have any fear of diseases."
+Fathers also, by ascetic penances by worship of the gods, by adorations addressed to them, by bearing cold and heat, by incantations and other means desire to have children. And having by these painful expedients obtained children that are so difficult of acquisition, they then, O hero, are always anxious about the future of their sons and, O Bharata, both the father and the mother desire to see in their sons fame and achievements and prosperity and offspring and virtue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +528,11 @@ And freed from every anxiety one ceaseth to have any fear of diseases."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That son is virtuous who realises these hopes of his parents. And, O great king, that son with whom the father and the mother are gratified, achieveth eternal fame and eternal virtue both here and thereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +561,11 @@ And freed from every anxiety one ceaseth to have any fear of diseases."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards women again, neither sacrifice nor sraddhas, nor fasts are of any efficacy. By serving their husbands only they can win heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव यज्ञक्रियाः काश्चिन्न श्राद्धं नोपवासकम् ॥ २२ ॥  
@@ -526,6 +591,11 @@ And freed from every anxiety one ceaseth to have any fear of diseases."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, O Yudhishthira, remembering this alone, listen thou with attention to the duties of chaste women."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

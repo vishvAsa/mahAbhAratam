@@ -240,7 +240,7 @@ And when the sun had risen a little higher, Janardana, that chastiser of foes, s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 12–15)</summary>
+<details><summary>Ganguli</summary>
 
 And after he had thus given away much wealth and taken his seat, his driver (Daruka) came and saluted that unvanquished hero of Dasarha's race. And Daruka soon returned with his master's large and blazing car furnished with rows of tinkling bells and harnessed with excellent steeds.
 </details>
@@ -502,7 +502,7 @@ And Duryodhana and Suvala's son Sakuni also, on one car followed Krishna, that c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 18–20)</summary>
+<details><summary>Ganguli</summary>
 
 And Satyaki and Kritavarman and the other mighty car-warriors of the Vrishni race, all rode behind Krishna on cars and steeds and elephants. And, O king, the handsome cars of those heroes, adorned with gold and drawn by excellent steeds and each producing a loud rattle, as they moved forward, shone brilliantly.
 
@@ -591,9 +591,9 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–22)</summary>
+<details><summary>Ganguli</summary>
 
-And when that scion of Dasarha's race set out, cymbals began to play, and conchs began to be blown, and other instruments also to pour forth their music.
+And when that scion of Dasarha's race set out, cymbals began to play, and conchs began to be blown, and other instruments also to pour forth their music. And great number of youthful heroes, foremost in the world for heroism, and possessed of lion-like prowess, proceeded, surrounding Sauri's car.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,7 +643,7 @@ And when that scion of Dasarha's race set out, cymbals began to play, and conchs
 
 <details><summary>Ganguli</summary>
 
-And great number of youthful heroes, foremost in the world for heroism, and possessed of lion-like prowess, proceeded, surrounding Sauri's car. And many thousands of soldiers, attired in a variegated dresses, bearing swords and lances and axes, marched in advance of Kesava.
+And many thousands of soldiers, attired in a variegated dresses, bearing swords and lances and axes, marched in advance of Kesava.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,7 +691,7 @@ And there were full five hundred elephants, and cars by thousands, that followed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 25–26)</summary>
+<details><summary>Ganguli</summary>
 
 And, O chastiser of foes, all the citizens of the capital, of all ages and both sexes, desirous of beholding Janardana came out into the streets.
 </details>
@@ -962,7 +962,7 @@ Indeed, as soon as he, of Dasarha's race, came, the illustrious blind monarch, D
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 37–38)</summary>
+<details><summary>Ganguli</summary>
 
 And when that mighty ruler of men, king Dhritarashtra, rose up from his seat, those kings by thousands around him all rose up also.
 </details>
@@ -1088,11 +1088,6 @@ And as that chastiser of foes, that vanquisher of hostile cities, that hero of D
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 43–44)</summary>
-
-And soon enough they brought large and beautiful seats embroidered with gold and set with gems.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमन्त्र्यन्तामासनैश्च सत्कारेण च भूयसा।  
@@ -1113,6 +1108,11 @@ And soon enough they brought large and beautiful seats embroidered with gold and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And soon enough they brought large and beautiful seats embroidered with gold and set with gems.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1389,7 +1389,7 @@ And Janardana attired in yellow robes having the complexion of the Atasi flower,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 54–63)</summary>
+<details><summary>Ganguli</summary>
 
 And after Govinda had taken his seat, a perfect silence ensued, for none present there spoke a single word.'"
 </details>

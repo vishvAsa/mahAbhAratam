@@ -89,7 +89,7 @@ _वर्गा बोली—_ भरतवंशके महापुरु
 
 <details><summary>Ganguli</summary>
 
-We sought to propitiate that Brahmana of ascetic wealth that departed not from his vow.
+We sought to propitiate that Brahmana of ascetic wealth that departed not from his vow. Addressing him, we said, 'Inflated with a sense of our beauty and youth, and urged by the god of desire, we have acted very improperly. It behoveth thee, O Brahmana, to pardon us!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,7 +150,7 @@ We sought to propitiate that Brahmana of ascetic wealth that departed not from h
 
 <details><summary>Ganguli</summary>
 
-Addressing him, we said, 'Inflated with a sense of our beauty and youth, and urged by the god of desire, we have acted very improperly. It behoveth thee, O Brahmana, to pardon us! Truly, O Brahmana, it was death to us that we had at all come hither to tempt thee of rigid vows and ascetic wealth. The virtuous, however, have said that women should never be slain. Therefore grow thou in virtue. It behoveth thee not to slay us so.
+Truly, O Brahmana, it was death to us that we had at all come hither to tempt thee of rigid vows and ascetic wealth. The virtuous, however, have said that women should never be slain. Therefore grow thou in virtue. It behoveth thee not to slay us so.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,7 +185,7 @@ Addressing him, we said, 'Inflated with a sense of our beauty and youth, and urg
 
 <details><summary>Ganguli</summary>
 
-O thou that art conversant with virtue, it hath been said that a Brahmana is ever the friend of every creature.
+O thou that art conversant with virtue, it hath been said that a Brahmana is ever the friend of every creature. O thou of great prosperity, let this speech of the wise become true.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,7 +246,7 @@ _वैशम्पायनजी कहते हैं—_ वीरवर! �
 
 <details><summary>Ganguli</summary>
 
-O thou of great prosperity, let this speech of the wise become true. The eminent always protect those that seek protection at their hands. We seek thy protection.
+The eminent always protect those that seek protection at their hands. We seek thy protection.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,7 +398,7 @@ As we were thinking of it, in almost a moment, O Bharata, we beheld even the emi
 
 <details><summary>Ganguli</summary>
 
-Saluting him with reverence, O Partha, we stood before him, with blushing faces. He asked of us the cause of our sorrow and we told him all. Hearing what had happened the Rishi said, 'In the low-lands bordering on the southern ocean, there are five regions of sacred water. They are delightful and eminently holy.
+Saluting him with reverence, O Partha, we stood before him, with blushing faces.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,7 +443,7 @@ Saluting him with reverence, O Partha, we stood before him, with blushing faces.
 
 <details><summary>Ganguli</summary>
 
-Go ye thither without delay.
+He asked of us the cause of our sorrow and we told him all. Hearing what had happened the Rishi said, 'In the low-lands bordering on the southern ocean, there are five regions of sacred water. They are delightful and eminently holy. Go ye thither without delay.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,7 +470,7 @@ Go ye thither without delay.
 
 <details><summary>Ganguli</summary>
 
-That tiger among men, Dhananjaya, the son of Pandu of pure soul, will soon deliver you, without doubt, from this sad plight.' O hero, hearing the Rishi's words, all of us came hither. O sinless one, true it is that I have today been delivered by thee. But those four friends of mine are still within the other waters here.
+That tiger among men, Dhananjaya, the son of Pandu of pure soul, will soon deliver you, without doubt, from this sad plight.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,11 +503,6 @@ That tiger among men, Dhananjaya, the son of Pandu of pure soul, will soon deliv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O hero, do a good deed by delivering them also.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतास्तु मम ताः सख्यश्चतस्रोऽन्या जले श्रिताः।  
@@ -534,6 +529,8 @@ O hero, do a good deed by delivering them also.'
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Ganguli</summary>
+
+O hero, hearing the Rishi's words, all of us came hither. O sinless one, true it is that I have today been delivered by thee. But those four friends of mine are still within the other waters here. O hero, do a good deed by delivering them also.'
 
 "Vaisampayana continued, 'Then, O monarch, that foremost of the Pandavas, endued with great prowess, cheerfully delivered all of them from that curse. Rising from the waters they all regained their own forms.
 </details>
@@ -641,11 +638,6 @@ Freeing those sacred waters (from the danger for which they had been notorious),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Arrived there, he beheld on the throne the son he had begotten upon Chitrangada, and who was called by the name of Vabhruvahana.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्राङ्गदायाः शुल्कं त्वं गृहाण बभ्रुवाहनम्।  
@@ -673,7 +665,7 @@ Arrived there, he beheld on the throne the son he had begotten upon Chitrangada,
 
 <details><summary>Ganguli</summary>
 
-Seeing Chitrangada once more, Arjuna proceeded, O monarch, towards the spot called Gokarna.'"
+Arrived there, he beheld on the throne the son he had begotten upon Chitrangada, and who was called by the name of Vabhruvahana.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -833,6 +825,11 @@ Seeing Chitrangada once more, Arjuna proceeded, O monarch, towards the spot call
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing Chitrangada once more, Arjuna proceeded, O monarch, towards the spot called Gokarna.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

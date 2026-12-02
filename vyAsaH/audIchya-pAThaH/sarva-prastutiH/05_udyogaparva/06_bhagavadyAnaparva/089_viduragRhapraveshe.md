@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Rising up (from his bed) at day-dawn, Krishna went through his morning rites, and taking leave of the Bharatas, set out for the city (of the Kurus). Ana all the inhabitants of Vrikasthala, bidding farewell unto that mighty one of long arms while he was about to depart, all returned to their homes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रयान्तं महाबाहुमनुज्ञाप्य महाबलम्।  
@@ -73,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the Dhartarashtras except Duryodhana, attired in excellent robes, and with Bhishma, Drona, Kripa, and others, went out to meet him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the citizens by thousands, O king, on cars of diverse kinds, and many on foot, also came out, desirous of beholding Hrishikesa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौराश्च बहुला राजन् हृषीकेशं दिदृक्षवः।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And meeting on the way Bhishma of spotless deed, and Drona, and Dhritarashtra's sons, he entered the city, surrounded by them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in honour of Krishna, the city was beautifully adorned, and the principal streets were decorated with diverse jewels and gems. And, O king, O bull of the Bharata race, on that occasion no one,--man, woman, or child,--remained in doors, so eager were the citizens for beholding Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च कश्चिद् गृहे राजंस्तदाऽऽसीद् भरतर्षभ।  
@@ -173,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the citizens came out and lined the streets and bent their heads down to the ground singing eulogies in his honour, O king, when Hrishikesa entered the city and passed through it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And substantial mansions, filled with high-born ladies, seemed to be on the point of falling down on the ground in consequence of their living weight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवृतानि वरस्त्रीभिर्गृहाणि सुमहान्त्यपि ।  
@@ -214,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although Vasudeva's steeds were endued with great speed, yet they moved very slowly through that dense mass of human beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा च गतिमन्तस्ते वासुदेवस्य वाजिनः।  
@@ -233,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lotus-eyed grinder of foes then entered Dhritarashtra's ash-coloured palace which was enriched with numerous buildings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having passed through the first three chambers of the palace, that chastiser of foes, Kesava, came upon the royal son of Vichitravirya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,7 +352,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Janardana, the chastiser of foes, after his meeting with Vidura, went then in the afternoon to his paternal aunt, Pritha.
+And upon that son of Dasarha's race approaching his presence, the blind monarch of great fame stood up along with Drona and Bhishma, Kripa and Somadatta, and king Vahlika also,--all stood up for honouring Janardana.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +375,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Vrishni hero, having approached king Dhritarashtra of great fame, worshipped him and Bhishma with proper words and without losing any time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजानमासाद्य धृतराष्ट्रं यशस्विनम्।  
@@ -344,6 +399,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having offered that worship unto them according to established usage, Madhava the slayer of Madhu, greeted the other kings according to their seniority in years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +425,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Janardana then accosted the illustrious Drona and his son, and Vahlika, and Kripa, and Somadatta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ द्रोणं सबाह्लीकं सपुत्रं च यशस्विनम्।  
@@ -384,6 +449,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there in that chamber Jay a spacious seat of beautiful workmanship, made of gold and set with jewels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +480,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at Dhritarashtra's request, Achyuta took that seat; and the priests of Dhritarashtra duly offered Janardana a cow, honey and curds and water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ गां मधुपर्कं चाप्युदकं च जनार्दने।  
@@ -432,7 +507,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And beholding Krishna whose countenance beamed with the effulgence of the radiant sun arrived at her abode, she encircled his neck with her arms and began to pour forth her lamentations remembering her sons. And at the sight, after a long time, of Govinda of Vrishni's race, the companion of those mighty children of hers, the tears of Pritha flowed fast. And after Krishna, that foremost of warriors, had taken his seat having first received the rites of hospitality, Pritha, with a woe-begone face and voice choked with tears addressed him, saying.
+And after the rites of hospitality were over, Govinda remained there for a while, surrounded by the Kurus, laughing and jesting with them according to their relationship with him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +535,11 @@ And beholding Krishna whose countenance beamed with the effulgence of the radian
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that illustrious grinder of foes, honoured and worshipped by Dhritarashtra, came out with the king's permission.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽर्चितो धृतराष्ट्रेण पूजितश्च महायशाः।  
@@ -485,11 +565,6 @@ And beholding Krishna whose countenance beamed with the effulgence of the radian
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-They, who, from their earliest years have always waited with reverence on their superiors; they, who, in friendship are attached to one another; they, who, deprived deceitfully of their kingdom had gone to seclusion, however worthy of living in the midst of friends and attendants,--they, who have subjugated both wrath and joy, are devoted to Brahman's, and truthful in speech,--those children of mine, who, abandoning kingdom and enjoyments and leaving my miserable self behind, had gone to the woods, plucking the very roots of my heart,--those illustrious sons of Pandu, O Kesava, who have suffered woe however undeserving of it,--how, alas, did they live in the deep forest abounding with lions and tigers and elephants?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैः समेत्य यथान्यायं कुरुभिः कुरुसंसदि।  
@@ -509,6 +584,11 @@ They, who, from their earliest years have always waited with reverence on their 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Madhava having duly greeted all the Kurus in their assembly, then went to the delightful abode of Vidura; and Vidura, having approached Janardana of Dasarha's race thus arrived at his abode, worshipped him with every auspicious and desirable offering.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,7 +612,7 @@ They, who, from their earliest years have always waited with reverence on their 
 
 <details><summary>Ganguli</summary>
 
-Deprived in their infancy of their father, they were all tenderly brought up by me.
+And he said, 'What use, O lotus-eyed one, in telling thee of the joy I feel at this advent of thine, for thou art the inner Soul of all embodied creatures.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +634,11 @@ Deprived in their infancy of their father, they were all tenderly brought up by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after the hospitable reception was over, Vidura, conversant with all the principles of morality, enquired of Govinda, the slayer of Madhu, about the welfare of Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,7 +664,7 @@ Deprived in their infancy of their father, they were all tenderly brought up by 
 
 <details><summary>Ganguli</summary>
 
-How, also, did they live in the mighty forest, without seeing both their parents?
+And that scion of Dasarha's race, that chief of the Vrishnis, unto whom the past and the future were as the present, knowing that Vidura was loved by the Pandavas and friendly towards them, and learned, and firm in morality, and honest, and harbouring no wrath (against the Pandavas), and wise, began to tell him everything in detail about the doings of the sons of Pandu.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

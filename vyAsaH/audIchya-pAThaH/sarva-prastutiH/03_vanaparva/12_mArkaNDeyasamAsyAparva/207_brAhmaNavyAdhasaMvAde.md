@@ -54,6 +54,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Continually reflecting upon that wonderful discourse of the woman, Kausika began to reproach himself and looked very much like a guilty person and meditating on the subtle ways of morality and virtue, he said to himself, 'I should accept with reverence what the lady hath said and should, therefore, repair to Mithila.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयानः स्वधर्मस्य सूक्ष्मां गतिमथाब्रवीत्।  
@@ -95,9 +100,9 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 4–14)</summary>
+<details><summary>Ganguli</summary>
 
-"Markandeya said, 'There was, O Bharata, a virtuous ascetic of the name of Kausika and endued with wealth of asceticism and devoted to the study of the Vedas, he was a very superior Brahmana and that best of Brahmanas studied all the Vedas with the Angas and the Upanishadas and one day he was reciting the Vedas at the foot of a tree and at that time there sat on the top of that tree a female crane and that she-crane happened at that time to befoul the Brahmana's body and beholding that crane the Brahmana became very angry and thought of doing her an injury and as the Brahmana cast his angry glances upon the crane and thought also of doing her an injury, she fell down on the ground and beholding the crane thus fallen from the tree and insensible in death, the Brahmana was much moved by pity and the regenerate one began to lament for the dead crane saying, 'Alas, I have done a bad deed, urged by anger and malice!'
+Without doubt there dwelleth in that city a fowler of soul under complete control and fully acquainted with the mysteries of virtue and morality. This very day will I repair unto that one endued with wealth of asceticism for enquiring of him about virtue.' His faith in her was assured by her knowledge of the death of the she-crane and the excellent words of virtuous import she had uttered. Kausika thus reflecting with reverence upon all she had said, set out for Mithila, filled with curiosity. And he traversed many forests and villages and towns and at last reached Mithila that was ruled over by Janaka and he beheld the city to be adorned with the flags of various creeds. And he beheld that beautiful town to be resounding with the noise of sacrifices and festivities and furnished with splendid gateways. It abounded with palatial residences and protected by walls on all sides; it had many splendid buildings to boast of. And that delightful town was also filled with innumerable cars. And its streets and roads were many and well-laid and many of them were lined with shops. And it was full of horses and cars and elephants and warriors. And the citizens were all in health and joy and they were always engaged in festivities. And having entered that city, that Brahmana beheld there many other things.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +132,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there the Brahmana enquired about the virtuous fowler and was answered by some twice-born persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +170,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And repairing to the place indicated by those regenerate ones, the Brahmana beheld the fowler seated in a butcher's yard and the ascetic fowler was then selling venison and buffalo meat and in consequence of the large concourse of buyers gathered round that fowler, Kausika stood at a distance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +241,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the fowler, apprehending that the Brahmana had come to him, suddenly rose from his seat and went to that secluded spot where the Brahmana was staying and having approached him there, the fowler said, 'I salute thee, O holy one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु ज्ञात्वा द्विजं प्राप्तं सहसा सम्भ्रमोत्थितः।  
@@ -251,6 +271,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Welcome art thou, O thou best of Brahmanas! I am the fowler. Blessed be thou! Command me as to what I may do for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादये त्वां भगवन् स्वागतं ते द्विजोत्तम।  
@@ -271,6 +296,11 @@ _व्याध बोला—_ भगवन्! मैं आपके चर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The word that the chaste woman said unto thee, viz., Repair thou to Mithila, are known to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपत्न्या यदुक्तोऽसि गच्छ त्वं मिथिलामिति।  
@@ -290,11 +320,6 @@ _व्याध बोला—_ भगवन्! मैं आपके चर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 15–16)</summary>
-
-"Markandeya continued, 'Having repeated these words many times, that learned Brahmana entered a village for procuring alms.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +346,11 @@ _व्याध बोला—_ भगवन्! मैं आपके चर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also know for what purpose thou hast come hither.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,11 +382,6 @@ _व्याध बोला—_ भगवन्! मैं आपके चर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–18)</summary>
-
-And, O bull of the Bharata race, in course of his eleemosynary round among the houses of persons of good lineage, the Brahmana entered one such house that he knew from before.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव तं विप्रो हृष्टो वचनमब्रवीत्।  
@@ -376,6 +401,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the fowler that Brahmana was filled with surprise. And he began to reflect inwardly, saying, 'This indeed, is the second marvel that I see!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,9 +434,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 19–20)</summary>
+<details><summary>Ganguli</summary>
 
-And as he entered the house, he said, 'Give'.
+The fowler then said unto the Brahmana, saying, 'Thou art now standing in place that is scarcely proper for thee, O sinless one. If it pleasest thee, let us go to my abode, O holy one!'
+
+"Markandeya continued, 'So be it,' said the Brahmana unto him, gladly. And thereupon, the fowler proceeded towards his home with the Brahmana walking before him. And entering his abode that looked delightful, the fowler reverenced his guest by offering him a seat.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,9 +487,9 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–27)</summary>
+<details><summary>Ganguli</summary>
 
-And he was answered by a female with the word, 'Stay'.
+And he also gave him water to wash his feet and face. And accepting these, that best of Brahmanas sat at his ease And he then addressed the fowler, saying, 'It seems to me that this profession doth not befit thee. O fowler, I deeply regret that thou shouldst follow such a cruel trade.' At these words of the Brahmana the fowler said, 'This profession is that of my family, myself having inherited it from my sires and grandsires.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +542,11 @@ And he was answered by a female with the word, 'Stay'.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O regenerate one, grieve not for me owing to my adhering to the duties that belong to me by birth. Discharging the duties ordained for me beforehand by the Creator, I carefully serve my superiors and the old. O thou best of Brahmanas! I always speak the truth, never envy others; and give to the best of my power. I live upon what remaineth after serving the gods, guests, and those that depend on me. I never speak ill of anything, small or great. O thou best of Brahmanas, the actions of a former life always follow the doer. In this world there are three principal professions, viz., agriculture, rearing of cattle, and trade.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुत्सयाम्यहं किंचिन्न गर्हे बलवत्तरम्।  
@@ -534,6 +571,11 @@ And he was answered by a female with the word, 'Stay'.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards the other world, the three Vedas, knowledge, and the science of morals are efficacious.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +607,11 @@ And he was answered by a female with the word, 'Stay'.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Service (of the other three orders) hath been ordained to be the duty of the Sudra. Agriculture hath been ordained for the Vaisyas, and fighting for the Kshatriyas, while the practice of the Brahmacharya vow, asceticism, recitation of mantras, and truthfulness have been ordained for the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +653,11 @@ And he was answered by a female with the word, 'Stay'.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Over subjects adhering to their proper duties, the king should rule virtuously; while he should set those thereto that have fallen away from the duties of their order. Kings should ever be feared, because they are the lords of their subjects. They restrain those subjects of theirs that fall away from their duties as they restrain the motions of the deer by means of their shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेतव्यं हि सदा राज्ञः प्रजानामधिपा हि ते।  
@@ -634,7 +686,7 @@ And he was answered by a female with the word, 'Stay'.
 
 <details><summary>Ganguli</summary>
 
-And while the housewife was engaged, O king, in cleaning the vessel from which alms are given, her husband, O thou best of the Bharatas, suddenly entered the house, very much afflicted with hunger. The chaste housewife beheld her husband and disregarding the Brahmana, gave her lord water to wash his feet and face and also a seat and after that the black-eyed lady, placing before her lord savoury food and drink, humbly stood beside him desirous of attending to all his wants. And, O Yudhishthira, that obedient wife used every day to eat the orts of her husband's plate and, always conducting herself in obedience to the wishes of the lord, that lady ever regarded her husband, and all her heart's affections inclined towards her lord.
+O regenerate Rishi, there existeth not in the kingdom of Janaka a single subject that followeth not the duties of his birth. O thou best of the Brahmanas, all the four orders here rigidly adhere to their respective duties. King Janaka punisheth him that is wicked, even if he be his own son; but never doth he inflict pain on him that is virtuous.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,9 +709,9 @@ And while the housewife was engaged, O king, in cleaning the vessel from which a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 29–30)</summary>
+<details><summary>Ganguli</summary>
 
-Of various and holy behaviour and skilful in all domestic duties and attentive to all her relatives, she always did what was agreeable and beneficial to her husband and she also, with rapt senses attended to the worship of the gods and the wants of guests and servants and her mother-in-law and father-in-law.
+With good and able spies employed under him, he looketh upon all with impartial eyes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +739,11 @@ Of various and holy behaviour and skilful in all domestic duties and attentive t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Prosperity, and kingdom, and capacity to punish, belong, O thou best of Brahmanas, to the Kshatriyas. Kings desire high prosperity through practice of the duties that belong to them. The king is the protector of all the four orders. As regards myself, O Brahmana, I always sell pork and buffalo meat without slaying those animals myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयुक्तचारो नृपतिः सर्वं धर्मेण पश्यति।  
@@ -707,9 +764,9 @@ Of various and holy behaviour and skilful in all domestic duties and attentive t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 31–32)</summary>
+<details><summary>Ganguli</summary>
 
-"And while the lady of handsome eyes was still engaged in waiting upon her lord, she beheld that Brahmana waiting for alms and beholding him, she remembered that she had asked him to wait.
+I sell meat of animals, O regenerate Rishi, that have been slain by others. I never eat meat myself; never go to my wife except in her season; I always fast during the day, and eat, O regenerate one, in the night.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,7 +811,7 @@ Of various and holy behaviour and skilful in all domestic duties and attentive t
 
 <details><summary>Ganguli</summary>
 
-And remembering all this, she felt abashed.
+Even though the behaviour of his order is bad, a person may yet be himself of good behaviour.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -776,13 +833,6 @@ And remembering all this, she felt abashed.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And then that chaste woman possessed of great fame, took something for alms and went out, O thou foremost of the Bharatas, for giving it unto that Brahmana. And when she came before him, the Brahmana said, 'O best of women, O blessed one, I am surprised at thy conduct! Having requested me to wait saying, 'Stay' thou didst not dismiss me!'
-
-"Markandeya continued, 'O lord of men beholding that Brahmana filled with wrath and blazing with his energy, that chaste woman began to conciliate him and said, 'O learned one, it behoveth thee to forgive me. My husband is my supreme god. He came hungry and tired and was being served and waited upon by me.' Hearing this, the Brahmana said, 'With thee Brahmanas are not worthy of superior regard. Exaltest thou thy husband above them? Leading a domestic life, dost thou disregard Brahmanas?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,9 +860,9 @@ And then that chaste woman possessed of great fame, took something for alms and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 35–37)</summary>
+<details><summary>Ganguli</summary>
 
-Indra himself boweth down unto them, what shall I say of men on earth.
+So also a person may become virtuous, although he may be slayer of animals by profession. It is in consequence of the sinful acts of kings that virtue decreaseth greatly, and sin beginneth to prosper.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -846,6 +896,11 @@ Indra himself boweth down unto them, what shall I say of men on earth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when all this taketh place the subjects of the kingdom begin to decay. And it is then, O Brahmana, that ill-looking monsters, and dwarfs, and hunch-backed and large-headed wights, and men that are blind or deaf or those that have paralysed eyes or are destitute of the power of procreation, begin to take their birth. It is from the sinfulness of kings that their subjects suffer numerous mischiefs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेरुण्डा वामनाः कुब्जाः स्थूलशीर्षास्तथैव च।  
@@ -876,6 +931,11 @@ Indra himself boweth down unto them, what shall I say of men on earth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But this our king Janaka casteth his eyes upon all his subjects virtuously, and he is always kind unto them who, on their part, ever adhere to their respective duties. Regarding myself, I always with good deeds please those that speak well, as also those that speak ill of me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवानामधर्मत्वात् प्रजानामभवः सदा ।  
@@ -900,7 +960,9 @@ Indra himself boweth down unto them, what shall I say of men on earth.
 
 <details><summary>Ganguli</summary>
 
-Proud woman, dost thou not know it, hast thou never heard it, that the Brahmanas are like fire and may consume the entire earth?'
+Those kings that live in the observance of their own proper duties, who are always engaged in the practice of acts that are good and honest, who are of souls under complete control and who are endued with readiness and alacrity, may not depend upon anything else for supporting their power.
+
+Gift of food to the best of one's power, endurance of heat and cold, firmness in virtue, and a regard and tenderness for all creatures,--these attributes can never find place in a person, without an innate desire being present in him of separating himself from the world.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,11 +998,6 @@ Proud woman, dost thou not know it, hast thou never heard it, that the Brahmanas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 39–41)</summary>
-
-At these words of that Brahmana the woman answered, 'I am no she-crane, O regenerate Rishi!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये जीवन्ति स्वधर्मेण संयुञ्जन्ति च पार्थिवाः ॥ ३९ ॥  
@@ -973,6 +1030,11 @@ At these words of that Brahmana the woman answered, 'I am no she-crane, O regene
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should avoid falsehood in speech, and should do good without solicitation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्त्यान्नदानं सततं तितिक्षा धर्मनित्यता ॥ ४० ॥  
@@ -1002,9 +1064,9 @@ At these words of that Brahmana the woman answered, 'I am no she-crane, O regene
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 42–43)</summary>
+<details><summary>Ganguli</summary>
 
-O thou that art endued with the wealth of asceticism, cast off this anger of thine.
+One should never cast off virtue from lust, from wrath, or from malice. One should never joy immoderately at a good turn or grieve immoderately at a bad one.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1031,6 +1093,11 @@ O thou that art endued with the wealth of asceticism, cast off this anger of thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should never feel depressed when overtaken by poverty, nor when so overtaken abandon the path of virtue. If at any time one doth what is wrong, he should never do its like again. One should always urge his soul to the doing of that which he regardeth as beneficial. One should never return wrong for wrong, but should act honestly by those that have wronged him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1060,7 +1127,7 @@ O thou that art endued with the wealth of asceticism, cast off this anger of thi
 
 <details><summary>Ganguli</summary>
 
-Engaged as thou are, what canst thou do to me with these angry glances of thine?
+That wretched man who desireth to do what is sinful, slayeth himself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1093,11 +1160,6 @@ Engaged as thou are, what canst thou do to me with these angry glances of thine?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I do not disregard Brahmanas. Endued with great energy of soul, they are like unto the gods themselves. But, O sinless one, this fault of mine it behoveth thee to forgive.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पापे प्रतिपापः स्यात् साधुरेव सदा भवेत्।  
@@ -1125,9 +1187,11 @@ I do not disregard Brahmanas. Endued with great energy of soul, they are like un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 46–52)</summary>
+<details><summary>Ganguli</summary>
 
-I know the energy and high dignity of Brahmanas that are possessed of wisdom.
+By doing what is sinful, one only imitates them that are wicked and sinful, Disbelieving in virtue they that mock the good and the pure saying, 'There is no virtue' undoubtedly meet with destruction. A sinful man swelleth up like a leather bag puffed up with wind. The thoughts of these wretches filled with pride and folly are feeble and unprofitable. It is the heart, the inner soul, that discovereth the fool like the sun that discovereth forms during the day. The food cannot always shine in the world by means of self-praise.
+
+The learned man, however, even if he be destitute of beauty, displayeth his lustre by refraining from speaking ill of others and well of himself.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1242,6 +1306,11 @@ I know the energy and high dignity of Brahmanas that are possessed of wisdom.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No example, however, can be met with, in this world, of a person shining brilliantly on account of attributes to be found in him in their reputed measure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रुवन् कस्यचिन्निन्दामात्मपूजामवर्णयन् ।  
@@ -1273,6 +1342,11 @@ I know the energy and high dignity of Brahmanas that are possessed of wisdom.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If one repenteth of a wrong done by him, that repentance washeth off his sin. The resolution of never doing it again saveth him from future sin, even as, O thou best of Brahmanas, he may save himself from sin by any of those expiations obtained in the scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्मणा तप्यमानः पापाद् विपरिमुच्यते।  
@@ -1302,6 +1376,11 @@ I know the energy and high dignity of Brahmanas that are possessed of wisdom.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this, O regenerate one, is the sruti that may be seen in respect of virtue. He that having before been virtuous, committeth a sin, or committeth it unknowingly may destroy that sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1335,9 +1414,9 @@ I know the energy and high dignity of Brahmanas that are possessed of wisdom.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 53–54)</summary>
+<details><summary>Ganguli</summary>
 
-The waters of the ocean have been made brackish and undrinkable by the wrath of the Brahmanas.
+For virtue, O Brahmana, driveth off the sin that men commit from ignorance.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1388,9 +1467,9 @@ The waters of the ocean have been made brackish and undrinkable by the wrath of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 55–58)</summary>
+<details><summary>Ganguli</summary>
 
-I know also the energy of Munis of souls under complete control and endued with blazing ascetic merit.
+A man, after having committed a sin, should cease to regard himself any longer as a man.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1455,6 +1534,11 @@ I know also the energy of Munis of souls under complete control and endued with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No man can conceal his sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽदित्यः समुद्यन् वै तमः पूर्वं व्यपोहति।  
@@ -1507,11 +1591,6 @@ I know also the energy of Munis of souls under complete control and endued with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 59–60)</summary>
-
-The fire of their wrath to this day hath not been extinguished in the forest of Dandaka.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मा धर्मरूपेण तृणैः कूपा इवावृताः।  
@@ -1543,6 +1622,13 @@ The fire of their wrath to this day hath not been extinguished in the forest of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods behold what one does, also the Being that is within every one. He that with piety and without detraction hideth the faults of the honest and the wise like holes in his own attire, surely seeketh his salvation. If a man seeketh redemption after having committed a sin, without doubt he is purged of all his sins and looketh pure and resplendent like the moon emerged from the clouds. A man that seeketh redemption is washed of all his sins, even as the sun, upon rising, dispelleth all darkness.
+
+O best of Brahmanas, it is temptation that constitutes the basis of sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु विप्रो महाप्राज्ञो धर्मव्याधमपृच्छत।  
@@ -1565,7 +1651,9 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>Ganguli</summary>
 
-It was for his having disregarded the Brahmanas that the great Asura--the wicked and evil-minded Vatapi was digested when he came in contact with Agastya.
+Men that are ignorant commit sin, yielding to temptation alone. Sinful men generally cover themselves with a virtuous exterior, like wells whose mouths are covered by long grass. Outwardly they seem to possess self-control and holiness and indulge in preaching virtuous texts which, in their mouth are of little meaning. Indeed, everything may be noticed in them except conduct that is truly virtuous!'
+
+"Markandeya continued, 'At these words, O best of men, of the fowler, that Brahmana endued with great wisdom, then asked the fowler, saying, 'How shall I know what is virtuous conduct? Blessed be thou, I desire to hear this, O thou foremost of virtuous men, from thee. Therefore, O thou of exalted soul, tell me all about it truly.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1593,9 +1681,9 @@ It was for his having disregarded the Brahmanas that the great Asura--the wicked
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 62–63)</summary>
+<details><summary>Ganguli</summary>
 
-It hath been heard by us that the powers and merits of high-souled Brahmanas are great. But, O Brahmana, as regenerate ones of high souls are great in wrath, so are they equally great in forgiveness. Therefore, O sinless one, it behoveth thee to forgive me in the matter of this my offence.
+Hearing these words, the fowler replied, saying, 'O best of Brahmanas, Sacrifices, Gift, Asceticism, the Vedas, and Truth--these five holy things are ever present in conduct that is called virtuous. Having subjugated lust and wrath pride avarice, and crookedness, they that take pleasure in virtue because it is virtue, are regarded as really virtuous and worthy of the approbation of persons that are virtuous. These persons who are devoted to sacrifices; and study of the Vedas have no independent behaviour. They follow only the practices of the honest and the good. This indeed, is the second attribute of the virtuous. Waiting upon superiors, Truth, Freedom from anger, and Gift, these four, O Brahmana, are inseparably connected with behaviour that is virtuous. For the reputation that a person acquires by setting his heart on virtuous behaviour and adhering to it rigidly is incapable of acquisition except by practising the four virtues named above. The essence of the Vedas is Truth: the essence of Truth is self-control, and the essence of self-control is abstention from the pleasures of the world.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1661,7 +1749,7 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>Ganguli</summary>
 
-O Brahmana, my heart inclineth to that merit which springeth from the service of my husband, for I regard my husband as the highest among all the gods.
+These all are to be noticed in behaviour that is virtuous. They that follow those deluded fools that mock the forms of faith prevailing among men, are dragged into destruction for walking in such a sinful path. They, however, that are virtuous and engaged in the observance of vows, who are devoted to the srutis and the virtue of abstention from the pleasure of the world, they in fact who tread in virtue's path and follow the true religion, they that are obedient to the mandates of their preceptors, and who reflect upon the sense of the scriptures with patience and carefulness,--is these that are said to be possessed of behaviour that is virtuous; it is these, O Brahmana, that are said to properly guide their higher intelligence.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1689,9 +1777,9 @@ O Brahmana, my heart inclineth to that merit which springeth from the service of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 65–67)</summary>
+<details><summary>Ganguli</summary>
 
-O best of Brahmanas, I practise that virtue which consists in serving my husband whom I regard as the highest Deity.
+Forsaking those that are atheists, those that transgress virtue's limits, those that are of wicked souls, those that live in sinfulness, betake thyself to knowledge reverencing those that are virtuous.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1713,6 +1801,11 @@ O best of Brahmanas, I practise that virtue which consists in serving my husband
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lust and temptation are even like sharks in the river of life; the waters are the five senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1769,11 +1862,6 @@ O best of Brahmanas, I practise that virtue which consists in serving my husband
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 68–72)</summary>
-
-Behold, O regenerate one, the merit that attaches to the service of one's husband!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु धर्मानसूयन्ते बुद्धिमोहान्विता नराः।  
@@ -1799,6 +1887,11 @@ Behold, O regenerate one, the merit that attaches to the service of one's husban
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou cross over to the other side of this river in the boat of patience and resignation, avoiding the shoals of corporeal existence (repeated births in this world).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु शिष्टाः सुनियताः श्रुतित्यागपरायणाः।  
@@ -1823,6 +1916,11 @@ Behold, O regenerate one, the merit that attaches to the service of one's husban
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The supreme virtue consisting in the exercise of the intelligent principle and abstraction, when gradually super-added to virtuous conduct, becomes beautiful like dye on white fabrics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1855,6 +1953,11 @@ Behold, O regenerate one, the merit that attaches to the service of one's husban
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truthfulness and abstention from doing injury to any one, are virtues highly beneficial to all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्तिकान् भिन्नमर्यादान् क्रूरान् पापमतौ स्थितान्।  
@@ -1875,6 +1978,11 @@ Behold, O regenerate one, the merit that attaches to the service of one's husban
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of these, that latter is a cardinal virtue, and is based on truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामलोभग्रहाकीर्णां पञ्चेन्द्रियजलां नदीम् ।  
@@ -1894,11 +2002,6 @@ Behold, O regenerate one, the merit that attaches to the service of one's husban
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I know that thou hast burnt a she-crane with thy wrath! But, O best of regenerate ones, the anger that a person cherishes is the greatest of foes which that person hath. The gods know him for a Brahmana who hath cast off anger and passion.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1934,7 +2037,7 @@ I know that thou hast burnt a she-crane with thy wrath! But, O best of regenerat
 
 <details><summary>Ganguli</summary>
 
-The gods know him for a Brahmana who always speaketh the truth here, who always gratifieth his preceptor, and who, though injured himself, never returneth the injury. The gods know him for a Brahmana who hath his senses under control, who is virtuous and pure and devoted to the study of the Vedas, and who hath mastery over anger and lust.
+Our mental faculties have their proper play when their foundation is laid in truth, and in the exercise of virtue truth is of the highest value.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1974,11 +2077,6 @@ The gods know him for a Brahmana who always speaketh the truth here, who always 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 75–76)</summary>
-
-The gods know him for a Brahmana who, cognisant of morals and endued with mental energy, is catholic in religion and looketh upon all equal unto himself.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2034,11 +2132,6 @@ The gods know him for a Brahmana who, cognisant of morals and endued with mental
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 77–80)</summary>
-
-The gods know him for a Brahmana who studieth himself and teacheth others, who performeth sacrifices himself and officiateth at the sacrifices of others, and who giveth away to the best of his means.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2116,6 +2209,11 @@ The gods know him for a Brahmana who studieth himself and teacheth others, who p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Purity of conduct is the characteristic of all good men. Those that are distinguished for holy living are good and virtuous. All creatures follow the principles of conduct which are innate in their nature. The sinful being who has no control over self acquire lust, anger and other vices. It is the immemorial rule that virtuous actions are those that are founded on justice, and it is also ordained by holy men that all iniquitous conduct is sin. Those who are not swayed by anger, pride, haughtiness and envy, and those who are quiet and straight-forward, are men of virtuous conduct. Those who are diligent in performing the rites enjoined in the three Vedas, who are wise, and of pure and virtuous conduct, who exercise self-restraint and are full of attention to their superior, are men of virtuous conduct. The actions and conduct of such men of great power, are very difficult of attainment. They are sanctified by the purification of their own actions, and consequently sin in them dies out of itself. This virtue of good conduct is wonderful, ancient, immutable and eternal; and wise men observing this virtue with holiness, attain to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामहीनसत्त्वानां दुष्कराचारकर्मणाम् ।  
@@ -2143,7 +2241,7 @@ The gods know him for a Brahmana who studieth himself and teacheth others, who p
 
 <details><summary>Ganguli</summary>
 
-The gods know that bull among the regenerate ones for a Brahmana who, endued with liberality of soul, practiseth the Brahmacharya vow and is devoted to study,--in fact who is vigilantly devoted to the study of the Vedas. Whatever conduceth to the happiness of the Brahmanas is always recited before these. Ever taking pleasure in truth, the hearts of such men never find joy in untruth. O thou best of regenerate ones, it hath been said that the study of the Vedas, tranquillity of soul, simplicity of behaviour, and repression of the senses, constitute the eternal duties of the Brahmana.
+These men who believe in the existence of the Deity, who are free from false pride, and versed in holy writ, and who respect regenerate (twice-born) men, go to heaven.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2177,11 +2275,6 @@ The gods know that bull among the regenerate ones for a Brahmana who, endued wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Those cognisant with virtue and morals have said that truth and honesty are the highest virtue.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तिका मानहीनाश्च द्विजातिजनपूजकाः ।  
@@ -2202,9 +2295,9 @@ Those cognisant with virtue and morals have said that truth and honesty are the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 77–86)</summary>
+<details><summary>Ganguli</summary>
 
-Virtue that is eternal is difficult of being understood.
+Among holy men, virtue is differentiated in three ways--that great virtue which is inculcated in the Vedas, the other which is inculcated in the dharmashastras (the minor scriptures), and virtuous conduct.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2226,6 +2319,11 @@ Virtue that is eternal is difficult of being understood.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sacred places, truthfulness, forbearance, purity and straight-forwardness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2343,11 +2441,6 @@ Virtue that is eternal is difficult of being understood.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-But whatever it is, it is based on truth. The ancients have declared that virtue dependeth on sruti. But, O foremost of regenerate ones, virtue as exposed in sruti appears to be of various kinds. It is, therefore, too subtle of comprehension.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातारः संविभक्तारो दीनानुग्रहकारिणः ॥ ८७ ॥  
@@ -2386,13 +2479,6 @@ But whatever it is, it is based on truth. The ancients have declared that virtue
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thou, O holy one, art cognisant of virtue, pure, and devoted to the study of the Vedas.
-
-I think, however, O holy one, that thou dost not know what virtue in reality is. Repairing to the city of Mithila, enquire thou of a virtuous fowler there, if indeed, O regenerate one, thou art not really acquainted with what constitutes the highest virtue. There liveth in Mithila a fowler who is truthful and devoted to the service of his parents and who hath senses under complete control. Even he will discourse to thee on virtue. Blessed be thou, O best of regenerate ones, if thou likest, repair thither. O faultless one, it behoveth thee to forgive me, if what I have said be unpalatable, for they that are desirous of acquiring virtue are incapable of injuring women!'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानशिष्टाः सुखाल्ँलोकानाप्नुवन्तीह च श्रियम्।  
@@ -2428,7 +2514,7 @@ I think, however, O holy one, that thou dost not know what virtue in reality is.
 
 <details><summary>Ganguli</summary>
 
-"At these words of the chaste woman, the Brahmana replied, saying, 'I am gratified with thee.
+Virtuous men are always kind to all creatures, and well-disposed towards regenerate men. They abstain from doing injury to any creature, and are never rude in speech.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2469,11 +2555,6 @@ I think, however, O holy one, that thou dost not know what virtue in reality is.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Blessed be thou; my anger hath subsided, O beautiful one!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीण्येव तु पदान्याहुः सतां व्रतमनुत्तमम् ॥ ९३ ॥  
@@ -2506,9 +2587,9 @@ Blessed be thou; my anger hath subsided, O beautiful one!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 94–96)</summary>
+<details><summary>Ganguli</summary>
 
-The reproofs uttered by thee will be of the highest advantage to me.
+Those good men who know well the consequences of the fruition of their good and evil deeds, are commended by virtuous men.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2546,6 +2627,13 @@ The reproofs uttered by thee will be of the highest advantage to me.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those who are just and good-natured, and endowed with virtue, who wish well of all creatures, who are steadfast in the path of virtue, and have conquered heaven, who are charitable, unselfish and of unblemished character, who succour the afflicted, and are learned and respected by all, who practise austerities, and are kind to all creatures, are commended as such by the virtuous. Those who are charitably disposed attain prosperity in this world, as also the regions of bliss (hereafter). The virtuous man when solicited for assistance by good men bestow alms on them by straining to the utmost, even to the deprivation of the comforts of his wife and servants.
+
+Good men having an eye to their own welfare, as also virtue and the ways of the world, act in this way and thereby grow in virtue through endless ages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनसूया क्षमा शान्तिः संतोषः प्रियवादिता।  
@@ -2575,11 +2663,11 @@ The reproofs uttered by thee will be of the highest advantage to me.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 97–99)</summary>
+<details><summary>Ganguli</summary>
 
-Blessed be thou, I shall now go and accomplish what is so conducive, O handsome one, to my benefit!'
+Good persons possessing the virtues of truthfulness, abstention from doing injury to any one, rectitude, abstention from evil towards any one, want of haughtiness, modesty, resignation, self-restraint, absence of passion, wisdom, patience, and kindness towards all creatures, and freedom from malice and lust, are the witnesses of the world. These three are said to constitute the perfect way of the virtuous, viz., a man must not do wrong to any body, he must bestow alms, and must always be truthful. Those high-souled good men of virtuous conduct, and settled convictions, who are kind to all and are full of compassion, depart with contentment from this world to the perfect way of virtue. Freedom from malice, forbearance, peace of mind, contentment, pleasant speech, renunciation of desire and anger, virtuous conduct and actions regulated according to the ordinances of holy writ, constitute the perfect way of the virtuous. And those who are constant in virtue follow these rules of virtuous conduct, and having reached the pinnacle of knowledge, and discriminating between the various phases of human conduct, which are either very virtuous or the reverse, they escape from the great danger.
 
-"Markandeya continued, 'Dismissed by her, Kausika, that best of regenerate ones, left her house, and, reproaching himself, returned to his own abode.'"
+Thus, O great Brahmana, having introduced the subject of virtuous conduct, have I described to thee all this, according to my own knowledge and to what I have heard on the subject."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -45,7 +45,7 @@ title_full = "041 शिशुपालद्वारा भीष्मकी 
 
 <details><summary>Ganguli</summary>
 
-But, O thou who art conversant with the rules of morality, is not this still more wrongful that that great person, viz., Kansa, whose food this one ate, hath been slain by him?
+'Sisupala said,--'Old and infamous wretch of thy race, art thou not ashamed of affrighting all these monarchs with these numerous false terrors!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,7 +82,7 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>Ganguli</summary>
 
-Thou infamous one of the Kuru race, thou art ignorant of the rules of morality.
+Thou art the foremost of the Kurus, and living as thou dost in the third state (celibacy) it is but fit for thee that thou shouldst give such counsel that is so wide of morality. Like a boat tied to another boat or the blind following the blind, are the Kurus who have thee for their guide.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,7 +148,7 @@ Thou infamous one of the Kuru race, thou art ignorant of the rules of morality.
 
 <details><summary>Ganguli</summary>
 
-Hast thou not ever heard, from wise men speaking unto thee, what I would now tell thee? The virtuous and the wise always instruct the honest that weapons must never be made to descend upon women and kine and Brahmanas and upon those whose food hath been taken, as also upon those whose shelter hath been enjoyed. It seemeth, O Bhishma, that all these teachings hath been thrown away by thee.
+Thou hast once more simply pained our hearts by reciting particularly the deeds of this one (Krishna), such as the slaying of Putana and others.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,7 +178,7 @@ Hast thou not ever heard, from wise men speaking unto thee, what I would now tel
 
 <details><summary>Ganguli</summary>
 
-O infamous one of the Kuru race, desiring to praise Kesava, thou describest him before me as great and superior in knowledge and in age, as if I knew nothing.
+Arrogant and ignorant as thou art, and desirous of praising Kesava, why doth not this tongue of thine split up into a hundred parts?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +205,11 @@ O infamous one of the Kuru race, desiring to praise Kesava, thou describest him 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How dost thou, superior as thou art in knowledge, desire to praise that cow-boy in respect of whom even men of little intelligence may address invectives?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +240,11 @@ O infamous one of the Kuru race, desiring to praise Kesava, thou describest him 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Krishna in his infancy slew a vulture, what is there remarkable in that, or in that other feat of his, O Bhishma, viz., in his slaughter of Aswa and Vrishava, both of whom were unskilled in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,7 +284,7 @@ O infamous one of the Kuru race, desiring to praise Kesava, thou describest him 
 
 <details><summary>Ganguli</summary>
 
-If at thy word, O Bhishma, one that hath slain women (meaning Putana) and kine be worshipped, then what is to become of this great lesson?
+If this one threw drown by a kick an inanimate piece of wood, viz., a car, what is there, O Bhishma, wonderful in that?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,7 +334,7 @@ If at thy word, O Bhishma, one that hath slain women (meaning Putana) and kine b
 
 <details><summary>Ganguli</summary>
 
-How can one who is such, deserve praise, O Bhishma?
+O Bhishma, what is there remarkable in this one's having supported for a week the Govardhan mount which is like an anthill?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +356,11 @@ How can one who is such, deserve praise, O Bhishma?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'While sporting on the top of a mountain this one ate a large quantity of food,'--hearing these words of thine many have wondered exceedingly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +386,11 @@ How can one who is such, deserve praise, O Bhishma?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O thou who art conversant with the rules of morality, is not this still more wrongful that that great person, viz., Kansa, whose food this one ate, hath been slain by him?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +421,11 @@ How can one who is such, deserve praise, O Bhishma?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou infamous one of the Kuru race, thou art ignorant of the rules of morality. Hast thou not ever heard, from wise men speaking unto thee, what I would now tell thee? The virtuous and the wise always instruct the honest that weapons must never be made to descend upon women and kine and Brahmanas and upon those whose food hath been taken, as also upon those whose shelter hath been enjoyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +477,11 @@ How can one who is such, deserve praise, O Bhishma?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth, O Bhishma, that all these teachings hath been thrown away by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सन्तोऽनुशासन्ति सज्जनं धर्मिणः सदा।  
@@ -477,6 +507,11 @@ How can one who is such, deserve praise, O Bhishma?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O infamous one of the Kuru race, desiring to praise Kesava, thou describest him before me as great and superior in knowledge and in age, as if I knew nothing. If at thy word, O Bhishma, one that hath slain women (meaning Putana) and kine be worshipped, then what is to become of this great lesson?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानवृद्धं च वृद्धं च भूयांसं केशवं मम।  
@@ -501,6 +536,11 @@ How can one who is such, deserve praise, O Bhishma?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can one who is such, deserve praise, O Bhishma?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,7 +1029,7 @@ Like the swan in the story, thou shalt now die at the hands of thy relatives. Ot
 
 <details><summary>Ganguli</summary>
 
-Ever speaking of morality, but otherwise in his conduct, he used to instruct the feathery tribe. Practise ye virtue and forego sin,--these were the words that other truthful birds, O Bhishma, constantly heard him utter And the other oviparous creatures ranging the sea, it hath been heard by us, O Bhishma use for virtue's sake to bring him food. And, O Bhishma, all those other birds, keeping their eggs, with him, ranged and dived in the waters of the sea. And the sinful old swan, attentive to his own pursuits, used to eat up the eggs of all those birds that foolishly trusted in him.
+Ever speaking of morality, but otherwise in his conduct, he used to instruct the feathery tribe. Practise ye virtue and forego sin,--these were the words that other truthful birds, O Bhishma, constantly heard him utter And the other oviparous creatures ranging the sea, it hath been heard by us, O Bhishma use for virtue's sake to bring him food. And, O Bhishma, all those other birds, keeping their eggs, with him, ranged and dived in the waters of the sea.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1045,7 +1085,7 @@ Ever speaking of morality, but otherwise in his conduct, he used to instruct the
 
 <details><summary>Ganguli</summary>
 
-After a while when the eggs were decreasing in number, a bird of great wisdom had his suspicions roused and he even witnessed (the affair) one day.
+And the sinful old swan, attentive to his own pursuits, used to eat up the eggs of all those birds that foolishly trusted in him. After a while when the eggs were decreasing in number, a bird of great wisdom had his suspicions roused and he even witnessed (the affair) one day.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

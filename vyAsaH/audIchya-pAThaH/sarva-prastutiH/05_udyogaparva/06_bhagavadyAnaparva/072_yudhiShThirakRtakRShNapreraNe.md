@@ -35,11 +35,11 @@ title_full = "072 युधिष्ठिरका श्रीकृष्ण�
 
 <details><summary>Ganguli</summary>
 
-"Dhritarashtra said, 'O Sanjaya, I envy those gifted with sight, who will behold before them that Vasudeva whose body endued with great beauty shineth with effulgence, illuminating the cardinal and subsidiary points of the compass; who will give utterance to words that will be listened to with respect by the Bharatas,--words that are auspicious to the Srinjayas, acceptable, by those desirous of prosperity, faultless in every respect, and unacceptable by those that are doomed to death; who is full of high resolves, eternal, possessed of unrivalled heroism, who is the bull of the Yadavas and their leader, and who is the slayer and awe-inspirer of all foes, and who is the destroyer of the fame of every enemy? The assembled Kauravas will behold that high-souled and adorable One, that slayer of foes, that chief of the Vrishnis, uttering words full of kindness, and fascinating all of my party. I put myself in the hand of that Eternal one, that Rishi endued with knowledge of Self, that ocean of eloquence, that Being who is easily attainable by ascetics, that bird called Arishta furnished with beautiful wings, that destroyer of creatures, that refuge of the universe; that one of a thousand heads, that Creator and Destroyer of all things, that Ancient one, that one without beginning, middle, or end, that one of infinite achievements, that cause of the Prime seed, that unborn one, that Eternity's self, that highest of the high, that Creator of the three worlds, that Author of gods, Asuras, Nagas, and Rakshasas, that foremost of all learned persons and rulers of men, that younger brother of Indra.'"
-
 (Bhagwat Yana Parva)
 
-"Janamejaya said, 'When good Sanjaya (leaving the Pandava camp) went back to the Kurus, what did my grandsires, the sons of Pandu, then do?
+"Janamejaya said, 'When good Sanjaya (leaving the Pandava camp) went back to the Kurus, what did my grandsires, the sons of Pandu, then do? O foremost of Brahmanas, I desire to hear all this. Tell me this, therefore.'
+
+"Vaisampayana said, 'After Sanjaya had gone, Yudhishthira the just, addressed Krishna of the Dasarha race--that chief of all the Sattwatas, saying, 'O thou that art devoted to friends, the time hath come for friends to show their friendship.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,11 +85,6 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O foremost of Brahmanas, I desire to hear all this.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष नः प्रथमः कल्प एतन्नः श्रेय उत्तमम्॥  
@@ -112,7 +107,7 @@ O foremost of Brahmanas, I desire to hear all this.
 
 <details><summary>Ganguli</summary>
 
-Tell me this, therefore.'
+I do not see any other persons besides thee that can save us in this season of distress.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,11 +129,6 @@ Tell me this, therefore.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Vaisampayana said, 'After Sanjaya had gone, Yudhishthira the just, addressed Krishna of the Dasarha race--that chief of all the Sattwatas, saying, 'O thou that art devoted to friends, the time hath come for friends to show their friendship.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,11 +161,6 @@ Tell me this, therefore.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I do not see any other persons besides thee that can save us in this season of distress.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,7 +344,7 @@ An envoy speaketh according to his instructions, for if he speaketh otherwise he
 
 <details><summary>Ganguli</summary>
 
-Without looking equally on all that are his, moved by avarice and a sinful heart, Dhritarashtra seeketh to make peace with us without giving us back our kingdom.
+Without looking equally on all that are his, moved by avarice and a sinful heart, Dhritarashtra seeketh to make peace with us without giving us back our kingdom. Indeed, at Dhritarashtra's command we spent twelve years in the woods and one additional year in concealment, well-believing, O lord, that Dhritarashtra would abide firmly by that pledge of ours. That we did not deviate from our promise is well-known to the Brahmanas who were with us.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,7 +378,7 @@ Without looking equally on all that are his, moved by avarice and a sinful heart
 
 <details><summary>Ganguli</summary>
 
-Indeed, at Dhritarashtra's command we spent twelve years in the woods and one additional year in concealment, well-believing, O lord, that Dhritarashtra would abide firmly by that pledge of ours. That we did not deviate from our promise is well-known to the Brahmanas who were with us. The covetous king Dhritarashtra, is now unwilling to observe Kshatriya virtues. Owing to affection for his son, he is listening to the counsels of wicked men.
+The covetous king Dhritarashtra, is now unwilling to observe Kshatriya virtues. Owing to affection for his son, he is listening to the counsels of wicked men.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,7 +550,7 @@ Having the Kasis, the Panchalas, the Chedis, and the Matsyas, for my allies and 
 
 <details><summary>Ganguli</summary>
 
-What can be more sorrowful than this?
+What can be more sorrowful than this? When a man born and brought up in a respectable family, covereth the possessions of others, that avarice of his destroyeth his intelligence; and intelligence being destroyed, shame is lost; and loss of shame leadeth to diminution of virtue; and loss of virtue bringeth on loss of prosperity, Destruction of prosperity, in its turn, ruineth a person, for poverty is a person's death.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,7 +600,7 @@ What can be more sorrowful than this?
 
 <details><summary>Ganguli</summary>
 
-When a man born and brought up in a respectable family, covereth the possessions of others, that avarice of his destroyeth his intelligence; and intelligence being destroyed, shame is lost; and loss of shame leadeth to diminution of virtue; and loss of virtue bringeth on loss of prosperity, Destruction of prosperity, in its turn, ruineth a person, for poverty is a person's death.
+Kinsmen and friends and Brahmanas shun a poor man as birds avoid, O Krishna, a tree that beareth neither Rower nor fruits. Even this, O sire, is death to me that kinsmen shun me, as if I were a fallen one like the breath of life quitting 'a dead body.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -676,7 +661,7 @@ When a man born and brought up in a respectable family, covereth the possessions
 
 <details><summary>Ganguli</summary>
 
-Kinsmen and friends and Brahmanas shun a poor man as birds avoid, O Krishna, a tree that beareth neither Rower nor fruits.
+Samvara said that no condition of life could be more distressful than that in which one is always racked by the anxiety caused by the thought--I have no meat for today, what will become of me tomorrow?--It is said that wealth is the highest virtue, and everything depends on wealth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,6 +683,11 @@ Kinsmen and friends and Brahmanas shun a poor man as birds avoid, O Krishna, a t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that have wealth are said to live, whereas those that are without wealth are more dead than alive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,11 +714,6 @@ Kinsmen and friends and Brahmanas shun a poor man as birds avoid, O Krishna, a t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Even this, O sire, is death to me that kinsmen shun me, as if I were a fallen one like the breath of life quitting 'a dead body.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये धनादपकर्षन्ति नरं स्वबलमास्थिताः।  
@@ -751,9 +736,7 @@ Even this, O sire, is death to me that kinsmen shun me, as if I were a fallen on
 
 <details><summary>Ganguli</summary>
 
-Samvara said that no condition of life could be more distressful than that in which one is always racked by the anxiety caused by the thought--I have no meat for today, what will become of me tomorrow?--It is said that wealth is the highest virtue, and everything depends on wealth.
-
-They that have wealth are said to live, whereas those that are without wealth are more dead than alive. They that by violence rob a man of his wealth not only kill the robbed but destroy also his virtue, profit and pleasure.
+They that by violence rob a man of his wealth not only kill the robbed but destroy also his virtue, profit and pleasure.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,7 +766,7 @@ They that have wealth are said to live, whereas those that are without wealth ar
 
 <details><summary>Ganguli</summary>
 
-Some men when overtaken by poverty choose death; others remove from cities to hamlets others retire into the wood; while others, again, become religious mendicants to destroy their lives.
+Some men when overtaken by poverty choose death; others remove from cities to hamlets others retire into the wood; while others, again, become religious mendicants to destroy their lives. Some for the sake of wealth are driven to madness; others for wealth, live under Subjection to their foes; while many others, again, for the sake of wealth, betake themselves to the servitude of others.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -833,7 +816,7 @@ Some men when overtaken by poverty choose death; others remove from cities to ha
 
 <details><summary>Ganguli</summary>
 
-Some for the sake of wealth are driven to madness; others for wealth, live under Subjection to their foes; while many others, again, for the sake of wealth, betake themselves to the servitude of others. A man's poverty is even more distressful to him than death, for wealth is the sole cause or virtue and pleasure. The natural death of a person is not much regarded, for that is the eternal path of all creatures.
+A man's poverty is even more distressful to him than death, for wealth is the sole cause or virtue and pleasure. The natural death of a person is not much regarded, for that is the eternal path of all creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -949,6 +932,8 @@ Sometimes he getteth angry with his servants, and sometimes he cherisheth malice
 <details><summary>Ganguli</summary>
 
 Subject to constant anger, he loseth his very senses, and his senses being clouded, be practiseth evil deeds.
+
+Through sinfulness such a person contributeth to a fusion of castes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1004,7 +989,7 @@ Subject to constant anger, he loseth his very senses, and his senses being cloud
 
 <details><summary>Ganguli</summary>
 
-Through sinfulness such a person contributeth to a fusion of castes. A fusion of castes leadeth to hell and is the foremost of all sinful acts. If he is not awakened in time, he goeth, certainly, O Krishna, to hell., and, indeed, wisdom is the only thing that can awaken him, for if he obtaineth back the eye of wisdom, he is saved. When wisdom is regained, such a man turneth his attention to scriptures; and attention to scriptures aideth his virtue. Then shame becometh his best ornament. He that hath shame hath an aversion against sin, and his prosperity also increaseth; and he that hath prosperity truly becometh a man.
+A fusion of castes leadeth to hell and is the foremost of all sinful acts. If he is not awakened in time, he goeth, certainly, O Krishna, to hell., and, indeed, wisdom is the only thing that can awaken him, for if he obtaineth back the eye of wisdom, he is saved. When wisdom is regained, such a man turneth his attention to scriptures; and attention to scriptures aideth his virtue. Then shame becometh his best ornament. He that hath shame hath an aversion against sin, and his prosperity also increaseth; and he that hath prosperity truly becometh a man.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1152,6 +1137,8 @@ He is incapable of earning religious merit, and is like a Sudra.
 <details><summary>Ganguli</summary>
 
 He that hath shame gratifieth the gods, the Pitris, and even his own self, and by this he obtaineth emancipation, which indeed, is the highest aim of all righteous persons.'
+
+'Thou hast, O slayer of Madhu, seen all this in me with thy own eyes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1206,7 +1193,7 @@ He that hath shame gratifieth the gods, the Pitris, and even his own self, and b
 
 <details><summary>Ganguli</summary>
 
-'Thou hast, O slayer of Madhu, seen all this in me with thy own eyes.
+It is not unknown to thee, how, deprived of kingdom, we have lived these years.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1267,7 +1254,7 @@ He that hath shame gratifieth the gods, the Pitris, and even his own self, and b
 
 <details><summary>Ganguli</summary>
 
-It is not unknown to thee, how, deprived of kingdom, we have lived these years. We cannot lawfully abandon that prosperity (which had been ours).
+We cannot lawfully abandon that prosperity (which had been ours).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1721,7 +1708,7 @@ He that surviveth among the foes giveth trouble, for the survivor, collecting a 
 
 <details><summary>Ganguli</summary>
 
-In hopes of terminating the dispute, one often seeketh to exterminate the foe.
+In hopes of terminating the dispute, one often seeketh to exterminate the foe. Thus victory createth animosity, and he that is defeated liveth in sorrow.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1783,7 +1770,7 @@ In hopes of terminating the dispute, one often seeketh to exterminate the foe.
 
 <details><summary>Ganguli</summary>
 
-Thus victory createth animosity, and he that is defeated liveth in sorrow. He that is peaceful, sleepeth in happiness, giving up all thoughts of victory and defeat, whereas he that hath provoked hostility always sleepeth in misery, with, indeed, an anxious heart, as if sleeping with a snake in the same room. He that exterminates seldom winneth fame. On the other hand, such a person reapeth eternal infamy in the estimation of all. Hostilities, waged over so long, cease not; for if there is even one alive in the enemy's family, narrators are never wanted to remind him of the past.
+He that is peaceful, sleepeth in happiness, giving up all thoughts of victory and defeat, whereas he that hath provoked hostility always sleepeth in misery, with, indeed, an anxious heart, as if sleeping with a snake in the same room. He that exterminates seldom winneth fame. On the other hand, such a person reapeth eternal infamy in the estimation of all. Hostilities, waged over so long, cease not; for if there is even one alive in the enemy's family, narrators are never wanted to remind him of the past.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1911,6 +1898,11 @@ Therefore, there can be no peace without the annihilation of one party, for flaw
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are engaged in watching for flaws have this vice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा मूलघातेन द्विषतां मधुसूदन।  
@@ -1942,11 +1934,6 @@ Therefore, there can be no peace without the annihilation of one party, for flaw
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-They that are engaged in watching for flaws have this vice.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या तु त्यागेन शान्तिः स्यात् तदृते वध एव सः।  
@@ -1972,6 +1959,11 @@ They that are engaged in watching for flaws have this vice.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Confidence in one's own prowess troubleth the core of one's heart like an incurable disease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च त्यक्तुं तदिच्छामो न चेच्छामः कुलक्षयम्।  
@@ -1996,11 +1988,6 @@ They that are engaged in watching for flaws have this vice.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Confidence in one's own prowess troubleth the core of one's heart like an incurable disease.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

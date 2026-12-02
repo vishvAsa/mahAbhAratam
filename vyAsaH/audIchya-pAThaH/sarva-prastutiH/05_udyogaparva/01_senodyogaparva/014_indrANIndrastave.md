@@ -33,7 +33,7 @@ title_full = "014 उपश्रुति देवीकी सहायता
 
 <details><summary>Ganguli</summary>
 
-"Salya said, 'Thus addressed by Sachi, the illustrious god said to her again, 'This is not the time for putting forth valour. Nahusha is stronger than I am. O beautiful lady, he hath been strengthened by the Rishis with the merits of offerings to the gods and the Pitris. I shall have recourse to policy now. Thou wilt have to carry it out, O goddess. O lady, thou must do it secretly and must not disclose it to any person. O lady of a beautiful waist, going to Nahusha in private, tell him, O lord of the Universe, thou must visit me mounted on a nice vehicle borne by Rishis. In that case I shall be pleased and shall place myself at thy disposal. This shouldst thou tell him.' And thus addressed by the king of the gods, his lotus-eyed consort expressed her consent and went to Nahusha. And Nahusha, having seen her, smilingly addressed her, saying, 'I welcome thee, O lady of lovely thighs. What is thy pleasure, O thou of sweet smiles. Accept me, O lady of propitious looks, who am devoted to thee. What is thy will, O spirited dame.
+"Salya said, 'Then the goddess of Divination stood near that chaste and beautiful lady.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,7 +110,7 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 
 <details><summary>Ganguli</summary>
 
-I shall do thy wish, O lady of propitious looks and slender waist.
+And having beheld that goddess, youthful and lovely, standing before her, Indra's queen, glad at heart, paid respects to them and said, 'I desire to know who thou art, O thou of lovely face.' And Divination said, 'I am Divination, O goddess, come near thee. Since thou art truthful, therefore, O high-minded lady, do I appear in thy sight. Since thou art devoted to thy lord, employed in controlling thyself, and engaged in the practice of religious rites, I shall show thee the god Indra, the slayer of Vritra. Quickly come after me, so may good betide thee! Thou shalt see that best of gods.' Then Divination proceeded and the divine queen of Indra went after her. And she crossed the heavenly groves, and many mountains; and then having crossed the Himavat mountains, she came to its northern side.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +146,11 @@ I shall do thy wish, O lady of propitious looks and slender waist.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having reached the sea, extending over many yojanas, she came upon a large island covered with various trees and plants. And there she saw a beautiful lake, of heavenly appearance, covered with birds, eight hundred miles in length, and as many in breadth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवारण्यान्यतिक्रम्य पर्वतांश्च बहूंस्ततः ।  
@@ -168,11 +173,6 @@ I shall do thy wish, O lady of propitious looks and slender waist.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Nor needst thou be bashful, O thou of lovely hips.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यत् सरो दिव्यं नानाशकुनिभिर्वृतम्।  
@@ -193,6 +193,11 @@ Nor needst thou be bashful, O thou of lovely hips.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And upon it, O descendant of Bharata, were full-blown lotuses of heavenly appearance, of five colours, hummed round by bees, and counting by thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दिव्यानि पद्मानि पञ्चवर्णानि भारत।  
@@ -212,11 +217,6 @@ Nor needst thou be bashful, O thou of lovely hips.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Have trust in me.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,7 +260,7 @@ Have trust in me.
 
 <details><summary>Ganguli</summary>
 
-In the name of truth I swear, O goddess, that I shall do thy bidding.'
+And in the middle of that lake, there was a large and beautiful assemblage of lotuses having in its midst a large white lotus standing on a lofty stalk.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,7 +285,7 @@ In the name of truth I swear, O goddess, that I shall do thy bidding.'
 
 <details><summary>Ganguli</summary>
 
-"Sachi said, 'O lord of Universe, I wanted the time that thou hast assigned to me. Thereafter, O lord of the gods, thou shalt be my husband.
+And penetrating into the lotus-stalk, along with Sachi, she saw Indra there who had entered into its fibres. And seeing her lord lying there in a minute form, Sachi also assumed a minute form, so did the goddess of divination too. And Indra's queen began to glorify him by reciting his celebrated deeds of yore. And thus glorified, the divine Purandara spoke to Sachi, 'For what purpose hast thou come?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +307,11 @@ In the name of truth I swear, O goddess, that I shall do thy bidding.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How also have I been found out?' Then the goddess spoke of the acts of Nahusha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,7 +337,7 @@ In the name of truth I swear, O goddess, that I shall do thy bidding.'
 
 <details><summary>Ganguli</summary>
 
-I have a wish.
+And she said, 'O performer of a hundred sacrifices, having obtained the sovereignty of the three worlds, powerful and haughty and of a vicious soul, he hath commanded me to visit him, and the cruel wretch hath even assigned me a definite time. If thou wilt not protect me, O lord, he will bring me under his power. For this reason, O Indra, have I come to thee in alarm.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +367,11 @@ I have a wish.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of powerful arms, slay the terrible Nahusha of vicious soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन चाहं सम्प्राप्ता द्रुतं शक्र तवान्तिकम्।  
@@ -384,7 +394,7 @@ I have a wish.
 
 <details><summary>Ganguli</summary>
 
-Attend and hear, O king of the gods.
+Discover thyself, O slayer of Daityas and Danavas. O lord, assume thy own strength and rule the celestial kingdom.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

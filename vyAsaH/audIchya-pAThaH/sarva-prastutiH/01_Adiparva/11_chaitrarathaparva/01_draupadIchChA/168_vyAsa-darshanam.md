@@ -35,6 +35,15 @@ title_full = "168 व्यासजीका पाण्डवोंको द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"Vaisampayana continued, 'Then Kunti spoke unto Bhimasena and Arjuna and the twins regarding the journey to Panchala. They all said, 'So be it.' Then, O king, Kunti with her sons saluted the Brahmana (in whose house they had dwelt) and set out for the delightful town of the illustrious Drupada.'
+
+"Vaisampayana said, 'While the illustrious Pandavas were living disguised in the abode of the Brahmana, Vyasa, the son of Satyavati, once went to see them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसत्सु तेषु प्रच्छन्नं पाण्डवेषु महात्मसु।  
@@ -65,11 +74,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-(Chaitraratha Parva continued)
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +106,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those chastisers of foes, beholding him coming rose up and stepped onward to receive him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +145,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saluting him reverentially and worshipping him also the Pandavas stood in silence with joined hands. Thus worshipped by them the sage became gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ धर्मार्थवद् वाक्यमुक्त्वा स भगवानृषिः।  
@@ -162,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He asked them to be seated, and cheerfully addressing them said, 'Ye slayers of foes, are ye living in the path of virtue and according to the scriptures? Do ye worship the Brahmanas? Ye are not, I hope, backward in paying homage unto those that deserve your homage?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +209,11 @@ _व्यासजीने कहा—_ पहलेकी बात है, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Rishi, after this, spoke many words of virtuous import, and after discoursing upon many topics of great interest, he said, 'An illustrious Rishi, living in a certain hermitage, had a daughter of tender waist, fair lips, and fine eye-brows, and possessing every accomplishment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मभिः स्वकृतैः सा तु दुर्भगा समपद्यत।  
@@ -214,7 +238,7 @@ _व्यासजीने कहा—_ पहलेकी बात है, 
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'After Vyasa had gone away, those bulls among men, the Pandavas, saluted the Brahmana and bade him farewell, and proceeded (towards Panchala) with joyous hearts and with their mother walking before them.
+As a consequence of her own acts (in a past life) the fair maid became very unfortunate. Though chaste and beautiful, the damsel obtained not a husband. With a sorrowful heart she thereupon began to practise ascetic penances with the object of obtaining a husband.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +269,11 @@ _व्यासजीने कहा—_ पहलेकी बात है, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She soon gratified by her severe asceticism the god Sankara (Mahadeva), who became propitious unto her and said unto that illustrious damsel, 'Ask thou the boon thou desirest! Blest be thou! I am Sankara prepared to give thee what thou wilt ask.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः स भगवांस्तुष्टस्तामुवाच यशस्विनीम्।  
@@ -267,11 +296,6 @@ _व्यासजीने कहा—_ पहलेकी बात है, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Those slayers of all foes, in order to reach their destination, proceeded in a due northerly direction, walking day and night till they reached a sacred shrine of Siva with the crescent mark on his brow.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथेश्वरमुवाचेदमात्मनः सा वचो हितम्।  
@@ -293,6 +317,11 @@ Those slayers of all foes, in order to reach their destination, proceeded in a d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of benefiting herself, the maid repeatedly said unto the supreme lord, 'O give me, a husband endued with every accomplishment.' Then Isana (Mahadeva), that foremost of all speakers, replied unto her, saying, 'O blessed one, thou shall have five husbands from among the Bharata princes.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +366,11 @@ Those slayers of all foes, in order to reach their destination, proceeded in a d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus told, the maiden said unto the god who had given her that boon, 'O lord, I desire to have only one husband through thy grace.' The god then addressed her again and said these excellent words, 'Thou hast, O girl, said full five times, 'Give me (a) husband.' Thou shalt, therefore, in another life have five husbands!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरेवाब्रवीद् देव इदं वचनमुत्तमम्।  
@@ -358,6 +392,11 @@ Those slayers of all foes, in order to reach their destination, proceeded in a d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye princes of Bharata's line, that damsel of celestial beauty hath been born in the line of Drupada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +449,13 @@ Those slayers of all foes, in order to reach their destination, proceeded in a d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The faultless Krishna of Prishata's line hath been appointed to be the wife of you all. Ye mighty ones, go therefore, to the capital of the Panchalas and dwell ye there. There is no doubt that having obtained her as wife ye shall be very happy.'
+
+"Vaisampayana continued, 'Having said so unto the Pandavas, the illustrious and blessed grandsire then bade them farewell. The great ascetic then left them and went to the place whence he had come.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

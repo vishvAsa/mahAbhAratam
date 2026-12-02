@@ -29,11 +29,6 @@ title_full = "092 विदुरजीका धृतराष्ट्रप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–2)</summary>
-
-And Kunti then placed before the illustrious Kesava clean and savoury food in abundance.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भुक्तवन्तमाश्वस्तं निशायां विदुरोऽब्रवीत्।  
@@ -81,7 +76,9 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-Therewith the slayer of Madhu first gratified the Brahmanas.
+"Vaisampayana said, 'After Kesava had dined and been refreshed, Vidura said unto him during the night, 'O Kesava, this advent of thine hath not been a well judged one, for, O Janardana, Dhritarashtra's son transgresseth the rules of both profit and religion, is wicked and wrathful, insulteth others, though himself desirous of honours, and disobeyeth the commands of the aged. He is, O Madhava, a transgressor of the scriptures, ignorant, and of wicked soul, already overtaken by fate, untractable, and disposed to do evil to those that seek his good. His soul is possessed by desire and lust. He foolishly regardeth himself as very wise. He is the enemy of all his true friends. Ever-suspicious, without any control over his soul, and ungrateful, he hath abandoned all virtue and is in love with sin. He is foolish, with understanding uncultivated, a slave of his senses, ever obedient to the impulses of lust and avarice, and irresolute in every act that should be done. He is endued with these and many other vices. Although thou wilt point out to him what is for his good, he will yet disregard it all, moved by pride and anger. He hath great faith in Bhishma, and Drona, and Kripa, and Karna, and Drona's son, and Jayadratha, and, therefore, he never setteth his heart on peace, O Janardana. Dhritarashtra's sons, with Karna, firmly believe that the Pandavas are incapable of even looking at Bhishma, Drona, and other heroes, not to speak of fighting against them.
+
+The foolish Duryodhana of limited sight, having assembled a huge army regardeth, O slayer of Madhu, that his purposes are already achieved. The foolish son of Dhritarashtra hath arrived at the conclusion that Karna, single-handed, is competent to vanquish his foes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,11 +105,6 @@ Therewith the slayer of Madhu first gratified the Brahmanas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 4–30)</summary>
-
-Indeed, from that food he first gave a portion, along with much wealth, unto a number of Brahmanas conversant with the Vedas, and then with his attendants, like Vasava in the midst of the Marutas, he dined on what remained of the clean and savoury food supplied by Vidura.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +202,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will, therefore, never make peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चितं धार्तराष्ट्राणां सकर्णानां जनार्दन।  
@@ -229,6 +226,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O Kesava, desirest to establish peace and brotherly feelings between the two parties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +256,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But know that all the sons of Dhritarashtra have come to the conclusion that they would not give unto the Pandavas what, indeed, the latter have a right to. With those that are so resolved thy words will certainly prove vain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +311,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where, O slayer of Madhu, words, good or bad, are of the same effect, no wise man would spend his breath for nothing, like a singer before the deaf.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सूक्तं दुरुक्तं च समं स्यान्मधुसूदन।  
@@ -324,6 +336,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As a Brahmana before a conclave of Chandalas, thy words, O Madhava, would command no respect among those ignorant and wicked wretches that have no reverence for all that deserveth reverence. Foolish, as long as he hath strength, he will never obey thy counsels. Whatever words thou mayest speak to him will be perfectly futile. It doth not seem proper to me, O Krishna, that thou shouldst go into the midst of these wicked-minded wretches seated together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविजानत्सु मूढेषु निर्मर्यादेषु माधव।  
@@ -343,6 +360,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It doth not seem proper to me, O Krishna, that going thither thou shouldst utter words against those wicked-souled, foolish, unrighteous wights, strong in number.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +410,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of their having never worshipped the aged, in consequence of their having been blinded by prosperity and pride, and owing to the pride of youth and wrath, they will never accept the good advice thou mayest place before them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुपासितवृद्धत्वाच्छ्रियो दर्पाच्च मोहितः ।  
@@ -413,6 +440,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He hath mustered a strong force, O Madhava, and he hath his suspicions of thyself. He will, therefore, never obey any counsel that thou mayest offer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं बलवदप्यस्य यदि वक्ष्यसि माधव।  
@@ -433,6 +465,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sons of Dhritarashtra, O Janardana, are inspired with the firm belief that at present Indra himself, at the head of all the celestials, is incapable of defeating them in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदमद्य युधा शक्यमिन्द्रेणापि सहामरैः।  
@@ -452,6 +489,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Efficacious as thy words always are, they will prove to be of no efficacy with persons impressed with such a conviction and who always follow the impulses of lust and wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +516,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Staying in the midst of his ranks of elephants and his army consisting of cars and heroic infantry, the foolish and wicked Duryodhana, with all fears dispelled, regardeth the whole earth to have already been subjugated by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +545,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Dhritarashtra's son coveteth extensive empire on the earth without any rivals. Peace, therefore, with him is unattainable. That which he hath in his possession he regardeth as unalterably his.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +586,13 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, the destruction on the earth seems to be at hand for the sake of Duryodhana, for, impelled by fate, the kings of the earth, with all the Kshatriya warriors, have assembled together, desirous of battling with the Pandavas?
+
+All those kings, O Krishna, are in enmity with thee and have all been deprived of their possessions before this by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यस्तेयं पृथिवी कालपक्वा  
@@ -558,6 +617,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through fear of thee those heroic monarchs have joined together with Karna and made an alliance with Dhritarashtra's sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे चैते कृतवैराः पुरस्तात्  
@@ -581,6 +645,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reckless of their very lives, all those warriors have united with Duryodhana and are filled with delight at the prospect of fighting the Pandavas. O hero of Dasarha's race, it doth not commend itself to me that thou shouldst enter into their midst. How, O grinder of foes, wilt thou repair into the midst of those numerous enemies of thine, of wicked souls, and seated together? O thou of mighty arms, thou art, indeed, incapable of being vanquished by the very gods, and I know, O slayer of foes, thy manliness and intelligence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +677,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Madhava, the love I bear to thee is equal to that I bear to the sons of Pandu. I say, therefore, these words to thee from my affection, regard, and friendship for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां समुपविष्टानां बहूनां दुष्टचेतसाम्।  
@@ -631,6 +705,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What need is there in expressing to thee the delight that has been mine at sight of thy persons, for, thou, O thou of eyes like lotus, art the inner Soul of all embodied creatures.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

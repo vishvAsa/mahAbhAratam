@@ -29,6 +29,11 @@ title_full = "119 सात्यकि और उनके सारथिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then that bull of Vrishni's race, viz., the high-souled Satyaki of great intelligence, having slain Sudarsana, once more addressed his driver, saying, Having forded through the almost unfordable ocean of Drona's division, teeming with cars and steeds and elephants, whose waves are constituted by arrows and darts, fishes by swords and scimitars and alligators by maces, which roar with the whiz of shafts and the clash of diverse weapons,--an ocean that is fierce and destructive of life, and resounds with the noise of diverse musical instruments, whose touch is unpleasant and unbearable to warriors of victory, and whose margin is infested with fierce cannibals represented by the force of Jalasandha.--I think, the portion of the array that remains may easily be forded like a poor stream of shallow water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स सात्यकिर्धीमान् महात्मा वृष्णिपुङ्गवः।  
@@ -81,6 +86,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Urge thou the steeds, therefore, without fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -870,7 +880,7 @@ Those excellent animals, endued with the speed of the wind or thought, proceeded
 
 <details><summary>Ganguli</summary>
 
-Thereupon, the Yavanas, many in number and endued with lightness of hands, approaching unretreating Satyaki, covered him with showers of arrows. The rushing Satyaki, however, O king, cut off by means of his own straight arrows, all those shafts and weapons of the Yavanas. Inflamed with wrath, Yuyudhana. then, with his straight shafts of great sharpness, winged with gold and vulture's feathers, cut off the heads and arms of those Yavanas. Many of those arrows, again, piercing through their coats of mail, made of iron and brass, entered the earth. Struck by the brave Satyaki in that battle, the Mlecchas began to fall down on the earth in hundreds, deprived of life. With his arrows shot in continuous lines from his bow drawn to its fullest stretch, that hero began to slay five, six, seven, or eight Yavanas at a time. Thousands of Kamvojas, and Sakas, and Barbaras, were similarly slain by Satyaki.
+Thereupon, the Yavanas, many in number and endued with lightness of hands, approaching unretreating Satyaki, covered him with showers of arrows. The rushing Satyaki, however, O king, cut off by means of his own straight arrows, all those shafts and weapons of the Yavanas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -902,7 +912,7 @@ Thereupon, the Yavanas, many in number and endued with lightness of hands, appro
 
 <details><summary>Ganguli</summary>
 
-Indeed, the grandson of Sini, causing a great carnage among thy troops, made the earth impassable and miry with flesh and blood.
+Inflamed with wrath, Yuyudhana. then, with his straight shafts of great sharpness, winged with gold and vulture's feathers, cut off the heads and arms of those Yavanas. Many of those arrows, again, piercing through their coats of mail, made of iron and brass, entered the earth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -940,6 +950,11 @@ Indeed, the grandson of Sini, causing a great carnage among thy troops, made the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck by the brave Satyaki in that battle, the Mlecchas began to fall down on the earth in hundreds, deprived of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भित्त्वा देहांस्तथा तेषां शरा जग्मुर्महीतलम्।  
@@ -966,11 +981,6 @@ Indeed, the grandson of Sini, causing a great carnage among thy troops, made the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The field of battle was strewn with the head-gears of those robbers and their shaved heads too that looked, in consequence of their long beards, like featherless birds.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1035,11 +1045,6 @@ The field of battle was strewn with the head-gears of those robbers and their sh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Indeed, the field of battle covered with headless trunks dyed all over with blood, looked beautiful like the welkin covered with coppery clouds.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दस्यूनां सशिरस्त्राणैः शिरोभिर्लूनमूर्धजैः ॥ ४७ ॥  
@@ -1091,11 +1096,6 @@ Indeed, the field of battle covered with headless trunks dyed all over with bloo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Slain by Satwata by means of his straight shafts whose touch resembled that of Indra's thunder, the Yavanas covered the surface of the earth. The small remnant of those mail-clad troops vanquished in battle, O king, by Satwata, becoming cheerless, their lives on the point of being taken, broke and urging their steeds with goads and whips to their utmost speed, fled from fear in all directions.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,7 +1159,7 @@ Slain by Satwata by means of his straight shafts whose touch resembled that of I
 
 <details><summary>Ganguli</summary>
 
-Routing the invincible Kamvoja host in battle, O Bharata, as also that host of the Yavanas and that large force of the Sakas, that tiger among men who had penetrated into thy army, viz., Satyaki, of prowess incapable of being baffled, crowned with victory, urged his charioteer, saying, 'Proceed!'
+With his arrows shot in continuous lines from his bow drawn to its fullest stretch, that hero began to slay five, six, seven, or eight Yavanas at a time. Thousands of Kamvojas, and Sakas, and Barbaras, were similarly slain by Satyaki. Indeed, the grandson of Sini, causing a great carnage among thy troops, made the earth impassable and miry with flesh and blood. The field of battle was strewn with the head-gears of those robbers and their shaved heads too that looked, in consequence of their long beards, like featherless birds. Indeed, the field of battle covered with headless trunks dyed all over with blood, looked beautiful like the welkin covered with coppery clouds. Slain by Satwata by means of his straight shafts whose touch resembled that of Indra's thunder, the Yavanas covered the surface of the earth. The small remnant of those mail-clad troops vanquished in battle, O king, by Satwata, becoming cheerless, their lives on the point of being taken, broke and urging their steeds with goads and whips to their utmost speed, fled from fear in all directions. Routing the invincible Kamvoja host in battle, O Bharata, as also that host of the Yavanas and that large force of the Sakas, that tiger among men who had penetrated into thy army, viz., Satyaki, of prowess incapable of being baffled, crowned with victory, urged his charioteer, saying, 'Proceed!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

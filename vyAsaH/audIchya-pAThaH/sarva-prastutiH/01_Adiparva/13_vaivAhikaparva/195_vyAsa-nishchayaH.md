@@ -35,6 +35,13 @@ title_full = "195 व्यासजीके सामने द्रौपद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaivahika Parva continued)
+
+"Vaisampayana said, 'Then all the Pandavas and the illustrious king of the Panchalas and all others there present stood up and saluted with reverence the illustrious Rishi Krishna (Dwaipayana). The high-souled Rishi, saluting them in return and enquiring after their welfare, sat down on a carpet of gold. And commanded by Krishna (Dwaipayana) of immeasurable energy, those foremost of men all sat down on costly seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः सर्वे पाञ्चाल्यश्च महायशाः।  
@@ -62,7 +69,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-Let her take our hands, one after another before the fire.'
+A little after, O monarch, the son of Prishata in sweet accents asked the illustrious Rishi about the wedding of his daughter.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,11 +92,6 @@ Let her take our hands, one after another before the fire.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-'Drupada answered, 'O scion of Kuru's race, it hath been directed that one man may have many wives.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातास्तु ते सर्वे कृष्णेनामिततेजसा।  
@@ -111,6 +113,11 @@ Let her take our hands, one after another before the fire.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'How, O illustrious one, can one woman become the wife of many men without being defiled by sin? O, tell me truly all about this.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,7 +148,7 @@ Let her take our hands, one after another before the fire.'
 
 <details><summary>Ganguli</summary>
 
-But it hath never been heard that one woman may have many husbands!
+Hearing these words Vyasa replied, 'This practice, O king, being opposed to usage and the Vedas, hath become obsolete. I desire, however, to hear what the opinion of each of you is upon this matter.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,7 +183,7 @@ _व्यासजीने कहा—_ अत्यन्त गहन ह�
 
 <details><summary>Ganguli</summary>
 
-O son of Kunti, as thou art pure and acquainted with the rules of morality, it behoveth thee not to commit an act that is sinful and opposed both to usage and the Vedas.
+"Hearing these words of the Rishi, Drupada spoke first, saying, 'The practice is sinful in my opinion, being opposed to both usage and the Vedas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +205,11 @@ _द्रुपद बोले—_ द्विजश्रेष्ठ! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of Brahmanas, nowhere have I seen many men having one wife. The illustrious ones also of former ages never had such a usage amongst them. The wise should never commit a sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +235,15 @@ _द्रुपद बोले—_ द्विजश्रेष्ठ! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I, therefore, can never make up mind to act in this way. This practice always appeareth to me to be of doubtful morality.
+
+"After Drupada had ceased, Dhrishtadyumna spoke, saying 'O bull amongst Brahmanas, O thou of ascetic wealth, how can, O Brahmana, the elder brother, if he is of a good disposition, approach the wife of his younger brother? The ways of morality are ever subtle, and, therefore, we know them not. We cannot, therefore, say what is conformable to morality and what not. We cannot do such a deed, therefore, with a safe conscience. Indeed, O Brahmana, I cannot say, 'Let Draupadi become the common wife of five brothers.'
+
+"Yudhishthira then spoke, saying, 'My tongue never uttereth an untruth and my heart never inclineth to what is sinful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +297,11 @@ _धृष्टद्युम्न बोले—_ द्विजश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When my heart approveth of it, it can never be sinful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु धर्मस्य सूक्ष्मत्वाद् गतिं विद्म कथंचन।  
@@ -313,6 +339,11 @@ _धृष्टद्युम्न बोले—_ द्विजश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have heard in the Purana that a lady of name Jatila, the foremost of all virtuous women belonging to the race of Gotama had married seven Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे वागनृतं प्राह नाधर्मे धीयते मतिः।  
@@ -342,7 +373,7 @@ _युधिष्ठिरने कहा—_ मेरी वाणी क�
 
 <details><summary>Ganguli</summary>
 
-Why, O prince, hath thy understanding become so?'
+So also an ascetic's daughter, born of a tree, had in former times united herself in marriage with ten brothers all bearing the same name of Prachetas and who were all of souls exalted by asceticism.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +416,11 @@ Why, O prince, hath thy understanding become so?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of all that are acquainted with the rules of morality, it is said that obedience to superior is ever meritorious. Amongst all superiors, it is well-known that the mother is the foremost. Even she hath commanded us to enjoy Draupadi as we do anything obtained as alms. It is for this, O best of Brahmanas, that I regard the (proposed) act as virtuous.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा चाप्युक्तवती वाचं भैक्षवद् भुज्यतामिति।  
@@ -412,7 +448,7 @@ Why, O prince, hath thy understanding become so?'
 
 <details><summary>Ganguli</summary>
 
-Yudhishthira said in reply, 'O monarch, morality is subtle. We do not know its course. Let us follow the way trodden by the illustrious ones of former ages. My tongue never uttered an untruth. My heart also never turneth to what is sinful. My mother commandeth so; and my heart also approveth of it.
+"Kunti then said, 'The act is even so as the virtuous Yudhishthira hath said.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,7 +485,9 @@ _कुन्तीने कहा—_ धर्मका आचरण कर�
 
 <details><summary>Ganguli</summary>
 
-Therefore, O king, that is quite conformable to virtue. Act according to it, without any scruples.
+I greatly fear, O Brahmana, lest my speech should become untrue. How shall I be saved from untruth?'
+
+"When they had all finished speaking, Vyasa said, 'O amiable one, how shall thou be saved from the consequence of untruth? Even this is eternal virtue! I will not, O king of the Panchalas, discourse on this before you all.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,7 +544,9 @@ _व्यासजी बोले—_ भद्रे! तुम झूठस�
 
 <details><summary>Ganguli</summary>
 
-Entertain no fear, O king, about this matter.'
+But thou alone shalt listen to me when I disclose how this practice hath been established and why it is to be regarded as old and eternal. There is no doubt that what Yudhishthira hath said is quite conformable to virtue.'
+
+"Vaisampayana continued, 'Then the illustrious Vyasa--the master Dwaipayana--rose, and taking hold of Drupada's hand led him to a private apartment.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,7 +576,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-"Drupada said, 'O son of Kunti thy mother, and my son Dhrishtadyumna and thyself, settle amongst yourselves as to what should be done. Tell me the result of your deliberations and tomorrow I will do what is proper.'
+The Pandavas and Kunti and Dhrishtadyumna of Prishata's race sat there, waiting for the return of Vyasa and Drupada.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,7 +606,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'After this, O Bharata, Yudhishthira, Kunti and Dhrishtadyumna discoursed upon this matter.
+Meanwhile, Dwaipayana began his discourse with illustrious monarch for explaining how the practice of polyandry could not be regarded as sinful.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,11 +632,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Just at that time, however, the island-born (Vyasa), O monarch, came there in course of his wanderings.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

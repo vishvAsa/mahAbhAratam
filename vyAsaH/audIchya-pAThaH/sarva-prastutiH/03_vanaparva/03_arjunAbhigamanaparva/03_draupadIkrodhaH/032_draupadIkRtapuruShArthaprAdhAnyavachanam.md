@@ -41,6 +41,11 @@ title_full = "032 द्रौपदीका पुरुषार्थको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi said, 'I do not ever disregard or slander religion, O son of Pritha! Why should I disregard God, the lord of all creatures?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमन्ये न गर्हे च धर्मं पार्थ कथंचन।  
@@ -71,6 +76,11 @@ _द्रौपदी बोली—_ कुन्तीनन्दन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with woe, know me, O Bharata, to be only raving I will once more indulge in lamentations; listen to me with attention O persecutor of all enemies, every conscious creature should certainly act in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ताहं प्रलपामीदमिति मां विद्धि भारत।  
@@ -95,6 +105,11 @@ _द्रौपदी बोली—_ कुन्तीनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is only the immobile, and not other creatures, that may live without acting. The calf, immediately after its birth, sucketh the mothers' teat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,7 +138,7 @@ _द्रौपदी बोली—_ कुन्तीनन्दन! म�
 
 <details><summary>Ganguli</summary>
 
-"Yudhishthira said, 'Thy speech, O Yajnaseni, is delightful, smooth and full of excellent phrases. We have listened to it (carefully). Thou speakest, however, the language of atheism. O princess, I never act, solicitous of the fruits of my actions. I give away, because it is my duty to give; I sacrifice because it is my duty to sacrifice! O Krishna, I accomplish to the best of my power whatever a person living in domesticity should do, regardless of the fact whether those acts have fruits or not.
+Persons feel pain in consequence of incantations performed with their statues. It seemeth, therefore, O Yudhishthira, that creatures derive the character of their lives from their acts of former lives.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,7 +173,7 @@ _द्रौपदी बोली—_ कुन्तीनन्दन! म�
 
 <details><summary>Ganguli</summary>
 
-O thou of fair hips, I act virtuously, not from the desire of reaping the fruits of virtue, but of not transgressing the ordinances of the Veda, and beholding also the conduct of the good and wise! My heart, O Krishna, is naturally attracted towards virtue. The man who wisheth to reap the fruits of virtue is a trader in virtue. His nature is mean and he should never be counted amongst the virtuous. Nor doth he ever obtain the fruits of his virtues!
+Amongst mobile creatures man differeth in this respect that he aspireth, O bull of the Bharata race, to affect his course of life in this and the other world by means of his acts. Impelled by the inspiration of a former life, all creatures visibly (reap) in this world the fruits of their acts.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,11 +200,6 @@ O thou of fair hips, I act virtuously, not from the desire of reaping the fruits
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Nor doth he of sinful heart, who having accomplished a virtuous act doubteth in his mind, obtain the fruits of his act, in consequence of that scepticism of his!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +231,11 @@ Nor doth he of sinful heart, who having accomplished a virtuous act doubteth in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, all creatures live according to the inspiration of a former life, even the Creator and the Ordainer of the universe, like a crane that liveth on the water (untaught by any one.)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे हि स्वं समुत्थानमुपजीवन्ति जन्तवः।  
@@ -245,11 +260,6 @@ Nor doth he of sinful heart, who having accomplished a virtuous act doubteth in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I speak unto thee, under the authority of the Vedas, which constitute the highest proof in such matters, that never shouldst thou doubt virtue!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,9 +288,7 @@ I speak unto thee, under the authority of the Vedas, which constitute the highes
 
 <details><summary>Ganguli</summary>
 
-The man that doubteth virtue is destined to take his birth in the brute species.
-
-The man of weak understanding who doubteth religion, virtue or the words of the Rishis, is precluded from regions of immortality and bliss, like Sudras from the Vedas! O intelligent one, if a child born of a good race studieth the Vedas and beareth himself virtuously, royal sages of virtuous behaviour regard him as an aged sage (not withstanding his years)! The sinful wretch, however, who doubteth religion and transgresseth the scriptures, is regarded as lower even than Sudras and robbers! Thou hast seen with thy own eyes the great ascetic Markandeya of immeasurable soul come to us! It is by virtue alone that he hath acquired immortality in the flesh. Vyasa, and Vasistha and Maitreya, and Narada and Lomasa, and Suka, and other Rishis have all, by virtue alone, become of pure soul! Thou beholdest them with thy own eyes as furnished with prowess of celestial asceticism, competent to curse or bless (with effect), and superior to the very gods! O sinless one, these all, equal to the celestials themselves, behold with their eyes what Is written in the Vedas, and describe virtue as the foremost duty!
+If a creature acteth not, its course of life is impossible.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,11 +322,6 @@ The man of weak understanding who doubteth religion, virtue or the words of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-It behoveth thee not, therefore, O amiable Queen, to either doubt or censure God or act, with a foolish heart.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चापि भवेत् कार्यं विवृद्धौ रक्षणे तथा।  
@@ -351,9 +354,7 @@ It behoveth thee not, therefore, O amiable Queen, to either doubt or censure God
 
 <details><summary>Ganguli</summary>
 
-The fool that doubteth religion and disregardeth virtue, proud of the proof derived from his own reasoning, regardeth not other proofs and holdeth the Rishis, who are capable of knowing the future as present as mad men.
-
-The fool regardeth only the external world capable of gratifying his senses, and is blind to everything else. He that doubteth religion hath no expiation for his offence. That miserable wretch is full of anxiety and acquireth not regions of bliss hereafter. A rejector of proofs, a slanderer of the interpretation of the Vedic scriptures, a transgressor urged by lust and covetousness, that fool goeth to hell. O amiable one, he on the other hand, who ever cherisheth religion with faith, obtaineth eternal bliss in the other world. The fool who cherisheth not religion, transgressing the proofs offered by the Rishis, never obtaineth prosperity in any life, for such transgression of the scriptures. It is certain, O handsome one, that with respect to him who regardeth not the words of the Rishis or the conduct of the virtuous as proof, neither this nor the other world existeth. Doubt not, O Krishna, the ancient religion that is practised by the good and framed by Rishis of universal knowledge and capable of seeing all things!
+In the case of a creature, therefore, there must be action and not inaction.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,11 +376,6 @@ The fool regardeth only the external world capable of gratifying his senses, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O daughter of Drupada, religion is the only raft for those desirous of going to heaven, like a ship to merchants desirous of crossing the ocean.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +401,11 @@ O daughter of Drupada, religion is the only raft for those desirous of going to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou also shouldest act, and not incur censure by abandoning action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,13 +438,6 @@ O daughter of Drupada, religion is the only raft for those desirous of going to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O thou faultless one, if the virtues that are practised by the virtuous had no fruits, this universe then would be enveloped in infamous darkness. No one then would pursue salvation, no one would seek to acquire knowledge not even wealth, but men would live like beasts.
-
-If asceticism, the austerities of celibate life, sacrifices, study of the Vedas, charity, honesty,--these all were fruitless, men would not have practised virtue generation after generation. If acts were all fruitless, a dire confusion would ensue. For what then do Rishis and gods and Gandharvas and Rakshasas who are all independent of human conditions, cherish virtue with such affection? Knowing it for certain that God is the giver of fruits in respect of virtue, they practise virtue in this world. This, O Krishna, is the eternal (source of) prosperity. When the fruits of both knowledge and asceticism are seen, virtue and vice cannot be fruitless.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि दिष्टमुपासीनो निर्विचेष्टःसुखं शयेत्।  
@@ -474,6 +468,11 @@ If asceticism, the austerities of celibate life, sacrifices, study of the Vedas,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cover thyself up, as with an armour, with action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव हठदुर्बुद्धिः शक्तः कर्मण्यकर्मकृत्।  
@@ -493,11 +492,6 @@ If asceticism, the austerities of celibate life, sacrifices, study of the Vedas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Call to thy mind, O Krishna, the circumstances of thy own birth as thou that heard of them, and recall also the manner in which Dhrishtadyumna of great prowess was born! These, O thou of sweet smiles, are the best proofs (of the fruits of virtue)! They that have their minds under control, reap the fruits of their acts and are content with little. Ignorant fools are not content with even that much they get (here), because they have no happiness born of virtue to acquire to in the world hereafter. The fruitlessness of virtuous acts ordained in the Vedas, as also of all transgressions, the origin and destruction of acts are, O beautiful one, mysterious even to the gods. These are not known to any body and everybody.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,11 +523,6 @@ Call to thy mind, O Krishna, the circumstances of thy own birth as thou that hea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Ordinary men are ignorant in respect of these.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापि किंचित् पुरुषो दिष्टं नाम भजत्युत।  
@@ -564,6 +553,11 @@ Ordinary men are ignorant in respect of these.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There may or may not be even one in a thousand who truly knoweth the utility of acts or work.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् स्वयं कर्मणा किंचित् फलमाप्नोति पूरुषः।  
@@ -593,6 +587,11 @@ Ordinary men are ignorant in respect of these.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One must act for protecting as also increasing his wealth; for if without seeking to earn, one continueth to only spend, his wealth, even if it were a hoard huge as Himavat, would soon be exhausted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,7 +658,7 @@ Ordinary men are ignorant in respect of these.
 
 <details><summary>Ganguli</summary>
 
-The gods keep up the mystery, for the illusion covering the conduct of the gods is unintelligible. Those regenerate ones that have destroyed all aspirations, that have built all their hopes on vows and asceticism, that have burnt all their sins and have acquired minds where quest and peace and holiness dwell, understand all these. Therefore, though you mayst not see the fruits of virtue, thou shouldst not yet doubt religion or gods.
+All the creatures in the world would have been exterminated, if there were no action. If also acts bore no fruits, creatures would never have multiplied. It is even seen that creatures sometimes perform acts that have no fruits, for without acts the course of life itself would be impossible. Those persons in the world who believe in destiny, and those again who believe in chance, are both the worst among men. Those only that believe in the efficacy of acts are laudable. He that lieth at ease, without activity, believing in destiny alone, is soon destroyed like an unburnt earthen pot in water. So also he that believeth in chance, i.e., sitteth inactive though capable of activity liveth not long, for his life is one of weakness and helplessness. If any person accidentally acquireth any wealth, it is said he deriveth it from chance, for no one's effort hath brought about the result.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,7 +688,9 @@ The gods keep up the mystery, for the illusion covering the conduct of the gods 
 
 <details><summary>Ganguli</summary>
 
-Thou must perform sacrifices with a will, and practise charity without insolence.
+And, O son of Pritha, whatever of good fortune a person obtaineth in consequence of religious rites, that is called providential. The fruit, however that a person obtaineth by acting himself, and which is the direct result of those acts of his, is regarded as proof of personal ability.
+
+And, O best of men, know that the wealth one obtaineth spontaneously and without cause is said to be a spontaneous acquisition. Whatever is thus obtained by chance, by providential dispensation, spontaneously, of as the result of one's acts is, however, the consequence of the acts of a former life. And God, the Ordainer of the universe, judging according to the acts of former lives, distributeth among men their portions in this world.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +724,11 @@ Thou must perform sacrifices with a will, and practise charity without insolence
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever acts, good or bad, a person performeth, know that they are the result of God's, arrangements agreeably to the acts of a former life. This body is only the instruments in the hands of God, for doing the acts that are done. Itself, inert, it doth as God urgeth it to do. O son of Kunti, it is the Supreme Lord of all who maketh all creatures do what they do. The creatures themselves are inert. O hero, man, having first settled some purpose in his mind, accomplisheth it, himself working with the aid of his intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं तस्य देहोऽयं धातुः कर्मणि वर्तते।  
@@ -753,11 +759,6 @@ Thou must perform sacrifices with a will, and practise charity without insolence
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Acts in this world have their fruits, and virtue also is eternal.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु तेषु हि कृत्येषु विनियोक्ता महेश्वरः।  
@@ -780,7 +781,7 @@ Acts in this world have their fruits, and virtue also is eternal.
 
 <details><summary>Ganguli</summary>
 
-Brahma himself told this unto his (spiritual) sons, as testified to by Kashyapa.
+We, therefore, say that man is himself the cause (of what he doeth).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -817,7 +818,9 @@ Brahma himself told this unto his (spiritual) sons, as testified to by Kashyapa.
 
 <details><summary>Ganguli</summary>
 
-Let thy doubt, therefore, O Krishna, be dispelled like mist.
+O bull among men, it is impossible to number the acts of men, for mansions and towns are the result of man's acts. Intelligent men know, by help of their intellect, that oil may be had from sesame, curds from milk, and that food may be cooked by means of igniting fuel. They know also the means for accomplishing all these. And knowing them, they afterwards set themselves, with proper appliances, to accomplish them.
+
+And creatures support their lives by the results achieved in these directions by their own acts. If a work is executed by a skilled workman, it is executed well. From differences (in characteristics), another work may be said to be that of an unskilful hand. If a person were not, in the matter of his acts, himself the cause thereof, then sacrifices would not bear any fruits in his case nor would any body be a disciple or a master. It is because a person is himself the cause of his work that he is applauded when he achieved success. So the doer is censured if he faileth. If a man were not himself the cause of his acts, how would all this be justified? Some say that everything is the result of Providential dispensation; others again, that this is not so, but that everything which is supposed to be the result of destiny or chance is the result of the good or the bad acts of former lives.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -880,11 +883,6 @@ Let thy doubt, therefore, O Krishna, be dispelled like mist.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Reflecting upon all this, let thy scepticism give way to faith.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +995,13 @@ Reflecting upon all this, let thy scepticism give way to faith.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is seen, possessions are obtained from chance, as also from destiny Something being from destiny and something from chance, something is obtained by exertion. In the acquisition of his objects, there is no fourth cause in the case of man. Thus say those that are acquainted with truth and skilled in knowledge. If, however, God himself were not the giver of good and bad fruits, then amongst creatures there would not be any that was miserable. If the effect of former acts be a myth, then all purposes for which man would work should be successful.
+
+They, therefore, that regard the three alone (mentioned above) as the doors of all success and failure in the world, (without regarding the acts of former life), are dull and inert like the body itself. For all this, however, a person should act. This is the conclusion of Manu himself. The person that doth not act, certainly succumbeth, O Yudhishthira. The man of action in this world generally meeteth with success. The idle, however, never achieveth success. If success, becometh impossible, then should one seek to remove the difficulties that bar his way to success. And, O king, if a person worketh (hard), his debt (to the gods) is cancelled (whether he achieveth success or not).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवैतावता कार्यं मन्यन्त इति चापरे।  
@@ -1030,19 +1035,6 @@ Reflecting upon all this, let thy scepticism give way to faith.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Slander not God, who is the lord of all creatures. Learn how to know him. Bow down unto him. Let not thy mind be such. And, O Krishna, never disregard that Supreme Being through whose grace mortal man, by piety, acquireth immortality!'"
-
-"Draupadi said, 'I do not ever disregard or slander religion, O son of Pritha! Why should I disregard God, the lord of all creatures? Afflicted with woe, know me, O Bharata, to be only raving I will once more indulge in lamentations; listen to me with attention O persecutor of all enemies, every conscious creature should certainly act in this world. It is only the immobile, and not other creatures, that may live without acting. The calf, immediately after its birth, sucketh the mothers' teat. Persons feel pain in consequence of incantations performed with their statues. It seemeth, therefore, O Yudhishthira, that creatures derive the character of their lives from their acts of former lives. Amongst mobile creatures man differeth in this respect that he aspireth, O bull of the Bharata race, to affect his course of life in this and the other world by means of his acts. Impelled by the inspiration of a former life, all creatures visibly (reap) in this world the fruits of their acts. Indeed, all creatures live according to the inspiration of a former life, even the Creator and the Ordainer of the universe, like a crane that liveth on the water (untaught by any one.) If a creature acteth not, its course of life is impossible. In the case of a creature, therefore, there must be action and not inaction. Thou also shouldest act, and not incur censure by abandoning action. Cover thyself up, as with an armour, with action.
-
-There may or may not be even one in a thousand who truly knoweth the utility of acts or work. One must act for protecting as also increasing his wealth; for if without seeking to earn, one continueth to only spend, his wealth, even if it were a hoard huge as Himavat, would soon be exhausted. All the creatures in the world would have been exterminated, if there were no action. If also acts bore no fruits, creatures would never have multiplied. It is even seen that creatures sometimes perform acts that have no fruits, for without acts the course of life itself would be impossible. Those persons in the world who believe in destiny, and those again who believe in chance, are both the worst among men. Those only that believe in the efficacy of acts are laudable. He that lieth at ease, without activity, believing in destiny alone, is soon destroyed like an unburnt earthen pot in water. So also he that believeth in chance, i.e., sitteth inactive though capable of activity liveth not long, for his life is one of weakness and helplessness. If any person accidentally acquireth any wealth, it is said he deriveth it from chance, for no one's effort hath brought about the result. And, O son of Pritha, whatever of good fortune a person obtaineth in consequence of religious rites, that is called providential. The fruit, however that a person obtaineth by acting himself, and which is the direct result of those acts of his, is regarded as proof of personal ability.
-
-And, O best of men, know that the wealth one obtaineth spontaneously and without cause is said to be a spontaneous acquisition. Whatever is thus obtained by chance, by providential dispensation, spontaneously, of as the result of one's acts is, however, the consequence of the acts of a former life. And God, the Ordainer of the universe, judging according to the acts of former lives, distributeth among men their portions in this world. Whatever acts, good or bad, a person performeth, know that they are the result of God's, arrangements agreeably to the acts of a former life. This body is only the instruments in the hands of God, for doing the acts that are done. Itself, inert, it doth as God urgeth it to do. O son of Kunti, it is the Supreme Lord of all who maketh all creatures do what they do. The creatures themselves are inert. O hero, man, having first settled some purpose in his mind, accomplisheth it, himself working with the aid of his intelligence. We, therefore, say that man is himself the cause (of what he doeth). O bull among men, it is impossible to number the acts of men, for mansions and towns are the result of man's acts. Intelligent men know, by help of their intellect, that oil may be had from sesame, curds from milk, and that food may be cooked by means of igniting fuel. They know also the means for accomplishing all these. And knowing them, they afterwards set themselves, with proper appliances, to accomplish them.
-
-And creatures support their lives by the results achieved in these directions by their own acts.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1078,6 +1070,11 @@ And creatures support their lives by the results achieved in these directions by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The person that is idle and lieth at his length, is overcome by adversity; while he that is active and skillful is sure to reap success and enjoy prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव धाता भूतानामिष्टानिष्टफलप्रदः ।  
@@ -1108,11 +1105,6 @@ And creatures support their lives by the results achieved in these directions by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-If a work is executed by a skilled workman, it is executed well.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यमर्थमभिप्रेप्सुः कुरुते कर्म पूरुषः।  
@@ -1132,6 +1124,11 @@ If a work is executed by a skilled workman, it is executed well.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Intelligent persons engaged in acts with confidence in themselves regard all who are diffident as doubting and unsuccessful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1169,11 +1166,6 @@ If a work is executed by a skilled workman, it is executed well.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-From differences (in characteristics), another work may be said to be that of an unskilful hand.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तव्यमेव कर्मेति मनोरेष विनिश्चयः।  
@@ -1201,9 +1193,7 @@ From differences (in characteristics), another work may be said to be that of an
 
 <details><summary>Ganguli</summary>
 
-If a person were not, in the matter of his acts, himself the cause thereof, then sacrifices would not bear any fruits in his case nor would any body be a disciple or a master. It is because a person is himself the cause of his work that he is applauded when he achieved success. So the doer is censured if he faileth. If a man were not himself the cause of his acts, how would all this be justified? Some say that everything is the result of Providential dispensation; others again, that this is not so, but that everything which is supposed to be the result of destiny or chance is the result of the good or the bad acts of former lives. It is seen, possessions are obtained from chance, as also from destiny Something being from destiny and something from chance, something is obtained by exertion. In the acquisition of his objects, there is no fourth cause in the case of man. Thus say those that are acquainted with truth and skilled in knowledge. If, however, God himself were not the giver of good and bad fruits, then amongst creatures there would not be any that was miserable. If the effect of former acts be a myth, then all purposes for which man would work should be successful.
-
-They, therefore, that regard the three alone (mentioned above) as the doors of all success and failure in the world, (without regarding the acts of former life), are dull and inert like the body itself. For all this, however, a person should act. This is the conclusion of Manu himself. The person that doth not act, certainly succumbeth, O Yudhishthira.
+The confident and faithful, however, are regarded by them as successful.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1263,7 +1253,7 @@ They, therefore, that regard the three alone (mentioned above) as the doors of a
 
 <details><summary>Ganguli</summary>
 
-The man of action in this world generally meeteth with success.
+And this moment misery hath overtaken us.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1318,7 +1308,7 @@ The man of action in this world generally meeteth with success.
 
 <details><summary>Ganguli</summary>
 
-The idle, however, never achieveth success.
+If, however, thou betakest to action, that misery will certainly be removed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1353,7 +1343,9 @@ The idle, however, never achieveth success.
 
 <details><summary>Ganguli</summary>
 
-If success, becometh impossible, then should one seek to remove the difficulties that bar his way to success. And, O king, if a person worketh (hard), his debt (to the gods) is cancelled (whether he achieveth success or not). The person that is idle and lieth at his length, is overcome by adversity; while he that is active and skillful is sure to reap success and enjoy prosperity. Intelligent persons engaged in acts with confidence in themselves regard all who are diffident as doubting and unsuccessful. The confident and faithful, however, are regarded by them as successful. And this moment misery hath overtaken us. If, however, thou betakest to action, that misery will certainly be removed. If thou meetest failure, then that will furnish a proof unto thee and Vrikodara and Vivatsu and the twins (that ye are unable to snatch the kingdom from the foe).
+If thou meetest failure, then that will furnish a proof unto thee and Vrikodara and Vivatsu and the twins (that ye are unable to snatch the kingdom from the foe). The acts of others, it is seen, are crowned with success. It is probable that ours also will be successful. How can one know beforehand what the consequence will be?
+
+Having exerted thyself thou wilt know what the fruit of thy exertion will be. The tiller tilleth with the plough the soil and soweth the seeds thereon. He then sitteth silent, for the clouds (after that) are the cause that would help the seeds to grow into plants.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1386,6 +1378,11 @@ If success, becometh impossible, then should one seek to remove the difficulties
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If however, the clouds favour him not, the tiller is absolved from all blame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्येषां कर्म सफलमस्माकमपि वा पुनः।  
@@ -1417,9 +1414,7 @@ If success, becometh impossible, then should one seek to remove the difficulties
 
 <details><summary>Ganguli</summary>
 
-The acts of others, it is seen, are crowned with success. It is probable that ours also will be successful. How can one know beforehand what the consequence will be?
-
-Having exerted thyself thou wilt know what the fruit of thy exertion will be. The tiller tilleth with the plough the soil and soweth the seeds thereon. He then sitteth silent, for the clouds (after that) are the cause that would help the seeds to grow into plants. If however, the clouds favour him not, the tiller is absolved from all blame. He sayeth unto himself, 'What others do, I have done. If, notwithstanding this, I meet with failure, no blame can attach to me.' Thinking so, he containeth himself and never indulgeth in self-reproach.
+He sayeth unto himself, 'What others do, I have done. If, notwithstanding this, I meet with failure, no blame can attach to me.' Thinking so, he containeth himself and never indulgeth in self-reproach.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1616,7 +1611,7 @@ O Bharata, no one should despair saying, 'Oh, I am acting, yet success is not mi
 
 <details><summary>Ganguli</summary>
 
-For there are two other causes, besides exertion, towards success. Whether there be success or failure, there should be no despair, for success in acts dependeth upon the union; of many circumstances. If one important element is wanting, success doth not become commensurate, or doth not come at all. If however, no exertion is made, there can be no success. Nor is there anything to applaud in the absence of all exertion.
+For there are two other causes, besides exertion, towards success. Whether there be success or failure, there should be no despair, for success in acts dependeth upon the union; of many circumstances. If one important element is wanting, success doth not become commensurate, or doth not come at all. If however, no exertion is made, there can be no success. Nor is there anything to applaud in the absence of all exertion. The intelligent, aided by their intelligence, and according to their full might bring place, time, means, auspicious rites, for the acquisition of prosperity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1652,7 +1647,7 @@ For there are two other causes, besides exertion, towards success. Whether there
 
 <details><summary>Ganguli</summary>
 
-The intelligent, aided by their intelligence, and according to their full might bring place, time, means, auspicious rites, for the acquisition of prosperity. With carefulness and vigilance should one set himself to work, his chief guide being his prowess.
+With carefulness and vigilance should one set himself to work, his chief guide being his prowess.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1766,7 +1761,7 @@ When the man of intelligence seeth his enemy superior to him in many qualities, 
 
 <details><summary>Ganguli</summary>
 
-O Bharata, success in this world is attainable on such conditions! In fact, success in the World is said to depend on acting according to time and circumstances. My father formerly kept a learned Brahmana with him.
+O Bharata, success in this world is attainable on such conditions! In fact, success in the World is said to depend on acting according to time and circumstances. My father formerly kept a learned Brahmana with him. O bull of the Bharata race, he said all this unto my father.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1798,7 +1793,7 @@ O Bharata, success in this world is attainable on such conditions! In fact, succ
 
 <details><summary>Ganguli</summary>
 
-O bull of the Bharata race, he said all this unto my father. Indeed, these instructions as to duty, uttered by Vrihaspati himself, were first taught to my brothers. It was from them that I heard these afterwards while in my father's house.
+Indeed, these instructions as to duty, uttered by Vrihaspati himself, were first taught to my brothers. It was from them that I heard these afterwards while in my father's house.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

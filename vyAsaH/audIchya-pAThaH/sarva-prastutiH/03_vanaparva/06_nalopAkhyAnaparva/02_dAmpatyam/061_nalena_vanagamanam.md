@@ -29,6 +29,11 @@ title_full = "061 नलका जूएमें हारकर दमयन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'After Varshneya had gone away, Pushkara won from the righteous Nala that latter's kingdom and what else of wealth he had.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु याते वार्ष्णेये पुण्यश्लोकस्य दीव्यतः।  
@@ -61,6 +66,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And unto Nala, O king, who had lost his kingdom, Pushkara laughingly said, 'Let the play go on. But what stake hast thou now?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृतराज्यं नलं राजन् प्रहसन् पुष्करोऽब्रवीत्।  
@@ -88,7 +98,7 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>Ganguli</summary>
 
-Vrihadaswa said. "Bhima's daughter, the cool-headed Damayanti, seeing the righteous king maddened and deprived of his senses at dice, was filled, O king, with alarm and grief.
+Damayanti only remaineth; all else of thine hath been won by me. Well, if thou likest, that Damayanti be our stake now.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,11 +120,6 @@ Vrihadaswa said. "Bhima's daughter, the cool-headed Damayanti, seeing the righte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And she thought the affair to be a serious one with the king.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,7 +145,7 @@ And she thought the affair to be a serious one with the king.
 
 <details><summary>Ganguli</summary>
 
-And apprehensive of the calamity that threatened Nala, yet seeking his welfare and at last understanding that her lord had lost everything, she said unto her nurse and maid-servant Vrihatsena of high fame, intent upon her good, dexterous in all duties, faithful and sweet-speeched, these words, 'O Vrihatsena, go thou and summon the councillors in the name of Nala, and tell them also what of wealth and other things hath been lost and what remaineth.' The councillors then, hearing of Nala's summons, said, 'This is fortunate for us' and approached the king. And when the subjects in a body had (thus) come a second time, the daughter of Bhima informed Nala of it. But the king regarded her not.
+Hearing these words of Pushkara the virtuous king felt as if his heart would burst in rage, but he spake not a word. And gazing at Pushkara in anguish, king Nala of great fame took all the ornaments off every part of his body. And attired in a single piece of cloth, his body uncovered, renouncing all his wealth, and enhancing the grief of friends, the king set out.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,7 +172,7 @@ And apprehensive of the calamity that threatened Nala, yet seeking his welfare a
 
 <details><summary>Ganguli</summary>
 
-Finding her husband disregarding her words, Damayanti, filled with shame, returned to her apartments. And hearing that the dice were uniformly unfavourable to the virtuous Nala, and that he had lost everything, she again spake unto her nurse, saying, 'O Vrihatsena, go thou again in Nala's name to bring hither, O blessed one, the charioteer, Varshneya. The matter at hand is very serious.' And Vrihatsena, hearing those words of Damayanti caused Varshneya to be summoned by trusty servants. And the blameless daughter of Bhima, acquainted with conduct suitable to time and place, addressing soft words said according to the occasion, 'Thou knowest how the king hath always behaved towards thee. He is now in difficulty, and it behoveth thee to assist him.
+And Damayanti, clad in one piece of cloth, followed him behind as he was leaving the city. And coming to the outskirts of the city, Nala stayed there for three nights with his wife.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,7 +202,7 @@ Finding her husband disregarding her words, Damayanti, filled with shame, return
 
 <details><summary>Ganguli</summary>
 
-The more the king loseth to Pushkara, the greater becometh his ardour for the play.
+But Pushkara, O king, proclaimed through the city that he that should show any attention to Nala, would be doomed to death.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,7 +227,7 @@ The more the king loseth to Pushkara, the greater becometh his ardour for the pl
 
 <details><summary>Ganguli</summary>
 
-And as the dice fall obedient to Pushkara, it is seen that they are adverse to Nala in the matter of the play.
+And on account of these words of Pushkara and knowing his malice towards Nala, the citizens, O Yudhishthira, no longer showed him hospitable regards.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +254,11 @@ And as the dice fall obedient to Pushkara, it is seen that they are adverse to N
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And unregarded though deserving of hospitable regards, Nala passed three nights in the outskirts of the city, living on water alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,7 +293,7 @@ And as the dice fall obedient to Pushkara, it is seen that they are adverse to N
 
 <details><summary>Ganguli</summary>
 
-And absorbed in the play, he heedeth not the words of his friends and relatives, nor even those of mine.
+And afflicted with hunger, the king went away in search of fruit and roots, Damayanti following him behind.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +315,11 @@ And absorbed in the play, he heedeth not the words of his friends and relatives,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in agony of famine, after many days, Nala saw some birds with plumage of golden hue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,7 +343,7 @@ And absorbed in the play, he heedeth not the words of his friends and relatives,
 
 <details><summary>Ganguli</summary>
 
-I do not think, however, that in this the high-souled Naishadha is to blame, in as much as the king regarded not my words, being absorbed in play. O Charioteer, I seek thy protection. Do my behest. My mind misgiveth me.
+And thereupon the mighty lord of the Nishadhas thought within himself, 'These will be my banquet today and also my wealth.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,7 +368,7 @@ I do not think, however, that in this the high-souled Naishadha is to blame, in 
 
 <details><summary>Ganguli</summary>
 
-The king may come to grief.
+And then he covered them with the cloth he had on--when bearing up that garment of his, the birds rose up to the sky.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,7 +393,7 @@ The king may come to grief.
 
 <details><summary>Ganguli</summary>
 
-Yoking Nala's favourite horses endued with the fleetness of the mind, do thou take these twins (my son and daughter) on the car and hie thou to Kundina.
+And beholding Nala nude and melancholy, and standing with face turned towards the ground, those rangers of the sky addressed him, saying, 'O thou of small sense, we are even those dice.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,7 +424,7 @@ Yoking Nala's favourite horses endued with the fleetness of the mind, do thou ta
 
 <details><summary>Ganguli</summary>
 
-Leaving the children there with my kindred as also the car and the horses, either stay thou there, or go to any other place as it listeth thee.'
+We had come hither wishing to take away thy cloth, for it pleased us not that thou shouldst depart even with thy cloth on.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,7 +453,7 @@ Leaving the children there with my kindred as also the car and the horses, eithe
 
 <details><summary>Ganguli</summary>
 
-Varshneya, the charioteer of Nala, then reported in detail these words of Damayanti unto the chief officers of the king.
+And finding himself deprived of his attire, and knowing also that the dice were departing (with it), the virtuous Nala, O king, thus spake unto Damayanti, 'O faultless one, they through whose anger I have been despoiled of my kingdom, they through whose influence distressed and afflicted with hunger, I am unable to procure sustenance, they for whom the Nishadhas offered me not any hospitality, they, O timid one, are carrying off my cloth, assuming the form of birds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +490,11 @@ Varshneya, the charioteer of Nala, then reported in detail these words of Damaya
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fallen into this dire disaster, I am afflicted with grief and deprived of my senses, I am thy lord, do thou, therefore, listen to the words I speak for thy good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैषम्यं परमं प्राप्तो दुःखितो गतचेतनः।  
@@ -494,6 +514,11 @@ Varshneya, the charioteer of Nala, then reported in detail these words of Damaya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These many roads lead to the southern country, passing by (the city of) Avanti and the Rikshavat mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,7 +544,9 @@ Varshneya, the charioteer of Nala, then reported in detail these words of Damaya
 
 <details><summary>Ganguli</summary>
 
-And having settled (the matter) in consultation with them, and obtaining their assent, O mighty monarch, the charioteer started for Vidarbha, taking the children on that car.
+This is that mighty mountain called Vindhya;
+
+yon, the river Payasvini running sea-wards, and yonder are the asylums of the ascetics, furnished with various fruit and roots. This road leadeth to the country of the Vidarbhas--and that, to the country of the Kosalas. Beyond these roads to the south is the southern country.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +571,11 @@ And having settled (the matter) in consultation with them, and obtaining their a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressing Bhima's daughter, O Bharata, he distressed king Nala spake those words unto Damayanti over and over again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वाक्यं नलो राजा दमयन्तीं समाहितः।  
@@ -563,6 +595,11 @@ And having settled (the matter) in consultation with them, and obtaining their a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon afflicted with grief, in a voice choked with tears, Damayanti spake unto Naishadha these piteous words, 'O king, thinking of thy purpose, my heart trembleth, and all my limbs become faint.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +651,11 @@ And having settled (the matter) in consultation with them, and obtaining their a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can I go, leaving thee in the lone woods despoiled of thy kingdom and deprived of thy wealth, thyself without a garment on, and worn with hunger and toil? When in the deep woods, fatigued and afflicted with hunger, thou thinkest of thy former bliss, I will, O great monarch, soothe thy weariness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्तस्य ते क्षुधार्तस्य चिन्तयानस्य तत् सुखम्।  
@@ -633,11 +675,6 @@ And having settled (the matter) in consultation with them, and obtaining their a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And leaving there the boy Indrasena and the girl Indrasena, as also that best of cars and those steeds, the charioteer, with a sad heart grieving for Nala, bade farewell unto Bhima.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,7 +703,7 @@ And leaving there the boy Indrasena and the girl Indrasena, as also that best of
 
 <details><summary>Ganguli</summary>
 
-And wandering for some time, he arrived at the city of Ayodhya.
+In every sorrow there is no physic equal unto the wife, say the physicians.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +725,11 @@ _नलने कहा—_ सुमध्यमा दमयन्ती! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is the truth, O Nala, that I speak unto thee.' Hearing those words of his queen, Nala replied, 'O slender-waisted Damayanti, it is even as thou hast said. To a man in distress, there is no friend or medicine that is equal unto a wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,7 +769,7 @@ _नलने कहा—_ सुमध्यमा दमयन्ती! त�
 
 <details><summary>Ganguli</summary>
 
-And there he appeared with a sorrowful heart before king Rituparna, and entered the service of that monarch as charioteer."
+But I do not seek to renounce thee, wherefore, O timid one, dost thou dread this?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -775,6 +817,11 @@ _दमयन्तीने कहा—_ महाराज! यदि आप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O faultless one, I can forsake myself but thee I cannot forsake.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्थानं हि ममाभीक्ष्णमाख्यासि च नरोत्तम।  
@@ -795,6 +842,11 @@ _दमयन्तीने कहा—_ महाराज! यदि आप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Damayanti then said, 'If thou dost not, O mighty king, intend to forsake me, why then dost thou point out to me the way to the country of the Vidarbhas? I know, O king, that thou wouldst not desert me. But, O lord of the earth, considering that thy mind is distracted, thou mayst desert me. O best of men, thou repeatedly pointest out to me the way and it is by this, O god-like one, that thou enhancest my grief. If it is thy intention that I should go to my relatives, then if it pleaseth thee, both of us will wend to the country of the Vidarbhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चायमभिप्रायस्तव ज्ञातीन् व्रजेदिति।  
@@ -814,6 +866,11 @@ _दमयन्तीने कहा—_ महाराज! यदि आप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O giver of honours, there the king of the Vidarbhas will receive thee with respect. And honoured by him, O king, thou shall live happily in our home.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

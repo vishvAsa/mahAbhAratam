@@ -54,6 +54,11 @@ _अर्जुन बोले—_ जो अनन्यप्रेमी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Of those worshippers who, constantly devoted, adore thee, and those who (meditate) on thee as the Immutable and Unmanifest, who are best acquainted with devotion.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मय्यावेश्य मनो ये मां नित्ययुक्ता उपासते।
@@ -119,6 +124,11 @@ _संनियम्येन्द्रियग्रामं सर्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'Fixing (their) mind on me, they that constantly adore me, being endued (besides) with the highest faith, are deemed by me to be the most devoted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +196,11 @@ _संनियम्येन्द्रियग्रामं सर्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They, however, who worship the Immutable, the Unmanifest, the All-pervading, the Inconceivable, the Indifferent, the Immutable, the Eternal, who, restraining the entire group of the senses, are equal-minded in respect of all around and are engaged in the good of all creatures, (also) attain to me. The trouble is the greater for those whose minds are fixed on the Unmanifest; for the path to the Unmanifest is hard to find by those that are embodied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः।  
@@ -247,6 +262,11 @@ _संनियम्येन्द्रियग्रामं सर्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They (again) who, reposing all action on me (and) regarding me as their highest object (of attainment), worship me, meditating on me with devotion undirected to anything else, of them whose minds are (thus) fixed on me, I, without delay, become the deliverer from the ocean of (this) mortal world. Fix thy heart on me alone, place thy understanding on me, Hereafter then shalt thou dwell in me. (There is) no doubt (in this).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मय्येव मन आधत्स्व मयि बुद्धिं निवेशय।  
@@ -275,6 +295,11 @@ _संनियम्येन्द्रियग्रामं सर्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If however, thou art unable to fix thy heart steadily on me, then, O Dhananjaya, strive to obtain me by devotion (arising) from continuous application.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +375,11 @@ _संनियम्येन्द्रियग्रामं सर्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou beest unequal to even (this) continuous application, then let actions performed for me be thy highest aim. Even performing all thy acts for my sake, thou wilt obtain perfection. If even this thou art unable to do, then resorting to devotion in me, (and) subduing thy soul, abandon the fruit of all actions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +485,11 @@ _सर्वकर्मफलत्यागं ततः कुरु यत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowledge is superior to application (in devotion); meditation is better than knowledge; the abandonment of the fruit of reaction (is better) than meditation, and tranquillity (results) immediately from abandonment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।  
@@ -542,6 +577,11 @@ _हर्षामर्षभयोद्वेगैर्मुक्तो_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who hath no hatred for any creature, who is friendly and compassionate also, who is free from egoism, who hath no vanity, attachment, who is alike in pleasure and pain, who is forgiving, contented, always devoted, of subdued, soul, firm of purpose, with heart and understanding fixed on me, even he is dear to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः।  
@@ -577,6 +617,11 @@ _हर्षामर्षभयोद्वेगैर्मुक्तो_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He through whom the world is not troubled, (and) who is not troubled by the world, who is free from joy, wrath, fear and anxieties, even he is dear to me. That devotee of mine who is unconcerned, pure, diligent, unconnected (with worldly objects), and free from distress (of mind), and who renounceth every action (for fruit), even he is dear to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति।  
@@ -610,6 +655,11 @@ _हर्षामर्षभयोद्वेगैर्मुक्तो_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who hath no joy, no aversion, who neither grieveth nor desireth, who renounceth both good and evil, (and) who is full of faith in me, even he is dear to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +700,11 @@ _शीतोष्णसुखदुःखेषु समः सङ्गव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who is alike to friend and foe, as also in honour and dishonour, who is alike in cold and heat, (and pleasure and pain), who is free from attachment, to whom censure and praise are equal, who is taciturn, who is contented with anything that cometh (to him), who is homeless, of steady mind and full of faith, even that man is dear to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +800,15 @@ _अनिकेतः_ ६_ स्थिरमतिर्भक्तिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who resort to this righteousness (leading to) immortality which hath been (already) declared,--those devotees full of faith and regarding me as the highest object (of their acquisition) are the dearest to me.' [^g6_6_36_2_n1] [^g6_6_36_2_n2]
+
+[^g6_6_36_2_n1]: Ata urddham is 'after this,' or 'hereafter on high' as Mr. Davies renders it.
+
+[^g6_6_36_2_n2]: Although the limitation "for fruit" does not occur in the text, yet, it is evident, it should be understood. Krishna does not recommend the total abandonment of actions, but abandonment for their fruit. Mr. Davies renders arambha as "enterprise."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

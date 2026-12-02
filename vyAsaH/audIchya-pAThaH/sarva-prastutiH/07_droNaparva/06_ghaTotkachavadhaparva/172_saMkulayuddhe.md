@@ -54,6 +54,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then all those kings of thy army, incapable of being easily defeated in battle, angrily proceeded against Yuyudhana's car, unable to brook (his feats).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्येत्य सहसा कर्णं द्रोणं च जयतां वरम्।  
@@ -73,11 +78,6 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Sanjaya said, 'Beholding his own army routed while being slaughtered by those illustrious heroes, thy son, well-acquainted with words, O monarch, quickly repairing unto Karna and Drona, that foremost of all victors in battle, wrathfully said these words, 'This battle has been set on foot by you two in rage, having seen the ruler of the Sindhus slain by Savyasachin. You are beholding with indifference the slaughter of my army by the forces of the Pandavas, although you two are fully competent to vanquish those forces.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +99,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mounting on their well-equipped cars, O king, that were decked with gold and jewels, and accompanied also by cavalry and elephants, they encompassed the Satwata hero. Hemming him on all sides those mighty car-warriors, challenging that hero, uttered loud leonine roars. Those great heroes, desirous of slaying him of Madhu's race, poured their keen arrows on Satyaki of invincible prowess. Beholding them thus advancing with speed towards him, that slayer of hostile hosts, viz., the mighty-armed grandson of Sini, took up and shot many shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहन्यमानां पाण्डूनां बलेन मम वाहिनीम्।  
@@ -118,11 +123,6 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-If you two now abandon me, you should have, in the beginning, told me of it, 'We two shall vanquish the sons of Pandu in battle.' Even these were the words, ye givers of honours, that ye then said unto me. Hearing these words of yours, I sanctioned these proceedings.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,7 +146,7 @@ If you two now abandon me, you should have, in the beginning, told me of it, 'We
 
 <details><summary>Ganguli</summary>
 
-I would never have provoked these hostilities with the Parthas,--hostilities that are so destructive of heroic combatants (if ye had told me otherwise). If I do not deserve to be abandoned by you two, ye bulls among men, then fight according to the true measure of your prowess, ye heroes endued with great prowess.'
+The heroic and great bowman Satyaki, invincible in battle, cut off many heads with his fierce and straight arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,7 +191,7 @@ I would never have provoked these hostilities with the Parthas,--hostilities tha
 
 <details><summary>Ganguli</summary>
 
-Thus pierced by the goad of speech of thy son, those two heroes once more engaged in battle, like two snakes vexed with sticks.
+And he of Madhu's race also cut off the trunks of many elephants, the necks of many seeds, and arms decked with Angadas of many warriors, by means of razor-faced arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,7 +221,7 @@ Thus pierced by the goad of speech of thy son, those two heroes once more engage
 
 <details><summary>Ganguli</summary>
 
-Then those two foremost of car-warriors, those two bowmen above all bowmen in the world, rushed with speed against the Parthas headed by the grandson of Sini and by others.
+With the fallen yak-tails and white umbrellas, O Bharata, the field of battle became almost full, and resembled the firmament, O lord, with stars.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,7 +252,7 @@ Then those two foremost of car-warriors, those two bowmen above all bowmen in th
 
 <details><summary>Ganguli</summary>
 
-Similarly, the Parthas uniting together, and accompanied by all their troops, advanced against those two heroes, who were roaring repeatedly.
+The wails of the host thus slaughtered in battle, O Bharata, by Yuyudhana, became as loud as those of shrieking ghosts (in hell). With that loud uproar the earth became filled, and the night became fiercer and more terrible. Beholding his host, afflicted with Yuyudhana's arrows breaking, and hearing that tremendous uproar at dead of night making the hair stand on end, thy son, that mighty car-warrior, addressing his driver, repeatedly said, 'Urge the steeds to that spot whence this uproar cometh.' Then king Duryodhana, that firm bowman, above all modes of warfare, rushed against Yuyudhana. Madhava pierced Duryodhana with a dozen blood-drinking shafts, sped from his bow drawn to its fullest stretch.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,7 +277,7 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 
 <details><summary>Ganguli</summary>
 
-Then the great bowman, Drona, that foremost of all wielders of weapons, excited with rage, quickly pierced (Satyaki), that bull amongst the Sinis, with ten arrows.
+Thus afflicted with arrows by Yuyudhana first, Duryodhana, excited with rage, pierced the grandson of Sini in return with ten arrows.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,7 +303,7 @@ Then the great bowman, Drona, that foremost of all wielders of weapons, excited 
 
 <details><summary>Ganguli</summary>
 
-And Karna pierced him with ten arrows, and thy son with seven, and Vrishasena pierced him with ten, and Suvala's son with seven. In that impervious wall of Kauravas around the grandson of Sini, these also stationed themselves, encompassing him.
+Meanwhile, the battle that raged between the Panchalas and all thy troops presented an exceedingly wonderful sight.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,11 +332,6 @@ And Karna pierced him with ten arrows, and thy son with seven, and Vrishasena pi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Beholding Drona slaughtering the Pandava army in that battle, the Somakas quickly pierced him from every side with showers of arrows.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,11 +364,6 @@ Beholding Drona slaughtering the Pandava army in that battle, the Somakas quickl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then Drona began to take the lives of Kshatriyas, O monarch, like the sun destroying darkness around him by his rays.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र द्रोणोऽहरत् प्राणान् क्षत्रियाणां विशाम्पते ॥ १४ ॥  
@@ -399,11 +389,6 @@ Then Drona began to take the lives of Kshatriyas, O monarch, like the sun destro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-We then heard, O monarch, a loud uproar amongst the Panchalas, who called upon one another, while they were being slaughtered by Drona. Some abandoning sons, some sires, some brothers, some uncles, some their sister's sons, some their relatives and kinsmen, fled away with speed, for saving their own lives. Some, again, deprived of their senses, ran against Drona himself.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,7 +419,7 @@ We then heard, O monarch, a loud uproar amongst the Panchalas, who called upon o
 
 <details><summary>Ganguli</summary>
 
-Indeed, many were the combatants of the Pandava army that were then despatched to the other world.
+Then the grandson of Sini, excited with rage in that battle, pierced thy son, that mighty car-warrior, with eighty shafts, in the chest.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +451,11 @@ Indeed, many were the combatants of the Pandava army that were then despatched t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then, with other shafts, despatched Duryodhana's steeds to Yama's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे मोहिता मोहात् तमेवाभिमुखा ययुः।  
@@ -487,11 +477,6 @@ Indeed, many were the combatants of the Pandava army that were then despatched t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thus afflicted by that illustrious hero, the Pandava host, that night, O king, fled away, throwing down their blazing torches all around, in the very sight of Bhimasena and Arjuna and Krishna and the twins and Yudhishthira and Prishata's son. The world being enveloped in darkness, nothing could be seen.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,7 +502,7 @@ Thus afflicted by that illustrious hero, the Pandava host, that night, O king, f
 
 <details><summary>Ganguli</summary>
 
-In consequence of the light that was amongst the Katirava troops, the flight of the foe could be ascertained.
+And that slayer of foes then quickly felled his antagonist's driver from the car.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,11 +525,6 @@ In consequence of the light that was amongst the Katirava troops, the flight of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Those mighty car-warriors, viz., Drona and Karna, O king, pursued the flying host, scattering numerous shafts.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रवमाणं तु तत् सैन्यं द्रोणकर्णौ महारथौ।  
@@ -565,11 +545,6 @@ Those mighty car-warriors, viz., Drona and Karna, O king, pursued the flying hos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Seeing the Panchalas slaughtered and routed, Janardana becoming cheerless, said these words unto Phalguna, 'Dhrishtadyumna and Satyaki, accompanied by the Panchalas, had proceeded against those great bowmen, viz., Drona and Karna, shooting many shafts.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालेषु प्रभग्नेषु क्षीयमाणेषु सर्वतः।  
@@ -589,6 +564,11 @@ Seeing the Panchalas slaughtered and routed, Janardana becoming cheerless, said 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son, O monarch, staying on that steedless car, shot many keen arrows towards Satyaki's car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,7 +597,7 @@ Seeing the Panchalas slaughtered and routed, Janardana becoming cheerless, said 
 
 <details><summary>Ganguli</summary>
 
-This large host of ours hath been broken and routed (by them) with showers of arrows.
+The grandson of Sini, however, displaying great lightness of hand, O king, cut off those fifty shafts sped in that battle by thy son.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,7 +622,9 @@ This large host of ours hath been broken and routed (by them) with showers of ar
 
 <details><summary>Ganguli</summary>
 
-Though their flight is sought to be checked, they are still incapable of being rallied, O son of Kunti!--Beholding the host fly away, through fear, ye Pandava warriors, cast away your fears!
+Then Madhava, with a broad-headed shafts suddenly cut off in that encounter the formidable bow of thy son in the handle, Deprived of both his car and bow, that puissant ruler of men then mounted quickly upon the bright car of Kritavarman. Upon Duryodhana's retreat, the grandson of Sini, O monarch, afflicted and routed thy army at dead of night.
+
+"Sakuni, meanwhile, O king, encompassing Arjuna on all sides with many thousands of cars and several thousands of elephants, and many thousands of steeds, began to fight desperately. Many of them hurled towards Arjuna celestial weapons of great power. Indeed, those Kshatriyas fought with Arjuna, incurring the certitude of death. Arjuna, however, excited with rage, checked those thousands of cars and elephants and steeds, and ultimately caused those foes to turn back. Then Suvala's son, with eyes red as copper with rage, deeply pierced Arjuna, that slayer of foes, with twenty shafts. And once more shooting a hundred shafts, he checked the progress of Partha's great car. Then Arjuna, O Bharata, pierced Sakuni with twenty arrows in that battle. And he pierced each of the great bowmen with three arrows. Checking all of them with his arrows, O king, Dhananjaya slew those warriors of thy army with excellent shafts, endued with the force of thunder. Strewn with lopped off arrows, O monarch, and (dead) bodies by thousands, the earth looked as if covered with flowers. Indeed, strewn with the heads of Kshatriyas, heads that were decked with diadems and handsome noses and beautiful ear-rings and (nether) lips bit in rage and wide open eyes,--heads that were graced with collars and crowned also with gems, and which, while life was in them, spoke sweet words,--the earth looked resplendent as if strewn with hillocks overspread with Champaka flowers. Having achieved that fierce feat, and pierced Sakuni once more, struck Uluka with an arrow in that battle. Piercing Uluka thus in the sight of his sire, viz., Suvala's son, Arjuna uttered a loud roar, filling the earth therewith.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -665,11 +647,6 @@ Though their flight is sought to be checked, they are still incapable of being r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Accompanied by all the forces and arraying then, in good order, both of us, with uplifted weapons, are even now proceeding against Drona and the Suta's son for withstanding them.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावावां सर्वसैन्यैश्च व्यूहैः सम्यगुदायुधैः।  
@@ -689,6 +666,11 @@ Accompanied by all the forces and arraying then, in good order, both of us, with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the son of Indra cut off Sakuni's bow. And then he despatched his four steeds to Yama's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +692,11 @@ Accompanied by all the forces and arraying then, in good order, both of us, with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Suvala's son, O bull of Bharata's race, jumping down from his car, quickly ascended the car of Uluka. Then those two mighty car-warriors, viz., sire and son, both riding on the same car, showered their arrows on Partha like two risen clouds pouring torrents of rain on a mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संवदतोरेवं भीमकर्मा महाबलः।  
@@ -730,11 +717,6 @@ Accompanied by all the forces and arraying then, in good order, both of us, with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then Janardana beholding Vrikodara advancing, once more addressed Arjuna, the son of Pandu, as if for gladdening him, in these words, 'Yonder Bhima, who taketh delight in battle, surrounded by the Somakas and the Pandavas, is coming against those mighty car-warriors, viz., Drona and Karna.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृकोदरमथायान्तं दृष्ट्वा तत्र जनार्दनः।  
@@ -754,6 +736,11 @@ Then Janardana beholding Vrikodara advancing, once more addressed Arjuna, the so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu then piercing both those warriors with keen shafts, afflicted and caused thy troops to fly away in hundreds and thousands. Like a mighty mass of clouds dispersed on all sides by the wind, that army of thine, O monarch, was dispersed on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,7 +764,7 @@ Then Janardana beholding Vrikodara advancing, once more addressed Arjuna, the so
 
 <details><summary>Ganguli</summary>
 
-Supported by him, as also by the many mighty car-warriors among the Pandavas, fight now, O son of Pandu, for assuring all your troops.'
+Indeed, that host, O chief of the Bharatas, thus slaughtered on the night, fled away in all directions, afflicted with fear and in the very sight (of their leaders). Many abandoning the animals they rode, other urging their animals to their greatest speed, turned back from the battle, inspired with fear, during that fierce hour of darkness.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,13 +812,6 @@ Supported by him, as also by the many mighty car-warriors among the Pandavas, fi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then those two tigers among men, viz., the son of Pandu and he of Madhu's race, approaching Drona and Karna, took up their station at the head of battle.'
-
-"Sanjaya continued, 'Then that vast force of Yudhishthira once more returned to battle, proceeding to the place where Drona and Karna were grinding their foes in battle.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत् पुनरावृत्तं युधिष्ठिरबलं महत्।  
@@ -872,11 +852,6 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-At dead of night, a fierce encounter took place, resembling that of two oceans swelling at moon-rise. Then the warriors of thy army, throwing away from their hands the blazing lamps held by them, fought with the Pandavas fearlessly and madly.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्सृज्य पाणिभ्यां प्रदीपांस्तव वाहिनी।  
@@ -897,11 +872,6 @@ At dead of night, a fierce encounter took place, resembling that of two oceans s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-On that terrible night when the world was enveloped with gloom and dust, the combatants fought with one another, guided only by the names they uttered.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजसा तमसा चैव संवृते भृशदारुणे।  
@@ -921,11 +891,6 @@ On that terrible night when the world was enveloped with gloom and dust, the com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The names uttered by the kings contending in battle, were heard, O monarch, there, like what happens, O king, at a Swayamvara or self-choice.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,7 +914,11 @@ The names uttered by the kings contending in battle, were heard, O monarch, ther
 
 <details><summary>Ganguli</summary>
 
-Suddenly, a silence overspread the field of battle, and lasted for a moment.
+Having vanquished thy warriors thus, O bull of Bharata's race, Vasudeva and Dhananjaya cheerfully blew their conchs. [^g7_7_171_2_n1]
+
+[^g7_7_171_2_n1]: In the first line of 30 Vaganais and not Vanaganan is the true reading.
+
+"Dhrishtadyumna, O monarch, piercing Drona with three arrows, quickly cut off the latter's bowstring with a sharp arrow. Throwing down that bow on the earth, heroic Drona, that grinder of Kshatriyas, took up another that was exceedingly tough and strong.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -974,7 +943,7 @@ Suddenly, a silence overspread the field of battle, and lasted for a moment.
 
 <details><summary>Ganguli</summary>
 
-Then, again, a loud uproar was heard made by the angry combatants, victors and vanquished. Thither where blazing lamps were seen, O bull of Kuru's race, thither rushed those heroes like insects (towards a blazing fire).
+Piercing Dhrishtadyumna then with five arrows, Drona pierced his driver also, O bull of Bharata's race, with five arrows. Checking Drona with his arrows, the mighty car-warrior Dhrishtadyumna began to destroy the Kaurava host, like Maghavat destroying the Asura army. During the slaughter of thy son's army, O sire, a terrible river, having blood for its current, began to flow. And it ran between the two hosts, bearing away men and steeds and elephants along its current.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1005,7 +974,7 @@ Then, again, a loud uproar was heard made by the angry combatants, victors and v
 
 <details><summary>Ganguli</summary>
 
-And as the Pandavas, O king, and the Kauravas, contended with each other in battle, the darkness of night thickened around them.'"
+And it resembled, O king, the Vaitarani that flows, O lord, towards the domains of Yama. Agitating and routing thy army, the valiant Dhrishtadyumna, endued with great energy, blazed forth like Sakra in the midst of the celestials. Then Dhrishtadyumna and Sikhandin blew their large conchs, as also the twins (Nakula and Sahadeva), and Vrikodara, the son of Pandu. Thus those fierce warriors, vanquished thousands of kings; on thy side that were endued with great energy, at the sight of thy Son and of Karna and the heroic Drona and Drona's son, O monarch!'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

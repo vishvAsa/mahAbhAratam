@@ -35,6 +35,11 @@ title_full = "023 जरासंधका भीमसेनके साथ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--'then that foremost of all speakers, Krishna of the Yadava race, addressing king Jarasandha who was resolved upon fighting, said,--'O king, with whom amongst us three dost thou desire to fight?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं निश्चितात्मानं युद्धाय यदुनन्दनः।  
@@ -65,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who amongst us shall prepare himself for battle (with thee)?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयाणां केन ते राजन् योद्‌धुमुत्सहते मनः।  
@@ -94,7 +104,7 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 <details><summary>Ganguli</summary>
 
-I am Hrishesha otherwise called Sauri, and these two heroes among men are the sons of Pandu.
+Thus addressed, the ruler of Magadha, king Jarasandha of great splendour, expressed his desire for fighting with Bhima.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,9 +128,9 @@ I am Hrishesha otherwise called Sauri, and these two heroes among men are the so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 4–13)</summary>
+<details><summary>Ganguli</summary>
 
-O king of Magadha, we challenge thee.
+The priest then, bringing with him the yellow pigment obtained from the cow and garlands of flowers and other auspicious articles, as also various excellent medicines for restoring lost consciousness and alleviating pain, approached Jarasandha, panting for battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +158,11 @@ O king of Magadha, we challenge thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king Jarasandha, on whose behalf propitiatory ceremonies with benedictions were performed by a renowned Brahmana, remembering the duty of a Kshatriya dressed himself for battle. Taking off his crown and binding his hair properly, Jarasandha stood up like an ocean bursting its continents. Then the monarch possessed of terrible prowess, addressing Bhima. said, 'I will fight with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +209,11 @@ O king of Magadha, we challenge thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is better to be vanquished by a superior person.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच मतिमान् राजा भीमं भीमपराक्रमः।  
@@ -219,6 +239,11 @@ O king of Magadha, we challenge thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saying this, Jarasandha, that represser of all foes endued, rushed with great energy at Bhimasena like the Asura Vala or old who rushed at the chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा जरासंधो भीमसेनमरिंदमः ।  
@@ -239,6 +264,11 @@ O king of Magadha, we challenge thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty Bhimasena, on whose behalf the gods had been invoked by Krishna, that cousin of his, having consulted with advanced towards Jarasandha, impelled by the desire of fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्मन्त्र्य कृष्णेन कृतस्वस्त्ययनो बली।  
@@ -258,6 +288,11 @@ O king of Magadha, we challenge thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those tigers among men, those heroes of great prowess, with their bare arms as their only weapons, cheerfully engaged themselves in the encounter, each desirous of vanquishing the other. And seizing each other's arms and twining each other's legs, (at times) they slapped their arm-pits, causing the enclosure to tremble at the sound. And frequently seizing each other's necks with their hands and dragging and pushing it with violence, and each pressing every limb of his body against every limb of the other, they continued, O exalted one, to slap their arm-pits (at time). And sometimes stretching their arms and sometimes drawing them close, and now raising them up and now dropping them down, they began to seize each other. And striking neck against neck and forehead against forehead, they caused fiery sparks to come out like flashes of lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +320,11 @@ O king of Magadha, we challenge thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And grasping each other in various ways by means of their arms, and kicking each other with such violence as to affect the innermost nerves, they struck at each other's breasts with clenched fists.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करग्रहणपूर्वं तु कृत्वा पादाभिवन्दनम्।  
@@ -309,6 +349,11 @@ O king of Magadha, we challenge thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With bare arms as their only weapons roaring like clouds they grasped and struck each other like two mad elephants encountering each other with their trunks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +380,11 @@ O king of Magadha, we challenge thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Incensed at each other's blow, they fought on dragging and pushing each other and fiercely looking at each other like two wrathful lions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,7 +413,7 @@ O king of Magadha, we challenge thee.
 
 <details><summary>Ganguli</summary>
 
-Fight standing before us. Either set free all the monarchs, or go thou to the abode of Yama.
+And each striking every limb of the other with his own and using his arms also against the other, and catching hold of each other's waist, they hurled each other to a distance.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,11 +441,6 @@ Fight standing before us. Either set free all the monarchs, or go thou to the ab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 15–16)</summary>
-
-"Jarasandha said,--'I never make a captive of a king without first vanquishing him.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करसम्पीडनं कृत्वा गर्जन्तौ वारणाविव।  
@@ -415,6 +460,11 @@ Fight standing before us. Either set free all the monarchs, or go thou to the ab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplished in wrestling, the two heroes clasping each other with their arms and each dragging the other unto himself, began to press each other with great violence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,9 +497,9 @@ Fight standing before us. Either set free all the monarchs, or go thou to the ab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–20)</summary>
+<details><summary>Ganguli</summary>
 
-Who hath been kept here that hath not been defeated in war?
+The heroes then performed those grandest of all feats in wrestling called Prishtabhanga, which consisted in throwing each other down with face towards the earth and maintaining the one knocked down in that position as long as possible.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +552,11 @@ Who hath been kept here that hath not been defeated in war?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And employing his arms, each also performed the feats called Sampurna-murchcha and Purna-kumbha. At times they twisted each other's arms and other limbs as if these were vegetable fibres that were to be twisted into chords.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वातिक्रान्तमर्यादं पृष्ठभङ्गं च चक्रतुः।  
@@ -526,6 +581,11 @@ Who hath been kept here that hath not been defeated in war?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with clenched fists they struck each other at times, pretending to aim at particular limbs while the blows descended upon other parts of the body. It was thus that those heroes fought with each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,9 +614,9 @@ Who hath been kept here that hath not been defeated in war?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–23)</summary>
+<details><summary>Ganguli</summary>
 
-This, O Krishna, it hath been said, is the duty that should be followed by the Kshatriyas, viz., to bring others under sway by the exhibition of prowess and then to treat them as slaves. Having gathered these monarchs with the intention of offering them as sacrifices unto the god, how shall I, O Krishna, from fear liberate them to-day, when I recollect also the duty I have recited of a Kshatriya?
+The citizens consisting of thousands, of Brahmanas, Kshatriyas and Vaisyas and Sudras, and even women and the aged, O tiger among men, came out and gathered there to behold the fight.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -580,6 +640,11 @@ This, O Krishna, it hath been said, is the duty that should be followed by the K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the crowd became so great that it was one solid mass of humanity with no space between body and body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,9 +673,9 @@ This, O Krishna, it hath been said, is the duty that should be followed by the K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 24–26)</summary>
+<details><summary>Ganguli</summary>
 
-With troops against troops arrayed in order of battle, or alone against one, or against two, or against three, at the same time or separately, I am ready to fight.'"
+The sound the wrestlers made by the slapping of their arms, the seizing of each other's necks for bringing each other down, and the grasping of each other's legs for dashing each other to the ground, became so loud that it resembled the roar of thunder or of falling cliffs. Both of them were foremost of mighty men, and both took great delight in such encounter. Desirous of vanquishing the other, each was on the alert for taking advantage of the slightest lapse of the other.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,9 +758,9 @@ With troops against troops arrayed in order of battle, or alone against one, or 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 27–28)</summary>
+<details><summary>Ganguli</summary>
 
-Vaisampayana said,--"Having spoken thus, and desiring to fight with those heroes of terrible achievements, king Jarasandha ordered (his son) Sahadeva to be installed on the throne.
+And, O monarch, the mighty Bhima and Jarasandha fought terribly on in those lists, driving the crowd at times by the motions of their hands like Vritra and Vasava of old. Thus two heroes, dragging each other forward and pressing each other backward and with sudden jerks throwing each other face downward and sideways, mangled each other dreadfully.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -717,6 +782,11 @@ Vaisampayana said,--"Having spoken thus, and desiring to fight with those heroes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at times they struck each other with their knee-joints. And addressing each other loudly in stinging speeches, they struck each other with clenched fists, the blows descending like a mass of stone upon each other. With broad shoulders and long arms and both well-skilled in wrestling encounters, they struck each other with those long arms of theirs that were like maces of iron.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -751,7 +821,7 @@ Vaisampayana said,--"Having spoken thus, and desiring to fight with those heroes
 
 <details><summary>Ganguli</summary>
 
-Then, O bull of the Bharata race, the king, on the eve of battle, thought of his two generals Kausika and Chitrasena.
+That encounter of the heroes commenced on the first (lunar) day of the month of Kartic (October) and the illustrious heroes fought on without intermission and food, day and night, till the thirteenth lunar day.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,9 +849,9 @@ Then, O bull of the Bharata race, the king, on the eve of battle, thought of his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 30–34)</summary>
+<details><summary>Ganguli</summary>
 
-These two, O king, were formerly called by everybody in the world of men by the respectful appellations of Hansa and Dimvaka.
+It was on the night of the fourteenth of the lunar fortnight that the monarch of Magadha desisted from fatigue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -809,6 +879,11 @@ These two, O king, were formerly called by everybody in the world of men by the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O king, Janardana beholding the monarch tired, addressed Bhima of terrible deeds, and as if to stimulate him said,--'O son of Kunti, a foe that is fatigued cannot be pressed for if pressed at such a time he may even die.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं राजानं तथा क्लान्तं दृष्ट्वा राजञ्जनार्दनः।  
@@ -834,6 +909,11 @@ These two, O king, were formerly called by everybody in the world of men by the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O son of Kunti, this king should not be oppressed by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लान्तः शत्रुर्न कौन्तेय लभ्यः पीडयितुं रणे।  
@@ -853,6 +933,11 @@ These two, O king, were formerly called by everybody in the world of men by the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, O bull of the Bharata race, fight with him With thy arms, putting forth as much strength only as thy antagonist hath now left!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -878,6 +963,11 @@ These two, O king, were formerly called by everybody in the world of men by the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that slayer of hostile heroes, the son of Pandu, thus addressed by Krishna, understood the plight of Jarasandha and forthwith resolved upon taking his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,7 +996,7 @@ These two, O king, were formerly called by everybody in the world of men by the 
 
 <details><summary>Ganguli</summary>
 
-And, O monarch, that tiger among men, the lord Sauri ever devoted to truth, the slayer of Madhu, the younger brother of Haladhara, the foremost of all persons having their senses under complete control, keeping in view the command of Brahma and remembering that the ruler of Magadha was destined to be slain in battle by Bhima and not by the descendant of Madhu (Yadavas), desired not to slay himself king Jarasandha, that foremost of all men endued with strength, that hero possessed of the prowess of a tiger, that warrior of terrible valour."
+And that foremost of all men endued with strength, that prince of the Kuru race, desirous of vanquishing the hitherto unvanquished Jarasandha, mustered all his strength and courage."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

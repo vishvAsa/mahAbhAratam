@@ -37,11 +37,6 @@ title_full = "040 युधिष्ठिरकी चिन्ता और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-'Sisupala said,--'Old and infamous wretch of thy race, art thou not ashamed of affrighting all these monarchs with these numerous false terrors!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सागरसंकाशं दृष्ट्वा नृपतिमण्डलम्।  
@@ -110,11 +105,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thou art the foremost of the Kurus, and living as thou dost in the third state (celibacy) it is but fit for thee that thou shouldst give such counsel that is so wide of morality.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवति धर्मज्ञे धर्मराजे युधिष्ठिरे।  
@@ -134,11 +124,6 @@ Thou art the foremost of the Kurus, and living as thou dost in the third state (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Like a boat tied to another boat or the blind following the blind, are the Kurus who have thee for their guide.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,7 +183,11 @@ Like a boat tied to another boat or the blind following the blind, are the Kurus
 
 <details><summary>Ganguli</summary>
 
-Thou hast once more simply pained our hearts by reciting particularly the deeds of this one (Krishna), such as the slaying of Putana and others.
+(Sisupala-badha Parva)
+
+"Vaisampayana said,--Beholding that vast assembly of kings agitated with wrath, even like the terrific sea agitated by the winds that blow at the time of the universal dissolution, Yudhishthira addressing the aged Bhishma, that chief of intelligent men and the grandsire of the Kurus, even like Puruhita (Indra) that slayer of foes, of abundant energy addressing Vrihaspati, said,--'This vast ocean of kings, hath been agitated by wrath. Tell me, O Grandsire, what I should do in view of this. O Grandsire, now what I should do that my sacrifice may not be obstructed and my subjects may not be injured.'
+
+"When king Yudhishthira the just, conversant with morality, said this, Bhishma the grandsire of the Kurus, spoke these words in reply,--'Fear not, O tiger of the Kurus. Can the dog slay the lion? I have before this found out a way that is both beneficial and comfortable to practise. As dogs in a pack approaching the lion that is asleep bark together, so are all these lords of earth. Indeed, O child, like dogs before the lion, these (monarchs) are barking in rage before the sleeping lion of the Vrishni race. Achyuta now is like a lion that is asleep. Until he waketh up, this chief of the Chedis--this lion among men--maketh these monarchs look like lions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +223,11 @@ Thou hast once more simply pained our hearts by reciting particularly the deeds 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O child, O thou foremost of all monarchs, this Sisupala possessed of little intelligence is desirous of taking along with him all these kings, through the agency of him who is the soul of the universe, to the regions of Yama. Assuredly, O Bharata Vishnu hath been desirous of taking back unto himself the energy that existeth in this Sisupala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनमेतत् समादातुं पुनरिच्छत्यधोक्षजः ।  
@@ -261,7 +255,7 @@ Thou hast once more simply pained our hearts by reciting particularly the deeds 
 
 <details><summary>Ganguli</summary>
 
-Arrogant and ignorant as thou art, and desirous of praising Kesava, why doth not this tongue of thine split up into a hundred parts?
+O Chief of all intelligent men, O son of Kunti, the intelligence of this wicked-minded king of the Chedis, as also of all these monarchs, hath become perverse.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +284,11 @@ Arrogant and ignorant as thou art, and desirous of praising Kesava, why doth not
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the intelligence of all those whom this tiger among men desireth to take unto himself, becometh perverse even like that of this king of the Chedis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदातुं च नरव्याघ्रो यं यमिच्छत्ययं तदा।  
@@ -317,7 +316,7 @@ Arrogant and ignorant as thou art, and desirous of praising Kesava, why doth not
 
 <details><summary>Ganguli</summary>
 
-How dost thou, superior as thou art in knowledge, desire to praise that cow-boy in respect of whom even men of little intelligence may address invectives?
+O Yudhishthira, Madhava is the progenitor as also the destroyer of all created beings of the four species, (oviparous, etc.,) existing in the three worlds.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,7 +357,7 @@ How dost thou, superior as thou art in knowledge, desire to praise that cow-boy 
 
 <details><summary>Ganguli</summary>
 
-If Krishna in his infancy slew a vulture, what is there remarkable in that, or in that other feat of his, O Bhishma, viz., in his slaughter of Aswa and Vrishava, both of whom were unskilled in battle? If this one threw drown by a kick an inanimate piece of wood, viz., a car, what is there, O Bhishma, wonderful in that? O Bhishma, what is there remarkable in this one's having supported for a week the Govardhan mount which is like an anthill? 'While sporting on the top of a mountain this one ate a large quantity of food,'--hearing these words of thine many have wondered exceedingly.
+"Vaisampayana continued--Then the ruler of Chedis, having heard these words of Bhishma, addressed the latter, O Bharata, in words that were stern and rough."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -457,6 +457,11 @@ He is called Ananta from his eternity, and Govinda from his knowledge of speech 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He maketh the unreal appear as real and thereby beguileth all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतत्त्वं कुरुते तत्त्वं तेन मोहयते प्रजाः ॥ १४ ॥
@@ -486,6 +491,11 @@ He is called Ananta from his eternity, and Govinda from his knowledge of speech 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of such attributes, ever devoted to righteousness, and endued with divinity, the slayer of Madhu, that mighty-armed one incapable of decay, will come hither for preventing the slaughter of the Kurus.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,9 +29,9 @@ title_full = "077 नाना प्रकारके अशुभसूचक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–6)</summary>
+<details><summary>Ganguli</summary>
 
-"Sanjaya said, 'Hearing these words of the high-souled Kesava, Subhadra, afflicted with grief on account of the death of her son, began to indulge in these piteous lamentations: 'Oh, son of my wretched self, O thou that wast in prowess equal to thy father, O child, how couldst thou perish, going to battle!
+"Sanjaya said, 'Both Vasudeva and Dhananjaya, afflicted with sorrow and grief and frequently sighing like two snakes, got no sleep that night.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +58,11 @@ _संजय कहते हैं—_ राजन्! दुःख और �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Understanding that both Nara and Narayana were in rage, the gods with Vasava became very anxious thinking, 'What will come of it?' Fierce winds, that were again dry and foreboded danger, began to blow. And a headless trunk and a mace appeared on the disc of the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +110,11 @@ _संजय कहते हैं—_ राजन्! दुःख और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although it was cloudless, frequent thunders were heard, of loud report, mixed with flashes of lightning. The earth with her mountains and waters and forests, shook.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुष्काशन्यश्च निष्पेतुः सनिर्घाताः सविद्युतः।  
@@ -124,6 +134,11 @@ _संजय कहते हैं—_ राजन्! दुःख और �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The seas, those habitation of Makaras, swelled O king, in agitation. The rivers ran in directions opposite to their usual course. The nether and upper lips of car-warriors and steeds and men and elephants began to tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +166,11 @@ _संजय कहते हैं—_ राजन्! दुःख और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as if for gladdening the cannibals, on that occasion foreboding a great accession of population to the domain of Yama, the animals (on the field) began to eject urine and excreta, and utter loud cries of woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाश्वनरनागानां प्रवृत्तमधरोत्तरम् ।  
@@ -173,9 +193,9 @@ _संजय कहते हैं—_ राजन्! दुःख और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–16)</summary>
+<details><summary>Ganguli</summary>
 
-Alas, how doth that face of thine which resembleth the blue lotus and is graced with beautiful teeth and excellent eyes, now seem, now that, O child, it is covered with battle's dust! Without doubt, thee so brave and unreturning, thee fallen on the field, with beautiful head and neck and arms, with broad chest, low belly, thy limbs decked with ornaments, thee that art endued with beautiful eyes, thee that art mangled with weapon wounds, thee all creatures are, without doubt, beholding as the rising moon! Alas, thou whose bed used to be overlaid with the whitest and costliest sheets, alas, deserving as thou art of every luxury, how dost thou sleep today on the bare earth, thy body pierced with arrows? That hero of mighty arms who used of old to be waited upon by the foremost of beautiful women, alas, how can he, fallen on the field of battle, pass his time now in the company of jackals! He who of old was praised with hymns by singers and bards and panegyrists, alas, he is today greeted by fierce and yelling cannibals and beasts of prey.
+Beholding these fierce omens that made the hair stand on end, and hearing also of the fierce vow of the mighty Arjuna, all thy warriors, O bull of Bharata's race became exceedingly agitated.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +230,11 @@ Alas, how doth that face of thine which resembleth the blue lotus and is graced 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed son of Pakasasana said unto Krishna. 'Go, and comfort thy sister Subhadra with her daughter-in-law. And, O Madhava, let also that daughter-in-law, and her companions, be comforted by thee; O lord, comfort them with soothing words that are again fraught with truth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कृष्णं महाबाहुरब्रवीत् पाकशासनिः।  
@@ -231,6 +256,13 @@ Alas, how doth that face of thine which resembleth the blue lotus and is graced 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Vasudeva, with a cheerless heart, wending to Arjuna's abode, began to comfort his sorrowing sister afflicted with grief on account of the death of her son.'
+
+"Vasudeva said, 'O lady of Vrishni's race, do not grieve, with thy daughter-in-law, for thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +289,11 @@ Alas, how doth that face of thine which resembleth the blue lotus and is graced 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+G timid one, all creatures have but one end ordained by Time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा शोकं कुरु वार्ष्णेयि कुमारं प्रति सस्नुषा।  
@@ -276,6 +313,11 @@ _भगवान् श्रीकृष्ण बोले—_ वृष्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The end thy son hath met with-that becometh a hero of proud lineage, especially who is a Kshatriya. Do not, therefore, grieve. By good luck it is that mighty car-warrior of great wisdom, of prowess equal to that of his father, hath, after the Kshatriya custom, met with an end that is coveted by heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +359,11 @@ _भगवान् श्रीकृष्ण बोले—_ वृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having vanquished numberless foes and despatched them unto Yama's presence, he hath himself repaired to those eternal regions, that grant the fruition of every wish, and that are for the righteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा सुबहुशः शत्रून् प्रेषयित्वा च मृत्यवे।  
@@ -336,6 +383,11 @@ _भगवान् श्रीकृष्ण बोले—_ वृष्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son hath attained that end which the righteous attain by penance, by Brahmacharya, by knowledge of the scriptures, and by wisdom. The mother of a hero, the wife of a hero, the daughter of a hero, and a kinsman of heroes, O amiable one, grieve not thou for thy son who hath obtained the supreme end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,9 +409,9 @@ _भगवान् श्रीकृष्ण बोले—_ वृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–24)</summary>
+<details><summary>Ganguli</summary>
 
-By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O lord, and all the Panchalas, for thy protectors?
+The wretched ruler of the Sindhus, O beautiful lady, that murderer of a child, that perpetrator of a sinful act, shall, with his friends and kinsmen, obtain the fruit of this arrogance of his on the expiry of this night.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +435,11 @@ By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even if he enters the abode of Indra himself he will not escape from the hands of Partha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +475,11 @@ By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tomorrow thou shalt hear that the head of the Sindhus hath, in battle, been cut off from his trunk to roll on the outskirts of Samantapanchaka!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +521,11 @@ By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dispel thy sorrow, and do not grieve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढोरस्को महाबाहुरनिवर्ती रथप्रणुत् ।  
@@ -499,6 +566,11 @@ By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Keeping the duties of a Kshatriya before him, thy brave son hath attained the end of the righteous, that end, viz., which we here expect to obtain as also others that bear arms as a profession. Of broad chest, mighty arms, unreturning, a crusher of car-warriors, thy son, O beautiful lady, hath gone to heaven. Drive away this fever (of thy heart). Obedient to his sires and maternal relations, that heroic and mighty car-warriors of great prowess hath fallen a prey to death, after having slain thousands of foes comfort thy-daughter-in-law, O queen! Do not grieve too much, O Kshatriya lady! Drive away thy grief, O daughter, as thou shalt hear such agreeable news on the morrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्वासय स्नुषां राज्ञि मा शुचः क्षत्रिये भृशम्।  
@@ -525,9 +597,9 @@ By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 25–26)</summary>
+<details><summary>Ganguli</summary>
 
-Oh son, O sinless one, I am not yet gratified with looking at thee.
+That which Partha hath vowed must be accomplished. It cannot be otherwise. That which is sought to be done by thy husband can never remain unaccomplished.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +623,11 @@ Oh son, O sinless one, I am not yet gratified with looking at thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even if all human beings and snakes and Pisachas and all the wanderers of the night and birds, and all the gods and the Asuras, help the ruler of the Sindhus on the field of battle; he shall still, with them, cease to exist tomorrow.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

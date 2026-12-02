@@ -31,7 +31,7 @@ title_full = "031 कौरव-पाण्डव-सेनाओंका घ�
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'Vrikodara, however, could not brook that slaughter of his army.
+"Dhritarashtra said, 'When those divisions (of mine), O Sanjaya, were broken and routed, and all of you retreated quickly from the field, what became the state of your minds?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +58,13 @@ _धृतराष्ट्रने पूछा—_ संजय! पाण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rallying of ranks when broken and flying away without beholding a spot whereon to stand, is always exceedingly difficult. Tell me all about it, O Sanjaya!'
+
+"Sanjaya said, [Although thy troops were broken], yet, O monarch, many foremost of heroes in the world, inspired by the desire of doing good to thy son and of maintaining their own reputation, followed Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,7 +115,7 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 
 <details><summary>Ganguli</summary>
 
-He struck Valhika with sixty and Karna with ten arrows. Drona then, desirous of slaying Bhima, quickly struck the latter, in his very vitals, many straight and whetted shafts of keen edge. Desirous again of allowing no time, he once more struck him with, six and twenty shafts whose touch resembled that of fire and which were all like snakes of virulent poison. Then Karna pierced him with a dozen shafts, and Aswatthaman with seven, and king Duryodhana also with six. The mighty Bhimasena, in return, pierced them all. He struck Drona with fifty shafts, and Karna with ten.
+In that dreadful pass, they fearlessly followed their commander, achieving meritorious feats against the Pandava troops with weapons upraised, and Yudhishthira within accessible distance. Taking advantage of an error of Bhimasena of great energy and of heroic Satyaki and Dhrishtadyumna, O monarch, the Kuru leaders fell upon the Pandava Army.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +153,11 @@ He struck Valhika with sixty and Karna with ten arrows. Drona then, desirous of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Panchalas urged their troops, saying, 'Drona, Drona!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं द्रोणमिति क्रूराः पञ्चालाः समचोदयन्।  
@@ -168,7 +180,7 @@ He struck Valhika with sixty and Karna with ten arrows. Drona then, desirous of 
 
 <details><summary>Ganguli</summary>
 
-And piercing Duryodhana with a dozen shafts, and Drona with eight, he engaged in that battle uttering a loud shout.
+Thy sons, however, urged all the Kurus, saying, 'Let not Drona be slain. Let not Drona be slain!' One side saying, 'Slay Drona', 'Slay Drona,' and the other saying, 'Let not Drona be slain, 'Let not Drona be slain,' the Kurus and the Pandavas seemed to gamble, making Drona their stake.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +202,11 @@ And piercing Duryodhana with a dozen shafts, and Drona with eight, he engaged in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhrishtadyumna, the prince of the Panchalas, proceeded to the side of all those Panchala car-warriors whom Drona sought to crush.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +273,11 @@ And piercing Duryodhana with a dozen shafts, and Drona with eight, he engaged in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus no rule was observed as to the antagonist one night select for battling with him. The strife became dreadful. Heroes encountered heroes, uttering loud shouts Their foes could not make the Pandavas tremble. On the other hand, recollecting all their woes, the latter made the ranks of their enemies tremble. Though possessed of modesty, yet excited with rage and vindictiveness, and urged by energy and might, they approached that dreadful battle, reckless of their very lives for slaying Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वमर्षवशं प्राप्ता ह्रीमन्तः सत्त्वचोदिताः।  
@@ -301,6 +323,11 @@ And piercing Duryodhana with a dozen shafts, and Drona with eight, he engaged in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That encounter of heroes of immeasurable energy, sporting in fierce battle making life itself the stake, resembled the collision of iron against adamant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु स्मरन्ति संग्राममपि वृद्धास्तथाविधम्।  
@@ -343,7 +370,7 @@ And piercing Duryodhana with a dozen shafts, and Drona with eight, he engaged in
 
 <details><summary>Ganguli</summary>
 
-In that encounter in which the warriors fought reckless of their lives and in which death was easy of attainment, Ajatasattru despatched many warriors, urging them to rescue Bhima.
+The oldest men even could not recollect whether they had seen or heard of a battle as fierce as that which took place on this occasion.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +413,11 @@ In that encounter in which the warriors fought reckless of their lives and in wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The earth in that encounter, marked with great carnage and afflicted with the weight of that vast host, began to tremble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु प्रमथ्यमानेषु द्रोणेनाद्भुतकर्मणा ।  
@@ -405,11 +437,6 @@ In that encounter in which the warriors fought reckless of their lives and in wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Those heroes of immeasurable energy, viz., the two son of Madri and Pandu, and others headed by Yuyudhana, quickly proceeded to Bhimasena's side. And those bulls among men, filled with rage and uniting together, advanced to battle, desirous of breaking the army of Drona that was protected by many foremost of bowmen. Indeed, those great car-warriors of mighty energy, viz., Bhima and others, fell furiously upon Drona's host.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,7 +460,7 @@ Those heroes of immeasurable energy, viz., the two son of Madri and Pandu, and o
 
 <details><summary>Ganguli</summary>
 
-Drona, however, that foremost of car-warriors, received without any anxiety, all those mighty car-warriors, of great strength,--those heroes accomplished in battle.
+The awful noise made by the Kuru army agitated and tossed by the foe, paralysing the very welkin, penetrated into the midst of even the Pandava host.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,7 +485,11 @@ Drona, however, that foremost of car-warriors, received without any anxiety, all
 
 <details><summary>Ganguli</summary>
 
-Disregarding their kingdoms and casting off all fear of death, the warriors of thy army proceeded against the Pandavas.
+Then Drona, coming upon the Pandava divisions by thousands, and careering over the field, broke them by means of his whetted shafts. When these were being thus crushed by Drona of wonderful achievements, Dhrishtadyumna, the generalissimo of the Pandava host, filled with rage himself checked Drona. The encounter that we beheld between Drona and the prince of the Panchalas was highly wonderful. It is my firm conviction that it has no parallel. [^g7_7_29_2_n1] [^g7_7_29_2_n2]
+
+[^g7_7_29_2_n1]: The Bengal reading Samprapte is vicious. The Bombay reading Sambhrante is evidently correct.
+
+[^g7_7_29_2_n2]: I render 5 a little freely, and expand it slightly to make the sense clear.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +512,11 @@ Disregarding their kingdoms and casting off all fear of death, the warriors of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Nila, resembling a veritable fire, his arrows constituting its sparks and his bow its flame, began to consume the Kuru ranks, like a conflagration consuming heaps of dry grass. The valiant son of Drona, who from before had been desirous of an encounter with him, smilingly addressed Nila as the latter came consuming the troops, and said unto him these polite words, 'O Nila, what dost thou gain by consuming so many common soldiers with thy arrowy flames?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नील किं बहुभिर्दग्धैस्तव योधैः शरार्चिषा।  
@@ -501,11 +537,6 @@ Disregarding their kingdoms and casting off all fear of death, the warriors of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Horsemen encountered horsemen, and car-warriors encountered car-warriors.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पद्मनिकराकारं पद्मपत्रनिभेक्षणम् ।  
@@ -525,6 +556,11 @@ Horsemen encountered horsemen, and car-warriors encountered car-warriors.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fight with my unaided self, and filled with rage, strike me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,7 +590,7 @@ Horsemen encountered horsemen, and car-warriors encountered car-warriors.
 
 <details><summary>Ganguli</summary>
 
-The battle proceeded, darts against darts, swords against swords, axes against axes. A fierce encounter with swords took place, producing a terrible carnage.
+Thus addressed, Nila, the brightness of whose face resembled the splendour of a full-blown lotus, pierced Aswatthaman, whose body resembled an assemblage of lotuses and whose eyes were like lotus-petals with his shafts. Deeply and suddenly pierced by Nila, Drona's son with three broad-headed arrows, cut off his antagonist's bow and standard and umbrella. Quickly jumping down from his car, Nila, then, with a shield and an excellent sword, desired to sever from Aswatthaman's trunk his head like a bird (bearing away its prey in its talons). Drona's son, however, O sinless one, by means of a bearded arrow, cut off, from his antagonist's trunk, his head graced with a beautiful nose and decked with excellent ear-rings, and which rested on elevated shoulders. That hero, then, the brightness of whose face resembled the splendour of the full moon and whose eyes were like lotus-petals, whose stature was tall, and complexion like that of the lotus, thus slain, fell down on the earth. The Pandava host then, filled with great grief, began to tremble, when the Preceptor's son thus slew Nila of blazing energy.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,11 +633,6 @@ The battle proceeded, darts against darts, swords against swords, axes against a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And in consequence of the collision of elephants against elephants the battle became furious.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पूर्णचन्द्राभमुखः पद्मपत्रनिभेक्षणः ।  
@@ -642,11 +673,6 @@ And in consequence of the collision of elephants against elephants the battle be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Some fell down from the backs of elephants, and some from the backs of steeds, with heads downwards.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयंश्च ते सर्वे पाण्डवानां महारथाः।  
@@ -669,9 +695,9 @@ Some fell down from the backs of elephants, and some from the backs of steeds, w
 
 <details><summary>Ganguli</summary>
 
-And others, O sire, fell down from cars, pierced with arrows. In that fierce press, as some one fell down deprived of armour, an elephant might be seen attacking him in the chest and crushing his head. Elsewhere might be seen elephants crushing numbers of men fallen down on the field. And many elephants, piercing the earth with their tusks (as they fell down), were seen to tear therewith large bodies of men. Many elephants, again, with arrows sticking to their trunks, wandered over the field, tearing and crushing men by hundreds. And some elephants were seen pressing down into the earth fallen warriors and steeds and elephants cased in armour of black iron, as if these were only thick reeds.
+The great car-warriors of the Pandavas, O sire, all thought, 'Alas, how would Indra's son (Arjuna) be able to rescue us from the foe, when that mighty warrior is engaged on the southern part of the field in slaughtering the remnant of the Samsaptakas and the Narayana force?'" [^g7_7_29_3_n1]
 
-Many kings, graced with modesty, their hour having come, laid themselves down (for the last sleep) on painful beds, overlaid with vultures' feathers. Advancing to battle on his car, sire slew son; and son also, through madness all losing regard, approached-sire in battle.
+[^g7_7_29_3_n1]: The Bengal reading Purvabhilashi is better than Purvabhilbhashi. Between Nila and Aswatthaman existed a rivalry since some time.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

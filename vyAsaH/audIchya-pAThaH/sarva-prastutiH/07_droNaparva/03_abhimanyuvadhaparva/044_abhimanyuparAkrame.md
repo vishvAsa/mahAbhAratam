@@ -29,6 +29,11 @@ title_full = "044 अभिमन्युका पराक्रम और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When the ruler of the Sindhus checked the Pandavas, desirous of success, the battle that took place then between thy troops and the enemy became awful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवेन निरुद्धेषु जयगृद्धिषु पाण्डुषु।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The invincible son of Arjuna, of sure aim and mighty energy, having penetrated in the (Kaurava) array agitated it like a Makara agitating the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्याथार्जुनिः सेनां सत्यसंधो दुरासदः।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Against that chastiser of foes then, viz., the son of Subhadra, who was thus agitating the hostile host with his arrowy showers, the principal warriors of the Kaurava army rushed, each according to his rank and precedence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The clash between them of immeasurable energy, scattering their arrowy showers with great force, on the one side and Abhimanyu alone on the other, became awful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तस्य च सम्मर्दो दारुणः समपद्यत।  
@@ -119,6 +139,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son, of Arjuna, encompassed on all sides by those enemies with crowds of cars, slew the charioteer of Vrishasena and also cut off his bow. And the mighty Abhimanyu then pierced Vrishasena's steeds with his straight shafts, upon which those coursers, with the speed of the wind, bore Vrishasena away from the battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Utilizing that opportunity, Abhimanyu's charioteer freed his car from that press by taking it away to another part of the field. Those numerous car-warriors then, (beholding this feat) were filled with joy and exclaimed, 'Excellent! Excellent!' Seeing the lion-like Abhimanyu angrily slaying the foe with his shafts and advancing from a distance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनान्तरेणाभिमन्योर्यन्तापासारयद् रथम् ।  
@@ -179,6 +209,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasatiya, proceeding towards him quickly fell upon him with great force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The latter pierced Abhimanyu with sixty shafts of golden wings and addressing him, said, 'As long as I am alive, thou shalt not escape with life.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिमन्युं शरैःषष्ट्या रुक्मपुङ्खैरवाकिरत् ।  
@@ -219,6 +259,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cased though he was in an iron coat of mail, the son of Subhadra pierced him in the chest with a far-reaching shaft.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +285,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Vasatiya fell down on the earth, deprived of life. Beholding Vasatiya slain, many bulls among Kshatriyas became filled with wrath, and surrounded thy grandson, O king, from a desire of slaying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसातीयं हतं दृष्ट्वा क्रुद्धाः क्षत्रियपुङ्गवाः।  
@@ -260,6 +310,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They approached him, stretching their countless bows of diverse kinds, and the battle then that took place between the son of Subhadra and his foes was exceedingly fierce.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्फारयन्तश्चापानि नानारूपाण्यनेकशः ।  
@@ -279,6 +334,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the son of Phalguni, filled with wrath, cut off their arrows and bows, and diverse limbs of their bodies, and their heads decked with ear-rings and floral garlands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +396,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And arms were seen lopped off, that were adorned with various ornaments of gold, and that Still held scimitars and spiked maces and battle-axes and the fingers of which were still cased in leathern gloves. [And the earth became strewn] with floral wreaths and ornaments and cloths, with fallen standards, with coats of mail and shields and golden chains and diadems and umbrellas and yak-tails; with Upashkaras and Adhishthanas, and Dandakas, and Vandhuras with crushed Akshas, broken wheels, and yokes, numbering thousands, with Anukarashas, and banners, and charioteers, and steeds; as also with broken cars, and elephants, and steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रग्भिराभरणैर्वस्त्रैः पातितैश्च महाभुजैः ।  
@@ -369,6 +434,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The field of battle, strewn with slain Kshatriyas endued (while living) with great heroism,--rulers of diverse realms, inspired with desire of victory,--presented a fearful sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +480,11 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Abhimanyu angrily careered over the field of battle in all directions, his very form became invisible. Only his coat of mail, decked with gold, his ornaments, and bow and shafts, could be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनं यद्यदस्यासीद् वर्म चाभरणानि च।  
@@ -435,6 +510,15 @@ _संजय कहते हैं—_ राजन्! विजयकी अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, while he slew the hostile warriors by means of his shafts, staying in their midst like the sun himself in his blazing effulgence, none could gaze at him with his eyes.'" [^g7_7_42_1_n1] [^g7_7_42_1_n2]
+
+[^g7_7_42_1_n1]: These words occur in 17 lower down.
+
+[^g7_7_42_1_n2]: 'These are limbs of cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

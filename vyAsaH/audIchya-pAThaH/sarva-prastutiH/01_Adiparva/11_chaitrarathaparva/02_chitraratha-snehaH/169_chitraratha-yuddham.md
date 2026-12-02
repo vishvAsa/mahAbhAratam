@@ -47,6 +47,13 @@ title_full = "169 पाण्डवोंकी पंचाल-यात्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"Vaisampayana said, 'After Vyasa had gone away, those bulls among men, the Pandavas, saluted the Brahmana and bade him farewell, and proceeded (towards Panchala) with joyous hearts and with their mother walking before them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते भगवति व्यासे पाण्डवा हृष्टमानसाः।  
@@ -71,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those slayers of all foes, in order to reach their destination, proceeded in a due northerly direction, walking day and night till they reached a sacred shrine of Siva with the crescent mark on his brow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,11 +743,6 @@ Then Dhananjaya, the son of Pandu, wielding a good shield and the torch he held 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I think, O Gandharva, that ye are superior (in prowess) to men; therefore shall I fight with thee, using celestial weapons and not with any crooked means.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभीषिका वै गन्धर्व नास्त्रज्ञेषु प्रयुज्यते।  
@@ -780,6 +787,11 @@ _अर्जुनने कहा—_ गन्धर्व! जो अस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, O Gandharva, that ye are superior (in prowess) to men; therefore shall I fight with thee, using celestial weapons and not with any crooked means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,7 +861,7 @@ This fiery weapon (that I shall hurl at thee), Vrihaspati the revered preceptor 
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'Saying these words, the Pandava wrathfully hurled at the Gandharva that blazing weapon made of fire which burnt the Gandharva's chariot in a trice. Deprived of consciousness by the force of that weapon, the mighty Gandharva was falling, head downward, from his chariot. Dhananjaya seized him by the hair of his head adorned with garlands of flowers and thus dragged the unconscious Gandharva towards his brothers. Beholding this, that Gandharva's wife Kumbhinasi, desirous of saving her husband, ran towards Yudhishthira and sought his protection.
+"Vaisampayana continued, 'Saying these words, the Pandava wrathfully hurled at the Gandharva that blazing weapon made of fire which burnt the Gandharva's chariot in a trice. Deprived of consciousness by the force of that weapon, the mighty Gandharva was falling, head downward, from his chariot. Dhananjaya seized him by the hair of his head adorned with garlands of flowers and thus dragged the unconscious Gandharva towards his brothers.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -908,7 +920,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-The Gandharvi said, 'O exalted one, extend to me thy protection! O, set my husband free! O lord, I am Kumbhinasi by name, the wife of this Gandharva, who seeketh thy protection!'
+Beholding this, that Gandharva's wife Kumbhinasi, desirous of saving her husband, ran towards Yudhishthira and sought his protection. The Gandharvi said, 'O exalted one, extend to me thy protection! O, set my husband free! O lord, I am Kumbhinasi by name, the wife of this Gandharva, who seeketh thy protection!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1067,11 +1079,6 @@ In name alone, O friend, I should not be boastful when my pride in my strength h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-My excellent and variegated chariot hath been burnt by means of thy fiery weapon.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राग्निना विचित्रोऽयं दग्धो मे रथ उत्तमः।  
@@ -1091,6 +1098,11 @@ My excellent and variegated chariot hath been burnt by means of thy fiery weapon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My excellent and variegated chariot hath been burnt by means of thy fiery weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,7 +1206,7 @@ The science of producing illusions that I have spoken of was formerly obtained b
 
 <details><summary>Ganguli</summary>
 
-Communicated by my preceptor, that science, having come unto me who am without energy, is gradually becoming fruitless. I have spoken to thee about its origin and transmission.
+Communicated by my preceptor, that science, having come unto me who am without energy, is gradually becoming fruitless.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1229,7 +1241,7 @@ Communicated by my preceptor, that science, having come unto me who am without e
 
 <details><summary>Ganguli</summary>
 
-Listen now to its power!
+I have spoken to thee about its origin and transmission. Listen now to its power!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1319,7 +1331,7 @@ O best of men, I intend to give thee and each of thy brothers a hundred steeds b
 
 <details><summary>Ganguli</summary>
 
-Of celestial colour and endued with the speed of the mind, those horses are employed in bearing the celestial, and the Gandharvas. They may be lean-fleshed but they tire not, nor doth their speed suffer on that account. In days of yore the thunderbolt was created for the chief of the celestials in order that he might slay (the Asura) Vritra with it.
+Of celestial colour and endued with the speed of the mind, those horses are employed in bearing the celestial, and the Gandharvas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1354,7 +1366,7 @@ Of celestial colour and endued with the speed of the mind, those horses are empl
 
 <details><summary>Ganguli</summary>
 
-But hurled at Vritra's head it broke in a thousand pieces.
+They may be lean-fleshed but they tire not, nor doth their speed suffer on that account. In days of yore the thunderbolt was created for the chief of the celestials in order that he might slay (the Asura) Vritra with it. But hurled at Vritra's head it broke in a thousand pieces.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1419,7 +1431,7 @@ The celestials worship with reverence those fragments of the thunderbolt. That w
 
 <details><summary>Ganguli</summary>
 
-The hand of the Brahmana with which he poureth libations on the sacrificial fire, the chariot upon which the Kshatriya fighteth, the charity of the Vaisya, and the service of the Sudra rendered unto the three other classes, are all fragments of the thunderbolt. It hath been said that horses, forming as they do a portion of the Kshatriya's chariot, are, on that account, unslayable.
+The hand of the Brahmana with which he poureth libations on the sacrificial fire, the chariot upon which the Kshatriya fighteth, the charity of the Vaisya, and the service of the Sudra rendered unto the three other classes, are all fragments of the thunderbolt.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1454,7 +1466,7 @@ The hand of the Brahmana with which he poureth libations on the sacrificial fire
 
 <details><summary>Ganguli</summary>
 
-Again horses which form a portion of the Kshatriya's chariot, are the offspring of Vadava.
+It hath been said that horses, forming as they do a portion of the Kshatriya's chariot, are, on that account, unslayable. Again horses which form a portion of the Kshatriya's chariot, are the offspring of Vadava.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1491,8 +1503,6 @@ Again horses which form a portion of the Kshatriya's chariot, are the offspring 
 <details><summary>Ganguli</summary>
 
 Those amongst them that are born in the region of the Gandharvas can go everywhere and assume any hue and speed at the will of their owners. These horses of mine that I give thee will always gratify thy wishes."
-
-"On hearing these words of the Gandharva, Arjuna said, 'O Gandharva, if from satisfaction for having obtained thy life at my hands in a situation of danger, thou givest me thy science, and these horses, I would not accept thy gift.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1527,7 +1537,7 @@ Those amongst them that are born in the region of the Gandharvas can go everywhe
 
 <details><summary>Ganguli</summary>
 
-The Gandharva replied, saying, 'A meeting with an illustrious person is ever a source of gratification; besides thou hast given me my life.
+"On hearing these words of the Gandharva, Arjuna said, 'O Gandharva, if from satisfaction for having obtained thy life at my hands in a situation of danger, thou givest me thy science, and these horses, I would not accept thy gift.' The Gandharva replied, saying, 'A meeting with an illustrious person is ever a source of gratification; besides thou hast given me my life.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1668,8 +1678,6 @@ _अर्जुनने कहा—_ ठीक है, मैं यह अ�
 <details><summary>Ganguli</summary>
 
 Chastisers of foes that we are and virtuous and conversant with the Vedas, tell us, O Gandharva, why in travelling in the night-time we have been censured by thee.'
-
-"The Gandharva said, 'Ye are without wives (though ye have completed the period of study). Ye are without a particular Asrama (mode of life).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1696,11 +1704,6 @@ Chastisers of foes that we are and virtuous and conversant with the Vedas, tell 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Lastly, ye are out without a Brahmana walking before, therefore, ye sons of Pandu, ye have been censured by me.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1733,7 +1736,7 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>Ganguli</summary>
 
-The Yakshas, Rakshasas, Gandharvas, Pisachas, Uragas and Danavas, are possessed of wisdom and intelligence, and acquainted with the history of the Kuru race.
+"The Gandharva said, 'Ye are without wives (though ye have completed the period of study). Ye are without a particular Asrama (mode of life). Lastly, ye are out without a Brahmana walking before, therefore, ye sons of Pandu, ye have been censured by me. The Yakshas, Rakshasas, Gandharvas, Pisachas, Uragas and Danavas, are possessed of wisdom and intelligence, and acquainted with the history of the Kuru race.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2142,7 +2145,7 @@ O child of Tapati, men should therefore, ever employ learned priests possessing 
 
 <details><summary>Ganguli</summary>
 
-That Brahmana is worthy of being the king's priest who is learned in the Vedas and the six branches thereof, who is pure and truthful, who is of virtuous soul and possessed of self-command. The monarch becometh ever victorious and finally earneth heaven who hath for his priest a Brahmana conversant with the rules of morality, who is a master of words, and is pure and of good behaviour.
+That Brahmana is worthy of being the king's priest who is learned in the Vedas and the six branches thereof, who is pure and truthful, who is of virtuous soul and possessed of self-command.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2192,7 +2195,7 @@ That Brahmana is worthy of being the king's priest who is learned in the Vedas a
 
 <details><summary>Ganguli</summary>
 
-The king should always select an accomplished priest in order to acquire what he hath not and protect what he hath. He who desireth his own prosperity should ever be guided by his priest, for he may then obtain ever the whole earth surrounded by her belt of seas.
+The monarch becometh ever victorious and finally earneth heaven who hath for his priest a Brahmana conversant with the rules of morality, who is a master of words, and is pure and of good behaviour. The king should always select an accomplished priest in order to acquire what he hath not and protect what he hath. He who desireth his own prosperity should ever be guided by his priest, for he may then obtain ever the whole earth surrounded by her belt of seas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -492,7 +492,7 @@ Then Dhananjaya, filled with amazement, (and) with hair standing on end, bowing 
 
 [^g6_6_35_3_n2]: Pra-vibhaktam-anekadha (divided diversely) is an adjective of Jagat. See Sreedhara. Both Mr. Davies and Telang seem to take it as a predicate in contra-distinction to Ekastham. This is scarcely correct.
 
-"Arjuna said, 'I behold all the gods, O God, as also all the varied hosts of creatures, (and) Brahman seated on (his) lotus seat, and all the Rishis and the celestial snakes. I behold Thee with innumerable arms, stomachs, mouths, (and) eyes, on every side, O thou of infinite forms. Neither end nor middle, nor also beginning of thine do I behold, O Lord of the universe, O thou of universal form. Bearing (thy) diadem, mace, and discus, a mass of energy, glowing on all sides, do I behold thee that art hard to look at, endued on all sides with the effulgence of the blazing fire or the Sun, (and) immeasurable. Thou art indestructible, (and) the Supreme object of this universe. Thou art without decay, the guardian of eternal virtue. I regard thee to be the eternal (male) Being. I behold thee to be without beginning, mean, end, to be of infinite prowess, of innumerable arms, having the Sun and the Moon for thy eyes, the blazing fire for thy mouth, and heating this universe with energy of thy own.
+"Arjuna said, 'I behold all the gods, O God, as also all the varied hosts of creatures, (and) Brahman seated on (his) lotus seat, and all the Rishis and the celestial snakes. I behold Thee with innumerable arms, stomachs, mouths, (and) eyes, on every side, O thou of infinite forms.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,7 +565,7 @@ _अर्जुन बोले—_ हे देव! मैं आपके �
 
 <details><summary>Ganguli</summary>
 
-For the space betwixt heaven and earth is pervaded by Thee alone, as also all the points of the horizon.
+Neither end nor middle, nor also beginning of thine do I behold, O Lord of the universe, O thou of universal form. Bearing (thy) diadem, mace, and discus, a mass of energy, glowing on all sides, do I behold thee that art hard to look at, endued on all sides with the effulgence of the blazing fire or the Sun, (and) immeasurable. Thou art indestructible, (and) the Supreme object of this universe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -652,7 +652,7 @@ _त्वमव्ययः शाश्वतधर्मगोप्ता_ �
 
 <details><summary>Ganguli</summary>
 
-At sight of this marvellous and fierce form of thine, O Supreme Soul, the triple world trembleth.
+Thou art without decay, the guardian of eternal virtue. I regard thee to be the eternal (male) Being. I behold thee to be without beginning, mean, end, to be of infinite prowess, of innumerable arms, having the Sun and the Moon for thy eyes, the blazing fire for thy mouth, and heating this universe with energy of thy own.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,7 +718,7 @@ _अनादिमध्यान्तमनन्तवीर्य_ ६ ७_
 
 <details><summary>Ganguli</summary>
 
-For these hosts of gods are entering thee.
+For the space betwixt heaven and earth is pervaded by Thee alone, as also all the points of the horizon. At sight of this marvellous and fierce form of thine, O Supreme Soul, the triple world trembleth. For these hosts of gods are entering thee.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,7 +820,7 @@ _गन्धर्वयक्षासुरसिद्धसंघा_ ५
 
 <details><summary>Ganguli</summary>
 
-The Rudras, the Adityas, the Vasus, they that (called) the Siddhas, the Viswas, the Aswins, the Maruts, also the Ushmapas, the Gandharvas, the Yakshas, the Asuras, the hosts of Siddhyas, behold Thee and are all amazed. Beholding Thy mighty form with many mouths and eyes, O mighty-armed one, with innumerable arms, thighs and feet, many stomachs, (and) terrible in consequence of many tusks, all creatures are frightened and I also. Indeed, touching the very skies, of blazing radiance, many-hued, mouth wide-open, with eyes that are blazing and large, beholding thee, O Vishnu, with (my) inner soul trembling (in fright), I can no longer command courage and peace of mind. Beholding thy mouths that are terrible in consequence of (their) tusks, and that are fierce (as the all-destroying fire at the end of the Yuga), I cannot recognise the points of the horizon nor can I command peace of mind. Be gracious, O God of gods, O thou that art the refuge of the Universe. And all these sons of Dhritarashtra, together with the hosts of kings, and Bhishma, and Drona, and also this Suta's son (Karna), accompanied by even the principal warriors of our side, are quickly entering thy terrible mouths rendered fierce by thy tusks. Some, with their heads crushed, are seen striking at the interstices of (thy) teeth. As many currents of water flowing through different channels roll rapidly towards the ocean, so these heroes of the world of men enter thy mouths that flame all around. As moths with increasing speed rush for (their own) destruction to the blazing fire, so also do (these) people, with unceasing speed, enter thy mouths for (their) destruction.
+The Rudras, the Adityas, the Vasus, they that (called) the Siddhas, the Viswas, the Aswins, the Maruts, also the Ushmapas, the Gandharvas, the Yakshas, the Asuras, the hosts of Siddhyas, behold Thee and are all amazed. Beholding Thy mighty form with many mouths and eyes, O mighty-armed one, with innumerable arms, thighs and feet, many stomachs, (and) terrible in consequence of many tusks, all creatures are frightened and I also. Indeed, touching the very skies, of blazing radiance, many-hued, mouth wide-open, with eyes that are blazing and large, beholding thee, O Vishnu, with (my) inner soul trembling (in fright), I can no longer command courage and peace of mind.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -856,11 +856,6 @@ _गन्धर्वयक्षासुरसिद्धसंघा_ ५
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Swallowing all these men from every side, thou lickest them with thy flaming mouths. Filling the whole universe with (thy) energy, thy fierce splendours, O Vishnu, are heating (everything). Tell me who thou art of (such) fierce form.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपं महत् ते बहुवक्त्रनेत्रं  
@@ -891,11 +886,7 @@ Swallowing all these men from every side, thou lickest them with thy flaming mou
 
 <details><summary>Ganguli</summary>
 
-I bow to thee, O chief of the gods, be gracious to me. I desire to know thee that art the Primeval One, I do not understand thy action.' [^g6_6_35_4_n1] [^g6_6_35_4_n2]
-
-[^g6_6_35_4_n1]: Verse 21 is read differently. For Twam Surasangha, some texts read twa-Asurasanghas. Then again for Stuvanti in the second line some read Vikshate.
-
-[^g6_6_35_4_n2]: Pravritti is explained by both Sankara and Sreedhara as Chesta, i.e., movements or acts. Mr. Davies is, I think, not correct in taking it to mean "evolved or developed form."
+Beholding thy mouths that are terrible in consequence of (their) tusks, and that are fierce (as the all-destroying fire at the end of the Yuga), I cannot recognise the points of the horizon nor can I command peace of mind.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -939,7 +930,7 @@ _धृतिं न विन्दामि शमं च विष्णो_ 
 
 <details><summary>Ganguli</summary>
 
-The Holy One said, "I am Death, the destroyer of the worlds, fully developed. I am now engaged in slaying the race of men. Without thee all these warriors standing in the different divisions shall cease to be. Wherefore, arise, gain glory, (and) vanquishing the foe, enjoy (this) swelling kingdom.
+Be gracious, O God of gods, O thou that art the refuge of the Universe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -985,7 +976,7 @@ _भीष्मो द्रोणः सूतपुत्रस्तथा�
 
 <details><summary>Ganguli</summary>
 
-By me have all these been already slain. Be only (my) instrument.
+And all these sons of Dhritarashtra, together with the hosts of kings, and Bhishma, and Drona, and also this Suta's son (Karna), accompanied by even the principal warriors of our side, are quickly entering thy terrible mouths rendered fierce by thy tusks. Some, with their heads crushed, are seen striking at the interstices of (thy) teeth. As many currents of water flowing through different channels roll rapidly towards the ocean, so these heroes of the world of men enter thy mouths that flame all around. As moths with increasing speed rush for (their own) destruction to the blazing fire, so also do (these) people, with unceasing speed, enter thy mouths for (their) destruction. Swallowing all these men from every side, thou lickest them with thy flaming mouths. Filling the whole universe with (thy) energy, thy fierce splendours, O Vishnu, are heating (everything).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1025,7 +1016,13 @@ _भीष्मो द्रोणः सूतपुत्रस्तथा�
 
 <details><summary>Ganguli</summary>
 
-O thou that can'st draw the bow with (even) the left hand.
+Tell me who thou art of (such) fierce form. I bow to thee, O chief of the gods, be gracious to me. I desire to know thee that art the Primeval One, I do not understand thy action.' [^g6_6_35_4_n1] [^g6_6_35_4_n2]
+
+[^g6_6_35_4_n1]: Verse 21 is read differently. For Twam Surasangha, some texts read twa-Asurasanghas. Then again for Stuvanti in the second line some read Vikshate.
+
+[^g6_6_35_4_n2]: Pravritti is explained by both Sankara and Sreedhara as Chesta, i.e., movements or acts. Mr. Davies is, I think, not correct in taking it to mean "evolved or developed form."
+
+The Holy One said, "I am Death, the destroyer of the worlds, fully developed. I am now engaged in slaying the race of men. Without thee all these warriors standing in the different divisions shall cease to be. Wherefore, arise, gain glory, (and) vanquishing the foe, enjoy (this) swelling kingdom. By me have all these been already slain. Be only (my) instrument. O thou that can'st draw the bow with (even) the left hand.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1348,7 +1345,7 @@ _संजय बोले—_ केशव भगवान्‌के इस �
 
 <details><summary>Ganguli</summary>
 
-Arjuna said, "It is meet, Hrishikesa, that the universe is delighted and charmed in uttering thy praise, and the Rakshasas flee in fear in all directions, and the hosts of the Siddhas bow down (to thee). And why should they not bow down to thee, O Supreme Soul, that are greater than even Brahman (himself), and the primal cause? O thou that art Infinite. O God of the gods, O thou that art the refuge of the universe, thou art indestructible, thou art that which is, and that which is not and that which is beyond (both). Thou art the First God, the ancient (male) Being, thou art the Supreme refuge of this universe. Thou art the Knower, thou art the Object to be known, thou art the highest abode.
+Arjuna said, "It is meet, Hrishikesa, that the universe is delighted and charmed in uttering thy praise, and the Rakshasas flee in fear in all directions, and the hosts of the Siddhas bow down (to thee).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1419,7 +1416,7 @@ _अर्जुन बोले—_ हे अन्तर्यामिन्
 
 <details><summary>Ganguli</summary>
 
-By thee is pervaded this universe, O thou of infinite form.
+And why should they not bow down to thee, O Supreme Soul, that are greater than even Brahman (himself), and the primal cause? O thou that art Infinite. O God of the gods, O thou that art the refuge of the universe, thou art indestructible, thou art that which is, and that which is not and that which is beyond (both). Thou art the First God, the ancient (male) Being, thou art the Supreme refuge of this universe. Thou art the Knower, thou art the Object to be known, thou art the highest abode. By thee is pervaded this universe, O thou of infinite form.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1784,7 +1781,7 @@ _एवंरूपः शक्य अहं नृलोके_ ३
 
 <details><summary>Ganguli</summary>
 
-Except by thee alone, hero of Kuru's race, I cannot be seen in this form in the world of men by any one else, (aided) even by the study of the Vedas and of sacrifices, by gifts, by actions, (or) by the severest austerities. Let no fear be thine, nor perplexity of mind at seeing this awful form of mine.
+Except by thee alone, hero of Kuru's race, I cannot be seen in this form in the world of men by any one else, (aided) even by the study of the Vedas and of sacrifices, by gifts, by actions, (or) by the severest austerities.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1820,7 +1817,7 @@ _एवंरूपः शक्य अहं नृलोके_ ३
 
 <details><summary>Ganguli</summary>
 
-Freed from fear with a joyful heart, thou again see Me assuming that other form.'" [^g6_6_35_8_n1]
+Let no fear be thine, nor perplexity of mind at seeing this awful form of mine. Freed from fear with a joyful heart, thou again see Me assuming that other form.'" [^g6_6_35_8_n1]
 
 [^g6_6_35_8_n1]: Sankara connects Adhyayana with Veda and Yajna. This seems to be right explanation.
 </details>
@@ -1859,14 +1856,6 @@ Freed from fear with a joyful heart, thou again see Me assuming that other form.
 <details><summary>Ganguli</summary>
 
 Sanjaya continued,--"Vasudeva, having said all this to Arjuna, once more showed (him) his own (ordinary) form, and that High-Souled one, assuming once more (his) gentle form, comforted him who had been afflicted."
-
-"Arjuna said, 'Beholding this gentle human form of thine, O Janardana, I have now become of right mind and have come to my normal state.'
-
-"The Holy One said, 'This form of mine which thou hast seen is difficult of being seen. Even the gods are always desirous of becoming spectators of this (my) form. Not by the Vedas, nor by austerities, nor by gifts, nor by sacrifices, can I be seen in this form of mine which thou hast seen. By reverence, however, that is exclusive (in its objects), O Arjuna, I can in this form be known, seen truly, and attained to, O chastiser of foes. He who doth everything for me, who hath me for his supreme object, who is freed from attachment, who is without enmity towards all beings, even he, O Arjuna, cometh to me.'
-
-"Arjuna said, 'Of those worshippers who, constantly devoted, adore thee, and those who (meditate) on thee as the Immutable and Unmanifest, who are best acquainted with devotion.'
-
-"The Holy One said, 'Fixing (their) mind on me, they that constantly adore me, being endued (besides) with the highest faith, are deemed by me to be the most devoted. They, however, who worship the Immutable, the Unmanifest, the All-pervading, the Inconceivable, the Indifferent, the Immutable, the Eternal, who, restraining the entire group of the senses, are equal-minded in respect of all around and are engaged in the good of all creatures, (also) attain to me. The trouble is the greater for those whose minds are fixed on the Unmanifest; for the path to the Unmanifest is hard to find by those that are embodied. They (again) who, reposing all action on me (and) regarding me as their highest object (of attainment), worship me, meditating on me with devotion undirected to anything else, of them whose minds are (thus) fixed on me, I, without delay, become the deliverer from the ocean of (this) mortal world. Fix thy heart on me alone, place thy understanding on me, Hereafter then shalt thou dwell in me.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1887,11 +1876,6 @@ _स्वकं रूपं_ १_ दर्शयामास भूयः।_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-(There is) no doubt (in this).
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1935,7 +1919,9 @@ _दृष्ट्वेदं मानुषं रूपं तव सौम
 
 <details><summary>Ganguli</summary>
 
-If however, thou art unable to fix thy heart steadily on me, then, O Dhananjaya, strive to obtain me by devotion (arising) from continuous application. If thou beest unequal to even (this) continuous application, then let actions performed for me be thy highest aim. Even performing all thy acts for my sake, thou wilt obtain perfection. If even this thou art unable to do, then resorting to devotion in me, (and) subduing thy soul, abandon the fruit of all actions. Knowledge is superior to application (in devotion); meditation is better than knowledge; the abandonment of the fruit of reaction (is better) than meditation, and tranquillity (results) immediately from abandonment.
+"Arjuna said, 'Beholding this gentle human form of thine, O Janardana, I have now become of right mind and have come to my normal state.'
+
+"The Holy One said, 'This form of mine which thou hast seen is difficult of being seen. Even the gods are always desirous of becoming spectators of this (my) form. Not by the Vedas, nor by austerities, nor by gifts, nor by sacrifices, can I be seen in this form of mine which thou hast seen.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1968,11 +1954,6 @@ _सुदुर्दर्शमिदं_ २_ रूपं दृष्ट�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-He who hath no hatred for any creature, who is friendly and compassionate also, who is free from egoism, who hath no vanity, attachment, who is alike in pleasure and pain, who is forgiving, contented, always devoted, of subdued, soul, firm of purpose, with heart and understanding fixed on me, even he is dear to me. He through whom the world is not troubled, (and) who is not troubled by the world, who is free from joy, wrath, fear and anxieties, even he is dear to me.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2029,7 +2010,7 @@ _श्रीभगवान् बोले—_ मेरा जो चतु�
 
 <details><summary>Ganguli</summary>
 
-That devotee of mine who is unconcerned, pure, diligent, unconnected (with worldly objects), and free from distress (of mind), and who renounceth every action (for fruit), even he is dear to me.
+By reverence, however, that is exclusive (in its objects), O Arjuna, I can in this form be known, seen truly, and attained to, O chastiser of foes. He who doth everything for me, who hath me for his supreme object, who is freed from attachment, who is without enmity towards all beings, even he, O Arjuna, cometh to me.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2100,11 +2081,6 @@ _निर्वैरः सर्वभूतेषु_ ५_ यः स मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He who hath no joy, no aversion, who neither grieveth nor desireth, who renounceth both good and evil, (and) who is full of faith in me, even he is dear to me.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोऽनुमन्ता प्राणश्च नरो यानश्च वीर्यवान्॥  
@@ -2162,15 +2138,6 @@ He who hath no joy, no aversion, who neither grieveth nor desireth, who renounce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-He who is alike to friend and foe, as also in honour and dishonour, who is alike in cold and heat, (and pleasure and pain), who is free from attachment, to whom censure and praise are equal, who is taciturn, who is contented with anything that cometh (to him), who is homeless, of steady mind and full of faith, even that man is dear to me. They who resort to this righteousness (leading to) immortality which hath been (already) declared,--those devotees full of faith and regarding me as the highest object (of their acquisition) are the dearest to me.' [^g6_6_36_2_n1] [^g6_6_36_2_n2]
-
-[^g6_6_36_2_n1]: Ata urddham is 'after this,' or 'hereafter on high' as Mr. Davies renders it.
-
-[^g6_6_36_2_n2]: Although the limitation "for fruit" does not occur in the text, yet, it is evident, it should be understood. Krishna does not recommend the total abandonment of actions, but abandonment for their fruit. Mr. Davies renders arambha as "enterprise."
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

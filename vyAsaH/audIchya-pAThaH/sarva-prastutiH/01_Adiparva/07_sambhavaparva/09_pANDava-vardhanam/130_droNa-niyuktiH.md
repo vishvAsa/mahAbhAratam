@@ -41,7 +41,7 @@ title_full = "130 द्रोणका द्रुपदसे तिरस्
 
 (Sambhava Parva continued)
 
-"Vaisampayana said, 'Then, O king, the mighty son of Bharadyaja presented himself before Drupada, and addressing that monarch, said, 'Know me for thy friend.' Thus addressed by his friend, the son of Bharadwaja, with a joyous heart, the lord of the Panchalas was ill-able to bear that speech.
+"Vaisampayana said, 'Desirous of giving his grandsons a superior education, Bhishma was on the look-out for a teacher endued with energy and well-skilled in the science of arms. Deciding, O chief of the Bharatas, that none who was not possessed of great intelligence, none who was not illustrious or a perfect master of the science of arms, none who was not of godlike might, should be the instructor of the Kuru (princes), the son of Ganga, O tiger among men, placed the Pandavas and the Kauravas under the tuition of Bharadwaja's son, the intelligent Drona skilled in all the Vedas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,11 +95,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The king, intoxicated with the pride of wealth, contracted his brows in wrath, and with reddened eyes spake these words unto Drona, 'O Brahmana, thy intelligence is scarcely of a high order, inasmuch as thou sayest unto me, all on a sudden, that thou art my friend!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सक्रोधामर्षजिह्मभ्रूः कषायीकृतलोचनः ।  
@@ -129,11 +124,6 @@ The king, intoxicated with the pride of wealth, contracted his brows in wrath, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O thou of dull apprehension, great kings can never be friends with such luckless and indigent wights as thou! It is true there had been friendship between thee and me before, for we were then both equally circumstanced.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +157,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pleased with the reception given him by the great Bhishma, that foremost of all men skilled in arms, viz., illustrious Drona of world-wide fame, accepted the princes as his pupils.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि राज्ञामुदीर्णानामेवम्भूतैर्नरैः क्वचित्।  
@@ -186,11 +181,6 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-But Time that impaireth everything in its course, impaireth friendship also. In this world, friendship never endureth for ever in any heart. Time weareth it off and anger destroyeth it too.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +206,11 @@ But Time that impaireth everything in its course, impaireth friendship also. In 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona taught them the science of arms in all its branches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,11 +243,6 @@ But Time that impaireth everything in its course, impaireth friendship also. In 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Do not stick, therefore, to that worn-off friendship.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैवं जीर्णमुपास्स्व त्वं सख्यं भवत्वपाकृधि।  
@@ -277,6 +267,13 @@ Do not stick, therefore, to that worn-off friendship.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, both the Kauravas and the Pandavas endued with immeasurable strength, in a short time became proficient in the use of all kinds of arms.'
+
+"Janamejaya asked, 'O Brahmana, how was Drona born?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,11 +305,6 @@ Do not stick, therefore, to that worn-off friendship.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Think not of it any longer.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययोरेव समं वित्तं ययोरेव समं श्रुतम्।  
@@ -340,7 +332,7 @@ Think not of it any longer.
 
 <details><summary>Ganguli</summary>
 
-The friendship I had with thee, O first of Brahmanas, was for a particular purpose. Friendship can never subsist between a poor man and a rich man, between a man of letters and an unlettered mind, between a hero and a coward. Why dost thou desire the continuance of our former friendship? There may be friendship or hostility between persons equally situated as to wealth or might. The indigent and the affluent can neither be friends nor quarrel with each other. One of impure birth can never be a friend to one of pure birth; one who is not a car-warrior can never be a friend to one who is so; and one who is not a king never have a king for his friend. Therefore, why dost thou desire the continuance of our former friendship?'
+How and whence did he acquire his arms?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,11 +364,11 @@ The friendship I had with thee, O first of Brahmanas, was for a particular purpo
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'Thus addressed by Drupada, the mighty son of Bharadwaja became filled with wrath, and reflecting for a moment, made up his mind as to his course of action. Seeing the insolence of the Panchala king, he wished to check it effectually. Hastily leaving the Panchala capital Drona bent his steps towards the capital of the Kurus, named after the elephant.'"
+How and why came he unto the Kurus? Whose son also was he endued with such energy? Again, how was his son Aswatthaman, the foremost of all skilled in arms born? I wish to hear all this! Please recite them in detail.'
 
-(Sambhava Parva continued)
+"Vaisampayana said, 'There dwelt at the source of the Ganga, a great sage named Bharadwaja, ceaselessly observing the most rigid vows. One day, of old, intending to celebrate the Agnihotra sacrifice he went along with many great Rishis to the Ganga to perform his ablutions. Arrived at the bank of the stream, he saw Ghritachi herself, that Apsara endued with youth and beauty, who had gone there a little before. With an expression of pride in her countenance, mixed with a voluptuous languor of attitude, the damsel rose from the water after her ablutions were over. And as she was gently treading on the bank, her attire which was loose became disordered. Seeing her attire disordered, the sage was smitten with burning desire. The next moment his vital fluid came out, in consequence of the violence of his emotion. The Rishi immediately held it in a vessel called a drona. Then, O king, Drona sprang from the fluid thus preserved in that vessel by the wise Bharadwaja. And the child thus born studied all the Vedas and their branches. Before now Bharadwaja of great prowess and the foremost of those possessing a knowledge of arms, had communicated to the illustrious Agnivesa, a knowledge of the weapon called Agneya. O foremost one of Bharata's race, the Rishi (Agnivesa) sprung from fire now communicated the knowledge of that great weapon to Drona the son of his preceptor.
 
-"Vaisampayana said, 'Arrived at Hastinapura, that best of Brahmanas, the son of Bharadwaja, continued to live privately in the house of Gautama (Kripa).
+"There was a king named Prishata who was a great friend of Bharadwaja. About this time Prishata had a son born unto him, named Drupada. And that bull among Kshatriyas, viz., Drupada, the son of Prishata, used every day to come to the hermitage of Bharadwaja to play with Drona and study in his company. O monarch, when Prishata was dead, this Drupada of mighty arms became the king of the northern Panchalas. About this time the illustrious Bharadwaja also ascended to heaven.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,11 +458,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-His mighty son (Aswatthaman) at intervals of Kripa's teaching, used to give the sons of Kunti lessons in the use of arms. But as yet none knew of Aswatthaman's prowess.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,11 +551,6 @@ His mighty son (Aswatthaman) at intervals of Kripa's teaching, used to give the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"Drona had thus lived privately for some time in the house of Kripa when one day the heroic princes, all in a company, came out of Hastinapura. And coming out of the city, they began to play with a ball and roam about in gladness of heart. And it so happened that the ball with which they had been playing fell into a well. And thereupon the princes strove their best to recover it from the well. But all the efforts the princes made to recover it proved futile. They then began to eye one another bashfully, and not knowing how to recover it, their anxiety became great. Just at this time they beheld a Brahmana near enough unto them, of darkish hue, decrepit and lean, sanctified by the performance of the Agnihotra and who had finished his daily rites of worship. And beholding that illustrious Brahmana, the princes who had despaired of success surrounded him immediately.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपश्यन् ब्राह्मणं श्याममापन्नं पलितं कृशम्।  
@@ -646,11 +628,6 @@ His mighty son (Aswatthaman) at intervals of Kripa's teaching, used to give the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Drona (for that Brahmana was no other), seeing the princes unsuccessful, and conscious of his own skill, smiled a little, and addressing them said, 'Shame on your Kshatriya might, and shame also on your skill in arms! You have been born in the race of Bharata! How is it that ye cannot recover the ball (from the bottom of this well)? If ye promise me a dinner today, I will, with these blades of grass, bring up not only the ball ye have lost but this ring also that I now throw down!'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो वो धिग् बलं क्षात्रं धिगेतां वः कृतास्त्राताम्।  
@@ -702,11 +679,6 @@ Drona (for that Brahmana was no other), seeing the princes unsuccessful, and con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thus saying, Drona that oppressor of foes, taking off his ring, threw it down into the dry well.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा कुमारांस्तान् द्रोणः स्वाङ्गुलिवेष्टनम्।  
@@ -732,11 +704,6 @@ Thus saying, Drona that oppressor of foes, taking off his ring, threw it down in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Then Yudhishthira, the son of Kunti, addressing Drona, said, 'O Brahmana (thou askest for a trifle)! Do thou, with Kripa's permission, obtain of us that which would last thee for life!'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीत् तदा द्रोणं कुन्तीपुत्रो युधिष्ठिरः।
@@ -760,11 +727,6 @@ Then Yudhishthira, the son of Kunti, addressing Drona, said, 'O Brahmana (thou a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thus addressed, Drona with smiles replied unto the Bharata princes, saying, 'This handful of long grass I would invest, by my mantras, with the virtue of weapons. Behold these blades possess virtues that other weapons, have not!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,11 +760,6 @@ _युधिष्ठिर बोले—_ ब्रह्मन्! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I will, with one of these blades, pierce the ball, and then pierce that blade with another, and that another with a third, and thus shall I, by a chain, bring up the ball.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा मुष्टिरिषीकाणां मयास्त्रेणाभिमन्त्रिता ॥ २७ ॥
@@ -828,11 +785,6 @@ _द्रोण बोले—_ ये मुट्ठीभर सींक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-"Vaisampayana continued, 'Then Drona did exactly what he had said.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -881,11 +833,6 @@ _द्रोण बोले—_ ये मुट्ठीभर सींक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And the princes were all amazed and their eyes expanded with delight.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,11 +884,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And regarding what they had witnessed to be very extraordinary, they said, O learned Brahmana, do thou bring up the ring also without loss of time.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुद्रिकामपि विप्रर्षे शीघ्रमेतां समुद्धर।
@@ -971,9 +913,7 @@ _कुमारोंने कहा—_ ब्रह्मर्षे! अ�
 
 <details><summary>Ganguli</summary>
 
-"Then the illustrious Drona, taking a bow with an arrow, pierced the ring with that arrow and brought it up at once. And taking the ring thus brought up from the well still pierced with his arrow, he coolly gave it to the astonished princes. Then the latter, seeing the ring thus recovered, said, 'We bow to thee, O Brahmana! None else owneth such skill. We long to know who thou art and whose son. What also can we do for thee?'
-
-"Thus addressed, Drona replied unto the princes, saying, 'Do ye repair unto Bhishma and describe to him my likeness and skill. The mighty one will recognize me.' The princes then saying, 'So be it,' repaired unto Bhishma and telling him of the purport of that Brahmana's speech, related everything about his (extraordinary) feat. Hearing everything from the princes, Bhishma at once understood that the Brahmana was none else than Drona, and thinking that he would make the best preceptor for the princes, went in person unto him and welcoming him respectfully, brought him over to the place. Then Bhishma, that foremost of all wielders of arms, adroitly asked him the cause of his arrival at Hastinapura. Asked by him, Drona represented everything as it had happened, saying, 'O sir, in times past I went to the great Rishi Agnivesa for obtaining from him his weapons, desirous also of learning the science of arms. Devoted to the service of my preceptor, I lived with him for many years in the humble guise of a Brahmacharin, with matted locks on my head. At that time, actuated by the same motives, the prince of Panchala, the mighty Yajnasena, also lived in the same asylum. He became my friend, always seeking my welfare. I liked him much. Indeed, we lived together for many, many years.
+Drona continuing to reside in his father's hermitage devoted himself to ascetic austerities. Having become well-versed in the Vedas and their branches and having burnt also all his sins by asceticism, the celebrated Drona, obedient to the injunctions of his father and moved by the desire of offspring married Kripi, the daughter of Saradwat.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,11 +987,6 @@ _कुमार बोले—_ ब्रह्मन्! हम आपको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O thou of Kuru's race, from our earliest years we had studied together and, indeed, he was my friend from boyhood, always speaking and doing what was agreeable to me.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततो द्रोणः प्रत्युवाच कुमारकान्।
@@ -1075,11 +1010,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-For gratifying me, O Bhishma, he used to tell me, 'O Drona, I am the favourite child of my illustrious father. When the king installeth me as monarch of the Panchalas, the kingdom shall be thine.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1152,11 +1082,6 @@ _वैशम्पायनजी कहते हैं—_ ‘बहुत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O friend, this, indeed, is my solemn promise.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तरूपः स हि गुरुरित्येवमनुचिन्त्य च।  
@@ -1216,11 +1141,6 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-My dominion, wealth and happiness, shall all be dependent on thee.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी विनीतात्मा जटिलो बहुलाः समाः।  
@@ -1267,11 +1187,6 @@ My dominion, wealth and happiness, shall all be dependent on thee.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-At last the time came for his departure.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मे तत्र सखा चासीदुपकारी प्रियश्च मे।  
@@ -1317,11 +1232,6 @@ At last the time came for his departure.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Having finished his studies, he bent his steps towards his country. I offered him my regards at the time, and, indeed, I remembered his words ever afterwards.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीदिति मां भीष्म वचनं प्रीतिवर्धनम्।  
@@ -1343,6 +1253,11 @@ Having finished his studies, he bent his steps towards his country. I offered hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this woman, ever engaged in virtuous acts and the Agnihotra, and the austerest of penances, obtained a son named Aswatthaman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1376,11 +1291,6 @@ Having finished his studies, he bent his steps towards his country. I offered hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-"Some time after, in obedience to the injunctions of my father and tempted also by the desire of offspring, I married Kripi of short hair, who gifted with great intelligence, had observed many rigid vows, and was ever engaged in the Agnihotra and other sacrifices and rigid austerities.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च वाक्यमहं नित्यं मनसा धारयंस्तदा।  
@@ -1405,7 +1315,7 @@ Having finished his studies, he bent his steps towards his country. I offered hi
 
 <details><summary>Ganguli</summary>
 
-Gautami, in time, gave birth to a son named Aswatthaman of great prowess and equal in splendour unto the Sun himself. Indeed, I was pleased on having obtained Aswatthaman as much as my father had been on obtaining me.
+And as soon as Aswatthaman was born, he neighed like the (celestial) steed Ucchaihsravas. Hearing that cry, an invisible being in the skies said, 'The voice of this child hath, like the neighing of a horse, been audible all around. The child shall, therefore, be known by the name of Aswatthaman, (the horse-voiced).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1431,7 +1341,11 @@ Gautami, in time, gave birth to a son named Aswatthaman of great prowess and equ
 
 <details><summary>Ganguli</summary>
 
-"And it so happened that one day the child Aswatthaman observing some rich men's sons drink milk, began to cry.
+The son of Bharadwaja (Drona) was exceedingly glad at having obtained that child. Continuing to reside in that hermitage he devoted himself to the study of the science of arms.
+
+"O king, it was about this time that Drona heard that the illustrious Brahmana Jamadagnya, that slayer of foes, that foremost one among all wielders of weapons, versed in all kinds of knowledge, had expressed a desire of giving away all his wealth to Brahmanas. Having heard of Rama's knowledge of arms and of his celestial weapons also, Drona set his heart upon them as also upon the knowledge of morality that Rama possessed. Then Drona of mighty arms, endued with high ascetic virtues, accompanied by disciples who were all devoted to vows ascetic austerities, set out for the Mahendra mountains. Arrived at Mahendra, the son of Bharadwaja possessed of high ascetic merit, beheld the son of Bhrigu, the exterminator of all foes, endued with great patience and with mind under complete control. Then, approaching with his disciples that scion of the Bhrigu race Drona, giving him his name, told him of his birth in the line of Angiras. And touching the ground with his head, he worshipped Rama's feet. And beholding the illustrious son of Jamadagni intent upon retiring into the woods after having given away all his wealth, Drona said, 'Know me to have sprung from Bharadwaja, but not in any woman's womb! I am a Brahmana of high birth, Drona by name, come to thee with the desire of obtaining thy wealth.'
+
+"On hearing him, that illustrious grinder of the Kshatriya race replied, Thou art welcome, O best of regenerate ones! Tell me what thou desirest. Thus addressed by Rama, the son of Bharadwaja replied unto that foremost of all smiters, desirous of giving away the whole of his wealth, 'O thou of multifarious vows, I am a candidate for thy eternal wealth,' 'O thou of ascetic wealth, returned Rama, 'My gold and whatever other wealth I had, have all been given away unto Brahmanas!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1461,11 +1375,6 @@ Gautami, in time, gave birth to a son named Aswatthaman of great prowess and equ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-At this I was so beside myself that I lost all knowledge of the point of the compass. Instead of asking him who had only a few kine (so that if he gave me one, he would no longer be able to perform his sacrifices and thus sustain a loss of virtue), I was desirous of obtaining a cow from one who had many, and for that I wandered from country to country. But my wanderings proved unsuccessful, for I failed to obtain a milch cow. After I had come back unsuccessful, some of my son's playmates gave him water mixed with powdered rice.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1500,11 +1409,6 @@ At this I was so beside myself that I lost all knowledge of the point of the com
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Drinking this, the poor boy, was deceived into the belief that he had taken milk, and began to dance in joy, saying, 'O, I have taken milk. I have taken milk!' Beholding him dance with joy amid these playmates smiling at his simplicity, I was exceedingly touched. Hearing also the derisive speeches of busy-bodies who said, 'Fie upon the indigent Drona, who strives not to earn wealth, whose son drinking water mixed with powdered rice mistaketh it for milk and danceth with joy, saying, 'I have taken milk,--I have taken milk!'--I was quite beside myself.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पिष्टोदकेनैनं लोभयन्ति कुमारकाः।  
@@ -1535,7 +1439,9 @@ Drinking this, the poor boy, was deceived into the belief that he had taken milk
 
 <details><summary>Ganguli</summary>
 
-Reproaching myself much, I at last resolved that even if I should have to live cast off and censured by Brahmanas, I would not yet, from desire of wealth, be anybody's servant, which is ever hateful.
+This earth also, to the verge of the sea, decked with towns and cities, as with a garland of flowers, I have given unto Kasyapa. I have now my body only and my various valuable weapons left. I am prepared to give either my body or my weapons. Say, which thou wouldst have! I would give it thee! Say quickly!'
+
+"Drona answered, O son of Bhrigu, it behoveth thee to give me all thy weapons together with the mysteries of hurling and recalling them.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1567,11 +1473,6 @@ Reproaching myself much, I at last resolved that even if I should have to live c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thus resolved, O Bhishma, I went, for former friendship, unto the king of the Somakas, taking with me my dear child and wife.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति मत्वा प्रियं पुत्रं भीष्मादाय ततो ह्यहम्।  
@@ -1599,7 +1500,7 @@ Thus resolved, O Bhishma, I went, for former friendship, unto the king of the So
 
 <details><summary>Ganguli</summary>
 
-Hearing that he had been installed in the sovereignty (of the Somakas), I regarded myself as blessed beyond compare. Joyfully I went unto that dear friend of mine seated on the throne, remembering my former friendship with him and also his own words to me.
+"Saying, 'So be it,' the son of Bhrigu gave all his weapons unto Drona,--indeed, the whole science of arms with its rules and mysteries.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1626,7 +1527,11 @@ Hearing that he had been installed in the sovereignty (of the Somakas), I regard
 
 <details><summary>Ganguli</summary>
 
-And, O illustrious one, approaching Drupada, I said, 'O tiger among men, know me for thy friend!'--Saying this, I approached him confidently as a friend should. But Drupada, laughing in derision cast me off as if I were a vulgar fellow.
+Accepting them all, and thinking himself amply rewarded that best of Brahmanas then, glad at heart, set out, for (the city of) his friend Drupada.'"
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Then, O king, the mighty son of Bharadyaja presented himself before Drupada, and addressing that monarch, said, 'Know me for thy friend.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1699,6 +1604,11 @@ And, O illustrious one, approaching Drupada, I said, 'O tiger among men, know me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by his friend, the son of Bharadwaja, with a joyous heart, the lord of the Panchalas was ill-able to bear that speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदात्थ मां त्वं प्रसभं सखा तेऽहमिति द्विज।  
@@ -1727,7 +1637,7 @@ And, O illustrious one, approaching Drupada, I said, 'O tiger among men, know me
 
 <details><summary>Ganguli</summary>
 
-Addressing me he said, 'Thy intelligence scarcely seemeth to be of a high order inasmuch as approaching me suddenly, thou sayest thou art my friend!
+The king, intoxicated with the pride of wealth, contracted his brows in wrath, and with reddened eyes spake these words unto Drona, 'O Brahmana, thy intelligence is scarcely of a high order, inasmuch as thou sayest unto me, all on a sudden, that thou art my friend! O thou of dull apprehension, great kings can never be friends with such luckless and indigent wights as thou! It is true there had been friendship between thee and me before, for we were then both equally circumstanced. But Time that impaireth everything in its course, impaireth friendship also.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1772,7 +1682,7 @@ Addressing me he said, 'Thy intelligence scarcely seemeth to be of a high order 
 
 <details><summary>Ganguli</summary>
 
-Time that impaireth everything, impaireth friendship also.
+In this world, friendship never endureth for ever in any heart. Time weareth it off and anger destroyeth it too. Do not stick, therefore, to that worn-off friendship. Think not of it any longer.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1809,7 +1719,7 @@ Time that impaireth everything, impaireth friendship also.
 
 <details><summary>Ganguli</summary>
 
-My former friendship with thee was for a particular purpose.
+The friendship I had with thee, O first of Brahmanas, was for a particular purpose.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1875,11 +1785,6 @@ My former friendship with thee was for a particular purpose.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-One of impure birth can never be a friend of one who is of pure birth.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां प्रतिज्ञां प्रतिज्ञाय यां कर्तास्म्यचिरादिव।  
@@ -1903,7 +1808,7 @@ One of impure birth can never be a friend of one who is of pure birth.
 
 <details><summary>Ganguli</summary>
 
-One who is not a car-warrior can never be a friend of one who is such. Friendship can only subsist between persons that are of equal rank, but not between those that are unequally situated. Friendship never subsisteth for ever in my heart. Time impaireth friendships, as also anger destroyeth them. Do thou not stick, therefore, to that worn-off friendship between us. Think not of it any longer. The friendship I had with thee, O best of Brahmanas, was for a special purpose. There cannot be friendship between a poor man and a rich man, between an unlettered hind and a man of letters, between a coward and a hero. Why dost thou, therefore, desire, the revival of our former friendship? O thou of simple understanding, great kings can never have friendship with such indigent and luckless wight as thou? One who is not a king can never have a king for his friend. I do not remember ever having promised thee my kingdom. But, O Brahmana, I can now give thee food and shelter for one night.'--Thus addressed by him, I left his presence quickly with my wife, vowing to do that which I will certainly do soon enough. Thus insulted by Drupada, O Bhishma, I have been filled with wrath, I have come to the Kurus, desirous of obtaining intelligent and docile pupils. I come to Hastinapura to gratify thy wishes. O, tell me what I am to do.'
+Friendship can never subsist between a poor man and a rich man, between a man of letters and an unlettered mind, between a hero and a coward. Why dost thou desire the continuance of our former friendship? There may be friendship or hostility between persons equally situated as to wealth or might. The indigent and the affluent can neither be friends nor quarrel with each other. One of impure birth can never be a friend to one of pure birth; one who is not a car-warrior can never be a friend to one who is so; and one who is not a king never have a king for his friend. Therefore, why dost thou desire the continuance of our former friendship?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1944,7 +1849,7 @@ One who is not a car-warrior can never be a friend of one who is such. Friendshi
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'Thus addressed by the son of Bharadwaja, Bhishma said unto him, 'String thy bow, O Brahmana, and make the Kuru princes accomplished in arms.
+"Vaisampayana continued, 'Thus addressed by Drupada, the mighty son of Bharadwaja became filled with wrath, and reflecting for a moment, made up his mind as to his course of action.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1980,7 +1885,7 @@ _वैशम्पायनजी कहते हैं—_ द्रोणा
 
 <details><summary>Ganguli</summary>
 
-Worshipped by the Kurus, enjoy with a glad heart to thy fill every comfort in their abode.
+Seeing the insolence of the Panchala king, he wished to check it effectually.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2010,7 +1915,7 @@ _भीष्मजी बोले—_ विप्रवर! अब आप अ
 
 <details><summary>Ganguli</summary>
 
-Thou art the absolute lord, O Brahmana, of what ever wealth the Kurus have and of their sovereignty and kingdom! The Kurus are thine (from this day). Think that as already accomplished which may be in thy heart. Thou art, O Brahmana, obtained by us as the fruit of our great good luck. Indeed, the favour thou hast conferred upon me by thy arrival is great.'
+Hastily leaving the Panchala capital Drona bent his steps towards the capital of the Kurus, named after the elephant.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

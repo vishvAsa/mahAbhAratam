@@ -218,6 +218,11 @@ Following the counsels of Karna as also of Suvala's son, and recking the Pandava
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For all these, I shall slay thee to-day with all thy kinsmen, and thus avenge all those offences of thine of former days.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्विंशतिमथ क्रुद्धो मुमोचाशु सुयोधने।  
@@ -243,11 +248,6 @@ Following the counsels of Karna as also of Suvala's son, and recking the Pandava
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-For all these, I shall slay thee to-day with all thy kinsmen, and thus avenge all those offences of thine of former days.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +516,11 @@ Then, O king, Dhrishtaketu and Abhimanyu of great energy, and the Kekayas, and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the high-souled Abhimanyu smote them all, piercing each with five straight shafts, resembling the bolts of heaven or Death's selves, shot from his excellent bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनः सुचित्रश्च चित्राङ्गश्चित्रदर्शनः ।  
@@ -537,11 +542,6 @@ Then, O king, Dhrishtaketu and Abhimanyu of great energy, and the Kekayas, and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And the high-souled Abhimanyu smote them all, piercing each with five straight shafts, resembling the bolts of heaven or Death's selves, shot from his excellent bow.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1398,7 +1398,9 @@ On their cars that resembled (fortified) towns, unto which were yoked steeds dec
 
 <details><summary>Ganguli</summary>
 
-Smiting one another, fierce and terrific was the battle that ensued between them and the foe, in which cars and elephants got entangled with one another.
+Smiting one another, fierce and terrific was the battle that ensued between them and the foe, in which cars and elephants got entangled with one another. Cherishing feelings of hostility towards one another, the terrible battle in which they took part lasted for a short space of time about sunset, increasing the population of Yama's kingdom. And car-warriors and horsemen by thousands were strewn over the field.
+
+And Bhishma the son of Santanu excited with wrath, began to slaughter the troops of the high-souled Pandavas with his straight shafts. And with his arrows he began to despatch the combatants of the Panchalas to the domains of Yama.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1451,6 +1453,11 @@ Smiting one another, fierce and terrific was the battle that ensued between them
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the grandsire, having thus broken the ranks of the Pandavas at last withdrew his troops and retired, O king, to his encampment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (नाशयामासतुर्वीरौ धृष्टद्युम्नवृकोदरौ ।  
@@ -1470,6 +1477,11 @@ Smiting one another, fierce and terrific was the battle that ensued between them
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Yudhishthira also, beholding both Dhrishtadyumna and Vrikodara, smelt their heads, and filled with joy, retired to his tents."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

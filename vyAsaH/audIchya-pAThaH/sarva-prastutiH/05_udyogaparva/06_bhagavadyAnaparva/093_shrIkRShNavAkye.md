@@ -31,7 +31,7 @@ title_full = "093 श्रीकृष्णका कौरव-पाण्ड
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'After Kesava had dined and been refreshed, Vidura said unto him during the night, 'O Kesava, this advent of thine hath not been a well judged one, for, O Janardana, Dhritarashtra's son transgresseth the rules of both profit and religion, is wicked and wrathful, insulteth others, though himself desirous of honours, and disobeyeth the commands of the aged.
+"The holy one said, 'That, indeed, which should be said by a person of great wisdom: that, indeed, which should be said by one possessed of great foresight; that indeed, which should be said by one like thee to a friend like me; that indeed, which is deserving of thee, being consistent with virtue and profit, and truth; that, O Vidura, hath been said by thee, father and mother-like, unto me. That which thou hast told me is certainly true, worthy of approbation and consistent with reason. Listen, however, with attention, O Vidura, to the reason of my coming.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,7 +63,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-He is, O Madhava, a transgressor of the scriptures, ignorant, and of wicked soul, already overtaken by fate, untractable, and disposed to do evil to those that seek his good. His soul is possessed by desire and lust. He foolishly regardeth himself as very wise. He is the enemy of all his true friends. Ever-suspicious, without any control over his soul, and ungrateful, he hath abandoned all virtue and is in love with sin.
+Well knowing the wickedness of Dhritarashtra's son and the hostility of the Kshatriyas that have sided with him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,7 +104,7 @@ _श्रीभगवान् बोले—_ विदुरजी! एक �
 
 <details><summary>Ganguli</summary>
 
-He is foolish, with understanding uncultivated, a slave of his senses, ever obedient to the impulses of lust and avarice, and irresolute in every act that should be done. He is endued with these and many other vices. Although thou wilt point out to him what is for his good, he will yet disregard it all, moved by pride and anger.
+I have still, O Vidura, come to the Kurus.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,9 +129,7 @@ He is foolish, with understanding uncultivated, a slave of his senses, ever obed
 
 <details><summary>Ganguli</summary>
 
-He hath great faith in Bhishma, and Drona, and Kripa, and Karna, and Drona's son, and Jayadratha, and, therefore, he never setteth his heart on peace, O Janardana. Dhritarashtra's sons, with Karna, firmly believe that the Pandavas are incapable of even looking at Bhishma, Drona, and other heroes, not to speak of fighting against them.
-
-The foolish Duryodhana of limited sight, having assembled a huge army regardeth, O slayer of Madhu, that his purposes are already achieved. The foolish son of Dhritarashtra hath arrived at the conclusion that Karna, single-handed, is competent to vanquish his foes. He will, therefore, never make peace. Thou, O Kesava, desirest to establish peace and brotherly feelings between the two parties. But know that all the sons of Dhritarashtra have come to the conclusion that they would not give unto the Pandavas what, indeed, the latter have a right to.
+Great will be the merit earned by him who will liberate from the meshes of death the whole earth, with her elephants, cars and steeds, overwhelmed with a dreadful calamity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,7 +154,7 @@ The foolish Duryodhana of limited sight, having assembled a huge army regardeth,
 
 <details><summary>Ganguli</summary>
 
-With those that are so resolved thy words will certainly prove vain.
+If a man striving to the best of his abilities to perform a virtuous act meets with failure, I have not the least doubt that the merit of that act becomes his, notwithstanding such failure.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,11 +181,6 @@ With those that are so resolved thy words will certainly prove vain.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Where, O slayer of Madhu, words, good or bad, are of the same effect, no wise man would spend his breath for nothing, like a singer before the deaf.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,9 +215,7 @@ Where, O slayer of Madhu, words, good or bad, are of the same effect, no wise ma
 
 <details><summary>Ganguli</summary>
 
-As a Brahmana before a conclave of Chandalas, thy words, O Madhava, would command no respect among those ignorant and wicked wretches that have no reverence for all that deserveth reverence. Foolish, as long as he hath strength, he will never obey thy counsels. Whatever words thou mayest speak to him will be perfectly futile. It doth not seem proper to me, O Krishna, that thou shouldst go into the midst of these wicked-minded wretches seated together. It doth not seem proper to me, O Krishna, that going thither thou shouldst utter words against those wicked-souled, foolish, unrighteous wights, strong in number.
-
-In consequence of their having never worshipped the aged, in consequence of their having been blinded by prosperity and pride, and owing to the pride of youth and wrath, they will never accept the good advice thou mayest place before them.
+This also is known to those that are conversant with religion and scripture, that if a person having intended mentally to commit a sinful act does not actually commit it, the demerit of that act can never be his.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,7 +240,7 @@ In consequence of their having never worshipped the aged, in consequence of thei
 
 <details><summary>Ganguli</summary>
 
-He hath mustered a strong force, O Madhava, and he hath his suspicions of thyself. He will, therefore, never obey any counsel that thou mayest offer.
+I will sincerely endeavour, O Vidura, to bring about peace between the Kurus and the Srinjayas who are about to be slaughtered in battle.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,9 +265,7 @@ He hath mustered a strong force, O Madhava, and he hath his suspicions of thysel
 
 <details><summary>Ganguli</summary>
 
-The sons of Dhritarashtra, O Janardana, are inspired with the firm belief that at present Indra himself, at the head of all the celestials, is incapable of defeating them in battle. Efficacious as thy words always are, they will prove to be of no efficacy with persons impressed with such a conviction and who always follow the impulses of lust and wrath. Staying in the midst of his ranks of elephants and his army consisting of cars and heroic infantry, the foolish and wicked Duryodhana, with all fears dispelled, regardeth the whole earth to have already been subjugated by him. Indeed, Dhritarashtra's son coveteth extensive empire on the earth without any rivals. Peace, therefore, with him is unattainable. That which he hath in his possession he regardeth as unalterably his. Alas, the destruction on the earth seems to be at hand for the sake of Duryodhana, for, impelled by fate, the kings of the earth, with all the Kshatriya warriors, have assembled together, desirous of battling with the Pandavas?
-
-All those kings, O Krishna, are in enmity with thee and have all been deprived of their possessions before this by thee. Through fear of thee those heroic monarchs have joined together with Karna and made an alliance with Dhritarashtra's sons. Reckless of their very lives, all those warriors have united with Duryodhana and are filled with delight at the prospect of fighting the Pandavas.
+That terrible calamity (which hangs over them all) hath its origin in the conduct of the Kurus, for it is directly due to the action of Duryodhana and Karna, the other Kshatriyas only following the lead of these two. The learned regard him to be a wretch who doth not by his solicitation seek to save a friend who is about to sink in calamity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,7 +321,7 @@ All those kings, O Krishna, are in enmity with thee and have all been deprived o
 
 <details><summary>Ganguli</summary>
 
-O hero of Dasarha's race, it doth not commend itself to me that thou shouldst enter into their midst.
+Striving to the best of his might, even to the extent of seizing him by the hair, one should seek to dissuade a friend from an improper act. In that case, he that acteth so, instead of incurring blame, reapeth praise.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,9 +346,7 @@ O hero of Dasarha's race, it doth not commend itself to me that thou shouldst en
 
 <details><summary>Ganguli</summary>
 
-How, O grinder of foes, wilt thou repair into the midst of those numerous enemies of thine, of wicked souls, and seated together? O thou of mighty arms, thou art, indeed, incapable of being vanquished by the very gods, and I know, O slayer of foes, thy manliness and intelligence. O Madhava, the love I bear to thee is equal to that I bear to the sons of Pandu. I say, therefore, these words to thee from my affection, regard, and friendship for thee. What need is there in expressing to thee the delight that has been mine at sight of thy persons, for, thou, O thou of eyes like lotus, art the inner Soul of all embodied creatures.'"
-
-"The holy one said, 'That, indeed, which should be said by a person of great wisdom: that, indeed, which should be said by one possessed of great foresight; that indeed, which should be said by one like thee to a friend like me; that indeed, which is deserving of thee, being consistent with virtue and profit, and truth; that, O Vidura, hath been said by thee, father and mother-like, unto me. That which thou hast told me is certainly true, worthy of approbation and consistent with reason. Listen, however, with attention, O Vidura, to the reason of my coming. Well knowing the wickedness of Dhritarashtra's son and the hostility of the Kshatriyas that have sided with him. I have still, O Vidura, come to the Kurus. Great will be the merit earned by him who will liberate from the meshes of death the whole earth, with her elephants, cars and steeds, overwhelmed with a dreadful calamity. If a man striving to the best of his abilities to perform a virtuous act meets with failure, I have not the least doubt that the merit of that act becomes his, notwithstanding such failure. This also is known to those that are conversant with religion and scripture, that if a person having intended mentally to commit a sinful act does not actually commit it, the demerit of that act can never be his. I will sincerely endeavour, O Vidura, to bring about peace between the Kurus and the Srinjayas who are about to be slaughtered in battle.
+It behoveth Dhritarashtra's son, therefore, O Vidura, with his counsellors, to accept my good and beneficial counsels that are consistent with virtue and profit and competent to dispel the present calamity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,7 +371,7 @@ How, O grinder of foes, wilt thou repair into the midst of those numerous enemie
 
 <details><summary>Ganguli</summary>
 
-That terrible calamity (which hangs over them all) hath its origin in the conduct of the Kurus, for it is directly due to the action of Duryodhana and Karna, the other Kshatriyas only following the lead of these two. The learned regard him to be a wretch who doth not by his solicitation seek to save a friend who is about to sink in calamity. Striving to the best of his might, even to the extent of seizing him by the hair, one should seek to dissuade a friend from an improper act. In that case, he that acteth so, instead of incurring blame, reapeth praise. It behoveth Dhritarashtra's son, therefore, O Vidura, with his counsellors, to accept my good and beneficial counsels that are consistent with virtue and profit and competent to dispel the present calamity. I will, therefore, sincerely endeavour to bring about the good of Dhritarashtra's sons and of the Pandavas, as also of all the Kshatriyas on the face of the earth.
+I will, therefore, sincerely endeavour to bring about the good of Dhritarashtra's sons and of the Pandavas, as also of all the Kshatriyas on the face of the earth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,7 +401,7 @@ That terrible calamity (which hangs over them all) hath its origin in the conduc
 
 <details><summary>Ganguli</summary>
 
-If while endeavouring to bring about the good (of my friends), Duryodhana judgeth me wrongly, I shall have the satisfaction of my own conscience, and a true friend is one who assumeth the functions of an intercessor when dissensions break out between kinsmen.
+If while endeavouring to bring about the good (of my friends), Duryodhana judgeth me wrongly, I shall have the satisfaction of my own conscience, and a true friend is one who assumeth the functions of an intercessor when dissensions break out between kinsmen. In order, again, that unrighteous, foolish, and inimical persons may not afterwards say that though competent, still Krishna did not make any attempt to restrain the angry Kurus and the Pandavas from slaughtering one another I have come here. Indeed, it is to serve both parties that I have come hither. Having striven to bring about peace, I will escape the censure of all the kings. If after listening to my auspicious words, fraught with virtue and profit, the foolish Duryodhana accept them not, he will only invite his fate.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +523,11 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If without sacrificing the interests of the Pandavas I can bring about peace among the Kurus, my conduct will be regarded as highly meritorious, O high-souled one, and the Kauravas themselves will be liberated from the meshes of death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहापयन् पाण्डवार्थं यथाव-  
@@ -562,7 +554,7 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 
 <details><summary>Ganguli</summary>
 
-In order, again, that unrighteous, foolish, and inimical persons may not afterwards say that though competent, still Krishna did not make any attempt to restrain the angry Kurus and the Pandavas from slaughtering one another I have come here.
+If the sons of Dhritarashtra reflect coolly on the words I shall utter--words fraught with wisdom, consistent with righteousness, and possessed of grave import,--then that peace which is my object will be brought about and the Kauravas will also worship me (as the agent thereof). If, on the other hand, they seek to injure me, I tell thee that all the kings of the earth; united together, are no match for me, like a herd of deer incapable of standing before an enraged lion.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,11 +584,6 @@ In order, again, that unrighteous, foolish, and inimical persons may not afterwa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Indeed, it is to serve both parties that I have come hither. Having striven to bring about peace, I will escape the censure of all the kings. If after listening to my auspicious words, fraught with virtue and profit, the foolish Duryodhana accept them not, he will only invite his fate. If without sacrificing the interests of the Pandavas I can bring about peace among the Kurus, my conduct will be regarded as highly meritorious, O high-souled one, and the Kauravas themselves will be liberated from the meshes of death. If the sons of Dhritarashtra reflect coolly on the words I shall utter--words fraught with wisdom, consistent with righteousness, and possessed of grave import,--then that peace which is my object will be brought about and the Kauravas will also worship me (as the agent thereof). If, on the other hand, they seek to injure me, I tell thee that all the kings of the earth; united together, are no match for me, like a herd of deer incapable of standing before an enraged lion.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

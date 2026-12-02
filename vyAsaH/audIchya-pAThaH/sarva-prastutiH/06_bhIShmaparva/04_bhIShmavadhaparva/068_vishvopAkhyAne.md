@@ -29,6 +29,11 @@ title_full = "068 ब्रह्मभूतस्तोत्र तथा श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Hear from me, O king, this hymn that was uttered by Brahman himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु चेदं महाराज ब्रह्मभूतं स्तवं मम।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This hymn was in days of old communicated by regenerate Rishis and the gods (to men) on Earth-Narada described thee as the Master and the Lord of the god of gods and all the Sadhyas and the celestials, and as one acquainted with the nature of the Creator of the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्यानामपि देवानां देवदेवेश्वरः प्रभुः।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Markandeya spoke of thee as the Past, the Present, and the Future, and the sacrifice of sacrifices, and the austerity of austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Bhrigu said of thee that thou art the God of the gods, that thine is the ancient form of Vishnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानामपि देवं च त्वामाह भगवान् भृगुः।  
@@ -114,6 +134,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dwaipayana said of thee that thou art Vasudeva of the Vasus, the establisher of Sakra, and the God of gods and all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवो वसूनां त्वं शक्रं स्थापयिता तथा।  
@@ -133,6 +158,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of old on the occasion of procreating creatures, the sages spoke of thee as Daksha, the Father of creation. Angiras said that thou art the creator of all beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +189,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devala said of thee that the unmanifest all is thy body, and the manifest is in thy mind, and that the gods are all the result of thy breath. With thy heads is pervaded the heavens, and thy two arms support the Earth. In thy stomach are three worlds and thou art the Eternal Being. Even thus do men exalted by asceticism know thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +239,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the Sat of Sat, with Rishis gratified with sight of Self. With royal sages of liberal minds, never retreating from battle and having morality for their highest end, thou, O slayer of Madhu, art, the sole refuse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजर्षीणामुदाराणामाहवेष्वनिवर्तिनाम् ।  
@@ -223,6 +263,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus is that illustrious and Supreme Being, viz., Hari, adored and worshipped by Sanatkumar and other ascetics endued with Yoga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +314,17 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The truth about Kesava, O sire, is now narrated to thee, both in brief and detail. Turn thy heart in love to Kesava.'" [^g6_6_68_1_n1] [^g6_6_68_1_n2]
+
+[^g6_6_68_1_n1]: Word of command.
+
+[^g6_6_68_1_n2]: i.e., really existent among all things.
+
+Sanjaya continued, "Hearing this sacred story, thy son, O great king, began to regard highly both Kesava and these mighty car-warriors, viz., the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यं श्रुत्वैतदाख्यानं महाराज सुतस्तव।  
@@ -289,6 +345,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O monarch, Bhishma the son of Santanu once more addressed thy son, saying, 'Thou hast now heard truly, O king, about the glory of the high-souled Kesava and of Nara about which thou hadst asked me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +434,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast also heard about the object for which both Nara and Narayana have taken their births among men. Thou hast also been told the reason why those heroes are invincible and have never been vanquished in battle, and why also, O king, the sons of Pandu are incapable of being slain in battle, by anybody. Krishna beareth great love for the illustrious sons of Pandu. It is for this, O king of kings, that I say, 'Let peace be made with the Pandavas.' Restraining thy passions enjoy thou the Earth with thy mighty brothers (around thee). By disregarding the divine Nara and Narayana, thou shalt certainly be destroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीं भुङ्‌क्ष्व सहितो भ्रातृभिर्बलिभिर्वशी।  
@@ -393,6 +459,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, thy sire, became silent, O monarch, and dismissing the king, entered his tent. And the king also came back to his (own) tent, having worshipped the illustrious grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तव पिता तूष्णीमासीद् विशाम्पते।  
@@ -412,6 +483,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O bull of Bharata's race, he laid himself down on his white bed for passing the night in sleep."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

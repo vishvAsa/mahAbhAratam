@@ -31,7 +31,7 @@ title_full = "209 धर्मकी सूक्ष्मता, शुभा�
 
 <details><summary>Ganguli</summary>
 
-"Markandeya continued, 'The pious fowler, O Yudhishthira, then said to that Brahmana, 'Undoubtedly my deeds are very cruel, but, O Brahmana, Destiny is all-powerful and it is difficult to evade the consequence of our past actions. And this is the karmic evil arising out of sin committed in a former life. But, O Brahmana, I am always assiduous in eradicating the evil. The Deity takes away life, the executioner acts only as a secondary agent.
+Markandeya continued, "O Yudhishthira, the virtuous fowler, eminent in pity, then skilfully addressed himself again to that foremost of Brahmanas, saying, 'It is the dictum of the aged that the ways of righteousness are subtle, diverse and infinite.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -93,7 +93,7 @@ _व्याध बोला—_ वृद्ध पुरुषोंका �
 
 <details><summary>Ganguli</summary>
 
-And we, O good Brahmana, are only such agents in regard to our karma.
+When life is at stake and in the matter of marriage, it is proper to tell an untruth. Untruth sometimes leads to the triumph of truth, and the latter dwindles into untruth. Whichever conduces most to the good of all creatures is considered to be truth. Virtue is thus perverted; mark thou its subtle ways. O best of virtuous men, man's actions are either good or bad, and he undoubtedly reaps their fruits. The ignorant man having attained to an abject state, grossly abuses the gods, not knowing that it is the consequence of his own evil karma.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +115,11 @@ And we, O good Brahmana, are only such agents in regard to our karma.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The foolish, the designing and the fickle, O good Brahmana, always attain the very reverse of happiness or misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,7 +150,9 @@ And we, O good Brahmana, are only such agents in regard to our karma.
 
 <details><summary>Ganguli</summary>
 
-Those animals that are slain by me and whose meat I sell, also acquire karma, because (with their meat), gods and guests and servants are regaled with dainty food and the manes are propitiated.
+Neither learning nor good morals, nor personal exertion can save them. And if the fruits of our exertion were not dependent on anything else, people would attain the object of their desire, by simply striving to attain it.
+
+It is seen that able, intelligent and diligent persons are baffled in their efforts, and do not attain the fruits of their actions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,7 +177,7 @@ Those animals that are slain by me and whose meat I sell, also acquire karma, be
 
 <details><summary>Ganguli</summary>
 
-It is said authoritatively that herbs and vegetables, deer, birds and wild animals constitute the food of all creatures. And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to heaven, which is hard to reach, giving away his own flesh.
+On the other hand, persons who are always active in injuring others and in practising deception on the world, lead a happy life.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,11 +200,6 @@ It is said authoritatively that herbs and vegetables, deer, birds and wild anima
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And in days of yore, O Brahmana, two thousand animals used to be killed every day in the kitchen of king Rantideva; and in the same manner two thousand cows were killed every day; and, O best of regenerate beings, king Rantideva acquired unrivalled reputation by distributing food with meat every day. For the performance of the fourmonthly rites animals ought to be sacrificed daily.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,7 +235,7 @@ And in days of yore, O Brahmana, two thousand animals used to be killed every da
 
 <details><summary>Ganguli</summary>
 
-'The sacred fire is fond of animal food,' this saying has come down to us.
+There are some who attain prosperity without any exertion.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,7 +297,7 @@ And in days of yore, O Brahmana, two thousand animals used to be killed every da
 
 <details><summary>Ganguli</summary>
 
-And at sacrifices animals are invariably killed by regenerate Brahmanas, and these animals being purged of sin, by incantation of hymns, go to heaven.
+And there are others, who with the utmost exertion, are unable to achieve their dues.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,11 +336,6 @@ And at sacrifices animals are invariably killed by regenerate Brahmanas, and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-If, O Brahmana, the sacred fire had not been so fond of animal food in ancient times, it could never have become the food of any one.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचेष्टमपि चासीनं श्रीः कंचिदुपतिष्ठति ॥ ११ ॥  
@@ -364,13 +361,6 @@ If, O Brahmana, the sacred fire had not been so fond of animal food in ancient t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And in this matter of animal food, this rule has been laid down by Munis:--Whoever partakes of animal food after having first offered it duly and respectfully to the gods and the manes, is not polluted by the act. And such a man is not at all considered to have partaken of animal food, even, as a Brahmacharin having intercoursed with his wife during the menstrual period, is nevertheless considered to be a good Brahmana. After consideration of the propriety and impropriety of the matter, this rule has been laid down. King Saudasa, O Brahmana, when under a curse, often used to prey upon men; what is thy opinion of this matter? And, O good Brahmana, knowing this to be the consequence of my own actions, I obtain my livelihood from this profession. The forsaking of one's own occupation is considered, O Brahmana, to be a sin, and the act of sticking to one's own profession is without doubt a meritorious act. The Karma of a former existence never forsakes any creature. And in determining the various consequences of one's Karma, this rule was not lost sight of by the Creator.
-
-A person having his being under the influence of evil Karma, must always consider how he can atone for his Karma, and extricate himself from an evil doom, and the evil Karma may be expiated in various ways. Accordingly, O good Brahmana, I am charitable, truthful, assiduous in attending on my superior, full of respect towards regenerate Brahmanas, devoted to and free from pride and (idle) excessive talk. Agriculture is considered to be a praiseworthy occupation, but it is well-known that even there, great harm is done to animal life; and in the operation of digging the earth with the plough, numberless creatures lurking in the ground as also various other forms of animal life are destroyed. Dost thou not think so? O good Brahmana, Vrihi and other seeds of rice are all living organisms. What is thy opinion on this matter? Men, O Brahmana, hunt wild animals and kill them and partake of their meat; they also cut up trees and herbs; but, O Brahmana, there are numberless living organisms in trees, in fruits, as also in water; dost thou not think so?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +399,11 @@ A person having his being under the influence of evil Karma, must always conside
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Miserly persons with the object of having sons born to them worship the gods, and practise severe austerities, and those sons having remained in the womb for ten months at length turn out to be very infamous issue of their race; and others begotten under the same auspices, decently pass their lives in luxury with heaps of riches and grain accumulated by their ancestors. The diseases from which man suffer, are undoubtedly the result of their own karma. They then behave like small deer at the hands of hunters, and they are racked with mental troubles. And, O Brahmana, as hunters intercept the flight of their game, the progress of those diseases is checked by able and skilful physicians with their collections of drugs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,7 +459,7 @@ A person having his being under the influence of evil Karma, must always conside
 
 <details><summary>Ganguli</summary>
 
-This whole creation, O Brahmana, is full of animal life, sustaining itself with food derived from living organisms. Dost thou not mark that fish preys upon fish, and that various species of animals prey upon other species, and there are species the members of which prey upon each other?
+And, the best of the cherishers of religion, thou hast observed that those who have it in their power to enjoy (the good things of this earth), are prevented from doing so from the fact of their suffering from chronic bowel-complaints, and that many others that are strong and powerful, suffer from misery, and are enabled with great difficulty to obtain a livelihood; and that every man is thus helpless, overcome by misery and illusion, and again and again tossed and overpowered by the powerful current of his own actions (karma).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,7 +495,7 @@ This whole creation, O Brahmana, is full of animal life, sustaining itself with 
 
 <details><summary>Ganguli</summary>
 
-Men, O Brahmana, while walking about hither and thither, kill numberless creatures lurking in the ground by trampling on them, and even men of wisdom and enlightenment destroy animal life in various ways, even while sleeping or reposing themselves.
+If there were absolute freedom of action, no creature would die, none would be subject to decay, or await his evil doom, and everybody would attain the object of his desire.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,11 +534,6 @@ Men, O Brahmana, while walking about hither and thither, kill numberless creatur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-What hast thou to say to this?--The earth and the air all swarm with living organisms, which are unconsciously destroyed by men from mere ignorance. Is not this so? The commandment that people should not do harm to any creature, was ordained of old by men, who were ignorant of the true facts of the case. For, O Brahmana, there is not a man on the face of this earth, who is free from the sin of doing injury to creatures. After full consideration, the conclusion is irresistible that there is not a single man who is free from the sin of doing injury to animal life. Even the sage, O good Brahmana, whose vow is to do harm to no creature, doth inflict injury to animal life. Only, on account of greater needfulness, the harm is less. Men of noble birth and great qualities perpetrate wicked acts in defiance of all, of which they are not at all ashamed. Good men acting in an exemplary way are not commended by other good men; nor are bad men acting in a contrary way praised by their wicked compeers; and friends are not agreeable to friends, albeit endowed with high qualities; and foolish pedantic men cry down the virtues of their preceptors.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे बाहुबलिनः क्लिश्यन्ते बहवो जनाः ॥ १७ ॥  
@@ -569,6 +559,11 @@ What hast thou to say to this?--The earth and the air all swarm with living orga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All persons desire to out distance their neighbours (in the race of life), and they strive to do so to the utmost of their power; but the result turns out otherwise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,7 +603,7 @@ What hast thou to say to this?--The earth and the air all swarm with living orga
 
 <details><summary>Ganguli</summary>
 
-This reversal of the natural order of things, O good Brahmana, is seen everywhere in this world.
+Many are the persons born under the influence of the same star and the same auspices of good luck; but a great diversity is observable in the maturity of their actions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,11 +641,6 @@ This reversal of the natural order of things, O good Brahmana, is seen everywher
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-What is thy opinion as to the virtuousness or otherwise of this state of things?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,7 +707,7 @@ What is thy opinion as to the virtuousness or otherwise of this state of things?
 
 <details><summary>Ganguli</summary>
 
-There is much that can be said of the goodness or badness of our actions.
+No person, O good Brahmana, can be the dispenser of his own lot.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -755,6 +745,11 @@ There is much that can be said of the goodness or badness of our actions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The actions done in a previous existence are seen to fructify in our present life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,9 +814,7 @@ There is much that can be said of the goodness or badness of our actions.
 
 <details><summary>Ganguli</summary>
 
-But whoever is addicted to his own proper occupation surely acquires great reputation.
-
-Markandeya continued, "O Yudhishthira, the virtuous fowler, eminent in pity, then skilfully addressed himself again to that foremost of Brahmanas, saying, 'It is the dictum of the aged that the ways of righteousness are subtle, diverse and infinite. When life is at stake and in the matter of marriage, it is proper to tell an untruth. Untruth sometimes leads to the triumph of truth, and the latter dwindles into untruth.
+It is the immemorial tradition that the soul is eternal and everlasting, but the corporeal frame of all creatures is subject to destruction here (below).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -860,7 +853,9 @@ _ब्राह्मणने पूछा—_ धर्मज्ञों त
 
 <details><summary>Ganguli</summary>
 
-Whichever conduces most to the good of all creatures is considered to be truth. Virtue is thus perverted; mark thou its subtle ways. O best of virtuous men, man's actions are either good or bad, and he undoubtedly reaps their fruits. The ignorant man having attained to an abject state, grossly abuses the gods, not knowing that it is the consequence of his own evil karma. The foolish, the designing and the fickle, O good Brahmana, always attain the very reverse of happiness or misery. Neither learning nor good morals, nor personal exertion can save them. And if the fruits of our exertion were not dependent on anything else, people would attain the object of their desire, by simply striving to attain it.
+When therefore life is extinguished, the body only is destroyed, but the spirit, wedded to its actions, travels elsewhere.'
+
+"The Brahmana replied, 'O best of those versed in the doctrine of karma, and in the delivery of discourses, I long to know accurately how the soul becomes eternal.' The fowler replied, 'The spirit dies not, there being simply a change of tenement. They are mistaken, who foolishly say that all creatures die. The soul betakes itself to another frame, and its change of habitation is called its death. In the world of men, no man reaps the consequences of another man's karma. Whatever one does, he is sure to reap the consequences thereof; for the consequences of the karma that is once done, can never be obviated. The virtuous become endowed with great virtues, and sinful men become the perpetrators of wicked deeds. Men's actions follow them; and influenced by these, they are born again.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -906,7 +901,7 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! द�
 
 <details><summary>Ganguli</summary>
 
-It is seen that able, intelligent and diligent persons are baffled in their efforts, and do not attain the fruits of their actions. On the other hand, persons who are always active in injuring others and in practising deception on the world, lead a happy life. There are some who attain prosperity without any exertion. And there are others, who with the utmost exertion, are unable to achieve their dues.
+The Brahmana enquired, 'Why does the spirit take its birth, and why does its nativity become sinful or virtuous, and how, O good man, does it come to belong to a sinful or virtuous race?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -942,6 +937,11 @@ It is seen that able, intelligent and diligent persons are baffled in their effo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fowler replied, This mystery seems to belong to the subject of procreation, but I shall briefly describe to you, O good Brahmana, how the spirit is born again with its accumulated load of karma, the righteous in a virtuous, and the wicked in a sinful nativity. By the performance of virtuous actions it attains to the state of the gods, and by a combination of good and evil, it acquires the human state;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -986,11 +986,6 @@ It is seen that able, intelligent and diligent persons are baffled in their effo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Miserly persons with the object of having sons born to them worship the gods, and practise severe austerities, and those sons having remained in the womb for ten months at length turn out to be very infamous issue of their race; and others begotten under the same auspices, decently pass their lives in luxury with heaps of riches and grain accumulated by their ancestors. The diseases from which man suffer, are undoubtedly the result of their own karma. They then behave like small deer at the hands of hunters, and they are racked with mental troubles.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,11 +1042,6 @@ _व्याधने कहा—_ विप्रवर! गर्भाध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And, O Brahmana, as hunters intercept the flight of their game, the progress of those diseases is checked by able and skilful physicians with their collections of drugs. And, the best of the cherishers of religion, thou hast observed that those who have it in their power to enjoy (the good things of this earth), are prevented from doing so from the fact of their suffering from chronic bowel-complaints, and that many others that are strong and powerful, suffer from misery, and are enabled with great difficulty to obtain a livelihood; and that every man is thus helpless, overcome by misery and illusion, and again and again tossed and overpowered by the powerful current of his own actions (karma). If there were absolute freedom of action, no creature would die, none would be subject to decay, or await his evil doom, and everybody would attain the object of his desire.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सम्भृतसम्भारः पुनरेव प्रजायते।  
@@ -1079,7 +1069,7 @@ And, O Brahmana, as hunters intercept the flight of their game, the progress of 
 
 <details><summary>Ganguli</summary>
 
-All persons desire to out distance their neighbours (in the race of life), and they strive to do so to the utmost of their power; but the result turns out otherwise. Many are the persons born under the influence of the same star and the same auspices of good luck; but a great diversity is observable in the maturity of their actions. No person, O good Brahmana, can be the dispenser of his own lot. The actions done in a previous existence are seen to fructify in our present life.
+by indulgence in sensuality and similar demoralising practices it is born in the lower species of animals, and by sinful acts, it goes to the infernal regions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1120,9 +1110,7 @@ All persons desire to out distance their neighbours (in the race of life), and t
 
 <details><summary>Ganguli</summary>
 
-It is the immemorial tradition that the soul is eternal and everlasting, but the corporeal frame of all creatures is subject to destruction here (below). When therefore life is extinguished, the body only is destroyed, but the spirit, wedded to its actions, travels elsewhere.'
-
-"The Brahmana replied, 'O best of those versed in the doctrine of karma, and in the delivery of discourses, I long to know accurately how the soul becomes eternal.'
+Afflicted with the miseries of birth and dotage, man is fated to rot here below from the evil consequences of his own actions.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1156,6 +1144,11 @@ It is the immemorial tradition that the soul is eternal and everlasting, but the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Passing through thousands of births as also the infernal regions, our spirits wander about, secured by the fetters of their own karma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योनिसहस्राणि गत्वा नरकमेव च।  
@@ -1178,7 +1171,7 @@ It is the immemorial tradition that the soul is eternal and everlasting, but the
 
 <details><summary>Ganguli</summary>
 
-The fowler replied, 'The spirit dies not, there being simply a change of tenement.
+Animate beings become miserable in the next world on account of these actions done by themselves and from the reaction of those miseries, they assume lower births and then they accumulate a new series of actions, and they consequently suffer misery over again, like sickly men partaking of unwholesome food; and although they are thus afflicted, they consider themselves to be happy and at ease and consequently their fetters are not loosened and new karma arises; and suffering from diverse miseries they turn about in this world like a wheel.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1211,11 +1204,6 @@ The fowler replied, 'The spirit dies not, there being simply a change of tenemen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-They are mistaken, who foolishly say that all creatures die. The soul betakes itself to another frame, and its change of habitation is called its death. In the world of men, no man reaps the consequences of another man's karma. Whatever one does, he is sure to reap the consequences thereof; for the consequences of the karma that is once done, can never be obviated. The virtuous become endowed with great virtues, and sinful men become the perpetrators of wicked deeds. Men's actions follow them; and influenced by these, they are born again.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्म समादत्ते पुनरन्यं नवं बहु।  
@@ -1244,7 +1232,7 @@ They are mistaken, who foolishly say that all creatures die. The soul betakes it
 
 <details><summary>Ganguli</summary>
 
-The Brahmana enquired, 'Why does the spirit take its birth, and why does its nativity become sinful or virtuous, and how, O good man, does it come to belong to a sinful or virtuous race?' The fowler replied, This mystery seems to belong to the subject of procreation, but I shall briefly describe to you, O good Brahmana, how the spirit is born again with its accumulated load of karma, the righteous in a virtuous, and the wicked in a sinful nativity. By the performance of virtuous actions it attains to the state of the gods, and by a combination of good and evil, it acquires the human state;
+If casting off their fetters they purify themselves by their actions and practise austerities and religious meditations, then, O best of Brahmanas, they attain the Elysian regions by these numerous acts and by casting off their fetters and by the purification of karma, men attain those blissful regions where misery is unknown to those who go there.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1285,11 +1273,6 @@ The Brahmana enquired, 'Why does the spirit take its birth, and why does its nat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-by indulgence in sensuality and similar demoralising practices it is born in the lower species of animals, and by sinful acts, it goes to the infernal regions. Afflicted with the miseries of birth and dotage, man is fated to rot here below from the evil consequences of his own actions.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्निवृत्तबन्धस्तु विशुद्धश्चापि कर्मभिः ॥ ३८ ॥  
@@ -1328,7 +1311,7 @@ by indulgence in sensuality and similar demoralising practices it is born in the
 
 <details><summary>Ganguli</summary>
 
-Passing through thousands of births as also the infernal regions, our spirits wander about, secured by the fetters of their own karma.
+The sinful man who is addicted to vices, never comes to the end of his course of iniquities.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1395,7 +1378,7 @@ Passing through thousands of births as also the infernal regions, our spirits wa
 
 <details><summary>Ganguli</summary>
 
-Animate beings become miserable in the next world on account of these actions done by themselves and from the reaction of those miseries, they assume lower births and then they accumulate a new series of actions, and they consequently suffer misery over again, like sickly men partaking of unwholesome food; and although they are thus afflicted, they consider themselves to be happy and at ease and consequently their fetters are not loosened and new karma arises; and suffering from diverse miseries they turn about in this world like a wheel.
+Therefore must we strive to do what is virtuous and forbear from doing what is unrighteous. Whoever with a heart full of gratefulness and free from malice strives to do what is good, attains wealth, virtue, happiness and heaven (hereafter).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1422,6 +1405,11 @@ Animate beings become miserable in the next world on account of these actions do
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those who are purified of sins, wise, forbearing, constant in righteousness, and self-restrained enjoy continuous felicity in this as well as in the next world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1455,9 +1443,7 @@ Animate beings become miserable in the next world on account of these actions do
 
 <details><summary>Ganguli</summary>
 
-If casting off their fetters they purify themselves by their actions and practise austerities and religious meditations, then, O best of Brahmanas, they attain the Elysian regions by these numerous acts and by casting off their fetters and by the purification of karma, men attain those blissful regions where misery is unknown to those who go there. The sinful man who is addicted to vices, never comes to the end of his course of iniquities.
-
-Therefore must we strive to do what is virtuous and forbear from doing what is unrighteous. Whoever with a heart full of gratefulness and free from malice strives to do what is good, attains wealth, virtue, happiness and heaven (hereafter). Those who are purified of sins, wise, forbearing, constant in righteousness, and self-restrained enjoy continuous felicity in this as well as in the next world. Man must follow the standard of virtue of the good and in his acts imitate the example of the righteous. There are virtuous men, versed in holy writ and learned in all departments of knowledge. Man's proper duty consists in following his own proper avocation, and this being the case these latter do not become confused and mixed up.
+Man must follow the standard of virtue of the good and in his acts imitate the example of the righteous. There are virtuous men, versed in holy writ and learned in all departments of knowledge. Man's proper duty consists in following his own proper avocation, and this being the case these latter do not become confused and mixed up.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1518,6 +1504,11 @@ Therefore must we strive to do what is virtuous and forbear from doing what is u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise man delights in virtue and lives by righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञो धर्मेण रमते धर्मं चैवोपजीवति।  
@@ -1549,11 +1540,6 @@ Therefore must we strive to do what is virtuous and forbear from doing what is u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The wise man delights in virtue and lives by righteousness.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1588,7 +1574,7 @@ The wise man delights in virtue and lives by righteousness.
 
 <details><summary>Ganguli</summary>
 
-And, O good Brahmana, such a man with the wealth of righteousness which he hereby acquires, waters the root of the plant in which he finds most virtue.
+And, O good Brahmana, such a man with the wealth of righteousness which he hereby acquires, waters the root of the plant in which he finds most virtue. The virtuous man acts thus and his mind is calmed. He is pleased with his friends in this world and he also attains happiness hereafter.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1617,6 +1603,11 @@ And, O good Brahmana, such a man with the wealth of righteousness which he hereb
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Virtuous people, O good man, acquire dominion over all and the pleasure of beauty, flavour, sound and touch according to their desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्य च फलं लब्ध्वा न तृप्यति महाद्विज ॥ ४९ ॥  
@@ -1642,11 +1633,6 @@ And, O good Brahmana, such a man with the wealth of righteousness which he hereb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-The virtuous man acts thus and his mind is calmed.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1681,7 +1667,7 @@ The virtuous man acts thus and his mind is calmed.
 
 <details><summary>Ganguli</summary>
 
-He is pleased with his friends in this world and he also attains happiness hereafter. Virtuous people, O good man, acquire dominion over all and the pleasure of beauty, flavour, sound and touch according to their desire. These are known to be the rewards of virtue.
+These are known to be the rewards of virtue.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1719,7 +1705,7 @@ He is pleased with his friends in this world and he also attains happiness herea
 
 But the man of enlightened vision, O great Brahmana, is not satisfied with reaping the fruits of righteousness.
 
-Not content with that, he with the light of spiritual wisdom that is in him, becomes indifferent to pain and pleasure and the vice of the world influenceth him not. Of his own free will he becometh indifferent to worldly pursuits but he forsaketh not virtue. Observing that everything worldly is evanescent, he trieth to renounce everything and counting on more chance he deviseth means for the attainment of salvation.
+Not content with that, he with the light of spiritual wisdom that is in him, becomes indifferent to pain and pleasure and the vice of the world influenceth him not. Of his own free will he becometh indifferent to worldly pursuits but he forsaketh not virtue. Observing that everything worldly is evanescent, he trieth to renounce everything and counting on more chance he deviseth means for the attainment of salvation. Thus doth he renounce the pursuits of the world, shuneth the ways of sin, becometh virtuous and at last attaineth salvation. Spiritual wisdom is the prime requisite of men for salvation, resignation and forbearance are its roots.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1755,7 +1741,7 @@ Not content with that, he with the light of spiritual wisdom that is in him, bec
 
 <details><summary>Ganguli</summary>
 
-Thus doth he renounce the pursuits of the world, shuneth the ways of sin, becometh virtuous and at last attaineth salvation.
+By this means he attaineth all the objects of this desire.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1791,7 +1777,7 @@ Thus doth he renounce the pursuits of the world, shuneth the ways of sin, become
 
 <details><summary>Ganguli</summary>
 
-Spiritual wisdom is the prime requisite of men for salvation, resignation and forbearance are its roots. By this means he attaineth all the objects of this desire. But subduing the senses and by means of truthfulness and forbearance, he attaineth, O good Brahmana, the supreme asylum of Brahma.'
+But subduing the senses and by means of truthfulness and forbearance, he attaineth, O good Brahmana, the supreme asylum of Brahma.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

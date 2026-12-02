@@ -29,7 +29,7 @@ title_full = "150 व्याकुल हुए दुर्योधनका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–2)</summary>
+<details><summary>Ganguli</summary>
 
 "Sanjaya said, Upon the fall, O king, of the ruler of the Sindhus, thy son Suyodhana, his face bedewed with tears, and himself filled with grief and breathing hot sighs like a snake whose fangs have been broken, that offender against the whole world, viz., thy son, experienced bitter affliction.
 </details>
@@ -202,7 +202,7 @@ I think, there is no one that can protect my army, no, not even Purandara himsel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 8–9)</summary>
+<details><summary>Ganguli</summary>
 
 He, relying upon whom I have been engaged in this passage-at-arms in battle, alas, that Karna hath been defeated in battle and Jayadratha slain. That Karna relying upon whose energy I regarded Krishna as straw who came to sue me for peace, alas, that Karna hath been vanquished in battle.'
 </details>
@@ -359,9 +359,9 @@ I came to battle, placing that grandsire of mine, viz., the heroic Bhishma, at o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 14–16)</summary>
+<details><summary>Ganguli</summary>
 
-Another disciple of thine, viz., the invincible Savyasachin, having slain seven. Akshauhinis of troops hath despatched king Jayadratha to Yama's abode.
+Another disciple of thine, viz., the invincible Savyasachin, having slain seven. Akshauhinis of troops hath despatched king Jayadratha to Yama's abode. How, O preceptor, shall I be freed from the debt I owe to those allies of mine who, desirous of victory to me and ever engaged in my good, have gone to Yama's abode?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,9 +406,9 @@ Another disciple of thine, viz., the invincible Savyasachin, having slain seven.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–18)</summary>
+<details><summary>Ganguli</summary>
 
-How, O preceptor, shall I be freed from the debt I owe to those allies of mine who, desirous of victory to me and ever engaged in my good, have gone to Yama's abode?
+Those lords of earth who had desired the sovereignty of the earth, are now lying on the earth, abandoning all their earthly prosperity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,9 +456,9 @@ How, O preceptor, shall I be freed from the debt I owe to those allies of mine w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 19–20)</summary>
+<details><summary>Ganguli</summary>
 
-Those lords of earth who had desired the sovereignty of the earth, are now lying on the earth, abandoning all their earthly prosperity.
+Truly, I am a coward.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -509,7 +509,7 @@ Those lords of earth who had desired the sovereignty of the earth, are now lying
 
 <details><summary>Ganguli</summary>
 
-Truly, I am a coward. Having caused such a slaughter of friends, I dare not think that I shall be sanctified by performing even a hundred horse-sacrifices.
+Having caused such a slaughter of friends, I dare not think that I shall be sanctified by performing even a hundred horse-sacrifices.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,11 +532,11 @@ Truly, I am a coward. Having caused such a slaughter of friends, I dare not thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 22–28)</summary>
+<details><summary>Ganguli</summary>
 
 I am covetous and sinful and a transgressor against righteousness. Through my acts alone, these lords of earth, in their desire for victory, have gone to Yama's abode. Why, in presence of those kings, does not the earth yield me a hole (through which to sink), since I am so sinful in behaviour and such a fomenter of internecine dissensions!
 
-Alas, what will the grandsire with blood-red eyes, that invincible hero who hath conquered the other world, tell me in the midst of the kings when he meets me? Behold that mighty bowman, Jalasandha, slain by Satyaki.
+Alas, what will the grandsire with blood-red eyes, that invincible hero who hath conquered the other world, tell me in the midst of the kings when he meets me? Behold that mighty bowman, Jalasandha, slain by Satyaki. That great car-warrior, that hero, came proudly to battle for my sake, prepared to lay down his life.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +559,11 @@ Alas, what will the grandsire with blood-red eyes, that invincible hero who hath
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the ruler of the Kamvojas slain, as also Alamvusha and many other allies of mine, what object can I have for preserving my life? Those unretreating heroes who, fighting for my sake and struggling to the utmost of their powers to vanquish my foes, have laid down their lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम्बोजं निहतं दृष्ट्वा तथालम्बुषमेव च।  
@@ -580,6 +585,11 @@ Alas, what will the grandsire with blood-red eyes, that invincible hero who hath
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall today, O scorcher of foes, exerting the utmost measure of my might, free myself from the debt that I owe them and gratify them with oblations of water by repairing to the Yamuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +614,11 @@ Alas, what will the grandsire with blood-red eyes, that invincible hero who hath
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of all bearers of arms, I tell thee truly and swear by the good acts I have performed, by the prowess I possess and by my sons, that slaying all the Panchalas with the Pandavas, I shall obtain peace of mind, or slain by them in battle I shall repair to those regions whither those allies of mine have gone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,11 +676,6 @@ Alas, what will the grandsire with blood-red eyes, that invincible hero who hath
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-That great car-warrior, that hero, came proudly to battle for my sake, prepared to lay down his life.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हीदानीं सहाया मे परीप्सन्त्यनुपस्कृताः।  
@@ -685,6 +695,11 @@ That great car-warrior, that hero, came proudly to battle for my sake, prepared 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall certainly proceed thither whither those bulls among men, slain, while engaged in battle for my sake, by Arjuna have gone!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +721,11 @@ That great car-warrior, that hero, came proudly to battle for my sake, prepared 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our allies, seeing that they are not well-protected by us, no longer desire to stand by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतो विनिहताः सर्वे येऽस्मज्जयचिकीर्षवः।  
@@ -726,6 +746,13 @@ That great car-warrior, that hero, came proudly to battle for my sake, prepared 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, they now regard the Pandavas to be preferable to ourselves.
+
+Thyself, of sure aim, hast ordained our extermination in battle, for thou treatest Arjuna leniently, since he is thy disciple. It is for this that all those have been slain who had endeavoured to secure victory to us. It seems that only Karna now wishes us victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि मित्रमविज्ञाय याथातथ्येन मन्दधीः।  
@@ -745,6 +772,11 @@ That great car-warrior, that hero, came proudly to battle for my sake, prepared 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man of weak understanding who without duly examining another, accepteth him for a friend and engageth him in concerns that require friends for their accomplishment, is certain to suffer injury even so hath this affair of mine been managed by my best friend! I am exceedingly covetous, sinful, crooked-hearted, and characterised by avarice!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +803,11 @@ That great car-warrior, that hero, came proudly to battle for my sake, prepared 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, king Jayadratha hath been slain, and Somadatta's son also of great energy, and the Abhishahas, the Surasenas, the Sivis, and the Vasatis!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -817,6 +854,11 @@ That great car-warrior, that hero, came proudly to battle for my sake, prepared 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall go thither today whither those bulls among men, slain, while engaged in battle for my sake, by Arjuna, have gone. In the absence of those bulls among men, I have no need for life. O preceptor of the sons of Pandu, let me have thy permission in this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

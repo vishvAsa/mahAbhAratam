@@ -41,7 +41,7 @@ _इदं तु ते गृह्यतमं_ 3_ प्रवक्ष्�
 
 <details><summary>Ganguli</summary>
 
-"The Holy One said, 'Once more still, O mighty-armed one, listen to my supernal words which, from desire of (thy) good, I say unto thee that wouldst be pleased (therewith).
+"The Holy One said, 'Now I will tell thee that art without envy that most mysterious knowledge along with experience, knowing which thou wilt be freed from evil.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +137,11 @@ _मया ततमिदं सर्वं जगदव्यक्तमू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is royal science, a royal mystery, highly cleansing, directly apprehensible, consistent with the sacred laws, easy to practise, (and) imperishable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः ॥ ४ ॥
@@ -227,6 +232,11 @@ _न च मत्स्थानि भूतानि पश्य मे य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those persons, O chastiser of foes, who have no faith in this sacred doctrine, not attaining to me, return to the path of this world that is subject to destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽकाशस्थितो नित्यं वायुः सर्वत्रगो महान्।  
@@ -279,6 +289,11 @@ _कल्पक्षये_ ३_ पुनस्तानि कल्पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This entire universe is pervaded by me in my unmanifest form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,11 +430,6 @@ _मोघाशा_ २_ मोघकर्माणो_ ३_ मोघज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The hosts of gods know not my origin, nor the great Rishis, since I am, in every way, the source of the gods and the great Rishis.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः ॥ १२ ॥
@@ -517,11 +527,6 @@ _नमस्यन्तश्च मां भक्त्या नित्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He that knoweth me as the Supreme Lord of the worlds, without birth and beginning, (he), undeluded among mortals, is free from all sins.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते।  
@@ -572,11 +577,6 @@ _मन्त्रोऽहमहमेवाज्यमहमग्निर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Intelligence, knowledge, the absence of delusion, forgiveness, truth, self-restraint, and tranquillity, pleasure, pain, birth, death, fear, and also security, abstention from harm, evenness of mind, contentment, ascetic austerities, gift, fame, infamy, these several attributes of creatures arise from me.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,11 +672,6 @@ _प्रभवः प्रलयः स्थानं निधानं ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The Seven great Rishis, the four Maharishis before (them), and the Manus, partaking of my nature, were born from my mind, of whom in this world are these offsprings. He that knoweth truly this pre-eminence and mystic power of mine, becometh possessed of unswerving devotion.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैविद्या मां सोमपाः पूतपापा  
@@ -705,11 +700,6 @@ The Seven great Rishis, the four Maharishis before (them), and the Manus, partak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Of this (there is) no doubt.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,11 +778,6 @@ _येऽप्यन्यदेवता भक्ता यजन्ते �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I am the origin of all things, from me all things proceed.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥ २३ ॥
@@ -827,7 +812,11 @@ I am the origin of all things, from me all things proceed.
 
 <details><summary>Ganguli</summary>
 
-Thinking thus, the wise, endued with my nature, worship me.
+All entities are in me, but I do not reside in them. Nor yet are all entities in me. Behold my divine power. Supporting all entities and producing all entities, myself doth not (yet) reside in (those) entities. As the great and obiquitious atmosphere always occupieth space, understand that all entities reside in me in the same way. All entities, O son of Kunti, attain to my nature at the close of a Kalpa. I create them again at the beginning of a Kalpa. Regulating my own (independent) nature I create again and in this whole assemblage of entities which is plastic in consequence of its subjection to nature. Those acts, however, O Dhananjaya, do not fetter me who sitteth as one unconcerned, being unattached to those acts (of creation). Through me, the overlooker, primal nature produceth the (universe of) mobiles and immobiles. For the reason, O son of Kunti, the universe passeth through its rounds (of birth and destruction).
+
+Not knowing my supreme nature of the great lord of all entities, ignorant people of vain hopes, vain acts, vain knowledge, confounded minds, wedded to the delusive nature of Asuras and Rakshasas, disregard me (as one) that hath assumed a human body. But high-souled ones, O son of Pritha, possessed of divine nature, and with minds directed to nothing else, worship me, knowing (me) to be the origin of all entities and undestructible. Always glorifying me, (or) striving with firm vows, (or) bowing down to me, with reverence and ever devoted, (they) worship me. Others again, performing the sacrifice of knowledge, worship me, (some) as one, (some) as distinct, (some) as pervading the universe, in many forms. I am the Vedic sacrifice, I am the sacrifice enjoined in the Smritis, I am Swadha, I am the medicament produced from herbs; I am the mantra, I am the sacrificial libation, I am the fire, and I am the (sacrificial) offering. I am the father of this universe, the mother, the creator, grandsire; (I am) the thing to be known, the means by which everything is cleaned, the syllable Om, the Rik, the Saman and the Yajus, (I am) the goal, the supporter, the lord, the on-looker, the abode, the refuge, the friend, the source, the destruction, the support, the receptacle; and the undestructible seed. I give heat, I produce and suspend rain; I am immortality, and also death; and I am the existent and the non-existent, O Arjuna.
+
+They who know the three branches of knowledge, also drink the Soma juice, and whose sins have been cleansed worshipping me by sacrifices, seek admission into heaven; and these attaining to the sacred region of the chief of the gods, enjoy in heaven the celestial pleasure of the gods. Having enjoyed that celestial world of vast extent, upon exhaustion of their merit they re-enter the mortal world. It is thus that they who accept the doctrines of the three Vedas and wish for objects of desires, obtain going and coming. Those persons who, thinking (of me) without directing their minds to anything else, worship me, of those who are (thus) always devoted (to me)--I make them gifts and preserve what they have.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -897,6 +886,11 @@ Thinking thus, the wise, endued with my nature, worship me.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even those devotees who, endued with faith worship other godheads even they, O son of Kunti, worship me alone, (though) irregularly. I am the enjoyer, as also the lord, of all sacrifices. They, however, do not know me truly; hence they fall off (from heaven). They whose vows are directed to the Pitris attain to the Pitris; who direct (their) worship to the inferior spirits called Bhutas attain to Bhutas; they who worship me, attain even to myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।
@@ -939,11 +933,6 @@ _तदहं भक्त्युहृतमश्नामि_ १ २_ प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Their hearts on me, their lives devoted to me, instructing one another, and gloryfying me they are ever contented and happy.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्‌ करोषि यदश्नासि यज्जुहोषि ददासि यत्।  
@@ -974,6 +963,13 @@ Their hearts on me, their lives devoted to me, instructing one another, and glor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who offer me with reverence, leaf, flower, fruit, water--that offered with reverence, I accept from him whose self is pure. Whatever thou dost, whatever eatest, whatever drinkest, whatever givest, whatever austerities thou performest, manage it in such a way, O son of Kunti, that it may be an offering to me.
+
+Thus mayst thou be freed from the fetters of action having good and evil fruits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,11 +1009,6 @@ _संन्यासयोगयुक्तात्मा_ १_ विमु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Unto them always devoted, and worshipping (me) with love, I give that devotion in the form of knowledge by which they come to me.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः।  
@@ -1050,6 +1041,11 @@ _अपि_ १_ चेत् सुदुराचारो_ २_ भजते 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With self endued with renunciation and devotion, thou wilt be released and will come to me. I am alike to all creatures; there is none hateful to me, none dear. They, however, who worship me with reverence are in me and I also am in them. If even a person of exceedingly wicked conduct worshippeth me, without worshipping any one else, he should certainly be regard as good, for his efforts are well-directed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,11 +1082,6 @@ _अपि_ १_ चेत् सुदुराचारो_ २_ भजते 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Of them, for compassion's sake.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1152,6 +1143,11 @@ _किं पुनर्ब्राह्मणाः_ १_ पुण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Such a person) soon becometh of virtuous soul, and attaineth to eternal tranquillity. Know, O son of Kunti, that none devoted to me is ever lost. For, O son of Pritha, even they who may be of sinful birth, women, Vaisyas, and also Sudras, even they, resorting to me, attain to the supreme goal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1299,6 +1295,11 @@ _तद्य इह रमणीयचरणा अभ्याशो ह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What then (shall I say) of holy Brahmanas and saints who are my devotees? Having come to this transient and miserable world, be engaged in my worship. Fix thy mind on me; be my devotee, my worshipper; bow to me; and thus making me thy refuge and applying thy self to abstraction, thou wilt certainly come to me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

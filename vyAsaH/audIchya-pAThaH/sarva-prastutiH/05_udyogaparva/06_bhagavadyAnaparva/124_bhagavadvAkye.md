@@ -254,6 +254,11 @@ Thus addressed, he of Vrishni's race, conversant with the truths of virtue and p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to act righteously as I indicate. Possessed of learning and endued with excellent behaviour, thou art adorned with every excellent quality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाप्राज्ञकुले जातः साध्वेतत् कर्तुमर्हसि ॥ ९ ॥  
@@ -279,11 +284,6 @@ Thus addressed, he of Vrishni's race, conversant with the truths of virtue and p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-It behoveth thee to act righteously as I indicate.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,8 +312,6 @@ It behoveth thee to act righteously as I indicate.
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Ganguli</summary>
-
-Possessed of learning and endued with excellent behaviour, thou art adorned with every excellent quality.
 
 They that are born in ignoble families, or are wicked-souled, cruel, and shameless, they only, O sire, act in the way that seemeth acceptable to thee. In this world, the inclinations of those only that are righteous seem to be consistent with the dictates of virtue and profit. The inclinations, however, of those that are unrighteous seem to be perverse.
 </details>
@@ -512,6 +510,11 @@ Such conduct will be agreeable to and conducive to the happiness of Dhritarashtr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole world, O sire, will derive benefit from that peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रेयो हि मन्यन्ते पिता यच्छास्ति भारत।  
@@ -557,6 +560,11 @@ Such conduct will be agreeable to and conducive to the happiness of Dhritarashtr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art endued with modesty, born in a noble race, hast learning and kindness of heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,11 +667,6 @@ Such conduct will be agreeable to and conducive to the happiness of Dhritarashtr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-The whole world, O sire, will derive benefit from that peace.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां मतमतिक्रम्य योऽसतां वर्तते मते।  
@@ -704,11 +707,6 @@ The whole world, O sire, will derive benefit from that peace.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thou art endued with modesty, born in a noble race, hast learning and kindness of heart.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसत्सेवी वृथाचारो न श्रोता सुहृदां सताम्।  
@@ -731,7 +729,9 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 
 <details><summary>Ganguli</summary>
 
-Be obedient, O sire, to the commands of thy father, and also of thy mother, O bull of Bharata's race. They that are good sons always regard that to be beneficial which their fathers command. Indeed, when overtaken by calamity, every one recollects the injunctions of his father.
+Be obedient, O sire, to the commands of thy father, and also of thy mother, O bull of Bharata's race. They that are good sons always regard that to be beneficial which their fathers command. Indeed, when overtaken by calamity, every one recollects the injunctions of his father. Peace with the Pandavas, O sire, recommend itself to thy father. Let it, therefore, O chief of the Kurus recommend itself to thee also with thy counsellors. That mortal who having listened to the counsels of friends doth not act according to them, is consumed at the end by the consequences of his disregard, like him who swalloweth the fruit called Kimpaka. He that from folly doth not accept beneficial counsels, unnerved by procrastination and unable to attain his object, is obliged to repent at last. He, on the other hand, who having listened to beneficial counsels accepteth them at once, abandoning his opinion, always winneth happiness in the world. He that rejects the words of well-meaning friends, regarding those words as opposed to his interest, but accepts words that are really so opposed, is soon subjugated by his foes. Disregarding the opinions of the righteous he that abideth by the opinions of the wicked, soon maketh his friends weep for him in consequence of his being plunged into distress.
+
+Forsaking superior counsellors he that seeketh the advice of inferior ones, soon falleth into great distress and succeedeth not in saving himself. That companion of the sinful, who behaveth falsely and never listeneth to good friends, who honoureth strangers but hateth those that are his own, is soon, O Bharata, cast off by the Earth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +753,11 @@ Be obedient, O sire, to the commands of thy father, and also of thy mother, O bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, having quarrelled with those (the sons of Pandu), thou seekest protection from others viz., those that are sinful, incapable, and foolish. What other man is there on earth besides thee, who, disregarding kinsmen, that are all mighty charioteers, and each of whom resembleth Sakra himself, would seek protection and aid from strangers?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,9 +801,7 @@ Be obedient, O sire, to the commands of thy father, and also of thy mother, O bu
 
 <details><summary>Ganguli</summary>
 
-Peace with the Pandavas, O sire, recommend itself to thy father. Let it, therefore, O chief of the Kurus recommend itself to thee also with thy counsellors. That mortal who having listened to the counsels of friends doth not act according to them, is consumed at the end by the consequences of his disregard, like him who swalloweth the fruit called Kimpaka. He that from folly doth not accept beneficial counsels, unnerved by procrastination and unable to attain his object, is obliged to repent at last. He, on the other hand, who having listened to beneficial counsels accepteth them at once, abandoning his opinion, always winneth happiness in the world. He that rejects the words of well-meaning friends, regarding those words as opposed to his interest, but accepts words that are really so opposed, is soon subjugated by his foes. Disregarding the opinions of the righteous he that abideth by the opinions of the wicked, soon maketh his friends weep for him in consequence of his being plunged into distress.
-
-Forsaking superior counsellors he that seeketh the advice of inferior ones, soon falleth into great distress and succeedeth not in saving himself.
+Thou hast persecuted the sons of Kunti, from their very birth.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -834,7 +837,7 @@ Forsaking superior counsellors he that seeketh the advice of inferior ones, soon
 
 <details><summary>Ganguli</summary>
 
-That companion of the sinful, who behaveth falsely and never listeneth to good friends, who honoureth strangers but hateth those that are his own, is soon, O Bharata, cast off by the Earth. O bull of Bharata's race, having quarrelled with those (the sons of Pandu), thou seekest protection from others viz., those that are sinful, incapable, and foolish. What other man is there on earth besides thee, who, disregarding kinsmen, that are all mighty charioteers, and each of whom resembleth Sakra himself, would seek protection and aid from strangers? Thou hast persecuted the sons of Kunti, from their very birth. They have not been angry with thee, for the sons of Pandu are indeed virtuous.
+They have not been angry with thee, for the sons of Pandu are indeed virtuous.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -989,6 +992,13 @@ If, indeed, all these three cannot be attained, men follow at least virtue and p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, these three are pursued separately, it is seen that they that have their hearts under control, choose virtue;
+
+they that are neither good nor bad but occupy a middle station, choose profit, which is always the subject of dispute; while they that are fools choose the gratification of desire. The fool that from temptation giveth up virtue and pursueth profit and desire by unrighteous means, is soon destroyed by his senses. He that speaketh profit and desire, should yet practise virtue at the outset, for neither profit nor desire is (really) dissociated from virtue. O king, it hath been said that virtue alone is the cause of the three, for he that seeketh the three, may, by the aid of virtue alone, grow like fire when brought into contact with a heap of dry grass. O bull of Bharata's race, thou seeketh, O sire, by unrighteous means this extensive empire, flourishing with prosperity and well-known to all the monarchs of the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं तातानुपायेन लिप्ससे भरतर्षभ।  
@@ -1014,6 +1024,11 @@ If, indeed, all these three cannot be attained, men follow at least virtue and p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, he that behaveth falsely towards those that live and conduct themselves righteously, certainly cutteth down his own self, like a forest with an axe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1045,9 +1060,7 @@ If, indeed, all these three cannot be attained, men follow at least virtue and p
 
 <details><summary>Ganguli</summary>
 
-If, again, these three are pursued separately, it is seen that they that have their hearts under control, choose virtue;
-
-they that are neither good nor bad but occupy a middle station, choose profit, which is always the subject of dispute; while they that are fools choose the gratification of desire. The fool that from temptation giveth up virtue and pursueth profit and desire by unrighteous means, is soon destroyed by his senses. He that speaketh profit and desire, should yet practise virtue at the outset, for neither profit nor desire is (really) dissociated from virtue. O king, it hath been said that virtue alone is the cause of the three, for he that seeketh the three, may, by the aid of virtue alone, grow like fire when brought into contact with a heap of dry grass. O bull of Bharata's race, thou seeketh, O sire, by unrighteous means this extensive empire, flourishing with prosperity and well-known to all the monarchs of the earth. O king, he that behaveth falsely towards those that live and conduct themselves righteously, certainly cutteth down his own self, like a forest with an axe. One must not seek to confound his understanding whose overthrow one doth not like, for, if one's understanding is confounded, one can never devote his attention to what is beneficial.
+One must not seek to confound his understanding whose overthrow one doth not like, for, if one's understanding is confounded, one can never devote his attention to what is beneficial.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1550,6 +1563,8 @@ Let not the race of Kauravas be exterminated or reduced. O king, let not people 
 <details><summary>Ganguli</summary>
 
 Those mighty car-warriors, the Pandavas (if peace be made) will install thee as the Yuvaraja, and thy father Dhritarashtra, that lord of men, as the sovereign of this extensive empire.
+
+Do not, O sire, disregard the prosperity that is awaiting thee and is sure to come.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1594,7 +1609,7 @@ Those mighty car-warriors, the Pandavas (if peace be made) will install thee as 
 
 <details><summary>Ganguli</summary>
 
-Do not, O sire, disregard the prosperity that is awaiting thee and is sure to come.
+Giving to the sons of Pritha half the kingdom, win thou great prosperity. Making peace with the Pandavas and acting according to the counsels of thy friends, and rejoicing with them, thou art sure to obtain what is for thy good for ever and ever.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

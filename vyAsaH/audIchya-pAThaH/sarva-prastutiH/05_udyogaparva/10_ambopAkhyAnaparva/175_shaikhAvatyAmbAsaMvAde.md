@@ -141,7 +141,7 @@ Therefore, O blessed one, go back thither unto Bhishma's presence.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 5–6)</summary>
+<details><summary>Ganguli</summary>
 
 I no longer desire thee that was forcibly ravished by Bhishma.
 </details>
@@ -186,7 +186,7 @@ I no longer desire thee that was forcibly ravished by Bhishma.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 7–9)</summary>
+<details><summary>Ganguli</summary>
 
 Indeed, when Bhishma, having vanquished the kings, took thee away, thou didst go with him cheerfully.
 </details>
@@ -294,7 +294,7 @@ Hearing these words of his, Amva then, O king, afflicted with the arrows of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 13–14)</summary>
+<details><summary>Ganguli</summary>
 
 The abandonment (by one) of those that are attached (to him) is never applauded in the scriptures.
 </details>
@@ -364,9 +364,9 @@ Having solicited Ganga's son who never retreats from battle, and having at last 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 16–17)</summary>
+<details><summary>Ganguli</summary>
 
-O lord of the Salwas, I swear, O tiger among men, by touching my own head that I have never thought of any other husband than thee! I do not, O great king, come to thee as one who was to have been wedded to another! I tell thee the truth, O Salwa, truly swearing by my soul!
+O lord of the Salwas, I swear, O tiger among men, by touching my own head that I have never thought of any other husband than thee!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,7 +411,7 @@ O lord of the Salwas, I swear, O tiger among men, by touching my own head that I
 
 <details><summary>Ganguli</summary>
 
-Take me, O thou of large eyes, me--a maiden come to thee of her own accord--one unbetrothed to another, one desirous of thy grace!'
+I do not, O great king, come to thee as one who was to have been wedded to another!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,9 +440,9 @@ Take me, O thou of large eyes, me--a maiden come to thee of her own accord--one 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 19–20)</summary>
+<details><summary>Ganguli</summary>
 
-Although she spoke in this strain, Salwa, however, O chief of the Bharatas, rejected that daughter of the ruler of Kasi, like a snake casting off his slough. Indeed, although that king was earnestly solicited with diverse expressions such as these, the lord of the Salwas still did not, O bull of the Bharata race, manifest any inclination for accepting the girl.
+I tell thee the truth, O Salwa, truly swearing by my soul! Take me, O thou of large eyes, me--a maiden come to thee of her own accord--one unbetrothed to another, one desirous of thy grace!' Although she spoke in this strain, Salwa, however, O chief of the Bharatas, rejected that daughter of the ruler of Kasi, like a snake casting off his slough. Indeed, although that king was earnestly solicited with diverse expressions such as these, the lord of the Salwas still did not, O bull of the Bharata race, manifest any inclination for accepting the girl.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,7 +485,7 @@ Although she spoke in this strain, Salwa, however, O chief of the Bharatas, reje
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–22)</summary>
+<details><summary>Ganguli</summary>
 
 Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes bathed in tears, said these words with a voice choked with tears and grief, 'Cast off, O king, by thee, whithersoever I may go, the righteous will be my protectors, for truth is indestructible!'
 </details>
@@ -565,7 +565,7 @@ Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 24–26)</summary>
+<details><summary>Ganguli</summary>
 
 Go, go,--were the words that Salwa said unto her repeatedly.
 </details>
@@ -620,6 +620,11 @@ Go, go,--were the words that Salwa said unto her repeatedly.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am in terror of Bhishma, O thou of fair hips, thou art Bhishma's capture!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्क्रामन्ती तु नगराच्चिन्तयामास दुःखिता।  
@@ -639,11 +644,6 @@ _भीष्मजी कहते हैं—_ राजन्! नगरस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-I am in terror of Bhishma, O thou of fair hips, thou art Bhishma's capture!
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,9 +670,11 @@ I am in terror of Bhishma, O thou of fair hips, thou art Bhishma's capture!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 28–45)</summary>
+<details><summary>Ganguli</summary>
 
 Thus addressed by Salwa destitute of foresight, that maiden issued out of his city sorrowfully and wailing like a she-osprey.'"
+
+"Bhishma said, 'Issuing out of the city, Amva reflected sorrowfully in this strain. 'There is not in the whole world a young woman in such a miserable plight as I! Alas, destitute of friends, I am rejected by Salwa also!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -695,6 +697,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I cannot go back to the city named after an elephant, for I was permitted by Bhishma to leave that city, expectant of Salwa! Whom then shall I blame? Myself? Or, the invincible Bhishma?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +730,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, that foolish father of mine who made arrangements for my self-choice? Perhaps, it is my own fault!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +765,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why did I not leap down before from Bhishma's car, when that fierce battle took place, for coming to Salwa? That I am so afflicted now, as if deprived of my senses, is the fruit of that omission of mine! Cursed be Bhishma! Cursed be my own wretched father of foolish understanding, who had arranged prowess to be my dower, sending me out as if I were a woman (disposed) for a consideration! Cursed be myself! Cursed be king Salwa himself and cursed be my creator too! Cursed be they through whose fault such great misery hath been mine! Human beings always suffer what is destined for them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिङ्‌मां धिक् शाल्वराजानं धिग् धातारमथापि वा।  
@@ -772,6 +789,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The cause, however, of my present affliction is Bhishma, the son of Santanu; I, therefore, see that at present my vengeance should fall upon him, either through ascetic austerities or by battle, for he is the cause of my woe!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +815,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But what king is there that would venture to vanquish Bhishma in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भीष्मे प्रतिकर्तव्यमहं पश्यामि साम्प्रतम्।  
@@ -813,6 +840,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having settled this, she issued out of the city for repairing to an asylum of the high-souled ascetics of virtuous deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को नु भीष्मं युधा जेतुमुत्सहेत महीपतिः।  
@@ -832,6 +864,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The night she stayed there, surrounded by those ascetics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,6 +891,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that lady of sweet smiles told those ascetics, O Bharata, all that had happened to herself with the minutest details, O mighty-armed one, about her abduction, and her rejection by Salwa.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचख्यौ च यथावृत्तं सर्वमात्मनि भारत।  
@@ -874,6 +916,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"There lived in that asylum an eminent Brahmana of rigid vows, and his name was Saikhavatya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +953,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with ascetic merit of a high order, he was a preceptor of the scriptures and the Aranyakas. And the sage Saikhavatya, of great ascetic merit, addressed that afflicted maiden, that chaste girl sighing heavily in grief, and said, 'If it hath been so, O blessed lady, what can high-souled ascetics residing in their (woody) retreats and engaged in penances do?' That maiden, however, O king, answered him, saying, 'Let mercy be shown to me; I desire a life in the woods, having renounced the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तां तामाह स मुनिः शैखावत्यो महातपाः।  
@@ -925,6 +977,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will practise the severest of ascetic austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1028,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All that I now suffer is certainly the fruit of those sins that I had committed from ignorance in my former life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयैव यानि कर्माणि पूर्वदेहे तु मूढया।  
@@ -990,6 +1052,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not venture to go back to my relatives, ye ascetics, rejected and cheerless that I am knowing that I have been humiliated by Salwa! Ye that have washed away your sins, godlike as ye are, I desire that ye should instruct me in ascetic penance!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1035,6 +1102,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, let mercy be shown to me!' Thus addressed, that sage then comforted the maiden by examples and reasons borrowed from the scriptures. And having consoled her thus, he promised, with the other Brahmanas, to do what she desired.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

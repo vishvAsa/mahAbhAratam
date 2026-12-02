@@ -115,11 +115,6 @@ Repair now to the inner apartments of king Dhritarashtra and serve the king's re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O handsome one, select thou another husband now,--one who will not make thee a slave by gambling. It is well-known that women, especially that are slaves, are not censurable if they proceed with freedom in electing husbands. Therefore let it be done by thee.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यं वृणीष्व पतिमाशु भाविनि  
@@ -157,7 +152,7 @@ O handsome one, select thou another husband now,--one who will not make thee a s
 
 <details><summary>Ganguli</summary>
 
-Nakula hath been won, as also Bhimasena, and Yudhishthira also, and Sahadeva, and Arjuna. And, O Yajnaseni, thou art now a slave. Thy husbands that are slaves cannot continue to be thy lords any longer.
+O handsome one, select thou another husband now,--one who will not make thee a slave by gambling. It is well-known that women, especially that are slaves, are not censurable if they proceed with freedom in electing husbands. Therefore let it be done by thee. Nakula hath been won, as also Bhimasena, and Yudhishthira also, and Sahadeva, and Arjuna. And, O Yajnaseni, thou art now a slave. Thy husbands that are slaves cannot continue to be thy lords any longer.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,11 +369,6 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And sparkles of fire began to be emitted from every organ of sense of Bhima filled with wrath, like those that come out of every crack and orifice in the body of a blazing tree.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु कौन्तेयमपोह्य वसनं स्वकम्।  
@@ -458,6 +448,11 @@ And sparkles of fire began to be emitted from every organ of sense of Bhima fill
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And sparkles of fire began to be emitted from every organ of sense of Bhima filled with wrath, like those that come out of every crack and orifice in the body of a blazing tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धस्य तस्य सर्वेभ्यः स्रोतोभ्यः पावकर्चिषः।  
@@ -534,7 +529,7 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 
 <details><summary>Ganguli</summary>
 
-Alas, the Kauravas are even now engaged in sinful consultations. Ye Kauravas, take to your heart this high precept that I declare. If virtue is persecuted, the whole assembly becometh polluted.
+Alas, the Kauravas are even now engaged in sinful consultations.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,7 +574,7 @@ Alas, the Kauravas are even now engaged in sinful consultations. Ye Kauravas, ta
 
 <details><summary>Ganguli</summary>
 
-If Yudhishthira had staked her before he was himself won, he would certainly have been regarded as her master. If, however a person staketh anything at a time when he himself is incapable of holding any wealth, to win it is very like obtaining wealth in a dream.
+Ye Kauravas, take to your heart this high precept that I declare. If virtue is persecuted, the whole assembly becometh polluted. If Yudhishthira had staked her before he was himself won, he would certainly have been regarded as her master. If, however a person staketh anything at a time when he himself is incapable of holding any wealth, to win it is very like obtaining wealth in a dream.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1149,14 +1144,6 @@ _द्रौपदी बोली—_ भगवन्! लोभ धर्म�
 'Dhritarashtra said,--'O blessed daughter, let it be as thou desirest. Ask thou a third boon, for thou hast not been sufficiently honoured with two boons. Virtuous in thy behaviour, thou art the foremost of all my daughters-in-law.
 
 Draupadi said,--'O best of kings, O illustrious one, covetousness always bringeth about loss of virtue. I do not deserve a third boon. Therefore I dare not ask any. O king of kings, it hath been said that a Vaisya may ask one boon; a Kshatriya lady, two boons; a Kshatriya male, three, and a Brahmana, a hundred. O king, these my husbands freed from the wretched state of bondage, will be able to achieve prosperity by their own virtuous acts!'"
-
-"Karna said,--'We have never heard of such an act (as this one of Draupadi), performed by any of the women noted in this world for their beauty. When the sons of both Pandu and Dhritarashtra were excited with wrath, this Draupadi became unto the sons of Pandu as their salvation. Indeed the princess of Panchala, becoming as a boat unto the sons of Pandu who were sinking in a boatless ocean of distress, hath brought them in safety to the shore.'"
-
-Vaisampayana continued,--"Hearing these words of Karna in the midst of the Kurus,--viz., that the sons of Pandu were saved by their wife,--the angry Bhimasena in great affliction said (unto Arjuna),--'O Dhananjaya, it hath been said by Devala three lights reside in every person, viz., offspring, acts and learning, for from these three hath sprung creation. When life becometh extinct and the body becometh impure and is cast off by relatives, these three become of service to every person. But the light that is in us hath been dimmed by this act of insult to our wife. How, O Arjuna, can a son born from this insulted wife of ours prove serviceable to us?
-
-"Arjuna replied,--'Superior persons, O Bharata, never prate about the harsh words that may or may not be uttered by inferior men. Persons that have earned respect for themselves, even if they are able to retaliate, remember not the acts of hostility done by their enemies, but, on the other hand, treasure up only their good deeds.'
-
-'Bhima said,--'Shall I, O king, slay, without loss of time all these foes assembled together, even here, or shall I destroy them, O Bharata, by the roots, outside this palace? Or, what need is there of words or of command? I shall slay all these even now, and rule thou the whole earth, O king, without a rival. And saying this, Bhima with his younger brothers, like a lion in the midst of a herd of inferior animals, repeatedly cast his angry glances around. But Arjuna, however, of white deeds, with appealing looks began to pacify his elder brother. And the mighty-armed hero endued with great prowess began to burn with the fire of his wrath. And, O king, this fire began to issue out of Vrikodara's ears and other senses with smoke and sparks and flames. And his face became terrible to behold in consequence of his furrowed brows like those of Yama himself at the time of the universal destruction. Then Yudhishthira forbade the mighty hero, embracing him with his arms and telling him 'Be not so. Stay in silence and peace.' And having pacified the mighty-armed one with eyes red in wrath, the king approached his uncle Dhritarashtra, with hands joined in entreaty."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

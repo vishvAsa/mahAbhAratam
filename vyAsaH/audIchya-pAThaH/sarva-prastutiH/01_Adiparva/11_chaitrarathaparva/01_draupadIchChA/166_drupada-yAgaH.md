@@ -719,11 +719,6 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O Yaja, perform that sacrifice by means of which I may obtain a son invincible in battle and capable of slaying Drona.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुर्वर्थ इति चाकाममुपयाजमचोदयत् ।  
@@ -752,6 +747,11 @@ O Yaja, perform that sacrifice by means of which I may obtain a son invincible i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yaja, perform that sacrifice by means of which I may obtain a son invincible in battle and capable of slaying Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,11 +809,6 @@ Ready am I to give thee ten thousand kine.' Hearing these words of Drupada, Yaja
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Yaja then began to recollect the various ceremonies appertaining to the particular sacrifice.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याजस्तु हवनस्यान्ते देवीमाज्ञापयत् तदा।  
@@ -850,6 +845,11 @@ Yaja then began to recollect the various ceremonies appertaining to the particul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yaja then began to recollect the various ceremonies appertaining to the particular sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,7 +1013,7 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 
 <details><summary>Ganguli</summary>
 
-And immediately after his birth, he ascended an excellent chariot and went about in it for some time. Then the Panchalas in great joy shouted, 'Excellent, Excellent.' The very earth seemed at that time unable to bear the weight of the Panchalas mad with joy. Then, marvellous to say, the voice of some invisible spirit in the skies said, 'This prince hath been born for the destruction of Drona. He shall dispel all the fears of the Panchalas and spread their fame. He shall also remove the sorrow of the king.'
+And immediately after his birth, he ascended an excellent chariot and went about in it for some time. Then the Panchalas in great joy shouted, 'Excellent, Excellent.' The very earth seemed at that time unable to bear the weight of the Panchalas mad with joy.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1050,11 +1050,6 @@ And immediately after his birth, he ascended an excellent chariot and went about
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And there arose, after this from the centre of the sacrificial platform, a daughter also, called Panchali, who, blest with great good fortune, was exceedingly handsome.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1102,11 +1097,6 @@ And there arose, after this from the centre of the sacrificial platform, a daugh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Her eyes were black, and large as lotus-petals, her complexion was dark, and her locks were blue and curly. Her nails were beautifully convex, and bright as burnished copper; her eye-brows were fair, and bosom was deep. Indeed, she resembled the veritable daughter of a celestial born among men. Her body gave out fragrance like that of a blue lotus, perceivable from a distance of full two miles. Her beauty was such that she had no equal on earth.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुषं विग्रहं कृत्वा साक्षादमरवर्णिनी।  
@@ -1134,7 +1124,7 @@ Her eyes were black, and large as lotus-petals, her complexion was dark, and her
 
 <details><summary>Ganguli</summary>
 
-Like a celestial herself, she could be desired (in marriage) by a celestial, a Danava, or a: Yaksha.
+Then, marvellous to say, the voice of some invisible spirit in the skies said, 'This prince hath been born for the destruction of Drona.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1157,11 +1147,6 @@ Like a celestial herself, she could be desired (in marriage) by a celestial, a D
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-When this girl of fair hips was born an incorporeal voice said, 'This dark-complexioned girl will be the first of all women, and she will be the cause of the destruction of many Kshatriyas.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चापि जातां सुश्रोणीं वागुवाचाशरीरिणी।  
@@ -1181,11 +1166,6 @@ When this girl of fair hips was born an incorporeal voice said, 'This dark-compl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-This slender-waisted one will, in time, accomplish the purpose of the gods, and along with her many a danger will overtake the Kauravas.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1209,7 +1189,7 @@ This slender-waisted one will, in time, accomplish the purpose of the gods, and 
 
 <details><summary>Ganguli</summary>
 
-On hearing these words, the Panchalas uttered a loud leonine roar, and the earth was unable to bear the weight of that joyous concourse.
+He shall dispel all the fears of the Panchalas and spread their fame.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1258,6 +1238,11 @@ On hearing these words, the Panchalas uttered a loud leonine roar, and the earth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He shall also remove the sorrow of the king.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युवाच तं याजो राज्ञः प्रियचिकीर्षया।  
@@ -1277,6 +1262,11 @@ On hearing these words, the Panchalas uttered a loud leonine roar, and the earth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there arose, after this from the centre of the sacrificial platform, a daughter also, called Panchali, who, blest with great good fortune, was exceedingly handsome. Her eyes were black, and large as lotus-petals, her complexion was dark, and her locks were blue and curly. Her nails were beautifully convex, and bright as burnished copper; her eye-brows were fair, and bosom was deep.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1303,6 +1293,11 @@ On hearing these words, the Panchalas uttered a loud leonine roar, and the earth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, she resembled the veritable daughter of a celestial born among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णेत्येवाब्रुवन् कृष्णां कृष्णाभूत् सा हि वर्णतः।  
@@ -1324,6 +1319,11 @@ On hearing these words, the Panchalas uttered a loud leonine roar, and the earth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Her body gave out fragrance like that of a blue lotus, perceivable from a distance of full two miles. Her beauty was such that she had no equal on earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1386,7 +1386,7 @@ On hearing these words, the Panchalas uttered a loud leonine roar, and the earth
 
 <details><summary>Ganguli</summary>
 
-Then beholding the boy and the girl, the daughter-in-law of Prishata, desiring to have them, approached Yaja and said, 'Let not these know any one else except myself as their mother.' Yaja, desiring to do good unto the king said, 'So be it!' Then the Brahmanas (present there), their expectations fully gratified, bestowed names upon the new-born pair, 'Let this son of king Drupada, they said, be called Dhrishtadyumna, because of his excessive audacity and because of his being born like Dyumna with a natural mail and weapon.' And they also said, 'Because this daughter is so dark in complexion, she should be called Krishna (the dark).'
+Like a celestial herself, she could be desired (in marriage) by a celestial, a Danava, or a: Yaksha. When this girl of fair hips was born an incorporeal voice said, 'This dark-complexioned girl will be the first of all women, and she will be the cause of the destruction of many Kshatriyas. This slender-waisted one will, in time, accomplish the purpose of the gods, and along with her many a danger will overtake the Kauravas.' On hearing these words, the Panchalas uttered a loud leonine roar, and the earth was unable to bear the weight of that joyous concourse. Then beholding the boy and the girl, the daughter-in-law of Prishata, desiring to have them, approached Yaja and said, 'Let not these know any one else except myself as their mother.' Yaja, desiring to do good unto the king said, 'So be it!' Then the Brahmanas (present there), their expectations fully gratified, bestowed names upon the new-born pair, 'Let this son of king Drupada, they said, be called Dhrishtadyumna, because of his excessive audacity and because of his being born like Dyumna with a natural mail and weapon.' And they also said, 'Because this daughter is so dark in complexion, she should be called Krishna (the dark).'
 
 "The Brahmana continued, 'Thus were born those twins of the great sacrifice of Drupada. And the great Drona, bringing the Panchala prince into his own abode, taught him all weapons in requital of half the kingdom he had formerly taken from Drupada.
 </details>
@@ -1465,10 +1465,6 @@ _आगन्तुक ब्राह्मण कहता है—_ ला�
 <details><summary>Ganguli</summary>
 
 The high-souled son of Bharadwaja, regarding destiny to be inevitable, did what would perpetuate his own great deeds.'"
-
-(Chaitraratha Parva continued)
-
-"Vaisampayana said, 'Hearing these words of the Brahmana, the sons of Kunti seemed to be, as it were, pierced with darts. Indeed, all those mighty heroes lost their peace of mind. Then the truthful Kunti, beholding all her sons listless and inattentive, addressed Yudhishthira and said, 'We have now lived many nights in the abode of this Brahmana. We have passed our time pleasantly in this town, living on the alms obtained from many honest and illustrious persons.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1539,11 +1535,6 @@ _आगन्तुक ब्राह्मण कहता है—_ ऐस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O oppressor of foes, as we have now seen often and often all the agreeable woods and gardens that are in this part of the country, seeing them again would no longer give any pleasure.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धानुशासने सक्ताः पाण्डवा धर्मचारिणः।  
@@ -1581,11 +1572,6 @@ _गुरु बोले—_ महाराज! पाण्डवलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O heroic scion of Kuru's race, alms also are not now obtainable here as easily as before.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1631,13 +1617,6 @@ O heroic scion of Kuru's race, alms also are not now obtainable here as easily a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-If thou wishest it would be well for us now to go to Panchala; we have not seen that country, it will, no doubt, O hero, prove delightful to us. O crusher of foes, it hath been heard by us that alms are obtainable in the country of the Panchala, and that Yajnasena, the king thereof, is devoted to Brahmanas. I am of opinion that it is not good to live long in one place. Therefore, O son, if thou likest, it is good for us to go there.'
-
-"Hearing these words, Yudhishthira said, 'It is our duty to obey thy command, which, besides, must be for our good, I do not, however, know whether my younger brothers are willing to go.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

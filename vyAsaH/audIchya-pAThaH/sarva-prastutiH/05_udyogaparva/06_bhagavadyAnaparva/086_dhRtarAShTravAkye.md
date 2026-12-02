@@ -147,7 +147,7 @@ The Vrishnis adore the wisdom of the intelligent Krishna, even as the Adityas, t
 
 <details><summary>Ganguli</summary>
 
-O virtuous one, I will in thy presence, offer worship unto that illustrious scion of Dasarha's race. Listen to me about that worship. I will give him sixteen cars made of gold, each drawn by four excellent and well-adorned steeds of uniform colour and of the Vahlika breed. O Kaurava, I will give him eight elephants with temporal juice always trickling down and tusks as large as poles of ploughs, capable of smiting hostile ranks, and each having eight human attendants.
+O virtuous one, I will in thy presence, offer worship unto that illustrious scion of Dasarha's race.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,7 +172,7 @@ O virtuous one, I will in thy presence, offer worship unto that illustrious scio
 
 <details><summary>Ganguli</summary>
 
-I will give him a century of handsome maid-servants of the complexion of gold, all virgins, and man-servants I will give him as, many.
+Listen to me about that worship. I will give him sixteen cars made of gold, each drawn by four excellent and well-adorned steeds of uniform colour and of the Vahlika breed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +194,11 @@ I will give him a century of handsome maid-servants of the complexion of gold, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kaurava, I will give him eight elephants with temporal juice always trickling down and tusks as large as poles of ploughs, capable of smiting hostile ranks, and each having eight human attendants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,11 +225,6 @@ I will give him a century of handsome maid-servants of the complexion of gold, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I will give him eighteen thousand woolen blankets soft to the touch, all presented to us by the hill-men.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दासीनामप्रजातानां शुभानां रुक्मवर्चसाम् ।  
@@ -244,6 +244,11 @@ I will give him eighteen thousand woolen blankets soft to the touch, all present
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will give him a century of handsome maid-servants of the complexion of gold, all virgins, and man-servants I will give him as, many. I will give him eighteen thousand woolen blankets soft to the touch, all presented to us by the hill-men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,9 +367,7 @@ This car of mine drawn by mules that makes a round of full fourteen Yojanas a da
 
 <details><summary>Ganguli</summary>
 
-I will place before him every-day-provisions eight times greater than what is necessary for the animals and attendants that form his train. Mounted on their cars, having their person well-adorned, all my sons and grandsons, save Duryodhana, will go out to receive him. And thousands of graceful and well-decked dancing girls will go out on foot to receive the illustrious Kesava. And the beautiful girls that will go out of the town for receiving Janardana will go out unveiled. Let all the citizens with their wives and children behold the illustrious slayer of Madhu wit h as much respect and devotion as they show when casting their eyes on the morning sun. Let the canopy all round, at my command, be crowded with pendants and banners, and let the road, by which Kesava will come, be well-watered and its dusts removed. Let Dussasana's abode, which is better than Duryodhana's, be cleansed and well-adorned without delay. That mansion consisting of many beautiful buildings, is pleasant and delightful, and abounds with the wealth of all seasons. It is in that abode that all my wealth, as also Duryodhana's, are deposited. Let all that scion of the Vrishni race deserves be given unto him.'"
-
-"Vidura said, 'O monarch, O best of men, thou art respected by three worlds. Thou, O Bharata, art loved and regarded by every body. Venerable in year as thou art, what thou wilt say at this age cap never be against the dictates of the scriptures or the conclusions of well-directed reason, for thy mind is ever calm. Thy subjects, O king, are well-assured that, like characters on stone, light in the sun, and billows in the ocean, virtue resideth in thee permanently. O monarch, every one is honoured and made happy in consequence of thy numerous virtues. Strive, therefore, with thy friends and kinsmen to retain those virtues of thine. Oh, adopt sincerity of behaviour. Do not from folly, cause a wholesale destruction of thy sons, grandsons, friends, kinsmen, and all that are dear to thee.
+I will place before him every-day-provisions eight times greater than what is necessary for the animals and attendants that form his train. Mounted on their cars, having their person well-adorned, all my sons and grandsons, save Duryodhana, will go out to receive him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -389,7 +392,7 @@ I will place before him every-day-provisions eight times greater than what is ne
 
 <details><summary>Ganguli</summary>
 
-It is much, O king, that thou wishes to give unto Kesava as thy guest. Know, however, that Kesava deserves all this and much more, aye, the whole earth itself. I truly swear by my own soul that thou dost not wish to give all this unto Krishna either from motives of virtue or for the object of doing what is agreeable to him. O giver of great wealth, all this betrays only deception, falsehood, and insincerity. By the external acts, O king, I know thy secret purpose. The five Pandavas, O king, desire only five villages. Thou, however, dost not wish to give them even that. Thou art, therefore, unwilling to make peace. Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of thy wealth; in foot, by this means, thou seekest to separate Kesava from the Pandavas.
+And thousands of graceful and well-decked dancing girls will go out on foot to receive the illustrious Kesava.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,7 +417,7 @@ It is much, O king, that thou wishes to give unto Kesava as thy guest. Know, how
 
 <details><summary>Ganguli</summary>
 
-I tell thee, however, that thou art unable, by wealth, or attention, or worship, to separate Krishna from Dhananjaya. I know magnanimity of Krishna; I know firm devotion of Arjuna towards him, I know that Dhananjaya, who is Kesava's life, is incapable of being given up by the latter. Save only a vessel of water, save only the washing of his feet, save only the (usual) enquiries after the welfare (of those he will see), Janardana will not accept any other hospitality or set his eyes on any other thing. Offer him, however, O king, that hospitality which is the most agreeable to that illustrious one deserving of every respect, for there is no respect that may not be offered to Janardana.
+And the beautiful girls that will go out of the town for receiving Janardana will go out unveiled.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,7 +442,7 @@ I tell thee, however, that thou art unable, by wealth, or attention, or worship,
 
 <details><summary>Ganguli</summary>
 
-Give unto Kesava, O king, that object in expectation of which, from desire of benefiting both parties, he cometh to the Kurus.
+Let all the citizens with their wives and children behold the illustrious slayer of Madhu wit h as much respect and devotion as they show when casting their eyes on the morning sun. Let the canopy all round, at my command, be crowded with pendants and banners, and let the road, by which Kesava will come, be well-watered and its dusts removed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,7 +487,7 @@ Give unto Kesava, O king, that object in expectation of which, from desire of be
 
 <details><summary>Ganguli</summary>
 
-Kesava desires peace to be established between thee and Duryodhana on one side and the Pandavas on the other.
+Let Dussasana's abode, which is better than Duryodhana's, be cleansed and well-adorned without delay.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +509,11 @@ Kesava desires peace to be established between thee and Duryodhana on one side a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mansion consisting of many beautiful buildings, is pleasant and delightful, and abounds with the wealth of all seasons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,7 +542,7 @@ Kesava desires peace to be established between thee and Duryodhana on one side a
 
 <details><summary>Ganguli</summary>
 
-Follow his counsels, O, monarch. Thou art their father, O king, and the Pandavas are thy sons. Thou art old, and they are children to thee in years, behave as father towards them, that are disposed to pay thee filial regard."
+It is in that abode that all my wealth, as also Duryodhana's, are deposited. Let all that scion of the Vrishni race deserves be given unto him.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

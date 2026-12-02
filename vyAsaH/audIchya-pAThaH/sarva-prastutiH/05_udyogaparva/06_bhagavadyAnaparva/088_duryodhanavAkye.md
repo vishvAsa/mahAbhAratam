@@ -31,7 +31,7 @@ title_full = "088 दुर्योधनका श्रीकृष्णक�
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana said, 'Rising up (from his bed) at day-dawn, Krishna went through his morning rites, and taking leave of the Bharatas, set out for the city (of the Kurus). Ana all the inhabitants of Vrikasthala, bidding farewell unto that mighty one of long arms while he was about to depart, all returned to their homes. And all the Dhartarashtras except Duryodhana, attired in excellent robes, and with Bhishma, Drona, Kripa, and others, went out to meet him.
+"Duryodhana said, 'All that Vidura hath said about Krishna, hath indeed, been truly said; for Janardana is greatly devoted to the Pandavas and can never be separated from them. All the diverse kinds of wealth, O foremost of kings, that are proposed to be bestowed upon Janardana ought never to be bestowed upon him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,7 +81,7 @@ _दुर्योधन बोला—_ पिताजी! अपनी म�
 
 <details><summary>Ganguli</summary>
 
-And the citizens by thousands, O king, on cars of diverse kinds, and many on foot, also came out, desirous of beholding Hrishikesa.
+Kesava is, of course, not unworthy of our worship, but both time and place are against it, for he (Krishna), O king, on receiving our worship, will very likely think that we are worshipping him out of fear.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +109,11 @@ And the citizens by thousands, O king, on cars of diverse kinds, and many on foo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is my certain conviction, O king, that an intelligent Kshatriya must not do that which may bring disgrace upon him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमानश्च यत्र स्यात् क्षत्रियस्य विशाम्पते।  
@@ -128,11 +133,6 @@ And the citizens by thousands, O king, on cars of diverse kinds, and many on foo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And meeting on the way Bhishma of spotless deed, and Drona, and Dhritarashtra's sons, he entered the city, surrounded by them all.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,7 +186,9 @@ And meeting on the way Bhishma of spotless deed, and Drona, and Dhritarashtra's 
 
 <details><summary>Ganguli</summary>
 
-And in honour of Krishna, the city was beautifully adorned, and the principal streets were decorated with diverse jewels and gems.
+It is well-known to me that the large-eyed Krishna deserveth the most reverential worship of the three worlds. It is quite out of place, therefore, O illustrious king, to give him anything now, for war having been decided upon, it should never be put off by hospitality.'
+
+"Vaisampayana. continued, 'Hearing these words of his, the Grandsire of the Kurus spoke these words unto the royal son of Vichitravirya, 'Worshipped or not worshipped, Janardana never becometh angry.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None, however, can treat him with disrespect, for Kesava is not contemptible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतोऽसत्कृतो वापि न क्रुद्ध्येत जनार्दनः।  
@@ -241,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever, O mighty one, he purposeth to do is incapable of being frustrated by anybody by every means in his power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु कार्यं महाबाहो मनसा कार्यतां गतम्।  
@@ -263,7 +275,7 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>Ganguli</summary>
 
-And, O king, O bull of the Bharata race, on that occasion no one,--man, woman, or child,--remained in doors, so eager were the citizens for beholding Vasudeva. And all the citizens came out and lined the streets and bent their heads down to the ground singing eulogies in his honour, O king, when Hrishikesa entered the city and passed through it. And substantial mansions, filled with high-born ladies, seemed to be on the point of falling down on the ground in consequence of their living weight. And although Vasudeva's steeds were endued with great speed, yet they moved very slowly through that dense mass of human beings. And that lotus-eyed grinder of foes then entered Dhritarashtra's ash-coloured palace which was enriched with numerous buildings. And having passed through the first three chambers of the palace, that chastiser of foes, Kesava, came upon the royal son of Vichitravirya.
+Do without hesitation what Krishna of mighty arms sayeth and bring about peace with the Pandavas through Vasudeva as the means.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,7 +305,9 @@ And, O king, O bull of the Bharata race, on that occasion no one,--man, woman, o
 
 <details><summary>Ganguli</summary>
 
-And upon that son of Dasarha's race approaching his presence, the blind monarch of great fame stood up along with Drona and Bhishma, Kripa and Somadatta, and king Vahlika also,--all stood up for honouring Janardana.
+Truly Janardana, possessed of virtuous soul, will say what is consistent with religion and profit. It behoveth thee, therefore, with all thy friends, to tell him what only is agreeable to him.'
+
+"Duryodhana said, 'O Grandsire, I can, by no means, live by sharing this swelling prosperity of mine with the Pandavas. Listen, this, indeed, is a great resolution which I have formed. I will imprison Janardana who is the refuge of the Pandavas. He will come here tomorrow morning; and when he is confined, the Vrishnis and the Pandavas, aye, the whole earth, will submit to me.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,7 +362,7 @@ _दुर्योधन बोला—_ पितामह! नरेश्�
 
 <details><summary>Ganguli</summary>
 
-And the Vrishni hero, having approached king Dhritarashtra of great fame, worshipped him and Bhishma with proper words and without losing any time.
+What may be the means for accomplishing it, so that Janardana may not guess our purpose, and so that no danger also may overtake us, it behoveth thee to say.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,11 +384,6 @@ And the Vrishni hero, having approached king Dhritarashtra of great fame, worshi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And having offered that worship unto them according to established usage, Madhava the slayer of Madhu, greeted the other kings according to their seniority in years.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,7 +407,7 @@ And having offered that worship unto them according to established usage, Madhav
 
 <details><summary>Ganguli</summary>
 
-And Janardana then accosted the illustrious Drona and his son, and Vahlika, and Kripa, and Somadatta. And there in that chamber Jay a spacious seat of beautiful workmanship, made of gold and set with jewels. And at Dhritarashtra's request, Achyuta took that seat; and the priests of Dhritarashtra duly offered Janardana a cow, honey and curds and water.
+"Vaisampayana continued, 'Hearing these fearful words of his son about imprisoning Krishna, Dhritarashtra, with all his counsellors, was very much pained and became deeply afflicted.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,11 +435,6 @@ And Janardana then accosted the illustrious Drona and his son, and Vahlika, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And after the rites of hospitality were over, Govinda remained there for a while, surrounded by the Kurus, laughing and jesting with them according to their relationship with him.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा घोरं कृष्णाभिसंहितम्।  
@@ -453,7 +457,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>Ganguli</summary>
 
-And that illustrious grinder of foes, honoured and worshipped by Dhritarashtra, came out with the king's permission.
+King Dhritarashtra then spoke those words unto Duryodhana, 'O ruler of men, never say this again, this is not immemorial custom.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,7 +482,7 @@ And that illustrious grinder of foes, honoured and worshipped by Dhritarashtra, 
 
 <details><summary>Ganguli</summary>
 
-And Madhava having duly greeted all the Kurus in their assembly, then went to the delightful abode of Vidura; and Vidura, having approached Janardana of Dasarha's race thus arrived at his abode, worshipped him with every auspicious and desirable offering. And he said, 'What use, O lotus-eyed one, in telling thee of the joy I feel at this advent of thine, for thou art the inner Soul of all embodied creatures.'
+Hrishikesa cometh here as an ambassador. He is, besides, related to and is dear to us. He hath done us no wrong; how then doth he deserves imprisonment?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,7 +512,7 @@ And Madhava having duly greeted all the Kurus in their assembly, then went to th
 
 <details><summary>Ganguli</summary>
 
-And after the hospitable reception was over, Vidura, conversant with all the principles of morality, enquired of Govinda, the slayer of Madhu, about the welfare of Pandavas. And that scion of Dasarha's race, that chief of the Vrishnis, unto whom the past and the future were as the present, knowing that Vidura was loved by the Pandavas and friendly towards them, and learned, and firm in morality, and honest, and harbouring no wrath (against the Pandavas), and wise, began to tell him everything in detail about the doings of the sons of Pandu.'"
+"Bhishma said, 'This wicked son of thine, O Dhritarashtra, hath his hour come. He chooseth evil, not good, though entreated by his well-' wishers.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +534,11 @@ _यह सुनकर भीष्मजीने कहा—_ धृतर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou also followest in the wake of this wicked wretch of sinful surroundings, who treadeth a thorny path setting at naught the words of his well-wisher.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +599,13 @@ _यह सुनकर भीष्मजीने कहा—_ धृतर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This exceedingly wicked son of thine with all his counsellors coming in contact with Krishna of unstained acts, will be destroyed in a moment. I dare not listen to the words of this sinful and wicked wretch that hath abandoned all virtue.'
+
+'Having said this, that aged chief of the Bharata race, Bhishma of unbaffled prowess, inflamed with rage rose and left that place.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

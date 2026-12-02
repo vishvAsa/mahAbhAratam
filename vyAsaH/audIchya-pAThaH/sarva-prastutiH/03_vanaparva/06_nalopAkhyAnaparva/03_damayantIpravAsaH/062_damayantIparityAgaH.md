@@ -31,7 +31,7 @@ title_full = "062 राजा नलकी चिन्ता और दमय�
 
 <details><summary>Ganguli</summary>
 
-"Vrihadaswa said, 'After Varshneya had gone away, Pushkara won from the righteous Nala that latter's kingdom and what else of wealth he had.
+"Nala said, 'Surely, thy father's kingdom is as my own. But thither I will not, by any means, repair in this extremity.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,7 +61,7 @@ _नलने कहा—_ प्रिये! इसमें संदेह 
 
 <details><summary>Ganguli</summary>
 
-And unto Nala, O king, who had lost his kingdom, Pushkara laughingly said, 'Let the play go on. But what stake hast thou now?
+Once I appeared there in glory, increasing thy joy. How can I go there now in misery, augmenting thy grief?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -99,7 +99,7 @@ And unto Nala, O king, who had lost his kingdom, Pushkara laughingly said, 'Let 
 
 <details><summary>Ganguli</summary>
 
-Damayanti only remaineth; all else of thine hath been won by me. Well, if thou likest, that Damayanti be our stake now.'
+"Vrihadaswa continued, 'Saying this again and again unto Damayanti, king Nala, wrapped in half a garment, comforted his blessed wife. And both attired in one cloth and wearied with hunger and thirst, in course of their wanderings, at last they came to a sheltered shed for travellers.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +128,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And arrived at this place, the king of the Nishadhas sat down on the bare earth with the princes of Vidarbha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,7 +181,7 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>Ganguli</summary>
 
-Hearing these words of Pushkara the virtuous king felt as if his heart would burst in rage, but he spake not a word. And gazing at Pushkara in anguish, king Nala of great fame took all the ornaments off every part of his body. And attired in a single piece of cloth, his body uncovered, renouncing all his wealth, and enhancing the grief of friends, the king set out. And Damayanti, clad in one piece of cloth, followed him behind as he was leaving the city. And coming to the outskirts of the city, Nala stayed there for three nights with his wife. But Pushkara, O king, proclaimed through the city that he that should show any attention to Nala, would be doomed to death. And on account of these words of Pushkara and knowing his malice towards Nala, the citizens, O Yudhishthira, no longer showed him hospitable regards. And unregarded though deserving of hospitable regards, Nala passed three nights in the outskirts of the city, living on water alone.
+And wearing the same piece of cloth (with Damayanti), and dirty, and haggard, and stained with dust, he fell asleep with Damayanti on the ground in weariness.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,7 +206,7 @@ Hearing these words of Pushkara the virtuous king felt as if his heart would bur
 
 <details><summary>Ganguli</summary>
 
-And afflicted with hunger, the king went away in search of fruit and roots, Damayanti following him behind.
+And suddenly plunged in distress, the innocent and delicate Damayanti with every mark of good fortune, fell into a profound slumber. And, O monarch, while she slept, Nala, with heart and mind distraught, could not slumber calmly as before.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,7 +262,7 @@ And afflicted with hunger, the king went away in search of fruit and roots, Dama
 
 <details><summary>Ganguli</summary>
 
-And in agony of famine, after many days, Nala saw some birds with plumage of golden hue. And thereupon the mighty lord of the Nishadhas thought within himself, 'These will be my banquet today and also my wealth.' And then he covered them with the cloth he had on--when bearing up that garment of his, the birds rose up to the sky. And beholding Nala nude and melancholy, and standing with face turned towards the ground, those rangers of the sky addressed him, saying, 'O thou of small sense, we are even those dice.
+And reflecting on the loss of his kingdom, the desertion of his friends, and his distress in the woods, he thought with himself, 'What availeth my acting thus? And what if I act not thus? Is death the better for me now? Or should I desert my wife? She is truly devoted to me and suffereth this distress for my sake.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,7 +292,7 @@ And in agony of famine, after many days, Nala saw some birds with plumage of gol
 
 <details><summary>Ganguli</summary>
 
-We had come hither wishing to take away thy cloth, for it pleased us not that thou shouldst depart even with thy cloth on.'
+Separated from me, she may perchance wander to her relatives.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +314,11 @@ We had come hither wishing to take away thy cloth, for it pleased us not that th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devoted as she is to me, if she stayeth with me, distress will surely be hers; while it is doubtful, if I desert her. On the other hand, it is not unlikely that she may even have happiness some time.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,7 +348,7 @@ We had come hither wishing to take away thy cloth, for it pleased us not that th
 
 <details><summary>Ganguli</summary>
 
-And finding himself deprived of his attire, and knowing also that the dice were departing (with it), the virtuous Nala, O king, thus spake unto Damayanti, 'O faultless one, they through whose anger I have been despoiled of my kingdom, they through whose influence distressed and afflicted with hunger, I am unable to procure sustenance, they for whom the Nishadhas offered me not any hospitality, they, O timid one, are carrying off my cloth, assuming the form of birds.
+Reflecting upon this repeatedly, and thinking of it again and again, he concluded, O monarch, that the desertion of Damayanti was the best course for him.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +371,11 @@ And finding himself deprived of his attire, and knowing also that the dice were 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also thought, 'Of high fame and auspicious fortune, and devoted to me, her husband, she is incapable of being injured by any one on the way on account of her energy.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैषा तेजसा शक्या कैश्चिद् धर्षयितुं पथि।  
@@ -380,6 +395,11 @@ And finding himself deprived of his attire, and knowing also that the dice were 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus his mind that was influenced by the wicked Kali, dwelling upon Damayanti, was made up for deserting her. And then thinking of his own want of clothing, and of her being clad in a single garment, he intended to cut off for himself one half of Damayanti's attire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,7 +448,7 @@ And finding himself deprived of his attire, and knowing also that the dice were 
 
 <details><summary>Ganguli</summary>
 
-Fallen into this dire disaster, I am afflicted with grief and deprived of my senses, I am thy lord, do thou, therefore, listen to the words I speak for thy good. These many roads lead to the southern country, passing by (the city of) Avanti and the Rikshavat mountains. This is that mighty mountain called Vindhya;
+And he thought, 'How shall I divide this garment, so that my beloved one may not perceive?'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -459,7 +479,7 @@ Fallen into this dire disaster, I am afflicted with grief and deprived of my sen
 
 <details><summary>Ganguli</summary>
 
-yon, the river Payasvini running sea-wards, and yonder are the asylums of the ascetics, furnished with various fruit and roots. This road leadeth to the country of the Vidarbhas--and that, to the country of the Kosalas.
+And thinking of this, the royal Nala began to walk up and down that shed. And, O Bharata, pacing thus to and fro, he found a handsome sword lying near the shed, unsheathed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -490,7 +510,7 @@ yon, the river Payasvini running sea-wards, and yonder are the asylums of the as
 
 <details><summary>Ganguli</summary>
 
-Beyond these roads to the south is the southern country.'
+And that repressor of foes, having, with that sword cut off one half of the cloth, and throwing the instrument away, left the daughter of Vidharbha insensible in her sleep and went away.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -520,7 +540,7 @@ Beyond these roads to the south is the southern country.'
 
 <details><summary>Ganguli</summary>
 
-Addressing Bhima's daughter, O Bharata, he distressed king Nala spake those words unto Damayanti over and over again. Thereupon afflicted with grief, in a voice choked with tears, Damayanti spake unto Naishadha these piteous words, 'O king, thinking of thy purpose, my heart trembleth, and all my limbs become faint.
+But his heart failing him, the king of the Nishadhas returned to the shed, and seeing Damayanti (again), burst into tears.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,7 +565,7 @@ Addressing Bhima's daughter, O Bharata, he distressed king Nala spake those word
 
 <details><summary>Ganguli</summary>
 
-How can I go, leaving thee in the lone woods despoiled of thy kingdom and deprived of thy wealth, thyself without a garment on, and worn with hunger and toil?
+And he said, 'Alas! that beloved one of mine whom neither the god of wind nor the sun had seen before, even she sleepeth to-day on the bare earth, like one forlorn.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +587,11 @@ How can I go, leaving thee in the lone woods despoiled of thy kingdom and depriv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Clad in this severed piece of cloth, and lying like one distracted, how will the beauteous one of luminous smiles behave when she awaketh?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,7 +615,7 @@ How can I go, leaving thee in the lone woods despoiled of thy kingdom and depriv
 
 <details><summary>Ganguli</summary>
 
-When in the deep woods, fatigued and afflicted with hunger, thou thinkest of thy former bliss, I will, O great monarch, soothe thy weariness.
+How will the beautiful daughter of Bhima, devoted to her lord, all alone and separated from me, wander through these deep woods inhabited by beasts and serpents?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,7 +640,7 @@ When in the deep woods, fatigued and afflicted with hunger, thou thinkest of thy
 
 <details><summary>Ganguli</summary>
 
-In every sorrow there is no physic equal unto the wife, say the physicians.
+O blessed one, may the Adityas and the Vasus, and the twin Aswins together with the Marutas protect thee, thy virtue being thy best guard.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,7 +665,7 @@ In every sorrow there is no physic equal unto the wife, say the physicians.
 
 <details><summary>Ganguli</summary>
 
-It is the truth, O Nala, that I speak unto thee.'
+And addressing thus his dear wife peerless on earth in beauty, Nala strove to go, reft of reason by Kali.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,13 +708,6 @@ It is the truth, O Nala, that I speak unto thee.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Hearing those words of his queen, Nala replied, 'O slender-waisted Damayanti, it is even as thou hast said. To a man in distress, there is no friend or medicine that is equal unto a wife. But I do not seek to renounce thee, wherefore, O timid one, dost thou dread this?
-
-O faultless one, I can forsake myself but thee I cannot forsake.' Damayanti then said, 'If thou dost not, O mighty king, intend to forsake me, why then dost thou point out to me the way to the country of the Vidarbhas? I know, O king, that thou wouldst not desert me. But, O lord of the earth, considering that thy mind is distracted, thou mayst desert me. O best of men, thou repeatedly pointest out to me the way and it is by this, O god-like one, that thou enhancest my grief.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विधेव हृदयं तस्य दुःखितस्याभवत् तदा।  
@@ -709,6 +727,11 @@ O faultless one, I can forsake myself but thee I cannot forsake.' Damayanti then
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Departing and still departing, king Nala returned again and again to that shed, dragged away by Kali but drawn back by love. And it seemed as though the heart of the wretched king was rent in twain, and like a swing, he kept going out from cabin and coming back into it. At length after lamenting long and piteously, Nala stupefied and bereft of sense by Kali went away, forsaking that sleeping wife of his.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,7 +755,7 @@ O faultless one, I can forsake myself but thee I cannot forsake.' Damayanti then
 
 <details><summary>Ganguli</summary>
 
-If it is thy intention that I should go to my relatives, then if it pleaseth thee, both of us will wend to the country of the Vidarbhas. O giver of honours, there the king of the Vidarbhas will receive thee with respect. And honoured by him, O king, thou shall live happily in our home.'"
+Reft of reason through Kali's touch, and thinking of his conduct, the king departed in sorrow, leaving his, wife alone in that solitary forest.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

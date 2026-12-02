@@ -36,9 +36,7 @@ title_full = "192 शिखण्डीको पुरुषत्वकी प
 
 <details><summary>Ganguli</summary>
 
-"Bhishma said. 'Then, O mighty-armed king, Sikhandin's mother represented unto her lord the truth about her daughter, Sikhandin. And she said, 'Childless, O great king, as I was, from fear of my co-wives, when Sikhandini, my daughter, was born, I represented unto you that it was a son! For thy love of me, thou also hadst corroborated it, and, O bull among kings, thou hadst performed all the rites prescribed for a son in respect of this daughter of mine! Thou then didst marry her, O king, to the daughter of the king of the Dasarnakas. I also approved of this act, remembering the words of the (great) god! Indeed, I did not prevent it, remembering the words of Siva,--Born a daughter, she will become a son!' Hearing all this, Drupada, otherwise called Yajnasena, informed all his counsellors of these facts. And, O monarch, the king then took counsel with ministers for the proper protection of his subjects (from the would-be invader). Although he had himself deceived the king of the Dasarnakas, yet giving it out that the alliance he had made was proper, he began to settle his plans with undivided attention. King Drupada's city was, O Bharata, naturally well-protected. Yet at the advent of danger, O monarch, they began to protect it all the more carefully and fortify it (with defensive works). The king, however, with his queen, was greatly afflicted, thinking of how a war might not take place with his brother. Reflecting on this, he began to pay his adorations to the gods.
-
-His respected wife, beholding him relying on the god and paying his adorations to them, than addressed him, O king, and said, 'Homage to the gods is productive of benefits! It is, therefore, approved by the righteous. What shall I say, again, of those that are sunk in an ocean of distress?
+"Bhishma said, 'Hearing, O bull of Bharata's race, those words of Sikhandini, afflicted by destiny, that Yaksha, said after reflecting in his mind, these words, 'Indeed, it was ordained to be so, and, O Kaurava, it was ordained for my grief!' The Yaksha said, 'O Blessed lady, I will certainly do what thou wishest! Listen, however, to the condition I make. For a certain period I will give thee my manhood. Thou must, however, come back to me in due time. Pledge thyself to do so!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +80,11 @@ _भीष्म कहते हैं—_ भरतश्रेष्ठ क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of immense power, I am a ranger of the skies, wandering at my pleasure, and capable of accomplishing whatever I intend. Through my grace, save the city and thy kinsmen wholly! I will bear thy womanhood, O princess! Pledge thy truth to me, I will do what is agreeable to thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभुः संकल्पसिद्धोऽस्मि कामचारी विहङ्गमः।  
@@ -107,6 +110,11 @@ _भीष्म कहते हैं—_ भरतश्रेष्ठ क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, Sikhandini said unto him, 'O holy one of excellent vows, I will give thee back thy manhood!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीलिङ्गं धारयिष्यामि तदेवं पार्थिवात्मजे।  
@@ -131,6 +139,11 @@ _भीष्म कहते हैं—_ भरतश्रेष्ठ क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O wanderer of the night, bear thou my womanhood for a short time!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,7 +174,9 @@ _शिखण्डिनी बोली—_ भगवन्! तुम्ह�
 
 <details><summary>Ganguli</summary>
 
-Therefore, pay homage to those that are thy superiors and let all the gods also be worshipped, making large presents the while (unto the Brahmanas)! Let oblations be poured on the fire for pacifying the ruler of the Dasarnakas. O lord, think of the means by which, without a war, thou mayst be able to pacify thy brother! Through the grace of the gods all this will happen. For the preservation of this city, O thou of large eyes, thou hast taken counsel with thy ministers. Do all, O king, that those counsels seem to indicate, for reliance on the gods, when supported by human exertion, always, O king, leadeth to success, If these two do not go hand-in-hand, success becometh unattainable. Therefore, with all thy advisers, make such arrangements in thy city as are proper, and pay homage, O monarch, as thou pleasest, to the gods.'
+After the ruler of the Dasarnakas who is cased in a golden mail will have departed (from my city) I will once more become a maiden and thou wilt become a man!'
+
+"Bhishma continued, 'Having said this (unto each other), they both. O king, made a covenant, and imparted unto each other's body their sexes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,13 +208,7 @@ Therefore, pay homage to those that are thy superiors and let all the gods also 
 
 <details><summary>Ganguli</summary>
 
-While husband and wife were conversing with each other thus, both filled with grief, their helpless daughter, Sikhandini, was filled with shame. She then reflected, saying, 'It is for me that these two are plunged into grief!' Thinking so, she resolved upon putting an end to her own life.
-
-Having formed this determination, she left home, filled with heavy sorrow, and went into a dense and solitary forest that was the haunt, O king, of a very formidable Yaksha called Sthunakarna. From fear of that Yaksha men never went into that forest. And within it stood a mansion with high walls and a gateway, plastered over with powdered earth, and rich with smoke bearing the fragrance of fried paddy. Entering that mansion, Sikhandini, the daughter of Drupada, O king, began to reduce herself by foregoing all food for many days. Thereupon, the Yaksha named Sthuna, who was endued with kindness, showed himself unto her. And he enquired of her, saying, 'For what object is this endeavour of thine? I will accomplish it, tell me without delay!' Thus asked, the maiden answered him, repeatedly saying, 'Thou art unable to accomplish it!' The Guhyaka, however, rejoined, without a moment's delay, saying, 'Accomplish it I will! I am a follower of the Lord of treasures, I can, O princess, grant boons! I will grant thee even that which cannot be given! Tell me what thou hast to say!' Thus assured, Sikhandini represented in detail everything that had happened, unto that chief of Yakshas called Sthunakarna. And she said, 'My father, O Yaksha, will soon meet with destruction. The ruler of the Dasarnakas marcheth against him in rage. That king eased in golden mail is endued with great might and great courage. Therefore, O Yaksha, save me, my mother, and my father!
-
-Indeed, thou hast already pledged thyself to relieve my distress! Through thy grace, O Yaksha, I would become a perfect man! As long as that king may not depart from my city, so long, O great Yaksha, show me grace, O Guhyaka!'"
-
-"Bhishma said, 'Hearing, O bull of Bharata's race, those words of Sikhandini, afflicted by destiny, that Yaksha, said after reflecting in his mind, these words, 'Indeed, it was ordained to be so, and, O Kaurava, it was ordained for my grief!' The Yaksha said, 'O Blessed lady, I will certainly do what thou wishest!
+And the Yaksha Sthuna, O Bharata, became a female, while Sikhandini obtained the blazing form of the Yaksha. Then, O king, Sikhandini of Panchala's race, having obtained manhood, entered his city in great joy and approached his father.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,7 +269,7 @@ _भीष्मजी कहते हैं—_ नरेश्वर! इस 
 
 <details><summary>Ganguli</summary>
 
-Listen, however, to the condition I make.
+And he represented unto Drupada everything that had happened. And Drupada, bearing it all became highly glad.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +292,11 @@ Listen, however, to the condition I make.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And along with his wife the king recollected the words of Maheswara. And he forthwith sent, O king, messenger unto the ruler of the Dasarnakas, saying, 'This my child is a male. Let it be believed by thee!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,7 +327,7 @@ Listen, however, to the condition I make.
 
 <details><summary>Ganguli</summary>
 
-For a certain period I will give thee my manhood.
+The king of the Dasarnakas meanwhile, filled with sorrow and grief, suddenly approached Drupada, the ruler of the Panchalas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +356,11 @@ For a certain period I will give thee my manhood.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And arrived at Kampilya, the Dasarnaka king despatched, after paying him proper honours, an envoy who was one of the foremost of those conversant with the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काम्पिल्यमासाद्य दशार्णाधिपतिस्ततः ॥ १४ ॥  
@@ -368,11 +387,6 @@ For a certain period I will give thee my manhood.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thou must, however, come back to me in due time.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,7 +447,9 @@ Thou must, however, come back to me in due time.
 
 <details><summary>Ganguli</summary>
 
-Pledge thyself to do so!
+And he addressed the envoy, saying, 'Instructed by me, O messenger, say unto that worst of kings the ruler of the Panchalas, these words,--viz., O thou of wicked understanding, having selected my daughter as a wife for one who is thy daughter, thou shalt today, without doubt, behold the fruit of that act of deception.' Thus addressed and despatched by him, O best of kings, the Brahmana set out for Drupada's city as Dasarnaka's envoy. And having arrived at the city, the priest went unto Drupada's presence.
+
+The king of the Panchalas then, with Sikhandin, offered the envoy, O king, a cow and honey.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,7 +479,7 @@ Pledge thyself to do so!
 
 <details><summary>Ganguli</summary>
 
-Possessed of immense power, I am a ranger of the skies, wandering at my pleasure, and capable of accomplishing whatever I intend. Through my grace, save the city and thy kinsmen wholly! I will bear thy womanhood, O princess! Pledge thy truth to me, I will do what is agreeable to thee!' Thus addressed, Sikhandini said unto him, 'O holy one of excellent vows, I will give thee back thy manhood! O wanderer of the night, bear thou my womanhood for a short time!
+The Brahmana, however, without accepting that worship, said unto him these words that had been communicated through him by the brave ruler of the Dasarnakas who was cased in a golden mail. And he said, 'O thou of vile behaviours, I have been deceived by thee through thy daughter (as the means)! I will exterminate thee with thy counsellors and sons and kinsmen!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,13 +513,6 @@ Possessed of immense power, I am a ranger of the skies, wandering at my pleasure
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-After the ruler of the Dasarnakas who is cased in a golden mail will have departed (from my city) I will once more become a maiden and thou wilt become a man!'
-
-"Bhishma continued, 'Having said this (unto each other), they both. O king, made a covenant, and imparted unto each other's body their sexes.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुपालम्भसंयुक्तं श्रावितः किल पार्थिवः ॥ २२ ॥  
@@ -533,7 +542,7 @@ After the ruler of the Dasarnakas who is cased in a golden mail will have depart
 
 <details><summary>Ganguli</summary>
 
-And the Yaksha Sthuna, O Bharata, became a female, while Sikhandini obtained the blazing form of the Yaksha.
+Having, in the midst of his counsellors, been made by that priest to hear those words fraught with censure and uttered by the ruler of the Dasarnakas, king Drupada then, O chief of Bharata's race, assuming a mild behaviour from motives of friendship, 'said, The reply to these words of my brother that thou hast said unto me, O Brahmana, will be carried to that monarch by my envoy!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +579,11 @@ And the Yaksha Sthuna, O Bharata, became a female, while Sikhandini obtained the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Drupada then, sent unto the high-souled Hiranyavarman a Brahmana learned in the Vedas as his envoy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामास द्रुपदोऽपि महात्मने।  
@@ -590,6 +604,11 @@ And the Yaksha Sthuna, O Bharata, became a female, while Sikhandini obtained the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that envoy, going unto king Hiranyavarman, the ruler of the Dasarnakas, said unto him, 'O monarch, the word that Drupada had entrusted him with.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागम्य तु राजानं दशार्णाधिपतिं तदा।  
@@ -609,6 +628,11 @@ And the Yaksha Sthuna, O Bharata, became a female, while Sikhandini obtained the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'This my child is really a male. Let it be made clear by means of witness! Somebody has spoken falsely to thee. That should not be believed!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,7 +663,9 @@ And the Yaksha Sthuna, O Bharata, became a female, while Sikhandini obtained the
 
 <details><summary>Ganguli</summary>
 
-Then, O king, Sikhandini of Panchala's race, having obtained manhood, entered his city in great joy and approached his father. And he represented unto Drupada everything that had happened. And Drupada, bearing it all became highly glad.
+Then the king of the Dasarnakas, having heard the words of Drupada, was filled with sorrow and despatched a number of young ladies of great beauty for ascertaining whether Sikhandin was a male or female.
+
+Despatched by him, those ladies, having ascertained (the truth) joyfully told the king of the Dasarnakas everything, viz., that Sikhandin, O chief of the Kurus, was a powerful person of the masculine sex. Hearing that testimony, the ruler of the Dasarnakas was filled with great joy, and wending then unto his brother Drupada, passed a few days with him in joy.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +714,11 @@ Then, O king, Sikhandini of Panchala's race, having obtained manhood, entered hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king, rejoiced as he was, gave unto Sikhandin much wealth, many elephants and steeds and kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृत्वा तु राजा स आगमं प्रीतिमानथ।  
@@ -707,11 +738,6 @@ Then, O king, Sikhandini of Panchala's race, having obtained manhood, entered hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And along with his wife the king recollected the words of Maheswara.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,7 +762,7 @@ And along with his wife the king recollected the words of Maheswara.
 
 <details><summary>Ganguli</summary>
 
-And he forthwith sent, O king, messenger unto the ruler of the Dasarnakas, saying, 'This my child is a male. Let it be believed by thee!' The king of the Dasarnakas meanwhile, filled with sorrow and grief, suddenly approached Drupada, the ruler of the Panchalas. And arrived at Kampilya, the Dasarnaka king despatched, after paying him proper honours, an envoy who was one of the foremost of those conversant with the Vedas.
+And worshipped by Drupada (as long as he stayed), the Dasarnaka king then departed, having rebuked his daughter. And after king Hiranyavarman, the ruler of the Dasarnakas had departed in joy and with his anger quelled, Sikhandin began to rejoice exceedingly.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +791,11 @@ And he forthwith sent, O king, messenger unto the ruler of the Dasarnakas, sayin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, sometime after (the exchange of sexes had taken place) Kuvera, who was always borne on the shoulders of human beings, in course of a journey (through the earth), came to the abode of Sthuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,11 +829,6 @@ And he forthwith sent, O king, messenger unto the ruler of the Dasarnakas, sayin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And he addressed the envoy, saying, 'Instructed by me, O messenger, say unto that worst of kings the ruler of the Panchalas, these words,--viz., O thou of wicked understanding, having selected my daughter as a wife for one who is thy daughter, thou shalt today, without doubt, behold the fruit of that act of deception.'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +865,13 @@ And he addressed the envoy, saying, 'Instructed by me, O messenger, say unto tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Staying (in the welkin) above that mansion, the protector of all the treasures saw that the excellent abode of the Yaksha Sthuna was well-adorned with beautiful garland of flowers, and perfumed with fragrant roots of grass and many sweet scents. And it was decked with canopies, and scented incense. And it was also beautiful with standards and banners. And it was filled with edibles and drink of every kind.
+
+And beholding that beautiful abode of the Yaksha decked all over, and filled also with garlands of jewels and gems and perfumed with the fragrance of diverse kinds of flowers, and well-watered, and well-swept, the lord of the Yakshas addressed the Yakshas that followed him, saying, 'Ye that are endued with immeasurable prowess, this mansion of Sthuna is well-adorned! Why, however, doth not that wight of wicked understanding come to me? And since that wicked-souled one, knowing I am here, approacheth me not, therefore, some severe punishment should be inflicted on him! Even this is my intention!' Hearing these words of his, the Yakshas said, 'O king, the royal Drupada had a daughter born unto him, of the name of Sikhandini!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् स्थानं तस्य दृष्ट्वा तु सर्वतः समलंकृतम्।  
@@ -862,6 +895,11 @@ And he addressed the envoy, saying, 'Instructed by me, O messenger, say unto tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto her, for some reason, Sthuna had given his own manhood, and having taken her womanhood upon him, he stayeth within his abode having become a woman! Bearing as he doth a feminine form, he doth not, therefore, approach thee in shame! It is for this reason, O king, that Sthuna cometh not to thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,15 +927,6 @@ And he addressed the envoy, saying, 'Instructed by me, O messenger, say unto tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Thus addressed and despatched by him, O best of kings, the Brahmana set out for Drupada's city as Dasarnaka's envoy. And having arrived at the city, the priest went unto Drupada's presence.
-
-The king of the Panchalas then, with Sikhandin, offered the envoy, O king, a cow and honey. The Brahmana, however, without accepting that worship, said unto him these words that had been communicated through him by the brave ruler of the Dasarnakas who was cased in a golden mail. And he said, 'O thou of vile behaviours, I have been deceived by thee through thy daughter (as the means)! I will exterminate thee with thy counsellors and sons and kinsmen!' Having, in the midst of his counsellors, been made by that priest to hear those words fraught with censure and uttered by the ruler of the Dasarnakas, king Drupada then, O chief of Bharata's race, assuming a mild behaviour from motives of friendship, 'said, The reply to these words of my brother that thou hast said unto me, O Brahmana, will be carried to that monarch by my envoy!' And king Drupada then, sent unto the high-souled Hiranyavarman a Brahmana learned in the Vedas as his envoy. And that envoy, going unto king Hiranyavarman, the ruler of the Dasarnakas, said unto him, 'O monarch, the word that Drupada had entrusted him with.' And he said, 'This my child is really a male. Let it be made clear by means of witness! Somebody has spoken falsely to thee. That should not be believed!' Then the king of the Dasarnakas, having heard the words of Drupada, was filled with sorrow and despatched a number of young ladies of great beauty for ascertaining whether Sikhandin was a male or female.
-
-Despatched by him, those ladies, having ascertained (the truth) joyfully told the king of the Dasarnakas everything, viz., that Sikhandin, O chief of the Kurus, was a powerful person of the masculine sex. Hearing that testimony, the ruler of the Dasarnakas was filled with great joy, and wending then unto his brother Drupada, passed a few days with him in joy. And the king, rejoiced as he was, gave unto Sikhandin much wealth, many elephants and steeds and kine. And worshipped by Drupada (as long as he stayed), the Dasarnaka king then departed, having rebuked his daughter. And after king Hiranyavarman, the ruler of the Dasarnakas had departed in joy and with his anger quelled, Sikhandin began to rejoice exceedingly.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,7 +965,7 @@ _यक्षोंने कहा—_ राजन्! राजा द्र�
 
 <details><summary>Ganguli</summary>
 
-Meanwhile, sometime after (the exchange of sexes had taken place) Kuvera, who was always borne on the shoulders of human beings, in course of a journey (through the earth), came to the abode of Sthuna.
+Hearing all this, do what may be proper!' Let the car be stopped here!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -966,7 +995,7 @@ Meanwhile, sometime after (the exchange of sexes had taken place) Kuvera, who wa
 
 <details><summary>Ganguli</summary>
 
-Staying (in the welkin) above that mansion, the protector of all the treasures saw that the excellent abode of the Yaksha Sthuna was well-adorned with beautiful garland of flowers, and perfumed with fragrant roots of grass and many sweet scents.
+Let Sthuna be brought to me,--were the words that the lord of the Yakshas uttered, and repeatedly said,--I will punish him!--Summoned then by the Lord of Yakshas, Sthuna bearing a feminine form came thither, O king, and stood before him in shame.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -988,11 +1017,6 @@ Staying (in the welkin) above that mansion, the protector of all the treasures s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And it was decked with canopies, and scented incense.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,7 +1040,7 @@ And it was decked with canopies, and scented incense.
 
 <details><summary>Ganguli</summary>
 
-And it was also beautiful with standards and banners. And it was filled with edibles and drink of every kind.
+Then, O thou of Kuru's race, the giver of wealth cursed him in anger, saying, 'Ye Guhyakas, let the femininity of the wretch remain as it is!'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1051,7 +1075,7 @@ And it was also beautiful with standards and banners. And it was filled with edi
 
 <details><summary>Ganguli</summary>
 
-And beholding that beautiful abode of the Yaksha decked all over, and filled also with garlands of jewels and gems and perfumed with the fragrance of diverse kinds of flowers, and well-watered, and well-swept, the lord of the Yakshas addressed the Yakshas that followed him, saying, 'Ye that are endued with immeasurable prowess, this mansion of Sthuna is well-adorned!
+And the high-souled lord of the Yakshas also said, 'Since humiliating all the Yakshas, thou hast, O thou of sinful deeds, given away thy own sex to Sikhandini and taken from her, O thou of wicked understanding, her femininity,--since, O wicked wretch, thou hast done what hath never been done by anybody,--therefore from this day, thou shalt remain a woman and she shall remain a man!' At these words of his, all the Yakshas began to soften Vaisravana for the sake of Sthunakarna repeatedly saying, 'Set a limit to thy curse!' The high-souled lord of the Yakshas then said unto all these Yakshas that followed him, from desire of setting a limit to his curse, these words, viz.,--After Sikhandin's death, ye Yakshas, this one will regain his own form!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1108,7 +1132,7 @@ And beholding that beautiful abode of the Yaksha decked all over, and filled als
 
 <details><summary>Ganguli</summary>
 
-Why, however, doth not that wight of wicked understanding come to me? And since that wicked-souled one, knowing I am here, approacheth me not, therefore, some severe punishment should be inflicted on him! Even this is my intention!'
+Therefore, let this high-souled Yaksha Sthuna be freed from his anxiety!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1135,9 +1159,7 @@ Why, however, doth not that wight of wicked understanding come to me? And since 
 
 <details><summary>Ganguli</summary>
 
-Hearing these words of his, the Yakshas said, 'O king, the royal Drupada had a daughter born unto him, of the name of Sikhandini! Unto her, for some reason, Sthuna had given his own manhood, and having taken her womanhood upon him, he stayeth within his abode having become a woman! Bearing as he doth a feminine form, he doth not, therefore, approach thee in shame! It is for this reason, O king, that Sthuna cometh not to thee! Hearing all this, do what may be proper!' Let the car be stopped here! Let Sthuna be brought to me,--were the words that the lord of the Yakshas uttered, and repeatedly said,--I will punish him!--Summoned then by the Lord of Yakshas, Sthuna bearing a feminine form came thither, O king, and stood before him in shame.
-
-Then, O thou of Kuru's race, the giver of wealth cursed him in anger, saying, 'Ye Guhyakas, let the femininity of the wretch remain as it is!' And the high-souled lord of the Yakshas also said, 'Since humiliating all the Yakshas, thou hast, O thou of sinful deeds, given away thy own sex to Sikhandini and taken from her, O thou of wicked understanding, her femininity,--since, O wicked wretch, thou hast done what hath never been done by anybody,--therefore from this day, thou shalt remain a woman and she shall remain a man!' At these words of his, all the Yakshas began to soften Vaisravana for the sake of Sthunakarna repeatedly saying, 'Set a limit to thy curse!' The high-souled lord of the Yakshas then said unto all these Yakshas that followed him, from desire of setting a limit to his curse, these words, viz.,--After Sikhandin's death, ye Yakshas, this one will regain his own form! Therefore, let this high-souled Yaksha Sthuna be freed from his anxiety! Having said this, the illustrious and divine king of the Yakshas, receiving due worship, departed with all his followers who were capable of traversing a great distance within the shortest space of time. And Sthuna, with that curse pronounced on him, continued to live there. And when the time came, Sikhandin without losing a moment came unto that wanderer of the night.
+Having said this, the illustrious and divine king of the Yakshas, receiving due worship, departed with all his followers who were capable of traversing a great distance within the shortest space of time. And Sthuna, with that curse pronounced on him, continued to live there. And when the time came, Sikhandin without losing a moment came unto that wanderer of the night.
 
 And approaching his presence he said, It have come to thee, O holy one!' Sthuna then repeatedly said unto him, 'I am pleased with thee!' Indeed, beholding that prince return to him without guile, Sthuna told Sikhandin everything that had happened. Indeed, the Yaksha said, 'O son of a king, for thee I have been cursed by Vaisravana.
 </details>

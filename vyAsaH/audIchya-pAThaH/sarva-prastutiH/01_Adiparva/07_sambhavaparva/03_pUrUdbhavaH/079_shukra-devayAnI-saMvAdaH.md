@@ -41,27 +41,7 @@ title_full = "079 शुक्राचार्यद्वारा देव�
 
 (Sambhava Parva continued)
 
-"Vaisampayana said, 'Then Kavya, the foremost of Bhrigu's line, became angry himself. And approaching Vrishaparvan where the latter was seated, began to address him without weighing his words, 'O king,' he said, 'sinful acts do not, like the Earth, bear fruit immediately! But gradually and secretly do they extirpate their doers. Such fruit visiteth either in one's own self, one's son, or one's grandson. Sins must bear their fruit. Like rich food they can never be digested. And because ye slew the Brahmana Kacha, the grandson of Angiras, who was virtuous, acquainted with the precepts of religion, and attentive to his duties, while residing in my abode, even for this act of slaughter--and for the mal-treatment of my daughter too, know, O Vrishaparvan, I shall leave thee and thy relatives! Indeed, O king, for this, I can no longer stay with thee! Dost thou, O Asura chief, think that I am a raving liar? Thou makest light of thy offence without seeking to correct it!'.
-
-"Vrishaparvan then said, 'O son of Bhrigu, never have I attributed want of virtue, of falsehood, to thee. Indeed, virtue and truth ever dwell in thee. Be kind to me! O Bhargava, if, leaving us, thou really goest hence, we shall then go into the depths of the ocean. Indeed, there is nothing else for us to do.'
-
-"Sukra then replied, 'Ye Asuras, whether ye go into the depths of the ocean or fly away to all directions. I care little. I am unable to bear my daughter's grief. My daughter is ever dear to me. My life dependeth on her. Seek ye to please her. As Vrihaspati ever seeketh the good of Indra, so do I always seek thine by my ascetic merits.'
-
-"Vrishaparvan then said, 'O Bhargava, thou art the absolute master of whatever is possessed by the Asura chiefs in this world-their elephants, kine and horses, and even my humble self!'
-
-"Sukra then answered, 'If it is true, O great Asura, that I am the lord of all the wealth of the Asuras, then go and gratify Devayani.'
-
-"Vaisampayana continued, 'when the great Kavya was so addressed by Vrishaparvan, he then went to Devayani and told her all. Devayani, however, quickly replied, 'O Bhargava, if thou art truly the lord of the Asura king himself and of all his wealth, then let the king himself come to me and say so in my presence.' Vrishaparvan then approached Devayani and told her, 'O Devayani of sweet smiles, whatever thou desirest I am willing to give thee, however difficult it may be to grant the same.' Devayani answered, 'I desire Sarmishtha with a thousand maids to wait on me! She must also follow me to where my father may give me away.'
-
-"Vrishaparvan then commanded a maid-servant in attendance on him, saying, 'Go and quickly bring Sarmishtha hither. Let her also accomplish what Devayani wisheth.'
-
-"Vaisampayana continued, 'The maid-servant then repaired to Sarmishtha and told her, 'O amiable Sarmishtha, rise and follow me. Accomplish the good of thy relatives. Urged by Devayani, the Brahmana (Sukra) is on the point of leaving his disciples (the Asuras). O sinless one, thou must do what Devayani wisheth.' Sarmishtha replied, 'I shall cheerfully do what Devayani wisheth. Urged by Devayani Sukra is calling me. Both Sukra and Devayani must not leave the Asuras through my fault.'
-
-"Vaisampayana continued, 'Commanded by her father, then, Sarmishtha, accompanied by a thousand maidens, soon came, in a palanquin, out of her father's excellent mansion. And approaching Devayani she said, 'With my thousand maids, I am thy waiting-maid! And I shall follow thee where thy father may give thee away.' Devayani replied, 'I am the daughter of one who chanteth the praises of thy father, and who beggeth and accepteth alms; thou, on the other hand, art the daughter of one who is adored. How canst thou be my waiting-maid?'
-
-"Sarmishtha answered, 'One must by all means contribute to the happiness of one's afflicted relatives. Therefore shall I follow thee wherever thy father may give thee away.'
-
-"Vaisampayana continued, 'When Sarmishtha thus promised to be Devayani's waiting-maid the latter, O king, then spoke unto her father thus, 'O best of all excellent Brahmanas, I am gratified.
+"Sukra continued, 'Know, then, O Devayani, that he that mindeth not the evil speeches of others, conquereth everything! The wise say that he is a true charioteer who without slackening holdeth tightly the reins of his horses. He, therefore, is the true man that subdueth, without indulging in his rising wrath. Know thou, O Devayani, that by him is everything conquered, who calmly subdueth his rising anger. He is regarded as a man who by having recourse to forgiveness, shaketh off his rising anger like a snake casting off its slough He that suppresseth his anger, he that regardeth not the evil speeches of others, he that becometh not angry, though there be cause, certainly acquireth the four objects for which we live (viz., virtue, profit, desire, and salvation) Between him that performeth without fatigue sacrifices every month for a hundred years, and him that never feeleth angry at anything, he that feeleth not wrath is certainly the higher. Boys and girls, unable to distinguish between right and wrong, quarrel with each other. The wise never imitate them.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +83,11 @@ _शुक्राचार्यने कहा—_ बेटी! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devayani, on hearing this speech of her father, said, 'O father, I know, also what the difference is between anger and forgiveness as regards the power of each.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +196,11 @@ _शुक्राचार्यने कहा—_ बेटी! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But when a disciple behaveth disrespectfully, he should never be forgiven by the preceptor if the latter is really desirous of benefiting the former.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (क्रुद्धस्य निष्फलान्येव दानयज्ञतपांसि च।  
@@ -262,11 +252,6 @@ _शुक्राचार्यने कहा—_ बेटी! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-I shall now enter the Asura capital!
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाहं तात बालापि धर्माणां यदिहान्तरम्।  
@@ -293,6 +278,11 @@ _देवयानीने कहा—_ पिताजी! यद्यप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, I do not desire to live any longer in a country where evil behaviour is at a premium.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,7 +331,7 @@ _देवयानीने कहा—_ पिताजी! यद्यप�
 
 <details><summary>Ganguli</summary>
 
-I now know that thy science and power of knowledge are not futile!'
+The wise man desirous of good, should not dwell among those sinfully inclined men who always speak ill of good behaviour and high birth. But there should one live,--indeed, that hath been said to be the best of dwelling places,--where good behaviour and purity of birth are known and respected.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,7 +362,7 @@ I now know that thy science and power of knowledge are not futile!'
 
 <details><summary>Ganguli</summary>
 
-"Vaisampayana continued, 'That best of Brahmanas, of great reputation, thus addressed by his daughter, then, entered the Asura capital in the gladness of his heart.
+The cruel words uttered by Vrishaparvan's daughter burn my heart even as men, desirous of kindling a fire, burn the dry fuel.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +411,11 @@ I now know that thy science and power of knowledge are not futile!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not think anything more miserable for a man in the three worlds than to adore one's enemies blessed with good fortune, himself possessing none.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यतो दुष्करतरं मन्ये लोकेष्वपि त्रिषु।  
@@ -458,7 +453,7 @@ I now know that thy science and power of knowledge are not futile!'
 
 <details><summary>Ganguli</summary>
 
-And the Danavas worshipped him with great reverence.'"
+It hath been indeed said by the learned that for such a man even death would be better.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

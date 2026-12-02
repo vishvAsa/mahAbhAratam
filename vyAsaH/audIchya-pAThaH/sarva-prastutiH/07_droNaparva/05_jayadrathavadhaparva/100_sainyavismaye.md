@@ -31,6 +31,11 @@ title_full = "100 श्रीकृष्णके द्वारा अश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After the high-souled son of Kunti had created that water, after he had commenced to hold in cheek the hostile army, and after he had built also that arrowy hall, Vasudeva of great splendour, alighting from the car, unyoked the steeds pierced and mangled with arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सलिले जनिते तस्मिन् कौन्तेयेन महात्मना।  
@@ -57,6 +62,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that sight never seen before, loud uproars of applause were heard there, uttered by the Siddhas and the Charanas and by all the warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mighty car-warriors (assembled together) were unable to resist the son of Kunti, even when he fought on foot. All this seemed highly wonderful. Although throngs upon throngs of cars, and myriads of elephants and steeds, rushed towards him, yet Partha felt no fear but fought on, prevailing upon all his foes. And the (hostile) kings shot showers of shafts at the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपतत्सु रथौघेषु प्रभूतगजवाजिषु ।  
@@ -123,6 +138,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That slayer of hostile heroes, however, viz., the son of Vasava, of virtuous soul, felt no anxiety whatever.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यसृजन्त शरौघांस्ते पाण्डवं प्रति पार्थिवाः।  
@@ -142,6 +162,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the valiant Partha received hundreds of arrowy showers and maces and lances coming towards him as the ocean receives hundreds upon hundreds of rivers flowing towards it. With the impetuous might of his own weapons and strength of his arms, Partha received the foremost of shafts shot at him by those foremost of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +188,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although staying on the ground, and alone, he succeeded yet in baffling all those kings on their cars, like that one fault, avarice, destroying a host of accomplishments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रवेगेन महता पार्थो बाहुबलेन च।  
@@ -182,6 +212,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kauravas, O king, applauded the highly wonderful prowess of Partha as also of Vasudeva, saying, 'What more wonderful incident hath ever taken place in this world, or will ever take place than this, viz., that Partha and Govinda, in course of battle, have unyoked their steeds?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +258,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Displaying fierce energy on the field of battle and the greatest assurance, those best of men have inspired us with great thoughts.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयं विपुलमस्मासु तावधत्तां नरोत्तमौ।  
@@ -247,6 +287,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Hrishikesa, of eyes like lotus-petals, smiling with the coolest assurance, as if, O Bharata, he was in the midst of an assembly of women (and not armed foes), after Arjuna had created in the field of battle that hall, made of arrows, led the steeds into it, in the very sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +337,11 @@ _संजय कहते हैं—_ राजन्! जब महात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch, of all thy troops. And Krishna, who was well-skilled in grooming horses, then removed their fatigue, pain, froth, trembling and wounds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,7 +396,7 @@ _संजय कहते हैं—_ राजन्! जब महात्
 
 <details><summary>Ganguli</summary>
 
-"Sanjaya said, 'O monarch! I beholding Vasudeva and Dhananjaya penetrate into their host, having already pierced through many divisions, the kings of the army, fled away in fear. A little while after, however, those high-souled ones, filled with rage and shame, and urged on by their might, became cool and collected, and proceeded towards Dhananjaya. But those, O king, who filled with rage and vindictiveness, proceeded against the son of Pandu in battle, returned not, like rivers never returning from the ocean. Seeing this, many ignoble Kshatriyas incurred sin and hell by flying away from battle, like atheists turning away from the Vedas.
+Then plucking out their arrows and rubbing those steeds with his own hands, and making them trot duly, he caused them to drink. Having caused them to drink, and removed their fatigue and pain, he once more carefully yoked them to that foremost of cars.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,7 +427,7 @@ _संजय कहते हैं—_ राजन्! जब महात्
 
 <details><summary>Ganguli</summary>
 
-Transgressing that throng of cars those two bulls among men, at last, issued out of it, and looked like the sun and the moon freed from the jaws of Rahu. Indeed, the two Krishnas, their fatigue dispelled, having pierced through that vast host, looked like two fishes that had passed through a strong net. Having forced through that impenetrable division of Drona, the way through which was obstructed by dense showers of weapons, those two high-souled heroes looked like Yuga-suns risen (on the welkin). Piercing through those dense showers of weapons and freed from that imminent danger, those high-souled heroes, themselves obstructing the welkin with thick clouds of weapons, seemed like persons escaped from a raging conflagration, or like two fishes from the jaws of a makara.
+Then, that foremost one among all wielders of weapons, viz., Sauri, of great energy, mounting on that car with Arjuna, proceeded with great speed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,7 +452,7 @@ Transgressing that throng of cars those two bulls among men, at last, issued out
 
 <details><summary>Ganguli</summary>
 
-And they agitated the (Kuru) host like a couple of makaras agitating the ocean.
+Beholding the car of that foremost of car-warriors once more equipped with these steeds, whose thirst had been slaked, the foremost ones among the Kuru army once more became cheerless. They began to sigh, O king, like snakes whose fangs had been pulled out.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,7 +477,7 @@ And they agitated the (Kuru) host like a couple of makaras agitating the ocean.
 
 <details><summary>Ganguli</summary>
 
-Thy warriors and thy sons, while Partha and Krishna were in the midst of Drona's division, had thought that those two would never be able to issue out of it.
+And they said, 'Oh, fie, fie on us! Both Partha and Krishna have gone, in the very sight of all the Kshatriyas, riding on the same car, and clad in mail, and slaughtering our troops with as much ease as boys sporting with a toy.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +528,11 @@ Thy warriors and thy sons, while Partha and Krishna were in the midst of Drona's
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, those scorchers of foes have gone away in the very sight of all the kings displaying the prowess and unimpeded by our shouting and struggling combatants.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वक्षत्रस्य मिषतो रथेनैकेन दंशितौ।  
@@ -524,7 +579,7 @@ Thy warriors and thy sons, while Partha and Krishna were in the midst of Drona's
 
 <details><summary>Ganguli</summary>
 
-Beholding, however, those two heroes of great splendour issue out of Drona's division, they no longer, O monarch, hoped for Jayadratha's life. Hitherto they had strong hopes of Jayadratha's life, for they had thought, O king, that the two Krishnas would never be able to escape from Drona and Hridika's son. Frustrating that hope, those two scorchers of foes had, O monarch, crossed the division of Drona, as also the almost uncrossable division of the Bhojas. Beholding them, therefore, ford through those divisions and look like two blazing fires, thy men became possessed with despair and no longer hoped for Jayadratha's life. Then those two fearless heroes, viz., Krishna and Dhananjaya, those enhancers of the fears of foes, began to converse between themselves about the slaughter of Jayadratha. And Arjuna said, 'This Jayadratha hath been placed in their midst by six of the foremost car-warriors among the Dhartarashtras.
+Seeing them gone away, other warriors said, 'Ye Kauravas, speed ye for the slaughter of Krishna and the diadem-decked (Arjuna). Yoking his steeds unto his car in the very sight of all (our) bowmen, he of Dasarha's race is proceeding towards Jayadratha, slaughtering us in battle.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +633,11 @@ Beholding, however, those two heroes of great splendour issue out of Drona's div
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some lords of earth there, O king, amongst themselves, having seen that highly wonderful incident in battle never seen before said, 'Alas, through Duryodhana's fault, these warriors of king Dhritarashtra, the Kshatriyas, and the whole earth, fallen into great distress, are being destroyed. King Duryodhana understands it not.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वसैन्यानि राजा च धृतराष्ट्रोऽत्ययं गतः।  
@@ -608,11 +668,9 @@ Beholding, however, those two heroes of great splendour issue out of Drona's div
 
 <details><summary>Ganguli</summary>
 
-The ruler of the Sindhus, however, shall not escape me if once he is seen by me. If Sakra himself, with all the celestials, become his protector in battle, yet shall we slay him. Thus did the two Krishnas talk. Even so, O mighty-armed one, did they converse amongst themselves, while looking after the ruler of the Sindhus.
+Thus spoke many Kshatriyas. Others, O Bharata, said, 'The ruler of the Sindhus hath already been despatched to Yama's abode. Of narrow sight and unacquainted with means, let Duryodhana now do what should be done for that king. Meanwhile, the son of Pandu, seeing the sun coursing towards the Western hills, proceeded with greater speed towards the ruler of the Sindhus, on his steeds, whose thirst had been slaked.
 
-(Having heard what they said), thy sons set up a loud wail. Those two chastisers of foes then looked like a couple of thirsty elephants of great quickness of motion, refreshed by drinking water, after having passed through a desert. Beyond death and above decrepitude, they then looked like two merchants that have passed over a mountainous country abounding with tigers and lions and elephants. Indeed, beholding them freed (from Drona and Kritavarman), thy warriors regarded the colour of Partha's and Krishna's face to be dreadful; and thy men then, from all sides, set up a loud wail. Freed from Drona who resembled a snake of virulent poison or a blazing fire, as also from the other lords of the earth, Partha and Krishna looked like two blazing suns. Indeed, those two chastisers of foes, freed from Drona's division, which resembled the very ocean, seemed to be filled with joy like persons that have safely crossed the vasty deep. Freed from those dense showers of weapons, from those divisions protected by Drona and Hridika's son, Kesava and Arjuna looked like Indra and Agni, or blazing effulgence. The two Krishnas, pierced with sharp shafts of Bharadwaja's son, and with bodies dripping with bloods, looked resplendent like two mountains decked with flowering Karnikaras.
-
-Having forded that wide lake, of which Drona constituted the alligator, darts formed the fierce snakes, shafts, the Makaras, and Kshatriyas, the deep waters, and having issued out of that cloud, constituted by Drona's weapons, whose thunders were the twang of bows and the sound of palms, and whose lightning flashes were constituted by maces and swords, Partha and Krishna looked like the sun and moon freed from darkness.
+The (Kuru) warriors were unable to resist that mighty-armed hero, that foremost of all wielders of weapons, as he proceeded like the Destroyer himself in wrath.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +701,11 @@ Having forded that wide lake, of which Drona constituted the alligator, darts fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That scorcher of foes, viz., the son of Pandu, routing the warriors (before him), agitated that army, like a lion agitating a herd of deer, as he proceeded for getting at Jayadratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +773,11 @@ Having forded that wide lake, of which Drona constituted the alligator, darts fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Penetrating into the hostile army, he, of Dasarha's race, urged the steeds with great speeds, and blew his conch, Panchajanya, which was of the hue of the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाहमानस्त्वनीकानि तूर्णमश्वानचोदयत् ।  
@@ -732,7 +800,7 @@ Having forded that wide lake, of which Drona constituted the alligator, darts fo
 
 <details><summary>Ganguli</summary>
 
-Having crossed the region obstructed by the weapons of Drona, all creatures regarded those mighty and famous bowmen viz., the two Krishnas, as persons who had forded, with the aid of their arms, the five rivers, (viz., the Satadru, the Vipasa, the Ravi, the Chandrabhaga, and the Vitasta) having the ocean for their sixth, when full of water during the season of rains, and abounding with alligators.
+The shafts shot before by the son of Kunti began to fall behind him, so swiftly did those steeds, endued with the speed of the wind, drew that car.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -762,9 +830,7 @@ Having crossed the region obstructed by the weapons of Drona, all creatures rega
 
 <details><summary>Ganguli</summary>
 
-Casting their eyes, from desire of slaughter, on Jayadratha who was not far off from them, the two heroes looked like two tigers waiting from desire of falling upon a Ruru deer. Such was then the colour of their faces, that thy warriors, O monarch, regarded Jayadratha as one already slain. Possessed of red eyes, O mighty-armed one, and staying together, Krishna and the son of Pandu, at the sight of Jayadratha were filled with joy and roared repeatedly. Indeed, O monarch, the splendour then of Sauri, standing with reins in hand, and of Partha armed with bow, was like that of the sun or fire.
-
-Freed from the division of Drona, their joy, at sight of the ruler of the Sindhus, was like that of a couple of hawks at the sight of a piece of flesh. Beholding the ruler of the Sindhus not far off, they rushed in wrath towards him like a couple of hawks swooping down towards a piece of meat. Seeing Hrishikesa and Dhananjaya transgress (the divisions of Drona), thy valiant son, king Duryodhana, whose armour had been bound on his person by Drona, and who was well-versed in grooming and guiding horses, rushed, on a single car, O lord, for the protection of the Sindhus. Leaving those mighty bowmen, viz., Krishna and Partha, behind, thy son, O king, turned back, facing Kesava of lotus-like eyes. When thy son thus outran Dhananjaya, diverse musical instruments were joyfully blown and beat among all thy troops. And leonine roars were uttered mingled with the blare of conchs, beholding Duryodhana staying in the face of the two Krishnas. They also, O king, resembling blazing fires, that stood as the protectors of Jayadratha, were filled with joy upon beholding thy son in battle.
+Then many kings, filled with rage, and many other Kshatriyas surrounded Dhananjaya who was desirous of slaying Jayadratha.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -789,7 +855,7 @@ Freed from the division of Drona, their joy, at sight of the ruler of the Sindhu
 
 <details><summary>Ganguli</summary>
 
-Seeing Duryodhana transgress them with his followers, Krishna, O monarch, said unto Arjuna these words suited to the occasion.'"
+When the (Kuru) warriors thus proceeded towards that bull, among men (viz., Arjuna) who had stopped for a moment, Duryodhana, proceeding quickly, followed Partha in that great battle. Many warriors, beholding the car whose rattle resembled the roar of clouds, and which was equipped with that terrible standard bearing the ape and whose banner floated upon the wind, became exceedingly cheerless.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -816,6 +882,11 @@ Seeing Duryodhana transgress them with his followers, Krishna, O monarch, said u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then when the sun was almost completely shrouded by the dust (raised by the combatants), the (Kuru) warriors, afflicted with shafts, became incapable of even gazing, in that battle, at the two Krishnas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

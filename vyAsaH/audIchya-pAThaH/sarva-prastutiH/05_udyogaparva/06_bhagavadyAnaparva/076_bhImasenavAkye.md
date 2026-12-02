@@ -65,11 +65,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-That I take great delight in war and that my prowess is incapable of being baffled, must, O Krishna. be well-known to thee in consequence of our having lived together for a long time. Or it may be, thou knowest me not, like one swimming in a lake ignorant of its depth.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथा मां चिकीर्षन्तमन्यथा मन्यसेऽच्युत।  
@@ -100,7 +95,7 @@ _भीमसेनने कहा—_ अच्युत! मैं करन�
 
 <details><summary>Ganguli</summary>
 
-It is for this that thou chidest me in such unbecoming words.
+That I take great delight in war and that my prowess is incapable of being baffled, must, O Krishna. be well-known to thee in consequence of our having lived together for a long time. Or it may be, thou knowest me not, like one swimming in a lake ignorant of its depth. It is for this that thou chidest me in such unbecoming words.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,7 +183,7 @@ Who else, O Madhava, knowing me to be Bhimasena, could address me with such unbe
 
 <details><summary>Ganguli</summary>
 
-Therefore, I shall tell thee, O delighter of the Vrishnis, about my own prowess and unrivalled might. Although to speak of one's own prowess is always an ignoble act, yet, pierced as I am by thy unfriendly strictures, I will speak of my own might. Behold, O Krishna, these--the firmament and the earth--which are immovable, immense, and infinite, and which are the refuge of, and in which are born these countless creatures. If through anger these suddenly collide like two hills, just I, with my arms, can keep them asunder with all their mobile and immobile objects. Behold the joints of these my mace-like arms.
+Therefore, I shall tell thee, O delighter of the Vrishnis, about my own prowess and unrivalled might. Although to speak of one's own prowess is always an ignoble act, yet, pierced as I am by thy unfriendly strictures, I will speak of my own might. Behold, O Krishna, these--the firmament and the earth--which are immovable, immense, and infinite, and which are the refuge of, and in which are born these countless creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,7 +245,7 @@ Therefore, I shall tell thee, O delighter of the Vrishnis, about my own prowess 
 
 <details><summary>Ganguli</summary>
 
-I find not the person who can extricate himself having once come within their grasp.
+If through anger these suddenly collide like two hills, just I, with my arms, can keep them asunder with all their mobile and immobile objects. Behold the joints of these my mace-like arms.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +273,11 @@ I find not the person who can extricate himself having once come within their gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I find not the person who can extricate himself having once come within their grasp.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,9 +400,7 @@ It is not known to thee, O Achyuta, with what prowess I vanquished the kings of 
 
 <details><summary>Ganguli</summary>
 
-If, indeed, thou really knowest not my prowess which is like the fierce energy of the midday sun thou wilt then know it, O Janardana, in the fierce melee of battle. Thou woundest me with thy cruel words, paining me with the pain of opening a foetid tumour. But know me to be mightier than what I have said of myself of my own accord. On that day, when the fierce and destructive havoc of battle will begin, thou will then see me felling elephants and car-warriors combatants on steeds and those on elephants, and slaying in rage the foremost of Kshatriya warriors. Thou, as well as others, wilt see me doing all this and grinding down the foremost of combatants. The marrow of my bones hath not yet decayed, nor doth my heart tremble. If the whole world rusheth against me in wrath, I do not yet feel the influence of fear. It is only for the sake of compassion, O slayer of Madhu, that I am for displaying goodwill to the foe. I am far quietly bearing all our injuries, lest the Bharata race be extirpated.'"
-
-"The holy one said, It was only through affection that I said all this, desiring to know thy mind, and not from the desire of reproaching thee, nor from pride of learning, nor from wrath, nor from desire of making a speech. I know thy magnanimity of soul, and also thy strength, and thy deeds. It is not for that reason that I reproached thee. O son of Pandu, a thousand times greater will be the benefit conferred by thee on the Pandava's cause than that which thou thinkest thyself to be capable of conferring on it. Thou, O Bhima, with thy kinsmen and friends, art exactly that which one should be that has taken his birth in a family like thine, that is regarded by all the kings of the earth. The fact, however, is that they can never arrive at the truth, who under the influence of doubt proceed to enquire about the consequences hereafter of virtue and vice, or about the strength and weakness of men. For it is seen that what is the cause of the success of a person's object becometh also the cause of his ruin. Human acts, therefore, are doubtful in their consequences. Learned men, capable of judging of the evils of actions pronounce a particular course of action as worthy of being followed. It produces, however, consequences, the very opposite of what were foreseen, very much like the course of the wind. Indeed, even those acts of men that are the results of deliberation and well-directed policy, and that are consistent with considerations of propriety, are baffled by the dispensations of Providence. Then, again, Providential dispensations, such as heat and cold and rain and hunger and thirst, that are not the consequences of human acts, may be baffled by human exertion. Then again, besides those acts which a person is pre-ordained (as the result of the act of past lives) to go through, one can always get rid of all other acts begun at his pleasure, as is testified by both the Smritis and the Srutis. Therefore, O son of Pandu, one cannot go on the world without acting. One should, hence, engage in work knowing that one's purpose would be achieved by a combination of both Destiny and Exertion. He that engageth in acts under this belief is never pained by failure, nor delighted by success. This, O Bhimasena, was the intended import of my speech. It was not intended by me that victory would be certain in an encounter with the foe. A person, when his mind is upset should not lose his cheerfulness and must yield neither to langour nor depression. It is for this that I spoke to thee in the way I did. When the morrow comes, I will go, O Pandava, to Dhritarashtra's presence. I will strive to make peace without sacrificing your interests. If the Kauravas make peace, then boundless fame will be mine. Your purposes will be achieved, and they also will reap great benefit. If, however, the Kauravas, without listening to my words, resolve to maintain their opinion, then there will undoubtedly be a formidable war. In this war burthen resteth on thee, O Bhimasena.
+If, indeed, thou really knowest not my prowess which is like the fierce energy of the midday sun thou wilt then know it, O Janardana, in the fierce melee of battle. Thou woundest me with thy cruel words, paining me with the pain of opening a foetid tumour.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +458,11 @@ If, indeed, thou really knowest not my prowess which is like the fierce energy o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But know me to be mightier than what I have said of myself of my own accord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथामति ब्रवीम्येतद् विद्धि मामधिकं ततः।  
@@ -488,7 +491,7 @@ If, indeed, thou really knowest not my prowess which is like the fierce energy o
 
 <details><summary>Ganguli</summary>
 
-That burthen should also be borne by Arjuna, while other warriors should all be led by both of you.
+On that day, when the fierce and destructive havoc of battle will begin, thou will then see me felling elephants and car-warriors combatants on steeds and those on elephants, and slaying in rage the foremost of Kshatriya warriors. Thou, as well as others, wilt see me doing all this and grinding down the foremost of combatants. The marrow of my bones hath not yet decayed, nor doth my heart tremble. If the whole world rusheth against me in wrath, I do not yet feel the influence of fear. It is only for the sake of compassion, O slayer of Madhu, that I am for displaying goodwill to the foe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,7 +525,7 @@ That burthen should also be borne by Arjuna, while other warriors should all be 
 
 <details><summary>Ganguli</summary>
 
-In case of war happening, I will certainly be the driver of Vibhatsu's car, for that, indeed, is Dhananjaya's wish and not that I myself am not desirous of fighting. It is for this that, hearing thee utter thy intention, I rekindled that thy energy, O Vrikodara.'"
+I am far quietly bearing all our injuries, lest the Bharata race be extirpated.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

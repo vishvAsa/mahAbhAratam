@@ -31,7 +31,7 @@ title_full = "077 श्रीकृष्णका भीमसेनको आ
 
 <details><summary>Ganguli</summary>
 
-"Arjuna said, 'O Janardana, Yudhishthira hath already said what should be said. But, O chastiser of foes, hearing what thou hast said, it seemeth to me that thou, O lord, does not think peace to be easily obtainable either in consequence of Dhritarashtra's covetousness or from our present weakness.
+"The holy one said, It was only through affection that I said all this, desiring to know thy mind, and not from the desire of reproaching thee, nor from pride of learning, nor from wrath, nor from desire of making a speech.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -93,7 +93,7 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>Ganguli</summary>
 
-Thou thinkest also that human prowess alone is fruitless, and also that without putting forth one's prowess one's purposes cannot be achieved.
+I know thy magnanimity of soul, and also thy strength, and thy deeds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,11 +122,6 @@ Thou thinkest also that human prowess alone is fruitless, and also that without 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-What thou hast said may be true, but at the same time it may not always be true. Nothing, however, should be regarded as impracticable. It is true, peace seemeth to thee to be impossible in consequence of our distressful condition, yet they are still acting against us without reaping the fruits of their acts. Peace, therefore, if properly proposed, O lord, may be concluded. O Krishna, strive thou, therefore, to bring about peace with the foe. Thou, O hero, art the foremost of all friends of both the Pandavas and the Kurus, even as Prajapati is of both the gods and the Asuras.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशे च कुले जन्म सर्वराजाभिपूजिते।  
@@ -146,6 +141,11 @@ What thou hast said may be true, but at the same time it may not always be true.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is not for that reason that I reproached thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +171,11 @@ What thou hast said may be true, but at the same time it may not always be true.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pandu, a thousand times greater will be the benefit conferred by thee on the Pandava's cause than that which thou thinkest thyself to be capable of conferring on it. Thou, O Bhima, with thy kinsmen and friends, art exactly that which one should be that has taken his birth in a family like thine, that is regarded by all the kings of the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,7 +204,7 @@ What thou hast said may be true, but at the same time it may not always be true.
 
 <details><summary>Ganguli</summary>
 
-Accomplish thou, therefore, that which is for the good of both the Kurus and the Pandavas.
+The fact, however, is that they can never arrive at the truth, who under the influence of doubt proceed to enquire about the consequences hereafter of virtue and vice, or about the strength and weakness of men. For it is seen that what is the cause of the success of a person's object becometh also the cause of his ruin. Human acts, therefore, are doubtful in their consequences. Learned men, capable of judging of the evils of actions pronounce a particular course of action as worthy of being followed.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,7 +259,7 @@ Accomplish thou, therefore, that which is for the good of both the Kurus and the
 
 <details><summary>Ganguli</summary>
 
-The accomplishment of our good is not, I believe, difficult for thee.
+It produces, however, consequences, the very opposite of what were foreseen, very much like the course of the wind.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +312,11 @@ The accomplishment of our good is not, I believe, difficult for thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, even those acts of men that are the results of deliberation and well-directed policy, and that are consistent with considerations of propriety, are baffled by the dispensations of Providence. Then, again, Providential dispensations, such as heat and cold and rain and hunger and thirst, that are not the consequences of human acts, may be baffled by human exertion. Then again, besides those acts which a person is pre-ordained (as the result of the act of past lives) to go through, one can always get rid of all other acts begun at his pleasure, as is testified by both the Smritis and the Srutis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकस्य नान्यतो वृत्तिः पाण्डवान्यत्र कर्मणः।  
@@ -331,6 +341,11 @@ The accomplishment of our good is not, I believe, difficult for thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O son of Pandu, one cannot go on the world without acting. One should, hence, engage in work knowing that one's purpose would be achieved by a combination of both Destiny and Exertion. He that engageth in acts under this belief is never pained by failure, nor delighted by success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +372,11 @@ The accomplishment of our good is not, I believe, difficult for thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, O Bhimasena, was the intended import of my speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रेयमनुमात्रा मे भीमसेन विवक्षिता।  
@@ -381,11 +401,6 @@ The accomplishment of our good is not, I believe, difficult for thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-If thou strivest, O Janardana, such is this act that it will be soon effected. As soon as thou goest thither, it will be accomplished. If, O hero, thou purposest to treat the evil-minded Duryodhana in any other way, that purpose of thine will be carried out exactly as thou wishest. Whether it be peace or war with the foe that thou wishest, any wish, O Krishna, that thon mayest entertain, will certainly be honoured by us. Doth not the evil-minded Duryodhana with his sons and kinsmen deserve destruction when, unable to bear the sight of Yudhishthira's prosperity and finding no other faultless expedient, that wretch, O slayer of Madhu, deprived us of our kingdom by the sinful expedient of deceitful dice?
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,7 +435,7 @@ If thou strivest, O Janardana, such is this act that it will be soon effected. A
 
 <details><summary>Ganguli</summary>
 
-What bowman is there, who, born in the Kshatriya order, and invited to combat, turneth away from the fight even if he is sure to die? Beholding ourselves vanquished by sinful means and banished to the woods, even then, thou of the Vrishni race, I thought that Suyodhana deserved death at my hands.
+It was not intended by me that victory would be certain in an encounter with the foe. A person, when his mind is upset should not lose his cheerfulness and must yield neither to langour nor depression. It is for this that I spoke to thee in the way I did. When the morrow comes, I will go, O Pandava, to Dhritarashtra's presence.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,7 +460,7 @@ What bowman is there, who, born in the Kshatriya order, and invited to combat, t
 
 <details><summary>Ganguli</summary>
 
-What thou, however, O Krishna, wishest to do for thy friends is scarcely strange, although it seems inexplicable how the object In view is capable of being effected by either mildness or its reverse.
+I will strive to make peace without sacrificing your interests.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +482,11 @@ What thou, however, O Krishna, wishest to do for thy friends is scarcely strange
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the Kauravas make peace, then boundless fame will be mine. Your purposes will be achieved, and they also will reap great benefit. If, however, the Kauravas, without listening to my words, resolve to maintain their opinion, then there will undoubtedly be a formidable war.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,7 +515,7 @@ What thou, however, O Krishna, wishest to do for thy friends is scarcely strange
 
 <details><summary>Ganguli</summary>
 
-Or, if thou deemest their immediate destruction to be preferable, let it be effected soon without further deliberation.
+In this war burthen resteth on thee, O Bhimasena. That burthen should also be borne by Arjuna, while other warriors should all be led by both of you.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,7 +545,7 @@ Or, if thou deemest their immediate destruction to be preferable, let it be effe
 
 <details><summary>Ganguli</summary>
 
-Surely, thou knowest how Draupadi was insulted in the midst of the assembly by Duryodhana of sinful soul and how also we bore it with patience. That Duryodhana, O Madhava, will behave with justice towards the Pandavas is what I cannot believe. Wise counsels will be lost on him like seed sown in a barren soil.
+In case of war happening, I will certainly be the driver of Vibhatsu's car, for that, indeed, is Dhananjaya's wish and not that I myself am not desirous of fighting.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -555,7 +575,7 @@ Surely, thou knowest how Draupadi was insulted in the midst of the assembly by D
 
 <details><summary>Ganguli</summary>
 
-Therefore, do without delay what thou, O thou of Vrishni race, thinkest to be proper and beneficial for the Pandavas, or what, indeed, should next be done.'"
+It is for this that, hearing thee utter thy intention, I rekindled that thy energy, O Vrikodara.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

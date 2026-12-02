@@ -39,6 +39,11 @@ title_full = "024 भीमके द्वारा जरासंधका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"thus addressed, Bhima firmly resolved upon slaying Jarasandha, replied unto Krishna of the Yadu race, saying,--O tiger of the Yadu race, O Krishna, this wretch that yet stayeth before me with sufficient strength and bent upon fight, should not be forgiven by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्ततः कृष्णमुवाच यदुनन्दनम् ।  
@@ -108,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Vrikodara (Bhima), that tiger among men, Krishna, desiring to encourage that hero to accomplish the death of Jarasandha without any delay, answered,--'O Bhima, exhibit today upon Jarasandha the strength thou hast luckily derived, the might thou hast obtained from (thy father), the god Maruta.' Thus addressed by Krishna, Bhima, that slayer of foes, holding up in the air the powerful Jarasandha, began to whirl him on high. And, O bull of the Bharata race, having so whirled him in the air full hundred times, Bhima pressed his knee against Jarasandha's backbone and broke his body in twain. And having killed him thus, the mighty Vrikodara uttered a terrible roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः कृष्णः प्रत्युवाच वृकोदरम्।  
@@ -154,11 +164,6 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Vaisampayana said,--'then that foremost of all speakers, Krishna of the Yadava race, addressing king Jarasandha who was resolved upon fighting, said,--'O king, with whom amongst us three dost thou desire to fight?
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तवैष वध्यो दुर्बुद्धिः जरासंधो महारथः।  
@@ -178,11 +183,6 @@ Vaisampayana said,--'then that foremost of all speakers, Krishna of the Yadava r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Who amongst us shall prepare himself for battle (with thee)?'
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,11 +224,6 @@ Who amongst us shall prepare himself for battle (with thee)?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Thus addressed, the ruler of Magadha, king Jarasandha of great splendour, expressed his desire for fighting with Bhima. The priest then, bringing with him the yellow pigment obtained from the cow and garlands of flowers and other auspicious articles, as also various excellent medicines for restoring lost consciousness and alleviating pain, approached Jarasandha, panting for battle. The king Jarasandha, on whose behalf propitiatory ceremonies with benedictions were performed by a renowned Brahmana, remembering the duty of a Kshatriya dressed himself for battle. Taking off his crown and binding his hair properly, Jarasandha stood up like an ocean bursting its continents. Then the monarch possessed of terrible prowess, addressing Bhima. said, 'I will fight with thee. It is better to be vanquished by a superior person.'
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा भीमो जरासंधमरिंदमः ।  
@@ -252,9 +247,7 @@ Thus addressed, the ruler of Magadha, king Jarasandha of great splendour, expres
 
 <details><summary>Ganguli</summary>
 
-And saying this, Jarasandha, that represser of all foes endued, rushed with great energy at Bhimasena like the Asura Vala or old who rushed at the chief of the celestials. And the mighty Bhimasena, on whose behalf the gods had been invoked by Krishna, that cousin of his, having consulted with advanced towards Jarasandha, impelled by the desire of fight.
-
-Then those tigers among men, those heroes of great prowess, with their bare arms as their only weapons, cheerfully engaged themselves in the encounter, each desirous of vanquishing the other. And seizing each other's arms and twining each other's legs, (at times) they slapped their arm-pits, causing the enclosure to tremble at the sound. And frequently seizing each other's necks with their hands and dragging and pushing it with violence, and each pressing every limb of his body against every limb of the other, they continued, O exalted one, to slap their arm-pits (at time). And sometimes stretching their arms and sometimes drawing them close, and now raising them up and now dropping them down, they began to seize each other. And striking neck against neck and forehead against forehead, they caused fiery sparks to come out like flashes of lightning. And grasping each other in various ways by means of their arms, and kicking each other with such violence as to affect the innermost nerves, they struck at each other's breasts with clenched fists. With bare arms as their only weapons roaring like clouds they grasped and struck each other like two mad elephants encountering each other with their trunks.
+And the roar of the Pandava mingling with that death knell of Jarasandha, while he was being broken on Bhima's knee, caused a loud uproar that struck fear into the heart of every creature.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -304,11 +297,6 @@ Then those tigers among men, those heroes of great prowess, with their bare arms
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-Incensed at each other's blow, they fought on dragging and pushing each other and fiercely looking at each other like two wrathful lions.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करे गृहीत्वा चरणं द्वेधा चक्रे महाबलः ॥ ७ ॥
@@ -331,11 +319,6 @@ Incensed at each other's blow, they fought on dragging and pushing each other an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And each striking every limb of the other with his own and using his arms also against the other, and catching hold of each other's waist, they hurled each other to a distance.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +344,11 @@ And each striking every limb of the other with his own and using his arms also a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the citizens of Magadha became dumb with terror and many women were even prematurely delivered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तदा ज्ञात्वा निर्बिभेद च मागधम्॥  
@@ -380,11 +368,6 @@ And each striking every limb of the other with his own and using his arms also a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Accomplished in wrestling, the two heroes clasping each other with their arms and each dragging the other unto himself, began to press each other with great violence.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,9 +393,7 @@ Accomplished in wrestling, the two heroes clasping each other with their arms an
 
 <details><summary>Ganguli</summary>
 
-The heroes then performed those grandest of all feats in wrestling called Prishtabhanga, which consisted in throwing each other down with face towards the earth and maintaining the one knocked down in that position as long as possible. And employing his arms, each also performed the feats called Sampurna-murchcha and Purna-kumbha. At times they twisted each other's arms and other limbs as if these were vegetable fibres that were to be twisted into chords. And with clenched fists they struck each other at times, pretending to aim at particular limbs while the blows descended upon other parts of the body. It was thus that those heroes fought with each other. The citizens consisting of thousands, of Brahmanas, Kshatriyas and Vaisyas and Sudras, and even women and the aged, O tiger among men, came out and gathered there to behold the fight. And the crowd became so great that it was one solid mass of humanity with no space between body and body.
-
-The sound the wrestlers made by the slapping of their arms, the seizing of each other's necks for bringing each other down, and the grasping of each other's legs for dashing each other to the ground, became so loud that it resembled the roar of thunder or of falling cliffs. Both of them were foremost of mighty men, and both took great delight in such encounter. Desirous of vanquishing the other, each was on the alert for taking advantage of the slightest lapse of the other. And, O monarch, the mighty Bhima and Jarasandha fought terribly on in those lists, driving the crowd at times by the motions of their hands like Vritra and Vasava of old. Thus two heroes, dragging each other forward and pressing each other backward and with sudden jerks throwing each other face downward and sideways, mangled each other dreadfully. And at times they struck each other with their knee-joints. And addressing each other loudly in stinging speeches, they struck each other with clenched fists, the blows descending like a mass of stone upon each other. With broad shoulders and long arms and both well-skilled in wrestling encounters, they struck each other with those long arms of theirs that were like maces of iron. That encounter of the heroes commenced on the first (lunar) day of the month of Kartic (October) and the illustrious heroes fought on without intermission and food, day and night, till the thirteenth lunar day.
+And hearing those roars, the people of Magadha thought that either the Himavat was tumbling down or the earth itself was being rent asunder.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,11 +418,6 @@ The sound the wrestlers made by the slapping of their arms, the seizing of each 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-It was on the night of the fourteenth of the lunar fortnight that the monarch of Magadha desisted from fatigue.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु स्याद्धिमवान् भिन्नः किं नु स्विद्‌ दीर्यते मही।  
@@ -464,7 +440,7 @@ It was on the night of the fourteenth of the lunar fortnight that the monarch of
 
 <details><summary>Ganguli</summary>
 
-And O king, Janardana beholding the monarch tired, addressed Bhima of terrible deeds, and as if to stimulate him said,--'O son of Kunti, a foe that is fatigued cannot be pressed for if pressed at such a time he may even die. Therefore, O son of Kunti, this king should not be oppressed by thee.
+And those oppressors of all foes then, leaving the lifeless body of the king at the palace gate where he lay as one asleep, went out of the town.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,11 +470,7 @@ And O king, Janardana beholding the monarch tired, addressed Bhima of terrible d
 
 <details><summary>Ganguli</summary>
 
-On the other hand, O bull of the Bharata race, fight with him With thy arms, putting forth as much strength only as thy antagonist hath now left!' Then that slayer of hostile heroes, the son of Pandu, thus addressed by Krishna, understood the plight of Jarasandha and forthwith resolved upon taking his life. And that foremost of all men endued with strength, that prince of the Kuru race, desirous of vanquishing the hitherto unvanquished Jarasandha, mustered all his strength and courage."
-
-Vaisampayana said,--"thus addressed, Bhima firmly resolved upon slaying Jarasandha, replied unto Krishna of the Yadu race, saying,--O tiger of the Yadu race, O Krishna, this wretch that yet stayeth before me with sufficient strength and bent upon fight, should not be forgiven by me. Hearing these words of Vrikodara (Bhima), that tiger among men, Krishna, desiring to encourage that hero to accomplish the death of Jarasandha without any delay, answered,--'O Bhima, exhibit today upon Jarasandha the strength thou hast luckily derived, the might thou hast obtained from (thy father), the god Maruta.' Thus addressed by Krishna, Bhima, that slayer of foes, holding up in the air the powerful Jarasandha, began to whirl him on high. And, O bull of the Bharata race, having so whirled him in the air full hundred times, Bhima pressed his knee against Jarasandha's backbone and broke his body in twain. And having killed him thus, the mighty Vrikodara uttered a terrible roar. And the roar of the Pandava mingling with that death knell of Jarasandha, while he was being broken on Bhima's knee, caused a loud uproar that struck fear into the heart of every creature. And all the citizens of Magadha became dumb with terror and many women were even prematurely delivered. And hearing those roars, the people of Magadha thought that either the Himavat was tumbling down or the earth itself was being rent asunder.
-
-And those oppressors of all foes then, leaving the lifeless body of the king at the palace gate where he lay as one asleep, went out of the town. And Krishna, causing Jarasandha's car furnished with an excellent flagstaff to be made ready and making the brothers (Bhima and Arjuna) ride in it, went in and released his (imprisoned) relatives.
+And Krishna, causing Jarasandha's car furnished with an excellent flagstaff to be made ready and making the brothers (Bhima and Arjuna) ride in it, went in and released his (imprisoned) relatives.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,7 +598,9 @@ And having vanquished his foe, Krishna furnished with weapons and unwounded and 
 
 <details><summary>Ganguli</summary>
 
-And he also who could wield the bow with both hands (Arjuna), who was incapable of being vanquished by any of the monarchs on earth, who was exceedingly handsome in person and well-skilled in the destruction of the foe, accompanied by the possessor of great strength (Bhima), came out of that tort with Krishna driving the car whereon he rode. And that best of cars, incapable of being vanquished by any king, ridden in by those warriors Bhima and Arjuna, and driven by Krishna, looked exceedingly handsome. Indeed, it was upon that car that Indra and Vishnu had fought of old in the battle (with the Asuras) in which Taraka (the wife of Vrihaspati) had become the immediate cause of much slaughter.
+And he also who could wield the bow with both hands (Arjuna), who was incapable of being vanquished by any of the monarchs on earth, who was exceedingly handsome in person and well-skilled in the destruction of the foe, accompanied by the possessor of great strength (Bhima), came out of that tort with Krishna driving the car whereon he rode. And that best of cars, incapable of being vanquished by any king, ridden in by those warriors Bhima and Arjuna, and driven by Krishna, looked exceedingly handsome. Indeed, it was upon that car that Indra and Vishnu had fought of old in the battle (with the Asuras) in which Taraka (the wife of Vrihaspati) had become the immediate cause of much slaughter. And riding upon that car Krishna now came out of the hill-fort.
+
+Possessed of the splendour of heated gold, and decked with rows of jingling bells and furnished with wheels whose clatter was like the roar of clouds, and ever victorious in battle, and always slaughtering the foe against whom it was driven, it was that very car riding upon which Indra had slain ninety-nine Asuras of old.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,9 +672,7 @@ And he also who could wield the bow with both hands (Arjuna), who was incapable 
 
 <details><summary>Ganguli</summary>
 
-And riding upon that car Krishna now came out of the hill-fort.
-
-Possessed of the splendour of heated gold, and decked with rows of jingling bells and furnished with wheels whose clatter was like the roar of clouds, and ever victorious in battle, and always slaughtering the foe against whom it was driven, it was that very car riding upon which Indra had slain ninety-nine Asuras of old. And those bulls among men (the three cousins) having obtained that car became exceedingly glad.
+And those bulls among men (the three cousins) having obtained that car became exceedingly glad.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,8 +786,6 @@ And upon that best of cars was a flag-staff without being visibly attached there
 <details><summary>Ganguli</summary>
 
 And Krishna while, coming out, thought of Garuda. And Garuda, thought of by his master, came thither in no time, like a tree of vast proportions standing in a village worshipped by all. Garuda of immense weight of body and living upon snakes sat upon that excellent car along with the numberless open-mouthed and frightfully-roaring creatures on its flag-staff.
-
-And thereupon that best of cars became still more dazzling with its splendour and was as incapable of being looked at by created being as the midday sun surrounded by a thousand rays.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -862,7 +832,7 @@ And thereupon that best of cars became still more dazzling with its splendour an
 
 <details><summary>Ganguli</summary>
 
-And, O king, such was that best of flag-staffs of celestial make that it never struck against any tree nor could any weapon injure it at all even though visible to men's eyes.
+And thereupon that best of cars became still more dazzling with its splendour and was as incapable of being looked at by created being as the midday sun surrounded by a thousand rays. And, O king, such was that best of flag-staffs of celestial make that it never struck against any tree nor could any weapon injure it at all even though visible to men's eyes.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1694,6 +1664,11 @@ Then Yudhishthira worshipped Krishna as he deserved and embraced Bhima and Arjun
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the monarch who had no enemy, having obtained victory through the agency of his brothers in consequence of the death of Jarasandha, gave himself up to pleasure and merriment with all his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां प्राप्य पुरुषव्याघ्र भीमसेनेन पातितः।  
@@ -1733,11 +1708,6 @@ _युधिष्ठिर बोले—_ पुरुषसिंह जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And the monarch who had no enemy, having obtained victory through the agency of his brothers in consequence of the death of Jarasandha, gave himself up to pleasure and merriment with all his brothers.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

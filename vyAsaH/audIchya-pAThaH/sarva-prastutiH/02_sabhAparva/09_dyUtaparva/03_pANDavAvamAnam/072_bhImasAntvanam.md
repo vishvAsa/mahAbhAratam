@@ -37,7 +37,7 @@ title_full = "072 शत्रुओंको मारनेके लिये
 
 <details><summary>Ganguli</summary>
 
-"Yudhishthira said,--'O king, thou art our master. Command us as to what we shall do.
+"Karna said,--'We have never heard of such an act (as this one of Draupadi), performed by any of the women noted in this world for their beauty.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +65,11 @@ _कर्ण बोला—_ मैंने मनुष्योंमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the sons of both Pandu and Dhritarashtra were excited with wrath, this Draupadi became unto the sons of Pandu as their salvation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधाविष्टेषु पार्थेषु धार्तराष्ट्रेषु चाप्यति।  
@@ -84,11 +89,6 @@ _कर्ण बोला—_ मैंने मनुष्योंमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-O Bharata, we desire to remain always in obedience to thee.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,7 +122,7 @@ O Bharata, we desire to remain always in obedience to thee.
 
 <details><summary>Ganguli</summary>
 
-"Dhritarashtra replied.--'O Ajatasatru, blest be thou. Go thou in peace and safety. Commanded by me, go, rule thy own kingdom with thy wealth.
+Indeed the princess of Panchala, becoming as a boat unto the sons of Pandu who were sinking in a boatless ocean of distress, hath brought them in safety to the shore.'"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,7 +152,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>Ganguli</summary>
 
-And, O child, take to heart this command of an old man, this wholesome advice that I give, and which is even a nutritive regimen.
+Vaisampayana continued,--"Hearing these words of Karna in the midst of the Kurus,--viz., that the sons of Pandu were saved by their wife,--the angry Bhimasena in great affliction said (unto Arjuna),--'O Dhananjaya, it hath been said by Devala three lights reside in every person, viz., offspring, acts and learning, for from these three hath sprung creation.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +179,11 @@ _भीमसेनने कहा—_ महर्षि देवलका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When life becometh extinct and the body becometh impure and is cast off by relatives, these three become of service to every person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,7 +217,7 @@ _भीमसेनने कहा—_ महर्षि देवलका �
 
 <details><summary>Ganguli</summary>
 
-O Yudhishthira, O child, thou knowest the subtle path of morality. Possessed of great wisdom, thou art also humble, and thou waitest also upon the old. Where there is intelligence, there is forbearance. Therefore, O Bharata, follow thou counsels of peace. The axe falleth upon wood, not upon stone. (Thou art open to advice, not Duryodhana). They are the best of men that remember not the acts of hostility of their foes; that behold only the merits, not the faults, of their enemies; and that never enter into hostilities themselves. They that are good remember only the good deeds of their foes and not the hostile acts their foes might have done unto them. The good, besides, do good unto others without expectation of any good, in return. O Yudhishthira, it is only the worst of men that utter harsh words in quarrelling; while they that are indifferent reply to such when spoken by others. But they that are good and wise never think of or recapitulate such harsh words, little caring whether these may or may not have been uttered by their foes. They that are good, having regard to the state of their own feelings, can understand the feelings of others, and therefore remember only the good deeds and not the acts of hostility of their foes. Thou hast acted even as good men of prepossessing countenance do, who transgress not the limits of virtue, wealth, pleasure and salvation. O child, remember not the harsh words of Duryodhana. Look at thy mother Gandhari and myself also, if thou desirest to remember only what is good.
+But the light that is in us hath been dimmed by this act of insult to our wife. How, O Arjuna, can a son born from this insulted wife of ours prove serviceable to us?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +250,11 @@ O Yudhishthira, O child, thou knowest the subtle path of morality. Possessed of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna replied,--'Superior persons, O Bharata, never prate about the harsh words that may or may not be uttered by inferior men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवोक्ता न चानुक्ता हीनतः परुषा गिरः।  
@@ -275,6 +285,11 @@ _अर्जुन बोले—_ भारत! (द्रौपदी सत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Persons that have earned respect for themselves, even if they are able to retaliate, remember not the acts of hostility done by their enemies, but, on the other hand, treasure up only their good deeds.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +326,11 @@ _अर्जुन बोले—_ भारत! (द्रौपदी सत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Bhima said,--'Shall I, O king, slay, without loss of time all these foes assembled together, even here, or shall I destroy them, O Bharata, by the roots, outside this palace?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैवैतांस्त्वहं सर्वान् हन्मि शत्रून् समागतान्।  
@@ -345,7 +365,7 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 
 <details><summary>Ganguli</summary>
 
-O Bharata, look at me, who am thy father unto you and am old and blind, and still alive.
+Or, what need is there of words or of command?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,7 +395,7 @@ O Bharata, look at me, who am thy father unto you and am old and blind, and stil
 
 <details><summary>Ganguli</summary>
 
-It was for seeing our friends and examining also the strength and weakness of my children, that I had, from motives of policy, suffered this match at dice to proceed.
+I shall slay all these even now, and rule thou the whole earth, O king, without a rival. And saying this, Bhima with his younger brothers, like a lion in the midst of a herd of inferior animals, repeatedly cast his angry glances around. But Arjuna, however, of white deeds, with appealing looks began to pacify his elder brother. And the mighty-armed hero endued with great prowess began to burn with the fire of his wrath.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,7 +420,7 @@ It was for seeing our friends and examining also the strength and weakness of my
 
 <details><summary>Ganguli</summary>
 
-O king those amongst the Kurus that have thee for their ruler, and the intelligent Vidura conversant with every branch of learning for their counsellor, have, indeed, nothing to grieve for. In thee is virtue, in Arjuna is patience, in Bhimasena is prowess, and the twins, those foremost of men, is pure reverence for superiors.
+And, O king, this fire began to issue out of Vrikodara's ears and other senses with smoke and sparks and flames.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,7 +470,7 @@ O king those amongst the Kurus that have thee for their ruler, and the intellige
 
 <details><summary>Ganguli</summary>
 
-Blest be thou, O Ajatasatru.
+And his face became terrible to behold in consequence of his furrowed brows like those of Yama himself at the time of the universal destruction.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,9 +495,7 @@ Blest be thou, O Ajatasatru.
 
 <details><summary>Ganguli</summary>
 
-Return to Khandavaprastha, and let there be brotherly love between thee and thy cousins. Let thy heart also be ever fixed on virtue.'"
-
-Vaisampayana continued,--"That foremost of the Bharatas--king Yudhishthira the just--then, thus addressed by his uncle, having gone through every ceremony of politeness, set out with his brothers for Khandavaprastha. And accompanied by Draupadi and ascending their cars which were all of the hue of the clouds, with cheerful hearts they all set out for that best of cities called Indraprastha."
+Then Yudhishthira forbade the mighty hero, embracing him with his arms and telling him 'Be not so. Stay in silence and peace.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +533,11 @@ Vaisampayana continued,--"That foremost of the Bharatas--king Yudhishthira the j
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having pacified the mighty-armed one with eyes red in wrath, the king approached his uncle Dhritarashtra, with hands joined in entreaty."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

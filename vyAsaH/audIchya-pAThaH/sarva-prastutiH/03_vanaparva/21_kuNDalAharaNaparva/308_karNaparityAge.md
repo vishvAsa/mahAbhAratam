@@ -61,6 +61,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "It was, O lord of earth, on the first day of the lighted fortnight during the tenth month of the year that Pritha conceived a son like the lord himself of the stars in the firmament. And that damsel of excellent hips from fear of her friends, concealed her conception, so that no one knew her condition. And as the damsel lived entirely in the apartments assigned to the maidens and carefully concealed her condition, no one except her nurse knew the truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा बान्धवभयाद् बाला गर्भं तं विनिगूहती।  
@@ -107,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in due time that beauteous maiden, by the grace of deity, brought forth a son resembling a very god. And even like his father, the child was equipped in a coat of mail, and decked with brilliant ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालेन सा गर्भं सुषुवे वरवर्णिनी।  
@@ -126,6 +136,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was possessed of leonine eyes and shoulders like those of a bull. And no sooner was the beauteous girl delivered of a child, then she consulted with her nurse and placed the infant in a commodious and smooth box made of wicker work and spread over with soft sheets and furnished with a costly pillow. And its surface was laid over with wax, and it was encased in a rich cover.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with tears in her eyes, she carried the infant to the river Aswa, and consigned the basket to its waters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although she knew it to be improper for an unmarried girl to bear offspring, yet from parental affection, O foremost of kings, she wept piteously.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानती चाप्यकर्तव्यं कन्याया गर्भधारणम्।  
@@ -202,6 +227,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou listen to the words Kunti weepingly uttered, while consigning the box to the waters of the river Aswa, 'O child, may good betide thee at the hands of all that inhabit the land, the water, the sky, and the celestial regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+May all thy paths be auspicious! May no one obstruct thy way!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिवास्ते सन्तु पन्थानो मा च ते परिपन्थिनः।  
@@ -269,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O son, may all that come across thee have their hearts divested of hostility towards thee: And may that lord of waters, Varuna. protect thee in water! And may the deity that rangeth the skies completely protect thee in the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पातु त्वां वरुणो राजा सलिले सलिलेश्वरः।  
@@ -288,6 +328,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And may, O son, that best of those that impart heat, viz., Surya, thy father, and from whom I have obtained thee as ordained by Destiny, protect thee everywhere!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,7 +356,7 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 14–16)</summary>
+<details><summary>Ganguli</summary>
 
 And may the Adityas and the Vasus, the Rudras and the Sadhyas, the Viswadevas and the Maruts, and the cardinal points with the great Indra and the regents presiding over them, and, indeed, all the celestials, protect thee in every place! Even in foreign lands I shall be able to recognise thee by this mail of thine!
 </details>
@@ -363,7 +408,7 @@ And may the Adityas and the Vasus, the Rudras and the Sadhyas, the Viswadevas an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 17–19)</summary>
+<details><summary>Ganguli</summary>
 
 Surely, thy sire, O son, the divine Surya possessed of the wealth of splendour, is blessed, for he will with his celestial sight behold thee going down the current!
 </details>
@@ -437,7 +482,7 @@ Blessed also is that lady who will, O thou that are begotten by a god, take thee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 21–22)</summary>
+<details><summary>Ganguli</summary>
 
 And what a lucky dream hath been dreamt by her that will adopt thee for her son, thee that is endued with solar splendour, and furnished with celestial mail, and adorned with celestial ear-rings, thee that hast expansive eyes resembling lotuses, a complexion bright as burnished copper or lotus leaves, a fair forehead, and hair ending in beautiful curls!
 </details>
@@ -488,7 +533,7 @@ And what a lucky dream hath been dreamt by her that will adopt thee for her son,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 23–24)</summary>
+<details><summary>Ganguli</summary>
 
 O son, she that will behold thee crawl on the ground, begrimed with dust, and sweetly uttering inarticulate words, is surely blessed!
 </details>
@@ -560,9 +605,9 @@ And she also, O son, that will behold thee arrive at thy youthful prime like man
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 26–27)</summary>
+<details><summary>Ganguli</summary>
 
-And carried by the waves of the Ganga, the child contained in the basket came to the city of Champa ruled by a person of the Suta tribe. Indeed, the excellent coat of mail and those ear-rings made of Amrita that were born with his body, as also the ordinance of Destiny, kept the child alive."
+And carried by the waves of the Ganga, the child contained in the basket came to the city of Champa ruled by a person of the Suta tribe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +629,11 @@ And carried by the waves of the Ganga, the child contained in the basket came to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the excellent coat of mail and those ear-rings made of Amrita that were born with his body, as also the ordinance of Destiny, kept the child alive."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

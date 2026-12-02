@@ -29,9 +29,9 @@ title_full = "034 धृतराष्ट्रके प्रति विद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 1–5)</summary>
+<details><summary>Ganguli</summary>
 
-These four that are calculated to remove fear, bring on fear when they are improperly performed, viz., the Agni-hotra, the vow of silence, study, and sacrifice (in general).
+"Dhritarashtra said, 'Tell me what may be done by a person that is sleepless and burning with anxieties, for thou alone amongst us, O child, art versed in both religion and profit.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +67,13 @@ _धृतराष्ट्र बोले—_ तात! मैं चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 2–4)</summary>
+
+Advise me wisely, O Vidura. O thou of magnanimous heart, tell me what is thou deemest to be beneficial for Ajatasatru and what is productive of good to the Kurus. Apprehending future evils. I look back only on my previous guilt: I ask thee with anxious heart, O learned one, tell me what is exactly in Ajatasatru's mind,'
+
+"Vidura said, 'Even if unasked, one should speak truly, whether his words be good or bad, hateful or pleasing, unto him whose defeat one doth not wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +156,11 @@ _विदुरजीने कहा—_ राजन्! मनुष्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, therefore, say, O king, what is for the good of the Kurus. I shall say what is both beneficial and consistent with morality. Listen to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् वक्ष्यामि ते राजन् हितं यत् स्यात् कुरून् प्रति।  
@@ -169,9 +181,9 @@ _विदुरजीने कहा—_ राजन्! मनुष्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 6–7)</summary>
+<details><summary>Ganguli (vv. 6–13)</summary>
 
-O bull of the Bharata race, these five fires, should be worshipped with regard by a person, viz., father, mother, fire (proper), soul and preceptor.
+Do not, O Bharata, set the heart upon means of success that are unjust and improper.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,11 +242,6 @@ O bull of the Bharata race, these five fires, should be worshipped with regard b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 8–12)</summary>
-
-By serving these five, men attain great fame in this world, viz., the gods, the Pitris, men, beggars, and guests.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,13 +374,6 @@ By serving these five, men attain great fame in this world, viz., the gods, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-These five follow thee wherever thou goest, viz., friends, foes, those that are indifferent, dependants, and those that are entitled to maintenance. Of the five senses beholding to man, if one springeth a leak, then from that single hole runneth out all his intelligence, even like water running out from a perforated leathern vessel. The six faults should be avoided by a person who wisheth to attain prosperity, viz., sleep, drowsiness, fear, anger, indolence and procrastination.
-
-These six should be renounced like a splitting vessel in the sea, viz., a preceptor that cannot expound the scriptures, a priest that is illiterate, a king that is unable to protect, a wife that speaketh disagreeable words, a cow-herd that doth not wish to go to the fields, and a barber that wisheth to renounce a village for the woods. Verily, those six qualities should never be forsaken by men, viz., truth, charity, diligence, benevolence, forgiveness and patience.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्योत्तमप्रतिच्छन्नं मत्स्यो बडिशमायसम् ।  
@@ -399,9 +399,9 @@ These six should be renounced like a splitting vessel in the sea, viz., a precep
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 14–15)</summary>
+<details><summary>Ganguli (vv. 14–23)</summary>
 
-These six are instantly destroyed, if neglected, viz., kine, service, agriculture, a wife, learning, and the wealth of a Sudra.
+A man of intelligence must not grieve if any purpose of his doth not succeed, notwithstanding the application of fair and proper means.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -448,11 +448,6 @@ These six are instantly destroyed, if neglected, viz., kine, service, agricultur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 16–18)</summary>
-
-These six forget those who have bestowed obligations on them, viz., educated disciples, their preceptors; married persons, their mothers; persons whose desires have been gratified, women; they who have achieved success, they who had rendered aid; they who have crossed a river, the boat (that carried them over); and patients that have been cured, their physicians.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,11 +514,6 @@ These six forget those who have bestowed obligations on them, viz., educated dis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 19–20)</summary>
-
-Health, unindebtedness, living at home, companionship with good men, certainty as regards the means of livelihood, and living without fear, these six.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किन्नु मे स्यादिदं कृत्वा किन्नु मे स्यादकुर्वतः।  
@@ -575,11 +565,6 @@ Health, unindebtedness, living at home, companionship with good men, certainty a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-O king, conduce to the happiness of men.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादो निष्फलो यस्य क्रोधश्चापि निरर्थकः।  
@@ -599,13 +584,6 @@ O king, conduce to the happiness of men.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-These six are always miserable, viz., the envious, the malicious, the discontented, the irascible, the ever-suspicious, and those depending upon the fortunes of others.
-
-These six, O king, comprise the happiness of men, viz., acquirement of wealth, uninterrupted health, a beloved and a sweet-speeched wife, an obedient son, and knowledge that is lucrative.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,11 +610,6 @@ These six, O king, comprise the happiness of men, viz., acquirement of wealth, u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-He that succeedeth in gaining the mastery over the six that are always present in the human heart, being thus the master of his senses, never committeth sin, and therefore suffereth calamity.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋजु पश्यति यः सर्वं चक्षुषानुपिबन्निव।  
@@ -662,9 +635,9 @@ He that succeedeth in gaining the mastery over the six that are always present i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 24–25)</summary>
+<details><summary>Ganguli</summary>
 
-These six may be seen to subsist upon other six, viz., thieves, upon persons that are careless; physicians, on persons that are ailing; women, upon persons suffering from lust; priests, upon them that sacrifice; a king, upon persons that quarrel; and lastly men of learning, upon them that are without it.
+Before one engageth in an act, one should consider the competence of the agent, the nature of the act itself, and its purpose, for all acts are dependent on these. Considering these one should begin an act, and not take it up on a sudden impulse.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -692,6 +665,11 @@ These six may be seen to subsist upon other six, viz., thieves, upon persons tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 25–26)</summary>
+
+He that is wise should either do an act or desist from it fully considering his own ability, the nature of the act, and the consequence also of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुषा मनसा वाचा कर्मणा च चतुर्विधम्।  
@@ -717,11 +695,6 @@ These six may be seen to subsist upon other six, viz., thieves, upon persons tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-A king should renounce these seven faults that are productive of calamity, inasmuch as they are able to effect the ruin of even monarchs firmly established; these are women, dice, hunting, drinking, harshness of speech, severity of punishment, and misuse of wealth.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मात् त्रस्यन्ति भूतानि मृगव्याधान्मृगा इव।  
@@ -742,9 +715,9 @@ A king should renounce these seven faults that are productive of calamity, inasm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 27–28)</summary>
 
-These eight are the immediate indications of a man destined to destruction, viz., hating the Brahmanas, disputes with Brahmanas, appropriation of a Brahmana's possessions, taking the life of Brahmana, taking a pleasure in reviling Brahmanas, grieving to hear the praises of Brahmanas, forgetting them on ceremonious occasions, and giving vent to spite when they ask for anything. These transgressions a wise man should understand, and understanding, eschew.
+The king who knoweth not proportion or measure as regards territory, gain, loss, treasury, population, and punishment, cannot retain his kingdom long.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,11 +745,6 @@ These eight are the immediate indications of a man destined to destruction, viz.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-These eight, O Bharata, are the very cream of happiness, and these only are attainable here, viz., meeting with friends, accession of immense wealth, embracing a son, union for intercourse, conversation with friends in proper times, the advancement of persons belong to one's own party, the acquisition of what had been anticipated, and respect in society.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममाचरतो राज्ञः सद्भिश्चरितमादितः ।  
@@ -803,9 +771,9 @@ These eight, O Bharata, are the very cream of happiness, and these only are atta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 29–30)</summary>
+<details><summary>Ganguli</summary>
 
-These eight qualities glorify a man, viz., wisdom, high birth, self-restraint, learning, prowess, moderation in speech gift according to one's power, and gratitude.
+He, on the other hand, who is acquainted with the measures of these as prescribed in treatises, being necessarily possessed of the knowledge of religion and profit, can retain his kingdom.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -833,6 +801,11 @@ These eight qualities glorify a man, viz., wisdom, high birth, self-restraint, l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 30–31)</summary>
+
+As the stars are affected by the planets, so is this world affected by the senses, when they are directed, uncontrolled, to their respective objects.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एव यत्नः क्रियते परराष्ट्रविमर्दने।  
@@ -852,11 +825,6 @@ These eight qualities glorify a man, viz., wisdom, high birth, self-restraint, l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 31–32)</summary>
-
-This house hath nine doors, three pillars, and five witnesses.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +851,11 @@ This house hath nine doors, three pillars, and five witnesses.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the moon during the lighted fortnight, calamities increase in respect of him who is vanquished by the five senses in their natural state, which ever lead him towards various acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्युन्मत्तात् प्रलपतो बालाच्च परिजल्पतः।  
@@ -903,9 +876,9 @@ This house hath nine doors, three pillars, and five witnesses.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
+<details><summary>Ganguli (vv. 33–34)</summary>
 
-It is presided over by the soul. That learned man who knoweth all this is truly wise.
+He who wisheth to control his counsellors before controlling his own self, or to subdue his adversaries before controlling his counsellors, at last succumbs deprived of strength. He, therefore, who first subdueth his own self regarding it as a foe, never faileth to subdue his counsellors and adversaries at last.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -933,11 +906,6 @@ It is presided over by the soul. That learned man who knoweth all this is truly 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 34–41)</summary>
-
-O Dhritarashtra, these ten do not know what virtue is viz., the intoxicated, inattentive, the raving, the fatigued, the angry, the starving, the hasty, the covetous, the frightened, and the lustful.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धेन गावः पश्यन्ति वेदैः पश्यन्ति ब्राह्मणाः।  
@@ -962,6 +930,11 @@ O Dhritarashtra, these ten do not know what virtue is viz., the intoxicated, ina
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 35–40)</summary>
+
+Great prosperity waiteth upon him who hath subdued his senses, or controlled his soul, or who is capable of punishing all offenders, or who acteth with judgment or who is blessed with patience.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1115,6 +1088,11 @@ O Dhritarashtra, these ten do not know what virtue is viz., the intoxicated, ina
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 41–44)</summary>
+
+One's body, O king, is one's car; the soul within is the driver; and the senses are its steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुलं वृत्तहीनस्य प्रमाणमिति मे मतिः।  
@@ -1139,11 +1117,6 @@ O Dhritarashtra, these ten do not know what virtue is viz., the intoxicated, ina
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 42–43)</summary>
-
-Therefore, he that is wise must eschew the company of these.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1190,11 +1163,6 @@ Therefore, he that is wise must eschew the company of these.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 44–47)</summary>
-
-In this connection is cited the old story about what transpired between Suyodhana and (Prahlada), the chief of the Asuras in relation to the latter's son.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यामदो धनमदस्तृतीयोऽभिजनो मदः ।  
@@ -1219,6 +1187,11 @@ In this connection is cited the old story about what transpired between Suyodhan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drawn by those excellent steeds, when well-trained, he that is wise, pleasantly performeth the journey of life, and awake in peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1252,6 +1225,11 @@ In this connection is cited the old story about what transpired between Suyodhan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The horses that are unbroken and incapable of being controlled, always lead an unskilful driver to destruction in the course of the journey; so one's senses, unsubdued, lead only to destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतिरात्मवतां सन्तः सन्त एव सतां गतिः।  
@@ -1276,6 +1254,11 @@ In this connection is cited the old story about what transpired between Suyodhan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The inexperienced wight, who, led by this unsubdued senses, hopeth to extract evil from good and good from evil, necessarily confoundeth misery with happiness. He, who, forsaking religion and profit, followeth the lead of his senses, loseth without delay prosperity, life, wealth and wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1304,9 +1287,7 @@ In this connection is cited the old story about what transpired between Suyodhan
 
 <details><summary>Ganguli</summary>
 
-That king who renounceth lust and anger, who bestoweth wealth upon proper recipients, and is discriminating, learned, and active, is regarded as an authority of all men.
-
-Great prosperity attends upon that king who knoweth how to inspire confidence in others, who inflicteth punishment on those whose guilt hath been proved, who is acquainted with the proper measure of punishment, and who knoweth when mercy is to be shown.
+He, who is the master of riches but not of his senses, certainly loseth his riches in consequence of his want of mastery over his senses.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1329,9 +1310,9 @@ Great prosperity attends upon that king who knoweth how to inspire confidence in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 49–52)</summary>
+<details><summary>Ganguli (vv. 49–50)</summary>
 
-He is a wise person who doth not disregard even a weak foe; who proceeds with intelligence in respect of a foe, anxiously watching for an opportunity; who doth not desire hostilities with persons stronger than himself; and who displayeth his prowess in season.
+One should seek to know one's self by means of one's own self, controlling one's mind, intellect, and senses, for one's self is one's friend as, indeed, it is one's own foe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1384,6 +1365,11 @@ He is a wise person who doth not disregard even a weak foe; who proceeds with in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 51–54)</summary>
+
+That man, who hath conquered self by means of self, hath his self for a friend, for one's self is ever one's friend or foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायेण श्रीमतां लोके भोक्तुं शक्तिर्न विद्यते।  
@@ -1428,11 +1414,6 @@ He is a wise person who doth not disregard even a weak foe; who proceeds with in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 53–56)</summary>
-
-That illustrious person who doth not grieve when a calamity hath already come upon him, who exerteth with all his senses collected, and who patiently beareth misery in season, is certainly the foremost of persons, and all his foes are vanquished.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1490,6 +1471,11 @@ That illustrious person who doth not grieve when a calamity hath already come up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 55–56)</summary>
+
+Desire and anger, O king, break through wisdom, just as a large fish breaks through a net of thin cords.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो जितः पञ्चवर्गेण सहजेनात्मकर्षिणा।  
@@ -1541,9 +1527,9 @@ That illustrious person who doth not grieve when a calamity hath already come up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 57–59)</summary>
+<details><summary>Ganguli (vv. 57–58)</summary>
 
-He who doth not live away from hope uselessly, who doth not make friends with sinful persons, who never outrageth another's wife, who never betrayeth arrogance, and who never committeth a theft or showeth ingratitude or indulgeth in drinking is always happy. He who never boastfully striveth to attain the three objects of human pursuit, who when asked, telleth the truth, who quarreleth not even for the sake of friends, and who never becometh angry though slighted, is reckoned as wise. He who beareth not malice towards others but is kind to all, who being weak disputeth not with others, who speaketh not arrogantly, and forgeteth a quarrel, is praised everywhere.
+He, who in this world regarding both religion and profit, seeketh to acquire the means of success, winneth happiness, possessing all he had sought.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1598,6 +1584,11 @@ He who doth not live away from hope uselessly, who doth not make friends with si
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, who, without subduing his five inner foes of mental origin, wisheth to vanquish other adversaries, is, in fact, overpowered by the latter. It is seen that many evil-minded kings, owing to want of mastery over their senses, are ruined by acts of their own, occasioned by the lust of territory. As fuel that is wet burneth with that which is dry, so a sinless man is punished equally with the sinful in consequence of constant association with the latter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथः शरीरं पुरुषस्य राज-  
@@ -1627,7 +1618,7 @@ He who doth not live away from hope uselessly, who doth not make friends with si
 
 <details><summary>Ganguli</summary>
 
-That man who never assumeth a haughty mien, who never censureth others praising himself the while, and never addresseth harsh words to others for getting himself, is ever loved by all.
+Therefore, friendship with the sinful should be avoided.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1661,9 +1652,9 @@ That man who never assumeth a haughty mien, who never censureth others praising 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 61–62)</summary>
+<details><summary>Ganguli</summary>
 
-He who raketh not up old hostilities, who behaveth neither arrogantly nor with too much humility, and who even when distressed never committeth an improper act, is considered by respectable men a person of good conduct.
+He that, from ignorance, faileth to control his five greedy foes, having five distinct objects, is overwhelmed by calamities.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1691,6 +1682,13 @@ He who raketh not up old hostilities, who behaveth neither arrogantly nor with t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 62–63)</summary>
+
+Guilelessness and simplicity, purity and contentment, sweetness of speech and self-restraint, truth and steadiness,--these are never the attributes of the wicked.
+
+Self-knowledge and steadiness, patience and devotion to virtue, competence to keep counsels and charity,--these,--O Bharata, never exist in inferior men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थौ यः परित्यज्य स्यादिन्द्रियवशानुगः।  
@@ -1715,11 +1713,6 @@ He who raketh not up old hostilities, who behaveth neither arrogantly nor with t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 63–65)</summary>
-
-He who exulteth not at his own happiness, nor delighteth in another's misery, and who repenteth not after having made a gift, is said to be a man of good nature and conduct.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1746,6 +1739,11 @@ He who exulteth not at his own happiness, nor delighteth in another's misery, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 64–69)</summary>
+
+Fools seek to injure the wise by false reproaches and evil speeches, The consequence is, that by this they take upon themselves the sins of the wise, while the latter, freed from their sins, are forgiven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1803,11 +1801,6 @@ He who exulteth not at his own happiness, nor delighteth in another's misery, an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 66–67)</summary>
-
-He who desireth to obtain a knowledge of the customs of different countries, and also the languages of different nations, and of the usages of different orders of men, knoweth at once all that is high and low; and wherever he may go, he is sure to gain an ascendancy over even those that are glad.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुद्राक्षेणेव जालेन झषावपिहितावुरू ।  
@@ -1857,11 +1850,6 @@ He who desireth to obtain a knowledge of the customs of different countries, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 68–69)</summary>
-
-The intelligent man who relinquisheth pride, folly, insolence, sinful acts, disloyalty towards the king, crookedness of behaviour, enmity with many, and also quarrels with men that are drunk, mad and wicked, is the foremost of his species.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1921,9 +1909,9 @@ The intelligent man who relinquisheth pride, folly, insolence, sinful acts, disl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 70–72)</summary>
+<details><summary>Ganguli (vv. 70–71)</summary>
 
-The very gods bestow prosperity upon him who daily practiseth self-restraint, purification, auspicious rites, worship of the gods, expiatory ceremonies, and other rites of universal observance.
+In malice lieth the strength of the wicked; in criminal code, the strength of kings, in attentions of the weak and of women; and in forgiveness that of the virtuous. To control speech, O king, is said to be most difficult. It is not easy to hold a long conversation uttering words full of meaning and delightful to the hearers.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1979,6 +1967,11 @@ The very gods bestow prosperity upon him who daily practiseth self-restraint, pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 72–73)</summary>
+
+Well-spoken speech is productive of many beneficial results; and ill-spoken speech, O king, is the cause of evils.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनसूयाऽऽर्जवं शौचं संतोषः प्रियवादिता।  
@@ -2003,11 +1996,6 @@ The very gods bestow prosperity upon him who daily practiseth self-restraint, pu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli (vv. 73–75)</summary>
-
-The acts of that learned man are well-conceived, and well-applied who formeth matrimonial alliances with persons of equal positions and not with those that are inferior, who placeth those before him that are more qualified, and who talketh, behaveth and maketh friendships with persons of equal position.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2039,6 +2027,11 @@ The acts of that learned man are well-conceived, and well-applied who formeth ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 74–75)</summary>
+
+A forest pierced by arrows, or cut down by hatchets may again grow, but one's heart wounded and censured by ill-spoken words never recovereth. Weapons, such as arrows, bullets, and bearded darts, can be easily extracted from the body, but a wordy dagger plunged deep into the heart is incapable of being taken out. Wordy arrows are shot from the mouth; smitten by them one grieveth day and night. A learned man should not discharge such arrows, for do they not touch the very vitals of others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2087,7 +2080,7 @@ The acts of that learned man are well-conceived, and well-applied who formeth ma
 
 <details><summary>Ganguli (vv. 76–77)</summary>
 
-He who eateth frugally after dividing the food amongst his dependants, who sleepeth little after working much, and who, when solicited giveth away even unto his foes, hath his soul under control, and calamities always keep themselves aloof from him.
+He, to whom the gods ordain defeat, hath his senses taken away, and it is for this that he stoopeth to ignoble deeds.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2137,7 +2130,7 @@ He who eateth frugally after dividing the food amongst his dependants, who sleep
 
 <details><summary>Ganguli (vv. 78–82)</summary>
 
-He whose counsels are well-kept and well-carried out into practice, and whose acts in consequence thereof are never known by others to injure men, succeedeth in securing even his most trifling objects.
+When the intellect becometh dim and destruction is nigh, wrong, looking like right., firmly sticketh to the heart.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2264,9 +2257,9 @@ He whose counsels are well-kept and well-carried out into practice, and whose ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli (vv. 83–84)</summary>
+<details><summary>Ganguli</summary>
 
-He who is intent upon abstaining from injury to all creatures, who is truthful, gentle, charitable, and pure in mind, shineth greatly among his kinsmen like a precious gem of the purest ray having its origin in an excellent mine. That man who feeleth shame even though his faults be not known to any save himself, is highly honoured among all men.
+Thou dost not clearly see it, O bull of the Bharata race, that clouded intellect hath now possessed thy sons in consequence of their hostility to the Pandavas.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2295,6 +2288,11 @@ He who is intent upon abstaining from injury to all creatures, who is truthful, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 84–86)</summary>
+
+Endued with every auspicious mark and deserving to rule the three worlds, Yudhishthira is obedient to thy commands. Let him, O Dhritarashtra, rule the earth, to the exclusion of all thy sons, Yudhishthira is the foremost of all thy heirs. Endued with energy and wisdom, and acquainted with the truths of religion and profit, Yudhishthira, that foremost of righteous men, hath, O king of kings, suffered much misery out of kindness and sympathy, in order to preserve thy reputation."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा लक्षणसम्पन्नस्त्रैलोक्यस्यापि यो भवेत्।  
@@ -2319,11 +2317,6 @@ He who is intent upon abstaining from injury to all creatures, who is truthful, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Possessed of a pure heart and boundless energy and abstracted within himself, he shineth in consequence of his energy like the very sun.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2355,13 +2348,6 @@ Possessed of a pure heart and boundless energy and abstracted within himself, he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-King Pandu consumed by a (Brahmana's) curse, had five sons born unto him in the woods that are like five Indras. O son of Ambika, thou hast brought up those children and taught them everything. They are obedient to thy commands.
-
-Giving them back their just share of the kingdom, O sire, filled with joy, be thou happy with thy sons. Then, O monarch, thou shalt inspire confidence in both the gods and men.'"
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

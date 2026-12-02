@@ -92,7 +92,7 @@ Furnished with captivating hips, array yourselves in voluptuous attires, and dec
 
 "Then the nymphs said, 'O Indra, O slayer of Vala, we shall so endeavour to allure him that thou wilt have nothing to fear at his hands. That very receptacle of austerities, sitting now as if scorching everything with his eyes, O god, we are going together to tempt. We shall try to bring him under our control, and to put an end to your fears.'
 
-"Salya continued, 'Commanded by Indra, they then went to the three-headed being. And arriving there, those lovely damsels tempted him with various gestures of love, displaying their fine figures. But engaged in the practice of exceedingly severe austerities, although he looked at them, yet he was not influenced by desire. Of subdued senses he was like the ocean, full to the brim, in gravity. And the nymphs after having tried their best, came back to Indra. And they all with joined hands spoke to the lord of the celestials, saying, 'O, that unapproachable being is incapable of being disturbed by us. O highly gifted being, thou mayst do what now may seem proper to thee.'
+"Salya continued, 'Commanded by Indra, they then went to the three-headed being. And arriving there, those lovely damsels tempted him with various gestures of love, displaying their fine figures. But engaged in the practice of exceedingly severe austerities, although he looked at them, yet he was not influenced by desire. Of subdued senses he was like the ocean, full to the brim, in gravity. And the nymphs after having tried their best, came back to Indra. And they all with joined hands spoke to the lord of the celestials, saying, 'O, that unapproachable being is incapable of being disturbed by us. O highly gifted being, thou mayst do what now may seem proper to thee.' The high-minded Indra honoured the nymphs and then dismissed them reflecting, O Yudhishthira, solely upon other means of destroying his foe.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,7 +117,7 @@ Furnished with captivating hips, array yourselves in voluptuous attires, and dec
 
 <details><summary>Ganguli</summary>
 
-The high-minded Indra honoured the nymphs and then dismissed them reflecting, O Yudhishthira, solely upon other means of destroying his foe. And endued with intelligence, he fixed upon a contrivance for destroying the three-headed being.
+And endued with intelligence, he fixed upon a contrivance for destroying the three-headed being.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1022,15 +1022,7 @@ _शल्य कहते हैं—_ राजन्! यह सुनकर
 
 And exceedingly afraid of that lustre, Indra remained plunged in thought. And at that time, O great king, bearing an axe on his shoulder, a carpenter came to the forest and approached the spot where lay that being. And Indra, the lord of Sachi, who was afraid, saw the carpenter come there by chance. And the chastiser of Paka said unto him immediately, 'Do this my behest. Quickly cut off this one's heads.' The carpenter thereupon said, 'His shoulders are broad: this axe will not be able to cut them off. Nor shall I be able to do what is condemned by righteous persons.' And Indra said, 'Do not fear, quickly do what I say. At my command thy axe shall equal the thunderbolt.' The carpenter said, 'Whom am I to take thee to be who hast done this frightful deed today? This I wish to learn, tell me the exact truth.' And Indra said, 'O carpenter, I am Indra, the chief of the gods. Let this be known to thee. Do thou act just as I have told thee. Do not hesitate, O carpenter! The carpenter said, 'O Indra, how is it that thou art not ashamed of this thy inhuman act? How it is that thou hast no dread of the sin of slaying a Brahmana, after having slain this son of a saint?' Indra said, 'I shall afterwards perform some religious ceremony of a rigorous kind to purify myself from this taint. This was a powerful enemy of mine whom I have killed with my thunderbolt. Even now I am uneasy, O carpenter; I, indeed, dread him even now. Do thou quickly cut off his heads, I shall bestow my favour upon thee. In sacrifices, men will give thee the head of the sacrificial beast as thy share. This is the favour I confer on thee. Do thou quickly perform what I desire.'
 
-"Salya said, 'Hearing this, the carpenter, at the request of the great Indra, immediately severed the heads of the three-headed one with his axe. And when the heads were cut off, out flew therefrom a number of birds, viz., partridges, quails and sparrows. And from the mouth wherewith he used to recite the Vedas and to drink the Soma-juice, came out partridges in quick succession. And, O king, O son of Pandu, from the mouth with which he used to look at the cardinal points as if absorbing them all, a number of quails came forth. And from that mouth of the three-headed being which used to drink wine, out flew a number of sparrows and hawks. And the heads having been cut off Indra was freed from his trepidation, and went to heaven, glad at heart. And the carpenter also went back to his house. And the slayer of Asuras, having killed his foe, considered his object gained. Now when the lord of creatures, Twashtri, heard that his son had been slain by Indra, his eyes became red with ire, and he spoke the following words, 'Since Indra hath killed my son who had committed no offence at all, who was constantly engaged in the practice of austerities, who was merciful, possessed of self-control, and of subdued passions, therefore, for the destruction of Indra, I will create Vritra. Let the worlds behold what power I possess, and how mighty is the practice of austerities! Let that inhuman, wicked-minded lord of the gods also witness the same!' And saying this, that enraged one, famous for his austerities, washed his mouth with water, made offerings on the fire, created the terrible Vritra, and spoke to him, saying, 'O destined slayer of Indra, grow in might even from the strength of my austere rites.' And that Asura grew in might, towering towards the firmament, and resembling the son of fire. And he asked, 'Risen like the doomsday sun, what am I to do?' 'Kill Indra,' was the reply. And then he departed towards the celestial regions. And next ensued a great fight between Vritra and Indra, both fired with wrath. And there took place a terrible combat, O best of Kuru's race. And the heroic Vritra seized the celestial lord who had performed a hundred sacrifices. And filled with wrath, he whirled Indra and threw him into his mouth. And when Indra was swallowed up by Vritra, the terrified senior gods, possessed of great might, created Jrimbhika to kill Vritra. And as Vritra yawned and his mouth opened the slayer of the Asura, Vala contracted the different parts of his body, and came out from within Vritra's mouth. And thenceforth the yawn attaches itself to the living breath of animated beings in three worlds. And the gods rejoiced at the egress of Indra. And once again commenced the terrible fight between Vritra and Indra, both full of ire. And it was waged for a long while, O best of Bharata's race. And when Vritra, inspired with the mighty spirit of Twashtri and himself endowed with strength, got the upper hand in fight, Indra turned back And on his retreat, the gods became exceedingly distressed. And all of them together with Indra were overpowered by the might of Twashtri. And they all consulted with the saints, O descendant of Bharata. And they deliberated as to what was proper to be done, and were overwhelmed with dread. And seated on the top of the Mandara mountain, and bent on killing Vritra, they only bethought themselves of Vishnu, the indestructible one.'
-
-"Indra said, This whole indestructible universe, O gods, hath been pervaded by Vritra. There is nothing that can be equal to the task of opposing him. I was capable of yore, but now I am incapable. What good betide you, can I do? I believe him to be unapproachable. Powerful and magnanimous, possessing immeasurable strength in fight, he would be able to swallow up all the three worlds with the gods, the Asuras, and the men. Therefore, hear ye dwellers of heaven, this is my resolution. Proceeding to the abode of Vishnu, in company with that high-souled Being must we consult, and ascertain the means of slaying this ruthless wretch.'
-
-"Salya continued, 'Indra having thus spoken, the gods with that host of Rishis repaired to the mighty god Vishnu to place themselves under the-protection of that protector of all. And afflicted with the dread of Vritra, they said unto the Supreme Lord of the deities. Thou hadst in former times covered the three worlds with three steps. Thou hadst procured the ambrosial food, O Vishnu, and destroyed the Asuras in battle. Thou didst bind the great Asura Vali and hadst raised Indra to the throne of heaven. Thou art the lord of the gods, and this entire universe is pervaded by thee. Thou art the God, the mighty Deity, saluted by all persons. Be thou the refuge of all the celestials together with Indra, O best of gods. The whole universe, O slayer of Asuras, hath been pervaded by Vritra. And Vishnu said, 'I am no doubt bound to do what is for your good. I shall, therefore, tell you of a contrivance whereby he may be annihilated. Do ye with the Rishis and the Gandharvas repair to the place where Vritra that bearer of a universal form is and adopt towards him a conciliatory policy. You will thus succeed in overthrowing him. By virtue of my power, victory, ye gods, will be won by Indra, for, remaining invisible, I shall enter into his thunderbolt, that best of weapons. O foremost of gods, depart ye with the Rishis and the Gandharvas. Let there be no delay in effecting a peace between Indra and Vritra.'
-
-"Salya continued, 'When he had thus spoken, the Rishis and the celestials placed Indra at their head, and uniting together, went away. Approaching Indra they behold Vritra glowing and resplendent as if scorching the ten points, and swallowing all the three worlds, and resembling the sun or the moon. And then the Rishis, came up to Vritra and spoke to him in conciliatory terms, saying, 'O thou unconquerable being, the whole of this universe hath been pervaded by thy energy. Thou art not able however to overpower Indra, O best of mighty beings. A long period hath now elapsed since you began to fight. All beings, with the gods and the Asuras and men, are suffering from the effects of the fight. Let there be eternal friendship between thee and Indra. Thou shalt be happy and shall dwell eternally in Indra's regions.' And the mighty Vritra having heard the words of the saints, bowed his head unto them. And the Asura (thus) spoke, 'What you, O highly-gifted beings, and also all these Gandharvas are saying, I have heard. Ye stainless beings, hear also what I have got to say. How can there be peace between us two, Indra and myself? How can there be friendship, ye gods, between two hostile powers?' The Rishis said, 'Friendship among righteous persons happens at a single meeting. It is a desirable object. Thereafter will happen what is fated to be. The opportunity of forming friendship with a righteous person should not be sacrificed. Therefore, the friendship of the righteous should be sought. The friendship of the righteous is (like) excellent wealth, for he that is wise would give advice when it is needed. The friendship of a good person is of great use; therefore, a wise person should not desire to kill a righteous one. Indra is honoured by the righteous, and is the refuge of magnanimous persons, being veracious and unblamable, and knows what virtue is, and is possessed of a refined judgment. Let there be eternal friendship between thee and Indra, as described above. In this way, have faith (in him); let not thy heart be differently inclined.'
-
-"Salya said, 'Hearing these words of the great Rishis, the illustrious Asura spoke to them, 'No doubt, the Rishis, endued with supernatural powers, are to be respected by me. Let what I am going to say, ye gods, be performed in its entirety; then I shall do everything that (these) best of Brahmanas have said to me. Ye lords of the Brahmana race, ordain so that Indra himself or the gods do not kill me by what is dry, or wet; by stone, or by wood; by a weapon fit for close fight, or by a missile; in the day time, or at night. On those terms eternal peace with Indra would be acceptable to me,--Very good! was what the Rishis told him, O best of Bharata race.' Thus peace having been concluded, Vritra was very much pleased. And Indra also became pleased though constantly occupied with the thought of killing Vritra. And the chief of the deities passed his time in search of a loophole, uneasy (in mind). And on a certain day when it was evening and the hour awful, Indra caught sight of the mighty Asura on the coast of the sea. And he bethought himself of the boon that was granted to the illustrious Asura, saying, 'This is the awful evening time; it is neither day, nor night; and this Vritra, my enemy, who hath stripped me of my all, must undoubtedly be killed by me. It I do not kill Vritra, this great and mighty Asura of gigantic frame, even by deceit, it will not go well with me.' And as Indra thought of all this, bearing Vishnu in mind he beheld at that instant in the sea a mass of froth as large as a hill. And he said, 'This is neither dry, nor wet, nor is it a weapon; let me hurl it at Vritra. Without doubt, he will die immediately.' And he threw at Vritra that mass of froth blended with the thunderbolt. And Vishnu, having entered within that froth, put an end to the life of Vritra. And when Vritra was killed, the cardinal points were free from gloom; and there also blew a pleasant breeze; and all beings were much pleased. And the deities with the Gandharvas and Yakshas and Rakshasas, with the great snakes and saints, glorified the mighty Indra with various laudatory hymns. And saluted by all beings, Indra spoke words of encouragement to all. And his heart was glad as also that of everyone of the gods for having killed the foe. And knowing the nature of virtue, he worshipped Vishnu, the most praiseworthy of all objects in the world. Now when the mighty Vritra, terrible to the gods, was killed, Indra became overpowered by falsehood, and he became exceedingly sad; and he was also overpowered by the sin of Brahmanicide on account of having killed the three-headed son of Twashtri.
+"Salya said, 'Hearing this, the carpenter, at the request of the great Indra, immediately severed the heads of the three-headed one with his axe. And when the heads were cut off, out flew therefrom a number of birds, viz., partridges, quails and sparrows. And from the mouth wherewith he used to recite the Vedas and to drink the Soma-juice, came out partridges in quick succession. And, O king, O son of Pandu, from the mouth with which he used to look at the cardinal points as if absorbing them all, a number of quails came forth. And from that mouth of the three-headed being which used to drink wine, out flew a number of sparrows and hawks. And the heads having been cut off Indra was freed from his trepidation, and went to heaven, glad at heart. And the carpenter also went back to his house. And the slayer of Asuras, having killed his foe, considered his object gained. Now when the lord of creatures, Twashtri, heard that his son had been slain by Indra, his eyes became red with ire, and he spoke the following words, 'Since Indra hath killed my son who had committed no offence at all, who was constantly engaged in the practice of austerities, who was merciful, possessed of self-control, and of subdued passions, therefore, for the destruction of Indra, I will create Vritra. Let the worlds behold what power I possess, and how mighty is the practice of austerities! Let that inhuman, wicked-minded lord of the gods also witness the same!' And saying this, that enraged one, famous for his austerities, washed his mouth with water, made offerings on the fire, created the terrible Vritra, and spoke to him, saying, 'O destined slayer of Indra, grow in might even from the strength of my austere rites.' And that Asura grew in might, towering towards the firmament, and resembling the son of fire. And he asked, 'Risen like the doomsday sun, what am I to do?' 'Kill Indra,' was the reply. And then he departed towards the celestial regions. And next ensued a great fight between Vritra and Indra, both fired with wrath. And there took place a terrible combat, O best of Kuru's race. And the heroic Vritra seized the celestial lord who had performed a hundred sacrifices. And filled with wrath, he whirled Indra and threw him into his mouth. And when Indra was swallowed up by Vritra, the terrified senior gods, possessed of great might, created Jrimbhika to kill Vritra. And as Vritra yawned and his mouth opened the slayer of the Asura, Vala contracted the different parts of his body, and came out from within Vritra's mouth. And thenceforth the yawn attaches itself to the living breath of animated beings in three worlds. And the gods rejoiced at the egress of Indra. And once again commenced the terrible fight between Vritra and Indra, both full of ire. And it was waged for a long while, O best of Bharata's race. And when Vritra, inspired with the mighty spirit of Twashtri and himself endowed with strength, got the upper hand in fight, Indra turned back And on his retreat, the gods became exceedingly distressed. And all of them together with Indra were overpowered by the might of Twashtri.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,11 +1056,6 @@ And exceedingly afraid of that lustre, Indra remained plunged in thought. And at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And he betook himself to the confines of the worlds, and became bereft of his senses and consciousness.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेने कृतार्थमात्मानं हत्वा शत्रुं सुरारिहा।  
@@ -1100,11 +1087,6 @@ And he betook himself to the confines of the worlds, and became bereft of his se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And overpowered by his own sins, he could not be recognised.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1237,11 +1219,6 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Ganguli</summary>
-
-And he lay concealed in water, just like a writhing snake.
-</details>
-
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्रुद्धयोर्महाघोरं प्रसक्तं कुरुसत्तम ।  
@@ -1270,11 +1247,6 @@ And he lay concealed in water, just like a writhing snake.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-And when the lord of celestials, oppressed with the dread of Brahmanicide, had vanished from sight, the earth looked as if a havoc had passed over it.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1328,6 +1300,11 @@ And when the lord of celestials, oppressed with the dread of Brahmanicide, had v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they all consulted with the saints, O descendant of Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरब्धयोस्तदा घोरं सुचिरं भरतर्षभ।  
@@ -1355,7 +1332,7 @@ And when the lord of celestials, oppressed with the dread of Brahmanicide, had v
 
 <details><summary>Ganguli</summary>
 
-And it became treeless, and its woods withered; and the course of rivers was interrupted; and the reservoirs lost all their water; and there was distress among animals on account of cessation of rains. And the deities and all the great Rishis were in exceeding fear; and the world had no king, and was overtaken by disasters. Then the deities and the divine saints in heaven, separated from the chief of the gods, became terrified, and wondered who was to be their king. And nobody had any inclination to act as the king of the gods.'
+And they deliberated as to what was proper to be done, and were overwhelmed with dread. And seated on the top of the Mandara mountain, and bent on killing Vritra, they only bethought themselves of Vishnu, the indestructible one.'
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -35,7 +35,7 @@ title_full = "018 जरा राक्षसीका अपना परि�
 
 <details><summary>Ganguli</summary>
 
-The helpless and disappointed and sad queens also, with breasts full of milk, also came out suddenly to recover their child.
+"Krishna continued,--'hearing these words of the king, the Rakshasa woman answered--Blessed be thou, O king of kings. Capable of assuming any form at will. I am a Rakshasa woman called Jara. I am living, O king, happily in thy house, worshipped by all. Every day I wander from house to house of men.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,7 +65,7 @@ _राक्षसीने कहा—_ राजेन्द्र! तु�
 
 <details><summary>Ganguli</summary>
 
-The female cannibal beholding the queens in that condition and the king too so desirous of an offspring, and the child was possessed of such strength thought within herself--I live within dominions of the king who is so desirous of an offspring. It behoveth not me, therefore, to kill the infant child of such an illustrious and virtuous monarch. The Rakshasa woman then, holding the child in her arms like the clouds enveloping the sun, and assuming a human form, told the king these words,--O Vrihadratha, this is thy child.
+Indeed, I was created of old by the Self-create and was named Grihadevi (the household goddess)'.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +96,11 @@ The female cannibal beholding the queens in that condition and the king too so d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of celestial beauty I was placed (in the world) for the destruction of the Danavas. He that with devotion painteth on the walls (of his house) a likeness of myself endued with youth and in the midst of children, must have prosperity in his abode; otherwise a household must sustain decay and destruction. O lord, painted on the walls of thy house is a likeness of myself surrounded by numerous children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवानां विनाशाय स्थापिता दिव्यरूपिणी।  
@@ -122,6 +127,11 @@ The female cannibal beholding the queens in that condition and the king too so d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stationed there I am daily worshipped with scents and flowers, with incense and edibles and various objects of enjoyment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +185,11 @@ The female cannibal beholding the queens in that condition and the king too so d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus worshipped in thy house, I daily think of doing thee some good in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तस्य बालस्य यत् कृत्यं तत् कुरुष्व नराधिप।  
@@ -194,11 +209,6 @@ The female cannibal beholding the queens in that condition and the king too so d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Ganguli</summary>
-
-Given to thee by me, O, take it.
-</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,9 +237,9 @@ Given to thee by me, O, take it.
 
 <details><summary>Ganguli</summary>
 
-It hath been born of both thy wives by virtue of the command of the great Brahmana. Cast away by the midwives, it hath been protected by me!
+It chanced, O virtuous king, that I beheld the fragmentary bodies of thy son. When these happened to be united by me, a living child was formed of them. O great king, it hath been so owing to thy good fortune alone. I have been only the instrument, I am capable of swallowing the mountain of Meru itself, what shall I say of the child? I have, however, been gratified with thee in consequence of the worship I receive in thy house. It is, therefore, O king, that I have bestowed this child on thee.
 
-"Krishna continued,--O thou foremost of the Bharata race, the handsome daughters of the king of Kasi, having obtained the child, soon drenched it with their lacteal streams. The king ascertaining everything, was filled with joy, and addressing that female cannibal disguised as a human being possessing the complexion of gold, asked,--O thou of the complexion of the filament of the lotus, who art thou that givest me this child?
+"Krishna continued,--Having spoken these words, O king, Jara disappeared there and then. The king having obtained the child then entered the palace.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +269,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! ऐस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king then caused all the rites of infancy to be performed on that child, and ordered a festival to be observed by his people in Honour of that Rakshasa woman. And the monarch equal unto Brahma himself then bestowed a name on his child.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य बालस्य यत् कृत्यं तच्चकार नृपस्तदा।  
@@ -281,7 +296,7 @@ _श्रीकृष्ण कहते हैं—_ राजन्! ऐस�
 
 <details><summary>Ganguli</summary>
 
-O auspicious one, thou seemest to me as a goddess roaming at thy pleasure!"
+And he said that because the child had been united by Jara, he should be called (Jarasandha i.e., united by Jara).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -304,6 +319,11 @@ O auspicious one, thou seemest to me as a goddess roaming at thy pleasure!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of the king of Magadha endued with great energy, began to grow up in bulk and strength like a fire into which hath been poured libation of clarified butter. And increasing day by day like the moon in the bright fortnight, the child began to enhance the joy of his parents.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
