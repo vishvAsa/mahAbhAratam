@@ -695,7 +695,7 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ओषध्यो रक्तपुष्पाश्च कटुकाः कण्टकान्विताः।  
-शत्रूणाम् अभिचार-ार्थम् आथर्वेषु निदर्शिताः ॥ ३० ॥
+शत्रूणामभिचारार्थमाथर्वेषु निदर्शिताः ॥ ३० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -504,7 +504,7 @@ And he was eulogised by many Gandharvas headed by Viswavasu and others, by bards
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शक्रासने पुण्ये देवर्षिगणसेविते।  
-शक्रः पाणौ गृहीत्वैनमुपावेशय-दन्तिके ॥ २० ॥
+शक्रः पाणौ गृहीत्वैनमुपावेशयदन्तिके ॥ २० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

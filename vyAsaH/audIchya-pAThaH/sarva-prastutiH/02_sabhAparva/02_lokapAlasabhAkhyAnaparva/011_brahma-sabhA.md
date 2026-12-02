@@ -905,7 +905,7 @@ The twenty tribes of the Gandharvas and Apsaras, as also their seven other tribe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संवत्सराः पञ्च युगम् अहो-रात्रश् चतुर्-विधः ।  
-कालचक्रं च तद् दिव्यं नित्य-मक्षयम् अव्ययम् ॥ ३८ ॥  
+कालचक्रं च तद् दिव्यं नित्यमक्षयमव्ययम् ॥ ३८ ॥  
 धर्मचक्रं तथा चापि नित्यमास्ते युधिष्ठिर।
 </details>
 

@@ -509,7 +509,7 @@ When the herds of animals were being burnt all around, as also the snakes that i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः स नृपतिर्दृष्ट्वा वह्निमायान्त-मन्तिकात् ॥ २२ ॥  
+ततः स नृपतिर्दृष्ट्वा वह्निमायान्तमन्तिकात् ॥ २२ ॥  
 इदमाह ततः सूतं संजयं जयतां वरः।
 </details>
 

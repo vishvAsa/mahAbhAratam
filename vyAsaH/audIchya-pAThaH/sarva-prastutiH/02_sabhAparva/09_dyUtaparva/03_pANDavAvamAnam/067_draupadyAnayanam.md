@@ -1854,7 +1854,7 @@ The chief of the Pandavas was deprived of his senses by wretches of deceitful co
 तथा ब्रुवन्तीं करुणं रुदन्ती-  
 मवेक्षमाणां कृपणान् पतींस्तान् ।  
 दुःशासनः परुषाण्यप्रियाणि  
-वाक्यान्य् उवाचा-मधुराणि चैव ॥ ५३ ॥
+वाक्यान्युवाचामधुराणि चैव ॥ ५३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -1960,7 +1960,7 @@ Whence can there be happiness for him who hath no peace (of mind)?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-रागद्वेषवियुक्तैस्तु विषया-निन्द्रियैश्चरन् ।  
+रागद्वेषवियुक्तैस्तु विषयानिन्द्रियैश्चरन् ।  
 आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥ ६४ ॥
 </details>
 

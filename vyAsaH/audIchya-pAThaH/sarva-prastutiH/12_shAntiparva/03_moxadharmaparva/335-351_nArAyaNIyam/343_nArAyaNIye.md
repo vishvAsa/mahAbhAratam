@@ -953,7 +953,7 @@ While he was thus gratified with the delicious breeze that fanned him, the trees
 
 बभूवान्तर्गत-मतिर् निरीक्ष्य पुरुषोत्तमौ ।  
 सदोगतास्तत्र ये वै सर्वभूतनमस्कृताः ॥ ४० ॥  
-श्वेतद्वीपे मया दृष्टास् तादृशा-वृषि-सत्तमौ ।
+श्वेतद्वीपे मया दृष्टास्तादृशावृषिसत्तमौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1049,7 +1049,7 @@ Himavat replied unto him, saying,--Rudra is the bridegroom already selected by m
 
 पीठयोश्चोपविष्टौ तौ कृतातिथ्याह्निकौ नृप।  
 तेषु तत्रोपविष्टेषु स देशोऽभिव्यराजत ॥ ४४ ॥  
-आज्या-हुति-महा-ज्वालैर् यज्ञ-वाटो यथाग्निभिः ।
+आज्याहुतिमहाज्वालैर्यज्ञवाटो यथाग्निभिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

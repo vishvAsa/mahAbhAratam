@@ -540,7 +540,7 @@ In the midst of the mountain abounding in waterfalls and having grey and orange-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वराहना-नामृग-पक्षि-जुष्टं  
+वराहनानामृगपक्षिजुष्टं  
 महावनं चैत्ररथप्रकाशम्  
 शिवेन पार्था मृगयाप्रधानाः  
 संवत्सरं तत्र वने विजह्रुः ॥ १७ ॥

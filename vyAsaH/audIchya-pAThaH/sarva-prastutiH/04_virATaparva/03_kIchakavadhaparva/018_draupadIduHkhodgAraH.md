@@ -262,7 +262,7 @@ Who else, save myself, could bear such second insult as the wicked Saindhava off
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 (पद्भ्यां पर्यचरं चाहं देशान् विषमसंस्थितान्।  
-दुर्गाञ्छ्‌वापद-संकीर्णांस्त्वयि जीवति पाण्डव ॥
+दुर्गाञ्छ्‌वापदसंकीर्णांस्त्वयि जीवति पाण्डव ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

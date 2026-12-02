@@ -655,7 +655,7 @@ The illustrious Isana of fierce energy then said unto him, 'Act not, O Sakra, ev
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तद् विवृत्य विवरं महागिरे-  
-स्तुल्य-द्युतींश्चतुरो ऽन्यान् ददर्श ।  
+स्तुल्यद्युतींश्चतुरोऽन्यान् ददर्श ।  
 स तानभिप्रेक्ष्य बभूव दुःखितः  
 कच्चिन्नाहं भविता वै यथेमे ॥ २० ॥
 </details>

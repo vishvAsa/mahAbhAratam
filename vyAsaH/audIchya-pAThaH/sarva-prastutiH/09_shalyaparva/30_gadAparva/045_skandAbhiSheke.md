@@ -461,7 +461,7 @@ The lord Sthanu, O monarch, gave unto Skanda a companion possessed of great impe
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा देवा ददुस्तस्मै सेनां नैऋतसंकुलाम्।  
-देव-शत्रुक्षय-करीम-जय्यां विष्णुरूपिणीम् ॥ २८ ॥
+देवशत्रुक्षयकरीमजय्यां विष्णुरूपिणीम् ॥ २८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -1215,7 +1215,7 @@ Similarly the Saddhyas, the Rudras, the Vasus, the Pitris, the Seas, the Rivers,
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शृणु नामानि चाप्येषां येऽन्ये स्कन्दस्य सैनिकाः ॥ ५५ ॥  
-विविधा-युध-सम्पन्नाश् चित्राभरण-भूषिताः ।
+विविधायुधसम्पन्नाश्चित्राभरणभूषिताः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

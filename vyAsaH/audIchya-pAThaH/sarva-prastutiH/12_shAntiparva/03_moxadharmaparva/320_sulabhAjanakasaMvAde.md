@@ -3873,7 +3873,7 @@ Hence, without throwing aside the scriptures, one should make gifts and perform 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वर्णाश्रमाः पृथक्त्वेन दृष्ट-ार्थस्यापृथक्त्विनः ।  
+वर्णाश्रमाः पृथक्त्वेन दृष्टार्थस्यापृथक्त्विनः ।  
 नान्यदन्यदिति ज्ञात्वा नान्यदन्यत्र वर्तते ॥ १७९ ॥
 </details>
 

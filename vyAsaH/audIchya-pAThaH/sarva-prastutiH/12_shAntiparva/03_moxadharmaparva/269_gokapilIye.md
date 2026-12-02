@@ -1771,7 +1771,7 @@ Gift, study of the Vedas, sacrifices, begetting offspring, simplicity of dealing
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्त्वं वदस्व मे ब्रह्मन्न् उपसन्नोऽस्म्य् अधीहि भोः।  
-यथा ते विदितो मोक्षस् तथ-ेच्छाम्य् उपशिक्षितुम् ॥ ६८ ॥
+यथा ते विदितो मोक्षस्तथेच्छाम्युपशिक्षितुम् ॥ ६८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

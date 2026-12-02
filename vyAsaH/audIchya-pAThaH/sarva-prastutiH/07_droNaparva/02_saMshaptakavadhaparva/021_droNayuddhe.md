@@ -149,7 +149,7 @@ Then Satyajit, of prowess incapable of being baffled, invoking a mighty weapon, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथास्य सारथेः पञ्च शरान् सर्पविषोपमान्।  
-अमुञ्च-दन्तक-प्रख्यान् सम्मुमोहास्य सारथिः ॥ ६ ॥
+अमुञ्चदन्तकप्रख्यान् सम्मुमोहास्य सारथिः ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

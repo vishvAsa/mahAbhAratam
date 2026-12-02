@@ -563,7 +563,7 @@ And, O Bharata, repairing thither, and attaining that universal Soul--the self-c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्थानमेतन्महाभाग ध्रुव-मक्षयम् अव्ययम् ।  
+स्थानमेतन्महाभाग ध्रुवमक्षयमव्ययम् ।  
 ईश्वरस्य सदा ह्येतत् प्रणमात्र युधिष्ठिर ॥ २६ ॥
 </details>
 

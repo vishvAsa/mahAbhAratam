@@ -1644,7 +1644,7 @@ There is no Sastra superior to the Veda. There is no person more worthy of rever
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपोष्य विधिवद् देवास्त्रिदिवं प्रतिपेदिरे।  
-ऋषयश्च परां सिद्धिमुपवासैर-वाप्नुवन् ॥ ६७ ॥
+ऋषयश्च परां सिद्धिमुपवासैरवाप्नुवन् ॥ ६७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

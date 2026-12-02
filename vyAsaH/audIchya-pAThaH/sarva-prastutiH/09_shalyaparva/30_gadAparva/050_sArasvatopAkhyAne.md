@@ -106,7 +106,7 @@ In word, deed, and thought, he maintained an equal behaviour towards all creatur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 काञ्चने लोष्ठभावे च समदर्शी महातपाः।  
-देवान-पूजयन्नित्यमतिथींश्च द्विजैः सह ॥ ४ ॥
+देवानपूजयन्नित्यमतिथींश्च द्विजैः सह ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

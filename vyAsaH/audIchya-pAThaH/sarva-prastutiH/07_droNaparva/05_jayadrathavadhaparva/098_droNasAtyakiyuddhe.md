@@ -1080,7 +1080,7 @@ Beholding that lightness of hand equal unto that of Vasava himself, that foremos
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न तामा-लक्षयामासुर्लघुतां शीघ्रचारिणः ।  
+न तामालक्षयामासुर्लघुतां शीघ्रचारिणः ।  
 देवाश्च युयुधानस्य गन्धर्वाश्च विशाम्पते ॥ ४४ ॥  
 सिद्धचारणसंघाश्च विदुर्द्रोणस्य कर्म तत्।
 </details>

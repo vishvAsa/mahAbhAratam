@@ -905,7 +905,7 @@ Seeing his weapon baffled, the son of Bharadwaja, filled with great wrath and de
 
 सत्यां चिकीर्षमाणस्तु प्रतिज्ञां कुम्भसम्भवः ॥ ३६ ॥  
 प्रादुश्-चक्रे ऽस्त्रमैन्द्रं वै प्राजापत्यं च भारत।  
-जिघांसुर्धर्मत-नयं तव पुत्रहिते रतः ॥ ३७ ॥
+जिघांसुर्धर्मतनयं तव पुत्रहिते रतः ॥ ३७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

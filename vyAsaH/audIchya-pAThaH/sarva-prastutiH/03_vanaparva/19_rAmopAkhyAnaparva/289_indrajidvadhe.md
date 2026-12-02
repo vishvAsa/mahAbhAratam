@@ -532,7 +532,7 @@ Listen now, O Yudhishthira, as I tell thee how the heroic son of Sumitra then to
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविध्यदिन्द्रजित् तीक्ष्णैः सौमित्रिं मर्मभेदिभिः।  
-सौमित्रिश् चानल-स्पर्शैर् अविध्यद् रावणिं शरैः ॥ १९ ॥
+सौमित्रिश्चानलस्पर्शैरविध्यद् रावणिं शरैः ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -341,7 +341,7 @@ Sinful in all his purpose, this wretch, in order to obstruct the sacrifice of my
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सौवीरान् प्रति यातां च बभ्रोरेष तपस्विनः।  
-भार्यामभ्यहरन् मोहाद-कामां तामितो गताम् ॥ १० ॥
+भार्यामभ्यहरन्मोहादकामां तामितो गताम् ॥ १० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

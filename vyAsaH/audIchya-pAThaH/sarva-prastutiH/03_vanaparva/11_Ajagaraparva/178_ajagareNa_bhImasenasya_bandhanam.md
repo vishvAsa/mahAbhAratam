@@ -152,7 +152,7 @@ Vaisampayana continued, "O king, having reached king Vrishaparva's hermitage, wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स ददर्श शुभान् देशान् गिरेर्हिमवतस्तदा  
-देवर्षिसिद्ध-चरितान् अप्स-रोगण-सेवितान् ॥ ६ ॥
+देवर्षिसिद्धचरितानप्सरोगणसेवितान् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

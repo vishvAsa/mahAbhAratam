@@ -275,7 +275,7 @@ When one that has become successful in life behaves sinfully in consequence of o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-निर्वेदाद् आत्म-सम्बोधः सम्बोधाच् छास्त्र-दर्शनम् ।  
+निर्वेदाद् आत्म-सम्बोधः सम्बोधाच्छास्त्रदर्शनम् ।  
 शास्त्रार्थदर्शनाद् राजंस्तप एवानुपश्यति ॥ १२ ॥
 </details>
 

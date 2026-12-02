@@ -520,7 +520,7 @@ Arjuna, O king, fighting with his foes in that battle, looked exceedingly resple
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शिखण्डी तु रणे राजन्‌ विव्याधैव पितामहम्।  
-शरैर-शनि-संस्पर्शैस् तथा सर्पविषोपमैः ॥ २२ ॥
+शरैरशनिसंस्पर्शैस्तथा सर्पविषोपमैः ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -932,7 +932,7 @@ The mighty Dhananjaya, otherwise called Vibhatsu, then, O monarch, calling to mi
 
 सध्वजा रथिनः पेतुर्हयारोहा हयैः सह ॥ ३९ ॥  
 सगजाश्च गजारोहाः किरीटिशरताडिताः ।  
-ततो ऽर्जुन-भुजोत्सृष्टैर् आवृताऽऽसीद् वसुन्धरा ॥ ४० ॥  
+ततोऽर्जुनभुजोत्सृष्टैरावृताऽऽसीद् वसुन्धरा ॥ ४० ॥  
 विद्रवद्भिश्च बहुधा बलै राज्ञां समन्ततः।
 </details>
 

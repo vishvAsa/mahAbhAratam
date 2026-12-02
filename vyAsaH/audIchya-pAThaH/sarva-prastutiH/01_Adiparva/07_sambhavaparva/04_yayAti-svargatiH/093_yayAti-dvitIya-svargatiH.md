@@ -1386,7 +1386,7 @@ He that will without malice duly read unto good Brahmanas his account of our asc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं राजा स महात्मा ह्यतीव  
-स्वैर्दौहित्रैस् तारितो ऽमित्र-साहः ।  
+स्वैर्दौहित्रैस्तारितोऽमित्रसाहः ।  
 त्यक्त्वा महीं परमोदारकर्मा  
 स्वर्गं गतः कर्मभिर्व्याप्य पृथ्वीम् ॥ २८ ॥
 </details>

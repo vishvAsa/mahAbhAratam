@@ -570,7 +570,7 @@ My father, in consequence of this, began to worship and reverence the Brahmanas.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-श्रुत्वैतद् वचनं शक्रो दान-वेन्द्र-मुखाच् च्युतम्।  
+श्रुत्वैतद् वचनं शक्रो दानवेन्द्रमुखाच्च्युतम्।  
 द्विजान् सम्पूजयामास महेन्द्रत्वमवाप च ॥ १९ ॥
 </details>
 

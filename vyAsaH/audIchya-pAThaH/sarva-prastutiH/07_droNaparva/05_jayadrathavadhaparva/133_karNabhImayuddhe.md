@@ -1025,7 +1025,7 @@ Then Bhimasena, excited with wrath, piercing with his shafts the very vitals of 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु तं विरथं कृत्वा स्मयन्नत्यन्त–वैरिणम् ॥ ४३ ॥  
+स तु तं विरथं कृत्वा स्मयन्नत्यन्तवैरिणम् ॥ ४३ ॥  
 समाचिनोद् बाणगणैः शतघ्नीभिश्च शङ्कुभिः।
 </details>
 

@@ -262,7 +262,7 @@ None else, truly, is competent for comprehending it. When one attains to the ver
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रत्यक्षं लोकतः सिद्धिर् लोकश् चागम-पूर्वकः ।  
+प्रत्यक्षं लोकतः सिद्धिर्लोकश्चागमपूर्वकः ।  
 शिष्टाचारो बहुविधस्तन्मे ब्रूहि पितामह ॥ १० ॥
 </details>
 

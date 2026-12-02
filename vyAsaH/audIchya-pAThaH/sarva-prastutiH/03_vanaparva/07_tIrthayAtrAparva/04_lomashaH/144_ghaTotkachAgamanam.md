@@ -321,7 +321,7 @@ This large-eyed one had been bestowed by her father, the king of the Drupadas, i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा लालप्यमाने तु धर्मराजे युधिष्ठिरे।  
-धौम्यप्रभृतयः सर्वे तत्रा-जग्मुर् द्विजोत्तमाः ॥ १५ ॥
+धौम्यप्रभृतयः सर्वे तत्राजग्मुर्द्विजोत्तमाः ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

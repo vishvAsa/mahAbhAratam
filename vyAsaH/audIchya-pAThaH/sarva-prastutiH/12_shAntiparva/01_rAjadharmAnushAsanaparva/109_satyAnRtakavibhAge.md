@@ -234,7 +234,7 @@ Even a person that is disrespectable, that is of uncleansed soul, and that is ve
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किमाश्चर्यं च यन्मूढो धर्म-कामोऽप्यधर्म-वित्।  
+किमाश्चर्यं च यन्मूढो धर्मकामोऽप्यधर्मवित्।  
 सुमहत् प्राप्नुयात् पुण्यं गङ्गायामिव कौशिकः ॥ ८ ॥
 </details>
 

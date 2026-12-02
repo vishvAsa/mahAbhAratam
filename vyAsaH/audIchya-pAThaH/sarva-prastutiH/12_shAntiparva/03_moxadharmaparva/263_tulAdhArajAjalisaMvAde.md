@@ -296,7 +296,7 @@ From Sacrifices spring progeny like clear water from the firmament. The libation
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यज्ञात् प्रजा प्रभवति नभसोऽम्भ इवामलम्।  
-अग्नौ प्रास्ता-हुतिर् ब्रह्मन्नादित्यमुपगच्छति ॥ ११ ॥  
+अग्नौ प्रास्ताहुतिर्ब्रह्मन्नादित्यमुपगच्छति ॥ ११ ॥  
 आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः।
 </details>
 
@@ -739,7 +739,7 @@ Of those, however, that are truly wise (viz., those who sacrifice without being 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आवृत्तिस्तस्य चैकस्य नास्त्या-वृत्तिर् मनीषिणः ।  
+आवृत्तिस्तस्य चैकस्य नास्त्यावृत्तिर्मनीषिणः ।  
 उभौ तौ देवयानेन गच्छतो जाजले यथा ॥ ३१ ॥
 </details>
 

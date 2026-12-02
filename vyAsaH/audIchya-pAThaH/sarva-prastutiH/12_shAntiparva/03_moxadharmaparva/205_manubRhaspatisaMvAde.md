@@ -382,7 +382,7 @@ As the fivefold great creatures (in their gross form) upon the destruction of th
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदा मनसि सा बुद्धिर् वर्तते ऽन्तर-चारिणी।  
+यदा मनसि सा बुद्धिर्वर्ततेऽन्तरचारिणी।  
 व्यवसायगुणोपेता तदा सम्पद्यते मनः ॥ १६ ॥
 </details>
 

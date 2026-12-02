@@ -422,7 +422,7 @@ Innumerable iron balls also, O king, then appeared, like resplendent luminaries 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शस्त्रा-कृतिभिर् आकीर्णम् अतीव पुरुषर्षभ ।  
+शस्त्राकृतिभिराकीर्णमतीव पुरुषर्षभ ।  
 दृष्ट्वान्तरिक्षम् आविग्नाः पाण्डु-पाञ्चाल-सृञ्जयाः ॥ २० ॥
 </details>
 

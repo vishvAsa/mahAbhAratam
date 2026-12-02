@@ -659,7 +659,7 @@ Herbs and plants were dried up.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विभिन्नकलशाकीर्णं श्व-चर्मच्छेदनायुतम् ।  
-वराहखर-भग्ना-स्थिक-पाल–घट-संकुलम् ॥ २९ ॥
+वराहखरभग्नास्थिकपालघटसंकुलम् ॥ २९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -893,7 +893,7 @@ _श्रीभगवान् शिव बोले—_ देवेश्व
 
 ते निपेतुस्ततस्तूर्णं दक्षयज्ञविहिंसया ।  
 भीमरूपा महाकायाः शतशोऽथ सहस्रशः ॥ ३६ ॥  
-ततः किल-किला-शब्दैसकाशं पूरयन्निव ।
+ततः किलकिलाशब्दैसकाशं पूरयन्निव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2688,7 +2688,7 @@ Endued with the speed of wind or thought, some began to rush close and far.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उन्मादन शतावर्त गङ्गातो यार्द्र-मूर्धज ।  
+उन्मादन शतावर्त गङ्गातोयार्द्रमूर्धज ।  
 चन्द्रावर्त युगावर्त मेघावर्त नमोऽस्तु ते ॥ ११५ ॥
 </details>
 
@@ -3186,7 +3186,7 @@ And they began to cast off and scatter those varieties of food in all directions
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मृत्युः क्षुरश्च कृत्यश्च पक्षो ऽपक्ष-क्षयंकरः।  
+मृत्युः क्षुरश्च कृत्यश्च पक्षोऽपक्षक्षयंकरः।  
 मेघकालो महादंष्ट्रः संवर्तकबलाहकः ॥ १३९ ॥
 </details>
 
@@ -3351,7 +3351,7 @@ Of fierce deeds, those Beings, impelled by Rudra's wrath, very soon burnt that S
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दीक्षितोऽदीक्षितः क्षान्तो दुर्दान्तो ऽदान्त-नाशनः ।  
+दीक्षितोऽदीक्षितः क्षान्तो दुर्दान्तोऽदान्तनाशनः ।  
 चन्द्रावर्तो युगावर्तः संवर्तः सम्प्रवर्तकः ॥ १४७ ॥
 </details>
 

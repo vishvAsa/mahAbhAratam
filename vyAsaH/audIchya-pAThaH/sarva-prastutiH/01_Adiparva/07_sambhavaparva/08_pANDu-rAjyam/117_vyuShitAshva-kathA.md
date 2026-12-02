@@ -656,7 +656,7 @@ O Bharata, this act must be regarded as extremely cruel, deserving of universal 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्त्रीभोगानां विशेषज्ञः शास्त्र-धर्मार्थ-तत्त्व-वित् ।  
+स्त्रीभोगानां विशेषज्ञः शास्त्रधर्मार्थतत्त्ववित् ।  
 नार्हस्त्वं सुरसंकाश कर्तुम् अस्वर्ग्यमीदृशम् ॥ २३ ॥
 </details>
 

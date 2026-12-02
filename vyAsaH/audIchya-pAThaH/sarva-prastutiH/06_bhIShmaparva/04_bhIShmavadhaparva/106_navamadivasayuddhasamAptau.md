@@ -1077,7 +1077,7 @@ Then Bhishma that foremost one among the Kurus, repeatedly roared like a lion. A
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वासुदे वस्त्व-सम्भ्रान्तो धैर्यमास्थाय सत्वरः ॥ ४४ ॥  
+वासुदेवस्त्वसम्भ्रान्तो धैर्यमास्थाय सत्वरः ॥ ४४ ॥  
 चोदयामास तानश्वान्‌ विनुन्नान् भीष्मसायकैः।
 </details>
 

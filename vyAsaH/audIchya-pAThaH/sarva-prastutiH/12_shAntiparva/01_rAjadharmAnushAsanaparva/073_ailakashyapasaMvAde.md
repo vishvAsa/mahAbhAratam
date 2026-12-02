@@ -200,7 +200,7 @@ In consequence of such friendship between Brahmana and Kshatriya, the subjects b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथान्यानां निमित्तानाम् उत्पातानाम् अथार्थ-वित् ॥  
+अथान्यानां निमित्तानामुत्पातानामथार्थवित् ॥  
 शत्रुपक्षक्षयज्ञश् च श्रेयान् सज्ञः पुरोहितः।)
 </details>
 

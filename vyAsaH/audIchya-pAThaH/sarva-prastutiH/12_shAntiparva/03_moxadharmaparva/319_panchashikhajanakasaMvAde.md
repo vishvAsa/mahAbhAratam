@@ -173,7 +173,7 @@ The Immobile is Purusha, for without himself undergoing modifications he assists
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमुक्तः स वैदेहं प्रत्युवाचापरोक्ष-वित्।  
+एवमुक्तः स वैदेहं प्रत्युवाचापरोक्षवित्।  
 निवृत्तिर्न तयोरस्ति नानिवृत्तिः कथञ्चन ॥ ६ ॥
 </details>
 

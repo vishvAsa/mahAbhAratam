@@ -187,7 +187,7 @@ By doing this, O Janardana, thou shalt have done that noble act which a friend s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततोऽभ्यावृत्य वार्ष्णेयो दुर्योधनममर्षणम् ॥ ७ ॥  
-अब्रवीन्मधुरां वाचं सर्व-धर्मार्थ-तत्त्व-वित् ।
+अब्रवीन्मधुरां वाचं सर्वधर्मार्थतत्त्ववित् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

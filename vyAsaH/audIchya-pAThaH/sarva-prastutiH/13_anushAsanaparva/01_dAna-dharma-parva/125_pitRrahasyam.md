@@ -2074,7 +2074,7 @@ What merits, again, attach to the gift of lamps in the season of rains and the g
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-हृष्ट-पुष्ट-मनास् तेषां प्रजा भवति नित्यदा।  
+हृष्टपुष्टमनास्तेषां प्रजा भवति नित्यदा।  
 कुलवंशस्य वृद्धिस्तु पिण्डदस्य फलं भवेत्।  
 श्रद्दधानस्तु यः कुर्यात् पितॄणामनृणो भवेत् ॥ ८३ ॥
 </details>

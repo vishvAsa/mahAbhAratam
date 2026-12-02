@@ -264,7 +264,7 @@ Men and women, excited and filled with delight, O Bharata, sang aloud.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रमत्त-मत्तसम्मत्तक्ष्वेडितोत्क्रुष्ट-संकुलः ॥ १० ॥  
-तथा किल-किला-शब्दैर्भूधरो ऽभून्मनोहरः ।
+तथा किलकिलाशब्दैर्भूधरोऽभून्मनोहरः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -300,7 +300,7 @@ The swell of music that thus rose from that foremost of mountains seemed to touc
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विपणापणवान् रम्यो भक्ष्य–भोज्य-विहारवान् ॥ ११ ॥  
-वस्त्र-माल्योत्कर-युतो वीणावेणुमृदङ्गवान् ।  
+वस्त्रमाल्योत्करयुतो वीणावेणुमृदङ्गवान् ।  
 सुरामैरेयमिश्रेण भक्ष्यभोज्येन चैव ह ॥ १२ ॥  
 दीनान्धकृपणादिभ्यो दीयमानेन चानिशम् ।  
 बभौ परमकल्याणो महस्तस्य महागिरेः ॥ १३ ॥

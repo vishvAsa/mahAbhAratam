@@ -446,7 +446,7 @@ And Vivinsati, pierced him with seventy shafts, and Kritavarman with seven. And 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽभिमन्युः संक्रुद्धस् त्रास्य-मानस्तवात्मजैः ।  
+ततोऽभिमन्युः संक्रुद्धस्त्रास्यमानस्तवात्मजैः ।  
 विदर्शयन् वै सुमहच्छिक्षौर-सकृतं बलम् ॥ २० ॥
 </details>
 
@@ -478,7 +478,7 @@ Then Abhimanyu, filled with rage in consequence of thy sons' endeavouring to fri
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गरुडा-निलरंहोभिर्यन्तुर् वाक्य-करैर् हयैः ।  
+गरुडानिलरंहोभिर्यन्तुर्वाक्यकरैर्हयैः ।  
 दान्तैर् अश्मक-दायादस्त्वरमाणो ह्यवारयत् ॥ २१ ॥  
 विव्याध दशभिर्बाणैस्तिष्ठ तिष्ठेति चाब्रवीत्।
 </details>

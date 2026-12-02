@@ -347,7 +347,7 @@ Lying at the feet of that high-souled Rishi as the latter sat, the dog, with a h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-लेलिह्यमानस्तृषितः पुच्छा-स्फोटन-तत्परः ।  
+लेलिह्यमानस्तृषितः पुच्छास्फोटनतत्परः ।  
 व्यादितास्यः क्षुधाभुग्नः प्रार्थयानस् तद् आमिषम् ॥ १२ ॥
 </details>
 

@@ -656,7 +656,7 @@ And spiked maces broken in fragments, and mallets, O sire, and bearded darts, an
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रथेभ्यश्च गजेभ्यश्च हयेभ्यश्च नराधिपाः।  
-पतिताः पात्यमानाश्च दृश्यन्ते ऽर्जुन-सायकैः ॥ २६ ॥
+पतिताः पात्यमानाश्च दृश्यन्तेऽर्जुनसायकैः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

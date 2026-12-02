@@ -621,7 +621,7 @@ Auddalaka had also, O Bharata, performed a sacrifice. A large concourse of Munis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूज्यमाना मुनि-गणैर् वल्क-लाजिन-संवृतैः ।  
+पूज्यमाना मुनिगणैर्वल्कलाजिनसंवृतैः ।  
 मनोरमेति विख्याता सा हि तैर्मनसा कृता ॥ २५ ॥
 </details>
 

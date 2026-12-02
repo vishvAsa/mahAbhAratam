@@ -2296,7 +2296,7 @@ Bhima also, raising his fierce fists that were endued with the force of the thun
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमेवं व्याकुलं भीमं भूयो भूयः शितैः शरैः।  
-मूर्च्छयाभिपरीताङ्ग-मकरोत् सूतनन्दनः ॥ ९१ ॥
+मूर्च्छयाभिपरीताङ्गमकरोत् सूतनन्दनः ॥ ९१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -292,7 +292,7 @@ Arjuna, however, cut each of those lances into three fragments. Then Indra's son
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सो ऽतिविद्धो ऽर्जुन-शरैः सुपुङ्खैः कङ्कपत्रिभिः ।  
+सोऽतिविद्धोऽर्जुनशरैः सुपुङ्खैः कङ्कपत्रिभिः ।  
 भगदत्तस्ततः क्रुद्धः पाण्डवस्य जनाधिपः ॥ १२ ॥
 </details>
 

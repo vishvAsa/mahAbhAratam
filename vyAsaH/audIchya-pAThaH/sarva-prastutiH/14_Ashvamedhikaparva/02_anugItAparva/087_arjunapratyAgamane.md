@@ -333,7 +333,7 @@ I really do not see anything else in consequence of which he could be made so un
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तेषां कथयतामेव पुरुषो ऽर्जुन-संकथाः ॥ १३ ॥  
+तेषां कथयतामेव पुरुषोऽर्जुनसंकथाः ॥ १३ ॥  
 उपायाद् वचनाद् दूतो विजयस्य महात्मनः।
 </details>
 
@@ -395,7 +395,7 @@ Repairing to the presence of the Kuru king, the intelligent envoy bowed his head
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तच्छ्रुत्वा नृपतिस्तस्य हर्ष-बाष्पा-कुलेक्षणः ॥ १५ ॥  
+तच्छ्रुत्वा नृपतिस्तस्य हर्षबाष्पाकुलेक्षणः ॥ १५ ॥  
 प्रियाख्याननिमित्तं वै ददौ बहुधनं तदा।
 </details>
 

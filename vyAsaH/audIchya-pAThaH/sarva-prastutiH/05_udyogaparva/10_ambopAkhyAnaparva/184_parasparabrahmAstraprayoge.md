@@ -290,7 +290,7 @@ Extremely angry, that hero then, changing his position and drawing the bow-strin
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स वक्षसि पपातोग्रः शरो व्याल इव श्वसन्।  
-महीं राजंस्ततश् चाहम-गमं रुधिराविलः ॥ ११ ॥
+महीं राजंस्ततश्चाहमगमं रुधिराविलः ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

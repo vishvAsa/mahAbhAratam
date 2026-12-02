@@ -526,7 +526,7 @@ Then Drona, desirous of humiliating king Drupada, called together his disciples 
 
 आचार्यवेतनं किंचिद् हृदि यद् वर्तते मम।  
 कृतास्त्रैस्तत् प्रदेयं स्यात् तदृतं वदतानघाः।  
-सो ऽर्जुन-प्रमुखैर् उक्तस् तथास्त्विति गुरुस्तदा ॥ १९ ॥
+सोऽर्जुनप्रमुखैरुक्तस्तथास्त्विति गुरुस्तदा ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -201,7 +201,7 @@ When morning came, O monarch, the king set out, with a large train of women and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजैश् चाचल-संकाशैर् भीम-कर्मा वृकोदरः ।  
+गजैश्चाचलसंकाशैर्भीमकर्मा वृकोदरः ।  
 सज्ज-यन्त्रायुधोपेतैः प्रययौ पवनात्मजः ॥ ९ ॥
 </details>
 

@@ -968,7 +968,7 @@ If, on the other hand, thou, O Bhishma, slain by the Pandavas, attainest to heav
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मः समरविक्रान्तः पाण्डवेयस्य भारत।  
-जघान समरे योधान-संख्येय-पराक्रमः ॥ ४२ ॥
+जघान समरे योधानसंख्येयपराक्रमः ॥ ४२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

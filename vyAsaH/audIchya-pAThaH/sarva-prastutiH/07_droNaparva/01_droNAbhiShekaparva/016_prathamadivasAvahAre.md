@@ -426,7 +426,7 @@ Even thus did the heroic Kauravas and the Pandavas, excited with rage, fight, ey
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत् प्रभग्नं बलं दृष्ट्वा शत्रुभिर् भृश-मर्दितम्।  
+तत् प्रभग्नं बलं दृष्ट्वा शत्रुभिर्भृशमर्दितम्।  
 अलं द्रुतेन वः शूरा इति दोणोऽभ्यभाषत ॥ १८ ॥
 </details>
 
@@ -1458,7 +1458,7 @@ Having vanquished his foes thus, Dhananjaya then, filled with joy, retired to hi
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मसार–गल्वर्क–सुवर्णरूपै-  
-र्वज्र-प्रवाल-स्फटिकैश् च मुख्यैः ।  
+र्वज्रप्रवालस्फटिकैश्च मुख्यैः ।  
 चित्रे रथे पाण्डुसुतो बभासे  
 नक्षत्रचित्रे वियतीव चन्द्रः ॥ ५४ ॥
 </details>

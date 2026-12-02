@@ -899,7 +899,7 @@ Divested of fear and attachment and errors of judgment and pride, and endued wit
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 बहुविधमनुदृश्य चार्थहेतोः  
-कृपणम् इहार्य-मनार्यमाश्रयन्तम् ।  
+कृपणमिहार्यमनार्यमाश्रयन्तम् ।  
 उपशमरुचिरात्मवान् प्रशान्तो  
 व्रतमिदमाजगरं शुचिश्चरामि ॥ २९ ॥
 </details>

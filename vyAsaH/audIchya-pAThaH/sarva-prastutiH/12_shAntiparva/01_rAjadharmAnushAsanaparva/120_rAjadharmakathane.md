@@ -533,7 +533,7 @@ The king should also like the peacock do what is good to him, and glean wisdom f
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्मसंयमनं बुद्ध्या परबुद्ध्यावधारणम् ।  
-बुद्ध्या चात्मगुण-प्राप्तिर् एतच् छास्त्र-निदर्शनम् ॥ १८ ॥
+बुद्ध्या चात्मगुणप्राप्तिरेतच्छास्त्रनिदर्शनम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

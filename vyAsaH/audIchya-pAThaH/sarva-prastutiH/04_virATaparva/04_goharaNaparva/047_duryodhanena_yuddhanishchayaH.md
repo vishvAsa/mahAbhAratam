@@ -740,7 +740,7 @@ All this (on Drona's part), therefore, is due only to either the desire of doing
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-आचार्या वै कारुणिकाः प्राज्ञाश् चापाप-दर्शिनः।  
+आचार्या वै कारुणिकाः प्राज्ञाश्चापापदर्शिनः।  
 नैते महाभये प्राप्ते सम्प्रष्टव्याः कथंचन ॥ २८ ॥
 </details>
 

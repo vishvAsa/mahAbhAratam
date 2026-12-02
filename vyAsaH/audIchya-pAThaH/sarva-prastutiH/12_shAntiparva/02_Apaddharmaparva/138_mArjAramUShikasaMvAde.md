@@ -1734,7 +1734,7 @@ I will rescue thee, and thou also wilt rescue me.'
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्येवमुक्तः पलितो मार्जारं वशमागतम्।  
-वाक्यं हितमुवाचेदम् अभिनीतार्थम् अर्थ-वित् ॥ ७२ ॥
+वाक्यं हितमुवाचेदमभिनीतार्थमर्थवित् ॥ ७२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

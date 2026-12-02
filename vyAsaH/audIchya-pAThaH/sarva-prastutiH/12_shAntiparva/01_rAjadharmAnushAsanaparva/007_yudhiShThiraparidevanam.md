@@ -527,7 +527,7 @@ Without having enjoyed the pleasure of this world, and without having paid off t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संयुक्ताः काममन्युभ्यां क्रोध-हर्षा-समञ्जसाः ।  
+संयुक्ताः काममन्युभ्यां क्रोधहर्षासमञ्जसाः ।  
 न ते जयफलं किंचिद् भोक्तारो जातु कर्हिचित् ॥ २० ॥
 </details>
 

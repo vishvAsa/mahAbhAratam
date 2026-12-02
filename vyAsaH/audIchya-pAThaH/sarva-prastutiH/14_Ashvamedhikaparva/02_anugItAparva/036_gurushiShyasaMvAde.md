@@ -764,7 +764,7 @@ Darkness, delusion, the great delusion, the great obscurity called wrath, and de
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तमो मोहो महामोहस्तामिस्रः क्रोधसंज्ञितः।  
-मरणं त्वन्ध-तामिस्रस्तामिस्रः क्रोध उच्यते ॥ ३३ ॥
+मरणं त्वन्धतामिस्रस्तामिस्रः क्रोध उच्यते ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

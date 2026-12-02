@@ -703,7 +703,7 @@ There I dwelt for a full thousand years, and then I attained to a very high regi
 स देवदेवस्य निवेशने च  
 विहृत्य लोकानवसं यथेष्टम् ।  
 सम्पूज्यमानस् त्रि-दशैः समस्तै-  
-स्तुल्य-प्रभावद्युतिरीश्वराणाम् ॥ १८ ॥
+स्तुल्यप्रभावद्युतिरीश्वराणाम् ॥ १८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

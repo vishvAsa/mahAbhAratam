@@ -108,7 +108,7 @@ Tell her, saying these words of mine, 'As through my instrumentality Arjuna hath
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवम् उक्तस्तथेत्युक्त्वा सोऽनुज्ञां प्राप्य वासवात्।  
-गन्धर्वराजो ऽप्सर-समभ्यगाद् उर्वशीं वराम् ॥ ४ ॥
+गन्धर्वराजोऽप्सरसमभ्यगादुर्वशीं वराम् ॥ ४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

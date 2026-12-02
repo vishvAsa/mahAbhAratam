@@ -351,7 +351,7 @@ And in consequence of the shortness of their lives they will not be able to acqu
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विद्या-हीनान-विज्ञानाल्लोभोऽप्यभिभविष्यति ।  
+विद्याहीनानविज्ञानाल्लोभोऽप्यभिभविष्यति ।  
 लोभक्रोधपरा मूढाः कामासक्ताश्च मानवाः ॥ १६ ॥  
 वैरबद्धा भविष्यन्ति परस्परवधैषिणः ।
 </details>

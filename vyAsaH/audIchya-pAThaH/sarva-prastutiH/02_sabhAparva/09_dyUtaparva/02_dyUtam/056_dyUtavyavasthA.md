@@ -140,7 +140,7 @@ Therefore, O king, let Yudhishthira the son of Kunti be summoned. By throwing di
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अयमुत्सहते राजञ्छ्रियमाहर्तुम् अक्ष-वित् ।  
+अयमुत्सहते राजञ्छ्रियमाहर्तुमक्षवित् ।  
 द्यूतेन पाण्डुपुत्रेभ्यस् तद् अनुज्ञातुम् अर्हसि ॥ ५ ॥
 </details>
 

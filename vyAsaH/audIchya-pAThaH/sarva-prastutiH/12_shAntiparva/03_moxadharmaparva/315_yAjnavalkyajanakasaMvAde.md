@@ -249,7 +249,7 @@ Those that are conversant with the science of Adhyatma, say that unto the attrib
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अव्यक्त-ैकत्वम् इत्याहुर् नानात्वं पुरुषे तथा ।  
+अव्यक्तैकत्वमित्याहुर्नानात्वं पुरुषे तथा ।  
 सर्वभूतदयावन्तः केवलं ज्ञानमास्थिता ॥ ११ ॥
 </details>
 

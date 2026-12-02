@@ -717,7 +717,7 @@ And seeing Duryodhana rise and leave the court in anger with his brothers, Santa
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्म-ार्थाव् अभिसंत्यज्य संरम्भं योऽनुमन्यते ।  
+धर्मार्थावभिसंत्यज्य संरम्भं योऽनुमन्यते ।  
 हसन्ति व्यसने तस्य दुर्हृदो नचिरादिव ॥ ३० ॥
 </details>
 

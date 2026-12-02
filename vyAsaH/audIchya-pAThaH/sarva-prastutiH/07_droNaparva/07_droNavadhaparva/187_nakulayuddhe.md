@@ -1151,7 +1151,7 @@ All the troops applauded that feat (of thy son).
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः प्रतिचिकीर्षन्तम् अपसव्यं तु ते सुतम् ॥ ५३ ॥  
-न्यवारयत तेजस्वी नकुलश् चित्र-मार्ग-वित् ।
+न्यवारयत तेजस्वी नकुलश्चित्रमार्गवित् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

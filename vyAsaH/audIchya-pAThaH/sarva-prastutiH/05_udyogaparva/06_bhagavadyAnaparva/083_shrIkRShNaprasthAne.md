@@ -1123,7 +1123,7 @@ If without insulting us, if honouring thee, they honestly give us what we demand
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतश्चेदन्यथा कर्ता धार्तराष्ट्रो ऽनुपाय-वित् ।  
+अतश्चेदन्यथा कर्ता धार्तराष्ट्रोऽनुपायवित् ।  
 अन्तं नूनं करिष्यामि क्षत्रियाणां जनार्दन ॥ ५३ ॥
 </details>
 

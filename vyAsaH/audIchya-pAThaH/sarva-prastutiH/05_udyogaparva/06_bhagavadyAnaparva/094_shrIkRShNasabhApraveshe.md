@@ -585,7 +585,7 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः प्रयाते दाशार्हे प्रावाद्य्-अन्तैक-पुष्कराः।  
+ततः प्रयाते दाशार्हे प्रावाद्यन्तैकपुष्कराः।  
 शङ्खाश्च दध्मिरे तत्र वाद्यान्यन्यानि यानि च ॥ २१ ॥
 </details>
 

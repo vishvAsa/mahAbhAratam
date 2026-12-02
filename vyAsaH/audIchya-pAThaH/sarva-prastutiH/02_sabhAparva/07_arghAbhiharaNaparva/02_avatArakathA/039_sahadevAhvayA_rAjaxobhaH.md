@@ -257,7 +257,7 @@ Then Narada clad in black deer-skin, speaking of both the future and the past, t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूजयित्वा च पूजार्हान् ब्रह्म-क्षत्र-विशेष-वित्।  
+पूजयित्वा च पूजार्हान् ब्रह्मक्षत्रविशेषवित्।  
 सहदेवो नृणां देवः समापद्यत कर्म तत् ॥ १० ॥
 </details>
 

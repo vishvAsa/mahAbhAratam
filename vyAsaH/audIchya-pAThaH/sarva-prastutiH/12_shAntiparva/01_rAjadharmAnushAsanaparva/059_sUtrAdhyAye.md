@@ -706,7 +706,7 @@ In it were treated the subject of Virtue, Profit, and Pleasure. Which the Self-b
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो ऽध्याय-सहस्राणां शतं चक्रे स्वबुद्धिजम्।  
+ततोऽध्यायसहस्राणां शतं चक्रे स्वबुद्धिजम्।  
 यत्र धर्मस्तथैवार्थः कामश्चैवाभिवर्णितः ॥ २९ ॥  
 त्रिवर्ग इति विख्यातो गण एष स्वयम्भुवा।
 </details>

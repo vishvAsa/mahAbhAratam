@@ -79,7 +79,7 @@ Even thou, O son, hast told me of my mighty enemies, viz., the kings of the Panc
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यश्च सेन्द्रा-निमाल्ँलोकानिच्छन् कुर्याद् वशे बली।  
+यश्च सेन्द्रानिमाल्ँलोकानिच्छन् कुर्याद् वशे बली।  
 स स्रष्टा जगतः कृष्णः पाण्डवानां जये धृतः ॥ ३ ॥
 </details>
 

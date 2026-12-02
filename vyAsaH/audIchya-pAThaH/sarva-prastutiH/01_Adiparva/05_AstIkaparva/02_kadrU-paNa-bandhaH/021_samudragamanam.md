@@ -422,7 +422,7 @@ It is the refuge of Mainaka fearful of falling thunder, and the retreat of the A
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वड-वामुख-दीप्ताग्नेस् तोयहव्य-प्रदं शिवम् ।  
+वडवामुखदीप्ताग्नेस्तोयहव्यप्रदं शिवम् ।  
 अगाधपारं विस्तीर्णमप्रमेयं सरित्पतिम् ॥ १६ ॥
 </details>
 

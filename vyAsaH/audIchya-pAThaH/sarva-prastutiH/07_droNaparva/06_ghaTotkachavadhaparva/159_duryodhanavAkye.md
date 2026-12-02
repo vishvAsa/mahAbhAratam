@@ -182,7 +182,7 @@ Vainly, O wretch of a Suta, dost thou indulge in thy mind the hope of vanquishin
 
 यं हि कृष्णेन सहितं सर्वशस्त्रभृतां वरम्।  
 जेतुं न शक्ताः सहिताः सेन्द्रा अपि सुरसुराः ॥ ७ ॥  
-लोकैक-वीरम् अजितम् अर्जुनं सूत संयुगे ।  
+लोकैकवीरमजितमर्जुनं सूत संयुगे ।  
 किं पुनस्त्वं सुदुर्बुद्धे सहैभिर्वसुधाधिपैः ॥ ८ ॥
 </details>
 
@@ -1271,7 +1271,7 @@ Indeed, he had always said that he was competent to vanquish the terrible Vibhat
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स तु तं सहसा प्राप्तं नित्यम् अत्यन्त-वैरिणम् ॥ ५० ॥  
+स तु तं सहसा प्राप्तं नित्यमत्यन्तवैरिणम् ॥ ५० ॥  
 कर्णो वैकर्तनः सूत किमुत्तरमपद्यत।
 </details>
 

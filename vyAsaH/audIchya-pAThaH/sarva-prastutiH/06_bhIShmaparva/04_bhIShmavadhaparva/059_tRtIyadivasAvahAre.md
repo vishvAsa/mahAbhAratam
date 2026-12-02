@@ -1248,7 +1248,7 @@ Then Bhishma, that foremost of warriors amongst the Kurus, repeatedly roaring li
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वासुदे वस्त्व-सम्भ्रान्तो धैर्यमास्थाय सत्त्ववान् ।  
+वासुदेवस्त्वसम्भ्रान्तो धैर्यमास्थाय सत्त्ववान् ।  
 चोदयामास तानश्वान्‌ विचितान् भीष्मसायकैः ॥ ५३ ॥
 </details>
 
@@ -1766,7 +1766,7 @@ And the winds that blew seemed to be mixed with smoke, and all the points of the
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तं वाजि-पादात-रथौघ-जालै-  
-रनेक-साहस्र-शतैर्ददर्श ।  
+रनेकसाहस्रशतैर्ददर्श ।  
 किरीटिनं सम्परिवार्यमाणं  
 शिनेर्नप्ता वारणयूथपैश्च ॥ ७७ ॥
 </details>
@@ -3175,7 +3175,7 @@ And bands of infantry and car-warriors, in that battle, and steeds and elephants
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततः शरौघैर्निशितैः किरीटिना  
-नृदेह-शस्त्रक्षत-लोहितोदा ।  
+नृदेहशस्त्रक्षतलोहितोदा ।  
 नदी सुघोरा नरमेदफेना  
 प्रवर्तिता तत्र रणाजिरे वै ॥ १२४ ॥
 </details>
@@ -3227,7 +3227,7 @@ And its mire consisted of the entrails, the marrow, and the flesh of human being
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शिरः-कपाला-कुलकेशशाद्वला  
+शिरःकपालाकुलकेशशाद्वला  
 शरीर-सङ्घात-सहस्र-वाहिनी ।  
 विशीर्ण-नाना-कवचोर्मिसंकुला  
 नराश्वनागास्थिनिकृत्त-शर्करा ॥ १२६ ॥

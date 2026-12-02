@@ -458,7 +458,7 @@ Beholding that dreadful field of battle resounding on every direction with the c
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अमूस्त्वभिसमागम्य स्मरन्त्यो भर्तृजान् गुणान्।  
-पृथग् एवाभ्य-धावन्त्यः पुत्रान् भ्रातॄन् पितॄन् पतीन् ॥ १९ ॥
+पृथगेवाभ्यधावन्त्यः पुत्रान् भ्रातॄन् पितॄन् पतीन् ॥ १९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

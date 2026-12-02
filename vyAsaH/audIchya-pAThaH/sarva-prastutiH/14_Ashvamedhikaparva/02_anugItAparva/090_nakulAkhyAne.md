@@ -260,7 +260,7 @@ Those who are deserving of worship have been duly worshipped here according to t
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पूजार्हाः पूजिताश्चात्र विधिवच् छास्त्र-दर्शनात् ।  
+पूजार्हाः पूजिताश्चात्र विधिवच्छास्त्रदर्शनात् ।  
 मन्त्राहुति-हुतश्चाग्निर्दत्तं देयममत्सरम् ॥ १२ ॥
 </details>
 

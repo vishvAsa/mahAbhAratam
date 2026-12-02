@@ -199,7 +199,7 @@ The Kauravas belonging to the Dhritarashtra party stood facing the west, while t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 चक्रे वायुः पृष्ठतः पाण्डवानां  
-धार्तराष्ट्राञ्श-वापदा व्याहरन्त ।  
+धार्तराष्ट्राञ्शवापदा व्याहरन्त ।  
 गजेन्द्राणां मदगन्धांश्च तीव्रान्  
 न सेहिरे तव पुत्रस्य नागाः ॥ ६ ॥
 </details>

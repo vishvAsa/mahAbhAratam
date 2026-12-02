@@ -2605,7 +2605,7 @@ Thereupon, Satyaki and Bhimasena and Dhrishtadyumna of Prishata's race, rushed t
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परिवार्य तु ते सर्वे गाङ्गेयं तरसा रणे।  
-त्रिभिस्त्रिभिः शरैर्घोरै र्भीष्म-मानर्च्छुरोजसा ॥ १०८ ॥
+त्रिभिस्त्रिभिः शरैर्घोरै र्भीष्ममानर्च्छुरोजसा ॥ १०८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -180,7 +180,7 @@ Born of the Sattwata race, he is called Krishna because he uniteth in himself wh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुण्डरीकं परं धाम नित्य-मक्षयम् अव्ययम्।  
+पुण्डरीकं परं धाम नित्यमक्षयमव्ययम्।  
 तद्भावात् पुण्डरीकाक्षो दस्युत्रासाज् जनार्दनः ॥ ६ ॥
 </details>
 

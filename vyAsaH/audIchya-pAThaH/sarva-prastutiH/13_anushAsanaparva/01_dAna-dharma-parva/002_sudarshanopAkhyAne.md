@@ -2561,7 +2561,7 @@ The man that seeks worldly prosperity should consider it as efficacious in remov
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदं यः कथयेद् विद्वानहन्यहनि भारत।  
-सुदर्शनस्य चरितं पुण्याल्ँलोकान-वाप्नुयात् ॥ ९६ ॥
+सुदर्शनस्य चरितं पुण्याल्ँलोकानवाप्नुयात् ॥ ९६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

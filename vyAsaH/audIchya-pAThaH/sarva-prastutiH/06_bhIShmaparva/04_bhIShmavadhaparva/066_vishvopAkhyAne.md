@@ -406,7 +406,7 @@ He it is who hath been sung as Purusha, though none can comprehend him. The divi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्मात् सेन्द्रैः सुरैः सर्वैर् लोकैश् चामित-विक्रमः।  
+तस्मात् सेन्द्रैः सुरैः सर्वैर्लोकैश्चामितविक्रमः।  
 नावज्ञेयो वासुदेवो मानुषोऽयमिति प्रभुः ॥ १८ ॥
 </details>
 

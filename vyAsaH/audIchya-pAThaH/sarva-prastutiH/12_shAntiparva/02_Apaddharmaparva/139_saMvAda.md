@@ -1326,7 +1326,7 @@ For this reason I dwelt in thy abode. All that is changed, and at present I cann
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्-कृतस्यार्थमानाभ्यां तत्र पूर्वापकारिणः ।  
-नादेयो ऽमित्र-विश्वासः कर्म त्रासयतेऽबलान् ॥ ४७ ॥
+नादेयोऽमित्रविश्वासः कर्म त्रासयतेऽबलान् ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2286,7 +2286,7 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्म चात्महितं कार्यं तीक्ष्णं वा यदि वा मृदु।  
-ग्रस्यते ऽकर्म-शीलस् तु सदानर्थैरकिञ्चनः ॥ ८३ ॥
+ग्रस्यतेऽकर्मशीलस्तु सदानर्थैरकिञ्चनः ॥ ८३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -2783,7 +2783,7 @@ If the king happens to be sinful, his subjects, inconsequence of his oppressions
 दत्त्वाभयं यः स्वयमेव राजा  
 न तत् प्रमाणं कुरुतेऽर्थलोभात्।  
 स सर्वलोकादुपलभ्य पापं  
-सो ऽधर्म-बुद्धिर् निरयं प्रयाति ॥ १०१ ॥
+सोऽधर्मबुद्धिर्निरयं प्रयाति ॥ १०१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

@@ -1088,7 +1088,7 @@ That delightful retreat was owned by the high-souled Upamanyu who was a descenda
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धवक-कुभकदम्बनारिकेलैः  
+धवककुभकदम्बनारिकेलैः  
 कुर-बककेतक-जम्बु–पाटलाभिः ।  
 वट-वरुणक-वत् सनाभबिल्वैः  
 सरल-कपित्थ-प्रियालसाल-तालैः ॥ ४६ ॥  

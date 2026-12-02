@@ -693,7 +693,7 @@ Behold, now I defeat the multitudinous host of the Kurus like a tempest scatteri
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानहं रथनीडेभ्यः शरैः संनतपर्वभिः।  
-यत्तान्‌ सर्वानतिबलान्‌ योत्स्य-मानानवस्थितान् ।  
+यत्तान्‌ सर्वानतिबलान्‌ योत्स्यमानानवस्थितान् ।  
 एकः संकालयिष्यामि वज्रपाणिरिवासुरान् ॥ ३० ॥
 </details>
 
@@ -1033,7 +1033,7 @@ And at this, Dussaha, supported by Vivingsati, covered Arjuna with a cloud of sh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावुभौ गार्ध्रपत्राभ्यां निशिताभ्यां धनंजयः।  
-विद्ध्‌वा युगपदव्यग्रस्तयोर् वाहान-सूदयत् ॥ ४४ ॥
+विद्ध्‌वा युगपदव्यग्रस्तयोर्वाहानसूदयत् ॥ ४४ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

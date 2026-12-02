@@ -1667,7 +1667,7 @@ Seeing himself yielding to such influences, the Rishi made a vigorous effort and
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तत्रापश्यज्-जरा-युक्तामरजो ऽम्बर-धारिणीम् ॥ ७१ ॥  
+तत्रापश्यज्जरायुक्तामरजोऽम्बरधारिणीम् ॥ ७१ ॥  
 वृद्धां पर्यङ्कमासीनां सर्वाभरणभूषिताम् ।
 </details>
 

@@ -1171,7 +1171,7 @@ Then the moon, that delighter of eye and lord of lilies, of hue white as the che
 दश-शताक्षककुब्दरि-निःसृतः  
 किरणकेसर-भासुर-पिञ्जरः ।  
 तिमिरवारण–यूथ-विदारणः  
-समुदियाद् उदया-चलकेसरी ॥ ४७ ॥
+समुदियादुदयाचलकेसरी ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

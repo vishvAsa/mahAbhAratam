@@ -823,7 +823,7 @@ Sikhandin, however, approaching Drona that foremost of all wielders of weapons, 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथैव पाण्डवा राजन् पुरस्कृत्य धनंजयम्।  
-भीष्मम् एवाभ्य-वर्तन्त जये कृत्वा दृढ़ां मतिम् ॥ ३३ ॥
+भीष्ममेवाभ्यवर्तन्त जये कृत्वा दृढ़ां मतिम् ॥ ३३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

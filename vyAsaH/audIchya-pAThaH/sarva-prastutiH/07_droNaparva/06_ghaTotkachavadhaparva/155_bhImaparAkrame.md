@@ -273,7 +273,7 @@ While those combatants became cheerless and were being ground by the Pandavas, w
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रहृष्टांश् चाप्युदग्रांश् च संतुष्टांश्चैव पाण्डवान् ।  
-शंस-सीहा-प्रहृष्टांश् च विभ्रष्टांश्चैव मामकान् ॥ ११ ॥
+शंससीहाप्रहृष्टांश्च विभ्रष्टांश्चैव मामकान् ॥ ११ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

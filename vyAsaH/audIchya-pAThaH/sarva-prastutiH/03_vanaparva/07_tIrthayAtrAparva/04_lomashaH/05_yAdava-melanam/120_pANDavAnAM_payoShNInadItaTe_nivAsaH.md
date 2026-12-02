@@ -520,7 +520,7 @@ Who is there that would be able to go forward to the car of Samva, who is great 
 किं नाम लोकेष्वविषह्यमस्ति  
 कृष्णस्य सर्वेषु सदेवकेषु ।  
 आत्तायुधस्योत्तम-बाण-पाणे-  
-श्चक्र-ायुधस्याप्रतिमस्य युद्धे ॥ १७ ॥
+श्चक्रायुधस्याप्रतिमस्य युद्धे ॥ १७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

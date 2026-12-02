@@ -255,7 +255,7 @@ It is seen that a person, in consequence of the acts performed by him, obtains r
 
 यथा प्रदीप्तः पुरतः प्रदीपः  
 प्रकाशमन्यस्य करोति दीप्यन् ।  
-तथेह पञ्चेन्द्रिय-दीप-वृक्षा  
+तथेह पञ्चेन्द्रियदीपवृक्षा  
 ज्ञानप्रदीप्ताः परवन्त एव ॥ ९ ॥
 </details>
 

@@ -130,7 +130,7 @@ Placing themselves under Vritra and arming themselves with diverse weapons they 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो वृत्रवधे यत्नमकुर्वंस्त्रि-दशाः पुरा।  
+ततो वृत्रवधे यत्नमकुर्वंस्त्रिदशाः पुरा।  
 पुरंदरं पुरस्कृत्य ब्रह्माणमुपतस्थिरे ॥ ५ ॥
 </details>
 

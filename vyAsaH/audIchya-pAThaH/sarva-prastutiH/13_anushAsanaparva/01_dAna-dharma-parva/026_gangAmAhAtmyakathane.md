@@ -1932,7 +1932,7 @@ Those men of tranquil souls that have cast off their bodies in the waters of Gan
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तद्भावस्तद्‌गत-मनास् तन्-निष्ठस् तत्-परायणः ।  
+तद्भावस्तद्‌गतमनास्तन्निष्ठस्तत्परायणः ।  
 गङ्गां योऽनुगतो भक्त्या स तस्याः प्रियतां व्रजेत् ॥ ७८ ॥
 </details>
 

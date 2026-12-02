@@ -1454,7 +1454,7 @@ And is it well with the beasts and birds of this asylum?
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वल्क-लाजिन-संवीतैर् मुनिभिः संयतेन्द्रियैः ।  
+वल्कलाजिनसंवीतैर्मुनिभिः संयतेन्द्रियैः ।  
 तापसाध्युषितं रम्यं ददर्शाश्रम-मण्डलम् ॥ ६४ ॥
 </details>
 

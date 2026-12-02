@@ -999,7 +999,7 @@ Vaisampayana continued,--"King Yudhishthira the just having said this unto Vidur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समृद्धनरनागाश्वं सपताकरथध्वजम् ॥  
-समृद्ध-रथ-निस्त्रिंशं पत्तिभिर् घोषित-स्वनम् ।
+समृद्ध-रथ-निस्त्रिंशं पत्तिभिर्घोषितस्वनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

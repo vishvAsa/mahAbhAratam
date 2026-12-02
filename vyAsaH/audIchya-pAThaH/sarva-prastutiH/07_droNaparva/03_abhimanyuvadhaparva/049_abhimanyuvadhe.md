@@ -284,7 +284,7 @@ Then those cousins, those two heroes, with upraised maces, began to strike each 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तावन्योन्यं गदाग्राभ्यामाहत्य पतितौ क्षितौ ॥ ११ ॥  
-इन्द्र-ध्वजा-विवोत्सृष्टौ रणमध्ये परंतपौ ।
+इन्द्रध्वजाविवोत्सृष्टौ रणमध्ये परंतपौ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

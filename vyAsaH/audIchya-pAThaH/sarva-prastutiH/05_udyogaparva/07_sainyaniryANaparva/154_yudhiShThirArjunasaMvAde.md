@@ -296,7 +296,7 @@ Neither Bhishma nor Drona said anything on that subject.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शकुनिः सौबलश्चैव कर्णदुःशासनावपि ।  
-त्वय्य-युक्तान्यभाषन्त मूढा मूढममर्षणम् ॥ १२ ॥
+त्वय्ययुक्तान्यभाषन्त मूढा मूढममर्षणम् ॥ १२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

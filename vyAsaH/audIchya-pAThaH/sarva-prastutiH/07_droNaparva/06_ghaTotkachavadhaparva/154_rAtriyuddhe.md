@@ -335,7 +335,7 @@ And the sons of Draupadi, and the Rakshasa Ghatotkacha, accompanied by their for
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रभद्रकाश्च पञ्चालाः षट्सहस्राः प्रहारिणः ॥ १३ ॥  
-द्रोणम् एवाभ्य-वर्तन्त पुरस्कृत्य शिखण्डिनम् ।
+द्रोणमेवाभ्यवर्तन्त पुरस्कृत्य शिखण्डिनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -803,7 +803,7 @@ The Bharata host then, adorned with gems and gold (and abounding with darts and 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गोमायुबलसंघुष्टा शक्तिध्वजसमाकुला ॥ २९ ॥  
-वारणाभिरुता घोरा क्ष्वेडितोत्क्रुष्ट-नादिता ।
+वारणाभिरुता घोरा क्ष्वेडितोत्क्रुष्टनादिता ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

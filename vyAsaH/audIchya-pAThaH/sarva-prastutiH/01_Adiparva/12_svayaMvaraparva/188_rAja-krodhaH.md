@@ -376,7 +376,7 @@ And Drupada beholding those monarchs all at once rushing towards him in anger wi
 ततः समुत्पेतुर् उदायुधास् ते  
 महीक्षितो बद्धगोधाङ्‌गुलित्राः ।  
 जिघांसमानाः कुरुराजपुत्रा-  
-वमर्षयन्तो ऽर्जुन-भीमसेनौ ॥ १५ ॥
+वमर्षयन्तोऽर्जुनभीमसेनौ ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

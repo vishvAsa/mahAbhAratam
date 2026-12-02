@@ -1155,7 +1155,7 @@ Brahmanas conversant with Richs praise thee by uttering Richs, regarding thee as
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रात्र्यहः-श्रोत्र-नयनः पक्षमासशिरोभुजः ।  
-ऋतुवीर्यस्तपोधैर्यो ह्यब्द-गुह्योर् उपादवान् ॥ ५० ॥
+ऋतुवीर्यस्तपोधैर्यो ह्यब्दगुह्योरुपादवान् ॥ ५० ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

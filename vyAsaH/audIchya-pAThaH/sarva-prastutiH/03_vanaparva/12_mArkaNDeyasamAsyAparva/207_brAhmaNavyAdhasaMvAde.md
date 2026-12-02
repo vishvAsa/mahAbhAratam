@@ -2073,7 +2073,7 @@ Our mental faculties have their proper play when their foundation is laid in tru
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सत्यमेव गरीयस्तु शिष्टाचारनिषेवितम् ।  
-आचारश्च सतां धर्मः संतश् चाचार-लक्षणाः ॥ ७५ ॥
+आचारश्च सतां धर्मः संतश्चाचारलक्षणाः ॥ ७५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

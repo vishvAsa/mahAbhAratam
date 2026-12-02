@@ -334,7 +334,7 @@ Through thy truthfulness, O monarch, Takshaka has with difficulty escaped a pain
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राप्तः सुविपुलो धर्मः श्रुत्वा पापविनाशनम्।  
-विमुक्तो हृदय-ग्रन्थि-रुदार-जन-दर्शनात् ॥ १५ ॥
+विमुक्तो हृदयग्रन्थिरुदारजनदर्शनात् ॥ १५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

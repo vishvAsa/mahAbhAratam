@@ -1031,7 +1031,7 @@ Over the felicity of Emancipation also, the felicity, viz., which is awakened by
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतदाहुः समाहारं क्षेत्र-मध्यात्म-चिन्तकाः ।  
+एतदाहुः समाहारं क्षेत्रमध्यात्मचिन्तकाः ।  
 स्थितो मनसि यो भावः स वै क्षेत्रज्ञ उच्यते॥४०॥
 </details>
 

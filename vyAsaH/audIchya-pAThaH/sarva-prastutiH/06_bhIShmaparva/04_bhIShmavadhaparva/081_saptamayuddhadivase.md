@@ -439,7 +439,7 @@ Then, O Bharata, loud were the shouts uttered by thy sons and deafening the clat
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्मेण धार्तराष्ट्राणां व्यूढः प्रत्यङ्‌मुखो युधि।  
-मण्डलः स महाव्यूहो दुर्भेद्यो ऽमित्र-घातनः ॥ २१ ॥
+मण्डलः स महाव्यूहो दुर्भेद्योऽमित्रघातनः ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

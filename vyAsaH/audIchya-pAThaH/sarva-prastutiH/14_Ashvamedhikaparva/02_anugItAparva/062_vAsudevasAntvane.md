@@ -382,7 +382,7 @@ Therefore, O foremost one of Kuru's race, cast off this grief, O mower of foes. 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विबुधानां गतो लोकान-क्षयानात्म-निर्जितान् ।  
+विबुधानां गतो लोकानक्षयानात्मनिर्जितान् ।  
 न स शोच्यस्त्वया वीरो न चान्यैः कुरुभिस्तथा ॥ १७ ॥
 </details>
 

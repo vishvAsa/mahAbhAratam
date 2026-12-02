@@ -254,7 +254,7 @@ The latter pierced Abhimanyu with sixty shafts of golden wings and addressing hi
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमय-स्मय-वर्माणमिषुणा दूरपातिना ।  
+तमयस्मयवर्माणमिषुणा दूरपातिना ।  
 विव्याध हृदि सौभद्रः स पपात व्यसुः क्षितौ ॥ १० ॥
 </details>
 

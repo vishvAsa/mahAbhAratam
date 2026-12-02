@@ -1129,7 +1129,7 @@ One should attend every day to one's fire. One should every day give alms.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वर्जयेद् दन्तकाष्ठानि वर्जनीयानि नित्यशः ॥ ४४ ॥  
-भक्षयेच् छास्त्र-दृष्टानि पर्वस्वपि विवर्जयेत् ।
+भक्षयेच्छास्त्रदृष्टानि पर्वस्वपि विवर्जयेत् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

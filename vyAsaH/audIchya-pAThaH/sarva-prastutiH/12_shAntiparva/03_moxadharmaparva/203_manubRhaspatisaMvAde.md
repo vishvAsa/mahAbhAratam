@@ -488,7 +488,7 @@ These phenomena, however, appertain to the gross form of that luminary. The like
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा चन्द्रार्कसंयुक्तं तमस्तदुपलभ्यते ।  
-तद्वच् छरीर-संयुक्तः शरीरीत्युपलभ्यते ॥ २१ ॥
+तद्वच्छरीरसंयुक्तः शरीरीत्युपलभ्यते ॥ २१ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -513,7 +513,7 @@ After the same manner, notwithstanding the changes represented by birth, growth 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा चन्द्रार्कनिर्मुक्तः स राहुर्नोपलभ्यते।  
-तद्वच् छरीर-निर्मुक्तः शरीरी नोपलभ्यते ॥ २२ ॥
+तद्वच्छरीरनिर्मुक्तः शरीरी नोपलभ्यते ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -538,7 +538,7 @@ Rahu becomes visible only when it exists with the sun or the moon. Similarly, th
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा चन्द्रो ह्यमावास्यां नक्षत्रैर्युज्यते गतः।  
-तद्वच् छरीर-निर्मुक्तः फलैर्युज्यति कर्मणः ॥ २३ ॥
+तद्वच्छरीरनिर्मुक्तः फलैर्युज्यति कर्मणः ॥ २३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

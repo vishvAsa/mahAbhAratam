@@ -596,7 +596,7 @@ I am known among human beings and celestials by the name of Jishnu, because I am
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततः स पार्थं वैराटिरभ्यवादय-दन्तिकात्।  
+ततः स पार्थं वैराटिरभ्यवादयदन्तिकात्।  
 अहं भूमिंजयो नाम नाम्नाहमपि चोत्तरः ॥ २३ ॥
 </details>
 

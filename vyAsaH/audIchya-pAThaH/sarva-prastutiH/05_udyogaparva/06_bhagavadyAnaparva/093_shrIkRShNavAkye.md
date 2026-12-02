@@ -545,7 +545,7 @@ If without sacrificing the interests of the Pandavas I can bring about peace amo
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि वाचं भाषमाणस्य काव्यां  
-धर्मासमामर्थ-वतीम-हिंस्राम् ।  
+धर्मासमामर्थवतीमहिंस्राम् ।  
 अवेक्षेरन् धार्तराष्ट्राः शमार्थं  
 मां च प्राप्तं कुरवः पूजयेयुः ॥ २० ॥
 </details>

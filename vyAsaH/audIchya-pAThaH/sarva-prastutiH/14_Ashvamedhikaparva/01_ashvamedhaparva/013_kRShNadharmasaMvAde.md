@@ -299,7 +299,7 @@ Men do not look with approbation upon the conduct of those who are engrossed in 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भूयो भूयो जन्मनो ऽभ्यास-योगाद्  
+भूयो भूयोजन्मनोऽभ्यासयोगाद्  
 योगी योगं सारमार्गं विचिन्त्य।  
 दानं च वेदाध्ययनं तपश्च  
 काम्यानि कर्माणि च वैदिकानि ॥ १० ॥  

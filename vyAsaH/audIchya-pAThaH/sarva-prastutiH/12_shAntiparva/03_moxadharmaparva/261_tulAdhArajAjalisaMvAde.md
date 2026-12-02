@@ -1015,7 +1015,7 @@ He, then, bathed in a stream and poured libations on the sacred fire, and paid h
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सो ऽमर्ष-वशम् आपन्नस्तुलाधारदि-दृक्षया ।  
+सोऽमर्षवशमापन्नस्तुलाधारदिदृक्षया ।  
 पृथिवीमचरद् राजन् यत्र सायंगृहो मुनिः ॥ ४४ ॥
 </details>
 

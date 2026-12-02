@@ -853,7 +853,7 @@ And Ganga said, 'O tiger among men, that eighth son whom thou hadst some time be
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अलंकृतामाभरणैर् विरजो ऽम्बर-संवृताम् ।  
+अलंकृतामाभरणैर्विरजोऽम्बरसंवृताम् ।  
 दृष्टपूर्वामपि स तां नाभ्यजानात् स शान्तनुः ॥ ३२ ॥
 </details>
 
@@ -1615,7 +1615,7 @@ The Vedas which constitute the root of the Puranas and are regarded as authorita
 (चक्षुरेकं च पुत्रश्च अस्ति नास्ति च भारत।  
 चक्षुर्नाशे तनोर्नाशः पुत्रनाशे कुलक्षयः॥)  
 अग्निहोत्रं त्रयी-विद्या-संतानम् अपि चाक्षयम् ॥ ६७ ॥  
-सर्वाण्य् एतान्य-पत्यस्य कलां नार्हन्ति षोडशीम्।
+सर्वाण्येतान्यपत्यस्य कलां नार्हन्ति षोडशीम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

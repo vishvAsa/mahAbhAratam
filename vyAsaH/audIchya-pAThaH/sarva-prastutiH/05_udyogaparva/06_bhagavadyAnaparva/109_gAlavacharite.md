@@ -236,7 +236,7 @@ This region, O best of the twice-born, is the goal of the acts of the dead. It i
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैर्ऋतानां सहस्राणि बहून्यत्र द्विजर्षभ।  
-सृष्टानि प्रतिकूलानि द्रष्ट-व्यान्य-कृतात्मभिः ॥ ८ ॥
+सृष्टानि प्रतिकूलानि द्रष्टव्यान्यकृतात्मभिः ॥ ८ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

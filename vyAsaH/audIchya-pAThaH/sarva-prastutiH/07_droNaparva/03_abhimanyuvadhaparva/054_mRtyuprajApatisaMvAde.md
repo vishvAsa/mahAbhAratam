@@ -1240,7 +1240,7 @@ Repairing to heaven, the son of thy body is passing his days in perpetual happin
 वायुर्भीमो भीमनादो महौजा  
 भेत्ता देहान् प्राणिनां सर्वगोऽसौ।  
 नो वाऽऽवृतिं नैव वृत्तिं कदाचित्  
-प्राप्नोत्युग्रो ऽनन्त-तेजो-विशिष्टः ॥ ४७ ॥
+प्राप्नोत्युग्रोऽनन्ततेजोविशिष्टः ॥ ४७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

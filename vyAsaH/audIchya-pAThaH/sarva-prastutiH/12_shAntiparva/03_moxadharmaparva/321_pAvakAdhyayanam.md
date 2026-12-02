@@ -972,7 +972,7 @@ It behoves thee not, that thus disguisest thyself, to conceal from me what thy o
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुरा समूलबान्धवं प्रभुर्हरत्यदुःख-वित् ।  
+पुरा समूलबान्धवं प्रभुर्हरत्यदुःखवित् ।  
 तवेह जीवितं यमो न चास्ति तस्य वारकः ॥ ३६ ॥
 </details>
 

@@ -1411,7 +1411,7 @@ The latter's elephant then frightened the steeds of advancing Bhima by drenching
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस्तमभ्ययात् तूर्णं रुचि-पर्वाऽऽकृतीसुतः ॥ ५१ ॥  
-समघ्नञ्छरवर्षेण रथस्थो ऽन्तक-संनिभः ।
+समघ्नञ्छरवर्षेण रथस्थोऽन्तकसंनिभः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

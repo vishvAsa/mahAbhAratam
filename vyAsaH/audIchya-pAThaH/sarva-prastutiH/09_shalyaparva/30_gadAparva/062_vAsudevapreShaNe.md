@@ -589,7 +589,7 @@ Thus addressed by Krishna, King Yudhishthira the just, with hair standing on end
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रमुक्तं द्रोणकर्णाभ्यां ब्रह्मास्त्र-मरिमर्दन ॥ २८ ॥  
+प्रमुक्तं द्रोणकर्णाभ्यां ब्रह्मास्त्रमरिमर्दन ॥ २८ ॥  
 कस्त्वदन्यः सहेत् साक्षादपि वज्री पुरंदरः।
 </details>
 

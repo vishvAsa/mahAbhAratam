@@ -698,7 +698,7 @@ In days of old, Vishnu, by acting according to Kshatriya duties, forcibly suppre
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यदि ह्यसौ भगवान् नाहनिष्यद्  
-रिपून् सर्वान-सुरान-प्रमेयः ।  
+रिपून् सर्वानसुरानप्रमेयः ।  
 न ब्राह्मणा न च लोकादिकर्ता  
 नायं धर्मो नादिधर्मोऽभविष्यत् ॥ २४ ॥
 </details>

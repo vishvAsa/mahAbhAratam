@@ -1892,7 +1892,7 @@ The king of beasts affectionately embraced him again and again.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुज्ञाप्य मृगेन्द्रं तु गोमायुर् नीतिशास्त्र-वित्।  
+अनुज्ञाप्य मृगेन्द्रं तु गोमायुर्नीतिशास्त्रवित्।  
 तेनामर्षेण संतप्तः प्रायमासितुमैच्छत ॥ ७३ ॥
 </details>
 

@@ -250,7 +250,7 @@ Virata and Drupada whom I had waged hostilities with, obedient to Vasudeva, both
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भविता विग्रहः सोऽयं तुमुलो लोमहर्षणः।  
-तस्मात् सांग्रामिकं सर्वं कारय-ध्वमतन्द्रिताः ॥ १३ ॥
+तस्मात् सांग्रामिकं सर्वं कारयध्वमतन्द्रिताः ॥ १३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

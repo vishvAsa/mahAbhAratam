@@ -626,7 +626,7 @@ And on its bank sported the Chakravaka, and waves of milkwhite foam. And there s
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुण्य-स्वाध्याय-संघुष्टां पुलिनैरुपशोभिताम् ।  
-मत्त-वारण-शार्दूल-भुज-गेन्द्र-निषेविताम् ॥ २६ ॥
+मत्तवारणशार्दूलभुजगेन्द्रनिषेविताम् ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

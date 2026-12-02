@@ -555,7 +555,7 @@ Adorned with crowns, garlands, bracelets, and other ornaments, endued with might
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हाहाकृतं तद् धनुषा दृढेन  
-विस्रस्त-हाराङ्ग–चक्र-वालम् ।  
+विस्रस्तहाराङ्गचक्रवालम् ।  
 कृष्णानिमित्तं विनिवृत्तकामं  
 राज्ञां तदा मण्डलमार्तमासीत् ॥ २० ॥
 </details>

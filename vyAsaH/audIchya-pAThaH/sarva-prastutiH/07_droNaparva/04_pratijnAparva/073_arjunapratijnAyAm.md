@@ -1096,7 +1096,7 @@ If he enters the abode of the nether region, or ascends the firmament, or repair
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स पाञ्चजन्यो ऽच्युत-वक्त्र-वायुना  
+स पाञ्चजन्योऽच्युतवक्त्रवायुना  
 भृशं सुपूर्णोदर-निःसृत-ध्वनिः ।  
 जगत् सपाताल-वियद्-दिगीश्वरं  
 प्रकम्पयामास युगात्यये यथा ॥ ५२ ॥

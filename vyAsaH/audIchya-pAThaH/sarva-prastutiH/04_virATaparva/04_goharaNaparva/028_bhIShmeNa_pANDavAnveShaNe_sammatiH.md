@@ -671,7 +671,7 @@ Indeed, in the country where the sons of Pandu may have taken up their abode dur
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवतातिथिपूजासु सर्वभावानुरागवान् ।  
-इष्टदानो महोत्साहः स्वस्व-धर्म-परायणः ॥ २७ ॥
+इष्टदानो महोत्साहः स्वस्वधर्मपरायणः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

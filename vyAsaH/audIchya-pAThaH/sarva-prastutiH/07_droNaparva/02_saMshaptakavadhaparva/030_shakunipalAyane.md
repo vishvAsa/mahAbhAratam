@@ -652,7 +652,7 @@ These diverse illusions, repeatedly created by Sauvala, Arjuna destroyed speedil
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदा हतासु मायासु त्रस्तो ऽर्जुन-शराहतः ॥ २७ ॥  
+तदा हतासु मायासु त्रस्तोऽर्जुनशराहतः ॥ २७ ॥  
 अपायाज्जवनैरश्वैः शकुनिः प्राकृतो यथा।
 </details>
 

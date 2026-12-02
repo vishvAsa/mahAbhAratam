@@ -134,7 +134,7 @@ Thus pierced on the forehead with those straight shafts, Yuyudhana, O king, look
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततोऽस्य बाणान-परानिन्द्राश-निसमस्वनान् ।  
+ततोऽस्य बाणानपरानिन्द्राशनिसमस्वनान् ।  
 भारद्वाजो ऽन्तरप्रेक्षी प्रेषयामास संयुगे ॥ ५ ॥
 </details>
 

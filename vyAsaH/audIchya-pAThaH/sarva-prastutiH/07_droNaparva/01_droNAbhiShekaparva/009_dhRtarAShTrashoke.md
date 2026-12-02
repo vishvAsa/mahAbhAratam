@@ -621,7 +621,7 @@ Or, did king Yudhishthira the just, with his younger brothers, and having the pr
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नूनमावारयत् पार्थो रथिनो ऽन्यान-जिह्मगैः ॥ २५ ॥  
+नूनमावारयत् पार्थो रथिनोऽन्यानजिह्मगैः ॥ २५ ॥  
 ततो द्रोणं समारोहत् पार्षतः पापकर्मकृत्।
 </details>
 
@@ -694,7 +694,7 @@ I do not see any other warrior, save the fierce Dhrishtadyumna protected by Arju
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तैर्वृतः सर्वतः शूरः पाञ्चाल्या-पसदस् ततः ॥ २७ ॥  
-केकयैश् चेदिका-रूषैर् मत्स्यैर् अन्यैश् च भूमिपैः ।  
+केकयैश्चेदिकारूषैर्मत्स्यैरन्यैश्च भूमिपैः ।  
 व्याकुलीकृतमाचार्यं पिपीलैरुरगं यथा ॥ २८ ॥  
 कर्मण्यसुकरे सक्तं जघानेति मतिर्मम।
 </details>

@@ -573,7 +573,7 @@ And so ends the thirty-fourth section in the Astika Parva of the Adi Parva.
 ततः सुपर्णः परमप्रहर्षवान्  
 विहृत्य मात्रा सह तत्र कानने।  
 भुजङ्गभक्षः परमार्चितः खगै-  
-रहीन-कीर्तिर् विनतामनन्दयत् ॥ २५ ॥
+रहीनकीर्तिर्विनतामनन्दयत् ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

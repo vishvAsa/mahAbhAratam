@@ -575,7 +575,7 @@ Thou also followest in the wake of this wicked wretch of sinful surroundings, wh
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पापस्यास्य नृशंसस्य त्यक्तधर्मस्य दुर्मतेः।  
-नोत्सहे ऽनर्थ-संयुक्ताः श्रोतुं वाचः कथंचन ॥ २२ ॥
+नोत्सहेऽनर्थसंयुक्ताः श्रोतुं वाचः कथंचन ॥ २२ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

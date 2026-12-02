@@ -803,7 +803,7 @@ And on it floated countless bodies of warriors destitute of life.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ततो रथवरान् राजन्नत्यतिक्राम-दर्जुनः ॥ ४० ॥  
+ततो रथवरान् राजन्नत्यतिक्रामदर्जुनः ॥ ४० ॥  
 मध्यंदिनगतं सूर्यं प्रतपन्तमिवाम्बरे ।  
 न शेकुः सर्वभूतानि पाण्डवं प्रतिवीक्षितुम् ॥ ४१ ॥
 </details>

@@ -579,7 +579,7 @@ And excellent shields decked with golden stars and possessed of solar effulgence
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-गजौघ-वेगोद्धत-सादितानां  
+गजौघवेगोद्धतसादितानां  
 श्रुत्वा विषेदुः सहसा मनुष्याः।  
 आर्तस्वनं सादिपदातियूनां  
 विषाण-गात्रावर-ताडितानाम् ॥ १९ ॥

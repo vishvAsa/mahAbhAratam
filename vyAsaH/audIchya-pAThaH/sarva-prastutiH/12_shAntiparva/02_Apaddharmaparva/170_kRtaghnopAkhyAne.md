@@ -314,7 +314,7 @@ Thou shalt succeed, O foremost of Brahmanas, and shalt return home with properly
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-चतुर्विधा ह्यर्थ-सिद्धिर् बृहस्पतिमतं यथा ।  
+चतुर्विधा ह्यर्थसिद्धिर्बृहस्पतिमतं यथा ।  
 पारम्पर्यं तथा दैवं काम्यं मैत्रमिति प्रभो ॥ १२ ॥
 </details>
 

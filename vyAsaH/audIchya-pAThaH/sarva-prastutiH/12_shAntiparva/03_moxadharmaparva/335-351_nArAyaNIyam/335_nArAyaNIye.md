@@ -551,7 +551,7 @@ Only that deity with whom they were propitiated could behold them.
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तस्य नारायणे भक्तिं वहतो ऽमित्र-कर्षिणः।  
+तस्य नारायणे भक्तिं वहतोऽमित्रकर्षिणः।  
 एकशय्यासनं देवो दत्तवान् देवराट् स्वयम् ॥ २२ ॥
 </details>
 

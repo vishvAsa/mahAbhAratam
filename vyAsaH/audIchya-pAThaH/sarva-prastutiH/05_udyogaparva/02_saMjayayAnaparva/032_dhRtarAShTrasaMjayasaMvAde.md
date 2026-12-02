@@ -652,7 +652,7 @@ Even like doll pulled this way and that by threads, man (in this world) moveth, 
 
 अजातशत्रुस्तु विहाय पापं  
 जीर्णां त्वचं सर्प इवासमर्थाम्।  
-विरोचते ऽहार्य-वृत्तेन वीरो  
+विरोचतेऽहार्यवृत्तेन वीरो  
 युधिष्ठिरस्त्वयि पापं विसृज्य ॥ १५ ॥
 </details>
 

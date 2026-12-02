@@ -456,7 +456,7 @@ The proud Vrishni heroes, of eyes red with wine, as soon as they heard of it, ro
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किमिदं कुरुथा-प्रज्ञास्तूष्णींभूते जनार्दने ।  
+किमिदं कुरुथाप्रज्ञास्तूष्णींभूते जनार्दने ।  
 अस्य भावमविज्ञाय संक्रुद्धा मोघगर्जिताः ॥ २१ ॥
 </details>
 

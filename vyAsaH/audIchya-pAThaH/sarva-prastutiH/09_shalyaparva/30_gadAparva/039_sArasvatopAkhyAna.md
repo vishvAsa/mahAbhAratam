@@ -351,7 +351,7 @@ Afflicted with great pain and with putrid matter flowing from his thigh, he went
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स तु शुश्राव विप्रेन्द्र मुनीनां वचनं महत्।  
-सरस्वत्यास्तीर्थ-वरं ख्यातमौशनसं तदा ॥ १६ ॥  
+सरस्वत्यास्तीर्थवरं ख्यातमौशनसं तदा ॥ १६ ॥  
 सर्वपापप्रशमनं सिद्धि-क्षेत्रम् अनुत्तमम् ।
 </details>
 

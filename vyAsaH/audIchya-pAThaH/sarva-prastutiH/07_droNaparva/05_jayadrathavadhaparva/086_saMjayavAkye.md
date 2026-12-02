@@ -154,7 +154,7 @@ If, again, when time for battle came, hadst thou restrained both the parties inf
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दुर्योधनं चाविधेयं बध्नीतेति पुरा यदि।  
-कुरून-चोदयिष्यस्त्वं न त्वां व्यसनमाव्रजेत् ॥ ६ ॥
+कुरूनचोदयिष्यस्त्वं न त्वां व्यसनमाव्रजेत् ॥ ६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

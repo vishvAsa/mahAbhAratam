@@ -901,7 +901,7 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उपेक्षिता हि नश्येयुर् गोमिनो ऽरण्य-वासिनः ।  
+उपेक्षिता हि नश्येयुर्गोमिनोऽरण्यवासिनः ।  
 तस्मात् तेषु विशेषेण मृदुपूर्वं समाचरेत् ॥ ३६ ॥
 </details>
 

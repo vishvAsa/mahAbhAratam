@@ -1020,7 +1020,7 @@ Let Yayati and Nahusha, and Dhundhumara, and Bhagiratha, and the other royal sag
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वस्ति तेऽस्त्वेकपादेभ्यो बहुपादेभ्य एव च।  
-स्वस्त्य्-अस्त्व-पादकेभ्यश् च नित्यं तव महारणे ॥ ४३ ॥
+स्वस्त्यस्त्वपादकेभ्यश्च नित्यं तव महारणे ॥ ४३ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>

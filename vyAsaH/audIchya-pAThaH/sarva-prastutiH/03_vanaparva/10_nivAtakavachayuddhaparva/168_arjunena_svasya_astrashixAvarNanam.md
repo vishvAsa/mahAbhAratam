@@ -198,7 +198,7 @@ And in my vicinity on the base of the Himalaya mountain fresh, fragrant and fair
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वादित्राणि च दिव्यानि सुघोराणि समन्ततः।  
-स्तुतयश् चेन्द्र-संयुक्ता अश्रूयन्त मनोहराः ॥ ९ ॥
+स्तुतयश्चेन्द्रसंयुक्ता अश्रूयन्त मनोहराः ॥ ९ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
