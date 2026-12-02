@@ -563,7 +563,7 @@ And the Rakshasa who burnt with desire upon seeing her, became very much delight
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-अथाग्निशरणेऽपश्यत् इत्यत्र अग्निशरणे अग्यागारे । ऽशरणं गृहरक्षित्रोःऽ इत्यमरः ।
+अथाग्निशरणेऽपश्यत् इत्यत्र अग्निशरणे अग्यागारे । ‘शरणं गृहरक्षित्रोः’ इत्यमरः ।
 </details>
 </details>
 

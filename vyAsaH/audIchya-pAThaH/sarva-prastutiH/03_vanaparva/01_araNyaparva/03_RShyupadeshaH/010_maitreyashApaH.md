@@ -455,7 +455,7 @@ And, O exalted one, many Munis had come there to behold the high-souled Yudhisht
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-ऽयुक्त्तमौपयिकं लभ्यम्ऽ इत्यभिधानात् औपयिकं युक्तम् ।
+‘युक्त्तमौपयिकं लभ्यम्’ इत्यभिधानात् औपयिकं युक्तम् ।
 </details>
 </details>
 

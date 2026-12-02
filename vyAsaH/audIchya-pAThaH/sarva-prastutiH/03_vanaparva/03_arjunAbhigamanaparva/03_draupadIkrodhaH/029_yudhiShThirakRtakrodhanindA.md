@@ -156,7 +156,7 @@ How can one like us indulge in it then? O daughter of Drupada, reflecting upon a
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-ऽश्रेयाञ्श्रेष्ठः पुष्कलः स्यात्ऽ इत्यभिधानात् श्रेयः श्रेष्ठान् ।
+‘श्रेयाञ्श्रेष्ठः पुष्कलः स्यात्’ इत्यभिधानात् श्रेयः श्रेष्ठान् ।
 </details>
 </details>
 

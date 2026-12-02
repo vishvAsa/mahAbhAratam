@@ -345,7 +345,7 @@ Behaviour such as this is reputable and productive of prosperity; and while it i
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-चण्डाश्च शौण्डा इत्यत्र ऽशुण्डापानं मदस्थानम्ऽ इत्यभिधानात् शौण्डाः मद्यपायिन्यः ।
+चण्डाश्च शौण्डा इत्यत्र ‘शुण्डापानं मदस्थानम्’ इत्यभिधानात् शौण्डाः मद्यपायिन्यः ।
 </details>
 </details>
 

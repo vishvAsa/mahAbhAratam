@@ -2410,7 +2410,7 @@ Besides, the eating of unclean food, when unaccompanied by slaughter and decepti
 उपादाने खादने चास्ति दोषः  
 कार्यात्यये नित्यमत्रापवादः ।  
 यस्मिन् हिंसा नानृतं वाच्यलेशो-  
-ऽभक्ष्यक्रिया यत्र न तद्‌गरीयः ॥ ८८ ॥
+‘भक्ष्यक्रिया यत्र न तद्‌गरीयः ॥ ८८ ॥
 </details>
 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>

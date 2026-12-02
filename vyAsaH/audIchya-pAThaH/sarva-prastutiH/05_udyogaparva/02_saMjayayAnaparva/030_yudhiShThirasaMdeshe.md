@@ -1229,7 +1229,7 @@ Thou must tell them,--May your husbands be kindly and agreeable; may you be agre
 दास्यः स्युर्या ये च दासाः कुरूणां  
 तदाश्रया बहवः कुब्जखञ्जाः ।  
 आख्याय मां कुशलिनं स्म तेभ्यो-  
-ऽप्यनामयं परिपृच्छेर्जघन्यम् ॥ ३९ ॥
+‘प्यनामयं परिपृच्छेर्जघन्यम् ॥ ३९ ॥
 </details>
 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
@@ -1293,7 +1293,7 @@ may you be happy and have at your command the joys of life; may your looks be pr
 अन्धांश्च सर्वान् स्थविरांस्तथैव  
 हस्त्याजीवा बहवो येऽत्र सन्ति।  
 आख्याय मां कुशलिनं स्म तेभ्यो-  
-ऽप्यनामयं परिपृच्छेर्जघन्यम् ॥ ४१ ॥
+‘प्यनामयं परिपृच्छेर्जघन्यम् ॥ ४१ ॥
 </details>
 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>

@@ -467,7 +467,7 @@ And even as the libations were poured, Takshaka, with Purandara himself, anxious
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-हूयमाने तथा चैव इत्यत्र हूयमाने ऽआजुहावऽ इति प्रागुक्तत्वादाहूयमाने इत्यर्थः ।
+हूयमाने तथा चैव इत्यत्र हूयमाने ‘आजुहाव’ इति प्रागुक्तत्वादाहूयमाने इत्यर्थः ।
 </details>
 </details>
 

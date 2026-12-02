@@ -96,7 +96,7 @@ Therefore, O king, let Yudhishthira the son of Kunti be summoned. By throwing di
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-अक्षतः अक्षेषु विद्वान् इति सम्बन्धः । ऽपणोऽक्षेषु ग्लहेऽ इत्यभिधानात् ग्लहः पणबन्धनम् ।
+अक्षतः अक्षेषु विद्वान् इति सम्बन्धः । ‘पणोऽक्षेषु ग्लहे’ इत्यभिधानात् ग्लहः पणबन्धनम् ।
 </details>
 </details>
 

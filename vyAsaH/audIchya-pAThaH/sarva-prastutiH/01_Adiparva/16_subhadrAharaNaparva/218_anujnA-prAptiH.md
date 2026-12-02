@@ -216,7 +216,7 @@ The citizens, some on foot and some in excellent cars, with their wives and foll
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-ततो हलधरः क्षीब इत्यत्र क्षीबः मत्त‌ः । ऽमत्ते शौण्डोत्कटक्षीबाऽ इत्यमरः ।
+ततो हलधरः क्षीब इत्यत्र क्षीबः मत्त‌ः । ‘मत्ते शौण्डोत्कटक्षीबा’ इत्यमरः ।
 </details>
 </details>
 
@@ -304,7 +304,7 @@ And Akrura and Sarana and Gada, and Vabhru, and Nisatha, and Charudeshna, and Pr
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-गन्धर्वैश्च पृथक् पृथक् इत्यत्र गन्धर्वैः अश्वैः । ऽअर्वा गन्धर्वोऽश्वऽ इति हलः ।
+गन्धर्वैश्च पृथक् पृथक् इत्यत्र गन्धर्वैः अश्वैः । ‘अर्वा गन्धर्वोऽश्व’ इति हलः ।
 </details>
 </details>
 

@@ -657,7 +657,7 @@ Possessed of mighty resources, dreaded by all, having an army, and followed behi
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्राज्ञो वा पाण्डव युध्यमानो-  
-ऽधर्मज्ञो वा भूतिमथोऽभ्युपैति ।  
+‘धर्मज्ञो वा भूतिमथोऽभ्युपैति ।  
 प्रज्ञावान् वा बुध्यमानोऽपि धर्मं  
 संस्तम्भाद् वा सोऽपि भूतेरपैति ॥ २१ ॥
 </details>

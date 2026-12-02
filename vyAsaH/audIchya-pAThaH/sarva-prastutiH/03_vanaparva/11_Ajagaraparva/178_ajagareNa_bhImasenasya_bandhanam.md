@@ -271,7 +271,7 @@ And he beheld mountain streams with waters glistening like the lapis lazuli and 
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-मेघानामिव वागुरा इत्यत्र ऽवागुरा मृगबन्धनीऽ इत्यभिधानात् वागुराः बन्धनरज्ज्व इव स्थिताः ।
+मेघानामिव वागुरा इत्यत्र ‘वागुरा मृगबन्धनी’ इत्यभिधानात् वागुराः बन्धनरज्ज्व इव स्थिताः ।
 </details>
 </details>
 
@@ -607,7 +607,7 @@ And then being terrified, the snakes hid (themselves) in caves, but he, overtaki
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-स्फिजा तं क्षुधितो भृशम् इत्यत्र ऽस्त्रियां स्फिचौ कटिः प्रोथऽ इत्यभिधानात् स्फिजा कट्या तं भीमसेनम् ।
+स्फिजा तं क्षुधितो भृशम् इत्यत्र ‘स्त्रियां स्फिचौ कटिः प्रोथ’ इत्यभिधानात् स्फिजा कट्या तं भीमसेनम् ।
 </details>
 </details>
 

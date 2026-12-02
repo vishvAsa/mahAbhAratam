@@ -570,7 +570,7 @@ His mind, O Bharata, is always inclined to happiness and joy, and to such course
 
 परो धर्मात् पाण्डवस्यानृशंस्यं  
 धर्मः परो वित्तचयान्मतोऽस्य ।  
-सुखप्रिये धर्महीनेऽनपार्थेऽ-  
+सुखप्रिये धर्महीनेऽनपार्थे’-  
 नुरुध्यते भारत तस्य बुद्धिः ॥ १२ ॥
 </details>
 

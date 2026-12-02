@@ -3557,7 +3557,7 @@ Nor have I come here for partaking of the fare (provided in this Sacrifice).
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोदधिः सरस्वती वाग् बलमनलो-  
-ऽनिलःअहोरात्रं निमेषोन्मेषकर्म ॥ १५९ ॥
+‘निलःअहोरात्रं निमेषोन्मेषकर्म ॥ १५९ ॥
 </details>
 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>

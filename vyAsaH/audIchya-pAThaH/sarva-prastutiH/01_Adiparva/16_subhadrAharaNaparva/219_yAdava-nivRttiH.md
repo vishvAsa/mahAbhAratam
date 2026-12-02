@@ -420,7 +420,7 @@ And after they were seated in that court which was like unto a conclave of the c
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-तदाऽऽसीत्तुमुलं महान् इत्यत्र तुमुलः कोलाहलः । ऽकोलाहलः कलकलस्तुमुलो व्याकुलो रवऽ इति हलः ।
+तदाऽऽसीत्तुमुलं महान् इत्यत्र तुमुलः कोलाहलः । ‘कोलाहलः कलकलस्तुमुलो व्याकुलो रव’ इति हलः ।
 </details>
 </details>
 

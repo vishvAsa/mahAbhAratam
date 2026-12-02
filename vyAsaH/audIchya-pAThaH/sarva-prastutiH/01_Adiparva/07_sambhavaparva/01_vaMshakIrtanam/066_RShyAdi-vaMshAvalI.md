@@ -259,7 +259,7 @@ And the sons of Kratu, sacred as sacrifices, are the companions of Surya, (the V
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-पतङ्गसहचारिण इत्यत्र पतङ्गः सूर्यः । ऽपतङ्गौ पक्षिसूर्यौ चऽ इत्यमरः ।
+पतङ्गसहचारिण इत्यत्र पतङ्गः सूर्यः । ‘पतङ्गौ पक्षिसूर्यौ च’ इत्यमरः ।
 </details>
 </details>
 
@@ -898,7 +898,7 @@ And Tvashtri, of the form of Vadava (a mare), became the wife of Savitri. And sh
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-वडवारूपधारिणी इत्यत्र वडवा अश्वा । ऽवाम्यश्वा वडवाऽ इत्यमरः । असूयत असूत । स्वार्थिको णिच् ।
+वडवारूपधारिणी इत्यत्र वडवा अश्वा । ‘वाम्यश्वा वडवा’ इत्यमरः । असूयत असूत । स्वार्थिको णिच् ।
 </details>
 </details>
 

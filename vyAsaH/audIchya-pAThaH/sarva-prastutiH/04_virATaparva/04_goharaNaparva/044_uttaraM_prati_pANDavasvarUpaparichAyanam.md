@@ -423,7 +423,7 @@ I am called Swetavahana because when battling with the foe, white horses decked 
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-त्रिदिवस्येश्वरो दिव इत्यत्र ऽद्योदिवौ द्वे स्त्रियामभ्रम्ऽ इत्यभिधानात् दिवः अन्तरिक्षलोकस्य ।
+त्रिदिवस्येश्वरो दिव इत्यत्र ‘द्योदिवौ द्वे स्त्रियामभ्रम्’ इत्यभिधानात् दिवः अन्तरिक्षलोकस्य ।
 </details>
 </details>
 

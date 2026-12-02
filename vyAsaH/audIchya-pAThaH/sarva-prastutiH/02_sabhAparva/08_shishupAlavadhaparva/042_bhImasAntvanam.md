@@ -427,7 +427,7 @@ When Bhimasena began to grind his teeth in rage, the monarchs beheld his face re
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-महासेनमिव इत्यत्र ऽकार्तिकेयो महासेनऽ इत्यभिधानात् ईश्वरः षण्मुखमिव जग्राह ।
+महासेनमिव इत्यत्र ‘कार्तिकेयो महासेन’ इत्यभिधानात् ईश्वरः षण्मुखमिव जग्राह ।
 </details>
 </details>
 

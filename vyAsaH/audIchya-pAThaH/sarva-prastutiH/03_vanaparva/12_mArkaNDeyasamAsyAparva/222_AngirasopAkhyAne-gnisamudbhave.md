@@ -637,7 +637,7 @@ But on beholding the Rishi (Atharvan), he again sought his watery refuse. At thi
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-एष त्वजनयद्धिष्ण्यान् इत्यत्र ऽधिष्ण्यमेको निवसनम्ऽ इति वचनात् ऋषीणां निवासभूतानाश्रमान् ।
+एष त्वजनयद्धिष्ण्यान् इत्यत्र ‘धिष्ण्यमेको निवसनम्’ इति वचनात् ऋषीणां निवासभूतानाश्रमान् ।
 </details>
 </details>
 

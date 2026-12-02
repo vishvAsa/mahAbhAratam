@@ -506,7 +506,7 @@ By those rites He worshipped His own self, and having finished the worship, disa
 असुरवधकरस्तपसां निधिः  
 सुमहतां यशसां च भाजनम्।  
 मधुकैटभहा कृतधर्मविदां गतिदो-  
-ऽभयदो मखभागहरोऽस्तु शरणं स ते ॥ १९ ॥
+‘भयदो मखभागहरोऽस्तु शरणं स ते ॥ १९ ॥
 </details>
 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>

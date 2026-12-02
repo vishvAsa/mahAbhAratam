@@ -814,7 +814,7 @@ This is what we often hear. Indeed, how could this saying be true unless, as I t
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-ऽध्रुवं प्रशास्यतिऽ इति पाठे शिक्षां करिष्यति । ऽप्रहास्यतिऽ इति पाठे स्वराज्यं त्यजति ।
+‘ध्रुवं प्रशास्यति’ इति पाठे शिक्षां करिष्यति । ‘प्रहास्यति’ इति पाठे स्वराज्यं त्यजति ।
 </details>
 </details>
 

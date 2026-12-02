@@ -224,7 +224,7 @@ And burning in repentance, and overwhelmed with sorrow at the recollection of Vi
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-निकृतः ऽनिकृतः स्याद्विप्रकृतःऽ इत्यभिधानात् अपकृतः, निरस्त इति यावत् ।
+निकृतः ‘निकृतः स्याद्विप्रकृतः’ इत्यभिधानात् अपकृतः, निरस्त इति यावत् ।
 </details>
 </details>
 
@@ -279,7 +279,7 @@ And burning in repentance, and overwhelmed with sorrow at the recollection of Vi
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-व्यलीकं कृतपूर्वम् इत्यत्र ऽअलीकं त्वप्रियेऽनृतम्ऽ इत्यभिधानात् व्यलीकं अप्रियम् ।
+व्यलीकं कृतपूर्वम् इत्यत्र ‘अलीकं त्वप्रियेऽनृतम्’ इत्यभिधानात् व्यलीकं अप्रियम् ।
 </details>
 </details>
 
@@ -387,7 +387,7 @@ And approaching Yudhishthira, Sanjaya worshipped him duly and was received with 
 
 <details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
 
-शशंसागमने हेतुम् इत्यत्र आगमने हेतुं धृतराष्ट्रं पाण्डवदर्शनाख्यमहाफललभात् शशंस ऽशंस स्तुतौऽ इति धातोः अस्तौषीत् ।
+शशंसागमने हेतुम् इत्यत्र आगमने हेतुं धृतराष्ट्रं पाण्डवदर्शनाख्यमहाफललभात् शशंस ‘शंस स्तुतौ’ इति धातोः अस्तौषीत् ।
 </details>
 </details>
 
