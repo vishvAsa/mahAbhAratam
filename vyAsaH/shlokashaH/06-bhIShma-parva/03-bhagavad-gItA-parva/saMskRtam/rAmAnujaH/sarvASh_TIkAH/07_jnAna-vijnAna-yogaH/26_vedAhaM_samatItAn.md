@@ -2,19 +2,45 @@
 title = "26 वेदाहं समतीतानि"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥7.26॥**अतीतानि वर्तमानानि** अनागतानि **च** सर्वाणि **भूतान्य् अहं वेद** जानामि **मां तु वेद न कश्चन।** मया अनुसन्धीयमानेषु कालत्रयवर्तिषु भूतेषु माम् एवंविधं वासुदेवं सर्वसमाश्रयणीयतया अवतीर्णं विदित्वा माम् एव समाश्रयं न कश्चिद् उपलभ्यत इत्यर्थः। अतो ज्ञानी सुदर्लभ एव।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥7.26॥ अयं लोको नाभिजानातीत्येतावता वर्तमानमात्रपरत्वं नाशङ्कनीयं किन्तु त्रैकाल्यवर्तीन्यपि भूतानि न जानन्तीत्युच्यतेवेदाहम् इत्यादिना। अत्रअतीतानि इति पृथङ्निर्दिष्टत्वात् भूतानि इत्येतत्क्षेत्रज्ञपरम्। स्वस्य सर्वज्ञत्वमत्र किमर्थमुच्यते इत्यत्राहमयेति। तद्वेदनफलं हि तदेकसमाश्रयणमिति दर्शयितुम्मामेव समाश्रयन्नित्युक्तम्। परमप्रकृतेन सङ्गमयति अत इति।
-</details>
+॥7.26॥ **अतीतानि वर्तमानान्य्** अनागतानि **च** सर्वाणि **भूतान्य् अहं वेद** -- जानामि; **मां तु वेद न कश्चन।**
 
 <details><summary>आदिदेवानन्दः</summary>
 
-7.26 I know all being that have passed away, those that live now and those that will hereafter. But no one knows Me. Among the beings existing in the three-fold divisions of time whom I look after, no one understands Me as of the nature described and as Vasudeva incarnated to be a refuge for all. So no one resorts to Me. Therefore, the one who knows Me really (Jnanin) is extremely difficult to be found. Such is the meaning. So also:
+I know all being that have passed away, those that live now and those that will hereafter. But no one knows Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥7.26॥ "अयं लोको नाभिजानातीत्य् एतावता वर्तमान-मात्र-परत्वं नाशङ्कनीयं; किन्तु त्रैकाल्य-वर्तीन्य् अपि भूतानि न जानन्तीत्य् उच्यते -- **वेदाहम्** इत्यादिना।  
+अत्र **अतीतानी**ति पृथङ्-निर्दिष्टत्वाद् **भूतानी**त्य् एतत् क्षेत्रज्ञ-परम्।
+</details>
+
+मयानुसन्धीयमानेषु काल-त्रय-वर्तिषु भूतेषु माम् एवं-विधं वासुदेवं सर्व-समाश्रयणीयतयावतीर्णं विदित्वा माम् एव समाश्रयन् न कश्चिद् उपलभ्यत इत्य् अर्थः।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Among the beings existing in the three-fold divisions of time whom I look after, no one understands Me as of the nature described and as Vasudeva incarnated to be a refuge for all. So no one resorts to Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"स्वस्य सर्वज्ञत्वम् अत्र किम् अर्थम् उच्यते?" इत्य् अत्राह -- **मयेति**।  
+तद्-वेदन-फलं हि तद्-एक-समाश्रयणम् इति दर्शयितुं -- **माम् एव समाश्रयन्न्** इत्य् उक्तम्।
+</details>
+
+अतो ज्ञानी सुदुर्लभ एव।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, the one who knows Me really (Jnanin) is extremely difficult to be found. Such is the meaning. So also:
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+परम-प्रकृतेन सङ्गमयति -- **अत** इति।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

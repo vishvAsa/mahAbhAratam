@@ -2,19 +2,60 @@
 title = "36 स्थाने हृषीकेश"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.36॥ अर्जुन उवाच -- **स्थाने** युक्तम्; यद् एतद् युद्धदिदृक्षया आगतम् अशेषं देवगन्धर्वसिद्धयक्षविद्याधरकिन्नरकिम्पुरुषादिकं **जगत्** त्वत्प्रसादात् त्वां सर्वेश्वरम् अवलोक्य **तव प्रकीर्त्या** सर्वं **प्रहृष्यत्य् अनुरज्यते च।** यच् च त्वाम् अवलोक्य **रक्षांसि भीतानि** सर्वा **दिशः प्रद्रवन्ति सर्वे सिद्धसङ्घाः** सिद्धाद्यनुकूलसङ्घाः **नमस्यन्ति च** तद् एतत् सर्वं युक्तम् इति पूर्वेण सम्बन्धः। युक्तताम् एव उपपादयति --
+॥11.36॥
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.36॥ **स्थाने हृषीकेशे**ति श्लोकः श्री-विष्णु-पञ्जरादिषु विनियुक्तो मन्त्रः प्रसिद्धः।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.36॥ स्थाने हृषीकेष इति श्लोकः श्रीविष्णुपञ्जरादिषु विनियुक्तो मन्त्रः प्रसिद्धः। स्थाने इत्यस्य अधिकरणार्थताप्रतीतिव्युदासायाहयुक्तमिति। अत्र जगच्छब्दविवक्षितार्थं तस्य प्रकीर्तिमूलप्रहर्षनिदानं च व्यनक्तियदेतदिति। प्रहृष्यति इत्यनेन प्रियातिथिलाभादाविवाक्षिमनः प्रीतिर्विवक्षिता। अनुरज्यते इति तु पित्रादिषु पुत्रादेरिव स्नेह इत्यपुनरुक्तिः। त्वामवलोक्येत्यनेन रक्षसां भीतिहेतुप्रदर्शनम्। प्रकीर्त्या इत्यस्यानुषङ्गस्तु विरुद्धत्वादयुक्तः। अन्यकर्तृकप्रकीर्त्येति तु कल्पनागौरवम्। अवलोकनं तुवीक्षन्ते त्वा \[11।22\] इति देवासुरादीनां सर्वेषामुक्तमिति भावः। सिद्धशब्दोऽत्रानुकूलवर्गप्रदर्शनार्थ इत्यभिप्रायेणसिद्धाद्यनुकूलसङ्घा इत्युक्तम्।
-</details>
+अर्जुन उवाच -- **स्थाने** युक्तम्;
 
 <details><summary>आदिदेवानन्दः</summary>
 
-11.36 Arjuna said: 'Sthane' means rightly or it is but proper. It is but proper that the whole world of gods, Gandharvas, Siddhas, Yaksas, Kinnaras, Kimpurusas, etc., who have foregathered with a desire to see the battle, should be delighted with You and love You after beholding You by Your grace. You are the Lord of all. Rightly after beholding You, the Raksasas flee in fear on all sides, and rightly all the host of Siddhas, namely, the host of Siddhas who are favourable to You, pay their homage to You. The connection with what was said earlier is that all this is as it ought to be. He further proceeds to explain how all this is right:
+Arjuna said: 'Sthane' means rightly or it is but proper.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**स्थाने** इत्य् अस्याधिकरणार्थता-प्रतीति-व्युदासायाह -- **युक्तम्** इति।
+</details>
+
+यद् एतद् युद्ध-दिदृक्षयागतम् अशेषं देव-गन्धर्व-सिद्ध-यक्ष-विद्याधर-किन्नर-किम्पुरुषादिकं **जगत्**  
+त्वत्-प्रसादात् त्वां सर्वेश्वरम् अवलोक्य **तव प्रकीर्त्या** सर्वं **प्रहृष्यत्य् अनुरज्यते च।**
+
+<details><summary>आदिदेवानन्दः</summary>
+
+It is but proper that the whole world of gods, Gandharvas, Siddhas, Yaksas, Kinnaras, Kimpurusas, etc., who have foregathered with a desire to see the battle, should be delighted with You and love You after beholding You by Your grace. You are the Lord of all.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र जगच्-छब्द-विवक्षितार्थं, तस्य प्रकीर्ति-मूल-प्रहर्ष-निदानं च व्यनक्ति -- **यद् एतद्** इति।  
+**प्रहृष्यती**त्य् अनेन प्रियातिथि-लाभादाव् इवाक्षि-मनः-प्रीतिर् विवक्षिता।  
+**अनुरज्यत** इति तु पित्रादिषु पुत्रादेर् इव स्नेह इत्य् अपुनरुक्तिः।
+</details>
+
+यच् च त्वाम् अवलोक्य **रक्षांसि भीतानि** सर्वा **दिशः प्रद्रवन्ति,**  
+**सर्वे सिद्ध-सङ्घाः** सिद्धाद्य्-अनुकूल-सङ्घा **नमस्यन्ति च**  
+तद् एतत् सर्वं युक्तम् इति पूर्वेण सम्बन्धः।  
+युक्तताम् एवोपपादयति --
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Rightly after beholding You, the Raksasas flee in fear on all sides, and rightly all the host of Siddhas, namely, the host of Siddhas who are favourable to You, pay their homage to You. The connection with what was said earlier is that all this is as it ought to be. He further proceeds to explain how all this is right:
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**त्वाम् अवलोक्ये**त्य् अनेन रक्षसां भीति-हेतु-प्रदर्शनम्।  
+**प्रकीर्त्ये**त्य् अस्यानुषङ्गस् तु विरुद्धत्वाद् अयुक्तः।  
+अन्य-कर्तृक-प्रकीर्त्येति तु कल्पना-गौरवम्।  
+अवलोकनं तु "**वीक्षन्ते त्वा**" [11।22] इति देवासुरादीनां सर्वेषाम् उक्तम् इति भावः।  
+सिद्ध-शब्दो ऽत्रानुकूल-वर्ग-प्रदर्शनार्थ इत्य् अभिप्रायेण "**सिद्धाद्य्-अनुकूल-सङ्घा**" इत्य् उक्तम्।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

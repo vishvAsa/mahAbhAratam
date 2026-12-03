@@ -2,19 +2,29 @@
 title = "22 रुद्रादित्या वसवो"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.22॥**ऊष्मपाः** पितरःऊष्मभागा हि पितरः (तै. ब्रा. 1।3।10) इति श्रुतेः। एते **सर्वे** विस्मयम् आपन्नाः **त्वां वीक्षन्ते।**
-</details>
+॥11.22॥
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.22॥ देवजातिभेदसमभिव्याहारानुगुणमूष्मपशब्दार्थमाह -- पितर इति।
-</details>
+**ऊष्मपाः** पितरः; "ऊष्म-भागा हि पितरः" (तै॰ ब्रा॰ 1।3।10) इति श्रुतेः।
 
 <details><summary>आदिदेवानन्दः</summary>
 
-11.22 Usmapa means manes, because the Sruti declares: 'Verily the manes receive the hot portions of the offerings' (Tai. Br., 1.3.10). All these, struck with amazement, behold You.
+Usmapa means manes, because the Sruti declares: 'Verily the manes receive the hot portions of the offerings' (Tai. Br., 1.3.10).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥11.22॥ देव-जाति-भेद-समभिव्याहारानुगुणम् ऊष्मप-शब्दार्थम् आह -- **पितर** इति।
+</details>
+
+
+एते **सर्वे** विस्मयम् आपन्नास् **त्वां वीक्षन्ते।**
+
+<details><summary>आदिदेवानन्दः</summary>
+
+All these, struck with amazement, behold You.
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

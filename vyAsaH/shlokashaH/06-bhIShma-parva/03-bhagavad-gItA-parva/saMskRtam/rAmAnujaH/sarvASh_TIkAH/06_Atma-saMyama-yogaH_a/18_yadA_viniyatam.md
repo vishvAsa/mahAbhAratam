@@ -2,19 +2,42 @@
 title = "18 यदा विनियतम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥6.18॥**यदा** प्रयोजनविषयं **चित्तम् आत्मन्य् एव विनियतं** विशेषेण नियतं निरतिशयप्रयोजनतया तत्रैव नियतन्निश्चलम् **अवतिष्ठते तदा सर्वकामेभ्यो निःस्पृहः** सन् **युक्त इत्य् उच्यते** योगार्ह इत्य् उच्यते।
+॥6.18॥
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥6.18॥ एवं परिकरोक्ति-समनन्तरं योग-दशां प्रदर्शयितुं ततः पूर्वा प्राग्-उक्तैव योग-योग्य-दशा परामृश्यते -- **यदा विनियतम्** इति श्लोकेन।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥6.18॥ एवं परिकरोक्तिसमनन्तरं योगदशां प्रदर्शयितुं ततः पूर्वा प्रागुक्तैव योगयोग्यदशा परामृश्यते यदा विनियतम् इति श्लोकेन। आत्मन्येव इत्येवकारव्यवच्छेद्यक्षुद्रप्रयोजनान्तरज्ञापनाय सामान्यतःप्रयोजनविषयमित्युक्तम्। प्रयोजनान्तरेषु सत्सु क्वचित् विशेषेण नियतत्वे को हेतुः इत्यत्राहनिरतिशयेति। युक्तः इत्येतावतोऽत्र विधेयत्वात्निस्स्पृहः इत्यस्याप्युद्देश्यकोट्यनुप्रवेशायनिस्स्पृहः सन्नित्युक्तं सर्वकामेभ्यो निर्गता स्पृहा यस्य स तथोक्तः सर्वकामेषु निस्स्पृह इत्यर्थः।
-</details>
+**यदा** प्रयोजन-विषयं **चित्तम् आत्मन्य् एव विनियतं**  
+विशेषेण नियतं निरतिशय-प्रयोजनतया तत्रैव नियतं निश्चलम् **अवतिष्ठते**,
 
 <details><summary>आदिदेवानन्दः</summary>
 
-6.18 When the mind which usually goes after sense enjoyments, abandons such desires and 'rests on the self alone,' i.e., becomes well-settled on account of discerning unsurpassable good in the self alone and rests there alone steadily, without movement - then, being 'free of yearning for all desires,' one is said to be integrated. He is said to be fit for Yoga.
+When the mind which usually goes after sense enjoyments, abandons such desires and 'rests on the self alone,' i.e., becomes well-settled on account of discerning unsurpassable good in the self alone and rests there alone steadily, without movement -
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**आत्मन्य् एवे**त्य् एवकार-व्यवच्छेद्य-क्षुद्र-प्रयोजनान्तर-ज्ञापनाय सामान्यतः **प्रयोजन-विषयम्** इत्य् उक्तम्।  
+प्रयोजनान्तरेषु सत्सु क्वचिद् विशेषेण नियतत्वे को हेतुः इत्य् अत्राह -- **निरतिशये**ति।
+</details>
+
+**तदा सर्व-कामेभ्यो निःस्पृहः** सन् **युक्त इत्य् उच्यते** --  
+योगार्ह इत्य् उच्यते।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+then, being 'free of yearning for all desires,' one is said to be integrated. He is said to be fit for Yoga.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**युक्त** इत्य् एतावतोऽत्र विधेयत्वाद् **निस्स्पृह** इत्य् अस्याप्य् उद्देश्य-कोट्यनुप्रवेशाय **निस्स्पृहः सन्न्** इत्य् उक्तम्।  
+"सर्व-कामेभ्यो निर्गता स्पृहा यस्य स तथोक्तः, सर्व-कामेषु निस्स्पृहः" इत्य् अर्थः।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

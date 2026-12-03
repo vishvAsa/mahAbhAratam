@@ -90,7 +90,7 @@ What reveals this (i.e., the self) is Yoga (i.e., meditation) only. Beginningles
 That supreme light, reaching which they do not return any more is the self, which is My glory (Vibhuti) and therefore belongs to Me and is a part of Myself. Such is the meaning.
 </details>
 
-<details><summary>वेङ्कटनाथः - अंश्त्व-विचारः</summary>
+<details><summary>वेङ्कटनाथः - अंशत्व-विचारः</summary>
 
 **गत्वा** प्राप्येत्य् अर्थः।  
 धाम-शब्दो ऽत्र प्राग्वन् न नियमन-स्थान-परः,  

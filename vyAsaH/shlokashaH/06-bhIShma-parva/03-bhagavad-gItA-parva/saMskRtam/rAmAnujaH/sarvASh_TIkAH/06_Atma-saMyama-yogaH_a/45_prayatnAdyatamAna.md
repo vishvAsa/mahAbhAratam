@@ -2,21 +2,39 @@
 title = "45 प्रयत्नाद्यतमानस्तु योगी"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-यत एवं योगमाहात्म्यम्, ततः -  
+॥6.45॥
 
-॥6.45॥**अनेकजन्म**+अर्जित-पुण्य-सञ्चयैः **संशुद्धकिल्बिषः संसिद्धः** सञ्जातः **प्रयत्नाद् यतमानस् तु योगी** चलितो ऽपि पुनः **परां गतिं यात्य् एव। अतिशयितपुरुषार्थनिष्ठतया योगिनः सर्वस्माद् आधिक्यम् आह**
+<details><summary>वेङ्कटनाथः</summary>
+
+॥6.45॥ तद् एवं योग-भ्रष्टस्य पुनः संसिद्धौ यत्न-पर्यन्तम् उक्तम्; अथ तत एव तस्यात्म-प्राप्ति-लक्षण-परम-पुरुषार्थ-योगो ऽभिधीयते -- "**प्रयत्नात्**" इति।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥6.45॥ तदेवं योगभ्रष्टस्य पुनः संसिद्धौ यत्नपर्यन्तमुक्तम् अथ तत एव तस्यात्मप्राप्तिलक्षणपरमपुरुषार्थयोगोऽभिधीयते प्रयत्नात् इति। ततः इति पदं यथास्थानान्वये प्रयोजनाभावात्प्रकृतहेतुपरमाहयत इति। अनेकजन्मसंसिद्धः अनेकैर्जन्मभिः सम्यग्योगयोग्यो जात इत्यर्थः। तत्र हेतुः संशुद्धकिल्बिषत्वम्। प्रयत्नाद्यतमानस्तुइन्द्रियनियमनादिप्रयत्नेन योगे यतमानः इत्यपुनरुक्तिः। अथवाऽधिकं यतमान इत्यर्थः। तुशब्दद्योतितं पूर्वोक्तं व्यञ्जयितुञ्चलितोऽपीत्युक्तम्। चलितोऽपि पुनरिति वा ततः शब्दव्याख्या। परागतिम् इति योग एव वा तत्साध्यात्मप्राप्त्यादिर्वोच्यते।
-</details>
+यत एवं योग-माहात्म्यम्, ततो **ऽनेक-जन्मा**र्जित-पुण्य-सञ्चयैः **संशुद्ध-किल्बिषः संसिद्धः** सञ्जातः **प्रयत्नाद् यतमानस् तु योगी** चलितो ऽपि पुनः **परां गतिं यात्य् एव।**
 
 <details><summary>आदिदेवानन्दः</summary>
 
-6.45 Because of such excellence of Yoga, through accumulation of merit collected in many births the Yogin striving earnestly, becomes cleansed from stains. Having become perfected, he reaches the supreme state, even though he had once gone astray. Sri Krsna now speaks of the superiority of the Yogin above all others because of his being devoted to the supreme goal of human existence.
+Because of such excellence of Yoga, through accumulation of merit collected in many births the Yogin striving earnestly, becomes cleansed from stains. Having become perfected, he reaches the supreme state, even though he had once gone astray.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**ततः** इति पदं यथा-स्थानान्वये प्रयोजनाभावात् प्रकृत-हेतु-परम् आह -- **यत** इति।  
+**अनेक-जन्म-संसिद्धः** -- अनेकैर् जन्मभिः सम्यग् योग-योग्यो जात इत्य् अर्थः।  
+तत्र हेतुः -- **संशुद्ध-किल्बिषत्वम्**।  
+**प्रयत्नाद् यतमानस् त्व्** -- इन्द्रिय-नियमनादि-प्रयत्नेन योगे यतमान इत्य् अपुनरुक्तिः; अथवा ऽधिकं यतमान इत्य् अर्थः।  
+**तु**-शब्द-द्योतितं पूर्वोक्तं व्यञ्जयितुं **चलितो ऽपी**त्य् उक्तम्।  
+**चलितो ऽपि पुनर्** इति वा **ततः**-शब्द-व्याख्या।  
+**परां गतिम्** इति -- योग एव वा तत्-साध्यात्म-प्राप्त्यादिर् वोच्यते।
+</details>
+
+**अतिशयित-पुरुषार्थ-निष्ठतया योगिनः सर्वस्माद् आधिक्यम् आह --**
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna now speaks of the superiority of the Yogin above all others because of his being devoted to the supreme goal of human existence.
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

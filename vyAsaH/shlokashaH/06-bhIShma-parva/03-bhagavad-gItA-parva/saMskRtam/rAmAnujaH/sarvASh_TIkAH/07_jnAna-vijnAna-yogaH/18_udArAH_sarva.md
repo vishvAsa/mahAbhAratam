@@ -2,34 +2,44 @@
 title = "18 उदाराः सर्व"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥7.18॥
 
 <details><summary>वेङ्कटनाथः</summary>
 
-॥7.18॥ तेषाम् 7।17 इति श्लोकस्यार्थ एवउदाराः इत्यनेनापि दृढीक्रियते।  
+॥7.18॥ तेषाम् 7।17 इति श्लोकस्यार्थ एव उदाराः इत्यनेनापि दृढीक्रियते।  
 ज्ञानिनो ऽत्यर्थप्रियत्व-वचनाद्  
 अन्येषाम् अपि किञ्चित्-प्रियत्वं फलितं,  
 तद् एव "उदाराः सर्वे" इति पादेन विशदीकृतम्।  
-तद्-एकोपायत्वस्य साधारण्यम् "माम् एवोपासत" इत्यनेन दर्शितम्।  
+तद्-एकोपायत्वस्य साधारण्यम् "माम् एवोपासत" इत्यनेन दर्शितम्।
 </details>
 
 
 **सर्वे एव एते**  
 माम् एव उपासते  
-इति **उदाराः** वदान्याः।   
+इति **उदाराः** वदान्याः।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Because they worship Me alone, all these are generous i.e., benefactors.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 उदार-शब्दस्यात्र  
 मन्द-प्रयोजनोत्कर्ष-मात्र-परत्व-व्युदासाय  
-प्रसिद्ध्य्-अनुरोधेनाह **वदान्या** इति। 
+प्रसिद्ध्य्-अनुरोधेनाह **वदान्या** इति।
 </details>
 
 
 ये मत्तो यत् किञ्चिद् अपि गृह्णन्ति  
-ते हि मम सर्व-स्व-दायिनः।  
+ते हि मम सर्व-स्व-दायिनः।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+For, those who receive from Me anything, however small they are, I consider them as contributing everything to Me (and thus as benefactors).
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -41,13 +51,18 @@ title = "18 उदाराः सर्व"
 तच् च प्रतिग्रहीतृ-सापेक्षं  
 तद्-अभावे कथं स्याद्?  
 
-इत्य् उक्तं भवति।  
+इत्य् उक्तं भवति।
 </details>
 
 
 **ज्ञानी त्व् आत्मा +एव मे मतं**  
 तद्-आयत्तात्म-धारणो ऽहम्  
-इति मन्ये +++(→उत्प्रेक्षे)+++। 
+इति मन्ये +++(→उत्प्रेक्षे)+++।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+But I deem the man of knowledge to be My very self. I consider Myself as depending on him for My support.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -56,7 +71,7 @@ title = "18 उदाराः सर्व"
 > त्रय्यन्त-सिद्धान्तो भवतु वा मा वा  
 कृष्ण-सिद्धान्तस् त्व् अयम्  
 
-इति भावः।  
+इति भावः।
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -68,12 +83,17 @@ title = "18 उदाराः सर्व"
 
 शरीरं प्रति धारको ह्य् आत्मा।  
 प्रियत्वातिशय-प्रतिपादनाय  
-सावधारणो ऽयम् आत्मत्वारोपः।  
+सावधारणो ऽयम् आत्मत्वारोपः।
 </details>
 
 
 
-कस्माद् एवं?  
+कस्माद् एवं?
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Why is it so;
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -84,12 +104,17 @@ title = "18 उदाराः सर्व"
 
 > आस्थितः इत्य्-आदिकम् उच्यत   
 
-इत्य् आह कस्माद् एवम् इति।  
+इत्य् आह कस्माद् एवम् इति।
 </details>
 
 
 यस्माद् अयं मया विना आत्म-धारणा-सम्भावनया  
-**माम् एव** +अनुत्तमं प्राप्यम् आस्थितः।  
+**माम् एव** +अनुत्तमं प्राप्यम् आस्थितः।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Because this person considers Me to be the highest and finds it impossible to support himself without Me;
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -111,12 +136,17 @@ title = "18 उदाराः सर्व"
 माम् एव उपाय-भूतम् एव  
 न तु फलान्तर-लवम् इत्यर्थः।  
 
-प्राप्यम् इति गति-शब्दोऽत्र गन्तव्य-परः।  
+प्राप्यम् इति गति-शब्दोऽत्र गन्तव्य-परः।
 </details>
 
 
 अतस् तेन विना  
-मम अप्य् आत्म-धारणं न सम्भवति।  
+ममाप्य् आत्म-धारणं न सम्भवति।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+I also find it impossible to be without him.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -139,11 +169,16 @@ title = "18 उदाराः सर्व"
 नास्य भक्तैः प्रियतरो  
 लोके कश्चन विद्यते 
 
-इति।  
+इति।
 </details>
 
 
-ततो मम अप्य् आत्मा **हि सः**। 
+ततो ममाप्य् आत्मा **हि सः**।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, verily, he is My self.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -156,18 +191,13 @@ title = "18 उदाराः सर्व"
 मत्-स्व-रूपस्यातिशय-हेतवः।  
 ज्ञानी तु मम स्व-रूप-सत्ता-हेतुर् +++(4)+++  
 
-इति स्व-भक्त-स्तुति-परः श्लोकः।  
-</details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-(रामानुजीये॥)
+इति स्व-भक्त-स्तुति-परः श्लोकः।
 </details>
 
-<details><summary>आदिदेवानन्दः</summary>
+<details><summary>आदिदेवानन्दः - अग्रिम-श्लोकावतारिका</summary>
 
-7.18 Because they worship Me alone, all these are generous i.e., benefactors. For, those who receive from Me anything, however small they are, I consider them as contributing everything to Me (and thus as benefactors). But I deem the man of knowledge to be My very self. I consider Myself as depending on him for My support. Why is it so; Because this person considers Me to be the highest and finds it impossible to support himself without Me; I also find it impossible to be without him. Thus, verily, he is My self. The attainment of this state of mind reires innumerable auspicious births. It is attained after gaining the knowledge of the real nature of the self and the self feels that Its happiness consists in being a dependant (Sesa) of Myself.
+The attainment of this state of mind reires innumerable auspicious births. It is attained after gaining the knowledge of the real nature of the self and the self feels that Its happiness consists in being a dependant (Sesa) of Myself.
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

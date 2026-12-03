@@ -2,19 +2,47 @@
 title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥14.13॥**अप्रकाशः** ज्ञानानुदयः। **अप्रवृत्तिः** च स्तब्धता। **प्रमादः** अकार्यप्रवृत्तिफलम् अनवधानम्। **मोहः** विपरीतज्ञानम्। एतानि तमसि प्रवृद्धे जायन्ते एतैस् तमः प्रवृद्धम् इति विद्यात्।
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.13॥ अप्रकाशोऽप्रवृत्तिश्च इति श्लोके प्रमादो हि समीक्षावसरे सत्यप्यसमीक्षा; अतोऽप्रकाशप्रमादयोः सामान्यविशेषरूपत्वात् गोबलीवर्दनयेनापुनरुक्तिरित्यभिप्रायेणाहअप्रकाशो ज्ञानानुदय इति। प्रागुक्तनिद्रादिरूप इहायमभिप्रेतः। अप्रवृत्तिश्च प्रागुक्तमालस्यमित्याहस्तब्धतेति। मोहप्रमादावपि हि तावेव।
-</details>
+॥14.13॥ **अप्रकाशः** ज्ञानानुदयः।
 
 <details><summary>आदिदेवानन्दः</summary>
 
-14.13 'Non-illumination' is the absence of knowledge. 'Inactivity' is immovableness. 'Negligence' is inadvertence resulting in works that should not be done. 'Delusion' is wrong knowledge. These arise when Tamas waxes strong. By these, one should know that the Tamas has increased very much.
+14.13 'Non-illumination' is the absence of knowledge.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अप्रकाशो ऽप्रवृत्तिश् च** इति श्लोके प्रमादो हि समीक्षावसरे सत्य् अप्य् असमीक्षा;  
+अतो ऽप्रकाश-प्रमादयोः सामान्य-विशेष-रूपत्वाद् गो-बलीवर्द-नयेनापुनरुक्तिर् इत्य् अभिप्रायेणाह -- **अप्रकाशो ज्ञानानुदय** इति।  
+प्राग्-उक्त-निद्रादि-रूप इहायम् अभिप्रेतः।
+</details>
+
+**अप्रवृत्तिश्** च स्तब्धता।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Inactivity' is immovableness.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अप्रवृत्तिश् च** प्राग्-उक्तम् आलस्यम् इत्याह -- **स्तब्धतेति**।
+</details>
+
+**प्रमादः** अकार्य-प्रवृत्ति-फलम् अनवधानम्।  
+**मोहः** विपरीत-ज्ञानम्।  
+एतानि तमसि प्रवृद्धे जायन्ते; एतैस् तमः प्रवृद्धम् इति विद्यात्।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Negligence' is inadvertence resulting in works that should not be done. 'Delusion' is wrong knowledge. These arise when Tamas waxes strong. By these, one should know that the Tamas has increased very much.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+मोह-प्रमादाव् अपि हि ताव् एव।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

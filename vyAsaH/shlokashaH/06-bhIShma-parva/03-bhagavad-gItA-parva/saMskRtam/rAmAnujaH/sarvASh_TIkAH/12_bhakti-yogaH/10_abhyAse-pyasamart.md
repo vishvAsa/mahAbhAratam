@@ -2,9 +2,9 @@
 title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥12.10॥ अथ एवं-विध-स्मृत्य्-अभ्यासे **अप्य् असमर्थो ऽसि**
+॥12.10॥ अथैवं-विध-स्मृत्य्-अभ्यासे **अप्य् असमर्थो ऽसि**
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -19,8 +19,12 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 </details>
 
 **मत्कर्मपरमो भव** मदीयानि कर्माण्य् आलय-निर्माणोद्यान-करण-- प्रदीपारोपण-- मार्जनाभ्युक्षणोपलेपन-- पुष्पापहरण- पूजनोद्वर्तन-- नाम-कीर्तन-- प्रदक्षिण-नमस्कार-स्तुत्य्-आदीनि;  
-तान्य् अत्य्-अर्थ-प्रियत्वेन आचर।
+तान्य् अत्य्-अर्थ-प्रियत्वेनाचर।
 
+<details><summary>आदिदेवानन्दः</summary>
+
+If you are incapable of practising remembrance in the above manner, then devote yourself to 'My deeds.' Such devotional acts consist in the construction of temples, laying out temple gardens, lighting up lamps therein, sweeping, sprinkling water and plastering the floor of holy shrines, gathering flowers, engaging in My worship, chanting My names, circumambulating My temples, praising Me, prostrating before Me etc. Do these with great affection.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -36,7 +40,6 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 इत्य् अभिप्रायेण - आलयनिर्माणेत्यादिकम् उक्तम्।
 </details>
 
-
 <details><summary>वेङ्कटनाथः</summary>
 
 परमशब्दाभिप्रेतम् आह - **तान्य् अत्यर्थप्रियत्वेनाचरेति**।  
@@ -45,13 +48,17 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 
 इति पूर्वश्लोकोक्ता प्राप्तिर् एवात्रापि  
 सिद्धि-शब्देन विवक्षितेति  
-तत्-स्थान-प्राप्त्या प्रतीयते।  
+तत्-स्थान-प्राप्त्या प्रतीयते।
 </details>
-
 
 अत्यर्थप्रियत्वेन **मदर्थं कर्माणि कुर्वन्न् अपि**  
 अचिराद् अभ्यास-योग-पूर्विकां मयि स्थिरां चित्त-स्थितिं लब्ध्वा  
 मत्-प्राप्तिरूपां **सिद्धिम् अवाप्स्यसि।**
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Even performing such works which are exceedingly dear to Me, you will, before long, get your mind steadily focused on Me as through the practice of repetitions, and will gain perfection through attaining Me.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -65,16 +72,6 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 
 इत्य् अभिप्रायेण अचिराद् इत्य् उक्तम्।
 </details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-[रामानुजीये संवलितम्। ]
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-12.10 If you are incapable of practising remembrance in the above manner, then devote yourself to 'My deeds.' Such devotional acts consist in the construction of temples, laying out temple gardens, lighting up lamps therein, sweeping, sprinkling water and plastering the floor of holy shrines, gathering flowers, engaging in My worship, chanting My names, circumambulating My temples, praising Me, prostrating before Me etc. Do these with great affection. Even performing such works which are exceedingly dear to Me, you will, before long, get your mind steadily focused on Me as through the practice of repetitions, and will gain perfection through attaining Me.
 </details>
 
 <details><summary>Govindacharya</summary>

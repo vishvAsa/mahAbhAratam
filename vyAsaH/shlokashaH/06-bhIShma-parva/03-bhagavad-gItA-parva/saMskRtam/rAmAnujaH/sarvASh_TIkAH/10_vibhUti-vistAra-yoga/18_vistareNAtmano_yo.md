@@ -2,19 +2,50 @@
 title = "18 विस्तरेणात्मनो योगम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥10.18॥ अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते (गीता 10।8) इति सङ्क्षेपेण उक्तं तव स्रष्टृत्वादि**योगं विभूतिं** नियमनं **च भूयः विस्तरेण कथय।** त्वया उच्यमानं त्वन्माहात्म्यामृतं **श्रृण्वतो मे तृप्तिर् न अस्ति हि** -- मम अतृप्तिस् त्वया एव विदिता इत्य् अभिप्रायः।
+॥10.18॥
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रतिकूल-जनानां नरकादि-गमयितृत्वात्  
+अनुकूल-जनैः स्वाभिलषितं याच्यमानत्वाद् वा **जनार्दनः**।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
 
-॥10.18॥ प्रतिकूलजनानां नरकादिगमयितृत्वात् अनुकूलजनैः स्वाभिलषितं याच्यमानत्वाद्वा जनार्दनः। विस्तरबुभुत्साहेतुज्ञापनार्थं योगशब्दविवक्षितव्यक्त्यर्थं च भूयश्शब्दफलितमाह -- अहं सर्वस्येति। अमृतशब्दोऽत्रातृप्तिसमभिव्याहारान्माहात्म्ये भोग्यत्वपरः। भोग्यतमत्वायोक्तन्त्वयोच्यमानमिति। त्वन्मुखचन्द्रनिस्सृतमिति भावः। हिशब्दाभिप्रेतं विवृणोति -- ममेति।
-</details>
+> अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते (गीता 10।8)
+
+इति सङ्क्षेपेणोक्तं तव स्रष्टृत्वादि-**योगं विभूतिं** नियमनं **च भूयो विस्तरेण कथय।**
 
 <details><summary>आदिदेवानन्दः</summary>
 
-10.18 Speak to me again in full, your association with the alities of being the creator etc., and Your sovereignty, Your rulership, which have been briefly described in 'I am the origin of all; from Me proceed everything' (10.8). For I am not satiated by hearing Your ambrosial words. The meaning is, 'My enthusiasm to know more and more of your ambrosial teachings is known to You.'
+Speak to me again in full, your association with the alities of being the creator etc., and Your sovereignty, Your rulership, which have been briefly described in 'I am the origin of all; from Me proceed everything' (10.8).
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विस्तर-बुभुत्सा-हेतु-ज्ञापनार्थं योग-शब्द-विवक्षित-व्यक्त्यर्थं च  
+भूयश्-शब्द-फलितम् आह -- **अहं सर्वस्ये**ति।
+</details>
+
+
+त्वयोच्यमानं त्वन्-माहात्म्यामृतं **शृण्वतो मे तृप्तिर् नास्ति हि** --  
+ममातृप्तिस् त्वयैव विदितेत्य् अभिप्रायः।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+For I am not satiated by hearing Your ambrosial words. The meaning is, 'My enthusiasm to know more and more of your ambrosial teachings is known to You.'
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अमृत-शब्दो ऽत्रातृप्ति-समभिव्याहारान्  
+माहात्म्ये भोग्यत्व-परः।  
+भोग्यतमत्वायोक्तं **त्वयोच्यमानम्** इति --  
+त्वन्-मुख-चन्द्र-निस्सृतम् इति भावः।
+
+**हि**-शब्दाभिप्रेतं विवृणोति -- **ममे**ति।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

@@ -2,21 +2,106 @@
 title = "16 अनपेक्षः शुचिर्दक्ष"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥12.16॥**अनपेक्षः** -- आत्मव्यतिरिक्ते कृत्स्ने वस्तुन्य् अनपेक्षः; **शुचिः** -- शास्त्रविहितद्रव्यवर्धितकायः; **दक्षः** -- शास्त्रीयक्रियोपादानसमर्थो ऽन्यत्र **उदासीनः; गतव्यथः** -- शास्त्रीयक्रियानिर्वृत्तौ अवर्जनीयशीतोष्णपरुषस्पर्शादिदुःखेषु व्यथारहितः; सर्वारम्भपरित्यागी -- शास्त्रीयव्यतिरिक्तसर्वकर्मारम्भपरित्यागी; य एवम्भूतो मद्भक्तः स मे प्रियः।
+॥12.16॥
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥12.16॥ आत्म-मात्रापेक्षत्वेन शास्त्रीय-मात्र-जागरूकत्वं तद्-व्यतिरिक्तेष्व् अत्यन्त-निरीहत्वं चाह -- **अनपेक्षः** इति श्लोकेन।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥12.16॥ आत्ममात्रापेक्षत्वेन शास्त्रीयमात्रजागरूकत्वं तद्व्यतिरिक्तेष्वत्यन्तनिरीहत्वं चाह -- अनपेक्षः इति श्लोकेन। प्रस्तुताधिकारविरोधव्युदासाय सामान्यं विशेषे नियमयतिआत्मव्यतिरिक्त इति। अन्येषु सङ्कोचकाभावात्कृत्स्न इत्युक्तम्। फलीभूतस्य शुचित्वस्य स्वरूपेण विधातुमशक्यत्वात्तद्धेतौ तात्पर्यमित्याह -- शास्त्रविहितेति। अन्यविषयसामर्थ्यस्यानुपयुक्तत्वात्तदुपयुक्तानुष्ठानसामर्थ्यं दक्षशब्देनाभिधीयत इत्याहशास्त्रीयेति। विरोधपरिहारायौदासीन्यं विहितव्यतिरिक्तविषयमित्याहअन्यत्रोदासीन इति। अविहिताप्रतिषिद्धेष्वित्यर्थः। अपक्षपातिन्वमिहौदासीन्यं वदन्तःसमः शत्रौ च \[12।18\] इत्यादिवक्ष्यमाणपौनरुक्त्यान्निरस्ताः। निषिद्ध्यमानव्यथाप्रसङ्गं दर्शयतिशास्त्रीयक्रियानिर्वृत्ताविति। विहितयोगारम्भादिव्यवच्छेदायाहशास्त्रीयव्यतिरिक्तेति। साभिसन्धिकपरित्यागस्यात्र विवक्षितत्वात् माध्यस्थ्यरूपौदासीन्याद्भेदः। यद्वा निष्प्रयत्नतारूपोदासीनत्वफलं सर्वकर्मारम्भपरित्यागः। कर्मात्र वाक्कायव्यापारः। स एवारभ्यमाणत्वादारम्भः। तस्योपादानं वा। एतदखिलमपि मद्भक्तिविशिष्टतयैव प्रियत्वकारणमिति मद्भक्तशब्देन विवक्षितमित्याहय एवम्भूतो मद्भक्त इति।
-</details>
+**अनपेक्षः** -- आत्म-व्यतिरिक्ते कृत्स्ने वस्तुन्य् अनपेक्षः;
 
 <details><summary>आदिदेवानन्दः</summary>
 
-12.16 He who is free from 'desires', i.e., who has no longing for anything except the self; who is 'pure', namely, whose body is nourished on the food prescribed by the Sastras; who is an 'expert' namely, who is an expert in performing actions prescribed by the Sastras; who is
-'indifferent', i.e., not interested in matters other than those enjoined by the Sastras; who is free from 'agony', i.e., of pain caused by heat,
-cold, contact with coarse things etc., which are inevitably associated with the performance of rites prescribed by the Sastras; who renounces all 'undertakings,' i.e., who renounces all undertakings except those demanded by the Sastras - the devotee who is like this is dear to Me.
+He who is free from 'desires', i.e., who has no longing for anything except the self;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रस्तुताधिकार-विरोध-व्युदासाय सामान्यं विशेषे नियमयति -- **आत्म-व्यतिरिक्त** इति।  
+अन्येषु सङ्कोचकाभावात् **कृत्स्न** इत्य् उक्तम्।
+</details>
+
+**शुचिः** -- शास्त्र-विहित-द्रव्य-वर्धित-कायः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is 'pure', namely, whose body is nourished on the food prescribed by the Sastras;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+फली-भूतस्य शुचित्वस्य स्वरूपेण विधातुम् अशक्यत्वात् तद्-हेतौ तात्पर्यम् इत्याह -- **शास्त्र-विहिते**ति।
+</details>
+
+**दक्षः** -- शास्त्रीय-क्रियोपादान-समर्थः,
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is an 'expert' namely, who is an expert in performing actions prescribed by the Sastras;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अन्य-विषय-सामर्थ्यस्यानुपयुक्तत्वात् तद्-उपयुक्तानुष्ठान-सामर्थ्यं दक्ष-शब्देनाभिधीयत इत्याह -- **शास्त्रीये**ति।
+</details>
+
+अन्यत्र **उदासीनः;**
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is 'indifferent', i.e., not interested in matters other than those enjoined by the Sastras;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विरोध-परिहारायौदासीन्यं विहित-व्यतिरिक्त-विषयम् इत्याह -- **अन्यत्रोदासीन** इति।  
+अविहिताप्रतिषिद्धेष्व् इत्य् अर्थः।  
+अपक्षपातित्वम् इहौदासीन्यं वदन्तः "समः शत्रौ च" \[12।18\] इत्यादि-वक्ष्यमाण-पौनरुक्त्यान् निरस्ताः।
+</details>
+
+**गत-व्यथः** -- शास्त्रीय-क्रिया-निर्वृत्ताव् अवर्जनीय-शीतोष्ण-परुष-स्पर्शादि-दुःखेषु व्यथा-रहितः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is free from 'agony', i.e., of pain caused by heat, cold, contact with coarse things etc., which are inevitably associated with the performance of rites prescribed by the Sastras;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+निषिध्यमान-व्यथा-प्रसङ्गं दर्शयति -- **शास्त्रीय-क्रिया-निर्वृत्ताव्** इति।
+</details>
+
+**सर्वारम्भ-परित्यागी** -- शास्त्रीय-व्यतिरिक्त-सर्व-कर्मारम्भ-परित्यागी;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who renounces all 'undertakings,' i.e., who renounces all undertakings except those demanded by the Sastras -
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+विहित-योगारम्भादि-व्यवच्छेदायाह -- **शास्त्रीय-व्यतिरिक्ते**ति।  
+साभिसन्धिक-परित्यागस्यात्र विवक्षितत्वाद् माध्यस्थ्य-रूपौदासीन्याद् भेदः।  
+यद् वा निष्प्रयत्नता-रूपोदासीनत्व-फलं सर्व-कर्मारम्भ-परित्यागः।  
+कर्मात्र वाक्-काय-व्यापारः।  
+स एवारभ्यमाणत्वाद् आरम्भः।  
+तस्योपादानं वा।
+</details>
+
+य एवम्-भूतो **मद्-भक्तः, स मे प्रियः।**
+
+<details><summary>आदिदेवानन्दः</summary>
+
+the devotee who is like this is dear to Me.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+एतद् अखिलम् अपि मद्-भक्ति-विशिष्टतयैव प्रियत्व-कारणम् इति मद्-भक्त-शब्देन विवक्षितम् इत्याह -- **य एवम्-भूतो मद्-भक्त** इति।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

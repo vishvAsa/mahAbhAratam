@@ -2,19 +2,71 @@
 title = "03 अश्रद्दधानाः पुरुषा"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.3॥**अस्य** उपासनाख्यस्य **धर्मस्य** निरतिशयप्रियमद्विषयतया स्वयं निरतिशयप्रियरूपस्य परमनिःश्रेयसस्वरूपमत्प्राप्तिसाधनस्य अव्ययस्य उपादानयोग्यदशां प्राप्य **अश्रद्दधानाः** विश्वासपूर्वकत्वारारहिताः पुरुषाः **माम् अप्राप्य** मृत्युरूपे **संसारवर्त्मनि** नितरां **वर्तन्ते।** अहो महद् इदम् आश्चर्यम् इत्यर्थः। श्रृणु तावत् प्राप्यभूतस्य मम अचिन्त्यमहिमानम् --
+॥9.3॥
+
+<details><summary>वेङ्कटनाथः</summary>
+
+उक्त-प्रकार-श्रद्धेय-ज्ञानानुष्ठानाभावे मोक्षो न सिद्ध्यतीति दर्शयन्  
+स्वरूपतः फलतश् च निरतिशय-सुख-रूपस्य सर्वैर् अनुष्ठानाभावे हेतुं च वदन्
+
+> नान्यः पन्था विद्यते ऽयनाय \[यजुस्सं. 31।18, श्वे.उ. 3।8\]
+
+इत्यादिकम् उपबृंहयति -- **अश्रद्दधानाः** इति श्लोकेन।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥9.3॥ उक्तप्रकारश्रद्धेयज्ञानानुष्ठानाभावे मोक्षो न सिद्ध्यतीति दर्शयन् स्वरूपतः फलतश्च निरतिशयसुखरूपस्य सर्वैरनुष्ठानाभावे हेतुं च वदन् नान्यः पन्था विद्यतेऽयनाय \[यजुस्सं.31।18श्वे.उ.3।8\] इत्यादिकमुपबृंहयतिअश्रद्दधानाः इति श्लोकेन। अस्य इति पूर्वोक्तसर्वाकारपरामर्श इत्याहनिरतिशयेत्यादिना। धर्मस्येति सम्बन्धसामान्यविषयायाः षष्ठ्याः फलितान्वयप्रदर्शनायाहउपादानयोग्यदशां प्राप्येति। यद्वा श्रद्धानिषेधस्तत्प्रसङ्गे सति हीत्यभिप्रायः। कारणनिवृत्तेः कार्यानुष्ठाननिवृत्तिपर्यन्तत्वप्रदर्शनायोक्तंविश्वासपूर्वकत्वरारहिता इति। मृत्युरूप इति बाधकस्वरूप इत्यर्थः; अथवा मरणगर्भत्वादेव मृत्युरूपता। निवर्तन्ते इत्यत्र प्रतिनिवृत्तिविवक्षायामवधिसाकाङ्क्षत्वादत्र च तन्निर्देशाभावात्;मामप्राप्य इति पृथङ्निर्दिष्टत्वेन परमपुरुषस्याप्यवधित्वकल्पनायोगात्;संसारवर्त्मनि इति सप्तम्याः स्वरसत आधेयसाकाङ्क्षत्वात्; उपसर्गाणां चानेकार्थत्वात्नितरां वर्तन्त इत्युक्तम्। स्वरूपतः फलतश्च निरतिशयपुरुषार्थं सुकरं चोपासनं ज्ञात्वाऽपि परित्यज्य पुरुषाः पुरुषार्थतारतम्यविदोऽपि निरतिशयापुरुषार्थमयं संसारमादरेण सेवन्त इति विस्मयाविद्धस्येश्वरस्य इदं वचनमित्यभिप्रायेणाहअहो इति। आश्चर्यतमो दुष्कर्मप्रभाव इत्यभिप्रायेणाहमहदिदमाश्चर्यमिति। अश्रद्धाहेतव आन्तरशत्रवोऽपि त्वया निराकार्या इतिपरन्तप इति सम्बुद्धेर्भावः।
-</details>
+**अस्य** उपासनाख्यस्य **धर्मस्य** निरतिशय-प्रिय-मद्-विषयतया  
+स्वयं निरतिशय-प्रिय-रूपस्य  
+परम-निःश्रेयस-स्वरूप--मत्-प्राप्ति-साधनस्याव्ययस्योपादान-योग्य-दशां प्राप्य  
+**अश्रद्दधानाः** विश्वास-पूर्वक-त्वरारहिताः पुरुषाः  
+**माम् अप्राप्य** मृत्यु-रूपे **संसार-वर्त्मनि** नितरां **वर्तन्ते।**
 
 <details><summary>आदिदेवानन्दः</summary>
 
-9.3 Some men who even after attaining the state fit for the practice of this Dharma which is called Upasana (worship) - which is immensely dear inasmuch as it has for its goal Myself who am incomparably dear, and which is the means for the attainment of Myself forming the supreme good that does not perish - may still 'lack faith' in it. Such persons who lack faith which reires eagerness for realization, will not attain Me but remain in the mortal pathway of Samsara. O how strange it is - this hindrance caused by evil Karma! Such is the meaning. \[It means, that to declare that one has faith in a spiritual doctrine and yet to take no steps to put it into practice, is pure hypocrisy.\] Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
+9.3 Some men who even after attaining the state fit for the practice of this Dharma which is called Upasana (worship) - which is immensely dear inasmuch as it has for its goal Myself who am incomparably dear, and which is the means for the attainment of Myself forming the supreme good that does not perish - may still 'lack faith' in it. Such persons who lack faith which reires eagerness for realization, will not attain Me but remain in the mortal pathway of Samsara.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अस्य** इति पूर्वोक्त-सर्वाकार-परामर्श इत्याह -- **निरतिशये**त्यादिना।  
+**धर्मस्ये**ति सम्बन्ध-सामान्य-विषयायाः षष्ठ्याः फलितान्वय-प्रदर्शनायाह -- **उपादान-योग्य-दशां प्राप्ये**ति।  
+यद् वा श्रद्धा-निषेधस् तत्-प्रसङ्गे सति हीत्य् अभिप्रायः।  
+कारण-निवृत्तेः कार्यानुष्ठान-निवृत्ति-पर्यन्तत्व-प्रदर्शनायोक्तं -- **विश्वास-पूर्वक-त्वरारहिता** इति।
+
+**मृत्यु-रूप** इति बाधक-स्वरूप इत्य् अर्थः;  
+अथवा मरण-गर्भत्वाद् एव मृत्यु-रूपता।
+
+**निवर्तन्त** इत्य् अत्र प्रति-निवृत्ति-विवक्षायाम् अवधि-साकाङ्क्षत्वाद् अत्र च तन्-निर्देशाभावात्;  
+**माम् अप्राप्ये**ति पृथङ्-निर्दिष्टत्वेन परम-पुरुषस्याप्य् अवधित्व-कल्पनायोगात्;  
+**संसार-वर्त्मनी**ति सप्तम्याः स्वरसत आधेय-साकाङ्क्षत्वात्;  
+उपसर्गाणां चानेकार्थत्वान् **नितरां वर्तन्त** इत्य् उक्तम्।
+</details>
+
+अहो महद् इदम् आश्चर्यम् इत्य् अर्थः।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+O how strange it is - this hindrance caused by evil Karma! Such is the meaning. \[It means, that to declare that one has faith in a spiritual doctrine and yet to take no steps to put it into practice, is pure hypocrisy.\]
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+स्वरूपतः फलतश् च निरतिशय-पुरुषार्थं सुकरं चोपासनं ज्ञात्वापि परित्यज्य  
+पुरुषाः पुरुषार्थ-तारतम्य-विदो ऽपि  
+निरतिशयापुरुषार्थ-मयं संसारम् आदरेण सेवन्त इति  
+विस्मयाविद्धस्येश्वरस्येदं वचनम् इत्य् अभिप्रायेणाह -- **अहो** इति।
+
+आश्चर्यतमो दुष्कर्म-प्रभाव इत्य् अभिप्रायेणाह -- **महद् इदम् आश्चर्यम्** इति।  
+अश्रद्धा-हेतव आन्तर-शत्रवो ऽपि त्वया निराकार्या इति **परन्तप** इति सम्बुद्धेर् भावः।
+</details>
+
+शृणु तावत् प्राप्य-भूतस्य ममाचिन्त्य-महिमानम् --
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

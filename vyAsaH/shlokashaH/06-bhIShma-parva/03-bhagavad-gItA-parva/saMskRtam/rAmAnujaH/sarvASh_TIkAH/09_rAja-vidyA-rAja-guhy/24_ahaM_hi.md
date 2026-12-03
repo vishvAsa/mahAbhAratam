@@ -2,19 +2,45 @@
 title = "24 अहं हि"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥9.24॥**प्रभुर् एव च** तत्र तत्र फलप्रदाता **च अहम्** एव इत्यर्थः।
+॥9.24॥
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥9.24॥ अविधि-पूर्वकत्व-विवरण-रूपतां; तथा-विधस्यात्यन्त-नैष्फल्य-शङ्का-परिहार-रूपतां च "**अहं हि**" इति श्लोकस्य दर्शयति -- **अत** इति।  
+सर्व-शब्देनेन्द्राद्य्-उद्देशेन क्रियमाणानाम् इत्य् अभिप्रेतम्।  
+**आराध्यश् चे**ति भोक्तृ-शब्दाभिप्रेतोक्तिः।  
+"च्यवन्ति" इत्य् अनेन कुतश्चिद् इति सिद्धं; तच् च तत्तत्-कर्म-साध्यम् अस्थिरं फलम् एवेति "यान्ति" इत्य् अनन्तर-श्लोक-वशाद् वाक्यान्तराच् च लब्धं; तद् आह -- **परिमिते**त्यादिना।  
+फलस्य परिमितत्वं देशतः कालतः स्वरूपतश् च। अतस् तद्-भागिनां च्यवन-स्वभावता।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥9.24॥ अविधिपूर्वकत्वविवरणरूपतां; तथाविधस्यात्यन्तनैष्फल्यशङ्कापरिहाररूपतां चअहं हि इति श्लोकस्य दर्शयतिअत इति। सर्वशब्देनेन्द्राद्युद्देशेन क्रियमाणानामित्यभिप्रेतम्। आराध्यश्चेति भोक्तृशब्दाभिप्रेतोक्तिः। च्यवन्ति इत्यनेन कुतश्चिदिति सिद्धम्; तच्च तत्तत्कर्मसाध्यमस्थिरं फलमेवेतियान्ति इत्यनन्तरश्लोकवशाद्वाक्यान्तराच्च लब्धं तदाहपरिमितेत्यादिना। फलस्य परिमितत्वं देशतः कालतः स्वरूपतश्च। अतस्तद्भागिनां च्यवनस्वभावता। प्रभुशब्दस्यात्रगतिर्भर्ता प्रभुः साक्षी \[9।18\] इत्यादिष्विव शास्तृत्वादिविवक्षाव्युदासाय योग्यमर्थमाहतत्रतत्रेति। सूत्रं च -- फलमत उपपत्तेः \[ब्र.सू.3।2।38\] इति। यथेन्द्राद्याराधनतया प्रयोगेऽपि तत्रतत्र फलप्रदोऽहम्; न तथा मदाराधनत्वेऽन्यः फलप्रद इत्येवकारार्थः।
-</details>
+**प्रभुर् एव च** तत्र तत्र फल-प्रदाता **चाहम्** एवेत्य् अर्थः।
 
 <details><summary>आदिदेवानन्दः</summary>
 
-9.24 I am 'the only Lord' - the meaning is that I alone am the bestower of rewards everywhere. How wonderful is this, that though devoting themselves to the same kind of action, on account of the difference in intention some partake of a very small reward with the likelihood of fall, while some others partake of a reward in the form of attainment of the Supreme Person which is unalloyed, limitless, and incomparable! Sri Krsna explains this:
+9.24 I am 'the only Lord' - the meaning is that I alone am the bestower of rewards everywhere.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रभु-शब्दस्यात्र
+
+> गतिर् भर्ता प्रभुः साक्षी \[9।18\]
+
+इत्यादिष्व् इव शास्तृत्वादि-विवक्षा-व्युदासाय योग्यम् अर्थम् आह -- **तत्र त्रे**ति।  
+सूत्रं च --
+
+> फलम् अत उपपत्तेः \[ब्र.सू.3।2।38\]
+
+इति।  
+यथेन्द्राद्याराधनतया प्रयोगे ऽपि तत्र तत्र फल-प्रदो ऽहं; न तथा मद्-आराधनत्वे ऽन्यः फल-प्रद इत्य् एवकारार्थः।
+</details>
+
+<details><summary>आदिदेवानन्दः - अग्रिम-श्लोक-प्रस्तावना</summary>
+
+How wonderful is this, that though devoting themselves to the same kind of action, on account of the difference in intention some partake of a very small reward with the likelihood of fall, while some others partake of a reward in the form of attainment of the Supreme Person which is unalloyed, limitless, and incomparable! Sri Krsna explains this:
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

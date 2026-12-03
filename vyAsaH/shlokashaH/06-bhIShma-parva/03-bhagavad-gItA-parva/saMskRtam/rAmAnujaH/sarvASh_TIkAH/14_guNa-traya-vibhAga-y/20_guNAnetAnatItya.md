@@ -2,19 +2,45 @@
 title = "20 गुणानेतानतीत्य"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥14.20॥ अयं देही देहसमुद्भवान् देहाकारपरिणतप्रकृतिसमुद्भवान् एतान् सत्त्वादीन् त्रीन् गुणान् अतीत्य तेभ्यश् च अन्यम्; ज्ञानैकाकारम् आत्मानम् पश्यन् जन्ममृत्युजरादुःखैर् विमुक्तो ऽमृतम् आत्मानम् अनुभवत्य् एष मद्भाव इत्यर्थः। अथ गुणातीतस्य स्वरूपसूचनाचारप्रकारं गुणात्ययहेतुं च पृच्छन् अर्जुन उवाच --
+॥14.20॥ 
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥14.20॥ तद् एवम् अनेक-श्रुति-स्मृत्यादि-विरुद्धं मुक्तस्य भगवत्त्वं कथम् उच्यत इति शङ्कायाम्  
+उक्तम् अर्थं "**कर्तृभ्य**" इत्यादिनानूद्यानन्तर-श्लोकम् अवतारयति --  
+**स भगवद्-भावः कीदृश** इति।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥14.20॥ तदेवमनेकश्रुतिस्मृत्यादिविरुद्धं मुक्तस्य भगवत्त्वं कथमुच्यते इति शङ्कायामुक्तमर्थं कर्तृभ्य इत्यादिनानूद्यानन्तरश्लोकमवतारयति -- स भगवद्भावः कीदृश इति। देहसमुद्भवान् इत्यत्र देहोत्पत्तिबीजभूतानिति परव्याख्यानमयुक्तम्;गुणाः प्रकृतिसम्भवाः \[14।5\] इतिवदत्रापि प्रकृतिपरिणतिरूपदेहाश्रयत्ववचनस्य युक्तत्वादित्यभिप्रायेणाहदेहाकारपरिणतप्रकृतिसमुद्भवानिति। वक्ष्यमाणप्रकारेण गुणात्ययो बद्धदशायामेवेत्याहगुणानतीत्य तेभ्योऽन्यमित्यादिना। जन्ममृत्युजरादुःखैः; जन्मादिकृतैर्दुःखैरित्यर्थः। जन्मादिभिस्तत्साध्यैश्च दुःखैरिति वा। मद्भावं सोऽधिगच्छति \[14।19\] इत्युक्तमेवविमुक्तोऽमृतमश्नुते इत्यनेन विवृतमित्याहआत्मानमनुभवतीति। एष मद्भाव इत्यर्थ इति -- एष इति न पुनः श्रुत्यादिविरुद्ध इत्यर्थः।
-</details>
+अयं देही **देह-समुद्भवान्** देहाकार-परिणत-प्रकृति-समुद्भवान् एतान् सत्त्वादीन् **त्रीन् गुणान् अतीत्य** तेभ्यश् चान्यं ज्ञानैकाकारम् आत्मानं पश्यन्  
+**जन्म-मृत्यु-जरा-दुःखैर् विमुक्तो ऽमृतम्** आत्मानम् अनुभवति।  
+एष मद्-भाव इत्य् अर्थः।
 
 <details><summary>आदिदेवानन्दः</summary>
 
-14.20 The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest, which 'arise in the body,' i.e., spring from Prakrti transformed into the form of the body - perceives the self as different from the Gunas and as of the form of knowledge only. Released thus from birth, death, old age and sorrow, It experiences the immortal self. This is what is meant by My likeness. Arjuna now wants to know about the characteristics of one who has transcended the Gunas and the means of such transcendence:
+The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest, which 'arise in the body,' i.e., spring from Prakrti transformed into the form of the body - perceives the self as different from the Gunas and as of the form of knowledge only. Released thus from birth, death, old age and sorrow, It experiences the immortal self. This is what is meant by My likeness.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**देह-समुद्भवान्** इत्य् अत्र देहोत्पत्ति-बीज-भूतान् इति पर-व्याख्यानम् अयुक्तम्;  
+"गुणाः प्रकृति-सम्भवाः" \[14।5\] इतिवद् अत्रापि प्रकृति-परिणति-रूप-देहाश्रयत्व-वचनस्य युक्तत्वाद् इत्य् अभिप्रायेणाह --  
+**देहाकार-परिणत-प्रकृति-समुद्भवान्** इति।  
+वक्ष्यमाण-प्रकारेण गुणात्ययो बद्ध-दशायाम् एवेत्य् आह --  
+**गुणान् अतीत्य तेभ्यो ऽन्यम्** इत्यादिना।  
+**जन्म-मृत्यु-जरा-दुःखैः** -- जन्मादि-कृतैर् दुःखैर् इत्य् अर्थः। जन्मादिभिस् तत्-साध्यैश् च दुःखैर् इति वा।  
+"मद्-भावं सो ऽधिगच्छति" \[14।19\] इत्य् उक्तम् एव "**विमुक्तो ऽमृतम् अश्नुत**" इत्य् अनेन विवृतम् इत्य् आह --  
+**आत्मानम् अनुभवती**ति।  
+**एष मद्-भाव इत्य् अर्थ** इति -- एष इति न पुनः श्रुत्यादि-विरुद्ध इत्य् अर्थः।
+</details>
+
+अथ गुणातीतस्य स्वरूप-सूचनाचार-प्रकारं गुणात्यय-हेतुं च पृच्छन्न् अर्जुन उवाच --
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Arjuna now wants to know about the characteristics of one who has transcended the Gunas and the means of such transcendence:
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

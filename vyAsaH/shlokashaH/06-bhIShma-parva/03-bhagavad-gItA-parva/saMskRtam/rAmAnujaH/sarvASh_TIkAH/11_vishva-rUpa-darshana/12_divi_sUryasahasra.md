@@ -2,19 +2,28 @@
 title = "12 दिवि सूर्यसहस्रस्य"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥11.12॥ तेजसो ऽपरिमितत्वदर्शनार्थम् इदम्। अक्षयतेजःस्वरूपम् इत्यर्थः।
+॥11.12॥
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**दिवि** इत्यादि-श्लोकस्य सङ्गतिम् आह -- **ताम् एवेति**।  
+निर्दिष्टस्य भास्वरत्वस्य निरतिशयत्व-लक्षणो विशेष उच्यत इत्य् अर्थः।
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥11.12॥ दिवि इत्यादिश्लोकस्य सङ्गतिमाह -- तामेवेति। निर्दिष्टस्य भास्वरत्वस्य निरतिशयत्वलक्षणो विशेष उच्यत इत्यर्थः। सङ्ख्याविशेषेण परिच्छिन्नत्वशङ्काव्युदासायाहतेजस इति।
-</details>
+तेजसो ऽपरिमितत्व-दर्शनार्थम् इदम्।  
+अक्षय-तेजः-स्वरूपम् इत्य् अर्थः।
 
 <details><summary>आदिदेवानन्दः</summary>
 
-11.12 This is for illustrating that His splendour is infinite. The meaning is that it is of the nature of inexhaustible radiance.
+This is for illustrating that His splendour is infinite. The meaning is that it is of the nature of inexhaustible radiance.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+सङ्ख्या-विशेषेण परिच्छिन्नत्व-शङ्का-व्युदासायाह -- **तेजस** इति।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>
