@@ -2,7 +2,7 @@
 title = "37 तस्मान्नार्हा वयम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.37॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

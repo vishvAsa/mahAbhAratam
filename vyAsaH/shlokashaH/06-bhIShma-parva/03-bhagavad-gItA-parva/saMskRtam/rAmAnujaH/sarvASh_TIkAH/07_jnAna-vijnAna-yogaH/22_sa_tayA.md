@@ -6,6 +6,8 @@ title = "22 स तया"
 
 ॥7.22॥ **स तया** निर्विघ्नया **श्रद्धया युक्तस्** **तस्य** इन्द्रादेर् **आराधनं** प्रति **ईहते**, चेष्टते।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He, endowed with that faith without obstacles, performs the worship of Indra and other divinities.
@@ -20,8 +22,11 @@ He, endowed with that faith without obstacles, performs the worship of Indra and
 यद्यपि **तस्याः** इति पदच्छेदः शक्यः, तथापि **राधनम्** इत्यस्योपसर्ग-रहितस्य आराधने प्रसिद्ध्य्-अभावात् तद्-अनादरः।  
 यद् वा फलितोक्तिर् इयं -- **राधनम्** इत्य् एव पदच्छेदः।
 </details>
+</details>
 
 **ततः** मत्-तनु-भूतेन्द्रादि-देवताराधनात् **तान्** एव **हि** स्वाभिलषितान् **कामान् मयैव विहितान् लभते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -42,9 +47,12 @@ Thence, i.e., from the worship of Indra and other divinities, who constitute My 
 
 इति तन्-निन्दा-प्रवृत्तत्वाद् इत्य् अभिप्रायेणोक्तं -- **तान् एव हि स्वाभिलषितान्** इति।
 </details>
+</details>
 
 यद्यप्य् आराधन-काले इन्द्रादयो मदीयास् तनवः, तत एव तद्-अर्चनं च मद्-आराधनम् इति न जानाति,  
 तथापि तस्य वस्तुतो मद्-आराधनत्वाद् आराधकाभिलषितम् अहम् एव विदधामि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -60,6 +68,7 @@ Although he does not know at the time of worship that divinities like Indra, who
 > इष्टापूर्तं बहुधा जातं जायमानं विश्वं बिभर्ति भुवनस्य नाभिः (म.ना.1।6)
 
 इति च श्रुतिः।
+</details>
 </details>
 </details>
 

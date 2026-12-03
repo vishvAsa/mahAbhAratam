@@ -6,6 +6,8 @@ title = "16 अनेकचित्तविभ्रान्ता"
 
 ॥16.16॥ अदृष्टेश्वरादि-सहकारम् ऋते स्वेनैव सर्वं कर्तुं शक्यम् इति कृत्वा, एवं कुर्याम्, एतच् च कुर्याम्, अन्यच् च कुर्याम् इत्य् **अनेक-चित्त-विभ्रान्ताः** -- अनेक-चित्ततया विभ्रान्ताः,  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 As do not accept the need for the help of past Karma and the Lord for their achievements and believe them to be only due to their own efforts, they are 'bewildered' by many thoughts, 'Thus I shall do, this I shall accomplish, and still another I shall achieve.'
@@ -19,8 +21,11 @@ As do not accept the need for the help of past Karma and the Lord for their achi
 **विभ्रान्ताः** विक्षिप्ता इत्य् अर्थः।  
 यद् वा विभ्रान्तिर् विपरीत-ज्ञानम्; मोहस् त्व् अज्ञानम्।
 </details>
+</details>
 
 एवं-रूपेण मोह-जालेन **समावृताः**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,8 +36,11 @@ In this way they are ensnared by the net of delusion.
 
 अथवा "अन्यथा चिन्तितं कार्यं देवेन कृतम् अन्यथा" इति न्यायाच् चिन्तानाम् एव भ्रान्ति-रूपत्वम् आह -- **एवं-रूपेणेति**।
 </details>
+</details>
 
 **काम-भोगेषु** प्रकर्षेण **सक्ताः**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,8 +54,11 @@ Highly addicted to sensual enjoyments,
 
 इत्य् अयम् अर्थ उपसर्गेण द्योत्यत इत्याह -- **प्रकर्षेण सक्ता** इति।
 </details>
+</details>
 
 मध्ये मृता **अशुचौ नरके पतन्ति**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -62,6 +73,7 @@ they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is 
 इत्य् उक्तम् आह -- **मध्ये मृता** इति।  
 अशुचौ काम-भोगे प्रसक्तानां तथा-विधम् एव फलम् इत्य् अभिप्रायेण नरकस्याशुचित्व-विशेषणम्।  
 पूय-रुधिर-वसादि-मयत्वं चाशुचित्वम्।
+</details>
 </details>
 </details>
 

@@ -13,6 +13,8 @@ title = "03 श्री भगवानुवाच"
 इत्यादिका।  
 **परमम् अक्षरं** प्रकृति-विनिर्मुक्तात्म-स्वरूपम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 8.3 The Lord said That which is the Supreme Imperishable (Aksara) has been named 'that brahman' The Aksara is that which cannot be destroyed and forms the totality of all individual selves. The Srutis say to this effect: 'The Avyakta is dissolved into the Aksara, the Aksara is dissolved into Tamas' (Su. U., 2). The supreme Aksara is the essential form of the self, separated from Prakrti.
@@ -31,9 +33,12 @@ title = "03 श्री भगवानुवाच"
 
 **परमम् अक्षरम्** इत्य् अत्र विशेषणाभिप्रेतम् आह -- **प्रकृति-विनिर्मुक्तम् आत्म-स्वरूपम्** इति।
 </details>
+</details>
 
 **स्वभावो ऽध्यात्मम् उच्यते** --  
 स्वभावः प्रकृतिर् अनात्म-भूतम् आत्मनि सम्बद्ध्यमानं भूत-सूक्ष्म--तद्-वासनादिकं पञ्चाग्नि-विद्यायां ज्ञातव्यतयोदितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,8 +66,11 @@ One's own material nature (the body) is spoken of as Adhyatma or that which dwel
 
 इत्य् अप्छब्दोपलक्षित-पञ्च-भूत-सूक्ष्म-वेद्यत्वं ह्य् उक्तम् इति भावः।
 </details>
+</details>
 
 तद् उभयं प्राप्यतया त्याज्यतया च मुमुक्षुभिर् ज्ञातव्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,12 +83,15 @@ Both these (the Aksara and the Adhyatma) should be known by the aspirants for li
 भूत-सूक्ष्मादि-कथनं च किम्-अर्थम्?  
 इत्य् अत्राह -- **तद् उभयम्** इति। यथा-क्रमम् अन्वयः।
 </details>
+</details>
 
 **भूत-भावो** मनुष्यादि-भावस् **तद्-उद्भवकरो** यो **विसर्गः** --  
 
 > पञ्चम्याम् आहुताव् आपः पुरुष-वचसो भवन्ति (छा॰ उ॰ 5।3।3)  
 
 इति श्रुति-सिद्धो योषित्-सम्बन्धजः, स **कर्म-सञ्ज्ञितः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -97,9 +108,12 @@ Karma is that force which produces the origination of mundane beings. 'Beings' h
 अत्र मूत्र-मरुन्-मलादि-विसर्ग-व्यवच्छेदार्थम् उक्तं -- **भूत-भावोद्भव-कर** इति।  
 तद् एव दर्शयति -- **योषित्-सम्बन्धज** इति। विसर्ग-विशेषण-सामर्थ्याद् एतत् सिद्धम्।
 </details>
+</details>
 
 तच् चाखिलं सानुबन्धम् उद्वेजनीयतया परिहरणीयतया च मुमुक्षुभिर् ज्ञातव्यम्।  
 परिहरणीयता चानन्तरम् एव वक्ष्यते -- "यद् इच्छन्तो ब्रह्मचर्यं चरन्ति" (गीता 8।11) इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -115,6 +129,7 @@ All the acts associated with that should be considered by aspirants after releas
 
 पञ्चाग्नि-विद्यायाम् उदित-सर्वावस्थानुयायित्व--दुस्त्यजत्व--जन्मादि-दुःख-करत्वादेः फलितत्वाज् जुगुप्सनीयता-रूपा भयावहत्व-रूपा चोद्वेजनीयता युक्ता।  
 **परिहरणीयता** तु कुतः सिद्ध्येत्? इत्य् अत्राह -- **परिहरणीयता चेति**।
+</details>
 </details>
 </details>
 

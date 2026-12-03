@@ -8,6 +8,8 @@ title = "19 तपाम्यहमहं वर्षम्"
 ग्रीष्मादाव् **अहम्** एव **वर्षं निगृह्णामि;**  
 तथा वर्षास्व् अपि **च** अहम् एवो**त्सृजामि।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I send out 'heat' in the form of fire, the sun etc. I 'hold back' the rain during summer. Likewise, I pour out the rains during the rainy season.
@@ -23,8 +25,11 @@ I send out 'heat' in the form of fire, the sun etc. I 'hold back' the rain durin
 अत्र पर्जन्यादि-रूपेणेति भाव्यम्। एवं रश्मि-विशेषो ऽपि ग्राह्यः।  
 "अहं क्रतुः" \[9।16\] इत्य् उपक्रम्य एतावताधियज्ञाधिप्रजाधिवेदाध्यात्माधिदैवत-विवक्षेति केचित्।
 </details>
+</details>
 
 **अमृतं चैव मृत्युश् च** येन जीवति लोको येन च म्रियते, तद् उभयम् अप्य् अहम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -38,10 +43,13 @@ I am 'immortality as well as death' - I am both these conditions through which t
 सुधा-परत्वे तु विषेण सह पठितव्यम्।  
 अमृत-सह-पाठाच् च मृत्यु-शब्दस्य वैवस्वतादि-परत्वम् अयुक्तम् इत्य् अभिप्रायेणाह -- **येनेति**।
 </details>
+</details>
 
 किम् अत्र बहुनोक्तेन **सद् असच् चा**प्य् **अहम्** एव।  
 सद् यद् वर्तते; असद् यद् अतीतम् अनागतं च;  
 सर्वावस्थावस्थित-चिद्-अचिद्-वस्तु-शरीरतया तत्तत्-प्रकारो ऽहम् एवावस्थित इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,8 +66,11 @@ Why say more; I am 'the being and the non-being.' Being is that which exists in 
 सर्वस्य भगवद्-आत्मकत्वं हि प्रकृतं; त्रैकालिक-समस्त-सङ्ग्रहौचित्याय वर्तमानत्वादि-विवक्षायाम् अपि चिद्-अचितोर् न त्यागः, तयोर् एव तत्तद्-अवस्था-विशेष-विशिष्ट-स्वरूप-विषयत्वात्।  
 अथवा **सर्वेत्यादिकम्**, "अहं क्रतुः" \[9।16\] इत्याद्य्-उक्त-कृत्स्न-वाक्यार्थ-कथनम् अनुध्येयम्।
 </details>
+</details>
 
 एवं बहुधा पृथक्त्वेन विभक्त-नाम-रूपावस्थित-कृत्स्न-जगच्-छरीरतया तत्-प्रकारो ऽहम् एवावस्थित इत्य् एकत्व-ज्ञानेनानुसन्दधानाश् च माम् उपासते, ते एव महात्मानः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -72,12 +83,16 @@ In this way, they (the wise) worship Me, contemplating, through the realisation 
 विशिष्टैकत्वम् इह विवक्षितं, न पुनः प्रलय-दशापन्नम् अविभक्तत्व-लक्षणम्।  
 प्रस्तुत-ज्ञान-यज्ञत्व-स्मारणाय **ज्ञानेनानुसन्दधाना** इत्य् उक्तम्।
 </details>
+</details>
 
 एवं महात्मनां ज्ञानिनां भगवद्-अनुभवैक-भोगानां वृत्तम् उक्त्वा, तेषाम् एव विशेषं दर्शयितुम् अज्ञानां काम-कामानां वृत्तम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, after depiciting the character of the noble-minded, whose enjoyment consists of only the experience of the Lord, and in order to bring into bolder relief their greatness, He describes the behaviour of ignorant men who covet the objects of desire.
+</details>
 </details>
 </details>
 

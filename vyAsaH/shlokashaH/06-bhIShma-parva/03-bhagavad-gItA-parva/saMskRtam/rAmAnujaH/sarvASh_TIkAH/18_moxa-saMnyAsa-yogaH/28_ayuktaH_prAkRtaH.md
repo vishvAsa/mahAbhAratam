@@ -6,6 +6,8 @@ title = "28 अयुक्तः प्राकृतः"
 
 ॥18.28॥ **अयुक्तः** शास्त्रीय-कर्मायोग्यः, विकर्मस्थः;
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Ayukta' is the doer who is unalified for acts enjoined by the Sastras; the meaning is that he is engaged in perverse acts;
@@ -22,8 +24,11 @@ title = "28 अयुक्तः प्राकृतः"
 
 इति।
 </details>
+</details>
 
 **प्राकृतः** अनधिगत-विद्यः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -34,8 +39,11 @@ who is 'unrefined', means one uninstructed;
 
 शास्त्राध्ययन-तदर्थोपदेशादि-जनित-सात्त्विक-कर्मानुष्ठानानुगुण-विशेष-राहित्यं प्राकृत-शब्देन विवक्षितम् इत्याह -- **अनधिगतविद्य** इति।
 </details>
+</details>
 
 **स्तब्धः** अनारम्भ-शीलः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,8 +54,11 @@ who is 'stubborn', means one who is not disposed to act;
 
 पूज्येष्व् अपि त्वरितावश्य-कर्तव्य-यथोचित-प्रणामाद्यारम्भ-विपरीतं स्तिमित-स्वभावत्वम् इह स्तब्ध-शब्दार्थ इत्याह -- **अनारम्भशील** इति।
 </details>
+</details>
 
 **शठः** अभिचारादि-कर्म-रुचिः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,8 +69,11 @@ who is 'depraved' means one who has the taste for black magic etc;
 
 गूढ-विप्रिय-कृत्त्वं शठत्वं, तच् च प्रकरणाच् छास्त्रोदित-तामस-कर्म-द्वारेत्याह -- **अभिचारादि-कर्म-रुचिर्** इति।
 </details>
+</details>
 
 **नैकृतिकः** वञ्चन-परः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -70,8 +84,11 @@ who is dishonest is one who is treacherous;
 
 पुनरुक्ति-परिहाराय माया-प्रतारणादि-लौकिक-कर्म-द्वारा नैकृतिकत्वम् आह -- **वञ्चनपर** इति।
 </details>
+</details>
 
 **अलसः** आरब्धेष्व् अपि कर्मसु मन्द-प्रवृत्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -85,8 +102,11 @@ who is 'indolent' is one who is not inclined to carry out actions undertaken;
 इति न्यायाच् छास्त्रीयेषु त्वरितेन भवितव्यं; तद्-वैपरीत्यम् इहालस्यं;  
 तत्रानारम्भस्य स्तब्ध-शब्देनोक्तत्वाद् **आरब्धेष्व्** इति विशेषितम्।
 </details>
+</details>
 
 **विषादी** अतिमात्रावसाद-शीलः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -103,9 +123,12 @@ who is 'despondent' is one given to excessive despondency;
 
 इति।
 </details>
+</details>
 
 **दीर्घसूत्री** अभिचारादि-कर्म कुर्वन् परेषु दीर्घ-काल-वर्त्य्-अनर्थ-पर्यालोचन-शीलः;  
 एवं-भूतो यः **कर्ता** स **तामसः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -119,15 +142,18 @@ and one who is 'dilatory', is a person who, while engaged in black magic, etc., 
 सूत्रणं चिन्तनं ताच्छील्यार्थ-प्रत्ययः दीर्घ-सूत्रणाद् दीर्घ-सूत्री।  
 निरपराध-शकुन्तादि-ग्रहणार्थ-दीर्घ-सूत्र-कर्तृ-समानतया दीर्घ-सूत्रीत्य् औपचारिक-ग्रहणं तु मन्दम् इति भावः।
 </details>
+</details>
 
 एवं कर्तव्य-कर्म-विषय-ज्ञाने कर्तव्ये च कर्मण्य् अनुष्ठातरि च गुणतस् त्रैविध्यम् उक्तम्;  
 इदानीं सर्व-तत्त्व-सर्व-पुरुषार्थ-निश्चय-रूपाया बुद्धेर् धृतेश् च गुणतस् त्रैविध्यम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

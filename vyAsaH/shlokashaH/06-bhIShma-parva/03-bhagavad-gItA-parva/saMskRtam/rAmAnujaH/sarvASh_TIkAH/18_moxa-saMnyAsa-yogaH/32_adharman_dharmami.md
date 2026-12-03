@@ -6,6 +6,8 @@ title = "32 अधर्मन् धर्ममिति"
 
 ॥18.32॥ **तामसी** तु बुद्धिस् **तमसाऽऽवृता** सती **सर्वार्थान् विपरीतान्** मन्यते।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverses every value.'
@@ -16,11 +18,14 @@ That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverse
 **तामसी** इत्यनेनैव तमो-मूलत्व-सिद्धेस् **तमसाऽऽवृता** इत्यनेन तादात्विक-तमो-निरुद्ध-प्रसरत्वं विवक्षितम् इत्याह --  
 **तमसाऽऽवृता सती**ति।
 </details>
+</details>
 
 **अधर्मं धर्मं**, धर्मं चाधर्मम्;  
 सन्तं चार्थम् असन्तम्; असन्तं चार्थं सन्तम्;  
 परं च तत्त्वम् अपरम्; अपरं च तत्त्वं परम्;  
 एवं सर्वं विपरीतं मन्यत इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -48,6 +53,7 @@ The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent
 यद्यपि उभयत्राधिष्ठान-भूते धर्मिण्य् अतद्धर्म एवाध्यास्यते,  
 तथापि स्वरूप-निरूपक-धर्म-वैपरीत्ये तामसता यथा शुक्ति-रजत-भ्रमे;  
 निरूपित-स्वरूप-विशेषक-धर्म-वैपरीत्ये तु राजसता यथा पीत-शङ्ख-भ्रम इति।
+</details>
 </details>
 </details>
 

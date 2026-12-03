@@ -6,6 +6,8 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 
 ॥18.12॥  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.12॥ लौकिक-फल-साधन-कर्म-प्रक्रिययैव हि वैदिकानाम् अपि फल-साधनत्व-व्यवस्थापनम्।  
@@ -19,12 +21,15 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 न हि भूमौ प्रमाद-निपतितं बीजं न फलति।  
 तस्माद् अमृत-रसार्थिनो विष-तरु-बीजावाप-तुल्यो ऽयं कर्म-कलाप इत्य् अभिप्रायेण फलितं स्वरूप-त्यागम् आह -- **अत** इति।
 </details>
+</details>
 
 **अनिष्टं** नरकादि-फलम्; **इष्टं** स्वर्गादि;  
 **मिश्रम्** अनिष्ट-सम्भिन्नं पुत्र-पश्व्-अन्नाद्य् --  
 एतत् **त्रिविधं कर्मणः फलम् अत्यागिनां** कर्तृत्व-ममता-फल-त्याग-रहितानां **प्रेत्य भवति** --  
 प्रेत्य कर्मानुष्ठानोत्तर-कालम् इत्य् अर्थः।  
 **न तु सन्न्यासिनां क्वचित्** -- न तु कर्तृत्वादि-परित्यागिनां क्वचिद् अपि मोक्ष-विरोधि फलं भवति।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,6 +49,7 @@ But 'to those who have renounced, none whatsoever,' viz., to those who have reli
 "**न तु सन्न्यासिनां क्वचित्**" इति व्यतिरेकोक्त्या तस्यापि बाधाच् चेत्य् अभिप्रायेणाऽऽह -- **कर्मानुष्ठानोत्तर-कालम्** इति।  
 अत्राप्य् अनिष्ट-फलानन्वयः पूर्वोक्त-रीत्या प्रामादिक-कर्म-विषयो मन्तव्यः।
 </details>
+</details>
 
 एतद् उक्तं भवति --  
 यद्यप्य् अग्निहोत्र-महायज्ञादीनि नित्यान्य् एव;  
@@ -53,6 +59,8 @@ But 'to those who have renounced, none whatsoever,' viz., to those who have reli
 > तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसानाशकेन (बृ॰ उ॰ 4।4।22)  
 
 इत्यादिभिर् इति।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,8 +83,11 @@ Here the purport is this: Agnihotra, the great sacrifices etc. are obligatory th
 अतो वेदनोत्पत्ति-द्वारेण परम्परया साधनत्वान् मोक्ष-विनियोगः।  
 अव्यवहित-साधन-विवक्षया तु "**नान्यः पन्थाः**" \[श्वेता.3।8, 6।15, ना.प.9।1, त्रि.म.ना.4।3, महाना.3, चित्त्यु.12।7\] इत्यादिभिर् निषेध इति भावः।
 </details>
+</details>
 
 तद् एवं क्रियमाणेष्व् एव कर्मसु कर्तृत्वादि-परित्यागः शास्त्र-सिद्धः सन्न्यासः स एव च त्याग इत्य् उक्तः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -92,15 +103,19 @@ Such giving up agency etc., are relevant only with regard to acts that are actua
 अस्मिन्न् एव श्लोके "**भवत्य् अत्यागिनां प्रेत्य न तु सन्न्यासिनां क्वचित्**" इति त्यागाभाव-विपर्ययस्य सन्न्यास-शब्देनानुकथनात्  
 त्याग-सन्न्यास-पृथक्त्व-शङ्का च परिहृतेत्याह -- **स एव च त्याग** इति।
 </details>
+</details>
 
 इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि कर्तृत्वानुसन्धानेनात्मन्य् अकर्तृत्वानुसन्धान-प्रकारम् आह।  
 तत एव फल-कर्मणोर् अपि ममता-परित्यागो भवतीति।  
 परम-पुरुषो हि स्वकीयेन जीवात्मना स्वकीयैश् च करण-कलेवर-प्राणैः स्व-लीला-प्रयोजनाय कर्माण्य् आरभते।  
 अतो जीवात्म-गतं क्षुन्-निवृत्त्यादिकम् अपि फलं तत्-साधन-भूतं च कर्म परम-पुरुषस्यैव --  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now explains the manner of realising that one is non-agent, by attributing all agency to God, who is the Supreme Person and the Inner Ruler, By cultivating this attitude, an aspirant can attain the renunciation of possessiveness with regard to actions and also their fruits. For it is the Supreme Person who performs all actions through the individual selves who belong to Him. The organs, bodies and Pranas of embodied beings are His. They exist for the sake of His own sport as the only purpose. Therefore, even the appeasement of hunger etc., and such other acts which affect the life of the individual souls and their works constitute only the means for accomplishing that purpose, namely, the sport of the Highest Purusa Himself. The purport of the argument is this: The analogy of seeds producing the tree and its fruits is not applicable to the actions of release-seekers. Their actions may look like those of fruit-seekers externally. But as mentally they do not entertain any such purpose, the conseence of their actions can be ite different. The purpose served by their actions is only affording sport for the Supreme Being.
+</details>
 </details>
 </details>
 

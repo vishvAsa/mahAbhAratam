@@ -6,10 +6,13 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 
 ॥7.13॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं स्व-याथात्म्यम् उपदिष्टम्;  
 अथ "**त्रिभिः**" इत्यादिना प्रकृत्यास्य तिरोधिम् उपदिशति -- "**अत्र माम्**" इत्य् अनेन।
+</details>
 </details>
 
 तद् एवं चेतनाचेतनात्मकं कृत्स्नं जगन् मदीयं  
@@ -19,6 +22,8 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 मच्-छरीर-भूतं, मद्-आत्मकं च इति  
 +अहम् एव कार्यावस्थायां कारणावस्थायां च  
 सर्व-शरीरतया सर्व-प्रकारो ऽवस्थितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -30,6 +35,7 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 "**भूमिर् आपो ऽनलः**" \[7।4\] इत्यारभ्योक्तं यथावस्थित-स्वरूपं गुण-मय-भावेभ्यः परत्व-प्रदर्शनायानूदितम् इति दर्शयितुम् आह -- **तद् एवम् इति**।  
 उत्पत्ति-प्रलययोर् अविरोधं सर्वेषु कल्पेषु तस्यैव कारणत्वं चाभिप्रेत्योक्तं -- **काले काल इति**।
 </details>
+</details>
 
 अतः कारणत्वेन शेषित्वेन च  
 ज्ञानाद्य्-असङ्ख्येय-कल्याण-गुण-गणैश् च  
@@ -37,9 +43,12 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 
 मत्तो ऽन्यत् केन +अपि कल्याण-गुण-गणेन परतरं न विद्यते।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, in regard to all these modes, I am superior to them, as I am their cause, principal, and as I possess a complex of countless auspicious attributes like knowledge, strength etc. In every way I remain as the highest being. There exists none higher than Myself.
+</details>
 </details>
 
 एवम्भूतं मां  
@@ -47,6 +56,8 @@ Thus, in regard to all these modes, I am superior to them, as I am their cause, 
 मद्-असाधारणैः कल्याण-गुण-गणैस्  
 तत्-तद्-भोग्यता-प्रकारैश् च **परम्** उत्कृष्टतमम्  
 **अव्ययं** सदैकरूपम् अपि
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -79,11 +90,14 @@ Such being the case, I am superior to these entities composed of the alities of 
 प्रत्येकं भोग्यतायाम् अनवधिकातिशय-परत्व-विशिष्ट इति भावः।  
 एवं निर्दिष्ट-भोग्यतम-स्वरूपस्याविकारित्वेन कालावच्छेद-व्युदास-परो ऽव्यय-शब्द इत्य् अभिप्रायेणाह -- **सदैकरूपम् इति**।
 </details>
+</details>
 
 तैर् एव **त्रिभिर् गुणमयैः** निहीनतरैः क्षण-विध्वंसिभिः  
 पूर्व-कर्मानुगुण-देहेन्द्रिय-भोग्यत्वेनावस्थितैः पदार्थैः  
 **मोहितं** देव-तिर्यङ्-मनुष्य-स्थावरात्मनावस्थितम्  
 **इदं जगन् नाभिजानाति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -114,6 +128,7 @@ How is it possible that all experiencing beings think as enjoyable objects which
 > विष्णु-माया-महावर्त-मोहान्ध-तमसावृताः (वि॰ पु॰ 5।30।17)
 
 इत्यादिकम् अत्रानुसन्धेयम्।
+</details>
 </details>
 </details>
 

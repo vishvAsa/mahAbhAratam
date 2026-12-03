@@ -2,9 +2,11 @@
 title = "17 अविनाशि तु"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-आत्मनस् त्व् अविनाशित्वं कथम् उपपद्यते इत्य् अत्र आह
+आत्मनस् त्व् अविनाशित्वं कथम् उपपद्यते इत्य् अत्राह
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -28,11 +30,19 @@ title = "17 अविनाशि तु"
 
 एवम् अपि विशेषो ऽस्तीति श्लोक-स्थ-**तु**-शब्दार्थः।  
 </details>
+</details>
 
 
 2.17 **तद्** आत्मतत्त्वम् **अविनाशि** इति **विद्धि**  
 **येन** आत्म-तत्त्वेन चेतनेन  
 तद्-व्यतिरिक्तम् **इदम्** अचेतनतत्त्वं **सर्वं ततं** व्याप्तम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Know that the self in its essential nature is imperishable. The whole of insentient matter, which is different (from the self), is pervaded by the self.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -65,11 +75,19 @@ title = "17 अविनाशि तु"
 
 इत्य् अभिप्रेतम् अत्र। 
 </details>
+</details>
 
 
 व्यापकत्वेन निरतिशय-सूक्ष्मत्वाद् आत्मनो विनाशानर्हस्य  
 तद्-व्यतिरिक्तो न कश्चित् पदार्थो विनाशं कर्तुम् अर्हति  
 तद्-व्याप्यतया तस्मात् स्थूलत्वात्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Because of pervasiveness and extreme subtlety, the self cannot be destroyed; for every entity other than the self is capable of being pervaded by the self, and hence they are grosser than It.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -106,17 +124,33 @@ title = "17 अविनाशि तु"
 **तस्मात् स्थूलत्वाद्** इत्य् एव हेतुः।  
 तस्यासिद्धि-परिहारायोक्तं **तद्-व्याप्यतयेति**।
 </details>
+</details>
 
 
 नाशकं हि शस्त्रं जलाग्नि-वाय्व्-आदिकं  
 नाश्यं व्याप्य शिथिली-करोति।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Destructive agents like weapons, water, wind, fire etc., pervade the substances to be destroyed and disintegrate them.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 व्याप्ति-पूर्वं दृष्टान्तम् आह **नाशकम्** इति।
 </details>
+</details>
 
 मुद्गरादयो ऽपि हि वेगवत्-संयोगेन वायुम् उत्पाद्य तद्-द्वारेण नाशयन्ति, 
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Even hammers and such other instruments rouse wind through violent contact with the objects and thery destroy their objects.
+</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -124,7 +158,6 @@ title = "17 अविनाशि तु"
 वायु-शब्देनात्रोपलक्षणया electron-कणान् अपि गृहीतुम् उचितम्। 
 वेङ्कटनाथार्येणेतोपि परिष्-क्रियते। 
 </details>
-
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -151,9 +184,17 @@ title = "17 अविनाशि तु"
 आक्रमण-मूलान्तर-वायु-निस्सरण-वशाद् वा  
 वायु-पूरित-भस्त्रिकाक्रमणादिष्व् इवेति।
 </details>
+</details>
 
 
 अत आत्मतत्त्वम् अविनाशि। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+So, the essential nature of the self being subtler than anything else, It is imperishable. (The Lord) now says that the bodies are perishable:
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -163,18 +204,6 @@ title = "17 अविनाशि तु"
 इति भावः।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-
-
-[रामानुजीये संवलितः।]
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-2.17 Know that the self in its essential nature is imperishable. The whole of insentient matter, which is different (from the self), is pervaded by the self. Because of pervasiveness and extreme subtlety, the self cannot be destroyed; for every entity other than the self is capable of being pervaded by the self, and hence they are grosser than It. Destructive agents like weapons, water, wind, fire etc., pervade the substances to be destroyed and disintegrate them. Even hammers and such other instruments rouse wind through violent contact with the objects and thery destroy their objects. So, the essential nature of the self being subtler than anything else, It is imperishable. (The Lord) now says that the bodies are perishable:
 </details>
 
 <details><summary>Govindacharya</summary>

@@ -2,7 +2,7 @@
 title = "06 न चैतद्विद्मः"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 अग्रिमम् ईक्षताम्।
 </details>

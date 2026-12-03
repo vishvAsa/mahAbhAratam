@@ -7,6 +7,8 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 ॥8.16॥ ब्रह्म-लोक-पर्यन्ता ब्रह्माण्डोदर-वर्तिनः सर्वे **लोकाः** भोगैश्वर्यालयाः **पुनरावर्तिनः** विनाशिनः।  
 अत ऐश्वर्य-गतिं प्राप्तानां प्राप्य-स्थान-विनाशाद् विनाशित्वम् अवर्जनीयम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 8.16 All the worlds, from the realm of Brahma included in the Brahmanda (cosmic sphere), are spheres in which experiences conferring Aisvarya (prosperity and power) can be obtained. But they are destructible and those who attain them are subject to return. Therefore destruction, i.e., return is unavoidable for the aspirants for Aisvarya, as the regions where it is attained perish.
@@ -29,9 +31,12 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 पुनरावृत्ति-शब्दस्याजहल्-लक्षणा-वृत्तेस् तल्-लोक-गत-पुरुष-पुनरावृत्तिर् एव वा द्वारम्।  
 फलितम् आह -- **अत** इति।
 </details>
+</details>
 
 **मां** सर्वज्ञं सत्य-सङ्कल्पं निखिल-जगद्-उत्पत्ति-स्थिति-लय-लीलं परम-कारुणिकं सदैकरूपं प्राप्तानां  
 विनाश-प्रसङ्गाभावात् तेषां **पुनर्जन्म न विद्यते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -43,13 +48,17 @@ On the contrary there is no rirth to those who attain Me, the Omniscient, who ha
 **माम्** इत्य् अत्र तु-शब्देन द्योतितान् अपुनरावृत्ति-हेतु-विशेषान् दर्शयति -- **मां सर्वज्ञम्** इत्यादिना।  
 असर्वज्ञम् असत्य-सङ्कल्पं कार्य-कोटि-घटितं (तमनिर्गुणं) निर्घृणं रजस्तमो-मूल-राग-द्वेषादि-नाना-विकार-शालिनं कञ्चन क्षुद्र-दैवतं प्राप्तानां हि तद्-अन्येन तेनैव वा पुनरावृत्तिः स्याद् इति विशेषणानां तात्पर्यम्।
 </details>
+</details>
 
 ब्रह्म-लोक-पर्यन्तानां लोकानां तद्-अन्तर्वर्तिनां च  
 परम-पुरुष-सङ्कल्प-कृताम् उत्पत्ति-विनाश-काल-व्यवस्थाम् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He now elucidates the time-period settled by the Supreme Person's will in regard to the evolution and dissolution of the worlds upto the cosmic sphere of Brahma and of those who are within them.
+</details>
 </details>
 </details>
 

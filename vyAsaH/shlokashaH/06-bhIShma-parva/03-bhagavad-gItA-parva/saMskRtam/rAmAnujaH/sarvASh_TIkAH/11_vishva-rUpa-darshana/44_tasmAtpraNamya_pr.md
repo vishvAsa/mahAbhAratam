@@ -6,6 +6,8 @@ title = "44 तस्मात्प्रणम्य प्रणिधाय"
 
 ॥11.44॥ **तस्मात् त्वाम् ईशम् ईड्यं प्रणम्य प्रणिधाय** च **कायं प्रसादये।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, bowing down and prostrating, I implore You, O adorable Lord, for Your mercy.
@@ -24,9 +26,12 @@ Therefore, bowing down and prostrating, I implore You, O adorable Lord, for Your
 इत्य् उक्त-रीत्या करण-पूर्तिः सूचिता।  
 **प्रणम्य प्रसादये** -- प्रसादार्थं प्रणमामीत्य् अर्थः।
 </details>
+</details>
 
 यथा कृतापराधस्यापि **पुत्रस्य**, यथा च **सख्युः**, प्रणाम-पूर्वकं प्रार्थितः **पिता सखा** वा प्रसीदति;  
 तथा त्वं परम-कारुणिकः प्रियः प्रियाय मे सर्वं सोढुम् अर्हसि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -36,6 +41,7 @@ Just as, when entreated with salutation, a father will show mercy to his son, or
 <details><summary>वेङ्कटनाथः</summary>
 
 **प्रसादये, सोढुम्** इत्याभ्याम् अर्थ-सिद्धं वदन् दृष्टान्त-दार्ष्टान्तिकयोः साधर्म्यम् उपपादयति -- **यथा कृतापराधस्यापीत्यादिना**।
+</details>
 </details>
 </details>
 

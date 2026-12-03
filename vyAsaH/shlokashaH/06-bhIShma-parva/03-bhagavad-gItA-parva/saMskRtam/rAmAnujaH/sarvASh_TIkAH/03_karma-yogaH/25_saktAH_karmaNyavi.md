@@ -2,9 +2,11 @@
 title = "25 सक्ताः कर्मण्यविद्वांसो"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 ॥3.25॥
 
@@ -13,30 +15,49 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 लोक-सङ्ग्रह-प्रकारश् च उच्यते  
 सक्ता इत्यादि-श्लोक-द्वयेन।
 </details>
+</details>
 
 
-॥3.25॥ **अविद्वांसः** आत्मन्य् अ-कृत्स्न-विदः  
+॥3.25॥ **अविद्वांसः** आत्मन्य् अ-कृत्स्न-विदः
 
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'The ignorant' are those people who do not know the entire truth about the self;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 अवेदनं प्रस्तुत-विषयम् इति ज्ञापनायोक्तम् —  
 आत्मन्य्-अकृत्स्न-विद इति।  
 एवम् उत्तरत्र विद्वान्, अज्ञानाम् इति शब्दयोर् अपि द्रष्टव्यम्।  
-अत्यन्तानात्म-ज्ञताव्युदासायाकृत्स्न-शब्दः।  
+अत्यन्तानात्म-ज्ञताव्युदासायाकृत्स्न-शब्दः।
+</details>
 </details>
 
-**कर्मणि सक्ताः** कर्मण्य् अवर्जनीय-सम्बन्धा  
+**कर्मणि सक्ताः** कर्मण्य् अवर्जनीय-सम्बन्धा
 
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'attached to their work' means they are inseparably yoked to work.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 पूर्वोक्तं प्रकृति-सम्बन्धेन कर्मणो ऽवर्जनीयत्वं  
 "सक्ताः" इत्यनेन विवक्षितम् इत्य् अभिप्रायेणाह —  
 कर्मण्य्-अवर्जनीय-सम्बन्धा इति।
 </details>
+</details>
 
 आत्मन्य् अकृत्स्न-वित्तया  
 
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 > "अविद्वांसः", "कर्मणि सक्ता" इत्य् उभयं  
 न सांसारिक-कर्म-तत्पर-पुरुष-विषयं,  
@@ -48,12 +69,20 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 इत्य् अभिप्रायेणात्मन्य् अकृत्स्न-वित्तयेत्यादिकम् उक्तम्।  
 एवम् उत्तरत्र "अज्ञानां कर्म-सङ्गिनाम्" [3.26] इत्यत्रापि ग्राह्यम्।
 </details>
+</details>
 
-तद्-अभ्यास-रूप-ज्ञान-योगे अनधिकृताः कर्म-योगाधिकारणः  
-कर्मयोगम् एव यथा आत्मदर्शनाय कुर्वते  
+तद्-अभ्यास-रूप-ज्ञान-योगे ऽनधिकृताः कर्म-योगाधिकारिणः  
+कर्मयोगम् एव यथात्मदर्शनाय कुर्वते  
 **तथा** आत्मनि कृत्स्न-वित्तया कर्मण्य् **असक्तः**
 
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Because of their incomplete knowledge of the self, they are not alified for Jnana Yoga which is of the nature of practising knowledge of the self. They are alified for Karma Yoga only.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 > यथा कुर्वन्ति तथा कुर्याद्
 
@@ -70,39 +99,44 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 इत्यभिप्रयन् वाक्यार्थम् आह — आत्मनीत्यादिना कुर्याद् इत्यन्तेन।
 </details>
+</details>
 
 
 ज्ञान-योगाधिकार-योग्यो ऽपि व्यपदेश्यः शिष्टः  
 
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 विद्वान्, असक्तः इत्य् उभाभ्यां फलितम् उक्तं  
-ज्ञान-योगाधिकार-योग्यो ऽपीति। 
+ज्ञान-योगाधिकार-योग्यो ऽपीति।
+</details>
 </details>
 
 
 **लोक**रक्षणार्थं स्वाचारेण शिष्ट-लोकानां धर्मनिश्चयं **चिकीर्षुः**  
 
-<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
 
 सङ्ग्रह-शब्देन लोक-रञ्जनादि-भ्रमव्युदासायाह — धर्म-निश्चयम् इति। +++(5)+++  
 लोकस्य सङ्ग्रहणम् एकीकृत्य स्वीकरणं,  
-स्वानुष्ठाने समान-अभिप्रायतया स-यूथ्यताऽऽपादनम्  
+स्वानुष्ठाने समानाभिप्रायतया स-यूथ्यताऽऽपादनम्  
 इत्यर्थः।
+</details>
 </details>
 
 
 कर्म-योगम् एव **कुर्यात्।**
-</details>
 
-<details><summary>वेदान्तदेशिकः</summary>
-
-...
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.25 'The ignorant' are those people who do not know the entire truth about the self; 'attached to their work' means they are inseparably yoked to work. Because of their incomplete knowledge of the self, they are not alified for Jnana Yoga which is of the nature of practising knowledge of the self. They are alified for Karma Yoga only. As they should practise Karma Yoga for the vision of the self in the same manner Karma Yoga should be practised by one who is recognised as virtuous, who is unattached to work by reason of the vision of the self, and who wishes that his conduct should give guidance to others in virtuous conduct. In this way he should protect the world from chaos by his example. Such a person, even though alified for Jnana Yoga, should practice Karma Yoga.
+As they should practise Karma Yoga for the vision of the self in the same manner Karma Yoga should be practised by one who is recognised as virtuous, who is unattached to work by reason of the vision of the self, and who wishes that his conduct should give guidance to others in virtuous conduct. In this way he should protect the world from chaos by his example. Such a person, even though alified for Jnana Yoga, should practice Karma Yoga.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

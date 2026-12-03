@@ -7,6 +7,8 @@ title = "29 जरामरणमोक्षाय"
 ॥7.29॥ **जरा-मरण-मोक्षाय** प्रकृति-वियुक्तात्म-स्वरूप-दर्शनाय **माम् आश्रित्य ये** यतन्ते,  
 **ते तद् ब्रह्म विदुर्, अध्यात्मं** च **कृत्स्नं विदुः, कर्म चाखिलं** विदुः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Those who take refuge in Me and strive for deliverance from old age and death, i.e., for the vision of the real nature of the self as distinct from the Prakrti, they know brahman (the pure individual self). They also know all about the individual self, and the whole of Karma. \[This attainment is known as Kaivalya, which means the aloofness of the self in absorption in Its own bliss.\]
@@ -20,6 +22,7 @@ Those who take refuge in Me and strive for deliverance from old age and death, i
 
 एषां ब्रह्माध्यात्म-कर्मादीनां सप्तानां प्रश्न-पूर्वकं प्रपञ्चो भविष्यति।  
 अत्र "**विदुः**" इति सिद्धवन् निर्देशो वर्तमानापदेशो ऽपि विध्यर्थः।
+</details>
 </details>
 </details>
 

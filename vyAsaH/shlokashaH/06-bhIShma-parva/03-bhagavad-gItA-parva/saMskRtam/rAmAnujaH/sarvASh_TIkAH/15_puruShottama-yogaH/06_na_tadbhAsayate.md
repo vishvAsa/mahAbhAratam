@@ -6,6 +6,8 @@ title = "06 न तद्भासयते"
 
 ॥15.6॥ **तद्** आत्म-ज्योतिर् **न सूर्यो भासयते न शशाङ्को न पावकश्** च।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The sun cannot illumine the light of the self, nor moon, nor fire.
@@ -27,8 +29,11 @@ The sun cannot illumine the light of the self, nor moon, nor fire.
 अत्रापि श्रुति-सिद्ध-स्वयञ्-ज्योतिष्ट्व-व्यञ्जक-धाम-शब्द-प्रयोगाज्  
 जीव-विषयो ऽयं श्लोक इति।
 </details>
+</details>
 
 ज्ञानम् एव हि सर्वस्य प्रकाशकम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -41,8 +46,11 @@ For, knowledge is indeed that which illumines them all.
 **सर्वस्येति** -- प्रकाश्य-वर्गस्य;  
 तत्-प्रकाशकतया ऽभिमत-सूर्यादि-ज्योतिषो ऽपीति भावः।
 </details>
+</details>
 
 बाह्यानि तु ज्योतींषि विषयेन्द्रिय-सम्बन्ध-विरोधि-तमो-निरसन-द्वारेणोपकारकाणि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,10 +66,13 @@ External lights, however, are helpful only in removing the darkness which hinder
 **सम्बन्ध-विरोधीति** सामग्री-मध्य-पाति-विशिष्ट-सम्बन्धाकार-विवक्षयोक्तम्।  
 न हि कुड्यादिवत् तमो व्यवधायकं; तमो-व्यवहितालोकस्थ-ग्रहणात्।
 </details>
+</details>
 
 अस्य च प्रकाशको योगस्  
 तद्-विरोधि चानादि-कर्म;  
 तन्-निवर्तनं चोक्तं भगवत्-प्रपत्ति-मूलम् असङ्गादि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -81,9 +92,12 @@ What reveals this (i.e., the self) is Yoga (i.e., meditation) only. Beginningles
 सांसारिकं कर्म योगोत्पत्ति-प्रतिबन्धकम् इत्य् अर्थः।  
 तर्हि सर्वेषां न सिद्ध्येद् इति शङ्कायां प्रकृतेन परिहरति -- **तन्-निवर्तनं चेति**।
 </details>
+</details>
 
 **यद् गत्वा** पुनर् **न निवर्तन्ते तत् परमं धाम**  
 परमं ज्योतिर् **मम** मदीयं मद्-विभूति-भूतो ममांश इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -125,10 +139,13 @@ That supreme light, reaching which they do not return any more is the self, whic
 तच् च विशेषण-विशेष्य-भावेनावस्थितेष्व् अपि विशिष्टैक्ये **विशेषणांशः** इत्यादि-व्यपदेशेषु तुल्यम्।  
 तस्माद् अत्रात्यन्त-भिन्नयोर् जीव-परयोर् विभूति-तद्वद्-भावेन विशिष्टैक्याद् विशेषण-भूतो जीवो निष्कृष्य व्यपदिश्यमानः प्रधानापेक्षयांश इति व्यपदिश्यत इति।
 </details>
+</details>
 
 आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम्।  
 आदित्यादीनि हि ज्योतींषि न ज्ञान-ज्योतिषः प्रकाशकानि;  
 ज्ञानम् एव हि सर्वस्य प्रकाशकम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -138,6 +155,7 @@ The supremacy of this light (i.e., individual self) consists in its capacity to 
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र निरङ्कुश-पारम्यवत्-परमात्म-व्यतिरिक्त-विषय-धाम-शब्द-निर्दिष्ट-ज्योतिर्-विशेषण-भूतं परमत्वं सन्निहित-ज्योतिरपेक्षयेति, तत्-फलितम् आह -- **आदित्यादीनाम् अपीति**।
+</details>
 </details>
 </details>
 

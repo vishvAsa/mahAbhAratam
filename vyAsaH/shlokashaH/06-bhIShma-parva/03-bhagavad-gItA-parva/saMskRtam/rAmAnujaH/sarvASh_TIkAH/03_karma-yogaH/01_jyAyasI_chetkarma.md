@@ -2,10 +2,12 @@
 title = "01 ज्यायसी चेत्कर्मणस्ते"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥3.1॥ अर्जुन उवाच  
-यदि **कर्मणो बुद्धिः** एव **ज्यायसी** इति **ते मता**  
+यदि **कर्मणो बुद्धिर्** एव **ज्यायसी**ति **ते मता**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -15,9 +17,17 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 
 प्रथम-श्लोकस्यान्वयं तावद् आह — यदीति।
 </details>
+</details>
 
 
 किमर्थं तर्हि **घोरे कर्मणि मां नियोजयसि**?  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+3.1 'Arjuna said If you consider that knowledge is superior to works, why do you engage me in this terrible deed;'
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -36,19 +46,30 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 
 इत्य्-आदिकम् आशङ्क्याह — एतद् उक्तम् इति। 
 </details>
+</details>
 
 
 एतद् उक्तं भवति -  
 
-> > ज्ञाननिष्ठैव आत्मावलोकनसाधनं,  
+> > ज्ञाननिष्ठैवात्मावलोकनसाधनं,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 तत्र बुद्धेर् ज्यायस्त्व-प्रकारं  
 पूर्वं तद्-उक्ति-प्रकारं चाह — ज्ञान-निष्ठैवेति।  
 </details>
+</details>
 
 > > कर्मनिष्ठा तु तस्या निष्पादिका आत्मावलोकन-साधन-भूता च,  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+What is said here is this: If the firm adherence to knowledge is the only means to the vision of the self, then how can one accept the idea that devotion to works (Karma) leads to it;
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -60,18 +81,34 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 यथाऽधिकारं नियोगानर्हत्वाय  
 ज्ञान-निष्ठा-निष्पादनस्य कर्म-प्रत्यनीक-रूपत्वम् उक्तं प्रकटयति — आत्मेति।
 </details>
+</details>
 
 > > ज्ञान-निष्ठा सकलेन्द्रिय-मनसां शब्दादि-विषय-व्यापारोपरति-निष्पाद्या  
 > 
 > इत्य् अभिहिता।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+It was said before that this firm devotion to knowledge, which forms the means for the vision of the self, could arise by the cessation of the activities of all the senses and the mind in relation to their respective objects such as sound.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "यदा संहरते" 2।58 इत्य्-आद्य्-उक्तं स्मारयति — सकलेन्द्रियेत्यादिना।
 </details>
+</details>
 
-> इन्द्रिय-व्यापारोपरति-निष्पाद्यम् आत्मावलोकनं चेद् सिषाधयिषितं  
-सकल-कर्म-निवृत्ति-पूर्वक-- ज्ञान-निष्ठायाम् एव अहं नियोजयितव्यः।  
+> इन्द्रिय-व्यापारोपरति-निष्पाद्यम् आत्मावलोकनं चेत् सिषाधयिषितं  
+सकल-कर्म-निवृत्ति-पूर्वक-- ज्ञान-निष्ठायाम् एवाहं नियोजयितव्यः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+If the vision of the self is to be attained, which arises by the cessation of the activities of the senses, I should be guided to engage myself solely to acire firm devotion to knowledge, which is preceded by the abandoning of all works.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -80,6 +117,7 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 फलितम् आह — इन्द्रिय-व्यापारेति।  
 सकल-कर्मेत्य् अ-सङ्ग-कर्म-सङ्ग्रहण-परम्। 
 </details>
+</details>
 
 
 > किमर्थं घोरे कर्मणि सर्वेन्द्रियव्यापाररूपे  
@@ -87,6 +125,13 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 मां नियोजयसि 
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+For what purpose, then, do you engage me in this terrible deed, which consists in the activities of all the senses, and is thus an obstacle for the vision of the self;
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -118,17 +163,6 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 तथापि कथं घोरत्वम् इत्यत्राह — आत्मावलोकन-विरोधिनीति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.1 'Arjuna said If you consider that knowledge is superior to works, why do you engage me in this terrible deed;' What is said here is this: If the firm adherence to knowledge is the only means to the vision of the self, then how can one accept the idea that devotion to works
-(Karma) leads to it; It was said before that this firm devotion to knowledge, which forms the means for the vision of the self, could arise by the cessation of the activities of all the senses and the mind in relation to their respective objects such as sound. If the vision of the self is to be attained, which arises by the cessation of the activities of the senses, I should be guided to engage myself solely to acire firm devotion to knowledge, which is preceded by the abandoning of all works.
-For what purpose, then, do you engage me in this terrible deed, which consists in the activities of all the senses, and is thus an obstacle for the vision of the self;
 </details>
 
 <details><summary>Govindacharya</summary>

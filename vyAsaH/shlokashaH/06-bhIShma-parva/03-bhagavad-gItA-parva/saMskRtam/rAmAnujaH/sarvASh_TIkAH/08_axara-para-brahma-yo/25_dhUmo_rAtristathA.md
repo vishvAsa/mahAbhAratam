@@ -6,6 +6,8 @@ title = "25 धूमो रात्रिस्तथा"
 
 ॥8.25॥ एतच् च धूमादि-मार्गस्थ-पितृ-लोकादेः प्रदर्शनम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This denotes the world of the manes etc., described by the term 'starting with smoke.'
@@ -15,8 +17,11 @@ This denotes the world of the manes etc., described by the term 'starting with s
 
 **पितृ-लोकादेर्** इत्य् आदि-शब्देनाकाश-चन्द्र-ग्रहणम्।
 </details>
+</details>
 
 अत्र **योगि**-शब्दः पुण्य-कर्म-सम्बन्धि-विषयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -32,6 +37,7 @@ Here the term Yogin connotes one associated with good actions.
 > अथ य इमे ग्राम इष्टापूर्ते दत्तम् इत्य् उपासते ते धूमम् अभिसम्भवन्ति \[छां.उ.5।10।13\]
 
 इत्यादिका श्रुतिर् अत्रोपबृंहिता।
+</details>
 </details>
 </details>
 

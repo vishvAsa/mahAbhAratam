@@ -6,6 +6,8 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 
 ॥4.12॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.12॥ एवम् अध्यायार्थतया ऽभिहितेषु षट्सु प्रसञ्जकं प्रासङ्गिकं चोक्तम्।  
@@ -14,8 +16,11 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 तत्राधिकारि-विषयाश् चत्वारः, कर्म-स्वरूप-विषयौ द्वाव् इत्य् अवान्तर-विभागः।  
 तद् इदम् अभिप्रयन् प्रथमं श्लोकम् अवतारयति -- **इदानीम्** इति।
 </details>
+</details>
 
 सर्व एव पुरुषाः **कर्मणां** फलं काङ्क्षमाणा इन्द्रादि-**देवता** यथा-शास्त्रं **यजन्ते** आराधयन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -32,8 +37,11 @@ All men, desirous of the fruits of their actions, 'sacrifice', i.e., worship or 
 एतेन तत्तद्-देवताराधन-भूतानां दान-होमादीनाम् अपि सङ्ग्रहः।  
 **सर्वाणीन्द्रिय-कर्माणि** \[4।27\] इत्य् अनन्तरम् एतद् व्यञ्जयिष्यति।
 </details>
+</details>
 
 न तु कश्चिद् अनभिसंहित-फल इन्द्रादि-देवतात्म-भूतं सर्व-यज्ञानां भोक्तारं मां यजते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,9 +58,12 @@ But nobody worships Me abandoning attachment to fruits - Me, who am the Self of 
 
 इत्यादि वक्ष्यमाणं सूचितम्।
 </details>
+</details>
 
 कुत एतद्? यतः **क्षिप्रम्** अस्मिन्न् एव **मानुषे लोके कर्मजा** पुत्र-पश्व्-अन्नाद्या **सिद्धिर् भवति।**  
 मनुष्य-लोक-शब्दः स्वर्गादि-लोक-प्रदर्शनार्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -73,6 +84,7 @@ Why is this so; Because in this world of men, fruits in the form of sons, cattle
 मानुष-लोकौचित्येन सिद्धिं विशेषयति -- **पुत्र-पश्व्** इत्यादि।  
 अपवर्ग-प्रकरण-फलितम् आह -- **मनुष्येति**।
 </details>
+</details>
 
 सर्व एव हि लौकिकाः पुरुषा  
 अक्षीणानादि-काल-प्रवृत्तानन्त-पाप-सञ्चयतया  
@@ -80,6 +92,8 @@ Why is this so; Because in this world of men, fruits in the form of sons, cattle
 पुत्र-पश्व्-अन्नादि-स्वर्गाद्य्-अर्थतया  
 सर्वाणि कर्माणीन्द्रादि-देवताराधन-मात्राणि कुर्वते,  
 न तु कश्चित् संसारोद्विग्न-हृदयो मुमुक्षुर् उक्त-लक्षणं कर्म-योगं मद्-आराधन-भूतम् आरभत इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -98,16 +112,20 @@ Because the unending accumulation of evil heaped up from beginningless time has 
 एतेन **कर्मणां सिद्धिम्** इत्य् अत्र **सिद्धि**-शब्दः सामान्य-विषय इति दर्शितम्।  
 **सर्वाणि कर्माणि** याग-दान-होमादीनि।
 </details>
+</details>
 
 यथोक्त-कर्म-योगारम्भ-विरोधि-पाप-क्षय-हेतुम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now speaks of the cause which annuls the evil obstructing the starting of Karma Yoga.
 </details>
 </details>
+</details>
 
 <details><summary>Govindacharya</summary>
 
-‘Those who wish for the fulfilment of works, worship the devatas (lower gods) here. In mortal realms, work-born fruit is speedily realized.’
+'Those who wish for the fulfilment of works, worship the devatas (lower gods) here. In mortal realms, work-born fruit is speedily realized.'
 </details>

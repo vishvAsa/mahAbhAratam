@@ -6,6 +6,8 @@ title = "18 अहङ्कारम् बलम्"
 
 ॥16.18॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥16.18॥ पुनरुक्त्यादि-परिहारायानन्तर-श्लोकस्य सात्त्विक-यजनेतिकर्तव्यता-रूप-गुण-वैपरीत्य-परत्वम् आह -- **ते चेदृग्-भूता यजन्त** इति।  
@@ -21,43 +23,61 @@ title = "18 अहङ्कारम् बलम्"
 तद्-उभय-मूलो दर्पः सर्वावज्ञान-हेतुः पूज्य-पूजा-प्रतिस्पर्धी;  
 भगवत्-प्रसादाद् एवेष्ट-प्राप्त्य्-अनिष्ट-परिहाराव् इत्य् अस्य विपरीतौ काम-क्रोधाव् इति क्रमेण दाम्भिक-यज्ञेतिकर्तव्यता-क्रमं विवृणोति -- **अनन्यापेक्ष** इत्यादिभिः।
 </details>
+</details>
 
 अनन्यापेक्षो ऽहम् एव सर्वं करोमीत्य् एवं-रूपम् **अहङ्कारम्** आश्रिताः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 They depend on their egoism in the form of 'I can do everything without the help of anyone';
 </details>
+</details>
 
 तथा सर्वस्य करणे मद्-बलम् एव पर्याप्तम् इति च **बलम्;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 likewise, in performing everything they depend on their power, 'My power is sufficient';
 </details>
+</details>
 
 अतो मत्-सदृशो न कश्चिद् अस्तीति च **दर्पम्;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 hence pride takes the following form, 'There is nobody like myself.
 </details>
+</details>
 
 एवं-भूतस्य मम काम-मात्रेण सर्वं सम्पत्स्यत इति **कामम्;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Desire takes the form of, 'Because I am so, everything is fulfilled by my mere desire.'
 </details>
+</details>
 
 मम ये अनिष्ट-कारिणस् तान् सर्वान् हनिष्यामीति **च क्रोधम्;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 'Wrath consits in conceiving, 'I shall slay those who cause evil to me.'
 </details>
+</details>
 
 एवम् एतान् **संश्रिताः**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -68,8 +88,11 @@ Thus, depending on themselves,
 
 **संश्रिताः** सम्यग् आश्रिताः -- निरपेक्ष-हेतुत्वेनाभिमन्यमाना इत्य् अर्थः।
 </details>
+</details>
 
 स्व-देहेषु **परदेहेषु** चावस्थितं सर्वस्य कारयितारं पुरुषोत्तमं **माम्**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -82,8 +105,11 @@ Thus, depending on themselves,
 पुरुषोत्तम-प्रकरणे हि स्मृत्यादि-प्रवर्तनाय "सर्वस्य चाहं हृदि सन्निविष्टः" [15।15] इत्य् उक्तं,  
 तद् एवात्र **माम् आत्म-पर-देहेषु** इत्य् अनेन स्मार्यत इति च भावः।
 </details>
+</details>
 
 **अभ्यसूयकाः प्रद्विषन्तः** कुयुक्तिभिर् मत्-स्थितौ दोषम् आविष्कुर्वन्तो माम् असहमानाः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -116,8 +142,11 @@ they evince malice towards Me, the Supreme Person abiding in their own bodies as
 
 इत्यादि चात्रानुसन्धेयम्।
 </details>
+</details>
 
 अहङ्कारादिकान् संश्रिता यागादिकं सर्वं क्रिया-जातं कुर्वत इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -127,6 +156,7 @@ they perform all acts like sacrifices etc., depending only on their egoism.
 <details><summary>वेङ्कटनाथः</summary>
 
 **नाम-यज्ञैः** [16।17] इत्य् अस्योपलक्षणम् आह -- **यागादिकं सर्वम्** इति।
+</details>
 </details>
 </details>
 

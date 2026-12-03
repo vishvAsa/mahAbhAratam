@@ -2,7 +2,9 @@
 title = "23 यदि ह्यहम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -11,11 +13,14 @@ title = "23 यदि ह्यहम्"
 > कर्तव्य-प्रयोजनयोर् अभावे किम्-अर्थं तर्हि कर्म क्रियते  
 
 इति शङ्कायाम् उच्यते —  
-"यदि ह्य् अहम्" इति।  
+"यदि ह्य् अहम्" इति।
+</details>
 </details>
 
 
 ॥3.23॥ अहं सर्वेश्वरः सत्यसङ्कल्पः स्व-सङ्कल्प-कृत-- जगद्-उदय-विभव-लय-लीलः  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -35,11 +40,14 @@ title = "23 यदि ह्यहम्"
 ज्ञान-प्रदानादि-द्वारा प्रवर्तनार्थं  
 जगद्-उपकृति-मर्त्यो जातो ऽपीत्य्-उक्तम्;  
 अन्यथा भूतावेश-न्यायेन प्रवर्तितानां शास्त्र-वश्यताभावात्  
-तत्-तद्-अनुष्ठानाधीनं फलं न स्यात्।  
+तत्-तद्-अनुष्ठानाधीनं फलं न स्यात्।
+</details>
 </details>
 
 
 स्व-च्छन्दतो जगद्-उपकृतये मर्त्यो जातो ऽपि  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -61,18 +69,24 @@ title = "23 यदि ह्यहम्"
 
 इत्य्-आदिकम् अत्रानुसंहितम्।
 </details>
+</details>
 
 
-मनुष्येषु शिष्ट-जनाग्रेसर--वसु-देव-गृहे अवतीर्णस्  
+मनुष्येषु शिष्ट-जनाग्रेसर--वसु-देव-गृहे ऽवतीर्णस्  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 अनुविधेयानुष्ठानत्व-सिद्ध्य्-अर्थं  
 हि-शब्द-द्योतित-- प्रसिद्धि-प्रकार-विवरणार्थं चोक्तं —  
-"मनुष्येषु" इत्यादि।  
+"मनुष्येषु" इत्यादि।
+</details>
 </details>
 
 तत्-कुलोचिते **कर्मणि**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -91,26 +105,45 @@ title = "23 यदि ह्यहम्"
 प्राकृतम् एव विग्रहं तत्-तज्-जातीय-सन्निवेशं परिणमयति;  
 तत्र तत्-तज्-जातीयत्व-बुद्ध्या पुरुषाणाम् अनुविधेयानुष्ठानत्वं स्याद् इति।
 </details>
+</details>
 
 
-अतन्द्रितः सर्वदा **यदि न वर्तेयम्**  
+अतन्द्रितः सर्वदा **यदि न वर्तेयम्**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+If I, the Lord of all, whose will is always true, whose sport consists in creation, sustentation and dissolution of universe at My will, even though I am born at My pleasure as a man to help the world - if, I thus incarnating in the family of Vasudeva who is the foremost among virtuous men, did not contine to work unwearied at all times suitable to that family,
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 "अतन्द्रितः" — अनुदासीनः।  
 "सर्वदा" इति जातुशब्दार्थः; "जातु अपि" इति हि तद्-अभिप्रायः।
 </details>
+</details>
 
 
 **मम** शिष्ट-जनाग्रेसर--वसु-देव-सूनोर् **वर्त्म**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
-अनुविधेयत्वोपयुक्तप्रकारविवक्षां "मम" इत्य् अत्रापि दर्शयति — "मम शिष्ट..." इति। 
+अनुविधेयत्वोपयुक्तप्रकारविवक्षां "मम" इत्य् अत्रापि दर्शयति — "मम शिष्ट..." इति।
+</details>
 </details>
 
 अकृत्स्न-विदः शिष्टाश् च  
-"सर्व-प्रकारेणायम् एव धर्म" इति **अनुवर्तन्ते**।  
+"सर्व-प्रकारेणायम् एव धर्म" इत्य् **अनुवर्तन्ते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+then, these men with incomplete knowledge would follow My path, thinking that the way adopted by the son of virtuous Vasudeva alone is the real way.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -119,7 +152,8 @@ title = "23 यदि ह्यहम्"
 इत्य्-अभिप्रायेणाह — "सर्वप्रकारेण" इति।  
 
 "अनुवर्तन्ते" — अनुवर्तेरन् इत्य्-अर्थः;  
-प्रसङ्ग-रूपस्यापि सिद्धवत्-काराभिप्रायेण वर्तमान-व्यपदेशः। 
+प्रसङ्ग-रूपस्यापि सिद्धवत्-काराभिप्रायेण वर्तमान-व्यपदेशः।
+</details>
 </details>
 
 
@@ -128,6 +162,13 @@ title = "23 यदि ह्यहम्"
 आत्मानम् अनुपलभ्य  
 निरय-गामिनो भवेयुः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+And in place of winning the self, they would go to Naraka because of their failure to do what ought to be done and also because of the sin arising from non-performance of duty.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 वक्ष्यमाण-प्रसङ्गार्थं  
@@ -135,15 +176,6 @@ title = "23 यदि ह्यहम्"
 अनिष्ट-प्रसङ्ग-परत्वायाह — ते च इति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.23 If I, the Lord of all, whose will is always true, whose sport consists in creation, sustentation and dissolution of universe at My will, even though I am born at My pleasure as a man to help the world - if, I thus incarnating in the family of Vasudeva who is the foremost among virtuous men, did not contine to work unwearied at all times suitable to that family, then, these men with incomplete knowledge would follow My path, thinking that the way adopted by the son of virtuous Vasudeva alone is the real way. And in place of winning the self, they would go to Naraka because of their failure to do what ought to be done and also because of the sin arising from non-performance of duty.
 </details>
 
 <details><summary>Govindacharya</summary>

@@ -9,6 +9,8 @@ title = "22 श्री भगवानुवाच"
 सत्त्व-रजस्-तमसां कार्याणि प्रकाश-प्रवृत्ति-मोहाख्यानि यो **न द्वेष्टि;**  
 तथा, आत्म-व्यतिरिक्तेष्व् इष्टेषु वस्तुषु तान्य् एव **निवृत्तानि न काङ्क्षति।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Lord said He does not hate the effects of Sattva, Rajas and Tamas known as illumination, activity and delusion respectively, when they are prevailing in regard to undesired things other than the self; nor longs for them when they cease, i.e., when desired things other than the self become unavailable. Hating things not conducive to the realisations of the self and longing for things conducive thereof, do not come under this law stated in the Verse.
@@ -28,6 +30,7 @@ The Lord said He does not hate the effects of Sattva, Rajas and Tamas known as i
 
 -- इति।  
 द्वेष-काङ्क्षयोः प्रतिषेधार्थ-प्रसङ्ग-सिद्ध्य्-अर्थम् इष्टानिष्टोक्तिः।
+</details>
 </details>
 </details>
 

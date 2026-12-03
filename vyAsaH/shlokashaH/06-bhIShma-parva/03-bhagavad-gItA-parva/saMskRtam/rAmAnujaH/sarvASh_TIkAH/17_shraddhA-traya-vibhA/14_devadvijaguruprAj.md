@@ -6,13 +6,18 @@ title = "14 देवद्विजगुरुप्राज्ञपूज�
 
 ॥17.14॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 आहारादीनां सात्त्विकत्वादि-त्रैविध्ये प्रक्रान्ते  
 तपसः करण-भेदेन त्रैविध्योक्तिः किम्-अर्था इत्य् अत्राऽऽह -- **अथ** इति।
 </details>
+</details>
 
 **देव-द्विज-गुरु-प्राज्ञानां पूजनम्,**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -38,8 +43,11 @@ The worship of the gods, the twice-born, preceptors and enlightened ones;
 
 इति।
 </details>
+</details>
 
 **शौचं** तीर्थ-स्नानादिकम्,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,8 +58,11 @@ purity, viz., by ablutions in sacred water;
 
 शुद्धि-रूपस्य फल-भूतस्य शौचस्य तपस्त्वेन विभजनायोगात् तद्-हेतुम् आह -- **तीर्थ-स्नानादिकम्** इति।
 </details>
+</details>
 
 **आर्जवं** यथा-वाङ्-मनः-शारीर-वृत्तम्,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -62,8 +73,11 @@ uprightness, viz., bodily action in accordance with the mind;
 
 आर्जवस्य शारीर-तपस्त्वेन व्यपदेशार्थं वाङ्-मनः-कायानाम् ऐकरूप्यं शरीर-प्रधानतया व्यपदिशति -- **यथा वाङ्-मनश्-शारीर-वृत्तम्** इति।
 </details>
+</details>
 
 **ब्रह्मचर्यं** योषित्सु भोग्यता-बुद्धि-युक्तेक्षणादि-रहितत्वम्,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -81,12 +95,16 @@ continence, viz., absence of looking at women etc., considering them as objcts o
 इत्यादिना मैथुनत्वेन विभज्य स्मरन्तीति प्राग् एव दर्शितम्।  
 अत्रापीक्षणादि-रहितत्व-ग्रहणं ब्रह्मचर्यस्य शारीर-तपस्त्व-ज्ञापनाय।
 </details>
+</details>
 
 **अहिंसा** अप्राणि-पीडा, एतत् **शारीरं तप उच्यते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 non-injury, viz., not hurting any being - these constitute the austerity of the body.
+</details>
 </details>
 </details>
 

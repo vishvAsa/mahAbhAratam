@@ -2,7 +2,9 @@
 title = "08 नियतङ् कुरु"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -14,10 +16,18 @@ title = "08 नियतङ् कुरु"
 
 इत्य् आदेः साक्षाद् उत्तरम् आह - "नियतम्" इत्य् आदिना।
 </details>
+</details>
 
 
 ॥3.8॥ **नियतं** व्याप्तम्।  
 प्रकृति-संसृष्टेन हि व्याप्तं **कर्म**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Obligatory' (Niyatam) means 'concomitant' (Vyaptam); for action is concomitant with that which is conjoined with Prakrti or the body.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -38,13 +48,21 @@ title = "08 नियतङ् कुरु"
 "केन किं-निबन्धना व्याप्तिः" इत्य् अत्राह  
 प्रकृति-संसृष्टेनेति।  
 </details>
+</details>
 
 प्रकृति-संसृष्टत्वम् अनादि-वासनया।
 
 नियतत्वेन सुशकत्वाद्, असम्भावित-प्रमादत्वाच् च कर्मणः  
-कर्म एव **कुरु**।  
+कर्मैव **कुरु**।  
 **अकर्मणः** ज्ञान-निष्ठाया अपि  
-**कर्म एव ज्यायः**।   
+**कर्मैव ज्यायः**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+The contact with Prakrti has arisen from beginingless subtle impressions (Vasanas). You must perform work, because the performance of action is easy and may not cause accidents by reason of its being obligatory. Action is superior to non-action, i.e., even to the devotee of Jnana.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -53,12 +71,20 @@ title = "08 नियतङ् कुरु"
 विभक्तेश् च पञ्चमीत्वेनावधि-विषयत्वं व्यञ्जयति  
 ज्ञान-निष्ठाया अपीति। 
 </details>
+</details>
 
 
 > नैष्कर्म्यं पुरुषो ऽश्नुते (गीता 3।4)
 
 इति प्रक्रमाद्  
 अकर्म-शब्देन ज्ञाननिष्ठैवोच्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Because of the instruction at the beginning (of this context), 'No man experiences freedom from activity' (3.4), devotion to Jnana alone is indicated by the word, 'Non-action' (Akarma).
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -81,11 +107,19 @@ title = "08 नियतङ् कुरु"
 अतो ज्ञान-निष्ठैवात्राकर्म-शब्देनाभिधीयत  
 इत्य् अर्थः। 
 </details>
+</details>
 
 
 ज्ञान-निष्ठाधिकारिणो ऽप्य्  
 अनभ्यस्त-पूर्वतया ह्य् अनियतत्वेन दुःशकत्वात् सप्रमादत्वाच् च  
 ज्ञान-निष्ठायाः कर्मनिष्ठैव ज्यायसी। 
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Even in the case of one alified for devotion to Jnana, devotion to Karma indeed is better because Jnana-nistha is difficult to perform and liable to accidents, as it has not been practised previoulsy and as it does not come to one naturally.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -93,15 +127,24 @@ title = "08 नियतङ् कुरु"
 वक्ष्यमाणं हेत्व्-अन्तरम् आह  
 "कर्मणि क्रियमाणे चे"त्यादिना।  
 </details>
+</details>
 
-कर्मणि क्रियमाणे च 
+कर्मणि क्रियमाणे च  
 आत्म-याथात्म्य-ज्ञानेन  
 आत्मनो ऽकर्तृत्वानुसन्धानम् अनन्तरम् एव वक्ष्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Subseently it will be described how, one with the knowledge of the true nature of the self can carry on actions along with that knowledge.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 अनन्तरम् एवेत्य् आसन्नत्वाभिधानेन  
 तस्येहाभिप्रेतत्वं दर्शितम्। 
+</details>
 </details>
 
 
@@ -110,6 +153,13 @@ title = "08 नियतङ् कुरु"
 इत्य् अर्थः।  
 कर्मणो ज्ञान-निष्ठाया ज्यायस्त्व-वचनं  
 ज्ञान-निष्ठायाम् अधिकारे सत्य् एवोपपद्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Conseently, we should take the meaning here to be that, because knowledge of the self too is included in Karma Yoga, this kind of Yoga is superior. This statement on the superiority of activity (Karma Yoga) over Jnana Yoga is valid even when there is competency for one to adopt Jnana Yoga.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -120,24 +170,34 @@ title = "08 नियतङ् कुरु"
 इति भावः।  
 </details>
 
-
 <details><summary>वेङ्कटनाथः</summary>
 
 उत्तरार्धस्यावतारम् आह यदीति।  
+</details>
 </details>
 
 यदि सर्वं कर्म परित्यज्य  
 केवलं ज्ञान-निष्ठायाम् अधिकरोषि,  
 तर्हि **अकर्मणस् ते** ज्ञान-निष्ठस्य  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र त्व् अकर्मणः इति बहुव्रीहिः,  
 ते इत्य् अनेन सामानाधिकरण्याद् इति व्यञ्जनायाकर्मणस् ते ज्ञाननिष्ठस्येत्य् उक्तम्। 
 </details>
+</details>
 
 
 ज्ञान-निष्ठोपकारिणी शरीर-यात्रापि न सेत्स्यति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+For, if you abandon all activities to alify yourself for Jnana Yoga, then, for you, who is thus inactive while following Jnana Yoga, even the nourishment of the body, which is necessary even for Jnana-nistha, will not be achieved.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -156,9 +216,17 @@ title = "08 नियतङ् कुरु"
 तत्-परित्यागे प्रत्यवायो ऽपि स्याद्  
 इति भावः।  
 </details>
+</details>
 
 यावत्-साधन-समाप्ति शरीर-धारणं चावश्यं कार्यं  
 न्यायार्जित-धनेन।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+The body has to be necessarily sustained until the means are executed to the full.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -199,17 +267,26 @@ title = "08 नियतङ् कुरु"
 सम्यग्-अयत्न-सिद्धो मोक्षः समर्थित  
 इति भावः। 
 </details>
+</details>
 
 
 
 महा-यज्ञादिकं कृत्वा  
 तच्-छिष्टाशनेनैव शरीर-धारणं कार्यम्। +++(5)+++ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Performing 'great sacrifices' with the help of honestly earned wealth, the body should be sustained by consuming the remainders left after such sacrifices.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं शरीर-धारणाभावे  
 स्वारसिकं विशरारुत्वं द्योतयति शरीर-शब्दः +++(→कथम्??)+++।  
 एवकारेण न्यायार्जन--यज्ञ-शिष्टाशनादेर् नियम-विधित्वं द्योतितम्।
+</details>
 </details>
 
 
@@ -219,21 +296,38 @@ title = "08 नियतङ् कुरु"
 
 इति श्रुतेः।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+This is made clear from scriptural texts like, 'When the food is pure, the Sattva (mind or inner organ) becomes pure; when the Sattva is pure, then the remembrance (meditation) will be steady' (Cha. U., 7.26.2).
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं-विधा च शरीरयात्रा  
 ज्ञान-योग--साध्य-- भक्तियोग-दशायाम् अप्य् अविच्छेद्या  
 इत्य् अभिप्रायेण आहाराशुद्धि-श्रुत्य्-उपादानम्।  
 </details>
+</details>
 
 
 > "भुञ्जते ते त्व् अघं पापाः" (गीता 3।13) 
 
 इति च वक्ष्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna himself will declare: 'The sinful ones who cook food for their own sake eat sin (3.13).
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 श्रौतस्यार्थस्यात्रापि विवक्षितत्व-ज्ञापनाय  
 वक्ष्यमाणताम् आह "ते त्व् अघम्" इति।  
+</details>
 </details>
 
 
@@ -243,12 +337,20 @@ title = "08 नियतङ् कुरु"
 यतो ज्ञान-निष्ठस्यापि ध्रियमाण-शरीरस्य  
 यावत्-साधन-समाप्ति महा-यज्ञादि-नित्य-नैमित्तिकं कर्मावश्यं कार्यम्।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Conseently,even the sustenance of the body will not be possible in the case of one who practises Jnana-nistha, and does not act. In other ways also Karma Yoga is superior to Jnana Yoga even in respect of one who is alified for Jnana-nistha; for, obligatory and occasional rites like the 'great sacrifices' must be carried out by one who follows Jnana Yoga too, as he has to sustain the body until he attains perfection.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 पूर्वोपपादितान् हेतून्  
 बुद्धिस्थ-क्रमेण विविच्योद्गृह्णन्न्  
 अभिप्रायिकं शाब्दं चाखिलम् अर्थं  
 सुख-ग्रहणाय सङ्कलय्य दर्शयति यत इति। 
+</details>
 </details>
 
 
@@ -262,6 +364,13 @@ title = "08 नियतङ् कुरु"
 
 इत्य् अभिप्रायः। 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Besides, the understanding of the true nature of the self is incorporated in Karma Yoga, as it involves the contemplation of the self as being a non-agent. It is also in line with the nature of life (Prakrti). Karma Yoga, is for these reasons easier and it is free from danger of downfall. Therefore, you must perform Karma Yoga only. This is the purport of the verse.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 > ज्ञान-निष्ठा-योग्यस्यापि कर्मयोगो ज्यायान्  
@@ -274,22 +383,12 @@ title = "08 नियतङ् कुरु"
 
 इति वा त्वं-शब्दाभिप्रायः।
 </details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.8 'Obligatory' (Niyatam) means 'concomitant' (Vyaptam); for action is concomitant with that which is conjoined with Prakrti or the body. The contact with Prakrti has arisen from beginingless subtle impressions
-(Vasanas). You must perform work, because the performance of action is easy and may not cause accidents by reason of its being obligatory.
-Action is superior to non-action, i.e., even to the devotee of Jnana. Because of the instruction at the beginning (of this context), 'No man experiences freedom from activity' (3.4), devotion to Jnana alone is indicated by the word, 'Non-action' (Akarma). Even in the case of one alified for devotion to Jnana, devotion to Karma indeed is better because Jnana-nistha is difficult to perform and liable to accidents, as it has not been practised previoulsy and as it does not come to one naturally. Subseently it will be described how, one with the knowledge of the true nature of the self can carry on actions along with that knowledge. Conseently, we should take the meaning here to be that, because knowledge of the self too is included in Karma Yoga, this kind of Yoga is superior. This statement on the superiority of activity
-(Karma Yoga) over Jnana Yoga is valid even when there is competency for one to adopt Jnana Yoga. For, if you abandon all activities to alify yourself for Jnana Yoga, then, for you, who is thus inactive while following Jnana Yoga, even the nourishment of the body, which is necessary even for Jnana-nistha, will not be achieved. The body has to be necessarily sustained until the means are executed to the full.
-Performing 'great sacrifices' with the help of honestly earned wealth, the body should be sustained by consuming the remainders left after such sacrifices. This is made clear from scriptural texts like, 'When the food is pure, the Sattva (mind or inner organ) becomes pure; when the Sattva is pure, then the remembrance (meditation) will be steady' (Cha. U., 7.26.2). Sri Krsna himself will declare: 'The sinful ones who cook food for their own sake eat sin (3.13). Conseently,even the sustenance of the body will not be possible in the case of one who practises Jnana-nistha, and does not act. In other ways also Karma Yoga is superior to Jnana Yoga even in respect of one who is alified for Jnana-nistha; for, obligatory and occasional rites like the 'great sacrifices' must be carried out by one who follows Jnana Yoga too, as he has to sustain the body until he attains perfection. Besides, the understanding of the true nature of the self is incorporated in Karma Yoga, as it involves the contemplation of the self as being a non-agent. It is also in line with the nature of life (Prakrti). Karma Yoga, is for these reasons easier and it is free from danger of downfall. Therefore, you must perform Karma Yoga only. This is the purport of the verse. If it is contended that any action such as earning money implies 'I-ness',
-'My-ness' etc., and will therefore be disturbing to the senses, and that
-such a person devoted often to works will be in bondage through subtle impressions of his acts, Sri Krsna says:
+If it is contended that any action such as earning money implies 'I-ness', 'My-ness' etc., and will therefore be disturbing to the senses, and that such a person devoted often to works will be in bondage through subtle impressions of his acts, Sri Krsna says:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

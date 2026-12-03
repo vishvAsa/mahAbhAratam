@@ -7,6 +7,8 @@ title = "43 पितासि लोकस्य"
 ॥11.43॥ **अप्रतिम-प्रभाव त्वम् अस्य चराचरस्य लोकस्य पितास्य् अस्य** लोकस्य **गुरुश्** चासि।  
 अतस् त्वम् अस्य चराचरस्य लोकस्य **गरीयान्** पूज्यतमः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 O Being of matchless greatness! You are the father of this world, of all that moves and does not move. You are the teacher of this world. Therefore You are the one most worthy of reverence in this world of mobile and immobile entities.
@@ -21,8 +23,11 @@ O Being of matchless greatness! You are the father of this world, of all that mo
 पितृ-गुरु-पूज्य-शब्दानां सम्बन्धि-सापेक्षत्वेन लोक-शब्दस्य सर्वत्रान्वयम् आह -- **अस्य लोकस्य पितासीत्यादिना**।  
 निरुपाधिक-पितृत्व-गुरुत्वे पूज्यतमत्व-हेतुर् इत्य् अभिप्रायेणाह -- **अत** इति।
 </details>
+</details>
 
 **न त्वत्-समो ऽस्त्य् अभ्यधिकः कुतो ऽन्यः लोक-त्रये ऽपि** त्वद्-अन्यः कारुण्यादिना केनापि गुणेन न त्वत्-समो ऽस्ति कुतो ऽभ्यधिकः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -62,12 +67,16 @@ There is none eal to You. How then could there be in the three worlds another gr
 **केनापि गुणेनेति** -- किम् उत सकल-कल्याण-गुणैर् जगत्-कारणत्व-मोक्ष-प्रदत्वादिना चेति भावः।  
 अनेन साम्यैक्योत्तीर्ण-व्यक्त्य्-अन्तरत्व-पक्षा निरस्ता वेदितव्याः।
 </details>
+</details>
 
 यस्मात् त्वं सर्वस्य पिता पूज्यतमो गुरुश् च कारुण्यादि-गुणैश् च सर्वाधिको ऽसि --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Inasmuch as You are the father of all, the most worthy of reverence, teacher and exalted over all by virtue of attributes like compassion etc.,
+</details>
 </details>
 </details>
 

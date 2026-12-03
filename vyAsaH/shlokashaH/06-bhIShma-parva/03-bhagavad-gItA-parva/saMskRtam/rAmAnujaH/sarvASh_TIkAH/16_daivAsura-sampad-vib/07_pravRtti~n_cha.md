@@ -6,6 +6,8 @@ title = "07 प्रवृत्तिञ् च"
 
 ॥16.7॥ **प्रवृत्तिं च निवृत्तिं च** अभ्युदय-साधनं मोक्ष-साधनं च वैदिकं धर्मम् **आसुरा न विदुः**, न जानन्ति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The demoniac men do not know the 'path of action and renunciation,' viz., the Vedic Dharma that leads to prosperity and final release.
@@ -28,6 +30,7 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 **न विदुः** इत्य् अत्र "**न सत्यं तेषु विद्यते**" इतिवद् असद्-भाव-मात्रं न विवक्षितम्;  
 अपितु शत-कृत्वः प्रतिपादिते ऽपि तमः-प्राचुर्याद् अपरिज्ञानम् इत्य् अभिप्रायेणाऽऽह -- **न जानन्ती**ति।
 </details>
+</details>
 
 **न** च **शौचं** वैदिक-कर्म-योग्यत्वं शास्त्र-सिद्धं, तद् बाह्यम् आभ्यन्तरं चासुरेषु न विद्यते।  
 **नापि चाचारः;** तद् बाह्याभ्यन्तर-शौचं येन सन्ध्या-वन्दनादिनाचारेण जायते;  
@@ -37,6 +40,8 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 > सन्ध्या-हीनो ऽशुचिर् नित्यम् अनर्हः सर्व-कर्मसु। (दक्ष-स्मृति 2।23)  
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,8 +63,11 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 व्यतिरेकोक्त्या हेतु-हेतुमद्-भावो ऽत्र दृढीकृतः।  
 इदं नित्य-कर्मान्तर-हानाद् अपि ग्राह्यम्।
 </details>
+</details>
 
 तथा **सत्यं** च **तेषु न विद्यते** सत्यं यथार्थ-ज्ञानं भूत-हित-रूप-भाषणं तेषु न विद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -71,12 +79,16 @@ Likewise, 'truth' is not found among them, viz., that truthful speech, which is 
 **यथा-ज्ञानम्** इत्यादि -- विप्रलम्भ-रसिकत्वाद् अयथा-ज्ञानं भाषणाभावः;  
 हिंसा-स्वभावत्वाद् धित-रूप-भाषणाभावः।
 </details>
+</details>
 
 किं च --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Moreover:
+</details>
 </details>
 </details>
 

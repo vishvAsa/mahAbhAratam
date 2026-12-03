@@ -6,6 +6,8 @@ title = "05 सत्त्वं रजस्तम"
 
 ॥14.5॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.5॥ ननु नैमित्तिक-सर्गादौ प्राचीन-कर्मानुरूप-परम-पुरुष-सङ्कल्प-कृताचित्-संसर्गाज् जन्मोपपद्यते;  
@@ -14,8 +16,11 @@ title = "05 सत्त्वं रजस्तम"
 इत्य् अत्र गुण-बन्ध-प्रकरणम् अवतारयति -- **एवम्** इति।  
 एवं समष्टि-व्यष्टि-विषय-श्लोक-द्वयोक्त-प्रकारेणेत्य् अर्थः।
 </details>
+</details>
 
 सत्त्व-रजस्-तमांसि त्रयो गुणाः प्रकृतेः स्वरूपानुबन्धिनः स्वभाव-विशेषाः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,8 +45,11 @@ The three Gunas of Prakrti - Sattva, Rajas and Tamas - are inherent in the essen
 इत्यादि-शङ्करोक्तं निरस्तम्।  
 गुण-शब्द-प्रसिद्धिस् तन्-मते विरुद्धेति भावः।
 </details>
+</details>
 
 प्रकाशादि-कार्यैक-निरूपणीयाः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -64,8 +72,11 @@ They can be known only through their effects such as 'brightness' etc.
 
 इति।
 </details>
+</details>
 
 प्रकृत्य्-अवस्थायाम् अनुद्भूतास् तद्-विकारेषु महदादिषूद्भूताः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -79,8 +90,11 @@ They are not apparent in the unevolved state of Prakrti but become apparent in i
 कार्य-हेतुर् उद्भवस् तदानीं नास्तीति भावः।  
 **तद्-विकारेष्व्** इत्यादि -- परिणाम-वशात् पुष्प-फलादिषु गन्धाद्य्-उद्भववद् इति भावः।
 </details>
+</details>
 
 महदादि-विशेषान्तैर् आरब्ध-देव-मनुष्यादि-देह-सम्बन्धिनम् एनं **देहिनम् अव्ययं** स्वतो गुण-सम्बन्धानर्हं **देहे** वर्तमानं निबध्नन्ति -- देहे वर्तमानत्वोपाधिना निबध्नन्तीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -109,12 +123,16 @@ They bind the self, which is conjoined with bodies such as those of divinities, 
 
 इति भावः। यथा त्वद्-भुज-बलेन परेषां बन्ध इति वा।
 </details>
+</details>
 
 सत्त्व-रजस्-तमसाम् आकारं बन्धन-प्रकारं चाह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna proceeds to speak of the nature of Sattva, Rajas and Tamas and their modes of binding (the self):
+</details>
 </details>
 </details>
 

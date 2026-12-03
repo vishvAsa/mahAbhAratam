@@ -6,6 +6,8 @@ title = "13 पञ्चैतानि महाबाहो"
 
 ॥18.13॥  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.13॥ "**अनिष्टम् इष्टम्**" \[18।12\] इत्यादेर् अनन्तरं कारण-पञ्चकोक्तेः का सङ्गतिः इत्य् अत्राऽऽह -- **इदानीम्** इति।  
@@ -37,11 +39,14 @@ title = "13 पञ्चैतानि महाबाहो"
 **परम-पुरुषस्यैवेति** -- षष्ठी स्व-स्वामि-भावाख्य-सम्बन्ध-विशेष-विश्रान्ता।  
 यथा पञ्जर-शकुन्त-पोषणादिकं तत्-सुखादिकं च सार्वभौमस्य शेष-भूतं; तथाऽत्रापीति भावः।
 </details>
+</details>
 
 सङ्ख्या बुद्धिः;  
 **साङ्ख्ये कृतान्ते** यथावस्थित-तत्त्व-विषयया वैदिक्या बुद्ध्यानुसंहिते निर्णये  
 **सर्व-कर्मणां सिद्धये** -- उत्पत्तये  
 **प्रोक्तानि पञ्चैतानि कारणानि निबोध मे** -- मम सकाशाद् अनुसन्धत्स्व।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,6 +80,7 @@ title = "13 पञ्चैतानि महाबाहो"
 "मम कारणानि" इत्य् असम्भवान् मदीयानि कारणानीत्य् उक्तेर् इह दैव-शब्द-निर्दिष्टस्य स्वस्य स्वकीयत्वाभावेनानन्वयाद् उचितम् अन्वयम् आह -- **मम सकाशाद् अनुसन्धत्स्वेति**।  
 वक्ष्यमाणानां पञ्चानां यथा-दर्शनं विविक्ते हेतु-भावे मनः-समाधान-विधानार्थम् इदम् इति भावः।
 </details>
+</details>
 
 वैदिकी हि बुद्धिः  
 शरीरेन्द्रिय-प्राण-जीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति --  
@@ -89,6 +95,8 @@ title = "13 पञ्चैतानि महाबाहो"
 
 इत्यादिषु।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 But the understanding according to the Vedas (Vaidiki-buddhi) is that the Supreme Self alone is the agent working through body, senses, Pranas and the individual self, as asserted in the following Srutis: 'He who, dwelling in the self, who rules the self from within your self, the Inner Ruler, immortal' (Br. U. Madh., 3.7.22), and 'He who has penetrated the interior, is the Ruler of all creatures and the Self of all' (Tai. A., 3.11.3). Sri Krsna nows sets forth the five causes:
@@ -99,6 +107,7 @@ But the understanding according to the Vedas (Vaidiki-buddhi) is that the Suprem
 षड्विंशकम् अनभ्युपगच्छतां पञ्चविंशकं च कर्तृत्वारोप-मात्राधिकरणं प्रतिपादयतां प्रकरणम् इदं विरुद्धम् इत्य् अभिप्रायेण यौगिकार्थ-परत्वम् उपपादयति -- **वैदिकी हीति**।  
 शरीरेन्द्रिय-प्राण-जीवात्मोपकरणम् इति बहुव्रीहिः।  
 उपकरणं विवक्षित-कार्यार्थतयोपात्तः परिकरः।
+</details>
 </details>
 </details>
 

@@ -6,14 +6,19 @@ title = "72 कच्चिदेतच्छ्रुतम् पार्थ"
 
 ॥18.72॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अथार्जुनस्य विदिताशयो ऽपि भगवान् आदरेणाविस्मरणायोपदेश-साफल्यं जिज्ञासमान इव पृच्छति --  
 **कच्चिद्** इति।
 </details>
+</details>
 
 
 मया कथितम् **एतत् पार्थ त्वया**वहितेन **चेतसा कच्चिच् छ्रुतं**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -26,10 +31,13 @@ O Arjuna, have you heard attentively all that I have taught;
 धी-पर्यन्तं मत्-कथितम् एतत् किं निरर्थकम्  
 इत्य् अभिप्रायेणैतच्-छब्द इत्याह -- **मया कथितम् एतद्** इति।
 </details>
+</details>
 
 
 तवा**ज्ञान-सम्मोहः** कच्चित् **प्रनष्टः**  
 येनाज्ञानेन मूढो "न योत्स्यामि" इत्य् उक्तवान्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -43,7 +51,7 @@ Has your delusion caused by ignorance, been dispelled - that ignorance deluded b
 **येनाज्ञानेन मूढ** इत्य् अस्याज्ञान-सम्मोह इति प्रतिनिर्देशे  
 "तेनाज्ञानेन जनित-सम्मोह" इत्य् अन्वयो भाव्यः।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

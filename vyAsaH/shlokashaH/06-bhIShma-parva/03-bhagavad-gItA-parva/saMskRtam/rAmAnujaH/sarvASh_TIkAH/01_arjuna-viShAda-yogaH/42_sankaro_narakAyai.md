@@ -2,14 +2,14 @@
 title = "42 सङ्करो नरकायैव"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.42॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
 
-॥ 1.42॥ प्रदुष्यन्ति इति कायिकदोषोक्तिः।
+॥1.42॥ **प्रदुष्यन्ति** इति कायिक-दोषोक्तिः।
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>

@@ -8,6 +8,8 @@ title = "32 सर्गाणामादिरन्तश्च"
 तथा **अन्तः** सर्वदा संह्रियमाणानां तत्र तत्र संहर्तारो ऽप्य् अहम् एव।  
 तथा **च मध्यं** पालनं सर्वदा पाल्यमानानां पालयितारश् **चाहम् एवेत्य्** अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Those that undergo creation are 'creatures'. Their beginning is the cause. The meaning is that, of the creatures which are being created at all times, I am Myself the creator. Similarly, I am the end, namely the destroyer of everyone of those who are being destroyed at all times. Similarly I am the middle, namely, the sustentation. The meaning is, I am the sustainer of those who are being sustained at all times.
@@ -27,15 +29,21 @@ Those that undergo creation are 'creatures'. Their beginning is the cause. The m
 **सर्गाणाम्** इत्य् अविशेष-वचनेन सर्व-देश-काल-वर्ति-सृज्य-प्रतियोगिक-सर्व-निमित्त-कारण-वर्गस्य स्वाधीनत्वम् अभिप्रेतम्।  
 तद् एतद् अखिलम् अभिसंहितं **सर्वदेत्यादि**-वाक्य-त्रयेण।
 </details>
+</details>
 
 श्रेयः-साधन-भूतानां **विद्यानां** मध्ये परम-निःश्रेयस-साधन-भूता **अध्यात्म-विद्याहम्** अस्मि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 **अध्यात्म-विद्या** जीव-परमात्म-याथात्म्य-विद्या; सा विषयतः फलतश् च विद्यान्तरेभ्य उत्कृष्टा।
 </details>
+</details>
 
 जल्प-वितण्डादि कुर्वतां तत्त्व-निर्णयाय प्रवृत्तो **वादो** यः, सो **ऽहम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -49,6 +57,7 @@ Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., 
 न च "**सत्त्वं सत्त्ववताम्**" \[10।36\] इतिवद् वादाख्य-कथा-विशेषवत्त्वम् अभिप्रेतम्; अन्यापेक्षयाऽतिशय-सूचन-सम्भवे तत्-परित्यागायोगात्।  
 अतः **प्रवदताम्** इति कथा-त्रय-साधारण-रूपम् इह विवक्षितं, तद् आह -- **जल्प-वितण्डादि कुर्वताम्** इति।  
 **तत्त्व-निर्णयाय प्रवृत्त** इत्य् अनेन स्वल्प-फल-विजिगीषु-कथातो ऽतिशयितापवर्ग-पर्यवसित-फलत्वेन वादस्योत्कर्ष-प्रदर्शनम्।
+</details>
 </details>
 </details>
 

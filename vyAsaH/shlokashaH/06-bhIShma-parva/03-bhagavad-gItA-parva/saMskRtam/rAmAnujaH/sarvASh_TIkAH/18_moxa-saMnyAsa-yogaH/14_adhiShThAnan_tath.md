@@ -6,6 +6,8 @@ title = "14 अधिष्ठानन् तथा"
 
 ॥18.14॥ ... तद् इदम् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.14॥  
@@ -13,11 +15,14 @@ title = "14 अधिष्ठानन् तथा"
 परमते विरोधं चाभिप्रेत्याऽऽह -- **"तद्-इदम् आहे"ति**।  
 तत् श्रुति-सिद्धम्; इदं विवक्षितम् इत्य् अर्थः।
 </details>
+</details>
 
 न्याय्ये शास्त्र-सिद्धे, विपरीते प्रतिषिद्धे **वा**  
 सर्वस्मिन् कर्मणि  
 शारीरे वाचिके मानसे च  
 **पञ्चैते हेतवः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -52,9 +57,12 @@ For all actions, performed through body, words or mind, whether they be authoriz
 यद्यपि जगत्-सृष्ट्यादिषु परमात्मैव कारणं;  
 तथापि क्षेत्रज्ञ-कर्तृकेषु परमात्मना स्वेच्छयैवम् उपकरणी-कृतान्य् एतानीत्य् अभिप्रायेण हेत्व्-अन्तरोक्तिः।
 </details>
+</details>
 
 **अधिष्ठानं** शरीरम्;  
 अधिष्ठीयते जीवात्मनेति महा-भूत-सङ्घात-रूपं शरीरम् अधिष्ठानम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -83,12 +91,15 @@ For all actions, performed through body, words or mind, whether they be authoriz
 जीवाधिष्ठेयस्यापि करणादेः पृथङ्-निर्देशात्  
 तत्-सङ्कोचायाऽऽह -- **महा-भूत-सङ्घात-रूपम्** इति।
 </details>
+</details>
 
 **तथा कर्ता** जीवात्मा।  
 अस्य जीवात्मनो ज्ञातृत्वं कर्तृत्वं च --  
 "ज्ञो ऽत एव" (ब्र॰ सू॰ 2।3।18),  
 "कर्ता शास्त्रार्थवत्त्वात्" (ब्र॰ सू॰ 2।3।33)  
 इति च सूत्रोपपादितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -111,10 +122,13 @@ For all actions, performed through body, words or mind, whether they be authoriz
 "ज्ञो ऽत एव" \[ब्र.सू.2।3।18\] इत्यादि-सूत्र-ग्रहणं;  
 श्रुत्यादेर् अपि तत एवाकर्षणात्।
 </details>
+</details>
 
 **करणं च पृथग्-विधं** --  
 वाक्-पाणि-पादादि-पञ्चकं स-मनस्कं कर्मेन्द्रियम्;  
 **पृथग्-विधं** कर्म-निष्पत्तौ पृथग्-व्यापारम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -145,10 +159,13 @@ For all actions, performed through body, words or mind, whether they be authoriz
 तद्-उपयुक्त-व्यापाराख्य-विधा-परम् इत्याह -- **कर्म-निष्पत्तौ पृथग्-व्यापारम्** इति।  
 वागादिष्व् एकैकस्य वचनादान-विहरणोत्सर्गानन्द-सङ्कल्पादि-क्रिया-व्यापारो हि मिथो विलक्षणः।
 </details>
+</details>
 
 **विविधाश् च पृथक् चेष्टाः** --  
 चेष्टा-शब्देन पञ्चात्मा वायुर् अभिधीयते;  
 तद्-वृत्ति-वाचिना+++(=??)+++;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -167,9 +184,12 @@ For all actions, performed through body, words or mind, whether they be authoriz
 प्राण-प्रवृत्ति-निमित्त-चेष्टा-वाचिना शब्देन प्राण-लक्षणाऽत्र युक्तेत्य् अभिप्रायेणाऽऽह -- **तद्-वृत्ति-वाचिनेति**।  
 **चेष्टा-शब्देनेति** पूर्वेणान्वयः।
 </details>
+</details>
 
 शरीरेन्द्रिय-धारकस्य प्राणापानादि-भेद-भिन्नस्य वायोः पञ्चात्मनो  
 **विविधा च चेष्टा, विविधा** वृत्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -194,10 +214,13 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 इति।  
 पञ्च-वृत्तित्वोक्तिश् च नाग-कूर्म-कृकर-देवदत्त-धनञ्जय-रूप-वृत्त्य्-अन्तर-पञ्चकस्यापि प्रदर्शिका।
 </details>
+</details>
 
 **दैवं चैवात्र पञ्चमम्;**  
 अत्र कर्म-हेतु-कलापे **दैवं पञ्चमम्** --  
 परमात्मान्तर्यामी कर्म-निष्पत्तौ प्रधान-हेतुर् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -287,6 +310,7 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 यथाऽसौ सर्वेषाम् आत्मा, न तथाऽस्य कश्चिद् इत्य् अतः परमात्मा।  
 तथा शरीरादेः प्रवृत्तौ जीवः प्रधान-हेतुः, तथा तस्याप्य् असाव् इत्य् अभिप्रायेणाऽन्तर्यामित्वोक्तिः।
 </details>
+</details>
 
 उक्तं हि --
 
@@ -302,6 +326,8 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 
 इति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It has been already affirmed: 'I am seated in the hearts of all. From Me are memory, knowledge and their removal also' (15.15), and He will say further: 'The Lord, O Arjuna, lives in the heart of every being casuing them to spin round and round by His power as if set on a wheel' (18.61).
@@ -311,12 +337,15 @@ It has been already affirmed: 'I am seated in the hearts of all. From Me are mem
 
 तद्-विवक्षाम् अत्र पूर्वापराभ्यां स्थापयति -- **उक्तं हीत्यादिना**।
 </details>
+</details>
 
 परमात्मायत्तं च जीवात्मनः कर्तृत्वम् --
 
 > परात् तु तच्-छ्रुतेः (ब्र॰ सू॰ 2।3।41)
 
 इत्य् उपपादितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -341,12 +370,15 @@ The agency of the individual self is dependent on the Supreme Self as establishe
 जीवस्य परायत्त-कर्तृत्वं स्वातन्त्र्यं चाविरुद्धम्  
 इति शारीरके स्थापितम् इति भावः।
 </details>
+</details>
 
 ननु
 
 > एवं परमात्मायत्ते जीवात्मनः कर्तृत्वे  
 > जीवात्मा कर्मण्य् अनियोज्यो भवतीति  
 > विधि-निषेध-शास्त्राण्य् अनर्थकानि स्युः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -370,6 +402,7 @@ Now an objection may be raised in this way: If the agency of the individual self
 
 इति।
 </details>
+</details>
 
 इदम् अपि चोद्यं सूत्रकारेणैव परिहृतम् --
 
@@ -377,6 +410,8 @@ Now an objection may be raised in this way: If the agency of the individual self
 > विहित-प्रतिषिद्धावैयर्थ्यादिभ्यः (ब्र॰ सू॰ 2।3।42)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -396,6 +431,7 @@ The objection is disposed off by the author of the Vedanta-Sutras in the aphoris
 वैयर्थ्य-चोद्यस्य चावैयर्थ्यासिद्ध्य्-अर्थतया परिहारे साध्याविशेषश् च स्याद्  
 इति शङ्कायां सूत्रस्याभिप्रायिकम् अर्थम् आह -- **एतद् उक्तम्** इति।
 </details>
+</details>
 
 एतद् उक्तं भवति --
 
@@ -411,6 +447,8 @@ The objection is disposed off by the author of the Vedanta-Sutras in the aphoris
 यथा गुरुतर-शिला--मही-रुहादि-चलनादि-फल-प्रवृत्तिषु बहु-पुरुष-साध्यासु  
 बहूनां हेतुत्वं,  
 विधि-निषेध-भाक्त्वं चेति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -480,6 +518,7 @@ The purport is this: By means of his senses, body etc., granted by the Supreme S
 **कर्म-निष्पत्तये** इत्यादिना तु प्रवृत्ति-विशेषे जीवस्य स्वातन्त्र्यं दर्शितम्।  
 तत्रापि परस्य किञ्चित्-कारः -- **तद्-अन्तर्-अवस्थित** इत्यादिनोक्तः।  
 **तं** -- कृत-प्रयत्नम् इत्य् अर्थः।
+</details>
 </details>
 </details>
 

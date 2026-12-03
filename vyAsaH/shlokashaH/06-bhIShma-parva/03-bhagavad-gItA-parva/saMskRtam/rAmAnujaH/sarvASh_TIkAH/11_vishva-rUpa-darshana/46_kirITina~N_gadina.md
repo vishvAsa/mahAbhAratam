@@ -6,6 +6,8 @@ title = "46 किरीटिनङ् गदिनम्"
 
 ॥11.46॥ **तथैव** पूर्ववत् **किरीटिनं गदिनं चक्र-हस्तं त्वां द्रष्टुम् इच्छामि**;
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I wish to see You thus, as before, with a crown, and with a mace and discus in hand.
@@ -19,8 +21,11 @@ I wish to see You thus, as before, with a crown, and with a mace and discus in h
 अन्वय-भेदेन तद् व्याचष्टे -- **तथैव पूर्ववत् किरीटिनम्** इति।  
 पूर्व-दृष्ट-सजातीयम् एव द्रष्टुम् इच्छामीत्य् अर्थः।
 </details>
+</details>
 
 अतस् **तेनैव** पूर्व-सिद्धेन **चतुर्भुजेन रूपेण** युक्तो **भव**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,8 +36,11 @@ Hence assume again that four-armed shape, shown to me before, O thousand-armed o
 
 **रूपेण** इत्य् अत्र तृतीयायाः करणार्थत्वासम्भवात् "**रूपेण** युक्तो भव" इत्य् उक्तम्।
 </details>
+</details>
 
 **सहस्र-बाहो विश्व-मूर्ते** इदानीं सहस्र-बाहुत्वेन विश्व-शरीरत्वेन दृश्यमान-रूपस् त्वं तेनैव रूपेण युक्तो भवेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -42,6 +50,7 @@ Assume that shape in place of what You have now revealed with thousand arms and 
 <details><summary>वेङ्कटनाथः</summary>
 
 सहस्र-बाहूदर-विश्व-मूर्ति-विशिष्टस्य चतुर्भुज-रूप-युक्तत्वासम्भवं काल-भेदेन परिहरति -- **इदानीम्** इति।
+</details>
 </details>
 </details>
 

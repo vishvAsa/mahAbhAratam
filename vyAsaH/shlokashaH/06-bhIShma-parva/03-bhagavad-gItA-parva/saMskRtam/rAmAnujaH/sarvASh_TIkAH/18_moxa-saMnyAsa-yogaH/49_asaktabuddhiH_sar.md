@@ -8,6 +8,8 @@ title = "49 असक्तबुद्धिः सर्वत्र"
 परम-पुरुष-कर्तृत्वानुसन्धानेनात्म-कर्तृत्वे **विगत-स्पृहः,**  
 एवं त्यागाद् अनन्यत्वेन निर्णीतेन **सन्न्यासेन** युक्तः कर्म कुर्वन् **परमां नैष्कर्म्य-सिद्धिम् अधिगच्छति।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He whose understanding is, on all sides, without attachments, concerning fruits etc., whose 'self is conered,' i.e., who has conered his mind; who, by contemplating on the agency of the Supreme Person, is free from the habit of attributing agency to the self; and who is thus eipped with Sannyasa which has been positively determined to be the same as Tyaga - such a man, performing actions, attains supreme perfection which is free from all activities.
@@ -21,8 +23,11 @@ He whose understanding is, on all sides, without attachments, concerning fruits 
 
 **सन्न्यासेनाधिगच्छति** इति न ज्ञान-योगादि-परं, "कर्म न त्यजेत्" इति प्रकृतानन्वयात्, अध्यायारम्भोक्त-सन्न्यास-विषयत्वौचित्याच् चेत्य् अभिप्रायेणाऽऽह -- **एवं त्यागाद् अनन्यत्वेन निर्णीतेनेति**।
 </details>
+</details>
 
 परमां ध्यान-निष्ठां ज्ञान-योगस्यापि फल-भूताम् अधिगच्छतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -36,8 +41,11 @@ The meaning is that he attains devotion to Dhyana which is the consummation of e
 अतो ऽत्र ज्ञान-निष्ठा-फल-प्रारम्भो विवक्षित इत्य् अभिप्रायेणाऽऽह -- **परमां ध्यान-निष्ठाम्** इति।  
 **नैष्कर्म्य-सिद्धिम्** इति समास-वशात् परमत्व-विशेषण-शक्त्या वा सिद्धिं विवृणोति -- **ज्ञान-योगस्यापि फल-भूताम्** इति।
 </details>
+</details>
 
 वक्ष्यमाण-ध्यान-योगावाप्तिं सर्वेन्द्रिय-कर्मोपरति-रूपाम् अधिगच्छति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -48,6 +56,7 @@ he attains Dhyana Yoga (Yoga of meditation) consisting in the complete cessation
 
 उक्तार्थ-परत्वम् उत्तर-ग्रन्थानुगुण्येनाऽऽह -- **वक्ष्यमाण-ध्यान-योगावाप्तिम्** इत्यादिना।  
 निर्गत-कर्मा निष्कर्मा, तस्य भावो नैष्कर्म्यम् इति व्युत्पत्तिं व्यनक्ति -- **सर्वेन्द्रिय-कर्मोपरति-रूपाम्** इति।
+</details>
 </details>
 </details>
 

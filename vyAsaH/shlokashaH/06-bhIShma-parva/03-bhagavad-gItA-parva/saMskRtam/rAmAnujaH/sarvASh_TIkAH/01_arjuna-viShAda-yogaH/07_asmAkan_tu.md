@@ -2,7 +2,7 @@
 title = "07 अस्माकन् तु"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>

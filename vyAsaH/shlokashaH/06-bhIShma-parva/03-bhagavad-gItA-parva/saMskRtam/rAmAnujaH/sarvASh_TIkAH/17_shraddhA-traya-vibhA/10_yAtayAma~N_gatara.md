@@ -6,12 +6,17 @@ title = "10 यातयामङ् गतरसम्"
 
 ॥17.10॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥17.10॥ सात्त्विक-राजसाहारयोर् गुण-कार्य-कथने ऽपि तामसे गुण-मात्र-कथनम् अदूर-विप्रकर्षेण राजस-समान-कार्यत्वात्।
 </details>
+</details>
 
 **यातयामं** चिर-कालावस्थितम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -25,8 +30,11 @@ Stale (Yatayamam) means that food which has lost its original state, being kept 
 तेन निर्वीर्यत्वम् उक्तं भवति।  
 तदपि **चिर-कालावस्थितम्** इत्य् अनेनार्थ-सिद्धम्।
 </details>
+</details>
 
 **गतरसं** त्यक्त-स्वाभाविक-रसम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -38,8 +46,11 @@ Tasteless (Gatarasam) means that which has lost its natural taste.
 अम्मयेषु पृथिवी-मयेषु चाऽऽहारेषु तत्तत्-पाक-भेदेनापि कदाचिद् अपि सर्व-रस-त्यागाभावात् तत्तद्-द्रव्य-स्वभावतया ऽनुशिष्ट-रस-त्यागेन रसान्तरापत्तिर् इह **गतरस**-शब्देन विवक्षितेत्याह -- **त्यक्त-स्वाभाविक-रसम्** इति।  
 एतेन **गतरस**-शब्देन निर्वीर्यस्योक्ततया "यातयामं मन्द-पक्वम्" इति व्याख्या निरस्ता।
 </details>
+</details>
 
 **पूति** दुर्गन्धोपेतम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -51,8 +62,11 @@ Putrid (Puti) means emitting a bad smell.
 यद्यपि पूति-शब्दो ऽसात्त्विकतया भगवच्-छास्त्रादि-सिद्धे करञ्जादि-द्रव्ये ऽपि प्रयुज्यते,  
 तथाप्य् अत्र द्रव्य-विशेषोपादान-प्रकरणाभावाद् गुणादि-मुखेन सर्वाहारोपलक्षण-प्रकरणाच् चात्र पूति-शब्देन हेयतया लोक-शास्त्र-प्रसिद्ध-गुण-विवक्षामाह -- **दुर्गन्धोपेतम्** इति।
 </details>
+</details>
 
 **पर्युषितं** कालातिपत्त्या रसान्तरापन्नम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -68,8 +82,11 @@ Decayed (Paryusitam) means aciring a rancidity by lapse of time.
 अत एव पक्वानाम् अविकलानाम् अपि जलादीनां रात्र्य्-अन्तरितानां त्यागः।  
 एतेन **यातयाम**-शब्दो ऽत्र रसान्तरापत्ति-रहित-कालातिक्रम-मात्र-दुष्ट-विषय इति दर्शितम्।
 </details>
+</details>
 
 **उच्छिष्टं** गुर्वादिभ्यो ऽन्येषां भुक्त-शिष्टम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -171,8 +188,11 @@ Refuse (Ucchistam) means the food that has remained over after being partaken by
 इति विकल-भागवतान् दुष्कर्म-तारतम्याच् चतुर्धा रहस्याम्नाय-विदः समामनन्ति।  
 तत्रोनत्वाद्य्-अवस्थायाम् आचार्योच्छिष्टस्यापवित्रत्वं प्रसक्तं; तत्र यद्य् अनन्यत्व-स्थैर्य-व्यञ्जन-सङ्कीर्तनं स्यात्, तदा तद्-उच्छिष्टम् अपवित्रं न भवतीति; अनन्यत्व-भङ्गे ह्य् आचार्यस्यापि सर्वथा वर्जनं तत्रैवाम्नातम् इत्य् अलम् अतिप्रसङ्गेन।
 </details>
+</details>
 
 **अमेध्यम्** अयज्ञार्हम्; अयज्ञ-शिष्टम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -191,15 +211,21 @@ Unclean (Amedhyam) is that which is not fit for offering in sacrifice or worship
 तत्राऽऽह -- **अयज्ञ-शिष्टम् इत्य् अर्थ** इति।  
 एतेन सात्त्वतादि-शास्त्रेषु "नानिवेद्य हरेः किञ्चित् समश्नीयात् तु पावनम्" इत्यादिकम् अप्य् अत्रानुसंहितम्।
 </details>
+</details>
 
 एवंविधं तमोमयं **भोजनं तामस-प्रियं** भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Foods of this kind which promote the growth of Tamas are dear to those who are characterised by Tamas.
 </details>
+</details>
 
 भुज्यत इत्याहार एव भोजनम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -212,8 +238,11 @@ Food (Bhojana) means that which is eaten.
 न च भोजन-क्रिया-मात्रे यातयामत्वाद्य्-उक्तिर् अन्वेति, नापि मुख्ये सम्भवति लक्षणा न्याय्या।  
 अतः "कृत्य-ल्युटो बहुलम्" \[अष्टा.3।3।113\] इति कर्मणि ल्युडन्तताम् आह -- **भुज्यत** इति।
 </details>
+</details>
 
 पुनश् च तमसो वर्धनम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -224,8 +253,11 @@ Tamasik food promotes further increase of Tamas.
 
 **पुनश् च तमसो वर्धनम्** इति -- पूर्ववत्।
 </details>
+</details>
 
 अतो हितैषिभिः सत्त्व-वृद्धये सात्त्विकाहार एव सेव्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -237,6 +269,7 @@ Hence, those persons who care for their own welfare by the growth of Sattva, sho
 आहार-त्रैविध्योक्तेर् अभिप्रेतम् आह -- **अत** इति।  
 पथ्यापथ्य-विभागोक्तौ पथ्य-ग्रहणवद् इति भावः।  
 एवम् एव यज्ञादि-त्रैविध्योक्ताव् अप्य् अन्ततो ऽभिप्रायो ग्राह्यः।
+</details>
 </details>
 </details>
 

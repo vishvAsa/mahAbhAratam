@@ -6,6 +6,8 @@ title = "13 ओमित्येकाक्षरम् ब्रह्म"
 
 ॥8.13॥ सर्वाणि श्रोत्रादीनीन्द्रियाणि ज्ञान-द्वार-भूतानि **संयम्य** स्व-व्यापारेभ्यो विनिवर्त्य,  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Subduing all the senses like ear etc., which constitute the 'doorways' for sense impressions, i.e., withdrawing them from their natural functions;
@@ -17,9 +19,12 @@ Subduing all the senses like ear etc., which constitute the 'doorways' for sense
 द्वारानुबन्ध-रहित-स्पर्शनादीन्द्रियाणां कथं द्वार-शब्दार्थतेत्य् अत्रोक्तञ् **ज्ञान-द्वार-भूतानी**ति।  
 संयमनम् अत्र शब्दादि-विषयौन्मुख्य-निवर्तनम् इत्य् अभिप्रायेणाह -- **स्व-व्यापारेभ्यो विनिवर्त्ये**ति।
 </details>
+</details>
 
 
 हृदय-कमल-निविष्टे मय्य् अक्षरे **मनो निरुध्य**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,9 +36,12 @@ holding the mind in Me, the imperishable 'seated within the lotus of the heart';
 **मनो हृदि निरुध्य च** इत्यत्र हृन्-मात्रस्य ध्येयतानुपपन्नेत्य् अत्रोक्तं -- **हृदय-कमल-निविष्टे मय्य् अक्षर** इति।  
 हृच्-छब्दोऽत्र तत्रत्य-पुरुष-लक्षकः, अन्यथा **माम् अनुस्मरन्न्** इत्य् अनन्तरोक्तिर् न घटेतेति भावः।
 </details>
+</details>
 
 
 **योगा**ख्यां **धारणाम् आस्थितः** -- मय्य् एव निश्चलां स्थितिम् आस्थितः,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,9 +55,12 @@ practising 'steady abstraction of mind (Dharana) which is called concentration o
 षष्ठी-समासात् समानाधिकरण-समासस्य ग्राह्यत्वं निषाद-स्थपति-न्याय-सिद्धम् -- "स्थपतिर् निषादः स्यात् शब्द-सामर्थ्यात्" \[पू.मी. 6।1।51\] इति।  
 धारणा-शब्दाधिक्याभिप्रेतम् आह -- **मय्य् एव निश्चलां स्थितिम्** इति।
 </details>
+</details>
 
 
 **ओम् इत्य् एकाक्षरं ब्रह्म** मद्-वाचकं **व्याहरन्**, वाच्यं **माम् अनुस्मरन्**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -211,9 +222,12 @@ uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me
 योगानुशासन-सूत्रं च -- "क्लेश-कर्म-विपाकाशयैर् अपरामृष्टः पुरुष-विशेष ईश्वरः" \[ब्र.सू. 1।24\], "तस्य वाचकः प्रणवः" \[ब्र.सू. 1।27\] इति।  
 अतः प्रणवस्य भगवद्-वाचकत्वं समाध्य्-उत्क्रमणाद्य्-अवस्थासु तेनैव भगवद्-अनुस्मरणं च सिद्धम्।
 </details>
+</details>
 
 
 **आत्मनः प्राणं मूर्ध्न्य् आधाय देहं त्यजन् यः प्रयाति स याति परमां गतिम्**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -230,9 +244,12 @@ and fixing his 'life-breath within the head' - whosoever abandons the body and d
 इत्यादि-श्रुति-स्मृत्य्-अनुसारात् मुमुक्षोर् उत्क्रमणौपयिकम् इदं मूर्ध्नि प्राणाधानम्।  
 **त्यजन् यः प्रयाती**ति त्यक्त्वा यः प्रयातीत्य् अर्थः।
 </details>
+</details>
 
 
 प्रकृति-वियुक्तं मत्-समानाकारम् अपुनर्-आवृत्तिम् आत्मानं प्राप्नोतीत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -243,12 +260,15 @@ He reaches the pure self freed from Prakrti, which is akin to My form. From that
 
 आत्मार्थिनो ह्य् आत्मा गन्तव्यः, तत्रापुनरावृत्तित्व-मात्रात् परम-गतित्वोक्तिर् इत्य् अभिप्रायेणाह -- **प्रकृती**ति।
 </details>
+</details>
 
 
 > यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति।  
 > अव्यक्तोऽक्षर इत्य् उक्तस् तम् आहुः परमां गतिम्॥ (गीता 8।20-21)  
 
 इत्य् अनन्तरम् एव वक्ष्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -259,13 +279,17 @@ Later on Sri Krsna will elucidate: 'They describe that as the highest goal of th
 
 ईदृशस्यात्मनः परम-गति-शब्देन व्यपदेशो न केवलं प्रकरण-वशात्, किन्त्व् अस्मिन्न् एवाध्याये तद्-विषय एवायं प्रयोगोऽप्य् अस्तीत्याह -- **यः स सर्वेष्व्** इति।
 </details>
+</details>
 
 
 एवम् ऐश्वर्यार्थिनः कैवल्यार्थिनश् च स्व-प्राप्यानुगुणो भगवद्-उपासन-प्रकार उक्तः।  
 अथ ज्ञानिनो भगवद्-उपासन-प्रकारं प्राप्ति-प्रकारं चाह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, the modes of contemplation on the Lord by the aspirants after prosperity and Kaivalya (Atmann-consciousness) have been taught according to the goal they lead to. Now, Sri Krsna teaches the way of meditation on the Lord by the Jnanin and the mode of attainment by him.
+</details>
 </details>
 </details>

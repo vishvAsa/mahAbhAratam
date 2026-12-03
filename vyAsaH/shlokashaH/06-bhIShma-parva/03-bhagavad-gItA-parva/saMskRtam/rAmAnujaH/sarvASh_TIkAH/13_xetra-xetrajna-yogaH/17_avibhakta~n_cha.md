@@ -9,6 +9,8 @@ title = "17 अविभक्तञ् च"
 अविदुषां देवाद्य्-आकारेण "अयं देवो, मनुष्य" इति  
 **विभक्तम् इव च स्थितम्**।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Though the entity called the self is present everywhere in the bodies of divinities, men etc., It is 'undivided' because of Its form being that of the knower. However, to those who are ignorant, It appears divided, by such forms as those of divinities etc. - 'I am a divinity,' 'man' etc.
@@ -23,6 +25,7 @@ Though the entity called the self is present everywhere in the bodies of divinit
 इति प्राग्-उक्तं साम्यम् इहापि विवक्षितम् इत्य् आह -- **देव-मनुष्यादी**ति।  
 **अविभक्तं** स्वरूपेण देवत्वादि-विभाग-रहितम् इत्य् अर्थः।  
 **विभक्तम् इव** इतीव-शब्देन भ्रान्तोपलम्भ-विषयाकार-सूचनम् आह -- **अविदुषाम्** इति।
+</details>
 </details>
 
 > "देवो ऽहम्, मनुष्यो ऽहम्"  
@@ -40,6 +43,8 @@ Though the entity called the self is present everywhere in the bodies of divinit
 इत्य् आह --  
 **भूतभर्तृ च** इति।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Though the self can be contemplated by way of co-ordinate predication as one with the body in such significations as, 'I am a divinity, I am a man,' It can be known as being different from the body, because of Its being a knower. That is why it has already been pointed out at the beginning: 'He who knows It; (13.1). Now Sri Krsna says that It can be known as different also on other grounds - as the 'supporter of elements' etc.
@@ -52,11 +57,14 @@ Though the self can be contemplated by way of co-ordinate predication as one wit
 अहन्त्वानहन्त्व-ज्ञातृत्वाज्ञत्वादिरूपो भेदः प्राग् उक्तः;  
 अत्र त्वाधाराधेय-भाव-भोक्तृत्व-भोग्यत्व-विकार्यत्व-विकार-हेतुत्वैर् विवेकः क्रियत इत्य् अर्थः।
 </details>
+</details>
 
 भूतानां पृथिव्य्-आदीनां देह-रूपेण संहृतानां  
 यद् भर्तृ **तद्**  
 भर्तव्येभ्यो भूतेभ्यो ऽर्थान्तरं **ज्ञेयम्;**  
 अर्थान्तरम् इति ज्ञातुं शक्यम् इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,14 +83,18 @@ Because It supports the earth and other elements combined in the shape of the bo
 इत्य् उपक्रान्तत्वे ऽपि पुनर् इहोच्यमानत्वात् तद्-अतिरिक्तार्थतया व्याख्यातः।  
 भर्तृत्व-भर्तव्यत्व-फलितम् आह -- **अर्थान्तरम्** इति।
 </details>
+</details>
 
 तथा **ग्रसिष्णु** अन्नादीनां भौतिकानां ग्रसिष्णु;  
 ग्रस्यमानेभ्यो भूतेभ्यो ग्रसितृत्वेनार्थान्तर-भूतम्  
 इति ज्ञातुं शक्यम्।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Likewise, It is that which 'devours', namely, the consumer of physical food etc. Because, It 'devours' the food, It can be known as an entity different from the elements.
+</details>
 </details>
 
 **प्रभविष्णु** च प्रभव-हेतुश् च।  
@@ -90,6 +102,8 @@ Likewise, It is that which 'devours', namely, the consumer of physical food etc.
 तेभ्यो ऽर्थान्तरम्  
 इति ज्ञातुं शक्यम्  
 इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -102,10 +116,13 @@ It causes 'generation' - It is the cause of transformation of consumed food etc.
 प्रभवो ऽत्र रेतो-गर्भादि-रूपेण परिणामः।  
 **आकारान्तरेण** -- रस-मल-धात्वादि-रूपेणेत्य् अर्थः।
 </details>
+</details>
 
 मृत-शरीरे ग्रसन-प्रभवादीनाम् अदर्शनात्  
 न भूत-सङ्घात-रूपं क्षेत्रं  
 ग्रसन-प्रभव-भरण-हेतुर् इति निश्चीयते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -126,6 +143,7 @@ As eating, generating etc., are not seen in a corpse, it is settled that the bod
 ईश्वरापेक्षा तु सार्वत्रिकीति न तत्र विशेष इति भावः।  
 
 अत्र भरण-ग्रसनादिकं रज्ज्वादिषु सर्पादेर् इवेति वदन्तः श्रुत-हानाश्रुत-कल्पनादिभिर् निरस्ताः।
+</details>
 </details>
 </details>
 

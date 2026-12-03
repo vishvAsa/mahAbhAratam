@@ -6,13 +6,18 @@ title = "18 समः शत्रौ"
 
 ॥12.18॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥12.18॥ **समः शत्रौ च** इत्यादिना श्लोक-द्वयेन बहु-विधं स-हेतुकं साम्यम् उच्यते।
 </details>
+</details>
 
 "अद्वेष्टा सर्व-भूतानाम्" (गीता 12।13) इत्यादिना शत्रु-मित्रादिषु द्वेषादि-रहितत्वम् उक्तम्।  
 अत्र तेषु सन्निहितेष्व् अपि सम-चित्तत्वं, ततो ऽप्य् अतिरिक्तो विशेष उच्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,8 +44,11 @@ The absence of hate etc., towards foes, friends etc., has already been taught in
 यदृच्छयागतैर् यत्-किञ्चिद्-द्रव्यैर् असन्तुष्टो हि सापेक्षतया स्तुति-पूर्वं कञ्चन याचते; अदातारं च द्विष्यात्।  
 यद् वा अन्य-स्तुति-तात्पर्येण वा निन्दन्ति।
 </details>
+</details>
 
 आत्मनि स्थिर-मतित्वेन निकेतनादिष्व् असक्त इत्य् **अनिकेतः;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -65,8 +73,11 @@ Who has no 'home', namely, who is not attached to home, etc., as he possesses fi
 तत्-सद्भावस्य क्वचिद् योगाद्य्-उपकारकत्व-सम्भावनया च तत्-सङ्ग-मात्रम् एव निषेध्यतया विवक्षितम् इति दर्शयितुम् **असक्त** इत्य् उक्तम्।  
 अत एव "अद्वेष्टा" \[12।13\] इत्यादीनां सर्वेषाम् अप्य् अक्षरोपासक-सन्न्यासि-विषयत्वं शङ्करोक्तं निरस्तम्।
 </details>
+</details>
 
 तत एव मानापमानादिष्व् अपि **समः;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -78,8 +89,11 @@ Because of this, he is 'same even in honour and dishonour.'
 क्वचित् सक्तस्य हि स्वरूपतः सुखत्व-रहितैर् मानादिभिः प्रीत्यादिकम्।  
 अतः क्वचिद् अपि सङ्गाभावान् मानादिषु समत्वम् इत्याह -- **तत एवे**ति।
 </details>
+</details>
 
 य एवम्-भूतो **भक्तिमान्** स **मे प्रियः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -90,12 +104,16 @@ He who is devoted to Me and who is like this - he is dear to Me.
 
 पूर्व-श्लोकेष्व् इवात्रापि यत्-तच्-छब्दाध्याहारेणोद्देश्य-विधेयांश-विभागं दर्शयति -- **य एवम्-भूतो भक्तिमान् स मे प्रिय** इति।
 </details>
+</details>
 
 **अस्माद् आत्म-निष्ठान् मद्-भक्ति-योग-निष्ठस्य श्रैष्ठ्यं प्रतिपादयन् यथोपक्रमम् उपसंहरति --**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now concludes in accordance with what is stated at the beginning of this chapter in Verse 2.
+</details>
 </details>
 </details>
 

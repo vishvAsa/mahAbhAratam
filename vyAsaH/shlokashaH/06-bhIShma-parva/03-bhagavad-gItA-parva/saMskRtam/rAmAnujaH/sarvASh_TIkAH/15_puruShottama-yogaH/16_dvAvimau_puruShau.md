@@ -6,12 +6,17 @@ title = "16 द्वाविमौ पुरुषौ"
 
 ॥15.16॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥15.16॥ सर्व-वेद-सार-रूप-पुरुषोत्तम-याथात्म्य-प्रतिपादनम् उक्तेन सङ्गमयन्न् अवतारयति -- **अतो मत्त एवे**ति।
 </details>
+</details>
 
 **क्षरश् चाक्षर एव चे**ति **द्वाव् इमौ पुरुषौ लोके** प्रथितौ।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -27,9 +32,12 @@ title = "16 द्वाविमौ पुरुषौ"
 
 इत्यादिकम् अभिप्रेतम्।
 </details>
+</details>
 
 तत्र **क्षर**-शब्द-निर्दिष्टः पुरुषो जीव-शब्दाभिलपनीय-ब्रह्मादि-स्तम्ब-पर्यन्त-क्षरण-स्वभावाचित्-संसृष्ट-सर्व-**भूतानि**।  
 अत्राचित्-सङ्ग-रूपैकोपाधिना पुरुष इत्य् एकत्व-निर्देशः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -42,9 +50,12 @@ Of the two, the Persons designated by the term 'perishable' (Ksara) are beings c
 **क्षर** इत्य् एकत्व-निर्देशेन **भूतानी**ति बहुत्व-निर्देशस् तूपाधिकृत इति शङ्का-व्युदासायाह -- **अत्राचित्-संसर्गे**ति।  
 बद्धात्मनां स्वरूपतो भेदाभावे सर्व-दुःख-सुख-प्रतिसन्धानं सर्वेषां स्याद् इति भावः।
 </details>
+</details>
 
 **अक्षर**-शब्द-निर्दिष्टः **कूटस्थः;** अचित्-संसर्ग-वियुक्तः, स्वेन रूपेणावस्थितो मुक्तात्मा।  
 स त्व् अचित्-संसर्गाभावाद् अचित्-परिणाम-विशेष-ब्रह्मादि-देह-साधारणो न भवतीति कूटस्थ इत्य् **उच्यते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,6 +72,7 @@ That which is the 'imperishable' (Aksara) is called 'unchanging' (Kutastha), thi
 एतेन "**स्वेन रूपेणाभिनिष्पद्यते**" \[छा॰ उ॰ 8।12।2\] इति श्रुत्य्-उक्तासङ्कुचित-ज्ञानैकाकारत्व-लक्षण-साधारणाकारो भवतीत्य् उक्तं भवति।  
 तथा च कूटवत् तिष्ठतीति कूटस्थ इति व्युत्पत्तिर् अपि सूचिता। साधारणाकारत्वम् एवात्र कूट-सादृश्यम् इति भावः।
 </details>
+</details>
 
 अत्राप्य् एकत्व-निर्देशो ऽचिद्-वियोग-रूपैकोपाधिनाभिहितः।  
 न हीतः पूर्वम् अनादौ काले मुक्त एक एव।  
@@ -72,6 +84,8 @@ That which is the 'imperishable' (Aksara) is called 'unchanging' (Kutastha), thi
 
 इति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Here also the designation of the term in singular (as expressing a generic class) denoting the totality of liberated selves, is used on account of the single condition of dissociation from non-conscient matter. It does not mean that before this, in time without beginning, there existed but a single liberated self. So it is stated: 'Purified by the austerity of knowledge, many have attained My state' (4.10); and 'They are not born at the time of creation, nor do they suffer at the time of dissolution' (14.2).
@@ -82,6 +96,7 @@ Here also the designation of the term in singular (as expressing a generic class
 अत्राप्य् एकत्व-निर्देश एकोपाधि-क्रोडीकार-निबन्धन एवेत्याह -- **अत्रापी**ति।  
 "निर्देश ... अभिहित" इत्य् एतत् "पाकं पचति" इतिवद् द्रष्टव्यम्।  
 उक्तार्थे हेत्व्-अभिप्रायेण मुक्तात्म-बहुत्वं स-प्रमाणम् आह -- **पूर्वम् अनादौ काल** इति।
+</details>
 </details>
 </details>
 

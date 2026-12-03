@@ -6,15 +6,20 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 
 ॥9.6॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "**यथाकाशस्थित**" इति श्लोके स्वस्मिन् सर्व-भूत-स्थितेर् आकाशे वायु-स्थितिर् दृष्टान्त इति केचिद् आहुः;  
 तद् अयुक्तम्;  
 आकाशस्य वाय्व्-अपेक्षया नियमन-धारणयोर् अभावात् तथा-विध-स्थितेर् इह प्रकृतत्वेन तन्-निदर्शनार्थत्वस्यैवौचित्याच् चेत्य् अभिप्रायेणाह -- **सर्वस्येति**।
 </details>
+</details>
 
 **यथा आकाशे** अनालम्बने **महान् वायुः स्थितः सर्वत्र** गच्छति।  
 स तु वायुर् निरालम्बनो मद्-आयत्त-स्थितिर् इत्य् अवश्याभ्युपगमनीयो मयैव धृत इति विज्ञायते;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -28,8 +33,11 @@ The 'powerful air' remains and moves everywhere in the ether (Akasa) without any
 अभिप्रेतं निदर्शन-प्रकारं विशदयति -- **स त्व्** इति।  
 यथा निरालम्बने विहायसि विहङ्गम-शरीरादेश् चेतन-विशेषाधिष्ठेयत्वं; एवम् एव वाय्वादेर् अपीति भावः।
 </details>
+</details>
 
 **तथा** एव **सर्वाणि भूतानि** तैर् अदृष्टे मयि स्थितानि मयैव धृतानि -- **इत्य् उपधारय।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,6 +48,7 @@ Even so know that all entities abide in Me, who am invisible to them, and that t
 
 **तैर् अदृष्ट** इत्य् अनेन अनुपलम्भ-बाध-निरासाय पूर्वोक्त-श्रुत्यादि-सिद्धायोग्यत्व-प्रदर्शनम्।
 </details>
+</details>
 
 यथाहुर् वेद-विदः --
 
@@ -47,6 +56,8 @@ Even so know that all entities abide in Me, who am invisible to them, and that t
 > विद्युद्-विभङ्गो गतिर् उष्ण-रश्मेर् विष्णोर् विचित्राः प्रभवन्ति मायाः॥
 
 इति विष्णोर् अनन्य-साधारणानि महाश्चर्याणीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -67,6 +78,7 @@ The knowers of the Veda declare thus: 'The origin of clouds, the waters of the o
 एवं-विधान्य् अन्यानि च परिवेषोपरागेन्द्र-चाप-करका-स्तनिताशनि-भूकम्प-प्रभञ्जन-भ्रमणादयो ऽत्यद्भुत-प्रकाराः सर्वे सर्व-व्यापिनः सर्व-शक्तेर् विष्णोर् एव विचित्र-सृष्टि-शक्ति-मूला भवितुम् अर्हन्तीति श्लोकार्थः।  
 माया-शब्दस्य मिथ्यार्थत्व-निरसनायाह -- **विष्णोर्** इति।
 </details>
+</details>
 
 श्रुतिर् अपि --
 
@@ -75,6 +87,8 @@ The knowers of the Veda declare thus: 'The origin of clouds, the waters of the o
 > भीषास्माद् अग्निश् चेन्द्रश् च मृत्युर् धावति पञ्चमः (तै॰ उ॰ 2।8।1)
 
 इत्यादिका।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -86,12 +100,16 @@ The Srutis and other texts also declare likewise: 'Verily, O Gargi, at the ;nd o
 सम्बन्ध-सामान्यस्य नियाम्यत्व-धार्यत्वादि-विशेष-पर्यवसानाय "**यथाहुर् वेद-विद**" इत्य् अनेनाभिप्रेतं विवृणोति -- **श्रुतिर् अपीति**।  
 प्रशासनम् अत्र सङ्कल्प-विशेषः -- **भीषेति** -- भयाद् इत्य् अर्थः।
 </details>
+</details>
 
 सकलेतर-निरपेक्षस्य भगवतः सङ्कल्पात् सर्वेषां स्थितिः प्रवृत्तिश् चोक्ता; तथा तत्-सङ्कल्पाद् एव सर्वेषाम् उत्पत्ति-प्रलयावपीत्य् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 It has been declared that the existence and acts of all beings originate by the will of the Lord, who is independent of all others. Now Sri Krsna declares that the origin and dissolution of all entities also are due to His will only:
+</details>
 </details>
 </details>
 

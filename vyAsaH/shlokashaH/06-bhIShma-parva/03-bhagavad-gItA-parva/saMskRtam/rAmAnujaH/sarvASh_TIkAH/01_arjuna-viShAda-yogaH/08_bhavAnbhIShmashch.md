@@ -2,7 +2,7 @@
 title = "08 भवान्भीष्मश्च कर्णश्च"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>

@@ -6,12 +6,17 @@ title = "26 अन्ये त्वेवमजानन्तः"
 
 ॥13.25॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.26॥ अनिष्पन्न-कर्म-योगानां मुमुक्षूणां कर्म-योगोपक्रम-दशोच्यते।
 </details>
+</details>
 
 **अन्ये तु** कर्म-योगादिष्व् आत्मावलोकन-साधनेष्व् अनधिकृता **अन्येभ्यस्** तत्त्व-दर्शिभ्यो ज्ञानिभ्यः **श्रुत्वा** कर्म-योगादिभिर् आत्मानम् **उपासते; ते ऽप्य्** आत्म-दर्शनेन मृत्युम् अतितरन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -28,8 +33,11 @@ But some, namely, those who are not alified for Karma Yoga etc., for realising t
 इति प्राग्-उक्ता विवक्षिता इत्य् अभिप्रायेणोक्तं -- **तत्त्व-दर्शिभ्यो ज्ञानिभ्य** इति।  
 **ते ऽपि** इत्यादिना कर्म-योगोपक्रमे ऽप्य् असमर्था निर्दिश्यन्त इत्य् अभिप्रायेणाह -- **ते ऽप्य् आत्मेति**।
 </details>
+</details>
 
 ये **श्रुति-परायणाः** श्रवण-मात्र-निष्ठाः, ते **च** श्रवण-निष्ठाः पूत-पापाः क्रमेण कर्म-योगादिकम् आरभ्य **अतितरन्त्य् एव मृत्युम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,8 +52,11 @@ It means that those who are devoted to what they hear only, even they, intent on
 अत्र श्रवण-निष्ठायाः पावनत्व-रूपं प्राशस्त्यं विवक्षितम् इत्याह -- **श्रवण-निष्ठाः पूत-पापा** इति।  
 **क्रमेणेत्यादिना** कर्म-योगादि-विधि-वैयर्थ्य-प्रसङ्ग-परिहारः।
 </details>
+</details>
 
 अपिशब्दाच् च पर्व-भेदो ऽवगम्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,12 +69,16 @@ By the term 'too'
 अत्र पृथग्-उपायान्तर-परत्वं किं न स्यात् इत्य् अत्राह -- **अपिशब्दाद्** इति।  
 अपिशब्देनान्येषां कैमुत्यम् एषाम् अपकृष्ट-पर्व-निष्ठत्वं च सूचितम् इति भावः।
 </details>
+</details>
 
 अथ प्रकृति-संसृष्टस्यात्मनो विवेकानुसन्धान-प्रकारं वक्तुं सर्वं स्थावरं जङ्गमं च सत्त्वं चिद्-अचित्-संसर्गजम् इत्याह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, in order to teach the contemplation on the distinctness of the self conjoined with the Prakrti, he says that all entities, movables and immovables, are the product of combination between the conscient and the non-conscient:
+</details>
 </details>
 </details>
 

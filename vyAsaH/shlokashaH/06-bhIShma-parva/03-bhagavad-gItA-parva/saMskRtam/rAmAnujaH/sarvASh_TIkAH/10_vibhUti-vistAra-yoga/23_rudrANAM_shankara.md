@@ -6,6 +6,8 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 
 ॥10.23॥ **रुद्राणाम्** एकादशानां **शङ्करो** ऽहम् **अस्मि।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 10.23 Of eleven Rudras I am Sankara.
@@ -15,8 +17,11 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 
 ॥10.23॥ **रुद्राणाम्** इति। रुद्रेष्व् एकस्य शङ्कर-सञ्ज्ञयैवोत्कर्ष-द्योतनम्।
 </details>
+</details>
 
 **यक्ष-रक्षसां** वैश्रवणो ऽहम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -29,15 +34,21 @@ Of Yaksas and Raksasas I am Kubera, son of Visravas.
 यद् वा "नक्षत्राणाम् अहं शशी" \[10।21\] इतिवज् जाति-द्वय-पतित्व-मात्रम् इह विवक्षितम्।  
 वित्तेश-सञ्ज्ञया च धनदस्यासाधारणैश्वर्योत्कर्ष-द्योतनम्।
 </details>
+</details>
 
 **वसूनाम्** अष्टानां **पावको** ऽहम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Among the eight Vasus I am Agni.
 </details>
+</details>
 
 **शिखरिणां** शिखर-शोभिनां पर्वतानां मध्ये **मेरुर् अहम्॥**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,6 +61,7 @@ Of mountains, namely, of those mountains which shine with peaks, I am Meru.
 शक्तश् चायं शब्दो विशेषं दर्शयितुम् इत्य् अभिप्रायेणोक्तं -- **शिखर-शोभिनां पर्वतानाम्** इति।  
 प्रशंसा-परः प्रत्यय इति भावः।  
 प्रशस्त-रत्न-काञ्चनादि-मय-शिखर-विशेष-योगान् मेरोर् अतिशयः।
+</details>
 </details>
 </details>
 

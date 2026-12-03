@@ -2,17 +2,22 @@
 title = "24 उत्सीदेयुरिमे लोका"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.24॥ शास्त्रम् एवानुसृत्य तवाकरणं नाद्रियेरन्न्  
 इत्य् अत्राह **उत्सीदेयुर्** इति।
 </details>
+</details>
 
 ॥3.24॥ **अहं** कुलोचितं **कर्म** **न** चेत् **कुर्याम्**  
 एवम् एव सर्वे शिष्ट-**लोका** मद्-आचारायत्त-धर्म-निश्चया  
 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -22,39 +27,66 @@ title = "24 उत्सीदेयुरिमे लोका"
 छिष्टाचार-दत्त-दृष्टीनाम् उक्ताया अनुवृत्तेः प्रकारम् आलोच्योक्तं  
 **मदाचारेत्यादि**।
 </details>
+</details>
 
 अकरणाद् एव  
-**उत्सीदेयुः** नष्टा भवेयुः। 
+**उत्सीदेयुः** नष्टा भवेयुः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+If I do not do the work suitable to My station in life, likewise all the virtuous men also, neglecting their duties by following My example, would be destroyed on account of not performing their duties. That is, they will become lost.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 विशरणाद्यर्थासम्भवात् पुरुषार्थहानाऽपुरुषार्थप्राप्तिरूपो नाश इहोत्साद इत्याह **नष्टा भवेयुर्** इति।  
-"असन्न् एव" (तै.आ.6) इत्य्-आदिवद् एतत्।  
+"असन्न् एव" (तै.आ.6) इत्य्-आदिवद् एतत्।
+</details>
 </details>
 
 
 
 शास्त्रीयाचाराणाम् अपालनात्  
 सर्वेषां शिष्ट-कुलानां  
-**सङ्करस्य च कर्ता स्याम्**।  
+**सङ्करस्य च कर्ता स्याम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus I would be bringing about chaos among all virtuous men on account of My failure to conduct Myself as prescribed in the scriptures.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 +++(विहितस्य)+++ अकरणस्योत्साद-हेतुत्वे +++(सति)+++  
 अवान्तर-व्यापारः **सङ्करः**।  
-स च ब्राह्मणादि-धर्मस्य युद्ध-निवृत्त्य्-आदेः क्षत्रियादिभिर् अनुष्ठानम्। 
+स च ब्राह्मणादि-धर्मस्य युद्ध-निवृत्त्य्-आदेः क्षत्रियादिभिर् अनुष्ठानम्।
+</details>
 </details>
 
-अत एव **इमाः प्रजा उपहन्याम्**। 
+अत एव **इमाः प्रजा उपहन्याम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore I would be destroying all these people.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
-**उपहतिः** - पश्चाद् अपि कर्माऽनर्हता।  
+**उपहतिः** - पश्चाद् अपि कर्माऽनर्हता।
+</details>
 </details>
 
 
 एवम् एव त्वम् अपि  
 शिष्ट-जनाग्रेसर-पाण्डु-तनयः, युधिष्ठिरानुजो ऽर्जुनः सन्  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -68,12 +100,20 @@ title = "24 उत्सीदेयुरिमे लोका"
 स्वयमेव हि **शिष्ट-जनाग्रेसर**तयोर्वशी--विराट-तनयादि-वृत्तान्तैः प्रसिद्धस् त्वम्  
 इत्य् अभिप्रायेणाह **अर्जुनः सन्न्** इति। 
 </details>
+</details>
 
 
 शिष्टतया यदि ज्ञान-निष्ठायाम् अधिकरोषि,  
 ततस् त्वद्-आचारानुवर्तिनो ऽकृत्स्न-विदः शिष्टाश् च मुमुक्षवः  
 स्वाधिकारम् अजानन्तः  
-कर्म-निष्ठायाम् अनधिकुर्वन्तो विनश्येयुः।  
+कर्म-निष्ठायाम् अनधिकुर्वन्तो विनश्येयुः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Even so, if you, Arjuna, a son of Pandu and a brother of Yudhisthira and the foremost of the virtuous, claim to be qualified for Jnana Yoga, then the virtuous aspirants, who do not know everything and who follow your way, without knowing their own competency, would give up practising Karma Yoga and will be lost.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -83,27 +123,26 @@ title = "24 उत्सीदेयुरिमे लोका"
 
 इति लोक-रक्षैव भवेद् इति शङ्कायाम् उक्तं -  
 **स्वाधिकारम् अजानन्त** इति।  
-तद् अनधिकारिणां तत्रानुप्रवेशेनोभय-भ्रष्टता स्याद् इति भावः।+++(5)+++  
+तद् अनधिकारिणां तत्रानुप्रवेशेनोभय-भ्रष्टता स्याद् इति भावः।+++(5)+++
+</details>
 </details>
 
 
 अतो व्यपदेश्येन विदुषा  
 कर्मैव कर्तव्यम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore work should be done by one who is recognised as learned and worthy.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "लोकसङग्रहं" 3।20 इत्यादिनोक्तम् उपसंहरति अत इति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.24 If I do not do the work suitable to My station in life, likewise all the virtuous men also, neglecting their duties by following My example, would be destroyed on account of not performing their duties. That is, they will become lost. Thus I would be bringing about chaos among all virtuous men on account of My failure to conduct Myself as prescribed in the scriptures. Therefore I would be destroying all these people. Even so, if you, Arjuna, a son of Pandu and a brother of Yudhisthira and the foremost of the virtuous, claim to be qualified for Jnana Yoga, then the virtuous aspirants, who do not know everything and who follow your way, without knowing their own competency, would give up practising Karma Yoga and will be lost. Therefore work should be done by one who is recognised as learned and worthy.
 </details>
 
 <details><summary>Govindacharya</summary>

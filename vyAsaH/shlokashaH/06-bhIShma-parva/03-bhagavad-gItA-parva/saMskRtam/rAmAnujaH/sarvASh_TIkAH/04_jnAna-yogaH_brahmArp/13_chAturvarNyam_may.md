@@ -6,6 +6,8 @@ title = "13 चातुर्वर्ण्यम् मया"
 
 ॥4.13॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.13॥ नन्व् अक्षीणानन्त-पाप-सञ्चयत्वं सर्वेषां समं,  
@@ -13,9 +15,12 @@ title = "13 चातुर्वर्ण्यम् मया"
 अतः कस्यापि मुमुक्षा-विरहान् मोक्षोपाय-शास्त्रम् अप्रमाणं स्याद् इत्य् आशङ्क्य श्लोक-द्वयेन तत्-परिहारः क्रियत इत्य् अभिप्रायेणाह -- **यथोक्तेति**।  
 पूर्व-श्लोकोक्तेषु देवतान्तराधीनेषु क्षुद्र-फलेष्व् अपि सर्व-कर्तुः स्वस्यैव हेतुत्वं **चातुर्वर्ण्यम्** इत्यादिना दर्शितम्।
 </details>
+</details>
 
 **चातुर्वर्ण्य**-प्रमुखं ब्रह्मादि-स्तम्ब-पर्यन्तं कृत्स्नं जगत्  
 सत्त्वादि-गुण-विभागेन तद्-अनुगुण-शमादि-कर्म-विभागेन च प्रविभक्तं **मया सृष्टम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,9 +45,12 @@ The whole universe beginning with Brahma and ending with a cluster of grass, wit
 **शमो दमः** इत्य् उपक्रम्य **ब्राह्मं कर्म स्वभावजम्** \[18।42\] इति वक्ष्यते।  
 एवं देव-तिर्यङ्-मनुष्यादि-जातिषु वाराह-पाद्मेशान-कल्पादिषु च पुराणेषु प्रपञ्चितस् तत्तद्-गुणोद्रिक्तो विषम-सृष्टि-प्रकारो द्रष्टव्यः।
 </details>
+</details>
 
 सृष्टि-ग्रहणं प्रदर्शनार्थम्।  
 मयैव रक्ष्यते, मयैव चोपसंह्रियते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -62,19 +70,26 @@ The mention of 'creation' is for illustration. The universe is protected by Me a
 
 इति।
 </details>
+</details>
 
 **तस्य** विचित्र-सृष्ट्यादेः **कर्तारम् अप्य् अकर्तारं मां विद्धि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Know Me to be the creator of his manifold actions of creation etc., but at the same time to be non-agent.
 </details>
+</details>
 
 कथम् इत्य् अत्र आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna explains here how this is possible.
+</details>
 </details>
 </details>
 

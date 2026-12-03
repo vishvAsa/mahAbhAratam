@@ -6,14 +6,19 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 ॥11.12॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **दिवि** इत्यादि-श्लोकस्य सङ्गतिम् आह -- **ताम् एवेति**।  
 निर्दिष्टस्य भास्वरत्वस्य निरतिशयत्व-लक्षणो विशेष उच्यत इत्य् अर्थः।
 </details>
+</details>
 
 तेजसो ऽपरिमितत्व-दर्शनार्थम् इदम्।  
 अक्षय-तेजः-स्वरूपम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -23,6 +28,7 @@ This is for illustrating that His splendour is infinite. The meaning is that it 
 <details><summary>वेङ्कटनाथः</summary>
 
 सङ्ख्या-विशेषेण परिच्छिन्नत्व-शङ्का-व्युदासायाह -- **तेजस** इति।
+</details>
 </details>
 </details>
 

@@ -14,6 +14,8 @@ title = "01 किन् तद्ब्रह्म"
 एषां त्रयाणां ज्ञातव्योपादेय-भेदांश् च प्रास्तौषीत्।  
 इदानीम् अष्टमे प्रस्तुतान् ज्ञातव्योपादेय-भेदान् विविनक्ति॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - सप्तम-सङ्गतिः</summary>
 
 सङ्गति-दर्शनायाह -- **सप्तम** इति।  
@@ -68,16 +70,22 @@ title = "01 किन् तद्ब्रह्म"
 प्रस्तुत-प्रपञ्चनम् इति सङ्गतिम् आह -- **इदानीम्** इति।  
 जीव-स्वरूपादि-ज्ञातव्यस्योपासनाद्य्-अनुष्ठेयस्य च भेद-जिज्ञासयाऽर्जुन उवाच -- **किं तद्** इति।
 </details>
+</details>
 
 ॥8.1॥ अर्जुन उवाच --  
 जरा-मरण-मोक्षाय भगवन्तम् आश्रित्य यतमानानां ज्ञातव्यतयोक्तं **तद् ब्रह्म अध्यात्मं** च कर्म च **किम्** इति वक्तव्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 8.1 8.2 Arjuna said What are that brahman, Adhyatma and Karma which have been mentioned as what should be known by those who aspire for release from old age and death while they take refuge with the Lord;
 </details>
+</details>
 
 ऐश्वर्यार्थिनां ज्ञातव्यम् **अधिभूतम् अधिदैवं च किम्**?
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -94,9 +102,12 @@ What are Adhibuta and Adhidaiva, which should be known by the aspirants for weal
 "**अधिभूते च**" इत्य् अर्धम् ऐश्वर्यार्थि-विषयम्;  
 "**अधियज्ञः**" इति श्लोकस् त्व् अर्थ-स्वभावात् त्रयाणां साधारण इति विविनक्ति -- **जरा-मरणेति**।
 </details>
+</details>
 
 त्रयाणां ज्ञातव्यो ऽधियज्ञ-शब्द-निर्दिष्टश् च **कः**?  
 तस्य चाधियज्ञ-भावः कथम्?
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -117,8 +128,11 @@ Who is Adhiyajna that is to be known by the three groups as their dying hour.
 
 इत्यादौ। यद् वा **अत्र** इति यज्ञ-स्वरूप-परामर्शः।
 </details>
+</details>
 
 **प्रयाण-काले** चैभिस् त्रिभिर् **नियतात्मभिः कथं ज्ञेयो ऽसि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -129,6 +143,7 @@ In what manner are You to be known by these three groups who are self-controlled
 
 **नियतात्मत्वं** त्रयाणाम् अपेक्षितम्।  
 अत्र बहु-वचनम् अधिकारि-त्रय-परम् इत्य् अभिप्रायेणोक्तम् -- **एभिस् त्रिभिर्** इति।
+</details>
 </details>
 </details>
 

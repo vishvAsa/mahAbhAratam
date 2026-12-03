@@ -7,6 +7,8 @@ title = "71 श्रद्धावाननसूयश्च"
 ॥18.71॥ श्रद्धावान् अनसूयश् च यो नरः श्रृणुयाद् अपि,  
 तेन श्रवण-मात्रेण **सो ऽपि** भक्ति-विरोधि-पापेभ्यो **मुक्तः**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 A man who, with faith and without cavilling, hears the Gita when faught by a alified teacher, he too is, by such hearing, released from all evil incompatible with devotional life.
@@ -34,9 +36,12 @@ A man who, with faith and without cavilling, hears the Gita when faught by a ali
 अन्यथा विध्यन्तर-वैयर्थ्यादि-प्रसङ्ग इति भावः।  
 अर्थ-ज्ञानादिमतश् च कैमुत्यम् **अपि**-शब्देन व्यञ्जितम्।
 </details>
+</details>
 
 
 **पुण्य-कर्मणां** मद्-भक्तानां **लोकान्** समूहान् **प्राप्नुयात्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -54,7 +59,7 @@ He shall reach the Lokas, i.e., the realms of the hosts of My devotees who have 
 अत्र पाठ-श्रवणादि-प्रीतो भगवान् स्व-भक्तान् प्रापयति।  
 भगवद्-भक्तानां प्राप्तिर् हि योगोपदेशादि-द्वारा मोक्षाय स्यात्।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

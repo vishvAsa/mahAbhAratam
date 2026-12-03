@@ -2,7 +2,9 @@
 title = "22 न मे"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -12,11 +14,14 @@ title = "22 न मे"
 परम-कारुणिकतया लोक-रक्षार्थं कर्मैव क्रियते,  
 त्वया तु सापेक्षेण स-प्रत्यवायेन किम्पुनर् 
 
-इत्य् उच्यते "न मे पार्थ" इत्यादि-श्लोक-त्रयेण।  
+इत्य् उच्यते "न मे पार्थ" इत्यादि-श्लोक-त्रयेण।
+</details>
 </details>
 
 
-॥3.22॥**न मे** सर्वेश्वरस्य +अवाप्तसमस्तकामस्य सर्वज्ञस्य सत्यसङ्कल्पस्य  
+॥3.22॥ **न मे** सर्वेश्वरस्यावाप्तसमस्तकामस्य सर्वज्ञस्य सत्यसङ्कल्पस्य
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -49,10 +54,18 @@ title = "22 न मे"
 
 इत्याशयः।
 </details>
+</details>
 
 
 **त्रिषु लोकेषु** देव-मनुष्यादि-रूपेण स्वच्छन्दतो वर्तमानस्य  
-किञ्चिद् अपि **कर्तव्यम् अस्ति**  
+किञ्चिद् अपि **कर्तव्यम् अस्ति**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+For Me, who is the Lord of all, who has all desires fulfilled, who is omniscient, whose will is always true, and who, at My own will, remains in the three worlds in the forms of gods, men and such other beings, there is nothing whatever to achieve.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -69,22 +82,33 @@ title = "22 न मे"
 > **व्यापिन्य्** अव्याहतात्मिका॥  
 > [वि.पु. 6.7.71-72]
 
-इति। 
+इति।
+</details>
 </details>
 
 
-यतः **अनवाप्तं** कर्मणा अवाप्तव्यं न किञ्चिद् अप्य् अस्ति।  
+यतो **ऽनवाप्तं** कर्मणावाप्तव्यं न किञ्चिद् अप्य् अस्ति।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 "नानवाप्तम् अवाप्तव्यम्" इत्य् एतत् कर्तव्याभावे  
 अपेक्षित-हेतु-परतया व्याख्याति — यत इति।  
 उत्तर-श्लोक-पर्यालोचन-सिद्धं प्रयोजनम् आह —  
-"अथापि लोक-रक्षायै" इति।  
+"अथापि लोक-रक्षायै" इति।
+</details>
 </details>
 
 
 अथापि लोक-रक्षायै **कर्मण्य् एव वर्ते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore though there is for Me nothing 'unacired', i.e., nothing yet to be acired by work, I go on working for the protection of the world.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -100,15 +124,6 @@ title = "22 न मे"
 एव-कारो ऽत्र भिन्न-क्रमः+++(=??)+++।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.22 For Me, who is the Lord of all, who has all desires fulfilled, who is omniscient, whose will is always true, and who, at My own will, remains in the three worlds in the forms of gods, men and such other beings, there is nothing whatever to achieve. Therefore though there is for Me nothing 'unacired', i.e., nothing yet to be acired by work, I go on working for the protection of the world.
 </details>
 
 <details><summary>Govindacharya</summary>

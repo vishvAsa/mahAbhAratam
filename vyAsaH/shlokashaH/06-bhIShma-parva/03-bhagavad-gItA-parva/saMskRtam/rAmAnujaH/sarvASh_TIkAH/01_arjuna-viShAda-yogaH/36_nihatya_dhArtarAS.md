@@ -2,7 +2,7 @@
 title = "36 निहत्य धार्तराष्ट्रान्नः"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.36॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

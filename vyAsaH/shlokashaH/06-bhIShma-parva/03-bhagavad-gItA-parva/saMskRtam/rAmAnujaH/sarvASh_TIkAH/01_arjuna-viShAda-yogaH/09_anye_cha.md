@@ -2,7 +2,7 @@
 title = "09 अन्ये च"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>

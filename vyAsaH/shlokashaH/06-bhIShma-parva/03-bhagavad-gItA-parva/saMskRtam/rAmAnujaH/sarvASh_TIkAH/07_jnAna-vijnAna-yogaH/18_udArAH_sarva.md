@@ -6,6 +6,8 @@ title = "18 उदाराः सर्व"
 
 ॥7.18॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥7.18॥ तेषाम् 7।17 इति श्लोकस्यार्थ एव उदाराः इत्यनेनापि दृढीक्रियते।  
@@ -14,11 +16,14 @@ title = "18 उदाराः सर्व"
 तद् एव "उदाराः सर्वे" इति पादेन विशदीकृतम्।  
 तद्-एकोपायत्वस्य साधारण्यम् "माम् एवोपासत" इत्यनेन दर्शितम्।
 </details>
+</details>
 
 
 **सर्वे एव एते**  
 माम् एव उपासते  
 इति **उदाराः** वदान्याः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,10 +36,13 @@ Because they worship Me alone, all these are generous i.e., benefactors.
 मन्द-प्रयोजनोत्कर्ष-मात्र-परत्व-व्युदासाय  
 प्रसिद्ध्य्-अनुरोधेनाह **वदान्या** इति।
 </details>
+</details>
 
 
 ये मत्तो यत् किञ्चिद् अपि गृह्णन्ति  
 ते हि मम सर्व-स्व-दायिनः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -53,11 +61,14 @@ For, those who receive from Me anything, however small they are, I consider them
 
 इत्य् उक्तं भवति।
 </details>
+</details>
 
 
 **ज्ञानी त्व् आत्मा +एव मे मतं**  
 तद्-आयत्तात्म-धारणो ऽहम्  
 इति मन्ये +++(→उत्प्रेक्षे)+++।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -85,10 +96,13 @@ But I deem the man of knowledge to be My very self. I consider Myself as dependi
 प्रियत्वातिशय-प्रतिपादनाय  
 सावधारणो ऽयम् आत्मत्वारोपः।
 </details>
+</details>
 
 
 
 कस्माद् एवं?
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -106,10 +120,13 @@ Why is it so;
 
 इत्य् आह कस्माद् एवम् इति।
 </details>
+</details>
 
 
 यस्माद् अयं मया विना आत्म-धारणा-सम्भावनया  
 **माम् एव** +अनुत्तमं प्राप्यम् आस्थितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -138,10 +155,13 @@ Because this person considers Me to be the highest and finds it impossible to su
 
 प्राप्यम् इति गति-शब्दोऽत्र गन्तव्य-परः।
 </details>
+</details>
 
 
 अतस् तेन विना  
 ममाप्य् आत्म-धारणं न सम्भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -171,9 +191,12 @@ I also find it impossible to be without him.
 
 इति।
 </details>
+</details>
 
 
 ततो ममाप्य् आत्मा **हि सः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -197,6 +220,7 @@ Thus, verily, he is My self.
 <details><summary>आदिदेवानन्दः - अग्रिम-श्लोकावतारिका</summary>
 
 The attainment of this state of mind reires innumerable auspicious births. It is attained after gaining the knowledge of the real nature of the self and the self feels that Its happiness consists in being a dependant (Sesa) of Myself.
+</details>
 </details>
 </details>
 

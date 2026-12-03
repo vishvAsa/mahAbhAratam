@@ -8,6 +8,8 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 तास् त्वम् एवाशेषेण **वक्तुम् अर्हसि** --  
 त्वम् एव व्यञ्जयेत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whatever manifestations there be that are divine, unie to Yourself - You alone are capable of describing them without exception. 'You reveal them Yourself' is the meaning.
@@ -29,10 +31,13 @@ Whatever manifestations there be that are divine, unie to Yourself - You alone a
 
 इति हि पूर्वम् उक्तम् इत्य् अभिप्रायेणाह -- **त्वम् एव व्यञ्जयेत्य् अर्थ** इति।
 </details>
+</details>
 
 
 **याभिर्** अनन्ताभिर् **विभूतिभिर् यैर्** नियमन-विशेषैर् युक्त  
 **इमान् लोकान्** त्वं नियन्तृत्वेन **व्याप्य तिष्ठसि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -57,13 +62,17 @@ With these innumerable Vibhutis, these instances of your manifestation indicatin
 "अन्तः प्रविष्टः शास्ता जनानाम्" \[यजु.सं.3।10\], "अन्तरो यमयति" \[बृ.उ.3।7।3-23, शत.14।5।30\], "अन्तर्याम्य् अमृतः" \[बृ.उ.3।7।3-23\] इत्यादिभिः श्रूयते।  
 **व्याप्य तिष्ठसी**त्य् अनेन "व्याप्य नारायणः स्थितः" \[म.ना.9।5\] इति श्रुतिः स्मारिता।
 </details>
+</details>
 
 
 किम्-अर्थं तत्-प्रकाशनम् इत्य् अपेक्षायाम् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 What is the need for such description; The answer follows:
+</details>
 </details>
 </details>
 

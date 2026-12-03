@@ -6,9 +6,12 @@ title = "15 नादत्ते कस्यचित्पापम्"
 
 ॥5.15॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥5.15॥ आत्मनो ऽकर्तृत्वादिकस्य वासनायाः कर्तृत्वादिकस्य च विवरणं **नादत्त** इति श्लोकस्यार्ध-द्वयम्।
+</details>
 </details>
 
 **कस्यचित्** स्व-सम्बन्धितया ऽभिमतस्य पुत्रादेः  
@@ -18,6 +21,8 @@ title = "15 नादत्ते कस्यचित्पापम्"
 यतो ऽयं **विभुर्** न क्वाचित्को,  
 न देवादि-देहाद्य्-असाधारण-देशः,  
 अत एव न कस्यचित् सम्बन्धी, न कस्यचित् प्रतिकूलश् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -41,17 +46,23 @@ Because, It, the Atman is 'all-pervading', i.e., is not limited to particular ar
 तत एव चानुकूल-प्रतिकूल-पुरुष-विषय-दुःखाद्य्-अपनयनम् औपाधिकम् इत्यायातम्।  
 तद् एवं कार्याभावौपयिक-हेत्व्-अभाव-प्रतिपादन-परो विभु-शब्द इत्य् अभिप्रायेणाह -- **यतो ऽयम्** इति।
 </details>
+</details>
 
 सर्वम् इदं वासना-कृतम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 All this is the effect of Vasanas or subtle impressions of Prakrti.
 </details>
+</details>
 
 एवं-स्वभावस्य  
 कथम् इयं विपरीत-वासनोत्पद्यते?  
 **अज्ञानेनावृतं ज्ञानम्**;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -64,6 +75,7 @@ How does do these contrary Vasanas originte in the case of one whose intrinsic n
 विपरीत-वासना स्वभाव-विरुद्ध-वासनेत्य् अर्थः।  
 अत्रोत्तरम् -- **अज्ञानेनावृतं ज्ञानम्** इति।
 </details>
+</details>
 
 ज्ञान-विरोधिना पूर्व-पूर्व-कर्मणा स्व-फलानुभव-योग्यत्वाय  
 अस्य ज्ञानम् **आवृतं** सङ्कुचितं,  
@@ -71,6 +83,8 @@ How does do these contrary Vasanas originte in the case of one whose intrinsic n
 तत्-तद्-आत्माभिमान-रूप-मोहश् च जायते।  
 ततश् च तथा-विधात्माभिमान-वासना तद्-उचित-कर्म-वासना च।  
 वासनातो विपरीतात्माभिमानः कर्मारम्भश् चोपपद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -98,6 +112,7 @@ The Atman's knowledge is enveloped, i.e., contracted by preceding Karmas which a
 शङ्कोत्तरत्वम् आह -- **ततश् चेति**।  
 आत्मनि प्रतिषिद्धस्येष्टानिष्टाचरणस्यान्य-हेतुताम् आह -- **वासनात** इति।
 </details>
+</details>
 
 इति पूर्वोक्तं स्वकाले सङ्गमयति —
 
@@ -109,9 +124,12 @@ The Atman's knowledge is enveloped, i.e., contracted by preceding Karmas which a
 
 > न हि ज्ञानेन सदृशं पवित्रम् (गीता ४।३८)
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now brings into proper seence what has been taught before in the following verses: 'You will completely cross over the sea of all your sins with the boat of knowledge' (4.36), and 'The fire of knowledge reduces all Karmas to ashes in the same way' (4.37), and 'For there is no purifier here eal to knowledge' (4.38).
+</details>
 </details>
 </details>
 

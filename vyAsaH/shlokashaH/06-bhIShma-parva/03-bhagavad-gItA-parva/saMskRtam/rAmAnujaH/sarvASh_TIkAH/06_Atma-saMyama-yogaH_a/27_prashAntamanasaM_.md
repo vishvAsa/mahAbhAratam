@@ -4,13 +4,18 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 
 <details><summary>रामानुजः</summary>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.27॥ आत्मनि वशीकरणोपायः प्रागुक्तः,  
 अनन्तरं च तद् एवाह - **प्रशान्तमनसम्** इति श्लोकेन।
 </details>
+</details>
 
 ॥6.27॥**प्रशान्तमनसम्** आत्मनि निश्चल-मनसम् आत्मन्य्-अस्त-मनसं
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -21,10 +26,13 @@ whose 'mind is at peace,' i.e., whose mind does not swerve from the self, whose 
 
 तत्र विप्रकीर्णावस्थितानां पदानाम् अन्वय-क्रमम् अर्थं च दर्शयति - प्रशान्तमनसम् इत्य्-आदिना।
 </details>
+</details>
 
 तत एव हेतोर् दग्धाशेष-कल्मषं  
 तत एव **शान्त-रजसं** विनष्ट-रजोगुणं  
 तत एव **ब्रह्मभूतं** स्व-स्वरूपेणावस्थितम् **एनं योगिनम्**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -49,8 +57,11 @@ whose impurities are thery completely burnt away; whose Rajas is thery 'wholly a
 इति श्रुतेर्  
 धर्मतो बृहत्त्वम् अस्त्य् एव।
 </details>
+</details>
 
 आत्मानुभवरूपम् **उत्तमं सुखम् उपैति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -65,8 +76,11 @@ Supreme happiness, which is of the nature of experience of the self in its essen
 ब्रह्म-संस्पर्शम् (6.28) इति ह्य् अनन्तरम् उच्यते।  
 निरतिशय-सुखत्वाद् दुःख-सम्भेद-विरहाद् उत्तमत्वम्।
 </details>
+</details>
 
 हीति हेतौ।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -77,8 +91,11 @@ Supreme happiness, which is of the nature of experience of the self in its essen
 
 पूर्वश्लोकोक्त-मनो-वशी-करणे वैतच्-छ्लोकोक्त-सुखोपागमे वा हेतु-परो **हि**-शब्द इत्य् आह "हीति हेताव्" इति।
 </details>
+</details>
 
 उत्तम-सुख-रूपम् उपैतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -88,6 +105,7 @@ The meaning is this: 'On account of the nature of the self which has the form of
 <details><summary>वेङ्कटनाथः</summary>
 
 हेतु-स्वरूपं विशदयति उत्तमेति।
+</details>
 </details>
 </details>
 

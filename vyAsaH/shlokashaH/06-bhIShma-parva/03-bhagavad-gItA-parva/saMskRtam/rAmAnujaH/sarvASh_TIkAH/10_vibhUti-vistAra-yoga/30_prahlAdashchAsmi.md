@@ -6,6 +6,8 @@ title = "30 प्रह्लादश्चास्मि"
 
 ॥10.30॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.30॥
@@ -14,8 +16,11 @@ title = "30 प्रह्लादश्चास्मि"
 
 इत्यादिना प्रह्लादोत्कर्षः।
 </details>
+</details>
 
 अनर्थ-प्रेप्सुतया गणयतां मध्ये **कालः** मृत्युर् अहम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -34,6 +39,7 @@ Of those who reckon with the desire to cause evil, I am the god of death - (here
 
 मृगेन्द्र-शब्देनैव सिंहस्यातिशयः सिद्धः।  
 पक्षिषु वैनतेयस्य वेगातिशयाद् वेद-मयत्वादिना चोत्कर्षः।
+</details>
 </details>
 </details>
 

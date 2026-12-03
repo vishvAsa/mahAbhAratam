@@ -6,6 +6,8 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 
 ॥5.4॥ ज्ञान-योग--कर्म-**योगौ** फल-भेदात् पृथग्-भूतौ ये **प्रवदन्ति, ते बालाः** अनिष्पन्न-ज्ञानाः **न पण्डिताः** न तु कृत्स्न-विदः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 5.4 Those who say that Karma Yoga and Jnana Yoga are distinct because of the difference in results, are children, i.e., are persons with incomplete knowledge; they do not know the entire truth.
@@ -44,9 +46,12 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 इत्यादि-प्रसिद्धं सदाचार्य-प्रसादैक-समधिगम्यार्थ-विषयं ज्ञानम् इह पाण्डित्यम्;  
 अतो **बालाः** इत्य् उक्ते ऽपि तद्-अभावोक्तिर् न पुनरुच्यत इति भावः।
 </details>
+</details>
 
 कर्म-योगो ज्ञान-योगम् एव साधयति, ज्ञान-योगस् त्व् एक आत्मावलोकनं साधयतीति  
 तयोः फल-भेदेन पृथक्त्वं वदन्तो न पण्डिता इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -59,8 +64,11 @@ The meaning is that they do not possess true knowledge, who say that Karma Yoga 
 **ज्ञान-योगम् एवेति** -- न तु कस्मिन्न् अप्य् अधिकारिणि साक्षाद् आत्मावलोकनम् इत्य् अर्थः।  
 ये तु "ये बालास् त एवं वदन्ति, ये पण्डितास् ते तु न" इति वचन-व्यक्तिम् आहुः, तेषाम् अप्य् अयम् एवार्थः फलतो ऽङ्गीकार्यः।
 </details>
+</details>
 
 **उभयोः** आत्मावलोकनैक-फलयोर् एक-फलत्वेन **एकम् अप्य् आस्थितः** तद् एव **फलं** लभते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -73,12 +81,16 @@ But on the contrary as both have only the vision of the self as the fruit, a per
 निर्धारणे षष्ठी, एक-शब्दश् चान्यतर-पर्यायः;  
 द्वयोरपि तुल्य-फलत्वाद् अन्यतरास्थाने ऽपि तत्-फलं सिद्ध्यतीत्य् अर्थः।
 </details>
+</details>
 
 **एतद् एव विवृणोति --**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna further expounds the same:
+</details>
 </details>
 </details>
 

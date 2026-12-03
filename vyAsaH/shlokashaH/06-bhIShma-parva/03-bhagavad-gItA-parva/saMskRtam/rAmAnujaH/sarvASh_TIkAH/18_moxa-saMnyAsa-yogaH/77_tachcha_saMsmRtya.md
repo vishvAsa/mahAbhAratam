@@ -11,6 +11,8 @@ title = "77 तच्च संस्मृत्य"
 हृष्यतो **मे महान् विस्मयो** जायते  
 **पुनः पुनश् च हृष्यामि।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Great amazement is caused in me, stirred by joy born of the repeated remembrance of that most marvellous and sovereign form of the Lord revealed to Arjuna and directly witnessed by me. I rejoice again and again.
@@ -26,13 +28,17 @@ Great amazement is caused in me, stirred by joy born of the repeated remembrance
 "हृष्यामि" इति समभिव्याहारानुसारेण -- **हृष्यत** इत्य् उपात्तम्।  
 दृष्टं च फलं महत्तरम् इत्य् अस्य श्लोकस्य भावः।
 </details>
+</details>
 
 
 **किम् अत्र बहुनोक्तेन?**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Why say more;
+</details>
 </details>
 </details>
 

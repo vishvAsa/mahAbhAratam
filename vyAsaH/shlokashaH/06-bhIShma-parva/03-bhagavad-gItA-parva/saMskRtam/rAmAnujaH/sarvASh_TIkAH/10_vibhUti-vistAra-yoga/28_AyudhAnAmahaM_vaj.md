@@ -6,12 +6,17 @@ title = "28 आयुधानामहं वज्रम्"
 
 ॥10.28॥ **आयुधानां** मध्ये **वज्रं** तद् **अहम्।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.28॥ **आयुधानाम्** इत्य् अर्वाचीनायुध-परं; सुदर्शनाद्य्-अपेक्षया दधीचेर् अस्थि-सम्भवस्य वज्रस्यापि निकृष्टत्वात्।
 </details>
+</details>
 
 **धेनूनां** हविर्-दुघानां मध्ये कामधुक्; दिव्या सुरभिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -23,8 +28,11 @@ Kamadhuk is the divine cow.
 **धेनूनां** दोग्ध्रीणाम्।  
 **दिव्या सुरभिर्** इति यौगिकः कामधुक्-शब्दो ऽत्र व्यक्ति-विशेष-निष्ठ इति भावः।
 </details>
+</details>
 
 **प्रजनो** जनन-हेतुः **कन्दर्पश् चा**हम् **अस्मि;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -37,8 +45,11 @@ I am Kandarpa, the cause of progeny.
 स मद्-आयत्त इत्य् अर्थः।  
 अप्रजार्थ-कन्दर्प-व्यवच्छेदार्थो वा प्रजन-शब्दः।
 </details>
+</details>
 
 सर्पा एक-शिरसस् तेषां मध्ये **वासुकिर् अस्मि॥**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -48,6 +59,7 @@ Sarpas are single-headed snakes while Nagas are many-headed snakes.
 <details><summary>वेङ्कटनाथः</summary>
 
 पर्याययोः सर्प-नाग-शब्दयोः कथं पृथग्-व्यपदेश इत्य् अत्राह -- **सर्पा एक-शिरसः**, नागा बहु-शिरस इति।
+</details>
 </details>
 </details>
 

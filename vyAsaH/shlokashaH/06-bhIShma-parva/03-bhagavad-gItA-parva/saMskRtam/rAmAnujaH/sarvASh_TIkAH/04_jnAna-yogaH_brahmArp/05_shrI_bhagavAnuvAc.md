@@ -6,13 +6,18 @@ title = "05 श्री भगवानुवाच"
 
 ॥4.5॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.5॥ एषूत्तरं क्रमाद् भगवान् उवाच -- **बहूनीत्यादिभिः**।
 </details>
+</details>
 
 **श्रीभगवान् उवाच --**  
 अनेन जन्मनः सत्यत्वम् उक्तम् -- **बहूनि मे व्यतीतानि जन्मानि** इति वचनात्, **तव च** इति दृष्टान्ततयोपादानाच् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -30,13 +35,17 @@ title = "05 श्री भगवानुवाच"
 न चार्जुनस्य जन्म मिथ्या तस्य वा तथात्व-प्रतिभासः;  
 तत्-सम्भवे वा कृष्ण-जन्मनि कुतो ऽस्य संशय इति।
 </details>
+</details>
 
 
 आत्मनो ऽवतार-प्रकारं देह-याथात्म्यं जन्म-हेतुं चाह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The mode of incarnation, the reality of His body and the cause of His birth are explained in the following verse.
+</details>
 </details>
 </details>
 

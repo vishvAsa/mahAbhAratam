@@ -2,43 +2,126 @@
 title = "16 एवम् प्रवर्तितम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥3.16॥**एवं** परमपुरुषेण **प्रवर्तितम्** इदं **चक्रम्**  
-"अन्नाद् भवन्ति भूतानि" इत्यत्र भूत-शब्दनिर्दिष्टानि सजीवानि शरीराणि।  
+॥3.16॥ **एवं** परमपुरुषेण **प्रवर्तितम्** इदं **चक्रम्**  
+"अन्नाद् भवन्ति भूतानि" इत्यत्र भूत-शब्द-निर्दिष्टानि सजीवानि शरीराणि।  
 
-पर्जन्यादन्नं, यज्ञात् पर्जन्यः,  
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus this wheel is set in motion by the Supreme Person: From food arise embodied selves which are denoted by the word 'beings':
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥3.16॥ प्रवर्तितम् इत्यस्य प्रवर्तकापेक्षायां "सह यज्ञैः" [2।10] इत्यादिना प्रकृतो "देवान् भावयत" [3।11] इत्यादिना यज्ञेषु प्रजाः प्रवर्तयन् प्रजापतिर् एवासौ भवितुम् अर्हतीत्य् अभिप्रायेणोक्तं **परमपुरुषेणेति**।  
+लोक-दृष्टि--शास्त्र-दृष्टिभ्यां सिद्धम् अन्याशक्यत्वम् अपरोक्षयतेवोक्तम् **इदम्** इति।  
+"अन्नात्" इत्यादिना पुनरपि "अन्नात्" इत्य् अन्तेन चक्रत्वं व्यज्यते।  
+
+न तावद् अत्र भूत-शब्देन भवन-क्रिया-योगिमात्रं निर्दिश्यते, महदादेः कार्यस्यान्न-जन्यत्वाभावात्;  
+अत एव न महाभूतानि, नापि वेतालादि-सहपठित-भूतजातिः, तत्कथनस्यात्रानुपयुक्तत्वाद्, अन्न-जन्यत्वे विशेषाभावाच् च।  
+नापि शरीरमात्रं, केवलस्य शरीरस्यानुत्पत्तेः, शरीर-लक्षणाक्रान्तस्य सर्वस्यान्न-जन्यत्वाभावाच् च;  
+नापि केवल-जीवः, तत्-स्वरूप-नित्यत्वादेर् उक्तत्वात्।  
+अतः परिशेषाद् भूत-शब्दो ऽत्र जीव-विशिष्टाचित्-परिणाम-विशेष-पर इत्य् अभिप्रायेणोक्तं **सजीवानि शरीराणीति**।
+</details>
+</details>
+
+पर्जन्याद् अन्नं, यज्ञात् पर्जन्यः,  
 यज्ञश् च कर्तृ-व्यापारानुरूपात् कर्मणः,  
-कर्म च सजीवात् शरीरात्,  
+कर्म च सजीवाच् छरीरात्,  
 सजीवं शरीरं च पुनर् अन्नाद्  
-
 इत्य् अन्योन्य-कार्य-कारण-भावेन चक्रवत् परिवर्तमानम्  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+from rain food; from sacrifice rain; sacrifice from activities which constitute the exercise of an agent; and activity from the embodied self; and again the body endowed with life from food. In this manner there is a seence which revolves like a wheel through the mutual relations of cause and effect.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"कर्म ब्रह्मोद्भवं" "ब्रह्माक्षर-समुद्भवम्" [3।15] इत्याभ्यां फलितं समुच्चित्य चक्रत्व-सिद्ध्यर्थं निर्दिशति -- **कर्म सजीवाच् छरीराद्** इति।  
+
+**अन्योन्य-कार्य-कारण-भावेनेति** यथा-सम्भवम् साक्षात् परम्परया च सिद्धम् उक्तं, न हि साक्षात् सर्वेषाम् अन्योन्य-कार्यत्वं कारणत्वं वा, अन्योन्याश्रय-ग्रस्तत्वात्;  
+यद् वा कस्यचित् कार्यत्वं कस्यचित् कारणत्वं च सङ्कलय्यान्योन्य-कार्य-कारण-भाव उक्तः।  
+
+चक्र-शब्दोपचार-निमित्तं व्यनक्ति -- **चक्रवत् परिवर्तमानम्** इति।
+</details>
+</details>
+
 **इह** साधने वर्तमानो **यः** कर्म-योगाधिकारी ज्ञान-योगाधिकारी वा  
 **नानुवर्तयति** न प्रवर्तयति  
 यज्ञ-शिष्टेन देह-धारणम् अकुर्वन्  
 सः **अघायुर्** भवति।  
-अघारम्भायैवास्य आयुर्, अघ-परिणतं वोभयरूपं वा सो ऽघायुः।+++(5)+++ 
+अघारम्भायैवास्य आयुर्, अघ-परिणतं वोभयरूपं वा सो ऽघायुः।+++(5)+++  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Hence, He who is engaged in spiritual practice - whether one is alified for Karma Yoga or Jnana Yoga - if he does not follow, i.e., does not keep in motion the wheel which revolves in a circle through mutual relation of cause and effect - that person by not maintaining his bodily subsistence by means of the 'remainder of sacrifice,' lives in sin. His life begins in sin or develops in sin, or is of both these kinds; he lives the life of sin.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"इह लोके वर्तमानो यः पुरुषः" इत्य् अधिकरणाधिकर्तव्ययोः सामान्य-निर्देशाद् अपि "**इह साधने वर्तमानो यो**" ऽधिकारि-विशेष इति विशेष-परामर्श एवोचितः, इदं-शब्दादेः सन्निहित-परामर्श-प्रावण्याद्, अनपेक्षिताभिधानाद् अप्य् अपेक्षिताभिधानौचित्याच् चेति **साधने वर्तमान** इत्यादेर् भावः।  
+
+अनुवर्तयतीत्य् अत्रानुमन्तृत्वादि-मात्र-व्यवच्छेदार्थं पुरुष-व्यापार-प्राधान्य-द्योतनार्थं च **प्रवर्तयतीति** व्याख्यातम्।  
+श्लोके चानु-शब्द-प्रयोगः परमपुरुष-प्रवर्तितानुप्रवर्तन-रूपत्वात् प्रवाह-रूपत्वाद् वा।  
+
+अघायुर् इत्यादीनां त्रयाणां पृथक्-पृथग्-दोषत्व-व्यक्त्यर्थं पूर्व-पूर्वस्योत्तरोत्तर-हेतुत्व-ज्ञापनार्थं च भवतीति पृथग्-वाक्य-करणम्।  
+अघ-कारणत्वाद् अप-कार्यत्वाद् उभय-सङ्ग्राहकाघ-सम्बन्धित्व-मात्राद् वाऽत्राघ-शब्देनायुषो लक्षणेत्य् अभिप्रायेण **अघारम्भायैवेत्यादि** निर्वाह-त्रयम् उक्तम्।
+</details>
+</details>
 
 अत एव **इन्द्रियारामो** भवति,  
-न आत्मारामः।  
-इन्द्रियाण्य् एवास्य उद्यानानि भवन्ति।  
+नात्मारामः।  
+इन्द्रियाण्य् एवास्योद्यानानि भवन्ति।  
 
 अ-यज्ञ-शिष्ट-वर्द्धित-देह-मनस्त्वेन  
 उद्रिक्त-रजस्-तमस्क  
 आत्मावलोकन-विमुखतया विषय-भोगैकरतिर् भवति।  
 
-अतो ज्ञानत्-य्योगादौ यतमानो ऽति निष्फल-प्रयत्नतया  
-**मोघं पार्थ स जीवति।**
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥3.16॥ प्रवर्तितमित्यस्य प्रवर्तकापेक्षायांसह यज्ञैः 2।10 इत्यादिना प्रकृतोदेवान् भावयत 3।11 इत्यादिना यज्ञेषु प्रजाः प्रवर्तयन् प्रजापतिरेवासौ भवितुमर्हतीत्यभिप्रायेणोक्तं परमपुरुषेणेति। लोकदृष्टिशास्त्रदृष्टिभ्यां सिद्धमन्याशक्यत्वमपरोक्षयतेवोक्तम्इदमिति। अन्नात् इत्यादिना पुनरपिअन्नात् इत्यन्तेन चक्रत्वं व्यज्यते। न तावदत्र भूतशब्देन भवनक्रियायोगिमात्रं निर्दिश्यते महदादेः कार्यस्यान्नजन्यत्वाभावात् अत एव न महाभूतानि नापि वेतालादिसहपठितभूतजातिः तत्कथनस्यात्रानुपयुक्तत्वात् अन्नजन्यत्वे विशेषाभावाच्च। नापि शरीरमात्रं केवलस्य शरीरस्यानुत्पत्तेः शरीरलक्षणाक्रान्तस्य सर्वस्यान्नजन्यत्वाभावाच्च नापि केवलजीवः तत्स्वरूपनित्यत्वादेरुक्तत्वात्। अतः परिशेषाद्भूतशब्दोऽत्र जीवविशिष्टाचित्परिणामविशेषपर इत्यभिप्रायेणोक्तंसजीवानि शरीराणीति। कर्म ब्रह्मोद्भवम्ब्रह्माक्षरसमुद्भवम् इत्याभ्यां फलितं समुच्चित्य चक्रत्वसिद्ध्यर्थं निर्दिशतिकर्म सजीवाच्छरीरादिति। अन्योन्यकार्यकारणभावेनेति यथासम्भवं साक्षात्परम्परया च सिद्धमुक्तं न हि साक्षात् सर्वेषामन्योन्यकार्यत्वं कारणत्वं वा अन्योन्याश्रयग्रस्तत्वात् यद्वा कस्यचित्कार्यत्वं कस्यचित्कारणत्वं च सङ्कलय्यान्योन्यकार्यकारणभाव उक्तः। चक्रशब्दोपचारनिमित्तं व्यनक्ति चक्रवत्परिवर्तमानमिति। इह लोके वर्तमानो यः पुरुष इति अधिकरणाधिकर्तव्ययोः सामान्यनिर्देशादपि इह साधने वर्तमानो योऽधिकारिविशेष इति विशेषपरामर्श एवोचितः इदं शब्दादेः सन्निहितपरामर्शप्रावण्यात् अनपेक्षिताभिधानादपि अपेक्षिताभिधानौचित्याच्च इतिसाधने वर्तमाने इत्यादेर्भावः। अनुवर्तयतीत्यत्रानुमन्तृत्वादिमात्रव्यवच्छेदार्थं पुरुषव्यापारप्राधान्यद्योतनार्थं चप्रवर्तयतीति व्याख्यातम्। श्लोके चानुशब्दप्रयोगः परमपुरुषप्रवर्तितानुप्रवर्तनरूपत्वात् प्रवाहरूपत्वाद्वा। अघायुरित्यादीनां त्रयाणां पृथक्पृथग्दोषत्वव्यक्त्यर्थं पूर्वपूर्वस्योत्तरोत्तरहेतुत्वज्ञापनार्थं च भवतीति पृथग्वाक्यकरणम्। अघकारणत्वादपकार्यत्वात् उभयसङ्ग्राहकाघसम्बन्धित्वमात्राद्वाऽत्राघशब्देनायुषो लक्षणेत्यभिप्रायेण अघारम्भायैवेत्यादि निर्वाहत्रयमुक्तम् अत एवेति। उक्तप्रकारेणाघायुष्ट्वादेवेत्यर्थः। इन्द्रियारामः इत्यस्याभिप्रेतं व्यवच्छेद्यमाह नात्माराम इति। विशेषणत्वादिसिद्धव्यवच्छेदाभिप्रायसिद्ध्यर्थं समासतदंशयोरर्थमाह इन्द्रियाण्येवेति। इन्द्रियाणां कथमारामत्वमिति शङ्कायाम्एवं प्रवर्तितम् इत्यादिनाइन्द्रियारामः इत्यन्तेन फलितमाह अयज्ञशिष्टेति। अत इति विषयभोगैकरतित्वादित्यर्थः। स इति निर्देशस्य पूर्वव्याख्यातप्रकारयच्छब्दार्थविषयत्वात्। मोघशब्दस्य निष्फलप्रयत्नताविषयस्य प्रतिहन्तव्यप्रयत्नसाकाङ्क्षत्वाच्चाह ज्ञानयोगादौ यतमानोऽपीति।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.16 Thus this wheel is set in motion by the Supreme Person: From food arise embodied selves which are denoted by the word 'beings': from rain food; from sacrifice rain; sacrifice from activities which constitute the exercise of an agent; and activity from the embodied self; and again the body endowed with life from food. In this manner there is a seence which revolves like a wheel through the mutual relations of cause and effect. Hence, He who is engaged in spiritual practice - whether one is alified for Karma Yoga or Jnana Yoga - if he does not follow, i.e., does not keep in motion the wheel which revolves in a circle through mutual relation of cause and effect - that person by not maintaining his bodily subsistence by means of the 'remainder of sacrifice,' lives in sin. His life begins in sin or develops in sin, or is of both these kinds; he lives the life of sin. Thus he is a reveller in his senses and not in his self. The senses become the pleasure-gardens of one whose mind and body are not nourished by the 'remainders of sacrifices.' Rajas and Tamas preponderate in his body. Being thus turned away from the vision of the self, he rejoices only in the enjoyment of the senses. Therefore, even if he were to attempt for the vision of the self, it will be fruitless. So he lives in vain, O Arjuna. Sri Krsna now says that there is no need for the performance of the 'great sacrifices' etc., according to his station and stage of life, only in respect of a liberated person whose vision of the self does not depend on any external means.
+Thus he is a reveller in his senses and not in his self. The senses become the pleasure-gardens of one whose mind and body are not nourished by the 'remainders of sacrifices.' Rajas and Tamas preponderate in his body. Being thus turned away from the vision of the self, he rejoices only in the enjoyment of the senses.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अत एवेति**। उक्त-प्रकारेणाघायुष्ट्वाद् एवेत्य् अर्थः।  
+**इन्द्रियारामः** इत्य् अस्याभिप्रेतं व्यवच्छेद्यम् आह -- **नात्माराम** इति।  
+विशेषणत्वादि-सिद्ध-व्यवच्छेदाभिप्राय-सिद्ध्यर्थं समास-तदंशयोर् अर्थम् आह -- **इन्द्रियाण्य् एवेति**।  
+इन्द्रियाणां कथम् आरामत्वम् इति शङ्कायाम् "एवं प्रवर्तितम्" इत्यादिना "इन्द्रियारामः" इत्य् अन्तेन फलितम् आह -- **अयज्ञशिष्टेति**।
+</details>
+</details>
+
+अतो ज्ञान-योगादौ यतमानो ऽपि निष्फल-प्रयत्नतया  
+**मोघं पार्थ स जीवति।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore, even if he were to attempt for the vision of the self, it will be fruitless. So he lives in vain, O Arjuna.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**अत** इति विषय-भोगैकरतित्वाद् इत्य् अर्थः।  
+**स** इति निर्देशस्य पूर्व-व्याख्यात-प्रकार--यच्-छब्दार्थ-विषयत्वात्, मोघ-शब्दस्य निष्फल-प्रयत्नता-विषयस्य प्रतिहन्तव्य-प्रयत्न-साकाङ्क्षत्वाच् चाह -- **ज्ञानयोगादौ यतमानो ऽपीति**।
+</details>
+
+<details><summary>आदिदेवानन्दः - अग्रिम-श्लोकावतारिका</summary>
+
+Sri Krsna now says that there is no need for the performance of the 'great sacrifices' etc., according to his station and stage of life, only in respect of a liberated person whose vision of the self does not depend on any external means.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

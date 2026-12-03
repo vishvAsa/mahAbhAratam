@@ -6,6 +6,8 @@ title = "13 विधिहीनमसृष्टान्नम्"
 
 ॥17.13॥ **विधि-हीनं** ब्राह्मणोक्त-विधि-हीनं सदाचार-युक्तैर् विधि-विद्भिर् ब्राह्मणैर् "यजस्व" इत्य् उक्ति-हीनम् इत्य् अर्थः।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They say that sacrifice is Tamasa, which is bereft of the authority of injunction of Brahmanas of learning and good conduct as 'Do this sacrifice,'
@@ -17,8 +19,11 @@ They say that sacrifice is Tamasa, which is bereft of the authority of injunctio
 अन्यस्य चावश्यापेक्षितस्य हानिर् इह सूचयितुम् उचितेत्य् अभिप्रायेणाऽऽह -- **ब्राह्मणोक्ति-हीनम्** इति।  
 शास्त्रोदित एवार्थः सद्भिर् अनुशिष्टोऽनुष्ठेय इतीमम् अर्थं विवृणोति -- **सदाचारेति**।
 </details>
+</details>
 
 **असृष्टान्नम्** अचोदित-द्रव्यम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -37,19 +42,26 @@ which is 'Asrstanna' viz., which uses offerings
 > न यज्ञार्थं धनं शूद्राद् विप्रो भिक्षेत धर्म-वित्।  
 > यजमानो हि भिक्षित्वा प्रेत्य चण्डालतां व्रजेत् इति।
 </details>
+</details>
 
 **मन्त्र-हीनम् अदक्षिणं श्रद्धा-विरहितं** च **यज्ञं तामसं परिचक्षते।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 which is performed without recitation of hymns; and which is bereft of gifts and faith.
 </details>
+</details>
 
 अथ तपसो गुणतस् त्रैविध्यं वक्तुं तस्य शरीर-वाङ्-मनोभिर् निष्पाद्यतया तत्-स्वरूप-भेदं तावद् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, to explain the threefold division of austerities according to their source in the Gunas, Sri Krsna describes their differences in respect of the body, speech and mind:
+</details>
 </details>
 </details>
 

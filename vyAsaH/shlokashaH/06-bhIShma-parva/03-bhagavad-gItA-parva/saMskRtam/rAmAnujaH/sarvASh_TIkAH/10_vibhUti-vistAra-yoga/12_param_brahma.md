@@ -19,9 +19,12 @@ title = "12 परम् ब्रह्म"
 
 इति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 10.12 - 10.13 Arjuna said You are He whom the Srutis proclaim as the Supreme Brahman, the Supreme Light, the Supreme Sanctifier. Thus the Srutis assert: 'From whom all these beings are born, by whom, when born, they live and unto whom they go when they perish - desire to know that well. This is Brahman' (Tai. U., 3.1.1); 'He who knows Brahman attains the Highest' (Ibid., 2.1.1); and 'He who knows the Supreme Brahman becomes the Brahman' (Mun. U., 3.2.9).
+</details>
 </details>
 
 तथा **परं धाम** -- धाम-शब्दो ज्योतिर्-वचनः, परं ज्योतिः --  
@@ -33,6 +36,8 @@ title = "12 परम् ब्रह्म"
 > तद् देवा ज्योतिषां ज्योतिः (बृ॰ उ॰ 4।4।16)  
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -60,6 +65,7 @@ Likewise He is the Supreme Light. The term 'Dhaman' connotes light. He is the Su
 "तं (तत्) देवा ज्योतिषां ज्योतिः" \[बृ.उ.4।4।16\] इत्यादिना  
 देवोपास्यत्व-मुखेन ज्योतिषां ज्योतिष्ट्वेन च परत्वम् अर्थ-लब्धम्।
 </details>
+</details>
 
 तथा च **परमं पवित्रं** परमं पावनं स्मर्तुर् अशेष-कल्मषाश्लेष-करं विनाश-करं च।  
 
@@ -71,6 +77,8 @@ Likewise He is the Supreme Light. The term 'Dhaman' connotes light. He is the Su
 > नारायणः परं ज्योतिर् आत्मा नारायणः परः॥ (महाभा॰ 9।4)  
 
 इति हि श्रुतयो वदन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -101,8 +109,11 @@ So also He is the Supreme Sanctifier: He makes the meditator bereft of all the i
 **इति हि श्रुतयो वदन्तीत्य्** अत्र "यतो वा इमानि" इत्यादिकम् अखिलम् अन्वेतव्यम्  
 मध्ये तत्तद्-अर्थ-वैशद्यायावान्तर-वाक्यम्।
 </details>
+</details>
 
 **ऋषयश् च सर्वे** परावर-तत्त्व-याथात्म्य-विदस् **त्वाम् एव** शाश्वतं दिव्यं पुरुषम् आदि-देवम् अजं विभुम् आहुः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -175,8 +186,11 @@ Sages are those who know in reality the higher truth (the Supreme Brahman), and 
 
 इति श्रुतिः सूचिता।
 </details>
+</details>
 
 तथैव देवर्षिर् नारदो ऽसितो देवलो व्यासश् च।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -185,6 +199,7 @@ Sages are those who know in reality the higher truth (the Supreme Brahman), and 
 तत्राप्य् असौ "देवर्षीणां च नारदः" \[10।26\] इति प्रकृष्टः।  
 **असितः**; **देवलश्** च तस्य पिता।  
 **व्यासश्** चात्र भगवान् पाराशर्यः।
+</details>
 </details>
 
 > एष नारायणः श्रीमान् क्षीरार्णव-निकेतनः।  
@@ -211,6 +226,8 @@ Sages are those who know in reality the higher truth (the Supreme Brahman), and 
 > कृष्णस्य हि कृते भूतम् इदं विश्वं चराचरम्॥ (महा॰ सभा॰ 38।23)  
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -278,6 +295,7 @@ Those who know the Vedas and those who know the self declare the great-minded Kr
 **तत् पुण्यम्** इत्यादिकं ब्रह्म-शब्दानुरोधेन नारायण-विषयं वा;  
 प्रकरण-विशेषेण तदाश्रित-स्थान-प्रशंसनं वा।
 </details>
+</details>
 
 तथा स्वयम् एव ब्रवीषि च --  
 
@@ -290,6 +308,8 @@ Those who know the Vedas and those who know the self declare the great-minded Kr
 
 इत्य् अन्तेन।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 And you yourself say so in the passage beginning with 'Earth, water, fire, ether, mind, intellect and Ahankara - this Prakrti, which is divided eightfold, is Mine' (7.4) and ending with 'I am the origin of all; from Me proceed everything' (10.8).
@@ -300,6 +320,7 @@ And you yourself say so in the passage beginning with 'Earth, water, fire, ether
 **स्वयम् एवेति** -- स्वतः-सर्वज्ञो ब्रह्मादीनाम् अपि गुरुस् त्वम् एवेत्य् अर्थः।  
 
 "भूमिर् आपः" \[7।4\] इत्यादिषु सर्व-शेषित्वं सर्व-कारणत्वं सर्व-शरीरित्वम् इत्यादिकम् उक्तम्।
+</details>
 </details>
 </details>
 

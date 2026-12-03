@@ -6,6 +6,8 @@ title = "48 सहजङ् कर्म"
 
 ॥18.48॥ अतः सहजत्वेन सुकरम् अप्रमादं च **कर्म सदोषं** सदुःखम् **अपि न त्यजेत्।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So, one should not relinish one's works, understanding that they are natural, are easy to perform and not liable to negligence. Such thoughts coupled with the idea that there are imperfections in them should not lead you to abandon them.
@@ -21,8 +23,11 @@ So, one should not relinish one's works, understanding that they are natural, ar
 तावन्-मात्रे ऽप्य् अलसानां त्याज्यता-बुद्धिः स्याद् इत्य् अभिप्रायेणाऽऽह -- **सदुःखम् अपीति**।  
 एतेन कापिल-मतान्वारोहेण **सदोषम् अपि** इत्य् अनुवाद इति व्याख्यान्तरं निरस्तम्।
 </details>
+</details>
 
 ज्ञान-योग-योग्यो ऽपि कर्म-योगम् एव कुर्वीतेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -37,8 +42,11 @@ The meaning is that though one is fit for Jnana Yoga, one should perform Karma Y
 अक्लेशोपाय-दर्शने स्वाधिकारम् अप्रतिसन्धाय तत्र प्रवृत्तिः स्याद् इति ततो नियम्यत इत्य् अर्थः।  
 सदुःखत्व-निर्दुःखत्व-लक्षण-वैषम्यम् अन्वारुह्याप्रमादत्वादिभिर् नियम उक्तः।
 </details>
+</details>
 
 **सर्वारम्भाः** कर्मारम्भा ज्ञानारम्भाश् च **हि दोषेण** दुःखेन **धूमेनाग्निर् इवावृताः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,8 +58,11 @@ All enterprises, be they of Karma or Jnana, are indeed enveloped by imperfection
 अथ सदुःखत्वम् अपि द्वयोः समानम् इत्य् उच्यते -- **सर्वारम्भा हि** इत्य् अर्धेन।  
 **कर्मारम्भाः ज्ञानारम्भाश् चेत्य्** अनेन सर्व-शब्दस्यात्र प्रकृत-शास्त्रीय-कात्स्न्र्य-परत्वम् आह।
 </details>
+</details>
 
 इयांस् तु विशेषः -- कर्म-योगः सुकरो ऽप्रमादश् च, ज्ञान-योगस् तद्-विपरीत इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -63,6 +74,7 @@ But still there is this difference: Karma Yoga is easy and does not involve negl
 दुःख-साम्ये सति किम् अन्यतर-नियमेन, कथं च न तत् तस्य हेतुः इत्य् अत्राऽऽह -- **इयान्** इति।  
 कर्मारम्भेषु काय-क्लेश-मात्रं;  
 ज्ञानारम्भेषु त्व् अत्यासन्नत्वे ऽपि कफोणि-गूढायमान-प्रत्यग्-विषयान्वेषणेनेन्द्रिय-मनो-नियमन-प्रयासो दुःखात्मक इति भावः।
+</details>
 </details>
 </details>
 

@@ -2,7 +2,7 @@
 title = "44 उत्सन्नकुलधर्माणाम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.44॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

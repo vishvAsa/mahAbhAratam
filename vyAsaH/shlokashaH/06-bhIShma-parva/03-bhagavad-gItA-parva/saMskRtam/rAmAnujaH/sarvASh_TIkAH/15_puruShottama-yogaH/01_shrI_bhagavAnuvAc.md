@@ -13,6 +13,8 @@ title = "01 श्री भगवानुवाच"
 इदानीं भजनीयस्य भगवतः क्षराक्षरात्मक-बद्ध-मुक्त-विभूतिमत्तां,  
 विभूति-भूतात् क्षराक्षर-पुरुष-द्वयान् निखिल-हेय-प्रत्यनीक-कल्याणैकतानतया अत्यन्तोत्कर्षेण विसजातीयस्य भगवतः पुरुषोत्तमत्वं च वक्तुम् आरभते।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥15.1॥ एवम् अध्याय-द्वयेन प्रथम-षट्कोदित-प्रकृति-पुरुष-तत्-प्रकार-विशेष-विशोधनं कृतं,  
@@ -32,6 +34,7 @@ title = "01 श्री भगवानुवाच"
 विभूतिमत्त्व-प्रतिपादनम् इह वैलक्षण्य-प्रतिपादनार्थम् इत्य् अभिप्रायेण "**आरभत**" इत्य् उक्तम्।  
 प्रकृताभ्यां बद्ध-मुक्ताभ्यां विभूतिमत्त्वम् इह वर्ण्यत इत्य् अपि प्रकृताध्याय-द्वय-सङ्गतिर् अभिप्रेता।
 </details>
+</details>
 
 तत्र तावद् असङ्ग-रूप-शस्त्र-च्छिन्न-बन्धाम् अक्षराख्य-विभूतिं वक्तुं  
 छेद्य-रूप-बन्धाकारेण विततम् अचित्-परिणाम-विशेषम् अश्वत्थ-वृक्षाकारं कल्पयन् --
@@ -43,6 +46,8 @@ title = "01 श्री भगवानुवाच"
 > ऊर्ध्व-मूलम् अवाक्-शाखं वृक्षं यो वेद सम्प्रति (आरण्य॰ 1।11।5)
 
 इत्याद्याः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -86,16 +91,20 @@ title = "01 श्री भगवानुवाच"
 "प्राणि-वंशो वा अश्वत्थो वृक्षस्, तस्य मूलं ब्रह्मा उपरिष्टात् स्थितः" इत्यादि।  
 "**अधश् चोर्ध्वं च**" ... +++(शेष-टीका अग्रिमे श्लोक-पत्रे द्रष्टव्या।)+++
 </details>
+</details>
 
 सप्त-लोकोपरि-निविष्ट-चतुर्मुखादित्वेन तस्योर्ध्व-मूलत्वम्;  
 पृथिवी-निवासि-सकल-नर-पशु-मृग-पक्षि-कृमि-कीट-पतङ्ग-स्थावरान्ततया अधः-शाखत्वम्;  
 असङ्ग-हेतु-भूताद् आ-सम्यग्-ज्ञानोदयात् प्रवाह-रूपेणाच्छेद्यत्वेनाव्ययत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 It has its roots above since it has its roots in Brahma (the Creator otherwise known as Hiranyagarbha) who is seated above the seven worlds. It has
 'branches below' ending with denizens like men, animals, beasts, worms,
 insects, birds and immovables. It is 'immutable' since it cannot be felled, being of the form of a continual flow. It can be felled only at the dawn of perfect knowledge which causes detachment.
+</details>
 </details>
 
 **यस्य** चाश्वत्थस्य **छन्दांसि पर्णान्य्** आहुः।  
@@ -107,18 +116,24 @@ insects, birds and immovables. It is 'immutable' since it cannot be felled, bein
 इत्यादि-श्रुति-प्रतिपादितैः काम्य-कर्मभिर् विवर्धते ऽयं संसार-वृक्ष इति छन्दांस्य् एवास्य पर्णानि;  
 पत्रैर् हि वृक्षो वर्धते।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They say that the leaves of this Asvattha tree constitute the Vedas. 'The Vedas are said to be the leaves', since this tree of Samsara increases by actions prompted by worldly desires as taught in certain Srutis as, 'He who desires prosperity should sacrifice a white animal to Vayu' (Taitt. Sam., 2.1.1) and 'The desirer of offspring shall offer to Indra and Agni a sacrifice with eleven cups of rice-cakes' (Ibid., 2.2.1). Indeed the tree flourishes with the help of leaves.
+</details>
 </details>
 
 **यस् तम्** एवम्-भूतम् अश्वत्थं **वेद, स वेदवित्;**  
 वेदो हि संसार-वृक्षस्य छेदोपायं वदति;  
 छेद्यस्य वृक्षस्य स्वरूप-ज्ञानं छेदनोपाय-ज्ञानोपयोगीति वेदविद् इत्य् उच्यते।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set forth the means of felling this tree of Samsara. He who understands this is called the knower of the Vedas, since knowledge of the nature of the tree to be cut off is helpful to the knowledge concerning the means of felling the tree.
+</details>
 </details>
 
 **तस्य** मनुष्यादि-शाखस्य वृक्षस्य तत्-तत्-कर्म-कृता अपराश् **चाधः शाखाः** पुनरपि मनुष्य-पश्वादिरूपेण **प्रसृता** भवन्ति;  
@@ -127,9 +142,12 @@ He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set
 **विषय-प्रवालाः** शब्दादि-विषय-पल्लवाः।  
 कथम् इत्य् अत्र आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This tree spreads downward with men etc., who are the products of their Karma, as branches. It again spreads above into Gandharvas, Yaksas, gods, etc. They are nourished by the Gunas of Sattva etc. They have tender shoots augmented by sense-objects. How does this happen; Sri Krsna explains:
+</details>
 </details>
 </details>
 

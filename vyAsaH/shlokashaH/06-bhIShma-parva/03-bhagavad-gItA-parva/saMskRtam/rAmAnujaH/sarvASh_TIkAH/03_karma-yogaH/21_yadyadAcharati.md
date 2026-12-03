@@ -2,9 +2,11 @@
 title = "21 यद्यदाचरति"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥3.21॥ **श्रेष्ठः** कृत्स्न-शास्त्र-ज्ञातृतया अनुष्ठातृतया च प्रथितो
+॥3.21॥ **श्रेष्ठः** कृत्स्न-शास्त्र-ज्ञातृतयानुष्ठातृतया च प्रथितो
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -24,10 +26,18 @@ title = "21 यद्यदाचरति"
 उभयाकारवत्त्वे ऽपि अप्रसिद्धस्य अनुविधेयानुष्ठानता नास्तीति  
 तद्-व्यवच्छेदाय पदत्रयम्।
 </details>
+</details>
 
 
 **यद् यद् आचरति  
-तत् तद् एव** अकृत्स्नविद् **जनः** अप्य् आचरति।  
+तत् तद् एव** अकृत्स्नविद् **जनो** ऽप्य् आचरति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Whatever 'an eminent man,' i.e., he, who is famous for his knowledge of all the scriptures and for his observance of the scriptural dictates, performs, others who have incomplete knowledge of the scriptures will also perform, following his example.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -45,12 +55,15 @@ title = "21 यद्यदाचरति"
 "लोकसङ्ग्रहम् एवापि सम्पश्यन् कर्तुम् अर्हसि" इति पूर्व-वाक्ये च  
 "कर्तुम् अर्हसि" इत्य् एतावन्मात्रम् उक्तं,  
 "श्रुति-स्मृत्यादिकम् अपि प्रमाणीकर्तुम् अर्हसी"त्य् अनुपन्यस्तं येन  
-तद्-अर्थम् इदम् उच्येत।  
+तद्-अर्थम् इदम् उच्येत।
+</details>
 </details>
 
 
 अनुष्ठीयमानम् अपि कर्म  
 श्रेष्ठो **यत्-प्रमाणं** यद्-अङ्गयुक्तम् अनुतिष्ठति  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -70,9 +83,17 @@ title = "21 यद्यदाचरति"
 "अनुतिष्ठति" इत्य् उक्तम्।  
 अन्यथा अर्थान्तरे लक्षणा स्याद् इति भावः।
 </details>
+</details>
 
 
-तद्-अङ्गयुक्तम् एव अकृत्स्नविद् **लोको** ऽप्य् अनुतिष्ठति।  
+तद्-अङ्गयुक्तम् एवाकृत्स्नविद् **लोको** ऽप्य् अनुतिष्ठति।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+With regard to any duty which is being performed with all its ancillaries by an eminent personage, the people with incomplete knowledge will do it with the same ancillaries.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -89,22 +110,38 @@ title = "21 यद्यदाचरति"
 अङ्गस्य च अङ्गि-पृथग्-भावायोगाद्  
 अर्थतस् तद्-अङ्ग-विशिष्टम् इति सिद्धम्।
 </details>
+</details>
 
 
 अतो लोकरक्षार्थं  
 शिष्टतया प्रथितेन श्रेष्ठेन  
 स्ववर्णाश्रमोचितं कर्म  
-सकलं सर्वदा अनुष्ठेयम्।  
+सकलं सर्वदानुष्ठेयम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore for the protection of the world, all acts that are appropriate to one's station and stage in life must always be performed by an eminent man who is distinguished for his wisdom.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
-आभिप्रायिकौ करण-अकरणयोर् अर्थानर्थौ प्रकाशयति — "अतः" इति।  
+आभिप्रायिकौ करणाकरणयोर् अर्थानर्थौ प्रकाशयति — "अतः" इति।  
 लोकानुविधेयानुष्ठानत्वाद् इत्य् अर्थः।  
-"सर्वदा" इति — यावद्-आत्म-प्राप्तिर् इत्य् अर्थः। 
+"सर्वदा" इति — यावद्-आत्म-प्राप्तिर् इत्य् अर्थः।
+</details>
 </details>
 
 अन्यथा लोक-नाश-जनितं पापं  
 ज्ञानयोगाद् अप्य् एनं प्रच्यावयेत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Otherwise, the evil generated from the ruin of the large masses of the world (who neglect their duties by following his example), will bring him down, even if he were a follower of pure Jnana Yoga.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -117,15 +154,6 @@ title = "21 यद्यदाचरति"
 उभय-भ्रष्टतां द्योतयति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-...
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.21 Whatever 'an eminent man,' i.e., he, who is famous for his knowledge of all the scriptures and for his observance of the scriptural dictates, performs, others who have incomplete knowledge of the scriptures will also perform, following his example. With regard to any duty which is being performed with all its ancillaries by an eminent personage, the people with incomplete knowledge will do it with the same ancillaries. Therefore for the protection of the world, all acts that are appropriate to one's station and stage in life must always be performed by an eminent man who is distinguished for his wisdom. Otherwise, the evil generated from the ruin of the large masses of the world (who neglect their duties by following his example), will bring him down, even if he were a follower of pure Jnana Yoga.
 </details>
 
 <details><summary>Govindacharya</summary>

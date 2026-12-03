@@ -6,6 +6,8 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 
 ॥17.15॥ परेषाम् **अनुद्वेगकरं सत्यं प्रिय-हितं च यद् वाक्यं**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Verbal austerity consists in using words that do not hurt others, are true, are pleasing and are beneficial.
@@ -20,8 +22,11 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 प्रियत्वम् अत्र स्वागत-धर्मानुमोदनादि-रूपेण अप्राप्त-विषय-स्तुत्यादि-रूप-प्रिय-वचनस्य निषिद्धत्वात्  
 तत्-परिहाराय **हितत्व**-वचनं पुरुषार्थ-पर्यवसायीत्य् अभिहितम्।
 </details>
+</details>
 
 **स्वाध्यायाभ्यसनं च** इत्य् एतद् **वाङ्मयं तप उच्यते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,6 +36,7 @@ It also involves studying scriptural texts.
 <details><summary>वेङ्कटनाथः</summary>
 
 **स्वाध्यायाभ्यसनम्** इति जप-यज्ञोक्तिः।
+</details>
 </details>
 </details>
 

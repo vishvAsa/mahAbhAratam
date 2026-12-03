@@ -6,6 +6,8 @@ title = "19 नान्यङ् गुणेभ्यः"
 
 ॥14.19॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.19॥ ननु
@@ -18,12 +20,15 @@ title = "19 नान्यङ् गुणेभ्यः"
 आहार-विशेषादेः सत्त्व-विवृद्धि-हेतुत्वं पूर्वापर-सिद्धम्।  
 सांसारिक-त्रिगुणातिक्रमः, प्रवृद्धेन सत्त्वेनोर्ध्व-गमनं च सुसङ्गतम् इति भावः।
 </details>
+</details>
 
 एवं सात्त्विकाहार-सेवया  
 फलाभिसन्धि-रहित-भगवद्-आराधन-रूप-कर्मानुष्ठानैश् च  
 रजस्-तमसी सर्वात्मनाभिभूय  
 उत्कृष्ट-सत्त्व-निष्ठो **यदा** अयं **द्रष्टा** गुणेभ्यो ऽन्यं कर्तारं **नानुपश्यति** --  
 गुणा एव स्वानुगुण-प्रवृत्तिषु कर्तार इति पश्यति;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -42,10 +47,13 @@ The seer has in the first place to totally subdue his Rajas and Tamas and stay i
 तत्र कर्तुर् आत्मनो गुणेभ्यो ऽन्यत्व-निषेध-धीर् मा भूद् इत्य् आह -- **गुणा एवे**ति।  
 पुरुष-धर्म-भूत-प्रयत्नाश्रयत्व-लक्षण-कर्तृत्व-व्युदासायाह -- **स्वानुगुण-प्रवृत्तिषु कर्तार** इति।
 </details>
+</details>
 
 **गुणेभ्यश् च परं वेत्ति;**  
 कर्तृभ्यो गुणेभ्यश् च परम् अन्यम् आत्मानम् अकर्तारं वेत्ति;  
 स **मद्-भावम् अधिगच्छति;** मम यो भावस् तम् अधिगच्छति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,11 +69,14 @@ Further he perceives what is 'other than the Gunas,' i.e., perceives the Gunas w
 गुणाश्रय-प्रवृत्तीनाम् अनाश्रय-भूतं स्वतश् च तन्-मूल-प्रवृत्त्य्-अनर्हम् इत्य् अर्थः।  
 स्वरूपैक्य-भ्रम-व्युदासायानन्तर-ग्रन्थ इत्य् अभिप्रायेण मद्-भाव-शब्दार्थम् आह -- **मम यो भाव** इति।
 </details>
+</details>
 
 एतद् उक्तं भवति --  
 आत्मनः स्वतः-परिशुद्ध-स्वभावस्य पूर्व-पूर्व-कर्म-मूल--गुण-सङ्ग-निमित्तं विविध-कर्मसु कर्तृत्वम्;  
 आत्मा स्वतस् त्व् अकर्ता, अपरिच्छिन्न-ज्ञानैकाकार इत्य् एवम् आत्मानं यदा पश्यति,  
 तदा मद्-भावम् अधिगच्छतीति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -103,13 +114,17 @@ The purport is this: The self, pure in nature by Itself, gains agency through va
 
 इति।
 </details>
+</details>
 
 कर्तृभ्यो गुणेभ्यो ऽन्यम् अकर्तारम् आत्मानं पश्यन् भगवद्-भावम् अधिगच्छतीत्य् उक्तम्;  
 स भगवद्-भावः कीदृश इत्य् अत्राह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is stated that one attains to the likeness of the Lord after perceiving the self as a non-agent and as other than the Gunas. What is meant by the state of likeness to the Lord; Sri Krsna now describes it:
+</details>
 </details>
 </details>
 

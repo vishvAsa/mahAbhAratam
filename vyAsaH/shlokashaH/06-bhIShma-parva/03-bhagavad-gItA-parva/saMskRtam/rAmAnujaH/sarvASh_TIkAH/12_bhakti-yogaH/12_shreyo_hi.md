@@ -6,6 +6,8 @@ title = "12 श्रेयो हि"
 
 ॥12.12॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥12.12॥ अथाव्यवहितोपायानधिकार-निमित्त-खेद-निवृत्त्य्-अर्थं  
@@ -13,10 +15,13 @@ title = "12 श्रेयो हि"
 व्यवहितान् एवोपायान् यथाधिकारं सौकर्यातिशयेन प्रशंसन्न्  
 उक्तम् उपपादयति -- **श्रेयो हि** इति।
 </details>
+</details>
 
 अत्य्-अर्थ-प्रीति-विरहितात् कर्कश-रूपात् स्मृत्य्-**अभ्यासाद्**  
 अक्षर-याथात्म्यानुसन्धान-पूर्वकं तद्-आपरोक्ष्य-**ज्ञानम्** एव  
 आत्म-हितत्वे **विशिष्यते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,9 +45,12 @@ More than the practice of remembrance (of the Lord), which is difficult in the a
 **हितत्वे विशिष्यत** इत्य् उक्तम्।  
 व्यवहितोपायस्यापि सौकर्यातिशय-लक्षणम् अत्र हितत्वं, न तु मुख्यत्वादि-रूपम्।
 </details>
+</details>
 
 आत्मापरोक्ष्य-**ज्ञानाद्** अप्य् अनिष्पन्न-रूपात्  
 तद्-उपाय-भूतात्म-**ध्यानम्** एव आत्म-हितत्वे **विशिष्यते;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -53,16 +61,22 @@ Better than the imperfect knowledge of the self, is perfect meditation on the se
 
 **अनिष्पन्न-रूपाद्** इत्य् अस्यापि पूर्ववद् अभिप्रायः।
 </details>
+</details>
 
 तद्-**ध्यानाद्** अप्य् अनिष्पन्न-रूपात् तद्-उपाय-भूतं फल-त्यागेनानुष्ठितं कर्मैव विशिष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 More conducive than imperfect meditation (i.e., meditation unaccompanied with renunciation), is the activity performed with renunciation of the fruits.
 </details>
+</details>
 
 अनभिसंहित-फलाद् अनुष्ठितात् कर्मणो **ऽनन्तरम्** एव  
 निरस्त-पापतया मनसः **शान्तिः** भविष्यति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -73,12 +87,15 @@ It is only after the annihilation of sins, through the performance of works acco
 
 कर्मणो रजस्-तमो-मूल-राग-द्वेषादि-निवृत्ति-रूप-शान्ति-जनकत्वे ऽवान्तर-व्यापारम् आह -- **निरस्त-पापतये**ति।
 </details>
+</details>
 
 शान्ते मनस्य् आत्म-ध्यानं सम्पत्स्यते  
 ध्यानाद् ज्ञानं  
 ज्ञानाच् च तद्-आपरोक्ष्यं  
 तद्-आपरोक्ष्यात् परा भक्तिर्  
 इति भक्ति-योगाभ्यासाशक्तस्यात्म-निष्ठैव श्रेयसी।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -121,13 +138,17 @@ When the mind is at peace, perfect meditation on the self is possible. From medi
 अभ्यासात् पूर्व-भावित्वेन कर्मणः परत्वेन च प्रतीयमानयोस्  
 तत्-तद्-अशक्ताधिकारि-विशेष-विषयत्वं सिद्धम् -- इति।
 </details>
+</details>
 
 आत्म-निष्ठस्याप्य् अशान्त-मनसो निष्ठा-प्राप्तये  
 अन्तर्गतात्म-ज्ञानानभिसंहित-फल-कर्म-निष्ठैव श्रेयसीत्य् अर्थः॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 And for one practising the discipline for attaining the self (Jnana Yoga) without acisition of perfect tranillity of mind, disinterested activity (Karma Yoga), including in it meditation on the self, is the better path for the knowledge of the self. \[Thus the steps are performance of works without desire for fruits, eanimity of mind, meditation on the self, self-realisation, and devotion to the Lord.\] Now Sri Krsna enumerates the attributes reired of one intent on performance of disinterested activity:
+</details>
 </details>
 </details>
 

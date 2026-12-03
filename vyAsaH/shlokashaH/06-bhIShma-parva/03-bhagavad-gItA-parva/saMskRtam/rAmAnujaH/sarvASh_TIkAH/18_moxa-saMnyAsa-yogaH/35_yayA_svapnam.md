@@ -6,21 +6,29 @@ title = "35 यया स्वप्नम्"
 
 ॥18.35॥ **यया** धृत्या **स्वप्नं** निद्रां
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 स्वप्न-शब्दो ऽत्र सुषुप्तेर् अप्य् उपलक्षक इत्य् अभिप्रायेणाऽऽह --  
 **निद्राम्** इति।
 </details>
+</details>
 
 **मदं** विषयानुभव-जनितं मदम्,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 दैवागतोन्मादादि-व्यवच्छेदाय दुर्नीति-मूलत्वं मदस्यात्र दर्शयति --  
 **विषयानुभव-जनितम्** इति।
 </details>
+</details>
 
 स्वप्न-मदाव् उद्दिश्य प्रवृत्ता मनः-प्राणादीनां क्रिया **दुर्मेधा न विमुञ्चति** धारयति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,8 +48,11 @@ That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, 
 न चात्र भीरोर् धृतिर् विरुद्धेति वाच्यम्;  
 आगाम्यनवेक्षणेन दुर्मतेस् तद्-धेत्वनुवर्तन-परत्वात्।
 </details>
+</details>
 
 भय-शोक-विषाद-शब्दाश् च भय-शोकादि-दायि-विषय-पराः,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -56,12 +67,16 @@ The terms fear, grief and depression indicate the objects generating fear, grief
 
 **दुर्मेधाः** -- दुर्मेधस्त्वाद् इत्य् अर्थः।
 </details>
+</details>
 
 तत्-साधन-भूताश् च मनः-प्राणादि-क्रिया यया धारयते, **सा धृतिस् तामसी**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 That Dhrti by which one maintains the activities of the mind, the vital force etc., as a means for these, is of the nature of Tamas.
+</details>
 </details>
 </details>
 

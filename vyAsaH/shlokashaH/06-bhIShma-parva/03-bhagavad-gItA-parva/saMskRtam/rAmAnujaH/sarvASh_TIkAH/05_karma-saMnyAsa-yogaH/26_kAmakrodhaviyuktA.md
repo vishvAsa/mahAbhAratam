@@ -6,14 +6,19 @@ title = "26 कामक्रोधवियुक्तानां"
 
 ॥5.26॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं षड्भिः श्लोकैः सम-दर्शित्व-साधकम् अनुष्ठान-प्रकारम् उपदिश्य  
 तत्र शीघ्र-प्रवृत्ति-सिद्ध्य्-अर्थं फलस्याविलम्बितत्वम् अनन्तरम् उच्यत इत्य् अभिप्रायेणाह --  
 **उक्त-लक्षणानाम्** इति।
 </details>
+</details>
 
 **काम-क्रोध-वियुक्तानां**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -25,8 +30,11 @@ title = "26 कामक्रोधवियुक्तानां"
 काम-क्रोध-वियुक्ततोक्तिः "शक्नोति" \[5।23\] इति श्लोकार्थानुवादः।  
 क्रोध-निवृत्त्यैव सर्व-भूत-हिते-रतत्वम् इति सूचितम्।
 </details>
+</details>
 
 **यतीनां** यतन-शीलानां
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -38,8 +46,11 @@ title = "26 कामक्रोधवियुक्तानां"
 **यतीनाम्** इत्यत्र रूढेरयुक्तत्वात् प्रकृति-प्रत्ययार्थ-वैशद्याय **यतन-शीलानाम्** इत्युक्तम्।  
 तेन "न प्रहृष्येत्" इति श्लोक-द्वयार्थोऽनूदितः।
 </details>
+</details>
 
 **यत-चेतसां** नियमित-मनसां
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,8 +61,11 @@ whose 'thought is controlled,' i.e., whose minds are subdued;
 
 **यत-चेतसाम्** इत्येतद् आत्मन्य् एव सर्वाकार-कल्पनानुवाद इति दर्शयितुं **नियमित-मनसाम्** इत्युक्तम्।
 </details>
+</details>
 
 **विजितात्मनां** विजित-मनसां
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -64,9 +78,12 @@ whose 'thought is controlled,' i.e., whose minds are subdued;
 "ये हि" \[5।22\] इति श्लोकस्यार्थः सूचित इति प्रदर्शनाय **विजित-मनसाम्** इत्युक्तम्।  
 एवं पुनरुक्ति-परिहाराज्ञानाद् "विदितात्मनाम्" इति परैः पठितम्।
 </details>
+</details>
 
 **ब्रह्म-निर्वाणम् अभितो वर्तते।**  
 एवम्-भूतानां हस्त-स्थं ब्रह्म-निर्वाणम् इत्यर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -78,12 +95,16 @@ to such persons the beatitude of the Brahman is close at hand. The beatitude of 
 **अभितो ... वर्तत** इत्यत्यन्तासन्न-कालत्वं विवक्षितम् इति दर्शयति -- **एवम्-भूतानाम्** इति।  
 हस्त-स्थं न तु हस्तोद्धृत-दण्डादि-ग्राह्य-फलादिवद् व्यवहित-लाभम् इति भावः।
 </details>
+</details>
 
 उक्तं कर्म-योगं स्व-लक्ष्य-भूत-योग-शिरस्कम् उपसंहरति --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna concludes the examination of Karma Yoga already stated, as reaching the highest point in the practice of mental concentration (Yoga) having for its object the vision of the self:
+</details>
 </details>
 </details>
 

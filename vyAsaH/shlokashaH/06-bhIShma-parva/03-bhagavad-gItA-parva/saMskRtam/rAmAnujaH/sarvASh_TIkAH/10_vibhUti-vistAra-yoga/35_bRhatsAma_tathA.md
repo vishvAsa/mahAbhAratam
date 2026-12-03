@@ -6,6 +6,8 @@ title = "35 बृहत्साम तथा"
 
 ॥10.35॥ **साम्नां बृहत्-साम** अहम्;
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of Saman hymns, I am the Brhatsaman.
@@ -19,8 +21,11 @@ Of Saman hymns, I am the Brhatsaman.
 
 इति।
 </details>
+</details>
 
 **छन्दसां गायत्र्य्** अहम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -32,8 +37,11 @@ Of meters, I am the Gayatri.
 गायत्र्याश् छन्दसां मातृत्वेनोत्कर्षः श्रुतिषु च्छन्दोविचित्यां च प्रपञ्चितः।  
 यथा बह्वृचोपनिषदि -- "अग्रं वै छन्दसां गायत्री" इति।
 </details>
+</details>
 
 **ऋतूनां कुसुमाकरो** वसन्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,6 +54,7 @@ Of seasons, I am the season of flowers (spring).
 
 कुसुमाकर-शब्देनैव वसन्तस्य प्रत्यक्ष-सिद्धः सर्व-प्राणि-सुख-हेतुर् अतिशयो द्योतितः।  
 "वसन्ते वसन्ते ज्योतिषा यजेत", "वसन्ते दीक्षयेद् विप्रं ग्रीष्मे राजन्यम् एव च" इत्यादिभिश्च।
+</details>
 </details>
 </details>
 

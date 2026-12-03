@@ -6,6 +6,8 @@ title = "45 स्वे स्वे"
 
 ॥18.45॥ **स्वे स्वे** यथोदिते **कर्मण्य् अभिरतो नरः संसिद्धिं** परम-पद-प्राप्तिं **लभते**।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 When one is devoted to his own duty in a way mentioned earlier, he attains perfection i.e., the supreme state.
@@ -37,8 +39,11 @@ When one is devoted to his own duty in a way mentioned earlier, he attains perfe
 
 इति।
 </details>
+</details>
 
 **स्व-कर्म-निरतो यथा सिद्धिं विन्दति** परमं पदं प्राप्नोति तथा **शृणु**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -52,6 +57,7 @@ When a person is devoted to his duty, how he attains perfection, i.e., attains t
 
 इत्य् अत्रोत्तरं **स्व-कर्म-निरत** इति।  
 "यथा" इत्य् अस्य प्रति-निर्देशत्वात् तच्-छब्दः प्रकार-परामर्शीत्याह -- **तथा शृण्व्** इति।
+</details>
 </details>
 </details>
 

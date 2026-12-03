@@ -6,15 +6,20 @@ title = "20 अहमात्मा गुडाकेश"
 
 ॥10.20॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "विस्तरेणात्मनो योगं विभूतिं च" \[10।18\] इति पृष्टम् अर्थ-द्वयं विस्तरेण वक्तुं  
 तस्योत्तर-द्वयम् **अहम् आत्मा** इति श्लोकेन सङ्गृह्योच्यत इत्य् अभिप्रायेणाह -- **तत्रे**ति।  
 एतेन प्राग्-उक्तेषु वक्ष्यमाणेषु च सामानाधिकरण्य-निर्देशेषु यथा-सम्भवं निमित्त-द्वयम् उक्तं भवति।
 </details>
+</details>
 
 
 सर्वेषां भूतानां मम शरीर-भूतानाम् आशये हृदये **अहम्** आत्मतयाव**स्थितः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -27,9 +32,12 @@ I am the Self dwelling in the heart of all beings who constitute My body.
 अनेकार्थो ऽप्य् आत्म-शब्दः शरीर-प्रतिसम्बन्धिनि प्रसिद्धि-प्राचुर्यात् प्रतिसम्बन्धि-रूपं शरीरम् अपेक्षते;  
 ततश् च वृत्त्य्-अन्तर्गतो ऽपि भूत-शब्दो बुद्ध्या निष्कृष्यान्वेतव्य इत्य् अभिप्रायेण **सर्वेषां भूतानां मम शरीर-भूतानाम्** इत्य् उक्तम्।
 </details>
+</details>
 
 
 **आत्मा** हि नाम शरीरस्य सर्वात्मना आधारो नियन्ता शेषी च।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,6 +55,7 @@ What is called 'Self' is in every way the supporter, controller and the principa
 शरीर-लक्षणान्तराणि च तत्र तत्र विस्तरेण प्रतिक्षिप्तानि।  
 चैतन्य-विशिष्टं प्रत्य् अपृथक्-सिद्ध-विशेषण-भूत-द्रव्यं शरीरम् इति भाष्याभिप्रेतो ऽस्माकं निष्कर्षः।
 </details>
+</details>
 
 
 तथा वक्ष्यते --
@@ -56,6 +65,8 @@ What is called 'Self' is in every way the supporter, controller and the principa
 > भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया॥ (गीता 18।61)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -94,6 +105,7 @@ It is further declared: 'And I am seated in the hearts of all; from Me are memor
 **भ्रामयन्न्** इत्य् अनेन नियन्तृत्वादि-सिद्धिः।  
 हृद्-देश-स्थित्या च "मयि सर्वम् इदं प्रोतम्" \[7।7\] इत्याद्य्-उक्त-धारकत्वादि सूचितम् एव।
 </details>
+</details>
 
 
 श्रूयते च --
@@ -110,6 +122,8 @@ It is further declared: 'And I am seated in the hearts of all; from Me are memor
 
 इति च।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Srutis also declare: 'He who, dwelling in all beings, is within all beings, whom all beings do not know, whose body all beings are, who controls all beings from within, is your Inner Controller,
@@ -121,10 +135,13 @@ immortal Self (Br. U., 3.7.15); and 'He who, dwelling in the self is within the 
 एवं चिद्-अचिद्-आत्मक-समस्त-वस्तु-शरीरत्वं सर्व-भूत-शब्दान्वयेनैव वदन्तीं श्रुतिं दर्शयति -- **यः सर्वेषु भूतेष्व्** इति।  
 चिद्-अंशं प्रति शरीरित्वं प्रपञ्चयद् वाक्यम् उपादत्ते -- **य आत्मनी**ति।
 </details>
+</details>
 
 
 एवं सर्व-**भूतानाम्** आत्मतयावस्थितो **ऽहं** तेषाम् **आदिर् मध्यं चान्तश् च;**  
 तेषाम् उत्पत्ति-स्थिति-प्रलय-हेतुर् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -137,6 +154,7 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 **एवम् आत्मतयावस्थितो ऽहम्** इत्य् अनेन निर्विकारस्य स्वस्यैवोपादानत्व-स्थापनम्।  
 देशतः कालतो वा, आदि-मध्यान्तत्व-मात्रम् अनुचितम् इति तद्-उपचरितम् आह -- **तेषाम् उत्पत्ती**ति।
 </details>
+</details>
 
 
 एवं भगवतः स्व-विभूति-भूतेषु सर्वेष्व् आत्मतयावस्थानं तत्तच्-छब्द-सामानाधिकरण्य-निर्देश-हेतुं प्रतिपाद्य  
@@ -144,9 +162,12 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 भगवत्य् आत्मतयावस्थिते हि सर्वे शब्दास् तस्मिन्न् एव पर्यवस्यन्ति।  
 यथा देवो मनुष्यः पक्षी वृक्ष इत्यादयः शब्दाः शरीराणि प्रतिपादयन्तस् तत्तद्-आत्मनि पर्यवस्यन्ति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, having explained that the Lord's immanence in all beings, which are His manifestations having Him, as their Self, is the ground for naming them in the manner of Samanadhikaranya or co-ordinate predication with Him (i.e., predication that they are He Himself), Sri Krsna proceeds to present some specific or distinguished manifestations in the same style of co-ordinate predication. As the Lord abides as the Self in all, the final significance of all terms culminates in Him. Terms such as god, man, bird, tree etc., though they signify the respective physical forms of those objects, they culminate through them in the selves in them as their final significance.
+</details>
 </details>
 
 
@@ -157,11 +178,14 @@ Thus, having explained that the Lord's immanence in all beings, which are His ma
 इति सर्वेषां स्वेनाविनाभाव-वचनात्।  
 अविनाभावश् च नियाम्यतयेति "मत्तः सर्वं प्रवर्तते" (गीता 10।8) इत्य् उपक्रमोदितम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as
 'grammatical co-ordination.' It is a context in which a number of words,
 usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
+</details>
 </details>
 </details>
 

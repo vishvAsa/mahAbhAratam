@@ -6,6 +6,8 @@ title = "05 अशास्त्रविहितङ् घोरम्"
 
 ॥17.5॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥17.5॥ एवम् अर्थात् प्रश्नस्य निषेधः कृतः,  
@@ -16,9 +18,12 @@ title = "05 अशास्त्रविहितङ् घोरम्"
 इत्यादि-प्रागुक्त-स्मारणाय **न कश्चिद् अपि सुख-लव** इत्य् उक्तम्।  
 **अपि त्व् अनर्थ एवे**त्य् अनेन पूर्वोक्त-नरक-पतन-स्मारणम्।
 </details>
+</details>
 
 **अशास्त्र-विहितम्** अति-**घोरम्** अपि **तपो ये जनास् तप्यन्ते;**  
 प्रदर्शनार्थम् इदम्;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -37,8 +42,11 @@ title = "05 अशास्त्रविहितङ् घोरम्"
 इति याग-विषये प्रश्ने **तप्यन्त** इति तपसोत्तरं कथं सङ्गच्छते?  
 इत्य् अत्राऽऽह -- **प्रदर्शनार्थम् इदम्** इति।
 </details>
+</details>
 
 अशास्त्र-विहितं बह्व्-आयासं यागादिकं ये कुर्वते;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -54,8 +62,11 @@ Those who perform sacrifices, etc., sacrifices which are not enjoined by the Sas
 **यागादिकम्** इत्य् अनेन प्रश्ने ऽपि याग-ग्रहणं प्रदर्शनार्थम् इति ज्ञापितम्।  
 अत एव हि प्रश्नोत्तरयोर् एक-विषयत्वम्।
 </details>
+</details>
 
 **ते दम्भाहङ्कार-संयुक्ताः काम-राग-बलान्विताः**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -71,8 +82,11 @@ those who are possessed of 'ostentation and conceit and are goaded by sensual de
 
 इति हि प्राग् उक्तम्।
 </details>
+</details>
 
 **शरीरस्थं** पृथिव्यादि-भूत-समूहं **कर्शयन्तो**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -84,8 +98,11 @@ they torture the group of elements such as earth etc., in their bodies.
 न केवलं परत्र नरकम्,  
 अपि त्व् इहापि काय-कर्शनम् इत्य् अभिप्रायेण **शरीरस्थ-भूत-समूह-कर्शनोक्तिः**।
 </details>
+</details>
 
 मद्-अंश-भूतं जीवं **चान्तः-शरीरस्थं** कर्शयन्तो  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -114,9 +131,12 @@ They also torture the individual self which is a part of Myself and is within th
 मच्-छरीर-भूत-जीव-पीडनं मत्-पीडन-तुल्यम् इति दोषातिशय-सूचनार्थो ऽयम् उपचारः।  
 शास्त्रोल्लङ्घनेनात्म-पीडन-रूपम् अपि पापम् एषाम् आयातम् इत्य् अभिप्रायः।
 </details>
+</details>
 
 ये तप्यन्ते यागादिकं च कुर्वते;  
 **तान् आसुर-निश्चयान् विद्धि।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -134,6 +154,7 @@ Those who perform such sacrifices etc., know them to be demoniacal in their reso
 तद्-अभिप्रेत-निश्चयस्य विशेषं व्यञ्जयितुम् आह -- **असुरा ही**ति।  
 आसुर-निश्चयत्व-ख्यापनं प्रागुक्तानर्थ-पर्यवसान-प्रकाशनायेत्याह -- **मदाज्ञा-विपरीत-कारित्वाद्** इति।  
 **आसुर-निश्चयान्** इत्य् एतावता कथम् अयम् अर्थः सिद्ध्येत्? इत्य् अत्राऽऽह -- **पूर्वम् एवे**ति।
+</details>
 </details>
 </details>
 

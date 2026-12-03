@@ -6,15 +6,20 @@ title = "68 य इमम्"
 
 ॥18.68॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अथाधिकारि-विशेषेष्व् अवश्य-वक्तव्यत्वं  
 तेषु वचनस्यापवर्गाख्य-फल-पर्यवसानं चोच्यते --  
 **य इदम्** इति श्लोकेन।
 </details>
+</details>
 
 
 **इदं परमं गुह्यं मद्-भक्तेषु यो ऽभिधास्यति** -- व्याख्यास्यति,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -25,9 +30,12 @@ title = "68 य इमम्"
 
 अत्र **अभिधास्यति** इत्य् अर्थ-श्रावण-पर्यन्तम् इत्याह -- **व्याख्यास्यतीति**।
 </details>
+</details>
 
 
 सः **मयि** परमां **भक्तिं कृत्वा माम् एवैष्यति**,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,9 +52,12 @@ Whose expounds or elucidates this supreme mystery to My devotees, he, aciring su
 **माम् एव** इत्य् अवधारणेन  
 मद्-गीता-व्याख्यायिनो न क्षुद्र-फलेषु सङ्गं जनयामीत्य् अभिप्रेतम्।
 </details>
+</details>
 
 
 न तत्र संशयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,7 +69,7 @@ There is no doubt about this.
 फलितम् आह -- **न तत्र संशय** इति।  
 **असंशयः** इति संशय एव वा निषिध्यते।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

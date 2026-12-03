@@ -6,6 +6,8 @@ title = "38 दण्डो दमयतामस्मि"
 
 ॥10.38॥ नियमातिक्रमणे दण्डं कुर्वतां **दण्डो** ऽहम्।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I am the power of punishment of those who punish, if law is transgressed.
@@ -16,9 +18,12 @@ I am the power of punishment of those who punish, if law is transgressed.
 **नियमातिक्रमण** इति दण्ड-योग्यत्व-कथनम्;  
 अदण्ड्य-विषय-दण्डस्यातिशयेन नरक-हेतुत्वात्।
 </details>
+</details>
 
 
 विजिगीषूणां जयोपाय-भूता **नीतिर् अस्मि।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,9 +36,12 @@ In regard to those who seek victory I am policy which is the means of getting vi
 जिगीषताम् इत्य् अनेन तु कीदृशो ऽन्वय इत्य् अत्राह --  
 **विजिगीषूणां जयोपाय-भूता नीतिर्** इति बुद्धि-व्यापार-विशेषो विवक्षितः।
 </details>
+</details>
 
 
 **गुह्यानां** सम्बन्धिषु गोपनेषु **मौनम् अस्मि;**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -51,9 +59,12 @@ Of factors associated with secrecy. I am silence.
 गुह्यानां गोपनीयत्वं मौनस्य चाषट्कर्णत्व-मन्त्रणाद् अपि गोपनोपायत्वं सम्प्रतिपन्नम्;  
 ततश् चात्र सम्बन्ध-मात्रे षष्ठी गोप्य-गोपक-भाव-रूप-विशेषे विश्रान्ता।
 </details>
+</details>
 
 
 **ज्ञानवतां ज्ञानं चाहम्।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -65,6 +76,7 @@ I am the wisdon of those who are wise.
 "भूतानाम् अस्मि चेतना" \[10।22\] इति चैतन्य-मात्रस्य पूर्वम् उक्तत्वाद्  
 अत्र **ज्ञानं ज्ञानवताम्** इति पुरुषार्थौपयिकातिशयित-ज्ञान-विशेषोऽभिमतः;  
 "तज् ज्ञानम् अज्ञानम् अतोऽन्यद् उक्तम्" (तज् ज्ञानम् एवाह तपोऽन्य-रूपं) \[वि.पु.6।5।87\] इतिवत्।
+</details>
 </details>
 </details>
 

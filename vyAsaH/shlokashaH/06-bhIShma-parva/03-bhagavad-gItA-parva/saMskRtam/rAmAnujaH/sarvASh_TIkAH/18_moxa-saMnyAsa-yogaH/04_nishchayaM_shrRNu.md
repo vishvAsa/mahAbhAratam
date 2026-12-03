@@ -6,6 +6,8 @@ title = "04 निश्चयं श्रृणु"
 
 ॥18.4॥ **तत्र** एवं वादि-विप्रतिपन्ने **त्यागे** त्याग-विषयं **निश्चयं मे** मत्तः **श्रृणु।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 18.4 Regarding contradictory versions on Tyaga among disputants, listen from Me My decision.
@@ -17,6 +19,7 @@ title = "04 निश्चयं श्रृणु"
 **मे निश्चयम्** इत्य् अनेन मतान्तरोत्थान-शङ्का-व्युदासायाऽऽह -- **त्याग-विषयं निश्चयं मत्तः शृण्व्** इति।  
 **मत्तः** भ्रमादि-दोष-रहिताद् इत्य् अर्थः।
 </details>
+</details>
 
 **त्यागः** क्रियमाणेष्व् एव वैदिकेषु कर्मसु फल-विषयतया, कर्म-विषयतया, कर्तृत्व-विषयतया च पूर्वम् एव हि मया **त्रिविधः सम्प्रकीर्तितः** --
 
@@ -24,6 +27,8 @@ title = "04 निश्चयं श्रृणु"
 निराशीर् निर्ममो भूत्वा युध्यस्व विगत-ज्वरः॥ (गीता 3।30)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,15 +44,21 @@ Tyaga has been described by Me in respect of actions prescribed by the scripture
 "मयि सर्वाणि" इत्य् एक एव श्लोकस् त्रिविध-त्याग-पर इति,  
 अत्र निष्फलानुष्ठान--स्वरूप-त्यागं साङ्ख्य-मत-शङ्कां च प्रतिक्षेप्तुं त्रयाणां स्वरूपं विविनक्ति -- **कर्म-जन्यम्** इत्यादिना।
 </details>
+</details>
 
 कर्म-जन्यं स्वर्गादिकं फलं मम न स्याद् इति फल-त्यागः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 The renunciation of fruits consists in the following manner. 'Heaven and such other results arising from acts do not belong to Me.'
 </details>
+</details>
 
 मदीय-फल-साधनतया मदीयम् इदं कर्मेति कर्मणि ममतायाः परित्यागः कर्म-विषयस् त्यागः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -59,8 +70,11 @@ Renunciation of acts is complete abandonment of the sense of possession in regar
 **मदीय-फल-साधनतयेत्यादि** --  
 स्वकीय-प्रीति-साधनतया स्वार्थम् एव भगवान् प्रवर्तयतीति हि मुमुक्षोर् अनुसन्धानम् इति भावः।
 </details>
+</details>
 
 सर्वेश्वरे कर्तृत्वानुसन्धानेनात्मनः कर्तृता-त्यागः कर्तृत्व-विषयस् त्यागः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -71,6 +85,7 @@ Renunciation referring to agency is the renunciation of agency of oneself by asc
 
 स्व-कर्तृत्वस्य तद्-अधीन्य--तद्-अनुमति-सापेक्षत्वादिभिः सर्वेश्वरे कर्तृत्वानुसन्धानम्।  
 कर्तृत्व-त्यागस् त्व् अनेक-कर्तृके पर-प्रयुक्त--स्वात्म-कर्तृकत्वानुसन्धानम् इत्य् उत्तरत्र विशोधयिष्यते।
+</details>
 </details>
 </details>
 

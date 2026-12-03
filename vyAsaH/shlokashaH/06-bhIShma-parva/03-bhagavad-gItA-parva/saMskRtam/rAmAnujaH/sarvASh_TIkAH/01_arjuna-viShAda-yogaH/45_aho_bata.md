@@ -2,7 +2,7 @@
 title = "45 अहो बत"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.45॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

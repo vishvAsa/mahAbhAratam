@@ -6,6 +6,8 @@ title = "07 इच्छा द्वेषः"
 
 ॥13.6॥ **इच्छा द्वेषः सुखं दुःखम्** इति क्षेत्र-कार्याणि क्षेत्र-विकारा उच्यन्ते।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Desire, hatred, pleasure and pain, being the transformation of the Ksetra, are said to be the modifications of the Ksetra.
@@ -15,10 +17,13 @@ Desire, hatred, pleasure and pain, being the transformation of the Ksetra, are s
 
 ॥13.7॥ **इच्छा द्वेषः सुखं दुःखम्** इत्य् एतद् **यद्विकारि** \[13।4\] इत्य् उक्तस्य प्रतिपादकम् इत्याशयेनाह -- **इच्छा द्वेष** इति।
 </details>
+</details>
 
 यद्य् अप्य् इच्छा-द्वेष-सुख-दुःखान्य् आत्म-धर्म-भूतानि;  
 तथाप्य् आत्मनः क्षेत्र-सम्बन्ध-प्रयुक्तानीति  
 क्षेत्र-कार्यतया क्षेत्र-विकारा उच्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -33,6 +38,7 @@ Though desire, hatred, pleasure and pain are the alities of the self, yet they o
 तेषां क्षेत्र-विकारत्व-व्यपदेश औपचारिक इत्याशयेन परिहरति -- **तथापी**ति।  
 क्षेत्रासाधारण-कार्यत्वम् उपचार-निमित्तम् इति भावः।
 </details>
+</details>
 
 तेषां पुरुष-धर्मत्वम् --  
 
@@ -40,6 +46,8 @@ Though desire, hatred, pleasure and pain are the alities of the self, yet they o
 > भोक्तृत्वे हेतुर् उच्यते (गीता 13।20)  
 
 इति वक्ष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -117,10 +125,13 @@ Sri Krsna will state that they are the attributes of the self; 'In the experienc
 
 एतत् सर्वम् अभिप्रेत्य भाषितं -- **तेषां पुरुष-धर्मत्वं** "पुरुषः सुखदुःखानां भोक्तृत्वे हेतुर् उच्यते" \[13।21\] इति वक्ष्यत इति।
 </details>
+</details>
 
 **सङ्घातश् चेतनाधृतिः;**  
 **आधृतिः** आधारः;  
 सुख-दुःखे भुञ्जानस्य भोगापवर्गौ साधयतश् च **चेतनस्य** आधारतया उत्पन्नो भूत-**सङ्घातः**;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -144,10 +155,13 @@ The combination of elements serves as the support (Adhrti) of the intelligent se
 अत्रोद्दिष्टार्थ-क्रम-वशाद् व्युत्क्रमेण व्याख्यातम्;  
 आधारत्वस्यात्र भोगायतनत्व-रूपत्वान् नाधेयत्व-रूप-शरीर-लक्षण-विरोध इत्य् अभिप्रेत्याह -- **सुखे**ति।
 </details>
+</details>
 
 प्रकृत्य्-आदि-पृथिव्य्-अन्त-द्रव्यारब्धम् इन्द्रियाश्रय-भूतम्  
 इच्छा-द्वेष-सुख-दुःख-विकारि-भूत-सङ्घात-रूपं,  
 चेतन-सुख-दुःखोपभोगाधारत्व-प्रयोजनं **क्षेत्रम्** इत्य् उक्तं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -158,8 +172,11 @@ The combination of elements is formed by substances commencing from the Prakrti 
 
 **महाभूतानि** इत्यादेः सुग्रहत्वाय **महाभूतानि** इत्यादेस् "तत् क्षेत्रं यच् च यादृक् च" \[13।4\] इत्यादि-यद्वृत्त-पञ्चकार्थ-विषयतां दर्शयन् पिण्डितार्थम् आह -- **प्रकृत्यादी**ति।
 </details>
+</details>
 
 **एतत् क्षेत्रं समासेन** सङ्क्षेपेण **सविकारं** सकार्यम् **उदाहृतम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -169,6 +186,7 @@ This Ksetra has been explained briefly with its modifications and effects.
 <details><summary>वेङ्कटनाथः</summary>
 
 **सविकार**-शब्देनेच्छादीनां क्षेत्र-परिणामत्व-शङ्का-व्युदासायाह -- **सकार्यम्** इति।
+</details>
 </details>
 </details>
 

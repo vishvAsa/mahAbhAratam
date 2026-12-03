@@ -2,14 +2,9 @@
 title = "24 अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 [[२३-तमे दृश्यताम्। ]]
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-[रामानुजीये संवलितम्। ]
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>

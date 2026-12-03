@@ -6,6 +6,8 @@ title = "16 अनेकबाहूदरवक्त्रनेत्रम�
 
 ॥11.16॥ **अनेक-बाहूदर-वक्त्र-नेत्रम्** अनन्त-रूपं त्वां **सर्वतः पश्यामि।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I behold Your infinite form on all sides with many arms, stomachs, mouths and eyes.
@@ -16,8 +18,11 @@ I behold Your infinite form on all sides with many arms, stomachs, mouths and ey
 "सर्वतो ऽनन्त-रूपम्" इत्य् अन्वये **सर्वतः** इति शब्दस्य वैय्यर्थ्यं स्यात्;  
 **सर्वतः पश्यामि** इत्य् अन्वयस् तु दिव्य-चक्षुर्-लाभानुगुणत्वाद् युक्तः।
 </details>
+</details>
 
 **विश्वेश्वर** विश्वस्य नियन्तः, **विश्वरूप** विश्व-शरीर!
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -29,8 +34,11 @@ O Lord of the universe, namely, the controller of the universe, O Universal Form
 विश्व-रूपत्वे हेतु-परो विश्वेश्वर-शब्द इत्य् अभिप्रायेणाह -- **विश्वस्य नियन्तर्** इति।  
 व्याप्य-नियन्ता हि शरीरी।
 </details>
+</details>
 
 यतस् त्वम् अनन्तः; अतस् तव **नान्तं न मध्यं न पुनस् तवादिं च पश्यामि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,6 +55,7 @@ As You are infinite, therefore, I see no end, no middle and no beginning for You
 इदं च **विश्वरूप** इत्य् अनेनापि विवक्षितम्।  
 अत्र देशतः कालतश् चादि-मध्यान्त-निषेधो भाव्यः।  
 आद्यन्त-रूपावच्छेदाभावात् तद्-उभय-निरूपणीय-मध्याभावो ऽपि सिद्धः।
+</details>
 </details>
 </details>
 

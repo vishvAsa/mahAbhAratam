@@ -6,6 +6,8 @@ title = "24 अहं हि"
 
 ॥9.24॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥9.24॥ अविधि-पूर्वकत्व-विवरण-रूपतां; तथा-विधस्यात्यन्त-नैष्फल्य-शङ्का-परिहार-रूपतां च "**अहं हि**" इति श्लोकस्य दर्शयति -- **अत** इति।  
@@ -14,8 +16,11 @@ title = "24 अहं हि"
 "च्यवन्ति" इत्य् अनेन कुतश्चिद् इति सिद्धं; तच् च तत्तत्-कर्म-साध्यम् अस्थिरं फलम् एवेति "यान्ति" इत्य् अनन्तर-श्लोक-वशाद् वाक्यान्तराच् च लब्धं; तद् आह -- **परिमिते**त्यादिना।  
 फलस्य परिमितत्वं देशतः कालतः स्वरूपतश् च। अतस् तद्-भागिनां च्यवन-स्वभावता।
 </details>
+</details>
 
 **प्रभुर् एव च** तत्र तत्र फल-प्रदाता **चाहम्** एवेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,6 +45,7 @@ title = "24 अहं हि"
 <details><summary>आदिदेवानन्दः - अग्रिम-श्लोक-प्रस्तावना</summary>
 
 How wonderful is this, that though devoting themselves to the same kind of action, on account of the difference in intention some partake of a very small reward with the likelihood of fall, while some others partake of a reward in the form of attainment of the Supreme Person which is unalloyed, limitless, and incomparable! Sri Krsna explains this:
+</details>
 </details>
 </details>
 

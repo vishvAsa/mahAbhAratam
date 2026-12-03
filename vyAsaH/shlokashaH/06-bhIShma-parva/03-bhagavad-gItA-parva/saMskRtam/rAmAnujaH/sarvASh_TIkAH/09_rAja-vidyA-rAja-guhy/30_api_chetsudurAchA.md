@@ -6,6 +6,8 @@ title = "30 अपि चेत्सुदुराचारो"
 
 ॥9.30॥ तत्रापि तत्र तत्र जाति-विशेषे जातानां यः समाचार उपादेयः परिहरणीयश् च, तस्माद् अतिवृत्तो ऽप्य् उक्त-प्रकारेण **माम् अनन्य-भाक्** भजनैक-प्रयोजनो **भजते चेत् साधुर् एव सः** वैष्णवाग्रेसर एव **मन्तव्यः;** बहु-मन्तव्यः, पूर्वोक्तैः सम इत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Even though he has transgressed rules that ought to be followed and has failed to avoid what a person belonging to a particular class should avoid, if he has begun to worship Me in the manner described above with undivided devotion, namely, with worship as the only purpose - such a person must be considered highly righteous. He is eminent among the worshippers of Visnu. He must be esteemed as fit for honour. The meaning is that he is eal to those Jnanins mentioned earlier.
@@ -56,9 +58,12 @@ Even though he has transgressed rules that ought to be followed and has failed t
 इत्यादौ साम्ये ऽप्य् एवकारः प्रयुज्यत इति भावः।  
 पूर्वोक्तैर् महात्मभिर् इत्य् अर्थः।
 </details>
+</details>
 
 कुत एतत्? **सम्यग् व्यवसितो हि सः;** यतो ऽस्य व्यवसायः सुसमीचीनः।  
 भगवान् निखिल-जगद्-एक-कारण-भूतः पर-ब्रह्म-नारायणश् चराचर-पतिर् अस्मत्-स्वामी मम गुरुर् मम सुहृद् मम परं भोग्यम् इति सर्वैर् दुष्प्रापो ऽयं व्यवसायस् तेन कृतः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -114,8 +119,11 @@ What can be the reason for this; The reason is that, he has rightly resolved, i.
 
 इति।
 </details>
+</details>
 
 तत्-कार्यं चानन्य-प्रयोजनं निरन्तर-भजनं तस्यास्ति; अतः साधुर् एव बहु-मन्तव्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -129,8 +137,11 @@ Its effect, unremitting worship which has no other purpose, will be found in him
 "व्यवसित" इत्य् अत्राप्य् अर्थाद् भजनम्;  
 अनन्य-भजन-मूल-बहु-मन्तव्यत्व-हेतुतया हि व्यवसायो ऽयम् उक्त इति भावः।
 </details>
+</details>
 
 अस्मिन् व्यवसाये तत्-कार्ये चोक्त-प्रकार-भजने सम्पन्ने सति तस्य **आचार-व्यतिक्रमः** स्वल्प-वैकल्यम् इति न तावतानादरणीयः; अपि तु बहु-मन्तव्य एवेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -147,6 +158,7 @@ When this resolve, and unremitting worship which is its effect, are found in a p
 
 इत्यादि-प्रमाण-सूचनाभिप्रायेण निगमयति -- **अपि तु बहु-मन्तव्य एवेति**।
 </details>
+</details>
 
 > ननु नाविरतो दुश्चरितान्  
 > नाशान्तो नासमाहितः।  
@@ -154,6 +166,8 @@ When this resolve, and unremitting worship which is its effect, are found in a p
 > प्रज्ञानेनैनम् आप्नुयात्॥ (क॰ उ॰ 1।2।24)
 
 इत्यादि-श्रुतेर् आचार-व्यतिक्रम उत्तरोत्तर-भजनोत्पत्ति-प्रवाहं निरुणद्धीत्य् अत्राह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -164,6 +178,7 @@ No, if it be said that transgression of rules will annul the flow of worship, as
 
 ॥९.३१॥ अस्त्व् अन्येषां बहु-मन्तव्यः;  
 स्वस्य तु कार्यासिद्धिर् इति शङ्का-पूर्वकम् अनन्तर-श्लोकम् अवतारयति -- ननु नाविरत इति। न केवलं प्राप्ति-मात्र-निषेधः श्रुतौ अपितु प्रज्ञानस्यापि निषेधो ऽभिप्रेत इत्य् अभिप्रायेणोक्तम् उत्तरोत्तर-भजनोत्पत्ति-प्रवाहं निरुणद्धीति। तथा चोच्यते -- पापं प्रज्ञां नाशयति क्रियमाणं पुनः पुनः। नष्ट-प्रज्ञः पापम् एव पुनर् आरभते द्विज (नरः) \[म.भा.५।३५।६१६२\] इति। प्रतिबन्धक-रजस्-तमो-मूलभूत-पाप-निरासाय ह्य् आचारः तस्मिंश् च पापे मद्-भजनेन विनिवृत्ते सति नोपासन-प्रतिबन्ध इत्य् अभिप्रायेणाह मत्-प्रियत्वेति। विकलस्य विलम्ब-शङ्का-प्रतिक्षेपार्थः क्षिप्र-शब्दः। धर्म-शब्दो ऽत्र प्रकरणाद् अनन्य-भजन-परः। आत्म-शब्दश् च तत्-करण-भूत-मनो-विषयः।
+</details>
 </details>
 </details>
 

@@ -6,6 +6,8 @@ title = "32 मां हि"
 
 ॥9.32॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥9.32॥ "अपि चेत् सु-दुर्-आचारः" \[9।30\] इत्य् आगन्तुक-पापोक्तिः।
@@ -22,8 +24,11 @@ title = "32 मां हि"
 इत्य् उच्यते --  
 "मां हि" इत्यादि-श्लोक-द्वयेन।
 </details>
+</details>
 
 **स्त्रियो वैश्याः शूद्राश्** च **पाप-योनयो ऽपि मां व्यपाश्रित्य परां गतिं यान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -51,6 +56,7 @@ Women, Vaisyas and Sudras, and even those who are of sinful birth, can attain th
 > शरण्यऩ् ताऩुम् अरुळिच् चॆय्दाऩ्।
 
 इति रहस्य-त्रय-सारे स्वतन्त्र-प्रपत्त्य्-अधिकार-प्रकरणे।
+</details>
 </details>
 </details>
 

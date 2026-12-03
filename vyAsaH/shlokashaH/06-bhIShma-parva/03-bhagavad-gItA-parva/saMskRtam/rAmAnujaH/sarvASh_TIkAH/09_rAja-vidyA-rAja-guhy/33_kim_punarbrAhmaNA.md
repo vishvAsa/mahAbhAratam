@@ -6,6 +6,8 @@ title = "33 किम् पुनर्ब्राह्मणाः"
 
 ॥9.33॥**किं पुनः** पुण्य-योनयो **ब्राह्मणा राज-र्षयः** च मद्-भक्तिम् आश्रिताः।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 How much more then the well-born Brahmanas and royal sages who are devoted to me!
@@ -18,11 +20,14 @@ How much more then the well-born Brahmanas and royal sages who are devoted to me
 
 "किं पुनर्" इत्यादि कैमुतिक-न्यायाद् अनायासत्व-वचनम्।
 </details>
+</details>
 
 अतस् त्वं राज-र्षिर्  
 अस्थिरं ताप-त्रयाभिहततया  
 **असुखं चेमं लोकं प्राप्य** वर्तमानो  
 **मां भजस्व।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -69,6 +74,7 @@ Therefore, roayl sage that you are, do worship Me, as you have come to this tran
 <details><summary>वेङ्कटनाथः - भजन-वैमुख्य-निवृत्तिः</summary>
 
 एवम् अनित्यत्वासुखत्व-क्षुद्रत्वानुदर्शनाद् भजन-वैमुख्य-निवृत्तिर् भवति इत्य् अभिप्रायः।
+</details>
 </details>
 </details>
 

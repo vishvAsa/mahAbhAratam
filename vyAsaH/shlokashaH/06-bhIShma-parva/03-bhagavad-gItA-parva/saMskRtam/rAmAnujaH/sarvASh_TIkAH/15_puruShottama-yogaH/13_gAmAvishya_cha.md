@@ -6,14 +6,19 @@ title = "13 गामाविश्य च"
 
 ॥15.13॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवम् अन्येषाम् अपि सर्वेषां तत्-तद्-विशेष-कार्य-जनन-शक्तिः स्वकीयेति  
 पृथिवी-सोम-वैश्वानराणां धारणाप्यायन-पचन-शक्तिभिर् उपलक्ष्यते;  
 अन्यथा स्व-शक्ति-मात्र-कथने प्रकृत-वैरूप्याद् इत्य् अभिप्रायेणाह -- **पृथिव्याश् च भूत-धारिण्या धारकत्व-शक्तिर् मदीयेति**।
 </details>
+</details>
 
 **अहं [गां]** पृथिवीम् **आविश्य** सर्वाणि **भूतान्य् ओजसा** ममाप्रतिहत-सामर्थ्येन **धारयामि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,8 +40,11 @@ Entering the earth I uphold all beings by My strength, namely, by My irresistibl
 
 इति।
 </details>
+</details>
 
 तथाहम् अमृतरसमयः **सोमो भूत्वा सर्वौषधीः पुष्णामि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -48,6 +56,7 @@ Likewise, becoming the Soma consisting of the juice of the nectar, I nourish all
 सोमत्वाकारो ऽत्र **रसात्मक** इति विशेष्यते;  
 तेन पोषण-द्वार-विवक्षामाह -- **अमृतरसमयः सोमो भूत्वेति**।  
 अत्र विशेषण-शक्त्या रसैः **पुष्णामीति** गम्यते।
+</details>
 </details>
 </details>
 

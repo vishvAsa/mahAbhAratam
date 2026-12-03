@@ -6,6 +6,8 @@ title = "13 ज्ञेयं"
 
 ॥13.12॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.13॥ ज्ञाता हि पूर्वम् उद्दिष्टः -- "स च यो यत्-प्रभावश् च" \[13।4\] इति;  
@@ -26,8 +28,11 @@ title = "13 ज्ञेयं"
 यथा "गन्धवती पृथिवी" \[त.सं.2\] इत्य् अत्र तेनाकारेण जलादि-व्यावृत्ति-मात्रं सिध्यति, न पुनः पाकज-रूपादि-मत्त्वादिकम्;  
 तद्वद् इहापि ज्ञातृत्व-लक्षणाभिधाने ऽपि तस्य ज्ञातुः कार्यत्वाकार्यत्वादि-विवेको न सिध्येत्।
 </details>
+</details>
 
 अमानित्वादिभिः साधनैर् **ज्ञेयं** प्राप्यं **यत्** प्रत्यग्-आत्म-स्वरूपं **तत् प्रवक्ष्यामि; यद् ज्ञात्वा** जन्म-जरा-मरणादि-प्राकृत-धर्म-रहितम् अमृतम् आत्मानं प्राप्नोति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,10 +44,13 @@ I shall declare that nature of the individual self (brahman) which is the object
 अतः स वक्तव्य इत्य् अभिप्रायेण **ज्ञेयम्** इत्य् अनेन सूचितां सङ्गतिम् आह -- **अमानित्वादिभिर्** इति।  
 **प्रवक्ष्यामि** प्रकर्षेण यथावद् वक्ष्यामीत्य् अर्थः।
 </details>
+</details>
 
 **अनादि** -- आदिर् यस्य न विद्यते तद् **अनादि**;  
 अस्य हि प्रत्यग्-आत्मन उत्पत्तिर् न विद्यते तत एवान्तो न विद्यते।  
 श्रुतिश् च -- "न जायते म्रियते वा विपश्चित्" (क॰ उ॰ 1।2।18) इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,6 +66,7 @@ I shall declare that nature of the individual self (brahman) which is the object
 अयम् अर्थो "नात्माश्रुतेः" \[ब्र.सू.2।3।18\] इत्य् अधिकरण-सिद्ध इत्य् अभिप्रायेणाह -- **अस्य हीति**।  
 पूर्वोक्तामृतत्वे ऽपि हेतुर् अयम् इत्याह -- **तत एवेति**।  
 उभयत्र प्रमाणम् आह -- **श्रुतिश् चेति**।
+</details>
 </details>
 
 **मत्परम्** -- अहं परो यस्य तद् **मत्परम्** --  
@@ -79,6 +88,8 @@ I shall declare that nature of the individual self (brahman) which is the object
 
 इत्यादिका।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Matpara' means having Me for the Highest. Verily, it has been told: 'Know that which is other than this (lower nature), which is the life-principle, to be the highest Prakrti of Mine' (7.5). By virtue of being the body of the Lord, the nature of the self finds joy in being completely subsidiary to Him. So the Sruti declares: 'He who, dwelling in the self, is within the self, whom the self does not know, whose body the self is and who controls the self from within ৷৷.' (Br. U. Madh., 5.7.22). Similarly do the texts declare: 'He is the cause, Lord of Lords and of sense organs. He has no progenitor, nor lord' (Sve. U., 6.9); and 'He is the Lord of the Pradhana and of the individual selves, and the Lord of alities (Ibid., 6.16).
@@ -96,6 +107,7 @@ I shall declare that nature of the individual self (brahman) which is the object
 
 एतेन **मत्परम्** इति पद-च्छेदे ऽर्थासम्भवान् मतुपो बहु-व्रीहिणा समानार्थत्वे ऽपि प्रयोगः श्लोक-पूरणार्थ इति शङ्करोक्तं प्रत्युक्तम्।
 </details>
+</details>
 
 **ब्रह्म** बृहत्त्व-गुण-योगि;  
 शरीरादेर् अर्थान्तर-भूतम्;  
@@ -111,6 +123,8 @@ I shall declare that nature of the individual self (brahman) which is the object
 > समः सर्वेषु भूतेषु मद्-भक्तिं लभते पराम्॥ (गीता 18।54) 
 
 इति वचनम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -138,6 +152,7 @@ That which is conjoined with the ality of infinite dimension or extensiveness ca
 "ब्रह्मणो हि प्रतिष्ठाहम्" \[14।27\] इत्य् अत्र **अहम्** इति परं ब्रह्म निर्दिश्यते, तत्-प्रतिष्ठं च ब्रह्म ततो ऽन्यद् एवेति भावः।  
 "ब्रह्म-भूतः" \[18।54\] इत्य् अत्र श्लोके पर-ब्रह्म-प्राप्ति-साधन-भूत-भक्त्य्-उत्पत्तेः पूर्वम् एव ब्रह्म-भूतत्वं च न हि पर-ब्रह्म-स्वरूपत्वम् इति भावः।
 </details>
+</details>
 
 **न सत् तन् नासद्** उच्यते --  
 कार्य-कारण-रूपावस्था-द्वय-रहिततया सद्-असच्-छब्दाभ्याम् आत्म-स्वरूपं नोच्यते।  
@@ -150,6 +165,8 @@ That which is conjoined with the ality of infinite dimension or extensiveness ca
 > तद् धेदं तर्ह्य् अव्याकृतम् आसीत् तन् नाम-रूपाभ्यां व्याक्रियते (बृ॰ उ॰ 1।4।7) 
 
 इत्यादिका।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -171,12 +188,15 @@ It (brahman) is said to be neither being nor non-being. The terms 'being' and 'n
 "असद् वा इदम्" इत्य् अत्रासच्-छब्द-निर्दिष्टं हि **तत** इति कारणतयोच्यते, **सद् अजायत** इति कार्यं सच्छब्देन;  
 "तद् धेदम्" इति समानार्थ-श्रुत्य्-अन्तरेणासदादि-शब्दौ क्रमान् नाम-रूप-प्रहाण-तद्-योग-निमित्तौ व्याख्यातौ।
 </details>
+</details>
 
 कार्य-कारणावस्था-द्वयान्वयस् त्व् आत्मनः कर्म-रूपाविद्या-वेष्टन-कृतः, न स्वरूपतः;  
 इति सद्-असच्-छब्दाभ्याम् आत्म-स्वरूपं नोच्यते।  
 यद्यप्य् "असद् वा इदम् अग्र आसीद्" इति कारणावस्थं परं ब्रह्मोच्यते,  
 तथापि नाम-रूप-विभागानर्ह-सूक्ष्म-चिद्-अचिद्-वस्तु-शरीरं परं ब्रह्म कारणावस्थम् इति कारणावस्थायां क्षेत्र-क्षेत्र-ज्ञ-स्वरूपम् अप्य् असच्-छब्द-वाच्यम्;  
 क्षेत्र-ज्ञस्य सा अवस्था कर्म-कृतेति परिशुद्ध-स्वरूपं न सद्-असच्-छब्द-निर्देश्यम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -197,6 +217,7 @@ The self's conditions as effect and cause have arisen on account of veiling by A
 
 तर्हि परिशुद्धावस्थायाम् अपि कार्य-नाम-रूप-विभागाभावाद् असच्-छब्दः प्राप्त इत्य् अत्राह -- **क्षेत्र-ज्ञस्येति**।  
 कर्म-कृतावस्था-द्वय-निषेधे ऽत्र तात्पर्यम् इति भावः।
+</details>
 </details>
 </details>
 

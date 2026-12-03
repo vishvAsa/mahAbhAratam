@@ -9,6 +9,8 @@ title = "04 मन्यसे यदि"
 त्वद्-व्यतिरिक्तस्य कस्याप्य् असम्भावितानां ज्ञान-बलैश्वर्य-वीर्य-शक्ति-तेजसां निधे,  
 **आत्मानं** त्वाम् **अव्ययं मे दर्शय त्वम्।**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 If You think that Your form as all-creator, as all-ruler and as all-supporter, can be seen by me, then, O Lord of Yoga - Yoga is the property of having knowledge and other auspicious attributes, for it will be said later on: 'Behold My Lordly Yoga' (11.8) - O treasure of knowledge, strength, sovereignty, valour, power and glory which are inconceivable in any one else! Reveal Yourself to me completely.
@@ -31,8 +33,11 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 "अश्वपतिर् धनपतिः" इत्यादिवद् गुण-भूयस्त्वापेक्षया गुणानाम् अपि नियमनेन वा योगेश्वर-शब्द इति भावः।  
 **त्वाम्** इति आत्म-शब्दस्यार्थान्तरं त्व् अयुक्तं, **माम्** इति च वक्ष्यत इति भावः।
 </details>
+</details>
 
 **अव्ययम्** इति क्रिया-विशेषणम्। त्वां सकलं मे दर्शयेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -45,12 +50,16 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 **क्रिया-विशेषणम्** इति। ततः किम्? इत्य् अत्राह -- **त्वां सकलम्** इति।  
 समस्त-गुण-विभूति-विग्रहादि-विशिष्ट-रूपम् इत्य् अर्थः।
 </details>
+</details>
 
 एवं कौतूहलान्वितेन हर्ष-गद्गद-कण्ठेन पार्थेन प्रार्थितो भगवान् उवाच --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, prayed to by Arjuna, who was desirous to know, and whose voice was therefore choked with fervour, the Lord said as follows to him:
+</details>
 </details>
 </details>
 

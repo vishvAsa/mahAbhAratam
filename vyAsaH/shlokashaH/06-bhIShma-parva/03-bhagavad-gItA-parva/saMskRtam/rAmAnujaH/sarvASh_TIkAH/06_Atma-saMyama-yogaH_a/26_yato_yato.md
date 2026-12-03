@@ -6,12 +6,17 @@ title = "26 यतो यतो"
 
 ॥6.26॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.26॥ पूर्वोक्तम् एव दुर्ग्रहत्व-द्योतनायावधान-विधानाय च प्रपञ्चयति -- **यतो यत** इति।
 </details>
+</details>
 
 चल-स्वभावतयात्मन्य् **अस्थिरं मनः यतो यतो** विषय-प्रावण्य-हेतोर् बहिर् **निश्चरति**,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -32,9 +37,12 @@ Wherever the mind, on account of its fickle and unsteady nature, wanders, becaus
 विषय-प्रावण्यस्य हेतोर् इति वा।  
 सम्भवन्ति ह्य् अतर्कितोपनता विषय-सन्निधान-तत्-कीर्तनादयो विषय-प्रावण्य-हेतवः।
 </details>
+</details>
 
 **ततस् ततो** यत्नेन मनो **नियम्य**, **आत्मन्य् एव**  
 अतिशयित-सुख-भावनया **वशं नयेत्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,6 +52,7 @@ he should, subduing the mind everywhere with effort, bring it under control in o
 <details><summary>वेङ्कटनाथः</summary>
 
 सुख-भावनया वशी-करणं शक्यम् इत्य् उच्यते -- **अतिशयित-सुख-भावनयेति**।
+</details>
 </details>
 </details>
 

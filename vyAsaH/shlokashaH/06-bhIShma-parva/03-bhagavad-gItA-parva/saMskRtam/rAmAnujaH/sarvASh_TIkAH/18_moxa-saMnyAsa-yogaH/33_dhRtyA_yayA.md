@@ -6,12 +6,17 @@ title = "33 धृत्या यया"
 
 ॥18.33॥ **यया धृत्या योगेनाव्यभिचारिण्या मनः-प्राणेन्द्रियाणां क्रियाः** पुरुषो **धारयते** --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That Dhrti by which one through unswerving Yoga sustains the activities of the mind and the vital force and the sense-organs is said to be of the nature of Sattva.
 </details>
+</details>
 
 योगो मोक्ष-साधन-भूतं भगवद्-उपासनम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -24,8 +29,11 @@ That Dhrti by which one through unswerving Yoga sustains the activities of the m
 स चानन्योपासनम् एव प्राग् अनुशिष्टम् इत्याह --  
 **योगो मोक्ष-साधन-भूतं भगवद्-उपासनम्** इति।
 </details>
+</details>
 
 योगेन प्रयोजन-भूतेनाव्यभिचारिण्या योगोद्देशेन प्रवृत्तास् तत्-साधन-भूता मनः-प्रभृतीनां क्रिया यया धृत्या धारयते, **सा सात्त्विकी**त्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -56,6 +64,7 @@ The meaning is that the Dhrti or fortitude by means of which one sustains the ac
 > स्वाध्याय-योग-सम्पत्त्या परमात्मा प्रकाशते \[वि.पु. 6।6।2\]
 
 इत्यादिभिर् उत्थान-काल-भावि-योगाङ्ग-निषेवण-रूपेण प्रत्याहारे निरुध्यमान-रूपेण वा।
+</details>
 </details>
 </details>
 

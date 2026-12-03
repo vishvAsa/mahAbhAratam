@@ -11,6 +11,8 @@ title = "16 बहिरन्तश्च भूतानामचरम्"
 
 इत्यादि-श्रुति-सिद्ध-स्वच्छन्द-वृत्तिषु।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Abandoning the elements like earth etc., It can exist outside the body. It can exist within them while performing spontaneous activities as established in the Srutis: 'Eating, playing, enjoying with partners or with vehicles' (Cha. U., 8.12.3).
@@ -42,9 +44,12 @@ Abandoning the elements like earth etc., It can exist outside the body. It can e
 स्वरूपतो निर्विकारस्यात्मनस् त्रिधा-भावादिकं जक्षणादिकं पितृ-लोकादिकं च शरीर-परिग्रहम् अन्तरेण नोपपद्यते;  
 शरीरं चास्य प्राकृतानाम् अप्राकृतानां वा भूतानां सङ्घात एवेति भूतान्तर्-वर्तित्वं सिद्ध्यतीत्य् अभिप्रायः।
 </details>
+</details>
 
 **अचरं चरम् एव च** --  
 स्वभावतो ऽचरं चरं च देहित्वे।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -57,11 +62,14 @@ Abandoning the elements like earth etc., It can exist outside the body. It can e
 अतो **बहिर् अन्तः** इत्य् उक्त-सशरीरत्वाशरीरत्वे तत्र हेतू इति दर्शयति -- **स्वभावतो ऽचरं चरं च देहित्व** इति।  
 पादाद्य्-अधीन-सञ्चार-तद्-अभावाव् इह विवक्षितौ।
 </details>
+</details>
 
 **सूक्ष्मत्वात् तद् अविज्ञेयम्;**  
 एवं सर्व-शक्ति-युक्तं सर्वज्ञं तद् आत्म-तत्त्वम्  
 अस्मिन् क्षेत्रे वर्तमानम् अप्य् अति-सूक्ष्मत्वाद्  
 देहात् पृथक्त्वेन संसारिभिर् अविज्ञेयम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -84,11 +92,14 @@ It is so subtle that none can comprehend It. Although existing in a body, this p
 यद् वा योग-विरहिता इह संसारि-शब्देन विवक्षिताः;  
 योगिनाम् आसन्न-मोक्षत्वेन मुक्त-प्रायत्वात्।
 </details>
+</details>
 
 **दूरस्थं चान्तिके च तत्;**  
 अमानित्वाद्य्-उक्त-गुण-रहितानां विपरीत-गुणानां पुंसां  
 स्व-देहे वर्तमानम् अप्य् अति-दूरस्थम्;  
 तथा अमानित्वादि-गुणोपेतानां तद् एवान्तिके च वर्तते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -104,6 +115,7 @@ It is far away and yet It is very near - though present in one's own body, It is
 
 इति प्राग् एवोक्तत्वात्।  
 अतो ऽत्र सूक्ष्मत्वात् संसारिभिर् अविज्ञेयस्य कथं तैर् एव विज्ञातव्यत्व-विधिः इति शङ्का-व्युदासायाधिकारि-भेदेन दुर्ग्रहत्व-सुग्रहत्व-परत्वम् आह -- **अमानित्वादि**ति।
+</details>
 </details>
 </details>
 

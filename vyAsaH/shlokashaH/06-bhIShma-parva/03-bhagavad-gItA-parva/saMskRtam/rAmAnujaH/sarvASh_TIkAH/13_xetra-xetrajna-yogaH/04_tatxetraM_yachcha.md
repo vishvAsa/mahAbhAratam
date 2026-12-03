@@ -6,12 +6,17 @@ title = "04 तत्क्षेत्रं यच्च"
 
 ॥13.3॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.4॥ शृण्वत एवार्जुनस्य "पुनः शृणु" इत्य् अवधानार्थम् उच्यते -- **तत् क्षेत्रम्** इति।
 </details>
+</details>
 
 **तत् क्षेत्रं यच् च** यद्-द्रव्यम्;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -24,8 +29,11 @@ What the 'Field is' namely, what its substance is;
 आद्यन्तौ यच्-छब्दौ जड-द्रव्य-तत्-सङ्घात-विषयाव्  
 इत्य् अपुनर्-उक्तिर् इत्य् अभिप्रायेणाह -- **यद्-द्रव्यम्** इति।
 </details>
+</details>
 
 **यादृक् च** येषाम् आश्रय-भूतम्;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -36,8 +44,11 @@ what it is 'like', namely, what things depend on it;
 
 वक्ष्यमाणेन्द्रियाद्याश्रयत्वानुसारेण यादृक्-शब्दार्थम् आह -- **येषाम् आश्रय-भूतम्** इति।
 </details>
+</details>
 
 **यद्विकारि** ये चास्य विकाराः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,8 +61,11 @@ what its 'modifications' are, namely, what its transformations are;
 तद् **यद्विकारि**;  
 तत्र यच्-छब्द-निर्दिष्टे तात्पर्यम् इति प्रकाशनाय **ये चास्य विकारा** इत्य् उक्तम्।
 </details>
+</details>
 
 **यतश् च** यतो हेतोर् इदम् उत्पन्नं यस्मै प्रयोजनायोत्पन्नम् इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -67,8 +81,11 @@ what the 'purpose' is for which it has been originated;
 क्षेत्र-कर्तुर् ईश्वरस्य धी-स्थतया प्रयोजनम् अपि हेतुः;  
 प्रयुज्यते च -- "अध्ययनेन वसति" इति।
 </details>
+</details>
 
 **यद्** यत्-स्वरूपं चेदम्;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -84,8 +101,11 @@ what the 'purpose' is for which it has been originated;
 द्वितीयस् तु जडत्व-निश्चये जड-द्रव्येष्व् अनेकेष्व्  
 अन्यतमात्मकत्व-सङ्घातात्मकत्व-निश्चयार्थ इति भावः।
 </details>
+</details>
 
 **स च यः** स च क्षेत्र-ज्ञो यः यत्-स्वरूपः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -97,8 +117,11 @@ what the 'purpose' is for which it has been originated;
 **माम्** इति परमात्मात्मनोर् अपि प्रसङ्गात्  
 तत्-परामर्श-भ्रम-व्युदासायाह -- **स च क्षेत्रज्ञ** इति।
 </details>
+</details>
 
 **यत्प्रभावश् च** ये चास्य प्रभावाः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -110,12 +133,16 @@ what Its 'powers', are, namely, what powers It possesses.
 **यो यत्प्रभावः** इत्य् उभाभ्यां स्वरूप-प्रकारयोर् निर्देशः।  
 प्रभावा आश्चर्य-भूताः प्रकृष्टाः स्वभाव-विशेषाः।
 </details>
+</details>
 
 **तत्** सर्वं **समासेन** सङ्क्षेपेण **मे** मत्तः शृणु।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 All this, briefly learn from Me.
+</details>
 </details>
 </details>
 

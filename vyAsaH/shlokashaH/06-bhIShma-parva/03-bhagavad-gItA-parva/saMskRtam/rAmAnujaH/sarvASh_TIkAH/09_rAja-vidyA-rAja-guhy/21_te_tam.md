@@ -6,6 +6,8 @@ title = "21 ते तम्"
 
 ॥9.21॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-टीका</summary>
 
 ॥9.20॥
@@ -74,8 +76,11 @@ title = "21 ते तम्"
 देवा हि स्वरूपतः कालतश् च परिमितान् स्व-भोगान् स्व-याजिभ्यः संविभजन्ते।  
 **अश्नन्ति** भुञ्जते; अनुभवन्तीत्य् अर्थः।
 </details>
+</details>
 
 **ते तं विशालं स्वर्ग-लोकं भुक्त्वा** तद्-अनुभव-हेतु-भूते **पुण्ये क्षीणे** पुनर् अपि **मर्त्य-लोकं विशन्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -95,8 +100,11 @@ title = "21 ते तम्"
 इत्यादि दर्शितम्।  
 **मर्त्य**-शब्देन भू-लोके ऽप्य् अस्थिरत्वं द्योतितम्।
 </details>
+</details>
 
 एवं **त्रय्यन्त-सिद्ध-ज्ञान-विधुराः काम्य-स्वर्गादि-कामाः केवलं** त्रयी-धर्मम् अनुप्रपन्ना गतागतं लभन्ते; अल्पास्थिर-स्वर्गादीन् अनुभूय पुनः पुनर् निवर्तन्त इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -123,12 +131,16 @@ Thus, lacking in the knowledge established in the Vedanta and desiring only the 
 घटी-यन्त्र-न्यायेन पुनरावृत्त्य्-अधीन-गर्भवास-व्याधि-निरयादि-सम्भवं तु दुःखं वक्तुम् अपि दुस्सहं;  
 तच् चासङ्ख्यात-प्रवाहम् इति भावः।
 </details>
+</details>
 
 महात्मानस् तु निरतिशय-प्रिय-रूपं मच्-चिन्तनं कृत्वा माम् अनवधिकातिशयानन्दं प्राप्य न पुनर् आवर्तन्त इति तेषां विशेषं दर्शयति --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 But the great souls meditating on Me, who am incomparably dear to them, attain boundless and unsurpassed bliss and do not return to Samsara. Sri Krsna desribes their distinguishing features:
+</details>
 </details>
 </details>
 

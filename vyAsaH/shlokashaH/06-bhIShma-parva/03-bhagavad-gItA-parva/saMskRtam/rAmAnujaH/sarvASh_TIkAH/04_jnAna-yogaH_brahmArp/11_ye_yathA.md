@@ -6,17 +6,22 @@ title = "11 ये यथा"
 
 ॥4.11॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥4.11॥ एवं साधु-परित्राणाद्य्-अर्थ--देव-मनुष्यादि-सजातीय--स्वेच्छावतार-वर्णन-मुखेनोपासनोपयुक्तं स्वस्य सौलभ्यम् उक्तम्।  
 अथ तस्यैव काष्ठा-प्राप्तां दशां दर्शयति -- **ये यथा** इति श्लोकेन।  
 अत्र कृष्णावतार-वृत्तान्तेन सहार्चावतार-वृत्तान्तो ऽपि सङ्गृहीतः।
 </details>
+</details>
 
 **ये** मत्-समाश्रयणापेक्षा  
 **यथा** येन प्रकारेण स्वापेक्षानुरूपं  
 **मां** सङ्कल्प्य **प्रपद्यन्ते** समाश्रयन्ते  
 **तान्** प्रति **तथैव** तन्-मनीषित-प्रकारेण **भजामि** मां दर्शयामि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,6 +40,7 @@ Whoever desirous of resorting to Me, in whatever manner they think of Me accordi
 अत्र यथाभिलषित-फल-प्रदानेन पक्षपात-परिहारार्थत्वं परोक्तं पूर्वोत्तराभ्यां नात्यन्त-सङ्गतं, **चातुर्वर्ण्यम्** \[4।13\] इत्यादिना ऽर्थतः पुनरुक्तिश् च स्यात्।  
 सेवकान् प्रति सेव्यस्य भजनं नाम सुलभ-दर्शनत्वम् इत्य् अभिप्रायेण -- **मां दर्शयामीत्य्** उक्तम्।
 </details>
+</details>
 
 किम् अत्र बहुना?  
 सर्वे मनुष्या मद्-अनुवर्तनैक-मनोरथा  
@@ -42,6 +48,8 @@ Whoever desirous of resorting to Me, in whatever manner they think of Me accordi
 स्वकीयैश् चक्षुरादि-करणैः  
 **सर्वशः** स्वापेक्षितैः सर्व-प्रकारैर् अनुभूय  
 **अनुवर्तन्ते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -145,13 +153,17 @@ Why say much here! All men who are intent on following Me do experience, with th
 
 इत्यादि-वचन-बलाच् चाभिनय-मात्रं मन्तव्यम् इति।
 </details>
+</details>
 
 इदानीं प्रासङ्गिकं परिसमाप्य प्रकृतस्य कर्म-योगस्य ज्ञानाकारता-प्रकारं वक्तुं  
 तथा-विध-कर्म-योगाधिकारिणो दुर्लभत्वम् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, after completing the incidental topic (with regard to divine incarnations), in order to teach the mode in which Karma Yoga itself acires the form of Jnana, He begins to speak of the difficulty in finding persons who are alified for Karma Yoga of this kind.
+</details>
 </details>
 </details>
 

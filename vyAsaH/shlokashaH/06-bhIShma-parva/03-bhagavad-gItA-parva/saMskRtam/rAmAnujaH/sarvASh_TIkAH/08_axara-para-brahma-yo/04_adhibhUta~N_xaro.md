@@ -10,6 +10,8 @@ title = "04 अधिभूतङ् क्षरो"
 क्षरण-स्वभावो  
 विलक्षणः शब्द-स्पर्शादिः साश्रयः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 8.4 The perishable existences which have been declared as fit to be known by the seekers of wealth, power etc., form the Adhibhuta. They are superior material entities that remain in ether or space and other elements. They are the evolutes of material elements and are perishable in their nature. They are also of the nature of sound, touch etc., supported by their basic subtle elements but different from, and finer than, ordinary sound etc., and are of many kinds.
@@ -24,9 +26,12 @@ title = "04 अधिभूतङ् क्षरो"
 **विलक्षण** इति -- "**इन्द्र-प्रजापति-प्रभृतीनां भोग्य-जातात्**" इति वक्ष्यमाणम् अत्रापि द्रष्टव्यम्।  
 एवंविधं च वैलक्षण्यं स्वासाधारण-भक्ति-योग-प्रसन्न-परमात्म-सङ्कल्प-विशेष-प्रसूत-भोग-रूपत्वात्।
 </details>
+</details>
 
 विलक्षणाः साश्रयाः शब्द-स्पर्श-रूप-रस-गन्धा  
 ऐश्वर्यार्थिभिः प्राप्यास् तैर् अनुसन्धेयाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,12 +44,15 @@ Sound, touch, form, taste and smell on this kind, which are manifold and rooted 
 "**क्षरो भावः**" इत्य् एक-वचनं जात्य्-अभिप्रायम् इति भावः।  
 प्राप्याप्राप्यत्वाद् इत्य् अर्थः।
 </details>
+</details>
 
 **पुरुषश् चाधिदैवतम्** --  
 अधि-दैवत-शब्द-निर्दिष्टः **पुरुषो ऽधिदैवतं** --  
 दैवतोपरि वर्तमानम्,  
 इन्द्र-प्रजापति-प्रभृति-कृत्स्न-दैवतोपरि वर्तमान  
 इन्द्र-प्रजापति-प्रभृतीनां भोग्य-जाताद् विलक्षण-शब्दादेर् भोक्ता **पुरुषः**,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -59,8 +67,11 @@ Adhidaivata connotes Purusa. The Purusa is superior to divinities like Indra, Pr
 दैवत-शब्दस्यात्र सर्वेश्वरात् सङ्कोचं देवतान्तरेष्व् अभिव्याप्तिं चाह -- **इन्द्रे**ति।  
 उपरि वर्तमानत्वम् इह न केवलं देशाद्य्-अपेक्षया, किन्तु भोग-प्रकर्षाद् अपीत्य् अभिप्रायेणेत्याह -- **इन्द्रेत्यादि पुरुष** इत्य् अन्तम्।
 </details>
+</details>
 
 सा च भोक्तृत्वावस्था ऐश्वर्यार्थिभिः प्राप्यतयानुसन्धेया।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -73,11 +84,14 @@ The condition of being such an enjoyer is to be contemplated upon by the seekers
 न परिशुद्ध-स्वरूपम् इहानुसन्धेयं, न चाशुद्धे ऽपि हेयत्वम् इह भाव्यम्।  
 पुरुष-शब्द-निर्देशश् चात्र भाव-प्रधान इति भावः।
 </details>
+</details>
 
 **अधि-यज्ञो ऽहम् एव** --  
 अधियज्ञ-शब्द-निर्दिष्टो **ऽहम् एवाधियज्ञः**,  
 यज्ञैर् आराध्यतया वर्तमानो  
 ऽत्रेन्द्रादौ मम देह-भूते आत्मतयावस्थितो
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -104,9 +118,12 @@ I alone am connoted by the term Adhiyajna (sacrifice). Adhiyajna denotes one who
 एतेन "**कथम्**" इति प्रश्नस्याप्युत्तरं दत्तम् -- तत्तद्-विशिष्टस्याराध्यत्वात्।  
 "**देह-भृतां वर**" इत्य् अनेनाध्यात्म-चिन्तानुगुण-सत्त्वोत्तर-देहेन्द्रियादिमत्त्वं, स्वस्यालौकिकेन्द्रादि-देहवत्त्वे निदर्शनं चाभिप्रेतम्।
 </details>
+</details>
 
 ऽहम् एव यज्ञैर् आराध्य इति  
 महा-यज्ञादि-नित्य-नैमित्तिकानुष्ठान-वेलायां त्रयाणाम् अधिकारिणाम् अनुसन्धेयम् एतत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -117,6 +134,7 @@ I dwell as their Self and I alone am the object of worship by sacrifice. In this
 
 एवंविधाधियज्ञ-विज्ञानम् अनुष्ठानानुप्रविष्टं, न तु तद्-उपकारक-मात्रं, न चैश्वर्यार्थि-मात्र-विषयम् इति दर्शयति -- **इति महा-यज्ञे**ति।  
 अकरण-निमित्तानर्हतादि-परिहाराय त्रयाणाम् अवश्य-कर्तव्यता-द्योतनाय नित्य-नैमित्तिकोक्तिः।
+</details>
 </details>
 </details>
 

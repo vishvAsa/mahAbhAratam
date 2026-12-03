@@ -6,6 +6,8 @@ title = "28 येषान् त्वन्तगतम्"
 
 ॥7.28॥ येषां त्व् अनेक-जन्मार्जितेनोत्कृष्ट-पुण्य-सञ्चयेन गुण-मयं द्वन्द्वेच्छा-द्वेष-हेतु-भूतं मदौन्मुख्य-विरोधि चानादि-काल-प्रवृत्तं **पापम् अन्तगतं** क्षीणम्,
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 However, there are some whose sins, accruing from beginningless time, which cause desire or hatred to the pairs of opposites and annual the tendency towards Me, have come to an end, i.e., have become weakened, through the accumulation of good actions in numerous births,
@@ -31,8 +33,11 @@ However, there are some whose sins, accruing from beginningless time, which caus
 उपासनारम्भे पापस्य द्वन्द्व-मोहस्य च निश्शेष-विनष्टत्वाभावाद्  
 अन्तर्गत-शब्देनाल्पावशिष्टत्वं विवक्षितम् इत्य् अभिप्रायेणोक्तं -- **क्षीणम्** इति।
 </details>
+</details>
 
 **ते** पूर्वोक्तेन सुकृत-तारतम्येन मां शरणम् अनुप्रपद्य गुण-मयान् मोहाद् विनिर्मुक्ता जरा-मरण-मोक्षाय प्रकृति-वियुक्तात्म-स्वरूप-दर्शनाय महते चैश्वर्याय मत्-प्राप्तये च **दृढ-व्रताः** दृढ-सङ्कल्पा माम् एव भजन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -49,12 +54,16 @@ They resort to Me, devoid of delusion produced by the Gunas, and worship Me alon
 दृढ-व्रत-शब्देन देवतान्तर-परित्यागादि-नियमो ऽपि यथा-प्रमाणं सूचित इत्य् अभिप्रायेण **माम् एव भजन्त** इत्य् उक्तम्।  
 "मां भजन्ते" इत्य् अनेनैव भजनाङ्ग-व्रतादेर् अपि सिद्धत्वात् **मत्-प्राप्तये च** इत्य् अन्तेन दृढ-सङ्कल्पत्वं स्वाभिमत-फल-विषयतया वा व्याख्यातम्।
 </details>
+</details>
 
 तत्र तेषां त्रयाणां भगवन्तं भजमानानां ज्ञातव्य-विशेषान् उपादेयांश् च प्रस्तौति --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna enumerates what special things are to be known and what ought to be attained by these three classes of votaries of God:
+</details>
 </details>
 </details>
 

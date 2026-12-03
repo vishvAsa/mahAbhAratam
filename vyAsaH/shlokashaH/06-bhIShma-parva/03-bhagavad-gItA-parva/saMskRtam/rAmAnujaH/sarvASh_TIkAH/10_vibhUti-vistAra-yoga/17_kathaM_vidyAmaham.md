@@ -8,6 +8,8 @@ title = "17 कथं विद्यामहम्"
 भक्त्या **त्वां सदा परिचिन्तयन्** चिन्तयितुं प्रवृत्तश्  
 चिन्तनीयं त्वां परिपूर्णैश्वर्यादि-कल्याण-गुण-गणं **कथं विद्याम्**।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and
@@ -25,10 +27,13 @@ I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and
 
 **त्वाम्** इति धर्मि-विशेषस्य प्रतिपन्नत्वात् प्रकार-विशेषेषु बुभुत्सेति ज्ञापनायोक्तम् -- **परिपूर्णे**त्यादि।
 </details>
+</details>
 
 
 पूर्वोक्त-बुद्धि-ज्ञानादि-भाव-व्यतिरिक्तेष्व् अनुक्तेषु  
 **केषु केषु च भावेषु मया** नियन्तृत्वेन **चिन्त्यो ऽसि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,6 +44,7 @@ And in what varied modes of mental dispositions, which are as yet untold and whi
 
 प्रश्नो ह्य् अज्ञात-विशेष-ज्ञापनार्थ इत्य् अभिसन्धायोक्तं -- **पूर्वोक्ते**त्यादि।  
 **भावेषु** इति सप्तम्य्-अभिप्रेतोक्तिः; प्रकृतानुकर्षणं वा -- **नियन्तृत्वेने**ति।
+</details>
 </details>
 </details>
 

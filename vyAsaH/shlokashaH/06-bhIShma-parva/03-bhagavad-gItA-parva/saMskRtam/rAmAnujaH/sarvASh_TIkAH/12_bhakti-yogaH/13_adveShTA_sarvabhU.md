@@ -6,6 +6,8 @@ title = "13 अद्वेष्टा सर्वभूतानाम्"
 
 अनभिसंहित-फल-कर्म-निष्ठस्योपादेयान् गुणान् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In these and succeeding verses the Lord mentions the nature of the Karma Yogi who adores Him through his works. In other words the Bhakti element in Karma Yoga is emphasised.
@@ -59,10 +61,13 @@ In these and succeeding verses the Lord mentions the nature of the Karma Yogi wh
 भक्तान्तर-प्रतिपत्तिर् दृढतरा जायते।  
 ततश् च तत्-पूर्वं प्रियत्व-मात्रेण निर्दिष्टास् त्व् अर्वाचीना एव भक्ता इति सङ्ग्रह-विस्तर-कृतोर् आशयः।
 </details>
+</details>
 
 ॥12.13॥ **अद्वेष्टा सर्व-भूतानां** विद्विषताम् अपकुर्वताम् अपि सर्वेषां भूतानाम् अद्वेष्टा,  
 मद्-अपराधानुगुणम् ईश्वर-प्रेरितान्य् एतानि भूतानि द्विषन्त्य् अपकुर्वन्ति चेत्य् अनुसन्दधानः;  
 तेषु द्विषत्स्व् अपकुर्वत्सु च सर्व-भूतेषु मैत्रीं मतिं कुर्वन् **मैत्रः;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -81,8 +86,11 @@ He never hates any being even though they hate him and do him wrong. For he thin
 **मैत्रीं मतिं कुर्वन्न्** इति सामान्य-विषये तद्धिताभिप्रेत-विशेषोक्तिः।  
 मैत्रीं हितैषिणीम् इत्य् अर्थः।
 </details>
+</details>
 
 तेष्व् एव दुःखितेषु करुणां कुर्वन् **करुणः;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -97,8 +105,11 @@ He is 'compassionate', evincing compassion towards their sufferings.
 एवं मैत्र-शब्दे।  
 द्विषत्स्व् अपकुर्वत्स्व् एवेति चैव-काराभिप्रायः।
 </details>
+</details>
 
 **निर्ममः** -- देहेन्द्रियेषु तत्-सम्बन्धिषु च निर्ममः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -110,8 +121,11 @@ He is free from the 'feeling of mine,' i.e., he is not possessive with regard to
 निरहङ्कारत्वं निर्ममत्वे हेतुः।  
 ममकार-प्रसङ्ग-स्थले हि निर्ममत्वं विधेयम् इत्य् अभिप्रायेणाह -- **देहेन्द्रियेषु तत्-सम्बन्धिषु चे**ति।
 </details>
+</details>
 
 **निरहङ्कारः** -- देहात्माभिमान-रहितः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -124,9 +138,12 @@ He is free from the feeling of 'I', i.e., is free from the delusion that his bod
 एतेन "निर्गताहम्-प्रत्ययः" इति पर-व्याख्या दूषिता;  
 अहम्-अर्थस्यैवात्मत्व-समर्थनात्।
 </details>
+</details>
 
 तत एव **सम-दुःख-सुखः** सुख-दुःखागमयोः साङ्कल्पिकयोर् हर्षोद्वेग-रहितः;  
 **क्षमी** स्पर्श-प्रभवयोर् अवर्जनीययोर् अपि तयोर् विकार-रहितः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -147,8 +164,11 @@ Therefore, 'pain and pleasure are the same to him,' i.e., he is free from distre
 तथा सति निर्ममत्व-निरहङ्कारत्वानन्तरोक्तिश् च सङ्गच्छत इत्य् अभिप्रायेण **साङ्कल्पिकयोर्** इत्य् उक्तम्।  
 अहङ्कार-ममकार-प्रयुक्तयोर् इत्य् अर्थः।
 </details>
+</details>
 
 **सन्तुष्टः** यदृच्छोपनतेन येन केनापि देह-धारण-द्रव्येण सन्तुष्टः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -165,41 +185,57 @@ He is 'content', namely, satisfied with whatever chance may bring him for the su
 
 इति प्राग्-उक्तत्वाच् च।
 </details>
+</details>
 
 **सततं** योगी सततं प्रकृति-वियुक्तात्मानुसन्धान-परः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 He 'ever meditates,' i.e., is constantly intent on contemplating on the self as separate from the body.
 </details>
+</details>
 
 **यतात्मा** नियमित-मनो-वृत्तिः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 He is 'self-restrained', namely, he controls the activities of his mind.
 </details>
+</details>
 
 **दृढ-निश्चयः** -- अध्यात्म-शास्त्रोदितेष्व् अर्थेषु दृढ-निश्चयः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 He is of 'firm conviction' regarding the meanings taught in the science of the self.
 </details>
+</details>
 
 **मय्यर्पित-मनो-बुद्धिः** भगवान् वासुदेव एवानभिसंहित-फलेनानुष्ठितेन कर्मणाराध्यते,  
 आराधितश् च ममात्मापरोक्ष्यं साधयिष्यतीति मय्यर्पित-मनो-बुद्धिः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicated to Me in the form 'Bhagavan Vasudeva alone is propitiated by disinterested activities, and when duly propitiated, He wil bring about for me the direct vision of the self.'
 </details>
+</details>
 
 एवम्भूतो **मद्-भक्तः** एवम्भूतेन कर्म-योगेन मां भजमानो **यः स मे प्रियः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear to Me.
+</details>
 </details>
 </details>
 

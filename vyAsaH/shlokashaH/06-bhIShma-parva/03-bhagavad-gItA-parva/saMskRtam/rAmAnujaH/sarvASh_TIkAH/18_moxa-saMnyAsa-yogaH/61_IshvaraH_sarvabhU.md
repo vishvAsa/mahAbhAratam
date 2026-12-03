@@ -6,6 +6,8 @@ title = "61 ईश्वरः सर्वभूतानाम्"
 
 ॥18.61॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उक्तार्थ-स्थापनाय --  
@@ -15,9 +17,12 @@ title = "61 ईश्वरः सर्वभूतानाम्"
 इति चोद्यम् **ईश्वर** इति श्लोकेन परिह्रियत इत्याह -- **सर्वं ही**ति।  
 उक्तं स्वभाव-पारतन्त्र्यम् अपि मत्-प्रयुक्तं; मम च साधारण-कारणत्वान् न कश्चिद् विरोध इति भावः।
 </details>
+</details>
 
 **ईश्वरः** सर्व-नियमन-शीलो वासुदेवः  
 **सर्वभूतानां हृद्देशे** सकल-प्रवृत्ति-निवृत्ति-मूल-ज्ञानोदये देशे **तिष्ठति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -37,8 +42,11 @@ Lord Vasudeva, who is the ruler over all, lives in 'the heart of all beings,' i.
 इत्य् अत आह -- **सकल-प्रवृत्ति-निवृत्ति-मूल-ज्ञानोदय-प्रदेश** इति।  
 एतेन हृदय-स्थितेर् **भ्रामयन्न्** इत्य् अत्रोपयोगो दर्शितः।
 </details>
+</details>
 
 कथं किं कुर्वंस् तिष्ठति?
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,11 +58,14 @@ How and doing what does He exist;
 **कथम्** इत्य् उपकरणाभिप्रायं; **मायये**ति हि तद्-उत्तरम्।  
 **किं कुर्वन्न्** इति -- ईश्वर-शब्देन नियन्तृतैक-निरूपणीयतया प्रतिपन्नो ऽसौ कीदृशं नियमनं कुर्वन्न् इत्य् अर्थः।
 </details>
+</details>
 
 **यन्त्रारूढानि सर्वभूतानि मायया भ्रामयन्** --  
 स्वेनैव निर्मितं देहेन्द्रियावस्थ-प्रकृत्याख्यं यन्त्रम् आरूढानि सर्व-भूतानि  
 स्वकीयया सत्त्वादि-गुण-मय्या मायया  
 गुणानुगुणं प्रवर्तयंस् तिष्ठतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -90,6 +101,7 @@ He exists enabling, by His Maya (power), 'all beings who are mounted, as it were
 **भ्रामयन्** = भ्रमयन्न् इत्य् अर्थः।  
 तत्र प्रवृत्ति-हेतुतया मोहनम् अन्तर्-नीतं, न तु शाब्दम् इत्याह -- **प्रवर्तयन्न्** इति।
 </details>
+</details>
 
 पूर्वम् अप्य् एतद् उक्तम् --  
 
@@ -108,6 +120,8 @@ He exists enabling, by His Maya (power), 'all beings who are mounted, as it were
 
 इत्यादिका।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It was already expressed in 'And I am seated in the hearts of all. From Me are memory, knowledge and their removal also'
@@ -123,12 +137,16 @@ It was already expressed in 'And I am seated in the hearts of all. From Me are m
 
 इति।
 </details>
+</details>
 
 एतन्-माया-निवृत्ति-हेतुम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 He now explains the way to get rid of the Maya:
+</details>
 </details>
 </details>
 

@@ -6,13 +6,18 @@ title = "55 भक्त्या मामभिजानाति"
 
 ॥18.55॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **तत्-फलम् आहे**ति -- अव्यवहितं व्यवहितं चेति शेषः।
 </details>
+</details>
 
 स्वरूपतः स्वभावतश् च **यो** ऽहं गुणतो विभूतितो ऽपि **यावांश् चा**हं  
 तं **माम्** एवं-रूपया **भक्त्या तत्त्वतो** ऽ**भिजानाति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -30,8 +35,11 @@ Through such devotion, he knows 'who I am,' i.e., knows My own essence and My na
 **यावान् यश् चे**त्य् अनयोर् व्युत्क्रमेण व्याख्यानं बुद्ध्यारोह-क्रम-प्रदर्शनार्थम्।  
 **तत्त्वतः** इत्य् अस्य **यावान् यश् चे**त्य् अत्रानपेक्षणात्, **अभिजानाती**त्य् अत्र संशयादि-व्युदासाय तदपेक्षणाच् च **तत्त्वतो ऽभिजानाती**ति योजितम्।
 </details>
+</details>
 
 **मां तत्त्वतो ज्ञात्वा तदनन्तरं** तत्त्व-ज्ञानानन्तरं **ततो** भक्तितो **मां विशते** प्रविशति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,8 +54,11 @@ Knowing Me truly, he rises to a higher level than this Bhakti, and aciring knowl
 यथावज्-ज्ञानम् अपि काष्ठा-प्राप्त-भक्तेः।  
 अन्योन्याश्रयणं च भक्तेः पूर्व-भेदात् परिहृतम्।
 </details>
+</details>
 
 तत्त्वतः स्वरूप-स्वभाव-गुण-विभूति-दर्शनोत्तर-काल-भाविन्या ऽनवधिकातिशय-भक्त्या मां प्राप्नोतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -59,12 +70,15 @@ The meaning is that he attains Me by means of infinite and unsurpassed Bhakti wh
 सैव तु तथा-विधावस्था साक्षान् मोक्ष-साधनम् इत्याह -- **तत्त्वत** इत्यादिना।  
 दर्शन-शब्देनानुभाषणात् **तत्त्वतो ऽभिजानाती**त्य् अस्य साक्षात्कार-परत्वं व्यञ्जितम्।
 </details>
+</details>
 
 अत्र **तत** इति प्राप्ति-हेतुतया निर्दिष्टा भक्तिर् एवाभिधीयते,  
 
 > **भक्त्या त्व् अनन्यया शक्यः** (गीता 11।54)  
 
 इति तस्या एव तत्त्वतः प्रवेश-हेतुताभिधानात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -80,13 +94,17 @@ Here the term 'Tatah' (through) denotes that devotion is the cause of attainment
 प्राग्-उक्तं हेतुम् आह -- **भक्त्या त्व् अनन्यये**ति।  
 अयम् अभिप्रायः -- उपक्रम-न्यायात् पूर्वं प्रबलं; स्पष्टास्पष्टयोश् च स्पष्टानुसारेणान्यद् गमयितव्यम् -- इति।
 </details>
+</details>
 
 एवं वर्णाश्रमोचित-नित्य-नैमित्तिक-कर्मणां परित्यक्त-फलादिकानां परम-पुरुषाराधन-रूपेणानुष्ठितानां विपाक उक्तः।  
 इदानीं काम्यानाम् अपि कर्मणाम् उक्तेनैव प्रकारेणानुष्ठीयमानानां स एव विपाक इत्याह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In this way, the crowning development has been told starting from the disinterested performance of periodical and occasional rites suitable for the various stations and stages of life, which are to be performed to propitiate the Supreme Person. Sri Krsna now explains that even for actions meant for attaining desired objects (Kamya-karmas) the crowning stage is the same as for these described above, provided they too are done not for fulfilling one's desires but as offerings to propitiate the Supreme Person.
+</details>
 </details>
 </details>
 

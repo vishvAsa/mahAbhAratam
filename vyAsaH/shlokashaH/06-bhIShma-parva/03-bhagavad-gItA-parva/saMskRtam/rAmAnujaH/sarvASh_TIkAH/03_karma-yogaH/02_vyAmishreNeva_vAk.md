@@ -2,21 +2,34 @@
 title = "02 व्यामिश्रेणेव वाक्येन"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.2॥ उक्तम् अर्थं हेतूकुर्वन् द्वितीय-श्लोकार्थम् आह अत इति।
 </details>
+</details>
 
 ॥3.2॥ अतो **व्यामिश्रवाक्येन** मां  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 अचेतनाया बुद्धेर् मोहनस्यौपचारिकत्वान् "माम्" इत्य् उक्तम्।
 </details>
+</details>
 
-**मोहयसीव** इति **मे** प्रतिभाति  
+**मोहयसीवेति** **मे** प्रतिभाति  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+3.2 Conseqently, it appears to me as if 'you confuse me with statements that seem to contradict each other.'
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -24,11 +37,19 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 एतेन कारुणिकत्वात् त्वं तावन् न मोहयसि,  
 अहं तु मन्दो मुह्यामीत्य् उक्तं भवति।  
 </details>
+</details>
 
 
 तथा ह्य् आत्मावलोकन-साधन-भूतायाः सर्वेन्द्रिय-व्यापारोपरति-रूपाया ज्ञान-निष्ठायास्  
 तद्-विपर्यय-रूपं कर्म साधनं  
 तद् एव कुर्व् इति वाक्यं विरुद्धं व्यामिश्रम् एव।+++(5)+++  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+For, firm devotion to knowledge which forms the means for the vision of the self and which is of the nature of stopping the operations of the senses on the one hand, and on the other exhortation to action which is of a nature opposite to it, i.e., knowledge, as a means to the same vision of that Atman - these statements are contradictory and confusing.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -37,9 +58,12 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 तद्-विरुद्धं च कथं तद्-अर्थिना कर्तव्यम्  
 इति व्याहति-द्वयम् इहाभिप्रेतम्।  
 </details>
+</details>
 
 
 तस्माद् एकम् अमिश्ररूपं वाक्यं वद  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -52,11 +76,19 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 **वाक्य**-शब्दस्य चैतच्-छ्लोक-गतस्य विशेष्य-समर्पकत्वौचित्याद्  
 इत्य् अभिप्रेत्योक्तम्, अमिश्र-रूपं वाक्यम् इति। 
 </details>
+</details>
 
 
 **येन** वाक्येन  
 **अहम्** अनुष्ठेयरूपं **निश्चित्य**  
 आत्मनः **श्रेयः** प्राप्नुयाम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Therefore tell me clearly the path following which I can take a determined course and win the Supreme Being.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -70,15 +102,6 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 निश्चय-सापेक्षं सन्दिग्ध-विषयम् आह — अनुष्ठेय-रूपम् इति।
 </details>
 </details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-3.2 Conseqently, it appears to me as if 'you confuse me with statements that seem to contradict each other.' For, firm devotion to knowledge which forms the means for the vision of the self and which is of the nature of stopping the operations of the senses on the one hand, and on the other exhortation to action which is of a nature opposite to it, i.e., knowledge, as a means to the same vision of that Atman - these statements are contradictory and confusing. Therefore tell me clearly the path following which I can take a determined course and win the Supreme Being.
 </details>
 
 <details><summary>Govindacharya</summary>

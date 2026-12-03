@@ -7,6 +7,8 @@ title = "14 सर्वमेतदृतम् मन्ये"
 ॥10.14॥ अतः **सर्वम् एतद्** यथावस्थित-वस्तु-कथनं **मन्ये**, न प्रशंसाद्य्-अभिप्रायम् —  
 यन् मां प्रत्य् अनन्य-साधारणम् अनवधिकातिशयं स्वाभाविकं तवैश्वर्यं कल्याण-गुण-गणानन्त्यं च वदसि।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, I deem all this to be a statement of facts as they are in reality, and not merely an exaggeration - all this which You tell me of Your sovereign glory and infinite auspicious attributes which are unie, unbounded, unsurpassed and natural.
@@ -25,9 +27,12 @@ Therefore, I deem all this to be a statement of facts as they are in reality, an
 **अनन्य-साधारणम् अनवधिकातिशयम्** इति विशेषणाभ्यां समाधिक-राहित्यम्;  
 **स्वाभाविकम्** इत्य् अनन्याधीनत्वं विवक्षितम्।
 </details>
+</details>
 
 अतो भगवन् निरतिशय-ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजसां निधे,  
 **ते व्यक्तिं** व्यञ्जन-प्रकारं न हि परिमित-ज्ञाना **देवा दानवाश्** च **विदुः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,6 +55,7 @@ Therefore, O Lord, O Treasure of unsurpassed knowledge, power, strength, soverei
 इत्य् अयम् अर्थो ऽपेक्षितत्वात् स्वीकार्य इत्य् अभिप्रायेणाह -- **व्यञ्जन-प्रकारम्** इति।  
 "अक्षर-क्षरयोर् व्यक्तिम् इच्छाम्य् अरि-निषूदन। उपलब्धुम्" इतिवत्।  
 **परिमित-ज्ञाना** इति शब्द-तात्पर्योक्तिः।
+</details>
 </details>
 </details>
 

@@ -6,6 +6,8 @@ title = "36 द्यूतञ् छलयतामस्मि"
 
 ॥10.36॥ छलं कुर्वतां छलास्पदेष्व् अक्षादि-लक्षणं **द्यूतम्** अहम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of those who practise fraud with a view to defeat each other, I am gambling such a dice-play etc.,
@@ -23,8 +25,11 @@ Of those who practise fraud with a view to defeat each other, I am gambling such
 यद् वा निर्जीव-मात्र-ग्रहणायाक्षादि-लक्षणम् इत्य् उक्तम्।  
 तस्य चातिशयितत्वम् अनायासेन धर्माविरोधेनाभ्युपगमाद् एव समस्त-धन-हरणादेः शक्यत्वात्।
 </details>
+</details>
 
 जेतॄणां **जयो** ऽस्मि; व्यवसायिनां **व्यवसायो** ऽस्मि;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,8 +40,11 @@ I am the victory of those who achieve victory. I am the effort of those who make
 
 तेजस्वि-सत्त्ववच्-छब्दयोः पूर्वोत्तरयोस् तेजस्-सत्त्वाभ्याम् अवरुद्धत्वात् तत्र जय-व्यवसाय-शब्दयोर् अन्वयानौचित्यात् तद्-उचितौ जेतृ-व्यवसायि-शब्दौ पूर्वापर-च्छाययार्थाक्षिप्ताव् इत्य् अभिप्रायेण **जेतॄणां व्यवसायिनाम्** इति चोक्तम्।
 </details>
+</details>
 
 सत्त्ववतां सत्त्वं **महा-मनस्त्वम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,6 +55,7 @@ I am the magnanimity of those who possess magnanimity of mind.
 
 "द्रव्यासु-व्यवसायेषु सत्त्वम् अस्त्री तु जन्तुषु" \[अमरः 3।3।212\] इत्यादिभिः सत्त्व-शब्दस्यानेकार्थ-सिद्धेर् व्यवसायस्य चोक्तत्वात् सत्त्ववच्-छब्द-प्रसिद्ध्य्-अनुरोधेनार्थ-विशेषं दर्शयति -- **सत्त्वं महा-मनस्त्वम्** इति।  
 एतेन पराभिभव-सामर्थ्यादि-लक्षणात् तेजसो ऽपि सत्त्वस्यात्र भेद उक्तः।
+</details>
 </details>
 </details>
 

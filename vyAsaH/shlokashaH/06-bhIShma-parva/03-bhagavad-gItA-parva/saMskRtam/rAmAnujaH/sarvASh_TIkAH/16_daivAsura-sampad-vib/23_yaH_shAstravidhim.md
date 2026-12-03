@@ -6,12 +6,17 @@ title = "23 यः शास्त्रविधिमुत्सृज्य"
 
 ॥16.23॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥16.23॥ आसुर-स्वभावेषु मूलतया प्रधान-भूतास् त्रय उक्ताः; तेभ्यो ऽपि प्रधानतमः परिहार्यो हेतुर् अनन्तरम् उच्यत इत्याह -- **शास्त्रानादर** इति।
 </details>
+</details>
 
 **शास्त्रं** वेदाः, **विधिर्** अनुशासनम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -23,8 +28,11 @@ Here Sastra means Vedas. Vidhi stands for injunction.
 सर्वावस्थ-समस्त-पुरुष-हितानुशासनाच् छास्त्र-शब्दो वेदेष्व् एव प्रथमं प्राप्तः; तद्-अनुबन्धाद् अन्येष्व् इत्य् अभिप्रायेणाऽऽह -- **शास्त्रं वेदा** इति।  
 विधायक-वाक्यस्य शास्त्र-शब्देनोपात्तत्वात् तद्-व्यापारो ऽत्र विधि-शब्द-विवक्षित इत्याह -- **विधिर् अनुशासनम्** इति।
 </details>
+</details>
 
 वेदाख्यं मद्-अनुशासनम् **उत्सृज्य यः काम-कारतो वर्तते** -- स्वच्छन्दानुगुण-मार्गेण वर्तते;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,8 +54,11 @@ He who abandons My injunction called Vedas and acts under the influence of desir
 शास्त्र-प्रतिपक्ष-भूतः काम-कारो ऽत्र न शास्त्रीय-वैकल्पिकादि-विषय इत्य् अभिप्रायेणाऽऽह -- **स्वच्छन्दानुगुण-मार्गेति**।  
 "अथ केन प्रयुक्तो ऽयं" [3।36], "काम एष क्रोध एषः" [3।37] इत्याद्य्-उक्त-काम-प्रयुक्तेत्य् उक्तं भवति।
 </details>
+</details>
 
 **न स सिद्धिम् अवाप्नोति** -- न काम् अप्य् आमुष्मिकीं सिद्धिम् अवाप्नोति। **न सुखम्** ऐहिकम् अपि किञ्चिद् अवाप्नोति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -70,8 +81,11 @@ does not attain perfection, He does not reach any Siddhi in the next world, nor 
 
 इति।
 </details>
+</details>
 
 **न परां गतिं** -- कुतः परां गतिं प्राप्नोतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -81,6 +95,7 @@ let alone the attainment of the supreme state. It is not possible for him to do 
 <details><summary>वेङ्कटनाथः</summary>
 
 कैमुत्य-प्रदर्शनायात्रान्य-सुख-समभिव्याहार इत्याह -- **कुतः परां गतिम्** इति।
+</details>
 </details>
 </details>
 

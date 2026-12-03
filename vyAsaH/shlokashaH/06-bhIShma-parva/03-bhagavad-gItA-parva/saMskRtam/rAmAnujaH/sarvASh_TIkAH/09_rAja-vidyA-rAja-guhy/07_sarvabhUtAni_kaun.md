@@ -6,13 +6,18 @@ title = "07 सर्वभूतानि कौन्तेय"
 
 ॥9.7॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अ-प्रस्तुत-सृष्टि-प्रलयाभिधानस्य सङ्गतिम् आह -- **सकलेति**।  
 "प्रवृत्तिश् चे"त्य् अर्थ-सिद्धोक्तिः।
 </details>
+</details>
 
 स्थावर-जङ्गमात्मकानि **सर्वाणि भूतानि मामिकां** मच्-छरीर-भूतां **प्रकृतिं** तमः-शब्द-वाच्यां नाम-रूप-विभागानर्हां **कल्प-क्षये** चतुर्-मुखावसान-समये मत्-सङ्कल्पाद् **यान्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,8 +45,11 @@ All the mobile and immobile entities enter into My Prakrti at the end of a cycle
 मदीयां प्रकृतिं यापयामीत्य् अभिप्रायः।  
 तदाह -- **मत्-सङ्कल्पाद् यान्तीति**।
 </details>
+</details>
 
 **तानि** एव भूतानि **कल्पादौ पुनर् विसृजाम्य् अहम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,6 +66,7 @@ I again send forth the very same beings at the beginning of a cycle.
 इतिवत्।  
 यथा कुन्ती-शरीरात् तवोत्पत्तिस् त्वया ऽनुपलब्धाऽप्य् आप्त-वाक्याद् दृढ-प्रतिपन्ना; तथा मच्-छरीरात् प्रपञ्चस्योत्पत्तिं ममैव वाक्याद् अभ्युपगच्छेति **कौन्तेय** इत्य् अस्य भावः।
 </details>
+</details>
 
 यथाह मनुः --
 
@@ -65,6 +74,8 @@ I again send forth the very same beings at the beginning of a cycle.
 > सो ऽभिध्याय शरीरात् स्वात् (मनु॰ 1।8)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,6 +86,7 @@ Manu declares accordingly: 'This universe became Tamas ৷৷. by an act of will
 
 **मच्-छरीर-भूतां ... तमश्-शब्द-वाच्याम्** इति स्वोक्तम् अर्थं भेषजायमान-यत्-किञ्चनोक्तेर् मनोर् वचनेन संवादयति -- **यथाहेति**।  
 **आसीद् इदम्** इत्यादिकायां सप्त-श्लोक्यां नारायणस्यैव परम-कारणत्वं ब्रह्मादेर् अशेषस्य तद्-विसृष्टत्वं च सुव्यक्तम् उक्तम् अनुसन्धेयम्।
+</details>
 </details>
 
 श्रुतिर् अपि --
@@ -88,6 +100,8 @@ Manu declares accordingly: 'This universe became Tamas ৷৷. by an act of will
 
 इति च।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyakta merges into Aksara, the Aksara into Tamas' (Ibid., 2); and also 'There was Tamas; the intelligence was concealed by Tamas' (Tai. Br., 1.8.9).
@@ -96,6 +110,7 @@ The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyak
 <details><summary>वेङ्कटनाथः</summary>
 
 कारणावस्थस्याप्य् अचिद्-द्रव्यस्य परमात्म-शरीरतया ऽत्यन्त-भिन्नत्वे तमश्-शब्द-वाच्यत्वादौ च मनोर् उपबृंहणीयां श्रुतिं दर्शयति -- **श्रुतिर् अपीति**।
+</details>
 </details>
 </details>
 

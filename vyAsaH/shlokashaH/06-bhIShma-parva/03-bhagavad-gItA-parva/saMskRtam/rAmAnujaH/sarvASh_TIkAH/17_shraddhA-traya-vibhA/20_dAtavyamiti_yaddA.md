@@ -6,6 +6,8 @@ title = "20 दातव्यमिति यद्दानम्"
 
 ॥17.20॥ फलाभिसन्धि-रहितं **दातव्यम् इति देशे काले पात्रे चानुपकारिणे यद् दानं दीयते, तद् दानं सात्त्विकं स्मृतम्।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Gifts given without thought of return of favours and with the feelings, 'These gifts must be given,' at the proper places and time to a worthy person who makes no return - such gifts are said to be Sattvika.
@@ -26,6 +28,7 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 > यस्य वृत्तम् इमे चोक्ते तद् धि पात्रं प्रचक्षते \[या.स्मृ. 1।200\]  
 
 इत्यादिभिर् विवक्षितम्।
+</details>
 </details>
 </details>
 

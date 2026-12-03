@@ -6,6 +6,8 @@ title = "19 मूढग्राहेणात्मनो"
 
 ॥17.19॥ मूढाः -- अविवेकिनः,  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Deluded persons are those who lack correct understanding.
@@ -15,8 +17,11 @@ Deluded persons are those who lack correct understanding.
 
 अहित-प्रवृत्ति-हेतु-भूत-मूढत्वम् अहितेष्व् एव हितत्व-भ्रम इत्य् अभिप्रायेणाऽऽह -- **अविवेकिन** इति।
 </details>
+</details>
 
 **मूढ-ग्राहेण** मूढैः कृतेनाभिनिवेशेन आत्मनः शक्त्यादिकम् अपरीक्ष्य आत्म-**पीडया यत् तपः क्रियते, परस्योत्सादनार्थं** च यत् तपः क्रियते, तत् **तामसम् उदाहृतम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -41,6 +46,7 @@ That austerity which is practised from deluded notion, viz., from the obstinate 
 
 > देशं कालं तथाऽऽत्मानं द्रव्याद्रव्यं प्रयोजनम्।  
 > उपपत्तिम् अवस्थां च ज्ञात्वा शौचं समाचरेत् इत्यादि।
+</details>
 </details>
 </details>
 

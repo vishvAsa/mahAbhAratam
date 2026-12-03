@@ -6,6 +6,8 @@ title = "19 श्री भगवानुवाच"
 
 ॥10.19॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवम् अतृप्त्या पृच्छन्तम् अर्जुनं प्रत्य् अति-प्रसन्नो भगवान्  
@@ -15,19 +17,25 @@ title = "19 श्री भगवानुवाच"
 
 **ते** अनसूयत्व-प्रीयमाणत्वातृप्तत्वादि-गुण-पूर्णायेति भावः।
 </details>
+</details>
 
 
 श्रीभगवान् उवाच --  
 हे **कुरुश्रेष्ठ** मदीयाः कल्याणीर् **विभूतीः प्राधान्यतस् ते कथयिष्यामि।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Lord said O Arjuna, I shall tell you My auspicious manifestations - those that are prominent among these.
+</details>
 </details>
 
 
 प्राधान्य-शब्देनोत्कर्षो विवक्षितः;  
 "पुरोधसां च मुख्यं माम्" (गीता 10।24) इति हि वक्ष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -43,10 +51,13 @@ The term 'Pradhanya' connotes pre-eminence. For it will be said, 'Know Me to be 
 
 तस्यैव विवक्षितत्वं वक्ष्यमाणेन संवादयति -- **पुरोधसाम्** इति।
 </details>
+</details>
 
 
 जगत्य् उत्कृष्टाः काश्चन विभूतीर् वक्ष्यामि;  
 विस्तरेण वक्तुं श्रोतुं च न शक्यते; तासाम् आनन्त्यात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -65,6 +76,7 @@ I shall declare to you those that are prominent in the world. For it would not b
 नेदं वक्तृ-श्रोत्रोर् असामर्थ्य-निबन्धनम् इत्याह -- **तासाम् आनन्त्याद्** इति।  
 तद् एतद् उक्तं **नास्त्य् अन्त** इति।
 </details>
+</details>
 
 
 विभूतित्वं नाम नियाम्यत्वम्;  
@@ -74,6 +86,8 @@ I shall declare to you those that are prominent in the world. For it would not b
 
 इति प्रतिपादनात्।  
 तथा तत्र योग-शब्द-निर्दिष्टं स्रष्टृत्वादिकं विभूति-शब्द-निर्दिष्टं तत्-प्रवर्त्यत्वम् इति ह्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -109,6 +123,7 @@ of all beings. Similarly it has been stated there that 'being the creator etc.,'
 "विस्तरेणात्मनो योगं विभूतिं च" \[10।18\] इत्य् अत्र तु "याभिर् विभूतिभिः" \[10।16\] इति तत्-पूर्व-प्रश्न-वाक्यस्थ-विभूति-शब्दैकार्थ्य-स्वारस्यान् नियमनार्थतोक्ता।  
 अतः प्रश्नोत्तर-पदयोर् ईषद्-वैरूप्यं सह्यम्।
 </details>
+</details>
 
 
 पुनश् च --
@@ -120,9 +135,12 @@ of all beings. Similarly it has been stated there that 'being the creator etc.,'
 तत्र सर्व-भूतानां प्रवर्तन-रूपं नियमनम् आत्मतयावस्थाय इतीमम् अर्थं  
 योग-शब्द-निर्दिष्टं सर्वस्य स्रष्टृत्वं पालयितृत्वं संहर्तृत्वं चेति सुस्पष्टम् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Again it is stated: 'I am the origin of all; from me proceed everything; thinking thus, the wise worship Me with all devotion' (10.8). Sri Krsna clearly declares that he rules over all creatures by actuating them from within as their Self. He also declares His being the creator, sustainer and destroyer of everything, as connected by the term Yoga.
+</details>
 </details>
 </details>
 

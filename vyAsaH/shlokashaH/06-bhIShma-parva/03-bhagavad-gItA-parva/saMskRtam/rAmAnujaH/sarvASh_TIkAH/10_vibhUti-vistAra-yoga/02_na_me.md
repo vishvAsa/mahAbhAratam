@@ -6,13 +6,18 @@ title = "02 न मे"
 
 ॥10.2॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.2॥ वक्ष्यमाणस्य ज्ञानस्याति-दुर्लभत्वम् आदरणीयतरत्वायोच्यते -- **न मे विदुः** इति श्लोकेन।
 </details>
+</details>
 
 **सुरगणा महर्षयश्** चातीन्द्रियार्थ-दर्शिनो ऽधिकतर-ज्ञाना अपि **मे प्रभवं** प्रभावं **न विदुः;**  
 मम नाम-कर्म-स्वरूप-स्वभावादिकं न जानन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,9 +44,12 @@ However supernatural the vision and however great the knowledge of the host of t
 
 प्रभावं विविच्याह -- **मम नामेति**।
 </details>
+</details>
 
 यतस् तेषां **देवानां महर्षीणां च सर्वशो** ऽहम् आदिः;  
 तेषां स्वरूपस्य ज्ञान-शक्त्यादेश् चाहम् एवादिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -55,9 +63,12 @@ for the reason that I am the source in every way of these gods and great seers. 
 **सर्वशः** इति न देवानां कात्स्न्र्य-मात्रं विवक्षितम्, तस्य बहुवचनासङ्कोचाद् अपि सिद्धेः;  
 अतस् तद्-अभिप्रेतं व्यञ्जयति -- **तेषां स्वरूपस्येत्यादिना**।
 </details>
+</details>
 
 तेषां देवत्व-देवर्षित्वादि-हेतु-भूत-पुण्यानुगुणं मया दत्तं ज्ञानं परिमितम्;  
 अतस् ते परिमित-ज्ञाना मत्-स्वरूपादिकं यथावन् न जानन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -84,12 +95,16 @@ The knowledge given to them by Me according to their meritorious deeds constitut
 
 इत्यादि-स्मृतिश् च द्रष्टव्या।
 </details>
+</details>
 
 तद् एतद् देवाद्य्-अचिन्त्य-स्वरूप-याथात्म्य-विषय-ज्ञानं भक्त्य्-उत्पत्ति-विरोधि-पाप-विमोचनोपायम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna proceeds to explain that knowledge about His real nature, which is beyond the grasp of gods etc., and which is the means for release from the evil that stands in the way of the rise of devotion.
+</details>
 </details>
 </details>
 

@@ -10,6 +10,8 @@ title = "06 महाभूतान्यहङ्कारो"
 बुद्धिर् महान्;  
 अव्यक्तं प्रकृतिः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The 'great elements, the Ahankara, the Buddhi and the Avyakta' are substances that originate the Ksetra. The 'great elements' are the earth, water, fire, air and ether. The 'Ahankara' here means Bhutadi (primeval element). The 'Buddhi' is called Mahat; the 'Avyakta' is known as the Prakrti.
@@ -32,6 +34,7 @@ The 'great elements, the Ahankara, the Buddhi and the Avyakta' are substances th
 अव्यक्त-शब्दस्य "अव्यक्तम् अक्षरे (वि) लीयते" \[सुबालो.2\] इत्य् उक्ताव्यक्त-परत्वे  
 तत्-कारणम् अपि वक्तव्यं स्याद् इत्य् अभिप्रयन्स् तद् व्याचष्टे -- **अव्यक्तं प्रकृतिर्** इति।
 </details>
+</details>
 
 **इन्द्रियाणि दशैकं च पञ्च चेन्द्रिय-गोचराः** इति क्षेत्राश्रितानि तत्त्वानि;  
 श्रोत्र-त्वक्-चक्षुर्-जिह्वा-घ्राणानि पञ्च ज्ञानेन्द्रियाणि;  
@@ -39,6 +42,8 @@ The 'great elements, the Ahankara, the Buddhi and the Avyakta' are substances th
 तानि दश;  
 एकम् इति मनः।  
 इन्द्रिय-गोचराश् च पञ्च शब्द-स्पर्श-रूप-रस-गन्धाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -60,6 +65,7 @@ The 'ten senses and the one' and the five objects of senses are principles depen
 > एकादशं मनश् चात्र \[वि.पु.1।2।48;49\]  
 
 इति पराशरोक्त्य्-अनुसारेण तानि इन्द्रियार्थांश् च विशेषतः कथयति -- **श्रोत्र-त्वग्** इत्यादिना।
+</details>
 </details>
 </details>
 

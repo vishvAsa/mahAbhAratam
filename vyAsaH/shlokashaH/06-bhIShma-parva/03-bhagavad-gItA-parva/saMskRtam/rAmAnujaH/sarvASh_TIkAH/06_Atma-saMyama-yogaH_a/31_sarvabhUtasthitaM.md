@@ -6,6 +6,8 @@ title = "31 सर्वभूतस्थितं यो"
 
 ॥6.31॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.31॥ तृतीयां विपाक-दशाम् आहेत्य् आह -- **तत** इति।  
@@ -17,9 +19,12 @@ title = "31 सर्वभूतस्थितं यो"
 **यो भजति** ⋯ **स सर्वथा वर्तमानो ऽपि** इत्य् अनेन काल-भेदः सिद्धः।  
 न च समाधि-दशायाम् एव यथा-तथा-वर्तमानत्वम् उपपद्यते।
 </details>
+</details>
 
 योग-दशायां **सर्व-भूत-स्थितं माम्** असङ्कुचित-ज्ञानैकाकारतया **एकत्वम् आस्थितः**  
 प्राकृत-भेद-परित्यागेन सुदृढं **यो भजते,**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -49,9 +54,12 @@ The Yogin who, fixed in the state of Yoga in oneness because he has the same for
 ततश् च व्युत्थान-काले ऽपि तथा-विधानुसन्धान-प्रवाह-हेतु-भूत--संस्कार-प्राबल्यं सूचितम्।  
 **मां भजति** -- मत्-समात्मावलोकनम् अपि हि मद्-भजनम् इत्य् अभिप्रायः।
 </details>
+</details>
 
 **स योगी** व्युत्थान-काले **ऽपि** यथा तथा **वर्तमानः**  
 स्वात्मानं सर्व-भूतानि च पश्यन् **मयि वर्तते** -- माम् एव पश्यति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -64,8 +72,11 @@ then that Yogin, even while coming out of Yoga, howsoever he may live, views Me 
 **मयि वर्तते** इत्य् अस्य परमात्मनि स्थितिर् नार्थः, तस्य योग्ययोगि-साधारणत्वात्।  
 अतो वृत्तिर् अत्र बुद्धि-वृत्तिर् इत्य् अभिप्रायेणाह -- **माम् एव पश्यतीति**।
 </details>
+</details>
 
 स्वात्मनि सर्व-भूतेषु च सर्वदा मत्-साम्यम् एव पश्यतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -78,12 +89,16 @@ The meaning is that he views his similarity to Myself in his own self and in the
 व्युत्थान-काले स्वात्म-साक्षात्काराभावे ऽपि  
 विशद-परोक्षानुसन्धाने परेषाम् अपि तथात्व-सिद्धेः फलितत्वोक्तिर् इयम्।
 </details>
+</details>
 
 ततो ऽपि काष्ठाम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna proceeds to speak of the maturest stage beyond this:
+</details>
 </details>
 </details>
 

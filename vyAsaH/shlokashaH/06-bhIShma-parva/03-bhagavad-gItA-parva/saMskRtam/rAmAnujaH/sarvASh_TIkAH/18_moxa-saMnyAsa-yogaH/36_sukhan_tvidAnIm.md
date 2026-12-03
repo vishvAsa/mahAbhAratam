@@ -6,6 +6,8 @@ title = "36 सुखन् त्विदानीम्"
 
 ॥18.36॥ पूर्वोक्ताः सर्वे ज्ञान-कर्म-कर्त्रादयो यच्-छेष-भूताः, तच् च सुखं गुणतस् **त्रिविधम् इदानीं शृणु**।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, hear about the pleasure to which the knowledge, action, agent etc., already mentioned are all subservient and which is threefold according to the Gunas.
@@ -20,9 +22,12 @@ Now, hear about the pleasure to which the knowledge, action, agent etc., already
 
 **इदानीम्** इति -- साधन-भेदस्योक्तस्य साध्य-भेदाकाङ्क्षावसर इत्य् अर्थः।
 </details>
+</details>
 
 यस्मिन् सुखे चिर-कालाभ्यासात् क्रमेण निरतिशयां रतिं प्राप्नोति, **दुःखान्तं च निगच्छति** --  
 निखिलस्य सांसारिकस्य दुःखस्यान्तं निगच्छति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,12 +44,16 @@ Now, hear about the pleasure to which the knowledge, action, agent etc., already
 
 दुःख-शब्दस्यात्र सङ्कोचकाभावात् कृत्स्न-विषयत्वोक्तिः।
 </details>
+</details>
 
 तद् एव विशिनष्टि --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna explains the same:
+</details>
 </details>
 </details>
 

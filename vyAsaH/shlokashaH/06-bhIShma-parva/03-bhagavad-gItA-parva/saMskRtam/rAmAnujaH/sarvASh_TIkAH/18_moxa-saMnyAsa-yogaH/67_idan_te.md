@@ -6,15 +6,20 @@ title = "67 इदन् ते"
 
 ॥18.67॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं स्वोपदेशेन प्रतिष्ठित-तत्त्व-हित-ज्ञानस्यार्जुनस्य  
 कर्तव्य-विशेषोपदेश-व्याजेन सम्प्रदाय-विधि-सिद्ध्यर्थम्  
 अस्मिञ् शास्त्रे ऽनधिकारिणस् तावद् व्यनक्ति -- **इदं त** इति श्लोकेन।
 </details>
+</details>
 
 
 **इदं ते** परमं गुह्यं शास्त्रं मयाऽऽख्यातम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,11 +36,14 @@ I have taught you this most secret doctrine.
 इति श्लोकाद् आकृष्टः;  
 श्लोकस्थस्य तु **ते**-शब्दस्य **त्वयेति** व्याक्रिया।
 </details>
+</details>
 
 
 **अतपस्काया**तप्त-तपसे त्वया **न** वाच्यं,  
 त्वयि वक्तरि मयि चा**भक्ताय कदाचन न** वाच्यं,  
 तप्त-तपसे चाभक्ताय न वाच्यम् इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,10 +66,13 @@ This should not be imparted by you to someone who has not practised austere disc
 **तप्त-तपसे चाभक्तायेति**।  
 प्रत्येक-परिहरणीयत्वाय च नञ्-प्रयोगावृत्तिः।
 </details>
+</details>
 
 
 **न चाशुश्रूषवे** --  
 भक्तायाप्य् अशुश्रूषवे न **वाच्यम्**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -78,11 +89,14 @@ It is also never to be taught to one who has no wish to listen, even though he i
 
 इति श्रुत्या च शुश्रूषा-प्राधान्यम् अवगतम्।
 </details>
+</details>
 
 
 **न च मां यो ऽभ्यसूयति** --  
 मत्-स्वरूपे मदैश्वर्ये मद्-गुणेषु च कथितेषु  
 यो दोषम् आविष्करोति न तस्मै वाच्यम्;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -99,9 +113,12 @@ Nor should it be imparted to one who traduces Me, that is, who - when My nature,
 विषयतो लक्षणतश् चासूयां व्यनक्ति -- **मत्-स्वरूप** इत्यादिना।  
 **माम्** इति स-प्रकार-परामर्श इति भावः।
 </details>
+</details>
 
 
 अ-समान-विभक्ति-निर्देशस् तस्यात्यन्त-परिहरणीयता-ज्ञापनाय।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -124,7 +141,7 @@ The differences of case (from ablative to nominative form) is to teach that the 
 अतो भक्त्यादि-रहिताय न मेधाविने नापि तपस्विने वाच्यम्।  
 सर्व-गुण-योगे ऽपि भगवत्य् अभ्यसूयावते न वाच्यम् इत्य् उक्तं भवति।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

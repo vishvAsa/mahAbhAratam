@@ -6,6 +6,8 @@ title = "04 सर्वयोनिषु कौन्तेय"
 
 ॥14.4॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.4॥ एवम् अनेन श्लोकेन प्राकृत-नैमित्तिक-सृष्ट्योः स्वाधीनत्वम् उक्तम्;  
@@ -13,9 +15,12 @@ title = "04 सर्वयोनिषु कौन्तेय"
 श्लोकयोः पुनरुक्ति-परिहारम् अभिप्रेत्याह -- **कार्यावस्थो ऽपी**ति।  
 नित्य-सर्गावच्छिन्नो ऽपीत्य् अर्थः।
 </details>
+</details>
 
 सर्वासु देव-गन्धर्व-यक्ष-राक्षस-मनुष्य-पशु-मृग-पक्षि-सरीसृपादिषु **योनिषु** तत्तन्-**मूर्तयः** **याः सम्भवन्ति** जायन्ते  
 **तासां ब्रह्म महद् योनिः** कारणं, मया संयोजित-चेतन-वर्गा महदादि-विशेषान्तावस्था प्रकृतिः कारणम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,8 +40,11 @@ In all wombs such as those of gods, Gandharvas, Yaksas, Raksasas, men, animals, 
 कथम् एकस्या मूल-प्रकृतेर् योनित्वम्? इत्य् अत्राह -- **महदादि-विशेषान्तावस्थे**ति।  
 विशेषाः पञ्च-भूतानि।
 </details>
+</details>
 
 **अहं बीज-प्रदः पिता** -- तत्र तत्र च तत्तत्-कर्मानुगुण्येन चेतन-वर्गस्य संयोजकश् चाहम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -55,12 +63,16 @@ I am the sowing father. The meaning is that I am the imbedder of the multiplex o
 **महद् ब्रह्म योनिः** इति पूर्व-श्लोकोक्ता प्रकृतिर् अत्रापि स्व-शब्देनोपात्ता।  
 तत्र गर्भ-शब्द-स्थानीयो बीज-शब्दस् तत्तत्-सृष्ट्य्-अनुगुण-चेतन-वाचीति भावः।
 </details>
+</details>
 
 एवं सर्गादौ प्राचीन-कर्म-वशाद् अचित्-संसर्गेण देवादि-योनिषु जातानां पुनः पुनर् देवादि-भावेन जन्म-हेतुम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, He teaches the cause of continuing births as divinities etc., of those born in this manner at the beginning of a cycle of creation. It is due to the conjunction of these beings with Prakrti, in keeping with their old Karmas:
+</details>
 </details>
 </details>
 

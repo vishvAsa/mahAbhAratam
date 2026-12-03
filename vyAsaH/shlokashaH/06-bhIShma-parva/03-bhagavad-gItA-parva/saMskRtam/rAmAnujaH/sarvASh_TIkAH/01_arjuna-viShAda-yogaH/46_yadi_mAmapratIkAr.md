@@ -2,7 +2,7 @@
 title = "46 यदि मामप्रतीकारमशस्त्रम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.46॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

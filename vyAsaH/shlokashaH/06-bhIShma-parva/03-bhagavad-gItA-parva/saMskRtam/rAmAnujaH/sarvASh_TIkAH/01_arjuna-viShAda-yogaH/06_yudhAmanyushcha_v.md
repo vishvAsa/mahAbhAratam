@@ -2,7 +2,7 @@
 title = "06 युधामन्युश्च विक्रान्त"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>

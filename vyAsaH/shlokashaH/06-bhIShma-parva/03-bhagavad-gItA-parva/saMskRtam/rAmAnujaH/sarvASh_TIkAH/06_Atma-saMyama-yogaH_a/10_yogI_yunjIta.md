@@ -6,12 +6,17 @@ title = "10 योगी युञ्जीत"
 
 ॥6.10॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.10॥ अथाध्याय-प्रधानार्थ-भूत-योगाभ्यास-विधिर् उच्यते -- **योगी युञ्जीत** इत्यादिना।
 </details>
+</details>
 
 **योगी** उक्त-प्रकार-कर्म-योग-निष्ठः **सततम्** अहरहर् योग-काले आत्मानं **युञ्जीत** -- **आत्मानं** युक्तं कुर्वीत, स्व-दर्शन-निष्ठं कुर्वीतेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -28,8 +33,11 @@ The Yogin who is steady in the practice of Karma Yoga, should 'constantly', i.e.
 तत्र "युज समाधौ" इति प्रकृत्यंशस्य विवक्षितं व्यनक्ति -- **स्व-दर्शनेति**।  
 आत्मा ऽत्र मनः स्वात्मा वा।
 </details>
+</details>
 
 **रहसि** जन-वर्जिते निःशब्दे देशे **स्थित एकाकी** तत्रापि न स-द्वितीयः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,8 +54,11 @@ He must remain in a 'solitary place,' i.e., a place devoid of crowd and noise. A
 ततो ऽप्य् अस्यार्थस्यात्यन्तोपकारित्वाद् एवं योजना।  
 एतेन "**रहसि स्थितः एकाकी च** इति विशेषणात् सन्न्यासं कृत्वेत्य् अर्थः" इति शङ्करोक्तं प्रत्युक्तम्।
 </details>
+</details>
 
 तत्रापि **यत-चित्तात्मा** यत-चित्त-मनस्कः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,8 +69,11 @@ He should 'control his thought and mind,' i.e., he should control the activities
 
 आत्म-शब्देन मनसो ऽभिधाने ऽपि तस्यैव चिन्ता-रूप-वृत्त्यपेक्षया तद्-विशिष्टापेक्षया वा चित्त-शब्द इत्य् अभिप्रायेणाह -- **यत-चित्त-मनस्क** इति।
 </details>
+</details>
 
 **निराशीः** आत्म-व्यतिरिक्ते कृत्स्ने वस्तुनि निरपेक्षः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -70,8 +84,11 @@ He must be free from 'desire', i.e., he should not depend on anything except the
 
 आशीश्-शब्दस्यानेकार्थत्वाद् इह निषेध्य-विशेष-व्यक्त्यर्थम् उक्तम् -- **निरपेक्ष** इति।
 </details>
+</details>
 
 **अपरिग्रहः** तद्-व्यतिरिक्ते कस्मिंश्चिद् अपि ममतारहितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -81,6 +98,7 @@ and be without the 'sense of possession,' without the idea of mineness with rega
 <details><summary>वेङ्कटनाथः</summary>
 
 अपरिग्रह-शब्देन बुद्ध्या स्वीकार-पर्यायः परिग्रहो ऽत्र निषिध्यत इत्य् अभिप्रायेणाह -- **ममतारहित** इति।
+</details>
 </details>
 </details>
 

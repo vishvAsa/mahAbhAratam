@@ -7,6 +7,8 @@ title = "16 चतुर्विधा भजन्ते"
 ॥7.16॥ **सुकृतिनः** पुण्य-कर्माणो **मां** शरणम् उपगम्य माम् एव **भजन्ते।**  
 ते च सुकृत-तारतम्येन **चतुर्विधाः** सुकृत-गरीयस्त्वेन प्रतिपत्ति-वैशेष्याद् उत्तरोत्तराधिकतमा भवन्ति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Men of good deeds,' i.e., those who have meritorious Karmas to their credit, and who resort to Me and worship Me alone - they too are divided into four types according to the degrees of their good deeds, each subseent type being better than the preceding, because of the greatness of their good deeds and gradation in respect of their knowledge.
@@ -20,8 +22,11 @@ title = "16 चतुर्विधा भजन्ते"
 तारतम्यं विवृणोति -- **सुकृत-गरीयस्त्वेनेति**।  
 विश्वासादेः साधारणत्वे ऽपि प्रपत्तेर् वैशिष्ट्यं फलेच्छा-भेदात्।
 </details>
+</details>
 
 **आर्त्तः** प्रतिष्ठा-हीनो भ्रष्टैश्वर्यः पुनस् तत्-प्राप्ति-कामः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -33,8 +38,11 @@ title = "16 चतुर्विधा भजन्ते"
 आर्त-शब्दो ऽत्रार्ति-मूल-पूर्व-स्थिति-शैथिल्य-पर इत्य् अभिप्रायेणाह -- **प्रतिष्ठा-हीन** इति।  
 आर्तस्य हि पर-भजनम् आर्ति-निवृत्त्यर्थम् एवेत्य् अभिप्रायेणाह -- **भ्रष्टैश्वर्यः पुनस् तत्-प्राप्ति-काम** इति।
 </details>
+</details>
 
 **अर्थार्थी** अप्राप्तैश्वर्यतया ऐश्वर्य-कामः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,8 +55,11 @@ title = "16 चतुर्विधा भजन्ते"
 आर्तात् तस्य विशेषं दर्शयति -- **अप्राप्तेति**।  
 अर्थ-शब्दो ऽत्रार्थनीय-भोग-विशेष-परः।
 </details>
+</details>
 
 तयोर् मुख-भेद-मात्रम्, ऐश्वर्य-विषयतयैक्याद् एक एवाधिकारः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,10 +72,13 @@ Between them the difference is very little, as both of them seek wealth.
 यदा पुनस् तद्-अवान्तर-भेदेन भेद-कॢप्तिः, तदा भेदान्तरम् अपि वक्तुं शक्यम् इत्य् अत्राह -- **तयोर्** इति।  
 प्रसिद्धेनावान्तर-भेदेन विशेष-व्यपदेश-मात्रम् इति भावः।
 </details>
+</details>
 
 **जिज्ञासुः** प्रकृति-वियुक्तात्म-स्वरूपावाप्तीच्छुर्;  
 "ज्ञानम् एवास्य स्वरूपम्"  
 इति **जिज्ञासुर्** इत्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -91,6 +105,7 @@ Between them the difference is very little, as both of them seek wealth.
 ज्ञानार्थि-वाचके जिज्ञासु-शब्दे कथम् आत्मार्थित्वं व्याक्रियते इत्य् अत्राह -- **ज्ञानम् एवेति**।  
 ज्ञानम् इह शुद्धात्मानुभव-रूपं विवक्षितम् इति भावः।
 </details>
+</details>
 
 **ज्ञानी च** --
 
@@ -100,6 +115,8 @@ Between them the difference is very little, as both of them seek wealth.
 प्रकृति-वियुक्त-केवलात्मन्य् अपर्यवस्यन्  
 भगवन्तं प्रेप्सुर्  
 भगवन्तं परम-प्राप्यं मन्वानः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -114,6 +131,7 @@ Between them the difference is very little, as both of them seek wealth.
 विशिष्ट-ज्ञान-फल-भूतं पुरुषार्थान्तर-परिग्रहम् आह -- **भगवन्तं प्रेप्सुर्** इति।  
 तत्र हेतुम् आह -- **भगवन्तम्** इति।  
 भगवन्तम् एवेत्य् आत्मानुभव-विलम्बाक्षमत्वम् अभिप्रेतम्।
+</details>
 </details>
 </details>
 

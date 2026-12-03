@@ -8,6 +8,8 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 **सर्वस्य** पुरुषस्यान्तःकरणानुरूपा **श्रद्धा भवति**।  
 अन्तःकरणं यादृश-गुण-युक्तं, तद्-विषया श्रद्धा जायत इत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Sattva' means internal organ (i.e., mind). The faith of everyone is according to his internal organ. The meaning is that with whatever Guna his internal organ is conjoined, one's faith corresponds to that Guna (i.e., Guna as object).
@@ -23,8 +25,11 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 आनुरूप्यं विवृणोति -- **अन्तःकरणं यादृश-गुण-युक्तम्** इति।  
 यद्-विषय-रुचि-जनक-वासनोत्तम्भक-सत्त्वादि-युक्तम् इत्य् अर्थः।
 </details>
+</details>
 
 सत्त्व-शब्दः पूर्वोक्तानां देहेन्द्रियादीनां प्रदर्शनार्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,9 +45,12 @@ The term Sattva covers here body, senses etc., already mentioned.
 नापि समुच्चयः -- नैरपेक्ष्य-प्रतीतेर् इत्य् अत्राऽऽह -- **सत्त्व-शब्द** इति।  
 सामग्री-मध्य-पातिषु तत्र-तत्रान्यतम-निर्देशो नानुपपन्न इति भावः।
 </details>
+</details>
 
 **श्रद्धामयो ऽयं पुरुषः;**  
 श्रद्धामयः श्रद्धा-परिणामः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -55,9 +63,12 @@ Man consists of faith, viz., is the product of his faith.
 प्राचुर्याद्य्-अर्थत्वे ऽपि प्रकृतानुपयोगाच्  
 छ्रद्धा-फलान्वय-विवक्षया विकारार्थत्वम् आह -- **श्रद्धा-परिणाम** इति।
 </details>
+</details>
 
 **यो यच्-छ्रद्धः** -- यः पुरुषो यादृश्या श्रद्धया युक्तः,  
 **स एव सः** -- स तादृश-श्रद्धा-परिणामः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -72,9 +83,12 @@ Of whatever faith he is, viz., with whatever faith a man is possessed, that veri
 "आयुर् घृतम्" \[यजुः 2।3।2।2\] इत्यादिवत् कार्य-कारण-भावातिशय-विवक्षया "**स एव सः**" इति निरूढो ऽयम् आरोप इत्याह -- **स तादृश-श्रद्धा-परिणाम** इति।  
 एतेन "**स एव सः**" इत्य् अत्र विधेय-भेदाभावात् पुनरुक्ति-शङ्का ऽपि परिहृता।
 </details>
+</details>
 
 पुण्य-कर्म-विषये श्रद्धायुक्तश् चेत् पुण्य-कर्म-फल-संयुक्तो भवतीति  
 श्रद्धा-प्रधानः फल-संयोग इत्य् उक्तं भवति इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -86,12 +100,16 @@ The purport is this: If the person is associated with faith in auspicious acts h
 पुरुषस्य नित्यत्वाद्, धर्म-भूत-ज्ञान-विकासादेश् चेन्द्रिय-द्वारा व्यवस्थितत्वाद्, देहादेश् चाचित्-परिणाम-विशेषत्वात् किम् अपेक्ष्यस्य श्रद्धा-परिणामत्वोक्तिर् इत्य् अत्राऽऽह -- **पुण्य-कर्मेति**।  
 फल-भेद-बुभुत्सया ह्य् अत्र प्रश्नोदय इति च भावः।
 </details>
+</details>
 
 तद् एव विवृणोति --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna further explains the same subject:
+</details>
 </details>
 </details>
 

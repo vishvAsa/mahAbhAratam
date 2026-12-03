@@ -8,6 +8,8 @@ title = "44 पूर्वाभ्यासेन तेनैव"
 **सः** योग-भ्रष्टो **ह्य् अवशो ऽपि** योग एव **ह्रियते** --  
 प्रसिद्धं ह्य् एतद् योग-माहात्म्यम् इत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This person who has fallen away from Yoga is borne on towards Yoga alone by his previous practice, i.e., by the older practice with regard to Yoga. This power of Yoga is well known.
@@ -21,10 +23,13 @@ This person who has fallen away from Yoga is borne on towards Yoga alone by his 
 प्रसिद्धिश् चादिभरत-विदुर-भीष्मादि-वृत्तान्तेषु द्रष्टव्या।  
 **पार्थ--कुरुनन्दन**-शब्दाभ्याम् उभय-कुल-शुद्ध्यादि-सूचकाभ्याम् अर्जुनस्यापि "**शुचीनां श्रीमताम्**" इत्याद्य् अन्वयः सूचितः।
 </details>
+</details>
 
 अप्रवृत्त-योगो योग-**जिज्ञासुर् अपि** ततश् चलित-मानसः पुनर् अपि ताम् एव जिज्ञासां प्राप्य,  
 कर्म-योगादिकं योगम् अनुष्ठाय  
 **शब्द-ब्रह्मातिवर्तते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,8 +45,11 @@ Even a person, who has not engaged in Yoga but has only been desirous of knowing
 **कर्म-योगादिकं** -- कर्म-योग-ज्ञान-योगाव् इत्य् अर्थः।  
 यद् वा कर्म-योग उपक्रमो यस्यात्म-साक्षात्कार-रूपस्य योगस्य स तथोक्तः।
 </details>
+</details>
 
 **शब्द-ब्रह्म** देव-मनुष्य-पृथिव्य्-अन्तरिक्ष-स्वर्गादि-शब्दाभिलाप-योग्यं ब्रह्म, प्रकृतिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -73,9 +81,12 @@ The Sabda-brahman is the Brahman capable of manifesting as gods, men, earth, sky
 इत्यादि-श्रुतेः।  
 विभक्त-रूपा हि प्रकृतिर् देवादि-शब्दाभिलप्या, तद् एतद् अखिलम् अभिप्रेत्य **देव-मनुष्ये**त्यादिकम् उक्तम्।
 </details>
+</details>
 
 प्रकृति-सम्बन्धाद् विमुक्तो  
 देव-मनुष्यादि-शब्दाभिलापानर्हं _ज्ञानानन्दैकतानम् आत्मानं प्राप्नोती_त्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -96,6 +107,7 @@ The meaning is that having been liberated from the bonds of Prakrti, he attains 
 > ज्ञानानन्द-मयस् त्व् आत्मा शेषो हि परमात्मनः॥ \[पां.रा.\]
 
 इत्यादिकम्।
+</details>
 </details>
 </details>
 

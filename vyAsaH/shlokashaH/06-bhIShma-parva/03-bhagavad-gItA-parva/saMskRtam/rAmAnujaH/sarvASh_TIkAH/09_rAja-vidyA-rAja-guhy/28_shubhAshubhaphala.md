@@ -8,6 +8,8 @@ title = "28 शुभाशुभफलैरेवम्"
 आत्मानं मच्-छेषता-मन्-नियाम्यतैक-रसं कर्म च सर्वं मद्-आराधनम् अनुसन्दधानो  
 लौकिकं वैदिकं च कर्म कुर्वन्
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, eipped with a mind which is firmly set in Yoga, called Sannyasa, considering yourself as one whose delight lies in being a subsidiary (Sesa) to Me and subject to My control and all acts to be My worship, and engaging yourself in secular and Vedic actions with such an attitude,
@@ -22,8 +24,11 @@ Thus, eipped with a mind which is firmly set in Yoga, called Sannyasa, consideri
 **आत्मानम्** इत्यादि तद्-विवरणम्।  
 **लौकिकम्** इत्यादि स्वभावार्थ-प्राप्तयोः सामान्य-रूपम्।
 </details>
+</details>
 
 **शुभाशुभ-फलैर्** अनन्तैः प्राचीन-कर्माख्यैर् **बन्धनैर् मत्-प्राप्ति-विरोधिभिः सर्वैर् मोक्ष्यसे;**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,8 +44,11 @@ you will free yourself from countless bonds, called ancient Karmas, productive o
 एतेनैव शुभ-फलस्यापि कर्मणो ऽतिशयित-फल-प्रतिबन्धकत्वाद् हेयत्वं निर्व्यूढम्।  
 **माम् उपैष्यसि** इत्य् एतत्-सामर्थ्यात् **सर्वैर्** इत्य् उक्तम्।
 </details>
+</details>
 
 तैर् **विमुक्तो माम्** एवोपैष्यसि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -55,12 +63,16 @@ Freed from them, you shall come to Me only.
 यद् वा क्रमेण प्राप्त्या विलम्ब-व्यवच्छेदार्थ एव-कारः।  
 "माम् एवैष्यसि" \[9।34\] इति च वक्ष्यते।
 </details>
+</details>
 
 **ममेमं परमम् अतिलोकं स्वभावं शृणु --**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Listen now, to My supreme nature which transcends the world:
+</details>
 </details>
 </details>
 

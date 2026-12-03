@@ -9,6 +9,8 @@ title = "07 मत्तः परतरम्"
 कारणतया शेषितया चाहं परतरस्,  
 तथा ज्ञान-शक्ति-बलादि-गुण-योगेन चाहम् एव परतरः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 7.7 I am absolutely superior to all in two ways: 1) I am the cause of both the Prakrtis and I am also their controlling master (Sesin). This controllership over inanimate nature is exercised through the animate Prakrti (the Jivas) who form the inner controller (Sesin) of their bodies which are constituted of inanimate nature. 2) I am supreme to all in another sense also - as the possessor of knowledge, power, strength etc., in an infinite degree.
@@ -22,8 +24,11 @@ title = "07 मत्तः परतरम्"
 
 **शेषित्वेनेत्य्** अन्तमर्थ-स्थिति-प्रदर्शनम्; **कारणतया शेषितया चेति** परतरत्व-प्रकार-कथनम् इत्य् अपुनरुक्तिः।
 </details>
+</details>
 
 **मत्तो ऽन्यत्** मद्-व्यतिरिक्तं **किञ्चिद्** ज्ञान-बलादि-गुणान्तर-योगि **परतरं नास्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,8 +49,11 @@ There is no entity other than Me with such attributes of an eal or superior natu
 एवं "**भूमिर् आपः**" \[7।4\] इत्यादिना निरपेक्ष-प्रकृति-परिणाम-वादः, केवल-चेतन-सन्निधि-मात्र-परिणामित्वं, प्रकृति-पुरुषयोर् ईश्वरं प्रत्यशेषत्व-वादश् च निरस्तः।  
 "**मत्तः परतरम्**" इत्य् अनेन तु त्रि-मूर्त्य्-ऐक्य--साम्योत्तीर्ण--व्यक्त्य्-अन्तर--प्रवाहेश्वर-पक्षाः प्रतिक्षिप्ताः।
 </details>
+</details>
 
 सर्वम् इदं **चिद्-अचिद्-वस्तु-जातं कार्यावस्थं कारणावस्थं च मच्-छरीर-भूतं** सूत्रे **मणि-गणवद् आत्मतयावस्थिते** मयि प्रोतम् **आश्रितम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,12 +69,15 @@ The aggregate of all the animate and inanimate things, whether in their causal s
 एकस्यैव सर्वाधारत्वम्, अनुप्रविष्टस्य गूढत्वम्, आधेय-भूत-प्रकृत्याद्य्-अधीन-स्थिति-विरहश् च सूत्र-दृष्टान्त-सिद्धः।  
 प्रोत-शब्देन सूत्रवद् बहिर्-व्याप्त्य्-अभाव-प्रतीति-व्युदासायाह -- **आश्रितम्** इति।
 </details>
+</details>
 
 > यस्य पृथिवी शरीरम् (बृ॰ उ॰ 3।7।3)  
 > यस्यात्मा शरीरम् (बृ॰ उ॰ 3।7।22)  
 > एष सर्व-भूतान्तरात्मापहत-पाप्मा दिव्यो देव एको नारायणः (सु॰ उ॰ 7)  
 
 इत्य् आत्म-शरीर-भावेनावस्थानं च जगद्-ब्रह्मणोर् अन्तर्यामि-ब्राह्मणादिषु सिद्धम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -77,12 +88,16 @@ And it is proved that the universe of inanimate and animate beings exists as the
 
 अत्र सुबालोपनिषद्-वाक्योपादानम् अन्तर्यामिणो नारायणत्व-व्यक्त्य्-अर्थम्, अन्तर्यामि-ब्राह्मणानुक्त-तत्त्वान्तर-सङ्ग्रहार्थं च।
 </details>
+</details>
 
 अतः सर्वस्य परम-पुरुष-शरीरत्वेनात्म-भूत-परम-पुरुष-प्रकारत्वात् सर्व-प्रकारः परम-पुरुष एवावस्थित इति सर्वैः शब्दैस् तस्यैवाभिधानम् इति तत्-तत्-सामानाधिकरण्येनाह -- **रसो ऽहम्** इति चतुर्भिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, as everything constitutes the body of the Supreme Person forming only a mode of His who is their Self, the Supreme Person alone exists, and all things (which we speak of as diversity) are only His modes. Therefore all terms used in common parlance for different things, denote Him only. Sri Krsna shows this by coordinating some important ones among these entities with Himself.
+</details>
 </details>
 </details>
 

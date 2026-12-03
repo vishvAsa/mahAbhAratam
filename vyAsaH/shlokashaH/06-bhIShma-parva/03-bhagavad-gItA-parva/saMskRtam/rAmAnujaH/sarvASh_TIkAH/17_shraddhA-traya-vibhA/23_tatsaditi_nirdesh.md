@@ -6,10 +6,13 @@ title = "23 तत्सदिति निर्देशो"
 
 ॥17.23॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥17.23॥ उक्त-त्रैविध्यवद् उपर्य् अपि त्रैविध्यान्तरोक्तिर् इति शङ्का-व्युदासाय  
 उक्त-समस्त-लक्षण-परतयोत्तरम् अवतारयति -- **एवम्** इत्यादिना।
+</details>
 </details>
 
 **ओं तत् सद् इति त्रिविधः** अयं **निर्देशः** शब्दः **ब्रह्मणः स्मृतः**;  
@@ -18,6 +21,8 @@ title = "23 तत्सदिति निर्देशो"
 वेद-शब्देन वैदिकं कर्मोच्यते --  
 वैदिकं यज्ञादिकम्।  
 यज्ञादिकं कर्म "ओं तत् सद्" इति शब्दान्वितं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -69,9 +74,12 @@ Here Brahman means the Veda. It is the secondary meaning of the expression, espe
 अतो वेदेनोपलक्षणेन वैदिकस्यैवायं त्रिधा निर्देश इति।  
 एतद् एव विवृणोति -- **वैदिकम्** इति।
 </details>
+</details>
 
 ओम् इति शब्दस्यान्वयो वैदिक-कर्माङ्गत्वेन प्रयोगादौ प्रयुज्यमानतया;  
 तत् सद् इति शब्दयोर् अन्वयः पूज्यत्वाय वाचकतया।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -82,9 +90,12 @@ The connection of Om is that it should be invariably used at the commencement of
 
 त्रयाणाम् अन्वय-प्रकारे ऽवान्तर-भेदं वक्ष्यमाणम् उपक्षिपति -- **ओम् इति**।
 </details>
+</details>
 
 **तेन** त्रिविधेन शब्देनान्विता **ब्राह्मणा** वेदान्वयिनस् त्रैवर्णिकाः,  
 **वेदाश् च यज्ञाश् च पुरा विहिताः** -- **पुरा मया** एव निर्मिता इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -97,13 +108,17 @@ The Brahmanas are those who are to preserve Vedic study as also the Vedas and th
 ब्राह्मण-शब्दो ऽत्र ब्रह्म-शब्द-विवक्षित-वेदान्वयात् त्रैवर्णिक-विषयः।  
 "ब्रह्मवादिनाम्" +++(शेषो ऽग्रिम-श्लोके)+++
 </details>
+</details>
 
 त्रयाणाम् ओं तत् सद् इति शब्दानाम् अन्वय-प्रकारो वर्ण्यते।  
 प्रथमम् ओम् इति शब्दस्य अन्वय-प्रकारम् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna elaborates in the next verses the nature of the connection of these syllables with the Vedic rituals, beginning first with Om.
+</details>
 </details>
 </details>
 

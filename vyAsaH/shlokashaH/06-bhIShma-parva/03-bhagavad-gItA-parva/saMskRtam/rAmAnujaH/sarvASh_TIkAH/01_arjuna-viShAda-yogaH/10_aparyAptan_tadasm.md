@@ -2,7 +2,7 @@
 title = "10 अपर्याप्तन् तदस्माकम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>

@@ -6,12 +6,17 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 
 ॥6.6॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एकस्यैवैकं प्रति बन्धुत्वं रिपुत्वं च व्याहतम् इति शङ्का परिह्रियते -- **बन्धुरात्मेति** श्लोकेन।
 </details>
+</details>
 
 **येन** पुरुषेण स्वेनैव स्व-मनो विषयेभ्यो जितं, तन् मनस् **तस्य बन्धुः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -24,8 +29,11 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 मनसो विजयो नाम -- विषयेभ्यो व्यावर्तनम् इत्य् अभिप्रायेणोक्तं -- **विषयेभ्यो विजितम्** इति।  
 बन्धुत्वोपपादनं हि मनसो विजयेनोक्तम्।
 </details>
+</details>
 
 **अनात्मनो** ऽजित-मनसः स्वकीयम् एव मनः स्वस्य **शत्रुवच् छत्रुत्वे वर्तेत**, स्व-निःश्रेयस-विपरीते वर्तेतेत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -42,6 +50,7 @@ In the case of one whose mind is not conered in this way, his own mind, like an 
 सम्प्रतिपन्नो बाह्य-शत्रुर् इह दृष्टान्तितः।  
 शत्रु-कृत्यम् इह शत्रुत्वं विवक्षितम् इत्याह -- **स्व-निश्श्रेयस-विपरीत** इति।
 </details>
+</details>
 
 यथोक्तं भगवता पराशरेणापि --
 
@@ -49,6 +58,8 @@ In the case of one whose mind is not conered in this way, his own mind, like an 
 बन्धाय विषयासङ्गि, मुक्त्यै निर्विषयं मनः॥ (वि॰ पु॰ 6।7।28)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -63,12 +74,16 @@ It has been stated by Bhagavan Parasara also: 'The mind of man is the cause both
 
 इति शङ्कायां कर्म-कर्त्रादि-भेद-व्यपदेशौचित्यात् पूर्वोत्तरानुसन्धानाच् च सिद्धम् एवार्थं संवादेन द्रढयति -- **यथोक्तम्** इति।
 </details>
+</details>
 
 योगारम्भ-योग्यावस्थोच्यते --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 The proper condition for the beginning of Yoga is now taught:
+</details>
 </details>
 </details>
 

@@ -6,15 +6,20 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 
 ॥10.11॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥10.11॥ उक्त-बुद्धियोगोत्पत्ति-प्रतिबन्ध-निरसनं **तेषाम् एव** इति श्लोकेनोच्यत इत्य् अभिप्रायेणाह -- **किञ्चेति**।
+</details>
 </details>
 
 **तेषाम्** एवानुग्रहार्थम् अहम् **आत्मभावस्थस्** तेषां मनो-वृत्तौ विषयतयावस्थितो  
 मदीयान् कल्याण-गुण-गणांश् चाविष्कुर्वन्  
 मद्-विषय-ज्ञानाख्येन **भास्वता दीपेन**  
 ज्ञान-विरोधि-प्राचीन-कर्म-रूपाज्ञानजं मद्-व्यतिरिक्त-विषय-प्रावण्य-रूपं पूर्वाभ्यस्तं **तमो नाशयामि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -55,12 +60,16 @@ To show favour to them alone, abiding in their mental activity, i.e., establishe
 यद्यपि विषय-प्रावण्य-निवृत्ति-पूर्वकं भजनं;  
 तथापि संस्कार-शेषाद् अनुवृत्तं सूक्ष्मं प्रावण्यम् इह भजन-विनाश्यतयोक्तम् इति नान्योन्याश्रयः।
 </details>
+</details>
 
 **एवं सकलेतर-विसजातीयं भगवद्-असाधारणं शृण्वतां निरतिशयानन्द-जनकं कल्याण-गुण-गण-योगं तद्-ऐश्वर्य-विततिं च श्रुत्वा तद्-विस्तारं श्रोतुकामो ऽर्जुन उवाच --**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus having heard of the Lord as having a host of auspicious attributes, and of the extent of His sovereign glories which are unie and different from all others and which generate unsurpassed bliss in listeners, - Arjuna desired to listen to the details about them and said:
+</details>
 </details>
 </details>
 

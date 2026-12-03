@@ -6,6 +6,8 @@ title = "25 लभन्ते"
 
 ॥5.25॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 सम-दर्शित्व-रूप-ज्ञान-विपाक-सिद्ध्य्-अर्थम् अनुष्ठान-प्रकारो हि  
@@ -17,8 +19,11 @@ title = "25 लभन्ते"
 सर्व-भूत-हिते-रतत्वं नाम सम-दर्शित्वेऽत्यन्तान्तरङ्गं साधनम् उपदिश्यते --  
 **लभन्त** इति श्लोकेन।
 </details>
+</details>
 
 **छिन्न-द्वैधाः** शीतोष्णादि-द्वन्द्वैर् विमुक्ताः,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,8 +36,11 @@ title = "25 लभन्ते"
 **शीतोष्णादि-द्वन्द्वैर् विमुक्ता** इति।  
 द्वैध-शब्दस्यात्र संशयाद्य्-अर्थत्वं चानुचितम् इति भावः।
 </details>
+</details>
 
 **यतात्मान** आत्मन्य् एव नियमित-मनसः,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -45,8 +53,11 @@ title = "25 लभन्ते"
 नियमनं च तस्योचित-विषय-व्यवस्थापनम् इत्य् अभिप्रायेणात्मन्य् एव  
 **नियमित-मनस** इत्युक्तम्।
 </details>
+</details>
 
 **सर्व-भूत-हिते रता** आत्मवत् सर्वेषां भूतानां हितेषु निरताः,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -62,8 +73,11 @@ title = "25 लभन्ते"
 **आत्मवद्** इति दृष्टान्तः, **हितेष्व् एवे**त्यवधारणं च।  
 सर्व-शब्दोऽत्र दृष्टान्त-भूतं स्वात्मानम् आत्मान्तरं च सङ्गृह्णातीति भावः।
 </details>
+</details>
 
 **ऋषयो** द्रष्टार आत्मावलोकन-पराः,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,8 +89,11 @@ The sages are seers who are devoted to the vision of the self.
 एवम् अवस्थितस्य परिशुद्धान्योन्य-सदृशात्म-स्वरूप-साक्षात्कार-वत्त्वम्  
 अपि शब्देन विवक्षितम् इति ज्ञापनायाह -- **द्रष्टार** इति।
 </details>
+</details>
 
 य एवम्-भूतास् ते **क्षीणा**शेषात्म-प्राप्ति-विरोधि-**कल्मषा ब्रह्म-निर्वाणं लभन्ते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -91,12 +108,16 @@ Those persons who are like this have all their impurities, which are incompatibl
 
 इति ज्ञानस्य कल्मष-निवर्तकत्वं प्रागेवोक्तम् इह स्मारितम्।
 </details>
+</details>
 
 उक्त-गुणानां ब्रह्मात्यन्त-सुलभम् इत्याह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 For those possessing the characteristics mentioned above, Sri Krsna now teaches that the Brahman is easy to attain.
+</details>
 </details>
 </details>
 

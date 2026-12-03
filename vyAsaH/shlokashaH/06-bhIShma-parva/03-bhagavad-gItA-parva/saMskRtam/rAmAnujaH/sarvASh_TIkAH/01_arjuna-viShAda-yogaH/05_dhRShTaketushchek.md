@@ -2,7 +2,7 @@
 title = "05 धृष्टकेतुश्चेकितानः"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 १९-तमस्य टीका दृश्या।
 </details>

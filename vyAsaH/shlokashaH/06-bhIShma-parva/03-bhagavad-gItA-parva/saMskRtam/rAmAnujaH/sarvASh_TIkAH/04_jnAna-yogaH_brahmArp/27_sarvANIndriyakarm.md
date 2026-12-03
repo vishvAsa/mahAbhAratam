@@ -2,19 +2,52 @@
 title = "27 सर्वाणीन्द्रियकर्माणि"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥4.27॥ अन्ये **ज्ञानदीपिते** मनः**संयमयोगाग्नौ सर्वाणि इन्द्रियकर्माणि प्राणकर्माणि च जुह्वति** मनसा इन्द्रियप्राणानां कर्मप्रवणतानिवारणे प्रयतन्ते इत्यर्थः।
-</details>
+॥4.27॥  
 
-<details><summary>वेदान्तदेशिकः</summary>
+अन्ये **ज्ञानदीपिते** मनः-**संयम-योगाग्नौ सर्वाणि इन्द्रिय-कर्माणि प्राण-कर्माणि च जुह्वति** --
 
-॥4.27॥ इन्द्रियार्थयोर्नियमने अभिहिते अर्थेभ्यश्च परं मनः कठो.1।3।10 इति क्रमेण मन एव नियन्तव्यतया वक्तव्यम् अतोऽत्रात्मसंयमशब्देन मनोनियमनमुच्यत इति ज्ञापयति मनस्संयमयोगाग्नाविति। मनस्संयम एव योगसाधनत्वादिना योगः मनस्संयमस्य वा योगः प्राप्त्यादिः तस्य ज्ञानदीपितत्वं देहातिरिक्तशुद्धात्मस्वरूपानुसन्धानमूलत्वम्। श्रोत्रादीनां शब्दादीनामिव चात्रापि होतव्यतयोक्तानामिन्द्रियकर्मणां प्राणकर्मणां च नियमनमुच्यते चेत्पौनरुक्त्यादिदोषः स्यादिति शङ्काव्युदासायाह मनस इति। इन्द्रियकर्म दर्शनस्पर्शनादिकं वचनादानादिकं च प्राणकर्म उच्छ्वासनिश्श्वासादिकं यद्वा प्राणसंवादादिसिद्ध इन्द्रियव्यापारादिहेतुः सूक्ष्मो व्यापारविशेषः तेन वक्ष्यमाणप्राणायामाद्व्यवच्छेदः। अत्रापि प्रवणतानिवारणशब्दतात्पर्यं पूर्ववत्। श्रोत्रादीनां पूर्वमुपादानात् कर्मेन्द्रियमात्रनियमनपरो वायं श्लोकः।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-4.27 Some again offer as oblations all the functions of the senses, the activities of the vital breath etc., into the fire of Yoga of restraint of the mind kindled by knowledge. They endeavour to prevent the mind from getting attached to the functions of the senses and vital breaths. That is, by contemplating on the self they sublimate these energies and overcome even the lurking subtle desires for them.
+Some again offer as oblations all the functions of the senses, the activities of the vital breath etc., into the fire of Yoga of restraint of the mind kindled by knowledge.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+इन्द्रियार्थयोर् नियमने अभिहिते
+
+> अर्थेभ्यश् च परं मनः \[कठो. 1।3।10\]
+
+इति क्रमेण मन एव नियन्तव्यतया वक्तव्यम्;  
+अतो ऽत्रात्म-संयम-शब्देन मनो-नियमनम् उच्यत इति ज्ञापयति -- **मनस्-संयम-योगाग्नाव्** इति।  
+मनस्-संयम एव योग-साधनत्वादिना योगः, मनस्-संयमस्य वा योगः प्राप्त्यादिः;  
+तस्य **ज्ञान-दीपितत्वं** देहातिरिक्त-शुद्धात्म-स्वरूपानुसन्धान-मूलत्वम्।
+</details>
+</details>
+
+मनसा इन्द्रिय-प्राणानां कर्म-प्रवणता-निवारणे प्रयतन्त इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+They endeavour to prevent the mind from getting attached to the functions of the senses and vital breaths. That is, by contemplating on the self they sublimate these energies and overcome even the lurking subtle desires for them.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+श्रोत्रादीनां शब्दादीनाम् इव चात्रापि होतव्यतयोक्तानाम् इन्द्रिय-कर्मणां प्राण-कर्मणां च नियमनम् उच्यते चेत्  
+पौनरुक्त्यादि-दोषः स्याद् इति शङ्का-व्युदासायाह -- **मनस** इति।  
+इन्द्रिय-कर्म दर्शन-स्पर्शनादिकं वचनादानादिकं च;  
+प्राण-कर्म उच्छ्वास-निश्श्वासादिकं, यद् वा प्राण-संवादादि-सिद्ध इन्द्रिय-व्यापारादि-हेतुः सूक्ष्मो व्यापार-विशेषः --  
+तेन वक्ष्यमाण-प्राणायामाद् व्यवच्छेदः।  
+अत्रापि **प्रवणता-निवारण**-शब्द-तात्पर्यं पूर्ववत्।  
+श्रोत्रादीनां पूर्वम् उपादानात् कर्मेन्द्रिय-मात्र-नियमन-परो वायं श्लोकः।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

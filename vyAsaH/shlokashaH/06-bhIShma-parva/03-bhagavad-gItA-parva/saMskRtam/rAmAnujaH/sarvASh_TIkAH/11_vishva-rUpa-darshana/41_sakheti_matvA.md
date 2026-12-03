@@ -6,6 +6,8 @@ title = "41 सखेति मत्वा"
 
 ॥11.41॥ **तव** अनन्त-वीर्यत्वामित-विक्रमत्व-सर्वान्तरात्मत्व-स्रष्टृत्वादिको यो महिमा तम् इमम्
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Infinite power, boundless valour, being the Inner Self of everything, being the creator etc., these constitute Your majesty.
@@ -15,9 +17,12 @@ Infinite power, boundless valour, being the Inner Self of everything, being the 
 
 ॥11.41॥ इदं-शब्द-विशेषित-महिम-शब्दः प्रकृत-महिमानुवादीत्य् अभिप्रयन्न् आह -- **अनन्त-वीर्यत्वामित-विक्रमत्वेत्यादि**।
 </details>
+</details>
 
 **अजानतया मया प्रमादात्** मोहात् **प्रणयेन** चिर-परिचयेन **वा सखा** इति मम वयस्य इति **मत्वा**  
 **हे कृष्ण हे यादव हे सखे इति** त्वयि **प्रसभं** विनयापेतं **यद् उक्तं**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,10 +40,13 @@ Being ignorant of this, and considering You only as a friend, and out of conseen
 
 **हे कृष्ण** इत्यादिकं प्रसभोक्त्य्-आकार-समर्पकम् इत्याशयेनान्वयं दर्शयन् प्रकृतोचित-विनयाभाव-परत्वम् आह -- **हे कृष्णेत्यादि**।
 </details>
+</details>
 
 **यच् च** परि**हासार्थं** सर्वदैव सत्कारार्हस् त्वम् **असत्कृतो ऽसि;**  
 **विहार-शय्यासन-भोजनेषु** च सहकृतेष्व् एकान्ते वा **समक्षं** वा यद् असत्कृतो ऽसि;  
 **तत्** सर्वं **त्वाम् अप्रमेयम् अहं क्षामये।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -51,6 +59,7 @@ and whatever disrespect has been shown to You in jest, while playing or resting,
 तत एव **तत् सर्वम्** इति तस्य बहुत्वम् उच्यते।  
 परिहासार्थम् अप्य् असत्कारो महद्-विषये ऽपराध एवेत्य् अभिप्रायेण मध्यम-पुरुषाक्षिप्तार्थम् आह -- **सर्वदैव सत्कारार्हस् त्वम्** इति।  
 एक-शब्द-फलितोक्तिः -- **एकान्त** इति।
+</details>
 </details>
 </details>
 

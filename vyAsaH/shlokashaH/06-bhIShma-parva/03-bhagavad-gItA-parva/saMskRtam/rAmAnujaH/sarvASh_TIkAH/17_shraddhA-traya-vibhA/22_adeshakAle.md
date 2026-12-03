@@ -6,6 +6,8 @@ title = "22 अदेशकाले"
 
 ॥17.22॥ **अदेश-काले अपात्रेभ्यश् च यद् दानं दीयते, असत्कृतं** पाद-प्रक्षालनादि-गौरव-रहितम्, **अवज्ञातं** सावज्ञम् अनुपचार-युक्तं यद् दीयते **तत् तामसम् उदाहृतम्।**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That gift which is given to unworthy recipients at wrong place and time, without due respect, viz., without showing such signs of respect as cleansing the feet; with contempt, viz., with disdain and without courtesy - that is said to be of Tamasa nature.
@@ -22,13 +24,17 @@ That gift which is given to unworthy recipients at wrong place and time, without
 शास्त्र-प्रामाण्यानिश्चयेन सन्दिग्ध-परलोकत्वात् पात्रेभ्यः स्वत्वोत्कर्षाभिमानोच्चासत्कारावज्ञे।  
 देशादि-सम्पत्ताव् अप्य् असत्कृतत्वादि परिहर्तव्यम्।
 </details>
+</details>
 
 एवं वैदिकानां यज्ञ-तपो-दानानां सत्त्वादि-गुण-भेदेन भेद उक्तः।  
 इदानीं तस्यैव वैदिकस्य यज्ञादेः प्रणव-संयोगेन तत्-सत्-शब्द-व्यपदेश्यतया च लक्षणम् उच्यते --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So far, the divisions due to differences of Gunas in respect of sacrifices, austerities and gifts as enjoined by the Vedas have been portrayed. Now is given the definition of Vedic sacrifices etc., according to their association with Pranava (i.e., the syllable Om), and as signified by the terms Tat and Sat.
+</details>
 </details>
 </details>
 

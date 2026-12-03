@@ -6,6 +6,8 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 
 ॥10.29॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-प्रसङ्गः (१०.२८)</summary>
 
 ॥10.29॥ **आयुधानाम्** इत्य् अर्वाचीनायुध-परं;  
@@ -18,8 +20,11 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 स मद्-आयत्त इत्य् अर्थः।  
 अप्रजार्थ-कन्दर्प-व्यवच्छेदार्थो वा प्रजन-शब्दः।
 </details>
+</details>
 
 **नागा** बहु-शिरसः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -30,8 +35,11 @@ Sarpas are single-headed snakes while Nagas are many-headed snakes.
 
 पर्याययोः सर्प-नाग-शब्दयोः कथं पृथग्-व्यपदेश इत्य् अत्राह -- **सर्पा एक-शिरसः नागा बहु-शिरस** इति।
 </details>
+</details>
 
 **यादांसि** जल-वासिनः; तेषां **वरुणो ऽहम्**; अत्रापि न निर्धारणे षष्ठी;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -43,8 +51,11 @@ Aatic creatures are known as Yadamsi. Of them I am Varuna.
 यादश्-शब्देन वरुणस्यापि सङग्रहार्थम् आह -- **यादांसि जल-वासिन** इति।  
 यद् वा जल-जन्तु-मात्रं विवक्षितं तेषां पतित्वेन सम्बन्धो वरुणस्य तत्-साजात्याभावाद् ग्राह्यः।
 </details>
+</details>
 
 दण्डयतां **वैवस्वतो ऽहम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -56,6 +67,7 @@ Of subdures, I am Yama, the son of the sun-god.
 अर्यमा पितृ-राजः।  
 **संयमतां** संयच्छताम् इत्य् अर्थः।  
 तद् आह -- **दण्डयताम्** इति।
+</details>
 </details>
 </details>
 

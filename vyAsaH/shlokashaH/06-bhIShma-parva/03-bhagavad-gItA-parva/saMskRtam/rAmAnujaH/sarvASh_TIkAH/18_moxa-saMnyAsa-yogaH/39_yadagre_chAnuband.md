@@ -7,6 +7,8 @@ title = "39 यदग्रे चानुबन्धे"
 ॥18.39॥ **यत् सुखम् अग्रे चानुबन्धे च** अनुभव-वेलायां विपाके च **आत्मनो मोहनं** मोह-हेतुर् भवति।  
 मोहो ऽत्र यथावस्थित-वस्त्व्-अप्रकाशो ऽभिप्रेतः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Pleasure of the Tamasika type causes delusion to the self at the beginning and the end of enjoyment. Here 'delusion' means the absence of knowledge about things as they are.
@@ -19,9 +21,12 @@ Pleasure of the Tamasika type causes delusion to the self at the beginning and t
 
 निद्रादि-जन्य-सुखस्य विपरीत-ज्ञान-हेतुत्वाभावात् **मोहो ऽत्र यथावस्थित-वस्त्व्-अप्रकाश** इत्य् उक्तम्।
 </details>
+</details>
 
 **निद्रालस्य-प्रमादोत्थं** निद्रालस्य-प्रमाद-जनितम्;  
 निद्रादयो ह्य् अनुभव-वेलायाम् अपि मोह-हेतवः। निद्राया मोह-हेतुत्वं स्पष्टम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,8 +40,11 @@ Pleasure springing from sleep, sloth and error are the cause of it. Even at the 
 
 **स्पष्टम्** इति -- न युक्त्यागम-सापेक्षम् इत्य् अर्थः।
 </details>
+</details>
 
 आलस्यम् इन्द्रिय-व्यापार-मान्द्यम्; इन्द्रिय-व्यापार-मान्द्ये च ज्ञान-मान्द्यं भवत्य् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -53,9 +61,12 @@ Pleasure springing from sleep, sloth and error are the cause of it. Even at the 
 ज्ञानस्य मान्द्यं चाल्प-विषयत्वम्।  
 तच् च विषयान्तर-प्रकाशाभाव-गर्भम् इति भावः।
 </details>
+</details>
 
 प्रमादः कृत्यानवधान-रूप इति तत्रापि ज्ञान-मान्द्यं भवति; ततश् च तयोर् अपि मोह-हेतुत्वम्।  
 **तत्** सुखं **तामसम् उदाहृतम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -88,8 +99,11 @@ Pleasure springing from sleep, sloth and error are the cause of it. Even at the 
 
 इति।
 </details>
+</details>
 
 अतो मुमुक्षुणा रजस्-तमस्य् अभिभूय सत्त्वम् एवोपादेयम् इत्य् उक्तं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -100,6 +114,7 @@ Therefore what is meant is this: subduing Rajas and Tamas, the Sattva alone shou
 
 गुण-कृत-विभाग-प्रकरण-तात्पर्यम् अनुष्ठान-पर्यवसान-रूप-प्रयोजनेनोपसंहरति --  
 **अत** इति।
+</details>
 </details>
 </details>
 

@@ -6,6 +6,8 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 
 ॥15.5॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-शेष-व्याख्या (15.4)</summary>
 
 \[15.5\] इत्यादि-समनन्तर-ग्रन्थानुसन्धानेनाह -- **अज्ञानादि-निवृत्तय** इति।  
@@ -27,15 +29,21 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 **प्रसृता पुराणी**त्य् अनेन शिष्टाचार-प्रदर्शनम् अभिमतम् इत्याह -- **पुरातनानाम्** इति।  
 तद् एव विवृणोति -- **पुरातना ही**ति।
 </details>
+</details>
 
 एवं मां शरणम् उपगम्य
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥15.5॥ अस्मिन्न् अर्थे "**निर्मानमोहाः**" इत्याद्य् अनन्तर-वाक्यम् अपि "**यतः**" \[15।4\] इत्य् उक्तस्य विवरणतया सुसङ्गतम् इत्य् अभिप्रायेणाह -- **एवम्** इति।
 </details>
+</details>
 
 **निर्मानमोहाः** -- निर्गतानात्मात्माभिमान-रूप-मोहाः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,8 +55,11 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 अत्र सामर्थ्यात् सङ्ग-निवृत्तेः कारणं निर्मानमोहत्वम् इति तद्-अनुरूपं व्याख्याति -- **निर्गतानात्मात्माभिमान-रूप-मोहा** इति।  
 "**अमूढाः**" इति पृथग्-उक्तेर् अत्र मान-मोह-मेलन-व्याख्यानम् अयुक्तम् इति भावः।
 </details>
+</details>
 
 **जितसङ्गदोषाः** -- जित-गुण-मय-भोग-सङ्गाख्य-दोषाः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -59,8 +70,11 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 
 आत्म-सङ्ग-व्यवच्छेदाय **गुणमये**ति विशेषणम्।
 </details>
+</details>
 
 **अध्यात्मनित्याः** -- आत्मनि यज् ज्ञानं तद् अध्यात्मम्, आत्म-ध्यान-निरताः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -74,8 +88,11 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 तद् आह -- **आत्मनि यज् ज्ञानम्** इति।  
 योग-काले नैरन्तर्येणोत्थान-काले ऽपि प्राचुर्येणाध्यात्म-ज्ञान-निरतत्वम्।
 </details>
+</details>
 
 **विनिवृत्त**-तद्-इतर-कामाः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -89,8 +106,11 @@ when they have 'turned away from desires' other than this self-knowledge;
 तच् च विषय-सन्निधाव् अप्य् उपेक्षकत्वम्।  
 सङ्ग-कामयोर् हेतु-हेतुमद्-भावस्य पूर्वोक्तत्वाच् चापुनरुक्तिः।
 </details>
+</details>
 
 **सुखदुःखसञ्ज्ञैर् द्वन्द्वैश्** च **विमुक्ता**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -102,8 +122,11 @@ when they are liberated from 'dualities called pleasure and pain' -
 **सुख-दुःख-सञ्ज्ञैर्** अनुकूल-प्रतिकूल-भावैर् इत्य् अर्थः।  
 इदं चोपाय-दशा-विवक्षायां द्वन्द्व-तितिक्षा-परं, फल-दशा-परत्वे दुःखात्यन्त-निवृत्ति-परम्।
 </details>
+</details>
 
 **अमूढा** आत्मानात्म-स्वभाव-ज्ञास्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -120,8 +143,11 @@ such 'undeluded souls', namely, those who are able to discern the natures of sel
 यद् वा मोह-हेतु-निवृत्ति-लक्षको ऽत्रामूढ-शब्दः;  
 अन्योन्य-व्यावर्तकासाधारण-धर्म-प्रतीत्या ह्य् आत्मानात्मैक्य-मोहो निवर्तनीय इति भावः।
 </details>
+</details>
 
 **तद् अव्ययं पदं गच्छन्ति** -- अनवच्छिन्न-ज्ञानाकारम् आत्मानं यथावस्थितं प्राप्नुवन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -145,8 +171,11 @@ attain to that 'imperishable status'. They attain the self as It is, in the form
 "**मम धाम**" इति निर्दिष्टस्यैव हि संसारावस्था "**ममैवांशः**" \[15।7\] इत्यादिनोच्यते।  
 अन्यथा पर-स्थान-प्रतिपादनानन्तरं "**ममैवांशः**" इति बद्धावस्थ-जीव-निर्देशो ऽपि नातीव सङ्गत इति भावः।
 </details>
+</details>
 
 **मां शरणम्** उपागतानां मत्-प्रसादाद् एव ताः सर्वाः प्रवृत्तयः सुशक्याः सिद्धि-पर्यन्ता भवन्तीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -156,6 +185,7 @@ Conseently for those who seek refuge in Me, all actions become easy of performan
 <details><summary>वेङ्कटनाथः</summary>
 
 उक्त-शङ्का-परिहारतया **तम् एव** \[15।4\] इत्यादेः पिण्डितं तात्पर्यम् आह -- **मां शरणम्** इति।
+</details>
 </details>
 </details>
 

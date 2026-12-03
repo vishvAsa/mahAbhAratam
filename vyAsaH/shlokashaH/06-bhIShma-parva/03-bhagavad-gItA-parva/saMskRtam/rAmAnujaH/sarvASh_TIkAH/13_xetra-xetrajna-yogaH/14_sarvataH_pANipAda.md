@@ -11,6 +11,8 @@ title = "14 सर्वतः पाणिपादम्"
 
 इति परस्य ब्रह्मणो ऽपाणि-पादस्यापि सर्वतः-पाणि-पादादि-कार्य-कर्तृत्वं श्रूयते।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Everywhere are Its hands and feet i.e., the self in Its pure form is able to perform everywhere the works of hands and feet. Its eyes, heads and mouths are everywhere; It performs everywhere the task of eyes etc. The Sruti declares; 'Without feet or hands, He moves swiftly and seizes things; He sees without eyes, He hears without ears; (Sve. U., 3.19). It may be said that it means that the Supreme Brahman performs everywhere the task of hands, feet etc., even though He is devoid of hands and feet.
@@ -28,8 +30,11 @@ Everywhere are Its hands and feet i.e., the self in Its pure form is able to per
 "अपाणि-पादः" \[श्वे.उ.3।19\] इति निषेध्यस्य कर्मेन्द्रिय-वर्गस्योपलक्षणम्,  
 "अचक्षुर् अकर्णः" \[श्वे.उ.3।19\] इति ज्ञानेन्द्रिय-वर्गस्य।
 </details>
+</details>
 
 प्रत्यग्-आत्मनो ऽपि परिशुद्धस्य तत्-साम्यापत्त्या सर्वतः-पाणि-पादादि-कार्य-कर्तृत्वं श्रुति-सिद्धम् एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -42,9 +47,12 @@ If 'Brahman' is taken to mean the self, it can be asked how this power of the Su
 मुक्त-दशायां ब्रह्म-गुणाष्टक-योगाद् असङ्कुचित-ज्ञान-शक्तेस् तद्-उपपत्तिर् इति भावः।  
 साम्य-श्रुति-सङ्कोचाभावाद् विशेष-कण्ठोक्त्य्-अभावे ऽपि सर्वतः-पाणि-पादत्वादिकं सिद्धम् एवेत्य् अभिप्रायेणैवकारः।
 </details>
+</details>
 
 "तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति" (मु॰ उ॰ 3।1।3) इति हि श्रूयते।  
 "इदं ज्ञानम् उपाश्रित्य मम साधर्म्यम् आगताः" (गीता 14।2) इति च वक्ष्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -57,10 +65,13 @@ Sruti also declares: 'Then, the wise seer, shaking off good and evil, stainless,
 इदं हि परम-साम्यं जगद्-व्यापार-व्यतिरिक्त-सर्व-विषयम् इति फल-पादे मीमांसितम् इति भावः।  
 स च श्रुत्य्-अर्थो ऽत्राप्य् उपदेक्ष्यते; तद्-विवक्षात्र युक्तेत्याह -- **इदं ज्ञानम्** इति।
 </details>
+</details>
 
 **लोके सर्वम् आवृत्य तिष्ठति** इति --  
 लोके यद् वस्तु-जातं तत् सर्वं व्याप्य तिष्ठति,  
 परिशुद्ध-स्वरूपं देशादि-परिच्छेद-रहिततया सर्व-गतम् इत्य् अर्थः॥
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -73,6 +84,7 @@ It exists encompassing all things, whatever aggregate of things that exist in th
 कर्म-वेष्टित-ज्ञानस्याणोः कथं सर्व-व्यापि-स्थितिर् इत्य् अत्राह -- **परिशुद्धेति**।  
 इदं च व्यापकत्वं धर्म-भूत-ज्ञान-द्वारेति निरूपितं शारीरके "प्रदीपवद् आवेशस् तथा हि दर्शयति" \[ब्र.सू.4।4।15\] इत्यादिना;  
 जीव-स्वरूपस्याणुत्वेनैव लक्षणात्; निर्विकार-श्रुत्या च स्वरूप-विकारायोगात्।
+</details>
 </details>
 </details>
 

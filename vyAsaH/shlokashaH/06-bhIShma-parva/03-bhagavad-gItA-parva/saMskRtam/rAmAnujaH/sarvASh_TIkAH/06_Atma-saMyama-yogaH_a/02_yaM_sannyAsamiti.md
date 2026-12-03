@@ -6,14 +6,19 @@ title = "02 यं सन्न्यासमिति"
 
 ॥6.2॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 सन्न्यासम् अनूद्य योगत्वे विधीयमाने ज्ञान-योगे कर्म-योग-सद्भाव-प्रतिपादन-भ्रमः स्यात्,  
 तच् च "**न ह्य् असन्न्यस्त**" इत्य् उपपादन-विरुद्धम्, अत्रानुपयुक्तं चेत्य् अभिप्रायेणाह -- **उक्त-लक्षणेति**।  
 योगोद्देशेन सन्न्यासत्व-विधि-परं वाक्यम् इत्य् अर्थः।
 </details>
+</details>
 
 ज्ञान-योग इत्य् आत्म-याथात्म्य-ज्ञानम् **इति प्राहुः**, तं कर्म-**योगम्** एव **विद्धि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -27,6 +32,7 @@ title = "02 यं सन्न्यासमिति"
 समुदाय-वाचक-शब्दस् तद्-अंशे ऽपि प्रयुज्यत इति भावः।  
 **तं कर्म-योगम् एव विद्धीति** कर्म-योगान्तर्गतम् एव विद्धीत्य् अर्थः।
 </details>
+</details>
 
 तद् उपपादयति --
 
@@ -34,12 +40,17 @@ title = "02 यं सन्न्यासमिति"
 
 इति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna substantiates this by the words, 'For no one whose delusive identification of the body with the self is not abandoned, becomes a true Karma Yogin.'
 </details>
+</details>
 
 आत्म-याथात्म्यानुसन्धानेन अनात्मनि प्रकृतौ आत्म-सङ्कल्पः सन्न्यस्तः परित्यक्तो येन स सन्न्यस्त-सङ्कल्पो, ऽनेवम्-भूतो यः स **असन्न्यस्त-सङ्कल्पः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,12 +72,15 @@ Sri Krsna substantiates this by the words, 'For no one whose delusive identifica
 तत्-परित्यागश् च तत्त्व-ज्ञानात्।  
 एवं सत्य् एव **न हि** इत्यादेर् उक्तोपपादकत्वम् उपपद्येतेति।
 </details>
+</details>
 
 न ह्य् उक्तेषु कर्म-योगिष्व् अनेवम्-भूतः कश्चन कर्म-योगी भवति --
 
 > "यस्य सर्वे समारम्भाः काम-सङ्कल्प-वर्जिताः" (गीता 4।19)
 
 इति ह्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -82,6 +96,7 @@ One who is not of this kind cannot become a Karma Yogin of the type described he
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches that by Karma Yoga alone one succeeds in Yoga without the risk of fall.
+</details>
 </details>
 </details>
 

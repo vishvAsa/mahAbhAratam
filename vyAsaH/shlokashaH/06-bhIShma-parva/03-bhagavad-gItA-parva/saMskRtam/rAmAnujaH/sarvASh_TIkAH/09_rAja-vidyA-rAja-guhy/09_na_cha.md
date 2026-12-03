@@ -6,6 +6,8 @@ title = "09 न च"
 
 ॥9.9॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "**न च मां तानि कर्माणि**" इत्य् एतन् न पुण्य-पाप-रूप-कर्म-विषयम्;  
@@ -15,8 +17,11 @@ title = "09 न च"
 **सृष्ट्यादीनीत्य्** आदि-शब्देन स्थिति-संहार-निग्रहानुग्रहादि-सङ्ग्रहः।  
 **नैर्घृण्यादीत्य्** आदि-शब्देन पक्ष-पातित्वाव्यवस्थितत्वादि सङ्गृह्यते।
 </details>
+</details>
 
 **न च तानि** विषम-सृष्ट्यादीनि **कर्माणि मां निबध्नन्ति** -- मयि नैर्घृण्यादिकं नापादयन्ति;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -32,8 +37,11 @@ But actions like uneal creation do not bind Me. There can be no imputation of cr
 अतो नैर्घृण्यादि-रूप-दोषानुबन्ध एवात्र शङ्कितः प्रतिषिध्यत इत्याह -- **मयीति**।  
 **चः** शङ्का-निवृत्त्य्-अर्थः।
 </details>
+</details>
 
 यतः क्षेत्रज्ञानां पूर्व-कृतान्य् एव कर्माणि देवादि-विषम-भाव-हेतवः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -57,8 +65,11 @@ because the previous actions (Karmas) of individual selves are the causes for th
 
 इत्यादिभिः सिद्धो ऽयम् अर्थः।
 </details>
+</details>
 
 अहं तु तत्र वैषम्ये **असक्तः** तत्र **उदासीनवद् आसीनः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,6 +86,7 @@ I am untouched by the ineality. I sit, as it were, apart from it as one unconcer
 यद् वा उदासीनवद् आसीन इत्य् अर्थः।  
 तेन कर्मानुष्ठान-दशायाम् ईश्वरस्य वैषम्याद् उदासीनत्वम् एवोच्यते।
 </details>
+</details>
 
 यथाह सूत्रकारः --
 
@@ -82,6 +94,8 @@ I am untouched by the ineality. I sit, as it were, apart from it as one unconcer
 > न कर्माविभागाद् इति चेन् नानादित्वात् (ब्र॰ सू॰ 2।1।35)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -91,6 +105,7 @@ Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, o
 <details><summary>वेङ्कटनाथः</summary>
 
 विषम-सृष्टेः कर्म-सापेक्षत्वे जीवानां तत्-कर्म-प्रवाहाणां च अनादितया प्रलय-काले ऽपि तत्-सद्-भावे सूत्र-द्वयं दर्शयति -- **वैषम्येति**।
+</details>
 </details>
 </details>
 

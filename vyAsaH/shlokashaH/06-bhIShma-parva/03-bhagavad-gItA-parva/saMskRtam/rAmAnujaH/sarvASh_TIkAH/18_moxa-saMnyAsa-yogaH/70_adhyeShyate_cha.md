@@ -6,6 +6,8 @@ title = "70 अध्येष्यते च"
 
 ॥18.70॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 एवम् उपदेष्टुः फलम् उक्तम्;  
@@ -13,9 +15,12 @@ title = "70 अध्येष्यते च"
 **अध्येष्यत** इत्यादिना श्लोक-द्वयेन।  
 **श्रृणुयात्** इति परैर् अधीयमान-पाठ-श्रवण-मात्रं वा।
 </details>
+</details>
 
 
 **य इमम् आवयोर् धर्म्यं संवादम् अध्येष्यते, तेन ज्ञान-यज्ञेनाहम् इष्टः स्याम् इति मे मतिः।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,10 +49,13 @@ He who will study the dialogue between us, which is consistent with the path to 
 उपनिषत्-सारत्वाद् अध्ययनोक्तिः।  
 कथितं चाश्रम-वर्णने कविभिः -- "अनवरताधीत-भगवद्-गीतम्" इति।
 </details>
+</details>
 
 
 अस्मिन् यो ज्ञान-यज्ञो ऽभिधीयते,  
 तेनाहम् एतद्-अध्ययन-मात्रेणेष्टः स्याम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -76,7 +84,7 @@ The meaning is that whateve sacrifice of knowledge is taught herein, by that I s
 इत्यादिषु यथा तत्तत्-क्रत्वध्ययनस्य तत्तुल्य-फलता,  
 तथात्रापि ज्ञान-यज्ञवद् भगवत्-प्रीति-जनकत्वं तद्-गीताध्ययनस्य -- इति।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

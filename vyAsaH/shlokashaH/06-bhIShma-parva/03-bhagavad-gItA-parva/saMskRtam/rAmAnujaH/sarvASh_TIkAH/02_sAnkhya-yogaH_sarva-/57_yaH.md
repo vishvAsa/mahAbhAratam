@@ -2,20 +2,52 @@
 title = "57 यः"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥2.57॥**यः सर्वत्र** प्रियेषु **अनभिस्नेहः** उदासीनः प्रियसंश्लेषविश्लेषरूपं **शुभाशुभं प्राप्य** अभिनन्दनद्वेषरहितः सोऽपि स्थितप्रज्ञः।  
-ततो ऽर्वाचीनदशा प्रोच्यते
+॥2.57॥ 
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अथ व्यतिरेक-सञ्ज्ञाख्या द्वितीया दशोच्यत इत्याह -- **ततो ऽर्वाचीन-दशेति**।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+**यः सर्वत्र** प्रियेषु **अनभिस्नेहः** उदासीनः,  
+प्रिय-संश्लेष-विश्लेष-रूपं **शुभाशुभं प्राप्य** अभिनन्दन-द्वेष-रहितः,  
+सो ऽपि स्थितप्रज्ञः।  
 
-॥2.57॥ अथ व्यतिरेकसञ्ज्ञाख्या द्वितीया दशोच्यते इत्याह ततोऽर्वाचीनदशेति। अप्रियेषु स्नेहप्रसङ्गाभावात् प्रियमात्रविषयःसर्वत्र इतिशब्द इति दर्शयति प्रियेष्विति। अभिस्नेहस्य प्रवृत्तिपर्यन्ततया तदभावोऽत्र तद्विशेषोपादानवृत्तिराहित्यपर्यन्त इत्याह उदासीन इति। एतेनप्रियेत्यादिना च व्यतिरेकसञ्ज्ञात्वं व्यनक्ति। अपक्वान् कषायान् पक्वेभ्यः पृथगनुसन्धाय तेषामपि पाकापादनदशा हिव्यतिरेकसञ्ज्ञा। तत्र स्वयम्प्रियेषु प्रवृत्तिरहितो दैवागतप्रियसंश्लेषविश्लेषयोश्चाभिनन्दनादिरहित इत्युक्ते पक्वेतरेषां रागादीनां पाकाभिलाषेण मनोव्यापारविशेषनिवारणमुक्तं स्यात्। अभिनन्दनं चात्राभितो नन्दनम् अनुबन्धिषु कालान्तरेषु च प्रीत्यनुवृत्तिहेतुभूतनन्दनमित्यर्थः। एवं द्वेषेऽपि।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-2.57 He, who, has no love for all pleasing objects, i.e., who is indifferent to them, and who does not feel attraction or repulsion when he is united with or separated from attractive or repulsive objects respectively, who neither rejoices at the former, nor hates the latter - he also is of firm wisdom. Sri Krsna now mentions the next lower state.
+He, who, has no love for all pleasing objects, i.e., who is indifferent to them, and who does not feel attraction or repulsion when he is united with or separated from attractive or repulsive objects respectively, who neither rejoices at the former, nor hates the latter - he also is of firm wisdom.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अप्रियेषु स्नेह-प्रसङ्गाभावात् प्रिय-मात्र-विषयः **सर्वत्र** इति शब्द इति दर्शयति -- **प्रियेष्व्** इति।  
+अभिस्नेहस्य प्रवृत्ति-पर्यन्ततया तद्-अभावो ऽत्र तद्-विशेषोपादान-वृत्ति-राहित्य-पर्यन्त इत्याह -- **उदासीन** इति।  
+
+एतेन **प्रियेत्यादिना** च व्यतिरेक-सञ्ज्ञात्वं व्यनक्ति।  
+अपक्वान् कषायान् पक्वेभ्यः पृथग् अनुसन्धाय तेषाम् अपि पाकापादन-दशा हि व्यतिरेक-सञ्ज्ञा।  
+तत्र स्वयं प्रियेषु प्रवृत्ति-रहितो दैवागत-प्रिय-संश्लेष-विश्लेषयोश् चाभिनन्दनादि-रहित इत्य् उक्ते  
+पक्वेतरेषां रागादीनां पाकाभिलाषेण मनो-व्यापार-विशेष-निवारणम् उक्तं स्यात्।  
+अभिनन्दनं चात्राभितो नन्दनम्, अनुबन्धिषु कालान्तरेषु च प्रीत्यनुवृत्ति-हेतु-भूत-नन्दनम् इत्यर्थः।  
+एवं द्वेषे ऽपि।
+</details>
+</details>
+
+ततो ऽर्वाचीन-दशा प्रोच्यते --  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna now mentions the next lower state.
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

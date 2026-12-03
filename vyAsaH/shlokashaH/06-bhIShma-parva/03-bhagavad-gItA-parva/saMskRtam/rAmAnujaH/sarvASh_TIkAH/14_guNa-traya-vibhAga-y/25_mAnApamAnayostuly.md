@@ -6,6 +6,8 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 
 ॥14.25॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-पुनरुक्त-भागः (14.24)</summary>
 
 सम-दुःख-सुखत्वादिकं प्राग् एव सुशिक्षितम्;  
@@ -26,10 +28,13 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 तत्र विविक्तात्म-दर्शिनो देह-गतैः सौन्दर्य-वैरूप्यादि-गुण-दोषैः स्तुति-निन्दा-प्रवृत्तौ  
 पर-स्तुति-निन्दयोर् इव न प्रीत्यादि-सम्भव इत्याह -- **आत्मनी**ति।
 </details>
+</details>
 
 तत्+++(=गुण)+++प्रयुक्त-**मानापमानयोः**,  
 तत्-प्रयुक्त-**मित्रारिपक्षयोर्** अपि  
 स्व-सम्बन्धाभावाद् एव तुल्य-चित्तः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,9 +51,12 @@ who is the 'same in honour and dishonour' because these are feelings based on th
 वाचिक-स्तुति-निन्दयोः पृथग्-उपादानाद् अत्र मानावमान-शब्दौ मानस-कायिक-विषयौ।  
 सम-बुद्धेर् अपि गुणातीतस्य पर-बुद्धि-कल्पितौ मित्रारि-पक्षौ विद्येते।
 </details>
+</details>
 
 तथा देहित्व-प्रयुक्त-**सर्वारम्भ-परित्यागी**  
 य एवम्-भूतः **स गुणातीत उच्यते**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -64,12 +72,16 @@ and who has thus abandoned all entrprises in which embodied beings are involved 
 आन्तरैर् अद्वेषादिभिर् बाह्यैर् आरम्भ-परित्यागादिभिश् च गुणातीतो लक्ष्यते।  
 त एव च गुणात्ययोपाया इति प्रश्न-त्रयं प्रत्युक्तं भवति।
 </details>
+</details>
 
 अथैवं-रूप-गुणात्यये प्रधान-हेतुम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna states the main method (technie) for transcending such Gunas:
+</details>
 </details>
 </details>
 

@@ -4,6 +4,8 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 
 <details><summary>रामानुजः</summary>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 > ॥12.11॥ स्वार्थेष्व् एव कर्मसु निबद्ध-चित्तस्य  
@@ -12,10 +14,13 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 इत्य् अत्र  
 तद्-उपाय-परम्परा-काष्ठा-भूतं कर्मयोगं प्रत्यभिज्ञापयत्य् **अथैतद्** इति।
 </details>
+</details>
 
 ॥12.11॥  
 अथ **मद्-योगम्** आश्रित्य  
 **एतद् अपि कर्तुं** न शक्नोषि;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -27,9 +32,12 @@ If you are unable to do even this 'taking refuge in My Yoga,'
 **मद्-योगम् आश्रितः** इत्य् अस्याक्षर-योग-विषयेणोत्तरार्धेन अन्वय-व्युदासाय  
 पूर्वार्धान्वयम् आह **अथ मद्योगम्** इति।
 </details>
+</details>
 
 मद्-गुणानुसन्धान-कृतं मद्-एक-प्रियत्वाकारं भक्ति-योगम् आश्रित्य  
 भक्ति-योगाङ्कुर-रूपम् एतद्, मत्-कर्मापि कर्तुं न शक्नोषि;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,9 +52,12 @@ wherein through meditation I am made the exclusive and sole object of love -
 **भक्तियोगाङ्कुर-रूपम्** इत्य् उक्तम्।  
 **मद्योगम्** इत्यनेन जीवात्म-योग-व्यवच्छेदः।
 </details>
+</details>
 
 **ततः** अक्षर-**योगम्** आत्म-स्वभावानुसन्धान-रूपं पर-भक्ति-जननं पूर्व-+++(अध्याय-)+++षट्कोदितम् **आश्रित्य**  
 तद्-उपायतया **सर्व-कर्म-फल-त्यागं कुरु।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -72,9 +83,12 @@ As a means for practice of this (Aksara Yoga), renounce the fruit of every actio
 सर्व-कर्म-फल-त्यागस्याव्यवधानेन भक्ति-योग-जनकत्व-व्युदासाय  
 **तद्-उपायतयेत्य्** उक्तम्।
 </details>
+</details>
 
 मत्-प्रियत्वेन मद्-एक-प्राप्यता-बुद्धिर् हि  
 प्रक्षीणाशेष-पापस्यैव जायते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -86,8 +100,11 @@ The state of mind that holds Me as the only worthy object of attainment and love
 कर्म-योग-पूर्वकात्म-साक्षात्कारस्य  
 भक्त्य्-उत्पत्त्य्-उपयोगित्व-प्रकारं प्रकरणान्तरोक्तं दर्शयति -- **मत्-प्रियत्वेनेति**।
 </details>
+</details>
 
 **यतात्मवान्** यतमनस्कः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -104,11 +121,14 @@ The state of mind that holds Me as the only worthy object of attainment and love
 
 इत्य् अभिप्रायेण यतमनस्क इत्य् उक्तम्।
 </details>
+</details>
 
 ततो ऽनभिसंहित-फलेन मद्-आराधन-रूपेणानुष्ठितेन कर्मणा सिद्धेन +आत्मज्ञानेन  
 निवृत्ताविद्यादि-सर्व-तिरोधाने  
 मच्-छेषतैक-स्वरूपे प्रत्यग्-आत्मनि साक्षात्-कृते सति  
 मयि परा भक्तिः स्वयम् एवोत्पद्यते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -196,6 +216,7 @@ Or if the Jiva gets immersed in Its own bliss, It will attain Kaivalya.\]
 
 स एव ह्य् अत्रापि प्रथमषट्कोक्तोऽक्षरयोगः प्रस्पष्टम् उच्यते।
 </details>
+</details>
 
 तथा च वक्ष्यते -- 
 
@@ -213,6 +234,8 @@ Or if the Jiva gets immersed in Its own bliss, It will attain Kaivalya.\]
 > (18।5354) 
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -281,6 +304,7 @@ and ending with
 > सिद्धिं विन्दति मानवः \[18।46\] 
 
 इत्य् आरभ्येत्य् उक्तम्।
+</details>
 </details>
 </details>
 

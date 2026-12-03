@@ -6,6 +6,8 @@ title = "11 मयि चानन्ययोगेन"
 
 ॥13.10॥ **मयि** सर्वेश्वरे **च** ऐकान्तिक-**योगेन** स्थिरा **भक्तिः**,
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Constant devotion' means devotion with a single end, namely, Myself the Lord of all;
@@ -19,8 +21,11 @@ title = "11 मयि चानन्ययोगेन"
 "अनन्य-योगेनापृथक्-समाधिना" इति शङ्करोक्तम् एतेन प्रत्युक्तम्।  
 न व्यभिचरितुं शीलम् अस्या इत्य् **अव्यभिचारिणी**ति।
 </details>
+</details>
 
 जन-वर्जित-देश-वासित्वं, जन-संसदि चाप्रीतिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,6 +44,7 @@ title = "11 मयि चानन्ययोगेन"
 
 इति।  
 **जनो** ऽत्र सत्त्वोत्तरेतरः।
+</details>
 </details>
 </details>
 

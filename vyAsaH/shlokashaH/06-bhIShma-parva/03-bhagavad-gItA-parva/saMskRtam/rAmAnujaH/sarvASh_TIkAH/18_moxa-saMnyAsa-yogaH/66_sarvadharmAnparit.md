@@ -6,6 +6,8 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 ॥18.66॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.66॥ एवं विस्तरेण सङ्ग्रहेण चोक्तानां कर्म-योगादीनां त्रयाणां  
@@ -21,12 +23,15 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 तद् आह -- **कर्मयोगेत्यादिना**।
 </details>
+</details>
 
 
 ## फल-त्याग-परं व्याख्यानम् 
 कर्म-योग--ज्ञान-योग--भक्ति-योग-रूपान् सर्वान् **धर्मान्** परम-निःश्रेयस-साधन-भूतान्  
 मद्-आराधनत्वेन अति-मात्र-प्रीत्या यथाधिकारं _कुर्वाण_ एव+++(5)+++,  
 उक्त-रीत्या फल-कर्म-कर्तृत्वादि-परित्यागेन+++(5)+++ **परित्यज्य**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -64,9 +69,12 @@ title = "66 सर्वधर्मान्परित्यज्य"
 कर्मणि **कर्तृत्वं** स्वकीयता-बुद्धिर् **आदि**-शब्देन सङ्गृह्यते।  
 **परित्यागेन** परित्यज्येति विशेषेण सामान्यावच्छेदः।
 </details>
+</details>
 
 
 **माम् एकम्** एव कर्तारम् आराध्यं प्राप्यम् +++(←पूर्वोक्तानि फल-कर्म-कर्तृत्वानि)+++ उपायं च अनुसन्धत्स्व।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -109,10 +117,13 @@ and the realising of Me as the agent, object of worship, the means and the end. 
 आकार-त्रयम् उक्तम् +++(कर्तारम् आराध्यं प्राप्यम् इति)+++  
 अत्र **शरण**-शब्देन विधित्सितम् आह -- **उपायम्** इति।
 </details>
+</details>
 
 एष एव सर्वधर्माणां शास्त्रीय-परित्याग  
 इति निश्चयं श्रृणु मे  
 तत्र त्यागे, भरत-सत्तम। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -132,6 +143,7 @@ This is the Sastraic relinishment of all Dharmas.
 
 इति स्वरूप-त्यागादि-पक्षे प्रकरण-वैघट्यम् आह -- **एष एवेति**।  
 </details>
+</details>
 
 
 > "त्यागो हि पुरुष-व्याघ्र,  
@@ -149,6 +161,8 @@ This is the Sastraic relinishment of all Dharmas.
 
 इत्य् अध्यायादौ सुदृढम् उपपादितम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is firmly established in the beginning of this chapter commencing from, 'Listen regarding My decision, O Arjuna, about abandonment; for abandonment is declared to be of three kinds' (18.4), and 'Renouncing attachments and also the fruit, such abandonment is regarded as Sattvika ৷৷. for it is impossible for one who bears the body to abandon acts entirely. But he who gives up the fruits of works, is called the abandoner' (18.9-11).
@@ -161,11 +175,14 @@ It is firmly established in the beginning of this chapter commencing from, 'List
 यथा वर्णाश्रम-धर्म-स्वरूप-त्यागादि-पक्षो नोदेति;  
 तथोपपादितम् इति।  
 </details>
+</details>
 
 
 > **अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि।**  
 
 एवं वर्तमानं त्वां  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -180,10 +197,13 @@ If you practise such abandonment of the sense of agency and fruits, I will relea
 अनुष्ठितोपायावस्था-विशेष-विषयो ऽत्र **त्वा** इति निर्देश इत्याह --  
 **एवं वर्तमानम्** इति।
 </details>
+</details>
 
 
 मत्-प्राप्ति-विरोधिभ्यो ऽनादि-काल-सञ्चितानन्ताऽकृत्य-करण--कृत्याकरण-रूपेभ्यः  
 सर्वेभ्यः पापेभ्यो मोक्षयिष्यामि  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -202,16 +222,22 @@ i.e., I will release you from all evil incompatible with the attainment of Mysel
 
 अत्र सर्व-शब्द-विवक्षितम् आह **अनादिकालेत्यादिना**।
 </details>
+</details>
 
 
 **मा शुचः** = शोकं मा कृथाः। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Grieve not, you should not despair; for I shall release you from all these obstructions.
 </details>
+</details>
 
 ## प्रायश्चित्त-धर्म-त्याग-परं व्याख्यानम्
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -255,9 +281,12 @@ Grieve not, you should not despair; for I shall release you from all these obstr
 इत्य् उक्तार्थान्तरारुचेर् +++(5)+++  
 उचितं स्वारसिक-त्याग-शब्दार्थम् अर्थान्तरम् आह -- **अथवेति**।  
 </details>
+</details>
 
 अथवा  
 सर्व-पाप-विनिर्मुक्त- +अत्य्-अर्थ-भगवत्-प्रिय-पुरुष--निर्वर्त्यत्वाद् भक्ति-योगस्य,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -275,19 +304,25 @@ Another (alternative) explanation is this: Bhakti Yoga is possible only for thos
 
 इति ह्युच्यते।  
 </details>
+</details>
 
 
 तद्-आरम्भ-विरोधि-पापानाम् आनन्त्याच् च,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
 विघ्नायुतेन गोविन्दे नृणां भक्तिर् निवार्यते इत्याद्यनुसन्धानेनाऽऽह --
 **तद्-आरम्भ-विरोधि-पापानाम् आनन्त्याद्** इति।  
 </details>
+</details>
 
 
 तत्-प्रायश्चित्त-रूपैर् धर्मैर् अपरिमित-काल-कृतैस्  
 तेषां दुस्तरतया आत्मनो भक्ति-_योगारम्भानर्हताम् आलोच्य_  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -302,9 +337,12 @@ Those evils are so huge in their case that the expiatory rites which could wash 
 **अपरिमित-काल-कृतैर्** इति पाठे तु अपि शब्दोऽध्याहर्तव्यः।  
 तेनोपायस्य दुस्सम्पादत्व-व्यञ्जनम्।  
 </details>
+</details>
 
 
 शोचतो ऽर्जुनस्य _शोकम् अपनुदन्_ श्रीभगवान् उवाच --  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -315,9 +353,12 @@ To remove the grief of Arjuna the Lord said:
 
 **शोकम् अपनुदन्न्** इति शोकापनोदनायेत्य् अर्थः।
 </details>
+</details>
 
 
 **सर्वधर्मान् परित्यज्य माम् एकं शरणं व्रज** इति।+++(4)+++  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -336,10 +377,13 @@ To remove the grief of Arjuna the Lord said:
 
 तद् इदम् आह -- **भक्तियोगारम्भ-विरोधीत्य्**-आदिना।
 </details>
+</details>
 
 
 > भक्ति-योगारम्भ-विरोध्य्-- अनादि-काल-सञ्चित-- नाना-विधानन्त-पापानुगुणान्  
 तत्-प्रायाश्चित्त-रूपान् कृच्छ्र-चान्द्रायण- कूष्माण्ड-वैश्वानर-प्राजापत्य- व्रातपति-पवित्रेष्टि-त्रिवृद्-अग्निष्टोमादिकान् नानाविधाऽनन्तान्  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -358,9 +402,12 @@ Expiatory rites can be taken here as what is meant by Dharma, Completely forsake
 एवं ज्ञान-योगोऽप्य् **आदि**-शब्देन सङ्गृहीतः;  
 तस्यापि भक्ति-योगारम्भ-विरोधि--पाप-निबर्हणत्वेन प्राग् एव प्रपञ्चनात्।  
 </details>
+</details>
 
 
 > त्वया परिमित-काल-वर्तिना दुरनुष्ठान् **सर्वान् धर्मान् परित्यज्य**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -430,7 +477,6 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 इत्य् अभिप्रायेण "सर्वान् धर्मान्" इति दर्शितम्।
 </details>
 
-
 <details><summary>वेङ्कटनाथः - न व्यर्थो विधिः</summary>
 
 > ननु शक्तमधिकृत्य निषेधे शास्त्र-वैयर्थ्यम्;  
@@ -473,7 +519,6 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 तद्वद् एवावतिष्ठन्ते।+++(5)+++
 </details>
 
-
 <details><summary>वेङ्कटनाथः - नित्यादीनि नाङ्गानि</summary>
 
 न च तेऽपि +++(नित्यादीनि)+++ प्रपदनस्याङ्गान्य् अङ्गिनो वा;  
@@ -482,10 +527,13 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 अतद्-अङ्गस्यापि यज्ञादेर्  
 अन्यार्थम् आश्रमाद्य्-अर्थं चानुष्ठानोपपत्तेः।
 </details>
+</details>
 
 
 > भक्ति-योगारम्भ-सिद्धये  
 **माम् एकं**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -513,8 +561,11 @@ So in order to succeed in commencing Bhakti Yoga,
 इति।
 
 </details>
+</details>
 
 > परम-कारुणिकम्  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -559,8 +610,11 @@ I am supremely compassionate,
 इत्यादिभिः कृपायाः पारम्यं;  
 ततः शरण्यत्वं च सिद्धम्।
 </details>
+</details>
 
 > अनालोचित-विशेष--शेष-लोक-शरण्यम्  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -584,9 +638,12 @@ the refuge of all without considering the differences of character among them,
 **विशेष**-शब्दोऽत्र
 जाति-वर्ण-विद्या-वृत्त-गुण-संस्कार-भूत-भाव्य्-उपकारादि-परः।  
 </details>
+</details>
 
 
 > आश्रित-वात्सल्य-जलधिं  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -608,9 +665,12 @@ and am an ocean of tenderness for those dependent on Me.
 
 इत्यादि-प्रक्रियया दोषानादराय वात्सल्योक्तिः।
 </details>
+</details>
 
 
 > _शरणं प्रपद्यस्व_। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -623,10 +683,13 @@ seek Me alone for refuge.
 **व्रजति**-धातुः पूर्व-योजनायाम् अनुसन्धानमात्र-परतया व्याख्यातः।  
 इह तु रक्षिष्यतीति महाविश्वास-पूर्वक- विशिष्टाध्यवसाय-लक्षण- बुद्धि-विशेष-निरूढ-पदेन व्याचष्टे -- प्रपद्यस्वेति।  
 </details>
+</details>
 
 
 > **अहं त्वा सर्वपापेभ्यो**  
 यथोदित-स्वरूप-भक्त्यारम्भ-विरोधिभ्यः सर्वेभ्यः पापेभ्यो  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -642,9 +705,12 @@ I will release you from all evil, the nature of which has been explained as inco
 
 इत्यर्थः।
 </details>
+</details>
 
 
 > **मोक्षयिष्यामि;** मा शुचः। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -681,7 +747,6 @@ Grieve not.
 \[Both these interpretations of this famous verse are said to teach only Bhakti Yoga and not Prapatti. But the estion will rise in one's mind - why should it not be so taken;\]
 </details>
 
-
 <details><summary>विश्वास-टिप्पनी</summary>
 
 भक्ति-योगय् अशक्तस्यार्जुनस्य शोकस्य शमनायोक्तत्वाद्  
@@ -691,6 +756,7 @@ Grieve not.
 स्वतन्त्र-प्रपत्तिपरं व्याख्यातम्,  
 कृष्णोक्त-प्रपत्ति-बलस्य प्रमाणान्तर-सह-कृतस्याधारेण।  
 कुत उभयत्रोभयं नोक्तम् इति वेङ्कटनाथार्येण विरोध-परिहारे व्याख्यातम्। 
+</details>
 </details>
 </details>
 

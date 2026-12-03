@@ -6,14 +6,19 @@ title = "25 दंष्ट्राकरालानि च"
 
 ॥11.25॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥11.25॥ अवयवान्तरेभ्यो मुखानाम् अति-भीषणत्व-व्यञ्जनाय "**दंष्ट्रा**" इति श्लोकः,  
 स्वस्याति-भीतत्व-प्रदर्शनेन प्रसादनार्थं च।
 </details>
+</details>
 
 
 युगान्त-कालानलवत् सर्व-संहारे प्रवृत्तान्य् अति-घोराणि तव **मुखानि दृष्ट्वा दिशो न जाने सुखं च न लभे।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -27,10 +32,13 @@ Looking at Your mouths, extremely terrifying and like cosmic fire at the end of 
 **अति-घोराणीति** "**दंष्ट्रा-करालानि**" इत्यस्यार्थः।  
 कराल-शब्दो दन्तुरत्वं विकृतत्वं भीषणत्वं वाऽऽह।
 </details>
+</details>
 
 
 जगतां **निवास देवेश** ब्रह्मादीनाम् ईश्वराणाम् अपि परम-महेश्वर! मां प्रति प्रसन्नो भव;  
 यथाहं प्रकृतिं गतो भवामि, तथा कुर्व् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -48,6 +56,7 @@ O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even g
 
 किम् अर्जुने भगवतः क्रोधः, येन प्रसादः प्रार्थ्यते इत्यत्र प्रसाद-फलम् आह -- **यथाहम्** इति।
 </details>
+</details>
 
 
 एवं सर्वस्य जगतः स्वायत्त-स्थिति-प्रवृत्तित्वं दर्शयन् पार्थ-सारथी राज-वेष-च्छद्मनावस्थितानां धार्त्तराष्ट्राणां  
@@ -55,9 +64,12 @@ O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even g
 स च पार्थो भगवतः स्रष्टृत्वादिकं सर्वैश्वर्यं साक्षात्-कृत्य  
 तस्मिन्न् एव भगवति सर्वात्मनि धार्तराष्ट्रादीनाम् उपसंहारम् अनागतम् अपि तत्-प्रसाद-लब्धेन दिव्येन चक्षुषा पश्यन्न् इदं प्रोवाच --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
+</details>
 </details>
 </details>
 

@@ -6,14 +6,19 @@ title = "15 सर्वस्य चाहम्"
 
 ॥15.15॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥15.15॥ एक एव हि वायुः शारीरो ऽनेक-वृत्तिर् इति "पञ्चवृत्तिर् मनोवद् व्यपदिश्यते" \[ब्र॰ सू॰ 2।4।12\] इति सूत्र-भाष्येण "प्राणो ऽपानो व्यान उदानः समान इत्य् एतत् सर्वं प्राण एव" \[बृ॰ उ॰ 1।5।3\] इति श्रुत्योपपादितम्।  
 सर्वस्य चाहम् इति श्लोकस्यासाङ्गत्य-शङ्का-परिहारायोक्त-सामानाधिकरण्य-हेतु-परत्वेन सङ्गतिम् आह -- **अत्र परम-पुरुष-विभूति-भूताव्** इत्यादिना।
 </details>
+</details>
 
 तयोः सोम-वैश्वानरयोः **सर्वस्य** भूत-जातस्य **च** सकल-प्रवृत्ति-निवृत्ति-मूल-ज्ञानोदय-देशे हृदि  
 सर्वं मत्-सङ्कल्पेन नियच्छन्न् **अहम्** आत्मतया **सन्निविष्टः**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -28,6 +33,7 @@ title = "15 सर्वस्य चाहम्"
 आकाशवन् निविष्टत्व-व्यवच्छेदायाह -- **आत्मतया सन्निविष्ट** इति।  
 आत्मत्वोपपादनायोक्तं **सर्वं मत्-सङ्कल्पेन नियच्छन्न्** इति।
 </details>
+</details>
 
 तथाहुः श्रुतयः --
 
@@ -38,6 +44,8 @@ title = "15 सर्वस्य चाहम्"
 
 इत्याद्याः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 So the Srutis declare in the following texts: 'Entering within, He is the ruler of all things and the Self of all' (Tai. A., 3.11), 'He who, dwelling in the earth ৷৷. He who, dwelling in the self, is within the self ৷৷. who controls the earth' (Br. U. Madh., 3.7. 3. 22); 'The heart which is comparable to an inverted lotus-bud' (Ma. Na., 11.7); and 'Now, here, in the city of brahman, is an abode, a small lotus-flower' (Cha. U., 8.1.1).
@@ -46,6 +54,7 @@ So the Srutis declare in the following texts: 'Entering within, He is the ruler 
 <details><summary>वेङ्कटनाथः</summary>
 
 **तथाहुर्** इति। नियमनार्थम् अन्तः-प्रविष्टत्वेनात्मत्वेन चेमम् आहुर् इत्य् अर्थः।
+</details>
 </details>
 
 स्मृतयश् च --
@@ -56,13 +65,18 @@ So the Srutis declare in the following texts: 'Entering within, He is the ruler 
 
 इत्याद्याः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The Smrtis also declare thus: 'Visnu is the ruler of the whole universe, who permeates the universe' (V. P., 1.17. 20), 'He is the ruler of all, who is minutely small among those who are minutely small (Manu., 12.122); and 'He is the controller, the judge, the King, who is seated in your heart' (Ibid., 8.92).
 </details>
+</details>
 
 अतो **मत्त** एव सर्वेषां **स्मृतिर्** जायते;  
 स्मृतिः पूर्वानुभूत-विषयम् अनुभव-संस्कार-मात्रजं ज्ञानम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -76,8 +90,11 @@ Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge
 बाह्य-विषयानन्वितत्व-मत-व्युदासायोक्तं **पूर्वानुभूत-विषयम्** इति।  
 प्रत्यभिज्ञान-प्रत्यक्ष-व्यावृत्त्यर्थं **मात्र**-पदम्।
 </details>
+</details>
 
 **ज्ञानम्** इन्द्रिय-लिङ्गागम-योगजो वस्तु-निश्चयः; सो ऽपि मत्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -88,8 +105,11 @@ Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge
 
 गो-बलीवर्द-न्यायम् अभिप्रेत्य ज्ञान-पदं व्याचष्टे -- **इन्द्रिय-लिङ्गेति**।
 </details>
+</details>
 
 **अपोहनं च;** अपोहनं ज्ञान-निवृत्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -100,11 +120,14 @@ So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge.
 
 "अपोढ-दोषः" इत्यादि-प्रयोगानुसारेणापोहन-शब्दस्य निवृत्ति-परत्वम्; निवृत्तेः प्रतियोगि-साकाङ्क्षत्वेन प्रकृत-ज्ञान-प्रतियोगिकत्वं चाभिप्रेत्याह -- **अपोहनं ज्ञान-निवृत्तिर्** इति।
 </details>
+</details>
 
 अपोहनम् ऊहनं वा ऊहनम् ऊहः;  
 ऊहो नाम -- "इदं प्रमाणम् इत्थं प्रवर्तितुम् अर्हती"ति  
 प्रमाण-प्रवृत्त्य्-अर्हता-विषयं सामग्र्यादि-निरूपण-जन्यं प्रमाणानुग्राहकं ज्ञानम् ऊहो नाम वितर्कः;  
 स च मत्त एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -117,10 +140,13 @@ So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge.
 ऊहन-शब्दश् च भावे ल्युडन्त इत्याशयेनाह -- **ऊहनम् ऊह** इति।  
 **इत्थं प्रवर्तितुम् अर्हतीति** -- चाक्षुष-प्रमा रूपि-रूप-तद्-एकाश्रय-योग्य-चक्षुस्-सम्बन्ध-विषये प्रवर्तितुम् अर्हतीत्य् एवम्-आदि-रूप-प्रमाण-प्रवृत्त्य्-अर्हता-विषयम् इत्य् अर्थः।
 </details>
+</details>
 
 **वेदैश् च सर्वैर् अहम् एव वेद्यः।**  
 अतो ऽग्नि-वायु-सूर्य-सोमेन्द्रादीनां मद्-अन्तर्यामिकत्वेन मद्-आत्मकत्वात्  
 तत्-प्रतिपादन-परैर् अपि सर्वैर् वेदैर् अहम् एव वेद्यः; देव-मनुष्यादि-शब्दैर् जीवात्मेव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -138,6 +164,7 @@ Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, 
 > शरीरजैः कर्म-दोषैर् याति स्थावरतां नरः॥ \[मनुः 12।9\]
 
 इत्याद्य्-अनन्यथा-सिद्ध-वैदिक-लौकिक-प्रयोगान् मनुष्यादि-शब्दानाम् आत्म-पर्यन्तत्वं मुख्यम् एवेति भावः।
+</details>
 </details>
 
 **वेदान्तकृद्** वेदानाम् -- "इन्द्रं यजेत" (शत॰ ब्रा॰ 5।1।6), "वरुणं यजेत" (शत॰ ब्रा॰ 2।3।37) -- इत्य् एवमादीनाम् अन्तः फलम्;  
@@ -158,6 +185,8 @@ Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, 
 
 इति च।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, the fruition, of Vedic injunctions like 'Let sacrifice be made to Indra' and 'Let sacrifice be made to Varuna.' For, all Vedas find their consummation in fruition. 'Antakrt' means grantor of fruits. The meaning is: 'I alone am the grantor of the fruition described in the Vedas.' This has been already declared in the verses beginning from, 'Whichever devotee seeks to worship with faith whatever form' and ending with, 'From that faith he gets the objects of his desire, granted in reality by Me alone' (7.21 - 22); and also 'I am the enjoyer and the only Lord of all sacrifices' (9.24).
@@ -171,10 +200,13 @@ I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, t
 "अहं हि सर्व-यज्ञानां भोक्ता च प्रभुर एव च" \[9।24\] इतिवत्।  
 "वेदैश् च सर्वैर् अहम् एव वेद्य" इत्य् अनेन फलित-सर्व-कर्म-समाराध्यत्वानन्तरं तत्-फल-प्रदत्वोक्तिस् तैर् एव सङ्गतेति सूचयन् फलितम् अर्थं स-संवादम् आह -- **वेदोदित-फलस्ये**त्यादिना।
 </details>
+</details>
 
 **वेदविद् एव चाहं** वेदविच् चाहम् एव;  
 एवं मद्-अभिधायिनं वेदम् अहम् एव वेद।  
 इतो ऽन्यथा यो वेदार्थं ब्रूते, न स वेदविद् इत्य् अभिप्रायः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -186,12 +218,16 @@ I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is
 एवकारस्य यथा-श्रुतान्वये ऽयोग-व्यवच्छेदार्थत्वं स्यात्, तच् चायुक्तम्; भगवति वेद-वित्त्वायोगस्यायुक्तेः, अतो विशेष्यान्वयम् आह -- **वेदविच् चाहम् एवे**ति। "ये च वेद-विदो विप्राः" \[म॰ भा॰ 3।66।26\] इति भगवद्-अतिरिक्तानाम् अपि वेद-वित्त्व-प्रतीतेः।  
 **अहम् एवे**ति कथम् इतर-योग-व्यवच्छेद इत्य् अतस् तद्-अभिप्रायम् आह -- **एवं मद्-अभिधायिनम्** इति।
 </details>
+</details>
 
 अतो मत्त एव सर्व-वेदानां सार-भूतम् अर्थं शृणु --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, listen from Me alone the meaning or the essene of the Vedas.
+</details>
 </details>
 </details>
 

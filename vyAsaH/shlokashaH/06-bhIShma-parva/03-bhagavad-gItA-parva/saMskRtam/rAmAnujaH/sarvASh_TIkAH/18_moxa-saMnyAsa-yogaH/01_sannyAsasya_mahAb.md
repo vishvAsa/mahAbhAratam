@@ -13,6 +13,8 @@ title = "01 सन्न्यासस्य महाबाहो"
 तद्-आरम्भः सत्त्वोद्रेकाद् भवति,  
 सत्त्वोद्रेकश् च सात्त्विकाहार-सेवनयेत्य् उक्तम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 कर्तव्य-विशोधन-प्रधाने अन्तिमेऽध्याय-त्रिके ऽस्याध्यायस्य पश्चाद्-भावित्व-ज्ञापनाय  
@@ -25,12 +27,15 @@ title = "01 सन्न्यासस्य महाबाहो"
 तज्-ज्ञाने तु सन्-मात्र-विवक्षया **सत्**-शब्दः।  
 क्रमाद् एते सात्त्विक-राजस-तामसा इति विभागस् तु कस्यचिद् उत्प्रेक्षा-कल्पित इति।
 </details>
+</details>
 
 अनन्तरं मोक्ष-साधनतया निर्दिष्टयोस् त्याग-सन्न्यासयोर् ऐक्यं,  
 त्यागस्य स्वरूपं भगवति सर्वेश्वरे सर्व-कर्मणां कर्तृत्वानुसन्धानं,  
 सत्त्व-रजस्-तमसां कार्य-वर्णनेन सत्त्व-गुणस्योपादेयत्वं,  
 स्व-वर्णोचितानां कर्मणां परम-पुरुषाराधन-भूतानां परम-पुरुष-प्राप्ति-निर्वर्तन-प्रकारः,  
 कृत्स्नस्य च गीता-शास्त्रस्य सारार्थो भक्ति-योग इत्य् एते प्रतिपाद्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -47,8 +52,11 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 इति सङ्ग्रहारम्भोक्त-प्रधान-कर्तव्य-परो ऽत्र शास्त्र-सारार्थ-शब्द इत्य् अभिप्रायेणाऽऽह -- **सारार्थो भक्ति-योग** इति।
 </details>
+</details>
 
 तत्र तावत् त्याग-सन्न्यासयोः पृथक्त्वैकत्व-निर्णयाय स्वरूप-निर्णयाय चार्जुनः पृच्छति --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -57,6 +65,7 @@ title = "01 सन्न्यासस्य महाबाहो"
 सत्त्व-विवृद्धि--तद्-उपायादि-कथनं त्यागादि-विशिष्ट--मोक्ष-साधन-कर्मार्थतया।  
 सन्न्यास-शब्दस्याश्रम-विशेषादि-रूढेस् त्याग-मात्रे ऽपि शक्तः पृथक्त्वैकत्व-शङ्का।  
 वादि-विप्रतिपत्त्यादिभिः स्वरूप-विशेषानिश्चयः।
+</details>
 </details>
 
 ॥18.1॥ **अर्जुन उवाच** --  
@@ -72,6 +81,8 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 इत्यादिषु।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 18.1 Arjuna said Both Sannyasa and Tyaga as a means for release are enjoined in such Srutis: 'Not by rituals, nor by progeny, nor by rituals, nor by progeny, nor by wealth but by Tyaga alone do some attain immortality ৷৷.' (Ma. Na., 5.14). Ascertaining the truth about the Supreme Reality from a knowledge of Vedanta, and becoming purified in mind by the means of Sannyasa Yoga, these Yatis (ascetics), at the dissolution of their bodies, attain the Lord who is higher than the freed selves and become liberated from bondage' (Man. U., 3.2.6).
@@ -83,8 +94,11 @@ title = "01 सन्न्यासस्य महाबाहो"
 कर्म-स्वरूपे स्वर्गापवर्गादि-साधारणे त्यागादि-सञ्ज्ञक-विशेषण-योगाद् एव ह्य् अपवर्ग-साधनत्वम्।  
 अतः प्राप्ताप्राप्त-विवेकेन विशेषणे तत्-साधनत्व-व्यपदेशः।
 </details>
+</details>
 
 अस्य **सन्न्यासस्य त्यागस्य च तत्त्वं** याथात्म्यं **पृथग् वेदितुम् इच्छामि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -102,6 +116,7 @@ I want to know separately the truth, viz., whether Tyaga and Sannyasa are synony
 पृथक्त्व-निर्देशस् तु संशय-कोट्य्-अन्यतरोपक्षेप-मात्र-परः।  
 "पृथक्त्वम् अस्ति चेत् तद् वेदितुम् इच्छामि" इति वा वाक्यावृत्तिर् इत्य् अभिप्रायेणाऽऽह -- **किम्** इति।
 </details>
+</details>
 
 अयम् अभिप्रायः --  
 किम् एतौ सन्न्यास-त्याग-शब्दौ पृथग्-अर्थौ,  
@@ -109,16 +124,22 @@ I want to know separately the truth, viz., whether Tyaga and Sannyasa are synony
 यदा पृथग्-अर्थौ, तदानयोः पृथक्त्वेन स्वरूपं वेदितुम् इच्छामि।  
 एकत्वे ऽपि तस्य स्वरूपं वक्तव्यम् इति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The import is this. Do these two terms Sannyasa and Tyaga have different meanings or do they signify the same thing; If they signify different things, I want to know their different natures. If they are synonymous, their identical nature should be elucidated.
 </details>
+</details>
 
 अथानयोर् एकम् एव स्वरूपं, तच् चेदृशम् इति निर्णेतुं वादि-विप्रतिपत्तिं दर्शयन् श्रीभगवान् उवाच --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Then, in order to prove that the nature of both is identical and that it is such and such, the Lord explains, showing the disagreements among some disputants:
+</details>
 </details>
 </details>
 

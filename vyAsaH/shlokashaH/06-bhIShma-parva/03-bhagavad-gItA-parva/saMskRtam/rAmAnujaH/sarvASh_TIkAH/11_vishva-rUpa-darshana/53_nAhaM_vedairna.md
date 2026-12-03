@@ -6,12 +6,17 @@ title = "53 नाहं वेदैर्न"
 
 ॥11.53॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उत्तर-श्लोकस्यैतद्-उपपादकतया न पौनरुक्त्यम् इत्याशयेन तम् अवतारति -- **कुत इत्य् अत्राहेति**।
 </details>
+</details>
 
 वेदैर् अध्यापन-प्रवचनाध्ययन-श्रवण-जप-विषयैर् याग-दान-होम-तपोभिश् च मद्-भक्ति-रहितैः केवलैर् यथावद् अवस्थितो **ऽहं द्रष्टुं न शक्यः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -29,8 +34,11 @@ Sri Krsna says By Vedas, i.e., by mere study, teaching etc., of these sacred tex
 इत्यादि-श्रुत्यवगतत्वाद् **मद्-भक्ति-विरहितैर्** इत्य् उक्तम्।  
 एवं-विध-शब्दो मानुषत्वादि-भ्रमानर्हत्वाप्राकृतत्वादि-पर इत्याह -- **यथावद् अवस्थितो ऽहम्** इति।
 </details>
+</details>
 
 **अनन्यया तु भक्त्या** तत्त्वतः शास्त्रैर् **ज्ञातुं, तत्त्वतः साक्षात्कर्तुं**, तत्त्वतः **प्रवेष्टुं च शक्यः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -91,6 +99,7 @@ But by single-minded devotion i.e., by devotion characterised by extreme ardour 
 
 इति।
 </details>
+</details>
 
 **तथा च श्रुतिः --**  
 
@@ -98,6 +107,8 @@ But by single-minded devotion i.e., by devotion characterised by extreme ardour 
 > यम् एवैष वृणुते तेन लभ्यस् तस्यैष आत्मा विवृणुते तनूं स्वाम्॥ (कठ॰ 2।23)  
 
 **इति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -116,6 +127,7 @@ So describes a Sruti passage:
 इत्यादाव् इव केवलानां निषेधः।  
 यच्-छब्दानूदितो वरणीयता-हेतु-गुण-विशेषो भक्तिर् एवेत्य् अर्थ-स्वभावाद् उपबृंहण-बलाच् च सिद्धम्।  
 अत्र तनु-शब्दस्य विग्रह-परत्वे स्वरूपादिकं, तत्-परत्वे च विग्रहादिकम् अर्थ-लब्धम्।
+</details>
 </details>
 </details>
 

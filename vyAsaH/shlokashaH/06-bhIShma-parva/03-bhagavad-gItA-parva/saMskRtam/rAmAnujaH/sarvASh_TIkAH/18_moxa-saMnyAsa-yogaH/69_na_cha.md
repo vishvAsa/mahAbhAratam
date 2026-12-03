@@ -6,22 +6,30 @@ title = "69 न च"
 
 ॥18.69॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 स्व-शास्त्र-व्याख्यानस्य स्व-प्राप्ति-साधनत्वे द्वारम् उच्यते --  
 **न च तस्मात्** इति श्लोकेन।
 </details>
+</details>
 
 
 सर्वेषु **मनुष्येष्व्** इतः पूर्वं **तस्माद् अन्यो** मनुष्यो **मे न कश्चित् प्रियकृत्तमो** ऽभूत्,  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 There never exists nor has existed anyone other than such a person as described, who does greater service to Me than he.
 </details>
+</details>
 
 
 इत उत्तरं **च न भविता;**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,9 +43,12 @@ In the future too, there will not be another such.
 काल-त्रय-वर्ति-निषेधे ऽर्थ-गौरवेण तात्पर्य-सिद्ध्यर्थं  
 **मनुष्येष्व् इतः पूर्वम्** इत्याद्य् उक्तम्।
 </details>
+</details>
 
 
 अयोग्यानां प्रथमम् उपादानं योग्यानाम् अकथनाद् अपि तत्-कथनस्यानिष्टतमत्वात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -65,7 +76,7 @@ The first reference is to those who are not worthy to hear the Gita. It is meant
 "छन्दसि लुङ्लङ्लिटः" \[अष्टा.3।4।6\] इति विधानात्;  
 अन्यथा "स गुरुम् एवाभिगच्छेत्" \[मुं.उ.1।2।12\] इति प्रथमेन वाक्येनानन्वयात्।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

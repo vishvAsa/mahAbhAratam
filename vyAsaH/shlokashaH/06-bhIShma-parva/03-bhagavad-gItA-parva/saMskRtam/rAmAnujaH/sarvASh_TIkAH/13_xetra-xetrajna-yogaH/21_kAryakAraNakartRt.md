@@ -6,12 +6,17 @@ title = "21 कार्यकारणकर्तृत्वे हेतु�
 
 ॥13.20॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.21॥ अथान्योन्य-संसृष्टयोः प्रकृति-पुरुषयोः संसर्ग-विशेष-निबन्धनो व्यापार-भेद उच्यते -- **कार्य-कारण** इति श्लोकेन।
 </details>
+</details>
 
 कार्यं शरीरं, कारणानि ज्ञान-कर्मात्मकानि समनस्कानीन्द्रियाणि;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -26,9 +31,12 @@ The 'Karya' means the body, the 'Karanas' mean the instruments, i.e., the senses
 एतेन "कार्यं भूत-तन्मात्र-रूपेण दश-विधं कारणं बुद्ध्य्-अहङ्कार-रूपेण त्रयोदश-विधं तेषां स्वरूपोत्पत्तौ प्रति-क्षण-परिणामे च हेतुर् मूल-प्रकृतिः" इत्यादि-व्याख्यानान्तराणि निरस्तानि।  
 "कार्य-करण-कर्तृत्वे" इति (शं.) परोक्तं पाठान्तरम् अप्रसिद्धेर् अनादृतम्।
 </details>
+</details>
 
 तेषां क्रिया-कारित्वे पुरुषाधिष्ठिता **प्रकृतिर्** एव **हेतुः**;  
 पुरुषाधिष्ठित-क्षेत्राकार-परिणत-प्रकृत्याश्रया भोग-साधन-भूता क्रिया इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,10 +55,13 @@ In their operations, the Prakrti, subservient to the self, is alone the causal f
 ननु "पुरुषाधिष्ठिता प्रकृतिर्" इत्य् अयुक्तं; प्रलय-दशायां करण-कलेवर-विधुरस्य संसारिणः स्वेच्छया प्रकृत्य्-अधिष्ठानासम्भवाद् इत्य् अत्राह -- **पुरुषाधिष्ठित-क्षेत्राकार-परिणते**ति।  
 भोग-तत्-साधनयोर् आश्रयत्व-लक्षणं हेतुत्वम् इह विविच्यत इत्य् अभिप्रायेण प्रकृत्याश्रयत्वादि-कथनम्।
 </details>
+</details>
 
 **पुरुषस्य** त्व् अधिष्ठातृत्वम् एव;  
 तद्-अपेक्षयाधिकं "कर्ता शास्त्रार्थवत्त्वात्" (ब्र॰ सू॰ 2।3।33) इत्यादिकम् उक्तं,  
 शरीराधिष्ठान-प्रयत्न-हेतुत्वम् एव हि पुरुषस्य कर्तृत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -68,9 +79,12 @@ In regard to this, the authority is the aphorism, 'The self is an agent, on acco
 ततश् चान्यत्रैव कर्तृत्वम् औपचारिकम् इति फलितम्।  
 यदि पुनर् यथा-स्वं व्यापाराश्रयत्वम् एव सर्वेषां कर्तृत्वम् इत्य् उच्यते, तथापि पुरुषस्य कर्तृत्वं मुख्यम् एव।
 </details>
+</details>
 
 प्रकृति-संसृष्टः **पुरुषः सुख-दुःखानां भोक्तृत्वे हेतुः;**  
 सुख-दुःखानुभवाश्रय इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -104,9 +118,12 @@ The self (Purusa) associated with the body is the cause for experiencing pleasur
 इत्य् अधिष्ठानायुगपत्-प्रवृत्तिभ्यां पुरुष-तद्-बहुत्व-कल्पनं च भज्येत।  
 अत्र "पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान् गुणान्" +++(←अग्रिम-श्लोकेऽन्वयः)+++
 </details>
+</details>
 
 एवम् अन्योन्य-संसृष्टयोः प्रकृति-पुरुषयोः कार्य-भेद उक्तः;  
 पुरुषस्य स्वतः स्वानुभवैक-सुखस्यापि वैषयिक-सुख-दुःखोपभोग-हेतुत्वम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -116,6 +133,7 @@ Thus, has been explained the difference in the operations of the Prakrti and of 
 <details><summary>आदिदेवानन्दः (अग्रिम-श्लोकार्धम्)</summary>
 
 The term Guna figuratively represents effects. The self (in Its pristine nature) experiences Itself by Itself, as nothing buy joy. But when dwelling in the body, i.e., when It is in conjunction with the Prakrti, It experiences the alities born of Prakrti, namely, happiness, pain etc., which are the effects of Gunas like Sattva etc. He explains the cause of conjunction with the Prakrti:
+</details>
 </details>
 </details>
 

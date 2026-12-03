@@ -6,14 +6,19 @@ title = "23 नियतं"
 
 ॥18.23॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥18.23॥ **अधिकार्यंशेनेति** -- अविभक्तत्व-विभक्तत्वादि-विशेषित-कर्माधिकारि-स्वरूपानुसन्धानेनेत्य् अर्थः।  
 विशिष्टे कर्मणि विशेषणतयाऽधिकारिणोऽंशत्वोक्तिः।
 </details>
+</details>
 
 **नियतं** स्व-वर्णाश्रमोचितं,  
 **सङ्गरहितं** कर्तृत्वादि-सङ्ग-रहितम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -28,9 +33,12 @@ title = "23 नियतं"
 **आदि**-शब्देन ममता गृह्यते।  
 "मुक्तसङ्गोऽनहंवादी" \[18।26\] इत्यादि-कथितः कर्तृ-धर्म इह तद्-द्वारा कर्म-विशेषणत्वेन योजितः।
 </details>
+</details>
 
 **अरागद्वेषतः कृतं** कीर्ति-रागाद् अकीर्ति-द्वेषाच् च न कृतम्;  
 अदम्भेन कृतम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -47,8 +55,11 @@ and 'without desire or aversion' means that it is not done through desire to win
 
 इत्याद्य्-उक्त-प्रतिषेधार्थम् इदम् इत्य् अभिप्रायेणाऽऽह -- **अदम्भेनेति**।
 </details>
+</details>
 
 **अफलप्रेप्सुना** अफलाभिसन्धिना कार्यम् इत्य् एव कृतं **यत् कर्म, तत् सात्त्विकम् उच्यते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -59,7 +70,7 @@ when obligatory works are performed in the above-mentioned way by one who is not
 
 **कार्यम् इत्य् एवेति** सात्त्विक-त्याग-स्मारणम्।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

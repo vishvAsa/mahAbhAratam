@@ -7,6 +7,8 @@ title = "08 आयुःसत्त्वबलारोग्यसुखप�
 ॥17.8॥ सत्त्व-गुणोपेतस्य सत्त्वमया आहाराः प्रिया भवन्ति।  
 सत्त्वमयाश् चाहारा **आयु**र्-विवर्धनाः पुनर् अपि **सत्त्व**स्य विवर्धनाः।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 To a man endowed with Sattva, foods preponderating in Sattva become dear. The foods preponderating in Sattva promote longevity. Again they promote intellectual alertness.
@@ -21,6 +23,7 @@ To a man endowed with Sattva, foods preponderating in Sattva become dear. The fo
 आयुषः सर्व-पुरुषार्थ-निष्पादनोपयोगित्वेन प्रथम-ग्रहणं,  
 सत्त्वस्य तु विशेषतो मुमुक्षोर् अपेक्षितत्वात् तद्-अनन्तरोक्तिः।
 </details>
+</details>
 
 सत्त्वम् अन्तःकरणम्; अन्तःकरण-कार्यं ज्ञानम् इह सत्त्व-शब्देनोच्यते।  
 
@@ -28,6 +31,8 @@ To a man endowed with Sattva, foods preponderating in Sattva become dear. The fo
 
 इति सत्त्वस्य ज्ञान-विवृद्धि-हेतु-वचनात्।  
 आहारो ऽपि सत्त्वमयो ज्ञान-विवृद्धि-हेतुः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -48,10 +53,13 @@ To a man endowed with Sattva, foods preponderating in Sattva become dear. The fo
 यथा तत्तद्-द्रव्य-गतानां रसादीनां शरीर-धात्व्-आदि-पोषकत्वेन शास्त्राभिहित-तत्तद्-द्रव्याणाम् अपि तथा व्यपदेशः,  
 तथेहापि सत्त्व-गुणस्य ज्ञान-विवृद्धि-हेतुत्वे तद्-आश्रयस्याहार-द्रव्यस्यापीत्य् अभिप्रायेणाऽऽह -- **सत्त्वात् सञ्जायते ज्ञानम्** इति।
 </details>
+</details>
 
 तथा **बलारोग्य**योर् अपि विवर्धनाः; **सुख**-प्रीत्योर् अपि **विवर्धनाः।**  
 परिणाम-काले स्वयम् एव सुखस्य विवर्धनाः;  
 तथा प्रीति-हेतु-भूत-कर्मारम्भ-द्वारेण प्रीति-वर्धनाः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -72,13 +80,17 @@ likewise, they promote strength and health; they also promote pleasure and happi
 
 कट्व्-अम्ल -- इत्यदिन
 </details>
+</details>
 
 **रस्याः** मधुर-रसोपेताः; **स्निग्धाः** स्नेह-युक्ताः; **स्थिराः** स्थिर-परिणामाः; **हृद्याः** रमणीय-वेषाः;  
 एवं-विधाः सत्त्वमया **आहाराः** **सात्त्विक**स्य पुरुषस्य **प्रियाः।**  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 They are sweet, viz., abundant in sweet juices. They are mixed with oil, viz., wholly oily. They are substantial, viz., they originate substantial effects. They are agreeable viz., they appear to the eye in beautiful forms. Food of this kind, full of Sattva-guna, is dear to the person characterised by Sattva.
+</details>
 </details>
 </details>
 

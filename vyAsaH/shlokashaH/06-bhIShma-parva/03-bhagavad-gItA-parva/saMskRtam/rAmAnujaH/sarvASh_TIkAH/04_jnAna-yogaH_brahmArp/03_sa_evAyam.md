@@ -8,6 +8,8 @@ title = "03 स एवायम्"
 सख्येनातिमात्र-भक्त्या च माम् एव प्रपन्नाय  
 **ते मया प्रोक्तः** -- सपरिकरः सविस्तरम् उक्त इत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 It is the same ancient, unchanged Yoga which is now taught to you, who out of friendship and overwhelming devotion have resorted to Me whole-heartedly. The meaning is that it has been taught to you fully with all its accessories.
@@ -33,9 +35,12 @@ It is the same ancient, unchanged Yoga which is now taught to you, who out of fr
 परिकरो ऽङ्गं, शब्दस्य प्रपञ्चो विस्तरः;  
 अङ्गोक्तिर् अप्य् अत्र सविस्तरेति भावः।
 </details>
+</details>
 
 मद्-अन्येन केनापि ज्ञातुं वक्तुं वा न शक्यं  
 यत इदं वेदान्तोदितम् **उत्तमं रहस्यं** ज्ञानम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -57,12 +62,16 @@ Because it is the most mysterious knowledge declared in the Vedanta, it cannot b
 उत्तम-रहस्यत्वे हेतुः -- **वेदान्तोदितम्** इति।  
 नपुंसक-निर्देश-योग्यं विशेष्यम् उक्तं -- **ज्ञानम्** इति।
 </details>
+</details>
 
 अस्मिन् प्रसङ्गे भगवद्-अवतार-याथात्म्यं यथावद् ज्ञातुम् अर्जुन उवाच --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 In this connection, in order to know the truth about the Lord's descent correctly, Arjuna asked:
+</details>
 </details>
 </details>
 

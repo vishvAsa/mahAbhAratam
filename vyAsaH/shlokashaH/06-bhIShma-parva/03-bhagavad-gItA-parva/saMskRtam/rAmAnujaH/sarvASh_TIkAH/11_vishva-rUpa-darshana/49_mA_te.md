@@ -6,6 +6,8 @@ title = "49 मा ते"
 
 ॥11.49॥ ईदृश-घोर-रूप-दर्शनेन **ते** या व्यथा, यश् **च विमूढ-भावो** वर्तते, तद् उभयं **मा** भूत्;
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Whatever fear and whatever perlexity have been caused to you by seeing My terrible form, may it cease now.
@@ -20,8 +22,11 @@ Whatever fear and whatever perlexity have been caused to you by seeing My terrib
 "अभूत्" इत्य् अध्याहारे ऽपि एतद्-रूप-दर्शनस्य व्यथाद्यभाव-हेतुत्व-प्रतीतिः स्यात्;  
 तद्-वारणाय व्याचष्टे -- **ईदृश-घोर-रूप-दर्शनेनेत्यादिना**।
 </details>
+</details>
 
 त्वयाऽभ्यस्त-पूर्वम् एव सौम्य-रूपं दर्शयामि; **तद् एवेदं** मम **रूपं प्रपश्य।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,6 +40,7 @@ I shall show you the benign form to which you were accustomed before. Behold now
 वर्तमानत्वात् **तद् एवेदं**-शब्देन रूप-द्वयस्यैक-कालीनत्व-भ्रम-व्युदासाय  
 वर्तमान-सामीप्य-परं **तद्** इत्य् अभिप्रायेण -- **दर्शयामीत्य्** अध्याहृतम्।  
 तथा चेदं-शब्दः प्रदर्श्यमान-पर इति भावः।
+</details>
 </details>
 </details>
 

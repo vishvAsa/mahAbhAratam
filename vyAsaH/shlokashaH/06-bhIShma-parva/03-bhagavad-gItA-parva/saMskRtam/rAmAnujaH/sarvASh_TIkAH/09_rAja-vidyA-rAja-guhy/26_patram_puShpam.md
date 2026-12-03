@@ -6,6 +6,8 @@ title = "26 पत्रम् पुष्पम्"
 
 ॥9.26॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥9.26॥ समाने ऽप्य् आयासे प्राप्य-वैषम्यम् उक्तम्;  
@@ -13,8 +15,11 @@ title = "26 पत्रम् पुष्पम्"
 मद्-यजन-शीलानाम् इत्य् अर्थः।  
 **अयम् अपीति** उपास्य-सौलभ्यातिशय-प्रयुक्तोपाय-सौकर्य-रूप इत्य् अर्थः।
 </details>
+</details>
 
 सर्व-सुलभं **पत्रं** वा **पुष्पं** वा **फलं** वा तोयं वा **यो भक्त्या मे प्रयच्छति** --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -49,8 +54,11 @@ Whoever offers to Me with true devotion a leaf, or a flower, or a fruit or water
 
 इत्यादि।
 </details>
+</details>
 
 अत्यर्थ-मत्-प्रियतया तत्-प्रदानेन विना आत्म-धारणम् अलभमानतया तद्-एक-प्रयोजनो यो मे पत्रादिकं ददाति,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -62,8 +70,11 @@ That true devotion is love of such an exalted kind that the devotee cannot susta
 भक्त्येति। **भक्त्येत्य्** अनेन दृष्टादृष्ट-प्रत्यवाय-परिहार-फलान्तर-हेतुत्व-व्यवच्छेदः;  
 तद् व्यञ्जयति -- **अत्यर्थम्** इति।
 </details>
+</details>
 
 तस्य **प्रयतात्मनः** तत्-प्रदानैक-प्रयोजनत्व-रूप-शुद्धि-युक्त-मनसः **तत्** तथा-विध**भक्त्युपहृतम्**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -97,10 +108,13 @@ Such an offering coming from a heart rendered pure with that singleness of purpo
 इति।  
 फलाभिलाषिणाम् अपि काचिद् भक्तिर् अस्तीति तद्-व्युदासाय तच्-छब्द इत्य् अभिप्रायेण **तथा-विध-भक्त्युपहृतम्** इत्य् उक्तम्।
 </details>
+</details>
 
 **अहं** सर्वेश्वरो निखिल-जगद्-उदय-विभव-लय-लीलो ऽवाप्त-समस्त-कामः सत्य-सङ्कल्पो  
 ऽनवधिकातिशयासङ्ख्येय-कल्याण-गुण-गणः स्वाभाविकानवधिकातिशयानन्द-स्वानुभवे वर्तमानो ऽपि  
 मनोरथ-पथ-दूरवर्ति प्रियं प्राप्येव **अश्नामि।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -127,6 +141,7 @@ I, the Lord of the universe, whose sport consists in the origin, maintenance and
 इत्य् अस्यार्थम् अभिप्रयन्न् आह -- **मनोरथेति**।  
 **अश्नामि** इत्य् उपभोग-मात्र-लक्षणा; तेन निवेद्याभावे पत्रादिकम् अपि निवेद्यं स्याद् इति व्यज्यते।
 </details>
+</details>
 
 यथोक्तं मोक्षधर्मे --  
 
@@ -134,6 +149,8 @@ I, the Lord of the universe, whose sport consists in the origin, maintenance and
 > ताः सर्वाः शिरसा देवः प्रतिगृह्णाति वै स्वयम्॥ (महा॰ शा॰ 340।64)  
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -149,15 +166,19 @@ Thus it is declared in the Moksa-dharma: "Whatever acts are consecrated by those
 इति भगवत्-पादोपसर्पणम् उक्त्वा  
 परमैकान्ति-जन-दत्तानां भगवतात्यादरेण शिरसा प्रतिग्रहो मोक्ष-धर्मे ऽभिहित इत्याह -- **यथोक्तम्** इति।
 </details>
+</details>
 
 यस्माज् ज्ञानिनां महात्मनां वाङ्-मनसागोचरो ऽयं विशेषस्  
 तस्मात् त्वं च ज्ञानी भूत्वोक्त-लक्षण-भक्ति-भारावनतात्मात्मीयः  
 कीर्तन-यतनार्चन-प्रणामादिकं सततं कुर्वाणो  
 लौकिकं वैदिकं च नित्य-नैमित्तिकं कर्म चेत्थं कुर्व् इत्य् आह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna proceeds to say: As there is this distinctive excellence, incomprehensible by speech and mind in respect of these great men called the Jnanins, you also, following them, become a Jnanin, i.e., have your self and all your belongings 'bent down,' i.e., dedicated, under the weight of Bhakti as prescribed earlier. Be always singing My praises, doing My services, worshipping Me and prostrating before Me; also perform your secular and Vedic duties, periodical and occasional, in this manner.'
+</details>
 </details>
 </details>
 

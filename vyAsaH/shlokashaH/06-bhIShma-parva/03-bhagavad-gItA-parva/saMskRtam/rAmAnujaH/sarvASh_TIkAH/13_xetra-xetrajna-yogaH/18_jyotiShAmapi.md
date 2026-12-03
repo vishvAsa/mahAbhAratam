@@ -9,6 +9,8 @@ title = "18 ज्योतिषामपि"
 दीपादयस् तु विषयेन्द्रिय-सन्निकर्ष-विरोधि-सन्तमस-निरसन-मात्रं कुर्वते;  
 तावन्मात्रेणैव तेषां प्रकाशकत्वम्।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This (self) alone is the 'light' which illuminates things like the sun, a lamp, a gem etc. It is knowledge alone in the form of the effulgence of the self which illuminates a lamp, the sun etc. But a lamp etc., dispel the darkness that intervenes between the sense of sight and its subject. Their illuminating power is limited to this extent.
@@ -30,9 +32,12 @@ This (self) alone is the 'light' which illuminates things like the sun, a lamp, 
 
 **तावन्मात्रेण**; न तु साक्षात् प्रकाश-जनकत्वेनापीत्य् अर्थः।
 </details>
+</details>
 
 **तमसः परम् उच्यते** -- तमः-शब्दः सूक्ष्मावस्थ-प्रकृति-वचनः;  
 प्रकृतेः परम् उच्यत इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -55,8 +60,11 @@ This is said to be beyond Tamas (darkness). The term Tamas denotes Prakrti in it
 **परम्** अन्यद् इत्य् अर्थः। भोक्तृतया प्रधान-भूतम् इति वा। प्राग् अपि हि ते परावरतया प्रकृती विभक्ते।  
 **उच्यत** इति -- "**निर्गुणः प्रकृतेः परः**" इत्यादिष्व् इति शेषः।
 </details>
+</details>
 
 अतो **ज्ञानं ज्ञेयं** -- ज्ञानैकाकारम् इति ज्ञेयं;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -68,8 +76,11 @@ Therefore, It is to be comprehended as knowledge, i.e., to be understood as of t
 एतेन जड-वैलक्षण्यं विवक्षितम् इत्य् अभिप्रायेणाह -- **अत** इति।  
 पूर्ववद् वैधर्म्यानुसन्धान-शक्यतायां ज्ञेय-शब्दस्य तात्पर्यम्, अन्यथा पौनरुक्त्याद् इत्य् अभिप्रायेणाह -- **ज्ञानैकाकारम् इति ज्ञेयम्** इति।
 </details>
+</details>
 
 तच् च **ज्ञान-गम्यम्** -- अमानित्वादिभिर् उक्तैर् ज्ञान-साधनैः प्राप्यम् इत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -81,8 +92,11 @@ It is attainable by means of knowledge - such as modesty etc., already described
 **ज्ञान-गम्यम्** इत्य् अत्र सर्व-साधारण-ज्ञान-विषयत्व-मात्राभिधाने प्रयोजनाभावात्, **ज्ञेयम्** इत्य् अनेन पौनरुक्त्याद्, गम्य-शब्दस्य प्राप्य-पर्यायत्व-प्रसिद्धेश् च प्रकृति-सङ्गतं विवक्षितम् आह -- **अमानित्वादिभिर्** इति।  
 **एतज् ज्ञानम्** \[13।12\] इतिवद् अत्रापि करण-व्युत्पत्तिं व्यनक्ति -- **ज्ञान-साधनैर् उक्तैर्** इति।
 </details>
+</details>
 
 **हृदि सर्वस्य विष्ठितं** -- सर्वस्य मनुष्यादेर् हृदि विशेषेणावस्थितं सन्निहितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -97,6 +111,7 @@ It is present in the heart of all, i.e., It is specially settled, or present in 
 
 स्थिति-शब्दस्यात्र मुख्यार्थायोगात् सन्निधि-मात्र-परत्वम् उक्तम्।  
 "सर्वस्य गृहे ऽप्य् अयम् एव व्रीहिः" इतिवज् जात्य्-ऐक्य-विवक्षया सर्वस्य हृदि स्थिति-निर्देशः।
+</details>
 </details>
 </details>
 

@@ -6,13 +6,18 @@ title = "15 स्वयमेवात्मनाऽत्मानं"
 
 ॥10.15॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 देवादीनां भगवद्-वैभवे वक्तृत्व-योग्यता प्रतिक्षिप्ता;  
 अथ भगवत एव स्व-वैभव-वचन-योग्यताम् आह -- **स्वयम् एव** इति श्लोकेन।
 </details>
+</details>
 
 हे **पुरुषोत्तम**, **आत्मना आत्मानं त्वं स्वयम् एव** स्वेनैव ज्ञानेन **वेत्थ**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -29,8 +34,11 @@ O Supreme Person, You Yourself know Yourself by Yourself; namely, by virtue of Y
 यद् वा **आत्मना** इत्य् अस्य व्याख्या -- **ज्ञानेने**ति;  
 "आत्मा जीवे" इत्यारभ्य "यत्ने ऽर्के ऽग्नौ मतौ वायौ" इति पाठात्।
 </details>
+</details>
 
 **भूत-भावन** सर्वेषां भूतानाम् उत्पादयितः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -41,8 +49,11 @@ O Creator of beings, namely, O Originator of all beings!
 
 भावन-शब्दस्य चिन्ताद्य्-अर्थ-परत्व-व्युदासायाह -- **उत्पादयितर्** इति।
 </details>
+</details>
 
 **भूतेश** सर्वेषां भूतानां नियन्तः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -54,10 +65,13 @@ O Lord of all beings, namely, O Controller of all beings!
 भूतेश-जगत्-पति-शब्दयोः पौनरुक्त्य-शङ्का-व्युदासाय नियन्तृत्व-स्वामित्व-कथनम्।  
 रक्षणे व्युत्पन्नस्यापि पति-शब्दस्य शेषित्वे रूढिः।
 </details>
+</details>
 
 **देवदेव** दैवतानाम् अपि परम-दैवत;  
 यथा मनुष्य-मृग-पक्षि-सरीसृपादीन् सौन्दर्य-सौशील्यादि-कल्याण-गुण-गणैर् दैवतान्य् अतीत्य वर्तन्ते  
 तथा तानि सर्वाणि दैवतान्य् अपि तैस् तैर् गुणैर् अतीत्य वर्तमान;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -76,12 +90,16 @@ O God of gods, namely, O the Supreme Deity even of all divinities! Just as the g
 यथा देवादीनां कीटाः, तथा परमात्मनो देवा अपि -- "कीटाः समस्ताः सुराः दृष्टे यत्र" इति ह्य् आहुः।  
 **सौन्दर्य-सौशील्ये**ति विग्रह-गुणानाम् आत्म-गुणानां चोपलक्षणम्।
 </details>
+</details>
 
 **जगत्पते** जगत्-स्वामिन्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 O Ruler of the universe, O Master of the universe!
+</details>
 </details>
 </details>
 

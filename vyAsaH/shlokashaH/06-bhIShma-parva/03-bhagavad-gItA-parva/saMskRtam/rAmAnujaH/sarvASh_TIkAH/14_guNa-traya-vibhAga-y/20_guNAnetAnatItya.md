@@ -6,16 +6,21 @@ title = "20 गुणानेतानतीत्य"
 
 ॥14.20॥ 
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.20॥ तद् एवम् अनेक-श्रुति-स्मृत्यादि-विरुद्धं मुक्तस्य भगवत्त्वं कथम् उच्यत इति शङ्कायाम्  
 उक्तम् अर्थं "**कर्तृभ्य**" इत्यादिनानूद्यानन्तर-श्लोकम् अवतारयति --  
 **स भगवद्-भावः कीदृश** इति।
 </details>
+</details>
 
 अयं देही **देह-समुद्भवान्** देहाकार-परिणत-प्रकृति-समुद्भवान् एतान् सत्त्वादीन् **त्रीन् गुणान् अतीत्य** तेभ्यश् चान्यं ज्ञानैकाकारम् आत्मानं पश्यन्  
 **जन्म-मृत्यु-जरा-दुःखैर् विमुक्तो ऽमृतम्** आत्मानम् अनुभवति।  
 एष मद्-भाव इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -34,12 +39,16 @@ The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest
 **आत्मानम् अनुभवती**ति।  
 **एष मद्-भाव इत्य् अर्थ** इति -- एष इति न पुनः श्रुत्यादि-विरुद्ध इत्य् अर्थः।
 </details>
+</details>
 
 अथ गुणातीतस्य स्वरूप-सूचनाचार-प्रकारं गुणात्यय-हेतुं च पृच्छन्न् अर्जुन उवाच --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna now wants to know about the characteristics of one who has transcended the Gunas and the means of such transcendence:
+</details>
 </details>
 </details>
 

@@ -2,7 +2,7 @@
 title = "35 एतान्न हन्तुमिच्छामि"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.35॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

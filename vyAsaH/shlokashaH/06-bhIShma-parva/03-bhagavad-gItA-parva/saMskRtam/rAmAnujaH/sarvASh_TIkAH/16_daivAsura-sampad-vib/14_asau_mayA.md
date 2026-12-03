@@ -6,12 +6,17 @@ title = "14 असौ मया"
 
 ॥16.14॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥16.14॥ एवम् इष्ट-प्राप्ताव् अभिप्राय उक्तः; अथानिष्ट-निवृत्ताव् उच्यते -- **असौ मयेति**।
 </details>
+</details>
 
 **असौ मया** बलवता **हतः शत्रुः**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -22,8 +27,11 @@ This enemy has been slain by me, powerful as I am.
 
 अत्र **मया** इत्यादेः शत्रु-हननोपयुक्त-गुणवत्ताभिमान-गर्भताम् आह -- **बलवतेति**।
 </details>
+</details>
 
 **अपरान् अपि** शत्रून् अहं शूरो धीरश् **च हनिष्ये**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -35,8 +43,11 @@ I shall slay other enemies also - I who am heoric and valiant.
 **शूरः** व्याघ्रादिवत् पर-बलं तृणीकृत्य निर्भय-प्रवेश-शीलः; "शूरं भीरुं कविं जडम्" इति शूरस्य भीरु-प्रतियोगिकत्वेन पाठात्।  
 वीरो ऽत्र पराक्रमे ग्लान्यादि-विकार-रहितः।
 </details>
+</details>
 
 किम् अत्र मन्द-धीभिर् दुर्बलैः परिकल्पितेनादृष्टादि-परिकरेण।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -55,8 +66,11 @@ What is the use of the conception of destiny, which is only an imagination of we
 इति न्यायाद् इति भावः।  
 **परिकल्पितेनेति** -- न तु लोकायत-शब्द-विवक्षित-प्रत्यक्षान्वय-व्यतिरेक-रूप-प्रमाण-सिद्धेनेत्य् अर्थः।
 </details>
+</details>
 
 तथा च -- **ईश्वरो ऽहं** स्वाधीनो ऽहम्, अन्येषां चाहम् एव नियन्ता।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -71,8 +85,11 @@ Similarly: I am 'the lord,' viz., I am independent, and I am also the ruler of o
 स्व-व्यतिरिक्त-समस्त-नियन्तृत्वाभिमानो ऽप्य् अत्राभिप्रेत इत्याह -- **अन्येषां चेति**।  
 "तवांस-कूटे भू-मण्डलम्; त्वं हि सर्वेषां नियन्ता" इत्य् उक्ते तथा-विधत्वाभिधानाद् एव हि तथा-विधानां प्रीत्यादि-सम्भवः।
 </details>
+</details>
 
 **अहं भोगी** स्वत एवाहं भोगी; नादृष्टादिभिः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -84,8 +101,11 @@ I am the 'enjoyer,' viz., I am the enjoyer through my own powers, and not throug
 पूर्वापरानुगुण्याद् **भोगी** इति भोग-सामर्थ्य-परं;  
 तत्राहं चेत् -- न धर्म-स्वभावाद् एवम्-भूत इत्य् अहं-शब्दाभिप्रायम् आह -- **स्वत एवेति**।
 </details>
+</details>
 
 **सिद्धो ऽहम्** -- स्वतः सिद्धो ऽहं न कस्माच्चिद् अदृष्टादेः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -96,8 +116,11 @@ I am 'successful,' viz., I am successful by myself and not through any destiny e
 
 **सिद्धः** ज्ञानाद्य्-अतिशय-सम्पन्न इत्य् अर्थः। सिद्ध-समीहित इति वा।
 </details>
+</details>
 
 तथा स्वत एव **बलवान्**, स्वत एव **सुखी**।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -109,6 +132,7 @@ Likewise, I am strong and happy by myself.
 **सुखीति** -- पुत्र-जन्मादि-सुख-योगीत्य् अर्थः।  
 भोगि-सुख-शब्दयोर् हेतु-फल-विवक्षया वा पौनरुक्त्य-परिहारः।  
 एषाम् ईश्वरत्वादीनाम् अभिजनान्तानां भुक्त-शिष्ट-कर्म-मूलत्वं प्राग् एव श्रुति-स्मृतिभिर् उपपादितम्।
+</details>
 </details>
 </details>
 

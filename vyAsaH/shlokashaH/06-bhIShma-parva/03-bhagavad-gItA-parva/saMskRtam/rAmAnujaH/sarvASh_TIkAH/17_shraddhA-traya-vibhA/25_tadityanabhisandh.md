@@ -6,6 +6,8 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 
 ॥17.25॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥17.25॥ एवं स्वर्गापवर्ग-साधन-समस्त-वैदिक-साधारणं प्रणवान्वय-रूपं लक्षणम् उक्तम्;  
@@ -19,10 +21,13 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 
 "**एतेषाम्**" इति त्रयाणां परामर्शः।
 </details>
+</details>
 
 **फलम् अनभिसन्धाय** वेदाध्ययन-यज्ञ-तपो-दान-क्रियाः  
 **मोक्षकाङ्क्षिभिस्** त्रैवर्णिकैर् याः **क्रियन्ते**,  
 ता ब्रह्म-प्राप्ति-साधनतया ब्रह्म-वाचिना **तद्-इति**-शब्द-निर्देश्याः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -38,10 +43,13 @@ Whatever acts such as the study of the Vedas, sacrifices, austerities and gifts 
 फलान्तरम् अनभिसन्धायेत्य् अर्थः।  
 "इति"-करण-सामर्थ्याद् "उदाहृत्य" इति पदं वा पूर्व-श्लोकाद् अनुषञ्जनीयम् इत्य् अभिप्रायेणाऽऽह -- **तद्-इति-शब्द-निर्देश्या** इति।
 </details>
+</details>
 
 > स वः कः किं यत् तत् पदम् अनुत्तमम् (वि॰ सह॰ ना॰ 91)
 
 इति तच्छब्दो हि ब्रह्म-वाची प्रसिद्धः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -63,9 +71,12 @@ For it is well known that the term Tat signifies brahman, as in the following pa
 इति निगमनाच् च यत्-तदादि-शब्दानां सर्वनामतया व्यापिनाम् अपि  
 विशेषतः साक्षात्-परब्रह्म-नामत्वं सिद्धम् इति भावः।
 </details>
+</details>
 
 एवं वेदाध्ययन-यज्ञादीनां मोक्ष-साधन-भूतानां  
 तच्छब्द-निर्देश्यतया तद् इति शब्दान्वय उक्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -76,9 +87,12 @@ Thus, the study of the Vedas, sacrifices etc., which are the means of attaining 
 
 श्लोके ऽनुक्तस्यापि वेदाध्ययनस्य प्रयोजकेन सङ्गृहीतत्वम् आह -- **एवम्** इति।
 </details>
+</details>
 
 त्रैवर्णिकानाम् अपि तथा-विध-वेदाध्ययनाद्य्-अनुष्ठानाद् एव  
 तच्छब्दान्वय उपपन्नः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -91,12 +105,16 @@ The connection of the term Tat with the three stations is shown because of their
 ब्राह्मण-शब्द-निर्दिष्टानां त्रैवर्णिकानां मोक्ष-साधनत्व-निबन्धन-तच्छब्द-निर्देश्यत्वाभावाद् इत्य् अत्राऽऽह -- **त्रैवर्णिकानाम् अपीति**।  
 "**मोक्षकाङ्क्षिभिः क्रियन्त**" इत्य् अनेन परम्परया तदन्वयः सूचित इति भावः।
 </details>
+</details>
 
 अथैषां सच्छब्दान्वय-प्रकारं वक्तुं लोके सच्छब्दस्य व्युत्पत्ति-प्रकारम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 In order to show how the term Sat is connected with these, Sri Krsna shows the etymology of the term Sat, as it is prevalent in the world:
+</details>
 </details>
 </details>
 

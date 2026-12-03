@@ -2,7 +2,7 @@
 title = "33 येषामर्थे काङ्क्षितम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.33॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

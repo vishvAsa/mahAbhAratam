@@ -6,12 +6,17 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 ॥8.7॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥8.7॥ एवम् अन्तिम-प्रत्ययाधीने फले, अन्तिम-प्रत्यये चानवरत-भावनाधीने, भवताऽपि तथाविध-भावना तद्-अनुग्राहकं कर्म च कर्तव्यम् इत्य् उच्यते -- **तस्मात्** इति श्लोकेन।
 </details>
+</details>
 
 **तस्मात् सर्वेषु कालेषु** आप्रयाणाद् अहरहर् **माम् अनुस्मर**;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,8 +44,11 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 इति।
 </details>
+</details>
 
 अहरहो ऽनुस्मृतिकरं युद्धादिकं वर्णाश्रमानुबन्धि-श्रुति-स्मृति-चोदित-नित्य-नैमित्तिकं च कर्म कुरु।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -54,8 +62,11 @@ Engage yourself in actions appropriate to your station and stage in life, which 
 **चोदितम्** इत्य् अनेन शमादि-विधेश् चोदित-व्यतिरिक्त-विषयत्वं सूचितम्।  
 **नित्य-नैमित्तिक**-शब्देन फलाभिसन्धि-पूर्व-कर्म-व्युदासः।
 </details>
+</details>
 
 एतद्-उपायेन **मय्यर्पित-मनो-बुद्धिर्** अन्त-काले च **माम् एव** स्मरन् यथाभिलषित-प्रकारं मां प्राप्स्यसि, नात्र संशयः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -82,14 +93,18 @@ Thus, by this means, with your mind and intellect set on Me, you will remember M
 
 इत्यादिकम् अत्रानुसन्धेयम्।
 </details>
+</details>
 
 एवं सामान्येन स्व-प्राप्यावाप्तिर् अन्त्य-प्रत्ययाधीना इत्य् उक्त्वा,  
 तदर्थं त्रयाणाम् उपासन-प्रकार-भेदं वक्तुम् उपक्रमते।  
 तत्रैश्वर्यार्थिनाम् उपासन-प्रकारं यथोपासनम् अन्त्य-प्रत्यय-कारकं चाह --
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, having laid down the common principle that the attainment of one's end is dependent on one's last thought, Sri Krsna proceeds to describe different modes of contemplation (Upasana) to be practised by the three groups of devotees for aciring their objectives. Of these, he first speaks about the modes of contemplation to be adopted by the seekers of enjoyments and power and the type of the last thought consistent with their contemplation.
+</details>
 </details>
 </details>
 

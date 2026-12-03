@@ -8,6 +8,8 @@ title = "22 रुद्रादित्या वसवो"
 
 **ऊष्मपाः** पितरः; "ऊष्म-भागा हि पितरः" (तै॰ ब्रा॰ 1।3।10) इति श्रुतेः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Usmapa means manes, because the Sruti declares: 'Verily the manes receive the hot portions of the offerings' (Tai. Br., 1.3.10).
@@ -17,13 +19,17 @@ Usmapa means manes, because the Sruti declares: 'Verily the manes receive the ho
 
 ॥11.22॥ देव-जाति-भेद-समभिव्याहारानुगुणम् ऊष्मप-शब्दार्थम् आह -- **पितर** इति।
 </details>
+</details>
 
 
 एते **सर्वे** विस्मयम् आपन्नास् **त्वां वीक्षन्ते।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 All these, struck with amazement, behold You.
+</details>
 </details>
 </details>
 

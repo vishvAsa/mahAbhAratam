@@ -10,6 +10,8 @@ title = "75 व्यासप्रसादाच्छ्रुतवान�
 **योगेश्वराद्** ज्ञान-बलैश्वर्य-वीर्य-शक्ति-तेजसां निधेर् भगवतः **कृष्णात्**  
 स्वयम् एव **कथयतः साक्षाच् छ्रुतवान् अहम्।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 By the grace of Vyasa i.e., by the benefit of the divine sense of perception, granted by him, I have heard this supreme mystery called Yoga from Sri Krsna himself - Sri Krsna who is the treasure-house of knowledge, strength, sovereignty, valour, power and brilliance.
@@ -43,6 +45,7 @@ By the grace of Vyasa i.e., by the benefit of the divine sense of perception, gr
 
 **साक्षाच् छ्रुतवान् अहम्** इति -- न तु विवस्वद्-अर्जुनादि-तच्-छिष्य-द्वारेत्य् अर्थः।  
 यद् वा दूर-स्थो ऽपि प्रत्यक्षं श्रुतवान् इति।
+</details>
 </details>
 </details>
 

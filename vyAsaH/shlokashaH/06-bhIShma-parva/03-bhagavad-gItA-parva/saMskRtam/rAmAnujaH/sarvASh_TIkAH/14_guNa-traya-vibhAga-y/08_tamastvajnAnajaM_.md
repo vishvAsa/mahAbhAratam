@@ -7,6 +7,8 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 ॥14.8॥ ज्ञानाद् अन्यद् इहाज्ञानम् अभिप्रेतम्।  
 ज्ञानं वस्तु-याथात्म्यावबोधः; तस्माद् अन्यत् तद्-विपर्यय-ज्ञानं **तमस् तु** वस्तु-याथात्म्य-विपरीत-विषय-ज्ञान-जं
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 14.8 By 'false knowledge' is here to be understood as what is other than knowledge. What is called knowledge is right perception of things. What is other than this is false knowledge. And Tamas springs from knowledge contrary to the true nature of thinngs.
@@ -20,9 +22,12 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 सर्व-ज्ञान-व्यतिरेक-व्युदासायाह -- **ज्ञानं वस्तु-याथात्म्यावबोध** इति।  
 विपर्यय-ज्ञानस्य तमो-जनकत्वं पापानुष्ठानादि-द्वारा।
 </details>
+</details>
 
 **मोहनं सर्व-देहिनाम्।**  
 मोहो विपर्यय-ज्ञानम्; विपर्यय-ज्ञान-हेतुर् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -34,10 +39,13 @@ It deludes all embodied selves. Delusion is erroneous knowledge. The meaning is 
 तमः-कार्यतया वक्ष्यमाणं धर्म-वैपरीत्य-ज्ञानम् इह मोह-शब्देन विवक्षितम् इत्याह -- **मोहो विपर्यय-ज्ञानम्** इति।  
 प्रत्ययस्यात्र हेतु-मात्र-परताम् आह -- **विपर्यय-ज्ञान-हेतुर् इत्य् अर्थ** इति।
 </details>
+</details>
 
 **तत्** तमः **प्रमादालस्य-निद्रा**-हेतुतया तद्-द्वारेण देहिनं **निबध्नाति।**  
 प्रमादः कर्तव्यात् कर्मणो ऽन्यत्र प्रवृत्ति-हेतु-भूतम् अनवधानम्।  
 आलस्यं कर्मस्व् अनारम्भ-स्वभावः; स्तब्धतेति यावत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -57,10 +65,13 @@ Being the cause of negligence, indolence and sleep, it binds the embodied self t
 
 आलस्य-शब्दस्यात्र सप्रयोजने ऽपि विषये प्रवृत्ति-विरोधि-स्वभाव-परताम् आह -- **स्तब्धतेति**।
 </details>
+</details>
 
 पुरुषस्येन्द्रिय-प्रवर्तन-श्रान्त्या सर्वेन्द्रिय-प्रवर्तनोपरतिर् निद्रा;  
 तत्र बाह्येन्द्रिय-प्रवर्तनोपरमः स्वप्नः;  
 मनसो ऽप्य् उपरतिः सुषुप्तिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -74,12 +85,16 @@ Being the cause of negligence, indolence and sleep, it binds the embodied self t
 निद्राया बन्धकत्वं चोदितानुष्ठान-विरुद्धाद् अकाल-करणात् काले चाकरणात् पापिष्ठ-स्वप्न-द्वारा च द्रष्टव्यम्।  
 उक्तं च -- "युक्त-स्वप्नावबोधस्य" \[6।17\] इति।
 </details>
+</details>
 
 सत्त्वादीनां बन्ध-द्वार-भूतेषु प्रधानान्य् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 He states the cardinal feature forming the ways of bondage through Sattva etc.
+</details>
 </details>
 </details>
 

@@ -8,6 +8,8 @@ title = "31 क्षिप्रम् भवति"
 स-मूलोन्मूलित-रजस्-तमो-गुणः  
 क्षिप्रं **धर्मात्मा भवति** क्षिप्रम् एव विरोधि-रहित-सपरिकर-मद्-भजनैक-मना भवति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 9.31 Quickly he becomes righteous, the Gunas of Rajas and Tamas in him being eradicated with their roots, as he has shaken off all evils through the worship of Myself without any ulterior motive but only because of My being dear to him. Quickly he becomes one whose mind is specially attuned to My worship with all the ancillaries and having all the obstacles removed.
@@ -26,10 +28,13 @@ title = "31 क्षिप्रम् भवति"
 भक्त्य् उपक्रमस्य च हेतुत्वात् तद् एतद् आह --  
 क्षिप्रम् एवेत्यादिना।
 </details>
+</details>
 
 एवं-रूप-भजनम् एव हि  
 "धर्मस्यास्य परन्तप" (९।३)  
 इत्य् उपक्रमे धर्म-शब्दोदितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,9 +49,12 @@ It is this kind of worship which was alluded to by the term. Dharma at the comme
 इत्य् अत्राह एवं रूपेति।  
 सामान्य-शब्दस्य प्राकरणिक-विशेष-विषयत्वम् एव न्याय्यम् प्रयुक्तश् चायम् एव शब्दः प्रक्रमे भजन-रूप-विशेष-विषयतयेति भावः।
 </details>
+</details>
 
 **शश्वच्-छान्तिं निगच्छति।**  
 शाश्वतीम् अपुनरावर्तिनीं मत्-प्राप्ति-विरोध्य्-आचार-निवृत्तिं गच्छति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -60,12 +68,15 @@ Such a person obtains enduring peace, i.e., he attains to an eternal state, free
 कथं न प्रतिबन्धक इत्य्-अत्रोत्तर-शश्वच्-छान्तिं निगच्छतीति।  
 मत्-प्राप्ति-विरोध्य्-आचार-निवृत्तिम् इति प्रकरण-विशेषतः शान्ति-शब्दार्थः।
 </details>
+</details>
 
 **कौन्तेय** त्वम् एवास्मिन्न् अर्थे प्रतिज्ञां कुरु  
 मद्-भक्ताव् उपक्रान्तो विरोध्य्-आचार-मिश्रो ऽपि  
 **न नश्यति**  
 अपि तु मद्-भक्ति-माहात्म्येन सर्वं विरोधि-जातं नाशयित्वा  
 शाश्वतीं विरोधि-निवृत्तिम् अधिगम्य क्षिप्रं परिपूर्ण-भक्तिर् भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -95,6 +106,7 @@ O Arjuna, you may affirm that one who has begun to worship Me in this way will n
 जात-निर्वेदो भगवन्तं शरणम् उपसङ्गम्य ह्य् अमुच्यत \[वि.ध.अ.९७\]।  
 
 इति-शब्दस्यास्मिन्न् अर्थे इत्य् अनेनान्वयः।
+</details>
 </details>
 </details>
 

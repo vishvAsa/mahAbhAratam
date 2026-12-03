@@ -9,6 +9,8 @@ title = "06 तत्र सत्त्वम्"
 प्रकाश-सुखावरण-स्वभाव-रहितता निर्मलत्वम्;  
 प्रकाश-सुख-जननैकान्त-स्वभावतया प्रकाश-सुख-हेतु-भूतम् इत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 14.6 Of 'these', i.e., of Sattva, Rajas and Tamas, the characteristic nature of the Sattva is this: it illuminates on account of its being pure. What is called purity is to be bereft of alities which veil light and happiness. Because its nature is solely the generation of light and happiness, it constitutes the cause of light and happiness.
@@ -26,9 +28,12 @@ title = "06 तत्र सत्त्वम्"
 
 आवरण-स्वभाव-रहितानाम् अप्य् आकाश-वाय्वादीनां न प्रकाशकत्वम् इत्य् अत्राह -- **प्रकाश-सुख-जननैकान्त-स्वभावतयेति**।
 </details>
+</details>
 
 प्रकाशो वस्तु-याथात्म्यावबोधः।  
 **अनामयम्** आमयाख्य-कार्यं न विद्यते इत्य् अनामयम्; अरोगता-हेतुर् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,9 +49,12 @@ title = "06 तत्र सत्त्वम्"
 अत्र सह-पठिते गुणान्तरे कार्यत्वेनामयस्य सम्बन्धो ऽस्ति; सो ऽत्र प्रसक्तः प्रतिषिध्यत इति भावः।  
 आमयाख्य-कार्य-निषेधो ऽत्र फलतस् तद्-विपरीत-कार्यान्तर-विध्यभिप्रायेणेत्याह -- **अरोगता-हेतुर्** इति।
 </details>
+</details>
 
 एष सत्त्वाख्य-गुणो देहिनम् एनं **सुख-सङ्गेन ज्ञान-सङ्गेन च बध्नाति;**  
 पुरुषस्य सुख-सङ्गं ज्ञान-सङ्गं च जनयतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,10 +69,13 @@ The Guna, called Sattva, however, binds the self by attachment to happiness and 
 तत्राह -- **पुरुषस्येति**।  
 बन्धावान्तर-व्यापारत्वम् इह विवक्षितम् इति भावः।
 </details>
+</details>
 
 ज्ञान-सुखयोः सङ्गे हि जाते तत्-साधनेषु लौकिक-वैदिकेषु प्रवर्तते;  
 ततश् च तत्-फलानुभव-साधन-भूतासु योनिषु जायत इति **सत्त्वं** सुख-ज्ञान-सङ्ग-द्वारेण पुरुषं बध्नाति।  
 ज्ञान-सुख-जननं पुनर् अपि तयोः सङ्ग-जननं च सत्त्वम् इत्य् उक्तं भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -82,6 +93,7 @@ When attachment to knowledge and happiness is born, one engages oneself in secul
 यदि सत्त्वम् एव प्रकाशं सुखं च स्वयं जनयति; ततः सिद्धयोस् तयोः प्रवृत्ति-हेतुः सङ्गो न जायेतेत्य् अत्राह -- **ज्ञान-सुखेति**।  
 बीजाङ्कुर-न्यायेनोत्तर-सङ्ग-तद्-विषययोः सत्त्वं साधकम् इत्य् अर्थः।  
 "न काङ्क्षे विजयम्" \[1।31\] इत्यादिवद् अतस् तव न सङ्ग इत्य् अभिप्रायेणा**नघ**-शब्दः।
+</details>
 </details>
 </details>
 

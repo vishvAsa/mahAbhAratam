@@ -8,6 +8,8 @@ title = "30 प्रवृत्तिञ् च"
 **निवृत्तिः** मोक्ष-साधन-भूतो धर्मः;  
 ताव् उभौ यथावस्थितौ **या बुद्धिर् वेत्ति;**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Activity' is that Dharma which is the means for wordly prosperity. 'Renunciation' is that Dharma which is the means for release. The Buddhi which knows both these as they are, is Sattviki-buddhi.
@@ -23,8 +25,11 @@ title = "30 प्रवृत्तिञ् च"
 इत्याद्य्-अनुसारेण प्रवृत्ति-निवृत्ति-शब्दयोः प्रधान-कर्म-विषयत्वम् आह -- **अभ्युदय-साधन-भूत** इत्यादिना।  
 राजस-तामस-बुद्ध्योर् **अयथावत्** इत्यादि-विशेषणाद् इहार्थतस् तन्-निवृत्तेर् विवक्षितत्व-ज्ञापनाय यथावस्थितत्वोक्तिः।
 </details>
+</details>
 
 **कार्याकार्ये** -- सर्व-वर्णानां प्रवृत्ति-निवृत्ति-धर्मयोर् अन्यतर-निष्ठानां देश-कालावस्था-विशेषेषु "इदं कार्यम्, इदम् अकार्यम्" इति च या वेत्ति;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -43,8 +48,11 @@ Further, such a Buddhi is capable of distinguishing between what ought to be don
 इति, "देशं कालं तथाऽऽत्मानम्" इत्यादि च।  
 अत्र शक्याशक्ययोर् अपि कार्याकार्य-शब्दाभ्याम् एव ग्रहणम्।
 </details>
+</details>
 
 **भयाभये** -- शास्त्रान् निवृत्तिर् भय-स्थानं, तदनुवृत्तिर् अभय-स्थानं;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -57,8 +65,11 @@ Such a Buddhi discerns transgression of the Sastras as the cause of fear and obs
 बिभेत्य् अस्माद् इति भयं; सर्व-प्रशासितुर् ईश्वराद् एव हि तत्त्वविदां भयम् अभयं च, न हि तत्-प्रेरणम् अन्तरेण केनचिद् बाधितुम् अबाधितुं वा शक्यम्।  
 ततस् तद्-आज्ञानुवृत्त्य्-अतिवृत्ती एव भयाभय-निमित्तम् इति भावः।
 </details>
+</details>
 
 **बन्धं मोक्षं च** -- संसार-याथात्म्यं तद्-विगम-याथात्म्यं च **या वेत्ति; सा सात्त्विकी** बुद्धिः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -70,7 +81,7 @@ It enables one to distinguish between bondage and release, the true nature of Sa
 बन्ध-मोक्ष-सद्भाव-ज्ञानस्यापि साधारण्याद् बन्धस्य मिथ्यात्वादि-वादो मोक्षस्य पाषाणवद्-भावादि-मतं च याथात्म्य-शब्देन व्युदस्तम्।  
 **वेत्तीति** कर्तृत्वोपचारः स्वाच्छन्द्येन विषयीकरोतीत्य् अर्थः।
 </details>
-
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

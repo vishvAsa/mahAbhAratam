@@ -8,6 +8,8 @@ title = "21 अमी हि"
 
 **अमी सुर-सङ्घा उत्कृष्टास् त्वां** विश्वाश्रयम् अवलोक्य हृष्ट-मनसस् त्वत्-समीपं **विशन्ति।**
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 These hosts of superior Devas beholding You as the foundation of the universe, rejoice and move towards You.
@@ -27,9 +29,12 @@ These hosts of superior Devas beholding You as the foundation of the universe, r
 विनाशार्थ-प्रवेश-व्यवच्छेदाय **हृष्ट-मनस** इत्य् उक्तम्।  
 वक्ष्यमाण-वक्त्र-प्रवेश-व्यवच्छेदायाह -- **त्वत्-समीपम्** इति।
 </details>
+</details>
 
 
 **तेष्व्** एव **केचिद्** अत्युग्रम् अत्यद्भुतं च तवाकारम् आलोक्य **भीताः प्राञ्जलयः** स्व-ज्ञानानुगुणं स्तुति-रूपाणि वाक्यानि **गृणन्ति** उच्चारयन्ति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -46,9 +51,12 @@ Among them, some in fear, on seeing Your extremely terrible and wonderful form, 
 श्रुत्यादि-सिद्ध-स्तुति-पाठ-मात्र-परत्वायाह -- **उच्चारयन्तीति**।  
 एतेनापि **केचिद्** इत्यस्य देव-विशेष-विषयत्वं सिद्धम्, अन्येषां तु भूतानां पलायनस्य वक्ष्यमाणत्वात्।
 </details>
+</details>
 
 
 अपरे महर्षि-सङ्घाः सिद्ध-सङ्घाश् च परावर-तत्त्व-याथात्म्य-विदः **स्वस्तीत्य् उक्त्वा पुष्कलाभिः** भगवद्-अनुरूपाभिः **स्तुतिभिः स्तुवन्ति।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -66,6 +74,7 @@ Others, the bands of seers and Siddhas, knowers of the truth, higher and lower, 
 स्तुतिस् तु तद्-अनन्तरं गुण-प्रकर्षोक्तिः।  
 अत एव गो-ब्राह्मणेभ्यो जगतो वा स्वस्तीति परोक्तं प्रकृतासङ्गतम्।  
 अत्र स्तुतेः पौष्कल्यं प्रामाणिक-सर्वेश्वरत्वादि-कथनम् इत्य् अभिप्रायेणाह -- **भगवद्-अनुरूपाभिर्** इति।
+</details>
 </details>
 </details>
 

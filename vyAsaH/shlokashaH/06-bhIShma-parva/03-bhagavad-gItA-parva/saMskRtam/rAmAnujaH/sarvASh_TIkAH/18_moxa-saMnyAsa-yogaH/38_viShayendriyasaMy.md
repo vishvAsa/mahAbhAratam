@@ -6,12 +6,17 @@ title = "38 विषयेन्द्रियसंयोगाद्यत�
 
 ॥18.38॥ **अग्रे** अनुभव-वेलायां **विषयेन्द्रिय-संयोगाद् यत् तद्** अमृतम् इव भवति;
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 That which at the 'beginning,' i.e., at the time of experience looks like elixir because of the contact of senses with their objects agreable to them,
 </details>
+</details>
 
 **परिणामे** विपाके विषयाणां सुखता-निमित्त-क्षुधादौ निवृत्ते, तस्य च सुखस्य निरयादि-निमित्तत्वाद् **विषम्** इव पीतं भवति; **तत् सुखं राजसं स्मृतम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,6 +44,7 @@ but 'at the end,' i.e., when satiation or further incapacity to enjoy due to ove
 
 पारदारिक-रसादीनि हि भयादि-भूयिष्ठ-क्षणिक-क्षुद्रतर-सुखान्य् अनन्तर-काल-भाव्यतिघोर-निरतिशय-दुःखाय भवन्तीत्यागामिकं विषत्वम् आह --  
 **निरयादि-निमित्तत्वाद्** इति।
+</details>
 </details>
 </details>
 

@@ -2,14 +2,14 @@
 title = "40 कुलक्षये प्रणश्यन्ति"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.40॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
 
-॥1.40॥ अधर्मोऽभिभवति इति मानसदोषोक्तिः।
+॥1.40॥ **अधर्मो ऽभिभवति** इति मानस-दोषोक्तिः।
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>

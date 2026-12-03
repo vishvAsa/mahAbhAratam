@@ -2,7 +2,7 @@
 title = "07 कार्पण्यदोषोपहतस्वभावः"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 अग्रिमम् ईक्षताम्।
 </details>

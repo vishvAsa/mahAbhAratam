@@ -6,6 +6,8 @@ title = "33 अक्षराणामकारोऽस्मि"
 
 ॥10.33॥ **अक्षराणां** मध्ये "अकारो वै सर्वा वाक्" (ऐ॰ पू॰ 3।6) इति श्रुति-सिद्धः सर्व-वर्णानां प्रकृतिर् **अकारो** ऽहम्;
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Of letters I am the alphabet 'a', which is the base of all letters as established in the Sruti: 'The letter 'a' itself is all speech' (Ai. Ai., 3.2.3).
@@ -20,8 +22,11 @@ Of letters I am the alphabet 'a', which is the base of all letters as establishe
 
 इति श्रुत्यैव प्रपञ्चितं प्रकृतित्वम् आह -- **सर्व-वर्णानां प्रकृतिर्** इति।
 </details>
+</details>
 
 सामासिकः समास-समूहस् तस्य मध्ये द्वन्द्व-समासो ऽहम्; स ह्य् उभय-पदार्थ-प्रधानत्वेनोत्कृष्टः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -33,8 +38,11 @@ Samasika means collection of compound words. In it, I am the Dvandva compound; i
 निर्धारणौपयिक-बहुत्व-सिद्ध्यर्थं प्रत्ययार्थं दर्शयति -- **सामासिकः समास-समूह** इति।  
 पूर्वोत्तरान्य-पदार्थ-प्रधानेभ्यो ऽव्ययीभाव--तत्पुरुष--बहुव्रीहिभ्यो द्वन्द्वस्योत्कर्षम् आह -- **स ह्य् उभयेति**।
 </details>
+</details>
 
 कला-मुहूर्तादि-मयो **ऽक्षयः कालो ऽहम् एव।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,8 +58,11 @@ I am Myself imperishable Time composed of (divisions like) Kala, Muhurta etc.
 
 इत्यादिभिर् इदं कालाधिष्ठातृत्वं व्यक्तम्।
 </details>
+</details>
 
 सर्वस्य स्रष्टा हिरण्यगर्भश् चतुर्मुखो **ऽहम्।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -65,6 +76,7 @@ I am the four-faced Hiranyagarbha who is the creator of all.
 एतेन कर्म-फल-विधातृत्वेन व्याख्यान्तरं निरस्तम्।  
 **विश्वत** इति दिक्-चतुष्टय-मात्रम् इह विवक्षितम् इति ज्ञापनायोक्तं **चतुर्मुख** इति।  
 वेद-चतुष्टय-प्रवर्तनादिकं चानेन सूचितम्।
+</details>
 </details>
 </details>
 

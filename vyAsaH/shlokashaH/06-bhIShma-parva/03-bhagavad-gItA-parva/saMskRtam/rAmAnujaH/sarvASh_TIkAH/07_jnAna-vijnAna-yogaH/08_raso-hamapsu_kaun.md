@@ -6,6 +6,8 @@ title = "08 रसोऽहमप्सु कौन्तेय"
 
 ॥7.8॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥7.8॥ एवं "भूमिर् आपः" [7।4] इत्यादिना भेद-श्रुत्य्-अर्थ उपबृंहितः;  
@@ -51,8 +53,11 @@ title = "08 रसोऽहमप्सु कौन्तेय"
 यद् वा काम-शब्दः काम्य-परः; तद्-विषयो रागः **काम-रागः**।  
 **भूतेषु** देव-मनुष्यादि-रूपेणावस्थितेषु जन्तुषु **धर्माविरुद्धः कामः** स्व-दार-प्रीत्यादिः।
 </details>
+</details>
 
 एते सर्वे विलक्षणा भावा मत्त एवोत्पन्ना,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -69,8 +74,11 @@ All these entities with their peculiar characteristic are born from Me alone.
 "मत्त एव पृथग्-विधाः" [10।5] इति च वक्ष्यते।  
 एतेन "**न विलक्षणत्वाद् अस्य**" [ब्र.सू.2।1।4] इत्य् अधिकरणार्थो ऽपि स्मारितः।
 </details>
+</details>
 
 मच्-छेष-भूता मच्-छरीरतया मय्य् एवावस्थिता,
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -82,12 +90,16 @@ They depend on Me; inasmuch as they constitute My body, they exist in Me alone.
 **मत्त एवोत्पन्ना** इत्यादि तत्-तद्-वस्त्व्-अनुरूपं यथा-सम्भवं सामानाधिकरण्य-हेतुः।  
 गुण-जाति-शरीरेष्व् अनुगतः सामानाधिकरण्य-हेतुर् अपृथक्-सिद्धिर् इति प्रदर्शनायोक्तं -- **मय्य् एवावस्थिता** इति।
 </details>
+</details>
 
 अतस् तत्-प्रकारो ऽहम् एवावस्थितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus I alone exist while all of them are only My modes.
+</details>
 </details>
 </details>
 

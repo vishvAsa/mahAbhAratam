@@ -6,6 +6,8 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 ॥18.44॥**कृषिः** सस्योत्पादन-कर्षणम्।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 'Agriculture' is cultivation to produce crops.
@@ -16,9 +18,12 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 ॥18.44॥ रूढिं व्युत्पत्तिं चानुसृत्य  
 फलतः स्वरूपतश्च कृषिं दर्शयति -- सस्योत्पादनं कर्षणमिति। एवं वाणिज्यव्याख्यानेऽपि ग्राह्यम्। 
 </details>
+</details>
 
 
 **गोरक्ष्यं** पशु-पालनम् इत्यर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -29,10 +34,13 @@ The meaning of 'cattle breeding' is the protection and rearing of cattle.
 
 गौः रक्ष्या यत्र; तत्कर्म गोरक्ष्यमित्यभिप्रायेणाऽऽह पशुपालनमिति। रक्ष्यमिति भावार्थं वा; रक्षणमित्यर्थः। गौरक्ष्यमिति वा पाठः। गा रक्षतीति गोरक्षः; तस्य कर्म गौरक्ष्यं पशुपालनं वणिजः कर्म वाणिज्यमितिवत्। 
 </details>
+</details>
 
 
 **वाणिज्यं** धन-सञ्चय-हेतु-भूतं क्रय-विक्रयात्मकं कर्म।  
 एतद् **वैश्य**स्य **स्वभावजं कर्म।** 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -44,9 +52,12 @@ This is the duty of Vaisya born of his inherent nature.
 
 एवं विशः कर्म वैश्यङ्गुणवचनब्राह्मणादिभ्यः कर्मणि च \[अष्टा.5।1।124\] इति ष्यञ्प्रत्ययः।  
 </details>
+</details>
 
 
 पूर्व-वर्ण-त्रय-परिचर्या-रूपं **शूद्रस्य स्वभावजं कर्म।**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -59,11 +70,14 @@ The duty of a Sudra, born of his inherent nature, is service to the three Orders
 
 शास्त्रान्तरानुसारेण परिचर्यायाः प्रकृतत्रितयानुबन्धित्वमाह -- पूर्ववर्णत्रयेति। 
 </details>
+</details>
 
 
 तद् एतच् चतुर्णां वर्णानां  
 वृत्तिभिः सह  
 कर्तव्यानां शास्त्र-विहितानां यज्ञादि-कर्मणां प्रदर्शनार्थम् उक्तम्।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -87,9 +101,12 @@ All these have been described to stress that the occupational activities of the 
 इत्यत्राऽऽह
 -- तदेतदिति।  
 </details>
+</details>
 
 
 यज्ञादयो हि त्रयाणां वर्णानां साधारणाः;  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -100,8 +117,11 @@ Sacrifices etc., are common to the first three stations.
 
 प्रदर्शनीयान् उदाहरति यज्ञादयो हीति।  
 </details>
+</details>
 
 शमदमादयो ऽपि त्रयाणां वर्णानां मुमुक्षूणां साधारणाः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -112,11 +132,14 @@ Control of the senses etc., are common to those who, among the first three stati
 
 प्रदर्शनार्थत्वे हेत्व्-अन्तरम् आह - शमदमादयोऽपीति। 
 </details>
+</details>
 
 
 ब्राह्मणस्य तु सत्त्वोद्रेकस्य स्वाभाविकत्वेन  
 शमदमादयः सुखोपादाना इति कृत्वा  
 तस्य शमदमादयः स्वभावजं कर्मेत्य् उक्तम्। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -132,11 +155,14 @@ As a Brahmana possesses preponderance of Sattva, and as the control of the sense
 स्वभावजशब्द इत्यभिप्रायेणाऽऽह  --  
 सत्त्वोद्रेकस्य स्वाभाविकत्वेन शमदमादयः सुखोपादाना इति।
 </details>
+</details>
 
 क्षत्रिय-वैश्ययोस् तु  
 स्वतो रजस्-तमः-प्रधानत्वेन  
 शम-दमादयो दुःखोपादाना इति कृत्वा  
 न "तत्-कर्म" +इत्य् उक्तम्। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -148,9 +174,12 @@ As control of the mind, senses etc., can be performed only with difficulty by th
 वर्णान्तरगुणसम्भेदं निर्वहति -- क्षत्रियवैश्ययोरिति।  
 न तत्-कर्मेत्य् उक्तम् इति तत्कर्मेति नोक्तमित्यन्वयः।  
 </details>
+</details>
 
 
 ब्राह्मणस्य तु वृत्तिर् याजनाध्यापन-प्रतिग्रहाः। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -162,12 +191,15 @@ The occupation of a Brahmana is officiating as priest in sacrifices, teaching th
 उक्तानां वृत्तीनां प्रदर्शनार्थत्वाय चतुर्णां वृत्त्यंशं 
 विविच्य विविनक्ति ब्राह्मणस्य तु वृत्तिर् इत्यादिना। 
 </details>
+</details>
 
 
 क्षत्रियस्य जन-पद-परिपालनम्।  
 वैश्यस्य कृष्य्-आदयो यथोक्ताः।  
 शूद्रस्य तु कर्तव्यं वृत्तिश् च  
 पूर्व-वर्ण-त्रय-परिचर्यैव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -194,7 +226,6 @@ The occupation of a Ksatriya is protecting the people and that of the Vaisyas is
 शूद्रस्य तु कर्तव्यं वृत्तिश्च  
 पूर्ववर्णत्रयपरिचर्यैवेति।  
 </details>
-
 
 <details><summary>वेङ्कटनाथः - पूर्व-वर्ण-परिचर्यैव?</summary>
 
@@ -437,7 +468,6 @@ The occupation of a Ksatriya is protecting the people and that of the Vaisyas is
 आशरीर-पातं जाति-नियमः स्थित एव।+++(5)+++  
 </details>
 
-
 <details><summary>वेङ्कटनाथः - वर्ण-धर्म-स्थितिः</summary>
 
 तद्-अनुबन्धिनश् च धर्मास् तत एवावतिष्ठन्ते।  
@@ -496,6 +526,7 @@ The occupation of a Ksatriya is protecting the people and that of the Vaisyas is
 > शूद्रस्य वृत्ति-कर्तव्ययोर्+++(=??)+++ ऐक्यम् 
 
 इति।
+</details>
 </details>
 </details>
 

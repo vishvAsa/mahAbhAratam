@@ -6,6 +6,8 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 
 ॥12.5॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-भागः (12.3–12.4)</summary>
 
 ॥12.5॥ अक्षर-निष्ठस्यापकर्षम् आह -- **ये त्व् अक्षरम्** इत्यादि-श्लोक-त्रयेण।  
@@ -59,8 +61,11 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 इत्यादिषु पर-ब्रह्म-साधारणतया प्रयुज्यमानम् अक्षर-पदं कथं जीवात्म-वाचकम्?  
 उच्यते -- "अमृताक्षरं हरः" \[श्वे.उ.1।10\], "कूटस्थो ऽक्षर उच्यते" \[15।16\] इत्यादिषूक्तत्वाद् इत्याह -- **तथाक्षर-शब्द-निर्दिष्टाद्** इत्यादिना।
 </details>
+</details>
 
 **तेषाम् अव्यक्तासक्त-चेतसां क्लेशस्** त्व् अधिकतरः;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -75,8 +80,11 @@ Greater is the difficulty of those whose minds are attached to the unmanifest.
 इत्य् उक्त-प्रकारेणाव्यक्त-जीवात्मासक्त-चेतसां **क्लेशस् त्व् अधिकतरः**;  
 मय्य् आवेशित-चेतस्त्वाभावात्।
 </details>
+</details>
 
 **अव्यक्ता हि गतिर्** अव्यक्त-विषया मनो-वृत्तिः
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -87,9 +95,12 @@ The path of the unmanifest is a psychosis of the mind with the unmanifest as its
 
 **अव्यक्त-विषया मनो-वृत्तिः** सर्वेन्द्रियोपरति-रूपा।
 </details>
+</details>
 
 **देहवद्भिः** देहात्माभिमान-युक्तैर् दुःखेनावाप्यते।  
 देहवन्तो हि देहम् एवात्मानं मन्यन्ते।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -100,12 +111,16 @@ It is accomplished with difficulty by embodied beings, who have misconceived the
 
 ननु देहवत्त्वं सनकादीनाम् अपि सम्भवतीत्याशङ्क्य **देहात्माभिमान-युक्तैर्** इत्य् उक्तम्।
 </details>
+</details>
 
 भगवन्तम् उपासीनानां युक्ततमत्वं सुव्यक्तम् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 The superiority of those who adore the Supreme Being is now stated clearly:
+</details>
 </details>
 </details>
 

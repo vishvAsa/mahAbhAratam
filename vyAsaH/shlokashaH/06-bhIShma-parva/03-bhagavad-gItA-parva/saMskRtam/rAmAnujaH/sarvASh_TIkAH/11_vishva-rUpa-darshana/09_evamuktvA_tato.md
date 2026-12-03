@@ -10,6 +10,8 @@ title = "09 एवमुक्त्वा ततो"
 **परमम् ऐश्वरं** स्वासाधारणं **रूपं पार्थाय** पितृष्वसुः पृथायाः पुत्राय **दर्शयामास**  
 तद् विविध-विचित्र-निखिल-जगद्-आश्रयं विश्वस्य प्रशासितृ च रूपम्।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sanjaya said Having thus spoken, Sri Krsna, who is the great Lord of Yoga, namely, the Lord of supremely wonderful attributes - Sri Krsna who is Narayana, the Supreme Brahman now incarnated as the son of Arjuna's maternal uncle and seated as a charioteer in his chariot - showed Arjuna, the son of Pritha His paternal aunt, that Lordly form uniely His own, which is the ground of the entire universe, which is manifold and wonderful, and which rules over everything.
@@ -44,12 +46,16 @@ Sanjaya said Having thus spoken, Sri Krsna, who is the great Lord of Yoga, namel
 "इहैकस्थम्" \[11।7\] इत्यादिभिः सिद्धो ऽयम् अर्थः।  
 प्रशासितृ-शब्देनाधिष्ठातृत्वं विवक्षितम्।
 </details>
+</details>
 
 तच् चेदृशम् --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 And that form was like this:
+</details>
 </details>
 </details>
 

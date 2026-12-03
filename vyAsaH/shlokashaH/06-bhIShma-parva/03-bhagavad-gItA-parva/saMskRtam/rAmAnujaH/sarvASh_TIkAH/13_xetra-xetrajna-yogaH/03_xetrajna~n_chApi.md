@@ -6,6 +6,8 @@ title = "03 क्षेत्रज्ञञ् चापि"
 
 ॥13.2॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥13.3॥ अथैवम् अन्योन्य-व्यावर्तकाकारवत्तया निर्दिष्टयोः क्षेत्र-क्षेत्रज्ञयोर् द्वयोर् अपि  
@@ -13,11 +15,14 @@ title = "03 क्षेत्रज्ञञ् चापि"
 एवं यथावस्थित-क्षेत्र-क्षेत्रज्ञ-ज्ञानम् एव मे मतम् इत्य् अभिप्रायेण प्रशंसति --  
 **क्षेत्रज्ञं चापी**ति श्लोकेन।
 </details>
+</details>
 
 ## श्लोक-पद-व्याख्या (सामानाधिकरण्य-विवरणम्)
 
 देव-मनुष्यादि-**सर्व-क्षेत्रेषु** वेदितृत्वैकाकारं  
 **क्षेत्रज्ञं च मां विद्धि** -- मद्-आत्मकं विद्धि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -31,10 +36,13 @@ Know as Myself the Field-knower also who is the only form of the Knower in all t
 **क्षेत्रज्ञम्** इत्य् एक-वचनेन जात्य्-ऐक्यम् अभिप्रेतम् इति दर्शयितुं **सर्व-क्षेत्रेषु वेदितृत्वैकाकारम्** इत्य् उक्तम्।  
 फलितम् आह -- **मद्-आत्मकं विद्धी**ति।
 </details>
+</details>
 
 क्षेत्रज्ञं च **अपी**त्य् अपि-शब्दात्  
 क्षेत्रम् अपि मां विद्धि  
 इत्य् उक्तम् इत्य् अवगम्यते।+++(5)+++
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -45,12 +53,15 @@ By the expression 'also' (Api) in, 'Know Me also (Api) as the Field-Knower,' it 
 
 अनुक्त-समुच्चयार्थो ऽपिशब्दः, अन्यथा निरर्थकत्व-प्रसङ्गाद् इत्य् अभिप्रायेणाह -- **क्षेत्रज्ञं चापीत्य् अपि-शब्दाद्** इति।
 </details>
+</details>
 
 यथा क्षेत्रं क्षेत्रज्ञ-विशेषणतैक-स्वभावतया  
 तद्-अपृथक्-सिद्धेस् तत्-सामानाधिकरण्येनैव निर्देश्यम्,  
 तथा क्षेत्रं क्षेत्रज्ञश् च  
 मद्-विशेषणतैक-स्वभावतया मद्-अपृथक्-सिद्धेर्  
 मत्-सामानाधिकरण्येनैव निर्देश्यौ विद्धि।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -61,6 +72,7 @@ Just as the body, on account of its being the attribute of the knower, cannot ex
 
 कण्ठोक्तं समुच्चयागतम् आभिप्रायिकं च सङ्कलय्याह -- **यथा क्षेत्रम्** इति।  
 जीवस्य तच्-छरीरेण सामानाधिकरण्ये यो हेतुः, स एवात्रापि विद्यत इति मुख्यम् एव सामानाधिकरण्यम् इति ज्ञापनायापृथक्-सिद्धि-कथनम्।
+</details>
 </details>
 
 वक्ष्यति हि क्षेत्रात् क्षेत्रज्ञाच् च  
@@ -97,6 +109,8 @@ Just as the body, on account of its being the attribute of the knower, cannot ex
 
 इत्याद्याः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Both the Ksetra (Field) which is an aggregate of earth etc., and the Ksetrajna (the Jiva) have the Lord for their Self, because of their being of the nature of the body of the Lord. Such is the teaching of the Sruti passages beginning from 'He who dwelling in the earth, is within the earth, whom the earth does not know, whose body is the earth, who controls the earth from within - He is your inner Controller and immortal Self' (Br. U., 3.7.3), and ending with 'He who, dwelling in the individual self as the self within, whom the self does not know, whose body the self is, who controls the self from within - He is your inner Controller and immortal Self' (Br. U. Madh., 3.7.22).
@@ -120,6 +134,7 @@ Both the Ksetra (Field) which is an aggregate of earth etc., and the Ksetrajna (
 यथा पृथिव्यादेर् लोके शरीरत्वेनाप्रसिद्धस्यापि परमात्म-शरीरत्वं श्रुति-वशात् स्वीकार्यं,  
 तथा स्व-क्षेत्रं प्रति शरीरिणो ऽपि जीवस्येति भावः।
 </details>
+</details>
 
 इदम् एवान्तर्यामितया सर्व-क्षेत्रज्ञानाम् आत्मत्वेनावस्थानं  
 भगवत्-सामानाधिकरण्येन व्यपदेश-हेतुः।
@@ -130,6 +145,8 @@ Both the Ksetra (Field) which is an aggregate of earth etc., and the Ksetrajna (
 
 इति पुरस्ताद् उपरिष्टाच् चाभिधाय  
 मध्ये सामानाधिकरण्येन व्यपदिशति -- "आदित्यानाम् अहं विष्णुः" (गीता 10।21) इत्यादिना।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -144,9 +161,12 @@ It is the dwelling in of the Lord as the Self of all the knowers of the bodies (
 मध्ये सामानाधिकरण्य-निर्देशाद् आत्मत्वेनावस्थानम् एव सामानाधिकरण्ये हेतुर् इति श्रुत्य्-उपबृंहणं कृतं भवति।  
 तत्-समानतयास्मिन्न् अपि सामानाधिकरण्ये स एवार्थ इत्य् अभिप्रायेणाह -- **इदम् एवे**ति।
 </details>
+</details>
 
 **यद्** इदं **क्षेत्र-क्षेत्रज्ञयोर्** विवेक-विषयं तयोर् मद्-आत्मकत्व-विषयं च **ज्ञानम्** उक्तम्,  
 **तद्** एवोपादेयं **ज्ञानम्** इति **मम मतम्**।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -166,6 +186,7 @@ In the teachings concerning the difference between the body and its knower and c
 अतो ऽत्र ज्ञानस्यैव ज्ञानम् इति विधानं परिग्राह्यत्वार्थ-प्रशंसापरम् इत्य् अभिप्रायेणाह -- **तद् एवोपादेयं ज्ञानम्** इति।  
 **मम मतम्** इति -- सर्व-भूत-सुहृदो मम सर्व-शास्त्रार्थोपयोगितया सर्व-हितत्वेनेदम् एवोपादेयतयाभिमतम् इति भावः।
 </details>
+</details>
 
 ## पर-पक्ष-समुत्थापनं तन्-निरासश् च
 
@@ -179,6 +200,8 @@ In the teachings concerning the difference between the body and its knower and c
 > क्षेत्रज्ञत्व-भ्रमो निवर्तते
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -224,9 +247,12 @@ Some (the followers of Advaita and Bhedabheda) say: The sentence 'And know Me as
 भगवत्त्वेन भ्रम-प्रमादाशक्तीनाम् असम्भवः;  
 अतस् तद्-उपदेशेन क्षेत्रज्ञत्व-भ्रमस्य प्रत्यक्षस्यापि बाध उपपद्यत इति भावः।
 </details>
+</details>
 
 ते प्रष्टव्याः -- अयम् उपदेष्टा भगवान् वासुदेवः परमेश्वरः  
 किम् आत्म-याथात्म्य-साक्षात्कारेण निवृत्ताज्ञानः, उत नेति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -268,10 +294,13 @@ Such interpreters are to be estioned thus: Is this Teacher, Bhagavan Vasudeva, t
 
 इत्य् अभिप्रायेण विकल्पयति -- **किम्** इत्यादिना।
 </details>
+</details>
 
 निवृत्ताज्ञानश् चेत्,  
 निर्विशेष-चिन्मात्रैक-स्वरूपे आत्मन्य् अतद्-रूपाध्यासासम्भावनया  
 कौन्तेयादि-भेद-दर्शनं तान् प्रत्य् उपदेशादि-व्यापारश् च न सम्भवति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -289,10 +318,13 @@ If His nescience has been sublated, then the perception of duality like Arjuna a
 **कौन्तेयादी**त्यादि-शब्देन जिघांसित-धार्तराष्ट्रादि-ग्रहणम्।  
 **उपदेशादी**त्यादि-शब्देन सारथ्यादेर् अपि सङ्ग्रहः।
 </details>
+</details>
 
 अथात्म-याथात्म्य-साक्षात्काराभावाद् अनिवृत्ताज्ञानः,  
 तर्हि तस्याज्ञत्वाद् एवात्म-ज्ञानोपदेशारम्भो न सम्भवति;  
 "उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस् तत्त्व-दर्शिनः" (गीता 4।34) इति ह्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -307,9 +339,12 @@ If, however, His nescience has not been sublated on account of His not having re
 उपदेश-वाक्य-प्रयोगस्य ज्ञान-पूर्वकत्वावश्यम्भावाद् अप्रमितोपदेशे ऽनाप्तत्व-प्रसङ्गाद् इति भावः।  
 तत्त्व-साक्षात्कारवत एवाध्यात्मोपदेष्टृत्वे तस्यैवोक्तिं दर्शयति -- **उपदेक्ष्यन्ती**ति।
 </details>
+</details>
 
 अत एवम्-आदि-वादा अनाकलित--श्रुति-स्मृतीतिहास-पुराण-न्याय-सदाचार--स्ववाक्य-विरोधैः  
 स्व-वचः-स्थापन-दुराग्रहैर् अज्ञानिभिर् जगन्-मोहनाय प्रवर्तिता इत्य् अनादरणीयाः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -344,11 +379,14 @@ Thus, the polemics of this nature are to be ignored as having been set forth to 
 **जगन्-मोहनाय प्रवर्तिता** इति न तेषाम् अभिप्रायेणोच्यते, **अज्ञानिभिः** इत्य् उक्तत्वात्;  
 अपितु तेषाम् अज्ञानां वादो दैवाज् जगन्-मोहनाय जात इत्य् उच्यते।
 </details>
+</details>
 
 ## सिद्धान्तः -- चिद्-अचिद्-ईश्वर-स्वरूप-विवेकः
 
 अत्रेदं तत्त्वम् --  
 अचिद्-वस्तुनश् चिद्-वस्तुनः परस्य ब्रह्मणो भोग्यत्वेन भोक्तृत्वेन ईशितृत्वेन च स्वरूप-विवेकम् आहुः काश्चन श्रुतयः --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -389,12 +427,15 @@ The truth is this: Some of the Sruti texts declare that non-conscient matter, th
 बहु-वचनेन भूयसां न्यायो ऽप्य् अविरुद्ध इति ज्ञापितम्।  
 भेद-श्रुत्य्-अविरोधेन सामानाधिकरण्य-श्रुत्य्-अर्थं स्थापयितुं प्रथमं भेद-श्रुत्य्-उपादानम्।
 </details>
+</details>
 
 > अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः॥ (श्वे॰ उ॰ 4।9)  
 > मायां तु प्रकृतिं विद्यान् मायिनं तु महेश्वरम्। (श्वे॰ उ॰ 4।10)  
 > क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानावीशते देव एकः। (श्वे॰ उ॰ 1।10)
 
 "अमृताक्षरं हर" इति भोक्ता निर्दिश्यते; प्रधानं भोग्यत्वेन हरतीति हरः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -428,6 +469,7 @@ The truth is this: Some of the Sruti texts declare that non-conscient matter, th
 एवं हर-शब्दस्यात्र प्रधान-सहपठित-पुरुष-तत्त्व-विषयत्वे अवश्यम्-भाविनि लक्षणादेश् चासम्भवे  
 श्रुत्यन्तर-स्व-प्रकरणादि-विरुद्ध-रूढि-परित्यागेन यौगिकार्थ-परत्वम् ऐन्द्र्यादि-न्यायेनाङ्गीकार्यम् इति।
 </details>
+</details>
 
 > स कारणं करणाधिपाधिपो न चास्य कश्चिज् जनिता न चाधिपः॥ (श्वे॰ उ॰ 6।9)  
 > प्रधान-क्षेत्रज्ञ-पतिर् गुणेशः। (श्वे॰ उ॰ 6।16)  
@@ -444,6 +486,8 @@ The truth is this: Some of the Sruti texts declare that non-conscient matter, th
 > जुष्टं यदा पश्यत्य् अन्यम् ईशम् अस्य महिमानम् इति वीत-शोकः (श्वे॰ उ॰ 4।7)
 
 इत्याद्याः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -473,6 +517,7 @@ Again, 'He is the cause, the Lord of the lord of senses' (Ibid., 6.9); 'He has n
 प्रकृतेः पुरुष-कर्मानुरूप-परिणाम-विशेष-भाक्त्वेनाध्यास-प्रसङ्ग-राहित्यं,  
 बद्ध-मुक्त-व्यवस्था मुक्त-दशायाम् अपि प्रकृतेर् विश्लेष-मात्रं च ज्ञापयति -- **अजाम्** इति।
 </details>
+</details>
 
 अत्रापि --
 
@@ -501,6 +546,8 @@ Again, 'He is the cause, the Lord of the lord of senses' (Ibid., 6.9); 'He has n
 > तस्माद् एतद् ब्रह्म नाम-रूपम् अन्नं च जायते (मु॰ उ॰ 1।1।9)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -535,6 +582,7 @@ The following passages of the Gita are alos to the point: 'This Prakrti, thus di
 एवं बहुषु प्रदेशेषु प्रकृति-पुरुष-जगत्-सृष्ट्यादि-प्रतिपादन-दशायां  
 जीवाध्यास-जगन्-मिथ्यात्वादि-सूचकं न किञ्चिद् दृश्यत इत्य् अभिप्रायः।
 </details>
+</details>
 
 ## शरीरात्म-भाव-प्रतिपादिकाः श्रुतयः
 
@@ -552,6 +600,8 @@ The following passages of the Gita are alos to the point: 'This Prakrti, thus di
 > स त आत्मान्तर्याम्य् अमृतः (बृ॰ उ॰ 3।7।22)
 
 इति।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -571,6 +621,7 @@ Likewise, Sruti Texts declare that the Supreme Person constitutes the Self of al
 तद्-अनुगुणतया च शरीर-लक्षणम् अनुसन्धेयम् इति भावः।
 
 अन्तर्यामि-ब्राह्मणे सर्वावस्थ-प्रकृति-पुरुषयोर् अविशेषेण परमात्म-शरीरत्वं दर्शयति -- **यः पृथिव्याम्** इति।
+</details>
 </details>
 
 तथा
@@ -595,6 +646,8 @@ Likewise, Sruti Texts declare that the Supreme Person constitutes the Self of al
 
 इति च।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Likewise another passage declares: 'He who is moving withing the earth, to whom the earth is the body, whom the earth does not know ৷৷. he who is moving within the Mrtyu (Nature), to whom Mrtyu is the body, whom Mrtyu does not know ৷৷. He is the Inner Self of all beings, sinless; He is the divine Lord, He is of the one Narayana' (Sub. U., 7). Here the term Mrtyu denotes the subtle state of non-conscient entity which is expressed by the term Tamas, because in the same Upanisad, it is declared, 'The unmanifest (Avyakta) merges into Aksara (the imperishable), and the Aksara merges into Tamas (Ibid., 2). Elsewhere it is stated thus: 'Entering within, is the Ruler of all creatures, the self of all (Tai. A., 3.21).
@@ -613,6 +666,7 @@ Likewise another passage declares: 'He who is moving withing the earth, to whom 
 आत्म-लक्षण-पूर्वकम् आत्मत्वं दर्शयत् तैत्तिरीयक-वाक्यम् आह -- **अन्तः-प्रविष्ट** इति।  
 नृप-नभो-व्यावर्तकाभ्याम् अन्तः-प्रवेश-नियमनाभ्यां शरीरित्व-सिद्धिः।
 </details>
+</details>
 
 ## कार्यावस्थ-कारणावस्थ-ब्रह्म-सामानाधिकरण्यम्
 
@@ -630,6 +684,8 @@ Likewise another passage declares: 'He who is moving withing the earth, to whom 
 
 इति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, the Supreme Person, who posseses conscient and non-conscient entities abiding in all states as His body, is in the form of the world, whether in the state of cause or of effect. So, with the purpose of making this explicit, some Srutis declare that the world in its states as cause and effect, is He Himself. They begin with, 'This Existence (Sat) alone was in the beginning, one only without a second ৷৷. It thought, "May I become many, may I multiply". It creates Tejas' (Cha. U., 6.2.1.2), and ends with 'All creatures here, my dear, have their root in the Sat (Being), have their home in the Sat, have Sat as their support. All this has Sat for its self. That is Existence. He is the Self. That you are, O Svetaketu' (Cha. U., 6.8.4.6-7).
@@ -640,6 +696,7 @@ Therefore, the Supreme Person, who posseses conscient and non-conscient entities
 उक्त-भेद-श्रुति-घटक-श्रुत्य्-अनुसारेण सामानाधिकरण्य-श्रुतीनाम् अर्थं मुख्यम् एवाह -- **एवं सर्वावस्थे**ति।  
 अत्रोभयावस्थ-परम-पुरुष-प्रकार-द्रव्यैक्यं सामानाधिकरण्य-श्रुतीनां विवक्षितम् इत्य् अर्थः।  
 **इमम् अर्थं ज्ञापयितुम्** इति -- न पुनः श्रुत्यन्तर-स्व-प्रकरण-स्व-वचन-प्रत्यक्षादि-विरुद्धं ज्ञापयितुम् इत्य् अर्थः।
+</details>
 </details>
 
 तथा
@@ -653,6 +710,8 @@ Therefore, the Supreme Person, who posseses conscient and non-conscient entities
 
 इत्याद्याः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Elsewhere is the following text beginning with, 'He desired, "May I become many"; He performed austerity; having performed austerity, He created all this,' and concluding with, 'He became both the Satya (individual self) and Anrta (matter), He has remained true to His nature' (Tai. U., 2.6.1).
@@ -663,6 +722,7 @@ Elsewhere is the following text beginning with, 'He desired, "May I become many"
 छान्दोग्यवद् एव सामानाधिकरण्यं तस्य च चेतनांशे ऽप्य् अनुप्रवेश-पूर्वकत्वं तैत्तिरीयके दर्शयति -- **तथे**ति।  
 "स तपो ऽतप्यत" -- आलोचनम् अकरोद् इत्य् अर्थः;  
 "तपसा चीयते ब्रह्म" इति प्रकरणे "यस्य ज्ञानमयं तपः" \[मुं॰ उ॰ 1।1।8-9\] इति व्याख्यानात्।
+</details>
 </details>
 
 अत्रापि श्रुत्यन्तर-सिद्धश् चिद्-अचितोः परम-पुरुषस्य च स्वरूप-विवेकः स्मारितः --
@@ -684,6 +744,8 @@ Elsewhere is the following text beginning with, 'He desired, "May I become many"
 > तद् धेदं तर्ह्य् अव्याकृतम् आसीत् तन् नाम-रूपाभ्याम् एव व्याक्रियते (बृ॰ उ॰ 1।4।7)
 
 इत्य् अत्राप्य् उक्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -709,12 +771,15 @@ The difference in nature between conscient and unconscient entities and the Supr
 एतद्-ऐकरस्यात् सर्व-शाखा-प्रत्यय-न्यायेन चिद्-अचिद्-अनुप्रवेशोक्ति-रहित-प्रकरणान्तरेष्व् अपि  
 नाम-रूप-व्याकरण-वचनम् एवं-प्रकार-प्रवेशाभिप्राय-पूर्वकम् एवेत्याह -- **एवम्-भूतम् एवे**ति।
 </details>
+</details>
 
 ## कार्य-कारण-भावः -- उपादानत्वम् असङ्करश् च
 
 अतः कार्यावस्थः कारणावस्थश् च स्थूल-सूक्ष्म-चिद्-अचिद्-वस्तु-शरीरः परम-पुरुष एवेति  
 कारणात् कार्यस्यानन्यत्वेन कारण-विज्ञानेन कार्यस्य ज्ञाततया  
 एक-विज्ञानेन सर्व-विज्ञानं समीहितम् उपपन्नतरम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -738,12 +803,15 @@ Therefore, He who exists in the states of effect and cause, and who has the cons
 विशिष्टैक्य-विज्ञाने तत्-कार्य-विज्ञानम् इत्य् एव निर्वाह्यम्,  
 तथा च निर्विकार-निर्दोष-श्रुत्य्-अविरुद्धो ऽस्मत्-पक्ष एवोपपन्नतरः -- इति।
 </details>
+</details>
 
 "हन्ताहम् इमास् तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नाम-रूपे व्याकरवाणि" (छा॰ उ॰ 6।3।2) इति  
 "तिस्रो देवताः" इति सर्वम् अचिद्-वस्तु निर्दिश्य  
 तत्र स्वात्मक-जीवानुप्रवेशेन नाम-रूप-व्याकरण-वचनात्  
 सर्वे वाचकाः शब्दा अचिज्-जीव-विशिष्ट-परमात्मन एव वाचका इति  
 कारणावस्थ-परमात्म-वाचिना शब्देन कार्य-वाचिनः शब्दस्य सामानाधिकरण्यं मुख्य-वृत्तम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -757,8 +825,11 @@ In the text, 'Entering into these three divinities by way of living self (indivi
 प्रकरणान्तराधीतानाम् अपि तत्त्वानां सङ्कुचिताभिधान-प्रकरणे ऽपि शाखान्तर-नयेन समाहारम् अभिप्रेत्याह --  
 **तिस्रो देवता इति सर्वम् अचिद्-वस्तु निर्दिश्ये**ति।
 </details>
+</details>
 
 अतः स्थूल-सूक्ष्म-चिद्-अचित्-प्रकारं ब्रह्मैव कार्यं कारणं चेति ब्रह्मोपादानं जगत्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -772,9 +843,12 @@ Thus the Supreme Brahman, who has conscient and non-conscient entities in their 
 सामानाधिकरण्य-व्यपदेशस्य मुख्यत्वाद् इत्य् अर्थः।  
 सत्कार्य-वादाविरोधश् च सिद्ध इत्य् अभिप्रायः।
 </details>
+</details>
 
 सूक्ष्म-चिद्-अचिद्-वस्तु-शरीरं ब्रह्मैव कारणम् इति जगतो ब्रह्मोपादानत्वे ऽपि  
 सङ्घातस्योपादानत्वेन चिद्-अचितोर् ब्रह्मणश् च स्वभावासङ्करो ऽप्य् उपपन्नतरः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -786,6 +860,7 @@ Brahman Himself constitutes the material cause of the world, because Brahman, wh
 उपादानावस्थायाम् ऐक्यापत्त्या प्रसक्तं स्वभाव-सङ्करं परिहरति -- **सूक्ष्मे**ति।  
 बालस्य युवत्वापत्तौ बाल-शरीरस्य तद्-अभिमानि-चेतनस्य च यथा स्वभाव-सङ्करो नास्ति,  
 तद्वद् अत्रापीत्य् अभिप्रायेण -- **सङ्घातस्योपादानत्वेने**त्य् उक्तम्।
+</details>
 </details>
 
 यथा शुक्ल-कृष्ण-रक्त-तन्तु-सङ्घातोपादानत्वे ऽपि विचित्र-पटस्य  
@@ -799,6 +874,8 @@ Brahman Himself constitutes the material cause of the world, because Brahman, wh
 तत्-प्रकारः परम-पुरुष एव कारणं कार्यं च,  
 स एव सर्वदा सर्व-शब्द-वाच्य इति विशेषः।  
 स्वभाव-भेदस् तद्-असङ्करश् च तत्र चात्र च तुल्यः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -820,10 +897,13 @@ Thus, for example, although the material cause of a multi-coloured cloth is a co
 
 कस् तर्हि **विशेषः** इत्य् अत्रोपजीव्यांशम् आह -- **स्वभावे**ति।
 </details>
+</details>
 
 एवं च सति परस्य ब्रह्मणः कार्यानुप्रवेशे ऽपि स्वरूपान्यथाभावाभावाद् अविकृतत्वम् उपपन्नतरम्।  
 स्थूलावस्थस्य नाम-रूप-विभाग-विभक्तस्य चिद्-अचिद्-वस्तुन आत्मतयावस्थानात् कार्यत्वम् अप्य् उपपन्नतरम्।  
 अवस्थान्तरापत्तिर् एव हि कार्यता।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -844,6 +924,7 @@ Such being the case, though the Supreme Brahman enters the effect, owing to abse
 तथापि प्राप्ताप्राप्त-विवेकेन विशेषणस्यैव कार्यत्वम् इति चोद्यं परिहरति -- **अवस्थे**ति।  
 विशेषणानाम् अवस्थान्तरापत्तौ तद्-अवस्थ-तत्-तन्-नियमन-विशिष्टत्व-लक्षणावस्थान्तरापत्तिर् विशेष्ये ऽप्य् अस्तीति भावः।
 </details>
+</details>
 
 ## निर्गुण--ज्ञान-स्वरूप--नानात्व-निषेध-श्रुति-सङ्गतिः
 
@@ -858,6 +939,8 @@ Such being the case, though the Supreme Brahman enters the effect, owing to abse
 इति कल्याण-गुणान् विदधती इयं श्रुतिर् एव  
 अन्यत्र सामान्येनावगतं गुण-निषेधं हेय-गुण-विषयं व्यवस्थापयति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The various scriptural statements that the Supreme Brahman is without attributes are also tenable in the sense that He is not associated with evil attributes, as the Sruti text, 'He is free from evil, ageless, deathless, sorrowless, hungerless, thirstless' eliminates all evil attributes, and then says that He is full of auspicious attributes: 'Whose desire is real, whose will is real' (Cha. U., 8.7.1). This Sruti text itself settles here what was generally declared elsewhere that negation of attributes (Guna-nisedha) pertains to evil attributes in Brahman.
@@ -868,6 +951,7 @@ The various scriptural statements that the Supreme Brahman is without attributes
 उत्सर्गापवाद-न्यायेन सगुण-श्रुत्य्-अविरोधाय निर्गुण-वादानां विषयं व्यवस्थापयति -- **निर्गुण-वादाश् चे**ति।  
 एवं व्यवस्थापितं विषय-भेदम् एकस्मिन्न् एव वाक्ये श्रुतिर् एव दर्शयतीत्याह -- **अपहते**ति।  
 अवधारणेन न्याय-नैरपेक्ष्यं सूचितम्।
+</details>
 </details>
 
 "ज्ञान-स्वरूपं ब्रह्म" इति वादश् च  
@@ -883,6 +967,8 @@ The various scriptural statements that the Supreme Brahman is without attributes
 > सत्यं ज्ञानम् अनन्तम् (तै॰ उ॰ 2।1।1)
 
 इत्यादिकाश् च ज्ञानैक-निरूपणीयतया स्व-प्रकाशतया च ज्ञान-स्वरूपत्वम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -905,6 +991,7 @@ The doctrine that Brahman is of the nature of knowledge is also ite appropriate,
 धर्म-भूत-ज्ञानवज् ज्ञान-शब्द-प्रवृत्ति-निमित्त-योगो ऽप्य् अस्तीति भावः।  
 निर्विशेष-वादिनो ज्ञातृत्वं परित्यजन्ति, वैशेषिकादयस् तु ज्ञानत्वम्;  
 उभयेषाम् अपि श्रुति-विरोधम् अभिप्रेत्य स्व-पक्षे तद्-आनुगुण्यम् आह -- **यः सर्वज्ञ** इति।
+</details>
 </details>
 
 > सो ऽकामयत बहु स्यां प्रजायेय। (तै॰ उ॰ 2।6।1)  
@@ -932,6 +1019,8 @@ The doctrine that Brahman is of the nature of knowledge is also ite appropriate,
 
 इत्यादिना।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In the texts 'He desired, "May I become many" ' (Tai. U., 2.6.1), 'It thought, "May I become many" ' (Cha. U., 6.2.3), 'It became differentiated by names and forms' - it is affirmed that Brahman thus exists of His own Will in a wonderful plurality of modes on account of His having the immovable and movable entities as His body. Conseently it is false to affirm the opposite view that the manifold entities do not have Brahman as their self in a real sense. Thus, it is the unreality of manifold existence (i.e., of entities without Brahman for the Self) that is denied in the following texts: 'He obtains death after death who sees difference here' (Ka. U., 2.4.10), 'There is nothing here that is manifold' (Ka. U., 2.4.11), 'But where there is duality, as it were, there one sees another ৷৷. but where everything has become the self ৷৷. there, by what can one see what ৷৷. who shall know which by what;' (Br. U., 4.5.15). There is also no denial of the manifoldness of modes of the Brahman resulting from His assumption of various names and forms by His will. This is established in Sruti texts such as, 'May I become manifold' (Tai. U., 2.6.1 and Cha. U., 6.2.3) etc. This manifold modality is proved to be existent in the commencement of even that passage which negates multiplicity by asserting. 'But where everything has become the self' (Br. U., 4.5.15). 'Everything deserts Him who knows everything to be apart from Him' (Br. U., 4.5.7), and 'Lo, verily, from this great Being has been breathed forth that which is Rg veda' (Ibid., 2.4.10).
@@ -946,6 +1035,7 @@ In the texts 'He desired, "May I become many" ' (Tai. U., 2.6.1), 'It thought, "
 अन्यथोपक्रम-विरोध इति भावः।  
 **तत् स्थापितम्** इति -- "बहु स्याम्" इत्यादि-श्रुत्य्-अन्तर-सिद्धं वक्ष्यमाण-निषेधानास्कन्दितत्वेनासञ्जात-विरोध-दशायां स्थापितम् इत्य् अर्थः।
 </details>
+</details>
 
 ## उपसंहारः
 
@@ -956,6 +1046,8 @@ In the texts 'He desired, "May I become many" ' (Tai. U., 2.6.1), 'It thought, "
 कार्य-दशायां च तद्-अर्ह-स्थूल-दशापत्तिं वदन्तीभिः श्रुतिभिर् एव ज्ञायते;  
 इति ब्रह्माज्ञान-वादस्यौपाधिक-ब्रह्म-भेद-वादस्यान्यस्याप्य् अन्याय-मूलकस्य सकल-श्रुति-विरुद्धस्य  
 न कथञ्चिद् अप्य् अवकाशो विद्यत इत्य् अलम् अति-विस्तरेण।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -971,6 +1063,7 @@ The object of this long polemical passage is to refute the Advaitic interpretati
 **श्रुतिभिर् एवे**ति -- न्याये ऽपि नात्यन्तापेक्षा स्फुटतरत्वाद् अस्यार्थस्येति भावः।  
 **अन्यस्यापी**ति -- यादवप्रकाश-नैयायिकाद्य्-अभिमत-योजना-सङ्ग्रहः।  
 **अपन्याय-मूलस्य सकल-श्रुति-विरुद्धस्ये**त्य् उभयं ब्रह्माज्ञान-वादिषु सर्वेषु नेतव्यम्।
+</details>
 </details>
 </details>
 

@@ -6,6 +6,8 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 
 ॥10.37॥ वसुदेव-सूनुत्वम् अत्र विभूतिः; अर्थान्तराभावाद् एव।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Here the Supreme Vibhuti (manifestation) is that of being the son of Vasudeva, because no other meaning is possible.
@@ -26,8 +28,11 @@ Here the Supreme Vibhuti (manifestation) is that of being the son of Vasudeva, b
 तस्य चार्जुनं प्रत्यभिधानं दृष्टान्तार्थम्।  
 सर्वनाम्नो युष्मद्-अस्मच्-छब्दाद् अपि साक्षान्-नाम्नो ऽत्यन्तासन्नत्वादिभिर् अतिशयो ऽत्र विवक्षितः।
 </details>
+</details>
 
 **पाण्डवानां धनञ्जयो** ऽर्जुनो ऽहम्;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -40,8 +45,11 @@ Of sons of Pandu, I am Dhananjaya or Arjuna.
 तेन स्वाभिमुखम् अर्जुनं प्रति त्वम् इति निर्देशाभावात् किं धनञ्जयाख्यो ऽन्य इति शङ्का-व्युदासः।  
 न ह्य् अत्र पारोक्ष्य-प्रसङ्गः; अपरोक्षस्यैव सर्वस्यात्र सर्व-दर्शिना वचनाद् इति।
 </details>
+</details>
 
 मुनयो मननेनार्थ-याथात्म्य-दर्शिनस् तेषां **व्यासो ऽहं**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -70,8 +78,11 @@ Of sages who perceive truth by meditation, I am Vyasa.
 
 इति।
 </details>
+</details>
 
 कवयो विपश्चितः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -90,6 +101,7 @@ The seers are those who are wise.
 > शेष-सम्प्रतिपत्तिस् तु बुद्धि-मत्स्व् अवतिष्ठते॥
 
 इत्यादिषु।
+</details>
 </details>
 </details>
 

@@ -6,6 +6,8 @@ title = "04 ततः पदम्"
 
 ॥15.4॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-पुनरुक्त-भागः (15.3)</summary>
 
 ॥ 15.4 ननु सर्व-प्रत्यक्ष-सम्मते ऽस्मिन् संसारे "**यस् तं वेद**" इति कस्यचित् तद्-वेदनेन प्रशंसनम् अयुक्तम् इत्य् अत्रोच्यते -- **न रूपम् अस्ये**ति।  
@@ -39,10 +41,13 @@ title = "04 ततः पदम्"
 स तु न दृढः;  
 अतः **सम्यग्-ज्ञान-मूलेने**त्य् उक्तम्।
 </details>
+</details>
 
 **ततो** विषयासङ्गाद् हेतोस्  
 **तत् पदं परिमार्गितव्यम्** अन्वेषणीयं  
 **यस्मिन् गता भूयो न निवर्तन्ते।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -56,9 +61,12 @@ As one gains detachment from sense-objects, one should seek and find out the goa
 "आत्मानम् अन्विच्छेत्" \[जा.उ.6\] इत्यादि-सूचनायाह -- **अन्वेषणीयम्** इति।  
 छन्दोनुरोधाय च्छान्दसं **निवर्तन्ति** इति परस्मैपदम् इत्य् अभिप्रायेण स्वयम् आत्मनेपदं प्रायुङ्क्त।
 </details>
+</details>
 
 कथम् अनादि-काल-प्रवृत्तो गुण-मय-भोग-सङ्गस्  
 तन्-मूलं च विपरीत-ज्ञानं निवर्तत इत्य् अत्राह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -71,6 +79,7 @@ How does this attachment to sense-objects, which consists of the Gunas and erron
 तद् एव तु संसारिभिर् दुर्लभतरम् इति शङ्कयोत्तर-ग्रन्थं सङ्गमयति -- **कथम्** इति।  
 निर्मानमोहाः… \[अग्रे 15.5 तमे संवलितम्\]
 </details>
+</details>
 
 अज्ञानादि-निवृत्तये **तम् एव चाद्यं** कृत्स्नस्यादि-भूतम् --
 
@@ -80,16 +89,22 @@ How does this attachment to sense-objects, which consists of the Gunas and erron
 
 इत्यादिषूक्तम् आद्यं पुरुषम् एव शरणं **प्रपद्ये तम् एव** शरणं प्रपद्येत।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 One should seek 'refuge (Prapadyet) in the Primal Person' alone in order to overcome this ignorance. One should seek refuge (Prapadyeta) in Him who is primal, namely, the beginning of all entities, as stated in the following text: 'With Me as the Lord, the Prakrti gives birth to all that which moves, and that which does not move' (9.10), 'I am the origin of all; from Me proceed everything' (10.8), and 'There is nothing higher than Me, O Arjuna' (7.7).
 </details>
+</details>
 
 **यतः** यस्मात् कृत्स्नस्य स्रष्टुर् इयं गुण-मय-भोग-सङ्ग-**प्रवृत्तिः पुराणी** पुरातनी **प्रसृता।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 From Me, the creator of everything, has streamed forth this ancient activity, continuing from time immermorial, of attachment to sense-objects consisting of Gunas.
+</details>
 </details>
 
 उक्तं हि मयैव पूर्वम् एतत् --
@@ -101,13 +116,18 @@ From Me, the creator of everything, has streamed forth this ancient activity, co
 
 इति।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 This has been declared already by Me: 'For this divine Maya of Mine consisting of the Gunas is hard to break through. But those who take refuge in me alone shall pass beyond this Maya' (7.14).
 </details>
+</details>
 
 "प्रपद्य +इयतः प्रवृत्तिः" इति वा पाठः।  
 तम् एव चाद्यं पुरुषं प्रपद्य -- शरणम् उपगम्य, इयतो ऽज्ञान-निवृत्त्यादेः कृत्स्नस्यैतस्य साधन-भूता प्रवृत्तिः पुराणी पुरातनी प्रसृता।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -115,13 +135,17 @@ Or a variant of this stanza is
 'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih').
 This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past.
 </details>
+</details>
 
 पुरातनानां मुमुक्षूणां **प्रवृत्तिः पुराणी**;  
 पुरातना हि मुमुक्षवो माम् एव शरणम् उपगम्य निर्मुक्त-बन्धाः सञ्जाता इत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 The tendencies of ancient persons seeking liberation are also ancient. The purport is this: The ancient liberation-seekers, taking refuge in Me alone, were released from bondage. \[This can be taken to mean that Prapatti or taking refuge in the Lord had originated in the Bhakti tradition of the Sri-Vaisnavites from ancient sages i.e., from the Alvars who preceded Ramanuja by several centuries. It is not a creation of Ramanuja\].
+</details>
 </details>
 </details>
 

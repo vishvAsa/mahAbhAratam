@@ -2,9 +2,11 @@
 title = "05 न हि"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 एतद् एवोपपादयति …। 
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -12,9 +14,12 @@ title = "05 न हि"
 परम-पुरुषाराधन-वेषस्य कर्मणस् त्यागे  
 ज्ञान-निष्ठाया दुस्-सम्पादत्वम् एवेत्य् अर्थः।
 </details>
+</details>
 
 
 ॥3.5॥**न ह्य्** अस्मिन् लोके वर्तमानः पुरुषः **कश्चित्**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -25,9 +30,12 @@ title = "05 न हि"
 इति ज्ञापनाय  
 "अस्मिन् लोके" इत्य् उक्तम्।  
 </details>
+</details>
 
 
 कदाचिद् **अपि**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -44,11 +52,19 @@ title = "05 न हि"
 स्वपतो ऽपि हि स्वापाख्यं कर्म;  
 अत एव हि तत्र देश-कालादि-नियमेनानुज्ञा-प्रतिषेधौ भवतः।  
 </details>
+</details>
 
 
 कर्माकुर्वाणस् **तिष्ठति।**  
 "न किञ्चित् करोमि" इति व्यवसितो ऽपि  
 **सर्वः** पुरुषः
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+In this world, no man can rest without doing work; for every person, even though he may have determined, 'I will not do anything,'
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -58,9 +74,12 @@ title = "05 न हि"
 "न किञ्चित् करोमि" इति व्यवसितोऽपीति।  
 अयं चार्थः - "कर्मेन्द्रियाणि संयम्य" इत्य् उत्तर-श्लोके व्यक्तो भविष्यति। 
 </details>
+</details>
 
 
-**प्रकृति**-समुद्भवैः सत्त्व-रजस्-तमोभिः प्राक्तन-कर्मानुगुणं प्रवृद्धैः **गुणैः**  
+**प्रकृति**-समुद्भवैः सत्त्व-रजस्-तमोभिः प्राक्तन-कर्मानुगुणं प्रवृद्धैर् **गुणैः**  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -75,9 +94,17 @@ title = "05 न हि"
 
 एतेन कर्म-योग-तनूकृत-गुणक-- ज्ञान-निष्ठ-व्यवच्छेदः।  
 </details>
+</details>
 
 
 स्वोचितं **कर्म** प्रत्य् **अवशः कार्यते** प्रवर्त्यते।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+is caused to act, i.e., is compelled to act according to the Gunas born of Prakrti. The Gunas are Sattva, Rajas and Tamas which increase in accordance with his old Karma.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -89,12 +116,20 @@ title = "05 न हि"
 प्रयोज्य-कर्तृ-विषयत्व-व्यक्त्य्-अर्थम्  
 `प्रवर्त्यते` इत्य् उक्तम्।
 </details>
+</details>
 
 
 अत उक्तलक्षणेन कर्म-योगेन  
 प्राचीनं पाप-सञ्चयं नाशयित्वा  
 गुणांश् च सत्त्वादीन् वशे कृत्वा  
 निर्मलान्तःकरणेन सम्पाद्यो ज्ञान-योगः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Conseently, Jnana Yoga can be attained only by means of a purified inner organ after annulling the old accumulation of sins by means of Karma Yoga of the aforesaid characteristics and bringing Sattva and other Gunas under control.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -112,18 +147,12 @@ title = "05 न हि"
 तत्-कार्य-राग-द्वेषाद्यभावो वा,  
 निर्मलत्वम् इहाभिप्रेतम्।
 </details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥3.5॥
-
-…
-</details>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.5 In this world, no man can rest without doing work; for every person, even though he may have determined, 'I will not do anything,' is caused to act, i.e., is compelled to act according to the Gunas born of Prakrti. The Gunas are Sattva, Rajas and Tamas which increase in accordance with his old Karma. Conseently, Jnana Yoga can be attained only by means of a purified inner organ after annulling the old accumulation of sins by means of Karma Yoga of the aforesaid characteristics and bringing Sattva and other Gunas under control. Otherwise, one who engages oneself in Jnana Yoga becomes a hypocrite:
+Otherwise, one who engages oneself in Jnana Yoga becomes a hypocrite:
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

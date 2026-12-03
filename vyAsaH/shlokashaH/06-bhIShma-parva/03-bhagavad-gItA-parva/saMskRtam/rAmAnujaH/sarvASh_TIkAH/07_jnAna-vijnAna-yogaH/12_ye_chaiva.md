@@ -9,6 +9,8 @@ title = "12 ये चैव"
 **ये भावास् तान्** सर्वान् मत्त एवोत्पन्नान् **विद्धि,**  
 **ते** मच्-छरीरतया **मयि** एवावस्थिता **इति** च।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 7.12 Why should this be declared with particular illustrations; The reason is as follows: Whatever entities exist in the world partaking of the alities of Sattva, Rajas and Tamas in the forms of bodies, senses, objects of enjoyment and their causes - know them all to have originated from Me alone, and they abide in Me alone, as they constitute My body.
@@ -39,12 +41,15 @@ title = "12 ये चैव"
 **मत्त एव** इत्य् अवधारणेन निमित्तोपादानैक्यं सात्त्विकत्वादिना वैचित्र्य-शक्ति-तत्-तद्-उचितानेक-निमित्तत्वादि-प्रतिक्षेपश् च कृतः।  
 कारणत्वेन सह सामानाधिकरण्य-निबन्धन-नियमन-गर्भं शरीरत्वेन तद्-अधीन्यम् अपि सप्तम्या विवक्षितम् इति दर्शयितुं **मच्-छरीरतया मय्य् एवावस्थिता** इत्य् उक्तम्।
 </details>
+</details>
 
 **न त्व् अहं तेषु** नाहं कदाचिद् अपि तद्-आयत्त-स्थितिर्,  
 अन्यत्रात्मायत्त-स्थितित्वे ऽपि शरीरस्य  
 शरीरेणात्मनः स्थिताव् अप्य् उपकारो विद्यते;  
 मम तु तैर् न कश्चित् तथा-विध उपकारः,  
 केवलं लीलैव प्रयोजनम् इत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -58,6 +63,7 @@ title = "12 ये चैव"
 तु-शब्दो ऽत्र शङ्का-निवृत्त्य्-अर्थः।  
 सर्वोपकार-निषेधे तद्-उत्पादनादि-वैयर्थ्य-परिहाराय **तथा-विध** इत्य् उक्तम्।  
 अभिप्रेतम् उपकारान्तरम् अहं-शब्दाभिप्रेत-परिपूर्णत्व-मुखेन दर्शयति -- **केवलेति**।
+</details>
 </details>
 </details>
 

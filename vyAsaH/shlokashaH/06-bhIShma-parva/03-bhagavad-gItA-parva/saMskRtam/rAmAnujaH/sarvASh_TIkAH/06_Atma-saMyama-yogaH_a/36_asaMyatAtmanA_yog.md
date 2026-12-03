@@ -6,6 +6,8 @@ title = "36 असंयतात्मना योगो"
 
 ॥6.36॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्वश्लोक-सङ्गतिः (6.35)</summary>
 
 ॥6.35॥ अथार्जुनेन कण्ठोक्तम् अनुवदन् बुभुत्सितम् उपायं श्लोक-द्वयेनाह भगवान्।  
@@ -21,8 +23,11 @@ title = "36 असंयतात्मना योगो"
 
 ॥6.36॥ एवं मनसो ग्रहणोपाय उक्तः; ततश् च "एतस्याहं न पश्यामि" [6।33] इत्य् उक्तम् अर्थं विषय-विशेषे व्यवस्थापयति -- **असंयत** इति श्लोकेन।
 </details>
+</details>
 
 **असंयतात्मना** अजित-मनसा महतापि बलेन **योगो दुष्प्राप** एव।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -39,8 +44,11 @@ Yoga is hard to attain even in spite of great efforts by one of unrestrained sel
 इति भावः।  
 **मे मतिः** इत्य् अनेन निस्-सन्देहत्वं विवक्षितम् इत्याह -- **दुष्प्राप एवे**ति।
 </details>
+</details>
 
 **उपायतस्** तु **वश्यात्मना** पूर्वोक्तेन मद्-आराधन-रूपेणान्तर्गत-ज्ञानेन कर्मणा जित-मनसा यतमानेनायम् एव सम-दर्शन-रूपो योगो **ऽवाप्तुं शक्यः।**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -54,13 +62,17 @@ But the same Yoga which is of the form of sameness of vision can be attained by 
 उक्त-लक्षणं कर्म-मात्रं मनो-निग्रहोपायः, अभ्यास-वैराग्ये तु तस्यैवाङ्गतयोक्ते इति भावः।  
 **यतमानेन** योगम् अभ्यस्यतेत्य् अर्थः।
 </details>
+</details>
 
 अथ "नेहाभिक्रम-नाशोऽस्ति" (गीता 2।40) इत्यादाव् एव श्रुतं योग-माहात्म्यं यथावत् श्रोतुम् अर्जुनः पृच्छति।  
 अन्तर्गतात्म-ज्ञानतया योग-शिरस्कतया च हि कर्म-योगस्य माहात्म्यं तत्रोदितं, तच् च योग-माहात्म्यम् एव।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is, which he has already heard about at the beginning of the teaching, 'Here there is no loss of effort' (2.40). There the greatness of Karma Yoga as inclusive of knowledge of the self with Yoga as its culmination was taught. This alone is the real greatness of Yoga.
+</details>
 </details>
 </details>
 

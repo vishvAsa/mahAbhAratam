@@ -6,17 +6,22 @@ title = "26 माञ् च"
 
 ॥14.26॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥14.26॥ तत्र "**मां च**" इति श्लोकेन पृथग्-उपाय-विधि-शङ्का-व्युदासायाह -- **अथे**ति।  
 गुणात्यय-हेतुषु अप्रधान-कथनानन्तरम् इत्य् अर्थः।  
 अत एव हि **प्रधान-हेतुम् आहे**त्य् उक्तम्।
 </details>
+</details>
 
 > नान्यं गुणेभ्यः कर्तारम् (गीता 14।19)
 
 इत्यादिनोक्तेन प्रकृत्यात्म-विवेकानुसन्धान-मात्रेण न गुणात्ययः सम्पत्स्यते;  
 तस्यानादि-काल-प्रवृत्त-विपरीत-वासना-बाध्यत्व-सम्भवात्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -27,9 +32,12 @@ The state of transcendence of Gunas is not attained merely by reflecting on the 
 
 **नान्यम्** इत्यादि -- दृष्ट-द्वारोपकारकाणां प्रतिबन्धक-भूयस्तया केवलानां न कार्य-करत्वम् इति भावः।
 </details>
+</details>
 
 **मां** सत्य-सङ्कल्पं परम-कारुणिकम् आश्रित-वात्सल्य-जलधिम्  
 **अव्यभिचारेण** ऐकान्त्य-विशिष्टेन **भक्ति-योगेन च यः सेवते,**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -50,8 +58,11 @@ He who, with unswerving Bhakti Yoga, namely, one-pointed Bhakti Yoga, serves Me 
 भक्ति-योगेन सह तद्-अङ्गानां पूर्वोक्तानां समुच्चयार्थश् च-शब्दः।  
 तैर् अपि परमात्मैव हि सेव्यते।
 </details>
+</details>
 
 **स एतान्** सत्त्वादीन् गुणान् दुरत्ययान् **अतीत्य**
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -67,8 +78,11 @@ such a man crosses over the Gunas of Sattva etc., which are otherwise invincible
 
 इत्यादि-श्लोकोक्तम् अपि स्मारितम्।
 </details>
+</details>
 
 **ब्रह्मभूयाय** ब्रह्मत्वाय **कल्पते** -- ब्रह्मभाव-योग्यो भवति;
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -79,8 +93,11 @@ He becomes worthy for brahmabhuya, the state of brahman i.e., he becomes alified
 
 **कल्पते** इत्य् अनेनाभिप्रेतम् आह -- **ब्रह्मभाव-योग्यो भवती**ति।
 </details>
+</details>
 
 यथावस्थितम् आत्मानम् अमृतम् अव्ययं प्राप्नोतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -102,6 +119,7 @@ The meaning is that he attains the self as It really is, immortal and immutable.
 इत्यादिभिर् इहैवोक्तम्।  
 अनन्तर-श्लोके च "**अमृतस्याव्ययस्य च**" \[14।27\] इति विशेष्यत इति भावः।  
 साङ्गेनैकान्तिक-भक्ति-योगेन सेवितो ऽहम् एव मुमुक्षोर् मोक्ष-प्रद इत्य् उक्तं भवति।
+</details>
 </details>
 </details>
 

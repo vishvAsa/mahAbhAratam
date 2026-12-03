@@ -2,7 +2,7 @@
 title = "31 निमित्तानि च"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥1.31॥ अन्तिमश्लोकव्याख्या दृश्या।
 </details>

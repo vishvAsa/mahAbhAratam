@@ -8,6 +8,8 @@ title = "15 सर्वेन्द्रियगुणाभासं"
 इन्द्रिय-गुणा इन्द्रिय-वृत्तयः;  
 इन्द्रिय-वृत्तिभिर् अपि विषयान् ज्ञातुं समर्थम् इत्य् अर्थः।  
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Sarvendriya-gunabhasam i.e., shining by the functions of the senses - means that which is shedding light on the functions of all the senses. The 'Gunas' of the senses means the activities of the senses. The meaning is that the self is capable of knowing the objects with the functioning of the senses.
@@ -23,9 +25,12 @@ Sarvendriya-gunabhasam i.e., shining by the functions of the senses - means that
 योग्यत्वं शुद्धावस्थायाम् अप्य् अस्तीति भावः।  
 एतेन -- "सर्वेन्द्रिय-व्यापारैर् व्यापृतम् इव; ज्ञेयम्" इति शङ्करस्योद्ग्रन्थ-कल्पना निरस्ता।
 </details>
+</details>
 
 स्वभावतः **सर्वेन्द्रिय-विवर्जितं** विनैवेन्द्रिय-वृत्तिभिः  
 स्वत एव सर्वं जानातीत्य् अर्थः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -38,6 +43,7 @@ Sarvendriya-gunabhasam i.e., shining by the functions of the senses - means that
 
 सर्वेन्द्रिय-निषेधे तद्-अधीन-ज्ञानाभावात् परोक्तं पाषाण-कल्पत्व-प्रसङ्गं प्राग्-उक्तेन परिहरति -- **विनैवे**ति।
 </details>
+</details>
 
 **असक्तं** स्वभावाद् एव देवादि-देह-सङ्ग-रहितम्;  
 **सर्वभृच् चैव** देवादि-सर्व-देह-भरण-समर्थं च --  
@@ -45,6 +51,8 @@ Sarvendriya-gunabhasam i.e., shining by the functions of the senses - means that
 > स एकधा भवति (द्विधा भवति) त्रिधा भवति (छा॰ उ॰ 7।26।2)  
 
 इत्यादि-श्रुतेः।  
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -65,9 +73,12 @@ It is 'detached', namely, It is free, by nature, from attachment to the bodies o
 
 एतेन -- "सर्वभृत्त्वं सर्वाध्यासाधिष्ठानत्वम्" इति वदन् प्रत्युक्तः।
 </details>
+</details>
 
 **निर्गुणं** तथा स्व-भावतः सत्त्वादि-गुण-रहितं,  
 **गुण-भोक्तृ** च सत्त्वादीनां गुणानां भोग-समर्थं च।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -87,6 +98,7 @@ It is devoid of Gunas, i.e., by nature It is devoid of Sattva etc., and yet It i
 औपाधिकं गुण-भोक्तृत्वं;  
 स्वभावतस् तद्-अभावः;  
 तत्-सामर्थ्य-मात्रं तु नित्यम् इत्य् अविरोधः।
+</details>
 </details>
 </details>
 

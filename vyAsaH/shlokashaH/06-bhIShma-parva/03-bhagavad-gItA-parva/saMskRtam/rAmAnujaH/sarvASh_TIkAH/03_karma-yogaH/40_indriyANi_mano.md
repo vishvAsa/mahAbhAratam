@@ -2,19 +2,80 @@
 title = "40 इन्द्रियाणि मनो"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥3.40॥ अधितिष्ठत्य् एभिर् अयं काम आत्मानम् इति **इन्द्रियाणि मनो बुद्धिर् अस्य अधिष्ठानम्। एतैः** इन्द्रियमनोबुद्धिभिः कामाधिष्ठानभूतैर् विषयप्रवणैः **देहिनं** प्रकृतिसंसृष्टं **ज्ञानम् आवृत्य विमोहयति** विविधं मोहयत्य् आत्मज्ञानविमुखं विषयानुभवपरं करोति इत्यर्थः।
+॥3.40॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥3.40॥ एवम् आवरण-प्रकार उक्तः,  
+अथावरणोपकरणान्य् अनन्तरं नियन्तव्यत्वोपदेशायोच्यन्त इत्य् अभिप्रायेणाह -- **कैर् इति**।
+</details>
 </details>
 
-<details><summary>वेदान्तदेशिकः</summary>
+अधितिष्ठत्य् एभिर् अयं काम आत्मानम् इति **इन्द्रियाणि मनो बुद्धिर् अस्याधिष्ठानम्।**
 
-॥3.40॥ एवमावरणप्रकार उक्तः अथावरणोपकरणान्यनन्तरं नियन्तव्यत्वोपदेशायोच्यन्त इत्यभिप्रायेणाह कैरिति। आत्मानमधितिष्ठति स्वतन्त्रमात्मानमाक्रम्य परतन्त्रं करोतीत्यर्थः। इन्द्रियशब्दोऽत्र गोबलीवर्दन्यायाद्बाह्येन्द्रियपरः। बुद्धिरत्रापुरुषार्थेषु पुरुषार्थत्वाध्यवसायः। प्रकृतानुपयुक्ताधिकरणादिव्युदासाय करणव्युत्पत्तिं दर्शयति अधितिष्ठत्येभिरिति। एतैर्विमोहयतीति ह्युच्यत इति भावः। अधिष्ठानक्रियाकरणभूतानामिन्द्रियादीनाम् अवान्तरव्यापारप्रदर्शनायविषयप्रवणैरित्युक्तम्। प्रकृतिसंसृष्टमिति देहिशब्देनेन्द्रियादेरवर्जनीयत्वं गुणवश्यत्वं च सूच्यत इति भावः। विशब्दःअनात्मन्यात्मबुद्धिर्या अस्वे स्वमिति या मतिः वि.पु.6।7।11 इत्याद्युक्तभ्रान्तिवैविध्यपर इत्यभिप्रायेणाह विविधं मोहयतीति। भ्रान्तिवैविध्यं भोग्येस्वात्मन्यभोग्यताभ्रमेण भोग्येषु च विषयेषु भोग्यताभ्रमेण विवृण्वन् प्रकृतोपयोगित्वं च दर्शयति आत्मज्ञानेति।
-</details>
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.40 The senses, the mind and the intellect are the instruments of desire in so far as it overpowers the self through them. By means of these, viz., the senses, the mind and the intellect, which have been reduced to the position of servants through attachment to sense objects, desire deludes the embodied soul caught up in Prakrti by covering up Its knowledge. Here 'deluding' means making the self a victim of manifold illusions, by turning It away from the knowledge of Its true nature, and making It indulge in sensuous experiences.
+The senses, the mind and the intellect are the instruments of desire in so far as it overpowers the self through them.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**आत्मानम् अधितिष्ठति** -- स्वतन्त्रम् आत्मानम् आक्रम्य परतन्त्रं करोतीत्य् अर्थः।  
+**इन्द्रिय**-शब्दोऽत्र गो-बलीवर्द-न्यायाद् बाह्येन्द्रिय-परः।  
+**बुद्धिर्** अत्रापुरुषार्थेषु पुरुषार्थत्वाध्यवसायः।
+
+प्रकृतानुपयुक्ताधिकरणादि-व्युदासाय करण-व्युत्पत्तिं दर्शयति -- **अधितिष्ठत्य् एभिर् इति**।  
+"**एतैर् विमोहयतीति**" ह्य् उच्यत इति भावः।
+</details>
+</details>
+
+**एतैर्** इन्द्रिय-मनो-बुद्धिभिः कामाधिष्ठान-भूतैर् विषय-प्रवणैर्  
+**देहिनं** प्रकृति-संसृष्टं **ज्ञानम् आवृत्य विमोहयति**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+By means of these, viz., the senses, the mind and the intellect, which have been reduced to the position of servants through attachment to sense objects, desire deludes the embodied soul caught up in Prakrti by covering up Its knowledge.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अधिष्ठान-क्रिया-करण-भूतानाम् इन्द्रियादीनाम् अवान्तर-व्यापार-प्रदर्शनाय --  
+"**विषय-प्रवणैर्**" इत्य् उक्तम्।
+
+"**प्रकृति-संसृष्टम्**" इति **देहि**-शब्देनेन्द्रियादेर् अवर्जनीयत्वं गुण-वश्यत्वं च सूच्यत इति भावः।
+</details>
+</details>
+
+विविधं मोहयत्य् --  
+आत्म-ज्ञान-विमुखं विषयानुभव-परं करोतीत्य् अर्थः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Here 'deluding' means making the self a victim of manifold illusions, by turning It away from the knowledge of Its true nature, and making It indulge in sensuous experiences.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+वि-शब्दः --
+
+> अनात्मन्य् आत्म-बुद्धिर् या अस्वे स्वम् इति या मतिः [वि.पु.6।7।11]
+
+इत्याद्य्-उक्त-भ्रान्ति-वैविध्य-पर इत्य् अभिप्रायेणाह -- **विविधं मोहयतीति**।  
+भ्रान्ति-वैविध्यं भोग्ये स्वात्मन्य् अभोग्यता-भ्रमेण,  
+भोग्येषु च विषयेषु भोग्यता-भ्रमेण विवृण्वन् प्रकृतोपयोगित्वं च दर्शयति --  
+**आत्म-ज्ञानेति**।
+</details>
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

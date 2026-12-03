@@ -6,6 +6,8 @@ title = "21 अव्यक्तोऽक्षर"
 
 ॥8.21॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>वेङ्कटनाथः - पूर्व-श्लोक-पुनरुक्त-भागः (8.20)</summary>
 
 ॥ 8.21 **पर** इत्यादि-श्लोक-द्वयस्यार्थम् आह -- **अथे**ति।  
@@ -44,6 +46,7 @@ title = "21 अव्यक्तोऽक्षर"
 यथा तिलेषु दह्यमानेषु तद्-अनुप्रविष्टं तैलम् अपि दह्यते;  
 ततश् च **सर्वेषु भूतेषु नश्यत्स्व्** इत्य् अस्यैव सामर्थ्य-लब्धम् उक्तं -- **तत्र तत्र स्थितो ऽपी**ति -- **यः स सर्वेषु** \[
 </details>
+</details>
 
 सः **अव्यक्तो ऽक्षर इत्य् उक्तः** --
 
@@ -57,14 +60,19 @@ title = "21 अव्यक्तोऽक्षर"
 
 इत्य् अत्र परम-गति-शब्द-निर्दिष्टो ऽक्षरः प्रकृति-संसर्ग-वियुक्त-स्वरूपेणावस्थित आत्मेत्य् अर्थः।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 In texts like 'For those who meditate on the imperishable, undefinable, the unmanifest' (12.3) and 'The imperishable is called the unchanging' (15.16) - that being the self. It has been called the unmanifest (Avyakta) and imperishable (Aksara); The knowers of the Vedas declare It as the highest end. The meaning is that the imperishable entity which has been denoted by the term 'highest goal' in the passage, 'Whosoever abandons the body and departs (in the manner described) reaches the highest state (Dhama)' (8.13), is the self (Atman) abiding in Its essential nature free from the contact with the Prakrti.
+</details>
 </details>
 
 **यम्** एवं-भूतं स्वरूपेणावस्थितं **प्राप्य न निवर्तन्ते तन् मम परमं धाम** परमं नियमन-स्थानम्।  
 अचेतन-प्रकृतिर् एकं नियमन-स्थानं, तत्-संसृष्ट-रूपा जीव-प्रकृतिर् द्वितीयं नियमन-स्थानम्, अचित्-संसर्ग-वियुक्तं स्वरूपेणावस्थितं मुक्त-स्वरूपं परमं नियमन-स्थानम् इत्य् अर्थः।  
 तच् चापुनर्-आवृत्ति-रूपम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -86,9 +94,12 @@ This self, which abides thus in Its essential nature, by attaining which It does
 अविद्यादेश् च प्रक्षयाद् ईश्वर-कारुण्यादीनां च स्वाभाविकत्वान् न मुक्तस्य संसार-गन्ध इत्य् अर्थः।  
 यद् वा न केवलं भगवत्-प्राप्तिर् एव अपुनर्-आवृत्ति-रूपा; किन्तु परिशुद्ध-जीव-प्राप्तिर् अपि, अवरोहणाभावात् तथेति भावः।
 </details>
+</details>
 
 अथ वा प्रकाश-वाची धाम-शब्दः, प्रकाशश् चेह ज्ञानम् अभिप्रेतं --  
 प्रकृति-संसृष्टात् परिच्छिन्न-ज्ञान-रूपाद् आत्मनो ऽपरिच्छिन्न-ज्ञान-रूपतया मुक्त-स्वरूपं परं धाम।
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
@@ -108,12 +119,16 @@ Or the term 'dhama' may signify 'luminosity'. And luminosity connotes knowledge.
 इत्यादिना प्राग् एव स्व-शेषत्वम् उक्तं, तथापि समष्टि-चेतन-मात्र-विषयत्वं तत्र प्रतीयते;  
 इह तु मुक्तस्यापि स्व-शेषत्वम् उच्यत इत्य् अपौनरुक्त्यम्।
 </details>
+</details>
 
 ज्ञानिनः प्राप्यं तु तस्माद् अत्यन्त-विभक्तम् इत्य् आह --
+
+<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches that the object of attainment for the Jnanin, is totally different from this:
+</details>
 </details>
 </details>
 
