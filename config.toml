@@ -13,10 +13,12 @@ disablePathToLower = true
   env = "production"  
   # disqusShortcode = "vvasuki-site"
 
-# Disabling RSS to avoid large xml file production which overcomes github 100MB limit.
 [outputs]
-  home = ["HTML", "JSON", "CSV"]
-  section = ["HTML", "JSON"]
+  home = ["HTML", "RSS", "JSON", "CSV"]
+  section = ["HTML", "RSS", "JSON"]
+
+[services.rss]
+  limit = 100
 
 [markup.goldmark.renderer]
   unsafe = true
