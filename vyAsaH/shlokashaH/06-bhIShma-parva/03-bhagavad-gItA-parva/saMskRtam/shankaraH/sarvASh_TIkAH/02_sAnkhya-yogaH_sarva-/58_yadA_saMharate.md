@@ -97,3 +97,13 @@ withdrawn is being stated:
 
 When he completely withdraws the senses from sense-objects, as the tortoise (withdraws) its limbs from all sides, his knowledge is steady.
 </details>
+
+<details><summary>वासुदेवशास्त्री-अभ्यङ्करः (अद्वैताङ्कुरा)</summary>
+
+> यदा संहरते चायं कूर्मो ऽङ्गानीव सर्वशः।  
+> इन्द्रियाणीन्द्रियार्थे भ्यस् तस्य प्रज्ञा प्रतिष्ठिता॥५८॥
+
+यथा कूर्म आनन्दितः स्वयम् एव स्वावयवान् प्रसारयतीच्छा-मात्रेण च पुनः स्वयम् एव संकोचयति  
+तथा यस्योक्ति-मात्रेण तद् अधीनानीन्द्रियाणि  
+तद् उक्तं साधयन्ति तस्य प्रज्ञा स्थितेत्यवगन्तव्यम्॥५८॥
+</details>
