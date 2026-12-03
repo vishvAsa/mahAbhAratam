@@ -2,19 +2,50 @@
 title = "36 सुखन् त्विदानीम्"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.36॥ पूर्वोक्ताः सर्वे ज्ञानकर्मकर्त्रादयो यच्छेषभूताः; तच् च सुखं गुणतः **त्रिविधम् इदानीं श्रृणु।** यस्मिन् सुखे चिरकालाभ्यासात् क्रमेण निरतिशयां रतिं प्राप्नोति **दुःखान्तं च निगच्छति;** निखिलस्य सांसारिकस्य दुःखस्य अन्तं निगच्छति। तद् एव विशिनष्टि --
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥18.36॥ अनन्तरग्रन्थसङ्गत्यर्थं तुशब्दद्योतितं व्यनक्ति -- पूर्वोक्ता इति। भरतर्षभशब्दोऽत्र प्रकृष्टसात्त्विकसुखसङ्गयोग्यताज्ञापनार्थः। इदानीमिति -- साधनभेदस्योक्तस्य साध्यभेदाकाङ्क्षावसर इत्यर्थः। आपातमधुरत्वाभावात्सात्त्विकस्याभ्याससापेक्षत्वं लोकेऽप्याभ्यासिकी क्षुद्रा प्रीतिरस्ति तद्व्युदासायक्रमेण निरतिशयामित्युक्तम्। रतिम् -- अत्यन्तादरमित्यर्थः। दुःखशब्दस्याऽत्र सङ्कोचकाभावात्कृत्स्नविषयत्वोक्तिः।
-</details>
+॥18.36॥ पूर्वोक्ताः सर्वे ज्ञान-कर्म-कर्त्रादयो यच्-छेष-भूताः, तच् च सुखं गुणतस् **त्रिविधम् इदानीं शृणु**।
 
 <details><summary>आदिदेवानन्दः</summary>
 
-18.36 Now, hear about the pleasure to which the knowledge, action, agent etc., already mentioned are all subservient and which is threefold according to the Gunas. ৷৷. That pleasure in which a person, through long practice extending over a long time, gradually attains to incomparable joy and never again is engulfed by the pain of life in Samsara. Sri Krsna explains the same:
+Now, hear about the pleasure to which the knowledge, action, agent etc., already mentioned are all subservient and which is threefold according to the Gunas.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अनन्तर-ग्रन्थ-सङ्गत्य्-अर्थं तु-शब्द-द्योतितं व्यनक्ति --  
+**पूर्वोक्ता** इति।  
+
+**भरतर्षभ**-शब्दो ऽत्र प्रकृष्ट-सात्त्विक-सुख-सङ्ग-योग्यता-ज्ञापनार्थः।  
+
+**इदानीम्** इति -- साधन-भेदस्योक्तस्य साध्य-भेदाकाङ्क्षावसर इत्य् अर्थः।
+</details>
+
+यस्मिन् सुखे चिर-कालाभ्यासात् क्रमेण निरतिशयां रतिं प्राप्नोति, **दुःखान्तं च निगच्छति** --  
+निखिलस्य सांसारिकस्य दुःखस्यान्तं निगच्छति।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+৷৷. That pleasure in which a person, through long practice extending over a long time, gradually attains to incomparable joy and never again is engulfed by the pain of life in Samsara.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+आपात-मधुरत्वाभावात् सात्त्विकस्याभ्यास-सापेक्षत्वम्;  
+लोके ऽप्य् आभ्यासिकी क्षुद्रा प्रीतिर् अस्ति;  
+तद्-व्युदासाय **क्रमेण निरतिशयाम्** इत्य् उक्तम्।  
+
+**रतिम्** -- अत्यन्तादरम् इत्य् अर्थः।  
+
+दुःख-शब्दस्यात्र सङ्कोचकाभावात् कृत्स्न-विषयत्वोक्तिः।
+</details>
+
+तद् एव विशिनष्टि --
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Sri Krsna explains the same:
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

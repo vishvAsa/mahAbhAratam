@@ -2,7 +2,7 @@
 title = "66 सर्वधर्मान्परित्यज्य"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥18.66॥ 
 
@@ -23,10 +23,15 @@ title = "66 सर्वधर्मान्परित्यज्य"
 </details>
 
 
-## फल-त्याग-परं व्याख्यानं 
+## फल-त्याग-परं व्याख्यानम् 
 कर्म-योग--ज्ञान-योग--भक्ति-योग-रूपान् सर्वान् **धर्मान्** परम-निःश्रेयस-साधन-भूतान्  
 मद्-आराधनत्वेन अति-मात्र-प्रीत्या यथाधिकारं _कुर्वाण_ एव+++(5)+++,  
 उक्त-रीत्या फल-कर्म-कर्तृत्वादि-परित्यागेन+++(5)+++ **परित्यज्य**  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Relinishing all Dharmas means the complete relinishment of the sense of agency, possessiveness, fruits etc., in the practising of Karma, Jnana and Bhakti Yogas in the way instructed,
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -62,6 +67,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 
 **माम् एकम्** एव कर्तारम् आराध्यं प्राप्यम् +++(←पूर्वोक्तानि फल-कर्म-कर्तृत्वानि)+++ उपायं च अनुसन्धत्स्व।  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+and the realising of Me as the agent, object of worship, the means and the end. It means that relinishment is not of all devotional duties but only of the sense of agency and the fruits.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -104,6 +114,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 इति निश्चयं श्रृणु मे  
 तत्र त्यागे, भरत-सत्तम। 
 
+<details><summary>आदिदेवानन्दः</summary>
+
+This is the Sastraic relinishment of all Dharmas.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 > "स हि सर्वेषु शास्त्रेषु  
@@ -134,6 +149,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 इत्य् अध्यायादौ सुदृढम् उपपादितम्।
 
+<details><summary>आदिदेवानन्दः</summary>
+
+It is firmly established in the beginning of this chapter commencing from, 'Listen regarding My decision, O Arjuna, about abandonment; for abandonment is declared to be of three kinds' (18.4), and 'Renouncing attachments and also the fruit, such abandonment is regarded as Sattvika ৷৷. for it is impossible for one who bears the body to abandon acts entirely. But he who gives up the fruits of works, is called the abandoner' (18.9-11).
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **सुदृढम् उपपादितम्** इति -- अयम् अभिप्रायः --
@@ -147,6 +167,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 एवं वर्तमानं त्वां  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+If you practise such abandonment of the sense of agency and fruits, I will release you from all 'sins' -
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **अहम्** उक्त-प्रकारेणाराधितः
@@ -159,6 +184,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 मत्-प्राप्ति-विरोधिभ्यो ऽनादि-काल-सञ्चितानन्ताऽकृत्य-करण--कृत्याकरण-रूपेभ्यः  
 सर्वेभ्यः पापेभ्यो मोक्षयिष्यामि  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+i.e., I will release you from all evil incompatible with the attainment of Myself, consisting of innumerable acts of the nature of doing what ought not to be done and not doing what ought to be done. These piled up from beginningless times from the obstruction in the way.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -175,6 +205,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 
 **मा शुचः** = शोकं मा कृथाः। 
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Grieve not, you should not despair; for I shall release you from all these obstructions.
+</details>
 
 ## प्रायश्चित्त-धर्म-त्याग-परं व्याख्यानम्
 
@@ -224,6 +259,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 अथवा  
 सर्व-पाप-विनिर्मुक्त- +अत्य्-अर्थ-भगवत्-प्रिय-पुरुष--निर्वर्त्यत्वाद् भक्ति-योगस्य,  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+Another (alternative) explanation is this: Bhakti Yoga is possible only for those people to whom the Lord is exceedingly dear and who are free from all evils.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र **सर्व-पाप-विनिर्मुक्तेत्य्**  
@@ -249,6 +289,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 तत्-प्रायश्चित्त-रूपैर् धर्मैर् अपरिमित-काल-कृतैस्  
 तेषां दुस्तरतया आत्मनो भक्ति-_योगारम्भानर्हताम् आलोच्य_  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+Those evils are so huge in their case that the expiatory rites which could wash them off, could not be performed in the limited time of one's life span. Ajuna therefore thought that he was unfit for commencing Bhakti Yoga.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 "जन्मान्तरसहस्रेषु" \[पां.गी.40\] इत्य्-आद्य्-अनुसारेण  
@@ -261,6 +306,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 शोचतो ऽर्जुनस्य _शोकम् अपनुदन्_ श्रीभगवान् उवाच --  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+To remove the grief of Arjuna the Lord said:
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **शोकम् अपनुदन्न्** इति शोकापनोदनायेत्य् अर्थः।
@@ -268,6 +318,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 
 **सर्वधर्मान् परित्यज्य माम् एकं शरणं व्रज** इति।+++(4)+++  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Completely relinishing all Dharmas, seek Me alone for refuge.'
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -286,6 +341,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 > भक्ति-योगारम्भ-विरोध्य्-- अनादि-काल-सञ्चित-- नाना-विधानन्त-पापानुगुणान्  
 तत्-प्रायाश्चित्त-रूपान् कृच्छ्र-चान्द्रायण- कूष्माण्ड-वैश्वानर-प्राजापत्य- व्रातपति-पवित्रेष्टि-त्रिवृद्-अग्निष्टोमादिकान् नानाविधाऽनन्तान्  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+Expiatory rites can be taken here as what is meant by Dharma, Completely forsake these rites (Dharmas) appropriate for the removal of numerous and varied sins piled up from beginningless time and obstructing the starting of Bhakti Yoga. The expiatory rites consist of practices like Krcchra, Candrayana, Kusmanda, Vaisvanara, Vratapati, Pavitresti, Trvrit, Agnistoma etc., which are of manifold varieties,
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 **कृच्छ्र-चान्द्रायणेत्यादिना** सम्प्रतिपन्न-पाप-निर्बहणोदाहरणम्।  
@@ -301,6 +361,11 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 
 > त्वया परिमित-काल-वर्तिना दुरनुष्ठान् **सर्वान् धर्मान् परित्यज्य**  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+and which are difficult to perform on account of the brevity of life.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -422,6 +487,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 > भक्ति-योगारम्भ-सिद्धये  
 **माम् एकं**  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+So in order to succeed in commencing Bhakti Yoga,
+</details>
+
 <details><summary>वेङ्कटनाथः - एकम्</summary>
 
 **सर्व**-शब्द-निर्दिष्ट-प्रत्यनीकतया वा "माम् एकम्" इत्य् **एक**-शब्दः।  
@@ -445,6 +515,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 </details>
 
 > परम-कारुणिकम्  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+I am supremely compassionate,
+</details>
 
 <details><summary>वेङ्कटनाथः - शरणम् = उपायः</summary>
 
@@ -487,6 +562,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 
 > अनालोचित-विशेष--शेष-लोक-शरण्यम्  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+the refuge of all without considering the differences of character among them,
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 तस्यासङ्कोचम् आह -- **अनालोचित-विशेष--शेष-लोक-शरण्यम्** इति।  
@@ -508,6 +588,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 
 > आश्रित-वात्सल्य-जलधिं  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+and am an ocean of tenderness for those dependent on Me.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उक्त-गुणाविनाभूतं गुणान्तरम् आह --  
@@ -527,6 +612,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 
 > _शरणं प्रपद्यस्व_। 
 
+<details><summary>आदिदेवानन्दः</summary>
+
+seek Me alone for refuge.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 गत्य्-अर्थानां बुद्ध्य्-अर्थतया प्रयोगाद्  
@@ -537,6 +627,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 
 > **अहं त्वा सर्वपापेभ्यो**  
 यथोदित-स्वरूप-भक्त्यारम्भ-विरोधिभ्यः सर्वेभ्यः पापेभ्यो  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+I will release you from all evil, the nature of which has been explained as incompatible with the commencement of Bhakti Yoga.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -550,6 +645,11 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 
 
 > **मोक्षयिष्यामि;** मा शुचः। 
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Grieve not.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -576,6 +676,10 @@ _अर्थ-सिद्ध एव त्यागो_+++(5)+++
 गद्य-स्तुतेश् चाविरोध इति।
 </details>
 
+<details><summary>आदिदेवानन्दः</summary>
+
+\[Both these interpretations of this famous verse are said to teach only Bhakti Yoga and not Prapatti. But the estion will rise in one's mind - why should it not be so taken;\]
+</details>
 
 
 <details><summary>विश्वास-टिप्पनी</summary>
@@ -765,13 +869,6 @@ _क्षमं_ मम सहानेन,
 
 
 <div class="js_include" url="/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/venkaTanAtha-sammarshaH" newLevelForH1="1" includeTitle="false"> </div>
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-18.66 'Relinishing all Dharmas means the complete relinishment of the sense of agency, possessiveness, fruits etc., in the practising of Karma, Jnana and Bhakti Yogas in the way instructed, and the realising of Me as the agent, object of worship, the means and the end. It means that relinishment is not of all devotional duties but only of the sense of agency and the fruits. This is the Sastraic relinishment of all Dharmas. It is firmly established in the beginning of this chapter commencing from, 'Listen regarding My decision, O Arjuna, about abandonment; for abandonment is declared to be of three kinds' (18.4), and 'Renouncing attachments and also the fruit, such abandonment is regarded as Sattvika ৷৷. for it is impossible for one who bears the body to abandon acts entirely. But he who gives up the fruits of works, is called the abandoner' (18.9-11). If you practise such abandonment of the sense of agency and fruits, I will release you from all 'sins' - i.e., I will release you from all evil incompatible with the attainment of Myself, consisting of innumerable acts of the nature of doing what ought not to be done and not doing what ought to be done. These piled up from beginningless times from the obstruction in the way. Grieve not, you should not despair; for I shall release you from all these obstructions. Another (alternative) explanation is this: Bhakti Yoga is possible only for those people to whom the Lord is exceedingly dear and who are free from all evils. Those evils are so huge in their case that the expiatory rites which could wash them off, could not be performed in the limited time of one's life span. Ajuna therefore thought that he was unfit for commencing Bhakti Yoga. To remove the grief of Arjuna the Lord said:
-'Completely relinishing all Dharmas, seek Me alone for refuge.'
-Expiatory rites can be taken here as what is meant by Dharma, Completely forsake these rites (Dharmas) appropriate for the removal of numerous and varied sins piled up from beginningless time and obstructing the starting of Bhakti Yoga. The expiatory rites consist of practices like Krcchra, Candrayana, Kusmanda, Vaisvanara, Vratapati, Pavitresti, Trvrit, Agnistoma etc., which are of manifold varieties, and which are difficult to perform on account of the brevity of life. So in order to succeed in commencing Bhakti Yoga, seek Me alone for refuge. I am supremely compassionate, the refuge of all without considering the differences of character among them, and am an ocean of tenderness for those dependent on Me. I will release you from all evil, the nature of which has been explained as incompatible with the commencement of Bhakti Yoga. Grieve not. \[Both these interpretations of this famous verse are said to teach only Bhakti Yoga and not Prapatti. But the estion will rise in one's mind - why should it not be so taken;\]
 </details>
 
 <details><summary>Govindacharya</summary>

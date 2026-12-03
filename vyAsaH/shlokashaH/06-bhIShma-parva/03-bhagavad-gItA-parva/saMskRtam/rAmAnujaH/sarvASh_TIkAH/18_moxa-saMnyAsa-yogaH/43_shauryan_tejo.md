@@ -2,22 +2,83 @@
 title = "43 शौर्यन् तेजो"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.43॥**शौर्यं** युद्धे निर्भयप्रवेशसामर्थ्यम्। **तेजः** परैर् अनभिभवनीयता। **धृतिः** आरब्धे कर्मणि विघ्नोपनिपाते अपि तत्समापनसामर्थ्यम्। **दाक्ष्यं** सर्वक्रियानिवृत्तिसामर्थ्यम्। **युद्धे च अप्य् अपलायनं** युद्धे च आत्ममरणनिश्चये अप्य् अनिवर्तनम् **दानम्** आत्मीयस्य द्रव्यस्य परस्वत्वापादानपर्यन्तस् त्यागः; **ईश्वरभावः** स्वव्यतिरिक्तसकलजननियमनसामर्थ्यम्; एतत् क्षत्रियस्य **स्वभावजं कर्म।**
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥18.43॥ शूरं भीरुं कविं जडम् इति भीरुप्रतियोगिनि शूरशब्द इत्यभिप्रायेणाऽऽह -- निर्भयप्रवेशसामर्थ्यमिति। मानसशारीरसंवलनमिदम्। प्रविष्टस्य परैः परिभवे प्रवेशोऽपि दोषः स्यात्; अतस्तत्परिहाराय तेज इहोक्तमित्याहपरैरनभिभवनीयतेति। दाक्ष्याद्धृतेर्विशेषोविघ्नोपनिपातेऽपीति दर्शितः। प्रवृत्तिसामर्थ्यात्प्रवृत्तापरित्यागो ह्यन्य एव। युद्धे चापि इत्यत्रापिशब्दद्योतितं तीव्रं पलायननिमित्तमाहआत्ममरणनिश्चयेऽपीति। अत्रेश्वरभावशब्देन दुष्टनिग्रहशिष्टानुग्रहशक्तिर्विवक्षितेत्यभिप्रायेणाऽऽह -- स्वव्यतिरिक्तेति। सकलजनेति स्वराष्ट्राद्यवच्छिन्नविषयम्।
-</details>
+॥18.43॥ **शौर्यं** युद्धे निर्भय-प्रवेश-सामर्थ्यम्।
 
 <details><summary>आदिदेवानन्दः</summary>
 
-18.43 'Valour' is the ability of plunging into a battle without fear.
+'Valour' is the ability of plunging into a battle without fear.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+"शूरं भीरुं कविं जडम्" इति भीरु-प्रतियोगिनि शूर-शब्द इत्य् अभिप्रायेणाऽऽह --  
+**निर्भय-प्रवेश-सामर्थ्यम्** इति।  
+मानस-शारीर-संवलनम् इदम्।
+</details>
+
+**तेजः** परैर् अनभिभवनीयता।
+
+<details><summary>आदिदेवानन्दः</summary>
+
 'Invincibility' is the capacity to remain undefeated by others.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रविष्टस्य परैः परिभवे प्रवेशो ऽपि दोषः स्यात्;  
+अतस् तत्-परिहाराय तेज इहोक्तम् इत्याह -- **परैर् अनभिभवनीयतेति**।
+</details>
+
+**धृतिः** आरब्धे कर्मणि विघ्नोपनिपाते ऽपि तत्-समापन-सामर्थ्यम्।  
+**दाक्ष्यं** सर्व-क्रिया-निर्वृत्ति-सामर्थ्यम्।
+
+<details><summary>आदिदेवानन्दः</summary>
+
 'Steadiness' is the capacity to complete a work that has been started despite obstacles. 'Adroitness' is the ability in executing all works.
-'Apalayana' is not fleeing in a battle though one is convinced of one's death. 'Generosity' is parting with one's own possessions to others even to its entirety. 'Lordliness' is the capacity to govern all others. This is the duty of a Ksatriya born of his inherent nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+दाक्ष्याद् धृतेर् विशेषो **विघ्नोपनिपाते ऽपीति** दर्शितः।  
+प्रवृत्ति-सामर्थ्यात् प्रवृत्तापरित्यागो ह्य् अन्य एव।
+</details>
+
+**युद्धे चाप्य् अपलायनं** युद्धे चात्म-मरण-निश्चये ऽप्य् अनिवर्तनम्।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Apalayana' is not fleeing in a battle though one is convinced of one's death.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**युद्धे चापीत्य्** अत्रापि-शब्द-द्योतितं तीव्रं पलायन-निमित्तम् आह --  
+**आत्म-मरण-निश्चये ऽपीति**।
+</details>
+
+**दानम्** आत्मीयस्य द्रव्यस्य पर-स्वत्वापादन-पर्यन्तस् त्यागः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Generosity' is parting with one's own possessions to others even to its entirety.
+</details>
+
+**ईश्वरभावः** स्व-व्यतिरिक्त-सकल-जन-नियमन-सामर्थ्यम्;  
+एतत् क्षत्रियस्य **स्वभावजं कर्म**।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Lordliness' is the capacity to govern all others. This is the duty of a Ksatriya born of his inherent nature.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+अत्र **ईश्वर-भाव**-शब्देन दुष्ट-निग्रह-शिष्टानुग्रह-शक्तिर् विवक्षितेत्य् अभिप्रायेणाऽऽह --  
+**स्व-व्यतिरिक्तेति**।  
+**सकल-जनेति** स्व-राष्ट्राद्य्-अवच्छिन्न-विषयम्।
+</details>
 </details>
 
 <details><summary>Govindacharya</summary>

@@ -2,22 +2,132 @@
 title = "28 अयुक्तः प्राकृतः"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
-॥18.28॥**अयुक्तः** शास्त्रीयकर्मायोग्यः विकर्मस्थः; **प्राकृतः** अनधिगतविद्यः; **स्तब्धः** अनारम्भशीलः; **शठः** अभिचारादिकर्मरुचिः; **नैष्कृतिकः** वञ्चनपरः; **अलसः** आरब्धेष्व् अपि कर्मसु मन्दप्रवृत्तिः। **विषादी** अतिमात्रावसादशीलः; **दीर्घसूत्री** अभिचारादिकर्म कुर्वन् परेषु दीर्घकालवर्त्यनर्थपर्यालोचनशीलः; एवम्भूतो यः **कर्ता** स **तामसः। एवं कर्तव्यकर्मविषयज्ञाने कर्तव्ये च कर्मण्य् अनुष्ठातरि च गुणतस् त्रैविध्यम् उक्तम्; इदानीं सर्वतत्त्वसर्वपुरुषार्थनिश्चयरूपाया बुद्धेर् धृतेश् च गुणतस् त्रैविध्यम् आह --**
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-॥18.28॥ अवधानाभावादेःप्राकृतः इत्यादिना सिद्धेरयुक्तशब्देन अनर्हत्वं विवक्षितमित्याहशास्त्रीयेति। अशुचिशब्दनिर्दिष्टाद्राजसस्यायोग्यत्वादधिकमयोग्यत्वमिह विवक्षितमित्याहविकर्मस्थ इति। एवं हि तस्यायोग्यतातिशयः यथा शैवान्पाशुपतान् स्पृष्ट्वा लोकायतिकनास्तिकान्। विकर्मस्थान् द्विजाञ्छूद्रान् सचेलो जलमाविशेत् इति शास्त्राध्ययनतदर्थोपदेशादिजनितसात्त्विककर्मानुष्ठानानुगुणविशेषराहित्यं प्राकृतशब्देन विवक्षितमित्याहअनधिगतविद्य इति। पूज्येष्वपि त्वरितावश्यकर्तव्ययथोचितप्रणामाद्यारम्भविपरीतं स्तिमितस्वभावत्वमिह स्तब्धशब्दार्थ इत्याहअनारम्भशील इति। गूढविप्रियकृत्त्वं शठत्वं तच्च प्रकरणाच्छास्त्रोदिततामसकर्मद्वारेत्याह -- अभिचारादिकर्मरुचिरिति। पुनरुक्तिपरिहाराय मायाप्रतारणादिलौकिककर्मद्वारा नैकृतिकत्वमाह -- वञ्चनपर इति। श्वः कार्यमद्य कुर्वीत \[म.भा.12।321।73\] इति न्यायाच्छास्त्रीयेषु त्वरितेन भवितव्यं तद्वैपरीत्यमिहालस्यं; तत्रानारम्भस्य स्तब्धशब्देनोक्तत्वात्आरब्धेष्विति विशेषितम्। विषादी इत्यत्र धातोरेवावसादार्थत्वादुपसर्गेण तत्प्रकर्षः; प्रत्ययेन ताच्छील्यं च विवक्षितमित्याहअतिमात्रावसादशील इति। अवसादश्च लक्षितो वाक्यकारेणदेशकालवैगुण्याच्छोकवस्त्वाद्यनुस्मृतेश्च तज्जं दैन्यमभास्वरत्वं मनसोऽवसादः इति। प्रारब्धकर्मणां शीघ्रमसमापनरूपमन्दप्रवृत्तित्वादेरलसादिशब्देन निर्दिष्टत्वादवयवशक्तेः शाठ्यादिसमभिव्याहारस्य चानुगुणदीर्घसूत्रत्वं विशिनष्टिअभिचारादिकर्म कुर्वन्परेषु दीर्घकालवर्त्यनर्थपर्यालोचनशील इति। सूत्र सूत्रेण(वेष्टने) \[धा.पा.10375\] इति धातुः; सूत्रणं चिन्तनं ताच्छील्यार्थप्रत्ययः दीर्घसूत्रणाद्दीर्घसूत्री। निरपराधशकुन्तादिग्रहणार्थदीर्घसूत्रकर्तृसमानतया दीर्घसूत्रीत्यौपचारिकग्रहणं तु मन्दमिति भावः।
-</details>
+॥18.28॥ **अयुक्तः** शास्त्रीय-कर्मायोग्यः, विकर्मस्थः;
 
 <details><summary>आदिदेवानन्दः</summary>
 
-18.28 'Ayukta' is the doer who is unalified for acts enjoined by the Sastras; the meaning is that he is engaged in perverse acts; who is
-'unrefined', means one uninstructed; who is 'stubborn', means one who is not disposed to act; who is 'depraved' means one who has the taste for black magic etc; who is dishonest is one who is treacherous; who is
-'indolent' is one who is not inclined to carry out actions undertaken;
-who is 'despondent' is one given to excessive despondency; and one who is 'dilatory', is a person who, while engaged in black magic, etc., pays malevolent attention to produce long-standing evil to others - such a doer is declared to be Tamasika. Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
+'Ayukta' is the doer who is unalified for acts enjoined by the Sastras; the meaning is that he is engaged in perverse acts;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥18.28॥ अवधानाभावादेः **प्राकृतः** इत्यादिना सिद्धेर् अयुक्त-शब्देनानर्हत्वं विवक्षितम् इत्याह -- **शास्त्रीयेति**।  
+अशुचि-शब्द-निर्दिष्टाद् राजसस्यायोग्यत्वाद् अधिकम् अयोग्यत्वम् इह विवक्षितम् इत्याह -- **विकर्मस्थ** इति।  
+एवं हि तस्यायोग्यतातिशयः यथा --
+
+> "शैवान् पाशुपतान् स्पृष्ट्वा लोकायतिक-नास्तिकान्।  
+> विकर्मस्थान् द्विजाञ् छूद्रान् स-चेलो जलम् आविशेत्"
+
+इति।
+</details>
+
+**प्राकृतः** अनधिगत-विद्यः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is 'unrefined', means one uninstructed;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+शास्त्राध्ययन-तदर्थोपदेशादि-जनित-सात्त्विक-कर्मानुष्ठानानुगुण-विशेष-राहित्यं प्राकृत-शब्देन विवक्षितम् इत्याह -- **अनधिगतविद्य** इति।
+</details>
+
+**स्तब्धः** अनारम्भ-शीलः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is 'stubborn', means one who is not disposed to act;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पूज्येष्व् अपि त्वरितावश्य-कर्तव्य-यथोचित-प्रणामाद्यारम्भ-विपरीतं स्तिमित-स्वभावत्वम् इह स्तब्ध-शब्दार्थ इत्याह -- **अनारम्भशील** इति।
+</details>
+
+**शठः** अभिचारादि-कर्म-रुचिः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is 'depraved' means one who has the taste for black magic etc;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+गूढ-विप्रिय-कृत्त्वं शठत्वं, तच् च प्रकरणाच् छास्त्रोदित-तामस-कर्म-द्वारेत्याह -- **अभिचारादि-कर्म-रुचिर्** इति।
+</details>
+
+**नैकृतिकः** वञ्चन-परः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is dishonest is one who is treacherous;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+पुनरुक्ति-परिहाराय माया-प्रतारणादि-लौकिक-कर्म-द्वारा नैकृतिकत्वम् आह -- **वञ्चनपर** इति।
+</details>
+
+**अलसः** आरब्धेष्व् अपि कर्मसु मन्द-प्रवृत्तिः।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is 'indolent' is one who is not inclined to carry out actions undertaken;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> "श्वः कार्यम् अद्य कुर्वीत" \[म.भा.12।321।73\]
+
+इति न्यायाच् छास्त्रीयेषु त्वरितेन भवितव्यं; तद्-वैपरीत्यम् इहालस्यं;  
+तत्रानारम्भस्य स्तब्ध-शब्देनोक्तत्वाद् **आरब्धेष्व्** इति विशेषितम्।
+</details>
+
+**विषादी** अतिमात्रावसाद-शीलः;
+
+<details><summary>आदिदेवानन्दः</summary>
+
+who is 'despondent' is one given to excessive despondency;
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+**विषादी** इत्य् अत्र धातोर् एवावसादार्थत्वाद् उपसर्गेण तत्-प्रकर्षः;  
+प्रत्ययेन ताच्छील्यं च विवक्षितम् इत्याह -- **अतिमात्रावसादशील** इति।  
+अवसादश् च लक्षितो वाक्यकारेण --
+
+> "देश-काल-वैगुण्याच् छोक-वस्त्वाद्य्-अनुस्मृतेश् च तज्-जं दैन्यम् अभास्वरत्वं मनसोऽवसादः"
+
+इति।
+</details>
+
+**दीर्घसूत्री** अभिचारादि-कर्म कुर्वन् परेषु दीर्घ-काल-वर्त्य्-अनर्थ-पर्यालोचन-शीलः;  
+एवं-भूतो यः **कर्ता** स **तामसः।**
+
+<details><summary>आदिदेवानन्दः</summary>
+
+and one who is 'dilatory', is a person who, while engaged in black magic, etc., pays malevolent attention to produce long-standing evil to others - such a doer is declared to be Tamasika.
+</details>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+प्रारब्ध-कर्मणां शीघ्रम् असमापन-रूप-मन्द-प्रवृत्तित्वादेर् अलसादि-शब्देन निर्दिष्टत्वाद् अवयव-शक्तेः शाठ्यादि-समभिव्याहारस्य चानुगुण-दीर्घसूत्रत्वं विशिनष्टि -- **अभिचारादि-कर्म कुर्वन् परेषु दीर्घ-काल-वर्त्य्-अनर्थ-पर्यालोचन-शील** इति।  
+"सूत्र सूत्रेण (वेष्टने)" \[धा.पा.10375\] इति धातुः;  
+सूत्रणं चिन्तनं ताच्छील्यार्थ-प्रत्ययः दीर्घ-सूत्रणाद् दीर्घ-सूत्री।  
+निरपराध-शकुन्तादि-ग्रहणार्थ-दीर्घ-सूत्र-कर्तृ-समानतया दीर्घ-सूत्रीत्य् औपचारिक-ग्रहणं तु मन्दम् इति भावः।
+</details>
+
+एवं कर्तव्य-कर्म-विषय-ज्ञाने कर्तव्ये च कर्मण्य् अनुष्ठातरि च गुणतस् त्रैविध्यम् उक्तम्;  
+इदानीं सर्व-तत्त्व-सर्व-पुरुषार्थ-निश्चय-रूपाया बुद्धेर् धृतेश् च गुणतस् त्रैविध्यम् आह --
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
+</details>
+
 </details>
 
 <details><summary>Govindacharya</summary>

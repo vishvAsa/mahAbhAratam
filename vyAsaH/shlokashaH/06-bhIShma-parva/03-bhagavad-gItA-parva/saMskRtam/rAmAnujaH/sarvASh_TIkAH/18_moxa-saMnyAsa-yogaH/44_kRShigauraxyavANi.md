@@ -2,9 +2,14 @@
 title = "44 कृषिगौरक्ष्यवाणिज्यं"
 +++
 
-<details><summary>रामानुजः - मूलम्</summary>
+<details><summary>रामानुजः</summary>
 
 ॥18.44॥**कृषिः** सस्योत्पादन-कर्षणम्।  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Agriculture' is cultivation to produce crops.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -15,14 +20,25 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 **गोरक्ष्यं** पशु-पालनम् इत्यर्थः।  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+The meaning of 'cattle breeding' is the protection and rearing of cattle.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
-गौः रक्ष्या यत्र; तत्कर्म गोरक्ष्यमित्यभिप्रायेणाऽऽहपशुपालनमिति। रक्ष्यमिति भावार्थं वा; रक्षणमित्यर्थः। गौरक्ष्यमिति वा पाठः। गा रक्षतीति गोरक्षः; तस्य कर्म गौरक्ष्यं पशुपालनं वणिजः कर्म वाणिज्यमितिवत्। 
+गौः रक्ष्या यत्र; तत्कर्म गोरक्ष्यमित्यभिप्रायेणाऽऽह पशुपालनमिति। रक्ष्यमिति भावार्थं वा; रक्षणमित्यर्थः। गौरक्ष्यमिति वा पाठः। गा रक्षतीति गोरक्षः; तस्य कर्म गौरक्ष्यं पशुपालनं वणिजः कर्म वाणिज्यमितिवत्। 
 </details>
 
 
 **वाणिज्यं** धन-सञ्चय-हेतु-भूतं क्रय-विक्रयात्मकं कर्म।  
 एतद् **वैश्य**स्य **स्वभावजं कर्म।** 
+
+<details><summary>आदिदेवानन्दः</summary>
+
+'Trade' is the activity causing the amassing of wealth through buying and selling.
+This is the duty of Vaisya born of his inherent nature.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -31,6 +47,11 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 
 पूर्व-वर्ण-त्रय-परिचर्या-रूपं **शूद्रस्य स्वभावजं कर्म।**  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+The duty of a Sudra, born of his inherent nature, is service to the three Orders mentioned earlier.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -44,10 +65,15 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 वृत्तिभिः सह  
 कर्तव्यानां शास्त्र-विहितानां यज्ञादि-कर्मणां प्रदर्शनार्थम् उक्तम्।  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+All these have been described to stress that the occupational activities of the four stations are auxiliary to the performance of sacrifices etc., which are ordained by the Sastra.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 > ननु षट्कर्मा ब्राह्मणः;  
-त्रिकर्माणौ क्षत्ति्रयवैश्यौ;  
+त्रिकर्माणौ क्षत्रियवैश्यौ;  
 शूद्रस्यापि 
 >
 > > भार्यारतिः शुचिर् भृत्य-  
@@ -65,12 +91,22 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 यज्ञादयो हि त्रयाणां वर्णानां साधारणाः;  
 
+<details><summary>आदिदेवानन्दः</summary>
+
+Sacrifices etc., are common to the first three stations.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 प्रदर्शनीयान् उदाहरति यज्ञादयो हीति।  
 </details>
 
 शमदमादयो ऽपि त्रयाणां वर्णानां मुमुक्षूणां साधारणाः।  
+
+<details><summary>आदिदेवानन्दः</summary>
+
+Control of the senses etc., are common to those who, among the first three stations, are anxious for release.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -80,11 +116,16 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 ब्राह्मणस्य तु सत्त्वोद्रेकस्य स्वाभाविकत्वेन  
 शमदमादयः सुखोपादाना इति कृत्वा  
-तस्य शमदमादयः स्वभावजं कर्म इत्य् उक्तम्। 
+तस्य शमदमादयः स्वभावजं कर्मेत्य् उक्तम्। 
+
+<details><summary>आदिदेवानन्दः</summary>
+
+As a Brahmana possesses preponderance of Sattva, and as the control of the senses, mind etc., can be performed by him easily and naturally, control of the senses etc., have been prescribed as his duty.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
-शमादीनां मोक्षार्थिवर्णत्रयसाधारण्येन कथं ब्राह्मणस्यैव तदुक्तमित्यत्राऽऽहब्राह्मणस्य त्विति।  
+शमादीनां मोक्षार्थिवर्णत्रयसाधारण्येन कथं ब्राह्मणस्यैव तदुक्तमित्यत्राऽऽह ब्राह्मणस्य त्विति।  
 
 "स्वभावप्रभवैः" \[18।41\] इति पूर्वोक्तानुविधानात्  
 सहजत्व-विवक्षया ऽत्र  
@@ -97,26 +138,41 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 शम-दमादयो दुःखोपादाना इति कृत्वा  
 न "तत्-कर्म" +इत्य् उक्तम्। 
 
+<details><summary>आदिदेवानन्दः</summary>
+
+As control of the mind, senses etc., can be performed only with difficulty by the Ksatriyas and the Vaisyas owing to the preponderance of Rajas and Tamas respectively in them, these have not been stated as their duty.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
-वर्णान्तरगुणसम्भेदं निर्वहति -- क्षत्ति्रयवैश्ययोरिति।  
+वर्णान्तरगुणसम्भेदं निर्वहति -- क्षत्रियवैश्ययोरिति।  
 न तत्-कर्मेत्य् उक्तम् इति तत्कर्मेति नोक्तमित्यन्वयः।  
 </details>
 
 
 ब्राह्मणस्य तु वृत्तिर् याजनाध्यापन-प्रतिग्रहाः। 
 
+<details><summary>आदिदेवानन्दः</summary>
+
+The occupation of a Brahmana is officiating as priest in sacrifices, teaching the Vedas and receiving gifts.
+</details>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उक्तानां वृत्तीनां प्रदर्शनार्थत्वाय चतुर्णां वृत्त्यंशं 
-विविच्य विविनक्तिब्राह्मणस्य तु वृत्तिरित्यादिना। 
+विविच्य विविनक्ति ब्राह्मणस्य तु वृत्तिर् इत्यादिना। 
 </details>
 
 
 क्षत्रियस्य जन-पद-परिपालनम्।  
 वैश्यस्य कृष्य्-आदयो यथोक्ताः।  
 शूद्रस्य तु कर्तव्यं वृत्तिश् च  
-पूर्व-वर्ण-त्रय-परिचर्या +एव।
+पूर्व-वर्ण-त्रय-परिचर्यैव।
+
+<details><summary>आदिदेवानन्दः</summary>
+
+The occupation of a Ksatriya is protecting the people and that of the Vaisyas is farming etc., as mentioned before. The duty and occupation of the Sudra is service to the three stations.
+</details>
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -136,7 +192,7 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 इति तद् इदम् अभिप्रेत्याऽऽह --  
 शूद्रस्य तु कर्तव्यं वृत्तिश्च  
-पूर्ववर्णन्त्रयपरिचर्यैवेति।  
+पूर्ववर्णत्रयपरिचर्यैवेति।  
 </details>
 
 
@@ -347,7 +403,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 एतेन "न शूद्रा भगवद्-भक्ताः" इत्य्-आदि-स्तुति-वाक्येन  
 वर्ण-त्रय-परिचर्यादि-निवृत्ति-प्रसङ्गोऽपि प्रत्युक्तः;  
 भगवद्-एकान्त-शूद्रस्यैव पर्युत्थान-विधेः।  
-
 </details>
 
 <details><summary>वेङ्कटनाथः - स्तुति-मात्रं विप्रत्व-वचनम्</summary>
@@ -380,7 +435,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 यत् तु शारीर-सत्त्वादि-गुण-तारतम्य-निबन्धनं जाति-रूपं ब्राह्मण्यादिकं;  
 तस्यान्तर-सत्त्वोन्मेषादाव् अप्य् अनुवृत्तेर्  
 आशरीर-पातं जाति-नियमः स्थित एव।+++(5)+++  
-
 </details>
 
 
@@ -396,7 +450,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 \[म.भा.5।41।5\] 
 
 इति।+++(5)+++ 
-
 </details>
 
 <details><summary>वेङ्कटनाथः - भागवतय् आदरः</summary>
@@ -421,7 +474,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 \[गा.रु.पू.ख.219।7।8\] 
 
 इत्य्-आदिकम् अनुपप्लव-पर्यन्ततयाऽपि निर्व्यूढम्।+++(4)+++ 
-
 </details>
 
 <details><summary>वेङ्कटनाथः - साम्योक्तिर् अर्थवादः</summary>
@@ -445,21 +497,6 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 इति।
 </details>
-</details>
-
-<details><summary>वेदान्तदेशिकः</summary>
-
-…
-
-
-[रामानुजीये संवलितः।]
-</details>
-
-<details><summary>आदिदेवानन्दः</summary>
-
-18.44 'Agriculture' is cultivation to produce crops. The meaning of
-'cattle breeding' is the protection and rearing of cattle. 'Trade' is the activity causing the amassing of wealth through buying and selling.
-This is the duty of Vaisya born of his inherent nature. The duty of a Sudra, born of his inherent nature, is service to the three Orders mentioned earlier. All these have been described to stress that the occupational activities of the four stations are auxiliary to the performance of sacrifices etc., which are ordained by the Sastra. Sacrifices etc., are common to the first three stations. Control of the senses etc., are common to those who, among the first three stations, are anxious for release. As a Brahmana possesses preponderance of Sattva, and as the control of the senses, mind etc., can be performed by him easily and naturally, control of the senses etc., have been prescribed as his duty. As control of the mind, senses etc., can be performed only with difficulty by the Ksatriyas and the Vaisyas owing to the preponderance of Rajas and Tamas respectively in them, these have not been stated as their duty. The occupation of a Brahmana is officiating as priest in sacrifices, teaching the Vedas and receiving gifts. The occupation of a Ksatriya is protecting the people and that of the Vaisyas is farming etc., as mentioned before. The duty and occupation of the Sudra is service to the three stations.
 </details>
 
 <details><summary>Govindacharya</summary>
