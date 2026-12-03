@@ -1,0 +1,10 @@
++++
+title = "+गीताभाष्य"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>गीताभाष्य - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Gita Supersite (IIT Kanpur) e-text, on the Sanskrit Wikisource's chapter pages ([Pramāṇa (`in.darsana.all.gita!gopalananda`)](https://indike.org/pramana/in.darsana.all.gita!gopalananda), CC BY-SA 4.0 (Wikisource transcription; the work itself is in the public domain)).
+</details>
