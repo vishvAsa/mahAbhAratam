@@ -61,3 +61,95 @@ To satisfy their sensual desires, they endeavour for wealth through immortal mea
 
 'Bound by the bonds of a hundred hopes, and given up to lust and wrath, (they) un-justly yearn for hoarding up wealth to minister to gratify (their) lust.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P28]] 16.12
+
+आशापाशशतैर्बद्धाः  
+आशापाशशतैर्बद्धाः कामक्रोधपरायणाः  
+कामक्रोधपरायणाः  
+कामक्रोधपरायणाः ।  
+ईहन्ते  
+ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्  
+कामभोगार्थमन्यायेनार्थसञ्चयान्  
+कामभोगार्थमन्यायेनार्थसञ्चयान् ।।।।।।।। 12 ॥  
+12 ॥  
+आशापाशशतै: बद्धा: They are caught in hundreds of nets of desire कामक्रोधपरायणा: having resorted  
+to only kaama and krodha, कामभोगार्थम् अन्यायेन अर्थसञ्चयान् ईहन्ते they desire to acquire wealth  
+
+through unrighteous ways.
+
+आशापाशशतैः  
+आशापाशशतैः आशाख्यपाशशतैः  
+आशाख्यपाशशतैः  
+आशाख्यपाशशतैः बद्धाः  
+बद्धाः  
+बद्धाः कामक्रोधपरायणाः  
+कामक्रोधपरायणाः  
+कामक्रोधपरायणाः कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः । कामभोगार्थम्  
+कामभोगार्थम्  
+कामभोगार्थम् अन्यायेन  
+अन्यायेन  
+अन्यायेन अर्थसंचयान्  
+अर्थसंचयान्  
+अर्थसंचयान् प्रति  
+प्रति  
+ईहन्ते  
+ईहन्ते ।  
+आशापाशशतैः  
+आशापाशशतैः आशाख्यपाशश  
+आशाख्यपाशश  
+आशाख्यपाशशतैः  
+तैः  
+तैः बद्धाः  
+बद्धाः  
+बद्धाः – They are bound by hundreds of fetters called desire.  
+
+They are bound by hundreds of fetters called desire.
+
+कामक्रोधपरायणाः  
+कामक्रोधपरायणाः कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः  
+कामक्रोधैकनिष्ठाः – And they are single mindedly devoted to desire and anger alone.  
+
+And they are single mindedly devoted to desire and anger alone.
+
+कामभोगार्थम्  
+कामभोगार्थम् अन्यायेन  
+अन्यायेन  
+अन्यायेन अर्थसंचयान्  
+अर्थसंचयान्  
+अर्थसंचयान् प्रति  
+प्रति  
+प्रति ईहन्ते  
+ईहन्ते  
+ईहन्ते – In  
+
+In In order to enjoy sensual pleasures, they order to enjoy sensual pleasures, they order to enjoy sensual pleasures, they desire to desire to acquire wealth through wrong means.
+
+Earlier चिन्ता was told – and that is about what is to be done – कर्तव्य  
+विषय. And आशा or desire is  
+about fruits – फलविषय. Here शत means innumerable.  
+परायण means एकनिष्ठा – One should be भगवत्परायणs and those of aasura svabhaava are  
+कामक्रोधपरायणाs.  
+कामक्रोधपरायणा – means intent on kaama and krodha. The word अयन here means आश्रय. When  
+
+kaama gets obstructed, it leads to krodha is how it is explained. Page 28 of 52
+
+[[P29]] कामभोगार्थम् –when one should be intent on worship of Bhagavan for attaining moksha, they live  
+
+to experience sensual pleasures only which are short lived, appear to be pleasurable, meager etc. that is the bhaava.
+
+अन्यायेन अर्थसंचयान् – shruti says इन्द्र श्रेष्ठानि द्रविणानि देहि चित्ति दक्षस्य सुभगत्वमस्मे - श्रेष्ठ द्रविण is that  
+which is earned through righteous means. सौभाग्य comes when there is धनयोग and बुद्धियोग. One  
+
+of them is not there saubhaagya will not be there.
+
+Subhashita says – how much can one enjoy even if one earns lot of money – गोशतादपि गोक्षीरं  
+प्रस्थं ग्रामशतादपि । प्रासादादपि खट्वार्धं शेषं परविभूतये ।. But the aasura svabhaavas are after money,  
+
+wealth and are cought in the web of hundreds of desires.
+</details>

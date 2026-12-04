@@ -119,3 +119,45 @@ It is present in the heart of all, i.e., It is specially settled, or present in 
 
 'In brief has thus been told (thee what is) Kshetra, Knowledge and the Knowable. My Bhakta, well knowing this, is fitted for My state.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P77]] Sloka 13.18
+
+इति rेFं तथा pानं pेयं चोhं समासतः ।  
+म¾h एतिtpाय म¾ावायोपप‰ते ।। 18 ॥  
+इति Thus rेFं the nature of Kshetra समासत: उhम् was told briefly. तथा pानम् उhं In the same way  
+the means of knowledge was told briefly. pेयं च Even the nature of the Atman who is to be  
+
+Page 77 of 112
+
+[[P78]] known was told briefly. म¾h: One who meditates on ME. एतिtpाय having known this properly,  
+म¾ावाय उपप‰ते becomes eligible to attain similarity with ME.  
+एवं 'महाभूताzयहंकारः' (13-5) इnया}दना, 'संघात²ेतनाधृतिः' (13-6) इnयzतेन rेFतyवं समासेन उhम् । 'अमानिnवम्'  
+(13-7) इnया}दना 'तyवpानाथRचिzतनम्' (13-11) इnयzतेन pात°Tय आnमतyवTय pानसाधनम् उhम् ।  
+'अना}दमnपरम्' (13-12) इnया}दना '×}द सवRTय वििsतम्' (13-17) इnयzतेन pेयTय rेFpTय याथाnoयं च संrेपेण  
+उhम् । म¾hःएतत् - rेFयाथाnoयं rेFात् विविhाnमTवiप-]ाgयुपाय-याथाnoयं च विpाय म¾ावाय उपप‰ते । मम  
+यो भावः Tवभावः असंसा…रnवम्, असंसा…रnव]ाmये उपप®ो भवति इnयथRः ।  
+एवं 'महाभूताzयहंकारः' (13-5) इnया}दना, 'संघात²ेतनाधृतिः' (13-6) इnयzतेन rेFतyवं समासेन उhम् –  
+
+Bhashyakarar gives a very clear summary of what was taught so far. Thus, starting with the
+
+sloka 'महाभूताzयहंकारः बुि©र°hमेव च' (5th sloka) and till इŒछाtेष: सुखं दु:खं संघात²ेतनाधृति: (first half  
+of 6th sloka), the nature of the rेFतnव or sharira or body was briefly taught.  
+'अमानिnवम्' (13-7) इnया}दना 'तyवpानाथRचिzतनम्' (13-11) इnयzतेन pात°Tय आnमतyवTय pानसाधनम् उhम् –  
+Then starting with अमानिnवम् अदिoभnवम् (7th sloka) and till तyवpानाथRचिzतनम् (first half of 11th sloka),  
+
+the means to attaining the knowledge of the Self which is to be known was taught.
+
+'अना}दमnपरम्' (13-12) इnया}दना '×}द सवRTय वििsतम्' (13-17) इnयzतेन pेयTय rेFpTय याथाnoयं च संrेपेण  
+उhम् – Then starting with अना}द मnपरम् _` (12th sloka), till '×}द सवRTय वििsतम्' 17th sloka, the real  
+nature of the rेFp who is the Pratyagatman and who is to be known was briefly taught.  
+म¾hःएतत् - rेFयाथाnoयं rेFात् विविhाnमTवiप-]ाgयुपाय-याथाnoयं च विpाय म¾ावाय उपप‰ते – My  
+devotee who meditates on ME, if clearly knows discriminating the real nature of rेF, the nature  
+
+of means to the real nature of the Atman who is different from the body and the true nature of
+
+the Atman, will become eligible to attain my भाव or nature.  
+मम यो भावः Tवभावः असंसा…रnवम्, असंसा…रnव]ाmये उपप®ो भवति इnयथRः – म¾ाव means मम यो भाव: Tवभाव:  
+and that is असंसा…रnवम्. Means he will become eligible to attain असंसा…रnव is the bhaava.
+</details>

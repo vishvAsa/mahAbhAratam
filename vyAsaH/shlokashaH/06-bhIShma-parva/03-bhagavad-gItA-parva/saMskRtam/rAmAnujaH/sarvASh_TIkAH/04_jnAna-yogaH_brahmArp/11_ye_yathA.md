@@ -171,3 +171,256 @@ Now, after completing the incidental topic (with regard to divine incarnations),
 
 ‘In the way they resort to Me (prapadyante),footnote{This word has a special sense indicating the method of ‘Prapatti’} in that way do I serve to them. All men (of My ways) Pārthafootnote{Arjuna (note 1, p. 15).}! go after Me in every way.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P34]] Sloka 11
+
+येयेयेये यथा  
+यथा  
+यथा मां  
+मां  
+मां प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते तांस्तथैव  
+तांस्तथैव  
+तांस्तथैव भजाम्यहम्  
+भजाम्यहम्  
+भजाम्यहम् ।  
+
+Page 34 of 105
+
+[[P35]] मम  
+मम वर्त्मानुवर्तन्ते  
+वर्त्मानुवर्तन्ते  
+वर्त्मानुवर्तन्ते मनुष्या  
+मनुष्या  
+मनुष्या: : : : पार्थ  
+पार्थ  
+पार्थ सर्वश  
+सर्वश  
+सर्वश: : : : ॥ 11 ॥  
+11 ॥  
+ये Who ever, यथा in whatever way, मां प्रपद्यन्ते take refuge by surrendering unto me तान् तथैव अहं  
+भजामि I bestow all good to them in the same way or I reveal myself to them. पार्थ Hey Arjuna,  
+मनुष्या: ममवर्त्म सर्वश: अनुवर्तन्ते people follow my nature experiencing me in all ways.  
+न केवलं  
+केवलं  
+केवलं देवमनुष्यादिरूपेण  
+देवमनुष्यादिरूपेण  
+देवमनुष्यादिरूपेण अवतीर्य  
+अवतीर्य  
+अवतीर्य मत्समाश्रयणापेक्षाणां  
+मत्समाश्रयणापेक्षाणां  
+मत्समाश्रयणापेक्षाणां परित्राणं  
+परित्राणं  
+परित्राणं करोमि  
+करोमि  
+करोमि – It is not that I just protect those  
+
+It is not that I just protect those devotees who are desirous of taking refuge in me by manifesting myself in the form of
+
+devotees who are desirous of taking refuge in me by manifesting myself in the form of देव  
+देव  
+देव, , , , मनुष्य  
+मनुष्य  
+
+etc.
+
+अपि  
+अपि तुतुतुतु -येयेयेये मत्समाश्रयणापेक्षा  
+मत्समाश्रयणापेक्षा  
+मत्समाश्रयणापेक्षा यथा  
+यथा  
+यथा येन  
+येन  
+येन प्रकारेण  
+प्रकारेण  
+प्रकारेण स्वापेक्षानुरूपंस्  
+वापेक्षानुरूपंस्  
+वापेक्षानुरूपं मां  
+मां  
+मां संकल्प्य  
+संकल्प्य  
+संकल्प्य प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते समाश्रयन्ते  
+समाश्रयन्ते  
+समाश्रयन्ते तान्  
+तान्  
+तान् प्रति  
+प्रति  
+प्रति तथैव  
+तथैव  
+तन्मनीषितप्रकारेण  
+तन्मनीषितप्रकारेण भजामि  
+भजामि  
+भजामि मां  
+मां  
+मां दर्शयामि  
+दर्शयामि  
+दर्शयामि – But for those who are desirous of attaining me, in whichever  
+
+But for those who are desirous of attaining me, in whichever form in accordance to their desire they take refuge in me, to those specific devotees, I show myself exactly in the way they desired to see me or myself exactly in the way they desired to see me or have my anugraha. It is not according to my have my anugraha. It is not according to my wish but according to the wish of the devotees.
+
+किमत्र  
+किमत्र  
+किमत्र बहुना  
+बहुना  
+बहुना?  
+
+?
+
+? What more to say in this regard?
+
+सर्वे  
+सर्वे मनुष्या  
+मनुष्या  
+मनुष्या मदनुवर्तनैकमनोरथा  
+मदनुवर्तनैकमनोरथा  
+मदनुवर्तनैकमनोरथा – All persons who have their mind steadfast in ME alone,  
+
+All persons who have their mind steadfast in ME alone,
+
+मम  
+मम वर्त्म  
+वर्त्म  
+वर्त्म मत्स्वभावं  
+मत्स्वभावं  
+मत्स्वभावं सर्वं  
+सर्वं  
+सर्वं – my form, means my complete nature, योगिनां  
+योगिनां  
+योगिनां वाङ्मनसागोचरम्  
+वाङ्मनसागोचरम्  
+वाङ्मनसागोचरम् अपि  
+अपि  
+अपि – though it  
+is beyond the grasp of mind and speech even for Yogis, चक्षुरादिकरणैः  
+चक्षुरादिकरणैः  
+चक्षुरादिकरणैः सर्वशः  
+सर्वशः  
+सर्वशः स्वापेक्षितैःस्  
+वापेक्षितैःस्  
+वापेक्षितैः सर्वप्रकारैः  
+सर्वप्रकारैः  
+सर्वप्रकारैः – in  
+all ways as desired by them through their senses such as eye and others, अनुभूय  
+अनुभूय  
+अनुभूय अनुवर्तन्ते  
+अनुवर्तन्ते  
+अनुवर्तन्ते – they  
+
+experience me and remain steadfast in me.
+
+Thus the सौलभ्य of Lord which is needed for devotees to contemplate on HIM was described by  
+
+explaining HIS ways of manifesting by tking up forms of the same class as those of Deva, Manushya etc for protecting Sadhus and other purposes and that HE does all these by HIS own free will and not due to karma. Now the ultimate state of those manifestations is going to be
+
+taught. Here along with the manifestation of Lord as Krishna, HIS अर्चावतार (HIS manifestation  
+
+as a form of worship for all in this kaliyuga) is also summarized. Page 35 of 105
+
+[[P36]] न केवलं देवमनुष्यादिरूपेण अवतीर्य मत्समाश्रयणापेक्षाणां परित्राणं करोमि । अपि तु -ये मत्समाश्रयणापेक्षा – The  
+words ये यथा and तास्तथैव removes all restrictions with respect to eligibility अधिकारि and अनुष्ठान –  
+practicing vedic dharmas etc. That is indicated in Bhashya as न केवलम्.  
+यथा येन प्रकारेण स्वापेक्षानुरूपं - This indicates पतित्व, पुत्रत्व, सारथित्व, वाराहनारसिहादि – any such form.  
+मां संकल्प्य प्रपद्यन्ते समाश्रयन्ते – प्रपद्यन्ते in mula sloka is indicated as making ME as the object of their  
+mind or thinking – मनोरथविषय and this is commented as समाश्रयन्ते.  
+तान् प्रति तथैव तन्मनीषितप्रकारेण – The meaning of तान् तथैव is given as तन्मनीषितप्रकारेण – in the same  
+way as desired by them. This implies it is not according to my परत्वप्रकार.  
+भजामि मां दर्शयामि – The meaning of भजामि is very unique to our Bhashya. It is commented as  
+अनुगृण्हामि in shankara bhashya but Bhashyakarar says दर्शयामि. The भजन of one who is the  
+Master with respect to a servant is nothing but सुलभदर्शनत्व.  
+
+The aspect of HE showing HIMSELF is most wonderful which shows HIS saulabhya. ⁥⁴‧ ⁲‧ ಆ ಾῦ ತಮರುಹಂದದು ಎವ⁳ῦರುವ⁳ಂ ಅವ⁳ῦರುವ⁳ಂ Ώಾ⁤ೕ ತಮರುಹಂದದು ಎ⁥῜ೕ ಮತುῗ ಅ⁥῜ೕ – ತಮ ಉಹಂದದು ಎವῦಣῖಂ ⁏ಂ⁂ತುῗ ಇ⁩ೖ ಾ⁂ರುಪ῜⁫ೕ ಅವῦಣῖಂ ಆೞಿ ಾ‡ ಆ… (ಮುದ‪ ⁀ರುವಂ´ಾ⁂ – 44) ⁏ಂ⁂ತುῗ ಇ⁩ೖ ಾ⁂ರುಪ῜⁫ೕ – ಮನῠ ಾ: ಾಮು ಾ⁏ῢΏಾ: etc.
+
+किमत्र बहुना? सर्वे मनुष्या – The words सर्वे मनुष्या: includes everyone, men women etc.  
+मदनुवर्तनैकमनोरथा मम वर्त्म मत्स्वभावं सर्वं– The meaning of वर्त्म is not path or आचार or practices but स्  
+वभाव. Here in this context where Krishna is doing उपदेश due to HIS सौलभ्य – it can only mean  
+the entire set of HIS unique characteristics such as दिव्य  
+मङ्गलविग्रह, HIS divine acts, HIS सौशील्य  
+
+and so on.
+
+योगिनां वाङ्मनसागोचरम् अपि स्वकीयैः चक्षुरादिकरणैः – Those who have pure mind by the practice of  
+
+Yoga, even for them HE is ungraspable by mind or speech but HE reveals HIMSELF to men so Page 36 of 105
+
+[[P37]] that they can experience and enjoy HIM even with their मांसचक्षुष् etc. that is eyes and other  
+senses which are of material. By the word चक्षुरादिकरणै: it can be understood that even in  
+Archavatara, one has to see अप्राकृत दिव्य  
+मन्ङ्गलविग्रह विशिष्टत्व with all other unique attributes of  
+Lord. It is also told in विष्णुधर्म as तामेव ब्रह्मरूपिणीम् (वि.ध. 103-30). This is also told by Krishna in  
+Mahabharata – भुजैश्च  
+तुर्भि: (भा.मौ. 5-34).  
+यं योगिनो यत्नेन चित्ते विनिवेशयन्ति – They are आत्मारामा विहितमतय: निर्विकल्पेसमाधौ ज्ञानोद्रेकात्  
+विघटिततमोग्रन्थय: सत्त्वनिष्ठा: यं पश्यन्ति  
+पश्यन्ति  
+पश्यन्ति – Such Yogis see HIM and how can we see? HE says, it may  
+
+be difficult for even for Yogis it is impossible to see me or know me, such wonderful nature of MINE in its complete grandeur I show MYSELF to those devotees who are always devoted to me. That is HIS saulabhya.
+
+आगममात्रप्रमाण: आगोपीजनं प्रकाशनिजयाथात्म्य: । श्रद्धितहृदयसुलभ: … Acharya says.  
+नित्यो नित्यानां चेतनश्चे  
+तनानाम् एको बहूनां यो विदधाति कामान्  
+तम् आत्मस्थं येनु पश्यन्ति  
+पश्यन्ति  
+पश्यन्ति धीरा: तेषां सुखं शाश्वतं नेतरेषाम् ॥ (munDaka)  
+
+HE showed HIMSELF to his extraordinary devotees in so many ways.
+
+सर्वशः स्वापेक्षितैः सर्वप्रकारैः – If such a devotee wants to worship me, do archanai, do anjali, do  
+
+alankaara, do utsava anything they want, they can experience me in the same way. Bhakti has
+
+wonderful powers. भक्त्या तुष्यति केवलं न तु गुणै: भक्तप्रियो माधव:. The word सर्वश: includes as Swamy  
+Deshika puts it – प्रियतम-पितृ-पुत्र-सुहृत्-भ्रातृ-भृत्य-सारथित्वादिरूपाणि अर्चावताररूपाणि च and that is  
+commented as स्वापेक्षितै:.  
+So though the सौलभ्यातिरेक that is the limitless saulabhya of Lord was seen directly in Krishna  
+who was doing सारथ्य etc., Krishna also did उपदेश to him directly in order to fulfil his desire of  
+doing meditation – उपासना.  
+अनुभूय अनुवर्तन्ते – They keep experiencing HIM and enjoying HIM.  
+
+Page 37 of 105
+
+[[P38]] Here Swamy Deshika discusses various logical constructs अनुमानs which are posed to question  
+
+whether the manifestations of Lord are real etc. and disproves all of them thereby establishing what Bhashyakarar has clearly stated in the commentary of these slokas. They can be summarized thus:
+
+1. How can one who is हेयप्रत्यनीक get into births which are हेय or full of defects. Even in HIS  
+manifestations there is complete absence of हेयत्व and so there is no scope for such an  
+objection. HE is अकर्मवश्य, HIS form is अप्राकृत or divine and it is स्वेच्छाकृत – due to HIS own  
+
+free will.
+
+2. How can one who does not have पुण्य-पाप etc and also no other controller have births  
+similar to बद्धचेतनs? His manifestations are out of HIS own free will. So there can no  
+
+objection in this regard too.
+
+3. He is also not tainted by the defects of not knowing what is हित-अहित during  
+manifestations because HIS manifestations are लीलाकार्य and so for one who is सर्वज्ञ,  
+सत्वसङ्कल्प etc and अकर्मवश्य there can be no such defect.  
+4. There is also प्रयोजन for his manifestations and it is not done without any purpose. The  
+
+purpose is for protecting HIS dearest devotees, for establishing dharma and for destroying those who are troubling HIS devotees. The objection why not HE achieve all
+
+these by mere सङ्कल्प is set aside by the fact that the meaning of परित्राण which is  
+रह:संश्लेषदान and establishing dharma through आराध्यस्वरूपप्रदर्शन etc has to be done by  
+
+HIMSELF through HIS divine manifestations.
+
+5. The last objection about the exhibition of grief, fear, happiness etc. by Lord during HIS
+
+manifestations is answered as they are all to be taken as mere acting as said तेन वञ्चयते  
+लोकान् (भा.उ. 67-15) etc.  
+
+So the manifestations of Lord are all real. The sources which establish HIS divine
+
+manifestations are all प्रमाणs or fully valid. Thus the various aspects of Lord’s manifestations are  
+
+established in this prakarana.
+
+Page 38 of 105
+</details>

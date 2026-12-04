@@ -114,3 +114,212 @@ Sri Krsna now speaks of the characterisitcs of knowledge concerning the nature o
 
 'By prostrations, by fair questionings and by service (sevā), know this. The truth-seeing Saints (jñāninaḥ) shall instruct thee in wisdom'.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P86]] Sloka 34
+
+तद्विद्धि  
+तद्विद्धि प्रणिपातेन  
+प्रणिपातेन  
+प्रणिपातेन परिप्रश्नेन  
+परिप्रश्नेन  
+परिप्रश्नेन सेवया  
+सेवया  
+सेवया ।  
+उपदेक्ष्यन्ति  
+उपदेक्ष्यन्ति तेतेतेते ज्ञानं  
+ज्ञानं  
+ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः  
+ज्ञानिनस्तत्त्वदर्शिनः  
+ज्ञानिनस्तत्त्वदर्शिनः ।।।।।।।। 34 ॥  
+34 ॥  
+
+Page 86 of 105
+
+[[P87]] तत् That knowledge of the nature of the Atman or Self, प्रणिपातेन परिप्रश्नेन सेवया विद्धि know by  
+prostrating to an Acharya, by asking relevant questions and serving the Guru. तत्त्वदर्शिन: ज्ञानिन:  
+The knowledgeable masters who have realized the realities ते ज्ञानम् उपदेक्ष्यन्ति will teach you that  
+
+knowledge.
+
+तद्  
+तद् आत्मविषयं  
+आत्मविषयं  
+आत्मविषयं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् 'अविनाशि  
+अविनाशि  
+अविनाशि तुतुतुतु तद्  
+तद्  
+तद् विद्धि  
+विद्धि  
+विद्धि' (2  
+
+' (2
+
+' (2।17)  
+
+17)
+
+17) इति  
+इति  
+इति आरभ्य  
+आरभ्य  
+आरभ्य 'एषा  
+एषा  
+एषा तेऽभिहिता  
+तेऽभिहिता  
+तेऽभिहिता' (2  
+
+' (2
+
+' (2।39)  
+
+39)
+
+39) इत्यन्तेन  
+इत्यन्तेन  
+इत्यन्तेन मया  
+मया  
+मया उपदिष्टम्  
+उपदिष्टम्  
+उपदिष्टम् । । । ।  
+तद्युक्तकर्मणि  
+तद्युक्तकर्मणि वर्तमानः  
+वर्तमानः  
+वर्तमानः त्वं  
+त्वं  
+त्वं विपाकानुगुणं  
+विपाकानुगुणं  
+विपाकानुगुणं काले  
+काले  
+काले काले  
+काले  
+काले प्रणिपात  
+प्रणिपात  
+प्रणिपात-परिप्रश्न  
+परिप्रश्न  
+परिप्रश्न-सेवादिभिः  
+सेवादिभिः  
+सेवादिभिः विशदाकारं  
+विशदाकारं  
+विशदाकारं ज्ञानिभ्यो  
+ज्ञानिभ्यो  
+ज्ञानिभ्यो विद्धि  
+विद्धि  
+विद्धि ।  
+साक्षात्कृतात्मस्वरूपाः  
+साक्षात्कृतात्मस्वरूपाः तुतुतुतु ज्ञानिनः  
+ज्ञानिनः  
+ज्ञानिनः प्रणिपातादिभिः  
+प्रणिपातादिभिः  
+प्रणिपातादिभिः सेविताः  
+सेविताः  
+सेविताः ज्ञानबुभुत्सया  
+ज्ञानबुभुत्सया  
+ज्ञानबुभुत्सया परितः  
+परितः  
+परितः पृच्छतः  
+पृच्छतः  
+पृच्छतः तव  
+तव  
+तव आशयम्  
+आशयम्  
+आशयम् आलक्ष्य  
+आलक्ष्य  
+आलक्ष्य ज्ञानम्  
+ज्ञानम्  
+उपदेक्ष्यन्ति  
+उपदेक्ष्यन्ति ।  
+That knowledge about the nature of the Atman was taught to you beginning with अविनाशि तो  
+तद्विद्द्धि (गी. 2-17) and concluding with एषा तेऽभिहिता (गी.2-39). Having obtained that knowledge  
+
+as taught, being steadfast in Karmayoga which has that knowledge as an integral aspect, learn that knowledge in detail from knowledgeable masters from time to time in accordance to your karmavipaka or fruition of those karmas, by prostrating at the feet of the masters, by enquiring with the right relevant questions and serving them etc. Those masters who have realized the nature of the Self will teach you that knowledge looking at your desire and intent to obtain such knowledge expressed through your service such as prostrating etc and also your asking the relevant questions with a desire to learn.
+
+तद् आत्मविषयं ज्ञानम् 'अविनाशि तु तद् विद्धि' (2।17) इति आरभ्य 'एषा तेऽभिहिता' (2।39) इत्यन्तेन मया उपदिष्टम् –  
+
+The knowledge imparted has to be made firm by listening to knowledgeable ones in detail at the
+
+right time. The word तत् indicates the knowledge as was taught at the beginning and hence the  
+slokas अविनाशि तु तद्विद्धि is quoted.  
+तद्युक्तकर्मणि वर्तमानः त्वं विपाकानुगुणं – Since Arjuna is addressed as ‘you who are engaged in  
+karmayoga being endowed with such knowledge’ it would mean पुण्यपरिपाक. According to the  
+
+maturing karmas, prostrating at the feet of a guru etc would happen. This is ordained to be done
+
+by one and all according to the shruti तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत् (मु.उप. 1-2-12). So one has to  
+approach an Acharya for obtaining आत्मज्ञान – तत् विज्ञानार्थम् एव – not for any inferior lowly  
+
+benefits.
+
+Page 87 of 105
+
+[[P88]] काले काले प्रणिपात-परिप्रश्न-सेवादिभिः विशदाकारं ज्ञानिभ्यो विद्धि – All three aspects as told, prostrating at  
+
+the feet of the Guru, enquiring with the right relevant questions and serving have to be done.
+
+The words ‘काले काले’ is as told in Vishnu purana, ‘स्वाध्यायात् योगमासीत योगात् स्वाध्यायमामनेत्’ (वि.पु.  
+6-6-2). Similarly श्रवण, मनन etc are to be done repeatedly. Once we have listened to some  
+
+upadesha, it does not mean it is complete. The meanings have to be thought over, contemplated upon and to understand the meanings in detail, again one has to resort to shravana etc.
+
+विशदाकारम् – The benefit because of listening to Upadesha again and again is that it will become  
+
+more and more clear and one can understand the detailed aspects of the nature of the Self. There can be a doubt here – did Krishna not teach in detail or was Arjuna not attentive ? Krishna did explain in detail only and Arjuna also listened with good concentration of mind. But
+
+still, the अनादिकर्मोपार्जित-अनन्त-पापs block the doors of the form of mind which is the channel for  
+the flow of knowledge. Due to this it is very difficult for anyone to obtain तत्त्वज्ञान in every detail.  
+
+By adopting karmayoga as ordained, such sins get destroyed and the state of readiness to absorb the imparted knowledge is attained. In that state, one has to listen to repeated teachings from Masters in order to understand the inner meanings of what was already taught and known in a general sense and also to understand several aspects which were not known so far. So
+
+whatever teachings we listen to, the तत्वज्ञान of the आत्मन् is so deep and difficult to understand  
+
+that again and again we need to listen. We understand various details on repeated teachings and also several new aspects which were unknown also become known. This can also be
+
+known from अनुगीता – After the war etc once Krishna asks Arjuna whether he remembers all that  
+he taught and Arjuna says he has forgotten – ‘अन्यत्र मना: अभूवम् । न अश्रौषम् । ‘. We experience  
+
+many times that our mind is involved in something else and what some one is telling does not sink into our mind at all. Like that. Krishna says he is very disappointed and teaches him again out of compassion. So this is to say that listening to masters again and again is very much necessary.
+
+साक्षात्कृतात्मस्वरूपाः तु ज्ञानिनः प्रणिपातादिभिः सेविताः ज्ञानबुभुत्सया परितः पृच्छतः तव आशयम् आलक्ष्य ज्ञानम्  
+उपदेक्ष्यन्ति – Krishna says ज्ञानिन: - so either I or someone else. I will teach myself directly or some  
+
+Page 88 of 105
+
+[[P89]] other Jnanis can teach. The meaning of तत्त्वदर्शिन: is given as साक्षात्कृतात्मस्वरूपा: - those who  
+have had a direct vision of the Self – only they have the right to teach such things is the भाव.  
+
+One has to approach such an Acharya. What we learn from others is general but not experiencial knowledge. What Yajnavalkya taught for example we see in Upanishads is out of his experience.
+
+Even those Jnanis will teach only to a deserving disciple who prostrates before an Acharya, does lot of service, enquires by asking the right relevant questions etc. This can be seen in
+
+Upanishads in several places. Mundaka upa says – तस्मै स विद्वान् प्रणिपन्नाय सम्यक् प्रशान्तचित्ताय  
+शमान्विताय येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्मविद्याम् । Acharya has to प्रोवाच means प्रवदेत् – it is  
+an injunction विधि that an Acharya has to teach a disciple who approaches in the right way and  
+is endowed with all आत्मगुणs, has self-control and so on. And he has to teach the right  
+knowledge as is. In Mundaka – ‘शौनको ह वै महाशालोऽङ्गिरसं विधिवदुपसन्न: पप्रच्छ’ (मु. 1-1-3), ‘अधीहि  
+भगव इति ह उपससाद सनत्कुमारं नारद:’ (छा. 7-1-1) etc. This is also told as ‘नासंवत्सरवासिने प्रब्रूयात्, न  
+विनयादिरहितस्य च वक्तव्य  
+म्’ and toher rules. The same is told in Bhashya as ‘प्रणिपातादिभि: सेविता:’  
+
+etc.
+
+प्रणिपात: means प्रकर्षेण नीचै: पतनं प्रणिपात: । प्रश्नपूर्वाङ्गभूत: प्रणामोपसङ्ग्रहादि: विवक्षित: । प्रतिवादिवत्  
+कुयुक्तिभि: प्रत्यवस्थानं न कर्तव्य  
+म् इति भाव: । सेवा तु भक्ति:, चिरानुवर्तनं वा ।  
+Karma has two forms – one is कर्मानुष्ठान  
+कर्मानुष्ठान  
+कर्मानुष्ठान aspect and the other is आत्मज्ञानानुसन्धान  
+आत्मज्ञानानुसन्धान  
+आत्मज्ञानानुसन्धान and what starts  
+as Karma culminates in Jnana. So परिसमाप्ति  
+परिसमाप्ति  
+परिसमाप्ति is it gets परिपूर्णते  
+परिपूर्णते  
+परिपूर्णते that is fruition or culmination in  
+
+Jnana.
+
+That one has to approach an Acharya in the right way prostrating before him, asking the right relevant questions and serve an Acharya and acquire such knowledge as ordained. And such Acharyas who have realized the Atma Jnana, will teach such a disciple who has approached as ordained.
+</details>

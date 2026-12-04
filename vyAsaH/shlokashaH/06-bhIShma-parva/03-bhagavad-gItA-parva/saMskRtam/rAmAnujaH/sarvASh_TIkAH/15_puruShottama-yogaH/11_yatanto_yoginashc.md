@@ -74,3 +74,213 @@ Thus, it has been said that the self, whether released or not, is a manifestatio
 
 'And the persisting Yogis perceive him who in body dwells; but if they be of mind unrefined and impotent, they perceive him not in spite of their effort.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P26]] Sloka 15.11
+
+यतन्तो  
+यतन्तो योगिनश्चै  
+नं  
+योगिनश्चै  
+नं पश्यन्त्यात्मन्यवस्थितम्  
+पश्यन्त्यात्मन्यवस्थितम्  
+पश्यन्त्यात्मन्यवस्थितम् ।  
+यतन्तोऽप्यकृतात्मानो  
+यतन्तोऽप्यकृतात्मानो नैनं  
+नैनं  
+नैनं पश्यन्त्यचेतसः  
+पश्यन्त्यचेतसः  
+पश्यन्त्यचेतसः ।।।।।।।। 11 ॥  
+11 ॥  
+
+www.sadgopan.org Page 26 of 52
+
+[[P27]] आत्मन्यवस्थितम् Being present in the body, एनं this self, यतन्त: योगिन: पश्यन्ति the Yogis who put  
+effort through Karmayoga and others perceive. यतन्तोऽपि But even putting effort through  
+karmayoga and others, अकृतात्मान: those who do not have the mind purified by taking refuge in  
+Bhagavan, अचेतस: being devoid of the knowledge of discrimination एनं न पश्यन्ति do not perceive  
+
+this Atman.
+
+मत्प्रपत्तिपूर्वकं  
+मत्प्रपत्तिपूर्वकं कर्मयोगादिषु  
+कर्मयोगादिषु  
+कर्मयोगादिषु यतमानाः  
+यतमानाः  
+यतमानाः तैः  
+तैः  
+तैः निर्मलान्तःकरणाः  
+निर्मलान्तःकरणाः  
+निर्मलान्तःकरणाः योगिनः  
+योगिनः  
+योगिनः योगाख्येन  
+योगाख्येन  
+योगाख्येन चक्षुषा  
+चक्षुषा  
+चक्षुषा आत्मनि  
+आत्मनि  
+आत्मनि शरीरे  
+शरीरे  
+शरीरे अवस्थितम्  
+अवस्थितम्  
+अवस्थितम् अपि  
+अपि  
+शरीरा  
+शरीरात्त्त्त् विविक्तं  
+विविक्तं  
+विविक्तं स्वेनस्  
+वेनस्  
+वेन रूपेण  
+रूपेण  
+रूपेण अवस्थितम्  
+अवस्थितम्  
+अवस्थितम् एनं  
+एनं  
+एनं पश्यन्ति  
+पश्यन्ति  
+पश्यन्ति । यतमा  
+यतमा  
+यतमाना  
+ना  
+ना अपि  
+अपि  
+अपि अकृतात्मानः  
+अकृतात्मानः  
+अकृतात्मानः मत्प्रपत्तिविरहिणः  
+मत्प्रपत्तिविरहिणः  
+मत्प्रपत्तिविरहिणः तत  
+तत  
+तत एव  
+एव  
+असंस्कृतमनसः  
+असंस्कृतमनसः तत  
+तत  
+तत एव  
+एव  
+एव अचेतसः  
+अचेतसः  
+अचेतसः - आत्मावलोकनसमर्थचेतोरहिताः  
+आत्मावलोकनसमर्थचेतोरहिताः  
+आत्मावलोकनसमर्थचेतोरहिताः न एनं  
+एनं  
+एनं पश्यन्ति  
+पश्यन्ति  
+पश्यन्ति ।  
+मत्प्रपत्तिपूर्वकं  
+मत्प्रपत्तिपूर्वकं कर्मयोगादिषु  
+कर्मयोगादिषु  
+कर्मयोगादिषु यतमानाः  
+यतमानाः  
+यतमानाः – Engaging in Karmayoga and others having taken refuge in ME,  
+
+Engaging in Karmayoga and others having taken refuge in ME,
+
+तैः  
+तैः निर्मलान्तःकरणाः  
+निर्मलान्तःकरणाः  
+निर्मलान्तःकरणाः योगिनः  
+योगिनः  
+योगिनः – Yogis who have got their mind purified by such karmayoga and  
+
+Yogis who have got their mind purified by such karmayoga and others,
+
+योगाख्येन  
+योगाख्येन चक्षुषा  
+चक्षुषा  
+चक्षुषा आत्मनि  
+आत्मनि  
+आत्मनि शरीरे  
+शरीरे  
+शरीरे अवस्थितम्  
+अवस्थितम्  
+अवस्थितम् अपि  
+अपि  
+अपि – through the eyes of Yoga,  
+
+through the eyes of Yoga,
+
+through the eyes of Yoga, आत्मनि  
+आत्मनि  
+आत्मनि means though  
+
+means though residing in the body only,
+
+शरीरात्  
+शरीरात् विविक्तं  
+विविक्तं  
+विविक्तं स्वेनस्  
+वेनस्  
+वेन रूपेण  
+रूपेण  
+रूपेण अवस्थितम्  
+अवस्थितम्  
+अवस्थितम् एनंनंनंनं पश्यन्ति  
+पश्यन्ति  
+पश्यन्ति – being very different from the body and this Atman  
+
+being very different from the body and this Atman who is present in his own true nature, they perceive.
+
+यतमाना  
+यतमाना अपि  
+अपि  
+अपि – Though engaging in karmayoga and others,  
+
+Though engaging in karmayoga and others,
+
+अकृतात्मानः  
+अकृतात्मानः मत्प्रपत्तिविरहिणः  
+मत्प्रपत्तिविरहिणः  
+मत्प्रपत्तिविरहिणः – अकृतात्मान  
+अकृतात्मान  
+अकृतात्मान: means those who have not taken refuge i  
+
+: means those who have not taken refuge i : means those who have not taken refuge in ME, n ME,
+
+तत  
+तत एव  
+एव  
+एव असंस्कृतमनसः  
+असंस्कृतमनसः  
+असंस्कृतमनसः – for that reason of not surrendering unto ME only, having a mind which is  
+
+for that reason of not surrendering unto ME only, having a mind which is not sanctified,
+
+तत  
+तत एव  
+एव  
+एव अचेतसः  
+अचेतसः  
+अचेतसः - आत्मावलोकनसमर्थचेतोरहिताः  
+आत्मावलोकनसमर्थचेतोरहिताः  
+आत्मावलोकनसमर्थचेतोरहिताः न एनं  
+एनं  
+एनं पश्यन्ति  
+पश्यन्ति  
+पश्यन्ति – for that reason only  
+
+for that reason only for that reason only they are they are
+
+they are अचेतस  
+अचेतस  
+अचेतस: : : : - do  
+
+do not have the mind capable of perceiving not have the mind capable of perceiving the Self.
+
+the Self.
+
+The meanings taught earlier are established with proper reasons here. Who are those having
+
+the eyes of knowledge? Through what practices do they know? Who are अकृतात्मs? Why do they  
+
+not realize? All these are addressed here.
+
+यतन्तो योगिन: - What was told earlier is reminded here. Those told as यतन्त: here are कृतात्मान:.  
+
+They take refuge in Bhagavan and then put effort towards realization. www.sadgopan.org Page 27 of 52
+
+[[P28]] आत्मनि – This word denotes body here. Other meanings would not be proper in this context.  
+असंस्कृतमनस: - Those who have not done sharanagati in Bhagavan are addressed thus. Though  
+
+they have a mind, it is as if they do not have it as it is of no use for them.
+</details>

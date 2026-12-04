@@ -86,3 +86,60 @@ Now, in order to teach the contemplation on the distinctness of the self conjoin
 
 'Whatsoever a thing, mobile or immobile springs up into existence, know that, O Best of Bharatas, (to be) from union of kshetrā-kshetrajña.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P95]] Sloka 13.26 The self is so closely associated with the body that it cannot be seen separated from body. When one dies, you do not see the atman. While in the body one perceives body itself as self. So how to realize the self as separate from body is only being taught further.
+
+अथ ]कृतिसंसृÏTय आnमनो विवेकानुसंधान]कारं वhुं सव± Tथावरं जkगमं त सyवं चिदचिnसंसगRजम् इnयाह –  
+
+Having started to teach the way the Atman who is associated with prakruti should contemplate on the differences between prakruti and himself, now Bhagavan says that the all beings, movable and immovable are born of the association of the insentient matter and the sentient being.
+
+In order to achieve the vision of the Self told earlier, the way of contemplating on the differences
+
+between prakruti and purusha is going to be taught starting with the sloka समं सव§षु (13-29) and  
+
+others. This has to be taught before the knowledge of differences arises in the purusha. Otherwise it will not be of use. And such knowledge of thinking prakruti and purusha as same cannot happen without some defect. And that defect is the special union which manages the enjoyership and being the locus of enjoyments. That is going to be told now. Page 95 of 112
+
+[[P96]] The word सnव here denotes beings. Because even in a tree, a bush, grass sentient beings are  
+
+present being associated with matter. Then why are they said to be inert? That is because their dharmabhuta jnana is covered and is very very low. So any object that is seen here is born of prakruti and purusha samsarga.
+
+यावnसÇायते }किˆnसyवं Tथावरजkगमम् ।  
+rेFrेFpसंयोगाxिtि© भरतषRभ ।। 26 ॥  
+भरतषRभ Hey virtuous one of Bharata Kula, Tथावरजkगमं Immovables such as plant and others and  
+the movables such as deva, manushya, }किˆत् सnवं whichever being it is यावत् सÇायते whatever  
+is born or comes into being तत् all those rेF rेFp संयोगात् विि© know as formed of the union of  
+
+prakruti which becomes body and the sentient being who is known as kshetrajna.
+
+यावत् Tथावरजkगमाnमना सyवं जायते तावत् rेFrेFpयो…रतरेतरसंयोगाद् एव जायते - संयुhम् एव जायते । न तु  
+इतरेतरवियुhम् इnयथRः ।  
+यावत् Tथावरजkगमाnमना सyवं जायते – whichever being is born in the form of immovable plant and  
+
+others and movables such as man, god and other forms,
+
+तावत् rेFrेFpयो…रतरेतरसंयोगाद् एव जायते - संयुhम् एव जायते – All of them are born of only the mutual  
+
+joining of kshetra and kshetrajna.
+
+न तु इतरेतरवियुhम् इnयथRः - That means never being mutually separate.  
+सnव – सnवशÑदोऽF जzतुपर: - satva shabda indicates jantu – a being. It is said in नामलिkगानुशासन –  
+Þ°ासु°वसायेषु सyवमòी तु जzतुषु (नाम. ३ ना.).  
+Tथावर – In वृr, गु•म etc. it is not mere अचेतन as accepted in jaina sidhanta but it is the union of  
+
+chetana and achetana where the dharmabhutajnana is blocked to a great extent.
+
+rेFrेFpयो…रतरेतरसंयोगाद् एव जायते – This indicates that there is nothing else which is associated  
+
+with kshetra and kshetrajna. All beings are born as a result of the association of prakruti and purusha only is the meaning.
+
+Page 96 of 112
+
+[[P97]] संयुhमेव जायते – Even in the instance of a baby being born from the union of parents, the  
+
+offspring is some other chetana that is born based on karma and not the same parents who are born there. But in the association of kshetra and kshetrajna, there is no other chetana that is coming into being. It is the combination of prakruti and purusha only that is born. That is
+
+indicated as इतरेतरसंयोगादेव जायते.  
+Chetana and achetana are never seen separate here is indicated as न तु इतरेतरवियुhम्.
+</details>

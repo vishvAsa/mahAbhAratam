@@ -106,3 +106,195 @@ Now Sri Krsna proceeds to speak of the maturest stage beyond this:
 
 'He, taking his stand in unity, worshippeth Me, Abidant in all beings,—that yogī, in whatever condition he be, dwelleth in Me.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P46]] Sloka 31
+
+ततो  
+ततो विपाकदशाम्  
+विपाकदशाम्  
+विपाकदशाम् आह  
+आह  
+आह –  
+
+The state more advanced than the pr The state more advanced than the previous is being told.
+
+evious is being told.
+
+सर्वभूतस्थितं  
+सर्वभूतस्थितं यो  
+यो  
+यो मां  
+मां  
+मां भजत्येकत्वमास्थितः  
+भजत्येकत्वमास्थितः  
+भजत्येकत्वमास्थितः ।I  
+सर्वथा  
+सर्वथा वर्तमानोऽपि  
+वर्तमानोऽपि  
+वर्तमानोऽपि स योगी  
+योगी  
+योगी मयि  
+मयि  
+मयि वर्तते  
+वर्तते  
+वर्तते ।।।।।।।। 31 ॥  
+31 ॥  
+सर्वभूतस्थितं मां य: एकत्वमास्थित: भजते One who meditates on ME reflecting on unity due to my being  
+the inner controller of all beings स योगी such a meditator सर्वथा वर्तमानोऽपि though present at all  
+times मयि वर्तते will be established in ME only.  
+
+Knowing ME as the inner controller of all beings, one who meditates reflecting that I am the ONE existing in every being, such a yogi, though is involved is various activities when he comes out of the state of meditation, will be established in ME only.
+
+योगदशायां  
+योगदशायां सर्वभूतस्थितं  
+सर्वभूतस्थितं  
+सर्वभूतस्थितं माम्  
+माम्  
+माम् - During the state of meditation when the Yogi sees ME, who is existing  
+
+During the state of meditation when the Yogi sees ME, who is existing as the inner controller of all sentient beings,
+
+असंकु  
+असंकुचितज्ञानैकाकारतया  
+चितज्ञानैकाकारतया  
+चितज्ञानैकाकारतया एकत्वम्  
+एकत्वम्  
+एकत्वम् आस्थितः  
+आस्थितः  
+आस्थितः - प्राकृतभेद  
+प्राकृतभेद  
+प्राकृतभेद-परित्यागेन  
+परित्यागेन  
+परित्यागेन, , , , - due to the fact of my essential nature  
+
+due to the fact of my essential nature being of the form of consciousness which is uncontracted at any time, sees ME as one with him as being my
+
+as being my प्रकार  
+प्रकार  
+प्रकार or mode, getting rid of the differences in  
+
+or mode, getting rid of the differences in or mode, getting rid of the differences in attributive consciousness arising due attributive consciousness arising due to contact with matter,
+
+सुदृढं  
+सुदृढं यो  
+यो  
+यो भजते  
+भजते  
+भजते, , , , - one who worships me steadfast in the state of meditation,  
+
+one who worships me steadfast in the state of meditation, Page 46 of 78
+
+[[P47]] स योगी  
+योगी  
+त्थानकालेव्यु  
+त्थानकाले&पि  
+पि  
+पि यथा  
+यथा  
+यथा तथा  
+तथा  
+तथा वर्तमानः  
+वर्तमानः  
+वर्तमानः - such a Yogi, even when he has come out of the state of  
+
+such a Yogi, even when he has come out of the state of meditation, though i meditation, though involved in several activities in whatever ways, nvolved in several activities in whatever ways,
+
+nvolved in several activities in whatever ways, स्  
+वात्मानंस्  
+वात्मानं सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि च पश्यन्  
+पश्यन्  
+पश्यन् मयि  
+मयि  
+मयि वर्तते  
+वर्तते  
+वर्तते माम्  
+माम्  
+माम् एव  
+एव  
+एव पश्यति  
+पश्यति  
+पश्यति – perceiving his own Self and all other sentient  
+
+perceiving his own Self and all other sentient beings he will be seeing ME only
+
+beings he will be seeing ME only स्  
+वात्मनिस्  
+वात्मनि सर्वभूतेषु  
+सर्वभूतेषु  
+सर्वभूतेषु च सर्वदा  
+सर्वदा  
+सर्वदा मत्साम्यम्  
+मत्साम्यम्  
+मत्साम्यम् एव  
+एव  
+एव पश्यति  
+पश्यति  
+पश्यति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - meaning  
+meaning  
+
+meaning all the time he sees similarity in his all the time he sees similarity in his own self and all beings with ME.
+
+The third state of maturity in meditation is told here. In the previous sloka, the साम्य or similarity  
+between जीव and ईश्वर was was told in the state of अकर्मवश्यत्व when the karmas of the form of  
+
+punya and paapa are destroyed.
+
+When the karmas of the form of nascience (अविद्या) are removed, Jiva’s attributive  
+
+consciousness will be uncontracted. In that state both Jiva and Ishvara are similar. When a Yogi
+
+contemplates on this kind of similarity between जीव and ईश्वर in the next state of meditation, due  
+to the effect of this संस्कार (which can be said to be purification of mind), the same will naturally  
+continue without break even when he gets up from meditation (व्यु  
+त्थान). That aspect is told in this  
+
+sloka.
+
+What is told in sloka as सर्वथा वर्तमानोऽपि indicates कालभेद - difference in time. This is interpreted  
+as यथा तथा वर्तमानोऽपि – which is not possible during the state of समाधि.  
+योगदशायां सर्वभूतस्थितं माम् असंकुचितज्ञानैकाकारतया एकत्वम् आस्थितः – How is it possible to reflect on the  
+एकत्व with परमात्मन् – that is unity with Paramatman who is present in all beings? When one  
+contemplates that ‘I am also part of all beings and so I am also HIS mode only (परमात्म-प्रकार)  
+that is possible. The Individual Self who is atomic in proportion (सूक्ष्म) cannot be present in his  
+
+essential nature in all beings as he can be present in a place being atomic. So the unity is in the state when the attributive consciousness is uncontracted. In that state he will be seeing himself
+
+in that way and that is the अनुसन्धान told here. He has not attained that state yet as karmas are  
+
+still present and he has to do Bhaktiyoga to attain that state but what is taught here is contemplating in that way during yoga.
+
+Page 47 of 78
+
+[[P48]] प्राकृतभेद-परित्यागेन, - Giving up the idea of differences of the form of differences in attributive  
+
+consciousness which is seen due to the association with matter which happens again due to
+
+Karma. The एकत्व told here is not rejecting स्वरूपभेद which exists but the differences are due to  
+ज्ञानतारतम्य and that is due to प्रकृतिसम्बन्ध which has come due to Karma. When karma is  
+
+destroyed, all these differences do not exist and in that state, there is similarity with Paramatman.
+
+Another way एकत्व can be explained is that all the selves are inseparably associated with  
+
+Brahman and cannot exist separately from him and there is unity in that sense.
+
+सुदृढं यो भजते – The word आस्थित: is explained thus. Worships with steadfastness. The word भजते  
+
+indicates that realizing the nature of the Self as similar to Paramatman is also his worship only.
+
+स योगी व्यु  
+त्थानकाले&पि यथा तथा वर्तमानः – The word सर्वथा वर्तमानोऽपि means though he is highly  
+involved in wordly activities after getting up from meditation. स्  
+वात्मानं सर्वभूतानि च पश्यन् मयि वर्तते माम् एव पश्यति – The meaning of मयि वर्तते is not being  
+established in Paramatman but it is an act of the intellect and so commented as मामेव पश्यति. स्  
+वात्मनि सर्वभूतेषु च सर्वदा मत्साम्यम् एव पश्यति इत्यर्थः – How can परमात्मदर्शन be possible through  
+जीवदर्शन is explained here as seeing similarity with Paramatman in his own self as well as in all  
+
+embodied souls.
+</details>

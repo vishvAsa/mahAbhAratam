@@ -105,3 +105,192 @@ he who is like this and devoted to Me is dear to Me.
 
 'Who exults not, hates not, grieves not, craves not, the renouncer of good and evil, that Bhakta is dear to Me.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P36]] Sloka 12.17
+
+यो  
+यो न हृष्यति  
+हृष्यति  
+हृष्यति न द्वेष्टि  
+द्वेष्टि  
+द्वेष्टि न शोचति  
+शोचति  
+शोचति न काङ्क्षति  
+काङ्क्षति  
+काङ्क्षति ।  
+शुभाशुभपरित्यागी  
+शुभाशुभपरित्यागी भक्तिमान्यः  
+भक्तिमान्यः  
+भक्तिमान्यः स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः ।।।।।।।। 17 ॥  
+17 ॥  
+य: A karmanishtha who न हृष्यति does not feel joy on attaining something which brings joy to  
+normal persons न द्वेष्टि does not feel hatred due to causes that are undesirable to normal people  
+of the world न शोचति does not grieve on attaining things which cause grief to people न काङ्क्षति  
+does not desire for such things शुभाशुभ परित्यागी renounces fruits of the nature of good and evil य:  
+भक्तिमान् he who is such a devotee स: मे प्रिय: he is dear to ME.  
+यो  
+यो न हृष्यति  
+हृष्यति  
+हृष्यति - यत्त्त्त् मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां हर्षनिमित्तं  
+हर्षनिमित्तं  
+हर्षनिमित्तं प्रियजातं  
+प्रियजातं  
+प्रियजातं तत्  
+तत्  
+तत् प्राप्य  
+प्राप्य  
+प्राप्य यः  
+यः  
+यः कर्मयोगी  
+कर्मयोगी  
+कर्मयोगी न हृष्यति  
+हृष्यति  
+हृष्यति । यत्  
+यत्  
+यत् च अप्रियं  
+अप्रियं  
+अप्रियं, तत्  
+तत्  
+तत् प्राप्य  
+प्राप्य  
+प्राप्य न द्वेष्टि  
+द्वेष्टि  
+द्वेष्टि;  
+यत्  
+यत् च मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां शोकनिमित्तं  
+शोकनिमित्तं  
+शोकनिमित्तं भार्यापुत्रवित्तक्षयादिकं  
+भार्यापुत्रवित्तक्षयादिकं  
+भार्यापुत्रवित्तक्षयादिकं, तत्  
+तत्  
+तत् प्राप्य  
+प्राप्य  
+प्राप्य न शोचति  
+शोचति  
+शोचति । तथाविधम्  
+तथाविधम्  
+तथाविधम् अप्राप्तं  
+अप्राप्तं  
+अप्राप्तं च न कांक्षति  
+कांक्षति  
+कांक्षति ।  
+शुभाशुभपरित्यागी  
+शुभाशुभपरित्यागी - पापवत्  
+पापवत्  
+पापवत् पुण्यस्य  
+पुण्यस्य  
+पुण्यस्य अपि  
+अपि  
+अपि बन्धहेतुत्वाविशेषा  
+बन्धहेतुत्वाविशेषा  
+बन्धहेतुत्वाविशेषात्त्त्त् उभयपरित्यागी  
+उभयपरित्यागी  
+उभयपरित्यागी । यः  
+यः  
+यः एवंभूतो  
+एवंभूतो  
+एवंभूतो भक्तिमान्  
+भक्तिमान्  
+भक्तिमान् स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः ।  
+यो  
+यो न हृष्यति  
+हृष्यति  
+हृष्यति - यत्  
+यत्  
+यत् मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां हर्षनिमित्तं  
+हर्षनिमित्तं  
+हर्षनिमित्तं प्रियजातं  
+प्रियजातं  
+प्रियजातं तत्  
+तत्  
+तत् प्राप्य  
+प्राप्य  
+प्राप्य यः  
+यः  
+यः कर्मयोगी  
+कर्मयोगी  
+कर्मयोगी न हृष्यति  
+हृष्यति  
+हृष्यति – That karmayogi who does  
+
+That karmayogi who does not rejoice even on obtaining all the things that are causes not rejoice even on obtaining all the things that are causes of of of joy to people, joy to people,
+
+यत्  
+यत् च अप्रियं  
+अप्रियं  
+अप्रियं, , , , तत्  
+तत्  
+तत् प्राप्य  
+प्राप्य  
+प्राप्य न द्वेष्टि  
+द्वेष्टि  
+द्वेष्टि; ; ; ; - And having  
+
+And having And having attained whatever is undesirable he does not feel attained whatever is undesirable he does not feel hatred,
+
+यत्  
+यत् च मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां शोकनिमित्तं  
+शोकनिमित्तं  
+शोकनिमित्तं भार्यापुत्रवित्तक्षयादिकं  
+भार्यापुत्रवित्तक्षयादिकं  
+भार्यापुत्रवित्तक्षयादिकं, , , , तत्  
+तत्  
+तत् प्राप्य  
+प्राप्य  
+प्राप्य न शोचति  
+शोचति  
+शोचति – does not grieve on attaining things  
+
+does not grieve on attaining things which are causes of grief to men such which are causes of grief to men such as loss of wife, child, money etc. as loss of wife, child, money etc.
+
+तथाविधम्  
+तथाविधम् अप्रा  
+अप्रा  
+अप्राप्तंप्तंप्तंप्तं च न कांक्षति  
+कांक्षति  
+कांक्षति – And does not desire for such things if not obtained.  
+
+And does not desire for such things if not obtained.
+
+Page 36 of 40
+
+[[P37]] शुभाशुभपरित्यागी  
+शुभाशुभपरित्यागी - पापवत्  
+पापवत्  
+पापवत् पुण्यस्य  
+पुण्यस्य  
+पुण्यस्य अपि  
+अपि  
+अपि बन्धहेतुत्वाविशेषात्  
+बन्धहेतुत्वाविशेषात्  
+बन्धहेतुत्वाविशेषात् उभयपरित्यागी  
+उभयपरित्यागी  
+उभयपरित्यागी – renounces both punya and  
+
+renounces both punya and paapa as punya is also equally responsible for bondage just as paapa.
+
+यः  
+यः एवंभूतो  
+एवंभूतो  
+एवंभूतो भक्तिमान्  
+भक्तिमान्  
+भक्तिमान् स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः – one who is such a devotee is dear to ME.  
+
+one who is such a devotee is dear to ME.
+</details>

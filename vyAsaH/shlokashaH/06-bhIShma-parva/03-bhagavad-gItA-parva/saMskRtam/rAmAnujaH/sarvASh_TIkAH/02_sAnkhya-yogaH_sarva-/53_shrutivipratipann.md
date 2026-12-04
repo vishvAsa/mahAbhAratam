@@ -122,3 +122,233 @@ Arjuna, thus taught, estions about the nature of 'firm wisdom' which constitutes
 
 'When thy reason (or will), enlightened by thy hearing (us), can unshakably be rested in thy mind, then shalt thou attain to 'yoga.'footnote{This verse is aphoristic of all the Yoga philosophy. See Introduction.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P4]] Sloka 53
+
+'योगे  
+त्विमां  
+शृणु  
+' इत्यादिना  
+उक्तस्य  
+आत्मयाथात्म्यज्ञानपूर्वकस्य  
+बुद्धिविशेषसंस्कृत  
+-धर्मानुष्ठानस्य  
+र्मानुष्ठानस्य  
+लक्ष्यक्ष्यक्ष्यक्ष्यभूतं  
+भूतं  
+योगाख्यं  
+फलम्  
+आह  
+
+–
+
+As told in 2-39, योगे त्विमां श्रुणु etc. (येषा तेऽभिहिता सांख्ये बुद्धि: योगे त्विमां श्रुणु ।  
+बुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ॥), that is done with आत्मयाथात्म्यज्ञान, that is  
+well aided with बुद्धिविशेष – बुद्धिविशेषसंस्कृत – संस्कार is purifying सम्यक् क्रियते इति  
+संस्कार: and can be done by two ways, गुण-आधान by bringing in some good  
+quality (गुण) or by removing some defect- दोष-अपनयन. Which is the फल  
+called योग and is the aim of or उद्देश्य of कर्मानुष्ठान is being told in the  
+next sloka. The बुद्धिविशेष is what was told as  
+वसायात्मिका बुद्धि: etc. This is  
+called ज्ञानयोग and is as per Yamunacharya,  
+नित्यात्मासङ्गकर्मेहागोचरा साङ्ख्ययोगधी: । द्वितीये स्थितधीलक्षा प्रोक्ता तन्मोहशान्तये ॥ (गी.सं.6)  
+श्रुतिविप्रतिपन्ना  
+तेतेतेते यदा  
+स्थास्यतिस्  
+थास्यतिस्  
+थास्यति नि  
+ला  
+निश्च  
+।  
+समाधावचला  
+बुद्धि  
+: तदा  
+योगमवाप्स्यसि  
+॥ 53 ॥  
+श्रुतिविप्रतिपन्ना Having special discriminatory knowledge after having heard  
+from me अचला ते बुद्धि: your बुद्धि which is steady or एकरूप, यदा समाधौ नि  
+ला  
+थास्यति when it stays firm in your mind, तदा योगम् अवाप्स्यसि then you will  
+get Yoga or आत्मावलोकन. This is the prati-pada-artha.  
+श्रुतिः  
+श्रवणम्  
+; अस्मत्तः  
+श्रवणेन  
+विशेषत  
+: प्रतिपन्ना  
+सकलेतरविसजातीयनित्यनिरतिशयसूक्ष्मात्मविषया  
+स्वयम्स्  
+वयम्स्  
+वयम् अचला  
+एकरूपा  
+बुद्धिः  
+असङ्गकर्मानुष्ठानेन  
+निर्मलीकृते  
+मनसि  
+यदा  
+नि  
+ला  
+निश्च  
+स्थास्यतिस्  
+थास्यतिस्  
+थास्यति तदा  
+योगम्  
+आत्मावलोकनम्  
+अवाप्स्यसि  
+।  
+एतद्  
+उक्तं  
+भवति  
+- शास्त्रजन्यात्मज्ञानपूर्वककर्मयोगः  
+स्थितप्रज्ञताख्यज्ञाननिष्ठाम्  
+आपादयति  
+,ज्ञाननिष्ठारूपा  
+स्थितप्रज्ञता  
+तुतुतुतु  
+योगाख्यम्  
+आत्मावलोकनं  
+साधयति  
+इति  
+।  
+This sloka is the अवतारिका for teaching ज्ञानयोग from the following sloka.  
+
+Having known the specificities after hearing to my teaching, having the object of knowledge as the Atman who is different and distinct from everything else, eternal, more subtle than anything else, by itself it is unshakable and unified in one, such a buddhi, when it is
+
+firmly established in the mind that is purified by असङ्गकर्मानुष्ठान – then  
+
+Page 4 of 33
+
+[[P5]] you will achieve योग meaning आत्मावलोकन. This can be summarized thus –  
+The karmayoga which is done with आत्मज्ञान that is obtained through शास्त्र  
+will result in the ज्ञाननिष्ठा called स्थितप्रज्ञता. And, that स्थितप्रज्ञता which is of  
+the form of ज्ञाननिष्ठारूपा – will result in आत्मावलोकन.  
+श्रुतिः  
+श्रवणम्  
+; - Here the meaning of the word विप्रतिपन्ना is being made clear that  
+it does not mean there is विरुद्धार्थ in वैदिकवाक्यs. Because such a meaning is  
+
+of no use in this context and it is also not what is told here. So,
+
+श्रुति: means श्रवणम्. Hearing. It is inline with previously what was told  
+as श्रोतव्यस्  
+य श्रुतस्य च. So, the meaning of विप्रतिपन्ना here is विशेषत: प्रतिपन्ना.  
+अस्मत्तः  
+– Krishna is telling ‘from me’ which means – सार्वज्ञ्य-सर्वशक्ति-  
+परमकारुण्यादिभि: अनाघ्रात-भ्रम-विप्रलम्भ-प्रमादादिदोषगन्धात् अ  
+ाजबन्धो: ईश्वरात् इति भाव: -  
+Having not even a scent of any defects of the nature of भ्रम (giving  
+wrong meanings, not knowing etc), विप्रलम्भ (cheating), प्रमाद (making  
+
+mistakes unknowingly) – all these can come with any purusha but He is
+
+Paramapurusha and does not have any of these – He is also अ  
+ाजबन्धु –  
+निरुपाधिकबन्धु unlike anyone else here and ईश्वर ruler of all.  
+श्रवणेन  
+विशेषत  
+: प्रतिपन्ना  
+
+- From such a person you have heard and so it is not
+
+विरुद्धार्थ. As it is heard directly from none other than ईश्वर it is विशेषत:  
+प्रतिपन्ना.  
+सकलेतरविसजातीयनित्यनिरतिशयसूक्ष्मात्मविषया  
+स्वयम्स्  
+वयम्स्  
+वयम् अचला  
+एकरूपा  
+बुद्धिः  
+– Here there is no पुनरुक्ति  
+by the use of नि  
+ला and अचला. So, अचला is commented upon as स्वयम् अचला  
+एकरूपा – स्वयम् shows that the अचलत्व is अन्तर्गत in the उद्देश्य which is बुद्धि:  
+
+(subject).
+
+The नि  
+लत्व is the विधेय विशेष. Buddhi which has एकरूपार्थविषय is एकरूपा बुद्धि:. –  
+Also means विषयान्तररहिता. The mind is steadfast in one aspect only and  
+
+Does not dwelve into any other thing.
+
+OR, because श्रवण is told as श्रुतिविप्रतिपन्ना, नि  
+ला – is to make it steady  
+through मनन and अचला - make it unshakeable, that which cannot be  
+shaken by कुतर्कs.  
+OR the word अचल can mean being एकरूपा and not have what was told as  
+बहुशखाह्य  
+नन्ताश्च  
+’ – बहुशाखत्व and अनन्तत्व.  
+नि  
+ला and अचला – these words show the steadiness attained through मनन –  
+that it cannot be shaken by कुतर्कs etc.  
+
+Page 5 of 33
+
+[[P6]] Here it is shown that there are three पर्वभेदs for ज्ञान – First the तत्त्वज्ञान  
+from शास्त्र, then its उपासन which is of the form of स्मृतिसंततिरूप, then  
+through that साक्षात्कार.  
+असङ्गकर्मानुष्ठानेन  
+निर्मलीकृते  
+मनसि  
+यदा  
+नि  
+ला  
+निश्च  
+स्थास्यतिस्  
+थास्यतिस्  
+थास्यति तदा  
+योगम्  
+– The निर्वचन of समाधि: is  
+समाधीयते अस्मिन् आत्मज्ञानम् इति समाधि: मन: - तैलधारावदविच्छिन्नस्थितिहेतुता is told as  
+असङ्ग.. etc.  
+आत्मावलोकनम्  
+अवाप्स्यसि  
+– The word योग means आत्मावलोकन here as per Bhashya. The  
+word योग has the fruit that is attained through नि  
+लबुद्धि of the form of  
+ज्ञानयोग and hence आत्मावलोकन is told. It is told that योग: सन्नहनोपाय-ध्यान-  
+सङ्गति-युक्तिषु (नामलिङ्गानुशासन). Three doubts may arise here – when योग is  
+उपाय how can it be told as फल? Also there will be आत्माश्रयदोष as  
+karmayoga which is आत्मज्ञानपूर्वक has आत्मज्ञान as साध्य. The third is that a  
+स्थितप्रज्ञ does अनुष्ठान through श्रवण-मनन. How can स्थितप्रज्ञता be told as अनुष्ठानसाध्या?  
+So what is this योग which does not seem to be different from नि  
+लप्रज्ञास्थिति  
+
+but which is told to be attained by it? This is answered in the summary further:
+
+एतद्  
+उक्तं  
+भवति  
+- शास्त्रजन्यात्मज्ञानपूर्वककर्मयोगः  
+स्थितप्रज्ञताख्यज्ञाननिष्ठाम्  
+आपादयति  
+,ज्ञाननिष्ठारूपा  
+स्थितप्र  
+स्थितप्रज्ञता  
+ज्ञता  
+तुतुतुतु  
+योगाख्यम्  
+आत्मावलोकनं  
+साधयति  
+इति  
+– The word कर्मयोग and योगाख्यम् आत्मावलोकनम् clarify  
+the first doubt. आत्माश्रयदोष is set to naught by शास्त्रजन्य-आत्मज्ञानपूर्वककर्मयोग: -  
+the आत्मज्ञान that is required for कर्मयोग is शास्त्रजन्य and the आत्मावलोकन is साध्य  
+of कर्मयोग and that is स्थितप्रज्ञताख्य ज्ञाननिष्ठा and योग is आत्मावलोकन and that is  
+फल – so there is no विरोध.  
+The third doubt is set to naught by the words आत्मज्ञान (which is  
+श्रवणमात्रसिद्ध) and ज्ञाननिष्ठा (which is तत्त्वनिश्च  
+य) – this is told in तात्पर्यचन्द्रिका as  
+श्रवणमात्रसिद्धतत्त्वनिश्च  
+य-ज्ञानयोगविषयाभ्याम्.  
+First शास्त्रत: तत्त्वज्ञानम्, तत्पूर्वक-कर्मयोग:, स्थितप्रज्ञताख्यज्ञाननिष्ठा (स्मृतिसन्ततिरूपमुपासनम्),  
+तन्मूल: साक्षात्कार:. Thus we can see ज्ञानपर्वभेद differences in the degree of  
+आत्मज्ञान in these phases.  
+The आत्मज्ञान first can be had only from शास्त्र – नायं भूत्वा भविता वा न भूय:, अजो  
+नित्य: शाश्वतोयं पुराण: - all these were told – only through the shastra this  
+
+atma jnaana can be had. There is no other way. Just knowing atman exists is not sufficient, atma’s svarupa has to be know well from shastra. Then with that buddhi karmayoga has to be done and then mind gets rid of the impurities of the nature of moha and it becomes pure. Page 6 of 33 [[P7]] Then continuous remembrance will be possible. Then finally atmasaakshaatkaara will happen.
+</details>

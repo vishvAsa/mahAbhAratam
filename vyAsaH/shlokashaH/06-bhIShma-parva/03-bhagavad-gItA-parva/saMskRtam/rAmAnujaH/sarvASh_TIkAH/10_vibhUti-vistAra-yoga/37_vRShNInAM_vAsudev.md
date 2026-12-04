@@ -109,3 +109,108 @@ The seers are those who are wise.
 
 'Of the Vṛishṇisfootnote{See Geneal: Tree at end, Lec: I.} I am Vāsudeva; of the Pāṇḍavas, Dhanañjayafootnote{'The Conqueror of wealth'=Arjuna.}; of the Munīs also, I am Vyāsa; (and) of Sages, I am Uśanas.footnote{Uśanas=Śukra=the Son of Bhṛigu,=the priest, and preceptor of the Daityas.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P69]] Sloka 10.37
+
+वृष्णीनां  
+वृष्णीनां वासुदेवोऽस्मि  
+वासुदेवोऽस्मि  
+वासुदेवोऽस्मि पाण्डवानाम्  
+पाण्डवानाम्  
+पाण्डवानाम् धनञ्जयः  
+धनञ्जयः  
+धनञ्जयः ।  
+मुनीनामप्यहं  
+मुनीनामप्यहं व्य  
+ासःव्य  
+ासः कवीनामुशना  
+कवीनामुशना  
+कवीनामुशना कविः  
+कविः  
+कविः ।।।।।।।। 37 ॥  
+37 ॥  
+वृष्णीनां वासुदेवोऽस्मि I am vaasudeva among those born in the Vrushni vamsha. पाण्डवानां धनञ्जय: I  
+am Dhananjaya among the sons of Pandava. मुनीनामपि अहं व्य  
+ास: I am Vyasa among sages.  
+कवीनाम् उशना कवि: Among poets, I am the poet named Ushanas.  
+वसुदेवसूनुत्वम्  
+वसुदेवसूनुत्वम् अत्रअत्रअत्रअत्र विभूतिः  
+विभूतिः  
+विभूतिः । । । । अर्थान्तराभावाद्  
+अर्थान्तराभावाद्  
+अर्थान्तराभावाद् एव  
+एव  
+एव । पाण्डवानां  
+पाण्डवानां  
+पाण्डवानां धनंजयः  
+धनंजयः  
+धनंजयः अर्जुनः  
+अर्जुनः  
+अर्जुनः अहम्  
+अहम्  
+अहम् । । । । मुनयो  
+मुनयो  
+मुनयो - मननेन  
+मननेन  
+आत्मयाथात्म्यदर्शिनः  
+आत्मयाथात्म्यदर्शिनः, , , , तेषां  
+तेषां  
+तेषां व्य  
+ासःव्य  
+ासः अहम्  
+अहम्  
+अहम् । कवयो  
+कवयो  
+कवयो विपश्चि  
+तः  
+विपश्चि  
+तः ।  
+
+The vibhuti here is being the son of Vasudeva. Because there is no other substance meaning that. Among Pandavas I am Dhananjaya that. Among Pandavas I am Dhananjaya – means I am Arjuna.
+
+means I am Arjuna.
+
+means I am Arjuna. मुनय  
+मुनय  
+मुनय: means those who have  
+
+: means those who have Page 69 of 77 [[P70]] realized the real nature of the Self. Among them I am Vyasa.
+
+realized the real nature of the Self. Among them I am Vyasa. कवय  
+कवय  
+कवय: : : : means knowledgeable ones.  
+
+means knowledgeable ones.
+
+Among them I am Shukra or Ushanas.
+
+वसुदेवसूनुत्वम् अत्र विभूतिः । अर्थान्तराभावाद् एव – Just as Srirama is the incarnation of Bhagavan,  
+Vaasudeva is also. So वसुदेव सूनुत्व is told to be the विभूति here. It is like राम: शस्त्रभृताम् अहम् (10-  
+
+31). The devine form which is seen as son of Vasudeva is HIS Vibhuti. Because there is no other being other than Krishna, the form seen as Krishna when incarnated as son of Vasudeva
+
+is HIS vibhuti is the bhaava. The word वासुदेव incidentally indicates the excellence of the form of  
+having manifested with four arms चतुर्भुजs in Vasudeva’s house, having revealed qualities  
+
+beyond human perception, super-human valour and so on. And having endowed with all these, mingled with cowherds and showing them all these. All these are the excellence told. So the
+
+word वासुदेव indicates all these in secondary sense.  
+पाण्डवानां धनञ्जय: - This also indicates Yudhishthira’s अतिशय in धर्म, भीमसेनs in बल, the  
+handsomeness of नकुल and सहदेव etc. That is why Krishna does not address Arjuna as त्वम् but  
+says by the well known name धनञ्जय. And it does not mean Dhananjaya is someone else.  
+मुनयो - मननेन आत्मयाथात्म्यदर्शिनः, तेषां व्य  
+ासः अहम् – Earlier ऋषिs are already addressed (देवर्षि, महर्षिs  
+etc). So the word मुनि here is to be taken in the sense of मननेन आत्मयाथात्म्यदर्शिन: as per what is  
+told in shrutis. Bruhadaranyaka says एतमेब विदित्वा मुनिर्भवति (बृ. 4-4-22). And the greatness of  
+Vyasa is well known as आलोढ्य सर्वशास्त्राणि विचार्य च पुन: पुन: । इदमेकं सुनिष्पन्नं ध्येयो नारायणो हरि:’,  
+‘तपोविशिष्टादपि वै वसिष्ठान्मुनिसत्तमात् । मन्ये श्रेष्ठतमं त्वाद्य रहस्यज्ञानवेदनात्’ (भा. आ. 1-93) etc. And Vyasa is  
+also counted as an avatara of Bhagavan. It is said ‘अचतुर्वदनो ब्रह्म द्विबाहुरपरो हरि: । अफाललोचन:  
+शम्भु: भगवान् बादरायण:’.  
+कवयो विपश्चि  
+तः – Here the word कवि does not indicate those who write poems. In that case  
+वाल्मीकि would have been mentioned. So it means here क्रान्तदर्शी – one who can see what is past  
+
+etc. Shkracharya who is called Ushanas is distinguished among the knowledgeable ones.
+</details>

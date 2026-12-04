@@ -193,3 +193,764 @@ Thus, after showing the annihilation, by meditation on His nature, of all evil i
 
 'Whoso knoweth Me as the Birthless, the Beginningless, the Great Kosmic Lord,—he, among mortals, is risen from ignorance, and he is delivered from all sins.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P5]] Sloka 10.3
+
+तदेतत्  
+तदेतत् देवाद्यचिन्त्य  
+देवाद्यचिन्त्य  
+देवाद्यचिन्त्य-स्वयाथात्म्यविषयज्ञानंस्  
+वयाथात्म्यविषयज्ञानंस्  
+वयाथात्म्यविषयज्ञानं भक्त्युत्पत्तिविरोधि  
+भक्त्युत्पत्तिविरोधि  
+भक्त्युत्पत्तिविरोधि-पापविमोचनोपायम्  
+पापविमोचनोपायम्  
+पापविमोचनोपायम् आह  
+आह  
+आह –  
+
+Bhagavan says that kn Bhagavan says that knowledge of HIS real nature which owledge of HIS real nature which owledge of HIS real nature which is beyond the grasp of is beyond the grasp of is beyond the grasp of even Gods is even Gods is the means to eliminate the sins which are obstructing the onset of Bhakti. It was told earlier that it is impossible for even Devas to know HIS real nature. Now how to acquire that knowledge and how one who has known Bhagavan gets liberated is going to be told.
+
+सर्वपापै: प्रमुच्यते – Because the fruit of acquiring that knowledge is told as getting rid of all sins that  
+
+are binding, it is to be understood that it is ordained as the means for the same.
+
+यो  
+यो मामजमनादिं  
+मामजमनादिं  
+मामजमनादिं च वेत्ति  
+वेत्ति  
+वेत्ति लोकमहेश्वरम्  
+लोकमहेश्वरम्  
+लोकमहेश्वरम् ।  
+असम्मूढः  
+असम्मूढः स मर्त्येषु  
+मर्त्येषु  
+मर्त्येषु सर्वपा  
+सर्वपा  
+सर्वपापैः  
+पैः  
+पैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते ।।।।।।।। 3 ॥  
+3 ॥  
+मर्त्येषु Among the mortals असम्मूढ: य: he who, not being deluded माम् अजम् अनादिं सर्वलोकमहेश्वरं च  
+वेत्ति knows ME as one who is without birth, without a beginning, and that I am the Supreme Lord  
+of all worlds being the support, the controller, ruler and master स: such a one सर्वपापै: प्रमुच्यते  
+
+would be released from all sins.
+
+न जायते  
+जायते  
+जायते इति  
+इति  
+इति अजः  
+अजः  
+अजः । अनेन  
+अनेन  
+अनेन विकारिद्रव्य  
+ाद्  
+विकारिद्रव्य  
+ाद् अचेतनात्  
+अचेतनात्  
+अचेतनात् तत्संसृष्टात्  
+तत्संसृष्टात्  
+तत्संसृष्टात् संसारिचेतनात्  
+संसारिचेतनात्  
+संसारिचेतनात् च विसजातीयत्वम्  
+विसजातीयत्वम्  
+विसजातीयत्वम् उक्तम्  
+उक्तम्  
+उक्तम् ।  
+संसारिचेतनस्य  
+संसारिचेतनस्य हि  
+हि  
+हि कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो जन्म  
+जन्म  
+जन्म । अनादिम्  
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+अनेन पदेन  
+पदेन  
+पदेन आदिमतः  
+आदिमतः  
+आदिमतः अजात्  
+अजात्  
+अजात् मुक्तात्मनः  
+मुक्तात्मनः  
+मुक्तात्मनः विसजातीयत्वम्  
+विसजातीयत्वम्  
+उक्तम्  
+उक्तम् । मुक्तात्मनो  
+मुक्तात्मनो  
+मुक्तात्मनो हि  
+हि  
+हि अजत्वम्  
+अजत्वम्  
+अजत्वम् आदिमत्  
+आदिमत्  
+आदिमत्, , , , तस्य  
+तस्य  
+तस्य हेयसम्बन्धस्य  
+हेयसम्बन्धस्य  
+हेयसम्बन्धस्य पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात् तदर्हता  
+तदर्हता  
+तदर्हता अस्ति  
+अस्ति  
+अस्ति । अतः  
+अतः  
+अतः अनादिम्  
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+तदनर्हतया  
+तदनर्हतया तत्प्रयनीकता  
+तत्प्रयनीकता  
+तत्प्रयनीकता उच्यते  
+उच्यते  
+उच्यते । 'निरवद्यम्  
+निरवद्यम्  
+निरवद्यम्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ 6-19)  
+
+19)
+
+19) इत्यादि  
+इत्यादि  
+इत्यादि श्रुत्या  
+श्रुत्या  
+श्रुत्या च । एवं  
+एवं  
+एवं हेयसम्बन्ध  
+हेयसम्बन्ध  
+हेयसम्बन्ध प्रत्यनीक  
+प्रत्यनीक  
+प्रत्यनीक स्वरूपतयास्  
+वरूपतयास्  
+वरूपतया  
+तदनर्हं  
+तदनर्हं मां  
+मां  
+मां लोकमहेश्वरं  
+लोकमहेश्वरं  
+लोकमहेश्वरं - लोकेश्वराणाम्  
+लोकेश्वराणाम्  
+लोकेश्वराणाम् अपि  
+अपि  
+अपि ईश्वरं  
+ईश्वरं  
+ईश्वरं मर्त्येषु  
+मर्त्येषु  
+मर्त्येषु असंमूढो  
+असंमूढो  
+असंमूढो यो  
+यो  
+यो वेत्ति  
+वेत्ति  
+वेत्ति । इतरसजातीयतया  
+इतरसजातीयतया  
+इतरसजातीयतया एकीकृत्य  
+एकीकृत्य  
+एकीकृत्य मोहः  
+मोहः  
+मोहः संमोहः  
+संमोहः  
+संमोहः,  
+तद्रहितोऽसंमूढः  
+तद्रहितोऽसंमूढः, स मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते । एतद्  
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति - लोके  
+लोके  
+लोके मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां राजा  
+राजा  
+इतरमनुष्य  
+इतरमनुष्यसजातीयः  
+सजातीयः  
+सजातीयः, , , , केनचित्  
+केनचित्  
+केनचित् कर्मणा  
+कर्मणा  
+कर्मणा तदाधिपत्यं  
+तदाधिपत्यं  
+तदाधिपत्यं प्राप्तः  
+प्राप्तः  
+प्राप्तः । तथा  
+तथा  
+तथा देवानाम्  
+देवानाम्  
+देवानाम् अधिपतिः  
+अधिपतिः  
+अधिपतिः अपि  
+अपि  
+अपि । तथा  
+तथा  
+तथा अण्डाधिपतिः  
+ण्डाधिपतिः  
+ण्डाधिपतिः अपि  
+अपि  
+इतरसंसारिसजातीयः  
+इतरसंसारिसजातीयः, तस्यापि  
+तस्यापि  
+तस्यापि भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्; '; '; '; 'यो  
+यो  
+यो ब्रह्माणंब्र  
+ह्माणंब्र  
+ह्माणं विदधाति  
+विदधाति  
+विदधाति' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 6-18)  
+
+18)
+
+18) इति  
+इति  
+इति श्रुतेः  
+श्रुतेः  
+श्रुतेः च । तथा  
+तथा  
+तथा अन्ये  
+अन्ये  
+अपि  
+अपि येयेयेये केचेन  
+केचेन  
+केचेन अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं प्राप्ताः  
+प्राप्ताः  
+प्राप्ताः । अयं  
+अयं  
+अयं तुतुतुतु लोकमहेश्वरः  
+लोकमहेश्वरः  
+लोकमहेश्वरः - कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद् अचेतनाद्  
+अचेतनाद्  
+अचेतनाद् बद्धात्  
+बद्धात्  
+बद्धात् मुक्तात्  
+मुक्तात्  
+मुक्तात् च चेतनाद्  
+चेतनाद्  
+ईशितव्य  
+ात्  
+ात् सर्वस्मात्  
+सर्वस्मात्  
+सर्वस्मात् निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय-कल्या  
+कल्या  
+कल्याणगु  
+णगु  
+णगुणैकतानतया  
+णैकतानतया  
+णैकतानतया नियमनैक  
+नियमनैक  
+नियमनैक-स्वभावतयास्  
+वभावतयास्  
+वभावतया च  
+विसजातीय  
+विसजातीय इति  
+इति  
+इति, , , , इतरसजातीयतामोहरहितो  
+इतरसजातीयतामोहरहितो  
+इतरसजातीयतामोहरहितो यो  
+यो  
+यो मां  
+मां  
+मां वेत्ति  
+वेत्ति  
+वेत्ति, स सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते इति  
+इति  
+इति ।  
+
+Page 5 of 77
+
+[[P6]] न जायते  
+जायते  
+जायते इति  
+इति  
+इति अजः  
+अजः  
+अजः । अनेन  
+अनेन  
+अनेन विकारिद्रव्य  
+ाद्  
+विकारिद्रव्य  
+ाद् अचेतनात्  
+अचेतनात्  
+अचेतनात् तत्संसृष्टात्  
+तत्संसृष्टात्  
+तत्संसृष्टात् संसारिचेतनात्  
+संसारिचेतनात्  
+संसारिचेतनात् च विसजातीयत्वम्  
+विसजातीयत्वम्  
+विसजातीयत्वम् उक्तम्  
+उक्तम्  
+उक्तम् । । । ।  
+संसारिचेतनस्य  
+संसारिचेतनस्य हि  
+हि  
+हि कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो  
+कर्मकृताचित्संसर्गो जन्म  
+जन्म  
+जन्म – That which is not born is  
+
+That which is not born is
+
+That which is not born is अज  
+अज  
+अज. By this that fact that HE is  
+
+. By this that fact that HE is different and distinct from the nonsentient which undergo different and distinct from the nonsentient which undergoes modifications and from the bound es modifications and from the bound Self Self who who who is enjoined with matter. For a bound Self birth is nothing but association with matter is enjoined with matter. For a bound Self birth is nothing but association with matter due to karmas.
+
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+अनेन पदेन  
+पदेन  
+पदेन आदिमतः  
+आदिमतः  
+आदिमतः अजात्  
+अजात्  
+अजात् मुक्तात्मनः  
+मुक्तात्मनः  
+मुक्तात्मनः विसजातीयत्वम्  
+विसजातीयत्वम्  
+विसजातीयत्वम् उक्तम्  
+उक्तम्  
+उक्तम् । मुक्तात्मनो  
+मुक्तात्मनो  
+मुक्तात्मनो हि  
+हि  
+हि अजत्वम्  
+अजत्वम्  
+अजत्वम् आदिमत्  
+आदिमत्  
+आदिमत्, , , , तस्य  
+तस्य  
+हेय  
+हेयसम्बन्धस्य  
+सम्बन्धस्य  
+सम्बन्धस्य पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात्  
+पूर्ववृत्तत्वात् तदर्हता  
+तदर्हता  
+तदर्हता अस्ति  
+अस्ति  
+अस्ति –And by the word  
+
+And by the word
+
+And by the word अनादि  
+अनादि  
+अनादि the fact that Bhagavan is different and  
+
+the fact that Bhagavan is different and distinct from the Liberated Self who is without birth but has a beginning distinct from the Liberated Self who is without birth but has a beginning is told is told is told. For a . For a
+
+. For a मुक्त  
+मुक्त  
+मुक्त or  
+
+or liberated self is
+
+liberated self is अज  
+अज  
+अज or unborn but has a beginning an  
+
+or unborn but has a beginning an or unborn but has a beginning and so is not d so is not
+
+d so is not अनादि  
+अनादि  
+अनादि. Prior to being liberated  
+
+. Prior to being liberated he was associated with matter and he was associated with matter and can be said to be having can be said to be having can be said to be having a beginning.
+
+a beginning.
+
+अतः  
+अतः अनादिम्  
+अनादिम्  
+अनादिम् इति  
+इति  
+इति अनेन  
+अनेन  
+अनेन तदनर्हतया  
+तदनर्हतया  
+तदनर्हतया तत्प्रयनीकता  
+तत्प्रयनीकता  
+तत्प्रयनीकता उच्यते  
+उच्यते  
+उच्यते । 'निरवद्यम्  
+निरवद्यम्  
+निरवद्यम्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 6-19)  
+
+19)
+
+19) इत्यादि  
+इत्यादि  
+इत्यादि श्रुत्या  
+श्रुत्या  
+श्रुत्या च – So by the  
+
+So by the word
+
+word अनादि  
+अनादि  
+अनादि – beginningless,  
+
+beginningless, beginningless, the aspect of Bhagavan being opposed to having a beginning is the aspect of Bhagavan being opposed to having a beginning is meant as HE is
+
+meant as HE is अकर्मवश्य  
+अकर्मवश्य  
+अकर्मवश्य. This is also established by shruti pramanas such as ‘He is without  
+
+. This is also established by shruti pramanas such as ‘He is without defects’ etc.
+
+एवं  
+एवं हेयसम्बन्ध  
+हेयसम्बन्ध  
+हेयसम्बन्ध प्रत्यनीक  
+प्रत्यनीक  
+प्रत्यनीक स्वरूपतयास्  
+वरूपतयास्  
+वरूपतया तदनर्हं  
+तदनर्हं  
+तदनर्हं मां  
+मां  
+मां लोकमहेश्वरं  
+लोकमहेश्वरं  
+लोकमहेश्वरं - लोकेश्वराणाम्  
+लोकेश्वराणाम्  
+लोकेश्वराणाम् अपि  
+अपि  
+अपि ईश्वरं  
+ईश्वरं  
+ईश्वरं मर्त्येषु  
+र्त्येषु  
+र्त्येषु असंमूढो  
+असंमूढो  
+असंमूढो यो  
+यो  
+यो वेत्ति  
+वेत्ति  
+वेत्ति – Thus  
+
+Thus having a nature that is opposed to association with defect, having a nature that is opposed to association with defect, he he he among among among the mortals the mortals the mortals who is without who is without such such delusion knows ME as delusion knows ME as
+
+delusion knows ME as लोकमहेश्वर  
+लोकमहेश्वर  
+लोकमहेश्वर the Supreme Ruler of even the rulers of this world and  
+
+the Supreme Ruler of even the rulers of this world and without having any defect etc.
+
+इतर  
+इतरसजातीयतया  
+सजातीयतया  
+सजातीयतया एकीकृत्य  
+एकीकृत्य  
+एकीकृत्य मोहः  
+मोहः  
+मोहः संमोहः  
+संमोहः  
+संमोहः, , , , तद्रहितोऽसंमूढः  
+तद्रहितोऽसंमूढः  
+तद्रहितोऽसंमूढः, , , , स मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः  
+मद्भक्त्युत्पत्तिविरोधिभिः सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते – The  
+
+The meaning of
+
+meaning of संमोह  
+संमोह  
+संमोह is kowing ME as being of the same class as others, one who does not have  
+
+is kowing ME as being of the same class as others, one who does not have such perception is
+
+such perception is असंमूढ  
+असंमूढ  
+असंमूढ. Such a person would be released  
+
+. Such a person would be released . Such a person would be released from all sins that are obstructing the from all sins that are obstructing the rise of devotion or Bhakti.
+
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति - लोके  
+लोके  
+लोके मनुष्याणां  
+मनुष्याणां  
+मनुष्याणां राजा  
+राजा  
+राजा इतरमनुष्यसजातीयः  
+इतरमनुष्यसजातीयः  
+इतरमनुष्यसजातीयः, , , , केनचित्  
+केनचित्  
+केनचित् कर्मणा  
+कर्मणा  
+कर्मणा तदाधिपत्यं  
+तदाधिपत्यं  
+तदाधिपत्यं प्राप्तः  
+प्राप्तः  
+प्राप्तः – All  
+
+All All of of of th th thisisisis can be can be summarized thus: summarized thus: In this world the king who rules over men is of the same c In this world the king who rules over men is of the same c In this world the king who rules over men is of the same class as all other lass as all other men. Only he got such rulership due to some good karma.
+
+Page 6 of 77
+
+[[P7]] तथा  
+तथा देवानाम्  
+देवानाम्  
+देवानाम् अधिपतिः  
+अधिपतिः  
+अधिपतिः अपि  
+अपि  
+अपि । तथा  
+तथा  
+तथा अण्डाधिपतिः  
+अण्डाधिपतिः  
+अण्डाधिपतिः अपि  
+अपि  
+अपि इतरसंसारिसजातीयः  
+इतरसंसारिसजातीयः  
+इतरसंसारिसजातीयः, , , , तस्यापि  
+तस्यापि  
+तस्यापि भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्  
+भावनात्रयान्तर्गतत्वात्; '; '; '; 'यो  
+यो  
+यो ब्र  
+ह्माणंब्र  
+ह्माणं विदधाति  
+विदधाति  
+विदधाति' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 6-18)  
+
+18)
+
+18) इति  
+इति  
+इति श्रुतेः  
+श्रुतेः  
+श्रुतेः च – It is the same for the king o  
+
+It is the same for the king o It is the same for the king of Gods also. And also is the f Gods also. And also is the Lord of the Cosmic Egg. He is of the same class as other bound selves as he is also a
+
+Lord of the Cosmic Egg. He is of the same class as other bound selves as he is also a क्षेत्रज्ञ  
+क्षेत्रज्ञ  
+क्षेत्रज्ञ. He  
+
+. He is also subjected to the three
+
+is also subjected to the three भावना  
+भावना  
+भावनाs  
+
+s – tendencies namely tendencies namely
+
+tendencies namely कर्मभावना  
+कर्मभावना  
+कर्मभावना, , , , ब्रह्मभावनाब्र  
+ह्मभावनाब्र  
+ह्मभावना, , , , उभयभावना  
+उभयभावना  
+उभयभावना. These  
+
+. These are tendency to engage in wo are tendency to engage in work alone, tendency to engage in meditation alone, tendency to rk alone, tendency to engage in meditation alone, tendency to engage in work and meditation. Shruti also says ‘ engage in work and meditation. Shruti also says ‘He who creates Brahma first’. He who creates Brahma first’.
+
+तथा  
+तथा अन्ये  
+अन्ये  
+अन्ये अपि  
+अपि  
+अपि येयेयेये केचेन  
+केचेन  
+केचेन अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं  
+अणिमाद्यैश्वर्यं प्राप्ताः  
+प्राप्ताः  
+प्राप्ताः – In the same way some others have attained superhuman  
+
+In the same way some others have attained superhuman powers su powers such as ch as
+
+ch as अणिमा  
+अणिमा  
+अणिमा, , , , महिमा  
+महिमा  
+महिमा, , , , गरिमा  
+गरिमा  
+गरिमा, , , , लघिमा  
+लघिमा  
+लघिमा and so on.  
+
+and so on.
+
+अयं  
+अयं तुतुतुतु लोकमहेश्वरः  
+लोकमहेश्वरः  
+लोकमहेश्वरः - कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद्  
+कार्यकारणावस्थाद् अचेतनाद्  
+अचेतनाद्  
+अचेतनाद् बद्धात्  
+बद्धात्  
+बद्धात् मुक्तात्  
+मुक्तात्  
+मुक्तात् च चेतनाद्  
+चेतनाद्  
+चेतनाद् ईशितव्य  
+ात्  
+ईशितव्य  
+ात् सर्वस्मात्  
+सर्वस्मात्  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय  
+निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय-कल्याणगुणैकतानतया  
+कल्याणगुणैकतानतया  
+कल्याणगुणैकतानतया नियमनैक  
+नियमनैक  
+नियमनैक-स्वभावतयास्  
+वभावतयास्  
+वभावतया च विसजातीय  
+विसजातीय  
+विसजातीय इति  
+इति  
+इति, , , ,  
+इतरसजातीयतामोहरहितो  
+इतरसजातीयतामोहरहितो यो  
+यो  
+यो मां  
+मां  
+मां वेत्ति  
+वेत्ति  
+वेत्ति, , , , स सर्वैः  
+सर्वैः  
+सर्वैः पापैः  
+पापैः  
+पापैः प्रमुच्यते  
+प्रमुच्यते  
+प्रमुच्यते इति  
+इति  
+इति – But this one is the Supreme Lord of all  
+
+But this one is the Supreme Lord of all worlds worlds – is different and distinct from the non is different and distinct from the non is different and distinct from the non-sentient which exists in the states of cause and sentient which exists in the states of cause and effect (means it keeps undergoing modification), from the sentient bound and t effect (means it keeps undergoing modification), from the sentient bound and the liberated he liberated selves and from all that which is ruled over, due to having a nature that is opposed to everything defiling, being an abode to innumerable unparalleled auspicious qualities and being of the nature of controlling everything and so is distinct a nature of controlling everything and so is distinct and different from everything else nd different from everything else nd different from everything else – one who is one who is without this delusion of knowing ME as of the same class as others, such a one would be released from all evils.
+
+संसारिचेतनस्य कर्मकृत अचित्संसर्ग: - The individual selves are told to be अजोनित्य: शाश्वतोऽयं पुराण: - so  
+how can he be told to be not अज: is explained in bhashya thus. The अचित्संसर्ग is due to karma  
+and due to that he is said to be born etc. But ईश्वर being सर्वशरीरि – has everything as HIS body  
+and so is associated with प्रकृति also always – it is said to be अपृथक्सिद्धसम्बन्ध. The word कर्मकृत  
+shows the difference. The अचित्संसर्ग for Ishvara is not due to karma. And a mukta also has  
+अनादित्व by nature – स्वरूपत: - but there is beginning for his state of liberation. So that way he  
+also cannot be told as अनादि.  
+
+Such knowledge which is not possible for even Gods to acquire is possible for a very fortunate one among mortals due to some great meritorious deed is the bhaava. Page 7 of 77
+
+[[P8]] असंमूढ: स मर्त्येषु – The benefit of knowing thus is told in the latter half of the sloka and so these is  
+no proper connection to the words असंमूढ: and मर्त्येषु. That is explained in bhashya as मर्त्येषु  
+असंमूढ: यो वेत्ति inline with what is told later in 15th chapter as यो मामेवम् असंमूढो जानाति परमेश्वरम् (15-  
+
+19).
+
+सर्वपापै: प्रमुच्यते – The sins told here is to be taken to mean those that are obstructing the rise of  
+devotion only and not all the sins. This is as per what is going to be told here as एतां विभूति योगं च  
+मम यो वेत्ति तत्त्वत: । सोऽविकम्प्येन योगेन युज्यते नात्र संशय: (10-7). So that is commented as मद्भक्ति उत्पत्ति  
+विरोधिभि: पापै:.  
+एतद् उक्तं भवति - लोके मनुष्याणां राजा इतरमनुष्यसजातीयः, केनचित् कर्मणा तदाधिपत्यं प्राप्तः । तथा देवानाम्  
+अधिपतिः अपि । तथा अण्डाधिपतिः अपि इतरसंसारिसजातीयः, तस्यापि भावनात्रयान्तर्गतत्वात्; 'यो ब्रह्माणं विदधाति'  
+(श्वे. उ. 6-18) इति श्रुतेः च । तथा अन्ये अपि ये केचेन अणिमाद्यैश्वर्यं प्राप्ताः । अयं तु लोकमहेश्वरः - कार्यकारणावस्थाद्  
+अचेतनाद् बद्धात् मुक्तात् च चेतनाद् ईशितव्य  
+ात् सर्वस्मात् निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येय-  
+कल्याणगुणैकतानतया नियमनैक-स्वभावतया च विसजातीय इति, इतरसजातीयतामोहरहितो यो मां वेत्ति, स सर्वैः पापैः  
+प्रमुच्यते इति ।  
+The word लोकमहेश्वरम् in sloka is explained as being unique to Bhagavan. How is that possible is  
+shown in the last part of bhashya starting with एतदुक्तं भवति. When ब्रह्म, रुद्र and others are present  
+as Lords of the world, how can लोकमहेश्वरम् indicate only Bhagavan is the doubt. And if परमपुरुष is  
+
+different and distinct from bound and liberated selves, how can he be told as different from
+
+नित्यs? Those who are eternally liberated and never had karma and so never came in contact  
+
+with matter due to karma. These are all explained here. In this world, the kinds are having other kings belonging to the same class. That way they do not belong to a unique class. And just like
+
+the rulers of men and gods, even the ruler of the cosmic egg, चतुर्मुख ब्रह्म gets his position only  
+due to the grace of the Lord as told – युगकोतिसहस्राणि विष्णुमाराध्य पद्मभू:. So their rulership is also  
+under the control of Bhagavan abd given to them by HIM due to their पुण्यविशेषs and their period  
+is also limited. So only Bhagavan has ऐश्वर्य which is endless and eternal. And the word  
+लोकमहेश्वरं indicates all ऐश्वर्यs that are known and hence includes nityas also who do not have  
+
+such powers as they also function acoording to Lord’s willing only. Page 8 of 77
+
+[[P9]] The साजात्य or being of same class – for अण्डाधिपतिs with other संसारिचेतनs is due to being  
+subjected to भावनात्रयs. It is said अशुद्धास्ते समस्तास्तु देवाद्या: कर्मयोनय: (वि. 6-7-77), आब्रह्मस्तम्बपर्यन्ता  
+जगदन्त्व्य  
+वस्थिता: । प्राणिन: कर्मजित संसारवशवर्तिन: । यतस्ततो न ते ध्यानेध्यानिनामुपकारका: (वि.ध. 104-22).  
+So they are not objects of meditation for mumukshus. That is told as ब्रह्माणं शितिकण्ठं च याश्च  
+ान्या:  
+देवता: स्मृता: । प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् । (भा. मो. 350-36).  
+And even superhuman powers such as अणिमा, महिमा etc are attained by Bhagavan’s willing  
+
+according to one’s karmas.
+</details>

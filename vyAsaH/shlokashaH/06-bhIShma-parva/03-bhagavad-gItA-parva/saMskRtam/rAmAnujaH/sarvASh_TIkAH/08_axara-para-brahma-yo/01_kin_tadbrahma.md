@@ -151,3 +151,184 @@ In what manner are You to be known by these three groups who are self-controlled
 
 'O Purushottama!footnote{insight, for enlightenment. These can be grouped as Class B [nearly corresponding to jijñāsu]. Lastly there are the prayers that ask for nothing, that consist in contemplation and adoration of the Divine Perfection, in intense aspiration for union with God--the ecstasy of the mystic, the meditation of the sage, the soaring rapture of the saint. These we will call class C [corresponding to jñānī]. Vide notes 2, 3, 4 of P: 243; and 1 of P: 244.}, What is Tad-Brahma? What is Adhyātma? What is Karma? What again is that which was called Adhibhūta; and what is Adhidaiva?
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P3]] Sloka 8.1, 8.2
+
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+
+Page 3 of 57
+
+[[P4]] किंकिंकिंकिं तद्ब्रह्म  
+तद्ब्रह्म  
+तद्ब्रह्म किमध्यात्मं  
+किमध्यात्मं  
+किमध्यात्मं किंकिंकिंकिं कर्म  
+कर्म  
+कर्म पुरुषोत्तम  
+पुरुषोत्तम  
+पुरुषोत्तम ।  
+अधिभूतं  
+अधिभूतं च किंकिंकिंकिं प्रोक्तमधिदैवं  
+प्रोक्तमधिदैवं  
+प्रोक्तमधिदैवं किमुच्यते  
+किमुच्यते  
+किमुच्यते ।।।।।।।। 1 ॥  
+1 ॥  
+अधियज्ञः  
+अधियज्ञः कथं  
+कथं  
+कथं कोऽत्र  
+कोऽत्र  
+कोऽत्र देहेऽस्मि  
+देहेऽस्मि  
+देहेऽस्मिन्मधुसूदन  
+न्मधुसूदन  
+न्मधुसूदन ।  
+प्रयाणकाले  
+प्रयाणकाले च कथं  
+कथं  
+कथं ज्ञेयोऽसि  
+ज्ञेयोऽसि  
+ज्ञेयोऽसि नियतात्मभिः  
+नियतात्मभिः  
+नियतात्मभिः ।।।।।।।। 2 ॥  
+2 ॥  
+तत् ब्रह्म किम् Which is that Brahma you said? अध्यात्मं किम् Which is Adhyatma? पुरुषोत्तम कर्म किम्  
+Which is called karma? अधिभूतं च किम् प्रोक्तम् What is told by the word Adhibhuta? अधिदैवं किम्  
+उच्यते Which is addressed as adhidaiva? मधुसूदन Hey Madhusudana, अस्मिन् देहे अधियज्ञ: क: Who is  
+adhiyajna in this body? अत्र कथं In this context how is adhiyajna present? नियतात्मभि: By the  
+devotees who have conquered their mind प्रयाणकाले च कथं ज्ञेयोऽसि how are known at the time of  
+
+leaving the body.
+
+जरामरणमोक्षाय  
+जरामरणमोक्षाय भगवन्तम्  
+भगवन्तम्  
+भगवन्तम् आश्रित्य  
+आश्रित्य  
+आश्रित्य यतमानानां  
+यतमानानां  
+यतमानानां ज्ञातव्य  
+तया  
+ज्ञातव्य  
+तया उक्तं  
+उक्तं  
+उक्तं तद्  
+तद्  
+तद् ब्रह्मब्र  
+ह्मब्र  
+ह्म अध्यात्मं  
+अध्यात्मं  
+अध्यात्मं च कर्म  
+कर्म  
+कर्म च किम्  
+किम्  
+किम् इति  
+इति  
+इति वक्तव्य  
+म्  
+वक्तव्य  
+म् । । । ।  
+ऐश्वर्यार्थिनां  
+ऐश्वर्यार्थिनां ज्ञातव्य  
+म्  
+ज्ञातव्य  
+म् अधिभूतम्  
+अधिभूतम्  
+अधिभूतम् अधिदैवं  
+अधिदैवं  
+अधिदैवं च किंकिंकिंकिं?  
+
+?
+
+? त्रयाणांत्र  
+याणांत्र  
+याणां ज्ञातव्य  
+ः  
+ज्ञातव्य  
+ः अधियज्ञशब्दनिर्दिष्टश्च  
+अधियज्ञशब्दनिर्दिष्टश्च  
+कः  
+कः  
+कः?  
+
+?
+
+? तस्य  
+तस्य  
+तस्य च अधियज्ञभावः  
+अधियज्ञभावः  
+कथं  
+कथं?  
+
+?
+
+? प्रयाणकाले  
+प्रयाणकाले  
+प्रयाणकाले च एभिः  
+एभिः  
+एभिः त्रिभिः  
+त्रिभिः  
+त्रिभिः नियतात्मभिः  
+नियतात्मभिः  
+नियतात्मभिः कथं  
+कथं  
+कथं ज्ञेयः  
+ज्ञेयः  
+ज्ञेयः असि  
+असि  
+असि?  
+
+You have to tell me about that Brahma, adhya You have to tell me about that Brahma, adhyaatma and karma which are to be known by those tma and karma which are to be known by those who want to get released from old age, death etc. by taking refuge in Bhagavan. Wha who want to get released from old age, death etc. by taking refuge in Bhagavan. What is t is adhibhuta and adhidaiva which are to be known by
+
+adhibhuta and adhidaiva which are to be known by ऐश्वर्यार्थि  
+ऐश्वर्यार्थि  
+ऐश्वर्यार्थिs  
+
+s – seekers after wealth. Who is told seekers after wealth. Who is told by the word
+
+by the word अधियज्ञ  
+अधियज्ञ  
+अधियज्ञ which is to be known by all the three categories of aspirants. How does he  
+
+which is to be known by all the three categories of aspirants. How does he get
+
+get अधियज्ञभाव  
+अधियज्ञभाव  
+अधियज्ञभाव? How are you to be known at the time of le  
+
+? How are you to be known at the time of le ? How are you to be known at the time of leaving the body by the three categories aving the body by the three categories of
+
+of अधिकारि  
+अधिकारि  
+अधिकारिs who have conquered their mind?  
+
+s who have conquered their mind?
+
+जरामरणमोक्षाय भगवन्तम् आश्रित्य यतमानानां ज्ञातव्य  
+तया उक्तं तद् ब्रह्म अध्यात्मं च कर्म च किम् इति वक्तव्य  
+म् ।  
+ऐश्वर्यार्थिनां ज्ञातव्य  
+म् अधिभूतम् अधिदैवं च किं? त्रयाणां ज्ञातव्य  
+ः अधियज्ञशब्दनिर्दिष्टश्च  
+कः? तस्य च अधियज्ञभावः  
+कथं? प्रयाणकाले च एभिः त्रिभिः नियतात्मभिः कथं ज्ञेयः असि?  
+
+Arjuna asks Krishna all these questions in order to understand about the nature of the Individual Self and the practices to be adopted by the three categories of aspirants. The three types of
+
+aspirants are as told in आर्तो जिज्ञासु: अर्थार्थी ज्ञानी च भरतर्षभ (7-19). Here an enquiry is made about  
+the various aspects that those अधिकारिs are supposed to know. Of these, the first half of first  
+
+Page 4 of 57
+
+[[P5]] sloka किं तद्ब्रह्म किमध्यात्मं किं कर्म – applies to a जिज्ञासु. The second half of first sloka, अधिभूतं च किं  
+प्रोक्तं अधिदैवं किमुच्यते – applies to an ऐश्वर्यार्थि. The second sloka अधियज्ञ: कथं कोऽत्र देहेऽस्मिन् - applies  
+
+equally to all three aspirants.
+
+What is told as नियतात्मभि: is also applicable to all three aspirants.
+</details>

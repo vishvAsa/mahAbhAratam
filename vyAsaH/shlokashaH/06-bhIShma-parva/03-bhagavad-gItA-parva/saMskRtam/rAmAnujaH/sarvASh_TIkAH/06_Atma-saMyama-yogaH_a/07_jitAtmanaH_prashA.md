@@ -80,3 +80,155 @@ Or the word may be construed as follows: The self is secured greatly - Atma parm
 
 ‘By him, who has effected mind-control and has peace in the midst of cold and heat, joy and grief, honor and dishonor, the exalted ātma is realized.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P12]] Sloka 7
+
+योगारम्भयो  
+योगारम्भयोग्यावस्था  
+ग्यावस्था  
+ग्यावस्था उच्यते  
+उच्यते  
+उच्यते -  
+
+Now the proper state fit for beginning the practice of Yoga is going to be told.
+
+जितात्मनः  
+जितात्मनः प्रशान्तस्य  
+प्रशान्तस्य  
+प्रशान्तस्य परमात्मा  
+परमात्मा  
+परमात्मा समाहितः  
+समाहितः  
+समाहितः ।  
+शीतोष्णसुखदुःखेषु  
+शीतोष्णसुखदुःखेषु तथा  
+तथा  
+तथा मानावमानयोः  
+मानावमानयोः  
+मानावमानयोः ।।।।।।।। 7 ॥  
+7 ॥  
+शीतोष्णसुखदु:खेषु With respect to cold, heat, pleasure and pain तथा मानावमानयो: and in the same  
+way during honour and dishonor also जितात्मन: for one who has won over his mind प्रशान्तस्य and  
+is calm परमात्मा समाहित: the Self is well established in the mind.  
+शीतोष्णसुखदुःखेषु  
+शीतोष्णसुखदुःखेषु मानावमानयोः  
+मानावमानयोः  
+मानावमानयोः च जितात्मनः  
+जितात्मनः  
+जितात्मनः - जितमनसः  
+जितमनसः  
+जितमनसः, , , , विकाररहितमनसः  
+विकाररहितमनसः  
+विकाररहितमनसः; ; ; ; प्रशान्तस्य  
+शान्तस्य  
+शान्तस्य मनसि  
+मनसि  
+मनसि परमात्मा  
+परमात्मा  
+परमात्मा समाहितः  
+समाहितः  
+सम्यगाहितः  
+सम्यगाहितः । स्वरूपेणस्  
+वरूपेणस्  
+वरूपेण अवस्थितः  
+अवस्थितः  
+अवस्थितः प्रत्यगात्मा  
+प्रत्यगात्मा  
+प्रत्यगात्मा अत्रअत्रअत्रअत्र परमात्मा  
+परमात्मा  
+परमात्मा इत्युच्यते  
+इत्युच्यते  
+इत्युच्यते, , , , तस्य  
+तस्य  
+तस्य एव  
+एव  
+एव प्रकृतत्वात्  
+प्रकृतत्वात्  
+प्रकृतत्वात्, , , , तस्य  
+तस्य  
+तस्य अपि  
+अपि  
+पूर्वपूर्वावस्थापेक्षया  
+पूर्वपूर्वावस्थापेक्षया परमात्मत्वात्  
+परमात्मत्वात्  
+परमात्मत्वात् । आत्मा  
+आत्मा  
+आत्मा परं  
+परं  
+परं समाहित  
+समाहित  
+समाहित इति  
+इति  
+इति वा  
+वा  
+वा अन्वय  
+अन्वय  
+अन्वय: : : : ।  
+
+For one who is
+
+For one who is जितात्मन  
+जितात्मन  
+जितात्मन: meaning has a mind which  
+
+: meaning has a mind which : meaning has a mind which is won over in respect of heat or cold or is won over in respect of heat or cold or honour or dishonor etc. and has a mind which is undisturbed and so at peace, for such a person, the Self will be well established in the mind. The individual Self who is in his essential nature is called as
+
+nature is called as परमात्मा  
+परमात्मा  
+परमात्मा here. That is because such a Self only is the object under  
+
+here. That is because such a Self only is the object under consideration in this context. He is also said to be
+
+consideration in this context. He is also said to be परमात्मा  
+परमात्मा  
+परमात्मा compared to the earlier states which  
+
+compared to the earlier states which he passes through. Or,
+
+he passes through. Or, परमात्मा  
+परमात्मा  
+परमात्मा समाहित  
+समाहित  
+समाहित: can also be taken as  
+
+: can also be taken as
+
+: can also be taken as आत्मा  
+आत्मा  
+आत्मा परं  
+परं  
+परं समाहित  
+समाहित  
+समाहित: meaning the Self  
+
+: meaning the Self is abundantly present or felt.
+
+After teaching about the state where Yoga is well established and the means to climb the tower of Yoga, the practical way of yoga is going to be told and in that starting state is taught here.
+
+शीतोष्णसुखदुःखेषु मानावमानयोः च जितात्मनः - जितमनसः, विकाररहितमनसः; - In the sloka, शीतोष्णसुखदु:खेषु  
+तथा मानावमानयो: has अन्वय with जितात्मन: and not with समाहित:. How can one win over the mind  
+while experiencing the heat and cold etc is told in Bhashya as विकाररहितमनस: - ‘not having a  
+
+mind which is prone to distractions or disturbances’. The disturbances are things such as excessive joy or anxiety and so on.
+
+Page 12 of 78
+
+[[P13]] प्रशान्तस्य मनसि – The word प्रशान्तस्य indicates cessation of all activities of external sense organs.  
+
+That is because cessation of the disturbances of the mind is already told and so here external sense organs are meant.
+
+परमात्मा समाहितः सम्यगाहितः – The mind becomes capable of experiencing the vivid perception of  
+the Self is the meaning of समाहित:. स्  
+वरूपेण अवस्थितः प्रत्यगात्मा अत्र परमात्मा इत्युच्यते, तस्य एव प्रकृतत्वात्, तस्य अपि पूर्वपूर्वावस्थापेक्षया  
+परमात्मत्वात् - In the context of Individual Self, the word परमात्मा is explained as स्वरूपेण अवस्थित:  
+प्रत्यगात्मा अत्र परमात्मा इत्युच्यते. The word अत्र indicates the contextual significance. Even then if one  
+gets a doubt how can Jivatma can be called Paramatma, it is clarified as पूर्वपूर्वावस्थापेक्षया – he  
+
+keeps attaining improved states progressively and so he can be called so. Also, he has similarity to Paramatman in the aspects essential nature which is pure consciousness and also in the state of liberation when he gets rid of the bondage of karmas.
+
+आत्मा परं समाहित इति वा अन्वय: - One more explanation for the word परमात्मा is also indicated in  
+
+Bhashya. The Self is present abundantly in the mind of such a yogi is the meaning.
+</details>

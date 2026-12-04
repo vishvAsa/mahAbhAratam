@@ -129,3 +129,255 @@ Sri Krsna now speaks of the cause which annuls the evil obstructing the starting
 
 'Those who wish for the fulfilment of works, worship the devatas (lower gods) here. In mortal realms, work-born fruit is speedily realized.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P39]] Sloka 12
+
+इदानीं  
+इदानीं प्रासङ्गिकं  
+प्रासङ्गिकं  
+प्रासङ्गिकं परिसमाप्य  
+परिसमाप्य  
+परिसमाप्य प्रकृतस्य  
+प्रकृतस्य  
+प्रकृतस्य कर्मयोगस्य  
+कर्मयोगस्य  
+कर्मयोगस्य ज्ञानाकारताप्राकारं  
+ज्ञानाकारताप्राकारं  
+ज्ञानाकारताप्राकारं वक्तुं  
+वक्तुं  
+वक्तुं तथाविधकर्मयोगाधिकारिणो  
+तथाविधकर्मयोगाधिकारिणो  
+तथाविधकर्मयोगाधिकारिणो दुर्लभत्वम्  
+दुर्लभत्वम्  
+दुर्लभत्वम् आह  
+आह  
+
+–
+
+Now, having completed the topic of HIS manifestations which came as प्रासङ्गिक – now the main  
+
+topic which was started in this chapter namely, how the aspect of knowledge of the Self is embedded in Karmayoga is goin to be taught by first telling about the rarity of such karmayogi’s.
+
+In the अवतारिके of this chapter, Bhashyakarar said this chapter establishes six aspects of  
+Karmayoga. Out of them, after establishing the प्रासङिकविषय, now in order to highlight the nature  
+of karmayoga as being of the form of the knowledge of Self (ज्ञानाकार), six slokas are told as  
+पीठिका or like preamble. Four slokas 12, 13, 14 and 15 are about the अधिकारि and then two  
+slokas 16 and 17, are about the nature of Karmayoga (कर्मयोगस्वरूप).  
+कांक्षन्त  
+कांक्षन्त: : : : कर्मणां  
+कर्मणां  
+कर्मणां सिद्धि  
+सिद्धि  
+सिद्धि यजन्त  
+यजन्त  
+यजन्त इह  
+इह  
+इह देवता  
+देवता  
+देवता: ।  
+क्षिप्रं  
+क्षिप्रं हि  
+हि  
+हि मानुषे  
+मानुषे  
+मानुषे लोके  
+लोके  
+लोके सिद्द्धिर्भवति  
+सिद्द्धिर्भवति  
+सिद्द्धिर्भवति कर्मजा  
+कर्मजा  
+कर्मजा ॥ 12 ॥  
+12 ॥  
+कर्मणां सिद्धिम् The fruits of actions or karmas, इह काङ्क्षन्त: desiring to get here itself देवता: यजन्ते  
+people worship the gods. हि Because मानुषे लोके in this world of people कर्मजा सिद्धि: the fruits  
+arising out of karmas or actions क्षिप्रं भवति are realized very quickly.  
+
+Then why not people take refuge in Lord? The answer is that people get fruits immediately from various gods whom they worship and so desiring such quick fruits, they are all involved in various karmas only.
+
+सर्व  
+सर्व एव  
+एव  
+एव पुरुषाः  
+पुरुषाः  
+पुरुषाः कर्मणां  
+कर्मणां  
+कर्मणां फलं  
+फलं  
+फलं काड्क्षमाणा  
+काड्क्षमाणा  
+काड्क्षमाणा इन्द्रादिदेवतामात्रं  
+इन्द्रादिदेवतामात्रं  
+इन्द्रादिदेवतामात्रं यजन्ते  
+यजन्ते  
+यजन्ते आराधयन्ति  
+आराधयन्ति  
+आराधयन्ति – All persons worship only Gods  
+
+such as Indra and others desiring the fruits of karmas.
+
+न तुतुतुतु कश्चि  
+द्  
+कश्चि  
+द् अनभिसंहितफल  
+अनभिसंहितफल  
+अनभिसंहितफल इन्द्रादिदेवतात्मभूतं  
+इन्द्रादिदेवतात्मभूतं  
+इन्द्रादिदेवतात्मभूतं सर्व  
+सर्व  
+सर्वयज्ञानां  
+यज्ञानां  
+यज्ञानां भोक्तारं  
+भोक्तारं  
+भोक्तारं मां  
+मां  
+मां यजते  
+यजते  
+यजते – Not having desire in the fruits  
+
+of karmas thereof, no one worships ME who is the object of worship of all Yajnas and who is the InnerSelf of gods such as Indra and others.
+
+Page 39 of 105
+
+[[P40]] कुत  
+कुत एतत्  
+एतत्  
+एतत्?  
+
+?
+
+? यतः  
+यतः  
+यतः क्षिप्रम्  
+क्षिप्रम्  
+क्षिप्रम् अस्मिन्  
+अस्मिन्  
+अस्मिन् एव  
+एव  
+एव मानुषे  
+मानुषे  
+मानुषे लोके  
+लोके  
+लोके कर्मजा  
+कर्मजा  
+कर्मजा पुत्रपुत्रपुत्रपुत्र-पशु  
+पशु  
+पशु-अन्नादि  
+अन्नादि  
+अन्नादि-सिद्धिः  
+सिद्धिः  
+सिद्धिः भवति  
+भवति  
+भवति – Why is it so? Because in  
+
+this very world of men, very soon, the fruits of karmas which are of the form of having children, cattle, food and so on are obtained.
+
+मनुष्यलोकशब्दः  
+मनुष्यलोकशब्दः स्वर्गादीनामपिस्  
+वर्गादीनामपिस्  
+वर्गादीनामपि प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः – The word मनुष्यलोक is also indicative of svarga and other  
+
+worlds.
+
+सर्व  
+सर्व एव  
+एव  
+एव हि  
+हि  
+हि लौकिकाः  
+लौकिकाः  
+लौकिकाः पुरुषा  
+पुरुषा  
+पुरुषा अक्षीणानादिकालप्रवृत्तानन्तपापसंचयतया  
+अक्षीणानादिकालप्रवृत्तानन्तपापसंचयतया  
+अक्षीणानादिकालप्रवृत्तानन्तपापसंचयतया अविवेकिनःक्षिप्रफलाकाङ्क्षिणः  
+अविवेकिनःक्षिप्रफलाकाङ्क्षिणः  
+अविवेकिनःक्षिप्रफलाकाङ्क्षिणः, , , , पुत्रपश्वन्नाद्य  
+पुत्रपश्वन्नाद्य  
+पुत्रपश्वन्नाद्य-स्  
+वर्गाद्यर्थतयास्  
+वर्गाद्यर्थतया सर्वाणि  
+सर्वाणि  
+सर्वाणि कर्माणि  
+कर्माणि  
+कर्माणि, , , , इन्द्रादिदेवताराधनमात्राणिकुर्वते  
+इन्द्रादिदेवताराधनमात्राणिकुर्वते  
+इन्द्रादिदेवताराधनमात्राणिकुर्वते; ; ; ; - All persons in these worlds who are  
+
+without any wisdom due to undiminished beginningless immeasurable collection of sins are desirous of quick fruits and so perform all karmas worshipping only gods such as Indra and others wanting to get children, cattle, food, enjoyments in heaven etc.
+
+न तुतुतुतु कश्चि  
+त्  
+कश्चि  
+त् संसारोद्विग्नहृदयो  
+संसारोद्विग्नहृदयो  
+संसारोद्विग्नहृदयो मुमुक्षुः  
+मुमुक्षुः  
+मुमुक्षुः उक्तलक्षणं  
+उक्तलक्षणं  
+उक्तलक्षणं कर्मयोगं  
+कर्मयोगं  
+कर्मयोगं मदाराधनभूतम्  
+मदाराधनभूतम्  
+मदाराधनभूतम् आरभते  
+आरभते  
+आरभते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – And no one is having a  
+
+mind which is stressed out having been caught in this cycle of births-deaths and having desire to get liberated and so start the karmayoga which is as taught earlier and involves worshipping me directly.
+
+सर्व एव पुरुषाः – The word सर्वे includes everyone without exception as the mula sloka says simply  
+काङ्क्षन्त: without any further qualification and सर्वे indicates that even मुमुक्षुs or those desirous of  
+
+liberation were initially wanting only the three other purusharthas – dharma, artha and kaama and then only they have become interested in the fourth purushartha, moksha.
+
+कर्मणां फलं काड्क्षमाणा – The words कर्मणां सिद्धि in mula sloka does not indicate the attainment of the  
+
+nature of karmas but the fruits thereof.
+
+इन्द्रादिदेवतामात्रं यजन्ते आराधयन्ति – The meaning of इह in यजन्त इह is commented as  
+इन्द्रादिदेवतामात्रम्. इह या देवतात्वेन प्रतीयन्ते ता: is to be understood. The word यजन्ते is from the root  
+यज देवपूजायाम् and that is indicated as आराधयन्ति. By this all karmas such as दान, होम etc  
+
+performed having those specific devatas in mind are also included. This is told later here as
+
+सर्वाणि कर्माणि.  
+
+Page 40 of 105
+
+[[P41]] न तु कि  
+द् अनभिसंहितफल – This shows how rare such karmayogis are to find.  
+इन्द्रादिदेवतात्मभूतं सर्वयज्ञानां भोक्तारं मां यजते – What is going to be told later as ‘अहं हि सर्वयज्ञानां भोक्ता च  
+प्रभुरेव च’ (9-24), and ‘भोक्तारं यज्ञतपसाम्’ (5-29).  
+कुत एतत्? – The word हि in क्षिप्रं हि – indicates the reason and that is told by a question. When  
+
+such great fruit of the form of liberation is available why do people go after such meager fruits?
+
+यतः क्षिप्रम् अस्मिन् एव मानुषे लोके कर्मजा पुत्र-पशु-अन्नादि-सिद्धिः भवति – The word क्षिप्रं reminds of वायुर्वै  
+क्षेपिष्ठा देवता: - God Vayu gives fruits very fast. So क्षिप्रम् अस्मिन्नेव मानुषे लोके – very fast and in this  
+
+very world itself fruits are realized and so people are first interested in that only even if it is
+
+meager is the भाव.  
+मनुष्यलोकशब्दः स्वर्गादीनामपि प्रदर्शनार्थः – This indicates this prakarana is about अपवर्गफल.  
+सर्व एव हि लौकिकाः पुरुषा अक्षीणानादिकालप्रवृत्तानन्तपापसंचयतया – The reason for not getting stressed or  
+
+frustrated with short-lived, meager, grief-filled fruits even though unlimited fruit of liberation is
+
+available is given here – अक्षीण-अनादिकालप्रवृत्त-अनन्तपापसंचयतया.  
+अविवेकिनः – Not able to differentiate between what is to be accepted and what is to be rejected –  
+हेय उपादेय विवेक is absent.  
+क्षिप्रफलाकाङ्क्षिणः – Though the fruits are meager, lowly, short-lived, filled with grief and so on they  
+do not see all these and say वरमद्य काक: श्वो मयूरात् – such people.  
+पुत्रपश्वन्नाद्य-स्वर्गाद्यर्थतया सर्वाणि कर्माणि – All karmas includes याग, दान, होम etc.  
+इन्द्रादिदेवताराधनमात्राणिकुर्वते; न तु कश्चि  
+त् संसारोद्विग्नहृदयो मुमुक्षुः उक्तलक्षणं कर्मयोगं मदाराधनभूतम् आरभते  
+इत्यर्थः – If one has to become मुमुक्षु, first one has to be संसारोद्विग्नहृदय: - which is also told as परीक्ष्य  
+लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् – निर्वेद has to set in first. Then one would perform all karmas  
+
+directed at Lord who is the inner-self of all other devatas and thus start karmayoga. Such karmayoga which is already told is nothing but the worship of Bhagavan only. And, people who are aware of this aspect of Bhagavan being the inner-self of all other gods and perform everything keeping this in mind all the time are very very rare. Page 41 of 105
+</details>

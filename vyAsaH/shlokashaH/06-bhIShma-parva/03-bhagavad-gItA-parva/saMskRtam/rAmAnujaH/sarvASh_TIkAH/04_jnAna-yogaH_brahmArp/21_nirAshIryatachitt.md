@@ -123,3 +123,154 @@ He gets the vision of the self by Karma Yoga of this kind itself, and need not r
 
 'Bereft of expectancy, restraining the anxiety (chitta)footnote{Buddhi, ahaṅkāra and chitta are the vṛittis or functions of the mind. Buddhi is adhyavasāya (or determination), ahaṅkāra is abhimāna (attachment or longing), and chitta is chintā (anxiety or anxious thought). If mind is thought, then buddhi, ahaṅkāra, and chitta, are respectively, the determinative, the longing, and the anxious, thoughts, which are certain classes into which thought in general is divided. Buddhi and ahaṅkāra of mind are not to be confused with the buddhi-tatva and ahaṅkāra-tatva of primordial matter. Read also p: 10, of Vivekānanda's Vedānta (1897.)} of mind, and forsaking all possessions (parigraha), whoso does work as if it were a mere bodily function, incurs no evil.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P62]] Sloka 21
+
+पुनः  
+पुनः अपि  
+अपि  
+अपि कर्मणो  
+कर्मणो  
+कर्मणो ज्ञानाकारता  
+ज्ञानाकारता  
+ज्ञानाकारता एव  
+एव  
+एव विशोध्यते  
+विशोध्यते  
+विशोध्यते –  
+
+Again the aspect of karma being of the form of Again the aspect of karma being of the form of knowledge is going to be examined further. knowledge is going to be examined further.
+
+The aspect of knowledge in karma was taught in sloka यस्य सर्वे समारम्भा: (4-19), and the same  
+was explained in त्यक्त्वा कर्मफलासङ्गम् (4-20). Now in the next 3 slokas, that aspect is going to be  
+further researched. So there is no पुनरुक्तिदोष. Because this aspect is most difficult to understand  
+
+and it is told in several places, they are all summarized here and also that it is of utmost importance, it is going to be told further here.
+
+Page 62 of 105
+
+[[P63]] निराशीर्यतचित्तात्मा  
+निराशीर्यतचित्तात्मा त्यक्तसर्व  
+त्यक्तसर्व  
+त्यक्तसर्वपरिग्रहः  
+परिग्रहः  
+परिग्रहः ।  
+शारीरं  
+शारीरं केवलं  
+केवलं  
+केवलं कर्म  
+कर्म  
+कर्म कुर्वन्नाप्नोति  
+कुर्वन्नाप्नोति  
+कुर्वन्नाप्नोति किल्बिषम्  
+किल्बिषम्  
+किल्बिषम् ।।।।।।।। 21 ॥  
+21 ॥  
+निराशी: Being devoid of desire in the fruits of karma यतचित्तात्मा having controlled his chitta and  
+mind त्यक्तसर्वपरिग्रह: having given up all ownership केवलं शारीरं कर्म कुर्वन् though doing karma  
+needed for mere supporting of the body किल्बिषं नाप्नोति such a one does not get the defects  
+
+which bind him.
+
+निराशीः  
+निराशीः निर्गतफलाभिसन्धिः  
+निर्गतफलाभिसन्धिः  
+निर्गतफलाभिसन्धिः, , , , यतचित्तात्मा  
+यतचित्तात्मा  
+यतचित्तात्मा यतचित्तमनाः  
+यतचित्तमनाः  
+यतचित्तमनाः, , , , त्यक्तसर्वपरिग्रहः  
+त्यक्तसर्वपरिग्रहः  
+त्यक्तसर्वपरिग्रहः आत्मैकप्रयोजनतया  
+आत्मैकप्रयोजनतया  
+आत्मैकप्रयोजनतया प्रकृतिप्राकृतवस्तुनि  
+प्रकृतिप्राकृतवस्तुनि  
+ममतारहितो  
+ममतारहितो यावज्जी  
+यावज्जी  
+यावज्जीवंवंवंवं केवलं  
+केवलं  
+केवलं शारीरम्  
+शारीरम्  
+शारीरम् एव  
+एव  
+एव कर्म  
+कर्म  
+कर्म कुर्वन्  
+कुर्वन्  
+कुर्वन् किल्बिषं  
+किल्बिषं  
+किल्बिषं संसारं  
+संसारं  
+संसारं न आप्नोति  
+आप्नोति  
+आप्नोति । ज्ञाननिष्ठाव्य  
+वधानरहित  
+ज्ञाननिष्ठाव्य  
+वधानरहित: : : :  
+केवलकर्मयोगेन  
+केवलकर्मयोगेन एवं  
+एवं  
+एवं रूपेण  
+रूपेण  
+रूपेण आत्मानं  
+आत्मानं  
+आत्मानं पश्यति  
+पश्यति  
+पश्यति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+निराशी: means not having any desire in the fruits of karma. यतचित्तात्मा means one who has  
+controlled चित्त and मनस्. त्यक्तसर्वपरिग्रह: means having an idea of non-posession in matter and  
+
+material things (modifications of matter) as the only benefit he is interested in gaining is the knowledge of the Self. Such a person, though is engaged in karma such as supporting the body
+
+lifelong, he does not get into samsara again. That means without entering into ज्ञाननिष्ठा or  
+ज्ञानयोग in between, he attains the vision of the Self by karmayoga itself. (then he performs  
+
+bhaktiyoga and gets liberation – that is how he does not get into samsara is to be understood).
+
+निराशीः निर्गतफलाभिसन्धिः – The meaning of निराशी: is not giving up every desire such as attaining  
+कर्मपौष्कल्य that is abundance of karmayoga which is to be desired. So it is commented as  
+निर्गतफलाभिसन्धिः – not having desire in fruits of karma which are done.  
+यतचित्तात्मा यतचित्तमनाः, - The word यतचित्तात्मा indicates what is to be controlled and so the  
+
+difference between what is controlled and the controller has to be highlighted. So the meaning
+
+of आत्मा is to be noted here. It means मनस् or mind here. चित्त means a particular state of the  
+mind - अवस्थाविशेष. The same meaning can be seen in SriBhashya (2-4-5) while commenting on  
+the sutra ‘हस्तादयस्तु स्थितेऽतो नैवम्’ where the Brihadaranyaka mantra ‘दशेमे पुरुषे प्राणा: आत्मा एकादश:  
+(बृ. 5-9-4)’ the word आत्मा is given the meaning मनस्. Bhashyakarar comments there – ‘अध्यवसाय-  
+अभिमान-चिन्तावृत्ति-भेदात् मन एव बुद्ध्यहङ्कार-चित्त-शब्दै: व्य  
+पदिश्यते इति एकादशेन्द्रियाणि’. So the meaning  
+is विषयान्तरचिन्तारहितमना: - having a mind which does not think of anything other than the Self. In  
+
+Page 63 of 105
+
+[[P64]] the context of creation – सृष्टिप्रकरणs, the word बुद्धि etc would mean महत् which is the modification  
+of अव्य  
+क्त or मूलप्रकृति. So the meanings of these words are highly contextual is to be noted.  
+त्यक्तसर्वपरिग्रहः आत्मैकप्रयोजनतया प्रकृतिप्राकृतवस्तुनि ममतारहितो – The meaning of सर्वपरिग्रह: includes  
+everything from matter to material things – भोग्य, भोगोपकरण etc. of all types. The samasa for this  
+is सर्वविषय: परिग्रह: सर्वपरिग्रह: - leaving out स्वकीयताभिमान - idea of possession or ownership in  
+
+everything.
+
+यावज्जीवं केवलं शारीरम् एव कर्म कुर्वन् किल्बिषं संसारं न आप्नोति – The word शारीर indicates that it is as  
+long as one has शरीर. So commented as यावज्जीवम् – as long as one lives or lifelong. For a शरीरि  
+the association of things related to शरीर is difficult to give up. Or it can be taken as not having  
+interest in fruits of karma etc which are related to the mind. Or, it can also mean शारीरं केवलं कर्म  
+may also mean only for purposes of supporting the body and not for purposes of स्वर्ग etc. Or it  
+
+can also be taken to indicate the distinction from Jnanayoga. Other commentators have taken the meaning as pertaining to a sanyasi but Bhashyakarar applies it to all.
+
+ज्ञाननिष्ठाव्य  
+वधानरहित: केवलकर्मयोगेन एवं रूपेण आत्मानं पश्यति इत्यर्थः – The meaning of केवलं कर्म is also  
+significant. This does not exclude यज्ञ and such karmas. So the word केवलं is commented as व्य  
+वधानरहित: and केवलं कर्म means ज्ञाननिष्ठाव्य  
+वधानरहित: केवलकर्मयोगेन. This is significant in our  
+
+Bhashya – one can attain the vision of the Self directly by Karmayoga itself without entering into Jnanayoga.
+</details>

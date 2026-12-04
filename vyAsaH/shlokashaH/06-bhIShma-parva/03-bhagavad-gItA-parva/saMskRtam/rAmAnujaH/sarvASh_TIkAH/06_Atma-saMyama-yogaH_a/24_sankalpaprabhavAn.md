@@ -102,3 +102,176 @@ one should think of nothing else, i.e., other than the self. Little by little 'w
 
 'Completely forsaking all will-born desires, well ruling the community of the senses by the mind.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P32]] Sloka 24, 25
+
+सङ्कल्पप्रभवान्कामांस्त्यक्त्वा  
+सङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः  
+सर्वानशेषतः  
+सर्वानशेषतः ।  
+मनसैवेन्द्रियग्रामं  
+मनसैवेन्द्रियग्रामं विनियम्य  
+विनियम्य  
+विनियम्य समन्ततः  
+समन्ततः  
+समन्ततः ।।।।।।।। 24 ॥  
+24 ॥  
+शनैः  
+शनैः शनैरुपरमेद्बुद्ध्या  
+शनैरुपरमेद्बुद्ध्या  
+शनैरुपरमेद्बुद्ध्या धृतिगृहीतया  
+धृतिगृहीतया  
+धृतिगृहीतया ।  
+आत्मसंस्थं  
+आत्मसंस्थं मनः  
+मनः  
+मनः कृत्वा  
+कृत्वा  
+कृत्वा न किञ्चिदपि  
+किञ्चिदपि  
+किञ्चिदपि चिन्तयेत्  
+चिन्तयेत्  
+चिन्तयेत् ।।।।।।।। 25 ॥  
+25 ॥  
+सङ्कल्पप्रभवान् सर्वान् कामान् All the desires born of willing अशेषत: मनसैव त्यक्त्वा having given up  
+through the mind only इन्द्रियग्रामं the group of sense organs समन्तत: विनियम्य controlling from  
+everyside धृतिगृहीतया बुद्ध्या with the intellect held by firm resolution शनै: शनै: little by little मन:  
+आत्मसंस्थं कृत्वा making the mind concentrate on the Self किञ्चिदपि न चिन्तयेत् one should not think of  
+anything else. स्  
+पर्शजाःस्  
+पर्शजाः सङ्कल्पजाश्च  
+सङ्कल्पजाश्च  
+इति  
+इति  
+इति द्विविधाः  
+द्विविधाः  
+द्विविधाः कामाः  
+कामाः  
+कामाः, , , , स्पर्शजाःस्  
+पर्शजाःस्  
+पर्शजाः शीतोष्णादयः  
+शीतोष्णादयः  
+शीतोष्णादयः, , , , सङ्कल्पजाः  
+सङ्कल्पजाः  
+सङ्कल्पजाः पुत्रक्षेत्रादयः  
+पुत्रक्षेत्रादयः  
+पुत्रक्षेत्रादयः, , , , - The desires are  
+
+The desires are of two types of two types – those born of contact and those born out of one’s own willi those born of contact and those born out of one’s own willi those born of contact and those born out of one’s own willing. Those born of ng. Those born of Page 32 of 78 [[P33]] contact between senses and sense objects are heat, cold etc. Those born of willing are children, land etc.
+
+तत्रतत्रतत्रतत्र सङ्कल्पप्रभवाः  
+सङ्कल्पप्रभवाः  
+सङ्कल्पप्रभवाः स्वरूपेणस्  
+वरूपेणस्  
+वरूपेण एव  
+एव  
+एव त्यक्तुं  
+त्यक्तुं  
+त्यक्तुं शक्याः  
+शक्याः  
+शक्याः, , , , तान्  
+तान्  
+तान् सर्वान्  
+सर्वान्  
+सर्वान् मनसा  
+मनसा  
+मनसा एव  
+एव  
+एव तदनन्वयानुसन्धानेन  
+तदनन्वयानुसन्धानेन  
+तदनन्वयानुसन्धानेन त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा - Of these, the  
+
+Of these, the desires that ar desires that are born of one’s own willing are possible of giving up by their own nature. One e born of one’s own willing are possible of giving up by their own nature. One should relinquish such desires in mind with the constant thinking that there is no relation between them and one’s own Self
+
+between them and one’s own Self स्  
+पर्शजेषुस्  
+पर्शजेषु अवर्जनीयेषु  
+अवर्जनीयेषु  
+अवर्जनीयेषु तन्निमित्तहर्षोद्वेगौ  
+तन्निमित्तहर्षोद्वेगौ  
+तन्निमित्तहर्षोद्वेगौ त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा समन्ततः  
+समन्ततः  
+समन्ततः सर्वस्माद्  
+सर्वस्माद्  
+सर्वस्माद् विषयात्  
+विषयात्  
+विषयात् सर्वम्  
+सर्वम्  
+सर्वम् इन्द्रियग्रामं  
+इन्द्रियग्रामं  
+इन्द्रियग्रामं विनियम्य  
+विनियम्य  
+विनियम्य – and then  
+
+and then with respect to the desires which are not possible of giving up such as heat, cold etc caused from external sense objects, one should give up their effects such as joy or anxiety result from external sense objects, one should give up their effects such as joy or anxiety resulting ing from such contact and controlling the entire group of senses from all sense objects and
+
+शनैः  
+शनैः शनैः  
+शनैः  
+शनैः धृतिगृहीतया  
+धृतिगृहीतया  
+धृतिगृहीतया - विवेकविषयया  
+विवेकविषयया  
+विवेकविषयया बुद्ध्या  
+बुद्ध्या  
+बुद्ध्या सर्वस्माद्  
+सर्वस्माद्  
+सर्वस्माद् आत्मव्य  
+तिरिक्ताद्  
+आत्मव्य  
+तिरिक्ताद् उपरम्य  
+उपरम्य  
+उपरम्य आत्मसंस्थं  
+आत्मसंस्थं  
+आत्मसंस्थं मनः  
+मनः  
+मनः कृत्वा  
+कृत्वा  
+कृत्वा न किञ्चिद्  
+किञ्चिद्  
+अपि  
+अपि चिन्तयेत्  
+चिन्तयेत्  
+चिन्तयेत् - little by little with the intellec  
+
+little by little with the intellec little by little with the intellect equipped with the discriminatory knowledge and t equipped with the discriminatory knowledge and having firm resolution, kepping the mind away from all sense objects which different from the Self, one should fix the mind in the contemplation of the Self and stay without thinking of anything else.
+
+What was told in several places earlier about renouncing the idea of ownership etc is told here in summary for easy grasping.
+
+By सङ्कल्पप्रभवान् कामान् त्यक्त्वा सर्वान् itself it is clear that all desires due to ones willing is to be  
+given up. That being the case, what is the need to say again अशेषत:? – this indicates that there  
+are certain things which are impossible of giving up fully. And the word अशेषत: is to be taken  
+along with कामान् त्यक्त्वा as it does not apply to next part of the sloka. So even though there is no  
+च there, the anvaya has to be सङ्कल्पप्रभवान् सर्वान् कामान् त्यक्त्वा and अशेषत: कामान् त्यक्त्वा.  
+Because it is told with the attribute as सङ्कल्पप्रभवान्, it is understood that it also includes desires  
+that are not सङ्कल्पप्रभवा:. So in the Bhashya it is divided into स्पर्शजा: and सङ्कल्पजा:.  
+The word मनसैव which is found in the middle of the sloka is applicable to the first part as well as  
+second part of the sloka according to काकाक्षिन्याय. So Bhashya is तान् सर्वान् मनसैव त्यक्त्वा. The  
+
+Page 33 of 78 [[P34]] involvement of mind while relinquishing desires is contemplating that they are not related to the Self. Reflecting that sons and others are all related to the body which has come due to Karma
+
+and so are not related to आत्मस्वरूप or the nature of the Self. स्  
+पर्शजाः सङ्कल्पजाश्च  
+इति द्विविधाः कामाः, स्पर्शजाः शीतोष्णादयः, सङ्कल्पजाः पुत्रक्षेत्रादयः, तत्र सङ्कल्पप्रभवाः स्  
+वरूपेण एव त्यक्तुं शक्याः, तान् सर्वान् मनसा एव तदनन्वयानुसन्धानेन त्यक्त्वा स्  
+पर्शजेषु अवर्जनीयेषु तन्निमित्तहर्षोद्वेगौ त्यक्त्वा समन्ततः सर्वस्माद् विषयात् सर्वम् इन्द्रियग्रामं विनियम्य शनैः शनैः –  
+What was told earlier as न प्रहृष्येत् प्रियं प्राप्य (गी.5-20) is reminded as स्पर्शजेषु अवर्जनीयेषु  
+तन्निमित्तहर्षोद्वेगौ त्यक्त्वा.  
+धृतिगृहीतया - विवेकविषयया बुद्ध्या – धृति means being steady so that what was started does not  
+
+diminish or deteriorate. That is caused by intellect endowed with discriminatory knowledge.
+
+सर्वस्माद् आत्मव्य  
+तिरिक्ताद् उपरम्य – The word उपरमेत् is interpreted as उपरम्य to show it is an  
+accessory. Eliminating mental effort in order to gain external gain is the meaning of उपरम्य.  
+आत्मसंस्थं मनः कृत्वा न किञ्चिद् अपि चिन्तयेत् – Not thinking about anything else includes anything  
+अनुकूल, प्रतिकूल, उदासीन which is opposed to Self. Some things may be favourable, some  
+
+unfavourable and towards some one may be indifferent – all these with respect to anything other than the Self is not to be even thought of is the meaning.
+</details>

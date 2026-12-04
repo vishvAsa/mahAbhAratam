@@ -52,3 +52,76 @@ Only the fortunate Ksatriyas, i.e., the meritorious ones, gian such a war as thi
 
 ‘Fortunate Kshatriyas, Pārtha! meet with such an unsolicited war, leading unhindered to the door of Svarga.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P18]] Sloka 32
+
+यदृच्छया  
+चोपप  
+चोपपन्नं  
+स्वर्गद्वारमपावृतम्स्  
+वर्गद्वारमपावृतम्स्  
+वर्गद्वारमपावृतम् ।  
+सुखिन  
+: क्षत्रिया  
+: पाथ  
+पार्थ  
+लभन्ते  
+युद्धमीदृशम्  
+॥ 32 ॥  
+पार्थ Hey Arjuna, यदृच्छया उपपन्नं that which has come by itself without any  
+effort स्वर्गद्वारम् अपावृतम् and which has the doors of svarga opened for it  
+
+Page 18 of 57
+
+[[P19]] ईदृशं युद्धं such this dharmayuddha सुखिन: क्षत्रिया: लभन्ते kshatriyas who have  
+
+done good deeds do get.
+
+अयत्नोपनतम्  
+इदं  
+निरतिशयसुखोपायभूतं  
+निर्विᲩम्  
+ईदृशं  
+युद्धं  
+सुखिनः  
+पुण्यवन्तः  
+क्षत्रिया  
+लभन्ते  
+।  
+Again, Krishna is removing the अधर्मभ्रम of Arjuna in the war though it  
+
+involves killing etc. by praising such a dharmayuddha.
+
+अयत्नोपनतम्  
+इदं  
+– It is not अहेतुक that is meant by यदृच्छया but what is meant is  
+
+that such an opportunity has come due to some great good deed done earlier which is giving fruit now and hence now it has come without any effort.
+
+निरतिशयसुखोपायभूतं  
+– The word स्वर्ग means that which has unparalleled pleasures  
+as told in ‘यस्मिन्नोष्णं न शीतम्’, ‘दु:खेन यन्न संभिन्नं न च ग्रस्तमनन्तरम् । अभिलाषोपनीतं यत्  
+तत्सुखं स्व: पदास्पदम्’ ॥ - that place which does not get destroyed, where  
+there is neither too much heat nor cold, which does not have दु:ख and  
+
+does not get destroyed and where all wishes are fulfilled, such a
+
+place where such pleasures are experienced’ as told in शाबरभाष्य. The  
+nature of धर्मs is that they are the means for one to get such  
+निरतिशयसुखविशेष – unparalleled joyous experiences. सुखिन: means  
+निर्विᲩम्  
+– अपावृतम् means without any hindrances and bhashya says निर्विᲩम्.  
+ईदृशं  
+युद्धं  
+सुखिनः  
+पुण्यवन्तः  
+क्षत्रिया  
+लभन्ते  
+– सुखिन: means पुण्यवन्त: in bhashya. Just सुख  
+cannot get one such an opportunity for dharmayuddha but पुण्य and hence  
+bhashya says सुख means सुखसाधन – that which gets सुख and that is पुण्य. Or  
+it may also mean one who is eligible for such सुख and that also implies  
+पुण्यवन्त: only.
+</details>

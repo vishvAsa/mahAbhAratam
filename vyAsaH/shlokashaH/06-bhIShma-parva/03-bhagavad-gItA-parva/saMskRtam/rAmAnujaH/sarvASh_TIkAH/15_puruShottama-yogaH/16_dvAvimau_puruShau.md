@@ -104,3 +104,526 @@ Here also the designation of the term in singular (as expressing a generic class
 
 'Twofold are the souls in the world, the Kshara and the Akshara; the Kshara is the sum of all (bound) beings, Akshara is the Constant.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P38]] Sloka 15.16
+
+अतः  
+अतः मत्त  
+मत्त  
+मत्त एव  
+एव  
+एव सर्ववेदानां  
+सर्ववेदानां  
+सर्ववेदानां सारभूतम्  
+सारभूतम्  
+सारभूतम् अर्थं  
+अर्थं  
+अर्थं शृणु  
+शृणु  
+शृणु –  
+
+For that reason, listen to the quintessence of all Vedas from ME only Bhagavan says. That is the
+
+the पुरुषोत्तमयाथात्म्यप्रतिपादन  
+पुरुषोत्तमयाथात्म्यप्रतिपादन  
+पुरुषोत्तमयाथात्म्यप्रतिपादन which is going to be done now. That is the essence of all Vedas.  
+
+which is going to be done now. That is the essence of all Vedas. What is the primary teaching of all Vedas is being told.
+
+Bhaga Bhagavan said van said
+
+van said वेदैः  
+वेदैः  
+वेदैः च सर्वैः  
+सर्वैः  
+सर्वैः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वेद्यः  
+वेद्यः  
+वेद्यः HE is only known from all Vedas and how is HE known is  
+
+HE is only known from all Vedas and how is HE known is going to be told now.
+
+In Vedartha Sangraha, Bhashyakarar starts
+
+In Vedartha Sangraha, Bhashyakarar starts उपसंहार  
+उपसंहार  
+उपसंहार – conclusion in the end as follows:  
+
+conclusion in the end as follows: www.sadgopan.org Page 38 of 52
+
+[[P39]] एवम्  
+एवम् इतिहासपुराण  
+इतिहासपुराण  
+इतिहासपुराण-धर्मशास्त्र  
+धर्मशास्त्र  
+धर्मशास्त्र-उपबृह्मित  
+उपबृह्मित  
+उपबृह्मित-साङ्गवेद  
+साङ्गवेद  
+साङ्गवेद वेद्यवेद्यवेद्यवेद्य: परब्रह्मभूतो  
+परब्रह्मभूतो  
+परब्रह्मभूतो नारायण  
+नारायण  
+नारायण:,  
+
+:,
+
+:, निखिलहेयप्रत्यनीक  
+निखिलहेयप्रत्यनीक  
+निखिलहेयप्रत्यनीक:,  
+
+:,
+
+:, सकलेतर  
+सकलेतर  
+विलक्षण  
+विलक्षण:,  
+
+:,
+
+:, अपरिच्छिन्नज्ञानानन्दैकस्वरूप  
+अपरिच्छिन्नज्ञानानन्दैकस्वरूप  
+अपरिच्छिन्नज्ञानानन्दैकस्वरूप:,  
+
+:,
+
+:, स्वाभाविकानवधिकस्  
+वाभाविकानवधिकस्  
+वाभाविकानवधिक-अतिशय  
+अतिशय  
+अतिशय-असंख्येय  
+असंख्येय  
+असंख्येय कल्याणगुणगणाकर  
+कल्याणगुणगणाकर  
+कल्याणगुणगणाकर:,  
+
+:,
+
+:, स्  
+वसङ्कल्पानुविधायिस्  
+वसङ्कल्पानुविधायि स्वरूपस्थितिप्रवृत्तिभेदस्  
+वरूपस्थितिप्रवृत्तिभेदस्  
+वरूपस्थितिप्रवृत्तिभेद चिदचिद्वस्तुजात  
+चिदचिद्वस्तुजात  
+चिदचिद्वस्तुजात:,  
+
+:,
+
+:, अपरिच्छेद्यस्  
+वरूपस्वभाव  
+अपरिच्छेद्यस्  
+वरूपस्वभाव अनन्तमहाविभूति  
+अनन्तमहाविभूति  
+अनन्तमहाविभूति: : : : नानाविध  
+नानाविध  
+नानाविध-  
+अनन्त  
+अनन्त-चेतनाचेतनात्मकप्रपञ्च  
+चेतनाचेतनात्मकप्रपञ्च  
+चेतनाचेतनात्मकप्रपञ्च-लीलोपकरण  
+लीलोपकरण  
+लीलोपकरण: : : : इति  
+इति  
+इति प्रतिपादितम्  
+प्रतिपादितम्  
+प्रतिपादितम् ।  
+
+Vedartha Sangraha is the collection of most essential teachings of all Vedas and after establishing all the things that one should know, Bhashyakarar concludes thus
+
+establishing all the things that one should know, Bhashyakarar concludes thus एवम्  
+एवम्  
+एवम्…  
+
+… … That is That is being taught here directl being taught here directly by Bhagavan.
+
+y by Bhagavan.
+
+द्वाविमौ  
+द्वाविमौ पुरुषौ  
+पुरुषौ  
+पुरुषौ लोके  
+लोके  
+लोके क्षरश्च  
+ाक्षर  
+क्षरश्च  
+ाक्षर एव  
+एव  
+एव च ।  
+क्षरः  
+क्षरः सर्वाणि  
+सर्वाणि  
+सर्वाणि भूतानि  
+भूतानि  
+भूतानि कूटस्थोऽक्षर  
+कूटस्थोऽक्षर  
+कूटस्थोऽक्षर उच्यते  
+उच्यते  
+उच्यते ।।।।।।।। 16 ॥  
+16 ॥  
+इमौ पुरुषौ There purushas लोके as per the validity of shastras द्वौ are of two types. क्षरश्च  
+
+One is the
+
+bound Self called as Kshara अक्षर एव च and the other is the liberated Self known as Akshara. क्षर:  
+Those who are denoted by the word Kshara सर्वाणि भूतानि are all the bound embodied selves.  
+कूटस्थ: One who is without birth, old age or death and stays in his own true nature अक्षर उच्यते is  
+
+known as Akshara.
+
+क्षरः  
+क्षरः च अक्षर  
+अक्षर  
+अक्षरश्चे  
+तिश्चे  
+ति द्वौ  
+द्वौ  
+द्वौ इमौ  
+इमौ  
+इमौ पुरुषौ  
+पुरुषौ  
+पुरुषौ लोके  
+लोके  
+लोके प्रथितौ  
+प्रथितौ  
+प्रथितौ । तत्रतत्रतत्रतत्र क्षरशब्दनिर्दिष्टः  
+क्षरशब्दनिर्दिष्टः  
+क्षरशब्दनिर्दिष्टः पुरुषो  
+पुरुषो  
+पुरुषो जीवशब्दाभिलपनीय  
+जीवशब्दाभिलपनीय  
+जीवशब्दाभिलपनीय – ब्रह्मादिस्तम्बपर्यन्तब्र  
+ह्मादिस्तम्बपर्यन्तब्र  
+ह्मादिस्तम्बपर्यन्त  
+क्षरणस्वभा  
+क्षरणस्वभाव-अचित्संसृष्ट  
+चित्संसृष्ट  
+चित्संसृष्ट-सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि । अत्रअत्रअत्रअत्र अचित्सङ्गरूपैकोपाधिना  
+अचित्सङ्गरूपैकोपाधिना  
+अचित्सङ्गरूपैकोपाधिना पुरुष  
+पुरुष  
+पुरुष इति  
+इति  
+इति एकत्वनिर्देशः  
+एकत्वनिर्देशः  
+एकत्वनिर्देशः । अक्षरशब्दनिर्दिष्टः  
+अक्षरशब्दनिर्दिष्टः  
+कूटस्थः  
+कूटस्थः, , , , अचित्सं  
+अचित्सं  
+अचित्संसर्गवियुक्तः  
+सर्गवियुक्तः  
+सर्गवियुक्तः, , , , स्वेनस्  
+वेनस्  
+वेन रूपेण  
+रूपेण  
+रूपेण अवस्थितो  
+अवस्थितो  
+अवस्थितो मुक्तात्मा  
+मुक्तात्मा  
+मुक्तात्मा । स तुतुतुतु अचित्संसर्गाभावा  
+अचित्संसर्गाभावा  
+अचित्संसर्गाभावात्त्त्त् अचित्परिणाम  
+अचित्परिणाम  
+अचित्परिणाम विशेष  
+विशेष  
+विशेष ब्रह्मादिदेहब्र  
+ह्मादिदेहब्र  
+ह्मादिदेह  
+असाधारणो  
+साधारणो  
+साधारणो न भवति  
+भवति  
+भवति इति  
+इति  
+इति कूटस्थ  
+कूटस्थ  
+कूटस्थ इति  
+इति  
+इति उच्यते  
+उच्यते  
+उच्यते । अत्रअत्रअत्रअत्र अपि  
+अपि  
+अपि एकत्वनिर्देशः  
+एकत्वनिर्देशः  
+एकत्वनिर्देशः अचिद्वियोगरूपैकोपाधिना  
+अचिद्वियोगरूपैकोपाधिना  
+अचिद्वियोगरूपैकोपाधिना अभिहितः  
+अभिहितः  
+अभिहितः । न हि  
+हि  
+हि इतः  
+इतः  
+पूर्वम्  
+पूर्वम् अनादौ  
+अनादौ  
+अनादौ काले  
+काले  
+काले मुक्त  
+मुक्त  
+मुक्त एक  
+एक  
+एक एव  
+एव  
+एव । यथा  
+यथा  
+यथा उक्तम्  
+उक्तम्  
+उक्तम् - 'बहवो  
+बहवो  
+बहवो ज्ञानतपसा  
+ज्ञानतपसा  
+ज्ञानतपसा पूता  
+पूता  
+पूता मद्भावमागताः  
+मद्भावमागताः  
+मद्भावमागताः ।।।।।।।।' (4  
+
+' (4 ' (4-10) ' 10) '
+
+10) 'मम  
+मम  
+मम साधर्म्यमागताः  
+साधर्म्यमागताः  
+साधर्म्यमागताः ।  
+सर्गेऽपि  
+सर्गेऽपि नोपजायन्ते  
+नोपजायन्ते  
+नोपजायन्ते प्रलये  
+प्रलये  
+प्रलये न व्य  
+थन्तिव्य  
+थन्ति च ।।।।।।।।' (14  
+
+' (14 ' (14-2)
+
+2)
+
+2) इति  
+इति  
+इति ।  
+क्षरः  
+क्षरः च अक्षरश्चे  
+ति  
+अक्षरश्चे  
+ति द्वौ  
+द्वौ  
+द्वौ इमौ  
+इमौ  
+इमौ पुरुषौ  
+पुरुषौ  
+पुरुषौ लोके  
+लोके  
+लोके प्रथितौ  
+प्रथितौ  
+प्रथितौ – Two types of sentients known as Kshara and Akshara  
+
+Two types of sentients known as Kshara and Akshara are well known according to Sha are well known according to Shastras.
+
+stras.
+
+तत्रतत्रतत्रतत्र क्षरशब्दनिर्दिष्टः  
+क्षरशब्दनिर्दिष्टः  
+क्षरशब्दनिर्दिष्टः पुरुषो  
+पुरुषो  
+पुरुषो जीवशब्दाभिलपनीय  
+जीवशब्दाभिलपनीय  
+जीवशब्दाभिलपनीय – Of them, the Purusha denoted by the word Kshara is  
+
+Of them, the Purusha denoted by the word Kshara is called by the word Jiva www.sadgopan.org Page 39 of 52
+
+[[P40]] ब्रह्मादिस्तम्बपर्यन्तब्र  
+ह्मादिस्तम्बपर्यन्तब्र  
+ह्मादिस्तम्बपर्यन्त क्षरणस्वभाव  
+क्षरणस्वभाव  
+क्षरणस्वभाव-अचित्संसृष्ट  
+अचित्संसृष्ट  
+अचित्संसृष्ट-सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि – and including all the beings which are associated  
+
+and including all the beings which are associated with matter an with matter and are of the nature of undergoing modification and includes beings all starting with d are of the nature of undergoing modification and includes beings all starting with Chaturmukha brahma and extending till the lowest of insects.
+
+अत्रअत्रअत्रअत्र अचित्सङ्गरूपैकोपाधिना  
+अचित्सङ्गरूपैकोपाधिना  
+अचित्सङ्गरूपैकोपाधिना पुरुष  
+पुरुष  
+पुरुष इति  
+इति  
+इति एकत्वनिर्देशः  
+एकत्वनिर्देशः  
+एकत्वनिर्देशः – फ़्फ़्फ़्फ़्They are being addressed in singular as  
+
+They are being addressed in singular as Purusha because Purusha because they are all associated with one limiting adjunct of the form of association with they are all associated with one limiting adjunct of the form of association with matter.
+
+अक्षरशब्दनिर्दिष्टः  
+अक्षरशब्दनिर्दिष्टः कूटस्थः  
+कूटस्थः  
+कूटस्थः, , , , अचित्संसर्गवियुक्तः  
+अचित्संसर्गवियुक्तः  
+अचित्संसर्गवियुक्तः, , , , स्वेनस्  
+वेनस्  
+वेन रूपेण  
+रूपेण  
+रूपेण अवस्थितो  
+अवस्थितो  
+अवस्थितो मुक्तात्मा  
+मुक्तात्मा  
+मुक्तात्मा – One who is addressed by the  
+
+One who is addressed by the word Akshara is KuTastha: word Akshara is KuTastha: - means being dissociated f means being dissociated f means being dissociated from matter and existing in his own true rom matter and existing in his own true form, who is the liberated Self.
+
+स तुतुतुतु अचित्संसर्गाभावात्  
+अचित्संसर्गाभावात्  
+अचित्संसर्गाभावात् – But he because of not being associated with Matter,  
+
+But he because of not being associated with Matter,
+
+अचित्परिणाम  
+अचित्परिणाम विशेष  
+विशेष  
+विशेष ब्रह्मादिदेहब्र  
+ह्मादिदेहब्र  
+ह्मादिदेह असाधारणो  
+असाधारणो  
+असाधारणो न भवति  
+भवति  
+भवति – does not get unique form such as the body of  
+
+does not get unique form such as the body of Brahma and Brahma and others which are nothing but particular modifications of matter, others which are nothing but particular modifications of matter,
+
+इति  
+इति कूटस्थ  
+कूटस्थ  
+कूटस्थ इति  
+इति  
+इति उच्यते  
+उच्यते  
+उच्यते – And so is known as KuTastha.  
+
+And so is known as KuTastha.
+
+अत्रअत्रअत्रअत्र अपि  
+अपि  
+अपि एकत्वनिर्देशः  
+एकत्वनिर्देशः  
+एकत्वनिर्देशः अचिद्वियोगरूपैकोपाधिना  
+अचिद्वियोगरूपैकोपाधिना  
+अचिद्वियोगरूपैकोपाधिना अभिहितः  
+अभिहितः  
+अभिहितः – Even in the case of Akshara, the use of word  
+
+Even in the case of Akshara, the use of word Purusha in singular is because of th Purusha in singular is because of the one form of being detached from the limiting adjunct of e one form of being detached from the limiting adjunct of matter which is common to all the liberated selves.
+
+न हि  
+हि  
+हि इतः  
+इतः  
+इतः पूर्वम्  
+पूर्वम्  
+पूर्वम् अनादौ  
+अनादौ  
+अनादौ काले  
+काले  
+काले मुक्त  
+मुक्त  
+मुक्त एक  
+एक  
+एक एव  
+एव  
+एव – It is not that only one person was liberated prior to now  
+
+It is not that only one person was liberated prior to now from beginningless time.
+
+यथा  
+यथा उक्तम्  
+उक्तम्  
+उक्तम् - 'बहवो  
+बहवो  
+बहवो ज्ञा  
+ज्ञा  
+ज्ञानतपसा  
+नतपसा  
+नतपसा पूता  
+पूता  
+पूता मद्भावमागताः  
+मद्भावमागताः  
+मद्भावमागताः ।।।।।।।।' (4  
+
+' (4 ' (4-10)
+
+10)
+
+10) – फ़्फ़्फ़्फ़्It was earlier as, ‘Many have attained  
+
+It was earlier as, ‘Many have attained similarity with ME in nature having got purified by the penance of knowledge of my incarnations’,
+
+'मम  
+मम  
+मम साधर्म्यमागताः  
+साधर्म्यमागताः  
+साधर्म्यमागताः । सर्गेऽपि  
+सर्गेऽपि  
+सर्गेऽपि नोपजायन्ते  
+नोपजायन्ते  
+नोपजायन्ते प्रलये  
+प्रलये  
+प्रलये न व्य  
+थन्तिव्य  
+थन्ति च ।।।।।।।।' (14  
+
+' (14 ' (14-2)
+
+2)
+
+2) इति  
+इति  
+इति – ‘Those who have got liberated  
+
+‘Those who have got liberated and attained similarity with ME and attained similarity with ME are not subjected to creation and do not suffer during dissolution’ are not subjected to creation and do not suffer during dissolution’ and such.
+
+लोके – As per the व्यु  
+त्पत्ति, लोक्यते अनेन, the word लोक here denotes प्रमाण – valid testimony such as  
+
+shruti, smruti and others. The meaning ‘in the world’ would not be appropriate in this context www.sadgopan.org Page 40 of 52 [[P41]] because the Muktas or liberated selves are not in this world. And the pramanas meant here are,
+
+‘अजो  
+को जुषमाणोऽनुशेते जहात्येनां भुक्तभोगाम् अजोऽन्य: (ना) and others.  
+तत्र क्षरशब्दनिर्दिष्टः पुरुषो जीवशब्दाभिलपनीय – Atman who is told as पुरुष does not undergo  
+modifications in his essential nature and so the word क्षर is applicable only through body. That is  
+
+explained thus. The bound selves only are called Jivas while the liberated selves are called Atmas only – muktatma.
+
+अत्र अचित्सङ्गरूपैकोपाधिना पुरुष इति एकत्वनिर्देशः – The sloka has the word क्षर: in singular while what  
+is addressed is told in plural as भूतानि. To eliminate any doubts whether the multiplicity of Jivas  
+itself is औपाधिक, bhashya explains it as अचित्सङ्गरूपैकोपाधिना. The selves are several while the  
+
+adjunct is the same – which is of the form of association with matter. If there is no difference in the essential nature of bound selves, then the experience of happiness and grief would be same
+
+for all. But in reality it is not so. So आत्मबहुत्व is real.  
+कूटस्थ: - This word does not denote Paramapurusha though it has a meaning of the source  
+person of a stream of persons - अनेकसन्ततिमूलपुरुष. Because Paramapurusha is separately told in  
+the next sloka as उत्तम: पुरुषस्तु अन्य:. The Kutastha told here is also not Hiranyagarbha because  
+
+he is also a bound self only. The meaning as per bhashya is muktatmas who do not undergo
+
+changes like brahma and others – experiencing happiness or grief arising from देहसम्बन्ध -  
+
+association with body of brahma and such. That means when liberated he will of extraordinary
+
+form of असङ्कुचितज्ञानैकाकार – consciousness that never contracts as told in shruti स्वेन रूपेण  
+अभिनिष्पद्यते (छा. 8-12-2). So the vyutpatti for word कूटस्थ can also be taken as कूटवत् तिष्ठति. So the  
+meaning given here is अचित्संसर्गवियुक्त: for कूटस्थ who is told as अक्षरपुरुष. Here also for the word in  
+
+singular it means all the liberated souls are having the same adjunct of the nature of
+
+अचित्संसर्गवियोग. That is explained with reason also as ‘नहि इत: पूर्वमनादौ काले मुक्त: एक एव’ along  
+
+with Bhagavan’s own words mentioning multiplicity of liberated souls.
+</details>

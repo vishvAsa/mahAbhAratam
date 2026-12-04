@@ -104,3 +104,140 @@ But even this hankering will go away, when one sees that the essential nature of
 
 'From the embodied, who starves (the senses), the sense-pleasures depart, save the craving. Even the craving departs when the Transcendent is seen.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P13]] Sloka 59 Page 13 of 33
+
+[[P14]] इदानीं  
+ज्ञाननिष्ठाया  
+दुष्प्रापतां  
+तत्प्राप्त्युपायं  
+च आह  
+
+–
+
+Now, the fact that ज्ञाननिष्ठा is extremely difficult to attain, and the  
+
+means to attain the same will be told. This shows what is going to be told is different from the previous prakarana. The means to all the
+
+four types of ज्ञाननिष्ठा is meant by this.  
+विषया  
+विनिवर्तन्ते  
+निराहारस्य  
+देहिन  
+: ।  
+रसवज  
+रसवर्जं  
+रसोऽप्यस्य  
+परं  
+दृष्ट्वा  
+निवर्तते  
+॥ 59 ॥  
+निराहारस्य देहिन: For a person who has withdrawn the senses from their  
+objects विषया: his sense-objects रसवर्जं विनिवर्तन्ते will subside fully except  
+his राग in those sense-objects. अस्य रसोऽपि His विषयराग also परं दृष्ट्वा निवर्तते  
+will subside after seeing the atman who is श्रेष्ठ or most joyful compared  
+
+to the sense-objects.
+
+इन्द्रिया  
+इन्द्रियाणाम्  
+णाम्  
+आहा  
+आहारा  
+रारा  
+रा: विषयाः  
+, निराहारस्य  
+विषयेभ्यः  
+प्रत्याहृतेन्द्रियस्य  
+देहिनो  
+विषयाः  
+विनिवर्तमाना  
+रसवज  
+रसवर्जं  
+विनिवर्तन्ते  
+। रसो  
+रागः  
+, विषयरागो  
+न निवर्तते  
+इत्यर्थः  
+। रागः  
+अपि  
+आत्मस्वरूपं  
+विषयेभ्यः  
+परं  
+सुखतरं  
+दृष्ट्वा  
+निवर्तते  
+।  
+The sense-objects are the food to the sense organs. निराहारस्य means the  
+
+sense objects that are got rid of by withdrawing the sense organs will
+
+all go away except रस which is राग or desire. Means the विषयराग will  
+
+still remain, the desire for the objects of senses will still be left
+
+over. That राग also will be got rid of when one sees that the atma  
+
+svarupa is more joyful than the sense objects.
+
+इन्द्रियाणाम्  
+आहा  
+आहारा  
+रारा  
+रा: - Here निराहारा: does not mean भोजननिषेध – complete stoppage  
+of food. It is said in Mokshadharma, ‘दशैतानीन्द्रियोक्तानि द्वाराण्याहारसिद्धये’  
+(मो.238-9) meaning the sense objects are the food for the sense organs.  
+It is also said in 6th chapter here, ‘न चैकान्तमनश्नत:’, ‘युक्ताहारविहारस्य’ (6-  
+16,17) etc. Also in taittiriya narayana, ‘अत्याशनादतीपानात्’ etc is told.  
+So आहार means sense objects of all sense organs and not mere भोजन.  
+विषयाः  
+, निराहारस्य  
+विषयेभ्यः  
+प्रत्याहृतेन्द्रियस्य  
+देहिनो  
+विषयाः  
+विनिवर्तमाना  
+रसवज  
+रसवर्जं  
+विनिवर्तन्ते  
+। रसो  
+रागः  
+
+,
+
+विषयरागो  
+न निवर्तते  
+इत्यर्थः  
+– राग is commented as विषयराग because आत्मगोचरराग is  
+
+needed.
+
+रागः  
+अपि  
+आत्मस्वरूपं  
+विषयेभ्यः  
+परं  
+सुखतरं  
+दृष्ट्वा  
+निवर्तते  
+- Also here परं means विषयेभ्य: परम् as  
+relevant to this context. The विषया: are also सुखरूप but the आत्मस्वरूप is  
+सुखतर - अतिशयेन सुखरूप.  
+
+Page 14 of 33
+
+[[P15]] Without आत्मदर्शन the विषयराग will not subside or cannot be got rid of is  
+
+made clear here.
+
+============== some notes Karmas which were done earlier could have been with desire for fruits. So those fruits will come. One should not have dukha or harsha while enjoying those fruits.
+
+Karmas which one is going to do: If done without desire for fruits, whether nitya, naimittika or kaamya - the fruits will not be connected to him. Fruits may come or may not come. For a karmayogi it is as though its not there as it does not affect him in any way.
+
+Some fruits may come which are not against upasana – अन्नं बहुकुर्वीत –  
+
+upasaka may do an angaopasana for other fruits but it will be used for the purpose of upasane only. Those fruits would be enjoyed without attachment, without happiness or sadness etc.
+</details>

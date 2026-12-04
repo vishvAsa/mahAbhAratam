@@ -220,3 +220,236 @@ When a person free from attachment does the work for the sake of sacrifices etc.
 
 ‘Outside Yajñafootnote{From yaja = deva-pūjāyām = the Sacrifices; or the Formulated holy rites of Divine Worship, daily, occasional &c. Throughout, it is the postulation of the Law of Sacrifice. For praises of Yajña, see 49th and 50th Anuvākas, Tait: Up°: Nārāyaṇam.}-intended work, the world becomes work-bound. With that object, Kaunteya!, do work, void of attachment.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P29]] Sloka 3.9
+
+एवं  
+एवं तर्हि  
+तर्हि  
+तर्हि द्रव्य  
+ार्जनादेःद्रव्य  
+ार्जनादेः कर्मणः  
+कर्मणः  
+कर्मणः अहङ्कारममकारादिसर्वेन्द्रियव्य  
+ाकुलतागर्भत्वेन  
+अहङ्कारममकारादिसर्वेन्द्रियव्य  
+ाकुलतागर्भत्वेन अस्य  
+अस्य  
+अस्य पुरुषस्य  
+पुरुषस्य  
+पुरुषस्य कर्मवासनया  
+कर्मवासनया  
+कर्मवासनया बन्धनं  
+बन्धनं  
+भविष्यति  
+भविष्यति इति  
+इति  
+इति अत्रअत्रअत्रअत्र आह  
+आह  
+आह –  
+
+If so, because the acts of earning material etc are filled with the feelings of selfishness and ownership etc and thus cause the senses to get disturbed, a person would only get bound to the cycle of birth and death due to the reminiscent impressions. If such a doubt arises, the answer is given here:
+
+This reminds that this sloka, यज्ञार्थात्, is to establish the subject matter of the shruti vakyas which  
+ordain certain duties and those which prohibit certain things (कर्मविधिनिषेधयो: विषय व्य  
+वस्थापक:’).  
+The word आदि in द्रव्य  
+ार्जनादे: includes महायज्ञाs, दान, तपस् etc. The word आदि in अहङ्कारममकारादि  
+includes राग, द्वेष, अभिनिवेश etc. Because अहङ्कार, ममकार etc are all different modes of the mind, it  
+is commented as सर्वेन्द्रियव्य  
+ाकुलतागर्भत्वेन.  
+
+Page 29 of 110
+
+[[P30]] अस्य पुरुषस्य – Means even for a मुमुक्षु – one who is desirous of attaining liberation.  
+कर्मवासनया – The reminiscent impression which is old and has not stopped and is getting  
+
+increased by the impressions due to repeated actions being done even now.
+
+बन्धनं भविष्यति – It causes one to get associated with bodies in future and hence becomes the  
+
+cause of putting one in the cycle of birth and death.
+
+यज्ञार्थात्कर्मणोऽन्यत्र  
+यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं  
+लोकोऽयं  
+लोकोऽयं कर्मबन्धनः  
+कर्मबन्धनः  
+कर्मबन्धनः ।  
+तदर्थं  
+तदर्थं कर्म  
+कर्म  
+कर्म कौन्तेय  
+कौन्तेय  
+कौन्तेय मुक्तसङ्गः  
+मुक्तसङ्गः  
+मुक्तसङ्गः समाचर  
+समाचर  
+समाचर ।।।।।।।। 9 ॥  
+9 ॥  
+यज्ञार्थात् कर्मण: अन्यत्र While performing actions done for purposes other than यज्ञ or sacrifice अयं  
+लोक: people of this world कर्मबन्धन: are bound by the effects of those actions. कौन्तेय Hey Arjuna,  
+तदर्थं for the purpose of यज्ञ, कर्म मुक्तसङ्ग: समाचर you perform actions without any attachment.  
+
+Hey Arjuna, being of this world are getting bound to the cycle of birth and death on account of karmas performed for purposes other than Yajna or worship of the Lord. So, you perform actions without any attachment to fruits and only for the purpose of worship of the Lord.
+
+यज्ञादिशास्त्रीयकर्मशेषभूताद्  
+यज्ञादिशास्त्रीयकर्मशेषभूताद् द्रव्य  
+ार्जनादेःद्रव्य  
+ार्जनादेः कर्मणः  
+कर्मणः  
+कर्मणः अन्यत्र  
+अन्यत्र  
+अन्यत्र आत्मीयप्रयोजनशेषभूते  
+आत्मीयप्रयोजनशेषभूते  
+आत्मीयप्रयोजनशेषभूते कर्मणि  
+कर्मणि  
+कर्मणि क्रियमाणे  
+क्रियमाणे  
+क्रियमाणे अयं  
+अयं  
+अयं लोकः  
+लोकः  
+लोकः कर्मबन्धनो  
+कर्मबन्धनो  
+भवति  
+भवति । अतः  
+अतः  
+अतः त्वं  
+त्वं  
+त्वं यज्ञार्थं  
+यज्ञार्थं  
+यज्ञार्थं द्रव्य  
+ार्जनादिकंद्रव्य  
+ार्जनादिकं कर्म  
+कर्म  
+कर्म समाचर  
+समाचर  
+समाचर । तत्रतत्रतत्रतत्र आत्मप्रयोजनसाधनतया  
+आत्मप्रयोजनसाधनतया  
+आत्मप्रयोजनसाधनतया यः  
+यः  
+यः सङ्गः  
+सङ्गः  
+सङ्गः तस्मात्  
+तस्मात्  
+तस्मात् सङ्गात्  
+सङ्गात्  
+सङ्गात् मुक्तः  
+मुक्तः  
+समाचर  
+समाचर । एवं  
+एवं  
+एवं मुक्तसङ्गेन  
+मुक्तसङ्गेन  
+मुक्तसङ्गेन यज्ञाद्यर्थतया  
+यज्ञाद्यर्थतया  
+यज्ञाद्यर्थतया कर्मणि  
+कर्मणि  
+कर्मणि क्रियमाणे  
+क्रियमाणे  
+क्रियमाणे यज्ञादिभिः  
+यज्ञादिभिः  
+यज्ञादिभिः कर्म  
+कर्म  
+कर्मभिः  
+भिः  
+भिः आराधितः  
+आराधितः  
+आराधितः परमपुरुषः  
+परमपुरुषः  
+परमपुरुषः अस्य  
+अस्य  
+अनादिकालप्रवृत्तकर्मवासनां  
+अनादिकालप्रवृत्तकर्मवासनां उच्छिद्य  
+च्छिद्य  
+च्छिद्य अव्य  
+ाकुलात्मावलोकनं  
+अव्य  
+ाकुलात्मावलोकनं ददाति  
+ददाति  
+ददाति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+The material earnings that one does with actions which are meant for selfish needs and are outside of those prescribed as accessories to the sacrifices ordained in the shastras will lead the beings of this world to get bound by the karmas. So, you engage in acts for earling materials etc. only for the purpose of sacrifice. Thus getting rid of the attachment which occurs while using the acts as means to fulfil selfish needs, perform the duties. Thus having got rid of attachment, if
+
+you do your duties only for purposes of sacrifice etc., The Supreme Lord, परमपुरुष who is  
+
+worshipped by those duties such as sacrifice and others, will grant the vision of Individual Self Page 30 of 110 [[P31]] with undisturbed senses to such a person desirous of liberation after destroying the reminiscent impressions which are continuing from beginningless time.
+
+यज्ञादिशास्त्रीयकर्म – The meaning of यज्ञ is given as विष्णु based on the pramana ‘यज्ञो वै विष्णु:’ by  
+
+other commentators. Swamy Deshika observes that it is not against our siddhanta also. Even then, in order to give a meaning which is inline with the usage in the next sloka, Bhashya is
+
+यज्ञादि शास्त्रीय कर्म. It is उपलक्षण to all शास्त्रीयकर्मs and is indicated by आदि. Shruti says ‘तमेतं  
+वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसा अनाशकेन’ etc.  
+शेषभूताद् – The word in mula sloka यज्ञार्थात् is interpreted as शेषभूतात्. Means all actions are meant  
+for sacrifice etc. द्रव्य  
+ार्जनादेः कर्मणः अन्यत्र आत्मीयप्रयोजनशेषभूते कर्मणि क्रियमाणे अयं लोकः कर्मबन्धनो भवति – कर्मैव बन्धनं कर्मणा  
+बन्धनं वा यस्य स: कर्मबन्धन:. It binds one through its reminiscent impressions and not because it is  
+sin to do them. Because the कर्मबन्धन here is addressing karmas which are not ordained or  
+prohibited. That is indicated as कर्मवासनया बन्धनं भविष्यति in Bhashya.  
+लोक: - means संसारिचेतनवर्ग: - all the Individual Selves who are caught in this cycle of birth and  
+
+death.
+
+अतः त्वं यज्ञार्थं द्रव्य  
+ार्जनादिकं कर्म समाचर – Because any karma done for purposes of Yajna etc do not  
+bind one. The word द्रव्य  
+ार्जनादिकं is used in Bhashya to specifically say that a war will lead to  
+
+earning lot of material benefits etc and if all those are earned with the idea that it is only for
+
+purposes of Yajna, it will not bind one. Kalidasa says दुदोह गां स यज्ञाय सस्याय मघवा दिवम् – Dilipa  
+
+milked the earth (meaning earned or accepted all things in this world) for purposes of Yajna and Indra milked the sky (meaning caused rains) for purposes of growing plants.
+
+तत्र आत्मप्रयोजनसाधनतया यः सङ्गः तस्मात् सङ्गात् मुक्तः समाचर – The सङ्गत्याग is told separately  
+
+because if what is earned is to be meant for sacrifice etc, then one should get rid of selfish
+
+attachment in them. The nature of सङ्गत्याग is different from कर्तृत्वत्याग and फलत्याग is shown  
+here. If one asks, प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते, we say, yes it is true. One should not have the  
+
+Page 31 of 110
+
+[[P32]] idea that the karma is going to be the means for getting some fruits (that is प्रयोजनसाधनत्वबुद्धि  
+
+should not be there) but just as one takes care of a friend, if the karma is performed with the idea that by nature it is of the form of worship of the Lord, and that itself is the use, then it is alright.
+
+मुक्तसङ्ग: - In Mula sloka is commented as सङ्गात् मुक्त:. The सङ्ग or attachment leads to bondage  
+
+and hence it is clearly specified.
+
+एवं मुक्तसङ्गेन यज्ञाद्यर्थतया कर्मणि क्रियमाणे यज्ञादिभिः कर्मभिः आराधितः – Here the view of the  
+mimaksakas is refuted. They say that when karmas are performed, अपूर्व is created and through  
+that one gets the fruits because karmas themselves are अचेतन and are short-lived etc. That is  
+refuted here. The shruti स एनं प्रीत: प्रीणाति (यजु.) shows that the devata who is worshipped  
+
+through the karmas gets pleased and through that devata only fruits are obtained. And there is
+
+no pramana to say that अपूर्व only gives fruits. The words कर्मभि: आराधित: indicate हविर्ग्रहण and  
+प्रीति. Mimamsakas say that devas do not have a form – they say विग्रहो हविरादानं युगपत् कर्मसंस्थिति:  
+। तृप्ति: फलप्रदानं (वरप्रदानं) च देवतानां न विद्यते॥ - that one offers हविस् to अग्नि – अग्नये स्वाहा – when so  
+
+many people are performing yajnas and offering havis to agni at the same time, how can a devata with a body be present in all places at the same time? So they do not have a body. They cannot receive havis. Trupti, phalapradatva etc are all not there. Mantra itself is devata and an apurva is created and fruits are obtained through that apurva is their view. This is refuted fully in
+
+देवताधिकरण of Brahmasutras which is part of प्रमिताधिकरण. तदुपर्यपि बादरायण: सम्भवात्’ – sutra  
+establishes that devas also have sharira etc. Here आराधित: indicates that havis offering is done  
+
+and the Lord who is pleased bestows the fruits.
+
+परमपुरुषः – This indicates also that Lord has a Divya Mangala Vigraha as told in shrutis  
+आदित्यवर्णम् etc. and has the powers to be present everywhere and bestow the fruits of all  
+karmas. Here also it will be told later ‘अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च’ – आराध्य and फलप्रद:.  
+अस्य अनादिकालप्रवृत्तकर्मवासनां उच्छिद्य अव्य  
+ाकुलात्मावलोकनं ददाति इत्यर्थः – The word ददाति shows he  
+bestows the fruits and hence the five aspects विग्रह:, हविरादानम्, युगपत् कर्मसंस्थिति:, तृप्ति:, फलप्रदानम्म्  
+
+are all known from these.
+
+Page 32 of 110 [[P33]] Sl
+</details>

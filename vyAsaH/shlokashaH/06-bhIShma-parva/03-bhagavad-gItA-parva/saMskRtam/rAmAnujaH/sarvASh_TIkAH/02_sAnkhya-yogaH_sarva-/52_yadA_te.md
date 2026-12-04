@@ -74,3 +74,166 @@ Sri Krsna now teaches the goal called self-realisation (Yoga) which results from
 
 'When thy understanding well soareth beyond the maze of (world-) bewilderment, then from what has been heard, and what shall be heard (from Me), thou shalt get to indifference (or disgust for saṁsāra).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P2]] Sloka 52
+
+यदा  
+तेतेतेते मोहकलिलं  
+बुद्धिव्य  
+तितरिष्यति  
+।  
+तदा  
+गंतासि  
+निर्वेदं  
+श्रोतव्यस्  
+य  
+श्रुतस्य  
+च ॥ 52 ॥  
+यदा ते बुद्धि: When your mind मोहकलिलं  
+तितरिष्यति crosses over the कालुष्य  
+(quagmire) of the form of मोह(confusion or अविवेक etc), तदा then श्रोतव्यस्  
+य  
+what is to be heard in future श्रुतस्य what is already heard – in the  
+aspect of कर्मफलत्याग – the rejection of the fruits of karma निर्वेदं गन्तासि you  
+
+will get dejected, repent yourself.
+
+निर्वेद – is दु:ख leading to वैराग्य – परीक्ष्य लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् नास्ति  
+अकृत: कृतेन – after experiencing all the fruits of the lokas earned  
+
+through karmas, one should get dejection and know that by mere karma Paramatman cannot be attained. Moha is blocking this nirveda.
+
+मोह – thinking dharma as adharma etc, अनात्मनि आत्म बुद्धिर्या, or अविवेक –  
+dhrutarashtra says जानामि धर्मं न च मे प्रवृत्ति: जानामि अधर्मं न च मे निवृत्ति: अन्येन केनापि  
+बलेन नीत: I am being dragged by पु  
+ामोह. etc He says मु  
+न्तम् अनुमु  
+ामि, –  
+
+these are all moha.
+
+कलिलं – means दुष्टं, कालुष्य, - the दोष for buddhi is doing karma with फलापेक्षे  
+उक्तप्रकारेण  
+कर्मणि  
+वर्तमानस्य  
+तया  
+वृत्त्या  
+निर्धूतकल्मषस्य  
+तेतेतेते बुद्धिः  
+यदा  
+मोहकलिलम्  
+अत्यल्पफलसङ्गहेतुभूतं  
+मोहरूपं  
+कलुषं  
+तितरिष्यतिव्य  
+तितरिष्यति । तदा  
+अस्मत्त  
+इतः  
+पूव  
+पूर्वं  
+त्याज्यतया  
+श्रुतस्य  
+फलादेः  
+इतः  
+प  
+ात्  
+पश्च  
+श्रोतव्यस्  
+य  
+च कृते  
+स्वयम्स्  
+वयम्स्  
+वयम् एव  
+निर्वेदं  
+गन्तासि  
+गमिष्यसि  
+।  
+
+Page 2 of 33
+
+[[P3]] उक्तप्रकारेण  
+कर्मणि  
+वर्तमानस्य  
+तया  
+वृत्त्या  
+निर्धूतकल्मषस्य  
+तेतेतेते बुद्धिः  
+यदा  
+मोहकलिलम्  
+अत्यल्पफलसङ्गहेतुभूतं  
+मोहरूपं  
+कलुषं  
+तितरिष्यतिव्य  
+तितरिष्यति – The प्रकार which was told of हेय and उपादेय विभाग will become  
+clear to you without any yukti or आगम – is told to amuse Arjuna.  
+The मोहतरणहेतु is being told. That which is the cause of overcoming मोह.  
+मोह comes due to सांसारिक कर्म of the form of पुण्य and पाप. And, संसार comes  
+from what ? From karma done with फलाभिसन्धि, कर्तृत्वाभिमान etc. How to  
+overcome that ? That has to be overcome by doing फलाभिसन्धिरहितकर्म. Then  
+
+as the cause will not be present, the effect will also be not present
+
+(कार्याभाव due to कारणाभाव). This is told in ईशावास्य as अविद्यया मृत्युं तीर्त्वा विद्यया  
+अमृतमश्नुते’. अविद्या is वर्णाश्रमविहित-फलाभिसन्धिरहितकर्म and म्रुत्यु is ज्ञानोत्पत्तिविरोधि प्राचीनं  
+कर्म.  
+When you are doing कर्मानुष्ठान as told and with such कर्मानुष्ठान when you get  
+rid of the कल्मष – impurities of mind, of the nature of मोह which comes  
+due to desire in negligible fruits (अत्यल्पफल), you will get nirveda.  
+This मोह, which is the desire in the small and negligible fruits is  
+stopping you from getting निर्वेद. The कालुष्य (impurity) is not different  
+from मोह and hence it is said in bhashya as मोहरूपं कालुष्यम्.  
+तदा  
+अस्मत्त  
+इतः  
+पूव  
+पूर्वं  
+त्याज्यतया  
+श्रुतस्य  
+फलादेः  
+इतः  
+प  
+ात्  
+पश्च  
+श्रोतव्यस्  
+य  
+च कृते  
+स्वयम्स्  
+वयम्स्  
+वयम् एव  
+निर्वेदं  
+गन्तासि  
+गमिष्यसि  
+
+–
+
+Then you will by yourself get disinterested (वैरग्य) in the फल and others  
+
+which was taught by me earlier as to be rejected and which I am going to teach further.
+
+अस्मत्त: means from me who is आप्ततम to you. So it is प्रामाणिक.  
+त्याज्यतया – is for getting निर्वेद. How can उपादेयांश of श्रोतव्यस्  
+य and श्रुतस्य both be  
+निर्वेदहेतु?, because श्रोतव्य  
+is yet to be heard. So the anvaya can be त्याज्यतया  
+श्रुतस्य उपादेयविषयत्वाय श्रोतव्यस्  
+य.  
+And what is this - निर्वेद – realizing that Paramatman cannot be attained  
+
+with the negligible fruits of mere karmas and it will lead only to
+
+more बन्ध, one will think ‘I have wasted so much time’ etc. and this is  
+of the nature of self-ridiculing. It comes when one examines the हेयसङ्ग  
+and उपादेयवैतृष्ण्य – I have only had desire for what is हेय and have not had  
+any desire for what is उपादेय.  
+
+Nammalwar says - Kirpan killen anru ilan muna naaLaal..
+
+Page 3 of 33
+
+[[P4]] स्वयमेव – अस्मद्वाक्यादिनिरपेक्ष: - You will realize by yourself - then there will  
+be no need for me to convince you with युक्ति (logic) or आगम (shruti  
+
+pramana) etc about it.
+</details>

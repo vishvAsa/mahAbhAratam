@@ -44,3 +44,419 @@ with a single fraction of Myself sustaining this whole universe'
 
 Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P19]] Sloka 11.13
+
+तत्रैकस्थं  
+तत्रैकस्थं जगत्कृत्स्नं  
+जगत्कृत्स्नं  
+जगत्कृत्स्नं प्रविभक्तमनेकधा  
+प्रविभक्तमनेकधा  
+प्रविभक्तमनेकधा ।  
+अपश्यद्देवदेवस्य  
+अपश्यद्देवदेवस्य शरीरे  
+शरीरे  
+शरीरे पाण्डवस्तदा  
+पाण्डवस्तदा  
+पाण्डवस्तदा ।।।।।।।। 13 ॥  
+13 ॥  
+तदा At the time, तत्र in that Vishwarupa, देवदेवस्य शरीरे in the body of Paramatman who is the  
+Supreme God of even the Gods अनेकधा प्रविभक्तं कृत्स्नं जगत् the entire universe divided in many  
+many ways एकस्थं पाण्डव: अपश्यत् Arjuna saw existing in one part of Lord’s body.  
+
+Bhashya for this sloks is wonderful and runs like a gadya. What Arjuna saw is being explained by Bhashyakarar and we can see that Bhashyakarar is also seeing. Because the sloka looks very simple but the bhashya shows the wonderful nature of Krishna’s Vishwarupa. Every attribute described here is most enjoyable.
+
+तत्रतत्रतत्रतत्र अनन्तायामविस्तारे  
+अनन्तायामविस्तारे  
+अनन्तायामविस्तारे, , , , अनन्तबाहूदरवक्त्रनेत्रे  
+अनन्तबाहूदरवक्त्रनेत्रे  
+अनन्तबाहूदरवक्त्रनेत्रे, , , , अपरिमिततेजस्के  
+अपरिमिततेजस्के  
+अपरिमिततेजस्के, , , , अपरिमितदिव्य  
+ायुधोपेते  
+अपरिमितदिव्य  
+ायुधोपेते, , , , स्वोचितापरिमितस्  
+वोचितापरिमितस्  
+वोचितापरिमित  
+दिव्य  
+भूषणे  
+भूषणे, , , , दिव्य  
+माल्याम्बरधरे  
+दिव्य  
+माल्याम्बरधरे, , , , दिव्य  
+गन्धानुलेपने  
+दिव्य  
+गन्धानुलेपने, , , , अनन्ताश्च  
+र्यमये  
+अनन्ताश्च  
+र्यमये, , , , देवदेवस्य  
+देवदेवस्य  
+देवदेवस्य दिव्ये  
+दिव्ये  
+शरीरे  
+शरीरे  
+शरीरे अनेकधा  
+अनेकधा  
+अनेकधा प्रविभक्तं  
+प्रविभक्तं  
+प्रविभक्तं – ब्रह्मादिब्र  
+ह्मादिब्र  
+ह्मादि  
+विविध  
+विविध विचित्र  
+विचित्र  
+विचित्र देदेदेदेवतिर्यङ्मनुष्यस्थावरादि  
+वतिर्यङ्मनुष्यस्थावरादि  
+वतिर्यङ्मनुष्यस्थावरादि भोक्तृवर्ग  
+भोक्तृवर्ग  
+भोक्तृवर्ग- पृथिव्य  
+न्तरिक्ष  
+पृथिव्य  
+न्तरिक्ष स्वर्गपातालातलस्  
+वर्गपातालातलस्  
+वर्गपातालातल वितलसुतलादि  
+वितलसुतलादि  
+वितलसुतलादि भोगस्थान  
+भोगस्थान  
+भोगस्थान भोग्य  
+भोग्य  
+भोगोपकरणभेदभिन्नं  
+भोगोपकरणभेदभिन्नं प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं जगत्  
+जगत्  
+जगत्, ', ', ', 'अहं  
+अहं  
+अहं सर्वस्य  
+सर्वस्य  
+सर्वस्य प्रभवो  
+प्रभवो  
+प्रभवो मत्तः  
+मत्तः  
+मत्तः सर्वं  
+सर्वं  
+सर्वं प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते ।' (10  
+
+' (10 ' (10-8) ' 8) '
+
+8) 'हन्त  
+हन्त  
+हन्त तेतेतेते कथयिष्यामि  
+कथयिष्यामि  
+विभूतीरात्मनः  
+विभूतीरात्मनः शुभाः  
+शुभाः  
+शुभाः ।' (10  
+
+' (10 ' (10-19) ' 19) '
+
+19) 'अहमात्मा  
+अहमात्मा  
+अहमात्मा गुडाकेश  
+गुडाकेश  
+गुडाकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।' (10  
+
+' (10 ' (10-20) ' 20) '
+
+20) 'आदित्यानामहं  
+आदित्यानामहं  
+आदित्यानामहं विष्णुः  
+विष्णुः  
+विष्णुः' (10  
+
+' (10 ' (10-21)
+
+21)
+
+इत्यादिना  
+इत्यादिना, ', ', ', 'न तदस्ति  
+तदस्ति  
+तदस्ति विना  
+विना  
+विना यत्स्यान्यान्मया  
+यत्स्यान्यान्मया  
+यत्स्यान्यान्मया भूतं  
+भूतं  
+भूतं चराचरम्।  
+चराचरम्।  
+चराचरम्।' (10  
+
+' (10 ' (10-39) ' 39) '
+
+39) 'विष्टभ्याहमिदं  
+विष्टभ्याहमिदं  
+विष्टभ्याहमिदं कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन स्थितो  
+स्थितो  
+स्थितो जगत्  
+जगत्  
+जगत् ।' (10  
+
+' (10 ' (10- 42)
+
+42) इत्यन्तेन  
+इत्यन्तेन  
+इत्यन्तेन उदितम्  
+उदितम्  
+उदितम्; ; ; ; एकस्थम्  
+एकस्थम्  
+एकस्थम् – एकदेशस्थं  
+एकदेशस्थं  
+एकदेशस्थं, , , , पाण्डवः  
+पाण्डवः  
+पाण्डवः भगवत्प्रसाद  
+भगवत्प्रसाद  
+भगवत्प्रसाद-लब्ध  
+लब्ध  
+लब्ध-तद्दर्शनानुगुण  
+तद्दर्शनानुगुण  
+तद्दर्शनानुगुण दिव्य  
+चक्षुः  
+दिव्य  
+चक्षुः अपश्यत्  
+अपश्यत्  
+अपश्यत् ।  
+तत्रतत्रतत्रतत्र अनन्तायामविस्तारे  
+अनन्तायामविस्तारे  
+अनन्तायामविस्तारे, , , , - In that body of the God of Gods whose length and breadth has no end,  
+
+In that body of the God of Gods whose length and breadth has no end,
+
+अनन्तबाहूदरवक्त्रनेत्रे  
+अनन्तबाहूदरवक्त्रनेत्रे, , , , - having endless arms, stomachs, faces and eyes,  
+
+having endless arms, stomachs, faces and eyes,
+
+having endless arms, stomachs, faces and eyes, अपरिमिततेजस्के  
+अपरिमिततेजस्के  
+अपरिमिततेजस्के, , , , - having  
+
+having immesurable resplend immesurable resplendence, ence,
+
+ence, अपरिमितदिव्य  
+ायुधोपेते  
+अपरिमितदिव्य  
+ायुधोपेते, , , , - equipped with divine weapons,  
+
+equipped with divine weapons,
+
+equipped with divine weapons, स्वोचितापरिमितस्  
+वोचितापरिमितस्  
+वोचितापरिमित  
+दिव्य  
+भूषणे  
+भूषणे, , , , - bedecked with countless divine ornaments most appropriate to itself,  
+
+bedecked with countless divine ornaments most appropriate to itself,
+
+bedecked with countless divine ornaments most appropriate to itself, दिव्य  
+माल्याम्बरधरे  
+दिव्य  
+माल्याम्बरधरे, , , ,  
+
+- adorned with divine garlands and raiments, adorned with divine garlands and raiments,
+
+adorned with divine garlands and raiments, दिव्य  
+गन्धानुलेपने  
+दिव्य  
+गन्धानुलेपने, , , , - fragrant wi  
+
+fragrant wi fragrant with divine perfumes, th divine perfumes,
+
+अनन्ताश्च  
+र्यमये  
+र्यमये, , , , - being full of endless wonders,  
+
+being full of endless wonders,
+
+being full of endless wonders, देवदेवस्य  
+देवदेवस्य  
+देवदेवस्य दिव्ये  
+दिव्ये  
+शरीरे  
+शरीरे – in that divine body of the God  
+
+in that divine body of the God of Gods, Page 19 of 89
+
+[[P20]] अनेकधा  
+अनेकधा प्रविभक्तं  
+प्रविभक्तं  
+प्रविभक्तं – divided in many ways,  
+
+divided in many ways,
+
+divided in many ways, ब्रह्मादिब्र  
+ह्मादिब्र  
+ह्मादि विविध  
+विविध  
+विविध विचित्र  
+विचित्र  
+विचित्र देवतिर्यङ्मनुष्यस्थावरादि  
+देवतिर्यङ्मनुष्यस्थावरादि  
+देवतिर्यङ्मनुष्यस्थावरादि भोक्तृवर्ग  
+भोक्तृवर्ग  
+भोक्तृवर्ग – starting  
+
+starting with Ch with Chaturmukha Brahma and consisting of varied and wonderful group of enjoyers such as aturmukha Brahma and consisting of varied and wonderful group of enjoyers such as Deva, Tiryak, Manushya, Sthavara etc.,
+
+पृथिव्य  
+न्तरिक्ष  
+न्तरिक्ष स्वर्गपातालातलस्  
+वर्गपातालातलस्  
+वर्गपातालातल वितलसुतलादि  
+वितलसुतलादि  
+वितलसुतलादि भोगस्थान  
+भोगस्थान  
+भोगस्थान, , , , भोग्य  
+भोग्य  
+भोग्य भोगोपकरणभेदभिन्नं  
+भोगोपकरणभेदभिन्नं  
+भोगोपकरणभेदभिन्नं – being varied and  
+
+being varied and differentiated into places of experien differentiated into places of experience, objects of experience, means of experience such as ce, objects of experience, means of experience such as Prithivi, Antariksha, Svarga, Paataala, Atala, Vitala, Sutala and others,
+
+Prithivi, Antariksha, Svarga, Paataala, Atala, Vitala, Sutala and others, प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं  
+प्रकृतिपुरुषात्मकं कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं जगत्  
+जगत्  
+जगत्, , , , -  
+
+the entire universe of the form of Prakruti and Purusha, taught starting with '
+
+the entire universe of the form of Prakruti and Purusha, taught starting with 'अहं  
+अहं  
+अहं सर्वस्य  
+सर्वस्य  
+सर्वस्य प्रभवो  
+प्रभवो  
+प्रभवो मत्तः  
+मत्तः  
+सर्वं  
+सर्वं प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते ।' (10  
+
+' (10 ' (10-8), ‘I am the origin of everything and everything is made to function by ME’, ' 8), ‘I am the origin of everything and everything is made to function by ME’, '
+
+8), ‘I am the origin of everything and everything is made to function by ME’, 'हन्त  
+हन्त  
+तेतेतेते कथयिष्यामि  
+कथयिष्यामि  
+कथयिष्यामि विभूतीरात्मनः  
+विभूतीरात्मनः  
+विभूतीरात्मनः शुभाः  
+शुभाः  
+शुभाः ।' (10  
+
+' (10 ' (10-19)
+
+19)
+
+19) – I will teach you my auspicious vibhutis’, ' I will teach you my auspicious vibhutis’, '
+
+I will teach you my auspicious vibhutis’, 'अहमात्मा  
+अहमात्मा  
+गुडाकेश  
+गुडाकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।' (10  
+
+' (10 ' (10-20)
+
+20)
+
+20) – Hey Arjuna, I am the Self and am existing in the heart of all Hey Arjuna, I am the Self and am existing in the heart of all beings’ '
+
+beings’ 'आदित्यानामहं  
+आदित्यानामहं  
+आदित्यानामहं विष्णुः  
+विष्णुः  
+विष्णुः' (10  
+
+' (10 ' (10-21)
+
+21)
+
+21) – I am Vishnu among the twelve Adityas, I am Vishnu among the twelve Adityas,
+
+I am Vishnu among the twelve Adityas, इत्यादिना  
+इत्यादिना  
+इत्यादिना, , , , - and  
+
+and ending with, '
+
+ending with, 'न तदस्ति  
+तदस्ति  
+तदस्ति विना  
+विना  
+विना यत्स्यान्यान्मया  
+यत्स्यान्यान्मया  
+यत्स्यान्यान्मया भूतं  
+भूतं  
+भूतं चराचरम्।  
+चराचरम्।  
+चराचरम्।' (10  
+
+' (10 ' (10-39)
+
+39)
+
+39) – there is no movable or i there is no movable or i there is no movable or immovable mmovable being that does not have ME as the inner Self’, '
+
+being that does not have ME as the inner Self’, 'विष्टभ्याहमिदं  
+विष्टभ्याहमिदं  
+विष्टभ्याहमिदं कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन  
+कृत्स्नमेकांशेन स्थितो  
+स्थितो  
+स्थितो जगत्  
+जगत्  
+जगत् ।' (10  
+
+' (10 ' (10-42)
+
+42)
+
+42) – I I  
+
+exist as one part controlling and ruling over the entire world consisting of the sentient and non exist as one part controlling and ruling over the entire world consisting of the sentient and nonsentients,
+
+sentients, इत्यन्तेन  
+इत्यन्तेन  
+इत्यन्तेन उदितम्  
+उदितम्  
+उदितम्; ; ; ; - एकस्थम्  
+एकस्थम्  
+एकस्थम् – एकदेशस्थं  
+एकदेशस्थं  
+एकदेशस्थं, , , , - as existing in one part of the body,  
+
+as existing in one part of the body,
+
+as existing in one part of the body, पाण्डवः  
+पाण्डवः  
+भगवत्प्रसाद  
+भगवत्प्रसाद-लब्ध  
+लब्ध  
+लब्ध-तद्दर्शनानुगुण  
+तद्दर्शनानुगुण  
+तद्दर्शनानुगुण दिव्य  
+चक्षुः  
+दिव्य  
+चक्षुः अपश्यत्  
+अपश्यत्  
+अपश्यत् – Arjuna beheld having been granted the divine eyes  
+
+Arjuna beheld having been granted the divine eyes by Bhagavan with HIS divine grace.
+</details>

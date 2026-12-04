@@ -115,3 +115,274 @@ Refuge means abode. Live in that Buddhi, is the meaning.
 
 '(Fruit-breeding) works, Dhanañjaya!footnote{An epithet of Arjuna, lit: 'the despiser of wealth.'} are verily far inferior to wisdom-yoga. Seek refuge in wisdom. Poor are the fruit-seeking.'footnote{Cf. Bṛ: Up°: V-8-10, 'aviditvāz smāl-lokāt praiti sa kṛpaṇo' &c.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P53]] Sloka 49
+
+किमर्थम्  
+इदम्  
+असकृद्  
+उच्यते  
+? इत्यत  
+आह  
+But why is this told so many times again and again? It is not पुनरुक्तिदोष  
+but it is one of the षड्विधतात्पर्यलिङ्ग – ‘उपक्रमोपसंहारौ अभ्यासो अपूर्वता फलम् ।  
+अर्थवादोपपत्ती च लिङ्गं तात्पर्यनिर्णये ॥‘ – There are six aspects which decide the  
+gist or तात्पर्य of a प्रकरण and among them अभ्यास is one. Telling about the  
+
+subject matter again and again is also an important aspect called
+
+अभ्यास. That is meant here. It is this चित्तसमाधान of the form of साम्यानुसन्धान  
+
+and it will be praised later.
+
+दूरेण  
+वरंह्य  
+वरं कम  
+कर्म  
+बुद्धियोगाद्धनञ्जय  
+।  
+बुद्धौ  
+शरणमन्वि  
+शरणमन्विच्छ  
+च्छ  
+कृपणा  
+: फलहेतव  
+: ॥ 49 ॥  
+धनञ्जय Hey Arjuna, बुद्धियोगात् – compared to बुद्धियोग of the nature of  
+चित्तसमाधान, कर्म the काम्यकर्म is, दूरेण हि अवरम् very lowly (अत्यन्त निकृष्ट). बुद्धौ In  
+that बुद्धि which has equanimity of mind, शरणम् अन्विच्छ reside or take  
+refuge. फलहेतव: Those who desire for fruits कृपणा: are दीनs, संसारिs.  
+किमर्थम्  
+इदम्  
+असकृद्  
+उच्यते  
+? इत्यत  
+आह  
+-यः  
+अयं  
+प्रधानफलत्यागविषयः  
+अवान्तरफलसिद्ध्यसिद्ध्योः  
+समत्वविषयश्च  
+बुद्धियोगः  
+तद्युक्तात्  
+कर्मणः  
+इतरत्  
+कम  
+कर्म  
+दूरेण  
+अवरम्  
+। महद्  
+एतद्  
+द्वयोः  
+योः  
+उत्कर्षापकर्षरूपं  
+वैरूप्यम्  
+-उक्तबुद्धियोगयुक्तं  
+कम  
+कर्म  
+निखिलं  
+सांसारिकं  
+दुःखं  
+विनिवर्त्य  
+परमपुरुषार्थलक्षणं  
+च मोक्षं  
+प्रापयति  
+; इतरत्  
+अपरिमितदुःखस्वरूपं  
+संसारम्  
+इति  
+अतः  
+
+Page 53 of 57
+
+[[P54]] कर्मणि  
+क्रियमाणे  
+उक्तायां  
+बुद्धौ  
+शरणम्  
+अन्विच्छ  
+। शरणं  
+वासस्थानम्  
+; तस्याम्  
+एव  
+बुद्धौ  
+वर्तस्व  
+इत्यर्थः  
+। कृपणाः  
+फलहेतवः  
+फलसङ्गादिना  
+कम  
+कर्म  
+कुर्वाणाः  
+कृपणाः  
+संसारिणो  
+भवेयुः  
+। 49 ।  
+यः  
+अयं  
+प्रधानफलत्यागविषयः  
+अवान्तरफलसिद्ध्यसिद्ध्योः  
+समत्वविषयश्च  
+बुद्धियोगः  
+
+– The meaning of
+
+बुद्धियोग as qualified in this प्रकरण is being told. And not कर्ममात्रनिन्दा.  
+तद्युक्तात्  
+कर्मणः  
+इतरत्  
+कम  
+कर्म  
+दूरेण  
+अवरम्  
+– The word बुद्धियोगात् is explained as तद्युक्तात् कर्मण:  
+meaning बुद्धियोगात् युक्तात् कर्मण: - so it is लाक्षणिक and indicates कर्म which is  
+always having such बुद्धिप्राचुर्य (so it is used in अजहल्लक्षणा) – abundance of  
+mindset is indicated as तद्युक्तात्. इतरत् indicates that other कर्मs which are  
+opposed to the कर्म which is enjoined here and they are being ridiculed  
+
+here.
+
+महद्  
+एतद्  
+द्वयोः  
+उत्कर्षापकर्षरूपं  
+वैरूप्यम्  
+– The implied meaning of दूर and अवर is that  
+
+there is great difference between these two as one being superior and the other lowly. What is the difference is told further.
+
+उक्तबुद्धियोगयुक्तं  
+कम  
+कर्म  
+निखिलं  
+सांसारिकं  
+दुःखं  
+विनिवर्त्य  
+परमपुरुषार्थलक्षणं  
+च मोक्षं  
+प्रापयति  
+; - The word निखिलम्  
+विनिवर्त्य indicates it is different from नीतिमन्त्र-औषध-केवलयाग and such  
+things. All of them can only eliminate दु:खs or give some enjoyments  
+within the upadhi of संसार but cannot get rid of samsara itself. While  
+this kind of karma will lead to परमपुरुषार्थलक्षण मोक्ष – It can eliminate संसार  
+itself. Here the word परम separates it from स्वर्ग and others which can be  
+gained by केवलकर्म – that is without such a बुद्धिविशेष.  
+Here ‘कृपणा: फलहेतव:’ and what is told in next sloka as ‘बुद्धियुक्तो जहातीह’  
+etc. the meaning which is established with श्रुति and स्मृति etc the  
+difference between the two ways of doing कर्म. One will lead to moksha  
+removing all सांसारिक दु:ख while the other will lead to अपरिमित दु:खरूप संसार.  
+That is the वैरूप्य between the two.  
+इतरत्  
+अपरिमितदुःखस्वरूपं  
+संसारम्  
+इति  
+– The word अपरिमित indicates that it is  
+
+immeasurable and so any amount of other karma, for any length of time
+
+cannot eliminate दु:ख fully.  
+अतः  
+कर्मणि  
+क्रियमाणे  
+– The meaning of word हि in mula sloka, दूरेण हि – is अत: for  
+that reason. क्रियमाणे – shows it is not as per सांख्यदर्शन who say  
+कर्मस्वरूपपरित्यागज्ञानमात्र is to be accepted as it is प्रकरणविरुद्ध.  
+
+Page 54 of 57
+
+[[P55]] उक्तायां  
+बुद्धौ  
+– Here also the तात्पर्यलिङ्ग अभ्यास is indicated by this repetition  
+because of the outstanding nature of the meaning of बुद्धियोग.  
+शरणम्  
+अन्विच्छ  
+। शरणं  
+वासस्थानम्  
+; - The meaning of word शरण is given as वासस्थान. The  
+word शरण has many meanings such a उपाय, गृह, रक्षक as told in अहिर्बु᳕यसंहिता –  
+उपाये गृहरक्षित्रो: शब्द: शरणमित्यपि’ (अहि.36-34) and here it means वासस्थान in the  
+sense of गृह.  
+तस्याम्  
+एव  
+बुद्धौ  
+वर्तस्व  
+इत्यर्थः  
+– If an objection is raised how can बुद्धि mean वासस्थान  
+as it does not have आश्रयत्व ? Answer is here कर्मयोगनिष्ठा is being taught.  
+निष्ठा means नितरां स्थिति: so it is told as वासस्थान.  
+कृपणाः  
+फलहेतवः  
+फलसङ्गादिना  
+कम  
+कर्म  
+कुर्वाणाः  
+कृपणाः  
+संसारिणो  
+भवेयुः  
+– कृपण is meaning पुरुषविशेष by  
+रूढि. कृपणा: फलहेतव: - कृपणा: does not just mean फलहेतु but पुरुषs who do कर्म  
+having interest in फल. In the same way बुद्धियुक्त: is used in the sense of  
+फलाभिसन्धिरहितपुरुष and मा कर्मफलहेतुर्भू: is used to tell फलहेतुत्व in पुरुष. So कृपणा:  
+means those who are फलाभिसन्धिपूर्वककर्मकुर्वाण: पुरुषा:.  
+संसारिणो भवेयु: - Here कृपण shabda indicates absence of परमनिश्रेयस् and hence  
+संसारिण: is bhashya.  
+In बृहदारण्यक, याज्ञवल्क्य answers गार्गि as ‘यो वा एतदक्षरं गार्गि अविदित्वा अस्माल्लोकात् प्रैति  
+स कृपणोऽथ य एतदक्षरं गार्गि विदित्वास्माल्लोकात् प्रैति स ब्राह्मण:’ – where the  
+Rangaramanujabhashya says ‘तदज्ञानात् संसारी भवति’ for कृपणशब्द.  
+महद्  
+एतद्  
+द्वयोः  
+उत्कर्षापकर्षरूपं  
+वैरूप्यम्  
+-उक्तबुद्धियोगयुक्तं  
+कम  
+कर्म  
+निखिलं  
+सांसारिकं  
+दुःखं  
+विनिवर्त्य  
+परमपुरुषार्थलक्षणं  
+च  
+मोक्षं  
+प्रापयति  
+; इतरत्  
+अपरिमितदुःखस्वरूपं  
+संसारम्  
+इति  
+अतः  
+कर्मणि  
+क्रियमाणे  
+उक्तायां  
+बुद्धौ  
+शरणम्  
+अन्विच्छ  
+। शरणं  
+वासस्थानम्  
+; तस्याम्  
+एव  
+बुद्धौ  
+वर्तस्व  
+इत्यर्थः  
+। कृपणाः  
+फलहेतवः  
+फलसङ्गादिना  
+कम  
+कर्म  
+कुर्वाणाः  
+कृपणाः  
+संसारिणो  
+भवेयुः  
+।  
+With respect to सिद्द्धि-असिद्धि समत्वरूपबुद्धि should be there was taught. कर्म  
+
+which is done with desire in fruits is very lowly in comparison.
+
+Accordingly, the meaning of कृपणा: is given as संसारिण:. As told मा  
+कर्मफलहेतुर्भू: so कृपणा: means फलसङ्गादिना कर्म कुर्वाणा: पुरुषा: they remain in  
+samsara itself. So be firmly established in this type of बुद्धियोग which  
+can get rid of संसारबन्ध was taught.
+</details>

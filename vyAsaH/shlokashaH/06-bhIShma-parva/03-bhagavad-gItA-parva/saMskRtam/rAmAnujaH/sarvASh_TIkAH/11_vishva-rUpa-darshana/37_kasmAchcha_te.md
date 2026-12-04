@@ -120,3 +120,107 @@ You alone are the 'existent and the non-existent,' the principle of Prakrti, in 
 
 36½. 'O noble Soul! how should they not in veneration bend to Thee, the Sublime, the Creator prior even to Brahmā?
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P56]] Sloka 11.37 Sloka 11.37 – First half First half Page 56 of 89
+
+[[P57]] भाष्यावतारिका  
+भाष्यावतारिका -  
+युक्ततां  
+युक्ततां एव  
+एव  
+एव उपपादयति  
+उपपादयति  
+उपपादयति –  
+
+That appropriateness only is being justified.
+
+कस्माच्च  
+कस्माच्च तेतेतेते न नमेरन्  
+नमेरन्  
+नमेरन् महात्मन्  
+महात्मन्  
+महात्मन् गरीयसे  
+गरीयसे  
+गरीयसे ब्रह्मणोऽप्यादिकर्त्रेब्र  
+ह्मणोऽप्यादिकर्त्रेब्र  
+ह्मणोऽप्यादिकर्त्रे । (first half of sloka)  
+
+(first half of sloka)
+
+महात्मन् O Great one, गरीयसे the most exalted one, ब्रᳮोऽपि आदिकर्त्रे ते to you who is the cause of  
+even chaturmukha Brahma कस्मात् न नमेरन् for what reason do they not prostrate unto you?  
+महात्मन्  
+महात्मन् तेतेतेते - तुभ्यं  
+तुभ्यं  
+तुभ्यं गरीयसे  
+गरीयसे  
+गरीयसे ब्रह्मणःब्र  
+ह्मणःब्र  
+ह्मणः - हिरण्यगर्भस्य  
+हिरण्यगर्भस्य  
+हिरण्यगर्भस्य अपि  
+अपि  
+अपि आदिभूताय  
+आदिभूताय  
+आदिभूताय कर्त्रे  
+कर्त्रे  
+कर्त्रे, , , , हिरण्यगर्भादयः  
+हिरण्यगर्भादयः  
+हिरण्यगर्भादयः कस्माद्  
+कस्माद्  
+कस्माद् हेतोः  
+हेतोः  
+हेतोः न नमस्कुर्युः  
+नमस्कुर्युः  
+नमस्कुर्युः – O  
+O  
+
+Mahatman, Great One,
+
+Mahatman, Great One, तेतेतेते means to you, who are the Supreme one,  
+
+means to you, who are the Supreme one,
+
+means to you, who are the Supreme one, ब्रह्मणब्र  
+ह्मणब्र  
+ह्मण: means even for  
+
+: means even for Hiranyagarbha, you who are the prime creator of even Hiranyagarbha, for what reason do hiranyagarbha and others do not prostrate unto you?
+
+Arjuna starts to praise Lord now after knowing the wo Arjuna starts to praise Lord now after knowing the wonderful nature and attributes of Bhagavan. nderful nature and attributes of Bhagavan.
+
+These slokas contain all the teachings of Vedanta.
+
+ते – Meaning taken here is तुभ्यम् – in chaturthi vibhakti ब्र  
+ह्मणे – Though the word ब्रह्म is used in several senses, here the aspect of everyone prostrating  
+unto Bhagavan is proper as per context and so हिरण्यगर्भ is the meaning taken.  
+आदिकर्त्रे – Since many Hiranyagrabhas are present, a doubt may arise here whether Bhagavan is  
+the cause of the later Hiranyagarbhas. To clear that bhashya says आदिकर्त्रे. Here the word कर्तृ  
+indicates efficient cause निमित्तकारण and the word आदि indicates material cause – उपादानकारण.  
+आदि also indicates there is no other cause – कारणान्तरनिषेध as told सदेव एकमेव अग्र आसीत् – HE  
+does not have any cause. HE is आदिकर्ता. It is said in श्वेताश्वतरोपनिषत् – ‘यो देवानां प्रभवश्च  
+उद्भवश्च  
+विश्वाधिको रुद्रो महर्षि: । हिरण्यगर्भं जनयामास पूर्वं स नो बुद्ध्या शुभया संयुनक्तु’. ‘यो ब्रह्माणं विदधाति पूर्वं यो वै  
+वेदांश्च  
+प्रहिणोति तस्मै’ (श्वे.)  
+देवानाम् is told in Bruhadaranyaka as इन्द्रो वरुण: सोमो रुद्र: पर्जन्यो यमो मृत्ᮬीशान: etc. रुद्र means  
+संसाररुग्द्रावक:.  
+
+Page 57 of 89 [[P58]] Sloka 37 Sloka 37 – second half second half
+
+अनन्त  
+अनन्त देवेश  
+देवेश  
+देवेश जगन्निवास  
+जगन्निवास  
+जगन्निवास त्वमक्षरं  
+त्वमक्षरं  
+त्वमक्षरं सदसत्तत्परं  
+सदसत्तत्परं  
+सदसत्तत्परं यत्  
+यत्  
+यत् ।।।।।।।। 37 ॥ (second half)  
+37 ॥ (second half)
+</details>

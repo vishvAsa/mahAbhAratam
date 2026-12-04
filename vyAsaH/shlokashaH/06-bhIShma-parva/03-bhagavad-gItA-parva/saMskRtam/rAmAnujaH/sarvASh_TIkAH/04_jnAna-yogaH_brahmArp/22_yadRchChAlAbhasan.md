@@ -113,3 +113,130 @@ such a person 'is not bound,' i.e., he does not fall into Samsara, though devote
 
 'Content with whatever gain may, by chance, befal, above 'pairs',footnote{'Pairs of opposites,' = 'cold-hat's vide, note 3, p: 42.} exempt from malice, equal in success or failure,—though one may act, he is not bound.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P64]] Sloka 22
+
+यदृच्छालाभसन्तुष्टो  
+यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो  
+द्वन्द्वातीतो  
+द्वन्द्वातीतो विमत्सरः  
+विमत्सरः  
+विमत्सरः ।  
+समः  
+समः सिद्धावसिद्धौ  
+सिद्धावसिद्धौ  
+सिद्धावसिद्धौ च कृत्वापि  
+कृत्वापि  
+कृत्वापि न निबध्यते  
+निबध्यते  
+निबध्यते ।।।।।।।। 22 ॥  
+22 ॥  
+यदृच्छालाभसन्तुष्ट: One who is fully contented with whatever comes by itself द्वन्द्वातीत: one who is  
+untouched by the dualities such as cold, heat etc. विमत्सर: one who is without envy or jealousy  
+सिद्धौ असिद्धौ च सम: one who treats equallly gains and losses कृत्वापि न निबध्यते such a person does  
+
+not get bound though performing karma.
+
+Page 64 of 105
+
+[[P65]] यदृच्छोपनतशरीरधारणहेतु  
+यदृच्छोपनतशरीरधारणहेतु-वस्तुसन्तुष्टः  
+वस्तुसन्तुष्टः  
+वस्तुसन्तुष्टः द्वन्द्वातीतः  
+द्वन्द्वातीतः  
+द्वन्द्वातीतः यावत्साधनसमाप्ति  
+यावत्साधनसमाप्ति  
+यावत्साधनसमाप्ति अवर्जनीय  
+अवर्जनीय  
+अवर्जनीय-शीतोष्णादिसहः  
+शीतोष्णादिसहः  
+शीतोष्णादिसहः, , , , विमत्सरः  
+विमत्सरः  
+अनिष्टोपनिपातहेतुभूत  
+अनिष्टोपनिपातहेतुभूत-स्वकर्मनिरूपणेनस्  
+वकर्मनिरूपणेनस्  
+वकर्मनिरूपणेन परेषु  
+परेषु  
+परेषु विगतमत्सरः  
+विगतमत्सरः  
+विगतमत्सरः समः  
+समः  
+समः सिद्धौ  
+सिद्धौ  
+सिद्धौ असिद्धौ  
+असिद्धौ  
+असिद्धौ च युद्धादिकर्मसु  
+युद्धादिकर्मसु  
+युद्धादिकर्मसु जयादिसिद्ध्यसिद्ध्योः  
+जयादिसिद्ध्यसिद्ध्योः  
+समचित्तः  
+समचित्तः कर्म  
+कर्म  
+कर्म एव  
+एव  
+एव कृत्वा  
+कृत्वा  
+कृत्वा अपि  
+अपि  
+अपि ज्ञाननिष्ठां  
+ज्ञाननिष्ठां  
+ज्ञाननिष्ठां विना  
+विना  
+विना अपि  
+अपि  
+अपि, , , , न निबध्यते  
+निबध्यते  
+निबध्यते, , , , न संसारं  
+संसारं  
+संसारं प्रतिपद्यते  
+प्रतिपद्यते  
+प्रतिपद्यते ।  
+
+One who is happy and contented with whatever one gets without any effort for the purposes of maintaining the body, one who tolerates the dualities of life such as cold, heat etc. as unavoidable till the completion of adopted means. Not being jealous of others due to the clear understanding that whatever bad happens is due to one’s own karma. Treating equally gains such as win and losses in war and other karmas. Such a person will not get into samsara even
+
+though he is engaged only in karma and not having ज्ञाननिष्ठा or not adopting jnanayoga.  
+In the previous sloka it was told शारीरं केवलं कर्म कुर्वन् न आप्नोति किल्बिषम्. But for supporting the  
+
+body one has to be engaged in earning materials, winning wars and so on based on varna, ashrama etc. During such acts, one may get hurt due to weapons etc. and experiencing cold, heat and such dualities also is unavoidable. And, if anyone obstructs or opposes, we may get angry with such persons. If our efforts yield fruits, we may feel elated and if not, we get depressed. So all these things are possible and these are all against the practice of karmayoga and hence prevent one from performing karmayoga. So how can such a person get rid of samsara? Is the doubt which is answered here.
+
+यदृच्छोपनतशरीरधारणहेतु-वस्तुसन्तुष्टः – The word यदृच्छालाभसंतुष्ट: is commented thus. It indicates  
+
+giving up any efforts specifically for purposes of supporting the body and just being contended
+
+with whatever comes by itself. So it does not bar all activities but अभिसन्धि - having an interest is  
+
+only barred in engaging in acts to support body etc.. In Ramayana we find a mention of sages
+
+who were हस्तादाना: मुखादाना: etc – they were performing penance. Some would just stretch their  
+
+hands to receive any food given if someone comes and gives them there. Some would not even do that. They would just open their mouth if anyone gives food directly into their mouth. Etc. If
+
+no ones comes to give food, they are least bothered. यदृच्छालाभसंतुष्ट: is like that. It means if  
+
+something is obtained to support the body, one should not again try to get something else more likeable, having better taste and so on.
+
+Page 65 of 105
+
+[[P66]] द्वन्द्वातीतः यावत्साधनसमाप्ति अवर्जनीय-शीतोष्णादिसहः – Was told earlier as मात्रास्पर्शास्तु कौन्तेय  
+शीतोष्णसुखदु:खदा: etc.  
+विमत्सरः अनिष्टोपनिपातहेतुभूत-स्वकर्मनिरूपणेन परेषु विगतमत्सरः – Does not envy others. Because of  
+justifying with reasons that अनिष्ट - anything bad happens to one only due to one’s own karmas  
+
+and not due to others. Things such as Sun’s heat etc cause pain due to one’s own karma and
+
+similarly any अनिष्ट is treated.  
+समः सिद्धौ असिद्धौ च युद्धादिकर्मसु जयादिसिद्ध्यसिद्ध्योः समचित्तः – It is similar to what was told earlier in  
+slokas सुखदु:खे समेकृत्वा लाभालाभौ जयाजयौ (2-38), सिद्ध्यसिद्ध्यो: समो भूत्वा (2-48) etc.  
+कर्म एव कृत्वा अपि – Mula sloka just has कृत्वापि and here it means कर्मैव कृत्वापि.  
+ज्ञाननिष्ठां विना अपि – न निबध्यते does not mean even if the causes of bondage exist one does not  
+get bound. So it is made clear as ज्ञाननिष्ठां विना अपि. It means without engaging in ज्ञानयोग after  
+कर्मयोग but directly by Karmayoga itself without even entering into Jnanayoga. The  
+
+contemplation on the Self which is very much part of Karmayoga itself would lead one to the vision of the Self is the meaning.
+
+न निबध्यते, न संसारं प्रतिपद्यते – So when gets the end result of ज्ञाननिष्ठा through Karmayoa itself, one  
+
+does not get bound to samsara.
+</details>

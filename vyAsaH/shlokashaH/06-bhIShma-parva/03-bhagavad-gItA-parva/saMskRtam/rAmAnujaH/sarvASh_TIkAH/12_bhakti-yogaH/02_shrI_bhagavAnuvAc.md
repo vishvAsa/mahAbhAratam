@@ -42,3 +42,165 @@ Those who thus worship Me, focusing their minds on Me as their supreme goal, att
 
 'Those who worship Me with minds fixed on Me, with intense faith imbued, and ever longing for communion, are those whom I count as My best-devoted.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P5]] Sloka 12.2
+
+श्रीभगवानुवाच  
+मय्यावेश्य  
+मय्यावेश्य मनो  
+मनो  
+मनो येयेयेये मां  
+मां  
+मां नित्ययुक्ता  
+नित्ययुक्ता  
+नित्ययुक्ता उपासते  
+उपासते  
+उपासते ।  
+श्रद्धया  
+श्रद्धया परयोपेतास्ते  
+परयोपेतास्ते  
+परयोपेतास्ते मेमेमेमे युक्ततमा  
+युक्ततमा  
+युक्ततमा मताः  
+मताः  
+मताः ।।।।।।।। 2 ॥  
+2 ॥  
+ये Those who मयि मन: आवेश्य having fixed their mind on ME परया श्रद्धया उपेता: being with supreme  
+faith नित्ययुक्ता: माम् उपासते meditate on ME being incessantly-associated ते युक्ततमा: they attain me  
+soon. मे मता: They are dear to ME.  
+अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन मनो  
+मनो  
+मनो मयि  
+मयि  
+मयि आवेश्य  
+आवेश्य  
+आवेश्य श्रद्धया  
+श्रद्धया  
+श्रद्धया परया  
+परया  
+परया उपेता  
+उपेता  
+उपेता नित्ययुक्ता  
+नित्ययुक्ता  
+नित्ययुक्ता: : : : - नित्ययोगं  
+नित्ययोगं  
+नित्ययोगं काङ्क्षमाणा  
+काङ्क्षमाणा  
+काङ्क्षमाणा: येयेयेये माम्  
+माम्  
+माम् उपासते  
+उपासते  
+उपासते -  
+प्राप्यविषयं  
+प्राप्यविषयं मनो  
+मनो  
+मनो मयि  
+मयि  
+मयि आवेश्य  
+आवेश्य  
+आवेश्य येयेयेये माम्  
+माम्  
+माम् उपासते  
+उपासते  
+उपासते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । तेतेतेते युक्ततमा  
+युक्ततमा  
+युक्ततमा मेमेमेमे मताः  
+मताः  
+मताः - मां  
+मां  
+मां सुखेन  
+सुखेन  
+सुखेन अचिरात्  
+अचिरात्  
+अचिरात् प्राप्नुवन्ति  
+प्राप्नुवन्ति  
+प्राप्नुवन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 5 of 40
+
+[[P6]] अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन मनो  
+मनो  
+मनो मयि  
+मयि  
+मयि आवेश्य  
+आवेश्य  
+आवेश्य श्रद्धया  
+श्रद्धया  
+श्रद्धया परया  
+परया  
+परया उपेता  
+उपेता  
+उपेता नित्ययुक्ता  
+नित्ययुक्ता  
+नित्ययुक्ता: : : : - नित्ययोगं  
+नित्ययोगं  
+नित्ययोगं काङ्क्षमाणा  
+काङ्क्षमाणा  
+काङ्क्षमाणा: : : : - Having abundant  
+
+Having abundant love towards ME that cannot be expressed, having fixed their mind on ME, and having extreme faith faith, those who wanting eternal association with ME, , those who wanting eternal association with ME,
+
+येयेयेये माम्  
+माम्  
+माम् उपासते  
+उपासते  
+उपासते - प्राप्यविषयं  
+प्राप्यविषयं  
+प्राप्यविषयं मनो  
+मनो  
+मनो मयि  
+मयि  
+मयि आवेश्य  
+आवेश्य  
+आवेश्य येयेयेये माम्  
+माम्  
+माम् उपासते  
+उपासते  
+उपासते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – those who meditate on ME  
+
+those who meditate on ME those who meditate on ME – meaning fixing their mind with the firm resolution to attain ME who is the object of attainment.
+
+तेतेतेते युक्ततमा  
+युक्ततमा  
+युक्ततमा मेमेमेमे मताः  
+मताः  
+मताः - मां  
+मां  
+मां सुखेन  
+सुखेन  
+सुखेन अचिरात्  
+अचिरात्  
+अचिरात् प्राप्नुवन्ति  
+प्राप्नुवन्ति  
+प्राप्नुवन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – In my opinion they are  
+
+In my opinion they are
+
+In my opinion they are युक्ततम  
+युक्ततम  
+युक्ततमs s s  
+
+s – that is they that is they attain ME very so attain ME very soon without difficulty.
+
+on without difficulty.
+
+Even one who is steadfast in अक्षर thinks that Bhagavan is also means and fixes his mind on  
+
+him. So because the aspect of fixing their mind on Bhagavan thus is common to both, the
+
+difference is indicated in bhashya as प्राप्यविषयं मनो मय्यावेश्य. One who is steadfast on Bhagavan  
+
+and has fixed his mind on Bhagavan with utmost faith with the resolution that ‘Bhagavan only is the goal and I should attain eternal union with HIM’. That is the meaning.
+</details>

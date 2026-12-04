@@ -76,3 +76,234 @@ Although he does not know at the time of worship that divinities like Indra, who
 
 'Possessed with that faith, whoso devotes himself to that worship, obtains thence his wishes, but they are verily granted by Myself.,
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P62]] Sloka 22
+
+स तया  
+तया  
+तया श्रद्धया  
+श्रद्धया  
+श्रद्धया युक्तस्तस्याराधनमीहते  
+युक्तस्तस्याराधनमीहते  
+युक्तस्तस्याराधनमीहते ।  
+लभते  
+लभते च ततः  
+ततः  
+ततः कामान्  
+कामान्  
+कामान् मयैव  
+मयैव  
+मयैव विहितान्हि  
+विहितान्हि  
+विहितान्हि तान्  
+तान्  
+तान् ।।।।।।।। 22 ॥  
+22 ॥  
+तया श्रद्धया युक्त: Having such faith, स: तस्य आराधनम् ईहते he wishes to worship that other deity. तत:  
+For that reason only मयैव विहितान् being given by ME only तान् कामान् लभते च he gets those  
+
+desired benefits also.
+
+स तया  
+तया  
+तया - निर्विᲩया  
+निर्विᲩया  
+निर्विᲩया श्रद्धया  
+श्रद्धया  
+श्रद्धया युक्तः  
+युक्तः  
+युक्तः तस्य  
+तस्य  
+तस्य - इन्द्रादेः  
+इन्द्रादेः  
+इन्द्रादेः आराधनं  
+आराधनं  
+आराधनं प्रति  
+प्रति  
+प्रति ईहते  
+ईहते  
+ईहते । ततः  
+ततः  
+ततः मत्तनुभूतेन्द्रादि  
+मत्तनुभूतेन्द्रादि  
+मत्तनुभूतेन्द्रादि-देवताराधनात्  
+देवताराधनात्  
+देवताराधनात् तान्  
+तान्  
+तान् एव हि  
+हि  
+हि स्  
+वाभिलषितान्स्  
+वाभिलषितान् कामान्  
+कामान्  
+कामान् मया  
+मया  
+मया एव  
+एव  
+एव विहितान्  
+विहितान्  
+विहितान् लभते  
+लभते  
+लभते ।यद्यपि  
+।यद्यपि  
+।यद्यपि आराधनकाले  
+आराधनकाले  
+आराधनकाले आराध्य  
+आराध्य  
+आराध्य इन्द्रादयो  
+इन्द्रादयो  
+इन्द्रादयो मदीयाः  
+मदीयाः  
+मदीयाः तनवः  
+तनवः  
+तनवः, , , , तत  
+तत  
+तत एव  
+एव  
+तदर्चनं  
+तदर्चनं च मदाराधनम्  
+मदाराधनम्  
+मदाराधनम् इति  
+इति  
+इति न जानाति  
+जानाति  
+जानाति; ; ; ; तथापि  
+तथापि  
+तथापि तस्य  
+तस्य  
+तस्य वस्तुतो  
+वस्तुतो  
+वस्तुतो मदाराधनत्वाद्  
+मदाराधनत्वाद्  
+मदाराधनत्वाद् आराधकाभिलषितम्  
+आराधकाभिलषितम्  
+आराधकाभिलषितम् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव विदधामि  
+विदधामि  
+विदधामि ।  
+स तया  
+तया  
+तया - निर्विᲩया  
+निर्विᲩया  
+निर्विᲩया श्रद्धया  
+श्रद्धया  
+श्रद्धया युक्तः  
+युक्तः  
+युक्तः तस्य  
+तस्य  
+तस्य - इन्द्रादेः  
+इन्द्रादेः  
+इन्द्रादेः आराधनं  
+आराधनं  
+आराधनं प्रति  
+प्रति  
+प्रति ईहते  
+ईहते  
+ईहते - He, having faith removed of all  
+
+He, having faith removed of all obstacles, wishes to worship deities such as Indra and others. Page 62 of 81
+
+[[P63]] ततः  
+ततः मत्तनुभूतेन्द्रादि  
+मत्तनुभूतेन्द्रादि  
+मत्तनुभूतेन्द्रादि-देवताराधनात्  
+देवताराधनात्  
+देवताराधनात् तान्  
+तान्  
+तान् एव  
+एव  
+एव हि  
+हि  
+हि स्वाभिलषितान्स्  
+वाभिलषितान्स्  
+वाभिलषितान् कामान्  
+कामान्  
+कामान् मया  
+मया  
+मया एव  
+एव  
+एव विहितान्  
+विहितान्  
+विहितान् लभते  
+लभते  
+लभते - तत  
+तत  
+तत: means by  
+
+: means by that worship of deities such as Indra that worship of deities such as Indra and others who are MY body, gets all those desires being and others who are MY body, gets all those desires being bestowed by ME only.
+
+यद्यपि  
+यद्यपि आराधनकाले  
+आराधनकाले  
+आराधनकाले आराध्य  
+आराध्य  
+आराध्य इन्द्रादयो  
+इन्द्रादयो  
+इन्द्रादयो मदीयाः  
+मदीयाः  
+मदीयाः तनवः  
+तनवः  
+तनवः, , , , तत  
+तत  
+तत एव  
+एव  
+एव तदर्चनं  
+तदर्चनं  
+तदर्चनं च मदाराधनम्  
+मदाराधनम्  
+मदाराधनम् इति  
+इति  
+इति न जानाति  
+जानाति  
+जानाति; ; ; ; तथापि  
+तथापि  
+तथापि तस्य  
+तस्य  
+वस्तुतो  
+वस्तुतो मदाराधनत्वाद्  
+मदाराधनत्वाद्  
+मदाराधनत्वाद् आराधकाभिलषितम्  
+आराधकाभिलषितम्  
+आराधकाभिलषितम् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव विदधामि  
+विदधामि  
+विदधामि – Even though at the time  
+
+Even though at the time Even though at the time worshipping worshipping those deities, they do not have the knowledge that Indra and others are all MY (Bhagavan’s) body only and for that reason only worshipping them is MY worship only, because it is in reality MY worship only, I only bestow upon them their desired MY worship only, I only bestow upon them their desired benefits. benefits.
+
+स तया - निर्विᲩया श्रद्धया युक्तः – The meaning of तया श्रद्धया in mula is commented as निर्विᲩया श्रद्धया –  
+this is what is intended according to प्रकरण. तया श्रद्धया means श्रद्धा which will be present without  
+
+any obstacles.
+
+तस्य - इन्द्रादेः आराधनं प्रति ईहते – The words देवता and तनुं in previous sloka are in feminine gender  
+but here तस्य is in masculine. So this indicates specific devatas such as इन्द्र and others and This  
+is also as per देवान् देवयजो यान्ति in next sloka. Considering these, bhashya is इन्द्रादे:. In the sloka  
+तस्याराधनम् is split as तस्या: + राधनम् in some commentaries but since it is not प्रसिद्ध or well known  
+usage bhashya is तस्य+आराधनम्.  
+ततः मत्तनुभूतेन्द्रादि-देवताराधनात् – Meaning of तत: is also significant. It is about आराधनम् told in first  
+half. So bhashya is मत्तनुभूतेन्द्रादि-देवताराधनात्. It is not meaning इन्द्र and others also as Krishna is  
+clearly stating मयैव विहितान्.  
+तान् एव हि स्वाभिलषितान् कामान् मया एव विहितान् लभते – The meaning of words हि तान् is not about  
+हितत्व as it would be against प्रकरण. Here the word हि is अव्य  
+य. Everywhere in these sloaks तत् शब्द  
+is used as तस्य, तया and so on. So here also तान् कामान् is proper anvaya. Also, it indicates समस्त-  
+अभिलषित-दायित्व of Bhagavan and so bhashya is तान् कामान् मया विहितान्.  
+यद्यपि आराधनकाले आराध्य इन्द्रादयो मदीयाः तनवः, तत एव तदर्चनं च मदाराधनम् इति न जानाति; तथापि तस्य  
+वस्तुतो मदाराधनत्वाद् आराधकाभिलषितम् अहम् एव विदधामि – If a question is asked ‘how can you give  
+
+Page 63 of 81 [[P64]] them who do not have the knowledge that the gods are all your body etc. the fruits desired?’,
+
+the answer is indicated in the अवधारण - मया एव in the sloka. That is explained in bhashya thus –  
+यद्यपि. Whether he knows or not, in reality it is my worship and so I will only bestow the desired  
+
+fruits is the bhava.
+</details>

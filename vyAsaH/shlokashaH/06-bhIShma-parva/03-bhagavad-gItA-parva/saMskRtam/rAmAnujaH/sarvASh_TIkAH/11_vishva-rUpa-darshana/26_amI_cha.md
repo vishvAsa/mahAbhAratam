@@ -128,3 +128,469 @@ some, caught between the teeth are seen with their heads crushed to powder.
 
 'All these scions of Dhṛitarāshtra, along with the bands who rule earth, Bhīshma and Droṇa and the yon Driver's son Karṇa, as well our warrior-chiefs,
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P40]] Sloka 11.26, 11.27
+
+भाष्यावतारिका  
+एवं  
+एवं सर्वस्य  
+सर्वस्य  
+सर्वस्य जगतः  
+जगतः  
+जगतः स्वायत्तस्थितिप्रवृत्तित्वंस्  
+वायत्तस्थितिप्रवृत्तित्वंस्  
+वायत्तस्थितिप्रवृत्तित्वं दर्शयन्  
+दर्शयन्  
+दर्शयन् पार्थसारथी  
+पार्थसारथी  
+पार्थसारथी राजवेषच्छद्म  
+ना  
+राजवेषच्छद्म  
+ना अवस्थितानां  
+अवस्थितानां  
+अवस्थितानां धार्त्तराष्ट्राणां  
+धार्त्तराष्ट्राणां  
+धार्त्तराष्ट्राणां यौधिष्ठिरेषु  
+यौधिष्ठिरेषु  
+अनुप्रविष्टानां  
+अनुप्रविष्टानां च असुरांशानां  
+असुरांशानां  
+असुरांशानां संहारेण  
+संहारेण  
+संहारेण भूभारावतरणं  
+भूभारावतरणं  
+भूभारावतरणं स्वमनीषितंस्  
+वमनीषितंस्  
+वमनीषितं स्वेनस्  
+वेनस्  
+वेन एव  
+एव  
+एव करिष्यमाणं  
+करिष्यमाणं  
+करिष्यमाणं पार्थाय  
+पार्थाय  
+पार्थाय दर्शयामास  
+दर्शयामास  
+दर्शयामास । स च पार्थो  
+पार्थो  
+भगवतः  
+भगवतः स्रष्टृत्वादिकं  
+स्रष्टृत्वादिकं  
+स्रष्टृत्वादिकं सर्वैश्वर्यं  
+सर्वैश्वर्यं  
+सर्वैश्वर्यं साक्षात्कृत्य  
+साक्षात्कृत्य  
+साक्षात्कृत्य तस्मिन्  
+तस्मिन्  
+तस्मिन् एव  
+एव  
+एव भगवति  
+भगवति  
+भगवति सर्वात्मनि  
+सर्वात्मनि  
+सर्वात्मनि धार्तराष्ट्रादीनाम्  
+धार्तराष्ट्रादीनाम्  
+धार्तराष्ट्रादीनाम् उपसंहारम्  
+उपसंहारम्  
+उपसंहारम् अनागतम्  
+अनागतम्  
+अनागतम् अपि  
+अपि  
+तत्प्रसादलब्धेन  
+तत्प्रसादलब्धेन दिव्ये  
+न  
+दिव्ये  
+न चक्षुषा  
+चक्षुषा  
+चक्षुषा पश्यन्  
+पश्यन्  
+पश्यन् इदं  
+इदं  
+इदं प्रोवाच  
+प्रोवाच  
+प्रोवाच -  
+एवं  
+एवं सर्वस्य  
+सर्वस्य  
+सर्वस्य जगतः  
+जगतः  
+जगतः स्वायत्तस्थितिप्रवृत्तित्वंस्  
+वायत्तस्थितिप्रवृत्तित्वंस्  
+वायत्तस्थितिप्रवृत्तित्वं दर्शयन्  
+दर्शयन्  
+दर्शयन् – Thus revealing the aspect of HIS wonderful nature  
+
+Thus revealing the aspect of HIS wonderful nature which is that the entire universe is dependant on HIM for existence and functioning,
+
+पार्थसारथी  
+पार्थसारथी – Bhagavan Krishna who was now the charioteer of Arjuna,  
+
+Bhagavan Krishna who was now the charioteer of Arjuna,
+
+राजवेषच्छद्म  
+ना  
+ना अवस्थितानां  
+अवस्थितानां  
+अवस्थितानां धार्त्तराष्ट्राणां  
+धार्त्तराष्ट्राणां  
+धार्त्तराष्ट्राणां यौधिष्ठिरेषु  
+यौधिष्ठिरेषु  
+यौधिष्ठिरेषु अनुप्रविष्टानां  
+अनुप्रविष्टानां  
+अनुप्रविष्टानां च असुरांशानां  
+असुरांशानां  
+असुरांशानां – all those of belonging to  
+
+all those of belonging to the side of
+
+the side of धृतराष्ट्र  
+धृतराष्ट्र  
+धृतराष्ट्र and who were of demon  
+
+and who were of demon and who were of demonic nature and were present in the guise of Kings and nature and were present in the guise of Kings and also those of demonis nature who had joined the side of
+
+also those of demonis nature who had joined the side of युधिष्ठिर  
+युधिष्ठिर  
+युधिष्ठिर,  
+संहारेण  
+संहारेण भूभारावतरणं  
+भूभारावतरणं  
+भूभारावतरणं स्वस्वस्वस्वमनीषितं  
+मनीषितं  
+मनीषितं स्वेनस्  
+वेनस्  
+वेन एव  
+एव  
+एव करिष्यमाणं  
+करिष्यमाणं  
+करिष्यमाणं पार्थाय  
+पार्थाय  
+पार्थाय दर्शयामास  
+दर्शयामास  
+दर्शयामास – how Lord would achieve the  
+
+how Lord would achieve the reduction of
+
+reduction of भूभार  
+भूभार  
+भूभार by destroying all of them  
+
+by destroying all of them by destroying all of them - which being HIS desire would be achieved by which being HIS desire would be achieved by
+
+HIMSELF  
+
+HIMSELF - Lord revealed to Arjuna.
+
+Lord revealed to Arjuna.
+
+Page 40 of 89
+
+[[P41]] स च पार्थो  
+पार्थो  
+पार्थो भगवतः  
+भगवतः  
+भगवतः स्रष्टृत्वादिकं  
+स्रष्टृत्वादिकं  
+स्रष्टृत्वादिकं सर्वैश्वर्यं  
+सर्वैश्वर्यं  
+सर्वैश्वर्यं साक्षात्कृ  
+साक्षात्कृ  
+साक्षात्कृत्य  
+त्य  
+त्य – And that Arjuna beholding directly Bhagavan’s act of  
+
+And that Arjuna beholding directly Bhagavan’s act of creation and others which show HIS Supreme Sovereignty,
+
+तस्मिन्  
+तस्मिन् एव  
+एव  
+एव भगवति  
+भगवति  
+भगवति सर्वात्मनि  
+सर्वात्मनि  
+सर्वात्मनि – In that Bhagavan only who is the inner controller of everything,  
+
+In that Bhagavan only who is the inner controller of everything,
+
+धार्तराष्ट्रादीनाम्  
+धार्तराष्ट्रादीनाम् उपसंहारम्  
+उपसंहारम्  
+उपसंहारम् अनागतम्  
+अनागतम्  
+अनागतम् अपि  
+अपि  
+अपि – The destruction (or withdrawal unto HIMSELF) of the sons  
+
+The destruction (or withdrawal unto HIMSELF) of the sons and others belonging to
+
+and others belonging to धृतराष्ट्र  
+धृतराष्ट्र  
+धृतराष्ट्र, even though not happened yet,  
+
+, even though not happened yet,
+
+तत्प्रसादलब्धेन  
+तत्प्रसादलब्धेन दिव्ये  
+न  
+दिव्ये  
+न चक्षुषा  
+चक्षुषा  
+चक्षुषा पश्यन्  
+पश्यन्  
+पश्यन् इदं  
+इदं  
+इदं प्रोवाच  
+प्रोवाच  
+प्रोवाच – Beholding all that through the divine sight granted by  
+
+Beholding all that through the divine sight granted by Bhagavan’s grace, spoke thus.
+
+The भाष्यावतारिका indicates the सङ्गति and the reason for the teachings in the next five slokas  
+starting with अमी सर्वे. स्  
+व मनीषितम् – This is भगवान्’s sankalpa and shows that it is going to happen exactly like this. To  
+remind the cause of सङ्कल्प which is भूभारावतरण, Bhagavan revealed HIS fierce form. That also  
+
+helps in encouraging Arjuna to engage in war.
+
+Some may doubt whether the aspect of all those assembled there were entering into
+
+Bhagavan’s mouth is some form of magic or इन्द्रजाल etc. That is removed in bhashya as स च  
+पार्थ: पश्यन् in अवतारिका – he actually saw it in front of him. When the act of creation etc are  
+possible to reveal, showing Arjuna the act of those on the side to धृतराष्ट्र being destroyed was no  
+big feat is the bhava. AS it is going to be told later सर्वं समाप्नोषि ततोऽसि सर्व: (11-40), Bhagavan  
+who has everything as HIS body and is सत्यसङ्कल्प etc is only the sole cause of destruction of all  
+those on the side of धृतराष्ट्र and others. Bhagavan who withdraws unto HIM everything in a form  
+
+that is not visible to others is the ultimate cause of destruction. The arrows etc of Arjuna and others which are seen to destroy are only incidental is the bhaava.
+
+अमी  
+अमी सर्वे  
+सर्वे  
+सर्वे धृतराष्ट्रस्  
+य  
+धृतराष्ट्रस्  
+य पुत्राः  
+पुत्राः  
+पुत्राः सर्वै  
+सर्वै  
+सर्वै: : : : सहैवावनिपालसङ्घैः  
+सहैवावनिपालसङ्घैः  
+सहैवावनिपालसङ्घैः । (पाठान्तर  
+पाठान्तर  
+पाठान्तर – अमी  
+अमी  
+अमी च त्वां  
+त्वां  
+त्वां धार्तराष्ट्रस्  
+य  
+धार्तराष्ट्रस्  
+य पुत्रा  
+पुत्रा  
+पुत्रा:):):):)  
+
+Page 41 of 89
+
+[[P42]] भीष्मो  
+भीष्मो द्रोणःद्र  
+ोणःद्र  
+ोणः सूतपुत्रस्  
+तथासौ  
+सूतपुत्रस्  
+तथासौ सहास्मदीयैरपि  
+सहास्मदीयैरपि  
+सहास्मदीयैरपि योधमुख्यैः  
+योधमुख्यैः  
+योधमुख्यैः ।।।।।।।। 26 ॥  
+26 ॥  
+वक्त्राणि  
+वक्त्राणि तेतेतेते त्वरमाणा  
+त्वरमाणा  
+त्वरमाणा विशन्ति  
+विशन्ति  
+विशन्ति दंष्ट्राकरालानि  
+दंष्ट्राकरालानि  
+दंष्ट्राकरालानि भयानकानि  
+भयानकानि  
+भयानकानि ।  
+केचिद्विलग्ना  
+केचिद्विलग्ना दशनान्तरेषु  
+दशनान्तरेषु  
+दशनान्तरेषु सन्दृश्यन्ते  
+सन्दृश्यन्ते  
+सन्दृश्यन्ते चूर्णितैरुत्तमाङ्गैः  
+चूर्णितैरुत्तमाङ्गैः  
+चूर्णितैरुत्तमाङ्गैः ।।।।।।।। 27 ॥  
+27 ॥  
+धृतराष्ट्रस्  
+य पुत्रा: अमी सर्वे All these 101 sons of Dhrutarashtra, भीष्मो द्रोण: सूतपुत्र: तथा असौ Bhishma,  
+Drona and this Karna who is the son of charioteer सर्वै: अवनिपाल सङ्घै: सह – along with the groups  
+of all kings अस्मदीयै: अपि योधमुख्यै: सह and along with chief warriors from our side, दंष्ट्राकरालानि  
+भयानकानि ते वक्त्राणि त्वरमाणा: विशन्ति are entering in a hurry into your mouths which are fierce with  
+protruding fangs and are generating terror. दशनान्तरेषु केचित् विलग्ना: Having got caught in between  
+your teeth some चूर्णितै: उत्तमाङ्गै: संदृश्यन्ते are seen with their heads being crushed into powder.  
+अमी  
+अमी धृतराष्द्रस्  
+य  
+धृतराष्द्रस्  
+य पुत्राः  
+पुत्राः  
+पुत्राः दुर्योधनादयः  
+दुर्योधनादयः  
+दुर्योधनादयः सर्वे  
+सर्वे  
+सर्वे भीष्मो  
+भीष्मो  
+भीष्मो द्रोणःद्र  
+ोणःद्र  
+ोणः सूतपुत्रः  
+सूतपुत्रः  
+सूतपुत्रः कर्णश्च  
+कर्णश्च  
+, , , , तत्पक्षीयैः  
+तत्पक्षीयैः  
+तत्पक्षीयैः अवनिपालसमूहैः  
+अवनिपालसमूहैः  
+अवनिपालसमूहैः सर्वै  
+सर्वै  
+सर्वै: : : : अस्मदीयैः  
+अस्मदीयैः  
+अस्मदीयैः अपि  
+अपि  
+कैश्चि  
+द्  
+द् योधमुख्यैः  
+योधमुख्यैः  
+योधमुख्यैः सह  
+सह  
+सह त्वरमाणा  
+त्वरमाणा  
+त्वरमाणा दंष्ट्राकरालनि  
+दंष्ट्राकरालनि  
+दंष्ट्राकरालनि भयानकानि  
+भयानकानि  
+भयानकानि तव  
+तव  
+तव वक्त्राणि  
+वक्त्राणि  
+वक्त्राणि विनाशाय  
+विनाशाय  
+विनाशाय विशन्ति  
+विशन्ति  
+विशन्ति । तत्रतत्रतत्रतत्र केचित्  
+केचित्  
+केचित् चूर्णितैः  
+चूर्णितैः  
+उत्तमाङ्गैः  
+उत्तमाङ्गैः दशनान्तरेषु  
+दशनान्तरेषु  
+दशनान्तरेषु विलग्नाः  
+विलग्नाः  
+विलग्नाः संदृश्यन्ते  
+संदृश्यन्ते  
+संदृश्यन्ते ।  
+अमी  
+अमी धृतराष्द्रस्  
+य  
+धृतराष्द्रस्  
+य पुत्राः  
+पुत्राः  
+पुत्राः दुर्योधनादयः  
+दुर्योधनादयः  
+दुर्योधनादयः सर्वे  
+सर्वे  
+सर्वे भीष्मो  
+भीष्मो  
+भीष्मो द्रोद्रोद्रोद्रोणः  
+णः  
+णः सूतपुत्रः  
+सूतपुत्रः  
+सूतपुत्रः कर्णश्च  
+कर्णश्च  
+
+, , , , - Duryodhana and other sons of Duryodhana and other sons of
+
+Duryodhana and other sons of धृतराष्ट्र  
+धृतराष्ट्र  
+धृतराष्ट्र, , , ,  
+
+Bhishma, Drona and Karna who is
+
+Bhishma, Drona and Karna who is सूतपुत्र  
+सूतपुत्र  
+सूतपुत्र (son of charioteer)  
+
+(son of charioteer)
+
+तत्पक्षीयैः  
+तत्पक्षीयैः अवनिपालसमूहैः  
+अवनिपालसमूहैः  
+अवनिपालसमूहैः सर्वै  
+सर्वै  
+सर्वै: : : : अस्मदीयैः  
+अस्मदीयैः  
+अस्मदीयैः अपि  
+अपि  
+अपि कैश्चि  
+द्  
+कैश्चि  
+द् योधमुख्यैः  
+योधमुख्यैः  
+योधमुख्यैः सह  
+सह  
+सह – they along with all the groups of  
+
+they along with all the groups of kings belonging to their side and also some chief warriors from our side,
+
+त्वरमाणा  
+त्वरमाणा दंष्ट्राकरालनि  
+दंष्ट्राकरालनि  
+दंष्ट्राकरालनि भयानकानि  
+भयानकानि  
+भयानकानि तव  
+तव  
+तव वक्त्राणि  
+वक्त्राणि  
+वक्त्राणि विनाशाय  
+विनाशाय  
+विनाशाय विशन्ति  
+विशन्ति  
+विशन्ति – are entering your months which are  
+
+are entering your months which are fierce with protruding fangs and generating te fierce with protruding fangs and generating terror, in a hurry to get destroyed rror, in a hurry to get destroyed
+
+तत्रतत्रतत्रतत्र केचित्  
+केचित्  
+केचित् चूर्णितैः  
+चूर्णितैः  
+चूर्णितैः उत्तमाङ्गैः  
+उत्तमाङ्गैः  
+उत्तमाङ्गैः दशनान्तरेषु  
+दशनान्तरेषु  
+दशनान्तरेषु विलग्नाः  
+विलग्नाः  
+विलग्नाः संदृश्यन्ते  
+संदृश्यन्ते  
+संदृश्यन्ते – and there some are seen caught in between  
+
+and there some are seen caught in between teeth with their heads crushed to powder.
+
+Because it is said सह अस्मदीयै: अपि योधमुख्यै:, अवनिपालसङ्घै: is pertaining to the opposite side can  
+be known. This is told in bhashya as तत्पक्षीयै:.  
+
+Page 42 of 89
+
+[[P43]] The bhashya कैि  
+त् for Pandava’s paksha indicates their side was not completely destroyed.  
+That can be known from sloka which says सर्वै: for opposite side and for his side, योधमुखै:.  
+त्वरमाणा: - They are hurrying – indicates that all their acts such as getting ready for war etc are  
+
+all to get killed. So Bhagavan did not destroy them but they entered themselves HIS mouth is the bhaava.
+
+विशन्ति – They entered into Bhagavan’s mouths – is not for protection but to get destroyed which  
+is told in bhashya as विनाशाय.  
+तत्र – Means in the sons of dhrutarashtras and others on their side. Or it can mean in the  
+
+mouths.
+</details>

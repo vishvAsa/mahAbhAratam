@@ -98,3 +98,341 @@ They are sweet, viz., abundant in sweet juices. They are mixed with oil, viz., w
 
 'Dear to Sātvika-men is food promoting life, mind, strength, health, comfort and relish; tasteful, oleaginous, substantial and cordial.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P15]] Sloka 17.8 17.8
+
+आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः  
+आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः ।  
+रस्याः  
+रस्याः स्निग्धाः  
+स्निग्धाः  
+स्निग्धाः स्थिरा  
+स्थिरा  
+स्थिरा हृद्या  
+हृद्या  
+हृद्या आहाराः  
+आहाराः  
+आहाराः सात्त्विकप्रियाः  
+सात्त्विकप्रियाः  
+सात्त्विकप्रियाः ।।।।।।।। 8 ॥  
+आयुस्सत्वबलारोग्य सुख प्रीति विवर्धना: Those that aid Longevity, knowledge, strength, being healthy  
+without diseases, happiness, love, रस्या: and are made of sweet essences,स्निग्धा: made of ghee  
+or oil, स्थिरा: have permanent effect, हृद्या: are pleasing to the mind, आहारा: such food items  
+सात्त्विकप्रिया: are liked by saatvikaas.  
+सत्त्वगुणोपेतस्य  
+सत्त्वगुणोपेतस्य सत्त्वमया  
+सत्त्वमया  
+सत्त्वमया आहाराः  
+आहाराः  
+आहाराः प्रिया  
+प्रिया  
+प्रिया भवन्ति  
+भवन्ति  
+भवन्ति । सत्त्वमयाः  
+सत्त्वमयाः  
+सत्त्वमयाः च आहारा  
+आहारा  
+आहारा आयुर्वि  
+आयुर्वि  
+आयुर्विवर्धनाः  
+वर्धनाः  
+वर्धनाः पुनः  
+पुनः  
+पुनः अपि  
+अपि  
+अपि सत्त्वस्य  
+सत्त्वस्य  
+सत्त्वस्य विवर्धनाः  
+विवर्धनाः  
+विवर्धनाः ।  
+सत्त्वम्  
+सत्त्वम् अन्तःकरणम्  
+अन्तःकरणम्  
+अन्तःकरणम्, , , , अन्तःकरणकार्यं  
+अन्तःकरणकार्यं  
+अन्तःकरणकार्यं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् इह  
+इह  
+इह सत्त्वशब्देन  
+सत्त्वशब्देन  
+सत्त्वशब्देन उच्यते  
+उच्यते  
+उच्यते । 'सत्त्वात्सञ्जायते  
+सत्त्वात्सञ्जायते  
+सत्त्वात्सञ्जायते ज्ञानम्  
+ज्ञानम्  
+ज्ञानम्' (14  
+
+' (14 -17)
+
+17) इति  
+इति  
+इति सत्त्वस्य  
+सत्त्वस्य  
+ज्ञानविवृद्धिहेतु  
+ज्ञानविवृद्धिहेतुत्वात्  
+त्वात्  
+त्वात्, आहारः  
+आहारः  
+आहारः अपि  
+अपि  
+अपि सत्त्वमयो  
+सत्त्वमयो  
+सत्त्वमयो ज्ञानविवृद्धिहेतुः  
+ज्ञानविवृद्धिहेतुः  
+ज्ञानविवृद्धिहेतुः । तथा  
+तथा  
+तथा बलारोग्ययोः  
+बलारोग्ययोः  
+बलारोग्ययोः अपि  
+अपि  
+अपि विवर्धनाः  
+विवर्धनाः  
+। सुखप्रीत्योः  
+सुखप्रीत्योः  
+सुखप्रीत्योः अपि  
+अपि  
+विवर्धनाः  
+विवर्धनाः - परिणामकाले  
+परिणामकाले  
+परिणामकाले स्वयम्स्  
+वयम्स्  
+वयम् एव  
+एव  
+एव सुखस्य  
+सुखस्य  
+सुखस्य विवर्धनाः  
+विवर्धनाः  
+। तथा  
+तथा  
+तथा प्रीतिहेतुभूत  
+प्रीतिहेतुभूत  
+कर्मारम्भद्वारेण  
+कर्मारम्भद्वारेण प्रीतिवर्धनाः  
+प्रीतिवर्धनाः  
+। रस्याः  
+रस्याः  
+
+–
+
+मधुररसोपेताः  
+। स्निग्धाः  
+स्निग्धाः  
+स्निग्धाः – स्नेहयुक्ताः  
+स्नेहयुक्ताः  
+। स्थिराः  
+स्थिराः  
+स्थिराः – स्थिरपरिणामाः  
+स्थिरपरिणामाः  
+। हृद्याः  
+हृद्याः  
+हृद्याः – रमणीयवेषाः  
+रमणीयवेषाः  
+। एवंविधाः  
+एवंविधाः  
+एवंविधाः सत्त्वमया  
+सत्त्वमया  
+आहाराः  
+आहाराः सात्त्विकस्य  
+सात्त्विकस्य  
+सात्त्विकस्य पुरुषस्य  
+पुरुषस्य  
+पुरुषस्य प्रियाः  
+प्रियाः  
+प्रियाः ।  
+सत्त्वगुणोपेतस्य  
+सत्त्वगुणोपेतस्य सत्त्वमया  
+सत्त्वमया  
+सत्त्वमया आहाराः  
+आहाराः  
+आहाराः प्रिया  
+प्रिया  
+प्रिया भवन्ति  
+भवन्ति  
+भवन्ति – Saatvika food will be dear to one having abundance of  
+
+Saatvika food will be dear to one having abundance of satva guna.
+
+Page 15 of 48
+
+[[P16]] सत्त्वमयाः  
+सत्त्वमयाः च आहारा  
+आहारा  
+आहारा आयुर्विवर्धनाः  
+आयुर्विवर्धनाः  
+आयुर्विवर्धनाः पुनः  
+पुनः  
+पुनः अपि  
+अपि  
+अपि सत्त्वस्य  
+सत्त्वस्य  
+सत्त्वस्य विवर्धनाः  
+विवर्धनाः  
+विवर्धनाः – Food which is saatvika promotes  
+
+Food which is saatvika promotes longevity. And again longevity. And again they help to enhanse satva.
+
+they help to enhanse satva.
+
+सत्त्वम्  
+सत्त्वम् अन्तःकरणम्  
+अन्तःकरणम्  
+अन्तःकरणम्, , , , अन्तःकरणकार्यं  
+अन्तःकरणकार्यं  
+अन्तःकरणकार्यं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् इह  
+इह  
+इह सत्त्वशब्देन  
+सत्त्वशब्देन  
+सत्त्वशब्देन उच्यते  
+उच्यते  
+उच्यते – Satva told here means internal sense  
+
+Satva told here means internal sense organ which is mind. The effect of the mind, knowledge is told as satva here.
+
+'सत्त्वात्सञ्जायते  
+सत्त्वात्सञ्जायते  
+सत्त्वात्सञ्जायते ज्ञानम्  
+ज्ञानम्  
+ज्ञानम्' (14  
+
+' (14 -17)
+
+17) इति  
+इति  
+इति सत्त्व  
+सत्त्व  
+सत्त्वस्यस्यस्यस्य ज्ञानविवृद्धिहेतु  
+ज्ञानविवृद्धिहेतु  
+ज्ञानविवृद्धिहेतुत्वात्  
+त्वात्  
+त्वात् – Satva is the cause of enhanced  
+
+Satva is the cause of enhanced knowledge as told earlier ‘from satva arises knowledge’.
+
+आहारः  
+आहारः अपि  
+अपि  
+अपि सत्त्वमयो  
+सत्त्वमयो  
+सत्त्वमयो ज्ञानविवृद्धिहेतुः  
+ज्ञानविवृद्धिहेतुः  
+ज्ञानविवृद्धिहेतुः – Because of that, even the food which is saatvika causes  
+
+Because of that, even the food which is saatvika causes increase in knowledge.
+
+तथा  
+तथा बलारोग्ययोः  
+बलारोग्ययोः  
+बलारोग्ययोः अपि  
+अपि  
+अपि विवर्धनाः  
+विवर्धनाः  
+
+– In the same way, they enhance strength and good health also.
+
+सुखप्रीत्योः  
+सुखप्रीत्योः अपि  
+अपि  
+अपि विवर्धनाः  
+विवर्धनाः  
+विवर्धनाः - परिणामकाले  
+परिणामकाले  
+परिणामकाले स्वयम्स्  
+वयम्स्  
+वयम् एव  
+एव  
+एव सुखस्य  
+सुखस्य  
+सुखस्य विवर्धनाः  
+विवर्धनाः  
+
+– The saatvika food also increases happiness and love. That means when saatvika food is getting digested it natu happiness and love. That means when saatvika food is getting digested it naturally increases rally increases happiness.
+
+तथा  
+तथा प्रीतिहेतुभूत  
+प्रीतिहेतुभूत  
+कर्मारम्भद्वारेण  
+कर्मारम्भद्वारेण प्रीतिवर्धनाः  
+प्रीतिवर्धनाः  
+
+- In the same way, they aid in engaging in karmas which lead to joy and so they enhance love.
+
+रस्याः  
+– मधुररसोपेताः  
+मधुररसोपेताः  
+
+– They are made of sweet essences.
+
+स्निग्धाः  
+स्निग्धाः – स्नेहयुक्ताः  
+स्नेहयुक्ताः  
+
+- They have milk, ghee etc which have fat as their ingredients. hey have milk, ghee etc which have fat as their ingredients.
+
+स्थिराः  
+स्थिराः – स्थिरपरिणामाः  
+स्थिरपरिणामाः  
+
+- They cause long lasting effects by nourishing the various components of the body.
+
+हृद्याः  
+हृद्याः – रमणीयवेषाः  
+रमणीयवेषाः  
+
+- They have very pleasant appearance too.
+
+एवंविधाः  
+एवंविधाः सत्त्वमया  
+सत्त्वमया  
+सत्त्वमया आहाराः  
+आहाराः  
+आहाराः सात्त्विकस्य  
+सात्त्विकस्य  
+सात्त्विकस्य पुरुषस्य  
+पुरुषस्य  
+पुरुषस्य प्रियाः  
+प्रियाः  
+
+- This kind of food items which increase satva guna are dear to saatvikas.
+
+आयुर्विवर्धना: - This indicates that some qualities of food are to be known from आयुर्वेद. Some  
+qualities are known directly. For सात्त्विकाs the saatvika food would naturally appeal as they  
+would have abundance of sattva guna is indicated as पुनरपि in bhashya.  
+
+Page 16 of 48
+
+[[P17]] आयु: - This is told first to indicate that for attaining any पुरुषार्थ longevity is first needed. सत्त्व is told  
+next because for a मुमुक्षु it is essential. Shruti says आहारशुद्धौ सत्त्वशुद्धि: - this increase in sattva will  
+culminate in attaining ज्ञान. Accordingly here also satva is meaning jnaana. That is told in  
+bhashya as सत्त्वस्य ज्ञानविवृद्धिहेतुत्वात्. Just as सत्त्वगुण helps in acquiring Jnaana, the आहार which  
+increases satva guna also helps in ज्ञानवृद्धि.  
+तथा बलारोग्ययोः अपि विवर्धनाः, सुखप्रीत्योः अपि विवर्धनाः – Though in the sloka बलारोग्यसुखप्रीति are  
+told together, in bhashya they are split in two groups – बलारोग्ययो: सुखप्रीत्यो: - because these  
+
+dualities are related to one another. Bala and Arogya exist together and sukha and preeti exist together – that is indicated.
+
+तथा प्रीतिहेतुभूत कर्मारम्भद्वारेण प्रीतिवर्धनाः – When one consumes food that causes intoxication etc.  
+
+they engage in acts which cause stress to others and thus they aid in increasing displeasure. In the same way, when one consumes food that increases satva, they engage in acts which help others and also in acts which help in attaining what is good in other worlds also. This way they aid in increasing happiness, love etc.
+
+रस्या: - This is a general term meaning rasa or essence. Since other rasas such as कटु, आम्ल etc  
+are told later as असात्त्विक, here it is explained as मधुर रस. It is said that माधुर्य aids specially in  
+
+maintaining the state of the body compared to other rasas.
+
+स्थिराः – स्थिरपरिणामाः – Saatvika aahaaras told here cause long lasting effects on धातुs. मांस-  
+रुधिर-मेदोस्थिमज्जा are the धातुs which constitute the body.  
+हृद्याः – रमणीयवेषाः – Saatvika aahaara should not cause disgust even before consumption and  
+hence it should be pleasing to the eye. That is what is meant by हृद्या:.  
+एवं विधा: आहारा: - These types of food – means food that is recommended by dharmashastra  
+and also ayurveda. What is told here is उपलक्षण to all others told in dharmashastra and  
+
+ayurveda.
+
+Sloka
+</details>

@@ -109,3 +109,262 @@ the injunction with regard to obligatory and occasional ceremonies is enjoined b
 
 'Verily, for on vested in a body, to desert work wholesale, is not feasible; but he is called the Renouncer who resigns the fruit of work.'footnote{The gist of all these verses is contained in XVIII-66 which with Commentary should be studied.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P27]] Sloka 18.11 18.11
+
+तद्  
+तद् आह –  
+
+Page 27 of 83 [[P28]] Bhagavan explains that further.
+
+Explaing further what was told as नियतस्य तु संन्यास: कर्मणो नोपपद्यते (18-7), what was established  
+
+logically earlier, Bhagavan says that three types of saatvika tyaaga are denoted by phalatyaaga
+
+in the next sloka. That is indicated in the भाष्यावतारिका as तदाह.  
+न हि  
+हि  
+हि देहभृता  
+देहभृता  
+देहभृता शक्यं  
+शक्यं  
+शक्यं त्यक्तुं  
+त्यक्तुं  
+त्यक्तुं कर्माण्यशेषतः  
+कर्माण्यशेषतः  
+कर्माण्यशेषतः ।  
+यस्तु  
+यस्तु कर्मफलत्यागी  
+कर्मफलत्यागी  
+कर्मफलत्यागी स त्यागीत्यभिधीयते  
+त्यागीत्यभिधीयते  
+त्यागीत्यभिधीयते ।।।।।।।। 11 ॥  
+11 ॥  
+देहभृता By the embodied one कर्माणि karmas अशेषत: त्यक्तुं to be give up completely न हि शक्यम् is not  
+possible? तु य: But he who कर्मफलत्यागी renounces the fruits of karmas स: त्यागी इति अभिधीयते he is  
+
+said to be one who has renounced.
+
+न हि  
+हि  
+हि देहभृता  
+देहभृता  
+देहभृता - ध्रियमाणशरीरेण  
+ध्रियमाणशरीरेण  
+ध्रियमाणशरीरेण कर्माणि  
+कर्माणि  
+कर्माणि अशेषतः  
+अशेषतः  
+अशेषतः त्यक्तुं  
+त्यक्तुं  
+त्यक्तुं शक्यम्  
+शक्यम्  
+शक्यम्, देहधारणार्थानाम्  
+देहधारणार्थानाम्  
+देहधारणार्थानाम् अशनपानादीनां  
+अशनपानादीनां  
+अशनपानादीनां तदनुबन्धिनां  
+तदनुबन्धिनां  
+तदनुबन्धिनां च  
+कर्मणाम्  
+कर्मणाम् अवर्जनीयत्वात्  
+अवर्जनीयत्वात्  
+अवर्जनीयत्वात् । तदर्थं  
+तदर्थं  
+तदर्थं च महायज्ञाद्यनुष्ठानम्  
+महायज्ञाद्यनुष्ठानम्  
+महायज्ञाद्यनुष्ठानम् अवर्जनीयम्  
+अवर्जनीयम्  
+अवर्जनीयम् । यः  
+यः  
+यः तुतुतुतु तेषु  
+तेषु  
+तेषु महायज्ञादिकर्मसु  
+महायज्ञादिकर्मसु  
+महायज्ञादिकर्मसु फलत्यागी  
+फलत्यागी  
+फलत्यागी, स एव  
+एव  
+'त्यागेनैके  
+त्यागेनैके  
+त्यागेनैके अमृतत्वमानशुः  
+अमृतत्वमानशुः  
+अमृतत्वमानशुः' (  
+
+' (' (
+
+' (महाना  
+महाना  
+महाना. 8  
+
+8 8-14)
+
+14)
+
+14) इत्यादि  
+इत्यादि  
+इत्यादि शास्त्रेषु  
+शास्त्रेषु  
+शास्त्रेषु त्यागी  
+त्यागी  
+त्यागी इति  
+इति  
+इति अभिधीयते  
+अभिधीयते  
+अभिधीयते । फलत्यागी  
+फलत्यागी  
+फलत्यागी इति  
+इति  
+इति प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः, , , ,  
+फलकर्तृत्वकर्मसङ्गानां  
+फलकर्तृत्वकर्मसङ्गानां त्यागी  
+त्यागी  
+त्यागी इति  
+इति  
+इति, ', ', ', 'त्रिविधः  
+त्रिविधः  
+त्रिविधः संप्रकीर्तितः  
+संप्रकीर्तितः  
+संप्रकीर्तितः' ' ' ' इति  
+इति  
+इति प्रक्रमात्  
+क्रमात्  
+क्रमात् ।  
+न हि  
+हि  
+हि देहभृता  
+देहभृता  
+देहभृता - ध्रियमाणशरीरेण  
+ध्रियमाणशरीरेण  
+ध्रियमाणशरीरेण – dehabhrutaa means one who is supporting the body,  
+
+dehabhrutaa means one who is supporting the body,
+
+कर्माणि  
+कर्माणि अशेषतः  
+अशेषतः  
+अशेषतः त्यक्तुं  
+त्यक्तुं  
+त्यक्तुं शक्यम्  
+शक्यम्  
+शक्यम्, - it is not possible to abandon karmas completely.  
+
+it is not possible to abandon karmas completely.
+
+देहधारणार्थानाम्  
+देहधारणार्थानाम् अशनपानादीनां  
+अशनपानादीनां  
+अशनपानादीनां तदनुबन्धिनां  
+तदनुबन्धिनां  
+तदनुबन्धिनां च कर्मणाम्  
+कर्मणाम्  
+कर्मणाम् अवर्जनीयत्वात्  
+अवर्जनीयत्वात्  
+अवर्जनीयत्वात् – because  
+
+because because one cannot abandon one cannot abandon karmas such as eating, drinking and others and also karmas for associated with them for supporting and nourishing the body.
+
+तदर्थं  
+तदर्थं च महायज्ञाद्यनुष्ठानम्  
+महायज्ञाद्यनुष्ठानम्  
+महायज्ञाद्यनुष्ठानम् अवर्जनीयम्  
+अवर्जनीयम्  
+अवर्जनीयम् – And for that purpose performance of mahayajna and others  
+
+And for that purpose performance of mahayajna and others also cannot also cannot be avoided.
+
+be avoided.
+
+यः  
+यः तुतुतुतु तेषु  
+तेषु  
+तेषु महायज्ञादिकर्मसु  
+महायज्ञादिकर्मसु  
+महायज्ञादिकर्मसु फलत्यागी  
+फलत्यागी  
+फलत्यागी, स एव  
+एव  
+एव ' ' ' 'त्यागेनैके  
+त्यागेनैके  
+त्यागेनैके अमृतत्वमानशुः  
+अमृतत्वमानशुः  
+अमृतत्वमानशुः' (  
+
+' (' (
+
+' (महाना  
+महाना  
+महाना. 8  
+
+8 8-14)
+
+14)
+
+14) इत्यादि  
+इत्यादि  
+इत्यादि शास्त्रेषु  
+शास्त्रेषु  
+शास्त्रेषु त्यागी  
+त्यागी  
+त्यागी इति  
+इति  
+अभिधीयते  
+अभिधीयते – And one who has renounced the desire for fruits in those mahayajna and other  
+
+And one who has renounced the desire for fruits in those mahayajna and other karmas, he is only told as tyaagi in ‘some karmas, he is only told as tyaagi in ‘some attained moksha only through tyaaga’. attained moksha only through tyaaga’.
+
+Page 28 of 83
+
+[[P29]] फलत्यागी  
+फलत्यागी इति  
+इति  
+इति प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः, , , , फलकर्तृत्वकर्मसङ्गानां  
+फलकर्तृत्वकर्मसङ्गानां  
+फलकर्तृत्वकर्मसङ्गानां त्यागी  
+त्यागी  
+त्यागी इति  
+इति  
+इति, ', ', ', 'त्रिविधः  
+त्रिविधः  
+त्रिविधः संप्रकीर्तितः  
+संप्रकीर्तितः  
+संप्रकीर्तितः' ' ' ' इति  
+इति  
+इति प्रक्रमात्  
+प्रक्रमात्  
+प्रक्रमात् – here what is  
+
+here what is said as phalatyaagi is just indicative. It implies renunciation of phala, kartrutva and sanga becau because it was begun as ‘tyaaga is explained as of three kinds‘. se it was begun as ‘tyaaga is explained as of three kinds‘.
+
+ध्रियमाणशरीरेण – This does not denote just any being because that is of no use. So the reason  
+
+that abandoning karma completely is impossible is implied by this. What was told that because of supporting the body all karmas cannot be abandoned is
+
+explained as देहधारणार्थानाम्.  
+तदनुबन्धिनाम् - If a question is asked - One can do लौकिक अर्थार्जन – why should one do  
+shaastreeya karmas? It is answered as तदर्थं महायज्ञाद्यनुष्ठानम्. One has to eat means food should  
+
+be yajna shishta and for that sandhyavandana, bhagavadaaraadhana etc has to be done. For
+
+that any other karma associated with it are also to be done. It was also told earlier as यज्ञार्थात्  
+कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धन:.  
+यस्तु कर्मफलत्यागी – This is made clear in sloka to indicate that svarupa tyaaga should not be done  
+
+as explained in bhashya.
+
+अभिधीयते – Sloka says स त्यागीत्यभिधीयते – who has told means shruti as quoted in bhashya  
+त्यागेनैके अमृतत्वमानशु:.  
+*** additional notes*******  
+
+Mimamsakas say nitya naimittika karmas help one to get rid of prarabdha karmas. Prarabdha karmas have to be expiated either by experiencing or through nitya karmas. Till then one does
+
+not get moksha they say. नाभुक्तं क्षीयते कर्म they say.  
+
+Sloka
+</details>

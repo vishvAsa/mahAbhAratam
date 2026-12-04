@@ -71,3 +71,102 @@ So far the nature of Karma as having the form of knowledge has been described as
 
 'All karma' entirely ceases for him, who has ceased from attachment, who has renounced all, whose mind is wisdom-absorbed, and who works for yajña (sacrifice).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P66]] Sloka 23
+
+गतसङ्गस्य  
+गतसङ्गस्य मुक्तस्य  
+मुक्तस्य  
+मुक्तस्य ज्ञानावस्थितचेतसः  
+ज्ञानावस्थितचेतसः  
+ज्ञानावस्थितचेतसः ।  
+यज्ञायाचरतः  
+यज्ञायाचरतः कर्म  
+कर्म  
+कर्म समग्रं  
+समग्रं  
+समग्रं प्रविलीयते  
+प्रविलीयते  
+प्रविलीयते ।।।।।।।। 23 ॥  
+23 ॥  
+ज्ञानावस्थितचेतसः One who has his mind steadfast in the Self गतसङ्गस्य and due to that not having  
+any attachment to anything else मुक्तस्य one who has got rid of all ownership यज्ञाय आचरत: who is  
+performing only for purposes of Yajna कर्म समग्रं प्रविलीयते karma of yore will get destroyed  
+
+completely.
+
+Page 66 of 105
+
+[[P67]] आत्मविषयज्ञानावस्थितमनस्त्वेन  
+आत्मविषयज्ञानावस्थितमनस्त्वेन निर्गततदितरसङ्गस्य  
+निर्गततदितरसङ्गस्य  
+निर्गततदितरसङ्गस्य तत  
+तत  
+तत एव  
+एव  
+एव निखिलपरिग्रहविनिर्मुक्तस्य  
+निखिलपरिग्रहविनिर्मुक्तस्य  
+निखिलपरिग्रहविनिर्मुक्तस्य उक्तलक्षणयज्ञादिकर्मनिर्वृत्तये  
+उक्तलक्षणयज्ञादिकर्मनिर्वृत्तये  
+वर्तमानस्य  
+वर्तमानस्य पुरुषस्य  
+पुरुषस्य  
+पुरुषस्य बन्धहेतुभूतं  
+बन्धहेतुभूतं  
+बन्धहेतुभूतं प्राचीनं  
+प्राचीनं  
+प्राचीनं कर्म  
+कर्म  
+कर्म समग्रं  
+समग्रं  
+समग्रं प्रविलीयते  
+प्रविलीयते  
+प्रविलीयते निःशेषं  
+निःशेषं  
+निःशेषं क्षीयते  
+क्षीयते  
+क्षीयते ।  
+
+Not having attachment to or not being associated with anything other than the knowledge of the Self due to the mind being firmly established in the contemplation of the Self, due to that reason
+
+only not having the idea of possession or ownership in anything, started to engage oneself in यज्ञ  
+
+and such karmas being qualified as taught above, such a persons karmas of yore which are responsible for binding one to samsara would get completely destroyed.
+
+In the previous two slokas it was told त्यक्त्वा कर्मफलासङ्गम्, त्यक्तसर्वपरिग्रह:, यतचित्तात्मा etc. which  
+was giving up attachment consciously बुद्धिपूर्वक. Now it is told that such a person would naturally  
+be without any attachment even though he would be engaged in performance of द्रव्य  
+ार्जने and  
+others for purposes of यज्ञ etc. And due to the power of Karmayoga, the karmas which were  
+
+obstructing would get completely destroyed.
+
+आत्मविषयज्ञानावस्थितमनस्त्वेन – Due to giving up attachment etc consciously, such a person’s mind  
+
+will be firmly established in the contemplation of the knowledge of the Self. So now there will be no need to control it any more.
+
+निर्गततदितरसङ्गस्य - And because of the contemplation of Self which is incomparably joyful,  
+attachments would have got destroyed सवासना – along with any reminiscent impressions.  
+तत एव निखिलपरिग्रहविनिर्मुक्तस्य – Such a person need not by himself give up सर्वपरिग्रह but  
+
+everything would get detached from him.
+
+उक्तलक्षणयज्ञादिकर्मनिर्वृत्तये वर्तमानस्य पुरुषस्य बन्धहेतुभूतं प्राचीनं कर्म समग्रं प्रविलीयते निःशेषं क्षीयते – For such  
+
+a person who is engaged in proper means as taught without any obstructions, all the karmas which are obstructing the attainment of the vision of the Self would get completely destroyed.
+
+Here प्रविलीयते with respect to karma means they would not bind him with the fruits and it actually  
+
+means Bhagavan would withdraw his sankalpa to give the fruits of karmas obstructing
+
+आत्मसाक्षात्कार.  
+
+Page 67 of 105
+
+[[P68]] The word यज्ञाय indicates that what is prohibited is doing karmas for the sake of self satisfaction  
+etc. So such a person does karmas as yajna – as भगवदाराधन. So here the anvaya for समग्रं  
+प्रविलीयते is with कर्म. And आचरत: also naturally applies to karma and Bhashya is यज्ञादिकर्मनिर्वृत्तये  
+वर्तमानस्य.
+</details>

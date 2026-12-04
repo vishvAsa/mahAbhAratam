@@ -88,3 +88,207 @@ Sri Krsna will declare later on: 'It is very hard to find such a great-souled pe
 
 'One perchance amid a thousand mortals strives for perfection. Even of those who so strive for perfection, 'tis seldom one knows Me truly.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P12]] Sloka 3 Page 12 of 81
+
+[[P13]] वक्ष्यमाणस्य  
+वक्ष्यमाणस्य ज्ञानस्य  
+ज्ञानस्य  
+ज्ञानस्य दुष्प्रापताम्  
+दुष्प्रापताम्  
+दुष्प्रापताम् आह  
+आह  
+आह –  
+
+Perfecting this knowledge which is going to be taught in future is extremely difficult is being told.
+
+मनुष्याणां  
+मनुष्याणां सहस्रेषु  
+सहस्रेषु  
+सहस्रेषु कश्चिद्य  
+तति  
+कश्चिद्य  
+तति सिद्धये  
+सिद्धये  
+सिद्धये ।  
+यततामपि  
+यततामपि सिद्धानां  
+सिद्धानां  
+सिद्धानां कश्चि  
+न्मां  
+कश्चि  
+न्मां वेत्ति  
+वेत्ति  
+वेत्ति तत्त्वत  
+तत्त्वत  
+तत्त्वत: : : : ॥ 3 ॥  
+3 ॥  
+मनुष्याणां सहस्रेषु Out of thousand people कश्चि  
+त् someone सिद्धये यतते endeavours to attain  
+perfection. यततामपि सिद्धानां Out of those who strive hard and perfect the knowledge of the  
+essential nature and distinctive characteristics कश्चि  
+त् a very rare one मां तत्त्वत: वेत्ति will know my  
+
+reality as is.
+
+मनुष्याः  
+मनुष्याः – शास्त्राधिकारयोग्याः  
+शास्त्राधिकारयोग्याः  
+शास्त्राधिकारयोग्याः, , , , तेषां  
+तेषां  
+तेषां सहस्रेषु  
+सहस्रेषु  
+सहस्रेषु कश्चि  
+द्  
+कश्चि  
+द् एव  
+एव  
+एव सिद्धिपर्यन्तं  
+सिद्धिपर्यन्तं  
+सिद्धिपर्यन्तं यतते  
+यतते  
+यतते । सिद्धिपर्यन्तं  
+सिद्धिपर्यन्तं  
+सिद्धिपर्यन्तं यतमानानां  
+यतमानानां  
+यतमानानां सहस्रेषु  
+सहस्रेषु  
+सहस्रेषु कश्चि  
+द्  
+कश्चि  
+द् एव  
+एव  
+मां  
+मां विदित्वा  
+विदित्वा  
+विदित्वा मत्तः  
+मत्तः  
+मत्तः सिद्धये  
+सिद्धये  
+सिद्धये यतते  
+यतते  
+यतते । मद्विदां  
+मद्विदां  
+मद्विदां सहस्रेषु  
+सहस्रेषु  
+सहस्रेषु कश्चि  
+देव  
+कश्चि  
+देव तत्त्वतो  
+तत्त्वतो  
+तत्त्वतो यथावस्थितं  
+यथावस्थितं  
+यथावस्थितं मां  
+मां  
+मां वेत्ति  
+वेत्ति  
+वेत्ति । न कश्चि  
+कश्चि  
+द्द्द्द् इति  
+इति  
+इति अभिप्रायः  
+अभिप्रायः  
+अभिप्रायः । 'स  
+महात्मा  
+महात्मा सुदुर्लभः  
+सुदुर्लभः  
+सुदुर्लभः' (7  
+
+' (7 ' (7-19), ' 19), '
+
+19), 'मां  
+मां  
+मां तुतुतुतु वेद  
+वेद  
+वेद न कश्च  
+न  
+कश्च  
+न' (7  
+
+' (7 ' (7-26)
+
+26)
+
+26) इति  
+इति  
+इति हि  
+हि  
+हि वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते ।  
+मनुष्या  
+मनुष्या: means those who are fit for  
+
+: means those who are fit for
+
+: means those who are fit for उपासना  
+उपासना  
+उपासना or meditation being qualified to study Shastras. Of  
+
+or meditation being qualified to study Shastras. Of such thousands who are eligible a rare one will endeavour till such thousands who are eligible a rare one will endeavour till perfection. Among thousands of perfection. Among thousands of such aspirants who pursue till perfection a very rare one will know ME thus and tries to attain perfection by my grace. Among thousands who know ME a very rare one will know ME
+
+perfection by my grace. Among thousands who know ME a very rare one will know ME तत्त्वत  
+तत्त्वत  
+तत्त्वत: as  
+
+: as I am. That means no one will know M I am. That means no one will know ME as I am. This will be told later as ‘such a great soul is not E as I am. This will be told later as ‘such a great soul is not to be found’ ( to be found’ (7-19), ‘no one has known ME’ etc.
+
+19), ‘no one has known ME’ etc.
+
+मनुष्याः – शास्त्राधिकारयोग्याः, - The word मनुष्याणाम् in mula sloka is not about the class of  
+manushyas (मनुष्य जाति) because it is established in Brahma Sutras that even Devatas are  
+eligible to take up उपासना. So this addresses all who are fit to take up the path of उपासना. The  
+मनुष्यजन्म itself is difficult to get and man is a rational being. It is said एको विवेको ह्य  
+धिको मनुष्ये तेनैव  
+हीन: पशुभि: समान: says सुभाषित. So having discriminatory knowledge or विवेक man should strive to  
+achive the utmost good. It is said in Kathopanishat, न सांपराय: प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम्  
+etc. people who do not have the discriminatory knowledge are told as बालs. They are deluded  
+
+by the desire for wealth and the thought of the other world does not occur to them. They keep Page 13 of 81
+
+[[P14]] coming under the sway of Mrutyu. That is why Krishna says here मनुष्याणां सहस्रेषु – it may be  
+
+even among crores not just thousands.
+
+तेषां सहस्रेषु कश्चि  
+द् एव सिद्धिपर्यन्तं यतते – It is quite common that anyone would endeavour to achieve  
+end results. So the meaning of यतति सिद्धये is explained as सिद्धिपर्यन्तं यतते – it is about those who  
+
+put efforts without break till the end results are achieved.
+
+सिद्धिपर्यन्तं यतमानानां सहस्रेषु कश्चि  
+द् एव मां विदित्वा मत्तः सिद्धये यतते – Achieving सिद्धि or perfection is  
+
+under the control of the Lord. The fact that till that is achieved one has keep engaging oneself is
+
+indicated by यतताम् अपि सिद्धानाम्. That सिद्धि is वेदन told as मां वेत्ति. Accordingly bhashya is मां  
+विदित्वा मत्त: सिद्धये यतते.  
+मद्विदां सहस्रेषु कश्चि  
+देव तत्त्वतो यथावस्थितं मां वेत्ति – The meaning of तत्त्वत: is knowing that Paramatman  
+who is the प्राप्य is the प्रापक also. So first step is to know सामान्यवेदन told as वेत्ति. And then  
+विशिष्टवेदन – or knowing special characteristics too. That is told as तत्त्वत: वेत्ति.  
+
+So here we have to carefully follow the bhashya – how this sloka is interpreted. The second half
+
+of the sloka is split into two वाक्यs – यततामपि सिद्धानां कश्चि  
+न्मां वेत्ति is one sentence. मद्वेदिषु कश्चि  
+न्मां  
+तत्त्वतो वेत्ति is the second वाक्य.  
+न कश्चि  
+द् इति अभिप्रायः – The mula sloka has कश्चि  
+न्मां वेत्ति – this does not mean that only one would  
+know ME and not two. Because there are many who have known HIM such as व्य  
+ास, भीष्म etc. It  
+can also not be told as कश्चि  
+त् वेत्त्येव. So according to the meaning implied here which is that  
+knowledge is difficult to attain, bhashya is न कश्चि  
+त्.  
+'स महात्मा सुदुर्लभः' (7-19), 'मां तु वेद न कश्च  
+न' (7-26) इति हि वक्ष्यते – The दुर्लभत्व of such knowledge that  
+is going to be taught here is meant by न कश्चि  
+त् in bhashya.  
+
+Page 14 of 81
+</details>

@@ -45,3 +45,181 @@ Whatever action is performed by one who possesses the misconceived notion, 'This
 
 'But that Act is declared Rājasa, which is done with desire-aim and egotism, and attended with great effort.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P60]] Sloka18.24 18.24
+
+यत्तु  
+यत्तु कामेप्सुना  
+कामेप्सुना  
+कामेप्सुना कर्म  
+कर्म  
+कर्म साहङ्कारेण  
+साहङ्कारेण  
+साहङ्कारेण वा  
+वा  
+वा पुनः  
+पुनः  
+पुनः ।  
+क्रियते  
+क्रियते बहुलायासं  
+बहुलायासं  
+बहुलायासं तद्राजसमुदाहृतम्  
+तद्राजसमुदाहृतम्  
+तद्राजसमुदाहृतम् ।।।।।।।। 24 ॥  
+24 ॥  
+तु But यत् कर्म that karma which is performed कामेप्सुना with the desire to attain fruits सांहङ्कारेण वा  
+and with the egoistic feeling that ‘I am doing this’, पुन: बहुलायासं क्रियते and again is performed with  
+a great deal of effort तत् राजसमुदाहृतम् that is said to be raajasa.  
+यत्  
+यत् तुतुतुतु पुनः  
+पुनः  
+पुनः कामेप्सुना  
+कामेप्सुना  
+कामेप्सुना - फलप्रेप्सुना  
+फलप्रेप्सुना  
+फलप्रेप्सुना साहंकारेण  
+साहंकारेण  
+साहंकारेण वा  
+वा  
+वा, , , , वाशब्दः  
+वाशब्दः  
+वाशब्दः चार्थे  
+चार्थे  
+चार्थे, , , , कर्तृत्वाभिमानयुक्तेन  
+कर्तृत्वाभिमानयुक्तेन  
+कर्तृत्वाभिमानयुक्तेन च, , , , बहुलायासं  
+बहुलायासं  
+बहुलायासं यत्  
+यत्  
+यत् कर्म  
+कर्म  
+कर्म क्रि  
+क्रि  
+क्रियते  
+यते  
+यते;  
+तत्  
+तत् राजसम्  
+राजसम्  
+राजसम् - ' ' ' 'बहुलायासम्  
+बहुलायासम्  
+बहुलायासम् इदं  
+इदं  
+इदं कर्म  
+कर्म  
+कर्म मया  
+मया  
+मया एव  
+एव  
+एव क्रियते  
+क्रियते  
+क्रियते' ' ' ' इत्येवंरूपाभिमानयुक्तेन  
+इत्येवंरूपाभिमानयुक्तेन  
+इत्येवंरूपाभिमानयुक्तेन यत्  
+यत्  
+यत् कर्म  
+कर्म  
+कर्म क्रियते  
+क्रियते  
+क्रियते तद्  
+तद्  
+तद् राजसम्  
+राजसम्  
+राजसम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+यत्  
+यत् तुतुतुतु पुनः  
+पुनः  
+पुनः कामेप्सुना  
+कामेप्सुना  
+कामेप्सुना - फलप्रेप्सुना  
+फलप्रेप्सुना  
+फलप्रेप्सुना – And again whatever karma is performed by one who is interested  
+
+And again whatever karma is performed by one who is interested in fruits,
+
+साहंकारेण  
+साहंकारेण वा  
+वा  
+वा, , , , वाशब्दः  
+वाशब्दः  
+वाशब्दः चा  
+चा  
+चार्थेर्थेर्थेर्थे, , , , कर्तृत्वाभिमानयुक्तेन  
+कर्तृत्वाभिमानयुक्तेन  
+कर्तृत्वाभिमानयुक्तेन च - the word vaa is in the sense of  
+
+the word vaa is in the sense of
+
+the word vaa is in the sense of च meaning and, with  
+
+meaning and, with the misconceived notion of agency,
+
+बहुलायासं  
+बहुलायासं यत्  
+यत्  
+यत् कर्म  
+कर्म  
+कर्म क्रियते  
+क्रियते  
+क्रियते;- and performed with a lot of exertion,  
+
+and performed with a lot of exertion,
+
+तत्  
+तत् राजसम्  
+राजसम्  
+राजसम् – that is raajasa.  
+
+that is raajasa.
+
+Page 60 of 83
+
+[[P61]] 'बहुलायासम्  
+बहुलायासम्  
+बहुलायासम् इदं  
+इदं  
+इदं कर्म  
+कर्म  
+कर्म मया  
+मया  
+मया एव  
+एव  
+एव क्रियते  
+क्रियते  
+क्रियते' ' ' ' इत्येवंरूपाभिमानयुक्तेन  
+त्येवंरूपाभिमानयुक्तेन  
+त्येवंरूपाभिमानयुक्तेन यत्  
+यत्  
+यत् कर्म  
+कर्म  
+कर्म क्रियते  
+क्रियते  
+क्रियते तद्  
+तद्  
+तद् राजसम्  
+राजसम्  
+राजसम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – the meaning is  
+
+the meaning is that whatever karma is performed with the wrong selfish feeling that ‘I am only that whatever karma is performed with the wrong selfish feeling that ‘I am only performing this erforming this karma which involves karma which involves enormous enormous enormous effort ‘ effort ‘ effort ‘ – that is said to be raajasa karma.
+
+that is said to be raajasa karma.
+
+कामेप्सुना – This means one who is desirous in general. But based on previous sloka where it was  
+told अफलप्रेप्सुना, this means the opposite of that and hence commented as फलप्रेप्सुना.  
+वा – Explained as वा शब्द: चार्थे. The word वा means विकल्प or anyone among options in general  
+
+but here there is no scope for vikalpa and hence it is to be taken to mean ‘and’.
+
+बहुलायासम् – The quality of rajas makes one to act. When rajas is more, it leads to even  
+unwanted exertion and then becomes बहुलायासम्.  
+साहङ्कारेण – Indicates the misconceived feeling that for all works self only is the cause – सर्वत्र स्  
+वयमेव हेतु: इत्यभिमान: Swamy Deshikan explains.  
+
+Sloka
+</details>

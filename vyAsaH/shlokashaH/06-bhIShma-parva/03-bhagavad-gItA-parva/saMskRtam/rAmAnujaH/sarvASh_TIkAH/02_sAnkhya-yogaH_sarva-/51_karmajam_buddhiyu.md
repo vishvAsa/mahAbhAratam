@@ -44,3 +44,94 @@ Those who possess this evenness of mind while performing actions and relinish th
 
 'The wisdom-united forsake work-born fruit; and released from bondage of birth, repair indeed to that state which is free of ill.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P1]] Sloka 51
+
+कर्मजं  
+बुद्धियुक्ता  
+हि  
+फलं  
+त्यक्त्वा  
+मनीषिण  
+: ।  
+जन्मबन्धविनिर्मुक्ता  
+: पदं  
+गच्छन्त्यनामयम्  
+॥ 51 ॥  
+बुद्धियुक्ता: People who are having the बुद्धियोग as told earlier मनीषिण: such  
+knowledgeable ones कर्मजं फलं त्यक्त्वा having rejected the fruits coming from  
+karmas, जन्मबन्धविनिर्मुक्ता: having been released from the bondage of samsara  
+of the type of births अनामयं पदं गच्छन्ति go to the place where there is no  
+
+grief.
+
+बुद्धियोगयुक्ताः  
+कर्मजं  
+फलं  
+त्यक्त्वा  
+कम  
+कर्म  
+कुर्वन्तः  
+, तस्माद्  
+जन्मबन्धविनिर्मुक्ताः  
+अनामयं  
+पदं  
+गच्छन्ति  
+। हि  
+प्रसिद्धम्  
+एतत्  
+सर्वासु  
+उपनिषत्सु  
+इत्यर्थः  
+। 51 ।  
+बुद्धियोगयुक्ताः  
+कर्मजं  
+फलं  
+त्यक्त्वा  
+कम  
+कर्म  
+कुर्वन्तः  
+, तस्माद्  
+जन्मबन्धविनिर्मुक्ताः  
+अनामयं  
+पदं  
+गच्छन्ति  
+
+– For one who
+
+is interested in gaining अमृतत्व having got rid of the bondage of the  
+form of fruits of karmas, the हेतु and फलभाव is told here – those who  
+have their mind steadfast in बुद्धियोग, do karma rejecting such fruits  
+which bind one to samsara because the phala coming from karmas (कर्मजं  
+फलं) is सांसारिक. So they are जन्मबन्धविनिर्मुक्ता: - Here it is not जन्म and बन्ध as  
+two different things but जन्मना बन्ध: जन्मबन्ध:, बन्ध is स्वच्छन्दत्वहानि: or जन्मैव  
+बन्ध:. बन्ध is due to जन्म only. That itself is bandha.  
+
+They reject the phala of the karmas but not the karmas – they keep
+
+doing karmas – कर्म कुर्वन्त:.  
+
+Page 1 of 33
+
+[[P2]] अनामयं पदम् – अनामयं means सर्वोपद्रवरहितम् । स्थानविशेष or परमप्राप्यं परमात्मस्वरूपं, or  
+ह्मपर्यन्तजीवस्वरूपं वा according to prakarana. पद्यते गम्यते इति पदम्. All three are  
+साक्षात् वा अन्यथा वा मुक्तप्राप्यत्वात् पदशब्दवाच्य. मोक्ष is स्वस्वरूपाविर्भावपूर्वकब्रह्मप्राप्ति or  
+देशविशेषप्राप्तिपूर्वकप्राप्ति – so all are to be told. Jivatman’s svarupa aavirbhaava  
+
+is also there. This is told in Vedartha Sangraha by Bhashyakarar – all
+
+are in moksha. In this Prakarana, karmayoga is परम्परया मोक्षसाधन. All  
+these are मुक्तप्राप्य – either directly or परंपरया.  
+Here Shankarabhashya says विष्णो: मोक्षाख्यं परमं पदं गच्छन्ति.  
+हि  
+प्रसिद्धम्  
+एतत्  
+सर्वासु  
+उपनिषत्सु  
+इत्यर्थः  
+- हि shabda is प्रसिद्धिपर – shows प्रसिद्धि. This is  
+
+well known in all upanishats.
+</details>

@@ -347,3 +347,208 @@ The Lord said Listen attentively to My words imparting knowledge to you, by whic
 
 ‘Hearken, Pārtha! how thou canst know Me, with certitude, in My finality, by thy mind placed in love with Me; and—relying on Me—by engaging in (bhakti-)yoga.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P9]] Sloka 1
+
+श्रीभगवानुवाच  
+मय्यासक्तमना  
+मय्यासक्तमना: : : : पार्थ  
+पार्थ  
+पार्थ योगं  
+योगं  
+योगं युञ्जन्  
+युञ्जन्  
+युञ्जन् मदाश्रय  
+मदाश्रय  
+मदाश्रय: : : : ।  
+असंशयं  
+असंशयं समग्रं  
+समग्रं  
+समग्रं मां  
+मां  
+मां यथा  
+यथा  
+यथा ज्ञास्यसि  
+ज्ञास्यसि  
+ज्ञास्यसि तत्  
+तत्  
+तत् श्रुणु  
+श्रुणु  
+श्रुणु ॥ 1 ॥  
+1 ॥  
+पार्थ Hey Arjuna, मयि आसक्तमना: having a mind interested in ME only मदाश्रय: having taken ME as  
+refuge असंशयं समग्रं without any doubt, complete with form, attributes, glory etc. माम् यथा ज्ञास्यसि  
+with which knowledge you will know तत् श्रुणु listen to that knowledge.  
+मयि  
+मयि आभिमुख्येन  
+आभिमुख्येन  
+आभिमुख्येन सक्तमनाः  
+सक्तमनाः  
+सक्तमनाः मत्प्रियत्वातिरेकेण  
+मत्प्रियत्वातिरेकेण  
+मत्प्रियत्वातिरेकेण मत्स्वरूपेण  
+मत्स्वरूपेण  
+मत्स्वरूपेण गुणैः  
+गुणैः  
+गुणैः च चेष्टितेन  
+चेष्टितेन  
+चेष्टितेन मद्विभूत्या  
+मद्विभूत्या  
+मद्विभूत्या विश्लेषे  
+विश्लेषे  
+विश्लेषे सति  
+सति  
+सति तत्क्षणाद्  
+तत्क्षणाद्  
+तत्क्षणाद् एव  
+एव  
+विशीर्यमाण  
+विशीर्यमाण-स्वरूपतयास्  
+वरूपतयास्  
+वरूपतया मयि  
+मयि  
+मयि सुगाढं  
+सुगाढं  
+सुगाढं बद्धमनाः  
+बद्धमनाः  
+बद्धमनाः - Being favourable to  
+
+Being favourable to Being favourable to ME
+
+ME  
+
+ME, having his mind deeply , having his mind deeply interested in interested in ME
+
+ME  
+
+ME - meaning having fixed his mind in meaning having fixed his mind in meaning having fixed his mind in ME
+
+ME  
+
+ME very firmly as his essential nature itself very firmly as his essential nature itself would completely be lost when there is the slightest separation from MY nature, attribute would completely be lost when there is the slightest separation from MY nature, attributes, s, divine acts and my glory.
+
+तथा  
+तथा मदाश्रय  
+मदाश्रय  
+मदाश्रय:-स्वयंस्  
+वयंस्  
+वयं च मया  
+मया  
+मया विना  
+विना  
+विना विशीर्यमाणतया  
+विशीर्यमाणतया  
+विशीर्यमाणतया मदाश्रयो  
+मदाश्रयो  
+मदाश्रयो मदेकाधारः  
+मदेकाधारः  
+मदेकाधारः, , , , -As else even his very existence  
+
+As else even his very existence would be lost without would be lost without ME
+
+ME  
+
+ME and so is fully dependant on ME and so having ME only as the and so is fully dependant on ME and so having ME only as the support,
+
+मद्योगं  
+मद्योगं युञ्जन्  
+युञ्जन्  
+युञ्जन् - योक्तुं  
+योक्तुं  
+योक्तुं प्रवृत्तो  
+प्रवृत्तो  
+प्रवृत्तो योगविषयभूतं  
+योगविषयभूतं  
+योगविषयभूतं माम्  
+माम्  
+माम् असंशयं  
+असंशयं  
+असंशयं निःसंशयं  
+निःसंशयं  
+निःसंशयं, , , , समग्रं  
+समग्रं  
+समग्रं –सकलं  
+सकलं  
+सकलं, , , , – endeavouring to meditate on  
+
+endeavouring to meditate on ME and knowing ME who is the object of meditation without any doubts, completely,
+
+यथा  
+यथा ज्ञास्यसि  
+ज्ञास्यसि  
+ज्ञास्यसि-येन  
+येन  
+येन ज्ञानेन  
+ज्ञानेन  
+ज्ञानेन उक्तेन  
+उक्तेन  
+उक्तेन ज्ञास्यसि  
+ज्ञास्यसि  
+ज्ञास्यसि; ; ; ; तद्  
+तद्  
+तद् ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् अवहितमनाः  
+अवहितमनाः  
+अवहितमनाः त्वं  
+त्वं  
+त्वं शृणु  
+शृणु  
+शृणु – by the instructi  
+
+by the instructi by the instruction of which on of which knowledge you will know, that knowledge having a concentrated calm mind listen to knowledge you will know, that knowledge having a concentrated calm mind listen to ME
+
+ME  
+
+ME.
+
+The real nature of Paramatman told as माम् - taught to be worshipped is told here. By this  
+उपासना on the Lord would be possible.  
+
+Page 9 of 81
+
+[[P10]] मयि आभिमुख्येन सक्तमनाः – The उपसर्ग आ in आसक्तमना: indicates the आभिमुख्य or favourable  
+
+disposition towards HIM which is needed for upasana.
+
+मत्प्रियत्वातिरेकेण – One for whom I am the object of Loving worship is मत्प्रिय. Being like that is  
+मत्प्रियत्व. That is due to excessive love towards Paramatman.  
+मत्स्वरूपेण गुणैः च चेष्टितेन मद्विभूत्या – The word विभूति or glory indicates HIS retinue, followers, divine  
+
+weapons etc which are unique to HIM.
+
+विश्लेषे सति – The meaning of विश्लेष is not being able to experience HIM as desired.  
+तत्क्षणाद् एव विशीर्यमाण-स्वरूपतया – That the bhakta becomes incapable of doing anything is  
+indicated as विशीर्यमाणस्वरूपतया. That applies to the mind here.  
+मयि सुगाढं बद्धमनाः तथा मदाश्रय:-स्वयं च मया विना विशीर्यमाणतया मदाश्रयः मदेकाधारः, - The meaning of  
+मदाश्रय: is मदेकाधार: having ONLY HIM as the support. It is like the usage अप् भक्षा: which means  
+the ascetics live on only water and nothing else. Similarly मदाश्रय: means मदेकाधार:. That means  
+
+for HIM experiencing the SUPREME only is the support.
+
+मद्योगं युञ्जन् - योक्तुं प्रवृत्तो – The word योग indicates the knowledge of the Supreme who is to be  
+
+meditated upon and which is useful to Yoga and not actual practice of Yoga. That is shown as
+
+योक्तुं प्रवृत्त:.  
+योगविषयभूतं माम् – What is to be known before starting Yoga is told as योगविषयभूतम्.  
+असंशयं निःसंशयं, समग्रं –सकलं, - The word समग्र means knowling HIM qualified by all modes – HIS  
+सर्वप्रकारविशिष्टत्व. Becaue all doubts would get cleared only on knowing the object of meditation  
+
+qualified by all modes.
+
+यथा ज्ञास्यसि-येन ज्ञानेन उक्तेन ज्ञास्यसि; तद् ज्ञानम् अवहितमनाः त्वं शृणु – Though Arjuna is listening only,  
+even then Krishna says शृणु – to indicate that what is going to be taught now is the most  
+important thing and needs a lot more concentration. In the next sloka Krishna says वक्ष्यामि and  
+here HE says शृणु. To show that उक्ति and श्रवण are about the same aspect, the word यथा in यथा  
+ज्ञास्यसि is commented as येन ज्ञानेन (inline with next sloka ज्ञानं तेऽहम्).  
+
+Page 10 of 81 [[P11]] The teachings which are to be heard by Arjuna now are not taught anywhere else in this way. Krishna himself, the Supreme Brahman, is teaching the most secret teachings about the
+
+realities and so it needs lot of concentration. It is said in Kathopanishat that श्रवणायापि बहुभिर्यो न  
+लभ्य: शृण्वन्तोऽपि बहवो यं न विद्यु:. Even hearing about such great truths or realities is very very  
+
+difficult and not available to many and so on.
+</details>

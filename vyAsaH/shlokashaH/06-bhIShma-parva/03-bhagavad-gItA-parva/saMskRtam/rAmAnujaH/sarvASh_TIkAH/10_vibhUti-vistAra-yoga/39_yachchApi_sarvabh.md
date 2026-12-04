@@ -105,3 +105,482 @@ By this He makes it clear that He, being the Self of all things, is the ground f
 
 'And what the seed of all things is, Arjuna! that itself I am.footnote{Cp. Bh: Gī: XIV-4 and Bhāg: XI-16.} Mutable or immutable, nothing exists that, without Me, can exist.'footnote{Cp. Bh: Gī: VII-6½.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P72]] Sloka 10.39
+
+यच्चापि  
+यच्चापि सर्वभूतानां  
+सर्वभूतानां  
+सर्वभूतानां बीजं  
+बीजं  
+बीजं तदहमर्जुन  
+तदहमर्जुन  
+तदहमर्जुन ।  
+न तदस्ति  
+तदस्ति  
+तदस्ति विना  
+विना  
+विना यत्स्यान्मया  
+यत्स्यान्मया  
+यत्स्यान्मया भूतं  
+भूतं  
+भूतं चराचरम्  
+चराचरम्  
+चराचरम् ।।।।।।।। 39 ॥  
+39 ॥  
+अर्जुन Hey Arjuna, सर्वभूतानां for all beings यच्चापि बीजं whatever is the cause तत् अहम् that I am only.  
+मयाविना Without ME यत् चराचरभूतं whatever being movable or immovable स्यात् whether exists if  
+asked तत् नास्ति that does not exist.  
+सर्वभूतानां  
+सर्वभूतानां सर्वावस्थावस्थितानां  
+सर्वावस्थावस्थितानां  
+सर्वावस्थावस्थितानां तत्तदवस्थाबीजभूतं  
+तत्तदवस्थाबीजभूतं  
+तत्तदवस्थाबीजभूतं प्रतीयमानम्  
+प्रतीयमानम्  
+प्रतीयमानम् अप्रतीयमानं  
+अप्रतीयमानं  
+अप्रतीयमानं च यत्  
+यत्  
+यत्, , , , तदहम्  
+तदहम्  
+तदहम् एव  
+एव  
+एव । भूतजातं  
+भूतजातं  
+भूतजातं मया  
+मया  
+आत्मतया  
+आत्मतया अवस्थितेन  
+अवस्थितेन  
+अवस्थितेन विना  
+विना  
+विना यत्  
+यत्  
+यत् स्यात्स्  
+यात्स्  
+यात् न तद्  
+तद्  
+तद् अस्ति  
+अस्ति  
+अस्ति । 'अहमात्मा  
+अहमात्मा  
+अहमात्मा गुडोकेश  
+गुडोकेश  
+गुडोकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।' (10  
+
+' (10 ' (10-20)
+
+20)
+
+20) इति  
+इति  
+इति प्रक्रमात्  
+प्रक्रमात्  
+प्रक्रमात्, , , ,  
+'न तदस्ति  
+तदस्ति  
+तदस्ति विना  
+विना  
+विना यत्स्यान्म  
+यत्स्यान्म  
+यत्स्यान्मया  
+या  
+या भूतं  
+भूतं  
+भूतं चराचरम्  
+चराचरम्  
+चराचरम् ।' ' ' ' इति  
+इति  
+इति अत्रअत्रअत्रअत्र अपि  
+अपि  
+अपि आत्मतया  
+आत्मतया  
+आत्मतया अवस्थानम्  
+अवस्थानम्  
+अवस्थानम् एव  
+एव  
+एव विवक्षितम्  
+विवक्षितम्  
+विवक्षितम् । सर्वं  
+सर्वं  
+सर्वं वस्तुजातं  
+वस्तुजातं  
+सर्वावस्थं  
+सर्वावस्थं मया  
+मया  
+मया आत्मभूतेन  
+आत्मभूतेन  
+आत्मभूतेन युक्तं  
+युक्तं  
+युक्तं स्यात्स्  
+यात्स्  
+यात् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । अनेन  
+अनेन  
+अनेन सर्वस्य  
+सर्वस्य  
+सर्वस्य अस्य  
+अस्य  
+अस्य सामानाधिकरण्यनिर्देशस्य  
+सामानाधिकरण्यनिर्देशस्य  
+सामानाधिकरण्यनिर्देशस्य आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितिः  
+अवस्थितिः  
+अवस्थितिः एव  
+एव  
+हेतुः  
+हेतुः इति  
+इति  
+इति प्रकटयति  
+प्रकटयति  
+प्रकटयति ।  
+सर्वभूतानां  
+सर्वभूतानां सर्वावस्थावस्थितानां  
+सर्वावस्थावस्थितानां  
+सर्वावस्थावस्थितानां तत्तद  
+तत्तद  
+तत्तदवस्थाबीजभूतं  
+वस्थाबीजभूतं  
+वस्थाबीजभूतं प्रतीयमानम्  
+प्रतीयमानम्  
+प्रतीयमानम् अप्रतीयमानं  
+अप्रतीयमानं  
+अप्रतीयमानं च यत्  
+यत्  
+यत्, , , , तदहम्  
+तदहम्  
+तदहम् एव  
+एव  
+एव – For all beings  
+
+For all beings existing in all states the cause of those respective states where seen or unseen, whatever it is, I am only that.
+
+भूतजातं  
+भूतजातं मया  
+मया  
+मया आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितेन  
+अवस्थितेन  
+अवस्थितेन विना  
+विना  
+विना यत्  
+यत्  
+यत् स्यात्स्  
+यात्स्  
+यात् न तद्  
+तद्  
+तद् अस्ति  
+अस्ति  
+अस्ति – If it is ask  
+
+If it is ask If it is asked whether there is any being ed whether there is any being that does not have me as the inner Self, answer is such a thing does not exist.
+
+'अहमात्मा  
+अहमात्मा  
+अहमात्मा गुडोकेश  
+गुडोकेश  
+गुडोकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।' (10  
+
+' (10 ' (10-20)
+
+20)
+
+20) इति  
+इति  
+इति प्रक्रमात्  
+प्रक्रमात्  
+प्रक्रमात्, ', ', ', 'न तदस्ति  
+तदस्ति  
+तदस्ति विना  
+विना  
+विना यत्स्यान्मया  
+यत्स्यान्मया  
+यत्स्यान्मया भूतं  
+भूतं  
+भूतं चराचरम्  
+चराचरम्  
+चराचरम् ।' ' ' ' इति  
+इति  
+इति अत्रअत्रअत्रअत्र  
+अपि  
+अपि आत्मतया  
+आत्मतया  
+आत्मतया अवस्थानम्  
+अवस्थानम्  
+अवस्थानम् एव  
+एव  
+एव विवक्षि  
+विवक्षि  
+विवक्षितम्  
+तम्  
+तम् – In the beginning it was told that ‘Hey Arjuna, I am residing  
+
+In the beginning it was told that ‘Hey Arjuna, I am residing in the heart of all beings as the Self’ and even here my existence as the Self only is meant as told ‘There is no being movable or immovable that is without ME’.
+
+सर्वं  
+सर्वं वस्तुजातं  
+वस्तुजातं  
+वस्तुजातं सर्वावस्थं  
+सर्वावस्थं  
+सर्वावस्थं मया  
+मया  
+मया आत्मभूतेन  
+आत्मभूतेन  
+आत्मभूतेन युक्तं  
+युक्तं  
+युक्तं स्यात्स्  
+यात्स्  
+यात् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - That means the entire group of substances are  
+
+That means the entire group of substances are existing united with ME only in all states.
+
+Page 72 of 77
+
+[[P73]] अनेन  
+अनेन सर्वस्य  
+सर्वस्य  
+सर्वस्य अस्य  
+अस्य  
+अस्य सामानाधिकरण्यनिर्देशस्य  
+सामानाधिकरण्यनिर्देशस्य  
+सामानाधिकरण्यनिर्देशस्य आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितिः  
+अवस्थितिः  
+अवस्थितिः एव  
+एव  
+एव हेतुः  
+हेतुः  
+हेतुः इति  
+इति  
+इति प्रकटयति  
+प्रकटयति  
+प्रकटयति – By telling thus, the  
+
+By telling thus, the basis for addressing basis for addressing Bhagavan as everything in concomitant co Bhagavan as everything in concomitant co Bhagavan as everything in concomitant co-ordination is the fact of HIS ordination is the fact of HIS existing as the Self in everything is indicated here.
+
+सर्वभूतानां  
+सर्वभूतानां सर्वावस्थावस्थितानां  
+सर्वावस्थावस्थितानां  
+सर्वावस्थावस्थितानां तत्तदवस्थाबीजभूतं  
+तत्तदवस्थाबीजभूतं  
+तत्तदवस्थाबीजभूतं – The word  
+
+The word
+
+The word बीजम्  
+बीजम्  
+बीजम् here does not denote  
+
+here does not denote
+
+here does not denote प्रधान  
+प्रधान  
+प्रधान alone  
+
+alone because that is not the dire because that is not the direct cause of all beings. It does not denote paddy and such seeds. ct cause of all beings. It does not denote paddy and such seeds. That is because the sloka says
+
+That is because the sloka says सर्वभूत  
+सर्वभूत  
+सर्वभूत which includes movables also and mere seeds are not  
+
+which includes movables also and mere seeds are not associated with them as causes. So it denotes the substance which is in the causal state necessary a necessary as the cause for the respective substances which are effects. Since Bhagavan said s the cause for the respective substances which are effects. Since Bhagavan said
+
+अहमादिश्च  
+अन्तश्च  
+
+(10 (10 (10-20) meaning HE is the cause of 20) meaning HE is the cause of
+
+20) meaning HE is the cause of प्राकृत  
+प्राकृत  
+प्राकृत and  
+
+and
+
+and नैमित्तिक  
+नैमित्तिक  
+नैमित्तिक सृष्टि  
+सृष्टि  
+सृष्टि, by this it means that  
+
+, by this it means that for
+
+for नित्यसृष्टि  
+नित्यसृष्टि  
+नित्यसृष्टि also HE only is the cause due to having those causes a  
+
+also HE only is the cause due to having those causes a also HE only is the cause due to having those causes as HIS body. s HIS body.
+
+प्रतीयमानम्  
+प्रतीयमानम् अप्रतीयमानं  
+अप्रतीयमानं  
+अप्रतीयमानं च यत्  
+यत्  
+यत्, , , , तदहम्  
+तदहम्  
+तदहम् एव  
+एव  
+एव – Here  
+
+Here
+
+Here अप्रतीयमानम्  
+अप्रतीयमानम्  
+अप्रतीयमानम् includes  
+
+includes
+
+includes अनुमान  
+अनुमान  
+अनुमान etc through which they  
+
+etc through which they are known.
+
+भूतजातं  
+भूतजातं मया  
+मया  
+मया आत्मतया  
+आत्मतया  
+आत्मतया अवस्थितेन  
+अवस्थितेन  
+अवस्थितेन विना  
+विना  
+विना यत्  
+यत्  
+यत् स्यात्स्  
+यात्स्  
+यात् न तद्  
+तद्  
+तद् अस्ति  
+अस्ति  
+अस्ति । 'अहमात्मा  
+अहमात्मा  
+अहमात्मा गुडोकेश  
+गुडोकेश  
+गुडोकेश सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः  
+सर्वभूताशयस्थितः ।' (10  
+
+' (10 ' (10-20)
+
+20)
+
+इति  
+इति प्रक्रमात्  
+प्रक्रमात्  
+प्रक्रमात्, ', ', ', 'न तदस्ति  
+तदस्ति  
+तदस्ति वि  
+वि  
+विना  
+ना  
+ना यत्स्यान्मया  
+यत्स्यान्मया  
+यत्स्यान्मया भूतं  
+भूतं  
+भूतं चराचरम्  
+चराचरम्  
+चराचरम् ।' ' ' ' इति  
+इति  
+इति अत्रअत्रअत्रअत्र अपि  
+अपि  
+अपि आत्मतया  
+आत्मतया  
+आत्मतया अवस्थानम्  
+अवस्थानम्  
+अवस्थानम् एव  
+एव  
+एव विवक्षितम्  
+विवक्षितम्  
+विवक्षितम् । सर्वं  
+सर्वं  
+वस्तुजातं  
+वस्तुजातं सर्वावस्थं  
+सर्वावस्थं  
+सर्वावस्थं मया  
+मया  
+मया आत्मभूतेन  
+आत्मभूतेन  
+आत्मभूतेन युक्तं  
+युक्तं  
+युक्तं स्यात्स्  
+यात्स्  
+यात् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । अनेन  
+अनेन  
+अनेन सर्वस्य  
+सर्वस्य  
+सर्वस्य अस्य  
+अस्य  
+अस्य सामानाधिकरण्यनिर्देशस्य  
+सामानाधिकरण्यनिर्देशस्य  
+सामानाधिकरण्यनिर्देशस्य आत्मतया  
+आत्मतया  
+अवस्थितिः  
+अवस्थितिः एव  
+एव  
+एव हेतुः  
+हेतुः  
+हेतुः इति  
+इति  
+इति प्रकटयति  
+प्रकटयति  
+प्रकटयति – The aspect of  
+
+The aspect of
+
+The aspect of अविनाभाव  
+अविनाभाव  
+अविनाभाव is t  
+
+is t is taught here in order to dispel any doubt aught here in order to dispel any doubt regarding the existence of
+
+regarding the existence of असत्व  
+असत्व  
+असत्व and such things different from Bhagavan. It is made clear that  
+
+and such things different from Bhagavan. It is made clear that there is nothing in this world which does not have ME as its Self. So this aspect of
+
+there is nothing in this world which does not have ME as its Self. So this aspect of अविनाभूतत्व  
+अविनाभूतत्व  
+अविनाभूतत्व is  
+
+is due to
+
+due to शरीरात्मभाव  
+शरीरात्मभाव  
+शरीरात्मभाव. . . . And because the  
+
+And because the
+
+And because the अविनाभाव  
+अविनाभाव  
+अविनाभाव is told in the beginning and at conclusion, it  
+
+is told in the beginning and at conclusion, it indicates that the
+
+indicates that the सामानाधिकरण्य  
+सामानाधिकरण्य  
+सामानाधिकरण्य that is taught with things other than substances is also possible  
+
+that is taught with things other than substances is also possible as the substances where they reside are also
+
+as the substances where they reside are also शरीर  
+शरीर  
+शरीर of Bhagavan.  
+
+of Bhagavan.
+</details>

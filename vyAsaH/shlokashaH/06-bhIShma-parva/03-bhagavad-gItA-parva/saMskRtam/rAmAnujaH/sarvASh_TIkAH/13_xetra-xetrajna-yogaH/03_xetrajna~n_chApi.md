@@ -1071,3 +1071,42 @@ The object of this long polemical passage is to refute the Advaitic interpretati
 
 ‘Listen from Me briefly, what that Kshetra is, its purpose, its mutations, its origin, its nature; and what he (Kshetrajña) is, and his powers.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P39]] Sloka 13.3
+
+तnrेFं यï यादृ¼च यिtका…र यत² यत् ।  
+स च यो यn]भाव² तnसमासेन मे शृणु ।। 3 ॥  
+तत् rेFं That kshetra यï of what material it is made of यादृक् of what nature च् यिtका…र what kind of  
+modifications it undergoes यत² from which source was it created यत् what is its essential nature  
+तत् that and स च that Kshetrajna य: what is his essential nature यn]भाव: what are his powers च  
+तत् all that समासेन briefly मे शृणु hear from me.  
+तत् rेFं यत् च - य÷°म्, यादृक् च - येषाम् आ¹यभूतम्, यिtका…र - ये च अTय विकाराः, यतः च - यतो हेतोः इदम्  
+उnप®ं, यTमै ]योजनाय उnप®म् इnयथRः । यत् - यnTवiपं च इदं, स च - स च rेFpो, यः – यnTवiप:, यn]भावः च - ये  
+च अTय ]भावाः, तत् सव± समासेन – संrेपेण, मे - मxः शृणु ।  
+तत् rेFं यत् च – य÷°म् – That kshetra is made of what material, यादृक् च - येषाम् आ¹यभूतम् for what  
+kind of objects is it the support, यिtका…र - ये च अTय विकाराः, - what modifications does it undergo,  
+यतः च - यतो हेतोः इदम् उnप®ं, यTमै ]योजनाय उnप®म् इnयथRः - means from which source or cause is it  
+created, that means for what purpose is it created।  
+यत् - यnTवiपं च इदं – what is its essential nature, स च - स च rेFpो, यः – यnTवiप: - and that  
+kshetrajna – what is his essential nature, यn]भावः च - ये च अTय ]भावाः – what are his powers, तत्  
+सव± समासेन – संrेपेण, मे - मxः शृणु – hear from me all these details briefly.  
+
+While Arjuna is listening to Krishna’s teaching all the time, Krishna asks him to listen to him specifically as this is something very important.
+
+Page 39 of 112
+
+[[P40]] य÷°म् – Considering what is taught next in 5th and 6th slokas starting with महाभूतानि and till  
+सkघात:, the meaning of यत् told at the beginning and end of the sloka and commented as य÷°म्.  
+यादृक् – The sharira is an abode to senses is told later here and considering that this is  
+commented as येषाम् आ¹यभूतम्.  
+यिtका…र – whatever modifications are the effects of this body are meant here.  
+यत: - This does not mean उपादान etc here. That was told earlier. So यतो हेतो: is bhashya. That  
+specific cause is told as चेतनाधृति: (it is the support for a bound self) in 6th sloka. So bhashya is  
+यTमै ]योजनाय.  
+यnTवiपम् – The svarupa is that it is a सkघात – union or collectivity.  
+स च यो यn]भाव² – Since Bhagavan said rेFpं चापि मां विि© it may look as though स च is about  
+Paramatman. But in order to make it clear it is not, bhashya is स च rेFp:  
+य: यn]भाव: - These two words address the essential nature and modes of the self.
+</details>

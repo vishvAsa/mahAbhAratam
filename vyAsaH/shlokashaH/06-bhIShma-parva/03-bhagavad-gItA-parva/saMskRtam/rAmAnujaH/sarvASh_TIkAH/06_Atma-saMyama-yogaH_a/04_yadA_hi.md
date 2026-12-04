@@ -78,3 +78,159 @@ Sri Krsna further elucidates the same:
 
 ‘Then is he called yoga-perfected (fixed in meditation) when he has ceased from loving sense-objects and (sense-) promptings; when he has shaken off every illusion.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P7]] Sloka 4
+
+कदा  
+कदा प्रतिष्ठितयोगो  
+प्रतिष्ठितयोगो  
+प्रतिष्ठितयोगो भवति  
+भवति  
+भवति?  
+
+?
+
+? इत्यत्र  
+इत्यत्र  
+इत्यत्र आह  
+आह  
+आह –  
+
+When a Yogi becomes
+
+When a Yogi becomes योगारूढ  
+योगारूढ  
+योगारूढ (climbs on to the tower of Yoga which is vision of the Self) is  
+
+(climbs on to the tower of Yoga which is vision of the Self) is going to be told in the following s going to be told in the following sloka.
+
+loka.
+
+यदा  
+यदा हि  
+हि  
+हि नेन्द्रियार्थेषु  
+नेन्द्रियार्थेषु  
+नेन्द्रियार्थेषु न कर्मस्वनुषज्जते  
+कर्मस्वनुषज्जते  
+कर्मस्वनुषज्जते ।  
+सर्वसङ्कल्पस᳗यासी  
+सर्वसङ्कल्पस᳗यासी योगारूढस्तदोच्यते  
+योगारूढस्तदोच्यते  
+योगारूढस्तदोच्यते ।।।।।।।। 4 ॥  
+4 ॥  
+
+Page 7 of 78
+
+[[P8]] यदा हि When that Karmayogi इन्द्रियार्थेषु न अनुषज्जते is not attached to the objects of the senses  
+कर्मसु and in those actions related to those sense objects न अनुषज्जते does not get attached, तदा at  
+that time सर्वसङ्कल्पसंन्यासी renouncing all sorts of desires, योगारूढ: उच्यते he is said to be  
+
+established in the vision of the Self.
+
+यदा  
+यदा अयं  
+अयं  
+अयं योगी  
+योगी  
+योगी तुतुतुतु आत्मैकानुभवस्वभावतया  
+आत्मैकानुभवस्वभावतया  
+आत्मैकानुभवस्वभावतया इन्द्रियार्थेषु  
+इन्द्रियार्थेषु  
+इन्द्रियार्थेषु आत्मव्य  
+तिरिक्तप्राकृतविषये  
+आत्मव्य  
+तिरिक्तप्राकृतविषयेषुषुषुषु तत्सम्बन्धिषु  
+तत्सम्बन्धिषु  
+तत्सम्बन्धिषु च कर्मसु  
+कर्मसु  
+कर्मसु न अनुषज्जते  
+अनुषज्जते  
+- न सङ्गम्  
+सङ्गम्  
+सङ्गम् अर्हति  
+अर्हति  
+अर्हति; ; ; ; तदा  
+तदा  
+तदा हि  
+हि  
+हि सर्वसंकल्पसंन्यासी  
+सर्वसंकल्पसंन्यासी  
+सर्वसंकल्पसंन्यासी योगारूढः  
+योगारूढः  
+योगारूढः इति  
+इति  
+इति उच्यते  
+उच्यते  
+उच्यते ।तस्माद्  
+।तस्माद्  
+।तस्माद् आरुरुक्षोः  
+आरुरुक्षोः  
+आरुरुक्षोः विषयानुभवार्हतया  
+विषयानुभवार्हतया  
+तदननुषङ्गाभ्यासरूपः  
+तदननुषङ्गाभ्यासरूपः कर्मयोग  
+कर्मयोग  
+कर्मयोग एव  
+एव  
+एव योगनिष्पत्तिकारणम्  
+योगनिष्पत्तिकारणम्  
+योगनिष्पत्तिकारणम् । अतो  
+अतो  
+अतो विषयाननुषङ्गाभ्यासरूपं  
+विषयाननुषङ्गाभ्यासरूपं  
+विषयाननुषङ्गाभ्यासरूपं कर्मयोगम्  
+कर्मयोगम्  
+कर्मयोगम् एव  
+एव  
+एव आरुरुक्षुः  
+आरुरुक्षुः  
+कुर्यात्  
+कुर्यात् ।  
+
+Wh When this Yogi becomes incapable of getting attached to the sense objects and the related en this Yogi becomes incapable of getting attached to the sense objects and the related actions which are opposed to the Self and are material in nature, due to his nature of experiencing only the Self, at that time being detached from or having renounced experiencing only the Self, at that time being detached from or having renounced all sort of all sort of desires he is said to be
+
+desires he is said to be योगारूढ  
+योगारूढ  
+योगारूढ or one who has climbed the heights of Yoga. For that reason  
+
+or one who has climbed the heights of Yoga. For that reason only, for one who is desirous of clim only, for one who is desirous of climbing the heights of Yoga, since he is still eligible for ing the heights of Yoga, since he is still eligible for experiencing the sense objects, Karmayoga which is of the form of continuous practice of non experiencing the sense objects, Karmayoga which is of the form of continuous practice of nonattachment to sense objects is the cause for attainment of vision of Self. So one who is an ttachment to sense objects is the cause for attainment of vision of Self. So one who is an
+
+आरुरुक्षु  
+आरुरुक्षु – desi  
+
+desi desirous of climbing the tower of Yoga, should practice Karmayoga only which is of the ous of climbing the tower of Yoga, should practice Karmayoga only which is of the form of renouncing the desire for sense objects.
+
+यदा अयं योगी – One who is practicing karmayoga till the vision of the Self is attained.  
+तु आत्मैकानुभवस्वभावतया इन्द्रियार्थेषु आत्मव्य  
+तिरिक्तप्राकृतविषयेषु – Since he is of the nature of  
+
+experiencing the Self, he would not be fit for desiring material sense objects which are opposed
+
+to the experience of the Self. The word प्राकृत in bhashys indicates अनित्यत्व, हेयत्व etc. that it is  
+
+impermanent, it is defective and to be rejected and so on.
+
+तत्सम्बन्धिषु च कर्मसु – This is not just about karmas which are ordained. Because they are not at all  
+
+associated with causing attachment by themselves. So there is no scope for prohibiting them.
+
+This is also not about अग्निहोत्र and such नित्यनैमित्तिक karmas as interpreted by other  
+commentators. Because for a वैदिक – one who is following the Vedas, detachment cannot  
+
+happen in such daily and occasional ordained duties. So what is prohibited here is only karmas Page 8 of 78 [[P9]] which are means to experience of sense objects and association with such karmas might happen to those who are interested in the experience of sense objects. Such karmas might be ordained or prohibited or neither but for one who is deeply desirous of experiencing sense objects, attachment in them or related karmas would happen. That only is to be prohibited here.
+
+That is why bhashya is तत्सम्बन्धिषु च कर्मसु.  
+न अनुषज्जते - न सङ्गम् अर्हति; - The interpretation here is also very interesting. If सङ्गं त्यजति or सङ्गम्  
+निवर्तयति etc is given as meaning for नानुषज्जते, it would mean getting rid of those attachments  
+which might happen by force. But the bhashya is न सङ्गम् अर्हति – which gives the meaning that  
+
+attachment does not happen by itself.
+
+तदा हि सर्वसंकल्पसंन्यासी योगारूढः इति उच्यते – This implies that one who is still attached to  
+experience of sense objects cannot become योगारूढ.  
+तस्माद् आरुरुक्षोः विषयानुभवार्हतया तदननुषङ्गाभ्यासरूपः कर्मयोग एव योगनिष्पत्तिकारणम् । अतो  
+विषयाननुषङ्गाभ्यासरूपं कर्मयोगम् एव आरुरुक्षुः कुर्यात् ।
+</details>

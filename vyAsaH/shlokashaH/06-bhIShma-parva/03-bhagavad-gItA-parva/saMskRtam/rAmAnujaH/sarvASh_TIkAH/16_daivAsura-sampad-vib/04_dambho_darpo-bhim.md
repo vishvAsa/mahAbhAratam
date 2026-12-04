@@ -150,3 +150,219 @@ These are the alities that are found in one born for a demoniac destiny. Asuras 
 
 'Ostentation, pride, and conceit, ire as also hauteur; and ignorance,—(these), Pārtha! become his who is born of the Non-divine kind.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P11]] Sloka 16.4
+
+दम्भो  
+दम्भो दर्पोऽभिमानश्च  
+दर्पोऽभिमानश्च  
+क्रोधः  
+क्रोधः  
+क्रोधः पारुष्यमेव  
+पारुष्यमेव  
+पारुष्यमेव च ।  
+अज्ञानं  
+अज्ञानं चाभिजातस्य  
+चाभिजातस्य  
+चाभिजातस्य पार्थ  
+पार्थ  
+पार्थ सम्पदमासुरीम्  
+सम्पदमासुरीम्  
+सम्पदमासुरीम् ।।।।।।।। 4 ॥  
+4 ॥  
+दम्भ: Practising dharma just for the sake of showing off that one is a very righteous person दर्प:  
+arrogance caused by experience of pleasures of sense objects, अतिमानश्च  
+
+pride not befitting
+
+one’s education and birth क्रोध: wrath as a result of causing injury to others पारुष्यमेव being rude  
+in speech च अज्ञानं absence of discriminatory knowledge of what ought to be done from what  
+
+Page 11 of 52
+
+[[P12]] should not be च पार्थ Hey Arjuna, आसुरीं सम्पदम् अभिजातस्य these qualities will be in one who is  
+
+born with a tendency to demonic nature.
+
+दम्भः  
+दम्भः - धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय धर्मानुष्ठानम्  
+धर्मानुष्ठानम्  
+धर्मानुष्ठानम् । दर्पः  
+दर्पः  
+दर्पः - कृत्याकृत्याविवेककरो  
+कृत्याकृत्याविवेककरो  
+कृत्याकृत्याविवेककरो विषयानुभवनिमित्तो  
+विषयानुभवनिमित्तो  
+विषयानुभवनिमित्तो हर्षः  
+हर्षः  
+हर्षः । अतिमानः  
+अतिमानः  
+अतिमानः च – स्  
+वविद्याभिजस्  
+वविद्याभिजन-अननुगुणोऽभिमानः  
+ननुगुणोऽभिमानः  
+ननुगुणोऽभिमानः । क्रोधः  
+क्रोधः  
+क्रोधः – परपीडाफल  
+परपीडाफल  
+परपीडाफल-चित्तविकारः  
+चित्तविकारः  
+चित्तविकारः । पारुष्यं  
+पारुष्यं  
+पारुष्यं - साधूनाम्  
+साधूनाम्  
+साधूनाम् उद्वेगकरः  
+उद्वेगकरः  
+उद्वेगकरः स्वभावःस्  
+वभावःस्  
+वभावः । अज्ञानं  
+अज्ञानं  
+– परावरतत्त्व  
+परावरतत्त्व  
+परावरतत्त्व-कृत्याकृत्याविवेकः  
+कृत्याकृत्याविवेकः  
+कृत्याकृत्याविवेकः । एते  
+एते  
+एते स्वभावाःस्  
+वभावाःस्  
+वभावाः आसुरीं  
+आसुरीं  
+आसुरीं संपदम्  
+संपदम्  
+संपदम् अभिजातस्य  
+अभिजातस्य  
+अभिजातस्य भवन्ति  
+भवन्ति  
+भवन्ति । असुरा  
+असुरा  
+असुरा भगवदाज्ञातिवृत्तिशीलाः  
+भगवदाज्ञातिवृत्तिशीलाः  
+भगवदाज्ञातिवृत्तिशीलाः ।  
+दम्भः  
+दम्भः - धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय धर्मानुष्ठानम्  
+धर्मानुष्ठानम्  
+धर्मानुष्ठानम् – Practice of dhar  
+
+Practice of dhar Practice of dharma for the sake of attaining fame as being a ma for the sake of attaining fame as being a very righteous person is dhambha.
+
+दर्पः  
+दर्पः - कृत्याकृत्याविवेककरो  
+कृत्याकृत्याविवेककरो  
+कृत्याकृत्याविवेककरो विषयानुभवनिमित्तो  
+विषयानुभवनिमित्तो  
+विषयानुभवनिमित्तो हर्षः  
+हर्षः  
+हर्षः – Arrogance is the elation caused on account of  
+
+Arrogance is the elation caused on account of experience of sense pleasures which results in inability to discriminate wha experience of sense pleasures which results in inability to discriminate what ought to be done t ought to be done and what should not to be done.
+
+अतिमानः  
+अतिमानः च – स्वविद्याभिजस्  
+वविद्याभिजस्  
+वविद्याभिजन-अननुगुणोऽभिमानः  
+ननुगुणोऽभिमानः  
+ननुगुणोऽभिमानः – Pride not suitable to one’s birth and education.  
+
+Pride not suitable to one’s birth and education.
+
+क्रोधः  
+क्रोधः – परपीडाफल  
+परपीडाफल  
+परपीडाफल-चित्तविकारः  
+चित्तविकारः  
+चित्तविकारः – Antagonistic feeling w  
+
+Antagonistic feeling w Antagonistic feeling which causes injury to others.
+
+hich causes injury to others.
+
+पारुष्यं  
+पारुष्यं - साधूनाम्  
+साधूनाम्  
+साधूनाम् उद्वेगकरः  
+उद्वेगकरः  
+उद्वेगकरः स्वभावःस्  
+वभावःस्  
+वभावः – Nature of causing causing stress to good natured people.  
+
+Nature of causing causing stress to good natured people.
+
+अज्ञानं  
+अज्ञानं – परावरतत्त्व  
+परावरतत्त्व  
+परावरतत्त्व-कृत्याकृत्याविवेकः  
+कृत्याकृत्याविवेकः  
+कृत्याकृत्याविवेकः – Not able to discriminate between the lower and higher  
+
+Not able to discriminate between the lower and higher realities as well as between what ou realities as well as between what ough gh ght to be done and what should not be done.
+
+t to be done and what should not be done.
+
+एते  
+एते स्वभावाःस्  
+वभावाःस्  
+वभावाः आसुरीं  
+आसुरीं  
+आसुरीं संपदम्  
+संपदम्  
+संपदम् अभिजातस्य  
+अभिजातस्य  
+अभिजातस्य भवन्ति  
+भवन्ति  
+भवन्ति – These qualities are in the nature of those who are  
+
+These qualities are in the nature of those who are born with aasuri sampath.
+
+असुरा  
+असुरा भगवदाज्ञातिवृत्तिशीलाः  
+भगवदाज्ञातिवृत्तिशीलाः  
+भगवदाज्ञातिवृत्तिशीलाः – Asuras are those who by nature go against the commandments of  
+
+Asuras are those who by nature go against the commandments of Bhagavan.
+
+दम्भ: धार्मिकत्वख्यापनाय – They practice dharma not because it is the command of Lord but just to  
+
+gain fame and show off that they are very righteous persons.
+
+दर्पः - कृत्याकृत्याविवेककरो विषयानुभवनिमित्तो हर्षः - It destroys the capability to discriminate between  
+
+what ought to be done and what should not be. This makes one transgress shastra. This
+
+happiness is out of experience of sense objects and excludes happiness due to आचार्यसन्दर्शन,  
+भगवत्सन्दर्शन etc.  
+
+Page 12 of 52
+
+[[P13]] अतिमान: - Manu says वयस: कर्मणोऽन्यत्र श्रुतस्याभिजनस्य च । वेषवाग्-वृत्ति सारूप्यम् आचरन् विचरेदिह (मनु. 4-  
+18). Breaking this is अतिमान told here. What was told earlier as अस्थाने गर्व: is explained here as स्  
+वविद्याभिजन-अननुगुणोऽभिमानः. It is said विद्या ददाति विनयम् – so one should be humble if educated  
+and not having that is aasurii bhaava. Manu says वयस: कर्मणोऽर्थस्य श्रुतस्याभिजनस्य च ।  
+वेषवाग्वृत्तिसारूप्यम् आचरन् विचरेदिह (मनु. 4-18) – transgressing this is what is said here as अतिमान.  
+पारुष्यम् – Being harsh towards thieves or bad people or those who argue against Vedas etc. is  
+not generally considered that bad. Hence this is explained in bhashya as साधूनाम् उद्वेगकर: स्वभाव:.  
+
+Because one who is rejected by Sadhus will be doing things against shastra only.
+
+अज्ञानम् – Following practices which are opposed to what is told in Vedas or studying works  
+
+which establish realities as opposed to Vedas and so on is meant by ignorance here. Ignorance about things which are useless maybe common to asuras and others also and that is not meant
+
+here and is indicated in bhashya as परावरतत्त्व-कृत्याकृत्याविवेकः.  
+एते स्वभावाः आसुरीं संपदम् अभिजातस्य भवन्ति – Compared to many qualities of daivee sampat, few  
+are told here as those present in people having aasuree sampath. This is उपलक्षण – means  
+
+indicative and includes all other such bad qualities also. That is known from bhashya
+
+भगवदाज्ञातिवृत्तिशीला:.  
+आसुरीं सम्पदम् – Here सम्पत् means they have abundance of demoniac characteristics. Chandogya  
+says about those who believe body as the self as असुराणां हि एषा उपनिषत् (छा. 8-8-5) meaning  
+those who are interested in trivarga only due to देहात्माभिमान etc. They take pleasure in  
+
+transgressing Bhagavan’s commands which are ordained in the Vedas.
+</details>

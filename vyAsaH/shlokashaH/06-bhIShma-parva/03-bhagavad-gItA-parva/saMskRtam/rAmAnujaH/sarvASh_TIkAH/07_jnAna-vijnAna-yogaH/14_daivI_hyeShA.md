@@ -214,3 +214,850 @@ Why, then do all not take recourse to refuge in the Lord which is conducive to t
 
 'Those alone who resort to Me as their Refuge overcross this māyā.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P36]] Sloka 14 Sloka 14 – first half first half
+
+कथं  
+कथं स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव अनवधिकातिशयानन्दे  
+अनवधिकातिशयानन्दे  
+अनवधिकातिशयानन्दे नित्ये  
+नित्ये  
+नित्ये सदा  
+सदा  
+सदा एकरूपे  
+एकरूपे  
+एकरूपे लौकिकवस्तुभोग्यताप्रकारैः  
+लौकिकवस्तुभोग्यताप्रकारैः  
+लौकिकवस्तुभोग्यताप्रकारैः च उत्कृष्टतमे  
+त्कृष्टतमे  
+त्कृष्टतमे त्वयि  
+त्वयि  
+त्वयि स्थिते  
+स्थिते  
+स्थिते अपि  
+अपि  
+अत्यन्तनिहीनेषु  
+अत्यन्तनिहीनेषु गुणमयेषु  
+गुणमयेषु  
+गुणमयेषु अस्थिरेषु  
+अस्थिरेषु  
+अस्थिरेषु भावेषु  
+भावेषु  
+भावेषु सर्वस्य  
+सर्वस्य  
+सर्वस्य भोक्तृवर्गस्य  
+भोक्तृवर्गस्य  
+भोक्तृवर्गस्य भोग्यत्वबुद्धिः  
+भोग्यत्वबुद्धिः  
+भोग्यत्वबुद्धिः उपजायते  
+उपजायते  
+उपजायते इत्यत्र  
+इत्यत्र  
+इत्यत्र आह  
+आह  
+आह –  
+
+By your very nature you are of unsurpassable, supreme bliss, are eternal, unchanging at all times and most exalted compared to times and most exalted compared to the ways of enjoyment found in worldly objects, while you the ways of enjoyment found in worldly objects, while you are present with such nature, how do the entire group of enjoyers comprising deva, manushya etc. get the idea of joy in the substances which are most lowly, being made of the three qualities of sat of satva, rajas and tamas and are being impermanent? How is it happening is answered here by va, rajas and tamas and are being impermanent? How is it happening is answered here by Lord Lord – When the reality is as told in the previous sloka, there should be no delusion on the part of all the beings here. If such a question is asked, it is answered here.
+
+सर्वस्य भोक्तृवर्गस्य – shows this kind of an idea of enjoyment is found even in Devas. The doubt is  
+that the Gods are सत्वोत्तरs or having excessive satva guna but they are also under the influence  
+
+of prakruti. When one has a choice between something which is most exalted and another most Page 36 of 81 [[P37]] lowly, one would choose only the supreme. Where is the place for misconception? That is answered here.
+
+दैवी  
+षाह्ये  
+षा गुणमयी  
+गुणमयी  
+गुणमयी मम  
+मम  
+मम माया  
+माया  
+माया दुरत्यया  
+दुरत्यया  
+दुरत्यया । (Sloka 14 first half)  
+
+(Sloka 14 first half)
+
+एषा This non-sentient prakruti that is directly perceived गुणमयी and is made of three qualities मम  
+and my own दैवीमाया this divine maayaa दुरत्यया हि is impossible to cross over.  
+मम  
+मम एषा  
+एषा  
+एषा गुणमयी  
+गुणमयी  
+गुणमयी सत्त्वरजस्तमोमयी  
+सत्त्वरजस्तमोमयी  
+सत्त्वरजस्तमोमयी माया  
+माया  
+माया यस्माद्  
+यस्माद्  
+यस्माद् दैवी  
+दैवी  
+दैवी देवेन  
+देवेन  
+देवेन क्रीडाप्रवृत्तेन  
+क्रीडाप्रवृत्तेन  
+क्रीडाप्रवृत्तेन मया  
+मया  
+मया एव  
+एव  
+एव निर्मिता  
+निर्मिता  
+निर्मिता, , , , तस्मात्सर्वैः  
+तस्मात्सर्वैः  
+तस्मात्सर्वैः दुरत्यया  
+दुरत्यया  
+दुरतिक्रमा  
+दुरतिक्रमा । अस्याः  
+अस्याः  
+अस्याः मायाशब्दवाच्यत्वम्  
+मायाशब्दवाच्यत्वम्  
+मायाशब्दवाच्यत्वम् आसुरराक्षसास्त्रादीनाम्  
+आसुरराक्षसास्त्रादीनाम्  
+आसुरराक्षसास्त्रादीनाम् इव  
+इव  
+इव विचित्रकार्यकरत्वेन  
+विचित्रकार्यकरत्वेन  
+विचित्रकार्यकरत्वेन, , , , यथा  
+यथा  
+यथा च 'ततो  
+ततो  
+ततो भगवता  
+भगवता  
+भगवता तस्य  
+तस्य  
+रक्षार्थं  
+रक्षार्थं चक्रमुत्तमम्  
+चक्रमुत्तमम्  
+चक्रमुत्तमम् । आजगाम  
+आजगाम  
+आजगाम समाज्ञप्तं  
+समाज्ञप्तं  
+समाज्ञप्तं ज्वालामालि  
+ज्वालामालि  
+ज्वालामालि सुदर्शनम्  
+सुदर्शनम्  
+सुदर्शनम् ।।।।।।।। तेन  
+तेन  
+तेन मायासहस्रं  
+मायासहस्रं  
+मायासहस्रं तच्छम्बरस्याशुगामिना  
+तच्छम्बरस्याशुगामिना  
+तच्छम्बरस्याशुगामिना । बालस्य  
+बालस्य  
+बालस्य रक्षता  
+रक्षता  
+देहमेकैकश्येन  
+देहमेकैकश्येन सूदितम्  
+सूदितम्  
+सूदितम् ।।।।।।।।' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1-19  
+
+19 19-19 19 19, , , , 20)
+
+20)
+
+20) इत्यादौ  
+इत्यादौ  
+इत्यादौ । अतो  
+अतो  
+अतो मायाशब्दो  
+मायाशब्दो  
+मायाशब्दो न मिथ्यार्थवाची  
+मिथ्यार्थवाची  
+मिथ्यार्थवाची । ऐन्द्रजालिकादिषु  
+ऐन्द्रजालिकादिषु  
+ऐन्द्रजालिकादिषु अपि  
+अपि  
+केनचिद्  
+केनचिद् मन्त्रौषधादिना  
+मन्त्रौषधादिना  
+मन्त्रौषधादिना मिथ्यार्थविषयायाः  
+मिथ्यार्थविषयायाः  
+मिथ्यार्थविषयायाः पारमार्थिक्या  
+पारमार्थिक्या  
+पारमार्थिक्या एव  
+एव  
+एव बुद्धेः  
+बुद्धेः  
+बुद्धेः उत्पादकत्वेन  
+उत्पादकत्वेन  
+उत्पादकत्वेन मायावी  
+मायावी  
+मायावी इति  
+इति  
+इति प्रयोगः  
+प्रयोगः  
+प्रयोगः । तथा  
+तथा  
+मन्त्रौषधादिः  
+मन्त्रौषधादिः एव  
+एव  
+एव च तत्रतत्रतत्रतत्र माया  
+माया  
+माया, , , , सर्वप्रयोगेषु  
+सर्वप्रयोगेषु  
+सर्वप्रयोगेषु अनुगतस्य  
+अनुगतस्य  
+अनुगतस्य एकस्य  
+एकस्य  
+एकस्य एव  
+एव  
+एव शब्दार्थत्वात्  
+शब्दार्थत्वात्  
+शब्दार्थत्वात् । तत्रतत्रतत्रतत्र मिथ्या  
+मिथ्या  
+मिथ्यार्थेषु  
+र्थेषु  
+र्थेषु मायाशब्दप्रयोगो  
+मायाशब्दप्रयोगो  
+मायाकार्यबुद्धिविषयत्वेन  
+मायाकार्यबुद्धिविषयत्वेन औपचारिकः  
+औपचारिकः  
+औपचारिकः, ', ', ', 'मञ्चाः  
+मञ्चाः  
+मञ्चाः क्रोशन्ति  
+क्रोशन्ति  
+क्रोशन्ति' ' ' ' इतिवत्  
+इतिवत्  
+इतिवत् । एषा  
+एषा  
+एषा गुणमयी  
+गुणमयी  
+गुणमयी पारमार्थिकी  
+पारमार्थिकी  
+पारमार्थिकी भगवन्माया  
+भगवन्माया  
+भगवन्माया एव  
+एव  
+एव 'मायां  
+मायां  
+मायां तुतुतुतु  
+प्रकृति  
+प्रकृति विद्यान्मायिनं  
+विद्यान्मायिनं  
+विद्यान्मायिनं तुतुतुतु महेश्वरम्  
+महेश्वरम्  
+महेश्वरम्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 4-10)  
+
+10)
+
+10) इत्यादिषु  
+इत्यादिषु  
+इत्यादिषु अभिधीयते  
+अभिधीयते  
+अभिधीयते । अस्याः  
+अस्याः  
+अस्याः कार्यं  
+कार्यं  
+कार्यं भगवत्स्वरूपतिरोधानं  
+भगवत्स्वरूपतिरोधानं  
+भगवत्स्वरूपतिरोधानं स्  
+वस्वरूपभोग्यस्  
+वस्वरूपभोग्यत्वबुद्धिः  
+त्वबुद्धिः  
+त्वबुद्धिः च । अतो  
+अतो  
+अतो भगवन्मायया  
+भगवन्मायया  
+भगवन्मायया मोहितं  
+मोहितं  
+मोहितं सर्वं  
+सर्वं  
+सर्वं जगद्  
+जगद्  
+जगद् भगवन्तम्  
+भगवन्तम्  
+भगवन्तम् अनवधिकातिशयानन्दस्वरूपं  
+अनवधिकातिशयानन्दस्वरूपं  
+अनवधिकातिशयानन्दस्वरूपं न  
+अभिजानाति  
+अभिजानाति ।  
+मम  
+मम एषा  
+एषा  
+एषा गुणमयी  
+गुणमयी  
+गुणमयी सत्त्वरजस्तमोमयी  
+सत्त्वरजस्तमोमयी  
+सत्त्वरजस्तमोमयी माया  
+माया  
+माया यस्माद्  
+यस्माद्  
+यस्माद् दैवी  
+दैवी  
+दैवी देवेन  
+देवेन  
+देवेन क्रीडाप्रवृत्तेन  
+क्रीडाप्रवृत्तेन  
+क्रीडाप्रवृत्तेन मया  
+मया  
+मया एव  
+एव  
+एव निर्मिता  
+निर्मिता  
+निर्मिता, , , , तस्मात्सर्वैः  
+तस्मात्सर्वैः  
+तस्मात्सर्वैः दुरत्यया  
+दुरत्यया  
+दुरतिक्रमा  
+दुरतिक्रमा - Because this maaya of mine which is  
+
+Because this maaya of mine which is Because this maaya of mine which is made of qualities made of qualities made of qualities – means satva, rajas and means satva, rajas and tamas being
+
+tamas being दैवी  
+दैवी  
+दैवी माया  
+माया  
+माया that is having been created by ME who is sporting, is impossible to  
+
+that is having been created by ME who is sporting, is impossible to overcome for all.
+
+अस्याः  
+अस्याः मायाशब्दवाच्यत्वम्  
+मायाशब्दवाच्यत्वम्  
+मायाशब्दवाच्यत्वम् आसुरराक्षसास्त्रादीनाम्  
+आसुरराक्षसास्त्रादीनाम्  
+आसुरराक्षसास्त्रादीनाम् इव  
+इव  
+इव विचित्रकार्यकरत्वेन  
+विचित्रकार्यकरत्वेन  
+विचित्रकार्यकरत्वेन, , , , यथा  
+यथा  
+यथा च 'ततो  
+ततो  
+ततो भगवता  
+भगवता  
+भगवता तस्य  
+तस्य  
+तस्य रक्षार्थं  
+रक्षार्थं  
+चक्रमुत्तमम्  
+चक्रमुत्तमम् । आजगाम  
+आजगाम  
+आजगाम समाज्ञप्तं  
+समाज्ञप्तं  
+समाज्ञप्तं ज्वालामालि  
+ज्वालामालि  
+ज्वालामालि सुदर्शनम्  
+सुदर्शनम्  
+सुदर्शनम् ।।।।।।।। तेन  
+तेन  
+तेन मायासहस्रं  
+मायासहस्रं  
+मायासहस्रं तच्छम्बरस्याशुगामिना  
+तच्छम्बरस्याशुगामिना  
+तच्छम्बरस्याशुगामिना । बालस्य  
+बालस्य  
+बालस्य रक्षता  
+रक्षता  
+देहमेकैकश्येन  
+देहमेकैकश्येन सूदितम्  
+सूदितम्  
+सूदितम् ।।।।।।।।' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1-19  
+
+19 19-19 19 19, , , , 20)
+
+20)
+
+20) इत्यादौ  
+इत्यादौ  
+इत्यादौ – This prakruti has got the name  
+
+This prakruti has got the name
+
+This prakruti has got the name माया  
+माया  
+माया due to its  
+
+due to its capability to create wonderful effects ju capability to create wonderful effects just like the st like the
+
+st like the आसुरास्त्र  
+आसुरास्त्र  
+आसुरास्त्र, , , , राक्षसास्त्र  
+राक्षसास्त्र  
+राक्षसास्त्र etc. which are also called by  
+
+etc. which are also called by similar name due to their effects. There is also usage like that. In Vishnu Purana it is said thus: ‘Then to protect him (Prahlada) came the supreme chakra ordered by Bhagavan and sporting ‘Then to protect him (Prahlada) came the supreme chakra ordered by Bhagavan and sporting a a garland of flames, having the name Sudarshana and most coveted. Moving fast knowing the steps of Shambarasura, that Sudarshana chakra which was protecting the boy destroyed the thousands of wonderful effects created by Shambarasura one by one’. Page 37 of 81
+
+[[P38]] अतो  
+अतो माया  
+माया  
+मायाशब्दो  
+शब्दो  
+शब्दो न मिथ्यार्थवाची  
+मिथ्यार्थवाची  
+मिथ्यार्थवाची । ऐन्द्रजालिकादिषु  
+ऐन्द्रजालिकादिषु  
+ऐन्द्रजालिकादिषु अपि  
+अपि  
+अपि केनचिद्  
+केनचिद्  
+केनचिद् मन्त्रौषधादिना  
+मन्त्रौषधादिना  
+मन्त्रौषधादिना मिथ्यार्थविषयायाः  
+मिथ्यार्थविषयायाः  
+मिथ्यार्थविषयायाः पारमार्थिक्या  
+पारमार्थिक्या  
+पारमार्थिक्या एव  
+एव  
+बुद्धेः  
+बुद्धेः उत्पादकत्वेन  
+उत्पादकत्वेन  
+उत्पादकत्वेन मायावी  
+मायावी  
+मायावी इति  
+इति  
+इति प्रयोगः  
+प्रयोगः  
+प्रयोगः - So the word  
+
+So the word
+
+So the word माया  
+माया  
+माया does not mean  
+
+does not mean
+
+does not mean मिथ्या  
+मिथ्या  
+मिथ्या or false. Even in case  
+
+or false. Even in case of magic (
+
+of magic (इन्द्रजाल  
+इन्द्रजाल  
+इन्द्रजाल) by using some mantra or medi  
+
+) by using some mantra or medi ) by using some mantra or medicine an idea of reality is created in the mind in cine an idea of reality is created in the mind in respect of things which are false and so the usage of
+
+respect of things which are false and so the usage of मायावी  
+मायावी  
+मायावी for those who do that is found.  
+
+for those who do that is found.
+
+तथा  
+तथा मन्त्रौषधादिः  
+मन्त्रौषधादिः  
+मन्त्रौषधादिः एव  
+एव  
+एव च तत्रतत्रतत्रतत्र माया  
+माया  
+माया, , , , सर्वप्रयोगेषु  
+सर्वप्रयोगेषु  
+सर्वप्रयोगेषु अनुगतस्य  
+अनुगतस्य  
+अनुगतस्य एकस्य  
+एकस्य  
+एकस्य एव  
+एव  
+एव शब्दार्थत्वात्  
+शब्दार्थत्वात्  
+शब्दार्थत्वात् । तत्रतत्रतत्रतत्र मिथ्यार्थेषु  
+मिथ्यार्थेषु  
+मिथ्यार्थेषु मायाशब्दप्रयो  
+मायाशब्दप्रयो  
+मायाशब्दप्रयोगो  
+गो  
+मायाकार्यबुद्धिविषयत्वेन  
+मायाकार्यबुद्धिविषयत्वेन औपचारिकः  
+औपचारिकः  
+औपचारिकः, ', ', ', 'मञ्चाः  
+मञ्चाः  
+मञ्चाः क्रोशन्ति  
+क्रोशन्ति  
+क्रोशन्ति' ' ' ' इतिवत्  
+इतिवत्  
+इतिवत् - There also the name  
+
+There also the name
+
+There also the name माया  
+माया  
+माया is used in  
+
+is used in respect of the medicine or the mantra. Since it is logical to accept that the common aspect which is repeatedly present in all usages only is the meaning which is repeatedly present in all usages only is the meaning of that word, the usage of of that word, the usage of
+
+of that word, the usage of माया  
+माया  
+माया in  
+
+in respect of false objects is because they become the objects of mind which is an effect of
+
+respect of false objects is because they become the objects of mind which is an effect of माया  
+माया  
+माया. . . .  
+
+And so it is in secondary sense when used in respect of false objects. It is like the common usage ‘beds are crying’
+
+usage ‘beds are crying’ – which which which is in secondary sense because beds cannot cry but it indicates is in secondary sense because beds cannot cry but it indicates that the patients lying on beds are crying.
+
+एषा  
+एषा गुणमयी  
+गुणमयी  
+गुणमयी पारमार्थिकी  
+पारमार्थिकी  
+पारमार्थिकी भगवन्माया  
+भगवन्माया  
+भगवन्माया एव  
+एव  
+एव 'मायां  
+मायां  
+मायां तुतुतुतु प्रकृति  
+प्रकृति  
+प्रकृति विद्यान्मायिनं  
+विद्यान्मायिनं  
+विद्यान्मायिनं तुतुतुतु महेश्वरम्  
+महेश्वरम्  
+महेश्वरम्' (  
+
+' (' (
+
+' (श्वे  
+श्वेश्वे  
+श्वे. उ. 4-10)  
+
+10)
+
+10) इत्यादिषु  
+इत्यादिषु  
+अभिधीयते  
+अभिधीयते । अस्याः  
+अस्याः  
+अस्याः कार्यं  
+कार्यं  
+कार्यं भगवत्स्वरूपति  
+भगवत्स्वरूपति  
+भगवत्स्वरूपतिरोधानं  
+रोधानं  
+रोधानं स्वस्वरूपभोग्यत्वबुद्धिःस्  
+वस्वरूपभोग्यत्वबुद्धिःस्  
+वस्वरूपभोग्यत्वबुद्धिः च । अतो  
+अतो  
+अतो भगवन्मायया  
+भगवन्मायया  
+भगवन्मायया मोहितं  
+मोहितं  
+मोहितं सर्वं  
+सर्वं  
+सर्वं जगद्  
+जगद्  
+भगवन्तम्  
+भगवन्तम् अनवधिकातिशयानन्दस्वरूपं  
+अनवधिकातिशयानन्दस्वरूपं  
+अनवधिकातिशयानन्दस्वरूपं न अभिजानाति  
+अभिजानाति  
+अभिजानाति – It is said about this  
+
+It is said about this
+
+It is said about this माया  
+माया  
+माया of Bhagavan which is  
+
+of Bhagavan which is made of three gunas and which is real as ‘One should know
+
+made of three gunas and which is real as ‘One should know माया  
+माया  
+माया as  
+
+as
+
+as प्रकृति  
+प्रकृति  
+प्रकृति and one who  
+
+and one who posses possesses that Maya as ses that Maya as
+
+ses that Maya as महेश्वर  
+महेश्वर  
+महेश्वर’ (  
+
+’ (
+
+’ (श्वे  
+श्वेश्वे  
+श्वे. 4  
+
+. 4 . 4-10). The work of this 10). The work of this
+
+10). The work of this माया  
+माया  
+माया is to hide the nature of  
+
+is to hide the nature of Bhagavan and generating an idea in the mind that it is enjoyable. For that reason only the entire world which is deluded by this
+
+world which is deluded by this माया  
+माया  
+माया of Bhagavan does not know the natur  
+
+of Bhagavan does not know the natur of Bhagavan does not know the nature of Paramatman e of Paramatman which is unsurpassable, incomparable bliss.
+
+मम एषा गुणमयी सत्त्वरजस्तमोमयी माया यस्माद् दैवी देवेन क्रीडाप्रवृत्तेन मया एव निर्मिता, - The word हि in दैवी  
+हि एषा indicates the reason why prakruti is impossible to cross over. The meaning of दैवी is देवेन  
+निर्मिता and shows what is told in Shvetashvatara Upanishat – देवात्मशक्तिम् (श्वे.1-3). Bhashya says  
+ममैव निर्मिता to make it clear that the words दैवी and मम in mula sloka show that Lord Krishna and  
+the Deva responsible for the माया are one and the same.  
+तस्मात्सर्वैः – The bhashya सर्वै: shows that the माया which is present for purposes of sport of the  
+Lord who is the ईश्वर and has अघटितघटनासामर्थ्य – one who is capable of making the impossible  
+happen, cannot be overcome by those who are अनीश्वरs.  
+
+Page 38 of 81
+
+[[P39]] दुरत्यया दुरतिक्रमा – The word अत्यय means destroying. That is not suited to this context and so it is  
+commented as दुरतिक्रमा meaning दु:खेन स्नतिक्रमणीया. That means those who have not surrendered  
+
+unto the Lord cannot cross over it.
+
+अस्याः मायाशब्दवाच्यत्वम् आसुरराक्षसास्त्रादीनाम् इव विचित्रकार्यकरत्वेन, यथा च 'ततो भगवता तस्य रक्षार्थं  
+चक्रमुत्तमम् । आजगाम समाज्ञप्तं ज्वालामालि सुदर्शनम् ।। तेन मायासहस्रं तच्छम्बरस्याशुगामिना । बालस्य रक्षता  
+देहमेकैकश्येन सूदितम् ।।' (वि. पु. 1-19-19, 20) इत्यादौ । अतो मायाशब्दो न मिथ्यार्थवाची – The meaning of  
+the word माया is explained as विचित्रकार्यकरत्व and not what is told by others. It is not to teach  
+मिथ्यात्व that it is used here as it is used in respect of आसुरास्त्र, राक्षसास्त्र etc which are real. Even  
+तेन मायासहस्रम् is not to be taken as implying something false or मिथ्यार्थ. The bhashya इत्यादौ also  
+shows there are many other such usages such as मायया सततं वेत्ति प्राणिनां च शुभाशुभम्, देवमायेव  
+निर्मिता (रा.बाल.1-26) and so on. Even in दण्डनीति, in addition to the four means साम, दान, भेद, दण्ड,  
+three others which are unimportant are also mentioned as माया, उपेक्षा and इन्द्रजाल. ‘तत्र माया  
+अन्यथाभूतस्य वस्तुनोऽन्यथाकरणशक्ति: । इन्द्रजालन्तु तथा प्रतिभासन शक्तिरिति विभाग: ॥‘. Swamy Deshika  
+notes that there the meaning of माया is turning some item into something else. इन्द्रजाल is making  
+something to showup as something else. So माया shabda should not be taken to mean मिथ्यार्थ  
+and that is indicated in bhashya as अत:. The usage of the word माया is with respect to real  
+
+objects.
+
+ऐन्द्रजालिकादिषु अपि केनचिद् मन्त्रौषधादिना मिथ्यार्थविषयायाः पारमार्थिक्या एव बुद्धेः उत्पादकत्वेन मायावी इति  
+प्रयोगः – If a doubt is arised that in respect of false objects the word मायावी is used as connected  
+to them. So do we not see usage of word माया with respect to मिथ्यार्थs? That is answered as  
+ऐन्द्रजालिकादिषु … पारमार्थिक्या एव बुद्धे: उत्पादकत्वेन. भ्रान्तिज्ञान is also true in its स्वरूप or nature though  
+
+the object that is superimposed on it is false. When one thinks rope as serpent, rope is real but
+
+serpent is not true. So just as the word माया does not indicate false objects, it is also not used to  
+
+mean creation of false objects. The connection or association with false objects is the reason for
+
+using माया शब्द. So the purpose of using माया शब्द is to indicate capability to make wonderful  
+
+things happen.
+
+तथा मन्त्रौषधादिः एव च तत्र माया, सर्वप्रयोगेषु अनुगतस्य एकस्य एव शब्दार्थत्वात् । तत्र मिथ्यार्थेषु मायाशब्दप्रयोगो  
+मायाकार्यबुद्धिविषयत्वेन औपचारिकः, 'मञ्चाः क्रोशन्ति' इतिवत् – Where it is not possible to explain the  
+
+Page 39 of 81
+
+[[P40]] meaning of word माया through some connection or attribute, only then some other meaning is to  
+be resorted to. But here also there is serial connection of successive things परम्परासम्बन्ध –  
+because here it is मायाकार्यज्ञानविषय that is to be understood. When a mantra is chanted and  
+
+some pain disappears say, we say ‘the pain disappeared as though by magic’. Here also the
+
+mantra is only called माया and the effect of it is thought of as maya. And in respect of शुक्तिकारजत  
+
+where one mistakes a conch shell for silver and tries to pick it, there is no such use of word
+
+माया. So in whichever sense a word is commonly used everywhere is to be taken as its meaning  
+and so माया would mean विचित्रकार्यकरत्व – capability to create wonderful effects.  
+एषा गुणमयी पारमार्थिकी भगवन्माया एव 'मायां तु प्रकृति विद्यान्मायिनं तु महेश्वरम्' (श्वे. उ. 4-10) इत्यादिषु  
+अभिधीयते – Even in shrutis the matter or प्रकृति which is real and the material for the most  
+wonderful creations is called as माया. That is shown as प्रमाण here. Here to make it clear that the  
+word महेश्वर is not about रुद्र, Bhashya states भगवत् शब्द. Also, from the प्रमाण – यद्वेदादौ स्वर: प्रोक्तो  
+वेदान्ते च प्रतिष्ठित: । तस्य प्रकृतिलीनस्य य: पर: स: महेश्वर:’ – the महेश्वर शब्द means नारायण who is  
+अकारवाच्य and अकार is told as प्रकृति for प्रणव from which all Vedas begin. The word माया for प्रकृति  
+
+also indicates its capability to create varied and wonderful objects. In shvetashvatara upanishat
+
+also the mantra ‘अस्मान्मायी सृजते विश्वमेतत् तस्मिन्श्च  
+ान्यो मायया सन्निरुद्ध:’ (श्वे.4-9) – Sriman Narayana  
+who is called as मायी creates this world from this माया and the upanishat makes clear which is  
+this माया in the next mantra as मायां तु प्रकृति विद्यात्.  
+अस्याः कार्यं भगवत्स्वरूपतिरोधानं स्वस्वरूपभोग्यत्वबुद्धिः च । अतो भगवन्मायया मोहितं सर्वं जगद् भगवन्तम्  
+अनवधिकातिशयानन्दस्वरूपं न अभिजानाति – The purpose of using the word माया in this प्रकरण is shown  
+in Bhashya here as अस्या:… It hides the nature of Bhagavan and creates the idea of enjoyment  
+
+in itself. Being deluded by this prakruti, the entire world of beings does not see the wonderful Paramatman whose nature is of unsurpassable bliss. These meanings are summarized by
+
+Bhagavad Yamunacharya as स्वयाथात्म्यं प्रकृत्यास्य तिरोधि: शरणागति: (गी.सं.11).  
+
+Sloka 14 Sloka 14 – second half second half
+
+मायाविमोचनोपायम्  
+मायाविमोचनोपायम् आह  
+आह  
+आह –  
+
+Page 40 of 81 [[P41]] When Krishna says that the entire world does not know HIS wonderful nature due to the delusion caused by Prakruti, Arjuna would naturally ask ‘then what is way to escape this bondag bondage of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad e of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad Yamunacharya
+
+Yamunacharya – शरणागति  
+शरणागति  
+शरणागति:.:.:.:.  
+
+Bhagavad Yamunacharya said
+
+Bhagavad Yamunacharya said प्रकृतास्य  
+प्रकृतास्य  
+प्रकृतास्य तिरोधि  
+तिरोधि  
+तिरोधि: : : : शरणागति  
+शरणागति  
+शरणागति:. Here Bhashyakarar shows that we  
+
+:. Here Bhashyakarar shows that we have to add ‘
+
+have to add ‘तन्निवृत्त्यर्थम्  
+तन्निवृत्त्यर्थम्  
+तन्निवृत्त्यर्थम्’ ’ ’ ’ शरणागति  
+शरणागति  
+शरणागति: after  
+
+: after
+
+: after तिरोधि  
+तिरोधि  
+तिरोधि: in the sangraha sloka and provides the  
+
+in the sangraha sloka and provides the
+
+in the sangraha sloka and provides the अवतारिका  
+अवतारिका  
+
+for this sloka.
+
+मामेव  
+मामेव येयेयेये प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते मायामेतां  
+मायामेतां  
+मायामेतां तरन्ति  
+तरन्ति  
+तरन्ति तेतेतेते ।।।।।।।। 14 ॥  
+14 ॥  
+ये Those who मामेव प्रपद्यन्ते surrender unto ME only ते they एतां मायां तरन्ति cross over this maayaa.  
+माम्  
+माम् एव  
+एव  
+एव सत्यसंकल्पं  
+सत्यसंकल्पं  
+सत्यसंकल्पं परमकारुणिकम्  
+परमकारुणिकम्  
+परमकारुणिकम् अनालो  
+अनालो  
+अनालोविशेषाशेषलोकशरण्यं  
+विशेषाशेषलोकशरण्यं  
+विशेषाशेषलोकशरण्यं येयेयेये शरणं  
+शरणं  
+शरणं प्रपद्यन्ते  
+प्रपद्यन्ते  
+प्रपद्यन्ते तेतेतेते एतां  
+एतां  
+एतां मदीयां  
+मदीयां  
+मदीयां गुणमयीं  
+गुणमयीं  
+गुणमयीं मायां  
+मायां  
+तरन्ति  
+तरन्ति । मायाम्  
+मायाम्  
+मायाम् उत्सृज्य  
+उत्सृज्य  
+उत्सृज्य माम्  
+माम्  
+माम् एव  
+एव  
+एव उपासत  
+उपासत  
+उपासत इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+मामेव  
+मामेव – means I who is  
+
+means I who is
+
+means I who is सत्यसङ्कल्प  
+सत्यसङ्कल्प  
+सत्यसङ्कल्प – of true will, who has unsurpassable compassion, one who is  
+
+of true will, who has unsurpassable compassion, one who is the refuge to all the chetanas who surren the refuge to all the chetanas who surrender unto HIM without any specific expectation of them, der unto HIM without any specific expectation of them, who surrenders unto ME seeking protection, they
+
+who surrenders unto ME seeking protection, they एताम्  
+एताम्  
+एताम् means this  
+
+means this
+
+means this माया  
+माया  
+माया which is mine, which  
+
+which is mine, which has abundance of the three qualities of satva, rajas and tamas, they cross over has abundance of the three qualities of satva, rajas and tamas, they cross over – means leaving means leaving the
+
+the माया  
+माया  
+माया which  
+
+which which is prakruti, they meditate upon ME only.
+
+is prakruti, they meditate upon ME only.
+
+माम् एव सत्यसंकल्पं परमकारुणिकम् अनालोविशेषाशेषलोकशरण्यं ये शरणं प्रपद्यन्ते ते एतां मदीयां गुणमयीं मायां  
+तरन्ति । मायाम् उत्सृज्य माम् एव उपासत इत्यर्थः ।  
+The अवधारण in मामेव shows that by whose order this unbreakable bondage has happened, by  
+
+the very same person only it has to be released. So the true willing is not just in respect of
+
+binding one but it is also present in respect of release. So his सङ्कल्प is सत्य with respect to बन्धन  
+and मोक्ष. So one has to surrender unto HIM only is the भाव. If HE is all powerful but without  
+
+compassion, surrendering unto HIM would have been of no use. But HE is not so. HE is an ocean of compassion and not only that he treats all those who take refuge in HIM equally without any distinction of caste, creed, conduct, quality and so on. He does not differentiate
+
+them as परिग्राह्य  
+s and अपरिग्राह्य  
+s. This is also going to be told at the end in charama sloka as एकं  
+मां शरणं व्रज, अहं त्वा सर्व पापेब्भ्यो मोक्षयिष्यामि. And there are so many instances where HE has  
+
+Page 41 of 81 [[P42]] demonstrated this -
+
+ाधस्य आचरणं ध्रुवस्य वय: विद्या गजेन्द्रस्  
+य का?, and निषादानां नेता कपिकुलपति: कापि  
+शबरी, कुचेल: कुब्जा सा व्रजयुवतयो माल्यकृदिति, अमीषां निम्नत्वं वृषगिरिपते: उन्नतिमपि, प्रभूतै: स्रोतोभि:  
+प्रसभमनुकम्पे समयसि (दया. 65). He said यदि वा रावण: स्वयम्. All these are indicated in the wonderful  
+phrase which Bhashyakarar has explicitly coined as अनालोचित-विशेष-अशेषलोकशरण्यम् – to show  
+the unlimited कारुण्य of Paramatman.  
+
+These are as told in Ramavataara and Krishnavatara – these are very important avataras – Bhattar says if these avataras were not there, no one would have known clearly the path to
+
+liberation. He directly, very clearly expressed that HE is शरणागतरक्षणव्रति and gives refuge to  
+
+whoever surrenders unto HIM without any distinction.
+
+In the Bhashya मदीयां गुणमयीं मायां तरन्ति – it also suggests मायाम् अपि तरन्ति.  
+मायाम् उत्सृज्य माम् एव उपासत इत्यर्थः – Since this is उपासनाप्रकरण and this प्रपत्ति is equally applicable  
+to all four bhaktas which is going to be told later, the प्रपत्ति told here is to be taken as अङ्गभूत or  
+accessory to उपासना. That is shown in Bhashya as मायाम् उत्सृज्य मामेव उपासते.
+</details>

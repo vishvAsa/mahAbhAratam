@@ -71,3 +71,198 @@ Sri Krsna enumerates what special things are to be known and what ought to be at
 
 'But when sins of men of virtuous deeds have come to an end, then do they have their full dis- footnote{Vide, note 3, p: 42.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P76]] Sloka 28
+
+येषां  
+येषां त्वन्तगतं  
+त्वन्तगतं  
+त्वन्तगतं पापं  
+पापं  
+पापं जनानां  
+जनानां  
+जनानां पुण्यकर्मणाम्  
+पुण्यकर्मणाम्  
+पुण्यकर्मणाम् ।  
+तेतेतेते द्वन्द्वमोहनिर्मुक्ता  
+द्वन्द्वमोहनिर्मुक्ता  
+द्वन्द्वमोहनिर्मुक्ता भजन्ते  
+भजन्ते  
+भजन्ते मां  
+मां  
+मां दृढव्रताः  
+दृढव्रताः  
+दृढव्रताः ।।।।।।।। 28 ॥  
+28 ॥  
+
+Page 76 of 81
+
+[[P77]] तु But पुण्यकर्मणां येषां जनानां those who have done meritorious deeds पापम् अन्तगतं whose sins have  
+come to an end ते they द्वन्द्वमोहनिर्मुक्ता: being released from the delusion of the dualities मां दृढव्रता:  
+भजन्ते worship ME being endowed with firm determination.  
+येषां  
+येषां तुतुतुतु अनेकजन्मार्जितेन  
+अनेकजन्मार्जितेन  
+अनेकजन्मार्जितेन उत्कृष्टपुण्यसञ्चयेन  
+उत्कृष्टपुण्यसञ्चयेन  
+उत्कृष्टपुण्यसञ्चयेन गुणमय  
+गुणमय  
+गुणमय-द्वन्द्वेच्छाद्वेषहेतुभूतं  
+द्वन्द्वेच्छाद्वेषहेतुभूतं  
+द्वन्द्वेच्छाद्वेषहेतुभूतं मदौन्मुख्यविरोधि  
+मदौन्मुख्यविरोधि  
+मदौन्मुख्यविरोधि चअनादिकालप्रवृत्तं  
+चअनादिकालप्रवृत्तं  
+चअनादिकालप्रवृत्तं पापम्  
+पापम्  
+अन्तगतं  
+अन्तगतं – क्षीणम्  
+क्षीणम्  
+क्षीणम्; ; ; ; तेतेतेते पूर्वोक्तेन  
+पूर्वोक्तेन  
+पूर्वोक्तेन सुकृततारतम्येन  
+सुकृततारतम्येन  
+सुकृततारतम्येन मां  
+मां  
+मां शरणम्  
+शरणम्  
+शरणम् अनुप्रपद्य  
+अनुप्रपद्य  
+अनुप्रपद्य गुणमयात्  
+गुणमयात्  
+गुणमयात् मोहात्  
+मोहात्  
+मोहात् विनिर्मुक्ताः  
+विनिर्मुक्ताः  
+विनिर्मुक्ताः जरामरणमोक्षाय  
+जरामरणमोक्षाय  
+जरामरणमोक्षाय, , , ,  
+महते  
+महते च ऐश्वर्याय  
+ऐश्वर्याय  
+ऐश्वर्याय, , , , मत्प्राप्तये  
+मत्प्राप्तये  
+मत्प्राप्तये च दृढव्रताः  
+दृढव्रताः  
+दृढव्रताः - दृढसंकल्पा  
+दृढसंकल्पा  
+दृढसंकल्पा माम्  
+माम्  
+माम् एव  
+एव  
+एव भजन्ते  
+भजन्ते  
+भजन्ते ।  
+येषां  
+येषां तुतुतुतु अनेकजन्मार्जितेन  
+अनेकजन्मार्जितेन  
+अनेकजन्मार्जितेन उत्कृष्टपुण्यसञ्चयेन  
+उत्कृष्टपुण्यसञ्चयेन  
+उत्कृष्टपुण्यसञ्चयेन – For who due to the accumulation of superior meritorious  
+
+For who due to the accumulation of superior meritorious deeds earned over several births,
+
+गुणमय  
+गुणमय-द्वन्द्वेच्छाद्वेषहेतुभू  
+द्वन्द्वेच्छाद्वेषहेतुभू  
+द्वन्द्वेच्छाद्वेषहेतुभूतंतंतंतं मदौन्मुख्यविरोधि  
+मदौन्मुख्यविरोधि  
+मदौन्मुख्यविरोधि चअनादिकालप्रवृत्तं  
+चअनादिकालप्रवृत्तं  
+चअनादिकालप्रवृत्तं पापम्  
+पापम्  
+पापम् अन्तगतं  
+अन्तगतं  
+अन्तगतं – क्षीणम्  
+क्षीणम्  
+क्षीणम्; ; ; ; - the sins which are  
+
+the sins which are continuing from beginningless time, which are opposed to being favourably disposed towards ME, which are the cause of developing likes and dislikes in the dualities compo ME, which are the cause of developing likes and dislikes in the dualities composed of the three sed of the three qualities, have reached an end, means are annulled,
+
+तेतेतेते पूर्वोक्तेन  
+पूर्वोक्तेन  
+पूर्वोक्तेन सुकृततारतम्येन  
+सुकृततारतम्येन  
+सुकृततारतम्येन मां  
+मां  
+मां शरणम्  
+शरणम्  
+शरणम् अनुप्रपद्य  
+अनुप्रपद्य  
+अनुप्रपद्य – they due to the abundance of good deeds compared to  
+
+they due to the abundance of good deeds compared to sins as told earlier, having surrendered unto ME,
+
+गुणमयात्  
+गुणमयात् मोहात्  
+मोहात्  
+मोहात् विनिर्मुक्ताः  
+विनिर्मुक्ताः  
+विनिर्मुक्ताः – and being released from the delusion  
+
+and being released from the delusion and being released from the delusion caused due to the caused due to the caused due to the three three qualities qualities (satva, rajas and tamas)
+
+(satva, rajas and tamas)
+
+(satva, rajas and tamas),
+
+जरामरणमोक्षाय  
+जरामरणमोक्षाय, , , , महते  
+महते  
+महते च ऐश्वर्याय  
+ऐश्वर्याय  
+ऐश्वर्याय, , , , मत्प्राप्तये  
+मत्प्राप्तये  
+मत्प्राप्तये च दृढव्रताः  
+दृढव्रताः  
+दृढव्रताः - दृढसंकल्पा  
+दृढसंकल्पा  
+दृढसंकल्पा माम्  
+माम्  
+माम् एव  
+एव  
+एव भजन्ते  
+भजन्ते  
+भजन्ते – worship ME only with  
+
+worship ME only with firm determination for attaining release from the firm determination for attaining release from the cycle of birth and deaths, for great wealth and cycle of birth and deaths, for great wealth and for attain ME.
+
+It was told earlier that all embodied souls get deluded – सर्वभूतानि संमोहं यान्ति. If so, then never by  
+any one भगवदुपासन is possible and even the four types of भक्तs, devotees told would not be true.  
+For this doubt, the answer is given here as येषां तु अन्तगतं पापम्.  
+येषां तु अनेकजन्मार्जितेन उत्कृष्टपुण्यसञ्चयेन - What is explained as उत्कृष्टपुण्यसञ्चयेन as meaning of  
+पुण्यकर्मणाम् and that is the cause of getting rid of sins. The shruti pramana for that is धर्मेण  
+पापमपनुदति – in तै.नारायण. The word जन in जनानां indicates those who are caught in the cycle of  
+
+Page 77 of 81
+
+[[P78]] जन्म-मरण - birth and death and so bhashya is अनेकजन्मार्जितेन उत्कृष्टपुण्यसञ्चयेन. The उत्कृष्टत्व of that is  
+
+nothing but eliminating sins which are obstacles to acquiring the knowledge of Bhagavan.
+
+गुणमय - The word गुणमय in Bhashya shows it is not the duality of the nature of bliss or grief  
+
+arising out of union with Bhagavan or separation from Bhagavan.
+
+द्वन्द्वेच्छाद्वेषहेतुभूतं मदौन्मुख्यविरोधि च – In mula द्वन्द्वमोहनिर्मुक्ता:, भजन्ते माम् – two benefits or fruits are  
+
+indicated – getting rid of the delusion caused by dualities and worshipping Bhagavan.
+
+Accordingly bhashya explains that the प्रतिबन्धक – obstruction to bhagavad jnana has two  
+aspects - द्वन्द्वेच्छाद्वेषहेतुभूतं मदौन्मुख्यविरोधि च.  
+अनादिकालप्रवृत्तं पापम् अन्तगतम् – क्षीणम् – At the time of starting उपासना, the sins and delusion of  
+dulatities (द्वन्द्वमोह) do not get destroyed completely. So the meaning of अन्तगतम् is given as क्षीणम्  
+
+indicating there is a little bit still left out.
+
+ते पूर्वोक्तेन सुकृततारतम्येन मां शरणम् अनुप्रपद्य गुणमयात् मोहात् विनिर्मुक्ताः जरामरणमोक्षाय, महते च ऐश्वर्याय,  
+मत्प्राप्तये च दृढव्रताः - दृढसंकल्पा माम् एव भजन्ते – The word व्रत is used in the primary sense of  
+सङ्कल्पविशेष – specific purpose for which a karma is performed. It is used here in that connection  
+only and so bhashya धृढसङ्कल्पा:. The commentary मामेव भजन्ते for that indicates that the सङ्कल्प  
+
+also includes the discipline that one should reject the idea of worshipping only other deities and
+
+so on. The अवधारण एव and माम् explain that aspect.
+</details>

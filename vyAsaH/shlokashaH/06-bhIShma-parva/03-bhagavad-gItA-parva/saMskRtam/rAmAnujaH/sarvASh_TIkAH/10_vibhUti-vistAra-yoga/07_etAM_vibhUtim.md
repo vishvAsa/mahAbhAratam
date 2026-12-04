@@ -87,3 +87,178 @@ The meaning is: You yourself will see that the knowledge concerning the supernal
 
 'Whoso comprehends the truths of My vibhūti and yoga, will be linked in steady (bhakti-) yoga. No doubt is there about this.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P17]] Sloka 10.7
+
+एतां  
+एतां विभूति  
+विभूति  
+विभूति योगं  
+योगं  
+योगं च मम  
+मम  
+मम यो  
+यो  
+यो वेत्ति  
+वेत्ति  
+वेत्ति तत्त्वतः  
+तत्त्वतः  
+तत्त्वतः ।  
+सोऽविक  
+सोऽविकम्प्ये  
+म्प्ये  
+म्प्येन योगेन  
+योगेन  
+योगेन युज्यते  
+युज्यते  
+युज्यते नात्र  
+नात्र  
+नात्र संशयः  
+संशयः  
+संशयः ।।।।।।।। 7 ॥  
+7 ॥  
+मम एतां विभूति This sovereignty of MINE योगं च and Yoga, य: तत्त्वत: वेत्ति one who knows as it  
+exists स: such a one अविकम्प्येन योगेन युज्यते will be enjoined with unshakable Bhaktiyoga. अत्र न  
+संशय: There is no doubt about this.  
+विभूतिः  
+विभूतिः - एश्वर्यम्  
+एश्वर्यम्  
+एश्वर्यम्, , , , एतां  
+एतां  
+एतां सर्वस्य  
+सर्वस्य  
+सर्वस्य मदायत्तोत्पत्तिस्थितिप्रवृत्तिरूपां  
+मदायत्तोत्पत्तिस्थितिप्रवृत्तिरूपां  
+मदायत्तोत्पत्तिस्थितिप्रवृत्तिरूपां विभूति  
+विभूति  
+विभूति, मम  
+मम  
+मम हेयप्रत्यनीक  
+हेयप्रत्यनीक  
+हेयप्रत्यनीक-कल्याणगुण  
+कल्याणगुण  
+कल्याणगुणगण  
+गण  
+गणरूपं  
+रूपं  
+रूपं योगं  
+योगं  
+योगं च यः  
+यः  
+तत्त्वतो  
+तत्त्वतो वेत्ति  
+वेत्ति  
+वेत्ति, , , , सः  
+सः  
+सः अविक  
+अविक  
+अविकम्प्ये  
+म्प्ये  
+म्प्येन अप्रक  
+अप्रक  
+अप्रकम्प्ये  
+म्प्ये  
+म्प्येन भक्तियोगेन  
+भक्तियोगेन  
+भक्तियोगेन युच्यते  
+युच्यते  
+युच्यते । न अत्रअत्रअत्रअत्र संशयः  
+संशयः  
+संशयः । मद्विभूतिविषयं  
+मद्विभूतिविषयं  
+मद्विभूतिविषयं कल्याणगुणविषयं  
+कल्याणगुणविषयं  
+कल्याणगुणविषयं च ज्ञानं  
+ज्ञानं  
+भक्तियोगवर्धनम्  
+भक्तियोगवर्धनम् इति  
+इति  
+इति स्वयम्स्  
+वयम्स्  
+वयम् एव  
+एव  
+एव द्रक्ष्  
+यसिद्रक्ष्  
+यसि इत्यभिप्रायः  
+इत्यभिप्रायः  
+इत्यभिप्रायः ।  
+विभूति  
+विभूति: : : : - means sovereignty, this sovereignty of mine of the form of having the creation  
+
+means sovereignty, this sovereignty of mine of the form of having the creation means sovereignty, this sovereignty of mine of the form of having the creation, , , , sustenance and functioning of everything being subordinated to ME and my
+
+sustenance and functioning of everything being subordinated to ME and my योग  
+योग  
+योग which is my  
+
+which is my being associated with the groups of auspicious qualities and being opposed to everything evil, one who knows these as they are to be known, such a person will be enj one who knows these as they are to be known, such a person will be enjoined with the oined with the Bhaktiyoga which is
+
+Bhaktiyoga which is अविकम्प्य  
+अविकम्प्य  
+अविकम्प्य – meaning unshakable.  
+
+meaning unshakable.
+
+Page 17 of 77
+
+[[P18]] न अत्रअत्रअत्रअत्र संशयः  
+संशयः  
+संशयः । मद्विभूतिविषयं  
+मद्विभूतिविषयं  
+मद्विभूतिविषयं कल्याणगुणविषयं  
+कल्याणगुणविषयं  
+कल्याणगुणविषयं च ज्ञानं  
+ज्ञानं  
+ज्ञानं भक्तियोगवर्धनम्  
+भक्तियोगवर्धनम्  
+भक्तियोगवर्धनम् इति  
+इति  
+इति स्वयम्स्  
+वयम्स्  
+वयम् एव  
+एव  
+एव द्रक्ष्  
+यसिद्रक्ष्  
+यसि इत्यभिप्रायः  
+इत्यभिप्रायः  
+इत्यभिप्रायः -  
+
+There is no doubt in this.
+
+There is no doubt in this. You will see for yourself that the knowledge of my You will see for yourself that the knowledge of my You will see for yourself that the knowledge of my sovereignty and sovereignty and auspicious qualities will make your bhaktiyoga progress abundantly.
+
+This sloka and the bhashya are very much inline with Sri Alavandar’s sangraha sloka – स्  
+वकल्याणगुणानन्त्य कृत्स्नस्वाधीनतामति: । भक्त्युत्पत्तिविवृद्ध्यर्था विस्तीर्णा दशमोदिता ।  
+
+The aspects of creation, sustenance and functioning represent sovereignty. Creation and sustenance ruled by Bhagavan as they are subordinated to Bhagavan’s sankalpa.
+
+The word विभु means controller or ruler. So विभवन is नियमन. The object of such नियमन is called  
+विभूति. Also kosha says विभूतिर्भूतिरैश्वर्यम्.  
+योगम् – As per व्यु  
+त्पत्ति - युज्यते इति योग:, it is explained as उभयलिङ्गत्वयोग of Bhagavan.  
+तत्त्वत: वेत्ति – One who knows reality as it. That means not superimposing qualities such as  
+
+subservience, grief, ignorance etc. which are the nature of one who is not Bhagavan on
+
+Bhagavan. In the same way not superimposing the qualities of ईश्वर such as स्वत:सिद्धत्व or being  
+self-established etc. on someone who is not ईश्वर. Which means knowing the nature and  
+attributes of ईश्वर and others as they are.  
+अविकम्प्येन – It means not only that by itself it is steady but also that it is unshakable by even  
+
+hundreds of other obstacles.
+
+योगेन युज्यते – The word योग somes twice here. Same word has different meanings when applied  
+to different things. With respect to Bhagavan, Yoga told here is उभयलिङ्गत्वयोग. With respect to  
+a साधक the Yoga is भक्तियोग. So योगेन युज्यते is steadfastness in the special means adopted for the  
+उपासक.  
+नात्रसंशय: - The explanation given is very interesting in bhashya. Bhashyakarar explains it as स्  
+वयमेव द्रक्ष्  
+यसि – even though it is established by shastra, it is properly understood with all clarity  
+when it is directly perceived – that is साक्षात्कार gives most clarity. So मद्विभूतिविषयं कल्याणगुणविषयं  
+च ज्ञानं भक्तियोगवर्धनम् इति स्वयम् एव द्रक्ष्  
+यसि is the bhashya.  
+
+Page 18 of 77
+</details>

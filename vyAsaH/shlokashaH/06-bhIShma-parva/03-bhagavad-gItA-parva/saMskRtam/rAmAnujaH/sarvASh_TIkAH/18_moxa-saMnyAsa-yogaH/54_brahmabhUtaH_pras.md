@@ -196,3 +196,126 @@ Sri Krsna declares the fruits of this (devotion):
 
 'Become Brahm-like and clear-souled, he laments not and longs not: equal towards all beings, he doth attain to My love supreme.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P25]] Sloka 18.54 Page 25 of 91
+
+[[P26]] ‹Œभूतः ‡स•ा]मा न शोचति न काØiति ।  
+समः सवÎषु भूतेषु मÊÀ•ं लभते पराम् ।। 54 ॥  
+‹Œभूत: One who has realized the nature of Self ‡स•ा]मा having a mind that is pure - without any  
+impurity, न शोचति does not grieve about anything other than Bhagavan. न कांiति And does not  
+desire anything else also. सवÎषु भूतेषु With respect to all beings other than Bhagavan, सम: he will  
+be equally disposed in respect of being unconcerned, परां मÊÀ•ं लभते and attains parabhakti in  
+
+ME.
+
+‹Œभूतः – आविभूnतापYरि¼छ•-„ानैकाकार-म¼छेषतैक†वभावा]म†व‘पः, 'इत†]वpयां ‡कृÀतं वििƒ मे पराम् ।' (7-5)  
+इति हि †वशेषता उ•ा । ‡स•ा]मा - ´लेशकमाngदभिः अकलुष†व‘पो मéतिYर•ं न कंचन भूतविशेषं ‡ति शोचति; न  
+Ãकंचन काØiति; अपि तु मéतिYर•ेषु सवÎषु भूतेषु अनादरणीयतायां समो निखिलं व†तुजातं तृणवpमpयमानो मÊÀ•ं  
+लभते पराम् - मयि सवÎ¯रे निखिलजगदुदयविभवलयलीले - निर†तसम†तहेयगpधे अनवधिकातिशय-असं»येय-  
+क¥याणगुणगणैकताने लावÚयामृतसागरे Dीमति पुÚडरीकनयने †व†वामिनि अ]यथnि‡यानुभव‘पां परां भÀ•ं लभते ।  
+‹Œभूतः – आविभूnतापYरि¼छ•-„ानैकाकार-म¼छेषतैक†वभावा]म†व‘पः,- One who has realized the Self  
+
+which is of of the nature of unlimited knowledge alone and of the nature of being subservient to only ME,
+
+'इत†]वpयां ‡कृÀतं वििƒ मे पराम् ।' (7-5) इति हि †वशेषता उ•ा – that fact of subservience to ME was told  
+
+as ‘know MY higher prakruti different from this’,
+
+‡स•ा]मा - ´लेशकमाngदभिः अकलुष†व‘पो – being of pure nature untouched by klesha, karma and  
+
+such impurities,
+
+मéतिYर•ं न कंचन भूतविशेषं ‡ति शोचति;- such a one does not grieve about any being other than  
+
+ME.
+
+न Ãकंचन काØiति; - he does not aspire for anything else also.  
+अपि तु मéतिYर•ेषु सवÎषु भूतेषु अनादरणीयतायां समो – on the other hand, being equally disposed  
+
+towards indifference towards all beings other than MYSELF,
+
+निखिलं व†तुजातं तृणवpमpयमानो – treating all things as equal to a blade of grass,  
+मÊÀ•ं लभते पराम् – attains parabhakti in ME, which means  
+
+Page 26 of 91
+
+[[P27]] मयि सवÎ¯रे निखिलजगदुदयविभवलयलीले – in ME who is the Supreme Lord, who have the acts of  
+
+creation, sustenance and dissolution of entire universe as sport,
+
+निर†तसम†तहेयगpधे – who is of the nature of destroying even the slightest scent of all evil,  
+अनवधिकातिशय-असं»येय-क¥याणगुणगणैकताने – is an abode to host of auspicious qualities that are  
+
+innumerable and of unsurpassed glory,
+
+लावÚयामृतसागरे – is an ocean of nectarine all round beauty,  
+Dीमति पुÚडरीकनयने – who is ever associated with Sridevi and whose eyes are like the Lotus,  
+†व†वामिनि अ]यथnि‡यानुभव‘पां परां भÀ•ं लभते - in his MASTER, attains parabhakti in ME which is of  
+
+the form of most loving experience.
+
+What is taught here is that, the experience of Self which is attained through Karmayoga and others makes one fit for attaining parabhakti. Because when the true nature of the Self is
+
+realized, it reveals the nature of subservience to Bhagavan – शेष]व„ान because of which great  
+devotion in Paramatman arises. That is told in Bhashya as म¼छेषतैक†वभाव-आ]म†व‘प:. The  
+
+aspect of sheshatva being an integral part of svarupa was told earlier itself is reminded as
+
+इत†]वpयां ‡कृÀतं वििƒ मे पराम्. The paraa prakruti which is jivatman is also Bhagavan’s – मे  
+
+Bhagavan says. That means it is subservient to ME.
+
+‡स•ा]मा – As said ‘रागाgद दूषिते चि§े ना†पदी मधुसूदन:’ – if Parabhakti has to arise, all impurities  
+
+should be dispelled. This state is when all klesha, karma etc are removed. As said in Yogasutra
+
+´लेश कमnविपाकाशयै: (यो.सू. 1-24) - these are the impurities. ´लेश is अहØकार, अवि•ा, राग, Ôेष and  
+अभिनिवेश are five kleshas. कमn is of the form of पुÚय-पाप. विपाक is कमnफल. They are jaati, ayus and  
+bhoga. आशय is सं†कारs.  
+न शोचति – What was told in sixth chapter यि†मन् ि†थतो न दु:खेन गु}णापि विचा¥यते (6-22) is said here.  
+न कांiति – Reminds what was told as यं लqUवा चापरं लाभं मpयते नाधिकं तत: (6-22). Here another  
+paatha is found न èLयति which is not popular and so not accepted in our bhashya.  
+सम: सवÎषु भूतेषु - अपि तु मéतिYर•ेषु सवÎषु भूतेषु अनादरणीयतायां समो – When one experiences  
+
+atmaanubhava, then total disinterest in external objects happens. Then because of learning that Page 27 of 91 [[P28]] paramaatma anubhava is incomparable, there will be desire to experience that. That is indicated
+
+as मéतिYर•ेषु. The cause of absence of shoka or desire is the discriminatory knowledge of para  
+
+and avara tattvas.
+
+मयि सवÎ¯रे – All aspects that are to be contemplated upon during upaasanaa and are established  
+
+in even other shastras are told starting with this. This indicates that taking refuge in anyone who
+
+is also part of those that are ruled over ईशित• - is of no use.  
+निखिलजगदुदयविभवलयलीले – To the question who is to be meditated upon – क¹ Uयेय: which is also  
+raised by the upanishat, answer is given as कारणं तु Uयेय: (अथवn. 3) – one who is the sole cause of  
+
+the universe is only to be meditated upon. That is indicated here.
+
+निर†तसम†तहेयगpधे – There is no reason why one would have indifference or one would turn away  
+
+from such Bhagavan is the bhaava.
+
+अनवधिकातिशय-असं»येय-क¥याणगुणगणैकताने – The excellence of every single quality is most  
+
+attractive. When all are together what to say? All the qualities of Bhagavan that are most useful while taking refuge are summarized here.
+
+लावÚयामृतसागरे – This indicates the qualities of gद•मØगलविÓह of Bhagavan which is शुभाDय.  
+Dीमति – Shree is to be resorted to by all. And such Sridevi is ever residing in Bhagavan  
+inseparably is indicated by the मतुप् pratyaya used in नि]ययोग here. Shruti also declares this  
+aspect as êी¹ ते ल©मी¹ पëयौ (ना.) etc. In Smruti also, नि]यैवैषा जगpमाता विLणो¤Dीरनपायिनी (वि.पु. 1-  
+8-17). By this उपा†य]व, ‡ाÌय]व are all indicated.  
+पुÚडरीकनयने – This is उपलiण for अवयवसौpदयn. लावÚय is समुदायशोभा. Bhagavan’s कटाi is most  
+purifying. Shruti declares – त†य यथा कÌयासं पुÚडरीकमेवमिiणी त†योgदति नाम स एष सवÎÁय: पाÌमÁय उ£त  
+उदेति ह वै सवÎÁय: पाÌमÁयो य एवं वेद (छा. 1-6-7) – thus telling that पुÚडरीकाi]व is for upaasanaa of one  
+who desires to liberate chetanas of all sins. The पावनतम]व of Bhagavan’s ईiण is told as यं  
+प¤येpमधुसूदन: (भा.मो. 349-73), चiुषा तव saumyena पूताि†म (रा.अ. 74-13) etc.  
+†व†वामिनि – If all these are put on one side for developing bhakti, †वामि]व is on other side. This  
+
+indicates that HE is the Lord of all without exception.
+
+Page 28 of 91
+</details>

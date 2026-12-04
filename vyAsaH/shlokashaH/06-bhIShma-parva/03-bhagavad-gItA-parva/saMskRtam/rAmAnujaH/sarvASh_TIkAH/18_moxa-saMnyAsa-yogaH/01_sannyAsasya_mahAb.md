@@ -147,3 +147,325 @@ Then, in order to prove that the nature of both is identical and that it is such
 
 'Of Sannyāsa,footnote{Surrendering oneself to actionless contemplation (= Jñāna-yoga or Sannyāsa in the sense employed in St: 1, 2 and 3., Lec: V) = Positive side of Renunciation.} Strong-armed! and of Tyāga,footnote{Abandonment of action = Negative side of Renunciation.} Hṛishīkeṣa!, I would fain distinctly know the truth, O Keṣi-Slayer.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P3]] Sloka 18.1 18.1
+
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+संन्यासस्य  
+संन्यासस्य महाबाहो  
+महाबाहो  
+महाबाहो तत्त्वमिच्छामि  
+तत्त्वमिच्छामि  
+तत्त्वमिच्छामि वेदितुम्  
+वेदितुम्  
+वेदितुम् ।  
+त्यागस्य  
+त्यागस्य च हृषीकेश  
+हृषीकेश  
+हृषीकेश पृथक्केशिनिषूदन  
+पृथक्केशिनिषूदन  
+पृथक्केशिनिषूदन ।।।।।।।। 1 ॥  
+1 ॥  
+
+Page 3 of 83
+
+[[P4]] महाबाहो Hey Krishna, mahaabaaho, केशिनिषूदन one who destroyed the demon Keshi, संन्यास्य  
+त्यागस्य च तत्त्वं the true nature of sanyaasa and tyaaga पृथक् वेदितुं हृषीकेश इच्छामि hey Paramatman,  
+
+I would like to know separately.
+
+त्यागसंन्यासौ  
+त्यागसंन्यासौ हि  
+हि  
+हि मोक्षसाधनतया  
+मोक्षसाधनतया  
+मोक्षसाधनतया विहितौ  
+विहितौ  
+विहितौ - ' ' ' 'न कर्मणा  
+कर्मणा  
+कर्मणा न प्रजया  
+प्रजया  
+प्रजया धनेन  
+धनेन  
+धनेन त्यागेनैके  
+त्यागेनैके  
+त्यागेनैके अमृतत्वमा  
+अमृतत्वमा  
+अमृतत्वमानशुः  
+नशुः  
+नशुः' (  
+
+' (' (
+
+' (महाना  
+महाना  
+महाना. 8  
+
+8 8-14)
+
+14)
+
+'वेदान्तविज्ञानसुनिश्चि  
+तार्थाः  
+वेदान्तविज्ञानसुनिश्चि  
+तार्थाः संन्यासयोगाद्यतयः  
+संन्यासयोगाद्यतयः  
+संन्यासयोगाद्यतयः शुद्धसत्त्वाः  
+शुद्धसत्त्वाः  
+शुद्धसत्त्वाः । तेतेतेते ब्रह्मलोकेब्र  
+ह्मलोकेब्र  
+ह्मलोके तुतुतुतु परान्तकाले  
+परान्तकाले  
+परान्तकाले परामृता  
+परामृता  
+परामृतात्त्त्त् परिमुच्यन्ति  
+परिमुच्यन्ति  
+परिमुच्यन्ति सर्वे  
+सर्वे  
+सर्वे ।।।।।।।।' ' ' '  
+(म. . . . ना  
+ना  
+ना) ) ) ) इत्यादिषु  
+इत्यादिषु  
+इत्यादिषु । अस्य  
+अस्य  
+अस्य संन्यासस्य  
+संन्यासस्य  
+संन्यासस्य त्यागस्य  
+त्यागस्य  
+त्यागस्य च तत्त्वं  
+तत्त्वं  
+तत्त्वं - याथात्म्यं  
+याथात्म्यं  
+याथात्म्यं पृथग्  
+पृथग्  
+पृथग् वेदितुम्  
+वेदितुम्  
+वेदितुम् इच्छामि  
+इच्छामि  
+इच्छामि । अयम्  
+अयम्  
+अयम् अभिप्रायः  
+अभिप्रायः  
+अभिप्रायः - किम्  
+किम्  
+किम् एतौ  
+एतौ  
+संन्यासत्यागशब्दौ  
+संन्यासत्यागशब्दौ पृथगर्थौ  
+पृथगर्थौ  
+पृथगर्थौ, , , , उत  
+उत  
+उत एकार्थौ  
+एकार्थौ  
+एकार्थौ एव  
+एव  
+एव?  
+
+?
+
+? यदा  
+यदा  
+यदा पृथगर्थौ  
+पृथगर्थौ  
+पृथगर्थौ, , , , तदा  
+तदा  
+तदा अनयोः  
+अनयोः  
+अनयोः पृथक्त्वेन  
+पृथक्त्वेन  
+पृथक्त्वेन स्वरूपंस्  
+वरूपंस्  
+वरूपं वेदितुम्  
+वेदितुम्  
+वेदितुम् इच्छामि  
+इच्छामि  
+इच्छामि । एकत्वे  
+एकत्वे  
+अपि  
+अपि तस्य  
+तस्य  
+तस्य स्वरूपंस्  
+वरूपंस्  
+वरूपं वक्तव्य  
+म्  
+वक्तव्य  
+म् इति  
+इति  
+इति ।  
+त्यागसंन्यासौ  
+त्यागसंन्यासौ हि  
+हि  
+हि मोक्षसाधनतया  
+मोक्षसाधनतया  
+मोक्षसाधनतया विहितौ  
+विहितौ  
+विहितौ – tyaaga and sanyaasa are enjoined as means to attaining  
+
+tyaaga and sanyaasa are enjoined as means to attaining liberat liberation as told in, ion as told in,
+
+'न कर्मणा  
+कर्मणा  
+कर्मणा न प्रजया  
+प्रजया  
+प्रजया धनेन  
+धनेन  
+धनेन त्यागेनैके  
+त्यागेनैके  
+त्यागेनैके अमृतत्वमानशुः  
+अमृतत्वमानशुः  
+अमृतत्वमानशुः' (  
+
+' (' (
+
+' (महाना  
+महाना  
+महाना. 8  
+
+8 8-14)
+
+14)
+
+14) – ‘Moksha cannot be attained by mere ‘Moksha cannot be attained by mere karma or through progeny or wealth. But some attained liberation only through tyaaga’,
+
+'वेदान्तविज्ञानसुनिश्चि  
+तार्थाः  
+वेदान्तविज्ञानसुनिश्चि  
+तार्थाः संन्यासयोगाद्यतयः  
+संन्यासयोगाद्यतयः  
+संन्यासयोगाद्यतयः शुद्ध  
+शुद्ध  
+शुद्धसत्त्वाः  
+सत्त्वाः  
+सत्त्वाः । तेतेतेते ब्रह्मलोकेब्र  
+ह्मलोकेब्र  
+ह्मलोके तुतुतुतु परान्तकाले  
+परान्तकाले  
+परान्तकाले परामृता  
+परामृता  
+परामृतात्त्त्त् परिमुच्यन्ति  
+परिमुच्यन्ति  
+परिमुच्यन्ति सर्वे  
+सर्वे  
+सर्वे ।।।।।।।।' ' ' '  
+(म. . . . ना  
+ना  
+ना) ) ) ) इत्यादिषु  
+इत्यादिषु  
+इत्यादिषु – Those who have clear understanding about the knowledge of Brahman and  
+
+Those who have clear understanding about the knowledge of Brahman and who have pure mind through sanyaasa yoga, such sages, at the end of Pralaya kaala, attain Paramatman who is superior to the liberated souls, and get liberated from the bondage’ and aramatman who is superior to the liberated souls, and get liberated from the bondage’ and such vedic statements.
+
+अस्य  
+अस्य संन्यासस्य  
+संन्यासस्य  
+संन्यासस्य त्यागस्य  
+त्यागस्य  
+त्यागस्य च तत्त्वं  
+तत्त्वं  
+तत्त्वं - याथात्म्यं  
+याथात्म्यं  
+याथात्म्यं पृथग्  
+पृथग्  
+पृथग् वेदितुम्  
+वेदितुम्  
+वेदितुम् इच्छामि  
+इच्छामि  
+इच्छामि – I would like to know that real nature of  
+
+I would like to know that real nature of sanyaasa and tyaaga separatel sanyaasa and tyaaga separately.y.y.y.
+
+अयम्  
+अयम् अभिप्रायः  
+अभिप्रायः  
+अभिप्रायः - किम्  
+किम्  
+किम् एतौ  
+एतौ  
+एतौ संन्यासत्यागशब्दौ  
+संन्यासत्यागशब्दौ  
+संन्यासत्यागशब्दौ पृथगर्थौ  
+पृथगर्थौ  
+पृथगर्थौ, , , , उत  
+उत  
+उत एकार्थौ  
+एकार्थौ  
+एकार्थौ एव  
+एव  
+एव?  
+
+?
+
+? – The meaning is this The meaning is this The meaning is this – do these do these two, namely sanyaasa and tyaaga, mean different or do they have the same meaning?
+
+यदा  
+यदा पृथगर्थौ  
+पृथगर्थौ  
+पृथगर्थौ, , , , तदा  
+तदा  
+तदा अनयोः  
+अनयोः  
+अनयोः पृथक्त्वेन  
+पृथक्त्वेन  
+पृथक्त्वेन स्वरूपंस्  
+वरूपंस्  
+वरूपं वेदितुम्  
+वेदितुम्  
+वेदितुम् इच्छामि  
+इच्छामि  
+इच्छामि – If they  
+
+If they If they have different meanings, I would like have different meanings, I would like to know their nature separately.
+
+एकत्वे  
+एकत्वे अपि  
+अपि  
+अपि तस्य  
+तस्य  
+तस्य स्वरूपंस्  
+वरूपंस्  
+वरूपं वक्तव्य  
+म्  
+वक्तव्य  
+म् इति  
+इति  
+इति – If their meaning is same, plea  
+
+If their meaning is same, plea If their meaning is same, please do tell me their nature.
+
+e do tell me their nature.
+
+The reason why Arjuna is enquiring about the nature of tyaaga and sanyaasa is told -
+
+त्यागसंन्यासौ हि मोक्षसाधनतया विहितौ – Karma svarupa or nature of karma is same for attaining  
+
+svarga and apavarga. While that is so, the same karma when associated with what is known as Page 4 of 83 [[P5]] ‘tyaaga’ becomes a means to attaining moksha. So the association of such a qualification (or visheshaNa) itself is said to be means to liberation. When karmas are not associated with tyaaga, they do not become moksha saadhana. So the visheshaNas – tyaaga/sanyaasa themselves are said to be mokshasaadhana here.
+
+We can recall the भाष्यावतारिका of sloka 25 of 9th chapter – देवान् देवयजो यान्ति पितॄन् यान्ति पितृव्रता: ।  
+भूतेज्या यान्ति भूतानि मद्भक्ता यान्ति मामपि. Bhashyakarar writes in avataarikaa – अहो महदिदं वैचित्र्यं,  
+यदेकस्मिन्नेव कर्मणि वर्तमाना: सङ्कल्पमात्रभेदेन केचित् अत्यल्पफलभागिन: च्यवनस्वभावाश्च  
+भवन्ति, केचन  
+अनवधिकातिशयानन्द-परमपुरुष प्राप्तिरूप फलभागिनो अपुनरावर्तिनश्च  
+भवन्ति । We have to note the word  
+सङ्कल्पमात्रभेदेन. Karma is same. When one performs a yaaga offering Havis to Indra keeping in  
+
+mind Indra only as the devataa who is being worshipped, and desiring to attain indraloka, he will get such fruit only which is impermanent and meager. While the yaaga is done with the idea that the devataa worshipped is ParamapuruSha who is antaryaami to Indra and without any desire in fruits, one gets unlimited incomparable and permanent benefits. It is just the sankalpa that is different in the same karma.
+
+अस्य संन्यासस्य त्यागस्य च तत्त्वं – याथात्म्यं – tattva is explained as yaathaatmya. Tattva means reality -  
+
+knowing the nature of something without any doubt or wrong perception etc.
+
+तत्त्वं वेदितुमिच्छामि – तत्त्व is explained as याथात्म्य as it is to know the nature of something without  
+संशय-विपर्यय etc. There should be no doubts or errorneous or wrong understanding etc.  
+पृथक् वेदितुमिच्छामि – It is explained in detail as अयमभिप्राय: - किम् एतौ संन्यासत्यागशब्दौ पृथगर्थौ, उत  
+एकार्थौ एव? यदा पृथगर्थौ, तदा अनयोः पृथक्त्वेन स्वरूपं वेदितुम् इच्छामि । एकत्वे अपि तस्य स्वरूपं वक्तव्य  
+म् इति.  
+
+So it is not that Arjuna wanted to know their difference as it is not decided that they are different and there is no reason why he should think already that they are different. He wanted to know whether they are different or same. If different what is the difference, if same, what is that meaning. Hence the question is quite proper and that is the abhipraaya of Arjuna as explained in bhashya.
+
+Page 5 of 83 [[P6]] Sloka
+</details>

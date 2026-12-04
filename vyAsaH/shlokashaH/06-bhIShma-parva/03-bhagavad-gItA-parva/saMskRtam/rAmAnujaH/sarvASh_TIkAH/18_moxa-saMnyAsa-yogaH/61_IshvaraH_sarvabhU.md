@@ -154,3 +154,89 @@ He now explains the way to get rid of the Maya:
 
 'Īśvara, Arjuna! sits in the heart-region of all beings, borne (as it were) on a machine, spinning them by His māyā.’footnote{Magic, Marvellous or Mysterious Power of the Almighty, vide., Commy to VII-14.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P37]] Sloka 18.61
+
+सव• हि भूतजातं सवÎ¯रेण मया पूवnकमाnनुगुÚयेन ‡कृ]यनुवतnने नियमितम्, तत् शृणु –  
+
+All beings whoever it is, is controlled by ME to act following prakruti according to each one’s previous karma. Listen to that.
+
+In this sloka, Bhagavan is telling that Paramatman is the cause of all functions of all beings. The
+
+inherent dependency (†वभाव पारतpîय) that was told is also due to ME only. And because I am  
+(Bhagavan is) the general cause of everything सधारणकारण, there is no defect of any sort. That is  
+
+what Bhagavan is telling now.
+
+ई¯रः सवnभूतानां èðेशेऽजुnन ति‰ति ।  
+
+Page 37 of 91
+
+[[P38]] ñामयpसवnभूतानि यpŸा‘ढानि मायया ।। 61 ॥  
+अजुnन Hey Arjuna, ई¯र: the all-controlling Paramatman, यpŸा‘ढानि सवnभूतानि all being that are  
+mounted on the machine that is body, senses and others मायया making them revolve thru the  
+maaya made of Gunas ñामयन् सवn भूतानां èðेशे ति‰ति stays in the heart of all beings.  
+ई¯रः - सवnनियमनशीलो वासुदेवः सवnभूतानां èðेशे – सकल‡वृि§निवृि§मूल „ानोदय ‡देशे ति‰ति । कथं Ãकं कुवnन्  
+ति‰ति? यpŸा‘ढानि सवnभूतानि मायया ñामयन् - †वेन एव निÍमnतं देहेिp याव†थं ‡कृ]या»यं यpŸम् आ‘ढानि  
+सवnभूतानि †वक¢यया स‚वाgदगुणमóया मायया गुणानुगुणं ‡वतnयन् ति‰ति इ]यथnः । पूवnम् अपि एतद् उ•म् 'सवn†य चाहं  
+ègद सि•विPो म§ः †मृति„ाnनमपोहनं च' (15-15) इति; 'म§ः सव• ‡वतnते' (10-8) इति च । 'य आ]मनि ति‰न्' (शत.  
+‹ा. 1-13-1) इ]याgदका Dुति¹ ।  
+ई¯रः - सवnनियमनशीलो वासुदेवः – Ishvara means Vasudeva who is of the nature of controlling  
+
+everything,
+
+सवnभूतानां èðेशे – सकल‡वृि§निवृि§मूल „ानोदय ‡देशे ति‰ति – Is present in the heart of all beings – that  
+
+is in the place where the knowledge that is the cause of all functions of the form of pravrutti (for spiritual upliftment) and nivrutti (for wordly benefits) arises.
+
+कथं Ãकं कुवnन् ति‰ति? – How and doing what does HE exist there?  
+यpŸा‘ढानि सवnभूतानि मायया ñामयन् – Making all beings mounted on a machine revolve through  
+
+maaya.
+
+†वेन एव निÍमnतं देहेिp याव†थं ‡कृ]या»यं यpŸम् आ‘ढानि सवnभूतानि – All being mounted on a machine  
+
+called prakruti which is present in the state of body and senses and which is created by HIM only.
+
+†वक¢यया स‚वाgदगुणमóया मायया – by HIS own maaya made of sattva and other gunas,  
+गुणानुगुणं ‡वतnयन् ति‰ति इ]यथnः – HE is present there making them function according to the gunas.  
+पूवnम् अपि एतद् उ•म् – This was told earlier also as,  
+'सवn†य चाहं ègद सि•विPो म§ः †मृति„ाnनमपोहनं च' (15-15) इति; - ‘I am present in the heart of all and  
+
+memory, knowledge and loss of knowledge are all due to ME’,
+
+'म§ः सव• ‡वतnते' (10-8) इति च – And also as ‘everything is functioning because of ME onnly’.  
+
+Page 38 of 91
+
+[[P39]] 'य आ]मनि ति‰न्' (शत. ‹ा. 1-13-1) इ]याgदका Dुति¹ – The shruti also declares, ‘One who, dwelling in  
+
+the Atman’ and so on.
+
+ई¯र: - The meaning of this word is ordainer or ruler. In order to remove any doubts that it is not  
+denoting other lords such as indra and others, the यौगिकाथn is told as सवnनियमनशीलो वासुदेव:. The  
+word वासुदेव also denotes सवn•ापक]व - one who is all pervading. The explanation of Vasudeva is  
+given as सवnŸासौ सम†तं च वस]यŸेति वै यत: तत: स वासुदेवेति विÔिÊ: पYरपôते (वि.पु). Why is he residing  
+in everyone;s heart – to do niyamana – अpत: ‡विP: शा†ता जनानां सवाn]मा.  
+èðेशे – Why is it that one who is all pervading is said to be present in the heart specifically? That  
+
+is explained as it is the place where all knowledge causing pravrutti and nivrutti functions arises.
+
+यpŸा‘ढानि – The word यpŸ indicates the collectivity of body and senses according to the  
+meaning of the word yantra. In kathopanishat it is said शरीरं रथमेव तु – where body is  
+metaphorically told as chariot. In shvetashvatara it is told, सवाnजीवे सवnसं†थे बृहpते ति†मन् हंसो ñा·यते  
+‹Œचvे..पृथगा]मानं ‡ेYरतारं च म]वा जुP†तत†तेनामृत]वमेति (¯े. 1-6) – In the wheel of Brahman which is  
+bruhat – great, सवnजीवे – which makes all being live, सवnसं†थे – in which all are placed (during  
+dissolution) – हंसो ñा·यति - the jiva migrates.  
+मायया – As it was told earlier मम माया – this is explained in bhashya as †वक¢यया मायया. ई¯र does  
+
+not make beings function by possessing them like a spirit. But he makes them function according to their reminiscent impressions by invoking the feelings of sattva and other gunas.
+
+This is told as अ†माpमायी सृजते वि¯मेतत् तÀ†मं¹ाpयो मायया संनि}ƒ:.. मायां तु ‡कृÀतं वि•ात् मायिनं तु  
+महे¯रम् (¯े. 4-9)  
+Though it is said ई¯र: indirectly here, it is none other than Vasudeva Krishna only who is  
+addressed thus. That is established in Subalopanishat as ‘सवnभूताpतरा]मा अपहतपाÌमा gद•ो देव एको  
+नारायण:’. HE is the inner self of all beings it is said.
+</details>

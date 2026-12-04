@@ -386,3 +386,326 @@ Now Sri Krsna says that not even the slightest grief arising from seeing an enti
 
 'To what is born death is certain; and birth is as certain to what dies. Hence, a matter which cannot be averted, thou shouldst not deplore.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P3]] Sloka 27
+
+जातस्य  
+हि  
+ध्रुवोध्रु  
+वोध्रु  
+वो मृत्यु  
+: ध्रुवंध्रुवंध्रुवंध्रुवं जन्म  
+मृतस्य  
+च ।  
+तस्मादपरिहार्येऽर्थे  
+न त्वं  
+शोचितुमर्हसि  
+॥ 27 ॥  
+जातस्य For that which is created मृत्यु: destruction of that state is ध्रुवो हि  
+definite only. मृतस्य च In the same way, that which is destroyed जन्म  
+attaining another state ध्रुवम् is definite. तस्मात् So, अपरिहार्ये अर्थे in this  
+unavoidable aspect त्वं शोचितुं नार्हसि you should not grieve.  
+उत्पन्नस्  
+य  
+विनाशो  
+ध्रुवःध्रु  
+वःध्रु  
+वः अवर्जनीय  
+उपलभ्यते  
+। तथा  
+विन  
+य  
+विनष्टस्  
+अपि  
+जन्म  
+अवर्जनीयम्  
+। कथम्  
+इदम्  
+उपलभ्यते  
+विनष्टस्  
+य  
+उत्पत्तिः  
+इति  
+। सत  
+एव  
+उत्पत्त्युपलब्धेः  
+, असतः  
+च अनुपलब्धेः  
+– उत्पत्तिविनाशादयः  
+सतो  
+यअवस्थाविशेषाःद्रव्यस्  
+यअवस्थाविशेषाः । तन्तुप्रभृतीनि  
+ाणिद्रव्य  
+ाणि सन्ति  
+एव  
+रचनाविशेषयुक्तानि  
+पटादीनि  
+उच्यन्ते  
+। असत्कार्यवादिना  
+अपि  
+एतावद्  
+एव  
+उपलभ्यते  
+। न हि  
+तत्रतत्रतत्रतत्र तन्तुसंस्थान  
+विशेषातिरेकेण  
+ान्तरंद्रव्य  
+ान्तरं प्रतीयते  
+।  
+कारक  
+ापारनामान्तरभजनव्य  
+वहारविशेषाणाम्  
+कारकव्य  
+एतावता  
+एव  
+उपपत्तेः  
+। न च  
+ान्तरकल्पनायुक्ताद्रव्य  
+ान्तरकल्पनायुक्ता अत  
+उत्पत्तिविनाशादयः  
+सतो  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य अवस्थाविशेषाः  
+। उत्प  
+उत्पत्त्याख्याम्  
+त्त्याख्याम्  
+अवस्थाम्  
+उपयातस्य  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य तद्विरोध्यवस्थान्तरप्राप्तिः  
+विनाश  
+इति  
+उच्यते  
+। मृ  
+य  
+मृ᳐व्यस्  
+पिण्डत्वघटत्वकपालत्वचूर्णत्वादिवत्  
+परिणामिद्रव्यस्  
+य  
+परिणामपरम्परा  
+अवर्जनीया  
+। तत्रतत्रतत्रतत्र  
+पूर्वावस्थस्य  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य उत्तरावस्थाप्राप्तिः  
+विनाशः  
+; सा  
+एव  
+तदवस्थस्य  
+च उत्पत्तिः  
+। एवम्  
+उत्पत्तिविनाशाख्यपरिणामपरम्परा  
+परिणामिनो  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य अपरिहार्या  
+इति  
+न तत्रतत्रतत्रतत्र शोचितुम्  
+अर्हसि  
+॥  
+उत्पन्नस्  
+य  
+विनाशो  
+ध्रुवःध्रु  
+वःध्रु  
+वः अवर्जनीय  
+उपलभ्यते  
+– The meaning of जातस्य is given as उत्पन्नस्  
+य.  
+This is to make it clear that the words ध्रुव-मृत्य-जन्म are not to be  
+interpreted in any other way. The word हि in sloka shows प्रमाणप्रसिद्धि –  
+well known by valid means. It can also be in the sense of हेतु.  
+तथा  
+विन  
+य  
+विनष्टस्  
+अपि  
+जन्म  
+अवर्जनीयम्  
+
+– In the same way, that which is destroyed gets another state.
+
+कथम्  
+इदम्  
+उपलभ्यते  
+विन  
+य  
+विनष्टस्  
+उत्पत्तिः  
+इति  
+
+– If the above aspects of birth of something
+
+which is destroyed is to be taken only for purposes of उपदेश it is fine  
+but in this sloka जातस्य हि is told and by that it is meant that it is  
+
+Page 3 of 57
+
+[[P4]] well known in this world प्रसिद्धि. The objection here is : But we do not  
+
+see it that way in this world. What we see that anything that is born or created did not exist earlier. We do not see the existence of something which is created earlier to it. Also, if something which is
+
+lost is created again, then दुख can never be got rid of and all the  
+
+shastra which teaches liberation would become useless. Similarly treating a disease or fighting an enemy etc will all become wasted
+
+efforts. Even when पुत्र and others die, it would mean that one should  
+not lament. So, this meaning of उत्पन्नस्  
+य विनाशो ध्रुव:, विन  
+य जन्म अवर्जनीयम् etc  
+
+is not proper. This is the objection raised here.
+
+Again, the objection is that - if something exists, why it should be again created? Creation will make sense for something which does not exist as we see in this world that pot and others which did not exist are created. For this objection, the answer is given with examples.
+
+सत  
+एव  
+उत्पत्त्युपलब्धेः  
+, असतः  
+च अनुपलब्धेः  
+– उत्पत्तिविनाशा  
+उत्पत्तिविनाशादयः  
+दयः  
+सतो  
+यअवस्थाविशेषाःद्रव्यस्  
+यअवस्थाविशेषाः । तन्तुप्रभृतीनि  
+ाणिद्रव्य  
+ाणि  
+सन्ति  
+एव  
+रचनाविशेषयुक्तानि  
+पटादीनि  
+उच्यन्ते  
+
+– Creation and destruction are the different states of a substance which is existing. Thread and others which exist are given a specific formation and are called cloth etc. ====== satkaaryavaada=============== What is pratyaksha (perceived by all) is that for one who is born, death is sure. But if you say that for one which has got destroyed, again getting created is sure – how can that be known is the question Arjuna raises. For this, we need to examine very very carefully what is creation and destruction. Can something be created out of nothing? That means innumerable new things will keep getting created all the time. But in reality that is not the case. Nobody can create something out of nothing is what we actually see. Without a source substance, something cannot be created. To create a pot, mud is required. To create a cloth, thread is required. To create an ornament, gold is required etc. So, the source materials such as mud, thread or gold are just assuming different states in the process of creation. This means an object will be in some state and when it gets into another state that is called creation. When it leaves the present state to get another state, the present state is destroyed and that is called destruction. The mooladravya has to be same. Without a mooladravya something cannot be created. In Chandogya, uddalaka-shvetaketu prakarana, Uddalaka asks his son, Svetaketu after he retuns from studies – ‘Did you enquire about the ONE knowing which everything is known? Shvetaketu says no and wants to know how everything can be known by knowing ONE? Uddalaka says if you know the cause, the effects can be known. Just as if you know mud, everything made of mud can be Page 4 of 57 [[P5]] known. Uddalaka asks Shvetaketu to bring a nyagrodha fruit. Then asks him to break it and uddalaka asks him ‘What do you see’ – lots of small seeds. Take one seed and break it he said. What do you see? nothing I see he said. Uddalaka says, in that subtle thing which cannot be seen, this huge nyagrodha tree is born. So that which you say is so subtle that it is not seen is only existing as this huge tree here, says uddalaka. Similar to that, for this world to be created, a mooladravya is needed. That is called as moolaprakruti or avyakta. That is a nitya tatva. From that only everything which is achetana is created. But the mula prakruti, being achetana, cannot transform by itself but because it has Brahman as its atma, it is controlled by Brahman, it gets transformed. ‘chetanaadhishthaana’ is a must. The mulaprakruti (which is also brahmaatmaka) undergoes change in its essential nature to become mahat etc and then the five elements are created and from then all things such as ocean, mountain, trees etc. That is satkaryavaada. So, for the trees, oceans etc to be created the dravya of pancha bhutas is needed. For pancha bhutas, tanmatras are needed. For tanmatras, ahankaara is needed. For that mahat is needed and for that mula prakruti is needed. Mula prakruti exists for ever and it is not created but it is a nitya tatva. One most fundamental source material has to exist all the time else the relationship of karya-karana in everything else gets broken. So, all these are ultimately the effects of mula prakruti only but in multiple phases and states. Brahman being the inner controller, HE exists in everything and ultimately HE is the material and intelligent cause we can say. This is as per our bhashya. Karya exists in karana. Pot is created from mud. Without mud, pot cannot be created. Mud only takes a different state and that is called creation. We say how can one which did not exist at all be created from nothing? It is not possible. The Naiyayikas (logicians) say that we all know pot was not existing prior to its creation and after pot is made, it has different name, use, shape etc. Pot is not called mud, mud cannot be used for carrying water etc. So effect did not exist in cause. They are asatkaaryavaadis. They say karya does not exist in kaarana and karya is newly created.
+
+We do not accept this as it is against pramanas. If that was the case, anything can be created from anything because effect did not exist earlier and is newly created. But what we see is that from a mango seed, only mango tree is created and not neem tree. So there is a definite relationship between karya and karana and that is that karya exists in karana. That is satkarya vaada. This is also established in Brahmasutras according to the shrutis. ‘Tadananyatvam aarambhana shabdaadibhya:’ and other sutras clearly expound this aspect. Page 5 of 57 [[P6]] There is also Asatkaaranavaada – where kaarana itself does not exist. No cause but there is effect. Bouddhas accept this. This is called creation ex nihilo – creation from nothing –shunya. This is against Vedas and we do not accept this. Without a karana, karya cannot exist. Vedanta says satkaryavaada. Asatkarya/asatkaarana are not accepted. So, Sukshmachidachidvishishta Brahman becomes sthulachidachidvishishta Brahman and that is creation.
+
+Uttaraavastha coming is karya. Purvaavastha going is destruction. Same substance is seen in different states and it is karana-karya. This is satkaaryavaada.
+
+A man is born etc. what was he before, was he existing? If he did not exist, he could not have been born. So he must have existed in some state. Creation cannot be done from nothing. So here the atman which is nitya tatva always exists and body which is made of five elements etc is created when the panchabhutas, ahankara tatva etc get modified and take the form of body and sense organs and atman comes into contact with it. Atman who had a subtle body, sukhma sharira, exists and his sukshma sharira changes to sthula form and becomes seen as man, deva, tree, animals etc. So the body and sense organs etc were all existing in some sukshma (subtle) form and they became sthula (gross). But they are subjected to change all the time while the Atman remains unchanged and is ekarupa.
+
+Existence can come out of existence and cannot come out of nonexistence. Non-existence is non-existence only.
+
+असत्कार्यवादिना  
+अपि  
+एतावद्  
+एव  
+उपलभ्यते  
+– So even those who accept असत्कार्यवाद have to  
+
+accept this much that the avayavi which is created from avayavas is
+
+nothing but रचनाविशेषयुक्तत्वमात्र. The naiyyayikas who are असत्कार्यवादिs say that  
+
+the avayavi which is made of avayavas is different and newly created.
+
+But that is not so is what Bhashyakarar says here. उपलभ्यते means that is  
+
+what is seen clearly that body made of hand, leg etc is one with the avayavas and not a different padartha than the parts. All put together is called the body. This is what we say and also think in our minds and we do not think body as different from the parts or use it that way in practice.
+
+न हि  
+तत्रतत्रतत्रतत्र तन्तुसंस्थान  
+विशेषातिरेकेण  
+ान्तरंद्रव्य  
+ान्तरं प्रतीयते  
+
+– we do not see anything different from a combination of threads forming a shape as a cloth. It is not a new Page 6 of 57 [[P7]] substance altogether. It is the same thread in a different shape and form.
+
+कारक  
+ापारनामान्तरभजनव्य  
+वहारविशेषाणाम्  
+कारकव्य  
+एतावता  
+एव  
+उपपत्तेः  
+
+– Nayyayikas say that karya
+
+is different from karana because there is the कारक  
+ापार – that is the  
+process of creation, नामान्तरभजन – that is karya getting a different name  
+
+than karana,
+
+वहारविशेष – usage is different – that is a thread cannot  
+
+be worn like a shirt or a pound of mud cannot be used to bring water etc and so the use of cause and effect are very different etc. Bhashyakarar says even if these are true, it does not affect the fact that karya is not different from karana because the basic substance is same.
+
+The school of Sankhyas, also call their siddhanta as satkaaryavaada (but which is different from our satkaryavaada). The sankhyas say that the karya is present in all aspects in the karana – including the shape of a pot etc. and nothing is newly created. In that case, the
+
+कारक  
+ापार would be useless. But not in our case where we say that  
+
+substances are all present in both karya and karana but the states ate newly created. For Sankhyas the state is also not created but in our
+
+siddhanta the अवस्था is आगन्तुक that is, ‘comes and goes’ while the base  
+
+substance is same.
+
+न च  
+ान्तरकल्पनायुक्ताद्रव्य  
+ान्तरकल्पनायुक्ता – So it is not proper to imagine that a new substance  
+
+which did not exist is created. Even in case of a candle which gets burnt, a subtle state is inferred just as in the case of a pot which may go into powder state. So there is no contradiction here. By this other objections raised by nayyayikas such as – they say karya
+
+is different from karana because there is difference in सङ्ख्या – pound  
+
+of mud is one while the pots made of it are many, so there is different in count There is difference in our understanding – no one calls a pot as a ball of mud or a shirt as thread etc. Similarly the size, shape etc are all different.
+
+To all these objections we say that though all these are true, the basic substance remains same and cannot be newly created.
+
+अत  
+उत्पत्तिविना  
+उत्पत्तिविनाशादयः  
+शादयः  
+सतो  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य अवस्थाविशेषाः  
+। उत्पत्त्याख्याम्  
+अवस्थाम्  
+उपयातस्य  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य  
+तद्विरोध्यवस्थान्तरप्राप्तिः  
+विनाश  
+इति  
+उच्यते  
+। मृ  
+य  
+मृ᳐व्यस्  
+पिण्डत्वघटत्वकपालत्वचूर्णत्वादिवत्  
+परिणामिद्रव्यस्  
+य  
+परिणामपरम्परा  
+अवर्जनीया  
+। तत्रतत्रतत्रतत्र पूर्वावस्थस्य  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य उत्तरावस्थाप्राप्तिः  
+विनाशः  
+; सा  
+एव  
+तदवस्थस्य  
+च उत्पत्तिः  
+।  
+एवम्  
+उत्पत्तिविनाशाख्यपरिणामपरम्परा  
+परिणामिनो  
+यद्रव्यस्यद्रव्यस्यद्रव्यस्य अपरिहार्या  
+इति  
+न तत्रतत्रतत्रतत्र शोचितुम्  
+अर्हसि  
+।।।।।।।। 27 ।।।।।।।।  
+
+Page 7 of 57 [[P8]] So Bhashyakarar concludes by again stressing the satkaryavaada. Tantu itself became cloth, mud itself became pot. The mula dravya cannot be destroyed. Just as Atma cannot be destroyed, prakruti also cannot be fully destroyed. But prakruti undergoes changes all the time while atman remains ekarupa without any changes.
+
+Karaka vyaapaara, namantara bhajana – vastu is the same. Name and form keep changing in each state. So it is not that a new substance is newly created.
+
+So utpatti, vinaasha are different states of the same dravya. Vinaasha is – nasha adarshane – not being seen. Vastu getting different state than present one is called naasha. The present state is no more seen while a new state becomes seen.
+
+Mrud dravya gets pindatva, ghatatva, kapalatva, churnatva etc. and so the paramparai of parinaamas cannot be avoided for a dravya whose nature is to undergo changes all the time, that is acetana but the basic substance which is prakruti is not destroyed or created. But it gets different states all the time.
+
+So there is no scope for shoka here.
+
+Any amount of thinking can not be decided that a substance is not there. abhaava cannot be established just because an object is not seen at one time at one place.
+
+Another aspect of creation is examined now: If something is again created, what does it mean ? If a pot is destroyed and is created again, does it mean the same pot is created again. The same body which an atman leaves, does it come again ? Whatever state is gone does the same state come again ? No. Ghata avastha becomes kapala avastha (pot gets broken and the half piece is called kapaala or kapaalika). Dhruvam janma mrutasya ca – means not that the same body is created again. Because for that earlier state, pradhvamsaabhaabha is present. So it gets another state.
+
+And we have to remember that ‘Dhruvam janma mrutasya’ is for one who does not do sadhanaanushthaana for mokahsa. For one who does sadhana anushthana, the connection with prakruti goes forever and he will no more be a part of creation.
+
+Another objection – an object which is very nice – say a nice vase or ornament etc. if it gets destroyed or broken, does it not lead to shoka ? The answer is that in case of praakrutika vastus, the destroyed state is seen, so we may have some grief. But in case of Page 8 of 57 [[P9]] atman, we do not see the new state when the present state is destroyed. So there is no scope for grief – is told in next sloka
+</details>

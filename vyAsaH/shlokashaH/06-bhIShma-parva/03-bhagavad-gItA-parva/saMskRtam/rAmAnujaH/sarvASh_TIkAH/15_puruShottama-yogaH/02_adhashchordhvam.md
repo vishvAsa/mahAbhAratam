@@ -130,3 +130,330 @@ For, the effect of actions done in the human state brings about the further cond
 
 'Below, in the world of men, do stretch its karma-bound rootlets'.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P8]] Sloka 15.2
+
+अध  
+ोर्ध्वं  
+अधश्च  
+ोर्ध्वं प्रसृतास्तस्य  
+प्रसृतास्तस्य  
+प्रसृतास्तस्य शाखाः  
+शाखाः  
+शाखाः गुणप्रवृद्धा  
+गुणप्रवृद्धा  
+गुणप्रवृद्धा विषयप्रवालाः  
+विषयप्रवालाः  
+विषयप्रवालाः ।  
+अधश्च  
+मूलान्यनुसन्ततानि  
+मूलान्यनुसन्ततानि कर्मानुबन्धीनि  
+कर्मानुबन्धीनि  
+कर्मानुबन्धीनि मनुष्यलोके  
+मनुष्यलोके  
+मनुष्यलोके ।।।।।।।। 2 ॥  
+2 ॥  
+तस्य शाखा: The branches of this ashvattha tree गुणप्रवृद्धा: having grown being nourished by satva  
+and other qualities विषयप्रवाला: and having the objects of senses such as shabda, sparsha, rupa,  
+rasa and gandha as its tendershoots, ऊर्ध्वम् अधश्च  
+प्रसृता: are spread upwards and downwards too.  
+अधश्च  
+The branches spread downwards मनुष्यलोके कर्मानुबन्धीनि मूलानि having become the roots  
+which are the abode to the karmas of chetanas in this human world अनुसन्तनानि and have spread  
+
+joined with lower branches.
+
+तस्य  
+तस्य - मनुष्यादिशाखस्य  
+मनुष्यादिशाखस्य  
+मनुष्यादिशाखस्य वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य तत्तत्कर्मकृता  
+तत्तत्कर्मकृता  
+तत्तत्कर्मकृता अपराः  
+अपराः  
+अपराः च अधः  
+अधः  
+अधः शाखाः  
+शाखाः  
+शाखाः पुनरपि  
+पुनरपि  
+पुनरपि मनुष्यपश्वादि  
+मनुष्यपश्वादि  
+मनुष्यपश्वादि-रूपेण  
+रूपेण  
+रूपेण प्रसृताः  
+प्रसृताः  
+प्रसृताः भवन्ति  
+भवन्ति  
+भवन्ति । ऊर्ध्वं  
+ऊर्ध्वं  
+च गन्धर्वयक्षदेवादिरूपेण  
+गन्धर्वयक्षदेवादिरूपेण  
+गन्धर्वयक्षदेवादिरूपेण प्रसृता  
+प्रसृता  
+प्रसृता भवन्ति  
+भवन्ति  
+भवन्ति । ताः  
+ताः  
+ताः च गुणप्रवृद्धाः  
+गुणप्रवृद्धाः  
+गुणप्रवृद्धाः - गुणैः  
+गुणैः  
+गुणैः सत्त्वादि  
+सत्त्वादि  
+सत्त्वादिभिः  
+भिः  
+भिः प्रवृद्धाः  
+प्रवृद्धाः  
+प्रवृद्धाः, , , , विषयप्रवालाः  
+विषयप्रवालाः  
+विषयप्रवालाः -  
+शब्दादिविषयपल्लवाः  
+शब्दादिविषयपल्लवाः । कथम्  
+कथम्  
+कथम्?  
+
+?
+
+? इति  
+इति  
+इति अत्रअत्रअत्रअत्र आह  
+आह  
+आह – ब्रह्मलोकमूलस्यब्र  
+ह्मलोकमूलस्यब्र  
+ह्मलोकमूलस्य अस्य  
+अस्य  
+अस्य वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य मनुष्याग्रस्य  
+मनुष्याग्रस्य  
+मनुष्याग्रस्य अधः  
+अधः  
+अधः - मनुष्यलोके  
+मनुष्यलोके  
+मनुष्यलोके मूलानि  
+मूलानि  
+अनुसंततानि  
+अनुसंततानि । । । । तानि  
+तानि  
+तानि च कर्मानुबन्धीनि  
+कर्मानुबन्धीनि  
+कर्मानुबन्धीनि - कर्माणि  
+कर्माणि  
+कर्माणि एव  
+एव  
+एव अनुबन्धीनि  
+अनुबन्धीनि  
+अनुबन्धीनि मूलानि  
+मूलानि  
+मूलानि, अधो  
+अधो  
+अधो मनुष्यलोके  
+मनुष्यलोके  
+मनुष्यलोके च भव  
+भव  
+भवन्ति  
+न्ति  
+न्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+मनुष्यत्वावस्था  
+मनुष्यत्वावस्थायां  
+यां  
+यां कृतैः  
+कृतैः  
+कृतैः हि  
+हि  
+हि कर्मभिः  
+कर्मभिः  
+कर्मभिः अधो  
+अधो  
+अधो मनुष्यपश्वादयः  
+मनुष्यपश्वादयः  
+मनुष्यपश्वादयः, उर्ध्वं  
+उर्ध्वं  
+उर्ध्वं च देवादयो  
+देवादयो  
+देवादयो भवन्ति  
+भवन्ति  
+भवन्ति ।  
+तस्य  
+तस्य - मनुष्यादिशाखस्य  
+मनुष्यादिशाखस्य  
+मनुष्यादिशाखस्य वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य – तस्य  
+तस्य  
+तस्य means that tree which has branches of the form of humans and  
+
+means that tree which has branches of the form of humans and others,
+
+तत्तत्कर्मकृता  
+तत्तत्कर्मकृता अपराः  
+अपराः  
+अपराः च अधः  
+अधः  
+अधः शाखाः  
+शाखाः  
+शाखाः – some other branches formed from the karmas  
+
+some other branches formed from the karmas some other branches formed from the karmas of the sentient of the sentient beings and have gone down,
+
+पुनरपि  
+पुनरपि मनुष्यपश्वादि  
+मनुष्यपश्वादि  
+मनुष्यपश्वादि-रूपेण  
+रूपेण  
+रूपेण प्रसृताः  
+प्रसृताः  
+प्रसृताः भवन्ति  
+भवन्ति  
+भवन्ति – have again spread in the form of manushya, pashu and  
+
+have again spread in the form of manushya, pashu and others.
+
+ऊर्ध्वं  
+ऊर्ध्वं च गन्धर्वयक्षदेवादिरूपेण  
+गन्धर्वयक्षदेवादिरूपेण  
+गन्धर्वयक्षदेवादिरूपेण प्रसृता  
+प्रसृता  
+प्रसृता भवन्ति  
+भवन्ति  
+भवन्ति – ऊर्ध्वं  
+ऊर्ध्वं  
+ऊर्ध्वं च means above this world also in the form of  
+
+means above this world also in the form of gand gandharva, yaksha, deva and others the branches have spread. harva, yaksha, deva and others the branches have spread.
+
+ताः  
+ताः च गुणप्रवृद्धाः  
+गुणप्रवृद्धाः  
+गुणप्रवृद्धाः - गुणैः  
+गुणैः  
+गुणैः सत्त्वादिभिः  
+सत्त्वादिभिः  
+सत्त्वादिभिः प्रवृद्धाः  
+प्रवृद्धाः  
+प्रवृद्धाः, , , , - and those branches have grown abundantly nourished by  
+
+and those branches have grown abundantly nourished by the qualities of satva and others.
+
+विषयप्रवालाः  
+विषयप्रवालाः - शब्दादिविषयपल्लवाः  
+शब्दादिविषयपल्लवाः  
+शब्दादिविषयपल्लवाः – They have for their  
+
+They have for their They have for their shoots the sense objects shabda, sparsha shoots the sense objects shabda, sparsha and others.
+
+www.sadgopan.org Page 8 of 52
+
+[[P9]] कथम्  
+कथम्?  
+
+?
+
+? इति  
+इति  
+इति अत्रअत्रअत्रअत्र आह  
+आह  
+आह – How does this happen? If asked thus, Bhagavan Krishna answers  
+
+How does this happen? If asked thus, Bhagavan Krishna answers
+
+How does this happen? If asked thus, Bhagavan Krishna answers - ब्र  
+ह्मलोकमूलस्यब्र  
+ह्मलोकमूलस्य अस्य  
+अस्य  
+अस्य वृक्षस्य  
+वृक्षस्य  
+वृक्षस्य मनुष्याग्रस्य  
+मनुष्याग्रस्य  
+मनुष्याग्रस्य – For this tree which has the chaturmukha loka as its root and  
+
+For this tree which has the chaturmukha loka as its root and having the having the world of humans at its crest, world of humans at its crest,
+
+अधः  
+अधः - मनुष्यलोके  
+मनुष्यलोके  
+मनुष्यलोके मूलानि  
+मूलानि  
+मूलानि अनुसंततानि  
+अनुसंततानि  
+अनुसंततानि – Below, means in the world of humans again new roots have  
+
+Below, means in the world of humans again new roots have joined from those branches only.
+
+तानि  
+तानि च कर्मानुबन्धीनि  
+कर्मानुबन्धीनि  
+कर्मानुबन्धीनि - कर्माणि  
+कर्माणि  
+कर्माणि एव  
+एव  
+एव अनुबन्धीनि  
+अनुबन्धीनि  
+अनुबन्धीनि मूलानि  
+मूलानि  
+मूलानि – And they are the roots  
+
+And they are the roots And they are the roots which which which binding are binding are for formed of karmas of sentients only.
+
+med of karmas of sentients only.
+
+अधो  
+अधो मनुष्यलोके  
+मनुष्यलोके  
+मनुष्यलोके च भवन्ति  
+भवन्ति  
+भवन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – they are formed in the lower human world also.  
+
+they are formed in the lower human world also.
+
+मनुष्यत्वावस्थायां  
+मनुष्यत्वावस्थायां कृतैः  
+कृतैः  
+कृतैः हि  
+हि  
+हि कर्मभिः  
+कर्मभिः  
+कर्मभिः अधो  
+अधो  
+अधो मनुष्यपश्वादयः  
+मनुष्यपश्वादयः  
+मनुष्यपश्वादयः, उर्ध्वं  
+उर्ध्वं  
+उर्ध्वं च देवादयो  
+देवादयो  
+देवादयो भवन्ति  
+भवन्ति  
+भवन्ति – That means the states of  
+
+That means the states of manushya, pashu and others which manushya, pashu and others which are found in the lower world are due to the karmas are found in the lower world are due to the karmas performed while being born as humans. In the same way births such as of deva and others above also happen.
+
+Now what is told is according to नित्यसृष्टि which is indicated by पुनरपि in bhashya. The word अपरा  
+in bhashya shows there is no पुनरुक्ति here.  
+
+In this tree which has manushya and others as its branches, some more branches in the form of manushya, pashu and others spread from the downward branches. And some others spread upwards in the form of Deva, gandharva, yaksha and others. All these are due to their respective karmas. Since what is spreading upwards is from the Karmaloka point of view, it is explained as deva, gandharva and such lokas. That is why there is no contradiction to what was told earlier as lokas below chaturkumha’s world. These branches grow being nourished by satva and other qualities as per what was taught earlier that satva and other gunas become causes of subsequent births by developing attachment.
+
+The qualities of satva and others are common causes for growth just as water is a common cause for all plants. The sense objects shabda, sparsha, rupa, rasa and gandha are the
+
+wonderful shoots of these branches told as विषय in sloka.  
+
+For this tree which has brahma loka as its root and manushya loka at the crest, many many additional roots have spread alongside each other in this world of humans where people www.sadgopan.org Page 9 of 52
+
+[[P10]] perform a lot of karmas and that is told as अध  
+मूलानि in sloka and explained as मनुष्यलोके च  
+मूलानि अनुसन्तनानि.  
+पुरुषमनुब᳔न्तीति अनुबन्धीनि – they are mainly due to karmas and that is indicated as कर्माणि एव  
+अनुबन्धीनि.  
+They are explained as मनुष्यत्वलोके भवन्ति – How can the karmas which are related to the Atman  
+be told as being in Manushya loka as roots is explained as मनुष्यत्वावस्थायां कृतै: कर्मभि: हि अधो  
+मनुष्यपश्वादय:, ऊर्ध्वं च देवादयो भवन्ति - Because of the karmas peformed by sentients when born as  
+
+humans, they are born again as humans, pashus etc in the worlds below and as gods in the worlds above.
+</details>

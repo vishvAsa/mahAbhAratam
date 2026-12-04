@@ -82,3 +82,72 @@ But still there is this difference: Karma Yoga is easy and does not involve negl
 
 'Let natural duty, Kaunteya!, though faulty, be not forsaken. Verily all endeavours are in faults svathed, like fire in smoke.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P18]] Sloka 18.48
+
+अतः कमnनि‰ा एव ¨यायसी इति तृतीयाUयायो•ं †मारयति ।  
+
+For that reason Bhagavan reminds what was told in the third chapter – that karmanishthaa only is superior.
+
+In order to remove any doubts that something else is being taught here and also to increase respect in karmanishthaa and also to show there is no repetition – punarukti, bhashya explains
+
+as तृतीयाUयायो•ं †मारयति.  
+सहजं कमn कौpतेय सदोषमपि न ]यजेत् ।  
+सवाnर·भा हि दोषेण धूमेनािãYरवावृताः ।। 48 ॥  
+कौpतेय Hey Arjuna, सहजं कमn karma that is according to one’s nature सदोषमपि न ]यजेत् should not  
+be given up even if associated with defects. धूमेन अिãYरव Is it not that just as fire is covered with  
+smoke, सवाnर·भा: दोषेण आवृता: हि all endeavours are enveloped with defects.  
+
+Page 18 of 91
+
+[[P19]] अतः सहज‚वेन सुकरम् अ‡मादं च कमn सदोषं - सदुःखम् अपि न ]यजेत् । „ानयोगयोµयः अपि कमnयोगम् एव कुवÜत  
+इ]यथnः । सवाnर·भाः - कमाnर·भा „ानार·भाः च हि दोषेण - दुःखेन धूमेन अिãः इव आवृताः । इयां†तु विशेषः -  
+कमnयोगः सुकरः अ‡मादः च, „ानयोगः तिÔपरीतः इति ।  
+अतः सहज‚वेन सुकरम् अ‡मादं च कमn – So because it is natural and easy to perform and is without  
+
+accidental mistakes, karma
+
+सदोषं - सदुःखम् अपि न ]यजेत् – though has defects that means is associated with grief, it should not  
+
+be given up.
+
+„ानयोगयोµयः अपि कमnयोगम् एव कुवÜत इ]यथnः – That means even one who is fit for Jnanayoga should  
+
+perform only karmayoga.
+
+सवाnर·भाः - कमाnर·भा „ानार·भाः च हि – all endeavours – that means all endeavours with karma and  
+
+jnaana are,
+
+दोषेण - दुःखेन धूमेन अिãः इव आवृताः – are enveloped with defect or grief just as fire is covered by  
+
+smoke.
+
+इयां†तु विशेषः - कमnयोगः सुकरः अ‡मादः च,– But this is the difference – karmayoga is easy to  
+
+perform, does not involve any accidental mistakes,
+
+„ानयोगः तिÔपरीतः इति – while Jnanayoga is just the opposite of that.  
+सहजम् – Sahaja means as it is naturally enjoined due to the reminiscent impressions of  
+
+praacheena karma.
+
+सदोषम् – This word does not mean papa or sin as karmayoga is something ordained and is  
+without any sin. Also it is clearly told for karmayoga as न ]यजेत् – if it was sinful that would not be  
+possible as what is sinful one should reject. So the word सदोष]व should be interpreted as having  
+काय´लेश etc. only. And why is that needed to be told means those who are lazy may give up  
+
+even those karmas which may cause physical strain. So that needs to be told.
+
+अपि in सदोषमपि – stresses the point that karmayoga only is good even for one who is fit for  
+
+Jnanayoga.
+
+Page 19 of 91
+
+[[P20]] सवाnर·भा: - The aspect of सदु:ख]व is equal to both karmayogi and a Jnanayogi. But the difference  
+
+is – in karmaarambha only kaayaklesha is present. While in Jnaanaarambha there is great strain due to controlling the mind and other senses for experiemcing the self.
+</details>

@@ -72,3 +72,121 @@ Sri Krsna points out, if the aforesaid is the case, wherein the difference betwe
 
 'The place that is gained by the Sāṅkhyas, is gained by the Yogīs as well. 'He sees, who sees that Sāṅkhya and Yoga are but one.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P9]] Sloka 5.5
+
+एतद्  
+एतद् एव  
+एव  
+एव विवृणोति  
+विवृणोति  
+विवृणोति –  
+
+The same is explained.
+
+he same is explained.
+
+In the previous sloka those who saw the two as different were ridiculed. Now those who see both Karmayoga and Jnanayoga as same due to their end result being the same are praised.
+
+यत्साङ्ख्यैः  
+यत्साङ्ख्यैः प्राप्यते  
+प्राप्यते  
+प्राप्यते स्थानंस्  
+थानंस्  
+थानं तद्योगैरपि  
+तद्योगैरपि  
+तद्योगैरपि गम्यते  
+गम्यते  
+गम्यते ।  
+एकं  
+एकं साङ्ख्यं  
+साङ्ख्यं  
+साङ्ख्यं च योगं  
+योगं  
+योगं च यः  
+यः  
+यः पश्यति  
+पश्यति  
+पश्यति स पश्यति  
+पश्यति  
+पश्यति ॥ 5 ॥  
+॥ 5 ॥  
+सांख्यै: यत् स्थानं प्राप्यते The fruit of the nature of vision of the Self which is attained by Jnanayoga  
+Nishthas तत् योगैरपि गम्यते the same is attained by karmayogins also. सांख्यं च योगं च एकं य: पश्यति  
+One who sees both Jnanayoga and Karmayoga as one as they yield the same result, स पश्यति  
+
+he is the one sees the right way or has the right understanding.
+
+सांख्यैः  
+सांख्यैः - ज्ञाननिष्ठैः  
+ज्ञाननिष्ठैः  
+ज्ञाननिष्ठैः यद्  
+यद्  
+यद् आत्मावलोकनरूपं  
+आत्मावलोकनरूपं  
+आत्मावलोकनरूपं फलं  
+फलं  
+फलं प्राप्यते  
+प्राप्यते  
+प्राप्यते, , , , तद्  
+तद्  
+तद् एव  
+एव  
+एव कर्मयोगनिष्ठैः  
+कर्मयोगनिष्ठैः  
+कर्मयोगनिष्ठैः अपि  
+अपि  
+अपि प्राप्यते  
+प्राप्यते  
+प्राप्यते । एवम्  
+एवम्  
+एवम् एक  
+एक  
+एकफलत्वेन  
+फलत्वेन  
+फलत्वेन एकं  
+एकं  
+वैकल्पिकं  
+वैकल्पिकं सांख्यं  
+सांख्यं  
+सांख्यं च योगं  
+योगं  
+योगं च यः  
+यः  
+यः पश्यति  
+पश्यति  
+पश्यति, , , , स पश्यति  
+पश्यति  
+पश्यति, , , , स एव  
+एव  
+एव पण्डितःइत्यर्थः  
+पण्डितःइत्यर्थः  
+पण्डितःइत्यर्थः ।  
+
+The fruit of the nature of vision of the Self achieved by those steadfast in Jnanayoga is verily achieved by those who have steadfast in Karmayoga also. Thus, one who sees both Karmayoga and Jnanayoga as optional due to their nature of yielding the same result, has the
+
+right understanding, he only is a पण्डित.  
+सांख्यैः - ज्ञाननिष्ठैः – The word सांख्यै: is meaning ज्ञाननिष्ठै: here. सांख्यं आत्मज्ञानशास्त्रम्, तद्वेदिन इह सांख्या:,  
+यद्वा संख्या बुद्धि: ज्ञानयोग: तन्निष्ठ  
+ा: सांख्या: or सांख्य आत्मा तद्वेदिनोऽपि सांख्या: ।  
+यद् आत्मावलोकनरूपं फलं प्राप्यते तद् एव कर्मयोगनिष्ठैः अपि प्राप्यते – The meaning of स्थान is not देशविशेष  
+but फलविषय. That fruit is आत्मावलोकन. The words सांख्य and योग are not उपायपर as the usage is in  
+
+plural and so means those who are practicing them.
+
+Page 9 of 63
+
+[[P10]] एवम् एकफलत्वेन एकं वैकल्पिकं सांख्यं च योगं च यः पश्यति, स पश्यति, स एव पण्डितःइत्यर्थः – When two means  
+are not mutually accessories (अङ्गाङ्गिभाव is not there) and one does not depend on other for  
+end result, the ऐक्य is for अनुष्ठानविकल्प – option to chose anyone for practice. This can also be  
+
+seen in Brahmavidyas found in Upanishads. There are 32 and the end result of Moksha is same for all and if a doubt arises whether a mumukshu should chose one or more than one etc,
+
+sutrakara says विकल्पोऽविशिष्टफलत्वात् – there is vikalpa means option to choose any one as the  
+
+fruit achieved by all is the same.
+
+[[P11]] Sloka 5.
+</details>

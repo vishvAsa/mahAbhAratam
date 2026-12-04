@@ -48,3 +48,119 @@ So also all the seers of whom the divine seers are the foremost; and lustrous sn
 
 'I see, Lord! all the Gods in Thy Frame, and likewise all the diverse hosts of beings; Brahmā, and Īśa who is seated in Brahmā; all the Rishis and all the shining races of serpents'.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P21]] Sloka 11.15
+
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+पश्यामि  
+पश्यामि देवांस्तव  
+देवांस्तव  
+देवांस्तव देव  
+देव  
+देव देहे  
+देहे  
+देहे सर्वांस्तथा  
+सर्वांस्तथा  
+सर्वांस्तथा भूतविशेषसङ्घान्  
+भूतविशेषसङ्घान्  
+भूतविशेषसङ्घान् । ब्र  
+ह्माणामीशंब्र  
+ह्माणामीशं कमलासनस्थम्  
+कमलासनस्थम्  
+कमलासनस्थम् ऋषींश्च  
+ऋषींश्च  
+सर्वानुरगांश्च  
+सर्वानुरगांश्च  
+दिव्य  
+ान्  
+दिव्य  
+ान् ।।।।।।।। 15 ॥  
+15 ॥  
+देव O Lord, तव देहे in your body देवान् all the gods तथा and in the same way सर्वान् भूतविशेषसंघान् the  
+entire gamut of beings ब्रह्माणं and Chaturmukha Brahma कमलासनस्थम् ईशं and Ishvara who abides  
+by Brahma’s wishes सर्वान् ऋषींश्च  
+and all sages दिव्य  
+ान् उरगांश्च  
+and divine serpents पश्यामि I  
+
+behold.
+
+देव  
+देव तव  
+तव  
+तव देहे  
+देहे  
+देहे सर्वान्  
+सर्वान्  
+सर्वान् देवान्  
+देवान्  
+देवान् पश्यामि  
+पश्यामि  
+पश्यामि; ; ; ; तथा  
+तथा  
+तथा सर्वान्  
+सर्वान्  
+सर्वान् प्राणिविशेषाणां  
+प्राणिविशेषाणां  
+प्राणिविशेषाणां संघान्  
+संघान्  
+संघान्, , , , तथा  
+तथा  
+तथा ब्रह्माणंब्र  
+ह्माणंब्र  
+ह्माणं - चतुर्मुखम्  
+चतुर्मुखम्  
+चतुर्मुखम् अण्डाधिपतिम्  
+अण्डाधिपतिम्  
+अण्डाधिपतिम्, , , , तथा  
+तथा  
+तथा ईशं  
+ईशं  
+कमलासनस्थं  
+कमलासनस्थं - कमलासने  
+कमलासने  
+कमलासने ब्रह्मणिब्र  
+ह्मणिब्र  
+ह्मणि स्थितम्  
+स्थितम्  
+स्थितम् ईशं  
+ईशं  
+ईशं, , , , तन्मते  
+तन्मते  
+तन्मते अवस्थितं  
+अवस्थितं  
+अवस्थितं; ; ; ; तथा  
+तथा  
+तथा देवर्षिप्रमुखान्  
+देवर्षिप्रमुखान्  
+देवर्षिप्रमुखान् सर्वान्  
+सर्वान्  
+सर्वान् ऋषीन्  
+ऋषीन्  
+ऋषीन्, , , , उरगान्  
+उरगान्  
+उरगान् च  
+वासुकितक्षकादीन्  
+वासुकितक्षकादीन् दीप्तान्  
+दीप्तान्  
+दीप्तान् ।  
+
+Page 21 of 89 [[P22]] O Lord, I behold in your body all the gods. And I O Lord, I behold in your body all the gods. And I am seeing all all groups of living beings and am seeing all all groups of living beings and Chaturkumha, the ruler of the Cosmic Egg, and Isha or Rudra who abides by the wishes or order of Chaturmukha Brahma who is seated on the Lotus and all seers along with the foremost devarshis, and serpents such devarshis, and serpents such as the glowing Vasuki, Takshaka and others. I am seeing all of as the glowing Vasuki, Takshaka and others. I am seeing all of them.
+
+ईशम् and कमलासनस्थम् – These are not taken as qualifying ब्रह्माणम्. They apply to Rudra. कमलासन-स्  
+थम् – One who abides by Kamalasana who is the brahma seated on Louts. Srimad Bhagavata  
+says रुद्रं समाश्रिता देवा: रुद्रो ब्रह्माणमाश्रित: (भा. 11-19-18). Brahma and Rudra told here are those  
+
+responsible for creation and destruction.
+
+In other bhashyas, it is commented as सर्वेषाम् ईशम् ईशितारं कम्मलासनस्थं ब्रह्माणं चतुर्मुखं – they do not  
+give the meaning of Rudra for ईश but chaturmukha who rules over everyone. In one bhashya  
+अमृततरङ्गिणि by Sri Purushottama, ईशं महादेवम् is told but for कमलासनस्थं नाभिपद्मस्  
+थम् ब्रह्माणम्. Our  
+
+Bhashya is unique in interpreting this sloka.
+</details>

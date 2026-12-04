@@ -77,3 +77,136 @@ But one following Jnana Yoga by itself, completes Jnana Yoga with great difficul
 
 'But sannyāsa without (karma)-yoga, is difficult to achieve, O Mighty-armed!. But the (karma-) yoga-united muni soon attains brahma (ātma).
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P10]] Sloka 5.6
+
+इयान्  
+इयान् विशेष  
+विशेष  
+विशेष इत्याह  
+इत्याह  
+इत्याह –  
+
+This is the difference between the two.
+
+The fact of Karmayoga being superior was told as कर्मयोगो विशिष्यते (5-2) and then one can chose  
+
+between Karmayoga and Jnanayoga due to the end result being same was also told. How is this possible? is answered here. Karmayoga is special because it has ease of adoption and yields result in quickly. Jnanayoga gives the same result and so it is an equal option. But none
+
+is useless because they apply to different अधिकारिs, based on their competence. So there being  
+
+an option as well as Karmayoga being special are both valid.
+
+संन्यासस्तु  
+संन्यासस्तु महाबाहो  
+महाबाहो  
+महाबाहो दुःखमाप्तुमयोगतः  
+दुःखमाप्तुमयोगतः  
+दुःखमाप्तुमयोगतः ।  
+योगयुक्तो  
+योगयुक्तो मुनिर्ब्रह्म  
+मुनिर्ब्रह्म  
+मुनिर्ब्रह्म न चिरेणाधिगच्छति  
+चिरेणाधिगच्छति  
+चिरेणाधिगच्छति ।।।।।।।। 6 ॥  
+6 ॥  
+महाबाहो Hey Arjuna, संन्यासस्तु Jnanayoga अयोगत: without Karmayoga आप्तुं दु:खम् is impossible of  
+attainment. योगयुक्त: While a Karmayogi मुनि: being engaged in the contemplation of the nature of  
+the Self ब्रह्म नचिरेण अधिगच्छति will attain the आत्मस्वरूप without delay.  
+संन्यासः  
+संन्यासः - ज्ञानयोगः  
+ज्ञानयोगः  
+ज्ञानयोगः तुतुतुतु अयोगतः  
+अयोगतः  
+अयोगतः कर्मयोगाद्  
+कर्मयोगाद्  
+कर्मयोगाद् ऋते  
+ऋते  
+ऋते प्राप्तुम्  
+प्राप्तुम्  
+प्राप्तुम् अशक्यः  
+अशक्यः  
+अशक्यः । योगयुक्तः  
+योगयुक्तः  
+योगयुक्तः कर्मयोगयुक्तःस्वयम्  
+कर्मयोगयुक्तःस्वयम्  
+कर्मयोगयुक्तःस्वयम् एव  
+एव  
+एव मुनिः  
+मुनिः  
+मुनिः -  
+आत्ममननशीलः  
+आत्ममननशीलः सुखेन  
+सुखेन  
+सुखेन कर्म  
+कर्म  
+कर्मयोगं  
+योगं  
+योगं साधयित्वा  
+साधयित्वा  
+साधयित्वा न चिरेण  
+चिरेण  
+चिरेण अल्पेनैव  
+ल्पेनैव  
+ल्पेनैव कालेन  
+कालेन  
+कालेन ब्रह्मब्र  
+ह्मब्र  
+ह्म अधिगच्छति  
+अधिगच्छति  
+अधिगच्छति - आत्मानं  
+आत्मानं  
+आत्मानं प्राप्नोति  
+प्राप्नोति  
+प्राप्नोति ।  
+ज्ञानयोगयुक्तः  
+ज्ञानयोगयुक्तः तुतुतुतु महता  
+महता  
+महता दुःखेन  
+दुःखेन  
+दुःखेन ज्ञानयोगं  
+ज्ञानयोगं  
+ज्ञानयोगं साधयति  
+साधयति  
+साधयति; दुःखसाध्यत्वाद्  
+दुःखसाध्यत्वाद्  
+दुःखसाध्यत्वाद् आत्मानं  
+आत्मानं  
+आत्मानं चिरेण  
+चिरेण  
+चिरेण प्राप्नोति  
+प्राप्नोति  
+प्राप्नोति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 10 of 63
+
+[[P11]] संन्यास: means Jnanayoga अयोगत: means without karmayoga is impossible of adoption. योगयुक्त:  
+means one who is engaged steadfast in Karmayoga is स्वयमेव मुनि: engaged in the  
+contemplation of Self and achieves Karmayoga with ease and in very short time attains आत्म.  
+
+While one who is engaged in Jnanayoga achieves the result with great difficulty. Because it is achieved with great difficulty, such a Jnanayogi attains the Self in long time is the meaning.
+
+संन्यासः - ज्ञानयोगः तु अयोगतः कर्मयोगाद् ऋते प्राप्तुम् अशक्यः – It was told that they are mutually  
+
+independent and so the meaning here is without Karmayoga one cannot even start Jnanayoga.
+
+After starting Jnanayoga, there will be no need to continue Karmayoga. So ज्ञानयोगस्वरूपसिद्धि will  
+not be there without Karmayoga is the meaning. This is told in Bhashya as कर्मयोगादृते.  
+योगयुक्तः कर्मयोगयुक्तःस्वयम् एव मुनिः - आत्ममननशीलः सुखेन कर्मयोगं साधयित्वा – Meaning of मुनि: is  
+मननशील:. Because it is karmayoga prakarana, आत्ममननशील: is the Bhashya. The intent of स्वयमेव  
+
+is without the need for Jnanayoga.
+
+न चिरेण अल्पेनैव कालेन ब्रह्म अधिगच्छति - आत्मानं प्राप्नोति – The word न is to be used with चिरेण and not  
+with अधिगच्छति. This is made clear in Bhashya as अल्पेनैव कालेन. The word ब्रह्म is the end result as  
+applicable to Karmayoga and so आत्मानं प्राप्नोति is Bhashya. Meaning of प्राप्ति is साक्षात्कार.  
+ज्ञानयोगयुक्तः तु महता दुःखेन ज्ञानयोगं साधयति; दुःखसाध्यत्वाद् आत्मानं चिरेण प्राप्नोति इत्यर्थः – The end result  
+
+is delayed in case of Jnanayoga while it is attained without delay in case of Karmayoga. That is
+
+the वैषम्य or differentiating factor between the two.
+</details>

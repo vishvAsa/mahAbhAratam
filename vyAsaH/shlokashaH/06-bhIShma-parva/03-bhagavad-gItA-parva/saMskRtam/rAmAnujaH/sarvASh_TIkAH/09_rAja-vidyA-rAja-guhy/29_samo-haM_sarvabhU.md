@@ -133,3 +133,350 @@ I also abide in them, as if they are My superiors. Moreover:
 
 'To all beings I am the same; to Me is there neither foe nor friend. But whoso worship Me in love, they are indeed in Me, and I also (am) in them.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P68]] Sloka 9.29
+
+मम  
+मम इमं  
+इमं  
+इमं परमम्  
+परमम्  
+परमम् अतिलोकं  
+अतिलोकं  
+अतिलोकं स्वभावंस्  
+वभावंस्  
+वभावं शृणु  
+शृणु  
+शृणु –  
+
+Listen to my nature which is beyond what is found in this world and which is most exalted.
+
+Bhagavan Krishna showed HIS सौलभ्य in ‘पत्रं पुष्पं फलं तोयम्’ (9-26) where HE said when HIS  
+
+devotees offer with pure love whatever they can HE does not discriminate the offering telling ‘oh Page 68 of 88 [[P69]] this is easy to get so you have offered’ or ‘this is very rare’ and so on. HE accepts anything
+
+offered with great devotion even if it is mere water. In the sloka यत्करोषि यदश्नासि (9-27) Bhagavan  
+said that all karmas done with भगवदर्पणबुद्धिविशेष becomes HIS worship. Now it is taught that in  
+
+respect of taking refuge in Bhagavan HE does not show any discrimination with respect to class,
+
+form and others. By this HIS सौशील्य is highlighted. If a doubt is raised that when it is said as  
+तत्कुरुष्व मदर्पणम् and मामेवैष्यसि etc how can we explain Bhagavan punishing Kamsa and others  
+
+and at the same time showering HIS grace on Akrura and such devotees. That is answered now.
+
+समोऽहं  
+समोऽहं सर्वभूतेषु  
+सर्वभूतेषु  
+सर्वभूतेषु न मेमेमेमे द्वेष्योऽस्ति  
+द्वेष्योऽस्ति  
+द्वेष्योऽस्ति न प्रियः  
+प्रियः  
+प्रियः ।  
+येयेयेये भजन्ति  
+भजन्ति  
+भजन्ति तुतुतुतु मां  
+मां  
+मां भक्त्या  
+भक्त्या  
+भक्त्या मयि  
+मयि  
+मयि तेतेतेते तेषु  
+तेषु  
+तेषु चाप्यहम्  
+चाप्यहम्  
+चाप्यहम् ।।।।।।।। 29 ॥  
+29 ॥  
+सर्वभूतेषु Towards all beings अहं सम: I am equally disposed in respect of they surrendering unto  
+ME. मे द्वेष्य: नास्ति I do not hate anyone. न प्रिय: I do not have anyone dear. ये तु But those who मां  
+भक्त्या भजन्ति worship ME with Love ते मयि they are in ME. अहमपि तेषु च I am also in them.  
+देवतिर्यङ्मनुष्यस्थावरात्मना  
+देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितेषु  
+अवस्थितेषु  
+अवस्थितेषु जाति  
+जाति  
+जातितः  
+तः  
+तः च आकारतः  
+आकारतः  
+आकारतः स्वभावतोस्  
+वभावतोस्  
+वभावतो ज्ञानतः  
+ज्ञानतः  
+ज्ञानतः च अत्यन्तोत्कृष्टापकृष्टरूपेण  
+अत्यन्तोत्कृष्टापकृष्टरूपेण  
+अत्यन्तोत्कृष्टापकृष्टरूपेण वर्तमानेषु  
+वर्तमानेषु  
+सर्वेषु  
+सर्वेषु भूतेषु  
+भूतेषु  
+भूतेषु मत्समाश्रयणीयत्वे  
+मत्समाश्रयणीयत्वे  
+मत्समाश्रयणीयत्वे समः  
+समः  
+समः अहम्  
+अहम्  
+अहम्; ; ; ; अयं  
+अयं  
+अयं जात्याकारस्वभावज्ञानादिभिः  
+जात्याकारस्वभावज्ञानादिभिः  
+जात्याकारस्वभावज्ञानादिभिः निकृष्ट  
+निकृष्ट  
+निकृष्ट इति  
+इति  
+इति समाश्रयणे  
+समाश्रयणे  
+समाश्रयणे न मेमेमेमे द्वेष्यः  
+द्वेष्यः  
+द्वेष्यः अस्ति  
+अस्ति  
+अस्ति -  
+उद्वेदनीयतया  
+उद्वेदनीयतया न त्याज्यः  
+त्याज्यः  
+त्याज्यः अस्ति  
+अस्ति  
+अस्ति । तथा  
+तथा  
+तथा समाश्रितत्वातिरेकेण  
+समाश्रितत्वातिरेकेण  
+समाश्रितत्वातिरेकेण जात्यादिभिः  
+जात्यादिभिः  
+जात्यादिभिः अत्यन्तोत्कृष्टः  
+अत्यन्तोत्कृष्टः  
+अत्यन्तोत्कृष्टः अयम्  
+अयम्  
+अयम् इति  
+इति  
+इति तद्युक्ततया  
+तद्युक्ततया  
+तद्युक्ततया समाश्रयणे  
+समाश्रयणे  
+न कश्चि  
+त्  
+कश्चि  
+त् प्रियः  
+प्रियः  
+प्रियः अस्ति  
+अस्ति  
+अस्ति - न संग्राह्य  
+ः  
+संग्राह्य  
+ः अस्ति  
+अस्ति  
+अस्ति । अपि  
+अपि  
+अपि तुतुतुतु अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन मद्भजनेन  
+मद्भजनेन  
+मद्भजनेन विना  
+विना  
+विना आत्मधारणालाभात्  
+आत्मधारणालाभात्  
+मद्भजनैकप्रयोजना  
+मद्भजनैकप्रयोजना येयेयेये मां  
+मां  
+मां भजन्ते  
+भजन्ते  
+भजन्ते तेतेतेते जात्यादिभिः  
+जात्यादिभिः  
+जात्यादिभिः उत्कृष्टाः  
+उत्कृष्टाः  
+उत्कृष्टाः अपकृष्टा  
+अपकृष्टा  
+अपकृष्टा वा  
+वा  
+वा मत्समानगुणवत्  
+मत्समानगुणवत्  
+मत्समानगुणवत् यथासुखं  
+यथासुखं  
+यथासुखं मयि  
+मयि  
+मयि एव  
+एव  
+एव वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते; ; ; ; अहम्  
+अहम्  
+अपि  
+अपि तेषु  
+तेषु  
+तेषु मदुत्कृष्टेषु  
+मदुत्कृष्टेषु  
+मदुत्कृष्टेषु इव  
+इव  
+इव वर्ते  
+वर्ते  
+वर्ते ।  
+देवतिर्यङ्मनुष्यस्थावरात्मना  
+देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितेषु  
+अवस्थितेषु  
+अवस्थितेषु जातितः  
+जातितः  
+जातितः च आकारतः  
+आकारतः  
+आकारतः स्वभावतोस्  
+वभावतोस्  
+वभावतो ज्ञानतः  
+ज्ञानतः  
+ज्ञानतः च अत्यन्तोत्कृष्टापकृष्टरूपेण  
+अत्यन्तोत्कृष्टापकृष्टरूपेण  
+अत्यन्तोत्कृष्टापकृष्टरूपेण वर्तमानेषु  
+वर्तमानेषु  
+सर्वेषु  
+सर्वेषु भूतेषु  
+भूतेषु  
+भूतेषु मत्समाश्रयणीयत्वे  
+मत्समाश्रयणीयत्वे  
+मत्समाश्रयणीयत्वे समः  
+समः  
+समः अहम्  
+अहम्  
+अहम्; ; ; ; - Towards all beings such as gods, animals, birds, human  
+
+Towards all beings such as gods, animals, birds, human Towards all beings such as gods, animals, birds, humans, s, immovables which are existing as superior and inferior in terms of class, form, nature, knowledge etc I am equally disposed in respect of they taking refuge in ME,
+
+अयं  
+अयं जात्याकारस्वभावज्ञानादिभिः  
+जात्याकारस्वभावज्ञानादिभिः  
+जात्याकारस्वभावज्ञानादिभिः निकृष्ट  
+निकृष्ट  
+निकृष्ट इति  
+इति  
+इति समाश्रयणे  
+समाश्रयणे  
+समाश्रयणे न मेमेमेमे द्वेष्यः  
+द्वेष्यः  
+द्वेष्यः अस्ति  
+अस्ति  
+अस्ति - उद्वेदनीयतया  
+उद्वेदनीयतया  
+उद्वेदनीयतया न त्याज्यः  
+त्याज्यः  
+त्याज्यः अस्ति  
+अस्ति  
+अस्ति – In the  
+
+In the aspect of taking refuge in ME I do not have anyone to hate thinking that this person is lowly in terms of class, form, nature, knowledge etc terms of class, form, nature, knowledge etc – means no one to be discarded by ME for the means no one to be discarded by ME for the reason of causing stress.
+
+Page 69 of 88
+
+[[P70]] तथा  
+तथा समाश्रितत्वातिरे  
+समाश्रितत्वातिरे  
+समाश्रितत्वातिरेकेण  
+केण  
+केण जात्यादिभिः  
+जात्यादिभिः  
+जात्यादिभिः अत्यन्तोत्कृष्टः  
+अत्यन्तोत्कृष्टः  
+अत्यन्तोत्कृष्टः अयम्  
+अयम्  
+अयम् इति  
+इति  
+इति तद्युक्ततया  
+तद्युक्ततया  
+तद्युक्ततया समाश्रयणे  
+समाश्रयणे  
+समाश्रयणे न कश्चि  
+त्  
+कश्चि  
+त् प्रियः  
+प्रियः  
+प्रियः अस्ति  
+अस्ति  
+अस्ति - न  
+संग्राह्य  
+ः  
+ः अस्ति  
+अस्ति  
+अस्ति – In the same way beyond taking refuge in ME, no one is dear to me thinking that  
+
+In the same way beyond taking refuge in ME, no one is dear to me thinking that this one is of superior class, form etc and just because of being this one is of superior class, form etc and just because of being endowed with superior class etc endowed with superior class etc no one is dear to me no one is dear to me – means no one to be accepted for that reason. means no one to be accepted for that reason.
+
+अपि  
+अपि तुतुतुतु अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन मद्भजनेन  
+मद्भजनेन  
+मद्भजनेन विना  
+विना  
+विना आत्मधारणालाभात्  
+आत्मधारणालाभात्  
+आत्मधारणालाभात् मद्भजनैकप्रयोजना  
+मद्भजनैकप्रयोजना  
+मद्भजनैकप्रयोजना येयेयेये मां  
+मां  
+मां भजन्ते  
+भजन्ते  
+भजन्ते – Whatelse if you  
+
+Whatelse if you ask, those who love me so dearly that without wor ask, those who love me so dearly that without worshipping ME they cannot survive for a shipping ME they cannot survive for a moment and they think that worshipping ME is the ONLY benefit and worship ME thus,
+
+तेतेतेते जात्यादिभिः  
+जात्यादिभिः  
+जात्यादिभिः उत्कृष्टाः  
+उत्कृष्टाः  
+उत्कृष्टाः अपकृष्टा  
+अपकृष्टा  
+अपकृष्टा वा  
+वा  
+वा मत्समानगुणवत्  
+मत्समानगुणवत्  
+मत्समानगुणवत् यथासुखं  
+यथासुखं  
+यथासुखं मयि  
+मयि  
+मयि एव  
+एव  
+एव वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते; ; ; ; अहम्  
+अहम्  
+अहम् अपि  
+अपि  
+अपि तेषु  
+तेषु  
+तेषु मदुत्कृष्टेषु  
+मदुत्कृष्टेषु  
+मदुत्कृष्टेषु इव  
+इव  
+इव वर्ते  
+वर्ते  
+वर्ते –  
+
+whether they are su whether they are superior or inferior in class and others, having attained qualities equal to ME, perior or inferior in class and others, having attained qualities equal to ME, they are always established in ME with excessive joy. I am also disposed towards them just as I am disposed towards those superior to ME.
+
+देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितेषु जातितः च आकारतः स्वभावतो ज्ञानतः च अत्यन्तोत्कृष्टापकृष्टरूपेण वर्तमानेषु  
+सर्वेषु भूतेषु मत्समाश्रयणीयत्वे समः अहम्; - Here the word अहम् separates everything else from HIM and  
+so bhashya is अतिलोकं स्वभावम् in अवतारिका. सम: indicates being equal and the differences are  
+explained as जातित:, आकारत:, स्वभावत:. जातित: means देव, मनुष्य, ब्राह्मण, क्षत्रिय and such  
+differences. आकारत: - indicates good looking, physically handicapped, female, male, and such  
+differences. स्वभावत: indicates differences in nature such as सात्विक, राजस, तामस etc.  
+The fact that even देवs can attain Bhagavan is established in Brahmasutra तदुपर्यपि बादरायण:  
+सम्भवात् (ब्र.सू. 1-3-25). Even animals can take refuge in Bhagavan. गजेन्द्र, वानरेन्द्र and others  
+surrended unto Bhagavan due to their ज्ञानविशेष obtained through meritorious deeds. ऋषिs say  
+
+that even those who have attained the state of immovables have exhibited knowledge. There also surrendering unto Bhagavan can happen through mental process itself.
+
+अयं जात्याकारस्वभावज्ञानादिभिः निकृष्ट इति समाश्रयणे न मे द्वेष्यः अस्ति - उद्वेदनीयतया न त्याज्यः अस्ति –  
+
+Normally hatred or liking is responsible for rejecting or accepting. When they are eliminated,
+
+even त्याग, स्वीकार are also eliminated.  
+तथा समाश्रितत्वातिरेकेण जात्यादिभिः अत्यन्तोत्कृष्टः अयम् इति तद्युक्ततया समाश्रयणे न कश्चि  
+त् प्रियः अस्ति - न  
+संग्राह्य  
+ः अस्ति ।  
+
+Page 70 of 88
+
+[[P71]] अपि तु अत्यर्थमत्प्रियत्वेन मद्भजनेन विना आत्मधारणालाभात् मद्भजनैकप्रयोजना – Mula has भक्त्या भजन्ति. In  
+order to show there is no repetition here, the word भक्त्या is explained as अत्यर्थमत्प्रियत्वेन मद्भजनेन  
+विना आत्मधारणालाभात् मद्भजनैकप्रयोजना:.  
+ये मां भजन्ते ते जात्यादिभिः उत्कृष्टाः अपकृष्टा वा मत्समानगुणवत् यथासुखं मयि एव वर्तन्ते; अहम् अपि तेषु मदुत्कृष्टेषु  
+इव वर्ते ।
+</details>

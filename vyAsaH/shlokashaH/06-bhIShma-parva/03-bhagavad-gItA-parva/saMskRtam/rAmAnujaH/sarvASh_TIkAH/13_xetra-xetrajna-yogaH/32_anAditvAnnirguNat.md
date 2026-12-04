@@ -83,3 +83,78 @@ Granted that the self being without Gunas, does not act; but how is it possible 
 
 'As, being subtle, the all-pervading ākāṣa (space) is soiled not, so is ātma tainted not, though everywhere present in body.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P107]] Sloka 13.32
+
+य‰पि निगुRणnवात् न करोति, निnयसंयुhः देहTवभावैः कथं न लि^यते? इnयF आह –  
+
+It can be accepted that he does not do any karma as he is without the qualities of matter such as satva, rajas and tamas. But due to association with prakruti from beginningless time, how can he be not tainted with prakruti’s dharmas? That is answered in two slokas that follow.
+
+न करोति – This was told earlier and will be told later also and indicates the pure essential nature  
+
+of the Atman. Even then how can one say ‘even though residing in body he does not get tainted?’ that is answered in the next shloka.
+
+संसगRजा दोषगुणा भविzत – It is well known that one gets good or bad qualities due to association  
+with the good and bad. It is said ‘यं ]ा^य अतिपविFाणि वòा½याभरणानि च । अशुचिnवं rणा‰ािzत  
+}कमzयदशुचिTतत: ॥ - that cloths and others come into contact with the body even for a second,  
+
+they get contaminated. What to say of the Atman which is associated from beginningless time?
+
+That is indicated in bhashya avatarikaa as निnयसंयुh:. This is clarified with an illustration here.  
+
+The bhaava is that it does not happen as a rule. There are objects which though associated with
+
+other objects do not get the qualities of those objects. The दृÏाzत of aakaasha is given to show  
+this. So there is no rule that संसगR always causes defects of one to be transmitted to the other.  
+For that the °तिरेक निदशRन is given as आकाश. Though Akasha comes in contact with pure, impure  
+
+and all kinds of objects, it does not get tainted with those qualities.
+
+The same doubt is raised form paramatman in the brahma sutra भो¼Fापxे: अविभाग²ेत् Tयात्  
+लोकवत् – If Paramatman is residing in the body, should he not also be subjected to experiences  
+
+of sukha, dukha etc? Sutrakara says no, it can also be seen in the world. When a person gets punished and puts in jail for some crime which he committed, the criminal who is in the jail experiences all the difficulties while the jailor though being in the jail, does not experience them as he is the ruler there. In the same way, Paramatman though residing in the body does not experience sukha, dukha etc. Here the atman who is associated with prakruti and is present in the body does not get tainted by the qualities of body is being told.
+
+यथा सवRगतं सौ¥oयादाकाशं नोपलि^यते ।  
+
+Page 107 of 112
+
+[[P108]] सवRFाविTथतो देहे तथाnमा नोपलि^यते ।। 32 ॥  
+सवRगतम् आकाशं Just as aakaasha which is pervading all substances सौ¥oयात् because of being  
+very subtle यथा नोपलि^यते does not get tainted by the qualities of those respective substances  
+with which it comes into contat, तथा in the same way, आnमा the Individual Self सवRF देहे अविTथत:  
+though residing in all kinds of bodies such as deva, manushya and others नोपलि^यते does not get  
+
+tainted by the qualities of those bodies.
+
+यथा आकाशं सवRगतम् अपि सव.ः वTतुभिः संयुhम् अपि सौ¥oयात् सवRवTतुTवभावैः न लि^यते, तथा आnमा  
+अतिसौ¥oयात् सवRF देवमनु¤यादौ देहे अविTथतः अपि तxôेहTवमावैः न लि^यते ।  
+यथा आकाशं सवRगतम् अपि – Just as aakaasha which though is present everywhere  
+सव.ः वTतुभिः संयुhम् अपि – and though is in contact with all substances,  
+सौ¥oयात् सवRवTतुTवभावैः न लि^यते, - does not get tainted by the qualities of all those substances,  
+तथा आnमा अतिसौ¥oयात् – in the same way, the Self, because of being very very subtle,  
+सवRF देवमनु¤यादौ देहे अविTथतः अपि – though present everywhere, means in bodies such as deva,  
+
+manushya and others,
+
+तxôेहTवमावैः न लि^यते – does not get tainted by the qualities of those respective bodies.  
+सवRवTतुभि: संयुhमपि – The word सवRगत in sloka indicates the possibility of getting tainted by  
+innumerable mutually opposed qualities. आकाश is more subtle than the remaining four भूतs or  
+elements. But Atman is more subtle than aakaasha is indicated in bhashya as अतिसौ¥oयात्. The  
+word सवR denotes that there is no possibility of any taint by any quality of any substance for  
+
+aakaasha.
+
+Here सवRF is not commented as everywhere in the body because it is well known from shruti that  
+Atman exists in one place – ×}द æेष आnमा shruti says. So सवRF is commented as सवRF देवमनु¤यादौ  
+
+– in all bodies such as that of man, god etc.
+
+Page 108 of 112
+
+[[P109]] तxôेहTवमावैः न लि^यते – देह has ष'भावविकारs – अिTत, जायते, वधRते, विप…रणमते, अपrीयते, न¸यति –  
+
+Atman is not subjected to these modifications as he is eternal, immutable principle.
+</details>

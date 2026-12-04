@@ -91,3 +91,88 @@ The meaning is that whateve sacrifice of knowledge is taught herein, by that I s
 
 'Whoso, furthermore, will recite this Pious Discourse between us, I shall consider Myself paid by him the wisdom-sacrifice. Such is My mind.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P76]] Sloka 18.70
+
+अUयेLयते च य इमं ध·य• संवादमावयोः ।  
+„ानय„ेन तेनाहमिPः †यामिति मे मतिः ।। 70 ॥  
+य: One who आवयो: इमं ध·य• संवादम् this dialogue between us which is inline with dharma अUयेLयते  
+will study, तेन अहं by him I „ानय„ेन इP: †याम् will be worshipped through JnanaYajna. इति मे मति:  
+
+That is my opinion.
+
+य इमम् आवयोः ध·य• संवादम् अUयेLयते, तेन „ानय„ेन अहम् इPः †याम्, इति मे मतिः । अि†मन् यो „ानय„ः  
+अभिधीयते, तेन अहम् एतद् अUययनमाŸेण इPः †याम् इ]यथnः ।  
+य इमम् आवयोः ध·य• संवादम् अUयेLयते, - One who studies this dialogue between us which is inline  
+
+with Dharma, Page 76 of 91
+
+[[P77]] तेन „ानय„ेन अहम् इPः †याम्, इति मे मतिः – by him I will be worshipped by Jnana Yajna, that is my  
+
+view.
+
+अि†मन् यो „ानय„ः अभिधीयते, तेन अहम् एतद् अUययनमाŸेण इPः †याम् इ]यथnः – That means whatever is  
+
+told as Jnana Yajna here, by mere study of this shastra, it will be as though I am worshipped through that Jnana Yajna.
+
+The benefit for one who does upadesha of this shastra to the eligible ones was told earlier. Now
+
+in this and next slokas, the benefit gained by one who studies this shastra शqदत: and अथnत:  
+
+through an Acharya is told.
+
+अUयेLयते – Swamy Deshikan gives some important information on the history of Bhagavadgita  
+here. When did this happen is discussed. Here अUयेLयते - is not with the idea that Bhagavadgita  
+
+is going to be taught in future and one who does adhyayana etc. Because Mahabharata was
+
+present even before the birth of Dhrutarashtra, Swamy Deshikan says. Even before धृतरा2 was  
+born, Sage Vyasa who was graced with gद•चiुस् by Bhagavan had written Mahabharata. And  
+
+he had also taught it to his shishyas. And Sage Vyasa’s sishyas had spread the Mahabharata in
+
+worlds other than those inhabited by humans – मनुLय•तिYर•ेषु लोकेषु ‡काशितम् swamy says. It is  
+said in Mahabharata, नारदोऽDावयðेवानसितो देवल: पितॄन् । गpधवnयiरiांसि Dावयामास वै शुक: (भा. आ. 1-  
+
+113). In the world of humans it is going to be taught through Janamejaya is the meaning of
+
+अUयेLयते.  
+अUयेLयते – Normally the word अUययन is used with respect वेद. Because Gita Shastra is उपनिष]सार  
+only, it is also told using the word अUययन.  
+Swamy Deshikan also quotes बाणभ3s काद·बरी – while describing Ashrama, poet says  
+अनवरताधीतभगवIीतम् (काद) – the word adhyayana is used there also for the study of  
+
+Bhagavadgita.
+
+ध·य• संवादमावयोः – This is very important – it is ध·यnम् means धमाnदनपेतम् – the subject matter of  
+
+their dialogue was everything concerned with dharma only and not any wordly matters etc. Like
+
+in Upanishats we see various instances – when ऋषिs, जि„ासुs meet what do they discuss – को नु  
+आ]मा, Ãकं ‹Œ in one instance. Another instance where का सÙो गति: etc. these are all discussions  
+
+Page 77 of 91 [[P78]] about atman, paramatman and so on. Similarly this dialogue between Bhagavan Krishna and
+
+Arjuna is also ध·यn says Bhagavn.  
+„ानय„ेन – This is not what was told as „ानय„ in the first 6 chapters as Dेयान् •मयात् य„ात्  
+„ानय„: परpतप (4-33). Because there the end goal is attaining Jivatma Sakshatkara. So what was  
+told in भि•योग ‡करण as „ानय„ेन चाÌयpये यजpतो मामुपासते (9-15) in the 9th chapter while teaching  
+Bhaktiyoga, which is „ानय„ of the form of भगवदनुसpधान is what is meant here. That only is  
+शा¦सारभूत „ानय„ meant here. That is indicated clearly in Bhashya as अि†मन् यो „ानय„ोऽभिधीयते.  
+That is why discourses on Gita are well known as गीता„ानय„s.  
+एतदUययनमाŸेण – Mere adhyayana of Bhagavadgita would bestow all fruits is told as adhyayana  
+itself becomes Bhagavan’s worship. That is explained as एतदUययनमाŸेण इP: †याम् इ]यथn: - I will be  
+
+worshipped by mere adhyayana is the meaning. It is like what is told in Veda in respect of
+
+various yaagas – for Ashvamedha Yajna it is said – योऽ¯मेधेन यजते य उ चैनमेवं वेद (अ¯. 2), यं यं  
+vतुमधीते तेन तेना†येPं भवति (य. आ. 2-15) – in all these the fruit of adhyayana of the yaaga is told as  
+
+same as what is attained by actually performing the respective yaagas. So the benefit of adhyayana of Ashvamedha prashna is same as that obtained on performing it is told in Veda. In
+
+the same way, just as performing Jnana Yajna causes भगव]‡ीति, adhyayana of Bhagavad Gita  
+
+also causes Bhagavan’s grace is the meaning.
+</details>

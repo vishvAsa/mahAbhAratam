@@ -164,3 +164,456 @@ I reciprocate this love infinitely.
 
 'Of these, the jñānī is distinguished, as the ever-united and single-loving. Very dear indeed am I to the jñānī; he also is dear to Me.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P48]] Sloka 17
+
+तेषां  
+तेषां ज्ञानी  
+ज्ञानी  
+ज्ञानी नित्ययुक्त  
+नित्ययुक्त  
+नित्ययुक्त एकभक्तिर्विशिष्यते  
+एकभक्तिर्विशिष्यते  
+एकभक्तिर्विशिष्यते ।  
+प्रियो  
+प्रियो हि  
+हि  
+हि ज्ञानिनोऽत्यर्थमहं  
+ज्ञानिनोऽत्यर्थमहं  
+ज्ञानिनोऽत्यर्थमहं स च मम  
+मम  
+मम प्रियः  
+प्रियः  
+प्रियः ।।।।।।।। 17 ॥  
+17 ॥  
+तेषां Of the four types of devotees नित्ययुक्त: एकभक्ति: ज्ञानी विशिष्यते the Jnaanee who is always  
+meditating on ME and is devoted to only ME is exceptionally great compared to others. अहं  
+ज्ञानिन: अत्यर्थं प्रिय: I am most dear to a jnaani. स च मम प्रिय: That jnaani is most dear to ME also.  
+तेषां  
+तेषां ज्ञानी  
+ज्ञानी  
+ज्ञानी विशिष्यते  
+विशिष्यते  
+विशिष्यते । कुतः  
+कुतः  
+कुतः नित्ययुक्त  
+नित्ययुक्त  
+नित्ययुक्त: : : : एकभक्तिः  
+एकभक्तिः  
+एकभक्तिः इति  
+इति  
+इति च । ज्ञानिनो  
+ज्ञानिनो  
+ज्ञानिनो हि  
+हि  
+हि मदेकप्राप्यस्य  
+मदेकप्राप्यस्य  
+मदेकप्राप्यस्य मया  
+मया  
+मया योगो  
+योगो  
+योगो नित्यः  
+नित्यः  
+नित्यः; ; ; ; इतरयोस्तु  
+इतरयोस्तु  
+यावत्स्वाभिलषितप्राप्ति  
+यावत्स्वाभिलषितप्राप्ति मया  
+मया  
+मया योगः  
+योगः  
+योगः । तथा  
+तथा  
+तथा ज्ञानिनो  
+ज्ञानिनो  
+ज्ञानिनो मयि  
+मयि  
+मयि एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् एव  
+एव  
+एव भक्तिः  
+भक्तिः  
+भक्तिः, , , , इतरयोः  
+इतरयोः  
+इतरयोः तुतुतुतु स्वाभिलषितेस्  
+वाभिलषितेस्  
+वाभिलषिते तत्साधनत्वेन  
+तत्साधनत्वेन  
+मयि  
+मयि च । अतः  
+अतः  
+अतः स एव  
+एव  
+एव विशिष्यते  
+विशिष्यते  
+विशिष्यते । किंकिंकिंकिं च, , , , प्रियो  
+प्रियो  
+प्रियो हि  
+हि  
+हि ज्ञानिनोऽत्यर्थम्  
+ज्ञानिनोऽत्यर्थम्  
+ज्ञानिनोऽत्यर्थम् अहम्  
+अहम्  
+अहम् - अत्रअत्रअत्रअत्र अर्थशब्दो  
+अर्थशब्दो  
+अर्थशब्दो अभिधेयवचनः  
+अभिधेयवचनः  
+अभिधेयवचनः, , , , ज्ञानिनः  
+ज्ञानिनः  
+ज्ञानिनः अहं  
+अहं  
+
+Page 48 of 81
+
+[[P49]] यथा  
+यथा प्रियः  
+प्रियः  
+प्रियः, , , , तथा  
+तथा  
+तथा मया  
+मया  
+मया सर्वज्ञेन  
+सर्वज्ञेन  
+सर्वज्ञेन सर्वशक्तिना  
+सर्वशक्तिना  
+सर्वशक्तिना अपि  
+अपि  
+अपि अभिधातुं  
+अभिधातुं  
+अभिधातुं न शक्यते  
+शक्यते  
+शक्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः, , , , प्रियत्वस्य  
+प्रियत्वस्य  
+प्रियत्वस्य इयत्ता  
+इयत्ता  
+इयत्ता-राहित्यत्वात्  
+राहित्यत्वात्  
+राहित्यत्वात् । यथा  
+यथा  
+ज्ञानिनाम्  
+ज्ञानिनाम् अग्रेसरस्य  
+अग्रेसरस्य  
+अग्रेसरस्य प्रहृलादस्य  
+प्रहृलादस्य  
+प्रहृलादस्य - 'सत्वा  
+सत्वा  
+सत्वासक्तमतिः  
+सक्तमतिः  
+सक्तमतिः कृष्णे  
+कृष्णे  
+कृष्णे दश्यमानो  
+दश्यमानो  
+दश्यमानो महोरगैः  
+महोरगैः  
+महोरगैः । न विवेदात्मनो  
+विवेदात्मनो  
+विवेदात्मनो गात्रं  
+गात्रं  
+तत्स्मृत्याह्लादसंस्थितः  
+तत्स्मृत्याह्लादसंस्थितः' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1-17  
+
+17 17-39)
+
+39)
+
+39) इति  
+इति  
+इति । तथा  
+तथा  
+तथा एव  
+एव  
+एव सः  
+सः  
+सः अपि  
+अपि  
+अपि मम  
+मम  
+मम प्रियः  
+प्रियः  
+प्रियः ।  
+तेषां  
+तेषां ज्ञानी  
+ज्ञानी  
+ज्ञानी विशिष्यते  
+विशिष्यते  
+विशिष्यते । कुतः  
+कुतः  
+कुतः नित्ययुक्त  
+नित्ययुक्त  
+नित्ययुक्त: : : : एकभक्तिः  
+एकभक्तिः  
+एकभक्तिः इति  
+इति  
+इति च । ज्ञानिनो  
+ज्ञानिनो  
+ज्ञानिनो हि  
+हि  
+हि मदेकप्राप्यस्य  
+मदेकप्राप्यस्य  
+मदेकप्राप्यस्य मया  
+मया  
+मया योगो  
+योगो  
+योगो नित्यः  
+नित्यः  
+नित्यः; ; ; ; इतरयोस्तु  
+इतरयोस्तु  
+यावत्स्वा  
+यावत्स्वाभिलषितप्राप्ति  
+भिलषितप्राप्ति  
+भिलषितप्राप्ति मया  
+मया  
+मया योगः  
+योगः  
+योगः - Among them the  
+
+Among them the
+
+Among them the ज्ञानि  
+ज्ञानि  
+ज्ञानि is distinct and superior. Because he is  
+
+is distinct and superior. Because he is
+
+नित्ययुक्त  
+नित्ययुक्त always thinking of ME and  
+
+always thinking of ME and
+
+always thinking of ME and एकभक्ति  
+एकभक्ति  
+एकभक्ति - is devoted to only ME. For him who has ME as the  
+
+is devoted to only ME. For him who has ME as the ultimate goal to be attained the association with me is ever presen ultimate goal to be attained the association with me is ever present. For the other two however, t. For the other two however, association with me is as long as their desires are fulfilled.
+
+तथा  
+तथा ज्ञानिनो  
+ज्ञानिनो  
+ज्ञानिनो मयि  
+मयि  
+मयि एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् एव  
+एव  
+एव भक्तिः  
+भक्तिः  
+भक्तिः, , , , इतरयोः  
+इतरयोः  
+इतरयोः तुतुतुतु स्वाभिलषितेस्  
+वाभिलषितेस्  
+वाभिलषिते तत्साधनत्वेन  
+तत्साधनत्वेन  
+तत्साधनत्वेन मयि  
+मयि  
+मयि च । अतः  
+अतः  
+अतः स एव  
+एव  
+एव विशिष्यते  
+विशिष्यते  
+विशिष्यते - And  
+
+And for a
+
+for a ज्ञानि  
+ज्ञानि  
+ज्ञानि devotion is only towards ME. For the other  
+
+devotion is only towards ME. For the other devotion is only towards ME. For the other two, however devotion is in the desired two, however devotion is in the desired benefits as well as ME as I am the means to gain those benefits. For these reasons, a
+
+benefits as well as ME as I am the means to gain those benefits. For these reasons, a ज्ञानि  
+ज्ञानि  
+ज्ञानि is  
+
+is very special and the most exalted of the lot.
+
+very special and the most exalted of the lot. िं  
+ककिंकिंकिं च, , , , प्रियो  
+प्रियो  
+प्रियो हि  
+हि  
+हि ज्ञानिनोऽत्यर्थम्  
+ज्ञानिनोऽत्यर्थम्  
+ज्ञानिनोऽत्यर्थम् अहम्  
+अहम्  
+अहम् - अत्रअत्रअत्रअत्र अर्थशब्दो  
+अर्थशब्दो  
+अर्थशब्दो अभिधेयवचनः  
+अभिधेयवचनः  
+अभिधेयवचनः, , , , ज्ञा  
+ज्ञा  
+ज्ञानिनः  
+निनः  
+निनः अहं  
+अहं  
+अहं यथा  
+यथा  
+यथा प्रियः  
+प्रियः  
+प्रियः, , , , तथा  
+तथा  
+तथा मया  
+मया  
+मया सर्वज्ञेन  
+सर्वज्ञेन  
+सर्वशक्तिना  
+सर्वशक्तिना अपि  
+अपि  
+अपि अभिधातुं  
+अभिधातुं  
+अभिधातुं न शक्यते  
+शक्यते  
+शक्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः, , , , प्रियत्वस्य  
+प्रियत्वस्य  
+प्रियत्वस्य इयत्ता  
+इयत्ता  
+इयत्ता-राहित्यत्वात्  
+राहित्यत्वात्  
+राहित्यत्वात् - And for a  
+
+And for a
+
+And for a ज्ञानि  
+ज्ञानि  
+ज्ञानि I am most dear.  
+
+I am most dear.
+
+Here the word
+
+Here the word अर्थ  
+अर्थ  
+अर्थ has a meaning ‘possible to express’.  
+
+has a meaning ‘possible to express’.
+
+has a meaning ‘possible to express’. अत्यर्थ  
+अत्यर्थ  
+अत्यर्थ means it is impossible to express  
+
+means it is impossible to express adequa adequately. The depth of Love of a tely. The depth of Love of a
+
+tely. The depth of Love of a ज्ञानि  
+ज्ञानि  
+ज्ञानि towards ME cannot be estimated or expressed even by  
+
+towards ME cannot be estimated or expressed even by ME who is omniscient or all ME who is omniscient or all-knowing and omnipotent or allpowerful. It is because there is no knowing and omnipotent or allpowerful. It is because there is no limit to his Love towards ME.
+
+यथा  
+यथा ज्ञानिनाम्  
+ज्ञानिनाम्  
+ज्ञानिनाम् अग्रेसरस्य  
+अग्रेसरस्य  
+अग्रेसरस्य प्रहृलादस्य  
+प्रहृलादस्य  
+प्रहृलादस्य - 'सत्वा  
+सत्वा  
+सत्वासक्तमतिः  
+सक्तमतिः  
+सक्तमतिः कृष्णे  
+कृष्णे  
+कृष्णे दश्यमानो  
+दश्यमानो  
+दश्यमानो महोरगैः  
+महोरगैः  
+महोरगैः । न विवेदात्मनो  
+विवेदात्मनो  
+विवेदात्मनो गात्रं  
+गात्रं  
+तत्स्मृत्याह्लादसंस्थितः  
+तत्स्मृत्याह्लादसंस्थितः' (  
+
+' (' (
+
+' (वि  
+वि  
+वि. पुपुपुपु. 1-17  
+
+17 17-39)
+
+39)
+
+39) इति  
+इति  
+इति । तथा  
+तथा  
+तथा एव  
+एव  
+एव सः  
+सः  
+सः अपि  
+अपि  
+अपि मम  
+मम  
+मम प्रियः  
+प्रियः  
+प्रियः - It is just like the Love of  
+
+It is just like the Love of Prahlada who was foremost among
+
+Prahlada who was foremost among ज्ञानि  
+ज्ञानि  
+ज्ञानिs as told  
+
+s as told s as told – ‘He being deeply attached to Krishna, ‘He being deeply attached to Krishna, though though being bitten by deadly serpents, he was not conscious of his body due to the rapturous being bitten by deadly serpents, he was not conscious of his body due to the rapturous bliss of thoughts of Krishna’. In the same way this devotee also is most dear to ME.
+
+In the previous sloka the categories of Bhaktas was told. Now the superiority of a ज्ञानि is told.  
+The superiority of a ज्ञानि is told in other places also such as :  
+
+Page 49 of 81
+
+[[P50]] चतुर्विधा मम जना भक्ता एव हि ते श्रुता: । तेषामेकान्तिन: श्रेष्ठा: ते चैव अनन्यदेवता: ॥  
+अहमेव गतिस्तेषां निराशी: कर्मकारिणाम् । ये तु शिष्टा: त्रयो भक्ता: फलकामा हि ते मता: ।  
+सर्वे च्यवनधर्माण: प्रतिबुद्धस्तु मोक्षभाक् ॥ (भा. मो. 342-33, 35).  
+तेषां ज्ञानी विशिष्यते । कुतः नित्ययुक्त: एकभक्तिः इति च – विशिष्यते means most exalted – श्रेष्ठतम. The  
+qualities which make such a one superior are नित्ययुक्त: and एकभक्ति:.  
+ज्ञानिनो हि मदेकप्राप्यस्य मया योगो नित्यः; इतरयोस्तु यावत्स्वाभिलषितप्राप्ति मया योगः । तथा ज्ञानिनो मयि एकस्मिन्  
+एव भक्तिः - The नित्ययोग for a ज्ञानि is explained thus – for him the प्रापक only is प्राप्य. So just as  
+during उपायदशा he is associated in the meditation of Paramatman, in the फलदशा also he is  
+incessantly associated with Paramatman. By this we can conclude that for ऐश्वर्यार्थि and आत्मार्थि,  
+the experience of Paramatman is absent during फलदशा – when they experience the benefits  
+
+gained. For a Jnani, the benefit attained is experience of Paramatman only.
+
+इतरयोः तु स्वाभिलषिते तत्साधनत्वेन मयि च । अतः स एव विशिष्यते – The word इतरयो: in bhashya indicates  
+two other categories - meaning आर्त and अर्थार्थि are included as one group – ऐश्वर्यार्थिs and जिज्ञासु  
+is the other group. िं  
+क च, प्रियो हि ज्ञानिनोऽत्यर्थम् अहम् - अत्र अर्थशब्दो अभिधेयवचनः, ज्ञानिनः अहं यथा प्रियः, तथा मया सर्वज्ञेन  
+सर्वशक्तिना अपि अभिधातुं न शक्यते इत्यर्थः, प्रियत्वस्य इयत्ता-राहित्यत्वात् – Meaning of अत्यर्थ is impossible to  
+
+express. Because Krishna who is the Supreme Lord is telling this HIMSELF, it is commented as
+
+even for Krishna who is सर्वज्ञ, सर्वशक्त etc cannot express this. This does not cause any harm to  
+HIS सर्वज्ञत्व. This is told by Sri Kurattalvan in Sristava – देवि त्वन्महिमावधि: न हरिणा नापि त्वया ज्ञायते ।  
+यद्यप्येवमथापि नैव युवयो: सर्वज्ञाता हीयते । यन्नास्त्येव तदज्ञतामनुगुणां सर्वज्ञताया विदु: । व्य  
+ोमाभोजमिदन्तया किल  
+विदन् भ्रान्तोयमित्युच्यते ॥  
+यथा ज्ञानिनाम् अग्रेसरस्य प्रहृलादस्य - 'सत्वासक्तमतिः कृष्णे दश्यमानो महोरगैः । न विवेदात्मनो गात्रं  
+तत्स्मृत्याह्लादसंस्थितः' (वि. पु. 1-17-39) इति । तथा एव सः अपि मम प्रियः – The word हि in mula, प्रियो हि  
+ज्ञानिन: indicates it is well known and hence the example of Prahlada is taken in Bhashya. The  
+word कृष्णे in the sloka indicates निर्वृति or bliss or it could be that remembering the कालियमर्दन in  
+
+the Krishnavatara of previous kalpa, fear of serpents is got rid of. Or it could be taken to mean Page 50 of 81
+
+[[P51]] भक्तदु:खानां कर्षणाद्वा कृष्ण: - all these are told as during Prahlada’s time Nrusimhavatara happened  
+
+and not Krishnavatara.
+
+Absence of pain inspite of cause being present was due to excessive love of Lord because of which he was not conscious of anything else. Thus just as I, who is not limited by place, time and object, whose nature is of unsurpassable bliss, who is an abode to innumerable groups of
+
+auspicious qualities am dear to a ज्ञानि, in the same way such a ज्ञानि alone is most dear to ME –  
+
+is the bhaava.
+</details>

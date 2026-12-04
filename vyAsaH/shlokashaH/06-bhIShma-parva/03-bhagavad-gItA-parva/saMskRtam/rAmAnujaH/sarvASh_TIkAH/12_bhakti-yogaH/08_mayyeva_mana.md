@@ -90,3 +90,213 @@ Then you will 'live in Me alone,' i.e., You will live in Me alone immediately af
 
 'In Me alone rest thy manas,footnote{Līla-vibhūtimatvam (Vide Śrutaprakāśikāchārya's commentary on Śaraṇāgati-gadya).} into me let thy buddhifootnote{Supreme Love is Intense Love resulting in God-vision =pārām bhaktim.} enter; in me alone shalt thou thence doubtless abide.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P14]] Sloka 12.8
+
+मय्येव  
+मय्येव मन  
+मन  
+मन आधत्स्व  
+आधत्स्व  
+आधत्स्व मयि  
+मयि  
+मयि बुद्धि  
+बुद्धि  
+बुद्धि निवेशय  
+निवेशय  
+निवेशय ।  
+निवसिष्यसि  
+निवसिष्यसि मय्येव  
+मय्येव  
+मय्येव अत  
+अत  
+अत ऊर्ध्वं  
+ऊर्ध्वं  
+ऊर्ध्वं न संशयः  
+संशयः  
+संशयः ।।।।।।।। 8 ॥  
+8 ॥  
+मन: मयि एव आधत्स्व Keep your mind in ME only. बुद्धि मयि निवेशय Keep your buddhi in ME only. अत:  
+ऊर्ध्वं मय्येव निवसिष्यसि After that you will be living in ME only. न संशय: There is no doubt in this  
+
+aspect.
+
+अतः  
+अतः अतिशयितपुरुषार्थत्वात्  
+अतिशयितपुरुषार्थत्वात्  
+अतिशयितपुरुषार्थत्वात्, सुलभत्वा  
+सुलभत्वा  
+सुलभत्वात्त्त्त्, अचिरलभ्यत्वात्  
+अचिरलभ्यत्वात्  
+अचिरलभ्यत्वात् च मयि  
+मयि  
+मयि एव  
+एव  
+एव मन  
+मन  
+मन आधत्स्व  
+आधत्स्व  
+आधत्स्व - मयि  
+मयि  
+मयि मनः  
+मनः  
+मनः समाधानं  
+समाधानं  
+समाधानं कुरु  
+कुरु  
+कुरु । मयि  
+मयि  
+बुद्धि  
+बुद्धि निवेशय  
+निवेशय  
+निवेशय - अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव परमप्राप्य  
+परमप्राप्य  
+परमप्राप्य इति  
+इति  
+इति अध्यवसायं  
+अध्यवसायं  
+अध्यवसायं कुरु  
+कुरु  
+कुरु । अत  
+अत  
+अत ऊर्ध्वं  
+ऊर्ध्वं  
+ऊर्ध्वं मयि  
+मयि  
+मयि एव  
+एव  
+एव निवसिष्यसि  
+निवसिष्यसि  
+निवसिष्यसि - अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव परमप्राप्य  
+परमप्राप्य  
+परमप्राप्य इति  
+इति  
+अध्यवसायपूर्वक  
+अध्यवसायपूर्वक-मनोनिवेशनानन्तरम्  
+मनोनिवेशनानन्तरम्  
+मनोनिवेशनानन्तरम् एव  
+एव  
+एव मयि  
+मयि  
+मयि निवसिष्यसि  
+निवसिष्यसि  
+निवसिष्यसि इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+अतः  
+अतः अतिशयितपुरुषार्थत्वात्  
+अतिशयितपुरुषार्थत्वात्  
+अतिशयितपुरुषार्थत्वात्, , , , सुलभत्वात्  
+सुलभत्वात्  
+सुलभत्वात्, , , , अचिरलभ्यत्वात्  
+अचिरलभ्यत्वात्  
+अचिरलभ्यत्वात् च– For that reason, because I am the most  
+
+For that reason, because I am the most exalted benefit that is sought after, and exalted benefit that is sought after, and also because I can be attained very soon, also because I can be attained very soon,
+
+मयि  
+मयि एव  
+एव  
+एव मन  
+मन  
+मन आधत्स्व  
+आधत्स्व  
+आधत्स्व - मयि  
+मयि  
+मयि मनः  
+मनः  
+मनः समाधानं  
+समाधानं  
+समाधानं कुरु  
+कुरु  
+कुरु – fix your mind in ME only firmly in ME.  
+
+fix your mind in ME only firmly in ME.
+
+मयि  
+मयि बुद्धि  
+बुद्धि  
+बुद्धि निवेशय  
+निवेशय  
+निवेशय - अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव परमप्राप्य  
+परमप्राप्य  
+परमप्राप्य इति  
+इति  
+इति अध्यवसायं  
+अध्यवसायं  
+अध्यवसायं कुरु  
+कुरु  
+कुरु – have firm resolution that  
+
+have firm resolution that have firm resolution that I am only the I am only the ultimate object of attainment.
+
+Page 14 of 40
+
+[[P15]] अत  
+अत ऊर्ध्वं  
+ऊर्ध्वं  
+ऊर्ध्वं मयि  
+मयि  
+मयि एव  
+एव  
+एव निवसिष्यसि  
+निवसिष्यसि  
+निवसिष्यसि - अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव परमप्राप्य  
+परमप्राप्य  
+परमप्राप्य इति  
+इति  
+इति अध्यवसायपूर्वक  
+अध्यवसायपूर्वक  
+अध्यवसायपूर्वक-मनोनिवेशनानन्तरम्  
+मनोनिवेशनानन्तरम्  
+मनोनिवेशनानन्तरम् एव  
+एव  
+एव मयि  
+मयि  
+निवसिष्यसि  
+निवसिष्यसि इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Immediately on fixing your mind in ME with the form resolution that I am only  
+
+Immediately on fixing your mind in ME with the form resolution that I am only the ultimate purpose, you will be living in ME.
+
+In the previous sloka, the duties to be performed were told in general. Now Krishna addresses Arjuna and tells him ‘fix your mind on ME’. Considering what was told earlier and now,
+
+Bhashyakarar gives three reasons for doing so अतिशयितपुरुषार्थत्वात्, सुलभत्वात्, अचिरलभ्यत्वात् च.  
+मयि मन आधत्स्व – This indicates the start of समाधि. Means fix your mind in ME preventing it from  
+
+going elsewhere.
+
+मयि बुद्धि निवेशय – This is not repetition of समाधि told already. So बुद्धि is explained as अध्यवसाय or  
+दृढनिश्च  
+य and applies to the object of attainment. So explained as अहमेव परमप्राप्य इति अध्यवसायं कुरु.  
+अत ऊर्ध्वम् – This does not mean immediately after this teaching and so explained as after fixing  
+your mind with the firm resolution that I am only परमप्राप्य. The अवधारणा एव is taken with  
+निवेशनानन्तरमेव.  
+मयि निवसिष्यसि – You will stay in ME only in future is the meaning. The fact of paramatman being  
+the support is always true. And that is known also through श्रवण. So here that is not what is  
+
+meant. Here it means that once you fix your mind firmly on ME you will be like a liberated self is the meaning. Or it may mean that you can be without any fear just as a son is with father or a student with the Acharya having placed firm faith in them that they are the protectors in all ways seen and unseen.
+
+So here Krishna is doing अनुशासन or ordaining him to have firm resolution about the fact that  
+
+Bhagavan is the ultimate object of attainment having extolled the superiority earlier due to speed of attainment of purpose and being enjoyable by nature.
+</details>

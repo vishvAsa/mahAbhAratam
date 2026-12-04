@@ -127,3 +127,171 @@ This knowledge alone, which is to be obtained by all means, is practised as comp
 
 'The wisdom-element, Parantapafootnote{'Harasser of foes,' a nom de guerre of Arjuna.}! is superior in the yajñas, requiring a profusion of material.footnote{Dravya means any material required for an act, and therefore includes money.} complete act, Pārtha!footnote{Arjuna (see note 1, p 15).} ultimately ends in wisdom.'footnote{A confusion will arise here in the mind of the student, as to why karma was all the while extolled, and now jñāna is extolled. Are they separate, or the one in the other? These doubts will be cleared up in an Introduction.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P84]] Sloka 33
+
+अन्तर्गतज्ञानतया  
+अन्तर्गतज्ञानतया कर्मणो  
+कर्मणो  
+कर्मणो ज्ञानाकारत्वम्  
+ज्ञानाकारत्वम्  
+ज्ञानाकारत्वम् उक्तम्  
+उक्तम्  
+उक्तम्; ; ; ; तत्रतत्रतत्रतत्र अन्तर्गतज्ञाने  
+अन्तर्गतज्ञाने  
+अन्तर्गतज्ञाने कर्मणि  
+कर्मणि  
+कर्मणि ज्ञानांशस्य  
+ज्ञानांशस्य  
+ज्ञानांशस्य एव  
+एव  
+एव प्राधान्यम्  
+प्राधान्यम्  
+प्राधान्यम् आह  
+आह  
+आह –  
+
+The sangati of this prakarana with the main section where the aspect of knowledge of Self being part of Karmayoga was taught. The sub-section explaining the sub-varieties of Karmayoga has just concluded and so this has connection to the main prakarana before that. Now the fact that
+
+ज्ञानांश which is an integral part of Karmayoga is only prominent or प्राधान is going to be told.  
+श्रेश्रेश्रेश्रेयान्द्रव्य  
+मयाद्यज्ञाज्ज्ञानयज्ञः  
+यान्द्रव्य  
+मयाद्यज्ञाज्ज्ञानयज्ञः परन्तप  
+परन्तप  
+परन्तप ।  
+सर्वं  
+सर्वं कर्माखिलं  
+कर्माखिलं  
+कर्माखिलं पार्थ  
+पार्थ  
+पार्थ ज्ञाने  
+ज्ञाने  
+ज्ञाने परिसमाप्यते  
+परिसमाप्यते  
+परिसमाप्यते ।।।।।।।। 33 ॥  
+33 ॥  
+
+Page 84 of 105
+
+[[P85]] परन्तप Hey Arjuna, द्रवयमयात् यज्ञात् compared to performing yajnas with the materials meant for  
+performance of yajnas ज्ञानयज्ञ: श्रेयान् the aspect of contemplation of Self which is an integral part  
+of the Yajna is superior. सर्वं कर्म अखिलं All the karmayogas in totality ज्ञाने परिसमाप्यते culminate in  
+
+the aspect of knowledge of Self.
+
+उभयाकारे  
+उभयाकारे कर्मणि  
+कर्मणि  
+कर्मणि द्रव्य  
+मयात्द्रव्य  
+मयात् अंशात्  
+अंशात्  
+अंशात् ज्ञानमयः  
+ज्ञानमयः  
+ज्ञानमयः अंश  
+अंश  
+अंश: : : : श्रेया  
+श्रेया  
+श्रेयान्न्न्न् । सर्वस्य  
+सर्वस्य  
+सर्वस्य कर्मणः  
+कर्मणः  
+कर्मणः तदितरस्य  
+तदितरस्य  
+तदितरस्य च अखिलस्य  
+अखिलस्य  
+अखिलस्य उपादेयस्य  
+उपादेयस्य  
+उपादेयस्य ज्ञाने  
+ज्ञाने  
+परिसमाप्तेः  
+परिसमाप्तेः तदेव  
+तदेव  
+तदेव सर्वैः  
+सर्वैः  
+सर्वैः साधनैः  
+साधनैः  
+साधनैः प्राप्यभूतं  
+प्राप्यभूतं  
+प्राप्यभूतं ज्ञानं  
+ज्ञानं  
+ज्ञानं कर्मान्तर्गतत्वेन  
+कर्मान्तर्गतत्वेन  
+कर्मान्तर्गतत्वेन अभ्यस्यते  
+अभ्यस्यते  
+अभ्यस्यते । तदेव  
+तदेव  
+तदेव अभ्यस्यमानं  
+अभ्यस्यमानं  
+अभ्यस्यमानं क्रमेण  
+क्रमेण  
+क्रमेण प्राप्यदशां  
+प्राप्यदशां  
+प्राप्यदशां प्रतिपद्यते  
+प्रतिपद्यते  
+प्रतिपद्यते ।  
+
+In karmayoga which has two facets the aspect of knowledge of Self is superior to the aspect of materials. Because all karmas and also anything other than that which is also accepted, for all those things the fruition is in the knowledge of the Self. Because of that only that knowledge of the Self only which is attainable by all these means, that only is being repeatedly practiced as an integral part of Karmayoga. When that is being contemplated upon regularly and continuously, it gradually attains the state of realization.
+
+There is a detailed discussion in Tatparyachandrika on how the meaning of ज्ञानयज्ञ given in  
+
+Bhashya is justified.
+
+The doubt is : The sloka says द्रव्य  
+मयात् यज्ञात् ज्ञानयज्ञ: श्रेयान् – should it not be interpreted as  
+ज्ञानयोग which is a direct means to attaining आत्मसाक्षात्कार or the vision of Self. If we examine the  
+slokas coming later in this chapter such as ‘अपि चेदसि पापेभ्य: सर्वेभ्य: पापकृत्तम:’ (4-36), ‘ज्ञानाग्नि:  
+सर्वकर्माणि’ (4-37), ‘योगसन्यस्तकर्माणम्’ (4-41) all seem to be against Karmayoga. The sloka ‘न हि  
+ज्ञानेन सदृशं पवित्रमिह विद्यते’ (4-38) also seem to extol the superiority of Jnanayoga. The sloka, ‘ज्ञानं  
+लब्ध्वा परां शान्तिम् अचिरेणाधिगच्छति’ (4-39) seem to indicate that ज्ञानयोग which is अन्तरङ्गोपाय –  
+direct means to achiving self realization gives the fruits very fast. In ‘येन भूतान्यशेषेण द्रक्ष्  
+यस्यात्मनि  
+अथो मयि’ (4-35) also seem to talk of Jnanayoga. So the knowledge aspect integral to  
+Karmayoga, how can it lead to आत्मसाक्षात्कार? ‘स्वाध्याय ज्ञानयज्ञाश्च  
+
+’ also indicates that Jnanayajna is different from Dravyayajna. And so on.
+
+The answer to this is thus: The sloka श्रेयान् द्रव्य  
+मयात् यज्ञात् ज्ञानयज्ञ: only highlights the prominence  
+
+of the aspect of knowledge of self integral in Karmayoga. In the 3rd and 4th chapters everywhere
+
+the importance of Karmayoga only is told as ‘कर्म ज्यायोह्य  
+कर्मण:’ (3-8) etc. Even in the next 5th  
+
+Page 85 of 105
+
+[[P86]] chapter, the same is going to be told such as ‘तयोस्तु कर्मसन्यासात् कर्मयोगो विशिष्यते’ (5-2) etc. So in  
+between it is not proper to talk of something against the gist. So here the word ज्ञानयज्ञ means  
+the aspect of Karmayoga only. Even in स्वाध्याय ज्ञानयज्ञाश्च  
+
+it is interpreted as the study of the
+
+meanings of Vedas by ज्ञानयज्ञ and not Jnanayoga. Even in the last sloka of this chapter,  
+‘योगमातिष्ठोत्तिष्ठ’ (4-42), it can be clearly understood as Karmayoga and its aspect of knowledge of  
+
+Self.
+
+The sloka ‘सर्वं कर्माखिलम्’ also highlights the prominence of ज्ञानांश in karmayoga. Other slokas  
+such as अपि चेदसि etc are extolling the fact that the knowledge aspect has the capability to  
+destroy all sins. Even in ‘योगसन्यस्तकर्माणम्’ it is about ‘फलसङादिराहित्यज्ञानाकारत्व’. The sloka ज्ञानं  
+लब्ध्वा परां शान्तिम् the ultimate state of vision of Self achieved through the ज्ञानांश of Karmayoga is  
+
+told.
+
+So after carefully examining all these slokas, Bhashyakarar comments as उभयाकारे कर्मणि.  
+उभयाकारे कर्मणि द्रव्य  
+मयात् अंशात् ज्ञानमयः अंश: श्रेयान् । सर्वस्य कर्मणः तदितरस्य च अखिलस्य उपादेयस्य ज्ञाने  
+परिसमाप्तेः तदेव सर्वैः साधनैः प्राप्यभूतं ज्ञानं कर्मान्तर्गतत्वेन अभ्यस्यते ।  
+So every Karma has two aspects – means of the form of materials or द्रव्य  
+रूपसाधन and means of  
+the form of knowledge of Self or ज्ञानरूपसाधन. Both are addressed in this sloka as यज्ञs. Meaning  
+of यज्ञ is यज्ञांश – aspect of yajna.  
+तदेव अभ्यस्यमानं क्रमेण प्राप्यदशां प्रतिपद्यते – The avadharana एव indicates that साध्यसाधनभाव is due to  
+अवस्थाभेद. As the intensity of the contemplation on Self which is done along with karma reaches  
+
+a high, it gradually culminates in the vision of the Self.
+</details>

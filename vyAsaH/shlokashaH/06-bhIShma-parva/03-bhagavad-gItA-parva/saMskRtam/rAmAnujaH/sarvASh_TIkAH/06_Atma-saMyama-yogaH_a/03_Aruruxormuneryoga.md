@@ -80,3 +80,120 @@ When does not become established in Yoga; Sri Krsna replies:
 
 ‘For the yoga-ascendingfootnote{Ārurukshu, lit: yoga-scaling, the neophyte, or the novice.} muni, Work is declared as the Means. But for him,—the yoga-ascendedfootnote{Yogārūdha, lit: yoga-scaled, or yoga-risen, the adept.}—, Peace is declared as the Means.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P6]] Sloka 3
+
+कर्मयोग  
+कर्मयोग एव  
+एव  
+एव अप्रमादेन  
+अप्रमादेन  
+अप्रमादेन योगं  
+योगं  
+योगं साधयति  
+साधयति  
+साधयति इत्याह  
+इत्याह  
+इत्याह –  
+
+The fact that Karmayoga itself, without the hazards of accidental mistakes, would lead one to the vision of the Self is being told next.
+
+What is found in mula sloka as कर्म कारणमुच्यते ordains karma and so is taken as implying that  
+others are barred. So bhashya is कर्मयोग एव.  
+आरुरुक्षोर्मुनेर्योगं  
+आरुरुक्षोर्मुनेर्योगं कर्म  
+कर्म  
+कर्म कारणमुच्यते  
+कारणमुच्यते  
+कारणमुच्यते ।  
+योगारूढस्य  
+योगारूढस्य तस्यैव  
+तस्यैव  
+तस्यैव शमः  
+शमः  
+शमः कारणमुच्यते  
+कारणमुच्यते  
+कारणमुच्यते ।।।।।।।। 3 ॥  
+3 ॥  
+योगम् आरुरुक्षो: One who is desirous of climbing the tower of the vision of the Self  
+(aatmaavalokana) मुने: for such a meditator on the nature of the Self कर्म कारणम् उच्यते karmayoga  
+only is said to be the cause. तस्यैव योगारूढस्य For the same one who is steadfast in the vision of  
+the Self शम: relief from karmas कारणम् उच्यते is said to be the cause.  
+योगम्  
+योगम् - आत्मावलोकनं  
+आत्मावलोकनं  
+आत्मावलोकनं प्राप्तुम्  
+प्राप्तुम्  
+प्राप्तुम् इच्छोः  
+इच्छोः  
+इच्छोः मुमुक्षोः  
+मुमुक्षोः  
+मुमुक्षोः कर्मयोग  
+कर्मयोग  
+कर्मयोग एव  
+एव  
+एव कारणम्  
+कारणम्  
+कारणम् उच्यते  
+उच्यते  
+उच्यते । । । । तस्य  
+तस्य  
+तस्य एव  
+एव  
+एव योगारूढस्य  
+योगारूढस्य  
+योगारूढस्य - प्रतिष्ठितयोगस्य  
+प्रतिष्ठितयोगस्य  
+एव  
+एव शमः  
+शमः  
+शमः - कर्मनिवृत्तिः  
+कर्मनिवृत्तिः  
+कर्मनिवृत्तिः कारणम्  
+कारणम्  
+कारणम् उत्यते  
+उत्यते  
+उत्यते । यावदात्मावलोकनरूप  
+यावदात्मावलोकनरूप  
+यावदात्मावलोकनरूप-मोक्षावाप्ति  
+मोक्षावाप्ति  
+मोक्षावाप्ति कर्म  
+कर्म  
+कर्म कार्यम्  
+कार्यम्  
+कार्यम् इत्यर्थः।  
+इत्यर्थः।  
+योगम् – means आत्मावलोकन or vision of the Self. For one who is desirous of getting liberated,  
+Karmayoga only is the cause of Self realization is told here. For such a योगारूढ – a person who  
+
+is firmly established in Yoga, getting relieved of karmas is said to be the cause. That means one
+
+has to continue performance of Karmayoga till one attains the मोक्ष of the form of आत्मावलोकन or  
+
+the state of liberation which is the vision of Self in this context. Page 6 of 78
+
+[[P7]] योगम् - आत्मावलोकनं प्राप्तुम् इच्छोः मुमुक्षोः कर्मयोग एव कारणम् उच्यते - The Yoga which is possible of  
+attainment through only Karmayoga is nothing but आत्मावलोकन and not परमात्मावलोकन. That is  
+
+why the word yoga is taken to mean vision of the Self here. Since one has to be engaged in
+
+karmas till liberation, he is addressed as मुमुक्षो:. Since the vision of the Self is also similar to final  
+liberation (मोक्षकल्प – kalpa means ईष᳗यून – bit less than that) the word मुमुक्षु is used as courtesy -  
+औपचारिक.  
+तस्य एव योगारूढस्य - प्रतिष्ठितयोगस्य एव शमः - कर्मनिवृत्तिः कारणम् उत्यते – The word योगारूढस्य does not  
+indicate युक्तावस्था as he has not yet attained the vision of the Self. So bhashya is प्रतिष्ठितयोगस्य.  
+What is told शम: indicates the state which is opposite of karmas told as कर्म कारणमुच्यते and so it  
+is interpreted as कर्मनिवृत्ति – relief from karmas. Again, karma nivrutti is only about karmas taken  
+
+up as a variety of karmayoga and not nitya naimittika karmas for which there is not relief till final
+
+liberation. By this, the meaning of मुनि: given by other commentators as परिव्राजक or ascetic is not  
+
+accepted by us.
+
+यावदात्मावलोकनरूप-मोक्षावाप्ति कर्म कार्यम् इत्यर्थः- To the doubt – ‘for one who is well established in  
+
+Yoga, there is no need for any cause and he is not expected to do anything else’, the reply is ‘the relief from karmas prescribed for one who is established in yoga is to actually say that till attaining such steadfastness in yoga, there is no relief from karmas’.
+</details>

@@ -104,3 +104,258 @@ To follow what conducts leads to the creation of demons - listen about that cond
 
 'Twofold is the creation of beings in this world, Divine and Non-divine. The Divine has been described (thee) at length; hear from Me, Pārtha! the Non-divine.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P15]] Sloka 16.6
+
+द्वौ  
+द्वौ भूतसर्गौ  
+भूतसर्गौ  
+भूतसर्गौ लोकेऽस्मिन्दैव  
+लोकेऽस्मिन्दैव  
+लोकेऽस्मिन्दैव आसुर  
+आसुर  
+आसुर एव  
+एव  
+एव च ।  
+दैवो  
+दैवो विस्तरशः  
+विस्तरशः  
+विस्तरशः प्रोक्त  
+प्रोक्त  
+प्रोक्त आसुरं  
+आसुरं  
+आसुरं पार्थ  
+पार्थ  
+पार्थ मेमेमेमे शृणु  
+शृणु  
+शृणु ।।।।।।।। 6 ॥  
+6 ॥  
+अस्मिन् लोके In this world, दैव आसुर एव च द्वौ भूतसर्गौ two types of creations are present namely daiva  
+and aasura. पार्थ Hey Arjuna, दैव: विस्तरश: प्रोक्त: The nature of daiva was told in detail. आसुरं मे शृणु  
+
+now listen to the aasura svabhaava from ME.
+
+अस्मिन्  
+अस्मिन् कर्मलोके  
+कर्मलोके  
+कर्मलोके कर्मकराणं  
+कर्मकराणं  
+कर्मकराणं भूतानां  
+भूतानां  
+भूतानां सर्गौ  
+सर्गौ  
+सर्गौ द्वौ  
+द्वौ  
+द्वौ - द्विविधौ  
+द्विविधौ  
+द्विविधौ, , , , दैदैदैदैवः  
+वः  
+वः च आसुरः  
+आसुरः  
+आसुरः च इति  
+इति  
+इति । सर्गः  
+सर्गः  
+सर्गः - उत्पत्तिः  
+उत्पत्तिः  
+उत्पत्तिः, , , , प्राचीन  
+प्राचीन  
+प्राचीन-पुण्यपापरूप  
+पुण्यपापरूप  
+पुण्यपापरूप-  
+कर्मवशात्  
+कर्मवशात् भगवदाज्ञानुवृत्ति  
+भगवदाज्ञानुवृत्ति  
+भगवदाज्ञानुवृत्ति तद्विपरीतकरणाय  
+तद्विपरीतकरणाय  
+तद्विपरीतकरणाय उत्पत्तिकाले  
+उत्पत्तिकाले  
+उत्पत्तिकाले एव  
+एव  
+एव विभागेन  
+विभागेन  
+विभागेन भूतानि  
+भूतानि  
+भूतानि उत्पद्यन्ते  
+उत्पद्यन्ते  
+उत्पद्यन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । तत्रतत्रतत्रतत्र दैवसर्गो  
+दैवसर्गो  
+विस्तरशः  
+विस्तरशः प्रोक्तः  
+प्रोक्तः  
+प्रोक्तः । देवानां  
+देवानां  
+देवानां मदाज्ञानुवृत्तिशीलानाम्  
+मदाज्ञानुवृत्तिशीलानाम्  
+मदाज्ञानुवृत्तिशीलानाम् उत्पत्तिः  
+उत्पत्तिः  
+उत्पत्तिः यदाचारकरणार्था  
+यदाचारकरणार्था  
+यदाचारकरणार्था, , , , स आचारः  
+आचारः  
+आचारः कर्मयोग  
+कर्मयोग  
+कर्मयोग ज्ञानयोग  
+ज्ञानयोग  
+भक्तियोगरूपो  
+भक्तियोगरूपो विस्तरशः  
+विस्तरशः  
+विस्तरशः प्रोक्तः  
+प्रोक्तः  
+प्रोक्तः । असुराणां  
+असुराणां  
+असुराणां सर्गः  
+सर्गः  
+सर्गः च यदाचारार्थः  
+यदाचारार्थः  
+यदाचारार्थः, तम्  
+तम्  
+तम् आचारं  
+आचारं  
+आचारं मेमेमेमे शृणु  
+शृणु  
+शृणु - मम  
+मम  
+मम सकाशात्  
+सकाशात्  
+सकाशात् शृणु  
+शृणु  
+शृणु ।  
+अस्मिन्  
+अस्मिन् कर्मलोके  
+कर्मलोके  
+कर्मलोके कर्मकराणं  
+कर्मकराणं  
+कर्मकराणं भूतानां  
+भूतानां  
+भूतानां सर्गौ  
+सर्गौ  
+सर्गौ द्वौ  
+द्वौ  
+द्वौ - द्विविधौ  
+द्विविधौ  
+द्विविधौ, , , , दैवः  
+दैवः  
+दैवः च आसुरः  
+आसुरः  
+आसुरः च इति  
+इति  
+इति – In this karmaloka, the creation  
+
+In this karmaloka, the creation of beings who have performe of beings who have performed karma is of two types d karma is of two types d karma is of two types – daiva and aasura.
+
+daiva and aasura.
+
+सर्गः  
+सर्गः - उत्पत्तिः  
+उत्पत्तिः  
+उत्पत्तिः, , , , प्राचीन  
+प्राचीन  
+प्राचीन-पुण्यपापरूप  
+पुण्यपापरूप  
+पुण्यपापरूप-कर्मवशात्  
+कर्मवशात्  
+कर्मवशात् भगवदाज्ञानुवृत्ति  
+भगवदाज्ञानुवृत्ति  
+भगवदाज्ञानुवृत्ति तद्विपरीतकरणाय  
+तद्विपरीतकरणाय  
+तद्विपरीतकरणाय उत्पत्तिकाले  
+उत्पत्तिकाले  
+उत्पत्तिकाले एव  
+एव  
+एव विभागेन  
+विभागेन  
+विभागेन भूतानि  
+भूतानि  
+उत्पद्यन्ते  
+उत्पद्यन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – sarga means creation. Due to the ageold karmas of the form of good and bad  
+
+sarga means creation. Due to the ageold karmas of the form of good and bad deeds, in order to engage in karmas that are as per the orders of Bhagavan and karmas contrary to that, beings are born with the division of deva and asura decided at the time of birth itself.
+
+Page 15 of 52
+
+[[P16]] तत्रतत्रतत्रतत्र दैवसर्गो  
+दैवसर्गो  
+दैवसर्गो विस्तरशः  
+विस्तरशः  
+विस्तरशः प्रोक्तः  
+प्रोक्तः  
+प्रोक्तः – Among them, the creation of b  
+
+Among them, the creation of b Among them, the creation of beings having daivee prakruti was told by eings having daivee prakruti was told by me in detail.
+
+देवानां  
+देवानां मदाज्ञानुवृत्तिशीलानाम्  
+मदाज्ञानुवृत्तिशीलानाम्  
+मदाज्ञानुवृत्तिशीलानाम् उत्पत्तिः  
+उत्पत्तिः  
+उत्पत्तिः यदाचारकरणार्था  
+यदाचारकरणार्था  
+यदाचारकरणार्था, , , , स आचारः  
+आचारः  
+आचारः कर्मयोग  
+कर्मयोग  
+कर्मयोग ज्ञानयोग  
+ज्ञानयोग  
+ज्ञानयोग भक्तियोगरूपो  
+भक्तियोगरूपो  
+भक्तियोगरूपो विस्तरशः  
+विस्तरशः  
+विस्तरशः प्रोक्तः  
+प्रोक्तः  
+
+– that means, the creation of devas means those who are of the nature of following my o that means, the creation of devas means those who are of the nature of following my o that means, the creation of devas means those who are of the nature of following my orders rders (told thru shastra is understood), whatever practices they are supposed to adopt inline with their nature, those practices of the form of karmayoga, jnanayoga and bhaktiyoga were told by me in detail.
+
+असुराणां  
+असुराणां सर्गः  
+सर्गः  
+सर्गः च यदाचारार्थः  
+यदाचारार्थः  
+यदाचारार्थः, तम्  
+तम्  
+तम् आचारं  
+आचारं  
+आचारं मेमेमेमे शृणु  
+शृणु  
+शृणु - मम  
+मम  
+मम सकाशात्  
+सकाशात्  
+सकाशात् शृणु  
+शृणु  
+शृणु – Now listen to the creation of asuras  
+
+Now listen to the creation of asuras Now listen to the creation of asuras – means the conduct that they are to adopt, listen about them from ME is the meaning. When all individual selves are equal in respect of essential nature etc. what is the cause of this
+
+division of deva and asura at the timeof birth is explained as प्राचीनपुण्यपापरूपकर्मवशात्. And  
+
+aasura prakruti is going to be told in detail as that is what is abundant in the world and that is to be got rid of.
+
+अस्मिन् लोके – This does not rule out other worlds because the division of deva and asura is well  
+
+established everywhere. They are born here in this karmaloka in order to engage in karmas
+
+that are ordained or prohibited by shastra is explained as कर्मकराणां भूतानाम्.  
+दैव: सर्ग: विस्तरश: प्रोक्त: - This is not about the वंशानुचरित of devas but about those having daivee  
+prakruti. What was told earlier as प्रजहाति यदा कामान्, दैवमेवापरे यज्ञ्म्, चतुर्विधा भजन्ते माम्, माहात्मानस्तु  
+मां पार्थ and so on – though was addressing those steadfast in karmayoga, jnanayoga and  
+
+bhaktiyoga, the main purpose was that one should do these things. The detailing of creation of
+
+daivas is through their conduct and hence bhashya is यदाचारकरणार्था.  
+शृणु – Listen to aasura svabhaava with good concentration is what Bhagavan is telling. To attract  
+
+Arjuna’s (and of all of us) attention as this is to be well understood. While these are to be rejected, one should first know clearly what are those defects. Just as it is not possible to adopt something if one does not know that it is to be accepted, in the same way if one does not know
+
+that something is to be rejected, it is not possible to get rid of it. Hence Krishna says श्रुणु though  
+
+Arjuna is listening only.
+
+Page 16 of 52
+</details>

@@ -75,3 +75,136 @@ Sri Krsna stresses the difficulty of undertaking the type of Karma that is going
 
 'So understanding, did the moksha-seeking ancients do work. Do thou also work, like the ancients, in the ancient way.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P49]] Sloka 15
+
+एवं  
+एवं ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा कृतं  
+कृतं  
+कृतं कर्म  
+कर्म  
+कर्म पूर्वैरपि  
+पूर्वैरपि  
+पूर्वैरपि मुमुमुमुमुक्षुभिः  
+मुक्षुभिः  
+मुक्षुभिः ।  
+कुरु  
+कुरु कर्मैव  
+कर्मैव  
+कर्मैव तस्मात्त्वं  
+तस्मात्त्वं  
+तस्मात्त्वं पूर्वैः  
+पूर्वैः  
+पूर्वैः पूर्वतरं  
+पूर्वतरं  
+पूर्वतरं कृतम्  
+कृतम्  
+कृतम् ।।।।।।।। 15 ॥  
+15 ॥  
+
+Page 49 of 105
+
+[[P50]] एवं ज्ञात्वा Having known thus, पूर्वैरपि मुमुक्षुभि: by those who lived in earlier times and were  
+desirous of getting liberated कर्म कृतम् karmayoga was adopted and practiced. तस्मात् So त्वं you  
+पूर्वै: कृतं पूर्वतरं कर्म एव कुरु do the karmayoga only which is age-old and which was done by  
+
+ancestors.
+
+एवं  
+एवं मां  
+मां  
+मां ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा विमुक्तपापैः  
+विमुक्तपापैः  
+विमुक्तपापैः पूर्वैः  
+पूर्वैः  
+पूर्वैः अपि  
+अपि  
+अपि मुमुक्षुभिः  
+मुमुक्षुभिः  
+मुमुक्षुभिः उक्तलक्षणं  
+उक्तलक्षणं  
+उक्तलक्षणं कर्म  
+कर्म  
+कर्म कृतम्  
+कृतम्  
+कृतम् – Thus having got rid of their sins by  
+
+knowing ME like this, even by earlier greats who were Mumukshus or desirous of liberation the karmayoga as told was followed.
+
+तस्मात्  
+तस्मात् त्वम्  
+त्वम्  
+त्वम् उक्तप्रकारमद्विषयज्ञानविधूतपापः  
+उक्तप्रकारमद्विषयज्ञानविधूतपापः  
+उक्तप्रकारमद्विषयज्ञानविधूतपापः पूर्वैः  
+पूर्वैः  
+पूर्वैः विवस्वन्मन्वादिभिः  
+विवस्वन्मन्वादिभिः  
+विवस्वन्मन्वादिभिः कृतं  
+कृतं  
+कृतं पूर्वतरं  
+पूर्वतरं  
+पूर्वतरं पुरातनं  
+पुरातनं  
+पुरातनं तदानीम्  
+तदानीम्  
+तदानीम् एव  
+एव  
+एव मया  
+मया  
+मया उक्तं  
+उक्तं  
+वक्ष्यमाणाकारं  
+वक्ष्यमाणाकारं कर्म  
+कर्म  
+कर्म एव  
+एव  
+एव कुरु  
+कुरु  
+कुरु - So you also, having got rid of your sins with the knowledge about ME,  
+
+do Karmayoga only as taught to you and as going to be taught further, which is very old and
+
+which was adopted by ancestors such as Vivasvan, Manu and others (as told earlier विवस्वान्  
+मनवे प्राह and so on).  
+
+Krishna is telling Arjuna to adopt Karmayoga only giving examples of great ones of earlier times who did perform this karmayoga with the knowledge taught here.
+
+एवं – The meaning is with the knowledge of कर्तृत्व and अकर्तृत्व as told previously.  
+मां ज्ञात्वा विमुक्तपापैः पूर्वैः अपि मुमुक्षुभिः– The mula sloka says ज्ञात्वा कृतं कर्म which indicates this  
+knowledge causes performance of Karmayoga. It was told कर्मभि: न स बध्यते. So how can  
+
+knowledge make one do karma – that is by way of eliminating the sins which are obstructing the
+
+same. That is explained in Bhashya as ज्ञात्वा विमुक्तपापै:.  
+उक्तलक्षणं कर्म कृतम् – The Karmayoga as told. The meaning of word कर्म in mula sloka is explained  
+
+thus. Because the topic here is Karmayoga and that it is necessary for those who are desirous
+
+of getting liberation (मुमुक्षुs).  
+तस्मात् त्वम् उक्तप्रकारमद्विषयज्ञानविधूतपापः पूर्वैः विवस्वन्मन्वादिभिः कृतं पूर्वतरं पुरातनं तदानीम् एव मया उक्तं –  
+
+The Bhashya here shows that Arjuna did understand the teachings of Krishna about HIS True
+
+nature. That is told as त्वम् उक्तप्रकारमद्विषयज्ञानविधूतपापः. The meaning of पूर्वतरम् is given as  
+
+Page 50 of 105
+
+[[P51]] पुरातनम्. It is not क्रियाविशेषण – not just qualifying the act of doing but it is qualifying कर्म. That is  
+why Bhashya is तदानीमेव मया उक्तम्. So the प्रवाह अनादित्व of Karmayoga is meant here.  
+वक्ष्यमाणाकारं कर्म एव कुरु – Bhashya indicates that this is like the preface to establishing the nature  
+
+of Karmayoga here.
+
+Krishna cites the अनुष्ठान परंपरा for karmayoga and tells Arjuna to follow the earlier मुमुक्षुs and  
+
+what HE taught to Vivasvan during the beginning of manvantara and how it was passed on to manu and others etc. is all cited by Lord and so Arjuna should follow their steps and perform karmayoga.
+
+At the same time it is not easy to understand…
+</details>

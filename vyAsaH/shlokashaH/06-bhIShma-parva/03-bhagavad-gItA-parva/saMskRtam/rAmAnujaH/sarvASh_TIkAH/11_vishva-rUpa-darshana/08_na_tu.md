@@ -83,3 +83,228 @@ Behold My Lordly Yoga' (sovereign endowment)! Behold My unie Yoga (special power
 
 By thy this eye alone, thou wilt not indeed be able to see Me: I grant thee the Divine eyefootnote{In re Divine Eye, read: Mund: Up°: II-i-2; Bh: Gi: xviii-34; Chh: Up°: VIII-12-5. It is also called the spiritual, celestial or luminous eye. Read also Bhāg: XI-14.}: See My Sovereign Yoga.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P13]] Sloka 11.8
+
+न तुतुतुतु मां  
+मां  
+मां शक्ष्यसे  
+शक्ष्यसे  
+शक्ष्यसे द्रष्टु  
+मनेनैवद्रष्टु  
+मनेनैव स्वचक्षुषास्  
+वचक्षुषास्  
+वचक्षुषा ।  
+दिव्यं  
+ददामि  
+ददामि  
+ददामि तेतेतेते चक्षुः  
+चक्षुः  
+चक्षुः पश्य  
+पश्य  
+पश्य मेमेमेमे योगमैश्वरम्  
+योगमैश्वरम्  
+योगमैश्वरम् ।।।।।।।। 8 ॥  
+8 ॥  
+अनेन स्वचक्षुषा एव With these material eyes only मां द्रष्टुं  
+न तु शक्ष्यसे you will not be able to see ME. ते  
+दिव्यं  
+चक्षु: ददामि I will give you supernatural eyes. मे योगम् ऐश्वरम् पश्य Behold my endless Jnana  
+
+and other Yogas and also vibhuti yoga.
+
+अहं  
+अहं मम  
+मम  
+मम देहैकदेशे  
+देहैकदेशे  
+देहैकदेशे सर्वं  
+सर्वं  
+सर्वं जगद्  
+जगद्  
+जगद् दर्शयिष्यामि  
+दर्शयिष्यामि  
+दर्शयिष्यामि; ; ; ; त्वं  
+त्वं  
+त्वं तुतुतुतु अनेन  
+अनेन  
+अनेन नियत  
+नियत  
+नियत परिमित  
+परिमित  
+परिमित-वस्तु  
+वस्तु  
+वस्तु-ग्राहिणा  
+ग्राहिणा  
+ग्राहिणा प्राकृतेन  
+प्राकृतेन  
+प्राकृतेन स्वचक्षुषास्  
+वचक्षुषास्  
+वचक्षुषा, , , , मां  
+मां  
+मां तथाभूतं  
+तथाभूतं  
+सकलेतरविसजातीयम्  
+सकलेतरविसजातीयम् अपरिमेयं  
+अपरिमेयं  
+अपरिमेयं द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
+न शक्ष्यसे  
+शक्ष्यसे  
+शक्ष्यसे । तव  
+तव  
+तव दिव्य  
+म्  
+दिव्य  
+म् - अप्राकृतं  
+अप्राकृतं  
+अप्राकृतं मद्दर्शनसाधनं  
+मद्दर्शनसाधनं  
+मद्दर्शनसाधनं चक्षुः  
+चक्षुः  
+चक्षुः ददामि  
+ददामि  
+ददामि । पश्य  
+पश्य  
+पश्य मेमेमेमे योगम्  
+योगम्  
+योगम् ऐश्वरं  
+ऐश्वरं  
+- मदसाधारणं  
+मदसाधारणं  
+मदसाधारणं योगं  
+योगं  
+योगं पश्य  
+पश्य  
+पश्य । मम  
+मम  
+मम अनन्तज्ञानादियोगम्  
+अनन्तज्ञानादियोगम्  
+अनन्तज्ञानादियोगम् अनन्तविभूतियोगं  
+अनन्तविभूतियोगं  
+अनन्तविभूतियोगं च पश्य  
+पश्य  
+पश्य इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 13 of 89
+
+[[P14]] अहं  
+अहं मम  
+मम  
+मम देहैकदेशे  
+देहैकदेशे  
+देहैकदेशे सव  
+सर्वं  
+सर्वं जगद्  
+जगद्  
+जगद् दर्शयिष्यामि  
+दर्शयिष्यामि  
+दर्शयिष्यामि; ; ; ; - I shall reveal the entire world to you in one part of my body.  
+
+I shall reveal the entire world to you in one part of my body.
+
+त्वं  
+त्वं तुतुतुतु अनेन  
+अनेन  
+अनेन नियत  
+नियत  
+नियत परिमित  
+परिमित  
+परिमित-वस्तु  
+वस्तु  
+वस्तु-ग्राहिणा  
+ग्राहिणा  
+ग्राहिणा प्राकृतेन  
+प्राकृतेन  
+प्राकृतेन स्वचक्षुषास्  
+वचक्षुषास्  
+वचक्षुषा, , , , - But you with your material eyes which have  
+
+But you with your material eyes which have determined vision and can view only limited objects,
+
+मां  
+मां तथाभूतं  
+तथाभूतं  
+तथाभूतं सकलेतरविसजातीयम्  
+सकलेतरविसजातीयम्  
+सकलेतरविसजातीयम् अपरिमेयं  
+अपरिमेयं  
+अपरिमेयं द्रष्टुंद्रष्टुंद्रष्टुंद्रष्टुं  
+न शक्ष्यसे  
+शक्ष्यसे  
+शक्ष्यसे - with such eyes you will not be able to see  
+
+with such eyes you will not be able to see with such eyes you will not be able to see ME
+
+ME  
+
+who is different and distinct compared to every other object, who is limitless and who has taken such form.
+
+तव  
+तव दिव्य  
+म्  
+दिव्य  
+म् - अप्राकृतं  
+अप्राकृतं  
+अप्राकृतं मद्दर्शनसाधनं  
+मद्दर्शनसाधनं  
+मद्दर्शनसाधनं चक्षुः  
+चक्षुः  
+चक्षुः ददामि  
+ददामि  
+ददामि – So, I will grant you the eyes that are supernatural  
+
+So, I will grant you the eyes that are supernatural which is the means to perceive the wonderful form that I am going to reveal to you.
+
+पश्य  
+पश्य मेमेमेमे योगम्  
+योगम्  
+योगम् ऐश्वरं  
+ऐश्वरं  
+ऐश्वरं - मदसाधारणं  
+मदसाधारणं  
+मदसाधारणं योगं  
+योगं  
+योगं पश्य  
+पश्य  
+पश्य । मम  
+मम  
+मम अनन्तज्ञानादियोगम्  
+अनन्तज्ञानादियोगम्  
+अनन्तज्ञानादियोगम् अनन्तविभूतियोगं  
+अनन्तविभूतियोगं  
+अनन्तविभूतियोगं च पश्य  
+पश्य  
+पश्य इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - ‘पश्य  
+पश्य  
+पश्य मेमेमेमे  
+योगमैश्वरम्  
+योगमैश्वरम्’ means see my extraordinary Yoga. That means see my limitless Jnana and such  
+
+’ means see my extraordinary Yoga. That means see my limitless Jnana and such Yogas and also endless Vibhuti yoga.
+
+न तु मां शक्ष्यसे – The incapability of Arjuna which is indicated by the word तु is explained as प्राकृतेन स्  
+वचक्षुषा. That is opposed to the divine or non-material eyes that Bhagavan is going to grant  
+
+Arjuna.
+
+माम् – Means ME who is qualified by divine auspicious form.  
+मद्दर्शनसाधनम् – If Krishna takes HIS vishvarupa and reveals HIMSELF but Arjuna is not able to  
+
+see, there is no use. So Krishna grants him the means to perceive such divine form. This is the fruit of granting divine sight to Arjuna - that it becomes an instrument to perceive Lord’s cosmic form.
+
+ऐश्वरम् – The meaning conveyed by this word is explained as ‘what is unique to ME’. The ऐश्वर  
+योग is of two types – अनन्त ज्ञानादियोग and अनन्त विभूति योग. ईश्वरत्व is HIS नियमनशक्ति. And the  
+Yoga associated with such power of ruling is गुणविभूतियोग. And how can one see ज्ञानादियोग?  
+Because the sight he has now is non-material or divine and with that he can perceive ज्ञानादिगुणs  
+
+Page 14 of 89
+
+[[P15]] also. And Arjuna says later अनन्तवीर्यम् (11-19) – that he is seeing the form of Lord qualified by  
+वीर्य and such attributes.
+</details>

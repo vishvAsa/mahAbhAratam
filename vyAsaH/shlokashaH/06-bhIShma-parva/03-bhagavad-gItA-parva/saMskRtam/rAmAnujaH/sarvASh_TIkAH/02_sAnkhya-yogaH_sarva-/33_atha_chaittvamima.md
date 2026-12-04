@@ -40,3 +40,146 @@ If in delusion, you do not wage this war, which has started and which is the dut
 
 'If thou wouldst not engage in this righteous war, thou shouldst then be sacrificing thy duty and fame, incurring also sin.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P19]] Sloka 33 Because it is dharmayuddha it is niratishayasukha-saadhana was told in
+
+the previous sloka - यदृच्छया  
+चोपप  
+चोपपन्नं  
+स्वर्गद्वारमपावृतम्स्  
+वर्गद्वारमपावृतम्स्  
+वर्गद्वारमपावृतम् । सुखिन  
+: क्षत्रिया  
+: पाथ  
+पार्थ  
+लभन्ते  
+युद्धमीदृशम्  
+।.  
+
+Now if he does not engage in this war, what is the ill effect of it is being told in the next sloka. He would get papa is being told here. Page 19 of 57
+
+[[P20]] अथ  
+चेत्  
+त्वमिमं  
+धर्म्यं  
+सङ्ग्रा  
+सङ्ग्रामंमंमंमं न करिष्यसि  
+।  
+तत  
+: स्वधर्मंस्  
+वधर्मंस्  
+वधर्मं कीᳺत  
+च हित्वा  
+पापमवाप्स्यसि  
+॥ 33 ॥  
+अथ In spite of this इमं धर्म्यं सङ्ग्रामं त्वं न कारिष्यसि चेत् if you do not engage in  
+this dharma yuddha तत: for that reason स्वधर्मं कीᳺत च हित्वा having lost  
+kshyatriya dharma and fame पापं अवाप्स्यसि you will get paapa (accumulate  
+
+sin).
+
+अथ  
+क्षत्रियस्य  
+स्वधर्मभूतम्स्  
+वधर्मभूतम्स्  
+वधर्मभूतम् इमम्  
+आरब्धं  
+संग्रामं  
+मोहाद्  
+न करिष्यसि  
+चेत्  
+ततः  
+प्रारब्धस्य  
+धर्मस्याकरणात्  
+स्वधर्मफलंस्  
+वधर्मफलंस्  
+वधर्मफलं  
+निरतिशयसुखं  
+विजयेन  
+निरतिशयां  
+कीᳺत  
+च हित्वा  
+पापं  
+निरतिशयम्  
+अवाप्स्यसि  
+।।।।।।।। 33 ।।।।।।।।  
+
+In spite of this, if you do not engage in this war which is the
+
+ordained duty of a kshatriya and which has already started due to मोह  
+
+(wrong thinking or confusion), you will lose the unsurpassed
+
+enjoyments (निरतिशयसुख) due to not engaging in a war which has started  
+
+and also the unparalleled fame which comes from having won such a war
+
+and only get निरतिशय पाप – accumulate unlimited sin.  
+अथ  
+क्षत्रियस्य  
+स्वधर्मभूतम्स्  
+वधर्मभूतम्स्  
+वधर्मभूतम् – Because it is धर्म्य – धर्मादनपेतम् – in line with dharma, it  
+is the means for निरतिशय सुख – धर्म is one by which one gets boundless  
+
+happiness. Since this yuddha is such a dharma for a kshatriya, it is a means for getting unparalleled happiness.
+
+The word त्वम् is specifically addressing Arjuna because for a ब्राह्मण, not  
+doing war will not yied दु:ख as it is not ordained for his वर्ण while for  
+a kshatriya it is. Keeping this in mind, Bhashyakarar says क्षत्रियस्य  
+वधर्मभूतम्.  
+इमम्  
+आरब्धं  
+– इमम् means आरब्धम् – that which has already started. If it had  
+
+not started, it might have been ok but leaving a yuddha which has started is against svadharma.
+
+संग्रामं  
+मोहाद्  
+न करिष्यसि  
+चेत्  
+– मोहात् means having the भ्रम of अधर्म even in धर्म.  
+ततः  
+प्रारब्धस्य  
+धर्मस्याकरणात्  
+– Just not engaging in any war will not lead to प्रत्यवाय  
+(that which yields पाप) because in that case a kshatriya will have to  
+
+engage in war all the time. But leaving a war which has started will
+
+lead to पाप – that is clearly indicated by प्रारब्धं in bhashya. प्रत्यवाय is  
+ईश्वर-निग्रह-कारण. It will cause निग्रह and one gets पाप which leads to दु:ख.  
+पुण्य and पाप are Ishvara’s अनुग्रह-निग्रह-सङ्कल्पs. There are not पदार्थs. They are  
+ज्ञानविशेष. The fruits of such सङ्कल्प of ईश्वर, is सुख or दु:ख.  
+
+Page 20 of 57
+
+[[P21]] स्वधर्मफलंस्  
+वधर्मफलंस्  
+वधर्मफलं – ‘हित्वा स्वधर्मं’ – here धर्म shabda is telling धर्मफल the fruits gained  
+
+by doing what is ordained as duties in one’s station in life, so it is
+
+told as स्वधर्मफलम्. Else, it will lead to पुनरुक्ति which is दोष. If it is  
+just अनुवाद (re-statement) of the धर्म्यं told earlier, then it will not end  
+in अनिष्ट. So in order to show that there is also प्रत्यवाय if not done, it  
+
+is interpreted like this in bhashya.
+
+निरतिशयसुखं  
+विजयेन  
+निरतिशयां  
+कीᳺत  
+च हित्वा  
+पापं  
+निरतिशयम्  
+अवाप्स्यसि  
+– The निरतिशयपुरुषार्थ is of  
+two types – दृष्ट and अदृष्ट. What is दृष्ट seen here, is कीर्ति and what is अदृष्ट –  
+we do not see here but get the fruits in another birth – is धर्मफल. Both  
+are निरतिशय – कीर्ति and सुख. Not only you will lose these two but you will  
+also get पाप which will lead to निरतिशयदु:ख. पाप is अदृष्टप्रत्यवाय. There is  
+also दृष्टप्रत्यवाय is being told in the next sloka.
+</details>

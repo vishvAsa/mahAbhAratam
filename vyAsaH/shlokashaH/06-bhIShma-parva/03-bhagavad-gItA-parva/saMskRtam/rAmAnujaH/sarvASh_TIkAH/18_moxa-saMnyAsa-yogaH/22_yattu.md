@@ -54,3 +54,193 @@ After having thus classified the threefold division of knowledge relating to wor
 
 'But that (Knowledge) is called Tāmasa, which clings to one act as if it were all, without reason, without grasping the reality, and narrow.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P57]] Sloka 18.22 18.22
+
+यत्  
+यत् तुतुतुतु कृत्स्नवदेकस्मिन्कार्ये  
+कृत्स्नवदेकस्मिन्कार्ये  
+कृत्स्नवदेकस्मिन्कार्ये सक्तम  
+सक्तम  
+सक्तमहेहेहेहेतुकम्  
+तुकम्  
+तुकम् ।  
+अतत्त्वार्थवदल्पं  
+अतत्त्वार्थवदल्पं च तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम्  
+तत्तामसमुदाहृतम् ।।।।।।।। 22 ॥  
+22 ॥  
+तु But एकस्मिन् कार्ये in a lowly act कॄत्स्नवत् as though it is everything अहेतुकं सक्तम् got involved without  
+proper reason अतत्त्वार्थवत् is about unreal objects अल्पं has very meager fruits तत् such knowledge  
+तामसम् उदाहृतम् is said to be taamasa.  
+यत्  
+यत् तुतुतुतु – ज्ञानम्  
+ज्ञानम्  
+ज्ञानम्, एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् कार्ये  
+कार्ये  
+कार्ये - एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् कर्तव्ये  
+कर्तव्ये  
+कर्मणि  
+कर्मणि  
+कर्मणि प्रेतभूतगणाद्याराधनरूपे  
+प्रेतभूतगणाद्याराधनरूपे  
+प्रेतभूतगणाद्याराधनरूपे अत्यल्पफले  
+अत्यल्पफले  
+अत्यल्पफले कृत्स्नफलवत्  
+कृत्स्नफलवत्  
+कृत्स्नफलवत् सक्तम्  
+सक्तम्  
+सक्तम्,  
+अहेतुकं  
+अहेतुकं - वस्तुतः  
+वस्तुतः  
+वस्तुतः अकृत्स्नफलवत्तया  
+अकृत्स्नफलवत्तया  
+अकृत्स्नफलवत्तया तथाविधसङ्गहेतुरहितम्  
+तथाविधसङ्गहेतुरहितम्  
+तथाविधसङ्गहेतुरहितम्, , , , अतत्त्वार्थवत्  
+अतत्त्वार्थवत्  
+अतत्त्वार्थवत् - पूर्ववद्  
+पूर्ववद्  
+पूर्ववद् एव  
+एव  
+एव आत्मनि  
+आत्मनि  
+आत्मनि पृथक्त्वादियुक्ततया  
+पृथक्त्वादियुक्ततया  
+मिथ्याभूतार्थविषयम्  
+मिथ्याभूतार्थविषयम्, , , , अत्यल्पफलं  
+अत्यल्पफलं  
+अत्यल्पफलं च प्रेतभूताद्याराधन  
+प्रेतभूताद्याराधन  
+प्रेतभूताद्याराधन विषयत्वाद्  
+विषयत्वाद्  
+विषयत्वाद् अल्पं  
+अल्पं  
+अल्पं च, , , , तद्  
+तद्  
+तद् ज्ञानं  
+ज्ञानं  
+ज्ञानं तामसम्  
+तामसम्  
+तामसम् उदाहृतम्  
+उदाहृतम्  
+उदाहृतम् ।  
+यत्  
+यत् तुतुतुतु – ज्ञानम्  
+ज्ञानम्  
+ज्ञानम्, But that knowledge wh  
+
+But that knowledge wh But that knowledge which is attached to or clings to, ich is attached to or clings to,
+
+एकस्मिन्  
+एकस्मिन् कार्ये  
+कार्ये  
+कार्ये – एकस्मिन्  
+एकस्मिन्  
+एकस्मिन् कर्तव्ये  
+कर्तव्ये  
+कर्मणि  
+कर्मणि  
+कर्मणि one act that means, in one act that ought to be done,  
+
+one act that means, in one act that ought to be done,
+
+प्रेतभूतगणाद्याराधनरूपे  
+प्रेतभूतगणाद्याराधनरूपे अत्यल्पफले  
+अत्यल्पफले  
+अत्यल्पफले,- in one act which is of the form of worship of ghosts or evil spirits  
+
+in one act which is of the form of worship of ghosts or evil spirits etc and which yields etc and which yields very meager fruits, very meager fruits,
+
+कृत्स्नफलवत्  
+कृत्स्नफलवत् सक्तम्  
+सक्तम्  
+सक्तम् – it is deeply attached to such act as though it would give everything desired,  
+
+it is deeply attached to such act as though it would give everything desired,
+
+अहेतुकं  
+अहेतुकं - वस्तुतः  
+वस्तुतः  
+वस्तुतः अकृत्स्नफलवत्तया  
+अकृत्स्नफलवत्तया  
+अकृत्स्नफलवत्तया तथाविधसङ्गहेतुरहितम्  
+तथाविधसङ्गहेतुरहितम्  
+तथाविधसङ्गहेतुरहितम्, , , , - and such karma is without a cause  
+
+and such karma is without a cause and such karma is without a cause – that that means there is no reason to be att means there is no reason to be attached to it in the manner told due to it being incapable of ached to it in the manner told due to it being incapable of giving all fruits, Page 57 of 83
+
+[[P58]] अतत्त्वार्थवत्  
+अतत्त्वार्थवत् - पूर्ववद्  
+पूर्ववद्  
+पूर्ववद् एव  
+एव  
+एव आत्मनि  
+आत्मनि  
+आत्मनि पृथक्त्वादियुक्ततया  
+पृथक्त्वादियुक्ततया  
+पृथक्त्वादियुक्ततया – and as told earlier thinking that differences which  
+
+and as told earlier thinking that differences which are not present as existing in the Atman,
+
+मिथ्याभूतार्थविषयम्  
+मिथ्याभूतार्थविषयम्, , , , - an  
+
+an and so has false differences as its object, d so has false differences as its object,
+
+अत्यल्पफलं  
+अत्यल्पफलं च प्रेतभूताद्याराधन  
+प्रेतभूताद्याराधन  
+प्रेतभूताद्याराधन विषयत्वाद्  
+विषयत्वाद्  
+विषयत्वाद् अल्पं  
+अल्पं  
+अल्पं च, , , , - and yields very meager fruits that means as it  
+
+and yields very meager fruits that means as it involves worship of preta and bhutas,
+
+तद्  
+तद् ज्ञानं  
+ज्ञानं  
+ज्ञानं तामसम्  
+तामसम्  
+तामसम् उदाहृतम्  
+उदाहृतम्  
+उदाहृतम् – such knowledge is said to be taamasa.  
+
+such knowledge is said to be taamasa.
+
+Mula sloka has कार्ये सक्तम् – the word कार्य is not mere effect or that which is created but it is about  
+
+what ought to be done.
+
+यत् तु – ज्ञानम्, एकस्मिन् कार्ये - एकस्मिन् कर्तव्ये  
+कर्मणि प्रेतभूतगणाद्याराधनरूपे अत्यल्पफले कृत्स्नफलवत् सक्तम्,  
+एकस्मिन् कार्ये - the word एक is indicating the limitation or smallness in respect of meager fruits  
+
+attained. That is why such act is not worthy of association or getting attached to. As told earlier the cause of meager fruits is worship of deities who have limited powers.
+
+अहेतुकं - वस्तुतः अकृत्स्नफलवत्तया तथाविधसङ्गहेतुरहितम्, - The word वस्तुत: shows it can be seen that  
+
+such acts give meager fruits and not everything desired and hence there is no reason why one
+
+should associate with such karmas. There is another paatha as अहैतुकम् and even then the  
+
+meaning is same.
+
+पूर्ववदेव in bhashya means रजसवत् – just like raajasa jnaana told earlier.  
+It was told earlier सत्त्वात् सञ्जायते ज्ञानम् (14-17) – that means raajasa and taamasa are अज्ञानs  
+compared to saatvika. That was also told as अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् । एतत् ज्ञानमिति  
+प्रोक्तमज्ञानं यदतोऽन्यथा (13-11).  
+अतत्त्वार्थवत् - पूर्ववद् एव आत्मनि पृथक्त्वादियुक्ततया मिथ्याभूतार्थविषयम्, अत्यल्पफलं च प्रेतभूताद्याराधन विषयत्वाद्  
+अल्पं च, तद् ज्ञानं तामसम् उदाहृतम् ।  
+
+Sloka
+</details>

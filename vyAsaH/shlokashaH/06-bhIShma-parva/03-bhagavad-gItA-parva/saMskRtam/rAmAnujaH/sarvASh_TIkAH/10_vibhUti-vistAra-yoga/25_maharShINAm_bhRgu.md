@@ -102,3 +102,121 @@ Of immovables or mountains, I am the Himalaya.
 
 'Of Maharshis, I am Bhṛigu; of speech, the monosyllable (AUṀ); of sacrifices, I am the sacrifice of japa; of the stationaries, Himālaya.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P57]] Sloka 10.25
+
+महर्षीणां  
+महर्षीणां भृगुरहं  
+भृगुरहं  
+भृगुरहं गिरामस्म्येकमक्षरम्  
+गिरामस्म्येकमक्षरम्  
+गिरामस्म्येकमक्षरम् ।  
+यज्ञानां  
+यज्ञानां जपयज्ञोऽस्मि  
+जपयज्ञोऽस्मि  
+जपयज्ञोऽस्मि स्थावराणांस्  
+थावराणांस्  
+थावराणां हिमालयः  
+हिमालयः  
+हिमालयः ।।।।।।।। 25 ॥  
+25 ॥  
+महर्षीणां Among Maharshis भृगुरहं I am Bhrugu maharshi. गिराम् Among words एकम् अक्षरम् अस्मि I  
+am the Pranava which has one syllable. यज्ञानां जपयज्ञोऽस्मि Among Yajnas, I am the Japayajna. स्  
+थावराणां हिमालय: Among mountains I am the Himalaya.  
+महर्षीणां  
+महर्षीणां मरीच्यादीनां  
+मरीच्यादीनां  
+मरीच्यादीनां भृगुः  
+भृगुः  
+भृगुः अहम्  
+अहम्  
+अहम् । अर्थाभिधायिनः  
+अर्थाभिधायिनः  
+अर्थाभिधायिनः शब्दा  
+शब्दा  
+शब्दा गिरः  
+गिरः  
+गिरः, , , , तासाम्  
+तासाम्  
+तासाम् एकाक्षरं  
+एकाक्षरं  
+एकाक्षरं प्रणवः  
+प्रणवः  
+प्रणवः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । यज्ञानाम्  
+यज्ञानाम्  
+यज्ञानाम् उत्कृष्टो  
+उत्कृष्टो  
+जपयज्ञः  
+जपयज्ञः अस्मि  
+अस्मि  
+अस्मि । पर्वतमात्राणां  
+पर्वतमात्राणां  
+पर्वतमात्राणां हिमवान्  
+हिमवान्  
+हिमवान् अहम्  
+अहम्  
+अहम् ।  
+
+Among great seers such as Marichi and others, I am Bhrugu.
+
+Among great seers such as Marichi and others, I am Bhrugu. गिर  
+गिर  
+गिर: means sounds that are  
+
+: means sounds that are meaningful. Among such words I am Pranava which is a single meaningful. Among such words I am Pranava which is a single-lelelelettered word. Among sacrifices, ttered word. Among sacrifices, I am the Japayajna which is paramount. Among mountains without peaks, I am the Himalaya.
+
+महर्षीणां मरीच्यादीनां भृगुः अहम् – In the next sloka देवर्षीणाम् is told. In 37th, मुनीनाम् is told. So the  
+meaning of महर्षि here is commented as a specific group of seers and hence मरीच्यादीनाम् is the  
+
+bhashya.
+
+Page 57 of 77
+
+[[P58]] अर्थाभिधायिनः शब्दा गिरः, तासाम् एकाक्षरं प्रणवः अहम् अस्मि – Meaning of गिराम् is not mere sound.  
+Becaue such usage is not seen in respect of sound made by Ocean etc. That is told as घोष –  
+
+mere sound which does not having meaning. So it is not mere single letter among words and
+
+also because the category of letters is going to be addressed separately as अक्षराणामकारोस्मि.  
+And the usage of अक्षर in the sense of one word is found in ओमित्येकाक्षरं ब्रह्म (गी. 8-13). So it is  
+
+commented as Pranava. And the Pranava is paramount among meaningful words as it denotes
+
+the Supreme Object which is ParaBrahman. Shruti says यद्वेदादौ स्वर: प्रोक्त: वेदान्ते च प्रतिष्ठित: तस्य  
+प्रकृतिलीनस्य य: पर: स महेश्वर:. The pranava is the root of all words and अकार is the root of pranava.  
+Since अकार denotes Brahman, all words denote Brahman. So pranava has that utkarsha.  
+Chandogya says about the greatness of Omkaara – तद्यथा शङ्कुना सर्वाणिपर्णानि सन्तृण्णानि एवम्  
+ओङ्कारेण सर्वा वाक् सन्तृण्णा (छा.2-23-3) – just as all leaves are held together by their midribs, all  
+
+speech is held together by ‘OM’.
+
+यज्ञानाम् उत्कृष्टो जपयज्ञः अस्मि – The Japayajna is superior among all yajnas as told by manu,  
+विधियज्ञाज्जपयज्ञो विशिष्टो दशभिर्गुणै: (मनु. 2-85).  
+And Manu says, कुर्यात् घृतपशुं संख्येसङ्गे कुर्यात्पिष्टपशुं तथा । न त्वेव तु वृथा हन्तुं पशुमिच्छेत् कथंचन (मनु. 5-  
+37). In Bharata, पशुयज्ञै: कथं हिस्रै: मादृशो यष्टुमर्हति (म.भा.मो.175-34),  
+हिसात्मकैस्तु किं तस्य यज्ञै: कार्यं महात्मन: । प्रस्वापे च प्रबोधे च पूजितो येन केशव: ॥  
+
+All these pramanas say that Yajna performed without causing injury is the best form of Yajna.
+
+Though it is said in Veda that न वा उ वे तन्म्रियसे नरिष्यसि । देवान् इदेषि पथिभि: सुगेभि: यत्र यन्ति सुकृतो  
+नापि दुष्कृत: etc. So there is no प्रत्यवाय but the fruits gained are meager, short-lived and mixed  
+
+with grief only. While the Japayajna is for special category of seekers and it is most dear to
+
+Bhagavan and one can gain Liberation also through that. That is why sages like उपरिचरवसु  
+performed sacrifices with animals made of floor or पिष्टपशु. And the Japayajna is supreme  
+because it can lead one to meditation easily and is common to all आश्रमs unlike other sacrifices  
+which are allowed for specific आश्रमs only. Manu says, जप्येनैव तु संसिध्येत् ब्राह्मणो नात्र संशय: ।  
+कुर्यादन्यन्न वा कुर्यान्मैत्रो ब्राह्मण उच्यते (मनु. 2-17).  
+
+Page 58 of 77
+
+[[P59]] पर्वतमात्राणां हिमवान् अहम् – Himavan is well known as king among mountains and since वृक्षs are  
+going to be told and शिखरिs were already told, it is commented as पर्वतमात्राणाम्.
+</details>

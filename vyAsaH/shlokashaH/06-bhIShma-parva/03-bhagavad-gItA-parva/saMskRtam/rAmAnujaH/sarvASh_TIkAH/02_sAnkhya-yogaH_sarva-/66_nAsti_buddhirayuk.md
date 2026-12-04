@@ -106,3 +106,113 @@ Sri Krsna speaks again of the calamity that befalls one who does not practise th
 
 To the unconcentrated (a-yukta), there is no illumination, and to the un-illuminated, there can be no contemplation. To the uncontemplating, there is no tranquillity, and to the untranquil, where is bliss?'.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P22]] Sloka 66
+
+नास्ति  
+बुद्धिरयुक्तस्य  
+न चायुक्तस्य  
+भावना  
+।  
+न चाभावयत  
+: शान्ति  
+: अशान्तस्य  
+कुत  
+: सुखम्  
+॥ 66 ॥  
+अयुक्तस्य One who does not have his mind established in Paramatman बुद्धि:  
+नास्ति does not get knowledge of the Atman. अयुक्तस्य One who does not have  
+his mind established in Paramatman, भावना च न does not also have the  
+feeling of the Atman (आत्मभावना). अभावयत: For one who does not feel the  
+Atman शांति  
+न the deep desire in the sense objects does not subside.  
+अशान्तस्य One for whom the desire of sense objects has not subsided सुखं  
+कुत: how can abundant happiness come ?  
+मयि  
+संन्यस्तमनोरहितस्य  
+स्वयत्नेनस्  
+वयत्नेनस्  
+वयत्नेन इन्द्रियनियमने  
+प्रवृत्तस्य  
+कदाचिद्  
+अपि  
+विविक्तात्मनिषया  
+बुद्धिः  
+न सेत्स्यति  
+। अत  
+एव  
+तस्य  
+तद्भावना  
+च न संभवति  
+। विविक्तात्मानम्  
+अभावयतो  
+विषयस्पृहाशान्तिः  
+न भवति  
+। अशान्तस्य  
+विषयस्पृहायुक्तस्य  
+कुतो  
+नित्यनिरतिशय  
+-सुखप्राप्तिः  
+।  
+
+Not having a mind which is established in ME and trying to win over
+
+the senses by own efforts, for such a one the बुद्धि of शुद्धात्मविषय who is  
+distinct from प्रकृति will never arise. So for such a person even thinking  
+
+about the nature of such Atman does not happen. For one who is not meditating on such Atman, the desire in sense objects will not subside. How can one who is having such desire in sense objects even get eternal unparalleled happiness?
+
+Page 22 of 33
+
+[[P23]] मयि  
+संन्यस्तमनोरहितस्य  
+स्वयत्नेनस्  
+वयत्नेनस्  
+वयत्नेन इन्द्रियनियमने  
+प्रवृत्तस्य  
+कदाचिद्  
+अपि  
+विविक्तात्मनिषया  
+बुद्धिः  
+न सेत्स्यति  
+।  
+One who is not following what was told in ‘युक्त आसीत मत्पर:’ is here  
+mentioned as अयुक्तस्य and this is made clear in Bhashya as ‘मयि  
+सन्यस्तमनोरहितस्य’.  
+What was told in यततो  
+पि कौन्तेय … इन्द्रियाणि प्रमाथीनि’ is again reminded here  
+is told in Bhashya – ‘स्वयत्नेन इन्द्रियनियमने प्रवृत्तस्य’.  
+What is told in mula sloka as ‘नास्ति’ is explained in Bhashya as  
+‘कदाचिदपि’ meaning that even after a long long time also it is not  
+
+possible to attain.
+
+अत  
+एव  
+तस्य  
+तद्भावना  
+च न संभवति  
+। न चायुक्तस्य भावना – This is told in Bhashya as अत  
+एव. Means अयुक्तत्वादेव. Not being able to attain आत्मभावना is because the  
+भावनान्तराs towards other objects is not eliminated.  
+विविक्तात्मानम्  
+अभावयतो  
+विषयस्पृहाशान्तिः  
+न भवति  
+। अशान्तस्य  
+विषयस्पृहायुक्तस्य  
+कुतो  
+नित्यनिरतिशय  
+-सुखप्राप्तिः  
+– The word शान्ति: in Mula sloka is explained as ‘विषयस्पृहाशान्ति:’. This is  
+inline with ‘रसोप्यस्य परं दृष्ट्वा’ (2-50) and ‘सुखेषु विगतस्पृह:’ (2-56) etc.  
+For one who is अशान्त the enjoyments of स्वर्ग etc can happen. But this  
+प्रकरण is about अमृतत्व and so the word सुख is commented as नित्यनिरतिशय  
+सुखप्राप्ति:.  
+Here the accessories of योग such as प्रत्याहार, धारणा and ध्यान are indicated.  
+In नास्ति बुद्धिरयुक्तस्य the प्रत्याहार which is withdrawing the mind from sense  
+objects is indicated. In न चायुक्तस्य – The accessory धारणा is indicated.  
+नचाभावयत: indicates ध्यान.
+</details>

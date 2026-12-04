@@ -101,3 +101,306 @@ O Savyasacin! The root 'Sac' means 'fastening'. A 'savyasacin' is one who is cap
 
 ‘Therefore do thou arise, win renown, and by vanquishing thy foes, enjoy the prosperous kingdom. Already have these, by Myself, been slain; and (thou) Savya-sāchin!^1 be but the instrument.’^2
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P51]] Sloka 11.33
+
+तस्मा  
+तस्मात्त्वमुत्तिष्ठ  
+त्त्वमुत्तिष्ठ  
+त्त्वमुत्तिष्ठ यशो  
+यशो  
+यशो लभस्व  
+लभस्व  
+लभस्व जित्वा  
+जित्वा  
+जित्वा शत्रून्भुङ्क्ष्व  
+शत्रून्भुङ्क्ष्व  
+शत्रून्भुङ्क्ष्व राज्यं  
+राज्यं  
+राज्यं समृद्धम्  
+समृद्धम्  
+समृद्धम् ।  
+मयैवैते  
+मयैवैते निहताः  
+निहताः  
+निहताः पूर्वमेव  
+पूर्वमेव  
+पूर्वमेव निमित्तमात्रं  
+निमित्तमात्रं  
+निमित्तमात्रं भव  
+भव  
+भव सव्य  
+साचिन्  
+सव्य  
+साचिन् ।।।।।।।। 33 ॥  
+33 ॥  
+तस्मात् For that reason, त्वम् उत्तिष्ठ you get up. शत्रून् जित्वा यश: लभस्व Havingyou’re your enemies,  
+attain fame. समृद्धं राज्यम्ं भुङ्क्ष्व Enjoy the prosperous kingdom. एते All these पूर्वमेव मयैव निहता:  
+have been already killed by me. सव्य  
+साचिन् Hey Arjuna who is savyasaachi, निमित्तमात्रं भव you  
+
+become merely an instrument.
+
+तस्मात्  
+तस्मात् त्वम्  
+त्वम्  
+त्वम् तान्  
+तान्  
+तान् प्रति  
+प्रति  
+प्रति यद्धाय  
+यद्धाय  
+यद्धाय उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ, , , , तान्  
+तान्  
+तान् शत्रून्  
+शत्रून्  
+शत्रून् जित्वा  
+जित्वा  
+जित्वा यशो  
+यशो  
+यशो लभस्व  
+लभस्व  
+लभस्व, , , , धर्म्यं  
+धर्म्यं  
+धर्म्यं राज्यं  
+राज्यं  
+राज्यं च समृद्धं  
+समृद्धं  
+समृद्धं भुङ्क्ष्व  
+भुङ्क्ष्व  
+भुङ्क्ष्व । मया  
+मया  
+मया एव  
+एव  
+एव एते  
+एते  
+कृतापराधाः  
+कृतापराधाः पूर्वम्  
+पूर्वम्  
+पूर्वम् एव  
+एव  
+एव निहताः  
+निहताः  
+निहताः - हनने  
+हनने  
+हनने विनियुक्ताः  
+विनियुक्ताः  
+विनियुक्ताः, , , , त्वं  
+त्वं  
+त्वं तुतुतुतु तेषां  
+तेषां  
+तेषां हनने  
+हनने  
+हनने निमित्तमात्रं  
+निमित्तमात्रं  
+निमित्तमात्रं भव  
+भव  
+भव; ; ; ; मया  
+मया  
+मया हन्यमानानां  
+हन्यमानानां  
+हन्यमानानां शस्त्रादिस्थानीयो  
+शस्त्रादिस्थानीयो  
+भव  
+भव । सव्य  
+साचिन्  
+सव्य  
+साचिन्; '; '; '; 'षच  
+षच  
+षच समवाये  
+समवाये  
+समवाये'('('('(धा  
+धा  
+धा. पा  
+पा  
+पा. 1-1-22)  
+
+22)
+
+22) सव्ये  
+न  
+सव्ये  
+न शरसचनशीलः  
+शरसचनशीलः  
+शरसचनशीलः सव्य  
+साची  
+सव्य  
+साची, , , , सव्ये  
+न  
+सव्ये  
+न अपि  
+अपि  
+अपि करेण  
+करेण  
+करेण शरसमवायकरः  
+शरसमवायकरः  
+शरसमवायकरः, , , ,  
+करद्वयेन  
+करद्वयेन योद्धुं  
+योद्धुं  
+योद्धुं समर्थ  
+समर्थ  
+समर्थ इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+तस्मात्  
+तस्मात् त्वम्  
+त्वम्  
+त्वम् तान्  
+तान्  
+तान् प्रति  
+प्रति  
+प्रति यद्धाय  
+यद्धाय  
+यद्धाय उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ – उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ means get up for war against your enemies,  
+
+means get up for war against your enemies,
+
+means get up for war against your enemies, तान्  
+तान्  
+तान् शत्रून्  
+शत्रून्  
+शत्रून् जित्वा  
+जित्वा  
+यशो  
+यशो लभस्व  
+लभस्व  
+लभस्व – having won over the enemies, attain fame.  
+
+having won over the enemies, attain fame.
+
+धर्म्यं  
+धर्म्यं राज्यं  
+राज्यं  
+राज्यं च समृद्धं  
+समृद्धं  
+समृद्धं भुङ्क्ष्व  
+भुङ्क्ष्व  
+भुङ्क्ष्व – Enjoy the righteous kingdom as much as you want.  
+
+Enjoy the righteous kingdom as much as you want.
+
+मया  
+मया एव  
+एव  
+एव एते  
+एते  
+एते कृतापराधाः  
+कृतापराधाः  
+कृतापराधाः पूर्वम्  
+पूर्वम्  
+पूर्वम् एव  
+एव  
+एव निहताः  
+निहताः  
+निहताः - हनने  
+हनने  
+हनने विनियुक्ताः  
+विनियुक्ताः  
+विनियुक्ताः, , , , - All these who have sinned have already  
+
+All these who have sinned have already been killed by me been killed by me – means have been ordered for destruction. means have been ordered for destruction.
+
+त्वं  
+त्वं तुतुतुतु तेषां  
+तेषां  
+तेषां हनने  
+हनने  
+हनने निमित्तमात्रं  
+निमित्तमात्रं  
+निमित्तमात्रं भव  
+भव  
+भव; ; ; ; - You become mere instrument in their killing.  
+
+You become mere instrument in their killing.
+
+मया  
+मया हन्यमानानां  
+हन्यमानानां  
+हन्यमानानां शस्त्रादिस्थानीयो  
+शस्त्रादिस्थानीयो  
+शस्त्रादिस्थानीयो भव  
+भव  
+भव – means for all those who are going to be destroyed, you take  
+
+means for all those who are going to be destroyed, you take the place of a weapon.
+
+सव्य  
+साचिन्  
+साचिन्; '; '; '; 'षच  
+षच  
+षच समवाये  
+समवाये  
+समवाये'('('('(धा  
+धा  
+धा. पा  
+पा  
+पा. 1-1.22)  
+
+22)
+
+22) सव्ये  
+न  
+सव्ये  
+न शरसचनशीलः  
+शरसचनशीलः  
+शरसचनशीलः सव्य  
+साची  
+सव्य  
+साची, , , , सव्ये  
+नव्येनव्येनव्येन अपि  
+अपि  
+अपि करेण  
+करेण  
+करेण शरसमवायकरः  
+शरसमवायकरः  
+शरसमवायकरः, , , ,  
+करद्वयेन  
+करद्वयेन योद्धुं  
+योद्धुं  
+योद्धुं समर्थ  
+समर्थ  
+समर्थ इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Hey Arjuna who is well known as Savyasachin. The root  
+
+Hey Arjuna who is well known as Savyasachin. The root
+
+Hey Arjuna who is well known as Savyasachin. The root षच  
+षच  
+षच has the  
+
+has the meaning of enjoining. Savya means left. One who can mount and shoot an arrow even with his Page 51 of 89 [[P52]] left hand is savyasachin. That means left hand is savyasachin. That means one who is capable of waging war using bow and arrow one who is capable of waging war using bow and arrow even with left hand.
+
+Here Arjuna may ask a question – if they cannot live even without my effort, whay are you motivating me to engage in that war? The answer is given here. I am making you, who is my dear devotee, to engage in this war so that you can win the war and attain fame, kingdom etc.
+
+Bhashya कृतापराधा: shows that Bhagavan does not have any defect of the nature of partialty or  
+cruelty – वैषम्य or नैर्घृण्य. Because they have sinned, they are being punished.  
+पूर्वमेव निहता: - Is this not against what is प्रत्यक्ष? Seen directly by Arjuna? If they have already  
+been killed, निमित्तमात्रं भव would not be appropriate. So bhashya explains this as हनने विन्युक्ता: -  
+
+Paramatman has willed that they be destroyed.
+
+निमित्तमात्रम् – Shows that Arjuna by himself cannot do killing etc. The word मात्रम् limits प्राधान्य for  
+Arjuna. शस्त्रादिस्थानीयो भव – It is not the weapon such as arrow, itself that kills but the warrior who  
+uses it to kill. This indicates that प्राधान्य is to the warrior who uses the weapon and not the  
+
+weapon itself.
+
+सव्य  
+साचिन् – This shows Arjuna has the extraordinary capability to wage this war. He can shoot  
+
+the arrow even with left hand.
+
+It also means that Bhagavan has graced him with such capability in order to use Arjuna in the
+
+act of भूभारावतरण.
+</details>

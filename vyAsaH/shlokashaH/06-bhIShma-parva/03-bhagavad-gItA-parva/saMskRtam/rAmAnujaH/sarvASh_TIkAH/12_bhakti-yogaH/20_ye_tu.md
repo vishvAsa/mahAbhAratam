@@ -91,3 +91,177 @@ such devotees are exceedingly dear to Me.
 
 ‘Whoso, in fervid faith, with Me as Hope, devote themselves to this Holy Blissful Way, as set forth (above) are Bhaktas exceedingly dear to Me.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P39]] Sloka 12.20
+
+अस्मादात्मनिष्ठात्  
+अस्मादात्मनिष्ठात् भक्तियोगनिष्ठस्  
+य  
+भक्तियोगनिष्ठस्  
+य श्रैष्ठ्यं  
+श्रैष्ठ्यं  
+श्रैष्ठ्यं प्रतिपादयन्  
+प्रतिपादयन्  
+प्रतिपादयन् यथोपक्रमम्  
+यथोपक्रमम्  
+यथोपक्रमम् उपसंहरति  
+उपसंहरति  
+उपसंहरति –  
+
+Now establishing Now establishing the fact that a Bhaktiyoganishtha is superior to this Atmanishtha, the teaching the fact that a Bhaktiyoganishtha is superior to this Atmanishtha, the teaching of this chapter is concluded in accordance with what was told in the beginning.
+
+In the beginning of this chapter it was told that a भक्तियोगनिष्ठ is superior to अक्षरनिष्ठ. And for one  
+
+who is incapable of performing Bhaktiyoga, Aksharayoga is the means leading to Bhakti finally.
+
+And the qualities or आत्मगुणs to be inculcated by such a karmanishtha were taught. Now the  
+
+answer to the question asked at the beginning is being told.
+
+यथोपक्रमम् – Bhashya indicates that the teaching in this last sloka is the same as what was told in  
+मय्यावेश्य मनो ये माम् (12-2).  
+येयेयेये तुतुतुतु धर्म्यामृतमिदं  
+धर्म्यामृतमिदं  
+धर्म्यामृतमिदं यथोक्तम्  
+यथोक्तम्  
+यथोक्तम् पर्युपासते  
+पर्युपासते  
+पर्युपासते ।  
+श्रद्दधाना  
+श्रद्दधाना मत्परमा  
+मत्परमा  
+मत्परमा भक्तास्तेऽतीव  
+भक्तास्तेऽतीव  
+भक्तास्तेऽतीव मेमेमेमे प्रियाः  
+प्रियाः  
+प्रियाः ।।।।।।।। 20 ॥  
+20 ॥  
+ये तु But those who इदं धर्म्यामृतम् this Bhaktiyoga which is Dharma and is like nectar यथोक्तं in the  
+way taught here श्रद्दधाना: having faith मत्परमा: पर्युपासते meditate having ME only as the ultimate  
+goal to be attained ते भक्ता: such bhaktiyoganishthas मे अतीव प्रिया: are most dear to ME.  
+धर्म्यं  
+धर्म्यं च अमृतं  
+अमृतं  
+अमृतं च इति  
+इति  
+इति धर्म्यामृतं  
+धर्म्यामृतं  
+धर्म्यामृतं, येयेयेये तुतुतुतु प्राप्यसमं  
+प्राप्यसमं  
+प्राप्यसमं प्रापकं  
+प्रापकं  
+प्रापकं भक्तियोगं  
+भक्तियोगं  
+भक्तियोगं, यथोक्तं  
+यथोक्तं  
+यथोक्तं 'मय्यावेश्य  
+मय्यावेश्य  
+मय्यावेश्य मनो  
+मनो  
+मनो येयेयेये माम्  
+माम्  
+माम्' (12  
+
+' (12 ' (12-2)
+
+2)
+
+2) इत्यादिना  
+इत्यादिना  
+उक्तेन  
+उक्तेन प्रकारेण  
+प्रकारेण  
+प्रकारेण उपासते  
+उपासते  
+उपासते । तेतेतेते भक्ता  
+भक्ता  
+भक्ता अतितरां  
+अतितरां  
+अतितरां मेमेमेमे प्रियाः  
+प्रियाः  
+प्रियाः ।  
+धर्म्यं  
+धर्म्यं च अमृतं  
+अमृतं  
+अमृतं च इति  
+इति  
+इति धर्म्यामृतं  
+धर्म्यामृतं  
+धर्म्यामृतं, , , , येयेयेये तुतुतुतु प्राप्यसमं  
+प्राप्यसमं  
+प्राप्यसमं प्रापकं  
+प्रापकं  
+प्रापकं भक्तियोगं  
+भक्तियोगं  
+भक्तियोगं, , , , यथोक्तं  
+यथोक्तं  
+यथोक्तं 'मय्यावेश्य  
+मय्यावेश्य  
+मय्यावेश्य मनो  
+मनो  
+मनो येयेयेये माम्  
+माम्  
+माम्' (12  
+
+' (12 ' (12-2)
+
+2)
+
+2) इत्यादिना  
+इत्यादिना  
+उक्तेन  
+उक्तेन प्रकारेण  
+प्रकारेण  
+प्रकारेण उपासते  
+उपासते  
+उपासते । । । । तेतेतेते भक्ता  
+भक्ता  
+भक्ता अतितरां  
+अतितरां  
+अतितरां मेमेमेमे प्रियाः  
+प्रियाः  
+प्रियाः ।  
+धर्म्यामृत  
+धर्म्यामृत means it has Dharma and is also like nectar. Those who meditate treating the means  
+
+means it has Dharma and is also like nectar. Those who meditate treating the means that is Bhaktiyoga as equal to the goal as tau that is Bhaktiyoga as equal to the goal as taught in ‘those who fixing their mind in ME’, such ght in ‘those who fixing their mind in ME’, such devotees are utmost dear to ME.
+
+Page 39 of 40
+
+[[P40]] What was told as नित्ययुक्ता: in the second sloka is meant by मत्परमा: here. What was told as  
+श्रद्धया परयोपेता: is told as श्रद्दधाना: here. What was told as ते मे युक्ततमा मता: is told as भक्तास्ते अतीव मे  
+प्रिया:. So the teaching in the beginning उपक्रम is concluded here in उपसंहार.  
+ये तु – The word तु indicates the अधिकारि told here is different from the one addressed in previous  
+
+slokas. By this sloka the main teaching of the middle six-chapters which is Bhaktiyoga is concluded.
+
+धर्म्यामृतम् – By the word धर्म it is said that Bhaktiyoga is a साधन or means. By अमृत it is meant that  
+being the means to अमृतत्व, it is most enjoyable like अमृत which is the goal itself. That is told in  
+bhashya as प्राप्यसमम्.  
+यथोक्तम् – This is not referring to Karmayoga which was addressed in previous slokas. To  
+indicate that bhashya mentions मय्यावेश्य मनो ये माम् which is about Bhaktiyogi. And such  
+Bhaktiyogis are told as ते भक्ता: here to differentiate from others who also have Bhakti. Towards  
+Karmanishthas Bhagavan has प्रियत्व and उदारत्व while with respect to Bhaktiyoganishtha he says  
+ज्ञानी त्वात्मैव मे मतम्, so sloka says अतीव मे प्रिया: and explained as अतितरां मम प्रिया:.  
+ॐतत्सदिति  
+ॐतत्सदिति श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु उपनिषत्सु  
+उपनिषत्सु  
+उपनिषत्सु ब्रह्मविद्यायांब्र  
+ह्मविद्यायांब्र  
+ह्मविद्यायां योगशास्त्रे  
+योगशास्त्रे  
+योगशास्त्रे श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे भक्तियोगो  
+भक्तियोगो  
+भक्तियोगो नाम  
+नाम  
+नाम द्वादशोऽध्यायः  
+द्वादशोऽध्यायः  
+
+Page 40 of 40
+</details>

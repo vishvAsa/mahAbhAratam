@@ -83,3 +83,211 @@ Be being a Yogin, viz., a Jnanin, he reaches the supreme, primal abode which is 
 
 'Whatever fruit is declared for Vedas, Sacrifices, Austerities and Gifts, the yogī transcends all by knowing this; and reaches the state, supreme and primal.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P54]] Sloka 8.28 8.28
+
+अथ  
+अथ अध्यायद्वयोदित  
+अध्यायद्वयोदित  
+अध्यायद्वयोदित शास्त्रार्थवेदन  
+शास्त्रार्थवेदन  
+शास्त्रार्थवेदन फलम्  
+फलम्  
+फलम् आह  
+आह  
+आह -  
+
+Then the benefit of
+
+Then the benefit of शास्त्रार्थवेदन  
+शास्त्रार्थवेदन  
+शास्त्रार्थवेदन or knowing the meaning of the Shastr  
+
+or knowing the meaning of the Shastr or knowing the meaning of the Shastra taught in the two chapters a taught in the two chapters (seventh and the eighth) is told.
+
+Page 54 of 57
+
+[[P55]] वेदेषु  
+वेदेषु यज्ञेषु  
+यज्ञेषु  
+यज्ञेषु तपःसु  
+तपःसु  
+तपःसु चैव  
+चैव  
+चैव दाने  
+दाने  
+दानेच यत्पुण्यफलं  
+यत्पुण्यफलं  
+यत्पुण्यफलं प्रदिष्टम्  
+प्रदिष्टम्  
+प्रदिष्टम् ।  
+अत्येति  
+अत्येति तत्सर्वमिदं  
+तत्सर्वमिदं  
+तत्सर्वमिदं विदित्वा  
+विदित्वा  
+विदित्वा योगी  
+योगी  
+योगी परं  
+परं  
+परं स्थानमुपैतिस्  
+थानमुपैतिस्  
+थानमुपैति चाद्यम्  
+चाद्यम्  
+चाद्यम् ।।।।।।।। 28 ॥  
+28 ॥  
+वेदेषु In the Vedas, यज्ञेषु in sacrifices, तपस्सु for penances, दानेषु for donations, च यत् पुण्यफलं प्रदिष्टं  
+whatever virtuous benefits or fruits are told in shastras, तत्सर्वम् all those इदं विदित्वा अत्येति one  
+exceeds or transcends having known this. योगी Being a Jnani आद्यं eternal परं स्थानम् उपैति and  
+
+most exalted supreme abode he attains.
+
+ऋग्यजुः  
+ऋग्यजुः सामाथर्वरूप  
+सामाथर्वरूप  
+सामाथर्वरूप वेदाभ्यास  
+वेदाभ्यास  
+वेदाभ्यास-यज्ञतपोदान  
+यज्ञतपोदान  
+यज्ञतपोदान प्रभृतिषु  
+प्रभृतिषु  
+प्रभृतिषु सर्वेषु  
+सर्वेषु  
+सर्वेषु पुण्येषु  
+पुण्येषु  
+पुण्येषु यत्  
+यत्  
+यत् फलं  
+फलं  
+फलं निर्दिष्टम्  
+निर्दिष्टम्  
+निर्दिष्टम्, इदम्  
+इदम्  
+इदम् अध्यायद्वयोदितं  
+अध्यायद्वयोदितं  
+भगवन्माहात्म्यं  
+भगवन्माहात्म्यं विदित्वा  
+विदित्वा  
+विदित्वा, तत्  
+तत्  
+तत् सर्वम्  
+सर्वम्  
+सर्वम् अत्येति  
+अत्येति  
+अत्येति - एतद्वेदनसुखातिरेकेण  
+एतद्वेदनसुखातिरेकेण  
+एतद्वेदनसुखातिरेकेण तत्  
+तत्  
+तत् सर्वं  
+सर्वं  
+सर्वं तृणवत्  
+तृणवत्  
+तृणवत् मन्यते  
+मन्यते  
+मन्यते । योगी  
+योगी  
+योगी ज्ञानी  
+ज्ञानी  
+ज्ञानी च भूत्वा  
+भूत्वा  
+ज्ञानि  
+ज्ञानिनः  
+नः  
+नः प्राप्यम्  
+प्राप्यम्  
+प्राप्यम् परम्  
+परम्  
+परम् आद्यं  
+आद्यं  
+आद्यं स्थानम्स्  
+थानम्स्  
+थानम् उपैति  
+उपैति  
+उपैति ।  
+
+Whatever fruits are told for those who study the Vedas existing in four forms such as RgVeda, Yajurveda, Saama veda, Atharvaveda, for those who perform sacrifices, penance, donation and such entire set of meritoriou such entire set of meritorious deeds, having known the greatness of Bhagavan as told in these s deeds, having known the greatness of Bhagavan as told in these two chapters, one would
+
+two chapters, one would तत्सर्वम्  
+तत्सर्वम्  
+तत्सर्वम् अत्येति  
+अत्येति  
+अत्येति means due to the unparalleled joy which ensues form  
+
+means due to the unparalleled joy which ensues form knowing this, he treats everything else as negligible and equal to grass.
+
+knowing this, he treats everything else as negligible and equal to grass. योगी  
+योगी  
+योगी means becoming a  
+
+means becoming a
+
+ज्ञा  
+ज्ञानि  
+नि  
+नि, he attains the abode which is  
+
+, he attains the abode which is , he attains the abode which is beginningless beginningless beginningless and most supreme and which is attainable by and most supreme and which is attainable by a Jnani.
+
+ऋग्यजुः सामाथर्वरूप वेदाभ्यास-यज्ञतपोदान प्रभृतिषु सर्वेषु पुण्येषु यत् फलं निर्दिष्टम्, इदम् - The word वेदेषु  
+indicates that just like sacrifies (यज्ञ and others), even वेदाभ्यास yields benefits. It is well known  
+from shrutis that वेदाभ्यास leads to destruction of calamities etc. In Ashvamedha prashna it is  
+said यं यं क्रतुमधीते तेनतेनास्येष्टं भवति.  
+दाने च – The word च in mula indicates anything else which is not specifically mentioned here and  
+so bhashya is दानप्रभ्रृतिषु.  
+अध्यायद्वयोदितं भगवन्माहात्म्यं विदित्वा, तत् सर्वम् अत्येति - एतद्वेदनसुखातिरेकेण तत् सर्वं तृणवत् मन्यते – Starting  
+
+with the seventh chapter the greatness of Bhagavan is told. Because other aspects are Page 55 of 57 [[P56]] associated with that, everything in these two chapters talk of the greatness of Bhagavan only.
+
+So that is indicated in Bhashya अध्यायद्वयोदितं भगवन्माहात्म्यं.  
+Meaning of अत्येति तत् सर्वम् is very significant here – It cannot be the direct benefit of योगानुष्ठान  
+because that is told as परं स्थानमुपैति. It is not increased पुण्यफलप्राप्ति because that is told as the  
+benefit of वेदाभ्यास etc and it is something beyond that, it is not mere getting rid of संसार because  
+the पुण्यफल may indicates both पुण्य and पाप as they both are बन्धकs. So considering all these it  
+implies here the विरक्ति which comes from such knowledge of discrimination between the Yoga  
+
+told here and everything else such as Vedabhyaasa and so on and that is losing complete
+
+interest in all benefits other than attaining liberation. So Bhashya is सुखातिरेकेण – due to the  
+
+incomparable joy that ensues by realizing the greatness of Bhagavan taught in these two chapters everything else is treated as negligible as a blade of grass.
+
+There is also सम्प्रदाय to do पारायणम् of these two chapters daily.  
+योगी ज्ञानी च भूत्वा ज्ञानिनः प्राप्यम् परम् आद्यं स्थानम् उपैति – Knowing the greatness of Paramatman  
+leads to attainment of परंस्थानम् through the specific knowledge taught earlier and so the word  
+योगी is commented as ज्ञानी च भूत्वा.  
+The benefits of वेदाभ्यास and others are also good only but are not eternal. One realizes that  
+those fruits are impermanent and then becomes steadfast in भक्तियोग. So the benefit thus  
+
+obtained is eternal is the bhaava.
+
+The meaning of परं in परं स्थानम् is देशकालयोगादिभि: परत्वम् – hence it means परमपद – वैकुण्ठ as per  
+pramanas – आदित्यवर्णं तमस: परस्तात् (श्वे.3-8), तदक्षरे परमे व्य  
+ोमन् (नारायण), दिव्यं  
+स्थानमजरं चाप्रमेयम्  
+(भा.मो. 5-32), एते वै निरया: तात स्थानस्य परमात्मन: (भा.मो. 198-6). Meaning of आद्यम् is given as अनादि  
+
+– beginningless.
+
+Chapter Chapter 8.0 8.0 8.0 concluded concluded Page 56 of 57
+
+[[P57]] ॐतत्सदिति  
+ॐतत्सदिति श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु उपनिषत्सु  
+उपनिषत्सु  
+उपनिषत्सु ब्रह्मविद्यायांब्र  
+ह्मविद्यायांब्र  
+ह्मविद्यायां योगशास्त्रे  
+योगशास्त्रे  
+योगशास्त्रे श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे अक्षरपरब्रह्मयोगो  
+अक्षरपरब्रह्मयोगो  
+अक्षरपरब्रह्मयोगो नाम  
+नाम  
+अष्टमोऽध्यायः  
+
+Page 57 of 57
+</details>

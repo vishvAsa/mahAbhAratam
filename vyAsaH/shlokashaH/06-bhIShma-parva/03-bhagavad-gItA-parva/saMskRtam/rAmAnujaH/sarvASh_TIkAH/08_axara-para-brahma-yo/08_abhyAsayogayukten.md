@@ -82,3 +82,228 @@ Yoga is the meditation practised day by day at the time of Yoga practice in the 
 
 'With mind, unwandering elsewhere, and inured to meditation, Pārtha!footnote{See note 7, p 15.} one, by fervid recollection, goeth to Parama-purusha,footnote{See note 4, p 21.}-Divine.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P16]] Sloka 8.8 8.8
+
+एवं  
+एवं सामान्येन  
+सामान्येन  
+सामान्येन स्वप्राप्यावाप्तिःस्  
+वप्राप्यावाप्तिःस्  
+वप्राप्यावाप्तिः अन्तिमप्रत्ययाधीना  
+अन्तिमप्रत्ययाधीना  
+अन्तिमप्रत्ययाधीना इति  
+इति  
+इति उक्त्वा  
+उक्त्वा  
+उक्त्वा तदर्थं  
+तदर्थं  
+तदर्थं त्रयाणाम्त्र  
+याणाम्त्र  
+याणाम् उपासनप्रकारभेदं  
+उपासनप्रकारभेदं  
+उपासनप्रकारभेदं वक्तु  
+वक्तु  
+वक्तुम्म्म्म् उपक्रमते  
+उपक्रमते  
+उपक्रमते । तत्रतत्रतत्रतत्र  
+ऐश्वर्यार्थिनाम्  
+ऐश्वर्यार्थिनाम् उपासनप्रकारं  
+उपासनप्रकारं  
+उपासनप्रकारं यथोपासनम्  
+यथोपासनम्  
+यथोपासनम् अन्तिमप्रत्ययप्रकारं  
+अन्तिमप्रत्ययप्रकारं  
+अन्तिमप्रत्ययप्रकारं च आह  
+आह  
+आह –  
+
+Thus having generally taught that one’s attainment is in accordance with their
+
+Thus having generally taught that one’s attainment is in accordance with their अन्तिम  
+अन्तिम  
+अन्तिम स्मृतिस्  
+मृतिस्  
+मृति, the  
+
+, the differences in the
+
+differences in the उपासनाप्रकार  
+उपासनाप्रकार  
+उपासनाप्रकार that is to be adopted by the three cate  
+
+that is to be adopted by the three cate that is to be adopted by the three categories of seekers and the gories of seekers and the mode o mode of their f their f their contemplation contemplation contemplation at the time of death in order to attain their respective desired goals at the time of death in order to attain their respective desired goals is told now.
+
+अभ्यासयोगयुक्तेन  
+अभ्यासयोगयुक्तेन चेतसा  
+चेतसा  
+चेतसा नान्यगामिना  
+नान्यगामिना  
+नान्यगामिना ।  
+परमं  
+परमं पुरुषं  
+पुरुषं  
+पुरुषं दिव्यं  
+दिव्यं  
+याति  
+याति पार्थानुचिन्तयन्  
+पार्थानुचिन्तयन्  
+पार्थानुचिन्तयन् ।।।।।।।। 8 ॥  
+8 ॥  
+पार्थ Hey Arjuna, अब्भ्यास योग युक्तेन with the aspects of dhyaana and upasane नान्यगामिना चेतसा  
+with the mind which does not think of anything else परमं पुरुषं दिव्य  
+म् अनु चिन्तयन् thinking of the  
+divine parama purusha at the last moment याति he attains ME.  
+अहरहः  
+अहरहः अभ्यासयोगाभ्यां  
+अभ्यासयोगाभ्यां  
+अभ्यासयोगाभ्यां युक्ततया  
+युक्ततया  
+युक्ततया नान्यगामिना  
+नान्यगामिना  
+नान्यगामिना चेतसा  
+चेतसा  
+चेतसा अन्तकाले  
+अन्तकाले  
+अन्तकाले परमं  
+परमं  
+परमं पुरुषं  
+पुरुषं  
+पुरुषं दिव्यं  
+दिव्यं  
+मां  
+मां  
+मां वक्ष्यमाणप्रकारं  
+वक्ष्यमाणप्रकारं  
+वक्ष्यमाणप्रकारं चिन्तयन्  
+चिन्तयन्  
+चिन्तयन् माम्  
+माम्  
+एव  
+एव याति  
+याति  
+याति आदिभरतमृगत्वप्राप्तिवत्  
+आदिभरतमृगत्वप्राप्तिवत्  
+आदिभरतमृगत्वप्राप्तिवत् ऐश्वर्यविशिष्टतया  
+ऐश्वर्यविशिष्टतया  
+ऐश्वर्यविशिष्टतया मत्समा  
+मत्समा  
+मत्समाना  
+ना  
+नाकारो  
+कारो  
+कारो भवति  
+भवति  
+भवति । अभ्या  
+अभ्या  
+अभ्यास: : : : - नित्यनैमित्तिकाविरुद्धेषु  
+नित्यनैमित्तिकाविरुद्धेषु  
+नित्यनैमित्तिकाविरुद्धेषु सर्वेषु  
+सर्वेषु  
+कालेषु  
+कालेषु मनसा  
+मनसा  
+मनसा उपास्यसंशीलनम्  
+उपास्यसंशीलनम्  
+उपास्यसंशीलनम् । योगः  
+योगः  
+योगः तुतुतुतु अहरहःयोगकाले  
+अहरहःयोगकाले  
+अहरहःयोगकाले अनुष्ठीय  
+अनुष्ठीय  
+अनुष्ठीयमानं  
+मानं  
+मानं यथोक्तलक्षणम्  
+यथोक्तलक्षणम्  
+यथोक्तलक्षणम् उपासनम्  
+उपासनम्  
+उपासनम् ।  
+
+Having integrated the mind with
+
+Having integrated the mind with अभ्यास  
+अभ्यास  
+अभ्यास and  
+
+and
+
+and योग  
+योग  
+योग every single day  
+
+every single day every single day, not allowing it to wander , not allowing it to wander anywhere else, contemplating on ME only who is the Parama Purusha full of effulgence as taught in the next two slokas, one attains ME on taught in the next two slokas, one attains ME only. That means just like ly. That means just like
+
+ly. That means just like आदिभरत  
+आदिभरत  
+आदिभरत he attains a  
+
+he attains a form similar to MINE by virtue of contemplating on ME as qualified by wealth.
+
+form similar to MINE by virtue of contemplating on ME as qualified by wealth. अभ्यास  
+अभ्यास  
+अभ्यास: : : : - means  
+
+means contemplating on the object contemplating on the object of meditation again and again repeatedly during all the time which of meditation again and again repeatedly during all the time which is not opposed to the is not opposed to the time meant for performance of ordained daily and occasional time meant for performance of ordained daily and occasional time meant for performance of ordained daily and occasional rites rites
+
+rites. . . . योग  
+योग  
+योग is  
+
+is Page 16 of 57 [[P17]] the
+
+the उपासना  
+उपासना  
+उपासना as taught which is to be performed at the specified time set aside for it  
+
+as taught which is to be performed at the specified time set aside for it as taught which is to be performed at the specified time set aside for it called called
+
+योगकाल  
+योगकाल, , , , every single day.  
+
+every single day.
+
+अहरहः अभ्यासयोगाभ्यां युक्ततया – The sloka has अभ्यासयोगयुक्तेन and इt is not to be taken that अभ्यास  
+itself is योग. Here both अभ्यास and योग are important and hence we should consider द्वन्द्वसमास. So  
+bhashya is अभ्यासयोगाभ्याम् युक्ततया.  
+नान्यगामिना चेतसा – The meaning of नान्यगामिना is अनन्यगामिना – a mind which is not of a nature of  
+
+wandering in other sense objects.
+
+अन्तकाले – The meaning of अनुचिन्तयन् in mula sloka is very significant. Because there is already  
+mention of अभ्यासयोग which talks of contemplation all the time prior to leaving the body, this  
+अनुचिन्तयन् is about remembrance at the time of death. That is why Bhashya is अन्तकाले.  
+परमं पुरुषं दिव्यं  
+– The पुरुष is the object of चिन्तन or contemplation and ध्यान or meditation. As it is  
+qualified by परम shabda it is Bhagavan only. So bhashya is माम्.  
+मां वक्ष्यमाणप्रकारं – The meaning of दिव्य  
+म् is taken as सूर्यमण्डलेस्थितम् by other commentators. But  
+that would contradict what is told in the next sloka as आदित्यवर्णं तमस: परस्तात् – one who is of the  
+hue of Sun and is beyond prakruti mandala. So bhashya is वक्ष्यमाणप्रकारम्.  
+चिन्तयन् माम् एव याति आदिभरतमृगत्वप्राप्तिवत् ऐश्वर्यविशिष्टतया मत्समानाकारो भवति – There can be a doubt  
+here. This is meant for an ऐश्वर्यार्थि and he is seeking wealth through the grace of Bhagavan and  
+does not seek to attain Bhagavan HIMSELF. So how can it is be said as परमं पुरुषं दिव्य  
+म्? is the  
+doubt. So that is explained as आदिभरतमृगत्वप्राप्तिवत्. So it means when a seeker after wealth  
+contemplates on Bhagavan of the form as qualified by ऐश्वर्य, he attains the wealth equal to that  
+of Bhagavn. That is told as परमपुरुषप्राप्ति which actually means तत्साम्यापत्ति as that is तत्प्राप्ति. This  
+has been told clearly earlier as यं यं वापि स्मरन् भावं त्यजत्यन्ते कलेवरम् । तं तमेवैति.  
+अभ्यास: - नित्यनैमित्तिकाविरुद्धेषु सर्वेषु कालेषु मनसा उपास्यसंशीलनम् – Meaning of अभ्यास: is as told by  
+वाक्यकार – टङ्काचार्य – who wrote a commentary called वाक्य for Chandogya Upanishat and is  
+refered by Bhashyakarar. He says आरम्भणसंशीलनं पुन: पुनरभ्यास:. आरम्भण means आलम्भन – which  
+is told here as उपास्य - thinking of the object of meditation again and again. Here पुन: पुन:  
+
+Page 17 of 57
+
+[[P18]] indicates there can be some gap in between and that is explained as नित्यनैमित्तिकाविरुद्धेषु. The  
+
+gap is while performing nitya and naimittika karmas at the prescribed timings.
+
+योगः तु अहरहःयोगकाले अनुष्ठीयमानं यथोक्तलक्षणम् उपासनम् – The word योग here is about अङ्गि and so  
+explained as यथोक्तलक्षणम् उपासनम् and that means अत्यर्थप्रिय-विशदतम-प्रत्यक्षतापन्न – a vivid  
+
+perception of the most dear form of Bhagavan.
+
+Sloka Sloka
+</details>

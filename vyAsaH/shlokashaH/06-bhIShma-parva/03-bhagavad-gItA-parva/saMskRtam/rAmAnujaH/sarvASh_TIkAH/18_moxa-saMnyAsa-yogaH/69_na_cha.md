@@ -83,3 +83,50 @@ The first reference is to those who are not worthy to hear the Gita. It is meant
 
 ‘There is not one among mankind who does Me dearer service than he; nor shall there be on earth any one dearer to Me than he.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P75]] Sloka 18.69
+
+न च त†माpमनुLयेषु कि¹pमे ि‡यकृ§मः ।  
+भविता न च मे त†मादpयः ि‡यतरो भुवि ।। 69 ॥  
+मनुLयेषु Among men त†मात् अpय: other than him कि¹त् no one मे ि‡यकृ§म: न च was there who has  
+done what is most dear to ME. भुवि In this world त†मात् अpय: ि‡यतर: one who is more dear to ME  
+न च भविता will not be present in future also.  
+सवÎषु मनुLयेषु इतः पूव• त†माद् अpयो मनुLयो मे न कि¹त् ि‡यकृ§मः अभूत्, इतः उ§रं च न भविता । अयोµयानां  
+‡थमम् उपादानं योµयानाम् अकथनाद् अपि त]कथन†य अनिPतम]वात् ।  
+सवÎषु मनुLयेषु इतः पूव• त†माद् अpयो मनुLयो मे न कि¹त् ि‡यकृ§मः अभूत्, इतः उ§रं च न भविता – Among all  
+
+men there was no one before who was most dear to ME. In future also there will be no one.
+
+अयोµयानां ‡थमम् उपादानं – Telling about those who are ineligible to receive such instruction first is  
+
+to indicate that
+
+योµयानाम् अकथनाद् अपि - compared to not passing on this secret knowledge to the worthy ones  
+त]कथन†य अनिPतम]वात् - passing it on to the unworthy ones is most displeasing to Bhagavan.  
+
+In this sloka, Bhagavan tells how instructing this shastra would become the means to attain HIM.
+
+Page 75 of 91
+
+[[P76]] The superior one among those who perform acts that are dear to Bhagavan becomes ि‡यतर to  
+HIM. ि‡यकॄ§म becomes ि‡यतर. It is also possible to give the meaning based on हेतु-कायnभाव.  
+ि‡यकॄ§म is the cause, हेतु. ि‡यतर is the effect of that कायn. But in order to show that at all three  
+times – past, present and future this applies, Bhashyakarar splits it into two sentences. इत:पूव•  
+नाभूत्, इत उ§रं च न भविता.  
+इतः उ§रं च न भविता – There is no one who is ि‡यतर to Bhagavan compared to such a ि‡यकॄ§म in  
+
+the past, present or future is the bhaava.
+
+Normally when a shastra is taught, who is the adhikaari is told first and by that those who are not eiligible to receive that instruction would be understood.
+
+But here the unworthy ones are mentioned first to indicate that it is अनिPतम – most undesired.  
+
+Shastra says a worthy one who approaches an Acharya in a proper way should be instructed –
+
+त†मै स विÔान् उपस•ाय स·यक् । ‡शाpतचि§ाय शमािpवताय । येनाiरं पु}षं वेद स]यं ‡ोवाच तां त‚वतो ‹Œवि•ाम्  
+। it is said. Here ‡ोवाच is विधि. It means ‡‹ूयात्. But Bhagavan says not instructing a worthy one  
+causes less displeasure अनिPतर while teaching an unworthy one causes most displeasure to  
+Bhagavan - अनिPतम.
+</details>

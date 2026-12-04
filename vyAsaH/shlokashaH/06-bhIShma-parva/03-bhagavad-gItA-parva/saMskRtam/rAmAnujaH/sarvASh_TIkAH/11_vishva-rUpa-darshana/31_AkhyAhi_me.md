@@ -72,3 +72,323 @@ The Lord, the charioteer of Arjuna, being estioned, 'What is Your intention in a
 
 ‘(Pray) rehearse, who Thou art, this dreadful Form? salutation to Thee, O Deva-chief!, be merciful; Thee, the Primitive, I wish well to learn. Thy work I do not indeed understand.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P46]] Sloka 11.31
+
+आख्याहि  
+आख्याहि मेमेमेमे को  
+को  
+को भवानुग्ररूपो  
+भवानुग्ररूपो  
+भवानुग्ररूपो नमोस्तु  
+नमोस्तु  
+नमोस्तु तेतेतेते देववर  
+देववर  
+देववर प्रसीद  
+प्रसीद  
+प्रसीद ।  
+विज्ञातु  
+विज्ञातुमिच्छामि  
+मिच्छामि  
+मिच्छामि भवन्तमाद्यम्  
+भवन्तमाद्यम्  
+भवन्तमाद्यम् न हि  
+हि  
+हि प्रजानामि  
+प्रजानामि  
+प्रजानामि तव  
+तव  
+तव प्रवृत्तिम्  
+प्रवृत्तिम्  
+प्रवृत्तिम् ।।।।।।।। 31 ॥  
+31 ॥  
+उग्ररूप: भवान् क: Who are you having this most fierce form? मे आख्याहि Tell me. देववर O Lord, who  
+is superior to all Goda, ते नम: अस्तु salutations to you. प्रसीद Be pleased. आद्यं भवन्तं विज्ञातुम् इच्छामि I  
+would like to know you who is the aadipurusha. तव प्रवृत्ति न हि प्रजानामि I am unable to know this  
+
+act of yours.
+
+'दर्शयात्मानमव्य  
+यम्  
+दर्शयात्मानमव्य  
+यम्' (11  
+
+' (11
+
+' (11।4)  
+
+4)
+
+4) इति  
+इति  
+इति तव  
+तव  
+तव ऐश्वर्यं  
+ऐश्वर्यं  
+ऐश्वर्यं निरङ्कुशं  
+निरङ्कुशं  
+निरङ्कुशं साक्षात्कर्तुं  
+साक्षात्कर्तुं  
+साक्षात्कर्तुं प्रार्थितेन  
+प्रार्थितेन  
+प्रार्थितेन भवता  
+भवता  
+भवता निरङ्कुशम्  
+निरङ्कुशम्  
+निरङ्कुशम् ऐश्वर्यं  
+ऐश्वर्यं  
+ऐश्वर्यं दर्शयता  
+दर्शयता  
+अतिघोर  
+अतिघोररूपम्  
+रूपम्  
+रूपम् इदम्  
+इदम्  
+इदम् आविष्कृतम्  
+आविष्कृतम्  
+आविष्कृतम् । अतिघोररूपः  
+अतिघोररूपः  
+अतिघोररूपः को  
+को  
+को भवान्  
+भवान्  
+भवान्?  
+
+?
+
+? किंकिंकिंकिं कर्तुं  
+कर्तुं  
+कर्तुं प्रवृत्तः  
+प्रवृत्तः  
+प्रवृत्तः?  
+
+?
+
+? इति  
+इति  
+इति भवन्तं  
+भवन्तं  
+भवन्तं ज्ञातुम्  
+ज्ञातुम्  
+ज्ञातुम् इच्छामि  
+इच्छामि  
+इच्छामि । तव  
+तव  
+तव अभिप्रेतां  
+अभिप्रेतां  
+प्रवृत्ति  
+प्रवृत्ति न जानामि  
+जानामि  
+जानामि । एतद्  
+एतद्  
+एतद् आख्याहि  
+आख्याहि  
+आख्याहि मेमेमेमे । नमोऽस्तु  
+नमोऽस्तु  
+नमोऽस्तु तेतेतेते देववर  
+देववर  
+देववर प्रसीद  
+प्रसीद  
+प्रसीद - नमः  
+नमः  
+नमः तेतेतेते अस्तु  
+अस्तु  
+अस्तु सर्वेश्वर  
+सर्वेश्वर  
+सर्वेश्वर । एवं  
+एवं  
+एवं कर्तुम्  
+कर्तुम्  
+कर्तुम् अनेन  
+अनेन  
+अनेन अभिप्रायेण  
+अभिप्रायेण  
+इदं  
+इदं संहर्तृरूपम्  
+संहर्तृरूपम्  
+संहर्तृरूपम् आविष्कृतम्  
+आविष्कृतम्  
+आविष्कृतम् इति  
+इति  
+इति उक्त्वा  
+उक्त्वा  
+उक्त्वा प्रसन्नरूपश्च  
+प्रसन्नरूपश्च  
+भव  
+भव  
+भव ।  
+'दर्शयात्मानमव्य  
+यम्  
+दर्शयात्मानमव्य  
+यम्' (11  
+
+' (11
+
+' (11।4)  
+
+4)
+
+4) इति  
+इति  
+इति तव  
+तव  
+तव ऐश्वर्यं  
+ऐश्वर्यं  
+ऐश्वर्यं निरङ्कुशं  
+निरङ्कुशं  
+निरङ्कुशं साक्षात्कर्तुं  
+साक्षात्कर्तुं  
+साक्षात्कर्तुं प्रार्थितेन  
+प्रार्थितेन  
+प्रार्थितेन भवता  
+भवता  
+भवता – By you who were prayed to  
+
+By you who were prayed to as ‘reveal yourself to me completely’ in order to perceive directly your unchallenged sovereignty,
+
+निरङ्कुशम्  
+निरङ्कुशम् ऐश्वर्यं  
+ऐश्वर्यं  
+ऐश्वर्यं दर्शयता  
+दर्शयता  
+दर्शयता अतिघोररूपम्  
+अतिघोररूपम्  
+अतिघोररूपम् इदम्  
+इदम्  
+इदम् आविष्कृतम्  
+आविष्कृतम्  
+आविष्कृतम् – you started revealing your supreme  
+
+you started revealing your supreme sovereignty and this most fierce form was manifested by you.
+
+अतिघोररूपः  
+अतिघोररूपः को  
+को  
+को भवान्  
+भवान्  
+भवान्? Who are you of such most terrifying form?  
+
+? Who are you of such most terrifying form?
+
+? Who are you of such most terrifying form? किंकिंकिंकिं कर्तुं  
+कर्तुं  
+कर्तुं प्रवृत्तः  
+प्रवृत्तः  
+प्रवृत्तः?  
+
+?
+
+? – What do you What do you int inten en end to do?
+
+d to do?
+
+Page 46 of 89
+
+[[P47]] इति  
+इति भवन्तं  
+भवन्तं  
+भवन्तं ज्ञातुम्  
+ज्ञातुम्  
+ज्ञातुम् इच्छामि  
+इच्छामि  
+इच्छामि – I would like to know you.  
+
+I would like to know you.
+
+I would like to know you. तव  
+तव  
+तव अभिप्रेतां  
+अभिप्रेतां  
+अभिप्रेतां प्रवृत्ति  
+प्रवृत्ति  
+प्रवृत्ति न जानामि  
+जानामि  
+जानामि – I do not know your  
+
+I do not know your desired action now.
+
+desired action now. एतद्  
+एतद्  
+एतद् आख्याहि  
+आख्याहि  
+आख्याहि मेमेमेमे – Please do tell me.  
+
+Please do tell me.
+
+Please do tell me. नमोऽस्तु  
+नमोऽस्तु  
+नमोऽस्तु तेतेतेते देववर  
+देववर  
+देववर प्रसीद  
+प्रसीद  
+प्रसीद - नमः  
+नमः  
+नमः तेतेतेते अस्तु  
+अस्तु  
+अस्तु सर्वेश्वर  
+सर्वेश्वर  
+सर्वेश्वर –  
+
+Salutations be unto you, O Lord of everything, be pleased. lutations be unto you, O Lord of everything, be pleased.
+
+एवं  
+एवं कर्तुम्  
+कर्तुम्  
+कर्तुम् अनेन  
+अनेन  
+अनेन अभिप्रायेण  
+अभिप्रायेण  
+अभिप्रायेण इदं  
+इदं  
+इदं संहर्तृरूपम्  
+संहर्तृरूपम्  
+संहर्तृरूपम् आविष्कृतम्  
+आविष्कृतम्  
+आविष्कृतम् इति  
+इति  
+इति उक्त्वा  
+उक्त्वा  
+उक्त्वा प्रसन्नरूपश्च  
+प्रसन्नरूपश्च  
+भव  
+भव  
+भव – Telling me that  
+
+Telling me that Telling me that - in order in order to carry out this action, with this intention, this form of destruction was man to carry out this action, with this intention, this form of destruction was manifested, please reveal ifested, please reveal youself in a pleasing form also.
+
+Arjuna was terrified at the fierce form of Krishna and could not sustain himself. Arjuna prayed
+
+Krishna दर्शनात्मानमव्य  
+यम् where अव्य  
+यम् is explained by Bhashyakarar as सकलम् – so he prayed  
+
+Krishna to reveal HIS complete form. Accordingly Krishna revealed HIS fierce form also. Then Arjuna wants to know the purpose of revealing such fierce form and prays Lord to be in his earlier pleasant form.
+
+Arjuna does not know the intention of Bhagavan in revealing such terrifying form to his devotee.
+
+So the question को भवान्? Who are you? – does not relate to Krishna’s essential nature or  
+
+names etc. Those are well known to Arjuna through Krishna’s teachings and also through
+
+साक्षात्कार.  
+न हि प्रजानामि तव प्रवृत्तिम् – This also indicates that Arjuna wants to know the intention of  
+Bhagavan. That is indicated as किं कर्तुं प्रवृत्त:? In bhashya.  
+देववर – This means Bhagavan is superior to Brahma, Rudra and all other gods also. So only  
+
+thing we can do is prostrate to you. Salutation to you, be pleased.
+
+The नमस्कार done by Arjuna here as नमोऽस्तु ते – does not indicate sharanagati but it is the natural  
+reaction of one who is subservient towards the Master. In अहिर्बु᳕य संहिता it is said – नन्तव्य  
+
+:
+
+परमश्शेषी शेषा नन्तार ईरिता: । नन्तृ-नन्तव्य  
+भावोऽयं न प्रयोजनपूर्वक: (52-7). It is the natural behavior and  
+not for any gain. It is the dharma of one who is शेषभूत and not done for any benefit.  
+प्रसीद – The request here is for Bhagavan to get back to HIS pleasant form. This is also told later  
+as तदेव मे दर्हय रूपम् (11-45).  
+
+Page 47 of 89
+</details>

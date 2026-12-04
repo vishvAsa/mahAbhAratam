@@ -106,3 +106,421 @@ Arjuna said To show favour to me, who is deluded by the misconception that the b
 
 ‘Rid I am of my infatuation, by the speech Thou hast, for my grace, made, concerning Adhyātma, the Supreme Mystery.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P1]] Sloka 11.1
+
+भाष्यावतारिका  
+एवं  
+एवं भक्तियोगनिष्पत्तये  
+भक्तियोगनिष्पत्तये  
+भक्तियोगनिष्पत्तये तद्विवृद्धये  
+तद्विवृद्धये  
+तद्विवृद्धये च सकलेतरविलक्षणेन  
+सकलेतरविलक्षणेन  
+सकलेतरविलक्षणेन स्वाभाविकेनस्  
+वाभाविकेनस्  
+वाभाविकेन भगवदसाधारणेन  
+भगवदसाधारणेन  
+भगवदसाधारणेन कल्याणगुणगणेन  
+कल्याणगुणगणेन  
+कल्याणगुणगणेन सह  
+सह  
+सह भगवतः  
+भगवतः  
+सर्वात्मत्वं  
+सर्वात्मत्वं तत  
+तत  
+तत एव  
+एव  
+एव तद्व्यतिरिक्तस्य  
+तद्व्यतिरिक्तस्य  
+तद्व्यतिरिक्तस्य कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य चिदचिदात्मकस्य  
+चिदचिदात्मकस्य  
+चिदचिदात्मकस्य वस्तुजातस्य  
+वस्तुजातस्य  
+वस्तुजातस्य तच्छरीरतया  
+तच्छरीरतया  
+तच्छरीरतया तदायत्तस्वरूपस्थितिप्रवृत्तित्वं  
+तदायत्तस्वरूपस्थितिप्रवृत्तित्वं  
+तदायत्तस्वरूपस्थितिप्रवृत्तित्वं च  
+उक्तम्  
+उक्तम् । तम्  
+तम्  
+तम् एतं  
+एतं  
+एतं भगवदसाधारणं  
+भगवदसाधारणं  
+भगवदसाधारणं स्वभावंस्  
+वभावंस्  
+वभावं कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य तदायत्त  
+तदायत्त  
+तदायत्त स्वरूपस्  
+वरूपस्  
+वरूप-स्थिति  
+स्थिति  
+स्थिति-प्रवृत्तितां  
+प्रवृत्तितां  
+प्रवृत्तितां च भगवत्सकाशाद्  
+भगवत्सकाशाद्  
+भगवत्सकाशाद् उपश्रुत्य  
+उपश्रुत्य  
+उपश्रुत्य एवम्  
+एवम्  
+एवम् एव  
+एव  
+इति  
+इति निश्चि  
+त्य  
+निश्चि  
+त्य तथाभूतं  
+तथाभूतं  
+तथाभूतं भगवन्तं  
+भगवन्तं  
+भगवन्तं साक्षात्कर्तुकामः  
+साक्षात्कर्तुकामः  
+साक्षात्कर्तुकामः अर्जुन  
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+उवाच । तथा  
+तथा  
+तथा एव  
+एव  
+एव भगवत्प्रसादाद्  
+भगवत्प्रसादाद्  
+भगवत्प्रसादाद् अनन्तरं  
+अनन्तरं  
+अनन्तरं द्रक्ष्  
+यतिद्रक्ष्  
+यति । 'सर्वाश्च  
+र्यमयं  
+सर्वाश्च  
+देवमनन्तं  
+देवमनन्तं विश्वतोमुखम्  
+विश्वतोमुखम्  
+विश्वतोमुखम् ।।।।।।।।' '' '' '' 'तत्रैकस्थं  
+तत्रैकस्थं  
+तत्रैकस्थं जगत्कृत्स्नं  
+जगत्कृत्स्नं  
+जगत्कृत्स्नं प्रविभक्तमनेकधा  
+प्रविभक्तमनेकधा  
+प्रविभक्तमनेकधा ।' (11  
+
+' (11
+
+' (11।11,13)  
+
+11,13)
+
+11,13) इति  
+इति  
+इति हि  
+हि  
+हि वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते ।  
+एवं  
+एवं भक्तियोगनिष्पत्तये  
+भक्तियोगनिष्पत्तये  
+भक्तियोगनिष्पत्तये तद्विवृद्धये  
+तद्विवृद्धये  
+तद्विवृद्धये च – Thus for the onset of Bhaktiyoga and for its gradual progress,  
+
+Thus for the onset of Bhaktiyoga and for its gradual progress,
+
+सकलेतरविलक्षणेन  
+सकलेतरविलक्षणेन स्वाभाविकेनस्  
+वाभाविकेनस्  
+वाभाविकेन भगवदसाधारणेन  
+भगवदसाधारणेन  
+भगवदसाधारणेन कल्याणगुणगणेन  
+कल्याणगुणगणेन  
+कल्याणगुणगणेन सह  
+सह  
+सह – Along with the hosts of auspicious  
+
+Along with the hosts of auspicious qualities which are unique to Bhagavan that are natural to HIM and that are distinct and different from from the qualities of every other entity the qualities of every other entity the qualities of every other entity,
+
+भगवतः  
+भगवतः सर्वात्मत्वं  
+सर्वात्मत्वं  
+सर्वात्मत्वं तत  
+तत  
+तत एव  
+एव  
+एव तद्व्यतिरिक्तस्य  
+तद्व्यतिरिक्तस्य  
+तद्व्यतिरिक्तस्य कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य चिदचिदात्मकस्य  
+चिदचिदात्मकस्य  
+चिदचिदात्मकस्य वस्तुजातस्य  
+वस्तुजातस्य  
+वस्तुजातस्य तच्छरीरतया  
+तच्छरीरतया  
+तच्छरीरतया – Bhagavan’s  
+
+Bhagavan’s presence as the inner Self of all and due to that only the entire group of substances consisting of sentient and non of sentient and non-sentients, that are different from Bhagavan being HIS body, sentients, that are different from Bhagavan being HIS body,
+
+तदायत्तस्वरूपस्थितिप्रवृत्तित्वं  
+तदायत्तस्वरूपस्थितिप्रवृत्तित्वं च उक्तम्  
+उक्तम्  
+उक्तम् – they all  
+
+they all they all have their essential nature, sustenance and have their essential nature, sustenance and functioning depending on HIM was told.
+
+तम्  
+तम् एतं  
+एतं  
+एतं भगवदसाधारणं  
+भगवदसाधारणं  
+भगवदसाधारणं स्वभावंस्  
+वभावंस्  
+वभावं कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य तदायत्त  
+तदायत्त  
+तदायत्त स्वरूपस्  
+वरूपस्  
+वरूप-स्थिति  
+स्थिति  
+स्थिति-प्रवृत्तितां  
+प्रवृत्तितां  
+प्रवृत्तितां च भगवत्सकाशाद्  
+भगवत्सकाशाद्  
+भगवत्सकाशाद् उपश्रुत्य  
+उपश्रुत्य  
+उपश्रुत्य एवम्  
+एवम्  
+एवम् एव  
+एव  
+एव इति  
+इति  
+निश्चि  
+त्य  
+त्य तथाभूतं  
+तथाभूतं  
+तथाभूतं भगवन्तं  
+भगवन्तं  
+भगवन्तं साक्षात्कर्तुकामः  
+साक्षात्कर्तुकामः  
+साक्षात्कर्तुकामः अर्जुन  
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+उवाच – This unique characteristic of Bhagavan that  
+
+This unique characteristic of Bhagavan that everything is depending on HIM for their existence, their sustenance and functioning everything is depending on HIM for their existence, their sustenance and functioning – having having Page 1 of 89 [[P2]] heard this directly from Bhagavan HIMSELF, having resolved firmly that it is true and like this only, Arjuna desired only, Arjuna desired to see that Bhagavan’s form directly and said to see that Bhagavan’s form directly and said to see that Bhagavan’s form directly and said -
+
+तथा  
+तथा एव  
+एव  
+एव भगवत्प्रसादाद्  
+भगवत्प्रसादाद्  
+भगवत्प्रसादाद् अनन्तरं  
+अनन्तरं  
+अनन्तरं द्रक्ष्  
+यतिद्रक्ष्  
+यति । 'सर्वाश्च  
+र्यमयं  
+सर्वाश्च  
+र्यमयं देवमनन्तं  
+देवमनन्तं  
+देवमनन्तं विश्वतोमुखम्  
+विश्वतोमुखम्  
+विश्वतोमुखम् ।।।।।।।।' '' '' '' 'तत्रैकस्थं  
+तत्रैकस्थं  
+तत्रैकस्थं जगत्कृत्स्नं  
+जगत्कृत्स्नं  
+जगत्कृत्स्नं प्रविभक्तमनेकधा  
+प्रविभक्तमनेकधा  
+।' (11  
+
+' (11
+
+' (11।11,13)  
+
+11,13)
+
+11,13) इति  
+इति  
+इति हि  
+हि  
+हि वक्ष्यते  
+वक्ष्यते  
+वक्ष्यते – In the same way he sees Bhagavan with HIS grace.  
+
+In the same way he sees Bhagavan with HIS grace.
+
+In the same way he sees Bhagavan with HIS grace. It is going to be It is going to be told as told as ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11 ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11 ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11-11), ‘ 11), ‘ 11), ‘I saw I saw this entire varied world existing in a part of HIS body’ (11 this entire varied world existing in a part of HIS body’ (11-13). 13).
+
+This is the सङ्गतिभाष्य – which gives the सङ्गति or transition from the previous chapter to the  
+
+current chapter. That is indicated by Bhashyakarar. Krishna taught Arjuna all these without any
+
+interruption – धाराकार but the prakaranas (or chapters) are indicated in Bhashya based on  
+
+subject matter for our understanding. The eleventh chapter is hailed by all acharyas –
+
+श्रीशङ्कराचार्य, भगवद्रामानुजाचार्य, श्रीमध्वाचार्य all. It is said that the first ten chapters are commenced  
+
+only for Bhagavan to reveal HIS vishvarupa.
+
+In order to begin the विश्वरूपाध्याय the meanings of the विभूत्यध्याय are summarized as एवं  
+भक्तियोगनिष्पत्तये. Having heard and known the विभूति of Bhagavan, Arjuna developed devotion  
+
+and his devotion increased steadily. And that lead to his desire to see Bhagavan’s real form directly. Arjuna heard the glory of Bhagavan’s vibhuti directly from Bhagavan HIMSELF. That
+
+indicates his आप्ततमत्व. And that made Arjuna realize tha whatever Lord Krishna taught him was  
+
+all true and as is. If he had heard from anyone else, inspite of desiring to see Bhagavan, he could not have prayed this way for a direct vision. As per what Bhagavan taught Arjuna starting
+
+with अहं सर्वस्य प्रभव: (10-8) and establishing that विष्टभ्याहमिदं कृत्स्नम् एकांशेन स्थितो जगत् (10-42), HE  
+
+reveals his Vishvarupa to Arjuna.
+
+Bhagavan’s कल्याणगुणयोग is स्वाभाविक. Even Jivatmas hava अष्टगुणs but it is given by Bhagavan  
+and not स्वाभाविक. But Bhagavan’s is स्वाभाविक.  
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+मदनुग्रहाय  
+मदनुग्रहाय परमं  
+परमं  
+परमं गुह्य  
+मध्यात्मसञ्ज्ञितम्  
+गुह्य  
+मध्यात्मसञ्ज्ञितम् ।  
+
+Page 2 of 89
+
+[[P3]] यत्त्वयोक्तं  
+यत्त्वयोक्तं वचस्तेन  
+वचस्तेन  
+वचस्तेन मोहोऽयं  
+मोहोऽयं  
+मोहोऽयं विगतो  
+विगतो  
+विगतो मम  
+मम  
+मम ।।।।।।।। 1 ॥॥॥॥  
+मदनुग्रहाय In order to grace me परमं गुह्यं  
+the most secret teaching अध्यात्मसंज्ञितं known as aatma  
+jnaana यत् वच: त्वया उक्तं that was taught by you, तेन मम अयं मोह: विगत: by that my delusion is  
+
+destroyed.
+
+देहात्माभिमानरूपमोहेन  
+देहात्माभिमानरूपमोहेन मोहितस्य  
+मोहितस्य  
+मोहितस्य मम  
+मम  
+मम अनुग्रहैकप्रयोजनाय  
+अनुग्रहैकप्रयोजनाय  
+अनुग्रहैकप्रयोजनाय परमं  
+परमं  
+परमं गुह्यंगुह्यंगुह्यंगुह्यं  
+- परमरहस्यम्  
+परमरहस्यम्  
+परमरहस्यम् अध्यात्मसंज्ञितम्  
+अध्यात्मसंज्ञितम्  
+अध्यात्मसंज्ञितम् - आत्मनि  
+आत्मनि  
+आत्मनि वक्तव्यं  
+वक्तव्यं  
+वचः  
+वचः, 'न त्वेवाहं  
+त्वेवाहं  
+त्वेवाहं जातु  
+जातु  
+जातु नासम्  
+नासम्  
+नासम्' (2  
+
+' (2 ' (2-12)
+
+12)
+
+12) इत्यादि  
+इत्यादि  
+इत्यादि, 'तस्माद्योगी  
+तस्माद्योगी  
+तस्माद्योगी भवार्जुन  
+भवार्जुन  
+भवार्जुन' (6  
+
+' (6 ' (6-46)
+
+46)
+
+46) इत्येतदन्तं  
+इत्येतदन्तं  
+इत्येतदन्तं यत्  
+यत्  
+यत् त्वया  
+त्वया  
+त्वया उक्तम्  
+उक्तम्  
+उक्तम्, , , , तेन  
+तेन  
+तेन अयं  
+अयं  
+अयं मम  
+मम  
+आत्मविषयो  
+आत्मविषयो मोहः  
+मोहः  
+मोहः सर्वो  
+सर्वो  
+सर्वो विगतः  
+विगतः  
+विगतः - दूरतो  
+दूरतो  
+दूरतो निरस्तः  
+निरस्तः  
+निरस्तः ।  
+
+Thus in order to dispel the delusion of the form of having Thus in order to dispel the delusion of the form of having the idea of Atman in the body, with the the idea of Atman in the body, with the sole purpose of gracing me, the most secret teaching about the nature of the Atman whatever has to be taught was taught starting with ‘ has to be taught was taught starting with ‘There was never a time when I di There was never a time when I di There was never a time when I did not exist’ (2 d not exist’ (2 d not exist’ (2-12)
+
+12)
+
+and ending with ‘So Arjuna, and ending with ‘So Arjuna, you become a yogi you become a yogi you become a yogin’ (6 ’ (6 ’ (6-46), my delusion in respect of the nature of 46), my delusion in respect of the nature of the Arman the Arman – is completely destroyed.
+
+is completely destroyed.
+
+Before praying Bhagavan for साक्षात्कार - the direct vision of the Lord, Arjuna expresses his कृतज्ञते  
+- greatfulness, आस्तिक्य – belief in existence of Atman and भक्तिभाव – loving devotion to Lord.  
+मोह: विगत: - The मोह is the wrong idea of the Self in the body. That is explained as  
+देहात्माभिमानरूपमोहेन मोहितस्य. Whatever was blocking the rise of knowledge is removed. There is  
+
+obstruction to everything – onset of devotion, attaining Bhagavan etc. For every act, there will be obstructions. Here the obstruction of the nature of wrong knowledge of Atman is removed is what Arjuna is telling.
+
+मदनुग्रहाय – Bhagavan is अवाप्तसमस्तकाम and he teaches Arjuna and keeping him as pretext  
+everyone with the sole purpose of gracing all – अनुग्रहैकप्रयोजनाय is told in bhashya. So any  
+
+thinking that he taught Arjuna only for the purpose of encouraging him to engage in the war is rejected by this.
+
+परमं गुह्य  
+म् – The meaning of गुह्य  
+म् here is रहस्यम् – the secret teaching. It is not what was told as  
+मौनं चैवास्मि गुह्य  
+ानाम् (10-38) where गुह्य  
+ानाम् was commented as गुह्य  
+ानां सम्बन्धिषु गोपनेषु. This  
+knowledge is essential for भक्तियोग and hence is परमरहस्य.  
+
+Page 3 of 89
+
+[[P4]] अध्यात्मसंज्ञितम् – The word अध्यात्म denotes what was taught regarding the nature of Individual  
+
+Self.
+
+विगत: - The उपसर्ग वि indicates that his मोह was removed along with वासनाs and so bhashya is  
+सर्वो मोह: दूरतो निरस्त:.
+</details>

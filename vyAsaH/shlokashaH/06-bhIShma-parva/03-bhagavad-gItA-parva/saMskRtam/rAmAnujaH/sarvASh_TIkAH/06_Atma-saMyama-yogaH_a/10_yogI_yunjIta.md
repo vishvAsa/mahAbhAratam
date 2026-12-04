@@ -106,3 +106,143 @@ and be without the 'sense of possession,' without the idea of mineness with rega
 
 'Let the (karma)-yogī, alone and in secret,—checking the thoughts of the mind,—rid of desires and belongings,—constantly practise ātma-concentration.'footnote{Cp. Bh: Gi: XIII-10.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P17]] Sloka 10
+
+योगी  
+योगी युञ्जीत  
+युञ्जीत  
+युञ्जीत सततमात्मानं  
+सततमात्मानं  
+सततमात्मानं रहसि  
+रहसि  
+रहसि स्थितः  
+स्थितः  
+स्थितः ।  
+एकाकी  
+एकाकी यतचित्तात्मा  
+यतचित्तात्मा  
+यतचित्तात्मा निराशीरपरिग्रहः  
+निराशीरपरिग्रहः  
+निराशीरपरिग्रहः ।।।।।।।। 10 ॥  
+10 ॥  
+योगी Such a yoganishtha सततं every day रहसि स्थित: staying in an isolated place एकाकी being  
+alone यतचित्तात्मा having conquered buddhi and mind निराशी: not being interested in anything  
+other than the Self अपरिग्रह: not having the idea of ownership in anything other than achieving  
+the vision of the Self आत्मानं युञ्जीत should be established in the meditation of the nature of the  
+
+Self.
+
+योगी  
+योगी – उक्तप्रकारकर्मयो  
+उक्तप्रकारकर्मयो  
+उक्तप्रकारकर्मयोगनिष्ठः  
+गनिष्ठः  
+गनिष्ठः सततम्  
+सततम्  
+सततम् - अहरहः  
+अहरहः  
+अहरहः योगकाले  
+योगकाले  
+योगकाले आत्मानं  
+आत्मानं  
+आत्मानं युञ्जीत  
+युञ्जीत  
+युञ्जीत - आत्मानं  
+आत्मानं  
+आत्मानं युक्तं  
+युक्तं  
+युक्तं कुर्वीत  
+कुर्वीत  
+कुर्वीत; ; ; ; स्वदर्शननिष्ठंस्  
+वदर्शननिष्ठंस्  
+वदर्शननिष्ठं कुर्वीत  
+कुर्वीत  
+इत्यर्थः  
+इत्यर्थः । । । । रहसि  
+रहसि  
+रहसि - जनवर्जिते  
+जनवर्जिते  
+जनवर्जिते निःशब्दे  
+निःशब्दे  
+निःशब्दे देशे  
+देशे  
+देशे स्थितः  
+स्थितः  
+स्थितः, , , , एकाकी  
+एकाकी  
+एकाकी तत्रापि  
+तत्रापि  
+तत्रापि न सद्वितीयः  
+सद्वितीयः  
+सद्वितीयः, , , , यतचित्तात्मा  
+यतचित्तात्मा  
+यतचित्तात्मा - यतचित्तमनस्कः  
+यतचित्तमनस्कः  
+यतचित्तमनस्कः,  
+
+,
+
+, निराशीः  
+निराशीः  
+- आत्मव्य  
+तिरिक्ते  
+आत्मव्य  
+तिरिक्ते कृत्स्ने  
+कृत्स्ने  
+कृत्स्ने वस्तुनि  
+वस्तुनि  
+वस्तुनि निरपेक्षः  
+निरपेक्षः  
+निरपेक्षः, , , , अपरिग्रहः  
+अपरिग्रहः  
+अपरिग्रहः - तद्व्यतिरिक्ते  
+तद्व्यतिरिक्ते  
+तद्व्यतिरिक्ते कस्मिश्चि  
+द्  
+कस्मिश्चि  
+द् अपि  
+अपि  
+अपि ममतारहितः  
+ममतारहितः  
+ममतारहितः ।  
+योगी means one who is steadfast in Karmayoga as told earlier सततं means every day during the  
+specified time of practicing Yoga, आत्मानं युञ्जीत – means make Self enjoined which means make  
+Self perceivable. रहसि – means staying in an uninhabited slient place, एकाकी – even there  
+making sure that there is no second person present, यतचित्तात्मा – having controlled the mind and  
+chitta, निराशी: - not desiring anything other than the Self, अपरिग्रह: - not having the idea of ‘mine’  
+
+in anything other than Self, make Self perceivable.
+
+योगी - उक्तप्रकारकर्मयोगनिष्ठः - The main teaching of thie chapter which is योगाभ्यासविधि is going to  
+be taught now. Since it is said as युञ्जीत which is Yoga of the form of साक्षात्कार – vision of Self, the  
+word योगी means karmayoga nishtha and bhashya is उक्तप्रकारकर्मयोगनिष्ठ:.  
+सततम् - अहरहः योगकाले – The word सततं in mula sloka does not mean all the time which is  
+impossible and not said in योगशास्त्र also. So it means every day during specific timings which are  
+considered सत्वोत्तर when one’s mind is clear and marked as suitable for practice of Yoga.  
+
+Page 17 of 78
+
+[[P18]] आत्मानं युञ्जीत - आत्मानं युक्तं कुर्वीत; स्वदर्शननिष्ठं कुर्वीत इत्यर्थः – The word आत्मा can be taken to mean  
+
+mind or Self itself.
+
+रहसि - जनवर्जिते निःशब्दे देशे स्थितः, एकाकी तत्रापि न सद्वितीयः, - If one choses a crowded place or a  
+
+place where there are no people but there could be some noise etc. one would get disturbed.
+
+So bhashya is नि:शब्दे देशे – where there is silence. The word रहसि is intending तत्रापि न सद्वितीय: -  
+
+meaning even relatives, friends or students etc who may be present in a private place are also to be kept away.
+
+यतचित्तात्मा - यतचित्तमनस्कः,- Means having controlled mind and buddhi. Though आत्मानं युञ्जीत  
+addresses the mind, the word चित्त is told again here to indicate the state of thinking of the mind.  
+निराशीः - आत्मव्य  
+तिरिक्ते कृत्स्ने वस्तुनि निरपेक्षः,- The word आशी: has several meanings and what is  
+applicable here is that which is to be given up and so निरपेक्ष: is bhashya.  
+अपरिग्रहः - तद्व्यतिरिक्ते कस्मिश्चि  
+द् अपि ममतारहितः – The word परिग्रह means स्वीकार – accepting  
+knowingly. So that is to be given up is told as ममतारहित: not having the idea of ‘mine’.
+</details>

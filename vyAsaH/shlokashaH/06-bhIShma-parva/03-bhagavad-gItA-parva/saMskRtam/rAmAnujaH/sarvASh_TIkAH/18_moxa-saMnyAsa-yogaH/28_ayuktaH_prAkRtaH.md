@@ -160,3 +160,188 @@ Thus, has been told the threefold division in terms of the Gunas of the knowledg
 
 'That is called Tāmasa-Actor, who is unqualified, vulgar, inert, wicked, deceitful, remiss, doleful and rancorous.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P65]] Sloka 18.28 18.28
+
+अयुक्तः  
+अयुक्तः प्राकृतः  
+प्राकृतः  
+प्राकृतः स्तब्धःस्  
+तब्धःस्  
+तब्धः शठो  
+शठो  
+शठो नैनैनैनैकृकृकृकृति  
+ति  
+तिकोऽलसः  
+कोऽलसः  
+कोऽलसः ।  
+विषादी  
+विषादी दीर्घसूत्री  
+दीर्घसूत्री  
+दीर्घसूत्री च कर्ता  
+कर्ता  
+कर्ता तामस  
+तामस  
+तामस उच्यते  
+उच्यते  
+उच्यते ।।।।।।।। 28 ॥  
+28 ॥  
+अयुक्त: Not eligible for performing shaastreeya karmas प्राकृत: who is asamskruta – uninstructed स्  
+तब्ध: not motivated or rigid शठ: causes harm secretly, interested in abhicaara karmas नैकृतिक: is  
+deceitful अलस: is lazy विषादी gets very depressed दीर्घसूत्री च plots for a long time to cause misery  
+to others कर्ता तामस: उच्यते such an agent is said to be taamasa.  
+अयुक्तः  
+अयुक्तः - शास्त्रीयकर्मायोग्यः  
+शास्त्रीयकर्मायोग्यः  
+शास्त्रीयकर्मायोग्यः विकर्मस्थः  
+विकर्मस्थः  
+विकर्मस्थः, , , , प्राकृतः  
+प्राकृतः  
+प्राकृतः - अनधिगतविद्यः  
+अनधिगतविद्यः  
+अनधिगतविद्यः, , , , स्तब्धःस्  
+तब्धःस्  
+तब्धः - अनारम्भशीलः  
+अनारम्भशीलः  
+अनारम्भशीलः, , , , शठः  
+शठः  
+शठः -  
+अभिचारादिकर्मरुचिः  
+अभिचारादिकर्मरुचिः, , , , नैनैनैनैकृकृकृकृतिकः  
+तिकः  
+तिकः - वञ्चनपरः  
+वञ्चनपरः  
+वञ्चनपरः, , , , अलसः  
+अलसः  
+अलसः - आरब्धेषु  
+आरब्धेषु  
+आरब्धेषु अपि  
+अपि  
+अपि कर्मसु  
+कर्मसु  
+कर्मसु मन्दप्रवृत्तिः  
+मन्दप्रवृत्तिः  
+मन्दप्रवृत्तिः, विषादी  
+विषादी  
+विषादी - अतिमात्रावसादशीलः  
+अतिमात्रावसादशीलः  
+अतिमात्रावसादशीलः, , , ,  
+दीर्घसूत्री  
+दीर्घसूत्री - अभिचारादिकर्म  
+अभिचारादिकर्म  
+अभिचारादिकर्म कुर्वन्  
+कुर्वन्  
+कुर्वन् परेषु  
+परेषु  
+परेषु दीर्घकालवर्त्यनर्थ  
+दीर्घकालवर्त्यनर्थ  
+दीर्घकालवर्त्यनर्थ-पर्यालोचनशीलः  
+पर्यालोचनशीलः  
+पर्यालोचनशीलः, , , , एवंभूतो  
+एवंभूतो  
+एवंभूतो यः  
+यः  
+यः कर्ता  
+कर्ता  
+कर्ता स तामसः  
+तामसः  
+तामसः ।  
+अयुक्तः  
+अयुक्तः - शास्त्रीयकर्मायोग्यः  
+शास्त्रीयकर्मायोग्यः  
+शास्त्रीयकर्मायोग्यः वि  
+वि  
+विकर्मस्थः  
+कर्मस्थः  
+कर्मस्थः, , , , - ayuktah means one who is not eligible to perform shaastreeya  
+
+ayuktah means one who is not eligible to perform shaastreeya karmas and is engaged in karmas opposed to that,
+
+प्राकृतः  
+प्राकृतः - अनधिगतविद्यः  
+अनधिगतविद्यः  
+अनधिगतविद्यः, , , , - who does not possess knowledge of shastras,  
+
+who does not possess knowledge of shastras,
+
+who does not possess knowledge of shastras, स्  
+तब्धःस्  
+तब्धः - अनारम्भशीलः  
+अनारम्भशीलः  
+अनारम्भशीलः, , , , - rigid or  
+
+rigid or rigid or has lot of inertia has lot of inertia has lot of inertia – means ha means ha means has the nature of not starting karmas, s the nature of not starting karmas,
+
+शठः  
+शठः - अभिचारादिकर्मरुचिः  
+अभिचारादिकर्मरुचिः  
+अभिचारादिकर्मरुचिः, , , , - has great desire in abhic  
+
+has great desire in abhic has great desire in abhichaara and such karmas, aara and such karmas,
+
+नैकृतिकः  
+नैकृतिकः - वञ्चनपरः  
+वञ्चनपरः  
+वञ्चनपरः, , , , - naikrutikah means deceitful,  
+
+naikrutikah means deceitful,
+
+अलसः  
+अलसः - आरब्धेषु  
+आरब्धेषु  
+आरब्धेषु अपि  
+अपि  
+अपि कर्मसु  
+कर्मसु  
+कर्मसु मन्दप्रवृत्तिः  
+मन्दप्रवृत्तिः  
+मन्दप्रवृत्तिः, - lazy  
+
+lazy lazy – slows down even karmas which he has beg slows down even karmas which he has beg slows down even karmas which he has begun to un to perform,
+
+विषादी  
+विषादी - अतिमात्रावसादशीलः  
+अतिमात्रावसादशीलः  
+अतिमात्रावसादशीलः, , , , - undergoes severe depressions,  
+
+undergoes severe depressions,
+
+दीर्घसूत्री  
+दीर्घसूत्री - अभिचारादिकर्म  
+अभिचारादिकर्म  
+अभिचारादिकर्म कुर्वन्  
+कुर्वन्  
+कुर्वन् परेषु  
+परेषु  
+परेषु दीर्घकालवर्त्यनर्थ  
+दीर्घकालवर्त्यनर्थ  
+दीर्घकालवर्त्यनर्थ-पर्यालोचनशीलः  
+पर्यालोचनशीलः  
+पर्यालोचनशीलः, , , , - engaged in abhicaara and such  
+
+engaged in abhicaara and such karmas karmas – blackmagic and so on, he plots for a long time to cause evil to blackmagic and so on, he plots for a long time to cause evil to blackmagic and so on, he plots for a long time to cause evil to others, others,
+
+एवंभूतो  
+एवंभूतो यः  
+यः  
+यः कर्ता  
+कर्ता  
+कर्ता स तामसः  
+तामसः  
+तामसः – such an agent is said to be taamasa kartaa.  
+
+such an agent is said to be taamasa kartaa.
+
+अभिचारिक कर्मs are of two types – कृष्णेन्द्रजाल – black magic – harming others – killing enemies  
+and so on. It is said in atharva veda – तेनाहमिन्द्रजालेन अमून् तमसाभिदधामि सर्वान् (अथर्व.वे. 8-8-8) as  
+
+Indrajaala. Some are for getting rid of gandharvas, spirits which seize people and so on. Page 65 of 83
+
+[[P66]] शुक्लेन्द्रजाल – some say पौष्टिकसूक्तs are शुक्लेन्द्रजाल suktas. They are for अभ्युदय only - attaining  
+
+happiness in life.
+
+Sloka
+</details>

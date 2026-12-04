@@ -80,3 +80,175 @@ What is the need for such description; The answer follows:
 
 'Thou alone art fit to tell Thy own glories,—glories wherewith Thou abidest by filling all those worlds.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P38]] Sloka 10.16 10.16
+
+वक्तुमर्हस्यशेषेण  
+वक्तुमर्हस्यशेषेण दिव्य  
+ा  
+दिव्य  
+ा ह्य  
+ात्मविभूतयःह्य  
+ात्मविभूतयः ।  
+याभिर्विभूतिभिर्लोकानिमांस्त्वं  
+याभिर्विभूतिभिर्लोकानिमांस्त्वं व्य  
+ाप्यव्य  
+ाप्य तिष्ठसि  
+तिष्ठसि  
+तिष्ठसि ।।।।।।।। 16 ॥  
+16 ॥  
+
+Page 38 of 77
+
+[[P39]] याभि: विभूतिभि: By means of whichever of your glories त्वम् इमान् लोकान् व्य  
+ाप्य तिष्ठसि you are  
+present pervading all these worlds दिव्य  
+ा आत्मविभूतय: such divine glories of yours अशेषेण वक्तुम्  
+अर्हसि please tell me about all of them without leaving anything.  
+दिव्य  
+ाः  
+ाः - त्वदसाधारण्यो  
+त्वदसाधारण्यो  
+त्वदसाधारण्यो विभूतयो  
+विभूतयो  
+विभूतयो याः  
+याः  
+याः, ताः  
+ताः  
+ताः त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव अशेषेण  
+अशेषेण  
+अशेषेण वक्तुम्  
+क्तुम्  
+क्तुम् अर्हसि  
+अर्हसि  
+अर्हसि - त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव व्य  
+ञ्जयव्य  
+ञ्जय इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । याभिः  
+याभिः  
+अनन्ताभिः  
+अनन्ताभिः विभूतिभिः  
+विभूतिभिः  
+विभूतिभिः - यैः  
+यैः  
+यैः नियमनविशेषैः  
+नियमनविशेषैः  
+नियमनविशेषैः युक्त  
+युक्त  
+युक्त: इमान्  
+इमान्  
+इमान् लोकान्  
+लोकान्  
+लोकान् त्वं  
+त्वं  
+त्वं नियन्तृत्वेन  
+नियन्तृत्वेन  
+नियन्तृत्वेन व्य  
+ाप्यव्य  
+ाप्य तिष्ठसि  
+तिष्ठसि  
+तिष्ठसि ।  
+दिव्य  
+ाः  
+ाः - त्वदसाधारण्यो  
+त्वदसाधारण्यो  
+त्वदसाधारण्यो विभूतयो  
+विभूतयो  
+विभूतयो याः  
+याः  
+याः, , , , ताः  
+ताः  
+ताः त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव अशेषेण  
+अशेषेण  
+अशेषेण वक्तुम्  
+वक्तुम्  
+वक्तुम् अर्हसि  
+अर्हसि  
+अर्हसि - त्वम्  
+त्वम्  
+त्वम् एव  
+एव  
+एव व्य  
+ञ्जयव्य  
+ञ्जय इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – दिव्य  
+ा  
+दिव्य  
+ा: means  
+
+: means whichever whichever groups are controlled by you about all of them you pleas groups are controlled by you about all of them you pleas groups are controlled by you about all of them you please tell me e tell me e tell me – enlighten me is enlighten me is the meaning.
+
+याभिः  
+याभिः अनन्ताभिः  
+अनन्ताभिः  
+अनन्ताभिः विभूतिभिः  
+विभूतिभिः  
+विभूतिभिः - यैः  
+यैः  
+यैः नियमनविशेषैः  
+नियमनविशेषैः  
+नियमनविशेषैः युक्त  
+युक्त  
+युक्त: : : : इमान्  
+इमान्  
+इमान् लोकान्  
+लोकान्  
+लोकान् त्वं  
+त्वं  
+त्वं नियन्तृत्वेन  
+नियन्तृत्वेन  
+नियन्तृत्वेन व्य  
+ाप्यव्य  
+ाप्य तिष्ठसि  
+तिष्ठसि  
+तिष्ठसि - Please  
+
+Please enlighten me with all the infinite glories of yours enlighten me with all the infinite glories of yours - means the way you are present pervading as means the way you are present pervading as controlle controller all the worlds consisting of all things which are ruled by you. r all the worlds consisting of all things which are ruled by you.
+
+आत्मविभूतय: - The word आत्म indicates that it is not subordinated to any one else. So bhashya is  
+त्वदसाधारण्य: - unique to you only.  
+अर्हसि – This word which denotes योग्यत्व actually is used in the sense of prayer. Arjuna prays  
+
+Lord to enlighten him about his vibhutis. But the glories of Lord being infinite, Bhagavan also cannot tell about them completely and Arjuna also cannot understand completely and so it is
+
+actually प्रकाशन – enlightening and that is indicated in bhashya as त्वमेव व्य  
+ञ्जय. Enlighten me  
+
+about the greatness of your glories is the meaning. As Kurattalvan says about thayar, it applies
+
+to Lord also देवि त्वन्महिमावधि: न हरिणा नापि त्वया ज्ञायते – shruti says यतो वाचो निवर्तन्ते etc. Here  
+
+Arjuna’s bhagya is so great that Bhagavan is directly teaching him about HIS divine glories. So Arjuna says he wants to know everything. It is very very difficult to know about such glories and that too from Bhagavan directly. Nachiketas asks Yama to teach him about Atma svarupa, moksha svarupa etc. Yama says that is not understood by even gods even now and tells nachiketas to ask for other things to test him. Nachiketas passes all tests and is bent upon
+
+knowing only that – he says न नरेणावरेण प्रोक्त: सुज्ञानाय प्रेष्ठ – this knowledge can be had only from  
+
+you who are a great acharya and anyone less cannot teach this. Here Arjuna is asking Bhagavan similarly and who else can tell about HIS vibhutis than Lord HIMSELF. Page 39 of 77
+
+[[P40]] याभि: विभूतिभि: - Bhagavan says later in this chapter itself नास्त्यन्तो विस्तरस्य मे (10-19) and so  
+bhashya is अनन्ताभि: विभूतिभि:. Meaning of विभूतिभि: is explained as नियमन विशेषै:. And the  
+नियमनविशेष is well established in shrutis and the pervasion is not like ether and others and so  
+bhashya is नियन्तृत्वेन व्य  
+ाप्य. The shrutis says अन्त: प्रविष्ट: शास्ता जनानाम् (य.आ.3-10), अन्तरो यमयति  
+(बृ.3-7) and so on. व्य  
+ाप्य तिष्ठसि – These words remind the shruti vakya अन्तर्बहिश्च  
+तत्सर्वं व्य  
+ाप्य नारायण: स्थित:.  
+
+Sloka
+</details>

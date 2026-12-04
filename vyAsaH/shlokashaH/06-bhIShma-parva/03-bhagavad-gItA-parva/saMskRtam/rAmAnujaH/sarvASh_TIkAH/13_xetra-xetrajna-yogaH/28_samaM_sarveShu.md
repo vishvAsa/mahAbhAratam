@@ -81,3 +81,111 @@ Conversely the purport is that he who sees the Atman, only as characterised by t
 
 'Verily, by seeing the lord (soul) abiding alike everywhere, one causes not to his self mental injury; thereby doth he pass to the highest goal.'footnote{I draw the attention of the readers to the excellent article: 'Theosophical Axioms illustrated,' No. II. Religious consciousness, by W. A. Mayers (Theosophist for Octr: 1898 p. 31, 32 where reference is made to the 'Spiritual Soul as the Basis of Unity' &c., much in accord with Rāmānuja's System.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P99]] Sloka 13.28
+
+समं प¸यिzह सवRF समविTथतमी•रम् ।  
+न हिनTnयाnमनाnमानं ततो याति परां गतिम् ।। 28 ॥  
+सवRF In all bodies such as that of deva, manushya and others समविTथतम् being present as their  
+support ई•रं one who is the Lord of those respective bodies, that Jivatman समं प¸यन् knowing  
+that he is similar being of the form of consciousness only आnमना through their mind आnमानं his  
+own Self न हिनिTत does not injure himself. तत: So परां गßतं याति he knows the Self as is and  
+
+through self realization he attains liberation.
+
+सवRF - देवा}दशरीरेषु तxŒछेषिnवेन आधारतया नियzतृतया च िTथतम्, ई•रम् - आnमानं देवा}द विषमाकारवियुhं  
+pानैकाकारतया समं प¸यन्, आnमना - मनसा Tवम् आnमानं न हिनिTत - रrति, संसारात् मोचयति; ततः - तTमात्  
+pातृतया सवRF समानाकारदशRनात् परां गßतं याति - गoयत इति गतिः, परं गzत°ं यथावत् अविTथतम् आnमानं ]ाèोति  
+। देवा‰ाकारयुhतया सवRF विषमम् आnमानं प¸यन् आnमानं हिनिTत, भवजलधिमLये ]िrपति ।  
+
+Page 99 of 112 [[P100]] These aspects are stressed again and again because they are so difficult to put to practice. It is easy to read and understand but to practice it every minute is impossible. But shruti also keeps
+
+teaching again and again without getting bored they say – ¹ुतीनां जामिता नािTत – shrrutis do not  
+have boredom. So here Bhagavan is teaching this aspect of समदशRन, देहाnमविवेक etc in many  
+
+many ways.
+
+सवRF - देवा}दशरीरेषु तxŒछेषिnवेन आधारतया नियzतृतया च िTथतम्, - सवRF means in bodies such as deva,  
+
+manushya and others, being present as the master, supporter and controller,
+
+ई•रम् – आnमानं – means the Individual Self,  
+देवा}द विषमाकारवियुhं pानैकाकारतया समं प¸यन्,- perceiving the individual Self as being detached  
+
+from the different forms such as deva and others and being similar due to being only of the form of consciousness,
+
+आnमना - मनसा Tवम् आnमानं न हिनिTत - रrति, संसारात् मोचयति; - आnमना means with the mind, न हिनिTत  
+
+means protects his own Self, means releases himself from samsara.
+
+ततः - तTमात् pातृतया सवRF समानाकारदशRनात्, - तत: means for that reason, that is, for the reason of  
+
+perceiving similarity in all selves due to their nature of knowership,
+
+परां गßतं याति - गoयत इति गतिः, परं गzत°ं यथावत् अविTथतम् आnमानं ]ाèोति – गति: means that which is  
+
+attained. Meaning is he will attain the true nature Self, which is to be attained.
+
+देवा‰ाकारयुhतया सवRF विषमम् आnमानं प¸यन् आnमानं हिनिTत, भवजलधिमLये ]िrपति – One who sees the  
+
+individual selves present in various bodies such as that of deva, manushya and others as different (identifying them with the respective bodies) destroys his self, means hurls himself into the middle of the ocean of samsara.
+
+The समदशRन which is being taught is praised here by telling about the fruits of such  
+
+samadarshana.
+
+सवRF - देवा}दशरीरेषु – In the 33rd sloka it is going to be told as सवRFाविTथतो देहे. Keeping that in mind  
+the word सवRF is explained here as देवा}दशरीरेषु.  
+
+Page 100 of 112
+
+[[P101]] तxŒछेषिnवेन आधारतया नियzतृतया च िTथतम्, ई•रम् - आnमानं – The word ई•र in the sloka means शेषिnव  
+and नियzतॄnव. One who rules is Ishvara. It is as told earlier भताR भोhा महे•र: (22). So the upasarga  
+सम् in समविTथतम् is explained as तnŒछेषिnवेन etc. And as per the context, ई•रम् is individual Self  
+
+here who is the lord of the body, senses etc.
+
+देवा}द विषमाकारवियुhं pानैकाकारतया समं प¸यन्, - समं प¸यन् in sloka is used to negate the differences  
+in bodies such as that of deva, manushya and others which is happening due to देहाnमाभिमान.  
+On examining what as told earlier and what is going to be told later as यावत् सÇायते }किˆत् सnवं  
+Tथावरजkगमम् । rेFrेFpसंयोगात् तिtि© भरतषRभ (26) and next यदा भूतपृथÍभावम् (30), it is clear that the  
+
+differences associated with various forms such as that if deva, manushya and others is negated.
+
+That is told here as देवा}द विषमाकारवियुhं.  
+आnमना - मनसा Tवम् आnमानं – Since the Individual Self is the one subjected to ßहंसा it applies to  
+संसा…र आnमा. The self getting immersed in the ocean of samsara is the cruelty that he is  
+
+subjected to.
+
+न हिनिTत - रrति, संसारात् मोचयति; - Since the Atman is nitya or eternal, even for one who sees  
+
+differences in selves identifying with body, the self cannot be destroyed or subjected to cruelty
+
+in the real nature. So the actual meaning of न हिनिTत is explained as something which is good  
+for one and can be achieved with समदशRन and that is explained as रrति, संसारात् मोचयति.  
+
+Rescues self from drowning in the ocean of samsara.
+
+ततः - तTमात् pातृतया सवRF समानाकारदशRनात् परां गßतं याति - गoयत इति गतिः, परं गzत°ं यथावत् अविTथतम्  
+आnमानं ]ाèोति – Again since it is Jivatma Prakarana, परां गßतं याति is attaining the true nature of  
+Self. The meaning of परगति is explained as told earlier also, अ°hोrर इnयुh: तमा»: परमां गतिम् (8-  
+21) where it was commented as ]कृति संसगR वियुh TवiपेणाविTथत: आnमा. So here also explained as  
+यथावत् अविTथतम् आnमानं ]ाèोति. So समदशRन told here is उभयकारण – रrण from संसार and आnम]ािm  
+
+both.
+
+देवा‰ाकारयुhतया सवRF विषमम् आnमानं प¸यन् आnमानं हिनिTत, भवजलधिमLये ]िrपति – The meaning of  
+हिनिTत has to be understood. Earlier it was told about atma svarupa as अŒछे‰ोयमदाæोयम्  
+अ¼ले‰ोऽशो¤य एव च, कं घातयति हिzत कम् (2-24, 2-21) etc. So what is the meaning of ßहंसा for Atman  
+
+Page 101 of 112
+
+[[P102]] is clarified as भवजलधिमLये ]िrपति. That is himsaa as far as atman is concerned, getting drowned  
+
+in the ocean of transmigration.
+
+So even in this sloka, the differential characteristic between the cause of samsara and cause of moksha is shown by teaching the nature of prakruti and purusha. If one identifies body with self, that becomes the cause of samsara while perceiving the difference due to the self being of the form of consciousness in all bodies becomes the cause of moksha.
+</details>

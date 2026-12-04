@@ -82,3 +82,290 @@ compassion, sweetness, majesty, magnanimity, heroism, valour, might, omniscience
 
 'If, to firmly plant in me the mind, thou art unable, then by means of practice, seek, Dhanañjaya! to reach Me.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P15]] Sloka 12.9
+
+अथ  
+अथ चित्तं  
+चित्तं  
+चित्तं समाधातुं  
+समाधातुं  
+समाधातुं न शक्नोषि  
+शक्नोषि  
+शक्नोषि मयि  
+मयि  
+मयि स्थिरम्  
+स्थिरम्  
+स्थिरम् ।  
+
+Page 15 of 40
+
+[[P16]] अभ्यासयोगेन  
+अभ्यासयोगेन ततो  
+ततो  
+ततो मामिच्छाप्तुं  
+मामिच्छाप्तुं  
+मामिच्छाप्तुं धनञ्जय  
+धनञ्जय  
+धनञ्जय ।।।।।।।। 9 ॥  
+9 ॥  
+अथ मयि चित्तं स्थिरं समाधातुं न शक्नोषि If you are not able to fix your mind firmly in ME तत: for that  
+reason only, धनञ्जय Hey Arjuna, अभ्यासयोगेन by means of remembering ME again and again माम्  
+आप्तुम् इच्छ desire to attain ME.  
+अथ  
+अथ सहसा  
+सहसा  
+सहसा एव  
+एव  
+एव मयि  
+मयि  
+मयि स्थिरं  
+स्थिरं  
+स्थिरं चित्तं  
+चित्तं  
+चित्तं समाधातुं  
+समाधातुं  
+समाधातुं न शक्नोषि  
+शक्नोषि  
+शक्नोषि, , , , ततः  
+ततः  
+ततः अभ्यासयोगेन  
+अभ्यासयोगेन  
+अभ्यासयोगेन माम्  
+माम्  
+माम् आप्तुम्  
+आप्तुम्  
+आप्तुम् इच्छ  
+इच्छ  
+इच्छ – स्  
+वाभाविकानवधिकातिशयस्  
+वाभाविकानवधिकातिशय-सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य-सौशील्य  
+सौशील्य  
+सौशील्य-सौहार्द  
+सौहार्द  
+सौहार्द-वात्सल्य  
+वात्सल्य  
+वात्सल्य-कारुण्य  
+कारुण्य  
+कारुण्य-माधुर्य  
+माधुर्य  
+माधुर्य-गाम्भीर्यौदार्यशौर्य  
+गाम्भीर्यौदार्यशौर्य  
+गाम्भीर्यौदार्यशौर्य-वीर्य  
+वीर्य  
+वीर्य-पराक्रम  
+पराक्रम  
+पराक्रम-सा  
+सा  
+सार्वज्ञ  
+र्वज्ञ  
+र्वज्ञ-  
+सत्यकामत्व  
+सत्यकामत्व-सत्यसंकल्पत्व  
+सत्यसंकल्पत्व  
+सत्यसंकल्पत्व-सर्वेश्वरत्व  
+सर्वेश्वरत्व  
+सर्वेश्वरत्व-सकलकारणत्वाद्यसंख्येयकल्याण  
+सकलकारणत्वाद्यसंख्येयकल्याण  
+सकलकारणत्वाद्यसंख्येयकल्याण-गुणसागरे  
+गुणसागरे  
+गुणसागरे निखिलहेयप्रत्यनीके  
+निखिलहेयप्रत्यनीके  
+निखिलहेयप्रत्यनीके मयि  
+मयि  
+निरतिशयप्रेमगर्भ  
+निरतिशयप्रेमगर्भ-स्मृत्यभ्यासयोगेनस्  
+मृत्यभ्यासयोगेनस्  
+मृत्यभ्यासयोगेन स्थिरं  
+स्थिरं  
+स्थिरं चित्तसमाधानं  
+चित्तसमाधानं  
+चित्तसमाधानं लब्ध्वा  
+लब्ध्वा  
+लब्ध्वा मां  
+मां  
+मां प्राप्तुम्  
+प्राप्तुम्  
+प्राप्तुम् इच्छ  
+इच्छ  
+इच्छ ।  
+अथ  
+अथ सहसा  
+सहसा  
+सहसा एव  
+एव  
+एव मयि  
+मयि  
+मयि स्थिरं  
+स्थिरं  
+स्थिरं चित्तं  
+चित्तं  
+चित्तं समाधातुं  
+समाधातुं  
+समाधातुं न शक्नोषि  
+शक्नोषि  
+शक्नोषि, , , , - If you are not able to fix your mind firmly in ME at  
+
+If you are not able to fix your mind firmly in ME at
+
+ONCE,  
+ततः  
+ततः अभ्यासयोगेन  
+अभ्यासयोगेन  
+अभ्यासयोगेन माम्  
+माम्  
+माम् आप्तुम्  
+आप्तुम्  
+आप्तुम् इच्छ  
+इच्छ  
+इच्छ – for that reason only desire to attain ME by means of repeated  
+
+for that reason only desire to attain ME by means of repeated practice,
+
+practice, स्  
+वाभाविकानवधिकातिशयस्  
+वाभाविकानवधिकातिशय-सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य-सौशील्य  
+सौशील्य  
+सौशील्य-सौहार्द  
+सौहार्द  
+सौहार्द-वात्सल्य  
+वात्सल्य  
+वात्सल्य-कारु  
+कारु  
+कारुण्य  
+ण्य  
+ण्य-माधुर्य  
+माधुर्य  
+माधुर्य-गाम्भीर्यौदार्यशौर्य  
+गाम्भीर्यौदार्यशौर्य  
+गाम्भीर्यौदार्यशौर्य-वीर्य  
+वीर्य  
+वीर्य-पराक्रम  
+पराक्रम  
+पराक्रम-सार्वज्ञ  
+सार्वज्ञ  
+सार्वज्ञ-  
+सत्यकामत्व  
+सत्यकामत्व-सत्यसंकल्पत्व  
+सत्यसंकल्पत्व  
+सत्यसंकल्पत्व-सर्वेश्वरत्व  
+सर्वेश्वरत्व  
+सर्वेश्वरत्व-सकलकारणत्वाद्यसंख्येयकल्याण  
+सकलकारणत्वाद्यसंख्येयकल्याण  
+सकलकारणत्वाद्यसंख्येयकल्याण-गुणसागरे  
+गुणसागरे  
+गुणसागरे निखिलहेयप्रत्यनीके  
+निखिलहेयप्रत्यनीके  
+निखिलहेयप्रत्यनीके मयि  
+मयि  
+मयि – In ME  
+
+In ME who is an ocean of natural unsurpassable innumerable most exalted who is an ocean of natural unsurpassable innumerable most exalted auspicious auspicious auspicious qualities such qualities such as
+
+as सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य-सौशील्य  
+सौशील्य  
+सौशील्य-सौहार्द  
+सौहार्द  
+सौहार्द-वात्सल्य  
+वात्सल्य  
+वात्सल्य-कारुण्य  
+कारुण्य  
+कारुण्य-माधुर्य  
+माधुर्य  
+माधुर्य-गाम्भीर्यौदार्यशौर्य  
+गाम्भीर्यौदार्यशौर्य  
+गाम्भीर्यौदार्यशौर्य-वीर्य  
+वीर्य  
+वीर्य-पराक्रम  
+पराक्रम  
+पराक्रम-सार्वज्ञ  
+सार्वज्ञ  
+सार्वज्ञ-सत्यकामत्व  
+सत्यकामत्व  
+सत्यकामत्व-सत्यसंकल्पत्व  
+सत्यसंकल्पत्व  
+सत्यसंकल्पत्व-  
+सर्वेश्वरत्व  
+सर्वेश्वरत्व-सकलकारणत्वाद्यसंख्येयकल्याण  
+सकलकारणत्वाद्यसंख्येयकल्याण  
+सकलकारणत्वाद्यसंख्येयकल्याण गुण  
+गुण  
+गुणs, and of the nature opposed to everything defiling,  
+
+s, and of the nature opposed to everything defiling, (beauty, affability, friendliness, affection, compassion, sweetness, majesty, magnanimity, heroism, valour, might, omniscience)
+
+निरतिशयप्रेमगर्भ  
+निरतिशयप्रेमगर्भ-स्मृत्यभ्यासयोगेनस्  
+मृत्यभ्यासयोगेनस्  
+मृत्यभ्यासयोगेन स्थिरं  
+स्थिरं  
+स्थिरं चित्तसमाधानं  
+चित्तसमाधानं  
+चित्तसमाधानं लब्ध्वा  
+लब्ध्वा  
+लब्ध्वा मां  
+मां  
+मां प्राप्तुम्  
+प्राप्तुम्  
+प्राप्तुम् इच्छ  
+इच्छ  
+इच्छ – by means of  
+
+by means of
+
+by means of स्मृतिस्  
+मृतिस्  
+मृति-अभ्यासयोग  
+अभ्यासयोग  
+अभ्यासयोग –  
+
+practice practice of repeated remembrance filled with incomparable prema or bhakti, having attained of repeated remembrance filled with incomparable prema or bhakti, having attained steady equanimity of mind, desire to attain ME.
+
+****** additional notes If chitta samadhaana has set in, one can move to bhaktiyoga directly. This comes out of Bhagavat-karmas. If one is engaged in bhagavat-karmas repeatedly (abhyaasa), it can lead to Page 16 of 40 [[P17]] chitta samaadhaana and then one can move to bhaktiyoga. This is a secret teaching in this chapter which is not expressed in words but can be inferred. Samyak aadheeyate is
+
+samaadhaanam – chitta samaadhaanam. -- *******  
+
+When the mind is snatched by the desire for senses, how can one get equanimity of mind in Paramatman who has not been seen so far? Knowing this thinking of Arjuna, Krishna tells him
+
+the means to attain चित्तसमाधान in this sloka.  
+
+If it was not possible to fix one’s mind in Paramatman Bhagavan would not have taught that in
+
+the first place. So what was taught as मय्येव मन आधत्स्व is not going to be futile. If one is not able  
+
+to fix the mind at ONCE in paramatman in such a way, then Bhagavan says one should resort to
+
+this. The word सहसैव in bhashya is significant.  
+स्थिरम् – This is क्रियाविशेषण and does not quality mind because mind is always unsteady. So the  
+anvaya here is स्थिरं समाधातुम्.  
+तत: - For that reason – that is not able to attain equanimity of mind at once.  
+Then what should be the object of remembrance and how is it possible is all explained as स्  
+वाभाविकानवधिकातिशय-सौन्दर्य-सौशील्य-सौहार्द-वात्सल्य-कारुण्य-माधुर्य-गाम्भीर्यौदार्यशौर्य-वीर्य-पराक्रम-सार्वज्ञ-  
+सत्यकामत्व-सत्यसंकल्पत्व-सर्वेश्वरत्व-सकलकारणत्वाद्यसंख्येयकल्याण-गुणसागरे निखिलहेयप्रत्यनीके मयि.  
+
+Each and every quality of Bhagavan attracts the mind. The auspicious qualities of Bhagavan are listed in order to show that loving devotion and desire arises to attain such Lord as HE is the one who is capable and who is the cause of removing everything other than HIMSELF from our
+
+mind. The attribute सकलकारणत्व indicates that HE is the cause of all and so he has the natural  
+
+love of a father towards all. And to remove any doubts that there is even an iota of defect, the
+
+attribute निखिलहेयप्रत्यनीके is added. His very nature is opposed to evil.  
+निरतिशयप्रेमगर्भ – Indicates that there should be no विपरीताभ्यास. The अभ्यास told is with loving  
+devotion unlike Hiranya and others who also had अभ्यास but with hatred.  
+
+Page 17 of 40
+
+[[P18]] अभ्यासयोगेन – अभ्यास is establishing the mind again and again repeatedly in the आलम्बन or object  
+of thought. That itself is योग or means. In Gita and योगानुशासन the means to controlling the mind  
+is told as अभ्यास and वैराग्य.  
+स्थिरं चित्तसमाधानं लब्ध्वा – It is not mere अभ्यास which leads to the goal but through equanimity of  
+mind or चित्तसमाधान only is confirmed by this.
+</details>

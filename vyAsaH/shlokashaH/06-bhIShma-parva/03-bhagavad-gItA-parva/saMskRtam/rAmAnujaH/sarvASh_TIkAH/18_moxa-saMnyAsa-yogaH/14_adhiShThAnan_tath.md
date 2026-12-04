@@ -526,3 +526,1080 @@ The purport is this: By means of his senses, body etc., granted by the Supreme S
 
 ‘The Seat and the Actor, and the various Instruments, and their several Functions of various sorts and then Divinity as well, the fifth.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P37]] 18.14, 18 18.14, 18.15 .15
+
+तद्  
+तद् इदम्  
+इदम्  
+इदम् आह  
+आह  
+आह -  
+
+Bhagavan tells that decision in accordance with the shrutis. Page 37 of 83 [[P38]] The next two slokas are not repetitions but they explain in detail what was told earlier. It also indicates that what is being told is as per what is established in the shruti and other views are opposed to this.
+
+अधिष्ठानं  
+अधिष्ठानं तथा  
+तथा  
+तथा कर्ता  
+कर्ता  
+कर्ता करणं  
+करणं  
+करणं च पृथग्विधम्  
+पृथग्विधम्  
+पृथग्विधम् ।  
+विविधा  
+विविधा च पृथक्  
+पृथक्  
+पृथक् चेष्टा  
+चेष्टा  
+चेष्टा दैवं  
+दैवं  
+दैवं चैवात्र  
+चैवात्र  
+चैवात्र पञ्चमम्  
+पञ्चमम्  
+पञ्चमम् ।।।।।।।। 14 ॥  
+14 ॥  
+शरीरवाङ्मनोभिर्यत्कर्म  
+शरीरवाङ्मनोभिर्यत्कर्म प्रारभते  
+प्रारभते  
+प्रारभते नरः  
+नरः  
+नरः ।  
+न्याय्यं  
+न्याय्यं वा  
+वा  
+वा विपरीतं  
+विपरीतं  
+विपरीतं वा  
+वा  
+वा पञ्चैते  
+पञ्चैते  
+पञ्चैते तस्य  
+तस्य  
+तस्य हेतवः  
+हेतवः  
+हेतवः ।।।।।।।। 15 ॥  
+15 ॥  
+अधिष्ठानं The body, तथा कर्ता and the doer, Jivatman, पृथग्विधं करणं च and the different senses  
+विविधा च पृथक्चेष्टा: the different functions of vaayu which exists differently as praana, apaana etc.  
+अत्र among them which are the causes of action पञ्चमं दैवं च the fifth which is Paramatman पञ्च एते  
+all these five, न्याय्यं वा in accordance with shastras, विपरीतं वा or what is prohibited यत् कर्म  
+whatever karma नर: शरीरवाङ्मनोभि: प्रारभते man starts with body, speech and mind, तस्य हेतव: for  
+
+such karma they are the causes.
+
+न्याय्ये  
+न्याय्ये – शास्त्रसिद्धे  
+शास्त्रसिद्धे  
+शास्त्रसिद्धे, विपरीते  
+विपरीते  
+विपरीते - प्रतिषिद्धे  
+प्रतिषिद्धे  
+प्रतिषिद्धे वा  
+वा  
+वा सर्वस्मिन्  
+सर्वस्मिन्  
+सर्वस्मिन् कर्मणि  
+कर्मणि  
+कर्मणि शारीरे  
+शारीरे  
+शारीरे, वाचिके  
+वाचिके  
+वाचिके, मानसे  
+मानसे  
+मानसे च पञ्च  
+पञ्च  
+पञ्च एते  
+एते  
+एते हेतवः  
+हेतवः  
+हेतवः । अधिष्ठानं  
+अधिष्ठानं  
+अधिष्ठानं –  
+शरीरम्  
+शरीरम्; अधिष्ठीयते  
+अधिष्ठीयते  
+अधिष्ठीयते जीवात्मना  
+जीवात्मना  
+जीवात्मना इति  
+इति  
+इति महाभूतसंघातरूपं  
+महाभूतसंघातरूपं  
+महाभूतसंघातरूपं शरीरम्  
+शरीरम्  
+शरीरम् अधिष्ठानम्  
+अधिष्ठानम्  
+अधिष्ठानम् । तथा  
+तथा  
+तथा कर्ता  
+कर्ता  
+कर्ता – जीवात्मा  
+जीवात्मा  
+जीवात्मा; अस्य  
+अस्य  
+अस्य जीवात्मनः  
+जीवात्मनः  
+ज्ञातृत्वं  
+ज्ञातृत्वं कर्तृत्वं  
+कर्तृत्वं  
+कर्तृत्वं च - ' ' ' 'ज्ञोऽत  
+ज्ञोऽत  
+ज्ञोऽत एव  
+एव  
+एव' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-18) ' 18) '
+
+18) 'कर्ता  
+कर्ता  
+कर्ता शास्त्रार्थवत्त्वात्  
+शास्त्रार्थवत्त्वात्  
+शास्त्रार्थवत्त्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-33)
+
+33)
+
+33) इति  
+इति  
+इति च सूत्रोपपादितम्  
+सूत्रोपपादितम्  
+सूत्रोपपादितम् । करणं  
+करणं  
+च पृथग्विधम्  
+पृथग्विधम्  
+पृथग्विधम् - वाक्पाणिपादादिपञ्चकं  
+वाक्पाणिपादादिपञ्चकं  
+वाक्पाणिपादादिपञ्चकं समनस्कं  
+समनस्कं  
+समनस्कं कर्मेन्द्रियम्  
+कर्मेन्द्रियम्  
+कर्मेन्द्रियम्, , , , पृथग्विधं  
+पृथग्विधं  
+पृथग्विधं - कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ पृथग्व्य  
+ापारम्  
+पृथग्व्य  
+ापारम् । विविधा  
+विविधा  
+विविधा च पृथक्  
+पृथक्  
+चेष्टा  
+चेष्टा - चेष्टाशब्देन  
+चेष्टाशब्देन  
+चेष्टाशब्देन पञ्चात्मा  
+पञ्चात्मा  
+पञ्चात्मा वायुः  
+वायुः  
+वायुः अभिधीयते  
+अभिधीयते  
+अभिधीयते, , , , तद्वृत्तिवा  
+तद्वृत्तिवा  
+तद्वृत्तिवाचिना  
+चिना  
+चिना । शरीरेन्द्रियधारकस्य  
+शरीरेन्द्रियधारकस्य  
+शरीरेन्द्रियधारकस्य प्राणापानादिभेदभिन्नस्  
+य  
+प्राणापानादिभेदभिन्नस्  
+य वायोः  
+वायोः  
+पञ्चात्मनो  
+पञ्चात्मनो विविधा  
+विविधा  
+विविधा च चेष्टा  
+चेष्टा  
+चेष्टा - विविधा  
+विविधा  
+विविधा वृत्तिः  
+वृत्तिः  
+वृत्तिः । दैवं  
+दैवं  
+दैवं च एव  
+एव  
+एव अत्रअत्रअत्रअत्र पञ्चमम्  
+पञ्चमम्  
+पञ्चमम् - अत्रअत्रअत्रअत्र - कर्महेतुकलापे  
+कर्महेतुकलापे  
+कर्महेतुकलापे दैवं  
+दैवं  
+दैवं पञ्चमम्  
+पञ्चमम्  
+पञ्चमम् - परमात्मा  
+परमात्मा  
+अन्तर्यामी  
+अन्तर्यामी कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ प्रधानहेतुः  
+प्रधानहेतुः  
+प्रधानहेतुः इति  
+इति  
+इति अर्थः  
+अर्थः  
+अर्थः । उक्तं  
+उक्तं  
+उक्तं हि  
+हि  
+हि ' ' ' 'सर्वस्य  
+सर्वस्य  
+सर्वस्य चाहं  
+चाहं  
+चाहं हृदि  
+हृदि  
+हृदि सन्निवि  
+सन्निवि  
+सन्निविष्टोष्टोष्टोष्टो मत्तः  
+मत्तः  
+मत्तः स्मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनं च ।' (15  
+
+' (15 ' (15-15)
+
+15)
+
+इति  
+इति । वक्ष्यति  
+वक्ष्यति  
+वक्ष्यति च - ' ' ' 'ईश्वरः  
+ईश्वरः  
+ईश्वरः सर्वभूतानां  
+सर्वभूतानां  
+सर्वभूतानां हृद्देशेऽर्जुन  
+हृद्देशेऽर्जुन  
+हृद्देशेऽर्जुन तिष्ठति  
+तिष्ठति  
+तिष्ठति । भ्रामयन्  
+भ्रामयन्  
+भ्रामयन् सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि यन्त्रारूढानि  
+यन्त्रारूढानि  
+यन्त्रारूढानि मायया  
+मायया  
+मायया ।।।।।।।।' (18  
+
+' (18 ' (18-61)
+
+61)
+
+61) इति  
+इति  
+इति ।  
+परमात्मायत्तं  
+परमात्मायत्तं च जीवात्मनः  
+जीवात्मनः  
+जीवात्मनः कर्तृत्वम्  
+कर्तृत्वम्  
+कर्तृत्वम् - ' ' ' 'परात्तु  
+परात्तु  
+परात्तु तच्छुतेः  
+तच्छुतेः  
+तच्छुतेः' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-41)
+
+41)
+
+41) इति  
+इति  
+इति उपपादितम्  
+उपपादितम्  
+उपपादितम् । ननु  
+ननु  
+ननु एवं  
+एवं  
+एवं, परमात्मायत्ते  
+परमात्मायत्ते  
+जीवात्मनः  
+जीवात्मनः कर्तृत्वे  
+कर्तृत्वे  
+कर्तृत्वे जीवात्मा  
+जीवात्मा  
+जीवात्मा कर्मणि  
+कर्मणि  
+कर्मणि अनियोज्यो  
+अनियोज्यो  
+अनियोज्यो भवति  
+भवति  
+भवति इति  
+इति  
+इति विधिनिषेध  
+विधिनिषेध  
+विधिनिषेध-शास्त्राणि  
+शास्त्राणि  
+शास्त्राणि अनर्थकानि  
+अनर्थकानि  
+अनर्थकानि स्युःस्  
+युःस्  
+युः । इदम्  
+इदम्  
+इदम् अपि  
+अपि  
+अपि चोद्यं  
+चोद्यं  
+सूत्रकारेण  
+सूत्रकारेण एव  
+एव  
+एव परिहृतम्  
+परिहृतम्  
+परिहृतम् - ' ' ' 'कृतप्रयत्नापेक्षस्तु  
+कृतप्रयत्नापेक्षस्तु  
+कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः  
+विहितप्रतिषिद्धावैयर्थ्यादिभ्यः  
+विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-42)
+
+42)
+
+42) इति  
+इति  
+इति । एतद्  
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति -  
+परमात्मना  
+परमात्मना दत्तैः  
+दत्तैः  
+दत्तैः तदाधारैः  
+तदाधारैः  
+तदाधारैः च करणकलेवरादिभिः  
+करणकलेवरादिभिः  
+करणकलेवरादिभिः तदाहितशक्तिभिः  
+तदाहितशक्तिभिः  
+तदाहितशक्तिभिः स्वयंस्  
+वयंस्  
+वयं च जीवात्मा  
+जीवात्मा  
+जीवात्मा तदाधारः  
+तदाधारः  
+तदाधारः तदाहितशक्तिः  
+तदाहितशक्तिः  
+तदाहितशक्तिः सन्  
+सन्  
+कर्मनिष्पत्तये  
+कर्मनिष्पत्तये स्वेच्छयास्  
+वेच्छयास्  
+वेच्छया करणाद्यधिष्ठानाकारं  
+करणाद्यधिष्ठानाकारं  
+करणाद्यधिष्ठानाकारं प्रयत्नं  
+प्रयत्नं  
+प्रयत्नं च आरभते  
+आरभते  
+आरभते; तद  
+तद  
+तदनन्तरं  
+नन्तरं  
+नन्तरं तदन्तरवस्थित  
+तदन्तरवस्थित  
+तदन्तरवस्थित: परमात्मा  
+परमात्मा  
+परमात्मा स्वानुमतिदानेनस्  
+वानुमतिदानेनस्  
+वानुमतिदानेन तंतंतंतं  
+
+Page 38 of 83
+
+[[P39]] प्रवर्तयति  
+प्रवर्तयति इति  
+इति  
+इति जीवस्य  
+जीवस्य  
+जीवस्य अपि  
+अपि  
+अपि स्वबुद्ध्यास्  
+वबुद्ध्यास्  
+वबुद्ध्या एव  
+एव  
+एव प्रवृत्तिहेतुत्वम्  
+प्रवृत्तिहेतुत्वम्  
+प्रवृत्तिहेतुत्वम् अस्ति  
+अस्ति  
+अस्ति । यथा  
+यथा  
+यथा गुरुतरशिलामहीरुहादि  
+गुरुतरशिलामहीरुहादि  
+गुरुतरशिलामहीरुहादि - चलनादिफलप्रवृत्तिषु  
+चलनादिफलप्रवृत्तिषु  
+बहुपुरुषसा  
+बहुपुरुषसाध्य  
+ध्य  
+ध्यसुसुसुसु बहूनां  
+बहूनां  
+बहूनां हेतुत्वं  
+हेतुत्वं  
+हेतुत्वं विधिनिषेधभाक्त्वं  
+विधिनिषेधभाक्त्वं  
+विधिनिषेधभाक्त्वं च इति  
+इति  
+इति ।  
+न्याय्ये  
+न्याय्ये – शास्त्रसिद्धे  
+शास्त्रसिद्धे  
+शास्त्रसिद्धे, विपरीते  
+विपरीते  
+विपरीते - प्रतिषिद्धे  
+प्रतिषिद्धे  
+प्रतिषिद्धे वा  
+वा  
+वा सर्वस्मिन्  
+सर्वस्मिन्  
+सर्वस्मिन् कर्मणि  
+कर्मणि  
+कर्मणि शारीरे  
+शारीरे  
+शारीरे, वाचिके  
+वाचिके  
+वाचिके, मानसे  
+मानसे  
+मानसे च पञ्च  
+पञ्च  
+पञ्च एते  
+एते  
+एते हेतवः  
+हेतवः  
+हेतवः – In all acts  
+
+In all acts tha that are either nyaayya t are either nyaayya t are either nyaayya – meaning as per what is enjoined in the shastras, or vipareeta meaning as per what is enjoined in the shastras, or vipareeta meaning as per what is enjoined in the shastras, or vipareeta – what is what is prohibited by shruti, all acts performed with the body or speech or mind prohibited by shruti, all acts performed with the body or speech or mind – these five are causes. these five are causes.
+
+अधिष्ठानं  
+अधिष्ठानं – शरीरम्  
+शरीरम्  
+शरीरम्; अधिष्ठीयते  
+अधिष्ठीयते  
+अधिष्ठीयते जीवात्मना  
+जीवात्मना  
+जीवात्मना इति  
+इति  
+इति महाभूतसंघातरूपं  
+महाभूतसंघातरूपं  
+महाभूतसंघातरूपं शरी  
+शरी  
+शरीरम्  
+रम्  
+रम् अधिष्ठानम्  
+अधिष्ठानम्  
+अधिष्ठानम् – what are those five?  
+
+what are those five?
+
+First is adhishthaana First is adhishthaana – shareera or body. It is presided over by Jivatman and is the shareera or body. It is presided over by Jivatman and is the conglomeration of the five great elements. That shareera is said to be adhishthaana.
+
+तथा  
+तथा कर्ता  
+कर्ता  
+कर्ता – जीवात्मा  
+जीवात्मा  
+जीवात्मा; - In the same way, the d  
+
+In the same way, the d In the same way, the doer oer oer – who is Jivatman.
+
+who is Jivatman.
+
+अस्य  
+अस्य जीवात्मनः  
+जीवात्मनः  
+जीवात्मनः ज्ञातृत्वं  
+ज्ञातृत्वं  
+ज्ञातृत्वं कर्तृत्वं  
+कर्तृत्वं  
+कर्तृत्वं च - ' ' ' 'ज्ञोऽत  
+ज्ञोऽत  
+ज्ञोऽत एव  
+एव  
+एव' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-18) ' 18) '
+
+18) 'कर्ता  
+कर्ता  
+कर्ता शास्त्रार्थवत्त्वात्  
+शास्त्रार्थवत्त्वात्  
+शास्त्रार्थवत्त्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-33)
+
+33)
+
+33) इति  
+इति  
+इति च  
+सूत्रोपपादितम्  
+सूत्रोपपादितम् – The knowership and doership of the Jivatman is established in the brahma sutras,  
+
+The knowership and doership of the Jivatman is established in the brahma sutras, ‘The Jivatma ‘The Jivatman is a knower, for the same reason (that it is told in shrutis so)’ and ‘Jivatman is a n is a knower, for the same reason (that it is told in shrutis so)’ and ‘Jivatman is a doer. Because shastra is purposeful’.
+
+करणं  
+करणं च पृथग्विधम्  
+पृथग्विधम्  
+पृथग्विधम् - वाक्पाणिपादादिपञ्चकं  
+वाक्पाणिपादादिपञ्चकं  
+वाक्पाणिपादादिपञ्चकं समनस्कं  
+समनस्कं  
+समनस्कं कर्मेन्द्रियम्  
+कर्मेन्द्रियम्  
+कर्मेन्द्रियम्,– The next is ‘karanam ca pruthakvidham’  
+
+The next is ‘karanam ca pruthakvidham’
+
+The next is ‘karanam ca pruthakvidham’ – karanam means the karmen karanam means the karmendriyas or five organs of action driyas or five organs of action driyas or five organs of action – vaak, paani, paada, paayu and vaak, paani, paada, paayu and upastha and mind,
+
+पृथग्विधं  
+पृथग्विधं - कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ पृथग्व्य  
+ापारम्  
+पृथग्व्य  
+ापारम् – pruthag vidham  
+
+pruthag vidham pruthag vidham – means they support different functions in the means they support different functions in the performance of any karma.
+
+विविधा  
+विविधा च पृथक्  
+पृथक्  
+पृथक् चेष्टा  
+चेष्टा  
+चेष्टा - चेष्टाशब्देन  
+चेष्टाशब्देन  
+चेष्टाशब्देन पञ्चा  
+पञ्चा  
+पञ्चात्मा  
+त्मा  
+त्मा वायुः  
+वायुः  
+वायुः अभिधीयते  
+अभिधीयते  
+अभिधीयते, , , , तद्वृत्तिवाचिना  
+तद्वृत्तिवाचिना  
+तद्वृत्तिवाचिना – The word ‘cheshtaa’ means  
+
+The word ‘cheshtaa’ means functions of vaayu and by that the vaayu which is of five forms is told.
+
+शरीरेन्द्रियधारकस्य  
+शरीरेन्द्रियधारकस्य प्राणापानादिभेदभिन्नस्  
+य  
+प्राणापानादिभेदभिन्नस्  
+य वायोः  
+वायोः  
+वायोः पञ्चात्मनो  
+पञ्चात्मनो  
+पञ्चात्मनो विविधा  
+विविधा  
+विविधा च चेष्टा  
+चेष्टा  
+चेष्टा - विविधा  
+विविधा  
+विविधा वृत्तिः  
+वृत्तिः  
+वृत्तिः – So vividhaa ca  
+
+So vividhaa ca pruthak pruthak cheshtaa cheshtaa cheshtaa – vaayu which supports the body and sense organs, vaayu which exists in five vaayu which supports the body and sense organs, vaayu which exists in five distinct forms such as praana, apaana etc that five distinct forms such as praana, apaana etc that five-fold vaayu’s various functions are meant by fold vaayu’s various functions are meant by this.
+
+दैवं  
+दैवं च एव  
+एव  
+एव अत्रअत्रअत्रअत्र पञ्चमम्  
+पञ्चमम्  
+पञ्चमम् - अत्रअत्रअत्रअत्र - कर्महेतुकलापे  
+कर्महेतुकलापे  
+कर्महेतुकलापे दैवं  
+दैवं  
+दैवं पञ्चमम्  
+पञ्चमम्  
+पञ्चमम् – atra m  
+
+atra m atra means in the collectivity of causes, the fifth eans in the collectivity of causes, the fifth is daiva, Page 39 of 83
+
+[[P40]] परमात्मा  
+परमात्मा अन्तर्यामी  
+अन्तर्यामी  
+अन्तर्यामी कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ  
+कर्मनिष्पत्तौ प्रधानहेतुः  
+प्रधानहेतुः  
+प्रधानहेतुः इति  
+इति  
+इति अर्थः  
+अर्थः  
+अर्थः – daiva means Paramatman who is the  
+
+daiva means Paramatman who is the innercontroller or antaryaami is the prime cause in the fulfillment of karma innercontroller or antaryaami is the prime cause in the fulfillment of karma – that is the meaning. that is the meaning.
+
+उक्तं  
+उक्तं हि  
+हि  
+हि ' ' ' 'सर्वस्य  
+सर्वस्य  
+सर्वस्य चाहं  
+चाहं  
+चाहं हृदि  
+हृदि  
+हृदि सन्निविष्टो  
+सन्निविष्टो  
+सन्निविष्टो मत्तः  
+मत्तः  
+मत्तः स्मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनंस्  
+मृतिर्ज्ञानमपोहनं च ।' (15  
+
+' (15 ' (15-15)
+
+15)
+
+15) इति  
+इति  
+इति – That was told already as ‘I am  
+
+That was told already as ‘I am present in everyone’s heart. Because of ME only remembrance, knowledge and loss of knowledge happen’,
+
+वक्ष्यति  
+वक्ष्यति च - ' ' ' 'ईश्वरः  
+ईश्वरः  
+ईश्वरः सर्वभूतानां  
+सर्वभूतानां  
+सर्वभूतानां हृद्देशेऽर्जु  
+हृद्देशेऽर्जु  
+हृद्देशेऽर्जुन तिष्ठति  
+तिष्ठति  
+तिष्ठति । भ्रामयन्  
+भ्रामयन्  
+भ्रामयन् सर्वभूतानि  
+सर्वभूतानि  
+सर्वभूतानि यन्त्रारूढानि  
+यन्त्रारूढानि  
+यन्त्रारूढानि मायया  
+मायया  
+मायया ।।।।।।।।' (18  
+
+' (18 ' (18-61)
+
+61)
+
+61) इति  
+इति  
+इति – And  
+
+And also, it is going to be told as, ‘Hey Arjuna, Ishvara is present in the heart of all beings. He spins all beings with his maaya as if they are mounted on a wheel’.
+
+परमात्मायत्तं  
+परमात्मायत्तं  
+परमात्मायत्तं च जी  
+जी  
+जीवात्मनः  
+वात्मनः  
+वात्मनः कर्तृत्वम्  
+कर्तृत्वम्  
+कर्तृत्वम् - ' ' ' 'परात्तु  
+परात्तु  
+परात्तु तच्छुतेः  
+तच्छुतेः  
+तच्छुतेः' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-41)
+
+41)
+
+41) इति  
+इति  
+इति उपपादितम्  
+उपपादितम्  
+उपपादितम् – The fact that the  
+
+The fact that the doership of Jivatman is under the control of Paramatman is established in the sutra, ‘that doership of Jivatman is given by Paramatman. Because shruti says so’.
+
+ननु  
+ननु एवं  
+एवं  
+एवं, परमात्मायत्ते  
+परमात्मायत्ते  
+परमात्मायत्ते जीवात्मनः  
+जीवात्मनः  
+जीवात्मनः कर्तृत्वे  
+कर्तृत्वे  
+कर्तृत्वे जीवात्मा  
+जीवात्मा  
+जीवात्मा कर्मणि  
+कर्मणि  
+कर्मणि अनियोज्यो  
+अनियोज्यो  
+अनियोज्यो भवति  
+भवति  
+भवति – If that is so, a doubt would arise  
+
+If that is so, a doubt would arise – If the doership of Jivatman is dependent on Paramatman, it would not be possible for shastras If the doership of Jivatman is dependent on Paramatman, it would not be possible for shastras to impose responsibility of perfor to impose responsibility of performan man mance of karma on ce of karma on ce of karma on Jivatman’.
+
+Jivatman’.
+
+इति  
+इति विधिनिषेध  
+विधिनिषेध  
+विधिनिषेध-शास्त्राणि  
+शास्त्राणि  
+शास्त्राणि अनर्थकानि  
+अनर्थकानि  
+अनर्थकानि स्युःस्  
+युःस्  
+युः – then the shastra which contain injunctions (that which ought  
+
+then the shastra which contain injunctions (that which ought to be done) and prohibitions (that which ought not to be done) would become meaningless.
+
+इदम्  
+इदम् अपि  
+अपि  
+अपि चोद्यं  
+चोद्यं  
+चोद्यं सूत्रकारेण  
+सूत्रकारेण  
+सूत्रकारेण एव  
+एव  
+एव परिहृतम्  
+परिहृतम्  
+परिहृतम् – This objec  
+
+This objec This objection is also resolved by sutrakara (bhagavan tion is also resolved by sutrakara (bhagavan badarayana) himself as,
+
+'कृतप्रयत्नापेक्षस्तु  
+कृतप्रयत्नापेक्षस्तु  
+कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः  
+विहितप्रतिषिद्धावैयर्थ्यादिभ्यः  
+विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र. सूसूसूसू. 2  
+
+2 2-3-42)
+
+42)
+
+42) इति  
+इति  
+इति – ‘Paramapurusha expects effort on  
+
+‘Paramapurusha expects effort on the part of JIvatman the part of JIvatman. Because the shastra which imposes injunctions and pro . Because the shastra which imposes injunctions and pro . Because the shastra which imposes injunctions and prohibitions hibitions hibitions should should not be purposeless.
+
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति – The gist is this.  
+
+The gist is this.
+
+परमात्मना  
+परमात्मना दत्तैः  
+दत्तैः  
+दत्तैः तदाधारैः  
+तदाधारैः  
+तदाधारैः च करणकलेवरादिभिः  
+करणकलेवरादिभिः  
+करणकलेवरादिभिः तदाहितशक्तिभिः  
+तदाहितशक्तिभिः  
+तदाहितशक्तिभिः – with the body, sense organs and others  
+
+with the body, sense organs and others which are given by paramatman and which are supported by Paramatman which are given by paramatman and which are supported by Paramatman which have the which have the capabilities given by HIM only apabilities given by HIM only apabilities given by HIM only, Page 40 of 83
+
+[[P41]] स्वयंस्  
+वयंस्  
+वयं च जीवात्मा  
+जीवात्मा  
+जीवात्मा तदाधारः  
+तदाधारः  
+तदाधारः तदाहितशक्तिः  
+तदाहितशक्तिः  
+तदाहितशक्तिः सन्  
+सन्  
+सन् – even the JIatman who has HIM as support and being  
+
+even the JIatman who has HIM as support and being endowed with the powers given by Paramatman,
+
+कर्मनिष्पत्तये  
+कर्मनिष्पत्तये स्वेच्छयास्  
+वेच्छयास्  
+वेच्छया – in order to perform karma out of his own free will,  
+
+in order to perform karma out of his own free will,
+
+करणाद्य  
+करणाद्यधिष्ठानाकारं  
+धिष्ठानाकारं  
+धिष्ठानाकारं प्रयत्नं  
+प्रयत्नं  
+प्रयत्नं च आरभते  
+आरभते  
+आरभते; - will begin to enga  
+
+will begin to enga will begin to engage in action controlling the senses and others e in action controlling the senses and others that are adhishthaana or locus to him.
+
+तदनन्तरं  
+तदनन्तरं तदन्तरवस्थित  
+तदन्तरवस्थित  
+तदन्तरवस्थित: परमात्मा  
+परमात्मा  
+परमात्मा स्वानुमतिदानेनस्  
+वानुमतिदानेनस्  
+वानुमतिदानेन तंतंतंतं प्रवर्तयति  
+प्रवर्तयति  
+प्रवर्तयति – and after than Paramatman who is  
+
+and after than Paramatman who is antaryaami makes Jiva antaryaami makes Jivatman to engage by giving his acceptance to the action. tman to engage by giving his acceptance to the action.
+
+इति  
+इति जीवस्य  
+जीवस्य  
+जीवस्य अपि  
+अपि  
+अपि स्वबुद्ध्यास्  
+वबुद्ध्यास्  
+वबुद्ध्या एव  
+एव  
+एव प्रवृत्तिहेतुत्वम्  
+प्रवृत्तिहेतुत्वम्  
+प्रवृत्तिहेतुत्वम् अस्ति  
+अस्ति  
+अस्ति – Being such, even the Jivatman is the cause of  
+
+Being such, even the Jivatman is the cause of action out of his own free will.
+
+यथा  
+यथा गुरुतरशिलामहीरुहादि  
+गुरुतरशिलामहीरुहादि  
+गुरुतरशिलामहीरुहादि - चलनादिफलप्रवृत्तिषु  
+चलनादिफलप्रवृत्तिषु  
+चलनादिफलप्रवृत्तिषु बहुपुरुषसाध्यसु  
+बहुपुरुषसाध्यसु  
+बहुपुरुषसाध्यसु बहू  
+बहू  
+बहूनां  
+नां  
+नां हेतुत्वं  
+हेतुत्वं  
+हेतुत्वं विधिनिषेधभाक्त्वं  
+विधिनिषेधभाक्त्वं  
+विधिनिषेधभाक्त्वं च इति  
+इति  
+इति – This is  
+
+This is just as in the act of moving heavy boulders and just as in the act of moving heavy boulders and trees or trees or trees or wooden blocks, wooden blocks, wooden blocks, which has moving etc which has moving etc as the fruits, as the fruits, which can be possible with the effort of many people, which can be possible with the effort of many people, which can be possible with the effort of many people, the cause can be attributed the cause can be attributed to many people and to many people and each one severally also is responsible for the work and each one severally also is responsible for the work and each one severally also is responsible for the work and so so so each one is each one is subjected to certain injunctions and prohibitions, in the same way here also the doership of Jivatman and Ishvara both are possible.
+
+न्याय्यम् – न्याय्यम् means न्यायादनपेतम् - The word न्याय has several meanings. But here according  
+to context what is apt is शास्त्रसिद्धम्. Then this would mean विहितकर्म so that what is opposed to it  
+विपरीत would be निषिद्धकर्म.  
+सर्वस्मिन् कर्मणि – This means for every single act, these five causes are needed. Though  
+Paramatman is the sole cause in जगत्सृष्टि and such acts, for all acts done by embodied souls, all  
+
+these five have been made to be instruments.
+
+अधिष्ठानम् – As per अधिष्ठानं क्षेत्रमाहु: (भा.मो. 319-14) - this means shareera. Even in Upanishat we  
+can see the word adhishthaana being used for shareera – मघवन् मर्त्यं वा इदं शरीरमात्तं मृत्युना तदेतत्  
+अमृतस्याशरीरस्य आत्मनो अधिष्ठानम् (छा. 8-12-1).  
+अधिष्ठीयते जीवात्मना इति महाभूतसंघातरूपं शरीरम् अधिष्ठानम् - – The body is adhishthaana for Jivatman  
+is made clear here, because Jivatman who is अधिष्ठातृ is also अधिष्ठेय for Paramatman. And  
+
+Page 41 of 83 [[P42]] because Jivatman is also mentioned separately like indriyas etc. sharira is explained as
+
+महाभूतसंघातरूपम्.  
+कर्ता जीवात्मा – Paramatman who is विश्वकर्ता is addressed as दैवम्. So Jivatman is told as कर्ता in  
+order to indicate the nyaaya that शास्त्रफलं प्रयोक्तरि तल्लक्षणत्वात् तस्मात्स्वयंप्रयोगे स्यात् (पू.मी. 3-7-17)  
+which means the fruits of karma come to yajamana as he gives दक्षिणा to ऋत्विक्s, the kartrutva  
+
+and phala are with yajamana is told in Jaimini Purvamimamsa sutra.
+
+अस्य जीवात्मनः ज्ञातृत्वं कर्तृत्वं च - 'ज्ञोऽत एव' (ब्र. सू. 2-3-18) 'कर्ता शास्त्रार्थवत्त्वात्' (ब्र. सू. 2-3-33) इति च  
+सूत्रोपपादितम् – कर्तृत्व is associated with ज्ञान, चिकीर्षा and प्रयत्न; So if Jivatman is mere ज्ञानस्वरूप  
+then he cannot know and hence Jivatman is also ज्ञातृस्वरूप - a knower and that is made clear as  
+ज्ञातृत्वं कर्तृत्वं च उपपादितम् – ज्ञानमस्य अस्ति इति ज्ञ: - one is a knower is told. अत एव means श्रुते: - taken  
+from previous sutra नात्मा श्रुते: नित्यत्वाच्च ताभ्य:. Shruti says Jivatman is a knower in very clear  
+terms – यो वेद इदं जिघ्राणीति स आत्मा (छा. 8-12-4), योऽयं विज्ञानमय: प्राणेषु हृद्यन्तर्ज्योति: (बृ. 4-3-7),  
+विज्ञातारमरे केन विजानीयात् (बृ. 2-4-14), जानात्येवायं पुरुष:, एष हि द्रष्ट  
+ा श्रोता घ्राता रसिता मन्ता बोद्धा कर्ता  
+विज्ञानात्मा पुरुष: (प्र. 4-9), न विज्ञातु: विज्ञते: विपरिलोपो वर्तते and so on.  
+करणम् – The causes of karma are being told here and so this word indicates only कर्मेन्द्रियs.  
+समनस्कम् – Mind is also included because after doing sankalpa through the mind, one starts  
+
+karmas. So with respect to willing and such acts, mind is included as karmendriya. Sankhyas
+
+say mind is उभयात्मकमत्रमन:. We say it is ज्ञनेन्द्रिय.  
+विविधा च पृथक् चेष्टा - चेष्टाशब्देन पञ्चात्मा वायुः अभिधीयते, तद्वृत्तिवाचिना – The actions of body etc  
+through efforts (प्रयत्न) are told as चेष्टा. चेष्टा itself is not आश्रय for karma. So it is explained as  
+पञ्चात्मा वायु:.  
+शरीरेन्द्रियधारकस्य प्राणापानादिभेदभिन्नस्  
+य वायोः पञ्चात्मनो विविधा च चेष्टा - विविधा वृत्तिः - To indicate that  
+there is no repetition in meaning of words पृथक् and विविधा, the bhashya is शरीरेन्द्रियधारकस्य  
+प्राणापानादिभेदभिन्नस्  
+य. The पृथक्त्व is through the differences in व्य  
+ापार such as being adhishthaana,  
+karta, karaNa etc for sharira etc. The वैविध्य is through व्य  
+ापारs such as five functions of praana,  
+उच्छ्वास, निमेष, उन्मेष and so on.  
+
+Page 42 of 83
+
+[[P43]] प्राण is वायुविशेष. It is neither just वायु nor its effect. It is told in brahma sutra – न वायुक्रिये पृथगुपदेशात्  
+(2-4-8). The word पञ्चात्मा means having five functions. This is also established in Brahma sutra  
+पञ्चवृत्तिर्मनोवद्व्यपदिश्यते (वे.सू. 2-4-11). It is said प्राणोऽपानो व्य  
+ान उदान: समानोऽन इत्येतत् सर्वं प्राण एव’ just  
+as मनस् has different functions such as काम: सङ्कल्पो विचिकित्सा श्रद्धाऽश्रद्धा सर्वं मन एव etc.  
+दैवं च एव अत्र पञ्चमम् - अत्र - कर्महेतुकलापे दैवं पञ्चमम् - परमात्मा अन्तर्यामी कर्मनिष्पत्तौ प्रधानहेतुः इति अर्थः -It  
+
+does not just mean it is fifth as there will be no specific purpose. So explained as primary cause
+
+प्रधानहेतु for all functions as told in Kathopanishat इन्द्रियेभ्य: परा ह्य  
+र्था:, अर्थेभ्यश्च  
+परं मन:, मनसस्तु परा  
+बुद्धि:, बुद्धेरात्मा महान् पर:, महत: परमव्य  
+क्तं, अव्य  
+क्तात् पुरुष: पर:, पुरुषान्नपरं किञ्चित् सा काष्ठा सा परागति: and  
+bahshya is परमात्मा अन्तर्यामी. Among all things to be controlled, the most difficult is Paramatman  
+and if one can do vasheekarana of Paramatman, one can get anything. – वशीकरणीयकाष्ठात्वेन  
+निर्दिष्ट: – and how to vasheekarana of Paramatman under our control – तस्य च वशीकरणं  
+तच्छरणागतिरेव – if one does sharanagati to HIM, HE will do as we say is the bhaava.  
+The word दैवम् has many usages. दैवं दिष्टं भागधेयम्, दैवं पुराकृतं कर्म etc. as प्राचीनकर्म, भाग्य etc. But  
+
+here daivam is explained as Paramatman. How can it be explained as Paramatman is the question. Answer is : karma which has ended cannot be the cause by its svarupa. Because it is
+
+short lived and ends. So अदृष्ट which is nothing but the sankalpa of Paramatman as a result of  
+karma performed will be the cause. Instead of that daiva only is told here. The word दैव is used  
+as synonym to devataa in shruti and smrutis as in सत्यं सत्यं पुनस्सत्यं उद्धृत्य भुजमुच्यते । वेदशास्त्रात् परं  
+नास्ति न दैवं केशवात् परम्, श्रूयतां परमं दैवं दुर्विज्ञेयं मयापि च । नारायणास्तु पुरुषो विश्वरूपो महाद्युति: (भा. 46-40),  
+Yajnyavalkya Yogashastra it is said आर्षं छन्दश्च  
+मन्त्राणां दैवतं ब्राह्मणं तथा, etc. Even in Gita,  
+पुरुषश्च  
+ाधिदैवतम् (7-8), साधिभूताधिदैवं माम् and such usages. So that word daiva is used to mean  
+
+Paramatman here. Just as HE is the Atman to all, HE does not have another as Atman. In the efforts of body and others Jivatman is the main cause. In the same way, in Jivatman’s
+
+functioning, Paramatman is the main cause and so told as अन्तर्यामी.  
+उक्तं हि 'सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ।' (15-15) इति । वक्ष्यति च - 'ईश्वरः सर्वभूतानां  
+हृद्देशेऽर्जुन तिष्ठति । भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ।।' (18-61) इति । परमात्मायत्तं च जीवात्मनः कर्तृत्वम् -  
+'परात्तु तच्छुतेः' (ब्र. सू. 2-3-41) इति उपपादितम् । ननु एवं, परमात्मायत्ते जीवात्मनः कर्तृत्वे जीवात्मा कर्मणि  
+
+Page 43 of 83
+
+[[P44]] अनियोज्यो भवति इति विधिनिषेध-शास्त्राणि अनर्थकानि स्युः । इदम् अपि चोद्यं सूत्रकारेण एव परिहृतम् -  
+'कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' (ब्र. सू. 2-3-42) इति  
+कर्ता – Panini says स्वतन्त्र: कर्ता as the लक्षण of doer. Here also क्षेत्रज्ञा is told as kartaa. So is he  
+independent means his doership is under the control of Paramatman is told as परमात्मायत्तं  
+जीवात्मन: कर्तृत्वम्. It has been established in शारीरकशास्त्र that Jivatman’s कर्तृत्व and स्वातन्त्र्य are not  
+contradicting. And that the shatra which has विधि and निषेध is not purposeless as Bhagavn  
+makes Jivatman engage in action as per the effort or प्रयत्न of Jivatman.  
+For Jivatman to engage in any karma, first ज्ञान, चिकीर्षा and प्रयत्न should happen. That is itself  
+under the control of Paramatman – so it is परायत्त कर्तृत्व. An objection is rasied that shruti says एष  
+एव साधुकर्म कारयति तं यमुन्निनीषति एष एव असाधु कर्म कारयति तं यमधोनिनीषति – Bhagavan only makes  
+
+one do good and bad deeds – how can Jivatman have any doership/ Bhashyakarar explains this
+
+in Shribhashya as एतन्न सर्वसाधारणम् । यस्तु अतिमात्र परमपुरुषानुकूल्ये व्य  
+वस्थित: प्रवर्तते तमनुगृण्हन् भगवान् स्  
+वयमेव स्वप्राप्त्युपायेषु अतिकल्याणेषु कर्मसु रुचि जनयति । यशातिमात्रप्रातिकूल्ये व्य  
+वस्थित: प्रवर्तते तं निगृण्हन् स्  
+वप्राप्तिविरोधिषु अधो गतिसाधनेषु कर्मसु रुचि जनयति.  
+
+Here a doubt is raised – if Jivatman’s kartrutva is under the control of Paramatman, why should shastra ordain anything? If he is pulled by some force to perform Jyotishtima etc, there is no need for any vidhi. In the same way if Paramatman is stopping him from doing, no one can stop him and so shastra nishedha does not have any purpose. These apparent contradictions are set
+
+to naught by Bhagavan Badarayana in brahma sutra - 'कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' –  
+
+vidhi and nishedha have purpose. Paramatman expects Jivatman to do prayatna for which HE has given him the freedom along with deha, indriya, buddhi, shakti, icchaa and all that. Hence Paramatman expects Jivatman to put effort and after Jivatman puts effort, Paramatman takes
+
+him forward through अनुमतिदान. By this the kartrutva of Jivatman is not negated. That is  
+
+summarized by Bhashyakarar as:
+
+एतद् उक्तं भवति - परमात्मना दत्तैः तदाधारैः च करणकलेवरादिभिः तदाहितशक्तिभिः स्वयं च जीवात्मा तदाधारः  
+तदाहितशक्तिः सन् कर्मनिष्पत्तये स्वेच्छया करणाद्यधिष्ठानाकारं प्रयत्नं च आरभते; तदनन्तरं परमात्मा स्वानुमतिदानेन तं  
+प्रवर्तयति इति जीवस्य अपि स्वबुद्ध्या एव प्रवृत्तिहेतुत्वम् अस्ति ।  
+
+Page 44 of 83
+
+[[P45]] As told in कार्यते ह्य  
+वश: कर्म सर्व: प्रकृतिजै: गुणै: (३-५) and others, Jivatman starts to engage in karma  
+based on ज्ञान and इच्छा only and Jivatman is influenced by his वासना etc. so his कर्तृत्व is well  
+established. That is why among the five causes here, Jivatman is said to be कर्ता indicating he  
+has कर्तृत्व.  
+Swamy Deshikan summarises Bhagavan’s udaaseenatva etc nicely : यत्तावदीश्वरस्य यन्त्रादिवत् स्  
+वसंकल्पकल्पितप्रवृत्तिशक्तीनां करणकलेबराणां समर्पणम्, यच्च भूतलादिवत् सर्वप्रवृत्तिनिवित्त्यानुगुण्येन स्वरूपत:  
+संकल्पतश्च  
+सर्वाधारतया अवस्थानम्, यदपि करणकलेबराद्यधिष्ठानशक्तिप्रदानम्, यच्च  
+प्रवृत्त्यालम्बनबाह्य  
+विषयपुरस्करणम्, तत्सर्वं जीवस्य कर्तृत्वानुगुणं सर्वप्रवृत्तिनिवृत्तिसाधारणं चेति न तत्र चोद्यावकाश: ।  
+एतावतैव सर्वप्रवृत्तिनिवृत्तिसाधारणमुदासीनत्वं भगवत उच्यते । एवं लब्धशक्ते: पुरुषस्य प्रवृत्तिकाले यत्कार्यनिष्पत्त्यर्थम्  
+ईश्वरस्य अनुमन्तृत्वम्, तदपि न जीवस्य कर्तृतां वारयति ; अपितु उत्तभ्नातीति न ततोऽपि विधिनिषेधवैयर्थ्यम् । न च  
+एकस्मिन्नेव कर्मणि परमात्माख्य कर्त्रन्तर साहचर्यं जीवस्य अनियोज्यताकारणम्, प्रत्येकमशक्येषु सम्भूय  
+बहुभिरनुष्ठीयमानेष्वपि लोके विधिनिषेधतत्फलादिदर्शनात् प्रवृत्तिशक्तस्य इच्छायाम् अन्यै: अनिवार्यत्वेन स्  
+वातन्त्र्यादिसिद्धि: ।  
+
+Paramatman gives deha, indriya, shakti, jnaana and icChaa etc differently to different chetanas. He does not prevent one from engaging in wrong deeds. He permits one to do as desired. HE does nigraha or HE punishes chetanas for wrong deeds and does anugraha to those who follow shastra.
+
+And the differences in birth, capability, knowledge etc are all due to differences in anaadi karma of Jivatmans. So there is no defect of the nature of partialty or cruelty on the part of
+
+Paramatman. वैषम्य and नैर्घृण्य cannot be attributed to Paramatman – is well established in  
+
+shastras.
+
+So even though there are differences in the actions of Jivatmans due to differences in प्राचीनकर्म,  
+
+Jivatman can win over those respective reminiscent impressions by following shastra and so there is always scope for vidhi and nishedha.
+
+यथा गुरुतरशिलामहीरुहादि - चलनादिफलप्रवृत्तिषु बहुपुरुषसाध्यसु बहूनां हेतुत्वं विधिनिषेधभाक्त्वं च इति ।  
+
+In a single act, when assisted by another doer like Paramatman, how can Jivatman also be the doer? This question is answered with an example – in the act of moving a heavy rock or tree etc Page 45 of 83 [[P46]] many people are involved. So all are part of work and hence the cause can be attributed to many people and each one is severally responsible for the work and they are all subjected to certain injunctions and prohibitions. In the same way Jivatman is told as karta among the five causes in every act.
+
+तत्रोपेक्ष्य ततोनुमत्य विदधत् तन्निग्रहानुग्रहौ  
+आदावीश्वरदत्तयैव पुरुषः स्वातन्त्र्यशक्त्या स्वयं  
+तत्तज्ज्ञानचिकीर्षणप्रयतनान्युत्पादयन् वर्तते ।  
+तत्रोपेक्ष्य ततोऽनुमत्य विदधत् तन्निग्रहानुग्रहौ  
+तत्तत्कर्मफलं प्रयच्छति ततः सर्वस्य पुंसो हरिः  
+
+Also, the importance of shastra is told – vidhi nishedha avaiyarthyaat iti. If a doubt is raised - jivatman’s engaging in various good and bad deeds is due to adrushhta only, so where is the need for shastra? Or, if shastra only is to be followed, and one has freedom to do it, what is the role of adrushta? Answer is that both play a role. Influenced by previous adushta Jivatman who has studied shastra tries to control his mind and take the right decisions and engage in right acts. Many times adrushta may take upperhand and over a period of time, Jivatman can control the influence of vaasana and develop slowly new shaastra vaasana and then move in the right direction.
+
+In the final conclusion of Bhashya, एतद् उक्तं भवति – Here two parts are identified by Swamy  
+Deshikan. The part परमात्मना दत्तैः तदाधारैः च करणकलेवरादिभिः तदाहितशक्तिभिः स्वयं च जीवात्मा तदाधारः  
+तदाहितशक्तिः सन् – upto this, in respect the general upakaara of the nature of giving him a body,  
+
+sense organs which have their special powers given by Paramatman, and Jivatman himself being supported, being given the powers etc. - the dependence of Jivatman on Paramatman is told.
+
+The next part कर्मनिष्पत्तये स्वेच्छया करणाद्यधिष्ठानाकारं प्रयत्नं च आरभते; तदनन्तरं तदन्तरवस्थित: परमात्मा स्  
+वानुमतिदानेन तं प्रवर्तयति इति जीवस्य अपि स्वबुद्ध्या एव प्रवृत्तिहेतुत्वम् अस्ति – shows the freedom of  
+Jivatman. Even here, Paramatman’s upakara is indicated as तदन्तरवस्थित: परमात्मा स्वानुमतिदानेन.  
+तं प्रवर्तयि – here तं means कृतप्रयत्नम् – he who has put efforts.  
+
+Page 46 of 83 [[P47]] Sloka
+</details>

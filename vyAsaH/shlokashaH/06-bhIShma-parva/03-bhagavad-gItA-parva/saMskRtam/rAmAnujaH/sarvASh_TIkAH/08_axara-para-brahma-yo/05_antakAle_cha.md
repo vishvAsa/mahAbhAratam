@@ -84,3 +84,160 @@ Sri Krsna further elucidates that it is the nature of one's last thought that le
 
 'Whoso, at the hour of death, meditating on Me alone, casts off his mortal coil, attains unto My state. No doubt is there about this.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P11]] Sloka 8.5 8.5
+
+अन्तकाले  
+अन्तकाले च मामेव  
+मामेव  
+मामेव स्मरन्स्  
+मरन्स्  
+मरन् मुक्त्वा  
+मुक्त्वा  
+मुक्त्वा कलेवरम्  
+कलेवरम्  
+कलेवरम् ।  
+यः  
+यः प्रयाति  
+प्रयाति  
+प्रयाति स मद्भावं  
+मद्भावं  
+मद्भावं याति  
+याति  
+याति नास्त्यत्र  
+नास्त्यत्र  
+नास्त्यत्र संशयः  
+संशयः  
+संशयः ।।।।।।।। 5 ।  
+5 ।  
+5 ।।  
+अन्तकाले च At the time of death मामेव स्मरन् thinking of ME only कलेवरं मुक्त्वा य: प्रयाति one who goes  
+leaving the body स: such a one मद्भावं याति attains the nature similar to MINE. अत्र संशय: नास्ति In  
+
+this aspect, there is no doubt.
+
+इदमपि  
+इदमपि त्रयाणांत्र  
+याणांत्र  
+याणां साधा  
+साधा  
+साधारणम्  
+रणम्  
+रणम् । अन्तकाले  
+अन्तकाले  
+अन्तकाले च माम्  
+माम्  
+माम् एव  
+एव  
+एव स्मरन्स्  
+मरन्स्  
+मरन् कलेवरं  
+कलेवरं  
+कलेवरं त्यक्त्वा  
+त्यक्त्वा  
+त्यक्त्वा यः  
+यः  
+यः प्रयाति  
+प्रयाति  
+प्रयाति स मद्भावं  
+मद्भावं  
+मद्भावं याति  
+याति  
+याति - मम  
+मम  
+मम यो  
+यो  
+यो भावः  
+भावः  
+भावः - स्  
+वभावःस्  
+वभावः तंतंतंतं याति  
+याति  
+याति, , , , तदानीं  
+तदानीं  
+तदानीं यथा  
+यथा  
+यथा माम्  
+माम्  
+माम् अनुसन्धत्ते  
+अनुसन्धत्ते  
+अनुसन्धत्ते तथाविधाकारो  
+तथाविधाकारो  
+तथाविधाकारो भवति  
+भवति  
+भवति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । यथा  
+यथा  
+यथा आदिभरतादयः  
+आदिभरतादयः  
+आदिभरतादयः तदानीं  
+तदानीं  
+तदानीं स्मर्यमाणस्  
+मर्यमाणस्  
+मर्यमाण-  
+मृग  
+मृग-सजातीयाकाराः  
+सजातीयाकाराः  
+सजातीयाकाराः संभूताः  
+संभूताः  
+संभूताः ।  
+
+This is also common to all the t This is also common to all the three categories of seekers or hree categories of seekers or
+
+hree categories of seekers or अधिकारि  
+अधिकारि  
+अधिकारिs. One who leaves the  
+
+s. One who leaves the body thinking of ME only at the time of death attains the nature similar to MINE. Whatever is my nature or
+
+nature or स्वभावस्  
+वभावस्  
+वभाव he attains that. That whichever form of MINE he contemplates on at the time of  
+
+he attains that. That whichever form of MINE he contemplates on at the time of leav leaving the body, he will attain a status of that form only. ing the body, he will attain a status of that form only.
+
+ing the body, he will attain a status of that form only. This is like This is like
+
+This is like आदिभरत  
+आदिभरत  
+आदिभरत and others.  
+
+and others.
+
+आदिभरत  
+आदिभरत was thinking of the deer at the time of leaving the body and he attained the form similar  
+
+was thinking of the deer at the time of leaving the body and he attained the form similar to a deer. Similarly it is to be understood here also.
+
+इदमपि त्रयाणां साधारणम् - This is the brief answer to the question प्रयाणकाले च कथं ज्ञेयोऽसि? (8-2). So  
+
+this is not just for a Jnanai but applicable equally to all the three categories of seekers. Four
+
+types of devotees were told आर्त, अर्थार्थि, जिज्ञासु and ज्ञानि and they were grouped into three  
+categories – ऐश्वर्यार्थि, कैवल्यार्थि and भगवदर्थि. They all have to contemplate on different aspects  
+
+and even at the time of death think of different aspects according to whatever they want to attain.
+
+Page 11 of 57
+
+[[P12]] अन्तकाले च माम् एव स्मरन् कलेवरं त्यक्त्वा यः प्रयाति स मद्भावं याति - मम यो भावः - स्वभावः तं याति, तदानीं यथा  
+माम् अनुसन्धत्ते तथाविधाकारो भवति इत्यर्थः – The word मद्भावम् does not mean तादात्म्य which is  
+opposed to several shruti pramanas. In order to make it clear Bhashya is मम यो भाव: स्वभाव: तम्  
+for मद्भावम्.  
+Some doubts may arise here: If such a seeker attains similar nature as ईश्वर, will there be  
+several ईश्वरs? And if all three seekers attain the Paramatman of the nature of अष्टगुणs then there  
+will be no difference in three categories of seekers. These are cleared in bhashya as तदानीं यथा  
+माम् अनुसन्धत्ते तथाविधाकारो भवति. The attainment is similar to the form of contemplation.  
+
+Attainment of similarity is possible only when there exists some difference in the attributes of two substances which differentiates them.
+
+यथा आदिभरतादयः तदानीं स्मर्यमाण-मृग-सजातीयाकाराः संभूताः – The example of आदिभरत is given to  
+eliminate any doubt about तादात्म्य. Aadibharata was thinking of the deer at the time of death and  
+he did not attain तादात्म्य with the deer but was born again with a body similar to that of a deer  
+(मृग-सजातीय-आकार).  
+
+Sloka
+</details>

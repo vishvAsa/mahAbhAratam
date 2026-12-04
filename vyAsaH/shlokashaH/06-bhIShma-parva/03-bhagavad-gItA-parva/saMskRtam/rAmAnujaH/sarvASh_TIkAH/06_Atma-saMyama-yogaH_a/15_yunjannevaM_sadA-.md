@@ -90,3 +90,145 @@ For the person who commences Yoga of the self, Sri Krsna, after thus teaching ho
 
 ‘Thus the yogī, ever uniting his mind in Me, becomes mind-disciplined, and reaches the supreme Peace of Bliss abiding in Me.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P22]] Sloka 15
+
+युञ्जन्नेवं  
+युञ्जन्नेवं सदात्मानं  
+सदात्मानं  
+सदात्मानं योगी  
+योगी  
+योगी नियतमानसः  
+नियतमानसः  
+नियतमानसः ।  
+शान्ति  
+शान्ति निर्वाणपरमां  
+निर्वाणपरमां  
+निर्वाणपरमां मत्संस्थामधिगच्छति  
+मत्संस्थामधिगच्छति  
+मत्संस्थामधिगच्छति ।।।।।।।। 15 ॥  
+15 ॥  
+
+Page 22 of 78
+
+[[P23]] योगी A Karmayogi आत्मानं सदा एवं युञ्जन् enjoining his mind with Paramatman always thus  
+नियतमानस: having steady mind मत्संस्थां निर्वाणपरमां शान्तिम् अधिगच्छति attains peace of the form of  
+
+unsurpassable joy which is in ME.
+
+एवं  
+एवं मयि  
+मयि  
+मयि परस्मिन्  
+परस्मिन्  
+परस्मिन् ब्रह्मणिब्र  
+ह्मणिब्र  
+ह्मणि पुरुषोत्तमे  
+पुरुषोत्तमे  
+पुरुषोत्तमे मनसः  
+मनसः  
+मनसः शुभाश्रये  
+शुभाश्रये  
+शुभाश्रये सदा  
+सदा  
+सदा आत्मानं  
+आत्मानं  
+आत्मानं - मनो  
+मनो  
+मनो युञ्जन्  
+युञ्जन्  
+युञ्जन् - Thus, having focused  
+
+Thus, having focused
+
+Thus, having focused आत्मानम्  
+आत्मानम्  
+
+- the mind always on ME who is the the mind always on ME who is the
+
+the mind always on ME who is the परब्रह्म  
+परब्रह्म  
+परब्रह्म, , , , परमपुरुष  
+परमपुरुष  
+परमपुरुष – the Supreme Lord  
+
+the Supreme Lord the Supreme Lord and who is a and who is a
+
+and who is a शुभाश्रय  
+शुभाश्रय  
+शुभाश्रय for  
+
+for the mind the mind – that is HIS form is the most auspicious resort for the mind, that is HIS form is the most auspicious resort for the mind,
+
+नियतमानसः  
+नियतमानसः – निश्च  
+लमानसः  
+निश्च  
+लमानसः, , , , मामेव  
+मामेव  
+मामेव चिन्तयन्  
+चिन्तयन्  
+चिन्तयन् मत्स्पर्शपवित्रीकृतमानसतया  
+मत्स्पर्शपवित्रीकृतमानसतया  
+मत्स्पर्शपवित्रीकृतमानसतया निश्च  
+लमानसः  
+निश्च  
+लमानसः, having his mind  
+
+, having his mind steadfast on ME and thinking about ME only and having such an steadfast on ME and thinking about ME only and having such an unshakable mind which unshakable mind which becomes pure on coming into contact with ME
+
+मत्संस्थां  
+मत्संस्थां  
+मत्संस्थां निर्वाणपरमां  
+निर्वाणपरमां  
+निर्वाणपरमां शान्तिम्  
+शान्तिम्  
+शान्तिम् अधिगच्छति  
+अधिगच्छति  
+अधिगच्छति - निर्वाणकाष्ठारूपां  
+निर्वाणकाष्ठारूपां  
+निर्वाणकाष्ठारूपां मत्संस्थां  
+मत्संस्थां  
+मत्संस्थां मयि  
+मयि  
+मयि संस्थितां  
+संस्थितां  
+संस्थितां शान्तिम्  
+शान्तिम्  
+शान्तिम् अधिगच्छति  
+अधिगच्छति  
+अधिगच्छति –  
+
+attains the peace which is in ME and which is of the form of ultimate bliss.
+
+The answer to the doubt that why should परमात्मानुचिन्तन which is told as मच्चित्त: मत्पर: etc be told  
+in the context of जीवात्मयोग where one is taught to contemplate on the Individual Self is told  
+
+here.
+
+एवं मयि परस्मिन् ब्रह्मणि – The intent of what was taught as मच्चित्त:, मत्पर:, मयि etc are explained as  
+परस्मिन् ब्रह्मणि thus establishing the nature of the Supreme Self who is the single cause of  
+
+everything, who is the controller of all.
+
+पुरुषोत्तमे – The word पुरुषोत्तम shows that though he is present as inner self of all, he is untouched  
+by the defects of those and that he is different and distinct from everything else – स्  
+वेतरसमस्तविलक्षण. This established the nature of परदेवतास्वरूप – the Supreme Lord. By this the  
+aspects of शभाश्रयत्व and दिव्य  
+मङ्गलविग्रहविशिष्टत्व are also to be understood.  
+मनसः शुभाश्रये सदा आत्मानं - मनो – The word आत्मानम् in this context means mind.  
+युञ्जन् नियतमानसः – निश्च  
+लमानसः, मामेव चिन्तयन् मत्स्पर्शपवित्रीकृतमानसतया निश्च  
+लमानसः,- The purpose of  
+
+meditation on HIM is to attain steady mind.
+
+Page 23 of 78
+
+[[P24]] मत्संस्थां निर्वाणपरमां शान्तिम्अधिगच्छति - निर्वाणकाष्ठारूपां मत्संस्थां मयि संस्थितां शान्तिम् अधिगच्छति – The  
+word निर्वाणपरमाम् is explained as निर्वाणस्य परमाम्. The word परमा shows the ultimate state. The  
+शान्ति or calm that is existing in Paramatman is being without अशनाया and other ऊर्मिषट्कs which  
+are अशनाया, पिपासा, शोक, मोह, जरा, and मृत्यु.
+</details>

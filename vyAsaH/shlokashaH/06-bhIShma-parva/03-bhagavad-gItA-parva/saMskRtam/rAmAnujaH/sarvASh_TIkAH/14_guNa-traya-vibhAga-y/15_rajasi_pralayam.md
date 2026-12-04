@@ -41,3 +41,167 @@ title = "15 रजसि प्रलयम्"
 
 'Dying when Rajas is regnant, one is born among those who are attached to works. Likewise, dying when Tamas is regnant, one is born in the wombs of the witless'.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P30]] Sloka 14.15
+
+रजसि  
+रजसि प्रलयं  
+प्रलयं  
+प्रलयं गत्वा  
+गत्वा  
+गत्वा कर्मसङ्गिषु  
+कर्मसङ्गिषु  
+कर्मसङ्गिषु जायते  
+जायते  
+जायते ।  
+रजसि When the quality of Rajas is pronounced प्रलयं गत्वा when one dies, कर्म सङ्गिषु जायते that  
+
+kshetrajna would be born among those who perform karma desiring some fruits.
+
+रजसि  
+रजसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मरणं  
+मरणं  
+मरणं प्राप्य  
+प्राप्य  
+प्राप्य फलार्थं  
+फलार्थं  
+फलार्थं कर्म  
+कर्म  
+कर्म कुर्वतां  
+कुर्वतां  
+कुर्वतां कुलेषु  
+कुलेषु  
+कुलेषु जायते  
+जायते  
+जायते; तत्रतत्रतत्रतत्र जनित्वा  
+जनित्वा  
+जनित्वा स्वर्गादिफलसाधनस्  
+वर्गादिफलसाधनस्  
+वर्गादिफलसाधन-कर्मसु  
+कर्मसु  
+कर्मसु अधिकरोति  
+अधिकरोति  
+अधिकरोति इत्यर्थः  
+इत्यर्थः  
+रजसि  
+रजसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मरणं  
+मरणं  
+मरणं प्राप्य  
+प्राप्य  
+प्राप्य फलार्थं  
+फलार्थं  
+फलार्थं कर्म  
+कर्म  
+कर्म कुर्वतां  
+कुर्वतां  
+कुर्वतां कुलेषु  
+कुलेषु  
+कुलेषु जायते  
+जायते  
+जायते; - रजसि  
+रजसि  
+रजसि means  
+
+means
+
+means रजसि  
+रजसि  
+रजसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे when the quality of Rajas  
+
+when the quality of Rajas has become hi has become high, gh, gh, if one dies at that time, such an embodied soul would be born in the families if one dies at that time, such an embodied soul would be born in the families of those who perform karma for some benefit.
+
+तत्रतत्रतत्रतत्र जनित्वा  
+जनित्वा  
+जनित्वा स्वर्गादिफलसाधनस्  
+वर्गादिफलसाधनस्  
+वर्गादिफलसाधन-कर्मसु  
+कर्मसु  
+कर्मसु अधिकरोति  
+अधिकरोति  
+अधिकरोति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That also means having born in such families  
+
+That also means having born in such families he will be qualified to perf he will be qualified to perform karmas which would lead to attaining svarga and other fruits. orm karmas which would lead to attaining svarga and other fruits.
+
+कर्मसङ्गिषु – This means among those who are interested in karmas for attaining wordly and  
+heavenly fruits. Here the word कर्म denotes all काम्यकर्मs and does not include karmas done for  
+मोक्ष. Such persons are definitely going to be born again. Even if the birth by itself is eligible for  
+
+performing means to moksha, such persons would not be interested in that at all due to their
+
+प्रारब्धकर्म is the bhaava.  
+तथा  
+तथा प्रलीनस्तमसि  
+प्रलीनस्तमसि  
+प्रलीनस्तमसि मूढयोनिषु  
+मूढयोनिषु  
+मूढयोनिषु जायते  
+जायते  
+जायते ।।।।।।।। 15 ॥  
+15 ॥  
+तथा In the same way, तमसि when the quality of tamas is pronounced प्रलीन: if one dies, मूढयोनिषु  
+जायते he will be born in as tiryak having no knowledge, such as animals, birds etc.  
+तथा  
+तथा तमसि  
+तमसि  
+तमसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मृतो  
+मृतो  
+मृतो मूढयोनिषु  
+मूढयोनिषु  
+मूढयोनिषु - श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु जायते  
+जायते  
+जायते । सकलपुरु  
+सकलपुरु  
+सकलपुरुषार्थारम्भानर्हो  
+षार्थारम्भानर्हो  
+षार्थारम्भानर्हो जायते  
+जायते  
+जायते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 30 of 53
+
+[[P31]] तथा  
+तथा तमसि  
+तमसि  
+तमसि प्रवृद्धे  
+प्रवृद्धे  
+प्रवृद्धे मृतो  
+मृतो  
+मृतो मूढयोनिषु  
+मूढयोनिषु  
+मूढयोनिषु - श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु  
+श्वसूकरादियोनिषु जायते  
+जायते  
+जायते – In the same way if one dies when the quality  
+
+In the same way if one dies when the quality of tamas is high, he would take on births which lack intelligence such as dog, pig etc.
+
+सकलपुरुषार्थारम्भानर्हो  
+सकलपुरुषार्थारम्भानर्हो जाय  
+जाय  
+जायतेतेतेते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – That means he will take on births in which he will not be  
+
+That means he will take on births in which he will not be qualified to start karmas leading to any purushartha.
+
+सकलपुरुषार्थारम्भानर्हो जायते – In births such as that of tiryaks, say dog, pig and so on, there be no  
+
+possibility of performing karmas to attain any of the purusharthas dharma, artha, kaama or moksha. That also means one should put effort to avoid being born in such births with increased tamas. Having been born as human due to some great good deeds, one should put all efforts to make the best use of it. So one should put efforts to increase the quality of satva and acquire knowledge and perform means to liberation is the teaching in these slokas.
+</details>

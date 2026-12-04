@@ -72,3 +72,171 @@ Other learned men say that acts like sacrifices etc., should not be renounced.
 
 ‘Some philosophers declare that work should be abandoned as evil; and others that works,—Yajña, Dāna and Tapas—should not be abandoned.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P11]] Sloka 18.3 18.3
+
+त्याज्यं  
+त्याज्यं दोषवदित्येके  
+दोषवदित्येके  
+दोषवदित्येके कर्म  
+कर्म  
+कर्म प्राहुर्मनीषिणः  
+प्राहुर्मनीषिणः  
+प्राहुर्मनीषिणः ।  
+यज्ञदानतपःकर्म  
+यज्ञदानतपःकर्म न त्याज्यमिति  
+त्याज्यमिति  
+त्याज्यमिति चापरे  
+चापरे  
+चापरे ।।।।।।।। 3 ॥  
+3 ॥  
+एके Some मनीषिण: knowledgeable ones दोषवत् because of being defective कर्म त्याज्यम् इति प्राहु:  
+said that all karmas such as Yajna and others should be given up. अपरे च While others said  
+यज्ञदानतप:कर्म karmas such as Yajna, Daana and Tapas न त्याज्यम् इति should not be renounced.  
+एके  
+एके - मनीषिणः  
+मनीषिणः  
+मनीषिणः कापिला  
+कापिला  
+कापिला वैदिकाः  
+वैदिकाः  
+वैदिकाः च तन्मतानुसारिणो  
+तन्मतानुसारिणो  
+तन्मतानुसारिणो रागादिदोषव  
+रागादिदोषव  
+रागादिदोषवत्त्त्त् बन्ध  
+बन्ध  
+बन्धकत्वात्  
+त्वात्  
+त्वात् सर्वं  
+सर्वं  
+सर्वं यज्ञादिकं  
+यज्ञादिकं  
+यज्ञादिकं कर्मर्मर्मर्म मुमुक्षुणा  
+मुमुक्षुणा  
+मुमुक्षुणा त्याज्यम्  
+त्याज्यम्  
+इति  
+इति आहुः  
+आहुः  
+आहुः । अपरे  
+अपरे  
+अपरे पण्डिता  
+पण्डिता  
+पण्डिता यज्ञादिकं  
+यज्ञादिकं  
+यज्ञादिकं कर्म  
+कर्म  
+कर्म न त्याज्यम्  
+त्याज्यम्  
+त्याज्यम् इति  
+इति  
+इति प्राहुः  
+प्राहुः  
+प्राहुः ।  
+एके  
+एके - मनीषिणः  
+मनीषिणः  
+मनीषिणः कापिला  
+कापिला  
+कापिला वैदिकाः  
+वैदिकाः  
+वैदिकाः च तन्मतानुसारिणो  
+तन्मतानुसारिणो  
+तन्मतानुसारिणो – Some means the followers of kapila rushi and the  
+
+Some means the followers of kapila rushi and the vaidikas who follow the mata of kapila which is sankhya mata,
+
+रागादि  
+रागादिदोषवत्  
+दोषवत्  
+दोषवत् बन्धकत्वात्  
+बन्धकत्वात्  
+बन्धकत्वात् – because of having defects such as desire and others, it binds one,  
+
+because of having defects such as desire and others, it binds one,
+
+सर्वं  
+सर्वं यज्ञादिकं  
+यज्ञादिकं  
+यज्ञादिकं कर्म  
+कर्म  
+कर्म मुमुक्षुणा  
+मुमुक्षुणा  
+मुमुक्षुणा त्याज्यम्  
+त्याज्यम्  
+त्याज्यम् इति  
+इति  
+इति आहुः  
+आहुः  
+आहुः – All Yagna and other such karmas should be renounced  
+
+All Yagna and other such karmas should be renounced by one desiring moksha, they said.
+
+Page 11 of 83
+
+[[P12]] अपरे  
+अपरे पण्डिता  
+पण्डिता  
+पण्डिता यज्ञादिकं  
+यज्ञादिकं  
+यज्ञादिकं कर्म  
+कर्म  
+कर्म न त्याज्यम्  
+त्याज्यम्  
+त्याज्यम् इति  
+इति  
+इति प्राहुः  
+प्राहुः  
+प्राहुः – Other panditas, said that yajna and other karmas  
+
+Other panditas, said that yajna and other karmas should not be renounced.
+
+एके मनीषिणः कापिला वैदिकाः च तन्मतानुसारिणो – Though in the sloka it is not qualified, because of  
+the word दोषवत्, it is explained as sankhyas and vaidikas ( those who follow Vedas) who follow  
+their school of thought. सांख्यस्य वक्ता कपिल: it is said. This also indicates that the view of those  
+who renounce the svarupa of all karmas is opposed to Vedas. Veda says अग्नीषोमीयं पशुमालभेत –  
+
+one should offer a pashu to Agni and Soma. Sankhyas say that the violence to animals or himsaa which is ordained as part of yaagas is cruelty and so yajnas are associated with defect and cause ill and hence is prohibited. They say such cruelty though in yagas which are ordained causes ill to the person who performs those karmas. It has some merit also as it leads to performance of vaidika karma. They also say there are some prayashcittas to get rid of those
+
+defects etc. If not done, it will cause ill. Sankhya kaarikaa says दृष्टवदानुश्रविक: स हि अविशुद्धि  
+क्षयातिशययुक्त: (सां.का. २). Scriptural means (aanushravika) is linked to impurity (avishuddhi)  
+
+because yaagas are performed by sacrifice of animals etc. and kshaya – impermanence and atishayayukta – it is not niratishaya. Panchashikhacharya who is a sankhya acharya says it is
+
+mxed with slight impurity (स्वल्प: सङ्कर:) and remediable – सुपरिहर:. This is what the sankhyas,  
+
+followers of Kapila rushi, say.
+
+Here Veda itself says such pashu offered in yaagas would reach punyalokas – न वा उ वे तन्म्रियसे  
+न रिष्यसि । देवान् इदेषि पथिभि: सुगेभि: etc. And यज्ञे वध: अवध: is told. So this is for good only. What  
+
+ends in good is not harmful. It is like father getting his son operated as a cure to some disease etc. That is not violence or himsaa – as it leads to something good only in the end. Though the
+
+general rule is न हिस्यात् सर्वा भूतानि, in yaagas as it is ordained by Veda, it has to be done and is  
+
+not considered cruelty. But sankhyas do not accept this. They say it is cruelty and hence karma itself has to be given up. In Brahma Sutra also this aspect is discussed and established properly
+
+in the sutra – अशुद्धमिति चेन्न शब्दात् (3-1-25).  
+रागादिदोषवत् बन्धकत्वात् – All schools of thought accept that raga and such defects lead to  
+
+bondage of samsara. And others say that performing karmas induces desire and such things in it and so leads to bondage.
+
+Page 12 of 83
+
+[[P13]] सर्वं यज्ञादिकं कर्म – Though it is just mentioned here, because of specific mention of यज्ञदानतप:कर्म  
+for the other view, this also means शास्त्रीयकर्मs only.  
+मुमुक्षुणा त्याज्यम् इति आहुः – Such karmas are to be renounced by mumukshus only. Others can  
+
+perform them is the bhaava. Else, shastra which ordains all other karmas will not be valid – it
+
+would lead to अप्रामाण्य of shastra.  
+अपरे पण्डिता यज्ञादिकं कर्म न त्याज्यम् इति प्राहुः – The second view is inline with what Bhagavn’s view is  
+which is going to be told next and so that view is indicated as told by पण्डिता: in bhashya.  
+
+Pandita means one who knows to discriminate what is to be renounced and what is to be accepted.
+
+Sloka
+</details>

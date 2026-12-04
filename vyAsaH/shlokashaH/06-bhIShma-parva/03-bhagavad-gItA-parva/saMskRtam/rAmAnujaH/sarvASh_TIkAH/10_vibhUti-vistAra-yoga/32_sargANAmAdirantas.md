@@ -65,3 +65,266 @@ Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., 
 
 'I am, Arjuna! the Beginning, the End, also the Middle of creation. Of sciences, (I am) the Science of ātma; of the debaters, I am the argument.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P63]] Sloka 10.32
+
+सर्गाणामादिरन्तश्च  
+मध्यं  
+मध्यं  
+मध्यं चैवाहमर्जुन  
+चैवाहमर्जुन  
+चैवाहमर्जुन ।  
+अध्यात्मविद्या  
+अध्यात्मविद्या विद्यानां  
+विद्यानां  
+विद्यानां वादः  
+वादः  
+वादः प्रवदतामहम्  
+प्रवदतामहम्  
+प्रवदतामहम् ।।।।।।।। 32 ॥  
+32 ॥  
+सर्गाणाम् For all substances that are created आदि: अन्त: मध्यं च अहम् एव I am only the cause of  
+creation, cause of destruction and cause of sustenance. विद्यानाम् Among vidyas अहम् अध्यात्मविद्या  
+I am the Brahmavidya. प्रवदताम् Among those who engage in arguments अहं वाद: I am vaada  
+
+which is applied for deciding the nature of realities.
+
+सृज्यन्ते  
+सृज्यन्ते इति  
+इति  
+इति सर्गाः  
+सर्गाः  
+सर्गाः, , , , तेषाम्  
+तेषाम्  
+तेषाम् आदिः  
+आदिः  
+आदिः - कारणम्  
+कारणम्  
+कारणम्, , , , सर्वदा  
+सर्वदा  
+सर्वदा सृज्यमानानां  
+सृज्यमानानां  
+सृज्यमानानां सर्वेषां  
+सर्वेषां  
+सर्वेषां प्राणिनां  
+प्राणिनां  
+प्राणिनां तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र स्रष्टारः  
+स्रष्टारः  
+स्रष्टारः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । तथा  
+तथा  
+अन्तः  
+अन्तः सर्वदा  
+सर्वदा  
+सर्वदा संह्रियमाणानां  
+संह्रियमाणानां  
+संह्रियमाणानां तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र संहर्तार  
+संहर्तार  
+संहर्तार: : : : अपि  
+अपि  
+अपि अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव । तथा  
+तथा  
+तथा च मध्यं  
+मध्यं  
+मध्यं पालनं  
+पालनं  
+पालनं, , , , सर्वदा  
+सर्वदा  
+सर्वदा पाल्यमानानां  
+पाल्यमानानां  
+पाल्यमानानां पालयितारश्च  
+पालयितारश्च  
+अह  
+अहम्म्म्म् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । जल्पवितण्डादि  
+जल्पवितण्डादि  
+जल्पवितण्डादि कुर्वतां  
+कुर्वतां  
+कुर्वतां तत्त्वनिर्णयाय  
+तत्त्वनिर्णयाय  
+तत्त्वनिर्णयाय प्रवृत्तो  
+प्रवृत्तो  
+प्रवृत्तो वादः  
+वादः  
+वादः यः  
+यः  
+यः, , , , सः  
+सः  
+सः अहम्  
+अहम्  
+अहम् ।  
+सृज्यन्ते  
+सृज्यन्ते इति  
+इति  
+इति सर्गाः  
+सर्गाः  
+सर्गाः, , , , तेषाम्  
+तेषाम्  
+तेषाम् आदिः  
+आदिः  
+आदिः - कारणम्  
+कारणम्  
+कारणम्, , , , सर्वदा  
+सर्वदा  
+सर्वदा सृज्यमानानां  
+सृज्यमानानां  
+सृज्यमानानां सर्वेषां  
+सर्वेषां  
+सर्वेषां प्राणिनां  
+प्राणिनां  
+प्राणिनां तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र स्रष्टारः  
+स्रष्टारः  
+स्रष्टारः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः –  
+
+Substances that are created are told as
+
+Substances that are created are told as सर्ग  
+सर्ग  
+सर्गs here  
+
+s here s here. I am their beginning . I am their beginning . I am their beginning – means cause, for all means cause, for all animals who are getting created all the time, I am the creator in those respective creations.
+
+तथा  
+तथा अन्तः  
+अन्तः  
+अन्तः सर्वदा  
+सर्वदा  
+सर्वदा संह्रियमाणानां  
+संह्रियमाणानां  
+संह्रियमाणानां तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र संहर्तार  
+संहर्तार  
+संहर्तार: : : : अपि  
+अपि  
+अपि अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव - In the same way,  
+
+In the same way,
+
+In the same way, अन्त  
+अन्त  
+अन्त: means for all  
+
+: means for all animals gett animals getting destroyed all the time, I am the respective destroyers. ing destroyed all the time, I am the respective destroyers.
+
+तथा  
+तथा च मध्यं  
+मध्यं  
+मध्यं पालनं  
+पालनं  
+पालनं, , , , सर्वदा  
+सर्वदा  
+सर्वदा पाल्यमानानां  
+पाल्यमानानां  
+पाल्यमानानां पालयितारश्च  
+पालयितारश्च  
+अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - In the same way  
+
+In the same way
+
+In the same way मध्यम्  
+मध्यम्  
+मध्यम् means  
+
+means sustenance. I am those responsible for sustenance of all those which are being sustained.
+
+जल्पवि  
+जल्पवितण्डादि  
+तण्डादि  
+तण्डादि कुर्वतां  
+कुर्वतां  
+कुर्वतां तत्त्वनिर्णयाय  
+तत्त्वनिर्णयाय  
+तत्त्वनिर्णयाय प्रवृत्तो  
+प्रवृत्तो  
+प्रवृत्तो वादः  
+वादः  
+वादः यः  
+यः  
+यः, , , , सः  
+सः  
+सः अहम्  
+अहम्  
+अहम् - I am the  
+
+I am the
+
+I am the वाद  
+वाद  
+वाद among those such as  
+
+among those such as
+
+among those such as जल्प  
+जल्प  
+जल्प, , , ,  
+वितण्ड  
+वितण्ड etc used by people for deciding nature of reality.  
+
+etc used by people for deciding nature of reality.
+
+Page 63 of 77
+
+[[P64]] सर्गाणाम् – The meaning is given as सृज्यन्ते इति सर्गा:. If the word सर्ग is assumed ot mean सृष्टि  
+alone, then there will be no अन्वय for आदि and अन्त. And the word सर्ग has कामार्थ and hence it is  
+explained as सृज्यन्ते इति सर्गा: in bhashya.  
+आदि: अन्तश्च  
+मध्यं च – The meaning of this is to be understood clearly according to context here.  
+This does not indicate अवयवविशेष ie parts and does not denote time also. Because later काल is  
+going to be told separately. It is also not about the act of creation etc. That is also told as उद्भवश्च  
+भविष्यताम् (10-35). It is also not about the कारणत्व of ईश्वर as that is told as अहमादिश्च  
+मध्यं च (10-20)  
+at the beginning. So the word सर्गाणाम् here means that all the efficient causes (निमित्तकारणs) of  
+everything that is created is under the control of Bhagavan. So bhashya explains this as सर्वेषां  
+प्राणिनां तत्र तत्र स्रष्टार: अहमेव.  
+अध्यात्मविद्या – This denotes the विद्या dealing with the essential nature of जीव and परमात्म. That is  
+the ultimate and most exalted of all विद्यs from the point of view of the subject matter that is dealt  
+
+as well as the fruits obtained. All other vidyas yield meager impermanent fruits while
+
+adhyatmavidya is the utmost – सा विद्या या विमुक्तये it is said. In Bhumavidya prakarana in  
+chandogya, Narada approaches Sanatkumara and says he has learnt all vidyas – ऋग्वेदं भगवो  
+अध्येमि यजुर्वेदं सामवेदं अथर्ववेदं वाकोवाक्यं, gandharva vidye, sarpavidye and so on. Then Sanatkumar  
+asks him what else he wants to learn. Narada says मन्त्रविदेवाऽस्मि न आत्मवित्, मया श्रुतं भवादृशेभ्य:  
+तरति शोकम् आत्मवित्, अहं शोचामि. I am suffering from this bondage of karma and want to cross  
+over this शोक. They say it is possible only thru the knowledge of the Self. Please teach me that.  
+So that is उत्कृष्ट among विद्यs.  
+वाद: प्रवदताम् – This is not about mere arguing but it is about the specific type of कथा known as  
+वाद. There are three types of कथाs वाद, जल्प, वितण्डा. वितण्डा is स्वपक्ष स्थापना हीना and परपक्ष दूषणम्  
+
+– If one does not establish his own proposition but simply tries to find faults in other’s then that
+
+is called वितण्डा. जल्प is विजिगीषु कथा – one argues with the purpose of winning. What we see in  
+courts is that. वाद is परस्पर तत्वैचार to decide the nature of realities in an unbiased fashion. And  
+that can lead to gaining the fruit of liberation – अपवर्गफल. So that has उत्कर्ष.  
+
+Page 64 of 77
+</details>

@@ -93,3 +93,204 @@ The meaning is that agency, etc., do not originate from the natural or pristine 
 
 'Neither actorship nor act, doth the (prabhufootnote{Ātma is prabhu from the root pra-bhavati. It lives (in contrast with lifeless matter). See Dvaita Commentary.}) lord of the body create for the world; nor even the bond between act and (its) fruit. 'Tis Nature (svabhāva) that prevails.'footnote{Vide, Bh: Gī: VI-5, 6; XIII-5, 6, 19 to 21; and Theosophist, Vol: VIII, p: 436.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P30]] Sloka 14
+
+साक्षाद्  
+साक्षाद् आत्मनः  
+आत्मनः  
+आत्मनः स्वाभाविकरूपम्स्  
+वाभाविकरूपम्स्  
+वाभाविकरूपम् आह  
+आह  
+आह –  
+
+The actual nature of the Self is being taught in the next sloka directly.
+
+The nature of the Self which is औपाधिक or due to karmas is to be attributed to the उपाधि was  
+
+taught in previous slokas and now the real nature of the Self which is to be reflected upon by one self is going to be taught.
+
+न कर्तृत्वं  
+कर्तृत्वं  
+कर्तृत्वं न कर्माणि  
+कर्माणि  
+कर्माणि लोकस्य  
+लोकस्य  
+लोकस्य सृजति  
+सृजति  
+सृजति प्रभुः  
+प्रभुः  
+प्रभुः ।  
+न कर्मफलसंयोगं  
+कर्मफलसंयोगं  
+कर्मफलसंयोगं स्वभावस्तुस्  
+वभावस्तुस्  
+वभावस्तु प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते ।।।।।।।। 14 ॥  
+14 ॥  
+प्रभु: The Individual Self (Jivatman) लोकस्य कर्तृत्वम् the doership of the world existing in the form of  
+God, man etc due to association with matter न सृजति does not create. कर्माणि न He does not  
+create the karmas also. न कर्मफलस्ंयोगम् He does not create the association with fruits of karma. स्  
+वभावस्तु प्रवर्तते The reminiscent impressions of matter which is beginningless (अनादि-प्रकृति-वासना)  
+
+provokes one into doership etc.
+
+अस्य  
+अस्य देवतिर्यङ्मनुष्यस्थावरात्मना  
+देवतिर्यङ्मनुष्यस्थावरात्मना  
+देवतिर्यङ्मनुष्यस्थावरात्मना प्रकृतिसंसर्गेण  
+प्रकृतिसंसर्गेण  
+प्रकृतिसंसर्गेण वर्तमानस्य  
+वर्तमानस्य  
+वर्तमानस्य लोकस्य  
+लोकस्य  
+लोकस्य देवाद्यसाधारणं  
+देवाद्यसाधारणं  
+देवाद्यसाधारणं कर्तृत्वं  
+कर्तृत्वं  
+कर्तृत्वं, तत्तदसाधारणानि  
+तत्तदसाधारणानि  
+तत्तदसाधारणानि कर्माणि  
+कर्माणि  
+तत्तत्  
+तत्तत् कर्म  
+कर्म  
+कर्म जन्य  
+जन्य  
+जन्य - देवादिफलसंयोगं  
+देवादिफलसंयोगं  
+देवादिफलसंयोगं च, अयं  
+अयं  
+अयं प्रभुः  
+प्रभुः  
+प्रभुः अकर्मवश्यःस्वाभाविकस्वरूपेण  
+अकर्मवश्यःस्वाभाविकस्वरूपेण  
+अकर्मवश्यःस्वाभाविकस्वरूपेण अवस्थित  
+अवस्थित  
+अवस्थित: आत्मा  
+आत्मा  
+आत्मा न सृजति  
+सृजति  
+सृजति, , , , नोत्पादयति  
+नोत्पादयति  
+नोत्पादयति; ; ; ;  
+
+- The extraordinary doership, respective extraordinary actions and the association with
+
+experience of fruits of the nature of देव etc which are caused by those karmas which are existing  
+in देव and other bodies of the world which are associated with प्रकृति existing in the forms of देव,  
+मनुष्य, तिर्यक्, and स्थावर. These are not created by प्रभु: means one who is अकर्मवश्य in his essential  
+
+nature and one who is existing in his natural form.
+
+कः  
+कः तर्हि  
+तर्हि  
+तर्हि?  
+
+?
+
+? स्वभावःस्  
+वभावःस्  
+वभावः तुतुतुतु प्रवर्तते  
+प्रवर्तते  
+प्रवर्तते, , , , स्वभावःस्  
+वभावःस्  
+वभावः प्रकृति  
+प्रकृति  
+प्रकृतिवासना  
+वासना  
+वासना; ; ; ; अनादिकालप्रवृत्त  
+अनादिकालप्रवृत्त  
+अनादिकालप्रवृत्त-पूर्वपूर्वकर्मजनित  
+पूर्वपूर्वकर्मजनित  
+पूर्वपूर्वकर्मजनित-देवा  
+देवा  
+देवाद्याद्याद्याद्याकारप्रकृतिसंसर्गकृत  
+कारप्रकृतिसंसर्गकृत  
+कारप्रकृतिसंसर्गकृत-  
+तत्तदात्माभिमान  
+तत्तदात्माभिमान-जनितवासनाकृतम्  
+जनितवासनाकृतम्  
+जनितवासनाकृतम् ईदृशं  
+ईदृशं  
+ईदृशं कर्तृत्वादिकं  
+कर्तृत्वादिकं  
+कर्तृत्वादिकं सर्वम्  
+सर्वम्  
+सर्वम्, , , , नस्वरूपप्रयुक्तम्  
+नस्वरूपप्रयुक्तम्  
+नस्वरूपप्रयुक्तम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - Then who creates them or  
+who is responsible for them. The स्वभाव is responsible for that. स्वभाव means वासना or  
+reminiscent impression which is formed due to association with प्रकृति or bodies. The karmas  
+which are being done from beginningless time cause association with प्रकृति of the form of देव,  
+मनुष्य etc. The reminscient impressions of the egoistic feeling (Atmaabhimaana) nurtured in  
+
+Page 30 of 63 [[P31]] those bodies causes this kind of doership etc. All these are not in the essential nature of the Self. The Self performs some karmas and then gets associated with a body, starts enjoying the sense objects through that body and performs further karmas and then again is reborn with some other body and again he gets deeply attached to that body and starts identifying himself with it and enjoys all the pleasures and pains in that body and so on. That is explained as
+
+पूर्वपूर्वकर्मजनित-देवाद्याकारप्रकृतिसंसर्गकृत तत्तदभिमानजनित-वासनाकृतम्. There is a story of a prince in  
+
+Bhagavatha who knows about his future births and tells the minister’s son that he is going to get liberated after ten births and that he should kill him in each birth immediately so that the prince can get rid of those bodies quickly and get onto to next birth. This way he will exhaust his karmas soon. The minister’s son agrees. In the next birth the prince is born a pig and the minister’s son comes to kill the pig. Immediately the pig tells him ‘why are you so cruel? Why do you want to kill me?’ for which minister’s son says ‘you only told me to kill you so that you can get rid of these births quickly’. Then the prince who is now a pig replies ‘that was at that time. Now I find this pig’s life most enjoyable. I am so happy with my family and really having a
+
+peaceful life with this body. Please do not kill me’. This illustrates the अभिमान one gets in the  
+
+bodies taken and when one starts acting in that body, habits are formed with repeated performance of actions and that accumulates as reminiscent impressions or vasana. That is the cause of this kind of doership is told here.
+
+अस्य देवतिर्यङ्मनुष्यस्थावरात्मना प्रकृतिसंसर्गेण वर्तमानस्य लोकस्य – The word लोकस्य means the various  
+types of people existing in this world and so to teach the varieties in this world it is said as देव,  
+तिर्यक्, मनुष्य, स्थावर.  
+देवाद्यसाधारणं कर्तृत्वं, तत्तदसाधारणानि कर्माणि तत्तत् कर्म जन्य - देवादिफलसंयोगं च, अयं प्रभुः  
+अकर्मवश्यःस्वाभाविकस्वरूपेण अवस्थित: आत्मा न सृजति, नोत्पादयति;  
+कर्तृत्व – Means प्रयत्न etc. effort. कर्माणि means activities of senses and body. If the doership and  
+
+others were natural to the Atman (Self), it should have been identical in case all selves. But it is
+
+not so. That is indicated as देवादि-असाधारणं कर्तृत्वम्.  
+
+Page 31 of 63
+
+[[P32]] फलसंयोग means experience of fruits of actions. The word प्रभु: means Jivatma in this context. The  
+intention word is indicated as अकर्मवश्य:, स्वाभाविकस्वरूपेण अवस्थित:.  
+In the third chapter it was told ‘मयि सर्वाणि कर्माणि स᳗यस्याध्यात्मचेतसा’ – meaning the doership  
+should be attributed to paramatman. So in this context where the word प्रभु: is told to be अकर्तृ  
+
+cannot Paramatman. That is another reason why prabhu is taken to mean Jivatman here.
+
+The word सृजति is not taken to mean सृज विसर्गे because in that case it would be in त्यागार्थ and न  
+सृजति would mean he will accept कर्तृत्व, कर्म and फलसंयोग – all the three. In order to negate that it  
+is interpreted as नोत्पादयति.  
+कः तर्हि? स्वभावः तु प्रवर्तते, स्वभावः प्रकृतिवासना; - Since there is no other cause seen, raising the  
+doubt that it would seem like कर्तृत्व would happen to Jiva only, the fourth पाद of the sloka is  
+
+commented as such.
+
+अनादिकालप्रवृत्त-पूर्वपूर्वकर्मजनित-देवाद्याकारप्रकृतिसंसर्गकृत-तत्तदात्माभिमान-जनितवासनाकृतम् ईदृशं कर्तृत्वादिकं  
+सर्वम्, नस्वरूपप्रयुक्तम् इत्यर्थः ।  
+
+There can some doubts here – Swamy Deshika raises a series of doubts - The Self who is pure
+
+consciousness does not have doership etc. Then how can वासना which is अचेतन or non-sentient  
+and which is only an attribute of the चेतन have doership? If the Self is pure by nature how did he  
+get वासना? If it did not come from anywhere, then the वासना itself will become स्वाभाविक and its  
+doership etc will also be स्वाभाविक or natural. If it is coming from some other cause, that would  
+also become स्वाभाविक. If it is औपाधिक due to some उपाधि then how did that उपाधि ensue to the  
+Self who does not have doership? If it comes due to वासना itself, or from something else, then it  
+would lead to अन्योन्याश्रयदोष – defect of mutual dependence or अनवस्था (infinite regress) and  
+
+such defects.
+
+This doubt is cleard with स्वभवस्तु – the word तु here is to clear that doubt.  
+अनादिकालप्रवृत्त-पूर्वपूर्वकर्मजनित – This shows it is like बीजाङ्कुरन्याय and clears the doubt of  
+अन्योन्याश्रय. In order to show the variety in the causes of वासना – देवाद्याकारप्रकृतिसंसर्गकृत is told. It is  
+
+Page 32 of 63 [[P33]] like getting the idea of fire in a molten iron which actually is due to the contact with fire. The
+
+word संसर्गकृत indicates it is like that.  
+(वासनाकृतम् – This shows that it is due to उपाधि of the special cause called वासना.)
+</details>

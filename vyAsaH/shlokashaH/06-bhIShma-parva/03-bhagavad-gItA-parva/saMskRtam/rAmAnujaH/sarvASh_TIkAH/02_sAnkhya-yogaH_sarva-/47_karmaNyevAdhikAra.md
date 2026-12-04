@@ -207,3 +207,274 @@ The meaning is let your interest be only in the discharge of such obligatory dut
 
 ‘But to work, hast thou the right, not to the fruits thereof. Become not the cause of works’ fruit, nor have interest in desisting from work.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P48]] Sloka 47
+
+अतः  
+सत्त्वस्थस्य  
+मुमुक्षोः  
+एतावद्  
+एव  
+उपादेयम्  
+इत्याह  
+
+– Page 48 of 57
+
+[[P49]] If so, if one rejects everything other than मोक्षसाधन, will it not lead  
+to transgression of the नित्यनैमित्तिकनिषेधशास्त्र and thus leading to कामचारदोष –  
+
+that is, the defect of the nature of one indulging in whatever one feels like instead of abiding by everything that the shastra tells.
+
+So, what is exactly meant by तावान् सर्वेषु वेदेषु – how to know how much one  
+
+should take… Lord Krishna starts answering these questions in the next
+
+sloka.. There is no कामचारदोष, because for a मुमुक्षु this much only is to  
+
+be accepted. If one likes something else, there will not be a defect
+
+of the nature of chosing some other means because the स्वरूप of those  
+karmas are alone accepted and not the fruits thereof. Even if a मुमुक्षु  
+does, let us say, ज्योतिष्टोमयाग, the karmasvarupa is accepted but not the  
+fruits of that karma because there is no interest in it for a मुमुक्षु. So  
+there will not be अन्योपायप्रवृत्तिदोष. He will be still steadfast in मोक्षोपाय  
+
+only. That is made clear as :
+
+कर्मण्येवाधिकारस्ते  
+मा  
+फलेषु  
+कदाचन  
+।  
+मा  
+कर्मफलहेतुर्भू  
+: मा  
+तेतेतेते सङ्गोऽस्त्वकर्मणि  
+॥ 47 ॥  
+ते For you, कर्मण्येव अधिकार: - अधिकार is only in शास्त्रविहित कर्मs. कदाचन फलेषु मा  
+Never in the fruits thereof. कर्मफलहेतु: मा भू: Do not become the cause of  
+कर्म-फल. अकर्मणि ते सङ्ग: मा – Let you not have interest in not doing कर्म.  
+नित्ये  
+नैमित्तिके  
+काम्ये  
+च केनचित्  
+फलविशेषेण  
+संबन्धितया  
+श्रूयमाणे  
+कम  
+कर्म  
+कर्मणि  
+णि  
+नित्यसत्त्वस्थस्य  
+मुमुक्षोः  
+तेतेतेते कर्ममात्रे  
+अधिकारः  
+। तत्संबन्धितया  
+अवगतेषु  
+फलेषु  
+न कदाचिद्  
+अपि  
+अधिकारः  
+। सफलस्य  
+बन्धरूपत्वात्  
+फलरहितस्य  
+केवलस्य  
+मदाराधनरूपस्य  
+मोक्षहेतुत्वाच्च  
+।मा  
+च कर्मफलयोः  
+हेतुः  
+भूः  
+। त्वया  
+अनुष्ठीयमाने  
+अपि  
+कर्मणि  
+नित्यसत्त्वस्थस्य  
+मुमुक्षोः  
+तवाकर्तृत्वम्  
+अपि  
+अनुसन्धेयम्  
+। फलस्य  
+अपि  
+क्षुन्निवृत्त्यादेः  
+न त्वं  
+हेतुः  
+इति  
+अनुसन्धेयम्  
+।तद्  
+उभयं  
+गुणेषु  
+वा  
+सर्वेश्वरे  
+मयि  
+वा  
+अनुसन्धेयम्  
+इति  
+उत्तरत्र  
+वक्ष्यते  
+। एवम्  
+अनुसन्धाय  
+कम  
+कर्म  
+कुरु  
+। अकर्मणि  
+अननुष्ठाने  
+न योत्स्यामि  
+इति  
+यत्  
+त्वया  
+अभिहितं  
+न  
+तत्रतत्रतत्रतत्र तेतेतेते सङ्गः  
+अस्तु  
+। उक्तेन  
+प्रकारेण  
+युद्धादिकर्मणि  
+एव  
+सङ्गः  
+अस्तु  
+इत्यर्थः  
+। 47 ।  
+नित्ये  
+नैमित्तिके  
+काम्ये  
+च केनचित्  
+फलविशेषेण  
+संबन्धितया  
+श्रूयमाणे  
+कम  
+कर्म  
+कर्मणि  
+णि  
+नित्यसत्त्वस्थस्य  
+मुमुक्षोः  
+तेतेतेते कर्ममात्रे  
+अधिकारः  
+– What is told in mula sloka with a general term as कर्मणि एव is being  
+made clear as nitya, naimittika and kaamya. केनचित् applies to all three  
+groups. If one asks what is the fruits for नित्य and other karmas, it is  
+कर्मान्तराधिकार, उपात्तदुरितक्षय, अकरणनिमित्त प्रत्यवायपरिहार, प्राजापत्यादिलोक, पशु, पुत्र etc as  
+applicable. अग्निहोत्र can be done as नित्यकर्म or for some fruits such as  
+
+svarga also.
+
+तत्संबन्धितया  
+अवगतेषु  
+फलेषु  
+न कदाचिद्  
+अपि  
+अधिकारः  
+- So the general rule is फलविशेषेण  
+संबन्धितया श्रूयमाणे कर्मणि. In all those karmas, whatever they be, for a  
+mumukshu the अधिकार is in कर्ममात्र and not the associated fruits.  
+
+Page 49 of 57
+
+[[P50]] There are many कर्मs which are explained in कामाधिकार of पूर्वमीमांसासूत्रs by  
+Jaimini that by the उत्पत्तिवाक्यs itself their svarupa is established and  
+
+are associated with specific fruits such as svarga etc. So, in order
+
+to separate out मोक्ष and its means, it is said as तत्संबन्धितया अवगतेषु फलेषु –  
+
+meaning fruits of the nature of svarga, pashu etc.
+
+What is told in mula sloka as मा फलेषु, the word मा is not निषेधविधि but  
+implies mere absence – अभावबोधकमात्रत्वात्. That is told in bhashya as न  
+कदाचिदपि. By barring फलयोग्यता, सङ्गनिषेध is also implied.  
+सफलस्य बन्धरूपत्वात् फलरहितस्य केवलस्य मदाराधनरूपस्य मोक्षहेतुत्वाच्च – Two reasons for अधिकार  
+being in कर्म only and not in फल, are told in bhashya as स्फलस्य etc. For  
+one who is interested in मोक्ष or liberation, the desire for fruits which  
+
+bind are not reasonable. And, it is not proper for such a person to
+
+reject those which will result in मोक्ष. So, सफलकर्म is बन्धरूप, and केवलकर्म  
+done as भगवदाराधनरूप is मोक्षहेतु.  
+So, in the bhashya केवलकर्म is not mere disinterest in fruits because  
+that is already told as फलरहितस्य. Or else, the svarupa of the karma  
+
+itself would yield the prayojana. But it is not so. If it is done as
+
+मदाराधनरूप only it will become मोक्षहेतु.  
+मा च कर्मफलयोः हेतुः भूः – कर्मफलहेतु: is explained as उभयपदार्थप्रधान द्वन्द्व समास. Do not  
+become the cause of कर्म and फल. The अकर्तृत्वानुसन्धान which will be told  
+
+later is summarized also by this.
+
+त्वया अनुष्ठीयमाने अपि कर्मणि नित्यसत्त्वस्थस्य मुमुक्षोः तवाकर्तृत्वम् अपि अनुसन्धेयम् – The mula sloka has  
+कर्मण्येवाधिकारस्ते and मा ते सङ्गोस्त्वकर्मणि – in which case how can कर्महेतुत्व be  
+barred here? The answer is नात्र वस्तुतो हेतुत्वं निषिध्यते; अपि तु हेतुत्वानुसन्धानम् ।  
+फलस्य अपि क्षुन्निवृत्त्यादेः न त्वं हेतुः इति अनुसन्धेयम् - Is the फलहेतुनिषेध पुनरुक्ति because it is  
+already told as मा फलेषु कदाचन – If one says that the fruit of eating is  
+
+elimination of hunger. So if one has to be not interested in such fruits of removing hunger, one should not be interested in eating also – in which case even living will become not possible and how will one
+
+do उपायानुष्ठान? So, it is the अनुसन्धान that even for removal of hunger etc.  
+I am not the cause, that is to be thought of. So there is no पुनरुक्ति and  
+that is made explicit by न त्वं हेतु: इति अनुसन्धेयम्. So here also the स्वरूप of  
+क्षुन्निवृत्ति is not निषिद्ध because it exists but what is निषिद्ध is that thinking  
+
+I am the cause.
+
+Page 50 of 57
+
+[[P51]] तद् उभयं गुणेषु वा सर्वेश्वरे मयि वा अनुसन्धेयम् इति उत्तरत्र वक्ष्यते – Here one doubt may arise –  
+when one is actually the cause of कर्म and हेतु, how can it be thought of  
+that one is not the cause? Will it not lead to what चार्वाकs say as  
+निर्हेतुकत्व? For them, it is the स्वभाव of the vastus that they exist like  
+that, that’s all. Then, again उपायानुष्ठान will not ensue because if  
+everything is अहेतुक then one need not put any effort. This is answered  
+by bhashyakarar as – तदुभयं गुणॆषु वा सर्वेश्वरे मयि वा अनुसन्धेयम् – कर्महेतुत्व and फलहेतुत्व  
+
+both. This is the main aspect of the third chapter and will be told there in detail. This is also as per Yamunacharya
+
+असक्त्या लोकरक्षायै गुणेष्वारोप्य कर्तृताम् । सर्वेश्वरे वा न्यस्योक्ता तृतीये कर्मकार्यता ॥ (गी.सं.7)  
+So the doubt of अहेतुकत्व is thus removed.  
+
+Even then, if one has to think that one is not the cause, will it not
+
+lead to अननुष्ठान? It is not so. When there are many causes thinking that  
+
+I am only the cause is not correct; when it is being done due to the
+
+उपाधि of त्रिगुण (प्रकृति) thinking that it is स्वरूपप्रयुक्त for one is also not  
+correct. These are निषिद्ध here. This is told in detail also in third  
+
+chapter and also in 18th,
+
+अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् । विविधा च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥  
+शरीरवाङ्मनोभि: यत्कर्म प्रारभते नर: । न्याय्यं वा विपरीतं वा पञ्चैते तत्र हेतव: ॥ (18-14, 15)  
+So, साक्षात्-कर्तृत्व-अनुसन्धान-निषेध is there. In that cae there will be no room  
+for उपाय-अननुष्ठान. सर्वेश्वरे वा न्यस्योक्ता – this is as per shastra – जीवs कर्तृत्व is  
+परायत्त is told clearly in brahmasutra – परात् तु तत् श्रुते: (2-3-40). Here also  
+
+it is told as,
+
+सर्वस्य चाहं हृदि सन्निविष्ट: मत्त: स्मृति: ज्ञानमपोहनं च(15-15), ईश्वर: सर्वभूतानां हृद्देशे अर्जुन  
+तिष्टति। भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥ (18-61), being antaryami, he controls  
+
+everyone. etc.
+
+एवम् अनुसन्धाय कर्म कुरु – So there is no विरोध in पूर्व and उत्तर-वाक्यs and there is no  
+त्याग of कर्मस्वरूप is made clear in this part of the Bhashya. So, even if  
+one has the कर्तृत्व-अनुसन्धान in गुण or ईश्वर, one should not neglect it  
+
+thinking that ‘I have given up desire in fruits and so why I should do
+
+भोजन and such acts which are दुख:स्वरूप?’. That’s why कर्म कुरु is  
+
+specifically told in bhashya.
+
+अकर्मणि अननुष्ठाने न योत्स्यामि इति यत् त्वया अभिहितं न तत्र ते सङ्गः अस्तु । उक्तेन प्रकारेण युद्धादिकर्मणि एव सङ्गः  
+अस्तु इत्यर्थः – So अकर्मणि is not अभाव of कर्म as कर्मशब्द here is क्रियावाचि. So it is  
+
+Page 51 of 57
+
+[[P52]] told as ‘न योत्स्यामि इति’. So the निषेध in अकर्मसङ्ग that was told as मा ते  
+सङ्गोस्तु अकर्मणि actually results in सङ्ग of युद्धकर्म but as told - उक्तेन प्रकारेण.  
+Meaning, do not have सङ्ग in अननुष्ठान of युद्ध but have सङ्ग in युद्ध with the  
+
+state of mind as told.
+</details>

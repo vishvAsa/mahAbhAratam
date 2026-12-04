@@ -66,3 +66,152 @@ In order to show how the Gunas of Prakrti constitute the cause of bondage, Sri K
 
 'Those, embracing this wisdom, have attained to My state, are neither born at evolution nor suffer at dissolution.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P3]] Sloka 14.2 loka 14.2
+
+पुनः  
+पुनः अपि  
+अपि  
+अपि तद्  
+तद्  
+तद् ज्ञानं  
+ज्ञानं  
+ज्ञानं फलेन  
+फलेन  
+फलेन विशिनष्टि  
+विशिनष्टि  
+विशिनष्टि –  
+
+Again, Again, Bhagavan extols that superior knowledge distinguishing it by its fruits. Bhagavan extols that superior knowledge distinguishing it by its fruits.
+
+Earlier इष्टप्राप्ति or gaining the desired fruits was told and now अनिष्टनिवृत्ति – getting rid of the  
+unwanted is going to be told. So there is no पुनरुक्ति.  
+इदं  
+इदं ज्ञानमुपाश्रित्य  
+ज्ञानमुपाश्रित्य  
+ज्ञानमुपाश्रित्य मम  
+मम  
+मम साधर्म्यमागताः  
+साधर्म्यमागताः  
+साधर्म्यमागताः ।  
+सर्गेऽपि  
+सर्गेऽपि नोपजायन्ते  
+नोपजायन्ते  
+नोपजायन्ते प्रलये  
+प्रलये  
+प्रलये न व्य  
+थन्तिव्य  
+थन्ति च ।।।।।।।। 2 ॥  
+2 ॥  
+इदं ज्ञानम् The knowledge that is going to be told now, उपाश्रित्य having acquired मम साधर्म्यमागता:  
+having attained similarity in attribute with ME सर्गेऽपि even at the time of creation न उपजायन्ते are  
+not born again. प्रलये न व्य  
+थन्ति च During pralaya or dissolution they do not suffer.  
+इदं  
+इदं - वक्ष्यमाणं  
+वक्ष्यमाणं  
+वक्ष्यमाणं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् उपाश्रि  
+उपाश्रि  
+उपाश्रित्य  
+त्य  
+त्य मम  
+मम  
+मम साधर्म्यम्  
+साधर्म्यम्  
+साधर्म्यम् आगताः  
+आगताः  
+आगताः - मत्साम्यं  
+मत्साम्यं  
+मत्साम्यं प्राप्ताः  
+प्राप्ताः  
+प्राप्ताः, , , , सर्गे  
+सर्गे  
+सर्गे अपि  
+अपि  
+अपि न उपजायन्ते  
+उपजायन्ते  
+उपजायन्ते - न सृजिकर्मतां  
+सृजिकर्मतां  
+भजन्ते  
+भजन्ते, , , , प्रलये  
+प्रलये  
+प्रलये न व्य  
+थन्तिव्य  
+थन्ति च - न च संहृतिकर्मतां  
+संहृतिकर्मतां  
+संहृतिकर्मतां भजन्ते  
+भजन्ते  
+भजन्ते ।  
+इदं  
+इदं – वक्ष्यमाणं  
+वक्ष्यमाणं  
+वक्ष्यमाणं – इदम्  
+इदम्  
+इदम् means what is going to be told now,  
+
+means what is going to be told now,
+
+means what is going to be told now, ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् that knowledge  
+
+that knowledge
+
+that knowledge उपाश्रित्य  
+उपाश्रित्य  
+उपाश्रित्य having  
+
+having resorted resorted to, to,
+
+to, मम  
+मम  
+मम साधर्म्यम्  
+साधर्म्यम्  
+साधर्म्यम् आगताः  
+आगताः  
+आगताः - मत्साम्यं  
+मत्साम्यं  
+मत्साम्यं प्राप्ताः  
+प्राप्ताः  
+प्राप्ताः, , , , - those who attain equality in attribute with me, that  
+
+those who attain equality in attribute with me, that means those who attain similarity with ME, they
+
+सर्गे  
+सर्गे अपि  
+अपि  
+अपि न उपजायन्ते  
+उपजायन्ते  
+उपजायन्ते - न सृजिकर्मतां  
+सृजिकर्मतां  
+सृजिकर्मतां भजन्ते  
+भजन्ते  
+भजन्ते, , , , - do not become objects of the act of creation  
+
+do not become objects of the act of creation do not become objects of the act of creation or they will or they will not be subjected to creation not be subjected to creation.
+
+प्रलये  
+प्रलये न व्य  
+थन्तिव्य  
+थन्ति च - न च संहृतिकर्मतां  
+संहृतिकर्मतां  
+संहृतिकर्मतां भजन्ते  
+भजन्ते  
+भजन्ते – and they will not be subjected to the act of withdrawal  
+
+and they will not be subjected to the act of withdrawal during dissolution.
+
+The bhashya for इदम् is वक्ष्यमाणम्. It does not denote what was already told earlier because such  
+a meaning for the word इदम् would not be proper.  
+
+Page 3 of 53
+
+[[P4]] Similarly the word अगता: is explained as प्राप्ता: व्य  
+थन्ति – This word has the meaning of experiencing sorrow. But since it is used along with the  
+
+act of creation here, it is commented as not being subjected to pralaya or dissolution.
+</details>

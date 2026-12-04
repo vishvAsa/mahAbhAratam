@@ -97,3 +97,149 @@ Sri Krsna explains here how this is possible.
 
 ‘The fourfold varṇafootnote{See notes, 1 & 2 p. 65.} (class or caste) was created by Me according to dispositions (guṇa), and occupations (karma). Though I am its Creator, know Me to be the Imperishable Non-creator.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P42]] Sloka 13
+
+यथोक्तकर्मयोगारम्भविरोधिपापक्षयहेतुम्  
+यथोक्तकर्मयोगारम्भविरोधिपापक्षयहेतुम् आह  
+आह  
+आह –  
+
+Now the means to get all the sins which are obstructing starting of such karmayoga is being told.
+
+चातुर्वर्ण्यं  
+चातुर्वर्ण्यं मया  
+मया  
+मया सृष्टंसृष्टंसृष्टंसृष्टं गुणकर्मविभागश  
+गुणकर्मविभागश  
+गुणकर्मविभागश: : : : ।  
+तस्य  
+तस्य कर्तारमपि  
+कर्तारमपि  
+कर्तारमपि मां  
+मां  
+मां विद्ध्यकर्तारमव्य  
+यम्  
+विद्ध्यकर्तारमव्य  
+यम् ॥ 13 ॥  
+13 ॥  
+चातुर्वर्ण्यं The group of four classes मया गुणकर्मविभागश: सृष्टं was created by me based on the  
+division of satva and other Gunas and the karmas or acts resulting from them. तस्य कर्तारमपि माम्  
+Though I am the creator of those divisions अकर्तारं अव्य  
+यं विद्धि know that I am not the doer of  
+
+those divisions and I am immutable.
+
+चातुर्वर्ण्यप्रमुखं  
+चातुर्वर्ण्यप्रमुखं ब्रह्मादिस्तम्बपर्यन्तंब्र  
+ह्मादिस्तम्बपर्यन्तंब्र  
+ह्मादिस्तम्बपर्यन्तं कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं जगत्  
+जगत्  
+जगत् सत्त्वादिगुणविभागेन  
+सत्त्वादिगुणविभागेन  
+सत्त्वादिगुणविभागेन तदनुगुणशमादि  
+तदनुगुणशमादि  
+तदनुगुणशमादि-कर्मविभागेन  
+कर्मविभागेन  
+कर्मविभागेन च प्रविभक्तं  
+प्रविभक्तं  
+प्रविभक्तं मया  
+मया  
+मया सृष्टम्  
+सृष्टम्  
+। सृष्टिग्रहणं  
+सृष्टिग्रहणं  
+सृष्टिग्रहणं प्रदर्शनार्थम्  
+प्रदर्शनार्थम्  
+प्रदर्शनार्थम्, , , , मया  
+मया  
+मया एव  
+एव  
+एव रक्ष्यते  
+रक्ष्यते  
+रक्ष्यते, , , , मया  
+मया  
+मया एव  
+एव  
+एव च उपसंह्रियते  
+उपसंह्रियते  
+उपसंह्रियते । तस्य  
+तस्य  
+तस्य विचित्रसृष्ट्यादेः  
+विचित्रसृष्ट्यादेः  
+विचित्रसृष्ट्यादेः कर्तारम्  
+कर्तारम्  
+कर्तारम् अपि  
+अपि  
+अपि अकर्तारं  
+अकर्तारं  
+अकर्तारं मां  
+मां  
+विद्धि  
+विद्धि ।  
+This entire world starting with चतुर्मुखब्रह्म and upto the minutest insect (स्तम्ब), in which four  
+
+classes namely Brahmana, Kshtriya, Vaishya and Shudra are prominent, was created by me with the divisions of Guna or qualities such as satva etc and inturn the acts such as shama and
+
+others arising out of them. The use of word सृष्टि or creation is mere indication becaue not only is  
+
+everything created by me but everything is protected also by me and gets withdrawn unto me,
+
+that is उपसंहार. तस्य means of that creation having such wonderful variety, though I am the  
+
+creator, know that I am not the doer of that.
+
+A doubt arises here. The fact of अनन्तपापसञ्चयक्षय - never ending collection of sins not reducing is  
+common to all. And due to अविवेक or absence of discriminatory knowledge of what is to be  
+accepted and what is to be rejected, क्षिप्रफलाकाङ्क्षित्व or having great desire in getting fruits  
+quickly is also common to all. So a desire to get liberated or मुमुक्षा will never arise. That means  
+all the shastras teaching means to liberation etc become invalid – that is शास्त्र which teaches  
+मोक्षोपाय becomes अप्रमाण. This is answered in this and next slokas.  
+
+Page 42 of 105
+
+[[P43]] चातुर्वर्ण्यप्रमुखं – What was told earlier that the fruits given by devatas are meager or lowly, for  
+those fruits also Krishna is telling that HE who is सर्वकर्ता is only the cause.  
+प्रमुखम् indicates that entire व्य  
+ष्टिसृष्टि and चातुर्वर्ण्य is part of it. The purpose of telling about व्य्स्ष्टि  
+सृष्टि  
+is to show that Bhagavan has no वैषम्य – bias or नैर्घृण्य - cruelty. ब्र  
+ह्मादिस्तम्बपर्यन्तं कृत्स्नं जगत् सत्त्वादिगुणविभागेन – What is going to be explained later is indicated in  
+Bhashya as the meaning of गुणकर्मविभागश: as सत्वादिगुणविभागेन.  
+तदनुगुणशमादि-कर्मविभागेन च प्रविभक्तं मया सृष्टम् - All activities are having their root in the qualities of  
+satva and others and so it is indicated as तदनुगुण. The गुणविभाग is as told in Bharata – तमश्शूद्रे रज:  
+क्षत्रे ब्राह्मणे सत्त्वमुत्तमम् (भा.आश्व. 39-11). The कर्मविभाग is as told later here ‘ब्राह्मणक्षत्रियविशाम् शूद्राणां च  
+परंतप । कर्माणि प्रविभक्तानि स्वभावप्रभवैर्गुणै:’ (गी. 18-41). The meaning of शमादिकर्म is शमाद्यनुष्ठेयकर्म. The  
+karmas told such as shama etc. shama means बाह्ये  
+न्द्रियनिग्रह, दम means अन्तरिन्द्रियनिग्रह, तपस्,  
+शौच and so on. This is told in 18th chapter as शमो दम: ending with ब्राह्मं कर्म स्वभावजम् (18-42).  
+In the same way the विषमसृष्टिप्रकार or way of creation having so many differences, inequality  
+which happens due to the levels of respective qualities among the classes such as देव, मनुष्य,  
+तिर्यक् etc is also seen explained in Puranas during the kalpas of वाराह-पाद्म-ईशान etc. (we say  
+
+shveta varaaha kalpe for present kalpa).
+
+सृष्टिग्रहणं प्रदर्शनार्थम्, मया एव रक्ष्यते, मया एव च उपसंह्रियते – In Shruti and other pramanas, it is  
+
+ordained that Ishvara has to be known as the cause of everything such as creation, sustenance,
+
+protection and withdrawal during delusion and so on. That is indicated in Bhashya as सृष्टिग्रहणं  
+प्रदर्शनार्थम्. Even the creation done through Chaturmukhabrahma is done by Bhagavan only. By  
+this it can be known that Bhagavan is the one who does व्य  
+ष्टिसृष्टि, स्थिति etc through चतुर्मुखब्रह्म as  
+told in Vishnu Dharma सृष्टि तत: करिष्यामि त्वामाविश्य प्रजापते (वि.ध. 68-51). This is also established  
+in Brahma Sutra – संज्ञामूर्तिक्लृप्तिस्  
+तु त्रिवृत्करणत उपदेशात् (ब्र.सू. 2-4-17).  
+तस्य विचित्रसृष्ट्यादेः कर्तारम् अपि अकर्तारं मां विद्धि – Though I am the doer of the acts of creation etc.  
+
+know ME as not the doer. The question that arises here – how is it possible? Is answered in the next sloka.
+
+Page 43 of 105
+
+[[P44]] Incidentally, Brahmanandagiri comments here: निर्विशेषब्रह्मवाद-जयदुंदुभि: अयं श्लोक:. He says here it  
+is told clearly that everything is मिथ्या.
+</details>

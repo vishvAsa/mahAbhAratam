@@ -82,3 +82,140 @@ Here 'deluding' means making the self a victim of manifold illusions, by turning
 
 'The senses, the manas', and the buddhifootnote{Buddhi is generally translated as understanding, will and so on. Indian philosophy understands by it, the judging, discerning, ascertaining or deciding faculty of the mind. Vide note 4, below, on 'Manas.'} are its footnote{Manas is generally translated as mind, but mind in English Psychology is a general term denoting Intellect (or Thought), Will (or Volition) & Feelings (or Emotions); but in Indian Psychology, manas is substance, the 11th organ, the internal organ of perception and action. / Manas, the mind that functions in the world is the instrument of it occurs, variously means, knowledge, wisdom, reason, understanding, sense, intelligence, intellect, consciousness and sentiency. In Vedānta works, all these terms are used with reference to spiritual matters. Sir William Hamilton in his Metaphysics (i-193) says: 'consciousness and knowledge each involves the other,' and yet each term finds its appropriate use according to the tenor of particular passages which have to be elucidated.} seats. By beclouding the understanding, it bewitches the embodied (soul).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P101]] Sloka 40
+
+कैः  
+कैः उपकरणैः  
+उपकरणैः  
+उपकरणैः अयं  
+अयं  
+अयं काम  
+काम  
+काम आत्मानम्  
+आत्मानम्  
+आत्मानम् अधितिष्ठति  
+अधितिष्ठति  
+अधितिष्ठति इति  
+इति  
+इति अत्रअत्रअत्रअत्र आह  
+आह  
+आह –  
+
+With what instruments does the
+
+With what instruments does the काम  
+काम  
+काम or intense desire rule over the Self? Is taught  
+
+or intense desire rule over the Self? Is taught or intense desire rule over the Self? Is taught next: next:
+
+कैः उपकरणैः - In the previous sloka, the way in which Kaama blinds or covers over the knowledge  
+
+was told. Now with what instruments does it do is going to be taught. This is for the purpose of knowing which are the ones to be controlled.
+
+अयं काम आत्मानम् अधितिष्ठति – Means makes the independent Self as dependent by taking over  
+
+control.
+
+The word इन्द्रिय here means external sense organs. The meaning of बुद्धि here is believing firmly  
+that something which is अपुरुषार्थ (not to be desired) is पुरुषार्थ (something which is to be desired  
+
+by people).
+
+इन्द्रियाणि  
+इन्द्रियाणि मनो  
+मनो  
+मनो बुद्धिरस्याधिष्ठानमुच्यते  
+बुद्धिरस्याधिष्ठानमुच्यते  
+बुद्धिरस्याधिष्ठानमुच्यते ।  
+एतैर्विमोहयत्येष  
+एतैर्विमोहयत्येष ज्ञानमावृत्य  
+ज्ञानमावृत्य  
+ज्ञानमावृत्य देहिनम्  
+देहिनम्  
+देहिनम् ।।।।।।।। 40 ॥  
+40 ॥  
+इन्द्रियाणि Sense organs, मनो mind बुद्धि: and buddhi (thinking what is apurushaartha as  
+purushaartha), अस्य अधिष्ठानम् उच्यते are the residing place for this intense desire, it is told. एष:  
+
+Page 101 of 110
+
+[[P102]] This intense desire, kaama, एतै: through these senses, mind and buddhi, ज्ञानमावृत्य envelopes  
+the knowledge देहिनं विमोहयति and create different sense experiences in this person who is after  
+
+attaining the vision of the Self.
+
+अधितिष्ठति  
+अधितिष्ठति एभिः  
+एभिः  
+एभिः अयं  
+अयं  
+अयं कामः  
+कामः  
+कामः आत्मानम्  
+आत्मानम्  
+आत्मानम् इति  
+इति  
+इति इन्द्रियाणि  
+इन्द्रियाणि  
+इन्द्रियाणि मनो  
+मनो  
+मनो बुद्धिः  
+बुद्धिः  
+बुद्धिः अस्य  
+अस्य  
+अस्य अधिष्ठानम्  
+अधिष्ठानम्  
+अधिष्ठानम् । एतैः  
+एतैः  
+एतैः इन्द्रियमनोबुद्धिभिः  
+इन्द्रियमनोबुद्धिभिः  
+कामाधिष्ठानभूतैः  
+कामाधिष्ठानभूतैः विषयप्रवणैः  
+विषयप्रवणैः  
+विषयप्रवणैः देहिनं  
+देहिनं  
+देहिनं प्रकृतिसंसृष्टं  
+प्रकृतिसंसृष्टं  
+प्रकृतिसंसृष्टं ज्ञानम्  
+ज्ञानम्  
+ज्ञानम् आवृत्य  
+आवृत्य  
+आवृत्य विमोहयति  
+विमोहयति  
+विमोहयति – विविधं  
+विविधं  
+विविधं मोहयति  
+मोहयति  
+मोहयति आत्मज्ञानविमुखं  
+आत्मज्ञानविमुखं  
+विषयानुभवपरं  
+विषयानुभवपरं करोति  
+करोति  
+करोति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+काम or intense desire covers or controls the self through senses which are like instruments. The  
+senses, the mind and the बुद्धि (another mode of mind when it takes a firm decision) are the  
+
+instruments of desire and it overpowers the self through them. By means of these, viz., the
+
+senses, the mind and the बुद्धि, which are like the base for desire to act and which are always  
+strongly after sense objects, the काम captivates the Self who is associated strongly with Prakruti,  
+
+in various ways by enveloping his knowledge of Self. Meaning, it makes him turn away from contemplating on the Atman and makes him engage in the experience of the senses.
+
+अधितिष्ठति एभिः अयं कामः आत्मानम् इति इन्द्रियाणि मनो बुद्धिः अस्य अधिष्ठानम् । एतैः इन्द्रियमनोबुद्धिभिः  
+कामाधिष्ठानभूतैः विषयप्रवणैः देहिनं प्रकृतिसंसृष्टं ज्ञानम् आवृत्य विमोहयति – विविधं मोहयति आत्मज्ञानविमुखं  
+विषयानुभवपरं करोति इत्यर्थः – the word देहि shows that Self is unavoidably associated with sense  
+
+organs and is controlled by the qualities of matter.
+
+The upasarga वि in the word विमोहयति in mula sloka – indicates several ways of confusion as  
+told – अनात्मनि आत्मबुद्धिर्या चास्वे स्वमिति या मति: (वि.पु. 6-7-11). The variety of confusion or भ्रान्ति is –  
+
+confusing the experience of Self which is most enjoyable as not enjoyable and on the other hand, experiencing the sense objects which are not really enjoyable as most enjoyable. That is made clear in the Bhashya.
+</details>

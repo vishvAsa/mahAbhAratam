@@ -94,3 +94,170 @@ If it is said, 'How could dishonour accrue to me, who am a hero, but have withdr
 
 'Besides, people (the world) will be narrating of thy eternal disgrace; but disgrace to a man of honor is worse than death.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P21]] Sloka 34
+
+अकीᳺत  
+चापि  
+भूतानि  
+कथयिष्यन्ति  
+तेऽ  
+याम्  
+तेऽव्य  
+।  
+संभावितस्य  
+चाकीर्ति  
+: मरणादतिरिच्यते  
+॥ 34 ॥  
+अपिच Also, भूतानि all beings ते अ  
+याम् अकीᳺत कथयिष्यन्ति will keep telling  
+about your never dieing ill fame संभावितस्य For a respected person च  
+अकीर्ति: such ill fame मरणात् अतिरिच्यते is bigger than death (means worse  
+
+than death).
+
+न तेतेतेते केवलं  
+निरतिशयसुखकीर्तिहानिमात्रम्  
+, पार्थो  
+युद्धे  
+प्रारब्धे  
+पलायित  
+: इत्यव्य  
+यां  
+
+–
+
+सर्वदेशकालव्य  
+ापिनीमकीᳺत  
+च समर्थान्यसमर्थान्यपि  
+सर्वाणि  
+भूभूभूभूतानि  
+तानि  
+कथयिष्यन्ति  
+। तत  
+: किमिति  
+चेत्  
+
+–
+
+शौय  
+शौर्य  
+-वीय  
+वीर्य  
+-पराक्रमादिभि  
+: सर्वसंभावितस्य  
+तद्विपर्ययजा  
+कीर्तिह्य  
+कीर्ति: मरणादतिरिच्यते  
+; एवं  
+एवंविधाया  
+विधाया  
+अकीर्ते  
+
+:
+
+मरणमेव  
+तव  
+श्रेय  
+इत्यर्थ  
+: ।  
+The दृष्ट-अदृष्टरूपफलहानि and अदृष्टप्रत्यवाय (papa) was told. Now the दृष्टप्रत्यवाय is  
+being told – what is seen and experienced here. Here अकीर्ति means दुष्कीर्ति.  
+न तेतेतेते केवलं  
+निरतिशयसुखकीर्तिहानिमात्रम्  
+
+, – Not only you will lose the fame which
+
+leads to निरतिशयसुख. Here न केवलं includes that not only निरतिशयपाप which is  
+पारलौकिक but even here you will get अकीर्ति.  
+पार्थो  
+युद्धे  
+प्रारब्धे  
+पलायित  
+
+: - Partha turned back and ran away when the war had started, not even taking the very first step being weak, shaken badly. Page 21 of 57
+
+[[P22]] इत्यव्य  
+यां  
+– सर्वदेशकालव्य  
+ापिनीमकीᳺत  
+– Bhashya gives special meaning for अ  
+यां –  
+सर्वदेशकालव्य  
+ापिनीम् – The word अ  
+य means अविनाशि that which does not get  
+destroyed. So, should it not just mean सर्वकालव्य  
+ापि and how can सर्वदेशव्य  
+ापित्व  
+be told? The answer is if it is not सर्वदेशव्य  
+ापिनी it would also not be  
+सर्वकालव्य  
+ापिनी because over a period of time it may get destroyed due to  
+सङ्कोच. So it is both.  
+च समर्थान्यसमर्थान्यपि  
+सर्वाणि  
+भूभूभूभूतानि  
+तानि  
+कथयिष्यन्ति  
+– The word चापि in mula sloka is  
+commented as समर्थान्यसमर्थान्यपि सर्वाणि भूतानि – everyone, whether capable or  
+
+incapable they all will talk ill of you.
+
+तत  
+: किमिति  
+चेत्  
+
+– Krishna says further thinking that Arjuna will say ‘so
+
+what if I get अकीर्ति, let me get it’.  
+शौय  
+शौर्य  
+-वीय  
+वीर्य  
+-पराक्रमादिभि  
+: सर्वसंभावितस्य  
+– Arjuna is a well-respected one, संभावित is  
+
+being told. You are well respected due to your valour, heroism,
+
+courage and other qualities. सर्वसंभावितस्य – means you were held in high  
+
+respect by both capable and the incapable as was told earlier.
+
+तद्विपर्ययजा  
+कीर्तिह्य  
+कीर्ति: मरणादतिरिच्यते  
+
+– Here a doubt may arise – it is told that it
+
+is greater than death or it exceeds death – So is death as उपादेय  
+(worthy of taking) or हेय (rejecting) ? It cannot be उपादेय because it is  
+told that one should live – जीवन् भद्राणि पश्यति (भा.वि. 38-44) (also in  
+Ramayana), ‘आत्मार्थे पृथिवीं त्यजेत्’ (भा. उ. 127-49). Here it is told that one  
+
+should live and then only one will see good things sometime ot the other and for protecting one’s sharira one should reject even the entire world. So what is wrong if he leaves this war ? is the doubt.
+
+It cannot be as हेय also – then it would become opposed to this प्रकरण as  
+it is told here to reject अकीर्ति and welcome even मरण in this धर्मयुद्ध.  
+एवंविधाया  
+अकीर्ते  
+: मरणमेव  
+तव  
+श्रेय  
+इत्यर्थ  
+: - This kind of अकीर्ति – that means जीवन्  
+भद्राणि पश्यति is not for you, who are the वीरक्षत्रिय son of a क्षत्रिया. And this  
+अकीर्ति is not small by which it may be better than death. If it is just  
+small infamy, he may live with it. But this अकीर्ति is सर्वदेशकालव्य  
+ापिनी –  
+bhashya says – it will also lead to नरक. It is told so in स्मृतिs. In  
+Uttara Ramayana, ‘अकिर्तिर्यस्य गीयेत लोके भूतस्य कस्यचित् । पतत्येवाधमान् लोकान् यावच्छब्दस्स  
+कीर्त्यते ॥‘ – as long as ones infamy is being talked about, one will not  
+get सद्गति but will be lying in अधमलोकs only. While death in a war such  
+as this will immediately get one स्वर्गलोक.  
+
+Page 22 of 57
+</details>

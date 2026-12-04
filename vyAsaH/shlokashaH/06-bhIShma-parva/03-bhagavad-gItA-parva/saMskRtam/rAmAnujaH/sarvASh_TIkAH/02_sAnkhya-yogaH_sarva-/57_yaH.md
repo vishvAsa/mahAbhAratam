@@ -54,3 +54,71 @@ Sri Krsna now mentions the next lower state.
 
 ‘His will (or consciousness) is (said to be) established who, nowhere, forms attachments; who neither exults when an auspicious event may befal, nor abhors an inauspicious event befalling.’footnote{This stage is called Vyatireka-Samjñā,}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P11]] Sloka 57
+
+ततः  
+अर्वाचीनदशा  
+प्रोच्यते  
+
+–
+
+The state prior to that (एकेन्द्रियसंज्ञा) is being told here now -  
+यस्सर्वत्रानभिस्नेह  
+: तत्तत्  
+प्राप्य  
+शुभाशुभम्  
+।  
+नाभिनन्दति  
+नद्वेष्टि  
+तस्य  
+प्रज्ञा  
+प्रतिष्ठिता  
+॥ 57 ॥ (  
+तिरेकव्य  
+तिरेक संज्ञा  
+
+)
+
+य: One who is सर्वत्र in all matters अनभिस्नेह: is disinterested and तत्तत्  
+शुभाशुभं प्राप्य having obtained those good or bad things नाभिनन्दति न द्वेष्टि does  
+not enjoy or hate तस्य प्रज्ञा प्रतिष्ठिता his prajna is steadfast and firm.  
+यः  
+सव  
+सर्वत्र  
+प्रियेषु  
+अनभिस्नेहः  
+उदासीनः  
+प्रियसंश्लेषविश्लेषरूपं  
+शुभाशुभं  
+प्राप्य  
+अभिनन्दनद्वेषरहितः  
+सोऽपि  
+स्थितप्रज्ञः  
+।  
+One who is उदासीन – disinterested or not bothered – in all the aspects  
+which are dear, and even after having obtained शुभ-अशुभ of the nature of  
+
+coming in contact with things which are dear to him or losing things
+
+which are dear to him, does not get joy or hatred, he is also a स्थितप्रज्ञ.  
+सर्वत्रप्रियेषु अनभिस्नेह: - There is no question of स्नेह in matters related to अप्रिय  
+and so this word सर्वत्र applies to only that which is प्रिय is indicated as  
+सर्वत्र प्रियेषु.  
+This is explained by Swamy Deshika as ‘अपक्वान् कषायान् पक्वेभ्य: पृथगनुसन्धाय  
+तेषामपि पाक-आपादनदशा हि  
+तिरेकसंज्ञा’. One has to examine each of the defects  
+
+of the mind separately from the controlled ones and make them also come under control.
+
+Page 11 of 33
+
+[[P12]] He does not involve in things which are स्वयंप्रिय – dear by themselves. He  
+will not have any अभिनन्दन etc. (संतोष or द्वेष) towards प्रियसंश्लेष-प्रियविश्लेष caused  
+due to प्रारब्धकर्म or दैवागत. This means with regard to aspects which are not  
+controlled yet also, he will withdraw his मनो  
+ापार in order to control  
+राग etc.
+</details>

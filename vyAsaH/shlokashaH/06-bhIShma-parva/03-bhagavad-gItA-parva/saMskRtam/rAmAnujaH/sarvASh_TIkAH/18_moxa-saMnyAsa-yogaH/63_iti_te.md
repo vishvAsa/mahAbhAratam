@@ -129,3 +129,65 @@ Reflecting on it fully, do what you wish to do according to your alification - i
 
 ‘Thus is wisdom taught thee by Me,—the mystery of mysteries; reflect on it all and act as thou wilt.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P43]] Sloka 18.63
+
+इति ते „ानमा»यातं गु«ा£गु«तरं मया ।  
+विमृ¤यैतदशेषेण यथे¼छसि तथा कु} ।। 63 ॥  
+इति Thus गु«ात् गु«तरं the most secret of the secrets „ानं knowledge ते मया आ»यातम् has been  
+taught to you by ME. एतत् अशेषेण विमृ¤य Deliberating on this completely यथा इ¼छसि तथा कु} do as  
+
+you like.
+
+इति - एवं ते मुमुiुभिः अधिगpत•ं „ानं सवn†माद् गु«ाद् गु«तरं कमnयोगविषयं „ानयोगविषयं भि•योगविषयं च सवnम्  
+आ»यातम् । एतद् अशेषेण विमृ¤य †वाधिकारानु‘पं यथा इ¼छसि तथा कु} – कमnयोगं, „ानंयोगं, भि•योगं वा यथेPम्  
+आति‰ इ]यथnः ।  
+इति - एवं ते मुमुiुभिः अधिगpत•ं „ानं – Thus – means in this manner the knowledge that is to be  
+
+acquired by a seeker of liberation,
+
+सवn†माद् गु«ाद् गु«तरं कमnयोगविषयं „ानयोगविषयं भि•योगविषयं च सवnम् आ»यातम् – The most secret  
+
+teaching of all secret teachings – which is the knowledge of karmayoga, jnanayoga and bhaktiyoga has been fully told to you.
+
+एतद् अशेषेण विमृ¤य – Deliberating on this fully,  
+†वाधिकारानु‘पं यथा इ¼छसि तथा कु} – do as you like according to your adhikaara.  
+कमnयोगं, „ानंयोगं, भि•योगं वा यथेPम् आति‰ इ]यथnः – That means perform either karmayoga or  
+
+jnanayoga or bhaktiyoga as per your liking.
+
+Bhagavan Krishna finally tells that engaging in war is Arjuna’s duty because one should not give up nitya and naimittika karmas in any discipline such as karmayoga and others. In order to establishe this and encourage Arjuna to engage in war, Bhagavan taught all the inner meanings of the entire adhyaatma shaastra. So there is nothing else to be taught further and that Arjuna should deliberate on the teachings taught so far about karmayoga, jnanayoga and bhaktiyoga and that he should adopt any of them as per his adhikaara.
+
+इदं ते „ानमा»यातम् – here the word ते indicates ‘to you’ who has surrendered and become a  
+shishya with the prayer यत् Dेय††यात् निि¹तं ‹ूहि तpमे.  
+
+Page 43 of 91
+
+[[P44]] गु«ात् गु«तरम् – What is गु« is explained as knowledge of supersensory aspects अतीिp यविषयs  
+such as †वगn and other पु}षाथns and the means to attain them which are all told in Vedas. This is  
+very secretive knowledge compared to the knowledge of worldly aspects such as आयुवÎद, धनुवÎद,  
+गाpधवnवेद, अथnनीति and such shastras. And what is गु«तर is the knowledge of मोiोपाय which is to  
+be performed as per one’s adhikaara by मुमुiुs, and the knowledge that is extracted from  
+उपबृ·हणs that is about अतीिp यविषयs and that can be known from Vedanta – that is गु«तर.  
+विमृ¤य एतदशेषेण – This shows that what all is taught in this Gita Shastra is all गु«तर„ान only.  
+मया – Taught by none other than ME who is more dear to you and has supreme attributes such  
+as सवn„]व and others.  
+†वाधिकारानु‘पम् – Nothing should be given up simply but one should choose based on one’s  
+
+adhikaara.
+
+यथे¼छसि तथाकु} – This does not apply to whether he should wage war or not because Bhagavan  
+said य•हØकारमािD]य न यो]†य इति मpयसे । मिÑयैष •वसाय†ते ‡कृति†]वां नियो©यति and so on. So it is  
+
+about the choice among the three yogas taught. Do as you like does not mean do anything but chose one of the yogas taught which is the teaching of this entire shastra. Also for performing any of the yogas, one should perform nitya naimittika karmas and varnashrama dharmas. So decide what is right for you among the three yogas taught and then chose the right one is the teaching here.
+
+Guhya – secret knowledge is about the means to attain svarga and such purusharthas and that is also known from the Vedas. That is performing yaagas and so on and it is rahasya jnaana known from Vedas.
+
+Among the various purusharthas told in Vedas, the means to attain moksha is guhyatara – more secret knowledge compared to svarga sadhana and such.
+
+After telling the guhyatara, the guhyatama – that which is the ultimate secret knowledge among the means to moksha – is told next.
+
+Page 44 of 91
+</details>

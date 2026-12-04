@@ -70,3 +70,94 @@ His specific conduct is now described as his nature can be inferred therefrom.
 
 'What is the nature, Keṣava!, of the mind-fixt man's concentrated consciousness? What doth the will-concentrated talk? How doth he sit? How doth he move?.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P7]] Sloka 54
+
+एवम्  
+उक्तः  
+पार्थो  
+निसङ्गकर्मानुष्ठानरूपकर्मयोगसाध्यस्थितप्रज्ञताया  
+योगसाधनभूतायाः  
+स्वरूपंस्  
+वरूपंस्  
+वरूपं स्थितप्रज्ञस्यानुष्ठानप्रकारं  
+च पृच्छति  
+
+–
+
+अर्जुन  
+उवाच  
+
+–
+
+स्थितप्रज्ञस्य  
+का  
+भाषा  
+समाधिस्थस्य  
+केशव  
+।  
+स्थितधी  
+: किंकिंकिंकिं प्रभाषेत  
+किमासीत  
+व्रजेत  
+किम्  
+॥ 54 ॥  
+केशव Hey Keshava, समाधिस्थस्य one who has controlled his mind स्थितप्रज्ञस्य one  
+who has firm steadfast प्रज्ञा or intelligence, भाषा का what is the svarupa  
+or nature of such a person ? स्थितधी: Such a स्थितप्रज्ञ, किं प्रभाषेत what does he  
+speak? किम् आसीत what kind of mental activities does he do? व्रजेत किम् what  
+
+kind of physical activities does he do?
+
+The activities of a स्थितप्रज्ञ done through all the three instruments –  
+काया, वाचा, मनसा – त्रिकरणs – is asked here.  
+समाधिस्थस्य  
+स्थितप्रज्ञस्य  
+का  
+भाषा  
+को  
+वाचकः  
+शब्दः  
+- तस्य  
+स्वरूपंस्  
+वरूपंस्  
+वरूपं कीदृशम्  
+इत्यर्थः  
+। स्थितप्रज्ञः  
+किंकिंकिंकिं च भाषणादिकं  
+करोति  
+।  
+What is the shabda which describes a स्थितप्रज्ञ who has controlled his  
+mind? Means what is his nature (स्वरूप). What kind of speaking etc does  
+such a स्थितप्रज्ञ do?  
+समाधि: - As told earlier, it means मन:. तत्र स्थिति: तद्वशीकरणेन अवस्थानम्.  
+समाधिस्थ: means समाधौ स्थित: - being established there means controlling  
+
+it.
+
+There are two words – का भाषा and किं प्रभाषेत – in order to show that there  
+is no पुनरुक्ति – Bhashya says को वाचक: शब्द:. A doubt may arise, the word  
+स्थितप्रज्ञ itself gives the वाचक शब्द what else is being asked here by  
+Arjuna? He wants to know the svarupa of sthitaprajna. A वाचक शब्द has to  
+indicate the svarupa which is qualified by some प्रवृत्तिनिमित्त being the प्रकार  
+or mode of someone – केनचिद्वाचकेन कस्यचित् प्रकारभूत-प्रवृत्तिनिमित्तविशिष्ट-स्वरूपं निद  
+मिति  
+भाव:.  
+
+Page 7 of 33
+
+[[P8]] स्थितप्रज्ञः  
+किंकिंकिंकिं च भाषणादिकं  
+करोति  
+- स्थितधी: and स्थितप्रज्ञ have the same meaning is shown  
+in Bhashya by the use of the word स्थितप्रज्ञ for the second half of the  
+
+sloka also.
+
+The word किं is to be taken as क्रियाविशेषण and so they are क्रियाप्रकारप्रश्नपरा:.  
+The question is to know the modes of activities. So, किं प्रभाषेत – is  
+about वाचिक, किं व्रजेत – is about कायिक and किम् आसीत – is about मानसिक  
+because here आसन is in ध्यानार्थ.
+</details>

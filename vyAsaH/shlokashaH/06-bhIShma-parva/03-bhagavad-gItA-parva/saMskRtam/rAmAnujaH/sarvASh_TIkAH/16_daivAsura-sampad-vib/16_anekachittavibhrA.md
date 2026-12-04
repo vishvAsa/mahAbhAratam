@@ -81,3 +81,194 @@ they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is 
 
 'Tossed about by various fancies, meshed in the net of folly, steeped in the tastings of lust, (they) fall into foul infernum.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P34]] Sloka 16.16 16.16
+
+अनेकचित्तविभ्रान्ता  
+अनेकचित्तविभ्रान्ता मोहजालसमावृताः  
+मोहजालसमावृताः  
+मोहजालसमावृताः ।  
+प्रसक्ताः  
+प्रसक्ताः कामभोगेषु  
+कामभोगेषु  
+कामभोगेषु पतन्ति  
+पतन्ति  
+पतन्ति नरकेऽशुचौ  
+नरकेऽशुचौ  
+नरकेऽशुचौ ।। 16 ॥  
+। 16 ॥  
+अनेक चित्त विभ्रान्ता: Having many kinds of mental delusion, मोहजाल समन्विता: being associated with  
+the host of sensual desires called delusion or moha कामभोगेषु प्रसक्ता: deeply addicted to sensual  
+enjoyments अशुचौ नरके पतन्ति they fall into grave hell.  
+अदृष्टेश्वरादिसहकारम्  
+अदृष्टेश्वरादिसहकारम् ऋते  
+ऋते  
+ऋते स्वेनस्  
+वेनस्  
+वेन एव  
+एव  
+एव सर्वं  
+सर्वं  
+सर्वं कर्तुं  
+कर्तुं  
+कर्तुं शक्यम्  
+शक्यम्  
+शक्यम् इति  
+इति  
+इति कृत्वा  
+कृत्वा  
+कृत्वा एवं  
+एवं  
+एवं कुर्याम्  
+कुर्याम्  
+कुर्याम्, एतत्  
+एतत्  
+एतत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, अन्यत्  
+अन्यत्  
+अन्यत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, इति  
+इति  
+अनेकचित्तविभ्रान्ताः  
+अनेकचित्तविभ्रान्ताः, एवंरूपेण  
+एवंरूपेण  
+एवंरूपेण मोहजालेन  
+मोहजालेन  
+मोहजालेन समावृताः  
+मावृताः  
+मावृताः, , , , कामभोगेषु  
+कामभोगेषु  
+कामभोगेषु प्रकर्षेण  
+प्रकर्षेण  
+प्रकर्षेण सक्ताः  
+सक्ताः  
+सक्ताः, , , , मध्ये  
+मध्ये  
+मध्ये मृताः  
+मृताः  
+मृताः, अशुचौ  
+अशुचौ  
+अशुचौ नरके  
+नरके  
+नरके पतन्ति  
+पतन्ति  
+पतन्ति ।  
+अदृष्टेश्वरादिसहकारम्  
+अदृष्टेश्वरादिसहकारम् ऋते  
+ऋते  
+ऋते – Without the help of  
+
+Without the help of
+
+Without the help of अदृष्ट  
+अदृष्ट  
+अदृष्ट, , , , ईश्वर  
+ईश्वर  
+ईश्वर and others  
+
+and others
+
+and others स्  
+वेनस्  
+वेन एव  
+एव  
+एव सर्वं  
+सर्वं  
+सर्वं कर्तुं  
+कर्तुं  
+कर्तुं शक्यम्  
+शक्यम्  
+शक्यम् इति  
+इति  
+इति कृत्वा  
+कृत्वा  
+कृत्वा – they think that they can achieve everything by themselves,  
+
+they think that they can achieve everything by themselves,
+
+एवं  
+एवं कुर्याम्  
+कुर्याम्  
+कुर्याम्, एतत्  
+एतत्  
+एतत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, अन्यत्  
+अन्यत्  
+अन्यत् च कुर्याम्  
+कुर्याम्  
+कुर्याम्, इति  
+इति  
+इति अनेकचित्तविभ्रान्ताः  
+अनेकचित्तविभ्रान्ताः  
+अनेकचित्तविभ्रान्ताः, - they are disturbed by several mental  
+
+they are disturbed by several mental delusions such as ‘I will do like this, I will also achieve this, will do other things also’,
+
+एवंरूपेण  
+एवंरूपेण मोहजालेन  
+मोहजालेन  
+मोहजालेन समावृताः  
+समावृताः  
+समावृताः, , , , - thus being ensnared by the n  
+
+thus being ensnared by the n thus being ensnared by the net of delusion, et of delusion,
+
+कामभोगेषु  
+कामभोगेषु प्रकर्षेण  
+प्रकर्षेण  
+प्रकर्षेण सक्ताः  
+सक्ताः  
+सक्ताः, , , , - deeply attached to sensual enjoyments,  
+
+deeply attached to sensual enjoyments,
+
+मध्ये  
+मध्ये मृताः  
+मृताः  
+मृताः, अशुचौ  
+अशुचौ  
+अशुचौ नरके  
+नरके  
+नरके पतन्ति  
+पतन्ति  
+पतन्ति ।- having died in the middle, they fall into foul naraka.  
+
+having died in the middle, they fall into foul naraka.
+
+Those who have surrendered their burden of protection to Bhagavan would be having firm mind without any delusions. Those who are of aasura svabhava do the opposite.
+
+They say अदृष्टेश्वरादिसहकारम् ऋते – adrushta is karma.  
+
+Page 34 of 52
+
+[[P35]] अनेकचित्त – Meaning of चित्त is mind. When mind is in the state of thinking it is called chitta.  
+विभ्रान्ता: - It could mean those having विपरीतज्ञान - wrong knowledge or चित्त विक्षेप - unsoundness  
+
+of mind. They imagine many many things in their mind being deluded. That is explained in
+
+bhashya as एवं कुर्याम्, एतत् च कुर्याम्, अन्यत् च कुर्याम्, इति अनेकचित्तविभ्रान्ताः.  
+मोहजाल समावृता: - Bhagavan says they are nicely surrounded by mohajaala – the net of delusion  
+सम्यक् आवृता:. There is no way to get out of it.  
+कामभोगेषु प्रसक्ता: - प्रकर्षेण सक्ता: - आसक्ति in what – deep attachment to experience of sensual  
+pleasures. As Manu says न जातु काम: कामानामुपभोगेन शाम्यति । हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते ॥.  
+
+There is no end to sensual pleasures and the more one experiences them, the more will be the
+
+desire. One who is thus infatuated or has intense passion, will fall into hell. As told, इदं कृतमिदं  
+कार्यं इदमन्यत् कृताकृतम् । एवम् ईहासमायुक्तं कृतान्त: कुरुते वशम् – One who has this kind of desires will fall  
+into Yama’s net. अन्यथा चिन्तितं कर्म देवेन कृतमन्यथा – this is what actually happens – that is if one  
+
+thinks they are independent and do not need Bhagavan’s grace. When one does what ought to
+
+be done, they will be without any anxiety – कृतकृत्या: प्रतीक्षन्ते मृत्युं प्रियमिवातिथिम् . क: कं शक्त: रक्षितुं  
+मृत्युकाले? – if one thinks about it, one can realize that Bhagavan’s grace is needed all the time.  
+
+But the asuras do not realise that.
+
+Sloka
+</details>

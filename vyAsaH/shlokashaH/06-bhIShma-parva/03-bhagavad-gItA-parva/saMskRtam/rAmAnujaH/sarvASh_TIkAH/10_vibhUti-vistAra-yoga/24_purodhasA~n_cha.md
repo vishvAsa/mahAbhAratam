@@ -55,3 +55,84 @@ Of reservoirs of waters, O am the ocean.
 
 'Know Me, Pārtha! to be Bṛihaspati,footnote{The household priest of Indra.} the chief of the domestic priests; of the army-commanders, I am Skandafootnote{The 2nd son of Śiva also called Kumārasvāmi, or Subrahmaṇya. (Vide, Bhag: Vish: p. 1515).}; of water-reservoirs, I am the Ocean.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P56]] Sloka 10.24
+
+पुरोधसां  
+पुरोधसां च मुख्यं  
+मुख्यं  
+मुख्यं मां  
+मां  
+मां विद्धि  
+विद्धि  
+विद्धि पार्थ  
+पार्थ  
+पार्थ बृहस्पतिम्  
+बृहस्पतिम्  
+बृहस्पतिम् ।  
+सेनानीनामहं  
+सेनानीनामहं स्कन्दःस्  
+कन्दःस्  
+कन्दः सरसामस्मि  
+सरसामस्मि  
+सरसामस्मि सा  
+सा  
+सागरः  
+गरः  
+गरः ।।।।।।।। 24 ॥  
+24 ॥  
+पार्थ Hey Arjuna, पुरोधसां Among the Purohits of Kings मुख्यं बृहस्पति मां विद्धि know ME as  
+Bruhaspati who is the foremost. सेनानीनाम् Among generals अहं स्कन्द: I am skanda. सरसां सागर:  
+अस्मि Among reservoirs I am the ocean.  
+पुरोधसाम्  
+पुरोधसाम् उत्कृ  
+उत्कृ  
+उत्कृष्टोष्टोष्टोष्टो बृहस्पतिः  
+बृहस्पतिः  
+बृहस्पतिः यः  
+यः  
+यः सः  
+सः  
+सः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । सेनानीनां  
+सेनानीनां  
+सेनानीनां सेनापतीनां  
+सेनापतीनां  
+सेनापतीनां स्कन्दःस्  
+कन्दःस्  
+कन्दः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । सरसां  
+सरसां  
+सरसां सागरः  
+सागरः  
+सागरः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+।  
+
+Page 56 of 77 [[P57]] Among
+
+Among राजपुरिहित  
+राजपुरिहित  
+राजपुरिहितs or the priests of kings, one who is paramount, I am that Bruhaspati. Among  
+
+s or the priests of kings, one who is paramount, I am that Bruhaspati. Among generals I am Skanda. Among reservoirs I am the ocean.
+
+Meaning of बृहस्पति is बृहतां पति:. By this his excellence is known. He is also the lord of speech –  
+वाक्पति.  
+सेनानीनाम् – This is about सेनापतिs who are कर्मवश्यs. Skanda is Kumaraswamy who is the General  
+
+of Gods and so has excellence.
+
+सरसाम् – This indicates stagnant water bodies and not flowing rivers. That is going to be told  
+later as स्रोतसामस्मि जान्हवी (10-31).
+</details>

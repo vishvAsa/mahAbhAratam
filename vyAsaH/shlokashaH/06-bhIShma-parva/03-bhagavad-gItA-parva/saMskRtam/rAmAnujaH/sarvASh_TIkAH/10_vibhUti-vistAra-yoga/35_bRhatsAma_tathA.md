@@ -62,3 +62,64 @@ Of seasons, I am the season of flowers (spring).
 
 'Similarly, of Sāma-chants, I am the Bṛihat-Sāma; of poetic metres, I am Gāyatrī; of months, I am Mārgaśīrsha;footnote{November-December, called the Agrahāyaṇa, or the month with which the year commenced at one time.} of seasons, I am the Flowery.footnote{April-May (Vasanta).}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P67]] Sloka 10.35 0.35
+
+बृहत्साम  
+बृहत्साम तथा  
+तथा  
+तथा साम्नां  
+साम्नां  
+साम्नां गायत्री  
+गायत्री  
+गायत्री छन्दसामहम्  
+छन्दसामहम्  
+छन्दसामहम् ।  
+मासानां  
+मासानां मार्गशीर्षोऽहमृतूनाम्  
+मार्गशीर्षोऽहमृतूनाम्  
+मार्गशीर्षोऽहमृतूनाम् कुसुमाकरः  
+कुसुमाकरः  
+कुसुमाकरः ।।।।।।।। 35 ॥  
+35 ॥  
+साम्नां बृहत्साम Among Saamas I am the exalted Bruhatsaama. तथा छन्दसाम् अहं गायत्री In the same  
+way, among Chandas I am the Gayatri Meter. मासानाम् अहं मार्गशीर्ष: Among months I am  
+Maargasheersha. ऋतूनां कुसुमाकर: Among seasons I am the Vasanta season (spring).  
+साम्नां  
+साम्नां बृहत्साम  
+बृहत्साम  
+बृहत्साम अहम्  
+अहम्  
+अहम् । । । । छन्दसां  
+छन्दसां  
+छन्दसां गायत्री  
+गायत्री  
+गायत्री अहम्  
+अहम्  
+अहम् । । । । कुसुमाकरः  
+कुसुमाकरः  
+कुसुमाकरः वसन्तः  
+वसन्तः  
+वसन्तः ।  
+Among Saamas I am the Bruhatsaama. Among meters I am the Gayatri meter. कुसुमाकर means  
+
+Vasanta.
+
+साम्नां बृहत्साम अहम् – Among Saamas, the Bruhatsaama is well known to be superior from the  
+shrutis. Aitareya Brahmana says बृहच्च वा इदमग्रे रथन्तरं च आस्तां वाक् च etc. Saama is singing of Ruk  
+mantras. As told, ऋचि अध्यूढं साम (छा.1-6-1), गीतिषु सामाख्या. There are seven notes or swaras in  
+saama called कृष्ट, प्रथमा, द्वितीया, तृतीया, चतुर्थ, मन्द्र, अतिस्वार. There are many types of saamas  
+
+called Bruhat, Rathantara, Gayatra, Vaamadevya, Vairupa, Shakvaree, Yajnaa-yajniya etc. Page 67 of 77 [[P68]] These are all dealt with in Chandogya Upanishat which belongs to the Saama Veda for various types of upasanas and fruits etc.
+
+छन्दसां गायत्री अहम् – Gayatri is hailed as छन्दसां माता. That is the excellence of this meter. In  
+बह्वृचोपनिषत् it is said अग्रं वै छन्दसां गायत्री.  
+मार्गशीर्ष: - This is the month during which the clouds are formed and that is its excellence. Also  
+because Kashava who is the presiding deity - अधिदेवता of that month is the first among the  
+अधिदेवताs of the twelve months.  
+कुसुमाकरः वसन्तः – The वसन्तऋतु or spring season is well known for bringing happiness to all  
+beings. It is also the season which is prescribed to be the best time for performing ज्योतिष्टोम याग  
+as said वसन्ते वसन्ते ज्योतिषा यजेत.
+</details>

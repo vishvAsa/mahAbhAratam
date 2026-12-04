@@ -105,3 +105,142 @@ such persons, having their previous impurities cleansed by the knowledge which i
 
 'Meditating on that (ātma), engrossed in that, pursuing that, aiming that, they go, wisdom-effaced of taint, to the non-reverting (that).' footnote{Another rendering of 17: 'Those who, set the whole intellect on that, the whole heart on that, strive for that, view that as the only goal, go, wisdom-wiped of stain, to whence there is no return.'}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P39]] Sloka 17
+
+तद्बुद्धयस्तदात्मानस्तन्निष्ठ  
+ास्तत्परायणाः  
+ास्तत्परायणाः ।  
+गच्छन्त्यपुनरावृत्ति  
+गच्छन्त्यपुनरावृत्ति ज्ञाननिर्धूतकल्मषाः  
+ज्ञाननिर्धूतकल्मषाः  
+ज्ञाननिर्धूतकल्मषाः ।।।।।।।। 17 ॥  
+17 ॥  
+तद्बुद्धय: Those who have decided firmly to attain the vision of the Self तदात्मान: those who are  
+only contemplating on the Self तन्निष्ठ  
+ा: those who are steadfast in the contemplation of the Self  
+तत्परायणा: those who think that attaining the Self is the ultimate goal ज्ञाननिर्धूत कल्मषा: having  
+
+Page 39 of 63
+
+[[P40]] cleansed themselves of the defects with knowledge अपुनरावृत्ति गच्छन्ति realize the Self as in its  
+
+essential nature.
+
+तद्धुद्धयः  
+तद्धुद्धयः - तथाविधात्मदर्शनाध्यवसायाः  
+तथाविधात्मदर्शनाध्यवसायाः  
+तथाविधात्मदर्शनाध्यवसायाः, , , , तदात्मानः  
+तदात्मानः  
+तदात्मानः - तद्विषयमनसः  
+तद्विषयमनसः  
+तद्विषयमनसः, , , , तन्निष्ठ  
+ाः  
+तन्निष्ठ  
+ाः - तदभ्यासनिरताः  
+तदभ्यासनिरताः  
+तदभ्यासनिरताः, , , , तत्परायणाः  
+तत्परायणाः  
+तत्परायणाः – तदेव  
+तदेव  
+परमप्रयोजनमिति  
+परमप्रयोजनमिति मन्वा  
+मन्वा  
+मन्वाना  
+ना  
+ना:,  
+
+:,
+
+:, एवम्  
+एवम्  
+एवम् अभ्यस्यमानेन  
+अभ्यस्यमानेन  
+अभ्यस्यमानेन ज्ञानेन  
+ज्ञानेन  
+ज्ञानेन निर्धूतप्राचीनकल्मषाः  
+निर्धूतप्राचीनकल्मषाः  
+निर्धूतप्राचीनकल्मषाः तथाविधम्  
+तथाविधम्  
+तथाविधम् आत्मानम्  
+आत्मानम्  
+आत्मानम् अपुनरावृत्ति  
+अपुनरावृत्ति  
+गच्छन्ति  
+गच्छन्ति । यदवस्थाद्  
+यदवस्थाद्  
+यदवस्थाद् आत्मनः  
+आत्मनः  
+आत्मनः पुनरावृत्तिः  
+पुनरावृत्तिः  
+पुनरावृत्तिः न विद्यते  
+विद्यते  
+विद्यते, , , , सआत्मा  
+सआत्मा  
+सआत्मा अपुनरावृत्तिः  
+अपुनरावृत्तिः  
+अपुनरावृत्तिः, , , , स्वेनस्  
+वेनस्  
+वेन रूपेण  
+रूपेण  
+रूपेण अवस्थितम्  
+अवस्थितम्  
+अवस्थितम् आत्मानं  
+आत्मानं  
+आत्मानं गत्छन्ति  
+गत्छन्ति  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Those who have a firm about attaining the vision of the Self, those who always are reflecting on the Self in their mind, those who are steadfast in the contemplation of the vision of the Self and those who know that attaining the vision of Self is their ultimate goal – all those will have their defects of yore destroyed from such contemplative steadfast knowledge attain such state of Self from which there is no return – meaning attaining which state there will be no coming back - the
+
+Self in such state is called अपुनरावृत्ति: - they attain the Self in its natural state.  
+
+The process of step-by-step attainment of the mantle of Self-realisation is shown here.
+
+तद्धुद्धयः - तथाविधात्मदर्शनाध्यवसायाः, - The word तत् stands for the natural state of the Self. Or it  
+may also indicate the knowledge told in previous sloka. The word तद्बुद्धय: indicates the firm  
+decision अध्यवसाय that Self is to be realized - आत्मा द्रष्टव्य  
+
+:.
+
+तदात्मानः - तद्विषयमनसः, - The word तदात्मान: indicates the endeavour to attain that Vision.  
+तन्निष्ठ  
+ाः - तदभ्यासनिरताः, तत्परायणाः – तदेव परमप्रयोजनमिति मन्वाना:, - This is the state in which one is  
+turned away from other sense objects. This becomes the cause of तत्परायणत्व.  
+एवम् अभ्यस्यमानेन ज्ञानेन – This shows it is not mere वाक्यार्थज्ञान – that is textual or literary  
+
+knowledge but it is contemplative or meditative knowledge.
+
+निर्धूतप्राचीनकल्मषाः तथाविधम् आत्मानम् अपुनरावृत्ति गच्छन्ति – The state before realization is elimination  
+of defects which are obstructions. That final state is told by the word अपुनरावृत्ति which is nothing  
+but the state of realizing यथावस्थित आत्मस्वरूप.  
+
+Page 40 of 63
+
+[[P41]] यदवस्थाद् आत्मनः पुनरावृत्तिः न विद्यते, सआत्मा अपुनरावृत्तिः, स्वेन रूपेण अवस्थितम् आत्मानं गत्छन्ति इत्यर्थः –  
+
+There can be a doubt here – ‘What was told as ‘from which state there is no return for the Self’
+
+is not correct because it is told ‘क्षीणे पुण्ये मर्त्यलोकं विशन्ति’ (गी. 9-21). If liberation – मोक्ष – is said to  
+
+be a specific state, then it would not become eternal’.
+
+This is answered as स्वेन रूपेण अवस्थितम्. A state in which everything which is औपाधिक or due to  
+
+some limiting adjunct is eliminated – such a state cannot get destroyed as there are no
+
+limitations there. It is of the form of प्रध्वंस – similar to the state when a pot is broken which  
+cannot be reversed. The प्रध्वंसाभाव remains for ever once the pot is broken. It is like that.  
+
+It is not a place attained from where there is no return for the Self etc. but the Individual Self who is practicing this yoga attains a state of mind in which he stays firmly in the contemplation of the real nature of his own Self. Before attaining this state, the Self had various misconceptions and all these are resolved and now he attains a state where the Self is realized and because he has attained this state with firm decision, continous repeated steadfast contemplation, he remains in this state and does not return to the state where there existed misconceptions about the nature of the Self.
+
+(That is of the form of प्रध्वंस and it cannot be reversed. When a pot is broken, it enters into a  
+state called प्रध्वंस-अभाव. Before a pot is created, it will be in प्रागभाव state – there is no absence  
+before creation. The pot which is not yet created is existing as अभाव पदार्थ and when it is created,  
+that goes and pot appears. When the pot is broken, it is in प्रध्वंसाभाव – pot exists in that state  
+
+and it cannot be broken again as it is already broken. This state cannot be reversed to go back to the previous state of existence as that is already broken. )
+</details>

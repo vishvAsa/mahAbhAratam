@@ -186,3 +186,644 @@ He who knows Me thus to be the agent of creation etc., and still a non-agent, i.
 
 'Whoso, full well, knoweth Me thus, will not be bound by works (karmas).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P44]] Sloka 14
+
+कथम्  
+कथम् इति  
+इति  
+इति अत्रअत्रअत्रअत्र आह  
+आह  
+आह –  
+
+How can the same person have doership and non-doership with respect the same act which is
+
+told as कर्तारमपि अकर्तारम् is answered here.  
+न मां  
+मां  
+मां कर्माणि  
+कर्माणि  
+कर्माणि लिम्पन्ति  
+लिम्पन्ति  
+लिम्पन्ति न मेमेमेमे कर्मफले  
+कर्मफले  
+कर्मफले स्पृहास्  
+पृहास्  
+पृहा ।  
+इति  
+इति मां  
+मां  
+मां योऽभिजानाति  
+योऽभिजानाति  
+योऽभिजानाति कर्मभिर्न  
+कर्मभिर्न  
+कर्मभिर्न स बध्यते  
+बध्यते  
+बध्यते ।।।।।।।। 14 ॥  
+14 ॥  
+कर्माणि The acts of creation etc which I do न मां लिपन्ति are not related to me and so do not bind  
+me. मे कर्मफले स्पृहा न I do not have any desire in the fruits of actions. इति मां योऽभिजानाति One who  
+knows me thus स: कर्मभि: न बध्यते he does not get bound by karmas which are opposed to  
+
+karmayoga.
+
+यत  
+यत इमानि  
+इमानि  
+इमानि विचित्रसृष्ट्यादीनि  
+विचित्रसृष्ट्यादीनि  
+विचित्रसृष्ट्यादीनि कर्माणि  
+कर्माणि  
+कर्माणि मां  
+मां  
+मां न लिम्पन्ति  
+लिम्पन्ति  
+लिम्पन्ति - न मां  
+मां  
+मां संब᳔न्ति  
+संब᳔न्ति  
+संब᳔न्ति । । । । न मत्प्रयुक्तानि  
+मत्प्रयुक्तानि  
+मत्प्रयुक्तानि तानि  
+तानि  
+तानि देवमनुष्यादिवैचित्र्याणि  
+देवमनुष्यादिवैचित्र्याणि  
+सृज्यानां  
+सृज्यानां पुण्यपापरूपकर्मविशेषप्रयुक्तानि  
+पुण्यपापरूपकर्मविशेषप्रयुक्तानि  
+पुण्यपापरूपकर्मविशेषप्रयुक्तानि इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । । । । अतः  
+अतः  
+अतः प्राप्ताप्राप्तविवेकेन  
+प्राप्ताप्राप्तविवेकेन  
+प्राप्ताप्राप्तविवेकेन विचित्रसृष्ट्यादेः  
+विचित्रसृष्ट्यादेः  
+विचित्रसृष्ट्यादेः न अहं  
+अहं  
+अहं कर्ता  
+कर्ता  
+कर्ता; ; ; ; यतश्च  
+यतश्च  
+सृष्टाः  
+सृष्टाः  
+क्षेत्रज्ञाः  
+क्षेत्रज्ञाः सृष्टिलब्ध  
+सृष्टिलब्ध  
+सृष्टिलब्ध-करणकलेवराः  
+करणकलेवराः  
+करणकलेवराः सृष्टिलब्धं  
+सृष्टिलब्धं  
+सृष्टिलब्धं भोग्यजातं  
+भोग्यजातं  
+भोग्यजातं फलसङ्गादिहेतुस्वकर्मानुगुणं  
+फलसङ्गादिहेतुस्वकर्मानुगुणं  
+फलसङ्गादिहेतुस्वकर्मानुगुणं भुञ्जते  
+भुञ्जते  
+भुञ्जते; ; ; ; सृष्ट्यादिकर्मफले  
+सृष्ट्यादिकर्मफले  
+सृष्ट्यादिकर्मफले च तेषाम्  
+तेषाम्  
+एव  
+एव स्पृहास्  
+पृहास्  
+पृहा इति  
+इति  
+इति न मेमेमेमे स्पृहास्  
+पृहास्  
+पृहा ।  
+यत  
+यत इमानि  
+इमानि  
+इमानि विचित्रसृष्ट्यादीनि  
+विचित्रसृष्ट्यादीनि  
+विचित्रसृष्ट्यादीनि कर्माणि  
+कर्माणि  
+कर्माणि मां  
+मां  
+मां न लिम्पन्ति  
+लिम्पन्ति  
+लिम्पन्ति - न मां  
+मां  
+मां संब᳔न्ति  
+संब᳔न्ति  
+संब᳔न्ति – Due to what reason are these  
+
+karmas or acts of variety of creation etc. are not related to me.
+
+न मत्प्रयुक्तानि  
+मत्प्रयुक्तानि  
+मत्प्रयुक्तानि तानि  
+तानि  
+तानि देवमनुष्यादिवैचित्र्याणि  
+देवमनुष्यादिवैचित्र्याणि  
+देवमनुष्यादिवैचित्र्याणि सृज्यानां  
+सृज्यानां  
+सृज्यानां पुण्यपापरूपकर्मविशेषप्रयुक्तानि  
+पुण्यपापरूपकर्मविशेषप्रयुक्तानि  
+पुण्यपापरूपकर्मविशेषप्रयुक्तानि इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Because the  
+variety of देव, मनुष्य etc are not due to me but due to the special karmas of the form of पुण्य and  
+पाप of those embodied souls who are getting created as such is the meaning.  
+
+Page 44 of 105
+
+[[P45]] अतः  
+अतः प्राप्ताप्राप्तविवेकेन  
+प्राप्ताप्राप्तविवेकेन  
+प्राप्ताप्राप्तविवेकेन विचित्रसृष्ट्यादेः  
+विचित्रसृष्ट्यादेः  
+विचित्रसृष्ट्यादेः न अहं  
+अहं  
+अहं कर्ता  
+कर्ता  
+कर्ता; ; ; ; - So with the distinct knowledge that the variety of  
+
+creation etc is due to the variations in karmas of the form of punya and papa one can see that I am not the doer of this creation.
+
+यतश्च  
+सृष्टाः  
+सृष्टाः  
+सृष्टाः क्षेत्रज्ञाः  
+क्षेत्रज्ञाः  
+क्षेत्रज्ञाः सृष्टिलब्ध  
+सृष्टिलब्ध  
+सृष्टिलब्ध-करणकलेवराः  
+करणकलेवराः  
+करणकलेवराः सृष्टिलब्धं  
+सृष्टिलब्धं  
+सृष्टिलब्धं भोग्यजातं  
+भोग्यजातं  
+भोग्यजातं फलसङ्गादिहेतुस्वकर्मानुगुणं  
+फलसङ्गादिहेतुस्वकर्मानुगुणं  
+फलसङ्गादिहेतुस्वकर्मानुगुणं भुञ्जते  
+भुञ्जते  
+भुञ्जते; ; ; ; - Also for the  
+
+reason that the created embodied selves are having the body and sense organs due to creation and enjoy the entire gamut of the objects of enjoyment according to their respective karmas which are responsible for associating them with the fruits thereof.
+
+सृष्ट्यादिकर्मफले  
+सृष्ट्यादिकर्मफले च तेषाम्  
+तेषाम्  
+तेषाम् एव  
+एव  
+एव स्पृहास्  
+पृहास्  
+पृहा इति  
+इति  
+इति न मेमेमेमे स्पृहास्  
+पृहास्  
+पृहा – In the fruits of the nature of creation and others,  
+
+they are only interested and there is no interest for me.
+
+तथाऽह  
+तथाऽह सूत्रकारः  
+सूत्रकारः  
+सूत्रकारः - 'वैषम्यनैर्घृण्ये  
+वैषम्यनैर्घृण्ये  
+वैषम्यनैर्घृण्ये न सापेक्षत्वात्  
+सापेक्षत्वात्  
+सापेक्षत्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र0  
+
+0
+
+0 सूसूसूसू0 2  
+
+0 2
+
+0 2।1।34)  
+
+34)
+
+34) इति  
+इति  
+इति । । । । तथा  
+तथा  
+तथा च भगवान्  
+भगवान्  
+भगवान् पराशरः  
+पराशरः  
+पराशरः - 'निमित्तमात्रमेवासौ  
+निमित्तमात्रमेवासौ  
+सृज्यानां  
+सृज्यानां सर्गकर्मणि  
+सर्गकर्मणि  
+सर्गकर्मणि । प्रधानकारणीभूता  
+प्रधानकारणीभूता  
+प्रधानकारणीभूता यतो  
+यतो  
+यतो वैवैवैवै सृज्यशक्तयः।।निमित्तमात्रं  
+सृज्यशक्तयः।।निमित्तमात्रं  
+सृज्यशक्तयः।।निमित्तमात्रं मुक्त्वेदं  
+मुक्त्वेदं  
+मुक्त्वेदं नान्यत्किञ्चिदपेक्षते  
+नान्यत्किञ्चिदपेक्षते  
+नान्यत्किञ्चिदपेक्षते । नी  
+नी  
+नीयते  
+यते  
+यते तपतां  
+तपतां  
+तपतां श्रेष्ठश्रेष्ठश्रेष्ठश्रेष्ठ स्  
+वशक्त्यास्  
+वशक्त्या वस्तु  
+वस्तु  
+वस्तु वस्तुताम्  
+वस्तुताम्  
+वस्तुताम् ।।।।।।।।' (  
+
+' (
+
+' (वि  
+वि  
+वि0  
+
+0
+
+0 पुपुपुपु0 1  
+
+0 1
+
+0 1।4।51  
+
+51 51-52)
+
+52)
+
+52) इति  
+इति  
+इति । । । । सृज्यानां  
+सृज्यानां  
+सृज्यानां देवादीनां  
+देवादीनां  
+देवादीनां क्षेत्रज्ञानां  
+क्षेत्रज्ञानां  
+क्षेत्रज्ञानां सृष्टेः  
+सृष्टेः  
+सृष्टेः कारणमात्रम्  
+कारणमात्रम्  
+कारणमात्रम् एव  
+एव  
+एव अयं  
+अयं  
+परमपुरुषः  
+परमपुरुषः, , , , देवादिवैचित्र्ये  
+देवादिवैचित्र्ये  
+देवादिवैचित्र्ये तुतुतुतु प्रधानकारणं  
+प्रधानकारणं  
+प्रधानकारणं सृज्यभूतक्षेत्रज्ञानां  
+सृज्यभूतक्षेत्रज्ञानां  
+सृज्यभूतक्षेत्रज्ञानां प्राचीनकर्मशक्तय  
+प्राचीनकर्मशक्तय  
+प्राचीनकर्मशक्तय एव  
+एव  
+एव । । । । अतो  
+अतो  
+अतो निमित्तमात्रं  
+निमित्तमात्रं  
+निमित्तमात्रं मुक्त्वा  
+मुक्त्वा  
+मुक्त्वा - सृष्टेः  
+सृष्टेः  
+कर्तारं  
+कर्तारं परमपुरुषं  
+परमपुरुषं  
+परमपुरुषं मुक्त्वा  
+मुक्त्वा  
+मुक्त्वा इदं  
+इदं  
+इदं क्षेत्रज्ञवस्तु  
+क्षेत्रज्ञवस्तु  
+क्षेत्रज्ञवस्तु देवादिविचित्रभावे  
+देवादिविचित्रभावे  
+देवादिविचित्रभावे न अन्यद्  
+अन्यद्  
+अन्यद् अपेक्षते  
+अपेक्षते  
+अपेक्षते; ; ; ; स्वगतप्राचीनकर्मशक्त्यास्  
+वगतप्राचीनकर्मशक्त्यास्  
+वगतप्राचीनकर्मशक्त्या एव  
+एव  
+एव हि  
+हि  
+देवादिवस्तुभावं  
+देवादिवस्तुभावं नीयते  
+नीयते  
+नीयते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः।  
+तथाऽह  
+तथाऽह सूत्रकारः  
+सूत्रकारः  
+सूत्रकारः - 'वैषम्यनैर्घृण्ये  
+वैषम्यनैर्घृण्ये  
+वैषम्यनैर्घृण्ये न सापेक्षत्वात्  
+सापेक्षत्वात्  
+सापेक्षत्वात्' (  
+
+' (' (
+
+' (ब्रब्रब्रब्र0  
+
+0
+
+0 सूसूसूसू0 2  
+
+0 2
+
+0 2।1।34)  
+
+34)
+
+34) इति  
+इति  
+इति – This is also told in the same way by  
+
+Sutrakara – ‘for Ishvara there is no bias or cruelty in creation because there is the requirement of karmas for that’ (Bra. Su. 2-1-34).
+
+तथा  
+तथा च भगवान्  
+भगवान्  
+भगवान् पराशरः  
+पराशरः  
+पराशरः - 'निमित्तमात्रमेवासौ  
+निमित्तमात्रमेवासौ  
+निमित्तमात्रमेवासौ सृज्यानां  
+सृज्यानां  
+सृज्यानां सर्गकर्मणि  
+सर्गकर्मणि  
+सर्गकर्मणि । प्रधानकारणीभूता  
+प्रधानकारणीभूता  
+प्रधानकारणीभूता यतो  
+तो  
+तो वैवैवैवै सृज्यशक्तयः।।निमित्तमात्रं  
+सृज्यशक्तयः।।निमित्तमात्रं  
+मुक्त्वेदं  
+मुक्त्वेदं नान्यत्किञ्चिदपेक्षते  
+नान्यत्किञ्चिदपेक्षते  
+नान्यत्किञ्चिदपेक्षते । नीयते  
+नीयते  
+नीयते तपतां  
+तपतां  
+तपतां श्रेष्ठश्रेष्ठश्रेष्ठश्रेष्ठ स्वशक्त्यास्  
+वशक्त्यास्  
+वशक्त्या वस्तु  
+वस्तु  
+वस्तु वस्तुताम्  
+वस्तुताम्  
+वस्तुताम् ।।।।।।।।' (  
+
+' (
+
+' (वि  
+वि  
+वि0  
+
+0
+
+0 पुपुपुपु0 1  
+
+0 1
+
+0 1।4।51  
+
+51 51-52)
+
+52)
+
+52) इति  
+इति  
+इति – Same  
+
+way Bhagavan Parashara also says – ‘In the act of creation of those who are getting created, HE is only nimitta – instrumental. Because, the karmashakti of the created are the main reasons’, ‘There is no other expectation from Ishvara except for being mere instrumental. Hey Shreshtha, this sentient being gets the form of deva, manushya etc only due to his power of the form of karma or karmarupa-shakti which is very old’.
+
+सृज्यानां  
+सृज्यानां देवादीनां  
+देवादीनां  
+देवादीनां क्षेत्रज्ञानां  
+क्षेत्रज्ञानां  
+क्षेत्रज्ञानां सृष्टेः  
+सृष्टेः  
+सृष्टेः कारणमात्रम्  
+कारणमात्रम्  
+कारणमात्रम् एव  
+एव  
+एव अयं  
+अयं  
+अयं परमपुरुषः  
+परमपुरुषः  
+परमपुरुषः, , , , देवादिवैचित्र्ये  
+देवादिवैचित्र्ये  
+देवादिवैचित्र्ये तुतुतुतु प्रधानकारणं  
+प्रधानकारणं  
+प्रधानकारणं सृज्यभूतक्षेत्रज्ञानां  
+सृज्यभूतक्षेत्रज्ञानां  
+प्राचीनकर्मशक्तय  
+प्राचीनकर्मशक्तय एव  
+एव  
+एव – So Paramapurusha is mere general cause for the creation of sentients who  
+
+Page 45 of 105 [[P46]] are to be created as deva etc. The main cause of the variety of deva and others who are the sentients to be created is their power of karma which is continuing from long time.
+
+अतो  
+अतो निमि  
+निमि  
+निमित्तमात्रं  
+त्तमात्रं  
+त्तमात्रं मुक्त्वा  
+मुक्त्वा  
+मुक्त्वा - सृष्टेः  
+सृष्टेः  
+सृष्टेः कर्तारं  
+कर्तारं  
+कर्तारं परमपुरुषं  
+परमपुरुषं  
+परमपुरुषं मुक्त्वा  
+मुक्त्वा  
+मुक्त्वा इदं  
+इदं  
+इदं क्षेत्रज्ञवस्तु  
+क्षेत्रज्ञवस्तु  
+क्षेत्रज्ञवस्तु देवादिविचित्रभावे  
+देवादिविचित्रभावे  
+देवादिविचित्रभावे न अन्यद्  
+अन्यद्  
+अन्यद् अपेक्षते  
+अपेक्षते  
+अपेक्षते; ; ; ; - So  
+
+excepting the mere normal cause, that is, the Paramapurusha who is the doer of creation etc.,
+
+the embodied sentients do not expect anything else for getting the forms of deva and others. स्  
+वगतप्राचीनकर्मशक्त्यास्  
+वगतप्राचीनकर्मशक्त्या एव  
+एव  
+एव हि  
+हि  
+हि देवादिवस्तुभावं  
+देवादिवस्तुभावं  
+देवादिवस्तुभावं नीयते  
+नीयते  
+नीयते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – The nature of deva and others are taken by  
+
+the power of age-old karma which is in them only.
+
+एवम्  
+एवम् उक्तेन  
+उक्तेन  
+उक्तेन प्रकारेण  
+प्रकारेण  
+प्रकारेण सृष्ट्यादेः  
+सृष्ट्यादेः  
+सृष्ट्यादेः कर्तारम्  
+कर्तारम्  
+कर्तारम् अपि  
+अपि  
+अपि अकर्ता  
+अकर्ता  
+अकर्तारंरंरंरं सृष्ट्यादिकर्मफलसङ्गरहितं  
+सृष्ट्यादिकर्मफलसङ्गरहितं  
+सृष्ट्यादिकर्मफलसङ्गरहितं च यो  
+यो  
+यो माम्  
+माम्  
+माम् अभिजानाति  
+अभिजानाति  
+अभिजानाति स  
+कर्मयोगारम्भविरोधिभिः  
+कर्मयोगारम्भविरोधिभिः फलसङ्गादिहेतुभिः  
+फलसङ्गादिहेतुभिः  
+फलसङ्गादिहेतुभिः प्राचीनकर्मभिः  
+प्राचीनकर्मभिः  
+प्राचीनकर्मभिः न संबध्यते  
+संबध्यते  
+संबध्यते - मुच्यते  
+मुच्यते  
+मुच्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Thus in this way as  
+
+told, though I am the doer of creation one who knows me as non-doer, meaning not associated with the fruits of karmas such as creation etc such a person does not get associated with ageold karmas which are the cause of associating with fruits and which are obstructing the start of karmayoga. The meaning of ‘does not get associated’ is ‘gets liberated from such karmas which are obstructing start of karmayoga’.
+
+यत इमानि विचित्रसृष्ट्यादीनि कर्माणि – The word कर्म in कर्माणि here is not about पुण्य-पाप as it is not of  
+use in this context where the doubt is not about कर्मवश्यत्व. So it is commented as विचित्र  
+सृष्ट्यादीनि कर्माणि.  
+मां न लिम्पन्ति - न मां संब᳔न्ति । न मत्प्रयुक्तानि – Mere stating of न मां लिपन्ति does not remove the  
+objection and so Bhashya is न मत्प्रयुक्तानि – it removes the main cause in the aspect of bias and  
+
+so there is no contradiction. Then what is the special cause of this creation having so many differences or inequalities?
+
+तानि देवमनुष्यादिवैचित्र्याणि सृज्यानां पुण्यपापरूपकर्मविशेषप्रयुक्तानि इत्यर्थः - It is not due to me but the  
+differences of the nature of deva, manushya etc. are all due to the karmas of the form of पुण्य  
+and पाप of the individual selves who are getting created.  
+अतः प्राप्ताप्राप्तविवेकेन – The creation of beings with differences in सुख and दु:ख (one being very  
+happy, one always in grief and so on) are according to the differences in their पुण्य and पाप. It is  
+
+Page 46 of 105 [[P47]] like water and earth etc which are general causes for the growth of different plants while the nature of any plant or tree is decided only based on the particular seed. Though water is the cause for growth, a mango tree comes only due to the capability of a mango seed to grow into a mango tree.
+
+विचित्रसृष्ट्यादेः न अहं कर्ता - So I am not the doer of the variety in creation etc.  
+यतश्च  
+सृष्टाः क्षेत्रज्ञाः - Now the non-doership of Bhagavan due to not being interested in any specific  
+fruits which is told in mula sloka as न मे कर्मफले स्पृहा is going to be commented. The fact of  
+
+Bhagavan not being interested which is told implies that others (the created selves) are
+
+interested. The words सृष्टा: क्षेत्रज्ञा: indicates that the creation is for the individual selves who have  
+
+reached the state of attaining the fruits.
+
+सृष्टिलब्ध-करणकलेवराः सृष्टिलब्धं भोग्यजातं फलसङ्गादिहेतु स्वकर्मानुगुणं भुञ्जते; - They having got the body  
+
+and senses during creation enjoy the objects of experience which are also created according to
+
+the karmas which associate them with the fruits thereof. The Bhashya सृष्टिलब्धकरणकलेवरा:  
+
+indicates that creation is not for Bhagavan to get body and senses but to make the individual
+
+selves get them according to their karmas. The Bhashys स्वकर्मानुगुणम् indicates that it is not due  
+to the सङ्कल्पविशेष or willing of the Lord irrespective of the karmas but it is according to their own  
+karmas. The word कर्मफले in mula sloka means the fruits of the act of creation and others.  
+सृष्ट्यादिकर्मफले च तेषाम् एव स्पृहा इति न मे स्पृहा – The word फले indicates the karma is of the nature of  
+
+punya and papa. So that is explained further – the individual selves who are subjected to creation are only interested in enjoying the fruits of punya and papa and not Bhagavan. Bhagavan does not give the body and senses etc according to HIS wish but according to the punya and papa which has accumulated due to their own desires. So Bhagavan does not give different fruits to different individuals according to HIS will and freedom and HE does not subject anyone to sufferings according to HIS wish but all these are happening according to the
+
+karmaphalas of the individual selves. So all these are summarized in the sloka as न मे कर्मफले स्  
+पृहा.  
+
+Page 47 of 105
+
+[[P48]] तथाऽह सूत्रकारः - 'वैषम्यनैर्घृण्ये न सापेक्षत्वात्' (ब्र0 सू0 2।1।34) इति – Bhashyakarar here cites the sutra of  
+
+Krishnadvaipayana or vyasa who is the author of Brahma Sutras as well as Gitopanishat in Mahabharata. The sutra states that Bhagavan does not have the defects of the nature of bias or cruelty in creation as creation is according to the karmas of individual selves.
+
+तथा च भगवान् पराशरः - 'निमित्तमात्रमेवासौ सृज्यानां सर्गकर्मणि । प्रधानकारणीभूता यतो वै सृज्यशक्तयः। निमित्तमात्रं  
+मुक्त्वेदं नान्यत्किञ्चिदपेक्षते । नीयते तपतां श्रेष्ठ स्वशक्त्या वस्तु वस्तुताम् ।।' (वि0 पु0 1।4।51-52) इति – Next  
+Bhashyakarar cites the pramana of Vyasa’s father, Sri Parashara who had देवतापारमार्थ्यज्ञान and  
+
+also explains it in detail.
+
+सृज्यानां देवादीनां क्षेत्रज्ञानां सृष्टेः कारणमात्रम् एव अयं परमपुरुषः - That Bhagavan is only निमित्तमात्र in the  
+act of creation of the individuals who are getting created as देव, मनुशष्य and so on.  
+देवादिवैचित्र्ये तु प्रधानकारणं सृज्यभूतक्षेत्रज्ञानां प्राचीनकर्मशक्तय एव । अतो निमित्तमात्रं मुक्त्वा - सृष्टेः कर्तारं परमपुरुषं  
+मुक्त्वा इदं क्षेत्रज्ञवस्तु देवादिविचित्रभावे न अन्यद् अपेक्षते; स्वगतप्राचीनकर्मशक्त्या एव हि देवादिवस्तुभावं नीयते  
+इत्यर्थः – That means the powers of old karmas only gives them the forms of deva, manushya and  
+
+so on. Swamy Deshika quotes several slokas from Vishnu Purana to support all these and
+
+finally concludes that सृज्यशब्देन अत्र देवमनुष्यादय: सृज्यविशेषा: निर्दिश्यन्ते; शक्तिशब्देन च तत्तत्कर्मैव. It is  
+said in Vishnu Purana, अविद्या कर्मसञ्ञान्या तृतीया शक्तिरिष्यते (वि.पु. 6-7-61). Also, the mention of  
+निमित्तमात्रम् does not negate Bhagavan being उपादानकारण etc. What is negated is only that  
+
+Bhagavan is not responsible for the differences in class etc just as it is going to be told later
+
+‘मयैवेते निहता पूर्वमेव निमित्तमात्रं भव सव्य  
+साचिन्’ (गी.11-33) and it is told in Vishnu purana as  
+‘प्रधानकारणीभूता यतो वै सृज्यशक्तय:’ (वि. 1-4-51, 52). The meaning सृज्य is क्षेत्रज्ञ – individual selves.  
+The meaning of निमित्त here is to be generally taken as कारणमात्रम् and not to be related as told  
+along with उपादान, सहकारि, निमित्त etc.  
+The Bhashya प्राचीनकर्मशक्त्या – Indicates that even during pralaya, the karmas of individual  
+selves existed - as it is very old - means beginningless, अनादि. This is also answered in  
+
+Brahmasutras. The doubt that during Pralaya, jivatmas do not have body, senses etc and how
+
+can karma exist? The sutra ‘न कर्म अविभागादिति चेन्न अनादित्वात् उपपद्यते च उपलभ्यते च’ (ब्र.सू. 2-1-35)  
+says since karmas are अनादि, the karmas did exist even during srushti. It is also said ‘नाभुक्तं  
+
+Page 48 of 105
+
+[[P49]] क्षीयते कर्म कल्पकोटिशतैरपि’ (ब्रह्मकैवर्त). The karmas done by individual selves during one kalpa  
+continue to exist and can give fruits in some other kalpa also. The meaning of वस्तु in वस्तुवस्तुताम्  
+is क्षेत्रज्ञवस्तु according to context here. So the sloka which says स्वशक्त्या नीयते वस्तु वस्तुतां – clearly  
+means अवस्थान्तरं नीयते. That अवस्थान्तर according to context again is देवादिवस्तुभावम् as per  
+
+Bhashya.
+
+एवम् उक्तेन प्रकारेण सृष्ट्यादेः कर्तारम् अपि अकर्तारं सृष्ट्यादिकर्मफलसङ्गरहितं च यो - Thus the seeming  
+contradiction about कर्तृत्व and अकर्तृत्व is removed. He is the doer of the acts of creation and  
+
+others but he has no association or attachment to the fruits of the karmas which are creation and so on.
+
+माम् अभिजानाति – This is the प्रयोजन of gaining this knowledge that the creation into deva,  
+manushya etc are all due to the karmas of individuals and Ishvara is only कारणमात्र in that act of  
+creation and has no सङ्ग with the fruits of karmas.  
+स कर्मयोगारम्भविरोधिभिः फलसङ्गादिहेतुभिः प्राचीनकर्मभिः न संबध्यते – The sloka has कर्मभि: न स बध्यते in  
+general but the meaning of कर्मभि: has to be reduced according to the context and so it is  
+कर्मयोगारम्भविरोदिभि: - it is not all the karmas but only those obstructing the start of karmayoga.  
+The meaning of सम्बध्यते is मुच्यते – he gets rid of those karmas. Those karmas were all  
+
+performed with the desire to enjoy the fruits but now that a mumukshu is starting karmayoga and is going to perform all karmas without any desire in fruits, the earlier karmas will not bind him anymore due to this knowledge.
+
+मुच्यते इत्यर्थः – The meaning of न बध्यते according to context here is मुच्यते because the karmas  
+
+which are addressed here also those which are obstructing start of karmayoga.
+</details>

@@ -82,3 +82,232 @@ Others, the bands of seers and Siddhas, knowers of the truth, higher and lower, 
 
 'Verily into Thee, do the Sura-hosts enter, some in fright, clasping their palms and lauding Thee. Saying ‘all hail,’ the Maharshis and the Siddha-hosts lavish on Thee hymns of praise.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P34]] Sloka 11.21
+
+अमी  
+अमी हि  
+हि  
+हि त्वा  
+त्वा  
+त्वा सुरसङ्घा  
+सुरसङ्घा  
+सुरसङ्घा विशन्ति  
+विशन्ति  
+विशन्ति केचिद्भीताः  
+केचिद्भीताः  
+केचिद्भीताः प्राञ्जलयो  
+प्राञ्जलयो  
+प्राञ्जलयो गृणन्ति  
+गृणन्ति  
+गृणन्ति । स्  
+वस्तीत्युक्त्वास्  
+वस्तीत्युक्त्वा महर्षिसिद्धसङ्घाः  
+महर्षिसिद्धसङ्घाः  
+महर्षिसिद्धसङ्घाः स्तुवन्तिस्  
+तुवन्तिस्  
+तुवन्ति त्वां  
+त्वां  
+त्वां स्तुतिभिःस्  
+तुतिभिःस्  
+तुतिभिः पुष्कलाभिः  
+पुष्कलाभिः  
+पुष्कलाभिः ।।।।।।।। 21 ॥  
+21 ॥  
+अमी सुरसङ्घा: These groups of gods त्वा विशन्ति हि do do enter into you, is it not? केचित् भीता:  
+प्राञ्जलय: गृणन्ति some being scared, pray to you with folded hands. महर्षिसिद्धसङ्घा: The groups of  
+great seers and siddhas स्वस्ति इत्युक्त्वा chanting ‘svasti’ पुष्कलाभि: स्तुतिभि: त्वां स्तुवन्ति eulogise you  
+
+with appropriate powerful prayers.
+
+अमी  
+अमी सुरसंघाः  
+सुरसंघाः  
+सुरसंघाः उत्कृष्टाः  
+उत्कृष्टाः  
+उत्कृष्टाः त्वां  
+त्वां  
+त्वां विश्वाश्रयम्  
+विश्वाश्रयम्  
+विश्वाश्रयम् अवलोक्य  
+अवलोक्य  
+अवलोक्य हृष्टमनसः  
+हृष्टमनसः  
+हृष्टमनसः त्वत्समीपं  
+त्वत्समीपं  
+त्वत्समीपं विशन्ति  
+विशन्ति  
+विशन्ति । तेषु  
+तेषु  
+तेषु एव  
+एव  
+एव केचिद्  
+केचिद्  
+केचिद् अति  
+अति  
+अति उग्रम्  
+उग्रम्  
+उग्रम् अति  
+अति  
+अद्भुतं  
+अद्भुतं च तव  
+तव  
+तव आकारम्  
+आकारम्  
+आकारम् आलोक्य  
+आलोक्य  
+आलोक्य भीताः  
+भीताः  
+भीताः प्राञ्जलयः  
+प्राञ्जलयः  
+प्राञ्जलयः स्वज्ञानानुगुणंस्  
+वज्ञानानुगुणंस्  
+वज्ञानानुगुणं स्तुतिरूपाणिस्  
+तुतिरूपाणिस्  
+तुतिरूपाणि वाक्यानि  
+वाक्यानि  
+वाक्यानि गृणन्ति  
+गृणन्ति  
+गृणन्ति - उच्चारयन्ति  
+उच्चारयन्ति  
+उच्चारयन्ति । अपरे  
+अपरे  
+महर्षिसंघाः  
+महर्षिसंघाः सिद्धसंघाः  
+सिद्धसंघाः  
+सिद्धसंघाः च परावरतत्त्व  
+परावरतत्त्व  
+परावरतत्त्व-याथात्म्यविदः  
+याथात्म्यविदः  
+याथात्म्यविदः स्वस्तिस्  
+वस्तिस्  
+वस्ति इति  
+इति  
+इति उक्त्वा  
+उक्त्वा  
+उक्त्वा पुष्कलाभिः  
+पुष्कलाभिः  
+पुष्कलाभिः भगवदनुरूपाभिः  
+भगवदनुरूपाभिः  
+भगवदनुरूपाभिः स्तुतिभिःस्  
+तुतिभिःस्  
+तुतिभिः स्तुवन्तिस्  
+तुवन्तिस्  
+तुवन्ति  
+।  
+अमी  
+अमी सुरसंघाः  
+सुरसंघाः  
+सुरसंघाः उत्कृ  
+उत्कृ  
+उत्कृष्टाःष्टाःष्टाःष्टाः त्वां  
+त्वां  
+त्वां विश्वाश्रयम्  
+विश्वाश्रयम्  
+विश्वाश्रयम् अवलोक्य  
+अवलोक्य  
+अवलोक्य हृष्टमनसः  
+हृष्टमनसः  
+हृष्टमनसः त्वत्समीपं  
+त्वत्समीपं  
+त्वत्समीपं विशन्ति  
+विशन्ति  
+विशन्ति – These groups of superior gods  
+
+These groups of superior gods move close to you being filled with joy on seeing you, the supporter of the entire universe.
+
+तेषु  
+तेषु एव  
+एव  
+एव केचिद्  
+केचिद्  
+केचिद् अति  
+अति  
+अति उग्रम्  
+उग्रम्  
+उग्रम् अति  
+अति  
+अति अद्भुतं  
+अद्भुतं  
+अद्भुतं च तव  
+तव  
+तव आकारम्  
+आकारम्  
+आकारम् आलोक्य  
+आलोक्य  
+आलोक्य भीताः  
+भीताः  
+भीताः प्राञ्जलयः  
+प्राञ्जलयः  
+प्राञ्जलयः स्वज्ञानानुगुणंस्  
+वज्ञानानुगुणंस्  
+वज्ञानानुगुणं स्तुतिरूपाणिस्  
+तुतिरूपाणिस्  
+तुतिरूपाणि वाक्यानि  
+वाक्यानि  
+गृणन्ति  
+गृणन्ति - उच्चारयन्ति  
+उच्चारयन्ति  
+उच्चारयन्ति – Among them only some being extremely frightened on seeing your extremely  
+
+Among them only some being extremely frightened on seeing your extremely scary and most marvelous form, utter sentences of the form of prayers according to their knowledge with folded knowledge with folded hands.
+
+hands.
+
+अपरे  
+अपरे महर्षिसंघाः  
+महर्षिसंघाः  
+महर्षिसंघाः सिद्धसंघाः  
+सिद्धसंघाः  
+सिद्धसंघाः च परावरतत्त्व  
+परावरतत्त्व  
+परावरतत्त्व-याथात्म्यविदः  
+याथात्म्यविदः  
+याथात्म्यविदः स्वस्तिस्  
+वस्तिस्  
+वस्ति इति  
+इति  
+इति उक्त्वा  
+उक्त्वा  
+उक्त्वा पुष्कलाभिः  
+पुष्कलाभिः  
+पुष्कलाभिः भगवदनुरूपाभिः  
+भगवदनुरूपाभिः  
+भगवदनुरूपाभिः स्तुतिभिःस्  
+तुतिभिःस्  
+तुतिभिः स्  
+तुवन्तिस्  
+तुवन्ति – Other groups of great seers and siddhas, who are knowledgeable about the lower and  
+
+Other groups of great seers and siddhas, who are knowledgeable about the lower and higher orders of reality, uttering the wor higher orders of reality, uttering the word ‘svasti’ eulogise you with hymns of praise that are d ‘svasti’ eulogise you with hymns of praise that are appropriate to the Supreme Person.
+
+सुरसङ्घा: उत्कृष्टा: त्वा विशन्ति – The word विशन्ति does not mean withdrawal or संहार because it is  
+used along with स्तुति and such words. So this indicates समीप-गमनरूप-सेवाप्रकार - service of the  
+
+form of moving close to Lord. And moving close to Bhagavan is not for distruction. That is
+
+indicated in bhashya as हृष्टमनस: त्वत्समीपं विशन्ति. This is also different from what is going to be  
+
+Page 34 of 89 [[P35]] told later about entering HIS mouth. Here another point Swamy Deshika points out – it is said in
+
+sloka केचिद्भीता: about those who are afraid to approach Bhagavan and nothing is said  
+specifically about those who desire to approach Bhagavan, that is indicated by उत्कृष्टा: - and so  
+bhashya explains as Brahma and others approaching Bhagavan for performing सेवा.  
+तेषु एव केचिद् अति उग्रम् अति अद्भुतं च तव आकारम् आलोक्य भीताः प्राञ्जलयः स्वज्ञानानुगुणं स्तुतिरूपाणि वाक्यानि  
+गृणन्ति - उच्चारयन्ति  
+केचिद्भीता: - The cause of fear is Bhagavan’s marvelous and scary form. They prayed to Lord as  
+per what was perceived by them. The groups of महर्षिs and सिद्धs recited with appropriate  
+prayers is explained as स्वज्ञानानुगुणम्. And the bhashya तेष्वेव केचित् means they are a special  
+
+category of Gods.
+
+महर्षिसिद्धसङ्घा: - The groups of महर्षिs or great seers are the groups consisting of भृगु and others.  
+सिद्धs are सनक, सनन्दन and others. And because they are महर्षिs they pray with पुष्कलस्तुतिs. स्  
+वस्ति इत्युक्त्वा – This is the मङ्गलाशासन done by great devotees who pray as जितं ते पुण्डरीकाक्ष. Or  
+as it is said - when a servant devoted to the Master sees the Master, the first word to be told is स्  
+वस्ति. Then the prayers eulogizing the greatness of Master’s qualities follow. पौष्कल्य means  
+प्रामाणिक सर्वेश्वरत्वादि कथन. The prayers are true based on valid means and about Bhagavan’s  
+being the Supreme ruler and other attributes. That is explained in bhashya as भगवदनुरूपाभि:.
+</details>

@@ -125,3 +125,225 @@ Sri Krsna says that they perform sacrifices in the following manner:
 
 'Self-adulated, self-sufficient, and inflated with wealth and pride, are they. They perform name-sacrifices for show, with no rule conforming.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P35]] Sloka 16.17 16.17
+
+आत्मसम्भाविताः  
+आत्मसम्भाविताः स्तब्धास्  
+तब्धास्  
+तब्धा धनमानमदान्विताः  
+धनमानमदान्विताः  
+धनमानमदान्विताः ।  
+यजन्ते  
+यजन्ते नामयज्ञैस्ते  
+नामयज्ञैस्ते  
+नामयज्ञैस्ते दम्भेनाविधिपूर्वकम्  
+दम्भेनाविधिपूर्वकम्  
+दम्भेनाविधिपूर्वकम् ।।।।।।।। 17 ॥  
+17 ॥  
+आत्मसम्भाविता: Praising themselves, स्तब्धा: thinking they are paripoornas or complete  
+धनमानमदान्विता: being filled with arrogance due to the feeling of greatness of their wealth, birth  
+etc. ते नामयज्ञै: engaged in sacrifices which have only fame that ‘they have performed such  
+yagas’ as the benefit, दम्भेन for mere fame अविधिपूर्वकं यजन्ते they perform sacrifices in a way  
+
+opposed to what is ordained in shastras.
+
+Page 35 of 52
+
+[[P36]] आत्मना  
+आत्मना एव  
+एव  
+एव सम्भाविताः  
+सम्भाविताः  
+सम्भाविताः - आत्मना  
+आत्मना  
+आत्मना एव  
+एव  
+एव आत्मानं  
+आत्मानं  
+आत्मानं सम्भावयन्ति  
+सम्भावयन्ति  
+सम्भावयन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । स्तब्धाःस्  
+तब्धाःस्  
+तब्धाः - परिपूर्णं  
+परिपूर्णं  
+परिपूर्णं मन्यमाना  
+मन्यमाना  
+मन्यमाना न किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः ।  
+कथम्  
+कथम्?  
+
+?
+
+? धनमानमदान्विताः  
+धनमानमदान्विताः  
+धनमानमदान्विताः - धनेन  
+धनेन  
+धनेन विद्या  
+विद्या  
+विद्या-अभिजनाभिमानेन  
+भिजनाभिमानेन  
+भिजनाभिमानेन च जनितमदान्वि  
+जनितमदान्वि  
+जनितमदान्विताः  
+ताः  
+ताः, , , , नामयज्ञैः  
+नामयज्ञैः  
+नामयज्ञैः - नामप्रयोजनैः  
+नामप्रयोजनैः  
+नामप्रयोजनैः यष्टा  
+यष्टा  
+यष्टा इति  
+इति  
+नाममात्रप्रयोजनैः  
+नाममात्रप्रयोजनैः यज्ञैः  
+यज्ञैः  
+यज्ञैः यजन्ते  
+यजन्ते  
+यजन्ते । तत्  
+तत्  
+तत् अपि  
+अपि  
+अपि दम्भेन  
+दम्भेन  
+दम्भेन हेतुना  
+हेतुना  
+हेतुना यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय, , , , अविधिपूर्वकम्  
+अविधिपूर्वकम्  
+अविधिपूर्वकम् - अयथाचोदनं  
+अयथाचोदनं  
+अयथाचोदनं यजन्ते  
+यजन्ते  
+यजन्ते ।  
+आत्मना  
+आत्मना एव  
+एव  
+एव सम्भाविताः  
+सम्भाविताः  
+सम्भाविताः - आत्मना  
+आत्मना  
+आत्मना एव  
+एव  
+एव आत्मानं  
+आत्मानं  
+आत्मानं सम्भावयन्ति  
+सम्भावयन्ति  
+सम्भावयन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – They praise themselves is the  
+
+They praise themselves is the meaning.
+
+meaning. स्  
+तस्तस्तस्तब्धाः  
+ब्धाः  
+ब्धाः - परिपूर्णं  
+परिपूर्णं  
+परिपूर्णं मन्यमाना  
+मन्यमाना  
+मन्यमाना न किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः  
+किञ्चित्कुर्वाणाः – Thinking they are complete they do not engage in  
+
+Thinking they are complete they do not engage in anything.
+
+कथम्  
+कथम्?  
+
+?
+
+? – How do they think they are complete.
+
+How do they think they are complete.
+
+धनमानमदान्विताः  
+धनमानमदान्विताः - धनेन  
+धनेन  
+धनेन विद्या  
+विद्या  
+विद्या-अभिजनाभिमानेन  
+अभिजनाभिमानेन  
+अभिजनाभिमानेन च जनितमदान्विताः  
+जनितमदान्विताः  
+जनितमदान्विताः, , , , - They  
+
+They They are are are intoxicat intoxicat intoxicated by ed by ed by wealth, wealth, knowle knowledge and clan in which they are born, dge and clan in which they are born,
+
+नामयज्ञैः  
+नामयज्ञैः - नामप्रयोजनैः  
+नामप्रयोजनैः  
+नामप्रयोजनैः यष्टा  
+यष्टा  
+यष्टा इति  
+इति  
+इति नाममात्रप्रयोजनैः  
+नाममात्रप्रयोजनैः  
+नाममात्रप्रयोजनैः यज्ञैः  
+यज्ञैः  
+यज्ञैः यजन्ते  
+यजन्ते  
+यजन्ते – Yajnas which have just fame as the  
+
+Yajnas which have just fame as the benefit, means sacrifices which will lead to the fame ‘he has performed such yajna’ benefit, means sacrifices which will lead to the fame ‘he has performed such yajna’ – they they perform such yajnas.
+
+तत्  
+तत् अपि  
+अपि  
+अपि दम्भेन  
+दम्भेन  
+दम्भेन हेतुना  
+हेतुना  
+हेतुना यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय  
+यष्टृत्वख्यापनाय, , , , - That also they perform with dambha  
+
+That also they perform with dambha That also they perform with dambha – for establishing the for establishing the fame that they have performed such yajnas,
+
+अविधिपूर्वकम्  
+अविधिपूर्वकम् - अयथाचोदनं  
+अयथाचोदनं  
+अयथाचोदनं यजन्ते  
+यजन्ते  
+यजन्ते – perform in a way opposed to what is ordained in the shastra.  
+
+perform in a way opposed to what is ordained in the shastra.
+
+आत्मनैवात्मानम् – The defect of the nature of self-praise is meant by this. The virtuous ones feel  
+ashamed even when others praise them while the asuras praise themselves. आत्मप्रशंसा is a दोष  
+– the is present in them Bhagavan says. स्  
+तब्धा: - When Shvetaketu returns after complting studies, Uddalaka addresses him – श्वेतकेतो स्  
+तब्धोऽसि । उत तमादेशमप्रक्ष्य: येन अश्रुतं श्रुतं भवति etc. Shvetaketu was having a look of one who feels  
+
+he is complete. Then he realizes he does not know and being of good nature requests his father to teach him about that aadesha. But those of asura svabhava do not even respect their gurus because they think they are complete in all aspects.
+
+Page 36 of 52
+
+[[P37]] विद्याभिजनाभिमानेन – It is said विद्यामदो धनमद: तृतीयोऽभिजनो मद: (भा.उ. 34-46). Accordingly, though  
+in the sloka धन is mentioned, मान is taken as अभिमान out of vidyaa and आभिजन्य as explained in  
+
+bhashya.
+
+नामयज्ञै: - नामसम्बन्धिनो यज्ञा: नामयज्ञा: - and that सम्बन्ध is not धर्मादिप्रयोजन but नामप्रयोजन as  
+explained in bhashya. And that fame is not of the form of कीर्ति etc but यष्टा इति नाममात्रप्रयोजनै:  
+
+bhashyakarar says. Fame of the form ‘he has performed this yajna’ that’s all. That is why it is
+
+further explained as दम्भेन हेतुना.  
+अविधिपूर्वकम् – vidhi is विधायकवाक्य. Because they reject what is told in vidhi, it becomes  
+अविधिपूर्वक. They perform yajnas only for the sake of getting fame, they think they are only doing  
+
+without Bhagavan’s help and so on …all these are avidhipurvaka. Vidhipurvaka is told in many
+
+ways such as ब्रह्मार्पणं ब्रह्महवि: ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं  
+ब्रह्मकर्मसमाधिना.  
+
+Sloka
+</details>

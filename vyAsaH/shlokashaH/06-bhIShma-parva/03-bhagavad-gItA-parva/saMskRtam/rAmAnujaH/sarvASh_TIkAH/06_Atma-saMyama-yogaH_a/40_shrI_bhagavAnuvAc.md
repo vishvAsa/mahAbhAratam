@@ -68,3 +68,133 @@ Sri Krsna explains how this is so:
 
 'Neither here nor in the next (world), Pārtha! is there destruction for him. Verily none, Beloved! who is a doer of good work, goeth the evil way.'footnote{Cp. Bh: Gīta, II-40: n-ch-ābhikrama-nāsoऽsti. &c,'}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P60]] Sloka 40
+
+श्रीभगवानुवाच  
+पार्थ  
+पार्थ नैवैह  
+नैवैह  
+नैवैह नामुत्र  
+नामुत्र  
+नामुत्र विनाशस्तस्य  
+विनाशस्तस्य  
+विनाशस्तस्य विद्यते  
+विद्यते  
+विद्यते ।  
+न हि  
+हि  
+हि कल्याणकृत्कश्चि  
+द्दुर्गति  
+कल्याणकृत्कश्चि  
+द्दुर्गति तात  
+तात  
+तात गच्छति  
+गच्छति  
+गच्छति ।।।।।।।। 40 ॥  
+40 ॥  
+पार्थ Hey Partha, तस्य for such a person who has fallen away from Yoga इह अमुत्र here in this  
+world or in other world विनाश: न विद्यते there will no loss. तात Hey dear one, कल्याणकृत् कश्चि  
+त् no  
+one who has performed such good deed दुर्गति न गच्छति हि will attain a state of distress is well  
+
+known only?
+
+श्रद्धया  
+श्रद्धया योगे  
+योगे  
+योगे प्रक्रान्तस्य  
+प्रक्रान्तस्य  
+प्रक्रान्तस्य तस्मात्  
+तस्मात्  
+तस्मात् प्रच्यु  
+प्रच्यु  
+प्रच्युतस्य  
+तस्य  
+तस्य इह  
+इह  
+इह च अमुत्र  
+अमुत्र  
+अमुत्र च विनाशः  
+विनाशः  
+विनाशः न विद्यते  
+विद्यते  
+विद्यते । । । । प्राकृतस्वर्गादि  
+प्राकृतस्वर्गादि  
+प्राकृतस्वर्गादि-भोगानुभवे  
+भोगानुभवे  
+भोगानुभवे ब्रह्मानुभवेब्र  
+ह्मानुभवेब्र  
+ह्मानुभवे च  
+अभिलषितानवाप्तिरूपः  
+अभिलषितानवाप्तिरूपः प्रत्यवायाख्य  
+प्रत्यवायाख्य  
+प्रत्यवायाख्य-अनिष्टावाप्तिरूपश्च  
+अनिष्टावाप्तिरूपश्च  
+विनाशो  
+विनाशो  
+विनाशो न विद्यते  
+विद्यते  
+विद्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । न हि  
+हि  
+हि निरतिशय  
+निरतिशय  
+निरतिशय-कल्याणरूप  
+कल्याणरूप  
+कल्याणरूप-  
+योगकृत्  
+योगकृत् कश्चि  
+त्  
+कश्चि  
+त् कालत्रये  
+कालत्रये  
+कालत्रये अपि  
+अपि  
+अपि दुर्गति  
+दुर्गति  
+दुर्गति गच्छति  
+गच्छति  
+गच्छति ।  
+
+For one who has start For one who has started Yoga with faith and then has fallen away from it there will be no ed Yoga with faith and then has fallen away from it there will be no distress here or in other world. That means in respect of the experience of the pleasures of heaven and such worlds which are associated with matter and in respect of the desire of the ex experience of vision of Self, he will not be deprived of them and he will also be not affected by perience of vision of Self, he will not be deprived of them and he will also be not affected by getting
+
+getting प्रत्यवाय  
+प्रत्यवाय  
+प्रत्यवाय of the form of attaining the undesirable and so will not attain any such state of  
+
+of the form of attaining the undesirable and so will not attain any such state of distress. One who has performed Yoga whose auspiciousness is distress. One who has performed Yoga whose auspiciousness is incomparable, will not attain a incomparable, will not attain a state of distress during all three times (past, present and future) means will not attain at any time.
+
+Page 60 of 78
+
+[[P61]] Krishna says that one who has started Yoga and fallen away will attain both types of पुरुषार्थs  
+and will not be affected by both types of विभ्रष्टते – will not be subjected to any kind of loss or  
+
+destruction or distress.
+
+श्रद्धया योगे प्रक्रान्तस्य तस्मात् प्रच्युतस्य – What is told as तस्य in mula sloka is explained as for one who  
+
+has started to perform Yoga with faith and has fallen away from it.
+
+इह च अमुत्र च – This is not meaning this world and heaven but material pleasures and experience  
+of Brahman. The word इह includes all material worlds including heavens similar to including पुण्य  
+also in the group of पाप for a मुमुक्षु.  
+विनाशः न विद्यते । प्राकृतस्वर्गादि-भोगानुभवे ब्रह्मानुभवे च अभिलषितानवाप्तिरूपः प्रत्यवायाख्य-अनिष्टावाप्तिरूपश्च  
+विनाशो न विद्यते इत्यर्थः – The word विनाश: here reminds of प्रत्यवायो न विद्यते (2-40) told earlier.  
+न हि निरतिशय-कल्याणरूप-योगकृत् कश्चि  
+त् – The word कल्याण though means auspicious, according to  
+
+context here it is about Yoga which is incomparably auspicious.
+
+कालत्रये अपि दुर्गति गच्छति – The word गच्छति in indicative present tense is commented as  
+कालत्रयेऽपि. The justification for कालत्रयेऽपि is given by Swamy Deshika. Yoga is possible for one  
+
+who has accumulated unlimited virtues for a long time and that shows there is no destruction in the past. In the present one is engaged in Yoga and so there is no harm now and in future also such a Yogi will attain auspicious worlds, perfection of Yoga and will be liberated and so there will be no harm in future also.
+
+The word दुर्गति indicates नरक or hell or just undesirable things. There is also no valid proof to  
+
+say that one who has ventured on the path of Yoga will attain a state of distress at any time.
+</details>

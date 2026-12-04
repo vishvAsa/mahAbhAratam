@@ -117,3 +117,230 @@ Sri Krsna now speaks of the evil that will befall those who do not practice this
 
 'Whoso, men, will follow this eternal behest of Mine, filled with faith or (at least) void of ill-will, shall be released from all deeds.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P81]] Sloka 31
+
+अयम्  
+अयम् एव  
+एव  
+एव साक्षाद्  
+साक्षाद्  
+साक्षाद् उपनिषत्सारभूतः  
+उपनिषत्सारभूतः  
+उपनिषत्सारभूतः अर्थः  
+अर्थः  
+अर्थः इति  
+इति  
+इति आह  
+आह  
+आह -  
+
+Krishna tells in the following Sloka that this teaching is gi Krishna tells in the following Sloka that this teaching is given prime importance among the ven prime importance among the means in the Upanishads.
+
+In this sloka, what is told as ये मे मतम् shows that this is the siddhanda of the Lord who is  
+औपनिषदपुरुष – and the fact that it is dear to HIM is indicated. This also shows that this sloka is  
+
+primarily highlighting the importance of the means to liberation as this shastra is also having the
+
+same purpose. साक्षात् - means without the need for ज्ञानयोग. सारभूत: - means of prime  
+importance. It’s superiority in being the means to liberation (परंपरया).  
+येयेयेये मेमेमेमे मतमिदं  
+मतमिदं  
+मतमिदं नित्यमनुतिष्ठन्ति  
+नित्यमनुतिष्ठन्ति  
+नित्यमनुतिष्ठन्ति मानवाः  
+मानवाः  
+मानवाः ।  
+श्रद्धावन्तोऽनसूयन्तो  
+श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते तेऽपि  
+तेऽपि  
+तेऽपि कर्मभिः  
+कर्मभिः  
+कर्मभिः ।।।।।।।। 31 ॥  
+31 ॥  
+ये मानवा: People who इदं मे मतं this system of philosophy of mine नित्यम् अनुतिष्ठन्ति put to practice  
+daily श्रद्धावन्त: those who have belief in it अनसूयन्त: those who do not envy तेऽपि they also कर्मभि:  
+मुच्यन्ते get liberated from karmas.  
+
+Those people who put to practice this school of thought taught by me, those who have firm belief in it and those who do not envy it, they all get liberated from the bondage of karma.
+
+येयेयेये मानवाः  
+मानवाः  
+मानवाः शास्त्राधिकारिणः  
+शास्त्राधिकारिणः  
+शास्त्राधिकारिणः 'अयम्  
+अयम्  
+अयम् एव  
+एव  
+एव शास्त्रार्थः  
+शास्त्रार्थः  
+शास्त्रार्थः' ' ' ' इत्येतत्  
+इत्येतत्  
+इत्येतत् मेमेमेमे मतं  
+मतं  
+मतं निश्चि  
+त्य  
+निश्चि  
+त्य तथा  
+तथा  
+तथा अनुतिष्ठन्ति  
+अनुतिष्ठन्ति  
+अनुतिष्ठन्ति, , , , येयेयेये च अननुतिष्ठन्तः  
+अननुतिष्ठन्तः  
+अननुतिष्ठन्तः अपि  
+अपि  
+अस्मिन्  
+अस्मिन् शास्त्रार्थे  
+शास्त्रार्थे  
+शास्त्रार्थे श्रद्दधाना  
+श्रद्दधाना  
+श्रद्दधाना भवन्ति  
+भवन्ति  
+भवन्ति, , , , येयेयेये च अश्रद्दधाना  
+अश्रद्दधाना  
+अश्रद्दधाना अपि  
+अपि  
+अपि 'एवं  
+एवं  
+एवं शास्त्रार्थो  
+शास्त्रार्थो  
+शास्त्रार्थो न संभवति  
+संभवति  
+संभवति' ' ' ' इति  
+इति  
+इति न अभ्यसूयन्ति  
+अभ्यसूयन्ति  
+अभ्यसूयन्ति, , , , अस्मिन्  
+अस्मिन्  
+महागुणे  
+महागुणे शास्त्रार्थे  
+शास्त्रार्थे  
+शास्त्रार्थे दोष  
+दोष  
+दोषमनाविष्कुर्वन्तो  
+मनाविष्कुर्वन्तो  
+मनाविष्कुर्वन्तो भवन्ति  
+भवन्ति  
+भवन्ति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः; ; ; ; तेतेतेते सर्वे  
+सर्वे  
+सर्वे बन्धहेतुभिः  
+बन्धहेतुभिः  
+बन्धहेतुभिः अनादिकाल  
+अनादिकाल  
+अनादिकाल आरब्धैः  
+रब्धैः  
+रब्धैः सर्वै  
+सर्वै  
+सर्वै: : : : कर्मभिः  
+कर्मभिः  
+कर्मभिः मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते ।  
+‘तेतेतेतेऽपि  
+पि  
+पि कर्मभिः  
+कर्मभिः  
+कर्मभिः’ ’ ’ ’ इति  
+इति  
+इति अपिशब्दाद्  
+अपिशब्दाद्  
+अपिशब्दाद् एषां  
+एषां  
+एषां पृथक्करणम्  
+पृथक्करणम्  
+पृथक्करणम् । इदानीम्  
+इदानीम्  
+इदानीम् अननुतिष्ठन्तः  
+अननुतिष्ठन्तः  
+अननुतिष्ठन्तः अपि  
+अपि  
+अपि अस्मिन्  
+अस्मिन्  
+अस्मिन् शास्त्रार्थे  
+शास्त्रार्थे  
+शास्त्रार्थे श्रद्दधाना  
+श्रद्दधाना  
+श्रद्दधाना अनभ्यसूयवः  
+अनभ्यसूयवः  
+च श्रद्धया  
+श्रद्धया  
+श्रद्धया च अनसूयया  
+अनसूयया  
+अनसूयया च क्षीणपापा  
+क्षीणपापा  
+क्षीणपापा अचिरेण  
+अचिरेण  
+अचिरेण इमम्  
+इमम्  
+इमम् एव  
+एव  
+एव शास्त्रार्थम्  
+शास्त्रार्थम्  
+शास्त्रार्थम् अनुष्ठाय  
+अनुष्ठाय  
+अनुष्ठाय मुच्यन्ते  
+मुच्यन्ते  
+मुच्यन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+
+Page 81 of 110
+
+[[P82]] ये मानवाः शास्त्राधिकारिणः – Though the word मानवा: - means all humans, here the menaing  
+
+according to context is those who are eligible to study the shastras (so it includes devas).
+
+'अयम् एव शास्त्रार्थः' इति – The नित्यानिष्ठान – performance of ordained duties happens only through  
+
+proper decisive knowledge. The duties that are performed without definite knowledge would
+
+sometime or the other be broken. That is whay it is told that अयमेव शास्त्रार्थ इति निश्चि  
+त्य.  
+एतत् मे मतं निश्चि  
+त्य – Or having understood firmly that this is the मत of the Lord – मत means शास्त्रार्थ  
+– what is ordained by the shastras. The मत of शासिता is शास्त्रार्थ.  
+तथा अनुतिष्ठन्ति, ये च अननुतिष्ठन्तः अपि अस्मिन् शास्त्रार्थे श्रद्दधाना भवन्ति – श्रद्धा - is the state prior to अनुष्ठान  
+and the state to prior to even that is अनसूया.  
+ये च अश्रद्दधाना अपि 'एवं शास्त्रार्थो न संभवति' इति न अभ्यसूयन्ति अस्मिन् महागुणे शास्त्रार्थे दोषमनाविष्कुर्वन्तो  
+भवन्ति इत्यर्थः; – असूया is defined as गुणे दोषत्वबुद्धि: and that is explained here.  
+ते सर्वे – The word अपि is indicating all three categories.  
+बन्धहेतुभिः अनादिकाल आरब्धैः सर्वै: कर्मभिः मुच्यन्ते । ‘तेऽपि कर्मभिः’ इति अपिशब्दाद् एषां पृथक्करणम् - Here  
+according to the Mimamsa nyaya – सम्भवत्येकवाक्यत्त्वे वाक्यभेदश्च  
+नेष्यते – should this not be taken as  
+one sentence वाक्य and how can it be said भवन्ति thus separating it into three categories is the  
+objection. Also, the word ये is used once and hence how can it be repeated?  
+The answer is एकवाक्यत्व does not happen here as the अन्वय with अपि cannot be done if so. So  
+the meaning of एषाम् is of these adhikari’s or the vakyas (ये अनुतिष्ठन्ति, ये श्रद्धावन्त:, ये अनसूयन्त:).  
+This is discussed in more detail by Swamy Deshika. If अपि is meant to say including ज्ञानयोगिs,  
+
+that is not according to context here as this prakarana is highlighting the superiority of Karmayoga and so giving more importance to Jnanayogis would not be proper here at all and
+
+would be against the goal of this prakarana. Also the mula sloka says नित्यम् अनुतिष्ठन्ति – so  
+where is the need for specifying श्राद्धावन्त: and अनसूयन्त:? Whereas if the word अपि is interpreted  
+
+to indicate three states, then only it will be proper.
+
+Page 82 of 110
+
+[[P83]] इदानीम् अननुतिष्ठन्तः अपि – Again one more objection may be raised. If those who have shraddhe  
+and do not have असूया are equal to those who are doing अनुष्ठान also in addition, then will not the  
+shastra which ordains अनुष्ठान become futile? In order to answer that objection Bhashya is –  
+इदानीं अन्ननुतिष्ठन्तोऽपि – very subtle aspect is highlighted by Swamy Deshika here.  
+अस्मिन् शास्त्रार्थे श्रद्दधाना अनभ्यसूयवः च श्रद्धया च अनसूयया च क्षीणपापा अचिरेण इमम् एव शास्त्रार्थम् अनुष्ठाय  
+मुच्यन्ते इत्यर्थः – How can mere श्रद्धा and अनसूया be causes of getting rid of all sins? Deshika  
+quotes Mahabharata sloka – धर्म: श्रुतो वा दृष्टो वा स्मृतो वा कथितोऽपि वा । अनुमोदितो वा राजेन्द्र पुनाति पुरुषं  
+सदा ॥ (भा. आश्व. 94-29).  
+This interpretation shows the उदारस्वभाव of भगवान् as well as भाष्यकारर् who has given hope to all  
+
+categories of people. What is seen in other commentaries that all these are combined in one category is not accepted by us. Those who do not have anushthaana, do not have shraddha but do not have asuyaa would get shraddhaa over a period of time due to the fact of not having asuyaa itself as shown in Mahabharata pramana. That is a special interpretation by
+
+Bhashyakarar. This can also be seen in the end in the sloka ‘इदं ते नातपस्काय नाभक्ताय कदाचन । न  
+चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥‘. The last category is told by a separate sentence (vakya) and  
+न च says you should never teach such a person.
+</details>

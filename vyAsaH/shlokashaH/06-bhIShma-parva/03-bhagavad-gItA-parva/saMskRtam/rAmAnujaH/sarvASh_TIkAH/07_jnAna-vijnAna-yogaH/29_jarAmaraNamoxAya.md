@@ -30,3 +30,111 @@ Those who take refuge in Me and strive for deliverance from old age and death, i
 
 'Those who strive for deliverance from dotage and death, (have to) know (1) the Tad-brahma, (2) the whole Adhyātma and (3) all Karma.footnote{This technology is fully explained in the Succeeding Lecture, the Eighth.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P78]] Sloka 29
+
+अत्रअत्रअत्रअत्र त्रयाणांत्र  
+याणांत्र  
+याणां भगवन्तं  
+भगवन्तं  
+भगवन्तं भजमानानां  
+भजमानानां  
+भजमानानां ज्ञातव्य  
+विशेषान्  
+ज्ञातव्य  
+विशेषान् उपादेयांश्च  
+उपादेयांश्च  
+प्रस्तौति  
+प्रस्तौति  
+प्रस्तौति –  
+
+Now the teaching about all the specific practices that the Now the teaching about all the specific practices that the three types of devotees who worship three types of devotees who worship Bhagavan need to know and put to practice is commencing: Three types of bhaktas were told. Now the next question would arise Three types of bhaktas were told. Now the next question would arise – what is it that these what is it that these devotees need to know, what is it that they need to put to practice is devotees need to know, what is it that they need to put to practice is all going to be told. all going to be told.
+
+Page 78 of 81 [[P79]] This and next sloka is called
+
+This and next sloka is called - प्रश्नबीजम्  
+प्रश्नबीजम्  
+प्रश्नबीजम् – सूचने  
+सूचने  
+सूचने – the seed which would lead to asking questions  
+
+the seed which would lead to asking questions later.
+
+जरामरणमोक्षाय  
+जरामरणमोक्षाय मामाश्रित्य  
+मामाश्रित्य  
+मामाश्रित्य यतन्ति  
+यतन्ति  
+यतन्ति येयेयेये ।  
+तेतेतेते ब्रह्मब्र  
+ह्मब्र  
+ह्म तद्विदुः  
+तद्विदुः  
+तद्विदुः कृत्स्नमध्यात्मं  
+कृत्स्नमध्यात्मं  
+कृत्स्नमध्यात्मं कर्म  
+कर्म  
+कर्म चाखिलम्  
+चाखिलम्  
+चाखिलम् ।।।।।।।। 29 ॥  
+29 ॥  
+ये Those who माम् आश्रित्य having taken refuge in ME जरामरणमोक्षाय यतन्ति endeavour to get  
+released from old age and death ते तत् ब्रह्म विदु: they know that Brahman. अध्यात्मं च कृत्स्नं They  
+also know Prakruti completely. कर्म (च) Complete karma also.  
+They should know ब्रह्म, अध्यात्म and कर्म is told. Now the expectation is that Arjuna should ask  
+
+what are these: What is Brahma, What is adhyatma, what is karma and so on and then Krishna would answer. So this is the seed to motivate Arjuna to enquire further.
+
+जरामरणमोक्षाय  
+जरामरणमोक्षाय – प्रकृतिवियु  
+प्रकृतिवियु  
+प्रकृतिवियुक्तात्मस्वरूपदर्शनाय  
+क्तात्मस्वरूपदर्शनाय  
+क्तात्मस्वरूपदर्शनाय, , , , माम्  
+माम्  
+माम् आश्रित्य  
+आश्रित्य  
+आश्रित्य येयेयेये यतन्ते  
+यतन्ते  
+यतन्ते, , , , तेतेतेते तद्  
+तद्  
+तद् ब्रह्मब्र  
+ह्मब्र  
+ह्म विदुः  
+विदुः  
+विदुः; ; ; ; अध्यात्मं  
+अध्यात्मं  
+अध्यात्मं च कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं विदुः  
+विदुः  
+विदुः; ; ; ;  
+कर्म  
+कर्म च अखिलं  
+अखिलं  
+अखिलं विदुः  
+विदुः  
+विदुः ।  
+जरामरणमोक्षाय  
+जरामरणमोक्षाय means  
+
+means means – those who surrender unto ME and endeavour to realize the nature of the those who surrender unto ME and endeavour to realize the nature of the Individual Self dissociated with prakruti, th Individual Self dissociated with prakruti, they know that reality of the Individual Self. They also ey know that reality of the Individual Self. They also will know completely the
+
+will know completely the अध्यात्म  
+अध्यात्म  
+अध्यात्म and  
+
+and
+
+and कर्म  
+कर्म  
+कर्म. What are these is going to be explained in detail in the  
+
+. What are these is going to be explained in detail in the beginning of next chapter.
+
+This and the next sloka are introducing the topic of the next chapter. Here यतन्ति means for  
+worship आराधन. The terms ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ, अन्तिमस्मृति are explained in  
+the next chapter. विदु: means they know. Here it means one should know.
+</details>

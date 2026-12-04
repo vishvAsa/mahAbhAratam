@@ -66,3 +66,164 @@ Thus, these two types of birth - one in the family of those who are fit to pract
 
 'Or, he is born in a family of wise yogīs, but this kind of birth indeed is in this world most seldom merited.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P64]] Sloka 42
+
+अथवा  
+अथवा योगिनामेव  
+योगिनामेव  
+योगिनामेव कुले  
+कुले  
+कुले भवति  
+भवति  
+भवति धीमताम्  
+धीमताम्  
+धीमताम् ।  
+एतद्धि  
+एतद्धि दुर्लभतरं  
+दुर्लभतरं  
+दुर्लभतरं लोके  
+लोके  
+लोके जन्म  
+जन्म  
+जन्म यदीदृशम्  
+यदीदृशम्  
+यदीदृशम् ।।।।।।।। 42 ॥  
+42 ॥  
+अथवा If a Yogi who is in advanced stage of Yoga falls away from that path धीमतां Those who  
+have the knowledge to teach Yoga योगिनाम् एव and performing Yoga themselves कुले भवति in  
+those कुल or clan he will be born. लोके ईदृशं जन्म यत् एतत् this kind of birth in this world that  
+happens to one दुर्लभतरं हि is extremely rare only?  
+परिपक्वयोगः  
+परिपक्वयोगः चलितः  
+चलितः  
+चलितः चेद्  
+चेद्  
+चेद् योगिनां  
+योगिनां  
+योगिनां धीमतां  
+धीमतां  
+धीमतां योगं  
+योगं  
+योगं कुर्वतां  
+कुर्वतां  
+कुर्वतां स्वयम्स्  
+वयम्स्  
+वयम् एव  
+एव  
+एव योगोपदेशक्षमाणां  
+योगोपदेशक्षमाणां  
+योगोपदेशक्षमाणां महतां  
+महतां  
+महतां कुले  
+कुले  
+कुले भवति  
+भवति  
+भवति - If one who is  
+
+If one who is in advanced state of Yoga falls away from that path of meditation, he will be born in the house of
+
+of योगिनां  
+योगिनां  
+योगिनां, , , , धीमताम्  
+धीमताम्  
+धीमताम् – those who are by themselves and those who are capable o  
+
+those who are by themselves and those who are capable o those who are by themselves and those who are capable of teaching Yoga f teaching Yoga in the family of such great people one who has become
+
+in the family of such great people one who has become योगभ्रष्ट  
+योगभ्रष्ट  
+योगभ्रष्ट during  
+
+during
+
+during परिपक्वावस्था  
+परिपक्वावस्था  
+परिपक्वावस्था will be born.  
+
+will be born.
+
+तद्  
+तद् एतद्  
+एतद्  
+एतद् उभयविधं  
+उभयविधं  
+उभयविधं योगयोग्यानां  
+योगयोग्यानां  
+योगयोग्यानां योगिनां  
+योगिनां  
+योगिनां च कुले  
+कुले  
+कुले जन्म  
+जन्म  
+जन्म, , , , लोके  
+लोके  
+लोके प्राकृतानां  
+प्राकृतानां  
+प्राकृतानां दुर्लभतरम्  
+दुर्लभतरम्  
+दुर्लभतरम्, , , , - This aspect of being born in  
+
+This aspect of being born in the house of these two types o the house of these two types of great people namely f great people namely
+
+f great people namely योगयोग्य  
+योगयोग्य  
+योगयोग्यs and  
+
+s and
+
+s and योगि  
+योगि  
+योगिs  
+
+s – that is those who can that is those who can teach yoga and those who are themselves practicing Yoga is very very difficult for oranidary people of this world.
+
+एतत्  
+एतत् तुतुतुतु योगमाहात्म्यकृतम्  
+योगमाहात्म्यकृतम्  
+योगमाहात्म्यकृतम् - While it happens due to the greatness of Yoga  
+
+While it happens due to the greatness of Yoga While it happens due to the greatness of Yoga.
+
+परिपक्वयोगः चलितः चेद् - The mula sloka has अथवा which indicates a new category and so this  
+
+sloka is not talking about the same category of Yogi as told in previous sloka (that is one who
+
+has उपक्रमभ्रष्ट). In the current sloka, the nature of birth attained by a Yogi who has discontinued  
+at an advanced state of Yoga is told. Mention of अतिशयितजन्म or exceptionally virtuous birth  
+
+Page 64 of 78
+
+[[P65]] shows it is due to an exceptional cause – अतिशयितहेतुसाकाङ्क्ष. That is indicated in Bhashya as  
+परिपक्वयोग: चलितश्चे  
+त्.  
+योगिनां धीमतां योगं कुर्वतां स्वयम् एव योगोपदेशक्षमाणां महतां कुले भवति – The sloka has योगिनामेव कुले भवति  
+धीमताम्. Here योगिनां कुले may mean in the family of some Yogi but that is not अतिशयितजन्म  
+
+because that alone cannot be very useful to continue Yoga. In order that such a person would be able to continue Yoga again, he should be born in a family of Yogis who are practicing Yoga
+
+and can teach Yoga. So योगिनां धीमताम् is commented as योगं कुर्वताम् स्वयमेव योगोपदेशक्षमाणां महतां  
+कुले. He will be born in a family of Yogis who are themselves practicing and are capable of  
+teaching Yoga. In the previous sloka शुचीनां श्रीमतां गेहे it was told that such a Yogi would be able  
+
+to start Yoga but might need to be taught by some one else while in this sloka it is said as
+
+धीमताम् meaning the family of those who can by themselves teach Yoga is told. The word कुले  
+here also means गृहे as per previous sloka. It also highlights the greatness of association with  
+such noble people as told in पशुर्मनुष्य: पक्षी वा ये च वैष्णवसंश्रया: । तेनैव ते प्रयास्यन्ति तद्विष्णो: परमं पदम् ॥  
+(भरद्वाजस्मृति), and as told by Sri Alavandar तव दास्यसुखैकसङ्गिनाम् भवनेष्वस्त्वपि कीटजन्म मे ।  
+इतरावसथेषु मा स्म भूदपि मे जन्म चतुर्मुखात्मना ॥ (स्तो. 55).  
+तद् एतद् उभयविधं योगयोग्यानां योगिनां च कुले जन्म, लोके प्राकृतानां दुर्लभतरम्, एतत् तुयोगमाहात्म्यकृतम् – The  
+mula sloka has लोके which may mean everyone in this world. But bhashya is प्राकृतानाम् which  
+excludes मुमुक्षुs and indicates those who are still interested in material benefits. The meaning of  
+ईदृशम् in लोके जन्म यदीदृशम् in mula sloka is commented as एतदुभयविधम् – meaning in both ways –  
+योगयोग्यानां योगिनां च – in the family of those fit for practicing Yoga and those who are practicing  
+
+themselves and can also teach Yoga – that is what is meant. In the previous sloka it was told as
+
+योगोपक्रमयोग्यानाम् and here योगं कुर्वतां स्वयमेव योगोपदेशक्षमाणाम् – both these are impossible to attain  
+
+for those who are attached to material benefits only.
+</details>

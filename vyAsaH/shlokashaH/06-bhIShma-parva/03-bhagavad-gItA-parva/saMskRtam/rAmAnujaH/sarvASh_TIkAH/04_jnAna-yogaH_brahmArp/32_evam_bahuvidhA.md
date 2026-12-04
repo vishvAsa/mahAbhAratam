@@ -93,3 +93,138 @@ It has been stated that actions have the form of knowledge because of the inclus
 
 'Thus have the varieties of yajña been expounded, as means leading to brahma (ātma). Know them all as springing from action (karma), Knowing thus, thou shalt be emancipated.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P82]] Sloka 32
+
+एवं  
+एवं बहुविधा  
+बहुविधा  
+बहुविधा यज्ञा  
+यज्ञा  
+यज्ञा वितता  
+वितता  
+वितता ब्रह्मणोब्र  
+ह्मणोब्र  
+ह्मणो मुखे  
+मुखे  
+मुखे ।  
+कर्मजान्विद्धि  
+कर्मजान्विद्धि तान्सर्वानेवं  
+तान्सर्वानेवं  
+तान्सर्वानेवं ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा विमोक्ष्यसे  
+विमोक्ष्यसे  
+विमोक्ष्यसे ।।।।।।।। 32 ॥  
+32 ॥  
+एवं In this way, बहुविधा: यज्ञा: the several varieties of Karmayoga ब्रह्मणोमुखे वितता: are explained in  
+detail as means to attaining the vision of the Self. तान् सर्वान् कर्मजान् विद्धि – Know all those  
+
+karmayogas as being possible of performance only through the performance of nitya-naimittika
+
+karmas. एवं ज्ञात्वा विमोक्ष्यसे – thus knowing and putting to practice you will get liberated.  
+
+Page 82 of 105
+
+[[P83]] एवं  
+एवं हि  
+हि  
+हि बहुप्रकाराः  
+बहुप्रकाराः  
+बहुप्रकाराः कर्मयोगाः  
+कर्मयोगाः  
+कर्मयोगाः ब्रह्मणोब्र  
+ह्मणोब्र  
+ह्मणो मुखे  
+मुखे  
+मुखे वितताः  
+वितताः  
+वितताः, , , , आत्मयाथात्म्यावाप्तिसाधन  
+आत्मयाथात्म्यावाप्तिसाधन  
+आत्मयाथात्म्यावाप्तिसाधनतया  
+तया  
+तया स्थिताः  
+स्थिताः  
+स्थिताः तान्  
+तान्  
+तान् उक्तलक्षणान्  
+उक्तलक्षणान्  
+उक्तलक्षणान् उक्तभेदान्  
+उक्तभेदान्  
+सर्वान्  
+सर्वान् कर्मजान्  
+कर्मजान्  
+कर्मजान् विद्धि  
+विद्धि  
+विद्धि । अहरहः  
+अहरहः  
+अहरहः अनुष्ठीयमान  
+अनुष्ठीयमान  
+अनुष्ठीयमान-नित्य  
+नित्य  
+नित्य-नैमित्तिककर्मजान्  
+नैमित्तिककर्मजान्  
+नैमित्तिककर्मजान् विद्धि  
+विद्धि  
+विद्धि । एवं  
+एवं  
+एवं ज्ञात्वा  
+ज्ञात्वा  
+ज्ञात्वा यथोक्तप्रकारेण  
+यथोक्तप्रकारेण  
+यथोक्तप्रकारेण अनुष्ठाय  
+अनुष्ठाय  
+अनुष्ठाय मोक्ष्यसे  
+मोक्ष्यसे  
+।  
+
+Thus the various types of Karmayogas are available as the means to attain the vision of the real nature of the Self. All these karmayogas having the qualities and variations as told earlier, know them as realized through the nitya and naimittika karmas which are to be performed every day without fail. Knowing thus, meaning putting it to practice thus, you will attain moksha – liberation.
+
+एवं हि बहुप्रकाराः कर्मयोगाः - The varieties of Karmayoga was explained so far and the fact of the  
+
+nitya-naimittika karmas (ordained duties which are to be done daily and on specified occasions) being necessarily to be performed else there will be defects of the nature of Bhagavan-nigraha
+
+(pratyavaaya) would ensue was also taught. Now the same is being expounded here. ब्र  
+ह्मणो मुखे वितताः आत्मयाथात्म्यावाप्तिसाधनतया स्थिताः – The word ब्रह्म here means यथावस्थित-जीवात्म-स्  
+वरूप – the real nature of the individual Self. This word has different meanings according to  
+
+context. In other commentaries the meaning given for this word is Veda and Vishnu etc. and they are not accepted in our Bhashya here though elsewhere similar meanings are taken. So Brahma is referring to self-realisation which is the fruit of karmayoga. For any sadhane, one's svarupa has to be known first - self realization is a necessary pre-requisite for God realization.
+
+And it is यथावस्थित – that our real nature is भगवत्-शेषत्व - causing atishaya to paramatman and  
+
+attaining HIM is our purushaartha and so on.
+
+Meaning of मुख is उपाय or means. Swamy Deshika quotes from निघण्टु – ‘मुखं तु वदने मुख्ये ताम्रे  
+द्वाराभ्युपाययो:’. So the meaning of ब्रह्मणो मुखे वितताः is the varieties of Karmayoga which are  
+
+means to realizing the real nature of the Self were expounded in detail.
+
+तान् उक्तलक्षणान् उक्तभेदान् – The meaning of एवं बहुविधा: in mula sloka is explained thus. The  
+meaning of उक्तलक्षण is as explained earlier – karmayoga has ज्ञानाकार as it has the knowledge of  
+Self as an integral part. The word सर्वान् indicates all the varieties and sub-varieties everything  
+
+Page 83 of 105
+
+[[P84]] included. उक्तलक्षणान् also means what was told as the main teachings of the chapter which  
+included the स्वरूप of कर्मयोग.  
+सर्वान् कर्मजान् विद्धि – The meaning given here is very significant in our Bhashya.  
+अहरहः अनुष्ठीयमान-नित्य-नैमित्तिककर्मजान् विद्धि – Here कर्मजान् means realized through nitya-naimittika  
+
+karmas which are to be performed every single day.
+
+Other commentators say here karmas done through deha, vak, mind etc. as sadhana for कर्मजान्  
+
+which is not the meaning according to our Bhashya.
+
+कर्मजान् means are possible of performance only after nitya-naimittika karmas. Because nitya  
+naimittika karmas are told here, it means that प्राणायाम and others are also prominent as  
+
+Karmayoga and the nitya-naimittika karmas are needed for those karmayogas also. Without performing nitya-naimittika karmas, one would not be eligible for doing any other karma as told
+
+सन्धाहीन: अशुचि: नित्यम् अनर्ह: सर्वकर्मसु etc. Performing them would make one to attain abundance of  
+सत्व as several sins would get removed daily and also one would avoid प्रत्यवाय.  
+एवं ज्ञात्वा यथोक्तप्रकारेण अनुष्ठाय मोक्ष्यसे – Meaning of jnaatvaa is यथोक्तप्रकारेण अनुष्ठाय. Rigveda says –  
+मन्त्रश्रुत्यं चरामसि – means चराम: - whatever has been learnt has to be put to practice.
+</details>

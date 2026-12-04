@@ -84,3 +84,135 @@ I am the wisdon of those who are wise.
 
 'Of punishers, I am the Punishment (or the Rod); of aspirants for success, I am Polity; and of secrets, I am Taciturnity; and of the wise, Wisdom.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P70]] Sloka 10.38 Page 70 of 77
+
+[[P71]] दण्डो  
+दण्डो दमयतामस्मि  
+दमयतामस्मि  
+दमयतामस्मि नीतिरस्मि  
+नीतिरस्मि  
+नीतिरस्मि जिगीषताम्  
+जिगीषताम्  
+जिगीषताम् ।  
+मौनं  
+मौनं चैवास्मि  
+चैवास्मि  
+चैवास्मि गुह्य  
+ानां  
+गुह्य  
+ानां ज्ञानं  
+ज्ञानं  
+ज्ञानं ज्ञानवतामहम्  
+ज्ञानवतामहम्  
+ज्ञानवतामहम् ।।।।।।।। 38 ॥  
+38 ॥  
+दमयतां दण्ड: अस्मि I am the punishment of those who punish. जिगीषतां नीति: अस्मि I am the policy of  
+those who desire victory. गुह्य  
+ानां च मौनम् अस्मि I am silence among those factors responsible for  
+maintaining secrecy. ज्ञानवतां ज्ञानम् अहम् I am the knowledge of the knowledgeable ones.  
+नियमातिक्रमणे  
+नियमातिक्रमणे दण्डं  
+दण्डं  
+दण्डं कुर्वतां  
+कुर्वतां  
+कुर्वतां दण्डः  
+दण्डः  
+दण्डः अहम्  
+अहम्  
+अहम् । विजिगीषूणां  
+विजिगीषूणां  
+विजिगीषूणां जयोपायभूता  
+जयोपायभूता  
+जयोपायभूता नीतिः  
+नीतिः  
+नीतिः अस्मि  
+अस्मि  
+अस्मि । गुह्य  
+ानां  
+गुह्य  
+ानां सम्ब  
+सम्ब  
+सम्बन्धिषु  
+न्धिषु  
+न्धिषु गोपनेषु  
+गोपनेषु  
+गोपनेषु मौनम्  
+मौनम्  
+अस्मि  
+अस्मि । ज्ञानवतां  
+ज्ञानवतां  
+ज्ञानवतां ज्ञानं  
+ज्ञानं  
+ज्ञानं च अहम्  
+अहम्  
+अहम् ।  
+नियमातिक्रमणे  
+नियमातिक्रमणे दण्डं  
+दण्डं  
+दण्डं कुर्वतां  
+कुर्वतां  
+कुर्वतां दण्डः  
+दण्डः  
+दण्डः अहम्  
+अहम्  
+अहम् - Whatever punishment is given by those who have the powers  
+
+Whatever punishment is given by those who have the powers to punish during transgressions, I am that punishment.
+
+विजिगीषूणां  
+विजिगीषूणां जयोपायभूता  
+जयोपायभूता  
+जयोपायभूता नीतिः  
+नीतिः  
+नीतिः अस्मि  
+अस्मि  
+अस्मि - I am  
+
+I am I am the policy which is the means by which those desiring the policy which is the means by which those desiring victory achieve victory.
+
+गुह्य  
+ानां  
+ानां सम्बन्धिषु  
+सम्बन्धिषु  
+सम्बन्धिषु गोपनेषु  
+गोपनेषु  
+गोपनेषु मौनम्  
+मौनम्  
+मौनम् अस्मि  
+अस्मि  
+अस्मि - I am silence among the methods by which secrecy is  
+
+I am silence among the methods by which secrecy is maintained in respect of those which are kept secret.
+
+ज्ञानवतां  
+ज्ञानवतां ज्ञानं  
+ज्ञानं  
+ज्ञानं च अहम्  
+अहम्  
+अहम् - I am also the wisdom among the knowledgeable ones.  
+
+am also the wisdom among the knowledgeable ones.
+
+नियमातिक्रमणे दण्डं कुर्वतां दण्डः अहम् – Indicates punishment given to those who deserve to be  
+
+punished. Punishing the innocent would lead to one attaining hell etc.
+
+विजिगीषूणां जयोपायभूता नीतिः अस्मि – Sloka has जिगीषताम् – so those who desire to win, the plan  
+that they devise by which they can achieve victory that is meant here. नीति is the व्य  
+ापारविशेष of  
+बुद्धि. The application of mind or intelligence.  
+गुह्य  
+ानां सम्बन्धिषु गोपनेषु मौनम् अस्मि – Silence brings order to speech. That itself cannot be  
+
+addressed. So it only means the way of maintaining secrecy of secrets.
+
+ज्ञानवतां ज्ञानं च अहम् – Since भूतानामस्मि चेतना (10-22) was told earlier, here ज्ञान indicates the  
+utmost knowledge one has to gain which is पुरुषार्थऔपयिक-अतिशय-ज्ञानविशेष. It is said in Vishnu  
+Purana, संज्ञायते येन तदस्तदोषं शुद्धं परं निर्मलमेकरूपम् । सन्दृश्यते वाप्यवगम्यते वा तत् ज्ञानमज्ञानमतोन्यदुक्तम्  
+(वि.पु. 6-5-87).  
+
+Page 71 of 77
+</details>

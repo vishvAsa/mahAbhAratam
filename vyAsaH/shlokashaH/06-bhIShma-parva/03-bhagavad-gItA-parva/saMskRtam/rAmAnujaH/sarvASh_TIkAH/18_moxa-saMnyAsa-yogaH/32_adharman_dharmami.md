@@ -61,3 +61,195 @@ The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent
 
 'That is Tāmasa-Reason, Pārtha! which enwrapped in gloom, understands all things pervertedly: Adharma as Dharma (etc).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P70]] Sloka 18.32 18.32
+
+अधर्मं  
+अधर्मं धर्ममिति  
+धर्ममिति  
+धर्ममिति या  
+या  
+या मन्यते  
+मन्यते  
+मन्यते तमसावृता  
+तमसावृता  
+तमसावृता ।  
+सर्वार्थान्विपरीतांश्च  
+बुद्धिः  
+बुद्धिः  
+बुद्धिः सा  
+सा  
+सा पार्थ  
+पार्थ  
+पार्थ तामसी  
+तामसी  
+तामसी ।।।।।।।। 32 ॥  
+32 ॥  
+या बुद्धि: That buddhi which तमसावृता being covered by tamas अधर्मं धर्मं इति knows adharma as  
+dharma च सर्वार्थान् विपरीतान् मन्यते and understands everything in a wrong way पार्थ सा तामसी Hey  
+
+Arjuna, such buddhi is said to be taamasee buddhi.
+
+तामसी  
+तामसी तुतुतुतु बुद्धिः  
+बुद्धिः  
+बुद्धिः तमसा  
+तमसा  
+तमसा आवृता  
+आवृता  
+आवृता सती  
+सती  
+सती सर्वार्थान्  
+सर्वार्थान्  
+सर्वार्थान् विपरीतान्  
+विपरीतान्  
+विपरीतान् मन्यते  
+मन्यते  
+मन्यते । अधर्मं  
+अधर्मं  
+अधर्मं धर्मं  
+धर्मं  
+धर्मं, धर्मं  
+धर्मं  
+धर्मं च अधर्मम्  
+अधर्मम्  
+अधर्मम्, , , , सन्तं  
+सन्तं  
+सन्तं च अर्थम्  
+अर्थम्  
+अर्थम् असन्तम्  
+असन्तम्  
+असन्तम्, , , ,  
+असन्तं  
+असन्तं च अर्थं  
+अर्थं  
+अर्थं सन्तम्  
+सन्तम्  
+सन्तम्, , , , परं  
+परं  
+परं च तत्त्वं  
+तत्त्वं  
+तत्त्वं अपरम्  
+अपरम्  
+अपरम्, , , , अपरं  
+अपरं  
+अपरं च तत्त्वं  
+तत्त्वं  
+तत्त्वं परम्  
+परम्  
+परम् ।एवं  
+एवं  
+एवं सर्वं  
+सर्वं  
+सर्वं विपरीतं  
+विपरीतं  
+विपरीतं मन्यते  
+मन्यते  
+मन्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+तामसी  
+तामसी तुतुतुतु बुद्धिः  
+बुद्धिः  
+बुद्धिः तमसा  
+तमसा  
+तमसा आवृता  
+आवृता  
+आवृता सती  
+सती  
+सती सर्वार्थान्  
+सर्वार्थान्  
+सर्वार्थान् विपरीतान्  
+विपरीतान्  
+विपरीतान् मन्यते  
+मन्यते  
+मन्यते – But t  
+
+But t But the taamasee buddhi he taamasee buddhi he taamasee buddhi being enveloped being enveloped by tamas by tamas knows ev knows ev knows everything as opposed to their real nature.
+
+erything as opposed to their real nature.
+
+अधर्मं  
+अधर्मं धर्मं  
+धर्मं  
+धर्मं, धर्मं  
+धर्मं  
+धर्मं च अधर्मम्  
+अधर्मम्  
+अधर्मम्, , , , - It thinks adharma as dharma, dharma as adharma  
+
+It thinks adharma as dharma, dharma as adharma
+
+सन्तं  
+सन्तं च अर्थम्  
+अर्थम्  
+अर्थम् असन्तम्  
+असन्तम्  
+असन्तम्, , , , असन्तं  
+असन्तं  
+असन्तं च अर्थं  
+अर्थं  
+अर्थं सन्तम्  
+सन्तम्  
+सन्तम्, , , , - what exists as not existing, what does not exist as  
+
+what exists as not existing, what does not exist as existing,
+
+परं  
+परं च तत्त्वं  
+तत्त्वं  
+तत्त्वं अपरम्  
+अपरम्  
+अपरम्, , , , अप  
+अप  
+अपरंरंरंरं च तत्त्वं  
+तत्त्वं  
+तत्त्वं परम्  
+परम्  
+परम् – knows paratatva as aparatatva and aparatatva as paratatva  
+
+knows paratatva as aparatatva and aparatatva as paratatva
+
+एवं  
+एवं सर्वं  
+सर्वं  
+सर्वं विपरीतं  
+विपरीतं  
+विपरीतं मन्यते  
+मन्यते  
+मन्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – thus it knows everything in the worng way is the meaning.  
+
+thus it knows everything in the worng way is the meaning.
+
+तमसावृता – By telling तामसी itself the fact that its cause is tamas is known. So तमसावृता is  
+
+explained as being enveloped by tamas which blocks the flow of knowledge at the time of perception.
+
+सर्वार्थान् – This includes what is सिद्ध and what is साध्य, everything – what is told and what is not  
+
+told etc. BY this it is clear that baahya matas and kudrushti matas are all taamasa. It is said by
+
+Manu as, या वेदबाह्य  
+ा: स्मृतयो याश्च  
+काश्च  
+कुदृष्टय: । सर्वास्ता निष्फला: प्रेत्य तमोनिष्ठा हि ता: स्मृता:’ (मनु. 12-95).  
+
+Page 70 of 83 [[P71]] The difference between raajasa and tammasa is summarized by Swamy Deshikan as –
+
+असमग्रवेदनम्, अन्यथावेदनं च राजस्याम्, यथावन्न जानाति इति व्य  
+ाख्यानात्; तामस्यां तु सर्वं विपरीतं मन्यते, सर्वार्थान्  
+इत्युक्ते: इत्येके – Some say that incomplete knowledge of things and wrong perception is raajasa as  
+Bhahsya is यथावत् न जानाति. And taamasa is where everything is known as opposed to reality  
+because bhashya mentions सर्वार्थान्.  
+अन्ये त्वाहु: - प्रकारान्यथात्वं प्रकार्यन्यथात्वं च विशेष: । यद्यपि उभयत्र अधिष्ठानभूते धर्मिणि अतद्धर्म एवाध्यास्ते;  
+तथाऽपि स्वरूपनिरूपकधर्मवैपरीत्ये तामसता; यथा शुक्तिरजतभ्रमे; निरूपितस्वरूपविशेषकधर्मवैपरीत्ये तु राजसता; यथा  
+पीतशंखभ्रम इति – Others say that the difference is in wrong perception of prakaara (mode) and  
+
+prakaari (object qualified by the mode). In both cases wrong attributes are superimposed on the qualified object (dharmi). Even then, in case of taamasa buddhi, a conch is wrongly perceived as silver as it is shining like a silver. So the very object is perceived wrongly. While in raajasa buddhi, a conch is seen as yellow conch instead of white due to reflection of yellow colour on it from the object placed next to it. So it is the attribute that is perceived wrongly. These are two views Swamy Deshikan mentions here.
+
+Sloka
+</details>

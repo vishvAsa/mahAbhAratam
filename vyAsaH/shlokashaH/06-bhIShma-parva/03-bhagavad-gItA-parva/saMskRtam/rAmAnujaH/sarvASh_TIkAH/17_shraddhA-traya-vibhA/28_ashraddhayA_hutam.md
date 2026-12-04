@@ -74,3 +74,176 @@ Why so; Because it is naught here or hereafter; it will not lead to release nor 
 
 'What without faith is given, what Tapas done, and what is done, (Yajna) is called A-SAT, Pārtha! which is neither for here nor for hereafter.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P47]] Sloka 17.28
+
+अश्रद्धया  
+अश्रद्धया हुतं  
+हुतं  
+हुतं दत्तं  
+दत्तं  
+दत्तं तपस्तप्तं  
+तपस्तप्तं  
+तपस्तप्तं कृतं  
+कृतं  
+कृतं च यत्  
+यत्  
+यत् ।  
+असदित्युच्यते  
+असदित्युच्यते पार्थ  
+पार्थ  
+पार्थ न च तत्प्रेत्य  
+तत्प्रेत्य  
+तत्प्रेत्य नो  
+नो  
+नो इह  
+इह  
+इह ।।।।।।।। 28 ॥  
+पार्थ Hey Arjuna, अश्रद्धया without faith यत् हुतं कृतं whatever was offered as aahuti in Yajnas दत्तं  
+whatever was given as daana तप: तप्तं whatever tapas was performed तत् असत् इत्युच्यते that is said  
+to be asat or inferior karma. तत् प्रेत्य न That will be of no use after death. इह न And will be of no  
+
+use even in this world.
+
+अश्रद्धया  
+अश्रद्धया कृतं  
+कृतं  
+कृतं शास्त्रीयम्  
+शास्त्रीयम्  
+शास्त्रीयम् अपि  
+अपि  
+अपि होमादिकम्  
+होमादिकम्  
+होमादिकम् अस  
+अस  
+असत्त्त्त् इति  
+इति  
+इति उच्यते  
+उच्यते  
+उच्यते । कुतः  
+कुतः  
+कुतः?  
+
+?
+
+? न च तत्  
+तत्  
+तत् प्रेप्रेप्रेप्रेत्य  
+त्य  
+त्य, , , , नो  
+नो  
+नो इह  
+इह  
+इह, , , , - न मोक्षाय  
+मोक्षाय  
+मोक्षाय न सांसारिकाय  
+सांसारिकाय  
+च फलाय  
+फलाय  
+फलाय इति  
+इति  
+इति ।  
+अश्रद्धया  
+अश्रद्धया कृतं  
+कृतं  
+कृतं शास्त्रीयम्  
+शास्त्रीयम्  
+शास्त्रीयम् अपि  
+अपि  
+अपि होमादिकम्  
+होमादिकम्  
+होमादिकम् अस  
+अस  
+असत्त्त्त् इति  
+इति  
+इति उच्यते  
+उच्यते  
+उच्यते – Homa and others that are performed without  
+
+Homa and others that are performed without faith are known as ‘asat’ even if they are as ordained in the shastras.
+
+कुतः  
+कुतः?  
+
+?
+
+? न च तत्  
+तत्  
+तत् प्रेप्रेप्रेप्रेत्य  
+त्य  
+त्य, , , , नो  
+नो  
+नो इह  
+इह  
+इह, , , , - न मोक्षाय  
+मोक्षाय  
+मोक्षाय न सांसारिकाय  
+सांसारिकाय  
+सांसारिकाय च फलाय  
+फलाय  
+फलाय इति  
+इति  
+इति – Why is it so? Because it will be  
+
+Why is it so? Because it will be useful to attain Moksha or any wordly useful to attain Moksha or any wordly benefits here.
+
+benefits here.
+
+शास्त्रविधिमुत्सृज्य – Arjuna asked at the beginning of this chapter ये शास्त्रविधिमुत्सृज्य यजन्ते शद्धयान्विता:  
+। तेषां निष्ठा तु का कृष्ण सत्त्वमाहो रजस्तम:. For which Bhagavan Krishna said even if it is performed  
+
+with great shraddhaa, if it is ashaastreeya, it becomes aasura and Bhagavan showed that shaastreeya is different from that. Now in order to establish that what is being taught deserves to be called ‘sat’, Bhagavan says even if it is shaastreeya, if it is without faith, it will be called ‘asat’. That means whatever was taught as sat is that performed with shraddhaa only. So even shaastreeya karmas should be performed with shraddhaa is the bhaava. Anything which is ashaastreeya (not as ordained in shaastra) would make one fall into hell. Same way shaastreeya karmas also if performed without shraddhaa the respective fruits would not be
+
+attained and hence they are also called asat. That is explained in bhashya as ‘न मोक्षाय न  
+सांसारिकाय च फलाय इति’.  
+न च तत्प्रेत्य – Means after death and this is explained as न मोक्षाय. How can one get moksha after  
+
+death? So this has to be the last birth. In the last birth, after death a bhaktiyogi or prapanna Page 47 of 48
+
+[[P48]] would go to moksha. The pramaana for this word प्रेत्य is Kathopanishat. Nachiketas asked Yama  
+ये यं प्रेते विचिकित्सा मनुष्ये अस्तीत्येके नायमस्तीति चैके । where also प्रेते is interpreted as after departing  
+
+from the final body – because that question was about the state of liberation. So what was told
+
+earlier as मोक्षकांक्षिभि: - is moksha phala only. One who does not have shraddha will not get it is  
+explained here in bhashya. The remaining has to be सांसारिकफल only. So नो इह is explained thus.  
+
+The gist is : Avaidika karmas (those that are not ordained in Vedas) even if performed with lot of
+
+shraddhaa, will not lead to either दृष्ट or अदृष्टफल. Karmas which are Vaidikas, if performed without  
+shraddhaa, will also not yield to दृष्टादृष्टफल. So karmas should not be performed like that. One  
+
+should only perform vaidika karmas with shraddhaa is the gist. That can lead to both kinds of
+
+fruits – सांसारिक and मोक्षफल.  
+Shraddhaa is given utmost importance by all acharyas. Sri Shankaracharya says ‘अश्रद्धया हुतं  
+हवनं कृतम्, दत्तं च ब्राह्मणॆभ्य: अश्रद्धया, तपस्तप्तमनुष्ठितमश्रद्धया, तथाऽश्रद्धयैव कृतं यत्स्तुतिनमस्कारादि, तत्सर्वं ‘असत्’  
+इत्युच्यते मत्प्राप्तिसाधनमार्गबाह्य  
+त्वात्’.  
+Swamy Deshikan summarises the essence of the teaching of this chapter thus: श्रद्धायुक्तमपि  
+अवैदिकम्, वैदिकमपि श्रद्धाहीनम्, दृष्टादृष्टप्रयोजनविरहादननुष्ठेयम्; उभयविधप्रयोजनयोगात् वैदिकमेव श्रद्धापूतमेव  
+अनुष्ठेयम् इति अध्यायसार इति भाव:.  
+इति  
+इति श्री  
+श्री  
+श्रीमद्भगवद्गीतासु  
+मद्भगवद्गीतासु  
+मद्भगवद्गीतासु उपनिषत्सु  
+उपनिषत्सु  
+उपनिषत्सु ब्रह्मविद्यायांब्र  
+ह्मविद्यायांब्र  
+ह्मविद्यायां योगशास्त्रे  
+योगशास्त्रे  
+योगशास्त्रे श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे श्रद्धात्रयविभागयोगो  
+श्रद्धात्रयविभागयोगो  
+श्रद्धात्रयविभागयोगो नाम  
+नाम  
+नाम सप्तदशोऽध्यायः  
+सप्तदशोऽध्यायः  
+
+Page 48 of 48
+</details>

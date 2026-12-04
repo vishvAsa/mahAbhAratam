@@ -111,3 +111,203 @@ Sri Krsna proceeds to say, 'It is not possible that I can be realised as I am, t
 
 'In graceful response, Arjuna! this Form of Mine, transcendent, has by My will, to thee been unveiled; (Form) Glorious, all-Souled, Infinite, and First, and Such as not seen before by other than thee.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P75]] Sloka 11.47
+
+श्रीभगवानुवाच  
+मया  
+मया प्रसन्नेन  
+प्रसन्नेन  
+प्रसन्नेन तवार्जुनेदम्  
+तवार्जुनेदम्  
+तवार्जुनेदम् रूपं  
+रूपं  
+रूपं परं  
+परं  
+परं दर्शितमात्मयोगात्  
+दर्शितमात्मयोगात्  
+दर्शितमात्मयोगात् ।  
+तेजोमयं  
+तेजोमयं विश्वमनन्तमाद्यम्  
+विश्वमनन्तमाद्यम्  
+विश्वमनन्तमाद्यम् यन्मे  
+यन्मे  
+यन्मे त्वदन्येन  
+त्वदन्येन  
+त्वदन्येन न दृष्टपूर्वम्  
+दृष्टपूर्वम्  
+दृष्टपूर्वम् ।।।।।।।। 47 ॥  
+47 ॥  
+अर्जुन Hey Arjuna, यत् which form त्वदन्येन न दृष्टपूर्वं was not seen before by anyone other than you  
+तेजोमयं such radiant विश्वम् being the inner self of entire wold अनन्तम् infinite आद्यं primeval मे इदं परं  
+रूपम् this form of mine which is superior to everything आत्मयोगात् प्रसन्नेन मया तव दर्शितम् was  
+
+Page 75 of 89 [[P76]] revealed to you by ME who is pleased with you due to nature of being associated with true
+
+willing सत्यसङ्कल्प.  
+यत्  
+यत् मेमेमेमे तेजोमयं  
+तेजोमयं  
+तेजोमयं – तेजसां  
+तेजसां  
+तेजसां राशि  
+राशि  
+राशि, , , , विश्वं  
+विश्वं  
+विश्वं – विश्वात्मभूतम्  
+विश्वात्मभूतम्  
+विश्वात्मभूतम्, , , , अनन्तम्  
+अनन्तम्  
+अनन्तम् – अन्तरहितम्  
+अन्तरहितम्  
+अन्तरहितम्; ; ; ; प्रदर्शनार्थम्  
+प्रदर्शनार्थम्  
+प्रदर्शनार्थम् इदम्  
+इदम्  
+इदम्, , , , आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम्; ; ; ;  
+आद्यं  
+आद्यं - मद्व्यतिरिक्तस्य  
+मद्व्यतिरिक्तस्य  
+मद्व्यतिरिक्तस्य कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य आदिभूतं  
+आदिभूतं  
+आदिभूतं, , , , त्वदन्येन  
+त्वदन्येन  
+त्वदन्येन केन  
+केन  
+केन अपि  
+अपि  
+अपि न दृष्टपूर्वं  
+दृष्टपूर्वं  
+दृष्टपूर्वं रूपं  
+रूपं  
+रूपं, , , , तद्  
+तद्  
+तद् इदं  
+इदं  
+इदं प्रसन्नेन  
+प्रसन्नेन  
+प्रसन्नेन मया  
+मया  
+मया मद्भक्ताय  
+मद्भक्ताय  
+मद्भक्ताय तेतेतेते दर्शितम्  
+दर्शितम्  
+दर्शितम्; ; ; ;  
+आत्मयोगात्  
+आत्मयोगात् - आत्मनः  
+आत्मनः  
+आत्मनः सत्यसंकल्पयोगात्  
+सत्यसंकल्पयोगात्  
+सत्यसंकल्पयोगात् ।  
+यत्  
+यत् मेमेमेमे तेजोमयं  
+तेजोमयं  
+तेजोमयं – तेजसां  
+तेजसां  
+तेजसां राशि  
+राशि  
+राशि, , , , विश्वं  
+विश्वं  
+विश्वं – विश्वात्मभूतम्  
+विश्वात्मभूतम्  
+विश्वात्मभूतम्, , , , - This  
+
+This
+
+This तेजोमयम्  
+तेजोमयम्  
+तेजोमयम् means my form which is like a heap  
+
+means my form which is like a heap of radiance,
+
+of radiance, विश्वम्  
+विश्वम्  
+विश्वम् means which is the self of the universe,  
+
+means which is the self of the universe,
+
+अनन्तम्  
+अनन्तम् – अन्तरहितम्  
+अन्तरहितम्  
+अन्तरहितम्; ; ; ; प्रदर्शनार्थम्  
+दर्शनार्थम्  
+दर्शनार्थम् इदम्  
+इदम्  
+इदम्, , , , आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम्  
+आदिमध्यान्तरहितम्; ; ; ; - अनन्तम्  
+अनन्तम्  
+अनन्तम् means having no end. This is  
+
+means having no end. This is indicative. So it means which has no beginning, middle or end.
+
+आद्यं  
+आद्यं - मद्व्यतिरिक्तस्य  
+मद्व्यतिरिक्तस्य  
+मद्व्यतिरिक्तस्य कृत्स्नस्य  
+कृत्स्नस्य  
+कृत्स्नस्य आदिभूतं  
+आदिभूतं  
+आदिभूतं, , , , - आद्यम्  
+आद्यम्  
+आद्यम् means which is the primordial cause of everything other  
+
+means which is the primordial cause of everything other than ME than ME.
+
+त्वदन्येन  
+त्वदन्येन केन  
+केन  
+केन अपि  
+अपि  
+अपि न दृष्टपूर्वं  
+दृष्टपूर्वं  
+दृष्टपूर्वं रूपं  
+रूपं  
+रूपं, , , , तद्  
+तद्  
+तद् इदं  
+इदं  
+इदं प्रसन्नेन  
+प्रसन्नेन  
+प्रसन्नेन मया  
+मया  
+मया मद्भक्ताय  
+मद्भक्ताय  
+मद्भक्ताय तेतेतेते दर्शितम्  
+दर्शितम्  
+दर्शितम्; ; ; ; आत्मयोगात्  
+आत्मयोगात्  
+आत्मयोगात् - आत्मनः  
+आत्मनः  
+आत्मनः सत्यसंकल्पयोगात्  
+सत्यसंकल्पयोगात्  
+सत्यसंकल्पयोगात् –  
+
+this form which is not seen by anyone other than you before, such form of MINE was revealed to you who is my devotee by ME who is pleased with you. How means,
+
+to you who is my devotee by ME who is pleased with you. How means, आत्मयोगात्  
+आत्मयोगात्  
+आत्मयोगात् – because of  
+
+because of my being associated with the nature of true willing.
+
+तेजोमयम् – The मयट् प्रत्यय here is in the sense of abundance प्राचुर्यार्थ. So bhashya is तेजसां राशिम्.  
+विश्वात्मभूतम् – Means it is pervading the entire universe. That is because the form which is non-  
+
+sentient cannot be the self.
+
+अनन्तम् – Because it was told earlier अनादिमध्यान्तम् (11-19), the word अनन्त includes आदि and मध्य  
+which is explained in bhashya as प्रदर्शनार्थमिदम्.  
+आद्यम् – It is not told for which is it the prime cause and so bhashya is कृत्स्नस्य for everything.  
+तव – The reason why Krishna is pleased with Arjuna is explained as मद्भक्ताय. That indicates  
+Bhagavan does have any defect of the nature of वैषम्य or partialty and नैर्घृण्य or cruelty.  
+आत्मयोगात् – Here the word योग does not mean ध्यान etc and so आत्मसङ्कल्पयोगात् is the bahshya.  
+
+Page 76 of 89
+</details>

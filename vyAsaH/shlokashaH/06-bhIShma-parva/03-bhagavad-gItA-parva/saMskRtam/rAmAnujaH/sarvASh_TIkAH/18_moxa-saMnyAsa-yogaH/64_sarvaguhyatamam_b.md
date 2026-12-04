@@ -136,3 +136,52 @@ As you are exceedingly dear to Me, therefore, I shall declare what is good for y
 
 'Hearken again to My Supreme Word, the most secret of all as thou art to Me, precious and beloved. So I will tell what is good for thee.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P45]] Sloka 18.64
+
+सवnगु«तमं भूयः शृणु मे परमं वचः ।  
+इPोऽसि मे दृढमिति ततो व©यामि ते हितम् ।। 64 ॥  
+सवnगु«तमं मे परमं वच: My supreme teaching which is the most secret teaching of all the secrets  
+भूय: शृणु listen to again. मे दृढम् इPोऽसि इति You are most dear to ME तत: ते हितम् व©यामि and  
+
+because of that I am telling what is good to you.
+
+सवÎषु एतेषु गु«ेषु भि•योग†य DैLôात् गु«तमम् इति पूवnम् एव उ•म् - 'इदं तु ते गु«तमं ‡व©या·यनसूयवे ।' (9-1)  
+इ]यादौ । भूयः अपि तिÔषयं परमं मे वचः शृणु । इPोऽसि मे दृढम् इति ततः ते हितं व©यामि ।  
+सवÎषु एतेषु गु«ेषु भि•योग†य DैLôात् गु«तमम् इति पूवnम् एव उ•म् – Among all the secret knowledge  
+
+Bhaktiyoga was told as the most secret knowledge earlier itself.
+
+'इदं तु ते गु«तमं ‡व©या·यनसूयवे ।' (9-1) इ]यादौ – as ‘but this most secret of teachings I am telling you,  
+
+who is without any jealousy’ and so on.
+
+भूयः अपि तिÔषयं परमं मे वचः शृणु – Listen to the supreme teaching about it again from ME.  
+इPोऽसि मे दृढम् इति ततः ते हितं व©यामि – You are most dear to ME and so I am telling you what is  
+
+good to you.
+
+In this and the next slokas, the quintessence of the shastra which is bhakti yoga is being told.
+
+Karma, jnana and bhakti yoga are superior to all other knowledge and so told as गु«तर. Now  
+among them which is गु«तम – most supreme is decided here. What was told in गीताथnसØÓह as  
+शा¦साराथn उ¼यते is told here. And as an accessory to this quintessential knowledge, the prapatti  
+which is सारतम is told in the चरम øोक. The words सवnगु«तमम् and भूय: remind us of the teachings  
+of 9th chapter and that is indicated in bhashya as पूवnमेवो•म्.  
+परमं वच: - This is supreme teaching – means there is nothing more to be told beyond this. Or it  
+
+may indicate that the object of teaching is supreme and so the teaching is also supreme.
+
+It is told that भगव•ोग is superior to all yajnas as य†मात् धमाnत् परो धमâ वि•ते नेह क¹न (भा.मो. 256-1)  
+
+Page 45 of 91
+
+[[P46]] परमा]मदशnन is also told as superior to all others as इ¨याचार दमाÀहंसादान†वाUयाय कमnणाम् । अयं तु परमो  
+धमâ य•ोगेना]मदशnनम् (याùय. आ. 8). Here आ]मदशnन is परमा]मदशnन.  
+इPोऽसि – This is told to make it clear that Bhagavan is not simply praising Arjuna for the sake of  
+praising. दृढम् इP: means अ]यथnि‡य. As told earlier ि‡यो हि „ानिनोऽ]यथnम् अहं स च मम ि‡य: (7-17). And  
+
+that is why I am teaching what is good to you is what Bhagavan is telling.
+</details>

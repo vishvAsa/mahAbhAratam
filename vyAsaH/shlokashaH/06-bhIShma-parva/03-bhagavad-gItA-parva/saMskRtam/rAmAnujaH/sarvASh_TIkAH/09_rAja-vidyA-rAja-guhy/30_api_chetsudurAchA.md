@@ -186,3 +186,534 @@ No, if it be said that transgression of rules will annul the flow of worship, as
 
 'Even if one were of flagitiously wicked ways, if he but pay Me exclusive worship, he is to be esteemed as virtuous; for he has verily steered aright'.footnote{Vide Bhāg: 'III-33-7: Aho bata śvapacho etc.' Cp: Bh: Gī: IV-36; and IX-32.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P71]] Sloka 9.30
+
+तत्रतत्रतत्रतत्र अपि  
+अपि  
+अपि  
+अपि चेत्सुदुराचारो  
+चेत्सुदुराचारो  
+चेत्सुदुराचारो भजते  
+भजते  
+भजते मामनन्यभाक्  
+मामनन्यभाक्  
+मामनन्यभाक् ।  
+साधुरेव  
+साधुरेव स मन्तव्य  
+ः  
+मन्तव्य  
+ः सम्यग्व्य  
+वसितो  
+सम्यग्व्य  
+वसितो हि  
+हि  
+हि सः  
+सः  
+सः ।।।।।।।। 30 ॥  
+30 ॥  
+सुदुराचार: अपि Though a person of very bad conduct माम् अनन्यभाक् भजते चेत् if such a person  
+worships me thinking that there is no other benefit than just worshipping ME साधुरेव स मन्तव्य  
+
+: he
+
+is a pious one foremost among vaishnavas and should be honoured with respect. स:  
+सम्यग्व्य  
+वसित: he is one who made the right resolution with a firm mind.  
+तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र जातिविशेषे  
+जातिविशेषे  
+जातिविशेषे जातानां  
+जातानां  
+जातानां यः  
+यः  
+यः समाचार  
+समाचार  
+समाचार उपादेयः  
+उपादेयः  
+उपादेयः परिहरणीयः  
+परिहरणीयः  
+परिहरणीयः च; ; ; ; तस्माद्  
+तस्माद्  
+तस्माद् अतिवृत्तः  
+अतिवृत्तः  
+अतिवृत्तः अपि  
+अपि  
+अपि उक्तप्रकारेण  
+उक्तप्रकारेण  
+उक्तप्रकारेण मा  
+मा  
+माम्म्म्म् अनन्यभाक्  
+अनन्यभाक्  
+भजनैकप्रयोजनो  
+भजनैकप्रयोजनो भजते  
+भजते  
+भजते चेत्  
+चेत्  
+चेत्; ; ; ; साधुः  
+साधुः  
+साधुः एव  
+एव  
+एव सः  
+सः  
+सः – वैष्णवाग्रेसर  
+वैष्णवाग्रेसर  
+वैष्णवाग्रेसर एव  
+एव  
+एव स:,  
+
+:,
+
+:, मन्तव्य  
+ः  
+मन्तव्य  
+ः – बहुमन्तव्य  
+ः  
+बहुमन्तव्य  
+ः, , , , पूर्वोक्तैः  
+पूर्वोक्तैः  
+पूर्वोक्तैः सम  
+सम  
+सम इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । कुत  
+कुत  
+एतत्  
+एतत्?  
+
+?
+
+? सम्यग्  
+सम्यग्  
+सम्यग् व्य  
+वसितोव्य  
+वसितो हि  
+हि  
+हि सः  
+सः  
+सः - यतः  
+यतः  
+यतः अस्य  
+अस्य  
+अस्य व्य  
+वसायःव्य  
+वसायः सुसमीचीनः  
+सुसमीचीनः  
+सुसमीचीनः । भगवान्  
+भगवान्  
+भगवान् निखिलजगदेककारणभूतः  
+निखिलजगदेककारणभूतः  
+निखिलजगदेककारणभूतः परंब्रह्म  
+परंब्रह्म  
+नारायणः  
+नारायणः चराचरपतिः  
+चराचरपतिः  
+चराचरपतिः अस्मत्स्वामी  
+अस्मत्स्वामी  
+अस्मत्स्वामी मम  
+मम  
+मम गुरुः  
+गुरुः  
+गुरुः मम  
+मम  
+मम सुहृद्  
+सुहृद्  
+सुहृद् मम  
+मम  
+मम परमं  
+परमं  
+परमं भोग्यम्  
+भोग्यम्  
+भोग्यम् इति  
+इति  
+इति सर्वैः  
+सर्वैः  
+सर्वैः दुष्प्रापः  
+दुष्प्रापः  
+दुष्प्रापः अयं  
+अयं  
+अयं व्य  
+वसायःव्य  
+वसायः तेन  
+तेन  
+तेन कृतः  
+कृतः  
+कृतः, , , ,  
+तत्कार्यं  
+तत्कार्यं च अनन्यप्रयोजनं  
+अनन्यप्रयोजनं  
+अनन्यप्रयोजनं निरन्तरं  
+निरन्तरं  
+निरन्तरं भजनं  
+भजनं  
+भजनं तस्य  
+तस्य  
+तस्य अस्ति  
+अस्ति  
+अस्ति, , , , अतः  
+अतः  
+अतः साधुः  
+साधुः  
+साधुः एव  
+एव  
+एव; ; ; ; बुहुमन्तव्य  
+ः  
+बुहुमन्तव्य  
+ः च । अस्मिन्  
+अस्मिन्  
+अस्मिन् व्य  
+वसायेव्य  
+वसाये तत्कार्ये  
+तत्कार्ये  
+तत्कार्ये च  
+उक्तप्रकारभजने  
+उक्तप्रकारभजने संपन्ने  
+संपन्ने  
+संपन्ने सति  
+सति  
+सति तस्य  
+तस्य  
+तस्य आचारव्य  
+तिक्रमः  
+आचारव्य  
+तिक्रमः स्वल्पवैकल्यम्स्  
+वल्पवैकल्यम्स्  
+वल्पवैकल्यम् इति  
+इति  
+इति न तावता  
+तावता  
+तावता अनादरणीयः  
+अनादरणीयः  
+अनादरणीयः, , , , अपि  
+अपि  
+अपि तुतुतुतु बहुमन्तव्य  
+बहुमन्तव्य  
+एव  
+एव  
+इत्यर्थः  
+इत्यर्थः ।  
+तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र जातिविशेषे  
+जातिविशेषे  
+जातिविशेषे जातानां  
+जातानां  
+जातानां यः  
+यः  
+यः समाचार  
+समाचार  
+समाचार उपादेयः  
+उपादेयः  
+उपादेयः परिहरणीयः  
+परिहरणीयः  
+परिहरणीयः च; ; ; ; तस्माद्  
+तस्माद्  
+तस्माद् अतिवृत्तः  
+अतिवृत्तः  
+अतिवृत्तः अपि  
+अपि  
+अपि उक्तप्रकारेण  
+उक्तप्रकारेण  
+उक्तप्रकारेण माम्  
+माम्  
+माम् अनन्यभाक्  
+अनन्यभाक्  
+भजनैकप्रयोजनो  
+भजनैकप्रयोजनो भजते  
+भजते  
+भजते चेत्  
+चेत्  
+चेत्; ; ; ; साधुः  
+साधुः  
+साधुः एव  
+एव  
+एव सः  
+सः  
+सः – वैष्णवाग्रेसर  
+वैष्णवाग्रेसर  
+वैष्णवाग्रेसर एव  
+एव  
+एव स:,  
+
+:, :, - Though he has transgressed all Though he has transgressed all Though he has transgressed all the the prescribed and prohibited duties and rules of conduct for those born in respective classes, if such a person worships ME with the idea that worshipping ME is the only benefit, he is the foremost among Vaishnavas Page 71 of 88
+
+[[P72]] मन्तव्य  
+ः  
+ः – बहुमन्तव्य  
+ः  
+बहुमन्तव्य  
+ः, , , , पूर्वोक्तैः  
+पूर्वोक्तैः  
+पूर्वोक्तैः सम  
+सम  
+सम इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - and treating him like that he should be  
+
+and treating him like that he should be
+
+and treating him like that he should be बहुमन्तव्य  
+बहुमन्तव्य  
+
+: : : : - honoured honoured with respect. That means he is equal to the devotees as told earlier.
+
+कुत  
+कुत एतत्  
+एतत्  
+एतत् ?  
+
+?
+
+? सम्यग्  
+सम्यग्  
+सम्यग् व्य  
+वसितोव्य  
+वसितो हि  
+हि  
+हि सः  
+सः  
+सः - यतः  
+यतः  
+यतः अस्य  
+अस्य  
+अस्य व्य  
+वसायःव्य  
+वसायः सुसमीचीनः  
+सुसमीचीनः  
+सुसमीचीनः - Why is it so, if it is asked, because  
+
+Why is it so, if it is asked, because he is
+
+he is सम्य  
+सम्य  
+सम्यग्व्य  
+वसित  
+ग्व्य  
+वसित: : : : - his firm understanding or resolve is proper.  
+
+his firm understanding or resolve is proper.
+
+भगवान्  
+भगवान् निखिलजगदेककारणभूतः  
+निखिलजगदेककारणभूतः  
+निखिलजगदेककारणभूतः परंब्रह्म  
+परंब्रह्म  
+परंब्रह्म नारायणः  
+नारायणः  
+नारायणः चराचरपतिः  
+चराचरपतिः  
+चराचरपतिः अस्मत्स्वामी  
+अस्मत्स्वामी  
+अस्मत्स्वामी मम  
+मम  
+मम गुरुः  
+गुरुः  
+गुरुः मम  
+मम  
+मम सुहृद्  
+सुहृद्  
+सुहृद् मम  
+मम  
+मम परमं  
+परमं  
+परमं भोग्यम्  
+भोग्यम्  
+इति  
+इति सर्वैः  
+सर्वैः  
+सर्वैः दुष्प्रापः  
+दुष्प्रापः  
+दुष्प्रापः अयं  
+अयं  
+अयं व्य  
+वसायःव्य  
+वसायः तेन  
+तेन  
+तेन कृतः  
+कृतः  
+कृतः, , , , - ‘Bhagavan is the sole cause of the entire world  
+
+‘Bhagavan is the sole cause of the entire world ‘Bhagavan is the sole cause of the entire world. He is only . He is only Parabrahman. Narayana. He is the Lord of all movable and immovable objects. He is our Lord. He is our Guru, well wisher and HE is of the nature of Supreme Bliss’ He is our Guru, well wisher and HE is of the nature of Supreme Bliss’ – this kind of firm this kind of firm resolution (
+
+resolution (दृढनिश्च  
+य  
+दृढनिश्च  
+य) which is not possible of everyone is p  
+
+) which is not possible of everyone is p ) which is not possible of everyone is present in such a person. resent in such a person.
+
+तत्कार्यं  
+तत्कार्यं च अनन्यप्रयोजनं  
+अनन्यप्रयोजनं  
+अनन्यप्रयोजनं निरन्तरं  
+निरन्तरं  
+निरन्तरं भजनं  
+भजनं  
+भजनं तस्य  
+तस्य  
+तस्य अस्ति  
+अस्ति  
+अस्ति, , , , अतः  
+अतः  
+अतः साधुः  
+साधुः  
+साधुः एव  
+एव  
+एव; ; ; ; बुहुमन्तव्य  
+ः  
+बुहुमन्तव्य  
+ः च - And the effect of such  
+
+And the effect of such resolution which is
+
+resolution which is निरन्तर  
+निरन्तर  
+निरन्तर भजन  
+भजन  
+भजन or continuous and non  
+
+or continuous and non or continuous and non-stop worship of Bhagavan is present in stop worship of Bhagavan is present in him. And for that reason, he is him. And for that reason, he is a a a
+
+a साधु  
+साधु  
+साधु and deserves to be honoured with great respect.  
+
+and deserves to be honoured with great respect.
+
+अस्मिन्  
+अस्मिन् व्य  
+वसायेव्य  
+वसाये तत्कार्ये  
+तत्कार्ये  
+तत्कार्ये च उक्तप्रकारभजने  
+उक्तप्रकारभजने  
+उक्तप्रकारभजने संपन्ने  
+संपन्ने  
+संपन्ने सति  
+सति  
+सति तस्य  
+तस्य  
+तस्य आचारव्य  
+तिक्रमः  
+आचारव्य  
+तिक्रमः स्वल्पवैकल्यम्स्  
+वल्पवैकल्यम्स्  
+वल्पवैकल्यम् इति  
+इति  
+इति न तावता  
+तावता  
+अनादरणीयः  
+अनादरणीयः, , , , अपि  
+अपि  
+अपि तुतुतुतु बहुमन्तव्य  
+बहुमन्तव्य  
+एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - So when he has such firm resolution and the kind of  
+
+So when he has such firm resolution and the kind of inininincessant worship which is the effect of that resolution, he should not be treated with disrespect cessant worship which is the effect of that resolution, he should not be treated with disrespect for his minor shortcomings in conduct. On the other hand, he is to be respected only is the gist.
+
+सुदुराचार: - The आचार or conduct of brahmanas are adharma for others. In the same way, the  
+आचार of shudras is adharma for ब्राह्मणs. Transgressing the rules of one’s own dharma is  
+दुराचारत्व. It is a defect. In the same way not following what is ordained to be followed and doing  
+what is prohibited is also दुराचार.  
+अपि चेत् – In the sloka the word चेत् is meaningful. The explanation given in bhashya is दुराचारोऽपि  
+भजते चेत्.  
+अनन्यभाक् – The meaning of this as per the context is one who has भजन only as the sole benefit.  
+So bhashya is भजनैक प्रयोजन:. So here it is not about देवतान्तर भजन.  
+तत्र तत्र जातिविशेषे जातानां यः समाचार उपादेयः परिहरणीयः च; तस्माद् अतिवृत्तः अपि उक्तप्रकारेण माम् अनन्यभाक्  
+भजनैकप्रयोजनो भजते चेत्; साधुः एव सः – वैष्णवाग्रेसर एव स:, मन्तव्य  
+ः – बहुमन्तव्य  
+ः, पूर्वोक्तैः सम इत्यर्थः – What  
+
+Page 72 of 88
+
+[[P73]] is the nature of साधुत्व is to be understood. Bad conduct is ridiculed as ‘सन्धाहीनो अशुचि: नित्यम्  
+अनर्ह: सर्वकर्मसु’, ‘आचारहीनं न पुनन्ति वेदा:’, ‘आचार प्रभवो धर्म:’ and so on. So आचार is very important – it  
+helps one to get rid of sins and aids in getting भगवद्भक्ति. But if such Bhakti comes to one due to  
+
+the meritorious deeds done earlier and the grace of Lord, even if there is some lacuna in following the rules of conduct, such a person should be highly regarded as he has Bhakti. If there is no bhakti inspite of following all rules of conduct it is not of much use. Bhakti would lead
+
+to such दृढनिश्वय – about नारायणपरत्व etc.  
+So here the meaning of साधुत्व is वैष्णवाग्रेसर एव स:. Because of अनन्यभजन he is the foremost  
+among Vaishnavas - वैष्णवाग्रेसर. While the word साधु is told as साधव: क्षीणदोषा: स्यु:, नराणां  
+क्षीणपापानां कृष्णे भक्ति: प्रजायते etc. The explanation is बहु मन्तव्य  
+:. The sloka has साधुरेव स मन्तव्य  
+
+:
+
+where स is included as upasarga with mantavya: as समन्तव्य  
+
+: and the meaning becomes
+
+बहुमन्तव्य  
+:. – बहुमान - He should be honoured with great respect. And he is equal to the devotees  
+told earlier. The अवधारण एव in साधुरेव gives meaning of साम्य – so it is to be taken to mean  
+साधुरिव. It is like विष्णुरेव भूत्वा इमान् लोकान् अभिजयति (यजु. 2-1-3-16).  
+कुत एतत्? सम्यग् व्य  
+वसितो हि सः - यतः अस्य व्य  
+वसायः सुसमीचीनः – How can one of proper conduct and  
+
+one with improper conduct be equal? How can one who has abundant means and one whose means is very weak be equal? If there is no equality in the means, there should not be equality
+
+in fruits also. The answer given is ‘सम्यग्व्य  
+वसितो हि स:’. The word हि indicates the reason why  
+
+there is equality. The reason why his firm resolution is very proper, for the same reason he becomes equal and deserves to be honoured with respect.
+
+The object of his resolution is the reason why his resolution is proper. The same is explained in
+
+Bhashya as ‘ भगवान् निखिलजगदेककारणभूतः परंब्रह्म नारायणः चराचरपतिः अस्मत्स्वामी मम गुरुः मम सुहृद् मम  
+परमं भोग्यम् ‘.  
+भगवान् – By this word one who has उभयलिङ्ग is known - which is अखिलहेयप्रत्यनीकत्व and  
+कल्याणगुणैकतानत्व. The characteristics of Brahman ब्रह्मलक्षण - as told in shruti is told as  
+निखिलजगदेककारणम्. And the सामान्य शब्दs such as सत्, आकाश, ज्योतिस्, ब्रह्म and others culminate in  
+the specific देवता विशेष नारायण. And that is commented as परं ब्रह्म नारायण:. This is decided based  
+
+Page 73 of 88
+
+[[P74]] on the shrutis पति विश्वस्यात्मेश्वरम्, पति पतीनाम्, नारायण: परंब्रह्म. This shows that such a person has  
+परत्व व्य  
+वसाय – firm understanding of who is Supreme. The word अस्मत्स्वामी indicates सौलभ्य  
+अध्यवसाय. That is of the nature of firm resolution that ‘I am not outside of HIS vibhuti. Bhagavan  
+is gracing me who is subservient to HIM by HIMSELF’. मम गुरु: - HE is the most benevolent who  
+has given the right knowledge to me who is most ignorant. मम सुहृत् – Indicates he is a well  
+wisher inspite of knowing that I have committed great sins. मम परमभोग्यम् – Indicates the  
+
+understanding that Bhagavan has revealed HIMSELF who is without any blemish, an abode to innumerable auspicious qualities, eternal, most blissful etc to me who was associated with meager pleasures that were lowly, mixed with grief, impermanent etc.
+
+The words गुरु:, सुहृत् indicate that HE is the means (प्रापक) and भोग्यम् indicates HE is the प्राप्य  
+
+goal.
+
+इति सर्वैः दुष्प्रापः अयं व्य  
+वसायः तेन कृतः, - Swamy Deshika states that even among those who follow  
+आचार to the core, this kind of firm resolution is not seen. A gem stone is a gem only even if it is  
+
+lying outside while an ordinary stone is a stone even if it is lying in a gold mine. And this kind of
+
+firm resolution comes after innumerable births – it is said ये जन्मकोटिभि: सिद्धा:. अनेक जन्मसंसारचिते  
+पापसमुच्चये । नाक्षीणे जायते पुंसां गोविन्दाभिमुखी स्थिति:. Janaka tells Shuka – ज्ञानं च व्य  
+वसायश्च  
+द्वौ  
+परप्रतिपादकौ । व्य  
+वसायादृते ब्रह्म नासादयति तत्परम्’ (भा.मो. 334-47).  
+तत्कार्यं च अनन्यप्रयोजनं निरन्तरं भजनं तस्य अस्ति, अतः साधुः एव; बुहुमन्तव्य  
+ः च – Mere व्य  
+वसाय of that kind  
+leads to अनन्यप्रयोजनभजन – that is the effect of such firm resolution. Bhashya is तत्कार्यं च  
+अनन्यप्रयोजनं नोरन्तरं भजनं . भजने should be निरन्तर and performed for the sake of doing it only. That  
+is only the prayojana for such devotees. In the sloka, भजते माम् अनन्यभाक् includes such व्य  
+वसाय –  
+दृढनिश्च  
+य. And व्य  
+वसित: in सम्यग्व्य  
+वसित: means भजन.  
+अस्मिन् व्य  
+वसाये तत्कार्ये च उक्तप्रकारभजने संपन्ने सति तस्य आचारव्य  
+तिक्रमः स्वल्पवैकल्यम् इति न तावता  
+अनादरणीयः, अपि तु बहुमन्तव्य  
+एव इत्यर्थः – Such devotees though having some lacuna in conduct  
+should not be looked at with disrespect. That would be a great sin – महापराध is the bhaava.
+</details>

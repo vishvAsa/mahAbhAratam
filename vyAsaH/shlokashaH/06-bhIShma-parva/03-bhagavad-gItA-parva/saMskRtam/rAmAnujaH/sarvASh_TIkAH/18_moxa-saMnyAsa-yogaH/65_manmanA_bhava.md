@@ -304,3 +304,131 @@ He in whom there is surpassing love for Me, I hold him also as surpassingly dear
 
 'Be thou of My thought, be My lover, My worshipper; do thou prostrate to Me. To Myself thou wilt come. In troth I promise (this) unto thee; (for) thou art sweet unto Me.'footnote{Cp: Kṛishṇa giving this assurance to Draupadi: 'Dyauḥ patet, pṛithivi siryet, himavan ṣakati bhavet ṣushyet toyanidhiḥ Krishne! na me mogham vacho Chavet.'}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P46]] Sloka 18.65
+
+मpमना भव मÊ•ो म•ाजी मां नम†कु} ।  
+मामेवैLयसि स]यं ते ‡तिजाने ि‡योऽसि मे ।। 65 ॥  
+मÊ•: Being my devotee मpमनाभव meditate on ME. म•ाजी worship ME. मां नम†कु} Do obeisance  
+unto ME. मामेव एLयसि Being thus you will attain ME only. स]यं This truth ते ‡तिजाने I solemly affirm  
+to you.मे ि‡योऽसि Because you are dear to ME.  
+वेदाpतेषु - 'वेदाहमेतं पु}षं महाpतमाgद]यवण• तमसः पर†तात् ।' (¯े. 3-8), 'तमेवं विÔानमृत इह भवति । नाpयः पpथा  
+वि•तेऽयनाय' (महाना), इ]याgदषु विहितं वेदनUयानोपासनाgदशqदवा¼यं दशnनसमानाकारं †मृतिसpतानम् अ]यथnि‡यम्  
+इह 'मpमना भव' इति विधीयते । मÊ•ः - अ]यथn मि]‡यः, अ]यथnमि]‡य]वेन निरतिशयि‡यां †मृतिसंतÀतं कु}Lव  
+इ]यथnः । म•ाजी - तŸापि मÊ• इति अनुष¨यते, यजनं पूजनम्, अ]यथnि‡यमदाराधनपरो भव । आराधनं हि  
+पYरपूणnशेषवृि§ः । मां नम†कु} - नमो नमनं, मयि अतिमाŸ‡Äवीभावम् अ]यथnि‡यं कु} इ]यथnः । एवं वतnमानो  
+मामेवैLयसि, एतत् स]यं ते ‡तिजाने - तव ‡ति„ां करोमि; न उप¼छpदनमाŸम् । यतः ]वं ि‡यः असि मे । 'ि‡यो हि  
+„ानिनोऽ]यथnमहं स च मम ि‡यः' (7-17) इति पूवnम् एव उ•म् । य†य मयि अतिमाŸा ‡ीतिः वतnते, मम अपि ति†मन्  
+अतिमाŸा ‡ीतिः भवति इति तिÔयोगम् असहमानः अहं तं मां ‡ापयामि । अतः स]यम् एव ‡ति„ातं मामेवैLयसि इति ।  
+वेदाpतेषु - 'वेदाहमेतं पु}षं महाpतमाgद]यवण• तमसः पर†तात् ।' (¯े. 3-8), 'तमेवं विÔानमृत इह भवति । नाpयः पpथा  
+वि•तेऽयनाय' (महाना), इ]याgदषु विहितं – What is told in Vedantas as , ‘I know this Purusha,  
+
+Narayana, who is of great excellence, is effulgent like the Sun and is beyond mula prakruti’, ‘One who knows this Paramatman thus gets liberated in this birth itself. There is no other way for liberation’ and such others,
+
+वेदनUयानोपासनाgदशqदवा¼यं – denoted by the words वेदन, Uयान, उपासन and others,  
+
+Page 46 of 91
+
+[[P47]] दशnनसमानाकारं †मृतिसpतानम् अ]यथnि‡यम् – the continuous stream of thought that is most pleasant  
+
+and equal to vivid perception,
+
+इह 'मpमना भव' इति विधीयते – that only is enjoined here as ‘मpमना भव’.  
+मÊ•ः - अ]यथn मि]‡यः, अ]यथnमि]‡य]वेन निरतिशयि‡यां †मृतिसंतÀतं कु}Lव इ]यथnः – Madbhakta: means  
+
+having great love towards ME, that is with great love towards ME contemplate on ME with continuous stream of thoughts that is unsurpassably pleasant.
+
+म•ाजी - तŸापि मÊ• इति अनुष¨यते, यजनं पूजनम्, अ]यथnि‡यमदाराधनपरो भव – Even in ‘madyaajee’ the  
+
+word ‘madbhaktah’ is to be taken along, yajana means worshipping, So madyaajee means engage in my worship which is most pleasant.
+
+आराधनं हि पYरपूणnशेषवृि§ः – Is it not that aaraadhana or worship is an act of complete  
+
+subservience.
+
+मां नम†कु} - नमो नमनं, मयि अतिमाŸ‡Äवीभावम् अ]यथnि‡यं कु} इ]यथnः – maam namaskuru – namah  
+
+means namana or prostrating. Prostrate before ME with complete obedience with great love.
+
+एवं वतnमानो मामेवैLयसि, - Performing thus, you will attain ME only.  
+एतत् स]यं ते ‡तिजाने - तव ‡ति„ां करोमि; - This is the truth and my solemn promise to you.  
+न उप¼छpदनमाŸम् – Not just to lure you promising something attractive.  
+यतः ]वं ि‡यः असि मे – Because you are very dear to ME.  
+'ि‡यो हि „ानिनोऽ]यथnमहं स च मम ि‡यः' (7-17) इति पूवnम् एव उ•म् – Was it not told earlier itself as ‘I am  
+
+most dear to a Jnaani and he is also most dear to ME’.
+
+य†य मयि अतिमाŸा ‡ीतिः वतnते, मम अपि ति†मन् अतिमाŸा ‡ीतिः भवति इति – In whom there is great love  
+
+towards ME, I also have great love towards him.
+
+तिÔयोगम् असहमानः अहं तं मां ‡ापयामि – and due to that not being able to bear separation from him,  
+
+I will make him attain ME.
+
+अतः स]यम् एव ‡ति„ातं मामेवैLयसि इति – Hence a true solemn promise was made by ME that you  
+
+will attain ME only.
+
+Page 47 of 91
+
+[[P48]] वेदाpतेषु – By quoting shruti pramanas it is proved here that what is taught by this sloka मpमना भव  
+is a direct means to Moksha अ•वहितफलसाधन and that is the most secret teaching गु«तम and is  
+the अिØग – the main means.  
+वेदाहमेतम् – This mantra from Purushasukta indicates that other Upanishats are also declaring  
+
+the same.
+
+नाpय: पpथा: - Indicates there is no other means to attain HIM. Since Vasudeva has been  
+established as Purushottama is अतोऽि†म लोके वेद च ‡थित: पु}षो§म: (15-18), here the vidhi मpमनाभव  
+is to indicate that one should do upaasana of that महापु}ष.  
+If it is argued that only वेदन is told here and not भि•, Bhashya makes it clear that  
+वेदनUयानोपासनाgदशqदवा¼यम्. The word आgद includes भि•, सेवा and others. वेदन and उपासन are  
+used in the same prakaranas at beginning and end or vice versa which shows वेदन is उपासन  
+only. This is well established in शारीरकभाLयs. And shruti itself says P•: Dोत•ो मpत•ो  
+निgदUयासित•: (बृ. 4-4-5) and the same darshana and others are reiterated as आ]मनो वा अरे दशnनेन  
+Dवणेन म]या वि„ानेन (बृ. 4-4-5) where in the word निgदUयासन is replaced by वि„ानेन.  
+वेदनUयानोपासनाgदशqदवा¼यम् दशnनसमानाकारं †मृतिसpतान‘पम् - What is ordained in vakyas such as  
+ति†मन् दृPे परावरे (मु. 2-2-9), निचाóय तं मृ]युमुखात् ‡मु¼यते (कठ. 3-15), P•: (बृ. 4-4-5) and †वÝधीग·यम्  
+(मनु. 12-122) etc. is nothing but दशnनसमानाकार achieved thru ûुवानु†मृति.  
+†मृतिसpतानम् – means चि§ैकाüयम्. By this तैलधारावदविि¼छ•]व is also indicated.  
+अ]यथnि‡यम् इह – The word इह means अ•वहित-मोiोपाय-उपदेशदशायाम् - in this state of teaching the  
+
+direct means to moksha.
+
+विधीयते – Though this is ordained in वेदाpतs, as Arjuna was not aware, it is ordained here as  
+मpमना भव.  
+अ]यथnमि]‡य: - He for whom I am most dear, is most dear to ME. As told ि‡यो हि „ानिनोऽ]यथnम् (7-  
+
+17).
+
+म•ाजी – तŸापि मÊ• इ]यनुष¨यते – Both म•ाजी and मां नम†कु} are part of अिØग only is indicated by  
+तŸापि. The word यज is not about Yagas such as ¨योतिPोम and others is indicated by the  
+explanation यजनं पूजनम् in bhashya.  
+
+Page 48 of 91
+
+[[P49]] आराधनं हि पYरपूणnशेषवृि§ः – Because all these are to be performed with great bhakti, what is  
+ordained in bhagavat shastra and others as सारतम is told as आराधनं हि पYरपूणnशेषवृि§ः.  
+नमो नमनम् – Since the word is not mere ‡णिपात – prostration but denotes three kinds of namana  
+
+– with mind, body and speech. As that also is done with devotion (bhakti), it is explained as
+
+अतिमाŸ‡Äवीभाव – with the thought that self and everything belonging to Self is Bhagavan’s and  
+
+meant for Bhagavan only.
+
+स]यम् – This qualifies ‡ति„ा and not the words expressed solemnly. Bhagavan said, •ौ:पतेत्  
+पृथिवी शीयÎत् हिमवान् शकली भवेत् । शुLयेत् तोयनिधि: कृLणे न मे मोघं वचो भवेत्’, ‘िÔ:शरं नाभिसpध§े िÔ:†थापयति  
+नािDतान् । िÔदnदाति न चाÍथnÁय: रामो िÔनाnभिभाषते’ and so on. And so explained as न उप¼छpदन माŸम्. It  
+
+is not like offering some sweets etc. to attract children but it is a true vow that I am taking Bhagavan says.
+
+य†य मयि अतिमाŸा ‡ीतिः वतnते, मम अपि ति†मन् अतिमाŸा ‡ीतिः भवति इति – In order to remove doubts  
+
+that it is not possible, Bhagavan gives what is normally seen in the world – that we love dearly those who love us dearly.
+
+Do not doubt that this is just to generate some interest in you because you are most dear to ME.
+</details>

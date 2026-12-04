@@ -86,3 +86,182 @@ Moreover
 
 ‘The Great-carredfootnote{The Great-carred, thy equals,} will think thee retired from the battle-field from fear. Having been before honored by them, thou shalt then be slighted.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P23]] Sloka 35
+
+बन्धुस्नेहात्  
+कारुण्याच्च  
+युद्धात्  
+निवृत्तस्य  
+शूरस्य  
+मम  
+अकीर्तिः  
+कथम्  
+आगमिष्यति  
+इतिअत्राह  
+
+–
+
+Thus, the धर्माधर्मभ्रम – wrong understanding or confusion with respect what  
+is dharma and what is adharma was eliminated. Now the अस्थानस्नेह is  
+removed by the sloka भयाद्…  
+
+If Arjuna is thinking that ‘It is well known that I am a brave one and
+
+being so, if I turn away from war out of बन्धुस्नेह – bond of love with the  
+relatives and also out of compassion, how can I get अकीर्ति ? I should  
+get कीर्ति only. This doubt of Arjuna is answered here:  
+भयाद्रणादुपरतं  
+मंस्यन्ते  
+(मन्यन्ते  
+) त्वां  
+महारथा  
+: ।  
+येषां  
+च त्वं  
+बहुमतो  
+भूत्वा  
+यास्यसि  
+लाघवम्  
+॥ 35 ॥  
+महारथा: Mahaarathis त्वां भयात् रणात् उपरतं मन्यन्ते – will think that you have  
+turned back from waging the war being scared of fighting येषां त्वं बहुमत:  
+भूत्वा For whom you were very highly respected one लाघवं यास्यसि for them you  
+
+will become a nobody, neglected one.
+
+येषां  
+कर्णदुर्योधनादीनां  
+महारथानाम्  
+इतः  
+पूव  
+पूर्वं  
+त्वं  
+शूरो  
+वैरी  
+इति  
+बहुमतो  
+भूत्वा  
+इदानीं  
+युद्धे  
+समुपस्थिते  
+निवृत्तव्य  
+ापारतया  
+लाघवं  
+सुग्रहतां  
+यास्यसि।  
+तेतेतेते महारथाः  
+त्वां  
+भयाद्  
+युद्धाद्  
+उपरतं  
+मंस्यन्ते  
+। शूराणां  
+हि  
+वैरिणां  
+शत्रुभयाद्  
+ऋते  
+बन्धुस्नेहादिना  
+युद्धाद्  
+उपरतिः  
+न उपपद्यते  
+।  
+येषां  
+कर्णदुर्योधनादीनां  
+महारथानाम्  
+– What is told in mula as येषां indicating ‘being  
+
+well known’ is commented upon as karna, duryodhana and others. By
+
+this, the huge अपकारs which they did is being reminded. Even though  
+
+Bhishma and others might know the truth that you are turning away out of compassion and love of relatives, even then Karna and others would
+
+not think so is the भाव. They will definitely think you got scared and  
+
+ran away.
+
+इतः  
+पूव  
+पूर्वं  
+त्वं  
+शूरो  
+वैरी  
+इति  
+बहुमतो  
+भूत्वा  
+
+- – Before this, meaning that in future it would
+
+not be so. Hence it is clearly told as इत: पूर्वम्. Till now they were  
+thinking you were a प्रबलशत्रु and you are a valiant one and so had lot of  
+
+respect for you. Such of them who had lot of respect for you thinking you were a very great brave warrior will think low of you. You were greatly respected due to great number of qualities that you have. Even
+
+before if you had been without enmity and bravery, महारथाs would not  
+
+Page 23 of 57 [[P24]] have taken you into account at all. But it is not so. You were treated
+
+with great respect by those महारथs as a शूर and वैरि.  
+इदानीं  
+युद्धे  
+समुपस्थिते  
+निवृत्तव्य  
+ापारतया  
+लाघवं  
+सुग्रहतां  
+यास्यसि  
+। तेतेतेते महारथाः  
+त्वां  
+भयाद्  
+युद्धाद्  
+उपरतं  
+मंस्यन्ते  
+। –  
+
+Now that the war has already started, if you do not engage in war, you will be treated as a nobody by them. And, who will think bad of you – maharathas – such as karna and others. If an ordinary person who does not know Arjuna’s valour thinks ill of him, that itself is bad but if maharatha’s who know his valour think ill of him it is worse. They
+
+were thinking that Arjuna is अतुलपराक्रमि, महारथ and so on and now they  
+
+will think ill of you, they will think you are a coward and after the war has started if you turn away, they will think you got scared and ran away. They will come and ill treat you later. They will think very low of you.
+
+Brave persons do not leave a war a turn back even if they have to face relatives etc because there is no such thing as relatives etc in a war. All are shatrus. Only reason for turning back can be out of fear. They say in kannada, ‘danDinalli sodaramaavane?’.
+
+You are a brave person – शूर and also had वैर towards them – enmity – if  
+
+you had been brave but did not have any enmity or you had enmity but were not brave, in either case you could have turned back but you are
+
+both शूर and have वैर towards them. So you cannot turn back. They will  
+
+not give any importance to you, they will simply neglect you.
+
+शूराणां  
+हि  
+वैरिणां  
+शत्रुभयाद्  
+ऋते  
+बन्धुस्नेहादिना  
+युद्धाद्  
+उपरतिः  
+न उपपद्यते  
+
+– For the Brave ones, turning away from a war does not befit them except due to fear of
+
+enemies. Brave ones never turn back due to बन्धुस्नेह etc and if at all they  
+
+turn back it is only out of fear of the enemies.
+
+Further,
+
+ककिंकिंकिं च –  
+
+Thus, Krishna is telling Arjuna to remember all the bad things that Duryodhana and others did to him earlier and also telling him to keep
+
+in mind the लाघव that he will attain in future (how he will be  
+
+illtreated by them as being cheap or lowly) and further is reminding
+
+him of more अपकारs that would come due to अस्थानस्नेहकारुण्य -
+</details>

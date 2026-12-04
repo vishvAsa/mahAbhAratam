@@ -121,3 +121,230 @@ Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now conclud
 
 'Unto friend and foe, equal; likewise to glory and shame; to heat and cold, pleasure and pain, equal; from attachment, exempt;'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P37]] Sloka 12.18, 12.19
+
+समः  
+समः शत्रौ  
+शत्रौ  
+शत्रौ च मित्रे  
+मित्रे  
+मित्रे च तथा  
+तथा  
+तथा मानापमानयोः  
+मानापमानयोः  
+मानापमानयोः ।  
+शीतोष्णसुखदुःखेषु  
+शीतोष्णसुखदुःखेषु समः  
+समः  
+समः सङ्गविवर्जितः  
+सङ्गविवर्जितः  
+सङ्गविवर्जितः ।।।।।।।। 18 ॥  
+18 ॥  
+तुल्यनिन्दास्तुतिर्मौनी  
+तुल्यनिन्दास्तुतिर्मौनी सन्तुष्टो  
+सन्तुष्टो  
+सन्तुष्टो येन  
+येन  
+येन केनचित्  
+केनचित्  
+केनचित् ।  
+अनिकेतः  
+अनिकेतः स्थिरमतिर्भक्तिमान्मे  
+स्थिरमतिर्भक्तिमान्मे  
+स्थिरमतिर्भक्तिमान्मे प्रियो  
+प्रियो  
+प्रियो नरः  
+नरः  
+नरः ।।।।।।।। 19 ॥  
+19 ॥  
+शत्रौ च मित्रे च सम: Being equally disposed towards a friend and a foe तथा मानापमानयो: सम: and in  
+the same way treating honour and dishhonour equally सङ्गवर्जित: not attached to anything  
+तुल्यनिन्दास्तुति: viewing praise and abuse equally मौनी keeping quiet by not praising or abusing  
+anyone सन्तुष्टो येन केनचित् being satisfied with whatever is obtained अनिकेत: not interested in  
+house and others स्थिरमति: believing that the Self is eternal भक्तिमान् नर: मे प्रिय: such a  
+
+Karmanishtha who has bhakti is dear to ME.
+
+'अद्वेष्टा  
+अद्वेष्टा  
+अद्वेष्टा सर्वभूतानाम्  
+सर्वभूतानाम्  
+सर्वभूतानाम्' (12  
+
+' (12 ' (12-13)
+
+13)
+
+13) इत्यादिना  
+इत्यादिना  
+इत्यादिना शत्रुमित्रादिषु  
+शत्रुमित्रादिषु  
+शत्रुमित्रादिषु द्वेषादिरहितत्वम्  
+द्वेषादिरहितत्वम्  
+द्वेषादिरहितत्वम् उक्तम्  
+उक्तम्  
+उक्तम् । अत्रअत्रअत्रअत्र तेषु  
+तेषु  
+तेषु सन्निहितेषु  
+सन्निहितेषु  
+सन्निहितेषु अपि  
+अपि  
+अपि समचित्तत्वम्  
+समचित्तत्वम्  
+ततः  
+ततः अपि  
+अपि  
+अपि अतिरिक्तो  
+अतिरिक्तो  
+अतिरिक्तो विशेष  
+विशेष  
+विशेष उच्यते  
+उच्यते  
+उच्यते । आत्मनि  
+आत्मनि  
+आत्मनि स्थिरमतित्वेन  
+स्थिरमतित्वेन  
+स्थिरमतित्वेन निकेतनादिषु  
+निकेतनादिषु  
+निकेतनादिषु असक्त  
+असक्त  
+असक्त इति  
+इति  
+इति अनिकेतः  
+अनिकेतः  
+अनिकेतः, , , , तत  
+तत  
+तत एव  
+एव  
+मानापमानादिषु  
+मानापमानादिषु अपि  
+अपि  
+अपि समः  
+समः  
+समः । य एवंभूतो  
+एवंभूतो  
+एवंभूतो भक्तिमान्  
+भक्तिमान्  
+भक्तिमान्, स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः ।  
+'अद्वेष्टा  
+अद्वेष्टा  
+अद्वेष्टा सर्वभूतानाम्  
+सर्वभूतानाम्  
+सर्वभूतानाम्' (12  
+
+' (12 ' (12-13)
+
+13)
+
+13) इत्यादिना  
+इत्यादिना  
+इत्यादिना शत्रुमित्रादिषु  
+शत्रुमित्रादिषु  
+शत्रुमित्रादिषु द्वेषादिरहितत्वम्  
+द्वेषादिरहितत्वम्  
+द्वेषादिरहितत्वम् उक्तम्  
+उक्तम्  
+उक्तम् – It was told previously as ‘  
+
+It was told previously as ‘ It was told previously as ‘one one who does not have hatred towards any being’
+
+who does not have hatred towards any being’ (12 (12 (12-13) about not having hatred towards a friend 13) about not having hatred towards a friend or a foe in general.
+
+अत्रअत्रअत्रअत्र तेषु  
+तेषु  
+तेषु सन्निहितेषु  
+सन्निहितेषु  
+सन्निहितेषु अपि  
+अपि  
+अपि समचित्तत्वम्  
+समचित्तत्वम्  
+समचित्तत्वम् ततः  
+ततः  
+ततः अपि  
+अपि  
+अपि अतिरिक्तो  
+अतिरिक्तो  
+अतिरिक्तो विशेष  
+विशेष  
+विशेष उच्यते  
+उच्यते  
+उच्यते – Here what is told is about having  
+
+Here what is told is about having equanimity of mind even when someone is actually confronting a firend or a foe. equanimity of mind even when someone is actually confronting a firend or a foe. So this adds to So this adds to what was told earlier.
+
+Page 37 of 40
+
+[[P38]] आत्मनि  
+आत्मनि स्थिरमतित्वेन  
+स्थिरमतित्वेन  
+स्थिरमतित्वेन निकेतनादिषु  
+निकेतनादिषु  
+निकेतनादिषु असक्त  
+असक्त  
+असक्त इति  
+इति  
+इति अनिकेतः  
+अनिकेतः  
+अनिकेतः, , , , तत  
+तत  
+तत एव  
+एव  
+एव मानापमानादिषु  
+मानापमानादिषु  
+मानापमानादिषु अपि  
+अपि  
+अपि समः  
+समः  
+समः – He is called  
+
+He is called
+
+अनिकेत  
+अनिकेत because he is not interested in house and such things due to his frm understanding that  
+
+because he is not interested in house and such things due to his frm understanding that the Self the Self exists for ever exists for ever exists for ever unlike house and such things unlike house and such things unlike house and such things. And for that reason only he treats honour And for that reason only he treats honour and dishonor equally.
+
+य एवंभूतो  
+एवंभूतो  
+एवंभूतो भक्तिमान्  
+भक्तिमान्  
+भक्तिमान्, , , , स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः – A devotee who is such is dear to ME Krishna says.  
+
+A devotee who is such is dear to ME Krishna says.
+
+In these two slokas, several kinds of equanimity of mind are told with proper reasoning.
+
+Because the aspect of honour and dishonor is mentioned here which are सन्निहित – means  
+
+nearby or at hand. Compared to something that is far or unseen what is at hand is different. That is why Bhashyakarar explains the aspect of friend and foe told here as pertaining to that which is being actually faced. And when one faces such situations, it can cause lot of
+
+disturbance. That’s when a Karmanishtha has to be steady and have समचित्तत्व.  
+समचित्तत्वम्, ततोप्यतिरिक्तम् – Maintaining equanimity of mind while confronting a friend or foe is  
+more special and told as अतिरिक्तविशेष.  
+तुल्यनिन्दास्तुति: - निन्दा or abuse leads to anger and स्तुति leads to love. Since a karmanishtha does  
+
+not have both, ninda and stuti would not give any fruit for him and that way they are equal.
+
+मौनी – Here मनन is not intended because that is already told as स्थिरमति:. It is also not about  
+
+keeping quiet because chanting the holy names of Bhagavan is ordained. So it is keeping quiet when he is subjected to praise or abuse. It is commonly seen that one who praises others is praised and one who abuses is abused. A karmanishtha keeps quiet in both cases and he is
+
+also सन्तुष्टो येन केनचित् – so he is मौनि. If he is not satisfied with whatever he gets, in order to  
+
+obtain such things he may praise someone or abuse someone etc. So another reason why he is mauni is explained thus by Swamy Deshika.
+
+अनिकेत: - This does not prohibit a Gruhastha from having a house etc. because they would be  
+
+helpful for practicing yoga etc. What is prohibited here is attachment to such things. That is told
+
+in bhashya as असक्त:.  
+
+Page 38 of 40
+</details>

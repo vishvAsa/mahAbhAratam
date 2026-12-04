@@ -132,3 +132,187 @@ the devotee who is like this is dear to Me.
 
 ‘Desireless, pure, proficient, unconcerned, unafflicted, surceasing from all undertakings,—that Bhakta is dear to Me.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P34]] Sloka 12.16
+
+अनपेक्षः  
+अनपेक्षः शुचिर्दक्ष  
+शुचिर्दक्ष  
+शुचिर्दक्ष उदासीनो  
+उदासीनो  
+उदासीनो गतव्य  
+थः  
+गतव्य  
+थः ।  
+सर्वारम्भपरित्यागी  
+सर्वारम्भपरित्यागी यो  
+यो  
+यो मद्भक्तः  
+मद्भक्तः  
+मद्भक्तः स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः ।।।।।।।। 16 ॥  
+16 ॥  
+अनपेक्ष: One who has not interest in anything other than the Atman शुचि: who is pure, दक्ष: capable  
+of performing shastriya karmas उदासीन: disinterested in other aspects गतव्य  
+थ: free from agony  
+with difficulties faced while performing shastriya karmas सर्वारम्भपरित्यागी does not engage in acts  
+other than those told in shastra य: मद्भक्त: स: मे प्रिय: such a devotee of mine is dear to ME.  
+अनपे  
+अनपेक्षः  
+क्षः  
+क्षः - आत्मव्य  
+तिरिक्ते  
+आत्मव्य  
+तिरिक्ते कृत्स्ने  
+कृत्स्ने  
+कृत्स्ने वस्तुनि  
+वस्तुनि  
+वस्तुनि अनपेक्षः  
+अनपेक्षः  
+अनपेक्षः, , , , शुचिः  
+शुचिः  
+शुचिः - शास्त्रविहितद्रव्य  
+वर्धितकायः  
+शास्त्रविहितद्रव्य  
+वर्धितकायः, , , , दक्षः  
+दक्षः  
+दक्षः - शास्त्रीयक्रियोपादानसमर्थः  
+शास्त्रीयक्रियोपादानसमर्थः  
+अन्यत्र  
+अन्यत्र उदासीनः  
+उदासीनः  
+उदासीनः, , , , गतव्य  
+थः  
+गतव्य  
+थः - शास्त्रीयक्रियानिर्वृत्तौ  
+शास्त्रीयक्रियानिर्वृत्तौ  
+शास्त्रीयक्रियानिर्वृत्तौ अवर्जनीय  
+अवर्जनीय  
+अवर्जनीय शीतोष्ण  
+शीतोष्ण  
+शीतोष्ण-परुषस्पर्शादिदुःखेषु  
+परुषस्पर्शादिदुःखेषु  
+परुषस्पर्शादिदुःखेषु व्य  
+थारहितःव्य  
+थारहितः, , , ,  
+सर्वारम्भपरित्यागी  
+सर्वारम्भपरित्यागी - शास्त्रीयव्य  
+तिरिक्त  
+शास्त्रीयव्य  
+तिरिक्त-सर्वकर्मारम्भपरित्यागी  
+सर्वकर्मारम्भपरित्यागी  
+सर्वकर्मारम्भपरित्यागी, , , , य एवंभूतो  
+एवंभूतो  
+एवंभूतो मद्भक्तः  
+मद्भक्तः  
+मद्भक्तः स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः ।  
+
+Page 34 of 40
+
+[[P35]] अनपेक्षः  
+अनपेक्षः - आत्मव्य  
+तिरिक्ते  
+आत्मव्य  
+तिरिक्ते कृत्स्ने  
+कृत्स्ने  
+कृत्स्ने वस्तुनि  
+वस्तुनि  
+वस्तुनि अनपेक्षः  
+अनपेक्षः  
+अनपेक्षः, - Not having any desire or interest in any object other  
+
+Not having any desire or interest in any object other than the Atman,
+
+शुचिः  
+शुचिः  
+शुचिः - शास्त्रविहितद्रव्य  
+वर्धितकायः  
+शास्त्रविहितद्रव्य  
+वर्धितकायः, , , , - maintaining  
+
+maintaining maintaining his body only with things prescribed in the shastras, his body only with things prescribed in the shastras,
+
+दक्षः  
+दक्षः - शास्त्रीयक्रियोपादानसमर्थः  
+शास्त्रीयक्रियोपादानसमर्थः  
+शास्त्रीयक्रियोपादानसमर्थः अन्यत्र  
+अन्यत्र  
+अन्यत्र उदासीनः  
+उदासीनः  
+उदासीनः, , , , - capable of executing karmas ordained by the  
+
+capable of executing karmas ordained by the shastras and shastras and indifferent to indifferent to indifferent to others others others not enjoined by the shastras not enjoined by the shastras not enjoined by the shastras,
+
+गतव्य  
+थः  
+थः - शास्त्रीयक्रियानिर्वृत्तौ  
+शास्त्रीयक्रियानिर्वृत्तौ  
+शास्त्रीयक्रियानिर्वृत्तौ अवर्जनीय  
+अवर्जनीय  
+अवर्जनीय शीतोष्ण  
+शीतोष्ण  
+शीतोष्ण-परुषस्पर्शादिदुःखेषु  
+परुषस्पर्शादिदुःखेषु  
+परुषस्पर्शादिदुःखेषु व्य  
+थारहितःव्य  
+थारहितः, , , , - does not feel pained by  
+
+does not feel pained by the agony caused due to heat, cold, contact with harsh objects etc which are unavoidable while performing karmas ordained by the shastras.
+
+सर्वारम्भपरित्यागी  
+सर्वारम्भपरित्यागी - शास्त्रीयव्य  
+तिरिक्त  
+शास्त्रीयव्य  
+तिरिक्त-सर्वकर्मारम्भपरित्यागी  
+सर्वकर्मारम्भपरित्यागी  
+सर्वकर्मारम्भपरित्यागी, , , , - has renounced all karmas and does not  
+
+has renounced all karmas and does not even start anything other than those prescribed in the shastras
+
+य एवंभूतो  
+एवंभूतो  
+एवंभूतो मद्भक्तः  
+मद्भक्तः  
+मद्भक्तः स मेमेमेमे प्रियः  
+प्रियः  
+प्रियः – a devotee who is such is dear to ME.  
+
+a devotee who is such is dear to ME.
+
+Such a निष्काम कर्मनिष्ठ – one who is steadfast in performance of karmas without any desire in  
+
+fruits, desires to attain only Atman and so is very careful with respect to everything prescribed in the shastras and renounces everything not enjoined by the shastras.
+
+शुचि: - This is the result of karmanishthaa. So it cannot be ordained. So what is responsible for  
+
+attaining such fruit is mentioned here. That is using onlyl things allowed by the shastra to
+
+maintain the body. That would lead to purity. Among sadhana saptakas mentioned विवेक, विमोक,  
+अभ्यास, क्रिया, कल्याण, अनवसाद and अनुद्धर्ष, the first one विवेक is explained as आहारशुद्धि – अदुष्टादन्नात्  
+कायशुद्धि:. शुचि: is also like that. It is also said आहारशुद्धौ सत्वशुद्धि:, सत्वशुद्धौ ध्रुवा स्मृति:, etc., अन्नमयं हि  
+सोम्य मन: and so on.  
+दक्ष: - Capability is needed only in respect of शास्त्रीयकर्मs and capability with respect to everything  
+
+else is of no use for a karmanishtha. Such a one should be disinterested or indifferent to what is not prescribed and what is prohibited.
+
+सर्वारम्भपरित्यागी - शास्त्रीयव्य  
+तिरिक्त-सर्वकर्मारम्भपरित्यागी – Since he is interested in Yogarambha, what  
+is given up is everything other than that prescribed in the shastra - शास्त्रीयव्य  
+तिरिक्तसर्वकर्मs. This is  
+
+Page 35 of 40
+
+[[P36]] different from औदासीन्य because this is about not beginning karmas which may be done willingly.  
+
+Or it may mean indifference of the form of not putting any effort towards them. The karmas are
+
+those done with वाक् and काय – speech and body.  
+And what is important is य एवंभूतो मद्भक्त: - all these should be qualified by bhakti in order to get  
+
+Bhagavan’s grace.
+</details>

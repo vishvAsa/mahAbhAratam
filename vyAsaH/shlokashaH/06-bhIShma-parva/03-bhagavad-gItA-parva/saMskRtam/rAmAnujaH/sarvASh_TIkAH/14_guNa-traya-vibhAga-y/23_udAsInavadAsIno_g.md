@@ -81,3 +81,175 @@ and so
 
 'Sitting unconcerned, whoso is by qualities not ruffled, whoso calmly reflects: "the qualities revolve," is not disturbed.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P43]] Sloka 14.23
+
+उदासीनवदासीनो  
+उदासीनवदासीनो गुणैर्यो  
+गुणैर्यो  
+गुणैर्यो न विचाल्यते  
+विचाल्यते  
+विचाल्यते ।  
+गुणा  
+गुणा वर्तन्त  
+वर्तन्त  
+वर्तन्त इत्येव  
+इत्येव  
+इत्येव योऽवतिष्ठति  
+योऽवतिष्ठति  
+योऽवतिष्ठति नेङ्गते  
+नेङ्गते  
+नेङ्गते ।।।।।।।। 23 ॥  
+23 ॥  
+उदासीनवत् आसीन: Being present as though unconcerned, गुणै: from the effects of the qualities  
+satva and others, य: न विचाल्यते one who stays firm unaffected in mind, गुणा: वर्तन्ते इत्येव य:  
+अवतिष्ठति one who stays knowing well that only qualities of satva and others are exhibiting their  
+nature, नेङ्गते – one who does not come under the sway of satva and other qualities is said to be  
+गुणातीत – one who has transcended satva and other qualities of matter.  
+उदासीनवद्  
+उदासीनवद् आसीनः  
+आसीनः  
+आसीनः - गुणव्य  
+तिरिक्तात्मावलोकनतृप्त्या  
+गुणव्य  
+तिरिक्तात्मावलोकनतृप्त्या अन्यत्र  
+अन्यत्र  
+अन्यत्र उदासीन  
+उदासीन  
+उदासीनवद्  
+वद्  
+वद् आसीनः  
+आसीनः  
+आसीनः, गुणैः  
+गुणैः  
+गुणैः द्वेषाकाᮗक्षाद्वारेण  
+द्वेषाकाᮗक्षाद्वारेण  
+द्वेषाकाᮗक्षाद्वारेण यो  
+यो  
+यो न  
+विचाल्यते  
+विचाल्यते; गुणाः  
+गुणाः  
+गुणाः स्वेषुस्  
+वेषुस्  
+वेषु कार्येषु  
+कार्येषु  
+कार्येषु प्रकाशादिषु  
+प्रकाशादिषु  
+प्रकाशादिषु वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते इति  
+इति  
+इति अनुसंधाय  
+अनुसंधाय  
+अनुसंधाय यः  
+यः  
+यः तूष्णीम्  
+तूष्णीम्  
+तूष्णीम् अवतिष्ठते  
+अवतिष्ठते  
+अवतिष्ठते । नेङ्गते  
+नेङ्गते  
+नेङ्गते - न गुणकार्यानुगुणं  
+गुणकार्यानुगुणं  
+गुणकार्यानुगुणं चेष्टते  
+चेष्टते  
+।  
+उदासीनवद्  
+उदासीनवद् आसीनः  
+आसीनः  
+आसीनः - गुणव्य  
+तिरिक्तात्मावलोकनतृप्त्या  
+गुणव्य  
+तिरिक्तात्मावलोकनतृप्त्या अन्यत्र  
+अन्यत्र  
+अन्यत्र उदासीनवद्  
+उदासीनवद्  
+उदासीनवद् आसीनः  
+आसीनः  
+आसीनः, - Becau  
+
+Becau Because of being satisfied se of being satisfied with only the experiencing of the Self, which is different from the Gunas, staying unconcerned with respect to everything else,
+
+गुणैः  
+गुणैः द्वेषाकाᮗक्षाद्वारेण  
+द्वेषाकाᮗक्षाद्वारेण  
+द्वेषाकाᮗक्षाद्वारेण यो  
+यो  
+यो न विचाल्यते  
+विचाल्यते  
+विचाल्यते; - in the same way, does not get mentally disturbed by satva  
+
+in the same way, does not get mentally disturbed by satva and other gunas through hatred or liking towards everything else (other than Atman), Page 43 of 53
+
+[[P44]] गुणाः  
+गुणाः स्वेषुस्  
+वेषुस्  
+वेषु कार्येषु  
+कार्येषु  
+कार्येषु प्रकाशादिषु  
+प्रकाशादिषु  
+प्रकाशादिषु वर्तन्ते  
+वर्तन्ते  
+वर्तन्ते इति  
+इति  
+इति अनुसंधाय  
+अनुसंधाय  
+अनुसंधाय यः  
+यः  
+यः तूष्णीम्  
+तूष्णीम्  
+तूष्णीम् अवतिष्ठते  
+अवतिष्ठते  
+अवतिष्ठते – contemplating on the aspect that  
+
+contemplating on the aspect that satva and other qualities are present in their respective satva and other qualities are present in their respective effects effects
+
+effects प्रकाश  
+प्रकाश  
+प्रकाश, , , , प्रवृत्ति  
+प्रवृत्ति  
+प्रवृत्ति and  
+
+and
+
+and मोह  
+मोह  
+मोह, he stays  
+
+, he stays quiet,
+
+नेङ्गते  
+नेङ्गते - न गुणकार्यानुगुणं  
+गुणकार्यानुगुणं  
+गुणकार्यानुगुणं चेष्टते  
+चेष्टते  
+चेष्टते – means does not act in accordance with the effects of Gunas, such a  
+
+means does not act in accordance with the effects of Gunas, such a one is said to be a
+
+one is said to be a गुणातीत  
+गुणातीत  
+गुणातीत – one who has crossed over the gunas.  
+
+one who has crossed over the gunas.
+
+While being embodied and when the wealth of means for desired and undesired objects exists, how can one be undisturbed in mind? This question is answered here. Staying unconcerned in respect of everything other than the experience of the Self becomes the cause of getting rid of hatred or longing in the effects of Gunas.
+
+न विचाल्यते – He does not put effort towards external objects through the effects of gunas.  
+गुणा वर्तन्ते इत्येव – This has the same meaning as what was told earlier as गुणा गुणेषु वर्तन्ते (3-28)  
+and that is explained in bhashya as गुणाः स्वेषु कार्येषु प्रकाशादिषु वर्तन्ते. And that is indicated as the  
+
+reason for being undisturbed. And adopting it is through contemplation and that is told as
+
+अनुसन्धाय.  
+The meaning of एव in sloka is explained as तूष्णीम्. Being very sure, he simply keeps quiet  
+
+thinking ‘what do I have to do if satva and others are simply doing their work’ he does not engage in acts reflecting the effects of gunas such as hatred or longing etc.
+
+अवतिष्ठति – The word is actually आत्मनेपद and should be अवतिष्ठते but it is आर्षप्रयोग so as not to  
+
+break the chandas. In bhashya it is atmanepadi.
+</details>

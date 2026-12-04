@@ -67,3 +67,34 @@ title = "10 असक्तिरनभिष्वङ्गः"
 
 'Exclusive love to Me in Unerring devotion; resort to sequestered spots; tastelessness for men's society'.footnote{Cp. Bh: Gī: XIV-26, VI-10, XVIII-52.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P56]] Sloka 13.10
+
+मयि चानzययोगेन भिhर°भिचा…रणी ।  
+विविhदेशसेविnवमरतिजRनसंस}द ।। 10 ॥  
+मयि च In ME, who is the sole cause of all, अनzययोगेन not having any other benefit in mind  
+अ°भिचा…रणी भिh: intense love without the scent of other benefits or other deities विविhदेश सेविnवं  
+residing in places where there is no one जनसंस}द अरति: and not liking crowds.  
+मयि - सव§•रे च ऐकाznययोगेन िTथरा भिhः । जनव¬जRतदेशवासिnवं । जनसंस}द च अ]ीतिः ।  
+
+Page 56 of 112
+
+[[P57]] मयि means in ME who is सव§•र, having steady devotion with the yoga of the nature of  
+
+attachment towards only sarveshvara. Unwavering devotion; residing in places where there are no people, not having liking to crowds of people.
+
+मयि – Bhashyakarar says सव§•रे to indicate the reason why such unwavering devotion should be  
+only towards Bhagavan and not towards anyone else. अनzययोगेन means not being associated  
+with देवताzतरs. One should reject taking refuge in devatantaras completely. Only then TथैयR would  
+
+be possible.
+
+विविhदेशसेविnवम् – This is needed to get rid of all obstacles to achieving समाधि. In Mahabharata it  
+is said – अहे…रव गणा¾ीत: (भा.मो.241-3). It is said in Mokshadharma – नैतादृशं _ा`णTय अिTत विxं यथा  
+एकता समता सnयता च.  
+अरति: जनसंस}द – Here what is meant by जन here is सnवोxरेतर: because it is said that one should  
+
+desire to be in the company of devotees. Bhaagavata sanga is very essential and that is not what is told here.
+</details>

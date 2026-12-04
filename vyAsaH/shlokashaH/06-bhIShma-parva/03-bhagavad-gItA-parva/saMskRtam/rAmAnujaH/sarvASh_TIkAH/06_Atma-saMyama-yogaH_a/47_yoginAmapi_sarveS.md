@@ -308,3 +308,665 @@ The idea is that I, who by Myself alone see all things directly as they are, loo
 
 'Even more beyond the yogīs and of all, is he said to be the most superior who, in faith, and with his inmost manas immersed in Me, worshippeth Me.'footnote{See Proem to Lect. III; this verse is introductory to the 2nd Division of Bhagavad-gīta, the Bhakti-yoga, Lectures (VI to XII). See Proem to Lect: XII and XII-2.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P72]] Sloka 47
+
+तद्  
+तद् एवं  
+एवं  
+एवं परविद्याङ्गभूतं  
+परविद्याङ्गभूतं  
+परविद्याङ्गभूतं प्रजापतिवाक्योदितं  
+प्रजापतिवाक्योदितं  
+प्रजापतिवाक्योदितं प्रत्यगात्मदर्शनम्  
+प्रत्यगात्मदर्शनम्  
+प्रत्यगात्मदर्शनम् उक्तम्  
+उक्तम्  
+उक्तम् । अथ  
+अथ  
+अथ परविद्यां  
+परविद्यां  
+परविद्यां प्रस्तौति  
+प्रस्तौति  
+प्रस्तौति –  
+
+Thus the realization of the Individual Self which is also told through the teachings of Prajapati and which is an accessory to meditation of Paramatman was told. Next the
+
+and which is an accessory to meditation of Paramatman was told. Next the परविद्या  
+परविद्या  
+परविद्या or way of the  
+
+or way of the realization of Paramatman is going realization of Paramatman is going to be told.
+
+to be told.
+
+योगिनामपि  
+योगिनामपि सर्वेषां  
+सर्वेषां  
+सर्वेषां मद्गतेनान्तरात्मना  
+मद्गतेनान्तरात्मना  
+मद्गतेनान्तरात्मना ।  
+श्रद्धावान्भजते  
+श्रद्धावान्भजते यो  
+यो  
+यो मां  
+मां  
+मां स मेमेमेमे युक्ततमो  
+युक्ततमो  
+युक्ततमो मतः  
+मतः  
+मतः ।।।।।।।। 47 ॥  
+47 ॥  
+योगिनाम् Compared to Yogis who contemplate on the Individual Self अपि सर्वेषां and also  
+compared to all the ascetics involved in mere austerities मद्गतेनान्तरात्मना having fixed his mind in  
+ME श्रद्धावान् having an urgency to attain ME य: मां भजते one who worships me स: युक्ततमो मे मत: is  
+
+superior to all Yogis in my opinion.
+
+योगिनाम्  
+योगिनाम् इति  
+इति  
+इति पञ्चम्यर्थे  
+पञ्चम्यर्थे  
+पञ्चम्यर्थे षष्ठी  
+षष्ठी  
+षष्ठी । ‘सर्वभूतस्थम्  
+सर्वभूतस्थम्  
+सर्वभूतस्थम् आत्मानम्  
+आत्मानम्  
+आत्मानम्’ (  
+
+’ (
+
+’ (गी  
+गी  
+गी. 6  
+
+. 6 . 6-29)
+
+29)
+
+29) इत्यादिना  
+इत्यादिना  
+इत्यादिना चतुर्वि  
+चतुर्वि  
+चतुर्विधा  
+धा  
+धा योगिनः  
+योगिनः  
+योगिनः प्रतिपादिताः  
+प्रतिपादिताः  
+प्रतिपादिताः, , , , तेषु  
+तेषु  
+अनन्तर्गतत्वात्  
+अनन्तर्गतत्वात् वक्ष्यमाणस्य  
+वक्ष्यमाणस्य  
+वक्ष्यमाणस्य योगिनो  
+योगिनो  
+योगिनो न निर्धारणे  
+निर्धारणे  
+निर्धारणे षष्ठी  
+षष्ठी  
+षष्ठी संभवति  
+संभवति  
+संभवति – The word  
+
+The word
+
+The word योगिनाम्  
+योगिनाम्  
+योगिनाम् is to be taken in the  
+
+is to be taken in the sense of ablative (
+
+sense of ablative (पञ्चमी  
+पञ्चमी  
+पञ्चमी) case though it is in genitive (  
+
+) case though it is in genitive (
+
+) case though it is in genitive (षष्ठी  
+षष्ठी  
+षष्ठी) case. Four types of Yogis were told  
+
+) case. Four types of Yogis were told Page 72 of 78 [[P73]] starting with
+
+starting with सर्वभू  
+सर्वभू  
+सर्वभूतस्थमात्मानम्  
+तस्थमात्मानम्  
+तस्थमात्मानम्’ (  
+
+’ (
+
+’ (गी  
+गी  
+गी.6  
+
+.6 .6-29) and the Yogi who is going to be told now is not included 29) and the Yogi who is going to be told now is not included among them. So the Yogi about whom is told now cannot be specified as one among them. He is different from all those four types of Yogis.
+
+‘अपि  
+अपि  
+अपि सर्वेषाम्  
+सर्वेषाम्  
+सर्वेषाम्’ ’ ’ ’ इति  
+इति  
+इति सर्वशब्दनिर्दिष्टाः  
+सर्वशब्दनिर्दिष्टाः  
+सर्वशब्दनिर्दिष्टाः तपस्विप्रभृतयः  
+तपस्विप्रभृतयः  
+तपस्विप्रभृतयः, , , , तत्रतत्रतत्रतत्र अपि  
+अपि  
+अपि उक्तेन  
+उक्तेन  
+उक्तेन न्यायेन  
+न्यायेन  
+न्यायेन पञ्चम्यर्थो  
+पञ्चम्यर्थो  
+पञ्चम्यर्थो ग्रहीतव्य  
+ः  
+ग्रहीतव्य  
+ः – Ascetics and  
+
+Ascetics and others are addressed by
+
+others are addressed by सर्व  
+सर्व  
+सर्व शब्द  
+शब्द  
+शब्द here and  
+
+here and
+
+here and अपि  
+अपि  
+अपि सर्वेषाम्  
+सर्वेषाम्  
+सर्वेषाम् – meaning also from everyone else and  
+
+meaning also from everyone else and that is also to be taken in the sense of
+
+that is also to be taken in the sense of पञ्चमी  
+पञ्चमी  
+पञ्चमी विभक्ति  
+विभक्ति  
+विभक्ति. . . .  
+योगिभ्यः  
+योगिभ्यः अपि  
+अपि  
+अपि सर्वेभ्यो  
+सर्वेभ्यो  
+सर्वेभ्यो वक्ष्यमाणो  
+वक्ष्यमाणो  
+वक्ष्यमाणो योगी  
+योगी  
+योगी युक्ततमः  
+युक्ततमः  
+युक्ततमः – But now the Yogi about whom is going to be told, is  
+
+But now the Yogi about whom is going to be told, is the most exalted compared to all other Yogis.
+
+तदपेक्षया  
+तदपेक्षया अवरत्वे  
+अवरत्वे  
+अवरत्वे तपस्वि  
+तपस्वि  
+तपस्वि-प्रभृतीनां  
+प्रभृतीनां  
+प्रभृतीनां योगिनां  
+योगिनां  
+योगिनां च न कश्चि  
+द्  
+कश्चि  
+द् विशेष  
+विशेष  
+विशेष इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Compared with such a Bhagavat  
+
+Compared with such a Bhagavat Yogi, all other Yogis su Yogi, all other Yogis such as an Ascetic etc and also the four types of meditators on the ch as an Ascetic etc and also the four types of meditators on the Individual Self are all inferior and in that aspect of being inferior there is no difference among everyone else.
+
+मेर्वपेक्षया  
+मेर्वपेक्षया सर्षपाणाम्  
+सर्षपाणाम्  
+सर्षपाणाम् इव  
+इव  
+इव । यद्यपि  
+यद्यपि  
+यद्यपि सर्षपेषु  
+सर्षपेषु  
+सर्षपेषु अन्योन्यन्यूनाधिकभावो  
+अन्योन्यन्यूनाधिकभावो  
+अन्योन्यन्यूनाधिकभावो विद्यते  
+विद्यते  
+विद्यते । तथापि  
+तथापि  
+तथापि मेर्वपेक्षया  
+मेर्वपेक्षया  
+मेर्वपेक्षया अवरत्वनिर्देशः  
+अवरत्वनिर्देशः  
+अवरत्वनिर्देशः समानः  
+समानः  
+समानः –  
+
+And that is similar to the mustard seeds being inferior to the gold mountain, Meru. While there exists differences among the mustard seeds themselves in some being bigger some smaller and so on, compared to the Me and so on, compared to the Meru mountain, they are all inferior. ru mountain, they are all inferior.
+
+मत्प्रियत्वातिरेकेण  
+मत्प्रियत्वातिरेकेण अनन्यसाधारणस्वभावतया  
+अनन्यसाधारणस्वभावतया  
+अनन्यसाधारणस्वभावतया मद्गतेन  
+मद्गतेन  
+मद्गतेन अन्तरात्मना  
+अन्तरात्मना  
+अन्तरात्मना - मनसा  
+मनसा  
+मनसा (बाह्य  
+ाभ्यन्तर-सकलवृत्तिविशेषाश्रयभूतं मनो  
+हि अन्तरात्मा, अत्यर्थमत्प्रियत्वेन मया विना स्वधारणालाभात्मद्गतेन मनसा) – With a mind which is totally  
+
+With a mind which is totally imme immersed in me, he who excels in his love for me and by nature knows that there is no other rsed in me, he who excels in his love for me and by nature knows that there is no other support for him than ME, and with that being
+
+श्रद्धावान्  
+श्रद्धावान् अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन क्षणमात्र  
+क्षणमात्र  
+क्षणमात्र-विश्लेष  
+विश्लेष  
+विश्लेष-असहतया  
+असहतया  
+असहतया मत्प्राप्तिप्रवृत्तौ  
+मत्प्राप्तिप्रवृत्तौ  
+मत्प्राप्तिप्रवृत्तौ त्वरावान्  
+त्वरावान्  
+त्वरावान् – Not being able to tolerate  
+
+Not being able to tolerate sep separation from ME even for a moment due to the abundant love he has in ME and for that aration from ME even for a moment due to the abundant love he has in ME and for that reason having great urgency in making every effort to attain ME,
+
+reason having great urgency in making every effort to attain ME, यो  
+यो  
+यो मां  
+मां  
+मां भजते  
+भजते  
+भजते; ; ; ; - one who worships  
+
+one who worships ME with devotion,
+
+मां  
+मां विचित्रानन्त  
+विचित्रानन्त  
+विचित्रानन्त भोग्यभोक्तृवर्ग  
+भोग्यभोक्तृवर्ग  
+भोग्यभोक्तृवर्ग भोगोपकरण  
+भोगोपकरण  
+भोगोपकरण भोगस्थान  
+भोगस्थान  
+भोगस्थान-परिपू  
+परिपू  
+परिपूर्णर्णर्णर्ण-निखिलजगदुदय  
+निखिलजगदुदय  
+निखिलजगदुदय-विभवलयलीलम्  
+विभवलयलीलम्  
+विभवलयलीलम्, , , , - ME, who sports  
+
+ME, who sports the creation, sustenance and dissolution of this whole world complete with matter which is most Page 73 of 78 [[P74]] enjoyable, innumerable and wonderful, and the groups of experiencers enjoying this matter, the means to enjoyment means to enjoyment and places of enjoyment, and places of enjoyment,
+
+अस्पृष्टाशेषदोषानवधिकातिशय  
+अस्पृष्टाशेषदोषानवधिकातिशय-ज्ञानबलैश्वर्यवीर्यशक्तितेजःप्रभृत्यसंख्येय  
+ज्ञानबलैश्वर्यवीर्यशक्तितेजःप्रभृत्यसंख्येय  
+ज्ञानबलैश्वर्यवीर्यशक्तितेजःप्रभृत्यसंख्येय-कल्याणगुणगणनिधि  
+कल्याणगुणगणनिधि  
+कल्याणगुणगणनिधि – ME who is an  
+
+ME who is an abode to countless groups of auspicious qualities such as
+
+abode to countless groups of auspicious qualities such as ज्ञान  
+ज्ञान  
+ज्ञान, , , , बल  
+बल  
+बल, , , , ऐश्वर्य  
+ऐश्वर्य  
+ऐश्वर्य, , , , वीर्य  
+वीर्य  
+वीर्य, , , , शक्ति  
+शक्ति  
+शक्ति, , , , तेजस्  
+तेजस्  
+तेजस् etc.  
+
+etc.
+
+and untouched by any defe and untouched by any defect, ct,
+
+ct, स्  
+वाभिमतानुरूपस्  
+वाभिमतानुरूप-अचिन्त्य  
+अचिन्त्य  
+अचिन्त्य-दिव्य  
+ाद्भुत  
+दिव्य  
+ाद्भुत-नित्यनिरवद्य  
+नित्यनिरवद्य  
+नित्यनिरवद्य-निरतिशयौᲰवल्य  
+निरतिशयौᲰवल्य  
+निरतिशयौᲰवल्य-सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य सौगन्ध्य  
+सौगन्ध्य  
+सौगन्ध्य सौकुमार्य  
+सौकुमार्य  
+सौकुमार्य लावण्य  
+लावण्य  
+यौवनाद्यनन्तगुण  
+यौवनाद्यनन्तगुण-निधिदिव्य  
+रूपं  
+निधिदिव्य  
+रूपं – Having a divine auspicious form (  
+
+Having a divine auspicious form (
+
+Having a divine auspicious form (दिव्य  
+मङ्गलविग्रह  
+दिव्य  
+मङ्गलविग्रह) which is most  
+
+) which is most agreeable to HIMSELF, divine and unique and which is b agreeable to HIMSELF, divine and unique and which is beyond anyone’s grasp and most eyond anyone’s grasp and most splendrous and wonderful, eternal, blemishless, and is the treasure house to infinite attributes such as incomparable radiance, beauty, fragrance, tenderness, elegance, youth etc.
+
+वाङ्मनसापरिच्छेद्य  
+वाङ्मनसापरिच्छेद्य स्वरूपस्  
+वरूपस्  
+वरूप-स्वभावम्स्  
+वभावम्स्  
+वभावम्, , , , - Having a  
+
+Having a Having an essential nature and attributes which are impossible n essential nature and attributes which are impossible of grasp by mind and speech,
+
+अपार  
+अपार कारुण्य  
+कारुण्य  
+कारुण्य सौशील्य  
+सौशील्य  
+सौशील्य वात्सल्यौदार्य  
+वात्सल्यौदार्य  
+वात्सल्यौदार्य महोदधिम्  
+महोदधिम्  
+महोदधिम् – who is a great ocean of compassion, condescension  
+
+who is a great ocean of compassion, condescension
+
+(सौशील्य  
+सौशील्य  
+सौशील्य), being blind to other’s defects, benevolence,  
+
+), being blind to other’s defects, benevolence,
+
+अनालोचित  
+अनालोचित-विशेषाशेष  
+विशेषाशेष  
+विशेषाशेषलोक  
+लोक  
+लोक-शरण्यं  
+शरण्यं  
+शरण्यं – Being a refuge to the entire world without any discrimination for  
+
+Being a refuge to the entire world without any discrimination for whatsoever reason,
+
+प्रणतार्तिहरम्  
+प्रणतार्तिहरम् आश्रितवात्सल्यैकजलधिम्  
+आश्रितवात्सल्यैकजलधिम्  
+आश्रितवात्सल्यैकजलधिम्, , , , - who removes the sufferings of those who take refuge in HIM  
+
+who removes the sufferings of those who take refuge in HIM and how is an ocean of
+
+and how is an ocean of वात्सल्य  
+वात्सल्य  
+वात्सल्य (दोष  
+दोष  
+दोष-अदर्शित्व  
+अदर्शित्व  
+अदर्शित्व) for the  
+
+) for the
+
+) for the आश्रित  
+श्रित  
+श्रितs or those who have surrendered unto  
+
+s or those who have surrendered unto
+
+HIM,  
+अखिलमनुजनयनविषयतां  
+अखिलमनुजनयनविषयतां गतम्  
+गतम्  
+गतम् – Who has become visible to all the people of this world,  
+
+Who has become visible to all the people of this world,
+
+अजहत्स्वस्वभावं  
+अजहत्स्वस्वभावं, , , , वसुदेवगृहे  
+वसुदेवगृहे  
+वसुदेवगृहे अवतीर्णम्  
+अवतीर्णम्  
+अवतीर्णम् – who is always in HIS own true nature, incarnated as Krishna in  
+
+who is always in HIS own true nature, incarnated as Krishna in the house of Vasudeva,
+
+अनवधिकातिशयतेजसा  
+नवधिकातिशयतेजसा  
+नवधिकातिशयतेजसा निखिलं  
+निखिलं  
+निखिलं जगद्भासयन्तम्  
+जगद्भासयन्तम्  
+जगद्भासयन्तम्, , , , - With unparalleled unsurpassed splendo  
+
+With unparalleled unsurpassed splendo With unparalleled unsurpassed splendour HE is r HE is enlightening the whole world, Page 74 of 78
+
+[[P75]] आत्मकान्त्या  
+आत्मकान्त्या विश्वम्  
+विश्वम्  
+विश्वम् आप्याययन्तं  
+आप्याययन्तं  
+आप्याययन्तं – Bringing utmost joy to the whole world with the wonderful radiance  
+
+Bringing utmost joy to the whole world with the wonderful radiance of HIS divine form,
+
+भजते  
+भजते, , , , सेवते  
+सेवते  
+सेवते उपास्ते  
+उपास्ते  
+उपास्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – One who worships ME with devotion meaning meditates on my such  
+
+One who worships ME with devotion meaning meditates on my such wonderful nature,
+
+स मेमेमेमे युक्ततमो  
+युक्ततमो  
+युक्ततमो मतः  
+मतः  
+मतः,स सर्वेभ्यः  
+सर्वेभ्यः  
+सर्वेभ्यः श्रेष्ठतम  
+श्रेष्ठतम  
+श्रेष्ठतम इति  
+इति  
+इति सर्वं  
+सर्वं  
+सर्वं सर्वदा  
+सर्वदा  
+सर्वदा यथावस्थितं  
+यथावस्थितं  
+यथावस्थितं स्वतस्  
+वतस्  
+वत एव  
+एव  
+एव साक्षात्कुर्वन्  
+साक्षात्कुर्वन्  
+साक्षात्कुर्वन् अहं  
+अहं  
+अहं मन्ये  
+मन्ये  
+मन्ये – Such a  
+
+Such a
+
+Such a भक्त  
+भक्त  
+भक्त or  
+
+or
+
+उपासक  
+उपासक or meditator is superior to all other  
+
+or meditator is superior to all other or meditator is superior to all others. This is the opinion of ME, who can perceive s. This is the opinion of ME, who can perceive everything directly always as they are by myself.
+
+In this chapter the greatness of a जीवात्मयोगि was established and in order to make sure that one  
+
+would not stop there as the ultimate thinking there is nothing better than that, Lord Krishna now
+
+starts to teach about भक्तियोग which is meditation on HIMSELF who is the Paramatman and that  
+Bhaktiyoga which has जीवात्मयोग as an accessory. The Bhashya परविद्याङ्गभूतम् प्रत्यगात्मदर्शनम्  
+indicates this aspect. The validity of this is established based on the instruction of प्रजापति to इन्द्र  
+seen in छान्दोग्य उपनिषत्. In the उपक्रम or start of the third chapter this was told once. The same  
+प्रमाण is quoted here again. The significance here is that it refutes the वेदान्तिs of this युग who say  
+that परिशुद्धप्रत्यगात्मदर्शन only is the ultimate goal of life. Because here Krishna teaches Arjuna  
+that प्रत्यगात्मदर्शन is accessory to परमात्मदर्शन and that is ultimate. After teaching the nature of the  
+
+Self and the means to attain the same, Krishna teaches the nature of the Supreme before teaching the means to attain the Supreme.
+
+What is taught in मुन्डकोपनिषत् as अथ परा यया तदक्षरमधिगम्यते (मु. 1-1-5) is the परविद्या which is this  
+Bhaktiyoga. This is परा विद्या or परमातोपासन or meditation on the Paramatman. Here Krishna  
+
+starts the same and the details are taught in due course.
+
+योगिनाम् इति पञ्चम्यर्थे षष्ठी । ‘सर्वभूतस्थम् आत्मानम्’ (गी. 6-29) इत्यादिना चतुर्विधा योगिनः प्रतिपादिताः, तेषु  
+अनन्तर्गतत्वात् वक्ष्यमाणस्य योगिनो न निर्धारणे षष्ठी संभवति । ‘अपि सर्वेषाम्’ इति सर्वशब्दनिर्दिष्टाः तपस्विप्रभृतयः,  
+तत्र अपि उक्तेन न्यायेन पञ्चम्यर्थो ग्रहीतव्य  
+ः - In the middle six chapters, Krishna tells about a medittor on  
+
+Page 75 of 78 [[P76]] the Supreme Brahman. Such a Yogi has not been talked about so far in the first six chapters.
+
+So it is not proper to identify a परमात्मोपासक with the four types of Yogis told because they are all  
+meditating on the nature of the Individual Self. So the षष्ठीविभक्ति use of योगिनाम् is to be taken in  
+the sense of पञ्चमी विभक्ति. The Bhashya वक्ष्यमाणस्य also indicates that Arjuna still does not know  
+
+about such a Yogi.
+
+योगिभ्यः अपि सर्वेभ्यो वक्ष्यमाणो योगी युक्ततमः – Meaning of युक्ततम: is अधिक: - superior. It is told as स:  
+सर्वेभ्य: श्रेष्ठतम: in bhashya here. Because such a Yogi is doing स्वयोग as told in Gitarthasangraha  
+– योगिसिद्धि: स्वयोगस्य पारम्यम् षष्ठ उच्यते.  
+तदपेक्षया अवरत्वे तपस्वि-प्रभृतीनां योगिनां च न कश्चि  
+द् विशेष इत्यर्थः । मेर्वपेक्षया सर्षपाणाम् इव । यद्यपि सर्षपेषु  
+अन्योन्यन्यूनाधिकभावो विद्यते । तथापि मेर्वपेक्षया अवरत्वनिर्देशः समानः ।  
+मत्प्रियत्वातिरेकेण – This is explained as अहं प्रिय: प्रीतिविषय: यस्य स मत्प्रिय:; तस्य भाव: मत्प्रियत्वम् –  
+भक्त्यतिरेकेण इत्यर्थ:.  
+अनन्यसाधारणस्वभावतया मद्गतेन अन्तरात्मना - मनसा – Here meaning of अन्तरात्मना is मनसा – it is  
+addressed as अन्तरात्म with respect to body and external sense organs.  
+श्रद्धावान् अत्यर्थमत्प्रियत्वेन क्षणमात्र-विश्लेष-असहतया मत्प्राप्तिप्रवृत्तौ त्वरावान् यो मां भजते; - The meaning of  
+श्रद्धावान् is given as त्वरावान् – one who has urgency to attain Paramatman. In the state of  
+perfection of Bhakti, the meaning of श्रद्धा cannot be mere desire or faith etc but it indicates the  
+state of extreme desire and that is indicated as त्वरा. Earlier also it was interpreted similarly. In  
+the fourth chapter the word अश्रद्धा in अज्ञश्च  
+ाश्रद्धधानश्च  
+was commented as अत्वरमाण: etc.  
+मां – The word माम् shows the object of meditation taught in hundreds of shrutis and smrutis. All  
+
+the characteristics, attributes, form etc which are useful to meditation on the Paramtaman and which is going to be taught in the next 12 chapters is indicated by this word is shown in the
+
+Bhashya. The commentary starting with विचित्रानन्त and upto विश्वमाप्याययन्तम् and among the  
+attributes, all those told upto वाङ्मनसा अपरिच्छेद्यस्  
+वरूपस्वभावम् indicate HIS परत्व or overlordship  
+and those after that show HIS सौलभ्य or accessibility.  
+
+Page 76 of 78
+
+[[P77]] विचित्रानन्त भोग्यभोक्तृवर्ग भोगोपकरण भोगस्थान-परिपूर्ण-निखिलजगदुदय-विभवलयलीलम्, - The meanings of  
+कारणवाक्यs or those shruti vakyas which establish that HE is the cause of the Universe and what  
+is told in Brahmasutra जन्माद्यस्  
+ययत: etc are all syncretized and the unique characterics of  
+
+Brahman are shown in Krishna who is at the moment charioteer to Arjuna. Mention of
+
+Paramatman’s कारणत्व shows HE is the Lord of लीलाविभूति also. By this the common words such  
+as सत्, ब्रह्म, आत्मा etc which are found in the shruti end up ultimately in the specific word नारायण  
+establishing the जगत्कारणत्व and also told as the object of meditation in the sutras and shruti  
+vakyas such as यतो वा इमानि भूतानि and others are all culminating in Krishna, the Paramatman.  
+अस्पृष्टाशेषदोषानवधिकातिशय-ज्ञानबलैश्वर्यवीर्यशक्तितेजःप्रभृत्यसंख्येय-कल्याणगुणगणनिधि, - Lord’s उभयलिङ्गत्व  
+as established in the शोधक वाक्यs of shruti is known from this. स्  
+वाभिमतानुरूप-अचिन्त्य-दिव्य  
+ाद्भुत-नित्यनिरवद्य-निरतिशयौᲰवल्य-सौन्दर्य सौगन्ध्य सौकुमार्य लावण्य  
+यौवनाद्यनन्तगुण-निधिदिव्य  
+रूपं – That the Paramatman has a divine auspicious form दिव्य  
+मङ्गलविग्रह is  
+
+shown by this. By this it is also to be understood that HE has divine weapons, divine ornaments,
+
+consorts, retinue, place and so on and by these the Lordship of नित्यविभूति is established.  
+वाङ्मनसापरिच्छेद्य स्वरूप-स्वभावम्, - This shows the परत्व of Paramatman who is the overlord of both  
+the विभूतिs and has उभयलिङ्गत्व. Here स्वरूप indicates ईश्वरत्व and others or आनन्दत्व. स्वभाव is  
+निरूपित स्वरूप or some say सौलभ्य is स्वभाव.  
+अपार कारुण्य सौशील्य वात्सल्यौदार्य महोदधिम् – These attributes are essential for अवतार and सौलभ्य. It  
+is to be understood that he is an ocean of each one of there, that is HE is कारुण्यमहोदधि,  
+सौशील्यमहोदधि, वात्सल्यमहोदधि and औदार्यमहोदधि etc.  
+अनालोचित-विशेषाशेषलोक-शरण्यं – The विशेषs include जाति, गुण, वृत्त etc. that is caste, qualities,  
+
+conduct and so on. Without seeing any of those he protects those who take refuge in HIM and
+
+that is due to the exceptional qualities of कारुण्य and others told above. This can be seen in येऽपि स्  
+यु: पापयोनय: .. तेऽपि यान्ति परां गतिम् (गी.9-32), अभयं सर्वभूतेभ्यो (रा.यु.18-35), सर्वलोकशरण्याय (17-25),  
+यदि वा रावणस्स्  
+वयम् (18-36) and so on.  
+
+Page 77 of 78
+
+[[P78]] प्रणतार्तिहरम् आश्रितवात्सल्यैकजलधिम्, - Though the quality of वात्सल्य is told once already along with  
+
+other qualities, here again it is mentioned to show that it is very special and one should reflect on that quality of Paramatman a lot. That quality is most useful in HIS divine incarnations. This repels the fear of those who have done blunders to approach HIM. This also shows that HE is the protector even during the states when we are not conscious. This quality is specially
+
+mentioned separately in order to eliminate परमात्मवैमुख्य - our turning away from Lord which is a  
+प्रतिबन्धक to वात्सल्य – it might block it.  
+अखिलमनुजनयनविषयतां गतम्, अजहत्स्वस्वभावं, वसुदेवगृहे अवतीर्णम्, - What Krishna told as माम् is about  
+HIM who is present in that special incarnation and that is shown in the Bhashya as वसुदेवगृहे  
+अवतीर्णम्. That he is always in HIS true nature was also told earlier as अजोऽपि सन्नव्य  
+यात्मा…प्रकृति स्  
+वामवष्टभ्य and that is indicated as अजहत्स्वस्वभावम्.  
+अनवधिकातिशयतेजसा निखिलं जगद्भासयन्तम्, आत्मकान्त्या विश्वम् आप्याययन्तं, - Even during his divine  
+
+incarnations the spleandour and radiance of HIS divine auspicious form shine forth and attract
+
+the minds of HIS devotees is told here. तेजस् is भास्वरत्व which indicates his अनभिभवनीयत्व –  
+enemies will start trembling at HIS very sight such is his effulgence. कान्ति is being extremely  
+pleasant like a moon. It is told in सात्वत संहिते as विश्वमाप्याययन् कान्त्या (सा.सं.2-70).  
+भजते, सेवते उपास्ते इत्यर्थः – As told in निघण्टु - सेवा भक्तिरुपास्ति:, भजते means सेवते, उपास्ते. So it is  
+about an उपासक or meditator. Bhakti is devotion in general and can be common devotion  
+present in all while उपासन or भक्तियोग involves meditation.  
+स मे युक्ततमो मतः,स सर्वेभ्यः श्रेष्ठतम इति सर्वं सर्वदा यथावस्थितं स्वत एव साक्षात्कुर्वन् अहं मन्ये – As told earlier  
+HIS सर्वज्ञत्व is reminded.  
+ॐतत्सदिति  
+ॐतत्सदिति श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु उपनिषत्सु  
+उपनिषत्सु  
+उपनिषत्सु ब्रह्मविद्यायांब्र  
+ह्मविद्यायांब्र  
+ह्मविद्यायां योगशास्त्रे  
+योगशास्त्रे  
+योगशास्त्रे श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे ध्यानयोगो  
+ध्यानयोगो  
+ध्यानयोगो नाम  
+नाम  
+नाम षष्ठोऽध्यायः  
+षष्ठोऽध्यायः  
+प्रथमषट्कं  
+प्रथमषट्कं समाप्तम्  
+समाप्तम्  
+
+Page 78 of 78
+</details>

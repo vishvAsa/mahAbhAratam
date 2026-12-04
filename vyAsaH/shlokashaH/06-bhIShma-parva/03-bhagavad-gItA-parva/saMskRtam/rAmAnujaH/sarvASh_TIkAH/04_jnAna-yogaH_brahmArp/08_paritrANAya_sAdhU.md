@@ -223,3 +223,237 @@ There is no specific restrictions of the Yugas like Krta, Treta etc., for the ap
 
 'For protecting the virtuous and destroying (punishing) the wicked, and for firmly re-installing dharma, am I born from yuga to yugafootnote{Kṛita-Yuga with Sandhis = 4800 × 360 = 1,728,000 mortal years. / Tretā-Yuga do. do. = 3600 × 360 = 1,296,000 do. do. / Dvāpara-Yuga do. do. = 2400 × 360 = 864,000 do. do. / Kali-Yuga do. do. = 1200 × 360 = 432,000 do. do. / Total. 4,320,000 = a Mahā-Yuga. Also vide note 29 p: 135. (Read Vishṇu-purāṇa, I-3).} (age to age).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P24]] Sloka 8
+
+परित्राणाय  
+परित्राणाय साधूनां  
+साधूनां  
+साधूनां विनाशाय  
+विनाशाय  
+विनाशाय च दुष्कृताम्  
+दुष्कृताम्  
+दुष्कृताम् ।  
+धर्मसंस्थापनार्थाय  
+धर्मसंस्थापनार्थाय सम्भवामि  
+सम्भवामि  
+सम्भवामि युगे  
+युगे  
+युगे युगे  
+युगे  
+युगे ॥ 8 ॥  
+8 ॥  
+
+Page 24 of 105
+
+[[P25]] साधूनां परित्राणाय To protect the wise, दुष्कृतां विनाशाय च and to destroy the wicked धर्मसंस्थापनार्थाय  
+and for the purpose of establishing Dharma in proper form, युगे युगे सम्भवामि I incarnate myself  
+
+every Yuga.
+
+In order to protect the wise in all aspects and to destroy the wicked and also for purposes of establishing Dharma I incarnate every yuga.
+
+साधव  
+साधव: : : : उक्तलक्षणधर्मशीला  
+उक्तलक्षणधर्मशीला  
+उक्तलक्षणधर्मशीला: : : : वैष्णवाग्रेसरा  
+वैष्णवाग्रेसरा  
+वैष्णवाग्रेसरा: : : : मत्समाश्रयणे  
+मत्समाश्रयणे  
+मत्समाश्रयणे प्रवृत्ता  
+प्रवृत्ता  
+प्रवृत्ता मन्नामकर्मस्वरूपाणां  
+मन्नामकर्मस्वरूपाणां  
+मन्नामकर्मस्वरूपाणां वाङ्मनसागोचरतया  
+वाङ्मनसागोचरतया  
+वाङ्मनसागोचरतया मद्दर्शनेन  
+मद्दर्शनेन  
+मद्दर्शनेन विना  
+विना  
+विना स्  
+वात्मधारणपोषणादिकम्स्  
+वात्मधारणपोषणादिकम् अलभमाना  
+अलभमाना  
+अलभमाना: : : : क्षणमात्रकालं  
+क्षणमात्रकालं  
+क्षणमात्रकालं कल्पसहस्रं  
+कल्पसहस्रं  
+कल्पसहस्रं मन्वाना  
+मन्वाना  
+मन्वाना: : : : प्रशिथिलसर्वगात्रा  
+प्रशिथिलसर्वगात्रा  
+प्रशिथिलसर्वगात्रा भवेयुरिति  
+भवेयुरिति  
+भवेयुरिति मत्स्वरूप  
+मत्स्वरूप  
+मत्स्वरूप-चेष्टित  
+चेष्टित  
+चेष्टित-  
+अवलोकन  
+अवलोकन-आलापादिदानेन  
+आलापादिदानेन  
+आलापादिदानेन तेषां  
+तेषां  
+तेषां परित्राणाय  
+परित्राणाय  
+परित्राणाय तद्विपरीतानां  
+तद्विपरीतानां  
+तद्विपरीतानां विनाशाय  
+विनाशाय  
+विनाशाय च क्षीणस्य  
+क्षीणस्य  
+क्षीणस्य वैदिकस्य  
+वैदिकस्य  
+वैदिकस्य धर्मस्य  
+धर्मस्य  
+धर्मस्य मदाराधनरूपस्य  
+मदाराधनरूपस्य  
+आराध्यस्वरूपप्रदर्शनेन  
+आराध्यस्वरूपप्रदर्शनेन स्थापनायस्  
+थापनायस्  
+थापनाय च देवमनुष्यादिरूपेण  
+देवमनुष्यादिरूपेण  
+देवमनुष्यादिरूपेण युगे  
+युगे  
+युगे युगे  
+युगे  
+युगे सम्भवामि  
+सम्भवामि  
+सम्भवामि; ; ; ; कृत  
+कृत  
+कृत-त्रेतादित्रे  
+तादित्रे  
+तादि युगविशेषनियमोऽपि  
+युगविशेषनियमोऽपि  
+युगविशेषनियमोऽपि नास्तीत्यर्थ  
+नास्तीत्यर्थ  
+नास्तीत्यर्थ: : : :  
+।  
+साधुs are those वैष्णवाग्रेसरs – leaders among the Vaishnava’s, whose cconduct is fully inline with  
+
+Dharma which is as defined earlier. They are seeking refuge in ME, and as my Name, Nature and divine acts are all beyond the grasp of speech or mind, they are not just not able to support or sustain their bodies without seeing me or perceiving me directly and for whom even a second without seeing me is like a thousand kalpas, they become filled with great grief in every part of
+
+their body (सर्वावयव-शैथिल्य), for them in order to bestow the knowledge of my nature (स्वरूपज्ञान),  
+show them my Divine acts (दिव्य  
+चेष्टित), and give them the divine pleasure of conversing etc with  
+me and thus give them complete protection in every aspect (परित्राण) and in order to destroy  
+those who are opposed to them and also to establish the वैदिकधर्म, the dharma as established in  
+the Vedas, which is about MY आराधन or worship by showing them my nature and FORM which  
+is the very object of worship, I manifest MYSELF as देव, मनुष्य and such forms every Yuga. That  
+means there is not even the restriction of special Yugas such as कृत, त्रेत etc.  
+साधव: उक्तलक्षणधर्मशीला: - Bhashyakarar explains the nature of साधुs here in a grand manner. The  
+word साधु does not mean mild person or so but those who have done abundant सुकृतs. That is  
+told as उक्तलक्षणधर्मशीला: - उक्तलक्षण means वेदोदितस्य etc as told earlier.  
+वैष्णवाग्रेसरा: - This excludes all others who may also be devoted to Vedas.  
+
+Page 25 of 105
+
+[[P26]] 1. There are some who do उपासना of देवतान्तरs – gods other than Vishnu or Narayana but  
+
+as told in Vedas – for eg. They worship god such as indra, agni varuna, vayu etc for various benefits. They are not addressed here.
+
+2. There are also those who worship Vishnu who is the inner self of gods such as Indra,
+
+agni and others. This is as per प्रतर्दनविद्या told in the Upanishat. Pratardana went to  
+Indra’s place demonstrating great valour and courage (प्रतर्दनो ह दैवोदासी: इन्द्रस्  
+य प्रियं धाम  
+उपजगाम धैर्येण पौरुषेण च. Indra being very pleased asked him what boon he wants.  
+Pratardana says ‘you only give me a boon which is of utmost good to all mankind’ – यं त्वं  
+मनुष्याय हिततमं मन्यसे त्वमेव वृणु – he said. Indra then told him ‘मामुपास्व’ – do upasane to me  
+– worship me. This is discussed in Brahmasutras as to who is the उपास्य told here –  
+
+object of meditation? It is decided that it is Paramatman who is the antaryami of Indra.
+
+Such उपासकs are also not addressed here as साधव: though they are following Vedic  
+
+dharma only.
+
+Because for all these people, there is no compulsion that Paramatman has to do अवतार or  
+
+manifest HIMSELF to protect them. Because either the Gods who are worshipped or Vishnu being the inner-self of those Gods would give them all that they need. This is also one kind
+
+of upasana. Meditating upon Lord as the self of चेतन.  
+
+While the third category of devotees are those who directly meditate upon Paramatman,
+
+Vishnu, and they are भगवद्भक्तवर्या: or वैष्णवाग्रेसरा:. For them, only Vishnu has to directly come  
+
+and bless.
+
+By these two words, उक्तलक्षणधर्मशीला: and वैष्णवाग्रेसरा: we can understand that they are as told in  
+Vishnu Purana, ‘न चलति निजवर्णधर्मतो य: सममति: आत्मसुहृत्विपक्षपक्षे । न हरति न च हन्ति किञ्चिदुच्चै:  
+सितमनसं तमवेहि विष्णुभक्तम् ॥‘ (वि.पु. 3-7-20) and also  
+वर्णाश्रमाचारवता पुरुषेण पर: पुमान् । विष्णुराराध्यते पन्था: नान्यत् तत्तोषकारक: ॥‘ (वि.पु. 3-8-9)  
+They are यथावस्थितमुपायं प्राप्यं चावलम्बमाना: - those who adopt the right means and object of  
+
+attainment.
+
+Page 26 of 105
+
+[[P27]] The meaning of त्राणं here is अनिष्टनिवर्तनपूर्वकैष्टप्रापणम् – So for वैष्णावाग्रेसरा: of this nature, what is  
+अनिष्ट is nothing but भगवदलाभ – not able to attain Bhagavan.  
+मत्समाश्रयणे प्रवृत्ता मन्नामकर्मस्वरूपाणां वाङ्मनसागोचरतया मद्दर्शनेन विना स्वात्मधारणपोषणादिकम् अलभमाना: –  
+For them the removal of such अनिष्ट is possible only in this way – by taking refuge in Lord and by  
+then attaining Paramatman only. For them धारण-पोषण-भोग is not through अन्न-पान etc but  
+
+enjoying the svarupa, rupa, guna, vibhava etc of Lord only is everything. As told by Alwar – uNNum shoru, paruhu neeru, tinnum vettalai ellaam KANNAN. They support the body, sustain it and get enjoyment only in Paramatman and nothing else. Krishna is everything for them and
+
+that is told as मद्दर्शनेन विना स्वात्मधारणपोषणादिकम् अलभमाना:. Here absence of HIS vision (अदर्शन) is  
+
+due to their Yoga not having got completed.
+
+क्षणमात्रकालं कल्पसहस्रं मन्वाना: - Before my साक्षात्कार, if they can tolerate for a second by closing  
+
+their eyes and meditating upon me then I will also be able to tolerate such gaps but they are not
+
+so. Even a क्षण for them is like a thousand कल्पs. It is like what Gopis said - त्रुटियुगायते त्वामपश्यताम्  
+(भाग. 10-31-15).  
+प्रशिथिलसर्वगात्रा भवेयुरिति – The ultimate state of grief on not able to get his Vision is this. Every  
+
+single part of their body gets doomed in great grief.
+
+मत्स्वरूप-चेष्टित-अवलोकन-आलापादिदानेन तेषां परित्राणाय – The order of enjoyment of HIS devotees who  
+
+are desperate to have HIS Vision is this – HIS svarupa or nature, sight, conversation etc. He wants to show HIMSELF to his devotees and see how they enjoy HIM, experience HIM and wants to converse with them, wants to listen to HIS devotees praising HIM, praying HIM etc. This cannot be done without HIS manifestation just like liberation and other things which HE can bestow by HIS mere will. So HE has to appear HIMSELF here.
+
+The उपसर्ग परि in परित्राणाय indicates – removing several अनिष्टस् and bestowing several इष्टs and of  
+them रह:संश्लेषदान is also oen and that is told in Bhashya as मन्नामकर्मस्वरूपाणां, स्वरूपचेष्टित  
+अवलोकनालापप्रदानेन and so on. The meaning of स्वरूप here is दिव्य  
+मङ्गलविग्रह. Thus the आन्तरभय of  
+साधुs is explained. Now how HE does बाह्य  
+भय निवृत्ति is told-  
+
+Page 27 of 105
+
+[[P28]] तद्विपरीतानां विनाशाय – This is told in अन्तराधिकरणभाष्य as ‘साधवो ह्युपासका:, तत्परित्राणमेवोद्देश्यम्;  
+आनुषङ्गिकस्तु दुष्कृतां विनाश:, सङ्कल्पमात्रेणापि तदुपपत्ते:’ (1-1-21). Bhagavan destroys those who are  
+opposed to साधुs – that shows the ultimate of bad deed is भागवतापचार – doing dis-service to  
+devotees of Lord. This दुष्कृत् विनाश also ultimately ends up in धर्मसंस्थापन only. Because  
+destroying enemies of sadhus means not अत्यन्तविनाश – complete destruction but making them  
+
+get rid of rakshasa body etc. and thus enabling them to take on better births and become
+
+धार्मिकs – those who tread the path of Dharma. This can be seen in ‘रिपूणामपि वत्सल:’ (रा.यु. 50-56)  
+and ‘मच्छरैस्त्वं रणे शान्त: तत: पूतो भविष्यसि’ (रा.यु. 41-68).  
+च क्षीणस्य वैदिकस्य धर्मस्य मदाराधनरूपस्य – The आराधन or worship of Lord is for HIS purpose and so it  
+has to be established by HIM only is indicated as मदाराधनरूपस्य.  
+आराध्यस्वरूपप्रदर्शनेन स्थापनाय च – The धर्मप्रवर्तन (continuance of Dharma) can be done by Vyasa  
+and other also through अनुष्ठान (they adopting and performing it), उपदेश (teaching to disciples)  
+
+etc. But generating devotion by directly showing them HIS form of worship is possible only through HIS divine manifestations.
+
+This also shows how even Shishupala who abused Krishna over 100 times and was HIS enemy for three births also got devotion and got liberated on seeing Lord Krishna. We should also do
+
+anusandhana of HIS divine form which is extolled as ‘रूपौदार्यगुणै: पुंसां दृष्टिचित्तापहारिणम्’ (रा.अ. 3-  
+29), ‘ते तं सोममिवोद्यन्तं दृष्ट्वा वै धर्मचारिण: मङ्गलानि प्रयुञ्जाना:’ and so on.  
+By this, the meaning of धर्मसंस्थापनम् which is सम्यक् स्थापनम् would mean ‘स्वपर्यन्ततया स्थापनम्’.  
+
+Establishing by several means including by HIMSELF.
+
+देवमनुष्यादिरूपेण युगे युगे सम्भवामि; कृत-त्रेतादि युगविशेषनियमोऽपि नास्तीत्यर्थ: - What is found in mula  
+sloka as युगे युगे (repetition) is commented as कृत-त्रेतादि. It is not that HE manifests every Yuga or  
+during a particular Yuga etc. Whenever there is a need for all these – साधुपरित्राण, धर्म संस्थापन,  
+दुष्कृत् विनाश HE manifests which ever Yuga it is and again and again if needed.
+</details>

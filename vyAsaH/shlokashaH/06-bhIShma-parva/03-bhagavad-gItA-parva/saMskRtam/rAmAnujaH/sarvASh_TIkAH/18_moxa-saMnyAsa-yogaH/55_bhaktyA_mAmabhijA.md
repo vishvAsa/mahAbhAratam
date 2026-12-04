@@ -112,3 +112,71 @@ In this way, the crowning development has been told starting from the disinteres
 
 'By Love, doth he full know, Who and What I am in truth; by it, after knowing Me in truth doth he enter into Me.'footnote{Cp: Bh: Gī: VIII-22; XI-54.}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P29]] Sloka 18.55
+
+त]फलम् आह -  
+
+The fruit of that is told now,
+
+भ´]या मामभिजानाति यावाpय¹ाि†म त‚वतः ।  
+ततो मां त‚वतो „ा]वा विशते तदनpतरम् ।। 55 ॥  
+य: यावान् च अि†म Having which svarupa and svabhaava, and endowed with which attributes and  
+glories I am present, मां such ME भ´]या त‚वत: अभिजानाति he will know as is through bhakti told  
+previously. मां त‚वत: „ा]वा Having known ME as I exist in reality तदनpतरं subsequent to that  
+knowledge of reality तत: because of Bhakti मां विशते he will enter into ME, means he will attain  
+
+ME.
+
+†व‘पतः †वभावतः च यः अहं, गुणतो विभूतितो यावान् च अहम् । तं माम् एवं‘पया भ´]या त‚वतो अभिजानाति । मां  
+त‚वतो „ा]वा तदनpतरं - त‚व„ानानpतरं ततो - भि•तो मां विशते - ‡विशति । त‚वतः †व‘प-†वभाव-  
+गुणविभूतिदशnनो§रकालभाविpया अनवधिकातिशयभ´]या मां ‡ाÝोति इ]यथnः । अŸ तत इति ‡ािŠहेतुतया निmदnPा  
+भि•ः एव अभिधीयते, 'भ´]या ]वनpयया श´यः' (11-54) इति त†या एव त‚वतः ‡वेशहेतु]वाभिधानात् ।  
+†व‘पतः †वभावतः च यः अहं, - Whatever I am in my essential nature (svarupa) and by svabhaava  
+
+(inherent characteristics),
+
+गुणतो विभूतितो यावान् च अहम् – and by attributes and glories whatever is my expanse,  
+तं माम् एवं‘पया भ´]या त‚वतो अभिजानाति – such ME he knows with this form of bhakti.  
+मां त‚वतो „ा]वा तदनpतरं - त‚व„ानानpतरं – Having known ME in reality, subsequent to that tattva  
+
+jnaana,
+
+ततो - भि•तो मां विशते - ‡विशति – tatah means by means of that devotion, will enter into ME.  
+त‚वतः †व‘प-†वभाव-गुणविभूतिदशnनो§रकालभाविpया – that which arises subsequent to the vision of  
+
+real nature, svabhaava, guna and vibhuti,
+
+अनवधिकातिशयभ´]या मां ‡ाÝोति इ]यथnः – through that bhakti which is of unsurpassed excellence he  
+
+will attain ME is the meaning.
+
+Page 29 of 91
+
+[[P30]] अŸ तत इति ‡ािŠहेतुतया निmदnPा भि•ः एव अभिधीयते,- Here the word तत: denotes bhakti only that is  
+
+told to be the cause of attainment.
+
+'भ´]या ]वनpयया श´यः' (11-54) इति त†या एव त‚वतः ‡वेशहेतु]वाभिधानात् – Such bhakti only was told as  
+
+the cause of attaining me in reality as , ‘Through undiluted bhakti only one can get my vision’ (11-54).
+
+Here parabhakti, parajnaana and paramabhakti are told – which is told by Bhashyakarar only.
+
+यावान् य¹ाि†म – Here the word य: means what I am by nature and svabhaava (inherent  
+characteristics). That means the †व‘प of dharma endowed with जग]कारण]व (cause of the  
+universe), सवÎ¯र]व (Supreme Lordship) and others told earlier.  
+†वभावत: - The †व‘पनि‘पकधमns that are to be meditated upon in ALL Brahmavidyas is denoted  
+by svabhaava. They are स]य]व, „ान]व, अनpत]व, आनpद]व, अमल]व. All other attributes are नि‘पित-  
+†च‘प-विशेषण. गुण denotes all attributes such as „ान, शि• and other infinite qualities.  
+तत: - Because it was told earlier as ‘भ´]या ]वनpयया श´य: अहमेवं विधोऽजुnन । „ातुं Pुं च त‚वेन ‡वेPुं च  
+परpतप’ – that bhakti which is single-minded, undiluted is the cause of attainment, the same is  
+told here also as भि•त:.  
+Even यथावत् „ान is attained through bhakti only. There is difference in the intensity of bhakti and  
+
+thus bhakti is only the cause of everything. Bhakti in that state only is the direct cause of
+
+moksha also is told as त‚वत: ‡वेशहेतु]वाभिधानात्.
+</details>

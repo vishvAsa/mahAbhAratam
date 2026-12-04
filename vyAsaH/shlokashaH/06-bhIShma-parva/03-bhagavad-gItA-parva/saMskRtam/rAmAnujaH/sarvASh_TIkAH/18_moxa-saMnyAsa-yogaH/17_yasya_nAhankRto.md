@@ -125,3 +125,307 @@ Sri Krsna now teaches how action is induced. For this he differentiates actions 
 
 'He who is exempt from 'self-ness,' whose mind is not tainted,—even though he kill those beings, he killeth not, nor is he fettered.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P48]] Sloka 18.17 18.17
+
+यस्य  
+यस्य नाहङ्कृतो  
+नाहङ्कृतो  
+नाहङ्कृतो भावो  
+भावो  
+भावो बुद्धिर्यस्य  
+बुद्धिर्यस्य  
+बुद्धिर्यस्य न लिप्यते  
+लिप्यते  
+लिप्यते ।  
+हत्वापि  
+हत्वापि स इमाँल्लोकान्न  
+इमाँल्लोकान्न  
+इमाँल्लोकान्न हन्ति  
+हन्ति  
+हन्ति न निबध्यते  
+निबध्यते  
+निबध्यते ।।।।।।।। 17 ॥  
+17 ॥  
+यस्य For whom अहंकृतो भाव: न the feeling that I am the doer does not exist यस्य बुद्धि: one whose  
+intellect न लिप्यते is not tainted by the ideas of possessiveness and desire in fruits स: इमान् लोकान्  
+हत्वापि such a person, even if he kills all in this world न हन्ति he does not kill. न निबध्यते he does  
+
+not get bound by the fruits.
+
+परमपुरुषकर्तृत्वानुसन्धानेन  
+परमपुरुषकर्तृत्वानुसन्धानेन यस्य  
+यस्य  
+यस्य भावः  
+भावः  
+भावः - कर्तृत्वविषयो  
+कर्तृत्वविषयो  
+कर्तृत्वविषयो मनोवृत्तिविशेषो  
+मनोवृत्तिविशेषो  
+मनोवृत्तिविशेषो न अहंकृ  
+अहंकृ  
+अहंकृत: - न अहमभिमानकृतः  
+अहमभिमानकृतः  
+अहमभिमानकृतः, ' ' ' 'अहं  
+अहं  
+अहं करोमि  
+करोमि  
+करोमि' ' ' '  
+इति  
+इति ज्ञानं  
+ज्ञानं  
+ज्ञानं यस्य  
+यस्य  
+यस्य न विद्यते  
+विद्यते  
+विद्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । बुद्धिः  
+बुद्धिः  
+बुद्धिः यस्य  
+यस्य  
+यस्य न लिप्यते  
+लिप्यते  
+लिप्यते - अस्मिन्  
+अस्मिन्  
+अस्मिन् कर्मणि  
+कर्मणि  
+कर्मणि मम  
+मम  
+मम कर्तृत्वाभावाद्  
+कर्तृत्वाभावाद्  
+कर्तृत्वाभावाद् एतत्  
+एतत्  
+एतत् फलं  
+फलं  
+फलं न मया  
+मया  
+मया संबध्यते  
+संबध्यते  
+। न च मदीयम्  
+मदीयम्  
+मदीयम् इदं  
+इदं  
+इदं कर्म  
+कर्म  
+कर्म इति  
+इति  
+इति यस्य  
+यस्य  
+यस्य बुद्धिः  
+बुद्धिः  
+बुद्धिः जायते  
+जायते  
+जायते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । स इमान्  
+इमान्  
+इमान् लोकान्  
+लोकान्  
+लोकान् युद्धे  
+युद्धे  
+युद्धे हत्वा  
+हत्वा  
+हत्वा अपि  
+अपि  
+अपि तान्  
+तान्  
+तान् न निहन्ति  
+निहन्ति  
+निहन्ति; न केवलं  
+केवलं  
+भीष्मादीन्  
+भीष्मादीन् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । ततः  
+ततः  
+ततः तेन  
+तेन  
+तेन युद्धाख्येन  
+युद्धाख्येन  
+युद्धाख्येन कर्मणा  
+कर्मणा  
+कर्मणा न निबध्यते  
+निबध्यते  
+निबध्यते - तत्फलं  
+तत्फलं  
+तत्फलं न अनुभवति  
+अनुभवति  
+अनुभवति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+परमपुरुषकर्तृत्वानुसन्धानेन  
+परमपुरुषकर्तृत्वानुसन्धानेन – Attributing the doership to Paramapurusha,  
+
+Attributing the doership to Paramapurusha,
+
+यस्य  
+यस्य भावः  
+भावः  
+भावः कर्तृत्वविषयो  
+कर्तृत्वविषयो  
+कर्तृत्वविषयो मनोवृत्तिविशेषो  
+मनोवृत्तिविशेषो  
+मनोवृत्तिविशेषो न अहंकृत  
+अहंकृत  
+अहंकृत: - न अहमभिमानकृतः  
+अहमभिमानकृतः  
+अहमभिमानकृतः,- One whose bhaava  
+
+One whose bhaava One whose bhaava – means the means the specific thinking specific thinking of the mind in respect of doership, of the mind in respect of doership, of the mind in respect of doership, does not have the selfish feeling, does not have the selfish feeling, Page 48 of 83
+
+[[P49]] 'अहं  
+अहं  
+अहं करोमि  
+करोमि  
+करोमि' ' ' ' इति  
+इति  
+इति ज्ञानं  
+ज्ञानं  
+ज्ञानं यस्य  
+यस्य  
+यस्य न विद्यते  
+विद्यते  
+विद्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – that means the thoug  
+
+that means the thoug that means the thought that ‘I am doing’ does not exist, ht that ‘I am doing’ does not exist,
+
+बुद्धिः  
+बुद्धिः यस्य  
+यस्य  
+यस्य न लिप्यते  
+लिप्यते  
+लिप्यते - अस्मिन्  
+अस्मिन्  
+अस्मिन् कर्मणि  
+कर्मणि  
+कर्मणि मम  
+मम  
+मम कर्तृत्वाभावाद्  
+कर्तृत्वाभावाद्  
+कर्तृत्वाभावाद् एतत्  
+एतत्  
+एतत् फलं  
+फलं  
+फलं न मया  
+मया  
+मया संबध्यते  
+संबध्यते  
+संबध्यते । न च मदीयम्  
+मदीयम्  
+मदीयम् इदं  
+इदं  
+इदं कर्म  
+कर्म  
+कर्म इति  
+इति  
+इति यस्य  
+यस्य  
+बुद्धिः  
+बुद्धिः जायते  
+जायते  
+जायते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – buddhih yasya na lipyate  
+
+buddhih yasya na lipyate buddhih yasya na lipyate – means means means for whom the understanding of the nature for whom the understanding of the nature of ‘Th of ‘The fruits of th e fruits of th e fruits of this karma is karma is karma are are are not related to me as I am not the doer not related to me as I am not the doer not related to me as I am not the doer or agent of or agent of or agent of this karma.
+
+this karma.
+
+This karma is also not mine’ arises,
+
+स इमान्  
+इमान्  
+इमान् लोकान्  
+लोकान्  
+लोकान् युद्धे  
+युद्धे  
+युद्धे हत्वा  
+हत्वा  
+हत्वा अपि  
+अपि  
+अपि तान्  
+तान्  
+तान् न निहन्ति  
+निहन्ति  
+निहन्ति;- such a person, though having killed this entire world,  
+
+such a person, though having killed this entire world, does not kill them.
+
+न केकेकेकेवलं  
+वलं  
+वलं भीष्मादीन्  
+भीष्मादीन्  
+भीष्मादीन् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – that means not just Bhishma and others but entire world.  
+
+that means not just Bhishma and others but entire world.
+
+ततः  
+ततः तेन  
+तेन  
+तेन युद्धाख्येन  
+युद्धाख्येन  
+युद्धाख्येन कर्मणा  
+कर्मणा  
+कर्मणा न निबध्यते  
+निबध्यते  
+निबध्यते - तत्फलं  
+तत्फलं  
+तत्फलं न अनुभवति  
+अनुभवति  
+अनुभवति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Because of that he does not get bound  
+
+Because of that he does not get bound to such karma known as yuddha. That means he does not experience t to such karma known as yuddha. That means he does not experience the fruits of such karma. he fruits of such karma.
+
+Acharyas say what is taught in this sloka is to be brought to anushthaana as it is very important. One who is told here is the opposite of one told earlier as durmati. That kind of akartrutvaanusandhaana is told here.
+
+भाव: - means abhipraaya – feeling or understanding we can say. And based on context it is the  
+
+understanding in respect of doership.
+
+न अहंकृत: - न अहमभिमानकृतः – The self is called अहमर्थ. Though the word अहंकृत: has the meaning of  
+
+doer, since it is the function of mind that is meant here – that is told as bhaava, the explanation
+
+is that this kind of feeling is because of अहमभिमान and bhashya is अहमभिमानकृत:. Since self is  
+अहमर्थ how can self give up that अहमभिमान – is by thinking that ‘I am not the doer’.  
+बुद्धिः यस्य न लिप्यते - अस्मिन् कर्मणि मम कर्तृत्वाभावाद् एतत् फलं न मया संबध्यते – Since kartrutva tyaaga is  
+
+told clearly, by this (buddhih yasya na lipyate) means phalasanga tyaaga.
+
+हत्वापि न हन्ति – The meaning of न हन्ति is that such a person who is told as यस्य नाहंकृतोभाव:, is  
+
+very distinct from one who has such ahambhaava and thinks he only kills and gets sambandha with the fruits of such acts.
+
+Swamy deshika cites other views here: Other commentaries which say that the fruits of adharma will not relate to the Atman who cannot kill etc. is not acceptable. Because in that case Page 49 of 83
+
+[[P50]] the adjectives told in यस्य नाहंकृतो भाव: will be purposeless. And in other’s views, even one who is  
+
+not knowledgeable has no kartrutva etc.
+
+न निबध्यते – He will not be bound by the fruits – means the fruits which result from karma and  
+
+which are opposed to moksha will not bind such a one.
+
+न केवलं भीष्मादीन् इत्यर्थः – Arjuna asked कथं भीष्ममहं संख्ये (2-4) etc – so though sloka says हत्वापि स  
+इमान् लोकान्, bhashya is not only Bhishma but entire world is meant connecting it with the  
+
+context.
+
+युद्धे हत्वापि – As told in upanishat नाविरतो दुश्च  
+रितात् – one should not engage in deeds prohibited in  
+
+shastra. But himsa in yajna is allowed and said to be not himsa. Similarly yuddha is also
+
+dharmayuddha here and so is not प्रतिषिद्ध is the bhaava.  
+
+Sloka
+</details>

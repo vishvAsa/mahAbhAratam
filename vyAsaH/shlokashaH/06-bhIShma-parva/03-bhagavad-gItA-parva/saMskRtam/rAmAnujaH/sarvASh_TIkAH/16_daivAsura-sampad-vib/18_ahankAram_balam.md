@@ -164,3 +164,396 @@ they perform all acts like sacrifices etc., depending only on their egoism.
 
 'Espoused to self-hood, strength, consequence, lust and wrath, do they in malice antagonize Me in their own and others' bodies'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P37]] Sloka 16.18 16.18
+
+तेतेतेते च ईदृग्भूता  
+ईदृग्भूता  
+ईदृग्भूता यजन्ते  
+यजन्ते  
+यजन्ते इत्याह  
+इत्याह  
+इत्याह –  
+
+And they perform Yajnas being endowed with the demoniac nature as told next. Here in order to avoid repetition, bhashyakarar explains this sloka as the ways which are opposed to what is needed for performing saatvika yajna.
+
+अहङ्कारं  
+अहङ्कारं बलं  
+बलं  
+बलं दर्पं  
+दर्पं  
+दर्पं कामं  
+कामं  
+कामं क्रोधं  
+क्रोधं  
+क्रोधं च संश्रिताः  
+संश्रिताः  
+संश्रिताः ।  
+मामात्मपरदेहेषु  
+मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः  
+प्रद्विषन्तोऽभ्यसूयकाः  
+प्रद्विषन्तोऽभ्यसूयकाः ।।।।।।।। 18 ॥  
+18 ॥  
+अहङ्कारं The egoism that they are their own masters बलं strength of their own ability दर्पं  
+arrogance that there is no equal to them कामं क्रोधं च संश्रिता: having taken resort in desire and  
+anger आत्म पर देहेषु मां प्रद्विषन्त: hating ME who is present in their and others bodies अभ्यसूयका: they  
+
+are jealous of ME.
+
+अनन्यापेक्षः  
+अनन्यापेक्षः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव सर्वं  
+सर्वं  
+सर्वं करोमि  
+करोमि  
+करोमि इति  
+इति  
+इति एवंरूपम्  
+वंरूपम्  
+वंरूपम् अहङ्कारम्  
+अहङ्कारम्  
+अहङ्कारम् आश्रिताः  
+आश्रिताः  
+आश्रिताः, , , , तथा  
+तथा  
+तथा सर्वस्य  
+सर्वस्य  
+सर्वस्य करणे  
+करणे  
+करणे मब्दलम्  
+मब्दलम्  
+मब्दलम् एव  
+एव  
+एव पर्याप्तम्  
+पर्याप्तम्  
+पर्याप्तम् इति  
+इति  
+इति च  
+बलम्  
+बलम्, , , , अतो  
+अतो  
+अतो 'मत्सदृशो  
+मत्सदृशो  
+मत्सदृशो न कश्चि  
+द्  
+कश्चि  
+द् अस्ति  
+अस्ति  
+अस्ति' ' ' ' इति  
+इति  
+इति च दर्पम्  
+दर्पम्  
+दर्पम्, ', ', ', 'एवंभूतस्य  
+एवंभूतस्य  
+एवंभूतस्य मम  
+मम  
+मम काममात्रेण  
+काममात्रेण  
+काममात्रेण सर्वं  
+सर्वं  
+सर्वं संपत्स्यते  
+संपत्स्यते  
+संपत्स्यते' ' ' ' इति  
+इति  
+इति कामम्  
+कामम्  
+कामम्, , , , मम  
+मम  
+मम येयेयेये  
+
+Page 37 of 52
+
+[[P38]] अनिष्टकारिणः  
+अनिष्टकारिणः तान्  
+तान्  
+तान् सर्वान्  
+सर्वान्  
+सर्वान् हनिष्यामि  
+हनिष्यामि  
+हनिष्यामि' ' ' ' इति  
+इति  
+इति च क्रोधम्  
+क्रोधम्  
+क्रोधम्, , , , एवम्  
+एवम्  
+एवम् एतान्  
+एतान्  
+एतान् संश्रिताः  
+संश्रिताः  
+संश्रिताः स्वदेहेषुस्  
+वदेहेषुस्  
+वदेहेषु परदेहेषु  
+परदेहेषु  
+परदेहेषु च अवस्थितं  
+अवस्थितं  
+अवस्थितं सर्वस्य  
+सर्वस्य  
+कारयितारं  
+कारयितारं पुरुषोत्तमं  
+पुरुषोत्तमं  
+पुरुषोत्तमं माम्  
+माम्  
+माम् अभ्यसूयकाः  
+अभ्यसूयकाः  
+अभ्यसूयकाः - प्रद्विषन्तः  
+प्रद्विषन्तः  
+प्रद्विषन्तः कुयुक्तिभिः  
+कुयुक्तिभिः  
+कुयुक्तिभिः मत्स्थितौ  
+मत्स्थितौ  
+मत्स्थितौ दोषम्  
+दोषम्  
+दोषम् आविष्कुर्वन्तो  
+आविष्कुर्वन्तो  
+आविष्कुर्वन्तो माम्  
+माम्  
+माम् असहमानाः  
+असहमानाः  
+असहमानाः, , , ,  
+अहङ्कारादिकान्  
+अहङ्कारादिकान् संश्रिताः  
+संश्रिताः  
+संश्रिताः, , , , यागादिकं  
+यागादिकं  
+यागादिकं सर्वं  
+सर्वं  
+सर्वं क्रियाजातं  
+क्रियाजातं  
+क्रियाजातं कुर्वते  
+कुर्वते  
+कुर्वते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+अनन्यापेक्षः  
+अनन्यापेक्षः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव सर्वं  
+सर्वं  
+सर्वं करोमि  
+करोमि  
+करोमि इति  
+इति  
+इति एवंरूपम्  
+एवंरूपम्  
+एवंरूपम् अहङ्कारम्  
+अहङ्कारम्  
+अहङ्कारम् आश्रिताः  
+आश्रिताः  
+आश्रिताः, , , , - Having resorted to egoistic feeling  
+
+Having resorted to egoistic feeling that without anyone’s help I will do everything myself,
+
+तथा  
+तथा सर्वस्य  
+सर्वस्य  
+सर्वस्य करणे  
+करणे  
+करणे मब्दलम्  
+मब्दलम्  
+मब्दलम् एव  
+एव  
+एव पर्याप्तम्  
+पर्याप्तम्  
+पर्याप्तम् इति  
+इति  
+इति च बलम्  
+बलम्  
+बलम्, , , , - in the same way depending on their own power  
+
+in the same way depending on their own power thinking thinking ‘my own strength is my own strength is my own strength is enough for achieving enough for achieving enough for achieving everything’, verything’,
+
+अतो  
+अतो 'मत्सदृशो  
+मत्सदृशो  
+मत्सदृशो न कश्चि  
+द्  
+कश्चि  
+द् अस्ति  
+अस्ति  
+अस्ति' ' ' ' इति  
+इति  
+इति च दर्पम्  
+दर्पम्  
+दर्पम्, , , , - Because of that, having the arrogance that ‘there is no  
+
+Because of that, having the arrogance that ‘there is no one equal to me’,
+
+'एवंभूतस्य  
+एवंभूतस्य  
+एवंभूतस्य मम  
+मम  
+मम काममात्रेण  
+काममात्रेण  
+काममात्रेण सर्वं  
+सर्वं  
+सर्वं संपत्स्यते  
+संपत्स्यते  
+संपत्स्यते' ' ' ' इति  
+इति  
+इति कामम्  
+कामम्  
+कामम्, , , , - having the desire that ‘everything will be fu  
+
+having the desire that ‘everything will be fu having the desire that ‘everything will be fulfilled by lfilled by mere wanting by me who is such’,
+
+मम  
+मम येयेयेये अनिष्टकारिणः  
+अनिष्टकारिणः  
+अनिष्टकारिणः तान्  
+तान्  
+तान् सर्वान्  
+सर्वान्  
+सर्वान् हनिष्यामि  
+हनिष्यामि  
+हनिष्यामि' ' ' ' इति  
+इति  
+इति च क्रोधम्  
+क्रोधम्  
+क्रोधम्, , , , - exhibiting anger of the form, ‘I will destroy  
+
+exhibiting anger of the form, ‘I will destroy everyone who cause evil to me’,
+
+एवम्  
+एवम् एतान्  
+एतान्  
+एतान् संश्रिताः  
+संश्रिताः  
+संश्रिताः – thus having res  
+
+thus having res thus having resorted to all these, ted to all these,
+
+ted to all these, स्  
+वदेहेषुस्  
+वदेहेषु परदेहे  
+परदेहे  
+परदेहेषुषुषुषु च अवस्थितं  
+अवस्थितं  
+अवस्थितं सर्वस्य  
+सर्वस्य  
+सर्वस्य कारयितारं  
+कारयितारं  
+कारयितारं पुरुषोत्तमं  
+पुरुषोत्तमं  
+पुरुषोत्तमं माम्  
+माम्  
+माम् अभ्यसूयकाः  
+अभ्यसूयकाः  
+अभ्यसूयकाः - प्रद्विषन्तः  
+प्रद्विषन्तः  
+प्रद्विषन्तः – hating ME who is  
+
+hating ME who is Purushottama, who is responsible for getting all actions done and who is present in their own body and also in others’ bodies,
+
+कुयुक्तिभिः  
+कुयुक्तिभिः मत्स्थितौ  
+मत्स्थितौ  
+मत्स्थितौ दोषम्  
+दोषम्  
+दोषम् आविष्कु  
+आविष्कु  
+आविष्कुर्वन्तो  
+र्वन्तो  
+र्वन्तो – they try to highlight defects in ME by fallacious arguments,  
+
+they try to highlight defects in ME by fallacious arguments,
+
+माम्  
+माम् असहमानाः  
+असहमानाः  
+असहमानाः, , , , - not tolerating ME,  
+
+not tolerating ME,
+
+अहङ्कारादिकान्  
+अहङ्कारादिकान् संश्रिताः  
+संश्रिताः  
+संश्रिताः, , , , - resorting to egoism and other bad qualities,  
+
+resorting to egoism and other bad qualities,
+
+यागादिकं  
+यागादिकं सर्वं  
+सर्वं  
+सर्वं क्रियाजातं  
+क्रियाजातं  
+क्रियाजातं कुर्वते  
+कुर्वते  
+कुर्वते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – they perform Yaga and other  
+
+they perform Yaga and other they perform Yaga and other ho ho host of acts.
+
+st of acts.
+
+Here w Here we can feel Bhashyakarar’s pain in writing about such people who do not accept e can feel Bhashyakarar’s pain in writing about such people who do not accept Bhagavan and who only hate that most compassionate Supreme Brahman without whom nothing can exist or function.
+
+Page 38 of 52
+
+[[P39]] अनन्यापेक्ष: - Swamy deshikan says दाम्भिकयज्ञेतिकर्तव्य  
+ताक्रमं विवृणोति - Bhagavan explains the  
+various things in order that are done in दाम्भिकयज्ञ – yajnas done out of दम्भ – for the sole purpose  
+of showing off that they are performing yajnas. Here अहङ्कार is what is opposed to the view that  
+
+Bhagavan only gets everything done – we do saatvika tyaaga before each karma as
+
+भगवानेव..स्वयमेव कारयति. What is opposed to this kind of thinking is ahankaara – अहमेव सर्वं करोमि  
+as told in bhashya. It is told in bhaarata, यद्यहङ्कारमाश्रित्य यज्ञदानतप:क्रिया: । कुर्वन् तत्फलमाप्नोति  
+पुनरावर्तनं तु तत् ॥ - so that one can endeavour to get rid of such ahankaara.  
+सर्वस्य करणे मब्दलम् एव पर्याप्तम् – This feeling is opposed to what we say in saatvika tyaaga भगवतो  
+बलेन भगवतो वीर्येण भगवत:तेजसा etc.  
+
+Both these ahankaara and bala give rise to darpa – arrogance. That is the root cause of all kinds of ignorance.
+
+One should realize that all इष्टप्राप्ति – attaining the desired and अनिष्टपरिहार – getting rid of  
+undesired things – is all out of भगवत्प्रसाद only. Thinking the other way leads to kaama and  
+krodha. The fact that all these evil qualities because the cause of performing दाम्भिकयज्ञा – is  
+explained in the bhashya starting with अनन्यापेक्ष:.  
+आत्मपरदेहेषु – The सप्तमी विभक्ति – gives अधिकरणार्थ – indicating स्थिति of all beings is due to  
+Bhagavan being present in them. That is well established in shruti as य: प्रुथिव्य  
+ां तिष्ठन्, य आत्मनि  
+तिष्ठन् and so on and shruti says it is for य: पृथिवीम् अन्तरो यमयति, य आत्मानम् अन्तरो यमयति – that HE  
+is अन्तर्यामि. And परदेहेषु indicates he exists in the sharira of a ऋत्विक् also and a तस्कर also. It is to  
+make all engage in action that HE exists. And being most compassionate, HE does हितप्रवर्तन  
+and that quality itself is the cause of असूया for those of आसुरस्वभाव the bhaava. And the mere  
+knowledge of पुरुषोत्तमत्व of Bhagavan was told to be leading to moksha, that itself causes द्वेष  
+and असूया for the demonic natured ones. All these are explained in bhashya as स्वदेहेषु परदेहेषु च  
+अवस्थितं सर्वस्य कारयितारं पुरुषोत्तमं माम् अभ्यसूयकाः.  
+
+And why all these auspicious attributes of Bhagavan are being told is to show that those of
+
+demoniac nature find only faults in such qualities – गुणे दोषत्वबुद्धि: असूया is its lakshana.  
+
+Page 39 of 52
+
+[[P40]] And what Bhagavan said, सर्वस्य चाहं हृदि सन्निविष्ट: मत्त: स्मृति: ज्ञानमपोहनं च (15-15) is only reminded  
+by Bhagavan as मामात्मपरदेहेषु.  
+कुयुक्तिभि: - Fallacious arguments. Swamy Deshikan gives couple of examples – ईश्वरपरतन्त्रत्वे कथं  
+कर्मवश्यता? फलानां कर्ममूलत्वे च किम् ईश्वरेण? And such – If we are dependent on Ishvara, how can we  
+
+be dependent on karmas also? And if fruits are based on past karma, what is the use of
+
+Ishvara? And so on. The lakshana of अनसूया not having asooya is told by Bruhaspati in Atri  
+Smruti is quoted by Swamy Deshikan, न गुणान् गुणिनो हन्ति स्तौति मन्दगुणानपि । नान्यदोषेषु रमते  
+साऽनसूया प्रकीर्तिता । - what is opposed to this is असूया.  
+द्वेष – told as प्रद्विषन्त: प्रकर्षेण द्विषन्त: - is explained as being intolerant – माम् असहमाना: - that those of  
+
+demoniac nature do not tolerate Bhagavan. This is the limit of transgression of Bhagavan’s
+
+orders. This will lead to the entire clan falling into naraka it is said. It is said in Bhaarata, मज्जन्ति  
+पितरस्तस्य नरके शाश्वतीस्समा: । द्विष्याद्यो विबुधश्रेष्ठं देवं नारायणं हरिम् (भा.मो. 356-6) and also, ये द्विषन्ति  
+माहात्मानं न स्मरन्ति च केशवम् । न तेषां पुण्यतीर्थेषु गतिस्संसर्गिणामपि (भा.मो. 336-36). Even those  
+
+associated with such people are doomed it is said.
+
+सर्वं यागादिकम् – Indicates that नामयज्ञै: told earlier is upalakshana to all yajnas.  
+
+Sloka
+</details>

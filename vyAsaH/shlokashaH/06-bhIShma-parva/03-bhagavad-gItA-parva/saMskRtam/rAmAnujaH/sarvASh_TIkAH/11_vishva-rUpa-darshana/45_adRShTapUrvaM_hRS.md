@@ -76,3 +76,203 @@ Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O g
 
 'Sighting what never before was sighted, I am glad (in heart), but troubled in mind. Thy other Form, show Me, Lord!; O Lord of lords! have mercy, O world's Asylum!.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P73]] Sloka 11.45
+
+अदृष्टपूर्वं  
+अदृष्टपूर्वं हृषितोऽस्मि  
+हृषितोऽस्मि  
+हृषितोऽस्मि दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा भयेन  
+भयेन  
+भयेन च प्रव्य  
+थितम्  
+प्रव्य  
+थितम् मनो  
+मनो  
+मनो मेमेमेमे ।  
+तदेव  
+तदेव मेमेमेमे दर्शय  
+दर्शय  
+दर्शय देव  
+देव  
+देव रूपम्  
+रूपम्  
+रूपम् प्रसीद  
+प्रसीद  
+प्रसीद देवेश  
+देवेश  
+देवेश जगन्निवास  
+जगन्निवास  
+जगन्निवास ।।।।।।।। 45 ॥  
+45 ॥  
+देवेश O Lord of all gods, जगन्निवास the abode of entire world अदृष्टपूर्वं दृष्ट्वा having seen the  
+Vishvarupa never seen earlier हृषितोऽस्मि I am overjoyed. भयेन च मे मन: प्रव्य  
+थितम् my mind is  
+distressed with fear too. देव O Lord, तदेव रूपं मे दर्शय please reveal that very same form to me.  
+प्रसीद Be pleased.  
+अदृष्टपूर्वम्  
+अदृष्टपूर्वम् अत्यद्भुतम्  
+अत्यद्भुतम्  
+अत्यद्भुतम् अत्युग्रं  
+अत्युग्रं  
+अत्युग्रं च तव  
+तव  
+तव रूपं  
+रूपं  
+रूपं दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा हृषितः  
+हृषितः  
+हृषितः अस्मि  
+अस्मि  
+अस्मि - प्रीतः  
+प्रीतः  
+प्रीतः अस्मि  
+अस्मि  
+अस्मि । । । । भयेन  
+भयेन  
+भयेन प्रव्य  
+थितं  
+प्रव्य  
+थितं च मेमेमेमे मनः  
+मनः  
+मनः । । । । अतः  
+अतः  
+अतः तद्  
+तद्  
+तद् एव  
+एव  
+तव  
+तव सुप्रसन्नं  
+सुप्रसन्नं  
+सुप्रसन्नं रूपं  
+रूपं  
+रूपं मेमेमेमे दर्शय  
+दर्शय  
+दर्शय । प्रसीद  
+प्रसीद  
+प्रसीद देवेश  
+देवेश  
+देवेश जगन्निवास  
+जगन्निवास  
+जगन्निवास - मयि  
+मयि  
+मयि प्रसादं  
+प्रसादं  
+प्रसादं कुरु  
+कुरु  
+कुरु, , , , देवानां  
+देवानां  
+देवानां ब्रह्मादीनाम्ब्र  
+ह्मादीनाम्ब्र  
+ह्मादीनाम् अपि  
+अपि  
+अपि ईश  
+ईश  
+ईश, , , , निखिल  
+निखिल  
+जगदाश्रयभूत  
+जगदाश्रयभूत ।  
+अदृष्टपूर्वम्  
+अदृष्टपूर्वम् अत्यद्भुतम्  
+अत्यद्भुतम्  
+अत्यद्भुतम् अत्युग्रं  
+अत्युग्रं  
+अत्युग्रं च तव  
+तव  
+तव रूपं  
+रूपं  
+रूपं दृष्ट्वा  
+दृष्ट्वा  
+दृष्ट्वा हृषितः  
+हृषितः  
+हृषितः अस्मि  
+अस्मि  
+अस्मि - प्रीतः  
+प्रीतः  
+प्रीतः अस्मि  
+अस्मि  
+अस्मि – Having seen your form which is  
+
+Having seen your form which is never seen before, which is most marvelous, most fearsome, I am joyed meaning delighted.
+
+भयेन  
+भयेन प्रव्य  
+थितं  
+प्रव्य  
+थितं च मेमेमेमे मनः  
+मनः  
+मनः । । । । अतः  
+अतः  
+अतः तद्  
+तद्  
+तद् एव  
+एव  
+एव तव  
+तव  
+तव सुप्रसन्नं  
+सुप्रसन्नं  
+सुप्रसन्नं रूपं  
+रूपं  
+रूपं मेमेमेमे दर्शय  
+दर्शय  
+दर्शय - My mind is troubled with fear too. So  
+
+My mind is troubled with fear too. So please reveal that same mo please reveal that same most pleasing form of yours.
+
+st pleasing form of yours.
+
+प्रसीद  
+प्रसीद देवेश  
+देवेश  
+देवेश जगन्निवास  
+जगन्निवास  
+जगन्निवास - मयि  
+मयि  
+मयि प्रसादं  
+प्रसादं  
+प्रसादं कुरु  
+कुरु  
+कुरु, , , , देवानां  
+देवानां  
+देवानां ब्रह्मादीनाम्ब्र  
+ह्मादीनाम्ब्र  
+ह्मादीनाम् अपि  
+अपि  
+अपि ईश  
+ईश  
+ईश, , , , निखिल  
+निखिल  
+निखिल जगदाश्रयभूत  
+जगदाश्रयभूत  
+जगदाश्रयभूत – Have mercy on  
+
+Have mercy on me, O Lord of even Gods such as Brahma and others, the abode of the entire world. Page 73 of 89
+
+[[P74]] अदृष्टपूर्वम् – Some which is seen earlier can be marvelous though wonderful. But this form is  
+unseen so far and so bhashya is अत्यद्भुतम्. ऋग्वेद says कस्तद्वेद महदद्भुतम् for Bhagavan’s form.  
+भयेन च प्रव्य  
+थितम् – What Arjuna said as अख्याहि को मे भवानुग्ररूपम् is explained as अत्युग्रम्. The  
+adjective अति means most, there is nothing beyond that. Most terrifying form. The word च in भयेन  
+च indicates it is to be taken together with हृषितोऽस्मि and so bhashya is प्रव्य  
+थितं च मे मन:. हर्ष and व्य  
+थे happened at the same time is the bhaava.  
+
+The first half of sloka shows that the vishvarupa of Bhagavan created love along with distress of mind and so Arjuna prays Krishna to show him his previous form which was only pleasing
+
+without causing any fear and that is indicated as अत: in bhashya. अत: तदेव सुप्रसन्नम्.  
+तदेव मे दर्शय – Here तत् indicates the form of Krishna before HE started to reveal HIS wonderful  
+
+cosmic form.
+
+मे दर्शय – मे indicates to me who has surrendered unto you. You should protect one who has  
+
+surrendered unto you and so please withdraw this fierce form and reveal your earlier pleasing form is the meaning.
+
+जगन्निवास – Arjuna was seeing that the whole world was resting in Bhagavan’s form as he said  
+तत्रैकस्थं जगत् कृत्स्नम् (11-13).
+</details>

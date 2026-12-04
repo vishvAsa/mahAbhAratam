@@ -112,3 +112,218 @@ Sri Krsna proceeds to explain that knowledge about His real nature, which is bey
 
 'Not the hosts of Suras, nor the Maharshis, ken My Greatness; (for) verily am I, every way, the prior to Devas and Maharshis.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P3]] Sloka 10.2
+
+न मेमेमेमे विदुः  
+विदुः  
+विदुः सुरगणाः  
+सुरगणाः  
+सुरगणाः प्रभवं  
+प्रभवं  
+प्रभवं न महर्षयः  
+महर्षयः  
+महर्षयः ।  
+अहमादिर्हि  
+अहमादिर्हि देवानां  
+देवानां  
+देवानां महर्षीणां  
+महर्षीणां  
+महर्षीणां च सर्वशः  
+सर्वशः  
+सर्वशः ।।।।।।।। 2 ॥  
+2 ॥  
+महर्षय: Great sages, सुरगणा: groups of demi-gods, मे प्रभवं नविदु: do not know my greatness. देवानां  
+महर्षीणां च For all great sages and demi-gods, सर्वश: in every way अहम् आदि: हि I am the primeval  
+
+cause.
+
+सुरगणा  
+सुरगणा: महर्षयः  
+महर्षयः  
+महर्षयः च अतीन्द्रियार्थदर्शिनः  
+अतीन्द्रियार्थदर्शिनः  
+अतीन्द्रियार्थदर्शिनः अधिकतरज्ञाना  
+अधिकतरज्ञाना  
+अधिकतरज्ञाना अपि  
+अपि  
+अपि मेमेमेमे प्रभवं  
+प्रभवं  
+प्रभवं - प्रभावं  
+प्रभावं  
+प्रभावं न विदुः  
+विदुः  
+विदुः - मम  
+मम  
+मम नाम  
+नाम  
+नाम-कर्म  
+कर्म  
+कर्म-स्  
+वरूपस्वभावादिकंस्  
+वरूपस्वभावादिकं न जानन्ति  
+जानन्ति  
+जानन्ति । यतः  
+यतः  
+यतः तेषां  
+तेषां  
+तेषां देवानां  
+देवानां  
+देवानां महर्षीणां  
+महर्षीणां  
+महर्षीणां च सर्वशः  
+सर्वशः  
+सर्वशः अहम्  
+अहम्  
+अहम् आदिः  
+आदिः  
+आदिः - तेषां  
+तेषां  
+तेषां स्वरूपस्यस्  
+वरूपस्यस्  
+वरूपस्य ज्ञानशक्त्यादेः  
+ज्ञानशक्त्यादेः  
+ज्ञानशक्त्यादेः च  
+अहम्  
+अहम् एव  
+एव  
+एव आदिः  
+आदिः  
+आदिः । तेषां  
+तेषां  
+तेषां देवत्व  
+देवत्व  
+देवत्व-देवऋषित्वादिहेतुभूत  
+देवऋषित्वादिहेतुभूत  
+देवऋषित्वादिहेतुभूत-पुण्यानुगुणं  
+पुण्यानुगुणं  
+पुण्यानुगुणं मया  
+मया  
+मया दत्तं  
+दत्तं  
+दत्तं ज्ञानं  
+ज्ञानं  
+ज्ञानं परिमितम्  
+परिमितम्  
+परिमितम्, , , , अतः  
+अतः  
+अतः तेतेतेते परिमितज्ञानाः  
+परिमितज्ञानाः  
+मत्स्वरूपकादिकं  
+मत्स्वरूपकादिकं यथावत्  
+यथावत्  
+यथावत् न जानन्ति  
+जानन्ति  
+जानन्ति ।  
+सुरगणा  
+सुरगणा: : : : महर्षयः  
+महर्षयः  
+महर्षयः च अतीन्द्रियार्थदर्शिनः  
+अतीन्द्रियार्थदर्शिनः  
+अतीन्द्रियार्थदर्शिनः अधिकतरज्ञाना  
+अधिकतरज्ञाना  
+अधिकतरज्ञाना अपि  
+अपि  
+अपि मेमेमेमे प्रभवं  
+प्रभवं  
+प्रभवं - प्रभावं  
+प्रभावं  
+प्रभावं न विदुः  
+विदुः  
+विदुः - मम  
+मम  
+मम नाम  
+नाम  
+नाम-कर्म  
+कर्म  
+कर्म-स्  
+वरूपस्वभावादिकंस्  
+वरूपस्वभावादिकं न जान  
+जान  
+जानन्ति  
+न्ति  
+न्ति - Though the groups of gods and great sages who are capable of  
+
+Though the groups of gods and great sages who are capable of Page 3 of 77 [[P4]] supersensory perception and thus have much greater knowledge compared to others, they do not comprehend my greatness. Means they do not comprehend my name, acts, nature and others.
+
+यतः  
+यतः तेतेतेतेषां  
+षां  
+षां देवानां  
+देवानां  
+देवानां महर्षीणां  
+महर्षीणां  
+महर्षीणां च सर्वशः  
+सर्वशः  
+सर्वशः अहम्  
+अहम्  
+अहम् आदिः  
+आदिः  
+आदिः - तेषां  
+तेषां  
+तेषां स्वरूपस्यस्  
+वरूपस्यस्  
+वरूपस्य ज्ञानशक्त्यादेः  
+ज्ञानशक्त्यादेः  
+ज्ञानशक्त्यादेः च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव आदिः  
+आदिः  
+आदिः - Because  
+
+Because Because of of the the reason reason reason that that that I am the cause of those gods and great sages in all aspects for the same reason I am the cause of those gods and great sages in all aspects for the same reason I am only the cause of their very nature, knowledge, pow I am only the cause of their very nature, knowledge, power and others. er and others.
+
+तेषां  
+तेषां देवत्व  
+देवत्व  
+देवत्व-देवऋषित्वादिहेतुभूत  
+देवऋषित्वादिहेतुभूत  
+देवऋषित्वादिहेतुभूत-पुण्यानुगुणं  
+पुण्यानुगुणं  
+पुण्यानुगुणं मया  
+मया  
+मया दत्तं  
+दत्तं  
+दत्तं ज्ञानं  
+ज्ञानं  
+ज्ञानं परिमितम्  
+परिमितम्  
+परिमितम्, , , , अतः  
+अतः  
+अतः तेतेतेते परिमितज्ञानाः  
+परिमितज्ञानाः  
+परिमितज्ञानाः मत्स्वरूपकादिकं  
+मत्स्वरूपकादिकं  
+मत्स्वरूपकादिकं यथावत्  
+यथावत्  
+न जानन्ति  
+जानन्ति  
+जानन्ति - The knowledge which I have bestowed upon them as per their meritorious deeds  
+
+The knowledge which I have bestowed upon them as per their meritorious deeds according to whcih they have attai according to whcih they have attained the position of god, maharshi etc., that knowledge is ned the position of god, maharshi etc., that knowledge is limited. So they are all of limited knowledge and they do not know my nature and others as it exists.
+
+The knowledge that is going to be imparted now is very very difficult to get and is to be highly revered Bhagavan says.
+
+न मे विदु: प्रभवम् – The meaning of प्रभवम् is not origin but प्रभाव because for Bhagavan there is no  
+उत्पत्ति or birth which is कर्माधीन and so knowledge of that is not meant here. Even in the next  
+sloka यो माम् अजमनादिं च – the knowledge of HIS प्रभाव only is told. And that प्रभाव includes नाम,  
+कर्म, स्वरूप, स्वभाव etc.  
+सर्वश: - Mula sloka is अहमादिर्हि देवानां महर्षीणां च सर्वश: - the word सर्वश: does not mean all gods or  
+groups of gods etc because that is already indicated in the plural usage of देवानाम्. So meaning  
+of सर्वश: is explained in bhashya as स्वरूप, ज्ञान, शक्ति etc. So the powers and knowledge of Gods  
+
+and Sages was given to them by Bhagavan only according to the meritorious deeds done by
+
+them. That is limited and hence they cannot know HIS प्रभाव. That is told by shruti as – को अद्धा  
+वेद क इह प्रवोचत् । कुत आजाता कुत इयं विसृष्टि: । अर्वाग्देवा अस्य विसर्जनाय । अथा को वेद यत आ बभूव । … यो  
+अस्याध्यक्ष: परमे व्य  
+ोमन् । सो अङ्ग वेद यदि वा न वेद । (ऋ. 2-8-9-76) – the meaning is same as यतो वाचो  
+निवर्तन्ते अप्राप्य मनसा सह. In Smruti it is said – यन्न देवा न मुनय: नचाहं न च शंकर: । जानन्ति परमेशस्य  
+तद्विष्णो: परमं पदम् (वि. 1-9-55).  
+
+Page 4 of 77
+</details>

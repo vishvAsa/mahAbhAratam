@@ -117,3 +117,178 @@ The meaning is that having been liberated from the bonds of Prakrti, he attains 
 
 'Even he who has the (mere) desire to know Yoga passes beyond the name-greatfootnote{Name-great or the infinite matter-expanse, the greatness of which consists in having names and forms. The Nameless-Great is the Omnipresent Spirit, in contrast with the name-great (matter-stuff)} (ṣabda-brahma).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P67]] Sloka 44 Sloka 44 – second half second half
+
+जिज्ञासुरपि  
+जिज्ञासुरपि योगस्य  
+योगस्य  
+योगस्य शब्दब्रह्मातिवर्तते  
+शब्दब्रह्मातिवर्तते  
+शब्दब्रह्मातिवर्तते ।।।।।।।। 44 ॥  
+44 ॥  
+योगस्य जिज्ञासुरपि One who is interested in knowing the greatness of practicing Yoga also शब्दब्रह्म  
+अतिवर्तते will cross over the contact with Prakruti.  
+
+Page 67 of 78
+
+[[P68]] अप्रवृत्तयोगो  
+अप्रवृत्तयोगो योगे  
+योगे  
+योगे जिज्ञासुः  
+जिज्ञासुः  
+जिज्ञासुः अपि  
+अपि  
+अपि ततः  
+ततः  
+ततः चलितमानसः  
+चलितमानसः  
+चलितमानसः पुनरपि  
+पुनरपि  
+पुनरपि ताम्  
+ताम्  
+ताम् एव  
+एव  
+एव जिज्ञासां  
+जिज्ञासां  
+जिज्ञासां प्राप्य  
+प्राप्य  
+प्राप्य कर्मयोगादिकं  
+कर्मयोगादिकं  
+कर्मयोगादिकं योगम्  
+योगम्  
+योगम् अनुष्ठाय  
+अनुष्ठाय  
+शब्दब्रह्म  
+शब्दब्रह्म अतिवर्तते  
+अतिवर्तते  
+अतिवर्तते - One who has not started to practice  
+
+One who has not started to practice One who has not started to practice Yoga and one who is interested in Yoga and one who is interested in realizing the nature of the Self through practice of Yoga realizing the nature of the Self through practice of Yoga – even they get distracted and turn even they get distracted and turn away from such thoughts, will again get that same desire and will practice Yoga which has beginning in Karmayoga and then transc beginning in Karmayoga and then transcends ends
+
+ends शब्दब्रह्म  
+शब्दब्रह्म  
+शब्दब्रह्म - this world of Prakruti.  
+
+this world of Prakruti.
+
+शब्दब्रह्म  
+शब्दब्रह्म – देव  
+देव  
+देव मनुष्य  
+मनुष्य  
+मनुष्य पृथिव्य  
+न्तरिक्ष  
+पृथिव्य  
+न्तरिक्ष स्वर्गादिस्  
+वर्गादिस्  
+वर्गादि शब्दाभिलापयोग्यं  
+शब्दाभिलापयोग्यं  
+शब्दाभिलापयोग्यं ब्रह्मब्र  
+ह्मब्र  
+ह्म - प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः, , , , प्रकृतिबन्धाद्  
+प्रकृतिबन्धाद्  
+प्रकृतिबन्धाद् विमुक्तो  
+विमुक्तो  
+देवमनुष्यादिशब्दाभिलापानर्हं  
+देवमनुष्यादिशब्दाभिलापानर्हं ज्ञानानन्दैकतानम्  
+ज्ञानानन्दैकतानम्  
+ज्ञानानन्दैकतानम् आत्मानं  
+आत्मानं  
+आत्मानं प्राप्नोति  
+प्राप्नोति  
+प्राप्नोति इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः - शब्दब्रह्म  
+शब्दब्रह्म  
+शब्दब्रह्म means  
+
+means
+
+means ब्रह्मब्र  
+ह्मब्र  
+ह्म whi  
+
+whi which gets called ch gets called by the names such as
+
+by the names such as देव  
+देव  
+देव, , , , मनुष्य  
+मनुष्य  
+मनुष्य, , , , पृथिवी  
+पृथिवी  
+पृथिवी, , , , अन्तरिक्ष  
+अन्तरिक्ष  
+अन्तरिक्ष, , , , स्वर्गस्  
+वर्गस्  
+वर्ग etc. That is  
+
+etc. That is
+
+etc. That is प्रकृति  
+प्रकृति  
+प्रकृति which is the order of  
+
+which is the order of
+
+which is the order of अचित्  
+अचित्  
+
+or matter. So it means such a one will get released form the bondage of Prakruti and will not be eligible to be called by names such eligible to be called by names such as as
+
+as देव  
+देव  
+देव, , , , मनुष्य  
+मनुष्य  
+मनुष्य etc and will realize the nature of the Self who is  
+
+etc and will realize the nature of the Self who is
+
+ज्ञानानन्दैक  
+ज्ञानानन्दैक स्वरूपस्  
+वरूपस्  
+वरूप of it the nature of bliss and consciousness.  
+
+of it the nature of bliss and consciousness.
+
+अप्रवृत्तयोगो योगे जिज्ञासुः अपि – The word जिज्ञासु is mula means one who is interested in practicing  
+Yoga but has not yet started it and that is indicated in bhashya as अप्रवृत्तयोग:.  
+ततः चलितमानसः पुनरपि ताम् एव जिज्ञासां प्राप्य – hose who are in different stages would get benefited  
+accordingly is indicated in Tatparya chandrika as – योगिन: चलितस्य योग:, प्रक्रान्तयोगस्य चलितस्य तत्  
+प्रक्रम:, योगमारुरुक्षो: चलितस्य आरुरुक्षा इति तत्तदवस्थानुरूपं प्रतिसमाधानमिति भाव: । One who has fallen  
+
+away while being in advanced stage of Yoga would get to continue Yoga, one who has just started but got discontinued would get to start again and one who desires to practice Yoga but his desire gets disturbed would get the desire again and reach other states etc. and thus the respective states for the three states of discontinuity would be gained is to be understood.
+
+कर्मयोगादिकं योगम् अनुष्ठाय – Meaning of कर्मयोगादिकम् in Bhashya is karma yoga, Jnanayoga etc. Or,  
+the karmayoga which is the starting phase of Yoga which leads to आत्मावलोकन.  
+शब्दब्रह्म अतिवर्तते । शब्दब्रह्म – देव मनुष्य पृथिव्य  
+न्तरिक्ष स्वर्गादि शब्दाभिलापयोग्यं ब्रह्म - प्रकृतिः, प्रकृतिबन्धाद्  
+विमुक्तो देवमनुष्यादिशब्दाभिलापानर्हं ज्ञानानन्दैकतानम् आत्मानं प्राप्नोति इत्यर्थः – The meaning of शब्दब्रह्म is to  
+be understood according to context. Here ब्रह्म does not mean परब्रह्म as it is qualified by शब्द and  
+the aspect of अतिवर्तते would not be proper too. It is also not about जीवात्मा or वेद due to the same  
+reason, though in other contexts the word ब्रह्म might mean any of these. शब्दब्रह्म might mean  
+
+Page 68 of 78
+
+[[P69]] Vedas also in some context but here due to its being told as अतिवर्तते that would be  
+unreasonable or अनुपपन्न. It cannot also be mere knowledge generated from शब्द as one who  
+
+wants to acquire the knowledge of Yoga cannot cross over it. So considering all these,
+
+Bhashyakarar gives the meaning of प्रकृति. Even in Bhagavadgita, the word ब्रह्म is used for प्रकृति  
+as मम योनिर्महद्ब्रह्म तस्मिन् गर्भं दधाम्यहम् and crossing over it is also needed. It is told as शब्दब्रह्म to  
+indicate that this matter or प्रकृति gets modified into भोग्य, भोगोपकरण and भोगस्थान etc. that is  
+
+object of enjoyments, instruments of enjoyment and places of enjoyment etc. That all these
+
+modified forms of प्रकृति are called by different names is known from पुरुषसूक्त as ‘सर्वाणि रूपाणि  
+विचित्य धीर: । नामानि कृत्वा अभिवदन् यदास्ते ।‘, where नामानि कृत्वा shows this aspect. The manifested  
+forms of प्रकृति are called by the names of देव, मनुष्य, वृक्ष, पर्वत, अन्तरिक्ष, स्वर्ग and so on.  
+The aspect of crossing over is told as प्रकृतिबन्धात् विमुक्त: and that state is the natural state of the  
+soul as told in Vishnu purana ‘पुमान्न देवो न नर: न पशु: न च पादप:’ (वि.पु. 2-13-98) and in पाञ्चरात्र आगम  
+as ‘ज्ञानानन्दमयस्त्वात्मा शेषो हि परमात्मन:’ (पाञ्चरात्र).
+</details>

@@ -157,3 +157,640 @@ Sri Krsna clearly states later on, 'O Arjuna, I become before long their redeeme
 
 'Of those who thus—Thy bhaktas—ever devout, worship Thee, and of those who betake to the Imperishable-Immanifest, which are the better informed of yoga?
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P1]] Sloka 12.1
+
+भाष्यावतारिका  
+भाष्यावतारिका -  
+भक्तियोगनिष्ठानां  
+भक्तियोगनिष्ठानां प्राप्यभूतस्य  
+प्राप्यभूतस्य  
+प्राप्यभूतस्य परस्य  
+परस्य  
+परस्य ब्रह्मणोब्र  
+ह्मणोब्र  
+ह्मणो भगवतो  
+भगवतो  
+भगवतो नारायणस्य  
+नारायणस्य  
+नारायणस्य निरङ्कुशैश्वर्यं  
+निरङ्कुशैश्वर्यं  
+निरङ्कुशैश्वर्यं साक्षात्कर्तुकामाय  
+साक्षात्कर्तुकामाय  
+साक्षात्कर्तुकामाय अर्जुनाय  
+अर्जुनाय  
+अनवधिकातिशय  
+अनवधिकातिशय-कारुण्यौदार्य  
+कारुण्यौदार्य  
+कारुण्यौदार्य-सौशील्यादि  
+सौशील्यादि  
+सौशील्यादि-गुणसागरेण  
+गुणसागरेण  
+गुणसागरेण सत्यसंकल्पेन  
+सत्यसंकल्पेन  
+सत्यसंकल्पेन भगवता  
+भगवता  
+भगवता स्वैश्वर्यंस्  
+वैश्वर्यंस्  
+वैश्वर्यं यथावद्  
+यथावद्  
+यथावद् अवस्थितं  
+अवस्थितं  
+अवस्थितं दर्शितम्  
+दर्शितम्  
+दर्शितम् । उक्तं  
+उक्तं  
+च तत्त्वतो  
+तत्त्वतो  
+तत्त्वतो भगवज्ज्ञान  
+भगवज्ज्ञान  
+भगवज्ज्ञान-दर्शनप्राप्तीनाम्  
+दर्शनप्राप्तीनाम्  
+दर्शनप्राप्तीनाम् ऐकान्तिकात्यन्तिक  
+ऐकान्तिकात्यन्तिक  
+ऐकान्तिकात्यन्तिक-भगवद्भक्त्यैकलभ्यत्वम्  
+भगवद्भक्त्यैकलभ्यत्वम्  
+भगवद्भक्त्यैकलभ्यत्वम् । अनन्तरम्  
+अनन्तरम्  
+अनन्तरम् आत्मप्राप्तिसाधनभूता  
+आत्मप्राप्तिसाधनभूता  
+आत्मप्राप्तिसाधनभूतात्त्त्त्  
+आत्मोपासना  
+आत्मोपासनात्त्त्त् भक्तिरूपस्य  
+भक्तिरूपस्य  
+भक्तिरूपस्य भगवदुपासनस्य  
+भगवदुपासनस्य  
+भगवदुपासनस्य स्वसाध्यनिष्पादनेस्  
+वसाध्यनिष्पादनेस्  
+वसाध्यनिष्पादने शैᯚयात्  
+शैᯚयात्  
+शैᯚयात् सुसुसुसुसुसुसुसुखोपादानत्वात्  
+खोपादानत्वात्  
+खोपादानत्वात् च श्रैष्ठ्यम्  
+श्रैष्ठ्यम्  
+श्रैष्ठ्यम्; ; ; ;  
+भगवदुपासनोपायः  
+भगवदुपासनोपायः च, तदशक्तस्य  
+तदशक्तस्य  
+तदशक्तस्य अक्षरनिष्ठता  
+अक्षरनिष्ठता  
+अक्षरनिष्ठता तदपेक्षिताः  
+तदपेक्षिताः  
+तदपेक्षिताः च उच्यन्ते  
+उच्यन्ते  
+उच्यन्ते । भगवदुपासनस्य  
+भगवदुपासनस्य  
+भगवदुपासनस्य प्राप्यभूतोपास्यश्रैष्ठ्यात्  
+प्राप्यभूतोपास्यश्रैष्ठ्यात्  
+प्राप्यभूतोपास्यश्रैष्ठ्यात्, , , , श्रैष्ठ्यं  
+श्रैष्ठ्यं  
+तुतुतुतु 'योगिनामपि  
+योगिनामपि  
+योगिनामपि सर्वेषां  
+सर्वेषां  
+सर्वेषां मद्गतेनान्तरात्मना  
+मद्गतेनान्तरात्मना  
+मद्गतेनान्तरात्मना । श्रद्धा  
+श्रद्धा  
+श्रद्धावान्  
+वान्  
+वान् भजते  
+भजते  
+भजते यो  
+यो  
+यो मां  
+मां  
+मां स मेमेमेमे युक्ततमो  
+युक्ततमो  
+युक्ततमो मतः  
+मतः  
+मतः ।' (6  
+
+' (6 ' (6-47)
+
+47)
+
+47) इत्यत्र  
+इत्यत्र  
+इत्यत्र उक्तम्  
+उक्तम्  
+उक्तम् ।  
+भक्तियोगनिष्ठानां  
+भक्तियोगनिष्ठानां प्राप्यभूतस्य  
+प्राप्यभूतस्य  
+प्राप्यभूतस्य परस्य  
+परस्य  
+परस्य ब्रह्मणोब्र  
+ह्मणोब्र  
+ह्मणो भगवतो  
+भगवतो  
+भगवतो नारायणस्य  
+नारायणस्य  
+नारायणस्य निरङ्कुशैश्वर्यं  
+निरङ्कुशैश्वर्यं  
+निरङ्कुशैश्वर्यं साक्षात्कर्तुकामाय  
+साक्षात्कर्तुकामाय  
+साक्षात्कर्तुकामाय अर्जुनाय  
+अर्जुनाय  
+अर्जुनाय – To  
+
+To Arjuna, who wanted to get a direct perception of Arjuna, who wanted to get a direct perception of the the the unchallenged Supreme Lordship unchallenged Supreme Lordship unchallenged Supreme Lordship of of Parabrahman who is none other than Bhagavan Narayana, the one to be attained by those steadfast in Bhaktiyoga,
+
+अनवधिकातिशय  
+अनवधिकातिशय-कारुण्यौदार्य  
+कारुण्यौदार्य  
+कारुण्यौदार्य-सौशील्यादि  
+सौशील्यादि  
+सौशील्यादि-गुणसागरेण  
+गुणसागरेण  
+गुणसागरेण सत्यसंकल्पेन  
+सत्यसंकल्पेन  
+सत्यसंकल्पेन भगवता  
+भगवता  
+भगवता स्वैश्वर्यंस्  
+वैश्वर्यंस्  
+वैश्वर्यं यथावद्  
+यथावद्  
+यथावद् अवस्थितं  
+अवस्थितं  
+अवस्थितं दर्शितम्  
+दर्शितम्  
+दर्शितम् – The  
+
+The Supreme Lordship was revealed as it is by Bhagavan who is of True Will and an ocean of attributes of unsurpassable excellence such as compassion, benevolence, affability etc.
+
+उक्तं  
+उक्तं च तत्त्वतो  
+तत्त्वतो  
+तत्त्वतो भगवज्ज्ञान  
+भगवज्ज्ञान  
+भगवज्ज्ञान-दर्शनप्राप्तीनाम्  
+दर्शनप्राप्तीनाम्  
+दर्शनप्राप्तीनाम् ऐकान्तिकात्यन्तिक  
+ऐकान्तिकात्यन्तिक  
+ऐकान्तिकात्यन्तिक-भगवद्भक्त्यैकलभ्य  
+भगवद्भक्त्यैकलभ्य  
+भगवद्भक्त्यैकलभ्यत्वम्  
+त्वम्  
+त्वम् – It was also told that the  
+
+It was also told that the knowledge, vision and attainment of Bhagavan was possible only through absolute devotion that is single that is single-minded and undiluted.
+
+minded and undiluted.
+
+Page 1 of 40
+
+[[P2]] अनन्तरम्  
+अनन्तरम् आत्मप्राप्तिसाधनभूतात्  
+आत्मप्राप्तिसाधनभूतात्  
+आत्मप्राप्तिसाधनभूतात् आत्मोपासनात्  
+आत्मोपासनात्  
+आत्मोपासनात् भक्तिरूपस्य  
+भक्तिरूपस्य  
+भक्तिरूपस्य भगवदुपासनस्य  
+भगवदुपासनस्य  
+भगवदुपासनस्य स्वसाध्यनिष्पादनेस्  
+वसाध्यनिष्पादनेस्  
+वसाध्यनिष्पादने शैᯚया  
+शैᯚया  
+शैᯚयात्त्त्त्  
+सुसुखोपादानत्वात्  
+सुसुखोपादानत्वात् च श्रैष्ठ्यम्  
+श्रैष्ठ्यम्  
+श्रैष्ठ्यम्; - And then here in this chapter, superiority of the loving meditation on  
+
+And then here in this chapter, superiority of the loving meditation on Bhagavan over the meditation on Jivatman for attaining the nature of the Individual Self because of yielding the desired fruit sooner and also bein because of yielding the desired fruit sooner and also being adoptable without difficulty g adoptable without difficulty g adoptable without difficulty,
+
+भगवदुपासनोपायः  
+भगवदुपासनोपायः च, , , , तदशक्तस्य  
+तदशक्तस्य  
+तदशक्तस्य अक्षरनिष्ठता  
+अक्षरनिष्ठता  
+अक्षरनिष्ठता तदपेक्षिताः  
+तदपेक्षिताः  
+तदपेक्षिताः च उच्यन्ते  
+उच्यन्ते  
+उच्यन्ते – And the means to meditate on  
+
+And the means to meditate on Bhagavan and for one who is incapable of that, steadfastness on the Individual Self as the means and its requisites are all going means and its requisites are all going to be told.
+
+to be told.
+
+भगवदुपासनस्य  
+भगवदुपासनस्य प्राप्यभूतोपास्यश्रैष्ठ्यात्  
+प्राप्यभूतोपास्यश्रैष्ठ्यात्  
+प्राप्यभूतोपास्यश्रैष्ठ्यात्, , , , - The superiority of meditation of Bhagavan  
+
+The superiority of meditation of Bhagavan
+
+The superiority of meditation of Bhagavan – भगवदुपासना  
+भगवदुपासना  
+भगवदुपासना is  
+
+is due to that fact of the superiority of the object of attainment itself;
+
+श्रैष्ठ्यं  
+श्रैष्ठ्यं तुतुतुतु 'योगिनामपि  
+योगिनामपि  
+योगिनामपि सर्वेषां  
+सर्वेषां  
+सर्वेषां मद्गतेनान्तरात्मना  
+मद्गतेनान्तरात्मना  
+मद्गतेनान्तरात्मना । श्रद्धावान्  
+श्रद्धावान्  
+श्रद्धावान् भजते  
+जते  
+जते यो  
+यो  
+यो मां  
+मां  
+मां स मेमेमेमे युक्ततमो  
+युक्ततमो  
+युक्ततमो मतः  
+मतः  
+मतः ।' (6  
+
+' (6 ' (6-47)
+
+47)
+
+47) इत्यत्र  
+इत्यत्र  
+इत्यत्र उक्तम्  
+उक्तम्  
+उक्तम् –  
+
+That superiority was told in, ‘Compared to all the Yogis told earlier and those steadfast in mere penance and other things, one who worships ME having established his mind on ME and has the urgency to the urgency to attain, is superior among Yogis. That is my opinion’. attain, is superior among Yogis. That is my opinion’.
+
+The aspect of superiority of Bhakti is told in this chapter. The reason why Bhagavan revealed HIS consic form is Arjuna’s desire to have such vision. The cause of gracing Arjuna with the vision of Cosmic form was Bhagavan’s divine qualities such as unlimited compassion and
+
+others. Bhashyakarar indicates that reason why भगवदुपासना is superior is because of the  
+
+superiority of the object of meditation. The main aspects of the teachings of this chapter are
+
+summarized in this भाष्यावतारिका. Bhagavad Yamunacharya summarises the teachings of 12th  
+
+chapter as:
+
+भक्ते: श्रैष्ठ्यम् उपायोक्तिरशक्तस्य आत्मनिष्ठता । तत्प्रकारास्त्वतिप्रीति: भक्ते: द्वादश उच्यते ॥  
+
+The superiority of Bhakti and for those incapable of that, contemplation on Individual Self and
+
+the प्रकाराs for karmayoga and others told as अद्वेष्टा सर्वभूतानाम् etc and supreme loving devotion  
+
+needed for Bhakti are told in this chapter.
+
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+एवं  
+एवं सततयुक्ता  
+सततयुक्ता  
+सततयुक्ता येयेयेये भक्तास्त्वां  
+भक्तास्त्वां  
+भक्तास्त्वां पर्युपासते  
+पर्युपासते  
+पर्युपासते ।  
+
+Page 2 of 40
+
+[[P3]] येयेयेये चाप्यक्षरमव्य  
+क्तं  
+चाप्यक्षरमव्य  
+क्तं तेषां  
+तेषां  
+तेषां केकेकेके योगवित्तमाः  
+योगवित्तमाः  
+योगवित्तमाः ।।।।।।।। 1 ॥  
+1 ॥  
+एवं In this way, सतत युक्ता: ये भक्ता: the Bhaktiyogis who are always thinking of you as the utmost  
+goal त्वां पर्युपासते meditate on you totally च येऽपि and those अव्य  
+क्तम् अक्षरं who meditate on the  
+nature of the Individual Self who is unseen by our eyes and other senses तेषां के योगवित्तमा:  
+
+among these two types of meditators, who attains their goal sooner?
+
+एवं  
+एवं - 'मत्कर्मकृत्  
+मत्कर्मकृत्  
+मत्कर्मकृत्' (11  
+
+' (11 ' (11-55)
+
+55)
+
+55) इत्यादिना  
+इत्यादिना  
+इत्यादिना उक्तेन  
+उक्तेन  
+उक्तेन प्रकारेण  
+प्रकारेण  
+प्रकारेण, सततयुक्ताः  
+सततयुक्ताः  
+सततयुक्ताः - भगवन्तं  
+भगवन्तं  
+भगवन्तं त्वाम्  
+त्वाम्  
+त्वाम् एव  
+एव  
+एव परं  
+परं  
+परं प्राप्यं  
+प्राप्यं  
+प्राप्यं मन्वाना  
+मन्वाना  
+मन्वाना:,:,:,:, येयेयेये भक्ताः  
+भक्ताः  
+भक्ताः, त्वां  
+त्वां  
+- सकलविभूतियुक्तम्  
+सकलविभूतियुक्तम्  
+सकलविभूतियुक्तम् अनवधिकातिशय  
+अनवधिकातिशय  
+अनवधिकातिशय-सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य-सौशील्य  
+सौशील्य  
+सौशील्य-सार्वज्ञ्य  
+सार्वज्ञ्य  
+सार्वज्ञ्य-सत्यसंकल्पत्वाद्यनन्तगुणसागरं  
+सत्यसंकल्पत्वाद्यनन्तगुणसागरं  
+सत्यसंकल्पत्वाद्यनन्तगुणसागरं परिपूर्णम्  
+परिपूर्णम्  
+परिपूर्णम् उपासते  
+उपासते  
+उपासते; येयेयेये च  
+अपि  
+अपि अक्षरं  
+अक्षरं  
+अक्षरं – प्रत्यगात्मस्वरूपं  
+प्रत्यगात्मस्वरूपं  
+प्रत्यगात्मस्वरूपं, तदेव  
+देव  
+देव च अव्य  
+क्तं  
+अव्य  
+क्तं – चक्षुरादिकर  
+चक्षुरादिकर  
+चक्षुरादिकरण-अनभिव्य  
+क्तस्वरूपम्  
+अनभिव्य  
+क्तस्वरूपम् उपासते  
+उपासते  
+उपासते; तेषाम्  
+तेषाम्  
+तेषाम् उभयेषां  
+उभयेषां  
+उभयेषां केकेकेके  
+योगवित्तमाः  
+योगवित्तमाः - केकेकेके स्वसाध्यंस्  
+वसाध्यंस्  
+वसाध्यं प्रति  
+प्रति  
+प्रति शीघ्रगामिनः  
+शीघ्रगामिनः  
+शीघ्रगामिनः इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । 'भवामि  
+भवामि  
+भवामि न चिरात्पार्थ  
+चिरात्पार्थ  
+चिरात्पार्थ मय्यावेशितचेतसाम्  
+मय्यावेशितचेतसाम्  
+मय्यावेशितचेतसाम् ।।।।।।।।' (12  
+
+' (12 ' (12-7)
+
+7)
+
+7) इति  
+इति  
+इति उत्तरत्र  
+उत्तरत्र  
+योगवित्तमत्वं  
+योगवित्तमत्वं शैघ्ᮬविषयम्  
+शैघ्ᮬविषयम्  
+शैघ्ᮬविषयम् इति  
+इति  
+इति हि  
+हि  
+हि व्य  
+ञ्जयिष्यतेव्य  
+ञ्जयिष्यते ।  
+एवं  
+एवं - 'मत्कर्मकृत्  
+मत्कर्मकृत्  
+मत्कर्मकृत्' (11  
+
+' (11 ' (11-55)
+
+55)
+
+55) इत्यादिना  
+इत्यादिना  
+इत्यादिना उक्तेन  
+उक्तेन  
+उक्तेन प्रकारेण  
+प्रकारेण  
+प्रकारेण, , , , सततयुक्ताः  
+सततयुक्ताः  
+सततयुक्ताः - भगवन्तं  
+भगवन्तं  
+भगवन्तं त्वाम्  
+त्वाम्  
+त्वाम् एव  
+एव  
+एव परं  
+परं  
+परं प्राप्यं  
+प्राप्यं  
+प्राप्यं मन्वाना  
+मन्वाना  
+मन्वाना:,:,:,:, - In this  
+
+In this way, means in the way told in ‘one who performs karmas only for my sake’ and others,
+
+way, means in the way told in ‘one who performs karmas only for my sake’ and others, सततयुक्ता  
+सततयुक्ता  
+सततयुक्ता: : : :  
+
+means knowing that you who are Bhagavan is the ultimate object of attainment,
+
+येयेयेये भक्ताः  
+भक्ताः  
+भक्ताः, , , , त्वां  
+त्वां  
+त्वां - सकलविभूतियुक्तम्  
+सकलविभूतियुक्तम्  
+सकलविभूतियुक्तम् अनवधिकातिशय  
+अनवधिकातिशय  
+अनवधिकातिशय-सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य-सौशील्य  
+सौशील्य  
+सौशील्य-सार्वज्ञ्य  
+सार्वज्ञ्य  
+सार्वज्ञ्य-सत्यसंकल्पत्वाद्यनन्तगुणसागरं  
+सत्यसंकल्पत्वाद्यनन्तगुणसागरं  
+सत्यसंकल्पत्वाद्यनन्तगुणसागरं परिपूर्णम्  
+परिपूर्णम्  
+उपासते  
+उपासते; - those devotees who meditate totally on you who are associated with all excellences,  
+
+those devotees who meditate totally on you who are associated with all excellences, are an ocean on unlimited and unsurpassable are an ocean on unlimited and unsurpassable infinite auspicious qualities such as infinite auspicious qualities such as
+
+infinite auspicious qualities such as सौन्दर्य  
+सौन्दर्य  
+सौन्दर्य, , , ,  
+सौशील्य  
+सौशील्य, , , , सर्वज्ञत्व  
+सर्वज्ञत्व  
+सर्वज्ञत्व, , , , सत्यसङ्कल्पत्व  
+सत्यसङ्कल्पत्व  
+सत्यसङ्कल्पत्व and others,  
+
+and others,
+
+येयेयेये च अपि  
+अपि  
+अपि अक्षरं  
+अक्षरं  
+अक्षरं – प्रत्यगात्मस्वरूपं  
+प्रत्यगात्मस्वरूपं  
+प्रत्यगात्मस्वरूपं, , , , तदेव  
+तदेव  
+तदेव च अव्य  
+क्तं  
+अव्य  
+क्तं – चक्षुरादिकरण  
+चक्षुरादिकरण  
+चक्षुरादिकरण-अनभिव्य  
+क्तस्वरूपम्  
+अनभिव्य  
+क्तस्वरूपम् उपासते  
+उपासते  
+उपासते; ; ; ; - and those  
+
+and those again who meditate on the nature of
+
+again who meditate on the nature of अक्षर  
+अक्षर  
+अक्षर - the Individual Self which is  
+
+the Individual Self which is
+
+the Individual Self which is अव्य  
+क्त  
+अव्य  
+क्त the unmanifest  
+
+the unmanifest the unmanifest – as as it is not perceived by eye and other senses,
+
+तेषाम्  
+तेषाम् उभयेषां  
+उभयेषां  
+उभयेषां केकेकेके योगवित्तमाः  
+योगवित्तमाः  
+योगवित्तमाः - केकेकेके स्वसाध्यंस्  
+वसाध्यंस्  
+वसाध्यं प्रति  
+प्रति  
+प्रति शीघ्रगामिनः  
+शीघ्रगामिनः  
+शीघ्रगामिनः इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – Among these two types of meditators  
+
+Among these two types of meditators who attains the goal the earliest? Is the who attains the goal the earliest? Is the meaning.
+
+meaning.
+
+'भवामि  
+भवामि  
+भवामि न चिरात्पार्थ  
+चिरात्पार्थ  
+चिरात्पार्थ मय्यावेशितचेतसाम्  
+मय्यावेशितचेतसाम्  
+मय्यावेशितचेतसाम् ।।।।।।।।' (12  
+
+' (12 ' (12-7)
+
+7)
+
+7) इति  
+इति  
+इति उत्तरत्र  
+उत्तरत्र  
+उत्तरत्र योगवित्तमत्वं  
+योगवित्तमत्वं  
+योगवित्तमत्वं शैघ्ᮬविषयम्  
+शैघ्ᮬविषयम्  
+शैघ्ᮬविषयम् इति  
+इति  
+इति हि  
+हि  
+हि व्य  
+ञ्जयिष्यतेव्य  
+ञ्जयिष्यते –  
+
+‘Hey partha, I will uplift them who are have fixed their mind on ME very soon’ ‘Hey partha, I will uplift them who are have fixed their mind on ME very soon’ – is told later is told later
+
+meaning  
+meaning योगवित्तमत्व  
+योगवित्तमत्व  
+योगवित्तमत्व is about how soon they attain the goal.  
+
+is about how soon they attain the goal.
+
+Page 3 of 40
+
+[[P4]] एवम् – This connects present sentence with previous and because there is proper relation, the  
+meanings of the last sloka of previous chapter मत्कर्मकृत् मत्परम: are mentioned here.  
+सततयुक्ता: - Those who desire for unbroken, continuous yoga. That is explained as त्वामेव प्राप्यं  
+मन्वाना:. This is the same as मत्परम: told earlier.  
+त्वाम् – Means you who are associated with all विभूतिs known from the prior teachings, and as  
+
+perceived directly also.
+
+पर्युपासते – The उपसर्ग परि here means सकल विभूतियुक्तम् and explained as परिपूर्णम् उपासते.  
+अक्षरम् – This word is used in the sense of प्रकृति and ईश्वर also and in order to eliminate them in  
+this context, bhashya is प्रत्यगात्मस्वरूपम्.  
+अव्य  
+क्तम् – This also indicates प्रत्यगात्म or the Individual Self. The यमस्मृति वचन is पञ्चविशकमव्य  
+क्तं  
+षड्विश: पुरुषोत्तम: । एतत् ज्ञात्वा विमुच्यन्ते यतय: शान्त बुद्धय: and accordingly the 25th tatva is Jivatma  
+tatva addressed as avyakta. In order to remove any doubts that अ  
+क्त indicates अचित् here as it  
+is told with अक्षर, bhashya is तदेव च अव्य  
+क्तम्.  
+योगवित्तमा: - The superiority told here is explained as के स्वसाध्यं प्रति शीघ्रगामिन:. The question is not  
+about which of the two उपास्यs or objects of upasana is superior. It is well known that भगवदुपासन  
+is superior. That is known clearly from the slokas in this chapter भवामि न चिरात् पार्थ (12-7) and  
+क्लेशोऽधिकतरस्तेषाम् (12-5) that भगवन्निष्ठे  
+is superior to अक्षरनिष्ठे.  
+It was told earlier that राजविद्या राजगुह्यं  
+पवित्रमिदमुत्तमम् । प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्य  
+यम् ॥ It is सुसुखम्  
+
+– very easy to perform and enjoyable.
+
+So the question is – let us say two persons start upasana at the same time. One starts
+
+आत्मोपासना and the other, भगवदुपासना. Who reaches the goal earliest? Whether the आत्मोपासक  
+attains जीवात्मसाक्षात्कार first or भगवदुपासक attains भगवत्साक्षात्कार first is the question. भगवदुपासना is  
+easy to perform because Bhagavan has दिव्य  
+मङ्गलविग्रह and one can do कीर्तन, यजन, प्रणाम etc.  
+while जीवात्म does not have a form. One has to think of his essential nature as consciousness,  
+
+different from body, sense and so on and it is extremely difficult and takes a long time. At the Page 4 of 40
+
+[[P5]] end of that he will only attain जीवात्मसाक्षात्कार and not भगवत्साक्षात्कार. So Bhagavadupasaka is  
+
+superior in all ways – the object of meditation itself is superior and one attains the fruits very soon.
+
+additional notes For Yogavittamaah… Advaitis – The question raised here is whether saguna upasane is superior or nirguna upasane? Shankara says without sagunopasane one cannot do nirgunopasane at all. Nirgunopasane is better they say.
+
+Madhva – avyaktam etc is lakshmi upasane. Question here is whether bhagavadupasane is superior or lakshmi upasane.  No where in gita so far there is any mention of lakshmi and hence it cannot be justified.
+</details>

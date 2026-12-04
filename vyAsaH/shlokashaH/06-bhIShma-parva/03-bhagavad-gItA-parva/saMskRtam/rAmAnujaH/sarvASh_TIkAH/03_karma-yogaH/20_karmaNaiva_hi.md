@@ -162,3 +162,327 @@ At least for the guidance of the world, you should do work even if there is no n
 
 'Thou hast, besides, need to work, seeing that benefit accrues to the world'; (for) :—
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P60]] Sloka 20
+
+कर्मणैव  
+कर्मणैव हि  
+हि  
+हि संसिद्धिमास्थिता  
+संसिद्धिमास्थिता  
+संसिद्धिमास्थिता जनकादयः  
+जनकादयः  
+जनकादयः ।  
+जनकादय: Janaka and others कर्मणैव संसिद्धिम् आस्थिता: attained the fruits of the nature of the vision  
+of the Individual Self through कर्मयोग only.  
+यतो  
+यतो - ज्ञानयोगाधिकारिणः  
+ज्ञानयोगाधिकारिणः  
+ज्ञानयोगाधिकारिणः अपि  
+अपि  
+अपि कर्मयोग  
+कर्मयोग  
+कर्मयोग एव  
+एव  
+एव आत्मदर्शने  
+आत्मदर्शने  
+आत्मदर्शने श्रेयान्  
+श्रेयान्  
+श्रेयान्, , , , अत  
+अत  
+अत एव  
+एव  
+एव हि  
+हि  
+हि जनकादयो  
+जनकादयो  
+जनकादयो राजर्षयो  
+राजर्षयो  
+राजर्षयो ज्ञानिनाम्  
+ज्ञानिनाम्  
+ज्ञानिनाम् अग्रेसराः  
+अग्रेसराः  
+कर्मयोगेन  
+कर्मयोगेन एव  
+एव  
+एव संसिद्धिम्  
+संसिद्धिम्  
+संसिद्धिम् आस्थिताः  
+आस्थिताः  
+आस्थिताः, , , , आत्मानं  
+आत्मानं  
+आत्मानं प्राप्तवन्तः  
+प्राप्तवन्तः  
+प्राप्तवन्तः ।  
+यतो - ज्ञानयोगाधिकारिणः अपि कर्मयोग एव आत्मदर्शने श्रेयान्, अत एव हि जनकादयो राजर्षयो ज्ञानिनाम् अग्रेसराः  
+कर्मयोगेन एव संसिद्धिम् आस्थिताः, आत्मानं प्राप्तवन्तः ।  
+The superiority of कर्मयोग is established with an example of even great persons adopting it as the  
+means. The word हि in कर्मणैव हि in mula sloka indicates that the people who are going to be  
+cited as examples are ज्ञानयोगाधिकारिs – were eligible for performing ज्ञानयोग and the bhashya is  
+ज्ञानयोगाधिकारिणोऽपि, राजर्षय:, ज्ञानिनामग्रेसरा: etc. राजर्षि means ‘विस्तीर्णागधमनस: ऋषित्वात्  
+अतीन्द्रियार्थद्रष्ट  
+ार:’. They could perceive things which are beyond the material senses. And, they  
+were having the knowledge of the Atman – आत्मविद:. They had control of the senses by nature  
+or always and hence had सत्त्व etc grown in abundance and hence they were counted as the  
+
+most prominent among those who are self-aware.
+
+The word एव in कर्मणैव – shows that one who is capable of doing ज्ञानयोग also should do कर्मयोग  
+
+only.
+
+The word संसिद्धिम् – is interpreted inline with परमाप्नोति as the example given here is for such a  
+person and so Bhashya is आत्मानं प्राप्तवन्त:.  
+By कर्मणैव – the fact that karmayoga itself can lead one to self realization without the need to  
+
+adopt jnanayoga is also justified.
+
+Sloka 20 (second paada), 21 Page 60 of 110
+
+[[P61]] एवं  
+एवं प्रथमं  
+प्रथमं  
+प्रथमं मुमुक्षोः  
+मुमुक्षोः  
+मुमुक्षोः ज्ञानयोगानर्हतया  
+ज्ञानयोगानर्हतया  
+ज्ञानयोगानर्हतया कर्मयोगाधिकारिणः  
+कर्मयोगाधिकारिणः  
+कर्मयोगाधिकारिणः कर्मयोग  
+कर्मयोग  
+कर्मयोग एव  
+एव  
+एव कार्यः  
+कार्यः  
+कार्यः इत्युक्त्वा  
+त्युक्त्वा  
+त्युक्त्वा ज्ञानयोगाधिकारिणः  
+ज्ञानयोगाधिकारिणः  
+ज्ञानयोगाधिकारिणः अपि  
+अपि  
+ज्ञानयोगात्  
+ज्ञानयोगात् कर्मयोग  
+कर्मयोग  
+कर्मयोग एव  
+एव  
+एव श्रेयान्  
+श्रेयान्  
+श्रेयान् इति  
+इति  
+इति सहेतुकम्  
+सहेतुकम्  
+सहेतुकम् उक्तम्  
+उक्तम्  
+उक्तम् । इदानीं  
+इदानीं  
+इदानीं शिष्टतया  
+शिष्टतया  
+शिष्टतया व्य  
+पदेश्यस्यव्य  
+पदेश्यस्य सर्वथा  
+सर्वथा  
+सर्वथा कर्मयोग  
+कर्मयोग  
+कर्मयोग एव  
+एव  
+एव कार्य  
+कार्य  
+कार्य इति  
+इति  
+इति उच्यते  
+उच्यते  
+
+–
+
+The सङ्गति or connection for the next part of the sloka is summarized here.  
+Now the aspects of लोकसङ्ग्रह etc are going to be taught till the 26th sloka – ‘न बुद्धिभेदं जनयेत्…  
+विद्वान्युक्त: समाचरन्’. The word सर्वथा also indicates that for लोकसङ्ग्रह and to avoid losing the  
+capability to do even ज्ञानयोग as the sin (पाप) which would come because of the turbulence that  
+
+is caused in the world if a capable one does not do what is good for others will make one so. So for both these purposes – one to protect the world by following what is good to others and second, to avoid the calamity that the world would be subjected to and thereby lose the focus on Jnanayoga also.
+
+लोकसङ्ग्रहमेवापि  
+लोकसङ्ग्रहमेवापि सम्पश्यन्कर्तुमर्हसि  
+सम्पश्यन्कर्तुमर्हसि  
+सम्पश्यन्कर्तुमर्हसि ।। 20 ॥  
+। 20 ॥  
+यद्यदाचरति  
+यद्यदाचरति श्रेष्ठस्  
+तत्तदेवेतरो  
+श्रेष्ठस्  
+तत्तदेवेतरो जनः  
+जनः  
+जनः ।  
+स यत्प्रमाणं  
+यत्प्रमाणं  
+यत्प्रमाणं कुरुते  
+कुरुते  
+कुरुते लोकस्तदनुवर्तते  
+लोकस्तदनुवर्तते  
+लोकस्तदनुवर्तते ।।।।।।।। 21 ॥  
+21 ॥  
+लोकसङ्ग्रहं In order to show the right way to the world संपश्यन्नपि having thought well so, कर्म एव  
+कर्तुम् अर्हसि it is right for you to do only Karmayoga.  
+श्रेष्ठ: A great person, यद्यदाचरति whatever he practices तत्तदेव those only इतरो जन: other people  
+also practice. स: यत् प्रमाणं कुरुते What ever he does as trustworthy or valid तत् लोक: अनुवर्तते the  
+
+people of the world follow that.
+
+लोकसंग्रहं  
+लोकसंग्रहं पश्यन्  
+पश्यन्  
+पश्यन् अपि  
+अपि  
+अपि कर्म  
+कर्म  
+कर्म एव  
+एव  
+एव कर्तुम्  
+कर्तुम्  
+कर्तुम् अर्हसि  
+अर्हसि  
+अर्हसि । श्रेष्ठः  
+श्रेष्ठः  
+श्रेष्ठः – कृत्स्नशास्त्र  
+कृत्स्नशास्त्र  
+कृत्स्नशास्त्रज्ञतया  
+तया  
+तया अनुष्ठातृतया  
+अनुष्ठातृतया  
+अनुष्ठातृतया च प्रथितो  
+प्रथितो  
+प्रथितो यद्  
+यद्  
+यद् यद्  
+यद्  
+यद् आचरति  
+आचरति  
+आचरति तत्  
+तत्  
+तत् तद्  
+तद्  
+एव  
+एव अकृत्स्नविद्  
+अकृत्स्नविद्  
+अकृत्स्नविद् जनः  
+जनः  
+जनः अपि  
+अपि  
+अपि आचरति  
+आचरति  
+आचरति । अनुष्ठीयमानम्  
+अनुष्ठीयमानम्  
+अनुष्ठीयमानम् अपि  
+अपि  
+अपि कर्म  
+कर्म  
+कर्म श्रेष्ठो  
+श्रेष्ठो  
+श्रेष्ठो यत्प्रमाणं  
+यत्प्रमाणं  
+यत्प्रमाणं यदङ्गयुक्तम्  
+यदङ्गयुक्तम्  
+यदङ्गयुक्तम् अनुतिष्ठति  
+अनुतिष्ठति  
+अनुतिष्ठति, , , , तदङ्गयुक्तम्  
+तदङ्गयुक्तम्  
+तदङ्गयुक्तम् एव  
+एव  
+अकृत्स्नविद्  
+अकृत्स्नविद् लोकः  
+लोकः  
+लोकः अपि  
+अपि  
+अपि अनुतिष्ठति  
+अनुतिष्ठति  
+अनुतिष्ठति; ; ; ; अतो  
+अतो  
+अतो लोकरक्षार्थं  
+लोकरक्षार्थं  
+लोकरक्षार्थं शिष्टतया  
+शिष्टतया  
+शिष्टतया प्रथितेन  
+प्रथितेन  
+प्रथितेन श्रेष्ठेन  
+श्रेष्ठेन  
+श्रेष्ठेन स्ववर्णाश्रमोचितंस्  
+ववर्णाश्रमोचितंस्  
+ववर्णाश्रमोचितं कर्म  
+कर्म  
+कर्म सकलं  
+सकलं  
+सकलं सर्वदा  
+सर्वदा  
+सर्वदा अनुष्ठेयम्  
+अनुष्ठेयम्  
+। अन्यथा  
+अन्यथा  
+अन्यथा लोकनाशजनितं  
+लोकनाशजनितं  
+लोकनाशजनितं पापं  
+पापं  
+पापं ज्ञानयोगाद्  
+ज्ञानयोगाद्  
+ज्ञानयोगाद् अपि  
+अपि  
+अपि एनं  
+एनं  
+एनं प्रच्यावयेत्  
+प्रच्यावयेत्  
+प्रच्यावयेत् ।  
+
+Page 61 of 110
+
+[[P62]] लोकसंग्रहं पश्यन् अपि कर्म एव कर्तुम् अर्हसि – The Bhashya is not just लोकसंग्रहं अपि, but पश्यन् अपि – so  
+
+there is no reduced importance to Lokasangraha but it gets more weightage in performance of duties compared to even all reasons told earlier.
+
+The mula sloka has लोकसङ्ग्रहमेवापि … कर्तुमर्हसि । - what is to be done is not told directly. So  
+Bhashya makes it clear कर्मैव कर्तुमर्हसि. So it is not ज्ञानयोग which is to be done for लोकसङ्ग्रह but  
+कर्मयोग. Or, the word एव may also be to mean कर्म only according to prakarana here (irrespective  
+
+of lokasangraha).
+
+The word अर्हसि in mula sloka indicates that the reason for for performing only कर्मयोग is Arjuna’s  
+
+special qualifications only.
+
+श्रेष्ठः – The meaning is प्रशस्यतम: according to grammar. Most superior one. One who practices  
+
+which are worth emulating by others.
+
+कृत्स्नशास्त्रज्ञातृतया अनुष्ठातृतया च प्रथितो यद् यद् आचरति तत् तद् एव अकृत्स्नविद् जनः अपि आचरति – He is well  
+
+known for having complete knowledge of the Shastra and also putting what he knows in practice. That is his greatness or superiority. These qualities are also useful to teach others.
+
+This is indicating by the word कृत्स्नवित् in the sloka to be told later (sloka 29) – तान् अकॄत्स्नविदो  
+मन्दान् कृत्स्नविन्न विचालयेत्. The three words कृत्स्नशास्त्रज्ञातृतया, अनुष्ठातृतया, प्रथितो - also eliminate –  
+
+One who does not know the shastras fully but practices (means what he practices will not be fully as per shastras), one who knows the shastras but does not practice the same (mere knowledge is not useful and others cannot learn what and how to practice), one who is not well known will not be followed by others – all these are not the ones who are role models. One who has all these three qualities will be a role model for all.
+
+अनुष्ठीयमानम् अपि कर्म श्रेष्ठो यत्प्रमाणं यदङ्गयुक्तम् अनुतिष्ठति – स यत् प्रमाणं कुरुते – If it is said that whatever  
+shastra he shows as valid will be followed by people, then it will lead to पुनरुक्ति – repetition.  
+
+Because just following him means following whatever he shows as valid only. So there is no
+
+need to tell that again. So the word कुरुते should be taken to mean बुध्यते – thinks or knows and  
+प्रमाणं is commented as अदङ्गयुक्ततया अनुतिष्ठति. First it was told that कर्तुमर्हसि was told  
+(लोकसङ्ग्रहमेवापि संपश्यन् कर्तुमर्हसि) but it was not told that he has to establish validity of श्रुति-स्मृति  
+
+Page 62 of 110
+
+[[P63]] etc. So what was told as यद्यदाचरति indicated the main or अङ्गि which is to be followed and one  
+
+would naturally want to know the accessories necessary for that and so the accessories which
+
+are the limits of it (अवधि-प्रमाण) are also to be known and it should be performed.  
+तदङ्गयुक्तम् एव – Mula has लोक: तत् अनुवर्तते – the meaning of तत् is तदङ्गयुक्तम् एव.  
+अकृत्स्नविद् लोकः अपि अनुतिष्ठति; अतो लोकरक्षार्थं शिष्टतया प्रथितेनश्रेष्ठेन स्ववर्णाश्रमोचितं कर्म सकलं सर्वदा अनुष्ठेयम्  
+– सर्वदा means till one gains real knowledge of the Self – till आत्मप्राप्ति.  
+अन्यथा – Otherwise – meaning if one thinks ‘I am eligible for jnanayoga’ and rejects karmayoga.  
+लोकनाशजनितं पापं ज्ञानयोगाद् अपि एनं प्रच्यावयेत् – The word अपि means from both karmayoga and  
+
+jnanayoga.
+</details>

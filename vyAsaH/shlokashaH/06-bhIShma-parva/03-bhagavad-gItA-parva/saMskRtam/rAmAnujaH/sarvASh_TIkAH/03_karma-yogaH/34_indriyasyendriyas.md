@@ -135,3 +135,167 @@ These two, attachment and aversion, are indeed his unconerable foes that deter h
 
 'None shall get under their power; they are verily his enemies.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P88]] Sloka 34
+
+प्रकृत्यनुयायित्वप्रकारम्  
+प्रकृत्यनुयायित्वप्रकारम् आह  
+आह  
+आह –  
+
+In the following sloka the way in which a being has become a follower of the reminiscent impressions (karma vaasanaa) is explained.
+
+इन्द्रियस्येन्द्रियस्यार्थे  
+इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ  
+रागद्वेषौ  
+रागद्वेषौ व्य  
+वस्थितौव्य  
+वस्थितौ ।  
+तयोर्न  
+तयोर्न वशमागच्छेत्तौ  
+वशमागच्छेत्तौ  
+वशमागच्छेत्तौ ह्यस्  
+यह्यस्यह्यस्यह्यस्य परिपन्थिनौ  
+परिपन्थिनौ  
+परिपन्थिनौ ।।।।।।।। 34 ॥  
+34 ॥  
+इन्द्रियस्य इन्द्रियस्य अर्थे In the objects of Jnanendriyas (sense organs of knowledge) and  
+Karmendriyas (sense organs of action) रागद्वेषौ desire and hatred व्य  
+वस्थितौ are (well known to be)  
+decidedly unavoidable. तयो: वशं न आगच्छेत् One should not come under their sway or control. अस्य  
+For this Jnanayogi, तौ हि परिपन्थिनौ they are enemies only.  
+श्रोत्रा  
+श्रोत्रादिज्ञानेन्द्रियस्य  
+दिज्ञानेन्द्रियस्य  
+दिज्ञानेन्द्रियस्य अर्थे  
+अर्थे  
+अर्थे शब्दादौ  
+शब्दादौ  
+शब्दादौ वागादिकर्मेन्द्रियस्य  
+वागादिकर्मेन्द्रियस्य  
+वागादिकर्मेन्द्रियस्य च अर्थे  
+अर्थे  
+अर्थे वचनादौ  
+वचनादौ  
+वचनादौ प्राचीनवासनाजनित  
+प्राचीनवासनाजनित  
+प्राचीनवासनाजनित-तदनुबुभूषारूपो  
+तदनुबुभूषारूपो  
+तदनुबुभूषारूपो रागः  
+रागः  
+अवर्जनीयो  
+अवर्जनीयो व्य  
+वस्थितःव्य  
+वस्थितः; ; ; ; In the objects of the sense organs of knowledge such as hearing and in the  
+
+objects of the sense organs of action such as speech, the desite of the nature of wanting to experience them due to the reminiscent impressions which are ensuing from time immemorial is
+
+well established as unavoidable. तदनुभवे  
+तदनुभवे  
+तदनुभवे प्रतिहते  
+प्रतिहते  
+प्रतिहते च अवर्जनीयो  
+अवर्जनीयो  
+अवर्जनीयो द्वेषो  
+द्वेषो  
+द्वेषो व्य  
+वस्थितःव्य  
+वस्थितः; ; ; ; When the experience of  
+those sense objects is obstructed, hatred also is well established as unavoidable. तौ  
+तौ  
+तौ एवं  
+एवं  
+ज्ञानयोगाय  
+ज्ञानयोगाय यतमानं  
+यतमानं  
+यतमानं नियमितसर्वेन्द्रियं  
+नियमितसर्वेन्द्रियं  
+नियमितसर्वेन्द्रियं स्ववशेस्  
+ववशेस्  
+ववशे कृत्वा  
+कृत्वा  
+कृत्वा प्रसह्य  
+प्रसह्य  
+स्वकार्येषुस्  
+वकार्येषुस्  
+वकार्येषु संसंसंसंयोजयतः  
+योजयतः  
+योजयतः । Thus these two namely desire  
+
+and hatred will enslave such a one who is trying to attain Jnanayoga and has controlled all his
+
+sense organs and by force associate him strongly with their effects. ततः  
+ततः  
+ततः च अयम्  
+अयम्  
+आत्मस्वरूपानुभवविमुखो  
+आत्मस्वरूपानुभवविमुखो विनष्टो  
+विनष्टो  
+विनष्टो भवति  
+भवति  
+भवति । Then such a person will be lost as he gets turned away from  
+the experience of the nature of the Atman. ज्ञानयोगा  
+ज्ञानयोगा  
+ज्ञानयोगारम्भेण  
+रम्भेण  
+रम्भेण रागद्वेषवशम्  
+रागद्वेषवशम्  
+रागद्वेषवशम् आगम्य  
+आगम्य  
+आगम्य न विनश्येत्  
+विनश्येत्  
+विनश्येत् । तौ  
+तौ  
+तौ हि  
+हि  
+हि रागद्वेषौ  
+रागद्वेषौ  
+अस्य  
+अस्य दुर्जयौ  
+दुर्जयौ  
+दुर्जयौ शत्रूशत्रूशत्रूशत्रू ज्ञानाभ्यासं  
+ज्ञानाभ्यासं  
+ज्ञानाभ्यासं वारयतः  
+वारयतः  
+वारयतः ।  
+
+Page 88 of 110 [[P89]] By starting to engage in Jnanayoga, one should not get lost like that by coming under the sway of desire and hatred. These two namely desire and hatred, which are his unconquerable enemies, obstruct his practice of Jnanayoga.
+
+श्रोत्रादिज्ञानेन्द्रियस्य अर्थे शब्दादौ वागादिकर्मेन्द्रियस्य च अर्थे वचनादौ प्राचीनवासनाजनित-तदनुबुभूषारूपो रागः  
+अवर्जनीयो व्य  
+वस्थितः; - The word अर्थ here refers to the objects of the senses such as shabda etc.  
+The repetition of the word इन्द्रियस्य in mula sloka is to show that all the sense organs are meant  
+and hence Bhashya is श्रोत्रादिज्ञानेन्द्रियस्य and वागादिकर्मेन्द्रियस्य.  
+The meaning of उपसर्ग वि in व्य  
+वस्थितौ is explained as अवर्जनीय – unavoidable.  
+The वासना gets into action through desire. Since ज्ञानवासना causes action or Karma, it is refeered  
+to as कर्मवासना.  
+तदनुभवे प्रतिहते च अवर्जनीयो द्वेषो व्य  
+वस्थितः; - In the objects of senses such as shabda and others,  
+
+desire is unavoidably established. In the same way is hatred also unavoidably established?
+
+Such a doubt is cleared by Bhashya तदनुभवे प्रतिहते. When desire is obstructed, hatred ensues.  
+तौ एवं ज्ञानयोगाय यतमानं नियमितसर्वेन्द्रियं स्ववशे कृत्वा प्रसह्य  
+स्वकार्येषु संयोजयतः – The controlling of all  
+
+sense organs here is acts such as forcibly closing the eyes for a while etc.
+
+ततः च अयम् आत्मस्वरूपानुभवविमुखो विनष्टो भवति – It reminds of what was told earlier as ‘संगात्सञ्जायते  
+काम:, कामात् क्रोधोबिवर्धते..बुद्धिनाशात् प्रणश्यति’.  
+ज्ञानयोगारम्भेण रागद्वेषवशम् आगम्य न विनश्येत् – The Bhashya is very significant here. By starting  
+
+Jnanayoga and coming under the sway of desire and hatred is the bhashya. That means it is not mere barring of desire and hatred. If so, that would then mean it is an accessory to Jnanayoga. So having started Jnanayoga one should not become slave to desire and hatred and so one should not start Jnanayoga itself is the meaning. In respect of Karmayoga, since
+
+actions are being practiced for a long time, the influence of राग and द्वेष is controllable.  
+
+Page 89 of 110
+
+[[P90]] तौ हि रागद्वेषौ अस्य दुर्जयौ शत्रू ज्ञानाभ्यासं वारयतः – How do desire and hatred become enemies means  
+
+they are stating like great thorns obstructing the path to liberation. Swamy Deshika says
+
+मुक्तिघण्टापथे लुण्टाकवदवस्थितौ.
+</details>

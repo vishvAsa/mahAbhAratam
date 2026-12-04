@@ -80,3 +80,205 @@ Now, He teaches the cause of continuing births as divinities etc., of those born
 
 'Of every form, Kaunteya! that is born of every womb, the great womb of all is matter, and I am the seed-giver, the father.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P8]] Sloka 14.4
+
+कार्यावस्थोऽपि  
+कार्यावस्थोऽपि चिदचित्प्रकृतिसंसर्गो  
+चिदचित्प्रकृतिसंसर्गो  
+चिदचित्प्रकृतिसंसर्गो मया  
+मया  
+मया एव  
+एव  
+एव कृतः  
+कृतः  
+कृतः इत्याह  
+इत्याह  
+इत्याह –  
+
+The st The state of effect of the association of sentient and the non ate of effect of the association of sentient and the non ate of effect of the association of sentient and the non-sentient is also due to MY willing sentient is also due to MY willing only says Bhagavan.
+
+In the previous sloka the प्राकृत and नैमित्तिकसृष्टि is all done by Paramatman only was told. Here  
+the नित्यसृष्टि is also done by Paramatman is told.  
+सर्वयोनिषु  
+सर्वयोनिषु कौन्तेय  
+कौन्तेय  
+कौन्तेय मूर्तयः  
+मूर्तयः  
+मूर्तयः सम्भवन्ति  
+सम्भवन्ति  
+सम्भवन्ति याः  
+याः  
+याः ।  
+
+Page 8 of 53
+
+[[P9]] तासां  
+तासां ब्रह्मब्र  
+ह्मब्र  
+ह्म महद्योनिरहं  
+महद्योनिरहं  
+महद्योनिरहं बीजप्रदः  
+बीजप्रदः  
+बीजप्रदः पिता  
+पिता  
+पिता ।।।।।।।। 4 ॥  
+4 ॥  
+कौन्तेय Hey Arjuna, son of Kunti, सर्वयोनिषु in all births such as deva, manushya etc. या: मूर्तय:  
+सम्भवन्ति whichever wonderful forms are born तासां for all those beings ब्रह्म महद्योनि: the prakruti  
+
+which modifies into mahat, ahankara and such forms and also the form of body, is the womb.
+
+अहं बीजप्रद: पिता I am the father who sows the seed.  
+सर्वासु  
+सर्वासु देवगन्धर्वयक्षराक्षसमनुष्यपशुमृगपक्षिसरीसृपादिषु  
+देवगन्धर्वयक्षराक्षसमनुष्यपशुमृगपक्षिसरीसृपादिषु  
+देवगन्धर्वयक्षराक्षसमनुष्यपशुमृगपक्षिसरीसृपादिषु योनिषु  
+योनिषु  
+योनिषु तत्तन्मू  
+तत्तन्मू  
+तत्तन्मूर्तयः  
+र्तयः  
+र्तयः याः  
+याः  
+याः संभवन्ति  
+संभवन्ति  
+संभवन्ति – जायन्ते  
+जायन्ते  
+जायन्ते, तासां  
+तासां  
+तासां ब्रह्मब्र  
+ह्मब्र  
+ह्म मह  
+मह  
+महत्त्त्त्  
+योनिः  
+योनिः - कारणं  
+कारणं  
+कारणं । मया  
+मया  
+मया संयोजितचेतनवर्गा  
+संयोजितचेतनवर्गा  
+संयोजितचेतनवर्गा महदादिविशेषान्तावस्था  
+महदादिविशेषान्तावस्था  
+महदादिविशेषान्तावस्था प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः कारणम्  
+कारणम्  
+कारणम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । अहं  
+अहं  
+अहं बीजप्रदः  
+बीजप्रदः  
+बीजप्रदः पिता  
+पिता  
+पिता - तत्रतत्रतत्रतत्र  
+तत्रतत्रतत्रतत्र च तत्तत्कर्मानुगुण्येन  
+तत्तत्कर्मानुगुण्येन  
+तत्तत्कर्मानुगुण्येन चेतनवर्गस्य  
+चेतनवर्गस्य  
+चेतनवर्गस्य संयोजकः  
+संयोजकः  
+संयोजकः च अहम्  
+अहम्  
+अहम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+सर्वासु  
+सर्वासु देवगन्धर्वयक्षराक्षस  
+देवगन्धर्वयक्षराक्षस  
+देवगन्धर्वयक्षराक्षसमनुष्यपशुमृगपक्षिसरीसृपादिषु  
+मनुष्यपशुमृगपक्षिसरीसृपादिषु  
+मनुष्यपशुमृगपक्षिसरीसृपादिषु योनिषु  
+योनिषु  
+योनिषु – In the wombs of all including deva,  
+
+In the wombs of all including deva, gandharva, yaksha, rakshasa, manushya, pashu, mruga gandharva, yaksha, rakshasa, manushya, pashu, mruga, pakshi, sareesrupa , pakshi, sareesrupa , pakshi, sareesrupa (like snakes and (like snakes and others)
+
+others) and so on, and so on,
+
+तत्तन्मूर्तयः  
+तत्तन्मूर्तयः याः  
+याः  
+याः संभवन्ति  
+संभवन्ति  
+संभवन्ति – जायन्ते  
+जायन्ते  
+जायन्ते – those respective bodies which are b  
+
+those respective bodies which are b those respective bodies which are born, orn,
+
+तासां  
+तासां ब्रह्मब्र  
+ह्मब्र  
+ह्म महत्  
+महत्  
+महत् योनिः  
+योनिः  
+योनिः - कारणं  
+कारणं  
+कारणं – For all of them  
+
+For all of them For all of them - brahma mahat brahma mahat brahma mahat – means the prakruti which is means the prakruti which is modified into the forms mahat and so on, is modified into the forms mahat and so on, is - yoni yoni yoni - the cause.
+
+the cause.
+
+मया  
+मया संयोजितचेतनवर्गा  
+संयोजितचेतनवर्गा  
+संयोजितचेतनवर्गा महदादिविशेषान्तावस्था  
+महदादिविशेषान्तावस्था  
+महदादिविशेषान्तावस्था प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः कारणम्  
+कारणम्  
+कारणम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – that means the prakrut  
+
+that means the prakrut that means the prakruti which has i which has the specific states of mahat and others having the collectivity of chetanas united with it by ME, is the cause.
+
+अहं  
+अहं बीजप्रदः  
+बीजप्रदः  
+बीजप्रदः पिता  
+पिता  
+पिता - तत्रतत्रतत्रतत्र तत्रतत्रतत्रतत्र च तत्तत्कर्मानुगुण्येन  
+तत्तत्कर्मानुगुण्येन  
+तत्तत्कर्मानुगुण्येन चेतनवर्गस्य  
+चेतनवर्गस्य  
+चेतनवर्गस्य संयोजकः  
+संयोजकः  
+संयोजकः च अहम्  
+अहम्  
+अहम् इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – I a  
+
+I a I am the father who m the father who sows the seed sows the seed – means means means I am the one who forms this union of the sentients according to their I am the one who forms this union of the sentients according to their karmas of yore at the time of getting those respective wonderful bodies. Mere prakruti which is inert, by itself cannot be the cause without being associated with
+
+sentients and without having Bhagavan as the locus. This is told in bhashya as मया संयोजित  
+चेतनवर्गा:. In महदादिविशेषान्तावस्था: - विशेषा: indicate पञ्चभूतs.  
+
+Page 9 of 53
+
+[[P10]] The sloka has सर्वयोनिषु, ब्रह्म महद्योनि: - it means one मूलप्रकृति is the योनि for many योनिs in व्य  
+ष्टिसृष्टि  
+– that is explained as महदादिविशेषान्तावस्था:. One prakruti gets modified into many forms such as  
+
+mahat, ahankara etc.
+
+बीजप्रद: - Bhagavan is the उपादान and निमित्तकारण - material and the intelligent cause of this  
+world. In the sloka, तासां ब्रह्म महद्योनिरहं बीजप्रदः पिता – it looks as though prakruti is the material  
+cause and Ishvara is the nimitta kaarana as told by सेश्वरसांख्यs – yoga darshana and some  
+
+others. But that is against shruti pramanas, swamy Deshika notes.
+
+Then to the doubt that there is one योनि prakruti and one father – Bhagavan – how can there be  
+so much variety in the creation is explained as तत्र तत्र तत्तत् कर्मानुगुण्येन. The karma of each being  
+
+is different and accordingly such wonderful variety of beings are born with various wonderful bodies.
+</details>

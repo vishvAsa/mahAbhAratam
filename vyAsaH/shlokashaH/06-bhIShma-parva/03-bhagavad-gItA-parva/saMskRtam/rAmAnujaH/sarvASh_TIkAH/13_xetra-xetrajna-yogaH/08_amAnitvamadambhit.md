@@ -183,3 +183,55 @@ title = "08 अमानित्वमदम्भित्वमहिंस�
 
 'Non-attachment for sense-objects, and also non-egoism and remembrance of the evils of birth, death, dotage, disease and misery.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P53]] Sloka 13.8
+
+इिzÞयाथ§षु वैराÍयमनहkकार एव च ।  
+जzममृnयुजरा°ाधिदुःखदोषानुदशRनम् ।। 8 ॥  
+इिzÞयाथ§षु In respect of the pleasures experienced through the senses वैराÍयम् absence of desire  
+अनहkकार: एव Not having the idea of Self in the body जzम मृnयु जरा °ाधि दु:ख दोष अनुदशRनम् –  
+
+Page 53 of 112 [[P54]] contemplating constantly on the fact that while being associated with the body, there are many defects filled with grief such as birth, death, old age, diseases etc.
+
+इिzÞयाथ§षु वैराÍयम् - आnम°ति…रhेषु विषयेषु सदोषतानुसंधानेन उtेजनम् । अनहंकारः - अनाnमनि देहे  
+आnमाभिमानरहितnवम्, ]दशRनाथRम् इदम्; अनाnमीयेषु आnमीयाभिमानरहितnवं च अपि विविrतम् ।  
+जzममृnयुजरा°ाधिदुःखदोषानुदशRनम् - सशरीरnवे जzममृnयुजरा°ाधि-दुःखTवiपTय दोषTय अवजRनीयnवानुसंधानम् ।  
+इिzÞयाथ§षु वैराÍयम् - आnम°ति…रhेषु विषयेषु सदोषतानुसंधानेन उtेजनम् – Not desiring the experience of  
+
+the objects of the senses – means fearing everything other than the Self through continuous thought that they are all associated with defects.
+
+अनहंकारः - अनाnमनि देहे आnमाभिमानरहितnवम्, ]दशRनाथRम् इदम्; अनाnमीयेषु आnमीयाभिमानरहितnवं च अपि  
+विविrतम् – anahankaara means not having the wrong idea of self in the body which is not the  
+self. This is just an उपलrण - indicative of all such misconceptions. Not having the idea of  
+
+possession towards those which do not belong to one.
+
+जzममृnयुजरा°ाधिदुःखदोषानुदशRनम् - सशरीरnवे जzममृnयुजरा°ाधि-दुःखTवiपTय दोषTय अवजRनीयnवानुसंधानम् –  
+
+Contemplating constantly on the fact that as long as one is associated with the body, the defects which cause grief and are of the nature of birth, death, old age, disease etc cannot be avoided.
+
+If one desires to uplift the Self, then only one can be dispassionate about the pleasures of the senses. Then one will give up desiring everything other than the Atman.
+
+सदोषतानुसंधानेन उtेजनम् – If one thinks of the defects in them, one would fear them. The defects  
+are दु:खमूलnव, दु:खसाLयnव, दु:खमि¹nव, न•रnव, अ•पnव etc. So vairagya told here is not due to अशिh  
+
+or when not well etc. But by seeing the defects in them, one has to give up.
+
+अनहkकार: - Since not having गवR or अहkकार was told previously, here it is taken as not having  
+देहाnमÌमे. And अहkकार leads to ममकार and so all that is included in this is told as ]दशRनाथRमिदम्.  
+दुःखदोषानुदशRनम् – Perceiving the defects which are due to association with the body. The aspect  
+of sharira being हेय is told in shruti as न ह वै सशरीरTय सत: ि]याि]ययोरपहतिरिTत (छां. 8-12-9).  
+
+Page 54 of 112
+
+[[P55]] जzममृnयुजरा°ाधि-दुःखTवiपTय दोषTय – The samasa is जzममृnयुजरा°ाधिभिजRzयं दु:खं  
+जzममृnयुजरा°ाधिदु:खम् स एव दोष:. And these defects cannot be avoided. They all end in sorrow or  
+
+are the means leading to sorrow.
+
+अनुदशRन - Is भूयोभूयोदशRन which is told as अनुसzधान. Constantly reminding oneself of the defects  
+
+associated with the body is needed.
+</details>

@@ -79,3 +79,157 @@ and following impious vows, viz., associated with the vows prohibited in the Sas
 
 'Surrendered to unappeasable desires, seizing unlawful hold of things through (that) delusion; associated with hypocrisy, pride and passion; and practising unholy vows, they prevail.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P24]] Sloka 16.10 16.10 Page 24 of 52
+
+[[P25]] काममाश्रित्य  
+काममाश्रित्य दुष्पूरं  
+दुष्पूरं  
+दुष्पूरं दम्भमानमदान्विताः  
+दम्भमानमदान्विताः  
+दम्भमानमदान्विताः ।  
+मोहाद्गृहीत्वास᳅ाहान्प्रवर्तन्तेऽशुचिव्रताः  
+मोहाद्गृहीत्वास᳅ाहान्प्रवर्तन्तेऽशुचिव्रताः ।।।।।।।। 10 ॥  
+10 ॥  
+दुष्पूरं कामम् Desires that are impossible of being fulfilled आश्रित्य having resorted to them, दम्भ मान  
+मदान्विता: being filled with dambha, maana and mada, मोहात् Due to delusion अस᳅ाहान् गृहीत्वा  
+having accepted what is prohibited by shastra अशुचिव्रता: प्रवर्तन्ते they live a life performing vratas  
+
+etc which are not ordained in the shastra.
+
+दुष्पूरं  
+दुष्पूरं - दुष्प्रापविषयं  
+दुष्प्रापविषयं  
+दुष्प्रापविषयं कामम्  
+कामम्  
+कामम् आश्रित्य  
+आश्रित्य  
+आश्रित्य तत्सिषाधयिषया  
+तत्सिषाधयिषया  
+तत्सिषाधयिषया मोहा  
+मोहा  
+मोहात्त्त्त् - अज्ञाना  
+अज्ञाना  
+अज्ञानात्त्त्त् अस᳅ाहान्  
+अस᳅ाहान्  
+अस᳅ाहान् – अन्यायगृही  
+अन्यायगृही  
+अन्यायगृहीत परिग्रहान्  
+रिग्रहान्  
+रिग्रहान्,  
+गृहीत्वा  
+गृहीत्वा अशुचिव्रताः  
+अशुचिव्रताः  
+अशुचिव्रताः - अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः, , , , दम्भमानमदान्विताः  
+दम्भमानमदान्विताः  
+दम्भमानमदान्विताः प्रवर्तन्ते  
+प्रवर्तन्ते  
+प्रवर्तन्ते ।  
+दुष्पूरं  
+दुष्पूरं - दुष्प्रापविषयं  
+दुष्प्रापविषयं  
+दुष्प्रापविषयं कामम्  
+कामम्  
+कामम् आश्रित्य  
+आश्रित्य  
+आश्रित्य – Having deep desire to attain  
+
+Having deep desire to attain Having deep desire to attain things things things which cannot be attained which cannot be attained which cannot be attained,
+
+तत्सिषाधयिषया  
+तत्सिषाधयिषया मोहात्  
+मोहात्  
+मोहात् - अज्ञा  
+अज्ञा  
+अज्ञानात्  
+नात्  
+नात् – being deluded by the desire to attain the impossible,  
+
+being deluded by the desire to attain the impossible,
+
+अस᳅ाहान्  
+अस᳅ाहान् – अन्यायगृहीत  
+अन्यायगृहीत  
+अन्यायगृहीत परिग्रहान्  
+परिग्रहान्  
+परिग्रहान्, गृहीत्वा  
+गृहीत्वा  
+गृहीत्वा – they  
+
+they they hold on to things which are earned unjustly , hold on to things which are earned unjustly ,
+
+अशुचिव्रताः  
+अशुचिव्रताः - अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः  
+अशास्त्रविहितव्रतयुक्ताः, , , , - they follow vratas which are not ordained in the sh  
+
+they follow vratas which are not ordained in the sh they follow vratas which are not ordained in the shastra, astra,
+
+दम्भमानमदान्विताः  
+दम्भमानमदान्विताः प्रवर्तन्ते  
+प्रवर्तन्ते  
+प्रवर्तन्ते – they act being filled with damba, maana and mada. Dambha was  
+
+they act being filled with damba, maana and mada. Dambha was explained earlier as
+
+explained earlier as धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय  
+धार्मिकत्वख्यापनाय धर्मानुष्ठानम्  
+धर्मानुष्ठानम्  
+धर्मानुष्ठानम्. Maana was explained as  
+
+. Maana was explained as
+
+. Maana was explained as स्वविद्याभिजनस्  
+वविद्याभिजनस्  
+वविद्याभिजन  
+अननुगुणोऽभिमान  
+अननुगुणोऽभिमान:,  
+
+:, :, ‘mada mada mada’ is arrogance due to wealth etc.
+
+is arrogance due to wealth etc.
+
+दुष्पूरं - दुष्प्रापविषयं कामम् आश्रित्य – In the sloka असत्यम् – कामहेतुकम् was told. So kaama was told as  
+
+the cause of this world. Hence they like to take resort in it only. In resorting to kaama, the others things to be practiced are dambha, maana and mada and till performance of vratas which are
+
+against what is ordained in shastra. That is told in this sloka as काममाश्रित्य दुष्पूरम् etc.  
+It is दुष्पूर means cannot be filled because it is impossible to attain. Or it can be said that  
+
+attaining the sense pleasures is fulfilling desire. So dushpoora means impossible to attain fully
+
+sense pleasures. Because it is said - सेवनात्तु विवर्धते – न जातु काम: कामानां उपभोगेन शाम्यति हविषा  
+कृष्णवर्त्मेव भूय एवाभिवर्धते.  
+
+Page 25 of 52
+
+[[P26]] तत्सिषाधयिषया मोहात् - अज्ञानात् – Being blind to what ought to be done and what ought not to be  
+done which leads to engaging in wrong deeds is meant by मोह here. Hence explained as अज्ञनात्.  
+अस᳅ाहान् – अन्यायगृहीत परिग्रहान्, गृहीत्वा – Those who follow dharma earn through righteous means  
+
+while those who are always seeking sense pleasures resort to stealing etc. and hence their
+
+earnings are not through righteous means. This is going to be told later as ईहन्ते कामभोगार्थम्  
+अन्यायेनार्थसञ्चयानिति (12).  
+अशुचिव्रताः - अशास्त्रविहितव्रतयुक्ताः, - Vratas told in works which are against Vedas are not to be  
+
+followed. But the asuras perform those vratas only which are not ordained in the shastra. Even
+
+those for whom the quality of tamas is high, engage in वेदबाह्य  
+व्रतs as they are captivated by  
+deceitful activities such as पाषाणस्फोटन (making a stone to break into pieces), प्रतिमाजल्प (making  
+a statue to speak – like ventriloquism), आदित्यस्तम्भन – causing the illusion such as arresting the  
+sun and such. They get attracted to such tricks as they are तामसाs and do not follow dharma.  
+
+Or, to show off or due to arrogance they do sankalpas which are against what is ordained in
+
+Vedas. That can also be said to be vratas here. Even those performing शास्त्रीयकर्मs but not  
+performing as worship of Bhagavan would lead to शास्त्रविरुद्ध only because that is not शास्त्रविहित.  
+
+Sloka
+</details>

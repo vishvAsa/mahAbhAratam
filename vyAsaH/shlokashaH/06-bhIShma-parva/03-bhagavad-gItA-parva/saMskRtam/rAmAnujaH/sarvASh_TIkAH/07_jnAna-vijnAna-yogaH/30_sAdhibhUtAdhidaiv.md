@@ -116,3 +116,289 @@ By this, even the Jnanin knows Me as being connected with the sacrifice on accou
 
 ‘Those, the others, (have to) know Me as Adhibhūtafootnote{For Mahā-yajñas, read note 2, p: 96,}, as Adhidaiva, and as Adhiyajña; and all of them (have to) know Me, at time of death, mind-collected.’
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P79]] Sloka 30
+
+साधिभूताधिदैवं  
+साधिभूताधिदैवं मां  
+मां  
+मां साधियज्ञं  
+साधियज्ञं  
+साधियज्ञं च येयेयेये विदुः  
+विदुः  
+विदुः ।  
+प्रयाणका  
+प्रयाणकालेऽपि  
+लेऽपि  
+लेऽपि च मां  
+मां  
+मां तेतेतेते विदुर्युक्तचेतसः  
+विदुर्युक्तचेतसः  
+विदुर्युक्तचेतसः ।।।।।।।। 30 ॥  
+30 ॥  
+
+Page 79 of 81
+
+[[P80]] ये Those who साधिभूताधिदैवं along with adhibhoota and adhidaiva साधियज्ञं च and also adhiyajna मां  
+विदु: know ME also युक्त चेतस: such ones who have achieved equipoise of mind ते च and also  
+those told in previous sloka प्रयाणकालेऽपि मां विदु: will know ME even at the time of death while  
+
+they leave their body.
+
+अत्रअत्रअत्रअत्र ‘येयेयेये’ ’ ’ ’ इति  
+इति  
+इति पुनर्निर्देशात्  
+पुनर्निर्देशात्  
+पुनर्निर्देशात् पूर्वनिर्दिष्टेभ्यः  
+पूर्वनिर्दिष्टेभ्यः  
+पूर्वनिर्दिष्टेभ्यः अन्ये  
+अन्ये  
+अन्ये अधिकारिणो  
+अधिकारिणो  
+अधिकारिणो ज्ञायन्ते  
+ज्ञायन्ते  
+ज्ञायन्ते । साधिभूतं  
+साधिभूतं  
+साधिभूतं साधिदैवं  
+साधिदैवं  
+साधिदैवं माम्  
+माम्  
+माम् ऐश्वर्यार्थिनो  
+ऐश्वर्यार्थिनो  
+ऐश्वर्यार्थिनो येयेयेये विदुः  
+विदुः  
+विदुः -  
+इत्येतद्  
+इत्येतद् अनुवादस्वरूपम्  
+अनुवादस्वरूपम्  
+अनुवादस्वरूपम् अपि  
+अपि  
+अपि अप्रा  
+अप्रा  
+अप्राप्तार्थत्वात्प्त  
+ार्थत्वात्प्त  
+ार्थत्वात् तद्विधायकम्  
+तद्विधायकम्  
+तद्विधायकम् एव  
+एव  
+एव । तथा  
+तथा  
+तथा साधियज्ञम्  
+साधियज्ञम्  
+साधियज्ञम् इत्यपि  
+इत्यपि  
+इत्यपि त्रयाणाम्त्र  
+याणाम्त्र  
+याणाम् अधिकारिणाम्  
+अधिकारिणाम्  
+अविशेषेण  
+अविशेषेण विधीयते  
+विधीयते  
+विधीयते । अर्थस्वाभाव्य  
+ात्  
+अर्थस्वाभाव्य  
+ात् । त्रयाणांत्र  
+याणांत्र  
+याणां हि  
+हि  
+हि नित्यनैमित्तिकरूपमहायज्ञाद्यनुष्ठानम्  
+नित्यनैमित्तिकरूपमहायज्ञाद्यनुष्ठानम्  
+नित्यनैमित्तिकरूपमहायज्ञाद्यनुष्ठानम् अवर्जनीयम्  
+अवर्जनीयम्  
+अवर्जनीयम् ।ते  
+।ते  
+।ते च  
+प्रयाणकालेऽपि  
+प्रयाणकालेऽपि स्वाप्राप्यानुगुणंस्  
+वाप्राप्यानुगुणंस्  
+वाप्राप्यानुगुणं मां  
+मां  
+मां विदुः  
+विदुः  
+विदुः । 'तेतेतेते च' ' ' ' इति  
+इति  
+इति चकारात्  
+चकारात्  
+चकारात् पूर्वे  
+पूर्वे  
+पूर्वे जरामर  
+जरामर  
+जरामरणणोक्षाय  
+णणोक्षाय  
+णणोक्षाय यतमानाश्च  
+यतमानाश्च  
+प्रयाणकाले  
+प्रयाणकाले  
+प्रयाणकाले विदुः  
+विदुः  
+विदुः, , , , इति  
+इति  
+समुच्चीयन्ते  
+समुच्चीयन्ते । अनेन  
+अनेन  
+अनेन ज्ञानिनः  
+ज्ञानिनः  
+ज्ञानिनः अपि  
+अपि  
+अपि अर्थस्वाभाव्य  
+ात्  
+अर्थस्वाभाव्य  
+ात् साधियज्ञं  
+साधियज्ञं  
+साधियज्ञं च मां  
+मां  
+मां विदुः  
+विदुः  
+विदुः प्रयाणकाले  
+प्रयाणकाले  
+प्रयाणकाले अपि  
+अपि  
+अपि स्वप्राप्यानुगुणंस्  
+वप्राप्यानुगुणंस्  
+वप्राप्यानुगुणं मां  
+मां  
+मां विदुः  
+विदुः  
+विदुः इति  
+इति  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति ।  
+
+Here, because there is an addressing
+
+Here, because there is an addressing येयेयेये again, it can be inferred that these are di  
+
+again, it can be inferred that these are di again, it can be inferred that these are different from the fferent from the
+
+अधिकारि  
+अधिकारिs told earlier. What is told as  
+
+s told earlier. What is told as s told earlier. What is told as – ‘those ‘those
+
+‘those ऐश्वर्यार्थि  
+ऐश्वर्यार्थि  
+ऐश्वर्यार्थिs (ones who are seeking wealth) who know  
+
+s (ones who are seeking wealth) who know ME along with
+
+ME along with अधिभूत  
+अधिभूत  
+अधिभूत and  
+
+and
+
+and अधिदैव  
+अधिदैव  
+अधिदैव’ ’ ’ ’ – though this looks like a re  
+
+though this looks like a re though this looks like a re-statement, it is to be taken as a statement, it is to be taken as a
+
+विधि  
+विधि or injunction. That is because this  
+
+or injunction. That is because this or injunction. That is because this aspect has not been told earlier and is found newly here. aspect has not been told earlier and is found newly here.
+
+In the same way, the aspect of
+
+In the same way, the aspect of साधियज्ञं  
+साधियज्ञं  
+साधियज्ञं is also ordained for all three categories of seekers  
+
+is also ordained for all three categories of seekers without any distinction. Because the
+
+without any distinction. Because the अर्थस्वभाव  
+अर्थस्वभाव  
+अर्थस्वभाव or nature of the object addressed is such. For all  
+
+or nature of the object addressed is such. For all these these three categories of seekers, the daily and occasional duties of the nature of three categories of seekers, the daily and occasional duties of the nature of
+
+three categories of seekers, the daily and occasional duties of the nature of महायज्ञ  
+महायज्ञ  
+महायज्ञs are  
+
+s are ordained and are to be followed without fail.
+
+ordained and are to be followed without fail. तेतेतेते च - means they also will know ME in accordance  
+
+means they also will know ME in accordance to what they seek even at the time of leaving their body. Because of to what they seek even at the time of leaving their body. Because of the words the words
+
+the words तेतेतेते च, it means  
+
+, it means that those seekers after
+
+that those seekers after जरामरणमोक्ष  
+जरामरणमोक्ष  
+जरामरणमोक्ष told earlier are also included along with these in respect of  
+
+told earlier are also included along with these in respect of knowing ME at the time leaving their body.
+
+And according to the nature of object addressed it is to be understood that even
+
+And according to the nature of object addressed it is to be understood that even ज्ञानि  
+ज्ञानि  
+ज्ञानिs with  
+
+with know ME along with
+
+know ME along with अधियज्ञ  
+अधियज्ञ  
+अधियज्ञ and they will also know ME in accordance to their final goal at the  
+
+and they will also know ME in accordance to their final goal at the time of leaving their body.
+
+अत्र ‘ये’ इति पुनर्निर्देशात् पूर्वनिर्दिष्टेभ्यः अन्ये अधिकारिणो ज्ञायन्ते – What is told in this sloka is applicable to  
+a seeker after wealth – ऐश्वर्यार्थि and that is made clear in Bhashya by the explanation of word ये  
+
+which comes again here. The series of questions and answers shows clearly the difference in
+
+the अधिकारिs or seekers.  
+
+Page 80 of 81
+
+[[P81]] साधिभूतं साधिदैवं माम् ऐश्वर्यार्थिनो ये विदुः - इत्येतद् अनुवादस्वरूपम् अपि अप्राप्तार्थत्वात् तद्विधायकम् एव – Here  
+also the word विदु: is not अनुवाद or re-statement and so it is to be understood as विधि as ‘has to  
+
+be known’. The injunction is clear because of the question raised.
+
+तथा साधियज्ञम् इत्यपि त्रयाणाम् अधिकारिणाम् अविशेषेण विधीयते । अर्थस्वाभाव्य  
+ात् । त्रयाणां हि  
+नित्यनैमित्तिकरूपमहायज्ञाद्यनुष्ठानम् अवर्जनीयम् ।ते च प्रयाणकालेऽपि स्वाप्राप्यानुगुणं मां विदुः । 'ते च' इति चकारात्  
+पूर्वे जरामरणणोक्षाय यतमानाश्च  
+प्रयाणकाले विदुः, इति समुच्चीयन्ते - Though साधियज्ञम् is here told for one  
+specific अधिकारि, by the very nature of the intention of the object meant here it applies to all  
+three categories of seekers. That is the word यज्ञ is well know to be applicable to all categories  
+of अधिकारिs. This is know from pramanas such as सन्ध्याहीन: अशुचि: नित्यम् अनर्ह: सर्व कर्मसु (द.स्मृ) –  
+one who does not perform सन्ध्यावन्दन is not eligible for any vaidika karma.  
+युक्त चेतस: - This indicates that the अन्तिम प्रत्यय or knowledge at the time of leaving body will be  
+
+according to the end goal which each seeker is after.
+
+अनेन ज्ञानिनः अपि अर्थस्वाभाव्य  
+ात् साधियज्ञं च मां विदुः प्रयाणकाले अपि स्वप्राप्यानुगुणं मां विदुः इति उक्तं भवति -  
+यज्ञ and अन्तिमप्रत्यय – Both these are equally applicable to all three categories of seekers. That is  
+
+made clear in this part of the Bhashya.
+
+ॐतत्सदिति  
+ॐतत्सदिति श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु  
+श्रीमद्भगवद्गीतासु उपनिषत्सु  
+उपनिषत्सु  
+उपनिषत्सु ब्रह्मविद्यायांब्र  
+ह्मविद्यायांब्र  
+ह्मविद्यायां योगशास्त्रे  
+योगशास्त्रे  
+योगशास्त्रे श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे  
+श्रीकृष्णार्जुनसंवादे ज्ञानविज्ञानयोगो  
+ज्ञानविज्ञानयोगो  
+ज्ञानविज्ञानयोगो नाम  
+नाम  
+सप्तमोऽध्यायः  
+
+Page 81 of 81
+</details>

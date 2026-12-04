@@ -154,3 +154,249 @@ How is the form of knowledge accomplished through works which are obviously acti
 
 'Whoso seeth a-karma in karma, whoso, too, seeth karma in a-karma,—he is the wise among mankind; he is the fit (yuktaḥ); he has done all work.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P55]] Sloka 18
+
+कर्माकर्मणोः  
+कर्माकर्मणोः बोद्धव्य  
+म्  
+बोद्धव्य  
+म् आह  
+आह  
+आह –  
+The aspect to be known about कर्म (कर्मयोग) and अकर्म (ज्ञान related to that) is taught in the  
+
+following sloka.
+
+Page 55 of 105
+
+[[P56]] कर्मण्यकर्म  
+कर्मण्यकर्म यः  
+यः  
+यः पश्येदकर्मणि  
+पश्येदकर्मणि  
+पश्येदकर्मणि च कर्म  
+कर्म  
+कर्म यः  
+यः  
+यः ।  
+स बुद्धिमान्मनुष्येषु  
+बुद्धिमान्मनुष्येषु  
+बुद्धिमान्मनुष्येषु स युक्तः  
+युक्तः  
+युक्तः कृत्स्नकर्मकृत्  
+कृत्स्नकर्मकृत्  
+कृत्स्नकर्मकृत् ।।।।।।।। 18 ॥  
+18 ॥  
+य: कर्मणि अकर्म पश्येत् One who sees the real knowledge of the Individual Self in karma य: अकर्मणि  
+कर्म in the same way, one who sees karma in the knowledge of the Atman स: मनुष्येषु बुद्धिमान् he is  
+an intelligent one among humans स: युक्त: he is only eligible for moksha. स: कृत्स्नकर्मकृत् He is the  
+
+one who does all ordained karmas.
+
+We have to note the special meanings for some of the words here according to context. Akarma, yuktaha, krutsnakarmakrut etc.
+
+The gist is that while doing karmayoga, one has to contemplate on the knowledge of the Atman and while doing Jnanayoga, one has to be doing the ordained duties. Only such a person will be eligible for liberation as he is the one who practices the teaching of the shastras properly.
+
+अकर्मशब्देन  
+अकर्मशब्देन अत्रअत्रअत्रअत्र कर्मेतरत्  
+कर्मेतरत्  
+कर्मेतरत् प्रस्तुतम्  
+प्रस्तुतम्  
+प्रस्तुतम् आत्मज्ञानम्  
+आत्मज्ञानम्  
+आत्मज्ञानम् उच्यते  
+उच्यते  
+उच्यते – By the word  
+
+By the word
+
+By the word अकर्म  
+अकर्म  
+अकर्म here, what is meant is  
+
+here, what is meant is
+
+here, what is meant is आत्मज्ञान  
+आत्मज्ञान  
+आत्मज्ञान, , , ,  
+
+knowledge of the knowledge of the Self which is different from karma and which is being discussed here. Self which is different from karma and which is being discussed here.
+
+कर्मणि  
+कर्मणि क्रियमाणे  
+क्रियमाणे  
+क्रियमाणे एव  
+एव  
+एव आत्मज्ञानं  
+आत्मज्ञानं  
+आत्मज्ञानं यः  
+यः  
+यः पश्येत्  
+पश्येत्  
+पश्येत् अकर्मणि  
+अकर्मणि  
+अकर्मणि च आत्मज्ञाने  
+आत्मज्ञाने  
+आत्मज्ञाने वर्तमान  
+वर्तमान  
+वर्तमान एव  
+एव  
+एव यः  
+यः  
+यः कर्म  
+कर्म  
+कर्म पश्येत्  
+पश्येत्  
+पश्येत् – So the meaning is  
+
+So the meaning is one who sees knowledge of Self while performing karmayoga and one who sees karma while being steadfast in contemplation of Self.
+
+किम्  
+किम् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति?  
+
+?
+
+? क्रियमाणम्  
+क्रियमाणम्  
+क्रियमाणम् एव  
+एव  
+एव कर्म  
+कर्म  
+कर्म आत्मयाथात्म्यानुसन्धानेन  
+आत्मयाथात्म्यानुसन्धानेन  
+आत्मयाथात्म्यानुसन्धानेन ज्ञानाकारं  
+ज्ञानाकारं  
+ज्ञानाकारं यः  
+यः  
+यः पश्येत्  
+पश्येत्  
+पश्येत्, , , , तत्  
+तत्  
+तत् च ज्ञानं  
+ज्ञानं  
+ज्ञानं कर्मणि  
+कर्मणि  
+कर्मणि अन्त  
+अन्त  
+अन्तर्गततया  
+र्गततया  
+कर्माकारं  
+कर्माकारं यः  
+यः  
+यः पश्येद्  
+पश्येद्  
+पश्येद् इति  
+इति  
+इति उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति; ; ; ; - what is meant by this? One who realizes the karma which is  
+
+what is meant by this? One who realizes the karma which is being performed as being of the form of knowledge due to the continuous contemplation of the knowledge of the Self. Similarly one who treats the kno knowledge of the Self. Similarly one who treats the knowledge of self as being of the form of wledge of self as being of the form of Karma as it has in it the contemplation of Self as a necessary part.
+
+क्रियमाणे  
+क्रियमाणे हि  
+हि  
+हि कर्मणि  
+कर्मणि  
+कर्मणि कर्तृभूतात्मयाथात्म्यानुसन्धाने  
+कर्तृभूतात्मयाथात्म्यानुसन्धाने  
+कर्तृभूतात्मयाथात्म्यानुसन्धाने सति  
+सति  
+सति तद्  
+तद्  
+तद् उभयं  
+उभयं  
+उभयं सम्पन्नं  
+सम्पन्नं  
+सम्पन्नं भवति  
+भवति  
+भवति – So, while doing the karma if  
+
+So, while doing the karma if one contemplates on the real nature of the Self who is the doer, both these will get fulfilled.
+
+एवम्  
+एवम् आत्मयाथात्म्यानुसन्धानगर्भं  
+आत्मयाथात्म्यानुसन्धानगर्भं  
+आत्मयाथात्म्यानुसन्धानगर्भं कर्म  
+कर्म  
+कर्म यः  
+यः  
+यः पश्येत्  
+पश्येत्  
+पश्येत् स बुद्धिमान्  
+बुद्धिमान्  
+बुद्धिमान् कृत्स्नशास्त्रार्थवित्  
+कृत्स्नशास्त्रार्थवित्  
+कृत्स्नशास्त्रार्थवित्, , , , मनुष्येषु  
+मनुष्येषु  
+मनुष्येषु स युक्तः  
+युक्तः  
+युक्तः मोक्षायार्हः  
+मोक्षायार्हः  
+मोक्षायार्हः स एव  
+एव  
+कृत्स्न  
+कृत्स्नकर्मकृत्  
+कर्मकृत्  
+कर्मकृत् कृत्स्नशास्त्रार्थकृत्  
+कृत्स्नशास्त्रार्थकृत्  
+कृत्स्नशास्त्रार्थकृत् – In this way one who views karma which has in it the contemplation of  
+
+In this way one who views karma which has in it the contemplation of Page 56 of 105 [[P57]] the real nature of the Self is an intelligent one. He is the one who knows what is to be known from the entire shastras. He is a
+
+from the entire shastras. He is a युक्त  
+युक्त  
+युक्त meaning one who  
+
+meaning one who meaning one who deserves liberation. He is the one who deserves liberation. He is the one who performs all that is ordained in the shastras.
+
+What was told in previous sloka as कर्मणो ह्य  
+पि बोद्धव्य  
+म् is told here as कर्मणि अकर्म य: पश्येत् – what  
+is to be known in Karma and अकर्मणश्च  
+बोद्धव्य  
+म् is answered as अकर्मणि च कर्म य: meaning what is to  
+be known in ज्ञान.  
+अकर्मशब्देन अत्र कर्मेतरत् प्रस्तुतम् आत्मज्ञानम् उच्यते – So, the meaning of अकर्म accordingly is given as  
+आत्मज्ञान and not ज्ञान-अभाव-स्वतन्त्रज्ञाननिष्ठाविषय, it is not jnanayoga without any karma. So the व्यु  
+त्पत्ति of अकर्म is कर्मेतरत् – what is being taught here is karmayoga and in that कर्म and ज्ञान are  
+both present and कर्मेतरत् means the aspect of knowledge of self. So अत्र in Bhashya means  
+कर्मयोग-उपदेश प्रकरणे.  
+कर्मणि क्रियमाणे एव आत्मज्ञानं यः पश्येत् अकर्मणि च आत्मज्ञाने वर्तमान एव यः कर्म पश्येत् – This is the  
+explanation for the sloka. The avadharanas एव in कर्मणि क्रियमाण एव, आत्मज्ञाने वर्तमान एव eliminates  
+
+the doubt that karma and jnana are not related.
+
+किम् उक्तं भवति? – Many doubts arise here – there is no need for आत्मदर्शन while performing karma;  
+
+while doing karma it is extremely difficult to contemplate simultaneously on knowledge of self; while contemplating on Self it is impossible to be performing karma; and so on. All these are clarified here. It is not impossible to do both at the same time. Shastra ordains only karma which
+
+is qualified by knowledge of Self. So there is no भिन्नशास्त्रार्थत्व - these two aspects are not two  
+
+different things taught by shastra but a qualified one. That is, while one is able to walk and see at the same time; or walk, see and talk and also think about something else; listen to something and eat at the same time and so on. These are seen in practice. So it is not impossible to do two things at the same time is the bhava. Also, one cannot say there is no use doing two things at the same time like that.
+
+क्रियमाणम् एव कर्म आत्मयाथात्म्यानुसन्धानेन ज्ञानाकारं यः पश्येत्, तत् च ज्ञानं कर्मणि अन्तर्गततया कर्माकारं यः पश्येद्  
+इति उक्तं भवति;  
+
+Page 57 of 105
+
+[[P58]] क्रियमाणे हि कर्मणि कर्तृभूतात्मयाथात्म्यानुसन्धाने सति तद् उभयं सम्पन्नं भवति – उभयम् means ज्ञानविशिष्टत्व of  
+कर्म and कर्मविशिष्टत्व of ज्ञान.  
+एवम् आत्मयाथात्म्यानुसन्धानगर्भं कर्म यः पश्येत् स बुद्धिमान् कृत्स्नशास्त्रार्थवित् – The meaning of बुद्धिमान् with  
+मतुप् प्रत्यय is one who has प्रकृष्टा बुद्धि: - so one who has understood the meanings of entire  
+shastra. Also, this is inline with what is told later in the sloka as कृत्स्नकर्मकृत्.  
+मनुष्येषु स युक्तः मोक्षायार्हः – So the words बुद्धिमान् and कृत्स्नकर्मकृत् indicate ज्ञान and अनुष्ठान and so the  
+फलयोयत्व the fruits for which such a person will become eligible has to be told by युक्त: and so  
+Bhashya is मोक्षायार्ह:.  
+स एव कृत्स्नकर्मकृत् कृत्स्नशास्त्रार्थकृत् - One who is addressed as स बुद्धिमान्, स युक्त: only is कृत्स्नकर्मकृत् and  
+so स एव कृत्स्नकर्मकृत्.
+</details>

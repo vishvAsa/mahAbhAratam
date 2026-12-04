@@ -186,3 +186,380 @@ Sri Krsna proceeds to say: As there is this distinctive excellence, incomprehens
 
 'Whoso, in love, proffers Me a leaf, a flower, a fruit, water;—what is so lovingly dedicated in purity of heart,— I do enjoy.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P61]] Sloka 9.26
+
+मद्याजिनाम्  
+मद्याजिनाम् अयमपि  
+अयमपि  
+अयमपि विशेषोऽस्तीत्याह  
+विशेषोऽस्तीत्याह  
+विशेषोऽस्तीत्याह –  
+
+There is another There is another specialty for my devotees, Krishna says now. specialty for my devotees, Krishna says now.
+
+Even thoughhe efforts and strain are similar for worshippers of Bhagavan and other deities,
+
+there is a big difference in the ultimate fruit gained (प्राप्यवैषम्य) by devotees of Bhagavan was  
+told earlier. Now the difference in the means (उपायवैषम्य) is going to be told. Because of  
+Bhagavan’s unsurpassed accessibility (सौलभ्यातिशय) the means is easy to adopt for devotees of  
+
+Bhagavan.
+
+पत्रंपत्रंपत्रंपत्रं पुष्पं  
+पुष्पं  
+पुष्पं फलं  
+फलं  
+फलं तोयं  
+तोयं  
+तोयं यो  
+यो  
+यो मेमेमेमे भक्त्या  
+भक्त्या  
+भक्त्या प्रयच्छति  
+प्रयच्छति  
+प्रयच्छति ।  
+
+Page 61 of 88
+
+[[P62]] तदहं  
+तदहं भक्त्युपहृतमश्नामि  
+भक्त्युपहृतमश्नामि  
+भक्त्युपहृतमश्नामि प्रयतात्म  
+प्रयतात्म  
+प्रयतात्मनः  
+नः  
+नः ।।।।।।।। 26 ॥  
+26 ॥  
+य: मे पत्रं पुष्पं फलं तोयं भक्त्या प्रयच्छति One who offers to ME a leaf such as the sacred Tulasi, or a  
+flower or a fruit or just water, प्रयतात्मन: भक्त्युपहृतं तत् that offering with love of the devotee who is  
+pure in mind अहम् अश्नामि I accept.  
+सर्वसुलभं  
+सर्वसुलभं पत्रंपत्रंपत्रंपत्रं वा  
+वा  
+वा पुष्पं  
+पुष्पं  
+पुष्पं वा  
+वा  
+वा फलं  
+फलं  
+फलं वा  
+वा  
+वा तोयं  
+तोयं  
+तोयं वा  
+वा  
+वा यो  
+यो  
+यो भक्त्या  
+भक्त्या  
+भक्त्या मेमेमेमे प्रयच्छति  
+प्रयच्छति  
+प्रयच्छति – अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन तत्  
+तत्  
+तत् प्रदानेन  
+प्रदानेन  
+प्रदानेन विना  
+विना  
+आत्मधारणमलभमानतया  
+आत्मधारणमलभमानतया तदेकप्रयोजनो  
+तदेकप्रयोजनो  
+तदेकप्रयोजनो यो  
+यो  
+यो मेमेमेमे पत्रादिकं  
+पत्रादिकं  
+पत्रादिकं ददाति  
+ददाति  
+ददाति; ; ; ; तस्य  
+तस्य  
+तस्य प्रयतात्मन  
+प्रयतात्मन  
+प्रयतात्मन: : : : तत्  
+तत्  
+तत् प्रदानैकप्रयोजनत्वरूप  
+प्रदानैकप्रयोजनत्वरूप  
+प्रदानैकप्रयोजनत्वरूप शुद्धियुक्त  
+शुद्धियुक्त  
+मनस  
+मनस:,  
+
+:,
+
+:, तत्  
+तत्  
+तत् – तथाविध  
+तथाविध  
+तथाविध भक्त्युपहृतम्  
+भक्त्युपहृतम्  
+भक्त्युपहृतम्, , , , अहं  
+अहं  
+अहं – सर्वेश्वरो  
+सर्वेश्वरो  
+सर्वेश्वरो निखिलजगदुदय  
+निखिलजगदुदय  
+निखिलजगदुदय-विभवलयलीलो  
+विभवलयलीलो  
+विभवलयलीलो अवाप्तसमस्तकाम  
+अवाप्तसमस्तकाम  
+अवाप्तसमस्तकाम: : : : सत्यसङ्कल्प  
+सत्यसङ्कल्प  
+सत्यसङ्कल्प: : : :  
+अनवधिकातिशयासंख्येय  
+अनवधिकातिशयासंख्येय कल्याणगुणगण  
+कल्याणगुणगण  
+कल्याणगुणगण: : : : स्वाभाविकानवधिकातिशयानन्दस्  
+वाभाविकानवधिकातिशयानन्दस्  
+वाभाविकानवधिकातिशयानन्द – स्वानुभवेस्  
+वानुभवेस्  
+वानुभवे वर्तमानोऽपि  
+वर्तमानोऽपि  
+वर्तमानोऽपि मनोरथपथदूरवर्ति  
+मनोरथपथदूरवर्ति  
+प्रियं  
+प्रियं प्राप्येव  
+प्राप्येव  
+प्राप्येव अश्नामि  
+अश्नामि  
+अश्नामि । यथोक्तं  
+यथोक्तं  
+यथोक्तं मोक्षधर्मे  
+मोक्षधर्मे  
+मोक्षधर्मे – ‘या  
+या  
+या: : : : क्रिया  
+क्रिया  
+क्रिया: : : : संप्रयुक्ता  
+संप्रयुक्ता  
+संप्रयुक्ता स्युस्युस्युस्यु: : : : एकान्त  
+एकान्त  
+एकान्तगतबुद्धिभि  
+गतबुद्धिभि  
+गतबुद्धिभि: : : : । तस्सर्वा  
+तस्सर्वा  
+तस्सर्वा: : : : शिरसा  
+शिरसा  
+शिरसा देव  
+देव  
+देव: : : :  
+प्रतिगृण्हाति  
+प्रतिगृण्हाति वैवैवैवै स्वयम्स्  
+वयम्स्  
+वयम्’ (  
+
+’ (
+
+’ (मो  
+मो  
+मो.ध. 353  
+
+. 353 . 353-64)
+
+64)
+
+64) इति  
+इति  
+इति ।  
+सर्वसुलभं  
+सर्वसुलभं पत्रंपत्रंपत्रंपत्रं वा  
+वा  
+वा पुष्पं  
+पुष्पं  
+पुष्पं वा  
+वा  
+वा फलं  
+फलं  
+फलं वा  
+वा  
+वा तोयं  
+तोयं  
+तोयं वा  
+वा  
+वा यो  
+यो  
+यो भक्त्या  
+भक्त्या  
+भक्त्या मेमेमेमे प्रयच्छति  
+प्रयच्छति  
+प्रयच्छति – Easily accessible leaf or flower or fruit or  
+
+Easily accessible leaf or flower or fruit or water, whoever offers ME with Bhakti,
+
+अत्यर्थमत्प्रियत्वेन  
+अत्यर्थमत्प्रियत्वेन तत्  
+तत्  
+तत् प्रदानेन  
+प्रदानेन  
+प्रदानेन विना  
+विना  
+विना आत्मधारणमलभमानतया  
+आत्मधारणमलभमानतया  
+आत्मधारणमलभमानतया तदेकप्रयोजनो  
+तदेकप्रयोजनो  
+तदेकप्रयोजनो यो  
+यो  
+यो मेमेमेमे पत्रादिकं  
+पत्रादिकं  
+पत्रादिकं ददाति  
+ददाति  
+ददाति; ; ; ; - means with  
+
+means with utmost love towards ME, not able to sustain self without offering ME, and treating that kind of offering alone as the benefit he who offers ME patra and others
+
+तस्य  
+तस्य प्रयता  
+प्रयता  
+प्रयतात्मन  
+त्मन  
+त्मन: : : : तत्  
+तत्  
+तत् प्रदानैकप्रयोजनत्वरूप  
+प्रदानैकप्रयोजनत्वरूप  
+प्रदानैकप्रयोजनत्वरूप शुद्धियुक्त  
+शुद्धियुक्त  
+शुद्धियुक्त मनस  
+मनस  
+मनस:,  
+
+:, :, - of such a person who thinks that offering with of such a person who thinks that offering with love to Bhagavan is the ultimate benefit and being endowed with a mind having such purity,
+
+तत्  
+तत् – तथाविध  
+तथाविध  
+तथाविध भक्त्युपहृतम्  
+भक्त्युपहृतम्  
+भक्त्युपहृतम्, , , , - what was offered to ME with that ki  
+
+what was offered to ME with that ki what was offered to ME with that kind of pure love, nd of pure love,
+
+अहं  
+अहं – सर्वेश्वरो  
+सर्वेश्वरो  
+सर्वेश्वरो निखिलजगदुदय  
+निखिलजगदुदय  
+निखिलजगदुदय-विभवलयलीलो  
+विभवलयलीलो  
+विभवलयलीलो अवाप्तसमस्तकाम  
+अवाप्तसमस्तकाम  
+अवाप्तसमस्तकाम: : : : सत्यसङ्कल्प  
+सत्यसङ्कल्प  
+सत्यसङ्कल्प: : : : अनवधिकातिशयासंख्येय  
+अनवधिकातिशयासंख्येय  
+कल्याणगुणगण  
+कल्याणगुणगण: : : : - I who is the Overlord of all, have as sport the creation, sustenance and  
+
+I who is the Overlord of all, have as sport the creation, sustenance and dissolution of entire world, one whose all desires are fulfill dissolution of entire world, one whose all desires are fulfilled, of True Will, an abode to ed, of True Will, an abode to innumerable groups of limitless unsurpassed auspicious qualities,
+
+innumerable groups of limitless unsurpassed auspicious qualities, स्  
+वाभाविकानवधिकातिशयानन्दस्  
+वाभाविकानवधिकातिशयानन्द – स्वानुभवेस्  
+वानुभवेस्  
+वानुभवे वर्तमानोऽपि  
+वर्तमानोऽपि  
+वर्तमानोऽपि – though established in the unlimited  
+
+though established in the unlimited unsurpassed bliss of self experience, Page 62 of 88
+
+[[P63]] मनोरथपथदूरवर्ति  
+मनोरथपथदूरवर्ति प्रियं  
+प्रियं  
+प्रियं प्राप्येव  
+प्राप्येव  
+प्राप्येव अश्नामिश्न  
+ामिश्न  
+ामि – accept that offering as though I have obtained something  
+
+accept that offering as though I have obtained something which is most dear to ME but beyond my reach.
+
+यथोक्तं  
+यथोक्तं मोक्षधर्मे  
+मोक्षधर्मे  
+मोक्षधर्मे – ‘या  
+या  
+या: : : : क्रिया  
+क्रिया  
+क्रिया: : : : संप्रयुक्ता  
+संप्रयुक्ता  
+संप्रयुक्ता स्युस्युस्युस्यु: : : : एकान्तगतबुद्धिभि  
+एकान्तगतबुद्धिभि  
+एकान्तगतबुद्धिभि: : : : । तस्सर्वा  
+तस्सर्वा  
+तस्सर्वा: : : : शिरसा  
+शिरसा  
+शिरसा देव  
+देव  
+देव: : : : प्रतिगृण्हाति  
+प्रतिगृण्हाति  
+प्रतिगृण्हाति वैवैवैवै स्वयम्स्  
+वयम्स्  
+वयम्’ (  
+
+’ (
+
+’ (मो  
+मो  
+मो.ध. . . .  
+
+353 353-64)
+
+64)
+
+64) इति  
+इति  
+इति – This  
+
+This This is as told in Mokshadharma, ‘whatever acts of worship are performed by is as told in Mokshadharma, ‘whatever acts of worship are performed by those who are single those who are single-mindedly devoted to Paramatman, all those acts Paramatman accepts mindedly devoted to Paramatman, all those acts Paramatman accepts with great respect as though it is HIS duty.
+
+सर्वसुलभं पत्रं वा पुष्पं वा फलं वा तोयं वा यो भक्त्या मे प्रयच्छति – The bhashya is पत्रं वा पुष्पं वा etc showing  
+
+any one of these is enough as not all may be availabl together. One of them may be available at different times etc. So it is not that all are needed but any one will do. Bhagavan will be pleased
+
+by any one of these also. It is said in Bharata as अन्यत् पूर्णादपां कुम्भात् अन्यत् पादावनेजनात् । अन्यत्  
+कुशलसंप्रश्नात् न चेच्छति जनार्दन: । (भा. उ. 87-13). Water is told at the end because even if none of the  
+
+others are available, water should be easily available and that alone would do also. It is said
+
+वचने का दरिद्रता ? atleast enquiring wellness alone will do if nothing else is available. The word  
+सर्वसुलभम् indicates that these are not expensive or rare things needing lot of money etc but  
+
+accessible to all easily even to the poor.
+
+It is said – ‘पत्रेषु पुष्पेषु फलेषु तोयेषु अक्रीतलभ्येषु सदैव सत्सु । भक्त्येकलभ्ये पुरुषे पुराणे मुक्त्यै किमर्थं क्रियते न  
+यत्न:’.  
+अत्यर्थमत्प्रियत्वेन तत् प्रदानेन विना आत्मधारणमलभमानतया तदेकप्रयोजनो यो मे पत्रादिकं ददाति; - The mula has  
+यो मे भक्त्या without any adjectives to य: which shows whether such a devotee is अपराधि,  
+निरपराधि, गुणयुत or not – no such thing matters. Bhakti alone matters.  
+तस्य प्रयतात्मन: तत् प्रदानैकप्रयोजनत्वरूप शुद्धियुक्त मनस:, - Desire for other benefits is the अशुद्धि of mind.  
+प्रयतात्मा means one who does not have such impurity of mind. Even in virtuous deeds the desire  
+for the fruits is the अशुद्धि. It is said तपो न कल्क: अध्ययनं न कल्क: स्वाभाविको वेदविधिर्न कल्क: । प्रसह्य  
+वि(चि?)त्ताहरणं न कल्क: तान्येव भावोपहतानि कल्क:’ (भा. आ. 1-301). कल्क: means sinful. Only when these  
+
+are done with selfish or wrong interest, they become sinful. Page 63 of 88
+
+[[P64]] तत् – तथाविध भक्त्युपहृतम्, - The word भक्ति comes twice. The repetition is to show that Bhakti only  
+is the cause of Bhagavan’s such wonderful grace. Bhagavan says in Bhagavata, अण्वप्युपाहृतं  
+भक्तै: मम भोगाय जायते । भूर्यप्यभक्त्योपहृतं न मे भोगाय जायते ॥ (भा. 10-81-2). Other devotees also have  
+
+bhakti till they get the desired fruits. But this bhakti is very different is indicated in Bhashya as
+
+तथाविध भक्ति उपहृतम्.  
+अहं – सर्वेश्वरो निखिलजगदुदय-विभवलयलीलो अवाप्तसमस्तकाम: सत्यसङ्कल्प: अनवधिकातिशयासंख्येय  
+कल्याणगुणगण: स्वाभाविकानवधिकातिशयानन्द – स्वानुभवे वर्तमानोऽपि मनोरथपथदूरवर्ति प्रियं प्राप्येव अश्नामि –  
+The word अहम् in अदहं भक्त्युपहृतम् is very meaningful. It shows the greatness of the person who  
+says HE accepts with love even very lowly things offered with devotion. The meaning of अहम् is  
+explained as सर्वेश्वरो etc. Gods such as Indra and others accept Havis in order to increase their  
+powers. But Bhagavan is not like that. He is सर्वनियामक. Objects such as पत्र, पुष्प etc are included  
+in HIS लीलोपकरण itself. The devotee is not offering anything which already does not belong to  
+Bhagavan. And HE is अवाप्तसमस्तकाम – so there is nothing that Bhagavan did not have which we  
+are giving HIM by such offerings. So things such as पत्र and others are very meager for a person  
+who is गुणत: स्वरूपत: निरतिशय आनन्द तृप्त:.  
+यथोक्तं मोक्षधर्मे – ‘या: क्रिया: संप्रयुक्ता स्यु: एकान्तगतबुद्धिभि: । तस्सर्वा: शिरसा देव: प्रतिगृण्हाति वै स्वयम्’ (मो.ध.  
+353-64) इति - So Bhagavan who is परिपूर्ण accepts with respect and love whatever meager things  
+devotees offer with Bhakti. That is told as परिपूर्णोपि भगवान् भक्तै: यत्किञ्चिदीरितम् । सापेक्षवत् तदादत्ते तेन  
+प्रीतो ददात्यलम् ॥ (भा.मो. 353-64).  
+अश्नामि – It just indicates all that Bhagavan enjoys. If food is not available to offer to Bhagavan,  
+even पत्र and others that are offered will do is the bhaava.
+</details>

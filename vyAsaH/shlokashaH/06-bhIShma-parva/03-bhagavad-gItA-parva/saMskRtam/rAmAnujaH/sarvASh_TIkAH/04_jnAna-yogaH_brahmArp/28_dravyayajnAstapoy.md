@@ -126,3 +126,158 @@ Some are devoted to recitation of Vedic texts and some to learning their meaning
 
 'Some do wealth-sacrifices; some, tapas-sacrifices; some yoga-sacrifices; some, svādhyāya-sacrifices; and some yatis of fixed resolve, go in for jñāna-sacrifices.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P76]] Sloka 28
+
+Sloka 28 द्रव्य  
+यज्ञास्तपोयज्ञाद्रव्य  
+यज्ञास्तपोयज्ञा योगयज्ञास्तथापरे  
+योगयज्ञास्तथापरे  
+योगयज्ञास्तथापरे । स्  
+वाध्यायज्ञानयज्ञाश्चस्  
+वाध्यायज्ञानयज्ञाश्च  
+यतयः  
+यतयः  
+यतयः संशितव्रताः  
+संशितव्रताः  
+संशितव्रताः ।।।।।।।। 28 ॥  
+28 ॥  
+अपरे Some other Karmayogis द्रव्य  
+यज्ञा: perform Yajna of the form of worshipping of Gods through  
+material earned righteously. तपोयज्ञा: Some perform Yajnas of the nature of तपस् or austerity or  
+vrata such as कृच्छ्र, चान्द्रायण etc. तथा योगयज्ञा: similarly some do Yajna of the form of living in  
+Punyakshetras स्वाध्याय ज्ञानयज्ञाश्च  
+Some perform Yajna of the form of वेदाध्ययन and some of the  
+form of study of its अर्थज्ञान or understanding the meanings यतय: संशितव्रता: All these are aspirants  
+
+and are having firm determination.
+
+केचित्  
+केचित् कर्मयोगिनो  
+कर्मयोगिनो  
+कर्मयोगिनो द्रद्रद्रद्रव्य  
+यज्ञाःव्य  
+यज्ञाः; ; ; ; न्यायतो  
+न्यायतो  
+न्यायतो द्रव्य  
+ाणिद्रव्य  
+ाणि उपादाय  
+उपादाय  
+उपादाय देवतार्चने  
+देवतार्चने  
+देवतार्चने प्रयतन्ते  
+प्रयतन्ते  
+प्रयतन्ते, , , , केचित्  
+केचित्  
+केचित् च दानेषु  
+दानेषु  
+दानेषु,केचित्  
+केचित्  
+केचित् च यागेषु  
+यागेषु  
+यागेषु, , , , केचित्  
+केचित्  
+केचित् च  
+होमेषु  
+होमेषु, , , , एते  
+एते  
+एते सर्वे  
+सर्वे  
+सर्वे द्रव्य  
+यज्ञाःद्रव्य  
+यज्ञाः – Some karmayogis perform द्रव्य  
+यज्ञs – means they engage in worship of  
+
+Gods by earning the material needed in the righteous manner. Some engage in donation, some
+
+in Yagas and some in Homas. All of them are called द्रव्य  
+यज्ञा: here.  
+केचित्  
+केचित् तपोयज्ञाः  
+तपोयज्ञाः  
+तपोयज्ञाः कृच्छ्रचान्द्रायणोपवासादिषु  
+कृच्छ्रचान्द्रायणोपवासादिषु  
+कृच्छ्रचान्द्रायणोपवासादिषु निष्ठां  
+निष्ठां  
+निष्ठां कुर्वन्ति  
+कुर्वन्ति  
+कुर्वन्ति – Some are steadily involved in performance of  
+तपोयज्ञ or austerity which includes कृच्छ्र, चान्द्रायण, उपवास etc.  
+योगयज्ञाः  
+योगयज्ञाः च अपरे  
+अपरे  
+अपरे पुण्यतीर्थ  
+पुण्यतीर्थ  
+पुण्यतीर्थ-पुण्यस्थानप्राप्तिषु  
+पुण्यस्थानप्राप्तिषु  
+पुण्यस्थानप्राप्तिषु निष्ठां  
+निष्ठां  
+निष्ठां कुर्वन्ति  
+कुर्वन्ति  
+कुर्वन्ति । । । । इह  
+इह  
+इह योगशब्दः  
+योगशब्दः  
+योगशब्दः कर्मनिष्ठाभेदप्रकरणात्  
+कर्मनिष्ठाभेदप्रकरणात्  
+कर्मनिष्ठाभेदप्रकरणात् तद्विषयः  
+तद्विषयः  
+तद्विषयः – Some  
+other are known as Yogayajnas. They are interested in visiting or living in पुण्यतीर्थ, पुण्यस्थान etc.  
+Here the word योग is meaning प्राप्ति since this prakarana is about various types of karmayogas.  
+केचित्  
+केचित् स्वाध्यायाभ्यासपराःस्  
+वाध्यायाभ्यासपराःस्  
+वाध्यायाभ्यासपराः, , , , केचित्तदर्थज्ञानाभ्यासपराः  
+केचित्तदर्थज्ञानाभ्यासपराः  
+केचित्तदर्थज्ञानाभ्यासपराः – Some are involved in continued practice of Vedas  
+
+while some others are involved in studying their meanings.
+
+यतयः  
+यतयः यतनशीलाः  
+यतनशीलाः  
+यतनशीलाः,संशितव्रताः  
+संशितव्रताः  
+संशितव्रताः दृढसंकल्पाः  
+दृढसंकल्पाः  
+दृढसंकल्पाः – All these karmayogis are aspirants and have firm  
+
+determination.
+
+Page 76 of 105
+
+[[P77]] Since the word यज्ञ is used separately for each, they indicate the various types of Karmayogas.  
+And that’s why the word अपरे is also told separately. द्रव्य  
+यज्ञा: - The Vigraha vakya is ‘द्रव्यै  
+: यज्ञा: येषां ते’ or ‘द्रव्य  
+ात्मका यज्ञा: येषां ते’. The word द्रव्य  
+
+indicates
+
+all special varieties such as देवतार्चन, दान, याग, होम etc. All these are dravya yajnas. The fact of  
+the nature of worship being told as यज्ञ (यज देवपूजायाम्) was told earlier but now the purpose is to  
+earn the material etc needed for such worship and so न्यायत: द्रव्य  
+ाणि उपादाय is Bhashya.  
+Tapoyajna includes those where there is शास्त्रीय भोगसङ्कोच or controlling the enjoyments such  
+as eating etc. through austerities such as कृच्छ्र, चान्द्रायण, उपवास etc.  
+योगयज्ञा: - The word yoga means association or attainment, praapti. Here it is reaching a  
+Punyatirtha or Punyasthana, living there etc. The word पुण्यस्थान includes देवतास्थान, आश्रम,  
+देशविशेष etc. Because it is karmayogaprakarana, the word Yoga does not give other meanings.  
+
+Because this is about varieties of Karmayoga, the word Yoga does not mean Karmayoga also.
+
+So the attainment or प्राप्ति of पुण्यस्थान etc is meant. This is also indicated by Yamunacharya in  
+Gitartha Sangraha as ‘कर्मयोग: तपस्तीर्थदानयज्ञादिसेवनम्’ (गी.सं.23).  
+In स्वाध्याय ज्ञानयज्ञाश्च  
+– meaning of ज्ञानयज्ञ is तदर्थज्ञानाभ्यास – being involved regularly in the study  
+of meanings of Vedas. For अनुष्ठान, अर्थज्ञान is needed and hence bhashya. आत्मज्ञानानुसन्धान is  
+
+common to all karmayoga varieties and hence this is how the word is commented.
+
+Meaning of संशितव्रता: is दृढसङ्कल्पा: - Here व्रत means सङ्कल्प which is needed for performance of  
+
+Karmayoga.
+</details>

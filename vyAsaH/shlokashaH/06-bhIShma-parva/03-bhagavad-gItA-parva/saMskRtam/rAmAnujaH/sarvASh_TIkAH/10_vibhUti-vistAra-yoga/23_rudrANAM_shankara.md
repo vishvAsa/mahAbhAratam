@@ -69,3 +69,133 @@ Of mountains, namely, of those mountains which shine with peaks, I am Meru.
 
 'Of the Rudras, I am Śaṅkara; of the Yakshas and Rakshas, I am Vitteṣa; of the Vasus, I am Pāvaka; of the mountains, I am Meru.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P55]] Sloka 10.23
+
+रुद्राणां  
+रुद्राणां शङ्करश्च  
+ास्मि  
+शङ्करश्च  
+ास्मि वित्तेशो  
+वित्तेशो  
+वित्तेशो यक्षरक्षसाम्  
+यक्षरक्षसाम्  
+यक्षरक्षसाम् ।  
+वसूनां  
+वसूनां पावकश्च  
+ास्मि  
+पावकश्च  
+ास्मि मेरुः  
+मेरुः  
+मेरुः शिखरिणामहम्  
+शिखरिणामहम्  
+शिखरिणामहम् ।।।।।।।। 23 ॥  
+23 ॥  
+रुद्राणां शङ्करश्च  
+अस्मि I am Shankara among the eleven Rudras. यक्षरक्षसां वित्तेश: I am Kubera the  
+son of Vishravas among Yaksha-Rakshasas. वसूनां पावकश्च  
+अस्मि Among the eight Vasus I am  
+agni. शिखरिणाम् अहं मेरु: Among the parvatas having peaks, I am the Meru.  
+रुद्राणाम्  
+रुद्राणाम् एकादशानां  
+एकादशानां  
+एकादशानां शङ्करः  
+शङ्करः  
+शङ्करः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि । यक्षरक्षसां  
+यक्षरक्षसां  
+यक्षरक्षसां वैश्रवणः  
+वैश्रवणः  
+वैश्रवणः अहम्  
+अहम्  
+अहम् । वसूनाम्  
+वसूनाम्  
+वसूनाम् अष्टानां  
+अष्टानां  
+अष्टानां पावकः  
+पावकः  
+पावकः अहम्  
+अहम्  
+अहम् । शिखरिणां  
+शिखरिणां  
+शिखरशोभिनां  
+शिखरशोभिनां पर्वतानां  
+पर्वतानां  
+पर्वतानां मध्ये  
+मध्ये  
+मध्ये मेरुः  
+मेरुः  
+मेरुः अहम्  
+अहम्  
+अहम् ।  
+
+Page 55 of 77
+
+[[P56]] रुद्राणाम्  
+रुद्राणाम् एकादशानां  
+एकादशानां  
+एकादशानां शङ्करः  
+शङ्करः  
+शङ्करः अहम्  
+अहम्  
+अहम् अस्मि  
+अस्मि  
+अस्मि - I am Shankara among the eleven Rudras.  
+
+I am Shankara among the eleven Rudras.
+
+यक्षरक्षसां  
+यक्षरक्षसां वैश्रवणः  
+वैश्रवणः  
+वैश्रवणः अहम्  
+अहम्  
+अहम् - Among Yakshas and Rakshas, I am  
+
+Among Yakshas and Rakshas, I am Among Yakshas and Rakshas, I am Kubera the son of Vishravas. Kubera the son of Vishravas.
+
+वसूनाम्  
+वसूनाम् अष्टानां  
+अष्टानां  
+अष्टानां पावकः  
+पावकः  
+पावकः अहम्  
+अहम्  
+अहम् – Among the eight Vasus, I am Agni.  
+
+Among the eight Vasus, I am Agni.
+
+शिखरिणां  
+शिखरिणां शिखरशोभिनां  
+शिखरशोभिनां  
+शिखरशोभिनां पर्वतानां  
+पर्वतानां  
+पर्वतानां मध्ये  
+मध्ये  
+मध्ये मेरुः  
+मेरुः  
+मेरुः अहम्  
+अहम्  
+अहम् – Among the mountains which shine with peaks, I am  
+
+Among the mountains which shine with peaks, I am the Meru parvata.
+
+Shankara has excellence among the eleven Rudras. Vishnu Purana mentions the eleven
+
+Rudras as – हर, बहुरूप, त्र्यम्बक, अपराजित, वृषाकपि, शम्भु, कपर्दी, रैवत, मृगव्य  
+ाध, शर्व and कपाली (वि.पु. 1-  
+15-123,124). Among them, शम्भु indicates शङ्कर.  
+Kubera is not a Rakshasa but he is known as the Lord of Wealth – वित्तेश. So he can be told to  
+
+be the Lord of Yaksha and Rakshasa jaatis.
+
+Eight Vasus are mentioned as – आप:, ध्रुव:, सोम:, धर्म:, अनिल: (वायु), अनल: (अग्नि), प्रत्यूष: and प्रभास:  
+(वि.पु. 1-15-111).  
+मेरु: शिखरिणाम् – Later mountains without peaks are mentioned as स्थावराणां हिमालय:. So शिखरिणाम्  
+
+is taken to mean mountains which shine with high peaks. And among them Meru is superior due to having Golden peaks etc.
+</details>

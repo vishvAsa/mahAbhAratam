@@ -63,3 +63,118 @@ As You are infinite, therefore, I see no end, no middle and no beginning for You
 
 'I see Thee on every side countless-armed—(countless-) breasted, (countless-) faced and (countless-) eyed, and of Form limitless. Yea! Kosmic King! Yea! Kosmic Figure! I see not the end or the middle, or even a beginning for Thee'.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P22]] Sloka 11.16
+
+अनेकबाहूदरवक्त्रनेत्रम्  
+अनेकबाहूदरवक्त्रनेत्रम् पश्यामि  
+पश्यामि  
+पश्यामि त्वां  
+त्वां  
+त्वां सर्वतोऽनन्तरूपम्  
+सर्वतोऽनन्तरूपम्  
+सर्वतोऽनन्तरूपम् ।  
+नान्तं  
+नान्तं न मध्यं  
+मध्यं  
+मध्यं न पुनस्तवादिम्  
+पुनस्तवादिम्  
+पुनस्तवादिम् पश्यामि  
+पश्यामि  
+पश्यामि विश्वेश्वर  
+विश्वेश्वर  
+विश्वेश्वर विश्वरूप  
+विश्वरूप  
+विश्वरूप ।।।।।।।। 16 ॥  
+16 ॥  
+अनेक बाहूदरवक्त्रनेत्रम् Having many arms, stomachs, mouths and eyes, अनन्तरूपं having infinite  
+forms त्वां सर्वत: पश्यामि such form of your I dehold all around. विश्वेश्वर O Ruler of the World,  
+विश्वरूप One who has the entire world as body, नान्तं पश्यामि I see no end to your form पुन: तव आदिं  
+न and do not see the beginning of your form मध्यं न and do not see the middle too.  
+अनेकबाहूदरवक्त्रनेत्रम्  
+अनेकबाहूदरवक्त्रनेत्रम् अनन्तरूपं  
+अनन्तरूपं  
+अनन्तरूपं त्वां  
+त्वां  
+त्वां सर्वतः  
+सर्वतः  
+सर्वतः पश्यामि  
+पश्यामि  
+पश्यामि; ; ; ; विश्वेश्वर  
+विश्वेश्वर  
+विश्वेश्वर - विश्वस्य  
+विश्वस्य  
+विश्वस्य नियन्तः  
+नियन्तः  
+नियन्तः; ; ; ; विश्वरूप  
+विश्वरूप  
+विश्वरूप – विश्वशरीर  
+विश्वशरीर  
+विश्वशरीर, , , , यतः  
+यतः  
+यतः त्वम्  
+त्वम्  
+अनन्तः  
+अनन्तः, , , , अतः  
+अतः  
+अतः तव  
+तव  
+तव न अन्तं  
+अन्तं  
+अन्तं न मध्यं  
+मध्यं  
+मध्यं, , , , न पुनः  
+पुनः  
+पुनः तव  
+तव  
+तव आदिं  
+आदिं  
+आदिं च पश्यामि  
+पश्यामि  
+पश्यामि ।  
+
+I behold you everywhere having many arms, stomachs, mouths and eyes and having infinite form.
+
+form. विश्वेश्वर  
+विश्वेश्वर  
+विश्वेश्वर – O ruler of the Universe,  
+
+O ruler of the Universe,
+
+O ruler of the Universe, विश्वरूप  
+विश्वरूप  
+विश्वरूप – One who has the entire universe as his body,  
+
+One who has the entire universe as his body, Page 22 of 89 [[P23]] because you are
+
+because you are अनन्त  
+अनन्त  
+अनन्त – the reason why you are  
+
+the reason why you are the reason why you are infinite, for that same reason I do not see your infinite, for that same reason I do not see your end or middle or beginning.
+
+We have to note again the anvaya of सर्वत: here – If it is सर्वतोऽनन्तरूपम् – If the anvaya is such,  
+the word सर्वत: would be of no use as आनन्त्य is already told. If the anvaya is taken as सर्वत:  
+पश्यामि then it would be proper for having got दिव्य  
+चक्षुस्. So Bhashya is सर्वत: पश्यामि.  
+विश्वेश्वर – This is the cause of being विश्वरूप and so explained as विश्यस्य नियन्त:. A शरीरि is one  
+
+who pervades and controls the body.
+
+नान्तं न मध्यम् – It does not mean that it is not visible even if present. Because Arjuna has दिव्य  
+चक्षुस् and so it is because there is no end or beginning or middle to Lord’s form. This is also  
+known from विश्वरूप. So देशत: and कालत: the absence of आदि, मध्य and अन्त is meant.  
+Veda says विश्वतश्च  
+क्षुरुत विश्वतो मुखो विश्वतो हस्त उत विश्वतस्पात् ।, परात्परं यन्महतो महान्तम्  
+यदेकमव्य  
+क्तमनन्तरूपम्. एकम्, अनन्तरूपम्. Everything is in it – उभे अस्मिन् द्यावापृथिवी अन्तरेव समाहिते  
+उभावग्निश्च  
+वायुश्च  
+सूर्याचन्द्रमसावुभौ । And such wonderful form of Bhagavan cannot be understood or  
+proved through logic – Vishnu Purana says अचिन्त्या: खलु ये भावा: न तान् तर्केण योजयेत्,  
+Kathopanishat says नैषा तर्केण मतिरापनेया etc. Such is the wonderful form of Lord which Arjuna  
+
+saw.
+</details>

@@ -100,3 +100,352 @@ Thus, after depiciting the character of the noble-minded, whose enjoyment consis
 
 'I give heat; I send, and also hold back, rain; I am Immortality as well as Death; and Sat and Asat am I, Arjuna!'.footnote{See Praṣ: Up°: II-5 (Eshoz gnis-tapati etc).}
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P43]] Sloka 9.19 9.19
+
+तपाम्यहमहं  
+तपाम्यहमहं वर्षं  
+वर्षं  
+वर्षं निगृᳮाम्युत्सृजामि  
+निगृᳮाम्युत्सृजामि  
+निगृᳮाम्युत्सृजामि च ।  
+अमृतं  
+अमृतं चैव  
+चैव  
+चैव मृत्युश्च  
+मृत्युश्च  
+सदसच्चाहमर्जुन  
+सदसच्चाहमर्जुन  
+सदसच्चाहमर्जुन ।।।।।।।। 19 ॥  
+19 ॥  
+अहं तपामि I only generate heat in the form of Fire and Sun. अहं वर्षं निगृण्हामि I hold back the rains.  
+उत्सृजामि and again pour it out. च अमृतं च म्रृत्युश्च  
+अहमेव Whatever causes one to live and die, I am  
+only that. अर्जुन Hey Arjuna, अहं सत् असत् च I am only all that is present now and what is not  
+
+present now.
+
+अग्न्यादित्यादिरूपेण  
+अग्न्यादित्यादिरूपेण अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव तपामि  
+तपामि  
+तपामि, , , , ग्रीष्मादौ  
+ग्रीष्मादौ  
+ग्रीष्मादौ अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वर्षं  
+वर्षं  
+वर्षं निगृᳮामि  
+निगृᳮामि  
+निगृᳮामि । । । । तथा  
+तथा  
+तथा वर्षासु  
+वर्षासु  
+वर्षासु च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव उत्सृजामि  
+उत्सृजामि  
+उत्सृजामि । अमृतं  
+अमृतं  
+च एव  
+एव  
+एव मृत्युः  
+मृत्युः  
+मृत्युः च येन  
+येन  
+येन जीवति  
+जीवति  
+जीवति लोको  
+लोको  
+लोको येन  
+येन  
+येन च म्रियते  
+म्रियते  
+म्रियते, , , , तद्  
+तद्  
+तद् उभयम्  
+उभयम्  
+उभयम् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव । किम्  
+किम्  
+किम् अत्रअत्रअत्रअत्र बहु  
+बहु  
+बहुना  
+ना  
+ना उक्तेन  
+उक्तेन  
+उक्तेन?  
+
+?
+
+? सद्  
+सद्  
+सद् असत्  
+असत्  
+असत् च अहम्  
+अहम्  
+अहम् एव  
+एव  
+। सद्  
+सद्  
+सद् यद्  
+यद्  
+यद् वर्तते  
+वर्तते  
+वर्तते, , , , असद्  
+असद्  
+असद् यद्  
+यद्  
+यद् अतीतम्  
+अतीतम्  
+अतीतम् अनागतं  
+अनागतं  
+अनागतं च, , , , सर्वावस्थावस्थित  
+सर्वावस्थावस्थित  
+सर्वावस्थावस्थित-चिदचिद्वस्तु  
+चिदचिद्वस्तु  
+चिदचिद्वस्तु-शरीरतया  
+शरीरतया  
+शरीरतया तत्तत्प्रकारः  
+तत्तत्प्रकारः  
+तत्तत्प्रकारः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव अवस्थित  
+अवस्थित  
+इत्यर्थः  
+इत्यर्थः । एवं  
+एवं  
+एवं बहुधा  
+बहुधा  
+बहुधा पृथक्त्वेन  
+पृथक्त्वेन  
+पृथक्त्वेन विभक्तनामरूपावस्थित  
+विभक्तनामरूपावस्थित  
+विभक्तनामरूपावस्थित कृत्स्नजगच्छरीरतया  
+कृत्स्नजगच्छरीरतया  
+कृत्स्नजगच्छरीरतया तत्प्रकारः  
+तत्प्रकारः  
+तत्प्रकारः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव अवस्थित  
+अवस्थित  
+अवस्थित इति  
+इति  
+एकत्वज्ञाने  
+एकत्वज्ञानेन अनुसंदधानाः  
+अनुसंदधानाः  
+अनुसंदधानाः च माम्  
+माम्  
+माम् उपासते  
+उपासते  
+उपासते ।  
+अग्न्यादित्यादिरूपेण  
+अग्न्यादित्यादिरूपेण अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव तपामि  
+तपामि  
+तपामि, , , , ग्रीष्मादौ  
+ग्रीष्मादौ  
+ग्रीष्मादौ अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव वर्षं  
+वर्षं  
+वर्षं निगृᳮामि  
+निगृᳮामि  
+निगृᳮामि – I only generate heat through the  
+
+I only generate heat through the forms of Agni and Aditya and others. During the seasons such as summer, I only stop the rains.
+
+तथा  
+तथा वर्षासु  
+वर्षासु  
+वर्षासु च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव उत्सृ  
+उत्सृ  
+उत्सृजामि  
+जामि  
+जामि – In the same way I only am responsible for the rains during the  
+
+In the same way I only am responsible for the rains during the rainy season.
+
+अमृतं  
+अमृतं च एव  
+एव  
+एव मृत्युः  
+मृत्युः  
+मृत्युः च येन  
+येन  
+येन जीवति  
+जीवति  
+जीवति लोको  
+लोको  
+लोको येन  
+येन  
+येन च म्रियते  
+म्रियते  
+म्रियते, , , , तद्  
+तद्  
+तद् उभयम्  
+उभयम्  
+उभयम् अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव – By which the people of the world  
+
+By which the people of the world live and by which they die, I am only both of them.
+
+किम्  
+किम् अत्रअत्रअत्रअत्र बहु  
+बहु  
+बहुना  
+ना  
+ना उक्तेन  
+उक्तेन  
+उक्तेन?  
+
+?
+
+? सद्  
+सद्  
+सद् असत्  
+असत्  
+असत् च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव – What more to say? I am only all that exists now and all  
+
+What more to say? I am only all that exists now and all that does not exist now.
+
+सद्  
+सद् यद्  
+यद्  
+यद् वर्तते  
+वर्तते  
+वर्तते, , , , असद्  
+असद्  
+असद् यद्  
+यद्  
+यद् अतीतम्  
+अतीतम्  
+अतीतम् अनागतं  
+अनागतं  
+अनागतं च, , , , सर्वावस्थावस्थित  
+सर्वावस्थावस्थित  
+सर्वावस्थावस्थित-चिदचिद्वस्तु  
+चिदचिद्वस्तु  
+चिदचिद्वस्तु-शरीरतया  
+शरीरतया  
+शरीरतया तत्तत्प्रकारः  
+तत्तत्प्रकारः  
+तत्तत्प्रकारः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव अवस्थित  
+अवस्थित  
+इत्यर्थः  
+इत्यर्थः – Sat is all the is pres  
+
+Sat is all the is pres Sat is all the is present now and asat is all that existed and is passed now as well as all ent now and asat is all that existed and is passed now as well as all that has not yet come into being. That means having all the sentient and non that has not yet come into being. That means having all the sentient and non-sentient objects sentient objects Page 43 of 88 [[P44]] existing in all states as my body, I am only existing having them in their respectitve state existing in all states as my body, I am only existing having them in their respectitve states as my s as my mode.
+
+एवं  
+एवं बहुधा  
+बहुधा  
+बहुधा पृथक्त्वेन  
+पृथक्त्वेन  
+पृथक्त्वेन विभक्तनामरूपावस्थित  
+विभक्तनामरूपावस्थित  
+विभक्तनामरूपावस्थित कृत्स्नजगच्छरीरतया  
+कृत्स्नजगच्छरीरतया  
+कृत्स्नजगच्छरीरतया तत्प्रकारः  
+तत्प्रकारः  
+तत्प्रकारः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव अवस्थित  
+अवस्थित  
+अवस्थित इति  
+इति  
+इति एकत्वज्ञानेन  
+एकत्वज्ञानेन  
+अनुसंदधानाः  
+अनुसंदधानाः च माम्  
+माम्  
+माम् उपासते  
+उपासते  
+उपासते – Thus h  
+
+Thus h Thus having the entire world existing severally and separately aving the entire world existing severally and separately differentiated into name and form as my body differentiated into name and form as my body, I am only exist , I am only exist , I am only existing as their mode. Thus they ing as their mode. Thus they contemplate upon ME with this knowledge that I am ONLY existing, and do my Upasana.
+
+Bhagavan says in the 10th chapter that HE will tell about the primary ones among HIS विभूति  
+(हन्त ते कथयिष्यामि विभूती: आत्मन: शुभा: प्राधान्यत: - 10-19). Similarly Bhagavan told here that the  
+existence or सत्ता of every object is under HIS control. Now HE says that the functioning of all  
+
+those objects is also under HIS control as HE is the inner-self of all.
+
+अग्न्यादित्यादिरूपेण अहम् एव तपामि, - Since Paramatman is not the cause in HIS essential nature,  
+Bhashya is अग्न्यादित्यादिरूपेण. The word आदि includes all things that can cause heat. This can be  
+seen clearly in an instance in केनोपनिषत् where the Devas win over Asuras and they are  
+celebrating their victory telling अस्माकमेवायं विजय:. They forget that without the grace of Bhagavan  
+they are helpless. So Bhagavan wants to teach them this lesson. He appears as a huge यक्ष –  
+
+something which is not seen sofar. So Indra sends Agni, Vayu etc ….
+
+ग्रीष्मादौ अहम् एव वर्षं निगृᳮामि । तथा वर्षासु च अहम् एव उत्सृजामि – Mula sloka says अहं वर्षं निगृण्हामि  
+उत्सृजामि. How can the same person do two things opposed to each other is explained in  
+Bhashya as ग्रीष्मादौ, वर्षासु – there is difference in time and so there is no contradiction. This  
+means he makes these things happen in the form of पर्जन्य etc.  
+अमृतं च एव मृत्युः च येन जीवति लोको येन च म्रियते, तद् उभयम् अहम् एव – This is also very significant  
+bhashya. If the word अमृत is taken to mean सुधा then मृत्यु should mean poison. But that is not  
+proper according to context here. Since मृत्यु indicates the cause of death, अमृत indicates what is  
+
+opposed to that which is what prevents mrutyu and not something that gives a long life etc. So
+
+whatever is the cause of living in this world is the meaning of अमृत.  
+किम् अत्र बहुना उक्तेन? सद् असत् च अहम् एव । सद् यद् वर्तते, असद् यद् अतीतम् अनागतं च, - Again the words  
+सत् and असत् are used. Both are in the sense of attribution. सत् means what is existing now. And  
+
+Page 44 of 88
+
+[[P45]] असत् cannot be just something which does not exist but things which do not exist now but  
+existed in the past or going to exist in future. Also असत् is used with अहम् in सामानाधिकरण्य – अहं  
+सत् अहम् असत् च. In some other context these words may mean sentient and non-sentients. But in  
+this context, the prime teaching is everything is भगवदात्मक and so including all things (current,  
+
+part and future) would be more proper. This anyway includes sentients and non-sentients as they only exist at all three times.
+
+सर्वावस्थावस्थित-चिदचिद्वस्तु-शरीरतया तत्तत्प्रकारः अहम् एव अवस्थित इत्यर्थः । एवं बहुधा पृथक्त्वेन  
+विभक्तनामरूपावस्थित कृत्स्नजगच्छरीरतया तत्प्रकारः अहम् एव अवस्थित इति एकत्वज्ञानेन अनुसंदधानाः च माम्  
+उपासते – The word एकत्वज्ञानेन is about qualified unity – विशिष्टैकत्वज्ञान. It is not what existed during  
+प्रलय when there was no name-form differentiation. It is according to what was told as एकत्वेन  
+पृथक्त्वेन बहुधा. Bhashya here is एवं बहुधा पृथक्त्वेन विभक्तनामरूपावस्थित कृत्स्नजगच्छरीरतया तत्प्रकारः अहम्  
+एव अवस्थित इति एकत्वज्ञानेन अनुसंदधानाः च माम् उपासते etc.  
+
+Sloka
+</details>

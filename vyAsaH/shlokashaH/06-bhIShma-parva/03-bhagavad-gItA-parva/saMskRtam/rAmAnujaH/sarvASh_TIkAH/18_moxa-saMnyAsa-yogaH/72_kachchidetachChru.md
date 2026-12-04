@@ -58,3 +58,35 @@ Has your delusion caused by ignorance, been dispelled - that ignorance deluded b
 
 'Has this been heard by thee, Pārtha! with one-pointed mind? Has thy ignorance-bred folly, Dhanañjaya! vanished?
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P80]] Sloka 18.72
+
+किíदेत¼5तं पाथn ]वयैकाÓेण चेतसा ।  
+किíद„ानस·मोहः ‡नP†ते धन+य ।। 72 ॥  
+पाथn Hey Arjuna, एतत् ]वया एकाÓेणचेतसा किíत् Dुतम् was this Shastropadesha heard attentively with  
+complete concentration by you? धन+य Hey Dhananjaya, ते अ„ान संमोह: your delusion caused by  
+ignorance किíत् ‡नP: has it been destroyed?  
+
+Page 80 of 91
+
+[[P81]] मया कथितम् एतत् पाथn ]वया अवहितेन चेतसा किíत् Dुतम्? तव अ„ानसंमोहः किíत् ‡नPः? येन अ„ानेन मूढो न  
+यो]†यामि, इति उ•वान् ।  
+मया कथितम् एतत् पाथn ]वया अवहितेन चेतसा किíत् Dुतम्? – Hey Partha, this upadesh taught by ME,  
+
+was it heard by you with full concentration single mindedly?
+
+तव अ„ानसंमोहः किíत् ‡नPः? – Has your delusion caused by ignorance been destroyed?  
+येन अ„ानेन मूढो न यो]†यामि, इति उ•वान् – Being deluded by which ignorance you said ‘I will not  
+
+wage this war’.
+
+Though Bhagavan Krishna knew Arjuna’s mind well, desiring to know whether HIS teaching was fruitful, HE asks this question to make sure Arjuna would not forget it.
+
+Dुतम् – Here एतत् means अथnपयnpत – with meanings. So shrutam means heard with the meanings.  
+‘Is what I taught साथnक purposeful or निरथnक futile’ is the bhaava.  
+अ„ानसंमोहः – The ñािpत„ान arising out of अ„ान or ignorance is अ„ानसंमोह. Krishna asks the  
+
+question to know if it yielded the desired fruits. Whether Arjuna still has doubts about what is dharma, what is adharma, what is his duty now and whether his sorrow is gone etc.
+</details>

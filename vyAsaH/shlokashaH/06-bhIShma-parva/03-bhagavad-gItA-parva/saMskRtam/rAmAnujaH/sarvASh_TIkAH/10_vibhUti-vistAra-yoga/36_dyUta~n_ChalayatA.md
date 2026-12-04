@@ -63,3 +63,96 @@ I am the magnanimity of those who possess magnanimity of mind.
 
 'Of dupes, I am the gambling; of the illuminated, I (am) the lustre; I am victory; I am effort; and the goodness of the good.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P68]] Sloka 10.36
+
+Sloka 10.36 द्यू  
+तंद्यूतंद्यूतंद्यूतं छलयतामस्मि  
+छलयतामस्मि  
+छलयतामस्मि तेजस्तेजस्विनामहम्  
+तेजस्तेजस्विनामहम्  
+तेजस्तेजस्विनामहम् ।  
+जयोऽ  
+जयोऽस्मि  
+स्मि  
+स्मि व्य  
+वसायोऽस्मिव्य  
+वसायोऽस्मि सत्त्वं  
+सत्त्वं  
+सत्त्वं सत्त्ववतामहम्  
+सत्त्ववतामहम्  
+सत्त्ववतामहम् ।।।।।।।। 36 ॥  
+36 ॥  
+छलयतां Among those who cheat द्यूतम् अस्मि I am the game of chance played with dice or  
+gambling. तेजस्विनां तेज: अहम् I am the glory of the glorious ones. जयोऽस्मि I am the victory of those  
+who achieve victory व्य  
+वसायोऽस्मि I am the final resolution among of those who establish the  
+nature of realities. सत्ववतां सत्वम् अहम् I am the magnanimity of those who possess magnanimity  
+
+of mind.
+
+छलं  
+छलं कुर्वतां  
+कुर्वतां  
+कुर्वतां छलास्पदेषु  
+छलास्पदेषु  
+छलास्पदेषु अक्षादिलक्षणम्  
+अक्षादिलक्षणम्  
+अक्षादिलक्षणम् द्यूतम्द्यू  
+तम्द्यू  
+तम् अहम्  
+अहम्  
+अहम् । जेतॄणां  
+जेतॄणां  
+जेतॄणां जयः  
+जयः  
+जयः अस्मि  
+अस्मि  
+अस्मि । । । । व्य  
+वसायिनांव्य  
+वसायिनां व्य  
+वसायःव्य  
+वसायः अस्मि  
+अस्मि  
+अस्मि । । । । सत्त्ववतां  
+सत्त्ववतां  
+सत्त्ववतां सत्त्वं  
+सत्त्वं  
+- महामनस्त्वम्  
+महामनस्त्वम्  
+महामनस्त्वम् ।  
+
+Among those who cheat, of those which are prone to cheating, I am the gamble of the nature of those played with dice. I am the victory of those who are victorious. I am the firm resolve of th those who have the mind capable of making firm resolution. I am the ose who have the mind capable of making firm resolution. I am the
+
+ose who have the mind capable of making firm resolution. I am the सत्व  
+सत्व  
+सत्व or magnanimity of  
+
+or magnanimity of those who possess magnanimous mind.
+
+Page 68 of 77
+
+[[P69]] द्यूतम् – The word छल is used here to indicate games played with pawns and dice and where by  
+
+mere movement of the pawns, victory or loss is decided. That is indicated in bahshya as
+
+अक्षादिलक्षणम्. Instead of telling दीव्य  
+तां द्यूतम् Krishna says छलयतां द्य़ऴुतम्. So it indicates the अतिशय  
+or superiority of द्यूत compared to war, selling, buying, giving loan, dividing property and such  
+
+things. Here there is no war waged etc but by mere counting of numbers displayed on the dice, victory or loss is decided and hence it is of the nature of cheating it is said. This applies to all kinds of gambling. And it applies specially to gambling using pawns which are without life. The
+
+अतिशय comes because द्यूत is accepted as not against धर्म but can lead to loss of entire wealth  
+
+without effort. That is how Swamy Deshika explains this aspect.
+
+सत्त्वम् – There are many meanings to this word. It means व्य  
+वसाय, द्रव्य  
+, जन्तु etc. Because व्य  
+वसाय  
+is told earlier, this is given the meaning महामनस्त्व.  
+तेजस् – Is defined as पराभिभवन्सामर्थ्य. The very presence of one makes the enemy shiver with  
+fear. Example given is the way मारीच used to shiver at the very thought of श्रीराम.
+</details>

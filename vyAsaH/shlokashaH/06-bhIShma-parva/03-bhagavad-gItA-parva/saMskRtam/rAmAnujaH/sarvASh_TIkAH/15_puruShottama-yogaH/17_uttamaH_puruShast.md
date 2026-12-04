@@ -102,3 +102,492 @@ Similarly, He is the Lord of these 'three worlds,' a category distinct from thos
 
 'But the Soul Paramount is Another, who is proclaimed as Paramātma, Who—the Infinite, the King,—penetrates all the three worlds and sustains (them).'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P41]] Sloka 15.17
+
+उत्तमः  
+उत्तमः पुरुषस्त्वन्यः  
+पुरुषस्त्वन्यः  
+पुरुषस्त्वन्यः परमात्मेत्युदाहृतः  
+परमात्मेत्युदाहृतः  
+परमात्मेत्युदाहृतः ।  
+यो  
+यो लोकत्र  
+लोकत्र  
+लोकत्रयमाविश्य  
+यमाविश्य  
+यमाविश्य बिभर्त्यव्य  
+य  
+बिभर्त्यव्य  
+य ईश्वरः  
+ईश्वरः  
+ईश्वरः ।।।।।।।। 17 ॥  
+17 ॥  
+
+www.sadgopan.org Page 41 of 52
+
+[[P42]] उत्तम: पुरुषस्तु But the most exalted Purusha अन्य: is other than the Kshara and Akshara purusha.  
+परमात्मा इति उदाहृत: He has been told as Paramatma. य: Who लोकत्रयम् the three types of realities  
+namely acetana, baddha and mukta आविश्य having pervaded them as inner-controller or  
+antaryami अव्य  
+य: being immutable ईश्वर: being Ruler of all बिभर्ति supports them, HE is Uttama  
+
+Purusha.
+
+उत्तमः  
+उत्तमः पुरुषः  
+पुरुषः  
+पुरुषः तुतुतुतु ताभ्यां  
+ताभ्यां  
+ताभ्यां क्षराक्षरशब्दनिर्दिष्टाभ्यां  
+क्षराक्षरशब्दनिर्दिष्टाभ्यां  
+क्षराक्षरशब्दनिर्दिष्टाभ्यां बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम् अन्यः  
+अन्यः  
+अन्यः - अर्था  
+अर्था  
+अर्थान्तरभूतः  
+न्तरभूतः  
+न्तरभूतः परमात्मा  
+परमात्मा  
+परमात्मा इति  
+इति  
+इति उदाहृतः  
+उदाहृतः  
+उदाहृतः सर्वासु  
+सर्वासु  
+श्रुतिषु  
+श्रुतिषु । परमात्मा  
+परमात्मा  
+परमात्मा इति  
+इति  
+इति निर्देशाद्  
+निर्देशाद्  
+निर्देशाद् एव  
+एव  
+एव हि  
+हि  
+हि उत्तमः  
+उत्तमः  
+उत्तमः पुरुषो  
+पुरुषो  
+पुरुषो बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः इति  
+इति  
+इति अवगम्यते  
+अवगम्यते  
+अवगम्यते । कथम्  
+कथम्  
+कथम्?  
+
+?
+
+? यो  
+यो  
+लोकत्रयम्  
+लोकत्रयम् आविश्य  
+आविश्य  
+आविश्य बिभर्ति  
+बिभर्ति  
+बिभर्ति - लोक्यत  
+लोक्यत  
+लोक्यत इति  
+इति  
+इति लोकः  
+लोकः  
+लोकः, तत्त्रयं  
+तत्त्रयं  
+तत्त्रयं – लोकत्रयम्  
+लोकत्रयम्  
+लोकत्रयम्- अचेतनं  
+अचेतनं  
+अचेतनं तत्संसृष्टः  
+तत्संसृष्टः  
+तत्संसृष्टः चेतनो  
+चेतनो  
+चेतनो मुक्तः  
+मुक्तः  
+मुक्तः च इति  
+इति  
+प्रमाणावगम्यम्  
+प्रमाणावगम्यम् एतत्  
+एतत्  
+एतत् त्रयंत्रयंत्रयंत्रयं य आत्मतया  
+आत्मतया  
+आत्मतया आविश्य  
+आविश्य  
+आविश्य बिभर्ति  
+बिभर्ति  
+बिभर्ति,स: तस्मात्  
+तस्मात्  
+तस्मात् व्य  
+ाप्यात्व्य  
+ाप्यात् भर्तव्य  
+ात्  
+भर्तव्य  
+ात् च अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः । इतः  
+इतः  
+इतः च उक्तात्  
+उक्तात्  
+लोकत्रयात्  
+लोकत्रयात् अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः, यतः  
+यतः  
+यतः सः  
+सः  
+सः अव्य  
+य  
+अव्य  
+य:,:,:,:, ईश्वरः  
+ईश्वरः  
+ईश्वरः च । अव्य  
+यस्वभावो  
+अव्य  
+यस्वभावो हि  
+हि  
+हि व्य  
+यस्वभावात्व्य  
+यस्वभावात् अचेतनात्  
+अचेतनात्  
+अचेतनात् तत्संबन्धेन  
+तत्संबन्धेन  
+तदनुसारिणः  
+तदनुसारिणः चेतनात्  
+चेतनात्  
+चेतनात् अचित्संबन्धयोग्यत  
+अचित्संबन्धयोग्यत  
+अचित्संबन्धयोग्यतया  
+या  
+या पूर्वसंबन्धिनः  
+पूर्वसंबन्धिनः  
+पूर्वसंबन्धिनः मुक्तात्  
+मुक्तात्  
+मुक्तात् च अर्थान्तरभूत  
+अर्थान्तरभूत  
+अर्थान्तरभूत एव  
+एव  
+एव । तथा  
+तथा  
+तथा एतस्य  
+एतस्य  
+एतस्य लोकत्रयस्य  
+लोकत्रयस्य  
+लोकत्रयस्य ईश्वरः  
+ईश्वरः  
+ईशितव्य  
+ात्  
+ात् तस्मात्  
+तस्मात्  
+तस्मात् अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः ।  
+उत्तमः  
+उत्तमः पुरुषः  
+पुरुषः  
+पुरुषः तुतुतुतु ताभ्यां  
+ताभ्यां  
+ताभ्यां क्षराक्षरशब्दनिर्दिष्टाभ्यां  
+क्षराक्षरशब्दनिर्दिष्टाभ्यां  
+क्षराक्षरशब्दनिर्दिष्टाभ्यां बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम् अन्यः  
+अन्यः  
+अन्यः – But the Uttama Purusha is  
+
+But the Uttama Purusha is different from the two namely the bo different from the two namely the bound selves and the liberated selves addressed by the word und selves and the liberated selves addressed by the word Kshara and Akshara,
+
+अर्थान्तरभूतः  
+अर्थान्तरभूतः परमात्मा  
+परमात्मा  
+परमात्मा इति  
+इति  
+इति उदाहृतः  
+उदाहृतः  
+उदाहृतः सर्वासु  
+सर्वासु  
+सर्वासु श्रुतिषु  
+श्रुतिषु  
+श्रुतिषु – Here  
+
+Here
+
+Here अन्य  
+अन्य  
+अन्य: means  
+
+: means
+
+: means अर्थान्तरभूत  
+अर्थान्तरभूत  
+अर्थान्तरभूत: : : : - is different and has  
+
+is different and has been told as the Supreme Self in all shrutis.
+
+परमात्मा  
+परमात्मा इति  
+इति  
+इति निर्देशाद्  
+निर्देशाद्  
+निर्देशाद् एव  
+एव  
+एव हि  
+हि  
+हि उत्तमः  
+उत्तमः  
+उत्तमः पुरुषो  
+पुरुषो  
+पुरुषो बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम्  
+बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः इति  
+इति  
+इति अवगम्यते  
+अवगम्यते  
+अवगम्यते – By the very  
+
+By the very designation of Paramatma itself it is known that The Uttama Purusha is a different entiry distinct from the two from the two - bound and liberated Purushas.
+
+bound and liberated Purushas.
+
+कथम्  
+कथम्?  
+
+?
+
+? – How is it known How is it known How is it known?
+
+यो  
+यो लो  
+लो  
+लोकत्रयम्  
+कत्रयम्  
+कत्रयम् आविश्य  
+आविश्य  
+आविश्य बिभर्ति  
+बिभर्ति  
+बिभर्ति – That HE supports the Lokatraya pervading them.  
+
+That HE supports the Lokatraya pervading them.
+
+लोक्यत  
+लोक्यत इति  
+इति  
+इति लोकः  
+लोकः  
+लोकः, तत्त्रयं  
+तत्त्रयं  
+तत्त्रयं – लोकत्रयम्  
+लोकत्रयम्  
+लोकत्रयम्- - The meaning of Lokatraya is lokyate iti loka:  
+
+The meaning of Lokatraya is lokyate iti loka: The meaning of Lokatraya is lokyate iti loka: - that which is that which is perceived perceived – three of them.
+
+three of them.
+
+अचेतनं  
+अचेतनं तत्संसृष्टः  
+तत्संसृष्टः  
+तत्संसृष्टः चेतनो  
+चेतनो  
+चेतनो मुक्तः  
+मुक्तः  
+मुक्तः च – The non  
+
+The non The non-sentient sentient sentient matter, the Self associated that matter and the matter, the Self associated that matter and the liberated self.
+
+www.sadgopan.org Page 42 of 52
+
+[[P43]] इति  
+इति प्रमाणावगम्यम्  
+प्रमाणावगम्यम्  
+प्रमाणावगम्यम् एतत्  
+एतत्  
+एतत् त्रयंत्रयंत्रयंत्रयं य – Thus  
+
+Thus Thus this triad which this triad which this triad which is known from valid means is known from valid means is known from valid means is lokatraya is lokatraya is lokatraya. These . These three three,
+
+आत्मतया  
+आत्मतया आविश्य  
+आविश्य  
+आविश्य बिभर्ति  
+बिभर्ति  
+बिभर्ति – HE supports or bears pervading them as their Self.  
+
+HE supports or bears pervading them as their Self.
+
+स: तस्मा  
+तस्मा  
+तस्मात्त्त्त् व्य  
+ाप्यात्व्य  
+ाप्यात् भर्तव्य  
+ात्  
+भर्तव्य  
+ात् च अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः – For th  
+
+For th For that atat at reason reason reason only only only, HE is , HE is , HE is a a a a different different different entity entity entity from that from that which is which is pervaded and supported pervaded and supported pervaded and supported by HIM by HIM by HIM.
+
+इतः  
+इतः च उक्तात्  
+उक्तात्  
+उक्तात् लोकत्रयात्  
+लोकत्रयात्  
+लोकत्रयात् अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः, यतः  
+यतः  
+यतः सः  
+सः  
+सः अव्य  
+य  
+अव्य  
+य:,:,:,:, ईश्वरः  
+ईश्वरः  
+ईश्वरः च – For this reason also HE is different from  
+
+For this reason also HE is different from that tr that triad, that HE is immutable and is the Lord of all.
+
+iad, that HE is immutable and is the Lord of all.
+
+अव्य  
+यस्वभावो  
+यस्वभावो हि  
+हि  
+हि व्य  
+यस्वभावात्व्य  
+यस्वभावात् अचेतनात्  
+अचेतनात्  
+अचेतनात् – One who is of avyaya svabhava  
+
+One who is of avyaya svabhava One who is of avyaya svabhava – nature of not undergoing nature of not undergoing any change or deterioration is different from the non any change or deterioration is different from the non-sentient matter which undergoes sentient matter which undergoes deterioration,
+
+तत्संब  
+तत्संबन्धेन  
+न्धेन  
+न्धेन तदनुसारिणः  
+तदनुसारिणः  
+तदनुसारिणः चेतनात्  
+चेतनात्  
+चेतनात् – And the self who follows it because of being associated with it,  
+
+And the self who follows it because of being associated with it,
+
+अचित्संबन्धयोग्यतया  
+अचित्संबन्धयोग्यतया पूर्वसंबन्धिनः  
+पूर्वसंबन्धिनः  
+पूर्वसंबन्धिनः मुक्तात्  
+मुक्तात्  
+मुक्तात् च अर्थान्तरभूत  
+अर्थान्तरभूत  
+अर्थान्तरभूत एव  
+एव  
+एव – and the liberated Self who was qualified  
+
+and the liberated Self who was qualified one time to be associated with the non one time to be associated with the non-sentient matter and sentient matter and sentient matter and was associated with matter earlier, was associated with matter earlier, from all of three of them HE is a different entity being avyaya svabhava.
+
+तथा  
+तथा एतस्य  
+एतस्य  
+एतस्य लोकत्रयस्य  
+लोकत्रयस्य  
+लोकत्रयस्य ईश्वरः  
+ईश्वरः  
+ईश्वरः ईशितव्य  
+ात्  
+ईशितव्य  
+ात् तस्मात्  
+तस्मात्  
+तस्मात् अर्थान्तरभूतः  
+अर्थान्तरभूतः  
+अर्थान्तरभूतः – In the same way, HE is the Lord of the  
+
+In the same way, HE is the Lord of the loka trayas.
+
+loka trayas. Being the controller, HE is dif Being the controller, HE is dif Being the controller, HE is different from that which is controlled. ferent from that which is controlled.
+
+उत्तमः पुरुषः तु ताभ्यां क्षराक्षरशब्दनिर्दिष्टाभ्यां बद्धमुक्तपुरुषाभ्याम् अन्यः – Sloka says अन्य: but does not  
+specify from whom is HE different. That is made clear in Bhashya as ताभ्यां..  
+अर्थान्तरभूतः परमात्मा इति उदाहृतः सर्वासु श्रुतिषु – Sloka has परमात्मा इति उदाहृत: - by whom is it told –  
+all the shrutis. Which are they – तस्याश्शिखाया मध्ये परमात्मा व्य  
+वस्थित: (ना), आत्मा नारायण: पर: (ना) –  
+and so on.. clearly say HE is परमात्मा.  
+परमात्मा इति निर्देशाद् एव हि उत्तमः पुरुषो बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः इति अवगम्यते । कथम्? – By the  
+
+word Paramatma itself how it is known that HE is different is explained in second half of sloka.
+
+यो लोकत्रयम् आविश्य बिभर्ति - लोक्यत इति लोकः, तत्त्रयं – लोकत्रयम्- अचेतनं तत्संसृष्टः चेतनो मुक्तः च इति  
+प्रमाणावगम्यम् एतत् त्रयं य आत्मतया आविश्य बिभर्ति,स: तस्मात् व्य  
+ाप्यात् भर्तव्य  
+ात् च अर्थान्तरभूतः – Here  
+
+Lokatraya can have multiple meanings – if it is taken as three worlds – svarga, martya, paataala www.sadgopan.org Page 43 of 52
+
+[[P44]] – even then सर्वात्मत्व, परमात्मत्व etc can be said but that aspect of paramatman being different  
+
+from kshara purusha and akshara purusha will not be clear. So Bhashyakarar explains meaning
+
+of lokatraya this way. Here लोकत्रयम् is explained as लोक्यते इति लोक: that which is perceived – but  
+the Self is cannot be seen with out eyes etc so that is made clear as प्रमाणावगम्यम्.  
+यो लोकत्रयम् आविश्य बिभर्ति - The shruti vakyas अन्त: प्रविष्ट: शास्ता जनानां सर्वात्मा (तै. आ. 3-11), भर्ता सन्  
+भ्रियमाणो बिभर्ति (तै. आ. 3-14), पति विश्वस्यात्मेश्वरम् and such pramanas establish that Paramatman is  
+pervading everything, supporting everything and is the Lord. HE is शेषि is told as पति in shrutis.  
+
+Thus HE is different and distinct from everything else. So these aspects of Paramatman pervading, supporting and being Lord of everythng establish that HE is different through
+
+कर्मकर्तृभाव. Karma is object – everything else is supported by HIM, HE is pervading – is the  
+
+kartaa here. Rules over everything.
+
+इतः च उक्तात् लोकत्रयात् अर्थान्तरभूतः, यतः सः अव्य  
+य:, ईश्वरः च । अव्य  
+यस्वभावो हि व्य  
+यस्वभावात् अचेतनात्  
+तत्संबन्धेन तदनुसारिणः चेतनात् अचित्संबन्धयोग्यतया पूर्वसंबन्धिनः मुक्तात् च अर्थान्तरभूत एव – But the aspect of  
+अव्य  
+य: is HIS very essential nature itself by which aso HE is differentiated from everything else.  
+That is indicated in Bhashya as अव्य  
+यस्वभावो हि. This is a very important explanation also.  
+Bhashyakarar gives definition of Brahma shabda in the first Brahmasutra अथातो ब्रह्मजिज्ञासा as ब्र  
+ह्म शब्देन च स्वभावतो निरस्तनिखिलदोष: अनवधिक-अतिशय-असंख्येय कल्याणगुण: पुरुषोत्तमो अभिधीयते. The  
+
+word Brahma denotes Purushottama – because HE is different and distinct from everything else
+
+as told here उत्तम: पुरुषस्त्वन्य: - यो लोकत्रयमाविश्य बिभर्ति अव्य  
+य ईश्वर:.  
+तत्संबन्धेन तदनुसारिणः चेतनात् – This means तदधीनजन्मविनाशादिक्लेशभाज: - being under the control of  
+
+prakruti he is born, dies and so on. That is baddha jeeva.
+
+तथा एतस्य लोकत्रयस्य ईश्वरः ईशितव्य  
+ात् तस्मात् अर्थान्तरभूतः – Here in addition to pervading everything,  
+
+supporting everything and ruling over, HE is HIS own support and master (he does not have
+
+anyone equal or above) is also meant by the word स्वाम्यात् told by Bhagavad Yamunacharya in  
+sangraha sloka – अचिन्मिश्रात् विशुद्धाच्च चेतनात् पुरुषोत्तम: । व्य  
+ापनात् भरणात् स्वाम्यात् अन्य: पञ्चदशोदित: ।  
+
+And this is mentioned in the avatarika of ext chapter observes swamy Deshikan here. Or the
+
+word ईश्वर itself can mean शेषि.  
+
+www.sadgopan.org Page 44 of 52
+
+[[P45]] Bhagavan said earlier मयि सर्वमिदं प्रोतं, मे भिन्ना प्रकृतिरष्टधा अपरेयम् इतस्त्वन्यां प्रकृति विद्धि मे पराम् – etc.  
+that both prakrutis are HIS or HE is the master, that aspect of शेषित्व is meant by the word ईश्वर  
+
+here.
+
+All these Bhagavan said in third person –as though HE is talking about some one else as Purushottam. In order make it clear that the Purushottam told thus is none other than HIMSELF, Bhagavan continues..
+</details>

@@ -58,3 +58,125 @@ But know My higher Prakrti which is different from this, i.e., whose nature is d
 
 'But this (Nature) is inferior; know My other Nature, superior (than that),—the jīva (=soul),—by which, O Strong-armed! this Universe is sustained.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P17]] Sloka 5
+
+अपरेयमितस्त्वन्यां  
+अपरेयमितस्त्वन्यां प्रकृति  
+प्रकृति  
+प्रकृति विद्धि  
+विद्धि  
+विद्धि मेमेमेमे परा  
+परा  
+पराम्म्म्म् ।  
+जीवभूतां  
+जीवभूतां महाबाहो  
+महाबाहो  
+महाबाहो ययेदं  
+ययेदं  
+ययेदं धार्यते  
+धार्यते  
+धार्यते जगत्  
+जगत्  
+जगत् ॥ 5 ॥  
+5 ॥  
+महाबाहो Hey Arjuna of mighty arm power इयम् the prakruti which was told above अपरा is not the  
+higher one but the lower one. इत: Compared to this अन्यां the other one परां which is higher मे and  
+belongs to ME जीव भूतां प्रकृति विद्धि know the prakruti which exists in the form of Jivas or beings.  
+यया Know that by which जगत् धार्यते this world is supported.  
+इयं  
+इयं मम  
+मम  
+मम अपरा  
+अपरा  
+अपरा प्रकृतिः  
+प्रकृतिः  
+प्रकृतिः, , , , इतः  
+इतः  
+इतः तुतुतुतु अन्याम्  
+अन्याम्  
+अन्याम् - इतः  
+इतः  
+इतः अचेतनायाः  
+अचेतनायाः  
+अचेतनायाः चेतनभोग्यभूतायाः  
+चेतनभोग्यभूतायाः  
+चेतनभोग्यभूतायाः प्रकृतेः  
+प्रकृतेः  
+प्रकृतेः विसजातीयाकारां  
+विसजातीयाकारां  
+विसजातीयाकारां जीवभूतां  
+जीवभूतां  
+जीवभूतां परां  
+परां  
+परां -  
+तस्याः  
+तस्याः भोक्तृत्वेन  
+भोक्तृत्वेन  
+भोक्तृत्वेन प्रधानभूतां  
+प्रधानभूतां  
+प्रधानभूतां चेतनरूपां  
+चेतनरूपां  
+चेतनरूपां मदीयां  
+मदीयां  
+मदीयां प्रकृति  
+प्रकृति  
+प्रकृति विद्धि  
+विद्धि  
+विद्धि; ; ; ; यया  
+यया  
+यया इदम्  
+इदम्  
+इदम् अचेतनं  
+अचेतनं  
+अचेतनं कृत्स्नं  
+कृत्स्नं  
+कृत्स्नं जगत्  
+जगत्  
+जगत् धार्यते  
+धार्यते  
+धार्यते ।  
+
+This is my lower prakruti. Different from this meaning different from this non This is my lower prakruti. Different from this meaning different from this non-sentient matter sentient matter which is an object of enjoyment to the sentient and which is an object of enjoyment to the sentient and having a different nature is the having a different nature is the
+
+having a different nature is the पराप्रकृति  
+पराप्रकृति  
+पराप्रकृति of  
+
+of higher prakruti of the form of Jivas or individual selves who are pre higher prakruti of the form of Jivas or individual selves who are pre-eminent to the non eminent to the non eminent to the non-sentient sentient prakruti being their enjoyer, know that sentient prakruti as mine. The entire world which is nonsentient is sus nonsentient is sustained by this higher prakruti of the form of Jiva or sentients. tained by this higher prakruti of the form of Jiva or sentients.
+
+In the previous sloka, it was taught that Paramatman is different and distinct from अचेतन or non-  
+
+sentients. Here Paramatman is different and distinct from even the sentient Jiva who is different from the non-sentient is being taught.
+
+इयं मम अपरा प्रकृतिः, - The meaning of अपरा is lower or lesser importance.  
+इतः तु अन्याम् - इतः अचेतनायाः चेतनभोग्यभूतायाः प्रकृतेः विसजातीयाकारां – The word तु indicates extreme  
+difference. It would have been sufficient to say इत: पराम् to show the difference in essential  
+nature. But the mula sloka has इत: अन्यां पराम्. So the word अन्याम् is said to confirm that it is of a  
+
+Page 17 of 81
+
+[[P18]] different class (वैजात्य). This is shown in Bhashya as अचेतनायाः विसजातीयाकारां. The Jivatatva is  
+told as परा which means with respect to अचेतनतत्व it is superior. The comparison is between jIva  
+
+and achetana only.
+
+जीवभूतां परां - तस्याः भोक्तृत्वेन प्रधानभूतां चेतनरूपां मदीयां प्रकृति विद्धि; - As per the shvetashvatara shruti  
+भोक्ता भोग्यं प्रेतितारं च मत्वा (श्वे.1-12), the enjoyer or भोक्तृ is पर or higher and भोग्य or the object of  
+enjoyment is अपर or lower is told.  
+यया इदम् अचेतनं कृत्स्नं जगत् धार्यते – The meaning of words इदं जगत् has to be taken without any  
+reduction in the scope. So bhashya is कृत्स्नम् जगत्. The word इदम् in bhashya also shows it is  
+अचेतन as it indicates पराक्त्व. It cannot know itself and is only known by others. Jivatma is प्रत्यक्  
+तत्व – he can know himself.  
+This धारण or aspect of supporting is through willing (सङ्कल्प) in the waking and other states is  
+
+well perceived directly. Even in other states, there would be this support in essential nature. The Jivatma controls the body which is inanimate through his willing in waking state while in deep sleep also he supports it by his essential nature. Without the Jiva, the non-sentient matter cannot sustain.
+
+These two are told as प्रकृतिs. Prakruti means cause or कारण. They are not independent causes  
+
+but are under the control of Paramatman and HE uses them as the causes for creation. The whole world is made of only these two namely chit and achit and ofcourse Paramatman is supporting everything as inner controller.
+
+It is possible to perceive matter and also infer the presence of Jivatma but Paramatman cannot be perceived by these pramanas but known only from shastra. Krishna is telling clearly that all these are HIS meaning for HIS purpose and supported and controlled by HIM.
+</details>

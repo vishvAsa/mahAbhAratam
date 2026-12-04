@@ -66,3 +66,192 @@ He now elucidates the time-period settled by the Supreme Person's will in regard
 
 'All regions, Arjuna! from Brahmā's home downward, are of the nature, from which there is return. Whereas attaining Me, Kaunteya! precludes re-birth evermore.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P33]] Sloka 8.16 8.16
+
+ऐश्वर्यगति  
+ऐश्वर्यगति प्राप्ता  
+प्राप्ता  
+प्राप्तानां  
+नां  
+नां भगवन्तं  
+भगवन्तं  
+भगवन्तं प्राप्तानां  
+प्राप्तानां  
+प्राप्तानां च पुनरावृत्तौ  
+पुनरावृत्तौ  
+पुनरावृत्तौ अपुनरावृतौ  
+अपुनरावृतौ  
+अपुनरावृतौ च हेतुम्  
+हेतुम्  
+हेतुम् आह  
+आह  
+आह –  
+
+Now the reason why those who attain wealth and position Now the reason why those who attain wealth and position are born again are born again are born again here and those who here and those who attain Bhagavan attain Bhagavan have no re have no re have no re-birth birth birth is told.
+
+is told.
+
+आब्रह्मभुवनाल्लोकाः  
+आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन  
+पुनरावर्तिनोऽर्जुन  
+पुनरावर्तिनोऽर्जुन ।  
+मामुपेत्य  
+मामुपेत्य तुतुतुतु कौन्तेय  
+कौन्तेय  
+कौन्तेय पुनर्जन्म  
+पुनर्जन्म  
+पुनर्जन्म न विद्यते  
+विद्यते  
+विद्यते ।।।।।।।। 16 ॥  
+16 ॥  
+अर्जुन Hey Arjuna, आब्रह्मभुवनात् including the world of Chaturmukha Brahma, लोका: all the worlds  
+पुनरावर्तिन: are those from where there is return. तु But माम् उपेत्य having attained ME पुनर्जन्म न  
+विद्यते there will be no re-birth. ब्र  
+ह्मलोकपर्यन्ताःब्र  
+ह्मलोकपर्यन्ताः ब्रह्माण्डोदरवर्तिनःब्र  
+ह्माण्डोदरवर्तिनःब्र  
+ह्माण्डोदरवर्तिनः सर्वे  
+सर्वे  
+सर्वे लोकाः  
+लोकाः  
+लोकाः भोगैश्वर्यालयाः  
+भोगैश्वर्यालयाः  
+भोगैश्वर्यालयाः पुनरावर्तिनः  
+पुनरावर्तिनः  
+पुनरावर्तिनः - विनाशिनः  
+विनाशिनः  
+विनाशिनः । अत  
+अत  
+अत ऐश्वर्यगति  
+ऐश्वर्यगति  
+ऐश्वर्यगति प्राप्तानां  
+प्राप्तानां  
+प्राप्यस्थानविनाशा  
+प्राप्यस्थानविनाशात्त्त्त् विनाशित्वम्  
+विनाशित्वम्  
+विनाशित्वम् अवर्जनीयम्  
+अवर्जनीयम्  
+अवर्जनीयम् । मां  
+मां  
+मां - सर्वज्ञं  
+सर्वज्ञं  
+सर्वज्ञं सत्यसङ्क  
+सत्यसङ्क  
+सत्यसङ्कल्पं  
+ल्पं  
+ल्पं निखिलजगदुत्पत्तिस्थितिलयलीलं  
+निखिलजगदुत्पत्तिस्थितिलयलीलं  
+परमकारुणिकं  
+परमकारुणिकं सदैदैदैदैकरूपं  
+करूपं  
+करूपं प्रा  
+प्रा  
+प्राप्तानांप्त  
+ानांप्त  
+ानां विनाशप्रसङ्गाभावात्  
+विनाशप्रसङ्गाभावात्  
+विनाशप्रसङ्गाभावात् तेषां  
+तेषां  
+तेषां पुनर्जन्म  
+पुनर्जन्म  
+पुनर्जन्म न विद्यते  
+विद्यते  
+विद्यते । ब्र  
+ह्मलोकपर्यन्ताःब्र  
+ह्मलोकपर्यन्ताः ब्रह्माण्डोदरवर्तिनःब्र  
+ह्माण्डोदरवर्तिनःब्र  
+ह्माण्डोदरवर्तिनः सर्वे  
+सर्वे  
+सर्वे लोकाः  
+लोकाः  
+लोकाः भोगैश्वर्यालयाः  
+भोगैश्वर्यालयाः  
+भोगैश्वर्यालयाः पुनरावर्तिनः  
+पुनरावर्तिनः  
+पुनरावर्तिनः - विनाशिनः  
+विनाशिनः  
+विनाशिनः – All the worlds inside  
+
+All the worlds inside the
+
+the ब्रह्माण्डब्र  
+ह्माण्डब्र  
+ह्माण्ड or the cosmic egg including the world of  
+
+or the cosmic egg including the world of
+
+or the cosmic egg including the world of चतुर्मुखब्रह्म  
+चतुर्मुखब्रह्म  
+चतुर्मुखब्रह्म are resorts  
+
+are resorts are resorts to enjoyments and to enjoyments and wealth and hence are those from where there is return wealth and hence are those from where there is return – meaning they are subject to meaning they are subject to destruction.
+
+अत  
+अत ऐश्वर्यगति  
+ऐश्वर्यगति  
+ऐश्वर्यगति प्राप्तानां  
+प्राप्तानां  
+प्राप्तानां प्राप्यस्थानविनाशात्  
+प्राप्यस्थानविनाशात्  
+प्राप्यस्थानविनाशात् विनाशित्वम्  
+विनाशित्वम्  
+विनाशित्वम् अवर्जनीयम्  
+अवर्जनीयम्  
+अवर्जनीयम् – For that reason only those who have  
+
+For that reason only those who have attained the fruit of wealth an attained the fruit of wealth and enjoyments, destruction cannot be avoided as the worlds they d enjoyments, destruction cannot be avoided as the worlds they attain are by themselves subject to destruction.
+
+मां  
+मां - सर्वज्ञं  
+सर्वज्ञं  
+सर्वज्ञं सत्यसङ्कल्पं  
+सत्यसङ्कल्पं  
+सत्यसङ्कल्पं निखिलजगदुत्पत्तिस्थितिलयलीलं  
+निखिलजगदुत्पत्तिस्थितिलयलीलं  
+निखिलजगदुत्पत्तिस्थितिलयलीलं परमकारुणिकं  
+परमकारुणिकं  
+परमकारुणिकं सदैकरूपं  
+सदैकरूपं  
+सदैकरूपं प्राप्तानां  
+प्राप्तानां  
+प्राप्तानां विनाशप्रसङ्गाभावात्  
+विनाशप्रसङ्गाभावात्  
+विनाशप्रसङ्गाभावात् तेषां  
+तेषां  
+पुनर्जन्म  
+पुनर्जन्म न विद्यते  
+विद्यते  
+विद्यते – But f  
+
+But f But for those who have attained ME, who is omniscient, of True will, who is or those who have attained ME, who is omniscient, of True will, who is having the creation, sustenance and destruction of all worlds as mere sport, who is most Page 33 of 57 [[P34]] compassionate and who is compassionate and who is of unchanging form always, the question of destruction does not of unchanging form always, the question of destruction does not arise a arise at all and hence there is no re t all and hence there is no re t all and hence there is no re-birth.
+
+birth.
+
+ह्मलोकपर्यन्ताः - Sloka has आब्रह्मभुवनात् and माम् as countering it and hence bhashya is including ब्र  
+ह्मलोक – ब्रह्मलोकपर्यन्ता:. ब्र  
+ह्माण्डोदरवर्तिनः सर्वे लोकाः – प्रकृति is Bhagavan’s मायामहोदधि – the great ocean of HIS wonderful  
+vibhuti and in that there are innumerable ब्रह्माण्डs existing like bubbles in an ocean. So it is  
+understodd that all worlds inside the ब्रह्माण्ड are destructible. By this the परमाकाश or परमपद which  
+
+is eternal is separated.
+
+भोगैश्वर्यालयाः – Those worlds are where exist enjoyments and wealth which are impermanent. So  
+it is understood that ऐश्वर्य is अनित्य.  
+पुनरावर्तिनः - विनाशिनः – The sloka says लोका: पुनरावर्तिन: - since the word लोक told along with भुवन  
+does not have movement etc. the word पुनरावर्तिन: implies प्रवाहत: विनाश and so bhashya is  
+विनाशिन:. This can also be taken as पुनरावृत्ति of people belonging to those worlds.  
+अत ऐश्वर्यगति प्राप्तानां प्राप्यस्थानविनाशात् विनाशित्वम् अवर्जनीयम् – The reason for destruction of the  
+enjoyments of those who have attained ऐश्वर्यगति is explained here. Because the worlds  
+
+themselves are subject to destruction, the enjoyments inside them also get destroyed.
+
+मां - सर्वज्ञं सत्यसङ्कल्पं निखिलजगदुत्पत्तिस्थितिलयलीलं परमकारुणिकं सदैकरूपं प्राप्तानां विनाशप्रसङ्गाभावात् तेषां  
+पुनर्जन्म न विद्यते – The word तु in मामुपेत्य तु shows the other पक्ष – which is अपुनरावृत्ति and the  
+special reasons associated with it are explained in Bhashya starting with the attribute सर्वज्ञं.  
+Attaining the worlds of gods who do not have these attributes would lead to पुनरावृत्ति.  
+
+Sloka
+</details>

@@ -101,3 +101,293 @@ In slaying them, there is not the slighest trace of cruelty. The purport is that
 
 'Smite thou, Droṇa, Bhīshma, Jayadratha, Karṇa, and the other valiant heroes, already by Me smitten. Regret not. Fight. Thou shalt in the contest be victor over thy enemies.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P52]] Sloka 11.34
+
+Sloka 11.34 द्र  
+ोणंद्र  
+ोणं च भीष्मं  
+भीष्मं  
+भीष्मं च जयद्रथं  
+जयद्रथं  
+जयद्रथं च कर्णं  
+कर्णं  
+कर्णं तथान्यानपि  
+तथान्यानपि  
+तथान्यानपि योधवीरान्  
+योधवीरान्  
+योधवीरान् ।  
+मया  
+मया हतांस्त्वं  
+हतांस्त्वं  
+हतांस्त्वं जहि  
+जहि  
+जहि मा  
+मा  
+मा व्य  
+थिष्ठाःव्य  
+थिष्ठाः युध्यस्व  
+युध्यस्व  
+युध्यस्व जेतासि  
+जेतासि  
+जेतासि रणे  
+रणे  
+रणे सपत्नान्  
+सपत्नान्  
+सपत्नान् ।।।।।।।। 34 ॥  
+34 ॥  
+मया हतान् Already killed by ME द्रोणं च भीष्मं च जयद्रथं च कर्णं Drona, Bhishma, Jayadratha, Karna  
+तथा अन्यान् योधमुख्यान् अपि and also other important warriors त्वं जहि you win over. युध्यस्व Engage in  
+
+Page 52 of 89
+
+[[P53]] war. मा  
+थिष्ठा: do not be depressed or feel sad. सपत्नान् रणे जेतासि you will win over your  
+enemies. द्र  
+ोणभीष्मकर्णादीन्द्र  
+ोणभीष्मकर्णादीन् कृतापराधतया  
+कृतापराधतया  
+कृतापराधतया मया  
+मया  
+मया एव  
+एव  
+एव हनने  
+हनने  
+हनने विनियुक्तान्  
+विनियुक्तान्  
+विनियुक्तान् त्वं  
+त्वं  
+त्वं जहि  
+जहि  
+जहि, , , , त्वं  
+त्वं  
+त्वं हन्याः  
+हन्याः  
+हन्याः । एतान्  
+एतान्  
+एतान् गुरून्  
+गुरून्  
+गुरून् बन्धून्  
+बन्धून्  
+बन्धून् च अन्यान्  
+अन्यान्  
+अन्यान् अपि  
+अपि  
+भोगसक्तान्  
+भोगसक्तान् कथं  
+कथं  
+कथं हनिष्यामि  
+हनिष्यामि  
+हनिष्यामि?  
+
+?
+
+? इति  
+इति  
+इति मा  
+मा  
+मा व्य  
+थिष्ठाःव्य  
+थिष्ठाः - तान्  
+तान्  
+तान् उद्दिश्य  
+उद्दिश्य  
+उद्दिश्य धर्माधर्मभयेन  
+धर्माधर्मभयेन  
+धर्माधर्मभयेन बन्धुस्नेहेन  
+बन्धुस्नेहेन  
+बन्धुस्नेहेन कारुण्येन  
+कारुण्येन  
+कारुण्येन च मा  
+मा  
+मा व्य  
+थांव्य  
+थां कृथाः  
+कृथाः  
+कृथाः ।  
+यतः  
+यतः तेतेतेते कृतापराधाः  
+कृतापराधाः  
+कृतापराधाः मया  
+मया  
+मया एव  
+एव  
+एव हनने  
+हनने  
+हनने विनियुक्ताः  
+विनियुक्ताः  
+विनियुक्ताः । अतो  
+अतो  
+अतो निर्विशङ्को  
+निर्विशङ्को  
+निर्विशङ्को युध्यस्व  
+युध्यस्व  
+युध्यस्व । रणे  
+रणे  
+रणे सपत्नान्  
+सपत्नान्  
+सपत्नान् जेतासि  
+जेतासि  
+जेतासि – जेष्यसि  
+जेष्यसि  
+जेष्यसि । न एतेषां  
+एतेषां  
+वधे  
+वधे नृशंसतागन्धः  
+नृशंसतागन्धः  
+नृशंसतागन्धः । अपि  
+अपि  
+अपि तुतुतुतु जय  
+जय  
+जय एव  
+एव  
+एव लभ्यते  
+लभ्यते  
+लभ्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । द्र  
+ोणभीष्मकर्णादीन्द्र  
+ोणभीष्मकर्णादीन् कृतापराधतया  
+कृतापराधतया  
+कृतापराधतया मया  
+मया  
+मया एव  
+एव  
+एव हनने  
+हनने  
+हनने विनियुक्तान्  
+विनियुक्तान्  
+विनियुक्तान् त्वं  
+त्वं  
+त्वं जहि  
+जहि  
+जहि, , , , त्वं  
+त्वं  
+त्वं हन्याः  
+हन्याः  
+हन्याः – Drona, Bhishma, Karna and  
+
+Drona, Bhishma, Karna and others, because of having sinned, who have been assigned or ordered to be destroyed by ME only, you win over them only, you win over them – means you kill them.
+
+means you kill them.
+
+एतान्  
+एतान् गुरून्  
+गुरून्  
+गुरून् बन्धून्  
+बन्धून्  
+बन्धून् च अन्यान्  
+अन्यान्  
+अन्यान् अपि  
+अपि  
+अपि भोगसक्तान्  
+भोगसक्तान्  
+भोगसक्तान् कथं  
+कथं  
+कथं हनिष्यामि  
+हनिष्यामि  
+हनिष्यामि?  
+
+?
+
+? इति  
+इति  
+इति मा  
+मा  
+मा व्य  
+थिष्ठाःव्य  
+थिष्ठाः – Do not fe  
+
+Do not fe Do not feel distressed el distressed thinking ‘how can I kill these Gurus and others who are deeply attached to enjoyments?’
+
+तान्  
+तान् उद्दिश्य  
+उद्दिश्य  
+उद्दिश्य धर्माधर्मभयेन  
+धर्माधर्मभयेन  
+धर्माधर्मभयेन बन्धुस्नेहेन  
+बन्धुस्नेहेन  
+बन्धुस्नेहेन कारुण्येन  
+कारुण्येन  
+कारुण्येन च मा  
+मा  
+मा व्य  
+थांव्य  
+थां कृथाः  
+कृथाः  
+कृथाः – That means do not feel sad about them  
+
+That means do not feel sad about them with the fear of the wrong thought of thinkin with the fear of the wrong thought of thinking Dharma as Adharma and due to attachment g Dharma as Adharma and due to attachment towards relatives and compassion.
+
+यतः  
+यतः तेतेतेते कृतापराधाः  
+कृतापराधाः  
+कृतापराधाः मया  
+मया  
+मया एव  
+एव  
+एव हनने  
+हनने  
+हनने विनियुक्ताः  
+विनियुक्ताः  
+विनियुक्ताः – Because they have committed sins, they have been  
+
+Because they have committed sins, they have been assigned by ME only to be killed.
+
+अतो  
+अतो निर्विशङ्को  
+निर्विशङ्को  
+निर्विशङ्को युध्यस्व  
+युध्यस्व  
+युध्यस्व – So engage in war without a  
+
+So engage in war without a So engage in war without any doubt.
+
+ny doubt.
+
+रणे  
+रणे सपत्नान्  
+सपत्नान्  
+सपत्नान् जेतासि  
+जेतासि  
+जेतासि – जेष्यसि  
+जेष्यसि  
+जेष्यसि – You will become one who has won over enemies  
+
+You will become one who has won over enemies You will become one who has won over enemies – means you will means you will win over them.
+
+न एतेषां  
+एतेषां  
+एतेषां वधे  
+वधे  
+वधे नृशंसतागन्धः  
+नृशंसतागन्धः  
+नृशंसतागन्धः । अपि  
+अपि  
+अपि तुतुतुतु जय  
+जय  
+जय एव  
+एव  
+एव लभ्यते  
+लभ्यते  
+लभ्यते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – There is no scent of cruelty in killing them. On  
+
+There is no scent of cruelty in killing them. On the other hand, you will attain victory only.
+
+कथं भीष्ममहं सङ्ख्ये – Arjuna had expressed his fear earlier. Krishna gives the answer to that here.  
+गुरून् बन्धून् भोगसक्तान् – These are the reasons why he had धर्माधर्मभय, बन्धुस्नेह, and कारुण्य. As Sri  
+Alavandar says ‘अस्थानस्नेहकारुण्य-धर्माधर्मधियाकुलम् । पार्थं प्रपन्नमुद्दिश्य शास्त्रावतरणं कृतम्’. Krishna tells  
+
+Arjuna that he does not have to fear that Drona and others are impossible to win over and in a Page 53 of 89 [[P54]] war, winning or losing is not definite and so on, he need fear about these. because victory is decided for Arjuna and Drona and others are destined to die as Krishna has already willed so.
+
+This is told as युध्यस्व जेतासि.  
+Krishna says it would not lead to cruelty – so he says मा व्य  
+थिष्ठा:.  
+सपत्नान् – One should not be cruel to those who are favourable but not towards enemies is the  
+
+bhaava.
+</details>

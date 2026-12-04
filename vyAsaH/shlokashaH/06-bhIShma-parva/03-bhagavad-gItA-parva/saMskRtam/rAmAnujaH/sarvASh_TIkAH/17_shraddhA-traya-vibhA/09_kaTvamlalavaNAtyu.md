@@ -149,3 +149,193 @@ They promote pain, sorrow and disease.
 
 'Dear to Rājasa-men is food, bitter, sour, saltish, over-hot, pungent, dry and burning; productive of pain, grief and illness.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P17]] Sloka 17.9 17.9
+
+कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः  
+कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः ।  
+
+Page 17 of 48
+
+[[P18]] आहारा  
+आहारा राजसस्येष्टा  
+राजसस्येष्टा  
+राजसस्येष्टा दुःखशोकामयप्रदाः  
+दुःखशोकामयप्रदाः  
+दुःखशोकामयप्रदाः ।।।।।।।। 9 ॥  
+कटु Very bitter, अम्ल very sour, लवण very salty, अत्युष्ण very hot temperaturewise, तीक्ष्ण burning  
+sensation, रूक्ष that which dries up the body विदाहिन: burning hot आहारा: food items राजसस्य इष्टा:  
+are liked by those of raajasa svabhaava. द:ख शोक आमयप्रदा: These cause mental stress, bodily  
+
+suffering and diseases.
+
+कटुरसाः  
+, अम्लरसाः  
+अम्लरसाः  
+, लवणोत्कटाः  
+लवणोत्कटाः  
+, अत्युष्णा  
+अत्युष्णा  
+:, अतितीक्ष्णाः  
+अतितीक्ष्णाः  
+, रूक्षाः  
+रूक्षाः  
+, विदाहिनः  
+विदाहिनः  
+विदाहिनः च इति  
+इति  
+कट्वम्लवणात्यु  
+कट्वम्लवणात्युष्णतीक्ष्णरूक्षविदाहिनःष्  
+णतीक्ष्णरूक्षविदाहिनःष्  
+णतीक्ष्णरूक्षविदाहिनः, , , , अतिशैत्यातितैक्ष्ण्यादिना  
+अतिशैत्यातितैक्ष्ण्यादिना  
+अतिशैत्यातितैक्ष्ण्यादिना दुरुपयोगाः  
+दुरुपयोगाः  
+दुरुपयोगाः तीक्ष्णाः  
+तीक्ष्णाः  
+तीक्ष्णाः, , , , शोषकराः  
+शोषकराः  
+शोषकराः रूक्षाः  
+रूक्षाः  
+। तापकरा  
+तापकरा  
+विदाहिनः  
+। एवंविधाः  
+एवंविधाः  
+एवंविधाः आहारा  
+आहारा  
+आहारा राजसस्य  
+राजसस्य  
+राजसस्य इष्टाः  
+इष्टाः  
+इष्टाः । तेतेतेते च रजोमयत्वाद्  
+रजोमयत्वाद्  
+रजोमयत्वाद् दुःखशो  
+दुःखशो  
+क-आमय  
+वर्धनाः  
+वर्धनाः रजोवर्धनाः  
+रजोवर्धनाः  
+रजोवर्धनाः च ।  
+कटुरसाः  
+, अम्लरसाः  
+अम्लरसाः  
+, लवणोत्कटाः  
+लवणोत्कटाः  
+, अत्युष्णा  
+अत्युष्णा  
+:, अतितीक्ष्णाः  
+अतितीक्ष्णाः  
+, रूक्षाः  
+रूक्षाः  
+, विदाहिनः  
+विदाहिनः  
+विदाहिनः च इति  
+इति  
+कट्वम्लवणात्युष्णतीक्ष्णरूक्षविदाहिनः  
+कट्वम्लवणात्युष्णतीक्ष्णरूक्षविदाहिनः, , , , - The vigraha for this samasta pada is indicated in bhashya.  
+
+The vigraha for this samasta pada is indicated in bhashya.
+
+अतिशैत्यातितैक्ष्ण्यादिना  
+अतिशैत्यातितैक्ष्ण्यादिना दुरुपयोगाः  
+दुरुपयोगाः  
+दुरुपयोगाः तीक्ष्णाः  
+तीक्ष्णाः  
+तीक्ष्णाः, , , , - Those that are  
+
+Those that are
+
+Those that are तीक्ष्ण  
+तीक्ष्ण  
+तीक्ष्ण are ones which are not fit for use due  
+
+are ones which are not fit for use due to being very cold or bur to being very cold or burning due to pungent spices.
+
+ning due to pungent spices.
+
+शोषकराः  
+शोषकराः रूक्षाः  
+रूक्षाः  
+– रूक्ष  
+रूक्ष means that which dries up the mouth  
+
+means that which dries up the mouth means that which dries up the mouth or drains liquids from body or drains liquids from body or drains liquids from body etc.
+
+etc.
+
+तापकरा  
+तापकरा विदाहिनः  
+विदाहिनः  
+
+– Those that Those that cause cause cause heat are vidaahinah.
+
+heat are vidaahinah.
+
+एवंविधाः  
+एवंविधाः आहारा  
+आहारा  
+आहारा राजसस्य  
+राजसस्य  
+राजसस्य इष्टाः  
+इष्टाः  
+इष्टाः – These types of food items are liked by people o  
+
+These types of food items are liked by people o These types of food items are liked by people of raajasa prakruti. f raajasa prakruti.
+
+तेतेतेते च रजोमयत्वाद्  
+रजोमयत्वाद्  
+रजोमयत्वाद् दुःखशो  
+दुःखशो  
+क-आमय  
+वर्धनाः  
+वर्धनाः रजोवर्धनाः  
+रजोवर्धनाः  
+रजोवर्धनाः च – And because of having excess of  
+
+And because of having excess of
+
+And because of having excess of रजोगुण  
+रजोगुण  
+रजोगुण they  
+
+they caused increased mental stress, grief and diseases and thereby result in increased
+
+caused increased mental stress, grief and diseases and thereby result in increased रजोगुण  
+रजोगुण  
+रजोगुण.  
+कटुरसाः, अम्लरसाः, लवणोत्कटाः, अत्युष्णा:, अतितीक्ष्णाः, रूक्षाः, विदाहिनः च इति  
+कट्वम्लवणात्युष्णतीक्ष्णरूक्षविदाहिनः, - The Sloka just says कटु, अम्ल etc and since they are all used to  
+indicate tamarind and such food items, these terms are explained in bhashya as कटुरस, अम्लरस  
+
+etc.
+
+लवणोत्कटा: - Sloka just says लवण. Since salt is not prohibited while not performing a व्रत etc. even  
+
+for saatvikas just for the sake of taste, what is told as raajasa is excess of salt though the term is just lavaNa.
+
+In the same way अत्युष्णा: - Normal warmth in food is allowed as in स्निग्धमुष्णं च भोजनम् . Only very  
+
+hot food becomes raajasa.
+
+Page 18 of 48 [[P19]] In Tatparya chandrika Swamy Deshikan explains why Bhashyakarar has given this vigraha vaakya for the samasta pada in first line of sloka. It is make it clear that all the terms
+
+कट्वम्ललवणात्युष्णतीक्ष्णरूक्ष etc. are all विदाहिन:.  
+अतिशैत्यातितैक्ष्ण्यादिना दुरुपयोगाः तीक्ष्णाः, - The word तीक्ष्ण is not a synonym for उष्ण as it is mentioned  
+separately. अतितीक्ष्णा – The upasarga अति is applicable for this also though sloka has  
+अत्युष्णतीक्ष्ण. मरीच means pepper and that is also तीक्ष्ण as per आयुर्वेद notes Swamy Deshikan.  
+
+Just like salt, pepper is also allowed for taste and hence only excess of that is raajasa. So here it means food items which are not fit for use due to being very cold or too hot in the sense of taste.
+
+शोषकराः रूक्षाः – रूक्ष means that which is hard - the opposite of स्नेह or fat such as ghee. It is  
+supposed to increase वायु which results in increased anger it is said.  
+तापकरा विदाहिनः – These increase पित्त as per ayurveda.  
+एवंविधाः आहारा राजसस्य इष्टाः । ते च रजोमयत्वाद् दुःखशोक-आमय वर्धनाः रजोवर्धनाः च – These increase  
+rajas – as told earlier रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम्, तन्निब᳔ाति कर्मसङ्गेन देहिनम् ।  
+दुःखशोक-आमय वर्धनाः रजोवर्धनाः च – These increase grief due to repentance - प  
+ात्ताप etc when  
+
+one thinks back after consuming these food items. Over a period of time they lead to diseases. So not only in this body, they can cause grief in future births also is the bhaava. Sloka
+</details>

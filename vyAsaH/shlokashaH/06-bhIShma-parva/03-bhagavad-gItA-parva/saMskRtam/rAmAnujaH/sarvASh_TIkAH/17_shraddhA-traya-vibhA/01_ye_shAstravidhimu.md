@@ -120,3 +120,406 @@ Thus estioned, the Lord, for affirming the futility of faith and of sacrifices n
 
 'How is that Sacrifice characterized, Kṛishṇa! which by men, is done in faith (śraddhā), but incompatible with Śāstra's canons?'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P1]] Sloka 17.1 17.1
+
+भाष्यावतारिका  
+देवासुरविभागोक्तिमुखेन  
+देवासुरविभागोक्तिमुखेन प्रा  
+प्रा  
+प्राप्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं च वेदैकमूलम्  
+वेदैकमूलम्  
+वेदैकमूलम् इति  
+इति  
+इति उक्तम्  
+उक्तम्  
+उक्तम् । इदानीम्  
+इदानीम्  
+इदानीम् अशास्त्र  
+अशास्त्र  
+अशास्त्रविहितस्य  
+विहितस्य  
+आसुरत्वेन  
+आसुरत्वेन अफलत्वं  
+अफलत्वं  
+, शास्त्रविहितस्य  
+शास्त्रविहितस्य  
+शास्त्रविहितस्य च गुणतः  
+गुणतः  
+गुणतः त्रैविध्यंत्रै  
+विध्यंत्रै  
+विध्यं, शास्त्रसिद्धस्य  
+शास्त्रसिद्धस्य  
+शास्त्रसिद्धस्य लक्षणं  
+लक्षणं  
+लक्षणं च उच्यते  
+उच्यते  
+उच्यते । तत्रतत्रतत्रतत्र अशास्त्रविहितस्य  
+अशास्त्रविहितस्य  
+निष्फलत्वम्  
+निष्फलत्वम् अजानन्  
+अजानन्  
+अजानन् अशास्त्रविहिते  
+अशास्त्रविहिते  
+अशास्त्रविहिते श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते यागादौ  
+यागादौ  
+यागादौ सत्त्वादिनिमित्त  
+सत्त्वादिनिमित्त  
+-फलभेद  
+-बुभुत्सया  
+बुभुत्सया अर्जुनः  
+अर्जुनः  
+अर्जुनः पृच्छति  
+पृच्छति  
+पृच्छति –  
+देवासुरविभागोक्तिमुखेन  
+देवासुरविभागोक्तिमुखेन प्रा  
+प्रा  
+प्राप्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं  
+प्यतत्त्वज्ञानं तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं  
+तत्प्राप्त्युपायज्ञानं च वेदैकमूलम्  
+वेदैकमूलम्  
+वेदैकमूलम् इति  
+इति  
+इति उक्तम्  
+उक्तम्  
+उक्तम् – Bhagavan taught the  
+
+Bhagavan taught the division of devas and asuras and through that he taught that the source of knowledge of reality that is to be attained and the knowledge of the means to attain that goal that is to be attained and the knowledge of the means to attain that goal is only Vedas. is only Vedas.
+
+इदानीम्  
+इदानीम् अशास्त्रविहितस्य  
+अशास्त्रविहितस्य  
+अशास्त्रविहितस्य आसुरत्वेन  
+आसुरत्वेन  
+आसुरत्वेन अफलत्वं  
+अफलत्वं  
+
+,- And now the fact that what is not ordained in shastra is aasura and hence does not yield any fruits,
+
+शास्त्रविहितस्य  
+शास्त्रविहितस्य च गुणतः  
+गुणतः  
+गुणतः त्रैविध्यंत्रै  
+विध्यंत्रै  
+विध्यं, - and what is ordained in shastras are of three types baed  
+
+and what is ordained in shastras are of three types baed and what is ordained in shastras are of three types baed on the on the three qualities satva, rajas and tamas,
+
+शास्त्रसिद्धस्य  
+शास्त्रसिद्धस्य लक्षणं  
+लक्षणं  
+लक्षणं च उच्यते  
+उच्यते  
+उच्यते – and the definition of  
+
+and the definition of and the definition of what is established in shastra what is established in shastra what is established in shastra – all these are all these are going to be told.
+
+तत्रतत्रतत्रतत्र अशास्त्रविहितस्य  
+अशास्त्रविहितस्य  
+अशास्त्रविहितस्य निष्फलत्वम्  
+निष्फलत्वम्  
+निष्फलत्वम् अजानन्  
+अजानन्  
+अजानन् – Not  
+
+ot ot being being being aware of the futility of performin aware of the futility of performin aware of the futility of performing karmas in a g karmas in a way opposed to what is ordained in shastra,
+
+अशास्त्रविहिते  
+अशास्त्रविहिते श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते  
+श्रद्धासंयुक्ते यागादौ  
+यागादौ  
+यागादौ – while performing yaga and other karmas not as per what is  
+
+while performing yaga and other karmas not as per what is ordained in shastra but with lot of shraddha,
+
+सत्त्वादिनिमित्त  
+-फलभेद  
+-बुभुत्सया  
+बुभुत्सया अर्जुनः  
+अर्जुनः  
+अर्जुनः पृच्छति  
+पृच्छति  
+पृच्छति – Arj  
+
+Arj Arjuna wa una wa una wanted to know the difference in fruits ted to know the difference in fruits according to satva, rajas and tamas in such karmas and asks Bhagavan Krishna about it.
+
+Aspects which are related to and coming under the दैवासुर विभाग are addressed here.  
+
+Page 1 of 48 [[P2]] Bhagavad Yamunacharya says in Gitartha Sangraha the summary of this chapter thus –
+
+अशास्त्रमासुरं कृत्स्नं शास्त्रीयं गुणत: पृथक् । लक्षणं शास्त्रसिद्धस्य त्रिधा सप्तदशोदितम् (गी.सं. 21). The meaning of  
+this sloka is explained in bhashya as इदानीम् अशास्त्रविहितस्य आसुरत्वेन अफलत्वं, शास्त्रविहितस्य च गुणतः त्रै  
+विध्यं, शास्त्रसिद्धस्य लक्षणं च उच्यते.  
+Bhagavan said ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि (16-24) Whatever one accepts or rejects  
+should be according to shastra only. So only after studying the shastra the question of हेय and  
+उपादेय arises. Hence the doubt is how can this question ये शास्त्रविधिमुत्सृज्य यजन्ते - that what is the  
+fruit for karmas which are अशास्त्र, is it relevant? Answer to that is indicated in bhashya as  
+अशास्त्रविहितस्य निष्फलत्वम् अजानन् – he was not aware that such karmas that are not as ordained in  
+
+shastra are futile he is asking the question.
+
+Swamy Deshikan explains the thinking behind Arjuna’s question – प्रेक्षावतां स्वत: प्रयोजने तदुपाये वा  
+बुभुत्सा – people who observe others doing something would then like to do it themselves for their  
+
+use. We see in this world people trying to do themselves farming or treating diseases etc. and many times they succeed in attaining the desired. Even shastriya karmas are learnt from seeing others perform only. And whatever is done cannot be without some fruit. Otherwise no one would do any karma seeing others. And if one performs with lot of shraddhaa, even if some
+
+अङ्गवैकल्य (deficiency/imperfection) is there, there should be some fruit for the work done  
+because it is being done with lot of shraddhaa. So what was told earlier as य: शास्त्रविधिमुत्सृज्य  
+वर्तते कामकारत: । न स सिद्धिमवाप्नोति न सुखं न परां गतिम् । should that be taken to mean that one would  
+
+not get great benefits but the karma done should yield some benefits if done with shraddhaa –
+
+etc. this is what is the thinking in the mind of Arjuna. Yaaga told includes दान, देवपूजा and all that.  
+श्रद्धासंयुक्ते यागादौ - The word श्रद्धयान्विता: which is कर्तृविशेषण (adjective) is explained as क्रियाविशेषण  
+
+(adverb) here to show that the doubt is valid – the karmas such as Yaaga and others which are performed with shraddha – how can they not yield any fruit?
+
+Arjuna wants to know if one has श्रद्धा should not there be some benefit for it, though karmas are  
+
+not performed as told in shastra?
+
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+
+Page 2 of 48
+
+[[P3]] येयेयेये शास्त्रविधिमुत्सृज्य  
+शास्त्रविधिमुत्सृज्य  
+शास्त्रविधिमुत्सृज्य यजन्ते  
+यजन्ते  
+यजन्ते श्रद्धयान्विताः  
+श्रद्धयान्विताः  
+श्रद्धयान्विताः ।  
+तेषां  
+तेषां निष्ठा  
+निष्ठा  
+निष्ठा तुतुतुतु का  
+का  
+का कृष्ण  
+कृष्ण  
+कृष्ण सत्त्वमाहो  
+सत्त्वमाहो  
+सत्त्वमाहो रजस्तमः  
+रजस्तमः  
+रजस्तमः ।।।।।।।। 1 ॥  
+कृष्ण Hey Krishna, ये शास्त्रविधिम् उत्सृज्य those who give up the way karmas are ordained in shastra  
+शद्धयान्विता: यजन्ते performs sacrifices with lot of faith and urgency तेषां निष्ठा का what is their  
+position? सत्त्वम् आहो रज: तम: Are they included in satva or rajas or tamas?  
+शास्त्रविधिम्  
+शास्त्रविधिम् उत्सृज्य  
+उत्सृज्य  
+उत्सृज्य श्रद्धयान्विता  
+श्रद्धयान्विता  
+श्रद्धयान्विता येयेयेये यजन्ते  
+यजन्ते  
+, तेषां  
+तेषां  
+तेषां निष्ठा  
+निष्ठा  
+निष्ठा का  
+का  
+का?  
+
+?
+
+? किंकिंकिंकिं सत्वम्  
+सत्वम्  
+सत्वम्?  
+
+?
+
+? आहो  
+आहो  
+आहो स्वित्  
+स्वित्  
+स्वित् रजः  
+रजः  
+रजः?  
+
+?
+
+? अथ  
+अथ  
+अथ तमः  
+तमः  
+तमः?  
+
+?
+
+? निष्ठा  
+निष्ठा  
+निष्ठा - स्थितिः  
+स्थितिः  
+स्थितिः, , , , स्  
+थीयतेस्  
+थीयते अस्मिन्  
+अस्मिन्  
+अस्मिन् इति  
+इति  
+इति स्थितिः  
+स्थितिः  
+स्थितिः, , , , सत्त्वादिः  
+सत्त्वादिः  
+सत्त्वादिः एव  
+एव  
+एव निष्ठा  
+निष्ठा  
+निष्ठा इति  
+इति  
+इति उच्यते  
+उच्यते  
+। तेषां  
+तेषां  
+तेषां किंकिंकिंकिं सत्त्वे  
+सत्त्वे  
+सत्त्वे स्थितिः  
+स्थितिः  
+स्थितिः?  
+
+?
+
+? किंकिंकिंकिं वा  
+वा  
+वा रजसि  
+रजसि  
+रजसि?  
+
+?
+
+? किंकिंकिंकिं वा  
+वा  
+वा तमसि  
+तमसि  
+तमसि?  
+
+?
+
+इत्यर्थः  
+इत्यर्थः ।  
+शास्त्रविधिम्  
+शास्त्रविधिम् उत्सृज्य  
+उत्सृज्य  
+उत्सृज्य श्रद्धयान्विता  
+श्रद्धयान्विता  
+श्रद्धयान्विता येयेयेये यजन्ते  
+यजन्ते  
+
+, - Leaving aside the injunction of the shastra, those who Leaving aside the injunction of the shastra, those who perform yaga and others with lot of shraddha perform yaga and others with lot of shraddha – faith/urgency, faith/urgency,
+
+तेषां  
+तेषां निष्ठा  
+निष्ठा  
+निष्ठा का  
+का  
+का?  
+
+?
+
+? किंकिंकिंकिं सत्वम्  
+सत्वम्  
+सत्वम्?  
+
+?
+
+? आहो  
+आहो  
+आहो स्वित्  
+स्वित्  
+स्वित् रजः  
+रजः  
+रजः?  
+
+?
+
+? अथ  
+अथ  
+अथ तमः  
+तमः  
+तमः?  
+
+?
+
+? – what is their position of their a what is their position of their a what is their position of their action ction ction – is it satva is it satva or rajas or tamas?
+
+निष्ठा  
+निष्ठा - स्थितिः  
+स्थितिः  
+स्थितिः, , , , स्थीयतेस्  
+थीयतेस्  
+थीयते अस्मिन्  
+अस्मिन्  
+अस्मिन् इति  
+इति  
+इति स्थितिः  
+स्थितिः  
+स्थितिः, , , , सत्त्वादिः  
+सत्त्वादिः  
+सत्त्वादिः एव  
+एव  
+एव निष्ठा  
+निष्ठा  
+निष्ठा इति  
+इति  
+इति उच्यते  
+उच्यते  
+– निष्ठा  
+निष्ठा means state  
+
+means state means state - they are they are established firmly in this state established firmly in this state – satva and others are only meant by nishthaa here. satva and others are only meant by nishthaa here.
+
+तेषां  
+तेषां किंकिंकिंकिं सत्त्वे  
+सत्त्वे  
+सत्त्वे स्थि  
+स्थि  
+स्थितिः  
+तिः  
+तिः?  
+
+?
+
+? किंकिंकिंकिं वा  
+वा  
+वा रजसि  
+रजसि  
+रजसि?  
+
+?
+
+? किंकिंकिंकिं वा  
+वा  
+वा तमसि  
+तमसि  
+तमसि?  
+
+?
+
+? इत्यर्थः  
+इत्यर्थः  
+
+– Are they established in satva or is it rajasa or tamasa is the meaning.
+
+Here addressing Bhagavan as Krishna has a meaning – The निरुक्ति of word कृष्ण is given as  
+कृषिर्भूवाचकश्शब्दो णश्च  
+निर्वृतिवाचक: (भा. उ. 69-5) means – useful for attaining all that one desires.  
+The word तु in तेषां निष्ठा तु का – eliminates that performed with शास्त्रीयनिष्ठा and that performed as  
+कामकारत:. This is different from both is indicated by the word तु.  
+यजन्ते – Indicates याग, दान etc.  
+सत्त्वमाहो रजस्तम: - These qualify what was asked as तेषां निष्ठा का – so explained in bhashya as तेषां  
+स्थिति: सत्वे किम् and so on.  
+
+Sloka
+</details>

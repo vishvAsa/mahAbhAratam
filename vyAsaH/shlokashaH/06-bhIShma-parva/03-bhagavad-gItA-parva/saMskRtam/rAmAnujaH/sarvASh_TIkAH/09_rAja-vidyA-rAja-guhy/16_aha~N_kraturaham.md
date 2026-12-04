@@ -91,3 +91,251 @@ I am the fire such as Ahavaniya etc. I am the act of offering into fire.
 
 'I am the kratu, I the yajña, I the svadhā, I the aushadha, I the mantra', I Myself the buttter, I the fire, and I the hutam.'*
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P38]] Sloka 9.16 9.16
+
+तथा  
+तथा हि  
+हि  
+हि विश्वशरीरः  
+विश्वशरीरः  
+विश्वशरीरः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव अवस्थितः  
+अवस्थितः  
+अवस्थितः, , , , इति  
+इति  
+इति आह  
+आह  
+आह-  
+
+Th Thus I am only present having the entire world as my body. s I am only present having the entire world as my body.
+
+The aspects of एकत्व and पृथक्त्व can also be told as related to पर, व्यू  
+ह and such forms. But  
+
+according to context here and considering the slokas coming further, understanding this as related to Paramatman who is existing having the entire world as HIS body is only proper. So
+
+that is the अवतरणिका for the next four slokas.  
+अहं  
+अहं क्रतुरहं  
+क्रतुरहं  
+क्रतुरहं यज्ञः  
+यज्ञः  
+यज्ञः स्वधाहमहमौषधम्स्  
+वधाहमहमौषधम्स्  
+वधाहमहमौषधम् ।  
+मन्त्रोऽहमहमेवाज्यमहमग्निरहं  
+मन्त्रोऽहमहमेवाज्यमहमग्निरहं हुतम्  
+हुतम्  
+हुतम् ।।।।।।।। 16 ॥  
+16 ॥  
+अहं क्रतु: I am the kratu such as Jyotishtoma and others अहं यज्ञ: I am the five maha yajnas अहं स्वधा  
+I am the havis offered to the Pitrus अहं औषधं I am the Havis such as vreehi (grains such as rice  
+etc) yava (barley) and others मन्त्र: अहम् I am the mantra अहमेव आज्यम् I am the ghee अहम् अग्नि: I  
+am the Agni or fire अहं हुतम् I am the homa also.  
+अहं  
+अहं क्रतुः  
+क्रतुः  
+क्रतुः - अहं  
+अहं  
+अहं ज्योतिष्टोमादिक  
+ज्योतिष्टोमादिक  
+ज्योतिष्टोमादिक: : : : क्रतुः  
+क्रतुः  
+क्रतुः । । । । अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव यज्ञः  
+यज्ञः  
+यज्ञः - महायज्ञः  
+महायज्ञः  
+महायज्ञः । । । । अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव पितृगण  
+पितृगण  
+पितृगण-पुष्टिदा  
+पुष्टिदा  
+पुष्टिदा स्वधास्  
+वधास्  
+वधा । । । । औषधं  
+औषधं  
+औषधं - हविः  
+हविः  
+हविः च  
+अहम्  
+अहम् एव  
+एव  
+एव । अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव च मन्त्रः  
+मन्त्रः  
+मन्त्रः । । । । अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव च आज्यम्  
+आज्यम्  
+आज्यम् । प्रदर्शनार्थम्  
+प्रदर्शनार्थम्  
+प्रदर्शनार्थम् इदम्  
+इदम्  
+इदम् । सोमादिकं  
+सोमादिकं  
+सोमादिकं च हविः  
+हविः  
+हविः अहम्  
+हम्  
+हम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः । अहम्  
+अहम्  
+आहवनीयादिको  
+आहवनीयादिको अग्निः  
+अग्निः  
+अग्निः । होमश्च  
+होमश्च  
+अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव ।  
+अहं  
+अहं क्रतुः  
+क्रतुः  
+क्रतुः - अहं  
+अहं  
+अहं ज्योतिष्टोमादिक  
+ज्योतिष्टोमादिक  
+ज्योतिष्टोमादिक: : : : क्रतुः  
+क्रतुः  
+क्रतुः । । । । अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव यज्ञः  
+यज्ञः  
+यज्ञः - महायज्ञः  
+महायज्ञः  
+महायज्ञः – I am the form of Yaga such as  
+
+I am the form of Yaga such as
+
+I am the form of Yaga such as ज्योतिष्टोम  
+ज्योतिष्टोम  
+
+and others. I am only the Five mahayajnas.
+
+Page 38 of 88
+
+[[P39]] अहम्  
+अहम् एव  
+एव  
+एव पितृगण  
+पितृगण  
+पितृगण-पुष्टिदा  
+पुष्टिदा  
+पुष्टिदा स्वधास्  
+वधास्  
+वधा । । । । औषधं  
+औषधं  
+औषधं - हविः  
+विः  
+विः च अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव – I am only the Havis or offering given to  
+
+I am only the Havis or offering given to satisfy the group of Pitrus. I am the
+
+satisfy the group of Pitrus. I am the औषध  
+औषध  
+औषध or Havis also.  
+
+or Havis also.
+
+अहम्  
+अहम् एव  
+एव  
+एव च मन्त्रः  
+मन्त्रः  
+मन्त्रः । । । । अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव च आज्यम्  
+आज्यम्  
+आज्यम् । प्रदर्शनार्थम्  
+प्रदर्शनार्थम्  
+प्रदर्शनार्थम् इदम्  
+इदम्  
+इदम् । सोमादिकं  
+सोमादिकं  
+सोमादिकं च हविः  
+हविः  
+हविः अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः – I am only the  
+
+I am only the Mantra. I am only the Ghee offe Mantra. I am only the Ghee offered in sacrifices. This mentioning of ghee is just indicative. I am red in sacrifices. This mentioning of ghee is just indicative. I am only Soma and other offerings similar to Ghee.
+
+अहम्  
+अहम् आहवनीयादिको  
+आहवनीयादिको  
+आहवनीयादिको अग्निः  
+अग्निः  
+अग्निः । होमश्च  
+होमश्च  
+अहम्  
+अहम्  
+अहम् एव  
+एव  
+एव – I am only the Fire called  
+
+I am only the Fire called
+
+I am only the Fire called आहवनीय  
+आहवनीय  
+आहवनीय and others. Hom  
+
+and others. Hom and others. Homa or or sacrifice is also I am only.
+
+अहं क्रतुः - अहं ज्योतिष्टोमादिक: क्रतुः । अहम् एव यज्ञः - महायज्ञः – The words क्रतु and यज्ञ have different  
+meanings and that is indicated in Bhashya as ज्योतिष्टोमादिकम् and महायज्ञ:. Maha Yajna means  
+
+the Five Maha Yajnas which as Brahma Yajna, Deva Yajna, Pitru Yajna, Bhuta Yajna and Manushya Yajna.
+
+अहम् एव पितृगण-पुष्टिदा स्वधा । औषधं - हविः च अहम् एव – The word औषधम् is used with क्रतु and other  
+terms related to Yajna and it is used along with स्वधा it means the हविस् taken from the special  
+grains of plants. So the common meanings of स्वधा and औषध that are अन्न and भेषज are not  
+
+applicable here.
+
+अहम् एव च मन्त्रः । अहम् एव च आज्यम् । प्रदर्शनार्थम् इदम् । सोमादिकं च हविः अहम् एव इत्यर्थः – Bhashya  
+प्रदर्शनार्थमिदम् for आज्यम् shows it is not a विशेष विधि which eliminates the rest but it is indicative of  
+
+all Havis.
+
+अहम् आहवनीयादिको अग्निः । होमश्च  
+अहम् एव – And अग्नि: also does not mean mere fire which is one of  
+the five elements (पञ्चभूतs). So according to context it is होमाग्नि such as आहवनीय, गार्हपत्य and  
+दाक्षिणाग्नि.  
+
+Sloka
+</details>

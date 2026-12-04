@@ -63,3 +63,200 @@ And that form was like this:
 
 So saying then, O king! Hari,footnote{Hari=The 361st and 656th name of Vishṇu=He who removes obstacles or sins. Also vide Mahā: bhā Śānti-parva III-43-39.} the Great Lord of yoga, disclosed to Pārtha, His Supreme Sovereign spectacle.
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P15]] Sloka 11.9
+
+सञ्जय  
+सञ्जय उवाच  
+उवाच  
+
+Sanjaya said thus Sanjaya said thus -
+
+एवमुक्त्वा  
+एवमुक्त्वा ततो  
+ततो  
+ततो राजन्  
+राजन्  
+राजन् महायोगेश्वरो  
+महायोगेश्वरो  
+महायोगेश्वरो हरिः  
+हरिः  
+हरिः ।  
+दर्शयामास  
+दर्शयामास पार्थाय  
+पार्थाय  
+पार्थाय परमं  
+परमं  
+परमं रूपमैश्वरम्  
+रूपमैश्वरम्  
+रूपमैश्वरम् ।।।।।।।। 9 ॥  
+9 ॥  
+राजन् O King, एवम् उक्त्वा having told thus, तत: then महायोगेश्वर: हरि: Hari who is the Lord of the  
+yogas of the nature of wonderful form, qualities and vibhuti, पार्थाय परमम् ऐश्वरं रूपं दर्शयामास  
+
+revealed to Arjuna HIS divine auspicious form which excels everything and is unique to HIM only being qualified by the Yogas of Guna and Vibhuti.
+
+एवम्  
+एवम् उक्त्वा  
+उक्त्वा  
+उक्त्वा सारथ्ये  
+सारथ्ये  
+सारथ्ये अवस्थितः  
+अवस्थितः  
+अवस्थितः पार्थामातुलजो  
+पार्थामातुलजो  
+पार्थामातुलजो महायोगेश्वरो  
+महायोगेश्वरो  
+महायोगेश्वरो हरिः  
+हरिः  
+हरिः - महाश्च  
+र्ययोगानाम्  
+महाश्च  
+र्ययोगानाम् ईश्वरः  
+ईश्वरः  
+ईश्वरः परब्रह्मभूतो  
+परब्रह्मभूतो  
+परब्रह्मभूतो नारायणः  
+नारायणः  
+परमम्  
+परमम् ऐश्वरं  
+ऐश्वरं  
+ऐश्वरं स्वासाधारणंस्  
+वासाधारणंस्  
+वासाधारणं रूपं  
+रूपं  
+रूपं पार्थाय  
+पार्थाय  
+पार्थाय - पितृष्वसुः  
+पितृष्वसुः  
+पितृष्वसुः पृथायाः  
+पृथायाः  
+पृथायाः पुत्राय  
+पुत्राय  
+पुत्राय दर्शयामास  
+दर्शयामास  
+दर्शयामास, , , , तत्  
+तत्  
+तत् विविध  
+विविध  
+विविध-विचित्र  
+विचित्र  
+विचित्र-निखिल  
+निखिल  
+निखिल-जगदाश्रयं  
+जगदाश्रयं  
+विश्वस्य  
+विश्वस्य प्रशासितृ  
+प्रशासितृ  
+प्रशासितृ च रूपम्  
+रूपम्  
+रूपम् ।  
+एवम्  
+एवम् उक्त्वा  
+उक्त्वा  
+उक्त्वा सारथ्ये  
+सारथ्ये  
+सारथ्ये अवस्थितः  
+अवस्थितः  
+अवस्थितः पार्थामातुलजो  
+पार्थामातुलजो  
+पार्थामातुलजो महायोगेश्वरो  
+महायोगेश्वरो  
+महायोगेश्वरो हरिः  
+हरिः  
+हरिः महाश्च  
+र्ययोगानाम्  
+महाश्च  
+र्ययोगानाम् ईश्वरः  
+ईश्वरः  
+ईश्वरः परब्रह्मभूतो  
+परब्रह्मभूतो  
+परब्रह्मभूतो नारायणः  
+नारायणः  
+नारायणः -  
+
+Having spok Having spoken thus, Hari, who is the maternal uncle of Arjuna and is the who is Narayana the en thus, Hari, who is the maternal uncle of Arjuna and is the who is Narayana the Supreme Brahman and is now present as the charioteer, Lord of all the mighty and wonderful Yogas,
+
+परमम्  
+परमम् ऐश्वरं  
+ऐश्वरं  
+ऐश्वरं स्वासाधारणंस्  
+वासाधारणंस्  
+वासाधारणं रूपं  
+रूपं  
+रूपं - HIS  
+HIS  
+HIS परमम्  
+परमम्  
+परमम् ऐश्वरम्  
+ऐश्वरम्  
+ऐश्वरम् – means HIS Form that is utmost Supreme and  
+
+means HIS Form that is utmost Supreme and unique to HIMSELF,
+
+पार्थाय  
+पार्थाय - पितृष्वसुः  
+पितृष्वसुः  
+पितृष्वसुः पृथायाः  
+पृथायाः  
+पृथायाः पुत्राय  
+पुत्राय  
+पुत्राय दर्शयामास  
+दर्शयामास  
+दर्शयामास,- पार्थाय  
+पार्थाय  
+पार्थाय दर्शयामास  
+दर्शयामास  
+दर्शयामास – revealed to Arjuna who is the son of  
+
+revealed to Arjuna who is the son of
+
+पृथादेवि  
+पृथादेवि the sister of his father.  
+
+the sister of his father.
+
+Page 15 of 89
+
+[[P16]] तत्  
+तत् विविध  
+विविध  
+विविध-विचि  
+विचित्र  
+विचित्र-निखिल  
+निखिल  
+निखिल-जगदाश्रयं  
+जगदाश्रयं  
+जगदाश्रयं विश्वस्य  
+विश्वस्य  
+विश्वस्य प्रशासि  
+प्रशासि  
+प्रशासितृतृतृतृ च रूपम्  
+रूपम्  
+रूपम् - That form is the abode of the entire  
+
+That form is the abode of the entire universe which is manifold and wonderful and rules over the entire world.
+
+सारथ्ये अवस्थित: - The form that hides the Supreme nature of महायोगेश्वरो हरि: is told such.  
+पार्थमातुलज: - The वात्सल्य because of which Krishna revealed HIS supreme form is known from  
+
+this.
+
+महायोगेश्वर: - The adjective महत्व indicates being wonderful. That is most suited to qualify योगेश्वर  
+and that is explained as महाश्च  
+र्ययोगानाम्. The word ईश्वर indicates that all other Yogas also that  
+are wonderful are also ruled over by HIM only. The meaning of the two words महायोगेश्वर: and  
+हरि: is explained as परब्रह्मभूतो नारायण:. स्  
+व-असाधारणम् – Sloka says ऐश्वरं रूपं दर्शयामास – in order to remove any doubts whether the form  
+shown is something different from HIS own form, bhashya is स्वासाधारणं रूपम्.  
+पार्थाय – The loving attachment responsible for revealing his nature is indicated as due to the  
+
+relation he had with Arjuna.
+
+निखिलजगदाश्रयम् – The aspect of being the refuge of the entire universe is through स्वरूप or the  
+essential nature and also through दिव्य  
+मङ्गलविग्रह – HIS divine auspicious form. Meaning of  
+प्रशासितृ is अधिष्ठातृत्व – being the refuge.
+</details>

@@ -107,3 +107,212 @@ Therefore, of these two, Jnana Yoga and Karma Yoga - tell me precisely which by 
 
 'On renouncal of work, Kṛishṇa! footnote{See note 4, p-15.} and again on doing of works (yoga), dost Thou descant. Which of the two is better, conclusively tell me.'
 </details>
+
+<details><summary>नरसिंहन् (En)</summary>
+
+[[P2]] Sloka 5.1
+
+अर्जुन  
+अर्जुन उवाच  
+उवाच  
+संन्यासं  
+संन्यासं कर्मणां  
+कर्मणां  
+कर्मणां कृष्ण  
+कृष्ण  
+कृष्ण पुनर्योगं  
+पुनर्योगं  
+पुनर्योगं च शंससि  
+शंससि  
+शंससि ।  
+यच्छ्रेय  
+यच्छ्रेय एतयोरेकं  
+एतयोरेकं  
+एतयोरेकं तन्मे  
+तन्मे  
+तन्मे ब्रूहिब्रू  
+हिब्रू  
+हि सुनिश्चि  
+तम्  
+सुनिश्चि  
+तम् ।।।।।।।। 1 ॥  
+1 ॥  
+कृष्ण Hey Krishna कर्मणां संन्यासं Jnanayoga पुन: योगं च and again Karmayoga शंससि you are  
+teaching me. एतयो: Between them यत् सुनिश्चि  
+तं श्रेय: whichever is decidedly the best for me तत् मे ब्रू  
+हि that you tell me.  
+कर्मणां  
+कर्मणां सन्यासं  
+सन्यासं  
+सन्यासं - ज्ञानयोगं  
+ज्ञानयोगं  
+ज्ञानयोगं पुनः  
+पुनः  
+पुनः कर्मयोगं  
+कर्मयोगं  
+कर्मयोगं च शंससि  
+शंससि  
+शंससि । एतद्  
+एतद्  
+एतद् उक्तं  
+उक्तं  
+उक्तं भवति  
+भवति  
+भवति - द्वितीये  
+द्वितीये  
+द्वितीये अध्याये  
+अध्याये  
+अध्याये 'मुमुक्षोः  
+मुमुक्षोः  
+मुमुक्षोः प्रथमं  
+प्रथमं  
+प्रथमं कर्मयोग  
+कर्मयोग  
+कर्मयोग एव  
+एव  
+कार्यः  
+कार्यः, , , , कर्मयोगेन  
+कर्मयोगेन  
+कर्मयोगेन मृदितान्तःकरणकषायस्य  
+मृदितान्तःकरणकषायस्य  
+मृदितान्तःकरणकषायस्य ज्ञानयोगेन  
+ज्ञानयोगेन  
+ज्ञानयोगेन आत्मदर्शनं  
+आत्मदर्शनं  
+आत्मदर्शनं कार्यम्  
+कार्यम्  
+कार्यम्' ' ' ' इति  
+इति  
+इति प्रतिपाद्य  
+प्रतिपाद्य  
+प्रतिपाद्य, , , , पुनः  
+पुनः  
+पुनः तृतीयचतुर्थयोः  
+तृतीयचतुर्थयोः  
+'ज्ञानयोगाधिकारदशापन्न  
+ज्ञानयोगाधिकारदशापन्न  
+ज्ञानयोगाधिकारदशापन्नस्  
+यस्यस्यस्य अपि  
+अपि  
+अपि कर्मनिष्ठा  
+कर्मनिष्ठा  
+कर्मनिष्ठा एव  
+एव  
+एव ज्यायसी  
+ज्यायसी  
+ज्यायसी; ; ; ; सा  
+सा  
+सा एव  
+एव  
+एव ज्ञाननिष्ठानिरपेक्षा  
+ज्ञाननिष्ठानिरपेक्षा  
+ज्ञाननिष्ठानिरपेक्षा आत्मप्रा  
+आत्मप्रा  
+आत्मप्राप्तौप्तौप्तौप्तौ साधनम्  
+साधनम्  
+साधनम्' ' ' ' इति  
+इति  
+इति कर्मनिष्ठां  
+कर्मनिष्ठां  
+प्रशंससि  
+प्रशंससि; ; ; ; इति  
+इति  
+इति । तत्रतत्रतत्रतत्र एतयोः  
+एतयोः  
+एतयोः ज्ञान  
+ज्ञान  
+ज्ञानयोग  
+योग  
+योगकर्मयोगयोः  
+कर्मयोगयोः  
+कर्मयोगयोः आत्मप्राप्तिसाधनभावे  
+आत्मप्राप्तिसाधनभावे  
+आत्मप्राप्तिसाधनभावे यद्  
+यद्  
+यद् एकं  
+एकं  
+एकं सौकर्यात्  
+सौकर्यात्  
+सौकर्यात् शैᯚयात्  
+शैᯚयात्  
+शैᯚयात् च श्रेयः  
+श्रेयः  
+श्रेयः श्रेष्ठम्  
+श्रेष्ठम्  
+श्रेष्ठम् इति  
+इति  
+सुनिश्चि  
+तम्  
+तम्, तत्  
+तत्  
+तत् मेमेमेमे ब्रूहिब्रू  
+हिब्रू  
+हि ।  
+
+Page 2 of 63
+
+[[P3]] कर्मणां संन्यासं means Jnanayoga and Karmayoga both you are praising. This is the gist of this  
+teaching here – In the second chapter having taught that a मुमुक्षु one who is desirous of  
+
+liberation should practice Karmayoga first and having cleansed his mind of all the impurities
+
+from Karmayoga such seeker should attain the vision of the Self through ज्ञानयोग. Again in the  
+third and fourth chapters it was taught that even for one who was competent for ज्ञानयोग, कर्मयोग  
+only is beneficial and that such कर्मनिष्ठा itself is the means to attain the vision of the Self without  
+
+the need for Jnanayoga and this was Karmayoga was only extolled. So between these two yogas – karmayoga and Jnanayoga, from the point of ease of adaptation and shortest time needed to attain the vision of the Self, whichever is decidedly superior that you tell me.
+
+कर्मणां सन्यासं - ज्ञानयोगं पुनः कर्मयोगं च शंससि – Here the words संन्यास and योग are about सांख्य and योग  
+which are going to be told later and so the meaning of कर्मणां संन्यासम् is explained as ज्ञानयोग and  
+कर्मणां योगम् is given as Karmayoga.  
+एतद् उक्तं भवति – The gist is this. What is the intent of Bhashyakarar here?  
+
+There can be doubt here: It is not told anywhere that karmayoga is to be given up. Jnanayoga has not be praised such also. And even if both are praised as worthy of practicing, it would ultimately mean that one of them is to be chosen. So there can be no question of thinking that one is superior to the other and such doubts. So why is Arjuna asking such a question? is the
+
+doubt. That is answered here by एतदुक्तं भवति.  
+द्वितीये अध्याये 'मुमुक्षोः प्रथमं कर्मयोग एव कार्यः, कर्मयोगेन मृदितान्तःकरणकषायस्य ज्ञानयोगेन आत्मदर्शनं कार्यम्' इति  
+प्रतिपाद्य - In the second chapter it was taught that karmayoga has to be embraced by one in  
+
+order to cleanse one’s mind of all impurities. Once the impurities of the mind are got rid of, one should leave Karmayoga and practice Jnanayoga. So Jnanayoga is direct means to attainment of vision of the Self.
+
+पुनः तृतीयचतुर्थयोः 'ज्ञानयोगाधिकारदशापन्नस्  
+य अपि कर्मनिष्ठा एव ज्यायसी; सा एव ज्ञाननिष्ठानिरपेक्षा आत्मप्राप्तौ  
+साधनम्' इति कर्मनिष्ठां प्रशंससि; इति – The meaning of पुन: is what was taught again in the third and  
+
+fourth chapters. Swamy Deshika notes that this can be understood to be told as such based on the practice of Bhashyakarar himself.
+
+Page 3 of 63
+
+[[P4]] तत्र एतयोः ज्ञानयोगकर्मयोगयोः आत्मप्राप्तिसाधनभावे यद् एकं सौकर्यात् शैᯚयात् च श्रेयः श्रेष्ठम् इति सुनिश्चि  
+तम्, तत् मे ब्रू  
+हि - The line of thought for interpreting the part एतयोरेकं सुनिश्चि  
+तं श्रेय: is like this - If karmayoga is  
+
+to be given up, how can it be worthy of practicing? If Jnanayoga is the means for the vision of the Self, how can Karmayoga also be such a means? In the second chapter it was told that Jnanayoga is direct means to vision of self without the need for anything else in between –
+
+अव्य  
+वहितसाधन. In the third and fourth chapters it was told that even Karmayoga is अव्य  
+वहितसाधन  
+to आत्मदर्शन. So both were told to be direct means to attaining आत्मदर्शन. So while deciding on  
+which is superior between them we should understand that it is in respect of सौकर्य or ease of  
+adoption and शैᯚय - how soon the results can be achieved.  
+The interpretation of सुनिश्चि  
+तं श्रेय: is according to what was interpreted earlier in निश्चि  
+तं श्रेय: – ‘यत्  
+श्रेय: स्यात् निश्चि  
+तं ब्रूहि तन्मे शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्’. The word निश्चि  
+तं and सुनिश्चि  
+तं are to be taken  
+along with श्रेय: and not ब्रूहि. Krishna being सर्वज्ञ and Paramatman there is no room for निश्चि  
+त and  
+अनिश्चि  
+त in this teachings. It is always निश्चि  
+त only. SO it is not सुनिश्चि  
+तं ब्रूहि but सुनिश्चि  
+तं श्रेय: तन्मे ब्रू  
+हि.  
+The use of being superior is to be taken in that sense – ‘अत्रैकफलसाधनत्वात् विकल्पे प्राप्ते सौकर्यादि गुण  
+योगात् श्रेयस्त्वोक्ति:’ – When the end result achieved by both the means is the same which is  
+आत्मदर्शन, the fact of one being superior can only be in respect of other characteristics and they  
+are to be understood as सौकर्य and शैᯚय.
+</details>
