@@ -20,6 +20,7 @@ unicode_script = "devanagari"
 
 भूतसृष्टिप्रतिपादकजनकयाज्ञवल्क्यसंवादानुवादः
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -30,6 +31,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Yudhiṣṭhira said*
+
+That which is free from righteousness and unrighteousness, free from every doubt, free from birth and death, and free from merit and sin—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -44,6 +52,7 @@ unicode_script = "devanagari"
 धर्माधर्मविमुक्तं*यद् विमुक्तं सर्व*संश्रयात्*।  
 जन्ममृत्युविमुक्तं च विमुक्तं पुण्यपापयोः॥१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,6 +62,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+That which is auspicious, eternal, fearless, imperishable and undecaying, ever pure and effortless—please explain that to me.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -65,6 +79,7 @@ unicode_script = "devanagari"
 यच्छिवं नित्यमभयं नित्यं चाक्षरमव्ययम् ।  
 शुचि नित्यमनायासं तद् भवान्*वक्तुमर्हति॥२॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -75,6 +90,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Bhīṣma said*
+
+I shall recount to you an ancient history, O descendant of Bharata: the dialogue between Yājñavalkya and Janaka.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -89,6 +111,7 @@ unicode_script = "devanagari"
 अत्र ते वर्तयिष्ये*ऽहमितिहासं पुरातनम् ।  
 याज्ञवल्क्यस्य संवादं जनकस्य च भारत॥३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,11 +122,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The highly renowned king Janaka, called Daivarāti, foremost among those skilled in questioning, asked the excellent sage Yājñavalkya a question.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 याज्ञवल्क्यमृषिश्रेष्ठं दैवरातिर्महायशाः ।  
 पप्रच्छ जनको राजा प्रश्नं प्रश्नविदांवरः ॥ ४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,12 +144,20 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+*Janaka said*
+
+How many are the senses, O sage among Brahmins? How many principles called prakṛti are recognized? What is the unmanifest? What is the supreme Brahman? And what lies beyond that?
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 जनक उवाच  
 कतीन्द्रियाणि विप्रर्षे कति प्रकृतयः स्मृताः ।  
 किमव्यक्तं परं ब्रह्म तस्माच्च परतस्तु किम् ॥ ५ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -131,11 +168,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Be pleased, best of Brahmins, to explain creation and dissolution, and also the reckoning of time, to those who seek your favor.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 प्रभवं चाप्ययं चैव कालसङ्ख्यां तथैव च ।  
 वक्तुमर्हसि विप्रेन्द्र त्वदनुग्रहकाङ्क्षिणः ॥ ६ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,11 +189,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+I ask because I do not know. You are a treasury filled with knowledge. I wish to hear all this from you without any uncertainty.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अज्ञानात्परिपृच्छामि त्वं हि ज्ञानमयो निधिः ।  
 तदहं श्रोतुमिच्छामि सर्वमेतदसंशयम् ॥ ७ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,12 +211,20 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+Listen, protector of the earth, to what you ask: the highest knowledge taught by the systems of Yoga and, especially, Sāṃkhya.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 याज्ञवल्क्य उवाच  
 श्रूयतामवनीपाल यदेतदनुपृच्छसि ।  
 योगानां परमं ज्ञानं साङ्ख्यानां च विशेषतः ॥ ८ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,11 +235,18 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+There is nothing of this unknown to you; still, you seek to learn it from me. One who is asked must answer: such is the eternal duty.  
+*Textual note:* Corrected the garbled first word “त” to “न” on contextual grounds.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 न तवाविदितं किञ्चिन्मां तु जिज्ञासते भवान् ।  
 पृष्टेन चापि वक्तव्यमेष धर्मः सनातनः ॥ ९ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,6 +256,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Eight prakṛtis are declared, and sixteen modifications. Of these eight, thinkers on the self say that seven are manifest.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -204,6 +273,7 @@ unicode_script = "devanagari"
 अष्टौ प्रकृतयः प्रोक्ता विकाराश्चापि षोडश ।  
 अथ सप्त तु व्यक्तानि प्राहुरध्यात्म*चिन्तकाः॥१०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,11 +284,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The unmanifest, the great principle, egoity, earth, wind, space, water, and fire as the fifth element—
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अव्यक्तं च महांश्चैव तथाऽहङ्कार एव च ।  
 पृथिवी वायुराकाशमापो ज्योतिश्च पञ्चमम् ॥ ११ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -229,11 +305,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+These are the eight prakṛtis. Now hear from me the modifications: hearing, touch, sight, taste, and smell as the fifth faculty;
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 एताः प्रकृतयस्त्वष्टौ विकारानपि मे शृणु ।  
 श्रोत्रं त्वक्चैव चक्षुश्च जिह्वा घ्राणं च पञ्चमम् ॥ १२ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -243,6 +325,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Sound, tangible contact, visible form, taste, and smell; speech, hands, feet, the organ of excretion, and the generative organ—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -255,6 +342,7 @@ unicode_script = "devanagari"
 शब्दस्पर्शौ च रूपं च रसो गन्धस्तथैव च ।  
 वाक्च हस्तौ च पादौ च पायुर्मेढ्रं तथैव च॥१३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -264,6 +352,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+These are the specific qualities associated with the five great elements, O king, and these faculties of knowledge, together with their respective objects, O ruler of Mithilā.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -276,6 +369,7 @@ unicode_script = "devanagari"
 एते विशेषा राजेन्द्र महाभूतेषु पञ्चसु ।  
 बुद्धीन्द्रियाण्यथैतानि सविशेषाणि मैथिल॥१४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,11 +380,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Those skilled in the inward path speak of the mind as the sixteenth; you yourself and other learned men are well versed in understanding the principles.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 मनः षोडशकं प्राहुरध्यात्मगतिचिन्तकाः ।  
 त्वं चैवान्ये च विद्वांसस्तत्त्वबुद्धिविशारदाः ॥ १५ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -301,11 +401,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+From the unmanifest arises the great self or great principle, O king. The wise call this the first creation, originating from primordial nature.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अव्यक्ताच्च महानात्मा समुत्पद्यति पार्थिव ।  
 प्रथमं सर्गमित्येतदाहुः प्राधानिकं बुधाः ॥ १६ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,11 +422,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+From the great principle arises egoity, O ruler of men. This is called the second creation, associated with intellect.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 महतश्चाप्यहङ्कार उत्पद्यति नराधिप ।  
 द्वितीयं सर्गमित्याहुरेतद्बुद्ध्यात्मकं स्मृतम् ॥ १७ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -331,11 +443,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+From egoity is born the mind, which bears the qualities of the elements. This is called the third creation, arising from egoity.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अहङ्काराच्च सम्भूतं मनो भूतगुणात्मकम् ।  
 तृतीयः सर्ग इत्येष आहङ्कारिक उच्यते ॥ १८ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -345,6 +463,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+From mind emerge the great elements, O king. This is the fourth creation, called mental and connected with thought.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -357,6 +480,7 @@ unicode_script = "devanagari"
 मनसस्तु समुद्भूता महाभूता नराधिप ।  
 चतुर्थं सर्गमित्येतन्मानसं*परिचक्षते॥१९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -367,11 +491,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Sound, touch, visible form, taste, and smell: thinkers on the elements call this the fifth creation, that of the elements and their qualities.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 शब्दः स्पर्शश्च रूपं च रसो गन्धस्तथैव च ।  
 पञ्चमं सर्गमित्याहुर्भौतिकं भूतचिन्तकाः ॥ २० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,11 +512,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Hearing, touch, sight, taste, and smell as the fifth sense: this is called the sixth creation, associated with many forms of perception.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 श्रोत्रं त्वक्चैव चक्षुश्च जिह्वा घ्राणं च पञ्चमम् ।  
 सर्गं तु षष्ठमित्याहुर्बहुचिन्तात्मकं स्मृतम् ॥ २१ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -396,6 +532,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The downward-flowing group of sensory faculties then arises, O king. This is called the seventh creation, pertaining to the senses.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -415,6 +556,7 @@ unicode_script = "devanagari"
 
 अधःस्रोतेन्द्रियग्रामम् इत्यत्र अधःस्रोतः स्रवणं येषां तानी-न्द्रियाणि । उपस्थपायुपादाख्यानि मूत्रस्य पुरीषस्य पादसञ्चरणस्य च अध एव व्यापारदर्शनात् ।
 </details>
+
 </details>
 </details>
 
@@ -425,6 +567,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The upward-flowing and transverse-flowing orders arise as well, O king. This is known as the eighth creation, called the straightforward order.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -444,6 +591,7 @@ unicode_script = "devanagari"
 
 ऊर्ध्वं चाधस्तथा तिर्यगित्यनेन पाणीन्द्रियमुच्यते । हस्ताभ्यां शिरःकण्डूयनस्य पादकण्डूयनस्य पार्श्वकण्डूयनस्य च दर्शनात् ।
 </details>
+
 </details>
 </details>
 
@@ -454,6 +602,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The transverse-flowing and downward-flowing orders arise, O ruler of men. The wise call this the ninth creation, also described as the straightforward order.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -467,6 +620,7 @@ unicode_script = "devanagari"
 
 तिर्यक्स्रोतः अधःस्रोत इत्यनेन वदनेन्द्रियमुच्यते । वदनस्य उभयपार्श्वे अधरोष्ठद्वारा च वदनलालाजलस्य स्रवणदर्शनात् । शिशौ वागिन्द्रिय- व्यापारस्य शब्दोच्चारणस्य पाय्वादिचतुरिन्द्रियव्यापारादपि अनन्तरभावित्वात् । व्युत्क्रमेण कर्मेन्द्रियसृष्टिकथनम् ।
 </details>
+
 </details>
 </details>
 
@@ -477,6 +631,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+These are the nine creations, O king, and the principles, as indicated by scripture, have been enumerated as twenty-four.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -489,6 +648,7 @@ unicode_script = "devanagari"
 एतानि नव सर्गाणि तत्त्वानि च नराधिप*।  
 चतुर्विंशतिरुक्तानि यथाश्रुति निदर्शनात्*॥२५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,11 +659,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Now, great king, hear from me the reckoning of time concerning these principles, just as the great souls have explained it.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अत ऊर्ध्वं महाराज गुणस्यैतस्य तत्त्वतः ।  
 महात्मभिरनुप्रोक्तां कालसङ्ख्यां निबोध मे ॥ २६ ॥
 </details>
+
 </details>
 
 
@@ -519,4 +685,5 @@ unicode_script = "devanagari"
 इति श्रीमहाभारते शतसहस्रिकायां संहितायां वैयासिक्यां  
 शान्तिपर्वणि मोक्षधर्मे द्विचत्वारिंशोत्तरशततमोऽध्यायः ॥१४२॥
 </details>
+
 </details>

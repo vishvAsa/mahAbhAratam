@@ -15,6 +15,7 @@ unicode_script = "devanagari"
 
 याज्ञवल्क्येन जनकम् प्रति सात्विकादितारतम्यनिरूपणम् ॥ 1 ॥ जनकेन याज्ञवल्क्यम् प्रति तत्वकथनप्रार्थना च ॥ 2 ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -26,12 +27,20 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+These three qualities of primordial nature, O best of men, are always inseparable from the whole world.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 याज्ञवल्क्य उवाच  
 एते प्रधानस्य गुणास्त्रयः पुरुषसत्तम ।  
 कृत्स्नस्य चैव जगतस्तिष्ठन्त्यनपगाः सदा ॥ १ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -41,6 +50,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The blessed one, whose form is unmanifest, assumes forms in hundreds, thousands, hundreds of thousands, and countless varieties.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -60,6 +74,7 @@ unicode_script = "devanagari"
 
 कोटिशश्च करोति इत्यत्र एष अव्यक्तरूपो भगवान् नारायणः प्रकृत्या स्वभावेनैव आत्मना आत्मेच्छया आत्मानं करोति अवतारादिरूपेण व्यक्तीकरोतीति । दशधा, दशधा सहस्रधा ड्ग दशसहस्रधा चेत्यावृत्त्या योजना
 </details>
+
 </details>
 </details>
 
@@ -70,6 +85,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Indeed, through nature he makes himself into millions of forms. Here the sattvic condition is said to be the highest and the rajasic condition intermediate.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -82,6 +102,7 @@ unicode_script = "devanagari"
 सात्त्विकस्योत्तमं स्थानं राजसस्येह मध्यमम् ।  
 तामसस्याधमं स्थानं प्राहु*रध्यात्मचिन्तकाः॥३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +112,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those who reflect on the self declare the tamasic condition lowest. Through merit alone one attains the higher state.  
+*Textual note:* Repaired the visibly corrupt words in the second half from the parallel Sanskrit edition.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -103,6 +130,7 @@ unicode_script = "devanagari"
 केवलेनेह पुण्येन गतिमूर्ध्वामवाप्नुयात् ।  
 पुण्यपापेन मानुष्यमधर्मेणाप्यधोगतिम्॥४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +140,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Through a mixture of merit and sin one attains human birth, and through unrighteousness a lower state. Hear truly of the dualities and combinations of these three—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -124,6 +157,7 @@ unicode_script = "devanagari"
 द्वन्द्वमेषां*त्रयाणां तु सन्निपातं च तत्त्वतः ।  
 सत्त्वस्य रजसश्चैव तमसश्च शृणुष्व मे॥५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,6 +167,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Sattva, rajas, and tamas. Rajas is seen associated with sattva, and tamas with rajas;
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -152,6 +191,7 @@ unicode_script = "devanagari"
 
 सत्त्वस्य तु रजो दृष्टम् इत्यत्र सात्त्विकेषु इन्द्रादिषु कदाचित् रागदर्शनात् रजः दृष्टम्(सृष्टम्) अनुमितम्। मानुषेष्वपि कदाचित् क्रोध-दर्शनात् रजसश्च तमः दृष्टम् । तामसेष्वपि कदाचित् तपसो दर्शनात् तमसश्च सत्त्वं दृष्टम् । सत्त्वस्य अव्यक्तम् ईषद्व्यक्तं किञ्चिदित्यर्थः, तमः दृष्टम् । सत्त्वस्येत्युपलक्षणं रजसोऽपि ग्राह्यम् । इन्द्रादिषु कदाचिदसुरावेशेन विष्णु- विरोधदर्शनात् । अतः प्रायशः द्वन्द्वः तमोगुणः सात्त्विकेष्वल्पतरः । राजसे- ष्वल्पः । सत्त्वगुणश्च राजसेष्वल्पः । तामसेष्वल्पतरः । रजोगुणोऽपि तामसे- ष्वल्पः । एवं च एकैकगुणस्य सर्वत्र अत्यल्पविवक्षया द्वन्द्वमित्युक्तम् । वस्तुतः सर्वत्र गुणत्रयसङ्घात एव । अव्यक्तः रजस्तमोभ्यामव्यक्तः । अल्परजस्तमस्क इत्यर्थः । सत्त्वसंयुक्तः प्रचुरसत्त्वसंयुक्तः पुमान् देवलोकमवाप्नुयात् ।
 </details>
+
 </details>
 </details>
 
@@ -162,6 +202,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Likewise sattva with tamas, and the unmanifest with sattva. The unmanifest, joined with sattva, reaches the world of the gods.  
+*Textual note:* Repaired “अध्यक्तः सत्वसंयुक्तो” to “अव्यक्तसत्त्वसंयुक्तो” following the parallel reading.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -174,6 +220,7 @@ unicode_script = "devanagari"
 अव्यक्त*सत्त्वसंयुक्तो देवलोकमवाप्नुयात् ।  
 रजःसत्त्वसमायुक्तो मनुष्येषूपपद्यते॥७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,6 +230,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Joined with rajas and sattva, one enters human existence; joined with rajas and tamas, one is born among animals.  
+*Textual note:* Repaired the corrupt “रवासत्व” and “रसस्तमोभ्यां” from the parallel reading.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -195,6 +248,7 @@ unicode_script = "devanagari"
 रजस्तमोभ्यां संयुक्तस्तिर्यग्योनिषु जायते ।  
 रजस्तामससत्त्वैश्च युक्तो मानुष्यमाप्नुयात्॥८॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +258,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Associated with sattva, rajas, and tamas, one gains human birth. The great souls speak of a state for those freed from merit and sin.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -216,6 +275,7 @@ unicode_script = "devanagari"
 पुण्यपापवियुक्तानां स्थानमाहुर्मनीषिणाम् ।  
 शास्वतं चाव्ययं चैव अक्षरं चाभयं च यत्॥९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -226,6 +286,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+That state is eternal, undecaying, imperishable, immortal, free from blemish, and unchanging; it is the supreme destination of the wise, beyond the senses, without seed, and dispels the darkness of birth and death.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -246,6 +311,7 @@ unicode_script = "devanagari"
 
 ज्ञानिनां सम्भवम्इत्यत्र सम्भवतीति सम्भवः ।
 </details>
+
 </details>
 </details>
 
@@ -256,6 +322,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+You asked me, O king, about the supreme reality abiding in the unmanifest. That one, when abiding in nature, is said to be situated within it.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -268,6 +339,7 @@ unicode_script = "devanagari"
 अव्यक्तस्थं परं यत्तत् पृष्टस्तेऽहं नराधिप ।  
 स एष*प्रकृतिष्ठो हि तस्थुरित्यभिधीयते॥११॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +349,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Nature itself is considered unconscious, O king, but when presided over by that one it brings forth and withdraws creation.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -296,12 +373,14 @@ unicode_script = "devanagari"
 
 अव्यक्तस्थः परश्चैव इत्यत्र अव्यक्तस्थः प्रकृतिस्थो जीवः। परः अप्राकृतः परमात्मा च । अचेतनः अज्ञाननिबिडत्वेन तत्त्वज्ञानाभावाद् अचेतनः । एतेन परमात्मना अधिष्ठितः । अयं जीवः सृजते मुक्तिसाधनानि सृजते । संहरति संसारं संहरति ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-319-12 सचेतनश्चैष मतः प्रकृतिस्थश्च पार्थिवेति ट. ड. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +391,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Janaka said*
+
+These two, O great-minded one, are both without beginning or end, without bodily form, unmoving, and unshaken, one associated with qualities and the other free from qualities.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -333,12 +419,14 @@ unicode_script = "devanagari"
 
 अनादिनिधनौइत्यत्र एतौ परमजीवौ ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-319-13 अप्रकम्प्यौ व्रणाव्रणाविति ट. ड. पाठः । अप्रकम्प्यौ वृषावृषाविति थ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -349,11 +437,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Both are beyond the grasp of the senses, O tiger among sages. Why is one called unconscious, while the other is said to be conscious and to be the knower of the field?
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अग्राह्यावृषिशार्दूल कथमेको ह्यचेतनः ।  
 चेतनावांस्तथा चैकः क्षेत्रज्ञ इति भाषितः ॥ १४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,11 +458,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+For you, best of Brahmins, have fully practiced the teaching of liberation. I wish to hear its doctrine, complete with its divisions, in its true nature.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 त्वं हि विप्रेन्द्र कार्त्स्न्येन मोक्षधर्ममुपाससे ।  
 साकल्यं मोक्षधर्मस्य श्रोतुमिच्छामि तत्त्वतः ॥ १५ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,6 +478,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Explain to me what is beyond the principles, what is isolation, and what it is to exist separately; and tell me about the deities that dwell in the body.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -397,12 +502,14 @@ unicode_script = "devanagari"
 
 अस्तित्वं केवलत्वम् इत्यत्र अस्तित्वम् आस्तिकत्वम् । केवलत्वं मोक्षः । विनाभावं देहोत्क्रमणरूपविनाशम् ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-319-16 अस्तित्वं केवलत्वं चेति झ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -412,6 +519,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Tell me likewise about the place to which an embodied being departs at death, and the destination it reaches in due course.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -429,6 +541,7 @@ unicode_script = "devanagari"
 
 12-319-17 देहिनोऽपि वियुज्यत इति ट. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -439,6 +552,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Explain truly the knowledge of Sāṃkhya and separately that of Yoga, together with the signs of approaching death and the principles concerned, O excellent one. All this is as clear to you as a myrobalan fruit in your palm.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -459,12 +577,14 @@ unicode_script = "devanagari"
 
 अरिष्टानि अनिष्टानि ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-319-18 अनुक्तानि च तत्वेनेति ट. पाठः ॥
 </details>
+
 </details>
 
 
@@ -480,4 +600,5 @@ unicode_script = "devanagari"
 इति श्रीमहाभारते शतसहस्रिकायां संहितायां वैयासिक्यां  
 शान्तिपर्वणि मोक्षधर्मे षट्चत्वारिंशोत्तरशततमोऽध्यायः ॥१४६॥
 </details>
+
 </details>

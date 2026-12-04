@@ -15,6 +15,7 @@ unicode_script = "devanagari"
 
 याज्ञवल्क्येन जनकम् प्रति प्राणिनामुत्क्रमणस्थानविशेषप्रयोज्यफलविशेषकथनम् ॥ 1 ॥ तथा प्राणिनां मरणसूचकदुःशकुनकथनम् ॥ 2 ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -25,6 +26,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+Likewise hear attentively, O king, of the places through which the life-force departs. One departing through the feet is said to reach the realm of Viṣṇu.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -46,6 +54,7 @@ unicode_script = "devanagari"
 
 पद्भ्यामुत्क्रममाणस्येत्यादेरयमर्थः । पद्भ्यां पादतलाभ्याम् उत्क्रम- माणस्य जीवकलाम् ऊर्ध्वं नयतः वैष्णवं स्थानमुच्यते । एतावतः प्रयत्नस्य ध्रुवलोकादिविष्णुस्थानप्राप्तिः फलम् । एवमुपरि शिरोऽग्रभागस्थितब्रह्मनाडी- प्रान्तपर्यन्तं जीवकलां क्रमेणोन्नयतः उक्ताः फलविशेषा ज्ञेयाः । जीवस्य देहादूर्ध्वं गमनं तु ब्रह्मनाडीमुखेनैवेति ज्ञातव्यम् ।
 </details>
+
 </details>
 </details>
 
@@ -56,6 +65,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+One departing through the shanks attains the gods called Vasus, as we have heard; departing through the knees, one reaches the illustrious Sādhyas.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -68,6 +82,7 @@ unicode_script = "devanagari"
 जङ्घाभ्यां तु वसून्*देवानाप्नुयादिति नः श्रुतम् ।  
 जानुभ्यां च महाभागान्*देवान् साध्यानवाप्नुयात्॥२॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -77,6 +92,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Departing through the organ of excretion, one attains the realm of Mitra; through the hips, Earth; and through the thighs, Prajāpati.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -89,6 +109,7 @@ unicode_script = "devanagari"
 पायुनोत्क्रममाणस्तु मैत्रं स्थानमवाप्नुयात् ।  
 पृथिवीं जघनेनाथ ऊरुभ्यां तु*प्रजापतिम्॥३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,11 +120,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Through the sides one reaches the Maruts, through the nostrils the Moon, through the arms Indra, and through the chest Rudra.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 पार्श्वाभ्यां मरुतो देवान्नासाभ्यामिन्दुमेव च ।  
 बाहुभ्यामिन्द्रमित्याहुरुरसा रुद्रमेव च ॥ ४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -113,6 +140,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Through the neck one attains the unsurpassed sage Nara; through the mouth, the Viśvedevas; and through the ears, the directions.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -125,6 +157,7 @@ unicode_script = "devanagari"
 ग्रीवायास्तमृषिश्रेष्ठं नरमाप्नोत्यनुत्तमम् ।  
 विश्वेदेवान् मुखेनाथ*दिशः श्रोत्रेण चाप्नुयात्॥५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,11 +168,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Through the organ of smell one reaches the bearer of fragrance, Wind; through the eyes, the Sun; through the brows the two Aśvins; and through the forehead the Fathers.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 घ्राणेन गन्धवहनं नेत्राभ्यां सूर्यमेव च ।  
 भ्रूभ्यां चैवाश्विनौ देवौ ललाटेन पितॄनथ ॥ ६ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -150,11 +189,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Through the crown of the head one attains the all-pervading Brahmā, first of the gods. These are the places of departure I have described, O lord of Mithilā.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 ब्रह्माणमाप्नोति विभुं मूर्ध्ना देवाग्रजं तथा ।  
 एतान्युत्क्रमणस्थानान्युक्तानि मिथिलेश्वर ॥ ७ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -164,6 +209,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Now I shall explain the ill omens described by the wise, which may indicate the departure of an embodied being within a year.  
+*Textual note:* Corrected the visibly corrupt “अरिगनि” to “अरिष्टानि” (omens); the remaining line follows the supplied text.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -183,12 +234,14 @@ unicode_script = "devanagari"
 
 संवत्सरवियोगस्य इत्यत्र संवत्सरेण वियोगः शरीरवियोगो यस्य तस्य ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-322-8 संवत्सरवियोगस्य सम्भवे नु इति ध. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -198,6 +251,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+A person who can no longer see Arundhatī, though having seen her before, or similarly cannot see Dhruva, the pole star, and sees the full moon or a lamp as divided—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -218,6 +276,7 @@ unicode_script = "devanagari"
 
 खण्डाभासं दक्षिणत इत्यत्र खण्डाभासं मयूरबर्हिः खण्डवदाभासम् । दक्षिणतः दक्षिणाक्षिकोणे ये न पश्यन्तीति सम्बन्धः ।
 </details>
+
 </details>
 </details>
 
@@ -228,6 +287,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Such a one, seeing a broken appearance on the right, is said to have a year to live. Those who cannot see their own reflection in another person's eyes, O king—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -245,6 +309,7 @@ unicode_script = "devanagari"
 
 12-322-10 खण्डभागं दक्षिणत इति थ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +319,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Their own form appearing there as a shadow—are likewise said to have a year to live. Unusual brilliance or excessive acuity, or lack of awareness and absence of brightness—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -266,6 +336,7 @@ unicode_script = "devanagari"
 अतिद्युतिरतिप्रज्ञा अप्रज्ञा चाद्युतिस्तथा ।  
 प्रकृतेर्विक्रियापत्तिः*षण्मासान्मृत्युलक्षणम्॥११॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -275,6 +346,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Such disturbances of one's natural condition are said to portend death within six months. One who treats deities with contempt and quarrels with Brahmins—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -287,6 +363,7 @@ unicode_script = "devanagari"
 दैवतान्यवजानाति ब्राह्मणैश्च विरुद्ध्यते ।  
 कृष्णश्यावच्छविच्छायः षण्मासान्मृत्युलक्षणम्*॥१२॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +373,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+And whose complexion or shadow turns dark and dusky—is said to display a sign of death within six months. One who sees the moon as a damaged wheel with a hole—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -313,6 +395,7 @@ unicode_script = "devanagari"
 
 12-322-13 छिद्रं छिद्रवन्तम् ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,6 +405,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Or likewise sees the thousand-rayed sun that way, is said to die within seven nights. A person who smells the odor of a corpse is also said to die within seven nights.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -339,6 +427,7 @@ unicode_script = "devanagari"
 
 12-322-14 सुरभिद्रव्ये शवगन्धग्रह इत्यर्थः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -348,6 +437,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Drooping ears or nose, and loss of the normal appearance of the teeth and eyes—  
+*Textual note:* Removed a mechanically repeated half-line in the supplied transcript.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -360,6 +455,7 @@ unicode_script = "devanagari"
 कर्णनासावनमनं दन्तदृष्टिविरागिता ।  
 सञ्ज्ञालोपो*निरूष्मत्वं सद्योमृत्युनिदर्शनम्॥१५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,6 +465,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Loss of consciousness and disappearance of bodily warmth are signs of immediate death. So too, O king, if the left eye suddenly begins to discharge fluid,
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -381,6 +482,7 @@ unicode_script = "devanagari"
 अकस्माच्च स्रवेद् यस्य वाममक्षि नराधिप ।  
 मूर्धतश्चोत्पतेद् धूमः सद्योमृत्युनिदर्शनम्॥१६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -390,6 +492,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Or smoke seems to rise from the top of the head, this is called a sign of immediate death. A self-controlled person, knowing these omens,
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -402,6 +509,7 @@ unicode_script = "devanagari"
 एतावन्ति त्वरिष्टानि विदित्वा मानवोऽऽत्मवान् ।  
 निशि चाहनि चात्मानं योजयेत्*परमात्मनि॥१७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +519,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Should unite the self with the supreme Self by night and by day, awaiting the time that is naturally appointed.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -430,6 +543,7 @@ unicode_script = "devanagari"
 
 यद्यस्य नेष्टम् इत्यत्र यदि अस्य योगिनः मरणम् इष्टं न तदा इमां ध्यानक्रियां स्थातुमिच्छेत् निरन्तरध्यानेन तुष्टः परमात्मा मरणं परिहृत्य योगायुष्यं दिशेदित्यर्थः ।
 </details>
+
 </details>
 </details>
 
@@ -440,6 +554,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+But if death is unwelcome and one wishes to continue living, one should perform this practice: with concentration, hold all smells and tastes in awareness.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -452,6 +571,7 @@ unicode_script = "devanagari"
 सर्वगन्धान् रसांश्चैव धारयेत समाहितः*।  
 तथा हि मृत्युं जयति तत्परेणान्तरात्मना॥१९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -462,6 +582,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+An additional transmitted line speaks of overcoming death with the inner self devoted to that supreme being. Knowing the Sāṃkhya discipline of concentration, O foremost of men, one may conquer death through Yoga, with the inner self fixed upon that supreme reality.  
+*Textual note:* The supplementary line on overcoming death has been retained and translated.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -475,6 +601,7 @@ unicode_script = "devanagari"
 ससाङ्ख्यधारणं चैव विदित्वा मनुजर्षभ*।  
 जयेच्च मृत्युं योगेन तत्परेणान्तरात्मना॥२०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,11 +612,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+One then goes to the entire imperishable, unborn, auspicious, undecaying, eternal and unmoving abode, difficult for those without self-mastery to attain.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 गच्छेत्प्राप्याक्षयं कृत्स्नमजन्म शिवमव्ययम् ।  
 शाश्वतं स्थानमचलं दुष्प्रापमकृतात्मभिः ॥ २१ ॥
 </details>
+
 </details>
 
 
@@ -505,4 +638,5 @@ unicode_script = "devanagari"
 इति श्रीमहाभारते शतसहस्रिकायां संहितायां वैयासिक्यां  
 शान्तिपर्वणि मोक्षधर्मे एकोनपञ्चाशोत्तरशततमोऽध्यायः ॥१४९॥
 </details>
+
 </details>

@@ -15,6 +15,7 @@ unicode_script = "devanagari"
 
 भीष्मेण युधिष्ठिरम् प्रति जनकयाज्ञवल्क्यसंवादानुवादः ॥ 1 ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -26,12 +27,20 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+You asked me, O king, about that supreme reality abiding in the unmanifest. Listen attentively to this most secret question.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 याज्ञवल्क्य उवाच  
 अव्यक्तस्थं परं यत्तत्पृष्टस्तेऽहं नराधिप ।  
 परं गुह्यमिमं प्रश्नं शृणुष्वावहितो नृप ॥ १ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -41,6 +50,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Following the method of the ancient seers and conducting myself with humility, I obtained the Yajus formulas from the Sun, O lord of Mithilā.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -52,6 +66,7 @@ unicode_script = "devanagari"
 
 12-323-2 चरतावनतेन हेति झ. ध. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -61,6 +76,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Through great austerities I worshiped the blazing god, and the mighty Sun, pleased with me, then spoke to me, O sinless one.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -78,6 +98,7 @@ unicode_script = "devanagari"
 
 12-323-3 देवः सविता तोषितो मयेति ध. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,6 +108,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'Choose a boon, O Brahmin sage, even one very difficult to attain. Pleased with you, I shall give you what you wish, for my favor is hard to obtain.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -99,6 +125,7 @@ unicode_script = "devanagari"
 वरं वृणीष्व विप्रर्षे यदिष्टं ते सुदुर्लभम् ।  
 तत्ते दास्यामि प्रीतात्मा मत्प्रसादो हि दुर्लभः॥४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +135,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Bowing my head, I said to the foremost of shining beings, 'I wish quickly to know those Yajus formulas that have not previously been employed.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -121,6 +153,7 @@ unicode_script = "devanagari"
 
 यजूंषि नोपयुक्तानि इत्यत्र पूर्वमन्यैः (स्व)सर्वकार्येषु उपयुक्तानि न भवन्तीति नोपयुक्तानि । अयातयामानीत्यर्थः ।
 </details>
+
 </details>
 </details>
 
@@ -132,11 +165,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Then the blessed lord said to me, 'I shall bestow them upon you, O twice-born one. Sarasvatī, in the form of speech, will enter your body.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 ततो मां भगवानाह वितरिष्यामि ते द्विज ।  
 सरस्वतीह वाग्भूता शरीरं ते प्रवेक्ष्यति ॥ ६ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +185,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The blessed lord then told me to open my mouth. I opened it, and Sarasvatī entered me.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -157,6 +201,7 @@ unicode_script = "devanagari"
 
 12-323-7 मेऽऽस्यं ममास्यम् । सन्धिरार्षः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -166,6 +211,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+As I was being consumed by heat, O sinless one, I plunged into water, because I did not understand and could not endure the greatness of the illustrious Sun.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -186,6 +236,7 @@ unicode_script = "devanagari"
 
 12-323-8 मातुलस्य महात्मन इति ट. ड. ध. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -195,6 +246,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The blessed Sun then addressed me while I was burning: 'Endure the burning for a short while; afterward it will become cool.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -206,6 +262,7 @@ unicode_script = "devanagari"
 
 12-323-9 प्रतिष्ठास्यति ते वेद इति झ. ध. पाठः । शीतीभविष्यति त्वद्देह इति शेषः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,6 +272,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Seeing that I had cooled, the blessed Sun said, 'The Veda, with its supplementary texts and later portions, will become manifest to you, O Brahmin.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -232,6 +294,7 @@ unicode_script = "devanagari"
 
 12-323-10 परशाखीयं स्वशाखायामपेक्षावशात् पठ्यते तत्खिलमित्युच्यते । सोत्तरः सोपनिषत्कः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -241,6 +304,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'You will also compose the entire Śatapatha, O best of Brahmins; and at its end your understanding will turn toward freedom from rebirth.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -258,6 +326,7 @@ unicode_script = "devanagari"
 
 12-323-11 अपुनर्भावे मोक्षे ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,11 +337,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'You will obtain that state desired by Sāṃkhya and Yoga.' Having spoken thus, the blessed Sun proceeded to set.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 प्राप्स्यसे च यदिष्टं तत्साङ्ख्ययोगेप्सितं पदम् ।  
 एतावदुक्त्वा भगवानस्तमेवाभ्यवर्तत ॥ १२ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -283,11 +358,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+After hearing those words, and after the radiant god had departed, I returned home, rejoicing, and contemplated Sarasvatī.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 ततोऽनुव्याहृतं श्रुत्वा गते देवे विभावसौ ।  
 गृहमागत्य संहृष्टोऽचिन्तयं वै सरस्वतीम् ॥ १३ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,11 +379,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Then the most auspicious goddess Sarasvatī began to manifest within me, adorned with vowels and consonants, beginning with the syllable Oṃ.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 ततः प्रवृत्ताऽतिशुभा स्वरव्यञ्जनभूषिता ।  
 ओङ्कारमादितः कृत्वा मम देवी सरस्वती ॥ १४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +399,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+I then offered the proper oblation to Sarasvatī according to rule, sat down with my whole effort devoted to her, and remained intent upon her.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -324,6 +416,7 @@ unicode_script = "devanagari"
 ततोऽहमर्घ्यं विधिवत् सरस्वत्यै न्यवेदयम्*।  
 तपतां च वरिष्ठाय निषण्णस्तत्परायणः॥१५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -333,6 +426,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thereafter, with supreme joy, I composed the whole Śatapatha, along with its secret teachings, summary, and supplements.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -344,6 +442,7 @@ unicode_script = "devanagari"
 
 12-323-16 चक्रे कर्मकर्तरि प्रयोगः । स्वयमेवाविरभूदित्यर्थः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,6 +452,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+I taught it to a hundred excellent disciples, in a manner displeasing to my great maternal uncle and his disciples.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -366,12 +470,14 @@ unicode_script = "devanagari"
 
 विप्रियार्थं सशिष्यस्य इत्यत्र विप्रियार्थं विशेषेण प्रियार्थम् ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-323-17 मातुलस्य वैशम्पायनस्य ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -381,6 +487,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Then, with my disciples, I distributed the sacrificial duties of your noble father's sacrifice, O great king, as the Sun spreads its rays.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -393,6 +504,7 @@ unicode_script = "devanagari"
 ततः सशिष्येण मया सूर्येणेव गभस्तिभिः ।  
 व्याप्तो यज्ञो महाराज पितुस्तव महात्मनः॥१८॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -402,6 +514,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+In a dispute with my maternal uncle over the payment owed for my Vedic instruction, I received one half of the wealth while Devala looked on.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -421,12 +538,14 @@ unicode_script = "devanagari"
 
 विमर्दे जनसम्मर्दे ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-323-19 ततोर्घ्यं कृतवानहमिति ट. ड. थ. पाठः । देवलस्य मातुलपक्षीयस्य मिषतः पश्यतः पुरस्तात् । अर्थे अर्थनिमित्तं मातुलादिभिः सह विमर्दे सति समं विभज्य ग्राह्यमिति निर्बन्धे सति देवलसम्मत्याहं दक्षिणाया अर्धं हृतवान् स्वीकृतवानित्यर्थः । दक्षिणायार्थे इति सन्धिरार्षः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -437,11 +556,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Thereupon Sumantu, Paila, Jaimini, your father, and other sages all approved my action.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 सुमन्तुनाऽथ पैलेन तथा जैमिनिना च वै ।  
 पित्रा ते मुनिभिश्चैव ततोऽहमनुमानितः ॥ २० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -451,6 +576,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Fifteen branches of the Yajus were obtained by me from the Sun, O sinless one; and the Purāṇa was also received and established by Romaharṣaṇa.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -463,6 +593,7 @@ unicode_script = "devanagari"
 दश पञ्च च प्राप्तानि यजूंष्यर्कान्मयानघ ।  
 तथैव लोमहर्षाच्च पुराणमवधारितम्॥२१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -473,11 +604,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Keeping this seed of knowledge and the goddess Sarasvatī before me, and through the Sun's power, I set about the work, O king.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 बीजमेतत्पुरस्कृत्य देवीं चैव सरस्वतीम् ।  
 सूर्यस्य चानुभावेन प्रवृत्तोऽहं नराधिप ॥ २२ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +624,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+I undertook to make this Śatapatha manifest and brought into being what had not existed before, setting it forth along the path that I had intended.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -504,6 +646,7 @@ unicode_script = "devanagari"
 
 12-323-23 कर्तुं प्रकटीकर्तुम् ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,11 +657,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+I communicated the whole teaching, together with its summaries, to all my disciples. All my pure disciples departed in great delight.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 शिष्याणामखिलं कृत्स्नमनुज्ञातं ससङ्ग्रहम् ।  
 सर्वे च शिष्याः शुचयो गताः परमहर्षिताः ॥ २४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -528,6 +677,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+These fifteen branches of knowledge were shown by the Sun. Having established them as I wished, I next reflected upon what remained to be known.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -540,6 +694,7 @@ unicode_script = "devanagari"
 शाखाः पञ्चदशेमास्तु विद्या*भास्करदर्शिताः ।  
 प्रतिष्ठाप्य यथाकामं वेद्यं तदनुचिन्तयम्॥२५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -549,6 +704,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'What here is the immortal essence connected with Brahman? What is the highest thing to be known?' While I was thinking thus, a Gandharva came and questioned me.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -566,6 +726,7 @@ unicode_script = "devanagari"
 
 12-323-26 ब्रह्मण्यं ब्राह्मणजातेर्हितम् ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +736,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+That Gandharva was Viśvāvasu, O king, skilled in Vedānta knowledge. He then put to me twenty-four questions about the Veda.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -588,6 +754,7 @@ unicode_script = "devanagari"
 चतुर्विंशतिकान् प्रश्नान् पृष्ट्वा*वेदस्य*पार्थिव॥  
 पञ्चविंशतिमं प्रश्नं पप्रच्छान्वीक्षिकीं तथा॥२७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -597,6 +764,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+His twenty-fifth question concerned the science of inquiry. An additional transmitted line also names Mitra and Varuṇa, O tiger among men.  
+*Textual note:* The additional line mentioning Mitra and Varuṇa appears enclosed as a supplementary passage in the supplied text.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -608,6 +781,7 @@ unicode_script = "devanagari"
 
 12-323-28 विश्वाविश्वं तथाश्वाश्वं मित्रं वरुणमेव चेति झ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +791,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+He asked about knowledge and the knowable, the knower and the unknowing; about the one who burns and the one who does not, about the sun and what surpasses the sun, and about knowledge and ignorance.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -635,6 +814,7 @@ unicode_script = "devanagari"
 
 12-323-29 सूर्यातिसूर्यमिति चेति ट. थ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -644,6 +824,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+He asked also, O king, about the knowable and the unknowable, the moving and the unmoving, the undecaying, the imperishable, and what confers security. This was his excellent question.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -656,6 +841,7 @@ unicode_script = "devanagari"
 वेद्यावेद्यं तथा राजन्नचलं चलमेव च ।  
 अपूर्वमक्षयं क्षय्यमेतत् प्रश्नमनुत्तमम्॥२९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -665,6 +851,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thus I was addressed, O great king, by the foremost of Gandharvas, who put a meaningful, excellent question in due order.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -677,6 +868,7 @@ unicode_script = "devanagari"
 अथोक्तश्च मया राजन्*राजा गन्धर्वसत्तमः ।  
 पृष्टवाननुपूर्वेण प्रश्नमुत्तममर्थवत्*॥३०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,6 +878,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+I said, 'Remain here a little while, while I reflect upon it.' Saying 'So be it,' the Gandharva stood silently.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -698,6 +895,7 @@ unicode_script = "devanagari"
 मुहूर्तं मृष्यतां तावद् यावदेनं विचिन्तये ।  
 बाढमित्येव कृत्वा*स तूष्णीं गन्धर्व आस्थितः॥३१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -707,6 +905,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thereupon I again contemplated the goddess Sarasvatī, and the answer to his question was drawn out by my mind as clarified butter is drawn from curds.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -719,6 +922,7 @@ unicode_script = "devanagari"
 ततोऽन्वचिन्तयमहं भूयो देवीं सरस्वतीम् ।  
 मनसा स च मे प्रश्नो दध्नो घृतमिवोद्धृतम्॥३२॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -729,11 +933,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+I churned over the Upaniṣadic teaching and its supplementary matters in my mind, O king, while discerning the supreme discipline of investigation.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 तत्रोपनिषदं चैव परिशेषं च पार्थिव ।  
 मथ्नामि मनसा तात दृष्ट्वा चान्वीक्षिकीं पराम् ॥ ३४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -743,6 +953,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This, O tiger among kings, is the fourth science, concerned with the ultimate destination. I have explained it to you on the basis of the twenty-fifth principle.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -755,6 +970,7 @@ unicode_script = "devanagari"
 चतुर्थी राजशार्दूल विद्यैषा साम्परायिकी ।  
 उदीरिता मया तुभ्यं पञ्चविंशेऽधि धिष्ठिता॥३४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,11 +981,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+I then addressed the Gandharva king Viśvāvasu: 'Listen to the answer to the question that you have asked me here.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अथोक्तस्तु मया राजन्राजा विश्वावसुस्तदा ।  
 श्रूयतां यद्भवानस्मान्प्रश्नं सम्पृष्टवानिह ॥ ३६ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,6 +1001,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'As for the terms “all” and “not-all” about which you inquire, lord of Gandharvas, the “all” should be understood as unmanifest nature, which encompasses what has been, what is, and what will be.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -790,6 +1017,7 @@ unicode_script = "devanagari"
 
 12-323-37 विश्वमव्यक्तमित्युक्तमविश्वो निष्कलस्तथेति ट. ड. थ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -799,6 +1027,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'Because it produces the qualities, it has the three qualities; the one distinct from that all is partless. Thus one recognizes the pair called “all” and “not-all.”'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -818,12 +1051,14 @@ unicode_script = "devanagari"
 
 विश्वोऽस्ति वेति मिथुनम् इत्यत्र असङ्गत्वात् अस्ति वेति अविश्वस्तमुच्यते ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-323-38 अश्वश्चाश्वा च मिथुनमिति झ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -833,6 +1068,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'The unmanifest is called prakṛti, and the qualityless one puruṣa. In the same way, Mitra denotes puruṣa and Varuṇa denotes prakṛti.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -845,6 +1085,7 @@ unicode_script = "devanagari"
 अव्यक्तं प्रकृतिं प्राहुः पुरुषेति च निर्गुणम्*।  
 तथैव मित्रं पुरुषं वरुणं प्रकृतिं तथा॥३८॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -854,6 +1095,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'Nature is called knowledge in one usage and puruṣa the knowable; the unmanifest is called unknowing, and the knowing one is termed partless.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -873,12 +1119,14 @@ unicode_script = "devanagari"
 
 अज्ञश्च ज्ञश्च पुरुष इत्यत्र अज्ञां प्रकृतिम् अज्ञयतीति पुरुषोऽपि अज्ञ इत्युच्यते । यद्यपि सर्वत्र प्रकृतिपुरुषयोरेव प्रश्नः तथापि विश्वात्मिका प्रकृतिः । विश्वभिन्नः पुरुषः । अविद्यात्मिका प्रकृतिः । विद्यारूपः पुरुष इत्यादिना, गुण- विशेषप्रदर्शनाय पुनः पुनः प्रश्नः ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-323-40 अज्ञश्च ज्ञश्च पुरुषस्तस्मान्निष्कल इति ध. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -888,6 +1136,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'You asked who is called the one who burns and who the one who does not. Nature is the burning one, and the partless puruṣa is the one who does not burn.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -900,6 +1153,7 @@ unicode_script = "devanagari"
 कस्तपा अतपाः प्रोक्तः कोऽसौ पुरुष उच्यते ।  
 तपाः प्रकृतिरित्याहुरतपा निष्कलः स्मृतः॥४०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,11 +1164,18 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'The unmanifest is called the sun, and the partless one that surpasses the sun. The unmanifest is termed ignorance, and puruṣa is termed knowledge.'  
+*Textual note:* The source encloses both lines as a supplementary transmitted passage; they are retained and translated.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 'सूर्यमव्यक्तमित्युक्तमतिसूर्यस्तु निष्कलः ।  
 अविद्या प्रोक्तमव्यक्तं विद्या पुरुष उच्यते ॥' ॥ ४२ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -925,11 +1186,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Similarly, the unmanifest is called the unknowable, and puruṣa the knowable. Now hear also what you asked about the moving and the unmoving.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 तथैवावेद्यमव्यक्तं वेद्यः पुरुष उच्यते ।  
 चलाचलमिति प्रोक्तं त्वया तदपि मे शृणु ॥ ४३ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -940,11 +1207,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Nature is described as moving because it causes projection and creation; puruṣa is remembered as unmoving, not being the agent of such projection and creation.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 चलां तु प्रकृतिं प्राहुः कारणं क्षेपसर्गयोः ।  
 अक्षेपसर्गयोः कर्ता निश्चलः पुरुषः स्मृतः ॥ ४४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -954,10 +1227,16 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Both are unborn, both stable, and both are imperishable.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अज्ञावुभौ ध्रुवौ चैव अक्षयौ चाप्युभावपि || ॥ ४५ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -968,6 +1247,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'Those who determine the inward path say that both are birthless and eternal. Nature is called the undecaying, since it perpetually generates; puruṣa is called imperishable because it undergoes no destruction.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -984,6 +1268,7 @@ unicode_script = "devanagari"
 अक्षयत्वात्*प्रजनने अजमत्राहुरव्ययम् ।  
 अक्षयं*पुरुषं प्राहुः क्षयो ह्यस्य न विद्यते॥४४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -994,11 +1279,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Because its qualities perish and because it acts, the wise describe nature in this way. This is the fourth science of inquiry concerning the final destination.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 गुणक्षयत्वात्प्रकृतिः कर्तृत्वादक्षयं बुधाः ।  
 एषा तेऽन्वीक्षिकी विद्या चतुर्थी साम्परायिकी ॥ ४७ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1008,6 +1299,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Making this knowledge one’s wealth, and applying it in the performance of one’s continuing duty, one finds that all the Vedas are directed toward a single goal, O Viśvāvasu.  
+*Textual note:* Adopted the variant “विद्यामेतां धनं कृत्वा” from the supplied apparatus in place of “विद्योपेतं धनं कृत्वा”.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1019,6 +1316,7 @@ unicode_script = "devanagari"
 
 12-323-48 विद्योपेतं धनं कृत्वेति ट. थ. पाठः । विद्योपेतं मनः कृत्वेति ड. पाठः । विद्यामेतां धनं कृत्वेति ध. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1029,11 +1327,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'In that from which beings arise, in which they are born and die, and from which they pass away, lies what the Vedas intend: those who do not know that knowable reality, O foremost of Gandharvas—'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 जायन्ते च म्रियन्ते च यस्मिन्नेते यतश्च्युताः ।  
 वेदार्थं ये न जानन्ति वेद्यं गन्धर्वसत्तम ॥ ४९ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1044,11 +1348,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Even if they study the five Vedas with all their limbs and subsidiary disciplines, if they do not know what the Vedas make known, they are mere carriers of the burden of the Vedas.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 साङ्गोपाङ्गानपि यदि पञ्च वेदानधीयते ।  
 वेदवेद्यं न जानीते वेदभारवहो हि सः ॥ ५० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1058,6 +1368,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'If one seeking clarified butter were to churn the milk of a she-ass, O foremost of Gandharvas, one would find filth there, not cream and certainly not ghee.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1070,6 +1385,7 @@ unicode_script = "devanagari"
 यो घृतार्थी खरीक्षीरं मथेद् गन्धर्वसत्तम ।  
 विष्ठां तत्रानुपश्येत न मण्डं*नापि वा घृतम्॥४९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,6 +1395,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'Similarly, the person versed in the Vedas who does not distinguish what is to be known from what is not to be known, being of bewildered mind, is called merely a carrier of the Vedas' burden.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1091,6 +1412,7 @@ unicode_script = "devanagari"
 तथा वेद्यमवेद्यं च वेदविद्यो न विन्दति ।  
 स केवलं मूढमतिर्ज्ञान*भारवहः स्मृतः॥५०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1101,11 +1423,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Those two principles must always be discerned with an inward mind devoted to the supreme, so that birth and death may not come upon one repeatedly.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 द्रष्टव्यौ नित्यमेवैतौ तत्परेणान्तरात्मना ।  
 यथाऽस्य जन्मनिधने न भवेतां पुनः पुनः ॥ ५३ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1116,11 +1444,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Considering the ceaseless cycle of birth and death, and having reflected on this Vedic triad, one should abandon the perishable here and take refuge in the imperishable dharma.'
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अजस्रं जन्मनिधनं चिन्तयित्वा त्रयीमिमाम् ।  
 परित्यज्य क्षयमिह अक्षयं धर्ममास्थितः ॥ ५४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1130,6 +1464,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'When one perceives it thoroughly day after day, O descendant of Kaśyapa, one becomes isolated and sees the twenty-sixth principle.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1142,6 +1481,7 @@ unicode_script = "devanagari"
 यदा तु पश्यतेऽत्यन्तमहन्यहनि काश्यप ।  
 तदा स केवलीभूतः षड्विंशमनुपश्यति॥५३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1151,6 +1491,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+'The eternal manifest principle is one thing, and the twenty-fifth another. The good perceive the one abiding in them and recognize it as one.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1168,6 +1513,7 @@ unicode_script = "devanagari"
 
 12-323-56 तस्माद्द्वावनुपश्येतेति ध. पाठः । तस्य द्वावनुपश्येतामिति झ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1177,6 +1523,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore those who seek the supreme—followers of Yoga and Sāṃkhya—do not rest content with the imperishable twenty-fifth principle, because they fear birth and death.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1189,6 +1540,7 @@ unicode_script = "devanagari"
 तेनैतन्नाभिजानन्ति*पञ्चविंशकमच्युतम् ।  
 जन्ममृत्युभयाद्योगाः साङ्ख्याश्च परमैषिणः*॥५५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1199,6 +1551,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Viśvāvasu said*
+
+That twenty-fifth principle of which you have spoken, O best of Brahmins, I do not fully understand in that way. Please explain it.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1220,6 +1579,7 @@ unicode_script = "devanagari"
 
 अन्यश्च शाश्वतोऽव्यक्तः तथाऽन्यः पञ्चविंशक इत्यत्र प्राग्व- सिष्ठेन पञ्चविंशः हरिरेवेति बहुधा प्रपञ्चितम् । इदानीं ‘षड्विंशमनुपश्यन्ति’ इत्यत्र षड्विंशस्यैव ज्ञेयत्वं याज्ञवल्क्येनोच्यते । अतः पूर्वोत्तरविरोध इत्याशङ्क्याह । महदादिचतुर्विंशतितत्त्वेषु जीवानामन्तर्भावे पञ्चविंशो हरिरेव । जडजीवौ विभज्य कथने चतुर्विंशं जडम्, पञ्चविंशो जीवः, षड्विंशो नारायण, इति विवक्षाभेदेन पञ्चविंशो जीवोऽपि भवति । अतः षड्विंशमनुपश्यतीत्युक्तमिति याज्ञवल्क्यः स्वाभिप्रायमुद्घाटयति । शाश्वतः अव्यक्तः प्रकृत्याख्यप्रधानतत्त्वम्, अन्यः हरेरन्यः । तथा पञ्चविंशको जीवोऽपि हरेरन्योऽस्ति । तस्मात् जड- जीवविवेके जीवः एव पञ्चविंशः । जडाभिमानित्वाज्जीवानां जडेष्वेवान्तर्भावे हरिरेव पञ्चविंशः इति द्वौ पञ्चविंशौ पश्यन्ति । तं षड्विंशम् एकमित्येव पश्यन्ति । तस्मिन् द्वेधाभावो नास्तीति भावः । तेन कारणेन पञ्चविंशकम् अच्युतम् अच्युतमेव नाभिजानन्ति, किन्तु विवक्षाभेदाद् द्वावपि मुख्यामुख्य- तया पञ्चविंशौ जानन्तीति योजना । यदेतत्पञ्चविंशं परमात्मस्वरूपं तत् यथा पञ्चविंशश्च भवति न तथा जीवस्य पञ्चविंशत्वे तथा न पञ्चविंशं न । किन्तु षड्विंशमेवेति त्वया प्रोक्तम् । तत् भवान् अथापि वक्तुमर्हति । जीवस्य पञ्चविंशत्त्वे कीदृश इति वक्तुमर्हतीति भावः ।
 </details>
+
 </details>
 </details>
 
@@ -1230,6 +1590,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+I have previously heard these teachings from Jaigīṣavya, Asita, Devala, the Brahmin sage Parāśara, and the wise Vārṣagaṇya;
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1242,6 +1607,7 @@ unicode_script = "devanagari"
 जैगीषव्यस्यासितस्य देवलस्य च मे श्रुतम् ।  
 पराशरस्य विप्रर्षेर्वार्षगण्यस्य धीमतः॥५७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1251,6 +1617,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+From the mendicant Pañcaśikha, Kapila, Śuka, Gautama, Aṣṭiṣeṇa, and the great-souled Garga;
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1263,6 +1634,7 @@ unicode_script = "devanagari"
 भिक्षोः*पञ्चशिखस्याथ कपिलस्य शुकस्य च ।  
 गौतमस्यार्ष्टिषेणस्य गर्गस्य च महात्मनः॥५८॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1273,11 +1645,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+From Nārada, Asuri, the wise Pulastya, Sanatkumāra, and the great-souled Śukra;
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 नारदस्यासुरेश्चैव पुलस्त्यस्य च धीमतः ।  
 सनत्कुमारस्य ततः शुक्रस्य च महात्मनः ॥ ६१ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1288,11 +1666,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+And earlier from Kaśyapa, my father, and afterward from Rudra and the wise Viśvarūpa.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 कश्यपस्य पितुश्चैव पूर्वमेव मया श्रुतम् ।  
 तदनन्तरं च रुद्रस्य विश्वरूपस्य धीमतः ॥ ६२ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1302,6 +1686,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+I have obtained all this knowledge from gods, Fathers, and Daityas, each in turn, and they speak of that which is always to be known.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1314,6 +1703,7 @@ unicode_script = "devanagari"
 दैवतेभ्यः पितृभ्यश्च दैत्येभ्यश्च*ततस्ततः ।  
 प्राप्तमेतन्मया कृत्स्नं वेद्यं नित्यं वदन्त्युत*॥६१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1324,11 +1714,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore I wish to hear it through your understanding, O Brahmin, for you are foremost in the scriptures, eloquent, and exceedingly intelligent.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 तस्मात्तद्वै भवद्बुद्ध्या श्रोतुमिच्छामि ब्राह्मण ।  
 भवान्प्रबर्हः शास्त्राणां प्रगल्भश्चातिबुद्धिमान् ॥ ६४ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1338,6 +1734,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Nothing is unknown to you; you are regarded as a treasury of learning. You are celebrated, O Brahmin, in the worlds of the gods and of the Fathers.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1350,6 +1751,7 @@ unicode_script = "devanagari"
 न तवाविदितं किञ्चिद् भवान् श्रुतिनिधिः स्मृतः ।  
 कथ्यते देवलोके च पितृलोके च ब्राह्मण॥६३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1359,6 +1761,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The great seers who have gone to Brahmā's world speak of you; the Sun, the constant lord of those who burn, is also said to have been your teacher.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1371,6 +1778,7 @@ unicode_script = "devanagari"
 ब्रह्मलोकगताश्चैव कथयन्ति महर्षयः*।  
 पतिश्च तपतां शश्वदादित्यस्तव भाषते*॥६४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1380,6 +1788,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+You, O Brahmin Yājñavalkya, have obtained Sāṃkhya knowledge in its entirety, and likewise the teaching of Yoga in particular.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1392,6 +1805,7 @@ unicode_script = "devanagari"
 साङ्ख्यज्ञानं त्वया ब्रह्मन्नवाप्तं*कृत्स्नमेव च ।  
 तथैव योगज्ञानं च याज्ञवल्क्य विशेषतः॥६५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1402,11 +1816,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+You are awakened beyond doubt and know the moving and unmoving worlds. I wish to hear that knowledge in its clarified essence, as one desires ghee from cream.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 निःसन्दिग्धं प्रबुद्धस्त्वं बुध्यमानश्चराचरम् ।  
 श्रोतुमिच्छामि तज्ज्ञानं घृतं मण्डमयं यथा ॥ ६८ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1417,6 +1837,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+I regard you as possessing complete understanding, O foremost of Gandharvas. You are questioning me further, O king; therefore hear it as I have received it.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1436,6 +1863,7 @@ unicode_script = "devanagari"
 
 12-323-69 कृत्स्नहारिणमेव त्वामिति ट. ड. थ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1445,6 +1873,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The twenty-fifth principle, being conscious, knows nature; but nature does not know the twenty-fifth, O Gandharva.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1464,12 +1897,14 @@ unicode_script = "devanagari"
 
 प्रकृतिः पञ्चविंशकम् इत्यत्र पञ्चविंशकं जीवम् ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-323-70 अबुध्यमानः प्रकृतिमिति ड. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1479,6 +1914,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Because of this lack of awareness, the knowers of the principles of Sāṃkhya and Yoga call nature the primordial principle, as scripture teaches.  
+*Textual note:* Adopted “अप्रति-बोधेन” (lack of consciousness) for the text’s “प्रतिबोधेन” according to the parallel recension; this agrees with the preceding distinction.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1491,6 +1932,7 @@ unicode_script = "devanagari"
 अनेनाप्रतिबोधेन प्रधानं प्रवदन्ति तम् ।  
 साङ्ख्ययोगाश्च तत्त्वज्ञा यथाश्रुतिनिदर्शनात्*॥६९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1500,6 +1942,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Another, who sees, beholds both what sees and what does not see: the twenty-sixth sees the twenty-fifth and the twenty-fourth, O sinless one.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1520,6 +1967,7 @@ unicode_script = "devanagari"
 
 पश्यंस्तथैव चापश्यन् इत्यत्र अन्यः जीवाख्यः पञ्चविंशकः, पश्यन् देहगेहादिकं, परमात्मानमपश्यंश्च पश्यति । षड्विंशस्तु पञ्चविंशं जीवं, चतुर्विंशं जडं च पश्यति । पश्यन् जीवं यः परमात्मा एनं जीवं पश्यति । तं पश्यन्तं अयं पञ्चविंशो न पश्यति ।
 </details>
+
 </details>
 </details>
 
@@ -1530,6 +1978,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The twenty-fifth, though seeing, fails to perceive the one who sees it; it thinks, 'There is none higher than myself.'
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1542,6 +1995,7 @@ unicode_script = "devanagari"
 पञ्चविंशोऽभिमन्येत*नान्योऽस्ति परमो मम ।  
 न चतुर्विंशकोऽग्राह्यो मनुजैर्ज्ञानदर्शिभिः*॥७१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1551,6 +2005,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Yet the twenty-fourth principle is not to be accepted as the self by men who see through knowledge. As a fish follows water and moves with its movement,
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1571,6 +2030,7 @@ unicode_script = "devanagari"
 
 तथैषोऽप्यनुपश्यति इत्यत्र एषः पञ्चविंशाख्यो जीवः ।
 </details>
+
 </details>
 </details>
 
@@ -1582,11 +2042,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+So the individual being becomes aware in association with nature. Through attachment, cohabitation, and continual self-identification, it remains joined to it.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 यथैव बुध्यते मत्स्यस्तथैषोऽप्यनुबुध्यते ।  
 स स्नेहात्सहवासाच्च साभिमानाच्च नित्यशः ॥ ७५ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1596,6 +2062,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+It sinks beneath the power of time when it does not perceive their distinctness; through equanimity it rises again beyond time.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1615,6 +2086,7 @@ unicode_script = "devanagari"
 
 कालस्य एकत्वं मुख्यत्वं न बुध्यते ।
 </details>
+
 </details>
 </details>
 
@@ -1626,11 +2098,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+But when it thinks, 'I am one, and this is another,' O twice-born one, then, becoming isolated, it perceives the twenty-sixth.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 यदा तु मन्यतेऽन्योऽहमन्य एष इति द्विजः ।  
 तदा स केवलीभूतः षड्विंशमनुपश्यति ॥ ७७ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1640,6 +2118,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The supreme one, O king, is distinct, and the twenty-fifth is likewise distinct. Because they abide together, the good may perceive them as one.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1659,6 +2142,7 @@ unicode_script = "devanagari"
 
 एक एवेति मुख्य एवेति साधवः पश्यन्ति ।
 </details>
+
 </details>
 </details>
 
@@ -1670,6 +2154,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Hence the pure followers of Yoga and Sāṃkhya, fearing birth and death and intent on the supreme, do not rest content with the imperishable twenty-fifth; they seek to behold the twenty-sixth, O descendant of Kaśyapa.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1684,6 +2173,7 @@ unicode_script = "devanagari"
 जन्ममृत्युभयाद्भीता योगाः साङ्ख्याश्च काश्यप ।  
 षड्विंशमनुपश्यन्ति*शुचयस्तत्परायणाः॥७६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,11 +2184,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+When one becomes isolated and perceives the twenty-sixth, that all-knowing, wise one is no longer born again.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 यदा स केवलीभूतः षड्विंशमनुपश्यति ।  
 तदा स सर्वविद्विद्वान्न पुनर्जन्म विन्दति ॥ ८० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1708,6 +2204,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thus I have explained to you, O sinless one, in accordance with scriptural teaching, the unawakened, the awakening, and the awakened, each in its true nature.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1720,6 +2221,7 @@ unicode_script = "devanagari"
 एवमप्रतिबुद्धश्च बुध्यमानश्च तेऽनघ ।  
 बुद्धश्चोक्तो यथातत्त्वं*मया श्रुतिनिदर्शनात्॥७८॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1729,6 +2231,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+O descendant of Kaśyapa, one must discern the perceiving and the non-perceiving, the principle that gives security, the isolated and the non-isolated, the twenty-fifth and what is beyond it.  
+*Textual note:* Adopted “योऽनुपश्येत्” instead of “यो न पश्येत्” from the parallel recension, in accord with the affirmative teaching of discernment.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1741,6 +2249,7 @@ unicode_script = "devanagari"
 पश्यापश्यं योऽनुपश्येत्क्षेमं तत्त्वं*च काश्यप ।  
 केवलाकेवलं चाद्यं पञ्चविंशात् परं च यत्॥७९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1751,6 +2260,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Viśvāvasu said*
+
+What you have stated is true and auspicious, O mighty one, rightly concerning the secure, the divine, and the primal. May unfailing welfare always be yours. With understanding I continually bow to that wisdom joined with understanding.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1767,6 +2283,7 @@ unicode_script = "devanagari"
 स्वस्त्यक्षयं भवतश्चास्तु नित्यं  
 बुद्ध्या सदा बुद्धियुक्तं*नमस्ते*॥८०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1777,6 +2294,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+Having said this and circumambulated me, the great-souled one went to heaven, shining with his splendid appearance and expressing great delight and approval.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1793,6 +2317,7 @@ unicode_script = "devanagari"
 तुष्टश्च*तुष्ट्या परयाभिनन्द्य  
 प्रदक्षिणं मम कृत्वा महात्मा*॥८१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1803,11 +2328,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+To the beings who move in the sky, beginning with Brahmā, and to those dwelling on earth and below, O king, he displayed that vision wherever people had taken refuge in the true path leading to security.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 ब्रह्मादीनां खेचराणां क्षितौ च ये चाधस्तात्संवसन्ते नरेन्द्र ।  
 तत्रैव तद्दर्शनं दर्शयन्वै सम्यक्क्षेम्यं ये पथं संश्रिता वै ॥ ८५ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1818,11 +2349,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+All followers of Sāṃkhya devoted to Sāṃkhya discipline, all yogins devoted to Yoga, and other people desirous of liberation—this is the vision that is discerned through knowledge by them.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 साङ्ख्याः सर्वे साङ्ख्यधर्मे रताश्च तद्वद्योगा योगधर्मे रताश्च ।  
 ये चाप्यन्ये मोक्षकामा मनुष्यास्तेषामेतद्दर्शनं ज्ञानदृष्टम् ॥ ८६ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1832,6 +2369,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Liberation arises from knowledge, O lion among kings; not from ignorance, as they declare. Therefore knowledge must be sought in its truth, so that one may free oneself from birth and death.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1846,6 +2388,7 @@ unicode_script = "devanagari"
 तस्माज्ज्ञानं तत्त्वतोऽन्वेषितव्यं*  
 येनात्मानं मोक्षयेज्जन्ममृत्योः॥८४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1855,6 +2398,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Whether one receives knowledge from a Brahmin, a Kṣatriya, a Vaiśya, a Śūdra, or even a person considered of low station, one who has faith should always receive it with faith; birth and death do not overtake the faithful one.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1869,6 +2417,7 @@ unicode_script = "devanagari"
 श्रद्धातव्यं श्रद्दधानेन नित्यं  
 न श्रद्धिनं जन्ममृत्यू विशेताम्॥८५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1879,6 +2428,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+All social classes are born of Brahman and are related to Brahman; all continually speak of Brahman. I explain the true teaching with an understanding grounded in Brahman: this whole universe, in its entirety, is Brahman. An additional transmitted couplet says that this knowledge frees the self from birth and death.  
+*Textual note:* The source includes an additional couplet about liberation from birth and death; it has been retained in Sanskrit and translated.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1894,6 +2449,7 @@ unicode_script = "devanagari"
 तत्त्वं शास्त्रं*ब्रह्मबुद्ध्या ब्रवीमि  
 सर्वं विश्वं ब्रह्म चैतत् समस्तम्॥८६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1904,11 +2460,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Brahmins were born from Brahman's mouth, Kṣatriyas from the arms, Vaiśyas from the navel, and Śūdras from the feet. Thus, and not otherwise, the social classes are to be understood.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 ब्रह्मास्यतो ब्राह्मणाः सम्प्रसूता बाहुभ्यां वै क्षत्रियाः सम्प्रसूताः ।  
 नाभ्यां वैश्याः पादतश्चापि शूद्राः सर्वे वर्णा नान्यथा वेदितव्याः ॥ ९० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1919,11 +2481,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Through ignorance they take birth in different wombs according to their actions, O king, and pass from one state to another; likewise members of all classes, lacking knowledge, fall through dreadful ignorance into the web of natural births.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 अज्ञानतः कर्मयोनिं भजन्ते तां तां राजंस्ते यथा यान्त्यभावम् ।  
 तथा वर्णा ज्ञानहीनाः पतन्ते घोरादज्ञानात्प्राकृतं योनिजालम् ॥ ९१ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1933,6 +2501,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore knowledge must be sought everywhere. I have told you that it abides everywhere. Brahmā abides in it, and so does that other abiding one; the wise say that liberation belongs eternally to one who reaches him, O king.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1947,6 +2520,7 @@ unicode_script = "devanagari"
 तस्थौ ब्रह्मा तस्थिवांश्चापरो य*-  
 स्तस्मै नित्यं मोक्षमाहुर्द्विजेन्द्राः॥८९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1956,6 +2530,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+What you asked I have explained as it truly is. Become free from sorrow. O king, cross to the far shore of this teaching. It has been properly explained; may welfare always be yours.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1970,6 +2549,7 @@ unicode_script = "devanagari"
 राजन् गच्छस्वैतदर्थस्य पारं  
 सम्यक्प्रोक्तं स्वस्ति तेऽस्त्वत्र नित्यम्॥९०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1980,6 +2560,13 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+*Bhīṣma said*
+
+Thus instructed by the wise Yājñavalkya, the king, lord of Mithilā, became exceedingly pleased.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -1994,6 +2581,7 @@ unicode_script = "devanagari"
 स एवमनुशास्तस्तु*याज्ञवल्क्येन धीमता ।  
 प्रीतिमानभवद्राजा मिथिलाधिपतिस्तदा॥९१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2003,6 +2591,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+When that foremost sage had departed after receiving circumambulation, King Daivarāti sat there, now knowing liberation.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2015,6 +2608,7 @@ unicode_script = "devanagari"
 गते मुनिवरे तस्मिन् कृते*चापि प्रदक्षिणे*।  
 दैवरातिर्नरपतिरासीनस्तत्र मोक्षवित्॥९२॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2024,6 +2618,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+He then bestowed upon Brahmins a vast gift of cattle, gold, and handfuls of precious jewels, one gift after another.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2041,6 +2640,7 @@ unicode_script = "devanagari"
 
 12-323-96 स्पर्शयामास ददौ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2050,6 +2650,12 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Having established his son in the kingship of Videha, the lord of Mithilā remained there, practicing the discipline of a renunciant.  
+*Textual note:* Corrected “वेदहराज्यं” to the place-name “विदेहराज्यं” using the parallel recension.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2062,6 +2668,7 @@ unicode_script = "devanagari"
 विदेहराज्यं च तथा प्रतिष्ठाप्य सुतस्य वै ।  
 यतिधर्म*मुपासंश्चाप्यवसन्मिथिलाधिपः॥९४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2071,6 +2678,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+He studied the knowledge of Sāṃkhya and the whole teaching of Yoga, O king, and regarded as limited the ordinary categories of righteousness and unrighteousness belonging to nature.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2083,6 +2695,7 @@ unicode_script = "devanagari"
 साङ्ख्यज्ञानमधीयानो योगशास्त्रं च कृत्स्नशः*।  
 धर्माधर्मौ च राजेन्द्र प्राकृतं परिगर्हयन्॥९५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2092,6 +2705,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Considering the highest to be infinite, eternal, and entirely isolated, he reflected upon righteousness and unrighteousness, merit and sin, truth and falsehood—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2104,6 +2722,7 @@ unicode_script = "devanagari"
 अनन्तमिति कृत्वा स नित्यं केवलमेव च*।  
 धर्माधर्मौ पुण्यपापे सत्यासत्ये तथैव च॥९६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2114,11 +2733,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+And birth and death, O king, as belonging to nature. 'This is the activity of the unmanifest Brahman,' he reflected constantly, O ruler of men.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 जन्ममृत्यू च राजेन्द्र प्राकृतं तदचिन्तयत् ।  
 ब्रह्माव्यक्तस्य कर्मेदमिति नित्यं नराधिप ॥ १०० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2128,6 +2753,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The followers of Yoga and Sāṃkhya, guided by the definitions of their respective scriptures, behold that Brahman, higher than the highest, abiding free from both what is desired and what is undesired.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2141,6 +2771,7 @@ unicode_script = "devanagari"
 इष्टानिष्टवियुक्तं हि तस्थौ ब्रह्म परात् परम्॥  
 नित्यं तमाहुर्विद्वांसः शुचिस्तस्माच्छुचिर्भव॥९८॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2150,6 +2781,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The wise call it eternal and pure; therefore become pure. Whatever is given, received, or permitted as a gift—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2163,6 +2799,7 @@ unicode_script = "devanagari"
 ददाति च नरश्रेष्ठ प्रतिगृह्णाति*यच्च ह॥  
 ददात्यव्यक्तमेवैतत् प्रतिगृह्णाति तच्च वै॥९९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2174,12 +2811,19 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+'Understand it as proceeding through the unmanifest; do not think otherwise.' Whatever a person gives or receives, O best of men, it is the unmanifest that gives and the unmanifest that receives.  
+*Textual note:* The source includes an additional transmitted line instructing the listener to regard giving and receiving as acts of the unmanifest.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 'अव्यक्तेनेति तच्चिन्त्यमन्यथा मा विचन्तय ।'  
 ददाति च नरश्रेष्ठ प्रतिगृह्णाति यच्च ह ।  
 ददात्यव्यक्त इत्येतत्प्रतिगृह्णाति यच्च वै ॥ १०३ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2189,6 +2833,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The Self alone is the one Self of oneself. What other could be higher than that? Think in this way always, and never otherwise.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2201,6 +2850,7 @@ unicode_script = "devanagari"
 आत्मा ह्येवात्मनो*ह्येकः कोऽन्यस्त्वत्तोऽधिको*भवेत्।  
 एवं मन्यस्व सततमन्यथा मा विचिन्तय॥१००॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2211,11 +2861,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+One who has not understood the unmanifest, both with and without qualities, should diligently resort to sacred bathing places and sacrifices.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 यस्याव्यक्तं न विदितं सगुणं निर्गुणं पुनः ।  
 तेन तीर्थानि यज्ञाश्च सेवितव्या विपश्चिता ॥ १०५ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2225,6 +2881,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Neither through Vedic recitation, austerities, nor sacrifices, O descendant of Kuru, does one obtain the unmanifest state; by knowing the unmanifest one becomes exalted.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2237,6 +2898,7 @@ unicode_script = "devanagari"
 न स्वाध्यायैस्तपोभिर्वा यज्ञैर्वा कुरुनन्दन ।  
 लभतेऽव्यक्तसंस्थानं ज्ञात्वाव्यक्तं महीपते*॥१०२॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2247,11 +2909,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+One may likewise attain the states of the great principle and of egoity, and also states beyond egoity.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 तथैव महतः स्थानमाहङ्कारिकमेव च ।  
 अहङ्कारात्परं चापि स्थानानि समवाप्नुयात् ॥ १०७ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2261,6 +2929,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+But those who, devoted to the scriptures, know that which is eternal and beyond the unmanifest, free from birth and death and beyond both being and non-being—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2273,6 +2946,7 @@ unicode_script = "devanagari"
 ये त्वव्यक्तात् परं नित्यं*जानते शास्त्रतत्पराः ।  
 जन्ममृत्युवियुक्तं च वियुक्तं सदसच्च यत्॥१०४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2282,6 +2956,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+This teaching I received long ago from Janaka, O king; he in turn received it from Yājñavalkya. Knowledge is superior to sacrifices; by knowledge one crosses what is hard to cross, not by sacrifices.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2296,6 +2975,7 @@ unicode_script = "devanagari"
 ज्ञानं विशिष्टं न तथा हि यज्ञा  
 ज्ञानेन दुर्गं तरते न यज्ञैः॥१०५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2305,6 +2985,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Birth and death form that difficult passage, O king; knowers do not regard it as merely material. Through sacrifices, austerities, restraints, and vows, people reach heaven, only to fall back to earth.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2319,6 +3004,7 @@ unicode_script = "devanagari"
 यज्ञैस्तपोभिर्नियमैर्व्रतैश्च  
 दिवं समासाद्य पतन्ति भूमौ*॥१०६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2328,6 +3014,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Therefore worship that supreme, great, pure, auspicious, spotless, holy source of liberation. Knowing the field, O king, and practicing the sacrifice of knowledge, you will become a seer of truth.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2342,6 +3033,7 @@ unicode_script = "devanagari"
 क्षेत्रज्ञवित् पार्थिव ज्ञानयज्ञ-  
 मुपास्य*वै तत्त्वमृषिर्भविष्यसि॥१०७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2351,6 +3043,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The auspicious, imperishable, everlasting, sorrowless immortality is attained by one who understands that Upaniṣadic teaching which Yājñavalkya formerly imparted to King Janaka.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -2365,6 +3062,7 @@ unicode_script = "devanagari"
 यदुपगणितशाश्वताव्ययं तत्  
 शुभममृतत्वमशोकमृच्छतीति*॥१०८॥
 </details>
+
 </details>
 
 
@@ -2380,4 +3078,5 @@ unicode_script = "devanagari"
 इति श्रीमहाभारते शतसहस्रिकायां संहितायां वैयासिक्यां  
 शान्तिपर्वणि मोक्षधर्मे पञ्चाशोत्तरशततमोऽध्यायः ॥१५०॥
 </details>
+
 </details>

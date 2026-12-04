@@ -20,6 +20,7 @@ unicode_script = "devanagari"
 
 अण्डादिसृष्टिप्रकारादिप्रतिपादकजनकयाज्ञवल्क्यसंवादानुवादः
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -31,12 +32,20 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+Hear from me, O best of men, the reckoning of time belonging to the unmanifest. Twice five thousand kalpas are said to constitute its day.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 याज्ञवल्क्य उवाच  
 अव्यक्तस्य नरश्रेष्ठ कालसङ्ख्यां निबोध मे ।  
 पञ्चकल्पसहस्राणि द्विगुणान्यहरुच्यते ॥ १ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -47,11 +56,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Its night is of equal length. When it awakens, O king, it first creates vegetation, which sustains the life of all embodied beings.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 रात्रिरेतावती चास्य प्रतिबुद्धो नराधिप ।  
 सृजत्योषधिमेवाग्रे जीवनं सर्वदेहिनाम् ॥ २ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -62,11 +77,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Then it creates Brahmā, born from the golden egg. We have heard that he is the embodied form of all beings.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 ततो ब्रह्माणमसृजद्धैरण्याण्डसमुद्भवम् ।  
 सा मूर्तिः सर्वभूतानामित्येवमनुशुश्रुम ॥ ३ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -76,6 +97,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Having remained within the egg for a year, the great sage, Prajāpati, emerged and established one half as the entire earth and the other half as heaven.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -87,6 +113,7 @@ unicode_script = "devanagari"
 
 12-316-4 सन्दधेऽयं महीमिति ड. थ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +123,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Sacrifices concerning heaven and earth are mentioned in the Vedas, O king. Between those two halves the Lord formed the atmosphere or space.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -115,6 +147,7 @@ unicode_script = "devanagari"
 
 द्यावापृथिव्यौ इत्यत्र एष परमात्मा, परमात्मनो विश्वरूपाख्या मूर्तिरिति यावत् द्यावापृथिव्यौ द्यौश्च पृथिवी चेति प्रकाशमानत्वात् पृथु- जघनत्वाच्च, वेदेषु पठ्यते ।
 </details>
+
 </details>
 </details>
 
@@ -125,6 +158,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+According to those who have mastered the Vedas and their auxiliary sciences, his day is reckoned at ten thousand kalpas less one quarter.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -145,6 +183,7 @@ unicode_script = "devanagari"
 
 एतस्यापि इत्यत्र एतस्य ब्रह्माण्डान्तःस्थितचतुर्दशभुवनसर्जकविश्व- रूपस्य पादोनानि सार्धद्विसहस्रकल्पोनानि । दशावरणोपेतब्रह्माण्डसृष्टौ जाय- मानायां पादः कालो गत इति भावः ।
 </details>
+
 </details>
 </details>
 
@@ -155,6 +194,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thinkers on the self declare his night to be equally long. The great sage then creates egoity, a divine principle connected with the elements.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -168,6 +212,7 @@ unicode_script = "devanagari"
 चतुरश्चापरान् पुत्रान् देहात् पूर्वं*महानृषिः ।  
 ते वै पितृभ्यः पितरः श्रूयन्ते राजसत्तम॥७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +222,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Earlier the great sage also brought forth four other sons from his body. They are spoken of, O best of kings, as the fathers of the Fathers.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -188,6 +238,7 @@ unicode_script = "devanagari"
 
 12-316-8 पुत्रान्देवानिति ड. थ. पाठः । पुत्रान्पूर्वमेव महानृषिरिति । पितॄणां पितर इति झ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -198,11 +249,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The gods are the children of the Fathers, and the worlds, both moving and unmoving, are pervaded by the gods. Thus have we heard, O best of men.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 देवाः पितॄणां च सुता देवैर्लोकाः समावृताः ।  
 चराचरा नरश्रेष्ठ इत्येवमनुशुश्रुम ॥ ९ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -213,11 +270,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+The supreme lord identified with egoity created the elements in five forms: earth, wind, space, water, and fire as the fifth.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 परमेष्ठी त्वहङ्कारोऽसृजद्भूतानि पञ्चधा ।  
 पृथिवी वायुराकाशमापो ज्योतिश्च पञ्चमम् ॥ १० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -227,6 +290,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+They say that for this creator, in his third activity, five thousand kalpas constitute the night, and as many the day.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -239,6 +307,7 @@ unicode_script = "devanagari"
 एतस्यापि निशामाहुस्तृतीयमिह*कुर्वतः ।  
 पञ्च कल्पसहस्राणि तावदेवाहरुच्यते॥१०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +317,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Sound, touch, visible form, taste, and smell as the fifth: these, O great king, are the specific qualities of the five great elements.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -261,6 +335,7 @@ unicode_script = "devanagari"
 एते विशेषा राजेन्द्र महाभूतेषु पञ्चसु॥  
 यैराविष्टानि भूतानि अहन्यहनि पार्थिव॥११॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +345,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+As these qualities enter embodied creatures day after day, the creatures desire one another, and are also intent on doing one another harm.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -287,6 +367,7 @@ unicode_script = "devanagari"
 
 12-316-13 अन्योन्यस्य हिते रता इति झ. ध. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +377,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+They overtake one another and compete with one another; beset by mutually attractive qualities, they nevertheless endure.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -308,6 +394,7 @@ unicode_script = "devanagari"
 ते वध्यमाना*अन्योन्यं गुणैर्हारिभिरव्ययाः ।  
 इहैव परिवर्तन्ते तिर्यग्योनिप्रवेशिनः*॥१३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +404,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+They revolve here in this world, entering animal wombs. Three thousand kalpas are said to constitute their day.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -329,6 +421,7 @@ unicode_script = "devanagari"
 त्रीणि कल्पसहस्राणि एतेषा*महरुच्यते ।  
 रत्रिरेतावती चैव मनसश्च नराधिप॥१४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -338,6 +431,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Their night too is of that duration, as is that of the mind, O king. The mind, O great king, performs its activities through all the senses.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -350,6 +448,7 @@ unicode_script = "devanagari"
 मनश्चरति राजेन्द्र चरितं सर्वमिन्द्रियैः ।  
 न चेन्द्रियाणि पश्यन्ति मन एवात्र पश्यति॥१५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -359,6 +458,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The senses themselves do not perceive; it is the mind that perceives. Forms are seen by means of the mind, not by the eye alone.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -372,6 +476,7 @@ unicode_script = "devanagari"
 मनसि व्याकुले चक्षुः पश्यन्नपि न पश्यति॥  
 तथेन्द्रियाणि सर्वाणि पश्यन्तीत्यभिचक्षते॥१६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,11 +487,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+When the mind is disturbed, the eye, though seeing, does not see. Yet people say that all the senses perceive.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 मनसि व्याकुले चक्षुः पश्यन्नपि न पश्यति ।  
 अथेन्द्रियाणि सर्वाणि पश्यन्तीत्यभिचक्षते ॥ १८ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -395,6 +506,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+When the mind ceases to act, O king, the activity of the senses also ceases.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -407,6 +523,7 @@ unicode_script = "devanagari"
 न चेन्द्रियव्युपरमे मनस्युपरमो भवेत्॥  
 एवं मनःप्रधानानि इन्द्रियाणि विभावयेत्*॥१७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,11 +534,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+But when the senses cease functioning, it does not follow that the mind ceases. Thus the mind, being primary, directs the senses.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 न चेन्द्रियव्युपरमे मनस्युपरमो भवेत् ।  
 एवं मनःप्रधानानि इन्द्रियाणि प्रभावयेत् ॥ २० ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -431,6 +554,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The mind is said to be lord over all the senses. All beings in this world, O illustrious one, are subject to it.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -448,6 +576,7 @@ unicode_script = "devanagari"
 
 12-316-21 एतद्वशे हि भूतानीति ट. ड. थ. पाठः ॥
 </details>
+
 </details>
 
 
@@ -463,4 +592,5 @@ unicode_script = "devanagari"
 इति श्रीमहाभारते शतसहस्रिकायां संहितायां वैयासिक्यां  
 शान्तिपर्वणि मोक्षधर्मे त्रिचत्वारिंशोत्तरशततमोऽध्यायः ॥२४३॥
 </details>
+
 </details>

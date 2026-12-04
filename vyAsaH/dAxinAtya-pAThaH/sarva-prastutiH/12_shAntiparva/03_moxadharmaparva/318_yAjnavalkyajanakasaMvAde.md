@@ -15,6 +15,7 @@ unicode_script = "devanagari"
 
 याज्ञवल्क्येन जनकम् प्रति इन्द्रियतद्विषयतदभिमानिदेवताकथनम् ॥ 1 ॥ तथा सत्वादिगुणत्रयकार्यधर्मप्रतिपादनम् ॥ 2 ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -26,12 +27,20 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+*Yājñavalkya said*
+
+Those Brahmins who perceive the truth call the feet the individual organ (adhyātma), movement their sphere of action (adhibhūta), and Viṣṇu their presiding deity (adhidaivata).
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 याज्ञवल्क्य उवाच  
 पादावध्यात्ममित्याहुर्ब्राह्मणास्तत्त्वदर्शिनः ।  
 गन्तव्यमधिभूतं च विष्णुस्तत्राधिदैवतम् ॥ १ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -41,6 +50,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The organ of excretion is called the individual organ, discharge its activity, and Mitra its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -54,6 +68,7 @@ unicode_script = "devanagari"
 
 विसर्गमधिभूतं च इत्यत्र विसर्गं पृथिव्यन्नविकारात्मकं मलम् ।
 </details>
+
 </details>
 </details>
 
@@ -64,6 +79,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those who understand Yoga call the generative organ the individual organ, pleasure its sphere of action, and Prajāpati its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -83,6 +103,7 @@ unicode_script = "devanagari"
 
 अधिभूतमथाऽऽनन्द इत्यत्र आनन्दः रेतः ।
 </details>
+
 </details>
 </details>
 
@@ -93,6 +114,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those skilled in enumeration call the hands the individual organs, the work to be done their sphere of action, and Indra their presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -112,12 +138,14 @@ unicode_script = "devanagari"
 
 कर्तव्यम् इत्यत्र कर्तव्यं घटपटादिकम् ।
 </details>
+
 </details>
 
 <details><summary>टीका</summary>
 
 12-318-4 यथा तत्वनिदर्शिनः इति थ. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -127,6 +155,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those who follow scripture call speech the individual faculty, what is to be spoken its object, and Fire its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -146,6 +179,7 @@ unicode_script = "devanagari"
 
 वक्तव्यमधिभूतम् इत्यत्र वक्तव्यं शब्दम् ।
 </details>
+
 </details>
 </details>
 
@@ -156,6 +190,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The eye is called the individual faculty, visible form its object, and the Sun its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -168,6 +207,7 @@ unicode_script = "devanagari"
 चक्षुरध्यात्ममित्याहुर्यथाश्रुति*निदर्शनम् ।  
 रूपमत्राधिभूतं तु सूर्यस्तत्राधिदैवतम्॥६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +217,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The ear is called the individual faculty, sound its object, and the directions its presiding divinities.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -189,6 +234,7 @@ unicode_script = "devanagari"
 श्रोत्रमध्यात्ममित्याहुर्यथाश्रुतिनिदर्शनम् ।  
 शब्दस्तत्रा*धिभूतं तु दिशस्तत्राधिदैवतम्॥७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -198,6 +244,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The tongue is called the individual faculty, taste its object, and Water its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -217,6 +268,7 @@ unicode_script = "devanagari"
 
 आपस्तत्राधिदैवतम् इत्यत्र आपः अबभिमानी वरुणः ।
 </details>
+
 </details>
 </details>
 
@@ -227,6 +279,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The nose is called the individual faculty, smell its object, and Earth its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -239,6 +296,7 @@ unicode_script = "devanagari"
 घ्राणमध्यात्ममित्याहुर्यथाश्रुतिनिदर्शनम् ।  
 गन्ध एवाधिभूतं तु पृथिवी चाधिदैवतम्॥९॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +306,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those who are skilled in understanding reality call the skin the individual faculty, touch its object, and Wind its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -260,6 +323,7 @@ unicode_script = "devanagari"
 त्वगध्यात्ममिति प्राहुस्तत्त्वबुद्धि*विशारदाः ।  
 स्पर्श एवाधिभूतं तु पवनश्चाधिदैवतम्॥१०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -269,6 +333,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those versed in the scriptures call the mind the individual faculty, what is to be thought its object, and the Moon its presiding deity.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -281,6 +350,7 @@ unicode_script = "devanagari"
 मनोऽध्यात्ममिति प्राहुर्यथाश्रुतिनिदर्शनम्*।  
 मन्तव्यमधिभूतं तु चन्द्रमाश्चाधिदैवतम्॥११॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -290,6 +360,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those who discern the principles call egoity the individual principle, self-conceit its function, and intellect its presiding principle.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -309,6 +384,7 @@ unicode_script = "devanagari"
 
 अभिमान्यधिभूतं च इत्यत्र अभिमानसम्बन्धि, अभिमानविषय इति यावत् धनकनकादिः ।
 </details>
+
 </details>
 </details>
 
@@ -319,6 +395,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Those who see correctly call intellect the individual principle, what is to be understood its object, and the knower of the field its presiding principle.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -338,6 +419,7 @@ unicode_script = "devanagari"
 
 क्षेत्रज्ञः ब्रह्मा ।
 </details>
+
 </details>
 </details>
 
@@ -348,6 +430,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Thus, O king, I have explained to you the divisions of manifestation in their true order, at the beginning, in the middle, and at the end, as one who knows the principles.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -360,6 +447,7 @@ unicode_script = "devanagari"
 एषा ते व्यक्ततो*राजन् विभूतिरनुवर्णिता ।  
 आदौ मध्ये तथा चान्ते यथातत्त्वेन तत्त्ववित्*॥ १४॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,6 +457,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Nature modifies the qualities according to its own inclination and desire, for the sake of play, O great king, in hundreds and thousands of ways.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -381,6 +474,7 @@ unicode_script = "devanagari"
 प्रकृतिर्गुणान् विकुरुते स्वच्छन्देनात्मकाम्यया ।  
 क्रीडार्थं तु*महाराज शतशोऽथ सहस्रशः॥१५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -391,11 +485,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+As people kindle thousands of lamps from one lamp, so nature brings forth many qualities for the puruṣa.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 यथा दीपसहस्राणि दीपान्मर्त्याः प्रकुर्वते ।  
 प्रकृतिस्तथा विकुरुते पुरुषस्य गुणान्बहून् ॥ १६ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +505,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Joy, exaltation, affection, satisfaction of desires, happiness, purity, health, contentment, and faith—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -417,6 +522,7 @@ unicode_script = "devanagari"
 सत्त्व*मानन्द उद्रेकः*प्रीतिः प्राकाश्यमेव च ।  
 सुखं शुद्धित्वमारोग्यं सन्तोषः श्रद्दधानता॥१७॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -426,6 +532,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Generosity, freedom from agitation, patience, fortitude, harmlessness, impartiality, truthfulness, freedom from indebtedness, straightforwardness, modesty, and steadiness—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -438,6 +549,7 @@ unicode_script = "devanagari"
 अकार्पण्यमसंरम्भः क्षमा धृतिरहिंसता ।  
 समता सत्यमानृण्यं मार्दवं*ह्रीरचापलम्॥१८॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -447,6 +559,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Cleanliness, gentleness, good conduct, freedom from greed, tranquility of heart, and not boasting of deeds performed, whether the outcome be pleasing or displeasing—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -464,6 +581,7 @@ unicode_script = "devanagari"
 
 12-318-19 आचारमपारुष्यमपैशुनमिति ड. पाठः । इष्टापूर्तविशेषाणामिति ट. ड. पाठः ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -473,6 +591,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Self-mastery through giving, absence of craving, concern for others, and compassion for all beings: these are declared the qualities of sattva.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -485,6 +608,7 @@ unicode_script = "devanagari"
 दानेन चानुग्रहणमस्पृहार्थे परार्थता ।  
 सर्वभूतदया चैव सत्त्वस्यैते*गुणाः स्मृताः॥२०॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +618,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+The complex of rajasic qualities includes concern with form, power, and conflict, unwillingness to relinquish, lack of compassion, and attachment to pleasure and pain.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -506,6 +635,7 @@ unicode_script = "devanagari"
 रजोगुणानां सङ्घातो रूपमैश्वर्यविग्रहे ।  
 अत्याशित्वमकारुण्यं सुखदुःखोपसेवनम्॥२१॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,11 +646,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Delight in criticizing others and engaging in disputes, egoism, lack of respect, anxiety, and pursuit of enmity—
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 परापवादेषु रतिर्विवादानां च सेवनम् ।  
 अहङ्कारस्त्वसत्कारश्चिन्ता वैरोपसेवनम् ॥ २२ ॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +666,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Distress, grasping, loss of shame, crookedness, division, harshness, desire, anger, and intoxication—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -543,6 +684,7 @@ unicode_script = "devanagari"
 भेदः परुषता चैव कामक्रोधौ मदस्तथा॥  
 दर्पो द्वेषोऽतिवादश्च एते प्रोक्ता*रजोगुणाः॥२३॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -552,6 +694,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Pride, hatred, and excessive self-regard: these are proclaimed the qualities of rajas. Now listen to the complex of tamasic qualities.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -571,6 +718,7 @@ unicode_script = "devanagari"
 
 मोहोऽप्रकाशस्तामिस्रम् इत्यत्र तामिस्रम् अन्धतामिस्रमिति साक्षान्मूलतमसो रूपान्तरम् । तत्र मोहः अज्ञानं, तामिस्रं तामिस्रविकारः । अप्रकाशः नैशं तमः । अन्धतामिस्रम् अन्धतामिस्रविकारः । मरणं च सर्वास्मृतिरूपत्वात्, क्रोधश्च अविवेकरूपत्वात् तामिस्रं तामिस्रविकारः ।
 </details>
+
 </details>
 </details>
 
@@ -581,6 +729,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Delusion, lack of illumination, darkness, and what is termed blinding darkness: death is called blinding darkness, and anger is called darkness.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -593,6 +746,7 @@ unicode_script = "devanagari"
 मरणं चान्ध*तामिस्रं तामिस्रं क्रोध उच्यते ।  
 तमसो लक्षणानीह भक्षाणामभिरोचनम्॥२५॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +756,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Here are the marks of tamas: relish for eating and similar enjoyments, never having enough food, and never being satisfied with drink.
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -614,6 +773,7 @@ unicode_script = "devanagari"
 भोजनानामपर्याप्तिस्तथा पेयेष्व*तृप्तता ।  
 गन्धवासो विहारेषु शयनेष्वासनेषु च॥२६॥
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -623,6 +783,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+Attachment to fragrances, clothes, amusements, beds, and seats; delight in daytime sleep, quarrels, and heedlessness—
+</details>
 
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
@@ -636,6 +801,7 @@ unicode_script = "devanagari"
 नृत्यवादित्रगीतानामज्ञानाच्छ्रद्दधानता॥  
 द्वेषो धर्मविशेषाणामेते वै तामसा गुणाः॥२७॥
 </details>
+
 </details>
 
 
@@ -647,11 +813,17 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>GPT 6 Sol.</summary>
+
+Unthinking fondness for dancing, instrumental music, and singing, and aversion to distinct forms of righteous conduct: these are the qualities of tamas.
+</details>
+
 <details><summary>मूलम् (कुम्भकोण-पाठः)</summary>
 
 नृत्यवादित्रगीतानामज्ञानाच्छ्रद्दधानता ।  
 द्वेषो धर्मविशेषाणामेते वै तामसा गुणाः ॥ २८ ॥
 </details>
+
 </details>
 
 
@@ -667,4 +839,5 @@ unicode_script = "devanagari"
 ॥ इति श्रीमहाभारते शतसहस्रिकायां संहितायां वैयासिक्यां  
 शान्तिपर्वणि मोक्षधर्मे पञ्चचत्वारिंशोत्तरशततमोऽध्यायः ॥१४५॥
 </details>
+
 </details>
