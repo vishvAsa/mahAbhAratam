@@ -1,5 +1,5 @@
 +++
-title = "+भारतभावदीप"
+title = "+भारतभावदीपः"
 unicode_script = "devanagari"
 +++
 
